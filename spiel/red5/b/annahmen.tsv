@@ -1,0 +1,250 @@
+Datei	Zeile	Text
+kern/Abenteuer/Abenteuer.cs	75	ANNAHME: Geht nicht alles auf einmal mit, holen sie den Rest nach und gehen das Stück mehrmals.
+kern/Abenteuer/AbenteuerEntscheiden.cs	34	ANNAHME: Im Sturm geht nur weiter, wer nichts mehr zu trinken hat, denn Liegenbleiben ist dann der sichere Tod
+kern/Abenteuer/AbenteuerEntscheiden.cs	67	ANNAHME: Wer aufgibt, geht zum nächsten Ort, von dem man wegkommt: Start, Ziel, ein Ort mit Essen oder eine Station, die es in diesem Jahr gibt.
+kern/Abenteuer/AbenteuerEntscheiden.cs	152	ANNAHME: Den bestellten Nachschub bekommt, wer weiter zum Ziel geht
+kern/Abenteuer/AbenteuerGefahren.cs	129	ANNAHME 
+kern/Abenteuer/AbenteuerGefahren.cs	145	ANNAHME (Nachtrag zu S8.2): Kommt bei zweien derselbe Satz heraus, dann ist ihm die merklich gefährlichere eine Stufe weniger geheuer. Hilfe holen und dableiben zählt nicht als Vergleich. 
+kern/Abenteuer/AbenteuerNot.cs	23	ANNAHME: In den Büchern bleibt er bei ihnen und isst mit.
+kern/Abenteuer/AbenteuerNot.cs	81	ANNAHME: Gelingt es heute nicht, versuchen sie es morgen wieder, nur hinausklettern geht nicht öfter als am Berg. 
+kern/Abenteuer/AbenteuerTag.cs	166	ANNAHME: Wer zweimal vom selben Brunnen losgeht und wieder umkehren muss, kommt von dort nicht mehr weg. Sie warten, bis Hirten mit ihren Kamelen zum Tränken kommen, und die nehmen sie mit
+kern/Abenteuer/AbenteuerTag.cs	220	ANNAHME: Auf offenem Eis und in der Wüste steht das Zelt an einem normalen Platz, nicht geschützt und nicht am Grat.
+kern/Abenteuer/AbenteuerTag.cs	239	ANNAHME: Dasselbe zählt erst nach einer Woche ohne es wieder als Änderung.
+kern/Abenteuer/Abenteuerregeln.cs	27	ANNAHME: So viele Tage mit schlechter Sicht zählen beim Verirren wie eine Stelle am Berg.
+kern/Abenteuer/Abenteuerregeln.cs	29	ANNAHME: Unter diese Energie geht niemand freiwillig, darunter ist man völlig erschöpft.
+kern/Abenteuer/Abenteuerregeln.cs	31	ANNAHME: So viele Tage Vorrat nehmen sie mindestens mehr mit als nötig.
+kern/Abenteuer/Abenteuerregeln.cs	50	annahmen"); VerfehltJeTag = Z(a, "verfehlt_je_tag"); EnergieMindestens = Z(a, "energie_mindestens"); LosUm = Z(a, "los_um"); ReserveTage = Z(a, "reserve_tage"); HeissLosUm = Z(a, "heiss_los_um"); HeissAb = Z(a, "heiss_ab_grad"); MedizinJePerson = (int)Z(a, "medizin_je_person"); KlimaJahre = (int)Z(a, "klima_jahre");
+kern/Abenteuer/Abenteuerumfeld.cs	33	NNAHME: Gezählt wird in einer anderen Welt mit demselben Klima, das echte Wetter verrät es nicht.
+kern/Abenteuer/Abenteuerwert.cs	34	ANNAHME: Winter zählt, wenn Anfang und Ende im Winter liegen, allein, wer allein losging.
+kern/Abenteuer/Gefahrregeln.cs	14	ANNAHME: Alles sind Startwerte.
+kern/Abenteuer/SpielkernAbenteuer.cs	65	ANNAHME: Alle teilen sich den Preis und am Ende das Geld zurück. Bei einem einzelnen Abenteuer kostet nichts.
+kern/Abenteuer/SpielkernAbenteuer.cs	71	ANNAHME: Wer geholt wird, lässt seine Kamele zurück.
+kern/Bewegung/Fixseile.cs	104	ANNAHME: Trocken und geschützt ist eine Felswand ab 70 Grad ohne Eis, dort bleibt kein Schnee liegen.
+kern/Bewegung/Fussweg.cs	9	ANNAHME: Gemieden wird, was gefährlich oder Gletscher ist. Geklettert wird nur, wenn es gar nicht anders geht. 
+kern/Bewegung/Fussweg.cs	48	ANNAHME: Zur Seite kommt man beim Abseilen schlechter, deshalb zählt der Weg quer das Dreifache. 
+kern/Bewegung/Pendel.cs	28	ANNAHME: Seitlich zählt von der Mitte des einen Felds bis zum Rand des anderen, denn man greift, was zuerst kommt.</remarks>
+kern/Bewegung/Sicherung.cs	28	NNAHME: Halb so lange sichern heißt, halb so viel Zeit dafür. 
+kern/Bewegung/Steckend.cs	42	ANNAHME: Geschätzte Seilschaften in diesem Jahr, ohne die belegten Zahlen.
+kern/Bewegung/Stellenrechnung.cs	61	Annahme).
+kern/Bewegung/Stellenrechnung.cs	195	ANNAHME).
+kern/Bewegung/Stellenrechnung.cs	198	ANNAHME: ein Fünftel länger als frei gesichert.
+kern/Bewegung/Stellenrechnung.cs	274	NNAHME: Es dauert wie gesichert im Fels dieses Jahres. 
+kern/Bewegung/Unterwegs.cs	152	Annahme)
+kern/Bewegung/Verhaeltnisse.cs	52	ANNAHME (Auftrag S3): Schneegrenze je Monat. Im wärmsten Monat die der Karte, sonst dort, wo es in dem Monat genauso warm ist, also tiefer. Es gilt dieselbe Temperatur wie im Wetter, auch die am Boden gemessene (P302, FIX-W). Kennt die Karte keine, liegt sie im wärmsten Monat auf der Nullgradgrenze. 
+kern/Bewegung/Weg.cs	29	ANNAHME: ab 45 Höhenmetern auf 100 m Weg. Auf einem fast ebenen Grat rutscht kein Seil, dort klettert oder geht man (EICHEN-C).
+kern/Gefahren/Gefahrenlage.cs	70	ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee. 
+kern/Gefahren/Gefahrenlage.cs	213	ANNAHME
+kern/Gefahren/Gefahrenlage.cs	219	ANNAHME
+kern/Gefahren/Gefahrenlage.cs	234	ANNAHME: Sind es mehrere am Seil, war es jeder gleich oft. 
+kern/Gefahren/Kletternde.cs	9	ANNAHME: Es zählen nur andere Seilschaften und nicht der eigene Partner. 
+kern/Seiten/Berg/Bergansicht.cs	77	Annahme (Frage im Bericht S6): Im Prototyp fällt alles vor der Tour weg, auch das Besorgen von Bildern (P323). Deshalb hat die Figur die Bilder des Bergs schon angeschaut, die es in diesem Jahr zu kaufen gab (P223). Alles darauf ist unsicher.
+kern/Seiten/Berg/Bergansicht.cs	143	nnahme fürs Auge, keine Regel)
+kern/Seiten/Berg/Bergansicht.cs	295	Annahme: Seile und Spuren stehen auf der eigenen Karte, wo man selbst war oder direkt daneben (P179).
+kern/Seiten/Berg/BergansichtLinien.cs	168	Annahme) auf Gehgelände in deren Nähe und Höhe. An einer Wand wie dem El Capitan endet die Tour am oberen Rand. 
+kern/Seiten/Spiel/SpielkernTour.cs	66	ANNAHME: Von den Freizeitgruppen dieser Tage bleiben nur die Spuren, genauso wie von denen vor der Tour (P115). Am letzten Morgen sind wieder neue unterwegs. 
+kern/Seiten/Spiel/Spielwerte.cs	114	Annahme, im Bericht S6).
+kern/Seiten/Spiel/SpielwerteEigene.cs	81	ANNAHME: Ab der vierten Nacht rät der Mentor ab, verbieten tut er es nicht.
+kern/Seiten/Spiel/SpielwerteExpedition.cs	24	Annahme, eine Genehmigung mit Datum gibt es im Prototyp nicht)
+kern/Seiten/Spiel/SpielwerteExpedition.cs	305	ANNAHME: Hochträger bekommen keine, der Leiter darf jede außer der des Stellvertreters selbst behalten.
+kern/Seiten/Spiel/SpielwerteGrund.cs	42	ANNAHME: Trittleitern und Haken liegen im Basislager, auch wenn sie für das freie Klettern keine eingepackt hatten.
+kern/Seiten/Spiel/SpielwerteTeam.cs	11	nnahme, mehr passen nicht nebeneinander
+kern/Seiten/Spiel/SpielwerteTour.cs	25	nnahme, im Bericht S6).
+kern/Seiten/Spiel/SpielwerteWand.cs	11	ANNAHME: Eine Wand ist es, wenn mindestens 60 % der Höhenmeter über Felder ab 60 Grad gehen und es mehr als 250 m sind.
+kern/Linien/Bergbild.cs	43	Annahme.
+kern/Linien/Bergbild.cs	108	Annahme). 
+kern/Linien/Linienende.cs	19	Annahme). Viele echte Routen enden in der Karte ein paar Meter unter dem Rand, die zählen als oben. 
+kern/Linien/Linienende.cs	42	nnahme). Der Weg dorthin zählt nicht mit. Klettert man nirgends, zählt alles. 
+kern/Linien/Neuheit.cs	12	Annahme). Hat sie kaum Kletterfelder, zählen alle. 
+kern/Linien/Neuheit.cs	21	Annahme).
+kern/Linien/Umgehung.cs	11	ANNAHME: So schwer darf ein Stück neben dem Pendel höchstens sein. Ganz glatter Fels (10) zählt nicht als kletterbar.
+kern/Linien/Umgehung.cs	13	ANNAHME: So weit neben dem Pendel wird gesucht, in Metern, und so viele Felder der Linie davor und danach dürfen wegfallen.
+kern/Lager/Lagerplaner.cs	77	ANNAHME: Ein Zelt mehr muss mindestens 5 Energie bringen, und keine Etappe dauert länger als neun Stunden. 
+kern/Lager/Lagerplaner.cs	101	ANNAHME: Ein Lager weniger als so viele Meter über dem vorigen lohnt sich nicht, dann lieber eines, zu dem die Lasten in zwei Tagen kommen.
+kern/Wert/Rekordbuch.cs	91	Annahme)
+kern/Wert/Tourwertung.cs	69	Annahme). Wer umkehrt, hat nur einen Versuch gemacht. Steckt eine Route in einer längeren, zählt nur die lange.
+kern/Welt/EigeneKarte.cs	29	nahme).
+kern/Welt/EigeneKarte.cs	204	Annahme. <param name="gelaende">Mit Gelände schätzt er Schweres ohne sichtbaren Riss nach Steilheit und Form (P224) und lässt übersehene Gefahren weg (P221).</param>
+kern/Welt/EigeneKarte.cs	209	AnnahmeSchwer, 0, Berg.N);
+kern/Welt/EigeneKarte.cs	210	AnnahmeGefahr, 0, Berg.N);
+kern/Welt/Lernen.cs	90	nnahme). 
+kern/Welt/Talwind.cs	8	ANNAHME: Die Zahlen in daten/lager.json, Abschnitt windschutz, tal.
+kern/Welt/Vorhersage.cs	58	Annahme, ein Tag kann mehrere Phasen haben).
+kern/Welt/Vorhersage.cs	77	Annahme)
+kern/Welt/Weltjahr.cs	105	Annahme). Fehlt das Jahr, entscheidet "vor 1963". Ist beides offen, gilt sie als unbekannt. Nur den leichtesten Weg und den üblichen Abstieg kennt auch ohne Jahr jeder, sobald der Berg bestiegen ist (P335).
+kern/Welt/Wetter.cs	286	ANNAHME (FIX-7, Frage): die Hälfte, Sommer sind die drei wärmsten Monate, in den Tropen ist immer Sommer, und in einer Sturmphase regnet es durch. 
+kern/Welt/Wissensregeln.cs	16	AnnahmeSchwer { get; }
+kern/Welt/Wissensregeln.cs	17	AnnahmeGefahr { get; }
+kern/Welt/Wissensregeln.cs	49	AnnahmeSchwer = Zahl(wege.GetProperty("grau_annahme"), "schwer"); AnnahmeGefahr = Zahl(wege.GetProperty("grau_annahme"), "gefahr");
+kern/Kletterer/Anlage.cs	176	Annahme: so oft wie sonst mit 24 bis 26 (Spalte der Tabelle, 43, 29, 14 und 9 %)
+kern/Kletterer/Hochtraeger.cs	24	ANNAHME: Das Alter nennt das Konzept nicht. Genommen ist die Spanne der Leute aus Vorlagen (P334).
+kern/Kletterer/Hochtraeger.cs	37	ANNAHME (FIX-7, Frage): Bhutanische Kletterer kennt das Spiel nicht, auch keine Namen. Dorthin kommen alle Hochträger aus Nepal, so wie die Spitzenleute im ganzen Himalaya
+kern/Kletterer/Hochtraeger.cs	125	ANNAHME: am Roraima, sonst ist jedes Land bekannt Wer aus dieser Saison schon dabei ist, zählt mit
+kern/Kletterer/Teamwahl.cs	10	ANNAHME: Ein "hoher Berg", an dem die Höhe zählt, beginnt bei 7.000 m wie bei Vereinen und Stiftungen. Offene Frage im Bericht S2.
+kern/Kletterer/Teamwahl.cs	30	ANNAHME: Ist das Eis so schwer, dass Felsleute (im Eis Vorlage.Abstand darunter) zu schwach wären, kommen Leute für Eis und Mixed, die beides auf der
+kern/Teams/Andrang.cs	30	ANNAHME: Der Zustieg geht in gerader Linie, mit denselben Zeiten je Kilometer und Höhenmeter wie bei den Etappen
+kern/Teams/Firmen.cs	35	ANNAHME: Zwischen den Jahren der Tabelle wird gerundet, was dazwischenliegt.
+kern/Teams/Firmen.cs	111	ANNAHME, das Konzept nennt nur, dass es an Engstellen Stau gibt. 
+kern/Teams/Gemeinschaft.cs	198	NNAHME: Eng ist jede Kletterstelle, an der beide dieselben Felder brauchen. 
+kern/Teams/Hobbyleute.cs	17	ANNAHME, das Konzept sagt nur, dass die Route zu ihrem Können passt. Der eine Punkt ist der, den man am Seil von oben mehr hat.
+kern/Teams/SpielkernSteine.cs	18	ANNAHME: Eine Ausrede zählt wie etwas Verschwiegenes, das herauskommt. Eine eigene Zahl nennt das Konzept nicht. 
+kern/Teams/SpielkernTeams.cs	87	ANNAHME: Weiter als so viele Meter zu Fuß geht niemand hinüber.
+kern/Teams/SpielkernTeams.cs	152	ANNAHME).
+kern/Teams/Tage.cs	48	ANNAHME: Sie gehen um sieben los, zum Gipfel um Mitternacht.
+kern/Teams/Teamregeln.cs	63	NNAHME, das Konzept nennt nur die Namen). 
+kern/Teams/Teilen.cs	46	ANNAHME: Reicht es nicht für die ganze Gruppe, liegen alle auf dem Boden.
+kern/Entscheiden/Bergtour.cs	247	NNAHME 
+kern/Entscheiden/Bergtour.cs	254	ANNAHME (EICHEN-H): Lange Tage schätzen sie vorsichtiger. Jede Stunde über acht rechnen sie mit Rasten, Suchen und Müdigkeit um drei Zehntel länger
+kern/Entscheiden/BergtourAndere.cs	20	ANNAHME: Dauert das Warten so lange, reden sie danach neu, ob es noch passt.
+kern/Entscheiden/BergtourEntscheiden.cs	104	ANNAHME: zehn Stunden unterwegs sind ein Tag
+kern/Entscheiden/BergtourEntscheiden.cs	119	ANNAHME für Touren über mehrere Tage)
+kern/Entscheiden/BergtourEntscheiden.cs	223	ANNAHME: Kurz am Gipfel bleiben ist eine Viertelstunde, länger als eine Stunde bleibt niemand.
+kern/Entscheiden/BergtourEntscheiden.cs	248	NNAHME: ab weniger als einem Tagesvorrat. Vorher warten sie, auf viel begangenen Bergen findet sie meist die nächste Gruppe
+kern/Entscheiden/BergtourEntscheiden.cs	317	ANNAHME: Nur wenn sie sich darüber nicht einig sind
+kern/Entscheiden/BergtourEreignisse.cs	21	ANNAHME: Auffällig ist es ab einem ganzen Punkt neben seiner Schätzung beim Losgehen.
+kern/Entscheiden/BergtourEreignisse.cs	54	ANNAHME: einmal je Paar und Tour, sonst wären zwei nach einer langen Wand enge Freunde
+kern/Entscheiden/BergtourEreignisse.cs	67	ANNAHME: Deshalb kehrt niemand vor dem Pendel um. Wo es das gibt, führt die Route nicht anders weiter, also pendeln sie, und danach dürfen sie sich auch an Haken hochziehen. 
+kern/Entscheiden/BergtourEreignisse.cs	75	ANNAHME: Gemessen wird an der Grenze für ein normales Ziel (P170). 
+kern/Entscheiden/BergtourEreignisse.cs	88	ANNAHME: Nah heißt auf einem Nachbarfeld. 
+kern/Entscheiden/BergtourEreignisse.cs	142	NNAHME: Jeder kann einem helfen, und es macht, wer Überleben am besten kann und selbst nichts Taubes hat.
+kern/Entscheiden/BergtourEreignisse.cs	150	ANNAHME: Sie graben nur, wenn danach noch mindestens drei Stunden Nacht bleiben. 
+kern/Entscheiden/BergtourEreignisse.cs	160	ANNAHME: Zu sind sie alle, von Dezember bis Februar, im Süden von Juni bis August.
+kern/Entscheiden/BergtourEreignisse.cs	179	ANNAHMEN: Unten droht nichts mehr. Wer nicht mehr selbst gehen kann, wird abgeholt. Wer keine Kraft mehr hat, schläft erst. 
+kern/Entscheiden/BergtourGehen.cs	73	ANNAHME: Danach stehen sie wieder vor derselben Stelle
+kern/Entscheiden/BergtourGehen.cs	89	ANNAHME: Klemmt das Seil beim Abseilen, kostet es eine halbe Stunde, es freizubekommen (P125 nennt nur, dass man noch einmal hinaufklettert oder es abschneidet).
+kern/Entscheiden/BergtourGehen.cs	91	ANNAHME: So viel muss mindestens drohen, damit eine Stelle danach als gefährlich zählt (P54). Das ist die zweite Stufe aus P170.
+kern/Entscheiden/BergtourGehen.cs	262	ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
+kern/Entscheiden/BergtourHelfen.cs	54	ANNAHME: Er hält sie auf, wenn er als Einziger erschöpft ist, denn dann rasten sie seinetwegen. Der Stärkste muss es tragen können.
+kern/Entscheiden/BergtourSchlafen.cs	11	ANNAHMEN: So hoch, dass man sich anpassen muss. So lange Tage bis zum Gipfel und zurück gehen ohne Nacht davor, so lange geht man an einem Tag zum nächsten Platz, so viele Ruhetage und Nächte gönnt man sich höchstens
+kern/Entscheiden/BergtourSchlafen.cs	35	ANNAHME) */ if (AnHuette(st[0].FeldVon)) l.Geher.LastKg += NachtKg; }
+kern/Entscheiden/BergtourSchlafen.cs	38	ANNAHME: höchstens zweimal, der Weg ist derselbe, den sie gerade kamen.
+kern/Entscheiden/BergtourSchlafen.cs	68	ANNAHME: unter einem Tag Vorrat, oder sie essen schon halbe Rationen und auch die reichen nicht, und es sind noch mehr als zehn Stunden. Der Spieler entscheidet das selbst. 
+kern/Entscheiden/BergtourSchlafen.cs	100	ANNAHME: Schlafzeug ist Schlafsack oder Biwaksack, Essen mindestens ein Tagesvorrat. Das Wetter hält, wenn es jetzt nicht schneit, stürmt oder gewittert und die Vorhersage für morgen gut ist. 
+kern/Entscheiden/BergtourSpaehen.cs	34	ANNAHME: Am Ausgangspunkt isst man, was unten liegt, und nicht aus dem Rucksack, und man schläft wie im Basislager einer Expedition. 
+kern/Entscheiden/BergtourZeit.cs	12	ANNAHMEN: So viel Kraft wollen sie am Ende einer Stelle noch haben. So lange rasten sie am Stück, danach schlafen sie gleich. Mehr Nächte rechnet keiner aus
+kern/Entscheiden/BergtourZeit.cs	22	ANNAHME (EICHEN-H): An Wänden, die mehr als einen Tag reines Klettern sind, rechnen sie mit der Hälfte mehr Zeit für Pausen, Stürme und Müdigkeit. Sonst schätzen sie die Nächte zu knapp (Cassin, Eiger)
+kern/Entscheiden/BergtourZeit.cs	55	ANNAHME: wach von 5 bis 22 Uhr.
+kern/Entscheiden/Schnellgang.cs	12	ANNAHME: So viel nimmt mit, wer schnell geht: etwas zu trinken und eine dicke Jacke.
+kern/Entscheiden/Schnellgang.cs	14	ANNAHME: Zu zweit am Seil, zu dritt nur der Rest.
+kern/Entscheiden/Seilpartner.cs	9	ANNAHME: Zwei Projekte sind zwei verschiedene Ziele. Die einzelnen Etappen einer Expedition zählen nicht als Touren. 
+kern/Entscheiden/SpielkernEntscheiden.cs	95	ANNAHME: Rivalen sind Teams, die dasselbe wollen (P285). Die Beziehung Rivale (P130) gibt es noch nicht.
+kern/Entscheiden/SpielkernEntscheiden.cs	107	ANNAHME: Gezählt wird, was man vorher weiß: Die Route oder der Gipfel ist noch nie begangen, noch nie im Winter, ein Achttausender noch nie ohne Flasche oder, wenn sie frei klettern wollen, die Route noch nie frei.
+kern/Entscheiden/SpielkernEntscheiden.cs	133	ANNAHMEN, offene Frage im Bericht S4a: Die Route ist ihnen ein großes Projekt, und es zählen nur eigene Fehler. Steine fallen auf Gute genauso wie auf Schwache, dagegen hilft keine höhere Stufe. 
+kern/Entscheiden/Vorausschau.cs	57	ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig (EICHEN-C, Zahl in entscheiden_am_berg.json). 
+kern/Entscheiden/Vorausschau.cs	64	Annahme).
+kern/Entscheiden/Vorausschau.cs	125	ANNAHME: Ein Platz zählt als sicher, wenn man sich dort über Nacht so viel erholt. Weit oben ohne Zelt ist das nirgends so.
+kern/Entscheiden/Vorausschau.cs	129	ANNAHME: Sicher genug heißt, dass die Nacht allein noch unter dem liegt, was jemand für dieses Ziel in Kauf nimmt (P170). In einer großen Wand nimmt man also einen schlechteren Platz als auf einer normalen Tour. 
+kern/Entscheiden/Vorausschau.cs	217	ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
+kern/Entscheiden/Vorausschau.cs	220	ANNAHME: Ist frei unsicher und mit Haken sicher, nehmen sie Haken auch dann, wenn es bis viermal so lang dauert
+kern/Leiten/Aufbauplaner.cs	54	ANNAHME: Seit EICHEN-B galt überall der kleine Wert, davor überall der große).
+kern/Leiten/Aufbauplaner.cs	56	ANNAHME).
+kern/Leiten/Basislagerregeln.cs	25	ANNAHME: Der Anmarsch der Umgebung steht in keiner Karte.
+kern/Leiten/Basislagerregeln.cs	27	ANNAHME: Wer im Lager arbeitet, ruht den Rest des Tages, so viele Stunden zählen als Rast. Wer ausruht, rastet acht.
+kern/Leiten/Basislagerregeln.cs	29	ANNAHME: So viele Einheiten Medizin je Kopf liegen im Basislager.
+kern/Leiten/Basislagerregeln.cs	32	ANNAHME: Ab so vielen Leuten hat die Expedition Funk, wenn niemand etwas anderes gewählt hat (P176).
+kern/Leiten/Expedition.cs	85	ANNAHME: Wo der Weg hoch oben vorbereitet wird, liegen dafür zusätzliche Flaschen, je Mann und Tag eine zum Arbeiten und eine halbe für die Nacht.
+kern/Leiten/Expedition.cs	161	ANNAHME: ab 95 % seiner Obergrenze.
+kern/Leiten/Expedition.cs	172	ANNAHME: fünf unter voll.
+kern/Leiten/Expedition.cs	209	ANNAHME: Ist die Etappe selbst so hoch wie die Grenze, reicht es, wenn er bis auf 300 m an ihren Anfang angepasst ist, sonst ginge an einem kleinen Berg mit einem einzigen Lager nie jemand los.
+kern/Leiten/Expedition.cs	329	ANNAHME: Einer vorn, der es kann, reicht, die anderen sichern und tragen nach. 
+kern/Leiten/ExpeditionLager.cs	190	ANNAHME: Danach fragt ihn der Leiter eine Woche lang nicht mehr.
+kern/Leiten/ExpeditionMorgen.cs	28	ANNAHME: Wer sich entschieden hat, allein weiterzugehen, bereitet auch den Weg allein vor, so langsam wie zu zweit.
+kern/Leiten/ExpeditionMorgen.cs	30	ANNAHME: Länger als 30 Tage wartet niemand. Wer dann noch oben liegt, gilt als vermisst.
+kern/Leiten/ExpeditionMorgen.cs	127	ANNAHME: die Hälfte von dem, was sie unterwegs höchstens warten (EICHEN-C).
+kern/Leiten/ExpeditionMorgen.cs	191	ANNAHME: Es lohnt sich ab zwei Tagen kürzerem Weg, und dort oben liegt Essen für drei Tage. 
+kern/Leiten/ExpeditionNot.cs	38	ANNAHME: Gesucht wird auf dem Weg zwischen den Lagern, den alle kennen, also zählt der Ort wie „Plan und letzte Meldung bekannt“. 
+kern/Leiten/ExpeditionNot.cs	87	ANNAHME: Im Lager stehen so viele Zelte, wie dort bisher höchstens Leute schliefen, jedes für zwei. 
+kern/Leiten/ExpeditionNot.cs	110	ANNAHME: Es kostet je Zelt eine halbe Stunde Arbeit. Unter 20 Energie oder ab einer mittleren Verletzung geht keiner mehr hinaus. 
+kern/Leiten/ExpeditionNot.cs	127	ANNAHME: Es trifft die zweite Hälfte der Nacht, und jeder wacht für sich auf. 
+kern/Leiten/ExpeditionNot.cs	138	ANNAHME: Gewarnt wird, wo es so gefährlich ist, dass man auch selbst darüber reden würde, also ab 0,3 %.
+kern/Leiten/ExpeditionRollen.cs	13	ANNAHME: Der Leiter behält das Leiten und gibt die Rollen anderen. Hochträger bekommen keine, und die Verbindung gibt es nur, wenn welche dabei sind. 
+kern/Leiten/ExpeditionSpaehen.cs	35	NNAHME: Hat von dort unten schon jemand geschaut und bringt auch eine Erkundungstour nichts mehr, gehen sie trotzdem, denn den Rest sieht man erst beim Hinaufgehen. 
+kern/Leiten/ExpeditionTag.cs	62	ANNAHME: Die paar Kilo stecken in der normalen Last. Aus einem Lager am Berg nehmen sie nur, was dort für die anderen nicht gebraucht wird. 
+kern/Leiten/ExpeditionTag.cs	128	ANNAHME: Schnellere gehen ihr eigenes Tempo und warten zwischendurch, das Warten kostet keine Kraft.
+kern/Leiten/ExpeditionTag.cs	136	ANNAHME: wie beim Sturz vom Firngrat, unten hält oft nichts mehr
+kern/Leiten/ExpeditionTag.cs	159	ANNAHME: In 7 von 10 Fällen ist es für einen derselbe Abgang wie für die anderen, sonst sein eigener, denn ein Abbruch trifft nur eine Bahn und nicht alle sind zur selben Stunde darunter. Wen es erwischt, mit dem erwischt es jeden Begleiter in etwa der Hälfte der Fälle. 
+kern/Leiten/ExpeditionTag.cs	272	ANNAHME: ab 18 Stunden)
+kern/Leiten/ExpeditionTag.cs	318	ANNAHME: Ist der Spieler dabei, geht die Gruppe wie bisher, seine Wahl kommt erst später. 
+kern/Leiten/ExpeditionTag.cs	334	ANNAHME).
+kern/Leiten/ExpeditionTag.cs	336	ANNAHME: Ab einem Fünftel gesparter Zeit lohnt die Mühe.
+kern/Leiten/ExpeditionTag.cs	342	ANNAHME: Die anderen warten nicht auf ihn, sie sind selbst am Ende (EICHEN-C). 
+kern/Leiten/ExpeditionTag.cs	408	ANNAHME: Es passiert mitten in der Nacht, bis zum Morgen sind es fünf Stunden Ihr Lager gibt es nicht mehr: Sie kommen im nächsten darunter unter, das noch steht.
+kern/Leiten/ExpeditionTag.cs	424	ANNAHME: Von den 15 wachen Stunden zählen höchstens so viele wie an einem Ruhetag
+kern/Leiten/ExpeditionUmstand.cs	9	ANNAHME: Neu ist sie nur, bis die Ersten aus dem eigenen Team oben waren, dasselbe gilt für den Rekord.
+kern/Leiten/ExpeditionUmstand.cs	29	ANNAHME: Geklappt hat sie für alle, wenn einer aus dem Team oben war. Geht es noch zu einem kleineren Ziel, entscheidet erst das.
+kern/Leiten/ExpeditionWeg.cs	14	ANNAHME: Gerechnet wird je Kalendertag, wer schon am Vorabend losmüsste, geht um Mitternacht. Hinunter zählt eine Etappe mit gefährlichen Stellen ganz. 
+kern/Leiten/ExpeditionWeg.cs	33	ANNAHME: Eine Aufgabe ist jede Gruppe, die am Weg arbeitet, Lasten trägt oder Seile prüft, dazu Kranke versorgen und Flicken. Gipfelgang, Kranke hinunterbringen und wer in ein Lager umzieht, gehören zum Plan und bleiben nie liegen. 
+kern/Leiten/ExpeditionWeg.cs	64	ANNAHME: Gezählt wird ab 7.500 m, je Gipfelgruppe gehen ab acht Leuten zwei Helfer bis ins letzte Lager mit, und es ist nie weniger, als nach dem Plan in den Lagern liegen soll. 
+kern/Leiten/ExpeditionWeg.cs	74	ANNAHME: Das gilt für jeden, der zum Gipfel soll, wenn der über 7.500 m liegt, und sie liegt im letzten Lager.
+kern/Leiten/ExpeditionWeg.cs	86	ANNAHME: Helfer bekommen nur, was die Gipfelleute für ihren Tag nicht mehr brauchen, je Mann zwei. 
+kern/Leiten/ExpeditionZelt.cs	10	ANNAHME: Die Grenze ist die Höhe, über der niemand mehr zum Anpassen schläft. Stürzt schon ein Ausgeruhter auf dem Stück darüber ohne Seile hin und zurück in einem von 400 Fällen, bereiten sie auch das noch mit Seilen vor. Das erste Lager steht immer. 
+kern/Leiten/ExpeditionZelt.cs	13	ANNAHME).
+kern/Leiten/ExpeditionZelt.cs	48	ANNAHME: Es dauert so viele Arbeitstage wie der Weg zu einem Lager, und ein Arbeitstag hat sechs Stunden. 
+kern/Leiten/Expeditionskarte.cs	68	ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nur zu einem Teil: Beim Umhängen und beim Abseilen stürzen Leute auch am Fixseil. Wo keine hängen, zählt er ganz Hinauf und hinunter zählt getrennt, denn wer nur hinaufzieht, ist auch nur einmal darunter (EICHEN-C)
+kern/Leiten/Expeditionskarte.cs	74	NNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
+kern/Leiten/Expeditionskarte.cs	124	ANNAHME: Das zählt ab 25 Grad. Ausgeruht passiert es fast nie, erschöpft oft, das rechnet die Expedition für jeden dazu (EICHEN-C). 
+kern/Leiten/Expeditionskarte.cs	127	ANNAHME: Wer Seile legt, setzt Bohrhaken, wo es kaum Risse gibt, denn dafür haben sie mehrere Tage Zeit (P70).
+kern/Leiten/Expeditionskarte.cs	140	ANNAHME: Das gilt für eine Etappe, auf der Eisschlag, Lawinen und Steine hinauf zusammen 0,02 % ausmachen (vor EICHEN-B 0,3 %, vor EICHEN-C 0,15 %, seither ist weniger Eis und Schnee unterwegs, und der Khumbu-Eisbruch soll weiter dazugehören). Dahinter liegt, was weniger als ein Zehntel davon beiträgt. 
+kern/Leiten/Expeditionskarte.cs	200	ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).
+kern/Leiten/Expeditionskarte.cs	241	ANNAHME: der beste von vier guten Tagen in Woche 4 bis 7)
+kern/Leiten/Expeditionsplaner.cs	59	NNAHME).
+kern/Leiten/Expeditionsplaner.cs	71	ANNAHME: bis sechs Leute)
+kern/Leiten/Marsch.cs	110	ANNAHME: Der Weg steigt gleichmäßig, Täler dazwischen kennt die Liste der Wege nicht.
+kern/Leiten/Marsch.cs	126	ANNAHME: Gut angepasst heißt, dass alle schon so hoch angepasst sind, wie sie gerade schlafen
+kern/Leiten/Marsch.cs	193	ANNAHME: Sie gehen am Seil, gehaltene Stürze gehen aus wie mit dem Seil dieses Jahres.
+kern/Leiten/Marsch.cs	199	ANNAHME: Gibt es Träger, geht einer von ihnen mit, sonst einer aus der Gruppe.
+kern/Leiten/Marsch.cs	217	ANNAHME: Wer nachkommt, geht unter 4.000 m anderthalb Etappen am Tag, denn er trägt wenig und kennt den Weg der Gruppe.
+kern/Leiten/Marschregeln.cs	69	ANNAHME: Es ist eine, wenn es anderthalbmal so oft regnet wie im Jahresmittel und an mehr als der Hälfte der schlechten Tage. Im Himalaya kommen damit Juni bis September heraus, in Karakorum und Alpen nichts. 
+kern/Leiten/SpielkernExpedition.cs	34	ANNAHME: Der Rest ist halb solide, halb einfach. 
+kern/Leiten/SpielkernExpedition.cs	59	ANNAHME: Für das Tal weiter draußen gibt es kein eigenes.
+kern/Leiten/SpielkernExpedition.cs	81	ANNAHME: Liegen bleibt, was sie auf dem Heimweg selbst nicht essen */ BeendeExpedition(Math.Max(0, essen - leute.Length * (gehen + warten + 1))); return Marsch = Neu(weg, leute, leiter, heute, gehen, traeger, essen, true, warten, 0, tiere, reiten);
+kern/Leiten/SpielkernHeimweg.cs	21	NNAHME: Höchstens 30 Tage lang.
+kern/Leiten/SpielkernHeimweg.cs	28	ANNAHME: Der Weg fällt bis zum ersten Dorf um 300 m je Gehtag, in der Antarktis gibt es keines. 
+kern/Leiten/SpielkernLeiten.cs	51	ANNAHME: Gibt es für ihn keinen Weg mit Schlafplätzen, etwa weil er durch einen Eisbruch den ganzen Tag brauchte, zählt der Nächstschnellere, und er selbst trägt nur, so weit er kommt Lager 1 steht so, dass jeder Träger mit Last an einem Tag hin und zurück kommt. Ohne Hochträger tragen alle
+kern/Leiten/SpielkernLeiten.cs	73	ANNAHME)
+kern/Leiten/SpielkernLeiten.cs	151	ANNAHME: Mit Karte lohnt es ab einer Stufe weniger, ohne ab einem Drittel weniger Gefahr 
+kern/Leiten/SpielkernLeiten.cs	197	ANNAHME: Aus dem Lager nehmen sie je Kopf eine Einheit Medizin mit, der Rest kommt zurück
+kern/Leiten/SpielkernLeiten.cs	208	ANNAHME: Wie in der groben Rechnung zählt dort die Arbeit und nicht das freie Klettern (P98, P117), und sie dauert so lange, dass der Tag so lang wird, wie es beim Einteilen heißt. Verteilt wird sie auf die neuen Kletterstellen. 
+kern/Leiten/SpielkernLeiten.cs	216	ANNAHME: Dauern Hinweg und Rückweg am Gipfeltag länger, planen sie im steilen Fels mit Nächten in der Wand.
+kern/Leiten/SpielkernSpaehen.cs	33	ANNAHME: Die Erkundung der anderen kostet Tage, wird aber nicht Feld für Feld gerechnet, denn es sind nur leichte Wege. 
+kern/Leiten/SpielkernSpaehen.cs	53	ANNAHME: Lebensgefährlich nennt er, was er selbst für eine große Gefahr hält
+kern/Leiten/SpielkernUmstand.cs	23	ANNAHME: Was anderswo auf der Welt früher als in echt geschafft wird, erfährt die Szene erst mit der Karriere, bis dahin gelten dort die echten Jahre. 
+kern/Leiten/SpielkernUmstand.cs	49	ANNAHME: Steht nirgends, was das eigene Team will, will es bei einem Rekord als Erstes hinauf und sonst nur hinauf.
+kern/Leiten/SpielkernUmstand.cs	57	ANNAHME: Gerechnet wird in ganzen Etappen, also zählt, wen man vom Lager unten oder oben sieht. In Rufweite zählt er auch bei Nebel.
+kern/Leiten/Tragtiere.cs	18	ANNAHME: So viel kommt je Kletterer ins Basislager. Es sind die 500 M für Träger je Kopf, die im Konzept als Startwert stehen.
+kern/Leiten/Zusammenhalt.cs	11	ANNAHME (Nachtrag S4e, Punkt 7): an so vielen Tagen einer Woche im selben Trupp.
+kern/Notfall/BergtourNotfall.cs	56	ANNAHME: Wer festsitzt, versucht es jeden Morgen noch einmal
+kern/Notfall/BergtourNotfall.cs	69	ANNAHME: nur bis 6.000 m und wo zum Hinunterkommen niemand schwerer als Wert 4 klettern muss, bei schlechtem Wetter kommt ein Fünftel davon. 
+kern/Notfall/BergtourNotfall.cs	173	ANNAHME: Wer anruft, kommt immer durch.
+kern/Notfall/BergtourNotfall.cs	175	ANNAHME: Eine Hütte höchstens 300 m neben dem Weg zählt, denn dorthin läuft man die paar Minuten. Eine Biwakschachtel und der Winterraum haben keinen Wirt, also auch kein Telefon.
+kern/Notfall/BergtourNotfall.cs	213	ANNAHME: am selben Tag heißt so schnell wie eine Bergrettung
+kern/Notfall/BergtourNotfall.cs	261	ANNAHME: zwei Leute je Flug, ein Flug dauert eine halbe Stunde
+kern/Notfall/BergtourNotfall.cs	280	ANNAHME: P151 nennt nur die Summe der Punkte.
+kern/Notfall/BergtourNotfall.cs	293	ANNAHME, das Konzept sagt nur, dass der Trupp hochsteigt: So holten Bergretter Leute aus großen Wänden. Abgelassen wird mit 150 m je Stunde. 
+kern/Notfall/BergtourSuche.cs	12	ANNAHME: Verabredet wird der Abend des Tages, an dem sie nach ihrem Plan mit der üblichen Reserve (P68) unten sind. 
+kern/Notfall/BergtourSuche.cs	103	NNAHME: Ein kleiner Umweg zählt nicht, solange man sie vom angesagten Weg aus rufen hört. Heute heißt in den letzten 24 Stunden. Gar nichts weiß man nie, denn im Spiel geht niemand los, ohne zu sagen, wohin. 
+kern/Notfall/BergtourSuche.cs	118	ANNAHME, das Konzept regelt es nicht: nur wenn genug da sind, alle mitmachen und es für niemanden gefährlicher ist als eine normale Tour, und nicht über 7.000 m. Sonst bleibt er liegen. 
+kern/Notfall/BergtourSuche.cs	160	ANNAHME: Wo eine Bergrettung oder ein schneller Hubschrauber da ist, holt sie auch die Toten, die man erreicht
+kern/Notfall/Expeditionsnot.cs	21	ANNAHME: Wer müde (unter 45), krank oder mittel verletzt ist, wird nicht gefragt. Sie gehen im Hellen los und höchstens zehn Stunden am Tag.
+kern/Notfall/Expeditionsnot.cs	86	ANNAHME: Dazwischen zählen sie noch zum oberen Lager
+kern/Notfall/Heimweg.cs	73	ANNAHME: ab Überleben 5 wie eine Windmauer, sonst ohne Schutz
+kern/Notfall/Notfallregeln.cs	48	ANNAHME: P151 sagt nur "am selben Tag".
+kern/Notfall/Notfallregeln.cs	55	ANNAHME: Flacher als das muss es sein, damit ein Hubschrauber landen kann.
+kern/Notfall/Notfallregeln.cs	57	ANNAHME: Ab hier wird im Schnee gezogen statt getragen.
+kern/Notfall/Notfallregeln.cs	59	ANNAHME: So weit hört oder sieht man einander.
+kern/Notfall/Notfallregeln.cs	61	ANNAHME: Mit weniger Energie hilft keiner mehr beim Tragen (P72 sagt nur "genug").
+kern/Notfall/Notfallregeln.cs	68	ANNAHME: Höher oben bleibt ein Toter liegen.
+kern/Notfall/Notfallregeln.cs	76	annahmen"); SchnellStunden = Spanne(a, "schnell_stunden"); LandenBisGrad = Z(a, "landen_bis_grad"); SchneehangAbGrad = Z(a, "schneehang_ab_grad"); RufweiteM = Z(a, "rufweite_m"); HelferEnergieAb = Z(a, "helfer_energie_ab"); SuchrundeStunden = Z(a, "suchrunde_stunden"); RundenAmTag = (int)Z(a, "runden_am_tag"); ToterHoechstensM =
+kern/Notfall/Notfallregeln.cs	111	ANNAHME: Regen und Gewitter zählen wie Schneefall.
+kern/Notfall/Notfallregeln.cs	117	ANNAHME: Muss man ihn ein Stück hinaufbringen, dauert es gleich lang.</param> <param name="sonstStunden">So lange brauchen sie hier ohne ihn.</param>
+kern/Notfall/Notfallregeln.cs	127	ANNAHME: Unter 25 Grad wird getragen, darüber in Schnee und auf dem Gletscher gezogen und im Fels abgelassen.
+kern/Notfall/Notlage.cs	87	NNAHME: Ja, überall wo es eine Rettung gibt.
+kern/Notfall/SpielkernNotfall.cs	55	ANNAHME: Sie haben zwei Tage gepackt und gehen eine Etappe am Tag. Auf den Tag genau gerechnet wird es nicht, die Trauer endet beim Abrechnen. 
+kern/Notfall/Verschollene.cs	95	ANNAHME: Hinter dem Nachbarfeld ist immer Gelände dazwischen, und auf demselben Feld geht man im Schnitt ein Viertel der Breite an ihm vorbei. 
+kern/Koerper/Abzuege.cs	99	ANNAHME: Lange steile Wände und kleine Tritte sind Fels und Eis ab Wert 5, dieselbe Grenze wie bei verlorenen Zehen und Fingern (P121)
+kern/Koerper/Abzuege.cs	149	Annahme: wenn er dabei mindestens mittel auskühlt.
+kern/Koerper/Hoehe.cs	77	ANNAHME: Vorsichtshalber plant er für einen, der die Höhe etwas schlechter verträgt als üblich
+kern/Koerper/Hoehe.cs	156	ANNAHME)
+kern/Koerper/Koerperregeln.cs	245	Annahme: Eine Stunde kostet so viel wie eine Stunde auf gutem Weg, und man bewegt sich dabei. 
+kern/Koerper/Naesse.cs	26	Annahme: draußen ohne Frost und ohne Sonne, also bei Wolken oder in der Nacht, geht es so langsam wie im Zelt
+kern/Koerper/Naesse.cs	32	Annahme). 
+kern/Koerper/Verletzungen.cs	68	ANNAHME: Ein Fluss wirft einen gegen Steine wie ein Sturz, Bisse und Hiebe sind offene Wunden (S8.1b)
