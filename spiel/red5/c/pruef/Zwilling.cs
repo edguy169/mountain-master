@@ -31,11 +31,10 @@ public sealed class Zwilling : IDisposable
     }
     public void Klick(string art, params (string, JsonNode)[] daten)
     {
-        var d = new JsonObject(); foreach (var (k, v) in daten) d[k] = v; string von = Hier; Klicks++; Weg = Weg.Length > 4000 ? Weg[^3000..] : Weg; Weg += $" {von}/{art}{(d.Count > 0 ? d.ToJsonString() : "")}"; _einTag = art == "vorspulen" && d["wie"]!.GetValue<string>() == "tag" && Kern is { Lagerszenen: { } sz, Expedition: { } ex } ? ex.Leute.First(m => m.Nummer == sz.Erzaehler.Spieler).Wo : -1; var uhr = Stopwatch.StartNew(); var a = _s.Sende(von, art, d); double t = uhr.Elapsed.TotalSeconds;
+        var d = new JsonObject(); foreach (var (k, v) in daten) d[k] = v; string von = Hier; Klicks++; if (Environment.GetEnvironmentVariable("ZW_SPUR") is not null) Console.WriteLine($"  {Klicks} {von}/{art} {d.ToJsonString()}"); if (Klicks > 4000) throw new PruefungFehlt("nach 4000 Klicks noch nicht am Ende, zuletzt " + Weg[^Math.Min(300, Weg.Length)..]); Weg = Weg.Length > 4000 ? Weg[^3000..] : Weg; Weg += $" {von}/{art}{(d.Count > 0 ? d.ToJsonString() : "")}"; _einTag = art == "vorspulen" && d["wie"]!.GetValue<string>() == "tag" && Kern is { Lagerszenen: { } sz, Expedition: { } ex } ? ex.Leute.First(m => m.Nummer == sz.Erzaehler.Spieler).Wo : -1; var uhr = Stopwatch.StartNew(); var a = _s.Sende(von, art, d); double t = uhr.Elapsed.TotalSeconds;
         var zeige = _s.Antworten.Where(x => x["art"]!.GetValue<string>() == "zeige").Select(x => x["daten"]!.AsObject()).ToList(); foreach (var z in zeige) { if (z["ueber"]!.GetValue<bool>()) Drueber = z["seite"]!.GetValue<string>(); else { Seite = z["seite"]!.GetValue<string>(); Drueber = null; } }
         if (t > .7) _aus?.WriteLine($"    LANG {t:0.00} s {von}/{art}{d.ToJsonString()}"); bool szene = von is Seitennamen.AmBerg or Seitennamen.Frage || von == Seitennamen.Expedition || art is "los" or "laden"; if (szene) { if (t > LaengsteSzene) (LaengsteSzene, LaengsteWas) = (t, von + "/" + art + d.ToJsonString()); } else if (t > LaengsterKlick) (LaengsterKlick, LaengsterWas) = (t, von + "/" + art);
         if (zeige.Count > 0) Hole(); else if (a.Count > 0) { Werte = a; Pruefe(); }
-        for (int w = 0; w < 100 && Werte["laedt"] is { } lz && lz.GetValue<bool>(); w++) { Thread.Sleep(100); Hole(); }
         if (!_imLaden) { Spur.Add((von + "/" + art + d.ToJsonString(), Hier + " " + Werte.ToJsonString(), System.Text.Json.JsonSerializer.Serialize(Kern.Speicherstand()), "")); bool jetzt = _l.Next(9) == 0; if (jetzt && _laden && Kannladen()) { _imLaden = true; try { Lade(); } finally { _imLaden = false; } } }
     }
 
@@ -47,7 +46,6 @@ public sealed class Zwilling : IDisposable
         if (!_imLaden) return;
         if (Environment.GetEnvironmentVariable("ZW_EREIGNISSE") is not null) Console.WriteLine($"    speichern nach Klick {Spur.Count} ({Spur[^1].Klick}) auf {Hier}, Expedition {Kern.Expedition is not null}, Tour {Kern.Bergtour is not null}, Szenen {Kern.Szenen is not null}, Tagebuch {Kern.Szenen?.Tagebuch.Count}, Tourereignisse [{(Kern.Bergtour is null ? "" : string.Join(",", Kern.Bergtour.Ereignisse.Select(e => e.Kennung)))}]");
         string vorher = Werte.ToJsonString(), seite = Hier, wurf = string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (Kern.Werte.IstAbenteuer) Ist.Gleich(wurf, string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos, "das Laden würfelt nicht");
-        for (int w = 0; w < 100 && Werte["laedt"] is { } lz && lz.GetValue<bool>(); w++) { Thread.Sleep(100); Hole(); }
         string nachher = Werte.ToJsonString(); if (seite != Hier) Anders.Add($"nach Klick {Spur.Count} ({Spur[^1].Klick}): Seite {seite} wird zu {Hier}"); else if (vorher != nachher) Anders.Add($"nach Klick {Spur.Count} ({Spur[^1].Klick}) Anzeige auf {seite}: {Vergleich.Json(vorher, nachher)}");
         string st = System.Text.Json.JsonSerializer.Serialize(Kern.Speicherstand()); if (Vergleich.Stand(st) != Vergleich.Stand(Spur[^1].Stand)) Anders.Add($"nach Klick {Spur.Count} ({Spur[^1].Klick}) Spielstand: {Vergleich.Json(Vergleich.Stand(Spur[^1].Stand), Vergleich.Stand(st))}");
     }
@@ -57,14 +55,17 @@ public sealed class Zwilling : IDisposable
     private JsonArray L(string n) => Werte[n]!.AsArray();
 
     /// <summary>Eine ganze Tour vom Start bis zum Bericht.</summary>
+    public Action Aufbau; public System.Text.Json.Nodes.JsonObject Zustand => System.Text.Json.Nodes.JsonNode.Parse(System.Text.Json.JsonSerializer.Serialize(Kern.Speicherstand()))["stand"]["werte"]["vorher"].AsObject(); public string Seitenname => Hier;
     public void Spiele(int? gebiet = null, string? karte = null)
     {
         Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "Single climb"); void Pfeil(string z, int n = 1) { for (int i = 0; i < n; i++) Klick("zeile_aendern", ("zeile", z), ("richtung", 1)); }
+        if (Aufbau is not null) Aufbau(); else {
         if (Zufall(4) > 0) Klick("wuerfeln"); if (gebiet is { } g) while (Kern.Werte.Berg3D!.Gegend != Gebiete[g]) Pfeil("gebiet"); if (karte is not null) { Klick("gegend"); Klick("nehmen", ("gegend", karte), ("berg", "")); Ist.Gleich(karte, Kern.Werte.Berg3D!.Gegend, "die gewählte Gegend"); } if (Zufall(3) == 0) Pfeil("berg", Zufall(4)); if (Zufall(2) == 0) Pfeil("route", Zufall(6)); Pfeil("stil", Zufall(6)); if (Zufall(3) == 0) Pfeil("frei"); if (L("zeilen").Any(z => z!["id"]!.GetValue<string>() == "flaschen") && Zufall(2) == 0) Pfeil("flaschen"); if (Zufall(2) == 0) Pfeil("tod");
         Klick("weiter"); if (Zufall(3) > 0) Klick("team_wuerfeln"); else if (Zufall(2) == 0) Klick("aus_vorlage"); if (Zufall(3) == 0) { Klick("neu"); while (Seite != Seitennamen.Team) { if (Zufall(2) == 0) Klick("wuerfeln"); if (!Werte["kann_weiter"]!.GetValue<bool>()) Klick("wuerfeln"); Klick("weiter"); } }
         if (Zufall(4) == 0) { Klick("team_dazu"); Klick("team_wuerfeln"); if (Zufall(2) == 0) Klick("zeile_aendern", ("zeile", "route"), ("richtung", 1)); }
-        Klick("weiter"); Ist.Gleich(Seitennamen.Packliste, Seite, "Packliste"); if (Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); _aus?.WriteLine($"  {Kern.Werte.Ziel()["titel"]}, {Kern.Werte.Ziel()["zeit"]}, {string.Join(", ", Kern.Werte.Ziel()["zeilen"]!.AsArray().Skip(5).Select(z => z!["wert"]))}, {L("spalten").Count - 1} Leute");
-        Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
+        }
+        Klick("weiter"); if (Seite == Seitennamen.Packliste) { if (Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); Klick("los"); }
+        if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
         while (Hier != Seitennamen.Bericht)
         {
             Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(60) == 0) Lade();

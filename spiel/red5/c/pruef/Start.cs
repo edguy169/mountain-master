@@ -10,5 +10,7 @@ switch (arg.Count > 0 ? arg[0] : "")
     case "zwilling": Red5.ZwillingLauf.Lauf(ab, zahl, arg.Contains("--abenteuer"), Opt("--gebiet"), arg.Contains("--ohne")); break;
     case "teilen": Red5.Teilen.Lauf(ab, zahl, arg.Contains("--alles")); break;
     case "wechsel": Red5.Wechsel.Lauf(ab, zahl); break;
+    case "kombi": Red5.Kombi.Lauf(ab, zahl); break;
+    case "stil": Red5.StilProbe.Lauf(ab, zahl); break;
     default: Console.WriteLine("Befehle: summen"); break;
 }

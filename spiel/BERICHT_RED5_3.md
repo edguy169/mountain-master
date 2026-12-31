@@ -1,4 +1,4 @@
-# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 1
+# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 2
 
 Stand des Spiels: 6e7076e. Geprüft: Touren, Expeditionen, Abenteuer. Karriere und Kindheit nicht.
 Alle Läufe mit eigenen Skripten in `spiel/red5/c/`. Bauen und starten:
@@ -68,6 +68,25 @@ Gegenprobe `zwilling --ab 10 --zahl 30 --ohne` (zweimal ohne Laden): 0 Unterschi
 
 **Vorschlag.** Offene Meldungen mitspeichern.
 
+### F5  Art 3, Schwere B: Einmal durch die Stile blättern löscht die zusammengestellte Gruppe
+
+**Was der Spieler erlebt.** Er stellt eine Gruppe zusammen, geht zurück zum Ziel und drückt beim Stil den Pfeil nach rechts.
+Sobald er nur vorbeikommt an „Allein", sind alle Begleiter gelöscht, auch selbst erstellte. Kommt er an „ohne Seil" vorbei,
+bleibt außerdem „frei" eingeschaltet. Beim Ankommen auf einem anderen Stil ist nichts davon zurück.
+
+**Nachstellen.** `stil --ab 1 --zahl 10` (Everest und Matterhorn): 5 Leute, Alpinstil, frei aus, dann den Stil einmal durchblättern.
+20 von 20 Proben: Gruppe danach 1 statt 5, „frei" an statt aus.
+
+**Erwartet.** Erst wer mit „Allein" losgeht, ist allein; wer nur durchblättert, behält Gruppe und Einstellungen.
+**Bekommen.** Gruppe weg, „frei" an.
+
+**Ursache.** `kern/Seiten/Spiel/SpielwerteZiel.cs`, `SetzeStil`: entfernt die Leute schon beim Anzeigen des Stils und setzt `Frei`, ohne es zurückzunehmen.
+
+**Wo noch.** Gleicher Weg schaltet Flaschen aus (bei Stilen ohne Träger) und verstellt die Zahl der Hochträger.
+In der Karriere nimmt `SpielwerteEigene.cs` das „frei" wieder zurück, hier nicht.
+
+**Vorschlag.** Gruppe, „frei", Flaschen und Träger erst beim Weitergehen an den Stil anpassen; die Wahl des Spielers bleibt gespeichert.
+
 ### F4  Art 28, Schwere C: In Abenteuern verschiebt sich nach dem Laden die Woche für das Zusammenwachsen
 
 **Was der Spieler erlebt.** Kaum etwas; wann zwei Leute durch gemeinsames Gehen vertrauter werden, kann um einen Tag anders fallen.
@@ -79,6 +98,22 @@ Gegenprobe `zwilling --ab 10 --zahl 30 --ohne` (zweimal ohne Laden): 0 Unterschi
 
 **Wo noch.** Dieselbe Klasse läuft in Expeditionen. **Vorschlag.** Die Woche mitspeichern, sobald sie gesetzt ist.
 
+### F6  Art 15, Schwere C: 21 Nebengipfel haben dieselbe Kennung wie ein anderer
+
+**Was der Spieler erlebt.** In den Läufen nichts. Von zwei verschiedenen Gipfeln gleicher Höhe zählt für die Liste der Namen nur der erste.
+
+**Nachstellen.** In `daten/massivliste.json` alle `ziele`-Kennungen zählen: 21 kommen zweimal vor, z. B. `NEBEN_1_1_PUNKT_5_625_5625_M_5625`
+(zwei Punkte mit verschiedener Lage). Alle haben 0 Routen.
+
+**Erwartet.** Jede Kennung einmal. **Bekommen.** 21 doppelt.
+
+**Ursache.** Die Kennung wird aus Gebiet, Name und Höhe gebildet; zwei unbenannte Punkte gleicher Höhe fallen zusammen.
+
+**Wo noch.** In den Karten: 9073 Routenkennungen, innerhalb einer Karte keine doppelt, 6 gibt es in je zwei Karten
+(Mitre Peak, Mount Russell, Mount Baker, je zwei Berge gleichen Namens).
+
+**Vorschlag.** Die Lage in die Kennung aufnehmen oder durchnummerieren.
+
 ## Liste der Übergänge (Punkt 1)
 
 | Übergang | Muss mitwandern | Stand |
@@ -86,6 +121,7 @@ Gegenprobe `zwilling --ab 10 --zahl 30 --ohne` (zweimal ohne Laden): 0 Unterschi
 | Gruppe geteilt | Leute, Ort, Führer, Seil, Zelt, Medizin, Funk, Etappenziel | **F1** |
 | Last nicht angekommen, Depot | Essen, Flaschen, Material | **F2** |
 | Speichern und Laden | alles, auch offene Meldungen | **F3, F4** |
+| Stil gewechselt vor dem Start | Gruppe, „frei", Flaschen, Träger | **F5** |
 | Leiter oder Führer stirbt (Expedition) | Rolle, Rat, Gipfeleintrag | 120 Expeditionen, 360 Tote, 70 mal der Leiter: kein toter Leiter im Amt, kein Toter in zwei Gruppen, am fremden Seil oder als Führer am Gipfel |
 | Lager nicht mehr da | Leute, Essen, Flaschen, Material | 40 Expeditionen: niemand wohnt in einem Lager, das nicht steht |
 | Route gewechselt | Seile, Lager, Last, Wissen | noch offen |
@@ -97,8 +133,16 @@ Gegenprobe `zwilling --ab 10 --zahl 30 --ohne` (zweimal ohne Laden): 0 Unterschi
 
 | Art | Gefunden | Versucht |
 |---|---|---|
-| 3 | F1, F2 | 379 Etappen abwärts, 10 erzwungene Trennungen, 120 Expeditionen mit 360 Toten |
-| 4 | noch offen | |
+| 3 | F1, F2, F5 | 379 Etappen abwärts, 10 erzwungene Trennungen, 120 Expeditionen mit 360 Toten, 20 Stilproben |
+| 4 | nichts abgestürzt (Fund F5 beim Aufbau der Spiele) | 154 ganze Touren über die Klicks, `kombi --ab 0 --zahl 150` plus 4 gezielte; jedes mögliche Paar kam vor |
 | 14 | 1 Verdacht (Depot) | noch offen |
-| 15 | F2 | 160 Expeditionen, Essen, Flaschen, Medizin: nie mehr geworden; doppelte Kennungen noch offen |
+| 15 | F2, F6 | 160 Expeditionen, Essen, Flaschen, Medizin: nie mehr geworden; Kennungen in massivliste und allen Karten gezählt |
 | 28 | F3, F4 | 30 Kletter-Touren und 120 Abenteuer je mit und ohne Laden |
+
+## Kombinationen (Punkt 4)
+
+Gewählt über die Klicks des Spielers: Gegend (8), Stil (6), frei, Flaschen, Hochträger, Monat (4), Jahr (3), Route, Leute (1, 2, 5, 10), zweites Team, endgültiger Tod.
+154 Spiele bis zum Bericht, 0 Abstürze, keines hing. Nicht möglich und deshalb nicht gespielt:
+Träger und Flaschen mit Träger außerhalb von Everest, K2 und Cordillera Blanca (dort gibt es keine), Träger und Flaschen bei Selbstständig, Alpinstil und Allein,
+mehr als eine Person bei Allein, „ohne Seil" ohne „frei". Die Saat der vier Zusatzspiele steht nicht im Plan; Befehl:
+`KOMBI_EXTRA="gegend=massiv_07_matterhorn,stil=3,leute=5" ... kombi`.
