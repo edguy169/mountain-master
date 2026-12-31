@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
     public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
     /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
     private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
-    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
+    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? p.GleichWie.Length > 0 && Routenname(p.GleichWie) is { } gleich ? gleich : T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
     private string Zielname => OhneRoute ? T("seite.route_erst_ansehen") : _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielroute is { } r ? Routenname(r.Id)! : "";
     /// <summary>Welche Wand oder Linie geplant ist, für den Titel über Bild und Bericht.</summary>
     private string Titel => OhneRoute ? Bergname(Berg) : T("seite.spiel_berg_route", ("berg", Bergname(Berg)), ("route", Zielname));

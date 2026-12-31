@@ -52,7 +52,16 @@ public sealed partial class Bergansicht
         double hoch = 0;
         for (int i = 1; i < l.Anzahl; i++) hoch += Math.Max(0, G.Z[l.Felder[i]] - G.Z[l.Felder[i - 1]]);
         var p = new Planlinie { Route = l.Route?.Id ?? "", Name = l.Route is null ? "" : l.Route.Name, Felder = l.Route is null ? l.Felder.ToArray() : Array.Empty<int>(), Ergaenzt = l.Route is null ? Enumerable.Range(0, l.Anzahl).Where(l.Ergaenzt).ToArray() : Array.Empty<int>(), Gegend = q.Gegend, Ziel = q.Ziel, Hoehenmeter = hoch };
+        if (l.Route is null) p.GleichWie = Gleiche(q, l)?.Id ?? "";
         return p;
+    }
+
+    /// <summary>Die bekannte Route, die dort endet, wo die Linie endet, und bei der in beide Richtungen weniger als 30 % der Kletterfelder anders sind (P136). Passen mehrere, die ähnlichste.</summary>
+    private Route? Gleiche(Bergfrage q, Linie l)
+    {
+        if (l.Anzahl < 2) return null; var z = Neuheit.Zaehlt(G, l.Felder); double ab = Planer.Regeln.NeuAb;
+        return Routen(q).Where(r => r.Felder[^1] == l.Felder[^1]).Select(r => (r, a: Neuheit.Neu(z, r.Felder.ToHashSet()), b: Neuheit.Neu(Neuheit.Zaehlt(G, r.Felder), l.Felder.ToHashSet())))
+            .Where(x => x.a < ab && x.b < ab).OrderBy(x => x.a + x.b).Select(x => x.r).FirstOrDefault();
     }
 
     private bool Gehoert(Bergfrage q, Planlinie p) => p.Gegend == q.Gegend && p.Ziel == q.Ziel && p.Felder.All(f => f >= 0 && f < G.N);
@@ -115,6 +124,7 @@ public sealed partial class Bergansicht
     /// <summary>Eigene Linien heißen nach ihrer Höhe, dazu steht, ob etwas unbekannt ist.</summary>
     private string Linienname(Bergfrage q, Planlinie p)
     {
+        if (p.GleichWie.Length > 0 && G.Route(p.GleichWie) is { } r) return Routenname(r.Id, r.Name);
         int n = Aus(p).Unbekannte(Karte(q));
         return T(n > 0 ? "seite.feld_linie_unbekannt" : "seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter)));
     }

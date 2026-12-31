@@ -47,6 +47,8 @@ public sealed class Planlinie
     public string Name { get; set; } = "";
     /// <summary>Diese Route der Karte ist es, nur geht die Linie an den Pendeln außen herum, damit alles frei geklettert ist. Sonst leer.</summary>
     public string Umgeht { get; set; } = "";
+    /// <summary>Gezeichnet, aber über dieselben Felder wie diese Route (P136): Dann ist sie keine neue und heißt wie sie. Sonst leer.</summary>
+    public string GleichWie { get; set; } = "";
     /// <summary>Höhenmeter, damit man eigene Linien auseinanderhält.</summary>
     public double Hoehenmeter { get; set; }
 
