@@ -84,4 +84,20 @@ public static class NewsTests
         foreach (string f in new[] { "buch", "film" }) for (int i = 1; i <= 6; i++) Ist.Wahr(en.ContainsKey($"karriere_ruhm.{f}_titel_{i}"), f + i);
         foreach (var n in Ruhmregeln.Neuerungen(kern.Daten!).SelectMany(g => g)) { Ist.Wahr(en.ContainsKey(n.Text), n.Text); if (n.Land.Length > 0) Ist.Wahr(en.ContainsKey(Ruhmtexte.Land(n.Land)[1..]), n.Land); }
     }
+
+    /// <summary>Bücher und Filme eines Monats stehen in einer Zeile, ein Bestseller hat seine eigene. Das gilt auch für das Buch des Spielers.</summary>
+    [Pruefung]
+    public static void Neue_Buecher_und_Filme_eines_Monats_stehen_in_einer_Zeile()
+    {
+        string[] Zeilen(Ruhmprobe p, params (string Was, int Wer, string Ziel)[] werke)
+        {
+            foreach (var (was, wer, ziel) in werke) Fix11.Innen.Tue(p.K, p.R, "Melden", Newsart.Buch, Ruhmtexte.Von("karriere_ruhm.news_" + was, ("wer", p.K.Bestand[wer].Name), ("ziel", ziel)), ziel, new[] { wer }, 50000.0, true); int n = p.R.Zeitung.Count; var d = p.K.Heute.AddMonths(2); Bis(p, d.Year, d.Month, 2); return p.R.Zeitung.Skip(n).SelectMany(a => a.Meldungen).Where(m => m.Text.Schluessel.Contains("_buch", StringComparison.Ordinal) || m.Text.Schluessel.Contains("_film", StringComparison.Ordinal) || m.Text.Schluessel.Contains("news_neue_", StringComparison.Ordinal)).Select(m => m.Text.Schluessel[(m.Text.Schluessel.IndexOf('.') + 1)..] + ":" + Satz(p, m.Text)).ToArray();
+        }
+        var p = Ruhmprobe.Neu(spieler: true); int ich = p.K.Spieler; var l = p.K.Bestand.Lebende.Where(m => m.Nummer != ich && m.Art == Personenart.Kletterer).Select(m => m.Nummer).Take(4).ToArray();
+        var z = Zeilen(p, ("buch", l[0], Ruhmprobe.Everest), ("buch", ich, Ruhmprobe.K2), ("film", l[1], Ruhmprobe.Lhotse), ("buch_bestseller", l[2], Ruhmprobe.Shisha)); foreach (string x in z) Console.WriteLine("  " + x);
+        Ist.Gleich(2, z.Length, "eine Zeile für alle und eine für den Bestseller"); string zusammen = z.Single(x => x.StartsWith("news_neue_buecher_filme:", StringComparison.Ordinal)); foreach (int wer in new[] { l[0], ich, l[1] }) Ist.Wahr(zusammen.Contains(p.K.Bestand[wer].Name, StringComparison.Ordinal), p.K.Bestand[wer].Name + " steht darin"); Ist.Wahr(!zusammen.Contains(p.K.Bestand[l[2]].Name, StringComparison.Ordinal), "der Bestseller nicht");
+        foreach (string berg in new[] { Ruhmprobe.Everest, Ruhmprobe.K2, Ruhmprobe.Lhotse, Ruhmprobe.Shisha }) Ist.Wahr(p.R.NewsUeber(berg).Any(m => m.Art == Newsart.Buch), "zu jedem Berg wird die Zeile gefunden"); Ist.Wahr(p.R.NewsUeber(Ruhmprobe.K2).Any(m => m.Wer.Contains(ich)), "auch die eigene");
+        Ist.Wahr(Zeilen(p, ("buch", l[0], Ruhmprobe.Everest), ("buch", l[1], Ruhmprobe.K2)).Single().StartsWith("news_neue_buecher:", StringComparison.Ordinal), "nur Bücher"); Ist.Wahr(Zeilen(p, ("film", l[0], Ruhmprobe.Everest), ("film", l[1], Ruhmprobe.K2)).Single().StartsWith("news_neue_filme:", StringComparison.Ordinal), "nur Filme"); Ist.Wahr(Zeilen(p, ("buch", l[3], Ruhmprobe.Everest)).Single().StartsWith("news_buch:", StringComparison.Ordinal), "eines allein bleibt, wie es war");
+        var n = Karrierewelt.Laden(p.K.Kern, System.Text.Json.Nodes.JsonNode.Parse(Weltprobe.Stand(p.K))!.AsObject(), p.Themen); Ist.Gleich(Weltprobe.Stand(p.K), Weltprobe.Stand(n), "gespeichert und geladen"); Ist.Gleich(p.R.NewsUeber(Ruhmprobe.Lhotse).Count, n.Ruhm.NewsUeber(Ruhmprobe.Lhotse).Count, "und zu jedem Berg noch gefunden");
+    }
 }

@@ -16,6 +16,8 @@ internal sealed class Geldprobe
     public readonly HashSet<int> Partner = new();
     public readonly Dictionary<int, double> Lebenswerk = new(), Ruhm = new(), Ansehen = new();
     public readonly Dictionary<(int, int), double> Sympathie = new();
+    /// <summary>Was der Spieler vom Geld erfährt.</summary>
+    public readonly List<TextRef> Tagebuch = new();
 
     public Karrierewelt K { get; private set; } = null!;
     public Geldthema G => (Geldthema)K.Geld;
@@ -37,6 +39,7 @@ internal sealed class Geldprobe
         /// <summary>Wie in der Vorlage: ein Partner mit Hilfsarbeit, mit Kindern bleibt er zuhause.</summary>
         Partnerarbeit? IBeziehungen.Partnerarbeit(int wer) => HatPartner(wer) && Kinder(wer) == 0 ? new(MountainMaster.Kern.Karriere.Geld.Berufe.Hilfsarbeit, 1) : null;
         public override double Sympathie(int wer, int zu) => p.Sympathie.GetValueOrDefault((wer, zu), 50);
+        public void Notiere(int wer, TextRef text) => p.Tagebuch.Add(text);
     }
     private sealed class Name(Geldprobe p) : RuhmPlatzhalter
     {

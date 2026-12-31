@@ -639,6 +639,7 @@
     "karriere_geld.er_vertrag_geber_weg",
     "karriere_geld.er_vertrag_kader",
     "karriere_geld.er_vertrag_nichts_passendes",
+    "karriere_geld.er_vertrag_platz_vergeben",
     "karriere_geld.er_vertrag_selbst",
     "karriere_geld.er_vertrag_tage_fehlen",
     "karriere_geld.er_vertrag_zu_alt",
@@ -659,7 +660,8 @@
     "grund",
     "jahr",
     "name",
-    "tage"
+    "tage",
+    "wer"
    ],
    "bedingungen": {
     "grund": [
@@ -670,7 +672,8 @@
      "geber_weg",
      "kader",
      "aufgehoert",
-     "selbst"
+     "selbst",
+     "platz_vergeben"
     ]
    }
   },
@@ -829,11 +832,16 @@
    ],
    "texte": [
     "karriere_ruhm.news_buch",
-    "karriere_ruhm.news_film"
+    "karriere_ruhm.news_film",
+    "karriere_ruhm.news_neue_buecher",
+    "karriere_ruhm.news_neue_buecher_filme",
+    "karriere_ruhm.news_neue_filme"
    ],
    "antworten": [],
    "werte": [
+    "liste",
     "wer",
+    "zahl",
     "ziel"
    ],
    "bedingungen": {}

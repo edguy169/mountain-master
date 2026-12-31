@@ -19,6 +19,8 @@ public static class ZuhauseTests
     internal static (Karrierewelt K, int Ich, int Sie, int Mann) Zweisam(params string[] zuege) { var (k, ich, frau, mann) = FamilieFundeTests.Welt(); k.Paar(ich, frau); k.Bestand.Wechsle(frau, Personenart.Angehoeriger); for (int i = 0; i < 10; i++) k.Bestand[frau].Kletterer.Koennen[i] = 1; k.Mit(frau, zuege.Append("NO_CLIMBING").ToArray()); k.Weiter(1); k.Setze(frau, ich, 70, 75); return (k, ich, frau, mann); }
     internal static Fahrt Plane(Karrierewelt k, int leiter, int[] leute, string ziel = Nanga, int ab = 40, int tage = 40, Fahrtart art = Fahrtart.Expedition) => k.Fahrten.Plane(new Fahrtplan("pruefung", art, ziel, "", leiter, leute, k.Heute.AddDays(ab), tage)).Fahrt ?? throw new PruefungFehlt("die Fahrt ging nicht");
     private static void Stelle(Karrierewelt k, string was, params object?[] mit) => Innen.Tue(k, k.Beziehungen, was, mit);
+    /// <summary>Tut etwas so, als wäre heute derselbe Tag in einem anderen Jahr.</summary>
+    private static void ImJahr(Karrierewelt k, int jahr, Action tun) { const string Tag = "<Heute>k__BackingField"; var heute = k.Heute; Innen.Setze(k, Tag, new DateOnly(jahr, heute.Month, heute.Day)); try { tun(); } finally { Innen.Setze(k, Tag, heute); } }
     /// <summary>Gibt auf die offene Frage die Antwort mit diesem Namen.</summary>
     internal static void Antworte(this Karrierewelt k, string art, string wahl) { var f = k.Offen(art) ?? throw new PruefungFehlt("nicht gefragt: " + art); int i = f.Antworten.ToList().FindIndex(a => a.Schluessel.EndsWith("antwort_" + wahl, StringComparison.Ordinal)); Ist.Wahr(i >= 0, $"{art} hat keine Antwort {wahl}"); k.Fragen.Beantworte(f.Nr, i); }
 
@@ -98,6 +100,11 @@ public static class ZuhauseTests
         { var (k, ich, sie, _) = Zweisam(); k.Sag("beziehungen/zu_wenig_leben", 2, sie, 2, A); Ist.Gleich(65.0, Mag(k, sie, ich), "abwinken kostet fünf je Stufe"); }
         { var (k, ich, sie, mann) = Zweisam(); k.Sag("beziehungen/zu_wenig_leben", 1, sie, 2, A); Ist.Gleich(65.0, Mag(k, sie, ich), "ohne Fahrt gibt es nichts durchzuhalten"); }
         { var (k, ich, sie, mann) = Zweisam(); Plane(k, ich, new[] { ich, mann }, Beziehungsprobe.Eiger, 20, 4, Fahrtart.Tour); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); k.Setze(sie, ich, 70, 75); k.Sag("beziehungen/zu_wenig_leben", 1, sie, 2, A); Ist.Gleich(75.0, Mag(k, sie, ich), "bis zur Heimkehr hält sie still"); Ist.Gleich(2, Z<int>(k, "Durchhalten"), "vergessen hat sie es nicht"); }
+        // Hat sich bis zur Heimkehr nichts geändert, ist das Wort gebrochen. Das kostet genau so viel wie jedes andere gebrochene Wort
+        {
+            (double Traut, double Mag) Nach(bool leer) { var (k, ich, sie, _) = Zweisam("NERVOUS", "RESPONSIBLE"); k.Verteiler.Schritt(() => k.Geld.SetzeLebensart(ich, Lebensart.Sparsam)); k.Bis("nie", 32); k.Setze(sie, ich, 90, 75); if (leer) { Innen.Setze(Z(k), "Durchhalten", 2); Stelle(k, "DurchgehaltenVorbei"); Ist.Wahr(Steht(k, "nichts_geaendert"), "es hat sich nichts geändert"); } else Stelle(k, "HaeltWort", ich, sie, false); return (Traut(k, sie, ich), Mag(k, sie, ich)); }
+            var leer = Nach(true); Ist.Gleich(Nach(false), leer, "wie jedes gebrochene Wort"); Ist.Wahr(leer.Traut < 90, $"das Vertrauen sinkt, {leer.Traut}");
+        }
     }
 
     [Pruefung]
@@ -136,6 +143,8 @@ public static class ZuhauseTests
         const string A = "verheiratet_stellen,zugeben_unverheiratet,zweites_zelt|"; for (int w = 0; w < 3; w++) { var (k, ich, sie, _) = Zweisam("ADVENTUROUS"); int konto = k.Geld.Konto(ich); k.Sag("beziehungen/polizei", w, sie, 0, A); Ist.Gleich(w == 2 ? 20 : 0, konto - k.Geld.Konto(ich), "das zweite Zelt kostet"); Ist.Wahr(Steht(k, w == 0 ? Mag(k, sie, ich) < 75 ? "polizei_peinlich" : "polizei_geglaubt" : w == 1 ? "polizei_heim" : "polizei_zelt"), "steht da"); }
         // Einmal, nur ohne Trauschein und nur bis 1973
         { var (k, ich, sie, _) = Zweisam("ADVENTUROUS"); k.Bestand[ich].Kletterer.Land = "GERMAN"; k.Bestand[ich].Kletterer.Heimat = "München"; Stelle(k, "KommtDiePolizei"); bool kam = k.Offen("beziehungen/polizei") is not null; Ist.Wahr(kam, "beim ersten gemeinsamen Urlaub"); k.Antworte("beziehungen/polizei", "zweites_zelt"); Stelle(k, "KommtDiePolizei"); Ist.Wahr(k.Offen("beziehungen/polizei") is null, "nur einmal"); }
+        // Das Gesetz fiel 1973, danach kommt niemand mehr
+        foreach (int jahr in new[] { 1973, 1974, 1980 }) { var (k, ich, _, _) = Zweisam("ADVENTUROUS"); (k.Bestand[ich].Kletterer.Land, k.Bestand[ich].Kletterer.Heimat) = ("GERMAN", "München"); ImJahr(k, jahr, () => Stelle(k, "KommtDiePolizei")); Ist.Gleich(jahr <= 1973, k.Offen("beziehungen/polizei") is not null, $"im Jahr {jahr}"); }
         { var (k, ich, sie, _) = Zweisam("ADVENTUROUS"); k.Bestand[ich].Kletterer.Land = "GERMAN"; k.Bestand[ich].Kletterer.Heimat = "München"; k.Sag("beziehungen/antrag", 0, sie, 0, "heiraten_ja,heiraten_nein,heiraten_spaeter|"); Stelle(k, "KommtDiePolizei"); Ist.Wahr(k.Offen("beziehungen/polizei") is null, "Verheiratete fragt niemand"); }
     }
 
