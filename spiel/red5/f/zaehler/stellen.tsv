@@ -1,0 +1,358 @@
+Essen	Mitglied.Rationen	Entscheiden/BergtourGehen.cs:261 Bergtour.Vor
+Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte
+Essen	Mitglied.Rationen	Entscheiden/BergtourSpeicher.cs:39 Bergtour.LadeMitglied [init]
+Essen	Mitglied.Rationen	Karriere/Leute/Kindheit/Kinderregie.cs:41 Kinderregie.Danach
+Essen	Mitglied.Rationen	Leiten/ExpeditionNot.cs:78 Expedition.EineNacht
+Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:200 Spielkern.BeginneEtappe
+Essen	Mitglied.Rationen	Seiten/Spiel/SpielkernTour.cs:44 Spielkern.MitgliedMit
+Essen	Mitglied.Rationen	Teams/SpielkernTeams.cs:120 Spielkern.Gruppe
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:154 Abenteuer.Brauche
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:157 Abenteuer.Packe
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:157 Abenteuer.Packe
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:175 Abenteuer.TeileEssenEin
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:203 Abenteuer.Beginne
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:133 Abenteuer.Erleichtere
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:133 Abenteuer.Erleichtere
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile
+Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden
+Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:164 Abenteuer.Iss
+Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile
+Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile
+Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourGehen.cs:260 Bergtour.Vor
+Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourGehen.cs:261 Bergtour.Vor
+Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourSpeicher.cs:93 Bergtour.LadeGruppe
+Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:103 Expedition.Verliere
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:227 Expedition.GehHeim
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionMorgen.cs:105 Expedition.WillHeim
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionNot.cs:92 Expedition.Zelte
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:67 Expedition.Proviant
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:67 Expedition.Proviant
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:90 Expedition.Bringe
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:91 Expedition.Bringe
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:418 Expedition.Abend
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:430 Expedition.Abend
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage
+Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Essen	Expeditionslager.Rationen	Leiten/SpielkernLeiten.cs:200 Spielkern.BeginneEtappe
+Essen	Vorraete.Rationen	Lager/Lager.cs:279 Lagerbuch.RechneVorraete
+Essen	Vorraete.Rationen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:28 Vorraete.Nimm [init]
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:31 Vorraete.Nimm
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:43 Vorraete.Lege
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:60 Vorraete.Laden
+Essen	Marsch.Rationen	Leiten/Marsch.cs:96 Marsch.ctor [ctor]
+Essen	Marsch.Rationen	Leiten/Marsch.cs:212 Marsch.Laufe
+Essen	Koerper.OhneEssen	Koerper/Koerper.cs:161 Koerper.Zahlen
+Essen	Koerper.OhneEssen	Koerper/Krankheiten.cs:65 Koerperregeln.IssUndTrink
+Essen	Expeditionsteilnehmer.OhneEssen	Leiten/ExpeditionTag.cs:427 Expedition.Abend
+Essen	Expeditionsteilnehmer.OhneEssen	Leiten/Expeditionsteile.cs:110 Expeditionsteilnehmer.Laden [init]
+Wasser	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:159 Abenteuer.FuelleWasser
+Wasser	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:159 Abenteuer.FuelleWasser
+Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung
+Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden
+Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerTag.cs:194 Abenteuer.Abend
+Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:60 Abenteuer.ZumWasser
+Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:142 Abenteuer.KehreUm
+Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:148 Abenteuer.Trenne [init]
+Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerSpeicher.cs:48 Abenteuer.Laden [init]
+Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerTag.cs:107 Abenteuer.Gehe
+Wasser	Abenteuergruppe.WasserStufe	Abenteuer/AbenteuerGefahren.cs:31 Abenteuer.WasPassiert
+Wasser	Abenteuergruppe.WasserStufe	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:19 Sauerstoff.Lade
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:23 Sauerstoff.Ablegen
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:35 Sauerstoff.Atme
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:40 Sauerstoff.LeereWeg
+Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]
+Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:130 Expedition.Gipfelhoehe
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionNot.cs:92 Expedition.Zelte
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:90 Expedition.Bringe
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:91 Expedition.Bringe
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:107 Expedition.Gang
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:250 Expedition.Gipfelgang
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:423 Expedition.Abend
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:430 Expedition.Abend
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage
+Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Flaschen	Vorraete.Flaschen	Lager/Lager.cs:288 Lagerbuch.RechneVorraete
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:43 Vorraete.Lege
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:61 Vorraete.Laden
+Flaschen	Koerper.Flasche	Entscheiden/Bergtour.cs:204 Bergtour.Flasche
+Flaschen	Koerper.Flasche	Entscheiden/BergtourEntscheiden.cs:191 Bergtour.Sammle
+Flaschen	Koerper.Flasche	Entscheiden/BergtourEntscheiden.cs:193 Bergtour.Sammle
+Flaschen	Koerper.Flasche	Entscheiden/BergtourEreignisse.cs:126 Bergtour.Atemgeraet
+Flaschen	Koerper.Flasche	Koerper/Koerper.cs:150 Koerper.Zahlen
+Flaschen	Koerper.Flasche	Koerper/Koerperregeln.cs:255 Koerperregeln.Atme
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:110 Expedition.Gang
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:112 Expedition.Gang
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:250 Expedition.Gipfelgang
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:292 Expedition.Gipfelgang
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:423 Expedition.Abend
+Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:425 Expedition.Abend
+Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb
+Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb
+Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche
+Flaschen	Koerper.Flasche	Leiten/Expeditionskarte.cs:104 Expeditionskarte.Schnellzug
+Flaschen	Koerper.Flasche	Leiten/Expeditionskarte.cs:114 Expeditionskarte.Schnellzug
+Flaschen	Koerper.Flasche	Leiten/SpielkernLeiten.cs:109 Spielkern.Zwei
+Flaschen	Koerper.Flasche	Notfall/BergtourNotfall.cs:152 Bergtour.GibtLuft
+Flaschen	Mitglied.Flaschenplan	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]
+Flaschen	Mitglied.FlascheAbM	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]
+Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionLager.cs:103 Expedition.Verliere
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:92 Expedition.Zelte
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:102 Expedition.Zelte
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:46 Expedition.Mach
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:46 Expedition.Mach
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:86 Expedition.Bringe
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:90 Expedition.Bringe
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:91 Expedition.Bringe
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:430 Expedition.Abend
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage
+Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Material	Expeditionslager.DepotKg	Leiten/ExpeditionTag.cs:86 Expedition.Bringe
+Material	Expeditionslager.DepotKg	Leiten/ExpeditionTag.cs:91 Expedition.Bringe
+Material	Expeditionslager.DepotKg	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Material	Vorraete.Material	Lager/Lager.cs:284 Lagerbuch.RechneVorraete
+Material	Vorraete.Material	Lager/Vorraete.cs:28 Vorraete.Nimm [init]
+Material	Vorraete.Material	Lager/Vorraete.cs:31 Vorraete.Nimm
+Material	Vorraete.Material	Lager/Vorraete.cs:43 Vorraete.Lege
+Material	Vorraete.Material	Lager/Vorraete.cs:60 Vorraete.Laden
+Material	Berggruppe.Haken	Entscheiden/BergtourGehen.cs:58 Bergtour.Gehe
+Material	Berggruppe.Haken	Entscheiden/BergtourSpeicher.cs:96 Bergtour.LadeGruppe
+Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt
+Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck
+Material	Mitglied.Abgegeben	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]
+Material	Geher.LastKg	Bewegung/SpielkernBewegung.cs:29 Spielkern.Geher [init]
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck
+Material	Geher.LastKg	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte
+Material	Geher.LastKg	Entscheiden/BergtourSpeicher.cs:36 Bergtour.LadeMitglied
+Material	Geher.LastKg	Entscheiden/Schnellgang.cs:31 Schnellgang.Schaetze
+Material	Geher.LastKg	Entscheiden/Schnellgang.cs:52 Schnellgang.Schaetze
+Material	Geher.LastKg	Entscheiden/SpielkernEntscheiden.cs:152 Spielkern.Planblick [init]
+Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:119 Spielwerte.GibWeiter
+Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:119 Spielwerte.GibWeiter
+Material	Expeditionsteilnehmer.Lasten	Leiten/ExpeditionTag.cs:50 Expedition.Mach
+Material	Expeditionsteilnehmer.Lasten	Leiten/Expeditionsteile.cs:110 Expeditionsteilnehmer.Laden [init]
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:29 Spielwerte.Packe [init]
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:33 Spielwerte.Packe [init]
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:92 Spielwerte.Verschieben
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:113 Spielwerte.Rucksaecke [init]
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePackgrund.cs:21 Spielwerte.Fehlendes [init]
+Material	Packstueck.Menge	Seiten/Spiel/SpielwertePackgrund.cs:23 Spielwerte.Fehlendes [init]
+Material	Ausstattung._teile	Bewegung/Geher.cs:71 Ausstattung.?
+Material	Ausstattung._teile	Bewegung/Geher.cs:71 Ausstattung.?
+Material	Ausstattung._teile	Bewegung/Geher.cs:79 Ausstattung.Verliere
+Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag [init]
+Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne [init]
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:110 Abenteuer.Versorge
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:111 Abenteuer.Versorge
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden
+Medizin	Berggruppe.Medizin	Entscheiden/Bergtour.cs:83 Bergtour.Beginne
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:393 Bergtour.Spalte
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:393 Bergtour.Spalte
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEreignisse.cs:137 Bergtour.Hoehenmedizin
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourHelfen.cs:35 Bergtour.Nimmt
+Medizin	Berggruppe.Medizin	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:136 Bergtour.Versorge
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:467 Bergtour.LadeNot
+Medizin	Expeditionslager.Medizin	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:77 Expedition.Visite
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:78 Expedition.Visite
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:89 Expedition.NimmTablette
+Medizin	Expeditionslager.Medizin	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe
+Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:246 Spielkern.RechneTag
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:28 Vorraete.Nimm [init]
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:31 Vorraete.Nimm
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:43 Vorraete.Lege
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:60 Vorraete.Laden
+Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:74 Fixseile.Lege
+Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:152 Fixseile.Entferne
+Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:166 Fixseile.Laden
+Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:171 Fixseile.Laden
+Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:78 Fixseile.Lege
+Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:153 Fixseile.Entferne
+Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:153 Fixseile.Entferne
+Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:166 Fixseile.Laden
+Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:177 Fixseile.Laden
+Seile	Vorraete.Fixseile	Lager/Lager.cs:284 Lagerbuch.RechneVorraete
+Seile	Vorraete.Fixseile	Lager/Vorraete.cs:28 Vorraete.Nimm [init]
+Seile	Vorraete.Fixseile	Lager/Vorraete.cs:31 Vorraete.Nimm
+Seile	Vorraete.Fixseile	Lager/Vorraete.cs:43 Vorraete.Lege
+Seile	Vorraete.Fixseile	Lager/Vorraete.cs:60 Vorraete.Laden
+Seile	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete
+Seile	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:287 Lagerbuch.RechneVorraete
+Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:30 Vorraete.Nimm
+Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:31 Vorraete.Nimm
+Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:43 Vorraete.Lege
+Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:60 Vorraete.Laden
+Seile	Expeditionslager.SeileSeit	Leiten/Expedition.cs:373 Expedition.Tag
+Seile	Expeditionslager.SeileSeit	Leiten/ExpeditionTag.cs:56 Expedition.Mach
+Seile	Expeditionslager.SeileSeit	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]
+Seile	Berggruppe.Seile	Entscheiden/Bergtour.cs:227 Bergtour.Angekommen
+Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:46 Bergtour.Weiter
+Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:56 Bergtour.NimmMit
+Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:62 Bergtour.Entlasse
+Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:68 Bergtour.GehtMit
+Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte
+Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:412 Bergtour.OhnePendelseil
+Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:418 Bergtour.KehreUm
+Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:430 Bergtour.Fuehre
+Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:432 Bergtour.Fuehre
+Seile	Berggruppe.Seile	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe
+Seile	Berggruppe.Seile	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe
+Seile	Berggruppe.Seile	Entscheiden/BergtourSchlafen.cs:44 Bergtour.SteigtAbZumSchlafen
+Seile	Berggruppe.Seile	Entscheiden/BergtourSpeicher.cs:101 Bergtour.LadeGruppe
+Seile	Berggruppe.Seile	Entscheiden/Regie.cs:36 Bergtour.RegieHinueber
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:108 Bergtour.NotVorbei
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:243 Bergtour.KommenHelfer
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:368 Bergtour.BringeWeiter
+Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:444 Bergtour.Geh
+Seile	Berggruppe.Seile	Seiten/Spiel/Anschluesse.cs:14 Bergtour.PlaneUm
+Seile	Berggruppe.Seile	Teams/Helfen.cs:90 Gemeinschaft.Aufbruch
+Seile	Seilschaft.Leute	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe
+Seile	Seilschaft.Leute	Entscheiden/BergtourSpeicher.cs:101 Bergtour.LadeGruppe
+Seile	Weg._abgeseilt	Bewegung/Weg.cs:142 Weg.Abgeseilt
+Seile	Stelle.Seilarbeit	Bewegung/Weg.cs:35 Stelle.Mit [init]
+Seile	Stelle.Seilarbeit	Entscheiden/BergtourSpeicher.cs:55 Bergtour.LadeWeg
+Seile	Stelle.Seilarbeit	Leiten/SpielkernLeiten.cs:214 Spielkern.LegtSeile
+Zelte	Abenteuergruppe.Zelte	Abenteuer/Abenteuer.cs:202 Abenteuer.Beginne
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:225 Abenteuer.ZeltPruefen
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:226 Abenteuer.ZeltPruefen
+Zelte	Lager._zelte	Lager/Lager.cs:78 Lager.Laden
+Zelte	Lager._zelte	Lager/Lager.cs:134 Lagerbuch.Baue
+Zelte	Lager._zelte	Lager/Lager.cs:148 Lagerbuch.StelleZeltAuf
+Zelte	Lager._zelte	Lager/Lager.cs:194 Lagerbuch.Flicke
+Zelte	Lager._zelte	Lager/Lager.cs:203 Lagerbuch.BaueAb
+Zelte	Lager._zelte	Lager/Lager.cs:220 Lagerbuch.Verliere
+Zelte	Lager._zelte	Lager/Lager.cs:267 Lagerbuch.HoleNach
+Zelte	Lager._zelte	Lager/Lager.cs:268 Lagerbuch.HoleNach
+Zelte	Expedition.Lager	Leiten/Expedition.cs:80 Expedition.ctor [ctor]
+Zelte	Expedition.Lager	Leiten/Expedition.cs:81 Expedition.ctor [ctor]
+Zelte	Expedition.Lager	Leiten/Expedition.cs:105 Expedition.Umstellen
+Zelte	Expedition.Lager	Leiten/Expedition.cs:105 Expedition.Umstellen
+Zelte	Expedition.Lager	Leiten/Expedition.cs:106 Expedition.Umstellen
+Zelte	Expedition.Lager	Leiten/ExpeditionMorgen.cs:151 Expedition.Waehle
+Zelte	Expedition.Lager	Leiten/ExpeditionMorgen.cs:304 Expedition.Laden
+Zelte	Berggruppe.ZeltDabei	Entscheiden/Berggruppe.cs:78 Berggruppe.Zelt
+Zelte	Berggruppe.ZeltDabei	Entscheiden/BergtourEntscheiden.cs:391 Bergtour.Spalte
+Funk	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag [init]
+Funk	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne [init]
+Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne
+Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden
+Funk	Berggruppe.Funk	Entscheiden/BergtourEntscheiden.cs:392 Bergtour.Spalte [init]
+Funk	Berggruppe.Funk	Entscheiden/BergtourSpeicher.cs:90 Bergtour.LadeGruppe [init]
+Funk	Berggruppe.Funk	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe
+Funk	Expedition.Funk	Leiten/Expedition.cs:80 Expedition.ctor [ctor]
+Funk	Expedition.Funk	Leiten/ExpeditionMorgen.cs:303 Expedition.Laden [init]
+Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag
+Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:56 Bergtour.NimmMit
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:62 Bergtour.Entlasse
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:68 Bergtour.GehtMit
+Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte
+Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte
+Leute	Berggruppe.Leute	Entscheiden/BergtourSpeicher.cs:91 Bergtour.LadeGruppe
+Leute	Berggruppe.Leute	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe
+Leute	Berggruppe.Leute	Leiten/SpielkernSpaehen.cs:24 Spielkern.BeginneErkundung
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:242 Bergtour.KommenHelfer
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer
+Leute	Berggruppe.Leute	Seiten/Spiel/SpielkernTour.cs:52 Spielkern.StelleGruppe
+Leute	Berggruppe.Leute	Teams/Begegnung.cs:185 Gemeinschaft.Trenne
+Leute	Berggruppe.Leute	Teams/SpielkernTeams.cs:122 Spielkern.Gruppe
+Leute	Bergtour.Gruppen	Entscheiden/Bergtour.cs:81 Bergtour.Beginne
+Leute	Bergtour.Gruppen	Entscheiden/BergtourAndere.cs:48 Bergtour.Weiter
+Leute	Bergtour.Gruppen	Entscheiden/BergtourEntscheiden.cs:397 Bergtour.Spalte
+Leute	Bergtour.Gruppen	Entscheiden/BergtourSpeicher.cs:83 Bergtour.Laden
+Leute	Expedition.Leute	Leiten/Expedition.cs:75 Expedition.ctor [ctor]
+Leute	Expedition.Leute	Leiten/ExpeditionMorgen.cs:304 Expedition.Laden
+Leute	Marsch.Leute	Leiten/Marsch.cs:96 Marsch.ctor [ctor]
+Leute	Marsch.Traeger	Leiten/Marsch.cs:96 Marsch.ctor [ctor]
+Leute	Marsch.Traeger	Leiten/Marsch.cs:202 Marsch.Lass
+Leute	Marsch.Traeger	Leiten/Marsch.cs:237 Marsch.Nach
+Leute	Marsch.Tiere	Leiten/Marsch.cs:96 Marsch.ctor [ctor]
+Leute	Marsch.Tiere	Leiten/Marsch.cs:202 Marsch.Lass
+Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteAbenteuer.cs:187 Spielwerte.StarteAbenteuer [init]
+Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:132 Spielwerte.StarteLehrtour [init]
+Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:194 Spielwerte.KinderLos [init]
+Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteSchluss.cs:32 Spielwerte.NeueRouteLos [init]
+Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteTour.cs:39 Spielwerte.TourStarten [init]
+Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:215 Spielwerte.MorgenOeffnen
+Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson
+Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson
+Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson
+Leute	TeamStand.Leute	Seiten/Spiel/Spielwerte.cs:122 Spielwerte.NeueTour [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteAbenteuer.cs:91 Spielwerte.PasseLeuteAn
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:50 Spielwerte.EigeneTour [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:53 Spielwerte.EigeneZu [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:57 Spielwerte.SetzeMit
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteExpedition.cs:96 Spielwerte.NachErkundung
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:61 Spielwerte.KindheitFertig
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:129 Spielwerte.StarteLehrtour [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:168 Spielwerte.KinderPlane [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:206 Spielwerte.NachLehre [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteNeu.cs:45 Spielwerte.NeuFertig
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteSchluss.cs:22 Spielwerte.StarteNeueRoute [init]
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteTeam.cs:75 Spielwerte.Nimm
+Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteTeam.cs:76 Spielwerte.Weg
+Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:58 Gemeinschaft.Nimm
+Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:67 Gemeinschaft.Entlasse
+Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:76 Gemeinschaft.SetzeSpieler
+Leute	Gemeinschaft.Teams	Teams/Tage.cs:18 Gemeinschaft.RaeumeAuf
+Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:6 Kartei.Leihe
+Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:8 Kartei.LeereGaeste
+Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:9 Kartei.Zurueck
+Leute	Kartei._alle	Kletterer/Kartei.cs:33 Kartei.Entferne
+Leute	Kartei._alle	Kletterer/Kartei.cs:46 Kartei.Trage
+Leute	Kartei._alle	Kletterer/Kartei.cs:67 Kartei.LeereGanz
+Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:49 Spielkern.Frisch
+Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:70 Spielkern.BeendeFern
+Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:97 Spielkern.NimmFern
+Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:13 Spielkern.SetzeKoerper
+Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:13 Spielkern.SetzeKoerper
+Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:22 Spielkern.KoerperAusDerWelt
+Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:22 Spielkern.KoerperAusDerWelt
+Leute	Spielkern._koerper	Kletterer/Hochtraeger.cs:136 Spielkern.EntlasseHochtraeger
+Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:29 Spielkern.Koerper
+Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:37 Spielkern.VergissKoerper
+Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:38 Spielkern.VergissKoerper
+Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:95 Spielkern.LadeKoerper
+Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:96 Spielkern.LadeKoerper
+Leute	Spielkern._koerper	Leiten/SpielkernExpedition.cs:52 Spielkern.Entlasse
+Leute	Spielkern._koerper	Teams/SpielkernTeams.cs:158 Spielkern.Fort
+Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu
+Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu
+Leute	Verschollene._alle	Notfall/Verschollene.cs:119 Verschollene.Laden

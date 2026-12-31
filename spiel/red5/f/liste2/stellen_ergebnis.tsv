@@ -1,0 +1,359 @@
+nr	sorte	feld	wo	durchlaeufe	ergebnis	grund
+0	Essen	Mitglied.Rationen	Entscheiden/BergtourGehen.cs:261 Bergtour.Vor	20406	stimmt	20406-mal durchlaufen, Bestand je Methode nachgezählt
+1	Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	5463	stimmt	5463-mal durchlaufen, Bestand je Methode nachgezählt
+2	Essen	Mitglied.Rationen	Entscheiden/BergtourSpeicher.cs:39 Bergtour.LadeMitglied [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+3	Essen	Mitglied.Rationen	Karriere/Leute/Kindheit/Kinderregie.cs:41 Kinderregie.Danach	0	nicht im Auftrag	Karriere oder Kindheit
+4	Essen	Mitglied.Rationen	Leiten/ExpeditionNot.cs:78 Expedition.EineNacht	114	stimmt	114-mal durchlaufen, Bestand je Methode nachgezählt
+5	Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:200 Spielkern.BeginneEtappe	13647	stimmt	13647-mal durchlaufen, Bestand je Methode nachgezählt
+6	Essen	Mitglied.Rationen	Seiten/Spiel/SpielkernTour.cs:44 Spielkern.MitgliedMit	917	stimmt	917-mal durchlaufen, Bestand je Methode nachgezählt
+7	Essen	Mitglied.Rationen	Teams/SpielkernTeams.cs:120 Spielkern.Gruppe	11366	stimmt	11366-mal durchlaufen, Bestand je Methode nachgezählt
+8	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:154 Abenteuer.Brauche	165327	stimmt	165327-mal durchlaufen, Bestand je Methode nachgezählt
+9	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:157 Abenteuer.Packe	47695	stimmt	47695-mal durchlaufen, Bestand je Methode nachgezählt
+10	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:157 Abenteuer.Packe	47695	stimmt	47695-mal durchlaufen, Bestand je Methode nachgezählt
+11	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag	0	Verdacht	in 1.967 Spielen nie erreicht
+12	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:175 Abenteuer.TeileEssenEin	0	Verdacht	in 1.967 Spielen nie erreicht
+13	Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:203 Abenteuer.Beginne	353	stimmt	353-mal durchlaufen, Bestand je Methode nachgezählt
+14	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+15	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+16	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung	34	stimmt	34-mal durchlaufen, Bestand je Methode nachgezählt
+17	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:133 Abenteuer.Erleichtere	78636	stimmt	78636-mal durchlaufen, Bestand je Methode nachgezählt
+18	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:133 Abenteuer.Erleichtere	78636	stimmt	78636-mal durchlaufen, Bestand je Methode nachgezählt
+19	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+20	Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile	281511	stimmt	281511-mal durchlaufen, Bestand je Methode nachgezählt
+21	Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+22	Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:164 Abenteuer.Iss	14312	stimmt	14312-mal durchlaufen, Bestand je Methode nachgezählt
+23	Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile	182860	stimmt	182860-mal durchlaufen, Bestand je Methode nachgezählt
+24	Essen	Abenteuergruppe.HalbeRationen	Abenteuer/AbenteuerTag.cs:217 Abenteuer.Teile	182860	stimmt	182860-mal durchlaufen, Bestand je Methode nachgezählt
+25	Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourGehen.cs:260 Bergtour.Vor	8000	stimmt	8000-mal durchlaufen, Bestand je Methode nachgezählt
+26	Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourGehen.cs:261 Bergtour.Vor	2793	stimmt	2793-mal durchlaufen, Bestand je Methode nachgezählt
+27	Essen	Berggruppe.HalbeRationen	Entscheiden/BergtourSpeicher.cs:93 Bergtour.LadeGruppe	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+28	Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+29	Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:103 Expedition.Verliere	0	Verdacht	in 1.967 Spielen nie erreicht
+30	Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:227 Expedition.GehHeim	0	Verdacht	in 1.967 Spielen nie erreicht
+31	Essen	Expeditionslager.Rationen	Leiten/ExpeditionMorgen.cs:105 Expedition.WillHeim	5	stimmt	5-mal durchlaufen, Bestand je Methode nachgezählt
+32	Essen	Expeditionslager.Rationen	Leiten/ExpeditionNot.cs:92 Expedition.Zelte	0	Verdacht	in 1.967 Spielen nie erreicht
+33	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:67 Expedition.Proviant	1026	stimmt	1026-mal durchlaufen, Bestand je Methode nachgezählt
+34	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:67 Expedition.Proviant	1026	stimmt	1026-mal durchlaufen, Bestand je Methode nachgezählt
+35	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:90 Expedition.Bringe	15405	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+36	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:91 Expedition.Bringe	5135	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+37	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:418 Expedition.Abend	28154	stimmt	28154-mal durchlaufen, Bestand je Methode nachgezählt
+38	Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:430 Expedition.Abend	1	stimmt	1-mal durchlaufen, Bestand je Methode nachgezählt
+39	Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	92	stimmt	92-mal durchlaufen, Bestand je Methode nachgezählt
+40	Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	92	stimmt	92-mal durchlaufen, Bestand je Methode nachgezählt
+41	Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+42	Essen	Expeditionslager.Rationen	Leiten/SpielkernLeiten.cs:200 Spielkern.BeginneEtappe	13647	stimmt	13647-mal durchlaufen, Bestand je Methode nachgezählt
+43	Essen	Vorraete.Rationen	Lager/Lager.cs:279 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+44	Essen	Vorraete.Rationen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+45	Essen	Vorraete.Rationen	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+46	Essen	Vorraete.Rationen	Lager/Vorraete.cs:31 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+47	Essen	Vorraete.Rationen	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+48	Essen	Vorraete.Rationen	Lager/Vorraete.cs:60 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+49	Essen	Marsch.Rationen	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+50	Essen	Marsch.Rationen	Leiten/Marsch.cs:212 Marsch.Laufe	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+51	Essen	Koerper.OhneEssen	Koerper/Koerper.cs:161 Koerper.Zahlen	70047	stimmt	70047-mal durchlaufen, Bestand je Methode nachgezählt
+52	Essen	Koerper.OhneEssen	Koerper/Krankheiten.cs:65 Koerperregeln.IssUndTrink	267134	stimmt	267134-mal durchlaufen, Bestand je Methode nachgezählt
+53	Essen	Expeditionsteilnehmer.OhneEssen	Leiten/ExpeditionTag.cs:427 Expedition.Abend	69101	stimmt	69101-mal durchlaufen, Bestand je Methode nachgezählt
+54	Essen	Expeditionsteilnehmer.OhneEssen	Leiten/Expeditionsteile.cs:110 Expeditionsteilnehmer.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+55	Wasser	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:159 Abenteuer.FuelleWasser	30318	stimmt	30318-mal durchlaufen, Bestand je Methode nachgezählt
+56	Wasser	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:159 Abenteuer.FuelleWasser	30318	stimmt	30318-mal durchlaufen, Bestand je Methode nachgezählt
+57	Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+58	Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+59	Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung	34	stimmt	34-mal durchlaufen, Bestand je Methode nachgezählt
+60	Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+61	Wasser	Abenteuergruppe.Wasser	Abenteuer/AbenteuerTag.cs:194 Abenteuer.Abend	63638	stimmt	63638-mal durchlaufen, Bestand je Methode nachgezählt
+62	Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:60 Abenteuer.ZumWasser	115	stimmt	115-mal durchlaufen, Bestand je Methode nachgezählt
+63	Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:142 Abenteuer.KehreUm	845	stimmt	845-mal durchlaufen, Bestand je Methode nachgezählt
+64	Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerEntscheiden.cs:148 Abenteuer.Trenne [init]	634	stimmt	634-mal durchlaufen, Bestand je Methode nachgezählt
+65	Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerSpeicher.cs:48 Abenteuer.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+66	Wasser	Abenteuergruppe.WasserBis	Abenteuer/AbenteuerTag.cs:107 Abenteuer.Gehe	77901	stimmt	77901-mal durchlaufen, Bestand je Methode nachgezählt
+67	Wasser	Abenteuergruppe.WasserStufe	Abenteuer/AbenteuerGefahren.cs:31 Abenteuer.WasPassiert	3566	stimmt	3566-mal durchlaufen, Bestand je Methode nachgezählt
+68	Wasser	Abenteuergruppe.WasserStufe	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+69	Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:19 Sauerstoff.Lade	2115	stimmt	2115-mal durchlaufen, Bestand je Methode nachgezählt
+70	Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:23 Sauerstoff.Ablegen	2662	stimmt	2662-mal durchlaufen, Bestand je Methode nachgezählt
+71	Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:35 Sauerstoff.Atme	2532	stimmt	2532-mal durchlaufen, Bestand je Methode nachgezählt
+72	Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:40 Sauerstoff.LeereWeg	0	Verdacht	in 1.967 Spielen nie erreicht
+73	Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+74	Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:130 Expedition.Gipfelhoehe	307	stimmt	307-mal durchlaufen, Bestand je Methode nachgezählt
+75	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionNot.cs:92 Expedition.Zelte	0	Verdacht	in 1.967 Spielen nie erreicht
+76	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:90 Expedition.Bringe	15405	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+77	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:91 Expedition.Bringe	5135	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+78	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:107 Expedition.Gang	334	stimmt	334-mal durchlaufen, Bestand je Methode nachgezählt
+79	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:250 Expedition.Gipfelgang	7	stimmt	7-mal durchlaufen, Bestand je Methode nachgezählt
+80	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:423 Expedition.Abend	605	stimmt	605-mal durchlaufen, Bestand je Methode nachgezählt
+81	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:430 Expedition.Abend	1	stimmt	1-mal durchlaufen, Bestand je Methode nachgezählt
+82	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb	17	stimmt	17-mal durchlaufen, Bestand je Methode nachgezählt
+83	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche	5331	stimmt	5331-mal durchlaufen, Bestand je Methode nachgezählt
+84	Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	28	stimmt	28-mal durchlaufen, Bestand je Methode nachgezählt
+85	Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+86	Flaschen	Vorraete.Flaschen	Lager/Lager.cs:288 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+87	Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+88	Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+89	Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+90	Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:61 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+91	Flaschen	Koerper.Flasche	Entscheiden/Bergtour.cs:204 Bergtour.Flasche	0	Verdacht	in 1.967 Spielen nie erreicht
+92	Flaschen	Koerper.Flasche	Entscheiden/BergtourEntscheiden.cs:191 Bergtour.Sammle	0	Verdacht	in 1.967 Spielen nie erreicht
+93	Flaschen	Koerper.Flasche	Entscheiden/BergtourEntscheiden.cs:193 Bergtour.Sammle	0	Verdacht	in 1.967 Spielen nie erreicht
+94	Flaschen	Koerper.Flasche	Entscheiden/BergtourEreignisse.cs:126 Bergtour.Atemgeraet	0	Verdacht	in 1.967 Spielen nie erreicht
+95	Flaschen	Koerper.Flasche	Koerper/Koerper.cs:150 Koerper.Zahlen	70047	stimmt	70047-mal durchlaufen, Bestand je Methode nachgezählt
+96	Flaschen	Koerper.Flasche	Koerper/Koerperregeln.cs:255 Koerperregeln.Atme	867	stimmt	867-mal durchlaufen, Bestand je Methode nachgezählt
+97	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:110 Expedition.Gang	694	stimmt	694-mal durchlaufen, Bestand je Methode nachgezählt
+98	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:112 Expedition.Gang	694	stimmt	694-mal durchlaufen, Bestand je Methode nachgezählt
+99	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:250 Expedition.Gipfelgang	15	stimmt	15-mal durchlaufen, Bestand je Methode nachgezählt
+100	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:292 Expedition.Gipfelgang	0	Verdacht	in 1.967 Spielen nie erreicht
+101	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:423 Expedition.Abend	605	stimmt	605-mal durchlaufen, Bestand je Methode nachgezählt
+102	Flaschen	Koerper.Flasche	Leiten/ExpeditionTag.cs:425 Expedition.Abend	69101	stimmt	69101-mal durchlaufen, Bestand je Methode nachgezählt
+103	Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb	74837	stimmt	74837-mal durchlaufen, Bestand je Methode nachgezählt
+104	Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb	74837	stimmt	74837-mal durchlaufen, Bestand je Methode nachgezählt
+105	Flaschen	Koerper.Flasche	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche	2	stimmt	2-mal durchlaufen, Bestand je Methode nachgezählt
+106	Flaschen	Koerper.Flasche	Leiten/Expeditionskarte.cs:104 Expeditionskarte.Schnellzug	15	stimmt	15-mal durchlaufen, Bestand je Methode nachgezählt
+107	Flaschen	Koerper.Flasche	Leiten/Expeditionskarte.cs:114 Expeditionskarte.Schnellzug	504	stimmt	504-mal durchlaufen, Bestand je Methode nachgezählt
+108	Flaschen	Koerper.Flasche	Leiten/SpielkernLeiten.cs:109 Spielkern.Zwei	784	stimmt	784-mal durchlaufen, Bestand je Methode nachgezählt
+109	Flaschen	Koerper.Flasche	Notfall/BergtourNotfall.cs:152 Bergtour.GibtLuft	0	Verdacht	in 1.967 Spielen nie erreicht
+110	Flaschen	Mitglied.Flaschenplan	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+111	Flaschen	Mitglied.FlascheAbM	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+112	Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+113	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionLager.cs:103 Expedition.Verliere	0	Verdacht	in 1.967 Spielen nie erreicht
+114	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:92 Expedition.Zelte	0	Verdacht	in 1.967 Spielen nie erreicht
+115	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:102 Expedition.Zelte	77	stimmt	77-mal durchlaufen, Bestand je Methode nachgezählt
+116	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:46 Expedition.Mach	1713	stimmt	1713-mal durchlaufen, Bestand je Methode nachgezählt
+117	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:46 Expedition.Mach	1713	stimmt	1713-mal durchlaufen, Bestand je Methode nachgezählt
+118	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:86 Expedition.Bringe	5387	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+119	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:90 Expedition.Bringe	15405	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+120	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:91 Expedition.Bringe	5135	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+121	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:430 Expedition.Abend	1	stimmt	1-mal durchlaufen, Bestand je Methode nachgezählt
+122	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	92	stimmt	92-mal durchlaufen, Bestand je Methode nachgezählt
+123	Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	92	stimmt	92-mal durchlaufen, Bestand je Methode nachgezählt
+124	Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+125	Material	Expeditionslager.DepotKg	Leiten/ExpeditionTag.cs:86 Expedition.Bringe	10774	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+126	Material	Expeditionslager.DepotKg	Leiten/ExpeditionTag.cs:91 Expedition.Bringe	262	Fund F11	Essen und Flaschen aus liegen gebliebener Last werden zu Baumaterial
+127	Material	Expeditionslager.DepotKg	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+128	Material	Vorraete.Material	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+129	Material	Vorraete.Material	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+130	Material	Vorraete.Material	Lager/Vorraete.cs:31 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+131	Material	Vorraete.Material	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+132	Material	Vorraete.Material	Lager/Vorraete.cs:60 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+133	Material	Berggruppe.Haken	Entscheiden/BergtourGehen.cs:58 Bergtour.Gehe	158690	stimmt	158690-mal durchlaufen, Bestand je Methode nachgezählt
+134	Material	Berggruppe.Haken	Entscheiden/BergtourSpeicher.cs:96 Bergtour.LadeGruppe	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+135	Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	82	stimmt	82-mal durchlaufen, Bestand je Methode nachgezählt
+136	Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	427179	stimmt	427179-mal durchlaufen, Bestand je Methode nachgezählt
+137	Material	Mitglied.Abgegeben	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+138	Material	Geher.LastKg	Bewegung/SpielkernBewegung.cs:29 Spielkern.Geher [init]	15650	stimmt	15650-mal durchlaufen, Bestand je Methode nachgezählt
+139	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	8124	stimmt	8124-mal durchlaufen, Bestand je Methode nachgezählt
+140	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	8124	stimmt	8124-mal durchlaufen, Bestand je Methode nachgezählt
+141	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	246	stimmt	246-mal durchlaufen, Bestand je Methode nachgezählt
+142	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	246	stimmt	246-mal durchlaufen, Bestand je Methode nachgezählt
+143	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	162	stimmt	162-mal durchlaufen, Bestand je Methode nachgezählt
+144	Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	162	stimmt	162-mal durchlaufen, Bestand je Methode nachgezählt
+145	Material	Geher.LastKg	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	2778	stimmt	2778-mal durchlaufen, Bestand je Methode nachgezählt
+146	Material	Geher.LastKg	Entscheiden/BergtourSpeicher.cs:36 Bergtour.LadeMitglied	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+147	Material	Geher.LastKg	Entscheiden/Schnellgang.cs:31 Schnellgang.Schaetze	504	stimmt	504-mal durchlaufen, Bestand je Methode nachgezählt
+148	Material	Geher.LastKg	Entscheiden/Schnellgang.cs:52 Schnellgang.Schaetze	504	stimmt	504-mal durchlaufen, Bestand je Methode nachgezählt
+149	Material	Geher.LastKg	Entscheiden/SpielkernEntscheiden.cs:152 Spielkern.Planblick [init]	966	stimmt	966-mal durchlaufen, Bestand je Methode nachgezählt
+150	Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:119 Spielwerte.GibWeiter	0	Verdacht	in 1.967 Spielen nie erreicht
+151	Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:119 Spielwerte.GibWeiter	0	Verdacht	in 1.967 Spielen nie erreicht
+152	Material	Expeditionsteilnehmer.Lasten	Leiten/ExpeditionTag.cs:50 Expedition.Mach	5135	stimmt	5135-mal durchlaufen, Bestand je Methode nachgezählt
+153	Material	Expeditionsteilnehmer.Lasten	Leiten/Expeditionsteile.cs:110 Expeditionsteilnehmer.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+154	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:29 Spielwerte.Packe [init]	343	stimmt	343-mal durchlaufen, Bestand je Methode nachgezählt
+155	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:33 Spielwerte.Packe [init]	678	stimmt	678-mal durchlaufen, Bestand je Methode nachgezählt
+156	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:92 Spielwerte.Verschieben	0	Verdacht	in 1.967 Spielen nie erreicht
+157	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePacken.cs:113 Spielwerte.Rucksaecke [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+158	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePackgrund.cs:21 Spielwerte.Fehlendes [init]	212	stimmt	212-mal durchlaufen, Bestand je Methode nachgezählt
+159	Material	Packstueck.Menge	Seiten/Spiel/SpielwertePackgrund.cs:23 Spielwerte.Fehlendes [init]	253	stimmt	253-mal durchlaufen, Bestand je Methode nachgezählt
+160	Material	Ausstattung._teile	Bewegung/Geher.cs:71 Ausstattung.?	146923	stimmt	146923-mal durchlaufen, Bestand je Methode nachgezählt
+161	Material	Ausstattung._teile	Bewegung/Geher.cs:71 Ausstattung.?	146923	stimmt	146923-mal durchlaufen, Bestand je Methode nachgezählt
+162	Material	Ausstattung._teile	Bewegung/Geher.cs:79 Ausstattung.Verliere	9	stimmt	9-mal durchlaufen, Bestand je Methode nachgezählt
+163	Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag [init]	3723	stimmt	3723-mal durchlaufen, Bestand je Methode nachgezählt
+164	Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne [init]	1203	stimmt	1203-mal durchlaufen, Bestand je Methode nachgezählt
+165	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+166	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	1268	stimmt	1268-mal durchlaufen, Bestand je Methode nachgezählt
+167	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerGefahren.cs:93 Abenteuer.Begegnung	34	stimmt	34-mal durchlaufen, Bestand je Methode nachgezählt
+168	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:110 Abenteuer.Versorge	312881	stimmt	312881-mal durchlaufen, Bestand je Methode nachgezählt
+169	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:111 Abenteuer.Versorge	156433	stimmt	156433-mal durchlaufen, Bestand je Methode nachgezählt
+170	Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerSpeicher.cs:49 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+171	Medizin	Berggruppe.Medizin	Entscheiden/Bergtour.cs:83 Bergtour.Beginne	10106	stimmt	10106-mal durchlaufen, Bestand je Methode nachgezählt
+172	Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:393 Bergtour.Spalte	696	stimmt	696-mal durchlaufen, Bestand je Methode nachgezählt
+173	Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:393 Bergtour.Spalte	696	stimmt	696-mal durchlaufen, Bestand je Methode nachgezählt
+174	Medizin	Berggruppe.Medizin	Entscheiden/BergtourEreignisse.cs:137 Bergtour.Hoehenmedizin	7	stimmt	7-mal durchlaufen, Bestand je Methode nachgezählt
+175	Medizin	Berggruppe.Medizin	Entscheiden/BergtourHelfen.cs:35 Bergtour.Nimmt	86	stimmt	86-mal durchlaufen, Bestand je Methode nachgezählt
+176	Medizin	Berggruppe.Medizin	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe	3008	stimmt	3008-mal durchlaufen, Bestand je Methode nachgezählt
+177	Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:136 Bergtour.Versorge	610	stimmt	610-mal durchlaufen, Bestand je Methode nachgezählt
+178	Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:467 Bergtour.LadeNot	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+179	Medizin	Expeditionslager.Medizin	Leiten/Expedition.cs:80 Expedition.ctor [ctor] [init]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+180	Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:77 Expedition.Visite	82122	stimmt	82122-mal durchlaufen, Bestand je Methode nachgezählt
+181	Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:78 Expedition.Visite	41026	stimmt	41026-mal durchlaufen, Bestand je Methode nachgezählt
+182	Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:89 Expedition.NimmTablette	52	stimmt	52-mal durchlaufen, Bestand je Methode nachgezählt
+183	Medizin	Expeditionslager.Medizin	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+184	Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe	3008	stimmt	3008-mal durchlaufen, Bestand je Methode nachgezählt
+185	Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:246 Spielkern.RechneTag	1504	stimmt	1504-mal durchlaufen, Bestand je Methode nachgezählt
+186	Medizin	Vorraete.Medizin	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+187	Medizin	Vorraete.Medizin	Lager/Vorraete.cs:31 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+188	Medizin	Vorraete.Medizin	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+189	Medizin	Vorraete.Medizin	Lager/Vorraete.cs:60 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+190	Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:74 Fixseile.Lege	21148	stimmt	21148-mal durchlaufen, Bestand je Methode nachgezählt
+191	Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:152 Fixseile.Entferne	537	stimmt	537-mal durchlaufen, Bestand je Methode nachgezählt
+192	Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:166 Fixseile.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+193	Seile	Fixseile._stuecke	Bewegung/Fixseile.cs:171 Fixseile.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+194	Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:78 Fixseile.Lege	12921	stimmt	12921-mal durchlaufen, Bestand je Methode nachgezählt
+195	Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:153 Fixseile.Entferne	1705	stimmt	1705-mal durchlaufen, Bestand je Methode nachgezählt
+196	Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:153 Fixseile.Entferne	1705	stimmt	1705-mal durchlaufen, Bestand je Methode nachgezählt
+197	Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:166 Fixseile.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+198	Seile	Fixseile._amFeld	Bewegung/Fixseile.cs:177 Fixseile.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+199	Seile	Vorraete.Fixseile	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+200	Seile	Vorraete.Fixseile	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+201	Seile	Vorraete.Fixseile	Lager/Vorraete.cs:31 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+202	Seile	Vorraete.Fixseile	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+203	Seile	Vorraete.Fixseile	Lager/Vorraete.cs:60 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+204	Seile	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+205	Seile	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:287 Lagerbuch.RechneVorraete	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+206	Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:30 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+207	Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:31 Vorraete.Nimm	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+208	Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:43 Vorraete.Lege	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+209	Seile	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:60 Vorraete.Laden	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+210	Seile	Expeditionslager.SeileSeit	Leiten/Expedition.cs:373 Expedition.Tag	13050	stimmt	13050-mal durchlaufen, Bestand je Methode nachgezählt
+211	Seile	Expeditionslager.SeileSeit	Leiten/ExpeditionTag.cs:56 Expedition.Mach	406	stimmt	406-mal durchlaufen, Bestand je Methode nachgezählt
+212	Seile	Expeditionslager.SeileSeit	Leiten/Expeditionsteile.cs:138 Expeditionslager.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+213	Seile	Berggruppe.Seile	Entscheiden/Bergtour.cs:227 Bergtour.Angekommen	947	stimmt	947-mal durchlaufen, Bestand je Methode nachgezählt
+214	Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:46 Bergtour.Weiter	7	stimmt	7-mal durchlaufen, Bestand je Methode nachgezählt
+215	Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:56 Bergtour.NimmMit	0	Verdacht	in 1.967 Spielen nie erreicht
+216	Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:62 Bergtour.Entlasse	7	stimmt	7-mal durchlaufen, Bestand je Methode nachgezählt
+217	Seile	Berggruppe.Seile	Entscheiden/BergtourAndere.cs:68 Bergtour.GehtMit	6	stimmt	6-mal durchlaufen, Bestand je Methode nachgezählt
+218	Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte	234	stimmt	234-mal durchlaufen, Bestand je Methode nachgezählt
+219	Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:412 Bergtour.OhnePendelseil	0	Verdacht	in 1.967 Spielen nie erreicht
+220	Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:418 Bergtour.KehreUm	2332	stimmt	2332-mal durchlaufen, Bestand je Methode nachgezählt
+221	Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:430 Bergtour.Fuehre	2	stimmt	2-mal durchlaufen, Bestand je Methode nachgezählt
+222	Seile	Berggruppe.Seile	Entscheiden/BergtourEntscheiden.cs:432 Bergtour.Fuehre	839	stimmt	839-mal durchlaufen, Bestand je Methode nachgezählt
+223	Seile	Berggruppe.Seile	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe	49264	stimmt	49264-mal durchlaufen, Bestand je Methode nachgezählt
+224	Seile	Berggruppe.Seile	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe	49264	stimmt	49264-mal durchlaufen, Bestand je Methode nachgezählt
+225	Seile	Berggruppe.Seile	Entscheiden/BergtourSchlafen.cs:44 Bergtour.SteigtAbZumSchlafen	3	stimmt	3-mal durchlaufen, Bestand je Methode nachgezählt
+226	Seile	Berggruppe.Seile	Entscheiden/BergtourSpeicher.cs:101 Bergtour.LadeGruppe	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+227	Seile	Berggruppe.Seile	Entscheiden/Regie.cs:36 Bergtour.RegieHinueber	0	Verdacht	in 1.967 Spielen nie erreicht
+228	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:108 Bergtour.NotVorbei	93	stimmt	93-mal durchlaufen, Bestand je Methode nachgezählt
+229	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:243 Bergtour.KommenHelfer	41	stimmt	41-mal durchlaufen, Bestand je Methode nachgezählt
+230	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer	2	stimmt	2-mal durchlaufen, Bestand je Methode nachgezählt
+231	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer	2	stimmt	2-mal durchlaufen, Bestand je Methode nachgezählt
+232	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:368 Bergtour.BringeWeiter	718	stimmt	718-mal durchlaufen, Bestand je Methode nachgezählt
+233	Seile	Berggruppe.Seile	Notfall/BergtourNotfall.cs:444 Bergtour.Geh	44	stimmt	44-mal durchlaufen, Bestand je Methode nachgezählt
+234	Seile	Berggruppe.Seile	Seiten/Spiel/Anschluesse.cs:14 Bergtour.PlaneUm	0	Verdacht	in 1.967 Spielen nie erreicht
+235	Seile	Berggruppe.Seile	Teams/Helfen.cs:90 Gemeinschaft.Aufbruch	17	stimmt	17-mal durchlaufen, Bestand je Methode nachgezählt
+236	Seile	Seilschaft.Leute	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe	33679	stimmt	33679-mal durchlaufen, Bestand je Methode nachgezählt
+237	Seile	Seilschaft.Leute	Entscheiden/BergtourSpeicher.cs:101 Bergtour.LadeGruppe	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+238	Seile	Weg._abgeseilt	Bewegung/Weg.cs:142 Weg.Abgeseilt	0	Verdacht	in 1.967 Spielen nie erreicht
+239	Seile	Stelle.Seilarbeit	Bewegung/Weg.cs:35 Stelle.Mit [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+240	Seile	Stelle.Seilarbeit	Entscheiden/BergtourSpeicher.cs:55 Bergtour.LadeWeg	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+241	Seile	Stelle.Seilarbeit	Leiten/SpielkernLeiten.cs:214 Spielkern.LegtSeile	3163	stimmt	3163-mal durchlaufen, Bestand je Methode nachgezählt
+242	Zelte	Abenteuergruppe.Zelte	Abenteuer/Abenteuer.cs:202 Abenteuer.Beginne	1978	stimmt	1978-mal durchlaufen, Bestand je Methode nachgezählt
+243	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	2314	stimmt	2314-mal durchlaufen, Bestand je Methode nachgezählt
+244	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	2314	stimmt	2314-mal durchlaufen, Bestand je Methode nachgezählt
+245	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	2314	stimmt	2314-mal durchlaufen, Bestand je Methode nachgezählt
+246	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+247	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:225 Abenteuer.ZeltPruefen	104140	stimmt	104140-mal durchlaufen, Bestand je Methode nachgezählt
+248	Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:226 Abenteuer.ZeltPruefen	104057	stimmt	104057-mal durchlaufen, Bestand je Methode nachgezählt
+249	Zelte	Lager._zelte	Lager/Lager.cs:78 Lager.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+250	Zelte	Lager._zelte	Lager/Lager.cs:134 Lagerbuch.Baue	571	stimmt	571-mal durchlaufen, Bestand je Methode nachgezählt
+251	Zelte	Lager._zelte	Lager/Lager.cs:148 Lagerbuch.StelleZeltAuf	1154	stimmt	1154-mal durchlaufen, Bestand je Methode nachgezählt
+252	Zelte	Lager._zelte	Lager/Lager.cs:194 Lagerbuch.Flicke	184	stimmt	184-mal durchlaufen, Bestand je Methode nachgezählt
+253	Zelte	Lager._zelte	Lager/Lager.cs:203 Lagerbuch.BaueAb	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+254	Zelte	Lager._zelte	Lager/Lager.cs:220 Lagerbuch.Verliere	0	Verdacht	Vorräte im Tourenlager werden im Spiel nie abgelegt
+255	Zelte	Lager._zelte	Lager/Lager.cs:267 Lagerbuch.HoleNach	116	stimmt	116-mal durchlaufen, Bestand je Methode nachgezählt
+256	Zelte	Lager._zelte	Lager/Lager.cs:268 Lagerbuch.HoleNach	47344	stimmt	47344-mal durchlaufen, Bestand je Methode nachgezählt
+257	Zelte	Expedition.Lager	Leiten/Expedition.cs:80 Expedition.ctor [ctor]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+258	Zelte	Expedition.Lager	Leiten/Expedition.cs:81 Expedition.ctor [ctor]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+259	Zelte	Expedition.Lager	Leiten/Expedition.cs:105 Expedition.Umstellen	3	stimmt	3-mal durchlaufen, Bestand je Methode nachgezählt
+260	Zelte	Expedition.Lager	Leiten/Expedition.cs:105 Expedition.Umstellen	3	stimmt	3-mal durchlaufen, Bestand je Methode nachgezählt
+261	Zelte	Expedition.Lager	Leiten/Expedition.cs:106 Expedition.Umstellen	7	stimmt	7-mal durchlaufen, Bestand je Methode nachgezählt
+262	Zelte	Expedition.Lager	Leiten/ExpeditionMorgen.cs:151 Expedition.Waehle	5	Fund F10	Vorräte des gestrichenen Lagers sind weg
+263	Zelte	Expedition.Lager	Leiten/ExpeditionMorgen.cs:304 Expedition.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+264	Zelte	Berggruppe.ZeltDabei	Entscheiden/Berggruppe.cs:78 Berggruppe.Zelt	0	Verdacht	in 1.967 Spielen nie erreicht
+265	Zelte	Berggruppe.ZeltDabei	Entscheiden/BergtourEntscheiden.cs:391 Bergtour.Spalte	0	Verdacht	in 1.967 Spielen nie erreicht
+266	Funk	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag [init]	3723	stimmt	3723-mal durchlaufen, Bestand je Methode nachgezählt
+267	Funk	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne [init]	1203	stimmt	1203-mal durchlaufen, Bestand je Methode nachgezählt
+268	Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	692	stimmt	692-mal durchlaufen, Bestand je Methode nachgezählt
+269	Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	692	stimmt	692-mal durchlaufen, Bestand je Methode nachgezählt
+270	Funk	Abenteuergruppe.Funk	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+271	Funk	Berggruppe.Funk	Entscheiden/BergtourEntscheiden.cs:392 Bergtour.Spalte [init]	234	stimmt	234-mal durchlaufen, Bestand je Methode nachgezählt
+272	Funk	Berggruppe.Funk	Entscheiden/BergtourSpeicher.cs:90 Bergtour.LadeGruppe [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+273	Funk	Berggruppe.Funk	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe	1504	stimmt	1504-mal durchlaufen, Bestand je Methode nachgezählt
+274	Funk	Expedition.Funk	Leiten/Expedition.cs:80 Expedition.ctor [ctor]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+275	Funk	Expedition.Funk	Leiten/ExpeditionMorgen.cs:303 Expedition.Laden [init]	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+276	Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:172 Abenteuer.Packvorschlag	3723	stimmt	3723-mal durchlaufen, Bestand je Methode nachgezählt
+277	Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:201 Abenteuer.Beginne	1203	stimmt	1203-mal durchlaufen, Bestand je Methode nachgezählt
+278	Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	2220	stimmt	2220-mal durchlaufen, Bestand je Methode nachgezählt
+279	Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	2220	stimmt	2220-mal durchlaufen, Bestand je Methode nachgezählt
+280	Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerSpeicher.cs:50 Abenteuer.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+281	Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:56 Bergtour.NimmMit	0	Verdacht	in 1.967 Spielen nie erreicht
+282	Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:62 Bergtour.Entlasse	26	stimmt	26-mal durchlaufen, Bestand je Methode nachgezählt
+283	Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:68 Bergtour.GehtMit	6	stimmt	6-mal durchlaufen, Bestand je Methode nachgezählt
+284	Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte	616	stimmt	616-mal durchlaufen, Bestand je Methode nachgezählt
+285	Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:394 Bergtour.Spalte	616	stimmt	616-mal durchlaufen, Bestand je Methode nachgezählt
+286	Leute	Berggruppe.Leute	Entscheiden/BergtourSpeicher.cs:91 Bergtour.LadeGruppe	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+287	Leute	Berggruppe.Leute	Leiten/SpielkernLeiten.cs:198 Spielkern.BeginneEtappe	1504	stimmt	1504-mal durchlaufen, Bestand je Methode nachgezählt
+288	Leute	Berggruppe.Leute	Leiten/SpielkernSpaehen.cs:24 Spielkern.BeginneErkundung	0	Verdacht	in 1.967 Spielen nie erreicht
+289	Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:242 Bergtour.KommenHelfer	41	stimmt	41-mal durchlaufen, Bestand je Methode nachgezählt
+290	Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer	3	stimmt	3-mal durchlaufen, Bestand je Methode nachgezählt
+291	Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:251 Bergtour.KommenHelfer	3	stimmt	3-mal durchlaufen, Bestand je Methode nachgezählt
+292	Leute	Berggruppe.Leute	Seiten/Spiel/SpielkernTour.cs:52 Spielkern.StelleGruppe	178	stimmt	178-mal durchlaufen, Bestand je Methode nachgezählt
+293	Leute	Berggruppe.Leute	Teams/Begegnung.cs:185 Gemeinschaft.Trenne	14	stimmt	14-mal durchlaufen, Bestand je Methode nachgezählt
+294	Leute	Berggruppe.Leute	Teams/SpielkernTeams.cs:122 Spielkern.Gruppe	3833	stimmt	3833-mal durchlaufen, Bestand je Methode nachgezählt
+295	Leute	Bergtour.Gruppen	Entscheiden/Bergtour.cs:81 Bergtour.Beginne	11610	stimmt	11610-mal durchlaufen, Bestand je Methode nachgezählt
+296	Leute	Bergtour.Gruppen	Entscheiden/BergtourAndere.cs:48 Bergtour.Weiter	14	stimmt	14-mal durchlaufen, Bestand je Methode nachgezählt
+297	Leute	Bergtour.Gruppen	Entscheiden/BergtourEntscheiden.cs:397 Bergtour.Spalte	234	stimmt	234-mal durchlaufen, Bestand je Methode nachgezählt
+298	Leute	Bergtour.Gruppen	Entscheiden/BergtourSpeicher.cs:83 Bergtour.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+299	Leute	Expedition.Leute	Leiten/Expedition.cs:75 Expedition.ctor [ctor]	0	stimmt	Anlegen der Expedition, läuft in jedem Expeditionsspiel
+300	Leute	Expedition.Leute	Leiten/ExpeditionMorgen.cs:304 Expedition.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+301	Leute	Marsch.Leute	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+302	Leute	Marsch.Traeger	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+303	Leute	Marsch.Traeger	Leiten/Marsch.cs:202 Marsch.Lass	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+304	Leute	Marsch.Traeger	Leiten/Marsch.cs:237 Marsch.Nach	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+305	Leute	Marsch.Tiere	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+306	Leute	Marsch.Tiere	Leiten/Marsch.cs:202 Marsch.Lass	0	Verdacht	Anmarsch wird im Spiel nie gestartet (F13)
+307	Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteAbenteuer.cs:187 Spielwerte.StarteAbenteuer [init]	2406	stimmt	2406-mal durchlaufen, Bestand je Methode nachgezählt
+308	Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:132 Spielwerte.StarteLehrtour [init]	0	nicht im Auftrag	Karriere oder Kindheit
+309	Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:194 Spielwerte.KinderLos [init]	0	nicht im Auftrag	Karriere oder Kindheit
+310	Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteSchluss.cs:32 Spielwerte.NeueRouteLos [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+311	Leute	Tourstand.Leute	Seiten/Spiel/SpielwerteTour.cs:39 Spielwerte.TourStarten [init]	446	stimmt	446-mal durchlaufen, Bestand je Methode nachgezählt
+312	Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:215 Spielwerte.MorgenOeffnen	623	stimmt	623-mal durchlaufen, Bestand je Methode nachgezählt
+313	Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson	318	stimmt	318-mal durchlaufen, Bestand je Methode nachgezählt
+314	Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson	318	stimmt	318-mal durchlaufen, Bestand je Methode nachgezählt
+315	Leute	Tourstand.MorgenLeute	Seiten/Spiel/SpielwerteExpedition.cs:241 Spielwerte.MorgenPerson	318	stimmt	318-mal durchlaufen, Bestand je Methode nachgezählt
+316	Leute	TeamStand.Leute	Seiten/Spiel/Spielwerte.cs:122 Spielwerte.NeueTour [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+317	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteAbenteuer.cs:91 Spielwerte.PasseLeuteAn	8421	stimmt	8421-mal durchlaufen, Bestand je Methode nachgezählt
+318	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:50 Spielwerte.EigeneTour [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+319	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:53 Spielwerte.EigeneZu [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+320	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteEigene.cs:57 Spielwerte.SetzeMit	0	Verdacht	in 1.967 Spielen nie erreicht
+321	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteExpedition.cs:96 Spielwerte.NachErkundung	0	Verdacht	in 1.967 Spielen nie erreicht
+322	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:61 Spielwerte.KindheitFertig	0	nicht im Auftrag	Karriere oder Kindheit
+323	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:129 Spielwerte.StarteLehrtour [init]	0	nicht im Auftrag	Karriere oder Kindheit
+324	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:168 Spielwerte.KinderPlane [init]	0	nicht im Auftrag	Karriere oder Kindheit
+325	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteKindheit.cs:206 Spielwerte.NachLehre [init]	0	nicht im Auftrag	Karriere oder Kindheit
+326	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteNeu.cs:45 Spielwerte.NeuFertig	80	stimmt	80-mal durchlaufen, Bestand je Methode nachgezählt
+327	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteSchluss.cs:22 Spielwerte.StarteNeueRoute [init]	0	Verdacht	in 1.967 Spielen nie erreicht
+328	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteTeam.cs:75 Spielwerte.Nimm	11638	stimmt	11638-mal durchlaufen, Bestand je Methode nachgezählt
+329	Leute	TeamStand.Leute	Seiten/Spiel/SpielwerteTeam.cs:76 Spielwerte.Weg	3808	stimmt	3808-mal durchlaufen, Bestand je Methode nachgezählt
+330	Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:58 Gemeinschaft.Nimm	4222	stimmt	4222-mal durchlaufen, Bestand je Methode nachgezählt
+331	Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:67 Gemeinschaft.Entlasse	0	Verdacht	in 1.967 Spielen nie erreicht
+332	Leute	Gemeinschaft.Teams	Teams/Gemeinschaft.cs:76 Gemeinschaft.SetzeSpieler	141	stimmt	141-mal durchlaufen, Bestand je Methode nachgezählt
+333	Leute	Gemeinschaft.Teams	Teams/Tage.cs:18 Gemeinschaft.RaeumeAuf	2263	stimmt	2263-mal durchlaufen, Bestand je Methode nachgezählt
+334	Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:6 Kartei.Leihe	0	nicht im Auftrag	Karriere oder Kindheit
+335	Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:8 Kartei.LeereGaeste	0	nicht im Auftrag	Karriere oder Kindheit
+336	Leute	Kartei._alle	Karriere/Fern/KarteiFern.cs:9 Kartei.Zurueck	0	nicht im Auftrag	Karriere oder Kindheit
+337	Leute	Kartei._alle	Kletterer/Kartei.cs:33 Kartei.Entferne	11746	stimmt	11746-mal durchlaufen, Bestand je Methode nachgezählt
+338	Leute	Kartei._alle	Kletterer/Kartei.cs:46 Kartei.Trage	24800	stimmt	24800-mal durchlaufen, Bestand je Methode nachgezählt
+339	Leute	Kartei._alle	Kletterer/Kartei.cs:67 Kartei.LeereGanz	1510	stimmt	1510-mal durchlaufen, Bestand je Methode nachgezählt
+340	Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:49 Spielkern.Frisch	0	nicht im Auftrag	Karriere oder Kindheit
+341	Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:70 Spielkern.BeendeFern	0	nicht im Auftrag	Karriere oder Kindheit
+342	Leute	Spielkern._koerper	Karriere/Fern/SpielkernFern.cs:97 Spielkern.NimmFern	0	nicht im Auftrag	Karriere oder Kindheit
+343	Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:13 Spielkern.SetzeKoerper	0	nicht im Auftrag	Karriere oder Kindheit
+344	Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:13 Spielkern.SetzeKoerper	0	nicht im Auftrag	Karriere oder Kindheit
+345	Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:22 Spielkern.KoerperAusDerWelt	0	nicht im Auftrag	Karriere oder Kindheit
+346	Leute	Spielkern._koerper	Karriere/Leute/KoerperForm.cs:22 Spielkern.KoerperAusDerWelt	0	nicht im Auftrag	Karriere oder Kindheit
+347	Leute	Spielkern._koerper	Kletterer/Hochtraeger.cs:136 Spielkern.EntlasseHochtraeger	8	stimmt	8-mal durchlaufen, Bestand je Methode nachgezählt
+348	Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:29 Spielkern.Koerper	205610	stimmt	205610-mal durchlaufen, Bestand je Methode nachgezählt
+349	Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:37 Spielkern.VergissKoerper	2713	stimmt	2713-mal durchlaufen, Bestand je Methode nachgezählt
+350	Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:38 Spielkern.VergissKoerper	0	Verdacht	in 1.967 Spielen nie erreicht
+351	Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:95 Spielkern.LadeKoerper	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+352	Leute	Spielkern._koerper	Koerper/SpielkernKoerper.cs:96 Spielkern.LadeKoerper	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft
+353	Leute	Spielkern._koerper	Leiten/SpielkernExpedition.cs:52 Spielkern.Entlasse	506	stimmt	506-mal durchlaufen, Bestand je Methode nachgezählt
+354	Leute	Spielkern._koerper	Teams/SpielkernTeams.cs:158 Spielkern.Fort	7424	stimmt	7424-mal durchlaufen, Bestand je Methode nachgezählt
+355	Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	246	stimmt	246-mal durchlaufen, Bestand je Methode nachgezählt
+356	Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	246	stimmt	246-mal durchlaufen, Bestand je Methode nachgezählt
+357	Leute	Verschollene._alle	Notfall/Verschollene.cs:119 Verschollene.Laden	0	stimmt	Laden aus dem Spielstand, über Liste 1 geprüft

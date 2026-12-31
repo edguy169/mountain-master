@@ -357,4 +357,82 @@ public static class Repro
         }
         Console.WriteLine($"versucht {versucht}");
     }
+    /// <summary>Eine Nacht mit Flasche im obersten Lager: Flaschen im Lager und am Körper vorher und nachher.</summary>
+    public static void Nacht(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; fertig = true; int i = X.Lager.Count - 1; var l = X.Lager[i];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Flaschen", 10.0); Laeufe.Setze(l, "Rationen", 40.0);
+            var wer = X.Da.Take(2).ToArray(); foreach (var x in X.Leute) if (!wer.Contains(x) && x.Wo == i) Laeufe.Setze(x, "Wo", 0);
+            foreach (var x in wer) Laeufe.Setze(x, "Wo", i);
+            double Alle() => X.Lager.Sum(a => a.Flaschen) + X.Leute.Sum(a => a.M.Koerper.Sauerstoff.Summe) / 16;
+            var abend = X.GetType().GetMethod("Abend", I)!;
+            Console.WriteLine($"Lager {i} auf {l.Hoehe:0} m, {wer.Length} Leute");
+            for (int nacht = 1; nacht <= 6; nacht++)
+            {
+                double vor = Alle(), lv = l.Flaschen; abend.Invoke(X, new object[] { new Dictionary<int, MountainMaster.Kern.Leiten.Tagesauftrag>() });
+                Console.WriteLine($"Nacht {nacht}: alles vorher {vor:0.00}, nachher {Alle():0.00}; im Lager {lv:0.00} -> {l.Flaschen:0.00}; am Körper " + string.Join(" ", wer.Select(x => $"{x.M.Koerper.Sauerstoff.Summe / 16:0.00}{(x.M.Lebt ? "" : " tot")}")));
+                foreach (var x in wer) Laeufe.Setze(x, "Wo", i);
+            }
+        });
+    }
+    /// <summary>Eine Last, die nur halb ankommt: was aus dem liegen gebliebenen Essen und den Flaschen wird.</summary>
+    public static void Depot(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; fertig = true; int bis = 1; var u = X.Lager[0]; var l = X.Lager[1];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Rationen", 0.0); Laeufe.Setze(l, "Flaschen", 0.0); Laeufe.Setze(l, "MaterialKg", 0.0); Laeufe.Setze(l, "DepotKg", 0.0);
+            var bringe = X.GetType().GetMethod("Bringe", I)!;
+            void Zeig(string was) => Console.WriteLine($"{was,-34} Lager 0: Essen {u.Rationen,7:0.0} Flaschen {u.Flaschen,5:0.0} Material {u.MaterialKg,7:0.0} | Lager 1: Essen {l.Rationen,5:0.0} Flaschen {l.Flaschen,4:0.0} Material {l.MaterialKg,6:0.0} Depot {l.DepotKg,6:0.0} kg");
+            Zeig("vorher");
+            bringe.Invoke(X, new object[] { bis, 0.0001, 0, 60.0 }); Zeig("60 kg los, fast nichts kommt an");
+            for (int v = 0; v < 20 && l.DepotKg > 0.5; v++) bringe.Invoke(X, new object[] { bis, l.DepotKg, 0, 0.001 });
+            Zeig("Depot geholt");
+        });
+    }
+    /// <summary>Spiele über die Knöpfe: bei wie vielen ist festes Seil eingepackt, und wird je eines gelegt?</summary>
+    public static void Seil(int sekunden)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        object Wert(object o, string n) => o.GetType().GetProperty(n, I)?.GetValue(o) ?? o.GetType().GetField(n, I)?.GetValue(o);
+        var uhr = System.Diagnostics.Stopwatch.StartNew(); int spiele = 0, mitSeil = 0, mitSeilAmBerg = 0, schritte = 0, gelegt = 0; string beispiel = null;
+        for (int nr = 0; uhr.Elapsed.TotalSeconds < sekunden; nr++)
+        {
+            double eingepackt = 0; bool amBerg = false; var touren = new HashSet<MountainMaster.Kern.Entscheiden.Bergtour>();
+            try
+            {
+                Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (k, wo) =>
+                {
+                    if (k.Expedition is not null) return;
+                    if (k.Bergtour is { } t) { if (touren.Add(t)) { var z = Wert(k.Werte, "_z"); if (z is not null && Wert(z, "Packliste") is System.Collections.IEnumerable p) foreach (System.Collections.IEnumerable sack in p) foreach (var st in sack) if ((string)Wert(st, "Teil") == "fixseil") eingepackt = Math.Max(eingepackt, Convert.ToDouble(Wert(st, "Menge"))); } amBerg = true; }
+                });
+                spiele++;
+            }
+            catch (Exception) { }
+            foreach (var t in touren) foreach (var st in t.Verlauf.Stuecke) { schritte++; if (st.FixseilGelegt > 0) gelegt++; }
+            if (eingepackt > 0) { mitSeil++; if (amBerg) mitSeilAmBerg++; beispiel ??= $"Spiel {nr}: {eingepackt} Stück eingepackt"; }
+        }
+        Console.WriteLine($"{spiele} Spiele, {mitSeil} Touren mit festem Seil im Rucksack ({beispiel}), {schritte} Stücke Weg, davon mit gelegtem Seil: {gelegt}");
+    }
+    /// <summary>"Ein Lager weniger": was aus den Vorräten des gestrichenen Lagers wird.</summary>
+    public static void Lagerweg(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; if (X.Lager.Count < 3) return; fertig = true; var l = X.Lager[1];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Rationen", 50.0); Laeufe.Setze(l, "Flaschen", 5.0); Laeufe.Setze(l, "MaterialKg", 80.0); Laeufe.Setze(l, "DepotKg", 20.0);
+            void Zeig(string was) => Console.WriteLine($"{was}: {X.Lager.Count} Lager, Essen {X.Lager.Sum(a => a.Rationen):0.0}, Flaschen {X.Lager.Sum(a => a.Flaschen):0.0}, Material {X.Lager.Sum(a => a.MaterialKg + a.DepotKg):0.0} kg");
+            Zeig("vorher ");
+            var w = X.GetType().GetMethod("Waehle", I)!; var typ = Nullable.GetUnderlyingType(w.GetParameters()[1].ParameterType) ?? w.GetParameters()[1].ParameterType;
+            var ctor = typ.GetConstructors().OrderByDescending(c => c.GetParameters().Length).First();
+            var arg = ctor.GetParameters().Select(p => p.ParameterType.IsEnum ? Enum.Parse(p.ParameterType, "WenigerLager") : p.ParameterType.IsValueType ? Activator.CreateInstance(p.ParameterType) : null).ToArray();
+            w.Invoke(X, new object[] { 1, ctor.Invoke(arg) });
+            Zeig("nachher");
+        });
+    }
 }
