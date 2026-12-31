@@ -235,10 +235,11 @@ public sealed partial class Massiv : IDisposable
         else
             Orte = o.EnumerateArray().Select((e, i) => new Bergort(i, Text(e, "art") ?? "ort", Text(e, "name") ?? "", Komma(e, "x") ?? 0, Komma(e, "y") ?? 0, Komma(e, "z") ?? 0,
                 Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"),
-                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false)).ToArray();
+                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false, (Text(e, "geschichte") ?? Text(e, "name")) is { } alt && alt.Split(" | ").All(n => Jahreszahl.IsMatch(Klammern.Replace(n, ""))))).ToArray();
         return true;
     }
 
+    private static readonly System.Text.RegularExpressions.Regex Jahreszahl = new(@"\b1[89]\d\d\b|\b20\d\d\b", System.Text.RegularExpressions.RegexOptions.CultureInvariant), Klammern = new(@" \([^)]*\)", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
     private static Route[] LiesRouten(JsonElement r, string kurz, LadeBericht b)
     {
         var liste = new List<Route>();

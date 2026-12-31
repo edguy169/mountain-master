@@ -137,7 +137,7 @@ public static class GelaendeTests
                 var soll = Enumerable.Range(0, g.N).Where(i => { double a = g.X[i] - x, b = g.Y[i] - y; return a * a + b * b <= r * r; }).ToList();
                 Ist.Folge(soll, g.FelderInDerNaehe(x, y, r), "Felder in der Nähe");
                 var orte = g.OrteInDerNaehe(x, y, weit);
-                Ist.Gleich(g.Orte.Count(p => Math.Pow((float)p.X - x, 2) + Math.Pow((float)p.Y - y, 2) <= weit * weit), orte.Count, "Orte in der Nähe");
+                Ist.Gleich(g.Orte.Count(p => p.Art != "verweis" && Math.Pow((float)p.X - x, 2) + Math.Pow((float)p.Y - y, 2) <= weit * weit), orte.Count, "Orte in der Nähe");
             }
         }
         var e = Probenhilfe.Gelaende(Ort.Eiger);

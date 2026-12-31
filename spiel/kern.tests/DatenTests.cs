@@ -52,6 +52,25 @@ public static class DatenTests
         }
     }
 
+    /// <summary>KARTEN-S 6: Auf keiner Karte steht ein Ort mit zwei Höhen, und kein Lagerplatz heißt nach Nummer, Jahr oder Nation. Die genaue Prüfung ist verfahren/ortsnamen_pruefen.py.</summary>
+    [Pruefung]
+    public static void Orte_stehen_nur_einmal_und_Lager_heissen_nach_dem_Ort()
+    {
+        var falsch = new List<string>(); int lager = 0, karten = 0; var nummer = new System.Text.RegularExpressions.Regex(@"^(Lager|Biwak|Hochlager) ?(\d|[IVX]+\b)|\b(1[89]\d\d|20[0-4]\d)\b(?! m)|\((?!\d)|\b(der|den) (Briten|Amerikaner|Franzosen|Japaner|Italiener|Sowjets|Russen|Polen|Deutschen)\b");
+        foreach (string verzeichnis in Karten())
+        {
+            using var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "orte.json"))); karten++; string karte = Path.GetFileName(verzeichnis); var hoehen = new Dictionary<string, double>(StringComparer.Ordinal);
+            foreach (var o in d.RootElement.EnumerateArray())
+            {
+                string art = o.GetProperty("art").GetString()!, name = o.GetProperty("name").GetString()!; double z = o.GetProperty("z").GetDouble(); if (art == "verweis" || name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;
+                if (hoehen.TryGetValue(name, out double da) && Math.Abs(da - z) > 30) falsch.Add($"{karte}: {name} auf {da} und {z} m"); else hoehen[name] = z;
+                if (art != "lager") continue; lager++; if (nummer.IsMatch(name)) falsch.Add($"{karte}: {name}"); foreach (string feld in new[] { "name_en", "lage", "lage_en" }) if (!o.TryGetProperty(feld, out var t) || string.IsNullOrEmpty(t.GetString())) falsch.Add($"{karte}: {name} ohne {feld}");
+            }
+        }
+        Console.WriteLine($"       {karten} Karten, {lager} Lagerplätze"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
+    }
+    private static IEnumerable<string> Karten() => new[] { Path.Combine(Ort.Wurzel(), "massive"), Path.Combine(Ort.Wurzel(), "..", "mountain-master-maps") }.Where(Directory.Exists).SelectMany(d => Directory.GetDirectories(d, "massiv_*")).Where(d => File.Exists(Path.Combine(d, "orte.json")));
+
     [Pruefung]
     public static void Alte_Karten_ohne_Baender_laden_weiter()      // KARTEN-S
     {

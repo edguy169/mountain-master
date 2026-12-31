@@ -101,7 +101,7 @@ def suche_name(S,s,ziel):
             if k and w.search(a['name'] or '') and min(a['von'],a['bis'])-250<=s['z']<=max(a['von'],a['bis'])+250:c.append((not passt(r),1,0,(r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt')))
     if c:return min(c,key=lambda q:q[:3])[3]
     for x in S.orte:
-        if x['art']!='gipfel' and w.search(x['name'] or '') and nah(x['z']) and RT and 0<=x['feld']<S.n:
+        if x['art'] not in('gipfel','verweis') and w.search(alter_name(x) or '') and nah(x['z']) and RT and 0<=x['feld']<S.n:
             r=next((r for r in RT if passt(r)),None)
             if r and min(np.hypot(F['x'][q]-x['x'],F['y'][q]-x['y']) for q in r['felder'])<1500:return r,int(x['feld']),None,'Ort'
 def schneide(S,r,f,s):
@@ -152,6 +152,7 @@ def ist_lager(s):
     """Die Liste sagt, dass man an dieser Stelle lagern kann"""
     return s['art']=='Lagerplatz' or bool(re.search(r'^lager\b|biwak\b|biwakschachtel',s['name'],re.I)) or any(LAGER.search(s[k]) for k in('was','folge')) and not re.search(r'kaum biwak|platz von lager',s['folge'],re.I)
 def guete(name):return 1 if re.search(r'biwak|bivouac|schneehöhle|eishöhle',name,re.I) else 2      # wie in recherche.py: ein bekanntes Lager ohne Angabe ist ein enger Platz, ein Biwak ein Notbiwak
+def alter_name(x):return x.get('geschichte') or x['name']      # seit KARTEN-S 6 heißen Lagerplätze nach dem Ort, Biwak und Nummer stehen im alten Namen
 def lager_richten(S,J,melde):
     """Güte der Lagerplätze (0 Sitzbiwak, 1 Notbiwak, 2 enger, 3 guter Platz). In einem Teil der Recherche stand dort die Nummer des Lagers oder die Zahl der Betten (KARTEN-S 2). Rückgabe Zahl der berichtigten Orte"""
     F=S.F;nr=set();n=0;zu={}
@@ -161,9 +162,9 @@ def lager_richten(S,J,melde):
     for x in S.orte:
         f=x['feld'];w=x.get('lager');zahl=isinstance(w,(int,float));g=None
         if x['art'] not in('lager','huette'):continue
-        if zahl and w>3 or F['lager'][f]>3 and not zahl:g=3 if x['art']=='huette' else guete(x['name'])
-        elif x['art']=='lager' and zahl and ((x['name'],x['z']) in nr or w==0 and re.search(r'asislager|campingplatz|fuß des berges',x['name'],re.I)):g=guete(x['name'])
-        elif x['art']=='lager' and not zahl and F['lager'][f]==0:g=guete(x['name'])
+        if zahl and w>3 or F['lager'][f]>3 and not zahl:g=3 if x['art']=='huette' else guete(alter_name(x))
+        elif x['art']=='lager' and zahl and ((alter_name(x).split(' | ')[0],x['z']) in nr or w==0 and re.search(r'asislager|campingplatz|fuß des berges',alter_name(x),re.I)):g=guete(alter_name(x))
+        elif x['art']=='lager' and not zahl and F['lager'][f]==0:g=guete(alter_name(x))
         if g is None:continue
         if g!=w or F['lager'][f]!=g:zu[f]=max(zu.get(f,0),g);n+=1;melde.append('Lagerplatz %s: %d statt %s'%(x['name'][:60],g,w if zahl else int(F['lager'][f])))
         if zahl:x['lager']=g
@@ -178,7 +179,7 @@ def lager_fehlt(F,orte):
     aus=['Feld %d: Lagerwert %d'%(f,F['lager'][f]) for f in np.flatnonzero(F['lager']>3)[:5]]
     for x in orte:
         if not 0<=x['feld']<len(F['lager']) or F['lager'][x['feld']]>0:continue
-        if x.get('stelle') and ist_lager(dict(art=x['stelle'],name=x['name'],was=x.get('was') or '',folge=x.get('folge') or '')) or x['art']=='lager' and not (x.get('lager')==0 and not re.search(r'asislager',x['name'],re.I)):aus.append(x['name'])      # Güte 0 aus der Recherche ist ein Sitzbiwak
+        if x.get('stelle') and ist_lager(dict(art=x['stelle'],name=x['name'],was=x.get('was') or '',folge=x.get('folge') or '')) or x['art']=='lager' and not (x.get('lager')==0 and not re.search(r'asislager',alter_name(x),re.I)):aus.append(alter_name(x))      # Güte 0 aus der Recherche ist ein Sitzbiwak
     return aus
 def lauf(o,projekt=KP,probe=False,nur=False):
     import routen_nachtragen as RN
@@ -204,7 +205,7 @@ def lauf(o,projekt=KP,probe=False,nur=False):
             if nur and (q is None or q[3]=='Höhe'):n_=suche_name(S,s,t);q=n_+(1,) if n_ else q      # +1: über den Namen gefunden, das Feld muss dazu passen
             L_.append((s,t,q))
     if nur:L_.sort(key=lambda q:q[2] is not None and q[2][3]=='Höhe')      # erst, was in den Daten beim Namen steht
-    voll={x['feld']:x['name'] for x in S.orte if x['art']!='gipfel'}
+    voll={x['feld']:x['name'] for x in S.orte if x['art'] not in('gipfel','verweis')}
     for s,t,q in L_:
         if q is None:fehlt.append(s['name']);offen.append((s['name'],s['z'],'keine passende Route oder Höhe auf der Karte'));continue
         if nur and q[3]=='Höhe' and (not s['sicher'] or s['route']=='*'):offen.append((s['name'],s['z'],'Höhe nur geschätzt' if not s['sicher'] else 'keine bestimmte Route'));continue      # unsichere Lagen stehen im Bericht, nicht im Spiel
@@ -216,7 +217,7 @@ def lauf(o,projekt=KP,probe=False,nur=False):
             if n_ and not n_.startswith(s['name']):offen.append((s['name'],s['z'],'an dieser Höhe liegt schon '+n_[:50]));continue
             if s['art'] in FELS and (F['fels'][f_]==0 or F['art'][f_]!=2 and s['art']!='Band') or s['art'] in('Eisfeld','Eisabbruch') and F['eis'][f_]==0 and F['gletscher'][f_]==0:offen.append((s['name'],s['z'],'das Feld an dieser Höhe passt nicht zur Stelle'));continue
         if mk and not nur:mk['name']=s['name']
-        r,f,felder,wie=q;e=s['setze'];alt=mk if nur and mk else next((x for x in S.orte if x['name']==s['name'] and abs(x['z']-s['z'])<120 and x['art']!='gipfel'),None)
+        r,f,felder,wie=q;e=s['setze'];alt=mk if nur and mk else next((x for x in S.orte if x['name']==s['name'] and abs(x['z']-s['z'])<300 and x['art'] not in('gipfel','verweis')),None)
         if e.get('eisabbruch') or s['art']=='Eisabbruch':
             kb=[x for x in S.kfg.get('eisbrueche',[]) if x['name'].startswith(s['name'])]
             if kb:      # die Kante selbst liegt neben der Route: das Feld mitten auf der Linie der Konfig
