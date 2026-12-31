@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -167,7 +167,7 @@ public sealed partial class Spielwerte
     {
         get
         {
-            if (!_t.Laeuft && _t.Bericht is null || _kern.Gelaende is not { } g || _kern.Welt is not { } w || Tourlinie is not { } l) return null; if (_t.Bericht is { } b) return new Tourort("bericht", l, b.Glied, b.Glied, 12, false, false, Array.Empty<AndererAmBerg>(), null, true);
+            if (!_t.Laeuft && _t.Bericht is null || _kern.Gelaende is not { } g || _kern.Welt is not { } w || Tourlinie is not { } l) return null; if (_t.Bericht is { } b) return new Tourort("bericht", l, b.Glied, b.Glied, 12, false, false, Array.Empty<AndererAmBerg>(), null, true, b.Ab);
             if (Ex is { } x && !_t.Unterwegs) { int feld = x.Lager[Math.Clamp(x.Leute.First(p => p.Nummer == _t.Ich).Wo, 0, x.Letztes)].Feld, i = Math.Max(0, Array.IndexOf(_kern.Ansicht.LinieAus(l).Felder.ToArray(), feld)); return new Tourort("lager", l, i, i, 12, false, true, Andere(), null); }
             if (Gruppe is not { } gr) return null; var weg = gr.Weg ?? gr.Auf; int bis = 0; for (int i = 0; i < Math.Min(gr.Stelle, weg.Stellen.Count); i++) bis += weg.Stellen[i].Glieder.Length; int naechster = bis; for (int i = gr.Stelle; i < weg.Stellen.Count; i++) { naechster += weg.Stellen[i].Glieder.Length; if (weg.Stellen[i].Ort >= 0) break; }
             double uhr = Szene?.Uhr ?? gr.Jetzt.TimeOfDay.TotalHours; var irr = gr.WeissVerirrt ? new Verirrung(true, bis, false, Array.Empty<int>()) : null; return new Tourort(_t.Beginn + (gr.Abwaerts ? "|ab" : "|auf") + (_t.Erkundet ? "|erkundet" : ""), l, bis, Math.Max(bis, naechster - 1), uhr, w.Wetter.Um(w.Zone, g.Z[gr.Feld], Tourtag, uhr).SchlechteSicht, !_t.Unterwegs, Andere(), irr);

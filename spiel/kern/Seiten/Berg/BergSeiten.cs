@@ -80,6 +80,8 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("grund", Typ.Text, "warum man noch nicht planen kann, sonst leer"),
         new Angabe("fertig", Typ.Text, "Beschriftung des Knopfs zum Fertigmachen"),
         new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"),
+        new Angabe("genau", Typ.Wahrheit, "ja in einer großen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten"),
+        new Angabe("zone", Typ.Objekt, "die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer"),
         new Angabe("bekannte", Typ.Liste, "beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name"))
     {
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
@@ -89,6 +91,9 @@ public sealed class LinieSeite : BergplanSeite
         Auswahl("zu_ende", "Die Figur macht die Linie fertig (Antwort werte)", Tu((q, _) => A.MacheFertig(q)));
         Auswahl("vorschlag", "Eine vorgeschlagene Linie nehmen (Antwort werte)", Tu((q, d) => A.NimmVorschlag(q, Zahl(d, "nr"))), nr);
         Auswahl("umweg", "Einen Umweg nehmen (Antwort werte)", Tu((q, d) => A.NimmUmweg(q, Zahl(d, "nr"))), nr);
+        Auswahl("seitenweg", "Links oder rechts um die Zone herum (Antwort werte)", Tu((q, d) => A.NimmSeitenweg(q, Zahl(d, "nr"))), nr);
+        Auswahl("mitten_durch", "Doch durch die Zone (Antwort werte)", Tu((q, _) => A.MittenDurch(q)));
+        Auswahl("zone_zu", "Die Zone wieder schließen (Antwort werte)", Tu((q, _) => A.WaehleZone(q, -1, -1)));
         Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
         Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.NachRoute : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.KannWechseln ? Seitennamen.Route : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
@@ -97,7 +102,7 @@ public sealed class LinieSeite : BergplanSeite
     protected override JsonObject Leer() => new()
     {
         ["felder"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
-        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["bekannte"] = new JsonArray(),
+        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["genau"] = true, ["zone"] = new JsonObject(), ["bekannte"] = new JsonArray(),
     };
 }
 
@@ -125,13 +130,16 @@ public sealed class Berg3DSeite : Seite
             SeitenName,
             new Angabe("modus", Typ.Text, "route (ansehen), linie (zeichnen, alle Felder farbig) oder tour (nur die eigene Linie)"),
             new Angabe("zeigt", Typ.Liste, "Felder mit Farbe und Muster"),
-            new Angabe("linien", Typ.Liste, "je art (weg, route, luecke, umweg, fussweg, seil, spur), felder und route (Kennung in der Karte, sonst leer)"),
+            new Angabe("linien", Typ.Liste, "je art (weg, route, luecke, umweg, fussweg, abstieg, seil, spur), felder und route (Kennung in der Karte, sonst leer)"),
             new Angabe("ringe", Typ.Liste, "Felder, die man als Nächstes antippen kann"),
             new Angabe("marken", Typ.Liste, "schwerste und gefährlichste Stellen, je nr, feld, art (schwer oder gefahr) und an"),
-            new Angabe("leute", Typ.Liste, "andere, je name, feld und blass (nur gehört, nicht gesehen)"),
+            new Angabe("leute", Typ.Liste, "andere, je name, feld und blass (nur gehört, nicht gesehen), die eigenen Leute im Lager dazu links (ja, das Schild steht links vom Punkt)"),
             new Angabe("frage", Typ.Zahl, "Feld mit Fragezeichen, wenn man merkt, dass man verirrt ist, sonst minus 1"),
             new Angabe("ich", Typ.Objekt, "die eigene Linie und wo man ist, mit schluessel, route, felder, glied, irr (Irrwege) und sekunden (so lange wandert der Punkt), leer vor der Tour"),
-            new Angabe("schilder", Typ.Liste, "je name, art (gipfel, huette, lager, depot), feld, x, y, z und wichtig, dazu ziel (ja) beim Berg, auf den man will"),
+            new Angabe("schilder", Typ.Liste, "je name, art (gipfel, huette, lager, depot, eigen (Lager der eigenen Expedition), geplant), feld, x, y, z und wichtig, dazu ziel (ja) beim Berg, auf den man will"),
+            new Angabe("genau", Typ.Wahrheit, "ja, wenn man hier Feld für Feld plant, nein am Berg mit Wegpunkten und Zonen"),
+            new Angabe("zonen", Typ.Liste, "Gefahrenzonen am Berg, je nr, art (0 Lawinen, 1 Steinschlag, 2 Eisschlag), name, feld (Mitte), felder und an"),
+            new Angabe("punkte", Typ.Liste, "Felder, die der Spieler selbst angeklickt hat"),
             new Angabe("lager", Typ.Objekt, "Basislager oder Ausgangspunkt mit feld und name, leer wenn es keinen gibt. Es ist immer zu sehen"),
             new Angabe("ende", Typ.Zahl, "Feld, an dem die gemalte Linie gerade aufhört, sonst minus 1. Dort sind beim Malen Farben zu sehen, und der Blick wandert mit"),
             new Angabe("licht", Typ.Objekt, "hoch und richtung der Sonne in Grad, dunkel (so viele Grad unter dem Horizont ist Nacht), halb und weg (schlechte Sicht in Metern, 0 heißt klar) und lampe in Metern"),
@@ -149,6 +157,7 @@ public sealed class Berg3DSeite : Seite
         new NachrichtenArt("feld", "Ein Klick auf ein Feld (Antwort feld, beim Zeichnen kommt es zur Linie dazu)", SeitenName, new Angabe("feld", Typ.Zahl, "Nummer des Felds")),
         new NachrichtenArt("strich", "Eine Linie mit gedrückter Maustaste (Antwort bild)", SeitenName, new Angabe("felder", Typ.Liste, "Felder in der Reihenfolge, in der die Maus darüber ging")),
         new NachrichtenArt("marke", "Eine markierte Stelle angeklickt (Antwort bild)", SeitenName, new Angabe("nr", Typ.Zahl, "Nummer der Stelle")),
+        new NachrichtenArt("zone", "Ein Klick auf eine Gefahrenzone (Antwort bild)", SeitenName, new Angabe("nr", Typ.Zahl, "Nummer der Zone"), new Angabe("feld", Typ.Zahl, "Feld unter der Maus")),
         new NachrichtenArt("da", "Die Gegend ist fertig gezeichnet (keine Antwort)", new Angabe("ms", Typ.Zahl, "wie lange es vom Öffnen an gedauert hat, fürs Protokoll")),
     };
 
@@ -176,6 +185,10 @@ public sealed class Berg3DSeite : Seite
                 break;
             case "strich":
                 a.Strich(q, daten["felder"]!.AsArray().Select(x => (int)x!.GetValue<double>()).ToArray());
+                Neu(seite, bruecke); a.SchickeBild(bruecke, seite);
+                break;
+            case "zone":
+                a.WaehleZone(q, (int)daten["nr"]!.GetValue<double>(), (int)daten["feld"]!.GetValue<double>());
                 Neu(seite, bruecke); a.SchickeBild(bruecke, seite);
                 break;
             case "marke":

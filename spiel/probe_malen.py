@@ -33,9 +33,9 @@ async def klick_feld(s,f):
     p=await s.g.evaluate("f=>{const A=Berg3D.ansicht,p=A.ort(f),b=document.querySelector('.berg3d .bild').getBoundingClientRect();if(!p||p[0]<8||p[1]<64||p[0]>b.width-8||p[1]>b.height-8)return null;if(!A.S.vorn){const t=A.tippe(p[0],p[1]);if(!t||t.id!==f)return null}return [b.x+p[0],b.y+p[1]]}",f)
     if not p:return False
     await s.g.mouse.move(*p);await s.g.mouse.click(*p);await s.g.wait_for_timeout(250);await s.berg();await s.g.wait_for_timeout(750);await s.berg();return True
-async def male(s,route,schritt=5,von=0,bis=None):
+async def male(s,route,teil=0):
     """Malt die Linie einer bekannten Route Punkt für Punkt nach, ohne die Kamera selbst zu bewegen: der Blick muss von allein mitwandern."""
-    l=await s.g.evaluate("r=>Berg3D.ansicht.S.routen.find(x=>x.name.includes(r)&&x.felder.length>1).felder",route);l=l[von:bis];gut=fehl=0;k=0
+    l=await s.g.evaluate("r=>Berg3D.ansicht.S.routen.find(x=>x.name.includes(r)&&x.felder.length>1).felder",route);h=len(l)*3//5;l=l[:h] if teil==0 else l[h:];gut=fehl=0;k=0;schritt=5 if h>16 else 3
     while k<len(l):
         if await klick_feld(s,l[k]):gut+=1;k=len(l)-1 if k<len(l)-1<k+schritt else k+schritt
         else:fehl+=1;k+=1
@@ -47,11 +47,11 @@ async def wand_malen(s,ok,name,route,bild):
     g=s.g
     await s.klick(merk='zeichnen',nach='linie');await s.berg();await g.wait_for_timeout(1500);await s.pruefe(name+', Malen leer')
     ok(await g.evaluate('Berg3D.ansicht.S.vorn'),name+': beim Malen ist die Wand von vorn gleich offen');await s.foto(f'spieltest2_{bild}_wand_leer.jpg')
-    l,gut,fehl=await male(s,route,bis=24);await s.foto(f'spieltest2_{bild}_wand_mitte.jpg');await zeit(s,'erste Punkte')
-    l,gut2,fehl2=await male(s,route,von=24);da=await felder(s);ok(gut+gut2>4 and l[-1] in da,f'{name}: in der Wand von vorn {gut+gut2} Klicks bis oben, {fehl+fehl2} Felder lagen verdeckt oder am Rand, {await kopf(s)}');await s.pruefe(name+', Wand gemalt');await s.foto(f'spieltest2_{bild}_wand_oben.jpg');await zeit(s,'Wand')
+    l,gut,fehl=await male(s,route);await s.foto(f'spieltest2_{bild}_wand_mitte.jpg');await zeit(s,'erste Punkte')
+    l,gut2,fehl2=await male(s,route,1);da=await felder(s);ok(gut+gut2>4 and l[-1] in da,f'{name}: in der Wand von vorn {gut+gut2} Klicks bis oben, {fehl+fehl2} Felder lagen verdeckt oder am Rand, {await kopf(s)}');await s.pruefe(name+', Wand gemalt');await s.foto(f'spieltest2_{bild}_wand_oben.jpg');await zeit(s,'Wand')
     await s.klick(merk='loeschen');await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.berg()
-    await s.foto(f'spieltest2_{bild}_3d_leer.jpg');l,gut,fehl=await male(s,route,bis=30);await s.foto(f'spieltest2_{bild}_3d_mitte.jpg')
-    l,gut2,fehl2=await male(s,route,von=30);da=await felder(s);ok(gut+gut2>4 and any(f in da for f in l[-4:]),f'{name}: am Berg {gut+gut2} Klicks bis oben, {fehl+fehl2} Felder nicht zu treffen, {await kopf(s)}');await s.pruefe(name+', am Berg gemalt');await s.foto(f'spieltest2_{bild}_3d_oben.jpg');await zeit(s,'am Berg')
+    await s.foto(f'spieltest2_{bild}_3d_leer.jpg');l,gut,fehl=await male(s,route);await s.foto(f'spieltest2_{bild}_3d_mitte.jpg')
+    l,gut2,fehl2=await male(s,route,1);da=await felder(s);ok(gut+gut2>4 and any(f in da for f in l[-4:]),f'{name}: am Berg {gut+gut2} Klicks bis oben, {fehl+fehl2} Felder nicht zu treffen, {await kopf(s)}');await s.pruefe(name+', am Berg gemalt');await s.foto(f'spieltest2_{bild}_3d_oben.jpg');await zeit(s,'am Berg')
 async def el_cap(neu,ok,ordner):
     s=await neu(1600,900,.5);await zur_route(s,'El Capitan','Nose');await zeit(s,'Karte');await wand_malen(s,ok,'El Capitan','Nose','elcap');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 async def half_dome(neu,ok,ordner):
@@ -83,4 +83,64 @@ def rand(gegend,bild):
         await grenze(s,ok,gegend+' flach geschaut');await s.foto(f'spieltest2_rand_{bild}_3.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
     return f
 
-MALEN=[('malen_muster',muster),('malen_elcap',el_cap),('malen_halfdome',half_dome),('malen_eiger',eiger),('malen_kamera',kamera),('malen_rand_alpstein',rand('Alpstein','alpstein')),('malen_rand_everest',rand('Everest','everest')),('malen_rand_denali',rand('Denali','denali'))]
+async def gipfel(neu,ok,ordner):
+    """Punkte 26 und 29: Die Linie geht bis ganz oben auf den Half Dome, und am Ende zeigt der Bericht die gekletterte Route, den Abstieg nur schwach."""
+    from probe_spieltest import zum_ziel
+    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'Half Dome','Regular Northwest',1985,'August','Alpine style','No');await s.klick(css='.in3d',nach='route');await s.berg();await s.foto('spieltest2_gipfel_route.jpg')
+    await s.klick(merk='zurueck',nach='ziel');await s.klick(css='.fuss .haupt',nach='team')
+    for _ in range(9):
+        if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
+        await s.klick(merk='vorlage1')
+    await s.klick(merk='aus_vorlage');await s.klick(css='.fuss .haupt',nach='packliste');await s.klick(css='.fuss .haupt',nach='expedition');await s.foto('spieltest2_gipfel_wand.jpg')
+    for k in range(260):
+        n=await wo(s)
+        if n=='bericht':break
+        if k and k%60==0:print('     ',k,n,flush=True)
+        if n=='berg':await s.irgendwohin(merk='spiel2')
+        elif n=='frage':await s.irgendwohin(merk='antwort0')
+        elif n=='expedition' and await g.locator('[data-merk^="jetzt0"]').count():await s.irgendwohin(css='[data-merk^="jetzt0"] >> nth=0')
+        elif n=='expedition':await s.irgendwohin(merk='tag')
+        else:print('     steht auf',n);break
+    ok(await wo(s)=='bericht','die Tour läuft bis zum Bericht');await s.berg();await s.pruefe('Bericht');await s.foto('spieltest2_bericht.jpg')
+    e=await g.evaluate("(()=>{const E=Berg3D.ansicht.S,l=E.route.felder;return l.length})()");ok(e>10,f'der Bericht zeigt die Route, {e} Felder');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+async def lager(neu,ok,ordner):
+    """Fixseile, Lager und Lasten in der 3D-Karte: The Nose zu zweit mit Lagern, nach ein paar Tagen."""
+    from probe_spieltest import zum_ziel
+    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'El Capitan','Nose',1968,'June','On our own','No');await s.klick(css='.fuss .haupt',nach='team')
+    for _ in range(9):
+        if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
+        await s.klick(merk='vorlage1')
+    await s.klick(merk='aus_vorlage');await s.klick(css='.fuss .haupt',nach='packliste');await s.klick(css='.fuss .haupt',nach='expedition')
+    for _ in range(5):
+        if await wo(s)=='expedition' and await g.locator('[data-merk=tag]').count():await s.klick(merk='tag')
+    await s.klick(text='See it in 3D',nach='route');await s.berg();await s.pruefe('Lager in 3D');await s.foto('spieltest2_lager_3d.jpg');arten=await g.evaluate("[...document.querySelectorAll('.berg3d .ort')].map(e=>e.className+' '+e.textContent)");print('     ',[a for a in arten if 'eigen' in a or 'depot' in a or 'geplant' in a])
+    ok(any('art-eigen' in a for a in arten),'die eigenen Lager stehen in der 3D-Karte');ok(await g.locator('.seilmuster').count()==1,'die Fixseile sind zu sehen und stehen in der Legende')
+    await s.klick(merk='zeichnen',nach='linie');await s.berg();await g.wait_for_timeout(800);await s.pruefe('Lager in der Wand von vorn');await s.foto('spieltest2_lager_wand.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+async def everest(neu,ok,ordner):
+    """Punkt 15: Am Berg mit wenigen Wegpunkten planen, Gefahr als Zone, links oder rechts herum."""
+    s=await neu(1600,900,.5);g=s.g;await zur_route(s,'Everest','South Col');await zeit(s,'Karte');await s.klick(merk='zeichnen',nach='linie');await s.berg();await g.wait_for_timeout(500);await s.pruefe('Everest, Malen leer');await s.foto('spieltest2_everest_leer.jpg')
+    ok(not await g.evaluate('Berg3D.ansicht.S.vorn') and await g.evaluate('Berg3D.ansicht.S.zustand')==4,'am Everest plant man am Berg, ohne einzelne Felder')
+    l=await g.evaluate("Berg3D.ansicht.S.routen.find(x=>/EVEREST/.test(x.ziel)&&(x.name.includes('South Col')||x.name.includes('Südsattel'))).felder");n=0
+    for teil in(0,.3,.5,.68,.85,1):
+        k=int(teil*(len(l)-1))
+        for d in range(12):      # ist das Feld verdeckt, eins daneben
+            j=max(0,min(len(l)-1,k+(d+1)//2*(1 if d%2 else -1)))
+            if await klick_feld(s,l[j]):n+=1;break
+        if await g.locator('[data-merk=mitten_durch]').count():
+            if n<3:await s.pruefe('Zone angeklickt')
+            await s.klick(merk='mitten_durch');await s.berg()
+    da=await felder(s);ok(n>=5 and len(da)>50,f'Everest: {n} Klicks, {await kopf(s)}');await s.pruefe('Everest gemalt');await s.foto('spieltest2_everest_wegpunkte.jpg');await zeit(s,'Everest gemalt')
+    if await g.locator('[data-merk=fertig]').count():await s.klick(merk='fertig');await s.berg();ok(await g.locator('[data-merk=fertig]').count()==0,'die Figur macht den Rest bis zum Gipfel')
+    # eine Zone auf der Linie anklicken und links herum gehen
+    p=await g.evaluate("(()=>{const A=Berg3D.ansicht,S=A.S,l=S.route.felder,b=document.querySelector('.berg3d .bild').getBoundingClientRect();const aus=[];for(const f of l){if(!S.zoneVon.has(f))continue;const p=A.ort(f);if(!p||p[2]||p[0]<20||p[1]<80||p[0]>b.width-20||p[1]>b.height-20)continue;const t=A.tippe(p[0],p[1]);if(t&&S.zoneVon.has(t.id))aus.push([b.x+p[0],b.y+p[1]])}return aus})()");gut=False
+    for x,y in p[::3]:
+        await g.mouse.click(x,y);await g.wait_for_timeout(500);await s.berg()
+        if await g.locator('[data-merk=seitenweg1]').count():
+            gut=True;await s.pruefe('Zone mit zwei Wegen');await s.foto('spieltest2_everest_zone.jpg');vor=await felder(s);await s.klick(merk='seitenweg0');await s.berg();ok(await felder(s)!=vor,'links herum ändert die Linie');await s.foto('spieltest2_everest_links.jpg');break
+        if await g.locator('[data-merk=zone_zu]').count():await s.klick(merk='zone_zu')
+    ok(gut,f'ein Klick auf eine Zone zeigt links und rechts herum ({len(p)} Stellen der Linie liegen in Zonen)')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+MALEN=[('malen_muster',muster),('malen_elcap',el_cap),('malen_halfdome',half_dome),('malen_eiger',eiger),('malen_kamera',kamera),('malen_rand_alpstein',rand('Alpstein','alpstein')),('malen_rand_everest',rand('Everest','everest')),('malen_rand_denali',rand('Denali','denali')),('malen_gipfel',gipfel),('malen_lager',lager),('malen_everest',everest)]

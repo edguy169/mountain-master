@@ -50,8 +50,13 @@
   B.seiten.linie = function (d) {
     var l = 'linie', aufTour = !!d.leiste.seiten, vorschlaege = d.vorschlaege.length > 0;
     var stelle = !!d.stelle.titel, satz = !stelle ? d.meinung : d.stelle.umwege.length ? '' : t('seite.linie_kein_umweg');
-    return rahmen(l, d, aufTour ? t('seite.alle_nav_berg') : d.titel, t(d.umplanen ? 'seite.alle_umplanen' : 'seite.linie_titel'), t('seite.linie_hilfe'), [
-      d.bekannte.length ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.route_bekannt')), h('div', '.liste', { id: 'bekannte' }, d.bekannte.map(function (x) {
+    return rahmen(l, d, aufTour ? t('seite.alle_nav_berg') : d.titel, t(d.umplanen ? 'seite.alle_umplanen' : 'seite.linie_titel'), t(d.genau ? 'seite.linie_hilfe' : 'seite.linie_hilfe_berg'), [
+      d.zone.titel ? h('section', '.papier.meinung.zone', null, h('div', '.blatt', null, [h('h3', '', null, d.zone.titel), h('p', '', null, d.zone.satz),
+        d.zone.wege.length ? null : h('p', '.leise', null, t('seite.linie_zone_kein')),
+        d.zone.wege.map(function (w) { return h('button', '.moeglich', { bei: s(l, 'seitenweg', { nr: w.nr }), merk: 'seitenweg' + w.nr }, h('span', '.was', null, w.text)); }),
+        h('button', '.moeglich', { bei: s(l, 'mitten_durch'), merk: 'mitten_durch' }, h('span', '.was', null, d.zone.durch)),
+        tinte(t('seite.linie_zone_zu'), s(l, 'zone_zu'), '.niedrig', false, 'zone_zu')])) : null,
+      d.bekannte.length ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.linie_bekannt')), h('div', '.liste', { id: 'bekannte' }, d.bekannte.map(function (x) {
         return h('button', '.route', { bei: s(l, 'bekannte', { id: x.id }), merk: 'bekannte' + x.id }, [h('strong', '', null, x.name)]);
       }))]) : null,
       d.feld.zeilen && d.feld.feld >= 0 && !vorschlaege ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.alle_3d_feld'), d.feld.quelle), d.feld.zeilen.map(paar)]) : null,
@@ -66,7 +71,7 @@
         d.wert.length ? h('div', '.angaben', null, d.wert.map(paar)) : null
       ]),
       h('div', '.luft'),
-      h('section', '.papier.meinung', null, h('div', '.blatt', null, [
+      d.zone.titel ? null : h('section', '.papier.meinung', null, h('div', '.blatt', null, [
         stelle ? h('h3', '', null, d.stelle.titel) : null,
         satz && d.gesicht.farbe ? h('div', '.fragekopf', null, [B.gesicht(d.gesicht, '.rundbild.g42'), h('p', '.hand', null, satz)]) : null,
         stelle ? d.stelle.umwege.map(function (u) { return h('button', '.moeglich', { bei: s(l, 'umweg', { nr: u.nr }), merk: 'umweg' + u.nr }, h('span', '.was', null, u.text)); }) : null,

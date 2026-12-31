@@ -424,6 +424,12 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .berg3d .ort.l { transform: translate(15px, -50%); }
 .berg3d .legende { position: static; flex: none; }
 .berg3d .legende > span { flex: none; }
+.seilmuster { width: 26px; height: 3px; border-radius: 2px; background: #F4D133; align-self: center; }
+.berg3d .ort.art-zone { background: rgba(24, 29, 33, 0.6); font-size: 14px; font-style: italic; }
+.papier.zone { flex: none; }
+.berg3d .ort.art-eigen { box-shadow: inset 3px 0 0 #B23A2C; }
+.berg3d .ort.art-depot { box-shadow: inset 3px 0 0 #F2C14E; }
+.berg3d .ort.art-geplant { opacity: 0.72; }
 .muster.striche { background: repeating-linear-gradient(135deg, #CDC5B4 0 5px, #4A463D 5px 7px); }
 .steuer { position: absolute; left: 16px; right: 16px; top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; pointer-events: none; }
 .steuer .knopfreihe { display: flex; gap: 8px; }

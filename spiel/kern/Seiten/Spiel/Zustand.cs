@@ -142,6 +142,10 @@ public sealed record Tagebucheintrag(DateOnly Tag, int Uhr, string Text);
 public sealed class Tourbericht
 {
     public DateOnly Tag { get; set; }
+    /// <summary>Die Route, die sie gegangen sind, vom Ausgangspunkt hinauf.</summary>
     public Planlinie? Linie { get; set; }
+    /// <summary>Bis zu diesem Glied sind sie gekommen.</summary>
     public int Glied { get; set; }
+    /// <summary>Der Weg hinunter, auf dem Bild nur schwach zu sehen (SPIELTEST-2, Punkt 29).</summary>
+    public int[] Ab { get; set; } = Array.Empty<int>();
 }

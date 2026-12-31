@@ -51,4 +51,23 @@ public static class MalenTests
         b.Sende("linie", "planen"); var p = b.Kern.Werte.Linien.Gewaehlt!; Ist.Gleich(lager, p.Felder[0], "los geht es am Lager"); Ist.Gleich(zodiac[0], p.Felder[p.Zustieg], "nach dem Fußweg kommt der Einstieg"); Ist.Wahr(Math.Abs(auf - p.Hoehenmeter) < .5, "die Höhe zählt nur von der Linie");
         Ist.Wahr(p.Felder.Take(p.Zustieg).All(f => Math.Max(g.Fels[f], g.Eis[f]) < 3 || g.Art[f] != Gelaende.Klettern), "auf dem Fußweg klettert man nicht"); Console.WriteLine($"       Fußweg {p.Zustieg} Felder, Route {p.Felder.Length - p.Zustieg} Felder, {p.Hoehenmeter:0} m");
     }
+
+    /// <summary>Am Berg plant man mit wenigen Wegpunkten: Gefahr steht als Zone da, und um eine Zone geht es links oder rechts herum.</summary>
+    [Pruefung]
+    public static void Am_Berg_Wegpunkte_und_Zonen()
+    {
+        using var b = new BergansichtTests.Betrachter(); b.Zeile("gebiet", 2); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var r = g.Routen.First(x => x.Name.Contains("Südsattel") || x.Name.Contains("South Col")); if (b.Kern.Werte.GeplanteRoute != r.Id) b.Sende("route", "waehlen", new() { ["id"] = r.Id });
+        b.Sende("route", "zeichnen"); b.Oeffne("linie"); Ist.Wahr(!b.Hole("linie", "werte")!["genau"]!.GetValue<bool>(), "am Everest plant man mit Wegpunkten"); var uhr = System.Diagnostics.Stopwatch.StartNew();
+        foreach (double teil in new[] { 0, .3, .55, .8, 1 }) Klick(b, r.Felder[(int)(teil * (r.Felder.Length - 1))]);
+        var l = Linie(b); var bild = b.Hole("berg3d", "bild")!; Ist.Wahr(bild["ringe"]!.AsArray().Count == 0, "keine Ringe um einzelne Felder"); Ist.Gleich(5, bild["punkte"]!.AsArray().Count, "fünf Wegpunkte"); Ist.Wahr(l.Length > 60, "dazwischen hat die Figur den Weg gesucht"); var zonen = bild["zonen"]!.AsArray(); Ist.Wahr(zonen.Count > 0, "es gibt Gefahrenzonen");
+        for (int i = 1; i < l.Length; i++) Ist.Wahr(g.SindNachbarn(l[i - 1], l[i]), "gerechnet wird weiter mit Feldern"); Console.WriteLine($"       5 Klicks, {l.Length} Felder in {uhr.ElapsedMilliseconds} ms, {zonen.Count} Zonen: {string.Join(", ", zonen.GroupBy(z => z!["name"]!.GetValue<string>()).Select(x => x.Count() + " " + x.Key))}");
+        int mitSeiten = 0; foreach (var z in zonen.Where(z => BergansichtTests.Felder(z!["felder"]!).Intersect(l).Any()).Take(8))
+        {
+            int nr = z!["nr"]!.GetValue<int>(); var drin = BergansichtTests.Felder(z["felder"]!).ToHashSet(); uhr.Restart(); b.Sende("berg3d", "zone", new() { ["seite"] = "linie", ["nr"] = nr, ["feld"] = z["feld"]!.GetValue<int>() }); var kasten = b.Hole("linie", "werte")!["zone"]!; var wege = kasten["wege"]!.AsArray();
+            Console.WriteLine($"       {kasten["titel"]}, {drin.Count} Felder, {l.Count(drin.Contains)} davon auf der Linie, {uhr.ElapsedMilliseconds} ms: {string.Join(" | ", wege.Select(w => w!["text"]))}"); Ist.Wahr(kasten["satz"]!.GetValue<string>().Length > 10, "ein Satz dazu");
+            if (wege.Count == 2 && mitSeiten++ == 0) { b.Sende("linie", "seitenweg", new() { ["nr"] = 0 }); var links = Linie(b); Ist.Wahr(links.Count(drin.Contains) < l.Count(drin.Contains), "links herum geht an der Zone vorbei"); Ist.Gleich(l[^1], links[^1], "und kommt am selben Ziel an"); b.Sende("linie", "loeschen"); foreach (double teil in new[] { 0, .3, .55, .8, 1 }) Klick(b, r.Felder[(int)(teil * (r.Felder.Length - 1))]); Ist.Folge(l, Linie(b), "dieselben Klicks geben dieselbe Linie"); b.Sende("berg3d", "zone", new() { ["seite"] = "linie", ["nr"] = nr, ["feld"] = z["feld"]!.GetValue<int>() }); b.Sende("linie", "seitenweg", new() { ["nr"] = 1 }); Ist.Wahr(!Linie(b).SequenceEqual(links), "rechts herum ist ein anderer Weg"); break; }
+            b.Sende("linie", "zone_zu");
+        }
+        Ist.Wahr(mitSeiten > 0, "um mindestens eine Zone geht es links und rechts herum");
+    }
 }

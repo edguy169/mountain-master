@@ -25,7 +25,7 @@ public sealed partial class Bergansicht
 
     private void VergissLinie()
     {
-        _fusswege.Clear(); _seiten.Clear(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
+        _fusswege.Clear(); _seiten.Clear(); _grosseWand.Clear(); _zonen = ("", Array.Empty<Zone>()); _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
         _vorschlaege = Array.Empty<Vorschlag>(); _umwege = Array.Empty<Umweg>();
     }
 
@@ -73,7 +73,7 @@ public sealed partial class Bergansicht
     {
         Vorrat.Entwurf = l is null ? null : Plan(q, l);
         if (l is not null) _start = -1;
-        _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = _quer = false;
+        _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = _quer = false; _zone = -1; _seitenwege = Array.Empty<Seitenweg>();
         _marken = null;
     }
 
@@ -431,13 +431,14 @@ public sealed partial class Bergansicht
             foreach (var s in l.Stuecke().Where(s => (s.Merkmal & Stueckmerkmal.Ergaenzt) != 0 && s.Bis == l.Anzahl - 1)) linien.Add(Strich("luecke", l.Felder.Skip(Math.Max(0, s.Von - 1)).Take(s.Bis - s.Von + 3)));
             foreach (var u in _umwege) linien.Add(Strich("umweg", u.Linie.Felder.Skip(Math.Max(0, u.Von - 1)).Take(u.Felder.Count + 2)));
             var m = Marken(q);
-            for (int i = 0; i < m.Count; i++) marken.Add(new JsonObject { ["nr"] = i, ["feld"] = m[i].Feld, ["art"] = m[i].Art == Markierungsart.Gefahr ? "gefahr" : "schwer", ["an"] = i == _stelle });
+            // Am Berg steht Gefahr als Zone da, dort sind nur die schweren Stellen markiert
+            bool genau = Genau(q); for (int i = 0; i < m.Count; i++) if (genau || m[i].Art == Markierungsart.Schwer) marken.Add(new JsonObject { ["nr"] = i, ["feld"] = m[i].Feld, ["art"] = m[i].Art == Markierungsart.Gefahr ? "gefahr" : "schwer", ["an"] = i == _stelle });
         }
         int ende = l?.Ziel ?? _start;
         if (ende >= 0)
         {
             if (l is null) ringe.Add(ende);
-            foreach (int n in G.Nachbarn(ende)) if (l is null || l.Platz(n) < 0) ringe.Add(n);
+            if (Genau(q)) foreach (int n in G.Nachbarn(ende)) if (l is null || l.Platz(n) < 0) ringe.Add(n);
         }
     }
 
@@ -473,10 +474,11 @@ public sealed partial class Bergansicht
         return new JsonObject
         {
             ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
-            ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
+            ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 && Genau(q) ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
             ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,
             ["fertig"] = T("seite.linie_fertig", ("name", Abbruch is not null && _kern.Kartei.Finde(_kern.Kindheit!.Mentor) is { } m1 ? m1.Vorname : q.Name)), ["umplanen"] = _fest > 0,
+            ["genau"] = Genau(q), ["zone"] = Zonenkasten(q),
             ["bekannte"] = new JsonArray(Vorbei(q).Select(x => (JsonNode?)new JsonObject { ["id"] = x.Route.Id, ["name"] = Routenname(x.Route.Id, x.Route.Name) }).ToArray()),
         };
     }

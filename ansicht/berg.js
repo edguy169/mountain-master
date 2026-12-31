@@ -87,9 +87,9 @@ void main(){
  else{float g=uFarbe<1.5?max(law,max(stn,ser)):uFarbe<2.5?law:uFarbe<3.5?stn:uFarbe<4.5?ser:uFarbe<5.5?wec:3.-lag;fc=uGef[int(g)];}
  // Je Feld eine Stufe des Wissens (P110): nie gesehen grau, unsicher sehr blass, ziemlich sicher blass, bekannt volle Farbe. Schwierigkeit und Gefahr haben je ihre eigene
  float st=uFarbe>.5&&uFarbe<5.5?floor(ab/64.):mod(floor(ab/16.),4.);fc=st<.5?vec3(.55,.56,.58):mix(fc,vec3(.84,.82,.77),st<1.5?.56:st<2.5?.28:0.);
- float zeig=uZustand<.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));
+ float zeig=uZustand<.5||uZustand>3.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));
  // Zustand 3 beim Malen: Farben nur auf der Linie, rund um ihr Ende und unter der Maus (Punkt 5)
- if(uZustand>2.5)zeig=max(zeig,max(uEnde.w>0.?1.-smoothstep(.72,1.,length(vWelt-uEnde.xyz)/uEnde.w):0.,1.-smoothstep(.72,1.,length(vWelt-uMaus)/max(uMausR,1.))));
+ if(uZustand>2.5&&uZustand<3.5)zeig=max(zeig,max(uEnde.w>0.?1.-smoothstep(.72,1.,length(vWelt-uEnde.xyz)/uEnde.w):0.,1.-smoothstep(.72,1.,length(vWelt-uMaus)/max(uMausR,1.))));
  float gemalt=step(.5,zs.r)*step(zs.r,1.5);
  float deck=zeig*.62;if(gemalt>.5)deck=.8;if(leer)deck=0.;
  vec3 uc=fc;
@@ -109,9 +109,13 @@ void main(){
   // Wechten: Reihen kleiner Boegen
   if(wec>.5){float P=21.-wec*4.;vec2 c=vec2(q.x/13.+floor(q.y/P)*.5,q.y/P);vec2 e=vec2(fract(c.x)-.5,fract(c.y)*P/13.-.15);uc=mix(uc,vec3(.35,.8,.98),mix(.12,band(abs(length(e)-.38),.085,.7*pf/13.)*step(0.,e.y),mf));}}
  col=mix(col,uc*(.72+.28*dot(col,vec3(.33))/max(dot(alb,vec3(.33)),.05)),deck);
- float mr=1.-clamp(length(vWelt-uMaus)/520.,0.,1.);float kant=uZustand<.5?mr*mr*.85:(zeig*.75*clamp(1.7-dist/6000.,.25,1.)+ (1.-zeig)*mr*mr*.6);
+ // Zustand 4, am Berg: keine Felder, dafuer Gefahr als zusammenhaengende Zone (Punkt 15). zs.b: 1 Lawinen, 2 Steinschlag, 3 Eis, 4 dazu die angeklickte
+ if(uZustand>3.5&&zs.b>.5){float za=mod(zs.b,4.),an=step(3.5,zs.b);vec4 lg=texelFetch(uLage,fp,0)*255.;float az=lg.r*.7853982,nk=lg.g*.7853982;vec2 r0=vec2(sin(az),-cos(az));vec2 q=vec2(dot(vWelt.xz,vec2(-r0.y,r0.x)),dot(vWelt.xz,-r0)*cos(nk)+vWelt.y*sin(nk))/uMu;float pf=length(vNah)*uPx/uMu,mf=1.-smoothstep(2.5,5.,pf);
+  vec3 zc=za<1.5?vec3(.32,.5,.95):za<2.5?vec3(.93,.5,.16):vec3(.25,.82,.9);float m=za<1.5?band(abs(fract((q.x+q.y)/14.)-.5),.09,.7*pf/14.):za<2.5?band(length(fract(q/13.)-.5),.16,.7*pf/13.):band(abs(fract((q.y+abs(fract(q.x/9.)-.5)*9.)/14.)-.5),.09,.7*pf/14.);
+  col=mix(col,zc*(.6+.4*dot(col,vec3(.333))/.4),.6+.2*an);col=mix(col,zc*.35,mix(.12,m,mf)*.7);}
+ float mr=uZustand>3.5?0.:1.-clamp(length(vWelt-uMaus)/520.,0.,1.);float kant=uZustand<.5?mr*mr*.85:(zeig*.75*clamp(1.7-dist/6000.,.25,1.)+ (1.-zeig)*mr*mr*.6);
  col=mix(col,vec3(.05,.06,.08),rand*kant);
- if(abs(id-uHover)<.5)col=mix(col,vec3(1.,.97,.8),.28+.2*rand);
+ if(abs(id-uHover)<.5&&uZustand<3.5)col=mix(col,vec3(1.,.97,.8),.28+.2*rand);
  if(gemalt>.5)col=mix(col,vec3(1.),rand*.7);
  float dunst=1.-exp(-dist*.000035);col=mix(col,vec3(.66,.75,.88),dunst);
  // Nacht und schlechte Sicht (P303): Nachts zeigt nur die Lampe etwas, dahinter bleibt bei klarem Himmel der Umriss. Bei Nebel, Schneefall und Sturm ist der Berg nach uSicht.x Metern halb und nach uSicht.y ganz weg
@@ -142,7 +146,7 @@ function mmw2(b){const dv=new DataView(b);if(dv.getUint8(3)!==0x33)return b;cons
 function hoch(e,X,Y){const n=513,h0=(X&1)*256,v0=(Y&1)*256,U=new Int32Array(n*n);      // wie packung.hoch: ganzzahlig bilinear aus der Elternkachel
  for(let i=0;i<n;i++){const a0=(v0+(i>>1))*n,a1=a0+n,oi=i&1;for(let j=0;j<n;j++){const c=h0+(j>>1),oj=j&1,a=e[a0+c];U[i*n+j]=!oi?(!oj?a:(a+e[a0+c+1]+1)>>1):(!oj?(a+e[a1+c]+1)>>1:(a+e[a0+c+1]+e[a1+c]+e[a1+c+1]+2)>>2)}}return U}
 function spalten(fj,buf){const F={},typ={f4:Float32Array,u1:Uint8Array,u2:Uint16Array,u4:Uint32Array,i2:Int16Array};for(const c of fj.spalten){const Ty=typ[c.typ];F[c.name]=new Ty(buf.slice(c.von,c.von+fj.n*Ty.BYTES_PER_ELEMENT))}return F}
-const leereEbene=()=>({linien:[],ringe:[],marken:[],leute:[],frage:-1,ich:null,ende:-1,lager:null});
+const leereEbene=()=>({linien:[],ringe:[],marken:[],leute:[],frage:-1,ich:null,ende:-1,lager:null,punkte:[]});
 
 /** Baut eine Ansicht. opt: leinwand, ebene (Leinwand fuer Linien, liegt darueber), wand (Kasten) und wandbild (Leinwand) fuer die Wand von vorn, schild (Kasten fuer Ortsnamen), basis (Ordner der Massive),
  *  pixel() (Bildpunkte je Seitenpunkt), foto, schrift, schilder (Ortsnamen aus der Karte zeigen), ohneNachbarn, ohnePng, dazu die Rufe lade(n), geladen(K), tipp(feld), marke(nr), bewegt(), spanne(von,bis). */
@@ -183,9 +187,9 @@ const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,24,12),new THREE.Sha
 himmel.frustumCulled=false;himmel.renderOrder=1e9;szene.add(himmel);
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[];
 async function ladeMassiv(e){
- for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();for(const t of S.bildCache.values())t.then(b=>b.dispose()).catch(()=>{});S.bildCache=new Map();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
+ for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();for(const t of S.bildCache.values())t.then(b=>b.dispose()).catch(()=>{});S.bildCache=new Map();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.zonen=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
  const O=(e.basis||BASIS)+e.ordner+'/';S.O=O;S.hat=0;S.soll=0;const K=S.K=await hol(O+'massiv.json','json');{const v=K.pyramide.vorhanden,st=K.pyramide.stufen[Math.min(1,K.pyramide.stufen.length-1)].stufe;S.soll=5+v[st].length+(st>0?v[st-1].length:0)+(K.wandnetze_dateien?0:((K.wandnetze||[]).length?1:0)+(K.ansichten_datei?1:0))}lade();const rop=hol(O+'routen.json','json');rop.then(r=>ruf('routen',r)).catch(()=>{});const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),rop,hol(O+'orte.json','json')]);
- S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;
+ S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;S.gipfel=new Map(or.filter(o=>o.art==='gipfel'&&o.feld>=0).map(o=>[o.feld,[o.x,Math.max(o.hoehe_modell||o.z,o.z),o.y]]));
  if(nb)nachbarliste(nb);
  U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
  const hh=Math.ceil(S.n/1024);S.feldDat=new Uint8Array(1024*hh*4);S.zustDat=new Uint8Array(1024*hh*4);
@@ -306,7 +310,9 @@ function lageTex(hh){const F=S.F,d=new Uint8Array(1024*hh*4);for(let i=0;i<S.n;i
 /** Was der Kletterer weiss, je Feld 4 Byte: Mitte der Schaetzung (0 nie gesehen) | Wissen Schwierigkeit, Wissen Gefahr, Lawinen, Steinschlag | Eisschlag, Spalten, Wechte, Lager | von und Breite der Spanne */
 function werte(w){S.W=w;feldTex()}
 let schneeDa=null;
-function zustTex(){const d=S.zustDat,s=schneeDa;if(s)for(let i=0;i<S.n;i++){d[4*i]=0;d[4*i+1]=s[i]}else d.fill(0);if(S.route)for(const f of S.route.felder)d[4*f]=2;for(const f of S.paint||[])d[4*f]=1;U.uZust.value.needsUpdate=true;S.wandAlt=S.wandNeu=true;neu()}
+function zustTex(){const d=S.zustDat,s=schneeDa;if(s)for(let i=0;i<S.n;i++){d[4*i]=0;d[4*i+1]=s[i]}else d.fill(0);if(S.route)for(const f of S.route.felder)d[4*f]=2;for(const f of S.paint||[])d[4*f]=1;for(let i=0;i<S.n;i++)d[4*i+2]=0;S.zoneVon=new Map();for(const z of S.zonen||[])for(const f of z.felder){if(!S.zoneVon.has(f)||z.an){S.zoneVon.set(f,z.nr);d[4*f+2]=z.art+1+(z.an?4:0)}}U.uZust.value.needsUpdate=true;S.wandAlt=S.wandNeu=true;neu()}
+/** Gefahrenzonen am Berg: nr, art (0 Lawinen, 1 Steinschlag, 2 Eis), felder und an */
+function zonen(l){if(!l.length&&!(S.zonen||[]).length)return;S.zonen=l;zustTex()}
 /** Neuschnee je Feld, 0 bis 255, oder eine Zahl von 0 bis 1 fuer den ganzen Berg */
 function schnee(s){const zahl=typeof s==='number';U.uSchnee.value=zahl?s:0;schneeDa=zahl?(s?new Uint8Array(S.n).fill(s*255):null):s;zustTex()}
 /** Diese Felder haben Farbe und Muster (Zustand 2), die einer gezeichneten Linie zusaetzlich einen hellen Rand (rand) */
@@ -331,7 +337,7 @@ function verdeckt(x,y,z){const c=kam.position,dx=x-c.x,dy=y-c.y,dz=z-c.z,d=Math.
 let ortEl=[];
 /** Schilder: art gipfel, huette, lager, ort oder depot, dazu name, x, y (in der Karte), z und, wenn bekannt, feld */
 function schilder(l){const s=opt.schild;s.textContent='';ortEl=l.map(o=>{const e=document.createElement('div'),g=o.art==='gipfel';e.className='ort '+(g?'g':'l art-'+o.art);e.textContent=o.name;s.appendChild(e);return{o,e,v:new THREE.Vector3(o.x,o.z+(g?6:2),o.y),p:g&&!o.nah?0:1}});neu()}
-function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vector3();if(S.F)for(const l of E.leute){const p=feldOrt(l.feld);if(p&&(!p[2]||l.blass)){const b=l.name.length*7+26;frei.push([p[0]+11+b/2,p[1],b])}}      // Namen anderer Leute haben Vorrang
+function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vector3();if(S.F)for(const l of E.leute){const p=feldOrt(l.feld);if(p&&(!p[2]||l.blass)){const b=l.name.length*7+26;frei.push([l.links?p[0]-11-b/2:p[0]+11+b/2,p[1],b])}}      // Namen anderer Leute haben Vorrang
  for(const a of ortEl.slice().sort((a,b)=>(a.o.ziel?-2:a.o.wichtig?-1:a.p)-(b.o.ziel?-2:b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
   if(S.vorn){const p=a.o.feld>=0?wandPunkt(a.o.feld):null;ok=!!p;if(p)[x,y]=p}
   else{const d=a.v.distanceTo(kam.position);v.copy(a.v).project(kam);ok=v.z<1&&(a.p===0||d<(a.o.weit||3500))&&!(U.uSicht.value.y>0&&!a.o.wichtig&&a.v.distanceTo(U.uIch.value)>U.uSicht.value.y)&&(a.o.wichtig||!verdeckt(a.v.x,a.v.y+(a.p===0?50:12),a.v.z));x=(v.x*.5+.5)*w;y=(-v.y*.5+.5)*h}
@@ -342,22 +348,26 @@ function schirm(p){vk.set(p[0],p[1],p[2]).project(kam);return vk.z>1||vk.z<-1?nu
 function wandPunkt(f){const w=WV.w,e=w&&w.mitte.get(f);return e?[(WV.x+(e[0]/e[2]+.5)*WV.z)/S.pr,(WV.y+(w.nv-.5-e[1]/e[2])*WV.z)/S.pr]:null}
 const wandOrt=(s,h)=>{const w=WV.w;return[(WV.x+((s-w.s0)/w.ds+.5)*WV.z)/S.pr,(WV.y+(w.nv-.5-(h-w.h0)/w.dh)*WV.z)/S.pr]};
 const feldOrt=f=>S.vorn?wandPunkt(f):schirm(fp(f));
-const ARTEN={weg:['#fff',4.5,null,3.5],rest:['#fff',3,[9,8],3],route:['#fff',2.4,null,2],luecke:['#F2C14E',4,[4,6],3.5],umweg:['#8FC7E8',3.5,[8,6],3],fussweg:['#E9D9B0',2.6,[2,7],2.4],seil:['#F4D133',2,null,1],spur:['#A9AEB2',1.8,null,1],irr:['#E58B78',3,[3,6],2.5],nebenan:['rgba(255,255,255,.4)',1.2,null,0]};
+const ARTEN={band:['rgba(255,255,255,.34)',17,null,0],weg:['#fff',4.5,null,3.5],rest:['#fff',3,[9,8],3],route:['#fff',2.4,null,2],luecke:['#F2C14E',4,[4,6],3.5],umweg:['#8FC7E8',3.5,[8,6],3],abstieg:['rgba(255,255,255,.42)',2,[3,7],0],fussweg:['#E9D9B0',2.6,[2,7],2.4],seil:['#F4D133',2,null,1],spur:['#A9AEB2',1.8,null,1],irr:['#E58B78',3,[3,6],2.5],nebenan:['rgba(255,255,255,.4)',1.2,null,0]};
 function zieh(x,pts,art){const [farbe,breit,muster,rand]=ARTEN[art];x.lineJoin=x.lineCap='round';
  for(const hinten of [true,false]){const wege=[];let l=null;for(let i=0;i<pts.length;i++){const p=pts[i];if(!p){l=null;continue}const v=!!p[2]&&!!(pts[i-1]?pts[i-1][2]:p[2]);if(v!==hinten){l=null;continue}if(!l){l=[];wege.push(l);if(pts[i-1])l.push(pts[i-1])}l.push(p)}
   if(!wege.length)continue;x.globalAlpha=hinten?.22:1;x.beginPath();for(const q of wege)q.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));
   if(rand&&!hinten){x.setLineDash(muster||[]);x.strokeStyle='rgba(20,24,27,.72)';x.lineWidth=breit+rand;x.stroke()}x.setLineDash(muster||[]);x.strokeStyle=farbe;x.lineWidth=breit;x.stroke()}
  x.setLineDash([]);x.globalAlpha=1}
 // Bildschirmpunkte einer Linie: aus Feldern, aus einer Route der Karte oder aus Punkten
-function linienPunkte(l){if(l.route){const r=l.route;if(!S.vorn)return r.linie.map(p=>schirm([p[0],p[2],p[1]]));return r.wand===WV.w.kurz?r.linie_wand.map(p=>wandOrt(p[0],p[1])):[]}
- if(l.punkte)return S.vorn?[]:l.punkte.map(schirm);return l.felder.map(feldOrt)}
+// Fuehrt eine Linie auf einen Gipfel, geht sie bis ganz hinauf und nicht nur bis zur Mitte des letzten Felds (SPIELTEST-2, Punkt 26)
+const gipfelVon=f=>S.gipfel&&S.gipfel.get(f)||null;
+function linienPunkte(l){const e=l.route?l.route.felder[l.route.felder.length-1]:l.felder?l.felder[l.felder.length-1]:-1,g=l.art!=='seil'&&l.art!=='spur'?gipfelVon(e):null;if(l.route){const r=l.route;if(!S.vorn){const p=r.linie.map(p=>schirm([p[0],p[2],p[1]]));if(g)p.push(schirm(g));return p}return r.wand===WV.w.kurz?r.linie_wand.map(p=>wandOrt(p[0],p[1])):[]}
+ if(l.punkte)return S.vorn?[]:l.punkte.map(schirm);const p=l.felder.map(feldOrt);if(g)p.push(S.vorn?wandSpitze(e):schirm(g));return p}
+const wandSpitze=f=>{const w=WV.w,e=w.mitte.get(f),p=wandPunkt(f);return p&&[p[0],(WV.y+(w.nv-1-e[6])*WV.z)/S.pr]};
 function kreis(x,p,r,f,s,b){x.beginPath();x.arc(p[0],p[1],r,0,7);if(f){x.fillStyle=f;x.fill()}if(s){x.strokeStyle=s;x.lineWidth=b;x.stroke()}}
 function schrift(x,g,dick){x.font=`${dick||600} ${g}px ${opt.schrift||'system-ui'}`}
 function tafel(x,p,text,blass){schrift(x,14,500);const w=x.measureText(text).width;x.globalAlpha=blass?.62:1;x.fillStyle='rgba(24,29,33,.86)';x.beginPath();x.roundRect(p[0]+11,p[1]-12,w+16,24,3);x.fill();x.fillStyle='#F3F1EA';x.textAlign='left';x.textBaseline='middle';x.fillText(text,p[0]+19,p[1]+1);x.globalAlpha=1}
 let treffer=[];
 function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.pr),H=Math.round(h*S.pr);if(c.width!==W||c.height!==H){c.width=W;c.height=H}const x=c.getContext('2d');x.setTransform(S.pr,0,0,S.pr,0,0);x.clearRect(0,0,w,h);treffer=[];if(!S.F)return;
  if(S.vorn&&S.zustand===2)for(const r of S.routen)if(r.wand===WV.w.kurz&&!E.linien.some(l=>l.route===r))zieh(x,r.linie_wand.map(p=>wandOrt(p[0],p[1])),'nebenan');
- for(const l of E.linien)if(l.art!=='seil')zieh(x,linienPunkte(l),l.art);
+ for(const l of E.linien)if(l.art!=='seil'){const p=linienPunkte(l);if(S.zustand===4&&l.art==='weg')zieh(x,p,'band');zieh(x,p,l.art)}
+ for(const f of E.punkte){const p=feldOrt(f);if(p&&!p[2])kreis(x,p,S.zustand===4?6:4,'#fff','#14181B',2)}
  const eng=E.ende>=0&&E.ringe.length>1&&(()=>{const m=feldOrt(E.ende),q=E.ringe.map(feldOrt).filter(Boolean);return m&&q.length&&q.reduce((s,p)=>s+Math.hypot(p[0]-m[0],p[1]-m[1]),0)/q.length<24})();      // von weitem lägen die Ringe uebereinander
  if(!eng)for(const f of E.ringe){const p=feldOrt(f);if(p&&!p[2])kreis(x,p,9,'rgba(255,255,255,.28)','#fff',2.4)}
  const I=E.ich;if(I){const g=gang(I),a=I.pts,i=Math.floor(g),t=g-i,ort=i>=a.length-1?a[a.length-1]:a[i].map((v,k)=>v+(a[i+1][k]-v)*t);U.uIch.value.set(...ort);
@@ -368,9 +378,13 @@ function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.
   if(E.frage>=0){const q=feldOrt(E.frage);if(q){kreis(x,q,14,'rgba(24,29,33,.9)','#E8AE5C',2.5);schrift(x,19,700);x.fillStyle='#E8AE5C';x.textAlign='center';x.textBaseline='middle';x.fillText('?',q[0],q[1]+1)}}
   else if(p){kreis(x,p,17,'rgba(232,174,92,.35)');kreis(x,p,9,'#E8AE5C','#14181B',2.5)}}
  for(const l of E.linien)if(l.art==='seil')zieh(x,linienPunkte(l),l.art);      // das Seil liegt auf der eigenen Linie
- for(const l of E.leute){const p=feldOrt(l.feld);if(!p||p[2]&&!l.blass)continue;x.globalAlpha=l.blass?.5:1;kreis(x,p,7,'#7FA0B0','#14181B',2);x.globalAlpha=1;tafel(x,p,l.name,l.blass)}
+ for(const l of E.linien)if(l.art==='weg'||l.art==='route'){const f=l.route?l.route.felder:l.felder,e=f&&f[f.length-1],g=gipfelVon(e);if(g){const p=S.vorn?wandSpitze(e):schirm(g);if(p&&!p[2]){x.beginPath();x.moveTo(p[0],p[1]-7);x.lineTo(p[0]+8,p[1]+6);x.lineTo(p[0]-8,p[1]+6);x.closePath();x.fillStyle='#fff';x.strokeStyle='#14181B';x.lineWidth=2;x.stroke();x.fill()}}}
+ for(const l of E.leute){const p=feldOrt(l.feld);if(!p||p[2]&&!l.blass)continue;x.globalAlpha=l.blass?.5:1;kreis(x,p,7,'#7FA0B0','#14181B',2);x.globalAlpha=1;schrift(x,14,500);tafel(x,l.links?[p[0]-x.measureText(l.name).width-38,p[1]]:p,l.name,l.blass)}
  for(const m of E.marken){const p=feldOrt(m.feld);if(!p||p[2])continue;treffer.push([p[0],p[1],m.nr]);const g=m.an?13:11,f=m.art==='gefahr'?'#E8AE5C':'#E58B78';x.beginPath();x.moveTo(p[0],p[1]-g-3);x.lineTo(p[0]+g,p[1]+g*.72);x.lineTo(p[0]-g,p[1]+g*.72);x.closePath();x.lineJoin='round';x.fillStyle=f;x.strokeStyle=m.an?'#fff':'#14181B';x.lineWidth=m.an?3:2;x.fill();x.stroke();schrift(x,14,700);x.fillStyle='#14181B';x.textAlign='center';x.textBaseline='middle';x.fillText('!',p[0],p[1]+1)}
+ for(const a of ortEl)if(a.o.art==='eigen'||a.o.art==='depot'||a.o.art==='geplant'){const p=a.o.feld>=0?feldOrt(a.o.feld):null;if(p&&!p[2])platzzeichen(x,p,a.o.art)}
  lagerzeichen(x,w,h)}
+/** Eigene Lager (Zelt), Lasten am Berg (Kiste) und geplante Lager (leerer Kreis) */
+function platzzeichen(x,p,art){if(art==='geplant'){kreis(x,p,6,'rgba(24,29,33,.6)','#F3EBD8',2);return}kreis(x,p,10,'#F3EBD8','#14181B',2);x.fillStyle=art==='eigen'?'#B23A2C':'#8A5A2B';x.beginPath();if(art==='eigen'){x.moveTo(p[0],p[1]-5.5);x.lineTo(p[0]+6,p[1]+4.5);x.lineTo(p[0]-6,p[1]+4.5)}else x.rect(p[0]-4.5,p[1]-4,9,8);x.closePath();x.fill()}
 /** Basislager oder Ausgangspunkt: immer zu sehen, hinter dem Berg blasser, ausserhalb des Bilds als Pfeil am Rand (Punkt 6) */
 function lagerzeichen(x,w,h){const l=E.lager;if(!l||!(l.feld>=0))return;let p,weg=null,oben=(S.obenFrei||0)+34;
  if(S.vorn){p=wandPunkt(l.feld);if(!p){const W=WV.w,o=fp(l.feld),k=W.kurz+'|'+l.feld;if(!l.nah||l.nah[0]!==k){let b=1e18,f=-1;for(const [q] of W.mitte){const a=fp(q),d=(a[0]-o[0])**2+(a[2]-o[2])**2+.2*(a[1]-o[1])**2;if(d<b){b=d;f=q}}l.nah=[k,f]}const n=wandPunkt(l.nah[1]);p=[n[0],h+99];weg=1}}
@@ -388,6 +402,7 @@ function gang(I){if(!I.lauf)return I.steht;const t=Math.min(1,(performance.now()
 function ich(weg,ms){if(!weg){E.ich=null;U.uIch.value.set(1e9,0,0);neu();return}
  const r=weg.route,a=r?r.linie.map(p=>[p[0],p[2],p[1]]):weg.felder.map(fp);let auf=weg.felder.map((_,i)=>i);
  if(r){let k=0;auf=weg.felder.map(f=>{const o=fp(f);let b=1e18,j=k;for(let q=k;q<a.length;q++){const d=(a[q][0]-o[0])**2+(a[q][1]-o[1])**2+(a[q][2]-o[2])**2;if(d<b){b=d;j=q}}return k=j})}
+ {const g=gipfelVon(weg.felder[weg.felder.length-1]);if(g){a.push(g);auf[auf.length-1]=a.length-1}}
  const alt=E.ich,nach=auf[weg.glied],I={pts:a,felder:weg.felder,irr:weg.irr,steht:nach,schluessel:weg.schluessel,lauf:null,glied(g){let i=0;while(i<auf.length-1&&auf[i+1]<=g)i++;return i}};
  if(alt&&ms>0&&alt.schluessel===weg.schluessel&&alt.pts.length===a.length){const von=gang(alt);if(Math.abs(von-nach)>.01)I.lauf={von,nach,t0:performance.now(),ms}}
  E.ich=I;U.uIch.value.set(...a[nach]);neu()}
@@ -451,6 +466,8 @@ function tippe(px,py){const w=cv.clientWidth,h=cv.clientHeight,pr=R.getPixelRati
  const v=new THREE.Vector3(px/w*2-1,-(py/h)*2+1,.5).unproject(kam).sub(kam.position).normalize();return{id,punkt:kam.position.clone().addScaledVector(v,d)}}
 /** Beim Malen setzt ein kurzer Klick den naechsten Punkt. Drehen, schieben und naeher gehen wie immer (Punkt 5) */
 function stift(an){S.stift=an;cv.style.cursor=wc.style.cursor=an?'crosshair':''}
+// Am Berg trifft ein Klick in der Naehe eines Lagers, Sattels oder Gipfels genau diesen Platz
+const ortBei=(x,y)=>{let b=24,f=-1;for(const a of ortEl)if(a.o.feld>=0&&a.o.art!=='zone'){const p=feldOrt(a.o.feld);if(p&&!p[2]){const d=Math.hypot(p[0]-x,p[1]-y);if(d<b){b=d;f=a.o.feld}}}if(E.lager){const p=feldOrt(E.lager.feld);if(p&&!p[2]&&Math.hypot(p[0]-x,p[1]-y)<b)f=E.lager.feld}return f};
 const markeBei=e=>{const t=treffer.find(t=>Math.hypot(t[0]-e.offsetX,t[1]-e.offsetY)<15);if(!t)return false;ruf('marke',t[2]);return true};
 strg.addEventListener('start',()=>{if(S.folgt){S.folgt=false;ruf('bewegt')}flugz=null});
 let mausAlt=0,unten=null;
@@ -459,7 +476,7 @@ function schwebe(t){if(!t){los();return}U.uMaus.value.copy(t.punkt);U.uMausR.val
 cv.addEventListener('pointermove',e=>{if(unten||S.still||!S.K||performance.now()-mausAlt<45)return;mausAlt=performance.now();schwebe(tippe(e.offsetX,e.offsetY))});
 cv.addEventListener('pointerleave',los);
 cv.addEventListener('pointerdown',e=>{if(!S.K)return;if(sofort())return;unten=[e.offsetX,e.offsetY,e.button]});
-cv.addEventListener('pointerup',e=>{const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);ruf('tipp',t.id)}neu()});
+cv.addEventListener('pointerup',e=>{const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);if(S.stift&&S.zustand===4){const o=ortBei(e.offsetX,e.offsetY),z=S.zoneVon&&S.zoneVon.get(t.id);if(o>=0)ruf('tipp',o);else if(z!==undefined)ruf('zone',z,t.id);else ruf('tipp',t.id)}else ruf('tipp',t.id)}neu()});
 cv.addEventListener('pointercancel',()=>{unten=null});
 cv.addEventListener('dblclick',e=>{if(S.stift||!S.K)return;const t=tippe(e.offsetX,e.offsetY);if(t){strg.dispatchEvent({type:'start'});flug(t.punkt,kam.position.clone().sub(strg.target).multiplyScalar(.45).add(t.punkt))}});
 let flugz=null;function flug(ziel,ort,ms=700){flugz={z0:strg.target.clone(),z1:ziel.clone(),p0:kam.position.clone(),p1:ort.clone(),t0:performance.now(),ms};neu()}
@@ -514,5 +531,5 @@ function blind(ja){S.blind=ja;U.uPal.value=pal().map(c=>new THREE.Vector3(...c))
 /** Zeichnet, bis alles geladen ist. Fuer Fotos und Pruefungen */
 async function fertig(hoechstens=400){for(let k=0;k<hoechstens;k++){zeichne();await new Promise(r=>setTimeout(r,FOTO?60:20));if(!S.lade&&[...kacheln.values()].every(k=>k.z!=='lädt'))break}zeichne();if(S.vorn){wandZeichne();ebene()}return{ms:Math.round(performance.now()-S.t0),mb:+(S.bytes/1e6).toFixed(1),kacheln:kacheln.size}}
 sonne(45,200);
-return{S,U,R,kam,strg,kacheln:()=>kacheln,treffer:()=>treffer,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,hell,sicht,schilder,zeig,ich,sofort,blickAuf,folge,ende,ort:feldOrt,flug,tippe,umkreis,halte,boden,weitest,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
+return{S,U,R,kam,strg,kacheln:()=>kacheln,treffer:()=>treffer,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,hell,sicht,schilder,zeig,ich,sofort,blickAuf,folge,ende,ort:feldOrt,flug,tippe,umkreis,halte,boden,weitest,zonen,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
  blick(x,y,z,tx,ty,tz){flugz=null;steht.gut=false;kam.position.set(x,y,z);strg.target.set(tx,ty,tz);strg.update();neu()}}}

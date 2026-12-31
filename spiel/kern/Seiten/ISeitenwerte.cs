@@ -174,6 +174,10 @@ public interface ISeitenwerte
     bool PruefeFrei();
     /// <summary>Basislager oder Ausgangspunkt der laufenden Tour mit seinem Namen. Feld minus 1 heißt, das steht noch nicht fest.</summary>
     (int Feld, string Name) Ausgang => (-1, "");
+    /// <summary>Was die eigene Expedition gerade am Berg hat, für die 3D-Ansicht: Lager und Lasten. Leer ohne Expedition.</summary>
+    IReadOnlyList<Lagerplatz> Lagerplaetze => Array.Empty<Lagerplatz>();
+    /// <summary>Die Felder, über denen schon Fixseile der Expedition hängen, vom Lager hinauf.</summary>
+    IReadOnlyList<int> Seilfelder => Array.Empty<int>();
     /// <summary>Unten am Ausgangspunkt kann man die Route noch wechseln (P323).</summary>
     bool KannWechseln { get; }
     /// <summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>

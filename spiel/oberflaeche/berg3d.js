@@ -20,6 +20,7 @@ try { A = baueBerg({
   leinwand: gl, ebene, wand, wandbild, schild, basis: '../../massive/', pixel, schrift: 'Barlow', ohnePng: true, ohneNachbarn: true,
   spanne: (von, bis) => t('seite.alle_3d_spanne', { von, bis }),
   tipp: f => Bruecke.senden(KANAL, 'feld', { seite, feld: f }),
+  zone: (nr, f) => Bruecke.senden(KANAL, 'zone', { seite, nr, feld: f }),
   marke: nr => Bruecke.senden(KANAL, 'marke', { seite, nr }),
   bewegt: steuere, grob: PROBE > 0, anteil: a => { teil = a; melde(); }, routen: r => { umriss = r; melde(); }
 }); } catch (e) {
@@ -121,15 +122,17 @@ function zeichne() {
   A.farbe(farbe);
   A.felder(d.zeigt);
   A.ende(malen ? d.ende : -1);
-  A.zustand(malen ? alle ? 1 : 3 : d.zeigt.length ? 2 : 0);
+  A.zonen(d.zonen);
+  A.zustand(malen ? alle ? 1 : d.genau ? 3 : 4 : d.zeigt.length ? 2 : 0);
   A.hell(!tour);
   A.sonne(L.hoch, L.richtung, L.dunkel);
   A.sicht(L.halb, L.weg, L.lampe);
-  A.schilder(d.schilder);
+  // Am Berg sind Lager und Sättel die Wegpunkte, man sieht sie auch von weitem
+  A.schilder((d.genau ? d.schilder : d.schilder.map(x => Object.assign({ weit: 60000 }, x))).concat(d.zonen.slice(0, 14).map(z => { const F = A.S.F; return { name: z.name, art: 'zone', feld: z.feld, x: F.x[z.feld], y: F.y[z.feld], z: F.z[z.feld], weit: 60000 }; })));
   const route = id => A.S.routen.find(r => r.id === id);
   A.zeig({
     linien: d.linien.map(l => l.route ? { art: l.art, route: route(l.route) } : l).filter(l => l.route !== undefined || l.felder),
-    ringe: d.ringe, marken: d.marken, leute: d.leute, frage: d.frage, lager: d.lager.name ? d.lager : null
+    ringe: d.ringe, marken: d.marken, leute: d.leute, frage: d.frage, lager: d.lager.name ? d.lager : null, punkte: d.punkte
   });
   if (d.ich.felder) A.ich({ schluessel: d.ich.schluessel, route: d.ich.route ? route(d.ich.route) : null, felder: d.ich.felder, glied: d.ich.glied, irr: d.ich.irr }, d.ich.sekunden * 1000);
   else A.ich(null);
@@ -152,7 +155,7 @@ async function zeigeWand(ja) {
   steuere();
   if (!vorn) { A.wandZu(); return; }
   const n = await A.wandFuer(bild.blick.wandfelder, bild.blick.wand);
-  if (vorn && n >= 0) { await A.wandAuf(n, bild.modus === 'linie'); if (bild && bild.ende >= 0) A.folge(bild.ende); }
+  if (vorn && n >= 0) await A.wandAuf(n, bild.modus === 'linie');
 }
 function faerbe(f) { farbe = f; A.farbe(f); steuere(); }
 
@@ -166,12 +169,13 @@ function steuere() {
     oben.append(
       h('span', '.knopfreihe', null, [knopf(t('seite.alle_3d_berg'), !vorn, () => zeigeWand(false)), bild.blick.wand ? knopf(t('seite.alle_3d_vorn'), vorn, () => zeigeWand(true)) : null,
         bild.lager.name && !vorn ? knopf(bild.lager.name, false, () => A.blickAuf([bild.lager.feld], 700, 6)) : null]),
-      h('span', '.knopfreihe', null, [bild.modus === 'linie' ? knopf(t('seite.alle_3d_felder'), alle, () => { alle = !alle; A.zustand(alle ? 1 : 3); steuere(); }) : null, knopf(t('seite.alle_3d_schwierigkeit'), farbe === 0, () => faerbe(0)), knopf(t('seite.alle_3d_gefahr'), farbe > 0 && farbe < 6, () => faerbe(1)), knopf(t('seite.alle_3d_schlaf'), farbe === 6, () => faerbe(6))]));
+      h('span', '.knopfreihe', null, [bild.modus === 'linie' ? knopf(t('seite.alle_3d_felder'), alle, () => { alle = !alle; A.zustand(alle ? 1 : bild.genau ? 3 : 4); steuere(); }) : null, knopf(t('seite.alle_3d_schwierigkeit'), farbe === 0, () => faerbe(0)), knopf(t('seite.alle_3d_gefahr'), farbe > 0 && farbe < 6, () => faerbe(1)), knopf(t('seite.alle_3d_schlaf'), farbe === 6, () => faerbe(6))]));
     if (farbe > 0 && farbe < 6) oben.append(h('span', '.knopfreihe.zweite', null, ['seite.alle_3d_g_alle', 'seite.alle_3d_g_lawinen', 'seite.alle_3d_g_stein', 'seite.alle_3d_g_eis', 'seite.alle_3d_g_wechten'].map((k, i) => knopf(t(k), farbe === i + 1, () => faerbe(i + 1)))));
   }
   legende();
 }
 
+/** Unter dem Bild: was die Farben und Zeichen heißen */
 function legende() {
   const rgb = c => 'rgb(' + c.map(v => Math.round(v * 255)).join() + ')', feld = (c, inhalt, klasse) => h('span', klasse || '', { stil: { background: rgb(c) } }, inhalt);
   unten.textContent = '';
@@ -180,6 +184,7 @@ function legende() {
     h('span', '.muster'), t('seite.alle_3d_g_stein'), h('span', '.muster.striche'), t('seite.alle_3d_g_lawinen'));
   else if (farbe === 6) links.push(t('seite.alle_3d_gut'), h('span', '.farben', null, FARBEN.GEF.map(c => feld(c, ''))), t('seite.alle_3d_schlecht'));
   else links.push(t('seite.alle_3d_nichts'), h('span', '.farben', null, FARBEN.GEF.map(c => feld(c, ''))), t('seite.alle_3d_viel'));
+  if (bild && bild.linien.some(l => l.art === 'seil')) links.push(h('span', '.seilmuster'), t('seite.alle_3d_seile'));
   unten.append(...links, h('span', '.spaeter', null, rechts || t('seite.alle_3d_blass')));
 }
 

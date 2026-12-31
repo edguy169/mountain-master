@@ -234,25 +234,32 @@ public sealed partial class Bergansicht
         new() { ["name"] = name, ["art"] = art, ["feld"] = feld, ["x"] = x, ["y"] = y, ["z"] = z, ["wichtig"] = wichtig };
 
     /// <summary>Beim Malen stehen nur der Berg selbst und die Plätze an der Linie da, sonst sieht man vor Schildern die Wand nicht (SPIELTEST-2, Punkt 5).</summary>
-    private const double NahAnDerLinieM = 150;
-    private bool AnDerLinie(int f, IReadOnlyCollection<int> linie) => linie.Any(l => Math.Pow(G.X[l] - G.X[f], 2) + Math.Pow(G.Y[l] - G.Y[f], 2) + Math.Pow(G.Z[l] - G.Z[f], 2) < NahAnDerLinieM * NahAnDerLinieM);
+    private const double NahAnDerLinieM = 150, NahAmWegM = 400, GipfelNahM = 1500;
+    private bool AnDerLinie(int f, IReadOnlyCollection<int> linie, double weit = NahAnDerLinieM) => linie.Any(l => Math.Pow(G.X[l] - G.X[f], 2) + Math.Pow(G.Y[l] - G.Y[f], 2) + Math.Pow(G.Z[l] - G.Z[f], 2) < weit * weit);
 
     private JsonArray Schilder(Bergfrage q, IReadOnlyCollection<int> linie, bool aufTour, bool malen = false)
     {
+        // Am Berg sind Lager, Sättel und Gipfel die Wegpunkte, dort stehen sie den ganzen Weg entlang da
+        bool berg = malen && !Genau(q); var weg = berg ? linie.Concat(GezeigteRoute(q)?.Felder ?? Bergfelder(q)).Distinct().ToArray() : Array.Empty<int>();
         var k = Welt.Karte(q.Wer); var aus = new JsonArray(); var schon = new HashSet<string>(StringComparer.Ordinal);
         foreach (var o in G.Orte.OrderByDescending(o => o.Feld >= 0 && linie.Contains(o.Feld)))
         {
-            bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette";
+            bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette" || berg && o.Art == "scharte";
             if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
-            if (malen && (gipfel ? name != q.Berg : o.Feld < 0 || !AnDerLinie(o.Feld, linie))) continue;
+            // Lager einer bestimmten Expedition („Lager 5 der Briten 1953“) sind keine Wegpunkte, davon stehen am Everest Hunderte
+            if (berg && platz && System.Text.RegularExpressions.Regex.IsMatch(name, @"\b1[89]\d\d\b|\b20\d\d\b")) continue;
+            if (berg && name != q.Berg && (o.Feld < 0 || !AnDerLinie(o.Feld, weg, platz ? NahAmWegM : GipfelNahM))) continue;
+            if (malen && !berg && (gipfel ? name != q.Berg : o.Feld < 0 || !AnDerLinie(o.Feld, linie))) continue;
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe
             name = _kern.Bergnamen.Ort(Welt.Gelaende.Ordner, name, _kern.Texte.Sprache == Texte.Grundsprache); name = char.ToUpperInvariant(name[0]) + name[1..]; if (!schon.Add(name)) continue;
             var schild = Schild(gipfel ? T("seite.feld_ort_hoehe", ("ort", name), ("hoehe", Fmt.Meter(o.Z))) : name, o.Art, o.Feld, o.X, o.Y, o.Z, linie.Contains(o.Feld)); if (gipfel && name == q.Berg) schild["ziel"] = true; aus.Add(schild);      // der Name des Bergs, auf den man will, geht vor
         }
+        if (_kern.Werte.TourLaeuft) foreach (var p in _kern.Werte.Lagerplaetze.Where(p => p.Art.Length > 0)) aus.Add(Schild(p.Text, p.Art == "lager" ? "eigen" : p.Art, p.Feld, G.X[p.Feld], G.Y[p.Feld], G.Z[p.Feld], true));
         if (!aufTour) return aus;
         // Lager und Depots (P325), nur wer den Platz kennt, sieht das Schild (P179)
-        foreach (var l in _kern.Lagerbuch.Alle.Where(l => !l.Weg && (l.Besitzer == q.Wer || l.KenntPlatz.Contains(q.Wer))))
+        var schonDa = _kern.Werte.Lagerplaetze.Select(p => p.Feld).ToHashSet();
+        foreach (var l in _kern.Lagerbuch.Alle.Where(l => !l.Weg && !schonDa.Contains(l.Feld) && (l.Besitzer == q.Wer || l.KenntPlatz.Contains(q.Wer))))
             aus.Add(Schild(l.Zelte.Count > 0 ? T("seite.feld_lager", ("nr", l.Nr)) : T("seite.feld_depot"), l.Zelte.Count > 0 ? "lager" : "depot", l.Feld, G.X[l.Feld], G.Y[l.Feld], G.Z[l.Feld], true));
         return aus;
     }
@@ -329,7 +336,7 @@ public sealed partial class Bergansicht
         {
             var l = Aus(ort.Linie); int glied = Math.Clamp(ort.Glied, 0, l.Anzahl - 1);
             zeigt = l.Felder;
-            ich = Ich(ort, l, glied);
+            ich = Ich(ort, l, glied); if (ort.Abstieg is { Count: > 1 } hinunter) linien.Add(Strich("abstieg", hinunter));
             if (ort.Verirrt is { Bemerkt: true, Gefunden: false } v) frage = l.Felder[Math.Clamp(v.Sicher, 0, l.Anzahl - 1)];
             if (seite == Seitennamen.AmBerg)
             {
@@ -356,8 +363,15 @@ public sealed partial class Bergansicht
             blick = r?.Felder ?? Bergfelder(q);
             blickNr = $"plan|{q.Ziel}|{_route}";
         }
+        // Was die eigene Expedition am Berg hat, ist auf jeder Seite zu sehen: Seile, wo geklettert wird, und wer in welchem Lager ist
+        if (_kern.Werte.TourLaeuft)
+        {
+            var f = _kern.Werte.Seilfelder; for (int i = 1; i < f.Count; i++) if (Klettert(f[i]) || Klettert(f[i - 1])) linien.Add(Strich("seil", new[] { f[i - 1], f[i] }));
+            foreach (var p in _kern.Werte.Lagerplaetze.Where(p => p.Leute.Length > 0)) leute.Add(new JsonObject { ["name"] = p.Leute, ["feld"] = p.Feld, ["blass"] = false, ["links"] = true });
+        }
         return new JsonObject
         {
+            ["genau"] = seite != Seitennamen.Linie || Genau(q), ["zonen"] = seite == Seitennamen.Linie && !Genau(q) ? ZonenImBild(q) : new JsonArray(), ["punkte"] = seite == Seitennamen.Linie ? Wegpunkte(q) : new JsonArray(),
             ["seite"] = seite, ["modus"] = seite == Seitennamen.Linie ? "linie" : ort is not null ? "tour" : "route",
             ["zeigt"] = Zahlen(zeigt), ["linien"] = linien, ["ringe"] = ringe, ["marken"] = marken, ["leute"] = leute, ["frage"] = frage, ["ich"] = ich,
             ["lager"] = Lagerzeichen(q, ort), ["ende"] = seite == Seitennamen.Linie ? Entwurf(q)?.Ziel ?? _start : -1,

@@ -30,8 +30,15 @@ public sealed record Verirrung(bool Bemerkt, int Sicher, bool Gefunden, IReadOnl
 /// <param name="Linie">Die geplante Linie.</param>
 /// <param name="Glied">Wo man auf ihr ist, oder zu sein glaubt.</param>
 /// <param name="NaechsterPlatz">Glied des nächsten Platzes, bis dahin zeigt die Kamera die Linie.</param>
+/// <param name="Abstieg">Nach der Tour der Weg hinunter, nur schwach zu sehen.</param>
 /// <param name="SchlechteSicht">Nebel, Schneefall oder Sturm.</param>
-public sealed record Tourort(string Schluessel, Planlinie Linie, int Glied, int NaechsterPlatz, double Stunde, bool SchlechteSicht, bool Fernglas, IReadOnlyList<AndererAmBerg> Andere, Verirrung? Verirrt = null, bool Vorbei = false);
+public sealed record Tourort(string Schluessel, Planlinie Linie, int Glied, int NaechsterPlatz, double Stunde, bool SchlechteSicht, bool Fernglas, IReadOnlyList<AndererAmBerg> Andere, Verirrung? Verirrt = null, bool Vorbei = false, IReadOnlyList<int>? Abstieg = null);
+
+/// <summary>Ein Lager der eigenen Expedition oder eine Last, die schon am Berg liegt.</summary>
+/// <param name="Art">lager, depot (nur Lasten) oder geplant.</param>
+/// <param name="Text">Was auf dem Schild steht.</param>
+/// <param name="Leute">Wer von den eigenen Leuten gerade dort ist, leer wenn niemand.</param>
+public sealed record Lagerplatz(int Feld, string Art, string Text, string Leute);
 
 /// <summary>Eine Route aus der Karte oder eine selbst gezogene Linie, so wie sie im Spielstand steht.</summary>
 public sealed class Planlinie
