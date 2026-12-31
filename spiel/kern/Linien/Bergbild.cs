@@ -288,6 +288,12 @@ public sealed class Bergbild
     private double Geradeaus(int a, int b) { double x = _g.X[a] - _g.X[b], y = _g.Y[a] - _g.Y[b]; return Math.Max(0, _g.Z[b] - _g.Z[a]) / 350.0 + Math.Sqrt(x * x + y * y) / 3500; }
 
     /// <summary>Was es von jedem Feld bis zum nächsten Ziel mindestens kostet, bevor jemand gesucht hat: der gerade Weg. Kein Schritt kommt dem Ziel näher, als er kostet, das braucht die geleitete Suche.</summary>
+    internal double[] Luftlinie(int ziel)
+    {
+        // Hängt nur am Gelände. Ferne Seilschaften suchen auf derselben Route immer wieder um dieselbe Stelle herum
+        if (_luft.TryGetValue(ziel, out var h)) return h; if (_luft.Count >= 24) _luft.Clear(); return _luft[ziel] = Luftlinie(new[] { ziel });
+    }
+    private readonly Dictionary<int, double[]> _luft = new();
     internal double[] Luftlinie(int[] ziele)
     {
         Bereite(); var h = new double[_g.N]; var (X, Y, Z) = (_g.X, _g.Y, _g.Z); double x0 = ziele.Min(z => X[z]), x1 = ziele.Max(z => X[z]), y0 = ziele.Min(z => Y[z]), y1 = ziele.Max(z => Y[z]), tief = ziele.Min(z => Z[z]);

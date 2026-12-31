@@ -16,7 +16,7 @@ public static class Weltzahlen
             Plus("Meldung " + m.GetType().Name);
             if (m is Gestorben g) { Plus("Tod " + g.Art); if (g.Art is Todesart.AmBerg or Todesart.Verschollen) { amBerg++; double h = kennt.Finde(g.Ziel)?.Hoehe ?? 0; var fa = k.Fahrten.Alle.FirstOrDefault(f => f.Leute.Contains(g.Wer) && f.Ziel == g.Ziel && f.Laeuft); if (g.Art == Todesart.Verschollen) liste.Add($"{k.Heute:yyyy-MM} {kennt.Finde(g.Ziel)?.Name} {h:0} m, {fa?.Route}, {fa?.Art} mit {fa?.Leute.Count}, {g.Ursache}"); Plus((h >= 6000 ? "hoch " : "tief ") + g.Art); Plus($"Ursache {g.Ursache}{(g.Art == Todesart.Verschollen ? " verschollen" : "")}"); } }
             if (m is Abgesagt a) Plus("Nein " + a.Grund); if (m is WortGebrochen w && w.Mal > 0) Plus("Wort gebrochen");
-            if (m is RekordGeschafft) Plus("Rekord");
+            if (m is RekordGeschafft r) Plus("Rekord " + r.Eintrag.Art);
             if (m is FahrtBeginnt { Fahrt: { Art: Fahrtart.Tour or Fahrtart.Expedition } f })
             {
                 fahrten++; Plus("Fahrten " + f.Art + (f.Leute.Count == 1 ? " allein" : "")); if (f.Route.Length > 0 && k.Fern.Routen(f.Ziel).FirstOrDefault(x => x.Id == f.Route) is { } x) { var l = k.Bestand[f.Leiter].Kletterer; int d = Math.Min(x.Fels > 0 ? l[Faehigkeit.Fels] - x.Fels : 9, x.Eis > 0 ? l[Faehigkeit.Eis] - x.Eis : 9); luft[Math.Clamp(d, -4, 4) + 4]++; }
