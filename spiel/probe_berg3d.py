@@ -11,7 +11,7 @@ async def ziehe(s,punkte,taste='left'):
 async def setze(s,punkte):
     """Setzt mit kurzen Klicks Punkt für Punkt eine Linie, punkte sind Anteile von Breite und Höhe."""
     for x,y in punkte:
-        b=await s.g.locator('.berg3d .bild').bounding_box();await s.g.mouse.click(b['x']+b['width']*x,b['y']+b['height']*y);await s.g.wait_for_timeout(700);await s.berg()
+        b=await s.g.locator('.berg3d .bild').bounding_box();await s.g.mouse.click(b['x']+b['width']*x,b['y']+b['height']*y);await s.g.wait_for_timeout(1400);await s.berg()
 
 async def wie_viele(s):return int((await s.text('.werte .kastenkopf .leise >> nth=-1')).split()[0] or 0)
 
@@ -25,7 +25,7 @@ async def berg3d_klicken(neu,ok,ordner):
     A='(()=>{const k=Berg3D.ansicht.kam.position;return [k.x,k.y,k.z].map(Math.round).join()})()'
     k=await g.evaluate(A);await ziehe(s,[(.5,.5),(.65,.5)]);await g.wait_for_timeout(1500);ok(await g.evaluate(A)!=k,'Ziehen dreht den Berg')
     for n in('Danger','Rockfall','Places to sleep','Difficulty'):await s.klick(n);await s.berg();await s.pruefe('Farbe '+n)
-    await s.klick(css='.route >> nth=2');await s.berg();ok('Plan ' in await s.text('.gross.blau'),'eine andere Route gewählt')
+    await s.klick('Salathé');await s.berg();ok('Plan ' in await s.text('.gross.blau'),'eine andere Route gewählt')
     await s.klick(merk='zeichnen',nach='linie');await s.berg();await s.pruefe('Linie leer')
     await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.berg();await setze(s,[(.45,.8),(.47,.66),(.48,.5)]);n=await wie_viele(s);ok(n>8,f'mit drei Klicks gemalt, {n} Felder');await s.pruefe('Linie gezogen');ok(len((await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText')).strip())>5,'noch nicht oben, und das steht da: '+await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText'))
     k=await g.evaluate(A);await ziehe(s,[(.5,.5),(.45,.5)]);await g.wait_for_timeout(1200);ok(await g.evaluate(A)!=k and await wie_viele(s)==n,'Ziehen dreht auch beim Malen und zeichnet nicht')

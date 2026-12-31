@@ -80,7 +80,7 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("grund", Typ.Text, "warum man noch nicht planen kann, sonst leer"),
         new Angabe("fertig", Typ.Text, "Beschriftung des Knopfs zum Fertigmachen"),
         new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"),
-        new Angabe("genau", Typ.Wahrheit, "ja in einer großen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten"),
+        new Angabe("genau", Typ.Wahrheit, "ja in einer steilen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten"),
         new Angabe("zone", Typ.Objekt, "die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer"),
         new Angabe("bekannte", Typ.Liste, "beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name"))
     {

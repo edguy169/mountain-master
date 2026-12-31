@@ -25,7 +25,7 @@ public sealed partial class Bergansicht
 
     private void VergissLinie()
     {
-        _fusswege.Clear(); _seiten.Clear(); _grosseWand.Clear(); _zonen = ("", Array.Empty<Zone>()); _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
+        _fusswege.Clear(); _seiten.Clear(); _steileWand.Clear(); _zonen = ("", Array.Empty<Zone>()); _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
         _vorschlaege = Array.Empty<Vorschlag>(); _umwege = Array.Empty<Umweg>();
     }
 
