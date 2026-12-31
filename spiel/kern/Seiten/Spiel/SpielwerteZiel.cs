@@ -101,6 +101,7 @@ public sealed partial class Spielwerte
         if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
+        if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); }
         // ANNAHME: ab der Höhe, bis zu der man sich oben erholt, sagt die Figur, was ohne Lager fehlt
         if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe")));
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
@@ -151,6 +152,8 @@ public sealed partial class Spielwerte
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
+            case "funk": _z.Funk = !_z.Funk; break;
+            case "radio": _z.Radio = !_z.Radio; break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }

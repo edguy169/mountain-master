@@ -53,6 +53,8 @@ public sealed class Zustand
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
     public int? Tragtiere { get; set; }
     public bool Flaschen { get; set; }
+    public bool Funk { get; set; }
+    public bool Radio { get; set; }
     /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
     public bool EndgueltigerTod { get; set; } = true;
     public List<TeamStand> Teams { get; set; } = new();
