@@ -104,7 +104,7 @@ public sealed partial class Bergtour
         var bester = suchen.MaxBy(x => 4.5 * x.Orientierung + 2.5 * x.Ueberleben); int wen = g.Leute[0].Nummer; if (s.Runden++ == 0) { if (bester.Nummer > 0) MeldeDraussen(g, "berg.suche", new[] { bester.Nummer, wen }); else Sage("notfall.rettung_sucht", g, wen); }
         // Jede Runde beginnt mit dem Fernglas (P178): Steht kein Grat im Weg, sieht man sie vom Ausgangspunkt aus bis 5 km weit (P303)
         bool gesehen = !unauffindbar && !lage.SchlechteSicht && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(Verlauf.Ausgangspunkt), g.Feld) is >= 0 and var weit && weit <= _welt.Regeln.SichtHoechstensM;
-        var (bekannt, felder) = WoSuchen(g, wann); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
+        var (bekannt, felder) = WoSuchen(g, wann); if (s.Runden == 1) Verlauf.Draussen.Add(new("suche." + bekannt, DateOnly.FromDateTime(wann), wann.TimeOfDay.TotalHours + .01, g.GesehenFeld, new[] { wen })); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
         if (gesehen || _w.Random() < chance)
         {
             _sucheUm = wann.AddHours(lang / 2); s.Gefunden = true; if (bester.Nummer > 0) s.Finder = suchen.Where(x => x.Nummer > 0).Select(x => x.Nummer).ToArray(); bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);

@@ -72,4 +72,18 @@ public static class ExpeditionssucheTests
             if (x.Suchfrage is null) return; x.AntworteSuche(Suchantwort.Aufhoeren); Ist.Wahr(weg.Where(l => l.Vermisst is not null).All(l => l.Vermisst!.Aufgegeben), "die Suche ist zu Ende"); n = x.Ereignisse.Count; k.RechneTag(); Ist.Wahr(x.Ereignisse.Skip(n).All(e => e.Kennung != "berg.suche"), "niemand sucht mehr");
         }
     }
+
+    /// <summary>Stirbt der Spieler, rechnet „What happened after“ die Expedition zu Ende und sagt, was sie von ihm wissen.</summary>
+    [Pruefung("test")]
+    public static void Danach_am_Everest()
+    {
+        for (int s = 0; s < 3; s++)
+        {
+            var (k, x, _) = Fehlen(s); using (k)
+            {
+                foreach (var l in x.Leute.Where(l => l.Vermisst is not null)) Wand.Setze(l, "Vermisst", null); var ich = x.Leute.First(l => l.M.Spieler); DanachTests.Stirbt(ich.M.Koerper); if (s < 2) { ((HashSet<int>)typeof(Expedition).GetField("_stumm", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!.GetValue(x)!).Add(ich.Nummer); Wand.Setze(ich, "Vermisst", new Vermisst(1, x.TagNr)); }
+                var z = k.Danach(ich.Nummer); var w = z.Select(y => y.Schluessel[7..]).ToArray(); Console.WriteLine($"       {s}: " + string.Join(" ", z.Select(y => (y.Tag is { } t ? t.ToString("dd.MM.") : "") + y.Schluessel[7..] + (y.Zahl > 0 ? "=" + y.Zahl : "")))); Ist.Wahr(x.Stand != Expeditionsstand.Laeuft, "die Expedition ist zu Ende"); Ist.Wahr(w.Contains("exp_heim"), "die anderen gehen heim"); if (s < 2) Ist.Wahr(w[0] == "vermisst_lager" && (w.Contains("suche_leute") || w.Contains("aufgegeben")), "erst vermisst, dann gesucht"); else Ist.Gleich("dabei", w[0], "sie wissen es");
+            }
+        }
+    }
 }

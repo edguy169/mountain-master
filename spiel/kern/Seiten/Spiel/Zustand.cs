@@ -155,6 +155,9 @@ public sealed class Tourstand
     public DateOnly Beginn { get; set; }
     public Tourbericht? Bericht { get; set; }
     public Eigenergebnis? Ergebnis { get; set; }
+    /// <summary>„What happened after“, je Zeile Tag und Satz, null, solange es niemand sehen wollte. Und ob es gerade zu sehen ist.</summary>
+    public List<string[]>? Danach { get; set; }
+    public bool ZeigtDanach { get; set; }
     // Was gerade über der Seite liegt
     public string Frage { get; set; } = "";
     public string Blatt { get; set; } = "";

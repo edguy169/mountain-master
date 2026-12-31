@@ -431,6 +431,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ergebniszeile .name { color: var(--hell); white-space: nowrap; }
 .ergebniszeile .wert { font-weight: 600; text-align: right; }
 .ergebniszeile .stand { font-weight: 600; white-space: normal; }
+.danach h2 { margin: 0 0 8px; }
+.danachzeile { display: flex; gap: 18px; padding: 12px 0; border-bottom: 1px solid var(--kante); font-size: 17px; line-height: 1.4; }
+.danachzeile:last-child { border-bottom: 0; }
+.danachzeile .name { color: var(--hell); white-space: nowrap; flex: 0 0 88px; }
 
 /* ---- Der Berg in 3D (S6.3) ---- */
 .berg3d { position: absolute; inset: 0; display: flex; flex-direction: column; background: #181D21; color: var(--weiss); }

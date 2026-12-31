@@ -160,6 +160,8 @@ public interface ISeitenwerte
     JsonObject Zeituhr { get; }
     /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
     (string Name, string Ort) Standtitel { get; }
+    /// <summary>„What happened after“, auf und wieder zu.</summary>
+    void ZeigeDanach();
     string NachBericht();
     /// <summary>Der neuen Route einen Namen geben, und drei andere Vorschläge.</summary>
     void TaufeRoute(string name); void WuerfleRoutennamen();
