@@ -180,6 +180,27 @@ Art 12 und 13. Schwere C.
 
 **Vorschlag.** Beim Rasten die Höhe des Liegeplatzes mit in den höchsten Punkt nehmen oder in der Szene dieselbe Höhe zeigen.
 
+### E11. Die anderen Seilschaften legen sich schon am Vormittag bis zum nächsten Tag hin
+Klarer Menschenverstand, Art 13. Schwere B.
+
+**Was der Spieler erlebt.** Am Matterhorn brauchen die anderen oft zwei Tage. Sie kommen um 8 bis 11 Uhr an der Solvayhütte an (eine Nothütte) und bleiben dort bis zum nächsten Morgen, obwohl der Gipfel nur drei Stunden entfernt ist. Am nächsten Tag stehen sie um 9 Uhr oben.
+
+**Nachstellen.** `dotnet $T bergspur --nur matterhorn --nr 4 --anzahl 1` (auch Nr 5). Zählen: `bergspur --nr 0 --anzahl 600` in eine Datei `spur_matterhorn.txt`, dann `python3 spiel/red5/e/schlafen.py <Datei>`.
+
+**Erwartet** (Protokoll). Kein Tag endet ohne Grund vor dem Nachmittag.
+
+**Bekommen.** Nachtlager zwischen 7 und 13 Uhr auf dem Hinweg: Matterhorn 213 von 600 Touren (208 davon auf 4.002 m), Mont Blanc 219, Nordwand 102, Mittellegi 5, Nose 5, Westflanke 0 (je 600). An Mont Blanc und Nordwand kann ein Teil davon sinnvoll sein (Hütte, Kraft am Ende), am Matterhorn nicht. Von den Matterhorn Seilschaften mit Bergführer, die oben waren, brauchten 148 von 205 mehr als 24 Stunden.
+
+**Ursache.** `Entscheiden/BergtourSchlafen.cs`: Vor dem Aufbruch wird ein Nachtlager eingeplant. `SchlaeftHoch` hält es ein, egal wie früh sie dort sind.
+
+**Wo noch.** Alle anderen Seilschaften an langen Routen. Die Gruppe des Spielers nicht (`PlaneNaechte` lässt sie aus).
+
+**Vorschlag.** Kommen sie so früh an, dass Gipfel und Rückweg noch vor der Dunkelheit passen, das geplante Lager auslassen.
+
+## Verdacht (nicht über die Oberfläche nachgestellt)
+
+**V1. Am späten Nachmittag rät das Spiel weiter nach oben, Gipfel um 22 Uhr.** `dotnet $L tour --karte massiv_07_matterhorn --route ROUTE_MATTERHORN_H_RNLI_RIDGE --jahr 2005 --monat 7 --tag 3 --stufe 5 --saat 1 --leute 2` (auch Saat 3 und 4): um 17 Uhr auf 3.970 m, um 22 Uhr oben, nachts hinunter. Jede Möglichkeit heißt "Damit fühle ich mich wohl". Keine Warnung zur Uhrzeit. Verdacht, weil mein Programm die Tour ohne die Planung des Spielers startet (Start 7 Uhr). In `Entscheiden/Bergtour.cs` gibt es keine Umkehrzeit, wenn der Gipfel schon beim Start der Rechnung nicht mehr vor dem Dunkel zu schaffen ist. Bitte einmal an der Oberfläche prüfen.
+
 ## Art 27 Eingangsdaten: was versucht wurde
 | Gegenstand | Geprüft | Ergebnis |
 |---|---|---|
