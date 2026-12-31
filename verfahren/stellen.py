@@ -240,6 +240,11 @@ def lauf(o,projekt=KP,probe=False,nur=False):
             c=alt['feld'] if alt else f;m=np.flatnonzero((np.hypot(F['x']-F['x'][c],F['y']-F['y'][c])<250)&(np.abs(F['z']-s['z'])<130)&((F['gletscher']>0)|(F['boden']==5)|(F['boden']==4))&(F['steil']>=48)&(F['eis']>0)&(F['fels']==0))
             if len(m):f=int(m[np.argmax(F['steil'][m].astype(float)-np.hypot(F['x'][m]-F['x'][c],F['y'][m]-F['y'][c])/20)])
         if nur and wie=='Ort' and not alt:alt=next((x for x in S.orte if x['feld']==f and re.search(s['such'],x['name'],re.I) and not x.get('stelle')),None)
+        if e.get('schnee_daneben'):      # Schneefleck in der Felswand: das flachste Feld neben der Route, über das keine Route geht. Einzige Stelle, an der das Feld selbst ein anderes wird
+            sys.path.append(os.path.join(H,'programm'));import stelle as LT
+            g_=int(alt['feld']) if alt and F['boden'][alt['feld']]==4 and F['fels'][alt['feld']]==0 else min((g for x in (felder or [f]) for g in S.nb(x) if F['routen'][g]==0 and F['art'][g]==2),key=lambda g:F['steil'][g]);f=int(g_)
+            if F['fels'][f]:S.setze(f,dict(name=s['name'],baustein='Firnhang'),0,LT.tab_eis(int(F['steil'][f])));vorher={k:F[k].copy() for k in vorher};melde.append('%s: Feld %d ist jetzt Schnee, Eis %d'%(s['name'],f,F['eis'][f]))
+        if alt and e.get('umzug') and alt['feld']!=f and wie!='Höhe':melde.append('%s: rückt auf Feld %d'%(s['name'],f));alt.update(feld=int(f),x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),hoehe_modell=round(float(F['z'][f])))
         if nur and alt:f=alt['feld']
         elif alt and alt['feld']!=f and (s['art']=='Eisabbruch' or abs(F['z'][alt['feld']]-s['z'])>40):
             a_=alt['feld']

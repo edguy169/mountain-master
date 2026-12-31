@@ -9,7 +9,7 @@ Mount Everest|S.dostgrat|Südgipfel|8749|s|Scharte|Vorgipfel mit Mulde dahinter|
 Mount Everest|S.dostgrat|Cornice Traverse|8760|s|Grat|Messerscharfer Grat mit Wechten|Links 2400 m, rechts 3000 m Luft|Cornice|Wechten
 Mount Everest|S.dostgrat|Hillary-Stufe|8790|s|Fels|12 m hohe Felsstufe, seit 2015 flacher|Engstelle mit Stau, nur einer nach dem anderen|Hillary
 Mount Everest|Nord|Nordsattel|7020|s|Scharte|Eisiger Sattel über einer steilen Eiswand|Erstes hohes Lager der Nordseite, Lawinen 1922|Nordsattel
-Mount Everest|Nord|Erste Stufe|8500|s|Fels|Felsriegel auf dem Nordostgrat|Mühsamer Quergang, viele Unfälle im Abstieg|Erste Stufe|First Step
+Mount Everest|NORTH_COL|Erste Stufe|8500|s|Fels|Felsriegel auf dem Nordostgrat|Mühsamer Quergang, viele Unfälle im Abstieg|Erste Stufe|First Step|bis zum Fuß der Zweiten Stufe|setze={"suche":"abschnitt","fels":3,"umzug":true}
 Mount Everest|Nord|Zweite Stufe|8610|s|Fels|40 m Fels, die letzten 5 m fast senkrecht|Schlüsselstelle, seit 1975 mit Leiter|Zweite Stufe|Second Step
 Mount Everest|Nord|Dritte Stufe|8710|s|Fels|Kurze leichte Felsstufe|Letzte Stufe vor dem Gipfelschneefeld|Dritte Stufe|Third Step
 Mount Everest|Nord|Norton-Couloir|8500|s|Rinne|Große Rinne durch die Nordwand|Höchster Punkt 1924, Messners Weg 1980|Norton|Gro.*Couloir
@@ -23,7 +23,7 @@ Makalu|Nordwest|Makalu La|7400|s|Scharte|Weiter Sattel zwischen Makalu und Kangc
 Makalu|Nordwest|Französisches Couloir|8300|s|Rinne|Steile Rinne unter dem Gipfelgrat|Schlüsselstelle des Normalwegs|Couloir
 Makalu|Westpfeiler|Turm des Westpfeilers|7700|s|Fels|Senkrechter Felsaufschwung in großer Höhe|Schwerste Kletterei der Route von 1971|Turm|Aufschwung
 Cho Oyu|Nordwest|Eiswand|6400|s|Eiswand|Senkrechte Eisstufe von rund 50 m|Erstes Hindernis, mit Fixseil|Eisw|Eisabbruch|Eisstufe
-Cho Oyu|Nordwest|Felsband|7600|s|Fels|Niedriger Felsriegel|Stau am Gipfeltag|Fels
+Cho Oyu|Nordwest|Felsband|7600|s|Fels|Niedriger Felsriegel|Stau am Gipfeltag|Felsband|setze={"suche":"abschnitt","fels":2,"umzug":true}
 Dhaulagiri I|Nordostgrat|Französische Felsrippe und Eisbruch|5300|s|Eisabbruch|Eisbruch unter dem Nordostsattel|Eisschlag, 1969 starben hier sieben Leute|Eisbruch
 Dhaulagiri I|Nordostgrat|Eiger (Dhaulagiri)|5000|s|Steinschlag|Dunkle Felswand neben dem Weg|Steinschlag beim Zugang|Eiger
 Dhaulagiri I|Nord|Die Birne|6500|s|Fels|Birnenförmiger Felspfeiler in der Nordwand|1953 bis 1959 der Weg, der nie gelang|Birne
@@ -60,7 +60,7 @@ Nanda Devi|Nord|Nordpfeiler|7000|g|Fels|Steiler Felspfeiler im Grat|Schlüsselst
 Changabang|West|Westwand|6500|s|Fels|Heller Granit mit Eisresten|Zwei Leute lebten 1976 wochenlang in Hängematten|wand
 Shivling|Ost|Ostgrat|6000|g|Grat|Langer Grat mit Türmen|13 Tage Kletterei 1981|grat
 Meru Peak|Shark|Shark's Fin|6100|s|Fels|Überhängende Granitklinge|Kletterei an losen Schuppen, am besten mit Portaledge|Shark|Fin
-Baintha Brakk|S.dwest|Gipfelturm des Ogers|7200|s|Fels|Senkrechter Turm mit Pendel|Scott brach sich 1977 beim Abseilen beide Beine|Gipfel
+Baintha Brakk|S.dwest|Gipfelturm des Ogers|7200|s|Fels|Senkrechter Turm mit Pendel|Scott brach sich 1977 beim Abseilen beide Beine|Gipfelturm:|setze={"suche":"abschnitt","fels":6,"umzug":true}
 Nameless Tower|Slowen|Schneeband am Turm|5500|g|Band|Schneebedecktes Band am Fuß des Turms|Lagerplatz vor der Wand|Schneeband
 Nameless Tower|Eternal|Schulter am Südgrat|5400|g|Lagerplatz|Schneeige Schulter|Letzter flacher Platz vor der glatten Wand|Schulter
 Great Trango Tower|Norweg|Norwegischer Pfeiler|5600|g|Fels|1500 m glatter Granit|Eine der höchsten senkrechten Wände der Welt, 1984 kamen zwei nicht zurück|Pfeiler
@@ -81,7 +81,7 @@ Denali|West Buttress|Pig Hill|6050|s|Hang|Letzter steiler Hang|Kostet die letzte
 Denali|Cassin|Japaner-Couloir|3900|s|Rinne|300 m steile Rinne aus Eis und Fels|Einstieg der Cassin, Steinschlag|Japan
 Denali|Cassin|Cassin Ledge|4000|s|Band|Kleines Band für ein Zelt|Einziger Platz nach der Rinne|Cassin Ledge
 Denali|Cassin|Hängender Gletscher|4400|g|Eisfeld|Flacher Gletscher zwischen den Felsbändern|Lagerplatz|H.ngend
-Denali|Cassin|Erstes Felsband|4600|s|Fels|Steiles Felsband mit Eis|Schlüsselstelle der Route|Felsband
+Denali|Cassin|Erstes Felsband|4900|s|Fels|Steiles Felsband mit Eis|Schlüsselstelle der Route|Erstes Felsband \(Granit|setze={"suche":"abschnitt","fels":6,"umzug":true}
 Denali|Karstens|Browne Tower|4450|s|Grat|Felsturm am Ende des Grats|Zugang zum Harper-Gletscher|Browne
 Mount Foraker|Infinite|Schwarzes Band|3700|s|Fels|Brüchiges schwarzes Schieferband|Schlüsselstelle, darunter kein Rückzug|Schwarz|Black
 Mount Hunter|Moonflower|Prow|2900|s|Riss|Glatter Fels mit dünnem Riss|Pendel zu Tamara's Traverse|Prow
@@ -109,7 +109,7 @@ Devils Tower|Durrance|Durrance-Kamin|1450|g|Kamin|Zwei parallele breite Risse|Sc
 Devils Tower|Durrance|The Meadows|1540|g|Band|Grasiges Band nahe dem Gipfel|Ausstieg zu Fuß|Meadows
 Shiprock|*|Double Overhang|2080|g|Fels|Überhang aus brüchigem Fels|Schlüsselstelle 1939 mit den ersten Bohrhaken der USA|Overhang
 Mount Hooker|*|Dachzone|3600|g|Dach|Glatte Nordwand mit Dächern|Lange ohne Ausweg|Dach
-Snowpatch Spire|*|Schneefleck|2900|s|Eisfeld|Hängendes Schneefeld in der Südostwand|Gibt dem Berg den Namen, macht den Fels nass|Schnee
+Snowpatch Spire|SNOWPATCH_ROUTE|Schneefleck|2800|s|Eisfeld|Hängendes Schneefeld in der Südostwand|Gibt dem Berg den Namen, macht den Fels nass|Schneefleck|setze={"suche":"abschnitt","schnee_daneben":true,"umzug":true}
 Bugaboo Spire|Kain|Gendarm|3100|s|Fels|Glatter Zacken auf dem Grat|Kains schwerste Stelle 1916|Gendarm
 Mount Robson|Kain|Bergschrund unter der Kain Face|3300|g|Randkluft|Offene Kluft unter 45 bis 50 Grad steilem Eis|Lawinen und Eisschlag|chrund
 Mount Robson|Wishbone|Gargoyles|3800|s|Grat|Raueistürme am oberen Grat|Bröckeln weg, kaum zu sichern|Gargoyle|Raueis
