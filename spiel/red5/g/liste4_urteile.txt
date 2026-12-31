@@ -1,0 +1,201 @@
+# nr oder Bereich | Ergebnis S=stimmt F=Fund V=Verdacht | Beleg oder Grund
+1-3|S|SpielwerteZiel.cs Stile, SpielwerteTeam.cs Allein
+4|F18|Alpinstil ohne Träger (nachgestellt über die Bruecke)
+5-7|S|SpielwerteZiel.cs Traeger() 1-12, 13-40; SpielwerteTeam.cs Leute, Höchstens 20
+8|V|drei Leute immer im Basislager (P243) nicht nachgestellt
+9|S|daten/bewegung.json mit_haken.erlaubt_bis_chance 0,5
+10|F19|Hakenfrage ohne Notfall (43 von 167 ersten Szenen)
+11-13|V|25 Minuten, Haken mit Wert 3 und Verhalten der anderen nicht einzeln nachgestellt
+14-15|S|Leiten/Rollen.cs AbLeuten 4, 60/40
+16-18|S|Beispiele und zwei Planarten, keine Rechenzahl
+19-20|S|Lagerplaner.WerPlant Führung 3; entscheiden_am_berg.json planen 0,4/0,4/0,2 und fuehrer_freunde 7
+21|S|Lagerplaner.Anfuehrer ab 4, 10 je Punkt, Abstand 15 (Quote "jede dritte" ist Probeergebnis)
+22-24|V|Wahl zwischen Gipfel und Route liegt in der Karriere (Planung), nicht geprüft
+25|S|daten/linien.json neu_ab_anteil 0,3
+26|V|Gewichte je Kopf: Karriere
+27|S|wenn_es_schiefgeht.json irrtum_fuehrung 35/25/15/8/3
+28|S|lager.json reserve 10/30/50, stur_mal 0,5
+29|S|Expeditionsplaner.Pech 25/18/10/5/2
+30-33|V|Probeergebnis, nicht nachgerechnet
+34-38|S|lager.json bauen 1/2,5/4, 1,5 über 7000 oder Sturm; bewegung.json legen_mal 1,8, legen_ab_summe 1
+39|F21|Seile altern je 30 Tage statt je Woche (vorhandene Prüfung ist rot)
+40-45|F21|Werte in bewegung.json stimmen, "nach 10 Wochen" kommt nicht heraus
+46-47|S|bewegung.json im_eisbruch_mal 3, geschuetzte_felswand_mal 0,5, ausbessern_mal 0,5 (Ausbessern selbst siehe F22)
+48|S|reisst_angeschlagen 0,0002, versteckt 0,5
+49-55|F20|Erkennen beschädigter Seile wird nie benutzt, sichtbar verkehrt herum
+56-62|S|bewegung.json anker_haelt, anker_haelt_folge, sturz_im_firn
+63|V|Probeergebnis, nicht nachgerechnet
+64-67|S|Expeditionsplaner, lager.json planer 6/9 Stunden, 0,6, gipfeltag_stunden 16
+68-71|S|lager.json planer.abstand_stunden 4/6/9
+72-76|V|Probeergebnis, nicht nachgerechnet
+77|S|expedition.json gipfelgruppe.plan_hoechstens_laenger 0,1 (Viertel für Vorsichtige nicht einzeln geprüft)
+78-83|S|lager.json planer unter/gross/darueber/letztes, schlafplatz_kg 4, ration_kg 1
+84-91|S|Expeditionsplaner.Einteilen (bis 3, bis 7, ab 8, Trupps bis 7, Führung ab 5)
+92-94|S|expedition.json aufbauen oben_ab_m 6800, pause_unten_nach_lasten 5, pause_oben_tage 2
+95-98|S|expedition.json aufbauen.gemeinsam 2/3, 1/1, 0/0
+99-111|V|Probeergebnisse des Planers, nicht nachgerechnet
+112-114|S|expedition.json basislager, trainieren_anteil 0,5, bis 5000 m
+115-116|S|ausruhen_verfassung 1,7, trainieren_bis_m 5000 (70 Energie nicht einzeln geprüft)
+117-119|S|basislager reden 1, mut_machen 3/2/1, alle_tage 7, streit_vertrauen_ab 40
+120-123|V|Reihenfolge der Aufträge und Vertrauen 50 / +1 je Woche nicht einzeln nachgestellt
+124-126|S|expedition.json akklimatisieren 900 m, 7300, naechte 2/2/1, unten_tage 3/4/5
+127-130|S|hoechstens_m 7300 (Rundenzahlen am Everest sind Beispiele)
+131-137|V|Probeergebnisse, nicht nachgerechnet
+138-143|S|leiten.json training 5000, krank_runter nicht_hoeher_ab 24, sofort_ab 72; kopfweh 24, ernst 46
+144-145|S|leiten.json training 70, krank_runter 40/1,4/0,77/1,25/0,85, arzt 2 und 5, sofort_ab 72
+146-154|S|leiten.json verschweigen ab 30, ziel 5/20/30, Eigenschaften, vertrauen_je 5, krank_je 2
+155|V|15 % und 46 % Probeergebnis
+156-157|S|leiten.json nachbar 0,05, freund 36, aufgeflogen -5, reden je_tag, merkt 0,1, 35/50/40
+158-159|S|lager.json reserve, Funkwahl ist Text
+160|S|wenn_es_schiefgeht ueberfaellig 2 Meldungen (3 Stunden am Treffpunkt nicht geprüft)
+161|S|leiten.json hochtraeger_weigern_unter -10
+162-163|S|leiten.json sauerstoff 3/1/8/16, gruppenfuehrer 10/1/0,5/-20/-15/+10
+164|S|leiten.json aufbruch 14/9/-5/0,5
+165-166|S|folgt aus aufbruch (Beispielzeiten)
+167|S|leiten.json funk 4 Versuche (5 % ist Probeergebnis)
+168|S|leiten.json depot.energie_unter 30
+169|F21|"nach zehn Wochen jedes dritte Stück" kommt nicht heraus
+170-171|S|hochtraeger_weigern_unter -10, mehr_lohn 8, Anteil 0,5
+172|S|leiten.json abgeben 2/0,5/55/75/45/0,1
+173|S|expedition.json gipfelteam 70/1/2
+174-175|S|Gipfelwahl (Reihenfolge, Höhe Ausdauer Können mal Obergrenze)
+176-182|S|expedition.json gipfelgruppe 2/3/8/2, helfer_ab_leuten 8, plan 0,1
+183-187|V|Beispiele und Probeergebnisse
+188-189|S|leiten.json zweiter_versuch ruhe 4, freie_hand 60/6
+190-192|S|leiten.json warten 6500/7500/8100, mit Sauerstoff 2
+193|S|leiten.json gipfelstart 1/2/3, -1/+1, 4
+194-197|S|leiten.json reserve, zweiter_versuch 70/1, freie_hand 75/50
+198-202|S|leiten.json absprache 28/5/10/12/20/8/15/6/6/-8/5
+203|V|74/48/45/21 % Probeergebnis; -5 und -11 Vertrauen stimmen mit leiten.json
+204|V|Rechnet beim Umplanen mit 20/50/70 statt Reserve 10/30/50 aus P68, Konzept nennt alles Startwerte
+205-206|V|Beispielrechnung
+207|V|Geldregel 10/40/80 ist gebaut, aber nirgends angeschlossen; Geld gehört laut Konzept nicht zum Tourenteil
+208-212|S|wenn_es_schiefgeht ueberfaellig und haelt_durch_tage
+213-214|S|bote_tempo 2, rettung ab 8000 (Verhalten nicht einzeln nachgestellt)
+215-222|S|wenn_es_schiefgeht tod: 3/5, 12/5/3, 2,5/40, 14/10, 4/8/20/40, -10/-20/8/8/0,5
+223-228|V|Probeergebnisse zu echten Expeditionen
+229-230|V|Geschichte und -5 Vertrauen nicht einzeln geprüft
+231-237|S|leiten.json alleingang 42/60/24/8, Abstand 10, vorne 54/18/14
+238|V|Probeergebnis
+239-246|S|leiten.json teilen 5/2/15/10/5/5/-5/-15/-40
+247|V|85 % Probeergebnis
+248|S|leiten.json zweites_ziel 70/2
+249-250|S|leiten.json aussteigen 40/30/20, heimgehen 2/4/6
+251|S|leiten.json abbau 50/15
+252|V|Probeergebnis
+253-257|S|leiten.json rueckmarsch 0,8/30/6/1,5/2/2
+258-262|V|Heimweg allein: Werte in wenn_es_schiefgeht.json stimmen (3/1/7, 1,333/0,667/0,2), Beispiele nicht nachgerechnet
+263-268|S|wenn_es_schiefgeht verletzt_heim 2 Plätze, 30/150/350/800/1250; koerper.json krankenhaus_tage 5/10
+269-273|S|expedition.json sagt_ja 5, 40/70, 0,5/1/1
+274-279|S|wissen grau_hoechstens 5/15/30, koerper.json arzt 9, merkt 0,1, pflege 0,05, dauerschaden -0,022
+280-286|S|expedition.json anmarsch traeger 30/7, tiere 60/60/150, yak_ab_m 3000
+287|V|Kamele kaufen 1.000 M: Abenteuer, nicht nachgestellt
+288-297|S|hochtraeger.json 14/21/29/43 M, Familie, Punkte, Mindestausdauer 4/4/5/6
+298-304|S|hochtraeger.json Mindestwerte, Tragen aus expedition.json aufbauen.traegt_kg nachgerechnet
+305-306|V|"sicher bis Höhe" und "Seile bis Grad" nicht nachgerechnet
+307|S|Hochtraegerregeln.Ausruestung (Preis 200 M nicht geprüft, Geld)
+308-314|S|hochtraeger.json je_saison
+315-320|V|Überschreitung und Nebengipfel nicht geprüft
+321|V|Linien zeichnen (zwei Umwege, zwei oder drei Linien) nicht nachgestellt
+322-329|S|drei Wissensschichten, keine Rechenzahl
+330|S|wissen_und_wege.json grau_hoechstens 5/15/30
+331-334|V|Sichtweiten noch zu prüfen
+335|S|wissen_lernen.json zuschauen_tage
+336-337|F23|Zahlen stimmen, das Lernen im Vorbeigehen wird im Spiel nie angestossen (0 von 200 Touren, 40 Expeditionen)
+338-346|S|wissen_und_wege.json bild_irrtum, wissen_lernen.json spanne, griffe
+347-348|V|Probeergebnis zur Schätzgenauigkeit
+349-365|V|Bilder kaufen und Freunde fragen gehören zur Planung in der Karriere, nicht geprüft
+366-379|V|Planer für neue Linien und Vergleichsrechnung, nicht Teil einer Tour
+380-381|S|wissen_und_wege.json erkunden_tage 3, nach_abgang, grau_hoechstens
+382-388|V|Probeergebnisse zur Suche
+389-391|S|Text ohne prüfbare Zahl ausser ab Schritt 2
+392-394|F24|höchstens vier Sätze je Szene: Tour und Expedition halten das ein, Abenteuer nicht
+395-397|V|Mengenziel für Texte und Geschichte
+398-404|S|verfassung.json nerven und energie, koerper.json hunger, entscheiden_am_berg.json verirren, bewegung.json verliert und blitz
+405-414|V|Beispielzeiten und Eichvorgaben, Eichprüfungen nicht nachgerechnet
+415-449|S|bewegung.json gehen, klettern, summe_zeit, gangart, hoehe_zeit (Tabellen nachgerechnet)
+450-462|S|bewegung.json hoehe_zeit, jahr_mal; koerper.json fortkommen
+463-465|S|versorgen_am_berg.json
+466-473|V|Rekordzeiten, Ergebnis der Eichung, nicht nachgerechnet
+474-477|S|koerper.json energie schnell/vorsichtig, bewegung.json fehler_mal, gefahren.json schnell_mal
+478-497|V|Wetterzahlen und Skala beschreibend, keine einzelne Rechenstelle verglichen
+498-504|S|bewegung.json gleichzeitig
+505-529|S|ausruestung.json Felssicherung und Seil, bewegung.json sicherung
+530-534|V|gerechnete Sturzfolgen je Feld, nicht nachgerechnet
+535-538|S|bewegung.json abseilen und chance
+539-540|S|Regel ohne eigene Rechenzahl, 100 m in bewegung.json etappen
+541-550|S|bewegung.json chance klappt und sturz
+551|S|bewegung.json fehlversuch_minuten 25
+552-559|S|bewegung.json ohne_seil_absturz, verletzt bis 5 und 10 m
+560-561|S|bewegung.json immer_ab 3
+562|S|bewegung.json nerven_ohne_seil (nachgerechnet)
+563-564|S|bewegung.json haelt_sich
+565-574|S|bewegung.json einueben
+575-593|V|Probeergebnisse zum Klettern ohne Seil
+594-612|S|bewegung.json mischung_koennen, klettern mischung (Beispielprozente nicht nachgerechnet)
+613-637|S|bewegung.json punkte, koerper.json energie_abzug_klettern
+638-648|S|koerper.json hoehe abzug_klettern
+649-652|S|koerper.json hoehe_ohne_flasche, mit_flasche, zusatz_je_stunde
+653-663|V|Probe am Everest, nicht nachgerechnet
+664-672|S|koerper.json gehen_oben ab 6400 mal 0,72 (Probetabelle nicht nachgerechnet)
+673-676|S|koerper.json erholung nacht
+677-685|S|koerper.json verfassung, tempo_mischung; Kraftsatz nicht einzeln geprüft
+686|S|lager.json schneehoehle_stunden 5/3/2
+687-690|V|Überleben Einzelwirkungen (Sturmschaden ein Viertel) nicht nachgestellt
+691-696|S|koerper.json erholung platz
+697-705|V|Probeergebnisse
+706-724|S|koerper.json energie boden, spuren
+725|S|folgt aus spuren_je_stunde
+726-735|S|schnee.json spur
+736-749|S|koerper.json ausdauer_klettern_je_stunde, erholung (Spalte müde und leer nicht nachgerechnet)
+750-762|V|Probeergebnisse
+763-765|S|Unterwegs.cs ein Punkt am Seil und gezogen, ziehen_minuten 20, ziehen 4 und 2, abklettern
+766-797|V|Probeergebnisse und Probetour auf Papier
+798-800|S|entscheiden_am_berg nachts_mal 1,42, Vorhersage.MerktUmschwungStunden (Stundenwerte nicht einzeln geprüft)
+801-822|V|Vergleichsrouten sind Prüfvorgaben, nicht gegen die Karte nachgerechnet
+825-835|V|Eichzeiten der Vergleichsrouten, nicht nachgerechnet
+836-841|V|Probeergebnisse
+842-850|S|bewegung.json mit_haken wert, stunden, mal 0,5 (Gewicht Hakensatz nicht geprüft)
+851-857|S|neue_linie_mal 2, ausruestung.json haken_dauer 0,85/0,65/0,6
+858-860|S|ausruestung.json Verlust 5/3/2, haken.json alter 28/56/0,6
+861-866|V|Probe und echte Zahlen
+867-875|V|Ziele je Gebiet und Ansicht, keine Rechenstelle geprüft
+876-890|V|Abenteuerwerte werden mit den Abenteuerkapiteln weiter unten geprüft
+891-897|S|Regeltext ohne eigene Zahl
+898-909|S|koerper.json auszehrung (nachgerechnet)
+910-916|S|koerper.json festsitzen_je_tag_ab_m, schneehoehle 2-fach
+917-924|V|Probeergebnisse zum Sturm ganz oben
+925-949|S|koerper.json kaelte frost_je_stunde, frost_mal, frost_ab, frost_heilt_tage (945-949 Probeergebnisse)
+950-961|S|koerper.json kuehlt_je_stunde, unterkuehlt_ab, kuehlt_mal
+962-968|S|koerper.json naesse, lager.json schneehoehle_klappt (Essen 10 und 20 % nicht geprüft)
+969-992|S|koerper.json hoehe (Glück laut Daten 0,63 bis 1,53, meistens im genannten Bereich)
+993-1010|V|Probeergebnisse zur Höhe
+1011-1015|S|koerper.json verfassung 40/20/10
+1016-1036|S|verfassung.json verlust, gewinn
+1037-1043|S|verfassung.json charakter
+1044-1055|S|verfassung.json naehe, nerven, energie, leiter, trauer
+1056-1067|V|Probeergebnisse zur Verfassung
+1068-1075|S|verfassung.json schreck_stunden, reaktion, panik
+1076|S|bewegung.json immer_ab 3
+1077-1081|F25|Lawine selbst ausgelöst in ruhiger und mäßiger Lage 5- und 4-mal seltener (nachgestellt)
+1082-1092|S|gefahren.json steilheit_mal, ueber_wand_tot, schnee.json wind (1089-1092 Probeergebnisse)
+1093-1101|S|gefahren.json serac (Häufigkeit je Gletscherfläche steckt in den Karten, nicht geprüft)
+1102-1107|S|gefahren.json stein (Grundwerte je Brüchigkeit stecken in den Karten, nicht geprüft)
+1108-1111|V|Stufen der Spaltenfelder stecken in den Karten
+1112-1116|F25|Spalte im Spiel rund 3-mal seltener (nachgestellt)
+1117-1123|S|gefahren.json spalten hoechstens_vermieden, gefroren, spur, schlechte Sicht (1122-1123 Probe)
+1124-1128|S|Lernen.cs nah, Fernglas 2/3, ohne 1/3, halbe Sicht
+1129-1153|V|Proben an echten Bergen und Steinschlagzahlen
+1154-1167|S|gefahren.json lawine mitgerissen, verschuettet, ueberleben, graben
+1168-1196|S|gefahren.json spalten folge, tiefe, seil_haelt, klettern (1190-1196 Probeergebnisse)
+1197-1202|S|gefahren.json wechten je_100_m, erkannt
+1203-1207|F25|Wechte bricht von selbst seltener als im Konzept (frisch 1:500 statt 1:200, weich 1:333 statt 1:100, durchgeweicht 1:100 statt 1:10)
+1208-1215|S|gefahren.json partner_haelt, gross_reisst_beide, mittel_tot
+1216-1219|S|koerper.json sauerstoff
+1220-1245|S|ausruestung.json Modelle, Preise, Jahre, Gewichte
+1246-1258|S|ausruestung.json haelt_jahre, gefahren.json und bewegung.json angeschlagen
+1259-1271|S|ausruestung.json regeln, lager.json packen Schwellen
+1272-1279|V|Beispielpacklisten nicht nachgerechnet
+1280-1301|V|Angebot im Laden je Region und Jahr nicht geprüft
+1302-1303|S|Text
+1304-1308|S|bewegung.json kann_kg, hoehe_mal als Stufen, schnee_mal (nachgerechnet)

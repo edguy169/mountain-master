@@ -2,7 +2,7 @@
 
 ## Für den Auftraggeber in einfachen Worten
 
-Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig, die Listen 4 und 5 folgen.
+Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig. Liste 4 (Konzept gegen Spiel) läuft, die Liste 5 folgt.
 
 Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Zahlen, die das Spiel selbst ausrechnet. Deutsch und Englisch zeigen dieselben Werte. Gefunden habe ich:
 
@@ -23,6 +23,17 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 15. „Du wachst auf“ kann mitten im Klettern kommen.
 16. Im Abenteuer ist vom Schlitten die Rede, obwohl alles getragen wird.
 17. Nach einem Überfall heißt es „die drei netten Männer von gestern Abend“, die man nie getroffen hat.
+18. Seile am Berg altern je Monat statt je Woche und halten dadurch viel zu lange. Das ist der schwerste Fund bisher.
+19. Im Alpinstil kann man keine Hochträger mitnehmen, obwohl bis zu zwei vorgesehen sind.
+20. Wer frei klettert, darf sich trotzdem immer an einem Haken hochziehen.
+21. Schäden an den Seilen findet die Expedition immer. Das vorgesehene Übersehen fehlt.
+22. Das Spiel sagt nach jeder Kontrolle, Seile seien ausgebessert, auch wenn nichts kaputt war.
+23. Beim Vorbeigehen an Wänden lernt man nichts dazu.
+24. Im Abenteuer stehen an manchen Tagen bis zu 18 Sätze, vorgesehen sind vier.
+25. Lawinen, Spaltenstürze und brechende Wechten sind seltener als im Konzept.
+26. Sauerstoffflaschen wiegen auch ab 1982 noch 6 kg statt 3,8.
+
+**Noch eine Entscheidung für dich:** Waren die selteneren Gefahren (Nummer 25) Absicht? Mein Vorschlag: Wenn ja, die Zahlen ins Konzept übernehmen, sonst im Spiel zurückstellen.
 
 **Eine Entscheidung für dich:** In der Einstellung Fuß bleiben Gewichte in Kilogramm. Im Konzept stehen dafür nur Fuß und Fahrenheit. Mein Vorschlag: so lassen und ins Konzept schreiben „Gewichte immer in Kilogramm“.
 
@@ -139,6 +150,82 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Nachstellen:** `massen abenteuer 0 400 aus.tsv`, Lauf 272, Tag 109, `abenteuer.ueberfall_8`.
 - **Erwartet:** nur, wenn man die drei am Vortag getroffen hat. **Bekommen:** in 24 von 24 Fällen gab es am Vortag keine solche Begegnung.
 - **Wo noch:** Keine zweite Rückbeziehung auf ein bestimmtes früheres Treffen gefunden.
+
+### F21 · Art 11 · Schwere A · Fixseile altern je Monat statt je Woche
+- **Erlebt:** Seile, die wochenlang am Berg hängen, bleiben viel länger gut als vorgesehen und reißen seltener.
+- **Nachstellen:** `... --filter Fixseil`. Die vorhandene Prüfung `Fixseile_altern_und_reissen` ist rot.
+- **Erwartet:** nach zehn Wochen 0,34. **Bekommen:** 0,08.
+- **Ursache:** `spiel/kern/Bewegung/Fixseile.cs`, `Altere` teilt die Tage durch 30.
+- **Wo noch:** Jede Expedition und Tour mit stehenden Seilen (gleiche Funktion). Verschleiß der gekauften Ausrüstung rechnet in Jahren und stimmt.
+- **Vorschlag:** Durch 7 teilen.
+
+### F18 · Art 26 und 32 · Schwere B · Alpinstil ohne Hochträger
+- **Erlebt:** Beim Stil „Alpinstil“ kann man keine Hochträger mitnehmen.
+- **Nachstellen:** Neue Tour, Expedition wählen, Ziel Annapurna, Stil auf „Alpine style“ stellen. Die Zeile für Träger fehlt. (Über `bruecke-stdio` mit Seiten `start/neue_tour`, `ziel/start_fragen`, `zeile_aendern`.)
+- **Erwartet:** Konzept „Expedition und Stil“: bis zu 2. **Bekommen:** 0.
+- **Ursache:** `spiel/kern/Seiten/Spiel/SpielwerteZiel.cs`, `Traeger`.
+- **Wo noch:** Belagerung (13 bis 40) und unterstützt (1 bis 12) haben eine Zeile.
+
+### F19 · Art 3 und 26 · Schwere B · Am Haken hochziehen geht immer
+- **Erlebt:** Wer „frei“ klettert, darf sich jederzeit an einem Haken hochziehen.
+- **Nachstellen:** `G_FREI=1 G_WAHL=1 massen tour 4 5 aus.tsv`, erste Szene an der Nose.
+- **Erwartet:** Konzept Zeilen 3220 bis 3262 (P126): nur in Not, höchstens einmal je Seillänge. **Bekommen:** Von 756 Entscheidungen bieten 190 den Haken an, 50 davon ohne Not.
+- **Ursache:** `BergtourEntscheiden.cs` prüft „frei“ und Not nicht.
+- **Wo noch:** 43 von 167 ersten Szenen.
+
+### F20 · Art 26 und 20 · Schwere B · Schäden an Fixseilen: Bemerken nie angeschlossen
+- **Erlebt:** Eine Expedition findet jeden Schaden an ihren Seilen sofort.
+- **Nachstellen:** `--filter Fixseil` und Suche nach `Bemerkt(`, `BemerktChance`, `BessereAus`: kein Aufruf außerhalb der Prüfung. Gemessen mit `spiel/red5/g/werte`.
+- **Erwartet:** P99, bemerken mit 50, 67, 89, 100 % je nach Können (Risiko 3, 5, 8, 10). **Bekommen:** Immer 100 %. Der ungenutzte Code wäre auch falsch herum (89, 74, 50, 20 %).
+- **Ursache:** `spiel/kern/Bewegung/Fixseile.cs` Zeilen 127 bis 138.
+- **Wo noch:** Gleiche Art F23, F26.
+- **Vorschlag:** Anschließen und die Richtung umdrehen.
+
+### F23 · Art 26 und 3 · Schwere B · Im Vorbeigehen lernt man nichts
+- **Erlebt:** Wer an Wänden und Flanken vorbeigeht, kennt sie danach nicht besser. In der Expedition werden auch gekletterte Stücke nicht gemerkt.
+- **Nachstellen:** In einer Kopie Mitschreiben in `Lernen.Vorbeigehen` und `EigeneKarte.Geklettert`: 200 Touren 0 und 10590 Aufrufe, 40 Expeditionen 0 und 0.
+- **Erwartet:** Konzept P221 (Zeilen 5612 bis 5666): nach jedem Abschnitt, bis 5 km.
+- **Ursache:** `spiel/kern/Welt/Lernen.cs` wird nur von Prüfungen gerufen. `Geklettert` nur in `BergtourGehen.cs` und `BergtourNotfall.cs`.
+- **Wo noch:** Spürbar vor allem auf unbekannten Linien. Die Lagerstrecken am Everest Normalweg sind schon vorher bekannt.
+
+### F25 · Art 9 und 32 · Schwere B · Lawine, Spalte, Wechte: andere Zahlen als im Konzept
+- **Erlebt:** Diese drei Gefahren treffen seltener als vorgesehen.
+- **Nachstellen:** `dotnet run` in `spiel/red5/g/werte` (Ausgabe `ergebnis.txt`).
+- **Erwartet und bekommen:**
+
+| Fall | Konzept | Spiel |
+|---|---|---|
+| Lawine selbst ausgelöst, ruhig (37 Grad, 280 m) | 1 zu 20.000 | 1 zu 100.000 |
+| Lawine selbst ausgelöst, mäßig | 1 zu 5.000 | 1 zu 20.000 |
+| Spalte je 100 m (alle drei Stufen) | Beispiel 1 zu 3.000 | 1 zu 10.000 |
+| Wechte bricht, frisch | 1 zu 200 | 1 zu 500 |
+| Wechte bricht, weich | 1 zu 100 | 1 zu 333 |
+| Wechte bricht, durchgeweicht | 1 zu 10 | 1 zu 100 |
+
+- **Ursache:** `daten/gefahren.json`. `verfahren/bau.py` rechnet bei der Lawine selbst mit den Konzeptzahlen.
+- **Wo noch:** Spalte gilt auch im Abenteuer (`AbenteuerTag.cs`). Große Lawinen und Lawinen von selbst stimmen.
+- **Frage an dich:** War das Absicht zum Eichen? Ich finde dazu keinen Beschluss. Vorschlag: Wenn ja, die Zahlen ins Konzept, sonst die Daten zurück.
+
+### F26 · Art 26 · Schwere B · Sauerstoffflaschen werden nie leichter
+- **Erlebt:** Auch 1996 wiegt eine volle Flasche 6 kg, das Team braucht zu viele Träger und Gänge.
+- **Nachstellen:** `G_KG=1 massen expedition 0 30 aus.tsv`: Jahre 1963 bis 1996, jedes Mal 6,00 kg.
+- **Erwartet:** ab 1982 3,8 kg (Konzept und `daten/werte_nach_jahr.json`).
+- **Ursache:** `Weltjahr.SauerstoffflascheKg` liest nur eine Prüfung. Der Planer nimmt fest 6 (`Expeditionsplaner.Plane`, Aufruf in `SpielkernLeiten.cs`).
+- **Wo noch:** Alle Werte nach Jahr geprüft (`jahreswerte_genutzt.sh`). Die übrigen wirken, die Ödemmittel über einen zweiten Weg.
+
+### F22 · Art 21 · Schwere C · „Fixseile ausgebessert“, obwohl nichts kaputt war
+- **Erlebt:** Nach jeder Kontrolle heißt es, die Seile seien ausgebessert.
+- **Nachstellen:** `massen expedition`: Von 465 Tagen mit dem Satz hatten 363 weder altes noch weggerissenes Seil.
+- **Erwartet:** nur nach einem Schaden.
+- **Ursache:** `ExpeditionTag.cs` Zeile 56.
+- **Wo noch:** Offen, die anderen Meldungen aus Liste 2 hatten den Fehler nicht.
+
+### F24 · Art 32 · Schwere C · Abenteuer zeigt mehr als vier Sätze am Tag
+- **Erlebt:** Lange Textblöcke, manchmal derselbe Satz zweimal.
+- **Nachstellen:** `massen abenteuer`, zum Beispiel Lauf `211:neuseeland:leute=5:koennen=7`, Tag 27 (18 Sätze).
+- **Erwartet:** Konzept Zeile 6103: höchstens vier, nichts doppelt. **Bekommen:** 833 von 24824 Tagen über vier, 9 Tage mit wortgleicher Wiederholung.
+- **Ursache:** `SpielwerteAbenteuer.cs` Zeile 244 zeigt alles.
+- **Wo noch:** Tour (994 Szenen) und Expedition (3753 Szenen) halten sich daran.
 
 ## Verdacht (nicht nachgestellt)
 

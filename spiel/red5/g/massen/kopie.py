@@ -23,3 +23,6 @@ setze('Szenen/Lagerszenen.cs','_x.Ereignisse.Clear();','Prueflog.Alle(_x.Ereigni
 setze('Szenen/Lagerszenen.cs','var da = alle.Where(e => mit.War(Erzaehler.Spieler, e)).ToArray();','var da = alle.Where(e => mit.War(Erzaehler.Spieler, e)).ToArray(); if (Prueflog.D != null) foreach (var q in da) Prueflog.D(q);')
 setze('Szenen/Erzaehler.cs','if (alle.Count == 0) return null;','if (alle.Count == 0) { Prueflog.N?.Invoke(e.Kennung + "\\tkein Satz passt\\tperson=" + lage.Person); return null; }')
 print('Kopie in',ziel)
+# G_FREI=1: die Probetouren beginnen mit eingeschaltetem Schalter "Frei", wie ihn der Spieler beim Planen setzen kann (nur im Prüfaufbau)
+p=f'{ziel}/spiel/kern.tests/Szenen/Szenentouren.cs'; s=open(p,encoding='utf-8').read(); alt='Nachziehen = t.Wand };'; assert alt in s
+open(p,'w',encoding='utf-8').write(s.replace(alt,'Nachziehen = t.Wand, Frei = Environment.GetEnvironmentVariable("G_FREI") == "1" };',1))

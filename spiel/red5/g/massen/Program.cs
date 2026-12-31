@@ -55,6 +55,9 @@ else if (was == "tour")
                 string lage = $"uhr={s.Uhr.ToString("0.0", ic)};tag={s.Tag:yyyy-MM-dd};gruppe={g.Leute.Count};leben={g.Lebende.Count()};gruppen={k.Bergtour.Gruppen.Count};notfall={s.Notfall}";
                 foreach (var (teil, liste) in new[] { ("ergebnis", s.Ergebnis), ("jetzt", s.Jetzt), ("gesagt", s.Gesagt) })
                     foreach (var x in liste) w.WriteLine($"S\t{lauf}\t{szenen}\t{x.Kennung}\t{teil}\t{x.Schluessel}\t{lage}\t{Sauber(f.Text(x))}");
+                // G_WAHL=1: welche Möglichkeiten dem Spieler gezeigt werden, mit Wetter, Dunkelheit, Energie und Verletzung in diesem Moment
+                if (Environment.GetEnvironmentVariable("G_WAHL") == "1" && s.Wahlen.Any(q => q.Geht))
+                    w.WriteLine($"W\t{lauf}\t{szenen}\t{lage};energie={g.Lebende.Min(l => l.Koerper.Energie).ToString("0", ic)};schwer={g.Lebende.Max(l => (int)MountainMaster.Kern.Koerperregeln.Schlimmste(l.Koerper))};frei={g.Frei}\t{string.Join(",", s.Wahlen.Where(q => q.Geht).Select(q => q.Art))}\t{string.Join(",", s.Jetzt.Concat(s.Ergebnis).Select(x => x.Kennung))}");
                 if (s.Wahlen.Any(q => q.Geht))
                 {
                     var geht = s.Wahlen.Select((q, i) => (q, i)).Where(x => x.q.Geht).Select(x => x.i).ToArray();
@@ -82,6 +85,8 @@ if (was == "expedition")
         try
         {
             var (e, _, _) = EverestKarte.Beginne(kern, n, kl, tr, ko, jahr, tage, fl, spieler: true);
+            // G_KG=1: wie schwer eine Sauerstoffflasche im Plan ist, je nach Jahr
+            if (Environment.GetEnvironmentVariable("G_KG") == "1") { var b = e.Plan.Bedarf.Length > 0 ? e.Plan.Bedarf[^1] : null; if (b is not null && b.Flaschen > 0) w.WriteLine($"G\t{lauf}\tjahr={jahr}\tflaschen={b.Flaschen.ToString(ic)}\tkg_je_flasche={((b.Kg - b.MaterialKg - b.Rationen) / b.Flaschen).ToString("0.00", ic)}"); }
             var l = kern.BeginneLagerszenen(e.Leute.First(x => x.M.Spieler).Nummer); gesehen.Clear(); int szenen = 0, meld = 0, tagNr = 0;
             Prueflog.E = x => { if (gesehen.Add(x)) w.WriteLine($"E\t{lauf}\t{tagNr}\t{x.Kennung}\t{(x.Bemerkt is null ? "alle" : string.Join(",", x.Bemerkt))}\t{x.Tag:yyyy-MM-dd}\t{x.Uhr.ToString("0.00", ic)}\t{string.Join(",", x.Beteiligte)}"); };
             Prueflog.D = x => w.WriteLine($"D\t{lauf}\t{tagNr}\t{x.Kennung}"); // D = der Spieler hat es laut Programm selbst miterlebt
@@ -104,6 +109,9 @@ if (was == "expedition")
                 foreach (var (teil, liste) in new[] { ("ergebnis", s.Ergebnis), ("jetzt", s.Jetzt), ("gesagt", s.Gesagt) })
                     foreach (var x in liste) w.WriteLine($"S\t{lauf}\t{tagNr}\t{x.Kennung}\t{teil}\t{x.Schluessel}\t{lage}\t{Sauber(l.Erzaehler.Text(x))}");
             }
+            // G_KARTE=1: wie viele Lagerfelder bis zum hoechsten erreichten Platz kennt jeder, der dort war, als "bekannt" (Stufe 3)
+            if (Environment.GetEnvironmentVariable("G_KARTE") == "1") foreach (var x in e.Leute) if (x.M.Karte is { } ka)
+            { var felder = e.Lager.Select(y => y.Feld).ToArray(); w.WriteLine($"C\t{lauf}\t{x.M.Nummer}\twarOben={x.WarOben}\tlager={x.Wo}\tfelder={felder.Length}\tbekannt={felder.Count(f => (int)ka.Schwierigkeit(f) == 3)}"); }
             foreach (var x in e.Ereignisse) if (gesehen.Add(x)) w.WriteLine($"E\t{lauf}\t{tagNr}\t{x.Kennung}\tungelesen\t{x.Tag:yyyy-MM-dd}\t{x.Uhr.ToString("0.00", ic)}\t{string.Join(",", x.Beteiligte)}");
         }
         catch (Exception x) { w.WriteLine($"X\t{lauf}\t0\t{x.GetType().Name}: {Sauber(x.Message)}"); }
