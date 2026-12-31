@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 31.12.2026. Zeit, Leute, Geld, Beziehungen, Ruhm und Planung sind fertig und geprüft. **Freigegeben ist jetzt Thema 5, Expeditionen** (ganz unten). Danach kommen die Seiten. Plan `konzept/Codingplan_World_Mode_v16.md`, Konzept `konzept/Konzept_v455.txt`.
+Stand 31.12.2026. Zeit, Leute, Geld, Beziehungen, Ruhm und Planung sind fertig und geprüft. **Freigegeben sind jetzt Thema 5, Expeditionen, und die Ereignisse zuhause** (beide ganz unten). Danach kommen die Seiten. Plan `konzept/Codingplan_World_Mode_v16.md`, Konzept `konzept/Konzept_v455.txt`.
 
 ## Für alle Themen
 
@@ -144,3 +144,18 @@ Ordner `Expeditionen/`, Bericht `spiel/BERICHT_WM_EXPEDITIONEN.md`. Anfragen 13,
 **Gegenprobe:** Am Ende 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
 
 **Probe am Ende:** 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Expeditionen auf Berge ab 6.000 m gehen, wie groß sie sind, Stil, Hochträger, Flaschen, Kosten je Kopf, wer bezahlt, wie viele am Geld oder an der Genehmigung scheitern, Gipfel und Tote. Nichts daran drehen.
+
+## Ereignisse zuhause (WM7.3), freigegeben am 31.12.2026, Chat WM-LEUTE
+
+Bericht `spiel/BERICHT_WM_EREIGNISSE.md`. Grundlage sind die 136 Einträge in `daten/ereignisliste.json`, deren Kennung nicht mit `berg.` anfängt oder die keine haben (Zuhause, News, Planung, Post, Nach einer Tour und so weiter). Es gilt alles unter „Für alle Themen“, dazu die Regel „Der Spieler ist dabei“ am Ende von `REGELN.md`.
+
+1. **Abgleich.** Je Eintrag: Gibt es ihn schon als Frage, Meldung, Brief oder Zeitung, wer löst ihn aus, erfährt der Spieler Grund und Folge? Ergebnis als Tabelle im Bericht (fertig, fehlt, halb). Erst danach bauen.
+2. **Fehlende bauen,** im Ordner des Themas, zu dem die Regel gehört, mit den Regeln, die es schon gibt. Auswahl wie in der Liste, jede Antwort muss etwas anderes bewirken. Was zu Expeditionen, Einladung, Genehmigung oder Basislager gehört, macht WM-ZEIT gerade. Diese Einträge nur in der Tabelle kennzeichnen.
+3. **Werte mitgeben.** Jedes Ereignis bekommt eine Kennung und reicht weiter, was das Spiel weiß (wer, wo, wann, wie viel, warum). Die Ereignisliste bekommt Kennung und Werte eingetragen.
+4. **Unterschiede.** Ein Ereignis, das je nach Grund, Beziehung oder Charakter anders ausgeht, bekommt dafür Bedingungen, damit später verschiedene Texte möglich sind.
+5. **Lücken.** Wo sich für den Spieler etwas ändert und niemand sagt es, kommt ein neuer Eintrag in die Liste.
+6. **Häufigkeit.** Kein Ereignis kommt ständig, keins nie. Zehn Karrieren über 30 Jahre, je Eintrag wie oft. Was nie kommt oder nervt, in den Bericht, keine Zahlen drehen.
+
+**Texte:** Nur schlichte Arbeitstexte, ein Satz je Fall, der sagt, was ist. `spiel/TEXTREGELN.md` gilt. Das Feld `beispiel` in der Liste ist kein Vorbild. Die fertigen Texte in beiden Sprachen macht der Textchat.
+
+**Gegenprobe:** 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
