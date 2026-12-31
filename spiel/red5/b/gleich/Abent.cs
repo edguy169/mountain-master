@@ -31,6 +31,24 @@ static class AbGleich
         }
         Console.WriteLine($"Abenteuer {n}, Leute {leute}, Gruppentage {tage}: Brille weg {brille}, Handschuh weg {hand}, schneeblind {blind}");
     }
+    // Angezeigte Tage bei "Weiter" gegen die Tage bis zum Ziel, wenn man danach immer dem Rat folgt
+    public static void Zeiten(int seeds, int leute)
+    {
+        using var k0 = MountainMaster.Tests.KletterHilfe.Neu(7); var alle = new List<double>(); var heraus = new List<double>();
+        foreach (var a in k0.Abenteuerregeln.Alle)
+        {
+            var q = new List<double>(); var roh = new List<(double, int)>();
+            foreach (int p in new[] { 5, 8 }) for (int nr = 0; nr < seeds; nr++)
+            {
+                using var k = MountainMaster.Tests.KletterHilfe.Neu(7); var t = Abenteuerlauf.Starte(k, a.Ziel, p, nr, null, leute, true); int ich = t.Gruppen[0].Leute[0].Nummer; (double Tage, int Tag)? erst = null;
+                while (!t.Fertig && t.TagNr < 3000) { if (t.Frage is { } f) { var w = f.Wahlen.FirstOrDefault(x => x.Tat == Abenteuertat.Weiter); if (w != null && erst is null) erst = (w.Tage, t.TagNr); t.Antworte(f.Rat); } else t.Tag(); t.Ereignisse.Clear(); }
+                if (erst is { } e && t.AmZiel.ContainsKey(ich)) { double echt = t.TagNr - e.Tag; q.Add(echt / e.Tage); alle.Add(echt / e.Tage); roh.Add((e.Tage, (int)echt)); }
+                k.BeendeAbenteuer();
+            }
+            q.Sort(); if (q.Count > 0) Console.WriteLine($"{a.Kurz}: n {q.Count}, echt/angezeigt Mitte {q[q.Count / 2]:0.00}, von {q[0]:0.00} bis {q[^1]:0.00}; Beispiel angezeigt {roh[0].Item1:0} echt {roh[0].Item2}");
+        }
+        alle.Sort(); Console.WriteLine($"GESAMT Leute {leute}: {alle.Count} Vergleiche, Mitte {alle[alle.Count / 2]:0.00}, ein Zehntel unter {alle[alle.Count / 10]:0.00}, ein Zehntel über {alle[alle.Count * 9 / 10]:0.00}, mehr als 20 % länger: {alle.Count(x => x > 1.2)}");
+    }
     public static void Lauf(int seeds, int leute, string nur)
     {
         int n = 0, anders = 0, fragen = 0, fehler = 0; var s = new int[2, 6];

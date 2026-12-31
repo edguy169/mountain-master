@@ -1,6 +1,6 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 4. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Zwischenbericht 5. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
@@ -10,6 +10,7 @@ Stand: Zwischenbericht 4. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 4. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
 5. Im Abenteuer kann deine Gruppe viel früher Hilfe rufen als eine Gruppe ohne dich. In 400 gleichen Läufen starben ohne dich 30 Leute, mit dir 6.
 6. Die Schneebrille und die Handschuhe kann man nur auf einer Bergtour verlieren. In Expeditionen und Abenteuern wird deshalb nie jemand schneeblind.
+7. In der Expedition steht oft "Das dauert noch ungefähr 1 Tag" oder 2 oder 3. In 25 von 59 Fällen dauerte es mehr als doppelt so lang, einmal 21 statt 3 Tage. Die Zeiten bis zum Gipfel am Berg und im Abenteuer passen dagegen meistens.
 
 ## Funde
 
@@ -175,6 +176,38 @@ Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
 
 **Art 2, frühere Korrekturen.** Die Geschichte des Zweigs ist ein einziger Stand. Gefunden wurden 10 Korrekturen, die im Code mit dem alten Verhalten beschrieben sind (EICHEN-B bis F, FIX-7, SPIELTEST-1). Die Schwesterstellen sind gelesen (Fels gegen Eis bei Teamwahl, Absturz ohne Rückweg in der gemeinsamen Einigung), ein neuer Fund daraus gibt es nicht. Den alten Fehler an jeder Schwesterstelle selbst auszulösen, ist nicht gemacht, außer: 1.200 Abenteuerpaare ohne Absturz.
 
+### F7 (Art 9, Schwere C) "Das dauert noch ungefähr N Tage" zählt Arbeitstage, liest sich aber als Kalendertage
+
+**Was der Spieler erlebt.** Die Ansage zum Weg nennt 1 bis 3 Tage, oft wird es viel länger.
+
+**Nachstellen.** `dotnet .../Gleich.dll expdauer 8` (32 Expeditionen am Everest, die Ansage beim ersten Mal je Lager gegen die Tage, bis der Weg dorthin fertig ist).
+
+| angesagt | Fälle | wirklich, Mitte | längstens |
+|---|---|---|---|
+| 1 Tag | 25 | 2 | 8 |
+| 2 Tage | 17 | 5 | 14 |
+| 3 Tage | 17 | 4 | 21 |
+
+Zusammen: 22 genau oder früher, 12 bis doppelt so lang, 25 mehr als doppelt. 3 Ansagen, bei denen der Weg nie fertig wurde.
+
+**Erwartet.** Die Zahl meint, was der Spieler liest, oder der Satz sagt, dass es Arbeitstage bei gutem Wetter sind.
+
+**Ursache.** spiel/kern/Leiten/ExpeditionGrund.cs, Methode `Am`: `Mal` ist die Restarbeit am Weg in Tagen, ohne Sturm, Ruhe und fehlende Leute. spiel/kern/Seiten/Spiel/SpielwerteGrund.cs:20 zeigt sie als `seite.grund_dauer`.
+
+**Wo noch.** Nur diese Ansage.
+
+**Vorschlag.** Den Satz ändern ("noch etwa N Tage Arbeit") oder schlechte Tage der Vorhersage mitzählen.
+
+## Angezeigte Zeiten gegen die Rechnung (Art 9)
+
+| Anzeige | gemessen | Ergebnis |
+|---|---|---|
+| Bergtour, Zeit bis zum Gipfel bei jeder Frage (`Gleich.dll tourzeit 20`, 6 Touren, Saat 0 bis 19, zu zweit und zu dritt) | 2.565 Fragen, Mitte wirklich/angezeigt 1,01, ein Zehntel unter 0,80, ein Zehntel über 1,37 | in Ordnung im Mittel. Ausreißer an der Eiger Westflanke, weil Nächte wegen Wetter dazukommen (nachgesehen: Saat 0, 11 Stunden angesagt, 50 gebraucht, zwei Biwaks) |
+| Abenteuer, "noch etwa N Tage bis ans Ziel" beim ersten Mal (`abzeit 10 4`) | 66 Vergleiche, Mitte 1,03, 22 mehr als 20 % länger | in Ordnung im Mittel |
+| Prozentzahlen für Gefahr oder Chance | in den Texten gibt es keine, Gefahr steht nur in Worten | nichts zu vergleichen |
+
+Nicht geprüft: die Zahl der Nächte in der Routenübersicht, die Dauer der einzelnen Schritte, die gezeichneten Linien gegen den gegangenen Weg, die Gefahrenworte gegen 1.000 Würfe.
+
 ## Einteilung aller Stellen, die nach dem Spieler fragen
 
 76 Stellen im Rechenkern (ohne Karriere, Kindheit und Anzeige), Liste mit Datei und Zeile in spiel/red5/b/spielerstellen.tsv. Gemessen sind nur die mit Fundnummer, die anderen sind gelesen.
@@ -207,5 +240,5 @@ Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich b
 |---|---|
 | 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), alle Stellen eingeteilt |
 | 2 Nur an einer Stelle repariert | 10 beschriebene Korrekturen, Schwestern gelesen, F6 als Regel an nur einem Ort |
-| 9 Anzeige passt nicht zur Rechnung | offen |
+| 9 Anzeige passt nicht zur Rechnung | F7, Zeiten am Berg (2.565) und im Abenteuer (66) passen im Mittel |
 | 17 Falsche Reihenfolge | offen |

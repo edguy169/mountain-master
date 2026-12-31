@@ -68,6 +68,46 @@ public static class TourGleich
         }
     }
 
+    // Die angezeigte Zeit bis zum Ziel (wie Szenenfolge.BisZiel) gegen die Zeit, bis wirklich einer oben ist
+    public static void Zeiten(int zahl, string nur = "", int nurNr = -1)
+    {
+        var alle = new List<double>();
+        foreach (var f in Umkehrtouren.Alle.Concat(Hoch).Where(f => f.Tour.Name.Contains(nur)))
+        {
+            var q = new List<double>(); var roh = ""; int fehler = 0, umkehr = 0, touren = 0;
+            foreach (var (stufe, anzahl) in new[] { (f.Passend, 2), (f.Passend, 3) })
+                for (int nr = 0; nr < zahl; nr++)
+                {
+                    if (nurNr >= 0 && (nr != nurNr || anzahl != 2)) continue;
+                    try
+                    {
+                        var t = f.Tour; var welt = BewegungHilfe.Welt(t.Gegend, t.Jahr, 7000 + nr); var w = new Zufall($"gleich|{t.Name}|{nr}|{stufe}"); var u = Unterwegs.Baue(MountainMaster.Tests.Welt.JahrTests.Daten, welt); var g = welt.Gelaende;
+                        var leute = Umkehrtouren.Leute(f, welt, stufe, w, anzahl); leute[0] = AlsSpieler(leute[0], true);
+                        var tag = new DateOnly(t.Jahr, t.Monate.Von, 1).AddDays((int)(w.Random() * (new DateOnly(t.Jahr, t.Monate.Bis, 28).DayNumber - new DateOnly(t.Jahr, t.Monate.Von, 1).DayNumber))); var ziel = g.Route(t.Auf)!;
+                        while (!Wetter.GuterTag(welt.Wetter.Tag(welt.Zone, g.Z[ziel.Felder[^1]], tag))) tag = tag.AddDays(1);
+                        var v = new Vorausschau(u, KoerperHilfe.Regeln, new Lagerregeln(MountainMaster.Tests.Welt.JahrTests.Daten["lager"]), new Entscheidungsregeln(MountainMaster.Tests.Welt.JahrTests.Daten["entscheiden_am_berg"]));
+                        var tour = new Bergtour(v, Umkehrtouren.E.Value, Umkehrtouren.G.Value, Umkehrtouren.L.Value, new Tourverlauf { Gegend = t.Gegend, Beginn = tag, BeginnUhr = t.Start, Ausgangspunkt = ziel.Felder[0], Ziellinie = t.Auf }, new Zufall($"tour|{t.Name}|{nr}|{stufe}"));
+                        tour.Spielweise = Spielweise.Selbst;
+                        var gr = new Berggruppe { Auf = Weg.Auf(g, ziel, BewegungHilfe.Regeln, false, welt.Jahr.Steht), Ab = Weg.Auf(g, g.Route(t.Ab)!, BewegungHilfe.Regeln, true, welt.Jahr.Steht), Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(t.Start), Nachziehen = t.Wand };
+                        gr.Leute.AddRange(leute); tour.Beginne(gr); var gefragt = new List<(double Std, DateTime Um)>(); DateTime? oben = null; int n = 0, gem = 0;
+                        while (true)
+                        {
+                            if (++n > 40000) throw new Exception("hoert nicht auf");
+                            if (tour.Frage is { } fr) { var hin = fr.Moeglich.Where(m => m.ZumZiel && !m.Allein).ToArray(); if (!fr.Gruppe.Abwaerts && hin.Length > 0) { var gl = hin.Where(m => m.Art is not (Was.Biwak or Was.Pause or Was.Warten or Was.Bleiben)).ToArray(); if (nurNr >= 0) { var mm = (gl.Length > 0 ? gl : hin).MinBy(m => m.Stunden); Console.WriteLine($"FRAGE {fr.Gruppe.Jetzt:dd.MM. HH:mm} {fr.Lage}: beste {mm.Art} {mm.Stunden:0.0} h, Naechte {mm.Naechte}, Rat {fr.Moeglich[fr.Rat.Nr].Art}"); } gefragt.Add(((gl.Length > 0 ? gl : hin).Min(m => m.Stunden), fr.Gruppe.Jetzt)); } tour.Antworte(fr.Rat.Nr); }
+                            else if (tour.Notfrage is { } nf) tour.AntworteNotfall(nf.Rat);
+                            else if (!tour.Schritt()) { if (tour.Frage is null && tour.Notfrage is null) break; }
+                            if (nurNr >= 0) { for (; gem < tour.Ereignisse.Count; gem++) { var e = tour.Ereignisse[gem]; Console.WriteLine($"{e.Tag:dd.MM.} {e.Uhr,5:0.0} {e.Kennung}"); } }
+                            if (oben is null && tour.Gruppen.Any(x => x.WarOben)) oben = tour.Gruppen.Where(x => x.WarOben).Min(x => x.ObenUm);
+                        }
+                        touren++; if (oben is null) { if (gefragt.Count > 0) umkehr++; continue; }
+                        foreach (var (std, um) in gefragt) if (std > .5 && um < oben) { double echt = (oben.Value - um).TotalHours; q.Add(echt / std); alle.Add(echt / std); if (roh.Length == 0) roh = $"Beispiel Saat {nr} Stufe {stufe} Leute {anzahl}: angezeigt {std:0.0} h, echt {echt:0.0} h"; }
+                    }
+                    catch (Exception ex) { if (fehler++ == 0) Console.WriteLine($"FEHLER {ex.GetType().Name} {ex.Message}"); }
+                }
+            q.Sort(); Console.WriteLine($"{f.Tour.Name}: Touren {touren}, ohne Gipfel {umkehr}, Fragen {q.Count}" + (q.Count > 0 ? $", echt/angezeigt Mitte {q[q.Count / 2]:0.00}, ein Zehntel unter {q[q.Count / 10]:0.00}, ein Zehntel über {q[q.Count * 9 / 10]:0.00}; {roh}" : "") + (fehler > 0 ? $", Fehler {fehler}" : "")); Console.Out.Flush();
+        }
+        alle.Sort(); Console.WriteLine($"GESAMT: {alle.Count} Fragen, Mitte {alle[alle.Count / 2]:0.00}, ein Zehntel unter {alle[alle.Count / 10]:0.00}, ein Zehntel über {alle[alle.Count * 9 / 10]:0.00}");
+    }
     public static void Lauf(int zahl, string nur, Spielweise weise)
     {
         var faelle = Umkehrtouren.Alle.Concat(Umkehrtouren.Patagonien).Concat(Hoch).Where(f => (nur.Length == 0 ? Umkehrtouren.Alle.Contains(f) : f.Tour.Name.Contains(nur))).ToArray();
