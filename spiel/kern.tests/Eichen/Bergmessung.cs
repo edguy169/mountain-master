@@ -23,7 +23,7 @@ public static class Bergmessung
     private static readonly string[] Wege = { "Absturz", "Steinschlag", "Eis", "Lawine", "Spalte", "Blitz" };
     /// <summary>ORTE=1: Tote nach Höhe und Ursache, Gipfel und nicht zurück je Charakter (EICHEN-J Punkte 9 und 10).</summary>
     public static readonly bool Orte = Environment.GetEnvironmentVariable("ORTE") is not null;
-    public sealed class Tour { public int Leute, LeuteOben, Traeger; public bool Oben, Los, Exp; public Dictionary<(string, int), double> Orte = new(); public List<(string Wesen, int Stufe, bool Oben, bool Tot, bool Spaeter)> Personen = new(); public double Auf, Ganz; public string Ursache = "", Genau = ""; public List<Toter> Tote = new(); public List<(DateTime Wann, double Stunden, int Naechte)> Geschaetzt = new(); public List<(double Sagt, double Ist, int Geschaetzt, int Gebraucht)> Naechte = new(); public int[] Koennen = Array.Empty<int>(); public int Schwer, ErsterTag; public string Grund = ""; public int Versuche; public double[] Gaenge = new double[2]; public Dictionary<string, int> Hin = new(); public Dictionary<string, int> Tage = new(); }
+    public sealed class Tour { public int Not, Gerettet, Gesucht, Einsaetze; public List<double> BisSicher = new(); public int Leute, LeuteOben, Traeger; public bool Oben, Los, Exp; public Dictionary<(string, int), double> Orte = new(); public List<(string Wesen, int Stufe, bool Oben, bool Tot, bool Spaeter)> Personen = new(); public double Auf, Ganz; public string Ursache = "", Genau = ""; public List<Toter> Tote = new(); public List<(DateTime Wann, double Stunden, int Naechte)> Geschaetzt = new(); public List<(double Sagt, double Ist, int Geschaetzt, int Gebraucht)> Naechte = new(); public int[] Koennen = Array.Empty<int>(); public int Schwer, ErsterTag; public string Grund = ""; public int Versuche; public double[] Gaenge = new double[2]; public Dictionary<string, int> Hin = new(); public Dictionary<string, int> Tage = new(); }
 
     private static T Ruf<T>(object o, string name, params object?[] a) => (T)o.GetType().GetMethods((System.Reflection.BindingFlags)(-1)).First(m => m.Name == name && m.GetParameters().Length == a.Length).Invoke(o, a)!;
 
@@ -55,6 +55,17 @@ public static class Bergmessung
             aus.WriteLine($"FELDER {x}: {zu.Length} von {da.Length}, {zu.Min(f => g.Z[f]):0} bis {zu.Max(f => g.Z[f]):0} m, Wert {zu.Min(W):0.##} bis {zu.Max(W):0.##}: {string.Join(" ", zu.OrderByDescending(W).Take(6).Select(f => $"{f}"))}");
         }
     }
+    /// <summary>Wie viele in Not kamen, wie viele heil geholt wurden, gesucht wurde und wie lange es dauerte (RETTUNG).</summary>
+    private static void Rettung(Tour a, IEnumerable<Kern.Entscheiden.Bergereignis> ereignisse, Spielkern k)
+    {
+        var seit = new Dictionary<int, DateTime>(); foreach (var e in ereignisse.OrderBy(e => e.Tag).ThenBy(e => e.Uhr))
+        {
+            var um = e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr); int wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : 0;
+            if (e.Kennung == "berg.braucht_hilfe") { a.Not++; seit.TryAdd(wer, um); } else if (e.Kennung == "berg.vermisst") a.Gesucht++; else if (e.Kennung == "berg.gerettet") { a.Gerettet++; if (seit.Remove(wer, out var ab)) a.BisSicher.Add((um - ab).TotalHours); }
+        }
+        a.Einsaetze += k.Einsaetze.Count; k.Einsaetze.Clear();
+    }
+
     public static Kletterer[] Leute(Spielkern haupt, Schwerpunkt wer, int[] stufen, int nr, Zufall w, int jahr)
     {
         var l = new Kletterer[stufen.Length]; lock (haupt) { var kartei = new Kartei(); for (int i = 0; i < l.Length; i++) l[i] = NeuerKletterer.AusVorlage(haupt.Anlage, kartei, w, new Vorlage(wer, (Vorlagenstufe)Math.Clamp(stufen[i], 4, 8)), jahr, wieAndere: true).Fertig(kartei, w); }
@@ -135,7 +146,7 @@ public static class Bergmessung
             foreach (var l in alle) if (!l.Lebt && tot.Add(l.Nummer)) { var gr = tour.Gruppen.First(q => q.Leute.Contains(l)); int f = Math.Min(gr.Feld, g.N - 1); a.Tote.Add(new(Woran(l.Koerper.Ursache), gr.Abwaerts, $"{g.Z[f] / 100:0}00 m {g.Bausteine[g.Baustein[f]]}", false)); Ort(a, Woran(l.Koerper.Ursache), g.Z[f], 1); Wer(a, l, a.Koennen.Max(), gr.WarOben, gr.Abwaerts); }
             if (!weiter) break;
         }
-        a.LeuteOben = tour.Gruppen.Where(q => q.WarOben).Sum(q => q.Leute.Count); a.Oben = a.LeuteOben > 0; a.Ganz = (tour.Gruppen.Max(q => q.Jetzt) - tour.Gruppen[0].Beginn).TotalHours; a.Los = a.Ganz > .01; a.Schwer = tour.Verlauf.Vorfaelle.Count(v => v.Art is Vorfallart.Schwer or Vorfallart.SehrSchwer); if (tour.Gruppen.Min(q => q.ObenUm) is { } ob) a.Auf = (ob - tour.Gruppen[0].Beginn).TotalHours;
+        Rettung(a, tour.Ereignisse, k); a.LeuteOben = tour.Gruppen.Where(q => q.WarOben).Sum(q => q.Leute.Count); a.Oben = a.LeuteOben > 0; a.Ganz = (tour.Gruppen.Max(q => q.Jetzt) - tour.Gruppen[0].Beginn).TotalHours; a.Los = a.Ganz > .01; a.Schwer = tour.Verlauf.Vorfaelle.Count(v => v.Art is Vorfallart.Schwer or Vorfallart.SehrSchwer); if (tour.Gruppen.Min(q => q.ObenUm) is { } ob) a.Auf = (ob - tour.Gruppen[0].Beginn).TotalHours;
         if (tour.Gruppen.Min(q => q.ObenUm) is { } obenUm) foreach (var (wann, h, nn) in a.Geschaetzt.Where(q => q.Wann < obenUm)) a.Naechte.Add((h, (obenUm - wann).TotalHours, nn, tour.Verlauf.Rasten.Where(q => q.Biwak).Select(q => (Von: q.Von.ToDateTime(TimeOnly.MinValue).AddHours(q.VonUhr), Bis: q.Bis.ToDateTime(TimeOnly.MinValue).AddHours(q.BisUhr))).Where(q => q.Bis > q.Von.AddHours(1) && q.Bis > wann.AddHours(2) && q.Von < obenUm).Select(q => q.Von.AddHours(-12).Date).Distinct().Count()));
         if (!a.Oben) (a.Ursache, a.Genau) = !a.Los ? ("nicht los", um?.Item1 + ": " + um?.Item2) : um ?? (a.Tote.Count > 0 ? a.Tote[0].Woran : a.Schwer > 0 ? "Unfall" : g.Z[r.Felder[^1]] < 4000 ? "Zeit" : "Höhe", tour.Gruppen.Max(q => q.Stand).ToString()); Vergleich.BeendeFern(k, leute); foreach (var l in alle) if (l.Lebt) Wer(a, l, a.Koennen.Max(), tour.Gruppen.First(q => q.Leute.Contains(l)).WarOben, false); return a;
     }
@@ -240,7 +251,7 @@ public static class Bergmessung
         }
         spur?.WriteLine($"Stand {e.Stand}, umgekehrt {string.Join(" ", e.Umgekehrt)}, Tag {e.TagNr}");
         foreach (var q in e.Leute) if (!q.Hochtraeger) Wer(a, q.M, a.Koennen.Max(), q.WarOben, false);
-        if (Orte && a.Tote.Count > 0) Verorte(a, (Expeditionskarte)e.Berg, e.Letztes, beginn, k.Gelaende!);
+        Rettung(a, e.Ereignisse, k); if (Orte && a.Tote.Count > 0) Verorte(a, (Expeditionskarte)e.Berg, e.Letztes, beginn, k.Gelaende!);
         k.BeendeExpedition(); return a;
     }
 
@@ -281,6 +292,7 @@ public static class Bergmessung
         if (los.Any(t => t.Exp && t.Tage.Count > 0)) { aus.WriteLine($"     Woran gescheitert: {Reihe(los.Where(t => !t.Oben).Select(t => t.Grund), 10)}"); var mt = tote.Where(t => !t.Hochtraeger).ToArray(); aus.WriteLine($"     Mitglieder tot {mt.Length}: {Reihe(mt.Select(t => t.Woran), 9)} | wann {Reihe(mt.Select(t => t.Wann), 9)}"); aus.WriteLine($"     Tage: {string.Join(", ", los.SelectMany(t => t.Tage).GroupBy(t => t.Key).OrderByDescending(g => g.Sum(x => x.Value)).Select(g => $"{g.Key} {(double)g.Sum(x => x.Value) / los.Length:0}"))}, Versuche je Expedition {los.Average(t => (double)t.Versuche):0.0}"); aus.WriteLine($"     Etappen je Mitglied {los.Sum(t => t.Gaenge[0]) / leute:0}, je Träger {los.Sum(t => t.Gaenge[1]) / Math.Max(1, alle - leute):0}: {string.Join(", ", los.SelectMany(t => t.Hin).GroupBy(t => t.Key).OrderByDescending(g => g.Sum(x => x.Value)).Take(12).Select(g => $"{g.Key} {(double)g.Sum(x => x.Value) / (g.Key[0] == 'h' ? Math.Max(1, alle - leute) : leute):0.0}"))}"); }
         var nt = los.SelectMany(t => t.Naechte).ToArray(); if (nt.Length > 0) aus.WriteLine($"     Schätzung bis oben, {nt.Length} mal gefragt: Nächte geschätzt {nt.Average(q => q.Geschaetzt):0.00}, gebraucht {nt.Average(q => q.Gebraucht):0.00}, daneben im Mittel {nt.Average(q => Math.Abs(q.Geschaetzt - q.Gebraucht)):0.00}, höchstens eine {100.0 * nt.Count(q => Math.Abs(q.Geschaetzt - q.Gebraucht) <= 1) / nt.Length:0} %; Stunden geschätzt {nt.Average(q => q.Sagt):0.0}, gebraucht {nt.Average(q => q.Ist):0.0}");
         // Wie oft nach einem Todesfall trotzdem noch einer hinaufkommt (EICHEN-J Punkt 4)
+        var sicher = los.SelectMany(t => t.BisSicher).Order().ToArray(); int inNot = los.Sum(t => t.Not); if (inNot > 0) aus.WriteLine($"     In Not {inNot} ({100.0 * inNot / Math.Max(1, leute):0.00} von 100 Leuten), gerettet {los.Sum(t => t.Gerettet)}, gesucht {los.Sum(t => t.Gesucht)}, Einsätze {los.Sum(t => t.Einsaetze)}{(sicher.Length > 0 ? $"; bis in Sicherheit im Mittel {sicher.Average():0.0} Stunden, die Hälfte in {sicher[sicher.Length / 2]:0.0}" : "")}");
         var mit = los.Where(t => t.Exp && t.Tote.Any()).ToArray(); if (mit.Length > 0) aus.WriteLine($"     Mit Toten {100.0 * mit.Length / los.Length:0} % der Expeditionen, davon oben {100.0 * mit.Count(t => t.Oben) / mit.Length:0} %; ohne Tote oben {100.0 * los.Count(t => t.Tote.Count == 0 && t.Oben) / Math.Max(1, los.Length - mit.Length):0} %");
         if (!genau) return;
         foreach (var t in l.GroupBy(t => (t.Exp ? t.Leute + "+" + t.Traeger + " Können " : "") + string.Join("/", t.Koennen)).OrderBy(g => g.Key)) { var tl = t.Where(q => q.Los).ToArray(); aus.WriteLine($"     Team {t.Key,-8} {t.Count(),6}: los {100.0 * tl.Length / t.Count(),3:0} %, oben {100.0 * tl.Count(q => q.Oben) / Math.Max(1, tl.Length),3:0} %, Tote {100.0 * tl.Sum(q => q.Tote.Count) / Math.Max(1, tl.Sum(q => q.Leute + q.Traeger)):0.00}; {Reihe(tl.Where(q => !q.Oben).Select(q => q.Ursache), 4)}"); }
