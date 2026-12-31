@@ -137,6 +137,13 @@ Je Prüfer `spiel/BERICHT_RED5_<Nummer>.md`, der Gegenprüfer schreibt `spiel/BE
 | Konzept und Kommentar (Art 11, 19) | jede Zahl und jede Tabelle im Konzept gegen den Wert im Programm und in den Daten. Jeder Kommentar, der sagt, was gilt oder ausgeschaltet ist, gegen das Verhalten |
 | Fehlerwege (Art 5) | jede Stelle, die einen Fehler auffängt oder ersetzt: absichtlich auslösen, der Spieler oder das Protokoll muss es erfahren |
 
+**Nachtrag für Prüfer 7 (31.12.2026), aus dem Probelauf gelernt**
+
+1. **Bilanz je Stelle, mit allem im Gepäck.** Bevor eine Stelle geprüft wird, liegt von jeder Sorte etwas da, von jeder eine andere Menge. Danach je Sorte: vorher gleich nachher plus verbraucht plus zurückgelassen. „Die Änderung passt zum Vorgang“ reicht nicht, die Zahlen müssen aufgehen.
+2. **Das Letzte.** Bei jedem Vorrat und jeder Zahl, die etwas erlaubt: genau eins übrig, genau null übrig.
+3. **Von Hand herstellen, was Läufe nicht erreichen.** Kommt eine Zeile in den Läufen nicht vor, wird die Lage im laufenden Spiel hergestellt (genau auf der Grenze, einer tot, einer weggezogen, Liste leer) und die Stelle direkt gerufen. „Nie erreicht“ ist erst nach diesem Versuch ein Ergebnis.
+4. **Wichtiges zuerst.** Reihenfolge der Zeilen: was Leben, Geld, Leute und Beziehungen ändert oder dem Spieler gezeigt wird, dann der Rest. Im Bericht steht getrennt, wie viele der wichtigen Zeilen geprüft sind.
+5. **Gezeigtes gehört zur Liste „Wer noch da ist“.** Auch jede Liste, die nur etwas anzeigt oder in einer Meldung nennt.
 
 ## 11. World Mode, Kern (31.12.2026)
 
