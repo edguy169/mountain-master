@@ -66,7 +66,7 @@ public sealed partial class Beziehungsthema
         if (!HabPartner) return;
         if (wahl == "zuhoeren") Redet(Er); else if (wahl == "kuerzer_fahren") VersprichtZuhause();
     }
-    private void Redet(int wer) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Wirkt(K.Spieler, wer, v, s); Pruefe(wer, K.Spieler); }
+    public void Redet(int wer) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Wirkt(K.Spieler, wer, v, s); Pruefe(wer, K.Spieler); }
     private void VersprichtZuhause() { Z.ZuhauseBis = K.Heute.AddMonths(6).DayNumber; Merke(DateOnly.FromDayNumber(Z.ZuhauseBis), "beziehungen/daheim", K.Spieler, Z.ZuhauseBis); Schreibe(Er, TextRef.Von("karriere_beziehungen.versprichst_zuhause", Wer2, ("bis", Datum(Z.ZuhauseBis)))); }
     private static string Datum(int tag) => DateOnly.FromDayNumber(tag).ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
 

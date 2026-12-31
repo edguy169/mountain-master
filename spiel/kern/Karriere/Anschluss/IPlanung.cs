@@ -141,6 +141,8 @@ public interface IPlanung
     void PlaneNeu(int wer);
     /// <summary>Er gibt seinen Lebenstraum auf und sucht sich nach einer Weile etwas anderes, etwa weil ihm ein guter Freund abgeraten hat.</summary>
     void GibTraumAuf(int wer) { }
+    /// <summary>Bei seiner nächsten Tour fragt er zuerst diesen hier.</summary>
+    void FragtZuerst(int wer, int wen) { }
     /// <summary>Seine Figur schlägt dem Spieler jetzt gleich eine Tour vor.</summary>
     void SchlagVor(int wer) { }
 

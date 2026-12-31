@@ -9,7 +9,7 @@ public sealed partial class Planungsthema
     {
         Faellig("planung/spieler", _ => { if (_kopf.GetValueOrDefault(K.Spieler) is not null && K.SpielerLebt) { FrageNachTraum(K.Spieler); SchlagVor(K.Spieler); } }); Faellig("planung/vorschlag", _ => SchlagVor(K.Spieler));
         K.Fragen.BeiAntwort("planung/traum", (f, wahl) => { var nr = f.Angabe.Split('\n'); if (wahl < nr.Length) { var x = nr[wahl].Split(':', 2); SetzeTraum(K.Spieler, new Vorsatz(int.Parse(x[0], System.Globalization.CultureInfo.InvariantCulture), x[1])); } });
-        K.Fragen.BeiAntwort("planung/noch", (_, wahl) => { if (wahl == 1 && _kopf.TryGetValue(K.Spieler, out var k)) { GibtAuf(K.Spieler, k); FrageNachTraum(K.Spieler); } });
+        K.Fragen.BeiAntwort("planung/noch", (f, wahl) => { if (wahl == 0 || !_kopf.TryGetValue(K.Spieler, out var k)) return; GibtAuf(K.Spieler, k); if (wahl == 1) FrageNachTraum(K.Spieler, f.Angabe is "kind" or "unglueck" or "schaden"); });
         K.Fragen.BeiAntwort("planung/schneller", (f, wahl) => { if (!_kopf.TryGetValue(K.Spieler, out var k) || k.Traum is not { } t) return; if (wahl == 2) { NimmTraum(K.Spieler, k, null); Melde(new TraumGeaendert(K.Spieler, t.Vorsatz, null)); FrageNachTraum(K.Spieler); } else { Streiche(_alsErster, t.Berg, K.Spieler); t.EigeneArt = wahl == 1 ? EigeneArt(K.Spieler, t.Berg) : 3; } });
         K.Fragen.BeiAntwort("planung/tour", (f, wahl) => { var l = f.Angabe.Split('\n'); if (wahl > l.Length) FahrHeim(K.Spieler); else if (wahl < l.Length && _kopf.ContainsKey(K.Spieler)) { if (Plane(K.Spieler, Lies(l[wahl])) is null) Merke(K.Heute.AddDays(1), "planung/vorschlag", K.Spieler); } else Merke(K.Heute.AddDays(60), "planung/vorschlag", K.Spieler); });
         K.Fragen.BeiAntwort("planung/weiter", (f, wahl) => { if (K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Rueckreise } alt) return; bool etwas = f.Angabe.Length > 0; if (wahl == (etwas ? 1 : 0)) { Bleibe(alt, K.Spieler); return; } if (!etwas || wahl != 0) return; var v = Lies(f.Angabe); if (BesteWahl(K.Spieler, v.Ziel, v.Route) is { } x) Weiter(alt, x, v.Ab, v.Tage, K.Spieler); });
@@ -28,9 +28,10 @@ public sealed partial class Planungsthema
 
     // ---- Der Traum --------------------------------------------------------------------------------------------------------------------------------
 
-    private void FrageNachTraum(int wer)
+    /// <param name="ungefaehrlich">Nur Träume, deren Gefahr er noch in Kauf nimmt (P269).</param>
+    private void FrageNachTraum(int wer, bool ungefaehrlich = false)
     {
-        var l = Traumvorschlaege(wer); if (l.Count == 0 || !K.SpielerLebt) return; K.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), l.Select(Zielname).Append(TextRef.Von("karriere_planung.ohne_traum")).ToArray(), 0, l.Count, K.Heute.AddDays(30), 0, 0, string.Join('\n', l.Select(v => v.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + v.Berg)));
+        var l = Traumvorschlaege(wer); if (ungefaehrlich && _kopf.TryGetValue(wer, out var k)) l = l.Where(v => TraumGefahr(wer, k, Fasse(wer, k, R.Ziel(v.Nr), v.Berg)) <= Grenze(wer, Wesen(wer), Zielgewicht.Traum)).ToArray(); if (l.Count == 0 || !K.SpielerLebt) return; K.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), l.Select(Zielname).Append(TextRef.Von("karriere_planung.ohne_traum")).ToArray(), 0, l.Count, K.Heute.AddDays(30), 0, 0, string.Join('\n', l.Select(v => v.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + v.Berg)));
     }
 
     public void SetzeTraum(int wer, Vorsatz? traum)
@@ -40,9 +41,11 @@ public sealed partial class Planungsthema
         if (alt is not null && (neu is null || neu.Schritte <= SchritteZu(wer, k, alt))) Enttaeuscht(wer, R.VerfassungAufgeben); NimmTraum(wer, k, neu); Melde(new TraumGeaendert(wer, alt?.Vorsatz, neu?.Vorsatz));
     }
 
-    private void FrageObNoch(int wer, Vorsatzstand t)
+    /// <summary>Behalten, etwas anderes suchen oder ganz ohne Traum weitermachen (P216, P248, P269). Eine Halbrente hat der Spieler nicht (P213). War der Traum zu gefährlich, sucht er sich einen ungefährlicheren.</summary>
+    private void FrageObNoch(int wer, Vorsatzstand t, string grund, bool zuViel)
     {
-        if (K.Fragen.Offen.Any(f => f.Art == "planung/noch")) return; bool weiter = K.Leute.Verfassung(wer) >= 40; K.Fragen.Stelle("planung/noch", TextRef.Von("karriere_planung.frage_noch", ("ziel", T(Zielname(t.Vorsatz)))), new[] { TextRef.Von("karriere_planung.noch_ja"), TextRef.Von("karriere_planung.noch_nein") }, weiter ? 0 : 1, 0, K.Heute.AddDays(14));
+        if (K.Fragen.Offen.Any(f => f.Art == "planung/noch")) return; bool weiter = K.Leute.Verfassung(wer) >= 40 && !zuViel, sicherer = grund is "kind" or "unglueck" or "schaden";
+        K.Fragen.Stelle("planung/noch", TextRef.Von("karriere_planung.frage_noch_" + grund, ("ziel", T(Zielname(t.Vorsatz))), ("mal", t.Gescheitert), ("kinder", K.Beziehungen.Kinder(wer))), new[] { TextRef.Von("karriere_planung.noch_ja"), TextRef.Von(sicherer ? "karriere_planung.noch_sicherer" : "karriere_planung.noch_neu"), TextRef.Von("karriere_planung.noch_nein") }, weiter ? 0 : 1, 0, K.Heute.AddDays(14), 0, 0, grund);
     }
     private void FrageSchneller(int wer, Vorsatzstand t, Traumweg weg) => K.Fragen.Stelle("planung/schneller", TextRef.Von("karriere_planung.frage_schneller", ("berg", K.Regeln.Berge[t.Berg].Name)), new[] { TextRef.Von("karriere_planung.schneller_trotzdem"), TextRef.Von("karriere_planung.schneller_eigen"), TextRef.Von("karriere_planung.schneller_lassen") }, weg is Traumweg.BleibtEigeneArt or Traumweg.GrossesProjektEigeneArt ? 1 : weg == Traumweg.LaesstEs ? 2 : 0, 0, K.Heute.AddDays(14));
 

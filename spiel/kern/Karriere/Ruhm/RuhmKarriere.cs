@@ -12,10 +12,10 @@ public sealed partial class Ruhmthema
     private void VerbindeKarriere()
     {
         L = Lustregeln.Von(K.Regeln.Daten);
-        Auf<TraumErfuellt>(m => { if (_name.Finde(m.Wer) is { } n) n.Gescheitert = 0; FragtSich(m.Wer); });
-        Auf<TraumGeaendert>(m => { if (_name.Finde(m.Wer) is { } n) n.Gescheitert = 0; if (m.Neu is null) FragtSich(m.Wer); });
-        Auf<SchadenGeblieben>(m => FragtSich(m.Wer)); Auf<KindGeboren>(m => { if (K.Bestand.Lebt(m.Elternteil)) FragtSich(m.Elternteil); if (m.Elternteil == K.Spieler) _kinder.Add(new(m.Nummer, m.Tag.DayNumber, 0)); });
-        Auf<Geburtstag>(m => { if (m.Alter >= 40 && m.Alter % 5 == 0) FragtSich(m.Wer); else if (m.Alter >= 60) KoerperReichtNicht(m.Wer); });
+        Auf<TraumErfuellt>(m => { if (_name.Finde(m.Wer) is { } n) n.Gescheitert = 0; FragtSich(m.Wer, "traum"); });
+        Auf<TraumGeaendert>(m => { if (_name.Finde(m.Wer) is { } n) n.Gescheitert = 0; if (m.Neu is null) FragtSich(m.Wer, "kein_traum"); });
+        Auf<SchadenGeblieben>(m => FragtSich(m.Wer, "schaden")); Auf<KindGeboren>(m => { if (K.Bestand.Lebt(m.Elternteil)) FragtSich(m.Elternteil, "kind"); if (m.Elternteil == K.Spieler) _kinder.Add(new(m.Nummer, m.Tag.DayNumber, 0)); });
+        Auf<Geburtstag>(m => { if (m.Alter >= 40 && m.Alter % 5 == 0) FragtSich(m.Wer, "alter"); else if (m.Alter >= 60) KoerperReichtNicht(m.Wer); });
         Auf<Gestorben>(TrifftDieFreunde); Auf<BerufGewechselt>(m => NachDemBeruf(m.Wer)); Auf<Geburtstag>(m => NachDemBeruf(m.Wer));
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_name.Finde(w) is { GehtBald: true } && K.Bestand.Lebt(w) && K.Fahrten.Von(w).Count == 0) Wechsle(w, Karrierestand.Rente); });
         // Drei Anlässe für ein Comeback (P296): eine Einladung vom engen Freund, der alte Traumberg wird frei, ein Rivale greift den Rekord an
@@ -41,12 +41,15 @@ public sealed partial class Ruhmthema
 
     // ---- Er fragt sich, ob er noch will (P289) -------------------------------------------------------------------------------------------------------------------
 
-    private void FragtSich(int wer)
+    private void FragtSich(int wer, string grund)
     {
         // Der Spieler entscheidet selbst, wie viel er will (P287)
         if (wer == K.Spieler || !K.Bestand.Lebt(wer) || _name.Finde(wer) is not { } n || n.Stand == Karrierestand.Rente) return; var neu = Lustregeln.Ergebnis(Lust(wer));
         // Von allein geht es immer nur weiter nach unten
-        if (neu <= Einstellung(wer)) return; if (neu == Karriere.Einstellung.Ruhiger) { n.Ruhiger = true; K.Planung.PlaneNeu(wer); return; }
+        if (neu <= Einstellung(wer)) return; _warum[wer] = grund; if (neu == Karriere.Einstellung.Ruhiger)
+        {
+            n.Ruhiger = true; K.Planung.PlaneNeu(wer); if (EngerFreund(wer)) FrageMit("ruhiger", Ruhmtexte.Von("karriere_ruhm.frage_ruhiger_" + grund, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer)), ("kinder", K.Beziehungen.Kinder(wer))), new[] { "verstehen", "ueberreden", "aufziehen" }, "verstehen", "verstehen", 14, wer); return;
+        }
         if (neu == Karriere.Einstellung.Rente && !K.Leute.HoertNichtAuf(wer)) GehtInRente(wer); else if (n.Stand == Karrierestand.Aktiv) WillHalbrente(wer);
     }
 
@@ -56,7 +59,7 @@ public sealed partial class Ruhmthema
         var n = _name[wer]; if (n.Stand != Karrierestand.Aktiv) return; if (!K.Geld.FamilieLebtVomKlettern(wer)) { Wechsle(wer, Karrierestand.Halbrente); return; }
         bool schon = n.WillHalb; (n.Ruhiger, n.WillHalb) = (true, true); K.Geld.SuchtStelle(wer); if (!schon) K.Planung.PlaneNeu(wer);
     }
-    public void FindetKeinenTraum(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is not null) WillHalbrente(wer); }
+    public void FindetKeinenTraum(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is not null) { _warum[wer] = "kein_traum"; WillHalbrente(wer); } }
     /// <summary>Kommt das Geld jetzt von woanders, macht er ernst.</summary>
     private void NachDemBeruf(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is { WillHalb: true, Stand: Karrierestand.Aktiv } && !K.Geld.FamilieLebtVomKlettern(wer)) Wechsle(wer, Karrierestand.Halbrente); }
 
@@ -73,21 +76,21 @@ public sealed partial class Ruhmthema
         // Wer ganz aufhört, klettert nicht mehr. Das steht dann auch bei seinen Eigenschaften (P213)
         if (neu == Karrierestand.Rente && K.Kern.Eigenschaften.Finde("NO_CLIMBING") is { } nie && !K.Bestand[wer].Kletterer.Hat(nie)) { K.Bestand[wer].Kletterer.Eigenschaften.Add(nie.Nr); _zuege.Remove(wer); }
         Melde(new KarriereGeaendert(wer, alt, neu));
-        Melden(neu == Karrierestand.Aktiv ? Newsart.Comeback : Newsart.Aufgehoert, Ruhmtexte.Von(neu switch { Karrierestand.Aktiv => "karriere_ruhm.news_comeback", Karrierestand.Halbrente => "karriere_ruhm.news_halbrente", _ => "karriere_ruhm.news_rente" }, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer))), "", new[] { wer }, AnsehenOderEhrung(wer), true);
+        Melden(neu == Karrierestand.Aktiv ? Newsart.Comeback : Newsart.Aufgehoert, Ruhmtexte.Von(neu switch { Karrierestand.Aktiv => "karriere_ruhm.news_comeback", Karrierestand.Halbrente => _warum.GetValueOrDefault(wer) is { Length: > 0 } warum ? "karriere_ruhm.news_halbrente_" + warum : "karriere_ruhm.news_halbrente", _ => "karriere_ruhm.news_rente" }, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer)), ("kinder", K.Beziehungen.Kinder(wer)), ("grund", _warum.GetValueOrDefault(wer, ""))), "", new[] { wer }, AnsehenOderEhrung(wer), true); if (neu != Karrierestand.Aktiv || alt != Karrierestand.Aktiv) _warum.Remove(wer);
         if (wer != K.Spieler) K.Planung.PlaneNeu(wer);
     }
 
     /// <summary>Ein Toter am Berg trifft seine engen Freunde und festen Partner. Wer ängstlich, vorsichtig oder leicht entmutigt ist, fragt sich das auch nach anderen schlimmen Erlebnissen (P248).</summary>
     private void TrifftDieFreunde(Gestorben m)
     {
-        _halbrente.Remove(m.Wer); if (m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) return; var dabei = K.Fahrten.Laufende(m.Wer)?.Leute ?? Array.Empty<int>();
+        _halbrente.Remove(m.Wer); _warum.Remove(m.Wer); if (m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) return; var dabei = K.Fahrten.Laufende(m.Wer)?.Leute ?? Array.Empty<int>();
         // Wen der Tote kannte, ist da manchmal schon vergessen. Dann wird einmal nachgesehen, wer ihn kannte
         var kannten = K.Beziehungen.Bekannte(m.Wer) is { Count: > 0 } l ? l : K.Bestand.Lebende.Select(p => p.Nummer).Where(w => K.Beziehungen.Kennt(w, m.Wer)).ToArray();
         foreach (int w in kannten.Concat(TourenIndex(m.Wer).SelectMany(i => _touren[i].Oben.Concat(_touren[i].Dabei))).Concat(dabei).Distinct().Order().ToArray())
         {
             if (w == m.Wer || !K.Bestand.Lebt(w) || _name.Finde(w) is not { } n) continue;
-            if (K.Beziehungen.Kennt(w, m.Wer) && K.Beziehungen.Sympathie(w, m.Wer) >= _eng || K.Leute.PartnerAmAnfang(w) == m.Wer) { n.ToteFreunde++; FragtSich(w); }
-            else if (dabei.Contains(w) && (Zart(w) || Zuege(w).Contains("mitfühlend"))) FragtSich(w);
+            if (K.Beziehungen.Kennt(w, m.Wer) && K.Beziehungen.Sympathie(w, m.Wer) >= _eng || K.Leute.PartnerAmAnfang(w) == m.Wer) { n.ToteFreunde++; FragtSich(w, "toter"); }
+            else if (dabei.Contains(w) && (Zart(w) || Zuege(w).Contains("mitfühlend"))) FragtSich(w, "toter");
         }
     }
     private bool Zart(int wer) => Zuege(wer) is var z && (z.Contains("ängstlich") || z.Contains("vorsichtig") || z.Contains("leicht entmutigt"));
@@ -104,7 +107,7 @@ public sealed partial class Ruhmthema
                 // Sture geben nie auf, Ungeduldige und leicht Entmutigte fragen sich das schon nach der zweiten Reise (P216)
                 int nach = L.NachReisen(Zuege(w)); n.Gescheitert++; if (nach > 0 && n.Gescheitert % nach == 0) fragt = true;
             }
-            if (fragt) FragtSich(w);
+            if (fragt) FragtSich(w, "gescheitert");
         }
     }
 
@@ -119,7 +122,7 @@ public sealed partial class Ruhmthema
     {
         if (wer == K.Spieler || Stand(wer) != Karrierestand.Halbrente || !K.Bestand.Lebt(wer) || L.Feuer(Zuege(wer), K.Planung.Bedeutung(wer)) < L.FeuerAb || K.Regeln.Berge.Finde(ziel) is not { } berg) return;
         if (berg.Hoehe >= 7000 && K.Leute.Koennen(wer, Faehigkeit.Hoehe) < 5 || K.Leute.Koennen(wer, Faehigkeit.Ausdauer) < 4) return; double fels = K.Leute.Koennen(wer, Faehigkeit.Fels) + 1, eis = K.Leute.Koennen(wer, Faehigkeit.Eis) + 1;
-        var routen = K.Fern.Routen(ziel).Where(r => r.Bekannt).ToArray(); if (routen.Length > 0 && routen.All(r => r.Fels > fels || r.Eis > eis)) return; Wechsle(wer, Karrierestand.Aktiv);
+        var routen = K.Fern.Routen(ziel).Where(r => r.Bekannt).ToArray(); if (routen.Length > 0 && routen.All(r => r.Fels > fels || r.Eis > eis)) return; WillZurueck(wer, ziel);
     }
 
     // ---- Was er in Halbrente noch vorhat (P290) ----------------------------------------------------------------------------------------------------------------------------

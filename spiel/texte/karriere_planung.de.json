@@ -8,9 +8,8 @@
  "karriere_planung.frage_traum": "Wovon träumst du? Such dir einen Lebenstraum aus.",
  "karriere_planung.ohne_traum": "Ohne Traum spielen",
  "karriere_planung.ziel_mit_berg": "{ziel}: {berg}",
- "karriere_planung.frage_noch": "Willst du deinen Traum noch? {ziel}.",
  "karriere_planung.noch_ja": "Ja, ich bleibe dabei",
- "karriere_planung.noch_nein": "Nein, ich gebe ihn auf",
+ "karriere_planung.noch_nein": "Nein, ich mache ohne Traum weiter",
  "karriere_planung.frage_schneller": "Ein anderer war als Erster auf dem Berg {berg}. Das war dein Traum. Was machst du?",
  "karriere_planung.schneller_trotzdem": "Ich will trotzdem hinauf",
  "karriere_planung.schneller_eigen": "Ich will es auf meine eigene Art, über eine neue Route",
@@ -276,5 +275,11 @@
  "karriere_planung.ziel_170": "Auf den Spuren eines alten Entdeckers",
  "karriere_planung.ziel_171": "Zu beiden Polen",
  "karriere_planung.ziel_172": "Alle 21 Abenteuer",
- "karriere_planung.ziel_173": "Noch leichte neue Routen in den Alpen"
+ "karriere_planung.ziel_173": "Noch leichte neue Routen in den Alpen",
+ "karriere_planung.frage_noch_gescheitert": "Du bist {mal} Mal gescheitert. Willst du deinen Traum noch? {ziel}.",
+ "karriere_planung.frage_noch_unglueck": "Willst du deinen Traum nach dem Unglück noch? {ziel}.",
+ "karriere_planung.frage_noch_schaden": "Du wirst nicht wieder ganz gesund. Willst du deinen Traum noch? {ziel}.",
+ "karriere_planung.frage_noch_kind": "Du hast jetzt ein Kind, und dein Traum ist gefährlich. Willst du ihn noch? {ziel}.",
+ "karriere_planung.noch_neu": "Nein, ich suche mir einen neuen",
+ "karriere_planung.noch_sicherer": "Nein, ich suche mir einen ungefährlicheren"
 }

@@ -137,6 +137,10 @@ public interface IBeziehungen
     int? FuerDieFahrt(int wer, int fahrtNr) => null;
     /// <summary>Lässt er sich vom Spieler etwas sagen? Dafür muss er ihm so vertrauen wie ein Leiter dem Mentor, der ein Wort einlegt (P273).</summary>
     bool HoertAufDenSpieler(int wer) => false;
+    /// <summary>Ein gutes Gespräch zwischen dem Spieler und ihm, es zählt für beide wie eins am Berg.</summary>
+    void Redet(int wer) { }
+    /// <summary>Er nimmt dem anderen etwas übel, so viel wie einen Platz, den er ihm weggenommen hat.</summary>
+    void NimmtEsUebel(int wer, int wem) { }
     /// <summary>Zöge der Partner mit in ein Zelt (P264)? Beim Spieler steht die Antwort danach im Tagebuch.</summary>
     bool KommtInsZelt(int wer) => true;
 

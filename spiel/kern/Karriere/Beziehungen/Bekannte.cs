@@ -59,8 +59,9 @@ public sealed partial class Beziehungsthema
     private void HaeltZu(int wer, int gegen)
     {
         if (Lebt(wer)) { Aendere(wer, K.Spieler, D.WortGehalten.V, D.WortGehalten.S); Schreibe(wer, TextRef.Von("karriere_beziehungen.haelt_zu", ("wer", Name(wer)))); }
-        if (Lebt(gegen)) { var (v, s, _) = D.Berg.Werte(Folgeart.PlatzBekommen); Aendere(gegen, K.Spieler, v, s); }
+        NimmtEsUebel(gegen, K.Spieler);
     }
+    public void NimmtEsUebel(int wer, int wem) { if (!Lebt(wer)) return; var (v, s, _) = D.Berg.Werte(Folgeart.PlatzBekommen); Aendere(wer, wem, v, s); }
 
     // ---- Einem Freund wurde der Traum weggeschnappt (P280) -----------------------------------------------------------------------------------------------------------------------
 

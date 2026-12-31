@@ -166,7 +166,7 @@ public sealed partial class Ruhmthema
         if (wer == K.Spieler) K.Rueckblick.Trage(Rueckblickteil.Geld, Ruhmtexte.Von((film ? "karriere_ruhm.film_da_" : "karriere_ruhm.buch_da_") + (mal < 1 ? "schlecht" : mal < 1.2 ? "normal" : mal < 3 ? "gut" : "bestseller"), ("ziel", Bergname(t.Ziel)), ("geld", geld)));
         // Lesungen gehören zum Vertrag (P254). Die anderen planen sie zwischen ihre Touren
         if (nr == 0) return; int soll = V.Lesungen(vorschuss); if (wer != K.Spieler) { if (Ruhm(wer) >= V.BezahltAb) K.Geld.Bekomme(wer, Ganz(soll * V.G.Vortragshonorar(Erzaehlwert(wer, a.Fahrt))), Einnahme.Vortrag); return; }
-        var l = new Lesereise { Wer = wer, Fahrt = a.Fahrt, Soll = soll, Film = film, Bis = K.Heute.AddMonths(V.LesungenMonate) }; l.Termin = K.Kalender.Trage(l.Bis.AddMonths(-1), "ruhm", Ruhmtexte.Von("karriere_ruhm.termin_lesungen", ("ziel", Bergname(t.Ziel)), ("zahl", soll))); _lesungen.Add(l); Merke(l.Bis, "ruhm/lesungen", wer, a.Fahrt, film ? "film" : "buch");
+        var l = new Lesereise { Wer = wer, Fahrt = a.Fahrt, Soll = soll, Film = film, Bis = K.Heute.AddMonths(V.LesungenMonate) }; l.Termin = K.Kalender.Trage(l.Bis.AddMonths(-1), "ruhm", Ruhmtexte.Von("karriere_ruhm.termin_lesungen", ("ziel", Bergname(t.Ziel)), ("zahl", soll))); _lesungen.Add(l); Merke(l.Bis, "ruhm/lesungen", wer, a.Fahrt, film ? "film" : "buch"); Merke(l.Bis.AddMonths(-1), "ruhm/lesung_steht_an", wer, a.Fahrt, film ? "film" : "buch");
     }
     private TextRef Titel(int fahrt, int wer, string ziel, bool film) => Ruhmtexte.Von((film ? "karriere_ruhm.film_titel_" : "karriere_ruhm.buch_titel_") + (1 + (int)(Fest("titel", wer, new DateOnly(1963, 1, 1).AddDays(fahrt % 30000)) * V.TitelZahl)), ("ziel", Bergname(ziel)));
 
@@ -281,9 +281,9 @@ public sealed partial class Ruhmthema
         if (Ruhm(wer) >= V.BezahltAb) K.Geld.Bekomme(wer, Ganz(V.G.Vortragshonorar(Erzaehlwert(wer, l.Fahrt))), Einnahme.Vortrag); if (l.Gemacht >= l.Soll) K.Kalender.Streiche(l.Termin);
     }
     /// <summary>Wer verletzt ist, ist entschuldigt.</summary>
-    private void LesungenVorbei(int fahrt, bool film)
+    private void LesungenVorbei(int fahrt, bool film, bool abgesagt = false)
     {
-        int i = _lesungen.FindIndex(l => l.Fahrt == fahrt && l.Film == film); if (i < 0) return; var l = _lesungen[i]; _lesungen.RemoveAt(i); if (l.Gemacht >= l.Soll || K.Leute.KrankBis(l.Wer) is not null) return;
+        int i = _lesungen.FindIndex(l => l.Fahrt == fahrt && l.Film == film); if (i < 0) return; var l = _lesungen[i]; _lesungen.RemoveAt(i); if (l.Gemacht >= l.Soll || K.Leute.KrankBis(l.Wer) is not null && !abgesagt) return; if (abgesagt) K.Kalender.Streiche(l.Termin);
         K.Geld.LesungenAusgelassen(l.Wer); if (l.Wer == K.Spieler) Schicke(Postart.Verlag, Postweg.Brief, 0, l.Wer, _touren[_stoff[fahrt]].Ziel, Ruhmtexte.Von("karriere_ruhm.post_lesungen", ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel))), 3);
     }
 

@@ -15,7 +15,7 @@ public sealed partial class Ruhmthema
         var d = R.D.GetProperty("post"); (_eng, _bekannt) = (d.GetProperty("eng_ab").GetDouble(), d.GetProperty("bekannt_ab").GetDouble()); (_telegrammBis, _emailAb, _postHoechstens) = (d.GetProperty("telegramm_bis").GetInt32(), d.GetProperty("email_ab").GetInt32(), d.GetProperty("hoechstens").GetInt32());
         Faellig("ruhm/post", v => { if (_unterwegs.Remove(v.Zahl, out var n)) Bringe(n); });
         Auf<FahrtVorbei>(m => { if (K.Spieler != 0 && m.Fahrt.Leute.Contains(K.Spieler)) { var l = _imKasten.ToArray(); _imKasten.Clear(); foreach (var n in l) Bringe(n); } });
-        Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "karriere_ruhm.post_tot_berg" : m.Art == Todesart.Verschollen ? "karriere_ruhm.post_verschwunden" : "karriere_ruhm.post_tot", m.Ziel); });
+        Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer) && m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) _freundeVon[m.Wer] = K.Beziehungen.Bekannte(K.Spieler).Where(w => w != m.Wer && K.Beziehungen.Kennt(w, m.Wer)).ToArray(); if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "karriere_ruhm.post_tot_berg" : m.Art == Todesart.Verschollen ? "karriere_ruhm.post_verschwunden" : "karriere_ruhm.post_tot", m.Ziel); });
         Auf<Verletzt>(m => { if (m.Schwere >= 3 && K.Bestand.Lebt(m.Wer) && MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Verletzt, m.Wer, "karriere_ruhm.post_verletzt", K.Fahrten.Laufende(m.Wer)?.Ziel ?? ""); });
         Auf<FahrtGeplant>(m => Geruecht(m.Fahrt));
         Auf<Gestorben>(m => MerkeFreunde(m.Wer));
@@ -49,7 +49,7 @@ public sealed partial class Ruhmthema
     private void Bringe(Nachricht n)
     {
         if (!K.SpielerLebt) return; if (K.Lage != Lebenslage.Zuhause && !(n.Weg is Postweg.Telegramm or Postweg.Anruf && K.SpielerAmBerg is { Art: Fahrtart.Expedition })) { _imKasten.Add(n); return; }
-        _post.Add(n with { Tag = K.Heute }); if (_post.Count > _postHoechstens) _post.RemoveAt(0); Melde(new PostDa(n.VonWem, n.Nr));
+        _post.Add(n with { Tag = K.Heute }); if (_post.Count > _postHoechstens) _post.RemoveAt(0); Melde(new PostDa(n.VonWem, n.Nr)); FrageBeerdigung(n);
     }
 
     // ---- Anlässe ---------------------------------------------------------------------------------------------------------------------------------------------

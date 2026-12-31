@@ -8,9 +8,8 @@
  "karriere_planung.frage_traum": "What do you dream of? Pick a dream for your life.",
  "karriere_planung.ohne_traum": "Play without a dream",
  "karriere_planung.ziel_mit_berg": "{ziel}: {berg}",
- "karriere_planung.frage_noch": "Do you still want your dream? {ziel}.",
  "karriere_planung.noch_ja": "Yes, I stick with it",
- "karriere_planung.noch_nein": "No, I give it up",
+ "karriere_planung.noch_nein": "No, I'm done with dreams for now",
  "karriere_planung.frage_schneller": "Someone else was first on {berg}. That was your dream. What do you do?",
  "karriere_planung.schneller_trotzdem": "I still want to climb it",
  "karriere_planung.schneller_eigen": "I want it my own way, by a new route",
@@ -276,5 +275,11 @@
  "karriere_planung.ziel_170": "On the trail of an old explorer",
  "karriere_planung.ziel_171": "To both poles",
  "karriere_planung.ziel_172": "All 21 adventures",
- "karriere_planung.ziel_173": "Easy new routes in the Alps"
+ "karriere_planung.ziel_173": "Easy new routes in the Alps",
+ "karriere_planung.frage_noch_gescheitert": "You've been turned back {mal} times. Do you still want your dream? {ziel}.",
+ "karriere_planung.frage_noch_unglueck": "After what happened, do you still want your dream? {ziel}.",
+ "karriere_planung.frage_noch_schaden": "You won't fully recover. Do you still want your dream? {ziel}.",
+ "karriere_planung.frage_noch_kind": "You have a child now, and your dream is dangerous. Do you still want it? {ziel}.",
+ "karriere_planung.noch_neu": "No, I'll look for a new one",
+ "karriere_planung.noch_sicherer": "No, I'll look for a safer one"
 }

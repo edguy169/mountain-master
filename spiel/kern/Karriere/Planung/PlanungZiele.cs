@@ -17,7 +17,7 @@ public sealed partial class Planungsthema
         Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen")); Auf<RettungAmBerg>(m => { foreach (int w in m.Retter) if (K.Bestand.Lebt(w)) Sonst(w, "rettung"); });
         // Was sich einmal im Jahr je Person ändert, kommt am eigenen Geburtstag (P343)
         Auf<Geburtstag>(m => { if (!K.Bestand.Lebt(m.Wer) || !_kopf.ContainsKey(m.Wer)) return; Sonst(m.Wer, "alter:" + m.Alter); Jahresblick(m.Wer); });
-        Auf<KindGeboren>(m => FragtSich(m.Elternteil)); Auf<SchadenGeblieben>(m => FragtSich(m.Wer));
+        Auf<KindGeboren>(m => FragtSich(m.Elternteil, "kind")); Auf<SchadenGeblieben>(m => FragtSich(m.Wer, "schaden"));
         Auf<Gestorben>(m => { foreach (int w in K.Fahrten.Laufende(m.Wer)?.Leute ?? Array.Empty<int>()) if (w != m.Wer && K.Bestand.Lebt(w) && _kopf.TryGetValue(w, out var k)) NachUnglueck(w, k, m.Ziel); });
         Auf<KarriereGeaendert>(m => { if (_kopf.TryGetValue(m.Wer, out var k) && !SelbstDran(m.Wer) && m.Neu != Karrierestand.Rente) { if (m.Neu == Karrierestand.Halbrente) { NimmTraum(m.Wer, k, null); k.Kleine.Clear(); } NeuerTraum(m.Wer, k); } else if (m.Neu == Karrierestand.Rente && _kopf.TryGetValue(m.Wer, out var r)) { NimmTraum(m.Wer, r, null); r.Kleine.Clear(); } });
     }
@@ -272,16 +272,19 @@ public sealed partial class Planungsthema
 
     // ---- Scheitern, aufgeben, ein anderer war schneller (P216, P248, P280) ---------------------------------------------------------------------
 
-    private void Gescheitert(int wer, Denkstand k, Vorsatzstand t, UInt128 w) { t.Gescheitert++; if (R.FragtSichNach(w) is { } n && t.Gescheitert % n == 0) FragtSich(wer); }
+    private void Gescheitert(int wer, Denkstand k, Vorsatzstand t, UInt128 w) { t.Gescheitert++; if (R.FragtSichNach(w) is { } n && t.Gescheitert % n == 0) FragtSich(wer, "gescheitert"); }
 
     /// <summary>
     /// Will er noch? Der Körper und der Kopf entscheiden mit. Ob er überhaupt ruhiger wird, fragt danach das Thema Ruhm (P289). ANNAHME: Er gibt auf, wenn seine Verfassung unter 40 liegt, wenn ihm der Traum gefährlicher vorkommt, als er noch in Kauf nimmt, oder wenn er leicht zu entmutigen ist.
     /// </summary>
-    private void FragtSich(int wer)
+    private void FragtSich(int wer, string grund)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || k.Traum is not { } t || !K.Bestand.Lebt(wer)) return; Melde(new TraumInFrage(wer, t.Vorsatz)); if (SelbstDran(wer)) { FrageObNoch(wer, t); return; } var w = Wesen(wer); if (R.Hat(w, "stur")) return;
+        if (!_kopf.TryGetValue(wer, out var k) || k.Traum is not { } t || !K.Bestand.Lebt(wer)) return; Melde(new TraumInFrage(wer, t.Vorsatz)); var w = Wesen(wer);
+        // Nach der Geburt fragt sich der Spieler nur etwas, wenn sein Traum gefährlicher ist, als er noch in Kauf nimmt (P269)
+        if (SelbstDran(wer)) { bool zuViel = TraumGefahr(wer, k, t) > Grenze(wer, w, Zielgewicht.Traum); if (grund != "kind" || zuViel) FrageObNoch(wer, t, grund, zuViel); return; } if (R.Hat(w, "stur")) return;
         if (K.Leute.Verfassung(wer) >= 40 && !(R.Hat(w, "leicht entmutigt") && t.Gescheitert > 0) && TraumGefahr(wer, k, t) <= Grenze(wer, w, Zielgewicht.Traum)) return; GibtAuf(wer, k);
     }
+    public void FragtZuerst(int wer, int wen) { if (_kopf.TryGetValue(wer, out var k)) k.Zuerst = wen; }
     public void GibTraumAuf(int wer) { if (K.Bestand.Lebt(wer) && _kopf.TryGetValue(wer, out var k)) GibtAuf(wer, k); }
     private void GibtAuf(int wer, Denkstand k)
     {
@@ -296,7 +299,7 @@ public sealed partial class Planungsthema
     /// <summary>Nach einem Unglück: Die einen fragen sich, ob es das wert ist, die anderen zieht es genau dorthin zurück (P248).</summary>
     private void NachUnglueck(int wer, Denkstand k, string ziel)
     {
-        var w = Wesen(wer); if (R.FragtSichNachErlebnis(w, true)) FragtSich(wer); if (ziel.Length > 0 && R.WillZurueck(w) && !SelbstDran(wer) && R.Finde(ziel) is { Abenteuer: false } && !k.Kleine.Any(z => z.Berg == ziel)) { if (k.Kleine.Count >= 2) k.Kleine.RemoveAt(0); k.Kleine.Add(new Vorsatzstand { Nr = 145, Berg = ziel, Schritte = 1, Seit = HeuteNr }); Melde(new ZielGesetzt(wer, k.Kleine[^1].Vorsatz)); }
+        var w = Wesen(wer); if (R.FragtSichNachErlebnis(w, true)) FragtSich(wer, "unglueck"); if (ziel.Length > 0 && R.WillZurueck(w) && !SelbstDran(wer) && R.Finde(ziel) is { Abenteuer: false } && !k.Kleine.Any(z => z.Berg == ziel)) { if (k.Kleine.Count >= 2) k.Kleine.RemoveAt(0); k.Kleine.Add(new Vorsatzstand { Nr = 145, Berg = ziel, Schritte = 1, Seit = HeuteNr }); Melde(new ZielGesetzt(wer, k.Kleine[^1].Vorsatz)); }
     }
 
     private void AndererWarSchneller(int wer, string ziel)
