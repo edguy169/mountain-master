@@ -20,6 +20,17 @@ static class AbGleich
         var x = e[0].Spur.Split(' '); var y = e[1].Spur.Split(' '); int d = 0; while (d < Math.Min(x.Length, y.Length) && x[d] == y[d]) d++;
         Console.WriteLine($"erster Unterschied ohne: {string.Join(" ", x.Skip(d).Take(4))} | mit: {string.Join(" ", y.Skip(d).Take(4))}\nohne: am Ziel {e[0].Am} tot {e[0].Tot} gerettet {e[0].Gerettet} Tage {e[0].Tage}\nmit: am Ziel {e[1].Am} tot {e[1].Tot} gerettet {e[1].Gerettet} Tage {e[1].Tage}");
     }
+    public static void Brille(int seeds)
+    {
+        int n = 0, leute = 0, brille = 0, hand = 0, blind = 0, tage = 0;
+        using var k0 = MountainMaster.Tests.KletterHilfe.Neu(7); foreach (var a in k0.Abenteuerregeln.Alle) foreach (int p in new[] { 5, 8 }) for (int nr = 0; nr < seeds; nr++)
+        {
+            using var k = MountainMaster.Tests.KletterHilfe.Neu(7); var t = Abenteuerlauf.Starte(k, a.Ziel, p, nr, null, 4, false); var schon = new HashSet<(int, int)>();
+            while (!t.Fertig && t.TagNr < 3000) { if (t.Frage is { } f) t.Antworte(f.Rat); else t.Tag(); t.Ereignisse.Clear(); foreach (var l in t.Gruppen.SelectMany(g => g.Leute)) { if (l.Koerper.BrilleWeg) schon.Add((l.Nummer, 0)); if (l.Koerper.HandschuhWeg) schon.Add((l.Nummer, 1)); if (l.Koerper.Leiden.Any(x => x.Art == MountainMaster.Kern.Zustandsart.Schneeblindheit)) schon.Add((l.Nummer, 2)); } }
+            n++; leute += 4; tage += t.TagNr - 1; brille += schon.Count(x => x.Item2 == 0); hand += schon.Count(x => x.Item2 == 1); blind += schon.Count(x => x.Item2 == 2); k.BeendeAbenteuer();
+        }
+        Console.WriteLine($"Abenteuer {n}, Leute {leute}, Gruppentage {tage}: Brille weg {brille}, Handschuh weg {hand}, schneeblind {blind}");
+    }
     public static void Lauf(int seeds, int leute, string nur)
     {
         int n = 0, anders = 0, fragen = 0, fehler = 0; var s = new int[2, 6];

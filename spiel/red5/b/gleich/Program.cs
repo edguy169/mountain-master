@@ -18,6 +18,8 @@ switch (args[0])
     case "spur": TourGleich.Spur(args[1], int.Parse(args[2]), int.Parse(args[3]), int.Parse(args[4])); break;
     case "brille": TourGleich.Brille(int.Parse(args[1])); break;
     case "abspur": AbGleich.Spur(args[1], int.Parse(args[2]), int.Parse(args[3]), int.Parse(args[4])); break;
+    case "abbrille": AbGleich.Brille(int.Parse(args[1])); break;
+    case "expbrille": ExpGleich.Brille(int.Parse(args[1])); break;
     case "abent": AbGleich.Lauf(int.Parse(args[1]), int.Parse(args[2]), args.Length > 3 ? args[3] : ""); break;
     case "exp": ExpGleich.Lauf(int.Parse(args[1]), int.Parse(args[2]), int.Parse(args[3])); break;
     case "expspur": { var f = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }[int.Parse(args[1])]; var sp = new StringWriter(); var r = ExpGleich.Eine(null, int.Parse(args[2]), f.Kl, f.Tr, f.Ko, f.Fl, int.Parse(args[3]), sp); Console.Write(sp); Console.WriteLine($"Ende: oben {r.ObenZahl}, Tote {r.Tote}, Stand {r.Stand}, {r.Spur.Split('|')[0]}"); break; }

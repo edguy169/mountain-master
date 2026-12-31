@@ -14,6 +14,8 @@ public static class ExpGleich
     static readonly string[] Teile = { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack" };
     public sealed record Ende(bool Oben, int ObenZahl, int Tote, int Tage, string Stand, int Leute, int Schnell, int Lagerfragen, string Spur, int ZweiterTot);
 
+    public static int Tage; public static readonly HashSet<(int, int, int)> Gesehen = new();
+    public static void Brille(int zahl) { using var k = EverestKarte.Kern(); int n = 0, leute = 0; foreach (var f in new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }) for (int nr = 0; nr < zahl; nr++) { var e = Eine(k, nr + 100 * f.Kl + f.Tr, f.Kl, f.Tr, f.Ko, f.Fl, -1); if (e is null) continue; n++; leute += e.Leute; } Console.WriteLine($"Expeditionen {n}, Leute {leute}, Tage {Tage}: Brille weg {Gesehen.Count(x => x.Item3 == 0)}, Handschuh weg {Gesehen.Count(x => x.Item3 == 1)}, schneeblind {Gesehen.Count(x => x.Item3 == 2)}"); }
     public static Ende Eine(Spielkern unbenutzt, int nr, int kletterer, int traeger, int koennen, bool flaschen, int platz, TextWriter aus = null)
     {
         using var k = EverestKarte.Kern(); int jahr = int.TryParse(Environment.GetEnvironmentVariable("JAHR"), out var j) ? j : 1963, tage = 75; var beginn = new DateOnly(jahr, 3, 25); k.Kartei.Leeren(); k.VergissKoerper(); k.Wuerfel.Seed(1000003L * nr + 17); k.BaueWelt(jahr, nr + 1); var w = new Zufall($"everest|{nr}"); var linie = Linie.Aus(k.Gelaende!.Route(EverestKarte.Sued)!); double basis = k.Gelaende.Z[linie.Start]; var leute = new List<Mitglied>();
@@ -31,7 +33,7 @@ public static class ExpGleich
         {
             if (e.LagerFrage is { } f) { fragen++; e.Waehle(f.Lager, f.Wege[0]); continue; }
             if (e.AlleinFrage) { e.GehtAllein(false); continue; }
-            k.RechneTag();
+            k.RechneTag(); Tage++; foreach (var x in e.Leute) { var b = x.M.Koerper; if (b.BrilleWeg) Gesehen.Add((nr, x.Nummer, 0)); if (b.HandschuhWeg) Gesehen.Add((nr, x.Nummer, 1)); if (b.Leiden.Any(l => l.Art == Zustandsart.Schneeblindheit)) Gesehen.Add((nr, x.Nummer, 2)); }
             spur.Append($"{e.TagNr}:{string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))}/{e.Gipfel.Count} ");
             aus?.WriteLine($"Tag {e.TagNr,2} {e.Berg.Wetter(e.Heute),-8} {string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))} Gipfel {e.Gipfel.Count}");
         }

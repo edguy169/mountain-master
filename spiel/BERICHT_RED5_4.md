@@ -1,6 +1,6 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 3. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Zwischenbericht 4. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
@@ -9,6 +9,7 @@ Stand: Zwischenbericht 3. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 3. In der Expedition dreht deine Figur beim Gipfelgang nie von selbst um und wird auch nicht gewarnt. Am Everest ohne Flaschen stirbt sie dadurch als Mitglied in 10 von 80 Läufen, als anderer Kletterer nur in 2.
 4. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
 5. Im Abenteuer kann deine Gruppe viel früher Hilfe rufen als eine Gruppe ohne dich. In 400 gleichen Läufen starben ohne dich 30 Leute, mit dir 6.
+6. Die Schneebrille und die Handschuhe kann man nur auf einer Bergtour verlieren. In Expeditionen und Abenteuern wird deshalb nie jemand schneeblind.
 
 ## Funde
 
@@ -143,6 +144,37 @@ Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
 
 **Vorschlag.** Wann Hilfe rufen und Umkehren offen stehen, für alle gleich regeln. Will das Spiel dem Spieler mehr erlauben, dann nur als seine eigene Wahl, ohne dass die anderen dadurch anders abstimmen. Die Frage, ob andere zu spät rufen, gehört mit entschieden.
 
+### F6 (Art 2 und 1, Schwere B) Verlorene Brille, verlorene Handschuhe und Schneeblindheit gibt es nur auf der Bergtour
+
+**Was der Spieler erlebt.** Wochen auf dem Eis, in der Expedition oder am Südpol, und nie geht eine Brille oder ein Handschuh verloren.
+
+**Nachstellen.** `dotnet .../Gleich.dll abbrille 10` und `dotnet .../Gleich.dll expbrille 15`.
+
+| Bereich | Läufe | Leute | Tage | Brille weg | Handschuh weg | schneeblind |
+|---|---|---|---|---|---|---|
+| Abenteuer (20 Ziele, Können 5 und 8) | 400 | 1.600 | 37.153 Gruppentage | 0 | 0 | 0 |
+| Expedition Everest (vier Besetzungen) | 60 | 840 | 3.228 | 0 | 0 | 0 |
+
+**Erwartet.** Konzept Zeile 1334: Schneeblindheit ohne Brille in der Sonne auf Schnee, "zum Beispiel wenn sie verloren geht". Keine Einschränkung auf Bergtouren.
+
+**Ursache.** Verlieren gibt es nur in spiel/kern/Bewegung/UnterwegsWurf.cs:297 (Methode Versuche, Aufrufer nur BergtourGehen.cs und BergtourNotfall.cs). `OhneBrille` ruft nur BergtourHelfen.cs:86.
+
+**Wo noch.** Füße am Bauch wärmen (BergtourEreignisse.cs, WaermenFuesse) gibt es auch nur auf der Bergtour (Verdacht, nicht gemessen).
+
+**Vorschlag.** Verlieren und Sonne auf Schnee an einer gemeinsamen Stelle rechnen, die alle drei Bereiche je Tag aufrufen.
+
+## Dieselbe Regel an mehreren Orten
+
+| Geprüft | Ergebnis |
+|---|---|
+| Ferne Rechnung (Blatt) gegen Karte, `fern --paare` für Eiger, Mont Blanc, Yosemite, je 100 Touren | in Ordnung im Mittel: oben 169 gegen 171, Tote 5 gegen 5, in 224 von 300 in allem gleich |
+| Schneeblindheit, Ausrüstung verlieren | nur Bergtour (F2, F6) |
+| Rückweg reicht nicht, umkehren | Expedition nimmt den Spieler aus (F3) |
+| Hilfe rufen | Abenteuer: verschieden mit und ohne Spieler (F5) |
+| Gipfeltrupp heimgehen oder weitermachen | Expedition: Spieler nie gefragt (F4) |
+
+**Art 2, frühere Korrekturen.** Die Geschichte des Zweigs ist ein einziger Stand. Gefunden wurden 10 Korrekturen, die im Code mit dem alten Verhalten beschrieben sind (EICHEN-B bis F, FIX-7, SPIELTEST-1). Die Schwesterstellen sind gelesen (Fels gegen Eis bei Teamwahl, Absturz ohne Rückweg in der gemeinsamen Einigung), ein neuer Fund daraus gibt es nicht. Den alten Fehler an jeder Schwesterstelle selbst auszulösen, ist nicht gemacht, außer: 1.200 Abenteuerpaare ohne Absturz.
+
 ## Einteilung aller Stellen, die nach dem Spieler fragen
 
 76 Stellen im Rechenkern (ohne Karriere, Kindheit und Anzeige), Liste mit Datei und Zeile in spiel/red5/b/spielerstellen.tsv. Gemessen sind nur die mit Fundnummer, die anderen sind gelesen.
@@ -174,6 +206,6 @@ Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich b
 | Art | Stand |
 |---|---|
 | 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), alle Stellen eingeteilt |
-| 2 Nur an einer Stelle repariert | offen |
+| 2 Nur an einer Stelle repariert | 10 beschriebene Korrekturen, Schwestern gelesen, F6 als Regel an nur einem Ort |
 | 9 Anzeige passt nicht zur Rechnung | offen |
 | 17 Falsche Reihenfolge | offen |
