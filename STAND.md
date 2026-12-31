@@ -99,7 +99,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | EICHEN-K | Berge eichen, zehnte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, zehnte Runde | Offen (28.12.2026) |
 | EICHEN-L | Berge eichen, elfte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, elfte Runde | Offen (28.12.2026) |
 | RED-E | Prüfung: programmiert, aber nie eingeschaltet. Auftrag `spiel/AUFTRAG_RED.md`, Einschaltprüfung | Fertig (31.12.2026). Bericht `spiel/BERICHT_RED_E.md`, 11 Funde |
-| KARTEN-S | **Chat G1.** Bänder, Eisabbrüche, berühmte Stellen, drei Probekarten. Auftrag `verfahren/AUFTRAG_KARTEN_STELLEN.md` | Freigegeben am 31.12.2026 |
+| KARTEN-S | **Chat G1.** Bänder, Eisabbrüche, berühmte Stellen, drei Probekarten. Auftrag `verfahren/AUFTRAG_KARTEN_STELLEN.md` | Fertig, wartet auf Abnahme (31.12.2026). K2, Annapurna und Yosemite neu gebaut und geprüft. Liste mit 361 Stellen, Band als eigene Angabe, bekannte Eisabbrüche in der Konfig, Neubau ohne Schlüssel möglich. Vier Fragen im Bericht `verfahren/berichte/KARTEN_STELLEN.md`. Die übrigen Karten sind nicht gebaut |
 | FIX-12 | **Chat S4c.** Regeln am Berg einschalten, Funde aus RED-E. Auftrag `spiel/AUFTRAG_FIX.md` | Alle elf Punkte eingebaut und hochgeladen (31.12.2026), Messung, lange Probespiele und Bericht laufen |
 | RETTUNG | Rettung als eigener Einsatz mit Zielen, Festsitzen ohne Seil, wer einen vermisst. Merkliste 40 und 42 | Angenommen (31.12.2026), wartet, bis SPIELTEST-2 Teil B und FIX-12 fertig sind, weil dieselben Dateien |
 | FIX-11 | **Chat WM-ZEIT.** Funde aus RED 4 und offene Anfragen. Auftrag `spiel/AUFTRAG_FIX.md` | Schritt 1 bis 4 fertig, letzte Prüfungen laufen |
