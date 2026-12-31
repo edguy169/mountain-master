@@ -387,6 +387,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage == Mitreden) return Bau(_t.Gruppenfrage, Mitredeantworten());
         if (_t.Frage == AbstiegFrage) return Bau(T("seite.abstieg_frage"), Abstiege().Select(a => Abstiegssatz(a.Name, a.Ab, a.Drueben)).Append(Abstiegssatz(T("seite.abstieg_bleibt"), Gruppe!.Ab, Abgeschnitten(Gruppe.Ab, _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt), true)));
         if (_t.Frage == NaechstesZiel) return Bau(T("seite.zurueck_anderer_berg"), AndereBerge().Select(b => Bergname(b)).Append(T("allgemein.zurueck")));
         if (_t.Frage is AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe) return Bau(T(_t.Frage == AbenteuerUmkehren ? "seite.abenteuer_frage_umkehren" : _t.Frage == AbenteuerAllein ? "seite.abenteuer_frage_allein" : "seite.abenteuer_frage_hilfe"), new[] { T(_t.Frage == AbenteuerUmkehren ? "entscheiden.was_umkehren" : _t.Frage == AbenteuerAllein ? "entscheiden.was_allein" : "seite.abenteuer_tat_hilfe"), T("seite.abenteuer_frage_nein") });
@@ -405,6 +406,7 @@ public sealed partial class Spielwerte
             case KeineLagerHier: if (nr != 0) return Seitennamen.Packliste; if (Ex is { } laeuft && !NichtsAmBerg(laeuft)) return PackenAbbrechen(); SetzeStil(Expeditionsart.Alpinstil); Packe(); return FertigGepackt();
             case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
+            case Mitreden: return Mitgeredet(nr);
             case AbstiegFrage: return AbstiegNehmen(nr);
             case NaechstesZiel: return nr >= 0 && AndereBerge().ElementAtOrDefault(nr) is { } neu ? AndererBerg(neu) : Seitennamen.Expedition;
             case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();

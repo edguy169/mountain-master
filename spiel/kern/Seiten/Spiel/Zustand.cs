@@ -112,6 +112,8 @@ public sealed class Tourstand
     public List<string> Abend { get; set; } = new();
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
+    public string Gruppenfrage { get; set; } = "";
+    public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();
