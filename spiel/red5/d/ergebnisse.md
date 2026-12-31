@@ -205,3 +205,20 @@ Die 40 verdrehten Stellen aus dem Protokoll sind laut Auftrag nicht gemacht.
 
 - Bewölkung hält keinen auf (red5/d/wolken.py): in K2 Saat 5 und 7 wartet die Expedition an 3 von 6 bewölkten Tagen mit "weather is too bad".
 - Zeitfolge der Meldungen: Expedition 1031 von 4830, Abenteuer 30 von 3551 Meldungen mit früherer Zeit als die davor (massen expedition 0 30, abenteuer 0 40).
+
+## Nachträge (nach den Berichten 7 und 8)
+
+Diese Urteile gelten, wo die Tabellen oben noch „Code“ oder „nicht nachgestellt“ sagen.
+
+| Alt | Urteil | Befehl (in spiel/red5/d) | Ergebnis |
+|---|---|---|---|
+| P1-27 | nachgespielt | python3 rest.py 27 tag; python3 rest.py 27 ereignis | tag zeigt den Funkspruch zum Gipfel, ereignis nie, Bericht nennt den Gipfel am 2. Juli |
+| P1-46 | nur gelesen | python3 rest2.py 46 | Fall kam nicht |
+| P1-47, P8-F18 | nachgespielt | python3 rest3.py | Essen 0 Tage bei "Everything is packed"; Alpinstil ohne Zeile Träger |
+| P1-51 | nachgespielt | python3 rest.py 51 | "less than an hour", "waited 6 days" |
+| P8-F1 | nachgespielt | python3 krank.py | 15 von 32 Beschwerden zeigen "rested" |
+| P8-F3 | nachgespielt | lauf . en meter 2 578 alles aus.tsv | "12 am was only a number" um etwa 12 am |
+| P8-F19 | nachgespielt | G_FREI=1 G_WAHL=1 massen tour 4 5 | Haken ohne Not; HakenErlaubt ohne Aufrufer |
+| P8-F24, F33, F34, F35 | nachgestellt | Werkzeuge von Prüfer 8 (red5/g) | 9 von 173 Tagen; 31 anders geladen; 116 ohne Meldung; 310/117/158 von 585 |
+| P8-F28 | nachgestellt | dotnet run -c Release --project Erschoepft (aus dem Hauptordner) | Kosten 10 werden 11 |
+| P8-F30, F32 | nachgestellt | Kopie der Karten mit halber Datei | Start unmöglich; Gebiet fehlt ohne Meldung |
