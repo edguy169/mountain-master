@@ -56,7 +56,7 @@ public sealed partial class Gemeinschaft
     internal Team Nimm(Team t)
     {
         Teams.Add(t); _naechstes = Math.Max(_naechstes, t.Nr + 1); if (t.Art == Teamart.Spieler) Spieler = t; foreach (var l in t.Leute) { _teamVon[l.Nummer] = t; l.Steht = nr => Naehe(l.Nummer, nr); }
-        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) r.Andere.Add(new Teamhelfer(this, t)); x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
+        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) { r.Andere.Add(new Teamhelfer(this, t)); r.Nachbarn = g => Teams.Where(o => o.Tour is not null && o != t).SelectMany(o => o.Tour!.Gruppen).Where(o => o.Stand == Gruppenstand.Unterwegs && o.Leute.All(l => !l.Spieler)); } x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
         return t;
     }
     /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>

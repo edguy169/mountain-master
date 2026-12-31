@@ -218,19 +218,26 @@ public sealed partial class Unterwegs
         var helfer = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && !a.Liegt[i] && folge.All(x => x.I != i || x.L.Lage <= Verschuettung.Teilweise && x.L.Folge < Unfallfolge.Schwer)).Select(i => a.Leute[i]).ToList();
         // Wer nachts nicht rechtzeitig aufwacht, gräbt keinen aus und kommt auch selbst nicht heraus (P15)
         var verschlafen = a.Schlaeft is null ? null : wen.Where(i => a.Wurf.Random() >= a.Schlaeft(a.Leute[i])).ToHashSet(); if (verschlafen is { Count: > 0 }) helfer.RemoveAll(h => verschlafen.Any(i => ReferenceEquals(a.Leute[i], h)));
-        double minuten = 0;
+        // Entscheidet jemand, ob und wie gegraben wird, bleibt es offen. Kann niemand graben, gibt es nichts zu entscheiden (RETTUNG Punkt 5)
+        bool offen = GrabenOffen && helfer.Count > 0; double minuten = 0;
         foreach (var (i, l) in folge.OrderBy(x => x.L.Lage))
         {
-            var fo = l.Folge; int? retter = null;
-            if (l.Lage >= Verschuettung.Flach && fo != Unfallfolge.Tot)
-            {
-                string? geraet = helfer.Count > 0 ? Treffer.Suchgeraet(a.Leute[i], helfer, a.Wurf) : null;
-                if (a.Wurf.Random() >= Treffer.Ueberlebt(l.Lage, helfer.Count, geraet, minuten, verschlafen?.Contains(i) != true)) fo = Unfallfolge.Tot;
-                if (helfer.Count > 0) { minuten += Gefahren.R.Graben(geraet, helfer.Count, l.Lage == Verschuettung.Tief); retter = helfer.MaxBy(h => h.Koennen(Faehigkeit.Ueberleben))!.Wer.Nummer; }
-            }
-            a.Neu(i, new Unfall(Unfallursache.Lawine, fo, 0, false, nach, Lage: l.Lage, Retter: retter));
+            var fo = l.Folge; int? retter = null; bool begraben = l.Lage >= Verschuettung.Flach && fo != Unfallfolge.Tot;
+            if (begraben && !offen) (fo, retter) = Grabe(a.Leute[i], l.Lage, fo, helfer, a.Wurf, ref minuten, verschlafen?.Contains(i) != true);
+            a.Neu(i, new Unfall(Unfallursache.Lawine, fo, 0, false, nach, Lage: l.Lage, Retter: retter, Offen: begraben && offen, Schlaeft: verschlafen?.Contains(i) == true)); if (begraben && offen) a.Liegt[i] = true;
         }
         a.Dazu += minuten / 60; a.Stopp(nach, f);
+    }
+
+    /// <summary>Ist es an, bleiben Verschüttete liegen, bis die Tour sagt, wer gräbt. Sonst gräbt jeder sofort, der kann.</summary>
+    public bool GrabenOffen { get; set; }
+    /// <summary>Einen ausgraben (P72): die Helfer suchen ihn und graben, und jede Minute davor zählt.</summary>
+    /// <param name="minuten">So lange liegt er schon, wenn sie bei ihm anfangen. Danach steht hier, wann sie mit ihm fertig sind.</param>
+    public (Unfallfolge Folge, int? Retter) Grabe(Geher wer, Verschuettung lage, Unfallfolge folge, IReadOnlyList<Geher> helfer, Zufall wurf, ref double minuten, bool wach = true)
+    {
+        var l = helfer as List<Geher> ?? helfer.ToList(); string? geraet = l.Count > 0 ? Treffer.Suchgeraet(wer, l, wurf) : null; int? retter = null;
+        if (wurf.Random() >= Treffer.Ueberlebt(lage, l.Count, geraet, minuten, wach)) folge = Unfallfolge.Tot;
+        if (l.Count > 0) { minuten += Gefahren.R.Graben(geraet, l.Count, lage == Verschuettung.Tief); retter = l.MaxBy(h => h.Koennen(Faehigkeit.Ueberleben))!.Wer.Nummer; } return (folge, retter);
     }
 
     /// <summary>Jemand hat eine Lawine losgetreten. Wer darunter ist, den trifft sie auch (P116).</summary>
@@ -381,6 +388,13 @@ public sealed partial class Unterwegs
         else f = Unfallfolge.Heil;
         a.Neu(i, new Unfall(Unfallursache.Sturz, f, ab ? Math.Max(100, meter) : meter * a.Wurf.Random(), !ab, nach));
         return ab;
+    }
+
+    /// <summary>Sie standen ohne Seil in der Wand, bis die Kraft zu Ende war (RETTUNG Punkt 2).</summary>
+    public Ergebnis KannNichtMehr(IReadOnlyList<Geher> leute, Stelle st, int feld, double ueberBoden, DateOnly tag, double uhr, Zufall wurf)
+    {
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var a = new Lauf(leute, tag, uhr, wurf); for (int i = 0; i < leute.Count; i++) if (!a.Tot[i]) { bool ab = Faellt(a, i, Sicherung.FaelltOhneSeil(leute[i], st, feld, ueberBoden, tag, uhr), Math.Min(100, ueberBoden), 0); a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.KraftZuEnde, Halt = ab ? Sturzhalt.OhneSeil : Sturzhalt.Gehalten }; }
+        a.Stopp(0, feld); return Fertig(a, new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, 0, 0) }, LaengeM = 0, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }, new Vorgehen(), 0, Ausgang.Unfall, null, null, null, 0, Stueckart.Warten);
     }
 
     // ---- Abseilen und Warten ------------------------------------------------------------------------------------------------------------------

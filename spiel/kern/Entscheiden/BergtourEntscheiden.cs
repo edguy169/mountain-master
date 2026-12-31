@@ -233,6 +233,9 @@ public sealed partial class Bergtour
         {
             double rest = GipfelStunden - (jetzt - oben).TotalHours; foreach (double h in new[] { KurzStunden, rest }) if (h > .05 && h <= rest + .01 && b.Wahlen.All(w => w.Was != Was.Bleiben || Math.Abs(w.Stunden - h) > .05)) { var nachher = b.Je[gleich].Select(m => m with { Art = Was.Bleiben, Stunden = m.Stunden + h, Schritt = h }).ToArray(); b.Wahlen.Add(new Wahl(Was.Bleiben, Technik.Ueblich, h)); b.Je.Add(nachher); }
         }
+        // Ohne Seil kann man in der Wand nicht stundenlang rasten oder schlafen (RETTUNG Punkt 2)
+        if (Rettung is not null && b.Wahlen.Any(w => w.Was is Was.Biwak or Was.Warten or Was.Pause) && Stehzeit(g) is { } steht) for (int i = b.Wahlen.Count - 1; i >= 0; i--) if (b.Wahlen[i].Was is Was.Biwak or Was.Warten or Was.Pause && b.Wahlen[i].Stunden > steht) { b.Wahlen.RemoveAt(i); b.Je.RemoveAt(i); }
+        if (b.Wahlen.Count == 0) b.Haengt = leute[0];
         // Ist der eigene Kletterer in Panik, gibt es kein Weiter nach oben, nur festhalten oder absteigen (P129)
         if (!g.Abwaerts && leute.FirstOrDefault(l => l.Spieler) is { } ich && FragtSpieler(leute) && ich.Gemuet.InPanik(jetzt) != Stufe.Keine)
         {
@@ -277,8 +280,17 @@ public sealed partial class Bergtour
         if (FragtSpieler(leute)) V.Vergiss();          // was der Spieler zu sehen bekommt, hängt nicht daran, wer vorher schon gefragt hat, sonst stünde nach dem Laden etwas anderes da
         var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (Regie?.Entscheidet(g, lage, b.Wahlen.Select(w => w.Was).ToArray()) is int wie) { if (wie < 0) RegieHinueber(g); else Fuehre(g, b, wie); return; }
+        // Sie sitzen fest und wagen es jetzt trotzdem (RETTUNG Punkt 2)
+        if (g.Not is { Wagt: { } wagt } wn)
+        {
+            wn.Wagt = null; int nimm = -1; for (int i = 0; i < b.Wahlen.Count; i++) if ((b.Wahlen[i].Was is Was.Weiter or Was.Schnell or Was.Haken && !g.Abwaerts ? wagt != 0 : b.Wahlen[i].Was is Was.Umkehren or Was.Abstieg or Was.Schnell && wagt != 1) && (nimm < 0 || b.Je[i].Max(m => m.Chance) < b.Je[nimm].Max(m => m.Chance))) nimm = i;
+            if (nimm < 0) { wn.Probiert = false; Ruhe(g, wn.StehtBis is { } sb ? Math.Max(1 / 60.0, (sb - g.Jetzt).TotalHours / 4) : 1, false); return; }
+            if (b.Wahlen[nimm].Was == Was.Umkehren) { int vorher = g.Stelle; Fuehre(g, b, nimm); wn.Stelle = g.Stelle; Gehe(g, g.Lebende.ToList()); } else Fuehre(g, b, nimm); return;
+        }
         if (b.Haengt is { } fest) { Hilfe(g, fest, Kern.Notfall.Notart.Haengt); return; }
         // Führt nichts mehr weiter, ohne dass sie fast sicher abstürzen, bleiben sie sitzen und rufen Hilfe (EICHEN-B). Der Spieler entscheidet das selbst
+        bool sitzt = Rettung is not null && b.Je.Count > 0 && b.Je.All(w => w.Any(m => m.Chance >= E.R.SitztFestAb));
+        if (sitzt && FragtSpieler(leute)) { var hier = V.Bleiben(leute, g.Feld, g.Jetzt, 1); b.Wahlen.Add(new Wahl(Was.Rufen, Technik.Ueblich, 0)); b.Je.Add(leute.Select((_, i) => new Moeglichkeit(Was.Rufen) { ZumZiel = false, Chance = hier[i], Wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)), Rueckweg = 9 }).ToArray()); }
         if (Rettung is not null && !FragtSpieler(leute) && b.Je.Count > 0 && b.Je.All(w => w.Any(m => m.Chance >= E.R.SitztFestAb)))
         {
             // Kommt aber niemand zu ihnen (keiner weiß es, oder keine Rettung kann hinauf) und geht der Vorrat aus, dann steigen sie trotzdem ab, so gefährlich es auch ist.
@@ -435,7 +447,7 @@ public sealed partial class Bergtour
         // Ein Zelt ist für zwei (P69), dabei haben sie so viele, wie alle zusammen brauchen. Reicht das nach dem Trennen nicht für beide, bleibt es bei dem, der Hilfe braucht, sonst beim größeren Teil
         int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; static int Zelte(int wieViele) => (wieViele + 1) / 2;
         bool fuerBeide = Zelte(gehen) + Zelte(bleiben) <= Zelte(lebend), nimmtZelt = g.Zelt && (fuerBeide || g.Not is null && gehen > bleiben); if (g.Zelt && nimmtZelt && !fuerBeide) g.ZeltDabei = false;
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
         if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         foreach (var p in g.Nachtplan) n.Nachtplan[p.Key] = p.Value; n.Hinuntergegangen = g.Hinuntergegangen;
@@ -485,6 +497,8 @@ public sealed partial class Bergtour
                 Arbeiten(g, leute, w.Stunden, Um(g.Feld, g.Jetzt)); Vor(g, w.Stunden); g.Mehrarbeit = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.GefragtAn = -1; break;
             case Was.HierSchlafen:
                 g.BleibtOben = true; g.Stand = Gruppenstand.AmZiel; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(g.Feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); break;
+            case Was.Rufen:
+                BeginneNot(g, leute.FirstOrDefault(l => l.Spieler) ?? leute[0], Kern.Notfall.Notart.SitzenFest); g.Not!.Tat = Kern.Notfall.Nothandlung.Signale; g.Not.Wieder = g.Jetzt.AddHours(Opferschritt(g, g.Not)); break;
             case Was.Bleiben:
                 Ruhe(g, w.Stunden, false); g.NeuEntscheiden = true; g.Anlass = g.ObenUm is { } da && (g.Jetzt - da).TotalHours < GipfelStunden - .05 ? Lagenart.Gipfel : Lagenart.Abstieg; g.GefragtAn = -1; break;
             case Was.Warten or Was.Biwak or Was.Pause:

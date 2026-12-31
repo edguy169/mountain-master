@@ -69,7 +69,7 @@ public sealed class Formate
     /// <summary>Mon</summary>
     public string Wochentag(DateOnly t) => T(TageKurz[(int)Echt(t).DayOfWeek]);
 
-    private static readonly string[] Sturzgruende = { "", "szene.sturz_zu_schwer", "szene.sturz_griff", "szene.sturz_gerutscht", "szene.sturz_getroffen", "szene.sturz_wechte", "szene.sturz_fixseil", "szene.sturz_abseilen", "szene.sturz_pendel", "szene.sturz_steigklemme", "szene.sturz_mitgerissen" };
+    private static readonly string[] Sturzgruende = { "", "szene.sturz_zu_schwer", "szene.sturz_griff", "szene.sturz_gerutscht", "szene.sturz_getroffen", "szene.sturz_wechte", "szene.sturz_fixseil", "szene.sturz_abseilen", "szene.sturz_pendel", "szene.sturz_steigklemme", "szene.sturz_mitgerissen", "szene.sturz_kleine_lawine", "szene.sturz_beben", "szene.sturz_kraft" };
     private static readonly string[] Sturzhalte = { "", "", "szene.halt_ohne_seil", "szene.halt_haken", "szene.halt_seil_riss", "szene.halt_nichts_dazwischen", "szene.halt_anker", "szene.halt_abseilstand" };
     /// <summary>Woran einer gestorben ist. Beim Absturz steht dabei, wann, wie hoch und wo (SPIELTEST-2, Punkt 36). Womit es anfing und was versagt hat, liefert die Rechnung.</summary>
     public string Todeshergang(Leiten.Tourvorfall x)

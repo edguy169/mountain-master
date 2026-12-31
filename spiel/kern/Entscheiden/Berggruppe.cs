@@ -71,6 +71,10 @@ public sealed class Berggruppe
 
     public DateTime Jetzt { get; internal set; }
     public DateTime Beginn { get; init; }
+    /// <summary>Wann sie wirklich losgegangen sind. Warten sie vorher auf Wetter, zählt das nicht mit, wenn man sie vermisst (RETTUNG Punkt 7).</summary>
+    public DateTime? LosUm { get; internal set; }
+    /// <summary>Haben sie jemandem gesagt, wohin sie gehen (RETTUNG Punkt 1)? Der Spieler entscheidet das vor dem Losgehen. Bleibt es leer, entscheiden sie nach ihrer Art.</summary>
+    public bool? Bescheid { get; set; }
     /// <summary>Eine Etappe von Lager zu Lager: Oben ist Schluss, sie gehen nicht gleich wieder hinunter.</summary>
     public bool NurHin { get; init; }
     /// <summary>Eine Etappe hinunter: Sie beginnt oben, und <see cref="Ab"/> ist der ganze Weg.</summary>
@@ -161,6 +165,8 @@ public sealed class Berggruppe
     public int Medizin { get; set; }
     /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
     public Kern.Notfall.Notlage? Not { get; internal set; }
+    /// <summary>Einem von ihnen ist gerade etwas passiert, und noch hat keiner etwas getan (RETTUNG Punkt 5).</summary>
+    public Unglueck? Unglueck { get; internal set; }
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>
     public Kern.Notfall.Suche? Suche { get; internal set; }
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
