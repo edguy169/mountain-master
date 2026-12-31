@@ -16,7 +16,7 @@ public static class SpielstandSeitenTests
         if (tour == 2) { s.Sende("ziel", "zeile_aendern", Pfeil("gebiet")); WaehleExpedition(s); }
         s.Sende("ziel", "weiter"); if (tour == 2) while (s.Werte("team")["leute"]!.AsArray().Count < 6) s.Sende("team", "gewuerfelt");
         s.Sende("team", "weiter");
-        string seite = s.Sende("packliste", "los")["seite"]!.GetValue<string>();
+        if (tour != 2) KleineSeitenTests.Gut(s); string seite = s.Sende("packliste", "los")["seite"]!.GetValue<string>();
         return tour == 0 && seite == "expedition" ? s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 0, ["knopf"] = 0 })["seite"]!.GetValue<string>() : seite;
     }
     internal static void WaehleExpedition(Spieler s) { for (int i = 0; i < 8 && Zeile(s, "stil") != "Camps and fixed ropes"; i++) s.Sende("ziel", "zeile_aendern", Pfeil("stil")); Ist.Gleich("Camps and fixed ropes", Zeile(s, "stil"), "eine Expedition mit eigenen Lagern"); }
@@ -294,7 +294,7 @@ public static class SpielstandSeitenTests
             s.Sende("ziel", "weiter"); while (s.Werte("team")["leute"]!.AsArray().Count < 6) s.Sende("team", "gewuerfelt");
             s.Sende("team", "weiter");
             Ist.Wahr(!File.Exists(s.Kern.SpielstandPfad!), "vor der Tour wird nichts von selbst gespeichert");
-            s.Sende("packliste", "los");
+            KleineSeitenTests.Gut(s); s.Sende("packliste", "los");
             void Gespeichert(string was)
             {
                 Ist.Wahr(File.Exists(s.Kern.SpielstandPfad!), was + " ist gespeichert");
@@ -410,7 +410,7 @@ public static class SpielstandSeitenTests
                 Ist.Gleich("rueckfrage", s.Sende("menue", "speichern")["seite"]!.GetValue<string>(), "auch Speichern fragt");
                 s.Sende("rueckfrage", "schliessen");
                 Ist.Gleich(erste, Datei(ordner).ToJsonString(), "das Kreuz heißt nein");
-                s.Sende("packliste", "los");
+                KleineSeitenTests.Gut(s); s.Sende("packliste", "los");
                 Ist.Gleich("expedition", s.Sende("rueckfrage", "antwort", Nr(0))["seite"]!.GetValue<string>(), "bestätigt, los geht es");
                 Ist.Wahr(erste != Datei(ordner).ToJsonString(), "und die neue Tour ist gleich gespeichert");
                 s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" });
