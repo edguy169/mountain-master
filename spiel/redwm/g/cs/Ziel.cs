@@ -330,6 +330,70 @@ public static partial class Red
                     int vorher = k.Geld.Konto(w); k.Verteiler.Schritt(() => k.Geld.BezahleRettung(new[] { w }, t.Ziel, 5000)); Ohne(k);
                     Console.WriteLine($"    Versichert mit Stelle 1 und nicht allein: {ok}. Geht allein: {t.Leute.Count == 1}. Unterwegs: {k.Fahrten.Laufende(w) is not null}. Rettung 5000 M, vom Konto weg: {vorher - k.Geld.Konto(w)} M");
                 }
+                else if (fall == "vorgaben")
+                {
+                    var asm = typeof(Spielkern).Assembly; var typen = asm.GetTypes();
+                    foreach (var i in typen.Where(t => t.IsInterface && t.Namespace?.Contains("Karriere") == true).OrderBy(t => t.Name))
+                    {
+                        var mit = i.GetMethods().Where(m => !m.IsAbstract && !m.IsStatic).ToArray(); if (mit.Length == 0) continue;
+                        foreach (var c in typen.Where(t => !t.IsAbstract && t.IsClass && i.IsAssignableFrom(t)))
+                        {
+                            var map = c.GetInterfaceMap(i);
+                            foreach (var m in mit) { int n = Array.IndexOf(map.InterfaceMethods, m); if (n < 0) continue; Console.WriteLine($"VORGABE\t{i.Name}.{m.Name}({m.GetParameters().Length})\t{c.FullName}\t{(map.TargetMethods[n].DeclaringType == i ? "bleibt Vorgabe" : "eigen")}"); }
+                        }
+                    }
+                }
+                else if (fall == "virtuell")
+                {
+                    var typen = typeof(Spielkern).Assembly.GetTypes().Where(t => t.Namespace?.Contains(".Tests") != true).ToArray();
+                    foreach (var b in typen.Where(t => t.Namespace?.EndsWith("Platzhalter") == true && !t.IsInterface))
+                    {
+                        var kinder = typen.Where(t => t.IsSubclassOf(b) && !t.IsAbstract).ToArray();
+                        foreach (var m in b.GetMethods(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.DeclaredOnly).Where(m => m.IsVirtual && !m.IsFinal))
+                        {
+                            bool ueber = kinder.Any(k => k.GetMethods(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic).Any(n => n.GetBaseDefinition() == m.GetBaseDefinition() && n.DeclaringType != b));
+                            Console.WriteLine($"VIRT\t{b.Name}.{m.Name}\t{string.Join(",", kinder.Select(k => k.Name))}\t{(ueber ? "ueberschrieben" : "bleibt")}");
+                        }
+                    }
+                }
+                else if (fall == "startnamen")
+                {
+                    var w = Weltprobe.Neu(1000, 1); var leutenamen = w.Bestand.Alle.Select(x => x.Name).ToHashSet();
+                    foreach (var e in w.Regeln.Daten["expeditionen_zum_start"].GetProperty("expeditionen").EnumerateArray())
+                    {
+                        string name = e.GetProperty("ziele")[0].GetString()!; var b = w.Regeln.Berge.Alle.FirstOrDefault(x => x.Name == name);
+                        var fehlen = e.GetProperty("figuren").EnumerateArray().Select(x => x.GetString()!).Where(x => !leutenamen.Contains(x)).ToList();
+                        if (e.GetProperty("leiter").GetString() is { } le && !leutenamen.Contains(le)) fehlen.Add("Leiter " + le);
+                        string route = e.TryGetProperty("route", out var r) && r.ValueKind == System.Text.Json.JsonValueKind.String ? r.GetString()! : "";
+                        bool passt = route.Length == 0 || b is not null && w.Fern.Routen(b.Id).Any(x => x.Name.Contains(route, StringComparison.OrdinalIgnoreCase));
+                        Console.WriteLine($"START\t{name}\t{(b is null ? "Berg fehlt" : "Berg da")}\t{string.Join(",", fehlen)}\t{route}\t{(passt ? "" : "Route fehlt: " + string.Join(" | ", w.Fern.Routen(b!.Id).Select(x => x.Name).Where(x => x.Length > 0).Take(8)))}");
+                    }
+                    foreach (var f in w.Fahrten.Alle.Where(f => w.Leute.Startexpedition(f.Nr) is not null))
+                    {
+                        var st = w.Leute.Startexpedition(f.Nr)!; var rr = w.Fern.Routen(f.Ziel).FirstOrDefault(x => x.Id == f.Route);
+                        Console.WriteLine($"FAHRT\t{st.Nummer}\t{w.Regeln.Berge[f.Ziel].Name}\t{st.Team}\t'{f.Route}'\t{rr?.Name}\tbekannt={rr?.Bekannt}\t{f.Stand}\t{string.Join(",", f.Leute.Take(4).Select(x => w.Bestand[x].Name))}");
+                    }
+                    foreach (var zz in w.Regeln.Daten["planung"].GetProperty("ziele").EnumerateObject().Select(x => x.Value).Where(x => x.ValueKind == System.Text.Json.JsonValueKind.Object))
+                    {
+                        if (!zz.TryGetProperty("wand", out var wd) || !zz.TryGetProperty("berge", out var bg)) continue; var teile = wd.GetString()!.Split('|');
+                        foreach (var id in bg.EnumerateArray().Select(x => x.GetString()!))
+                        {
+                            var rs = w.Fern.Routen(id).ToArray(); bool da = rs.Any(r => r.Bekannt && teile.Any(t => r.Id.Contains(t, StringComparison.Ordinal)));
+                            if (!da) Console.WriteLine($"WAND\t{wd.GetString()}\t{id}\t{string.Join(" ", rs.Where(r => r.Bekannt).Select(r => r.Id))}");
+                        }
+                    }
+                    foreach (var l in w.Regeln.Daten["lebenstraum_1963"].GetProperty("leute").EnumerateArray())
+                    {
+                        var bg = l.GetProperty("berg"); if (bg.ValueKind != System.Text.Json.JsonValueKind.String) continue; string n = bg.GetString()!.Split(',')[0];
+                        if (!w.Regeln.Berge.Alle.Any(x => x.Name == n)) Console.WriteLine($"TRAUM\t{l.GetProperty("name").GetString()}\t{bg.GetString()}");
+                        if (!leutenamen.Contains(l.GetProperty("name").GetString()!)) Console.WriteLine($"TRAUMNAME\t{l.GetProperty("name").GetString()}");
+                    }
+                }
+                else if (fall == "heimat")
+                {
+                    var w = Weltprobe.Neu(1000, 1);
+                    foreach (var g in w.Bestand.Alle.GroupBy(x => x.Kletterer.Heimat)) Console.WriteLine($"HEIM\t{g.Key}\t{g.Count()}\t{g.First().Name}");
+                }
                 else if (fall == "horten")
                 {
                     Ohne(k); int w = Einer(k, false); k.Geld.Bekomme(w, 3000000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[w].Kletterer.Koennen[i] = 9; foreach (var alt in k.Fahrten.Von(w).ToArray()) k.Fahrten.Heraus(alt, w, Ausfallgrund.Abgesagt);

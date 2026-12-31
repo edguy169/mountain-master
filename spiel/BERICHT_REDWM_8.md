@@ -1,6 +1,6 @@
 # Prüfer 8 (Worte und Zahlen), World Mode, Kern
 
-**Zwischenstand. Noch nicht abgegeben.** Listen 1 bis 4 sind durch, Liste 5 ist offen.
+**Zwischenstand. Noch nicht abgegeben.** Alle fünf Listen sind durch, die Zusammenfassung oben fehlt noch.
 
 Stand des Programms: Zweig redwm, 8dc079f0.
 
@@ -231,6 +231,15 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** Die Angaben werden nicht gespeichert, nur dass es eine Versicherung gibt. Das Zeichen „geschwindelt“ beim Bezahlen der Rettung setzt niemand (`ZeitthemaBerg`, `GeldKredit.BezahleRettung`).
 - **Wo noch (nur im Programm gesehen):** auch Winter und Höhe der Stelle. Beim Abschließen wird „ohne Seil“ nicht mitgegeben, obwohl allein ohne Seil niemand versichern soll.
 
+### F33 · Art 27, 5 · Schwere B · Sechs Expeditionen von 1963 gehen eine ganz andere Route
+
+- **Der Spieler erlebt:** Die Deutschen unter Karl Hellerkamm, die laut Spiel und Konzept die Rupalflanke am Nanga Parbat erkunden, stehen im Spiel auf dem Normalweg von 1953. Ebenso am Denali die zwei Teams der Wickersham Wall (Überschreitung), am Mount Foraker (Westgrat von 1934 statt Südostgrat), an der Siula Grande (Nordgrat statt Ostwand) und am Engels Peak (Südwandrinne statt Südostgrat). Gemeldet wird nichts.
+- **Nachstellen:** `baue.py`, dann `... red ziel --faelle startnamen`. Zeilen `START` mit "Route fehlt" (6) und die zugehörigen Zeilen `FAHRT`.
+- **Erwartet:** die Route aus `expeditionen_zum_start.json` und dem Konzept.
+- **Bekommen:** eine andere, bekannte Route desselben Bergs.
+- **Ursache:** `LeuteExpeditionen.cs:70` sucht eine Route, deren Name das Wort aus den Daten enthält. Gibt es keine, wird es still leer, und die Planung wählt später selbst.
+- **Wo noch:** Nur diese Stelle sucht so. Geprüft: alle 20 Startfahrten finden Berg, Leiter und Leute; die Lebensträume mit fester Wand finden ihre Wand.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.
@@ -244,6 +253,8 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **V6:** Beim Umschreiben vor Ort werden die Wartetage des Amts ausgerechnet, aber nirgends benutzt. Das Team zieht offenbar sofort weiter (nur im Programmtext gesehen).
 - **V7 · Art 26, 11 (Schwere C):** Ein Kommentar sagt, solange es keine eigenen Nachrichten gibt, wisse die Gegend von jeder Tour (`Beziehungen/Kennen.cs`). Die Nachrichten sind gebaut, das Programm verbreitet trotzdem alles. Ob das so bleiben soll, steht nirgends.
 - **V8 · Art 26 (Schwere C):** Zwei Werte in `privatleben_karriere.json` (zusammen weg bis Ziel 1 Tag, erkundigt sich bei Neuigkeit 1000) liest niemand. Was sie bewirken sollen, steht nicht im Konzept.
+- **V9 · Art 5 (Schwere C):** Ist im Spielstand ein gespeichertes Stück einer fernen Gegend beschädigt, wird es still weggelassen (`Ferngegend.cs:22`). Neue Routen oder Seile wären dann ohne Meldung weg.
+- **V10 · Art 5 (Schwere C):** Lässt sich eine Kartendatei nicht lesen, merkt sich das Programm den Fehler, zeigt ihn aber nirgends (`Blattregal.cs:30`). Die Berge darauf verhalten sich wie Berge ohne Karte.
 
 ## Liste 1: Meldungen
 
@@ -278,6 +289,19 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Bergnamen:** 125 von 125 verglichen, 18 ohne Berg (F23, F24).
 - **Kommentare:** 937 von 937 gelesen (828 sagen, was gilt, 109, was aus oder noch nicht da ist). Bei rund 45 mit klar prüfbarer Regel im Programm nachgesehen, daraus F31 und F32. Die übrigen beschreiben Aufbau und Zweck und sind nur gelesen, nicht ausgeführt.
 - **Hält:** ein Platz je Leiter und Berg (`horten`), Zelt für Aussteiger erst ab 3 Punkten, Träger im Krieg doppelt, Geschwister und Zwillinge bei 75, niemand stirbt unter 40 an Altersschwäche.
+
+## Liste 5: Fehlerwege
+
+`liste5.py` findet jede Stelle unter `spiel/kern/Karriere`, die einen Fehler auffängt oder Fehlendes ersetzt. `liste5_urteil.py` schreibt das Ergebnis je Zeile nach `liste5_ergebnis.tsv`.
+
+- **Gelesen:** 1.391 von 1.391 Zeilen. 5 fangen Fehler auf, die übrigen ersetzen Fehlendes, brechen still ab oder haben einen letzten Fall.
+- **Zusätzlich im laufenden Programm geprüft:**
+  - 315 Vorgaben in den Anschlüssen (`vorgaben`): jede wird von einem echten Teil ersetzt.
+  - 93 Vormerkungen und 36 Fragearten (Textsuche): jede hat einen Empfänger.
+  - 35 Länder von Leuten: alle haben eigene Lohn-, Urlaubs- und Marktwerte.
+  - 167 Heimatorte (`heimat`): alle bekannt.
+  - 20 Startfahrten (`startnamen`): F33.
+- **Ergebnis:** 1 Fund (F33), 2 Verdacht (V9, V10). Die meisten Zeilen sind nur gelesen, nicht einzeln ausgeführt. "Gelesen" heißt: nichts Auffälliges im Code.
 
 ## Entscheidungen, die ich brauche
 
