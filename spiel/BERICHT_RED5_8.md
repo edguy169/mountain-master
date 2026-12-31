@@ -23,7 +23,7 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 15. „Du wachst auf“ kann mitten im Klettern kommen.
 16. Im Abenteuer ist vom Schlitten die Rede, obwohl alles getragen wird.
 17. Nach einem Überfall heißt es „die drei netten Männer von gestern Abend“, die man nie getroffen hat.
-18. Seile am Berg altern je Monat statt je Woche und halten dadurch viel zu lange. Das ist der schwerste Fund bisher.
+18. Seile am Berg altern je Monat statt je Woche und halten dadurch viel zu lange. Neben Nummer 30 der schwerste Fund.
 19. Im Alpinstil kann man keine Hochträger mitnehmen, obwohl bis zu zwei vorgesehen sind.
 20. Wer frei klettert, darf sich trotzdem immer an einem Haken hochziehen.
 21. Schäden an den Seilen findet die Expedition immer. Das vorgesehene Übersehen fehlt.
