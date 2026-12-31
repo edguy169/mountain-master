@@ -1,6 +1,6 @@
 # RED5, Prüfer 2 (Schalter), Arten 5, 18, 19, 26 und 32
 
-Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Schlussbericht. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
@@ -10,6 +10,9 @@ Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 4. Gruppen ohne Chef planen nie gemeinsam.
 5. Bei wenig Essen kehrt deine Gruppe von selbst um, obwohl im Programm steht, dass du das entscheidest.
 6. Was im Basislager nicht geht, ist einfach weg. Die fertigen Begründungen sieht nie jemand.
+7. Man soll vor der Tour festlegen, wann man die Sauerstoffflasche nimmt. Diese Wahl gibt es im Spiel nicht.
+8. Zu den vielen Annahmen im Programm steht nirgends, ob du sie bestätigt hast.
+9. Die Wahlen vor Abenteuer, Bergtour und Expedition, die ich umstellen konnte, ändern wirklich etwas. Auffällig: Mit 8 oder mehr Trägern kommt in der Expedition fast niemand mehr hinauf (noch nicht geklärt).
 
 ## Funde
 
@@ -97,6 +100,20 @@ Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 
 **Vorschlag.** Alle Wahlen zeigen, die nicht möglichen grau mit dem vorhandenen Satz.
 
+### F8 (Art 26, Schwere B) Der Plan für die Sauerstoffflasche lässt sich nicht wählen
+
+**Was der Spieler erlebt.** Er kann vor der Tour nicht festlegen, ob seine Figur die Flasche nie, im Notfall, am Gipfeltag oder ab einer Höhe nimmt.
+
+**Erwartet.** Konzept Zeile 15383: „Jeder legt vor der Tour fest“, wann er die Flasche nimmt.
+
+**Nachstellen.** `grep -rn "Flaschenplan" spiel/kern spiel/fenster`: Außer beim Laden eines Spielstands (BergtourSpeicher.cs:40) setzt keine Stelle den Plan. Er steht immer auf „Nie“.
+
+**Ursache.** Entscheiden/Bergtour.cs:87 und :163 lesen den Plan, niemand schreibt ihn.
+
+**Wo noch.** Die beiden Regeln „am Gipfeltag“ und „ab Höhe“ sind damit im Spiel nie an der Reihe. Die Wahl der Flasche mitten in der Tour (BergtourEntscheiden.cs:192) ist davon getrennt, ihre Häufigkeit ist nicht gemessen. Die Expedition hat ihre eigene Wahl mit oder ohne Flaschen, die wirkt.
+
+**Vorschlag.** Die Wahl beim Packen anbieten.
+
 ### F7 (Art 26, Schwere C) Die Seite eines Grenzbergs wählt nie die Rettung
 
 **Nachstellen.** `LandDerSeite` (Notfall/SpielkernNotfall.cs:25) wird nur beim Laden gesetzt. Der Ersatz in Notfall/Notfallregeln.cs:95 griff 9.855 von 9.855 mal. Damit gilt an jedem Grenzberg das erste Land der Karte.
@@ -104,6 +121,18 @@ Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 **Wo noch.** Die Träger bekommen die Seite (SpielwerteExpedition.cs), die Rettung nicht. Wie sehr sich die Rettung je Seite unterscheidet, ist nicht gemessen.
 
 **Vorschlag.** Beim Wählen der Route die Seite mitgeben.
+
+### F9 (Art 19, Schwere C) Zu den Annahmen im Programm ist keine Entscheidung vermerkt
+
+**Was der Spieler erlebt.** Nichts Unmittelbares. Er kann aber nicht sehen, welche Regeln er bestätigt hat und welche nur vorläufig gelten.
+
+**Erwartet.** Protokoll, Art 19: Liste aller Annahmen und Schalter mit Stand und Entscheidung.
+
+**Nachstellen.** `grep -rn "ANNAHME" spiel/kern --include=*.cs` ohne Karriere und Kindheit. 250 Zeilen (Liste in spiel/red5/b/annahmen.tsv), dazu Annahmen in neun Datendateien. Im Konzepttext kommt das Wort „Annahme“ nicht vor, eine Datei mit Entscheidungen dazu habe ich im Zweig nicht gefunden.
+
+**Wo noch.** Alle 250 Zeilen.
+
+**Vorschlag.** Eine Liste mit drei Spalten (Annahme, gilt, noch offen) und dir nur die vorlegen, die das Spielgefühl ändern.
 
 ## Messungen
 
@@ -114,6 +143,49 @@ Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 Kein Fund: Der Anmarsch (Leiten/Marsch.cs, 110 Zeilen, nie gelaufen) ist laut Konzept nicht Teil des Prototyps.
 
 Grenze dieser Messung: Die Testspiele klicken zufällig. „Nie gelaufen“ allein ist kein Beweis, darum steht bei jedem Fund zusätzlich der fehlende Aufruf.
+
+### Jede Wahl mit Gegenlauf (Art 26)
+
+Immer dieselben Leute und dieselbe Saat, nur eine Wahl umgestellt. „Anders“ heißt, der Verlauf ist nicht mehr gleich.
+
+**Abenteuer** (`SPIELER=1 Gleich.dll wahlen 10`, 20 Ziele, 200 Läufe je Wahl, Grundlauf 671 am Ziel, 1 Toter)
+
+| Wahl | anders | am Ziel | Tote |
+|---|---|---|---|
+| ohne Funk | 118 | 681 | 35 |
+| ohne Schlitten | 120 | 595 | 1 |
+| ohne Kamele | 60 | 463 | 1 |
+| halbes Essen | 178 | 557 | 7 |
+| ohne Nachschub | 50 | 630 | 2 |
+| Wasser: Umweg | 75 | 688 | 0 |
+| Wasser: hindurch | 3 | 671 | 1 |
+| ein anderer führt (alle gleich stark) | 4 | 679 | 1 |
+
+Ohne Spielerfigur ändert die Wasserwahl nichts (0 von 200). Das passt, sie ist eine Vorgabe für die eigene Gruppe.
+
+**Bergtour** (`Gleich.dll tourwahlen 60`, 4 Touren, 240 Läufe je Wahl, zu zweit, mit Spielerfigur)
+
+| Wahl | anders |
+|---|---|
+| nichts (Gegenprobe) | 0 |
+| zwei Stunden später los | 231 |
+| halbes Essen | 166 |
+| Säcke nachziehen anders | 164 |
+| frei klettern anders | 120 |
+| Zelt anders | 62 |
+| selbst entscheiden statt überspringen | 173 (dazu Bericht 4, F10) |
+| Flasche am Gipfeltag | 0 (in diesen Touren hat niemand eine Flasche dabei, kein Beweis) |
+
+**Expedition** (`Gleich.dll expwahlen 20`, Everest, 8 Kletterer, 20 Läufe je Wahl)
+
+| Wahl | anders | Leute oben |
+|---|---|---|
+| 1980, Spieler leitet, ohne statt mit Flaschen | 20 | 8 statt 32 |
+| 1963, 2, 4, 6, 8, 12, 20 statt 0 Träger | je 20 | 21, 24, 21, 2, 0, 4 statt 0 |
+
+1963 ohne Spieler als Leiter wird auch bei „ohne Flaschen“ mit Flaschen geplant (P195, so gewollt).
+
+**Verdacht, Ursache offen.** Mehr Träger helfen nur bis etwa 6. Mit 8 Trägern enden 15 von 20 Läufen mit „Zeit reicht nicht“, mit 12 kommt niemand hinauf (`TRAEGER=0,2,4,6,8,12,20 Gleich.dll expwahlen 20`). Ob das am Spiel liegt oder an meinem Aufbau (feste Vorgaben für Tage und Anmarsch), ist nicht geklärt.
 
 ### Ersatzwerte und Fänge (Art 5)
 
@@ -155,18 +227,22 @@ Still wären, falls sie je auslösen: eine kaputte Abenteuerkarte fehlt ohne Mel
 | 9 Gründe, warum ein Kletterversuch nicht geht | nein, F6 |
 | Heimgehen (5 Gründe), Melden für den Gipfel (4 Gründe) | nie, F2 |
 
-Ob eine Abstufung besser wäre als ein Verbot, ist noch nicht je Fall mit Läufen knapp davor und dahinter geprüft.
+Ob eine Abstufung besser wäre als ein Verbot, ist nicht je Fall mit Läufen knapp davor und dahinter gemessen. Die Lageraufträge haben feste Grenzen (ExpeditionLager.cs:143, `KannHeute`). Ein Wartezustand, der wie eine Sperre wirkt, steht in Bericht 4, F8.
+
+### Widersprüche im Konzept (Art 32)
+
+Fünf Themen mit allen gefundenen Stellen gegeneinander gehalten: Umkehrzeit (Zeilen 3346, 4389, 4423 bis 4468, 14889, 19137), volle Hütte (18749), Engstelle (10472, 15204 bis 15207), „Was nicht geht, sagt warum“ (20928), der Spieler entscheidet (2369, 4423). Zwischen zwei Konzeptstellen habe ich dabei keinen Widerspruch gefunden. Das ist eine Stichprobe, nicht das ganze Konzept. Wo das Programm dem Konzept widerspricht, steht in Bericht 4.
 
 ## Stand je Art
 
 | Art | Versucht | Gefunden |
 |---|---|---|
 | 5 Stilles Ausweichen | 1.272 Stellen in 1.316 Spielen gezählt | kein Fang löst aus, ein Ersatz verdeckt eine fehlende Angabe (F7) |
-| 18 Harte Sperre | Ablehnungsgründe im Kern durchgesehen | F6 |
-| 19 Versteckt eingeschaltet | 7 Schalter, 250 Annahmen aufgelistet, die mit Vorbehalt zum Spieler gelesen | F5, sonst noch offen |
-| 26 Nie angeschlossen | Zeilenmessung über 1.316 Spiele, Aufrufer gesucht | F1, F2, F3, F4, F7 |
-| 32 Zwei Regeln widersprechen sich | noch offen | noch offen |
+| 18 Harte Sperre | Ablehnungsgründe im Kern durchgesehen, Grenzen nicht einzeln vermessen | F6 |
+| 19 Versteckt eingeschaltet | 7 Schalter, 250 Annahmen aufgelistet, die mit Vorbehalt zum Spieler gelesen | F5, F9 |
+| 26 Nie angeschlossen | Zeilenmessung über 1.316 Spiele, Aufrufer gesucht, Gegenläufe: 9 Wahlen Abenteuer (je 200), 8 Bergtour (je 240), 2 Expedition (je 20) | F1, F2, F3, F4, F7, F8, Verdacht Träger |
+| 32 Zwei Regeln widersprechen sich | 5 Themen im Konzept verglichen | im Konzept keiner, gegen das Programm siehe Bericht 4 |
 
 ## Nicht geprüft
 
-Bisher nicht: die übrigen Annahmen einzeln gegen das Verhalten, Art 32, die Frage „besser Abstufung“, jede Wahl aus dem Konzept mit Gegenlauf.
+Die 250 Annahmen nicht einzeln gegen das Verhalten. Nicht jede Wahl aus dem Konzept mit Gegenlauf, vor allem nicht die Lageraufträge, die Ausrüstung im Einzelnen, die Antworten auf Fragen unterwegs und die Wahl der Route. Grenzen der Ablehnungen nicht knapp davor und dahinter. Art 32 nur an fünf Themen.

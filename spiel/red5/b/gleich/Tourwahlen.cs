@@ -74,3 +74,23 @@ public static class WeiseSpur
         Console.WriteLine("--- selbst"); int j = i == 0 ? 0 : Array.IndexOf(roh, y[i - 1]); foreach (var z in roh.Skip(Math.Max(0, j - 3)).Take(18)) Console.WriteLine(z);
     }
 }
+
+// Punkt 1, Expedition: Flaschen und Träger einzeln umstellen
+public static class Expwahlen
+{
+    public static void Lauf(int zahl)
+    {
+        int platz = int.TryParse(Environment.GetEnvironmentVariable("PLATZ"), out var pl) ? pl : 1;
+        var traeger = (Environment.GetEnvironmentVariable("TRAEGER") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries).Select(int.Parse).ToArray();
+        var v = traeger.Length > 0 ? traeger.Select(x => (Name: $"{x} Träger", Traeger: x, Flaschen: true)).ToArray()
+            : new (string Name, int Traeger, bool Flaschen)[] { ("Grundlauf (4 Träger, Flaschen)", 4, true), ("ohne Flaschen", 4, false) };
+        var spuren = new string[v.Length, zahl]; var oben = new int[v.Length]; var tot = new int[v.Length]; var tage = new int[v.Length]; var da = new int[v.Length]; var staende = new SortedDictionary<string, int>[v.Length];
+        for (int i = 0; i < v.Length; i++)
+            for (int nr = 0; nr < zahl; nr++)
+            {
+                var e = ExpGleich.Eine(null, nr, 8, v[i].Traeger, 7, v[i].Flaschen, platz); if (e is null) continue;
+                spuren[i, nr] = e.Spur.Split('|')[1]; da[i]++; if (nr < 1) Console.WriteLine($"  {v[i].Name} {nr}: {e.Spur.Split('|')[0]} Stand {e.Stand} Leute {e.Leute} Tage {e.Tage} oben {e.ObenZahl}"); oben[i] += e.ObenZahl; tot[i] += e.Tote; tage[i] += e.Tage; (staende[i] ??= new()).TryGetValue(e.Stand, out var c); staende[i][e.Stand] = c + 1;
+            }
+        for (int i = 0; i < v.Length; i++) { int anders = 0; for (int nr = 0; nr < zahl; nr++) if (spuren[i, nr] != spuren[0, nr]) anders++; Console.WriteLine($"{v[i].Name}: {da[i]} Läufe, anders als Grundlauf {anders}, Leute oben {oben[i]}, Tote {tot[i]}, Tage {tage[i]}, Ende {string.Join(" ", staende[i].Select(x => x.Key + " " + x.Value))}"); }
+    }
+}

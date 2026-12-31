@@ -35,6 +35,7 @@ switch (args[0])
     case "wahlen": Wahlen.Lauf(int.Parse(args[1])); break;
     case "tourwahlen": Tourwahlen.Lauf(int.Parse(args[1])); break;
     case "weisen": Weisen.Lauf(int.Parse(args[1])); break;
+    case "expwahlen": Expwahlen.Lauf(int.Parse(args[1])); break;
     case "weisespur": WeiseSpur.Lauf(args[1], int.Parse(args[2])); break;
     case "abent": AbGleich.Lauf(int.Parse(args[1]), int.Parse(args[2]), args.Length > 3 ? args[3] : ""); break;
     case "exp": ExpGleich.Lauf(int.Parse(args[1]), int.Parse(args[2]), int.Parse(args[3])); break;
