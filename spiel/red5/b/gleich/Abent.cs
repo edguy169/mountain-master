@@ -1,0 +1,45 @@
+using MountainMaster.Kern;
+using MountainMaster.Kern.Abenteuer;
+using MountainMaster.Tests.Abenteuer;
+
+// Dasselbe Abenteuer mit derselben Saat: erste Figur einmal als Spieler (Antwort immer der Rat), einmal als anderer
+static class AbGleich
+{
+    public record Erg(int Am, int Tot, int Gerettet, int Tage, bool IchAm, bool IchTot, int Fragen, string Spur);
+    public static Erg Eine(Spielkern k, string ziel, int koennen, int nr, int leute, bool spieler)
+    {
+        var t = Abenteuerlauf.Starte(k, ziel, koennen, nr, null, leute, spieler); int fragen = 0, ich = t.Gruppen[0].Leute[0].Nummer; var spur = new List<string>();
+        while (!t.Fertig && t.TagNr < 3000) { if (t.Frage is { } f) { fragen++; t.Antworte(f.Rat); } else t.Tag(); if (t.Frage is null && t.Tage.Count > 0) { var g = t.Tage[^1]; spur.Add($"{t.TagNr}:{g.Tat}:{g.BisKm:0.0}"); } t.Ereignisse.Clear(); }
+        var alle = t.Gruppen.SelectMany(g => g.Leute).ToArray(); var m = alle.First(l => l.Nummer == ich);
+        var r = new Erg(t.AmZiel.Count, alle.Count(l => !l.Lebt), t.Gruppen.Where(g => g.Stand == Abenteuerstand.Gerettet).Sum(g => g.Lebende.Count()), t.TagNr, t.AmZiel.ContainsKey(ich), !m.Lebt, fragen, string.Join(" ", spur.Distinct()));
+        k.BeendeAbenteuer(); return r;
+    }
+    public static void Spur(string kurz, int koennen, int nr, int leute)
+    {
+        var e = new Erg[2]; for (int i = 0; i < 2; i++) { using var k = MountainMaster.Tests.KletterHilfe.Neu(7); e[i] = Eine(k, k.Abenteuerregeln.Alle.First(a => a.Kurz == kurz).Ziel, koennen, nr, leute, i == 1); }
+        var x = e[0].Spur.Split(' '); var y = e[1].Spur.Split(' '); int d = 0; while (d < Math.Min(x.Length, y.Length) && x[d] == y[d]) d++;
+        Console.WriteLine($"erster Unterschied ohne: {string.Join(" ", x.Skip(d).Take(4))} | mit: {string.Join(" ", y.Skip(d).Take(4))}\nohne: am Ziel {e[0].Am} tot {e[0].Tot} gerettet {e[0].Gerettet} Tage {e[0].Tage}\nmit: am Ziel {e[1].Am} tot {e[1].Tot} gerettet {e[1].Gerettet} Tage {e[1].Tage}");
+    }
+    public static void Lauf(int seeds, int leute, string nur)
+    {
+        int n = 0, anders = 0, fragen = 0, fehler = 0; var s = new int[2, 6];
+        using var k0 = MountainMaster.Tests.KletterHilfe.Neu(7); var ziele = k0.Abenteuerregeln.Alle.Where(a => a.Kurz.Contains(nur)).Select(a => (a.Ziel, a.Kurz)).ToArray();
+        foreach (var (ziel, kurz) in ziele)
+        {
+            int da = 0, d = 0; var z = new int[2, 3]; var beispiele = new List<int>();
+            foreach (int p in new[] { 5, 8 }) for (int nr = 0; nr < seeds; nr++)
+            {
+                try
+                {
+                    var e = new Erg[2]; for (int i = 0; i < 2; i++) { using var k = MountainMaster.Tests.KletterHilfe.Neu(7); e[i] = Eine(k, ziel, p, nr, leute, i == 1); }
+                    n++; da++; fragen += e[1].Fragen; if (e[0].Spur != e[1].Spur || e[0].Tot != e[1].Tot) { anders++; d++; if (beispiele.Count < 3) beispiele.Add(p * 1000 + nr); }
+                    for (int i = 0; i < 2; i++) { var x = e[i]; s[i, 0] += x.Am; s[i, 1] += x.Tot; s[i, 2] += x.Gerettet; s[i, 3] += x.Tage; s[i, 4] += x.IchAm ? 1 : 0; s[i, 5] += x.IchTot ? 1 : 0; z[i, 0] += x.Am; z[i, 1] += x.Tot; z[i, 2] += x.IchTot ? 1 : 0; }
+                }
+                catch (Exception ex) { fehler++; Console.WriteLine($"FEHLER {kurz} {p} {nr}: {ex.GetType().Name} {ex.Message}"); }
+            }
+            Console.WriteLine($"{kurz}: Paare {da}, verschieden {d}, am Ziel ohne/mit {z[0, 0]}/{z[1, 0]}, Tote {z[0, 1]}/{z[1, 1]}, Figur 1 tot {z[0, 2]}/{z[1, 2]} {string.Join(",", beispiele)}"); Console.Out.Flush();
+        }
+        Console.WriteLine($"GESAMT Leute {leute}: Paare {n}, verschieden {anders}, Fragen {fragen}, Fehler {fehler}");
+        for (int i = 0; i < 2; i++) Console.WriteLine($"  {(i == 0 ? "ohne Spieler" : "mit Spieler ")}: am Ziel {s[i, 0]}, Tote {s[i, 1]}, gerettet {s[i, 2]}, Tage {s[i, 3]}, Figur 1 am Ziel {s[i, 4]}, Figur 1 tot {s[i, 5]}");
+    }
+}

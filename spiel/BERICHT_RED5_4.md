@@ -1,6 +1,6 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 2. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Zwischenbericht 3. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
@@ -8,6 +8,7 @@ Stand: Zwischenbericht 2. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel
 2. Deine Figur wird nie schneeblind. Sie bekommt nur den Satz, dass die Brille fehlt, und sonst passiert nichts.
 3. In der Expedition dreht deine Figur beim Gipfelgang nie von selbst um und wird auch nicht gewarnt. Am Everest ohne Flaschen stirbt sie dadurch als Mitglied in 10 von 80 Läufen, als anderer Kletterer nur in 2.
 4. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
+5. Im Abenteuer kann deine Gruppe viel früher Hilfe rufen als eine Gruppe ohne dich. In 400 gleichen Läufen starben ohne dich 30 Leute, mit dir 6.
 
 ## Funde
 
@@ -110,6 +111,38 @@ Der Rest von 5 gegen 2 kommt aus anderen Stellen, darunter F4.
 
 **Vorschlag.** Beide Momente als Frage an den Spieler.
 
+### F5 (Art 1, Schwere A) Im Abenteuer hat eine Gruppe mit Spielerfigur mehr Auswahl, auch die anderen in der Gruppe
+
+**Was der Spieler erlebt.** Seine Gruppe darf schon früh Hilfe rufen, umkehren oder pausieren. Der Rat schlägt das vor und die Gruppe stimmt mit. Gruppen ohne ihn dürfen erst rufen, wenn sie allein nicht mehr herauskommen, und sterben dann mit Funkgerät im Gepäck.
+
+**Nachstellen.**
+    export MM_KARTEN=<Karten>
+    spiel/red5/b/stellen_bauen.sh /home/claude/work/s2
+    G=/home/claude/work/s2/bin/Gleich.dll
+    dotnet $G abent 10 4                       (400 Paare, auch mit 2 und 1 statt 4)
+    dotnet $G abspur antarktis_quer 5 0 4      (ein Paar: ohne Spieler 4 Tote, mit Spieler alle 4 gerettet)
+Die Probe beantwortet jede Frage mit dem Rat des Spiels.
+
+**Messung,** je 400 Paare (20 Abenteuer, Können 5 und 8, 10 Saaten).
+
+| Leute | Paare verschieden | Tote ohne / mit | gerettet ohne / mit | am Ziel ohne / mit |
+|---|---|---|---|---|
+| 4 | 37 | 30 / 6 | 16 / 68 | 1463 / 1431 |
+| 2 | 39 | 8 / 0 | 14 / 46 | 744 / 720 |
+| 1 | 85 | 10 / 13 | 4 / 18 | 333 / 325 |
+
+Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
+
+**Gegenprobe.** Alle Spielerabfragen aus (`AUS=alle`): 0 von 400 verschieden. Nur Stelle 2 aus (`AUS=2`): Tote 30 gegen 30, gerettet 16 gegen 28. Nur die Hauptfrage aus (`AUS=3`): die drei nachgesehenen Antarktis Paare sind gleich, im Ganzen bleiben Tote 30 gegen 26 und gerettet 16 gegen 44, also ändern die zusätzlichen Möglichkeiten auch die Beschlüsse der anderen.
+
+**Erwartet.** Dieselben Möglichkeiten für alle. Konzept Zeile 7988: "muss umkehren oder Hilfe rufen", ohne Unterschied.
+
+**Ursache, gemessen.** spiel/kern/Abenteuer/AbenteuerEntscheiden.cs Zeile 84 und folgende: `spielerDabei` schaltet Pause, Zum Wasser, Umkehren, Hilfe rufen und Allein frei. Die ersten vier stehen danach auch für die anderen zur Abstimmung.
+
+**Wo noch.** Zeile 26 derselben Datei (mit Spieler wird nicht von selbst zum nächsten Wasser gegangen).
+
+**Vorschlag.** Wann Hilfe rufen und Umkehren offen stehen, für alle gleich regeln. Will das Spiel dem Spieler mehr erlauben, dann nur als seine eigene Wahl, ohne dass die anderen dadurch anders abstimmen. Die Frage, ob andere zu spät rufen, gehört mit entschieden.
+
 ## Einteilung aller Stellen, die nach dem Spieler fragen
 
 76 Stellen im Rechenkern (ohne Karriere, Kindheit und Anzeige), Liste mit Datei und Zeile in spiel/red5/b/spielerstellen.tsv. Gemessen sind nur die mit Fundnummer, die anderen sind gelesen.
@@ -117,9 +150,9 @@ Der Rest von 5 gegen 2 kommt aus anderen Stellen, darunter F4.
 | Einteilung | Zahl |
 |---|---|
 | nur Frage stellen oder Anzeige | 18 |
-| Spieler wählt selbst statt seines Charakters | 38 |
+| Spieler wählt selbst statt seines Charakters | 37 |
 | rechnet anders, als Sicht des Spielers erklärbar | 6 |
-| rechnet anders, Fund (F1, F2) | 4 |
+| rechnet anders, Fund (F1, F2, F5) | 5 |
 | rechnet anders, Verdacht (Stelle 52: erfährt im selben Lager mehr) | 1 |
 | Regel fällt weg (F3, F4, schnelle Art) | 7 |
 | hängt an "Selbst einteilen", das nie an ist | 2 |
@@ -140,7 +173,7 @@ Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich b
 
 | Art | Stand |
 |---|---|
-| 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), alle Stellen eingeteilt. Abenteuer offen |
+| 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), alle Stellen eingeteilt |
 | 2 Nur an einer Stelle repariert | offen |
 | 9 Anzeige passt nicht zur Rechnung | offen |
 | 17 Falsche Reihenfolge | offen |
