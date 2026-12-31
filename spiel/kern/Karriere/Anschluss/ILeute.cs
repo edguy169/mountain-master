@@ -33,7 +33,12 @@ public enum Frauenantwort : byte { Ja, NurBasislager, Nein }
 /// <summary>Was man über ein Kind weiß, dem man das Klettern beibringt (P200).</summary>
 /// <param name="Stufen">So viele der fünf Stufen haben sie schon zusammen gemacht.</param>
 /// <param name="Will">Hat es gerade Lust? Wer es trotzdem mitnimmt, zwingt es.</param>
-public sealed record Kindauskunft(int Nummer, int Alter, int Stufen, int WeitereTouren, bool HatSpass, bool Will, int NaechsteStufeAb);
+public sealed record Kindauskunft(int Nummer, int Alter, int Stufen, int WeitereTouren, bool HatSpass, bool Will, int NaechsteStufeAb)
+{
+    /// <summary>Der Vorname, sobald die Eltern ihn ausgesucht haben.</summary>
+    public string Name { get; init; } = "";
+    public bool Tochter { get; init; }
+}
 
 /// <summary>Anschluss von Thema 2, Leute (WM1.1 bis WM1.5): wer in der Welt ist, was er kann, wie es ihm geht und wann er stirbt.</summary>
 public interface ILeute
@@ -146,6 +151,11 @@ public interface ILeute
     /// <summary>Er hat ein Kind, das an diesem Tag geboren ist. Mit 18 klettert es vielleicht selbst (P197). Für Kinder, die im Spiel geboren werden, reicht <see cref="KindGeboren"/>.</summary>
     /// <param name="anderer">Der andere Elternteil, wenn er auch in der Welt steht.</param>
     void MerkeKind(int elternteil, int nummer, DateOnly geboren, int anderer = 0) { }
+    /// <summary>Drei Namen, die für dieses Kind infrage kommen. Ohne Angaben leer.</summary>
+    IReadOnlyList<string> Kindernamen(int elternteil, int nummer) => Array.Empty<string>();
+    void NenneKind(int elternteil, int nummer, string vorname) { }
+    /// <summary>Der beschlossene Umzug fällt aus.</summary>
+    void SageUmzugAb(int wer) { }
     /// <summary>So viele Kinder kann er auf die Tour mitnehmen, die für diese Kinder dran ist (P200).</summary>
     int KinderJeErwachsenem(int elternteil, IReadOnlyList<int> nummern) => 3;
     /// <summary>Er nimmt sein Kind mit und bringt ihm die nächste Stufe bei, oder übt mit ihm. Gibt nein, wenn es dafür noch zu jung ist (P200).</summary>

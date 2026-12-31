@@ -66,7 +66,7 @@ public sealed partial class Geldthema
         // Beim freien Vertrag gehört alles sofort ihm. Andere legen es trotzdem zuerst in die Tour, denn dafür haben sie verkauft
         if (a.Art == Medienvertragsart.Frei && IstSpieler(wer)) { m.Privat = a.Vorschuss; Buche(wer, a.Vorschuss, Woher(was).ToString()); }
         else k.Topf.Add(new Zuschuss { Geber = "m" + m.Nr, Betrag = a.Vorschuss, Rest = a.Vorschuss });
-        Merke(m.Frist, "geld/buchfrist", wer, m.Nr);
+        Merke(m.Frist, "geld/buchfrist", wer, m.Nr); MerkeKnapp(m);
         Melde(new VertragGeschlossen(wer, was == Medium.Film ? Geberart.Sender : Geberart.Verlag, "", a.Vorschuss, fahrtNr));
         return m.Nr;
     }
@@ -90,7 +90,7 @@ public sealed partial class Geldthema
         var m = new Medienvertrag { Nr = _naechsterVertrag++, Wer = wer, Fahrt = fahrtNr, Was = was, Art = a.Art, Vorschuss = a.Vorschuss, Erwartet = a.Erwartet, Privat = a.Vorschuss, Frist = K.Heute.AddYears(R.D.GetProperty("geschichte").GetProperty("frist_jahre").GetInt32()), MitGeschichte = geschichte > 0 };
         _medien.Add(m.Nr, m);
         Buche(wer, a.Vorschuss, Woher(was).ToString());
-        Merke(m.Frist, "geld/buchfrist", wer, m.Nr);
+        Merke(m.Frist, "geld/buchfrist", wer, m.Nr); MerkeKnapp(m);
         Melde(new VertragGeschlossen(wer, was == Medium.Film ? Geberart.Sender : Geberart.Verlag, "", a.Vorschuss, fahrtNr));
         return m.Nr;
     }
@@ -172,5 +172,6 @@ public sealed partial class Geldthema
         if (_geld.Finde(m.Wer) is not { } g) return;
         g.Verlag = Verlagsruf.Flop;
         Muss(m.Wer, m.Vorschuss, Zahlgrund.Sonstiges);
+        if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("buch_nicht_geliefert", ("geld", m.Vorschuss));
     }
 }

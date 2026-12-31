@@ -78,7 +78,7 @@ public sealed partial class Geldthema
         g.Kredite.RemoveAll(k => k.Bezahlt >= 12 * k.Jahre);
         if (g.RatenSeit is not { } seit || seit.AddMonths(R.D.GetProperty("kredit").GetProperty("pfaenden_nach_monaten").GetInt32()) > K.Heute) return;
         // Zwölf Monate am Stück offen: erst das Auto, dann die Wohnung (P138)
-        if (g.Fahrzeug != Fahrzeug.Keins) VerkaufeFahrzeug(ich);
+        if (g.Fahrzeug != Fahrzeug.Keins) { VerkaufeFahrzeug(ich); Sage("auto_weg"); }
         else if (g.Eigen > 0) { VerkaufeEigenes(ich, g); SetzeWohnung(ich, g, Wohnung.Klein, 0, true); }
         if (g.Stand > 0 && g.RatenOffen > 0) { int n = Math.Min(g.RatenOffen, g.Stand); Buche(ich, -n, nameof(Zahlgrund.Kreditrate)); if ((g.RatenOffen -= n) == 0) g.RatenSeit = null; }
     }
@@ -88,6 +88,8 @@ public sealed partial class Geldthema
     /// <summary>So viel leiht die Bank für diese Wohnung: höchstens 80 % und was der Lohn trägt. Bei Paaren zählt, was beide verdienen.</summary>
     private int BesterKredit(int wer, Geldstand g, Wohnung w) => g.RatenSeit is not null ? 0 : Math.Min((int)(Preis(wer, w) * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()), LohnTeil(wer, g, 25));
 
+    public int Kaufpreis(int wer, Wohnung w) => Preis(wer, w);
+    public int Kaufkredit(int wer, Wohnung w) => BesterKredit(wer, _geld[wer], w);
     public Wohnung? KannKaufen(int wer)
     {
         var g = _geld[wer];

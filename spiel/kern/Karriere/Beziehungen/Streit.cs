@@ -40,14 +40,14 @@ public sealed partial class Beziehungsthema
         if (IstSpieler(wer))
         {
             if (n > 1) return;      // danach entscheidet er selbst, wann er es noch einmal versucht
-            K.Fragen.Stelle("beziehungen/entschuldigen", TextRef.Von("karriere_beziehungen.frage_entschuldigen", ("wer", Name(bei))), new[] { TextRef.Von("karriere_beziehungen.antwort_entschuldigen"), TextRef.Von("karriere_beziehungen.antwort_lassen") },
+            Fragt("entschuldigen", TextRef.Von("karriere_beziehungen.frage_entschuldigen", ("wer", Name(bei))), new[] { TextRef.Von("karriere_beziehungen.antwort_entschuldigen"), TextRef.Von("karriere_beziehungen.antwort_lassen") },
                 Beziehungsregeln.EntschuldigtSich(Wesen(wer), Sympathie(wer, bei)) ? 0 : 1, 1, K.Heute.AddDays(14), bei);
             return;
         }
         if (!Beziehungsregeln.EntschuldigtSich(Wesen(wer), Sympathie(wer, bei))) return;
         if (IstSpieler(bei))
         {
-            K.Fragen.Stelle("beziehungen/annehmen", TextRef.Von("karriere_beziehungen.frage_annehmen", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_schwamm_drueber"), TextRef.Von("karriere_beziehungen.antwort_nicht_annehmen") },
+            Fragt("annehmen", TextRef.Von("karriere_beziehungen.frage_annehmen", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_schwamm_drueber"), TextRef.Von("karriere_beziehungen.antwort_nicht_annehmen") },
                 Vertrauen(bei, wer) >= D.Entschuldigung.Ab ? 0 : 1, 1, K.Heute.AddDays(14), wer);
             return;
         }
@@ -143,7 +143,7 @@ public sealed partial class Beziehungsthema
     private const int Zeilen = 80;
     private readonly List<Tagebuchzeile> _tagebuch = new();
     public IReadOnlyList<Tagebuchzeile> Tagebuch => _tagebuch;
-    private void Schreibe(int wer, TextRef text) { if (!K.SpielerLebt) return; if (_tagebuch.Count >= Zeilen) _tagebuch.RemoveAt(0); _tagebuch.Add(new Tagebuchzeile(K.Heute, wer, text)); }
+    private void Schreibe(int wer, TextRef text) { if (!K.SpielerLebt) return; if (_tagebuch.Count >= Zeilen) _tagebuch.RemoveAt(0); _tagebuch.Add(new Tagebuchzeile(K.Heute, wer, MitNaehe(text, wer))); }
 
     private void SchreibeKennenlernen(int a, int b, Kennenlernort wo)
     {

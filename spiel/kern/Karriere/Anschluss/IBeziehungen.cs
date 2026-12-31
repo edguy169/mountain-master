@@ -131,8 +131,20 @@ public interface IBeziehungen
     IReadOnlyList<TextRef> InWorten(int wer, int zu) => Array.Empty<TextRef>();
     /// <summary>Was sich beim Spieler mit anderen Leuten getan hat, das Neueste zuletzt.</summary>
     IReadOnlyList<Tagebuchzeile> Tagebuch => Array.Empty<Tagebuchzeile>();
+    /// <summary>Wie nah einer dem Spieler steht, in einem Wort für die Bedingungen der Texte: partner, rivale, mentor, schuetzling, familie, bester, eng, freund, bekannt oder fremd. Leer ohne Spieler.</summary>
+    string Naehe(int wer) => "";
+    /// <summary>So viel vom gemeinsamen Konto darf der Spieler für diese Fahrt nehmen, nichts ohne Abmachung (P259).</summary>
+    int? FuerDieFahrt(int wer, int fahrtNr) => null;
+    /// <summary>Lässt er sich vom Spieler etwas sagen? Dafür muss er ihm so vertrauen wie ein Leiter dem Mentor, der ein Wort einlegt (P273).</summary>
+    bool HoertAufDenSpieler(int wer) => false;
+    /// <summary>Zöge der Partner mit in ein Zelt (P264)? Beim Spieler steht die Antwort danach im Tagebuch.</summary>
+    bool KommtInsZelt(int wer) => true;
 
     // ---- Bitten ----
+    /// <summary>Etwas, das der Spieler wissen soll und das nicht in der Zeitung oder Post steht, kommt ins Tagebuch. Ohne Person ist <paramref name="wer"/> 0.</summary>
+    void Notiere(int wer, TextRef text) { }
+    /// <summary>Der Spieler plant eine Expedition, die so viel vom gemeinsamen Geld braucht. Macht der Partner da nicht mit, fragt er vorher (P259).</summary>
+    void WillGemeinsamesGeld(int fahrtNr, int kosten, Geldstufe stufe, bool lebenstraum) { }
     /// <summary>Zwei lernen sich kennen, auf beiden Seiten. Kennen sie sich schon, passiert nichts.</summary>
     void LerntKennen(int a, int b, Kennenlernort wo);
     /// <summary>Etwas zwischen zweien hat sich geändert, so wie es <paramref name="wer"/> sieht. Für die andere Richtung noch einmal rufen.</summary>

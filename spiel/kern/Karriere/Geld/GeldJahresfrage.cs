@@ -11,7 +11,7 @@ public sealed partial class Geldthema
         (g.KletterJahr, g.KletterNeu) = (g.KletterNeu + (int)Math.Round(12 * KlettergeldImMonat(wer)), 0);
         g.ProfiJahre = g.KletterJahr > 0 && g.KletterJahr >= SollZumLeben(wer, g) ? g.ProfiJahre + 1 : 0;
         Fuehrerrisiko(wer);
-        if (IstSpieler(wer)) return;        // seine Figur sagt nur ihre Meinung
+        if (IstSpieler(wer)) { JahresfrageSpieler(); return; }        // seine Figur sagt nur ihre Meinung
         if (g.WillFuehren && g.Beruf != Berufe.Bergfuehrer && DarfBeruf(wer, Berufe.Bergfuehrer) == Berufshindernis.Keins) SetzeBeruf(wer, g, Berufe.Bergfuehrer);
         else if (Rat(wer) is { } rat) Folge(wer, g, rat);
         JahresfrageHaushalt(wer, g);

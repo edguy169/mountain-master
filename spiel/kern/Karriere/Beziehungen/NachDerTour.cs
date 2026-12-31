@@ -65,7 +65,7 @@ public sealed partial class Beziehungsthema
     private void WarenZusammen(int a, int b, Fahrt f)
     {
         LerntKennen(a, b, Kennenlernort.Tour);
-        var p = NimmPaar(a, b);
+        var p = NimmPaar(a, b); if (p.Touren == 0 && K.SpielerLebt && (IstSpieler(a) || IstSpieler(b))) MerktWieGutErIst(IstSpieler(a) ? b : a);
         if (p.Touren == 0) p.Erste = Tag;
         else if (Tag - p.Letzte > D.Einschaetzen.Jahre * 365) p.Kam = Veraltet(p.Kam);
         p.Touren++; p.Letzte = Tag;
@@ -175,7 +175,7 @@ public sealed partial class Beziehungsthema
     /// </summary>
     private void Abends(int a, int b, double abende, Kennenlernort wo)
     {
-        LerntKennen(a, b, wo);
+        bool kannte = Kennt(a, b); LerntKennen(a, b, wo);
         if (K.Zeit.WohnenNah(a, b)) abende *= D.Abende.NahMal;
         var w = D.Passen(Zuege(a), Zuege(b), Wer(a).Schwerpunkt == Wer(b).Schwerpunkt);
         foreach (var (x, y) in new[] { (a, b), (b, a) })
@@ -183,7 +183,7 @@ public sealed partial class Beziehungsthema
             var k = Trage(x, y); double s = Heute(x, k), neu = Math.Round(D.NachAbenden(w, s, abende), 2); if (neu > s && (Wesen(x) & Entscheiden.Wesen.Verschlossen) != 0) neu = Math.Round(D.NachAbenden(w, s, abende / D.VerschlossenMal), 2);
             if (neu != s) (k.Sympathie, k.Am, k.Vertrauen) = (neu, Tag, D.Berg.Gedeckelt(k.Vertrauen, neu));
         }
-        Pruefe(a, b);
+        Pruefe(a, b); if (kannte) TrifftWieder(a, b, wo);
     }
 
     private int GartentageImJahr(int wer) => K.Leute.KannKlettern(wer) ? D.Abende.Garten[(int)K.Planung.Bedeutung(wer)] : 0;

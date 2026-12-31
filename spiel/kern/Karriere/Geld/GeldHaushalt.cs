@@ -6,13 +6,13 @@ public sealed partial class Geldthema
     partial void VerbindeHaushalt()
     {
         // Erst wenn alle Themen den Neuen kennen, steht fest, was ihm im Monat bleibt
-        Faellig("geld/anfang", v => { var g = _geld[v.Wer]; if (!IstSpieler(v.Wer)) JahresfrageHaushalt(v.Wer, g); Rechne(v.Wer, g); });
+        Faellig("geld/anfang", v => { var g = _geld[v.Wer]; if (!IstSpieler(v.Wer)) JahresfrageHaushalt(v.Wer, g); Rechne(v.Wer, g); NachDerSchule(v.Wer, g); });
         Faellig("geld/schulden", v => ZwoelfMonateSchulden(v.Wer, _geld[v.Wer], v.Zahl));
         Faellig("geld/kredit", v => { var g = _geld[v.Wer]; if (!IstSpieler(v.Wer)) g.Kredite.RemoveAll(k => k.Seit.AddYears(k.Jahre) <= K.Heute); Rechne(v.Wer, g); });
         Faellig("geld/unterhalt", v => { var g = _geld[v.Wer]; if (g.UnterhaltBis <= K.Heute) g.UnterhaltKinder = 0; Rechne(v.Wer, g); });
         Auf<Zusammengekommen>(m => FamilieNeu(m.Wer));
-        Auf<Geheiratet>(m => FamilieNeu(m.Wer));
-        Auf<Zusammengezogen>(m => { FamilieNeu(m.Wer); FamilieNeu(m.Partner); });
+        Auf<Geheiratet>(m => { FamilieNeu(m.Wer); ZeltMitPartner(m.Wer); });
+        Auf<Zusammengezogen>(m => { FamilieNeu(m.Wer); FamilieNeu(m.Partner); ZeltMitPartner(m.Wer); });
         Auf<HaushaltGeaendert>(m => FamilieNeu(m.Wer));
         Auf<KindGeboren>(m => FamilieNeu(m.Elternteil));
         Auf<Getrennt>(m => Trennen(m.Wer, m.Partner));
@@ -122,12 +122,27 @@ public sealed partial class Geldthema
 
     // ---- Wohnen ----------------------------------------------------------------------------------------------------------------------
 
-    private bool ZeltGeht(int wer, Geldstand g) => R.CampingGeht(Beruf(wer)) && K.Beziehungen.Kinder(wer) == 0 && Partnerlohn(wer) == 0;       // der Lohn des Partners ist der einer vollen Stelle, dann geht es nicht (P137)
+    /// <summary>Der Lohn des Partners ist der einer vollen Stelle, dann geht es nicht (P137). Der Partner des Spielers hat einen richtigen Beruf, da kommt es auf den an.</summary>
+    private bool ZeltGeht(int wer, Geldstand g) => R.CampingGeht(Beruf(wer)) && K.Beziehungen.Kinder(wer) == 0 && (Partnerlohn(wer) == 0 || Mitbewohner(wer) is > 0 and var p && R.CampingGeht(Beruf(p)));
+    private int Mitbewohner(int wer) => IstSpieler(wer) && K.Beziehungen.PartnerNummer(wer) is > 0 and var p && K.Beziehungen.KontoBei(p) == wer ? p : 0;
+    /// <summary>Zieht der Partner mit ins Zelt, nimmt er einen Job, den man überall findet (P137, P264).</summary>
+    private bool KommtMitInsZelt(int wer)
+    {
+        if (!K.Beziehungen.HatPartner(wer)) return true; if (!K.Beziehungen.KommtInsZelt(wer)) return false;
+        if (Mitbewohner(wer) is > 0 and var p && !R.CampingGeht(Beruf(p))) SetzeBeruf(p, _geld[p], Berufe.Teilzeit11); return true;
+    }
+    public bool ZeltPunkte(IReadOnlyCollection<string> zuege, double sympathie) => R.Wohnpunkte(zuege, sympathie >= 80, false) >= R.ZeltAb;
+    /// <summary>Wer im Zelt lebt und mit jemandem zusammenzieht, der das nicht will, muss raus (P268).</summary>
+    private void ZeltMitPartner(int wer)
+    {
+        if (!IstSpieler(wer) || _geld[wer] is not { Wohnung: Wohnung.Camping } g || KommtMitInsZelt(wer) && ZeltGeht(wer, g)) return;
+        Buche(wer, -R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year)), nameof(Zahlgrund.Umzug)); SetzeWohnung(wer, g, Wohnung.Klein, 0, false);
+    }
 
     public bool MieteWohnung(int wer, Wohnung w)
     {
         var g = _geld[wer];
-        if (w == g.Wohnung && g.Eigen == 0 || w < R.Mindestens(K.Beziehungen.Kinder(wer)) || w == Wohnung.Camping && !ZeltGeht(wer, g)) return false;
+        if (w == g.Wohnung && g.Eigen == 0 || w < R.Mindestens(K.Beziehungen.Kinder(wer)) || w == Wohnung.Camping && !(R.CampingGeht(Beruf(wer)) && K.Beziehungen.Kinder(wer) == 0 && (!IstSpieler(wer) || KommtMitInsZelt(wer)) && ZeltGeht(wer, g))) return false;
         int kosten = R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year));
         if (Konto(wer) < kosten) return false;
         Buche(wer, -kosten, nameof(Zahlgrund.Umzug));
@@ -312,7 +327,7 @@ public sealed partial class Geldthema
         if (g.SchuldenSeit?.DayNumber != seit) return;      // zwischendurch war das Konto wieder im Plus
         if (Kontostand(g) >= 0) { Rechne(wer, g); return; }
         // Zuerst das Auto, wenn Raten offen sind, dann eine Wohnstufe tiefer. Die kleine Wohnung verliert man nie
-        if (g.Fahrzeug != Fahrzeug.Keins && g.Kredite.Count > 0) VerkaufeFahrzeug(wer);
+        if (g.Fahrzeug != Fahrzeug.Keins && g.Kredite.Count > 0) { VerkaufeFahrzeug(wer); if (IstSpieler(wer) && K.SpielerLebt) Sage("auto_weg"); }
         else if (g.Wohnung > Wohnung.Klein)
         {
             var runter = g.Wohnung - 1;

@@ -60,7 +60,7 @@ public sealed partial class Planungsthema
         if (k.Traum is { } t && R.Ziel(t.Nr) is { Suche.AmBerg: true } z && TrautSichDran(wer, k, t, z, w)) Dazu(Traumrouten(wer, k, t, z, w), Vorhabenart.Traum, 1, R.VorausJahre * 365); Dazu(Projekte(wer, k, w), Vorhabenart.Projekt, 1, R.VorausJahre * 365); Dazu(Tourziele(wer, k, w, kraft).Take(12).ToArray(), Vorhabenart.Tour, hoechstens, R.NeuNachdenken); return aus;
     }
 
-    private void SchlagVor(int wer)
+    public void SchlagVor(int wer)
     {
         if (!SelbstDran(wer) || !K.SpielerLebt || K.Fragen.Offen.Any(f => f.Art == "planung/tour")) return; var l = Vorschlaege(wer); if (l.Count == 0) { Merke(K.Heute.AddDays(30), "planung/vorschlag", wer); return; } var t = l.Select(v => TextRef.Von(v.Mit.Count > 0 ? "karriere_planung.vorschlag_mit" : "karriere_planung.vorschlag", ("tour", Routenname(v.Ziel, v.Route)), ("monat", T(Planungstexte.Monat(v.Ab.Month))), ("tage", v.Tage), ("kosten", v.Kosten), ("wer", string.Join(", ", v.Mit.Take(3).Select(m => K.Bestand[m].Name))), ("was", v.Art == Vorhabenart.Erkundung ? ". " + T(Planungstexte.Von(v.Art)) : "")));
         K.Fragen.Stelle("planung/tour", TextRef.Von(l[0].Art switch { Vorhabenart.Traum => "karriere_planung.frage_tour_traum", Vorhabenart.Projekt => "karriere_planung.frage_tour_gross", _ => "karriere_planung.frage_tour" }), t.Append(TextRef.Von("karriere_planung.selbst_planen")).Concat(K.Zeit.WohntBei(wer).Length > 0 ? new[] { TextRef.Von("karriere_planung.heimfahren", ("kosten", K.Zeit.Heimweg(wer).Kosten)) } : Array.Empty<TextRef>()).ToArray(), 0, l.Count, K.Heute.AddDays(14), 0, 0, string.Join('\n', l.Select(Schreibe)));

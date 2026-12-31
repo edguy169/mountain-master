@@ -125,6 +125,7 @@ public sealed partial class Geldthema
         var seit = K.Heute.AddMonths(-1); int ein = 0, aus = 0, stand = Kontostand(g);
         foreach (var b in _buchungen) if (b.Tag > seit) { if (b.Betrag > 0) ein += b.Betrag; else aus -= b.Betrag; }
         K.Rueckblick.Trage(Rueckblickteil.Geld, TextRef.Von(stand < 0 ? "karriere_rueckblick.schulden" : "karriere_rueckblick.geld", ("ein", ein), ("aus", aus), ("stand", Math.Abs(stand))));
+        SorgenDesSpielers(ich, g);
     }
     partial void SpielerKosten(int ich, Geldstand g, int jahr, int monat);
 
@@ -132,7 +133,7 @@ public sealed partial class Geldthema
     {
         if (_buchungen.Count > 0) teil["buchungen"] = new JsonArray(_buchungen.SelectMany(b => new JsonNode?[] { b.Tag.DayNumber, b.Was, b.Betrag }).ToArray());
         if (_kassen.Count > 0) teil["kassen"] = new JsonArray(_kassen.Values.Select(k => (JsonNode?)k.Schreibe()).ToArray());
-        SchreibeGeber(teil);
+        SchreibeGeber(teil); SchreibeEreignisse(teil);
     }
 
     protected override void Lies(JsonObject teil)
@@ -141,8 +142,9 @@ public sealed partial class Geldthema
         if (teil["buchungen"] is JsonArray a) for (int i = 0; i < a.Count; i += 3) _buchungen.Add(new Buchung(DateOnly.FromDayNumber(a[i]!.GetValue<int>()), a[i + 1]!.GetValue<string>(), a[i + 2]!.GetValue<int>()));
         _kassen.Clear();
         foreach (var n in teil["kassen"]?.AsArray() ?? new JsonArray()) { var k = Fahrtkasse.Lies(n!); _kassen.Add(k.Nr, k); }
-        LiesGeber(teil);
+        LiesGeber(teil); LiesEreignisse(teil);
     }
+    partial void SchreibeEreignisse(JsonObject teil); partial void LiesEreignisse(JsonObject teil);
     partial void SchreibeGeber(JsonObject teil);
     partial void LiesGeber(JsonObject teil);
 }

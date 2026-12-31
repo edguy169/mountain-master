@@ -11,7 +11,7 @@ public sealed partial class Geldthema
             var g = _geld[v.Wer];
             if (g.Wartet != v.Angabe) return;
             g.Wartet = "";
-            SetzeBeruf(v.Wer, g, v.Angabe);
+            SetzeBeruf(v.Wer, g, v.Angabe); if (IstSpieler(v.Wer) && K.SpielerLebt) Sage("neue_stelle", ("beruf", v.Angabe));
         });
         Faellig("geld/gesperrt", v => { var g = _geld[v.Wer]; if (g.GesperrtBis <= K.Heute) g.GesperrtBis = null; Rechne(v.Wer, g); });
         Faellig("geld/fertig", v =>
@@ -22,7 +22,7 @@ public sealed partial class Geldthema
             string neu = g.Lernt;
             g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null;
             if (R.Studienjahre(neu) > 0 || Geldregeln.BrauchtLehre(neu)) g.Gelernt.Add(neu);
-            SetzeBeruf(v.Wer, g, neu);
+            if (!Ausgelernt(v.Wer, neu)) SetzeBeruf(v.Wer, g, neu);
         });
         Auf<Umgezogen>(m => { if (_geld.Finde(m.Wer) is { } g) Zieht(m.Wer, g, m.Von, m.Nach); });
     }

@@ -72,7 +72,7 @@ public sealed partial class Planungsthema
     /// <summary>Bei gemeinsamem Geld redet der Partner mit (P259): Für eine Expedition gibt es dann vielleicht nur die Hälfte vom Ersparten oder gar nichts.</summary>
     private double Eigenes(int wer, Fahrtart art, bool traum) { double konto = K.Geld.Konto(wer); if (konto <= 0 || art != Fahrtart.Expedition && !traum) return konto; int bis = K.Beziehungen.GeldGrenze(wer, traum); return bis >= (int)Geldstufe.GanzesErspartes ? konto : bis >= (int)Geldstufe.HalbesErspartes ? konto / 2 : 0; }
     /// <summary>Der Spieler entscheidet selbst, was er nimmt, aber der Partner merkt es (P259).</summary>
-    private void MerktDerPartner(int wer, Fahrt f, int kosten) { if (f.Art != Fahrtart.Expedition || !K.Beziehungen.HatPartner(wer) || kosten <= 0) return; int konto = K.Geld.Konto(wer); K.Beziehungen.NimmtGemeinsamesGeld(wer, kosten <= konto / 2 ? Geldstufe.HalbesErspartes : kosten <= konto ? Geldstufe.GanzesErspartes : Geldstufe.Kredit, Lebenstraum(wer)?.Berg == f.Ziel); }
+    private void MerktDerPartner(int wer, Fahrt f, int kosten) { if (f.Art != Fahrtart.Expedition || !K.Beziehungen.HatPartner(wer) || kosten <= 0) return; int konto = K.Geld.Konto(wer); var stufe = kosten <= konto / 2 ? Geldstufe.HalbesErspartes : kosten <= konto ? Geldstufe.GanzesErspartes : Geldstufe.Kredit; bool traum = Lebenstraum(wer)?.Berg == f.Ziel; if (wer == K.Spieler) K.Beziehungen.WillGemeinsamesGeld(f.Nr, kosten, stufe, traum); else K.Beziehungen.NimmtGemeinsamesGeld(wer, stufe, traum); }
 
     /// <summary>
     /// Reicht das Geld? Gefragt wird vorher, für alles zusammen, was er schon vorhat. Auf Stiftung und Verlag baut nur, wer das meiste selbst hat und dessen Antrag noch rechtzeitig dran ist.

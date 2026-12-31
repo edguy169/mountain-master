@@ -188,7 +188,7 @@ public sealed partial class Beziehungsthema
         if (!K.Ruhm.ChronikVon(K.Spieler).Any(e => e.Ziel == ziel) && !K.Fern.Routen(ziel).Any(r => !r.Bekannt && Kenntnis(K.Spieler, ziel, r) is >= 0 and <= 2)) return;
         _fragtWieder = Tag + 30; WeissPlan(K.Spieler, wer, ziel);
         bool luegt = WuerdeWegen(K.Spieler, Trick.FalschesErzaehlen, wer, ziel, WillEs(K.Spieler, ziel));
-        K.Fragen.Stelle("beziehungen/fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_nur_im_tausch") },
+        Fragt("fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_nur_im_tausch") },
             luegt ? 3 : Sympathie(K.Spieler, wer) >= D.Berg.Grundwert ? 0 : 1, 2, K.Heute.AddDays(14), wer, 0, ziel, Anhaltegrund.Einladung);
     }
     private void ErzaehltDenBerg(int wer, string ziel, int wahl)
@@ -216,7 +216,7 @@ public sealed partial class Beziehungsthema
         int wer = Bekannte(K.Spieler).Where(w => !f.Leute.Contains(w) && !Liiert(w, K.Spieler) && WillEs(w, f.Ziel)).OrderByDescending(w => IstRivale(w, K.Spieler)).ThenBy(w => w).FirstOrDefault();
         if (wer == 0) return;
         _fragtWieder = Tag + 30;
-        K.Fragen.Stelle("beziehungen/was_vor", TextRef.Von("karriere_beziehungen.frage_was_vor", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_sagt_plan"), TextRef.Von("karriere_beziehungen.antwort_weicht_aus"), TextRef.Von("karriere_beziehungen.antwort_nennt_anderes") }, WuerdeWegen(K.Spieler, Trick.PlanVerheimlichen, wer, f.Ziel) ? 1 : 0, 1, Frist(f.Abreise, 14), wer, f.Nr, f.Ziel, Anhaltegrund.Einladung);
+        Fragt("was_vor", TextRef.Von("karriere_beziehungen.frage_was_vor", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_sagt_plan"), TextRef.Von("karriere_beziehungen.antwort_weicht_aus"), TextRef.Von("karriere_beziehungen.antwort_nennt_anderes") }, WuerdeWegen(K.Spieler, Trick.PlanVerheimlichen, wer, f.Ziel) ? 1 : 0, 1, Frist(f.Abreise, 14), wer, f.Nr, f.Ziel, Anhaltegrund.Einladung);
     }
 
     /// <summary>Nach einer Tour, auf der etwas passiert ist, erzählt jeder seine Fassung. Nur beschuldigen kann man, wer dabei war.</summary>
@@ -226,7 +226,7 @@ public sealed partial class Beziehungsthema
         bool tot = andere.Any(w => !Lebt(w)), verletzt = f.Leute.Any(w => Lebt(w) && K.Leute.KrankBis(w) is { } b && b.DayNumber - Tag > 28); int streit = andere.Where(Lebt).Where(w => Kennt(w, K.Spieler) && Sympathie(w, K.Spieler) < 40).OrderBy(w => Sympathie(w, K.Spieler)).FirstOrDefault();
         int wen = streit != 0 ? streit : andere.Where(Lebt).OrderBy(w => Sympathie(K.Spieler, w)).ThenBy(w => w).FirstOrDefault();
         if (!tot && !verletzt && streit == 0 || wen == 0) return;
-        K.Fragen.Stelle("beziehungen/bericht", TextRef.Von("karriere_beziehungen.frage_bericht", ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_wie_es_war"), TextRef.Von("karriere_beziehungen.antwort_laesst_weg"), TextRef.Von("karriere_beziehungen.antwort_gibt_schuld", ("wer", Name(wen))) }, 0, 1, K.Heute.AddDays(14), wen, f.Nr, "", Anhaltegrund.Einladung);
+        Fragt("bericht", TextRef.Von("karriere_beziehungen.frage_bericht", ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_wie_es_war"), TextRef.Von("karriere_beziehungen.antwort_laesst_weg"), TextRef.Von("karriere_beziehungen.antwort_gibt_schuld", ("wer", Name(wen))) }, 0, 1, K.Heute.AddDays(14), wen, f.Nr, "", Anhaltegrund.Einladung);
     }
 
     // ---- Dem Opfer die Schuld geben (P239) -------------------------------------------------------------------------------------------------------------------------------------------
@@ -243,7 +243,7 @@ public sealed partial class Beziehungsthema
             if (x == opfer || dabei.Contains(x) || !Kennt(x, opfer) || Vertrauen(x, taeter) < D.Berg.UnschuldigAb || Vertrauen(x, taeter) <= Vertrauen(x, opfer)) continue;
             Wirkt(x, opfer, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal); glaubt.Add(x);
         }
-        if (Lebt(opfer)) { Wirkt(opfer, taeter, v, s); if (IstSpieler(opfer)) Schreibe(taeter, TextRef.Von("karriere_beziehungen.gibt_dir_schuld", ("wer", Name(taeter)))); }
+        if (Lebt(opfer)) { Wirkt(opfer, taeter, v, s); if (IstSpieler(opfer)) { string ort = K.Fahrten.Finde(fahrt)?.Ziel ?? ""; FrageMit("schuld", TextRef.Von("karriere_beziehungen.frage_schuld", ("wer", Name(taeter)), ("ziel", ort.Length > 0 ? K.Regeln.Berge[ort].Name : ""), ("glauben", glaubt.Count)), new[] { "widerspricht", "schweigt", "macht_oeffentlich" }, "widerspricht", "schweigt", 14, taeter, fahrt); } }
         RufVon(opfer).Egoistisch.Add(Tag);
         // Wer dabei war, erkennt es, so gut wie er Gefahren einschätzt (P130)
         var weiss = dabei.Where(w => w != taeter && w != opfer && Lebt(w) && Wuerfel.Random() < Erkennt(w)).ToArray();
@@ -297,12 +297,12 @@ public sealed partial class Beziehungsthema
         Melde(new TrickAufgeflogen(g.Taeter, g.Opfer, g.Was, g.Fahrt));
         if (IstSpieler(g.Taeter) && Lebt(g.Opfer))
         {
-            K.Fragen.Stelle("beziehungen/zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { TextRef.Von("karriere_beziehungen.antwort_gibt_zu"), TextRef.Von("karriere_beziehungen.antwort_streitet_ab"), TextRef.Von("karriere_beziehungen.antwort_schiebt_weiter") }, 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
+            Fragt("zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { TextRef.Von("karriere_beziehungen.antwort_gibt_zu"), TextRef.Von("karriere_beziehungen.antwort_streitet_ab"), TextRef.Von("karriere_beziehungen.antwort_schiebt_weiter") }, 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
             return;
         }
         Folge(g, 1);
         if (!IstSpieler(g.Opfer)) return;
-        K.Fragen.Stelle("beziehungen/opfer", TextRef.Von(g.Was == Trick.OpferBeschuldigen ? "karriere_beziehungen.frage_opfer_beschuldigt" : g.Was == Trick.FalschesErzaehlen ? "karriere_beziehungen.frage_opfer_belogen" : "karriere_beziehungen.frage_opfer_absprache", ("wer", Name(g.Taeter))), new[] { TextRef.Von("karriere_beziehungen.antwort_schweigt"), TextRef.Von("karriere_beziehungen.antwort_stellt_zur_rede"), TextRef.Von("karriere_beziehungen.antwort_macht_oeffentlich") }, 1, 0, K.Heute.AddDays(14), g.Taeter);
+        Fragt("opfer", TextRef.Von(g.Was == Trick.OpferBeschuldigen ? "karriere_beziehungen.frage_opfer_beschuldigt" : g.Was == Trick.FalschesErzaehlen ? "karriere_beziehungen.frage_opfer_belogen" : "karriere_beziehungen.frage_opfer_absprache", ("wer", Name(g.Taeter))), new[] { TextRef.Von("karriere_beziehungen.antwort_schweigt"), TextRef.Von("karriere_beziehungen.antwort_stellt_zur_rede"), TextRef.Von("karriere_beziehungen.antwort_macht_oeffentlich") }, 1, 0, K.Heute.AddDays(14), g.Taeter);
     }
 
     /// <summary>Falsches erzählt zählt wie egoistisch gehandelt, eine gebrochene Absprache wie ein gebrochenes Wort, und wäre dabei jemand fast gestorben, noch viel mehr.</summary>

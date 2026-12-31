@@ -194,6 +194,11 @@ public interface IGeld
     int FehltAmLeben(int wer, IReadOnlyCollection<string> zuege, double sympathie) => 0;
     /// <summary>Die größte Wohnung, für die Anzahlung und Bank heute reichen, nichts wenn es für keine reicht (P264).</summary>
     Wohnung? KannKaufen(int wer) => null;
+    int Kaufpreis(int wer, Wohnung w) => 0;
+    /// <summary>So viel Kredit gäbe es dafür höchstens.</summary>
+    int Kaufkredit(int wer, Wohnung w) => 0;
+    /// <summary>Reichen seine Punkte, um mit ins Zelt zu ziehen (P264)?</summary>
+    bool ZeltPunkte(IReadOnlyCollection<string> zuege, double sympathie) => true;
     /// <summary>Was eine Versicherung für diese Tour kosten würde (P151).</summary>
     Versicherungsauskunft Versicherung(int wer, string ziel, int schwersteStelle, bool allein, bool winter, DateOnly tag, bool ohneSeil = false) => new(Versicherungsnein.Keins, 10, 1);
 
@@ -299,6 +304,8 @@ public interface IGeld
     bool KaufeFahrzeug(int wer, Fahrzeug f) => false;
     bool VerkaufeFahrzeug(int wer) => false;
     bool NimmKredit(int wer, int betrag, int jahre) => false;
+    /// <summary>Der Spieler fragt die Bank nach einem Kredit. Bei Ja kommt der Vertrag als Frage, bei Nein steht der Grund im Tagebuch.</summary>
+    bool FragtBank(int betrag, int jahre) => false;
     /// <summary>Nach einer Trennung: So viele Kinder leben beim anderen, für jedes zahlt er bis zu diesem Tag Unterhalt (P202).</summary>
     void SetzeUnterhalt(int wer, int kinder, DateOnly bis) { }
     void SetzeAlpenverein(int wer, bool mitglied) { }

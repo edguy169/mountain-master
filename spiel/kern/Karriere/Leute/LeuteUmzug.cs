@@ -74,6 +74,8 @@ public sealed partial class Leutethema
         return true;
     }
 
+    public void SageUmzugAb(int wer) => K.Vormerkliste.StreicheAlle("leute/umzug", wer);
+
     public void ZiehtUm(int wer, string heimat)
     {
         var k = Wer(wer); string von = k.Heimat;

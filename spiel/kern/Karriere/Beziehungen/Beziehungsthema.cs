@@ -39,7 +39,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         VerbindeStreit();
         VerbindePrivatleben();
         VerbindeMentor();
-        VerbindeTricks();
+        VerbindeTricks(); VerbindeBekannte();
     }
 
     protected override void NeueWelt() => Paare1963();
@@ -49,10 +49,10 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
     /// <summary>Beim Spieler steht nichts fest (P198). Was der alte mit seinem Partner erlebt hat und in seinem Tagebuch steht, geht den neuen nichts an.</summary>
     protected override void SpielerWechselt(int alt, bool kannteWelt)
     {
-        Z = new Zweisam(); _tagebuch.Clear(); _fragtWieder = 0;
+        Z = new Zweisam(); _tagebuch.Clear(); _fragtWieder = 0; _wieder.Clear(); _wiederAb = 0;
         // Mit einem Kletterer aus der Welt ist er wirklich zusammen, das bleibt. Ein Partner, der nur ein Name war, und alles, was noch kommen sollte, fällt weg
         if (kannteWelt) { var l = _leben[K.Spieler]; K.Vormerkliste.Streiche(l.Vormerkung); if (l.Partner == 0) { _leben[K.Spieler] = new Leben(); K.Geld.SetzeUnterhalt(K.Spieler, 0, K.Heute); K.Leute.VergissKinder(K.Spieler); } else { (l.Vormerkung, l.WirdZusammen, l.WirdHeiraten, l.WirdGetrennt, l.WirdNeu) = (0, 0, 0, 0, 0); Z.WohntSeit = l.WohntMit ? l.Seit : 0; Z.Ruhig = D.RuhigBis(Zuege(l.Partner)); MerkeLeben(K.Spieler, l); } }
-        foreach (string s in new[] { "beziehungen/tag", "beziehungen/urlaub", "beziehungen/versprochen", "beziehungen/daheim" }) K.Vormerkliste.StreicheAlle(s); MerkeSpielertag();
+        foreach (string s in new[] { "beziehungen/tag", "beziehungen/urlaub", "beziehungen/versprochen", "beziehungen/daheim", "beziehungen/reise_bald", "beziehungen/termin", "beziehungen/pause", "beziehungen/durchhalten", "beziehungen/zeltplatz" }) K.Vormerkliste.StreicheAlle(s); MerkeSpielertag();
     }
 
     protected override void Schreibe(JsonObject teil)
@@ -62,7 +62,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         if (_folgen.Count > 0) teil["folgen"] = new JsonArray(_folgen.SelectMany(x => new JsonNode?[] { x.Fahrt, x.Wer, x.Zu, x.V, x.S }).ToArray());
         if (_camper.Count > 0) teil["camper"] = new JsonArray(_camper.Select(x => (JsonNode?)x).ToArray());
         SchreibeTagebuch(teil);
-        SchreibePrivat(teil);
+        SchreibePrivat(teil); if (_wieder.Count > 0) teil["wieder"] = new JsonArray(_wieder.Prepend(_wiederAb).Select(x => (JsonNode?)x).ToArray());
     }
 
     protected override void Lies(JsonObject teil)
@@ -73,7 +73,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         foreach (var x in teil["camper"]?.AsArray() ?? new JsonArray()) _camper.Add(x!.GetValue<int>());
         foreach (var p in K.Bestand.Lebende) ZumOrt(p.Nummer);
         LiesTagebuch(teil);
-        LiesPrivat(teil);
+        LiesPrivat(teil); if (teil["wieder"] is JsonArray wi) { _wiederAb = wi[0]!.GetValue<int>(); foreach (var x in wi.Skip(1)) _wieder.Add(x!.GetValue<int>()); }
     }
 
     // ---- Wer jemand ist ----------------------------------------------------------------------------------------------------------------------

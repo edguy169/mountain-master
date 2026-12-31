@@ -11,7 +11,7 @@ public sealed partial class Leutethema
     {
         /// <summary>Ist der Spieler der Vater und klettert die Mutter auch, steht hier ihre Nummer. Dann ist mit 18 bei ihr vorgemerkt.</summary>
         public int Mutter;
-        public int Eltern, Nummer, Geboren, Stufen, Weitere, Gezwungen; public double Sympathie = 75; public bool Tochter;
+        public int Eltern, Nummer, Geboren, Stufen, Weitere, Gezwungen; public double Sympathie = 75; public bool Tochter; public string Name = "";
         public Talentstufe Talent; public Schwerpunkt Feld; public List<byte> Eigenschaften = new();
     }
     private readonly List<Kindstand> _kinder = new();
@@ -70,7 +70,16 @@ public sealed partial class Leutethema
     private bool Will(Kindstand k) => JeStufe(k) is var s and > 0 && Fest("kind", k.Eltern * 40 + k.Nummer, new DateOnly(K.Heute.Year, K.Heute.Month, 1)) >= (s >= .1 ? .1 : .35);
 
     public Kindauskunft? Kind(int elternteil, int nummer) =>
-        Findekind(elternteil, nummer) is { } k ? new(nummer, Alter(k), k.Stufen, k.Weitere, k.Stufen + k.Weitere > 0 && JeStufe(k) >= .1, Will(k), k.Stufen < Stufen.Length ? Stufen[k.Stufen] : 0) : null;
+        Findekind(elternteil, nummer) is { } k ? new(nummer, Alter(k), k.Stufen, k.Weitere, k.Stufen + k.Weitere > 0 && JeStufe(k) >= .1, Will(k), k.Stufen < Stufen.Length ? Stufen[k.Stufen] : 0) { Name = k.Name, Tochter = k.Tochter } : null;
+
+    /// <summary>Drei Namen aus der Liste der Eltern, die zu Jahr und Geschlecht passen. Fest gewürfelt, damit es immer dieselben sind.</summary>
+    public IReadOnlyList<string> Kindernamen(int elternteil, int nummer)
+    {
+        if (Findekind(elternteil, nummer) is not { } k) return Array.Empty<string>(); var e = Wer(elternteil); var geboren = DateOnly.FromDayNumber(k.Geboren); var l = new List<string>();
+        for (int i = 0; i < 40 && l.Count < 3; i++) { string n = K.Kern.Anlage.Namen.Wuerfle((long)(Fest("kindname", elternteil * 40 + nummer, geboren.AddDays(i)) * (1L << 31)), e.Namensliste, k.Tochter, geboren.Year, e.Land, null, e.Nachname).Vorname.Trim(); if (n.Length > 0 && !l.Contains(n)) l.Add(n); }
+        return l;
+    }
+    public void NenneKind(int elternteil, int nummer, string vorname) { if (Findekind(elternteil, nummer) is { } k) k.Name = vorname; }
 
     public bool KindMitnehmen(int elternteil, int nummer, bool gezwungen = false)
     {
@@ -105,7 +114,7 @@ public sealed partial class Leutethema
             string art = kind.Stufen < 3 ? "wenig" : kind.Stufen >= Stufen.Length && kind.Weitere >= 15 ? "alles" : "normal";
             werte = new Jugend(K.Regeln.Daten["kindheit"], R).Beispiel(art, kind.Talent, kind.Feld);
         }
-        var k = Wuerfle(Wuerfel, e.Land, true, new Vorgabe(18, Ort: ort, Nachname: e.Nachname.Length > 0 ? e.Nachname : null, Liste: e.Namensliste, Feld: kind?.Feld ?? Kindfeld(e, region), Talent: kind?.Talent, Werte: werte, Frau: kind?.Tochter));
+        var k = Wuerfle(Wuerfel, e.Land, true, new Vorgabe(18, Ort: ort, Nachname: e.Nachname.Length > 0 ? e.Nachname : null, Liste: e.Namensliste, Feld: kind?.Feld ?? Kindfeld(e, region), Talent: kind?.Talent, Werte: werte, Frau: kind?.Tochter, Vorname: kind?.Name));
         if (kind is not null) k.Eigenschaften = kind.Eigenschaften;
         k.Heimat = e.Heimat;
         Nimm(k, new Person { Eltern = elternteil, Eltern2 = anderer });
@@ -124,14 +133,14 @@ public sealed partial class Leutethema
     private void SchreibeKinder(JsonObject teil)
     {
         if (_kinder.Count > 0) teil["kinder"] = new JsonArray(_kinder.Select(k => (JsonNode?)new JsonArray(k.Eltern, k.Nummer, k.Geboren, k.Stufen, k.Weitere, k.Gezwungen, k.Sympathie, k.Tochter ? 1 : 0, (int)k.Talent, (int)k.Feld,
-            new JsonArray(k.Eigenschaften.Select(e => (JsonNode?)K.Kern.Eigenschaften[e].Code).ToArray()), k.Mutter)).ToArray());
+            new JsonArray(k.Eigenschaften.Select(e => (JsonNode?)K.Kern.Eigenschaften[e].Code).ToArray()), k.Mutter, k.Name)).ToArray());
     }
     private void LiesKinder(JsonObject teil)
     {
         foreach (var n in teil["kinder"]?.AsArray() ?? new JsonArray())
         {
             int Z(int i) => n![i]!.GetValue<int>();
-            _kinder.Add(new Kindstand { Mutter = n!.AsArray().Count > 11 ? Z(11) : 0, Eltern = Z(0), Nummer = Z(1), Geboren = Z(2), Stufen = Z(3), Weitere = Z(4), Gezwungen = Z(5), Sympathie = n![6]!.GetValue<double>(), Tochter = Z(7) != 0, Talent = (Talentstufe)Z(8), Feld = (Schwerpunkt)Z(9), Eigenschaften = n[10]!.AsArray().Select(e => K.Kern.Eigenschaften.Finde(e!.GetValue<string>())!.Nr).ToList() });
+            _kinder.Add(new Kindstand { Name = n!.AsArray().Count > 12 ? n[12]!.GetValue<string>() : "", Mutter = n!.AsArray().Count > 11 ? Z(11) : 0, Eltern = Z(0), Nummer = Z(1), Geboren = Z(2), Stufen = Z(3), Weitere = Z(4), Gezwungen = Z(5), Sympathie = n![6]!.GetValue<double>(), Tochter = Z(7) != 0, Talent = (Talentstufe)Z(8), Feld = (Schwerpunkt)Z(9), Eigenschaften = n[10]!.AsArray().Select(e => K.Kern.Eigenschaften.Finde(e!.GetValue<string>())!.Nr).ToList() });
         }
     }
 }

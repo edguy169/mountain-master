@@ -46,7 +46,7 @@ public sealed partial class Beziehungsthema
         Frage("mentor_angebot", (f, w) => { if (w == 0 && Lebt(f.Von)) Nimm(f.Von, K.Spieler); });
         Frage("fuersprache", (f, w) => { if (w == 0 && K.Fahrten.Finde((int)f.Zahl) is { Stand: Fahrtstand.Geplant } x) Mitgenommen(f.Von, int.Parse(f.Angabe, System.Globalization.CultureInfo.InvariantCulture), x); });
         Frage("platz_angebot", (f, w) => { if (w == 0 && K.Fahrten.Finde((int)f.Zahl) is { Stand: Fahrtstand.Geplant } x) Mitgenommen(f.Von, K.Spieler, x); });
-        Frage("mentor_zahlt", (f, w) => { if (w == 0) Zahlt(K.Spieler, f.Von, (int)f.Zahl); });
+        Frage("mentor_zahlt", (f, w) => { if (w != 1) Zahlt(K.Spieler, f.Von, w == 0 ? (int)f.Zahl : (int)f.Zahl / 2); });
     }
 
     // ---- Wer ist der Richtige? --------------------------------------------------------------------------------------------------------------------------------
@@ -128,7 +128,7 @@ public sealed partial class Beziehungsthema
     {
         int ich = K.Spieler;
         if (!K.SpielerLebt || _probe != 0 || !Lebt(wen) || Mentoren(ich).Count > 0 && K.Bestand.Alter(ich) >= Beziehungsdaten.MentorBisAlter || !K.Leute.KannKlettern(ich) || !Erreicht(ich, wen)) return Privatantwort.GehtNicht;
-        if (!WuerdeMentor(wen, ich)) return Privatantwort.Nein;
+        if (!WuerdeMentor(wen, ich)) { Schreibe(wen, TextRef.Von("karriere_beziehungen.mentor_nein_" + (Vorsprung(wen, ich) < D.Mentorpass.Besser ? "nicht_besser" : Wer(ich).Geburtstag.DayNumber - Wer(wen).Geburtstag.DayNumber < D.Mentorpass.Aelter * Jahr ? "zu_jung" : Schuetzlinge(wen).Count >= SchuelerHoechstens(wen) ? "voll" : "will_nicht"), ("wer", Name(wen)))); return Privatantwort.Nein; }
         return PlaneProbetour(wen) ? Privatantwort.Ja : Privatantwort.GehtNicht;
     }
     /// <summary>Man kennt sich, oder ein Bekannter kennt ihn, dem man vertraut (P84).</summary>
@@ -144,20 +144,26 @@ public sealed partial class Beziehungsthema
     /// <summary>Eine Route bei ihm in der Nähe, deren schwerste Stelle einen Punkt schwerer ist, als man kann. ANNAHME: in den nächsten sechs Wochen, sobald beide frei haben.</summary>
     private bool PlaneProbetour(int mentor)
     {
-        int ich = K.Spieler; var feld = Wer(ich).Schwerpunkt; bool eis = feld == Schwerpunkt.EisMixed; int soll = Wer(ich)[eis ? Faehigkeit.Eis : Faehigkeit.Fels] + 1;
-        string ziel = "", route = ""; int abstand = 99;
+        int ich = K.Spieler; bool eis = Wer(ich).Schwerpunkt == Schwerpunkt.EisMixed; if (TourZuZweit(mentor, ich, Wer(ich)[eis ? Faehigkeit.Eis : Faehigkeit.Fels] + 1, true) is not { } f) return false;
+        (_probe, _probeMit) = (f.Nr, mentor); Schreibe(mentor, TextRef.Von("karriere_beziehungen.probetour_geplant", ("wer", Name(mentor)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("am", Datum(f.Abreise.DayNumber)))); return true;
+    }
+    /// <summary>Eine kleine Tour zu zweit in der Gegend dessen, der führt. Gesucht wird die bekannte Route, deren schwerste Stelle dem am nächsten kommt. Nichts, wenn es keinen Termin gibt.</summary>
+    /// <param name="genau">Bei der Probetour zählt die Schwere, egal ob darüber oder darunter. Sonst höchstens so schwer.</param>
+    private Fahrt? TourZuZweit(int mentor, int ich, double soll, bool genau)
+    {
+        string ziel = "", route = ""; double abstand = 99;
         foreach (string z in K.Zeit.Hausberge(mentor).Take(40))
-            foreach (var r in K.Fern.Routen(z)) if (r.Bekannt && Math.Abs(Math.Max(r.Fels, r.Eis) - soll) is var a && a < abstand && r.Stunden < 20) (ziel, route, abstand) = (z, r.Id, a);
-        if (ziel.Length == 0) return false;
+            foreach (var r in K.Fern.Routen(z)) if (r.Bekannt && Math.Abs(Math.Max(r.Fels, r.Eis) - soll) is var a && a < abstand && (genau || Math.Max(r.Fels, r.Eis) <= soll) && r.Stunden < 20) (ziel, route, abstand) = (z, r.Id, a);
+        if (ziel.Length == 0) return null;
         int tage = K.Zeit.Bergtage(ziel, Fahrtart.Tour);
         for (int t = 7; t < 42; t += 7)
         {
             var ab = K.Heute.AddDays(t); if (K.Expeditionen.Genehmigung(ziel, ab, 2).Stand == Genehmigungsstand.Gesperrt || !K.Fahrten.Frei(ich, ab, ab.AddDays(tage + 6)) || !K.Fahrten.Frei(mentor, ab, ab.AddDays(tage + 6))) continue;
             LerntKennen(ich, mentor, Kennenlernort.UeberFreunde);
             if (K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Tour, ziel, route, mentor, new[] { mentor, ich }, ab, tage)).Fahrt is not { } f) continue;
-            (_probe, _probeMit) = (f.Nr, mentor); Schreibe(mentor, TextRef.Von("karriere_beziehungen.probetour_geplant", ("wer", Name(mentor)), ("ziel", K.Regeln.Berge[ziel].Name))); return true;
+            return f;
         }
-        return false;
+        return null;
     }
 
     // ---- Nach einer Tour -------------------------------------------------------------------------------------------------------------------------------------------------
@@ -212,25 +218,27 @@ public sealed partial class Beziehungsthema
     private void PlatzFrei(Fahrt f)
     {
         if (f.Abreise <= K.Heute || !Lebt(f.Leiter)) return;
+        if (FragtNachSchuetzling(f)) return;
         var mentoren = f.Leute.Concat(Bekannte(f.Leiter)).Distinct().Where(m => !IstSpieler(m) && _schueler.ContainsKey(m)).Order().ToArray();
         foreach (int m in mentoren) foreach (int s in Schuetzlinge(m)) if (LegtWortEin(m, s, f.Nr)) return;
     }
 
+    /// <summary>Nur auf eine Expedition und nur mit einer Aufgabe am Berg, die er sich zutraut. Im Staatskader bestimmt der Staat.</summary>
+    private bool PasstAufDenPlatz(int mentor, int schueler, Fahrt f) => f is { Stand: Fahrtstand.Geplant, Art: Fahrtart.Expedition } && IstMentor(mentor, schueler) && !f.Leute.Contains(schueler) && K.Leute.KannKlettern(schueler) && K.Fahrten.Frei(schueler, f.Abreise, f.Rueckkehr) && !K.Expeditionen.Verein(f.Leiter).StartsWith("staat", StringComparison.OrdinalIgnoreCase)
+        && K.Planung.KaemeMit(schueler, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja;
     public bool LegtWortEin(int mentor, int schueler, int fahrtNr)
     {
-        if (K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant, Art: Fahrtart.Expedition } f || !IstMentor(mentor, schueler) || f.Leute.Contains(schueler) || !K.Leute.KannKlettern(schueler) || !K.Fahrten.Frei(schueler, f.Abreise, f.Rueckkehr) || K.Expeditionen.Verein(f.Leiter).StartsWith("staat", StringComparison.OrdinalIgnoreCase)) return false;
-        // Nur mit einer Aufgabe am Berg, die er sich zutraut
-        if (!K.Planung.KaemeMit(schueler, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja) return false;
+        if (K.Fahrten.Finde(fahrtNr) is not { } f || !PasstAufDenPlatz(mentor, schueler, f)) return false;
         if (IstSpieler(f.Leiter) && !IstSpieler(mentor))
         {
             Stelle2("fuersprache", TextRef.Von("karriere_beziehungen.frage_fuersprache", ("wer", Name(mentor)), ("schueler", Name(schueler))), new[] { "nimmt_ihn", "nimmt_ihn_nicht" }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler);
             return f.Leute.Contains(schueler);
         }
         if (mentor != f.Leiter && Vertrauen(f.Leiter, mentor) < ((Wesen(f.Leiter) & Entscheiden.Wesen.Kontrollierend) != 0 ? D.Fuersprache.Kontrollierend : D.Fuersprache.Vertraut)) return false;
-        if (IstSpieler(schueler)) { Stelle2("platz_angebot", TextRef.Von("karriere_beziehungen.frage_platz_angebot", ("wer", Name(mentor)), ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { "ist_dabei", "nicht_dabei" }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler); return f.Leute.Contains(schueler); }
+        if (IstSpieler(schueler)) { Stelle2("platz_angebot", TextRef.Von("karriere_beziehungen.frage_platz_angebot", ("wer", Name(mentor)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("leiter", Name(f.Leiter)), ("dabei", f.Leute.Contains(mentor) ? 1 : 0)), new[] { "ist_dabei", "nicht_dabei" }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler); return f.Leute.Contains(schueler); }
         return Mitgenommen(mentor, schueler, f);
     }
-    private void Stelle2(string art, TextRef text, string[] antworten, int vorschlag, int ohne, DateOnly bis, int von, long zahl, int angabe) => K.Fragen.Stelle("beziehungen/" + art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a)).ToArray(), vorschlag, ohne, bis, von, zahl, angabe.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
+    private void Stelle2(string art, TextRef text, string[] antworten, int vorschlag, int ohne, DateOnly bis, int von, long zahl, int angabe) => Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a)).ToArray(), vorschlag, ohne, bis, von, zahl, angabe.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
     private bool Mitgenommen(int mentor, int schueler, Fahrt f)
     {
         if (!Lebt(schueler) || !K.Leute.KannKlettern(schueler) || !K.Fahrten.Dazu(f, schueler)) return false;
@@ -247,7 +255,7 @@ public sealed partial class Beziehungsthema
         foreach (int m in Mentoren(schueler))
         {
             if (!KoennteZahlen(m, betrag)) continue;
-            if (IstSpieler(m)) { Stelle("mentor_zahlt", TextRef.Von("karriere_beziehungen.frage_mentor_zahlt", ("wer", Name(schueler)), ("betrag", betrag)), new[] { "zahlt", "zahlt_nicht" }, (Zuege(m) & D.MentorZahlt) != 0 ? 0 : 1, 1, 7, schueler, betrag); return; }
+            if (IstSpieler(m)) { Stelle("mentor_zahlt", TextRef.Von("karriere_beziehungen.frage_mentor_zahlt", ("wer", Name(schueler)), ("betrag", betrag)), new[] { "zahlt", "zahlt_nicht", "zahlt_die_haelfte" }, (Zuege(m) & D.MentorZahlt) != 0 ? 0 : 1, 1, 7, schueler, betrag); return; }
             if ((Zuege(m) & D.MentorZahlt) == 0) continue;
             Zahlt(m, schueler, betrag); return;
         }

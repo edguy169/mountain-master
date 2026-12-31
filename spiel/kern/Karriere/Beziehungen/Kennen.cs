@@ -123,7 +123,7 @@ public sealed partial class Beziehungsthema
             {
                 if (f.Leute.Contains(freund) || IstSpieler(freund) || !K.Leute.KannKlettern(freund) || !K.Fahrten.Frei(freund, f.Abreise, f.Rueckkehr) || !K.Planung.KaemeMit(freund, w, f.Ziel, f.Abreise, f.Rueckkehr).Ja) continue;
                 if (IstSpieler(f.Leiter))
-                    K.Fragen.Stelle("beziehungen/mitbringen", TextRef.Von("karriere_beziehungen.frage_mitbringen", ("wer", Name(w)), ("freund", Name(freund))), new[] { TextRef.Von("karriere_beziehungen.antwort_kann_mit"), TextRef.Von("karriere_beziehungen.antwort_diesmal_nicht") },
+                    Fragt("mitbringen", TextRef.Von("karriere_beziehungen.frage_mitbringen", ("wer", Name(w)), ("freund", Name(freund))), new[] { TextRef.Von("karriere_beziehungen.antwort_kann_mit"), TextRef.Von("karriere_beziehungen.antwort_diesmal_nicht") },
                         0, 1, Frist(f.Abreise, 7), w, f.Nr, freund.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
                 // Einen Fremden nimmt er mit, wenn er dem traut, der fragt. Wen er nicht leiden kann, den nicht. ANNAHME
                 else if (Kennt(f.Leiter, freund) ? Sympathie(f.Leiter, freund) >= D.Berg.Grundwert - 10 : Vertrauen(f.Leiter, w) >= D.Berg.Grundwert) K.Fahrten.Dazu(f, freund);

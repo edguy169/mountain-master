@@ -114,9 +114,9 @@ public sealed partial class Geldthema
     // ---- Reicht es? ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Alles, was er für diese Fahrt aufbringen kann: Erspartes, der eigene Beitrag aus Verträgen und der Kredit, den er sich traut.</summary>
-    private int Aufbringen(int wer, string ziel, Fahrtart art)
+    private int Aufbringen(int wer, string ziel, Fahrtart art, int fahrtNr = 0)
     {
-        int da = Konto(wer);
+        int da = Konto(wer); if (fahrtNr > 0 && K.Beziehungen.FuerDieFahrt(wer, fahrtNr) is { } nur) da = Math.Min(da, nur);
         // Für Training und normale Touren nimmt niemand Kredit auf (P220). ANNAHME: Jede Expedition ist ein großes Projekt
         bool traum = K.Planung.Lebenstraum(wer)?.Berg == ziel;
         if ((art == Fahrtart.Expedition || traum) && !IstSpieler(wer)) da += TrautSichKredit(wer, traum);
@@ -169,7 +169,7 @@ public sealed partial class Geldthema
                 int r = K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten, braucht = teile[w] + r - k.NurFuer(w);
                 // Der verlorene Lohn zählt genauso wie Reise und Träger (P218)
                 foreach (var x in _geld[w].Frei) if (x.Fahrt == f.Nr && !IstSpieler(w)) braucht += x.Verlust;
-                if (braucht > 0 && Aufbringen(w, f.Ziel, f.Art) is var da && da < braucht) { (wer, fehlt) = (w, braucht - da); break; }
+                if (braucht > 0 && Aufbringen(w, f.Ziel, f.Art, f.Nr) is var da && da < braucht) { (wer, fehlt) = (w, braucht - da); break; }
             }
             if (wer == 0) break;
             Melde(new GeldFehlt(wer, f, fehlt));

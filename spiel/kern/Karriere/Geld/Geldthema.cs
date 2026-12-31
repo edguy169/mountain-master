@@ -40,7 +40,7 @@ public sealed partial class Geldthema : Thema, IGeld
     private string Land(int wer) => R.Land(Wer(wer), K.Heute.Year);
     private bool ImSueden(int wer) => R.ImSueden(Wer(wer).Heimat);
     /// <summary>Beim Spieler wird jeden Monat einzeln gebucht, bei allen anderen nachgerechnet. Der alte und der neue tauschen.</summary>
-    protected override void SpielerWechselt(int alt, bool kannteWelt) { _buchungen.Clear(); foreach (int w in new[] { alt, K.Spieler }) if (K.Bestand.Lebt(w)) Rechne(w, _geld[w]); }
+    protected override void SpielerWechselt(int alt, bool kannteWelt) { _buchungen.Clear(); _ratNein.Clear(); (_sorgeAm, _arbeitAm) = (0, 0); foreach (int w in new[] { alt, K.Spieler }) if (K.Bestand.Lebt(w)) Rechne(w, _geld[w]); }
     private bool IstSpieler(int wer) => wer == K.Spieler && wer != 0;
 
     protected override void Kommt(Mensch p)

@@ -282,6 +282,7 @@ public sealed partial class Planungsthema
         if (!_kopf.TryGetValue(wer, out var k) || k.Traum is not { } t || !K.Bestand.Lebt(wer)) return; Melde(new TraumInFrage(wer, t.Vorsatz)); if (SelbstDran(wer)) { FrageObNoch(wer, t); return; } var w = Wesen(wer); if (R.Hat(w, "stur")) return;
         if (K.Leute.Verfassung(wer) >= 40 && !(R.Hat(w, "leicht entmutigt") && t.Gescheitert > 0) && TraumGefahr(wer, k, t) <= Grenze(wer, w, Zielgewicht.Traum)) return; GibtAuf(wer, k);
     }
+    public void GibTraumAuf(int wer) { if (K.Bestand.Lebt(wer) && _kopf.TryGetValue(wer, out var k)) GibtAuf(wer, k); }
     private void GibtAuf(int wer, Denkstand k)
     {
         if (k.Traum is not { } t) return; int nr = t.Nr; NimmTraum(wer, k, null); k.Zuletzt = nr; Enttaeuscht(wer, R.VerfassungAufgeben); foreach (var p in k.Plaene.Where(p => p.Art == Vorhabenart.Traum && p.Fahrt == 0).ToArray()) Streiche(k, p); Melde(new TraumGeaendert(wer, t.Vorsatz, null)); if (!SelbstDran(wer)) DenktNach(wer, 30 + (int)Wuerfel.RandRange(60));

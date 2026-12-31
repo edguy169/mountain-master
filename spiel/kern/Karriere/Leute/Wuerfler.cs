@@ -1,7 +1,7 @@
 namespace MountainMaster.Kern.Karriere.Leute;
 
 /// <summary>Was bei jemandem schon feststeht, der sonst gewürfelt wird.</summary>
-internal sealed record Vorgabe(int? Alter = null, int? Punkte = null, int Hoechstens = 10, int Fuehrung = 0, bool KlettertNicht = false, string? Ort = null, string? Nachname = null, string? Liste = null, Schwerpunkt? Feld = null, Talentstufe? Talent = null, byte[]? Werte = null, bool? Frau = null);
+internal sealed record Vorgabe(int? Alter = null, int? Punkte = null, int Hoechstens = 10, int Fuehrung = 0, bool KlettertNicht = false, string? Ort = null, string? Nachname = null, string? Liste = null, Schwerpunkt? Feld = null, Talentstufe? Talent = null, byte[]? Werte = null, bool? Frau = null, string? Vorname = null);
 
 /// <summary>Würfelt Leute, so wie sie das Konzept beschreibt (Kapitel Wie viel Können jemand bekommt, P82, P203, P206, P310). Für den Start, den Nachwuchs, Verwandte und die Kindheit derselbe.</summary>
 internal sealed class Wuerfler
@@ -25,6 +25,7 @@ internal sealed class Wuerfler
             n.SherpaGewaehlt = sherpa ?? SherpaAmOrt(r, n);
             if (v.Nachname is { } familie)
             {
+                if (v.Vorname is { Length: > 0 } ruf && !_kartei.Namen.Contains((ruf + " " + familie).Trim())) { (vor, nach) = (ruf, familie); break; }
                 try { var name = a.Namen.Wuerfle(r.RandRange(1L << 31), v.Liste!, n.Frau, jahr - alter, land, x => _kartei.Namen.Contains(x) || a.Figurennamen.Contains(x), familie); (vor, nach) = (name.Vorname, name.Nachname); break; }
                 catch (NamenAusgegangen) { v = v with { Nachname = null, Ort = null }; continue; }      // dann heißt das Kind eben anders
             }

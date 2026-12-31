@@ -83,6 +83,7 @@ public sealed partial class Geldregeln
     public bool LebtLieber(IReadOnlyCollection<string> zuege) => zuege.Any(_lebtLieber.Contains);
     public int Wohnpunkte(IReadOnlyCollection<string> zuege, bool sympathieAb80, bool imEigenen) =>
         zuege.Count(_wohnPlus.Contains) - zuege.Count(_wohnMinus.Contains) + (sympathieAb80 ? 1 : 0) + (imEigenen && !LebtLieber(zuege) ? 1 : 0);
+    public int ZeltAb => _r.Daten["lebensstandard"].GetProperty("zelt_ab_punkten").GetInt32();
     /// <summary>Welcher Teil vom Einkommen ins Leben fließen soll.</summary>
     public double SollAnteil(int punkte) => _r.Daten["lebensstandard"].GetProperty("anteil_ins_leben_nach_punkten").GetProperty(Math.Clamp(punkte, -2, 2).ToString(I)).GetDouble();
     /// <summary>Welcher Teil wirklich ins Leben fließt, so wie es dieser Partner sieht.</summary>

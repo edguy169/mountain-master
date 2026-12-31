@@ -139,6 +139,10 @@ public interface IPlanung
     void Frage(int wer, int fragt, string ziel, DateOnly von, DateOnly bis, string antwort, long zahl);
     /// <summary>Etwas hat seine Pläne umgeworfen, er denkt in den nächsten Tagen neu nach (P343).</summary>
     void PlaneNeu(int wer);
+    /// <summary>Er gibt seinen Lebenstraum auf und sucht sich nach einer Weile etwas anderes, etwa weil ihm ein guter Freund abgeraten hat.</summary>
+    void GibTraumAuf(int wer) { }
+    /// <summary>Seine Figur schlägt dem Spieler jetzt gleich eine Tour vor.</summary>
+    void SchlagVor(int wer) { }
 
     // ---- Nur vom Gerüst ----
     /// <summary>Einer ist ausgefallen. Fahren die anderen trotzdem? Gibt den Leiter, der alte oder ein neuer aus der Gruppe, oder nichts, dann platzt die Fahrt.</summary>

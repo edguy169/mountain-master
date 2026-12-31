@@ -28,7 +28,7 @@ public sealed partial class Geldthema
             if (!_vertraege.TryGetValue((int)f.Zahl, out var v)) return;
             if (wahl == 0) Unterschrieben(v); else Weg(v);
         });
-        VerbindeStiftung(); VerbindeMedien(); VerbindeRechte();
+        VerbindeStiftung(); VerbindeMedien(); VerbindeRechte(); VerbindeEreignisse();
     }
 
     protected override void NeueWelt()
@@ -262,7 +262,8 @@ public sealed partial class Geldthema
 
     // ---- Vom Angebot zum Vertrag ------------------------------------------------------------------------------------------------------------------
 
-    private void Biete(Vertrag v, int jahre)
+    /// <param name="vorher">Was der alte Vertrag brachte, wenn er nur verlängert wird.</param>
+    private void Biete(Vertrag v, int jahre, (int Fixum, int Beitrag)? vorher = null)
     {
         var g = R.Gib(v.Geber);
         if (v.Nr == 0)
@@ -275,7 +276,7 @@ public sealed partial class Geldthema
         v.Von = K.Heute;
         v.Bis = jahre > 0 ? new DateOnly(K.Heute.Year + jahre - 1, 12, 31) : null;
         if (!IstSpieler(v.Wer)) { Unterschrieben(v); return; }
-        v.Angebot = true;
+        v.Angebot = true; if (vorher is var (fixum, beitrag)) { FragtNachVerlaengerung(v, g, fixum, beitrag); return; }
         K.Fragen.Stelle("geld/vertrag", Geldtexte.Angebot(g, v, Firmentage(g)), new[] { Geldtexte.Ja, Geldtexte.Nein }, 0, 1, K.Heute.AddDays(30), zahl: v.Nr);
     }
 
@@ -283,7 +284,7 @@ public sealed partial class Geldthema
     {
         var g = R.Gib(v.Geber);
         v.Angebot = false;
-        v.Tage = 0;
+        v.Tage = 0; if (IstSpieler(v.Wer) && Firmentage(g) > 0) MerkeAuftritte(K.Heute.Year);
         Melde(new VertragGeschlossen(v.Wer, g.Geberart, g.Name, v.Fixum + v.Beitrag, 0));
         Stellt(v);
         Rechne(v.Wer, _geld[v.Wer]);
@@ -308,15 +309,15 @@ public sealed partial class Geldthema
         if (_vertragVon.TryGetValue(v.Wer, out var l)) { l.Remove(v); if (l.Count == 0) _vertragVon.Remove(v.Wer); }
     }
 
-    private void Beende(Vertrag v)
+    private void Beende(Vertrag v, string grund)
     {
-        var g = R.Gib(v.Geber);
+        var g = R.Gib(v.Geber); if (IstSpieler(v.Wer) && K.SpielerLebt) VertragVorbei(g, grund);
         Weg(v);
         Melde(new VertragBeendet(v.Wer, g.Geberart, g.Name));
         if (_geld.Finde(v.Wer) is { } s) Rechne(v.Wer, s);
     }
 
-    public void KuendigeVertrag(int nr) { if (_vertraege.TryGetValue(nr, out var v) && !v.Angebot) Beende(v); }
+    public void KuendigeVertrag(int nr) { if (_vertraege.TryGetValue(nr, out var v) && !v.Angebot) Beende(v, "selbst"); }
 
     public void FuerDieFirma(int wer, double tage)
     {
@@ -340,21 +341,21 @@ public sealed partial class Geldthema
         int schon = v.Vorgriff;
         (v.Passte, v.Verletzt, v.Tage, v.Rest, v.Vorgriff) = (false, false, 0, Math.Max(0, v.Beitrag - schon), 0);
         bool lange = v.Ohne >= R.D.GetProperty("foerderer").GetProperty("jahre_ohne").GetInt32();
-        if (!g.Gibt(jahr) || faul || ImKader(v.Wer) || K.Ruhm.Stand(v.Wer) == Karrierestand.Rente) { Beende(v); return; }
+        if (!g.Gibt(jahr) || faul || ImKader(v.Wer) || K.Ruhm.Stand(v.Wer) == Karrierestand.Rente) { Beende(v, !g.Gibt(jahr) ? "geber_weg" : faul ? "tage_fehlen" : ImKader(v.Wer) ? "kader" : "aufgehoert"); return; }
         if (g.Art != "firma")
         {
             bool talente = (g.ZieleIm(jahr) & Foerderziel.Talente) != 0;
-            if (lange || talente && K.Bestand.Alter(v.Wer) >= R.D.GetProperty("foerderer").GetProperty("talente_schluss").GetInt32()) { Beende(v); return; }
+            if (lange || talente && K.Bestand.Alter(v.Wer) >= R.D.GetProperty("foerderer").GetProperty("talente_schluss").GetInt32()) { Beende(v, lange ? "nichts_passendes" : "zu_alt"); return; }
             Teile(v, g);
             v.Rest = Math.Max(0, v.Rest - schon);
         }
         else if (v.Bis is { } bis && bis < K.Heute)
         {
             // Danach wird neu verhandelt, mit dem Ansehen oder Ruhm von heute, oder es ist Schluss
-            if (lange || Laufzeit(v.Wer, g) is not { } neu || !IstSpieler(v.Wer) && !Unterschreibt(v.Wer, Geberart.Firma)) { Beende(v); return; }
-            Firmensumme(v, g);
+            if (lange || Laufzeit(v.Wer, g) is not { } neu || !IstSpieler(v.Wer) && !Unterschreibt(v.Wer, Geberart.Firma)) { Beende(v, lange ? "nichts_passendes" : "zu_unbekannt"); return; }
+            var alt = (v.Fixum, v.Beitrag); Firmensumme(v, g);
             v.Rest = Math.Max(0, v.Rest - schon);
-            Biete(v, neu);
+            Biete(v, neu, alt);
             return;
         }
         Stellt(v);
