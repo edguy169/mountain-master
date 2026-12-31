@@ -111,7 +111,9 @@ public static class Spieltest
                 if (w.Count > 1 && S(w[0]!["art"]).Length > 0) umgekehrt[S(t.Werte["titel"])] = umgekehrt.GetValueOrDefault(S(t.Werte["titel"])) + 1;
                 if (wartetBesser && w.FirstOrDefault(x => S(x!["name"]) == "Go on") is { } hin) { t.Klick("wahl", ("nr", hin["nr"]!.DeepClone())); continue; } t.Klick("wahl", ("nr", (w.FirstOrDefault(x => S(x!["art"]).Length == 0 || S(x["meinung"]).Contains("might work") || umgekehrt.GetValueOrDefault(S(t.Werte["titel"])) >= 2) ?? w[0])!["nr"]!.DeepClone())); continue;
             }
-            Ist.Gleich(Seitennamen.Expedition, hier, "unerwartete Seite"); var j = t.Werte["jetzt"]!.AsArray(); string jetzt = Jetzt(t), plan = string.Join("; ", t.Werte["plan"]!.AsArray().Select(x => S(x!["name"]) + " " + S(x["wert"])));
+            Ist.Gleich(Seitennamen.Expedition, hier, "unerwartete Seite"); var j = t.Werte["jetzt"]!.AsArray();
+            // Ohne Lager fragt das Spiel nach dem Abstieg, was noch kommt. Die Prüfung geht dann heim
+            if (j.FirstOrDefault(x => x!["knoepfe"]!.AsArray().Any(k => S(k) == "With other people") && !S(x["knoepfe"]![0]).Contains("again")) is { } zurueck) { t.Klick("jetzt", ("nr", zurueck["nr"]!.DeepClone()), ("knopf", zurueck["knoepfe"]!.AsArray().Select(S).ToList().IndexOf("Go home"))); continue; } string jetzt = Jetzt(t), plan = string.Join("; ", t.Werte["plan"]!.AsArray().Select(x => S(x!["name"]) + " " + S(x["wert"])));
             if (aus is not null && jetzt != vorher) aus.WriteLine($"{S(t.Werte["leiste"]!["datum"])} {S(t.Werte["leiste"]!["ort"])} | {jetzt} | {plan}"); vorher = jetzt;
             if (Streng) Ist.Wahr(j.Count > 0 && j.Any(x => S(x!["grund"]).Length > 0 || x["knoepfe"]!.AsArray().Count > 1), "unter „Was jetzt?“ steht nicht, warum: " + jetzt); var erster = j.FirstOrDefault(x => x!["knoepfe"]!.AsArray() is { Count: > 0 } k && !S(k[0]).Contains("back") && S(k[0]) != "Open the plan");
             bool wartet = erster is not null && S(erster["knoepfe"]![0]).Contains("anyway"); gewartet = wartet ? gewartet + 1 : 0;          // zehn Tage wartet er auf gutes Wetter, dann geht er trotzdem los

@@ -49,7 +49,7 @@ public sealed partial class Spielwerte
     /// <summary>Alle neu, passend zur Route, so viele wie der Stil üblicherweise hat (P29). Man selbst bleibt.</summary>
     public void TeamWuerfeln()
     {
-        Sicher(); if (_t.Laeuft) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes && Allein && !IstAbenteuer) SetzeStil(Expeditionsart.Alpinstil);
+        Sicher(); if (_t.Laeuft && !_t.Umbesetzen) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes && Allein && !IstAbenteuer) SetzeStil(Expeditionsart.Alpinstil);
         var (von, bis) = !Eigenes || IstAbenteuer ? (2, 4) : _z.Stil switch { Expeditionsart.Belagerung => (8, 12), Expeditionsart.Unterstuetzt => (2, 8), Expeditionsart.Selbststaendig => (2, 6), _ => (2, 4) };
         int zahl = (int)W.RandInt(von, bis) - (Eigenes ? 1 : 0); foreach (var k in Gewuerfelt(t, zahl, null)) Nimm(t, k, -VorlageVon(k));
     }
@@ -74,12 +74,12 @@ public sealed partial class Spielwerte
     public void GewuerfeltDazu() { Sicher(); Dazu(Gezeigt, true); }
     private void Dazu(TeamStand t, bool gewuerfelt)
     {
-        if (_t.Laeuft || t.Leute.Count >= HoechstensLeute) return; var k = Gewuerfelt(t, 1, gewuerfelt ? null : Stufen[_z.Vorlage])[0]; Nimm(t, k, gewuerfelt ? -VorlageVon(k) : (int)Stufen[_z.Vorlage]);
+        if (_t.Laeuft && !_t.Umbesetzen || t.Leute.Count >= HoechstensLeute) return; var k = Gewuerfelt(t, 1, gewuerfelt ? null : Stufen[_z.Vorlage])[0]; Nimm(t, k, gewuerfelt ? -VorlageVon(k) : (int)Stufen[_z.Vorlage]);
     }
     private void Nimm(TeamStand t, Kletterer k, int woher) { t.Leute.Add(k.Nummer); _z.Woher[k.Nummer] = woher; if (ReferenceEquals(t, _z.Teams[0]) && t.Leute.Count > 1 && Allein) _z.Stil = Expeditionsart.Alpinstil; }
-    private void Weg(TeamStand t, int nummer) { if (!t.Leute.Remove(nummer)) return; _z.Woher.Remove(nummer); if (_kern.Kartei.Finde(nummer) is { } k) _kern.Kartei.Entferne(k); }
+    private void Weg(TeamStand t, int nummer) { if (!t.Leute.Remove(nummer)) return; if (_t.Umbesetzen && _t.TeamVorher.Contains(nummer)) return; _z.Woher.Remove(nummer); if (_kern.Kartei.Finde(nummer) is { } k) _kern.Kartei.Entferne(k); }
 
-    public void PersonWeg(int nr) { if (_t.Laeuft || nr < 0 || nr >= Gezeigt.Leute.Count || nr == 0 && Eigenes) return; Weg(Gezeigt, Gezeigt.Leute[nr]); }     // sich selbst kann man nicht wegschicken
+    public void PersonWeg(int nr) { if (_t.Laeuft && !_t.Umbesetzen || nr < 0 || nr >= Gezeigt.Leute.Count || nr == 0 && Eigenes) return; Weg(Gezeigt, Gezeigt.Leute[nr]); }     // sich selbst kann man nicht wegschicken
 
     // ---- Profil -------------------------------------------------------------------------------------------------------------------
 

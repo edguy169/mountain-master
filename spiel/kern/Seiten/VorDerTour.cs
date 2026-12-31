@@ -102,8 +102,8 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("weg", "Remove (Antwort werte)", d => { W.PersonWeg(Zahl(d, "nr")); return null; }, nr);
         Auswahl("profil", "Profile (Antwort zeige)", d => { W.ProfilWaehlen(Zahl(d, "nr")); return Seitennamen.Profil; }, nr);
         Auswahl("leiter", "Diese Person leitet die Expedition (Antwort werte)", d => { W.LeiterWaehlen(Zahl(d, "nr")); return null; }, nr);
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Ziel);
-        Auswahl("weiter", "Next (Antwort zeige)", _ => W.IstAbenteuer ? Seitennamen.Proviant : W.OhneRoute && !W.TourLaeuft ? kern.GeheLos() : Seitennamen.Packliste);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Umbesetzt ? W.UmbesetzenAbbrechen() : Seitennamen.Ziel);
+        Auswahl("weiter", "Next (Antwort zeige)", _ => W.Umbesetzt ? W.UmbesetztWeiter() : W.IstAbenteuer ? Seitennamen.Proviant : W.OhneRoute && !W.TourLaeuft ? kern.GeheLos() : Seitennamen.Packliste);
     }
 
     protected override JsonObject Werte() => W.Team();

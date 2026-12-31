@@ -60,7 +60,7 @@ public sealed partial class Spielwerte
     private string Weiter()
     {
         if (Lehre is not null && !_t.Expedition) return LehreWeiter(); if (_kern.Szenen is not { } f) return TourSeite; if (f.Weiter() is not null) return Seitennamen.AmBerg;
-        if (_t.Erkundet) return NachErkundung(); return _t.Expedition ? NachEtappe() : Beende();
+        if (_t.Erkundet) return NachErkundung(); return _t.Expedition ? NachEtappe() : ZurueckOderSchluss();
     }
 
     private string Beende()
@@ -203,8 +203,11 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), z.Name.Schluessel == "szene.bericht_linie" && _t.Bericht?.Linie is { Name.Length: > 0 } eigen && WirklichEigen(eigen) ? eigen.Name : Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["zeilen"] = Liste(zeilen.Take(3).Concat(Zeitzeilen()).Concat(zeilen.Skip(3))) };
+        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["zeilen"] = Liste(zeilen) };
     }
+    /// <summary>Was zu dem Ziel gehört, das gerade zu Ende ist, die Zeit auf der Uhr gleich nach den ersten drei Zeilen.</summary>
+    private IEnumerable<JsonObject> Zielzeilen() { var z = (_t.Expedition ? Expeditionsbericht() : Tourzeilen()).ToList(); return z.Take(3).Concat(Zeitzeilen()).Concat(z.Skip(3)); }
+    private IEnumerable<JsonObject> Tourzeilen() => (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), z.Name.Schluessel == "szene.bericht_linie" && _t.Bericht?.Linie is { Name.Length: > 0 } eigen && WirklichEigen(eigen) ? eigen.Name : Zahlen(z), Berichtart(z)));
     /// <summary>Große Zahlen bekommen die Trennzeichen der Sprache.</summary>
     private string Zahlen(Berichtszeile z) => z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);
     private static string Berichtart(Berichtszeile z) => z.Art == "tot" || z.Art == "ausgang" && z.Wert.Schluessel.Contains("tot", StringComparison.Ordinal) ? "achtung" : z.Art is "neu" or "gipfel" ? "ok" : "";

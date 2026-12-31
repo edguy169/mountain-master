@@ -15,9 +15,9 @@ public sealed partial class Spielwerte
 
     /// <summary>Plant und beginnt die Expedition, der Spieler leitet sie. Nein, wenn es auf dieser Linie keine Plätze für Lager gibt.</summary>
     /// <param name="alt">Die Expedition, die im selben Basislager auf eine andere Linie umzieht. Ihre Leute sind schon da und behalten, wie es ihnen geht.</param>
-    private bool StarteExpedition(DateOnly tag, Expedition? alt = null)
+    private bool StarteExpedition(DateOnly tag, Expedition? alt = null, bool schonDa = false)
     {
-        var linie = _kern.Ansicht.LinieAus(Planlinie); var g = _kern.Gelaende!; var packs = Gepackt(); if (alt is null && !_t.OhneRoute) _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, tag); if (alt is not null) packs.RemoveAll(p => alt.Leute.FirstOrDefault(l => l.Nummer == p.Wer) is { Da: false }); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToList(); var traeger = new HashSet<int>();
+        var linie = _kern.Ansicht.LinieAus(Planlinie); var g = _kern.Gelaende!; var packs = Gepackt(); if (alt is null && !schonDa && !_t.OhneRoute) _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, tag); if (alt is not null) packs.RemoveAll(p => alt.Leute.FirstOrDefault(l => l.Nummer == p.Wer) is { Da: false }); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToList(); var traeger = new HashSet<int>();
         // Am Everest entscheidet die Seite, von der man kommt (P165): Von Norden sind es Leute aus Tibet
         if (alt is not null) { var ht = alt.Da.Where(l => l.Hochtraeger).Select(l => l.M).ToArray(); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); } else if (_z.Hochtraeger > 0) { string land = _kern.Hochtraegerregeln.LandAm(_z.Berg); if (land == Nepal && g.Y[linie.Start] > g.Y[linie.Ziel]) land = China; var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), g.Z[linie.Start], tag, land); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); }
         // Wer leitet, plant auch. Beim Umziehen auf eine andere Route bleibt es derselbe, solange er da ist
@@ -137,7 +137,7 @@ public sealed partial class Spielwerte
     private string NachErkundung()
     {
         _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); _t.TageErkundet += ende.DayNumber - _kern.Bergtour!.Verlauf.Beginn.DayNumber; bool lebe = !_kern.Koerper(_t.Ich).Tot, heil = Gruppe is { Stand: Gruppenstand.Unten }; if (!lebe || !heil) { _t.Erkundet = false; return Beende(); }
-        _t.Erkundet = _t.Unterwegs = false; foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) { int i = _z.Teams[0].Leute.IndexOf(n); _z.Teams[0].Leute.Remove(n); _z.Packliste!.RemoveAt(i); _z.GepacktFuer = Packschluessel; } StelleTour(ende, false); BisHeute(ende); return Seitennamen.Expedition;
+        _t.Erkundet = _t.Unterwegs = false; foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) { int i = _z.Teams[0].Leute.IndexOf(n); if (i < 0) continue; _z.Teams[0].Leute.RemoveAt(i); if (_z.Packliste is { } pl && i < pl.Count) pl.RemoveAt(i); _z.GepacktFuer = Packschluessel; } StelleTour(ende, false); BisHeute(ende); return Seitennamen.Expedition;
     }
 
     // ---- Expedition -------------------------------------------------------------------------------------------------------------------------------------------
@@ -178,12 +178,13 @@ public sealed partial class Spielwerte
         if (Lehrdinge() is { } lehre) return lehre; if (Eigendinge() is { } eigene) return eigene;
         if (RueckwegFehlt()) l.Add(new(T("seite.warnung_rueckweg"), (T("seite.warnung_rueckweg_packen"), () => Seitennamen.Packliste)));
         if (_t.OhneRoute) { if (Gruppe is not null) l.Add(ErstAnsehen()); return l; }
+        if (Ex is null && _t.Zurueck) l.Add(new(T("seite.zurueck_titel"), Weitermachen(true).ToArray()));
         if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) }); return l; }
         if (x.Fragt is { } stand)
         {
             var wahl = new List<(string, Func<string>)>();
             if (x.KannNochmal) wahl.Add((T("seite.spiel_nochmal"), () => { x.NochEinVersuch(); return Seitennamen.Expedition; }));
-            if (KannWechseln) wahl.Add((T("seite.grund_andere_route"), RouteSuchen));
+            wahl.AddRange(Weitermachen(false));
             wahl.Add((T("seite.spiel_heimfahren"), () => { x.FahrHeim(); return NachTag(); }));
             l.Add(new(T("seite.spiel_wie_weiter"), wahl.ToArray()) { Grund = T("seite.spiel_wie_weiter_" + (x.Leute.Any(p => p.WarOben) && !x.KannNochmal ? "oben" : stand == Expeditionsstand.ZeitVorbei ? "zeit" : stand == Expeditionsstand.NachUnglueckSchluss ? "unglueck" : "keiner")) }); return l;
         }
@@ -378,6 +379,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage == NaechstesZiel) return Bau(T("seite.zurueck_anderer_berg"), AndereBerge().Select(b => Bergname(b)).Append(T("allgemein.zurueck")));
         if (_t.Frage is AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe) return Bau(T(_t.Frage == AbenteuerUmkehren ? "seite.abenteuer_frage_umkehren" : _t.Frage == AbenteuerAllein ? "seite.abenteuer_frage_allein" : "seite.abenteuer_frage_hilfe"), new[] { T(_t.Frage == AbenteuerUmkehren ? "entscheiden.was_umkehren" : _t.Frage == AbenteuerAllein ? "entscheiden.was_allein" : "seite.abenteuer_tat_hilfe"), T("seite.abenteuer_frage_nein") });
         if (_t.Frage == HeimFrage) return Bau(T("seite.heim_frage"), new[] { T("seite.heim_ja"), T("seite.heim_nein") });
         if (_t.Frage == AlleinWeiter) return Bau(T("seite.spiel_allein_frage"), new[] { T("seite.spiel_allein_ja"), T("seite.spiel_allein_nein") });
@@ -394,6 +396,7 @@ public sealed partial class Spielwerte
             case KeineLagerHier: if (nr != 0) return Seitennamen.Packliste; if (Ex is { } laeuft && !NichtsAmBerg(laeuft)) return PackenAbbrechen(); SetzeStil(Expeditionsart.Alpinstil); Packe(); return FertigGepackt();
             case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
+            case NaechstesZiel: return nr >= 0 && AndereBerge().ElementAtOrDefault(nr) is { } neu ? AndererBerg(neu) : Seitennamen.Expedition;
             case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
             case HeimFrage: if (nr != 0 || Ex is not { } h) return Seitennamen.Expedition; h.GehHeim(_t.Ich); return NachTag();
             case AlleinWeiter: if (nr >= 0) Ex?.GehtAllein(nr == 0); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();
@@ -425,7 +428,7 @@ public sealed partial class Spielwerte
     private IEnumerable<JsonObject> Expeditionsbericht()
     {
         if (_kern.Expedition is not { } x) yield break; string Wer(IEnumerable<int> l) => string.Join(", ", l.Select(n => n == _t.Ich ? T("szene.du") : K(n).Name)); bool tot = !Mich2(x).M.Lebt;
-        yield return Paar(T("szene.bericht_ausgang"), Gross(T(tot ? "szene.ausgang_tot" : x.Stand == Expeditionsstand.Laeuft ? "leiten.stand_ohne_ausweg" : Leitentexte.Schluessel(x.Stand))), tot ? "achtung" : ""); yield return Paar(T("szene.bericht_linie"), Zielname); yield return Paar(T("szene.bericht_dauer"), Tage(Math.Max(1, x.TagNr)));
+        yield return Paar(T("szene.bericht_ausgang"), Gross(T(tot ? "szene.ausgang_tot" : x.Stand != Expeditionsstand.Laeuft ? Leitentexte.Schluessel(x.Stand) : x.Gipfel.Count > 0 ? Leitentexte.Schluessel(Expeditionsstand.Fertig) : x.Fragt is { } offen ? Leitentexte.Schluessel(offen) : "leiten.stand_ohne_ausweg")), tot ? "achtung" : ""); yield return Paar(T("szene.bericht_linie"), Zielname); yield return Paar(T("szene.bericht_dauer"), Tage(Math.Max(1, x.TagNr)));
         foreach (var g in x.Gipfel) yield return Paar(T("szene.bericht_gipfel"), T("seite.spiel_gipfel_wer", ("tag", Fmt.TagMonat(g.Tag)), ("wer", Wer(g.Leute))), "ok"); if (x.Gipfel.Count == 0) yield return Paar(T("szene.bericht_hoechster"), Fmt.Meter(x.Lager[Math.Clamp(x.NaechstesLager - 1, 0, x.Letztes)].Hoehe));
         var verletzt = x.Leute.Where(l => l.M.Lebt && l.M.Koerper.Leiden.Any(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen)).Select(l => T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", string.Join(", ", l.M.Koerper.Leiden.Where(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen).Select(y => T(Koerpertexte.Schluessel(y.Art))))))).ToArray(); yield return Paar(T("szene.bericht_verletzt"), verletzt.Length == 0 ? T("szene.niemand") : string.Join("; ", verletzt));
         foreach (var h in _kern.AlleinHeim.DistinctBy(h => h.Nummer)) yield return Paar(T("seite.spiel_allein_heim"), h.Tage is { } t ? T("seite.spiel_allein_heim_da", ("wer", Wer(new[] { h.Nummer })), ("tage", Tage(t))) : T("seite.spiel_allein_heim_nicht", ("wer", Wer(new[] { h.Nummer }))), h.Tage is null ? "achtung" : "");

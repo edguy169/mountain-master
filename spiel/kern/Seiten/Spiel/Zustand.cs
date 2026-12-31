@@ -110,6 +110,20 @@ public sealed class Tourstand
     public bool Erkundet { get; set; }
     /// <summary>Was der letzte Tag am Berg gebracht hat, in ganzen Sätzen, und bis wohin die Seile vorher hingen (SPIELTEST-2, Punkt 14).</summary>
     public List<string> Abend { get; set; } = new();
+    /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
+    public bool Zurueck { get; set; }
+    /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
+    public List<List<string[]>> Ziele { get; set; } = new();
+    public Tourbericht? Letzter { get; set; }
+    public bool NurGemerkt { get; set; }
+    /// <summary>Für ein neues Ziel wird gerade gewählt und gepackt, das Alte gilt noch.</summary>
+    public bool NeuesZiel { get; set; }
+    public bool Umbesetzen { get; set; }
+    public string BergVorher { get; set; } = "";
+    public string RouteVorher { get; set; } = "";
+    public Planlinie? LinieVorher { get; set; }
+    public Planlinie? LinieVon { get; set; }
+    public List<int> TeamVorher { get; set; } = new();
     /// <summary>Der Spieler setzt gerade die Lager in der Bergzeichnung.</summary>
     public bool Lagerwahl { get; set; }
     public int SeileVorher { get; set; } = -1;
