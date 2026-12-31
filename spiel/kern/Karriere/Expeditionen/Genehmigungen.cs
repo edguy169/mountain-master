@@ -1,0 +1,195 @@
+using System.Globalization;
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Karriere.Expeditionen;
+
+// Genehmigungen beantragen, bekommen, umbuchen und verlieren (P12, P75, P185, P247, P288)
+public sealed partial class Expeditionsthema
+{
+    private sealed class Antrag { public int Fahrt, Preis, Gestellt, Von, Bis; public string Land = "", Ziel = ""; public Platzart Platz; public Reisezeit Saison; public bool Erteilt, Umgebucht; }
+    private readonly SortedDictionary<int, Antrag> _antrag = new(); private int _entscheidAm;
+    /// <summary>In welchem Land jemand gesperrt ist, bis wann, was er noch zahlen muss und das wievielte Mal.</summary>
+    private sealed class Sperre { public string Land = ""; public int Bis, Offen, Mal; }
+    private readonly SortedDictionary<int, List<Sperre>> _sperre = new();
+
+    private void VerbindeGenehmigungen()
+    {
+        Faellig("expeditionen/entscheid", _ => Entscheide()); Faellig("expeditionen/darf", v => DarfErLos((int)v.Zahl));
+        Auf<FahrtGeplant>(m => { if (m.Fahrt.Von is "planung" or "expeditionen") MerkeDarf(m.Fahrt); }); Auf<FahrtVerschoben>(m => { MerkeDarf(m.Fahrt); Umbuchen(m.Fahrt); });
+        Auf<FahrtGeplatzt>(m => GebuehrWeg(m.Fahrt)); Auf<FahrtVorbei>(m => { _antrag.Remove(m.Fahrt.Nr); _dach.Remove(m.Fahrt.Nr); }); Auf<JahrBeginnt>(_ => { NeueSperren(); ZahltStrafen(); }); Auf<Gestorben>(m => _sperre.Remove(m.Wer));
+        K.Fragen.BeiAntwort("expeditionen/antrag", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f) NachAntrag(f, q.Angabe.Split(' ')[wahl]); });
+        K.Fragen.BeiAntwort("expeditionen/leer", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f) return; var a = q.Angabe.Split(' '); if (a[wahl].StartsWith("frei:", StringComparison.Ordinal)) { var ab = DateOnly.FromDayNumber(int.Parse(a[wahl][5..], CultureInfo.InvariantCulture)); var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, ab).Count > 0) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); else Melde(new FahrtVerschoben(f, alt)); } else NachAntrag(f, a[wahl]); });
+    }
+
+    /// <summary>Beim Laden und beim Bauen der Welt rechnet das Geld schon, bevor der Ruhm und dieses Thema so weit sind.</summary>
+    private bool _da;
+
+    // ---- Fragen --------------------------------------------------------------------------------------------------------------------------------------------
+
+    private string Herkunft(int wer) => K.Regeln.LandDeutsch(Wer(wer).Land);
+    private Erlaubnisregel Regel(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => R.Erlaubnis(K.Regeln.Berge[ziel], tag, wer == 0 ? "" : Herkunft(wer), leute, hochtraeger);
+    public Genehmigungsauskunft Genehmigung(string ziel, DateOnly tag, int leute) => Als(Regel(0, ziel, tag, leute));
+    private static Genehmigungsauskunft Als(Erlaubnisregel r) => new(r.Stand, r.VorlaufMonate, r.Preis, r.Land);
+    /// <summary>Was für diesen Leiter gilt: seine Herkunft, ob er dort gesperrt ist, ob man ihn einlädt und ob der Platz noch frei ist.</summary>
+    public Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0)
+    {
+        var r = Regel(wer, ziel, tag, leute, hochtraeger); if (r.Stand == Genehmigungsstand.Unnoetig && r.Land.Length == 0) return Als(r); if (r.Stand != Genehmigungsstand.Gesperrt && Gesperrt(wer, r.Land, tag) || r.Einladung && !Eingeladen(wer, r.Land, tag)) return Als(r) with { Stand = Genehmigungsstand.Gesperrt };
+        return r.Stand == Genehmigungsstand.Noetig && r.Platz != Platzart.Frei && WerHatPlatz(ziel, r, tag, tag.AddDays(90), 0) is not null ? Als(r) with { Stand = Genehmigungsstand.Vergeben } : Als(r);
+    }
+    /// <summary>In die Sowjetunion darf der Ostblock auf Einladung seiner eigenen Verbände. Sonst lädt man einen Leiter ein, den man dort kennt. ANNAHME: ab dem Ansehen, ab dem auch Fremde im Ausland zuhören (P84). In den Lagern im Pamir nehmen sie ab 1974 jeden auf.</summary>
+    private bool Eingeladen(int wer, string land, DateOnly tag) => land == "Sowjetunion" ? tag.Year >= 1974 || R.Ostblock(Herkunft(wer), tag.Year) : !_da || K.Ruhm.Gehoer(wer) >= R.EinladungAb;
+    private bool Gesperrt(int wer, string land, DateOnly tag) => _sperre.TryGetValue(wer, out var l) && l.Any(s => s.Land == land && (s.Bis > tag.DayNumber || s.Offen > 0));
+
+    public bool DarfLos(int fahrtNr)
+    {
+        if (_antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt || _heimlich.ContainsKey(fahrtNr) || _dach.ContainsKey(fahrtNr)) return true; if (K.Fahrten.Finde(fahrtNr) is not { } f) return false; if (K.Leute.Startexpedition(fahrtNr) is { } s && s.Stand != "antrag_laeuft") return true;
+        return Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { Stand: Genehmigungsstand.Unnoetig } r && !f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || Verschlossen(f.Leiter);
+    }
+    private bool Beantragt(int nr) => _antrag.ContainsKey(nr);
+
+    /// <summary>Wer den Platz an diesem Berg zu dieser Zeit schon hat, nichts, wenn er frei ist.</summary>
+    private Antrag? WerHatPlatz(string ziel, Erlaubnisregel r, DateOnly ab, DateOnly bis, int ausser)
+    {
+        if (r.Platz == Platzart.Frei) return null; int von = ab.DayNumber, zu = bis.DayNumber; var saison = R.Saison(ab); int gebiet = K.Regeln.Berge[ziel].Gebiet; foreach (var a in _antrag.Values)
+        {
+            if (!a.Erteilt || a.Fahrt == ausser || a.Land != r.Land) continue; bool zugleich = a.Von <= zu && von <= a.Bis;
+            if (r.Platz switch { Platzart.BergUndSaison => a.Ziel == ziel && a.Saison == saison && Math.Abs(a.Von - von) < 200, Platzart.Gebirgsgruppe => zugleich && K.Regeln.Berge[a.Ziel].Gebiet == gebiet, Platzart.BergGleichzeitig => zugleich && a.Ziel == ziel, _ => a.Ziel == ziel && Math.Abs(a.Von - von) < 10 }) return a;
+        }
+        return null;
+    }
+    /// <summary>Der nächste Termin, an dem der Platz frei ist und das Land noch Genehmigungen gibt, in den nächsten drei Jahren.</summary>
+    private DateOnly? NaechsterFreier(Fahrt f, int abMonat)
+    {
+        var gut = K.Zeit.GuteMonate(f.Ziel); int lang = f.Rueckkehr.DayNumber - f.Abreise.DayNumber; for (int m = abMonat; m <= 12 * R.AntragJahre; m++)
+        {
+            var ab = f.Abreise.AddMonths(m); if (!gut.Contains(ab.AddDays(30).Month)) continue; var r = Regel(f.Leiter, f.Ziel, ab, f.Leute.Count); if (r.Stand == Genehmigungsstand.Gesperrt || ab.AddMonths(-r.VorlaufMonate) < K.Heute || WerHatPlatz(f.Ziel, r, ab, ab.AddDays(lang), f.Nr) is not null || f.Leute.Any(w => !K.Fahrten.Frei(w, ab, ab.AddDays(lang), f))) continue; return ab;
+        }
+        return null;
+    }
+
+    // ---- Beantragen (P185, P288) ------------------------------------------------------------------------------------------------------------------------------
+
+    public void Beantrage(int fahrtNr)
+    {
+        if (Geplant(fahrtNr) is not { } f || _antrag.ContainsKey(fahrtNr) || DarfLos(fahrtNr)) return;
+        // Der Spieler entscheidet selbst, ob er den Antrag stellt oder es ohne versucht
+        if (SelbstDran(f.Leiter)) { FrageAntrag(f); return; } StelleAntrag(f);
+    }
+    private void StelleAntrag(Fahrt f)
+    {
+        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Unnoetig) return; bool start = K.Leute.Startexpedition(f.Nr) is not null;
+        // Zu spät, zu früh, gesperrt, zu viele Leute, nicht eingeladen, oder er hält dort schon einen Platz: Dann gibt es keine
+        if (!start && (r.Stand == Genehmigungsstand.Gesperrt || f.Abreise.AddMonths(-r.VorlaufMonate) < K.Heute || f.Abreise > K.Heute.AddYears(R.AntragJahre) || f.Leute.Count > r.Hoechstens || f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || r.Einladung && !Eingeladen(f.Leiter, r.Land, f.Abreise) || r.Platz != Platzart.Frei && _antrag.Values.Any(a => a.Ziel == f.Ziel && a.Land == r.Land && K.Fahrten.Finde(a.Fahrt)?.Leiter == f.Leiter))) { Abgelehnt(f); return; }
+        _antrag[f.Nr] = new Antrag { Fahrt = f.Nr, Land = r.Land, Ziel = f.Ziel, Preis = r.Preis, Platz = r.Platz, Gestellt = K.Heute.DayNumber, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Saison = R.Saison(f.Abreise) }; if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["antrag"] = 1;
+        // Entschieden wird am Ende des Monats, über alle Anträge aus diesem Monat
+        var ende = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(1); if (_entscheidAm != ende.DayNumber) { _entscheidAm = ende.DayNumber; Merke(ende, "expeditionen/entscheid"); }
+    }
+    private void Entscheide()
+    {
+        // Wer zuerst kommt, bekommt den Platz. Im selben Monat gehen Staat und Verein vor, danach zählt das höhere Ansehen des Leiters
+        int Vor(Fahrt f) => _exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0 || Verschlossen(f.Leiter) ? 0 : 1; var neu = _antrag.Values.Where(a => !a.Erteilt).Select(a => (A: a, F: Geplant(a.Fahrt)!)).Where(x => x.F is not null).OrderBy(x => Vor(x.F)).ThenByDescending(x => K.Ruhm.Ansehen(x.F.Leiter)).ThenBy(x => x.A.Fahrt).ToArray();
+        foreach (var (a, f) in neu)
+        {
+            var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); bool start = K.Leute.Startexpedition(f.Nr) is not null; if (!start && (r.Stand == Genehmigungsstand.Gesperrt || WerHatPlatz(f.Ziel, r with { Platz = a.Platz }, f.Abreise, f.Rueckkehr, f.Nr) is not null)) { _antrag.Remove(f.Nr); Abgelehnt(f); continue; }
+            a.Erteilt = true; Melde(new GenehmigungEntschieden(f.Nr, true)); if (_exp.TryGetValue(f.Nr, out var x)) Melde(new ExpeditionAngekuendigt(f.Nr, x.Geber)); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_ja", ("land", Landwort(a.Land)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("m", a.Preis)), f.Leiter);
+        }
+    }
+    private static string Landwort(string land) => land;
+    private void Abgelehnt(Fahrt f)
+    {
+        if (!SelbstDran(f.Leiter)) { if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_nein", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel))), f.Leiter); Melde(new GenehmigungEntschieden(f.Nr, false)); return; }
+        FrageLeer(f);
+    }
+
+    /// <summary>Er sieht Land, Preis und wann die Antwort kommt. Ist es zu spät oder zu, steht das dabei, und er hat die Wahl aus P288 und P281.</summary>
+    private void FrageAntrag(Fahrt f)
+    {
+        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Gesperrt || f.Abreise.AddMonths(-r.VorlaufMonate) < K.Heute || Gesperrt(f.Leiter, r.Land, f.Abreise) || r.Einladung && !Eingeladen(f.Leiter, r.Land, f.Abreise) || WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is not null || f.Leute.Count > r.Hoechstens) { FrageLeer(f); return; }
+        K.Fragen.Stelle("expeditionen/antrag", Text("frage_antrag", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), new[] { Text("beantragen"), Ohne(f), Text("fehlt_absagen") }, 0, 0, Spaetestens(f, r), 0, f.Nr, "antrag heimlich ab");
+    }
+    private DateOnly Spaetestens(Fahrt f, Erlaubnisregel r) { var bis = f.Abreise.AddMonths(-r.VorlaufMonate); var bald = K.Heute.AddDays(14); return bis < bald ? bis < K.Heute ? K.Heute : bis : bald; }
+    private TextRef Ohne(Fahrt f) { var wo = Wo(f.Leiter, f.Ziel, f.Abreise); return Text("ohne_gehen", ("prozent", (int)Math.Round(100 * R.Erwischt(wo, 0, (Von(f.Nr)?.HochtraegerZahl ?? 0) > 0))), ("m", Expeditionsregeln.Geldstrafe(Gebuehr(f), f.Abreise.Year)), ("jahre", R.SperreJahre)); }
+    private void FrageLeer(Fahrt f)
+    {
+        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); var hat = WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr); if (hat is not null && Geplant(hat.Fahrt) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen")));
+        string warum = hat is not null ? "leer_vergeben" : Gesperrt(f.Leiter, r.Land, f.Abreise) ? "leer_strafe" : r.Stand == Genehmigungsstand.Gesperrt ? "leer_zu" : r.Einladung ? "leer_einladung" : f.Leute.Count > r.Hoechstens ? "leer_leute" : "leer_spaet"; int ab = l.Count - 1; K.Fragen.Stelle("expeditionen/leer", Text(warum, ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("monate", r.VorlaufMonate), ("zahl", r.Hoechstens)), l.Select(y => y.T).ToArray(), l[0].A.StartsWith("frei", StringComparison.Ordinal) ? 0 : ab, ab, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
+    }
+    private void NachAntrag(Fahrt f, string was)
+    {
+        switch (was)
+        {
+            case "antrag": StelleAntrag(f); break; case "heimlich": GehtHeimlich(f); break; case "ab": K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); break;
+            case "team":
+                // Er fragt den, der den Platz hat, ob sein eigenes Team mitkann (P235)
+                if (WerHatPlatz(f.Ziel, Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count), f.Abreise, f.Rueckkehr, f.Nr) is { } a && Geplant(a.Fahrt) is { } g && K.Planung.NimmtEigenesTeam(g.Nr, f.Leiter, false)) { UnterDach(f, g); Sage(Text("eigenes_team_ja", ("wer", Name(g.Leiter)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year)), g.Leiter); } else { Sage(Text("eigenes_team_nein"), 0); FrageLeer2(f); } break;
+        }
+    }
+    /// <summary>Auch das ging nicht. Jetzt bleiben nur noch ein anderer Termin, ohne Genehmigung oder absagen.</summary>
+    private void FrageLeer2(Fahrt f)
+    {
+        var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen"))); K.Fragen.Stelle("expeditionen/leer", Text("leer_vergeben", ("ziel", Berg(f.Ziel))), l.Select(y => y.T).ToArray(), 0, l.Count - 1, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
+    }
+    private void UnterDach(Fahrt f, Fahrt g) { _dach[f.Nr] = g.Nr; int teil = (int)Math.Round((_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) * f.Leute.Count / (double)Math.Max(1, f.Leute.Count + g.Leute.Count)); K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, teil); K.Geld.SetzeKosten(g.Nr, Zahlgrund.Genehmigung, (_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) - teil); }
+
+    // ---- Was mit der Genehmigung passiert -------------------------------------------------------------------------------------------------------------------------
+
+    private void MerkeDarf(Fahrt f) { if (f.Stand == Fahrtstand.Geplant && !DarfLos(f.Nr)) { var tag = f.Abreise.AddDays(-1); Merke(tag > K.Heute ? tag : K.Heute, "expeditionen/darf", 0, f.Nr); } }
+    /// <summary>Ohne Genehmigung fährt auch der Sturste nicht, außer er versucht es heimlich (P247, P281).</summary>
+    private void DarfErLos(int nr) { if (Geplant(nr) is { } f && f.Abreise <= K.Heute.AddDays(1) && !DarfLos(nr)) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); }
+
+    private bool GeberZahltFuer(Fahrt f, int m) => _exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0 && K.Geld.GeberZahlt(x.Geber, f.Nr, m);
+    private void ZahltGebuehr(Fahrt f, int m) { if (m > 0 && !GeberZahltFuer(f, m) && K.Bestand.Lebt(f.Leiter) && !Verschlossen(f.Leiter)) K.Geld.Muss(f.Leiter, m, Zahlgrund.Genehmigung); }
+    /// <summary>Wird die Fahrt abgesagt, ist die Gebühr weg. Vor dem Zahltag hat sie der Leiter ausgelegt.</summary>
+    private void GebuehrWeg(Fahrt f) { _dach.Remove(f.Nr); foreach (int nr in _dach.Where(d => d.Value == f.Nr).Select(d => d.Key).ToArray()) { _dach.Remove(nr); if (Geplant(nr) is { } mit) K.Fahrten.SageAb(mit, Platzgrund.KeineGenehmigung); } if (_antrag.Remove(f.Nr, out var a) && a.Erteilt && K.Geld.Zahltag(f) > K.Heute && K.Leute.Startexpedition(f.Nr) is null) ZahltGebuehr(f, a.Preis); _heimlich.Remove(f.Nr); }
+
+    /// <summary>
+    /// Umbuchen (P247): Für die Hälfte der Gebühr gilt sie ein Jahr später, einmal, wenn der Platz dann frei ist und das Land noch welche gibt. Sonst muss er neu beantragen und voll zahlen.
+    /// </summary>
+    private void Umbuchen(Fahrt f)
+    {
+        if (!_antrag.TryGetValue(f.Nr, out var a)) { if (f.Stand == Fahrtstand.Geplant && !DarfLos(f.Nr) && f.Von is "planung" or "expeditionen") Beantrage(f.Nr); return; } var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Unnoetig) { _antrag.Remove(f.Nr); return; }
+        bool geht = r.Stand == Genehmigungsstand.Noetig && r.Land == a.Land && WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is null; void Neu() { (a.Von, a.Bis, a.Saison, a.Platz) = (f.Abreise.DayNumber, f.Rueckkehr.DayNumber, R.Saison(f.Abreise), r.Platz); }
+        if (!a.Erteilt) { Neu(); return; } if (geht && !a.Umgebucht) { a.Umgebucht = true; Neu(); int halb = (int)Math.Round(a.Preis * R.UmbuchenAnteil); ZahltGebuehr(f, halb); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("umgebucht", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", halb)), 0); return; }
+        _antrag.Remove(f.Nr); ZahltGebuehr(f, a.Preis); Beantrage(f.Nr);
+    }
+    /// <summary>Eine neue Sperre gilt ab dem 1. Januar. Genehmigungen dafür verfallen, die Gebühr kommt zurück. Wer schon am Berg ist, darf zu Ende klettern (P75).</summary>
+    private void NeueSperren() { foreach (var a in _antrag.Values.ToArray()) if (Geplant(a.Fahrt) is { } f && Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count).Stand == Genehmigungsstand.Gesperrt) { _antrag.Remove(f.Nr); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("neue_sperre", ("land", Landwort(a.Land)), ("ziel", Berg(f.Ziel))), f.Leiter); Abgelehnt(f); } }
+
+    // ---- Vor Ort umschreiben lassen (P185) ---------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Geht am eigenen Berg nichts mehr, kann man ab 1980 einen anderen im selben Land beantragen. Das Amt braucht drei Tage, mit Funk einen mehr, ohne Funk so viele, wie der Anmarsch dauert.</summary>
+    public Umschreibung Umschreiben(int fahrtNr, string ziel)
+    {
+        if (K.Fahrten.Finde(fahrtNr) is not { } f || !_antrag.TryGetValue(fahrtNr, out var a) || !a.Erteilt || K.Heute.Year < R.Umschreiben.Ab) return new(false, 0, 0); var alt = Regel(f.Leiter, f.Ziel, K.Heute, f.Leute.Count); var r = Regel(f.Leiter, ziel, K.Heute, f.Leute.Count, Von(fahrtNr)?.HochtraegerZahl ?? 0);
+        if (r.Land != a.Land || r.Einladung || alt.Gebiet || r.Stand != Genehmigungsstand.Noetig || r.Platz != Platzart.Frei && WerHatPlatz(ziel, r, K.Heute, f.Rueckkehr, fahrtNr) is not null) return new(false, 0, 0); int tage = R.Umschreiben.Amt + (f.Leute.Count >= K.Kern.Basislagerregeln.FunkAbLeuten ? R.Umschreiben.Funk : (int)Math.Ceiling(K.Zeit.Anmarsch(f.Ziel, K.Heute.Year).Gehtage)); return new(true, tage, Math.Max(0, r.Preis - a.Preis));
+    }
+    public bool SchreibeUm(int fahrtNr, string ziel) { if (Umschreiben(fahrtNr, ziel) is not { Geht: true } u) return false; var f = K.Fahrten.Finde(fahrtNr)!; ZahltGebuehr(f, u.Aufpreis); (_antrag[fahrtNr].Ziel, _antrag[fahrtNr].Preis) = (ziel, _antrag[fahrtNr].Preis + u.Aufpreis); return true; }
+
+    // ---- Gleich weiter zum Nachbarberg (P226, P281) --------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Er ist schon dort und will an einen Berg in der Nähe. Dafür braucht er keine Genehmigung, lässt seine umschreiben, oder er geht heimlich.</summary>
+    public Weiterweg VonHierAus(int fahrtNr, int wer, string ziel, DateOnly ab)
+    {
+        var r = Regel(wer, ziel, ab, 2); var hier = K.Regeln.Berge[ziel]; if (Gesperrt(wer, r.Land, ab)) return Weiterweg.Nein; if (r.Stand == Genehmigungsstand.Unnoetig || Verschlossen(wer)) return Weiterweg.Frei; bool hat = _antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt && a.Land == r.Land;
+        // Kleine Berge im selben Land sind bei jeder Genehmigung dabei, und wo sie fürs ganze Gebiet gilt, alle offenen in dieser Gegend
+        if (r.Stand == Genehmigungsstand.Noetig) { if (hat && (hier.Hoehe <= R.KleinBis || r.Gebiet && K.Regeln.Berge[a!.Ziel].Gebiet == hier.Gebiet || a!.Ziel == ziel)) return Weiterweg.Frei; if (r.VorlaufMonate == 0 && r.Platz == Platzart.Frei && !r.Einladung) return Weiterweg.Frei; if (hat && Umschreiben(fahrtNr, ziel).Geht) return Weiterweg.Umschreiben; }
+        return !SelbstDran(wer) && MachtHeimlich(wer, ziel, ab, true) ? Weiterweg.Heimlich : Weiterweg.Nein;
+    }
+    /// <summary>Er zieht wirklich weiter. Die alte Genehmigung geht mit, oder er hat keine.</summary>
+    public void GehtWeiter(int alt, int neu, Weiterweg wie)
+    {
+        if (K.Fahrten.Finde(neu) is not { } f) return; if (wie == Weiterweg.Heimlich) { GehtHeimlich(f); return; } if (wie == Weiterweg.Umschreiben) SchreibeUm(alt, f.Ziel);
+        if (_antrag.TryGetValue(alt, out var a)) { _antrag[neu] = new Antrag { Fahrt = neu, Preis = 0, Gestellt = a.Gestellt, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Land = a.Land, Ziel = f.Ziel, Platz = a.Platz, Saison = a.Saison, Erteilt = true, Umgebucht = true }; K.Geld.SetzeKosten(neu, Zahlgrund.Genehmigung, 0); }
+    }
+
+    private void SchreibeGenehmigungen(JsonObject teil)
+    {
+        teil["entscheid"] = _entscheidAm; teil["antraege"] = new JsonArray(_antrag.Values.Select(a => (JsonNode?)new JsonArray(a.Fahrt, a.Preis, a.Gestellt, a.Von, a.Bis, a.Land, a.Ziel, (int)a.Platz, (int)a.Saison, (a.Erteilt ? 1 : 0) + (a.Umgebucht ? 2 : 0))).ToArray());
+        if (_sperre.Count > 0) teil["sperren"] = new JsonArray(_sperre.SelectMany(x => x.Value.Select(s => (JsonNode?)new JsonArray(x.Key, s.Land, s.Bis, s.Offen, s.Mal))).ToArray()); SchreibeHeimlich(teil);
+    }
+    private void LiesGenehmigungen(JsonObject teil)
+    {
+        _antrag.Clear(); _sperre.Clear(); _entscheidAm = teil["entscheid"]!.GetValue<int>(); int I(JsonNode? n) => n!.GetValue<int>(); foreach (var a in teil["antraege"]!.AsArray()) _antrag[I(a![0])] = new Antrag { Fahrt = I(a[0]), Preis = I(a[1]), Gestellt = I(a[2]), Von = I(a[3]), Bis = I(a[4]), Land = a[5]!.GetValue<string>(), Ziel = a[6]!.GetValue<string>(), Platz = (Platzart)I(a[7]), Saison = (Reisezeit)I(a[8]), Erteilt = (I(a[9]) & 1) != 0, Umgebucht = (I(a[9]) & 2) != 0 };
+        foreach (var s in teil["sperren"]?.AsArray() ?? new JsonArray()) { if (!_sperre.TryGetValue(I(s![0]), out var l)) _sperre[I(s[0])] = l = new(); l.Add(new Sperre { Land = s[1]!.GetValue<string>(), Bis = I(s[2]), Offen = I(s[3]), Mal = I(s[4]) }); } LiesHeimlich(teil);
+    }
+}

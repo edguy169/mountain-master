@@ -88,9 +88,9 @@ public sealed partial class Expedition
         var chef = Jetzt(Chef);
         foreach (var x in Da)
         {
-            double k = x.M.Koerper.Hoehenkrankheit; if (k < P.Hoehe.GesundUnter) { x.Bekannt = false; x.Schwieg = false; continue; }
+            double k = x.M.Koerper.Hoehenkrankheit; if (k < P.Hoehe.GesundUnter) { x.Bekannt = false; x.Schwieg = false; x.BehaeltEs = false; continue; }
             if (k < P.Hoehe.Kopfweh || x.Bekannt || x.M.Spieler && x.Schwieg) continue;
-            if (x.Nummer != Leiter && L.Verschweigt(Jetzt(x), k, x.M.Ziel, chef, x.Rolle == Bergaufgabe.Gipfel || Angriff?.Leute.Contains(x.Nummer) == true || !x.WarOben))
+            if (x.Nummer != Leiter && (x.M.Spieler || L.Verschweigt(Jetzt(x), k, x.M.Ziel, chef, x.Rolle == Bergaufgabe.Gipfel || Angriff?.Leute.Contains(x.Nummer) == true || !x.WarOben)))
             {
                 if (!x.Schwieg) { x.Schwieg = true; Melde("berg.verschweigt", 7, x.Wo, new[] { x.Nummer }); } var arzt = Arzt(x); var nachbar = Da.FirstOrDefault(o => o != x && o.Wo == x.Wo && o != arzt);
                 var wer = L.FaelltAuf(k, arzt?.Wo == x.Wo ? AlsArzt(arzt) : null, nachbar is null ? null : Jetzt(nachbar), nachbar is null ? Naehe.Fremder : nachbar.M.Naehe(x.Nummer), _w); if (wer == Leiterregeln.WerMerktEs.Niemand) continue;
@@ -295,6 +295,10 @@ public sealed partial class Expedition
         var (chance, grund) = P.Gipfel.SagtJa(a, w, wo, v); bool ja = chance > 0 && _w.Random() < chance; Melde(ja ? "berg.melden_ja" : "berg.melden_nein", 8, x.Wo, new[] { Leiter }); _gefragt[(wer, statt)] = (lage, ja, ja ? Absagegrund.Keiner : grund); return (ja, ja ? Absagegrund.Keiner : grund);
     }
     /// <summary>Er lehnt seinen Auftrag ab. Ohne guten Grund zählt das beim Leiter wie egoistisch gehandelt (P68).</summary>
+    public bool DarfHeim(int wer) { var x = Von(wer); return x.Da && x.Wo == 0 && wer != Leiter && L.KannHeim(Jetzt(x), Gehtage, false, Lager[0].Rationen, 1, 0, x.M.Koerper.Hoehenkrankheit).Ja; }
+    /// <summary>Ob die eigene Figur sagt, dass es ihr schlecht geht, entscheidet der Spieler (P175). Bis dahin weiß es der Leiter nicht.</summary>
+    public bool FragtObErsSagt(int wer) { var x = Von(wer); return x.Da && wer != Leiter && x.Schwieg && !x.Bekannt && !x.BehaeltEs; }
+    public void SagtEs(int wer, bool ja) { var x = Von(wer); if (ja) { x.Bekannt = true; x.Schwieg = false; Melde("berg.hoehenkrank", 7, x.Wo, new[] { wer }); } else x.BehaeltEs = true; }
     public bool LehntAb(int wer) { var x = Von(wer); bool grund = GuterGrund(x); if (!grund) Folge(wer, Leiter, Folgeart.EgoistischGehandelt); Melde("berg.auftrag_abgelehnt", 7, x.Wo, new[] { wer, Leiter }); return grund; }
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------------------------------------

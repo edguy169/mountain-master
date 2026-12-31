@@ -73,6 +73,8 @@ public sealed partial class Spielwerte
             }
         foreach (var (glied, ort) in w.Baender) if (belegt.All(b => Math.Abs(g.Z[f[b]] - g.Z[f[glied]]) > 12)) Platz("band", _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[ort].Name, Englisch), glied, "", Array.Empty<int>());
         int gipfel = g.OrteAmFeld(f[^1]).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1); Platz("ziel", gipfel >= 0 ? _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[gipfel].Name, Englisch) : T("seite.spiel_routenende"), f.Length - 1, "", Array.Empty<int>());
+        // Steht dort ein Gipfel, gilt seine Höhe und nicht die der Mitte des Felds
+        if (gipfel >= 0) { plaetze[^1]["hoehe"] = Fmt.Meter(g.Orte[gipfel].Z); plaetze[^1]["y"] = (int)Math.Round(Fuss - (g.Orte[gipfel].Z - unten) * ym); }
         if (ohneLinie) plaetze.RemoveAll(p => p["art"]!.GetValue<string>() is not ("unten" or "ziel") || p["art"]!.GetValue<string>() == "ziel" && gipfel < 0);
         Schilder(plaetze);
         var o2 = new JsonObject { ["umriss"] = Liste(umriss), ["toene"] = toene.ToString(), ["spalten"] = spalten, ["fertig"] = ohneLinie ? new JsonArray() : Liste(Enumerable.Range(0, weitest + 1).Select(N)), ["offen"] = ohneLinie ? new JsonArray() : Liste(Enumerable.Range(weitest, f.Length - weitest).Select(N)), ["seile"] = x is null || ohneLinie ? new JsonArray() : Liste(Enumerable.Range(0, fertig + 1).Where(_ => fertig > 0).Select(N)), ["plaetze"] = Liste(plaetze.Select(p => (JsonNode?)p)) };

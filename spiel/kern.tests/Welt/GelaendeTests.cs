@@ -32,7 +32,7 @@ public static class GelaendeTests
     }
 
     [Pruefung("gegend")]
-    public static void Yosemite_betreten() => Betreten(Ort.Yosemite, 70619, 125, 80, 510);
+    public static void Yosemite_betreten() => Betreten(Ort.Yosemite, 70895, 125, 114, 506);
 
     [Pruefung("gegend")]
     public static void Eiger_betreten() => Betreten(Ort.Eiger, 753495, 212, 391, 0);
@@ -118,7 +118,7 @@ public static class GelaendeTests
             Ist.Wahr(amNetz > 0, "Punkte im Wandnetz");
             Ist.Gleich(0, daneben, $"{o}, Punkte, deren Feld zu einem anderen Wandnetz zählt");
         }
-        var cap = Probenhilfe.Gelaende(Ort.Yosemite).WandNachKurz("elcap")!;
+        var cap = Probenhilfe.Gelaende(Ort.Yosemite).WandNachKurz("e01elcap")!;
         Ist.Wahr(cap.FeldAn(-11.1, 1300) >= cap.FelderVon, "am Fuß der Nose steht die Wand");
         Ist.Gleich(-1, cap.FeldAn(99999, 1300), "neben der Wand ist kein Feld");
     }

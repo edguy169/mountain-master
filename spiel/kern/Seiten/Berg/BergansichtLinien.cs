@@ -255,6 +255,7 @@ public sealed partial class Bergansicht
             if (_start >= 0 && _start != f[0]) f.Insert(0, _start);
             if (f.Distinct().Count() < 2) { _start = f[0]; return; }
         }
+        else if (f.Count == 1 && l.Platz(f[0]) is var da && da >= Math.Max(1, _fest - 1) && da < l.Anzahl - 1) { Setze(q, Bis(l, da + 1)); return; }      // ein Klick auf die Linie kürzt sie bis dorthin
         else if (ZuFussDavor(l, f[0]) is { } zuFuss) davor = zuFuss;
         else if (l.Platz(f[0]) < 0)
         {

@@ -3,7 +3,8 @@
     python3 verfahren/nachbau.py NEUER_ORDNER --stand        vor routen_nachtragen.py, wenn die Konfig spaeter_nachtragen hat oder Routen pendeln
 1. Vergleicht die Routen: fehlende, andere Werte, verlorene Pendel.
 2. Umleitungen in karten_eichen_wege.json bekommen die Feldnummern der neuen Karte (nächstes Feld der Route zur alten Stelle), danach karten_eichen.py richte laufen lassen.
-3. Hat ein letzter Abschnitt kein Feld bekommen (kurze Gipfelstufe) und ging damit der Wert der Route verloren, gehört das letzte Feld der Route zu ihm und trägt seinen Wert."""
+3. Hat ein letzter Abschnitt kein Feld bekommen (kurze Gipfelstufe) und ging damit der Wert der Route verloren, gehört das letzte Feld der Route zu ihm und trägt seinen Wert.
+4. Hütten, Lager und Orte im Tal, die der neuen Karte fehlen, kommen aus der alten dazu, jeder auf das nächste Feld. Fehlen welche, gehört ihre Recherchedatei in der Konfig unter recherche_dazu."""
 import sys,os,json,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 import packung as PK
@@ -26,6 +27,11 @@ def lauf(alt,neu,schreibe=False):
                 if q is not r and f in q['felder']:
                     for k in('fels','eis'):q['wert_'+k]=max(q['wert_'+k] or 0,int(F[k][f]))
             tun.append(i);print('  Gipfelstufe',i,'Feld',f,'jetzt Fels',F['fels'][f],'Eis',F['eis'][f])
+    oa,ob=(json.load(open(os.path.join(d,'orte.json'),encoding='utf8')) for d in(alt,neu));da={x['name'] for x in ob};dazu=[]
+    for x in oa:
+        if x['name'] in da or x['art'] not in('lager','huette','ort'):continue
+        d=np.sqrt((F['x']-x['x'])**2+(F['y']-x['y'])**2+(F['z']-x['z'])**2)+np.where(F['art']==2,60,0);f=int(d.argmin());x=dict(x,feld=f,hoehe_modell=round(float(F['z'][f])));dazu.append(x);print('  Ort dazu',x['name'],'Feld',f,'Höhe',x['z'],'im Gelände',x['hoehe_modell'])
+        if x.get('lager') and x['lager']<=3:F['lager'][f]=max(x['lager'],int(F['lager'][f]) if F['h_lager'][f]==1 else 0);F['h_lager'][f]=1
     wf=os.path.join(H,'karten_eichen_wege.json');U=json.load(open(wf,encoding='utf8'));um=0;um_=[]
     for u in U.get(o,[]):
         r=RB.get(u['route'])
@@ -35,7 +41,8 @@ def lauf(alt,neu,schreibe=False):
         Fe=S.pruefe([],set());print('  geprüft',Fe[:5] or 'JA')
         if Fe:return 1
     if schreibe:
-        if tun:S.schreibe(None)
+        if tun or dazu:S.schreibe(None)
+        if dazu:json.dump(ob+dazu,open(neu+'orte.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
         if um:      # nur die Nummern tauschen, die Schreibweise der Datei bleibt
             t=open(wf,encoding='utf8').read()
             for a_,b_ in um_:t=t.replace('"von": %d, "bis": %d'%a_,'"von": %d, "bis": %d'%b_)

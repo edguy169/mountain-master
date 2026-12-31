@@ -16,7 +16,7 @@ public static class DatenTests
             Ist.Wahr(massiv is not null, "Massiv geladen");
             Ist.Gleich(70895, massiv!.N, "Felder");                     // Neubau für Bänder und berühmte Stellen (KARTEN-S, 31.12.2026)
             Ist.Gleich(125, massiv.Routenzahl, "Routen");
-            Ist.Gleich(88, massiv.Ortezahl, "Orte");
+            Ist.Gleich(114, massiv.Ortezahl, "Orte");
             Ist.Gleich(206395, massiv.Nachbarn.Length, "Nachbarpaare");
             Ist.Wahr(massiv.Name.Contains("Yosemite"), "Name");
             Ist.Wahr(bericht.Sekunden <= Grenzen.GegendSekunden, $"Laden dauerte {bericht.Sekunden:0.00} s");

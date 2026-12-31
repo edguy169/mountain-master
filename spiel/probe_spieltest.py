@@ -15,7 +15,7 @@ async def wo(s):return await s.g.evaluate('document.body.getAttribute("data-steh
 
 async def spieltest(neu,ok,ordner):
     s=await neu(1600,900,0);g=s.g
-    await zum_ziel(s,'El Capitan','Nose',1968,'November','On our own','Yes');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel mit frei');await s.foto('spieltest_route.jpg');ok('free' in await s.text('.zielhinweis'),'bei frei steht da, was an den Pendeln passiert')
+    await zum_ziel(s,'El Capitan','Nose',1968,'November','Camps and fixed ropes','Yes');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel mit frei');await s.foto('spieltest_route.jpg');ok('free' in await s.text('.zielhinweis'),'bei frei steht da, was an den Pendeln passiert')
     await s.klick(css='.fuss .haupt',nach='team')
     while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
     await s.klick(css='.fuss .haupt',nach='packliste');await s.pruefe('Packliste');await s.foto('spieltest_packliste.jpg')
@@ -28,7 +28,7 @@ async def spieltest(neu,ok,ordner):
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def wand(neu,ok,ordner):
-    s=await neu(1600,900,0);g=s.g;await zum_ziel(s,'El Capitan','Nose',1968,'June','On our own','No');await s.klick(css='.fuss .haupt',nach='team')
+    s=await neu(1600,900,0);g=s.g;await zum_ziel(s,'El Capitan','Nose',1968,'June','Camps and fixed ropes','No');await s.klick(css='.fuss .haupt',nach='team')
     while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
     for _ in range(9):
         if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
@@ -64,7 +64,7 @@ async def karte_fehlt(neu,ok,ordner):
 async def spieltest_de(neu,ok,ordner):
     """Dieselben Seiten auf Deutsch in einem kleinen Fenster, dort ist am wenigsten Platz."""
     from probe_ablauf import sprache
-    s=await neu(1280,720);g=s.g;await sprache(s,True);await zum_ziel(s,'El Capitan','Nose',1968,'Juni','Selbstständig','Ja');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel');await s.foto('spieltest_de_ziel.jpg')
+    s=await neu(1280,720);g=s.g;await sprache(s,True);await zum_ziel(s,'El Capitan','Nose',1968,'Juni','Lager und Fixseile','Ja');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel');await s.foto('spieltest_de_ziel.jpg')
     await s.klick(css='.fuss .haupt',nach='team');await s.klick(css='.fuss .haupt',nach='packliste');await s.pruefe('Packliste')
     await g.locator('.teil').nth(4).click();await g.locator('.pack').last.click();await g.evaluate('new Promise(f=>setTimeout(f,300))');await s.pruefe('Packliste, etwas fehlt');await s.foto('spieltest_de_packliste.jpg');await s.klick(css='.fuss button >> nth=0')
     await s.klick(css='.fuss .haupt',nach='expedition');await s.pruefe('Wand am ersten Tag');await s.foto('spieltest_de_wand.jpg')

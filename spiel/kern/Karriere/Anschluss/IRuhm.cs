@@ -168,6 +168,8 @@ public interface IRuhm
     Karrierestand Stand(int wer);
     /// <summary>Stand hier schon jemand oben? Ohne Route zählt der Gipfel, egal wie.</summary>
     bool SchonGeschafft(string ziel, string route = "");
+    /// <summary>Bitte vom Thema Expeditionen: Eine Tour, die bisher keiner kannte, ist jetzt bekannt und zählt wie jede andere (P283).</summary>
+    void TraegtNach(Fahrt f, Bergergebnis e) { }
     /// <summary>Die Geschichte eines Bergs, das Älteste zuerst.</summary>
     IReadOnlyList<Chronikeintrag> ChronikAm(string ziel);
     /// <summary>Die Rekorde einer Person, das Älteste zuerst.</summary>

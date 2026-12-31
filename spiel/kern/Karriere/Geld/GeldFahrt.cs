@@ -11,7 +11,7 @@ public sealed partial class Geldthema
         {
             var f = m.Fahrt;
             if (f.Art == Fahrtart.Klettergarten) return;
-            _kassen[f.Nr] = new Fahrtkasse { Nr = f.Nr };
+            Kasse(f.Nr);
             PlaneGeld(f);
             var frist = Frist(f);
             Merke(frist > K.Heute ? frist : K.Heute, "geld/frist", 0, f.Nr);
@@ -44,42 +44,54 @@ public sealed partial class Geldthema
     /// <summary>An diesem Tag muss das ganze Geld da sein (P247). ANNAHME: bei Expeditionen 60 Tage vorher, bei Touren eine Woche.</summary>
     private DateOnly Frist(Fahrt f) => f.Abreise.AddDays(-R.D.GetProperty("fahrt").GetProperty("frist_tage").GetProperty(f.Art == Fahrtart.Tour ? "tour" : "expedition").GetInt32());
 
+    public DateOnly Zahltag(Fahrt f) => Frist(f);
+    public bool IstBezahlt(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) && k.Bezahlt;
+    public bool ReiseFrei(int fahrtNr, int wer) => _kassen.TryGetValue(fahrtNr, out var k) && Umsonst(k, wer);
+    public double Lebenskosten(string land, int jahr) => R.Lebenskosten(land, jahr);
+
     // ---- Was es kostet ---------------------------------------------------------------------------------------------------------------
 
     /// <summary>
     /// ANNAHME: Eine Expedition kostet wie der kleine 7.000er aus dem Konzept (geld_probe): je Kopf fünf Einheiten Material, 2,5 Medizin, 500 M Träger und 20 kg Übergepäck, dazu eine Funkstation und zwei Handgeräte.
     /// Alles andere, etwa Hochträger und Sauerstoff, sagt Thema 5 mit SetzeKosten. Eine Tour kostet nur das Essen.
     /// </summary>
-    public Fahrtkosten Kosten(int leiter, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage)
+    public Fahrtkosten Kosten(int leiter, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage, Aufstellung? plan = null)
     {
         var d = R.D.GetProperty("fahrt");
         int jahr = abreise.Year;
         var l = new List<Kostenposten>();
         int essen = d.GetProperty("essen_je_tag").GetInt32() * bergtage;
-        l.Add(new(Zahlgrund.Essen, essen * leute));
-        var g = K.Expeditionen.Genehmigung(ziel, abreise, leute);
+        // Auch Hochträger und die Leute im Basislager essen, brauchen Zelte und lassen ihr Gepäck hintragen (P243). Damit kommt die Belagerung am Everest auf die 127.000 M aus dem Konzept
+        int posten = plan?.Posten ?? 0, traeger = plan?.HochtraegerZahl ?? 0, alle = leute + posten + traeger;
+        l.Add(new(Zahlgrund.Essen, essen * (art == Fahrtart.Expedition ? alle : leute)));
+        var g = K.Expeditionen.Genehmigung(leiter, ziel, abreise, leute, plan?.HochtraegerZahl ?? 0);
         if (g.Preis > 0) l.Add(new(Zahlgrund.Genehmigung, g.Preis));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);
         double P(string n) => R.InStufen(n, jahr);
         double material = d.GetProperty("material_je_kopf").GetDouble() * P("material") + d.GetProperty("medizin_je_kopf").GetDouble() * P("medizin");
         double fracht = d.GetProperty("uebergepaeck_kg").GetDouble() / 4 * K.Zeit.Fracht(leiter, ziel, abreise, false).JeKg;
-        l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(material * leute + P("funkstation") + d.GetProperty("handgeraete").GetInt32() * P("handgeraet"))));
+        bool krieg = K.Zeit.Sicherheit(ziel, abreise) == Unsicherheit.Krieg; var x = Expeditionen.Expeditionsregeln.Von(K.Regeln);
+        // Was vom letzten Mal schon da ist, muss niemand neu kaufen (P245)
+        var (da, hinbringen) = plan is null ? (0, 0) : K.Expeditionen.MaterialDa(leiter, ziel, plan);
+        l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(material * alle - da * d.GetProperty("material_je_kopf").GetDouble() * P("material") * (leute + traeger) + P("funkstation") + d.GetProperty("handgeraete").GetInt32() * P("handgeraet") + traeger * x.HochtraegerAusruestung + (plan?.Flaschen ?? 0) * x.Flasche(jahr))));
         // Mit Krieg in der Gegend kosten Träger das Doppelte (P76)
         // Wo es Tragtiere gibt, mietet jeder Leiter welche, mit Yaks spart man ein Drittel (P349)
         double mitTieren = K.Kern.Marschregeln.KostenMal(K.Zeit.Anmarsch(ziel, jahr).Tier);
-        l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * leute * (K.Zeit.Sicherheit(ziel, abreise) == Unsicherheit.Krieg ? 2 : 1))));
-        l.Add(new(Zahlgrund.Reise, (int)Math.Round(fracht * leute)));
+        l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * alle * (krieg ? 2 : 1)) + (plan is null ? 0 : (int)Math.Round(plan.Hochtraeger.Select((n, i) => n * K.Kern.Hochtraegerregeln.AmTag((Hochtraegerstufe)i)).Sum() * bergtage * (krieg ? 2 : 1)))));
+        l.Add(new(Zahlgrund.Reise, (int)Math.Round(fracht * leute) + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
         return new Fahrtkosten(l, (int)Math.Round(essen + material + fracht));
     }
 
     private Fahrtkosten Kosten(Fahrt f, Fahrtkasse k)
     {
-        var x = Kosten(f.Leiter, f.Ziel, f.Art, Math.Max(1, f.Leute.Count), f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1);
+        var x = Kosten(f.Leiter, f.Ziel, f.Art, Math.Max(1, f.Leute.Count), f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, f.Art == Fahrtart.Expedition ? K.Expeditionen.Von(f.Nr) : null);
         return k.Genauer.Count == 0 ? x : new Fahrtkosten(x.Posten.Where(p => !k.Genauer.ContainsKey(p.Was)).Concat(k.Genauer.Select(g => new Kostenposten(g.Key, g.Value))).ToArray(), x.Selbstkosten);
     }
 
-    public void SetzeKosten(int fahrtNr, Zahlgrund was, int betrag) { if (_kassen.TryGetValue(fahrtNr, out var k)) k.Genauer[was] = betrag; }
-    public void SetzeBeitrag(int fahrtNr, int wer, Beitragsart art, int betrag = 0) { if (_kassen.TryGetValue(fahrtNr, out var k)) k.Beitrag[wer] = (art, betrag); }
+    public void SetzeKosten(int fahrtNr, Zahlgrund was, int betrag) { if (Kasse(fahrtNr) is { } k) k.Genauer[was] = betrag; }
+    /// <summary>Die Kasse einer Fahrt. Wer sie eben erst geplant hat, macht die Beiträge aus, bevor die Meldung davon ankommt.</summary>
+    private Fahrtkasse? Kasse(int nr) { if (_kassen.TryGetValue(nr, out var k)) return k; return K.Fahrten.Finde(nr) is { Stand: Fahrtstand.Geplant } f && f.Art != Fahrtart.Klettergarten ? _kassen[nr] = new Fahrtkasse { Nr = nr } : null; }
+    public void SetzeBeitrag(int fahrtNr, int wer, Beitragsart art, int betrag = 0) { if (Kasse(fahrtNr) is { } k) k.Beitrag[wer] = (art, betrag); }
 
     /// <summary>
     /// So rechnet der Leiter (P149): Ohne Geldgeber wird geteilt. Sonst zahlen die Geber zuerst, dann alle bis zu ihren Selbstkosten, dann höchstens zwei Gäste, und den Rest teilen sich die Zahler.
@@ -96,6 +108,9 @@ public sealed partial class Geldthema
         return new Aufteilung((int)Math.Ceiling((fehlt - gaeste * vomGast) / (double)zahler), gaeste, vomGast);
     }
 
+    /// <summary>Wer eingeladen ist oder bezahlt wird, zahlt auch seine Reise nicht. Die kommt aus der Kasse (P149).</summary>
+    private static bool Umsonst(Fahrtkasse k, int wer) => k.Beitrag.TryGetValue(wer, out var b) && b.Art is Beitragsart.Eingeladen or Beitragsart.Pro;
+    private int ReisenAusDerKasse(Fahrt f, Fahrtkasse k) => f.Leute.Where(w => Umsonst(k, w) && !ImKader(w)).Sum(w => K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten);
     /// <summary>Was jeder in die Kasse zahlt, ohne seine eigene Reise und Ausrüstung.</summary>
     private SortedDictionary<int, int> Teile(Fahrt f, Fahrtkasse k)
     {
@@ -104,7 +119,7 @@ public sealed partial class Geldthema
         int pros = f.Leute.Where(w => Art(w) == Beitragsart.Pro).Sum(w => k.Beitrag[w].Betrag);
         var gaeste = f.Leute.Where(w => Art(w) == Beitragsart.Gast).ToArray();
         int zahler = f.Leute.Count(w => Art(w) is Beitragsart.Geteilt or Beitragsart.Selbstkosten), geber = k.Topf.Where(z => z.Wer == 0).Sum(z => z.Betrag) + gaeste.Length * kosten.Selbstkosten;
-        int fehlt = Math.Max(0, kosten.Summe + pros - geber), jeGast = gaeste.Length == 0 ? 0 : fehlt / gaeste.Length;
+        int fehlt = Math.Max(0, kosten.Summe + pros + ReisenAusDerKasse(f, k) - geber), jeGast = gaeste.Length == 0 ? 0 : fehlt / gaeste.Length;
         var aus = new SortedDictionary<int, int>();
         foreach (int w in gaeste) { int n = Math.Min(jeGast, k.Beitrag[w].Betrag); aus[w] = kosten.Selbstkosten + n; fehlt -= n; }
         foreach (int w in f.Leute) if (Art(w) is Beitragsart.Eingeladen or Beitragsart.Pro) aus[w] = 0; else if (Art(w) != Beitragsart.Gast) aus[w] = (int)Math.Ceiling(fehlt / (double)Math.Max(1, zahler));
@@ -123,12 +138,12 @@ public sealed partial class Geldthema
         return da;
     }
 
-    public bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage)
+    public bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage, Aufstellung? plan = null)
     {
         if (art == Fahrtart.Klettergarten || ImKader(wer)) return true;
         var r = K.Zeit.Reise(wer, ziel, abreise);
         int lohn = Berechne(wer, _geld[wer], abreise, abreise.AddDays(r.TageHin + bergtage + r.TageZurueck - 1)).Verlust;
-        int braucht = Kosten(wer, ziel, art, leute, abreise, bergtage).Summe / Math.Max(1, leute) + r.Kosten + FehlendeAusruestung(wer, ziel, art) + lohn;
+        int braucht = Kosten(wer, ziel, art, leute, abreise, bergtage, plan).Summe / Math.Max(1, leute) + r.Kosten + FehlendeAusruestung(wer, ziel, art) + lohn;
         int da = Aufbringen(wer, ziel, art) + VertragsbeitragFuer(wer, ziel, abreise.Year);
         return da >= braucht || art == Fahrtart.Expedition && !IstSpieler(wer) && da + Hoffnung(wer, ziel, braucht * leute, leute, abreise) / Math.Max(1, leute) >= braucht;
     }
@@ -158,7 +173,9 @@ public sealed partial class Geldthema
     {
         if (!_kassen.TryGetValue(f.Nr, out var k)) return;
         if (SchonBezahlt(f, k)) return;
-        FuelleVertraege(f, k);
+        // In ein Kriegsgebiet geben Geldgeber nichts. Was sie schon zugesagt hatten, ziehen sie zurück (P76)
+        bool krieg = K.Zeit.Sicherheit(f.Ziel, f.Abreise) == Unsicherheit.Krieg; if (krieg && k.Topf.Count > 0) { TopfZurueck(f, k, Platzgrund.KeineGenehmigung); k.Topf.Clear(); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) K.Halte(Anhaltegrund.GeldAus, K.Spieler, TextRef.Von("karriere_expeditionen.geber_weg", ("ziel", K.Regeln.Berge[f.Ziel].Name))); }
+        if (!krieg) FuelleVertraege(f, k);
         while (f.Stand == Fahrtstand.Geplant)
         {
             var teile = Teile(f, k);
@@ -166,7 +183,7 @@ public sealed partial class Geldthema
             foreach (int w in f.Leute)
             {
                 if (k.Gezahlt.ContainsKey(w) || ImKader(w)) continue;
-                int r = K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten, braucht = teile[w] + r - k.NurFuer(w);
+                int r = Umsonst(k, w) ? 0 : K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten, braucht = teile[w] + r - k.NurFuer(w);
                 // Der verlorene Lohn zählt genauso wie Reise und Träger (P218)
                 foreach (var x in _geld[w].Frei) if (x.Fahrt == f.Nr && !IstSpieler(w)) braucht += x.Verlust;
                 if (braucht > 0 && Aufbringen(w, f.Ziel, f.Art, f.Nr) is var da && da < braucht) { (wer, fehlt) = (w, braucht - da); break; }
@@ -193,7 +210,7 @@ public sealed partial class Geldthema
         if (!ImKader(wer))      // für den Kader zahlt der Staat alles
         {
             var kosten = Kosten(f, k);
-            int reise = K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten, verlust = g.Frei.Where(x => x.Fahrt == f.Nr && !x.Bezahlt).Sum(x => x.Verlust);
+            int reise = Umsonst(k, wer) ? 0 : K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten, verlust = g.Frei.Where(x => x.Fahrt == f.Nr && !x.Bezahlt).Sum(x => x.Verlust);
             int ausVertrag = Math.Min(m, k.NurFuer(wer));
             if (ausVertrag > 0) k.AusVertrag[wer] = k.Nimm(wer, ausVertrag);
             // Erst Erspartes, dann der Kredit (P251)
@@ -208,7 +225,7 @@ public sealed partial class Geldthema
         }
         else k.Gezahlt[wer] = (0, 0);
         // Den Teil, den Geldgeber zahlen, nimmt sich die Kasse aus dem Topf
-        if (wer == f.Leiter) k.Nimm(0, Math.Max(0, Kosten(f, k).Summe - teile.Values.Sum()));
+        if (wer == f.Leiter) k.Nimm(0, Math.Max(0, Kosten(f, k).Summe + ReisenAusDerKasse(f, k) - teile.Values.Sum()));
         if (!IstSpieler(wer)) Ruestet(wer, g, f);
     }
 

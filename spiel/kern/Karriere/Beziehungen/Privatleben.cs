@@ -615,11 +615,12 @@ public sealed partial class Beziehungsthema
         bool klettert = K.Leute.KannKlettern(er);
         if ((w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 && !klettert) return;
         // Kein Ärger, wenn es wirklich nicht geht: Er bestimmt nicht, wer mitdarf, oder niemand kann auf die Kinder aufpassen
-        // Als Teilnehmer darf man nur jemanden mitbringen, der gut genug klettert, und der Leiter muss einem trauen. Posten im Basislager vergibt Thema 5
+        // Als Teilnehmer darf man nur jemanden mitbringen, der gut genug klettert, und der Leiter muss einem trauen. Oder im Basislager ist ein Posten frei, der zu ihm passt
         bool passt = klettert && K.Planung.KaemeMit(er, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja;
-        if (klettert && !passt && (w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 || f.Leiter != K.Spieler && (!passt || Vertrauen(f.Leiter, K.Spieler) < D.Fuersprache.Vertraut)) return;
+        bool posten = K.Expeditionen.PostenFuer(f.Nr, er) is not null;
+        if (klettert && !passt && !posten && (w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 || f.Leiter != K.Spieler && (!passt && !posten || Vertrauen(f.Leiter, K.Spieler) < D.Fuersprache.Vertraut)) return;
         if (Kinder(K.Spieler) > 0 || Babypause(er) is not null || !K.Fahrten.Frei(er, f.Abreise, f.Rueckkehr)) return;
-        var wohin = new List<string>(); if (klettert && passt) wohin.Add("auf_den_berg"); if (f.Leiter == K.Spieler) wohin.Add("ins_basislager"); wohin.Add("andere_reise"); wohin.Add("nein_bleib");
+        var wohin = new List<string>(); if (klettert && passt) wohin.Add("auf_den_berg"); if (f.Leiter == K.Spieler || posten) wohin.Add("ins_basislager"); wohin.Add("andere_reise"); wohin.Add("nein_bleib");
         FrageMit("mitkommen", TextRef.Von((w & Entscheiden.Wesen.Abenteuerlustig) != 0 || klettert ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager", ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("wochen", (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 7), ("grund", (w & Entscheiden.Wesen.Abenteuerlustig) != 0 ? "abenteuer" : klettert ? "klettert" : "allein")), wohin.ToArray(), wohin[0], "nein_bleib", Math.Min(14, f.Abreise.DayNumber - Tag - 1), er, f.Nr);
     }
     private void NimmtPartnerMit(int nr, string wahl)
@@ -630,6 +631,8 @@ public sealed partial class Beziehungsthema
         {
             // Auf den Berg geht er mit dem Team, im Basislager hilft er und kostet die Selbstkosten und die Reise
             bool team = wahl == "auf_den_berg" && K.Leute.KannKlettern(er) && K.Planung.KaemeMit(er, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja && K.Fahrten.Dazu(f, er);
+            // Mit einem Posten im Basislager gehört er zur Expedition, und die Kasse zahlt für ihn mit (P243, P256)
+            if (!team && K.Expeditionen.PostenFuer(f.Nr, er) is { } posten && K.Expeditionen.GibPosten(f.Nr, er)) { _begleiter[f.Nr] = er; Schreibe(er, TextRef.Von("karriere_beziehungen.posten_" + (int)posten, ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name))); Wirkt(er, ich, 0, D.Mitkommen.Ja); return; }
             if (!team && f.Leiter != ich) return;
             if (!team)
             {

@@ -8,11 +8,51 @@ public enum Genehmigungsstand : byte
     Noetig,
     /// <summary>Das Land ist in dieser Zeit zu.</summary>
     Gesperrt,
+    /// <summary>Man braucht eine, aber den Platz hat zu dieser Zeit schon ein anderes Team (P288).</summary>
+    Vergeben,
 }
+
+/// <summary>Was es braucht, die Genehmigung vor Ort auf einen anderen Berg umschreiben zu lassen (P185).</summary>
+public sealed record Umschreibung(bool Geht, int Tage, int Aufpreis);
+/// <summary>Wie jemand gleich an den Nachbarberg darf (P185, P281).</summary>
+public enum Weiterweg : byte { Nein, Frei, Umschreiben, Heimlich }
 
 /// <param name="VorlaufMonate">So früh muss der Antrag da sein (P12, P185).</param>
 /// <param name="Preis">M für die ganze Gruppe.</param>
 public sealed record Genehmigungsauskunft(Genehmigungsstand Stand, int VorlaufMonate = 0, int Preis = 0, string Land = "");
+
+/// <summary>Die sechs Arten einer Expedition aus der Planung (P243).</summary>
+public enum Expeditionsart : byte { Allein, AlleinOhneSeil, Alpinstil, Selbststaendig, Unterstuetzt, Belagerung }
+
+/// <summary>Wie eine Expedition aufgestellt ist (P243).</summary>
+/// <param name="Kletterer">So viele will der Leiter dabeihaben, bei einer Belagerung mit Reserve.</param>
+/// <param name="Gebraucht">So viele braucht er mindestens, damit es nicht viel länger dauert.</param>
+/// <param name="Posten">Leute, die zusätzlich ins Basislager kommen und nicht klettern.</param>
+/// <param name="Hochtraeger">Einfache, solide, sehr gute und Spitzenleute.</param>
+public sealed record Aufstellung(Expeditionsart Art, int Kletterer, int Gebraucht, int Posten, IReadOnlyList<int> Hochtraeger, int Flaschen)
+{
+    public int HochtraegerZahl => Hochtraeger.Sum();
+}
+
+/// <summary>Was jemand auf einer Expedition macht (P234, P243).</summary>
+public enum Aufgabe : byte { Klettern, Stellvertreter, Arzt, Funk, Beobachter, Kamera, Gast }
+/// <summary>Wie hoch er darf. Offen heißt, der Leiter entscheidet am Berg (P234).</summary>
+public enum Hoehengrenze : byte { Offen, NurBasislager, Gipfelteam }
+
+/// <summary>Was vor der Abreise ausgemacht ist (P234).</summary>
+/// <param name="Betrag">Beim Pro, was er bekommt, beim Gast, was er höchstens über seine Selbstkosten zahlt.</param>
+/// <param name="EigenesTeam">Er ist mit eigenem Ziel dabei und hilft nur mit Geld oder Seilen (P235).</param>
+public sealed record Absprache(Beitragsart Geld, int Betrag = 0, Aufgabe Aufgabe = Aufgabe.Klettern, Hoehengrenze Hoehe = Hoehengrenze.Offen, bool EigenesTeam = false);
+
+/// <summary>Was bis wann erledigt sein muss (P92).</summary>
+public enum Fristart : byte { Genehmigung, Leute, Material, Geld, Abreise, Anmarsch }
+/// <param name="Erledigt">Ist es geschafft, oder fehlt noch etwas?</param>
+public sealed record Frist(Fristart Art, DateOnly Bis, bool Erledigt);
+
+/// <summary>Material, das jemand irgendwo liegen hat (P245).</summary>
+/// <param name="Bei">Der Berg, in dessen Startort es liegt.</param>
+/// <param name="ImMonat">Miete in M.</param>
+public sealed record Lagergut(string Bei, double Kg, double ImMonat, DateOnly BezahltBis);
 
 /// <summary>Anschluss von Thema 5, Expeditionen (WM4.1 bis WM4.4): Einladungen, große Teams, Genehmigungen, Vereine, Staaten, Firmen und Hochträger.</summary>
 public interface IExpeditionen
@@ -20,6 +60,16 @@ public interface IExpeditionen
     // ---- Fragen ----
     /// <summary>Braucht man für dieses Ziel an diesem Tag eine Genehmigung, und bekäme man sie (P185)?</summary>
     Genehmigungsauskunft Genehmigung(string ziel, DateOnly tag, int leute);
+    /// <summary>Dasselbe für einen bestimmten Leiter: Es zählt, woher er kommt, ob er dort gesperrt ist und ob der Platz noch frei ist.</summary>
+    Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => Genehmigung(ziel, tag, leute);
+    /// <summary>Ginge er dorthin auch ohne Genehmigung (P281)?</summary>
+    bool WuerdeHeimlich(int wer, string ziel, DateOnly tag) => false;
+    /// <summary>Wie er von dieser Fahrt aus gleich an diesen Berg darf.</summary>
+    Weiterweg VonHierAus(int fahrtNr, int wer, string ziel, DateOnly ab) => Weiterweg.Frei;
+    /// <summary>Lässt sich die Genehmigung vor Ort umschreiben, wie lange dauert es und was kostet es mehr (P185)?</summary>
+    Umschreibung Umschreiben(int fahrtNr, string ziel) => new(false, 0, 0);
+    /// <summary>Weiß die Welt von dieser Tour noch nichts, weil sie ohne Genehmigung war und keiner davon erzählt (P283)?</summary>
+    bool Schweigt(int fahrtNr) => false;
     /// <summary>Hat diese Fahrt ihre Genehmigung oder braucht sie keine?</summary>
     bool DarfLos(int fahrtNr);
     /// <summary>Der Alpenverein oder der Kader, zu dem er gehört, leer ohne (P275, P279).</summary>
@@ -29,15 +79,61 @@ public interface IExpeditionen
     /// <summary>Material, das jemand an diesem Ziel zurückgelassen hat, in kg (P241).</summary>
     double Eingelagert(int wer, string ziel);
 
+    /// <summary>
+    /// Wie dieser Leiter dorthin ginge (P243): die Art, die er mag und für möglich hält, die er organisieren und in drei Jahren bezahlen kann. Nichts, wenn keine passt.
+    /// </summary>
+    /// <param name="jeKopf">So viel M bringt jeder höchstens auf, ohne Reise und eigene Ausrüstung.</param>
+    Aufstellung? WieGehtEr(int leiter, string ziel, DateOnly ab, int tage, double jeKopf) => null;
+    /// <summary>Diese Art in ihrer üblichen Größe an diesem Berg, für ein Team mit so vielen Kletterern, 0 für so viele wie nötig.</summary>
+    Aufstellung? Stelle(Expeditionsart art, int leiter, string ziel, DateOnly ab, int kletterer = 0) => null;
+    /// <summary>Wie eine geplante oder laufende Expedition aufgestellt ist.</summary>
+    Aufstellung? Von(int fahrtNr) => null;
+    /// <summary>Was mit ihm ausgemacht ist (P234), nichts, wenn er nicht dabei ist.</summary>
+    Absprache? Abgemacht(int fahrtNr, int wer) => null;
+    /// <summary>Wer im Basislager einen Posten hat und nicht mitklettert (P243).</summary>
+    IReadOnlyList<(int Wer, Aufgabe Posten)> ImBasislager(int fahrtNr) => Array.Empty<(int, Aufgabe)>();
+    /// <summary>Welchen freien Posten im Basislager er dort haben könnte, ohne zu klettern, nichts, wenn keiner zu ihm passt.</summary>
+    Aufgabe? PostenFuer(int fahrtNr, int wer) => null;
+    /// <summary>
+    /// Er hat Nein gesagt. Bekäme ihn der Leiter mit einem besseren Angebot (P233, P234)? Umsonst mit, wenn er ihn unbedingt will, oder gegen Lohn, wenn es ohne ihn nicht geht.
+    /// </summary>
+    Absprache? BesseresAngebot(int leiter, int wer, string ziel, string route, DateOnly ab, DateOnly bis, Neingrund nein, bool gehtNichtOhne) => null;
+    /// <summary>Die Liste zum Vorbereiten (P92), das Nächste zuerst.</summary>
+    IReadOnlyList<Frist> Fristen(int fahrtNr) => Array.Empty<Frist>();
+    /// <summary>Was er wo liegen hat (P245).</summary>
+    IReadOnlyList<Lagergut> Eingelagertes(int wer) => Array.Empty<Lagergut>();
+    /// <summary>Welcher Teil des Materials für diese Expedition schon da ist, 0 bis 1, und was es kostet, ihn dorthin zu bringen (P245).</summary>
+    (double Anteil, int Fracht) MaterialDa(int leiter, string ziel, Aufstellung plan) => (0, 0);
+
     // ---- Bitten ----
+    /// <summary>Die Fahrt ist geplant und so aufgestellt. Mit wem nichts Besonderes ausgemacht ist, bekommt das übliche Angebot.</summary>
+    void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { }
+    /// <summary>Das Geld oder die Leute reichen nicht: Sie gehen eine Art kleiner (P243, P247). Gibt nein, wenn das nicht geht.</summary>
+    bool MachKleiner(int fahrtNr) => false;
+    /// <summary>Der Spieler fragt den Leiter einer genehmigten Expedition, ob er mitkann (P235).</summary>
+    void SchreibeAn(int fahrtNr, Absprache wunsch) { }
+    /// <summary>Gibt jemandem, der nicht klettert, einen Posten im Basislager (P243, P256). Gibt nein, wenn keiner frei ist oder keiner zu ihm passt.</summary>
+    bool GibPosten(int fahrtNr, int wer) => false;
     /// <summary>Stellt den Antrag für eine geplante Fahrt. Die Antwort kommt später mit <see cref="GenehmigungEntschieden"/>.</summary>
     void Beantrage(int fahrtNr);
+    /// <summary>Diese Fahrt versucht es ohne Genehmigung (P281).</summary>
+    void GehHeimlich(int fahrtNr) { }
+    /// <summary>Lässt die Genehmigung auf diesen Berg umschreiben. Gibt nein, wenn das nicht geht.</summary>
+    bool SchreibeUm(int fahrtNr, string ziel) => false;
+    /// <summary>Er zieht mit einer neuen Fahrt gleich weiter, auf diesem Weg.</summary>
+    void GehtWeiter(int alt, int neu, Weiterweg wie) { }
+    /// <summary>Er erzählt doch von einer Tour ohne Genehmigung (P283).</summary>
+    void Erzaehle(int fahrtNr) { }
+    /// <summary>Nur vom Thema Zeit bei der Ankunft: der Tag, an dem sie ohne Genehmigung erwischt werden (P282).</summary>
+    DateOnly? FliegtAuf(Fahrt f) => null;
     /// <summary>Lädt jemanden auf eine geplante Fahrt ein (P232). Er antwortet später mit <see cref="Zugesagt"/> oder <see cref="Abgesagt"/>.</summary>
     void LadeEin(int fahrtNr, int wer);
 }
 
 // Was Thema 5 meldet
 public sealed record Eingeladen(int Wer, int VonWem, int FahrtNr) : Meldung;
+/// <summary>Beim Verhandeln wurde etwas ausgemacht (P234).</summary>
+public sealed record Ausgemacht(int FahrtNr, int Wer, Absprache Was) : Meldung;
 /// <summary>Eine große Fahrt steht fest und spricht sich herum.</summary>
 public sealed record ExpeditionAngekuendigt(int FahrtNr, string Geber) : Meldung;
 public sealed record GenehmigungEntschieden(int FahrtNr, bool Erteilt) : Meldung;

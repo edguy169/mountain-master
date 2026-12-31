@@ -34,7 +34,7 @@ public sealed partial class Geldthema
         foreach (int w in f.Leute)
         {
             if (ImKader(w) || k.Gezahlt.ContainsKey(w)) continue;
-            m += Math.Max(0, teile[w] + K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten + _geld[w].Frei.Where(x => x.Fahrt == f.Nr).Sum(x => x.Verlust) - k.NurFuer(w) - Math.Max(0, Konto(w)));
+            m += Math.Max(0, teile[w] + (Umsonst(k, w) ? 0 : K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten) + _geld[w].Frei.Where(x => x.Fahrt == f.Nr).Sum(x => x.Verlust) - k.NurFuer(w) - Math.Max(0, Konto(w)));
         }
         return m;
     }

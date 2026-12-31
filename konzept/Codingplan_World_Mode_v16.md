@@ -97,6 +97,8 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Texte | der Chat, der die Texte am Berg überarbeitet | Alle Texte des World Mode, Englisch und Deutsch (WM7.4 und der Textteil von WM7.3), nach `spiel/TEXTREGELN.md` | nach den Texten am Berg |
 | **8 Schluss** | | In dieser Reihenfolge: RED für das Ganze und beheben (WM8.1), Welt eichen (WM8.3), Probekarrieren (WM8.2), zuletzt fertig zum Veröffentlichen mit Installer und Updates (WM8.4) | erst, wenn der Expedition Mode fertig geeicht ist. Er ist die Voraussetzung für die Welt |
 
+Nachgemeldet am 31.12.2026 (Auftraggeber): Erdbeben (Saison, Rettung, Zeitung, Folgen zuhause) und Schuld nach einer Lawine gehören zu Schritt 7, WM4.1 und WM7.3. Auftrag `spiel/AUFTRAG_LAWINEN.md` Teil 2 und 3.
+
 Geändert am 31.12.2026 (Auftraggeber): Seiten und Ereignisse zuhause gehören zu Schritt 7, die Texte in beiden Sprachen macht der Textchat, Schritt 8 wartet auf das Eichen des Expedition Mode.
 
 | Thema | Ordner in spiel/kern/Karriere/ | Pakete in dieser Reihenfolge |

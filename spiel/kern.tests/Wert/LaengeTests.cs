@@ -81,7 +81,7 @@ public static class LaengeTests
     [Pruefung]
     public static void Das_Ende_muss_dort_liegen_wo_man_abseilen_kann()
     {
-        var b = new TourwertungTests.Buehne(Ort.Yosemite, 1963); var (r, i) = b.G.Routen.Where(x => x.Wand == "elcap" && x.Felder.Length > 10 && b.W.Buch.AnRoute(x.Id).Begangen == 0).Select(x => (x, Mitten(b, x, false).FirstOrDefault(n => b.G.RoutenAmFeld(x.Felder[n]).All(k => b.W.Buch.AnRoute(b.G.Routen[k].Id).Begangen == 0)))).First(x => x.Item2 > 3);
+        var b = new TourwertungTests.Buehne(Ort.Yosemite, 1963); var (r, i) = b.G.Routen.Where(x => x.Wand == "e01elcap" && x.Felder.Length > 10 && b.W.Buch.AnRoute(x.Id).Begangen == 0).Select(x => (x, Mitten(b, x, false).FirstOrDefault(n => b.G.RoutenAmFeld(x.Felder[n]).All(k => b.W.Buch.AnRoute(b.G.Routen[k].Id).Begangen == 0)))).First(x => x.Item2 > 3);
         var bis = r.Felder[..(i + 1)]; var l = Plan(b, bis); Ist.Wahr(b.U.Rechnung.Risse(bis[^1]) >= 3, "dort hält kein Haken");
         Ist.Gleich(0, Geh(b, ElCap, l.Id, bis).Leistungen.Count, "ohne Stand zählt die Route nicht"); Ist.Gleich(1, Geh(b, ElCap, l.Id, bis, anders: s => s.Felder.Contains(bis[^1]) ? s with { BohrhakenAmStand = 2 } : s).Leistungen.Count, "mit zwei Bohrhaken am Stand schon");
     }

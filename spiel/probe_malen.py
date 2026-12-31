@@ -111,7 +111,7 @@ async def gipfel(neu,ok,ordner):
 async def lager(neu,ok,ordner):
     """Fixseile, Lager und Lasten in der 3D-Karte: The Nose zu zweit mit Lagern, nach ein paar Tagen."""
     from probe_spieltest import zum_ziel
-    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'El Capitan','Nose',1968,'June','On our own','No');await s.klick(css='.fuss .haupt',nach='team')
+    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'El Capitan','Nose',1968,'June','Camps and fixed ropes','No');await s.klick(css='.fuss .haupt',nach='team')
     for _ in range(9):
         if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
         await s.klick(merk='vorlage1')

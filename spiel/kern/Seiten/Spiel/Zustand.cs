@@ -55,6 +55,10 @@ public sealed class Zustand
     public bool Flaschen { get; set; }
     public bool Funk { get; set; }
     public bool Radio { get; set; }
+    /// <summary>Worum es ihm geht (P183): 0 Gipfel, 1 Route, 2 beides, 3 egal.</summary>
+    public int Worum { get; set; }
+    /// <summary>Die Route für den Weg hinunter, leer, wenn die Figur selbst wählt (Punkt 8).</summary>
+    public string Abstieg { get; set; } = "";
     /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
     public bool EndgueltigerTod { get; set; } = true;
     public List<TeamStand> Teams { get; set; } = new();
@@ -98,6 +102,9 @@ public sealed class Tourstand
     public Abenteuerstandseite? Abenteuer { get; set; }
     /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
     public bool Erkundet { get; set; }
+    /// <summary>So viele Tage haben sie diese Route am Seil eingeübt (P71).</summary>
+    public int Geuebt { get; set; }
+    public string GeuebtRoute { get; set; } = "";
     /// <summary>Sie sehen sich den Berg erst an und haben noch keine Route.</summary>
     public bool OhneRoute { get; set; }
     /// <summary>Unten wird gerade für diese neue Linie gepackt. Sie gilt erst, wenn das fertig ist.</summary>

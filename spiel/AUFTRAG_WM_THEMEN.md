@@ -145,6 +145,8 @@ Ordner `Expeditionen/`, Bericht `spiel/BERICHT_WM_EXPEDITIONEN.md`. Anfragen 13,
 
 **Probe am Ende:** 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Expeditionen auf Berge ab 6.000 m gehen, wie groß sie sind, Stil, Hochträger, Flaschen, Kosten je Kopf, wer bezahlt, wie viele am Geld oder an der Genehmigung scheitern, Gipfel und Tote. Nichts daran drehen.
 
+5. **Nachmeldung vom 31.12.2026, zuletzt machen:** Erdbeben und ihre Folgen für Expeditionen, `spiel/AUFTRAG_LAWINEN.md` Teil 2.
+
 ## Ereignisse zuhause (WM7.3), freigegeben am 31.12.2026, Chat WM-LEUTE
 
 Bericht `spiel/BERICHT_WM_EREIGNISSE.md`. Grundlage sind die 136 Einträge in `daten/ereignisliste.json`, deren Kennung nicht mit `berg.` anfängt oder die keine haben (Zuhause, News, Planung, Post, Nach einer Tour und so weiter). Es gilt alles unter „Für alle Themen“, dazu die Regel „Der Spieler ist dabei“ am Ende von `REGELN.md`.
@@ -159,3 +161,5 @@ Bericht `spiel/BERICHT_WM_EREIGNISSE.md`. Grundlage sind die 136 Einträge in `d
 **Texte:** Nur schlichte Arbeitstexte, ein Satz je Fall, der sagt, was ist. `spiel/TEXTREGELN.md` gilt. Das Feld `beispiel` in der Liste ist kein Vorbild. Die fertigen Texte in beiden Sprachen macht der Textchat.
 
 **Gegenprobe:** 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
+
+7. **Nachmeldung vom 31.12.2026, zuletzt machen:** Schuld nach einer Lawine und Erdbeben zuhause, `spiel/AUFTRAG_LAWINEN.md` Teil 3.

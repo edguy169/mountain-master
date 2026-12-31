@@ -186,7 +186,7 @@ def verlegen(S,r,u,melde):
     for v in u['verschoben']:
         for wp in r['wegpunkte']:
             if wp['name']==v['name'] and wp['z']==v['z']:wp.update({q:v[q] for q in ('x','y','lat','lon')})
-    t=' Nachtrag 26.12.2026 (KARTEN-E): Ein Stück der Linie lief durch viel steileres Gelände als in der Recherche und liegt jetzt auf dem sanfteren Gelände daneben, Lage geschätzt.'
+    t=' '+u['hinweis'] if u.get('hinweis') else ' Nachtrag 26.12.2026 (KARTEN-E): Ein Stück der Linie lief durch viel steileres Gelände als in der Recherche und liegt jetzt auf dem sanfteren Gelände daneben, Lage geschätzt.'
     if t not in (r.get('offen') or ''):r['offen']=(r.get('offen') or '')+t
     for q,f in zip(u['abschnitte'],p):      # Werte des Abschnitts auf die neuen Felder
         if f in alt or q<0:continue

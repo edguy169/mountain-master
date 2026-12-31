@@ -11,3 +11,26 @@ Anlass: Am K2 fehlt der Eisabbruch über dem Flaschenhals, begehbare Bänder gib
 
 Etappenblätter der drei Karten neu schreiben (`spiel/WM_ANFRAGEN.md`, Zeile 15). Der NASA-Schlüssel liegt nur in `~/.nasa.hdr`, nie ins Projekt. Fehlt er im Chat, mit allem weitermachen, was ohne geht (1 bis 4, Yosemite), und es als Erstes melden.
 Geschätzte Werte (zum Beispiel ab welcher Breite ein Band begehbar ist) in den Bericht und nach `spiel/ZAHLEN_OFFEN.md`.
+
+# KARTEN-S 2, Nacharbeit und alle Karten nachtragen (31.12.2026, Chat G1)
+
+Abnahme durch den Betreuer an den Karten selbst: Bänder, Markierungen, Eisbalkon und Neubau ohne Schlüssel sind in Ordnung. Fragen 1 und 2 des Berichts: Weg A für alle, Weg B erst nach dem Eichen, C nur bei Bedarf. Frage 3 (10 Hektar) bleibt als Startwert, geeicht wird am K2.
+
+## Teil 1, Nacharbeit an K2 und Annapurna
+
+1. **Eis am Abruzzi-Sporn an der falschen Stelle.** Summe der Treffer je Monat auf den Routenfeldern: 5.400 bis 7.100 m früher 0,31, jetzt 0,91, davon 0,40 zwischen 6.700 und 7.100 m (früher 0,07). Flaschenhals und Quergang (8.100 bis 8.450 m) 0,20. Der Sporn ist eine Rippe, Eis fällt dort links und rechts vorbei, die Hauptgefahr ist oben. Ursache suchen (breite Bahn läuft über die Rippe, falscher Abbruch, oder Weg liegt neben der Rippe) und an der Ursache beheben. Kein Wert von Hand. Dasselbe für die Lawinen: Stufe 2 und mehr auf 81 von 125 Feldern der Route, früher 43 von 146.
+2. **Steinschlag auf den Wegen von 1938, 1939 und 1953.** Zwischen 5.400 und 5.900 m Summe 10,75 je Monat, größter Wert 2,22 auf einem Feld. Auf dem normalen Weg daneben ist der größte Wert 0,10. Die Linien laufen seit dem Neubau durch eine Steinrinne. Linie berichtigen.
+3. **Lagerplätze ohne Lagerplatz.** Als „fertig“ markiert, das Feld hat aber Güte 0: am K2 Negrotto-Sattel, Schulter am Südgrat, Schneeband am Turm, Fantasy Island, an der Annapurna Roc Noir. Güte eintragen. Eine Prüfung dafür ins Programm, damit es bei den übrigen Karten auffällt.
+4. Danach beide Prüfungen für die Karten und die Etappenblätter neu. Vorher und nachher als Tabelle in den Bericht, je Route und Höhe.
+
+Die Ursache aus Punkt 1 gilt auch für Weg B später, deshalb gleich im gemeinsamen Programm beheben.
+
+## Teil 2, Weg A für die übrigen 317 Karten
+
+- Nur nachtragen: Bänder, berühmte Stellen mit Namen, Güte der Lager auf den zehn betroffenen Karten. Felder, Feldnummern, Routen und Gefahren bleiben unverändert, das wird je Karte geprüft.
+- Zuerst fünf verschiedene Karten (Everest, Eiger, Dolomiten, Patagonien, ein Klettergarten), ansehen, dann alle.
+- Die 232 Stellen „nur Name“ markieren. Die 49 fehlenden eintragen, wo Route und Höhe klar sind, sonst mit Grund offen lassen. Unsichere Lagen im Bericht nennen, nicht im Spiel.
+- Nach je rund 40 Karten hochladen.
+- Am Ende: Tabelle je Karte (Bänder, Stellen, Lager), alle Karten laden, Liste `verfahren/BERUEHMTE_STELLEN.md` neu.
+
+Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
