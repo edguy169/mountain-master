@@ -109,7 +109,7 @@ public sealed partial class Spielkern
         Ausstattung Traegt(Packergebnis p, int i) { var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year }; return a; }
         var p = Liste(false); BeginneTour(leute, auf.Stellen[0].FeldVon, tag);
         if (!frei && LeiternNoetig(p, auf)) p = Liste(true);
-        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
+        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(Koerperregeln.MitAlter(k, Faehigkeit.Kraft, tag), hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
         // Hängen schon Seile am Weg, nehmen sie Steigklemmen mit, sonst nützen ihnen die Seile nichts
         var klemmen = !frei && auf.Stellen.Any(st => st.Klettern && Unterwegs.Fixseile.Liegt(st)) ? Welt!.Jahr.Neuestes(Teil.Steigklemmen) : null;
         var m = new Mitglied[n];

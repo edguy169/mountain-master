@@ -31,6 +31,9 @@ public sealed class Mitglied
     internal readonly HashSet<int> Zog = new();
     /// <summary>Wer ihm Last abgenommen hat und wie viel (P130).</summary>
     internal (int Wer, double Kg)? Abgegeben;
+    /// <summary>So geht er durch einen bestimmten Hang, weil der Spieler es so wollte. Überall sonst gehen sie, wie es vernünftig ist.</summary>
+    internal (HashSet<(int Von, int Bis)> Wo, Bewegung.Abstand Wie)? Gang;
+    internal Bewegung.Abstand? Wunschgang(Bewegung.Stelle st) => Gang is { } g && g.Wo.Contains((st.FeldVon, st.FeldBis)) ? g.Wie : null;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
     public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;
     /// <summary>Tagesrationen, die er noch hat.</summary>

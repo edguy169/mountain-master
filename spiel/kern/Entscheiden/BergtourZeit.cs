@@ -24,7 +24,7 @@ public sealed partial class Bergtour
     private Rastbedarf BisZumZiel(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht, double stunden, Weg weg, int ab, Streckenplan plan, double nach = 0)
     {
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
-        var rast = nach >= 3 || Verlauf.Rasten.Count == 0 ? null : Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var los = g.Jetzt.AddHours(nach); var t = los; var wach = nach >= 3 ? t : rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr);
+        var rast = nach >= 3 || Verlauf.Rasten.Count == 0 ? null : Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var los = g.Jetzt.AddHours(nach); var t = los; var wach = nach >= 3 ? t : rast is null ? g.LosAb : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr);
         var w = E.R.ImFels; bool imFels = !g.Abwaerts && !g.NurHin && !Verlauf.Expedition && !(plan.Stunden < w.WachBis) && !(plan.Stunden <= w.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= w.OhneSchlafAb)); double klettern = 0; int naechte = 0;
         void Nacht(int s, int zahl = 1)
         {

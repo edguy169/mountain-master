@@ -1,0 +1,173 @@
+Nur zum Messen, nie einbauen. Mit git apply auf eine Kopie, dann Prüfung Gipfelmessung.Welt mit MM_GIPFEL=welt,Saat,Jahr,Datei und Gipfelmessung.Nochmal mit MM_GIPFEL=nochmal|Aufträge|Ausgabe.
+
+diff --git a/spiel/kern.tests/Karriere/Expeditionen/Gipfelmessung.cs b/spiel/kern.tests/Karriere/Expeditionen/Gipfelmessung.cs
+new file mode 100644
+index 00000000..a1d44388
+--- /dev/null
++++ b/spiel/kern.tests/Karriere/Expeditionen/Gipfelmessung.cs
+@@ -0,0 +1,56 @@
++using System.Collections.Concurrent;
++using System.Globalization;
++using System.Text.Json.Nodes;
++using MountainMaster.Kern;
++using MountainMaster.Kern.Karriere;
++using MountainMaster.Kern.Karriere.Fern;
++
++namespace MountainMaster.Tests.Karriere.Expeditionen;
++
++/// <summary>Warum kommen ab 1990 weniger hinauf? Schreibt jede Expedition ab 6.000 m auf und rechnet dieselben Teams in einem anderen Jahr. Nur zum Messen, läuft nur mit MM_GIPFEL.</summary>
++public static class Gipfelmessung
++{
++    private static string F(double x) => x.ToString("0.###", CultureInfo.InvariantCulture);
++    [Pruefung]
++    public static void Welt()
++    {
++        if (Environment.GetEnvironmentVariable("MM_GIPFEL") is not { } s || !s.StartsWith("welt,")) throw new PruefungFaelltAus("nur mit MM_GIPFEL=welt,Saat,Jahr,Datei"); var t = s.Split(','); var k = Weltprobe.Neu(1000, int.Parse(t[1])); int bis = int.Parse(t[2]);
++        using var aus = new StreamWriter(t[3]) { AutoFlush = true }; var zu = new object(); var nah = new ConcurrentDictionary<int, bool>();
++        Fernlauf.Messung = (x, o, a, warum) => { if (k.Regeln.Berge.Finde(x.Ziel) is not { Hoehe: >= 6000 }) return; var z = new JsonObject { ["art"] = "fern", ["nr"] = x.Nr, ["x"] = JsonNode.Parse(Ohne(x)), ["vorher"] = JsonNode.Parse(o.ToJsonString()), ["oben"] = a.Oben.Length, ["geschafft"] = a.Geschafft, ["hoechster"] = a.Hoechster, ["versuche"] = a.Versuche, ["tote"] = a.Ereignisse.Count(e => e.Art != Fernart.Verletzt), ["verletzt"] = a.Ereignisse.Count(e => e.Art == Fernart.Verletzt), ["ende"] = a.Ende.DayNumber, ["warum"] = warum }; lock (zu) aus.WriteLine(z.ToJsonString()); };
++        double Hoch(string ziel) => k.Regeln.Berge.Finde(ziel)?.Hoehe ?? 0; bool Zaehlt(Fahrt f) => f.Art == Fahrtart.Expedition && Hoch(f.Ziel) >= 6000;
++        k.Verteiler.Hoere<Meldung>("pruefung", m =>
++        {
++            JsonObject? z = null; switch (m)
++            {
++                case FahrtBeginnt { Fahrt: var f } when Zaehlt(f): var p = k.Expeditionen.Von(f.Nr); var r = k.Fern.Routen(f.Ziel).FirstOrDefault(q => q.Id == f.Route); double D(Faehigkeit w, bool max) => max ? f.Leute.Max(l => k.Leute.Koennen(l, w)) : f.Leute.Average(l => k.Leute.Koennen(l, w));
++                    z = new JsonObject { ["art"] = "los", ["nr"] = f.Nr, ["tag"] = f.Abreise.DayNumber, ["bergab"] = f.BergAb.DayNumber, ["bergbis"] = f.BergBis.DayNumber, ["ziel"] = f.Ziel, ["hoehe"] = Hoch(f.Ziel), ["route"] = f.Route, ["fels"] = r?.Fels ?? -1, ["eis"] = r?.Eis ?? -1, ["hm"] = r?.Hoehenmeter ?? 0, ["bekannt"] = r?.Bekannt ?? false, ["gefahr"] = r?.Gefahr ?? 0, ["leute"] = f.Leute.Count, ["alter"] = f.Leute.Average(l => (double)k.Bestand.Alter(l)), ["wie"] = p?.Art.ToString() ?? "ohne", ["traeger"] = p?.HochtraegerZahl ?? 0, ["flaschen"] = p?.Flaschen ?? 0, ["zahlt"] = k.Expeditionen.Firmenfahrt(f.Nr) ? "Firma" : k.Expeditionen.GeberVon(f.Nr) is { Length: > 0 } ? "Geber" : "selbst", ["leiter_fuehrung"] = k.Leute.Koennen(f.Leiter, Faehigkeit.Fuehrung), ["erst"] = !k.Ruhm.SchonGeschafft(f.Ziel) };
++                    foreach (var w in Enum.GetValues<Faehigkeit>()) { z["m_" + w] = D(w, false); z["b_" + w] = D(w, true); } break;
++                case FerneTourVorbei { Fahrt: var f } v when Zaehlt(f): z = new JsonObject { ["art"] = "vorbei", ["nr"] = f.Nr, ["hoechster"] = v.Hoechster, ["versuche"] = v.Versuche, ["exp"] = v.Expedition }; break;
++                case VomBergZurueck v when Zaehlt(v.Fahrt): z = new JsonObject { ["art"] = "zurueck", ["nr"] = v.Fahrt.Nr, ["oben"] = v.Ergebnis.Oben.Count, ["tag"] = k.Heute.DayNumber }; break;
++                case Zwischenfall v when Zaehlt(v.Fahrt): z = new JsonObject { ["art"] = "zwischenfall", ["nr"] = v.Fahrt.Nr, ["was"] = v.Art.ToString() }; break;
++            }
++            if (z is not null) lock (zu) aus.WriteLine(z.ToJsonString());
++        });
++        for (int j = 1963; j <= bis; j++) { double sek = Weltprobe.Laufe(k, new DateOnly(j + 1, 1, 1)); lock (zu) aus.WriteLine($"{{\"art\":\"jahr\",\"jahr\":{j},\"sek\":{F(sek)},\"leben\":{k.Bestand.Lebende.Count}}}"); } Fernlauf.Messung = null;
++    }
++    /// <summary>Eine Abschrift ohne Ergebnis. Die echte Fahrt bleibt unberührt, denn sie rechnet gerade nebenher.</summary>
++    private static string Ohne(Fernfahrt x) => new Fernfahrt { Nr = x.Nr, Karte = x.Karte, Route = x.Route, Ziel = x.Ziel, Leiter = x.Leiter, Leute = x.Leute, Ab = x.Ab, Bis = x.Bis, Rueckweg = x.Rueckweg, Expedition = x.Expedition, Koerper = x.Koerper, Geuebt = x.Geuebt, Gewicht = x.Gewicht, Schluss = x.Schluss, Stil = x.Stil }.Speichern().ToJsonString();
++
++    /// <summary>MM_GIPFEL=nochmal|Datei mit Aufträgen|Ausgabe. Je Zeile: name, x, vorher, jahr, saat, nr und was am Team anders sein soll.</summary>
++    [Pruefung]
++    public static void Nochmal()
++    {
++        if (Environment.GetEnvironmentVariable("MM_GIPFEL") is not { } s || !s.StartsWith("nochmal|")) throw new PruefungFaelltAus("nur mit MM_GIPFEL=nochmal|Datei|Ausgabe"); var t = s.Split('|'); var haupt = Weltprobe.Neu(20, 1).Kern; var regal = Blattregal.Von(haupt); var regeln = new Fernregeln(haupt.Daten!["fern"]); using var aus = new StreamWriter(t[2]) { AutoFlush = true }; var zu = new object();
++        var blaetter = new ConcurrentDictionary<string, Etappenblatt>(); Etappenblatt B(string karte) => blaetter.GetOrAdd(karte, c => { var b = regal.Hole(c).ZumRechnen(_ => null); _ = b.Gelaende; return b; });
++        var warum = new ThreadLocal<string>(() => ""); Fernlauf.Messung = (_, _, _, w) => warum.Value = w;
++        void Eins(string zeile)
++        {
++            var o = JsonNode.Parse(zeile)!.AsObject(); int jahr = o["jahr"]!.GetValue<int>(); long saat = o["saat"]!.GetValue<long>(); var xo = o["x"]!.AsObject(); var z = xo["zahlen"]!.AsArray(); var ab = DateOnly.FromDayNumber(z[0]!.GetValue<int>()); int um = jahr - ab.Year, tage = z[1]!.GetValue<int>() - z[0]!.GetValue<int>(); var neu = ab.AddYears(um); z[0] = neu.DayNumber; z[1] = neu.DayNumber + tage; while (z.Count > 6) z.RemoveAt(6); xo["nr"] = o["nr"]!.GetValue<int>();
++            var v = o["vorher"]!.AsObject(); foreach (var l in v["leute"]!["liste"]!.AsArray()) l!["geb"] = DateOnly.ParseExact(l["geb"]!.GetValue<string>(), "yyyy-MM-dd", CultureInfo.InvariantCulture).AddYears(um).ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
++            var x = Fernfahrt.Laden(xo); var ka = new Kartei(); ka.Laden(v["leute"]!.AsObject(), haupt.Eigenschaften); var leute = x.Leute.Select(n => ka[n]).ToArray(); var zu2 = v["zu"]!.AsArray().Select(a => (a![0]!.GetValue<int>(), a[1]!.GetValue<int>(), a[2]!.GetValue<double>(), a[3]!.GetValue<double>())).ToArray(); var kennt = v["kennt"]!.AsArray().Select(a => a!.GetValue<int>()).ToHashSet(); bool szene = v["szene"]!.GetValue<int>() == 1;
++            string text; try { var k = haupt.FuerBlatt(B(x.Karte), jahr, saat); k.Welt!.InDerKarriere = true; var lauf = new Fernlauf(x, leute, regeln, saat, zu2, w => szene || kennt.Contains(w)).Auf(k); var a = (x.Expedition ? lauf.Expedition(v["geh"]!.GetValue<double>()) : null) ?? lauf.Tour()!; text = $"{(a.Oben.Length > 0 ? 1 : 0)},{a.Oben.Length},{a.Ereignisse.Count(e => e.Art != Fernart.Verletzt)},{a.Versuche},{F(a.Hoechster)},{warum.Value}"; } catch (Exception e) { text = "9,0,0,0,0,FEHLER " + e.GetType().Name + " " + e.Message.Replace(',', ' ').Split('\n')[0]; }
++            lock (zu) aus.WriteLine($"{o["name"]!.GetValue<string>()},{jahr},{o["nr"]},{saat},{text}");
++        }
++        var zeilen = File.ReadLines(t[1]).ToArray(); foreach (string z in zeilen.Take(2)) Eins(z); Parallel.ForEach(Partitioner.Create(zeilen.Skip(2), EnumerablePartitionerOptions.NoBuffering), new ParallelOptions { MaxDegreeOfParallelism = 2 }, Eins); Fernlauf.Messung = null;
++    }
++}
+diff --git a/spiel/kern/Entscheiden/Berggruppe.cs b/spiel/kern/Entscheiden/Berggruppe.cs
+index 388aeb9b..2ccca413 100644
+--- a/spiel/kern/Entscheiden/Berggruppe.cs
++++ b/spiel/kern/Entscheiden/Berggruppe.cs
+@@ -109,7 +109,7 @@ public sealed class Berggruppe
+ 
+     // Was sie zuletzt wussten. Ändert sich etwas davon, wird neu entschieden
+     internal bool NeuEntscheiden = true;
+-    internal Lagenart Anlass = Lagenart.NeueStelle;
++    internal Lagenart Anlass = Lagenart.NeueStelle; internal string UmGrund = "";
+     internal Bergwetter LetztesWetter;
+     internal int LetzterKoerper;
+     internal int GefragtAn = -1;                 // Stelle, vor der sie wegen ihrer Schwere schon geredet haben
+diff --git a/spiel/kern/Entscheiden/BergtourEntscheiden.cs b/spiel/kern/Entscheiden/BergtourEntscheiden.cs
+index 8a5f1794..21bdc694 100644
+--- a/spiel/kern/Entscheiden/BergtourEntscheiden.cs
++++ b/spiel/kern/Entscheiden/BergtourEntscheiden.cs
+@@ -460,7 +460,7 @@ public sealed partial class Bergtour
+ 
+     private void KehreUm(Berggruppe g)
+     {
+-        Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }); int an = g.Auf.Stellen.Count - g.Stelle;
++        g.UmGrund = g.Anlass.ToString();         Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }); int an = g.Auf.Stellen.Count - g.Stelle;
+         g.Weg = Rueckzug(g); g.Stelle = an; g.Abwaerts = true; g.Umgekehrt = true; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.OhneFortschritt = 0; g.Verirrt = g.VerirrtGemerkt = false;      // zurück geht es auf der eigenen Spur
+     }
+ 
+diff --git a/spiel/kern/Karriere/Fern/Fernlauf.cs b/spiel/kern/Karriere/Fern/Fernlauf.cs
+index 17ee4686..0a095707 100644
+--- a/spiel/kern/Karriere/Fern/Fernlauf.cs
++++ b/spiel/kern/Karriere/Fern/Fernlauf.cs
+@@ -17,7 +17,9 @@ internal sealed class Fernlauf
+ 
+     public Fernlauf(Fernfahrt x, IReadOnlyList<Kletterer> leute, Fernregeln r, long saat, IReadOnlyList<(int, int, double, double)> zueinander, Func<int, bool> kennt) => (_x, _leute, _r, _w, _zueinander, _jetzt, _kennt) = (x, leute, r, new Zufall($"{saat}/fern/{x.Nr}"), zueinander, zueinander, kennt);
+     /// <summary>Auf diesem Kern wird gerechnet.</summary>
+-    public Fernlauf Auf(Spielkern k) { _k = k; return this; }
++    public Fernlauf Auf(Spielkern k) { _k = k; if (Messung is not null) { var ka = new Kartei(); ka.LeereGaeste(int.MaxValue); foreach (var l in _leute) ka.Leihe(l); var z = new JsonArray(); foreach (var (a, b, v, y) in _zueinander) z.Add((JsonNode)new JsonArray(a, b, v, y)); _vorher = new JsonObject { ["leute"] = ka.Speichern(k.Eigenschaften), ["zu"] = z, ["kennt"] = new JsonArray(_leute.Where(l => _kennt(l.Nummer)).Select(l => (JsonNode?)l.Nummer).ToArray()) }; } return this; }
++    public static Action<Fernfahrt, JsonObject, Fernausgang, string>? Messung; private JsonObject? _vorher; private double _geh;
++    private void Miss(Fernausgang a, string warum) { if (Messung is { } m) { _vorher!["szene"] = _k.Welt!.Jahr.Kennt(_k.Gelaende!.Route(_x.Route)!.Nr) ? 1 : 0; _vorher["geh"] = _geh; m(_x, _vorher, a, warum); } }
+ 
+     private IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _jetzt;
+     /// <summary>Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.</summary>
+@@ -54,16 +56,16 @@ internal sealed class Fernlauf
+     public Fernausgang? Tour(DateTime? bis = null)
+     {
+         var route = _k.Gelaende!.Route(_x.Route)!; var (auf, ab) = _k.Wege(route); double stunden = 0; foreach (var s in auf.Stellen) stunden += s.Minuten; foreach (var s in ab.Stellen) stunden += s.Minuten; int tage = Math.Max(1, (int)Math.Ceiling(stunden / 60 / _r.StundenJeTag));
+-        var a = new Fernausgang { Ende = _x.Ab }; var tag = _x.Ab; bool kennt = _leute.Any(l => _kennt(l.Nummer)) || _k.Welt!.Jahr.Kennt(route.Nr);
++        var a = new Fernausgang { Ende = _x.Ab }; string letzte = ""; var tag = _x.Ab; bool kennt = _leute.Any(l => _kennt(l.Nummer)) || _k.Welt!.Jahr.Kennt(route.Nr);
+         while (true)
+         {
+             if (Losgehen(tag, tage, stunden / 60) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
+             if (bis is { } b0 && los.ToDateTime(TimeOnly.MinValue) >= b0) { Anfang(); return null; }
+             Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, _x.Gewicht?.Min() ?? Zielgewicht.Normal, _w, _x.Stil != Kletterstil.Ueblich, kennt, _x.Koerper, _x.Gewicht, _x.Stil == Kletterstil.OhneSeil && _leute.Count == 1); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
+             if (bis is { } b) { while (t.Gruppen.Any(g => g.Stand == Gruppenstand.Unterwegs && g.Jetzt < b) && t.Schritt()) { } if (!t.Fertig) { Offen = t; return null; } } else LaufeBis(t, _x.Schluss);
+-            bool heil = Werte(a, t, naechte, route.Felder[0], route.Felder[^1]); Gerettet(a); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); _jetzt = _zueinander.Select(z => (z.Wer, z.Zu, _k.Beziehungen.Vertrauen(z.Wer, z.Zu), _k.Beziehungen.Sympathie(z.Wer, z.Zu))).ToArray(); if (a.Geschafft || !t.Fertig || !heil || a.Versuche >= _r.Versuche) break; tag = a.Ende.AddDays(1 + _r.Ruhetage);
++            { var g0 = t.Gruppen[0]; letzte = $"{g0.Stand};{g0.UmGrund}"; } bool heil = Werte(a, t, naechte, route.Felder[0], route.Felder[^1]); Gerettet(a); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); _jetzt = _zueinander.Select(z => (z.Wer, z.Zu, _k.Beziehungen.Vertrauen(z.Wer, z.Zu), _k.Beziehungen.Sympathie(z.Wer, z.Zu))).ToArray(); if (a.Geschafft || !t.Fertig || !heil || a.Versuche >= _r.Versuche) break; tag = a.Ende.AddDays(1 + _r.Ruhetage);
+         }
+-        Schluss(a); _k.BeendeFern(_leute); return a;
++        Miss(a, a.Versuche == 0 ? "nieLos" : "Tour;" + letzte); Schluss(a); _k.BeendeFern(_leute); return a;
+     }
+     /// <summary>Eine Tour, die auf der Karte zu Ende ging, weil der Spieler dabei war.</summary>
+     public Fernausgang VonDerKarte(Bergtour t, int start, int ziel) { var a = new Fernausgang { Versuche = 1 }; Werte(a, t, 0, start, ziel); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); Schluss(a); return a; }
+@@ -141,7 +143,7 @@ internal sealed class Fernlauf
+     /// <summary>Lager und Dauer plant der Leiter am Anfang, danach läuft sie Tag für Tag von Lager zu Lager (P345). null, wenn es auf dieser Route keine Schlafplätze gibt, dann gehen sie als einfaches Team.</summary>
+     public Fernausgang? Expedition(double gehtage)
+     {
+-        Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
++        _geh = gehtage;         Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
+         foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
+         List<Mitglied> ht;
+         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
+@@ -149,17 +151,17 @@ internal sealed class Fernlauf
+         if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan)
+         {
+             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
+-            _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
++            _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Miss(nichts, "keinPlan"); Schluss(nichts); return nichts;
+         }
+         var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage);
+-        var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan.Flaschen); var lebte = new HashSet<int>();
++        var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan.Flaschen); var lebte = new HashSet<int>(); string grund = "keinAngriff"; int lager = plan.Plan.Lager.Count;
+         void Anlaesse() { foreach (var f in e.Folgen) if (f.Wer < 1_000_000 && f.Zu < 1_000_000 && f.Art is Folgeart.PlatzBekommen or Folgeart.AbspracheGebrochen) a.Anlaesse.Add(f.Art == Folgeart.PlatzBekommen ? new(f.Wer, f.Zu, Notfall.Berganlassart.PlatzUnfair) : new(f.Zu, f.Wer, Notfall.Berganlassart.AbspracheGebrochen)); }
+         while (e.Stand == Expeditionsstand.Laeuft && !(_x.Schluss <= e.Heute))
+         {
+             Anlaesse();      // was am Vortag war, der Tag räumt die Liste selbst auf
+             lebte.Clear(); foreach (var t in e.Leute) if (t.M.Lebt) lebte.Add(t.Nummer); var tag = e.Heute; lernt.Morgens(e); _k.RechneTag(); lernt.Abends(e);
+             foreach (var t in e.Leute) if (!t.M.Lebt && lebte.Contains(t.Nummer)) { if (t.Hochtraeger) a.Hochtraegertote++; else a.Ereignisse.Add(new(tag, t.Nummer, t.Vermisst is null ? Fernart.Tot : Fernart.Verschollen, (int)t.M.Koerper.Ursache)); }
+-            a.Versuche = Math.Max(a.Versuche, e.Versuche);
++            a.Versuche = Math.Max(a.Versuche, e.Versuche); if (e.Angriff is { } an && an.Grund != Umkehrgrund.Keiner) grund = an.Grund.ToString();
+         }
+         Anlaesse(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
+         a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
+@@ -167,6 +169,6 @@ internal sealed class Fernlauf
+         foreach (var t in e.Leute) if (!t.Hochtraeger && t.M.Lebt) { Koerperlich(a, t.M, a.Ende); } foreach (var (wer, was) in lernt.Fertig()) if (e.Leute.Any(t => t.Nummer == wer && t.M.Lebt)) Merke(wer, was); a.SahAlles = e.Leute.Where(t => !t.Hochtraeger && t.M.Lebt && t.WarOben).Select(t => t.Nummer).ToArray();
+         // Was sie am Berg lassen, kommt erst dazu, wenn sie fertig sind, denn sie rechnen neben den anderen her
+         var b = _k.Blatt!; int Um(int f) => b.AufKarte[f]; a.Haken = Bergzustand.HakenDazu(hakenVorher, _k.Unterwegs.Rechnung.Stecken.Speichern()); a.Seile = Bergzustand.SeileUm(Bergzustand.SeileAb(_k.Unterwegs.Fixseile.Speichern(), seilVorher), Um);
+-        a.Lager = Bergzustand.LagerUm(_k.Lagerbuch.Speichern()["liste"], Um, _x.Nr, int.MinValue); Schluss(a); _k.BeendeExpedition(); _k.Frisch(); return a;
++        a.Lager = Bergzustand.LagerUm(_k.Lagerbuch.Speichern()["liste"], Um, _x.Nr, int.MinValue); Miss(a, $"Exp;{e.Stand};{grund};{e.Versuche};{e.Lager.Skip(1).Count(x => x.Steht)};{lager};{e.TagNr};{e.Frist};{nr.Count};{(plan.Plan.Flaschen ? 1 : 0)}"); Schluss(a); _k.BeendeExpedition(); _k.Frisch(); return a;
+     }
+ }
+diff --git a/spiel/kern/kern.csproj b/spiel/kern/kern.csproj
+index b00b218c..384a58ff 100644
+--- a/spiel/kern/kern.csproj
++++ b/spiel/kern/kern.csproj
+@@ -18,4 +18,5 @@
+     <EmbeddedResource Include="Linien\routennamen.json" />
+   </ItemGroup>
+ 
++  <ItemGroup><InternalsVisibleTo Include="MountainMaster.Tests" /></ItemGroup>
+ </Project>

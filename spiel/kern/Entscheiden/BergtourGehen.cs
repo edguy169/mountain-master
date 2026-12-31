@@ -166,11 +166,13 @@ public sealed partial class Bergtour
             Verunglueckt?.Invoke(g, m, u); if (u.Von is { } von) danach.Add(() => SteinVon?.Invoke(this, g, m, von));
             // Wie er nach einer Lawine liegt und wer ihn herausholt (P72)
             if (u.Lage is Verschuettung.Obenauf or Verschuettung.Teilweise && m.Lebt) Melde(g, "berg.lawine_obenauf", new[] { m.Nummer });
-            else if (u.Lage is Verschuettung.Flach or Verschuettung.Tief) { Melde(g, "berg.verschuettet", new[] { m.Nummer }); if (u.Retter is { } retter) { Melde(g, "berg.graben"); if (m.Lebt) Melde(g, "berg.ausgegraben", new[] { retter, m.Nummer }); } }
+            else if (u.Lage is Verschuettung.Flach or Verschuettung.Tief) { Melde(g, "berg.verschuettet", new[] { m.Nummer }); if (u.Offen && m.Lebt) (g.Unglueck ??= new Unglueck { Art = Unglueckart.Lawine }).Opfer.Add((m.Nummer, u.Lage.Value, u.Folge, u.Schlaeft)); if (u.Retter is { } retter) { Melde(g, "berg.graben"); if (m.Lebt) Melde(g, "berg.ausgegraben", new[] { retter, m.Nummer }); } }
             if (!u.Klein && u.Ursache is Unfallursache.Lawine or Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Spalte) foreach (var l in g.Leute) if (l.Karte is { } ka) { g.KartenNeu = true; ka.Passiert(g.Naechste.Glieder.Select(x => x.Feld).ToArray(), Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt)), u.Ursache switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac }, _welt.Regeln); }
             // Beinahe-Unfall: jeder gehaltene Sturz und alles, was auf dem eigenen Feld herunterkommt und einen nicht verletzt (P170)
             if (u.Folge == Unfallfolge.Heil && m.Lebt) danach.Add(() => Erlebe(g, m, u.Klein ? Erlebnis.GefaehrlicheStelle : Erlebnis.BeinaheAbgestuerzt));
-            if (u.InDerSpalte && m.Lebt) danach.Add(() => AusDerSpalte(g, m, u));
+            if (u.InDerSpalte && m.Lebt) danach.Add(() => { if (g.Unglueck is null && m.Lebt && FragtNachUnglueck(g, m)) { var un = new Unglueck { Art = Unglueckart.Spalte, TiefeM = u.HoeheM, Gehalten = u.Gehalten }; un.Opfer.Add((m.Nummer, Verschuettung.Obenauf, u.Folge, false)); g.Unglueck = un; } else AusDerSpalte(g, m, u, null); });
+            // Er ist aus ihrem Blick gestürzt. Was mit ihm ist, wissen sie erst, wenn einer bei ihm ist
+            if (u.Ursache == Unfallursache.Sturz && !u.Gehalten && u.Folge >= Unfallfolge.Schwer && u.HoeheM >= 5 && g.Unglueck is null && FragtNachUnglueck(g, m)) { var un = new Unglueck { Art = Unglueckart.Absturz, TiefeM = u.HoeheM, TotErst = m.Lebt ? null : m.Nummer }; un.Opfer.Add((m.Nummer, Verschuettung.Obenauf, u.Folge, false)); g.Unglueck = un; }
         }
         // Der Sturz, der am schlimmsten ausging, steht mit seiner Ursache im Verlauf (Merkliste 36)
         Unfall? sturz = null; foreach (var u in unfaelle) if (u.Ursache == Unfallursache.Sturz && (sturz is null || u.Folge > sturz.Folge)) sturz = u; Pruefe(g, m, vorher, danach, sturz);
@@ -186,7 +188,7 @@ public sealed partial class Bergtour
         if (!m.Lebt)
         {
             if (Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot)) return;
-            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
+            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); if (g.Unglueck?.TotErst != m.Nummer) Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
             Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
         else if (jetzt > vorher)
@@ -224,9 +226,10 @@ public sealed partial class Bergtour
     }
 
     /// <summary>Aus der Spalte kommen (P113): Sind genug da, ziehen sie ihn, zu zweit zieht der Partner, sonst sucht er selbst einen Ausgang und klettert.</summary>
-    private void AusDerSpalte(Berggruppe g, Mitglied m, Unfall u)
+    /// <param name="wer">Wer zieht. null heißt alle, die können.</param>
+    private void AusDerSpalte(Berggruppe g, Mitglied m, Unfall u, Mitglied[]? wer)
     {
-        var helfer = g.Lebende.Where(l => !ReferenceEquals(l, m) && l.Koerper.Gehen.Kann == Kann.Selbst).ToArray(); var folge = u.Folge; bool seil = helfer.Length > 0 && Ausstattung.Beste(g.Lebende.Select(l => l.Geher).ToArray(), Bewegung.Teil.Seil) is not null; int wand = _bergung.WirfWand(_w);
+        var helfer = wer ?? g.Lebende.Where(l => !ReferenceEquals(l, m) && l.Koerper.Gehen.Kann == Kann.Selbst).ToArray(); var folge = u.Folge; bool seil = helfer.Length > 0 && Ausstattung.Beste(g.Lebende.Select(l => l.Geher).ToArray(), Bewegung.Teil.Seil) is not null; int wand = _bergung.WirfWand(_w);
         bool Versuch(Spaltenweg weg, int nr = 0)
         {
             if (!m.Lebt || _bergung.Aussicht(weg, m.Geher, helfer.Length > 0 ? helfer.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Kraft))!.Geher : null, u.HoeheM, folge, wand, nr) is not var (c, h)) return false;
@@ -278,7 +281,7 @@ public sealed partial class Bergtour
             if (lager && !basis && stunden > 6 && !krank && !g.Nachtplan.ContainsKey(g.Stelle) && g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb)) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
             // Ebenso, wer beim Warten auskühlt (EICHEN-L)
             if (lager && !basis && stunden > 6 && Auskuehlung(g) > kalt) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
-            if (danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
+            if (g.Unglueck is not null || danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
         }
         g.Gebaut = false; g.NachtFuer = -1;
     }

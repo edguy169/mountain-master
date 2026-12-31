@@ -170,7 +170,7 @@ public sealed class TalentSeite : NeuSeite
 {
     public TalentSeite(Spielkern kern) : base(kern, Seitennamen.Talent, "New climber, Schritt 3, Talent und Können (P186)", Seitennamen.Aussehen, Seitennamen.Charakter, w => w.TalentWuerfeln(),
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
-        new Angabe("faehigkeiten", Typ.Liste, "die zehn Fähigkeiten, je id, name, wert, mehr und weniger (ja, wenn der Knopf geht)"),
+        new Angabe("faehigkeiten", Typ.Liste, "die zehn Fähigkeiten, je id, name, wert (text, so wie ihn das Alter zulässt), mehr und weniger (ja, wenn der Knopf geht)"),
         new Angabe("uebrig", Typ.Text, "fertiger Text, wie viele Punkte noch frei sind"))
     {
         MitZeilen((w, z, r) => w.TalentAendern(z, r));

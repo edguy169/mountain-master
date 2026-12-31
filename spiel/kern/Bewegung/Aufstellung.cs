@@ -48,7 +48,8 @@ internal sealed class Aufstellung(Gelaende g, Gefahrenregeln r, Lawinenhaenge ha
             // Bergab ist die Richtung, in die das Feld schaut. Den Hang hinauf misst man auf dem Schnee, nicht auf der Karte
             double hinauf = flach ? 0 : -(dx * sin + dy * cos) / hoch, quer = flach ? Math.Sqrt(dx * dx + dy * dy) : Math.Abs(dx * cos - dy * sin);
             if (quer > seite) continue;
-            if (selbst ? hinauf <= oben && g.LawinenHang[o.Feld] == eigen : o.Feld == mitte.Feld || (hang is uint h ? h != 0 && haenge.Erfasst(h, o.Feld, stufe) : g.Lawinen[(int)stufe][o.Feld] > 0)) m |= 1UL << p;
+            // Löst einer sie aus, geht alles mit, was in seinem Hang nicht zu hoch steht, dazu wer darunter in ihrer Bahn ist
+            if (selbst ? hinauf <= oben && (g.LawinenHang[o.Feld] == eigen || hinauf < 0 && eigen != 0 && haenge.Erfasst(eigen, o.Feld, stufe)) : o.Feld == mitte.Feld || (hang is uint h ? h != 0 && haenge.Erfasst(h, o.Feld, stufe) : g.Lawinen[(int)stufe][o.Feld] > 0)) m |= 1UL << p;
         }
         return m;
     }

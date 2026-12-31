@@ -82,7 +82,13 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
     private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
     private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft ? _kern.Koerper(nummer) : null) : new JsonObject();
-    private JsonArray Faehigkeitsliste(Kletterer k) => Liste(Enum.GetValues<Faehigkeit>().Select(f => new JsonObject { ["name"] = T(Bezeichnungen.Schluessel(f)), ["wert"] = k[f].ToString() }));
+    /// <summary>Ein Wert, wie er am Berg zählt. Senkt ihn das Alter, steht gleich der niedrigere da, bei Fels und Eis nur für steile Wände.</summary>
+    private string Koennenswert(Faehigkeit f, int wert, int alter)
+    {
+        if (_kern.Koerperregeln.Altersgrenze(f, alter) is not { } h || h >= wert || Math.Round(h, 1) >= wert) return wert.ToString(); string kleiner = Fmt.Zahl(Math.Round(h, 1), 1);
+        return f is Faehigkeit.Fels or Faehigkeit.Eis ? T("seite.talent_wert_steil", ("wert", wert), ("steil", kleiner)) : kleiner;
+    }
+    private JsonArray Faehigkeitsliste(Kletterer k) => Liste(Enum.GetValues<Faehigkeit>().Select(f => new JsonObject { ["name"] = T(Bezeichnungen.Schluessel(f)), ["wert"] = Koennenswert(f, k[f], k.Alter(Heute)) }));
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------
 

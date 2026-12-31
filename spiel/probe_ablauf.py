@@ -209,7 +209,12 @@ async def losgehen(s,gebiet=0,stil=0,leute=0,frei=False,nach='expedition',vorher
     n=await s.g.locator('.mitglied').count()
     while n<leute:
         n+=1;await s.klick(css='.dazu .gross >> nth=1');await s.g.wait_for_function('n=>document.querySelectorAll(".mitglied").length>=n',arg=n,timeout=180000)
-    await s.klick(css=F,nach='packliste');await s.klick(css=F,nach=nach)
+    await s.klick(css=F,nach='packliste');await s.klick(css=F)
+    # Die anderen sagen vor dem Start, wenn ihnen etwas nicht passt. Machen sie gar nicht mit, geht man allein
+    await s.g.wait_for_function('n=>[n,"frage"].includes(document.body.getAttribute("data-steht"))',arg=nach,timeout=180000)
+    if nach!='frage' and await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':
+        if await s.g.locator('[data-merk^=antwort]').count()>1:await s.klick(merk='antwort0',nach=nach);return
+        await s.klick(merk='antwort0',nach='ziel');await art(s,1);await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach=nach)
 async def zum_start(s):
     """Zurück auf die erste Seite, egal wie die Tour gerade steht."""
     for _ in range(400):

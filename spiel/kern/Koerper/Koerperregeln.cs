@@ -384,6 +384,15 @@ public sealed partial class Koerperregeln
     /// <summary>So viele Jahre älter machen Dauerschäden den Körper, je 0,3 und höchstens 3 (§ 10.6).</summary>
     private double DauerJahre(Koerper k) => Math.Min(_dauerJahreBis, _dauerJahre * k._dauer.Count);
 
+    /// <summary>
+    /// Was der Körper in diesem Alter höchstens noch kann (§ 10.6). Bei Fels und Eis gilt es nur in langen steilen Wänden und auf kleinen Tritten.
+    /// Null, wenn das Alter hier nichts senkt.
+    /// </summary>
+    public double? Altersgrenze(Faehigkeit f, int alter) => alter > AltAb && f switch { Faehigkeit.Kraft => _alterKraft, Faehigkeit.Ausdauer => _alterAusdauer, Faehigkeit.Fels => _alterWand, Faehigkeit.Eis => _alterTritt, _ => null } is { } t ? t[alter] : null;
+
+    /// <summary>Kraft oder Ausdauer mit dem, was das Alter davon übrig lässt.</summary>
+    public double MitAlter(Kletterer k, Faehigkeit f, DateOnly tag) => f is Faehigkeit.Kraft or Faehigkeit.Ausdauer && Altersgrenze(f, k.Alter(tag)) is { } h ? Math.Min(k[f], h) : k[f];
+
     /// <summary>Merkt sich das Alter, wenn es zählt. Geschieht von selbst an jedem Tagesende und zu Beginn einer Tour.</summary>
     private static void Altert(Koerper k, DateOnly tag) => k.Alt = k.Wer.Alter(tag) is var a and > AltAb ? a : 0;
     private const int AltAb = 32;       // mit 35 geht es los, Dauerschäden machen bis zu 3 Jahre älter

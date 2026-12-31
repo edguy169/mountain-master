@@ -107,6 +107,7 @@ public interface ISeitenwerte
     JsonObject AmBerg();
     string Waehle(int nr);
     string SpielweiseWaehlen(int nr);
+    string AbstandWaehlen(int nr);
 
     void BlattWaehlen(string was);
     JsonObject Blatt();

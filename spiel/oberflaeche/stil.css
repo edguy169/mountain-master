@@ -134,7 +134,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .punkteraster { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; row-gap: 6px; }
 .punkt { display: flex; align-items: center; gap: 10px; }
 .punkt .name { flex: 1; color: var(--hell); }
-.punkt .zahl { width: 44px; text-align: center; font-size: 20px; font-weight: 600; }
+.punkt .zahl { min-width: 44px; white-space: nowrap; text-align: center; font-size: 20px; font-weight: 600; }
 .plus { width: 44px; height: 44px; flex: none; border-radius: 4px; border: 1px solid var(--rand); background: var(--flaeche); display: grid; place-items: center; padding: 0; }
 .faehigkeiten { padding: 18px 24px; gap: 10px; }
 
@@ -403,6 +403,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .szene .hand { font-size: 20px; line-height: 1.35; }
 .meinung .ende-hier { font-size: 16px; line-height: 1.4; font-weight: 600; }
 .szene .bisziel { font-size: 17px; font-weight: 600; margin-bottom: -10px; }
+.abstandwahl { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; font-size: 16px; font-weight: 600; color: var(--tinte); }
+.papierwahl { border-color: var(--strich); }
+.papierwahl button { background: rgba(255, 255, 255, 0.32); color: var(--tinte); }
+.papierwahl button + button { border-left-color: var(--strich); }
+.papierwahl button[aria-pressed="true"] { background: var(--tinte); color: var(--sand); }
 .szene .antworten { padding-top: 4px; }
 .szene .moeglich { flex-wrap: wrap; gap: 2px 14px; padding: 8px 16px; }
 .szene .moeglich .was { white-space: nowrap; }

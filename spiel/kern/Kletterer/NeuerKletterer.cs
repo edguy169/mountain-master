@@ -57,6 +57,9 @@ public sealed class NeuerKletterer
 
     /// <summary>Für eine einzelne Tour (P323) darf die eigene Figur auch älter sein, mit den Punkten, die Ältere in der Welt haben. In der Karriere bleibt es bei 18 bis 23 (P186).</summary>
     public bool Einzeltour { get; set; }
+    /// <summary>Was das Alter von Kraft und Ausdauer übrig lässt, aus <see cref="Koerperregeln"/>. Punkte darüber hinaus wären verschenkt, deshalb geht es nur bis zur nächsten ganzen Zahl.</summary>
+    public Func<Faehigkeit, int, double?>? Altersgrenze { get; set; }
+    private int NachAlter(Faehigkeit f) => f is Faehigkeit.Kraft or Faehigkeit.Ausdauer && Altersgrenze?.Invoke(f, Alter) is { } h ? (int)Math.Ceiling(h) : int.MaxValue;
 
     /// <summary>Gewürfelte Mitkletterer kommen nach den Länderanteilen (P82), der Spieler würfelt jedes Land gleich oft.</summary>
     private bool _wieAndere;
@@ -165,18 +168,20 @@ public sealed class NeuerKletterer
         }
     }
 
-    /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei Vorlagen 20 bis 40, Elite ab 25 (P334).</summary>
+    /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei einer einzelnen Tour bis 80, bei Vorlagen 20 bis 80, Elite ab 25.</summary>
     public IReadOnlyList<int> AlterWahl => Vorlage is null ? Einzeltour ? Startregeln.AlterEinzeltour(Land, Jahr) : Startregeln.Alter(Land, Jahr) : Startregeln.AlterNachVorlage(Land, Jahr, Vorlage.Stufe);
 
     public IReadOnlyList<int> PunkteWahl => Alter > Startregeln.AlterBis && Einzeltour ? Startregeln.PunkteAeltere(Alter).Where(p => p <= Hoechstpunkte(p)).ToArray() : Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
     /// <summary>So viele Punkte lassen sich mit diesem Talent überhaupt ausgeben.</summary>
     private int Hoechstpunkte(int punkte)
     {
-        var w = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Startregeln.Hoechstwert(punkte, Talent, Schwerpunkt, (Faehigkeit)i)).ToArray(); while (!Hoechstwerte.Passt(Talent, Schwerpunkt, w.Select(x => (byte)x).ToArray()) && w.Max() >= 9) w[Array.IndexOf(w, w.Max())] = 8;
+        var w = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Math.Min(NachAlter((Faehigkeit)i), Startregeln.Hoechstwert(punkte, Talent, Schwerpunkt, (Faehigkeit)i))).ToArray(); while (!Hoechstwerte.Passt(Talent, Schwerpunkt, w.Select(x => (byte)x).ToArray()) && w.Max() >= 9) w[Array.IndexOf(w, w.Max())] = 8;
         return w.Sum(Startregeln.Kosten);
     }
     public int Hoechstwert(Faehigkeit f) =>
-        Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f);
+        Math.Min(NachAlter(f), Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f));
+    /// <summary>Die Werte der Vorlage, soweit das Alter sie zulässt.</summary>
+    public byte[] Vorlagenwerte() => Vorlage!.Werte().Select((w, i) => (byte)Math.Min((int)w, NachAlter((Faehigkeit)i))).ToArray();
     public int PunkteVerbraucht => Startregeln.Kosten(Werte);
 
     /// <summary>Was das Spiel vor dem Start deutlich sagt (P186).</summary>
@@ -193,7 +198,7 @@ public sealed class NeuerKletterer
         string land = _wieAndere ? _a.WuerfleLandNachAnteil(r, Jahr) : r.Choice(_a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList());
         var (ort, sherpa) = _a.WuerfleHeimat(r, land);
         SetzeHeimat(land, ort);
-        Alter = r.Choice(AlterWahl);
+        Alter = r.Choice(AlterWahl.Where(a => a <= Startregeln.VorlageAlterBis).ToList());      // wählen kann man alles, gewürfelt wird niemand über 40
         SherpaGewaehlt = sherpa ?? WuerfleSherpaAmOrt(r);
     }
 
@@ -231,7 +236,7 @@ public sealed class NeuerKletterer
     public void WuerfleTalent(Zufall r)
     {
         Talent = _a.WuerfleTalentstufe(r, Land, Sherpa, Alter, Jahr);
-        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
+        if (Vorlage is not null) { Werte = Vorlagenwerte(); return; }
         Schwerpunkt = _a.Eigenschaften.WuerfleSchwerpunkt(r, Startregeln.TalentRegion(Land, Namensliste));
         Punkte = Alter > Startregeln.AlterBis && Einzeltour ? r.Choices(PunkteWahl, PunkteWahl.Select(p => Startregeln.AnteilAeltere(p, Alter)).ToList())[0] : _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
         VerteilePunkte(r);
@@ -240,7 +245,7 @@ public sealed class NeuerKletterer
     /// <summary>Verteilt die gewählten Punkte nach einem Profil, das zu Region und Talent passt.</summary>
     public void VerteilePunkte(Zufall r)
     {
-        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
+        if (Vorlage is not null) { Werte = Vorlagenwerte(); return; }
         string profil = _a.Profile.Wuerfle(r, Startregeln.ProfilRegion(Land, Heimat), Schwerpunkt);
         var grenzen = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Hoechstwert((Faehigkeit)i)).ToArray();
         Werte = Profile.Verteile(r, Punkte, Profile.Gewichte(profil), grenzen);

@@ -245,6 +245,9 @@
             d.zitate.map(function (z) { return h('div', '.zitat', null, [B.gesicht(z.gesicht, '.rundbild.g42'), h('p', '.hand', null, z.text)]); }),
             d.auftrag ? h('p', '.bisziel', null, d.auftrag) : null,
             d.bis_ziel ? h('p', '.bisziel', null, d.bis_ziel) : null,
+            d.abstand && d.abstand.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_abstand')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.abstand.map(function (a, i) {
+              return h('button', '', { bei: s(b, 'abstand', { nr: i }), an: a.an, merk: 'abstand' + i }, a.name);
+            }))]) : null,
             h('div', '.antworten', null, d.wahl.map(function (w) {
               return h('button', '.moeglich', { bei: s(b, 'wahl', { nr: w.nr }), aus: !w.geht, merk: 'wahl' + w.nr }, [
                 h('span', '.was', null, w.name),
