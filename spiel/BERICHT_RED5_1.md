@@ -1,6 +1,6 @@
 # Bericht RED5, Prüfer 1 (der Spieler)
 
-Stand: Zwischenbericht nach 16 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
+Stand: Zwischenbericht nach 20 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
 
 ## Eine Seite in einfachen Worten
 
@@ -14,6 +14,8 @@ Die wichtigsten Punkte bisher:
 6. Wer auf der Expedition vorspult, erfährt nicht, dass seine Leute auf dem Gipfel standen. Tote werden teils nie beim Namen genannt.
 7. Am Nanga Parbat steht das oberste Lager genau auf dem Gipfel.
 8. Essensanzeige und Dauerangaben an den Knöpfen stimmen oft nicht. "1 week" sind zehn Tage.
+9. In der englischen Fassung sind die Einheiten vertauscht beschriftet: "Feet and Fahrenheit" steht da, gezeigt werden Meter.
+10. Nach einem Abbruch nennt der Bericht als höchsten Punkt ein Lager, in dem nie jemand war (8.516 statt 6.792 m).
 
 ## Funde
 
@@ -58,6 +60,7 @@ Die wichtigsten Punkte bisher:
 - Ursache: spiel/kern/Entscheiden/Entscheidung.cs, Aufloesen (etwa Zeile 233 bis 255). Weigert sich jemand, wird sofort geteilt, und geht das nicht, kehren alle um. Eine Rückfrage kommt dort nicht vor.
 - Wo noch: jede Tour zu zweit oder mehr, sobald sich jemand weigert.
 - Vorschlag: Vor dem Umkehren oder Teilen die drei Antworten zur Wahl stellen.
+- Auch beim Suchen des Weges: "Look for the way" gewählt, es kommt "You turn round", weil der Partner heim will. Saat 120, Mont Blanc, zweimal gleich.
 
 ### 6 (C, Art 29) Nächte und Dauer widersprechen sich
 Routenseite 27 Nächte, Expedition 1 Nacht, am Berg "About 60 hours, 10 nights". Saat 101.
@@ -157,12 +160,14 @@ Der laufende Stand ist ohne Rückfrage weg. Saat 106.
 - Erlebt: "Nobody else is coming along any more. Do you go on alone?", obwohl alle neun ausgeruht sind und weiterarbeiten. Danach 12 Tage lang "The summit team is on its way", während ich im Basislager raste und "Nothing to do for you today" lese.
 - Nachstellen: Saat 110, Everest South Col, Siege, Mai 1975, Random team, am 16. Mai.
 - Ursache: spiel/kern/Leiten/ExpeditionMorgen.cs Zeile 182: ist gerade nur der Leiter gipfelbereit, gilt das als "niemand sonst kommt mit". Warum er dann nicht losgeht, ist offen.
+- Ebenso am Kangchendzönga (Saat 118): "The summit team is on its way", die Gipfelleute sitzen im Basislager. Nach "Call them back" steht bei ihnen "Go down, Base camp".
 
 ### 31 (B, Art 29 und 8) Essensanzeige führt in die Irre
 - Erlebt: "Supplies, Food 911 days" in einer Expedition von 88 Tagen, gleichzeitig "From now on there are half rations" und Hochlager mit 0 oder 1 Tag. Der Wert springt: 106, 475, 937, 467, 911, 415 Tage (Saat 111), 99, 617, 228, 72 (Saat 110), 117, 262, 431, 115 (Saat 112).
 - Ursache: ExpeditionLager.cs Zeile 14: Tage = Vorrat geteilt durch die Leute, die gerade dort sind (bei niemandem: für einen).
 - Wo noch: jede Expedition, auch jedes einzelne Lager in der Liste.
 - Vorschlag: Tage für die ganze Mannschaft rechnen.
+- Kangchendzönga (Saat 118): 116, 169, 332, 656, 168, 640 Tage in wenigen Wochen. Lager 1 zeigt "Food for 93 days", die Summe darunter 56 Tage.
 
 ### 32 (C, Art 8 und 21) "A camp is gone" ohne Angabe
 Die Frage (Rebuild, one camp less, ...) nennt weder Lager noch Höhe noch Grund. Saat 111: zwei Lager sind zerstört (4.714 und 5.965 m), gemeldet wird nur "Camp 1 is gone", das zweite fehlt stillschweigend. Saat 112 dieselbe Frage zweimal.
@@ -172,15 +177,18 @@ Saat 112: 3. Juni auf 13. Juni, 18. auf 28. Juni. Ursache: SpielwerteExpedition.
 
 ### 34 (C, Art 29) Selbst abgesagt heißt "No way to go on"
 "Call it off" oder "Cancel this trip", im Bericht steht "How it ended: No way to go on". Saat 110, 111, 112, 113.
+- Auch Saat 118.
 
 ### 35 (C, Art 29) "Kein Platz für Lager" stimmt nicht
 Allein mit Trägern am Nanga Parbat: "There is no place for camps on this route." Mit zwei Leuten bekommt dieselbe Route 8 Lager. nanga.py, 3 von 3 Routen.
 
 ### 36 (C, Art 29) Zahl der Lager widerspricht sich
 Packseite 8 Lager, Karte 5, "0 of 3 camps" (Saat 110). 8 Lager und "0 of 6" (Saat 111), "0 of 4" (Saat 112).
+- Kangchendzönga (Saat 118): Bild und Planung zeigen 11 Lager, der Plan "0 of 5 camps".
 
 ### 37 (C, Art 7) Sturmfrage ohne Rückmeldung
 "Go out and secure the tents" gewählt: nichts passiert sichtbar, am selben Datum kommt dieselbe Frage wieder, das Ergebnis liest man erst einen Tag später. Saat 111. Darüber steht "nobody can go out".
+- Saat 118: dieselbe Sturmfrage über zehnmal in vier Wochen.
 
 ### 38 (C, Art 29) Sätze passen nicht zu Uhrzeit, Wetter, Ort
 - "It is 6 am, and your day is over." (berg.lager_erreicht Nr. 6, ohne Bedingung zur Tageszeit), Saat 111.
@@ -208,17 +216,51 @@ Steht neben "Random team" und liest sich wie "neu würfeln". Danach ist "Next" g
 - Erlebt: 5 Tage auf Wetter gewartet, "Set out". Erstes Bild: "The rescuers are searching for you. The rescuers have found you alive."
 - Nachstellen: Saat 116, Eiger West Flank: zweimal ansehen bzw. beobachten, dreimal "Wait a day", "Set out". `python3 spiel/red5/a/retter.py`: Eiger mit Ansehen und 5 Tagen 7 von 13, ohne Ansehen 2 von 6, bei 0 bis 4 Tagen 0. Snowdonia 0 von 6.
 - Ursache: Die Gruppe behält als Beginn den geplanten Tag (Spielstand: beginn 1.6., jetzt 6.6.), SpielkernTour.cs Zeile 52. BergtourSuche.cs, Verabredet rechnet die Rückkehr ab diesem Beginn.
-- Wo noch: jede Tour, die man nach Wartetagen beginnt, wo es eine Rettung ohne Funk gibt.
+- Wo noch: jede Tour, die man nach Wartetagen beginnt, wo es eine Rettung ohne Funk gibt. Bestätigt am Mont Blanc (Saat 117, 3 Tage gewartet): Retter am 7. Juni, die Tour lag im Plan. Der Abschlussbericht sagt nichts von einer Rettung, nur "You were on top and came back down".
 - Vorschlag: Beginn auf den Tag des Losgehens setzen.
 
 ### 43 (C, Art 8 und 29) "The weather is good for the climb" trotz Sturm
 4 Nächte geplant, für den dritten Tag ist Sturm angesagt, der Text sagt trotzdem "good for the climb". Saat 116.
 
+### 44 (A, Art 29 und 12) Höchster Punkt ist erfunden
+- Erlebt: Expedition am Kangchendzönga abgebrochen. Niemand war je über Lager 5 (6.792 m). Bericht: "Highest point 8,516 m".
+- Nachstellen: Saat 118, Kangchenjunga, "With porters", einen Monat früher, bis alle Lager bis 5 stehen, "Planning", "Cancel this trip", "Yes, we go home", "Keep going down".
+- Ursache: SpielwerteExpedition.cs Zeile 323 nimmt das Lager vor "NaechstesLager". Stehen alle geplanten Lager, liefert Expedition.cs Zeile 133 die Zahl aller Plätze, also das oberste Lager im Plan.
+- Wo noch: jede Expedition ohne Gipfel, bei der alle geplanten Lager stehen und darüber noch Plätze liegen.
+- Vorschlag: Die höchste Stelle nehmen, an der wirklich jemand war.
+
+### 45 (A, Art 20) Einheiten vertauscht beschriftet
+- Erlebt: Einstellungen zeigen "Units: Feet and Fahrenheit", das Spiel zeigt Meter und Celsius. Ein Klick, Anzeige "Metres and Celsius", jetzt kommen Fuß und Fahrenheit.
+- Nachstellen: Neuer Spielerordner, "Settings", Pfeil bei "Units", dann eine Tour öffnen. Saat 120.
+- Ursache: spiel/texte/en.json Zeile 451 und 452, die beiden Texte sind vertauscht. de.json ist richtig.
+- Vorschlag: Die zwei Texte tauschen.
+
+### 46 (B, Art 29 und 21) Notfall ohne Not
+- Erlebt: Rote Meldung "Emergency": "That was a shout ... from here it looks easy. Strangers ... You get along at once." Knöpfe "Go and help" und "Stay with your own plan". Wem und wobei geholfen werden soll, steht nirgends.
+- Nachstellen: Saat 117, Mont Blanc, "Change the route" auf Goûter, dreimal "Wait a day", "Set out". 4.250 m, 6. Juni.
+- Ursache: Die Hilfefrage bekommt nur den Ruf vorangestellt (Szenenfolge.cs Zeile 217), darunter stehen die Sätze für eine freundliche Begegnung (berg.andere_gruppe, berg.andere_gesehen).
+- Wo noch: jede Hilfefrage, wenn im selben Bild eine Begegnung gemeldet wird.
+- Vorschlag: Sagen, wer in Not ist und was er hat, und die Begegnungssätze dann weglassen.
+
+### 47 (B, Art 29 und 8) "Everything is packed" ohne Essen und Seil
+- Erlebt: Essen, Seil, Daunen, Biwaksack und Helm zu Hause gelassen. Beim Packen warnt das Spiel. Danach steht am Start "Everything is packed", 16 Nächte, 0 Tage Essen.
+- Nachstellen: Saat 119, Eiger, Route "Japanese Direttissima", im Packen die Teile nach "Stays at Starting point" legen, "Start climb".
+- Dort auch: allein, Essen "Nothing left", der Rat sagt "Our food won't last that long". "About 36 hours, 7 nights to the top" neben "Nights on the way 16".
+- Vorschlag: Am Start die Warnung wiederholen.
+
+### 48 (C, Art 29) Sturm bei Wolken und Nebel
+"A storm is raging and nobody can go out" an Tagen, die oben "cloudy" oder "fog" zeigen. Saat 118, 16. bis 18. Juni.
+
+### 49 (C, Art 29) Zwei Höhen für denselben Gipfel
+3D Ansicht "Mont Blanc 4,806 m", Tafel daneben "Mont Blanc 4,778 m". Eiger 3,967 und 3,951 m. Saat 117, 119, 120.
+
+### 50 (C, Art 29) Höchster Punkt nach Absturz liegt unter der Absturzstelle
+Tod bei 2.296 m, Bericht "Highest point 2,241 m" (Saat 119). Ebenso Saat 105 (1.920 und 1.869 m).
+
 ### Verdacht
 - Alle gewürfelten Leute einer Klasse haben dieselben Werte (6 Würfe).
 - "New: First free ascent of the route", obwohl "Free climbing: No".
 - Zugspitze mit 2.941 m und 2.962 m.
-- Bericht nach Absturz: "Highest point 1,869 m" bei Todesszene "A spot at 1,920 m" (Saat 105).
 - Die Dreiecke auf einer gemalten Linie werden nirgends erklärt (Saat 107, 108).
 
 ## Zu meinen Arten (Zwischenstand)
@@ -227,11 +269,11 @@ Steht neben "Random team" und liest sich wie "neu würfeln". Danach ist "Next" g
 |---|---|---|
 | 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5, 15, 17, 26, 41 | 126 "Turn back" automatisch geklickt |
 | 7 Keine Rückmeldung | Funde 16, 18, 27, 28, 30, 37 | Zahl der Klicks folgt am Ende |
-| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24, 31, 32, 43 | 559 Klicks mit Dauerangabe verglichen |
-| 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10, 29 | 29 Expeditionen auf Lagerhöhen geprüft |
+| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24, 31, 32, 43, 47 | 559 Klicks mit Dauerangabe verglichen |
+| 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10, 29, 44 | 29 Expeditionen auf Lagerhöhen geprüft |
 | 16 Prüfung nach der Zusage | Fund 42 | weiter offen |
-| 20 Beschriftung falsch herum | Funde 1, 9, 33, 40 | Einstellungen folgen |
-| 21 Meldung ohne Zusammenhang | Funde 12, 13, 22, 28, 32, 39 | weiter offen |
-| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25, 30, 31, 34, 35, 36, 38, 42, 43 | 3.000 Sätze folgen |
+| 20 Beschriftung falsch herum | Funde 1, 9, 33, 40, 45 | Sprache und Anzeige folgen |
+| 21 Meldung ohne Zusammenhang | Funde 12, 13, 22, 28, 32, 39, 46 | weiter offen |
+| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25, 30, 31, 34, 35, 36, 38, 42 bis 50 | 3.000 Sätze folgen |
 
-Speichern und Laden: nach Neustart gleicher Bildschirm in 12 Fällen (Saat 101 bis 105, 107 bis 111, 113, 115, 116). Auf der Expedition lässt sich die Route nicht selbst wechseln, nur in einer Krise. Darum dort nicht geprüft. Im Spielteil "Single climb" ist man immer Leiter, eine reine Mitglied-Rolle gibt es nicht. Die drei Mitglied-Spiele habe ich als Mitgehen mit starken Partnern gespielt.
+Speichern und Laden: gleicher Bildschirm in 15 Fällen (Saat 101 bis 105, 107 bis 111, 113, 115 bis 118, 120 mit Speichern von Hand). Auf der Expedition lässt sich die Route nicht selbst wechseln, nur in einer Krise. Darum dort nicht geprüft. Im Spielteil "Single climb" ist man immer Leiter, eine reine Mitglied-Rolle gibt es nicht. Die drei Mitglied-Spiele habe ich als Mitgehen mit starken Partnern gespielt. In Spiel 19 endete die Figur nach einer Stunde tödlich, darum dort kein Umkehren und kein Laden.
