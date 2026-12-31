@@ -9,8 +9,7 @@ public sealed partial class Spielwerte
 {
     private const int Breit = 716, Hoch = 372, Kopf = 88, Fuss = 338, Mitte = 372;
     /// <summary>ANNAHME: Eine Wand ist es, wenn mindestens 60 % der Höhenmeter über Felder ab 60 Grad gehen und es mehr als 250 m sind.</summary>
-    private const double WandAnteil = .6, WandAbM = 250; private const int WandAbGrad = 60;
-    /// <summary>So weit darf ein Band von der Linie weg sein, in Metern.</summary>
+        /// <summary>So weit darf ein Band von der Linie weg sein, in Metern.</summary>
     private const double AmBand = 30;
 
     private sealed record Wandblick(bool Wand, int[] Felder, (int Glied, int Ort)[] Baender);
@@ -19,8 +18,7 @@ public sealed partial class Spielwerte
     private Wandblick Wand()
     {
         var g = _kern.Gelaende!; var f = _kern.Ansicht.LinieAus(Planlinie).Felder; string fuer = g.Ordner + "|" + string.Join(',', f); if (_wandFuer == fuer && _wand is { } da) return da;
-        double ganz = 0, steil = 0; for (int i = 1; i < f.Count; i++) { double auf = Math.Max(0, g.Z[f[i]] - g.Z[f[i - 1]]); ganz += auf; if (Math.Max(g.Steil[f[i]], g.Steil[f[i - 1]]) >= WandAbGrad) steil += auf; }
-        bool wand = ganz > WandAbM && steil >= WandAnteil * ganz; var baender = new List<(int, int)>();
+        bool wand = Wert.Wandlinie.Ist(g, f); var baender = new List<(int, int)>();
         if (wand) for (int o = 0; o < g.Orte.Count; o++)
             {
                 if (g.Orte[o] is not { Art: "lager" } ort || ort.Feld < 0) continue; int n = Naechstes(f, ort.Feld, out double weit); if (n > 0 && n < f.Count - 1 && weit <= AmBand && g.Z[f[n]] > g.Z[f[0]] + 30) baender.Add((n, o));
@@ -42,7 +40,7 @@ public sealed partial class Spielwerte
     {
         var g = _kern.Gelaende!; var f = w.Felder; double unten = f.Min(i => (double)g.Z[i]), hoch = f.Max(i => (double)g.Z[i]); double ym = (Fuss - Kopf) / (hoch - unten); double mx = f.Average(i => (double)g.X[i]), my = f.Average(i => (double)g.Y[i]);
         // Wohin die Wand schaut: dorthin, wohin sie nach oben zurückweicht. Von dort steht man davor
-        var nah = Enumerable.Range(0, g.N).Where(i => g.Steil[i] >= WandAbGrad && Math.Abs(g.X[i] - mx) < 250 && Math.Abs(g.Y[i] - my) < 250 && g.Z[i] > unten && g.Z[i] < hoch).ToArray(); if (nah.Length < 3) nah = f; double zm = nah.Average(i => (double)g.Z[i]), nx = nah.Average(i => (double)g.X[i]), ny = nah.Average(i => (double)g.Y[i]), dx = 0, dy = 0; foreach (int i in nah) { dx += (g.X[i] - nx) * (g.Z[i] - zm); dy += (g.Y[i] - ny) * (g.Z[i] - zm); }
+        var nah = Enumerable.Range(0, g.N).Where(i => g.Steil[i] >= Wert.Wandlinie.AbGrad && Math.Abs(g.X[i] - mx) < 250 && Math.Abs(g.Y[i] - my) < 250 && g.Z[i] > unten && g.Z[i] < hoch).ToArray(); if (nah.Length < 3) nah = f; double zm = nah.Average(i => (double)g.Z[i]), nx = nah.Average(i => (double)g.X[i]), ny = nah.Average(i => (double)g.Y[i]), dx = 0, dy = 0; foreach (int i in nah) { dx += (g.X[i] - nx) * (g.Z[i] - zm); dy += (g.Y[i] - ny) * (g.Z[i] - zm); }
         // Ein Berg ohne Wand hat keine eine Richtung, dann schaut man vom Ausgangspunkt zum Ziel
         if (!w.Wand) (dx, dy) = (g.X[f[^1]] - g.X[f[0]], g.Y[f[^1]] - g.Y[f[0]]);
         double lang = Math.Sqrt(dx * dx + dy * dy); if (lang < 1e-6) (dx, dy, lang) = (0, 1, 1); dx /= lang; dy /= lang; double Quer(int i) => (g.X[i] - mx) * -dy + (g.Y[i] - my) * dx; double Tiefe(int i) => (g.X[i] - mx) * dx + (g.Y[i] - my) * dy;

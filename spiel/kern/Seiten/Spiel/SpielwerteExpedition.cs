@@ -271,7 +271,7 @@ public sealed partial class Spielwerte
     public JsonObject Planung()
     {
         JsonObject Z(string id, string name, string wert, bool aendern, IEnumerable<int>? leute = null) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["gesichter"] = leute is null ? new JsonArray() : Liste(leute.Take(8).Select(n => (JsonNode?)Gesicht(n))), ["aendern"] = aendern };
-        var z = new List<JsonNode?> { Z("route", "seite.ziel_route", _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielname, KannUmplanen || KannWechseln), Z("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name), false), Z("wer", "seite.spiel_plan_wer", string.Join(", ", _t.Leute.Select(n => K(n).Vorname)), false, _t.Leute), Z("ausruestung", "seite.spiel_plan_ausruestung", T("seite.packliste_rucksaecke"), true) };
+        var z = new List<JsonNode?> { Z("route", "seite.ziel_route", _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielname, KannUmplanen || KannWechseln), Z("stil", "seite.ziel_stil", Stilzeile, false), Z("wer", "seite.spiel_plan_wer", string.Join(", ", _t.Leute.Select(n => K(n).Vorname)), false, _t.Leute), Z("ausruestung", "seite.spiel_plan_ausruestung", T("seite.packliste_rucksaecke"), true) };
         if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes.ToString(), false)); if (x.Rollen.Count > 0) z.Add(Z("rollen", "seite.spiel_plan_rollen", "", KannRollen, x.Rollen.Values.Distinct())); } return new JsonObject { ["titel"] = Bergname(Berg), ["zurueck"] = T(_t.Unterwegs ? "seite.alle_nav_berg" : "seite.alle_nav_expedition"), ["zeilen"] = Liste(z), ["termine"] = Termine(), ["kann_absagen"] = !_t.Unterwegs && !ZiehtAb, ["leiste"] = Leiste(Seitennamen.Planung) };
     }
     public string PlanAendern(string id)

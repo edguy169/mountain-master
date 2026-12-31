@@ -19,7 +19,7 @@ public static class SpielstandSeitenTests
         string seite = s.Sende("packliste", "los")["seite"]!.GetValue<string>();
         return tour == 0 && seite == "expedition" ? s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 0, ["knopf"] = 0 })["seite"]!.GetValue<string>() : seite;
     }
-    internal static void WaehleExpedition(Spieler s) { for (int i = 0; i < 8 && Zeile(s, "stil") != "On our own"; i++) s.Sende("ziel", "zeile_aendern", Pfeil("stil")); Ist.Gleich("On our own", Zeile(s, "stil"), "eine Expedition mit eigenen Lagern"); }
+    internal static void WaehleExpedition(Spieler s) { for (int i = 0; i < 8 && Zeile(s, "stil") != "Camps and fixed ropes"; i++) s.Sende("ziel", "zeile_aendern", Pfeil("stil")); Ist.Gleich("Camps and fixed ropes", Zeile(s, "stil"), "eine Expedition mit eigenen Lagern"); }
     /// <summary>Teilt den ersten Menschen der ersten Gruppe für etwas ein, das im Lager geht.</summary>
     internal static void TeileEin(Spieler s)
     {
@@ -603,12 +603,12 @@ public static class SpielstandSeitenTests
         s.Sende("start", "neue_tour"); void Klick(string id) => s.Sende("ziel", "zeile_aendern", Pfeil(id));
         while (Zeile(s, "stil") != "Alpine style") Klick("stil");
         string frei = Zeile(s, "frei"); Klick("frei"); Ist.Wahr(Zeile(s, "frei") != frei, "frei geht in jedem Stil");
-        while (Zeile(s, "stil") != "Alone without a rope") Klick("stil"); Ist.Wahr(s.Kern.Werte.Ziel()["zeilen"]!.AsArray().All(z => z!["id"]!.GetValue<string>() != "frei"), "allein ohne Seil ist immer frei, danach fragt keiner");
+        Klick("solo"); Klick("freisolo"); Ist.Gleich("Yes", Zeile(s, "freisolo"), "der Schalter ist an"); Ist.Wahr(s.Kern.Werte.Ziel()["zeilen"]!.AsArray().All(z => z!["id"]!.GetValue<string>() != "frei"), "allein ohne Seil ist immer frei, danach fragt keiner");
         Ist.Gleich(1, s.Werte("team")["leute"]!.AsArray().Count, "allein heißt, nur man selbst");
         for (int i = 0; i < 200; i++)
         {
-            s.Sende("ziel", i % 3 == 0 ? "wuerfeln" : "zeile_aendern", i % 3 == 0 ? null : Pfeil(new[] { "berg", "stil", "gebiet", "frei" }[i % 4])); string stil = Zeile(s, "stil");
-            Ist.Wahr(!stil.StartsWith("Alone", StringComparison.Ordinal) || s.Kern.Werte.Team()["leute"]!.AsArray().Count == 1, $"nach Schritt {i} ist allein auch allein, {stil}");
+            s.Sende("ziel", i % 3 == 0 ? "wuerfeln" : "zeile_aendern", i % 3 == 0 ? null : Pfeil(new[] { "berg", "stil", "gebiet", "frei" }[i % 4])); bool allein = s.Kern.Werte.Ziel()["zeilen"]!.AsArray().Any(z => z!["id"]!.GetValue<string>() == "freisolo");
+            Ist.Wahr(!allein || s.Kern.Werte.Team()["leute"]!.AsArray().Count == 1, $"nach Schritt {i} ist Solo auch allein");
         }
         var stand = s.Werte("ziel").ToJsonString();
         using var n = new Spieler();

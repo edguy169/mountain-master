@@ -27,14 +27,24 @@ public sealed partial class Spielwerte
 
     // ---- Stil (sechs Arten, P29, P126) ----------------------------------------------------------------------------------------
 
-    private static readonly (Expeditionsart Art, string Name)[] Stile =
+    // Drei Fragen (SPIELTEST-2, Punkt 39): wie (Stil), mit wem (Solo) und mit Seil oder Free solo. Gerechnet wird weiter mit den sechs Arten
+    private static readonly Expeditionsart[] Weisen = { Expeditionsart.Alpinstil, Expeditionsart.Selbststaendig, Expeditionsart.Unterstuetzt, Expeditionsart.Belagerung };
+    private static Expeditionsart Weise(Expeditionsart a) => a is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil ? Expeditionsart.Alpinstil : a;
+    /// <summary>Am Berg heißt es Alpinstil, in der Wand „in einem Zug“. Die Wand ist dieselbe wie beim Bild der Wand.</summary>
+    private string Weisenname(Expeditionsart a) => T(Weise(a) switch
     {
-        (Expeditionsart.Alpinstil, "seite.spiel_stil_alpin"), (Expeditionsart.Allein, "seite.spiel_stil_allein"), (Expeditionsart.AlleinOhneSeil, "seite.spiel_stil_ohne_seil"), (Expeditionsart.Selbststaendig, "seite.spiel_stil_selbst"),
-        (Expeditionsart.Unterstuetzt, "seite.spiel_stil_unterstuetzt"), (Expeditionsart.Belagerung, "seite.spiel_stil_belagerung"),
-    };
+        Expeditionsart.Alpinstil => Wandziel ? "seite.spiel_stil_zug" : "seite.spiel_stil_alpin", Expeditionsart.Selbststaendig => "seite.spiel_stil_selbst", Expeditionsart.Unterstuetzt => "seite.spiel_stil_unterstuetzt", _ => "seite.spiel_stil_belagerung",
+    });
+    private bool Wandziel => _kern.Gelaende is { } g && g.Ordner == _z.Gebiet && !_z.ErstAnsehen && Wand().Wand;
+    /// <summary>Stil, dahinter Free solo oder Solo, wenn nur einer geht.</summary>
+    private string Stilzeile => Weisenname(_z.Stil) + (_z.Stil == Expeditionsart.AlleinOhneSeil ? ", " + T("seite.ziel_freisolo") : _t.Leute.Count == 1 ? ", " + T("seite.ziel_wer_solo") : "");
+    private string Weisensatz => T(Weise(_z.Stil) switch
+    {
+        Expeditionsart.Alpinstil => Wandziel ? "seite.stil_satz_zug" : "seite.stil_satz_alpin", Expeditionsart.Selbststaendig => "seite.stil_satz_selbst", Expeditionsart.Unterstuetzt => "seite.stil_satz_unterstuetzt", _ => "seite.stil_satz_belagerung",
+    });
     /// <summary>Mit Hochträgern geht es nur, wo es welche gibt (P165).</summary>
     private bool GibtHochtraeger(string berg) => Weltjahr.Hochtraegerregion(berg, _kern.Hochtraegerregeln.LandAm(berg)) is not null;
-    private Expeditionsart[] MoeglicheStile => Stile.Select(s => s.Art).Where(a => a is not (Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung) || GibtHochtraeger(_z.Berg)).ToArray();
+    private Expeditionsart[] MoeglicheStile => Weisen.Where(a => a is not (Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung) || GibtHochtraeger(_z.Berg)).ToArray();
     private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
@@ -51,7 +61,7 @@ public sealed partial class Spielwerte
 
     private void NimmBerg(Reiseberg b)
     {
-        _z.Berg = b.Id; _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; if (!MoeglicheStile.Contains(_z.Stil)) SetzeStil(Expeditionsart.Alpinstil);
+        _z.Berg = b.Id; _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; if (!MoeglicheStile.Contains(Weise(_z.Stil))) SetzeStil(Expeditionsart.Alpinstil);
     }
     /// <summary>Gegenden, in denen man in diesem Jahr eine Route kennt.</summary>
     private IReadOnlyList<Reisegebiet> Gebiete => _ziele!.Gebiete.Where(g => g.Ab <= _z.Jahr && (Kinderwahl is null && !Eigen || Berge(g).Count > 0)).ToArray();
@@ -83,8 +93,11 @@ public sealed partial class Spielwerte
         Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
         {
             Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
-            Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1) + 1), Zeile("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name)),
+            Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1) + 1), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
         };
+        l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
+        if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
+        if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); }
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
         l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
@@ -129,7 +142,9 @@ public sealed partial class Spielwerte
             case "jahr": SetzeJahr(Gebiet.Ab + Kreis(_z.Jahr - Gebiet.Ab, richtung, Weltjahr.Letztes - Gebiet.Ab + 1)); break;
             case "monat": _z.Monat = 1 + Kreis(_z.Monat - 1, richtung, 12); break;
             case "route": NaechsteRoute(richtung); break;
-            case "stil": SetzeStil(Naechstes(MoeglicheStile, _z.Stil, richtung)); break;
+            case "stil": SetzeStil(Naechstes(MoeglicheStile, Weise(_z.Stil), richtung)); break;
+            case "solo": if (Weise(_z.Stil) == Expeditionsart.Alpinstil) SetzeStil(Allein ? Expeditionsart.Alpinstil : Expeditionsart.Allein); break;
+            case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
             case "flaschen": if (MitTraegern) _z.Flaschen = !_z.Flaschen; break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;

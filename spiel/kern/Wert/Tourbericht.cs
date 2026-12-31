@@ -12,7 +12,7 @@ public static class Tourbericht
 {
     private static readonly string[] Stile = { "wert.stil_belagerung", "wert.stil_unterstuetzt", "wert.stil_selbststaendig", "wert.stil_alpin", "wert.stil_allein", "wert.stil_ohne_seil" };
 
-    public static IReadOnlyList<Berichtszeile> Zeilen(Personenwert p, Wertregeln regeln)
+    public static IReadOnlyList<Berichtszeile> Zeilen(Personenwert p, Wertregeln regeln, bool wand = false)
     {
         var z = new List<Berichtszeile>();
         void Neu(string text, params (string, object)[] w) => z.Add(new("neu", TextRef.Von("wert.neues"), TextRef.Von(text, w)));
@@ -20,7 +20,7 @@ public static class Tourbericht
         if (p.Leistungen.Count > 0)
         {
             var l = p.Leistungen[0];
-            z.Add(new("stil", TextRef.Von("wert.stil"), TextRef.Von(Stile[l.Rang - 1])));
+            z.Add(new("stil", TextRef.Von("wert.stil"), TextRef.Von(wand && l.Rang == 4 ? "wert.stil_zug" : Stile[l.Rang - 1])));
             z.Add(new("geklettert", TextRef.Von("wert.geklettert"), TextRef.Von(l.Gipfel.All(g => g.Frei) ? "wert.frei" : "wert.mit_haken")));
             z.Add(new("stufe", TextRef.Von("wert.stufe"), TextRef.Von("wert.zahl", ("zahl", l.Stufe))));
             foreach (var x in p.Leistungen)

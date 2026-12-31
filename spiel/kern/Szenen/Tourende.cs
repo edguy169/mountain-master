@@ -49,7 +49,7 @@ public sealed partial class Szenenfolge
         var verletzt = new List<string>(); foreach (var t in v.Teilnehmer) if (!v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { } k) { var was = k.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => T.Hole(Koerpertexte.Schluessel(l.Art))).Distinct().ToArray(); if (was.Length > 0) verletzt.Add(T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", string.Join(", ", was)))); }
         Neu("verletzt", "szene.bericht_verletzt", verletzt.Count == 0 ? "szene.niemand" : "szene.wert", ("wert", string.Join("; ", verletzt)));
         foreach (var x in v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot)) Neu("tot", "szene.bericht_tot", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)));
-        if (v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln));
+        if (v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
         foreach (var x in WichtigeGruende()) Neu("warum", "szene.bericht_warum", "szene.warum_satz", ("uhr", Erzaehler.Uhr(x.Uhr)), ("was", T.Hole(Entscheidungstexte.Schluessel(x.Was))), ("grund", T.Hole(x.Grund))); return z;
     }
 

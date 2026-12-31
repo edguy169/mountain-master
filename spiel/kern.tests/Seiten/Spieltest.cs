@@ -19,7 +19,7 @@ public static class Spieltest
     /// <summary>Erst ansehen, dann eine Route nehmen, packen und los (Punkt 4). Danach noch im Basislager auf eine andere wechseln (Punkt 5).</summary>
     [Pruefung] public static void Ohne_Route_anfangen_und_wechseln()
     {
-        foreach (string stil in new[] { "On our own", "Alpine style" })
+        foreach (string stil in new[] { "Camps and fixed ropes", "Alpine style" })
         {
             using var t = new GanzeTour(5); var p = Plaene["nose2"] with { Stil = stil, Stufe = "Elite" }; Stufe = null; StelleEin(t, p with { Route = "Look at it first" }, false); Ist.Gleich(Seitennamen.Expedition, t.Seite, "nach dem Team stehen sie am Ausgangspunkt"); Ist.Wahr(Jetzt(t).Contains("haven't chosen a route", StringComparison.Ordinal), Jetzt(t)); Ist.Gleich(0, t.Werte["berg"]!["wand"]!["offen"]!.AsArray().Count, "ohne Route ist keine Linie da");
             string tag = S(t.Werte["leiste"]!["datum"]); t.Klick("vorspulen", ("wie", "tag")); Ist.Wahr(tag != S(t.Werte["leiste"]!["datum"]), "warten geht auch ohne Route"); Nimm(t, "Nose"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "mit der Route wird gepackt"); Ist.Wahr(S(t.Werte["gepackt"]).Contains("Nose", StringComparison.Ordinal), S(t.Werte["gepackt"])); t.Klick("los"); Ist.Gleich(Seitennamen.Expedition, t.Seite, "und dann geht es los"); Ist.Wahr(S(t.Werte["berg"]!["titel"]).Contains("Nose", StringComparison.Ordinal), "die Route gilt");
@@ -47,9 +47,9 @@ public static class Spieltest
     public sealed record Plan(string Karte, string Berg, string Route, int Jahr, int Monat, string Stil, bool Frei, int Leute, string Stufe = "Elite");
     public static readonly Dictionary<string, Plan> Plaene = new()
     {
-        ["nose"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "On our own", true, 1),
-        ["nose2"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "On our own", true, 2),
-        ["nose_haken"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 6, "On our own", false, 2),
+        ["nose"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 1),
+        ["nose2"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 2),
+        ["nose_haken"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 6, "Camps and fixed ropes", false, 2),
         ["everest"] = new("massiv_01_everest", Everest, "South Col", 1975, 4, "Siege", false, 6),
     };
 
