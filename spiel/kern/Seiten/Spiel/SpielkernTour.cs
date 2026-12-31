@@ -58,6 +58,18 @@ public sealed partial class Spielkern
         return bester is null || bester.Length < 2 ? linie.Weg(g, Unterwegs.Regeln, true, Welt.Jahr.Steht) : Weg.Ueber(g, bester, Unterwegs.Regeln, Welt.Jahr.Steht, "abstieg");
     }
 
+    /// <summary>
+    /// Der Spieler hat den Weg hinunter selbst gewählt (Punkt 8): vom Ausstieg zu Fuß zum oberen Ende der Route und sie hinunter. Endet sie auf der anderen Seite, endet die Tour dort.
+    /// Gibt es zu Fuß keinen Weg hinüber, bleibt es beim Vorschlag.
+    /// </summary>
+    internal Weg GewaehlterAbstieg(Weg auf, Weg ab, string route)
+    {
+        var g = Gelaende!; if (g.Route(route) is not { Felder.Length: > 1 } r) return ab; int oben = auf.Stellen[^1].Glieder[^1].Feld;
+        var hin = oben == r.Felder[^1] ? new[] { oben } : Bewegung.Fussweg.Suche(g, oben, r.Felder[^1]); if (hin is null) return ab;
+        int treffer = Array.FindIndex(hin, f => Array.IndexOf(r.Felder, f) >= 0); var felder = hin[..(treffer + 1)].Concat(r.Felder[..Array.IndexOf(r.Felder, hin[treffer])].Reverse()).ToArray();
+        return felder.Length < 2 ? ab : Weg.Ueber(g, felder, Unterwegs.Regeln, Welt!.Jahr.Steht, "abstieg");
+    }
+
     /// <summary>Was jemand trägt, wenn er losgeht.</summary>
     internal sealed record Rucksack(int Wer, Ausstattung Ausstattung, double Kg, double Rationen);
 

@@ -57,6 +57,8 @@ public sealed class Zustand
     public bool Radio { get; set; }
     /// <summary>Worum es ihm geht (P183): 0 Gipfel, 1 Route, 2 beides, 3 egal.</summary>
     public int Worum { get; set; }
+    /// <summary>Die Route für den Weg hinunter, leer, wenn die Figur selbst wählt (Punkt 8).</summary>
+    public string Abstieg { get; set; } = "";
     /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
     public bool EndgueltigerTod { get; set; } = true;
     public List<TeamStand> Teams { get; set; } = new();
