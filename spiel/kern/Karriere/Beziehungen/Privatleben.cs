@@ -286,7 +286,7 @@ public sealed partial class Beziehungsthema
             if (fehlt > 0 && Z.Durchhalten == 0)
             {
                 if (PartnerFragt) { if (!Anlass(5 * fehlt, "zu_wenig_leben", null, "", ("stufen", fehlt))) return; }
-                else { FrageMit("zu_wenig_leben", TextRef.Von("karriere_beziehungen.frage_zu_wenig_leben", Wer2, ("stufen", fehlt), ("haeuslich", LebtLieber(z) ? 0 : 1)), new[] { "mehr_goennen", "durchhalten", "abwinken" }, K.Geld.Ueberschuss(ich) > 0 ? "mehr_goennen" : "abwinken", "abwinken", 30, er, fehlt); if (!HabPartner) return; }
+                else { FrageMit("zu_wenig_leben", TextRef.Von("karriere_beziehungen.frage_zu_wenig_leben", Wer2, ("stufen", fehlt), ("haeuslich", LebtLieber(z) ? 0 : 1)), NaechsteHeimkehr is null ? new[] { "mehr_goennen", "abwinken" } : new[] { "mehr_goennen", "durchhalten", "abwinken" }, K.Geld.Ueberschuss(ich) > 0 ? "mehr_goennen" : "abwinken", "abwinken", 30, er, fehlt); if (!HabPartner) return; }
             }
         }
         if (l.HatPartner) (Z.Lohn, Z.Fehlte) = (K.Geld.Lohn(ich), K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag));

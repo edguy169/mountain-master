@@ -193,12 +193,14 @@ public sealed partial class Beziehungsthema
 
     // ---- Das gemeinsame Leben (P264) ----------------------------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wann er von der letzten geplanten Fahrt zurück ist. Ohne Fahrt gibt es nichts, bis zu dem der Partner durchhalten könnte.</summary>
+    private DateOnly? NaechsteHeimkehr => K.Fahrten.Von(K.Spieler).Where(f => f.Stand == Fahrtstand.Geplant && f.Rueckkehr > K.Heute).Select(f => (DateOnly?)f.Rueckkehr).Max();
     private void ZuWenigLeben(string wahl, int fehlt)
     {
         if (!HabPartner) return;
         if (wahl == "mehr_goennen") { if (!LebtBesser()) Anlass(5 * fehlt, "zu_wenig_leben"); return; }
         // Bis zur nächsten Heimkehr hält er still. Hat sich dann nichts geändert, war es ein leeres Versprechen
-        if (wahl == "durchhalten" && K.Fahrten.Von(K.Spieler).Where(f => f.Stand == Fahrtstand.Geplant).Select(f => f.Rueckkehr).DefaultIfEmpty(DateOnly.MinValue).Max() is var bis && bis > K.Heute) { Z.Durchhalten = fehlt; Merke(bis.AddDays(1), "beziehungen/durchhalten", K.Spieler); return; }
+        if (wahl == "durchhalten" && NaechsteHeimkehr is { } bis) { Z.Durchhalten = fehlt; Merke(bis.AddDays(1), "beziehungen/durchhalten", K.Spieler); return; }
         Anlass(5 * fehlt, "zu_wenig_leben", null, "", ("stufen", fehlt));
     }
     private void DurchgehaltenVorbei()
