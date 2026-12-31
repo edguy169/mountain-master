@@ -36,7 +36,7 @@ public sealed partial class Ruhmthema
         Auf<Geehrt>(m => { if (m.Ehrung == "hall_of_fame") InDieHalle(m.Wer); });
         Auf<GegenRechteVeroeffentlicht>(GegenDieRechte);
         // Der eigene Tod steht als Letztes in der Übersicht (P299)
-        Auf<Gestorben>(m => { if (m.Wer == K.Spieler) K.Rueckblick.Trage(Rueckblickteil.Gesundheit, Ruhmtexte.Von("karriere_ruhm.eigener_tod_" + m.Art.ToString().ToLowerInvariant(), ("alter", K.Bestand.Alter(m.Wer)), ("ziel", Bergname(m.Ziel)))); });
+        Auf<Gestorben>(m => { if (m.Wer == K.Spieler) K.Beziehungen.Notiere(m.Wer, Ruhmtexte.Von("karriere_ruhm.eigener_tod_" + m.Art.ToString().ToLowerInvariant(), ("alter", K.Bestand.Alter(m.Wer)), ("ziel", Bergname(m.Ziel)))); });
     }
 
     // ---- Ruhiger werden, Halbrente, Comeback (P289, P296) -------------------------------------------------------------------------------------------------------------------

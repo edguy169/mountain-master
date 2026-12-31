@@ -1047,7 +1047,8 @@
    "antworten": [
     "andere_reise",
     "ins_basislager",
-    "nein_bleib"
+    "nein_bleib",
+    "auf_den_berg"
    ],
    "werte": [
     "grund",
@@ -1530,7 +1531,6 @@
     "heiraten_spaeter"
    ],
    "werte": [
-    "jahre",
     "naehe",
     "wer"
    ],
@@ -2520,6 +2520,7 @@
    "werte": [
     "geld",
     "naehe",
+    "partner",
     "war",
     "wer"
    ],
@@ -3895,6 +3896,7 @@
    ],
    "werte": [
     "alter",
+    "naehe",
     "tage",
     "wer",
     "ziel"
@@ -3914,7 +3916,7 @@
    "beispiel": "Am Ende war es kein Berg",
    "kennung": "zuhause.eigener_tod",
    "weg": [
-    "rueckblick"
+    "tagebuch"
    ],
    "texte": [
     "karriere_ruhm.eigener_tod_alter",
@@ -3995,8 +3997,7 @@
     "beruf_construction",
     "beruf_factory_industrial",
     "beruf_general_worker",
-    "beruf_part_time_11",
-    "beruf_tradesperson"
+    "beruf_part_time_11"
    ],
    "werte": [],
    "bedingungen": {}
@@ -12035,8 +12036,8 @@
    ],
    "antworten": [
     "gibt_zu",
-    "schiebt_weiter",
     "streitet_ab",
+    "schiebt_weiter",
     "schweigt",
     "stellt_zur_rede",
     "macht_oeffentlich"
@@ -12160,8 +12161,8 @@
    "antworten": [
     "ja",
     "ja_absagen",
-    "nein",
-    "nein_weil"
+    "nein_weil",
+    "nein"
    ],
    "werte": [
     "kosten",
@@ -12503,7 +12504,8 @@
    "antworten": [],
    "werte": [
     "ort",
-    "wer"
+    "wer",
+    "ziel"
    ],
    "bedingungen": {}
   },
