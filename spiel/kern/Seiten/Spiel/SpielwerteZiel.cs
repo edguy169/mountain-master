@@ -48,6 +48,8 @@ public sealed partial class Spielwerte
     private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
+    private static readonly string[] Worumnamen = { "seite.worum_gipfel", "seite.worum_route", "seite.worum_beides", "seite.worum_egal" };
+    private Kern.Entscheiden.Zielgewicht Wichtigkeit => _z.Worum == 3 ? Kern.Entscheiden.Zielgewicht.Normal : Kern.Entscheiden.Zielgewicht.Gross;
     private bool MitFlaschen => Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
     private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
 
@@ -102,6 +104,7 @@ public sealed partial class Spielwerte
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); }
+        l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
         // ANNAHME: ab der Höhe, bis zu der man sich oben erholt, sagt die Figur, was ohne Lager fehlt
         if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe")));
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
@@ -154,6 +157,7 @@ public sealed partial class Spielwerte
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
+            case "worum": _z.Worum = (_z.Worum + 1) % Worumnamen.Length; break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }

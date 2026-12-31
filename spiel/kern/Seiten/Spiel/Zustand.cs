@@ -55,6 +55,8 @@ public sealed class Zustand
     public bool Flaschen { get; set; }
     public bool Funk { get; set; }
     public bool Radio { get; set; }
+    /// <summary>Worum es ihm geht (P183): 0 Gipfel, 1 Route, 2 beides, 3 egal.</summary>
+    public int Worum { get; set; }
     /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
     public bool EndgueltigerTod { get; set; } = true;
     public List<TeamStand> Teams { get; set; } = new();
