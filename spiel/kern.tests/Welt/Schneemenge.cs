@@ -108,12 +108,28 @@ public static class SonneTests
     [Pruefung]
     public static void Die_Gefahr_am_Hang_ist_dann_dreimal_so_gross()
     {
-        var u = Bewegung.BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; var s = u.Welt.Schnee; var ge = u.Gefahren; int f = Enumerable.Range(0, g.N).First(i => g.LawinenHang[i] is not 0 and var h && ge.Haenge.Richtung(h) == Sued && g.Z[i] is > 3000 and < 3600 && g.Steil[i] is > 35 and < 45 && g.LawinenRichtung[i] == 1 << Sued); int n = 0;
+        var u = Bewegung.BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; var s = u.Welt.Schnee; var ge = u.Gefahren; int f = Enumerable.Range(0, g.N).First(i => g.LawinenHang[i] is not 0 and var h && ge.Haenge.Richtung(h) == Sued && g.Z[i] is > 3000 and < 3600 && g.Steil[i] is > 35 and < 45 && g.LawinenRichtung[i] == 1 << Sued && g.Lawinen.All(l => l[i] > 0)); int n = 0;
         for (int d = 900; d < 2700 && n < 5; d++)
         {
-            var t = Wetter.Weltbeginn.AddDays(d); if (u.Rechnung.V.Schnee(t, 13).SonneMal(f) != 3 || u.Rechnung.V.Schnee(t, 13).SonneMal(s.Hoehenstufe(g.Z[f]), Sued) != 3 || u.Rechnung.V.Schnee(t, 10).SonneMal(f) != 1) continue; var stufen = new[] { 10.0, 13 }.Select(h => u.Rechnung.V.Schnee(t, h).Lawinenstufe(f)).ToArray(); double vor = ge.LoestAus(f, t, 10, 100, false), nach = ge.LoestAus(f, t, 13, 100, false); if (vor <= 0 || stufen[0] != stufen[1]) continue; n++; Bewegung.BewegungHilfe.Nahe(3, nach / vor, 1e-9, "auslösen");
-            Ist.Wahr(ge.LawinenJeTag(f, t, 13) > ge.LawinenJeTag(f, t, 10) * 1.2, "von selbst"); Ist.Wahr(ge.Echt(f, t, 13).Lawine <= ge.Hoechstens(f, MountainMaster.Kern.Gefahren.Einschlag.Lawine), "nie über der Obergrenze");
+            var t = Wetter.Weltbeginn.AddDays(d); if (u.Rechnung.V.Schnee(t, 13).SonneMal(f) != 3 || u.Rechnung.V.Schnee(t, 13).SonneMal(s.Hoehenstufe(g.Z[f]), Sued) != 3 || u.Rechnung.V.Schnee(t, 10).SonneMal(f) != 1) continue; var stufen = new[] { 10.0, 13 }.Select(h => u.Rechnung.V.Schnee(t, h).Lawinenstufe(f)).ToArray(); double vor = ge.LoestAus(f, t, 10, 100, false), nach = ge.LoestAus(f, t, 13, 100, false); if (vor <= 0 || stufen[0] != stufen[1]) continue; int hs = s.Hoehenstufe(g.Z[f]); if (s.LawinenstufeBei(u.Rechnung.V.Schnee(t, 10).Neuschnee(hs, Sued)) != s.LawinenstufeBei(u.Rechnung.V.Schnee(t, 13).Neuschnee(hs, Sued))) continue; n++; Bewegung.BewegungHilfe.Nahe(3, nach / vor, 1e-9, "auslösen");
+            Ist.Wahr(ge.LawinenJeTag(f, t, 13) > ge.LawinenJeTag(f, t, 10) * 1.2, $"von selbst {ge.LawinenJeTag(f, t, 10)} {ge.LawinenJeTag(f, t, 13)}"); Ist.Wahr(ge.Echt(f, t, 13).Lawine <= ge.Hoechstens(f, MountainMaster.Kern.Gefahren.Einschlag.Lawine), "nie über der Obergrenze");
         }
         Ist.Gleich(5, n, "fünf solche Tage");
+    }
+
+    /// <summary>Liegt vor ihnen viel frischer Schnee, können sie warten, bis er sich setzt. Manche tun es, und wo wenig liegt, fragt niemand danach.</summary>
+    [Pruefung]
+    public static void Vor_frischem_Schnee_wird_gewartet()
+    {
+        var w = Warten((3, 6), 40, 7); var v = Warten((3, 6), 50, 7, 25); Console.WriteLine($"       wie im Spiel {w}, mit fünfundzwanzigmal so gefährlichen Hängen {v} (möglich, gewartet, trotzdem weiter)"); Ist.Wahr(w.Gab > 0 && w.Weiter > w.Tat, "wo wenig droht, gehen sie weiter"); Ist.Wahr(v.Tat >= 2, "wo viel droht, warten manche, bis er sich gesetzt hat");
+    }
+    public static (int Gab, int Tat, int Weiter) Warten((int, int) monate, int touren, int stufe = 5, double gefahr = 1)
+    {
+        int gab = 0, tat = 0, hin = 0; double[]? loest = null, echt = null; void Mal(MountainMaster.Kern.Bewegung.Unterwegs u) { if (loest is not null) return; loest = (double[])typeof(MountainMaster.Kern.Gefahren.Gefahrenregeln).GetField("_loest", (System.Reflection.BindingFlags)(-1))!.GetValue(u.Gefahren.R)!; echt = (double[])loest.Clone(); for (int i = 0; i < loest.Length; i++) loest[i] *= gefahr; }
+        try {
+        var f = Entscheiden.Umkehrtouren.Alle.First(x => x.Tour.Name.Contains("Westflanke")); f = f with { Tour = f.Tour with { Monate = monate }, Rationen = 5 };
+        for (int nr = 0; nr < touren; nr++) Entscheiden.Umkehrtouren.Lauf(f, nr, stufe, null, b => { if (!b.Moeglich[0].Any(m => m.SchneeSetztSich)) return; gab++; var plan = b.Moeglich[0][b.Beschluss.Plan]; if (plan.SchneeSetztSich) { tat++; Ist.Wahr(plan.Schritt is > 0 and < 80, "bis zu drei Tage"); } else if (plan.Art is MountainMaster.Kern.Entscheiden.Was.Weiter or MountainMaster.Kern.Entscheiden.Was.Schnell) hin++; }, Mal);
+        } finally { if (loest is not null) echt!.CopyTo(loest, 0); }
+        return (gab, tat, hin);
     }
 }

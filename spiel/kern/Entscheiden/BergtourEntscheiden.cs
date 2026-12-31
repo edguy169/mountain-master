@@ -9,7 +9,7 @@ public sealed partial class Bergtour
 {
     /// <summary>Was die Gruppe tun könnte. Dauer und Gefahr stehen je Person in der Möglichkeit.</summary>
     /// <param name="Stunden">Beim Warten, Rasten und Biwakieren, wie lange.</param>
-    private sealed record Wahl(Was Was, Technik Technik = Technik.Ueblich, double Stunden = 0, (Weg Weg, int Stelle)? Neu = null);
+    private sealed record Wahl(Was Was, Technik Technik = Technik.Ueblich, double Stunden = 0, (Weg Weg, int Stelle)? Neu = null, bool SchneeSetztSich = false);
 
     private sealed class Lagebild
     {
@@ -97,7 +97,7 @@ public sealed partial class Bergtour
 
         // Der Kränkste zählt, auch wenn er schon ein Ödem hat. Bleiben sie dort, wo es bis morgen besser wird, macht es nichts
         int krankster = 0; bool krankHier = false; if (!_amAusgangspunkt) for (int i = 0; i < n; i++) { int s = Koerperregeln.HatOedem(leute[i].Koerper) ? 3 : b.Personen[i].Hoehenkrank; if (s == 0) continue; krankster = Math.Max(krankster, s); krankHier |= s == 3 || Oben(i, 24) >= s; }
-        void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld), bleibt = w.Was is Was.Biwak or Was.Pause or Was.Warten; int krank = w.Was != Was.Umkehren && (bleibt ? krankHier : !g.Abwaerts) ? krankster : 0; b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine, KrankOben = krank }).Select((m, i) => m with { ReichtNicht = m.ZumZiel && (ReichtNicht(g, leute[i], bleibt ? w.Stunden : 0) || !bleibt && WetterKommt(g, leute[i])) }).ToArray()); }
+        void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld), bleibt = w.Was is Was.Biwak or Was.Pause or Was.Warten; int krank = w.Was != Was.Umkehren && (bleibt ? krankHier : !g.Abwaerts) ? krankster : 0; b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine, KrankOben = krank, SchneeSetztSich = w.SchneeSetztSich }).Select((m, i) => m with { ReichtNicht = m.ZumZiel && (ReichtNicht(g, leute[i], bleibt ? w.Stunden : 0) || !bleibt && WetterKommt(g, leute[i])) }).ToArray()); }
         (int Seil, int Platz) Wo(int i) { for (int s = 0; s < b.Seile.Count; s++) { int p = Array.IndexOf(b.Seile[s], leute[i]); if (p >= 0) return (s, p); } return (0, 0); }
         // So viele Nächte bis sechs Uhr früh liegen in dieser Zeit, und so krank macht die Höhe hier bis dahin
         int Oben(int i, double stunden) => _amAusgangspunkt ? 0 : (int)_k.KrankNach(leute[i].Koerper, _g.Z[g.Feld], DateOnly.FromDateTime(jetzt.AddHours(stunden - 6)).DayNumber - DateOnly.FromDateTime(jetzt.AddHours(-6)).DayNumber, leute[i].Koerper.Flasche);
@@ -178,6 +178,12 @@ public sealed partial class Bergtour
             if (!nacht) { double h = Math.Min(8, Math.Floor(jetzt.TimeOfDay.TotalHours / 8) * 8 + 8 - jetzt.TimeOfDay.TotalHours + .1); if (jetzt.AddHours(h) < dunkel) { var w = Vorausschau.Grob(V.Lage(g.Feld, jetzt.AddHours(h))); if (h <= V.MerktStunden(leute) && w == Bergwetter.Gut) Bleiben(Was.Warten, h, energie, false, new Wahl(Was.Warten, Technik.Ueblich, h)); } }
         }
 
+        else if (!g.Abwaerts && !sucht && ueblich is not null && LawineVoraus(leute, weg, ab, ueblich.Min(x => x.Bis), jetzt) is var droht && droht >= E.R.KleinsteChance)
+        {
+            // Zu viel frischer Schnee vor ihnen: auf einen Morgen warten, an dem er sich deutlich gesetzt hat, solange das Wetter hält und das Essen reicht (LAWINEN L3). Ob es das wert ist, entscheidet dieselbe Rechnung wie immer
+            for (int t = 1; t <= WartenAufSchnee && t <= essen; t++) { var wann = Morgen(g, jetzt.Date.AddDays(t)); if (wann <= jetzt) continue; if (!Gut(wann)) break; double dann = LawineVoraus(leute, weg, ab, ueblich.Min(x => x.Bis), wann); if (dann > droht / 2) continue; droht = dann; double h = (wann - jetzt).TotalHours; Bleiben(Was.Warten, h, NachNacht(h), false, new Wahl(Was.Warten, Technik.Ueblich, h, SchneeSetztSich: true)); }
+        }
+
         Sackgasse(b, ueblich is not null || haken is not null);
         // 4 außen herum und Sauerstoff, beides erst, wenn sich jemand sonst mit nichts wohlfühlt
         if (!g.Abwaerts && !sucht && Umweg is not null && !KeinUmweg(g) && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => !b.Je[w][i].ZumZiel || E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))) && SucheUmweg(g) is { } um && Blick(b, Technik.Ueblich, jetzt, um.Weg, um.Stelle, false) is { } ux)
@@ -222,6 +228,20 @@ public sealed partial class Bergtour
             if (b.Wahlen.All(w => w.Was == Was.Umkehren)) { double h = Math.Max(.25, (ich.Gemuet.PanikBis!.Value - jetzt).TotalHours); var warten = V.Bleiben(leute, g.Feld, jetzt, h); Dazu(new Wahl(Was.Pause, Technik.Ueblich, h), i => new Moeglichkeit(Was.Pause) { Stunden = h + plan.StundenAb[ab], Schritt = h, Chance = warten[i], Wetter = schlimm, VorratKnapp = leute[i].Rationen < 1 }); }
         }
         return b;
+    }
+
+    /// <summary>ANNAHME: Länger als drei Tage wartet niemand darauf, dass sich der Schnee setzt. In der Sonne ist er dann auf ein Achtel zusammengesunken.</summary>
+    private const int WartenAufSchnee = 3;
+    /// <summary>Wie sehr ihnen auf den nächsten Stellen Lawinen drohen, so weit sie die Hänge erkennen: selbst losgetreten und von oben.</summary>
+    private double LawineVoraus(IReadOnlyList<Mitglied> leute, Weg weg, int ab, int bis, DateTime wann)
+    {
+        double p = 0; var (d, h) = Vorausschau.Zeit(wann); IReadOnlyList<Geher>? geher = null; int[]? nummern = null;
+        for (int i = ab; i < bis; i++) foreach (var x in weg.Stellen[i].Glieder)
+        {
+            if (_g.LawinenHang[x.Feld] == 0 && _g.LawinenRichtung[x.Feld] == 0) continue; geher ??= leute.Select(l => l.Geher).ToArray(); nummern ??= leute.Select(l => l.Nummer).ToArray();
+            var e = leute.All(l => l.Karte is not null) ? V.U.Gefahren.Gesehen(x.Feld, d, h, geher, k => leute[k].Karte!, nummern) : V.U.Gefahren.Echt(x.Feld, d, h, nummern); p += e.LawineLoesen * x.LaengeM / 100 + e.Lawine * weg.Stellen[i].Minuten / 60 * x.LaengeM / Math.Max(1, weg.Stellen[i].LaengeM);
+        }
+        return p;
     }
 
     /// <summary>ANNAHME: Kurz am Gipfel bleiben ist eine Viertelstunde, länger als eine Stunde bleibt niemand.</summary>

@@ -87,6 +87,8 @@ public sealed record Moeglichkeit(Was Art)
     public bool Stilbruch { get; init; }
     /// <summary>Dorthin kann keine Rettung kommen (P151).</summary>
     public bool KeineRettung { get; init; }
+    /// <summary>Gewartet wird, weil sich der frische Schnee vor ihnen setzt (LAWINEN L3).</summary>
+    public bool SchneeSetztSich { get; init; }
 }
 
 public enum Wunschart : byte
