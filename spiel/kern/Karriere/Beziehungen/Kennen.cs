@@ -78,7 +78,7 @@ public sealed partial class Beziehungsthema
 
     public Einschaetzung Schaetzt(int wer, int wen, Faehigkeit f)
     {
-        int wert = Wer(wen)[f];
+        int wert = Math.Max(1, (int)Math.Round(K.Leute.MitAlter(wen, f)));      // was er heute noch kann, nicht was er einmal gelernt hat
         if (wer == wen) return new(wert, wert);
         var (mal, zuletzt) = Weiss(wer, wen, (int)f);
         int breit = D.Spanne[mal];

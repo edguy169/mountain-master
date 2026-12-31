@@ -60,7 +60,7 @@ public sealed partial class Spielkern
         Mitglied? wer = null; foreach (var l in g.Lebende) if (l.Karte is not null && (wer is null || l.Koerper.Koennen(Faehigkeit.Orientierung) > wer.Koerper.Koennen(Faehigkeit.Orientierung))) wer = l;
         if (wer is null) return null; var linie = g.Auf.Route is { } r ? Linien.Linie.Aus(r) : Linien.Linie.Neu(Gelaende!, g.Auf.Stellen[0].Linie ?? "linie|umweg", Linien.Linienart.Gezeichnet, g.Auf.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray());
         int hier = 0; for (int i = 0; i < g.Stelle; i++) hier += g.Auf.Stellen[i].Glieder.Length;
-        var kopf = Linien.Plankopf.Von(wer.Wer, Eigenschaften, !g.Frei && Ausstattung.Beste(g.Leute.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null); int tag = Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt));
+        var kopf = Linien.Plankopf.Von(wer, !g.Frei && Ausstattung.Beste(g.Leute.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null); int tag = Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt));
         foreach (var m in Linienplaner.Markiere(linie, wer.Karte!, kopf, tag).Where(m => m.Von > hier).OrderBy(m => m.Von))
             foreach (var u in Linienplaner.Umwege(linie, m, wer.Karte!, kopf, tag))
             {

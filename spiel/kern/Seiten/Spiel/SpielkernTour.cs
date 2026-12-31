@@ -49,7 +49,7 @@ public sealed partial class Spielkern
     /// <summary>Eine eigene Linie hört selten genau dort auf, wo der Abstieg anfängt. Gesucht wird, was die Figur auf ihrer Karte dorthin findet.</summary>
     private Weg Hinueber(Linie linie, string ziel, int wer)
     {
-        var g = Gelaende!; var k = Kartei[wer]; var bild = Linienplaner.Bild.Lies(Welt!.Karte(wer), Plankopf.Von(k, Eigenschaften)); bild.SucheAlles(new[] { linie.Ziel }, new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 }); int[]? bester = null;
+        var g = Gelaende!; var k = Kartei[wer]; var bild = Linienplaner.Bild.Lies(Welt!.Karte(wer), Plankopf.Von(k, Eigenschaften, Koerperregeln, new DateOnly(Welt.Jahr.Jahr, 7, 1))); bild.SucheAlles(new[] { linie.Ziel }, new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 }); int[]? bester = null;
         foreach (var r in g.RoutenAmZiel(ziel).Select(n => g.Routen[n]).Where(r => r.LeichtesterWeg && r.Felder.Length > 1))
         {
             // Dort, wo er auf den Abstieg trifft, geht er auf ihm weiter

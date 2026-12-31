@@ -93,7 +93,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["name"] = k.Name, ["wer"] = T("seite.spiel_alter_aus", ("alter", k.Alter(Heute)), ("ort", Ortsname(k.Heimat))),
-            ["angaben"] = Liste(new[] { new JsonObject { ["name"] = T("seite.profil_talent"), ["wert"] = T(Bezeichnungen.Schluessel(k.Talent)) }, new JsonObject { ["name"] = T("seite.profil_schwerpunkt"), ["wert"] = T(Bezeichnungen.Schluessel(k.Schwerpunkt)) } }),
+            ["angaben"] = Liste(new[] { new JsonObject { ["name"] = T("seite.profil_talent"), ["wert"] = T(Bezeichnungen.Schluessel(k.Talent)) }, new JsonObject { ["name"] = T("seite.profil_schwerpunkt"), ["wert"] = T(Bezeichnungen.Schluessel(k.Schwerpunkt)) } }.Concat(k.Verschleiss.Count == 0 ? Array.Empty<JsonObject>() : new[] { new JsonObject { ["name"] = T("seite.talent_verschleiss"), ["wert"] = Verschleisstext(k.Verschleiss) } })),
             ["gesicht"] = Gesicht(k.Nummer), ["werte"] = Faehigkeitsliste(k),
             ["gruppen"] = Liste(new[]
             {

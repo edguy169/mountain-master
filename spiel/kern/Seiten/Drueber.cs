@@ -49,7 +49,7 @@ public sealed class ProfilSeite : WerteSeite
     public ProfilSeite(Spielkern kern) : base(kern, Seitennamen.Profil, "Eine Person ansehen",
         new Angabe("name", Typ.Text, "Vor- und Nachname"),
         new Angabe("wer", Typ.Text, "Alter und Ort"),
-        new Angabe("angaben", Typ.Liste, "Talent und Schwerpunkt, je name und wert"),
+        new Angabe("angaben", Typ.Liste, "Talent, Schwerpunkt und Verschleiß, wenn er welchen hat, je name und wert"),
         new Angabe("gesicht", Typ.Objekt, "Kopf für den Zeichner"),
         new Angabe("werte", Typ.Liste, "die zehn Fähigkeiten, je name und wert"),
         new Angabe("gruppen", Typ.Liste, "Charakter und Körper, je name und eigenschaften (fertige Texte)"),

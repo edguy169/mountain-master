@@ -32,6 +32,8 @@ public sealed class Anlage
 
     private readonly List<(string Land, (int Jahr, double Anteil)[] Reihe)> _anteile = new();
 
+    /// <summary>Was ab 50 an Knie, Rücken und Fingern bleibt.</summary>
+    public Verschleissregeln Verschleiss { get; }
     public Anlage(Datenbestand daten) : this(name => daten[name]) { }
 
     public Anlage(Func<string, JsonElement> daten)
@@ -43,6 +45,7 @@ public sealed class Anlage
         Namen = new Namen(namen);
         Gesichter = new Gesichter(gesichter, namen, Namen);
         Profile = new Profile(herkunft);
+        Verschleiss = new Verschleissregeln(daten("koerper"));
         Laender = Namen.Laender.ToArray();
 
         foreach (var x in herkunft.GetProperty("anteile_prozent").EnumerateObject())

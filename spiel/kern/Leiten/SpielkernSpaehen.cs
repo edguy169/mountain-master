@@ -12,7 +12,7 @@ public sealed partial class Spielkern
 {
     /// <summary>Die besten Plätze, um sich das anzusehen, was ihm an dieser Linie noch unbekannt ist, höchstens drei Tage hin und zurück.</summary>
     public IReadOnlyList<Aussichtsplatz> Aussicht(Mitglied wer, Linie linie, int start, DateOnly tag) =>
-        wer.Karte is not { } k || linie.Unbekannte(k) == 0 ? Array.Empty<Aussichtsplatz>() : Linienplaner.WoErkunden(linie, k, Plankopf.Von(wer.Wer, Eigenschaften), start, Wetter.TagNr(tag)).Where(a => a.Feld != start && a.Tage <= Linienplaner.Regeln.ErkundenTage).ToArray();
+        wer.Karte is not { } k || linie.Unbekannte(k) == 0 ? Array.Empty<Aussichtsplatz>() : Linienplaner.WoErkunden(linie, k, Plankopf.Von(wer), start, Wetter.TagNr(tag)).Where(a => a.Feld != start && a.Tage <= Linienplaner.Regeln.ErkundenTage).ToArray();
 
     /// <summary>
     /// Eine Erkundungstour zu zweit, Feld für Feld wie jede andere Tour: zum Aussichtsplatz, dort einen Tag mit dem Fernglas schauen und zurück. null, wenn er auf seiner Karte keinen Weg dorthin weiß.
@@ -25,7 +25,7 @@ public sealed partial class Spielkern
     }
     private int[]? WegDorthin(Mitglied wer, int start, int ziel, DateOnly tag)
     {
-        var bild = Linienplaner.Bild.Lies(wer.Karte!, Plankopf.Von(wer.Wer, Eigenschaften), Wetter.TagNr(tag)); return bild.SucheAlle(start, new[] { ziel }, new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 })[0] is { Length: > 1 } w ? w : null;
+        var bild = Linienplaner.Bild.Lies(wer.Karte!, Plankopf.Von(wer), Wetter.TagNr(tag)); return bild.SucheAlle(start, new[] { ziel }, new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 })[0] is { Length: > 1 } w ? w : null;
     }
 
     /// <summary>
@@ -51,7 +51,7 @@ public sealed partial class Spielkern
     {
         if (wer.Karte is not { } k || wem.Karte is not { } z || ReferenceEquals(k, z) || !ReferenceEquals(k.Berg, z.Berg)) return Erzaehlt.Nichts; var p = wer.Jetzt(wann); var viel = Erzaehlregeln.WasErSagt(p, p.Sympathie(wem.Jetzt(wann)), hatDortSelbstEtwasVor, imTausch);
         // ANNAHME: Lebensgefährlich nennt er, was er selbst für eine große Gefahr hält
-        Func<int, bool> toedlich = _ => false; if (viel is not (Erzaehlt.Alles or Erzaehlt.Nichts)) { var bild = Linienplaner.Bild.Lies(k, Plankopf.Von(wer.Wer, Eigenschaften), Wetter.TagNr(DateOnly.FromDateTime(wann))); toedlich = f => bild.Gefahr[f] >= Linienplaner.Regeln.GefahrGrossAb; }
+        Func<int, bool> toedlich = _ => false; if (viel is not (Erzaehlt.Alles or Erzaehlt.Nichts)) { var bild = Linienplaner.Bild.Lies(k, Plankopf.Von(wer), Wetter.TagNr(DateOnly.FromDateTime(wann))); toedlich = f => bild.Gefahr[f] >= Linienplaner.Regeln.GefahrGrossAb; }
         Erzaehlregeln.Weitererzaehlen(z, k, viel, toedlich); return viel;
     }
 
@@ -70,7 +70,7 @@ public sealed partial class Spielkern
         var mit = x.Da.Where(l => !l.Hochtraeger && !l.BleibtUnten && l.M.Koerper.Obergrenze >= ZweitesZielKraft && Koerperregeln.Schlimmste(l.M.Koerper) < Stufe.Mittel).ToArray(); if (mit.Length < 2) return null;
         var klein = Daten!["genehmigungen"].GetProperty("kleine_berge"); double bisM = klein.GetProperty("hoechstens_m").GetDouble(), bisStunden = klein.GetProperty("hoechstens_stunden_vom_basislager").GetDouble();
         var gipfel = g.OrteInDerNaehe(g.X[start], g.Y[start], 15000).Select(i => g.Orte[i]).Where(o => o.Art == "gipfel" && o.Feld >= 0 && o.Feld != alt.Ziel && g.Z[o.Feld] < oben && g.Z[o.Feld] > unten && (g.Z[o.Feld] <= bisM || DarfAuch?.Invoke(o) == true)).OrderByDescending(o => g.Z[o.Feld]).ToArray(); if (gipfel.Length == 0) return null;
-        var kopf = Plankopf.Von(x.Chef.M.Wer, Eigenschaften); var bild = Linienplaner.Bild.Lies(karte, kopf, tag); var wege = bild.SucheAlle(start, gipfel.Select(o => o.Feld).ToArray(), new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 && bild.Gefahr[f] < Linienplaner.Regeln.GefahrGrossAb, HoechstensKosten = x.TageUebrig * Linienplaner.Regeln.StundenAmTag * 4 });
+        var kopf = Plankopf.Von(x.Chef.M); var bild = Linienplaner.Bild.Lies(karte, kopf, tag); var wege = bild.SucheAlle(start, gipfel.Select(o => o.Feld).ToArray(), new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 && bild.Gefahr[f] < Linienplaner.Regeln.GefahrGrossAb, HoechstensKosten = x.TageUebrig * Linienplaner.Regeln.StundenAmTag * 4 });
         var moeglich = new List<Anderesziel>();
         for (int i = 0; i < gipfel.Length; i++)
         {

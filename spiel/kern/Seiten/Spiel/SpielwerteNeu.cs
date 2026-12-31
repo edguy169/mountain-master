@@ -8,7 +8,7 @@ public sealed partial class Spielwerte
     private NeuerKletterer? _neu; private int _neuNummer, _neuStufe; private bool _nameSelbst;      // selbst geschrieben: Eine andere Heimat würfelt ihn nicht weg
     private NeuerKletterer Neu { get { if (_neu is null) NeuBeginnen(); return _neu!; } }
 
-    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); _neu.Einzeltour = true; _neu.Altersgrenze = _kern.Koerperregeln.Altersgrenze; (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); }
+    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); _neu.Einzeltour = true; (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); }
 
     /// <summary>Denselben Menschen ändern. Kam er aus einer Vorlage, zählen auch jetzt keine Punkte.</summary>
     public void NeuBearbeiten()
@@ -17,7 +17,7 @@ public sealed partial class Spielwerte
         _neu = Entwurf(new Entwurfstand
         {
             Land = k.Land, Heimat = k.Heimat, Alter = k.Alter(new DateOnly(_z.Jahr, 1, 1)), Sherpa = k.Namensliste == Namen.Sherpa, Frau = k.Frau, Vorname = k.Vorname, Nachname = k.Nachname, Aussehen = k.Wahl ?? new AussehenWahl(), Talent = k.Talent, Schwerpunkt = k.Schwerpunkt,
-            Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher, NameSelbst = woher == 0,
+            Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher, NameSelbst = woher == 0, Verschleiss = k.Verschleisswurf,
         });
         if (k.Wahl is null) _neu.WuerfleAussehen(W);           // gewürfelte Leute haben ein eigenes Gesicht, zur Auswahl stehen nur die fertigen
         if (_neu.AlterWahl is { Count: > 0 } wahl && !wahl.Contains(_neu.Alter)) _neu.Alter = _neu.AlterWahl.MinBy(a => Math.Abs(a - _neu.Alter));
@@ -26,11 +26,11 @@ public sealed partial class Spielwerte
     private NeuerKletterer Entwurf(Entwurfstand s)
     {
         // Mit einer eigenen Startzahl, denn beim Laden darf der Würfel des Spiels nicht weiterlaufen
-        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0; n.Altersgrenze = _kern.Koerperregeln.Altersgrenze;
+        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0; n.Verschleisswurf = s.Verschleiss;
         n.SetzeHeimat(s.Land, s.Heimat); (n.Alter, n.SherpaGewaehlt, n.Frau, n.Vorname, n.Nachname, n.Aussehen, n.Talent, n.Schwerpunkt, n.Punkte, n.Werte) = (s.Alter, s.Sherpa, s.Frau, s.Vorname, s.Nachname, s.Aussehen, s.Talent, s.Schwerpunkt, s.Punkte, s.Werte.ToArray());
         n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); return n;
     }
-    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe, NameSelbst = _nameSelbst };
+    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe, NameSelbst = _nameSelbst, Verschleiss = n.Verschleisswurf };
 
     /// <summary>Was noch nicht passt. Der eigene Name darf bleiben, wenn man jemanden ändert.</summary>
     private List<Einwand> Einwaende(NeuerSchritt? schritt = null)
@@ -76,7 +76,7 @@ public sealed partial class Spielwerte
         {
             case "land": string land = Naechstes(Laender, n.Land, richtung); n.SetzeHeimat(land, _kern.Anlage.Namen.Orte(land).First()); n.SherpaGewaehlt = false; break;
             case "ort": n.SetzeHeimat(n.Land, Naechstes(_kern.Anlage.Namen.Orte(n.Land).ToArray(), n.Heimat, richtung)); break;
-            case "alter": bool wieVorlage = OhnePunkte && n.Werte.SequenceEqual(n.Vorlagenwerte()); n.Alter = Naechstes(n.AlterWahl, n.Alter, richtung); if (wieVorlage) n.Werte = n.Vorlagenwerte(); break;      // wer wieder jünger wird, bekommt seine Werte zurück
+            case "alter": bool wieVorlage = OhnePunkte && n.Werte.SequenceEqual(n.Vorlagenwerte()); n.Alter = Naechstes(n.AlterWahl, n.Alter, richtung); if (wieVorlage) n.Werte = n.Vorlagenwerte(); break;
             case "sherpa": if (n.SherpaMoeglich) n.SherpaGewaehlt = !n.SherpaGewaehlt; break;
             default: return;
         }
@@ -134,15 +134,17 @@ public sealed partial class Spielwerte
     {
         var n = Neu; var z = new List<JsonNode?> { Zeile("talent", "seite.talent_talent", T(Bezeichnungen.Schluessel(n.Talent)), Talente.Count), Zeile("schwerpunkt", "seite.talent_schwerpunkt", T(Bezeichnungen.Schluessel(n.Schwerpunkt))) }; if (!OhnePunkte) z.Add(Zeile("punkte", "seite.talent_punkte", n.Punkte.ToString(), n.PunkteWahl.Count));
         if (_z.Kindheit.Length > 0) { z = z.Take(2).ToList(); var kind = NeuWerte(NeuerSchritt.Talent, z); kind["faehigkeiten"] = new JsonArray(); kind["uebrig"] = ""; return kind; }      // was man kann, lernt man erst noch
-        var o = NeuWerte(NeuerSchritt.Talent, z); o["faehigkeiten"] = Liste(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => new JsonObject { ["id"] = ((Faehigkeit)i).Code(), ["name"] = T(Bezeichnungen.Schluessel((Faehigkeit)i)), ["wert"] = Koennenswert((Faehigkeit)i, n.Werte[i], n.Alter), ["mehr"] = KannMehr(i), ["weniger"] = n.Werte[i] > 1 }));
+        // Über 50 hat man schon etwas hinter sich (Auftrag ALTER). Man sieht es, kann neu würfeln oder es weglassen
+        if (n.KenntVerschleiss) { if (n.Verschleisswurf is null) n.WuerfleVerschleiss(W); z.Add(Zeile("verschleiss", "seite.talent_verschleiss", T(n.Verschleisswurf == 0 ? "seite.talent_verschleiss_ohne" : "seite.talent_verschleiss_mit"))); if (n.Verschleisswurf != 0) z.Add(Zeile("verschleiss_neu", "seite.talent_verschleiss_was", Verschleisstext(n.Verschleiss))); }
+        var o = NeuWerte(NeuerSchritt.Talent, z); o["faehigkeiten"] = Liste(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => new JsonObject { ["id"] = ((Faehigkeit)i).Code(), ["name"] = T(Bezeichnungen.Schluessel((Faehigkeit)i)), ["wert"] = Koennenswert((Faehigkeit)i, n.Werte[i], n.Alter, n.KenntVerschleiss ? n.Verschleiss : Array.Empty<Dauerschaden>()), ["mehr"] = KannMehr(i), ["weniger"] = n.Werte[i] > 1 }));
         o["uebrig"] = OhnePunkte ? "" : T(Uebrig == 1 ? "seite.spiel_ein_punkt_uebrig" : "seite.spiel_punkte_uebrig", ("zahl", Uebrig)); return o;
     }
     public void TalentAendern(string zeile, int richtung)
     {
-        var n = Neu; switch (zeile) { case "talent": n.Talent = Naechstes(Talente, n.Talent, richtung); break; case "schwerpunkt": n.Schwerpunkt = (Schwerpunkt)Kreis((int)n.Schwerpunkt, richtung, Enum.GetValues<Schwerpunkt>().Length); break; case "punkte" when !OhnePunkte: n.Punkte = Naechstes(n.PunkteWahl, n.Punkte, richtung); break; default: return; }
+        var n = Neu; switch (zeile) { case "talent": n.Talent = Naechstes(Talente, n.Talent, richtung); break; case "schwerpunkt": n.Schwerpunkt = (Schwerpunkt)Kreis((int)n.Schwerpunkt, richtung, Enum.GetValues<Schwerpunkt>().Length); break; case "punkte" when !OhnePunkte: n.Punkte = Naechstes(n.PunkteWahl, n.Punkte, richtung); break; case "verschleiss" when n.KenntVerschleiss: if (n.Verschleisswurf == 0) n.WuerfleVerschleiss(W); else n.Verschleisswurf = 0; return; case "verschleiss_neu" when n.KenntVerschleiss: n.WuerfleVerschleiss(W); return; default: return; }
         PassePunkteAn();
     }
-    public void TalentWuerfeln() => Neu.WuerfleTalent(W);
+    public void TalentWuerfeln() { Neu.WuerfleTalent(W); if (Neu.KenntVerschleiss && Neu.Verschleisswurf != 0) Neu.WuerfleVerschleiss(W); }
     public void FaehigkeitAendern(string id, int richtung) { int i = Begriffe.FaehigkeitCodes.ToList().IndexOf(id); if (i < 0) return; if (richtung > 0 && KannMehr(i)) Neu.Werte[i]++; else if (richtung < 0 && Neu.Werte[i] > 1) Neu.Werte[i]--; }
 
     // ---- Charakter, Körper und Vorlieben -----------------------------------------------------------------------------------------------------

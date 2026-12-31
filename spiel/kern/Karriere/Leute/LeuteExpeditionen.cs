@@ -43,7 +43,7 @@ public sealed partial class Leutethema
             bool hoch = berg.Hoehe >= Anspruch.HoherBergAbM;
             // Wer schon auf einer dieser Fahrten ist, hat für eine zweite im selben Jahr weder Urlaub noch Geld. Der Leiter sucht sich ein Team, das zusammenpasst, und holt nicht das ganze Land zusammen
             foreach (var p in alle.Where(p => laender.Contains(p.Kletterer.Land) && KannKlettern(p.Nummer) && !team.Contains(p.Nummer) && !vergeben.Contains(p.Nummer) && !dabei.Contains(p.Nummer))
-                .OrderByDescending(p => Eignung(p.Kletterer, hoch) + (chef != 0 && K.Beziehungen.Kennt(chef, p.Nummer) ? 1.5 : 0) + Fest("startfahrt", p.Nummer, new DateOnly(nr + 1, 1, 1)) * 1.5).ThenBy(p => p.Nummer))
+                .OrderByDescending(p => Eignung(p.Nummer, hoch) + (chef != 0 && K.Beziehungen.Kennt(chef, p.Nummer) ? 1.5 : 0) + Fest("startfahrt", p.Nummer, new DateOnly(nr + 1, 1, 1)) * 1.5).ThenBy(p => p.Nummer))
             {
                 if (team.Count >= soll) break;
                 team.Add(p.Nummer);
@@ -54,7 +54,7 @@ public sealed partial class Leutethema
         }
     }
 
-    private static double Eignung(Kletterer k, bool hoch) => hoch ? k[Faehigkeit.Hoehe] + .5 * k[Faehigkeit.Ausdauer] + .3 * Math.Max(k[Faehigkeit.Fels], k[Faehigkeit.Eis]) : Math.Max(k[Faehigkeit.Fels], k[Faehigkeit.Eis]) + .4 * k[Faehigkeit.Ausdauer];
+    private double Eignung(int wer, bool hoch) { double M(Faehigkeit f) => MitAlter(wer, f); double klettern = Math.Max(M(Faehigkeit.Fels), M(Faehigkeit.Eis)); return hoch ? M(Faehigkeit.Hoehe) + .5 * M(Faehigkeit.Ausdauer) + .3 * klettern : klettern + .4 * M(Faehigkeit.Ausdauer); }
 
     private void Trage(JsonElement e, int nr, Berginfo berg, int leiter, List<int> team)
     {

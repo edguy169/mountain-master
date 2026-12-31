@@ -14,7 +14,17 @@ public enum Neugier { Andere, MagNeueRouten, Sucher }
 public readonly record struct Blick(double Fels = 5, double Eis = 5, double Orientierung = 5, double Risiko = 5, Zug Zuege = Zug.Keiner, Neugier Neugier = Neugier.Andere)
 {
     public Blick() : this(5) { }
+    /// <summary>Was er auf leichten Stellen noch kann, unter <see cref="SteilAb"/>. Dort zählen Alter und verlorene Finger nicht (§ 10.6).</summary>
+    public double FelsLeicht { get; init; } = Fels;
+    public double EisLeicht { get; init; } = Eis;
+    public double SteilAb { get; init; }
+    /// <summary>Sein Können für eine Stelle, die ihm so schwer vorkommt.</summary>
+    public double Fuer(bool eis, double schwer) => schwer < SteilAb ? eis ? EisLeicht : FelsLeicht : eis ? Eis : Fels;
     public bool Hat(Zug z) => (Zuege & z) != 0;
+
+    /// <summary>Wer älter wird, sieht eine Wand mit dem, was er dort noch kann.</summary>
+    public Blick MitAlter(Kletterer k, Koerperregeln regeln, DateOnly tag) => this with { Fels = regeln.MitAlter(k, Faehigkeit.Fels, tag), Eis = regeln.MitAlter(k, Faehigkeit.Eis, tag), SteilAb = regeln.SteilAb };
+    public Blick MitAlter(Koerper k) => this with { Fels = k.MitAlter(Faehigkeit.Fels), Eis = k.MitAlter(Faehigkeit.Eis), SteilAb = k.Regeln.SteilAb };
 
     public static Blick Von(Kletterer k, Eigenschaften alle)
     {

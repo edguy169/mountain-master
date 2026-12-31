@@ -96,7 +96,7 @@ public sealed partial class Bergtour
         g.PlanAuf ??= PlanHinauf(g, g.Auf, gut); g.PlanAb ??= PlanHinunter(g, g.Ab, gut); if (Fern is not null) PlaneSpaeter(g, gut); else g.PlanZurueck ??= PlanHinunter(g, g.Umgekehrt ? g.Weg : g.Auf.Zurueck(g.Stelle, _u.Fixseile.Liegt), gut);
         g.Gut = gut;
     }
-    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).ToList();
+    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).ToList();
     private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, g.Nachziehen, g.Neuland));
     private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true));
 
