@@ -212,6 +212,21 @@ Klarer Menschenverstand, Art 13. Schwere B.
 
 **Vorschlag.** Eigene Art "Sturzflut", die nur an und kurz nach Regentagen auftritt. Für die Gobi die Häufigkeit senken oder an die Schmelze binden.
 
+### E13 (Menschenverstand, Schwere B): Nach der Überschreitung laufen sie bis zur Starthütte zurück, auch 1.000 m wieder hinauf
+
+**Was der Spieler erlebt.** Er überschreitet den Eiger (Mittellegigrat hinauf, Westflanke hinunter) und ist unten bei 2.327 m, an der Bahn. Die Tour ist aber nicht zu Ende. Alle gehen wieder auf 3.329 m zur Mittellegihütte, oft mit einer Nacht dazwischen. Erst dort kommt der Bericht. Die Rückwegzeit steht auch in "Dauer".
+
+**Nachgestellt.** `dotnet <Tests.dll> bergspur --nur mittellegi --nr 485 --anzahl 1`: 16.9. 16 Uhr am Fuß des Abstiegs, 17.9. 13 Uhr zurück. Über 589 beendete Abstiege (`bergspur --nur mittellegi --anzahl 600`): Zeit vom Fuß bis zurück im Mittel 30 h, in 581 Fällen über 12 h. Spielertour 1990, Können 7: Gipfel am 4. gegen 10 Uhr, unten am 5. gegen 10 Uhr.
+
+**Erwartet.** Wer überschreitet, hört unten auf (Bahn, Straße, Tal).
+**Bekommen.** Ein Fußmarsch zum Startpunkt, der länger und anstrengender sein kann als die Tour.
+
+**Ursache.** `BergtourEreignisse.cs`, `GehenZurueck`: sucht immer einen Fußweg zum Ausgangspunkt. Das folgt P323 ("Die Tour endet, wenn alle wieder am Ausgangspunkt oder tot sind"), gegen den gesunden Menschenverstand.
+
+**Wo noch.** `dotnet <Lauf.dll> rueckwege`: von 6.718 wählbaren Routen planen 909 mindestens 6 h Rückweg, 291 mindestens 12 h, 39 mindestens 24 h. Große Grandes-Jorasses-Nordwandrouten etwa 16 h, Weißhorn Westwand 17 h. (Gerechnet wie eine Bergtour, die Zahl enthält auch große Berge, die als Expedition gespielt werden.)
+
+**Entscheidung für den Auftraggeber, mit Vorschlag.** Liegt das Ende des Abstiegs tiefer als der Start oder an Ort, Bahn oder Straße, endet die Tour dort. Die Fahrt zurück wird nur als Satz erzählt.
+
 ## Verdacht (nicht über die Oberfläche nachgestellt)
 
 **V1. Am späten Nachmittag rät das Spiel weiter nach oben, Gipfel um 22 Uhr.** `dotnet $L tour --karte massiv_07_matterhorn --route ROUTE_MATTERHORN_H_RNLI_RIDGE --jahr 2005 --monat 7 --tag 3 --stufe 5 --saat 1 --leute 2` (auch Saat 3 und 4): um 17 Uhr auf 3.970 m, um 22 Uhr oben, nachts hinunter. Jede Möglichkeit heißt "Damit fühle ich mich wohl". Keine Warnung zur Uhrzeit. Verdacht, weil mein Programm die Tour ohne die Planung des Spielers startet (Start 7 Uhr). In `Entscheiden/Bergtour.cs` gibt es keine Umkehrzeit, wenn der Gipfel schon beim Start der Rechnung nicht mehr vor dem Dunkel zu schaffen ist. Bitte einmal an der Oberfläche prüfen.

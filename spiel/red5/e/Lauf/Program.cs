@@ -206,6 +206,28 @@ switch (args.Length > 0 ? args[0] : "")
         Console.WriteLine(string.Join(", ", zahl.Select(x => $"{x.Key}: {x.Value}")));
         break;
     }
+    case "rueckwege":   // wie lange der Weg vom Fuss des Abstiegs zurueck zum Ausgangspunkt dauert, je waehlbarer Route
+    {
+        using var k0 = new Spielkern(Ort.Wurzel(), 1); k0.Starte(); int grenze = Zahl("stunden", 6), alle = 0, fehl = 0; var je = new List<(double, string)>();
+        foreach (var geb in new MountainMaster.Kern.Seiten.Spiel.Reiseziele(Ort.Wurzel(), k0.Daten).Gebiete)
+        {
+            using var k = W.Neu(geb.Karte, Weltjahr.Letztes, 1);
+            foreach (var b in geb.Berge)
+                foreach (var r0 in MountainMaster.Kern.Seiten.Spiel.Reiseziele.Bekannte(b, Weltjahr.Letztes))
+                {
+                    try
+                    {
+                        var r = k.Gelaende!.Route(r0.Id); var w = new Zufall(1); var leute = W.Leute(k, Schwerpunkt.Allrounder, 7, 1, Weltjahr.Letztes, w, 0);
+                        var t = W.Beginne(k, leute, r, W.Schoen(k, r, new DateOnly(Weltjahr.Letztes, 7, 1)), w); var g = t.Gruppen[0]; double h = W.Ruf<double>(t, "RueckwegStunden", g.Ab); alle++;
+                        if (h >= grenze) je.Add((h, $"{h:0} h: {geb.Karte} {r0.Id}"));
+                    }
+                    catch (Exception e) { fehl++; if (fehl <= 3) Console.WriteLine($"geht nicht: {r0.Id}: {(e.InnerException ?? e).Message}"); }
+                }
+        }
+        Console.WriteLine($"Routen geprueft: {alle}, nicht pruefbar: {fehl}, Rueckweg ab {grenze} h: {je.Count}");
+        foreach (var (_, z) in je.OrderByDescending(x => x.Item1)) Console.WriteLine(z);
+        break;
+    }
     case "klima":   // zone:hoehe ... --monat M : Mittel ueber 30 Jahre
     {
         using var k = new Spielkern(Ort.Wurzel(), 1); k.Starte(); var we = Wetter.Aus(k.Daten, 1); int m = Zahl("monat", 5);
