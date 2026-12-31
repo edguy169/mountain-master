@@ -88,7 +88,7 @@ public sealed partial class Beziehungsthema
         Auf<FahrtGeplant>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) ErfaehrtPlan(m.Fahrt); });
         Auf<KommtDazu>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) ErfaehrtPlan(m.Fahrt); });
         Auf<FahrtBeginnt>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) FaehrtLos(m.Fahrt); });
-        Auf<FahrtVorbei>(m => WiederZuhause(m.Fahrt));
+        Auf<FahrtVorbei>(m => WiederZuhause(m.Fahrt)); Auf<BleibtDort>(m => ZogDortEin(m.Fahrt, m.Wer)); Auf<WiederDaheim>(m => ZogDortAus(m.Wer)); Auf<Gestorben>(m => _dort.Remove(m.Wer)); Auf<Umgezogen>(m => ZogDortAus(m.Wer));
         Auf<FahrtGeplatzt>(m => { Z.Gesagt.Remove(m.Fahrt.Nr); PartnerBleibtDoch(m.Fahrt); });
         Auf<NichtDabei>(m => { if (IstSpieler(m.Wer)) { Z.Gesagt.Remove(m.Fahrt.Nr); PartnerBleibtDoch(m.Fahrt); } });
         Auf<Umgezogen>(m => ZiehenUm(m.Wer, m.Nach));
@@ -114,12 +114,14 @@ public sealed partial class Beziehungsthema
     {
         teil["zweisam"] = Z.Schreibe();
         if (_begleiter.Count > 0) teil["begleiter"] = new JsonArray(_begleiter.OrderBy(x => x.Key).SelectMany(x => new JsonNode?[] { x.Key, x.Value }).ToArray());
+        if (_dort.Count > 0) teil["dort"] = new JsonArray(_dort.SelectMany(x => new JsonNode?[] { x.Key, x.Value }).ToArray());
         SchreibeGlaube(teil); SchreibeMentor(teil); SchreibeTricks(teil);
     }
     private void LiesPrivat(JsonObject teil)
     {
         if (teil["zweisam"] is { } z) Z = Zweisam.Lies(z);
         foreach (var x in (teil["begleiter"]?.AsArray() ?? new JsonArray()).Chunk(2)) _begleiter[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
+        foreach (var x in (teil["dort"]?.AsArray() ?? new JsonArray()).Chunk(2)) _dort[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
         LiesGlaube(teil); LiesMentor(teil); LiesTricks(teil);
     }
 
@@ -232,11 +234,34 @@ public sealed partial class Beziehungsthema
     /// <summary>So viele Tage war er in den letzten zwölf Monaten ohne den Partner weg, auch wenn er gerade unterwegs ist oder allein wohnt.</summary>
     private int WegTage(int wer, Leben l)
     {
-        int ab = Tag - 365, n = 0;
-        for (int i = 0; i + 1 < l.Weg.Count; i += 2) n += Math.Max(0, l.Weg[i] - Math.Max(ab, l.Weg[i] - l.Weg[i + 1]));
-        if (K.Fahrten.Laufende(wer) is { } f && !IstDabei(f, l.Partner)) n += Tag - f.Abreise.DayNumber;
+        int ab = Tag - 365, n = WegSeit(wer, l, ab);
         if (IstSpieler(wer) && Z.AlleinSeit > 0) n = Math.Max(n, Tag - Math.Max(ab, Z.AlleinSeit));
         return n;
+    }
+    /// <summary>
+    /// Tage ohne den Partner seit diesem Tag: Fahrten und die Zeit, die er nach einer Tour dort wohnen blieb (P226). Fährt er von dort aus gleich wieder los, zählt jeder Tag nur einmal.
+    /// </summary>
+    private int WegSeit(int wer, Leben l, int ab)
+    {
+        int n = 0, bis = Tag, dort = _dort.TryGetValue(wer, out int seit) && !WohntAuchDort(l.Partner, wer) ? Math.Min(Math.Max(ab, seit), bis) : bis; void Zaehle(int von, int nach) => n += Math.Max(0, Math.Min(nach, dort) - Math.Max(ab, von));
+        for (int i = 0; i + 1 < l.Weg.Count; i += 2) Zaehle(l.Weg[i] - l.Weg[i + 1], l.Weg[i]); if (K.Fahrten.Laufende(wer) is { } f && !IstDabei(f, l.Partner)) Zaehle(f.Abreise.DayNumber, bis); return n + bis - dort;
+    }
+    /// <summary>Wer nach einer Tour dort wohnt, und seit wann.</summary>
+    private readonly SortedDictionary<int, int> _dort = new();
+    private bool WohntAuchDort(int partner, int wer) => partner > 0 && _dort.ContainsKey(partner) && K.Zeit.WohntBei(partner) == K.Zeit.WohntBei(wer);
+    private void ZogDortEin(Fahrt f, int wer)
+    {
+        // Fuhr er schon von dort los, ist die Fahrt in der Zeit davor mit drin
+        if (_dort.ContainsKey(wer)) ZogDortAus(wer); else if (_leben.Finde(wer) is { Allein: false } l && !IstDabei(f, l.Partner)) { l.Weg.Add(Tag); l.Weg.Add(Tag - f.Abreise.DayNumber); }
+        _dort[wer] = Tag; if (!IstSpieler(wer) || !HabPartner || WohntAuchDort(Er, wer)) return;
+        // Hat er versprochen, zuhause zu bleiben, bricht er das auch, wenn er nur nicht heimkommt
+        if (Z.ZuhauseBis > Tag) { Z.ZuhauseBis = 0; BrichtVersprechen("karriere_beziehungen.doch_gefahren"); } else Schreibe(Er, TextRef.Von("karriere_beziehungen.bleibt_dort", ("wer", Name(Er)), ("ziel", K.Regeln.Berge[f.Ziel].Name)));
+    }
+    private void ZogDortAus(int wer)
+    {
+        if (!_dort.TryGetValue(wer, out int seit)) return; if (_leben.Finde(wer) is not { Allein: false } l || WohntAuchDort(l.Partner, wer)) { _dort.Remove(wer); return; }
+        // Fahrten, die er von dort aus gemacht hat, stecken in dieser Zeit schon drin
+        _dort.Remove(wer); for (int i = l.Weg.Count - 2; i >= 0; i -= 2) if (l.Weg[i] > seit) { if (l.Weg[i] - l.Weg[i + 1] < seit) l.Weg[i + 1] -= l.Weg[i] - seit; else { l.Weg.RemoveRange(i, 2); continue; } l.Weg[i] = seit; } l.Weg.Add(Tag); l.Weg.Add(Tag - seit);
     }
     private bool IstDabei(Fahrt f, int partner) => partner != 0 && (f.Leute.Contains(partner) || _begleiter.GetValueOrDefault(f.Nr) == partner);
     private bool KleinesKind(Leben l) => Juengstes(l) < 6;
@@ -266,9 +291,7 @@ public sealed partial class Beziehungsthema
     }
     private double MonatsAnteilWeg()
     {
-        int n = 0; var l = Ich; int ab = Tag - 30;
-        for (int i = 0; i + 1 < l.Weg.Count; i += 2) n += Math.Max(0, l.Weg[i] - Math.Max(ab, l.Weg[i] - l.Weg[i + 1]));
-        if (K.Fahrten.Laufende(K.Spieler) is { } f && !IstDabei(f, l.Partner)) n += Tag - Math.Max(ab, f.Abreise.DayNumber);
+        int n = WegSeit(K.Spieler, Ich, Tag - 30);
         return Z.AlleinSeit > 0 ? 1 : Math.Min(1, n / 30.0);
     }
     private string[] Zugnamen(int wer) => Wer(wer).Eigenschaften.Select(e => K.Kern.Eigenschaften[e].NameInDaten.ToLowerInvariant()).ToArray();
@@ -621,7 +644,7 @@ public sealed partial class Beziehungsthema
         int tage = Tag - f.Abreise.DayNumber;
         foreach (int w in f.Leute)
         {
-            if (_leben.Finde(w) is not { } l || l.Allein || IstDabei(f, l.Partner)) continue;
+            if (_leben.Finde(w) is not { } l || l.Allein || IstDabei(f, l.Partner) || f.Geblieben.Contains(w)) continue;
             while (l.Weg.Count > 1 && l.Weg[0] <= Tag - 365) l.Weg.RemoveRange(0, 2);
             l.Weg.Add(Tag); l.Weg.Add(tage);
         }
