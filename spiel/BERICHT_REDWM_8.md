@@ -1,6 +1,6 @@
 # Prüfer 8 (Worte und Zahlen), World Mode, Kern
 
-**Zwischenstand. Noch nicht abgegeben.** Listen 2 und 3 sind durch, die Listen 1, 4 und 5 sind offen.
+**Zwischenstand. Noch nicht abgegeben.** Listen 1 bis 3 sind durch, die Listen 4 und 5 sind offen.
 
 Stand des Programms: Zweig redwm, 8dc079f0.
 
@@ -136,11 +136,51 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** Länder und Gebiete gehen als deutsches Wort in den Satz.
 - **Wo noch:** antrag_ja, frage_antrag, frage_einlagern, miete_bezahlt, frage_westen, news_im_westen.
 
+### F19 · Art 7, 3 · Schwere B · Die geplante Fahrt platzt, der Spieler erfährt nichts
+- **Der Spieler erlebt:** Seine Tour ist einfach weg. Verschieben wird ihm gemeldet, Absagen nicht.
+- **Nachstellen:** `red ziel --faelle platzt` (Leiter ohne Geld): Stand „Geplatzt“, 0 Meldungen, 0 Fragen. In Spielläufen: Lauf 11, 24.04.1965, und Lauf 13, 05.05.1964.
+- **Erwartet:** Ein Satz, dass und warum die Fahrt ausfällt. **Bekommen:** Nichts.
+- **Ursache:** Auf `FahrtGeplatzt` hören acht Stellen, keine schreibt dem Spieler. Nur einzelne Absender tun es (Beben).
+- **Wo noch:** kein Geld, keine Genehmigung, zu wenige Leute (PlanungSaison.cs, Genehmigungen.cs, Heimlich.cs, Fristen.cs). Ein schon ausgezahlter Medienvorschuss wird dabei ebenfalls ohne Wort zurückgeholt (GeldMedien.cs, `MedienGeplatzt`, aus dem Programm gelesen).
+- **Vorschlag:** An einer Stelle für jede geplatzte Fahrt mit dem Spieler einen Satz mit Grund schreiben.
+
+### F20 · Art 7 · Schwere B · Jemand springt ab oder der Leiter wechselt, ohne ein Wort
+- **Der Spieler erlebt:** Einer fehlt in seiner Gruppe, oder plötzlich führt ein anderer oder er selbst.
+- **Nachstellen:** `red ziel --faelle leiter_wird`: Leiter verletzt, neuer Leiter, 0 Meldungen. In Spielläufen wird der Spieler selbst still zum Leiter (Lauf 11, 30.03.1991; Lauf 12, 23.05.1968), 14 solche Beispiele; Mitreisende fallen still weg, 73 mal.
+- **Ursache:** Auf `NichtDabei` hört keine Stelle, die etwas schreibt (Fahrten.cs, `Heraus`).
+- **Wo noch:** Am Abreisetag bleiben Verletzte und noch Reisende ebenso still zurück (Fahrten.cs, Zeile 221).
+- **Vorschlag:** Wie F19, ein Satz für jeden Ausfall und jeden Leiterwechsel.
+
+### F21 · Art 7 · Schwere B · Einladung zur Tour ohne Antwort
+- **Der Spieler erlebt:** Er lädt jemanden ein. Es kommt weder ein Ja noch ein Nein. Bei Ja steht die Person irgendwann einfach in der Gruppe.
+- **Nachstellen:** `red ziel --faelle einladung` (vier Nein, 0 Sätze) und `--faelle einladung_ja` (Ja, dabei, 0 Sätze).
+- **Erwartet:** „{wer} kommt mit“ oder „kommt nicht mit“, wie bei der Expedition. **Bekommen:** Nichts.
+- **Ursache:** Einladen.cs, `expeditionen/antwort` tut nur das Dazunehmen; den Text gibt es nur im Weg für Expeditionen (`Sagt`).
+- **Wo noch:** Auch beim Planen einer Tour mit Wunschleuten werden die Antworten nur als Zeichen `Zugesagt`/`Abgesagt` geschickt, auf die niemand hört (PlanungSpieler.cs, `Plane`; ob die Oberfläche das später zeigt, ist offen).
+
+### F22 · Art 7 · Schwere B · Herzinfarkt ohne Meldung
+- **Der Spieler erlebt:** Er ist monatelang krank und liest nur „Dein Konto ist leer.“
+- **Nachstellen:** `red ziel --faelle herz`: krank bis 03.07.1963, kein Satz zur Krankheit, kein Brief.
+- **Ursache:** LeuteGesundheit.cs, `HerzOderSchlaganfall`: Auf `HerzOderSchlag` hört niemand. Einen Text dazu gibt es nicht.
+- **Wo noch:** Schlaganfall (derselbe Weg). Zu Hause gibt es im Kern überhaupt keinen Satz, dass der Spieler krank oder verletzt ist.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.
 
 - **V2 · Art 9:** `er_bank_nein_raten` sagt „Vom letzten Kredit sind noch X M offen“. X sind nur die rückständigen Raten, nicht die Restschuld.
+
+- **V3 · Art 7:** Verspätete Anreise, Freilassung nach einer Entführung, Weiterziehen zum nächsten Berg, größere Bekanntheit und ein erreichtes kleines Ziel schicken nur ein Zeichen, auf das niemand einen Satz schreibt. Nicht durchgespielt.
+
+- **V4 · Art 7:** Nach einer Tour verschwindet verlorene oder kaputte Ausrüstung (in den Läufen viermal das Seil) ohne Satz im Kern. Ob der Tourbericht am Berg das nennt, habe ich nicht geprüft.
+
+## Liste 1: Meldungen
+
+`python3 spiel/redwm/g/liste1.py` erzeugt `spiel/redwm/g/liste1.tsv` (nach `lesen.sh 11 12 13 14 15 16`).
+
+- **Meldungsarten:** 97 von 97 eingeordnet, je mit Absender und Hörern.
+- **Änderungen in sechs Spielläufen:** 65 von 65 Sorten eingeordnet. Stumme Fälle mit Fund: F19, F20, F21.
+- **Texte:** 2003 von 2003. In den Läufen kamen 639. Von den übrigen sind 550 Kindheit (dort nicht durchgespielt), 511 zusammengesetzt und 303 wörtlich im Programm. Nach Auslösern ohne Anschluss gesucht (Zeichen ohne Absender, Fälligkeit ohne Vormerkung, Antwort ohne Frage): 0 Treffer. Das beweist nicht, dass jeder der 814 Sätze im Spiel erreichbar ist.
 
 ## Liste 2: Sätze
 

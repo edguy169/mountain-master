@@ -61,7 +61,7 @@ public static partial class Red
                 }
                 Vergleiche(); 
                 foreach (var f in k.Fragen.Offen.ToArray()) if (k.SpielerLebt && k.Fragen.Finde(f.Nr) is not null)
-                { heute.Clear(); heute.Add(f.Text.Schluessel); int wahl = z.Next(3) == 0 ? z.Next(f.Antworten.Count) : f.Vorschlag; k.Fragen.Beantworte(f.Nr, wahl); heute.Add("ANTWORT " + f.Antworten[wahl].Schluessel); if (k.SpielerLebt) Vergleiche(); }
+                { heute.Clear(); heute.Add(f.Text.Schluessel); int wahl = z.Next(3) == 0 ? z.Next(f.Antworten.Count) : f.Vorschlag; k.Fragen.Beantworte(f.Nr, wahl); if (Environment.GetEnvironmentVariable("RED_NEU") is not null && f.Art.StartsWith("planung")) Console.WriteLine($"FRAGE {k.Heute:yyyy-MM-dd} {f.Art} von {f.Von}, Antwort {wahl}, {f.Angabe}"); heute.Add("ANTWORT " + f.Antworten[wahl].Schluessel); if (k.SpielerLebt) Vergleiche(); }
                 if (k.SpielerLebt && k.Lage == Lebenslage.Zuhause && z.Next(10) == 0) { heute.Clear(); heute.Add("KNOPF"); Ereignisprobe.Druecke(k, z); if (k.SpielerLebt) Vergleiche(); }
                 k.Rueckblick.Gelesen();
                 if (k.Heute.Year != jahr) { jahr = k.Heute.Year; Schreibe(); Console.WriteLine($"{jahr}: {uhr.Elapsed.TotalSeconds:0} s, Figur {figuren}, {alle.Count} Texte, {aend.Count} Arten"); Console.Out.Flush(); }
@@ -79,6 +79,8 @@ public static partial class Red
                         if (!aend.TryGetValue(was, out var e)) aend[was] = e = new Aenderung();
                         e.zahl++;
                         var worte = heute.Where(s => s != "KNOPF").Distinct().ToArray();
+                        if (Environment.GetEnvironmentVariable("RED_NEU") is not null && art.StartsWith("fahrt:") && a.Length == 0 && k.Fahrten.Finde(int.Parse(art[6..])) is { } fn)
+                            Console.WriteLine($"NEU {k.Heute:yyyy-MM-dd} {art} von {fn.Von}, Leiter {fn.Leiter}, {fn.Art}, ohne Text {worte.Length == 0}, Knopf {heute.Contains("KNOPF")}, Worte: {string.Join(' ', worte.Take(4))}");
                         if (worte.Length == 0) { e.ohne++; if (e.beispiele.Count < 5) e.beispiele.Add($"saat {saat} {k.Heute:yyyy-MM-dd} {art}: '{a}' -> '{b}'" + (heute.Contains("KNOPF") ? " (nach einem Knopf)" : "") + $" [{k.Lage}]"); }
                         foreach (var s in worte) e.mit[s] = e.mit.GetValueOrDefault(s) + 1;
                     }

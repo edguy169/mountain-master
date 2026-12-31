@@ -149,6 +149,68 @@ public static partial class Red
                     Console.WriteLine($"    Flugzeug gewählt: sofort abgebucht {s1} M, Reisekosten bis zum Zahltag {luft} M");
                     Lauf(1, out int s2, 150); Console.WriteLine($"    Mit 150 kg im Lager und Flugzeug: sofort abgebucht {s2} M");
                 }
+                else if (fall == "platzt" || fall == "leiter_wird")
+                {
+                    int du = k.Spieler; Ohne(k); foreach (var alt in k.Fahrten.Von(du).ToArray()) k.Fahrten.Heraus(alt, du, Ausfallgrund.Abgesagt);
+                    int chef = Einer(k, false), dritter = Einer(k, false, chef); BekannteTests.Befreunde(k, du, chef, 80, 90);
+                    k.Geld.Bekomme(du, 100000, Einnahme.Sonstiges); k.Geld.Bekomme(dritter, 100000, Einnahme.Sonstiges); k.Geld.Muss(chef, k.Geld.Konto(chef) + 100000, Zahlgrund.Sonstiges); Ohne(k);
+                    Fahrt? fahrt = null; k.Verteiler.Schritt(() => fahrt = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, Beziehungsprobe.Everest, "", chef, fall == "leiter_wird" ? new[] { chef, du, dritter, k.Bestand.Lebende.First(p => p.Nummer != du && p.Nummer != chef && p.Nummer != dritter && k.Fahrten.Frei(p.Nummer, k.Heute, k.Heute.AddDays(400))).Nummer } : new[] { chef, du, dritter }, k.Heute.AddDays(200), 10)).Fahrt); Ohne(k);
+                    var tb = k.Beziehungen.GetType(); int meldungen = 0;
+                    RedMarke.Zeig = (weg, r) => { meldungen++; Console.WriteLine($"    [{weg}] {Satz(de, r)}"); };
+                    Console.WriteLine($"    vorher: Stand {fahrt!.Stand}, Leiter {k.Bestand[fahrt.Leiter].Name}, Leute {fahrt.Leute.Count}, Spieler dabei {fahrt.Leute.Contains(du)}");
+                    if (fall == "platzt") k.Verteiler.Schritt(() => Innen.Tue(k, k.Planung, "VorDerFrist", fahrt.Nr));
+                    else k.Verteiler.Schritt(() => k.Fahrten.Heraus(fahrt, chef, Ausfallgrund.Verletzt));
+                    Console.WriteLine($"    nachher: Stand {fahrt.Stand}, Leiter {(fahrt.Leiter == du ? "der Spieler" : k.Bestand[fahrt.Leiter].Name)}, Leute {fahrt.Leute.Count}");
+                    Console.WriteLine($"    Meldungen an den Spieler: {meldungen}, offene Fragen: {k.Fragen.Offen.Count}");
+                }
+                else if (fall == "einladung")
+                {
+                    int du = k.Spieler; Ohne(k); foreach (var alt in k.Fahrten.Von(du).ToArray()) k.Fahrten.Heraus(alt, du, Ausfallgrund.Abgesagt);
+                    var schon = new HashSet<int>(); foreach (var (gut, i0) in new[] { (90, 0), (90, 1), (90, 2), (90, 3), (90, 4), (90, 5), (90, 6), (90, 7) })
+                    {
+                        int a = k.Bestand.Lebende.First(p => p.Nummer != du && !schon.Contains(p.Nummer) && !k.Beziehungen.Kennt(du, p.Nummer) && p.Kletterer.Frau == false && k.Fahrten.Frei(p.Nummer, k.Heute, k.Heute.AddDays(400))).Nummer; schon.Add(a);
+                        BekannteTests.Befreunde(k, du, a, gut, gut); Ohne(k);
+                        Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT", "", du, new[] { du }, k.Heute.AddDays(120 + i0 * 40), 10)).Fahrt); Ohne(k);
+                        if (t is null) { Console.WriteLine("    keine Fahrt"); continue; }
+                        var ueber = new List<string>(); RedMarke.Zeig = (weg, r) => { var x = Satz(de, r); if (x.Contains(k.Bestand[a].Name)) ueber.Add($"[{weg}] {x}"); };
+                        var m = k.Planung.WasSagtEr(a, du, t.Ziel, t.Route, t.Abreise, t.Rueckkehr); Console.WriteLine($"    Gefragt wird {k.Bestand[a].Name} (seine Antwort laut Programm: {(m.Ja ? "Ja" : "Nein, " + m.Nein)})"); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(t.Nr, a));
+                        for (int i = 0; i < 30; i++) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) if (k.Fragen.Finde(q.Nr) is not null) k.Fragen.Beantworte(q.Nr, q.Vorschlag); }
+                        Console.WriteLine($"    {k.Bestand[a].Name}: nach 30 Tagen dabei {t.Leute.Contains(a)}, Stand {t.Stand}, Sätze mit seinem Namen: {ueber.Count}");
+                        foreach (var x in ueber.Take(5)) Console.WriteLine("      " + x);
+                        RedMarke.Zeig = null;
+                    }
+                }
+                else if (fall == "einladung_ja")
+                {
+                    int du = k.Spieler; Ohne(k); foreach (var alt in k.Fahrten.Von(du).ToArray()) k.Fahrten.Heraus(alt, du, Ausfallgrund.Abgesagt);
+                    Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT", "", du, new[] { du }, k.Heute.AddDays(150), 10)).Fahrt); Ohne(k);
+                    int a = 0;
+                    foreach (var p in k.Bestand.Lebende.Where(p => p.Nummer != du && !k.Beziehungen.Kennt(du, p.Nummer) && k.Fahrten.Frei(p.Nummer, k.Heute, k.Heute.AddDays(400))).Take(120).ToArray())
+                    {
+                        BekannteTests.Befreunde(k, du, p.Nummer, 90, 90);
+                        if (k.Planung.WasSagtEr(p.Nummer, du, t!.Ziel, t.Route, t.Abreise, t.Rueckkehr).Ja) { a = p.Nummer; break; }
+                    }
+                    Ohne(k);
+                    if (a == 0) Console.WriteLine("    keiner sagt ja");
+                    else
+                    {
+                        var ueber = new List<string>(); RedMarke.Zeig = (weg, r) => { var x = Satz(de, r); if (x.Contains(k.Bestand[a].Name)) ueber.Add($"[{weg}] {x}"); };
+                        k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(t!.Nr, a));
+                        for (int i = 0; i < 30; i++) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) if (k.Fragen.Finde(q.Nr) is not null) k.Fragen.Beantworte(q.Nr, q.Vorschlag); }
+                        Console.WriteLine($"    {k.Bestand[a].Name} sagt ja: nach 30 Tagen dabei {t!.Leute.Contains(a)}, Stand {t.Stand}, Sätze mit seinem Namen: {ueber.Count}");
+                        foreach (var x in ueber.Take(5)) Console.WriteLine("      " + x);
+                        RedMarke.Zeig = null;
+                    }
+                }
+                else if (fall == "herz")
+                {
+                    int du = k.Spieler; Ohne(k);
+                    var ueber = new List<string>(); RedMarke.Zeig = (weg, r) => ueber.Add($"[{weg}] {Satz(de, r)}");
+                    int post = k.Ruhm.Post.Count(); Innen.Tue(k, k.Leute, "HerzOderSchlaganfall", du, MountainMaster.Kern.Zustandsart.Herzinfarkt);
+                    Console.WriteLine($"    krank bis {k.Leute.KrankBis(du)}, Sätze an den Spieler: {ueber.Count}, neue Briefe {k.Ruhm.Post.Count() - post}, offene Fragen: {k.Fragen.Offen.Count}");
+                    foreach (var x in ueber) Console.WriteLine("      " + x);
+                    RedMarke.Zeig = null;
+                }
                 else Console.WriteLine("    unbekannt");
             }
             catch (Exception e) { Console.WriteLine("    FEHLER " + string.Join("\n", e.ToString().Split('\n').Take(8))); }
