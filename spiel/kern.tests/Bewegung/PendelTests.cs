@@ -79,7 +79,7 @@ public static class PendelTests
     [Pruefung]
     public static void Neun_Routen_am_El_Capitan_haben_Pendel_und_andere_Karten_laden_wie_bisher()
     {
-        var g = Probenhilfe.Gelaende(Ort.Yosemite); var mit = g.Routen.Where(r => r.Pendel.Length > 0).ToArray(); Ist.Folge(new[] { "Grape Race", "Mirage", "Never Never Land", "North America Wall", "Quo Vadis", "Regular Northwest Face", "The Nose" }, mit.Select(r => r.Name).OrderBy(n => n, StringComparer.Ordinal).ToArray(), "die aus dem Auftrag, bei Cosmos, Neptune und South Seas liegen Stand und Ziel seit KARTEN-S im selben Feld, und die Robbins Traverse am Half Dome seit KARTEN-S 3");
+        var g = Probenhilfe.Gelaende(Ort.Yosemite); var mit = g.Routen.Where(r => r.Pendel.Length > 0).ToArray(); Ist.Folge(new[] { "Grape Race", "Mirage", "Never Never Land", "North America Wall", "Quo Vadis", "Regular Northwest Face", "South Face", "The Nose", "The Prow" }, mit.Select(r => r.Name).OrderBy(n => n, StringComparer.Ordinal).ToArray(), "die aus dem Auftrag, bei Cosmos, Neptune und South Seas liegen Stand und Ziel seit KARTEN-S im selben Feld, dazu Half Dome seit KARTEN-S 3, Mount Watkins und The Prow seit KARTEN-S 4");
         Ist.Gleich(2, g.Route(Nose)!.Pendel.Length, "an der Nose zwei"); int boot = King(Auf(g)).FeldVon, eagle = King(Auf(g)).FeldBis; Ist.Wahr(g.X[eagle] < g.X[boot] && g.Z[eagle] < g.Z[boot], "Eagle Ledge liegt links vom Boot Flake und tiefer"); var camp = g.Orte.Single(o => o.Name == "Camp IV"); Ist.Wahr(camp.X < g.X[boot] && g.Route(Nose)!.Felder.Contains(camp.Feld), "Camp IV auch links und auf der Nose");
         foreach (var r in g.Routen.Where(r => r.Felder.Length > 1))
         {

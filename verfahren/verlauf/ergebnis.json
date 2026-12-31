@@ -322,5 +322,122 @@
 "nachher": 34,
 "art": "geschätzt",
 "grund": "Gerade durch die gelbe untere Wand, in der Mitte Quergang nach links in den leichteren oberen Teil (eigenes Wissen, keine Quelle im Projekt)."
+},
+"ROUTE_SENTINEL_ROCK_CHOUINARDHERBERT": {
+"karte": "massiv_09_yosemite",
+"name": "Chouinard-Herbert",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 13,
+"art": "unsicher",
+"grund": "Achte Seillänge rechts über Blöcke und Bänder, zwölfte an den Afro-Cuban Flakes Quergang nach rechts, dann Riss gerade hoch. Quergang und Pendel nach links aus dem Bericht der Erstbegeher haben keine Höhe und fehlen (SummitPost, openbeta, American Alpine Journal (Chouinard), Mountain Project Foto (Abegg))."
+},
+"ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS": {
+"karte": "massiv_09_yosemite",
+"name": "East Buttress",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 12,
+"art": "sicher",
+"grund": "Zweite Seillänge rechts aufwärts, fünfte rund 5 m links zur Hakenleiter und oben 3 m links, sechste rechts aufwärts (SummitPost (East Buttress Middle Cathedral), themtsarecalling.com)."
+},
+"ROUTE_EL_CAPITAN_TANGERINE_TRIP": {
+"karte": "massiv_09_yosemite",
+"name": "Tangerine Trip",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 16,
+"art": "unsicher",
+"grund": "Am großen Dachbogen im unteren Teil quert die Route nach rechts (American Alpine Journal (Aurora 1981), terragalleria.com)."
+},
+"ROUTE_EL_CAPITAN_ZODIAC": {
+"karte": "massiv_09_yosemite",
+"name": "Zodiac",
+"wichtig": "A",
+"vorher": 6,
+"nachher": 22,
+"art": "unsicher",
+"grund": "Fünfte Seillänge im Bogen links und wieder rechts, vor dem grauen Kreis Quergang nach links, 13. links und zurück nach rechts, 15. im Zickzack (SummitPost, terragalleria.com (Topo-Notizen, Wurzer), andrew.cmu.edu Bericht)."
+},
+"ROUTE_EL_CAPITAN_DIHEDRAL_WALL": {
+"karte": "massiv_09_yosemite",
+"name": "Dihedral Wall",
+"wichtig": "A",
+"vorher": 6,
+"nachher": 21,
+"art": "sicher",
+"grund": "Lehnt durchweg nach links, sechste Seillänge am Dach nach rechts, 25. nach dem Kamin rechts an Haken (terragalleria.com (Wurzer), Mountain Project Forum, bigwall.com, openbeta)."
+},
+"ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS": {
+"karte": "massiv_09_yosemite",
+"name": "Direct North Buttress",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 33,
+"art": "unsicher",
+"grund": "Beginnt am rechten Rand, zweite Seillänge Rampe rechts hoch, fünfte rechts unter ein Dach, achte rund 15 m Quergang rechts, neunte weiter rechts, dann Risse und Kamine gerade. Das doppelte Pendel nach links hat keine Höhe und fehlt (Mountain Project (DNB), American Alpine Journal 1963)."
+},
+"ROUTE_EL_CAPITAN_EAST_BUTTRESS": {
+"karte": "massiv_09_yosemite",
+"name": "East Buttress",
+"wichtig": "A",
+"vorher": 0,
+"nachher": 16,
+"art": "sicher",
+"grund": "Vierte Seillänge vom Baum links hoch, fünfte Quergang rechts in eine Ecke, dann Rampe nach links, elfte rechts aufwärts zum Ausstieg (SummitPost (East Buttress El Cap), Mountain Project (Beschreibung Haller))."
+},
+"ROUTE_HALF_DOME_GROWING_UP": {
+"karte": "massiv_09_yosemite",
+"name": "Growing Up",
+"wichtig": "A",
+"vorher": 0,
+"nachher": 12,
+"art": "unsicher",
+"grund": "Unten eine Verschneidung im großen Bogen, die sich allmählich nach links neigt, oben gerade zum Gipfel (American Alpine Journal (Growing Up), Mountain Project)."
+},
+"ROUTE_HALF_DOME_KARMA": {
+"karte": "massiv_09_yosemite",
+"name": "Karma",
+"wichtig": "A",
+"vorher": 0,
+"nachher": 37,
+"art": "sicher",
+"grund": "Der große Quarzgang zieht schräg von links nach rechts durch die Wand (American Alpine Journal (Karma), gripped.com, kletterblock.de)."
+},
+"ROUTE_MOUNT_WATKINS_SOUTH_FACE": {
+"karte": "massiv_09_yosemite",
+"name": "South Face",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 68,
+"art": "sicher",
+"grund": "Zweite Seillänge zweimal Pendel nach rechts, siebte weit nach rechts und zurück nach links, neunte Schrägriss nach links, zwölfte rechts hoch (Mountain Project (Watkins South Face), terragalleria.com (Butler))."
+},
+"ROUTE_WASHINGTON_COLUMN_SOUTH_FACE": {
+"karte": "massiv_09_yosemite",
+"name": "South Face",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 32,
+"art": "sicher",
+"grund": "Erste Seillänge Platte nach links, vom Dinner Ledge auf dem Band nach links zum Kor-Dach, neunte aus dem Kamin rechts hoch, zehnte über das Dach zurück nach links (Mountain Project (South Face), American Alpine Journal 1965 (Kor), stephabegg.com)."
+},
+"ROUTE_MIDDLE_CATHEDRAL_ROCK_STONERS_HIGHWAY": {
+"karte": "massiv_09_yosemite",
+"name": "Stoner's Highway",
+"wichtig": "A",
+"vorher": 0,
+"nachher": 44,
+"art": "sicher",
+"grund": "Zweite Seillänge langer Quergang nach links, dritte links hoch und an einer Schuppe schräg rechts, im Mittelteil fast waagrecht nach rechts (Mountain Project (Stoner's Highway, samt Verbesserungsvorschlag))."
+},
+"ROUTE_WASHINGTON_COLUMN_PROW": {
+"karte": "massiv_09_yosemite",
+"name": "The Prow",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 7,
+"art": "sicher",
+"grund": "Achte Seillänge Pendel nach rechts zu einem dünnen Riss, sonst nur kleine Schritte (terragalleria.com (Prow beta), SummitPost (The Prow))."
 }
 }
