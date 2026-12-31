@@ -109,7 +109,7 @@ public sealed partial class Bergtour
     /// <summary>Was die Lawine angerichtet hat, steht im Verlauf (LAWINEN L5 Punkt 8).</summary>
     private void MerkeLawine(Berggruppe g, Ergebnis e)
     {
-        if (e.Lawine is not { } l) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt.AddHours(e.Stunden)); Verlauf.Lawinen.Add(new Tourlawine(tag, uhr, l, g.Gewarnt.Where(w => g.Leute.Any(x => x.Nummer == w)).ToArray()));
+        if (e.Lawine is not { } l) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt.AddHours(e.Stunden)); var x = new Tourlawine(tag, uhr, l, l.Vorn < 0 ? Array.Empty<int>() : g.Gewarnt.Where(w => g.Leute.Any(y => y.Nummer == w)).ToArray()); Verlauf.Lawinen.Add(x); Rettung?.Lawine?.Invoke(x);
     }
 
     private void Schreibe(Berggruppe g, Stelle st, IReadOnlyList<Mitglied> l, Vorgehen wie, bool abseilen, Ergebnis e, double stunden)

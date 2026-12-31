@@ -273,7 +273,7 @@ public sealed partial class Bergtour
     {
         if (Regie is { } re && re.HilftHinueber(g)) { RegieHinueber(g); return; }
         if (++g.OhneFortschritt > 40) { if (Rettung is null) g.Stand = Gruppenstand.SitztFest; else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
-        if (g.Beben is { } beben) { if (FragtSpieler(leute)) { if (lage != Lagenart.Not) lage = Lagenart.Beben; } else { g.Beben = null; if (!g.Abwaerts && BrichtNachBebenAb(g, beben)) { KehreUm(g); return; } } }
+        if (g.Beben is { } beben) { if (FragtSpieler(leute)) { if (lage != Lagenart.Not) lage = Lagenart.Beben; } else { g.Beben = null; if (!g.Abwaerts && BrichtNachBebenAb(g, beben)) { Verlauf.NachBebenHeim = true; KehreUm(g); return; } } }
         if (FragtSpieler(leute)) V.Vergiss();          // was der Spieler zu sehen bekommt, hängt nicht daran, wer vorher schon gefragt hat, sonst stünde nach dem Laden etwas anderes da
         var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (Regie?.Entscheidet(g, lage, b.Wahlen.Select(w => w.Was).ToArray()) is int wie) { if (wie < 0) RegieHinueber(g); else Fuehre(g, b, wie); return; }
@@ -461,7 +461,7 @@ public sealed partial class Bergtour
     /// <summary>Sie tun, was beschlossen ist.</summary>
     private void Fuehre(Berggruppe g, Lagebild b, int nr)
     {
-        var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; g.Beben = null; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
+        var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; if (g.Beben is not null && w.Was == Was.Umkehren) Verlauf.NachBebenHeim = true; g.Beben = null; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
         if (w.Was is Was.Weiter or Was.Schnell or Was.Haken or Was.Abstieg && g.Technik != w.Technik) foreach (var s in g.Seile) s.Fehlversuche = 0;
         switch (w.Was)
         {

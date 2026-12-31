@@ -129,6 +129,8 @@ public sealed class Tourverlauf
     public SortedSet<int> Geholfen { get; } = new();
     /// <summary>Jede Lawine, die sie erfasst hat, mit allem, was man danach darüber erzählen kann.</summary>
     public List<Tourlawine> Lawinen { get; } = new();
+    /// <summary>Sind sie wegen eines Bebens umgekehrt?</summary>
+    public bool NachBebenHeim { get; set; }
 
     /// <summary>Wann alle wieder unten oder tot waren, null solange die Tour läuft.</summary>
     public (DateOnly Tag, double Uhr)? Ende { get; set; }
@@ -163,6 +165,7 @@ public sealed class Tourverlauf
     {
         var o = Abgebildet();
         if (Lawinen.Count > 0) o["Lawinen"] = JsonSerializer.SerializeToNode(Lawinen);
+        if (NachBebenHeim) o["NachBebenHeim"] = true;
         if (Geholfen.Count > 0) o["Geholfen"] = new JsonArray(Geholfen.Select(x => (JsonNode?)x).ToArray());
         return o;
     }
@@ -174,6 +177,7 @@ public sealed class Tourverlauf
         var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie, Geschaut = a.Geschaut, Vorher = (a.VorherGewartet, a.VorherErkundet) };
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
         if (o["Lawinen"] is { } la) t.Lawinen.AddRange(la.Deserialize<List<Tourlawine>>()!);
+        t.NachBebenHeim = o["NachBebenHeim"]?.GetValue<bool>() ?? false;
         foreach (var x in o["Geholfen"]?.AsArray() ?? new JsonArray()) t.Geholfen.Add(x!.GetValue<int>());
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
         return t;

@@ -170,7 +170,7 @@ public sealed partial class Zeitthema
     private void Folgen(Fahrt f, Fernausgang a)
     {
         foreach (var e in a.Ereignisse) if (e.Art != Fernart.Verletzt) K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot ? Todesart.AmBerg : Todesart.Verschollen, f.Ziel, (Todesursache)e.Zahl); else if (K.Bestand.Lebt(e.Wer)) Verletze(e.Wer, (Zustandsart)(e.Zahl / 10), (Stufe)(e.Zahl % 10), e.Tage);
-        Einsaetze(f); foreach (var (kosten, fuer) in a.Rettung) Gerettet(f, fuer, kosten); Anlaesse(f, a.Anlaesse.Concat(VomKern(f)).ToArray());
+        Einsaetze(f); foreach (var (kosten, fuer) in a.Rettung) Gerettet(f, fuer, kosten); Anlaesse(f, a.Anlaesse.Concat(VomKern(f)).ToArray()); Lawinen(f, a.Lawinen);
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was)); foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);
     }
     public void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten)
@@ -180,6 +180,14 @@ public sealed partial class Zeitthema
     }
     /// <summary>Was auf der Karte des Spielers zwischen den Leuten dieser Fahrt geschah.</summary>
     private Notfall.Berganlass[] VomKern(Fahrt f) { var l = K.Kern.Berganlaesse; var aus = l.Where(a => f.Leute.Contains(a.Wem) || f.Leute.Contains(a.Von)).ToArray(); l.RemoveAll(aus.Contains); return aus; }
+    /// <summary>Welche Lawinen jemanden dieser Fahrt erfasst haben, von der Karte und aus der Ferne (Anfrage 80). Nummer 0 heißt niemand.</summary>
+    private void Lawinen(Fahrt f, IReadOnlyList<Tourlawine> fern) { foreach (var x in Lawinen(f, K.Kern.Berglawinen, fern)) Melde(x); }
+    /// <param name="l">Was auf der Karte geschah. Was zu dieser Fahrt gehört, wird herausgenommen.</param>
+    private static LawineAmBerg[] Lawinen(Fahrt f, List<Tourlawine> l, IReadOnlyList<Tourlawine> fern)
+    {
+        var hier = l.Where(x => x.Was.Erfasst.Concat(x.Was.Daneben).Any(f.Leute.Contains)).ToArray(); l.RemoveAll(hier.Contains); int[] Nur(int[] wer) => wer.Where(f.Leute.Contains).ToArray();
+        return fern.Concat(hier).Where(x => Nur(x.Was.Erfasst).Length > 0).Select(x => new LawineAmBerg(f, x.Tag, (int)x.Was.Stufe, Math.Max(0, x.Was.Vorn), Math.Max(0, x.Was.Ausgeloest), Nur(x.Was.Erfasst), Nur(x.Was.Daneben), x.Gewarnt, x.Was.Gang switch { Bewegung.Abstand.Einzeln => "einzeln", Bewegung.Abstand.MitAbstand => "abstand", _ => x.Was.AmSeil ? "seil" : "zusammen" })).ToArray();
+    }
     public void Anlaesse(Fahrt f, IReadOnlyList<Notfall.Berganlass> anlaesse)
     {
         if (anlaesse.Count == 0) return; Melde(new AnlaesseAmBerg(f, anlaesse)); var hilfe = anlaesse.Where(a => a.Art == Notfall.Berganlassart.Gerettet).ToArray();
@@ -246,7 +254,9 @@ public sealed partial class Zeitthema
         if (k.Expedition is { } ex) K.Expeditionen.HochtraegerAmBerg(f, ex.Leute.Where(t => t.Hochtraeger && t.M.Lebt).Select(t => t.M.Wer).ToArray()); if (k.Expedition?.Leute.FirstOrDefault(x => x.Nummer == K.Spieler) is { } ich) Melde(new ImBasislager(f, K.Spieler, ich.Schreibtage, ich.Trainingstage));
         // Die Rechnung der Rettung, wer entschuldigt ist, und was von der Ausrüstung heil geblieben ist (Anfragen 36 und 37)
         Einsaetze(f); if (k.Bergtour is { } tour) Gerettet(f, tour.Verlauf.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(tour.Verlauf.Geholfen).Distinct().ToArray(), 0);
-        Anlaesse(f, VomKern(f).Concat(k.Bergtour is { } bt ? Fernlauf.Hilfe(bt.Verlauf) : Array.Empty<Notfall.Berganlass>()).ToArray());
+        Anlaesse(f, VomKern(f).Concat(k.Bergtour is { } bt ? Fernlauf.Hilfe(bt.Verlauf) : Array.Empty<Notfall.Berganlass>()).ToArray()); Lawinen(f, Array.Empty<Tourlawine>());
+        // Hat ein Beben sie heimgeschickt, gibt es die Genehmigung im nächsten Jahr zur halben Gebühr (Anfrage 89)
+        if (k.Expedition is { NachBebenHeim: true } || k.Bergtour is { Verlauf.NachBebenHeim: true }) K.Expeditionen.BebenBeendet(f);
         var gepaeck = k.Bergtour is { } t1 ? t1.Gruppen.SelectMany(g => g.Leute) : k.Expedition?.Leute.Select(x => x.M) ?? Array.Empty<Mitglied>(); foreach (var m in gepaeck.DistinctBy(l => l.Nummer).Where(m => leute.Contains(m.Nummer) && K.Bestand.Lebt(m.Nummer))) K.Geld.NachDerTour(m.Nummer, m.Geher.Ausstattung);
         foreach (int a in leute) foreach (int b in leute) if (a != b && K.Bestand.Lebt(a) && K.Bestand.Lebt(b)) { double v = k.Beziehungen.Vertrauen(a, b) - K.Beziehungen.Vertrauen(a, b), s = k.Beziehungen.Sympathie(a, b) - K.Beziehungen.Sympathie(a, b); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(a, b, Math.Round(v, 2), Math.Round(s, 2)); }
         if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, "", linie.Felder, e.Oben, e.Gipfeltag ?? K.Heute);

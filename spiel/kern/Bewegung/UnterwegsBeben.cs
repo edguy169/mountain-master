@@ -16,6 +16,14 @@ public sealed partial class Unterwegs
         if (_beben.Count == 0) return Array.Empty<Beben>(); return _beben.Where(b => Bebenstand.Wann(b) is var t && t > von && t <= bis);
     }
 
+    /// <summary>Ab wann wirklich ein Hubschrauber frei ist. In den Tagen nach einem starken Beben wird er meistens in den Tälern gebraucht, dann kommt er erst danach.</summary>
+    /// <param name="ab">Ab dann käme er sonst.</param>
+    public DateTime HubschrauberFrei(DateTime ab, DateTime jetzt, Zufall w)
+    {
+        var r = _welt.Beben; DateTime? stark = null; foreach (var b in BebenZwischen(jetzt.AddDays(-r.HubschrauberTage), jetzt)) if (b.Staerke == Bebenstaerke.Stark) stark = Bebenstand.Wann(b);
+        return stark is { } s && w.Random() >= r.HubschrauberMal && s.AddDays(r.HubschrauberTage) is var frei && frei > ab ? frei : ab;
+    }
+
     private static string Kennung(Beben b) => $"{b.Tag.DayNumber}|{(int)(b.Uhr * 60)}";
     private FesterWurf Wurf(Beben b, string was) => new($"{_welt.Wetter.Saat}|beben {was}|{Kennung(b)}");
 

@@ -94,7 +94,7 @@ internal sealed class Fernlauf
     private bool Werte(Fernausgang a, Bergtour t, int naechte, int start, int ziel)
     {
         var v = t.Verlauf; var leute = t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(); a.Ende = v.Ende?.Tag ?? Hoechstens(DateOnly.FromDateTime(t.Gruppen.Max(q => q.Jetzt))); bool heil = true; var g = _k.Gelaende!;
-        foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, NiemandWeiss(t, x.Kletterer) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
+        a.Lawinen.AddRange(v.Lawinen); foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, NiemandWeiss(t, x.Kletterer) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
         foreach (var l in leute) if (!l.Lebt) { heil = false; if (a.Ereignisse.All(e => e.Wer != l.Nummer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(a.Ende, l.Nummer, NiemandWeiss(t, l.Nummer) ? Fernart.Verschollen : Fernart.Tot, (int)l.Koerper.Ursache)); } else { Koerperlich(a, l, a.Ende); if (l.Koerper.Leiden.Any(x => x.Stufe >= Stufe.Leicht && !_x.WarSchon(l.Nummer, x))) heil = false; }
         if (v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(v.Geholfen).Distinct().Order().ToArray() is { Length: > 0 } entschuldigt) { a.Rettung.Add((0, entschuldigt)); a.Anlaesse.AddRange(Hilfe(v)); }
         var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();

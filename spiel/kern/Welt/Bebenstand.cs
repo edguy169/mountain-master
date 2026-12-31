@@ -19,13 +19,16 @@ public sealed class Bebenregeln
     /// <summary>So steil muss die Linie vom Anfang noch fallen, wenn eine sehr große noch eine Stufe weiter läuft, als Höhe durch Strecke.</summary>
     public double Auslauf { get; }
     public double EisabbruchM { get; }
+    /// <summary>So viele Tage nach einem starken Beben werden die Hubschrauber in den Tälern gebraucht, und so oft ist trotzdem einer frei (AUFTRAG_LAWINEN Teil 2, Punkt 3).</summary>
+    public int HubschrauberTage { get; }
+    public double HubschrauberMal { get; }
     private readonly double _abbruch, _vorsichtig, _waghalsig;
 
     public Bebenregeln(Datenbestand daten)
     {
         var d = daten["erdbeben"].GetProperty("am_berg"); Werte W(string n) { var w = d.GetProperty(n); return new(w.GetProperty("hang").EnumerateArray().Select(x => x.GetDouble()).ToArray(), w.GetProperty("eis").GetDouble(), w.GetProperty("stein_tage").GetDouble(), w.GetProperty("sturz").GetDouble(), w.GetProperty("stufen_weiter").GetInt32(), w.GetProperty("pause_tage").GetInt32()); }
         _mittel = W("mittel"); _stark = W("stark"); SturzAbGrad = d.GetProperty("sturz_ab_grad").GetDouble(); Auslauf = Math.Tan(d.GetProperty("auslauf_ueber_sehr_gross_grad").GetDouble() * Math.PI / 180); EisabbruchM = d.GetProperty("eisabbruch_m").GetDouble();
-        var a = daten["expeditionen"].GetProperty("beben").GetProperty("abbruch"); _abbruch = a.GetProperty("sonst").GetDouble(); _vorsichtig = a.GetProperty("vorsichtig").GetDouble(); _waghalsig = a.GetProperty("waghalsig").GetDouble();
+        var na = daten["expeditionen"].GetProperty("beben"); HubschrauberTage = na.GetProperty("hubschrauber_tage").GetInt32(); HubschrauberMal = na.GetProperty("hubschrauber_mal").GetDouble(); var a = na.GetProperty("abbruch"); _abbruch = a.GetProperty("sonst").GetDouble(); _vorsichtig = a.GetProperty("vorsichtig").GetDouble(); _waghalsig = a.GetProperty("waghalsig").GetDouble();
     }
     public Werte Von(Bebenstaerke s) => s == Bebenstaerke.Stark ? _stark : _mittel;
     /// <summary>So oft bricht ein Team nach einem starken Beben ab, je nach Vorsicht dessen, der führt. Nach einem mittleren geht es weiter.</summary>

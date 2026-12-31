@@ -14,8 +14,10 @@ public sealed partial class Expedition
     public Beben? Bebenfrage { get; private set; }
     public void NachBeben(Bebenantwort a)
     {
-        if (Bebenfrage is null) return; Bebenfrage = null; if (a == Bebenantwort.Weiter) _pauseBis = Math.Min(_pauseBis, TagNr); else if (a == Bebenantwort.Absteigen) Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.NachUnglueckSchluss);
+        if (Bebenfrage is null) return; Bebenfrage = null; if (a == Bebenantwort.Weiter) _pauseBis = Math.Min(_pauseBis, TagNr); else if (a == Bebenantwort.Absteigen) { NachBebenHeim = true; Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.NachUnglueckSchluss); }
     }
+    /// <summary>Ist die Expedition wegen eines Bebens zu Ende?</summary>
+    public bool NachBebenHeim { get; private set; }
     /// <summary>Wer heute Feld für Feld unterwegs war, hat das Beben dort schon erlebt.</summary>
     private IReadOnlySet<int>? _feldFuerFeld;
 
@@ -35,7 +37,7 @@ public sealed partial class Expedition
             // Ein Lager, über das etwas kam, gibt es nicht mehr. Das Basislager bauen sie wieder auf
             for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht && Berg.LagerWegImBeben(b, Lager[i].Feld)) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); Melde("berg.lager_weg", b.Uhr, i, werte: new[] { Ort(i) }); Raeume(i); }
             if (Endet || !Da.Any()) continue; _pauseBis = Math.Max(_pauseBis, TagNr + 1 + Berg.PauseNachBeben(b)); if (!stark) continue; if (Angriff is { } an) { an.Zurueck = true; an.Grund = Umkehrgrund.Verhaeltnisse; }
-            if (Chef.M.Spieler) Bebenfrage = b; else if (Berg.BrichtNachBebenAb(b, Chef.M.Wesen, Leiter)) Schluss(Expeditionsstand.NachUnglueckSchluss);
+            if (Chef.M.Spieler) Bebenfrage = b; else if (Berg.BrichtNachBebenAb(b, Chef.M.Wesen, Leiter)) { NachBebenHeim = true; Schluss(Expeditionsstand.NachUnglueckSchluss); }
         }
         _feldFuerFeld = null;
     }

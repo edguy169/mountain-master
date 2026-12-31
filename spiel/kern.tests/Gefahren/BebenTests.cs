@@ -131,6 +131,14 @@ public static class BebenTests
         Ist.Wahr(geprueft >= 1, "mindestens einmal gefragt");
     }
 
+    /// <summary>In den zehn Tagen nach einem starken Beben ist ein Hubschrauber viermal seltener frei. Sonst kommt er wie immer.</summary>
+    [Pruefung("gegend")]
+    public static void Danach_fehlen_die_Hubschrauber()
+    {
+        var w = new Zufall("flug"); double Frei(double stundenDanach, Bebenstaerke s) { var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1990, 3); var um = new DateTime(1990, 7, 5, 8, 0, 0); Setze(u.Welt, um, s); int n = 0; for (int i = 0; i < 4000; i++) { var jetzt = um.AddHours(stundenDanach); var ab = jetzt.AddHours(3); var da = u.HubschrauberFrei(ab, jetzt, w); if (da == ab) n++; else Ist.Wahr(da == um.AddDays(10), "sonst gleich nach diesen Tagen"); } return n / 4000.0; }
+        BewegungHilfe.Nahe(.25, Frei(20, Bebenstaerke.Stark), .03, "am nächsten Tag"); BewegungHilfe.Nahe(.25, Frei(200, Bebenstaerke.Stark), .03, "nach acht Tagen"); Ist.Gleich(1.0, Frei(24 * 11, Bebenstaerke.Stark), "nach elf Tagen wie immer"); Ist.Gleich(1.0, Frei(20, Bebenstaerke.Mittel), "nach einem mittleren wie immer"); Ist.Gleich(1.0, Frei(-5, Bebenstaerke.Stark), "vorher weiß es keiner");
+    }
+
     /// <summary>In der Expedition gilt derselbe Kalender. Der Leiter bricht meistens ab, der Spieler wird gefragt, und getroffene Lager gibt es nicht mehr.</summary>
     [Pruefung]
     public static void Auf_der_Expedition()
