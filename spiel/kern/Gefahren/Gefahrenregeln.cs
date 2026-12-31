@@ -39,6 +39,19 @@ public sealed class Gefahrenregeln
     public double SteinNachmittag { get; }
     public double NachmittagVon { get; }
     public double NachmittagBis { get; }
+    /// <summary>So viele Meter liegen zwischen zwei Leuten: zusammen, am Seil und mit Abstand (LAWINEN L5).</summary>
+    public double AbstandLose { get; }
+    public double AbstandSeil { get; }
+    public double AbstandWeit { get; }
+    /// <summary>So oft löst der Erste die Lawine aus, sonst einer der anderen.</summary>
+    public double ErsterLoest { get; }
+    private readonly double[] _oben, _seite, _begleiter;
+    /// <summary>So viele Meter über der Bruchstelle geht der Schnee noch mit.</summary>
+    public double BruchOben(Lawinenstufe s) => _oben[(int)s];
+    /// <summary>So viele Meter zu jeder Seite.</summary>
+    public double BruchSeite(Lawinenstufe s) => _seite[(int)s] is > 0 and var m ? m : double.PositiveInfinity;
+    /// <summary>Im Hintergrund: Trifft sie einen, dann so oft auch jeden seiner Begleiter.</summary>
+    public double Begleiter(Lawinenstufe s) => _begleiter[(int)s];
     public double SteinTot { get; }
     public double SteinLeichtFaellt { get; }
     public double ObenMal { get; }
@@ -80,6 +93,7 @@ public sealed class Gefahrenregeln
         var m = l.GetProperty("mitgerissen"); Mitgerissen = (Z(m, "leicht"), Z(m, "schwer"), Z(m, "tot")); Verschuettet = L(l.GetProperty("verschuettet"), "anteile"); AlleinHeraus = L(l, "allein_heraus"); _lebt = new Tabelle(l.GetProperty("ueberleben_minuten"));
         _graben = l.GetProperty("graben_minuten").EnumerateObject().Where(p => p.Name != "_").ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => new[] { x[0].GetDouble(), x[1].GetDouble() }).ToArray(), StringComparer.Ordinal);
         SuchgeraetFaelltAus = Z(l, "suchgeraet_angeschlagen_faellt_aus");
+        var au = l.GetProperty("aufstellung"); AbstandLose = Z(au, "zusammen_m"); AbstandSeil = Z(au, "am_seil_m"); AbstandWeit = Z(au, "mit_abstand_m"); ErsterLoest = Z(au, "erster_loest"); _oben = L(au, "bruch_oben_m"); _seite = L(au, "bruch_seite_m"); _begleiter = L(au, "begleiter");
         var kl = d.GetProperty("klein"); Klein = (Z(kl, "je_hang_und_tag"), Z(kl, "viel"), Z(kl, "viel_ab_neuschnee_cm"), Z(kl, "ab_grad"), Z(kl, "schnee_ab_cm"), Math.Tan(Z(kl, "auslauf_grad") * Math.PI / 180), Z(kl, "reisst_ab_grad"), Z(kl, "reisst_mit"), Z(kl, "leicht"), Z(kl, "hoert_bis_m"), (int)Z(kl, "meldungen_am_tag"));
         var sm = d.GetProperty("schmelze"); SonneGrad = Z(sm, "sonne_grad"); SonneNachlauf = Z(sm, "sonne_nachlauf_stunden"); NachmittagAnteil = Z(sm, "nachmittag_anteil"); SchmelzeVoll = Z(sm, "voll_ab_grad"); BewoelktMal = Z(sm, "bewoelkt_mal"); EisFest = Z(sm, "eis_fest"); EisDazu = Z(sm, "eis_dazu"); SchneeFest = Z(sm, "schnee_fest"); SchneeDazu = Z(sm, "schnee_dazu");
         var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); SeracKarte = Z(s, "karte_mal"); _rand = new(s.GetProperty("rand_tot"));

@@ -19,8 +19,8 @@ public sealed record Vorgehen
     public bool AmFixseil { get; init; }
     /// <summary>Beim Klettern gleich Fixseile legen. Zwei gehen vorn, alle anderen tragen nach.</summary>
     public bool FixseilLegen { get; init; }
-    /// <summary>Lawinenhang einzeln queren: Es dauert länger, dafür erwischt es höchstens einen.</summary>
-    public bool Einzeln { get; init; }
+    /// <summary>Wie sie durch einen Lawinenhang gehen. Mit Abstand warten sie, bis alle 50 m auseinander sind, einzeln ist immer nur einer im Hang. Beides dauert länger, dafür erwischt es weniger (P101, LAWINEN L5).</summary>
+    public Abstand Abstand { get; init; }
     /// <summary>Niemand war hier je, mit Haken dauert es doppelt so lang.</summary>
     public bool NeueLinie { get; init; }
     /// <summary>Wer vorsteigt, Platz in der Seilschaft. Ohne Angabe der Beste an dieser Stelle.</summary>
@@ -121,6 +121,8 @@ public sealed record Ergebnis(Ausgang Ausgang, Hindernis Hindernis, double Stund
     public int? Vorn { get; init; }
     /// <summary>So viele Bohrhaken haben sie gesetzt, im Mittel gerechnet.</summary>
     public double Bohrhaken { get; init; }
+    /// <summary>Kam dabei eine Lawine auf sie herunter: was für eine und wen sie erfasste.</summary>
+    public Lawinenhergang? Lawine { get; init; }
     /// <summary>Wem ein Griff ausbrach, ohne dass er stürzte (P71).</summary>
     public IReadOnlyList<int> Griffe { get; init; } = Array.Empty<int>();
     /// <summary>Wem ein Fuß oder eine Hand abrutschte, ohne dass er stürzte (Merkliste 38).</summary>

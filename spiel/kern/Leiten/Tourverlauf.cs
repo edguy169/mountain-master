@@ -76,6 +76,10 @@ public sealed record Tourstueck
 /// <param name="Chef">Wer das Gipfelteam geführt hat, null ohne Chef.</param>
 public sealed record Gipfelgang(int Ort, int Feld, DateOnly Tag, double Uhr, int[] Leute, int? Chef);
 
+/// <summary>Eine Lawine, die jemanden dieser Tour erfasst hat (LAWINEN L5 Punkt 8, P239).</summary>
+/// <param name="Gewarnt">Wer vorher lieber gewartet hätte oder umgekehrt wäre und den Hang erkannt hatte.</param>
+public sealed record Tourlawine(DateOnly Tag, double Uhr, Bewegung.Lawinenhergang Was, int[] Gewarnt);
+
 /// <summary>Was einem Menschen zugestoßen ist.</summary>
 public enum Vorfallart : byte { Leicht, Mittel, Schwer, SehrSchwer, Erfroren, Tot, Vermisst, Gerettet }
 
@@ -123,6 +127,8 @@ public sealed class Tourverlauf
     public List<Tourrast> Rasten { get; } = new();
     /// <summary>Wer von hier aus einem anderen Team in Not geholfen hat (P116).</summary>
     public SortedSet<int> Geholfen { get; } = new();
+    /// <summary>Jede Lawine, die sie erfasst hat, mit allem, was man danach darüber erzählen kann.</summary>
+    public List<Tourlawine> Lawinen { get; } = new();
 
     /// <summary>Wann alle wieder unten oder tot waren, null solange die Tour läuft.</summary>
     public (DateOnly Tag, double Uhr)? Ende { get; set; }
@@ -156,6 +162,7 @@ public sealed class Tourverlauf
     public JsonObject Speichern()
     {
         var o = Abgebildet();
+        if (Lawinen.Count > 0) o["Lawinen"] = JsonSerializer.SerializeToNode(Lawinen);
         if (Geholfen.Count > 0) o["Geholfen"] = new JsonArray(Geholfen.Select(x => (JsonNode?)x).ToArray());
         return o;
     }
@@ -166,6 +173,7 @@ public sealed class Tourverlauf
         var a = o.Deserialize<Abbild>() ?? throw new InvalidDataException("Tourverlauf leer");
         var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie, Geschaut = a.Geschaut, Vorher = (a.VorherGewartet, a.VorherErkundet) };
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
+        if (o["Lawinen"] is { } la) t.Lawinen.AddRange(la.Deserialize<List<Tourlawine>>()!);
         foreach (var x in o["Geholfen"]?.AsArray() ?? new JsonArray()) t.Geholfen.Add(x!.GetValue<int>());
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
         return t;

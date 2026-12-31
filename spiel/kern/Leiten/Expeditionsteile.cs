@@ -171,6 +171,8 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
     public double Haken { get; init; }
     /// <summary>Das schwerste Pendel, 0 ohne. Das übt man so oft, bis es klappt.</summary>
     public double Pendel { get; init; }
+    /// <summary>Die Stufe der Lawine, die auf dieser Etappe heute am ehesten kommt (LAWINEN L5 Punkt 9).</summary>
+    public Lawinenstufe Lawinenstufe { get; init; }
     /// <summary>Hängen hier Seile an den steilen Stellen? Dann zählt das eigene Können beim Klettern nicht.</summary>
     public bool Seile { get; init; }
     /// <summary>Woran es liegt, wenn es einen trifft: gewürfelt nach den Anteilen von Sturz, Stein, Eis, Lawine, Spalte und Blitz, nicht immer das häufigste (EICHEN-B).</summary>
@@ -203,6 +205,8 @@ public interface IExpeditionsberg
     Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
     /// <summary>Wievielmal so oft Sturz, Stein, Eis und Lawine treffen, wenn der Beste am Seil so gut einschätzt (EICHEN-E).</summary>
     double Augen(Gefahrensorte was, double risiko) => 1;
+    /// <summary>Erfasst eine Lawine dieser Stufe einen auf der Etappe, dann so oft auch jeden seiner Begleiter.</summary>
+    double Begleiter(Lawinenstufe stufe) => .5;
     /// <summary>Wie viel von der Gefahr er beim Entscheiden vor sich sieht (EICHEN-I Punkt 10).</summary>
     double Sieht(double risiko) => 1;
     /// <summary>Wievielmal so oft es in eine Spalte geht, wenn der Beste am Seil so gut einschätzt. Die Etappen rechnen mit Risikoeinschätzung 5 (EICHEN-I).</summary>

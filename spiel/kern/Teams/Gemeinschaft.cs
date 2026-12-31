@@ -190,7 +190,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Wo eine Gruppe zu dieser Zeit ist.</summary>
     private int Ort(Berggruppe g, DateTime wann)
     {
-        if (_wo.TryGetValue(g, out var b) && b.Felder.Length > 0 && wann >= b.Von && wann < b.Bis) return b.Felder[Math.Min(b.Felder.Length - 1, (int)(b.Felder.Length * (wann - b.Von).TotalHours / Math.Max(1e-6, (b.Bis - b.Von).TotalHours)))];
+        if (_wo.TryGetValue(g, out var b) && b.Felder.Length > 0 && wann >= b.Von && wann < b.Bis.AddSeconds(-1)) return b.Felder[Math.Min(b.Felder.Length - 1, (int)(b.Felder.Length * (wann - b.Von).TotalHours / Math.Max(1e-6, (b.Bis - b.Von).TotalHours)))];
         return g.Feld;
     }
 
@@ -228,7 +228,7 @@ public sealed partial class Gemeinschaft
         foreach (var t in Teams.ToArray()) if (t.Tour is { } tour) foreach (var g in tour.Gruppen.ToArray())
         {
             if (g.Stand != Gruppenstand.Unterwegs || g.Leute.Any(m => m.Nummer == wer)) continue;
-            int f = Ort(g, wann); if (_u.Erfasst(l, f)) { VonAnderenGetroffen++; tour.VonAnderenVerschuettet(g, f, wann);  }
+            int f = Ort(g, wann); if (_u.Erfasst(l, f)) { VonAnderenGetroffen++; tour.VonAnderenVerschuettet(g, f, wann, l, _wo.TryGetValue(g, out var b) && b.Felder.Length > 0 && wann >= b.Von && wann < b.Bis.AddSeconds(-1)); }
         }
     }
     public int VonAnderenGetroffen { get; private set; }

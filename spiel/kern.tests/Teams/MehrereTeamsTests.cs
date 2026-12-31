@@ -71,6 +71,9 @@ public static class MehrereTeamsTests
         // Ein Hang, der die Gruppe an ihrer Stelle erreicht
         Losgetreten? l = null; Bis(k, Um(tag, 20), () => { int f = gr.Feld; if (g.LawinenHang[f] != 0) l = new(new[] { b.Leute.First().Nummer }, g.LawinenHang[f], (Lawinenstufe)2, f, tag, gr.Jetzt.TimeOfDay.TotalHours); return l is not null || !a.AmBerg; });
         Ist.Wahr(l is not null, "sie queren einen Hang"); var vorher = gr.Jetzt; u.Losgetreten!.Invoke(l!); Ist.Gleich(1, x.VonAnderenGetroffen, "die darunter trifft es, die an der Nordwand nicht"); Ist.Wahr(gr.Jetzt > vorher || a.Leute.Any(m => !m.Lebt) || a.Tour.Verlauf.Vorfaelle.Count > 0, "und es hat Folgen");
+        // Was danach erzählt werden kann, steht im Verlauf und bleibt nach dem Laden gleich (LAWINEN L5 Punkt 8)
+        var la = a.Tour.Verlauf.Lawinen.Single(); Ist.Gleich(Lawinenstufe.Gross, la.Was.Stufe, "wie groß sie war"); Ist.Gleich(l!.Hang, la.Was.Hang, "von welchem Hang"); Ist.Gleich(-1, la.Was.Ausgeloest, "keiner von ihnen hat sie ausgelöst"); Ist.Wahr(la.Was.Erfasst.Length > 0 && la.Was.Erfasst.Concat(la.Was.Daneben).Order().SequenceEqual(a.Leute.Select(m => m.Nummer).Order()), "jeder war entweder darin oder daneben");
+        string Text(Kern.Leiten.Tourverlauf v) => System.Text.Json.JsonSerializer.Serialize(v.Lawinen); Ist.Gleich(Text(a.Tour.Verlauf), Text(Kern.Leiten.Tourverlauf.Laden(a.Tour.Verlauf.Speichern())), "nach dem Laden dasselbe");
         u.Losgetreten!.Invoke(l! with { Wer = new[] { a.Leute.First().Nummer } }); Ist.Gleich(1, x.VonAnderenGetroffen, "wer sie selbst löst, ist hier nicht gemeint, den trifft sie schon in der eigenen Rechnung");
     }
 

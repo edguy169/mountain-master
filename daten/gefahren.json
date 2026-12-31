@@ -10,6 +10,8 @@
   "ueber_wand_tot": 0.9,
   "auslauf_grad": [31, 29, 26, 23],
   "_auslauf_grad": "Bleibt liegen, wo die Linie vom Anfang flacher fällt, je Stufe. Dieselben Werte wie beim Bau der Karte (verfahren/gefahren.py ALPHA)",
+  "_aufstellung": "LAWINEN L5, Startwerte: So viele Meter sind sie auseinander, wenn sie zusammen gehen, am Seil und mit Abstand. So oft löst der Erste aus. So weit geht der Schnee über der Bruchstelle und zu jeder Seite mit, je Stufe, 0 heißt der ganze Hang. So oft trifft eine Lawine im Hintergrund auch jeden Begleiter, je Stufe, gemessen an 5.400 nah gewürfelten Lawinen auf sieben Karten (Befehl begleiter). Vorgeschlagen waren 0.3, 0.5 und 0.8 ab mäßig. Ab groß ist es weniger, weil sie dann einzeln gehen",
+  "aufstellung": {"zusammen_m": 5, "am_seil_m": 10, "mit_abstand_m": 50, "erster_loest": 0.6, "bruch_oben_m": [5, 10, 30, 80], "bruch_seite_m": [10, 20, 60, 0], "begleiter": [0.64, 0.52, 0.34, 0.61]},
   "schnee_ab_cm": 1,
   "_schnee_ab_cm": "ANNAHME: Ohne Schnee keine Lawine. Es zählt lockerer Schnee ab 1 cm oder Boden über der Schneegrenze des Monats",
   "mitgerissen": {"leicht": 0.3, "schwer": 0.1, "tot": 0.05},

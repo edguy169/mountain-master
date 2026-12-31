@@ -20,6 +20,8 @@ public sealed partial class Unterwegs
         public Func<Geher, double>? Schlaeft;
         public double? Halt;            // Stunden nach Beginn, zu denen es nicht weiterging
         public int HaltFeld; public double Dazu;
+        /// <summary>Wo der Vorderste gerade ist: das Glied und wie weit darin. Danach steht fest, wo die anderen sind.</summary>
+        public int Glied, Vorn = -1; public double Anteil = .5; public Lawinenhergang? Lawine;
         public readonly List<(double, Einschlag, int)> Puffer = new();
         public readonly int[] Nummern = leute.Select(l => l.Wer.Nummer).ToArray();
         public void Neu(int i, Unfall u) { Unfaelle[i].Add(u); if (u.Folge == Unfallfolge.Tot) Tot[i] = true; if (u.Folge >= Unfallfolge.Schwer || u.InDerSpalte) Liegt[i] = true; }
@@ -58,8 +60,7 @@ public sealed partial class Unterwegs
         double t = 0;
         var stuetzt = Stuetzen(leute, st);
         for (int i = 0; i < leute.Count; i++) t = Math.Max(t, Rechnung.GehStunden(leute[i], st, tag, uhr, wie.Gangart, spur) * (stuetzt?[i] > 0 ? _r.GestuetztZeit : 1));       // beide brauchen doppelt so lang
-        if (wie.Einzeln && leute.Count > 1) t += t * (leute.Count - 1) * st.Glieder.Where(g => _g.LawinenHang[g.Feld] != 0).Sum(g => g.LaengeM) / Math.Max(1, st.LaengeM);
-        return t;
+        return t + AbstandKostet(st, wie.Abstand, leute.Count, t);
     }
 
     /// <summary>
@@ -102,8 +103,8 @@ public sealed partial class Unterwegs
             a.Puffer.Clear();
             Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer, a.Blick);
             Gefahren.Kleine.Einschlaege(f, a.Tag, a.Uhr + ab, h, _klein); if (_klein.Count > 0) { foreach (double t in _klein) a.Puffer.Add((t, G_.Klein, -1)); a.Puffer.Sort((x, y) => x.Item1.CompareTo(y.Item1)); }
-            foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, frei, st, was == G_.Stein ? Gefahren.SteinVon(f, a.Tag, a.Uhr + ab, nach, wen, a.Nummern) : null); if (a.Halt is not null) return; }
-            if (vorn >= 0) Tritt(a, st, wie, f, k, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
+            foreach (var (nach, was, wen) in a.Puffer) { a.Glied = k; a.Anteil = h > 0 ? Math.Clamp(nach / h, 0, 1) : .5; a.Vorn = vorn; Einschlag(a, f, was, wen, ab + nach, wie, frei, st, was == G_.Stein ? Gefahren.SteinVon(f, a.Tag, a.Uhr + ab, nach, wen, a.Nummern) : null); if (a.Halt is not null) return; }
+            if (vorn >= 0) { a.Glied = k; a.Anteil = a.Wurf.Random(); a.Vorn = vorn; Tritt(a, st, wie, f, k, m, ab + h * a.Anteil, vorn, spur?[k] == Spurstand.Gut, ohneSeil); }
             ab += h;
         }
     }
@@ -119,8 +120,8 @@ public sealed partial class Unterwegs
         if (loest > 0)
         {
             // Zusammen ist es eine Querung, einzeln hat jeder seine eigene, und es trifft nur ihn
-            if (!wie.Einzeln) { if (a.Wurf.Random() < loest) { Lawine(a, st, f, Enumerable.Range(0, a.Leute.Count).ToArray(), nach, true); return; } }
-            else for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i] && a.Wurf.Random() < loest) { Lawine(a, st, f, new[] { i }, nach, true); return; }
+            if (wie.Abstand != Abstand.Einzeln) { if (a.Wurf.Random() < loest) { Lawine(a, st, wie, f, null, nach, WirfAusloeser(a, vorn)); return; } }
+            else for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i] && a.Wurf.Random() < loest) { Lawine(a, st, wie, f, new[] { i }, nach, i); return; }
         }
         if (Gefahren.Spalten(f) > 0)
         {
@@ -159,7 +160,7 @@ public sealed partial class Unterwegs
     {
         var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && (wen < 0 || a.Nummern[i] == wen)).ToArray();
         if (da.Length == 0) return;
-        if (was == G_.Lawine) { Lawine(a, st, f, wie.Einzeln && st is not null ? new[] { da[(int)(a.Wurf.Random() * da.Length)] } : da, nach, false); return; }
+        if (was == G_.Lawine) { Lawine(a, st, wie, f, st is null ? da : wie.Abstand == Abstand.Einzeln ? new[] { da[(int)(a.Wurf.Random() * da.Length)] } : null, nach, -1); return; }
         if (was == G_.Klein)
         {
             // Eine kleine Lawine reißt nur mit, wer im Steilen ungesichert ist, und begräbt keinen. Alle anderen erschrecken und haben Schnee im Nacken (LAWINEN L4)
@@ -193,14 +194,22 @@ public sealed partial class Unterwegs
         if (da.Any(i => a.Liegt[i])) a.Stopp(nach, f);
     }
 
-    private void Lawine(Lauf a, Stelle? st, int f, int[] wen, double nach, bool selbst)
+    /// <param name="wen">Wen es erfasst. Ohne Angabe zählt, wo jeder steht (LAWINEN L5).</param>
+    /// <param name="loeser">Wer sie auslöst, -1 wenn sie von oben kommt.</param>
+    private void Lawine(Lauf a, Stelle? st, Vorgehen wie, int f, int[]? wen, double nach, int loeser)
     {
+        bool selbst = loeser >= 0;
         var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + nach);
         uint hang = selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr); LawineAb(hang, f, tag, uhr);
         if (st is not null) { var felder = st.Glieder.Select(g => g.Feld).ToArray(); _welt.Spuren.Loesche(felder); Fixseile.Loesche(felder); }
-        if (selbst && hang != 0) Losgetreten?.Invoke(new Losgetreten(a.Nummern, hang, _letzteStufe, f, tag, uhr));
-        Verschuettet(a, f, wen, nach);
+        var stufe = hang != 0 ? _letzteStufe : Gefahren.Echt(f, tag, uhr).StufeOben;
+        if (selbst && hang != 0) Losgetreten?.Invoke(new Losgetreten(a.Nummern, hang, stufe, f, tag, uhr));
+        if (wen is null) { int vorn = Math.Max(0, a.Vorn), mitte = loeser; if (mitte < 0) { var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i]).ToArray(); mitte = da[(int)(a.Wurf.Random() * da.Length)]; } wen = WirfErfasste(a, st!, a.Glied, a.Anteil, wie, vorn, mitte, stufe, selbst, hang); }
+        Merke(a, st, wie, stufe, hang, f, loeser, wen); Verschuettet(a, f, wen, nach);
     }
+
+    private void Merke(Lauf a, Stelle? st, Vorgehen wie, Lawinenstufe stufe, uint hang, int f, int loeser, int[] wen) =>
+        a.Lawine = new Lawinenhergang(stufe, hang, f, st is null || a.Vorn < 0 ? -1 : a.Nummern[a.Vorn], loeser < 0 ? -1 : a.Nummern[loeser], wen.Select(i => a.Nummern[i]).ToArray(), Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && !wen.Contains(i)).Select(i => a.Nummern[i]).ToArray(), wie.Abstand, st is not null && AmSeil(a.Leute, wie) > 1);
 
     private void Verschuettet(Lauf a, int f, int[] wen, double nach)
     {
@@ -229,9 +238,16 @@ public sealed partial class Unterwegs
     /// <summary>Erfasst eine losgetretene Lawine dieses Feld?</summary>
     public bool Erfasst(Losgetreten l, int feld) => Gefahren.Haenge.Erfasst(l.Hang, feld, l.Stufe);
     /// <summary>Eine Lawine, die andere losgetreten haben, kommt auf sie herunter. Es gelten dieselben Folgen wie bei jeder anderen.</summary>
-    public Ergebnis VonLawineErfasst(IReadOnlyList<Geher> leute, int feld, DateOnly tag, double uhr, Zufall wurf, Func<Geher, double>? schlaeft = null)
+    /// <param name="von">Welche es war. Gehen sie gerade, erfasst sie nur die in ihrer Bahn, deren Mitte über irgendeinem von ihnen liegt (LAWINEN L5 Punkt 6).</param>
+    /// <param name="st">Die Stelle, auf der sie gerade gehen, null, wenn sie irgendwo zusammensitzen.</param>
+    public Ergebnis VonLawineErfasst(IReadOnlyList<Geher> leute, int feld, DateOnly tag, double uhr, Zufall wurf, Func<Geher, double>? schlaeft = null, Losgetreten? von = null, Stelle? st = null, Vorgehen? wie = null, int vorn = 0)
     {
-        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var a = new Lauf(leute, tag, uhr, wurf) { Schlaeft = schlaeft }; Verschuettet(a, feld, Enumerable.Range(0, leute.Count).Where(i => !a.Tot[i]).ToArray(), 0);
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var a = new Lauf(leute, tag, uhr, wurf) { Schlaeft = schlaeft }; var wen = Enumerable.Range(0, leute.Count).Where(i => !a.Tot[i]).ToArray(); wie ??= new Vorgehen();
+        if (von is not null && st is not null && Array.FindIndex(st.Glieder, x => x.Feld == feld) is >= 0 and var glied && wen.Length > 1)
+        {
+            a.Glied = glied; a.Vorn = vorn % leute.Count; int mitte = wen[(int)(wurf.Random() * wen.Length)]; wen = wie.Abstand == Abstand.Einzeln ? new[] { mitte } : WirfErfasste(a, st, glied, .5, wie, a.Vorn, mitte, von.Stufe, false, von.Hang);
+        }
+        if (von is not null) Merke(a, st, wie, von.Stufe, von.Hang, feld, -1, wen); Verschuettet(a, feld, wen, 0);
         return Fertig(a, new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, 0, 0) }, LaengeM = 0, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }, new Vorgehen(), 0, Ausgang.Unfall, null, null, null, 0, Stueckart.Warten);
     }
 
@@ -348,7 +364,7 @@ public sealed partial class Unterwegs
             if (m > 1e-9) l.Add(new Glied(g.Feld, m, g.LaengeM > 0 ? g.Hoehenmeter * m / g.LaengeM : 0));
         }
         if (l.Count == 0) l.Add(st.Glieder[^1] with { LaengeM = 0, Hoehenmeter = 0 });
-        return new Stelle { Nr = st.Nr, Glieder = l.ToArray(), LaengeM = Math.Max(0, e - a), Hoehenmeter = l.Sum(g => g.Hoehenmeter), Wert = st.Wert, Gefahr = st.Gefahr, Ort = bis >= 1 ? st.Ort : -1, Minuten = st.Minuten * (bis - von), Linie = st.Linie, Abseilen = st.Abseilen };
+        return new Stelle { Nr = st.Nr, Glieder = l.ToArray(), LaengeM = Math.Max(0, e - a), Hoehenmeter = l.Sum(g => g.Hoehenmeter), Wert = st.Wert, Gefahr = st.Gefahr, Ort = bis >= 1 ? st.Ort : -1, Minuten = st.Minuten * (bis - von), Linie = st.Linie, Abseilen = st.Abseilen, Davor = st.Davor, Danach = st.Danach };
     }
 
     /// <summary>Dieselbe Stelle, aber nur an diesem Feld. Wer scheitert, ist dort und nicht überall.</summary>
@@ -456,7 +472,7 @@ public sealed partial class Unterwegs
             var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + stunden);
             foreach (var g in st.Glieder) if (Rechnung.AufSchnee(g.Feld, a.Tag, schnee.Stufe(g.Feld))) _welt.Spuren.Tritt(g.Feld, tag, uhr);
         }
-        return new Ergebnis(aus, Hindernis.Keins, stunden, r);
+        return new Ergebnis(aus, Hindernis.Keins, stunden, r) { Lawine = a.Lawine };
 
         // Beim Fixseile legen gehen zwei vorn, die anderen warten und tragen
         bool Traegt(int i) => Enumerable.Range(0, i).Count(j => !plan!.Leute[j].Vorn) >= 1;

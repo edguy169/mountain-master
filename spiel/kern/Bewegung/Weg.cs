@@ -13,6 +13,10 @@ public sealed class Stelle
 {
     /// <summary>Was die ferne Rechnung sich zu dieser Stelle gemerkt hat (WM-E). Sonst leer.</summary>
     internal object? Fern;
+    /// <summary>Die Stellen davor und danach auf diesem Weg, damit man weiß, wo die anderen einer Gruppe stehen (LAWINEN L5).</summary>
+    public Stelle? Davor { get; internal set; }
+    public Stelle? Danach { get; internal set; }
+    internal static void Verbinde(IReadOnlyList<Stelle> s) { for (int i = 1; i < s.Count; i++) { s[i].Davor ??= s[i - 1]; s[i - 1].Danach ??= s[i]; } }
     public required int Nr { get; init; }
     public required Glied[] Glieder { get; init; }
     public required double LaengeM { get; init; }
@@ -82,7 +86,7 @@ public sealed class Weg
             stellen[i] = new Stelle { Pendel = pe, Nr = i, Glieder = glieder.Skip(ab).Take(t.Glieder).ToArray(), LaengeM = t.LaengeM, Hoehenmeter = t.Hoehenmeter, Wert = t.Wert, Gefahr = t.Gefahr, Ort = t.Ort, Minuten = t.Minuten, Abseilen = roh[ab].Abseilen, Linie = linie };
             ab += t.Glieder;
         }
-        Stellen = stellen;
+        Stellen = stellen; Stelle.Verbinde(stellen);
         Etappen = InEtappen(teile, r);
         foreach (var x in glieder) { LaengeM += x.LaengeM; if (x.Hoehenmeter > 0) Aufstieg += x.Hoehenmeter; else Abstieg -= x.Hoehenmeter; }
     }
@@ -131,7 +135,7 @@ public sealed class Weg
             var x = w.Stellen[n - 1 - i]; var g = new Glied[x.Glieder.Length]; for (int k = 0; k < g.Length; k++) g[k] = x.Glieder[^(k + 1)] with { Hoehenmeter = -x.Glieder[^(k + 1)].Hoehenmeter };
             s[i] = new Stelle { Nr = i, Glieder = g, LaengeM = x.LaengeM, Hoehenmeter = -x.Hoehenmeter, Wert = x.Wert, Gefahr = x.Gefahr, Ort = i < n - 1 ? w.Stellen[n - 2 - i].Ort : -1, Minuten = x.Minuten, Linie = x.Linie, Abseilen = abseilen && x.Klettern && x.Pendel is null, Pendel = x.Pendel is { } p ? p with { Zurueck = !p.Zurueck } : null };
         }
-        Stellen = s; Etappen = Array.Empty<Etappe>();
+        Stellen = s; Stelle.Verbinde(s); Etappen = Array.Empty<Etappe>();
     }
 
     /// <summary>Derselbe Weg zurück. Wer vor Stelle i steht, geht hier bei Stelle Anzahl minus i weiter. Etappen hat er keine.</summary>
@@ -182,7 +186,7 @@ public sealed class Weg
 
     private Weg(Weg w, IReadOnlyList<Stelle> stellen)
     {
-        _regeln = w._regeln; _steht = w._steht; Gelaende = w.Gelaende; Route = w.Route; Stellen = stellen; Etappen = Array.Empty<Etappe>(); HatPendel = stellen.Any(s => s.Pendel is not null);
+        _regeln = w._regeln; _steht = w._steht; Gelaende = w.Gelaende; Route = w.Route; Stellen = stellen; Stelle.Verbinde(stellen); Etappen = Array.Empty<Etappe>(); HatPendel = stellen.Any(s => s.Pendel is not null);
         foreach (var s in stellen) { LaengeM += s.LaengeM; foreach (var x in s.Glieder) if (x.Hoehenmeter > 0) Aufstieg += x.Hoehenmeter; else Abstieg -= x.Hoehenmeter; }
     }
 

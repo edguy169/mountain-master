@@ -29,9 +29,13 @@ public sealed partial class Bergtour
     }
 
     /// <summary>Eine Lawine, die andere losgetreten haben, trifft diese Gruppe.</summary>
-    internal void VonAnderenVerschuettet(Berggruppe g, int feld, DateTime wann)
+    /// <param name="von">Welche Lawine es war.</param>
+    /// <param name="gehen">Sind sie gerade auf dem Weg? Dann steht jeder an einem anderen Platz.</param>
+    internal void VonAnderenVerschuettet(Berggruppe g, int feld, DateTime wann, Losgetreten von, bool gehen)
     {
-        var leute = g.Lebende.ToArray(); if (leute.Length == 0) return; var (tag, uhr) = Vorausschau.Zeit(wann); var e = _u.VonLawineErfasst(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, _w); var danach = new List<Action>();
+        var leute = g.Lebende.ToArray(); if (leute.Length == 0) return; var (tag, uhr) = Vorausschau.Zeit(wann); var koerper = leute.Select(l => l.Geher).ToArray(); Stelle? st = null; if (gehen) for (int i = Math.Max(0, g.Stelle - 1); i <= g.Stelle + 1 && i < g.Weg.Stellen.Count && st is null; i++) if (g.Weg.Stellen[i].Glieder.Any(x => x.Feld == feld)) st = g.Weg.Stellen[i];
+        var wie = st is null ? null : new Vorgehen { Seil = st.Klettern ? koerper[0].Zuletzt ?? Seilart.Gesichert : Seilart.Gesichert, AmFixseil = st.Klettern && _u.Fixseile.Liegt(st), Abwaerts = g.Abwaerts, Abstand = st.Klettern ? Abstand.Zusammen : _u.WieWeit(st, leute.Length, tag, uhr, leute.All(l => l.Karte is not null) ? leute.Select(l => l.Karte!).ToArray() : null) };
+        var e = _u.VonLawineErfasst(koerper, feld, tag, uhr, _w, null, von, st, wie, g.Stelle); MerkeLawine(g, e); var danach = new List<Action>();
         for (int i = 0; i < leute.Length; i++) { int vorher = Verletzt(leute[i].Koerper); foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(leute[i].Koerper, x, _w, Meldungen, leute[i].Geher.Ausstattung.Hat(Bewegung.Teil.Helm)); Unfaelle(g, leute[i], e.Stuecke[i].Unfaelle, vorher, danach); }
         if (e.Stunden > 0) Vor(g, e.Stunden); foreach (var d in danach) d(); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not;
     }

@@ -318,7 +318,7 @@ public sealed partial class Unterwegs
     {
         // Was er erkennt, dem weicht er aus. Das zählt vorher genauso wie nachher beim Würfeln, sonst warnt er vor mehr, als kommt (FIX-12)
         double blick = Blickt(leute), augenL = Gefahren.Augen(Gefahrensorte.Lawine, blick), augenE = Gefahren.Augen(Gefahrensorte.Eis, blick), augenS = Gefahren.Augen(Gefahrensorte.Stein, blick);
-        var r = new Bedrohung[leute.Count]; var g = Gefahren.R; double ab = uhr, beginn = Kletternde.Zeit(tag, uhr); var nummern = leute.Select(l => l.Wer.Nummer).ToArray(); int glied = -1, amSeil = AmSeil(leute, wie), helfer = leute.Count - 1;
+        var r = new Bedrohung[leute.Count]; var g = Gefahren.R; double ab = uhr, beginn = Kletternde.Zeit(tag, uhr); var nummern = leute.Select(l => l.Wer.Nummer).ToArray(); int glied = -1, amSeil = AmSeil(leute, wie), helfer = leute.Count - 1, zahl = leute.Count; var form = Reihe(leute, st, wie); double[]? haelt = null, graben = null, dabei = null, dabeiTot = null, loest = null, loestTot = null; string?[]? geraet = null; double lawSchwer = g.Mitgerissen.Schwer / (1 - g.Mitgerissen.Tot);
         bool aus = !wie.AmFixseil && st.Klettern && Art(leute, wie) == Seilart.OhneSeil;      // aus der Wand geworfen
         bool lose = aus || !st.Klettern && amSeil < 2;
         var stein = Treffer.Stein(); double wirft = aus ? stein.Schwer + stein.Leicht * g.SteinLeichtFaellt : 0;
@@ -338,13 +338,26 @@ public sealed partial class Unterwegs
                 for (int i = 0; i < r.Length; i++)
                 {
                     var e = karte is { Alle: false } ? Gefahren.Gesehen(f, tag, t, leute[i], karte.Karte(i), beginn) : alle; e = e with { Lawine = e.Lawine * augenL, LawineLoesen = e.LawineLoesen * augenL, Serac = e.Serac * augenE, Stein = e.Stein * augenS };
-                    // Einzeln trifft eine Lawine von oben nur einen von ihnen, und die anderen können graben
-                    bool einzeln = wie.Einzeln && helfer > 0;
-                    double lawTot = einzeln ? Treffer.LawineTot(wand, helfer, Treffer.Suchgeraet(leute[i], leute.Where((_, j) => j != i), null)) : Treffer.LawineTot(wand, 0, null);
-                    double law = e.Lawine * dt / (einzeln ? leute.Count : 1), lawSchwer = g.Mitgerissen.Schwer / (1 - g.Mitgerissen.Tot), spalte = 0, spalteTot = 0, wechte = 0;
+                    // Eine Lawine erfasst nur, wer in ihrer Bahn steht, und die anderen können graben. Einzeln trifft sie nur einen von ihnen (LAWINEN L5)
+                    double lawSchlimm = 0, lawTot = 0, spalte = 0, spalteTot = 0, wechte = 0; bool oben = e.Lawine > 0, selbst = erst && e.LawineLoesen > 0 && m > 0;
+                    if (oben || selbst)
+                    {
+                        if (haelt is null)
+                        {
+                            haelt = new double[zahl]; geraet = new string?[zahl]; graben = new double[3]; dabei = new double[zahl]; dabeiTot = new double[zahl]; loest = new double[zahl]; loestTot = new double[zahl];
+                            for (int j = 0; j < zahl; j++) { haelt[j] = HaeltInDerLawine(leute[j].Koennen(Faehigkeit.Eis)); if (helfer > 0) geraet[j] = Treffer.Suchgeraet(leute[j], leute.Where((_, o) => o != j), null); }
+                        }
+                        for (int j = 0; j < 3; j++) graben![j] = Treffer.LawineTot(wand, Math.Min(j, helfer), geraet![i]);
+                        void Trifft(double p, bool vonIhnen, double[] er, double[] to)
+                        {
+                            if (wie.Abstand == Abstand.Einzeln && helfer > 0) { double c = vonIhnen ? p : p / zahl; lawTot += c * graben![Math.Min(2, helfer)]; lawSchlimm += c * Math.Min(1, graben![Math.Min(2, helfer)] + (1 - graben![Math.Min(2, helfer)]) * lawSchwer); return; }
+                            InDerLawine(st, glied, zahl, vorn, form, vonIhnen ? e.StufeHier : e.StufeOben, vonIhnen, haelt!, graben!, er, to); lawTot += p * to[i]; lawSchlimm += p * Math.Min(1, to[i] + (er[i] - to[i]) * lawSchwer);
+                        }
+                        if (oben) Trifft(e.Lawine * dt, false, dabei!, dabeiTot!);
+                        if (selbst) Trifft(e.LawineLoesen * m * (wie.Gangart == Gangart.Schnell ? g.SchnellMal : 1), true, loest!, loestTot!);
+                    }
                     if (erst)
                     {
-                        law += e.LawineLoesen * m * (wie.Gangart == Gangart.Schnell ? g.SchnellMal : 1);
                         if (e.Spalte > 0) (spalte, spalteTot) = i == vorn ? (spalten * (sTot + sSchwer), spalten * sTot) : (spalten * (mTot + mSchwer), spalten * mTot);
                         if (e.Wechte > 0)
                         {
@@ -355,9 +368,9 @@ public sealed partial class Unterwegs
                     }
                     double klein = lose && _g.Steil[f] >= g.Klein.ReisstAbGrad ? e.Klein * dt * g.Klein.ReisstMit : 0;       // wer ungesichert im Steilen steht, den reißt auch eine kleine Lawine mit
                     double um = wm.Tot * e.WechteMittel * dt + wg.Tot * e.WechteGross * dt;
-                    r[i] = r[i].Dann(new Bedrohung(0, e.Stein * dt * Math.Max(stein.Tot + stein.Schwer, stein.Tot + wirft), Math.Min(1, law * Math.Min(1, lawTot + (1 - lawTot) * lawSchwer) + klein), e.Serac * dt * (se.Tot + se.Schwer), spalte,
+                    r[i] = r[i].Dann(new Bedrohung(0, e.Stein * dt * Math.Max(stein.Tot + stein.Schwer, stein.Tot + wirft), Math.Min(1, lawSchlimm + klein), e.Serac * dt * (se.Tot + se.Schwer), spalte,
                         Math.Min(1, wechte + (wm.Tot + wm.Schwer) * e.WechteMittel * dt + (wg.Tot + wg.Schwer) * e.WechteGross * dt), 0, e.Blitz * dt * (_r.BlitzTot + (1 - _r.BlitzTot) / 2),
-                        Math.Min(1, e.Stein * dt * (stein.Tot + wirft) + law * lawTot + klein + e.Serac * dt * se.Tot + spalteTot + wechte + um + e.Blitz * dt * _r.BlitzTot)));
+                        Math.Min(1, e.Stein * dt * (stein.Tot + wirft) + lawTot + klein + e.Serac * dt * se.Tot + spalteTot + wechte + um + e.Blitz * dt * _r.BlitzTot)));
                 }
                 t = ende;
                 if (t >= bis - 1e-9) break;
