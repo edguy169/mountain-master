@@ -13247,13 +13247,16 @@
   },
   {
    "nr": 534,
-   "regel": "RETTUNG Punkt 4",
+   "regel": [
+    "P72",
+    "P170"
+   ],
    "wo": "Am Berg",
    "wann": "Er kann noch auf die Beine, und niemand kommt. Er schleppt sich allein hinunter.",
    "auswahl": [],
    "beispiel": "{wer} gets up and starts down alone.",
    "kennung": "berg.schleppt_sich",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [
     "wer"
@@ -13266,13 +13269,16 @@
   },
   {
    "nr": 535,
-   "regel": "RETTUNG Punkt 2",
+   "regel": [
+    "P71",
+    "P170"
+   ],
    "wo": "Am Berg",
    "wann": "Es geht weder hinauf noch zurück, ohne dass sie fast sicher stürzen",
    "auswahl": [],
    "beispiel": "You can't climb the next move, and you can't reverse the last one.",
    "kennung": "berg.sitzt_fest",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [],
    "werte": [],
@@ -13280,13 +13286,15 @@
   },
   {
    "nr": 536,
-   "regel": "RETTUNG Punkt 2",
+   "regel": [
+    "P71"
+   ],
    "wo": "Am Berg",
    "wann": "Ohne Seil in der Wand geht die Kraft zu Ende",
    "auswahl": [],
    "beispiel": "Your calves are shaking. You can't stand here much longer.",
    "kennung": "berg.haelt_kaum_noch",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [
     "wer"
@@ -13299,13 +13307,15 @@
   },
   {
    "nr": 537,
-   "regel": "RETTUNG Punkt 5",
+   "regel": [
+    "P72"
+   ],
    "wo": "Am Berg",
    "wann": "Auf ihr Rufen kommen andere Seilschaften aus der Nähe",
    "auswahl": [],
    "beispiel": "A voice answers your shout. The other rope is already moving.",
    "kennung": "berg.rufen_gehoert",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [],
    "werte": [],
@@ -13313,13 +13323,15 @@
   },
   {
    "nr": 538,
-   "regel": "RETTUNG Punkt 5",
+   "regel": [
+    "P72"
+   ],
    "wo": "Am Berg",
    "wann": "Sie rufen um Hilfe, und niemand ist in Rufweite",
    "auswahl": [],
    "beispiel": "You shout for help. Nobody answers.",
    "kennung": "berg.rufen_ohne_antwort",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [],
    "werte": [],
@@ -13327,13 +13339,15 @@
   },
   {
    "nr": 539,
-   "regel": "RETTUNG Punkt 5",
+   "regel": [
+    "P170"
+   ],
    "wo": "Am Berg",
    "wann": "wer bringt sich in Sicherheit und hilft wen nicht",
    "auswahl": [],
    "beispiel": "{wer} steps back to safe ground.",
    "kennung": "berg.laesst_ihn",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [
     "wer",
@@ -13342,18 +13356,21 @@
    "werte": [],
    "person": [
     "du",
+    "dich",
     "er"
    ]
   },
   {
    "nr": 540,
-   "regel": "RETTUNG Punkt 5",
+   "regel": [
+    "P72"
+   ],
    "wo": "Am Berg",
    "wann": "wer ist zu dem Abgestürzten hinuntergestiegen",
    "auswahl": [],
    "beispiel": "{wer} climbs down to {wen}.",
    "kennung": "berg.bei_ihm",
-   "gruppe": "not",
+   "gruppe": "Not und Rettung",
    "haeufig": false,
    "leute": [
     "wer",
@@ -13362,6 +13379,7 @@
    "werte": [],
    "person": [
     "du",
+    "dich",
     "er"
    ]
   }

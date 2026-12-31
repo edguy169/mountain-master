@@ -3027,7 +3027,11 @@
  },
  "berg.schleppt_sich": {
   "1": {"person": "du", "text": "You get on your feet and start down on your own, a few metres at a time."},
-  "2": {"person": "er", "text": "{wer} gets up and starts down alone, a few metres at a time."}
+  "2": {"person": "du", "text": "Nobody is coming. You start down alone, sitting down after every few steps."},
+  "3": {"person": "du", "text": "You tie up what hurts and begin to work your way down, mostly on your backside."},
+  "4": {"person": "er", "text": "{wer} gets up and starts down alone, a few metres at a time."},
+  "5": {"person": "er", "text": "Nobody is coming, so {wer} starts down alone, resting after every few steps."},
+  "6": {"person": "er", "text": "{wer} begins to crawl and slide down the way you came."}
  },
  "berg.sitzt_fest": {
   "1": "You can't climb the next move, and you can't reverse the last one.",
@@ -3037,24 +3041,41 @@
  "berg.haelt_kaum_noch": {
   "1": {"person": "du", "text": "Your calves are shaking. You can't stand here much longer."},
   "2": {"person": "du", "text": "Your fingers are opening on the hold. You can only stay a few more minutes."},
-  "3": {"person": "er", "text": "{wer}'s legs are shaking. {wer} can't stand there much longer."}
+  "3": {"person": "du", "text": "You shift from one foot to the other, and neither gets any rest now."},
+  "4": {"person": "er", "text": "{wer}'s legs are shaking. {wer} can't stand there much longer."},
+  "5": {"person": "er", "text": "{wer} keeps changing hands on the hold, faster and faster."},
+  "6": {"person": "er", "text": "{wer} calls that the feet are slipping."}
  },
  "berg.rufen_gehoert": {
   "1": "You shout. Someone shouts back, and they start across towards you.",
-  "2": "A voice answers your shout. The other rope is already moving."
+  "2": "A voice answers your shout. The other rope is already moving.",
+  "3": "They have heard you. Two of them drop their packs and come over."
  },
  "berg.rufen_ohne_antwort": {
   "1": "You shout for help. Nobody answers.",
-  "2": "You shout three times and listen. There is no answer."
+  "2": "You shout three times and listen. There is no answer.",
+  "3": "Your shout comes back off the wall, and that is all."
  },
  "berg.laesst_ihn": {
-  "1": {"person": "du", "text": "You step back to safe ground. {wen} is on their own."},
-  "2": {"person": "er", "text": "{wer} steps back to safe ground. {wen} is on their own."},
-  "3": {"person": "dich", "text": "{wer} steps back to safe ground. You are on your own."}
+  "1": {"person": "du", "text": "You step back to safe ground. {wen} is out there alone."},
+  "2": {"person": "du", "text": "You move away from the edge and leave {wen} where {wen} is."},
+  "3": {"person": "du", "text": "You don't go to {wen}. You get yourself off the slope first."},
+  "4": {"person": "dich", "text": "{wer} steps back to safe ground. You are out there alone."},
+  "5": {"person": "dich", "text": "{wer} doesn't come to you."},
+  "6": {"person": "dich", "text": "You see {wer} move away to safe ground."},
+  "7": {"person": "er", "text": "{wer} steps back to safe ground. {wen} is out there alone."},
+  "8": {"person": "er", "text": "{wer} doesn't go to {wen}."},
+  "9": {"person": "er", "text": "{wer} gets off the slope and leaves {wen} where {wen} is."}
  },
  "berg.bei_ihm": {
   "1": {"person": "du", "text": "You climb down to {wen}."},
-  "2": {"person": "er", "text": "{wer} climbs down to {wen}."},
-  "3": {"person": "dich", "text": "{wer} climbs down to you."}
+  "2": {"person": "du", "text": "You let yourself down the rope until you are next to {wen}."},
+  "3": {"person": "du", "text": "It takes a while, then you are standing beside {wen}."},
+  "4": {"person": "dich", "text": "{wer} climbs down to you."},
+  "5": {"person": "dich", "text": "{wer} comes down the rope and is next to you."},
+  "6": {"person": "dich", "text": "After a while {wer} is kneeling beside you."},
+  "7": {"person": "er", "text": "{wer} climbs down to {wen}."},
+  "8": {"person": "er", "text": "{wer} comes down the rope to {wen}."},
+  "9": {"person": "er", "text": "After a while {wer} is with {wen}."}
  }
 }
