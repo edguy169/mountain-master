@@ -17,18 +17,28 @@ def lauf():
         def wetter(d, s):
             while d < 0: d += 365
             if (d, s) not in merk:
-                x = W.schritt(zone, (st + .5) * D['klassen']['hoehenstufe_m'], START + timedelta(days=d), s, next(p for p in ph if p[1] > d + s / 3), W.Zufall(f'{saat}|{zone}|{d}|{s}'))
-                merk[d, s] = (x['grad'], STUFEN.index(x['stufe']), x['regen_mm'], x['schnee_cm'])
+                x = W.schritt(zone, (st + .5) * D['klassen']['hoehenstufe_m'], START + timedelta(days=d), s, next(p for p in ph if p[1] > d + s / 3), W.Zufall(f'{saat}|{zone}|{d}|{s}'), W.schneefall(saat, zone, d, s))
+                merk[d, s] = (x['grad'], STUFEN.index(x['stufe']), x['regen_mm'], x['schnee_cm'], x['nebel'] or x['bewoelkt'])
             return merk[d, s]
+        breite = W.Z[zone]['breite']; hell = {}
+        def sonnig(d):                                       # LAWINEN L3
+            grad, _, regen, neu, grau = wetter(d, 1)
+            if grad <= D['setzen']['sonne_ab_grad'] or regen or neu or grau: return False
+            while d < 0: d += 365
+            t = START + timedelta(days=d)
+            if t not in hell: hell[t] = W.hell(breite, t) is not None
+            return hell[t]
+        sonnenhang = [(D['weich']['ab_uhr'][(12 - i) % 8 if sued and i < 8 else i]) < 16 for i in range(9)]
         cos = [math.cos(math.radians(45 * i - wind - 180)) for i in range(8)] + [0]; wi = D['wind']
         faktor = [1 + ((wi['zur_abgewandten_seite_mal'] - 1) if c > 0 else (1 - wi['zur_windseite_mal'])) * c for c in cos]
         geht = [wi['wandert_je_windtag'] * (1 - c) / 2 for c in cos[:8]] + [0]; lee = [max(0, c) for c in cos]; steil = D['liegen_bleibt_in_steilen_feldern']
         liegt, rutscht, zaehlt = [0.] * 9, [0.] * 9, [0.] * 9; erg = {'schnee': []}
         for d in range(T // D['rueckblick']['block_tage'] * D['rueckblick']['block_tage'] - D['rueckblick']['vorlauf_tage'], T + 3):
+            sonne = sonnig(d); hd = [D['setzen']['sonne_halbwert_tage'] if sonne and i else D['setzen']['halbwert_tage'] for i in sonnenhang]
             wetter_heute = [wetter(d, s) for s in range(3)]; getaut = 0; windtag = False
-            for s, (grad, wst, regen, neu) in enumerate(wetter_heute):
-                h = D['setzen']['halbwert_tage']; hk = D['setzen']['kaelte_halbwert_tage'] if grad < D['setzen']['kaelte_unter_grad'] else h; bei_wind = wst >= wi['ab_windstufe']
-                liegt, rutscht, zaehlt = [x * 2 ** (-1 / 3 / h) for x in liegt], [x * 2 ** (-1 / 3 / h) for x in rutscht], [x * 2 ** (-1 / 3 / hk) for x in zaehlt]
+            for s, (grad, wst, regen, neu, _) in enumerate(wetter_heute):
+                hk = [D['setzen']['kaelte_halbwert_tage']] * 9 if grad < D['setzen']['kaelte_unter_grad'] else hd; bei_wind = wst >= wi['ab_windstufe']
+                liegt, rutscht, zaehlt = [x * 2 ** (-1 / 3 / h) for x, h in zip(liegt, hd)], [x * 2 ** (-1 / 3 / h) for x, h in zip(rutscht, hd)], [x * 2 ** (-1 / 3 / h) for x, h in zip(zaehlt, hk)]
                 if bei_wind and not windtag:
                     a, b = sum(x * g for x, g in zip(liegt, geht)), sum(x * g for x, g in zip(zaehlt, geht)); windtag = True
                     liegt = [x * (1 - g) + a * l / sum(lee) for x, g, l in zip(liegt, geht, lee)]; rutscht = [x * (1 - g) + a * l / sum(lee) * steil for x, g, l in zip(rutscht, geht, lee)]
@@ -56,7 +66,7 @@ def lauf():
                 n = 0; l = []
                 for t in range(1, sp['weg_nach_tagen'] + 1):
                     for d, s, q in ((T + t - 1, 1, .75), (T + t - 1, 2, 1), (T + t, 0, 1), (T + t, 1, .25)):
-                        _, wst, _, neu = wetter(d, s); n += q * max(neu * (faktor[r] if wst >= wi['ab_windstufe'] else 1) * st_, sp['wind_cm_am_tag'][wst] / 3)
+                        _, wst, _, neu, _ = wetter(d, s); n += q * max(neu * (faktor[r] if wst >= wi['ab_windstufe'] else 1) * st_, sp['wind_cm_am_tag'][wst] / 3)
                     if n >= sp['weg_ab_cm'] or t == sp['weg_nach_tagen']: break
                     l.append(round(n * 1e6))
                 erg['spur'].append([len(l), l[-1] if l else 0])

@@ -8,7 +8,7 @@ public enum Phase : byte { Gut, Schlecht, Sturm }
 public enum Windstufe : byte { Windstill, Leicht, Kraeftig, Sturm, Orkan }
 
 /// <summary>Das Wetter von acht Stunden an einem Ort und in einer Höhe. Schritt 0 geht bis 8 Uhr, 1 bis 16 Uhr, 2 bis Mitternacht.</summary>
-public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe Wind, double Gefuehlt, int RegenMm, int SchneeCm, bool Gewitter, bool Nebel, Phase Phase, byte NassVon = 0, byte NassBis = 8)
+public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe Wind, double Gefuehlt, int RegenMm, int SchneeCm, bool Gewitter, bool Nebel, Phase Phase, byte NassVon = 0, byte NassBis = 8, bool Bewoelkt = false)
 {
     /// <summary>Ein Schauer: Es regnet oder schneit nicht die ganzen acht Stunden, nur von <see cref="NassVon"/> bis <see cref="NassBis"/>, gezählt ab Beginn des Schritts (B5).</summary>
     public bool Kurz => NassBis - NassVon < 8;
@@ -26,6 +26,8 @@ public sealed record Wetterzone(string Id, string Lage, double Breite, double[] 
 {
     /// <summary>So viel mehr schneit es hier je Monat, als das grobe Messraster zeigt (EICHEN-D und EICHEN-G, Annapurna nach Putkonen 2004).</summary>
     public double[] SchneeMal { get; init; } = Enumerable.Repeat(1.0, 12).ToArray();
+    /// <summary>Ausgleich, damit im Monat so viel Schnee fällt wie vor den großen Schneefällen (LAWINEN L2).</summary>
+    public double SchneefallMal { get; init; } = 1;
     /// <summary>Für diese Höhe gilt der Niederschlag der Zone, 0 wenn er nicht von der Höhe abhängt (EICHEN-I, werkzeug/wetter_chelsa.py).</summary>
     public double HoeheBezug { get; init; }
     /// <summary>Gemessene Monatswerte am Boden, null wo die übliche Rechnung passt (FIX-W).</summary>
@@ -70,6 +72,8 @@ public sealed class Wetter
         for (int i = 1; i < t.Length; i++) if (h <= t[i].Hoehe) return t[i - 1].Mal + (t[i].Mal - t[i - 1].Mal) * (h - t[i - 1].Hoehe) / (t[i].Hoehe - t[i - 1].Hoehe);
         return t[^1].Mal;
     }
+    // Wenige große Schneefälle statt jeden zweiten Tag ein bisschen (LAWINEN L2): je Stärke der Phase, wie viel fällt und mit welcher Chance es überhaupt schneit
+    private readonly double[] _fallBis; private readonly (double[] Menge, double[] Chance) _fallSchlecht, _fallSturm;
     private readonly double _monsunLeicht, _schauerAnteil, _tropenBis; private readonly int _schauerVon, _schauerBis; private readonly bool[] _sommer = new bool[12];
     private readonly double _nullGrad, _blitzGut, _blitzSchlecht, _nebel, _dunkelGrad;
 
@@ -100,6 +104,8 @@ public sealed class Wetter
         _nassSturm = n.GetProperty("in_der_sturmphase").GetDouble(); _hoehenfaktor = n.GetProperty("hoehenfaktor").EnumerateArray().Select(e => (e[0].GetDouble(), e[1].GetDouble())).ToArray(); _schneeUnter = n.GetProperty("schnee_unter_grad").GetDouble();
         _nassGrund = n.GetProperty("chance_je_schritt").GetProperty("grund").GetDouble(); _nassMal = n.GetProperty("chance_je_schritt").GetProperty("niederschlag").GetDouble();
         _cmNormal = Paar(n.GetProperty("cm_schnee").GetProperty("normal")); _cmSturm = Paar(n.GetProperty("cm_schnee").GetProperty("sturm"));
+        var fall = n.GetProperty("schneefall"); double[] Fall(string art, string was) => fall.GetProperty(art).GetProperty(was).EnumerateArray().Select(e => e.GetDouble()).ToArray();
+        _fallBis = fall.GetProperty("staerke_bis").EnumerateArray().Select(e => e.GetDouble()).ToArray(); _fallSchlecht = (Fall("schlecht", "menge_mal"), Fall("schlecht", "chance_mal")); _fallSturm = (Fall("sturm", "menge_mal"), Fall("sturm", "chance_mal"));
         _monsunLeicht = n.GetProperty("monsun_leicht").GetDouble(); var sch = n.GetProperty("schauer"); _schauerAnteil = sch.GetProperty("anteil").GetDouble(); _tropenBis = sch.GetProperty("tropen_bis_grad").GetDouble(); (_schauerVon, _schauerBis) = (sch.GetProperty("stunden")[0].GetInt32(), sch.GetProperty("stunden")[1].GetInt32()); foreach (var e in sch.GetProperty("sommer_monate").EnumerateArray()) _sommer[e.GetInt32() - 1] = true;
         var g = daten.GetProperty("gewitter");
         _nullGrad = g.GetProperty("null_grad_grenze_mindestens_m").GetDouble(); _blitzGut = g.GetProperty("gut").GetDouble(); _blitzSchlecht = g.GetProperty("schlecht").GetDouble();
@@ -116,6 +122,7 @@ public sealed class Wetter
             {
                 SchneeMal = !p.Value.TryGetProperty("schnee_mal", out var sm) ? Enumerable.Repeat(1.0, 12).ToArray() : sm.ValueKind == JsonValueKind.Array ? sm.EnumerateArray().Select(e => e.GetDouble()).ToArray() : Enumerable.Repeat(sm.GetDouble(), 12).ToArray(),
                 Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null,
+                SchneefallMal = p.Value.TryGetProperty("schneefall_mal", out var sf) ? sf.GetDouble() : 1,
                 HoeheBezug = p.Value.TryGetProperty("hoehe_bezug", out var hb) ? hb.GetDouble() : 0,
                 Monsun = p.Value.TryGetProperty("monsun", out var mo) ? (mo.GetProperty("chance").EnumerateArray().Select(e => e.GetDouble()).ToArray(), mo.GetProperty("menge_mal").EnumerateArray().Select(e => e.GetDouble()).ToArray()) : null
             };
@@ -227,7 +234,12 @@ public sealed class Wetter
     // ---- Das Wetter eines Schritts ----------------------------------------------------------------------------------------------------
 
     /// <summary>Die ersten Würfe eines Schritts. Dieselben acht Stunden werden für viele Höhen gebraucht, den Würfel dafür jedes Mal neu zu füllen, war das Teuerste am Wetter.</summary>
-    private sealed record Wurfsatz(string Zone, int Tag, int Schritt, double A, double B, double C, double D, double E);
+    private sealed record Wurfsatz(string Zone, int Tag, int Schritt, double A, double B, double C, double D, double E)
+    {
+        private double _fall = -1;
+        /// <summary>Ob es in einem Schritt mit Schnee wirklich schneit. Ein eigener Würfel, damit Wind und Temperatur bleiben, wie sie sind, und erst gerechnet, wenn es darauf ankommt.</summary>
+        public double Schneefall(long saat) { double x = Volatile.Read(ref _fall); if (x < 0) Volatile.Write(ref _fall, x = new Zufall($"schneefall|{saat}|{Zone}|{Tag}|{Schritt}").Random()); return x; }
+    }
     private const int Wuerfeplaetze = 1 << 15;
     private readonly Wurfsatz?[] _wuerfe;
     // Alle Kerne einer Welt haben dieselbe Saat und damit dieselben Würfe. Sie stehen nur einmal da, ein fertiger Satz ändert sich nie, deshalb dürfen mehrere zugleich nachsehen und eintragen
@@ -252,7 +264,7 @@ public sealed class Wetter
         int d = TagNr(tag);
         if (d < 0) throw new ArgumentOutOfRangeException(nameof(tag), "vor dem Beginn der Welt");
         var ph = _lagen[z.Lage].An(d + schritt / 3.0);
-        var r = new Wurfreihe(Wuerfe(zone, d, schritt));
+        var wuerfe = Wuerfe(zone, d, schritt); var r = new Wurfreihe(wuerfe);
         int m = tag.Month - 1;
         double km = hoehe / 1000;
         bool gut = ph.Art == Phase.Gut;
@@ -275,10 +287,17 @@ public sealed class Wetter
         }
         else if (leicht) { a = _monsunLeicht * z.SchneeMal[m] * hm; nass = true; }
         if (nass && z.HoeheBezug > 0) a = Math.Max(1, a);                                                              // auch wo es wenig schneit, bleibt ein nasser Tag ein nasser Tag (EICHEN-I)
+        bool bewoelkt = false;
+        if (nass && !gut && !blitz && t < _schneeUnter)
+        {
+            var (mal, chance) = ph.Art == Phase.Sturm ? _fallSturm : _fallSchlecht; int i = 0; while (i < _fallBis.Length && ph.Staerke >= _fallBis[i]) i++;
+            a = a * mal[i] * z.SchneefallMal / chance[i]; if (z.HoeheBezug > 0) a = Math.Max(1, a); bewoelkt = wuerfe.Schneefall(Saat) >= chance[i];
+        }
         bool nebel = !gut && !nass && r.Random() < _nebel;
+        nass &= !bewoelkt;                                                                                             // es bleibt grau, aber es fällt nichts
         int menge = (int)Math.Round(a, MidpointRounding.ToEven);
         int regen = nass && t >= _schneeUnter ? menge : 0; var (von, bis) = leicht || regen > 0 ? Schauer(z, m, ph.Art, blitz || leicht, ref r) : (0, 8);
-        return MitRegie(tag, schritt * 8 + 4, hoehe, new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis));
+        return MitRegie(tag, schritt * 8 + 4, hoehe, new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis, bewoelkt));
     }
 
     /// <summary>

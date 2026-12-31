@@ -39,8 +39,8 @@ def schauer(z,m,art,blitz,leicht,regen,r):
     x=r.random()
     if x>=p:return 0,8
     lo,hi=S['stunden'];y=x/p*(hi-lo+1);d=lo+int(y);v=int((y-int(y))*(9-d));return v,v+d
-def schritt(zone,hoehe,tag,s,ph,r):
-    """Wetter von acht Stunden. s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
+def schritt(zone,hoehe,tag,s,ph,r,schneefall):
+    """Wetter von acht Stunden. schneefall: Zufall nur dafür, ob es wirklich schneit (LAWINEN L2). s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
     z=Z[zone];m=tag.month-1;_,_,art,st,dt=ph;T=W['temperatur'];N=W['niederschlag'];V=W['wind_kmh'];km=hoehe/1000
     g=T['tag_nacht'];am=g['bis_2000_m']+(g['ab_4000_m']-g['bis_2000_m'])*min(1,max(0,(hoehe-2000)/2000));am*=1 if art=='gut' else g['bei_schlechtem_wetter_mal'];am*=z['boden']['tag_nacht_mal'] if 'boden' in z else 1
     t=grundtemperatur(z,hoehe,tag)+dt+(-am,am,0)[s]
@@ -51,16 +51,22 @@ def schritt(zone,hoehe,tag,s,ph,r):
     hm=hoehenfaktor(hoehe)/hoehenfaktor(z['hoehe_bezug']) if z.get('hoehe_bezug') else 1
     a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m])*(mo['menge_mal'][m] if mo else 1)*(lambda f:f[m] if isinstance(f,list) else f)(z.get('schnee_mal',1))*hm if nass else N['monsun_leicht']*hm*(lambda f:f[m] if isinstance(f,list) else f)(z.get('schnee_mal',1)) if leicht else 0
     if (nass or leicht) and z.get('hoehe_bezug'):a=max(1,a)
+    bewoelkt=False
+    if nass and not blitz and t<N['schnee_unter_grad']:                    # wenige große Schneefälle statt jeden zweiten Tag ein bisschen (LAWINEN L2)
+        F=N['schneefall'];i=sum(st>=x for x in F['staerke_bis']);c=F[art]['chance_mal'][i];a=a*F[art]['menge_mal'][i]*z.get('schneefall_mal',1)/c;bewoelkt=schneefall.random()>=c
+        if z.get('hoehe_bezug'):a=max(1,a)
     nass=nass or leicht
     nebel=art!='gut' and not nass and r.random()<W['nebel_chance_bei_schlechtem_wetter_ohne_niederschlag']
+    nass=nass and not bewoelkt
     regen=round(a) if nass and t>=N['schnee_unter_grad'] else 0;von,bis=schauer(z,m,art,blitz,leicht,regen,r) if leicht or regen else (0,8)
-    return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=regen,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art,von=von,bis=bis)
+    return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=regen,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art,von=von,bis=bis,bewoelkt=bewoelkt)
+def schneefall(saat,zone,d,s):return Zufall(f'schneefall|{saat}|{zone}|{d}|{s}')
 def verlauf(zone,hoehe,start,tage,saat=1):
     P=phasen(Z[zone]['grosswetterlage'],saat,start,tage);i=0;R=[]
     for d in range(tage):
         for s in range(3):
             while P[i][1]<=d+s/3:i+=1
-            R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],Zufall(f'{saat}|{zone}|{d}|{s}'))))
+            R.append((start+timedelta(days=d),s,schritt(zone,hoehe,start+timedelta(days=d),s,P[i],Zufall(f'{saat}|{zone}|{d}|{s}'),schneefall(saat,zone,d,s))))
     return R
 def sonne(breite,tag,stunde):
     """Wie hoch die Sonne steht, in Grad (P303). Die Uhr geht nach der Sonne, um 12 steht sie am höchsten."""

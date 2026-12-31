@@ -102,7 +102,8 @@ public static class SchneeTests
             var tag = w.Tag("BERNESE_ALPS", s.Mitte(11), Wetter.Weltbeginn.AddDays(t));
             double[] a = s.Werte(11, t, 0), b = s.Werte(11, t, 24), c = g.Werte(11, t, 24);
             for (int d = 0; d < 8; d++) Ist.Wahr(Math.Abs(b[3 * d] - c[3 * ((8 - d) % 8)]) < 1e-9, "dreht der Wind um, liegt der Schnee auf der anderen Seite");
-            bool trocken = tag.All(x => x.SchneeCm == 0 && x.RegenMm == 0) && tag[1].Grad <= 0 && tag.All(x => x.Grad > -20);
+            bool sonne = tag[1].Grad > -10 && !tag[1].Nebel && !tag[1].Bewoelkt && tag[1].SchneeCm + tag[1].RegenMm == 0;          // mit Sonne setzt er sich schneller, das prüft SonneTests (LAWINEN L3)
+            bool trocken = !sonne && tag.All(x => x.SchneeCm == 0 && x.RegenMm == 0) && tag[1].Grad <= 0 && tag.All(x => x.Grad > -20);
             bool wind = tag.Any(x => x.Wind >= Windstufe.Kraeftig);
             if (trocken && !wind) { gesetzt++; Ist.Wahr(Math.Abs(b[3 * S] - a[3 * S] * Math.Pow(.5, 1 / 1.5)) < 1e-9, "an einem trockenen kalten Tag setzt er sich"); }
             if (trocken && wind && a[3 * W] > 1)
@@ -111,14 +112,14 @@ public static class SchneeTests
                 Ist.Wahr(Math.Abs(b[3 * W] - a[3 * W] * Math.Pow(.5, 1 / 1.5) / 2) < 1e-9, "an einem Windtag geht von der Windseite die Hälfte weg");
                 Ist.Wahr(Math.Abs(b.Where((_, i) => i % 3 == 0).Sum() - a.Where((_, i) => i % 3 == 0).Sum() * Math.Pow(.5, 1 / 1.5)) < 1e-9, "und kommt drüben an, verschwunden ist nichts");
             }
-            if (tag[0].SchneeCm > 0 && tag[0].Wind >= Windstufe.Kraeftig && tag[0].Grad >= -20)
+            if (!sonne && tag[0].SchneeCm > 0 && tag[0].Wind >= Windstufe.Kraeftig && tag[0].Grad >= -20)
             {
                 double Neu(int d) => s.Werte(11, t, 8)[3 * d + 2] - Ohne(d);
                 double Ohne(int d) { var x = Enumerable.Range(0, 9).Select(i => a[3 * i + 2] * Math.Pow(.5, 1 / 4.5)).ToArray(); double weg = x[7] * .5 * (1 + Math.Sqrt(.5)) / 2 + x[6] * .5 + x[5] * .5 * (1 + Math.Sqrt(.5)) / 2 + (x[0] + x[4]) * .25 + (x[1] + x[3]) * .25 * (1 - Math.Sqrt(.5)); return d == O ? x[2] + weg / (1 + Math.Sqrt(2)) : d == W ? x[6] / 2 : x[d] * .75; }
                 Ist.Wahr(Math.Abs(Neu(O) - 1.6 * tag[0].SchneeCm) < 1e-9 && Math.Abs(Neu(W) - .6 * tag[0].SchneeCm) < 1e-9 && Math.Abs(Neu(N) - tag[0].SchneeCm) < 1e-9, "Schnee bei Wind: 1,6-mal, 0,6-mal, quer wie gefallen");
             }
         }
-        Ist.Wahr(gesetzt > 100 && geweht > 20, $"{gesetzt} ruhige und {geweht} windige Tage geprüft");
+        Ist.Wahr(gesetzt > 60 && geweht > 20, $"{gesetzt} ruhige und {geweht} windige Tage geprüft");
     }
 
     [Pruefung]

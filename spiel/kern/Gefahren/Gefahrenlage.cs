@@ -75,13 +75,13 @@ public sealed class Gefahrenlage
         if (maske == 0) return 0;
         var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]), n = BitOperations.PopCount(maske); double p = 0;
         for (int d = 0; d < 8; d++)
-            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); p += (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l); } }
+            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); p += (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l) * schnee.SonneMal(stufe, d); } }
         foreach (uint h in LeereUeber(f))
         {
             // Dieser Hang ist abgegangen und ruhig, bis neuer Schnee kommt. Sein Anteil geht ab, und dazu kommt, was er mit dem Schnee von jetzt noch hergibt
             if (!schnee.Abgegangen(h) || (maske >> Haenge.Richtung(h) & 1) == 0) continue;
             double voll = schnee.Neuschnee(stufe, Haenge.Richtung(h)), jetzt = schnee.Neuschnee(Haenge.Feld(h));
-            p -= Anteil(voll) - Anteil(Math.Min(voll, jetzt));
+            p -= (Anteil(voll) - Anteil(Math.Min(voll, jetzt))) * schnee.SonneMal(stufe, Haenge.Richtung(h));
             double Anteil(double neu) { var l = _welt.Schnee.LawinenstufeBei(neu); return Schnee(f, neu, tag) ? Haenge.Anteil(h, f, l, (double)_g.Lawinen[(int)l][f] / n) * R.VonSelbst(l) : 0; }
         }
         return Math.Max(0, p);
@@ -106,7 +106,7 @@ public sealed class Gefahrenlage
     public uint Hang(int f, DateOnly tag, double uhr)
     {
         var schnee = _v.Schnee(tag, uhr); var (d, h) = Verhaeltnisse.Zeit(tag, uhr);
-        var l = Haenge.Ueber(f).Select(x => (Hang: x, Stufe: _welt.Schnee.LawinenstufeBei(schnee.Neuschnee(Haenge.Feld(x))))).Where(x => Haenge.Trifft(x.Hang, f, x.Stufe)).Select(x => (x.Hang, P: R.VonSelbst(x.Stufe))).ToArray();
+        var l = Haenge.Ueber(f).Select(x => (Hang: x, Stufe: _welt.Schnee.LawinenstufeBei(schnee.Neuschnee(Haenge.Feld(x))))).Where(x => Haenge.Trifft(x.Hang, f, x.Stufe)).Select(x => (x.Hang, P: R.VonSelbst(x.Stufe) * schnee.SonneMal(Haenge.Feld(x.Hang)))).ToArray();
         double u = _woher[((long)_g.WurfNr(f) << 24) + Wetter.TagNr(d) * 24L + (int)h] * l.Sum(x => x.P);
         foreach (var (x, p) in l) if ((u -= p) < 0) return x;
         return l.Length > 0 ? l[^1].Hang : _g.LawinenHang[f];         // wo sich keiner findet, bleibt es offen
@@ -124,7 +124,7 @@ public sealed class Gefahrenlage
     {
         if (_g.LawinenHang[f] == 0) return 0;
         var schnee = _v.Schnee(tag, uhr); double neu = schnee.Neuschnee(f);
-        return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) : 0;
+        return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) * schnee.SonneMal(f) : 0;
     }
 
     private double Stein(int f, Wetterlage w, DateOnly tag, double uhr) => _g.Stein[f] <= 0 ? 0 : _g.Stein[f] * R.SteinKarte * SteinSchmelze(f, w, tag, uhr);
@@ -141,7 +141,7 @@ public sealed class Gefahrenlage
         var s = Sonnenstand(tag, Math.Floor(uhr) + .5 - R.SonneNachlauf); if (s.Hoch <= 0) return w.Grad;
         double el = s.Hoch * Math.PI / 180, ein = Math.Sin(el);
         if (_g.Richtung[f] != 255) { double n = _g.Steil[f] * Math.PI / 180; ein = ein * Math.Cos(n) + Math.Cos(el) * Math.Sin(n) * Math.Cos((s.Von - _g.Richtung[f] * 2.0) * Math.PI / 180); }
-        return w.Grad + R.SonneGrad * Math.Max(0, ein) * (w.Nebel || w.Niederschlag ? R.BewoelktMal : 1);
+        return w.Grad + R.SonneGrad * Math.Max(0, ein) * (w.Nebel || w.Niederschlag || w.Bewoelkt ? R.BewoelktMal : 1);
     }
     /// <summary>Von 0 (nichts taut) bis 1 (es läuft).</summary>
     private double Schmelzanteil(int f, Wetterlage w, DateOnly tag, double uhr) => Math.Clamp(Oberflaeche(f, w, tag, uhr) / R.SchmelzeVoll, 0, 1);
@@ -231,7 +231,7 @@ public sealed class Gefahrenlage
     private bool Hoechstens(int f, Span<double> g)
     {
         double lawine = 0; if (_g.LawinenRichtung[f] != 0) for (int l = 0; l < _g.Lawinen.Length; l++) lawine += (double)_g.Lawinen[l][f] * R.VonSelbst((Lawinenstufe)l);      // die Summe aller Stufen, mehr als jede einzelne
-        (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24 * (R.SchneeFest + R.SchneeDazu), _g.Serac[f] * R.SeracKarte / 24 * (R.EisFest + R.EisDazu), Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
+        (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24 * (R.SchneeFest + R.SchneeDazu) * Math.Max(1, _welt.Schnee.ErsterSonnentagMal), _g.Serac[f] * R.SeracKarte / 24 * (R.EisFest + R.EisDazu), Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
         double alles = 0; for (int i = 0; i < 6; i++) alles += g[i] *= 1 + 1e-9; return alles > 0;
     }
     /// <summary>

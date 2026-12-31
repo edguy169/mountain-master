@@ -250,7 +250,7 @@ public static class Bergmessung
     public static string Setze = "";
     /// <summary>Alle Achttausender-Teams gehen ohne Flaschen (--ohne). Sonst alle mit. Vor etwa 1980 plant der Leiter trotzdem mit, weil es als unmöglich gilt (P195).</summary>
     public static bool OhneSauerstoff;
-    private static Spielkern Haupt()
+    internal static Spielkern Haupt()
     {
         var k = KletterHilfe.Neu(1); if (Setze.Length == 0) return k; var alle = (BindingFlags)(-1);
         foreach (string s in Setze.Split(';')) { int g = s.IndexOf('='); var pfad = s[..g].Split('.'); var ganz = JsonNode.Parse(k.Daten![pfad[0]].GetRawText())!; var n = ganz; foreach (string p in pfad[1..^1]) n = n is JsonArray a ? a[int.Parse(p)]! : n![p] ?? throw new ArgumentException($"{s}: {p} gibt es nicht"); var neu = JsonNode.Parse(s[(g + 1)..]); if (n is JsonArray b) b[int.Parse(pfad[^1])] = neu; else { if (n![pfad[^1]] is null) throw new ArgumentException($"{s}: {pfad[^1]} gibt es nicht"); n[pfad[^1]] = neu; } typeof(Datenbestand).GetMethod("Fuege", alle)!.Invoke(k.Daten, new object[] { pfad[0], JsonDocument.Parse(ganz.ToJsonString()) }); }
