@@ -2,7 +2,7 @@
 
 ## Für den Auftraggeber in einfachen Worten
 
-Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig. Liste 4 (Konzept gegen Spiel) ist fertig, die Liste 5 läuft.
+Stand: Alle fünf Listen sind durchgearbeitet: angezeigte Zahlen, Meldungen, Sätze, Konzept gegen Spiel und Fehlerwege. Was davon nicht geprüft werden konnte, steht bei jeder Liste.
 
 Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Zahlen, die das Spiel selbst ausrechnet. Deutsch und Englisch zeigen dieselben Werte. Gefunden habe ich:
 
@@ -35,16 +35,43 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 27. Beim Planen sieht man nicht, ob der Gipfeltag als Winter zählt.
 28. Eine Regel, die noch nicht beschlossen ist, läuft schon: Wer an einem Tag einmal erschöpft war, verbraucht danach ein Zehntel mehr Kraft.
 29. Drei Notizen im Programm sind veraltet (ohne Folgen für das Spiel).
+30. Ist bei nur einem Abenteuer die Kartenbeschreibung kaputt, startet das ganze Spiel nicht.
+31. Geht im Spiel intern etwas schief, sieht der Spieler nichts. Der Klick tut einfach nichts, oder es steht noch das Alte da.
+32. Ist die Routendatei eines Berges kaputt, fehlt der Berg ohne ein Wort in der Auswahl. Bei Abenteuern geht es genauso.
+33. Ein halber Spielstand wird wie ein heiler geladen. Fehlt darin ein Mensch mit seinen Beschwerden, ist er wieder gesund.
+34. Fehlt eine deutsche Textdatei, erscheinen die Sätze still auf Englisch.
+35. Fehlt in den Spieldaten ein Eintrag, sagt das Spiel nicht welcher. Oft startet es dann gar nicht.
+36. Lassen sich die Einstellungen nicht speichern, sagt das niemand.
+
+**Am dringendsten** sind Nummer 18 (Seile), 30 (Spiel startet nicht), 31 und 32 (Fehler bleiben unsichtbar).
 
 **Noch eine Entscheidung für dich:** Waren die selteneren Gefahren (Nummer 25) Absicht? Mein Vorschlag: Wenn ja, die Zahlen ins Konzept übernehmen, sonst im Spiel zurückstellen.
 
 **Eine Entscheidung für dich:** In der Einstellung Fuß bleiben Gewichte in Kilogramm. Im Konzept stehen dafür nur Fuß und Fahrenheit. Mein Vorschlag: so lassen und ins Konzept schreiben „Gewichte immer in Kilogramm“.
+
+**Eine Entscheidung für dich:** Heute ist im Programm festgelegt, dass innere Fehler nie auf der Seite erscheinen (Nummer 31). Mein Vorschlag: einen kurzen Satz zeigen, „Das ging nicht, der Grund steht im Protokoll“.
 
 ## So stellt man nach
 
 `export MM_KARTEN=<Karten>`, dann `dotnet build -c Release spiel/red5/g/lauf -o /tmp/lauf`. Im Folgenden heißt `lauf` `dotnet /tmp/lauf/lauf.dll`. Aufruf: `lauf <Ordner des Spiels> <Sprache> <Einheiten> <Saat> <Klicks> <tour|expedition|abenteuer|alles> <Ausgabe>`. Der Lauf drückt zufällig Knöpfe und ist bei gleicher Saat gleich.
 
 ## Funde nach Schwere
+
+### F21 · Art 11 · Schwere A · Fixseile altern je Monat statt je Woche
+- **Erlebt:** Seile, die wochenlang am Berg hängen, bleiben viel länger gut als vorgesehen und reißen seltener.
+- **Nachstellen:** `... --filter Fixseil`. Die vorhandene Prüfung `Fixseile_altern_und_reissen` ist rot.
+- **Erwartet:** nach zehn Wochen 0,34. **Bekommen:** 0,08.
+- **Ursache:** `spiel/kern/Bewegung/Fixseile.cs`, `Altere` teilt die Tage durch 30.
+- **Wo noch:** Jede Expedition und Tour mit stehenden Seilen (gleiche Funktion). Verschleiß der gekauften Ausrüstung rechnet in Jahren und stimmt.
+- **Vorschlag:** Durch 7 teilen.
+
+### F30 · Art 26 · Schwere A · Ein kaputtes Abenteuer verhindert den Start
+- **Erlebt:** Das Spiel startet nicht. Das Fenster meldet „Das Spiel konnte nicht starten“ mit einem englischen Fachsatz ohne Dateinamen (Fensterteil nur gelesen, `fenster/Hauptfenster.cs` 109).
+- **Nachstellen:** `dotnet run -c Release --project spiel/red5/g/abent` (nur Kopien in /tmp). Ergebnis in `liste5_abenteuer.tsv`: „Start abgebrochen bei 21 von 21“, je eine kaputte `karte.json`. Ebenso bei `karte.json` = `{}` und bei kaputter `index.json` des Kartenprojekts (`liste5_gezielt.tsv`).
+- **Erwartet:** Dieses eine Abenteuer fehlt mit Meldung, der Rest geht. So sagt es auch der Kommentar in `SpielwerteAbenteuer.cs` 76. **Bekommen:** gar kein Spiel.
+- **Ursache:** `Abenteuer/Abenteuerkarte.cs` 105 bis 116 (`Liste`) liest ohne Auffangen. Das Auffangen in `SpielwerteAbenteuer.cs` 76 kommt zu spät.
+- **Wo noch:** dieselbe Funktion liest auch die `index.json` des Kartenprojekts. Die Bergkarten fangen ihre Fehler selbst (`Daten/DatenLader.cs`).
+- **Vorschlag:** Je Abenteuer auffangen und melden.
 
 ### F1 · Art 10 und 7 · Schwere B · Krank, aber „ausgeruht“
 - **Erlebt:** Ein Mann mit schwerer Lungenentzündung steht als „rested“ in der Liste.
@@ -75,19 +102,6 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Wo noch:** alle Sätze mit `{km}` in `texte/abenteuer.en.json` (in `liste1_teil_b.tsv` als „Fund F4“), auf der Abenteuerseite und im Tagebuch.
 - **Vorschlag:** Entfernungen überall über dieselbe Umrechnung einsetzen.
 
-### F5 · Art 9 · Schwere C · Namen halb deutsch, Höhen im Namen ohne Umrechnung
-- **Nachstellen:** `lauf namen . liste.tsv` mit Zeilen aus Kartenordner, Tabulator, Name (Ergebnis liegt in `spiel/red5/g/namen_englisch.tsv`). Im Spiel zum Beispiel Saat 2, Ansicht am Berg.
-- **Bekommen:** „Lager der Briten 1953 on etwa 18.000 Fuß“, „Biwak on 6800 m on der South Face“. Geprüft 2168 von 2168 Lager- und Hüttennamen: 711 halb übersetzt (erkannt an einem deutschen Wort neben geändertem Text), 276 mit deutschem Wort ganz unverändert (meist nur „Basislager“), 69 mit einer Höhe im Namen.
-- **Ursache:** `Seiten/Spiel` Titel und `Szenen/Erzaehler.cs` 44 übersetzen nur einzelne Wörter.
-- **Wo noch:** Schilder am Berg, Lagernamen in Sätzen und Listen.
-- **Vorschlag:** Die englischen Namen in `daten/namen_am_berg.json` oder in den Karten mitführen. Höhen nicht in den Namen schreiben.
-
-### F6 · Art 9 · Schwere C · Keine Einzahl
-- **Gesehen:** „about 1 hours to the top“ (47 mal), „Fixed rope, 1 rolls“ (17 mal), „0 of 1 camps“ (198 mal), „1 daily rations“ (1 mal).
-- **Stellen:** `seite.grund_gipfeltag`, `seite.grund_gipfeltag_lang`, `seite.spiel_teil_fixseil`, `seite.ablauf_von_lagern`, `seite.spiel_rationen`, in beiden Sprachen.
-- **Wo noch:** `seite.pack_flaschen` (im Spiel nicht mit 1 gesehen).
-- **Vorschlag:** Eine gemeinsame Stelle, die Einzahl und Mehrzahl wählt.
-
 ### F7 · Art 7 und 26 · Schwere B · Expedition: eigene Körpermeldungen werden nie gesagt
 - **Erlebt:** Die eigene Figur wird krank, und der Tag erzählt nur von Lager und Aufträgen.
 - **Nachstellen:** Massenlauf (siehe unten) `massen expedition 0 1`: Zeile `K … 42 Krank … True`, die Sätze von Tag 42 sind nur `lager_erreicht` und `auftrag`.
@@ -102,65 +116,6 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Ursache:** Der Knopf (`SpielwerteExpedition.cs` 114 und 292) ruft `BrichAb`, und `Leiten/ExpeditionMorgen.cs` 233 kennt nur „fertig“ und „kein Ausweg“.
 - **Wo noch:** Der zweite Abbrechen-Knopf (`SpielwerteGrund.cs` 36, keiner kann weiter) passt. War jemand oben, heißt es „fertig“, das passt auch.
 - **Vorschlag:** Den Grund beim Abbrechen mitgeben.
-
-### F8 · Art 26 · Schwere C · Der Satz zum Rückweg erscheint nie
-- **Nachstellen:** `massen tour 15 16`: Szene 4 hat das Geschehnis `berg.rueckweg`, kein Satz dazu, auch nicht im Tagebuch. In den Massenläufen 0 von 135 Touren.
-- **Ursache:** `Szenen/Szenenfolge.cs`, „Am Ende zählt nur noch, wie es ausging“, streicht Sätze zum Weg am Tourende. Dieses Geschehnis gibt es aber nur am Tourende.
-- **Wo noch:** Andere gestrichene Sätze (Weg, Wetter, Gefahr, Seil) kommen sonst vor, nur dieser nie.
-- **Vorschlag:** Diesen Satz von der Streichung ausnehmen.
-
-### F9 · Art 26 · Schwere C · Depot wird nie ausgelöst
-- **Nachstellen:** `grep -rn '"berg.depot"' spiel/kern` findet nur die Anlage (`Entscheiden/Bergereignis.cs` 271). 3 Texte liegen bereit.
-- **Wo noch:** Von 377 Geschehnissen nur dieses.
-
-### F10 · Art 26 · Schwere C · 122 Texte, die nie abgerufen werden
-- **Nachstellen:** `python3 spiel/red5/g/liste2_ohne_abruf.py .` (Liste der Schlüssel). Gesucht: Aufrufe der Zuordnungen in `spiel/kern` (auch Karriere und Seiten) und der Schlüssel als Wort sonst im Programm und in der Oberfläche.
-- **Was fehlt dem Spieler:** vor allem, warum etwas nicht geht. Arbeit im Lager (14, die Auswahl verschwindet einfach), Zug am Berg (Hindernis 10, Alleingehen 6, Seil 3, Ausgang 5, Unfall 8, Spalte 5), Leiten (Absage, Einwand, Heimgehen, Gipfelstart, Versuch, Ziel, Planänderung, Erzählen, unten bleiben, Aufgabe), Haltung der Leute 7, Stand der Gruppe 8, Spielweise 3, Rettungsstufe 5.
-- **Vorschlag:** Je Gruppe entscheiden: zeigen oder streichen. Zuerst die Gründe im Lager.
-
-### F11 · Art 26 · Schwere C · Wahl der Tragtiere ohne Wirkung
-- **Nachstellen:** `lauf . en meter 3 300 expedition aus.tsv`, Packliste zeigt „7 yaks“ mit Pfeilen.
-- **Erwartet:** Im Prototyp gibt es keinen Anmarsch (Konzept Seite 360), also auch keine Wahl dafür. **Bekommen:** eine Wahl, die nur ihre eigene Anzeige ändert.
-- **Ursache:** `SpielwertePacken.cs` 72 bis 88, die gewählte Zahl liest sonst niemand.
-- **Wo noch:** Der Anmarsch selbst ist gebaut und wird nur von Prüfungen gestartet. Das passt zum Konzept.
-
-### F13 · Art 29 · Schwere C · Allein unterwegs, der Satz spricht von anderen
-- **Erlebt:** Wer allein klettert, liest zum Beispiel „Du wartest am Haken, dicht gedrängt, wie an der Bushaltestelle“.
-- **Nachstellen:** `massen tour 72 73 aus.tsv` (Nose, allein, Szene 11, `berg.abseilen_12`). `massen passt 0 0 aus.tsv spiel/red5/g/liste3_passt.tsv` fragt das Programm selbst: alle Zeilen „passt“.
-- **Erwartet:** Der Satz kommt nur mit Begleitung. **Bekommen:** Er kommt auch allein.
-- **Ursache:** Die Fassung hat keine Bedingung zur Zahl der Leute (`spiel/texte/berg.en.json`, `abenteuer.en.json`).
-- **Wo noch:** `gelaende_neu_57` (Seilschwung, „first or last“), `neue_stelle_8` („over your heads“), `wird_hell_7` („everybody is proud“), `wird_steiler_4` („the chatter“), `platz_erreicht_8`, `biwak_11` („You move close together“), `nacht_7` („Somebody snores“), `gipfel_4`, `gipfel_13` („You hug each other“), `andere_waren_hier_3`, `abenteuer.tag_packeis_11`, `abenteuer.kurzer_tag_1`. Auf Deutsch `berg.pendel_1` („Über euch“) und `pendel_daneben_7` („an euch vorbei“, auch wenn man nur zu zweit ist).
-- **Vorschlag:** Diesen Fassungen die Bedingung „gruppe“ oder „allein“ geben, wie bei den anderen.
-
-### F14 · Art 29 · Schwere C · Zu zweit, aber „you all say“
-- **Nachstellen:** `massen passt ...` wie oben, Zeile `abenteuer.kurzer_tag_21` mit zwei Leuten.
-- **Erwartet:** erst ab drei. **Bekommen:** auch zu zweit. In den Läufen 4 mal.
-- **Wo noch:** Alle Sätze mit „all of you“ und „everybody“ gesucht. Sonst nur unklare Fälle (siehe Liste).
-
-### F15 · Art 29 · Schwere C · „Du wachst auf“ mitten im Klettern
-- **Nachstellen:** `massen tour 517 518 aus.tsv`, Szene 6, `berg.wetter_besser_8` um 9.54 Uhr, nach Stunden in der Wand.
-- **Erwartet:** nur nach einer Nacht. **Bekommen:** jeder helle Morgen.
-- **Wo noch:** `berg.wetter_kippt_2` sagt „heute Morgen war das noch nicht da“ und darf schon am Morgen kommen (mit `passt` geprüft).
-
-### F16 · Art 3 und 29 · Schwere C · Schlitten, obwohl alles getragen wird
-- **Erlebt:** Man wählt beim Proviant „tragen“ und liest trotzdem vom Schlitten.
-- **Nachstellen:** `G_GETRAGEN=1 massen abenteuer 0 60 aus.tsv`, Südpol, Tag 8: „The sled is a dog that does not want to come along.“
-- **Wo noch:** `abenteuer.tag_eis_3` und `_6`, `tag_packeis_1` und `_6`, `tier_15`. In 260 Läufen ohne Schlitten alle fünf gesehen.
-- **Ursache:** Es gibt keine Bedingung „mit Schlitten“, obwohl das Abenteuer das weiß (`Abenteuer/Abenteuer.cs` 43).
-- **Vorschlag:** Bedingung einführen oder die Sätze ohne Schlitten schreiben.
-
-### F17 · Art 21 und 29 · Schwere C · „Die drei netten Männer von gestern Abend“, die es nicht gab
-- **Nachstellen:** `massen abenteuer 0 400 aus.tsv`, Lauf 272, Tag 109, `abenteuer.ueberfall_8`.
-- **Erwartet:** nur, wenn man die drei am Vortag getroffen hat. **Bekommen:** in 24 von 24 Fällen gab es am Vortag keine solche Begegnung.
-- **Wo noch:** Keine zweite Rückbeziehung auf ein bestimmtes früheres Treffen gefunden.
-
-### F21 · Art 11 · Schwere A · Fixseile altern je Monat statt je Woche
-- **Erlebt:** Seile, die wochenlang am Berg hängen, bleiben viel länger gut als vorgesehen und reißen seltener.
-- **Nachstellen:** `... --filter Fixseil`. Die vorhandene Prüfung `Fixseile_altern_und_reissen` ist rot.
-- **Erwartet:** nach zehn Wochen 0,34. **Bekommen:** 0,08.
-- **Ursache:** `spiel/kern/Bewegung/Fixseile.cs`, `Altere` teilt die Tage durch 30.
-- **Wo noch:** Jede Expedition und Tour mit stehenden Seilen (gleiche Funktion). Verschleiß der gekauften Ausrüstung rechnet in Jahren und stimmt.
-- **Vorschlag:** Durch 7 teilen.
 
 ### F18 · Art 26 und 32 · Schwere B · Alpinstil ohne Hochträger
 - **Erlebt:** Beim Stil „Alpinstil“ kann man keine Hochträger mitnehmen.
@@ -225,6 +180,86 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Wo noch:** Gesucht nach „Vorschlag“ und „aus“ in den Notizen: keine zweite Stelle. Der Merker wirkt auch auf die Lungenentzündung, das steht so im Konzept.
 - **Vorschlag:** Zeile ausschalten, oder die Regel beschließen und ins Konzept schreiben.
 
+### F31 · Art 7 · Schwere B · Innere Fehler sieht der Spieler nie
+- **Erlebt:** Ein Klick tut nichts, oder die Seite zeigt noch das Alte. Beispiel: Ist beim Abenteuer in der Gobi die Route leer, bleibt beim Weiterblättern „Across the Ténéré“ stehen, gewählt ist schon die Gobi. „Weiter“ geht durch, „Los“ tut nichts.
+- **Nachstellen:** `dotnet run -c Release --project spiel/red5/g/abent`, Abschnitte „route.json leer“ und „gelaende.mma fehlt“.
+- **Erwartet:** ein Satz, dass etwas nicht ging. **Bekommen:** Antwort nur an `bruecke/fehler`, das schreibt `oberflaeche/bruecke.js` 36 in die Konsole. Ins Protokoll kommt es (`fenster/Hauptfenster.cs`, nur gelesen).
+- **Ursache:** so festgelegt („nie auf die Seite“), dazu wechselt der Kern die Wahl, bevor feststeht, dass die neue Seite gelingt.
+- **Wo noch:** jede Meldung „Im Kern ist etwas schiefgegangen“: fehlende Dateneinträge (117 von 585 Fällen erst beim Spielen), beschädigte Datendateien, Spielstände aus F33.
+- **Vorschlag:** Kurzer Satz auf der Seite, und die alte Wahl behalten, wenn die neue scheitert.
+
+### F32 · Art 5 · Schwere B · Berg oder Abenteuer verschwindet still
+- **Erlebt:** Der Berg steht nicht mehr in der Auswahl. Kein Wort dazu.
+- **Nachstellen:** `liste5_gezielt.tsv`, Zeilen „Berg in der Tourauswahl“: heil 81 Routen am El Capitan, bei kaputter, leerer oder fehlender `routen.json` 0, „Start: keine Meldung“.
+- **Erwartet:** Meldung beim Start oder im Protokoll. **Bekommen:** nichts.
+- **Ursache:** `Seiten/Spiel/Reiseziele.cs` (`Lies`) gibt `Massiv.LiesNurRouten` einen Bericht, der gleich weggeworfen wird (`new LadeBericht()`), und lässt Ordner ohne Datei aus.
+- **Wo noch:** Abenteuer mit `karte.json` ohne `laenge_km` fehlt ebenso still (`SpielwerteAbenteuer.cs` 76, ausgelöst). Fehlende Routendatei eines Abenteuers nur gelesen. Fehlt `massiv.json`, greift dieselbe Auslassung (nur gelesen).
+- **Vorschlag:** Den Bericht in die Startmeldungen übernehmen.
+
+### F5 · Art 9 · Schwere C · Namen halb deutsch, Höhen im Namen ohne Umrechnung
+- **Nachstellen:** `lauf namen . liste.tsv` mit Zeilen aus Kartenordner, Tabulator, Name (Ergebnis liegt in `spiel/red5/g/namen_englisch.tsv`). Im Spiel zum Beispiel Saat 2, Ansicht am Berg.
+- **Bekommen:** „Lager der Briten 1953 on etwa 18.000 Fuß“, „Biwak on 6800 m on der South Face“. Geprüft 2168 von 2168 Lager- und Hüttennamen: 711 halb übersetzt (erkannt an einem deutschen Wort neben geändertem Text), 276 mit deutschem Wort ganz unverändert (meist nur „Basislager“), 69 mit einer Höhe im Namen.
+- **Ursache:** `Seiten/Spiel` Titel und `Szenen/Erzaehler.cs` 44 übersetzen nur einzelne Wörter.
+- **Wo noch:** Schilder am Berg, Lagernamen in Sätzen und Listen.
+- **Vorschlag:** Die englischen Namen in `daten/namen_am_berg.json` oder in den Karten mitführen. Höhen nicht in den Namen schreiben.
+
+### F6 · Art 9 · Schwere C · Keine Einzahl
+- **Gesehen:** „about 1 hours to the top“ (47 mal), „Fixed rope, 1 rolls“ (17 mal), „0 of 1 camps“ (198 mal), „1 daily rations“ (1 mal).
+- **Stellen:** `seite.grund_gipfeltag`, `seite.grund_gipfeltag_lang`, `seite.spiel_teil_fixseil`, `seite.ablauf_von_lagern`, `seite.spiel_rationen`, in beiden Sprachen.
+- **Wo noch:** `seite.pack_flaschen` (im Spiel nicht mit 1 gesehen).
+- **Vorschlag:** Eine gemeinsame Stelle, die Einzahl und Mehrzahl wählt.
+
+### F8 · Art 26 · Schwere C · Der Satz zum Rückweg erscheint nie
+- **Nachstellen:** `massen tour 15 16`: Szene 4 hat das Geschehnis `berg.rueckweg`, kein Satz dazu, auch nicht im Tagebuch. In den Massenläufen 0 von 135 Touren.
+- **Ursache:** `Szenen/Szenenfolge.cs`, „Am Ende zählt nur noch, wie es ausging“, streicht Sätze zum Weg am Tourende. Dieses Geschehnis gibt es aber nur am Tourende.
+- **Wo noch:** Andere gestrichene Sätze (Weg, Wetter, Gefahr, Seil) kommen sonst vor, nur dieser nie.
+- **Vorschlag:** Diesen Satz von der Streichung ausnehmen.
+
+### F9 · Art 26 · Schwere C · Depot wird nie ausgelöst
+- **Nachstellen:** `grep -rn '"berg.depot"' spiel/kern` findet nur die Anlage (`Entscheiden/Bergereignis.cs` 271). 3 Texte liegen bereit.
+- **Wo noch:** Von 377 Geschehnissen nur dieses.
+
+### F10 · Art 26 · Schwere C · 122 Texte, die nie abgerufen werden
+- **Nachstellen:** `python3 spiel/red5/g/liste2_ohne_abruf.py .` (Liste der Schlüssel). Gesucht: Aufrufe der Zuordnungen in `spiel/kern` (auch Karriere und Seiten) und der Schlüssel als Wort sonst im Programm und in der Oberfläche.
+- **Was fehlt dem Spieler:** vor allem, warum etwas nicht geht. Arbeit im Lager (14, die Auswahl verschwindet einfach), Zug am Berg (Hindernis 10, Alleingehen 6, Seil 3, Ausgang 5, Unfall 8, Spalte 5), Leiten (Absage, Einwand, Heimgehen, Gipfelstart, Versuch, Ziel, Planänderung, Erzählen, unten bleiben, Aufgabe), Haltung der Leute 7, Stand der Gruppe 8, Spielweise 3, Rettungsstufe 5.
+- **Vorschlag:** Je Gruppe entscheiden: zeigen oder streichen. Zuerst die Gründe im Lager.
+
+### F11 · Art 26 · Schwere C · Wahl der Tragtiere ohne Wirkung
+- **Nachstellen:** `lauf . en meter 3 300 expedition aus.tsv`, Packliste zeigt „7 yaks“ mit Pfeilen.
+- **Erwartet:** Im Prototyp gibt es keinen Anmarsch (Konzept Seite 360), also auch keine Wahl dafür. **Bekommen:** eine Wahl, die nur ihre eigene Anzeige ändert.
+- **Ursache:** `SpielwertePacken.cs` 72 bis 88, die gewählte Zahl liest sonst niemand.
+- **Wo noch:** Der Anmarsch selbst ist gebaut und wird nur von Prüfungen gestartet. Das passt zum Konzept.
+
+### F13 · Art 29 · Schwere C · Allein unterwegs, der Satz spricht von anderen
+- **Erlebt:** Wer allein klettert, liest zum Beispiel „Du wartest am Haken, dicht gedrängt, wie an der Bushaltestelle“.
+- **Nachstellen:** `massen tour 72 73 aus.tsv` (Nose, allein, Szene 11, `berg.abseilen_12`). `massen passt 0 0 aus.tsv spiel/red5/g/liste3_passt.tsv` fragt das Programm selbst: alle Zeilen „passt“.
+- **Erwartet:** Der Satz kommt nur mit Begleitung. **Bekommen:** Er kommt auch allein.
+- **Ursache:** Die Fassung hat keine Bedingung zur Zahl der Leute (`spiel/texte/berg.en.json`, `abenteuer.en.json`).
+- **Wo noch:** `gelaende_neu_57` (Seilschwung, „first or last“), `neue_stelle_8` („over your heads“), `wird_hell_7` („everybody is proud“), `wird_steiler_4` („the chatter“), `platz_erreicht_8`, `biwak_11` („You move close together“), `nacht_7` („Somebody snores“), `gipfel_4`, `gipfel_13` („You hug each other“), `andere_waren_hier_3`, `abenteuer.tag_packeis_11`, `abenteuer.kurzer_tag_1`. Auf Deutsch `berg.pendel_1` („Über euch“) und `pendel_daneben_7` („an euch vorbei“, auch wenn man nur zu zweit ist).
+- **Vorschlag:** Diesen Fassungen die Bedingung „gruppe“ oder „allein“ geben, wie bei den anderen.
+
+### F14 · Art 29 · Schwere C · Zu zweit, aber „you all say“
+- **Nachstellen:** `massen passt ...` wie oben, Zeile `abenteuer.kurzer_tag_21` mit zwei Leuten.
+- **Erwartet:** erst ab drei. **Bekommen:** auch zu zweit. In den Läufen 4 mal.
+- **Wo noch:** Alle Sätze mit „all of you“ und „everybody“ gesucht. Sonst nur unklare Fälle (siehe Liste).
+
+### F15 · Art 29 · Schwere C · „Du wachst auf“ mitten im Klettern
+- **Nachstellen:** `massen tour 517 518 aus.tsv`, Szene 6, `berg.wetter_besser_8` um 9.54 Uhr, nach Stunden in der Wand.
+- **Erwartet:** nur nach einer Nacht. **Bekommen:** jeder helle Morgen.
+- **Wo noch:** `berg.wetter_kippt_2` sagt „heute Morgen war das noch nicht da“ und darf schon am Morgen kommen (mit `passt` geprüft).
+
+### F16 · Art 3 und 29 · Schwere C · Schlitten, obwohl alles getragen wird
+- **Erlebt:** Man wählt beim Proviant „tragen“ und liest trotzdem vom Schlitten.
+- **Nachstellen:** `G_GETRAGEN=1 massen abenteuer 0 60 aus.tsv`, Südpol, Tag 8: „The sled is a dog that does not want to come along.“
+- **Wo noch:** `abenteuer.tag_eis_3` und `_6`, `tag_packeis_1` und `_6`, `tier_15`. In 260 Läufen ohne Schlitten alle fünf gesehen.
+- **Ursache:** Es gibt keine Bedingung „mit Schlitten“, obwohl das Abenteuer das weiß (`Abenteuer/Abenteuer.cs` 43).
+- **Vorschlag:** Bedingung einführen oder die Sätze ohne Schlitten schreiben.
+
+### F17 · Art 21 und 29 · Schwere C · „Die drei netten Männer von gestern Abend“, die es nicht gab
+- **Nachstellen:** `massen abenteuer 0 400 aus.tsv`, Lauf 272, Tag 109, `abenteuer.ueberfall_8`.
+- **Erwartet:** nur, wenn man die drei am Vortag getroffen hat. **Bekommen:** in 24 von 24 Fällen gab es am Vortag keine solche Begegnung.
+- **Wo noch:** Keine zweite Rückbeziehung auf ein bestimmtes früheres Treffen gefunden.
+
 ### F22 · Art 21 · Schwere C · „Fixseile ausgebessert“, obwohl nichts kaputt war
 - **Erlebt:** Nach jeder Kontrolle heißt es, die Seile seien ausgebessert.
 - **Nachstellen:** `massen expedition`: Von 465 Tagen mit dem Satz hatten 363 weder altes noch weggerissenes Seil.
@@ -255,6 +290,37 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Wo noch:** siehe Liste 4, zweiter Teil.
 - **Vorschlag:** Notizen streichen, leere Liste bei (a) entfernen.
 
+### F33 · Art 5 · Schwere C · Halber Spielstand gilt als heil
+- **Erlebt:** Laden klappt ohne Meldung, danach ist der Stand ein anderer oder jeder Klick tut nichts.
+- **Nachstellen:** `dotnet run -c Release --project spiel/red5/g/fehler -- aus.tsv`, Zeilen „geladen … anders“.
+- **Erwartet:** „Spielstand ist kaputt“. **Bekommen:** in 26 Fällen geladen und anders: Körper einer Person fehlt (17, sie ist dann frisch und gesund), Teil `stand` fehlt oder ist leer (6), `werte.tour` fehlt (3). Bei Tour und Expedition kommt danach bei `stand` und `werte.tour` beim Weiterspielen ein innerer Fehler (6).
+- **Ursache:** `Koerper/SpielkernKoerper.cs` und die anderen Ladestellen legen Fehlendes neu an.
+- **Wo noch:** 77 weitere fehlende Angaben werden auch geschluckt, der Stand war in der geprüften Lage danach gleich. Die Kennung der Tour (3) ist ohne Belang.
+- **Vorschlag:** Fehlen Körper, `stand` oder `werte.tour`, als kaputt melden.
+
+### F34 · Art 5 · Schwere C · Fehlende oder leere Textdateien bleiben still
+- **Nachstellen:** `liste5_daten.tsv` (`dotnet run -c Release --project spiel/red5/g/daten -- aus.tsv`).
+- **Erlebt:** Ohne `berg.de.json` oder `gegenden.de.json` erscheinen die Sätze auf Englisch. Keine Meldung, kein Eintrag.
+- **Erwartet:** Eintrag im Protokoll. **Bekommen:** „KEINE Meldung beim Start“ bei fehlender Datei (`berg.de`, `gegenden.de`, `gegenden.en`) und bei leerem Inhalt (`de`, `berg.de`, `berg.en`, `abenteuer.en`, `gegenden.de`).
+- **Ursache:** `Texte.cs` nimmt still die andere Sprache.
+- **Wo noch:** die Textdateien der Karriere (nicht Teil des Auftrags). Kaputte deutsche Dateien stehen nur als Hinweis im Protokoll, das ist genug.
+- **Vorschlag:** Beim Start melden, wenn eine erwartete Datei fehlt oder leer ist.
+
+### F35 · Art 21 · Schwere C · Fehlt ein Eintrag, nennt das Spiel ihn nicht
+- **Nachstellen:** `dotnet run -c Release --project spiel/red5/g/schluessel -- aus_0.tsv 0 2` und `… 1 2` (nur Kopien in /tmp).
+- **Erlebt:** „The given key was not present in the dictionary“, ohne Datei und ohne Namen.
+- **Bekommen:** 585 Einträge einzeln weggelassen: 310 Mal bricht der Start ab (0 Mal mit Datei oder Name), 117 Mal Fehler erst beim Spielen, 158 Mal nichts, **0 Mal** eine Startmeldung. Leerer Inhalt einer ganzen Datei: 32 Abbrüche beim Start.
+- **Ursache:** Die Datendateien werden mit `GetProperty` gelesen, ein fehlender Eintrag wird nicht mit Datei und Name abgefangen.
+- **Wo noch:** Daten der Karriere und `routen.json` nicht einzeln geprüft.
+- **Vorschlag:** Eine Stelle, die beim Fehlschlag Datei und Eintrag nennt.
+
+### F36 · Art 7 · Schwere C · Einstellungen nicht gespeichert, niemand erfährt es
+- **Nachstellen:** `liste5_gezielt.tsv`, Zeile „im Menü gewechselt“: Die Einstellung wirkt, die Datei ist nicht schreibbar, „Meldung auf der Seite ''“, Protokoll leer.
+- **Erwartet:** Satz oder Protokoll. **Bekommen:** nichts, beim nächsten Start gilt das Alte.
+- **Ursache:** `Seiten/Drueber.cs` 95 beachtet das Ergebnis von `Speichere()` nicht.
+- **Wo noch:** Beim Beenden ohne laufende Tour wird das Ergebnis des Speicherns auch nicht beachtet (`SpielkernSeiten.cs` 188, nur gelesen).
+- **Vorschlag:** Denselben Satz zeigen wie beim Spielstand.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 (Art 26):** Der blasse Punkt „zuletzt gesehen um …“ am Berg kann nie erscheinen. Die einzige Stelle, die andere Leute anlegt (`SpielwerteTour.cs` 167), gibt nie einen Zeitpunkt mit. Nur gelesen.
@@ -267,6 +333,9 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - V12: 88 Sätze setzen etwas voraus, das ihre Bedingung nicht verlangt, ich habe sie aber nicht in der falschen Lage gesehen oder konnte es aus dem Lauf nicht ablesen. 33 setzen einen Gegenstand oder eine Vorgeschichte voraus (Zelt, Seil, Stange, Kocher, Hängematte, Gewehr), 22 eine Tageszeit oder Dauer, 17 einen Ort („in der Wand“, „in der Rinne“), 8 ein Wetter, 6 Begleitung, 2 Sonstiges. Alle mit Grund in `red5/g/liste3.tsv`.
 
 - V13 (Art 11): `Leiten/Marsch.cs` 229 nimmt für die Nahrungssuche auf dem Anmarsch immer Dezember bis Februar als Winter, auch auf der Südhalbkugel. `SpielkernNotfall.cs` 49 und `AbenteuerTag.cs` 211 beachten den Süden. Nicht nachgestellt, weil es im Prototyp keinen Anmarsch zum Anklicken gibt.
+- **V14** Sind alle Namen vergeben, tut „neu würfeln“ nichts und sagt nichts (`Kletterer/NeuerKletterer.cs` 213). Nur mit künstlich winzigen Namenslisten erreicht.
+- **V15** Bei unlesbarem Spielstand sagt der Start nichts, und eine neue Tour könnte ihn ohne Frage überschreiben (`SpielkernSeiten.cs` 43, nur gelesen).
+- **V16** 55 Einträge der Spieldaten liest das Programm unter diesem Namen nirgends (`liste5_schluessel_still.tsv`). Ob dahinter Regeln fehlen, ist nicht geprüft.
 
 ## Liste 1: Anzeigen
 
@@ -304,6 +373,44 @@ Geprüft 3022 von 3022 (Berg 2311, Abenteuer 572, Szenentexte 139), jeden einzel
 „Stimmt“ heißt bei den meisten Zeilen: Die Zahl im Konzept steht so in den Spieldaten. Ob das Programm jeden dieser Werte auch benutzt, habe ich nur an einem Teil nachgestellt (Gefahren, Wetter, Sauerstoff, Gefühlte Kälte, Seile, Erschöpfung). F18 bis F26 zeigen, dass „steht in den Daten“ allein nicht reicht.
 
 **Kommentare:** 297 Notizen im Programm sagen, was gilt oder noch fehlt (`red5/g/liste4_kommentare.tsv`, gesucht nach den Wörtern in `red5/g/kommentare.py`). Gegen das Verhalten geprüft habe ich die, die etwas als ausgeschaltet, leer oder noch nicht gebaut bezeichnen (F28, F29). Bei 12 Notizen mit festen Regeln habe ich nur den Programmtext daneben gelesen, er passt. **Die übrigen sind nicht nachgestellt.**
+
+## Liste 5: Fehlerwege
+Liste der Stellen aus dem Programm: `g/fehlerstellen.py`. Ergebnis je Stelle: `g/liste5_stellen.tsv`.
+
+**Auffangstellen: geprüft 61 von 69.** stimmt 56, Fund 3 (F31, F32, F36), Verdacht 10 (davon 8 nicht ausgelöst: das Windows-Fenster läuft hier nicht). Dass eine Stelle wirklich lief, ist mit Zählmarken in einer Kopie gemessen (`g/fang.py`), für die Oberfläche im Browser (`g/liste5_js.py`).
+
+**Ersatzstellen (etwas Fehlendes wird ersetzt): nicht einzeln geprüft, 0 von 1031 Zeilen.** Das sind vor allem `??` und Nachschlagen in Listen, meist gewöhnlicher Ablauf. Stattdessen wurde das Fehlende von außen erzeugt:
+
+| Was beschädigt | Fälle | Ergebnis |
+|---|---|---|
+| Spielstand, Feld für Feld (Tour, Expedition, Abenteuer) | 535 | 429 gemeldet, 106 geladen (F33), 0 Abstürze, 0 Mal der laufende Stand verändert |
+| Jede Datei in `daten` und `texte`: weg, kaputt, leer | 414 | F34, F35 |
+| Jeder Eintrag der oberen Ebene in 67 Datendateien | 585 | F35, V16 |
+| Kartendateien, gesperrte Dateien, Einstellungen, Server | `liste5_gezielt.tsv` | F32, F36 |
+| Ein Abenteuer unter 21 | 21 | F30, F31 |
+
+**Entscheidung mit Vorschlag:** Die 1031 Ersatzzeilen einzeln zu prüfen wäre ein eigener Auftrag (mitzählen, welche in ganzen Spielen greifen). Vorschlag: dafür einen eigenen Prüfer ansetzen.
+
+## Je Fehlerart
+| Art | Funde | Was versucht wurde |
+|---|---|---|
+| 3 Übergang nur halb | F16, F19, F23, F29 | beim Lesen der Listen 3 und 4; die Übergänge selbst nicht als eigene Liste |
+| 5 Stilles Ausweichen | F32, F33, F34 | 61 Auffangstellen, 1555 Beschädigungen (Stand, Dateien, Einträge); 1031 Ersatzzeilen nicht einzeln |
+| 7 Keine Rückmeldung | F1, F7, F31, F36 | 377 Geschehnisse, 1928 Texte, 69 Auffangstellen |
+| 9 Anzeige passt nicht zur Rechnung | F3, F4, F5, F6, F25 | 250 Anzeigestellen, 244 Texte mit Zahl |
+| 10 Falscher Ersatzwert | F1, F2, F12 | wie bei 9 |
+| 11 Falscher Zeitraum | F21 | Liste 4, dazu 18 Dauern gegen den Kalender |
+| 12 Läuft, ist aber Unsinn | keine eigenen | 3022 Sätze einzeln gelesen; ganze Spiele nicht wie ein Tourenbuch gelesen, also **nicht geprüft** |
+| 16 Prüfung nach der Zusage | keine | **nicht geprüft**, keine Liste aller Zusagen gebildet |
+| 17 Falsche Reihenfolge | keine, ein Verdacht bei F3 | nur nebenbei, also **nicht geprüft** |
+| 19 Versteckt eingeschaltet | F28 | 297 Notizen im Programm, davon die zu „aus“ und „fehlt noch“ |
+| 20 Beschriftung falsch herum | F20 | Schalter nicht einzeln betätigt, also nur teilweise |
+| 21 Meldung ohne Zusammenhang | F17, F22, F35 | 3022 Sätze, 585 fehlende Einträge |
+| 26 Gebaut, nie angeschlossen | F7, F8 bis F11, F18, F19, F20, F23, F26, F27, F30 | 377 Geschehnisse, 1928 Texte, Liste 4 |
+| 29 Text passt nicht zur Lage | F3, F13 bis F17 | 3022 Sätze, rund 4300 Probespiele |
+| 32 Zwei Regeln widersprechen sich | F18, F24, F25 | Liste 4, 1150 Zeilen |
+
+**Nicht geprüft**, weil sie nicht zu meinen fünf Listen gehören: Art 1, 2, 4, 6, 8, 13, 14, 15, 18, 22, 23, 24, 25, 27, 28, 30, 31.
 
 ## Nebenbei
 

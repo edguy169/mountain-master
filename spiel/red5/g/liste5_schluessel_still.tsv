@@ -1,0 +1,158 @@
+Name nirgends im Kern	daten/achttausender_zuschlag.json	nebengipfel_ab_8000	
+Name nirgends im Kern	daten/am_selben_berg.json	sympathie_je_2_ueber_50	
+Name nirgends im Kern	daten/ansicht_am_berg.json	aufteilung	
+Name nirgends im Kern	daten/ansicht_am_berg.json	kamera	
+Name nirgends im Kern	daten/bergwerte.json	abweichungen_startansehen	
+Name nirgends im Kern	daten/eigenschaften_verteilung.json	reihenfolge	
+Name nirgends im Kern	daten/entscheiden_am_berg.json	gefahr_auf_dem_stueck	
+Name nirgends im Kern	daten/erfolge_bis_1962.json	korrekturen	
+Name nirgends im Kern	daten/expedition.json	annahme	
+Name nirgends im Kern	daten/firmen_am_berg.json	teams_2020_andere	
+Name nirgends im Kern	daten/firmen_am_berg.json	angebot_spieler	
+Name nirgends im Kern	daten/genehmigungen.json	einzelne_berge	
+Name nirgends im Kern	daten/hochtraeger.json	entdeckung	
+Name nirgends im Kern	daten/karten.json	ausnahmen	
+Name nirgends im Kern	daten/lager.json	annahme	
+Name nirgends im Kern	daten/leiten.json	gipfel_und_route	
+Name nirgends im Kern	daten/leiten.json	spieler_stufen	
+Name nirgends im Kern	daten/leiten.json	nicht_allein	
+Name nirgends im Kern	daten/oberflaeche.json	wartezeiten_s	
+Name nirgends im Kern	daten/oberflaeche.json	schriften	
+Name nirgends im Kern	daten/oberflaeche.json	tour_planen	
+Name nirgends im Kern	daten/oberflaeche.json	nachschlagen	
+Name nirgends im Kern	daten/ohne_genehmigung.json	erwischt_am_berg	
+Name nirgends im Kern	daten/ohne_genehmigung.json	strafe	
+Name nirgends im Kern	daten/schlaganfall.json	hilft_nicht	
+Name nirgends im Kern	daten/schnee.json	annahme	
+Name nirgends im Kern	daten/ueberschreitungen_1963.json	preis_erster_achttausender_ueberhaupt	
+Name nirgends im Kern	daten/verschollen.json	verschollen_wenn	
+Name nirgends im Kern	daten/versorgen_am_berg.json	waerme	
+Name nirgends im Kern	daten/versorgen_am_berg.json	versorgt_haelt_laenger_durch	
+Name nirgends im Kern	daten/versorgen_am_berg.json	nicht_im_spiel	
+Name nirgends im Kern	daten/wenn_es_schiefgeht.json	haelt_durch_wer	
+Name nirgends im Kern	daten/wetter.json	schritt_stunden	
+Name nirgends im Kern	daten/wissen_lernen.json	stufe_nebenbei	
+Name nirgends im Kern	daten/wissen_und_wege.json	bild_irrtum_nach_faehigkeit	
+Name nirgends im Kern	daten/am_selben_berg.json	konkurrent	
+Name nirgends im Kern	daten/ansicht_am_berg.json	andere_felder_farbig_nur	
+Name nirgends im Kern	daten/eigenschaften_wirkung.json	abgebrüht	
+Name nirgends im Kern	daten/erfolge_bis_1962.json	beim_start_offen	
+Name nirgends im Kern	daten/erstbesteigungen.json	abweichungen	
+Name nirgends im Kern	daten/expeditionen_zum_start.json	regel	
+Name nirgends im Kern	daten/firmen_am_berg.json	gebuehr_seile	
+Name nirgends im Kern	daten/genehmigungen.json	umschreiben	
+Name nirgends im Kern	daten/genehmigungen.json	zwei_wollen_denselben_platz	
+Name nirgends im Kern	daten/glaube.json	annahme	
+Name nirgends im Kern	daten/koerper.json	annahme	
+Name nirgends im Kern	daten/leiten.json	ohne_chef	
+Name nirgends im Kern	daten/oberflaeche.json	groesse_px	
+Name nirgends im Kern	daten/oberflaeche.json	nur_auf_tour	
+Name nirgends im Kern	daten/oberflaeche.json	farben	
+Name nirgends im Kern	daten/oberflaeche.json	kleinste_schrift_px	
+Name nirgends im Kern	daten/oberflaeche.json	frage_fenster	
+Name nirgends im Kern	daten/ohne_genehmigung.json	wer_macht_es	
+Name nirgends im Kern	daten/wissen_lernen.json	freunde_fragen	
+Name nirgends im Kern	daten/ziele.json	sammlungen	
+fest gelesen	daten/am_selben_berg.json	ziel_geht_nicht_mehr	Karriere/Planung/PlanungsregelnZahlen.cs:96
+fest gelesen	daten/ansicht_am_berg.json	andere_sieht_man_bis_m	Seiten/Berg/Bergansicht.cs:282
+fest gelesen	daten/ausruestung.json	regeln	Karriere/Geld/GeldregelnAusruestung.cs:27 Lager/Abnutzung.cs:16
+fest gelesen	daten/eigenschaften_wirkung.json	unsicher	Karriere/Zeit/Zielregeln.cs:53
+fest gelesen	daten/erfolge_bis_1962.json	rollen	Leiten/ExpeditionMorgen.cs:293 Leiten/ExpeditionMorgen.cs:307
+fest gelesen	daten/erfolge_bis_1962.json	andere_rekorde	Karriere/Ruhm/Ruhmregeln.cs:57
+fest gelesen	daten/erzaehlen.json	auspacken	Karriere/Beziehungen/Tricks.cs:22
+fest gelesen	daten/erzaehlen.json	trickst	Karriere/Beziehungen/Tricks.cs:18 Karriere/Geld/GeldregelnGeber.cs:99
+fest gelesen	daten/erzaehlen.json	rechte	Karriere/Geld/GeldregelnGeber.cs:89 Karriere/Geld/GeldGeber.cs:447
+fest gelesen	daten/expeditionen_zum_start.json	expeditionen	Karriere/Leute/LeuteExpeditionen.cs:31
+fest gelesen	daten/figuren_neu.json	regeln	Karriere/Geld/GeldregelnAusruestung.cs:27 Lager/Abnutzung.cs:16
+fest gelesen	daten/genehmigungen.json	kleine_berge	Leiten/SpielkernSpaehen.cs:71
+fest gelesen	daten/genehmigungen.json	gesperrte_berge	Karriere/Ruhm/RuhmNews.cs:152
+fest gelesen	daten/gesichter.json	spieler	Szenen/Szenenfolge.cs:359 Szenen/Szenenfolge.cs:366
+fest gelesen	daten/koerper.json	sauerstoff	Leiten/Leiterregeln.cs:78
+fest gelesen	daten/kuerzel.json	schwerpunkt	Karriere/Leute/LeuteStart.cs:104 Karriere/Ruhm/RuhmEhrung.cs:74
+fest gelesen	daten/kuerzel.json	berufe	Karriere/Anschluss/Platzhalter/GeldPlatzhalter.cs:30 Karriere/Anschluss/Platzhalter/GeldPlatzhalter.cs:31
+fest gelesen	daten/oberflaeche.json	seiten	Seiten/Karriere/Karriereseiten.cs:55 Seiten/Spiel/SpielwerteAbenteuer.cs:263
+fest gelesen	daten/oberflaeche.json	was_jetzt	Leiten/Umplanen.cs:38
+fest gelesen	daten/orte.json	gebirge	Karriere/Geld/Geldregeln.cs:56 Karriere/Geld/Geldregeln.cs:79
+fest gelesen	daten/orte.json	wohnorte	Karriere/Geld/Geldregeln.cs:57 Karriere/Zeit/Reiseregeln.cs:39
+fest gelesen	daten/reisen.json	umweg	Karriere/Zeit/Reiseregeln.cs:36 Linien/Linienregeln.cs:29
+fest gelesen	daten/reisen.json	wege	Karriere/Zeit/Reiseregeln.cs:52 Leiten/ExpeditionMorgen.cs:291
+fest gelesen	daten/reisen.json	oeffentlich	Karriere/Zeit/Reiseregeln.cs:48
+fest gelesen	daten/reisen.json	haefen_dazu	Karriere/Zeit/Reiseregeln.cs:44
+fest gelesen	daten/reisen.json	bergflug	Karriere/Zeit/Reiseregeln.cs:50
+fest gelesen	daten/reisen.json	gepaeck	Karriere/Zeit/Reiseregeln.cs:174
+fest gelesen	daten/reisen.json	verspaetung	Karriere/Zeit/Reiseregeln.cs:50
+fest gelesen	daten/reisen.json	womit	Karriere/Zeit/Reiseregeln.cs:50
+fest gelesen	daten/reisen.json	hitze	Karriere/Zeit/Zielregeln.cs:52 Koerper/Koerperregeln.cs:106
+fest gelesen	daten/reisen.json	unsicher	Karriere/Zeit/Zielregeln.cs:53
+fest gelesen	daten/reisezeit.json	offen	Szenen/Szenenfolge.cs:360 Szenen/Szenenfolge.cs:367
+fest gelesen	daten/route_aussuchen.json	ideen	Karriere/Planung/PlanungsregelnZahlen.cs:89 Seiten/Karriere/Karriereseiten.cs:166
+fest gelesen	daten/tote_bis_1962.json	liste	Karriere/Beziehungen/Privatdaten.cs:190 Karriere/Zeit/Reiseregeln.cs:45
+fest gelesen	daten/wissen_lernen.json	spanne_gefahr	Welt/Wissensregeln.cs:48
+fest gelesen	daten/wissen_lernen.json	grau_hoechstens	Karriere/Planung/PlanungsregelnZahlen.cs:90 Welt/Wissensregeln.cs:53
+fest gelesen	daten/wissen_lernen.json	nach_bildern_fragen	Karriere/Planung/PlanungsregelnZahlen.cs:90
+fest gelesen	daten/ziele.json	traum	Karriere/Geld/GeldregelnGeber.cs:103 Karriere/Planung/Planungsregeln.cs:72
+fest gelesen	daten/ziele.json	ein_anderer_war_schneller	Karriere/Planung/Planungsregeln.cs:74
+fest gelesen	daten/ziele.json	aufgeben	Karriere/Planung/Planungsregeln.cs:74 Karriere/Ruhm/RuhmKarriere.cs:140
+fest gelesen	daten/abgelegenheit.json	gegenden	Karriere/Geld/GeldregelnHaushalt.cs:120 Karriere/Zeit/Zielregeln.cs:54
+fest gelesen	daten/ansicht_am_berg.json	punkt	Seiten/Berg/Bergansicht.cs:365
+fest gelesen	daten/ansicht_am_berg.json	sicht_m	Seiten/Berg/Bergansicht.cs:262
+fest gelesen	daten/eigenschaften_aenderungen.json	schliessen_sich_aus_neu	Karriere/Beziehungen/Privatdaten.cs:151
+fest gelesen	daten/eigenschaften_verteilung.json	mal	Karriere/Beziehungen/Privatdaten.cs:170 Karriere/Beziehungen/Privatdaten.cs:178
+fest gelesen	daten/ereignisliste.json	ereignisse	Karriere/Ruhm/RuhmNews.cs:128 Karriere/Ruhm/RuhmNews.cs:133
+fest gelesen	daten/erzaehlen.json	spieler	Szenen/Szenenfolge.cs:359 Szenen/Szenenfolge.cs:366
+fest gelesen	daten/erzaehlen.json	vermarktung_der_anderen	Karriere/Ruhm/RuhmVermarktung.cs:334
+fest gelesen	daten/firmen_am_berg.json	leiter	Karriere/Leute/LeuteExpeditionen.cs:40 Abenteuer/AbenteuerSpeicher.cs:31
+fest gelesen	daten/genehmigungen.json	preise	Karriere/Ruhm/RuhmChronik.cs:130 Karriere/Ruhm/RuhmChronik.cs:148
+fest gelesen	daten/karten.json	gebiete	Karriere/Zeit/Zielregeln.cs:46
+fest gelesen	daten/kuerzel.json	talent	Karriere/Planung/PlanungsregelnZahlen.cs:29 Karriere/Leute/Lernregeln.cs:40
+fest gelesen	daten/kuerzel.json	faehigkeiten	Seiten/Spiel/SpielwerteNeu.cs:136 Seiten/Spiel/SpielwerteNeu.cs:137
+fest gelesen	daten/namen.json	regeln	Karriere/Geld/GeldregelnAusruestung.cs:27 Lager/Abnutzung.cs:16
+fest gelesen	daten/oberflaeche.json	einheiten	Einstellungen.cs:62
+fest gelesen	daten/oberflaeche.json	expedition	Karriere/Fern/Fernregeln.cs:35 Karriere/Geruest/Karriereregeln.cs:45
+fest gelesen	daten/ohne_genehmigung.json	anlass	Karriere/Beziehungen/Beziehungsdaten.cs:109 Leiten/Beziehungen.cs:35
+fest gelesen	daten/orte.json	haefen_flugplaetze	Karriere/Zeit/Reiseregeln.cs:43
+fest gelesen	daten/orte.json	bergregionen	Karriere/Geld/Geldregeln.cs:58 Karriere/Zeit/Reiseregeln.cs:41
+fest gelesen	daten/reisen.json	jahre	Karriere/Anschluss/Platzhalter/GeldPlatzhalter.cs:34 Karriere/Beziehungen/Privatdaten.cs:9
+fest gelesen	daten/reisen.json	suez_zu	Karriere/Zeit/Reiseregeln.cs:49
+fest gelesen	daten/reisen.json	landmassen	Karriere/Zeit/Reiseregeln.cs:45
+fest gelesen	daten/reisen.json	suez_seite	Karriere/Zeit/Reiseregeln.cs:42
+fest gelesen	daten/reisen.json	fracht	Karriere/Zeit/Reiseregeln.cs:181
+fest gelesen	daten/reisen.json	fahrzeuge	Karriere/Geld/GeldregelnHaushalt.cs:50 Karriere/Geld/GeldregelnHaushalt.cs:54
+fest gelesen	daten/reisen.json	hausberge_km	Karriere/Zeit/Reiseregeln.cs:50
+fest gelesen	daten/reisen.json	anmarsch	Karriere/Zeit/Zielregeln.cs:45 Karriere/Zeit/Zielregeln.cs:52
+fest gelesen	daten/reisen.json	bergtage	Karriere/Zeit/Zielregeln.cs:52
+fest gelesen	daten/reisezeit.json	gut_ab	Karriere/Zeit/Zielregeln.cs:42
+fest gelesen	daten/rettung_regionen.json	belegt	Bewegung/Steckend.cs:26 Teams/Tage.cs:84
+fest gelesen	daten/rettung_regionen.json	versicherung	Karriere/Geld/GeldKredit.cs:122 Karriere/Geld/GeldregelnHaushalt.cs:121
+fest gelesen	daten/route_aussuchen.json	gefallen	Karriere/Planung/PlanungsregelnZahlen.cs:89
+fest gelesen	daten/szenen.json	annahmen	Abenteuer/Abenteuerregeln.cs:50 Notfall/Notfallregeln.cs:76
+fest gelesen	daten/umplanen.json	beruf	Karriere/Leute/LeuteStart.cs:97 Karriere/Leute/Kindheit/Kindheit.cs:226
+fest gelesen	daten/verschollen.json	vergleich	Abenteuer/Abenteuerregeln.cs:57
+fest gelesen	daten/versorgen_am_berg.json	news	Karriere/Ruhm/RuhmNews.cs:23 Seiten/Karriere/Karriereseiten.cs:208
+fest gelesen	daten/wissen_lernen.json	spanne_schwierigkeit	Welt/Wissensregeln.cs:47
+fest gelesen	daten/ziele.json	faktor	Karriere/Planung/Planungsregeln.cs:73
+optional gelesen	daten/ansicht_am_berg.json	linie	Entscheiden/BergtourSpeicher.cs:55 Notfall/Verschollene.cs:81
+optional gelesen	daten/ereignisliste.json	am_berg	Karriere/Zeit/ZeitthemaBerg.cs:275
+optional gelesen	daten/oberflaeche.json	am_berg	Karriere/Zeit/ZeitthemaBerg.cs:275
+optional gelesen	daten/rettung_regionen.json	stufen	Daten/Massiv.cs:395
+optional gelesen	daten/route_aussuchen.json	kredit	Karriere/Geld/GeldstandHaushalt.cs:70
+optional gelesen	daten/ziele.json	schritte	Karriere/Planung/Planungsregeln.cs:123 Karriere/Ruhm/RuhmKarriere.cs:139
+optional gelesen	daten/ziele.json	ziele	Seiten/Spiel/Reiseziele.cs:36 Wert/Wertregeln.cs:98
+optional gelesen	daten/erzaehlen.json	folge	Abenteuer/Gefahrregeln.cs:28
+optional gelesen	daten/genehmigungen.json	laender	Karriere/Geld/GeldregelnGeber.cs:29
+optional gelesen	daten/wissen_und_wege.json	stufen	Daten/Massiv.cs:395
+optional gelesen	daten/ziele.json	groesse	Daten/Massiv.cs:112
+optional gelesen	daten/ziele.json	wahl	Szenen/Szene.cs:67
+Name anders im Programm	daten/eigenschaften_wirkung.json	felskletterer	Karriere/Geld/GeldregelnGeber.cs:129
+Name anders im Programm	daten/eigenschaften_wirkung.json	streitlustig	Entscheiden/Wesen.cs:26
+Name anders im Programm	daten/eigenschaften_wirkung.json	stolz	Karriere/Geld/GeldHaushalt.cs:340 Karriere/Geld/GeldregelnGeber.cs:94
+Name anders im Programm	daten/erzaehlen.json	ehrung	Karriere/Planung/Planungsregeln.cs:118 Karriere/Ruhm/RuhmAnsehen.cs:24
+Name anders im Programm	daten/figuren_aenderungen.json	vorliebe_dazu	Karriere/Leute/LeuteStart.cs:57
+Name anders im Programm	daten/oberflaeche.json	einstellungen	Seiten/Drueber.cs:26 Seiten/VorDerTour.cs:18
+Name anders im Programm	daten/ansicht_am_berg.json	verirrt	Entscheiden/Entscheidungsregeln.cs:128
+Name anders im Programm	daten/eigenschaften_wirkung.json	nur fels	Karriere/Geld/GeldJahresfrage.cs:106 Karriere/Geld/GeldregelnGeber.cs:128
+Name anders im Programm	daten/eigenschaften_wirkung.json	verschlossen	Entscheiden/Wesen.cs:30
+Name anders im Programm	daten/eigenschaften_wirkung.json	bescheiden	Entscheiden/Wesen.cs:29
+Name anders im Programm	daten/figuren_aenderungen.json	eigenschaft_dazu	Karriere/Leute/LeuteStart.cs:57
+Name anders im Programm	daten/ohne_genehmigung.json	danach	Wert/Wertregeln.cs:89 Entscheiden/Entscheidungsregeln.cs:136
+Name anders im Programm	daten/ueberschreitungen_1963.json	bekannt	Karriere/Planung/Planungsregeln.cs:122 Seiten/Karriere/Karriereseiten.cs:217

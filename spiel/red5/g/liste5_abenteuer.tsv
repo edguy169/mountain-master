@@ -1,0 +1,96 @@
+abenteuer_alaska_yukon	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_amazonas_fluss	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_amazonas_fuss	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_antarktis_quer	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_gobi	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_grand_canyon	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_groenland_laengs	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_groenland_quer	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_jostedalsbreen	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_neuseeland	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_nordpol	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_patagonien_nord	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_patagonien_sued	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_patagonien_sued_laengs	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_sahara_nord_sued	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_sahara_west_ost	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_suedgeorgien	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_suedpol	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_taklamakan	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_tenere	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+abenteuer_thar	Start bricht ab: JsonReaderException: 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+Start abgebrochen bei 21 von 21
+zum Vergleich heil
+  start/neue_tour  -> start:zeige
+  ziel/zeile_aendern {"zeile":"art","richtung":1} -> ziel:werte 'On skis to the North Pole'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Antarctica from coast to coast'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Shackleton's way across South Georgia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Along the Southern Alps'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'From Alaska to the Yukon'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Northern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Jostedalsbreen'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from north to south'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from west to east'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Taklamakan'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Thar'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Ténéré'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of the Gobi'
+  auf dem Schirm steht noch: The length of the Gobi | {"id":"gebiet","name":"Adventure","wert":"The length of the Gobi","frei":true}
+  ziel/weiter  -> ziel:zeige
+  team/weiter  -> team:zeige
+  packliste/los  -> packliste:zeige
+  gestartet: Abenteuer Abenteuer | {"seite":"abenteuer","ueber":false}
+route.json leer
+  start/neue_tour  -> start:zeige
+  ziel/zeile_aendern {"zeile":"art","richtung":1} -> ziel:werte 'On skis to the North Pole'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Antarctica from coast to coast'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Shackleton's way across South Georgia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Along the Southern Alps'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'From Alaska to the Yukon'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Northern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Jostedalsbreen'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from north to south'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from west to east'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Taklamakan'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Thar'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Ténéré'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> bruecke:fehler [Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.]
+  auf dem Schirm steht noch: Across the Ténéré | {"id":"gebiet","name":"Adventure","wert":"Across the T\u00E9n\u00E9r\u00E9","frei":true}
+  ziel/weiter  -> ziel:zeige
+  team/weiter  -> team:zeige
+  packliste/los  -> bruecke:fehler [Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.]
+  gestartet: kein Abenteuer | {"grund":"Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.","seite":"packliste","art":"los"}
+  Rueckfrage: {"seite":"bruecke","art":"fehler","daten":{"grund":"Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.","seite":"packliste","art":"los"}}
+gelaende.mma fehlt
+  start/neue_tour  -> start:zeige
+  ziel/zeile_aendern {"zeile":"art","richtung":1} -> ziel:werte 'On skis to the North Pole'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Antarctica from coast to coast'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across Greenland'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Shackleton's way across South Georgia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Along the Southern Alps'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'The length of the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'From Alaska to the Yukon'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Northern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Southern Icefield in Patagonia'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Jostedalsbreen'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from north to south'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Sahara from west to east'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Taklamakan'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Thar'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> ziel:werte 'Across the Ténéré'
+  ziel/zeile_aendern {"zeile":"gebiet","richtung":1} -> bruecke:fehler [Im Kern ist etwas schiefgegangen: Could not find file '/tmp/mm_red5g_abent/karten/abenteuer_gobi/gelaende.mma'.]
+  auf dem Schirm steht noch: Across the Ténéré | {"id":"gebiet","name":"Adventure","wert":"Across the T\u00E9n\u00E9r\u00E9","frei":true}
+  ziel/weiter  -> ziel:zeige
+  team/weiter  -> team:zeige
+  packliste/los  -> bruecke:fehler [Im Kern ist etwas schiefgegangen: Could not find file '/tmp/mm_red5g_abent/karten/abenteuer_gobi/gelaende.mma'.]
+  gestartet: kein Abenteuer | {"grund":"Im Kern ist etwas schiefgegangen: Could not find file \u0027/tmp/mm_red5g_abent/karten/abenteuer_gobi/gelaende.mma\u0027.","seite":"packliste","art":"los"}
+  Rueckfrage: {"seite":"bruecke","art":"fehler","daten":{"grund":"Im Kern ist etwas schiefgegangen: Could not find file '/tmp/mm_red5g_abent/karten/abenteuer_gobi/gelaende.mma'.","seite":"packliste","art":"los"}}

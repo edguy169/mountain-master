@@ -1,0 +1,535 @@
+1	tour	Datei leer	gemeldet spielstand.kaputt_stelle
+2	tour	Datei halb	gemeldet spielstand.kaputt_stelle
+3	tour	kein JSON	gemeldet spielstand.kaputt_stelle
+4	tour	Liste statt Objekt	gemeldet spielstand.kaputt_form
+5	tour	Eintrag doppelt	gemeldet spielstand.kaputt
+6	tour	ohne version	gemeldet spielstand.ohne_version
+7	tour	version 999	gemeldet spielstand.zu_neu
+8	tour	stand fehlt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+9	tour	stand = Zahl	gemeldet spielstand.format
+10	tour	stand = Text	gemeldet spielstand.format
+11	tour	stand = leere Liste	gemeldet spielstand.format
+12	tour	stand = leeres Objekt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+13	tour	stand = null	gemeldet spielstand.leer
+14	tour	wuerfel fehlt	gemeldet spielstand.ohne_wuerfel
+15	tour	wuerfel = Zahl	gemeldet spielstand.format
+16	tour	wuerfel = Text	gemeldet spielstand.format
+17	tour	wuerfel = leere Liste	gemeldet spielstand.format
+18	tour	wuerfel = leeres Objekt	gemeldet spielstand.ohne_wuerfel
+19	tour	wuerfel = null	gemeldet spielstand.ohne_wuerfel
+20	tour	art fehlt	geladen	gleich
+21	tour	art = Zahl	gemeldet spielstand.format
+22	tour	art = Text	gemeldet spielstand.format
+23	tour	art = leere Liste	gemeldet spielstand.format
+24	tour	art = leeres Objekt	gemeldet spielstand.format
+25	tour	art = null	geladen	gleich
+26	tour	angaben fehlt	geladen	gleich
+27	tour	angaben = Zahl	gemeldet spielstand.format
+28	tour	angaben = Text	gemeldet spielstand.format
+29	tour	angaben = leere Liste	gemeldet spielstand.format
+30	tour	angaben = leeres Objekt	geladen	gleich
+31	tour	angaben = null	geladen	gleich
+32	tour	kletterer fehlt	gemeldet spielstand.ohne_kletterer
+33	tour	kletterer = Zahl	gemeldet spielstand.kaputt
+34	tour	kletterer = Text	gemeldet spielstand.kaputt
+35	tour	kletterer = leere Liste	gemeldet spielstand.kaputt
+36	tour	kletterer = leeres Objekt	gemeldet kletterer.spielstand_kaputt
+37	tour	kletterer = null	gemeldet spielstand.ohne_kletterer
+38	tour	kletterer.naechste fehlt	gemeldet kletterer.spielstand_kaputt
+39	tour	kletterer.naechste = Text	gemeldet kletterer.spielstand_kaputt
+40	tour	kletterer.liste fehlt	gemeldet kletterer.spielstand_kaputt
+41	tour	kletterer.liste = Text	gemeldet kletterer.spielstand_kaputt
+42	tour	koerper fehlt	gemeldet spielstand.ohne_koerper
+43	tour	koerper = Zahl	gemeldet spielstand.kaputt
+44	tour	koerper = Text	gemeldet spielstand.kaputt
+45	tour	koerper = leere Liste	gemeldet spielstand.kaputt
+46	tour	koerper = leeres Objekt	geladen	anders
+47	tour	koerper = null	gemeldet spielstand.ohne_koerper
+48	tour	koerper.1 fehlt	geladen	anders
+49	tour	koerper.1 = Text	gemeldet spielstand.kaputt
+50	tour	koerper.2 fehlt	geladen	anders
+51	tour	koerper.2 = Text	gemeldet spielstand.kaputt
+52	tour	koerper.3 fehlt	geladen	anders
+53	tour	koerper.3 = Text	gemeldet spielstand.kaputt
+54	tour	koerper.4 fehlt	geladen	anders
+55	tour	koerper.4 = Text	gemeldet spielstand.kaputt
+56	tour	koerper.5 fehlt	geladen	anders
+57	tour	koerper.5 = Text	gemeldet spielstand.kaputt
+58	tour	welt fehlt	gemeldet spielstand.ohne_welt
+59	tour	welt = Zahl	gemeldet spielstand.kaputt
+60	tour	welt = Text	gemeldet spielstand.kaputt
+61	tour	welt = leere Liste	gemeldet spielstand.kaputt
+62	tour	welt = leeres Objekt	gemeldet spielstand.kaputt
+63	tour	welt = null	gemeldet spielstand.ohne_welt
+64	tour	welt.spuren fehlt	geladen	gleich
+65	tour	welt.spuren = Text	gemeldet spielstand.kaputt
+66	tour	welt.abgegangen fehlt	geladen	gleich
+67	tour	welt.abgegangen = Text	geladen	gleich
+68	tour	welt.gegend fehlt	gemeldet spielstand.kaputt
+69	tour	welt.gegend = Text	gemeldet welt.gegend_fehlt
+70	tour	welt.felder fehlt	gemeldet spielstand.kaputt
+71	tour	welt.felder = Text	gemeldet spielstand.kaputt
+72	tour	welt.jahr fehlt	gemeldet spielstand.kaputt
+73	tour	welt.jahr = Text	gemeldet spielstand.kaputt
+74	tour	welt.saat fehlt	gemeldet spielstand.kaputt
+75	tour	welt.saat = Text	gemeldet spielstand.kaputt
+76	tour	welt.karten fehlt	gemeldet spielstand.kaputt
+77	tour	welt.karten = Text	gemeldet spielstand.kaputt
+78	tour	bewegung fehlt	gemeldet spielstand.ohne_bewegung
+79	tour	bewegung = Zahl	gemeldet spielstand.kaputt
+80	tour	bewegung = Text	gemeldet spielstand.kaputt
+81	tour	bewegung = leere Liste	gemeldet spielstand.kaputt
+82	tour	bewegung = leeres Objekt	gemeldet spielstand.kaputt
+83	tour	bewegung = null	gemeldet spielstand.ohne_bewegung
+84	tour	bewegung.fixseile fehlt	gemeldet spielstand.kaputt
+85	tour	bewegung.fixseile = Text	gemeldet spielstand.kaputt
+86	tour	bewegung.wechten fehlt	gemeldet spielstand.kaputt
+87	tour	bewegung.wechten = Text	gemeldet spielstand.kaputt
+88	tour	bewegung.haken fehlt	geladen	gleich
+89	tour	bewegung.haken = Text	geladen	gleich
+90	tour	bewegung.klettern fehlt	geladen	gleich
+91	tour	bewegung.klettern = Text	geladen	gleich
+92	tour	bergtour fehlt	gemeldet spielstand.ohne_tour
+93	tour	bergtour = Zahl	gemeldet spielstand.kaputt
+94	tour	bergtour = Text	gemeldet spielstand.kaputt
+95	tour	bergtour = leere Liste	gemeldet spielstand.kaputt
+96	tour	bergtour = leeres Objekt	gemeldet spielstand.kaputt
+97	tour	bergtour = null	gemeldet spielstand.ohne_tour
+98	tour	bergtour.zusammenhalt fehlt	geladen	gleich
+99	tour	bergtour.zusammenhalt = Text	geladen	gleich
+100	tour	bergtour.verlauf fehlt	gemeldet spielstand.kaputt
+101	tour	bergtour.verlauf = Text	gemeldet spielstand.kaputt
+102	tour	bergtour.spielweise fehlt	gemeldet spielstand.kaputt
+103	tour	bergtour.spielweise = Text	gemeldet spielstand.kaputt
+104	tour	bergtour.rivale fehlt	gemeldet spielstand.kaputt
+105	tour	bergtour.rivale = Text	gemeldet spielstand.kaputt
+106	tour	bergtour.zuschauer fehlt	gemeldet spielstand.kaputt
+107	tour	bergtour.zuschauer = Text	gemeldet spielstand.kaputt
+108	tour	bergtour.rekord fehlt	geladen	gleich
+109	tour	bergtour.rekord = Text	gemeldet spielstand.kaputt
+110	tour	bergtour.erst_anders fehlt	gemeldet spielstand.kaputt
+111	tour	bergtour.erst_anders = Text	gemeldet spielstand.kaputt
+112	tour	bergtour.gruppen fehlt	gemeldet spielstand.kaputt
+113	tour	bergtour.gruppen = Text	gemeldet spielstand.kaputt
+114	tour	notfall fehlt	gemeldet spielstand.ohne_teil
+115	tour	notfall = Zahl	gemeldet spielstand.kaputt
+116	tour	notfall = Text	gemeldet spielstand.kaputt
+117	tour	notfall = leere Liste	gemeldet spielstand.kaputt
+118	tour	notfall = leeres Objekt	gemeldet spielstand.kaputt
+119	tour	notfall = null	gemeldet spielstand.ohne_teil
+120	tour	notfall.tote fehlt	geladen	gleich
+121	tour	notfall.tote = Text	geladen	gleich
+122	tour	notfall.einsaetze fehlt	gemeldet spielstand.kaputt
+123	tour	notfall.einsaetze = Text	gemeldet spielstand.kaputt
+124	tour	notfall.lager fehlt	geladen	gleich
+125	tour	notfall.lager = Text	geladen	gleich
+126	tour	teams fehlt	gemeldet spielstand.ohne_teil
+127	tour	teams = Zahl	gemeldet spielstand.kaputt
+128	tour	teams = Text	gemeldet spielstand.kaputt
+129	tour	teams = leere Liste	gemeldet spielstand.kaputt
+130	tour	teams = leeres Objekt	gemeldet spielstand.kaputt
+131	tour	teams = null	gemeldet spielstand.ohne_teil
+132	tour	teams.heute fehlt	gemeldet spielstand.kaputt
+133	tour	teams.heute = Text	gemeldet spielstand.kaputt
+134	tour	teams.zahl fehlt	gemeldet spielstand.kaputt
+135	tour	teams.zahl = Text	gemeldet spielstand.kaputt
+136	tour	teams.teams fehlt	gemeldet spielstand.kaputt
+137	tour	teams.teams = Text	gemeldet spielstand.kaputt
+138	tour	teams.zusammen fehlt	gemeldet spielstand.kaputt
+139	tour	teams.zusammen = Text	gemeldet spielstand.kaputt
+140	tour	teams.firmen fehlt	gemeldet spielstand.kaputt
+141	tour	teams.firmen = Text	gemeldet spielstand.kaputt
+142	tour	teams.belegt fehlt	gemeldet spielstand.kaputt
+143	tour	teams.belegt = Text	gemeldet spielstand.kaputt
+144	tour	teams.vor fehlt	gemeldet spielstand.kaputt
+145	tour	teams.vor = Text	gemeldet spielstand.kaputt
+146	tour	teams.seile fehlt	gemeldet spielstand.kaputt
+147	tour	teams.seile = Text	gemeldet spielstand.kaputt
+148	tour	teams.erlaubt fehlt	gemeldet spielstand.kaputt
+149	tour	teams.erlaubt = Text	gemeldet spielstand.kaputt
+150	tour	teams.getroffen fehlt	gemeldet spielstand.kaputt
+151	tour	teams.getroffen = Text	gemeldet spielstand.kaputt
+152	tour	teams.gesehen fehlt	gemeldet spielstand.kaputt
+153	tour	teams.gesehen = Text	gemeldet spielstand.kaputt
+154	tour	teams.gefragt fehlt	gemeldet spielstand.kaputt
+155	tour	teams.gefragt = Text	gemeldet spielstand.kaputt
+156	tour	teams.umwege fehlt	gemeldet spielstand.kaputt
+157	tour	teams.umwege = Text	gemeldet spielstand.kaputt
+158	tour	teams.fragen fehlt	gemeldet spielstand.kaputt
+159	tour	teams.fragen = Text	gemeldet spielstand.kaputt
+160	tour	teams.gerufen fehlt	gemeldet spielstand.kaputt
+161	tour	teams.gerufen = Text	gemeldet spielstand.kaputt
+162	tour	teams.hobby fehlt	gemeldet spielstand.kaputt
+163	tour	teams.hobby = Text	gemeldet spielstand.kaputt
+164	tour	seite fehlt	gemeldet spielstand.ohne_teil
+165	tour	seite = Zahl	gemeldet spielstand.kaputt
+166	tour	seite = Text	geladen	gleich
+167	tour	seite = leere Liste	gemeldet spielstand.kaputt
+168	tour	seite = leeres Objekt	gemeldet spielstand.kaputt
+169	tour	seite = null	gemeldet spielstand.ohne_teil
+170	tour	tourkennung fehlt	gemeldet spielstand.ohne_teil
+171	tour	tourkennung = Zahl	gemeldet spielstand.kaputt
+172	tour	tourkennung = Text	geladen	anders
+173	tour	tourkennung = leere Liste	gemeldet spielstand.kaputt
+174	tour	tourkennung = leeres Objekt	gemeldet spielstand.kaputt
+175	tour	tourkennung = null	gemeldet spielstand.ohne_teil
+176	tour	werte fehlt	gemeldet spielstand.ohne_teil
+177	tour	werte = Zahl	gemeldet spielstand.kaputt
+178	tour	werte = Text	gemeldet spielstand.kaputt
+179	tour	werte = leere Liste	gemeldet spielstand.kaputt
+180	tour	werte = leeres Objekt	gemeldet spielstand.kaputt
+181	tour	werte = null	gemeldet spielstand.ohne_teil
+182	tour	werte.vorher fehlt	gemeldet spielstand.kaputt
+183	tour	werte.vorher = Text	gemeldet spielstand.kaputt
+184	tour	werte.tour fehlt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: The given key '0' was not present in the dictionary.
+185	tour	werte.tour = Text	gemeldet spielstand.kaputt
+186	tour	teile fehlt	geladen	gleich
+187	tour	teile = Zahl	gemeldet spielstand.kaputt
+188	tour	teile = Text	gemeldet spielstand.kaputt
+189	tour	teile = leere Liste	geladen	gleich
+190	tour	teile = leeres Objekt	gemeldet spielstand.kaputt
+191	tour	teile = null	geladen	gleich
+192	expedition	stand fehlt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: Route MM_NEU_EL_CAPITAN_EAST_LEDGES
+193	expedition	stand = Zahl	gemeldet spielstand.format
+194	expedition	stand = Text	gemeldet spielstand.format
+195	expedition	stand = leere Liste	gemeldet spielstand.format
+196	expedition	stand = leeres Objekt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: Route MM_NEU_EL_CAPITAN_EAST_LEDGES
+197	expedition	stand = null	gemeldet spielstand.leer
+198	expedition	wuerfel fehlt	gemeldet spielstand.ohne_wuerfel
+199	expedition	wuerfel = Zahl	gemeldet spielstand.format
+200	expedition	wuerfel = Text	gemeldet spielstand.format
+201	expedition	wuerfel = leere Liste	gemeldet spielstand.format
+202	expedition	wuerfel = leeres Objekt	gemeldet spielstand.ohne_wuerfel
+203	expedition	wuerfel = null	gemeldet spielstand.ohne_wuerfel
+204	expedition	art fehlt	geladen	gleich
+205	expedition	art = Zahl	gemeldet spielstand.format
+206	expedition	art = Text	gemeldet spielstand.format
+207	expedition	art = leere Liste	gemeldet spielstand.format
+208	expedition	art = leeres Objekt	gemeldet spielstand.format
+209	expedition	art = null	geladen	gleich
+210	expedition	angaben fehlt	geladen	gleich
+211	expedition	angaben = Zahl	gemeldet spielstand.format
+212	expedition	angaben = Text	gemeldet spielstand.format
+213	expedition	angaben = leere Liste	gemeldet spielstand.format
+214	expedition	angaben = leeres Objekt	geladen	gleich
+215	expedition	angaben = null	geladen	gleich
+216	expedition	kletterer fehlt	gemeldet spielstand.ohne_kletterer
+217	expedition	kletterer = Zahl	gemeldet spielstand.kaputt
+218	expedition	kletterer = Text	gemeldet spielstand.kaputt
+219	expedition	kletterer = leere Liste	gemeldet spielstand.kaputt
+220	expedition	kletterer = leeres Objekt	gemeldet kletterer.spielstand_kaputt
+221	expedition	kletterer = null	gemeldet spielstand.ohne_kletterer
+222	expedition	kletterer.naechste fehlt	gemeldet kletterer.spielstand_kaputt
+223	expedition	kletterer.naechste = Text	gemeldet kletterer.spielstand_kaputt
+224	expedition	kletterer.liste fehlt	gemeldet kletterer.spielstand_kaputt
+225	expedition	kletterer.liste = Text	gemeldet kletterer.spielstand_kaputt
+226	expedition	koerper fehlt	gemeldet spielstand.ohne_koerper
+227	expedition	koerper = Zahl	gemeldet spielstand.kaputt
+228	expedition	koerper = Text	gemeldet spielstand.kaputt
+229	expedition	koerper = leere Liste	gemeldet spielstand.kaputt
+230	expedition	koerper = leeres Objekt	geladen	anders
+231	expedition	koerper = null	gemeldet spielstand.ohne_koerper
+232	expedition	koerper.1 fehlt	geladen	anders
+233	expedition	koerper.1 = Text	gemeldet spielstand.kaputt
+234	expedition	koerper.3 fehlt	geladen	anders
+235	expedition	koerper.3 = Text	gemeldet spielstand.kaputt
+236	expedition	koerper.4 fehlt	geladen	anders
+237	expedition	koerper.4 = Text	gemeldet spielstand.kaputt
+238	expedition	koerper.5 fehlt	geladen	anders
+239	expedition	koerper.5 = Text	gemeldet spielstand.kaputt
+240	expedition	welt fehlt	gemeldet spielstand.ohne_welt
+241	expedition	welt = Zahl	gemeldet spielstand.kaputt
+242	expedition	welt = Text	gemeldet spielstand.kaputt
+243	expedition	welt = leere Liste	gemeldet spielstand.kaputt
+244	expedition	welt = leeres Objekt	gemeldet spielstand.kaputt
+245	expedition	welt = null	gemeldet spielstand.ohne_welt
+246	expedition	welt.spuren fehlt	geladen	gleich
+247	expedition	welt.spuren = Text	gemeldet spielstand.kaputt
+248	expedition	welt.abgegangen fehlt	geladen	gleich
+249	expedition	welt.abgegangen = Text	geladen	gleich
+250	expedition	welt.gegend fehlt	gemeldet spielstand.kaputt
+251	expedition	welt.gegend = Text	gemeldet welt.gegend_fehlt
+252	expedition	welt.felder fehlt	gemeldet spielstand.kaputt
+253	expedition	welt.felder = Text	gemeldet spielstand.kaputt
+254	expedition	welt.jahr fehlt	gemeldet spielstand.kaputt
+255	expedition	welt.jahr = Text	gemeldet spielstand.kaputt
+256	expedition	welt.saat fehlt	gemeldet spielstand.kaputt
+257	expedition	welt.saat = Text	gemeldet spielstand.kaputt
+258	expedition	welt.karten fehlt	gemeldet spielstand.kaputt
+259	expedition	welt.karten = Text	gemeldet spielstand.kaputt
+260	expedition	bewegung fehlt	gemeldet spielstand.ohne_bewegung
+261	expedition	bewegung = Zahl	gemeldet spielstand.kaputt
+262	expedition	bewegung = Text	gemeldet spielstand.kaputt
+263	expedition	bewegung = leere Liste	gemeldet spielstand.kaputt
+264	expedition	bewegung = leeres Objekt	gemeldet spielstand.kaputt
+265	expedition	bewegung = null	gemeldet spielstand.ohne_bewegung
+266	expedition	bewegung.fixseile fehlt	gemeldet spielstand.kaputt
+267	expedition	bewegung.fixseile = Text	gemeldet spielstand.kaputt
+268	expedition	bewegung.wechten fehlt	gemeldet spielstand.kaputt
+269	expedition	bewegung.wechten = Text	gemeldet spielstand.kaputt
+270	expedition	bewegung.haken fehlt	geladen	gleich
+271	expedition	bewegung.haken = Text	geladen	gleich
+272	expedition	bewegung.klettern fehlt	geladen	gleich
+273	expedition	bewegung.klettern = Text	geladen	gleich
+274	expedition	szenen_lager fehlt	gemeldet spielstand.ohne_teil
+275	expedition	szenen_lager = Zahl	gemeldet spielstand.kaputt
+276	expedition	szenen_lager = Text	gemeldet spielstand.kaputt
+277	expedition	szenen_lager = leere Liste	gemeldet spielstand.kaputt
+278	expedition	szenen_lager = leeres Objekt	gemeldet spielstand.kaputt
+279	expedition	szenen_lager = null	gemeldet spielstand.ohne_teil
+280	expedition	szenen_lager.spieler fehlt	gemeldet spielstand.kaputt
+281	expedition	szenen_lager.spieler = Text	gemeldet spielstand.kaputt
+282	expedition	szenen_lager.texte fehlt	gemeldet spielstand.kaputt
+283	expedition	szenen_lager.texte = Text	gemeldet spielstand.kaputt
+284	expedition	szenen_lager.tagebuch fehlt	gemeldet spielstand.kaputt
+285	expedition	szenen_lager.tagebuch = Text	gemeldet spielstand.kaputt
+286	expedition	szenen_lager.morgens fehlt	geladen	gleich
+287	expedition	szenen_lager.morgens = Text	geladen	gleich
+288	expedition	szenen_lager.offen fehlt	geladen	gleich
+289	expedition	szenen_lager.offen = Text	geladen	gleich
+290	expedition	szenen_lager.zuletzt fehlt	gemeldet spielstand.kaputt
+291	expedition	szenen_lager.zuletzt = Text	gemeldet spielstand.kaputt
+292	expedition	expedition fehlt	gemeldet spielstand.ohne_teil
+293	expedition	expedition = Zahl	gemeldet spielstand.kaputt
+294	expedition	expedition = Text	gemeldet spielstand.kaputt
+295	expedition	expedition = leere Liste	gemeldet spielstand.kaputt
+296	expedition	expedition = leeres Objekt	gemeldet spielstand.kaputt
+297	expedition	expedition = null	gemeldet spielstand.ohne_teil
+298	expedition	expedition.beginn fehlt	gemeldet spielstand.kaputt
+299	expedition	expedition.beginn = Text	gemeldet spielstand.kaputt
+300	expedition	expedition.heute fehlt	gemeldet spielstand.kaputt
+301	expedition	expedition.heute = Text	gemeldet spielstand.kaputt
+302	expedition	expedition.frist fehlt	gemeldet spielstand.kaputt
+303	expedition	expedition.frist = Text	gemeldet spielstand.kaputt
+304	expedition	expedition.leiter fehlt	gemeldet spielstand.kaputt
+305	expedition	expedition.leiter = Text	gemeldet spielstand.kaputt
+306	expedition	expedition.stand fehlt	gemeldet spielstand.kaputt
+307	expedition	expedition.stand = Text	gemeldet spielstand.kaputt
+308	expedition	expedition.versuche fehlt	gemeldet spielstand.kaputt
+309	expedition	expedition.versuche = Text	gemeldet spielstand.kaputt
+310	expedition	expedition.umgekehrt fehlt	geladen	gleich
+311	expedition	expedition.umgekehrt = Text	geladen	gleich
+312	expedition	expedition.selbst fehlt	gemeldet spielstand.kaputt
+313	expedition	expedition.selbst = Text	gemeldet spielstand.kaputt
+314	expedition	expedition.reserve fehlt	gemeldet spielstand.kaputt
+315	expedition	expedition.reserve = Text	gemeldet spielstand.kaputt
+316	expedition	expedition.gipfel_m fehlt	gemeldet spielstand.kaputt
+317	expedition	expedition.gipfel_m = Text	gemeldet spielstand.kaputt
+318	expedition	expedition.gelaende fehlt	gemeldet spielstand.kaputt
+319	expedition	expedition.gelaende = Text	gemeldet spielstand.kaputt
+320	expedition	expedition.gehtage fehlt	gemeldet spielstand.kaputt
+321	expedition	expedition.gehtage = Text	gemeldet spielstand.kaputt
+322	expedition	expedition.fuer_andere fehlt	gemeldet spielstand.kaputt
+323	expedition	expedition.fuer_andere = Text	gemeldet spielstand.kaputt
+324	expedition	expedition.gipfelweg fehlt	geladen	gleich
+325	expedition	expedition.gipfelweg = Text	gemeldet spielstand.kaputt
+326	expedition	expedition.zahlen fehlt	gemeldet spielstand.kaputt
+327	expedition	expedition.zahlen = Text	gemeldet spielstand.kaputt
+328	expedition	expedition.ruhte fehlt	gemeldet spielstand.kaputt
+329	expedition	expedition.ruhte = Text	gemeldet spielstand.kaputt
+330	expedition	expedition.plan fehlt	gemeldet spielstand.kaputt
+331	expedition	expedition.plan = Text	gemeldet spielstand.kaputt
+332	expedition	expedition.lager fehlt	gemeldet spielstand.kaputt
+333	expedition	expedition.lager = Text	gemeldet spielstand.kaputt
+334	expedition	expedition.leute fehlt	gemeldet spielstand.kaputt
+335	expedition	expedition.leute = Text	gemeldet spielstand.kaputt
+336	expedition	expedition.angriff fehlt	geladen	gleich
+337	expedition	expedition.angriff = Text	geladen	gleich
+338	expedition	expedition.oben fehlt	gemeldet spielstand.kaputt
+339	expedition	expedition.oben = Text	gemeldet spielstand.kaputt
+340	expedition	expedition.ende fehlt	geladen	gleich
+341	expedition	expedition.ende = Text	geladen	gleich
+342	expedition	expedition.lagerfrage fehlt	geladen	gleich
+343	expedition	expedition.lagerfrage = Text	gemeldet spielstand.kaputt
+344	expedition	expedition.allein fehlt	geladen	gleich
+345	expedition	expedition.allein = Text	gemeldet spielstand.kaputt
+346	expedition	expedition.wege fehlt	geladen	gleich
+347	expedition	expedition.wege = Text	geladen	gleich
+348	expedition	expedition.folgen fehlt	gemeldet spielstand.kaputt
+349	expedition	expedition.folgen = Text	gemeldet spielstand.kaputt
+350	expedition	expedition.gefragt fehlt	gemeldet spielstand.kaputt
+351	expedition	expedition.gefragt = Text	gemeldet spielstand.kaputt
+352	expedition	expedition.spaehen fehlt	geladen	gleich
+353	expedition	expedition.spaehen = Text	geladen	gleich
+354	expedition	expedition.not fehlt	geladen	gleich
+355	expedition	expedition.not = Text	geladen	gleich
+356	expedition	expedition.rollen fehlt	geladen	gleich
+357	expedition	expedition.rollen = Text	geladen	gleich
+358	expedition	notfall fehlt	gemeldet spielstand.ohne_teil
+359	expedition	notfall = Zahl	gemeldet spielstand.kaputt
+360	expedition	notfall = Text	gemeldet spielstand.kaputt
+361	expedition	notfall = leere Liste	gemeldet spielstand.kaputt
+362	expedition	notfall = leeres Objekt	gemeldet spielstand.kaputt
+363	expedition	notfall = null	gemeldet spielstand.ohne_teil
+364	expedition	notfall.tote fehlt	geladen	gleich
+365	expedition	notfall.tote = Text	geladen	gleich
+366	expedition	notfall.einsaetze fehlt	gemeldet spielstand.kaputt
+367	expedition	notfall.einsaetze = Text	gemeldet spielstand.kaputt
+368	expedition	notfall.lager fehlt	geladen	gleich
+369	expedition	notfall.lager = Text	geladen	gleich
+370	expedition	teams fehlt	gemeldet spielstand.ohne_teil
+371	expedition	teams = Zahl	gemeldet spielstand.kaputt
+372	expedition	teams = Text	gemeldet spielstand.kaputt
+373	expedition	teams = leere Liste	gemeldet spielstand.kaputt
+374	expedition	teams = leeres Objekt	gemeldet spielstand.kaputt
+375	expedition	teams = null	gemeldet spielstand.ohne_teil
+376	expedition	teams.heute fehlt	gemeldet spielstand.kaputt
+377	expedition	teams.heute = Text	gemeldet spielstand.kaputt
+378	expedition	teams.zahl fehlt	gemeldet spielstand.kaputt
+379	expedition	teams.zahl = Text	gemeldet spielstand.kaputt
+380	expedition	teams.teams fehlt	gemeldet spielstand.kaputt
+381	expedition	teams.teams = Text	gemeldet spielstand.kaputt
+382	expedition	teams.zusammen fehlt	gemeldet spielstand.kaputt
+383	expedition	teams.zusammen = Text	gemeldet spielstand.kaputt
+384	expedition	teams.firmen fehlt	gemeldet spielstand.kaputt
+385	expedition	teams.firmen = Text	gemeldet spielstand.kaputt
+386	expedition	teams.belegt fehlt	gemeldet spielstand.kaputt
+387	expedition	teams.belegt = Text	gemeldet spielstand.kaputt
+388	expedition	teams.vor fehlt	gemeldet spielstand.kaputt
+389	expedition	teams.vor = Text	gemeldet spielstand.kaputt
+390	expedition	teams.seile fehlt	gemeldet spielstand.kaputt
+391	expedition	teams.seile = Text	gemeldet spielstand.kaputt
+392	expedition	teams.erlaubt fehlt	gemeldet spielstand.kaputt
+393	expedition	teams.erlaubt = Text	gemeldet spielstand.kaputt
+394	expedition	teams.getroffen fehlt	gemeldet spielstand.kaputt
+395	expedition	teams.getroffen = Text	gemeldet spielstand.kaputt
+396	expedition	teams.gesehen fehlt	gemeldet spielstand.kaputt
+397	expedition	teams.gesehen = Text	gemeldet spielstand.kaputt
+398	expedition	teams.gefragt fehlt	gemeldet spielstand.kaputt
+399	expedition	teams.gefragt = Text	gemeldet spielstand.kaputt
+400	expedition	teams.umwege fehlt	gemeldet spielstand.kaputt
+401	expedition	teams.umwege = Text	gemeldet spielstand.kaputt
+402	expedition	teams.fragen fehlt	gemeldet spielstand.kaputt
+403	expedition	teams.fragen = Text	gemeldet spielstand.kaputt
+404	expedition	teams.gerufen fehlt	gemeldet spielstand.kaputt
+405	expedition	teams.gerufen = Text	gemeldet spielstand.kaputt
+406	expedition	teams.hobby fehlt	gemeldet spielstand.kaputt
+407	expedition	teams.hobby = Text	gemeldet spielstand.kaputt
+408	expedition	seite fehlt	gemeldet spielstand.ohne_teil
+409	expedition	seite = Zahl	gemeldet spielstand.kaputt
+410	expedition	seite = Text	geladen	gleich
+411	expedition	seite = leere Liste	gemeldet spielstand.kaputt
+412	expedition	seite = leeres Objekt	gemeldet spielstand.kaputt
+413	expedition	seite = null	gemeldet spielstand.ohne_teil
+414	expedition	tourkennung fehlt	gemeldet spielstand.ohne_teil
+415	expedition	tourkennung = Zahl	gemeldet spielstand.kaputt
+416	expedition	tourkennung = Text	geladen	anders
+417	expedition	tourkennung = leere Liste	gemeldet spielstand.kaputt
+418	expedition	tourkennung = leeres Objekt	gemeldet spielstand.kaputt
+419	expedition	tourkennung = null	gemeldet spielstand.ohne_teil
+420	expedition	werte fehlt	gemeldet spielstand.ohne_teil
+421	expedition	werte = Zahl	gemeldet spielstand.kaputt
+422	expedition	werte = Text	gemeldet spielstand.kaputt
+423	expedition	werte = leere Liste	gemeldet spielstand.kaputt
+424	expedition	werte = leeres Objekt	gemeldet spielstand.kaputt
+425	expedition	werte = null	gemeldet spielstand.ohne_teil
+426	expedition	werte.vorher fehlt	gemeldet spielstand.kaputt
+427	expedition	werte.vorher = Text	gemeldet spielstand.kaputt
+428	expedition	werte.tour fehlt	geladen	anders	DANACH FEHLER Im Kern ist etwas schiefgegangen: The given key '0' was not present in the dictionary.
+429	expedition	werte.tour = Text	gemeldet spielstand.kaputt
+430	expedition	teile fehlt	geladen	gleich
+431	expedition	teile = Zahl	gemeldet spielstand.kaputt
+432	expedition	teile = Text	gemeldet spielstand.kaputt
+433	expedition	teile = leere Liste	geladen	gleich
+434	expedition	teile = leeres Objekt	gemeldet spielstand.kaputt
+435	expedition	teile = null	geladen	gleich
+436	abenteuer	stand fehlt	geladen	anders
+437	abenteuer	stand = Zahl	gemeldet spielstand.format
+438	abenteuer	stand = Text	gemeldet spielstand.format
+439	abenteuer	stand = leere Liste	gemeldet spielstand.format
+440	abenteuer	stand = leeres Objekt	geladen	anders
+441	abenteuer	stand = null	gemeldet spielstand.leer
+442	abenteuer	wuerfel fehlt	gemeldet spielstand.ohne_wuerfel
+443	abenteuer	wuerfel = Zahl	gemeldet spielstand.format
+444	abenteuer	wuerfel = Text	gemeldet spielstand.format
+445	abenteuer	wuerfel = leere Liste	gemeldet spielstand.format
+446	abenteuer	wuerfel = leeres Objekt	gemeldet spielstand.ohne_wuerfel
+447	abenteuer	wuerfel = null	gemeldet spielstand.ohne_wuerfel
+448	abenteuer	art fehlt	geladen	gleich
+449	abenteuer	art = Zahl	gemeldet spielstand.format
+450	abenteuer	art = Text	gemeldet spielstand.format
+451	abenteuer	art = leere Liste	gemeldet spielstand.format
+452	abenteuer	art = leeres Objekt	gemeldet spielstand.format
+453	abenteuer	art = null	geladen	gleich
+454	abenteuer	angaben fehlt	geladen	gleich
+455	abenteuer	angaben = Zahl	gemeldet spielstand.format
+456	abenteuer	angaben = Text	gemeldet spielstand.format
+457	abenteuer	angaben = leere Liste	gemeldet spielstand.format
+458	abenteuer	angaben = leeres Objekt	geladen	gleich
+459	abenteuer	angaben = null	geladen	gleich
+460	abenteuer	kletterer fehlt	gemeldet spielstand.ohne_kletterer
+461	abenteuer	kletterer = Zahl	gemeldet spielstand.kaputt
+462	abenteuer	kletterer = Text	gemeldet spielstand.kaputt
+463	abenteuer	kletterer = leere Liste	gemeldet spielstand.kaputt
+464	abenteuer	kletterer = leeres Objekt	gemeldet kletterer.spielstand_kaputt
+465	abenteuer	kletterer = null	gemeldet spielstand.ohne_kletterer
+466	abenteuer	kletterer.naechste fehlt	gemeldet kletterer.spielstand_kaputt
+467	abenteuer	kletterer.naechste = Text	gemeldet kletterer.spielstand_kaputt
+468	abenteuer	kletterer.liste fehlt	gemeldet kletterer.spielstand_kaputt
+469	abenteuer	kletterer.liste = Text	gemeldet kletterer.spielstand_kaputt
+470	abenteuer	koerper fehlt	gemeldet spielstand.ohne_koerper
+471	abenteuer	koerper = Zahl	gemeldet spielstand.kaputt
+472	abenteuer	koerper = Text	gemeldet spielstand.kaputt
+473	abenteuer	koerper = leere Liste	gemeldet spielstand.kaputt
+474	abenteuer	koerper = leeres Objekt	geladen	anders
+475	abenteuer	koerper = null	gemeldet spielstand.ohne_koerper
+476	abenteuer	koerper.3 fehlt	geladen	anders
+477	abenteuer	koerper.3 = Text	gemeldet spielstand.kaputt
+478	abenteuer	koerper.4 fehlt	geladen	anders
+479	abenteuer	koerper.4 = Text	gemeldet spielstand.kaputt
+480	abenteuer	koerper.5 fehlt	geladen	anders
+481	abenteuer	koerper.5 = Text	gemeldet spielstand.kaputt
+482	abenteuer	koerper.6 fehlt	geladen	anders
+483	abenteuer	koerper.6 = Text	gemeldet spielstand.kaputt
+484	abenteuer	koerper.7 fehlt	geladen	anders
+485	abenteuer	koerper.7 = Text	gemeldet spielstand.kaputt
+486	abenteuer	abenteuer fehlt	gemeldet spielstand.ohne_teil
+487	abenteuer	abenteuer = Zahl	gemeldet spielstand.kaputt
+488	abenteuer	abenteuer = Text	gemeldet spielstand.kaputt
+489	abenteuer	abenteuer = leere Liste	gemeldet spielstand.kaputt
+490	abenteuer	abenteuer = leeres Objekt	gemeldet spielstand.kaputt
+491	abenteuer	abenteuer = null	gemeldet spielstand.ohne_teil
+492	abenteuer	abenteuer.saat fehlt	gemeldet spielstand.kaputt
+493	abenteuer	abenteuer.saat = Text	gemeldet spielstand.kaputt
+494	abenteuer	abenteuer.lauf fehlt	gemeldet spielstand.kaputt
+495	abenteuer	abenteuer.lauf = Text	gemeldet spielstand.kaputt
+496	abenteuer	notfall fehlt	gemeldet spielstand.ohne_teil
+497	abenteuer	notfall = Zahl	gemeldet spielstand.kaputt
+498	abenteuer	notfall = Text	gemeldet spielstand.kaputt
+499	abenteuer	notfall = leere Liste	gemeldet spielstand.kaputt
+500	abenteuer	notfall = leeres Objekt	gemeldet spielstand.kaputt
+501	abenteuer	notfall = null	gemeldet spielstand.ohne_teil
+502	abenteuer	notfall.tote fehlt	geladen	gleich
+503	abenteuer	notfall.tote = Text	geladen	gleich
+504	abenteuer	notfall.einsaetze fehlt	gemeldet spielstand.kaputt
+505	abenteuer	notfall.einsaetze = Text	gemeldet spielstand.kaputt
+506	abenteuer	notfall.lager fehlt	geladen	gleich
+507	abenteuer	notfall.lager = Text	geladen	gleich
+508	abenteuer	seite fehlt	gemeldet spielstand.ohne_teil
+509	abenteuer	seite = Zahl	gemeldet spielstand.kaputt
+510	abenteuer	seite = Text	geladen	gleich
+511	abenteuer	seite = leere Liste	gemeldet spielstand.kaputt
+512	abenteuer	seite = leeres Objekt	gemeldet spielstand.kaputt
+513	abenteuer	seite = null	gemeldet spielstand.ohne_teil
+514	abenteuer	tourkennung fehlt	gemeldet spielstand.ohne_teil
+515	abenteuer	tourkennung = Zahl	gemeldet spielstand.kaputt
+516	abenteuer	tourkennung = Text	geladen	anders
+517	abenteuer	tourkennung = leere Liste	gemeldet spielstand.kaputt
+518	abenteuer	tourkennung = leeres Objekt	gemeldet spielstand.kaputt
+519	abenteuer	tourkennung = null	gemeldet spielstand.ohne_teil
+520	abenteuer	werte fehlt	gemeldet spielstand.ohne_teil
+521	abenteuer	werte = Zahl	gemeldet spielstand.kaputt
+522	abenteuer	werte = Text	gemeldet spielstand.kaputt
+523	abenteuer	werte = leere Liste	gemeldet spielstand.kaputt
+524	abenteuer	werte = leeres Objekt	gemeldet spielstand.kaputt
+525	abenteuer	werte = null	gemeldet spielstand.ohne_teil
+526	abenteuer	werte.vorher fehlt	gemeldet spielstand.kaputt
+527	abenteuer	werte.vorher = Text	gemeldet spielstand.kaputt
+528	abenteuer	werte.tour fehlt	geladen	anders
+529	abenteuer	werte.tour = Text	gemeldet spielstand.kaputt
+530	abenteuer	teile fehlt	geladen	gleich
+531	abenteuer	teile = Zahl	gemeldet spielstand.kaputt
+532	abenteuer	teile = Text	gemeldet spielstand.kaputt
+533	abenteuer	teile = leere Liste	geladen	gleich
+534	abenteuer	teile = leeres Objekt	gemeldet spielstand.kaputt
+535	abenteuer	teile = null	geladen	gleich
