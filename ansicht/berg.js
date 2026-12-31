@@ -467,7 +467,7 @@ function tippe(px,py){const w=cv.clientWidth,h=cv.clientHeight,pr=R.getPixelRati
 /** Beim Malen setzt ein kurzer Klick den naechsten Punkt. Drehen, schieben und naeher gehen wie immer (Punkt 5) */
 function stift(an){S.stift=an;cv.style.cursor=wc.style.cursor=an?'crosshair':''}
 // Am Berg trifft ein Klick in der Naehe eines Lagers, Sattels oder Gipfels genau diesen Platz
-const ortBei=(x,y)=>{let b=24,f=-1;for(const a of ortEl)if(a.o.feld>=0&&a.o.art!=='zone'){const p=feldOrt(a.o.feld);if(p&&!p[2]){const d=Math.hypot(p[0]-x,p[1]-y);if(d<b){b=d;f=a.o.feld}}}if(E.lager){const p=feldOrt(E.lager.feld);if(p&&!p[2]&&Math.hypot(p[0]-x,p[1]-y)<b)f=E.lager.feld}return f};
+const ortBei=(x,y,nah)=>{let b=nah,f=-1;for(const a of ortEl)if(a.o.feld>=0&&a.o.art!=='zone'){const p=feldOrt(a.o.feld);if(p&&!p[2]){const d=Math.hypot(p[0]-x,p[1]-y);if(d<b){b=d;f=a.o.feld}}}if(E.lager){const p=feldOrt(E.lager.feld);if(p&&!p[2]&&Math.hypot(p[0]-x,p[1]-y)<b)f=E.lager.feld}return f};
 const markeBei=e=>{const t=treffer.find(t=>Math.hypot(t[0]-e.offsetX,t[1]-e.offsetY)<15);if(!t)return false;ruf('marke',t[2]);return true};
 strg.addEventListener('start',()=>{if(S.folgt){S.folgt=false;ruf('bewegt')}flugz=null});
 let mausAlt=0,unten=null;
@@ -476,7 +476,7 @@ function schwebe(t){if(!t){los();return}U.uMaus.value.copy(t.punkt);U.uMausR.val
 cv.addEventListener('pointermove',e=>{if(unten||S.still||!S.K||performance.now()-mausAlt<45)return;mausAlt=performance.now();schwebe(tippe(e.offsetX,e.offsetY))});
 cv.addEventListener('pointerleave',los);
 cv.addEventListener('pointerdown',e=>{if(!S.K)return;if(sofort())return;unten=[e.offsetX,e.offsetY,e.button]});
-cv.addEventListener('pointerup',e=>{const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);if(S.stift&&S.zustand===4){const o=ortBei(e.offsetX,e.offsetY),z=S.zoneVon&&S.zoneVon.get(t.id);if(o>=0)ruf('tipp',o);else if(z!==undefined)ruf('zone',z,t.id);else ruf('tipp',t.id)}else ruf('tipp',t.id)}neu()});
+cv.addEventListener('pointerup',e=>{const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);if(S.stift&&S.zustand===4){const z=S.zoneVon&&S.zoneVon.get(t.id),o=ortBei(e.offsetX,e.offsetY,z!==undefined?10:24);if(o>=0)ruf('tipp',o);else if(z!==undefined)ruf('zone',z,t.id);else ruf('tipp',t.id)}else ruf('tipp',t.id)}neu()});
 cv.addEventListener('pointercancel',()=>{unten=null});
 cv.addEventListener('dblclick',e=>{if(S.stift||!S.K)return;const t=tippe(e.offsetX,e.offsetY);if(t){strg.dispatchEvent({type:'start'});flug(t.punkt,kam.position.clone().sub(strg.target).multiplyScalar(.45).add(t.punkt))}});
 let flugz=null;function flug(ziel,ort,ms=700){flugz={z0:strg.target.clone(),z1:ziel.clone(),p0:kam.position.clone(),p1:ort.clone(),t0:performance.now(),ms};neu()}

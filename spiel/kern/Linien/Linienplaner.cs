@@ -81,8 +81,13 @@ public sealed class Linienplaner
         double Weit(int p, int q) { double x = _g.X[p] - _g.X[q], y = _g.Y[p] - _g.Y[q], z = _g.Z[p] - _g.Z[q]; return Math.Sqrt(x * x + y * y + z * z); }
         double erlaubt = Weit(a, b) * Regeln.KorridorMal + Regeln.KorridorPlusM;
         _bild.OhneAufschlag();
-        if (schon is not null && !schon.ContainsKey(b) && _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => (f == a || !schon.ContainsKey(f)) && Weit(a, f) + Weit(f, b) <= erlaubt }) is { } weiter) return weiter;
-        return _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => Weit(a, f) + Weit(f, b) <= erlaubt })
+        var art = new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => Weit(a, f) + Weit(f, b) <= erlaubt }; var weg = _bild.Suche(new[] { a }, new[] { b }, art);
+        if (weg is not null && schon is not null && !schon.ContainsKey(b) && weg.Skip(1).Any(schon.ContainsKey))
+        {
+            var vorbei = _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => (f == a || !schon.ContainsKey(f)) && Weit(a, f) + Weit(f, b) <= erlaubt });
+            if (vorbei is not null && _bild.Kosten(vorbei, art) <= Regeln.KorridorMal * _bild.Kosten(weg, art)) return vorbei;      // ein viel schlechterer Weg ist es nicht wert
+        }
+        return weg
             ?? _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal })
             ?? throw new InvalidOperationException($"Von Feld {a} zu Feld {b} führt kein Weg");       // alle Felder hängen zusammen (P109)
     }
