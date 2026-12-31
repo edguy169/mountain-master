@@ -166,7 +166,7 @@ public sealed partial class Bergtour
         if (_toteGeklaert) return; _toteGeklaert = true; var r = Rettung!;
         foreach (var g in Gruppen)
         {
-            var tote = g.Leute.Where(l => !l.Lebt).ToArray(); if (tote.Length == 0) continue; bool Unten(Mitglied m) => Verschollenregeln.Begraben(m.Koerper.Ursache) || g.Not is { Art: Notart.InDerSpalte } s && (s.Wer == m.Nummer || s.AuchDrin.Contains(m.Nummer)); bool gesehen = g.Lebende.Any() || g.Not?.Gemeldet is not null || g.Not is { } n && n.Boten.Any(b => Gruppen[b].Lebende.Any());
+            if (g.Versteckt || Vermisste.Count > 0 && g.Leute.All(l => Vermisste.Contains(l.Nummer))) continue; var tote = g.Leute.Where(l => !l.Lebt).ToArray(); if (tote.Length == 0) continue; bool Unten(Mitglied m) => Verschollenregeln.Begraben(m.Koerper.Ursache) || g.Not is { Art: Notart.InDerSpalte } s && (s.Wer == m.Nummer || s.AuchDrin.Contains(m.Nummer)); bool gesehen = g.Lebende.Any() || g.Not?.Gemeldet is not null || g.Not is { } n && n.Boten.Any(b => Gruppen[b].Lebende.Any());
             foreach (var m in tote)
             {
                 var v = Verlauf.Vorfaelle.FirstOrDefault(x => x.Kletterer == m.Nummer && x.Art == Vorfallart.Tot); int feld = v?.Feld ?? g.Feld; var tag = v?.Tag ?? DateOnly.FromDateTime(g.Jetzt); bool weg = Unten(m), bekannt = gesehen || g.Suche is { Gefunden: true } && !weg;

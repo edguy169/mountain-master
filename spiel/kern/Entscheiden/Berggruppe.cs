@@ -169,6 +169,10 @@ public sealed class Berggruppe
     public Kern.Notfall.Notlage? Not { get; internal set; }
     /// <summary>Sie sind auf dem Weg zu jemandem in Not oder überlegen es gerade (RETTUNG Punkt 4).</summary>
     public Hilfsgang? Hilfsgang { get; internal set; }
+    /// <summary>Sie werden vermisst, und niemand weiß, wo sie sind, bis jemand sie findet.</summary>
+    internal bool Versteckt;
+    /// <summary>Sie sind bei denen, denen sie helfen, und gehören gleich zu ihnen.</summary>
+    public bool Dort { get; internal set; }
     /// <summary>Einem von ihnen ist gerade etwas passiert, und noch hat keiner etwas getan (RETTUNG Punkt 5).</summary>
     public Unglueck? Unglueck { get; internal set; }
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>

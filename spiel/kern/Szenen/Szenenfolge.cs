@@ -93,7 +93,7 @@ public sealed partial class Szenenfolge
     /// <summary>Alles auf einmal bis zum Ende, wie beim Überspringen. Offene Fragen beantwortet der Kletterer.</summary>
     public void BisZumEnde() { if (Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { int nr = s.Wahlen.ToList().FindIndex(w => w.Rat); Waehle(nr >= 0 ? nr : s.Wahlen.ToList().FindIndex(w => w.Geht)); } Spielweise = Spielweise.Ueberspringen; while (Weiter() is not null) { } }
 
-    private bool Vorbei(Berggruppe g) => g.Hilfsgang is not { Von: >= 0 } && g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
+    private bool Vorbei(Berggruppe g) => g.Hilfsgang is not { Von: >= 0 } && !g.Dort && g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
     /// <summary>Wartet die Tour auf eine Antwort, am Berg oder im Notfall?</summary>
     private bool Gefragt => _t.Frage is not null || _t.Notfrage is not null || Teamfrage is not null;
     /// <summary>Ein anderes Team will etwas vom Spieler: zusammen gehen oder Hilfe (S4.6).</summary>

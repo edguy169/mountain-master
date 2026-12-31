@@ -107,32 +107,68 @@ public sealed partial class Bergtour
         var h = g.Hilfsgang!; var halt = Gruppen.First(x => x.Nr == h.Von); if (h.Zurueck || g.Umgekehrt) { WiederZurueck(g, halt); return; }
         if (ZielVon(h) is not { } z) { Melde(g, "berg.einsatz_vorbei"); GehZurueck(g); return; }
         if (Meter(g.Feld, z.Feld) > 2 * Rettung!.Regeln.NahM && !(h.Sucht && h.Runden == 0)) { GehHin(halt, g, z, h, g.Lebende.ToList()); return; }          // sie sind inzwischen woanders
-        g.Stand = Gruppenstand.AmZiel; if (g.Not is not null) { g.Not = null; g.Hilflos = null; } z.Not!.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray())); if (z.Jetzt < g.Jetzt && z.Not.StehtBis is { } bis && bis > g.Jetzt) z.Not.Entschieden = false;
+        g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (g.Not is not null) { g.Not = null; g.Hilflos = null; } z.Not!.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray())); if (z.Jetzt < g.Jetzt && z.Not.StehtBis is { } bis && bis > g.Jetzt) z.Not.Entschieden = false;
     }
     /// <summary>Sie sind wieder dort, wo sie losgingen, und die eigene Tour geht weiter.</summary>
     private void WiederZurueck(Berggruppe g, Berggruppe halt)
     {
-        halt.Leute.AddRange(g.Leute); g.Leute.Clear(); halt.Jetzt = g.Jetzt; halt.TagFertig = g.TagFertig; halt.Fuehrer ??= g.Fuehrer; halt.Medizin += g.Medizin; g.Medizin = 0; (halt.Not, halt.Hilflos, g.Not, g.Hilflos) = (g.Not, g.Hilflos, null, null); g.Hilfsgang = null; g.Stand = Gruppenstand.Unten; halt.Stand = Gruppenstand.Unterwegs; halt.LosUm ??= halt.Beginn; halt.Seile.Clear(); halt.LetzterKoerper = Koerperstand(halt); halt.NeuEntscheiden = true; halt.Anlass = halt.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; halt.GefragtAn = -1; halt.OhneFortschritt = 0;
+        halt.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Seile.Clear(); halt.Jetzt = g.Jetzt; halt.TagFertig = g.TagFertig; halt.Fuehrer ??= g.Fuehrer; halt.Medizin += g.Medizin; g.Medizin = 0; (halt.Not, halt.Hilflos, g.Not, g.Hilflos) = (g.Not, g.Hilflos, null, null); g.Hilfsgang = null; g.Stand = Gruppenstand.Unten; halt.Stand = Gruppenstand.Unterwegs; halt.LosUm ??= halt.Beginn; halt.Seile.Clear(); halt.LetzterKoerper = Koerperstand(halt); halt.NeuEntscheiden = true; halt.Anlass = halt.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; halt.GefragtAn = -1; halt.OhneFortschritt = 0;
     }
     /// <summary>Den Weg, den sie gekommen sind, wieder zurück.</summary>
     private void GehZurueck(Berggruppe g)
     {
-        var h = g.Hilfsgang!; h.Zurueck = true; var halt = Gruppen.First(x => x.Nr == h.Von); if (g.Feld == halt.Feld) { WiederZurueck(g, halt); return; } g.Stand = Gruppenstand.Unterwegs;
+        var h = g.Hilfsgang!; h.Zurueck = true; var halt = Gruppen.First(x => x.Nr == h.Von); if (g.Feld == halt.Feld) { WiederZurueck(g, halt); return; } g.Stand = Gruppenstand.Unterwegs; g.Dort = false;
         if (!g.Abwaerts) { KehreUm(g); return; }
         var felder = g.Weg.Stellen.Take(g.Stelle).SelectMany(s => s.Glieder).Select(x => x.Feld).Append(g.Feld).ToList(); var t = new List<int>(); foreach (int f in felder) if (t.Count == 0 || t[^1] != f) t.Add(f); t.Reverse(); if (t.Count < 2) { WiederZurueck(g, halt); return; }
-        var weg = Weg.Ueber(_g, t.ToArray(), _u.Regeln, _welt.Jahr.Steht, "hilfe"); var n = new Berggruppe { Auf = weg, Ab = weg.Zurueck(), Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Jetzt, LosUm = g.Jetzt, Bescheid = true, NurHin = true, Zelt = g.Zelt, Funk = g.Funk, Medizin = g.Medizin, Hilfsgang = new Hilfsgang { Ziel = h.Ziel, Wem = h.Wem, Schritt = Einsatzschritt.Hinkommen, Von = h.Von, Zurueck = true } }; n.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Hilfsgang = null; g.Stand = Gruppenstand.Unten; var tf = g.TagFertig; int m = Ereignisse.Count; Beginne(n); n.TagFertig = tf; n.Umkehrzeit = null; if (Ereignisse.Count > m) Ereignisse.RemoveAll(e => e.Kennung == "berg.aufbruch" && Ereignisse.IndexOf(e) >= m);
+        var weg = Weg.Ueber(_g, t.ToArray(), _u.Regeln, _welt.Jahr.Steht, "hilfe"); var n = new Berggruppe { Auf = weg, Ab = weg.Zurueck(), Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Jetzt, LosUm = g.Jetzt, Bescheid = true, NurHin = true, Zelt = g.Zelt, Funk = g.Funk, Medizin = g.Medizin, Hilfsgang = new Hilfsgang { Ziel = h.Ziel, Wem = h.Wem, Schritt = Einsatzschritt.Hinkommen, Von = h.Von, Zurueck = true } }; n.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Seile.Clear(); g.Dort = false; g.Hilfsgang = null; g.Stand = Gruppenstand.Unten; var tf = g.TagFertig; int m = Ereignisse.Count; Beginne(n); n.TagFertig = tf; n.Umkehrzeit = null; if (Ereignisse.Count > m) Ereignisse.RemoveAll(e => e.Kennung == "berg.aufbruch" && Ereignisse.IndexOf(e) >= m);
     }
 
     /// <summary>Wer bei den anderen angekommen ist, gehört jetzt zu ihnen. Wurde er dort nicht mehr gebraucht, geht er zurück.</summary>
     private void RaeumeEinsaetzeAuf()
     {
+        // Findet sie heute niemand, bleiben sie, wo sie sind
+        foreach (var z in Gruppen) if (z.Versteckt && z.Stand == Gruppenstand.Unterwegs && Gruppen.All(x => x.Hilfsgang is not { Sucht: true } h || x.Stand != Gruppenstand.Unterwegs)) z.Stand = Gruppenstand.SitztFest;
         for (int i = 0; i < Gruppen.Count; i++)
         {
-            var g = Gruppen[i]; if (g.Hilfsgang is not { Von: >= 0 } h) continue; var halt = Gruppen.First(x => x.Nr == h.Von);
+            var g = Gruppen[i]; if (g.Dort && (g.Leute.Count == 0 || !Gruppen.Any(z => z.Not is { } n && z.Stand == Gruppenstand.Unterwegs && n.Kommen.Any(k => k.Wer.Contains(g.Leute[0].Nummer))))) { g.Dort = false; if (g.Leute.Count == 0) { if (g.Hilfsgang is null) g.Stand = Gruppenstand.Unten; } else if (g.Hilfsgang is null) { g.Stand = Gruppenstand.Unterwegs; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; } }
+            if (g.Hilfsgang is not { Von: >= 0 } h) continue; var halt = Gruppen.First(x => x.Nr == h.Von);
             if (g.Leute.Count == 0 || g.Stand == Gruppenstand.AlleTot || !g.Lebende.Any()) { g.Hilfsgang = null; if (g.Stand is Gruppenstand.Unterwegs or Gruppenstand.AmZiel) g.Stand = g.Leute.Count == 0 ? Gruppenstand.Unten : Gruppenstand.AlleTot; if (halt.Stand == Gruppenstand.BeiAnderen) halt.Stand = halt.Leute.Count == 0 ? Gruppenstand.Unten : Gruppenstand.AlleTot; continue; }
             if (g.Stand == Gruppenstand.Gerettet) { g.Hilfsgang = null; if (halt.Stand == Gruppenstand.BeiAnderen) halt.Stand = halt.Leute.Count == 0 ? Gruppenstand.Unten : Gruppenstand.AlleTot; continue; }
             if (g.Stand == Gruppenstand.AmZiel && ZielVon(h) is null) GehZurueck(g);
         }
+    }
+
+    // ---- Finden (P170, P178) ----------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wen eine Expedition vermisst und der Spieler sucht, und wen davon sie gefunden haben.</summary>
+    public List<int> Vermisste { get; } = new(); public List<int> GefundenVonUns { get; } = new();
+
+    /// <summary>Die Vermissten liegen irgendwo auf diesem Weg. Wo, erfährt niemand, bis sie gefunden sind.</summary>
+    internal void VerstecktDort(Berggruppe sucher, IReadOnlyList<Mitglied> wer, double anteil, bool bekannt)
+    {
+        var z = Neben(sucher); z.Leute.AddRange(wer); z.Jetzt = sucher.Jetzt; z.LosUm = z.Jetzt; z.TagFertig = sucher.TagFertig; z.LetztesWetter = sucher.LetztesWetter; z.Versteckt = true; bool runter = sucher.Abwaerts; z.Weg = runter ? z.Ab : z.Auf; z.Abwaerts = runter; z.Stelle = Math.Clamp((int)(anteil * z.Weg.Stellen.Count), 1, Math.Max(1, z.Weg.Stellen.Count - 1)); z.LetzterKoerper = Koerperstand(z); Gruppen.Add(z); Vermisste.AddRange(wer.Select(l => l.Nummer));
+        foreach (var l in wer) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, Tourrolle.Teilnehmer));
+        var opfer = wer.FirstOrDefault(l => l.Lebt && (l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst)) ?? wer.FirstOrDefault(l => l.Lebt); if (opfer is null) z.Stand = Gruppenstand.AlleTot; else { int n = Ereignisse.Count; BeginneNot(z, opfer, Notart.Liegt); Ereignisse.RemoveRange(n, Ereignisse.Count - n); z.Not!.Versorgt = true; }
+        sucher.Hilfsgang = new Hilfsgang { Ziel = z.Nr, Wem = (opfer ?? wer[0]).Nummer, Schritt = bekannt ? Einsatzschritt.Hinkommen : Einsatzschritt.Finden, Sucht = true };
+    }
+
+    /// <summary>
+    /// Sie gehen den Weg ab, den die Vermissten genommen haben. Wer rufen kann, den hört man in Rufweite. Sonst sieht man ihn, wenn man vorbeikommt, mit der Chance aus P170 für einen, dessen Ort man kennt, denn im Schnee übersieht man leicht einen. Hinauf und hinunter kommt man je einmal vorbei.
+    /// </summary>
+    private void SuchtUnterwegs(Berggruppe g)
+    {
+        var h = g.Hilfsgang!; if (h.Von >= 0 || g.Stelle >= g.Weg.Stellen.Count || Gruppen.FirstOrDefault(x => x.Nr == h.Ziel) is not { } z || !g.Lebende.Any()) return; double weit = Meter(g.Feld, z.Feld); bool lebt = z.Lebende.Any(), nah = weit <= Rettung!.Regeln.NahM || g.Weg.Stellen[g.Stelle].Glieder.Any(x => x.Feld == z.Feld);
+        if (z.Versteckt)
+        {
+            bool sicher = h.Schritt == Einsatzschritt.Hinkommen ? nah : lebt && z.Lebende.Any(l => l.Koerper.EntscheidetMit) && BekommtMit(g, z); int pass = g.Abwaerts ? 2 : 1;
+            if (!sicher && nah && (h.Runden & pass) == 0) { h.Runden |= pass; sicher = _w.Random() < Rettung.Regeln.Findet(_welt.Regeln, g.Lebende.Max(l => l.Koerper.Koennen(Faehigkeit.Orientierung)), g.Lebende.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)), _welt.Regeln.VermisstOrt("gesehen_heute"), Rettung.Regeln.SuchrundeStunden, Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)), 1); }
+            if (!sicher) return; z.Versteckt = false; GefundenVonUns.AddRange(z.Leute.Select(l => l.Nummer)); foreach (var l in g.Lebende) Verlauf.Geholfen.Add(l.Nummer); var wer = g.Lebende.FirstOrDefault(l => l.Spieler) ?? g.Lebende.First(); foreach (var l in z.Leute.ToArray()) Melde(g, l.Lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { wer.Nummer, l.Nummer }); h.Schritt = Einsatzschritt.Hinkommen;
+            if (!lebt) { g.Hilfsgang = null; if (!g.Abwaerts) KehreUm(g); return; }
+        }
+        if (!z.Lebende.Any() || z.Stand != Gruppenstand.Unterwegs) { g.Hilfsgang = null; Melde(g, "berg.einsatz_vorbei"); if (!g.Abwaerts) KehreUm(g); return; }
+        if (!nah) { if (g.Abwaerts == z.Abwaerts || Meter(g.Weg.Stellen[^1].FeldBis, z.Feld) < weit || !g.Abwaerts) return; }
+        // Sie sind bei ihm. Ab jetzt sind sie eine Gruppe, versorgen ihn und bringen ihn hinunter
+        g.Hilfsgang = null; g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (z.Not is { } n) n.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray())); else { z.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Seile.Clear(); g.Stand = Gruppenstand.Unten; }
     }
 
     /// <summary>In diesem Notfall ist der Spieler Helfer oder Opfer, oder er ist auf dem Weg dorthin. null, wenn nichts ist.</summary>
@@ -141,7 +177,7 @@ public sealed partial class Bergtour
         get
         {
             if (Rettung is null || Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler && l.Lebt)) is not { } g) return null;
-            if (g.Hilfsgang is { Zurueck: false } h && Gruppen.FirstOrDefault(x => x.Nr == h.Ziel)?.Leute.FirstOrDefault(l => l.Nummer == h.Wem) is { } wem) return new(h.Schritt == Einsatzschritt.Hinkommen && h.Sucht ? Einsatzschritt.Finden : h.Schritt, wem, null, ZielVon(h)?.Not?.Gemeldet is not null, true);
+            if (g.Hilfsgang is { Zurueck: false } h && !(h.Sucht && g.Abwaerts && g.Stelle >= g.Weg.Stellen.Count) && Gruppen.FirstOrDefault(x => x.Nr == h.Ziel)?.Leute.FirstOrDefault(l => l.Nummer == h.Wem) is { } wem) return new(h.Schritt == Einsatzschritt.Hinkommen && h.Sucht ? Einsatzschritt.Finden : h.Schritt, wem, null, ZielVon(h)?.Not?.Gemeldet is not null, true);
             if (g.Not is not { } n || n.Art == Notart.Toter || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } o) return null; double haelt = Haelt(g, n, o, g.Lebende); bool selbst = o.Spieler || n.Art == Notart.SitzenFest || Helfer(g, n).All(l => !l.Spieler);
             return new(selbst ? Einsatzschritt.Selbst : !n.Versorgt ? Einsatzschritt.Versorgen : n.Unterwegs ? n.BisStelle < g.Weg.Stellen.Count ? Einsatzschritt.BisZumHubschrauber : Einsatzschritt.Hinunterbringen : n.Entschieden ? Einsatzschritt.Warten : Einsatzschritt.Lage, o, haelt, n.Gemeldet is not null, !selbst);
         }
@@ -155,6 +191,7 @@ public sealed partial class Bergtour
         if (Einsatz is not { Abbrechen: true } || Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler && l.Lebt)) is not { } g) return false; Frage = null; _offen = null; Notfrage = null; _notOffen = null; var ich = g.Lebende.First(l => l.Spieler);
         if (g.Hilfsgang is { } h)
         {
+            if (h.Sucht && h.Von < 0) { Melde(g, "berg.einsatz_abgebrochen", new[] { ich.Nummer, h.Wem }); g.Hilfsgang = null; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; return true; }
             if (h.Von < 0) { g.Hilfsgang = null; if (ZielVon(h) is { } y) Melde(y, "berg.hilfe_verweigert", new[] { ich.Nummer }); g.NeuEntscheiden = true; return true; }
             Melde(g, "berg.einsatz_abgebrochen", new[] { ich.Nummer, h.Wem }); if (ZielVon(h) is { } z) { ImStich(g, z, ich); foreach (var k in z.Not!.Kommen.Where(k => k.Wer.Contains(ich.Nummer)).ToArray()) z.Not.Kommen.Remove(k); } GehZurueck(g); return true;
         }

@@ -3096,7 +3096,7 @@
  },
  "berg.einsatz_abgebrochen": {
   "1": {"person": "du", "text": "You stop here. You can't do more for {wen}."},
-  "2": {"person": "du", "text": "You turn round and leave {wen} to the others."},
+  "2": {"person": "du", "text": "You turn round. There is nothing more you can do for {wen}."},
   "3": {"person": "du", "text": "You say that you are going back, and you go."},
   "4": {"person": "dich", "text": "{wer} gives up and turns round."},
   "5": {"person": "dich", "text": "{wer} isn't coming any further."},

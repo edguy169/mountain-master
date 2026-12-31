@@ -5,7 +5,7 @@ public static class Leitentexte
 {
     private static readonly string[] Tagwerks =
     {
-        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben", "expedition.tag_zuschauen", "expedition.tag_erkunden",
+        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben", "expedition.tag_zuschauen", "expedition.tag_erkunden", "expedition.tag_suchen",
     };
     private static readonly string[] Bergaufgabes =
     {

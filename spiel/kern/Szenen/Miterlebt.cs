@@ -11,7 +11,7 @@ namespace MountainMaster.Kern.Szenen;
 internal sealed class Miterlebt
 {
     private const double Frueh = 6, Los = 10, Zurueck = 16;
-    private static readonly HashSet<Tagwerk> Unterwegs = new() { Tagwerk.WegVorbereiten, Tagwerk.LastenTragen, Tagwerk.Runde, Tagwerk.ZumLager, Tagwerk.Gipfelgang, Tagwerk.Hinunter, Tagwerk.SeilePruefen, Tagwerk.Abbauen, Tagwerk.AufEigeneFaust, Tagwerk.KleineTour, Tagwerk.Besuchen, Tagwerk.Erkunden };
+    private static readonly HashSet<Tagwerk> Unterwegs = new() { Tagwerk.WegVorbereiten, Tagwerk.LastenTragen, Tagwerk.Runde, Tagwerk.ZumLager, Tagwerk.Gipfelgang, Tagwerk.Hinunter, Tagwerk.SeilePruefen, Tagwerk.Suchen, Tagwerk.Abbauen, Tagwerk.AufEigeneFaust, Tagwerk.KleineTour, Tagwerk.Besuchen, Tagwerk.Erkunden };
     // Was dem passiert, der gerade geht, sehen nur die, die mit ihm gehen
     private static readonly HashSet<string> Unfall = new(StringComparer.Ordinal) { "berg.tot", "berg.verletzt_schwer", "berg.erschoepft" };
     // Das entscheidet die Gipfelgruppe am Berg, gemeldet wird es am obersten Lager

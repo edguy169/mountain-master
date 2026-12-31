@@ -141,6 +141,7 @@ public sealed partial class Bergtour
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
         if (g.Hilfsgang is { Schritt: <= Einsatzschritt.Ausruestung }) { g.NotfrageOffen = false; if (PlaneEinsatz(g)) return; }
+        if (g.Hilfsgang is { Sucht: true }) SuchtUnterwegs(g);
         if (g.Unglueck is not null) { g.NotfrageOffen = false; Loese(g); return; }
         if (g.FrageOffen) { g.FrageOffen = g.NeuEntscheiden = false; _wieder = true; Entscheide(g, leute, g.Anlass); _wieder = false; return; }
         if ((g.Jetzt - g.LosAb).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
