@@ -49,3 +49,31 @@ Schwere A: 16 von 16 bestätigt.
 | P1-52 | bestätigt, eher C | d/abent_pack.py 122 "Ténéré" -8; "Amazon" -30 | keine Warnung beim Packen, aber beide Zahlen stehen nebeneinander. Nordpol: 54 Tage Essen für 51, trotzdem ab Tag 4 halbe Rationen |
 | P1-53 | nicht nachstellbar | d/abent_pack.py, 40 Läufe mit 66 bis 130 Tagen | Regel steht so im Code (Abenteuer/AbenteuerGefahren.cs 131-133: nur bis zum nächsten Ausweg) |
 | P1-54 | bestätigt (Code) | oberflaeche/seiten_abenteuer.js 35, SpielwerteAbenteuer.cs 298, 331 | |
+
+## Schwere B, Prüfer 2 bis 5
+
+| Alt | Urteil | Befehl / Beleg | Fälle, Ursache |
+|---|---|---|---|
+| P2-F1 | bestätigt | g/Gleich.dll lernen 25 | Felder daneben 0 % in 4 Touren. Welt/Lernen.cs Geklettert, Vorbeigehen nur aus der Karriere gerufen |
+| P2-F2 | bestätigt (Code) | grep GehHeim MeldetSich LehntAb | kein Aufrufer. Doppelt mit P4-F4 |
+| P2-F3 | bestätigt (Code) | grep "SelbstEinteilen =" | nur beim Laden |
+| P2-F4 | bestätigt (Code) | grep Gruppenplan | nur Leiten/SpielkernLeiten.cs 27, liest niemand |
+| P2-F5 | bestätigt | g/Gleich.dll aus 8 | Eiger: 8 von 8 Umkehr, Frage davor war eine andere. Bergtour.cs 164, BergtourSchlafen.cs 70 ohne Blick auf den Spieler |
+| P2-F6 | bestätigt (Code) | SpielwerteExpedition.cs 228 | nur Mögliches wird gezeigt |
+| P2-F8 | bestätigt (Code) | grep Flaschenplan | nur beim Laden gesetzt |
+| P3-F2 | bestätigt | pruef summen --ab 8 --zahl 1 --alles | Depot 105 kg wird Zeltmaterial (45 auf 150) |
+| P3-F3 | bestätigt | pruef zwilling --ab 18 --zahl 1 | anderer Text ab Klick 12 |
+| P3-F5 | bestätigt | pruef stil --ab 1 --zahl 10 | 20 von 20 Gruppe weg und frei an |
+| P3-F7 | bestätigt | pruef erbe --ab 1 --zahl 20 | 13 von 13 neue Gruppen erben |
+| P3-F8 | bestätigt | pruef abent --ab 1 --zahl 400 | 3 natürliche Trennungen: alte Gruppe verirrt, neue nicht |
+| P3-F10 | bestätigt | pruef klickwechsel --leer --ab 8 --zahl 1 | Tag 10 auf 0, 39 auf 49 Tage, Essen 107 auf 127 |
+| P3-F12 | bestätigt | pruef tod --ab 1 --zahl 60 | Todeszeilen nur Name und Ursache |
+| P4-F4 | bestätigt (Code) | ExpeditionMorgen.cs 59, 121 | Spieler ausgenommen |
+| P4-F6 | bestätigt | s2/Gleich.dll abbrille 10; expbrille 15 | 400 Abenteuer und 60 Expeditionen, 0 Verluste |
+| P4-F10 | bestätigt | s2/Gleich.dll weisen 200 (auch UMKEHR=1) | Westflanke 152 oben 7 tot gegen 117 und 2. BergtourEntscheiden.cs 280 |
+| P5-E6 | bestätigt | Lauf.dll art nordwand7 6000; Tests tafel nose 4000 | waghalsig 3,19 gegen 3,85 Tote je 100; Nose 91 % gegen 94 % oben |
+| P5-E7 | bestätigt | Lauf.dll koennen denali 2400 | Stufe 8: 54 Tote, Stufe 10: 68, davon 62 Absturz ab Lager 1 |
+| P5-E8 | bestätigt | bergspur matterhorn 154; schlafen.py 600 | 121,7 h, 9 von 600 |
+| P5-E11 | bestätigt | schlafen.py 600 | 213 von 600 Nachtlager am Vormittag |
+| P5-E12 | bestätigt | abenteuer sahara_nord_sued Saat 1 bis 30; wueste.py | 22 von 30 mit Fluss |
+| P5-E13 | bestätigt | bergspur mittellegi 485 | unten 2327 m, dann 20 h zurück auf 3329 m |
