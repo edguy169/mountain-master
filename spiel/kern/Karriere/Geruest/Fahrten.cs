@@ -148,6 +148,7 @@ public sealed class Fahrten
         if (!_k.Bestand.Lebt(wer) || !Frei(wer, f.Abreise, f.Rueckkehr)) return false;
         f.LeuteListe.Add(wer);
         TrageBei(wer, f);
+        _k.Verteiler.Melde(new KommtDazu(f, wer));
         return true;
     }
 

@@ -25,6 +25,8 @@ public sealed record VomBergZurueck(Fahrt Fahrt, Bergergebnis Ergebnis) : Meldun
 /// <summary>Alle sind wieder zuhause. Danach gibt es die Fahrt nicht mehr.</summary>
 public sealed record FahrtVorbei(Fahrt Fahrt) : Meldung;
 public sealed record FahrtGeplatzt(Fahrt Fahrt, Platzgrund Grund) : Meldung;
+/// <summary>Jemand kommt erst später zu einer geplanten Fahrt dazu.</summary>
+public sealed record KommtDazu(Fahrt Fahrt, int Wer) : Meldung;
 /// <summary>Einer fährt nicht mit, obwohl er eingeplant war.</summary>
 public sealed record NichtDabei(Fahrt Fahrt, int Wer, Ausfallgrund Grund) : Meldung;
 

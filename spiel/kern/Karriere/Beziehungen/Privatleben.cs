@@ -17,6 +17,8 @@ internal sealed class Zweisam
     public readonly List<(int Tag, int Stufe, int Schwere)> Touren = new();
     /// <summary>Was er ihm über eine Fahrt gesagt hat.</summary>
     public readonly Dictionary<int, (int Stufe, Gesagt Was)> Gesagt = new();
+    /// <summary>Was für ihn im Basislager schon bezahlt ist, solange die Fahrt nicht begonnen hat: Fahrt und Betrag.</summary>
+    public readonly SortedDictionary<int, int> Bezahlt = new();
     /// <summary>Touren, von denen er noch nicht die Wahrheit weiß: Tag, Stufe, ob gelogen, Ziel.</summary>
     public readonly List<(int Tag, int Stufe, int Luege, string Ziel)> Unklar = new();
     /// <summary>Ärger der letzten zwölf Monate, weil er zu lange weg war (P255).</summary>
@@ -36,7 +38,7 @@ internal sealed class Zweisam
         ["n"] = new JsonArray((int)Offen, OffenGefragt ? 1 : 0, Schwarm, Treffen, Zuletzt, NachDemBeruf ? 1 : 0, Ruhig, Gute, AlleinSeit, Gewarnt ? 1 : 0, Entschuldigt ? 1 : 0, ZuhauseBis, WillSeit, Hingehalten, NeinZusammen, NeinUmzug, ReiseBis, WohntSeit, Kaufwunsch, Kinderwunsch ? 1 : 0, PartnerWill ? 1 : 0,
             Angesprochen ? 1 : 0, VaterZuhause ? 1 : 0, Heimlich, UrlaubBis, UrlaubTage, UrlaubKinder ? 1 : 0),
         ["unklar"] = new JsonArray(Unklar.SelectMany(x => new JsonNode?[] { x.Tag, x.Stufe, x.Luege, x.Ziel }).ToArray()), ["frei"] = Angespart, ["letzter"] = Liste(Letzter), ["geld"] = Liste(Geld), ["nein"] = Liste(Nein.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value })), ["touren"] = Liste(Touren.SelectMany(t => new[] { t.Tag, t.Stufe, t.Schwere })),
-        ["gesagt"] = Liste(Gesagt.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value.Stufe, (int)x.Value.Was })), ["weg"] = new JsonArray(WegAerger.SelectMany(x => new JsonNode?[] { x.Tag, x.Minus }).ToArray()), ["reisen"] = new JsonArray(Reisen.SelectMany(x => new JsonNode?[] { x.Tag, x.Plus }).ToArray()),
+        ["gesagt"] = Liste(Gesagt.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value.Stufe, (int)x.Value.Was })), ["weg"] = new JsonArray(WegAerger.SelectMany(x => new JsonNode?[] { x.Tag, x.Minus }).ToArray()), ["bezahlt"] = Liste(Bezahlt.SelectMany(x => new[] { x.Key, x.Value })), ["reisen"] = new JsonArray(Reisen.SelectMany(x => new JsonNode?[] { x.Tag, x.Plus }).ToArray()),
     };
     private static JsonArray Liste(IEnumerable<int> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     public static Zweisam Lies(JsonNode j)
@@ -48,6 +50,7 @@ internal sealed class Zweisam
         foreach (var x in L("nein").Chunk(2)) z.Nein[x[0]] = x[1]; foreach (var x in L("touren").Chunk(3)) z.Touren.Add((x[0], x[1], x[2])); foreach (var x in L("gesagt").Chunk(3)) z.Gesagt[x[0]] = (x[1], (Gesagt)x[2]);
         foreach (var x in j["weg"]!.AsArray().Chunk(2)) z.WegAerger.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>())); foreach (var x in j["reisen"]!.AsArray().Chunk(2)) z.Reisen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>()));
         foreach (var x in j["unklar"]!.AsArray().Chunk(4)) z.Unklar.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<string>()));
+        if (j["bezahlt"] is not null) foreach (var x in L("bezahlt").Chunk(2)) z.Bezahlt[x[0]] = x[1];
         return z;
     }
 }
@@ -82,9 +85,11 @@ public sealed partial class Beziehungsthema
         Frage("kinderwunsch", (f, w) => { if (w == 0) Z.Kinderwunsch = true; });
         Auf<MonatVorbei>(_ => { if (K.SpielerLebt) MonatMitPartner(); });
         Auf<FahrtGeplant>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) ErfaehrtPlan(m.Fahrt); });
+        Auf<KommtDazu>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) ErfaehrtPlan(m.Fahrt); });
         Auf<FahrtBeginnt>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) FaehrtLos(m.Fahrt); });
         Auf<FahrtVorbei>(m => WiederZuhause(m.Fahrt));
-        Auf<FahrtGeplatzt>(m => Z.Gesagt.Remove(m.Fahrt.Nr));
+        Auf<FahrtGeplatzt>(m => { Z.Gesagt.Remove(m.Fahrt.Nr); PartnerBleibtDoch(m.Fahrt); });
+        Auf<NichtDabei>(m => { if (IstSpieler(m.Wer)) { Z.Gesagt.Remove(m.Fahrt.Nr); PartnerBleibtDoch(m.Fahrt); } });
         Auf<Umgezogen>(m => ZiehenUm(m.Wer, m.Nach));
         Auf<Geheiratet>(m => { if (IstSpieler(m.Wer)) { Z.WohntSeit = Z.WohntSeit == 0 ? Tag : Z.WohntSeit; Schreibe(m.Partner, TextRef.Von("karriere_beziehungen.geheiratet", ("wer", Name(m.Partner)))); } });
         Auf<KindGeboren>(m => { if (IstSpieler(m.Elternteil)) { Z.Kinderwunsch = false; Schreibe(Er, TextRef.Von("karriere_beziehungen.kind_da")); } });
@@ -195,7 +200,7 @@ public sealed partial class Beziehungsthema
     {
         if (!Ich.Allein || !Lebt(wer)) return;
         var (a, b) = (Ich, _leben[wer]); int ich = K.Spieler;
-        foreach (var (l, andere) in new[] { (a, wer), (b, ich) }) { (l.Stand, l.Partner, l.PartnerFrau, l.Seit, l.Heirat, l.WohntMit, l.WirdZusammen, l.WirdHeiraten, l.WirdGetrennt, l.WirdNeu) = (Familienstand.Zusammen, andere, Wer(andere).Frau, Tag, 0, false, 0, 0, 0, 0); l.WirdKind.Clear(); }
+        foreach (var (l, andere) in new[] { (a, wer), (b, ich) }) { (l.Stand, l.Partner, l.PartnerFrau, l.Seit, l.Heirat, l.WohntMit, l.WirdZusammen, l.WirdHeiraten, l.WirdGetrennt, l.WirdNeu) = (Familienstand.Zusammen, andere, Wer(andere).Frau, Tag, 0, false, 0, 0, 0, 0); if (l.KindVon == 0) l.WirdKind.Clear(); }
         MerkeLeben(wer, b);
         var gesagt = Z.Gesagt; int bekannt = Math.Max(1, Z.Ruhig); var alt = Z; Z = new Zweisam { Offen = alt.Offen, OffenGefragt = true }; Z.Touren.AddRange(alt.Touren); foreach (var (k, v) in alt.Nein) Z.Nein[k] = v; if (gesagt.TryGetValue(0, out var luege)) Z.Gesagt[0] = luege;
         Z.Ruhig = Math.Max(D.RuhigBis(Zuege(wer)), Math.Min(bekannt, D.RuhigHoechstens(Zuege(wer))));
@@ -233,7 +238,7 @@ public sealed partial class Beziehungsthema
         return n;
     }
     private bool IstDabei(Fahrt f, int partner) => partner != 0 && (f.Leute.Contains(partner) || _begleiter.GetValueOrDefault(f.Nr) == partner);
-    private bool KleinesKind(Leben l) => !l.KinderWeg && Juengstes(l) < 6;
+    private bool KleinesKind(Leben l) => Juengstes(l) < 6;
 
     private void MonatMitPartner()
     {
@@ -283,7 +288,7 @@ public sealed partial class Beziehungsthema
     private bool PruefeTrennung(bool anlass)
     {
         if (!HabPartner) return false;
-        int er = Er; double punkt = D.Punkt(Zuege(er), Ich.Heirat > 0 ? DateOnly.FromDayNumber(Ich.Heirat).Year : null, MinderjaehrigeVon(Ich) > 0), unter = punkt - ErMag;
+        int er = Er; double punkt = D.Punkt(Zuege(er), Ich.Heirat > 0 ? DateOnly.FromDayNumber(Ich.Heirat).Year : null, KinderDaheim(Ich) > 0), unter = punkt - ErMag;
         if (unter <= -D.WiederGut) Z.Gewarnt = Z.Entschuldigt = false;
         if (unter <= 0) return true;
         if (!Z.Gewarnt)
@@ -366,7 +371,7 @@ public sealed partial class Beziehungsthema
             if (!HabPartner) return null;
             var l = Ich; var w = new List<TextRef>(); string n = Name(Er);
             if (Z.WillSeit > 0) w.Add(TextRef.Von("karriere_beziehungen.will_heiraten", ("wer", n))); if (Z.Kaufwunsch > 0) w.Add(TextRef.Von("karriere_beziehungen.will_kaufen", ("wer", n))); if (Z.PartnerWill && Z.Angesprochen && l.Kinder.Count == 0) w.Add(TextRef.Von("karriere_beziehungen.will_kind", ("wer", n))); if (Z.ReiseBis > 0) w.Add(TextRef.Von("karriere_beziehungen.will_reise", ("wer", n)));
-            w.Add(TextRef.Von("karriere_beziehungen.partner_" + (ErMag >= 80 ? "4" : ErMag >= 65 ? "3" : D.Punkt(Zuege(Er), l.Heirat > 0 ? DateOnly.FromDayNumber(l.Heirat).Year : null, MinderjaehrigeVon(l) > 0) is var p && ErMag >= p + D.WiederGut ? "2" : ErMag >= p ? "1" : "0"), ("wer", n)));
+            w.Add(TextRef.Von("karriere_beziehungen.partner_" + (ErMag >= 80 ? "4" : ErMag >= 65 ? "3" : D.Punkt(Zuege(Er), l.Heirat > 0 ? DateOnly.FromDayNumber(l.Heirat).Year : null, KinderDaheim(l) > 0) is var p && ErMag >= p + D.WiederGut ? "2" : ErMag >= p ? "1" : "0"), ("wer", n)));
             int kommt = _leben[Mutter].WirdKind.Where(t => t > Tag).DefaultIfEmpty(0).Min();
             return new(Er, DateOnly.FromDayNumber(l.Seit), l.WohntMit && Z.AlleinSeit == 0, l.Heirat > 0 ? DateOnly.FromDayNumber(l.Heirat) : null, Z.Kinderwunsch, kommt > 0 && kommt - Tag < 245 ? DateOnly.FromDayNumber(kommt) : null, l.Kinder.Select(DateOnly.FromDayNumber).ToArray(), Z.Gewarnt, w);
         }
@@ -467,7 +472,7 @@ public sealed partial class Beziehungsthema
         double km = Leuteregeln.Orte.Km(Wer(wer).Heimat, ort); if (km <= 50) return true;
         var h = K.Geld.Haushalt(wer); if (h.Wohnung == Wohnung.Camping) return true;       // wer zusammen im Zelt lebt, kommt überall mit
         var z = l.Partner != 0 ? Zuege(l.Partner) : 0; double s = l.Partner != 0 ? Sympathie(l.Partner, wer) : 80;
-        bool schulkind = !l.KinderWeg && l.Kinder.Any(t => (Tag - t) / Jahr is >= 6 and < 18);
+        bool schulkind = l.Kinder.Any(t => !l.Fort.Contains(t) && (Tag - t) / Jahr is >= 6 and < 18);
         string hier = Wohnland(wer), dort = LandVon(ort, Wer(wer).Land); bool sprache = hier == dort || D.SelbeSprache(hier, dort);
         // Der Partner eines NPCs zieht mit um, mit Schulkind nur dorthin, wo man dieselbe Sprache spricht (P196)
         if (l.Partner == 0) return !schulkind || sprache;
@@ -479,7 +484,8 @@ public sealed partial class Beziehungsthema
     private bool _ziehenGerade;
     private void ZiehenUm(int wer, string nach)
     {
-        if (_ziehenGerade || _leben.Finde(wer) is not { HatPartner: true, Partner: > 0 and var p } l || Wer(p).Heimat == nach || !Lebt(p)) return;
+        if (_ziehenGerade || _leben.Finde(wer) is not { HatPartner: true, Partner: > 0 and var p } || !Lebt(p)) return;
+        if (Wer(p).Heimat == nach) { if (IstSpieler(wer) || IstSpieler(p)) Z.AlleinSeit = 0; return; }       // wieder am selben Ort, dann leben sie auch wieder zusammen
         _ziehenGerade = true;
         bool mit = !IstSpieler(wer) && !IstSpieler(p) || Mitgezogen(wer, p, nach);
         if (mit) { K.Leute.ZiehtUm(p, nach); if (IstSpieler(wer) || IstSpieler(p)) Z.AlleinSeit = 0; }
@@ -589,7 +595,7 @@ public sealed partial class Beziehungsthema
             {
                 int kosten = K.Geld.Kosten(ich, f.Ziel, f.Art, f.Leute.Count + 1, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1).Selbstkosten + K.Zeit.Reise(ich, f.Ziel, f.Abreise).Kosten;
                 if (!K.Geld.Zahle(ich, kosten, Zahlgrund.Reise)) { Schreibe(er, TextRef.Von("karriere_beziehungen.geld_reicht_nicht_mit", ("wer", Name(er)))); return; }
-                _begleiter[f.Nr] = er;
+                _begleiter[f.Nr] = er; Z.Bezahlt[f.Nr] = kosten;
             }
             Wirkt(er, ich, 0, D.Mitkommen.Ja); return;
         }
@@ -597,8 +603,12 @@ public sealed partial class Beziehungsthema
         Anlass(-D.Mitkommen.Nein, "nicht_mitgenommen");
     }
 
+    /// <summary>Bis zur Abreise lässt sich alles zurückholen, auch was für den Partner im Basislager schon bezahlt war.</summary>
+    private void PartnerBleibtDoch(Fahrt f) { if (K.SpielerLebt && _begleiter.GetValueOrDefault(f.Nr) == Er && Z.Bezahlt.Remove(f.Nr, out int geld)) { _begleiter.Remove(f.Nr); K.Geld.Bekomme(K.Spieler, geld, Einnahme.Zurueck); } }
+
     private void FaehrtLos(Fahrt f)
     {
+        Z.Bezahlt.Remove(f.Nr);
         if (!HabPartner || IstDabei(f, Er)) return;
         if (Z.ZuhauseBis > Tag && f.Rueckkehr.DayNumber - f.Abreise.DayNumber > 7) { Z.ZuhauseBis = 0; BrichtVersprechen("karriere_beziehungen.doch_gefahren"); }
     }
