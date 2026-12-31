@@ -1,6 +1,6 @@
 # Bericht LAWINEN Teil 1 (Schnee, Lawinen, Erdbeben)
 
-Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeige (L7) wartet, bis S4e mit Teil B fertig ist, und steht als „Bitte S4e“ in `STAND.md` und `BRUECKE.md`. Geeicht wurde nichts.
+Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeige (L7) übernimmt S6 (SPIELTEST-2, Teil D), was dafür schon da ist, steht in `BRUECKE.md`. Geeicht wurde nichts.
 
 **An keinem Berg ändern sich die Toten um mehr als die Hälfte.** Am Everest sah es mit 400 Expeditionen kurz so aus (0,63 zu 0,95 von 100). Dort sterben oft mehrere auf einmal, deshalb habe ich mit 1.600 nachgemessen, dann sind es 0,74 zu 0,81. Am meisten ändert sich der Mont Blanc (plus 22 %, 0,13 zu 0,16) und die Annapurna (plus 22 %).
 
@@ -72,11 +72,13 @@ So viele Lawinen kommen je 100 Tage von selbst über die Hänge auf der Route (r
 - **Mittellegigrat:** Die Ursache ist FIX-12. Die Vorschau rechnet seitdem mit dem, was die Leute wirklich sehen. Vorher empfahl sie Können 4 in Fels, Eis und Ausdauer, jetzt 5. Mit 5 sinkt die Gefahr von 44 auf 27. Ich habe die Erwartung in der Prüfung geändert, siehe Frage 1.
 - **Stunde für Stunde (0,00001 Abweichung):** Ursache behoben, wieder grün.
 
-@@TEMPO@@
+## Rechenzeit
+
+Die kleinen Lawinen kosten bei einer Expedition 0 % mehr (Everest, je dreimal gemessen, 78,9 gegen 78,9 Sekunden für 150 Expeditionen). Erlaubt waren 3 %.
 
 ## Gegenprobe
 
-@@PROBE@@
+30 eigene Stellen verdreht, 29 fallen auf. Im ersten Durchgang blieben sechs unbemerkt. Für drei davon gibt es jetzt eine Prüfung (übersehene Hänge, Pause nach dem Beben, zerstörte Lager), zwei änderten am Spiel gar nichts und wurden durch echte ersetzt. Die letzte bleibt unbemerkt, weil sie doppelt gesichert ist: Was ein Beben ausgelöst hat, steht im Spielstand und kommt auch beim Nachrechnen genau gleich heraus.
 
 ## Gesamtlauf
 

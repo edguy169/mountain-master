@@ -13,7 +13,8 @@ public static class AlteSeileTests
     [Pruefung]
     public static void Nie_droht_mehr_als_die_Grenze()
     {
-        if (Ort.Karte(Ort.Eiger) is null) throw new PruefungFaelltAus("die Karte vom Eiger ist hier nicht da"); using var k = KletterHilfe.Neu(1); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "die Karte"); k.BaueWelt(1963, 1); var g = k.Gelaende!; var u = k.Unterwegs.Gefahren; var arten = Enum.GetValues<Einschlag>(); var z = new Kern.Zufall(3); int da = 0;
+        if (Ort.Karte(Ort.Eiger) is null) throw new PruefungFaelltAus("die Karte vom Eiger ist hier nicht da"); using var k = KletterHilfe.Neu(1); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "die Karte"); k.BaueWelt(1963, 1); var g = k.Gelaende!; var u = k.Unterwegs.Gefahren; var arten = Enum.GetValues<Einschlag>().Where(a => a != Einschlag.Klein).ToArray();      // kleine Lawinen haben ihren eigenen Wurf je Flanke und brauchen diese Grenze nicht (LAWINEN L4)
+         var z = new Kern.Zufall(3); int da = 0;
         for (int i = 0; i < 60000; i++)
         {
             int f = (int)z.RandInt(0, g.N - 1); var tag = new DateOnly(1963, 1, 1).AddDays((int)z.RandInt(0, 700)); double uhr = z.RandInt(0, 23); if (i % 50 == 0 && g.LawinenHang[f] != 0) u.GehtAb(g.LawinenHang[f], tag, uhr);
