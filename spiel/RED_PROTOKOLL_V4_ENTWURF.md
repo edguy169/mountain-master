@@ -37,4 +37,4 @@ Bisher spielen und messen die Prüfer. So findet man große Fehler, kleine Ände
 
 **Kein weiterer Probelauf (Auftraggeber, 31.12.2026).** Als Nächstes kommen die echten Läufe. Schwerpunkt sind dort die Arten, die in diesem Spiel am häufigsten vorkamen: 1 Sonderweg für den Spieler, 3 Übergang nur halb ausgeführt, 6 Entscheidung ohne den Spieler, 26 gebaut und nie angeschlossen, 29 Text passt nicht zur Lage. Nach jeder Behebung wird zuerst nach Art 2 gesucht: Wo passiert dasselbe noch?
 
-**Die echten Läufe:** Prototyp, wenn S4c, S4e, S6 und RETTUNG fertig und die Funde aus dem Probelauf behoben sind, vor dem Eichen. World Mode, wenn die Seiten stehen (Schritt 8).
+**Die echten Läufe:** Prototyp, wenn S4c, S4e, S6 und RETTUNG fertig und die Funde aus dem Probelauf behoben sind, vor dem Eichen. World Mode in zwei Teilen: der Kern, sobald Expeditionen und Ereignisse abgenommen sind (Prüfer 2, 3, 4, 7, 8, dann 6), die Seiten, sobald sie stehen (Prüfer 1, 5, dann 6).

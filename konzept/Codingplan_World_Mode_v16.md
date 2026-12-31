@@ -10,7 +10,9 @@ Die Pause vom 26.12.2026 ist vorbei. Schritt 1 bis 6 sind fertig, zuletzt FIX-11
 | --- | --- | --- |
 | 7 | Expeditionen, Seiten, Ereignisse zuhause mit schlichten Arbeitstexten | Expeditionen freigegeben, Seiten warten auf S4e und S6 |
 | Texte | Englisch und Deutsch, macht der Textchat nach den Texten am Berg | wartet |
-| 8 | RED für das Ganze, Welt eichen, Probekarrieren, zuletzt fertig zum Veröffentlichen (Installer, Updates) | wartet, bis der Expedition Mode geeicht ist |
+| 8a | RED für den Kern (Regeln ohne Seiten): Schalter, Übergänge, Gleichheit, die zwei Listenprüfer, Gegenprüfer | sobald Expeditionen und Ereignisse abgenommen sind, neben dem Prototyp |
+| 8b | RED für die Seiten: Spieler und Verstand, ganze Karrieren über die Knöpfe | sobald die Seiten stehen |
+| 8c | Welt eichen, Probekarrieren, zuletzt fertig zum Veröffentlichen (Installer, Updates) | wartet, bis der Expedition Mode geeicht ist |
 
 ## Ziel und Umfang
 
@@ -96,6 +98,8 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
 | Texte | der Chat, der die Texte am Berg überarbeitet | Alle Texte des World Mode, Englisch und Deutsch (WM7.4 und der Textteil von WM7.3), nach `spiel/TEXTREGELN.md` | nach den Texten am Berg |
 | **8 Schluss** | | In dieser Reihenfolge: RED für das Ganze und beheben (WM8.1), Welt eichen (WM8.3), Probekarrieren (WM8.2), zuletzt fertig zum Veröffentlichen mit Installer und Updates (WM8.4) | erst, wenn der Expedition Mode fertig geeicht ist. Er ist die Voraussetzung für die Welt |
+
+Geändert am 31.12.2026 (Auftraggeber): RED für den World Mode wartet nicht mehr auf das Eichen, sondern läuft neben dem Prototyp (8a und 8b). Funde, die nur an ungeeichten Zahlen hängen, kommen in `spiel/ZAHLEN_OFFEN.md` und zählen nicht als Fehler.
 
 Nachgemeldet am 31.12.2026 (Auftraggeber): Erdbeben (Saison, Rettung, Zeitung, Folgen zuhause) und Schuld nach einer Lawine gehören zu Schritt 7, WM4.1 und WM7.3. Auftrag `spiel/AUFTRAG_LAWINEN.md` Teil 2 und 3.
 
