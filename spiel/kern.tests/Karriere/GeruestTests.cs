@@ -349,10 +349,11 @@ public static class GeruestTests
         var kern = k.Kern;
         k.Weiter(5);
         string vorher = Weltprobe.Stand(k);
+        int welt = kern.Kartei.Anzahl; Ist.Gleich(k.Bestand.Anzahl, welt, "nur die Leute der Welt"); Ist.Wahr(welt is >= 200 and <= 205, "200, dazu Organisatoren, die der Staat sich am Anfang holt (P161, P279)");
         kern.Werte.NeueTour();
-        Ist.Gleich(202, kern.Kartei.Anzahl, "die 200 der Welt und die zwei des neuen Teams");
+        Ist.Gleich(welt + 2, kern.Kartei.Anzahl, "die Welt und die zwei des neuen Teams");
         kern.Werte.NeueTour();
-        Ist.Gleich(202, kern.Kartei.Anzahl, "die zwei vom letzten Mal sind weg");
+        Ist.Gleich(welt + 2, kern.Kartei.Anzahl, "die zwei vom letzten Mal sind weg");
         k.Bestand[k.Bestand.Lebende[7].Nummer].Kletterer.Koennen[0] = 5;
         foreach (var p in k.Bestand.Alle) Ist.Wahr(kern.Kartei.Finde(p.Nummer) == p.Kletterer, p.Name + " steht noch in der Kartei");
         Ist.Gleich(vorher, Weltprobe.Stand(k), "an der Welt hat sich nichts geändert");
