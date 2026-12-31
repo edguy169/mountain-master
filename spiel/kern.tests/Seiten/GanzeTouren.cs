@@ -62,7 +62,7 @@ public sealed class GanzeTour : IDisposable
         if (!gleichHin) Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
         while (Hier != Seitennamen.Bericht)
         {
-            Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(60) == 0) Lade();
+            Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(LadeJe) == 0) Lade();
             switch (Hier)
             {
                 case Seitennamen.AmBerg: Szenen++; if (Werte["umplanen"]!.GetValue<bool>() && Zufall(40) == 0) { Klick("umplanen"); break; } if (Zufall(80) == 0) { Klick("spielweise", ("nr", Zufall(2))); break; } if (ende && Zufall(5) == 0) { Klick("spielweise", ("nr", 2)); break; } if (Zufall(40) == 0) { Blaettere(); break; }
@@ -163,6 +163,8 @@ public sealed class GanzeTour : IDisposable
     }
     /// <summary>Steht dieser Text auf einer Seite, wird gespeichert und aufgehört. So kommen die Bildschirmfotos an Stellen, die selten sind.</summary>
     public static string? Halt { get; set; }
+    /// <summary>So selten wird mittendrin neu geladen, im Mittel nach so vielen Klicks. Weniger heißt, mehr Fehler beim Laden finden.</summary>
+    public static int LadeJe { get; set; } = 60;
     private sealed class Gefunden : Exception { }
     public static readonly string[] Gebiete = { "massiv_09_yosemite", "massiv_06_eiger_moench_jungfrau", "massiv_01_everest" };
     public void Dispose() { _s.Dispose(); Ort.Aufraeumen(_ordner); }

@@ -123,6 +123,11 @@ public static class Fix12Tests
     {
         double vor = 0, wirklich = 0, fehler = 0; foreach (var x in Stellen("Freerider", 8, 8, 1500)) { vor += x.Vorher; wirklich += x.Wirklich; fehler += x.Fehler * x.Fehler; } fehler = Math.Sqrt(fehler);
         Ist.Wahr(Math.Abs(vor - wirklich) < 4 * fehler, $"vorher {vor:0.000}, wirklich {wirklich:0.000} ± {fehler:0.000}");
+        // Wer Absturzstellen besser erkennt, stürzt seltener, und das steht auch in der Warnung
+        var welt = BewegungHilfe.Welt(Ort.Yosemite, 2010, 7001); var u = Unterwegs.Baue(JahrTests.Daten, welt); var g = welt.Gelaende; var st = Weg.Auf(g, g.Routen.First(x => x.Name == "Freerider"), BewegungHilfe.Regeln, false, welt.Jahr.Steht).Stellen.First(x => x.Klettern && x.Wert == 7);
+        double Sturz(int risiko) { var k = Kletterer_(8, 8); k.Koennen[(int)Faehigkeit.Risiko] = (byte)risiko; var ko = new Kern.Koerper(k, KoerperHilfe.Regeln); KoerperHilfe.Regeln.BeginneTour(ko, new Zufall(1)); return u.FrageNurKlettern(new[] { new Geher(k, ko, Ausstattung.Neueste(welt.Jahr, new[] { Teil.Helm })) { KenntWeg = true } }, st, new Vorgehen { Seil = Seilart.OhneSeil }, new DateOnly(2010, 9, 5), 10, null).JeKletterer[0].Sturz; }
+        double soll = u.Gefahren.Augen(Kern.Gefahren.Gefahrensorte.Sturz, 10) / u.Gefahren.Augen(Kern.Gefahren.Gefahrensorte.Sturz, 1); BewegungHilfe.Nahe(soll, Sturz(10) / Sturz(1), .02, "so viel seltener wie beim Würfeln"); Ist.Wahr(soll < .9, "das macht einen Unterschied");
+        Console.WriteLine($"       Vorher zu viel oder zu wenig gewarnt: " + string.Join(", ", new[] { 3, 5, 8, 10 }.Select(r => $"Einschätzung {r}: Sturz {1 / u.Gefahren.Augen(Kern.Gefahren.Gefahrensorte.Sturz, r) - 1:+0%;-0%;0%}, Stein {1 / u.Gefahren.Augen(Kern.Gefahren.Gefahrensorte.Stein, r) - 1:+0%;-0%;0%}")));
     }
 
     /// <summary>Wer allein ist und ein Seil dabeihat, sichert sich selbst (P140). Wer ohne Seil gehen will, nimmt es nur zum Abseilen.</summary>
