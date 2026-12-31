@@ -120,7 +120,8 @@ public sealed partial class Spielwerte
         if (x.Sturmfrage is not null) l.Add(new(T(Leitentexte.Sturm.Frage), (T("seite.spiel_entscheiden"), () => Frage(Sturm))));
         if (MeinAuftrag is { } a) l.Add(new(T("seite.spiel_dein_tag", ("was", Aufgabentext(a.Was, a.Nach))), (T("seite.spiel_selbst_gehen"), GeheEtappe), (T("seite.spiel_heute_bleiben"), () => { Teile(_t.Ich, Tagwerk.Ruhen, a.Von); return Seitennamen.Expedition; })) { Grund = Grundtext(x.Warum(_t.Ich, a)) }); else if (l.Count == 0) l.Add(Wartet(x));
         if (x.Angriff is { Zurueck: false }) l.Add(new(T("seite.spiel_gipfelteam"), (T("seite.spiel_zurueckrufen"), () => { x.RufeZurueck(); return Seitennamen.Expedition; })));
-        foreach (var g in _t.Gruende) l.Add(g == Haltegrund.ZeitReichtNicht ? new(T(Leitentexte.Schluessel(g)), (T("seite.spiel_weiter_versuchen"), () => { _t.Gruende.Remove(g); return Seitennamen.Expedition; }), (T("seite.spiel_abbrechen"), () => Frage(Aufgeben))) : new(T(Leitentexte.Schluessel(g)))); return l.Take(3).ToList();
+        foreach (var g in _t.Gruende) l.Add(g == Haltegrund.ZeitReichtNicht ? new(T(Leitentexte.Schluessel(g)), (T("seite.spiel_weiter_versuchen"), () => { _t.Gruende.Remove(g); return Seitennamen.Expedition; }), (T("seite.spiel_abbrechen"), () => Frage(Aufgeben))) : new(T(Leitentexte.Schluessel(g)))); if (VorDemStart) l.Add(new(T("seite.plan_pruefen"), (T("seite.plan_pruefen_knopf"), () => Seitennamen.Planung)) { Grund = T("seite.plan_pruefen_grund") });
+        return l.Take(3).ToList();
     }
     public string JetztErledigen(int nr, int knopf) => !_t.Laeuft ? _kern.Ablauf.Seite : Jetzt().ElementAtOrDefault(nr) is { } d && knopf >= 0 && knopf < d.Knoepfe.Length ? d.Knoepfe[knopf].Tu() : Seitennamen.Expedition;
 
@@ -268,15 +269,23 @@ public sealed partial class Spielwerte
 
     // ---- Planung und Fragen -------------------------------------------------------------------------------------------------------------------------------------------
 
+    private static readonly string[] Reservenamen = { "seite.plan_reserve_knapp", "seite.plan_reserve_normal", "seite.plan_reserve_viel" };
+    private static Kern.Reserve Reservestufe(Leiten.Expedition x) => Enum.GetValues<Kern.Reserve>().MinBy(r => Math.Abs(x.P.Lager.ReserveAnteil(r) - x.Reserve));
+    /// <summary>Noch ist kein Tag vergangen, und die eigene Figur leitet.</summary>
+    private bool VorDemStart => Ex is { } x && !_t.Unterwegs && x.Heute == x.Beginn && x.Chef.M.Spieler;
+
     public JsonObject Planung()
     {
         JsonObject Z(string id, string name, string wert, bool aendern, IEnumerable<int>? leute = null) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["gesichter"] = leute is null ? new JsonArray() : Liste(leute.Take(8).Select(n => (JsonNode?)Gesicht(n))), ["aendern"] = aendern };
         var z = new List<JsonNode?> { Z("route", "seite.ziel_route", _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielname, KannUmplanen || KannWechseln), Z("stil", "seite.ziel_stil", Stilzeile, false), Z("wer", "seite.spiel_plan_wer", string.Join(", ", _t.Leute.Select(n => K(n).Vorname)), false, _t.Leute), Z("ausruestung", "seite.spiel_plan_ausruestung", T("seite.packliste_rucksaecke"), true) };
-        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes.ToString(), false)); if (x.Rollen.Count > 0) z.Add(Z("rollen", "seite.spiel_plan_rollen", "", KannRollen, x.Rollen.Values.Distinct())); } return new JsonObject { ["titel"] = Bergname(Berg), ["zurueck"] = T(_t.Unterwegs ? "seite.alle_nav_berg" : "seite.alle_nav_expedition"), ["zeilen"] = Liste(z), ["termine"] = Termine(), ["kann_absagen"] = !_t.Unterwegs && !ZiehtAb, ["leiste"] = Leiste(Seitennamen.Planung) };
+        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes == 0 ? "0" : x.Letztes + ": " + string.Join(", ", Enumerable.Range(1, x.Letztes).Select(i => Fmt.Meter(Math.Round(x.Lager[i].Hoehe / 10) * 10))), false));
+            var runden = x.Anpassungshoehen.ToList(); z.Add(Z("anpassung", "seite.plan_anpassung", runden.Count == 0 ? T("seite.plan_anpassung_keine") : string.Join(", ", runden.Select(h => Fmt.Meter(Math.Round(h / 10) * 10))), false));
+            z.Add(Z("reserve", "seite.plan_reserve", T(Reservenamen[(int)Reservestufe(x)]), VorDemStart));
+            z.Add(Z("funk", "seite.plan_funk", JaNein(x.Funk), VorDemStart)); z.Add(Z("bericht", "seite.plan_bericht", JaNein(x.Wetterbericht), VorDemStart)); if (x.Rollen.Count > 0) z.Add(Z("rollen", "seite.spiel_plan_rollen", "", KannRollen, x.Rollen.Values.Distinct())); } return new JsonObject { ["titel"] = Bergname(Berg), ["zurueck"] = T(_t.Unterwegs ? "seite.alle_nav_berg" : "seite.alle_nav_expedition"), ["zeilen"] = Liste(z), ["termine"] = Termine(), ["kann_absagen"] = !_t.Unterwegs && !ZiehtAb, ["leiste"] = Leiste(Seitennamen.Planung) };
     }
     public string PlanAendern(string id)
     {
-        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
+        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (Ex is { } ex && VorDemStart && id is "reserve" or "funk" or "bericht") { if (id == "funk") ex.Funk = !ex.Funk; else if (id == "bericht") ex.Wetterbericht = !ex.Wetterbericht; else ex.SetzeReserve((Kern.Reserve)(((int)Reservestufe(ex) + 1) % 3)); return Seitennamen.Planung; } if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
     }
     public string AbsagenFragen() { if (!_t.Laeuft || _t.Unterwegs) return TourSeite; return Frage(Ex is null ? Absagen : Abbrechen); }
 

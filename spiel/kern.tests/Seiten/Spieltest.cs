@@ -113,7 +113,7 @@ public static class Spieltest
             }
             Ist.Gleich(Seitennamen.Expedition, hier, "unerwartete Seite"); var j = t.Werte["jetzt"]!.AsArray(); string jetzt = Jetzt(t), plan = string.Join("; ", t.Werte["plan"]!.AsArray().Select(x => S(x!["name"]) + " " + S(x["wert"])));
             if (aus is not null && jetzt != vorher) aus.WriteLine($"{S(t.Werte["leiste"]!["datum"])} {S(t.Werte["leiste"]!["ort"])} | {jetzt} | {plan}"); vorher = jetzt;
-            if (Streng) Ist.Wahr(j.Count > 0 && j.Any(x => S(x!["grund"]).Length > 0 || x["knoepfe"]!.AsArray().Count > 1), "unter „Was jetzt?“ steht nicht, warum: " + jetzt); var erster = j.FirstOrDefault(x => x!["knoepfe"]!.AsArray() is { Count: > 0 } k && !S(k[0]).Contains("back"));
+            if (Streng) Ist.Wahr(j.Count > 0 && j.Any(x => S(x!["grund"]).Length > 0 || x["knoepfe"]!.AsArray().Count > 1), "unter „Was jetzt?“ steht nicht, warum: " + jetzt); var erster = j.FirstOrDefault(x => x!["knoepfe"]!.AsArray() is { Count: > 0 } k && !S(k[0]).Contains("back") && S(k[0]) != "Open the plan");
             bool wartet = erster is not null && S(erster["knoepfe"]![0]).Contains("anyway"); gewartet = wartet ? gewartet + 1 : 0;          // zehn Tage wartet er auf gutes Wetter, dann geht er trotzdem los
             if (wartetBesser && jetzt.Contains("Better wait", StringComparison.Ordinal) && n < 200) { t.Klick("vorspulen", ("wie", "tag")); continue; } if (erster is null || wartet && gewartet < 10) t.Klick("vorspulen", ("wie", t.Werte["abstieg"]!.GetValue<bool>() ? "ereignis" : "tag")); else t.Klick("jetzt", ("nr", erster["nr"]!.DeepClone()), ("knopf", 0));
         }

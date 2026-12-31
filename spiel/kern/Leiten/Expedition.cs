@@ -60,7 +60,11 @@ public sealed partial class Expedition
     /// <summary>Teilt der Spieler selbst ein? Dann gilt nur, was er sagt, und wer keinen Auftrag hat, ist frei.</summary>
     public bool SelbstEinteilen { get; set; }
     /// <summary>Die Reserve des Spielers, sonst die des Leiters.</summary>
-    public double Reserve { get; }
+    public double Reserve { get; private set; }
+    /// <summary>Vor dem ersten Tag legt, wer leitet, die Reserve selbst fest (P68). Das Essen im Basislager wächst oder schrumpft mit.</summary>
+    public void SetzeReserve(Kern.Reserve r) { if (Heute != Beginn) return; double neu = P.Lager.ReserveAnteil(r); Lager[0].Rationen *= (1 + neu) / (1 + Reserve); Reserve = neu; }
+    /// <summary>Die Höhen, zu denen die Runden zum Anpassen gehen (P173).</summary>
+    public IEnumerable<double> Anpassungshoehen => P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen).Select(i => HoeheVon(i + 1)).Where(h => h > Koerperregeln.BeginnM);
     /// <summary>Was das Gelände vom letzten Lager bis zum Gipfel zulässt, danach richtet sich, wie viele zusammen gehen.</summary>
     public Gipfelgelaende Gelaende { get; init; } = Gipfelgelaende.SteilOderUnbekannt;
     /// <summary>Gehtage vom Basislager bis zum letzten Ort mit Straße oder Flugplatz.</summary>

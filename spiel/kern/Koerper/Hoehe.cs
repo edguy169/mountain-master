@@ -58,6 +58,8 @@ public sealed partial class Koerperregeln
         return a;
     }
     private const double _beginnM = 2500;
+    /// <summary>Darunter braucht sich keiner an die Höhe zu gewöhnen.</summary>
+    public const double BeginnM = _beginnM;
 
     /// <summary>
     /// Um so viel ändert sich die Höhenkrankheit an einem Tag, wenn er hier schläft und auf <paramref name="anpassung"/> angepasst ist. Unter null wird er gesund.

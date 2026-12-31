@@ -48,13 +48,14 @@ public sealed partial class Spielwerte
     private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
+    private bool MitFlaschen => MitLagern && Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
     private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
 
     private void SetzeStil(Expeditionsart a)
     {
         _z.Stil = a; var (von, bis) = Traeger(a); _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.Hochtraeger, a == Expeditionsart.Unterstuetzt && _z.Hochtraeger == 0 ? 4 : a == Expeditionsart.Belagerung && _z.Hochtraeger < 13 ? 20 : von, bis);
         if (a == Expeditionsart.AlleinOhneSeil) _z.Frei = true;                      // ohne Seil heißt immer frei (P126)
-        if (!MitTraegern) _z.Flaschen = false; if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
+        if (!MitLagern) _z.Flaschen = false; if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
     }
 
     // ---- Wählen -------------------------------------------------------------------------------------------------------------------
@@ -98,7 +99,10 @@ public sealed partial class Spielwerte
         l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
         if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
-        if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); }
+        if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
+        if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
+        // ANNAHME: ab der Höhe, bis zu der man sich oben erholt, sagt die Figur, was ohne Lager fehlt
+        if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe")));
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
         l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
         return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["hinweis"] = OhneRoute || _z.Linien.Gewaehlt is not null || Zielroute is not { } zr ? "" : Freihinweis(zr.Id) };
@@ -146,7 +150,7 @@ public sealed partial class Spielwerte
             case "solo": if (Weise(_z.Stil) == Expeditionsart.Alpinstil) SetzeStil(Allein ? Expeditionsart.Alpinstil : Expeditionsart.Allein); break;
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
-            case "flaschen": if (MitTraegern) _z.Flaschen = !_z.Flaschen; break;
+            case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }
