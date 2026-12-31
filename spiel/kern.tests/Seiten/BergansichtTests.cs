@@ -57,8 +57,8 @@ public static class BergansichtTests
     [Pruefung]
     public static void Eine_Linie_ziehen_Umweg_nehmen_fertig_machen_und_planen()
     {
-        // An der Salathé Wall kennt er Umwege, am Anfang der Nose auf der neuen Karte (25.12.2026) keinen
-        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var felder = g.Route("ROUTE_EL_CAPITAN_SALATH_WALL")!.Felder;
+        // An der North America Wall kennt er Umwege (Karte vom 31.12.2026)
+        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var felder = g.Route("ROUTE_EL_CAPITAN_NORTH_AMERICA_WALL")!.Felder;
         b.Sende("route", "zeichnen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("linie", "werte")!["felder"]!.GetValue<string>() == "", "noch keine Linie");
         b.Sende("berg3d", "feld", F(felder[0], "linie")); var bild = b.Hole("berg3d", "bild")!; Ist.Wahr(Felder(bild["ringe"]!).Contains(felder[1]), "nach dem ersten Feld haben die Nachbarn einen Ring");
         b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(felder.Skip(1).Take(20).Where((_, i) => i is < 5 or > 8).Select(f => (JsonNode?)f).ToArray()) });
