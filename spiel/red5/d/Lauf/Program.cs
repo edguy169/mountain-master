@@ -48,6 +48,29 @@ switch (args.Length > 0 ? args[0] : "")
         Console.WriteLine($"{Opt("route")} {jahr}: Satz vom Klettern ohne Seil in {mit} von {zahl} Alleingaengen mit Seil im Gepaeck");
         break;
     }
+    case "wand":   // P1-3: Routen mit leichtem Weg zum selben Ziel, bei denen es trotzdem die eigene schwere Route hinunter geht
+    {
+        using var k = W.Neu(Opt("karte"), 1990, 1); var g = k.Gelaende!; var m = typeof(Spielkern).GetMethod("Abstieg", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+        foreach (var r in g.Routen)
+        {
+            if (r.Felder.Length < 2 || r.LeichtesterWeg || Math.Max(r.WertFels, r.WertEis) < 4) continue;
+            if (!g.RoutenAmZiel(r.Ziel).Any(n => g.Routen[n].LeichtesterWeg && g.Routen[n].Felder.Length > 1 && g.Routen[n].Id != r.Id)) continue;
+            Weg w; try { w = (Weg)m.Invoke(k, new object[] { r }); } catch (Exception e) { Console.WriteLine($"FEHLER {r.Id} {e.InnerException?.Message}"); continue; }
+            var fr = new HashSet<int>(r.Felder); bool eigen = w.Stellen.Count(x => fr.Contains(x.FeldBis)) >= 0.95 * w.Stellen.Count;
+            Console.WriteLine($"{(eigen ? "WAND" : "weg")} {r.Id} Fels {r.WertFels} Eis {r.WertEis}");
+        }
+        break;
+    }
+    case "oben":   // P1-29: letzte Wegstuecke unter dem Gipfel
+    {
+        using var k = W.Neu(Opt("karte"), 1975, 1); var g = k.Gelaende!;
+        foreach (var r in g.Routen.Where(r => r.Id.Contains(Opt("wort", ""))))
+        {
+            var t = string.Join(" ", r.Felder.TakeLast(8).Select(f => $"{f}:{Math.Round((double)g.Z[f])}/{g.Lager[f]}"));
+            Console.WriteLine($"{r.Id}: letzte Felder Hoehe/Lagerplatz: {t}");
+        }
+        break;
+    }
     case "spalte":   // wo noch zu P3-F1: welche Angaben die abgespaltene Gruppe verliert
     {
         using var k = W.Neu(Opt("karte"), 1990, 100); var r = k.Gelaende!.Route(Opt("route"))!;

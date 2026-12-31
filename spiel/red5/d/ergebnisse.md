@@ -27,3 +27,25 @@ Schwere A: 16 von 16 bestätigt.
 - P1-41: nur Berg (BergtourEntscheiden.cs 329). Abenteuer nicht betroffen: d/Abkehr --zahl 100, 53 mal Umkehren, 0 übergangen.
 - P1-44: d/Hoch --ab 1 --zahl 100: 64 von 100 zu hoch, 53 zu niedrig. Gleiche Rechnung SpielwerteExpedition.cs 164, SpielwerteWand.cs 64.
 - P1-42 (nur gelesen): g.Beginn auch in BergtourZeit.cs 27 (wach seit), Bergtour.cs 142 (Höchstdauer), BergtourSchlafen.cs 20 und 90.
+
+## Schwere B, Prüfer 1
+
+| Alt | Urteil | Befehl / Beleg | Fälle, Ursache, wo noch |
+|---|---|---|---|
+| P1-3 | bestätigt | d/Lauf D.dll wand --karte <jede massiv_*>; Lauf.dll tour Nose | 2085 Kletterrouten (1591 ab Wert 5) mit leichtem Weg zum Gipfel gehen trotzdem die eigene Route hinunter, 208 Karten; Snowdon Great Slab dabei. Teams/SpielkernTeams.cs Abstieg |
+| P1-4 | bestätigt | red5/a/wege.py <Kartenordner> spiel/massive | 217 Routen Weg-Abschnitt mit Feld ab 4, 16 ab 6, 7 reine Wege; Reintal 29 von 180 Weg-Feldern, bis 7 |
+| P1-5 | bestätigt (Code) | Entscheiden/Entscheidung.cs Aufloesen 233-258 | keine Rückfrage vor Teilen oder Umkehren; gilt Berg und, ähnlich, Abenteuer |
+| P1-15 | bestätigt | d: vielspiel 3016/2061/4005 | 11 von 91 Klicks. Ursache: Entscheiden/Bergtour.cs 149 (Zusammenbruch: bis 6 mal 8 Stunden Ruhe ohne Halt) |
+| P1-16 | bestätigt | d/route_zurueck.py 106 107 108 | 3 von 3, Nächte 7 auf 1. Ursache: Seiten/Spiel/SpielwertePacken.cs 36 (Packseite schreibt Naechte/Packliste schon beim Ansehen) |
+| P1-17 | bestätigt, Entscheidung | Seeds 105, 301-305 | 6 von 6 Start 0 oder 1 Uhr |
+| P1-27 | bestätigt (Code) | Leiten/ExpeditionLager.cs 266-285 | Gipfel ist kein Haltegrund; im eigenen Lauf kein Gipfelerfolg erreicht |
+| P1-28 | bestätigt | d/exped.py 3 Annapurna (STIL=porters WUERFELN=1) | "Someone has died." ohne Namen, 2 mal. Seiten/Spiel/SpielwerteExpedition.cs 114, en.json 1299 |
+| P1-29 | bestätigt, Ursache gefunden | red5/a/nanga.py; D.dll oben | Lagerfeld = Gipfelfeld 144963. Leiten/Expeditionskarte.cs 273: Zelt neben die Linie darf auch auf das Gipfelfeld. Wo noch: jede Route, bei der ein Nachbar der letzten Felder der Gipfel ist |
+| P1-30 | bestätigt | d/exped.py 4 Everest tag 150 April (STIL=Siege WUERFELN=1) | nach "I go on alone" 62 Tage "The summit team is on its way", dann Out of time. Leiten/ExpeditionMorgen.cs 180 und ExpeditionTag (GipfelAuftraege); genaue Stelle offen |
+| P1-31 | bestätigt | d/exped.py 111 Annapurna | 114, 106, 489, 243, 478 Tage. ExpeditionLager.cs 14 |
+| P1-46 | bestätigt (Code) | Szenen/Szenenfolge.cs 217 | |
+| P1-47 | bestätigt (Code) | Seiten/Spiel/SpielwerteExpedition.cs 108 | "Everything is packed" ohne jede Prüfung |
+| P1-51 | bestätigt (Code) | Szenen/Tourende.cs 44-47, Leiten/Tourverlauf.cs 131 | |
+| P1-52 | bestätigt, eher C | d/abent_pack.py 122 "Ténéré" -8; "Amazon" -30 | keine Warnung beim Packen, aber beide Zahlen stehen nebeneinander. Nordpol: 54 Tage Essen für 51, trotzdem ab Tag 4 halbe Rationen |
+| P1-53 | nicht nachstellbar | d/abent_pack.py, 40 Läufe mit 66 bis 130 Tagen | Regel steht so im Code (Abenteuer/AbenteuerGefahren.cs 131-133: nur bis zum nächsten Ausweg) |
+| P1-54 | bestätigt (Code) | oberflaeche/seiten_abenteuer.js 35, SpielwerteAbenteuer.cs 298, 331 | |
