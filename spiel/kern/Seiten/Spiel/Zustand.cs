@@ -111,6 +111,7 @@ public sealed class Tourstand
     /// <summary>Was der letzte Tag am Berg gebracht hat, in ganzen Sätzen, und bis wohin die Seile vorher hingen (SPIELTEST-2, Punkt 14).</summary>
     public List<string> Abend { get; set; } = new();
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
+    public string Ruf { get; set; } = "";
     public bool Zurueck { get; set; }
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();

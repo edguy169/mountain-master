@@ -267,6 +267,8 @@ public sealed partial class Expedition
     /// <summary>Ruft jemand von außen um Hilfe, etwa ein anderes Team am selben Berg?</summary>
     public Func<DateOnly, bool>? Notruf { get; set; }
     private sealed record Merkzettel(bool GutesWetter, Dictionary<int, int> Wo, HashSet<int> Krank, HashSet<int> Not, bool EssenKnapp, int Tote, int LagerDa);
+    /// <summary>Wer oben nicht mehr weiterkann, so wie es auch bei den eigenen Leuten das Vorspulen anhält.</summary>
+    internal IEnumerable<int> InNot() => Da.Where(x => x.Wo > 0 && Schwer(x)).Select(x => x.Nummer);
     private Merkzettel Merke() => new(WetterWirdGut(), Leute.ToDictionary(x => x.Nummer, x => x.Wo), Da.Where(x => IstKrank(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Da.Where(x => x.Wo > 0 && Schwer(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Lager.Sum(l => l.Rationen) < Da.Count() * TageUebrig, Leute.Count(x => !x.M.Lebt), Lager.Count(l => l.Steht));
     private bool WetterWirdGut() => Berg.Vorhersage(Heute, Basislager.WetterTageGut + 1, Hier.M.Koerper.Koennen(Faehigkeit.Risiko)).Skip(1).All(p => p == Phase.Gut);
     private Expeditionsteilnehmer Hier => Da.FirstOrDefault(x => x.M.Spieler) ?? Chef;
