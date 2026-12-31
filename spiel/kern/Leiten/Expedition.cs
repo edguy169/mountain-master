@@ -224,6 +224,7 @@ public sealed partial class Expedition
     public IReadOnlyList<Tagesauftrag> Vorschlag()
     {
         if (ZiehtAb) return Abzug();
+        if (Fragt is not null) return Da.Select(t => t.Wo > 0 ? new Tagesauftrag(t.Nummer, Tagwerk.Hinunter, t.Wo, 0, 1) : new Tagesauftrag(t.Nummer, Tagwerk.Ruhen, 0, 0)).ToList();
         bool schlecht = Berg.Wetter(Heute) != Phase.Gut && Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] != Phase.Gut;
         var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Leute.Count < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
         bool Frei(Expeditionsteilnehmer t) => t.Da && !r.ContainsKey(t.Nummer);

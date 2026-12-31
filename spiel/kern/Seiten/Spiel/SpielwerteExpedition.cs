@@ -107,6 +107,14 @@ public sealed partial class Spielwerte
         if (RueckwegFehlt()) l.Add(new(T("seite.warnung_rueckweg"), (T("seite.warnung_rueckweg_packen"), () => Seitennamen.Packliste)));
         if (_t.OhneRoute) { if (Gruppe is not null) l.Add(ErstAnsehen()); return l; }
         if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) }); return l; }
+        if (x.Fragt is { } stand)
+        {
+            var wahl = new List<(string, Func<string>)>();
+            if (x.KannNochmal) wahl.Add((T("seite.spiel_nochmal"), () => { x.NochEinVersuch(); return Seitennamen.Expedition; }));
+            if (KannWechseln) wahl.Add((T("seite.grund_andere_route"), RouteSuchen));
+            wahl.Add((T("seite.spiel_heimfahren"), () => { x.FahrHeim(); return NachTag(); }));
+            l.Add(new(T("seite.spiel_wie_weiter"), wahl.ToArray()) { Grund = T("seite.spiel_wie_weiter_" + (x.Leute.Any(p => p.WarOben) && !x.KannNochmal ? "oben" : stand == Expeditionsstand.ZeitVorbei ? "zeit" : stand == Expeditionsstand.NachUnglueckSchluss ? "unglueck" : "keiner")) }); return l;
+        }
         if (x.AlleinFrage) l.Add(new(T("seite.spiel_allein_frage"), (T("seite.spiel_entscheiden"), () => Frage(AlleinWeiter))));
         if (x.LagerFrage is not null) l.Add(new(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), (T("seite.spiel_entscheiden"), () => Frage(LagerWeg))));
         if (x.Sturmfrage is not null) l.Add(new(T(Leitentexte.Sturm.Frage), (T("seite.spiel_entscheiden"), () => Frage(Sturm))));
@@ -127,7 +135,7 @@ public sealed partial class Spielwerte
         {
             int tage = wie == "tag" ? 1 : wie == "woche" ? 7 : 14; for (int i = 0; i < tage; i++) { string s = TuUnten(Warten); if (s != Seitennamen.Expedition) return s; if (wie == "ereignis" && Aussichten(1)[0] == Phase.Gut) break; } return Seitennamen.Expedition;
         }
-        if (Ex.LagerFrage is not null) return Frage(LagerWeg); if (Ex.AlleinFrage) return Frage(AlleinWeiter); int bis = ZiehtAb ? 60 : wie == "tag" ? 1 : wie == "woche" ? 7 : 60;
+        if (Ex.Fragt is not null && Ex.Leute.All(p => !p.Da || p.Wo == 0)) return Seitennamen.Expedition; if (Ex.LagerFrage is not null) return Frage(LagerWeg); if (Ex.AlleinFrage) return Frage(AlleinWeiter); int bis = ZiehtAb ? 60 : wie == "tag" ? 1 : wie == "woche" ? 7 : 60;
         for (int i = 0; i < bis; i++) { var g = EinTag(); string s = NachTag(); if (s != Seitennamen.Expedition || g.Count > 0) return s; if (wie == "ereignis" && MeinAuftrag is not null && !ZiehtAb) break; } return Seitennamen.Expedition;
     }
 
