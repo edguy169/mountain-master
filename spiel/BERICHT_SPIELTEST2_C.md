@@ -44,11 +44,11 @@ Alle Punkte sind im Browser durchgespielt, dazu Prüfungen im Kern für Listen, 
 
 Der eine Gesamtlauf wurde nach 40 Minuten durch die Zeitgrenze beendet. Was noch fehlte, lief danach in Teilen. Die Kindheit habe ich nach diesen Änderungen nicht noch einmal im Browser durchgespielt.
 
-Diese Prüfungen sind noch rot. Keine davon kommt aus diesem Auftrag:
+Diese Prüfungen sind im neuesten Stand noch rot. Keine davon kommt aus diesem Auftrag:
 
 | Prüfung | Woher |
 |---|---|
-| Nach dem Laden geht eine Karriere mit offenen Fragen genau gleich weiter (`PlanungTests.Mit_offenen_Fragen...`) | War schon vor Teil C rot. Ein Bergsteiger der Welt stirbt mit Laden einen Tag früher als ohne. Gehört zum World Mode. |
-| Neun Routen am El Capitan (`PendelTests.Neun_Routen...`) | War vor Teil C grün. Rot seit der neuen Yosemite Karte von KARTEN-S 3, dort hat jetzt eine Route mehr ein Pendel. |
-| Alte Seile (`AlteSeileTests.Nie_droht_mehr...`) | Bricht in der Berechnung der Gefahren ab, daran arbeitet der Chat LAWINEN. |
+| Alte Seile (`AlteSeileTests.Nie_droht_mehr_als_die_Grenze`) | Bricht in der Berechnung der Gefahren ab, daran arbeitet der Chat LAWINEN. |
 | Gesperrte Liste der Gegenden und Textschlüssel der Karriere | Schon länger bekannt. |
+
+Zwei weitere (Laden mit offenen Fragen, Neun Routen am El Capitan) waren im Gesamtlauf rot und sind mit dem neuesten Stand der anderen Chats wieder grün.
