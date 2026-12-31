@@ -52,7 +52,8 @@ public static class TricksFundeTests
     [Pruefung]
     public static void Auch_die_anderen_fragen_sich_nach_ihren_Plaenen_und_luegen_dabei()       // K-F4
     {
-        var k = Weltprobe.Neu(400, 1); int erzaehlt = 0, aufgeflogen = 0; k.Verteiler.Hoere<PlanVerraten>("pruefung", _ => erzaehlt++); k.Verteiler.Hoere<TrickAufgeflogen>("pruefung", m => { if (m.Was == Trick.FalschesErzaehlen) aufgeflogen++; }); Weltprobe.Laufe(k, new DateOnly(1967, 1, 1)); Console.WriteLine($"  In vier Jahren {erzaehlt} Mal vom Plan erzählt, {aufgeflogen} Lügen aufgeflogen"); Ist.Wahr(erzaehlt > 20, "sie fragen sich"); Ist.Wahr(aufgeflogen + Innen.Feld<System.Collections.IList>(k.Beziehungen, "_geheim").Count > 0, "und mancher lügt");
+        var k = Weltprobe.Neu(400, 1); int erzaehlt = 0, aufgeflogen = 0; k.Verteiler.Hoere<PlanVerraten>("pruefung", _ => erzaehlt++); k.Verteiler.Hoere<TrickAufgeflogen>("pruefung", m => { if (m.Was == Trick.FalschesErzaehlen) aufgeflogen++; }); foreach (int w in k.Bestand.Lebende.Select(p => p.Nummer).ToArray()) if (w % 2 == 0) MountainMaster.Tests.Karriere.Expeditionen.Expeditionsprobe.Zuege(k, w, "Egoistisch", "Ehrgeizig", "Verantwortungslos");      // sonst lügt nur einer von tausend, und die Prüfung hinge am Zufall
+        Weltprobe.Laufe(k, new DateOnly(1965, 1, 1)); Console.WriteLine($"  In zwei Jahren {erzaehlt} Mal vom Plan erzählt, {aufgeflogen} Lügen aufgeflogen"); Ist.Wahr(erzaehlt > 20, "sie fragen sich"); Ist.Wahr(aufgeflogen + Innen.Feld<System.Collections.IList>(k.Beziehungen, "_geheim").Count > 0, "und mancher lügt");
     }
 
     [Pruefung]

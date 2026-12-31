@@ -40,14 +40,14 @@ public sealed partial class Spielkern
     private void SpeichereBewegung(JsonObject stand)
     {
         if (Welt is null || _unterwegs is null || !ReferenceEquals(_unterwegs.Welt, Welt)) return;
-        stand[BewegungImStand] = new JsonObject { ["fixseile"] = _unterwegs.Fixseile.Speichern(), ["wechten"] = _unterwegs.Gefahren.Wechten.Speichern(), ["haken"] = _unterwegs.Rechnung.Stecken!.Speichern(), ["klettern"] = _unterwegs.Gefahren.Kletternde.Speichern() };
+        stand[BewegungImStand] = new JsonObject { ["fixseile"] = _unterwegs.Fixseile.Speichern(), ["wechten"] = _unterwegs.Gefahren.Wechten.Speichern(), ["haken"] = _unterwegs.Rechnung.Stecken!.Speichern(), ["klettern"] = _unterwegs.Gefahren.Kletternde.Speichern(), ["staende"] = Vorausschau.Staende.Count == 0 ? null : new JsonArray(Vorausschau.Staende.Order().Select(f => (JsonNode?)f).ToArray()) };
     }
 
     private void LadeBewegung(JsonObject stand)
     {
         _unterwegs = null;
         if (Welt is null || stand[BewegungImStand] is not JsonObject o) return;      // ältere Spielstände haben noch nichts davon
-        try { Unterwegs.Fixseile.Laden(o["fixseile"]!.AsObject()); Unterwegs.Gefahren.Wechten.Laden(o["wechten"]!.AsArray()); if (o["haken"] is JsonObject h) Unterwegs.Rechnung.Stecken!.Laden(h); if (o["klettern"] is JsonArray l) Unterwegs.Gefahren.Kletternde.Laden(l); }
+        try { Unterwegs.Fixseile.Laden(o["fixseile"]!.AsObject()); Unterwegs.Gefahren.Wechten.Laden(o["wechten"]!.AsArray()); if (o["haken"] is JsonObject h) Unterwegs.Rechnung.Stecken!.Laden(h); if (o["klettern"] is JsonArray l) Unterwegs.Gefahren.Kletternde.Laden(l); if (o["staende"] is JsonArray st) Vorausschau.Staende.UnionWith(st.Select(x => x!.GetValue<int>()).Where(f => f >= 0 && f < Welt.Gelaende.N)); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

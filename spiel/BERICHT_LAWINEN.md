@@ -1,0 +1,73 @@
+# Bericht LAWINEN Teil 1 (Schnee, Lawinen, Erdbeben)
+
+Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeige (L7) wartet, bis S4e mit Teil B fertig ist, und steht als „Bitte S4e“ in `STAND.md` und `BRUECKE.md`. Geeicht wurde nichts.
+
+@@OBEN@@
+
+## Was jetzt anders ist
+
+| Punkt | Im Spiel |
+|---|---|
+| L1 Kalender der Erdbeben | Jede Gegend hat ihre Beben, gleich für alle, die in derselben Welt spielen. Himalaya und Karakorum stark etwa alle 60 Jahre, mittel alle 12 |
+| L2 Große Schneefälle | Es fällt so viel wie vorher, aber an weniger Tagen und dafür mehr auf einmal. An den anderen Tagen ist es nur grau |
+| L3 Schnee setzt sich | In der Sonne sackt er schneller zusammen. Am ersten sonnigen Tag nach viel Schnee gehen dreimal so viele Lawinen ab. Wer die Gefahr erkennt, wartet bis zu drei Tage |
+| L4 Kleine Lawinen | Sie rutschen meist nachmittags durch die Rinnen. Man sieht oder hört sie, und wer aufpasst, erkennt daran die Gefahr. Mitgerissen wird nur, wer ohne Seil im Steilen steht |
+| L5 Nur wer darin steht | Eine Lawine trifft nicht mehr alle auf einmal. Es zählt, wer wo steht, ob sie am Seil gehen und mit wie viel Abstand. Die Teams gehen bei wenig Gefahr zusammen, bei mittlerer mit Abstand, bei großer einzeln |
+| L6 Erdbeben am Berg | Alle am Berg spüren es in derselben Minute. Hänge gehen ab, Eis bricht, Steine fallen, wer ohne Seil im Fels ist, kann stürzen. Danach wird der Spieler gefragt, die anderen Teams entscheiden nach ihrer Art. Zwei von drei gehen heim |
+
+Dazu die Anfragen vom World Mode: Er erfährt jede Lawine mit allem, was für Schuld und Geschichten nötig ist, er weiß, wer nach einem Beben heimfährt, und in den zehn Tagen nach einem starken Beben kommt nur in einem von vier Fällen gleich ein Hubschrauber.
+
+## Vorher und nachher
+
+Dieselben Karten für beide Messungen. Je 400 Expeditionen (Everest bis Annapurna) oder 3.000 Touren.
+
+@@TABELLE@@
+
+Wie viel Schnee in den Hängen liegt, als Anteil aller Tage in Prozent (mäßig, groß, sehr groß, der Rest ist ruhig), und wie oft oben gutes Wetter ist:
+
+| Berg | Vorher | Nachher | Gute Tage vorher | Gute Tage nachher |
+|---|---|---|---|---|
+| Everest | 1,6 / 0 / 0 | 2,2 / 0,1 / 0 | 23 | 25 |
+| K2 | 3,9 / 0 / 0 | 7,3 / 0,5 / 0 | 45 | 48 |
+| Broad Peak | 0 / 0 / 0 | 0,2 / 0 / 0 | 47 | 51 |
+| Annapurna | 14,4 / 1,8 / 0,2 | 13,2 / 2,5 / 0,5 | 29 | 31 |
+| Eiger-Nordwand | 5,9 / 0,1 / 0 | 4,0 / 0,3 / 0 | 40 | 48 |
+| Mont Blanc | 22,6 / 1,0 / 0,1 | 15,3 / 1,8 / 0,8 | 41 | 48 |
+
+Mehr gute Tage gibt es überall. Die Stufen groß und sehr groß sind häufiger, mäßig ist an Annapurna, Eiger und Mont Blanc seltener, weil es dort nicht mehr jeden zweiten Tag schneit.
+
+**In dieser Messung kommen keine Erdbeben vor.** Sie rechnet ferne Expeditionen, und deren Beben meldet der World Mode (Teil 2). Was ein Beben am Berg anrichtet, steht unten bei den Vergleichsfällen.
+
+## Vergleichsfälle
+
+| Lage | Soll | Im Spiel |
+|---|---|---|
+| Fünf steigen durch einen Hang der Stufe groß auf rund 7.600 m, der Dritte löst aus | Meist bleiben ein bis zwei stehen | Mit Abstand bleiben im Mittel 2,6 stehen, einer oder zwei in 59 von 100 Fällen, alle fünf trifft es nie. Zusammen gehend trifft es alle fünf in 91, am Seil in 86 von 100 |
+| Zwölf Leute unter einem sehr großen Hang auf 6.600 m | Meist fast alle | Im Mittel 11,7 von 12 |
+| Lager mit 45 Leuten unter einem Eisabbruch, mittleres Beben | Selten, dann fast das ganze Lager | 33 von 2.000 Beben, dann alle 45 |
+| Starkes Beben, Lager bis 1 km neben den Bahnen | Manchmal, ohne Beben nie | 1,3 von 100, bei mittleren und ohne Beben nie |
+| Westflanke mit 2.400 Hängen, Juni bis August | 1 bis 6 kleine am Tag, eine große höchstens alle paar Wochen | 2,3 kleine am Tag, an 76 von 100 Tagen eine bis sechs, eine richtige alle 91 Tage |
+
+## Rote Prüfungen von vorher
+
+- **Mittellegigrat:** Die Ursache ist FIX-12. Die Vorschau rechnet seitdem mit dem, was die Leute wirklich sehen. Vorher empfahl sie Können 4 in Fels, Eis und Ausdauer, jetzt 5. Mit 5 sinkt die Gefahr von 44 auf 27. Ich habe die Erwartung in der Prüfung geändert, siehe Frage 1.
+- **Stunde für Stunde (0,00001 Abweichung):** Ursache behoben, wieder grün.
+
+@@TEMPO@@
+
+## Gegenprobe
+
+@@PROBE@@
+
+## Gesamtlauf
+
+@@LAUF@@
+
+## Entscheidungen, um die ich bitte
+
+1. **Mittellegigrat.** Das Konzept nennt Fels 4 und Eis 2, die Vorschau empfiehlt jetzt 5. Vorschlag: so lassen und beim Eichen des Mittellegigrats mit ansehen, er steht dort schon auf der Liste.
+2. **Begleiter in der Lawine.** Bei fernen Expeditionen wird nicht jeder einzeln aufgestellt. Vorgeschlagen war, dass es bei kleinen Lawinen 30, bei großen 80 von 100 Begleitern mit trifft. Gemessen auf sieben Karten sind es 64, 52, 34 und 61, weil die Teams bei großer Gefahr schon einzeln gehen. Vorschlag: die gemessenen Zahlen behalten, sie sind drin.
+3. **Nach einem starken Beben.** Will der Spieler hinunter oder warten, machen alle mit. Will er weiter, führt aber ein anderer, entscheidet der. Vorschlag: so lassen.
+4. **Pause nach dem Beben.** Eine Expedition bleibt nach einem mittleren Beben einen Tag, nach einem starken drei Tage unten. Vorschlag: so lassen.
+
+Alle übrigen angenommenen Zahlen stehen in `ZAHLEN_OFFEN.md`.

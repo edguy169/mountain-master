@@ -65,7 +65,7 @@ public static class LawinenflaecheTests
     }
 
     /// <summary>Was die Leute vorher schätzen, kommt beim Würfeln heraus: für jeden Platz, jede Art zu gehen und jede Stufe.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Schaetzen_und_Wuerfeln_stimmen_ueberein()
     {
         var u = Oft(BewegungHilfe.Welt(Ort.Eiger, 1966, 3)); var w = new Zufall("flaeche"); int faelle = 0;
@@ -93,7 +93,7 @@ public static class LawinenflaecheTests
     /// <summary>
     /// Fünf steigen am Morgen auf 7.900 m durch einen Hang der Stufe groß, und der dritte löst aus. Meist bleiben ein bis zwei stehen. Alle fünf trifft es nur, wenn sie zusammen gehen.
     /// </summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Fuenf_steigen_und_der_dritte_loest_aus()
     {
         // Damit der dritte oft genug an der Reihe ist, löst hier der Erste nie aus
@@ -116,7 +116,7 @@ public static class LawinenflaecheTests
     private static WeltAmBerg Hoch(out bool karte) { karte = Ort.Karte("massiv_11_annapurna") is not null; return BewegungHilfe.Welt(karte ? "massiv_11_annapurna" : Ort.Eiger, karte ? 1995 : 1966, 5); }
 
     /// <summary>Zwölf unter einem Hang der Stufe sehr groß auf 6.600 m, dicht hintereinander: Meist trifft es fast alle.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Viele_unter_einem_sehr_grossen_Hang()
     {
         var u = Oft(Hoch(out var karte), 0, 200); var g = u.Rechnung.G; var w = new Zufall("viele"); if (Hang(u, Lawinenstufe.SehrGross, .1, f => (karte ? Math.Abs(g.Z[f] - 6600) < 300 : g.Z[f] > 2500) && g.LawinenRichtung[f] != 0, 1) is not { } h) throw new PruefungFehlt("kein Hang der Stufe sehr groß in dieser Höhe");
@@ -125,7 +125,7 @@ public static class LawinenflaecheTests
     }
 
     /// <summary>Von oben erfasst sie die in ihrer Bahn, bei wenig Schnee und viel Abstand nur wenige. Wer den Hang noch nicht betreten oder schon verlassen hat, bleibt stehen.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Wo_jeder_steht_zaehlt()
     {
         var u = Oft(BewegungHilfe.Welt(Ort.Eiger, 1966, 3)); var g = u.Rechnung.G; var h = Hang(u, Lawinenstufe.Gross, .2) ?? throw new PruefungFehlt("kein Hang"); var leute = Leute(u, 5); double Summe(Abstand a, Lawinenstufe s, bool selbst, bool seil = false) => u.WennEineKommt(seil ? Leute(u, 5, 5, true) : leute, h.St, h.Glied, new Vorgehen { Abstand = a, Seil = seil ? Seilart.Gesichert : Seilart.OhneSeil }, s, selbst).Erfasst.Sum();
@@ -145,15 +145,19 @@ public static class LawinenflaecheTests
     }
 
     /// <summary>Ruhig gehen sie zusammen, mäßig mit Abstand, ab groß einzeln. Beides kostet Zeit. Wer den Hang nicht erkannt hat, geht einfach weiter.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void So_gehen_sie_je_Stufe()
     {
-        var u = Oft(BewegungHilfe.Welt(Ort.Eiger, 1966, 3)); var g = u.Rechnung.G; var leute = Leute(u, 4);
+        var u = Oft(BewegungHilfe.Welt(Ort.Eiger, 1966, 3)); var g = u.Rechnung.G; var leute = Leute(u, 4); int blind = 0; var lerne = typeof(EigeneKarte).GetMethod("Lerne", BindingFlags.NonPublic | BindingFlags.Instance, new[] { typeof(int), typeof(byte) })!;
         foreach (var (stufe, soll) in new[] { (Lawinenstufe.Ruhig, Abstand.Zusammen), (Lawinenstufe.Maessig, Abstand.MitAbstand), (Lawinenstufe.Gross, Abstand.Einzeln), (Lawinenstufe.SehrGross, Abstand.Einzeln) })
         {
             var h = Hang(u, stufe, .1, minHaenge: 1) ?? throw new PruefungFehlt("kein Hang der Stufe " + stufe); var st = Nur(h.St, h.Glied); Ist.Gleich(soll, u.WieWeit(st, 4, h.Tag, 10, null), "so gehen sie bei " + stufe); Ist.Gleich(Abstand.Zusammen, u.WieWeit(st, 1, h.Tag, 10, null), "allein gibt es nichts zu verabreden");
+            // Es zählt, ob ihn einer erkennt. Übersehen ihn alle, gehen sie zusammen
+            EigeneKarte Karte(bool uebersieht) { var k = new EigeneKarte(g.Berg, "karte" + uebersieht); foreach (var x in st.Glieder) lerne.Invoke(k, new object[] { x.Feld, (byte)(1 | 1 << 2 | (uebersieht ? (int)Gefahrenart.Lawine : 0) << 5) }); return k; }
+            if (stufe != Lawinenstufe.Ruhig && Karte(true).Uebersehen(st.Glieder[0].Feld).HasFlag(Gefahrenart.Lawine)) { blind++; Ist.Gleich(Abstand.Zusammen, u.WieWeit(st, 2, h.Tag, 10, new[] { Karte(true), Karte(true) }), "keiner erkennt ihn"); Ist.Gleich(soll, u.WieWeit(st, 2, h.Tag, 10, new[] { Karte(true), Karte(false) }), "einer erkennt ihn"); }
             double T(Abstand a) => u.Frage(leute, st, new Vorgehen { Abstand = a, Seil = Seilart.OhneSeil }, h.Tag, 10).Stunden; double eins = T(Abstand.Zusammen); BewegungHilfe.Nahe(eins * 4, T(Abstand.Einzeln), eins * .01, "einzeln wartet jeder, bis der vor ihm drüben ist"); double neu = st.Davor is { } d && g.LawinenHang[d.Glieder[^1].Feld] == g.LawinenHang[h.St.Glieder[h.Glied].Feld] ? 0 : 1; BewegungHilfe.Nahe(eins * (1 + neu * 150 / st.LaengeM), T(Abstand.MitAbstand), eins * .01, "mit Abstand wartet man einmal je Hang, bis der Letzte 150 m nachgekommen ist");
         }
+        Ist.Wahr(blind > 0, "auch übersehene Hänge geprüft");
     }
 
     /// <summary>Im Hintergrund erfasst eine Lawine auch Begleiter, je nach Stufe. Wie oft es den Einzelnen trifft, bleibt dabei gleich, und Eis geht seinen eigenen Weg.</summary>
