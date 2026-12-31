@@ -514,7 +514,7 @@ public sealed partial class Bergtour
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         foreach (var p in g.Nachtplan) n.Nachtplan[p.Key] = p.Value; n.Hinuntergegangen = g.Hinuntergegangen;
         n.Weg = g.Weg; n.Stelle = g.Stelle; n.Abwaerts = g.Abwaerts; n.Umgekehrt = g.Umgekehrt; n.ObenUm = g.ObenUm; n.Jetzt = g.Jetzt; n.TagFertig = g.TagFertig; n.LetztesWetter = g.LetztesWetter; n.PlanAuf = g.PlanAuf; n.PlanAb = g.PlanAb; n.PlanZurueck = g.PlanZurueck; n.Gut = g.Gut; n.Verirrt = g.Verirrt; n.VerirrtGemerkt = g.VerirrtGemerkt; g.Angesagt = null;          // wer sich trennt, sagt einander, wohin er geht
-        (n.GesehenFeld, n.GesehenUm, g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt, g.Feld, g.Jetzt); n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
+        Gesehen(n); Gesehen(g); n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
     }
 
     /// <summary>

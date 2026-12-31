@@ -80,6 +80,30 @@
   "11": "You have the whole country to yourself, and it does not make any fuss about it.",
   "12": {"leute": "gruppe", "text": "In the evening you take off your boots and leave them outside. It is better for everybody."}
  },
+ "abenteuer.handschuh_weg": {
+  "1": {"person": "du", "text": "You take the glove off for one knot. The wind takes it for good."},
+  "2": {"person": "du", "text": "The glove is gone. You look after it for a while, and it does not look back."},
+  "3": {"person": "du", "text": "You put your hand inside your jacket and count your gloves. One."},
+  "4": {"person": "er", "text": "{wer} holds up a bare hand. The glove is already far away and still running."},
+  "5": {"person": "er", "text": "A glove rolls past you across the snow. {wer} runs after it for a few steps and gives up."},
+  "6": {"person": "er", "text": "{wer} has only one glove left and is not talking about it."},
+  "7": {"person": "du", "text": "You had two gloves this morning. You are fairly sure of that."},
+  "8": {"person": "du", "text": "The wind wants the glove more than you do. It is quicker, too."},
+  "9": {"person": "er", "text": "{wer} works with one hand in the jacket now. The other glove is somewhere on its way to the coast."},
+  "10": {"person": "er", "text": "{wer} looks at the snow, then at the hand, then at the snow again. The glove is in neither."}
+ },
+ "abenteuer.brille_weg": {
+  "1": {"person": "du", "text": "Your goggles are gone. You feel in every pocket twice, and then once more."},
+  "2": {"person": "du", "text": "You reach for your goggles and find only your forehead. It is going to be very bright."},
+  "3": {"person": "du", "text": "Somewhere behind you your goggles are lying in the snow, looking at the sky."},
+  "4": {"person": "er", "text": "{wer} has lost the goggles and pulls the hood down as far as it goes."},
+  "5": {"person": "er", "text": "{wer} asks if anyone has seen a pair of goggles. Everybody looks at the snow."},
+  "6": {"person": "er", "text": "{wer}'s goggles are gone. From now on {wer} walks with narrow eyes."},
+  "7": {"person": "du", "text": "The goggles were on the sledge. The sledge is here, and the goggles are not."},
+  "8": {"person": "du", "text": "You blink. There is nothing between you and all that white any more."},
+  "9": {"person": "er", "text": "{wer} searches the sledge, the tent and finally the sleeping bag. No goggles."},
+  "10": {"person": "er", "text": "{wer} ties a scarf across the eyes and leaves a slit. The goggles stay where they are, wherever that is."}
+ },
  "abenteuer.kurzer_tag": {
   "1": {"person": "du", "text": "You cannot go on, so today is over. {km} km. Nobody says anything about it, and you hear that quite clearly."},
   "2": {"person": "du", "text": "Your legs have given notice. You pitch the tent much too early."},

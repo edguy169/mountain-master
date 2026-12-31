@@ -1,6 +1,6 @@
 # Bericht WM-EREIGNISSE, Ereignisse zuhause
 
-Stand 31.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, letzter Abschnitt, dazu `spiel/AUFTRAG_LAWINEN.md` Teil 3.
+Stand 1.1.2027, mit dem Nachtrag in Abschnitt 9. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, letzter Abschnitt, dazu `spiel/AUFTRAG_LAWINEN.md` Teil 3.
 
 ## 1. Abgleich vor dem Bauen
 
@@ -431,8 +431,8 @@ Gemessen in zehn verschiedenen Leben über 30 Jahre mit 200 Leuten. Der Testspie
 
 ## 7. Offene Fragen, mit Vorschlag
 
-1. **Verträge mit Firmen.** 1963 gibt es auf der ganzen Welt neun Plätze, und wer einen hat, bekommt ihn fast immer verlängert. Auch ein Star findet deshalb oft jahrelang keine Firma. *Vorschlag:* Läuft ein Vertrag aus, bekommt den Platz, wer dann das höchste Ansehen hat.
-2. **Neue Bücher und Filme in der Zeitung.** Zusammen rund 52 im Jahr, obwohl nur Leute vorkommen, die man kennt, die etwas über ein eigenes Ziel gemacht haben oder die berühmt genug sind. *Vorschlag:* Alle eines Monats in einer Zeile zusammenfassen, nur Bestseller bekommen eine eigene.
+1. **Verträge mit Firmen.** *Gebaut, siehe Abschnitt 9.* 1963 gibt es auf der ganzen Welt neun Plätze, und wer einen hat, bekommt ihn fast immer verlängert. Auch ein Star findet deshalb oft jahrelang keine Firma. *Vorschlag:* Läuft ein Vertrag aus, bekommt den Platz, wer dann das höchste Ansehen hat.
+2. **Neue Bücher und Filme in der Zeitung.** *Gebaut, siehe Abschnitt 9.* Zusammen rund 52 im Jahr, obwohl nur Leute vorkommen, die man kennt, die etwas über ein eigenes Ziel gemacht haben oder die berühmt genug sind. *Vorschlag:* Alle eines Monats in einer Zeile zusammenfassen, nur Bestseller bekommen eine eigene.
 3. **Hall of Fame.** Rund fünf Leute im Jahr, bei nur 200 Leuten in der Welt. *Vorschlag:* Beim Eichen die Hürde anheben, die Regel bleibt.
 4. **Polizei auf dem Campingplatz (49).** Im Konzept steht dazu nichts, nur in der Liste der Ereignisse. *Vorschlag:* So lassen wie gebaut, einmal im Leben und nur bis 1973.
 5. **Abenteuer der anderen (120, 121).** *Vorschlag:* Erst bauen, wenn es eine Rechnung für Abenteuer gibt, und bis dahin weglassen.
@@ -440,13 +440,13 @@ Gemessen in zehn verschiedenen Leben über 30 Jahre mit 200 Leuten. Der Testspie
 
 **Aufgefallen bei anderen Themen** (Anfrage 92, WM-EXPEDITIONEN):
 
-- **Absturz** bei der Suche nach dem nächsten freien Termin für eine Genehmigung. Er kam in einer der zehn Karrieren und bricht das Spiel ab. Sie wurde deshalb mit anderen Würfeln neu gespielt.
-- Bei drei Fragen bewirken Antworten in der Probe dasselbe: eine Strafe von 0 M zahlen oder nicht, um ein Jahr verschieben oder absagen, wenn Verschieben nicht geht, und die vier Forderungen bei einer Einladung.
+- *Behoben von WM-ZEIT.* **Absturz** bei der Suche nach dem nächsten freien Termin für eine Genehmigung. Er kam in einer der zehn Karrieren und bricht das Spiel ab. Sie wurde deshalb mit anderen Würfeln neu gespielt.
+- *Behoben, siehe Abschnitt 9.* Bei drei Fragen bewirkten Antworten in der Probe dasselbe: eine Strafe von 0 M zahlen oder nicht, um ein Jahr verschieben oder absagen, wenn Verschieben nicht geht, und die vier Forderungen bei einer Einladung.
 
 
 ## 8. Gegenprobe
 
-32 eigene Stellen verdreht, 30 sind aufgefallen.
+39 eigene Stellen verdreht, alle 39 sind aufgefallen. Die Nummern 9 und 11 waren vor dem Nachtrag unbemerkt und haben jetzt eine Prüfung. 33 bis 39 gehören zum Nachtrag.
 
 | Nr. | Was verdreht war | Ergebnis |
 |---|---|---|
@@ -458,9 +458,9 @@ Gemessen in zehn verschiedenen Leben über 30 Jahre mit 200 Leuten. Der Testspie
 | 6 | Ehrlich sein ist wie hinhalten | bemerkt |
 | 7 | Das große Fest bringt niemanden näher | bemerkt |
 | 8 | Das Kind heißt immer wie der erste Vorschlag | bemerkt |
-| 9 | Leeres Versprechen kostet nichts | nicht bemerkt |
+| 9 | Leeres Versprechen kostet nichts | bemerkt |
 | 10 | Die Reise lässt sich immer wieder verschieben | bemerkt |
-| 11 | Die Polizei kommt bis 1983 | nicht bemerkt |
+| 11 | Die Polizei kommt bis 1983 | bemerkt |
 | 12 | Hier bleiben sagt den Umzug nicht ab | bemerkt |
 | 13 | Widersprechen und öffentlich machen sind dasselbe | bemerkt |
 | 14 | Man trifft denselben immer wieder | bemerkt |
@@ -482,3 +482,57 @@ Gemessen in zehn verschiedenen Leben über 30 Jahre mit 200 Leuten. Der Testspie
 | 30 | Angehörige glauben dem, dem sie nicht trauen | bemerkt |
 | 31 | Jedes Haus ist weg | bemerkt |
 | 32 | Auch ein mittleres Beben zerstört Häuser | bemerkt |
+| 33 | Auslaufende Verträge halten ihren Platz besetzt | bemerkt |
+| 34 | Wer seinen Platz verliert, sucht keine andere Firma | bemerkt |
+| 35 | Dem Spieler wird der falsche Nachfolger genannt | bemerkt |
+| 36 | Der Bestseller verliert seine eigene Zeile | bemerkt |
+| 37 | In der gemeinsamen Zeile findet man den Berg nicht mehr | bemerkt |
+| 38 | Forderungen stehen auch da, wenn der Leiter sie ablehnen muss | bemerkt |
+| 39 | Wer kein Geld hat, wird trotzdem nach der Strafe gefragt | bemerkt |
+
+## 9. Nachtrag (31.12.2026)
+
+| Punkt | Stand | Was sich ändert |
+|---|---|---|
+| Verträge mit Firmen | gebaut | Läuft ein Vertrag aus, ist der Platz im Januar wieder offen. Wer dann am meisten Ansehen hat, sucht zuerst aus. Wer bisher drin war, behält ihn, wenn er an der Reihe noch frei ist, sonst sieht er sich gleich nach einer anderen Firma um. Gilt für alle. Verliert der Spieler seinen Platz, steht im Tagebuch, wer ihn jetzt hat |
+| Bücher und Filme | gebaut | Alle eines Monats stehen in einer Zeile. Ein Bestseller hat seine eigene |
+| Forderungen bei einer Einladung | gebaut | Zur Wahl steht nur, was der Leiter gerade geben könnte. Ein Leiter ohne Geld wird nicht nach Lohn gefragt, und sind alle Gipfelplätze vergeben, fehlt diese Forderung. Bekommt inzwischen ein anderer den Platz, kann er noch Nein sagen |
+| Strafe | gebaut | 0 M fragt niemand. Wer die Strafe nicht zahlen kann, wird nicht gefragt, er erfährt sie nur. Reicht das Geld im nächsten Januar, kommt die Frage |
+| Verschieben oder absagen | war schon behoben | WM-ZEIT hat das am 31.12. gebaut. Verschieben steht nur da, wenn es geht |
+| Zwei unbemerkte Stellen | geprüft | Ein leeres Versprechen kostet so viel wie jedes gebrochene Wort. Die Polizei kommt 1973, aber nicht mehr 1974 und 1980 |
+| Kindheit in Kalifornien | behoben | Siehe unten |
+
+**Kindheit in Kalifornien.** Das Spiel war in Ordnung, die Prüfung nicht. Seit dem 26.12. bietet das Spiel nur Gegenden an, deren Karten auf dem Rechner liegen. Fehlt eine der kalifornischen Karten, fehlt Kalifornien in der Auswahl. Die Prüfung zählte aber nur ab, wie oft sie weiterblättert, landete wieder bei Bayern und suchte dort die Säcke. Nachgestellt: Mit allen Karten grün, ohne die vier kalifornischen Karten genau diese Meldung. Jetzt schaut die Prüfung, welche Gegend wirklich dasteht, und meldet fehlende Karten beim Namen.
+
+### Findet ein Star jetzt eine Firma?
+
+**Ja.** Die fünf Karrieren über 30 Jahre reichten dafür nicht: Ihr Star stand nur auf Platz 36, verlor schnell sein Ansehen und starb 1967. Andere kamen nie weit genug nach vorn, deshalb gab es dort kein einziges Angebot. Ich habe darum zusätzlich fünf Leben gespielt, in denen der Spieler immer unter den Besten ist (Platz 4 bis 11), je bis zu zehn Jahre, einmal mit der alten und einmal mit der neuen Regel.
+
+| Leben | Erste Firma, alte Regel | Erste Firma, neue Regel | Jahre mit Firma, alt | neu |
+|---|---|---|---|---|
+| 1 | nie, war nie in Schnee und Eis | nie, war nie in Schnee und Eis | 0 | 0 |
+| 4 | Januar 1967 | Januar 1965 | 6 | 9 |
+| 8 | Januar 1965 | Januar 1965 | 9 | 9 |
+| 11 | Januar 1967 | Januar 1965 | 7 | 6, starb 1966, der nächste ab 1970 |
+| 14 | Januar 1966 | Januar 1965 | 8 | 8, starb 1972 |
+
+Vor Januar 1965 läuft fast kein Vertrag aus. Mit der neuen Regel ist er also dabei, sobald Plätze frei werden, und behält seine Firma, solange er vorn steht. Bei Leben 4 und 11 spielt mit, dass er beim alten Stand später in Schnee und Eis war, das macht einen Teil des Unterschieds aus.
+
+Wer nie in Schnee und Eis war, bekommt auch als Star keine Firma, denn die Firmen aus der Szene wollen das (P157). Das ist gewollt.
+
+### Wie viele Zeilen im Jahr stehen in der Zeitung?
+
+| Karriere | Alle Zeilen, vorher | jetzt | Bücher und Filme, vorher | jetzt | davon Bestseller |
+|---|---|---|---|---|---|
+| 5 | 129 | 100 | 41 | 12 | 2 |
+| 6 | 142 | 132 | 63 | 12 | 2 |
+| 7 | 94 | 99 | 46 | 10 | 1 |
+| 8 | 120 | 96 | 49 | 12 | 2 |
+| 9 | 159 | 133 | 63 | 12 | 2 |
+
+Im Schnitt **112 statt 129 Zeilen im Jahr**, bei Büchern und Filmen 12 statt 53. Die Karrieren verlaufen auf dem neuen Stand anders als vorher, einzelne Zeilen der Tabelle sind deshalb nur grob vergleichbar. Der Rest sind vor allem Touren, neue Routen und schnellste Begehungen.
+
+### Fragen, mit Vorschlag
+
+1. **Firmen von außerhalb** (Uhren, Autos und so weiter) gehen nach dem Ruhm, nicht nach dem Ansehen, so steht es in P157. *Vorschlag:* So lassen. So ist es gebaut.
+2. **Die Zeitung ist immer noch lang**, rund 112 Zeilen im Jahr. *Vorschlag:* Beim Eichen die Hürde für Touren anheben, die Regel bleibt.

@@ -74,7 +74,7 @@ public static class Abstiegssuche
         // Wo eine bekannte Route geht, weiß man, dass man durchkommt. Überall sonst wird nur gegangen, nie geklettert
         var weg = new byte[g.N]; foreach (var r in routen) foreach (int f in r.Felder) weg[f] = 1; foreach (int f in auf) weg[f] = 2; double jeMeter = regeln.Abseilen.StundenZuZweit / regeln.Sichern.SeillaengeM;
         // Die Schritte des eigenen Wegs und der Routen, die auf der Karte keine Nachbarn sind (Pendel, Sprünge an Wandrändern)
-        var sprung = new Dictionary<int, List<int>>(); void Merke(IReadOnlyList<int> l) { for (int i = 1; i < l.Count; i++) if (l[i] != l[i - 1] && g.Berg.Schritt(l[i], l[i - 1]) < 0) { if (!sprung.TryGetValue(l[i], out var x)) sprung[l[i]] = x = new(); x.Add(l[i - 1]); } } Merke(auf); foreach (var r in routen) Merke(r.Felder);
+        var sprung = new Dictionary<int, List<int>>(); void Merke(IReadOnlyList<int> l) { for (int i = 1; i < l.Count; i++) if (l[i] != l[i - 1] && g.Berg.Schritt(l[i], l[i - 1]) < 0) { if (!sprung.TryGetValue(l[i], out var x)) sprung[l[i]] = x = new(); x.Add(l[i - 1]); } } if (auf.Count > 2) Merke(auf); foreach (var r in routen) Merke(r.Felder);
         // Wer einem Weg folgt, bleibt auf ihm und kürzt nicht an jeder Kehre ab
         var folgt = new HashSet<(int, int)>(); foreach (var r in routen) for (int i = 1; i < r.Felder.Length; i++) folgt.Add((r.Felder[i], r.Felder[i - 1])); for (int i = 1; i < auf.Count; i++) folgt.Add((auf[i], auf[i - 1]));
         double Schritt(int von, int nach, double stunden, double laenge)

@@ -42,14 +42,16 @@ public static class Etappenblaetter
     /// </summary>
     private static Blattbauer.Wegplan Wege(Spielkern k, IReadOnlyList<Blattbauer.Rohlinie> linien)
     {
-        k.BaueWelt(1963, 1); var g = k.Gelaende!; var regeln = k.Unterwegs.Regeln; var felder = new HashSet<int>(); var oben = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal);
-        foreach (var r in g.Routen) if (r.Felder.Length > 1 && r.Felder.All(f => f >= 0)) Eine(r.Id, r.Felder, k.ZumGipfel(Bewegung.Weg.Auf(g, r, regeln)));
-        foreach (var l in linien) Eine(l.Id, l.Felder, k.ZumGipfelNach(l.Ziel, l.Felder));
+        k.BaueWelt(1963, 1); var g = k.Gelaende!; var regeln = k.Unterwegs.Regeln; var felder = new HashSet<int>(); var oben = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal); var schon = new HashSet<(int, int)>();
+        foreach (var r in g.Routen) if (r.Felder.Length > 1 && r.Felder.All(f => f >= 0)) Eine(r.Id, r.Felder, k.ZumGipfel(Bewegung.Weg.Auf(g, r, regeln)), true);
+        foreach (var l in linien) Eine(l.Id, l.Felder, k.ZumGipfelNach(l.Ziel, l.Felder), false);
         return new(felder, oben);
-        void Eine(string id, int[] kette, Bewegung.Gipfelstueck? s)
+        void Eine(string id, int[] kette, Bewegung.Gipfelstueck? s, bool route)
         {
             oben[id] = s; if (s is not null) { felder.UnionWith(s.Felder); felder.Add(g.Orte[s.Ort].Feld); } if (k.EndetInDerWand(kette[^1])) return; var auf = s is { Felder.Length: > 1 } ? kette.Concat(s.Felder.Skip(1)).ToArray() : kette;
-            foreach (var (kennt, seil) in new (Func<Route, bool>, bool)[] { (_ => true, true), (r => r.Vor1963 == true || r.LeichtesterWeg, true), (_ => true, false) }) if (Bewegung.Abstiegssuche.Suche(g, auf, r => kennt(r) || r.Id == id, regeln, seil) is { } w) felder.UnionWith(w);
+            // Neue Linien mit demselben Anfang und Ende kommen auf demselben Weg hinunter oder auf ihrem eigenen, der ohnehin im Blatt steht
+            if (!route && !schon.Add((auf[0], auf[^1]))) return;
+            foreach (var (kennt, seil) in new (Func<Route, bool>, bool)[] { (_ => true, true), (r => r.Vor1963 == true || r.LeichtesterWeg, true), (_ => true, false) }.Take(route ? 3 : 1)) if (Bewegung.Abstiegssuche.Suche(g, auf, r => kennt(r) || r.Id == id, regeln, seil) is { } w) felder.UnionWith(w);
         }
     }
 

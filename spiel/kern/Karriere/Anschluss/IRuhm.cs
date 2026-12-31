@@ -142,7 +142,11 @@ public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gesto
 /// <param name="Text">Für den fertigen Satz <c>Ruhmtexte.Satz</c> nehmen, denn ein Name darin kann selbst ein Text sein.</param>
 /// <param name="Wer">Zum Anklicken.</param>
 /// <param name="Gross">Steht oben als Meldung, sonst darunter als Schlagzeile.</param>
-public sealed record Zeitungsmeldung(DateOnly Tag, Newsart Art, TextRef Text, string Ziel, IReadOnlyList<int> Wer, bool Gross);
+public sealed record Zeitungsmeldung(DateOnly Tag, Newsart Art, TextRef Text, string Ziel, IReadOnlyList<int> Wer, bool Gross)
+{
+    /// <summary>Geht es in einer Zeile um mehrere Berge, stehen sie hier, sonst ist die Liste leer.</summary>
+    public IReadOnlyList<string> Ziele { get; init; } = Array.Empty<string>();
+}
 /// <summary>Die Zeitungsseite eines Monats, das Wichtigste zuerst.</summary>
 public sealed record Zeitungsausgabe(int Jahr, int Monat, IReadOnlyList<Zeitungsmeldung> Meldungen);
 

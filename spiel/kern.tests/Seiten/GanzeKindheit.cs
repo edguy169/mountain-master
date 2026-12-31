@@ -47,13 +47,19 @@ public sealed class GanzeKindheit : IDisposable
     /// <param name="touren">Ja für alle festen Touren, nein überspringt er jede.</param>
     public void Spiele(string region, int laden = 0, bool touren = true, string bis = "", int ort = 0)
     {
-        Klick("karriere"); Klick("kindheit"); var regionen = Kindheit.Regionen(Kern).Keys.ToList(); for (int i = 0; i < regionen.IndexOf(region); i++) Klick("zeile_aendern", ("zeile", "region"), ("richtung", 1)); for (int i = 0; i < ort; i++) Klick("zeile_aendern", ("zeile", "ort"), ("richtung", 1));
+        Klick("karriere"); Klick("kindheit"); WaehleRegion(region); for (int i = 0; i < ort; i++) Klick("zeile_aendern", ("zeile", "ort"), ("richtung", 1));
         while (Seite != Seitennamen.Kindheit) { if (Stark && Seite == Seitennamen.Talent) { for (int i = 0; i < 12 && L("zeilen").First(z => z!["id"]!.GetValue<string>() == "talent")!["wert"]!.GetValue<string>() != Kern.Texte.Hole(Bezeichnungen.Schluessel(Talentstufe.Elite)); i++) Klick("zeile_aendern", ("zeile", "talent"), ("richtung", 1)); } if (!Werte["kann_weiter"]!.GetValue<bool>()) { Klick("wuerfeln"); continue; } Klick("weiter"); }
         for (int n = 0; n < 5000; n++)
         {
             if (Seite == Seitennamen.Kindheit && Drueber is null && Werte["art"]!.GetValue<string>() != "szene") { Ist.Wahr(L("zeilen").Count >= 4, "der Rückblick steht da"); return; } if (bis.Length > 0 && Kern.Kindheit?.Jetzt?.Kennung == bis && Kern.Kindheit.Lehrtour is null) return; if (Zufall(100) < laden && Drueber is null) { Lade(); continue; } Mach(touren);
         }
         Ist.Wahr(false, "nach 5000 Klicks nicht fertig");
+    }
+    /// <summary>Blättert, bis die gesuchte Region wirklich dasteht. Regionen, deren Karten auf diesem Rechner fehlen, bietet das Spiel nicht an. Früher wurde nur gezählt, und dann begann die Kindheit unbemerkt in einer anderen.</summary>
+    private void WaehleRegion(string region)
+    {
+        string soll = Kern.Texte.Hole("karriere_kindheit.region_" + region switch { "Österreich" => "oesterreich", "Französische Alpen" => "frankreich", _ => region.ToLowerInvariant() }); string Steht() => L("zeilen").First(z => z!["id"]!.GetValue<string>() == "region")!["wert"]!.GetValue<string>();
+        for (int i = 0; Steht() != soll; i++) { if (i > Kindheit.Regionen(Kern).Count) throw new PruefungFaelltAus($"{region}: Karten dieser Region fehlen auf diesem Rechner (mountain-master-maps), das Spiel bietet sie nicht an"); Klick("zeile_aendern", ("zeile", "region"), ("richtung", 1)); }
     }
     private void Mach(bool touren)
     {

@@ -85,7 +85,7 @@ public sealed partial class Gemeinschaft
     private void Aufbruch(Team t, Berggruppe g, Func<Berggruppe, double> wieviel)
     {
         // Alle, die gerade losgehen, auch die über Funk gerufenen, sind ab jetzt für nichts anderes mehr da
-        var n = g.Not!; var tour = t.Tour!; foreach (var (da, wer) in n.Kommen.ToArray())
+        var n = g.Not!; var tour = t.Tour!; foreach (var (da, wer, _) in n.Kommen.ToArray())
         {
             if (!_teamVon.TryGetValue(wer[0], out var o) || o == t || o.Tour is null || Zusammen.Any(v => v.Hilft && v.Gaeste.Any(l => wer.Contains(l.Nummer))) || o.Tour.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Nummer == wer[0])) is not { } b) continue;
             for (int i = Zusammen.Count - 1; i >= 0; i--) if (Zusammen[i].A == b || Zusammen[i].B == b) Trenne(Zusammen[i]);

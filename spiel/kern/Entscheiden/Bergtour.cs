@@ -119,11 +119,11 @@ public sealed partial class Bergtour
     /// <summary>Ein Schritt der Gruppe, deren Uhr am weitesten zurück ist. Falsch, wenn die Tour zu Ende ist oder auf den Spieler wartet.</summary>
     public bool Schritt()
     {
-        if (Frage is not null || Notfrage is not null) return false;
+        if (Frage is not null || Notfrage is not null) return false; if (Rettung is not null) RaeumeEinsaetzeAuf();
         Berggruppe? g = null; foreach (var x in Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x;
         if (g is null) return false;
         var tag = g.Jetzt.Date; _u.GrabenOffen = Rettung is not null && Fern is null && Regie is null; try { Mach(g); if (g.Unglueck is not null && Notfrage is null && Frage is null) Loese(g); } finally { _u.GrabenOffen = false; } Regie?.Danach(g);
-        if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
+        if (Rettung is not null) RaeumeEinsaetzeAuf(); if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
         if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); MerkeAusgang(); ZuEnde?.Invoke(this); }
         if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
         return Frage is null && Notfrage is null && !Fertig;
@@ -140,9 +140,11 @@ public sealed partial class Bergtour
     {
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
+        if (g.Hilfsgang is { Schritt: <= Einsatzschritt.Ausruestung }) { g.NotfrageOffen = false; if (PlaneEinsatz(g)) return; }
+        if (g.Hilfsgang is { Sucht: true }) SuchtUnterwegs(g);
         if (g.Unglueck is not null) { g.NotfrageOffen = false; Loese(g); return; }
         if (g.FrageOffen) { g.FrageOffen = g.NeuEntscheiden = false; _wieder = true; Entscheide(g, leute, g.Anlass); _wieder = false; return; }
-        if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
+        if ((g.Jetzt - g.LosAb).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
         // Einer ist kaum noch ansprechbar: Er wäre fast gestorben, und das trifft die anderen (P54)
         foreach (var l in leute) if (!l.FastTot && l.Koerper.KaumAnsprechbar) { l.FastTot = true; foreach (var o in leute) if (!ReferenceEquals(o, l)) Erlebe(g, o, Erlebnis.FastGestorben, 0, l); }
         if (Rettung is not null && NotfallSchritt(g, leute)) return;
@@ -218,6 +220,7 @@ public sealed partial class Bergtour
 
     private void Angekommen(Berggruppe g, List<Mitglied> leute)
     {
+        if (g.Hilfsgang is { Von: >= 0 }) { KommtAn(g); return; }
         int feld = g.Weg.Stellen[^1].FeldBis; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt);
         if (g.NurHin && !g.Abwaerts || g.NurHinunter) { g.Stand = Gruppenstand.AmZiel; if (!g.Abwaerts) g.ObenUm = g.Jetzt; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); return; }
         if (g.Abwaerts)

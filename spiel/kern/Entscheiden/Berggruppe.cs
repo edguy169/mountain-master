@@ -73,6 +73,8 @@ public sealed class Berggruppe
     public DateTime Beginn { get; init; }
     /// <summary>Wann sie wirklich losgegangen sind. Warten sie vorher auf Wetter, zählt das nicht mit, wenn man sie vermisst (RETTUNG Punkt 7).</summary>
     public DateTime? LosUm { get; internal set; }
+    /// <summary>Ab da zählt alles, was mit der Dauer der Tour zu tun hat.</summary>
+    public DateTime LosAb => LosUm ?? Beginn;
     /// <summary>Haben sie jemandem gesagt, wohin sie gehen (RETTUNG Punkt 1)? Der Spieler entscheidet das vor dem Losgehen. Bleibt es leer, entscheiden sie nach ihrer Art.</summary>
     public bool? Bescheid { get; set; }
     /// <summary>Eine Etappe von Lager zu Lager: Oben ist Schluss, sie gehen nicht gleich wieder hinunter.</summary>
@@ -168,12 +170,20 @@ public sealed class Berggruppe
     public int Medizin { get; set; }
     /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
     public Kern.Notfall.Notlage? Not { get; internal set; }
+    /// <summary>Sie sind auf dem Weg zu jemandem in Not oder überlegen es gerade (RETTUNG Punkt 4).</summary>
+    public Hilfsgang? Hilfsgang { get; internal set; }
+    /// <summary>Sie werden vermisst, und niemand weiß, wo sie sind, bis jemand sie findet.</summary>
+    internal bool Versteckt;
+    /// <summary>Sie sind bei denen, denen sie helfen, und gehören gleich zu ihnen.</summary>
+    public bool Dort { get; internal set; }
     /// <summary>Einem von ihnen ist gerade etwas passiert, und noch hat keiner etwas getan (RETTUNG Punkt 5).</summary>
     public Unglueck? Unglueck { get; internal set; }
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>
     public Kern.Notfall.Suche? Suche { get; internal set; }
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
     internal (int Gruppen, DateTime Ab) VermisstStand;           // nur auf fernen Touren gemerkt
+    /// <summary>Wie schlimm es beim letzten Mal um sie stand, soweit es jemand sah oder hörte: die schwerste Verletzung (1 bis 4) und ob einer ein Ödem hatte (RED5, Fund 61).</summary>
+    internal int GesehenVerletzt; internal bool GesehenOedem;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>

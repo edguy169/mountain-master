@@ -108,6 +108,7 @@ public interface ISeitenwerte
     string Waehle(int nr);
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
+    string EinsatzAbbrechen();
 
     void BlattWaehlen(string was);
     JsonObject Blatt();
@@ -160,6 +161,8 @@ public interface ISeitenwerte
     JsonObject Zeituhr { get; }
     /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
     (string Name, string Ort) Standtitel { get; }
+    /// <summary>„What happened after“, auf und wieder zu.</summary>
+    void ZeigeDanach();
     string NachBericht();
     /// <summary>Der neuen Route einen Namen geben, und drei andere Vorschläge.</summary>
     void TaufeRoute(string name); void WuerfleRoutennamen();

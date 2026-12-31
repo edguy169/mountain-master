@@ -16,7 +16,7 @@ public sealed partial class Bergtour
 
     public JsonObject Speichern() => new()
     {
-        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
+        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["vermisste"] = Vermisste.Count == 0 ? null : Feld(Vermisste), ["gefunden"] = GefundenVonUns.Count == 0 ? null : Feld(GefundenVonUns), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
     };
 
     internal static JsonObject Speichern(Mitglied l)
@@ -84,6 +84,7 @@ public sealed partial class Bergtour
     {
         var t = new Bergtour(v, e, gemuet, leiten, Tourverlauf.Laden(o["verlauf"]!.AsObject()), wurf) { Spielweise = (Spielweise)o["spielweise"]!.GetValue<int>(), Rivale = o["rivale"]!.GetValue<bool>(), Zuschauer = o["zuschauer"]!.GetValue<bool>(), BringtRekord = o["rekord"]?.GetValue<bool>() ?? false, ErstEinenAnderenWeg = o["erst_anders"]!.GetValue<bool>() }; t._nochmal = o["uneinig"]?.GetValue<int>();
         foreach (var s in t.Verlauf.Stuecke) t.MerkeStaende(s);
+        if (o["vermisste"] is { } vm) t.Vermisste.AddRange(Nummern(vm)); if (o["gefunden"] is { } gf) t.GefundenVonUns.AddRange(Nummern(gf));
         foreach (var x in o["gruppen"]!.AsArray()) t.Gruppen.Add(t.LadeGruppe(x!.AsObject(), geher, alle));
         t.Zusammenhalt.Laden(o["zusammenhalt"] as JsonObject); return t;
     }

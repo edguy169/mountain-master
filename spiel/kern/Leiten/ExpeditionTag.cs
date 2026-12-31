@@ -61,6 +61,7 @@ public sealed partial class Expedition
             case Tagwerk.ZumLager: case Tagwerk.Runde:
                 if (a.Von == bis) { foreach (var x in t) if (a.Was == Tagwerk.Runde) x.RundeNaechte++; break; }
                 if (bis < a.Von) goto case Tagwerk.Hinunter; if (bis > Fest) { MitDemZelt(t, a.Von, bis); break; } { double kg = Nimm(a.Von, bis, t) / 2; if (a.Leicht) kg *= .6; else if (bis - a.Von == 1) kg *= 1.6; var oben = Gang(t, a.Von, bis, a.Leicht ? .3 : bis - a.Von == 1 ? .8 : .5, false, legtAb: !a.Leicht); Bringe(bis, kg * MitLast(oben) / t.Count, a.Von, kg); Proviant(oben, a.Von, bis); /* wer oben am Weg arbeiten soll, geht mit wenig Last hinauf */ if (oben.Count > 0) Melde("berg.lager_erreicht", An(15), bis, werte: new[] { Ort(bis), An(15) }, dazu: Nr(oben)); foreach (var x in oben) { x.Wo = bis; if (a.Was == Tagwerk.Runde) { if (x.RundeZiel <= 0) x.RundeNaechte = 0; x.RundeZiel = Math.Max(x.RundeZiel, bis); if (bis == x.RundeZiel) x.RundeNaechte++; } } break; }
+            case Tagwerk.Suchen: Gang(t, a.Von, bis, .2, true); break;
             case Tagwerk.Hinunter: Hinunter(t, bis); break;
             case Tagwerk.Gipfelgang: Gipfelgang(t); break;
             case Tagwerk.SeilePruefen: var (schlecht, fort) = Berg.Seile(bis, Heute); if (Gang(t, a.Von, bis, .3, true).Count > 0) { Lager[bis].SeileSeit = 0; Berg.Vorbereitet(bis, Heute); if (schlecht) Melde("berg.altes_fixseil", 11, bis, new[] { t[0].Nummer }); if (fort) Melde("berg.fixseile_weg", 11, bis); Melde("berg.fixseil_ausgebessert", 13, bis, dazu: Nr(t)); } break;
@@ -228,7 +229,7 @@ public sealed partial class Expedition
     /// <summary>Hat es keiner gesehen, der davon erzählen kann, weiß es niemand, bis sie ihn suchen.</summary>
     private void Stirbt(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei) { if (x.TotBekannt || _stumm.Contains(x.Nummer)) return; if (!Zeuge(x, dabei)) _stumm.Add(x.Nummer); else Tot(x, grund, uhr, dabei); }
     /// <summary>Am Abend: Wer heute starb, ohne dass es jemand gemeldet hat, wird vermisst oder steht jetzt als tot da. So geht kein Tod verloren.</summary>
-    private void OhneMeldung() { foreach (var x in Leute) if (!x.M.Lebt && !x.TotBekannt && x.Vermisst is null) if (_stumm.Contains(x.Nummer)) x.Vermisst = new(Math.Clamp(x.Wo, 0, Letztes), TagNr); else Tot(x, Todesgrund.Krankheit, 20, Array.Empty<Expeditionsteilnehmer>()); }
+    private void OhneMeldung() { foreach (var x in Leute) if (!x.M.Lebt && !x.TotBekannt && x.Vermisst is null) if (_stumm.Contains(x.Nummer)) x.Vermisst = Fehlt(x, Math.Clamp(x.Wo, 0, Letztes)); else Tot(x, Todesgrund.Krankheit, 20, Array.Empty<Expeditionsteilnehmer>()); }
     /// <summary>Feld für Feld gerechnet: Wer dabei gestorben ist, dessen Tod kennt das Team jetzt. Der Schreck derer, die dabei waren, ist dort schon gerechnet.</summary>
     /// <param name="mit">Alle, die auf dieser Etappe waren.</param>
     internal void StarbAufDerEtappe(IReadOnlySet<int> mit, IReadOnlyList<Tourvorfall>? vorfaelle = null)

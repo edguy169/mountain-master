@@ -89,10 +89,13 @@ public sealed partial class Szenenfolge
         _selbstGewaehlt = true; Antworte(nr);
     }
 
+    /// <summary>Der Spieler bricht den Einsatz ab. Das geht in jedem Schritt, auch wenn gerade keine Frage offen ist (RETTUNG Punkt 4). Falsch, wenn keiner läuft.</summary>
+    public bool BrichEinsatzAb() { if (ZuEnde || !_t.BrichEinsatzAb()) return false; Offen = null; _wahl = null; Hole(); return true; }
+
     /// <summary>Alles auf einmal bis zum Ende, wie beim Überspringen. Offene Fragen beantwortet der Kletterer.</summary>
     public void BisZumEnde() { if (Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { int nr = s.Wahlen.ToList().FindIndex(w => w.Rat); Waehle(nr >= 0 ? nr : s.Wahlen.ToList().FindIndex(w => w.Geht)); } Spielweise = Spielweise.Ueberspringen; while (Weiter() is not null) { } }
 
-    private bool Vorbei(Berggruppe g) => g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
+    private bool Vorbei(Berggruppe g) => g.Hilfsgang is not { Von: >= 0 } && !g.Dort && g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
     /// <summary>Wartet die Tour auf eine Antwort, am Berg oder im Notfall?</summary>
     private bool Gefragt => _t.Frage is not null || _t.Notfrage is not null || Teamfrage is not null;
     /// <summary>Ein anderes Team will etwas vom Spieler: zusammen gehen oder Hilfe (S4.6).</summary>
@@ -147,7 +150,7 @@ public sealed partial class Szenenfolge
 
     private static readonly Dictionary<string, string> AnDich = new(StringComparer.Ordinal)
     {
-        ["notfall.freiwillige_kommen"] = "notfall.freiwillige_kommen", ["notfall.bergrettung_kommt"] = "notfall.bergrettung_kommt", ["notfall.hubschrauber_kommt"] = "notfall.hubschrauber_kommt", ["notfall.hubschrauber_nicht_bis_hier"] = "notfall.hubschrauber_nicht_bis_hier", ["notfall.helfer_brechen_auf"] = "szene.du_helfer_brechen_auf", ["notfall.helfer_da"] = "szene.du_helfer_da", ["notfall.abgeholt"] = "szene.du_abgeholt", ["notfall.trupp_steigt_auf"] = "szene.du_trupp_steigt_auf", ["notfall.trupp_wartet"] = "szene.du_trupp_wartet", ["notfall.trupp_kommt_nicht_hin"] = "szene.du_trupp_kommt_nicht_hin", ["notfall.trupp_verunglueckt"] = "szene.du_trupp_verunglueckt", ["notfall.holt_hilfe"] = "szene.du_holt_hilfe", ["notfall.geht_weg"] = "szene.du_geht_weg", ["notfall.rettung_sucht"] = "szene.du_rettung_sucht", ["notfall.rettung_findet_lebend"] = "szene.du_rettung_findet_lebend",
+        ["notfall.freiwillige_kommen"] = "notfall.freiwillige_kommen", ["notfall.bergrettung_kommt"] = "notfall.bergrettung_kommt", ["notfall.hubschrauber_kommt"] = "notfall.hubschrauber_kommt", ["notfall.hubschrauber_nicht_bis_hier"] = "notfall.hubschrauber_nicht_bis_hier", ["notfall.helfer_brechen_auf"] = "szene.du_helfer_brechen_auf", ["notfall.helfer_da"] = "szene.du_helfer_da", ["notfall.abgeholt"] = "szene.du_abgeholt", ["notfall.trupp_steigt_auf"] = "szene.du_trupp_steigt_auf", ["notfall.trupp_wartet"] = "szene.du_trupp_wartet", ["notfall.trupp_kommt_nicht_hin"] = "szene.du_trupp_kommt_nicht_hin", ["notfall.helfer_verunglueckt"] = "szene.du_helfer_verunglueckt", ["notfall.trupp_verunglueckt"] = "szene.du_trupp_verunglueckt", ["notfall.holt_hilfe"] = "szene.du_holt_hilfe", ["notfall.geht_weg"] = "szene.du_geht_weg", ["notfall.rettung_sucht"] = "szene.du_rettung_sucht", ["notfall.rettung_findet_lebend"] = "szene.du_rettung_findet_lebend",
     };
     /// <summary>Meldungen aus dem Notfall haben eigene feste Texte. Erzählt wird, was die eigenen Leute angeht. Geht es um den Spieler selbst, steht dort "you".</summary>
     private void Merke(Berggruppe g, Notfallmeldung m)
@@ -215,7 +218,7 @@ public sealed partial class Szenenfolge
         }
         // Am Ende zählt nur noch, wie es ausging
         if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
-        if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, "berg.braucht_hilfe", not.Opfer.Nummer, null, gesagt.Count == 0); }
+        if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
         _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
@@ -255,7 +258,7 @@ public sealed partial class Szenenfolge
     {
         var ich = n.Wer.Jetzt(n.Gruppe.Jetzt); return n.Moeglich.Select((m, i) =>
         {
-            var dauer = m.Was is Nothandlung.Dableiben or Nothandlung.SauerstoffGeben ? null : Dauer(m.Stunden, false);
+            var dauer = m.Was is Nothandlung.Hinunterbringen or Nothandlung.HilfeHolen or Nothandlung.Weggehen or Nothandlung.Zurueck ? Dauer(m.Stunden, false) : m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.ZuZweit or Nothandlung.MitAllem or Nothandlung.Leicht or Nothandlung.ZuIhm ? Dauer(m.Stunden, true, true) : null;
             string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich"; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
         }).ToArray();
     }

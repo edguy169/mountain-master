@@ -38,11 +38,17 @@ public sealed partial class Bergtour
         for (int i = Verlauf.Stuecke.Count - 1; i >= 0; i--) { var s = Verlauf.Stuecke[i]; if (s.Geschafft && s.Leute.Any(nr => g.Leute.Any(l => l.Nummer == nr))) return (g.Jetzt - s.Tag.ToDateTime(TimeOnly.MinValue).AddHours(s.Uhr + s.Stunden)).TotalHours >= 12; } return (g.Jetzt - (g.LosUm ?? g.Beginn)).TotalHours >= 12;
     }
 
+    /// <summary>Jemand sieht oder hört sie. Was er dabei erfährt, ist das Letzte, was die anderen wissen: wo sie sind und wie schlimm es um sie steht (RED5, Fund 61). Was danach geschieht, weiß draußen keiner.</summary>
+    private static void Gesehen(Berggruppe g)
+    {
+        (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); g.GesehenVerletzt = 0; g.GesehenOedem = false; foreach (var l in g.Leute) if (l.Lebt) { g.GesehenVerletzt = Math.Max(g.GesehenVerletzt, Verletzt(l.Koerper)); g.GesehenOedem |= Koerperregeln.HatOedem(l.Koerper); }
+    }
     private void Vermissen(Berggruppe g)
     {
         var r = Rettung!; if (g.Suche is null)
         {
-            if (NochNichtLos(g)) { g.LosUm = g.GesehenUm = g.Jetzt; return; }
+            if (NochNichtLos(g)) { g.LosUm = g.GesehenUm = g.Jetzt; Gesehen(g); g.GesehenFeld = -1; return; }
+            if (Funkt(g) && HoertWer(g) && g.Lebende.Any(l => l.Koerper.EntscheidetMit)) Gesehen(g);          // sie melden sich, solange noch einer reden kann
             if (g.Not?.Gemeldet is not null || g.Jetzt < (g.LosUm ?? g.Beginn).AddHours(12) || !WirdVermisst(g)) return; var ab = g.VermisstStand.Gruppen == Gruppen.Count && Fern is not null ? g.VermisstStand.Ab : VermisstAb(g); if (g.Jetzt < ab) { g.VermisstStand = (Gruppen.Count, ab); return; } if (Fern is not null) { ab = VermisstAb(g); g.VermisstStand = default; if (g.Jetzt < ab) return; }
             // Mit Funk melden sie sich, solange jemand reden kann. Dann sucht sie keiner
             if ((Funkt(g) && HoertWer(g) || KannAnrufen(g)) && g.Lebende.Any(l => l.Koerper.EntscheidetMit)) return; double kommt = r.Dienst.Stufe switch { Rettungsstufe.Selten => 24, Rettungsstufe.Niemand => 0, _ => 2 };
@@ -51,8 +57,8 @@ public sealed partial class Bergtour
         if (g.Suche.Aufgegeben is { } seit && g.Stelle >= g.Weg.Stellen.Count) { g.GlaubtenSeit = seit; g.Suche = null; return; }
         if (g.Not?.Gemeldet is not null) return; for (int i = 0; i < 40 && g.Suche.Laeuft && g.Suche.Naechste.AddHours(r.Regeln.SuchrundeStunden / 2) <= g.Jetzt; i++) Runde(g, g.Suche, g.Not?.Art == Notart.InDerSpalte);
         // Wer lebend gefunden wird und allein nicht mehr weiterkommt, wird geholt (RETTUNG Punkt 7)
-        if (g.Suche.Gefunden && g.Not is null && g.Stelle < g.Weg.Stellen.Count && g.Lebende.Any() && MussGeholtWerden(g)) { var wer = g.Lebende.FirstOrDefault(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst); BeginneNot(g, wer ?? g.Lebende.First(), wer is null ? Notart.SitzenFest : Notart.Liegt); if (g.Suche.Finder.Length == 0) g.Not!.TruppDraussen = true; else g.Not!.Kommen.Add((g.Jetzt, g.Suche.Finder)); }
-        if (g.Suche.Gefunden && g.Not is { Gemeldet: null } n) { n.Gemeldet = g.Jetzt; n.Entschieden = false; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); }
+        if (g.Suche.Gefunden && g.Not is null && g.Stelle < g.Weg.Stellen.Count && g.Lebende.Any() && MussGeholtWerden(g)) { var wer = g.Lebende.FirstOrDefault(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst); BeginneNot(g, wer ?? g.Lebende.First(), wer is null ? Notart.SitzenFest : Notart.Liegt); if (g.Suche.Finder.Length == 0) g.Not!.TruppDraussen = true; else g.Not!.Kommen.Add((g.Jetzt, g.Suche.Finder, 0)); }
+        if (g.Suche.Gefunden && g.Not is { Gemeldet: null } n) { n.Gemeldet = g.Jetzt; n.Entschieden = false; Gesehen(g); }
     }
 
     /// <summary>Wen alle für tot hielten und wer trotzdem lebt. Dafür gibt es eigenen Ruhm (P318, S4b). Er kommt zurück, wenn er selbst hinunterfindet oder ihn jemand findet, gewürfelt wird das nie.</summary>
@@ -85,7 +91,7 @@ public sealed partial class Bergtour
         if (wann < hell) { s.Naechste = hell; return; } if (wann.AddHours(lang / 2) > dunkel) { s.Naechste = Frueh(); return; }
         // Wie lange sie noch durchhalten, schätzt man nach der Tabelle und danach, was sie dabeihaben
         var schutz = g.Zelt ? Schutz.Zelt : g.Leute.All(l => l.Geher.Ausstattung.Hat("biwaksack")) ? Schutz.Biwak : Schutz.Nichts; double hoehe = _g.Z[g.Feld], tageVermisst = (wann - Verabredet(g)).TotalDays, hin = g.PlanAuf!.Stunden / r.Regeln.StundenAmTag, essen = g.Leute.Max(l => l.Rationen);
-        var aussicht = Leiten.Krise.Aussicht(hoehe, schutz, tageVermisst, hin, essen, 0); var suchen = new List<(double Orientierung, double Ueberleben, int Nummer)>(); var wetter = Vorausschau.Grob(lage); if (wetter is Bergwetter.Sturm or Bergwetter.Gewitter) { if (aussicht == HilfeAussicht.Keine) Aus(); else s.Naechste = wann.AddHours(lang); return; }
+        var aussicht = Leiten.Krise.Aussicht(hoehe, schutz, tageVermisst, hin, essen, 0, g.GesehenVerletzt, g.GesehenOedem); var suchen = new List<(double Orientierung, double Ueberleben, int Nummer)>(); var wetter = Vorausschau.Grob(lage); if (wetter is Bergwetter.Sturm or Bergwetter.Gewitter) { if (aussicht == HilfeAussicht.Keine) Aus(); else s.Naechste = wann.AddHours(lang); return; }
         if (r.Dienst.Stufe != Rettungsstufe.Niemand && aussicht != HilfeAussicht.Keine) suchen.Add((r.Regeln.LeiterPunkte[0] / 10.0, r.Regeln.LeiterPunkte[0] / 10.0, 0));
         // Wer von der eigenen Tour oder aus den Lagern geht (P178): nie einer allein, ohne Aussicht nur die Engsten
         var da = Wartende(g).Where(l => !(l.Spieler && Spielweise != Spielweise.Ueberspringen)).Concat(r.Andere.SelectMany(a => a.Helfer(this, g, wann)).SelectMany(h => h.Leute)).Distinct().ToList();
@@ -98,7 +104,7 @@ public sealed partial class Bergtour
         var bester = suchen.MaxBy(x => 4.5 * x.Orientierung + 2.5 * x.Ueberleben); int wen = g.Leute[0].Nummer; if (s.Runden++ == 0) { if (bester.Nummer > 0) MeldeDraussen(g, "berg.suche", new[] { bester.Nummer, wen }); else Sage("notfall.rettung_sucht", g, wen); }
         // Jede Runde beginnt mit dem Fernglas (P178): Steht kein Grat im Weg, sieht man sie vom Ausgangspunkt aus bis 5 km weit (P303)
         bool gesehen = !unauffindbar && !lage.SchlechteSicht && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(Verlauf.Ausgangspunkt), g.Feld) is >= 0 and var weit && weit <= _welt.Regeln.SichtHoechstensM;
-        var (bekannt, felder) = WoSuchen(g, wann); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
+        var (bekannt, felder) = WoSuchen(g, wann); if (s.Runden == 1) Verlauf.Draussen.Add(new("suche." + bekannt, DateOnly.FromDateTime(wann), wann.TimeOfDay.TotalHours + .01, g.GesehenFeld, new[] { wen })); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
         if (gesehen || _w.Random() < chance)
         {
             _sucheUm = wann.AddHours(lang / 2); s.Gefunden = true; if (bester.Nummer > 0) s.Finder = suchen.Where(x => x.Nummer > 0).Select(x => x.Nummer).ToArray(); bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
@@ -160,7 +166,7 @@ public sealed partial class Bergtour
         if (_toteGeklaert) return; _toteGeklaert = true; var r = Rettung!;
         foreach (var g in Gruppen)
         {
-            var tote = g.Leute.Where(l => !l.Lebt).ToArray(); if (tote.Length == 0) continue; bool Unten(Mitglied m) => Verschollenregeln.Begraben(m.Koerper.Ursache) || g.Not is { Art: Notart.InDerSpalte } s && (s.Wer == m.Nummer || s.AuchDrin.Contains(m.Nummer)); bool gesehen = g.Lebende.Any() || g.Not?.Gemeldet is not null || g.Not is { } n && n.Boten.Any(b => Gruppen[b].Lebende.Any());
+            if (g.Versteckt || Vermisste.Count > 0 && g.Leute.All(l => Vermisste.Contains(l.Nummer))) continue; var tote = g.Leute.Where(l => !l.Lebt).ToArray(); if (tote.Length == 0) continue; bool Unten(Mitglied m) => Verschollenregeln.Begraben(m.Koerper.Ursache) || g.Not is { Art: Notart.InDerSpalte } s && (s.Wer == m.Nummer || s.AuchDrin.Contains(m.Nummer)); bool gesehen = g.Lebende.Any() || g.Not?.Gemeldet is not null || g.Not is { } n && n.Boten.Any(b => Gruppen[b].Lebende.Any());
             foreach (var m in tote)
             {
                 var v = Verlauf.Vorfaelle.FirstOrDefault(x => x.Kletterer == m.Nummer && x.Art == Vorfallart.Tot); int feld = v?.Feld ?? g.Feld; var tag = v?.Tag ?? DateOnly.FromDateTime(g.Jetzt); bool weg = Unten(m), bekannt = gesehen || g.Suche is { Gefunden: true } && !weg;

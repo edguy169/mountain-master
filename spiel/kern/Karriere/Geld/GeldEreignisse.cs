@@ -105,7 +105,7 @@ public sealed partial class Geldthema
 
     // ---- Verträge (P148, P253) --------------------------------------------------------------------------------------------------------------------------------------------------
 
-    private void VertragVorbei(Geberangabe g, string grund) => Sage("vertrag_" + grund, ("name", g.Name), ("geber", g.Art), ("grund", grund));
+    private void VertragVorbei(Geberangabe g, string grund, int wer) => Sage("vertrag_" + grund, ("name", g.Name), ("geber", g.Art), ("grund", grund), ("wer", K.Bestand.Finde(wer)?.Name ?? ""));
     private void FragtNachVerlaengerung(Vertrag v, Geberangabe g, int altFixum, int altBeitrag) =>
         Frage("verlaengern", new[] { "verlaengern", "wechseln", "aufhoeren" }, "verlaengern", "aufhoeren", 30, v.Nr, "", ("name", g.Name), ("jahr", v.Bis!.Value.Year), ("fixum", v.Fixum), ("beitrag", v.Beitrag), ("alt_fixum", altFixum), ("alt_beitrag", altBeitrag), ("tage", Firmentage(g)));
     /// <summary>Er sieht sich nach einer anderen Firma derselben Art um. Hat keine einen Platz frei, steht er ohne da.</summary>

@@ -639,6 +639,7 @@
     "karriere_geld.er_vertrag_geber_weg",
     "karriere_geld.er_vertrag_kader",
     "karriere_geld.er_vertrag_nichts_passendes",
+    "karriere_geld.er_vertrag_platz_vergeben",
     "karriere_geld.er_vertrag_selbst",
     "karriere_geld.er_vertrag_tage_fehlen",
     "karriere_geld.er_vertrag_zu_alt",
@@ -659,7 +660,8 @@
     "grund",
     "jahr",
     "name",
-    "tage"
+    "tage",
+    "wer"
    ],
    "bedingungen": {
     "grund": [
@@ -670,7 +672,8 @@
      "geber_weg",
      "kader",
      "aufgehoert",
-     "selbst"
+     "selbst",
+     "platz_vergeben"
     ]
    }
   },
@@ -829,11 +832,16 @@
    ],
    "texte": [
     "karriere_ruhm.news_buch",
-    "karriere_ruhm.news_film"
+    "karriere_ruhm.news_film",
+    "karriere_ruhm.news_neue_buecher",
+    "karriere_ruhm.news_neue_buecher_filme",
+    "karriere_ruhm.news_neue_filme"
    ],
    "antworten": [],
    "werte": [
+    "liste",
     "wer",
+    "zahl",
     "ziel"
    ],
    "bedingungen": {}
@@ -13416,6 +13424,109 @@
    "person": [
     "du",
     "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 541,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie lassen ihren Plan sein und gehen zu wen",
+   "auswahl": [],
+   "beispiel": "You leave your own climb and set out towards {wen}.",
+   "kennung": "berg.einsatz_beginnt",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 542,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie werden dort nicht mehr gebraucht",
+   "auswahl": [],
+   "beispiel": "There is nothing left for you to do there. It is over, one way or the other.",
+   "kennung": "berg.einsatz_vorbei",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 543,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "wer hilft wen nicht weiter",
+   "auswahl": [],
+   "beispiel": "You stop here. You can't do more for {wen}.",
+   "kennung": "berg.einsatz_abgebrochen",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 544,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Von hier kommen sie nicht zu ihnen",
+   "auswahl": [],
+   "beispiel": "You look for a way across and find none you could climb.",
+   "kennung": "berg.kein_weg_hin",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 545,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "wen aus der eigenen Tour braucht Hilfe",
+   "auswahl": [],
+   "beispiel": "You hear {wen} calling for help.",
+   "kennung": "berg.hoert_not",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
     "er"
    ]
   }

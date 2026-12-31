@@ -10,7 +10,8 @@ public static class KleineSeitenTests
     private static JsonObject Nimm(SeitenTests.Spieler s, string seite, string zeile, int nr) => s.Sende(seite, "zeile_waehlen", new JsonObject { ["zeile"] = zeile, ["nr"] = nr });
 
     /// <summary>Alle im Team können genug, damit niemand vor dem Start absagt.</summary>
-    private static void Gut(SeitenTests.Spieler s) { foreach (var n in s.Kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]!.AsArray()) { var k = s.Kern.Kartei.Finde(n!.GetValue<int>())!; for (int i = 0; i < k.Koennen.Length; i++) k.Koennen[i] = Math.Max(k.Koennen[i], (byte)7); } }
+    internal static void Gut(SeitenTests.Spieler s) => Gut(s.Kern);
+    internal static void Gut(MountainMaster.Kern.Spielkern kern) { foreach (var n in kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]!.AsArray()) { var k = kern.Kartei.Finde(n!.GetValue<int>())!; for (int i = 0; i < k.Koennen.Length; i++) k.Koennen[i] = Math.Max(k.Koennen[i], (byte)7); } }
 
     /// <summary>Was in der aufgeklappten Liste steht, kommt auch, und zwar in derselben Reihenfolge wie mit den Pfeilen.</summary>
     [Pruefung]

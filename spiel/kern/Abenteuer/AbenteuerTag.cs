@@ -191,8 +191,8 @@ public sealed partial class Abenteuer
         ZeltPruefen(g, w, ueber); int leute = g.Lebende.Count(), plaetze = 2 * g.Zelte.Count(z => z != Geraetezustand.Kaputt); double bauen = gegangen && leute > 0 ? Zeltbau(g, a, hoehe, w.Sturm) : 0; int i = 0;
         // Erst helfen, dann zittern (P129): Was den Tag über warten musste, kommt abends
         foreach (var l in g.Lebende.ToArray()) if (l.Gemuet.Wartend != Reaktion.Nichts && g.InSpalte.Count == 0) Melde(g, U.G.Nachholen(l.Koerper, l.Gemuet, Abends) == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { l.Nummer }, null, 19);
-        // ANNAHME: Geht man im Sturm oder mit tauben Händen, fällt an so einem Tag so oft etwas hinunter wie bei einem Fehlversuch am Berg (FIX-13, Fund 47)
-        if (gegangen && b.Eis) foreach (var l in g.Lebende.ToArray()) if ((w.Sturm || l.Koerper.TaubeHaende) && Kleinkram.Verliert(l.Geher, U.Bw, () => true, false, false, _w) is { } weg) Melde(g, "berg.teil_verloren", new[] { l.Nummer }, new object[] { weg }, 17);
+        // ANNAHME: Im Sturm oder mit tauben Händen fällt an so einem Tag so oft etwas hinunter wie bei einem Fehlversuch am Berg (FIX-13, Fund 47)
+        if (b.Eis) foreach (var l in g.Lebende.ToArray()) if ((w.Sturm || l.Koerper.TaubeHaende) && Kleinkram.Verliert(l.Geher, U.Bw, () => true, false, false, _w) is { } weg) Melde(g, weg == Teil.Brille ? "abenteuer.brille_weg" : "abenteuer.handschuh_weg", new[] { l.Nummer }, null, 17);
         // Fehlt ein Zelt, graben sie im Schnee eine Höhle, sonst liegen sie im Biwaksack (P123)
         bool hoehle = false; if (plaetze < leute && b.Eis) { var (h, steht) = U.Lager.Baue(new Bauplatz(Unterkunft.Schneehoehle, 3), leute, hoehe, w.Sturm, ueber, _w); hoehle = steht; bauen += h; }
         if (plaetze < leute && !hoehle) foreach (var (h, m) in Kleinkram.WaermenFuesse(U.K, g.Lebende.ToArray(), 8)) Melde(g, "berg.fuesse_waermen", new[] { h.Nummer, m.Nummer }, null, 22);

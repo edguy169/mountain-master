@@ -5,7 +5,7 @@ public static class Leitentexte
 {
     private static readonly string[] Tagwerks =
     {
-        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben", "expedition.tag_zuschauen", "expedition.tag_erkunden",
+        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben", "expedition.tag_zuschauen", "expedition.tag_erkunden", "expedition.tag_suchen",
     };
     private static readonly string[] Bergaufgabes =
     {
@@ -79,6 +79,9 @@ public static class Leitentexte
 
     private static readonly string[] Rolles = { "expedition.rolle_stellvertreter", "expedition.rolle_kletterchef", "expedition.rolle_seilchef", "expedition.rolle_materialchef", "expedition.rolle_verbindung", "expedition.rolle_arzt" };
     public static string Schluessel(Teamrolle x) => Rolles[(int)x];
+    /// <summary>Was der Spieler tut, wenn jemand fehlt (RETTUNG Punkt 4). Ist er schon gefunden, heißt die erste Antwort anders.</summary>
+    public static string Schluessel(Suchantwort a, bool gefunden) => a switch { Suchantwort.SelbstGehen => gefunden ? "expedition.such_holen" : "expedition.such_selbst", Suchantwort.AndereSuchen => "expedition.such_andere", Suchantwort.HeuteNicht => "expedition.such_heute_nicht", _ => "expedition.such_aufhoeren" };
+
     /// <summary>Im Sturm im Zelt: die Frage und die beiden Antworten, hinausgehen oder abwarten (P118).</summary>
     public static readonly (string Frage, string Hinaus, string Drinnen) Sturm = ("expedition.sturm_frage", "expedition.sturm_hinaus", "expedition.sturm_drinnen");
     public static string Schluessel(Tagwerk x) => Tagwerks[(int)x];
