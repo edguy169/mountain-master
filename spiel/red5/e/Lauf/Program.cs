@@ -1,5 +1,6 @@
 using MountainMaster.Kern;
 using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Notfall;
 using MountainMaster.Kern.Welt;
 using MountainMaster.Tests;
 using MountainMaster.Tests.Szenen;
@@ -60,10 +61,10 @@ switch (args.Length > 0 ? args[0] : "")
             {
                 if (i % 40 == 0) { k?.Dispose(); k = W.Neu(Opt("karte"), jahr, 100 + i / 40); }
                 var r = k.Gelaende!.Route(Opt("route"))!; var w = new Zufall($"red5e|ohne|{i}"); var leute = W.Leute(k, wer, stufe, n, jahr, w, i + 1);
-                var tag = W.Schoen(k, r, new DateOnly(jahr, 6 + i % 4, 1 + i % 27)); var tour = W.Beginne(k, leute, r, tag, w, kennt: teil == "kennt");
+                if (teil.StartsWith("urteil")) foreach (var x in leute) x[Faehigkeit.Risiko] = int.Parse(teil[6..]); var tag = W.Schoen(k, r, new DateOnly(jahr, 6 + i % 4, 1 + i % 27)); var tour = W.Beginne(k, leute, r, tag, w, kennt: teil == "kennt");
                 if (teil == "muede") foreach (var m in tour.Gruppen[0].Leute) m.Koerper.GetType().GetProperty("Energie").SetValue(m.Koerper, 45.0);
                 else if (teil == "wenigessen") foreach (var m in tour.Gruppen[0].Leute) m.Rationen = 1;
-                else if (teil != "nichts" && teil != "kennt") foreach (var m in tour.Gruppen[0].Leute) m.Geher.Ausstattung[teil] = null;
+                else if (teil != "nichts" && teil != "kennt" && !teil.StartsWith("urteil")) foreach (var m in tour.Gruppen[0].Leute) m.Geher.Ausstattung[teil] = null;
                 tour.Laufe(); los++; leuteZahl += n;
                 var oG = tour.Gruppen.Where(g => g.WarOben).ToArray(); if (oG.Length > 0) { oben++; stunden.Add((oG.Min(g => g.ObenUm)!.Value - tour.Gruppen[0].Beginn).TotalHours); }
                 foreach (var m in tour.Gruppen.SelectMany(g => g.Leute).Distinct()) if (!m.Lebt) { tote++; string u = m.Koerper.Ursache.ToString(); woran[u] = woran.GetValueOrDefault(u) + 1; }
@@ -156,9 +157,49 @@ switch (args.Length > 0 ? args[0] : "")
         var g = k.Gelaende!; var gr = t.Gruppen[0];
         Console.WriteLine($"{r.Name} | Start {g.Z[gr.Auf.Stellen[0].FeldVon]:0} m, Ende der Route {g.Z[gr.Auf.Stellen[^1].FeldBis]:0} m | Abstieg {(gr.Ab.Route?.Id ?? "abseilen/anderer")} endet {g.Z[gr.Ab.Stellen[^1].FeldBis]:0} m");
         Console.WriteLine(Szenentouren.Lauf(k)); Wertung(k, t);
+        if (args.Contains("--notfall")) foreach (var x in t.Ereignisse.Where(x => x.Kennung.StartsWith("notfall.") || x.Kennung.StartsWith("berg.gefunden") || x.Kennung.StartsWith("berg.suche") || x.Kennung is "berg.vermisst" or "berg.tot")) Console.WriteLine($"EREIGNIS {x.Kennung} {x.Tag:d.M.} {x.Uhr:0} Uhr, wer {string.Join(",", x.Beteiligte)}");
+        if (args.Contains("--notfall")) { foreach (var x in (System.Collections.IEnumerable)t.GetType().GetProperty("Notmeldungen", (System.Reflection.BindingFlags)(-1))!.GetValue(t)!) Console.WriteLine("NOT " + x.ToString()!.Substring(0, Math.Min(200, x.ToString()!.Length))); foreach (var q in t.Gruppen) { var not = q.GetType().GetProperty("Not", (System.Reflection.BindingFlags)(-1))?.GetValue(q) ?? q.GetType().GetField("Not", (System.Reflection.BindingFlags)(-1))?.GetValue(q); Console.WriteLine($"GRUPPE {q.Stand}, Notlage {(not is Notlage n ? $"{n.Art} seit {n.Seit:d.M. HH:mm} gemeldet {n.Gemeldet:d.M. HH:mm}" : "keine")}"); } }
         if (Opt("punkt") != null) { var h = t.Verlauf.Stuecke.OrderByDescending(x => x.HoechsterPunkt).First(); Console.WriteLine($"PUNKT eingetragen {t.Verlauf.HoechsterPunkt():0} m (Felder {string.Join(",", h.Felder.Select(f => g.Z[f].ToString("0")))}, geschafft {h.Geschafft}, hinunter {h.Abwaerts}); Gruppen stehen auf {string.Join(" ", t.Gruppen.Select(q => $"{g.Z[q.Feld]:0}"))} m; hoechstes je begangenes Feld {t.Verlauf.Stuecke.SelectMany(x => x.Felder).Max(f => g.Z[f]):0} m");
             var folge = k.GetType().GetFields((System.Reflection.BindingFlags)(-1)).Select(f => f.GetValue(k)).OfType<MountainMaster.Kern.Szenen.Szenenfolge>().FirstOrDefault();
             if (folge != null) foreach (var sz in folge.Tagebuch.TakeLast(int.Parse(Opt("punkt")))) Console.WriteLine($"SZENE {sz.Nr} Feld {g.Z[sz.Feld]:0} m Ort {(sz.Ort < 0 ? g.Z[-1 - sz.Ort].ToString("0") : g.Orte[sz.Ort].Name + " " + g.Orte[sz.Ort].Z.ToString("0"))}"); }
+        break;
+    }
+    case "gefunden":   // finden Retter jemanden lebend, was geschieht danach?
+    {
+        int jahr = Zahl("jahr", 2005); using var k = W.Neu(Opt("karte"), jahr, 1); var r = k.Gelaende!.Route(Opt("route"))!; int lief = 0, gef = 0, nichts = 0, tot = 0;
+        for (int saat = Zahl("ab", 1); saat < Zahl("ab", 1) + Zahl("zahl", 100); saat++)
+        {
+            var w = new Zufall("red5e|" + saat);
+            var leute = W.Leute(k, Enum.Parse<Schwerpunkt>(Opt("wer", "Allrounder")), Zahl("stufe", 6), Zahl("leute", 2), jahr, w, saat);
+            var tag = W.Schoen(k, r, new DateOnly(jahr, Zahl("monat", 7), 1 + saat % 25));
+            var t = W.Beginne(k, leute, r, tag, w, spieler: args.Contains("--spieler")); if (args.Contains("--spieler")) k.BeginneSzenen();
+            var rp = t.GetType().GetProperty("Rettung", (System.Reflection.BindingFlags)(-1))!; if (rp.GetValue(t) is null) rp.SetValue(t, k.GetType().GetMethod("Notdienst", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null));
+            if (args.Contains("--spieler")) Szenentouren.Lauf(k); else t.Laufe(); lief++;
+            if (args.Contains("--zeig")) Console.WriteLine($"Saat {saat}: Rettung {(rp.GetValue(t) is null ? "fehlt" : "da")}; " + string.Join(" ", t.Ereignisse.Where(x => x.Kennung.StartsWith("notfall.") || x.Kennung.StartsWith("berg.gefunden") || x.Kennung.StartsWith("berg.suche") || x.Kennung == "berg.vermisst").Select(x => $"{x.Kennung}@{x.Tag:d.M.}/{x.Uhr:0}")));
+            var e = t.Ereignisse; int i = e.FindIndex(x => x.Kennung is "notfall.rettung_findet_lebend" or "berg.gefunden_lebend"); if (i < 0) continue; gef++;
+            var danach = e.Skip(i + 1).Select(x => x.Kennung).Where(x => x.StartsWith("notfall.") || x.StartsWith("berg.helfer") || x.Contains("abgeholt") || x.Contains("rettung")).Distinct().ToList();
+            bool hilfe = danach.Any(x => x.Contains("helfer") || x.Contains("abgeholt") || x.Contains("trupp") || x.Contains("flug") || x.Contains("hubschrauber"));
+            int tote = t.Gruppen.SelectMany(x => x.Leute).Count(m => m.Koerper.Tot);
+            if (!hilfe) { nichts++; if (tote > 0) tot++; if (nichts <= 6) Console.WriteLine($"Saat {saat}: gefunden {e[i].Tag:d.M.} {e[i].Uhr:0} Uhr, danach: {string.Join(" ", danach)}; tot {tote}, Ende {t.Verlauf.Ende}"); }
+            else if (args.Contains("--hilfe") && gef - nichts <= 3) Console.WriteLine($"Saat {saat} MIT Hilfe: {string.Join(" ", danach)}; tot {tote}");
+        }
+        Console.WriteLine($"{Opt("route")}: {lief} Touren, lebend gefunden {gef}, danach keine Hilfe {nichts}, davon mit Toten {tot}");
+        break;
+    }
+    case "finden":   // Spielertouren wie "tour": wie oft heisst es "Retter haben dich lebend gefunden", und was folgt?
+    {
+        int jahr = Zahl("jahr", 2005), lief = 0, gef = 0, gefTot = 0;
+        for (int saat = Zahl("ab", 1); saat < Zahl("ab", 1) + Zahl("zahl", 40); saat++)
+        {
+            using var k = W.Neu(Opt("karte"), jahr, saat); var r = k.Gelaende!.Route(Opt("route"))!; var w = new Zufall("red5e|" + saat);
+            var leute = W.Leute(k, Schwerpunkt.Allrounder, Zahl("stufe", 8), Zahl("leute", 2), jahr, w, saat);
+            var tag = W.Schoen(k, r, new DateOnly(jahr, 7, 3)); var t = W.Beginne(k, leute, r, tag, w, spieler: true); k.BeginneSzenen(); k.Texte.WaehleSprache("de");
+            string text = Szenentouren.Lauf(k); lief++; int i = text.IndexOf("Die Retter haben dich lebend gefunden"); if (i < 0) continue; gef++;
+            string rest = text.Substring(i); bool tot = rest.Contains("Tote: Du ("); if (tot) gefTot++;
+            var kopf = text.Substring(0, i); var zeile = kopf.Substring(kopf.LastIndexOf("\n[") + 1).Split('\n')[0];
+            Console.WriteLine($"Saat {saat}: {zeile.Trim()}; danach tot {(tot ? "ja" : "nein")}: {string.Join(" / ", rest.Split('\n').Where(x => x.StartsWith("  Tote") || x.StartsWith("  Ausgang") || x.StartsWith("  Dauer")).Select(x => x.Trim()))}");
+        }
+        Console.WriteLine($"{Opt("route")} ab {Zahl("ab", 1)}: {lief} Touren, lebend gefunden {gef}, danach trotzdem gestorben {gefTot}");
         break;
     }
     case "kurz":   // viele Saaten, je eine Zeile; hilft, passende Touren zu finden
