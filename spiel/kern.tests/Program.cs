@@ -115,6 +115,7 @@ int BrueckeStdio()
     string? zeile;
     while ((zeile = Console.In.ReadLine()) is not null)
     {
+        if (zeile.StartsWith("!not ")) { Console.Error.WriteLine("     Notlage " + zeile[5..] + ": " + MountainMaster.Tests.Rettung.Notprobe.Tu(kern, zeile[5..])); continue; }          // nur für probe_rettung.py
         kern.Bruecke.VonOberflaeche(zeile);
         Console.Out.Flush();
     }

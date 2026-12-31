@@ -108,6 +108,7 @@ public interface ISeitenwerte
     string Waehle(int nr);
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
+    string EinsatzAbbrechen();
 
     void BlattWaehlen(string was);
     JsonObject Blatt();

@@ -239,6 +239,7 @@
       h('div', '.szenenspalte', { id: 'szene ' + d.leiste.datum + d.leiste.uhr + d.titel }, [
         h('section', '.papier.szene', null, h('div', '.blatt', null, [
           d.notfall ? h('div', '.notfall', null, [B.zeichen('warn', 19, 2), t('seite.berg_notfall')]) : null,
+          d.ziel ? h('div', '.einsatzziel', null, [h('span', '', null, d.ziel), d.abbrechen ? h('button', '.klein', { bei: s(b, 'einsatz_abbrechen'), merk: 'einsatz_abbrechen' }, t('seite.berg_abbrechen')) : null]) : null,
           h('div', '.inhalt', null, [
             h('h1', '', null, d.titel),
             h('p', '', null, d.text),

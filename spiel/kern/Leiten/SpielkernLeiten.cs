@@ -260,6 +260,8 @@ public sealed partial class Spielkern
         double reste = Math.Max(0, x.Lager[0].Rationen - x.Da.Count() * x.Gehtage); foreach (int nr in totgeglaubt.Keys) if (x.Von(nr).M.Lebt && !x.TrifftSieNoch(nr, ende)) GehtAusDemLeerenLager(x, nr, ende, ref reste);
         if (!_speichertDanach) NachEntscheidung();
     }
+    /// <summary>Was an diesem Tag jeder tut, seit der letzten <see cref="BeginneSuche"/>. Damit wird der Tag danach gerechnet.</summary>
+    public IReadOnlyList<Tagesauftrag> Suchauftraege { get; private set; } = Array.Empty<Tagesauftrag>();
     /// <summary>
     /// Der Spieler geht selbst suchen (RETTUNG Punkt 4): mit den Besten, die sich trauen, auf dem Weg, auf dem die Vermissten sein müssen. Wo genau sie liegen, weiß vorher niemand. Danach geht es weiter wie nach jeder Etappe.
     /// </summary>
@@ -269,7 +271,7 @@ public sealed partial class Spielkern
         var mit = x.Da.Where(o => o != ich && Math.Abs(o.Wo - von) <= 1 && Notfall.Lagerhelfer.Taugt(o)).OrderBy(o => Math.Abs(o.Wo - ich.Wo)).ThenByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung) + o.M.Koerper.Koennen(Faehigkeit.Ueberleben)).Take(3).Prepend(ich).ToArray(); x.AntworteSuche(Suchantwort.SelbstGehen);
         int start = Math.Max(von, ich.Wo); var auftraege = mit.Select(l => new Tagesauftrag(l.Nummer, start > von ? Tagwerk.Hinunter : Tagwerk.Suchen, start, start > von ? von : von + 1, 1)).ToArray(); foreach (var o in mit) o.Wo = start;
         // Von unten geht es bis ins obere Lager und zurück, von oben ins untere. ANNAHME: Wer im anderen Lager war, stößt am Morgen dazu
-        if (BeginneEtappe(auftraege) is not { } t) return null; var weg = t.Gruppen[0]; foreach (var o in mit) weg.Leute.First(l => l.Nummer == o.Nummer).Rationen = Math.Max(1.5, o.M.Rationen);
+        Suchauftraege = x.Vorschlag().Where(a => auftraege.All(b => b.Wer != a.Wer)).Concat(auftraege).ToArray(); if (BeginneEtappe(auftraege) is not { } t) return null; var weg = t.Gruppen[0]; foreach (var o in mit) weg.Leute.First(l => l.Nummer == o.Nummer).Rationen = Math.Max(1.5, o.M.Rationen);
         double anteil = new Zufall($"vermisst|{fehlen[0].Nummer}|{fehlen[0].Vermisst!.Seit}").Uniform(.15, .85); t.VerstecktDort(weg, fehlen.Select(l => l.M).ToArray(), start > von ? 1 - anteil : anteil, s.Gefunden); return t;
     }
 

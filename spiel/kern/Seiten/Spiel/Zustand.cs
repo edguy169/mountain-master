@@ -63,6 +63,8 @@ public sealed class Zustand
     public bool Flaschen { get; set; }
     public bool Funk { get; set; }
     public bool Radio { get; set; }
+    /// <summary>Jemand weiß, wohin sie gehen und wann sie zurück sein wollen (RETTUNG Punkt 1).</summary>
+    public bool Bescheid { get; set; } = true;
     /// <summary>Worum es ihm geht (P183): 0 Gipfel, 1 Route, 2 beides, 3 egal.</summary>
     public int Worum { get; set; }
     /// <summary>Die Route für den Weg hinunter, leer, wenn die Figur selbst wählt (Punkt 8).</summary>
