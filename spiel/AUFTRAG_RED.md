@@ -1,5 +1,7 @@
 # Auftrag RED: Zwei unabhängige Prüfungen
 
+**Neue Prüfungen laufen ab dem 31.12.2026 nach `spiel/RED_PROTOKOLL_v1.md`.** Das hier bleibt als Verlauf stehen.
+
 Stand 24.12.2026. Freigegeben vom Auftraggeber. Runde 1 prüft S0, S1, S2, S3 und S6.0 bis S6.2. Runde 2 kommt nach S4 und S5.
 
 Zwei Chats prüfen gleichzeitig und getrennt. Keiner liest den Bericht des anderen.
