@@ -16,7 +16,9 @@ public sealed partial class Expeditionsthema
     {
         Faellig("expeditionen/entscheid", _ => Entscheide()); Faellig("expeditionen/darf", v => DarfErLos((int)v.Zahl));
         Auf<FahrtGeplant>(m => { if (m.Fahrt.Von is "planung" or "expeditionen") MerkeDarf(m.Fahrt); }); Auf<FahrtVerschoben>(m => { MerkeDarf(m.Fahrt); Umbuchen(m.Fahrt); });
-        Auf<FahrtGeplatzt>(m => GebuehrWeg(m.Fahrt)); Auf<FahrtVorbei>(m => { _antrag.Remove(m.Fahrt.Nr); _dach.Remove(m.Fahrt.Nr); }); Auf<JahrBeginnt>(_ => { NeueSperren(); ZahltStrafen(); }); Auf<Gestorben>(m => _sperre.Remove(m.Wer));
+        Auf<FahrtGeplatzt>(m => GebuehrWeg(m.Fahrt));
+        // Bekommt eine Vereinsfahrt den Platz nicht, versucht sie es ein Jahr später, sonst sagt sie ab (P288)
+        Auf<GenehmigungEntschieden>(m => { if (!m.Erteilt && Geplant(m.FahrtNr) is { Von: "expeditionen" } f && !SelbstDran(f.Leiter) && !K.Planung.VerschiebeUmEinJahr(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); }); Auf<FahrtVorbei>(m => { _antrag.Remove(m.Fahrt.Nr); _dach.Remove(m.Fahrt.Nr); }); Auf<JahrBeginnt>(_ => { NeueSperren(); ZahltStrafen(); }); Auf<Gestorben>(m => _sperre.Remove(m.Wer));
         K.Fragen.BeiAntwort("expeditionen/antrag", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f) NachAntrag(f, q.Angabe.Split(' ')[wahl]); });
         K.Fragen.BeiAntwort("expeditionen/leer", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f) return; var a = q.Angabe.Split(' '); if (a[wahl].StartsWith("frei:", StringComparison.Ordinal)) { var ab = DateOnly.FromDayNumber(int.Parse(a[wahl][5..], CultureInfo.InvariantCulture)); var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, ab).Count > 0) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); else Melde(new FahrtVerschoben(f, alt)); } else NachAntrag(f, a[wahl]); });
     }
@@ -26,7 +28,7 @@ public sealed partial class Expeditionsthema
 
     // ---- Fragen --------------------------------------------------------------------------------------------------------------------------------------------
 
-    private string Herkunft(int wer) => K.Regeln.LandDeutsch(Wer(wer).Land);
+    private string Herkunft(int wer) => R.Herkunft(Wer(wer), K.Regeln.LandDeutsch(Wer(wer).Land), K.Heute.Year);
     private Erlaubnisregel Regel(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => R.Erlaubnis(K.Regeln.Berge[ziel], tag, wer == 0 ? "" : Herkunft(wer), leute, hochtraeger);
     public Genehmigungsauskunft Genehmigung(string ziel, DateOnly tag, int leute) => Als(Regel(0, ziel, tag, leute));
     private static Genehmigungsauskunft Als(Erlaubnisregel r) => new(r.Stand, r.VorlaufMonate, r.Preis, r.Land);
@@ -42,7 +44,7 @@ public sealed partial class Expeditionsthema
 
     public bool DarfLos(int fahrtNr)
     {
-        if (_antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt || _heimlich.ContainsKey(fahrtNr) || _dach.ContainsKey(fahrtNr)) return true; if (K.Fahrten.Finde(fahrtNr) is not { } f) return false; if (K.Leute.Startexpedition(fahrtNr) is { } s && s.Stand != "antrag_laeuft") return true;
+        if (_antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt || _heimlich.ContainsKey(fahrtNr) || _dach.ContainsKey(fahrtNr) || _exp.TryGetValue(fahrtNr, out var e) && e.Marken.ContainsKey("besuch")) return true; if (K.Fahrten.Finde(fahrtNr) is not { } f) return false; if (K.Leute.Startexpedition(fahrtNr) is { } s && s.Stand != "antrag_laeuft") return true;
         return Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { Stand: Genehmigungsstand.Unnoetig } r && !f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || Verschlossen(f.Leiter);
     }
     private bool Beantragt(int nr) => _antrag.ContainsKey(nr);

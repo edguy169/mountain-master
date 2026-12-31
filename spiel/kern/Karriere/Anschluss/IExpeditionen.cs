@@ -105,7 +105,34 @@ public interface IExpeditionen
     /// <summary>Welcher Teil des Materials für diese Expedition schon da ist, 0 bis 1, und was es kostet, ihn dorthin zu bringen (P245).</summary>
     (double Anteil, int Fracht) MaterialDa(int leiter, string ziel, Aufstellung plan) => (0, 0);
 
+    /// <summary>Wer diese Expedition auf die Beine gestellt hat, wenn es nicht der ist, der am Berg führt (P147). Sonst 0.</summary>
+    int Organisator(int fahrtNr) => 0;
+    /// <summary>Welcher Verein oder Staat diese Expedition macht, leer ohne.</summary>
+    string GeberVon(int fahrtNr) => "";
+    /// <summary>Die Bilanz eines Leiters aus seinen letzten drei Touren (P275), 0 ohne.</summary>
+    int Bilanz(int wer) => 0;
+    /// <summary>Welchen Teil Förderer, Firmen und Verlage einem Leiter mit dieser Bilanz noch geben: alles, die Hälfte oder nichts (P278).</summary>
+    double Zutrauen(int wer) => 1;
+    /// <summary>Ist er in Halbrente, der Typ dafür und führt gut genug, um ein großer Leiter zu werden (P278)?</summary>
+    bool WirdGrosserLeiter(int wer) => false;
+    /// <summary>Alle Vereine und Staaten, was sie vorhaben und wer sie leitet (P147, P250).</summary>
+    IReadOnlyList<Vereinslage> Vereine => Array.Empty<Vereinslage>();
+    /// <summary>Lässt ihn sein Land hinaus, wenn ihn dieser Mensch einlädt oder er selbst fahren will (P83)? Nur bis 1989 und nur im Ostblock kann das Nein sein.</summary>
+    bool PassKlappt(int wer, int fragt, string ziel, DateOnly von) => true;
+    /// <summary>Führt er auf dieser Fahrt ein Team für eine Firma (P166)? Die rechnet das Spiel im Hintergrund.</summary>
+    bool Firmenfahrt(int fahrtNr) => false;
+    /// <summary>Nur vom Thema Zeit bei der Ankunft: Gibt ja, wenn es eine Firmenfahrt ist, dann rechnet Thema 5 sie zu Ende.</summary>
+    bool RechneFirma(Fahrt f) => false;
+    /// <summary>Von welchem Land aus sie an den Berg gehen, so wie es in der Genehmigung steht. Von dort kommen auch ihre Hochträger (P165).</summary>
+    string SeiteVon(Fahrt f) => "";
+    /// <summary>Nur vom Thema Zeit, wenn der Spieler vom Berg kommt und bevor die Hochträger entlassen werden: Vielleicht fällt dem Leiter einer auf (P18).</summary>
+    void HochtraegerAmBerg(Fahrt f, IReadOnlyList<Kletterer> traeger) { }
+    /// <summary>Setzt der Staat seine großen Touren an (P83, P187)?</summary>
+    bool StaatPlant(int wer) => false;
+
     // ---- Bitten ----
+    /// <summary>Dieser Expedition fehlt so viel Geld. Vielleicht findet der Leiter Gäste, die mitzahlen (P149, P251).</summary>
+    void SuchtGaeste(int fahrtNr, int fehlt) { }
     /// <summary>Die Fahrt ist geplant und so aufgestellt. Mit wem nichts Besonderes ausgemacht ist, bekommt das übliche Angebot.</summary>
     void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { }
     /// <summary>Das Geld oder die Leute reichen nicht: Sie gehen eine Art kleiner (P243, P247). Gibt nein, wenn das nicht geht.</summary>
@@ -130,7 +157,18 @@ public interface IExpeditionen
     void LadeEin(int fahrtNr, int wer);
 }
 
+/// <summary>Was ein Verein oder Staat gerade vorhat.</summary>
+/// <param name="Ziel">Sein Ziel, leer, wenn er gerade keins hat.</param>
+/// <param name="Versuche">So oft hat er es schon versucht.</param>
+/// <param name="FahrtNr">Die Expedition dorthin, 0 solange noch gespart oder geplant wird.</param>
+/// <param name="Ansehen">Alles zusammen, was seine Touren gebracht haben (P278).</param>
+public sealed record Vereinslage(string Kennung, int Organisator, string Ziel, bool NeueLinie, int Versuche, int FahrtNr, double Ansehen);
+
 // Was Thema 5 meldet
+/// <summary>Jemand leitet jetzt diesen Verein (P147, P276, P277), statt dem anderen. 0 heißt, es war niemand da.</summary>
+public sealed record NeuerVereinsleiter(string Verein, int Wer, int Vorher, bool MussteGehen) : Meldung;
+/// <summary>Er ist nach einer Reise nicht in den Ostblock heimgefahren (P187).</summary>
+public sealed record ImWestenGeblieben(int Wer, string Land) : Meldung;
 public sealed record Eingeladen(int Wer, int VonWem, int FahrtNr) : Meldung;
 /// <summary>Beim Verhandeln wurde etwas ausgemacht (P234).</summary>
 public sealed record Ausgemacht(int FahrtNr, int Wer, Absprache Was) : Meldung;

@@ -165,6 +165,11 @@ public sealed partial class Leutethema
         return Nimm(k, new Person { Rolle = Leuterolle.Gast, Beruf = "WEALTHY", Stand = Karrierestand.Halbrente }, Personenart.Gast);
     }
 
+    public void GibStelle(int wer, string stelle)
+    {
+        if (_person.Finde(wer) is not { } p || !K.Bestand.Lebt(wer) || p.Stelle == stelle) return; if (p is { Rolle: Leuterolle.Organisator, Stelle: "frei" } && stelle == "verein") StelleIstFrei(p, Wer(wer).Land);
+        if (wer != K.Spieler) p.Rolle = Leuterolle.Organisator; p.Stelle = stelle;
+    }
     public int NeuerOrganisator(string land, string stelle) => NimmOrganisator(land, stelle, false).Nummer;
 
     /// <summary>

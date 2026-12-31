@@ -20,7 +20,7 @@ internal static class Expeditionsprobe
     /// <param name="fragen">Bekommt der Spieler Fragen, oder entscheidet seine Figur wie jeder andere?</param>
     public static (Karrierewelt K, int Ich, int Leiter, int[] Freunde) Lage(int geld = 60000, int freunde = 4, long saat = 3, string[]? leiterZuege = null)
     {
-        var k = Weltprobe.Neu(80, saat, WeiterspielenTests.MitFragen, true); int ich = k.Spieler; var x = k.Bestand[ich].Kletterer; (x.Land, x.Heimat, x.Frau) = ("GERMAN", "München", false); for (int i = 0; i < 10; i++) x.Koennen[i] = 9; WeiterspielenTests.Laufe(k, 3); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "WEALTHY", geld); k.Allein(ich); k.Verteiler.Schritt(() => k.Planung.SetzeTraum(ich, null));
+        var k = Weltprobe.Neu(80, saat, WeiterspielenTests.MitFragen, true); int ich = k.Spieler; var x = k.Bestand[ich].Kletterer; string vorher = x.Land; (x.Land, x.Heimat, x.Frau) = ("GERMAN", "München", false); k.Verteiler.Schritt(() => k.Planung.NeuesLand(ich, vorher)); for (int i = 0; i < 10; i++) x.Koennen[i] = 9; WeiterspielenTests.Laufe(k, 3); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "WEALTHY", geld); k.Allein(ich); k.Verteiler.Schritt(() => k.Planung.SetzeTraum(ich, null));
         int l = Mensch(k, 9, 80000, "WEALTHY", "GERMAN", "München", leiterZuege ?? Array.Empty<string>()); var f = Enumerable.Range(0, freunde).Select(_ => Mensch(k)).ToArray(); Freunde(k, ich, l); foreach (int w in f) { Freunde(k, ich, w); Freunde(k, l, w); } Raeume(k); k.Kern.Texte.WaehleSprache("de"); return (k, ich, l, f);
     }
     public static Fahrt Plane(Karrierewelt k, int leiter, int[] leute, string ziel, Expeditionsart art, int monate = 9, int tage = 45, int kletterer = 0)

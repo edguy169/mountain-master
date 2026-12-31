@@ -10,7 +10,7 @@ public static class VorbereitenTests
 {
     private const string Pumori = EinladungTests.Pumori, ChoOyu = EinladungTests.ChoOyu;
     private static object Eintrag(Karrierewelt k, Fahrt f) => Innen.Feld<System.Collections.IDictionary>(k.Expeditionen, "_exp")[f.Nr]!;
-    private static Fahrt Eigene(Karrierewelt k, int ich, int[] mit, string ziel = Pumori, int monate = 12) { Fahrt? f = null; k.Verteiler.Schritt(() => f = k.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Projekt, ziel, "", k.Heute.AddMonths(monate), 40, 3000, mit))); return f ?? throw new PruefungFehlt("er kann nichts planen"); }
+    private static Fahrt Eigene(Karrierewelt k, int ich, int[] mit, string ziel = Pumori, int monate = 15) { Fahrt? f = null; k.Verteiler.Schritt(() => f = k.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Projekt, ziel, "", k.Heute.AddMonths(monate), 40, 3000, mit))); return f ?? throw new PruefungFehlt("er kann nichts planen"); }
 
     [Pruefung]
     public static void Wer_selbst_plant_waehlt_Art_und_Leute()
@@ -64,7 +64,7 @@ public static class VorbereitenTests
     [Pruefung]
     public static void Im_Basislager_sitzt_wer_nicht_klettert_und_der_Partner_bekommt_einen_Posten()
     {
-        var (k, ich, _, fr) = Lage(400000); int sie = Mensch(k, 1, 0, Kern.Karriere.Geld.Berufe.Arzt, "GERMAN", "München", "Abenteuerlustig"); k.Bestand[sie].Kletterer.Frau = true; k.Paar(ich, sie); var f = Plane(k, ich, fr.Append(ich).ToArray(), ChoOyu, Expeditionsart.Belagerung); Raeume(k); Ist.Gleich(3, k.Expeditionen.Von(f.Nr)!.Posten, "drei Posten"); Ist.Gleich(Aufgabe.Arzt, k.Expeditionen.PostenFuer(f.Nr, sie) ?? Aufgabe.Klettern, "Ärztin"); int vorher = k.Geld.Konto(ich); Innen.Tue(k, k.Beziehungen, "NimmtPartnerMit", f.Nr, 0); Ist.Wahr(k.Expeditionen.ImBasislager(f.Nr).Contains((sie, Aufgabe.Arzt)), "sie ist die Ärztin im Basislager"); Ist.Gleich(vorher, k.Geld.Konto(ich), "das zahlt die Kasse, nicht er allein"); Ist.Wahr(k.Expeditionen.PostenFuer(f.Nr, sie) is null, "nur einmal");
+        var (k, ich, _, fr) = Lage(400000); int sie = Mensch(k, 1, 0, Kern.Karriere.Geld.Berufe.Arzt, "GERMAN", "München", "Abenteuerlustig"); k.Bestand[sie].Kletterer.Frau = true; k.Paar(ich, sie); var f = Plane(k, ich, fr.Append(ich).ToArray(), ChoOyu, Expeditionsart.Belagerung); Raeume(k); Ist.Gleich(3, k.Expeditionen.Von(f.Nr)!.Posten, "drei Posten"); Ist.Gleich(Aufgabe.Arzt, k.Expeditionen.PostenFuer(f.Nr, sie) ?? Aufgabe.Klettern, "Ärztin"); int vorher = k.Geld.Konto(ich); Innen.Tue(k, k.Beziehungen, "NimmtPartnerMit", f.Nr, "ins_basislager"); Ist.Wahr(k.Expeditionen.ImBasislager(f.Nr).Contains((sie, Aufgabe.Arzt)), "sie ist die Ärztin im Basislager"); Ist.Gleich(vorher, k.Geld.Konto(ich), "das zahlt die Kasse, nicht er allein"); Ist.Wahr(k.Expeditionen.PostenFuer(f.Nr, sie) is null, "nur einmal");
         f = Plane(k, fr[0], new[] { fr[0], fr[1] }, Pumori, Expeditionsart.Selbststaendig, 24); Ist.Wahr(k.Expeditionen.PostenFuer(f.Nr, ich) is null, "kleine Expeditionen haben keine Posten");
     }
 

@@ -235,6 +235,10 @@ public interface IGeld
     IReadOnlyList<Vertragsangabe> Vertraege(int wer) => Array.Empty<Vertragsangabe>();
     /// <summary>Was ein Verein oder Staat gerade gespart hat (P146). Vereine planen damit im Januar, das macht Thema 5.</summary>
     int Geberkasse(string kennung) => 0;
+    /// <summary>Was dieser Verein oder Staat jedes Jahr dazubekommt.</summary>
+    int Jahresgeld(string kennung) => 0;
+    /// <summary>Was er als Bergführer am Tag verdienen würde (P89).</summary>
+    double Fuehrerlohn(int wer) => 0;
     /// <summary>Nimmt dieser Verein ihn mit? Eigenes Land und Ansehen ab 100, bei großen Vereinen für den Himalaya ab 600.</summary>
     bool VereinNimmt(string kennung, int wer, bool himalaya) => true;
     /// <summary>Passt er zu diesem Schwerpunkt (P150)? Beim Spieler zählt nur, was er schon gemacht hat.</summary>
@@ -280,6 +284,10 @@ public interface IGeld
     void GegenDieRechte(int wer, int fahrtNr, int verdient) { }
     /// <summary>Ein Verein oder Staat zahlt so viel für diese Fahrt aus seiner Kasse. Was übrig bleibt, geht zurück. Gibt nein, wenn die Kasse nicht reicht.</summary>
     bool GeberZahlt(string kennung, int fahrtNr, int betrag) => false;
+    /// <summary>Ein Verein oder Staat zahlt etwas sofort, das nicht in der Kasse der Fahrt steht, etwa das Geld für die Familie eines toten Hochträgers.</summary>
+    bool GeberGibt(string kennung, int betrag) => false;
+    /// <summary>Jemand, der nicht auf der Liste der Fahrt steht, gibt so viel in ihre Kasse: ein zahlender Gast oder ein Leiter, der im Basislager bleibt (P149, P278). Gibt nein, wenn er es nicht hat.</summary>
+    bool GibtDazu(int fahrtNr, int wer, int betrag) => false;
     /// <summary>Er hat so viele Tage für seine Firmen gearbeitet, mit Vorträgen, Fotos oder Werbung (P253). Zählt zuerst für die Firma, der noch am meisten fehlt.</summary>
     void FuerDieFirma(int wer, double tage) { }
     /// <summary>Er macht mit einer Firma oder einem Förderer Schluss.</summary>

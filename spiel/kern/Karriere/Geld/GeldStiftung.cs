@@ -42,7 +42,7 @@ public sealed partial class Geldthema
     /// <summary>Die Reihenfolge aus P251: erst was da ist, dann eine Stiftung, dann die Geschichte verkaufen. Gäste sucht Thema 5, den Rest und den Kredit rechnet der Tag, an dem das Geld da sein muss.</summary>
     private void TreibeAuf(Fahrt f, Fahrtkasse k)
     {
-        if (IstSpieler(f.Leiter) && f.Art == Fahrtart.Expedition) VerlagFragtSpieler(f, k);
+        if (IstSpieler(f.Leiter) && f.Art == Fahrtart.Expedition) { VerlagFragtSpieler(f, k); Gaeste(f, k); }
         if (IstSpieler(f.Leiter) || ImKader(f.Leiter) || _geld.Finde(f.Leiter) is null || k.Bezahlt || SchonBezahlt(f, k)) return;
         int fehlt = Luecke(f, k);
         if (fehlt <= 0 || k.Antrag.Length > 0) return;
@@ -52,7 +52,7 @@ public sealed partial class Geldthema
             string land = Land(f.Leiter);
             foreach (var g in R.Geber.Where(g => g.Art == "stiftung").OrderBy(g => g.Land == land ? 0 : 1)) if (StelleAntrag(f.Nr, g.Id) == Stiftungsnein.Keins) return;
         }
-        VerkaufeGeschichte(f, k, fehlt);
+        VerkaufeGeschichte(f, k, fehlt); Gaeste(f, k);
     }
 
     // ---- Anträge ---------------------------------------------------------------------------------------------------------------------------
@@ -128,7 +128,9 @@ public sealed partial class Geldthema
     }
 
     /// <summary>Reicht es nach der Stiftung immer noch nicht, verkauft der Leiter die Geschichte.</summary>
-    private void TreibeAufDanach(Fahrt f, Fahrtkasse k) { if (!IstSpieler(f.Leiter) && _geld.Finde(f.Leiter) is not null && Luecke(f, k) is > 0 and var fehlt) VerkaufeGeschichte(f, k, fehlt); }
+    private void TreibeAufDanach(Fahrt f, Fahrtkasse k) { if (!IstSpieler(f.Leiter) && _geld.Finde(f.Leiter) is not null && Luecke(f, k) is > 0 and var fehlt) { VerkaufeGeschichte(f, k, fehlt); Gaeste(f, k); } }
+    /// <summary>Reicht es dann immer noch nicht, sucht Thema 5 höchstens zwei Gäste, die mitzahlen (P149, P251).</summary>
+    private void Gaeste(Fahrt f, Fahrtkasse k) { if (f.Art == Fahrtart.Expedition && f.Stand == Fahrtstand.Geplant && Luecke(f, k) is > 0 and var fehlt) K.Expeditionen.SuchtGaeste(f.Nr, fehlt); }
 
     /// <summary>
     /// Womit ein Leiter beim Planen über das eigene Geld hinaus rechnet (P251). ANNAHME: von einer passenden Stiftung den kleinsten Anteil, dazu das beste Angebot für die Geschichte. Kommt es anders, fehlt das Geld am Stichtag.

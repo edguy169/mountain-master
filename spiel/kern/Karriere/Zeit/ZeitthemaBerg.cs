@@ -17,6 +17,8 @@ public sealed partial class Zeitthema
     {
         public required int Nr; public required bool VonFern; public string Route = ""; public DateOnly Ab, Bis; public int Rueckweg, Versuche, TeamNr;
         public Bergtour? Tour; public Fernausgang? Aus;
+        /// <summary>Eine große Expedition mit Lagern (Anfrage 22), und ihr Team auf der Karte, sobald sie begonnen hat.</summary>
+        public bool Gross; public Team? Team;
         /// <summary>Wie es ihnen ging, als sie losgingen, damit eine alte Verletzung nicht als neue zählt.</summary>
         public SortedDictionary<int, JsonObject> Koerper = new();
     }
@@ -38,7 +40,7 @@ public sealed partial class Zeitthema
     }
 
     /// <summary>Spielt der Spieler diese Fahrt selbst am Berg?</summary>
-    private bool SpieltSelbst(Fahrt f) => K.Seiten.SpieltAmBerg && K.Spieler != 0 && f.Leute.Contains(K.Spieler);
+    private bool SpieltSelbst(Fahrt f) => !K.Expeditionen.Firmenfahrt(f.Nr) && K.Seiten.SpieltAmBerg && K.Spieler != 0 && f.Leute.Contains(K.Spieler);
 
     private List<int> Bei(string ziel) { if (!_amBerg.TryGetValue(ziel, out var l)) _amBerg[ziel] = l = new(); return l; }
     public override IReadOnlyList<Fahrt> WerIstAm(string ziel) => _amBerg.TryGetValue(ziel, out var l) ? l.Select(K.Fahrten.Finde).OfType<Fahrt>().Where(f => f.Stand == Fahrtstand.AmBerg).ToArray() : Array.Empty<Fahrt>();
@@ -47,12 +49,12 @@ public sealed partial class Zeitthema
 
     public override void RechneBerg(Fahrt f)
     {
-        var schluss = GehtSchief(f);
-        // Im selben Stück wie der Spieler klettert man auf seiner Karte. Nachbarstücke rechnen fern, das sind dieselben Regeln und dieselben Würfe (P122). Große Expeditionen auch, bis es das Thema Expeditionen gibt
-        if (_hier.Length > 0 && K.Kern.Gemeinschaft is not null && Regal.KarteVon(f.Ziel) == _hier && f.Art is Fahrtart.Tour or Fahrtart.Klettergarten && Waehle(f) is { } route)
+        if (K.Expeditionen.RechneFirma(f)) return; var schluss = GehtSchief(f);
+        // Im selben Stück wie der Spieler klettert man auf seiner Karte. Nachbarstücke rechnen fern, das sind dieselben Regeln und dieselben Würfe (P122). Große Expeditionen kommen mit Lagern und Hochträgern auf die Karte (Anfrage 22)
+        if (_hier.Length > 0 && K.Kern.Gemeinschaft is not null && Regal.KarteVon(f.Ziel) == _hier && (f.Art is Fahrtart.Tour or Fahrtart.Klettergarten || f.Art == Fahrtart.Expedition && K.Expeditionen.Von(f.Nr) is not null) && Waehle(f) is { } route)
         {
             double g = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; int zurueck = (int)Math.Ceiling(g * FernR.RueckmarschMal); var ab = K.Heute.AddDays((int)Math.Ceiling(g)); var bis = f.BergBis.AddDays(-zurueck);
-            _nahe[f.Nr] = new Nah { Nr = f.Nr, VonFern = false, Route = route, Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck }; return;
+            _nahe[f.Nr] = new Nah { Nr = f.Nr, VonFern = false, Route = route, Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Gross = f.Art == Fahrtart.Expedition }; return;
         }
         RechneFern(f);
     }
@@ -102,7 +104,7 @@ public sealed partial class Zeitthema
     /// <summary>Stellt alle Teams der Welt, die noch klettern, zu den anderen am Berg. Die Seite kann die Gemeinschaft neu begonnen haben, dann kommen sie dort wieder dazu.</summary>
     private void Haenge()
     {
-        if (K.Kern.Gemeinschaft is not { } x) return;
+        if (K.Kern.Gemeinschaft is not { } x) return; foreach (var n in _nahe.Values) if (n.Team is { AmBerg: true } g && !x.Teams.Any(y => ReferenceEquals(y.Expedition, g.Expedition))) { n.Team = K.Kern.StelleDazu(g); n.TeamNr = n.Team.Nr; }
         foreach (var n in _nahe.Values) if (n.Tour is { Fertig: false } t && !x.Teams.Any(y => ReferenceEquals(y.Tour, t)) && K.Fahrten.Finde(n.Nr) is { } f) n.TeamNr = K.Kern.StelleDazu(t, f.Ziel, n.Route, WollenSie(f), 1).Nr;
     }
 
@@ -116,7 +118,7 @@ public sealed partial class Zeitthema
     {
         if (K.Fahrten.Finde(n.Nr) is not { Stand: Fahrtstand.AmBerg } f) { _nahe.Remove(n.Nr); return; } var k = K.Kern;
         if (n.VonFern) { if (n.Tour is { } t0 && (zuEnde || t0.Fertig)) { _nahe.Remove(n.Nr); K.Fern.RechneZuEnde(f, t0); } return; }
-        if (n.Aus is not null) return;
+        if (n.Aus is not null) return; if (n.Gross) { Grosse(n, f, zuEnde); return; }
         if (n.Tour is { } t)
         {
             if (zuEnde) Fernlauf.LaufeBis(t, _trifftAm.TryGetValue(n.Nr, out var sch) ? sch : null); if (!t.Fertig && !zuEnde) return; var a = Ausgang(n, f, t); n.Tour = null; n.Versuche++; bool heil = a.Ereignisse.Count == 0;
@@ -132,6 +134,28 @@ public sealed partial class Zeitthema
         foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
         KennenDieGegend(leute); k.KoerperAusDerWelt(leute); n.Koerper = new(leute.Select(w => (w, O: k.Koerper(w).Speichern())).Where(x => x.O.Count > 0).ToDictionary(x => x.w, x => x.O)); var gewicht = Zielwert.Fuer(K, leute, f.Ziel, n.Route);
         var team = k.LegeTeamAn(leute, n.Route, K.Heute, gewicht.Min(), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); foreach (var m in team.Leute) m.Ziel = gewicht[Array.IndexOf(leute, m.Nummer)]; (n.Tour, n.TeamNr) = (team.Tour, team.Nr);
+    }
+
+    /// <summary>Eine große fremde Expedition auf der Karte des Spielers: Sie baut dort ihre Lager und läuft Tag für Tag nach denselben Regeln wie seine.</summary>
+    private void Grosse(Nah n, Fahrt f, bool zuEnde)
+    {
+        var k = K.Kern; if (n.Team is null)
+        {
+            if (zuEnde) { _nahe.Remove(n.Nr); RechneFern(f); return; } if (K.Heute > n.Bis) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; } if (K.Heute < n.Ab || k.Gemeinschaft is null) return; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (leute.Length == 0) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; }
+            foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b)); KennenDieGegend(leute); k.KoerperAusDerWelt(leute); var plan = K.Expeditionen.Von(f.Nr)!; var ziele = Zielwert.Fuer(K, leute, f.Ziel, n.Route); var mit = leute.Select((w, i) => { var m = k.Mitglied(w, K.Geld.FuerDenBerg(w, f.Leute), 6); m.Ziel = ziele[i]; return m; }).ToList(); List<Mitglied> traeger;
+            try { traeger = plan.HochtraegerZahl > 0 ? k.StelleHochtraeger(f.Ziel, plan.Hochtraeger, k.Gelaende!.Z[k.Gelaende.Route(n.Route)!.Felder[0]], K.Heute, K.Expeditionen.SeiteVon(f) is { Length: > 0 } seite ? seite : null) : new(); } catch (ArgumentException) { traeger = new(); }
+            int leiter = K.Bestand.Lebt(f.Leiter) ? f.Leiter : leute.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First(); n.Team = k.LegeExpeditionAn(leiter, mit.Concat(traeger).ToArray(), traeger.Select(t => t.Nummer).ToHashSet(), n.Route, K.Heute, Math.Max(10, n.Bis.DayNumber - K.Heute.DayNumber + 1), plan.Flaschen > 0, WollenSie(f));
+            if (n.Team is null) { foreach (var t in traeger) if (k.Kartei.Finde(t.Nummer) is { } h) k.Kartei.Entferne(h); _nahe.Remove(n.Nr); RechneFern(f); return; } n.TeamNr = n.Team.Nr; return;
+        }
+        var e = n.Team.Expedition!; if (zuEnde) for (int i = 0; e.Stand == Expeditionsstand.Laeuft && i < 400 && !(_trifftAm.TryGetValue(n.Nr, out var schluss) && e.Heute >= schluss); i++) e.Tag(); if (e.Stand == Expeditionsstand.Laeuft && !zuEnde) return; GrosseFertig(n, f);
+    }
+    /// <summary>Was aus ihr geworden ist, geht in die Welt: Tote, Verletzte, was sie voneinander halten, der Gipfel und die Familien der toten Hochträger. ANNAHME: Gelernt haben sie dabei nichts, das Lernbuch am Berg gibt es nur für das Team des Spielers.</summary>
+    private void GrosseFertig(Nah n, Fahrt f)
+    {
+        var k = K.Kern; var e = n.Team!.Expedition!; var oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); var a = new Fernausgang { Ende = e.Heute, Oben = oben, Durch = oben, Geschafft = oben.Length > 0, Versuche = Math.Max(1, e.Versuche), Flaschen = K.Expeditionen.Von(f.Nr)?.Flaschen > 0, Gipfeltag = oben.Length > 0 && e.Gipfel.Count > 0 ? e.Gipfel.Min(x => x.Tag) : null };
+        a.Hoechster = a.Geschafft ? K.Regeln.Berge[f.Ziel].Hoehe : e.Lager.Max(x => x.Hoehe); foreach (var t in e.Leute.Where(t => !t.Hochtraeger)) { if (!K.Bestand.Lebt(t.Nummer)) continue; if (!t.M.Lebt) K.Leute.Stirbt(t.Nummer, t.Vermisst is null ? Todesart.AmBerg : Todesart.Verschollen, f.Ziel, t.M.Koerper.Ursache); else { K.Leute.VomBerg(t.Nummer, t.M.Koerper, f.Ziel); K.Geld.NachDerTour(t.Nummer, t.M.Geher.Ausstattung); } }
+        foreach (int x in f.Leute) foreach (int y in f.Leute) if (x != y && K.Bestand.Lebt(x) && K.Bestand.Lebt(y)) { double v = k.Beziehungen.Vertrauen(x, y) - K.Beziehungen.Vertrauen(x, y), s = k.Beziehungen.Sympathie(x, y) - K.Beziehungen.Sympathie(x, y); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(x, y, Math.Round(v, 2), Math.Round(s, 2)); }
+        Melde(new FerneTourVorbei(f, a.Hoechster, 0, a.Versuche, true, e.Leute.Count(t => t.Hochtraeger && !t.M.Lebt))); if (a.Geschafft) Eroeffne(n, f, a); K.Expeditionen.HochtraegerAmBerg(f, e.Leute.Where(t => t.Hochtraeger && t.M.Lebt).Select(t => t.M.Wer).ToArray()); k.RaeumeExpedition(e); n.Team = null; Fertig(n, a);
     }
 
     /// <summary>Was auf der Karte geschah, in derselben Form wie bei einer fernen Tour.</summary>
@@ -181,7 +205,7 @@ public sealed partial class Zeitthema
     /// <summary>Jemand holt sie heute weg, mitten in der Tour oder auf dem Weg. Was bis heute geschah, gilt (FIX-9, Anfrage 24).</summary>
     private bool HoltSieWeg(Fahrt f)
     {
-        if (!_nahe.TryGetValue(f.Nr, out var n)) return K.Fern.BrichAb(f); if (n.Tour is { } t) K.Kern.Gemeinschaft?.Entlasse(t);
+        if (!_nahe.TryGetValue(f.Nr, out var n)) return K.Fern.BrichAb(f); if (n.Team is not null) { GrosseFertig(n, f); NahDaheim(f.Nr); return true; } if (n.Tour is { } t) K.Kern.Gemeinschaft?.Entlasse(t);
         if (n.VonFern) { _nahe.Remove(f.Nr); if (n.Tour is { } t0) K.Fern.RechneZuEnde(f, t0); return K.Fern.BrichAb(f); }
         if (n.Tour is { } t1) { n.Aus = Ausgang(n, f, t1); n.Tour = null; Folgen(f, n.Aus); if (n.Aus.Geschafft) Eroeffne(n, f, n.Aus); } if (n.Aus is null) { _nahe.Remove(f.Nr); return false; } NahDaheim(f.Nr); return true;
     }
@@ -221,7 +245,7 @@ public sealed partial class Zeitthema
             var x = k.Koerper(w); if (x.Tot) { K.Leute.Stirbt(w, k.Verschollene.Verschwunden.Any(v => v.Nummer == w) ? Todesart.Verschollen : Todesart.AmBerg, f.Ziel, x.Ursache); continue; }
             K.Leute.VomBerg(w, x, f.Ziel);      // Verletzungen, bleibende Schäden, Verfassung und was die Höhe gekostet hat (Anfrage 30)
         }
-        if (k.Expedition?.Leute.FirstOrDefault(x => x.Nummer == K.Spieler) is { } ich) Melde(new ImBasislager(f, K.Spieler, ich.Schreibtage, ich.Trainingstage));
+        if (k.Expedition is { } ex) K.Expeditionen.HochtraegerAmBerg(f, ex.Leute.Where(t => t.Hochtraeger && t.M.Lebt).Select(t => t.M.Wer).ToArray()); if (k.Expedition?.Leute.FirstOrDefault(x => x.Nummer == K.Spieler) is { } ich) Melde(new ImBasislager(f, K.Spieler, ich.Schreibtage, ich.Trainingstage));
         // Die Rechnung der Rettung, wer entschuldigt ist, und was von der Ausrüstung heil geblieben ist (Anfragen 36 und 37)
         Einsaetze(f); if (k.Bergtour is { } tour) Gerettet(f, tour.Verlauf.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(tour.Verlauf.Geholfen).Distinct().ToArray(), 0);
         Anlaesse(f, VomKern(f).Concat(k.Bergtour is { } bt ? Fernlauf.Hilfe(bt.Verlauf) : Array.Empty<Notfall.Berganlass>()).ToArray());
@@ -276,7 +300,7 @@ public sealed partial class Zeitthema
         {
             // Ein Team, das nicht mehr in der Gemeinschaft steht, ist nur dort schon fertig. Seine Tour muss dann hier stehen
             var o = new JsonObject { ["nr"] = n.Nr, ["fern"] = n.VonFern, ["route"] = n.Route, ["zahlen"] = Bergzustand.Zahlen(new[] { n.Ab.DayNumber, n.Bis.DayNumber, n.Rueckweg, n.Versuche, n.TeamNr }) }; if (n.Aus is { } a) o["aus"] = a.Speichern(); if (n.Koerper.Count > 0) o["koerper"] = new JsonObject(n.Koerper.Select(k => KeyValuePair.Create(k.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)k.Value.DeepClone())));
-            if (n.Tour is { } t && K.Kern.Gemeinschaft?.Teams.Any(x => ReferenceEquals(x.Tour, t)) != true) o["tour"] = t.Speichern(); else if (n.Tour is not null) o["team"] = true; return (JsonNode?)o;
+            if (n.Tour is { } t && K.Kern.Gemeinschaft?.Teams.Any(x => ReferenceEquals(x.Tour, t)) != true) o["tour"] = t.Speichern(); else if (n.Tour is not null) o["team"] = true; if (n.Gross) o["gross"] = n.Team is not null ? 1 : 0; return (JsonNode?)o;
         }).ToArray());
         if (_neu.Count > 0) teil["neu"] = new JsonArray(_neu.Select(x => (JsonNode?)x).ToArray());
     }
@@ -288,7 +312,7 @@ public sealed partial class Zeitthema
         foreach (var x in teil["nahe"]?.AsArray() ?? new JsonArray())
         {
             var o = x!.AsObject(); var z = o["zahlen"]!.AsArray().Select(i => i!.GetValue<int>()).ToArray(); var n = new Nah { Nr = o["nr"]!.GetValue<int>(), VonFern = o["fern"]!.GetValue<bool>(), Route = o["route"]!.GetValue<string>(), Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Versuche = z[3], TeamNr = z[4], Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null, Koerper = Fernfahrt.KoerperAus(o["koerper"]) };
-            if (o["tour"] is JsonObject t) n.Tour = K.Kern.LadeNahe(t); else if (o["team"] is not null) n.Tour = K.Kern.Gemeinschaft?.Teams.FirstOrDefault(y => y.Nr == n.TeamNr)?.Tour ?? throw new FormatException("team " + n.TeamNr); _nahe[n.Nr] = n;
+            if (o["tour"] is JsonObject t) n.Tour = K.Kern.LadeNahe(t); else if (o["team"] is not null) n.Tour = K.Kern.Gemeinschaft?.Teams.FirstOrDefault(y => y.Nr == n.TeamNr)?.Tour ?? throw new FormatException("team " + n.TeamNr); if (o["gross"] is { } gr) { n.Gross = true; if (gr.GetValue<int>() == 1) n.Team = K.Kern.Gemeinschaft?.Teams.FirstOrDefault(y => y.Nr == n.TeamNr && y.Expedition is not null) ?? throw new FormatException("team " + n.TeamNr); } _nahe[n.Nr] = n;
         }
     }
 }

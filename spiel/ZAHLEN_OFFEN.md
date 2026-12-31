@@ -58,3 +58,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | WM-EREIGNISSE | Beben, Haus zerstört | Nach einem starken Beben verlieren zwei von drei Trägern, die dort wohnen, ihr Haus | Mit S4c abstimmen |
 | 31.12.2026 | WM-EREIGNISSE | Nach dem Beben helfen | Selbst helfen dauert 14 Tage, Geld schicken kostet 600 M, so viel wie 30 Urlaubstage | So lassen |
 | 31.12.2026 | WM-EREIGNISSE | Nach dem Beben, was der Träger davon hält | Geld zählt wie ein gehaltenes Wort, helfen wie Hilfe am Berg, nichts tun wie etwas Verschwiegenes | So lassen |
+| 31.12.2026 | WM-EXPEDITIONEN | Firmen am Everest | 65 % der Teams kommen hinauf, 0,75 von 100 Führern sterben (gemessen an der Belagerung) | So lassen, bis der Spieler sie auf der Karte führt |
+| 31.12.2026 | WM-EXPEDITIONEN | Firmen an anderen Bergen | Die Zahlen von 2020 gelten ab dem ersten Jahr, an den übrigen 8.000ern ein Team | So lassen |
+| 31.12.2026 | WM-EXPEDITIONEN | Alpentouren der Vereine | Klein schickt drei Leute, groß vier, einmal im Jahr. Das Konzept nennt bis zu 13 für den großen in Japan | Später mehrere Seilschaften je Jahr |
+| 31.12.2026 | WM-EXPEDITIONEN | Westliche Länder zum Dortbleiben | Alle Länder mit Verein, dazu Australien, Norwegen, Schweden | So lassen |
+| 31.12.2026 | WM-EXPEDITIONEN | Sommerlager im Pamir | Eine Tour statt vier, weil Berge dort Wochen dauern | So lassen |

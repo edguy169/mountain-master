@@ -44,7 +44,7 @@ public sealed partial class Geldthema
     {
         if (K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant } f || f.Leiter != wer || !_kassen.TryGetValue(fahrtNr, out var k) || k.Bezahlt || ImKader(wer)) return null;
         if (_medien.Values.Any(m => m.Fahrt == fahrtNr && m.Was == was)) return null;
-        return Angebot(wer, f.Ziel, f.Route, f.Leute.Any(w => Beruf(w) == "CAMERA"), f.Abreise.Year, was);
+        double traut = f.Art == Fahrtart.Expedition ? K.Expeditionen.Zutrauen(wer) : 1; return traut <= 0 ? null : Angebot(wer, f.Ziel, f.Route, f.Leute.Any(w => Beruf(w) == "CAMERA"), f.Abreise.Year, was) is not { } a ? null : traut >= 1 ? a : a with { Vorschuss = (int)(a.Vorschuss * traut) };
     }
 
     /// <summary>Er nimmt das kleinste Angebot, das reicht, sonst das größte (P251).</summary>

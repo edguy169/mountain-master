@@ -9,7 +9,7 @@ public sealed partial class Expeditionsthema
         Auf<KommtDazu>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x) && !x.Abgemacht.ContainsKey(m.Wer)) x.Abgemacht[m.Wer] = Ueblich(m.Fahrt, x, m.Wer); });
         Auf<NichtDabei>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x)) x.Abgemacht.Remove(m.Wer); });
         Faellig("expeditionen/platz", v => PlatzFrei((int)v.Zahl));
-        Auf<FahrtGeplatzt>(m => _exp.Remove(m.Fahrt.Nr));
+        Auf<FahrtGeplatzt>(m => { VereinsfahrtVorbei(m.Fahrt, m.Grund); _exp.Remove(m.Fahrt.Nr); });
         Auf<AmBergVerletzt>(m => { if (K.Fahrten.Laufende(m.Wer) is { } f && _exp.TryGetValue(f.Nr, out var x)) x.Verletzt[m.Wer] = Math.Max(x.Verletzt.GetValueOrDefault(m.Wer), (int)m.Stufe); });
         Auf<Gestorben>(m => { foreach (var x in _exp.Values) x.Unten.RemoveAll(u => u.Wer == m.Wer); });
         Auf<VomBergZurueck>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x)) NachDemBerg(m.Fahrt, x, m.Ergebnis); });
@@ -17,7 +17,7 @@ public sealed partial class Expeditionsthema
     }
 
     /// <summary>Leitet er gerade eine Expedition oder bereitet er eine vor?</summary>
-    public bool Organisiert(int wer) => K.Fahrten.Von(wer).Any(f => f.Art == Fahrtart.Expedition && f.Leiter == wer);
+    public bool Organisiert(int wer) => _exp.Values.Any(x => x.Organisator == wer) || K.Fahrten.Von(wer).Any(f => f.Art == Fahrtart.Expedition && f.Leiter == wer);
 
     // ---- Fragen --------------------------------------------------------------------------------------------------------------------------------------
 
@@ -90,8 +90,8 @@ public sealed partial class Expeditionsthema
     public void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { if (Geplant(fahrtNr) is { } f && f.Art == Fahrtart.Expedition) Trage(f, plan with { Hochtraeger = Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(plan.HochtraegerZahl), f.Abreise, f.Nr) }, abgemacht); }
     private Expedition Trage(Fahrt f, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht)
     {
-        var alt = _exp.GetValueOrDefault(f.Nr); var x = new Expedition { Nr = f.Nr, Plan = plan, Geber = alt?.Geber ?? "" }; if (alt is not null) { foreach (var (w, a) in alt.Abgemacht) x.Abgemacht[w] = a; x.Unten.AddRange(alt.Unten); x.Gefragt.UnionWith(alt.Gefragt); foreach (var (m, z) in alt.Marken) x.Marken[m] = z; } _exp[f.Nr] = x; if (abgemacht is not null) foreach (var (w, a) in abgemacht) Vereinbare(f, x, w, a);
-        foreach (int w in f.Leute) if (!x.Abgemacht.ContainsKey(w)) x.Abgemacht[w] = Ueblich(f, x, w); VersprichPlaetze(f, x); if (x.Plan.Posten > 0) BesetzePosten(f, x); FristenFuer(f, x); if (f.Leute.Count < plan.Kletterer && !x.Marken.ContainsKey("fuersprache")) { x.Marken["fuersprache"] = 1; Merke(K.Heute.AddDays(1), "expeditionen/platz", 0, f.Nr); } return x;
+        var alt = _exp.GetValueOrDefault(f.Nr); var x = new Expedition { Nr = f.Nr, Plan = plan, Geber = alt?.Geber ?? "", Organisator = alt?.Organisator ?? 0 }; if (alt is not null) { foreach (var (w, a) in alt.Abgemacht) x.Abgemacht[w] = a; x.Unten.AddRange(alt.Unten); x.Gefragt.UnionWith(alt.Gefragt); foreach (var (m, z) in alt.Marken) x.Marken[m] = z; } _exp[f.Nr] = x; if (abgemacht is not null) foreach (var (w, a) in abgemacht) Vereinbare(f, x, w, a);
+        foreach (int w in f.Leute) if (!x.Abgemacht.ContainsKey(w)) x.Abgemacht[w] = Ueblich(f, x, w); if (f.Art != Fahrtart.Expedition) return x; VersprichPlaetze(f, x); if (x.Plan.Posten > 0 || x.Organisator > 0) BesetzePosten(f, x); FristenFuer(f, x); if (f.Leute.Count < plan.Kletterer && !x.Marken.ContainsKey("fuersprache")) { x.Marken["fuersprache"] = 1; Merke(K.Heute.AddDays(1), "expeditionen/platz", 0, f.Nr); } return x;
     }
     private void Vereinbare(Fahrt f, Expedition x, int wer, Absprache a) { x.Abgemacht[wer] = a; K.Geld.SetzeBeitrag(f.Nr, wer, a.Geld, a.Betrag); Melde(new Ausgemacht(f.Nr, wer, a)); }
 
@@ -116,7 +116,7 @@ public sealed partial class Expeditionsthema
     /// </summary>
     private void BesetzePosten(Fahrt f, Expedition x)
     {
-        if (K.Leute.Rolle(f.Leiter) != Leuterolle.Kletterer && x.Unten.All(u => u.Posten != Aufgabe.Funk) && x.Unten.Count < x.Plan.Posten) x.Unten.Add((f.Leiter, Aufgabe.Funk));
+        if (x.Organisator is > 0 and var chef && !f.Leute.Contains(chef) && K.Bestand.Lebt(chef) && x.Unten.All(u => u.Wer != chef)) x.Unten.Add((chef, Aufgabe.Funk));
         foreach (int w in K.Beziehungen.Bekannte(f.Leiter)) { if (x.Unten.Count >= x.Plan.Posten) break; if (w != K.Spieler && K.Leute.Rolle(w) is Leuterolle.Organisator or Leuterolle.Gast && !f.Leute.Contains(w) && !_exp.Values.Any(y => y.Unten.Any(u => u.Wer == w)) && K.Beziehungen.Vertrauen(w, f.Leiter) >= P.VertrauenAb) GibPosten(f.Nr, w); }
     }
 }
