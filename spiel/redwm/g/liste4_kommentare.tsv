@@ -1,0 +1,937 @@
+Anschluss/IBeziehungen.cs	53	gilt	So schwer soll die Linie mindestens sein, 0 ohne Angabe.
+Anschluss/IBeziehungen.cs	61	gilt	Was jemand von einer Fähigkeit eines anderen weiß (P305). Der echte Wert liegt fast immer dazwischen.
+Anschluss/IBeziehungen.cs	81	gilt	Was die Familie dazu sagt, wenn er in dieser Zeit weg ist (P255). Eine reine Frage, gestritten wird erst, wenn er wirklich fährt. Ohne Ziel geht es nur ums Wegsein.
+Anschluss/IBeziehungen.cs	87	gilt	Die Nummer des Partners, 0 ohne oder wenn er nur ein Name ist.
+Anschluss/IBeziehungen.cs	91	gilt	Bei wem das gemeinsame Konto geführt wird, 0 wenn er sein eigenes hat. Nur wer nicht klettert, hat keines (P201).
+Anschluss/IBeziehungen.cs	101	gilt	Käme der Partner mit, wenn er in diesen Ort zieht (P266)? Ohne Partner immer ja.
+Anschluss/IBeziehungen.cs	105	gilt	Hält er das für machbar (P195, P242)? Der Leiter muss visionär sein, die anderen müssen ihm vertrauen. Der Spieler zählt immer als visionär.
+Anschluss/IBeziehungen.cs	118	gilt	Alle, mit denen er mindestens so gut befreundet ist, nach Nummer.
+Anschluss/IBeziehungen.cs	122	gilt	Was man über ihn als Partner sagt. Kennen tut es nur, wer   sagt.
+Anschluss/IBeziehungen.cs	183	gilt	Er hat getrickst, und außer ihm wissen es nur diese Leute (P239). Irgendwann kommt es heraus.
+Anschluss/IBeziehungen.cs	195	gilt	Eine Freundschaft ist zu Ende, oder einer kann den anderen nicht mehr sehen.
+Anschluss/IExpeditionen.cs	29	gilt	So viele braucht er mindestens, damit es nicht viel länger dauert.
+Anschluss/IExpeditionen.cs	43	gilt	Beim Pro, was er bekommt, beim Gast, was er höchstens über seine Selbstkosten zahlt.
+Anschluss/IExpeditionen.cs	44	gilt	Er ist mit eigenem Ziel dabei und hilft nur mit Geld oder Seilen (P235).
+Anschluss/IExpeditionen.cs	49	aus	Ist es geschafft, oder fehlt noch etwas?
+Anschluss/IExpeditionen.cs	71	aus	Weiß die Welt von dieser Tour noch nichts, weil sie ohne Genehmigung war und keiner davon erzählt (P283)?
+Anschluss/IExpeditionen.cs	85	gilt	So viel M bringt jeder höchstens auf, ohne Reise und eigene Ausrüstung.
+Anschluss/IExpeditionen.cs	95	gilt	Welchen freien Posten im Basislager er dort haben könnte, ohne zu klettern, nichts, wenn keiner zu ihm passt.
+Anschluss/IExpeditionen.cs	120	gilt	Lässt ihn sein Land hinaus, wenn ihn dieser Mensch einlädt oder er selbst fahren will (P83)? Nur bis 1989 und nur im Ostblock kann das Nein sein.
+Anschluss/IExpeditionen.cs	124	gilt	Nur vom Thema Zeit bei der Ankunft: Gibt ja, wenn es eine Firmenfahrt ist, dann rechnet Thema 5 sie zu Ende.
+Anschluss/IExpeditionen.cs	128	gilt	Nur vom Thema Zeit, wenn der Spieler vom Berg kommt und bevor die Hochträger entlassen werden: Vielleicht fällt dem Leiter einer auf (P18).
+Anschluss/IExpeditionen.cs	130	gilt	Hat dort gerade die Erde stark gebebt, sodass niemand Neues hinfährt?
+Anschluss/IExpeditionen.cs	136	gilt	Nur vom Thema Zeit bei der Ankunft: der Tag, an dem dieses Team wegen eines Bebens abbricht.
+Anschluss/IExpeditionen.cs	138	gilt	Nur vom Thema Zeit: Heute bricht es deswegen ab.
+Anschluss/IExpeditionen.cs	152	gilt	Gibt jemandem, der nicht klettert, einen Posten im Basislager (P243, P256). Gibt nein, wenn keiner frei ist oder keiner zu ihm passt.
+Anschluss/IExpeditionen.cs	164	gilt	Nur vom Thema Zeit bei der Ankunft: der Tag, an dem sie ohne Genehmigung erwischt werden (P282).
+Anschluss/IExpeditionen.cs	173	aus	Die Expedition dorthin, 0 solange noch gespart oder geplant wird.
+Anschluss/IExpeditionen.cs	178	gilt	Jemand leitet jetzt diesen Verein (P147, P276, P277), statt dem anderen. 0 heißt, es war niemand da.
+Anschluss/IFern.cs	4	aus	Leer, solange sie niemand geklettert ist. Den Namen gibt ihr der Erste.
+Anschluss/IFern.cs	5	gilt	Nein bei einer möglichen Linie, die noch niemand geklettert ist.
+Anschluss/IFern.cs	10	gilt	So lange braucht ein gewöhnliches Team hinauf, nur bei möglichen Linien, sonst 0.
+Anschluss/IFern.cs	12	gilt	Schlimmste Gefahr auf ihr in Stufen, nur bei möglichen Linien, sonst 0.
+Anschluss/IFern.cs	25	gilt	Welcher Teil dieser Linie ihm noch unbekannt ist, von 0 bis 1 (P222). Eine Route, die jeder kennt, hat 0.
+Anschluss/IFern.cs	32	gilt	Die vier Bergseiten nord, ost, sued und west, die man von den bekannten Routen am besten sieht zuerst (P223). Leer, wenn es kein Etappenblatt gibt.
+Anschluss/IFern.cs	51	gilt	Diese Fahrt hört heute auf. Was bis heute geschah, gilt: Gipfel, Tote, Verletzungen, was sie gelernt haben und was am Berg blieb. Danach ist sie über   vom Berg zurück. Nein, wenn sie hier niemand rechnet, dann ist nichts geschehen.
+Anschluss/IFern.cs	54	gilt	So lange hat jemand hinauf gebraucht. Behalten wird nur die beste Zeit.
+Anschluss/IFern.cs	60	aus	Was bis heute geschah, gilt, der Rest ist wieder offen. Wer noch nicht losgegangen ist oder gerade ausruht, bleibt fern.
+Anschluss/IFern.cs	63	gilt	Der Spieler verlässt die Karte. Was dort steckt, hängt und an Spur liegt, gilt ab jetzt auch für die fernen Touren.
+Anschluss/IFern.cs	66	aus	Hört die Fahrt vorher auf, klettern sie nur bis dahin.
+Anschluss/IFern.cs	77	gilt	Womit jemand vom Berg kommt, jede Verletzung und Krankheit einzeln. Für den ganzen Ausfall hat   schon das späteste Datum.
+Anschluss/IFern.cs	87	gilt	Wie eine ferne Tour geklettert wurde (Anfrage 67, P32, P193, P316). Gilt für die, die oben waren.
+Anschluss/IFern.cs	88	gilt	Niemand hat sich an einem Haken hochgezogen.
+Anschluss/IFern.cs	98	gilt	Wer ihn holte, bei ihm blieb oder Hilfe holte. Leer, wenn nur die Bergrettung kam.
+Anschluss/IGeld.cs	18	gilt	Ihre Namen. Sie stehen nur im Eintrag der Tour und in keinem Bekanntenkreis.
+Anschluss/IGeld.cs	34	gilt	Wie er gerade wirklich lebt. Mit Schulden immer sparsam.
+Anschluss/IGeld.cs	41	gilt	Was die Bank für diese Laufzeit höchstens leiht (P138).
+Anschluss/IGeld.cs	57	gilt	Es ist zu alt oder gebraucht gekauft und lässt sich nicht mehr flicken.
+Anschluss/IGeld.cs	58	gilt	0, wenn es niemand nimmt.
+Anschluss/IGeld.cs	71	gilt	Nur, was er extra kostet.
+Anschluss/IGeld.cs	89	gilt	Das zahlt jeder, der weder eingeladen noch Pro ist.
+Anschluss/IGeld.cs	90	gilt	So viele Gäste braucht es, höchstens zwei.
+Anschluss/IGeld.cs	99	gilt	Etwa verein_05, sie ändert sich nie.
+Anschluss/IGeld.cs	106	gilt	M im Jahr, nur für passende Expeditionen.
+Anschluss/IGeld.cs	108	aus	Nichts bei Förderern, die bleiben, solange es passt.
+Anschluss/IGeld.cs	110	gilt	Davon schon gemacht, nur beim Spieler.
+Anschluss/IGeld.cs	133	aus	Bis dahin muss es fertig sein, sonst zahlt er alles zurück.
+Anschluss/IGeld.cs	142	gilt	Er bekommt nur frei, wenn er kündigt.
+Anschluss/IGeld.cs	187	gilt	Wen und wohin dieser Bergführer an diesem Tag führt (P90), nichts, wenn er gerade nicht führt oder keiner ist.
+Anschluss/IGeld.cs	189	gilt	Was er in den letzten zwölf Monaten privat mit dem Klettern verdient hat, also Bücher, Vorträge, Presse, Film, Werbung und das Fixum (P271). Expeditionsgeld nie.
+Anschluss/IGeld.cs	200	gilt	Wie viele Stufen dem Partner am gemeinsamen Leben fehlen, 0 wenn er zufrieden ist. Jede kostet im halben Jahr 5 Sympathie (P264).
+Anschluss/IGeld.cs	206	gilt	So viel Kredit gäbe es dafür höchstens.
+Anschluss/IGeld.cs	244	gilt	Passt er zu diesem Schwerpunkt (P150)? Beim Spieler zählt nur, was er schon gemacht hat.
+Anschluss/IGeld.cs	264	gilt	Würde er es trotzdem veröffentlichen, obwohl er nicht darf? Gerechnet wie jede gebrochene Absprache (P240, P294).
+Anschluss/IGeld.cs	274	gilt	Verkauft die Geschichte nach der Tour, wie in  . Gibt die Nummer des Medienvertrags, 0 wenn niemand sie will.
+Anschluss/IGeld.cs	278	gilt	Er bittet den Verlag um ein Jahr mehr Zeit. Geht nur einmal je Vertrag (P142).
+Anschluss/IGeld.cs	309	gilt	Auf dieser Fahrt zahlt er so und nicht wie üblich geteilt (P149). Beim Pro ist   sein Lohn, beim Gast, was er höchstens dazugibt.
+Anschluss/IGeld.cs	315	gilt	Kauft eine Wohnung oder ein Haus, höchstens 80 % davon auf Kredit über 25 Jahre (P138).
+Anschluss/IGeld.cs	328	gilt	Versichert ihn für diese Fahrt. Was er dabei angibt, gilt. Klettert er etwas anderes, zahlt sie nichts.
+Anschluss/IGeld.cs	344	gilt	Er kommt zu spät von dieser Fahrt, weil er gerettet wurde oder jemandem in Not geholfen hat. Dann fehlt nur der Lohn (P79). Muss vor   kommen.
+Anschluss/IGeld.cs	368	gilt	Seit heute gibt es ein neues Modell zu kaufen. Kommt immer in die News (P139, P327).
+Anschluss/ILeute.cs	9	gilt	Eine Tour aus der Zeit, bevor jemand in die Welt kam, von der nur Jahr und Schwierigkeit bekannt sind (P212).
+Anschluss/ILeute.cs	24	aus	So lange wird sein Abschluss im neuen Land noch nicht anerkannt.
+Anschluss/ILeute.cs	63	gilt	Was er vorher schon geklettert ist, für Ansehen und Lebenswerk am Anfang (P212). Nur sinnvoll in dem Augenblick, in dem er in die Welt kommt.
+Anschluss/ILeute.cs	69	aus	Der beste Freund aus der Kindheit hört nicht mit dem Klettern auf, solange der Spieler klettert (P188).
+Anschluss/ILeute.cs	77	gilt	Seine Kinder gab es nie (P198). Nur für jemanden, der ab jetzt der Spieler ist.
+Anschluss/ILeute.cs	93	gilt	Hatte er schon einen Schlaganfall? Dann ist Höhe für immer gefährlich (P210).
+Anschluss/ILeute.cs	97	gilt	In welchem Land er wohnt. Das Land am Kletterer selbst ist seine Herkunft und ändert sich nie.
+Anschluss/ILeute.cs	110	gilt	Nimmt dieser Leiter sie mit (P274)? Nur ob er eine Frau mitnimmt, ob sie gut genug ist, fragt Thema 4.
+Anschluss/ILeute.cs	112	gilt	Möchte diese Kletterin eine Expedition nur mit Frauen auf die Beine stellen, weil sie abgelehnt wurde (P274)? Der eigene Traum kommt aus Thema 4.
+Anschluss/ILeute.cs	118	gilt	Er hat trainiert (P77).   in ganzen freien Tagen, ein Abend zählt nur zum Teil.
+Anschluss/ILeute.cs	130	gilt	Er hat sich verletzt oder ist krank und fällt bis zu diesem Tag aus. Liegt er schon länger, gilt das spätere Datum.
+Anschluss/ILeute.cs	155	gilt	Er fährt nicht mehr heim, wohnt ab heute in diesem Land und gehört dazu (P187). Gibt nein, wenn es dort keinen Wohnort gibt.
+Anschluss/ILeute.cs	171	gilt	---- Nur vom Gerüst ----
+Anschluss/ILeute.cs	183	gilt	Von einer Verletzung oder Krankheit bleibt für immer etwas (P121). Ein Anlass, über das Klettern nachzudenken (P289).
+Anschluss/IPlanung.cs	9	gilt	Kennung der Route, wenn es um eine bestimmte geht, etwa die Eiger-Nordwand (FIX-9). Dann ist nur sie am Berg ein großes Projekt oder der Lebenstraum. Leer heißt jede Route auf diesen Berg.
+Anschluss/IPlanung.cs	17	gilt	Bei einem Ja immer Keiner.
+Anschluss/IPlanung.cs	26	aus	Leer, solange sie offen ist.
+Anschluss/IPlanung.cs	28	aus	0, solange noch niemand gefragt ist.
+Anschluss/IPlanung.cs	44	aus	So viel bringt er bis dahin auf.
+Anschluss/IPlanung.cs	111	gilt	Was er als Pro verlangen würde, nichts, wenn er es für kein Geld macht (P233).
+Anschluss/IPlanung.cs	117	gilt	Wen ein Leiter fragen kann und wer gut genug ist, der Liebste zuerst (P84). Würfelt, also nur, wenn er wirklich fragt.
+Anschluss/IPlanung.cs	133	gilt	Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).
+Anschluss/IPlanung.cs	173	gilt	---- Nur vom Gerüst ----
+Anschluss/IRuhm.cs	12	gilt	Das Jahr ist nur ungefähr bekannt, dann heißt es um 1910 (P211).
+Anschluss/IRuhm.cs	14	gilt	Von allem vor 1963 steht nur das Jahr fest.
+Anschluss/IRuhm.cs	21	gilt	Eine Tour in der Chronik (P32). Jede steht darin, auch die, bei denen es nicht bis oben ging.
+Anschluss/IRuhm.cs	58	gilt	Kennung der Route, bei einem Sammelziel die der Liste, bei etwas von vor 1963, das in keiner Routenliste steht, der Name der Tour.
+Anschluss/IRuhm.cs	71	gilt	Wo jemand in der Szene steht (P34). Das ist nur eine Beschreibung vom Ansehen und hat keine eigenen Punkte.
+Anschluss/IRuhm.cs	79	gilt	Seine Ziele sind höchstens so gefährlich wie ein großes Projekt.
+Anschluss/IRuhm.cs	81	gilt	Am Berg nur noch so viel Gefahr wie beim Training. Was er noch vorhat, sagt  .
+Anschluss/IRuhm.cs	100	gilt	Der Rückblick auf eine ganze Karriere (P22, P280). Er zeigt nur, was wirklich passiert ist.
+Anschluss/IRuhm.cs	101	gilt	Die größten Leistungen, höchstens zehn.
+Anschluss/IRuhm.cs	111	aus	Seine Nummer in der Welt, 0 wenn es noch nicht klettert.
+Anschluss/IRuhm.cs	116	gilt	Nein, wenn die Rechte beim Leiter liegen. Dann geht es nur gegen die Absprache, oder nach einem Jahr, wenn   erst der Leiter heißt.
+Anschluss/IRuhm.cs	173	gilt	Bitte vom Thema Expeditionen: Eine Tour, die bisher keiner kannte, ist jetzt bekannt und zählt wie jede andere (P283).
+Anschluss/IRuhm.cs	179	gilt	Wie viele Einträge die Chronik hat. Der Spielstand darf nur mit ihr und den Leuten wachsen.
+Anschluss/IRuhm.cs	197	gilt	Wie weit er bei jeder Liste ist, bei der er etwas hat (P127).
+Anschluss/IRuhm.cs	200	gilt	Wie viel die Leute auf ihn hören (P84): sein Ansehen, mit einer Ehrung mindestens das, was sie fürs Leben bringt (P292).
+Anschluss/IRuhm.cs	202	gilt	Was dort als Erstes auf dem Gipfel, auf der Route oder in diesem Stil noch niemand geschafft hat. Leer, wenn alles gemacht ist.
+Anschluss/IRuhm.cs	247	gilt	Alle Bücher und Filme dieser Welt, oder nur seine.
+Anschluss/IRuhm.cs	260	gilt	So bekannt war er noch nie (P191).
+Anschluss/ISeiten.cs	4	gilt	Anschluss von Thema 8, Seiten (WM7.1, WM7.2). Es zeigt nur, was die anderen wissen, und schickt die Entscheidungen des Spielers zurück. Dem Gerüst sagt es, was es schon zeigen kann.
+Anschluss/ISeiten.cs	8	aus	Gibt es Seiten, die den Spieler fragen? Solange nicht, entscheidet seine Figur selbst.
+Anschluss/ISeiten.cs	10	aus	Spielt der Spieler seine Touren selbst am Berg? Solange nicht, rechnet Thema 1 sie wie bei allen anderen.
+Anschluss/IZeit.cs	23	gilt	Leer, wenn der Berg in höchstens einem Tag von der Straße erreichbar ist.
+Anschluss/IZeit.cs	28	gilt	Welche Tragtiere man dort mieten kann (P349), nie, wenn der Weg über einen Gletscher führt.
+Anschluss/IZeit.cs	37	aus	Es klettert im selben Stück und wird mit derselben Uhr gerechnet wie er. Nein in einem Nachbarstück oder solange es noch unten wartet.
+Anschluss/IZeit.cs	60	gilt	Diese Fahrt bricht heute am Berg ab und geht heim. Was bis heute geschah, gilt.
+Anschluss/IZeit.cs	69	gilt	So viele kg darf jeder ohne Aufpreis mitnehmen (P132). Bei Trampen, Bahn und Bus ist es, was er tragen kann.
+Anschluss/IZeit.cs	74	gilt	Liegt dieses Ziel höchstens 250 km Fahrweg vom Wohnort (P73)?
+Anschluss/IZeit.cs	78	gilt	Wohnen die beiden höchstens 250 km auseinander? Dann lernen sie sich doppelt so leicht kennen.
+Anschluss/IZeit.cs	80	gilt	Wie gut jeder Monat dort ist, Januar zuerst, der beste hat 100 (P244).
+Anschluss/IZeit.cs	99	gilt	Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.
+Anschluss/IZeit.cs	107	gilt	Noch einmal gerufen stellt es nur die Teams wieder dazu, etwa nachdem die Seite mit   neu angefangen hat. Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).
+Anschluss/IZeit.cs	113	gilt	---- Bitten, nur vom Gerüst ----
+Anschluss/IZeit.cs	115	gilt	Diese Fahrt ist ab heute am Berg, rechne sie. Wie genau, entscheidet Thema 1 (fern nur je Etappe ein Wurf, P117). Wenn sie fertig ist, kommt  ,
+Anschluss/IZeit.cs	128	gilt	Eine Lawine hat auf dieser Fahrt jemanden erfasst (AUFTRAG_LAWINEN, L5 Punkt 8). Muss vor   kommen. PLATZHALTER: Meldet es noch niemand, nimmt Beziehungen an, dass der Leiter vorn ging.
+Anschluss/IZeit.cs	140	gilt	Auf der Reise ist etwas dazwischengekommen, sie kommen einen halben Tag später an (P158). Nur für den Satz in der Reiseszene.
+Anschluss/IZeit.cs	145	gilt	Die Entführten sind frei und reisen heim (P131). Leer, wenn niemand überlebt hat.
+Anschluss/Platzhalter/BeziehungenPlatzhalter.cs	10	gilt	So viele kennt hier jeder höchstens, die ältesten fallen heraus. Die echte Grenze gehört zu WM2.2.
+Anschluss/Platzhalter/BeziehungenPlatzhalter.cs	40	gilt	ANNAHME: Wer 1963 beiderseits eng befreundet ist (Vertrauen und Sympathie ab 70, wie ein fester Partner nach P204), gilt gleich als fester Seilpartner
+Anschluss/Platzhalter/ExpeditionenPlatzhalter.cs	3	gilt	Platzhalter für Thema 5. Welche Länder wann zu sind, steht in daten/genehmigungen.json (P185). Sonst bekommt jeder jede Genehmigung, und wer eingeladen wird, fährt mit, wenn er kann.
+Anschluss/Platzhalter/FernPlatzhalter.cs	3	gilt	Platzhalter für ferne Touren. Jede Woche am Berg ein Wurf für Tod und Verletzung, am letzten Tag einer für den Gipfel. Die Routen kommen aus daten/routen.json.
+Anschluss/Platzhalter/GeldPlatzhalter.cs	5	gilt	Platzhalter für Thema 6. Jeder hat einen Beruf und den Lohn seines Landes (P79, P160), ein Sechstel davon bleibt übrig. Urlaub gibt es immer, unbezahlt. Ausrüstung ist da.
+Anschluss/Platzhalter/LeutePlatzhalter.cs	7	gilt	Platzhalter für Thema 2. Die vorgefertigten Figuren mit ihren Werten, dazu Gewürfelte wie im Prototyp. Niemand lernt oder verlernt etwas, gestorben wird am Berg und im Alter (P299).
+Anschluss/Platzhalter/LeutePlatzhalter.cs	45	gilt	Die Welt ist schon voll, neu anfangen heißt hier nur, dass noch niemand krank ist.
+Anschluss/Platzhalter/PlanungPlatzhalter.cs	5	gilt	Platzhalter für Thema 4. Jeder plant alle halbe Jahre eine Fahrt in die nächste gute Zeit, meistens im eigenen Land, manchmal zu einem hohen Berg, mit Bekannten oder Leuten von dort.
+Anschluss/Platzhalter/RuhmPlatzhalter.cs	5	gilt	Platzhalter für Thema 7. Ansehen von 1963 aus daten/startansehen_1963.json (P212), jeder Gipfel gibt Punkte nach seiner Höhe. In der Chronik stehen nur Erstbesteigungen.
+Anschluss/Platzhalter/ZeitPlatzhalter.cs	3	gilt	Platzhalter für Thema 1. Wege nach der Luftlinie, Wetter nach dem Erdteil. Alle Zahlen hier sind nur zum Weiterbauen da, keine Regeln.
+Anschluss/Platzhalter/ZeitPlatzhalter.cs	48	gilt	Hier ist jede Fahrt ohne den Spieler fern. Wer in der Nähe des Spielers klettert, wird später genau gerechnet (P116).
+Beispiel/Postkarten.cs	6	gilt	Ein kleines fertiges Thema zum Abschauen, im Spiel ist es nicht dabei: Wer auf einem Gipfel war, schreibt seinen Bekannten. Die Karte kommt zehn Tage später an, und jeder zählt seine Karten.
+Beispiel/Postkarten.cs	12	gilt	In Version 1 stand je Person nur die Zahl, seit 2 auch, wer zuletzt geschrieben hat.
+Beispiel/Postkarten.cs	34	gilt	Von 1 nach 2: aus der Zahl wird Zahl und Absender, der ist nicht mehr bekannt
+Beziehungen/Beben.cs	45	gilt	Erst hört man nur vom Beben, später, wie es ihm geht
+Beziehungen/Beben.cs	50	gilt	Lebt er nicht mehr, kommt diese Nachricht auf dem Weg, auf dem man von Toten hört.
+Beziehungen/Bekannte.cs	8	gilt	Wen er schon einmal wiedergetroffen hat, damit es je Person nur einmal kommt, und ab wann wieder jemand fragt.
+Beziehungen/Bekannte.cs	36	aus	Man trifft jemanden, den man schon kennt, wieder auf der Hütte, dem Zeltplatz oder im Klettergarten. ANNAHME: Je Person einmal und höchstens einmal im Monat, solange man noch nie zusammen unterwegs war.
+Beziehungen/Bekannte.cs	51	gilt	Wer sich trennt, erzählt es seinen Freunden. Ist man mit beiden befreundet, will man es keinem von beiden falsch machen. Gibt nein, wenn es kein Freund ist.
+Beziehungen/Bekanntschaft.cs	10	gilt	So viel der Sympathie kommt nie zurück, weil durch ihn jemand gestorben ist.
+Beziehungen/Bekanntschaft.cs	62	gilt	Gute Anlässe in halben, denn jeder der beiden sieht ihn für sich.
+Beziehungen/Bekanntschaft.cs	68	gilt	Auf so vielen Touren kam die Fähigkeit vor, je zwei Bit und höchstens drei (P305).
+Beziehungen/Bekanntschaft.cs	99	gilt	Tag, seit dem er kein Wort gebrochen hat, 0 nie eines gebrochen.
+Beziehungen/Beziehungsdaten.cs	9	gilt	Alle Zahlen für das Thema Beziehungen, einmal aus daten/ gelesen, danach nur noch nachgeschlagen. Eigenschaften stehen als Bits bereit, dann kostet ein Vergleich nichts.
+Beziehungen/Beziehungsdaten.cs	55	gilt	Dasselbe wie  , nur ohne Nachschlagen, denn hier wird sehr oft gefragt.
+Beziehungen/Beziehungsdaten.cs	169	gilt	Wie zwei miteinander auskommen, die sich nur abends sehen.
+Beziehungen/Beziehungsthema.cs	9	gilt	Am Berg rechnet der Kern dort, nach jeder Tour kommt das Ergebnis hierher (P130). Hier ist, was alle Teile brauchen, der Rest steht in eigenen Dateien.
+Beziehungen/Beziehungsthema.cs	10	gilt	Niemand geht ständig alle durch: Es ändert sich etwas nach einer Tour, am Geburtstag oder an einem vorgemerkten Tag. Ärger vergeht von selbst, das wird beim Nachschauen gerechnet.
+Beziehungen/Beziehungsthema.cs	54	gilt	Mit einem Kletterer aus der Welt ist er wirklich zusammen, das bleibt. Ein Partner, der nur ein Name war, und alles, was noch kommen sollte, fällt weg
+Beziehungen/Beziehungsthema.cs	135	gilt	Der flüchtigste Bekannte fällt heraus, auf beiden Seiten. Wer mit jemandem auf Tour war, verwandt oder befreundet ist, bleibt immer.
+Beziehungen/Beziehungsthema.cs	149	gilt	Er lebt nicht mehr, und alle anderen Themen haben ihre Fragen gestellt.
+Beziehungen/Beziehungsthema.cs	157	gilt	Ändert, was er vom anderen hält. Vertrauen liegt höchstens 30 über der Sympathie.
+Beziehungen/Beziehungsthema.cs	173	gilt	Ist durch ihn jemand gestorben, bleibt die Hälfte für immer. So viel verliert nur, wem man daran die Schuld gibt
+Beziehungen/Beziehungsthema.cs	221	gilt	Enge Freunde, Familie und der Partner reagieren auch auf das, was sie nur hören (P130).
+Beziehungen/Beziehungsthema.cs	269	gilt	ANNAHME: Wer 1963 beiderseits eng befreundet ist (Vertrauen und Sympathie ab 70, wie ein fester Partner nach P204), gilt gleich als fester Seilpartner
+Beziehungen/Familie.cs	5	gilt	Mit wem jemand lebt, und was noch kommt. Alle Tage als Nummer, 0 heißt nie.
+Beziehungen/Familie.cs	9	gilt	Nummer des Partners, 0 wenn er nur ein Name ist oder es keinen gibt.
+Beziehungen/Familie.cs	14	gilt	Ein Kind ist unterwegs, aber nicht vom jetzigen Partner: Nummer des Vaters, -1 wenn er nur ein Name ist oder nicht mehr lebt, 0 sonst.
+Beziehungen/Familie.cs	45	gilt	ältere Stände kannten nur alle oder keins
+Beziehungen/Familie.cs	80	gilt	Was schon vorbei ist, ist schon passiert, davon erfährt niemand mehr etwas
+Beziehungen/Familie.cs	89	gilt	Der Partner von außerhalb ist nur ein Name, aber er hat einen Beruf (P272) und wohnt vielleicht schon ohne Trauschein mit ihm (P260).
+Beziehungen/Familie.cs	99	gilt	Steht er auf Frauen oder auf Männer? Fast immer ist es das andere Geschlecht, bei 4 % das eigene oder beide (P198). Es wird nirgends angezeigt.
+Beziehungen/Familie.cs	174	gilt	Gemeinsame Kinder können nur die sein, bei deren Geburt beide schon erwachsen waren.
+Beziehungen/Familie.cs	215	gilt	Ein gemeinsames Konto gibt es nur, wenn sie zusammengewohnt haben
+Beziehungen/Familie.cs	269	gilt	Klettern beide, zählt das Kind nur einmal, bei der Mutter
+Beziehungen/Familie.cs	274	gilt	---- Kletterpaare, einmal im Jahr und nach jeder gemeinsamen Tour (P196, P265) --------------------------------------------------------------------------------------
+Beziehungen/Familie.cs	303	gilt	Der alte Lebenslauf gilt für beide weiter, die Trennung hängt jetzt an ihnen selbst
+Beziehungen/Glaube.cs	8	aus	Was in dieser Welt schon jemand geschafft hat, und in welchem Jahr. Gehört davon hat man ab dem Jahr danach, bis dahin gilt, was vorher war.
+Beziehungen/Glaube.cs	39	gilt	Einen Schritt weiter als das, wovon man gehört hat, kann jeder denken. Darüber hinaus nur, wenn der Leiter visionär ist, und mit kommt, wer ihm vertraut. Der Spieler zählt immer als visionär.
+Beziehungen/Kennen.cs	5	gilt	Was sich von jemandem herumgesprochen hat (P305). Es zählt nur, was ihn wirklich gefordert hat.
+Beziehungen/Kennen.cs	8	gilt	Je Fähigkeit zwei Bit, höchstens drei: Taten, die jeder kennt, und solche, von denen man nur in seiner Gegend weiß.
+Beziehungen/Kennen.cs	38	gilt	Eine Tour spricht sich herum. Ab Schwere 7 überall, sonst nur in der eigenen Gegend. Für das Können zählt sie, wenn sie höchstens einen Punkt unter seinem Können lag oder es schwerer nicht geht.
+Beziehungen/Kennen.cs	39	aus	ANNAHME: Wie schwer eine ferne Tour war, sagt ihre schwerste Stelle in Fels, Eis oder Höhe. Solange es keine eigenen News gibt (P194), weiß man in der Gegend von allem.
+Beziehungen/Kennen.cs	65	gilt	So oft hat er gesehen oder gehört, was der andere darin kann, höchstens drei, und wann zuletzt.
+Beziehungen/Kennen.cs	86	gilt	Der Würfel hängt fest an den beiden und der Fähigkeit, und die engere Spanne liegt immer in der weiten
+Beziehungen/Kennen.cs	99	gilt	Auf jeder Tour merkt man zwei, immer in derselben Reihenfolge
+Beziehungen/Kennen.cs	112	gilt	Auf kleinen Touren mit freiem Platz fragt mancher, ob noch jemand mitdarf. Gesellige für jeden Freund, Verschlossene nie, alle anderen nur für einen engen. Wer die Tour plant, entscheidet, ein Nein kostet nichts.
+Beziehungen/Kennen.cs	135	gilt	So viele Tage hat er Zeit zum Antworten, aber nie länger als bis zum Tag davor.
+Beziehungen/Lawine.cs	21	gilt	Erst wenn alle zuhause sind und jeder erzählt hat, wie es war.
+Beziehungen/Lawine.cs	25	gilt	Angehörige, die nicht selbst dabei waren. Sie wissen nur, was man ihnen erzählt.
+Beziehungen/Lawine.cs	29	gilt	Was der Berg gemeldet hat. Stirbt jemand in einer Lawine, die ein Erdbeben losgetreten hat, meldet er nichts, denn daran ist niemand schuld.
+Beziehungen/Lawine.cs	35	gilt	Niemand hatte gewarnt: Keiner nimmt es ihm übel, er sich selbst schon. ANNAHME: Es belastet ihn so viel, wie gegen die eigene Art zu handeln.
+Beziehungen/Lawine.cs	59	gilt	Auf wen er es schieben könnte: am ehesten auf einen, der sich nicht mehr wehren kann, sonst auf den, den er am wenigsten mag.
+Beziehungen/Lawine.cs	68	gilt	Angehörige glauben es, wenn sie dem anderen nicht mehr vertrauen als ihm.
+Beziehungen/Mentor.cs	137	gilt	Ab Ansehen 300 hören im eigenen Land auch Fremde zu, die selbst unter 1.000 haben, ab 1.000 alle dort und im Ausland alle unter 3.000, ab 3.000 jeder (P84).
+Beziehungen/Mentor.cs	151	gilt	Bei der Probetour zählt die Schwere, egal ob darüber oder darunter. Sonst höchstens so schwer.
+Beziehungen/Mentor.cs	186	gilt	Durchgefallen ist man nur, wenn er wegen einem umkehren oder einen herausholen musste
+Beziehungen/Mentor.cs	193	gilt	Nach jeder anderen gemeinsamen Tour kann er es selbst anbieten. ANNAHME: Das tut er, wenn sie schon Freunde sind
+Beziehungen/Mentor.cs	226	gilt	Nur auf eine Expedition und nur mit einer Aufgabe am Berg, die er sich zutraut. Im Staatskader bestimmt der Staat.
+Beziehungen/NachDerTour.cs	31	gilt	Wer heute vom Berg meldet, dass ihn jemand zurückgelassen hat. Kommt im selben Schritt wie die Heimkehr und wird deshalb nie gespeichert.
+Beziehungen/NachDerTour.cs	73	gilt	Es zählen nur die Fähigkeiten, die auf der Tour vorkamen (P305)
+Beziehungen/NachDerTour.cs	80	gilt	Nach fünf Jahren ohne Tour weiß man es nicht mehr genau, alles fällt auf eine Tour zurück (P305).
+Beziehungen/NachDerTour.cs	87	gilt	Ein Anlass zählt, wenn mindestens die Hälfte derer, die dabei waren und leben, ihn so sieht.
+Beziehungen/NachDerTour.cs	96	gilt	ANNAHME: Der Berg meldet je Paar nur die Summe. Beim Leiter ist ein großer Verlust an Vertrauen schlechte Führung, bei allen anderen Eigennutz
+Beziehungen/NachDerTour.cs	100	gilt	Zu zweit führt man niemanden. Für den Ruf zählt es erst ab zwei anderen (FIX-11), schlechte Führung aber immer
+Beziehungen/NachDerTour.cs	120	gilt	Jeder, der jemanden kennt, der dabei war. Ab Ansehen 300 die ganze Szene.
+Beziehungen/NachDerTour.cs	130	gilt	---- Wer nur davon hört (P49, P130) ------------------------------------------------------------------------------------------------------------
+Beziehungen/NachDerTour.cs	134	gilt	ANNAHME: Das gilt nur, wenn sie den anderen selbst kennen. Alle übrigen merken es an seinem Ruf.
+Beziehungen/NachDerTour.cs	151	gilt	Wer auf dem Zeltplatz wohnt. Steht auch in Thema 6, hier nur, um nicht alle zu fragen.
+Beziehungen/NachDerTour.cs	174	gilt	Ein paar Abende am selben Ort. Wer höchstens 250 km auseinander wohnt, kommt sich doppelt so schnell näher (P73, Anfrage 23). Vertrauen ändert sich dabei nicht, das gibt es nur am Berg.
+Beziehungen/NachDerTour.cs	191	gilt	An jedem Tag im Klettergarten mit 5 % jemanden, der höchstens 250 km entfernt wohnt und ungefähr gleich gut ist. Die anderen lernen sich einmal im Jahr zusammengerechnet kennen.
+Beziehungen/NachDerTour.cs	201	gilt	Wer wo wohnt, damit niemand alle durchgehen muss
+Beziehungen/Privatdaten.cs	42	gilt	Ein Lebenslauf, alles in Jahren seines Alters, 0 heißt nie.
+Beziehungen/Privatdaten.cs	92	gilt	Wen die Berge nicht mehr loslassen, wenn er einmal mit war.
+Beziehungen/Privatleben.cs	6	gilt	Was nur beim Spieler steht: wen er gerade trifft, und was zwischen ihm und seinem Partner los ist.
+Beziehungen/Privatleben.cs	20	aus	Was für ihn im Basislager schon bezahlt ist, solange die Fahrt nicht begonnen hat: Fahrt und Betrag.
+Beziehungen/Privatleben.cs	22	aus	Touren, von denen er noch nicht die Wahrheit weiß: Tag, Stufe, ob gelogen, Ziel.
+Beziehungen/Privatleben.cs	194	gilt	Wofür man bekannt ist: die höchste Stufe, die man in den letzten zwei Jahren mindestens dreimal gemacht hat, oder einmal so schwer, dass es jeder kennt.
+Beziehungen/Privatleben.cs	201	gilt	Die Antwort nennt, was es ausmacht. ANNAHME: gesagt wird nur, wie arg es ist, Einzelheiten gibt es, sobald der Berg sie liefert.
+Beziehungen/Privatleben.cs	217	gilt	Ein befreundeter Kletterer (P198). Die Hälfte sieht einen nur als Freund.
+Beziehungen/Privatleben.cs	244	gilt	Tage ohne den Partner seit diesem Tag: Fahrten und die Zeit, die er nach einer Tour dort wohnen blieb (P226). Fährt er von dort aus gleich wieder los, zählt jeder Tag nur einmal.
+Beziehungen/Privatleben.cs	259	gilt	Hat er versprochen, zuhause zu bleiben, bricht er das auch, wenn er nur nicht heimkommt
+Beziehungen/Privatleben.cs	310	gilt	Darauf kann der Spieler antworten, wenn der Partner nicht gerade über etwas anderes reden will. Sonst steht es nur im Tagebuch.
+Beziehungen/Privatleben.cs	321	gilt	Unter seinem Punkt denkt er ans Gehen (P265). Beim ersten Mal gibt es immer erst eine Aussprache.
+Beziehungen/Privatleben.cs	347	gilt	ANNAHME: „Diesmal bleibe ich zuhause“ gilt ein halbes Jahr für alles, was länger als eine Woche dauert
+Beziehungen/Privatleben.cs	481	gilt	das Haus geht nie heimlich
+Beziehungen/Privatleben.cs	489	gilt	Am Monatsende sieht der Partner auf dem gemeinsamen Konto, was in den Berg gegangen ist. ANNAHME: Dieselbe Stufe ärgert ihn höchstens einmal in zwölf Monaten, wie bei der Gefahr.
+Beziehungen/Privatleben.cs	516	gilt	Der Partner eines NPCs zieht mit um, mit Schulkind nur dorthin, wo man dieselbe Sprache spricht (P196)
+Beziehungen/Privatleben.cs	555	gilt	Jeder Tag zählt wie ein freier Tag auf der Stufe Gut, egal wie man zuhause lebt
+Beziehungen/Privatleben.cs	617	gilt	Kein Ärger, wenn es wirklich nicht geht: Er bestimmt nicht, wer mitdarf, oder niemand kann auf die Kinder aufpassen
+Beziehungen/Privatleben.cs	618	gilt	Als Teilnehmer darf man nur jemanden mitbringen, der gut genug klettert, und der Leiter muss einem trauen. Oder im Basislager ist ein Posten frei, der zu ihm passt
+Beziehungen/Privatleben.cs	721	gilt	Freunde und wer gebunden ist, fallen nie aus dem Gedächtnis.
+Beziehungen/Streit.cs	32	gilt	Gab es auf der Tour Streit, meldet sich der andere eine Woche nach der Heimkehr. Stolze tun das nur bei engen Freunden (P297).
+Beziehungen/Streit.cs	111	gilt	Dieselbe Geschichte kann doppelt ankommen, vom Berg und aus der Chronik. Sie zählt nur einmal.
+Beziehungen/Streit.cs	164	gilt	Der Spieler sieht nie Zahlen (P48): was der andere von ihm hält, ob man sich auf ihn verlässt, und was sie füreinander sind.
+Beziehungen/Tricks.cs	31	aus	Er macht es, wenn die Versuchung größer ist als sein Anstand und die Schwere zusammen (Vorlage tricks_probe). Ohne großes Ziel gibt es nichts, wofür es sich lohnt.
+Beziehungen/Tricks.cs	40	aus	Ein Trick, von dem noch nicht jeder weiß.
+Beziehungen/Tricks.cs	71	gilt	Seine Figur hat eine Meinung. Tut der Spieler etwas, das sie selbst nie täte, kostet es sie so viel wie ein gescheiterter Lebenstraum.
+Beziehungen/Tricks.cs	102	gilt	Der Spieler sieht nur, was der andere sagt (P240). Passt es gar nicht zur eigenen Schätzung, sagt seine Figur das dazu. Ob es gelogen war, sagt das Spiel nicht.
+Beziehungen/Tricks.cs	133	gilt	Er selbst kennt es auf so viele Punkte genau, und jeder erzählt eine Stufe ungenauer
+Beziehungen/Tricks.cs	156	gilt	Ein anderes Ziel zu nennen zählt als gelogen, sobald es herauskommt, aber nur halb
+Beziehungen/Tricks.cs	184	gilt	Ein Bekannter hat dort etwas vor, und der Spieler weiß etwas darüber. ANNAHME: Höchstens einmal im Monat, sonst nervt es.
+Beziehungen/Tricks.cs	202	gilt	zu leicht dargestellt ist gefährlich, zu schwer nur ärgerlich
+Beziehungen/Tricks.cs	205	gilt	Er erzählt nur, wenn er dafür etwas über ein eigenes Ziel erfährt (P238). Hat der andere nichts zu bieten, wird nichts daraus.
+Beziehungen/Tricks.cs	214	aus	Jemand, der dasselbe will, fragt, was er vorhat. Geht nur, solange die Genehmigung nicht erteilt ist, denn die ist öffentlich.
+Beziehungen/Tricks.cs	224	gilt	Nach einer Tour, auf der etwas passiert ist, erzählt jeder seine Fassung. Nur beschuldigen kann man, wer dabei war.
+Beziehungen/Tricks.cs	254	gilt	Mit Risikoeinschätzung 3 die Hälfte der Fälle, mit 5 zwei Drittel, mit 8 fast neun Zehntel und ab 10 immer. Es ist dieselbe Tabelle wie beim Erkennen von Gefahren.
+Beziehungen/Tricks.cs	283	gilt	Alle anderen schweigen, bis sie den Täter nicht mehr leiden können oder sechzig werden. Geprüft jedes Jahr am 1. Januar.
+Beziehungen/Tricks.cs	335	gilt	Wem man nicht glaubt, der sagt es kein zweites Mal. Nur wer noch schweigt, kann es später noch verraten
+Beziehungen/Zuhause.cs	14	gilt	Bei jeder Frage steht dabei, wie nah einem der ist, der fragt. Danach suchen sich die Texte ihre Fassung.
+Beziehungen/Zuhause.cs	27	gilt	Der Partner redet nur über eine Sache auf einmal.
+Beziehungen/Zuhause.cs	86	gilt	ANNAHME: Umkehren kann nur anbieten, wer selbst leitet, denn allein heimfahren gibt es am Berg nicht.
+Beziehungen/Zuhause.cs	105	gilt	---- Wenn etwas herauskommt (P257, P259), gerechnet wie jeder andere Vorwurf (P130, P240) ---------------------------------------------------------------------------------------
+Beziehungen/Zuhause.cs	107	gilt	Gibt er es zu, zählt das gebrochene Wort, und er kann sich entschuldigen. Streitet er es ab, glaubt es ihm der Partner nur, wenn er ihm noch vertraut, sonst kommt das Leugnen dazu.
+Beziehungen/Zuhause.cs	127	gilt	Eine geplante Expedition kostet mehr vom gemeinsamen Geld, als der Partner mitmacht. Überreden heißt offen nehmen, dann gilt der Ärger aus der Tabelle.
+Beziehungen/Zuhause.cs	128	gilt	Weniger nehmen heißt, für diese Fahrt nur so viel anzufassen, wie er mitmacht. Der Rest muss anderswo herkommen, sonst fehlt das Geld am Stichtag.
+Beziehungen/Zuhause.cs	166	aus	ohne Freunde oder Geld gibt es nichts zu wählen
+Beziehungen/Zuhause.cs	196	aus	Wann er von der letzten geplanten Fahrt zurück ist. Ohne Fahrt gibt es nichts, bis zu dem der Partner durchhalten könnte.
+Beziehungen/Zuhause.cs	240	gilt	Er will gehen. Auf einer Expedition erfährt man es aus einem Brief. Ist man nur kurz weg, sagt er es zuhause. Gibt nein, wenn er danach schon weg ist.
+Beziehungen/Zuhause.cs	276	gilt	Mit ins Zelt zieht nur, wer mindestens zwei Punkte hat (P264). Sein Job muss einer sein, den man überall findet.
+Beziehungen/Zuhause.cs	301	gilt	Bis 1973 durften in der Bundesrepublik nur Verheiratete ein Zelt teilen. ANNAHME: Die Polizei kommt beim ersten gemeinsamen Urlaub einmal vorbei. Wer es zugibt, fährt am nächsten Tag heim, das zweite Zelt kostet so viel wie ein Platz im Monat,
+Beziehungen/Zuhause.cs	314	gilt	Der Urlaub ist vorbei, es zählen nur die Tage bis heute
+Ereignisse/Ereignisverzeichnis.cs	9	gilt	Danach geht das Ereignis anders aus oder klingt anders. Ohne Liste gilt jeder Wert.
+Ereignisse/Ereignisverzeichnis.cs	30	gilt	Welches Ereignis ist das? Gehört ein Text zu mehreren, entscheiden die Bedingungen. Nichts, wenn der Text kein Ereignis ist, etwa der Name eines Berufs.
+Expeditionen/Aufstellung.cs	28	gilt	Mit welcher Art dieser Berg zuletzt geschafft wurde, je Ziel. Gemerkt wird nur, was in dieser Welt geschah.
+Expeditionen/Aufstellung.cs	31	gilt	Wer keine Art besonders mag, nimmt die, mit der der Berg oder ein gleich hoher zuletzt geschafft wurde (P243). ANNAHME: War in dieser Welt noch niemand so hoch, gilt ab 8.000 m die Belagerung und darunter unterstützt, wie es vor 1963 üblich war.
+Expeditionen/Aufstellung.cs	41	aus	Welche Arten er sich an diesem Berg vorstellen kann, die liebste zuerst (P243, Schritt 1). Können und Geld sind dabei noch nicht geprüft.
+Expeditionen/Aufstellung.cs	71	gilt	Flaschen nach derselben Regel wie am Berg: vor 1978 ab 8.000 m, danach nur, wem die Höhe dafür fehlt. Im Alpinstil trägt sie niemand
+Expeditionen/Aufstellung.cs	76	gilt	Wen man noch bekommt. Die Guten sind knapp, wer spät fragt, bekommt nur Einfache und Solide (P164).
+Expeditionen/Aufstellung.cs	84	gilt	Niemand hat gesagt, wie sie gehen. Dann nehmen sie die Art, die zu ihrer Zahl passt, ohne Hochträger, wenn der Leiter keine bezahlt hat.
+Expeditionen/Aufstellung.cs	106	gilt	Welcher Posten zu ihm passt: Arzt nur, wer es ist, am Fernglas, wer Gefahren am besten sieht, sonst am Funk.
+Expeditionen/Aufstellung.cs	115	gilt	ANNAHME: Findet sich niemand, bleibt der Posten offen, dann springt ein Kletterer ein, der gerade ausruht, wie im Konzept.
+Expeditionen/Beben.cs	25	aus	Das letzte starke Beben in dieser Gegend, höchstens so viele Tage vor diesem Tag. Nur was schon geschehen ist, denn eine Vorwarnung gibt es nicht.
+Expeditionen/Beben.cs	39	gilt	ANNAHME: Im Hintergrund weiß niemand, wer gerade wo ist. Die Hälfte ist oben, die andere unten, und das Basislager gilt als gefährdet, wenn die Route es ist.
+Expeditionen/Beben.cs	46	gilt	Nach einem starken Beben brechen zwei von drei Teams ab, die vorsichtigen immer, die waghalsigen nur eins von drei. Trifft es jemanden aus dem Team, ist immer Schluss.
+Expeditionen/Beben.cs	74	gilt	Vier Wochen lang fährt niemand Neues hin, acht Wochen lang dauert der Anmarsch doppelt so lang. Der Spieler entscheidet selbst.
+Expeditionen/Beben.cs	97	gilt	Welcher Teil der Gebühr für diesen Leiter an diesem Berg gilt.
+Expeditionen/Einladen.cs	38	gilt	Versprochen wird nur, was da ist. Egoistische und Verantwortungslose versprechen auch mehr (P234).
+Expeditionen/Einladen.cs	40	gilt	Einen festen Platz verlangt, für wen der Gipfel der Lebenstraum ist, und Ehrgeizige schon bei einem großen Projekt (P232). Unter Freunden will ohnehin jeder hinauf, dort fragt niemand danach.
+Expeditionen/Einladen.cs	53	gilt	Umsonst mit kommt nur, wen der Leiter unbedingt will. Er zahlt dann auch dessen Reise
+Expeditionen/Einladen.cs	57	gilt	Einen Pro bezahlt ein Leiter nur, wenn er das Geld hat, und nicht mehr als üblich
+Expeditionen/Einladen.cs	118	gilt	Wie soll sie gehen? Er sieht jede Art mit Leuten, Hochträgern und Kosten, und seine Figur sagt, welche sie nähme.
+Expeditionen/Einladen.cs	125	aus	Solange Plätze frei sind, schlägt seine Figur drei Leute vor. Er sucht sich einen aus oder lässt es.
+Expeditionen/Einladen.cs	154	gilt	Unter seinem echten Preis sagt er nein, darüber am Ende ja. Ohne festen Platz kommt nur mit, für wen es nicht der Lebenstraum ist
+Expeditionen/Einladen.cs	163	gilt	Eine Genehmigung ist kein Geheimnis. Will der Spieler auf diesen Berg, erfährt er davon und kann den Leiter anschreiben.
+Expeditionen/Einladen.cs	199	gilt	Andere waren oben, er nicht. Ein guter Grund ist nur, dass er krank, verletzt oder zu schwach war. ANNAHME: War er gesund, hielt ihn der Leiter für zu schwach
+Expeditionen/Einlagern.cs	22	gilt	Miete im Monat: Gezahlt wird nur der Anteil am Zimmer, mal den Lebenskosten des Landes.
+Expeditionen/Einlagern.cs	40	aus	Eingelagert wird, wenn er in den nächsten drei Jahren dort wieder etwas plant und die Miete bis dahin weniger kostet als das Schiff heim und wieder hin. Alle anderen schicken es heim. Der Spieler wird gefragt und sieht beide Preise.
+Expeditionen/Expeditionsregeln.cs	54	gilt	Das kleinste Team in dieser Art, das höchstens ein Zehntel länger braucht als das beste.
+Expeditionen/Firmen.cs	16	gilt	Jeden Januar suchen die Firmen für jedes Team einen echten Leiter. Aus dem Westen kommen nur Bergführer mit Lebenswerk ab 3.000, aus Nepal jeder Bergführer, beide mit Höhe ab 7. Bis 2009 zuerst die aus dem Westen, danach zuerst die Nepalesen. Reichen die Leute nicht, bleibt der Leiter namenlos.
+Expeditionen/Firmen.cs	25	gilt	ANNAHME: Außer am Everest nennt das Konzept nur die Zahlen für 2020. Sie gelten ab dem Jahr, in dem die Firmen dort anfangen, an den übrigen Bergen ist es eines.
+Expeditionen/Firmen.cs	36	aus	Solange er dort arbeitet, hat er keine Zeit für eigene Touren. Die Firma zahlt Reise, Genehmigung und Ausrüstung.
+Expeditionen/Fristen.cs	25	gilt	Zwei Wochen vor jeder Frist hält das Spiel an und sagt, was fehlt
+Expeditionen/Genehmigungen.cs	35	gilt	Was für diesen Leiter gilt: seine Herkunft, ob er dort gesperrt ist, ob man ihn einlädt und ob der Platz noch frei ist.
+Expeditionen/Genehmigungen.cs	133	gilt	Auch das ging nicht. Jetzt bleiben nur noch ein anderer Termin, ohne Genehmigung oder absagen.
+Expeditionen/Genehmigungen.cs	152	gilt	Umbuchen (P247): Für die Hälfte der Gebühr gilt sie ein Jahr später, einmal, wenn der Platz dann frei ist und das Land noch welche gibt. Sonst muss er neu beantragen und voll zahlen.
+Expeditionen/Genehmigungen.cs	161	gilt	Eine neue Sperre gilt ab dem 1. Januar. Genehmigungen dafür verfallen, die Gebühr kommt zurück. Wer schon am Berg ist, darf zu Ende klettern (P75).
+Expeditionen/Genehmigungen.cs	180	gilt	Kleine Berge im selben Land sind bei jeder Genehmigung dabei, und wo sie fürs ganze Gebiet gilt, alle offenen in dieser Gegend
+Expeditionen/Genehmigungsregeln.cs	10	gilt	Was an diesem Berg von dieser Seite aus gilt.
+Expeditionen/Genehmigungsregeln.cs	64	gilt	Einzelne Berge gehen vor der Regel des Landes. Wer sich am selben Tag anmelden kann, braucht dafür keinen Antrag, nur den Eintritt
+Expeditionen/Genehmigungsregeln.cs	83	gilt	Bis 1999 gilt der Preis fürs ganze Team, danach in drei Ländern je angefangene Gruppe
+Expeditionen/Heimlich.cs	12	gilt	Eine Tour, von der noch niemand weiß.
+Expeditionen/Heimlich.cs	40	gilt	Im Auftrag eines Vereins oder Staates macht es niemand. Wer nicht mitmachen will, kommt gar nicht erst mit.
+Expeditionen/Heimlich.cs	58	aus	Weiß die Welt von dieser Tour noch nichts? Fragt der Ruhm, bevor er sie wertet. Wer erwischt wurde, muss nichts mehr erzählen.
+Expeditionen/Heimlich.cs	68	gilt	Er hat dort noch etwas vor und wartet damit. Verschlossene erzählen es von sich aus nie
+Expeditionen/Heimlich.cs	73	gilt	Jetzt weiß es jeder. Ansehen und Ruhm gibt es wie immer, und das Amt greift vielleicht durch.
+Expeditionen/Heimlich.cs	94	gilt	Wo die Genehmigung nichts kostet, gibt es auch keine Geldstrafe, nur die Sperre.
+Expeditionen/Heimlich.cs	96	aus	Wer noch nicht gezahlt hat, überlegt es sich jeden Januar neu, denn bis dahin bleibt das Land für ihn zu.
+Expeditionen/Hochtraeger.cs	8	gilt	Wen der Spieler gerade ins Team nehmen könnte, je Fahrt. Bis er antwortet, steht er nur in der Kartei.
+Expeditionen/Hochtraeger.cs	19	gilt	Infrage kommen nur Legenden mit 100 Punkten und außergewöhnliche Talente mit mindestens 50, beides einer von hundert. Ob der Leiter es merkt, hängt an seiner Führung. ANNAHME: Es passiert nach der halben Zeit am Berg.
+Expeditionen/Hochtraeger.cs	25	gilt	Er wird so gewürfelt wie jeder Hochträger, nur dass bei einem die Punkte und beim anderen das Talent feststehen. Er kommt aus dem Land der Bergseite, Legenden im Himalaya sind Sherpas.
+Expeditionen/Hochtraeger.cs	43	gilt	Leitet der Spieler, wird er gefragt. Andere Leiter nehmen ihn immer auf.
+Expeditionen/Hochtraeger.cs	50	gilt	Ab jetzt ist er ein Kletterer wie jeder andere, mit Namen, Herkunft, Können und Charakter, und Bergführer von Beruf. Mit den Leuten der Expedition versteht er sich gut. ANNAHME: so gut wie eine Truppe, die sich von früher kennt.
+Expeditionen/Leiter.cs	18	gilt	Jeden Januar: Läuft schon etwas, passt ein erlaubtes Ziel zu seinem Traum, glaubt er daran, und findet er Leute, die es sich leisten können? Nach einem Fehlschlag kommen Sture immer wieder, die anderen geben den Traum irgendwann auf, das regelt die Planung wie bei jedem.
+Expeditionen/Leiter.cs	47	gilt	Er plant die Tour selbst, wie jede eigene. Der Verein zahlt für alle, was in seiner Kasse ist, was übrig bleibt, geht zurück.
+Expeditionen/Leiter.cs	57	gilt	Höchstens zwei Gäste, nur mit Basislager. Jeder zahlt, was er kostet, und dazu bis zu 10.000 M. ANNAHME: Es kommt nur, wer den Leiter kennt oder aus seinem Land ist und genug Geld hat. Er bleibt im Basislager.
+Expeditionen/Marschieren.cs	25	gilt	Stirbt ein Hochträger, bekommt seine Familie Geld, das ist Pflicht (§ 61.5.5d). ANNAHME: Von einer fernen Tour weiß man nur, wie viele es waren. Gezahlt wird deshalb der Schnitt der Stufen, die dabei waren. Zahlt ein Geber die Expedition, zahlt er auch das, sonst legen alle zusammen, die überlebt haben.
+Expeditionen/Staat.cs	71	gilt	Eine Tour, die der Staat ansetzt. Keiner klettert mehr als einen Grad schwerer, als in seinem Tourenbuch steht (P83).
+Expeditionen/Staat.cs	85	gilt	China geht immer an seinen höchsten unbestiegenen Berg, danach an den Everest von Norden. Wie oft, hängt vom Jahrzehnt ab, in der Kulturrevolution gar nicht.
+Expeditionen/Staat.cs	102	gilt	Kletterer aus dem Ostblock kommen jeden Sommer, der Westen alle zwei Jahre auf Einladung, und im Jahr danach fahren die Besten der Sowjetunion zum Gegenbesuch. Eingeladene zahlen dort nichts (ANNAHME, das Konzept sagt nur, dass sie eingeladen sind).
+Expeditionen/Staat.cs	123	gilt	Selbst hinausfahren kann man nur mit einer der wenigen Expeditionen, die das Land im Jahr erlaubt. Lädt jemand aus dem Westen ein, wird der Pass einmal geprüft, und die zehn Besten bekommen ihn viel eher. Aus der DDR darf bis 1989 niemand hinaus, in die Sowjetunion und nach China lässt der Staat nur, wen er selbst schickt.
+Expeditionen/Staat.cs	134	gilt	Wer gerade in einem westlichen Land ist, kann einfach nicht heimfahren. Der Spieler entscheidet selbst, die anderen riskieren es selten und nie mit Partner oder Kindern.
+Expeditionen/Vereine.cs	18	gilt	Alle Organisatoren und alle Gäste mit Geld, damit niemand alle Leute durchgehen muss.
+Expeditionen/Vereine.cs	49	gilt	Nach der Tour gibt es Punkte. ANNAHME: Schlecht geführt war es, wenn der Leiter am Berg dafür zu wenig führen kann, denn von einer fernen Tour weiß niemand, wer welchen Fehler gemacht hat. Auf der Karte des Spielers zählt, was dort geschah.
+Expeditionen/Vereine.cs	67	gilt	Jeder Verein bekommt seinen Organisator, zuerst die Vorgefertigten, die zu ihm gehören, dann die Gewürfelten aus seinem Land. In einer kleinen Welt bleiben Vereine ohne Organisator leer.
+Expeditionen/Vereine.cs	82	gilt	Punkte dafür, ob ein Kletterer der Typ für einen Organisator ist (P277). Wer zu Panik neigt, wird es nie.
+Expeditionen/Vereine.cs	94	gilt	Sagt er zu? Organisatoren immer, ein Kletterer nur, wenn er der Typ dafür ist und sein Partner nicht dagegen ist (P255).
+Expeditionen/Vereine.cs	97	gilt	Sucht einen neuen Leiter. Gefragt werden höchstens drei, danach holt der Verein jemand Neuen (P161).
+Expeditionen/Vereine.cs	98	gilt	Nur, wer besser ist als dieser: passt, führt mindestens so gut und hat eine bessere Bilanz (P276).
+Expeditionen/Vereine.cs	117	gilt	Im Januar nach jeder Tour: Bleibt er, geht er, wenn ein Besserer zusagt, oder muss er gehen (P276)? Für den Staat gilt nur das Letzte (P279).
+Expeditionen/Vereinsziele.cs	20	aus	Diesen Verein oder Staat gibt es nicht mehr. Wer ihn geleitet hat, ist frei (P161).
+Expeditionen/Vereinsziele.cs	25	gilt	Was ein Ziel dem Verein an Prestige bringt: der Wert des Bergs mal der Rekord. Ist er schon bestiegen, macht eine neue Linie nur, wer Neues, große Wände oder die Alpen fördert.
+Expeditionen/Vereinsziele.cs	31	gilt	Passt der Berg zum Schwerpunkt des Vereins? Für sauberen Stil und Neues kommt jeder infrage, dort zählt, wie sie gehen.
+Expeditionen/Vereinsziele.cs	52	gilt	So viel kann er in drei Jahren höchstens beisammenhaben.
+Fern/BergtourFern.cs	6	gilt	Abkürzungen für ferne Touren (WM-E). Sie gelten nur, wenn an der Vorausschau der schnelle Blick hängt, beim Spieler also nie. Was herauskommt, ist dasselbe wie mit der ganzen Beratung.
+Fern/BergtourFern.cs	11	gilt	Sicher ist auf diesem Stück keine Stelle, an der sie mit Haken klettern dürften: Die Punkte des Vorsteigers liegen höchstens zwei unter denen, die im Blick stehen (Seil von oben, Ziehen).
+Fern/BergtourFern.cs	20	gilt	Fühlt sich jeder mit demselben wohl und wäre er mit Rasten oder Biwakieren nicht früher am Ziel, steht das Ergebnis der Beratung schon fest, und Umkehren will dann keiner (P170).
+Fern/BergtourFern.cs	21	gilt	Früher am Ziel kann er damit nur sein, wenn er dadurch eine der Nächte spart, die er sonst noch braucht.
+Fern/BergtourFern.cs	41	gilt	Wollen alle dasselbe und nicht nur als Notlösung, ändert auch die Möglichkeit umzukehren daran nichts mehr.
+Fern/BergtourFern.cs	66	gilt	So viel weniger Kraft könnte der Rest des Wegs höchstens kosten, wenn sie ausgeruht sind.
+Fern/BergtourFern.cs	69	gilt	Was ein Stück Weg mit einem macht, wie in  . Nur wer etwas benutzt, nutzt es ab.
+Fern/Bergzustand.cs	10	gilt	Was sich an einer Karte in dieser Welt geändert hat (P345, Zustandsblatt P2). Steht im Spielstand, aber nur das, was vom Blatt abweicht. Schnee und Wetter kommen vom Tag und stehen hier nicht.
+Fern/Bergzustand.cs	11	aus	Solange dort jemand rechnet, hält der   Haken, Seile und Spur mit den Feldnummern der Karte bereit, damit ein neues Blatt nach einem Update nichts durcheinanderbringt.
+Fern/Bergzustand.cs	16	aus	Die Stücke der Routen, die es auf der Karte noch nicht gab, jedes ein kleines Blatt.
+Fern/Bergzustand.cs	50	gilt	Haken stehen je Linie da, Felder nennt nur eine Linie, die es als Route nicht gibt. Kennt die andere Seite eines der Felder nicht, fällt diese Linie weg.
+Fern/Bergzustand.cs	81	gilt	Die Lager, die noch stehen. Sie gehören keiner laufenden Tour mehr, der Besitzer ist die Fahrt als negative Zahl.
+Fern/Bergzustand.cs	88	gilt	Nur die Stücke Seil ab dieser Nummer.
+Fern/Bergzustand.cs	94	gilt	Legt neue Seile zu denen, die schon hängen. Am selben Feld gilt das neue. Was älter als so viele Tage ist, trägt niemanden mehr und fällt weg.
+Fern/BlattErgaenzen.cs	22	gilt	Das Blatt, auf dem gerechnet wird: Hinter den Routen stehen alle möglichen Linien als Routen, die noch keiner kennt. Hat jemand eine geklettert, steht bei ihr das Jahr, und ab dem nächsten kennt sie die Szene (P168).
+Fern/Blattbauer.cs	7	gilt	Schreibt aus einer fertigen Karte ihr Etappenblatt (WM-E). Die Karte wird nur gelesen. Alles, was Zeit und Chance bestimmt, kommt unverändert mit, deshalb rechnet der Kern auf dem Blatt dasselbe wie auf der Karte.
+Fern/Blattbauer.cs	17	gilt	Nur diese Felder statt allem, was an den Routen hängt.
+Fern/Blattdatei.cs	8	gilt	Ein Etappenblatt als Datei: vier Zeichen MMEB, das Format, ein kurzer Kopf im Klartext und dahinter alles andere gepackt. Je Angabe stehen alle Felder hintereinander, das packt am besten. Kein Wert wird gerundet.
+Fern/Blattdatei.cs	26	gilt	Zwei Teile: das Blatt selbst und die Einblicke, die nur jemand auspackt, der neue Linien plant
+Fern/Blattdatei.cs	58	gilt	Die Pendel stehen ganz hinten und nur, wenn es welche gibt. So bleiben ältere Blätter lesbar
+Fern/Blattdatei.cs	66	gilt	Eine Kette springt meist nur wenig, deshalb der Abstand mit Vorzeichen.
+Fern/Blattregal.cs	4	gilt	Alle Etappenblätter aus daten/etappen. Die Dateien werden einmal beim Start gelesen und bleiben gepackt im Speicher. Ausgepackt wird ein Blatt erst, wenn dort jemand unterwegs ist, eine Datei braucht es dann nicht mehr.
+Fern/Blattregal.cs	34	gilt	Das Regal eines Ordners. Gelesen wird nur beim ersten Mal, jede weitere Welt benutzt dasselbe.
+Fern/Etappenblatt.cs	5	gilt	Eine mögliche neue Linie (P222), die noch niemand kennt.
+Fern/Etappenblatt.cs	9	gilt	Grobe Kletterzeit für einen mit 5, danach werden nur Linien verglichen.
+Fern/Etappenblatt.cs	39	gilt	Felder auf Routen und Linien. Dahinter steht je Lawinenhang ein Feld mit seiner mittleren Höhe und Richtung, über das niemand geht.
+Fern/Etappenblatt.cs	56	gilt	Die Einblicke sind groß und nur beim Planen wichtig. Ausgepackt werden sie erst, wenn jemand danach fragt.
+Fern/Etappenblatt.cs	59	gilt	Das Gelände für den Rechenkern. Es enthält nur, was im Blatt steht, gerechnet wird darauf wie auf jeder Karte.
+Fern/Etappenblatt.cs	61	gilt	Hat es dieselben Felder wie ein anderes und nur andere Routen, teilen sich beide das Gelände (FIX-9).
+Fern/Etappenblatt.cs	66	gilt	Eine Route oder Linie nach ihrer Kennung. Dafür muss kein Gelände gebaut werden.
+Fern/Expeditionslernen.cs	7	gilt	Zählt auf einer Expedition Tag für Tag mit, was jeder lernt (P95). Für die Expedition des Spielers und für jede ferne ist es dieselbe Rechnung (FIX-9, Anfrage 17). Gezählt wird, wer heute von welchem Lager in welches ging, gewürfelt wird nichts.
+Fern/Expeditionslernen.cs	16	gilt	Vor dem Tag: wo jeder ist.
+Fern/Expeditionslernen.cs	30	gilt	Eine schwere Notlage: Jemand ist verschwunden oder sehr schwer verletzt oder krank. ANNAHME: Es trifft ihn selbst und alle, die höchstens ein Lager weit weg sind, jeden einmal auf der Fahrt
+Fern/Expeditionslernen.cs	36	gilt	eine Nacht draußen, die niemand geplant hat
+Fern/Fernblick.cs	9	gilt	Dieselbe Rechnung wie  , nur viel schneller: Wie gehen sie dieses Stück an, wie lange dauert es, was droht ihnen, was kostet es an Kraft.
+Fern/Fernblick.cs	10	gilt	Alle Formeln und Zahlen sind die des Kerns, hier wird nur nichts doppelt nachgeschlagen: Wetter, Schnee und Fels eines Stücks werden je Stunde einmal gelesen, das Können jedes Kletterers nur, wenn sich sein Zustand ändert.
+Fern/Fernblick.cs	21	gilt	Was ein Treffer anrichtet, hängt nur an der Steilheit
+Fern/Fernblick.cs	63	gilt	Nur zum Prüfen: Jede Stelle wird auch mit der Rechnung des Kerns gerechnet, und die gilt dann.
+Fern/Fernblick.cs	74	gilt	Was zu einem Stück gemerkt ist, gilt nur für ein paar Stunden. Ist eine Tour vorbei, geht es zurück in den Vorrat, sonst wüchse der Speicher mit jeder Woche
+Fern/Fernblick.cs	109	gilt	Woran man sieht, dass alles noch gilt
+Fern/Fernblick.cs	124	gilt	Die Ausrüstung ändert sich nur, wenn etwas kaputtgeht oder herunterfällt, dann ruft jemand Vergiss
+Fern/Fernblick.cs	176	gilt	Wie  . Beim Planen zählen nur Zeit und Kraft, was von außen droht, wird gar nicht erst gerechnet.
+Fern/Fernblick.cs	191	gilt	Wie  . Wer am Seil ist, wird dabei nur einmal gelesen.
+Fern/Fernblick.cs	208	gilt	Jemand weiß mehr über den Berg: Alles wird neu geschätzt, wie beim Spieler. Was wo steckt, nur wenn Haken dazukamen.
+Fern/Fernblick.cs	215	gilt	Chance, dass jeder gleich beim ersten Versuch glatt hinüberkommt.
+Fern/Fernblick.cs	302	gilt	Ohne eigene Haken geht es nur, wo überall schon einer steckt.
+Fern/FernblickKlettern.cs	202	gilt	Eine Lawine erfasst nur, wer in ihrer Bahn steht (LAWINEN L5), gerechnet wie in Unterwegs.Drohen
+Fern/FernblickKlettern.cs	252	gilt	Ein Suchgerät hilft nur, wenn alle eins haben. Es zählt das älteste.
+Fern/FernblickKlettern.cs	310	gilt	wird nur gelesen
+Fern/FernblickWetter.cs	8	gilt	Wetter, Schnee und Gefahren hängen an Höhenstufe, Himmelsrichtung und Stunde. Je Höhenstufe und Stunde wird alles einmal gelesen und gilt dann für jedes Feld und jede Gruppe.
+Fern/FernblickWetter.cs	64	gilt	Wie  , wenn niemand sonst über ihnen klettert.
+Fern/Fernfahrt.cs	65	gilt	Wie es ihnen ging, als sie ankamen: Verletzungen, bleibende Schäden, Alter, Form und Verfassung. Wer fehlt, ist gesund und in Form. Jeder Versuch beginnt damit (FIX-9).
+Fern/Ferngegend.cs	6	aus	Eine Karte, auf der in dieser Welt ferne Touren laufen: ihr Zustand und, solange man ihn braucht, der Rechenkern auf ihrem Blatt.
+Fern/Ferngegend.cs	21	gilt	Hat die Karte inzwischen andere Felder, passt das Stück nicht mehr. Die Route steht weiter in der Chronik, nur klettern kann sie fern niemand. ANNAHME
+Fern/Ferngegend.cs	48	aus	Lawinen und Eis reißen Fixseile weg, Steine einzelne Stücke, mit denselben festen Würfen wie auf der Karte des Spielers (FIX-9). Die Lager holt dieselbe Rechnung nach, sobald jemand die Karte betritt, bis dahin sieht sie niemand.
+Fern/Ferngegend.cs	49	gilt	Es wird immer hier nachgeholt und gemerkt, bevor jemand einen eigenen Kern für die Gegend bekommt. So wird kein Tag zweimal gerechnet (Anfrage 68).
+Fern/Ferngegend.cs	54	aus	Ohne Seile gibt es nichts zu merken. Der Tag stünde auch nicht im Spielstand, und nach dem Laden wäre etwas anders
+Fern/Ferngegend.cs	68	gilt	Die Routen je Ziel, einmal zusammengestellt. Beim Planen fragt jeder danach, deshalb muss das Blatt dafür nicht jedes Mal aufgeschlagen werden.
+Fern/Fernlauf.cs	10	gilt	Rechnet eine ferne Fahrt vom Fuß des Bergs bis alle wieder dort sind, mit denselben Regeln wie beim Spieler, nur auf dem Blatt. Alles, was sie braucht, bekommt sie am Anfang, deshalb dürfen mehrere nebeneinander laufen.
+Fern/Fernlauf.cs	23	gilt	Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.
+Fern/Fernlauf.cs	34	gilt	Was von selbst in ein, zwei Tagen vergeht, erfährt niemand
+Fern/Fernlauf.cs	42	gilt	Wann das Wetter passt und sie losgehen, null wenn nicht mehr (P98, ANNAHME in daten/fern.json).
+Fern/Fernlauf.cs	53	gilt	Hört auf, sobald die Uhr der Tour bis hierher gelaufen ist. Dann gibt es kein Ergebnis, sondern die laufende Tour in  .
+Fern/Fernlauf.cs	74	gilt	Die Tour, die noch läuft, wenn nur bis zu einem Tag gerechnet wurde.
+Fern/Fernlauf.cs	84	gilt	Bleibt offen, was mit ihm geschah (P308)? Weit weg nur, wenn er allein war oder seine ganze Seilschaft auf derselben Etappe starb, und wenn dort sonst niemand unterwegs ist. ANNAHME: Dieselbe Etappe heißt am selben Tag oder am selben Ort,
+Fern/Fernlauf.cs	102	gilt	Manche Route hört in der Karte ein paar Meter neben dem Gipfel auf. Wer sie ganz geklettert ist, war oben, nur nicht bei einer, die in der Wand endet. ANNAHME
+Fern/Fernlauf.cs	118	gilt	Andere Gipfel im selben Zug: der Weg führt über sie hinweg, meist hinauf, manchmal erst beim Abstieg. Im Verlauf steht nur das Ziel, deshalb zählt, wo er wirklich war
+Fern/Fernlauf.cs	147	aus	Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
+Fern/Fernlauf.cs	151	gilt	So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
+Fern/Fernregeln.cs	10	gilt	Darüber hinaus lernt man dabei nichts mehr, das gibt es nur bei der Höhe (P57).
+Fern/Fernregeln.cs	21	gilt	Nehmen sie Flaschen mit? Seit 1978 geht es an den meisten Achttausendern auch ohne, aber nur für Leute, die die Höhe dafür haben (EICHEN-C).
+Fern/Fernregeln.cs	56	gilt	So viele Stunden zählen fürs Lernen, wenn sie einen Teil des Tages an einer Stelle gescheitert sind. Wie schwer der Tag war, sagt immer der ganze.
+Fern/Fernregeln.cs	58	gilt	Ungeplantes Biwak und schwere Notlage auf einer Expedition, beides nur einmal. Wer sie geführt hat, lernt dabei führen.
+Fern/Fernregeln.cs	66	gilt	Was jeder auf einer Tour gelernt hat, genau aus dem, was wirklich geschehen ist. Zählt für die ferne Tour und für die des Spielers gleich, denn beide führen denselben Verlauf (P95).
+Fern/Fernthema.cs	11	gilt	Gibt es zu einem Ziel noch kein Blatt, antwortet wie bisher der Platzhalter.
+Fern/Fernthema.cs	31	gilt	Zu manchen neuen Karten fehlt in daten/wetter.json noch die Gegend. Ohne Wetter kann dort niemand rechnen.
+Fern/Fernthema.cs	35	gilt	Nur zum Nachschlagen: Eine Karte, an der sich nichts geändert hat, kommt dadurch nicht in den Spielstand.
+Fern/Fernthema.cs	71	gilt	Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.
+Fern/Fernthema.cs	78	gilt	Was die Rechnung von der Welt wissen muss, wird vorher gefragt, danach fragt sie nichts mehr. Dann rechnet jede Karte für sich
+Fern/Fernthema.cs	134	gilt	Ist an diesem Tag noch ein anderes Team aus der Welt an dem Berg? Dann bleibt niemand unbemerkt (P308).
+Fern/Fernthema.cs	150	gilt	Hat sie noch niemand geklettert, gehört sie ihnen. Kommt keiner von ihnen lebend herunter, erfährt es niemand. ANNAHME
+Fern/Fernthema.cs	158	aus	Das offene Blatt weiß noch nichts von dieser Route. Bliebe es liegen, ginge die Welt nach dem Laden anders weiter (RED3-C, A1)
+Fern/Fernthema.cs	161	gilt	Wie sie heißt, sagt dasselbe Namenssystem wie beim Spieler ( ). Ist jeder Name am Berg schon weg, bekommt er eine Nummer.
+Fern/FernthemaKarte.cs	30	gilt	Gewürfelt wird noch einmal mit demselben Würfel bis heute früh, was danach kam, gilt nicht mehr. Kommt dabei bis heute etwas anderes heraus, als die Welt schon weiß, bleibt das Team fern
+Fern/FernthemaKarte.cs	48	gilt	Haken auf eigenen Linien bleiben nur, wenn aus der Linie eine Route wurde. Dann kennt sie das Blatt
+Fern/FernthemaSeiten.cs	7	gilt	Was man an einem Berg von wo sieht, gerechnet aus dem Etappenblatt (FIX-9, Anfrage 43): In welcher Himmelsrichtung eine Route liegt, welche Bergseiten man von ihr sieht und wie gut man jede Seite im Schnitt von den bekannten Routen aus sieht (P223).
+Fern/FernthemaWissen.cs	5	gilt	Was jemand von den möglichen Linien weiß (P222): je Kletterer nur, auf welchen Routen er bei freier Sicht war und wie oft
+Fern/KarteiFern.cs	7	gilt	Niemand ist mehr da. Wer dazukommt, etwa ein Hochträger, bekommt eine Nummer weit über denen der Welt.
+Fern/KoerperregelnFern.cs	6	gilt	Dieselbe Rechnung wie Kosten(...), nur mit dem, was sich zu Mensch und Höhe nicht jede Stelle ändert, schon nachgeschlagen (WM-E).
+Fern/Liniensucher.cs	8	gilt	Sucht zu einer fertigen Karte alle möglichen neuen Linien (P222, P340, P345): auf jeden Berg, durch jede Wand, für Leute von mittel bis zum besten Können, frei und mit Haken, dazu kurze Linien, die in der Wand enden, und Verbindungen von Gipfel zu Gipfel.
+Fern/Liniensucher.cs	9	gilt	Gesucht wird mit dem Linienplaner des Spiels, nur dass hier jemand sucht, der den ganzen Berg kennt. Lieber zu viele als zu wenige: Was niemand geht, bleibt einfach liegen.
+Fern/Liniensucher.cs	13	gilt	ANNAHMEN: Fünf Stufen des Könnens frei, zwei mit Haken. Je Stufe und Wand bis zu drei Linien, je Berg und Stufe höchstens 8 (die für die Besten zuerst), kurze unter 100 m nur an kleinen Felsen, Verbindungen zu den zwei nächsten Gipfeln bis 3 km
+Fern/Liniensucher.cs	24	gilt	Jede Wand gehört auch zu dem Berg, dessen Gipfel ihrem oberen Rand am nächsten ist, selbst wenn dort noch niemand geklettert ist
+Fern/Liniensucher.cs	37	gilt	Gesucht wird nur in der Gegend zwischen Ausgangspunkt und Gipfel. Einmal um das halbe Massiv geht niemand auf einen Berg, und die Suche ist so zehnmal schneller
+Fern/Liniensucher.cs	90	gilt	Was man von einer Route oder Linie aus von jeder Linie weiß (P222): welcher Teil direkt daneben liegt und welchen man von fünf Punkten aus sieht. Von den Linien zählt eine Probe von höchstens 16 Feldern.
+Fern/Liniensucher.cs	92	gilt	Gesehen werden kann auch eine Route, die in Wirklichkeit erst ab 1963 geklettert wurde. In dieser Welt ist sie zuerst nur eine mögliche Linie wie jede andere (P6).
+Fern/MassivAusBlatt.cs	7	gilt	Eine Karte, die nur aus den Feldern eines Etappenblatts besteht (WM-E). Bilder, Wandnetze und Höhengitter hat sie nicht.
+Fern/SpielkernFern.cs	9	gilt	Ein kleiner Rechenkern, der statt einer Karte ein Etappenblatt hat (WM-E). Alle Regeln sind dieselben, nur Seiten, Texte und Dateien braucht er nicht.
+Fern/SpielkernFern.cs	26	gilt	Die schnelle Vorausschau, nur in einem Kern für ein Blatt.
+Fern/SpielkernFern.cs	45	gilt	Vor jeder fernen Tour: Nichts aus der vorigen darf nachwirken, sonst käme nach dem Laden etwas anderes heraus. Was am Berg wirklich bleibt, sind Haken, Fixseile und Spur (P345), die stehen im Zustand der Karte.
+Fern/SpielkernFern.cs	69	gilt	Wie bei fremden Teams, nur dass ferne Leute zur Welt gehören: Sie zahlen ihre Rettung selbst (P151), und wer gerettet oder zurückgelassen wurde, vergisst es nicht (P130, Anfrage 57).
+Fern/SpielkernFern.cs	71	gilt	Die Tour ist vorbei, ihre Leute sind hier nicht mehr zu Gast.
+Fern/SpielkernFern.cs	78	gilt	Schreibt eine Tour dieses Blattkerns so auf, dass sie auf der Karte weitergehen kann: dieselben Stellen, dieselbe Uhr, nur die Nummern der Karte. null, wenn gerade jemand in Not ist oder gesucht wird, dann rechnet lieber das Blatt zu Ende.
+Geld/Fahrtkasse.cs	10	gilt	Für wen er gedacht ist, 0 für das ganze Team. Ein Beitrag aus einem Vertrag gehört nur dem, der den Vertrag hat.
+Geld/Fahrtkasse.cs	22	gilt	Was jeder schon bezahlt hat, und welcher Teil davon bei einer Absage weg ist.
+Geld/Fahrtkasse.cs	24	gilt	Was jeder davon aus seinen Verträgen bezahlt hat.
+Geld/Fahrtkasse.cs	44	gilt	Nimmt aus dem Topf, zuerst was nur ihm gehört. Gibt, wie viel da war.
+Geld/Geberstand.cs	16	aus	Der Spieler hat noch nicht geantwortet.
+Geld/Geberstand.cs	35	gilt	Mit einer Geschichte, also mehr als nur der Name.
+Geld/Geberstand.cs	43	aus	Wer eine vergangene Tour vermarkten darf. Steht nur da, solange nicht jeder alles darf.
+Geld/Geberstand.cs	54	aus	Höchster Punkt und schwerste Stelle aus seinen Touren in dieser Welt, 0 solange es keine gibt.
+Geld/GeldAusruestung.cs	21	gilt	Bei einem Raub sind Geld und Ausrüstung weg (P76). Das Geld nimmt Thema 1. Was danach vom Berg zurückkommt, gehört ihm nicht mehr
+Geld/GeldAusruestung.cs	30	gilt	Nach seiner Zeit ist ein Teil mindestens angeschlagen.
+Geld/GeldAusruestung.cs	49	gilt	Was die Welt am Anfang schon im Schrank hat. ANNAHME: Jeder hat, was er für seine bisherigen Touren gebraucht hat, unterschiedlich alt, aber noch gut. Der Spieler fängt genauso an.
+Geld/GeldAusruestung.cs	83	gilt	Gekauft wird nur, was es wirklich gibt, und zwar zuhause, im Ort nahe am Berg oder auf Bestellung
+Geld/GeldAusruestung.cs	144	gilt	Steht die Route fest, gilt dieselbe Packliste wie am Berg (FIX-9). Eine Expedition packt anders, dort bleibt es bei den Grenzen aus P140
+Geld/GeldAusruestung.cs	161	gilt	Vor der Abreise kauft jeder nach denselben Regeln, was fehlt, kaputt oder zu alt ist (P139). Was einer für alle mitbringt, kauft nur der Leiter, und nur wenn es keiner hat.
+Geld/GeldAusruestung.cs	162	gilt	Ein besseres Modell gibt es, wenn es höchstens ein Viertel vom Ersparten kostet, sonst das billigste.
+Geld/GeldAusruestung.cs	218	gilt	Nach einer fernen Tour, bei der niemand Stück für Stück mitgezählt hat: An jedem Tag im Einsatz wird ein Teil mit seiner kleinen Chance schlechter.
+Geld/GeldAusruestung.cs	253	gilt	Zuerst gibt es Bilder von Seiten, die man von vielen bekannten Routen gut sieht, versteckte und abgelegene kommen zuletzt. Was es einmal gibt, gibt es immer.
+Geld/GeldAusruestung.cs	260	gilt	Jeder Berg zieht vier Plätze, und den vordersten bekommt die Seite, die man am besten sieht
+Geld/GeldBeruf.cs	40	gilt	Wer Expeditionen organisiert, hat einen gut bezahlten Beruf (P152). Reich ist jeder Zehnte
+Geld/GeldBeruf.cs	48	gilt	ANNAHME: Wer als Student in die Welt kommt, studiert auf Lehrer, sonst käme er nie zu einem Beruf. Ist er dafür schon zu alt, hat er noch ein Jahr
+Geld/GeldBeruf.cs	63	gilt	ANNAHME: Studenten arbeiten nebenbei elf Tage im Monat, sonst hätten sie gar kein Geld (P79: nebenher geht einfache Arbeit in Teilzeit)
+Geld/GeldBeruf.cs	70	aus	bis dahin Saisonarbeit (P159)
+Geld/GeldBeruf.cs	107	gilt	mit 15 gelernt, dafür kein Abitur (P300)
+Geld/GeldBeruf.cs	121	gilt	Im Staatskader und in Ländern mit festem Gehalt hat niemand einen eigenen Beruf (P159, P160).
+Geld/GeldBeruf.cs	124	gilt	In der Sowjetunion bis 1989 und in China plant der Staat, in Polen und der Tschechoslowakei zahlt er nur (P83).
+Geld/GeldBeruf.cs	183	gilt	Teilzeit gilt für zwölf Monate (P79)
+Geld/GeldBeruf.cs	185	gilt	wer sich selbst entscheidet, wartet nicht mehr auf die alte Stelle (RED3-C, B3)
+Geld/GeldBeruf.cs	241	gilt	Der Staat zahlt nicht mehr, ab jetzt zählt der eigene Beruf (P160).
+Geld/GeldEreignisse.cs	8	gilt	Zu welchem Rat er schon Nein gesagt hat, und wann er zuletzt wegen Geld oder Arbeit gefragt wurde. Nur für den Spieler.
+Geld/GeldEreignisse.cs	54	gilt	Einmal im Monat ein Blick aufs Konto: Reicht es ohne Stelle kein halbes Jahr mehr (P271), oder mit Familie kein ganzes (P270)?
+Geld/GeldEreignisse.cs	71	gilt	Mit 18 ist das Abitur da. Bis er sich entscheidet, zählt er als Student auf Lehramt, wie jeder Student ohne Fach.
+Geld/GeldFahrt.cs	56	gilt	Alles andere, etwa Hochträger und Sauerstoff, sagt Thema 5 mit SetzeKosten. Eine Tour kostet nur das Essen.
+Geld/GeldFahrt.cs	74	gilt	Was vom letzten Mal schon da ist, muss niemand neu kaufen (P245)
+Geld/GeldFahrt.cs	78	gilt	Wo es Tragtiere gibt, mietet jeder Leiter welche, mit Yaks spart man ein Drittel (P349)
+Geld/GeldFahrt.cs	97	gilt	So rechnet der Leiter (P149): Ohne Geldgeber wird geteilt. Sonst zahlen die Geber zuerst, dann alle bis zu ihren Selbstkosten, dann höchstens zwei Gäste, und den Rest teilen sich die Zahler.
+Geld/GeldFahrt.cs	114	gilt	Was jeder in die Kasse zahlt, ohne seine eigene Reise und Ausrüstung.
+Geld/GeldFahrt.cs	135	gilt	Für Training und normale Touren nimmt niemand Kredit auf (P220). ANNAHME: Jede Expedition ist ein großes Projekt
+Geld/GeldFahrt.cs	153	gilt	Das gilt für alle zwanzig, auch wo wie am Baltoro Kangri nur der Antrag noch läuft (RED3-K, R21).
+Geld/GeldFahrt.cs	256	gilt	Was man aus dem Expeditionstopf bezahlen darf (P142). Miete, Auto, Raten und Leben gehören nie dazu.
+Geld/GeldFuehren.cs	15	gilt	Was und wen er an diesem Tag führt. Es kommt fest aus der Welt, dem Menschen und dem Tag, deshalb sieht der Spieler unterwegs dieselbe Führung wie jeder, der später nachfragt.
+Geld/GeldFuehren.cs	49	gilt	Alle Ziele bis 250 km vom Wohnort, nach der Stufe ihres leichtesten Wegs von 1 bis 6. Es zählen nur Wege, die es schon vor 1963 gab, die kennt jeder.
+Geld/GeldGeber.cs	20	aus	Am ersten Tag kennen sich noch nicht alle Themen, deshalb schauen sich die Geldgeber erst am zweiten um
+Geld/GeldGeber.cs	79	gilt	ANNAHME: Eine große Felswand ist eine Route mit mindestens 600 Höhenmetern, die im Fels Stufe 5 oder mehr verlangt und dort schwerer ist als im Eis. Als sauberer Stil gilt, wer allein geht oder zu höchstens viert
+Geld/GeldGeber.cs	80	gilt	auf einen Berg ab 6.000 m, denn mit so wenigen baut niemand eine Belagerung auf.
+Geld/GeldGeber.cs	114	gilt	Talente fördert er als Menschen, jede Tour ist recht
+Geld/GeldGeber.cs	118	gilt	Ein Jahresbeitrag gilt für die Fahrten seines Jahres (P142). Für eine Fahrt im nächsten Jahr nimmt man den nächsten, wenn der Vertrag dann noch läuft (RED3-C, B4).
+Geld/GeldGeber.cs	149	gilt	ANNAHME: Förderer und Firmen schauen sich nur im Januar um, auch wenn ein Platz früher frei wird. Verträge enden immer am 31. Dezember.
+Geld/GeldGeber.cs	158	gilt	ANNAHME: Mehr als drei Jahresbudgets spart niemand an, länger plant ein Verein nicht voraus (P250)
+Geld/GeldGeber.cs	173	gilt	Der mit dem höchsten Ansehen sucht zuerst aus, denn jeder will ihn (P146). Erst die Firmen, dann weiß der Förderer, ob schon zwei ein Fixum zahlen
+Geld/GeldGeber.cs	255	gilt	Wie er das Geld aufteilt (P148): Talente alles als Fixum, Stars die Hälfte, alle anderen nur als Beitrag. Mit zwei Fixums von Firmen gibt es keins mehr dazu (P157). Das Ministerium zahlt nur Beitrag (P153).
+Geld/GeldGeber.cs	267	gilt	Was der alte Vertrag brachte, wenn er nur verlängert wird.
+Geld/GeldGeber.cs	341	gilt	ANNAHME: Ob jemand seine Firmentage macht, zählt nur beim Spieler mit, alle anderen machen sie
+Geld/GeldGeber.cs	379	gilt	nach schlechten Touren nur die Hälfte oder nichts (P278)
+Geld/GeldGeber.cs	406	gilt	Was übrig bleibt, geht zurück. Ein Jahresbeitrag gilt bis zum Jahresende auch für die nächste Tour (P142).
+Geld/GeldGeber.cs	415	gilt	ANNAHME: Kein guter Grund ist, wenn der Leiter absagt oder das Geld nicht reicht (P84)
+Geld/GeldHaushalt.cs	36	gilt	ANNAHME: Ein Kletterpaar hat zwei Konten, und jeder zahlt die Hälfte. Zusammen ist es dasselbe wie eine Haushaltskasse.
+Geld/GeldHaushalt.cs	58	gilt	Wie jemand gerade lebt. Mit Schulden immer sparsam. Von den anderen lebt sparsam, wem Klettern der Lebensinhalt ist, der Rest normal (P79).
+Geld/GeldHaushalt.cs	89	aus	Erst die Raten, solange Geld da ist, denn die Bank wartet nicht
+Geld/GeldHaushalt.cs	105	gilt	Für jede volle Woche am Stück, die in diesem Monat endet, ein Viertel, höchstens der ganze Betrag.
+Geld/GeldHaushalt.cs	171	aus	Was man gerade erst kauft, zählt noch nicht als Besitz, die Rate muss also in den Lohn-Teil passen
+Geld/GeldHaushalt.cs	244	gilt	Umweg über Land wie bei jeder Reise (P73)
+Geld/GeldHaushalt.cs	272	gilt	Konto und Schulden werden halbiert, das Eigene wird verkauft und der Erlös geteilt (P202). Ausrüstung und Expeditionsgeld behält jeder.
+Geld/GeldHaushalt.cs	315	gilt	alles im Verhältnis, das Land kürzt sich nur beim Leben heraus
+Geld/GeldHaushalt.cs	329	gilt	Zuerst das Auto, wenn Raten offen sind, dann eine Wohnstufe tiefer. Die kleine Wohnung verliert man nie
+Geld/GeldHaushalt.cs	352	gilt	Ins Zelt zieht nur der echte Aussteiger (P321)
+Geld/GeldJahresfrage.cs	3	gilt	Einmal im Jahr, am Geburtstag, fragt sich jeder, ob es mit Beruf und Wohnen noch passt (P228, P268, P271, P320, P343)
+Geld/GeldJahresfrage.cs	14	gilt	seine Figur sagt nur ihre Meinung
+Geld/GeldJahresfrage.cs	42	gilt	So viele Jahre hintereinander muss es reichen: ein Jahr beim Lebensinhalt, sonst zwei, dazu der Charakter, aber nie weniger als eins (P271).
+Geld/GeldJahresfrage.cs	62	gilt	Zurück in den Job, wenn das Geld kein halbes Jahr mehr reicht (P271)
+Geld/GeldJahresfrage.cs	99	aus	Die meisten Klettertage, solange das Leben bezahlt ist und er für seine Touren sparen kann (P268, P321).
+Geld/GeldKonto.cs	21	gilt	In diesem Land ändern sich Lohn und Preise, oder der Staat zahlt nicht mehr (P160)
+Geld/GeldKonto.cs	51	gilt	Wer jeden Monat weniger hat, wird irgendwann blank. Auf diesen Tag kommt eine Vormerkung, dann muss niemand nachsehen
+Geld/GeldKonto.cs	69	aus	Beginnt oder beendet die Zeit mit Schulden. Solange sie offen sind, lebt er sparsam.
+Geld/GeldKonto.cs	115	gilt	Der Monat des Spielers: Lohn und alle laufenden Kosten, jede einzeln (P145).
+Geld/GeldKredit.cs	26	gilt	Alle Raten zusammen dürfen höchstens ein Viertel vom Monatslohn sein. Was durch Besitz gedeckt ist, zählt nicht mit.
+Geld/GeldKredit.cs	68	gilt	Beim Spieler jede Rate einzeln. Reicht das Geld nicht, bleibt sie offen und wird zuerst nachgezahlt.
+Geld/GeldKredit.cs	88	gilt	So viel leiht die Bank für diese Wohnung: höchstens 80 % und was der Lohn trägt. Bei Paaren zählt, was beide verdienen.
+Geld/GeldKredit.cs	96	aus	ANNAHME: Im Staatsland gibt es nichts zu kaufen
+Geld/GeldMedien.cs	14	gilt	Stirbt er, endet der Vertrag, und von der Familie holt niemand etwas
+Geld/GeldMedien.cs	35	gilt	Der Verlag rechnet mit einem Erfolg am Ziel. Nach einem Flop zählt nur noch der Name
+Geld/GeldMedien.cs	100	aus	Eine Stufe schlechter. ANNAHME: Ein Neuling bleibt ein Neuling, ein Flop ist es deshalb noch nicht.
+Geld/GeldMedien.cs	108	gilt	Wer die Geschichte verkauft, gibt die Rechte der anderen her. Seine Figur macht das nur, wenn das Geld fehlt
+Geld/GeldMedien.cs	168	gilt	Drei Jahre um und nichts geliefert: Er zahlt alles zurück, danach gilt dasselbe wie nach einem Flop.
+Geld/GeldRechte.cs	11	gilt	Ist der Leiter tot, fragt niemand mehr danach
+Geld/GeldRechte.cs	29	aus	Gemerkt wird nur, solange jemand etwas nicht darf.
+Geld/GeldStiftung.cs	70	gilt	Ohne Route ist der Plan nicht fertig (P252), das gilt für jeden
+Geld/GeldStiftung.cs	81	gilt	Was sie dem Team zutraut: Sie kennt nur die Chronik, die Höhe und den leichtesten bekannten Weg.
+Geld/GeldStiftung.cs	82	gilt	ANNAHME: Wie hoch jemand vor seiner Zeit in dieser Welt schon war, steht nirgends. Es gilt ein Gipfel von 4.000 m, mit Ansehen ab 100 der Mont Blanc. Wie schwer er geklettert ist, sagt Thema 2, sonst eine Stufe unter seinem Können.
+Geld/GeldStiftung.cs	102	gilt	Am 31. Januar und 30. September verteilt jede Stiftung ihr halbes Budget. Reicht es selbst mit dem kleinsten Anteil nicht, geht es nach dem Ansehen des Leiters.
+Geld/GeldStiftung.cs	130	aus	Reicht es nach der Stiftung immer noch nicht, verkauft der Leiter die Geschichte.
+Geld/GeldStiftung.cs	132	aus	Reicht es dann immer noch nicht, sucht Thema 5 höchstens zwei Gäste, die mitzahlen (P149, P251).
+Geld/GeldUrlaub.cs	86	gilt	Hat er an diesem Tag schon wegen einer Freizeit frei, die vor dieser angemeldet war? Jeder Tag zählt nur einmal (RED3-C, B1).
+Geld/GeldUrlaub.cs	89	gilt	Verdient er an diesem Tag Lohn, den er nicht bekommt, wenn er fehlt? Bei Studenten zählt nur der Nebenjob.
+Geld/GeldUrlaub.cs	154	gilt	Freinehmen geht immer, niemand muss dafür kündigen (P218). Die Frage ist nur, was es kostet.
+Geld/GeldUrlaub.cs	206	gilt	Er hat diese Zeit nicht mehr frei, lag darin aber krank. Der Lohn für diese Tage geht jetzt ab, außer sie gehören noch zu einer anderen Freizeit.
+Geld/Geldregeln.cs	15	gilt	Niemand wartet morgens auf ihn.
+Geld/Geldregeln.cs	154	gilt	So viele Tage gibt es in diesem Monat höchstens zu führen.
+Geld/Geldregeln.cs	216	gilt	Gibt es dort Ski- oder Waldarbeit (P158)? ANNAHME: In einer Stadt gibt es sie, wenn eine Bergregion mit solcher Arbeit höchstens 60 km weg ist.
+Geld/Geldregeln.cs	252	gilt	jeder Zweite (P159)
+Geld/Geldregeln.cs	264	gilt	So alt ist ein gewürfelter Kletterer mindestens, wenn er diesen Beruf schon hat, sonst studiert oder lernt er noch (P159).
+Geld/GeldregelnAusruestung.cs	20	gilt	Diese Teile bringt einer für alle mit (P139). Alles andere braucht jeder selbst.
+Geld/GeldregelnAusruestung.cs	66	gilt	Die Hälfte vom Kaufpreis, und nur, wenn es gut und nicht zu alt ist.
+Geld/GeldregelnAusruestung.cs	71	gilt	Was man für eine Linie braucht, wenn man nur ihre schwersten Stellen kennt.
+Geld/GeldregelnGeber.cs	5	gilt	Ein Geldgeber aus daten/geld.json mit allem, was sich nie ändert.
+Geld/GeldregelnGeber.cs	76	gilt	Wie gut ein Buch oder Film ankommt, weiß vorher niemand (P143).
+Geld/GeldregelnHaushalt.cs	47	gilt	So viel Platz braucht man mit Kindern mindestens: mit einem oder zwei die große Wohnung, ab drei ein Haus.
+Geld/GeldregelnHaushalt.cs	73	gilt	Welchen Teil vom Kreditrahmen er sich für ein großes Projekt oder seinen Lebenstraum traut (P220). Für Training und normale Touren nimmt niemand einen Kredit.
+Geld/GeldregelnHaushalt.cs	96	gilt	Für jede vollen 15 Prozentpunkte, die fehlen, eine Stufe. Jede kostet im halben Jahr 5 Sympathie.
+Geld/GeldregelnHaushalt.cs	102	gilt	Was der Umzug der Sachen kostet. Über See immer der Höchstbetrag.
+Geld/Geldstand.cs	9	aus	Bis dahin arbeitet er wirklich nicht. Bei Lehrern geht das bis nach den nächsten Sommerferien.
+Geld/Geldstand.cs	11	gilt	Der erste Schultag, der ihm fehlt, nur bei Lehrern.
+Geld/Geldstand.cs	13	gilt	0, wenn sie zu keiner Fahrt gehört.
+Geld/Geldstand.cs	18	gilt	Er wurde gerettet oder hat jemandem geholfen, zu spät kommen ist dann kein Ärger (P79).
+Geld/Geldstand.cs	22	aus	In dieser Zeit lag er krank, und der Lohn dafür ging noch nicht ab, weil er ohnehin frei hatte. Gibt er die Tage zurück, wird das nachgeholt (RED3-C, B2).
+Geld/Geldstand.cs	46	gilt	Alles, was das Thema Geld über einen Menschen weiß. Im Spielstand steht nur, was vom Üblichen abweicht.
+Geld/Geldstand.cs	50	gilt	Kontostand am Tag  . Bei anderen kommt seitdem jeden Monat   dazu (P145), beim Spieler steht hier jede Buchung sofort.
+Geld/Geldstand.cs	59	aus	Bis dahin arbeitet er noch nicht wieder, etwa nach einem Umzug ins Ausland.
+Geld/Geldstand.cs	64	aus	Er wäre am liebsten Bergführer, darf aber noch nicht.
+Geld/Geldstand.cs	69	aus	Bis dahin setzt er im Studium aus.
+Geld/Geldstand.cs	82	gilt	Nur beim Spieler: schon geführte Tage in diesem Monat.
+Geld/GeldstandAusruestung.cs	14	gilt	Gebraucht gekauft, gilt wie zu alt (P141).
+Geld/GeldstandHaushalt.cs	44	aus	Nur beim Spieler: wann er unterwegs war, solange es für Food and Lifestyle noch zählt.
+Geld/Geldtexte.cs	3	gilt	Die Texte des Themas für die Seiten. Zu jeder Kennung gibt es einen in spiel/texte/karriere_geld.en.json und .de.json, eine Prüfung achtet darauf.
+Geld/Geldthema.cs	8	gilt	Regeln und Preise sind für alle gleich (P145). Beim Spieler steht jede Buchung einzeln da, bei den anderen eine feste Summe im Monat, und gerechnet wird erst, wenn jemand fragt.
+Geruest/Bestand.cs	8	gilt	Klettert nicht mehr oder nie, stellt aber Expeditionen auf die Beine (P209).
+Geruest/Bestand.cs	16	gilt	Eine Legende von früher. Sie zieht nicht mehr selbst los, berät und nimmt Schützlinge.
+Geruest/Bestand.cs	36	gilt	Der gemeinsame Bestand an Leuten, aufgebaut auf der   des Kerns. Wer stirbt, bleibt mit seinem Namen stehen, zählt aber nicht mehr zu den Lebenden.
+Geruest/Bestand.cs	37	gilt	In der Kartei können auch andere stehen, etwa Hobbyleute für eine einzige Tour. Zur Welt gehört nur, wer hier aufgenommen ist.
+Geruest/Bestand.cs	54	gilt	Alle, auch die Toten, nach ihrer Nummer. Nur für Seiten, die jemanden suchen.
+Geruest/Bestand.cs	82	gilt	Neue haben immer die höchste Nummer. Nur wer schon lange in der Kartei steht, kommt dazwischen
+Geruest/Bestand.cs	88	gilt	Nur für Thema 2, alle anderen rufen  . Gibt nein, wenn er schon tot ist.
+Geruest/Fahrten.cs	14	gilt	So wollen sie klettern, wenn es nicht wie üblich sein soll (Anfrage 67): frei heißt ohne sich an Haken hochzuziehen, ohne Seil geht nur allein.
+Geruest/Fahrten.cs	32	gilt	Die Route ist vorher niemand gegangen.
+Geruest/Fahrten.cs	39	gilt	Eine geplante oder laufende Fahrt. Ändern lässt sie sich nur über  .
+Geruest/Fahrten.cs	54	aus	Der letzte Tag des Rückmarschs, bis dahin nur geschätzt.
+Geruest/Fahrten.cs	62	gilt	Wer am Berg ausgestiegen und dort geblieben ist. Er steht noch bei den Leuten, ist aber nicht mehr mit ihnen unterwegs.
+Geruest/Fahrten.cs	74	gilt	Das Fahrtenbuch: wer wann wohin unterwegs ist (P145). Niemand ist auf zwei Fahrten gleichzeitig. Das Gerüst führt jede Fahrt durch ihre Abschnitte und meldet jeden,
+Geruest/Fahrten.cs	93	aus	Die nächste, die noch nicht begonnen hat.
+Geruest/Fahrten.cs	98	gilt	Ist diese Person von diesem bis zu jenem Tag auf keiner anderen Fahrt? Am Tag der Rückkehr darf sie schon wieder los.
+Geruest/Fahrten.cs	148	aus	Ein anderes Ziel oder eine andere Route, solange man noch nicht am Berg ist (P224). Die Tage bleiben, wer mehr braucht, verschiebt danach.
+Geruest/Fragen.cs	7	gilt	Wer fragt, 0 bei niemand Bestimmtem.
+Geruest/Fragen.cs	10	gilt	Was gilt, wenn die Frist vorbeigeht.
+Geruest/Fragen.cs	35	aus	Fragt den Spieler. Das Spiel hält noch heute an. Solange es keine Seite dafür gibt, gilt sofort der Vorschlag.
+Geruest/Fragen.cs	36	aus	Eine Einladung hält nur an, wenn der Spieler das nicht abgeschaltet hat (P77). Am letzten Tag hält das Spiel immer an.
+Geruest/Fragen.cs	52	gilt	Die Antwort des Spielers. Gibt nein, wenn die Frage nicht mehr offen ist.
+Geruest/Fragen.cs	62	gilt	Die Frage hat sich erledigt, etwa weil der andere sich verletzt hat. Niemand bekommt eine Antwort.
+Geruest/Fragen.cs	85	gilt	diese Frage stellt niemand mehr
+Geruest/Kalender.cs	12	gilt	der ersten Sache, mit einer zweiten zählt jede halb.
+Geruest/Kalender.cs	20	gilt	Ein Termin des Spielers. An seinem Morgen hält das Spiel immer an.
+Geruest/Kalender.cs	23	gilt	Warum das Spiel beim Vorspulen anhält (P77). Termine, Fragen, der Berg und der eigene Tod halten immer, den Rest darf man abschalten.
+Geruest/Kalender.cs	26	gilt	Um wen es geht, 0 bei niemand Bestimmtem.
+Geruest/Kalender.cs	64	gilt	Belegt einen einzelnen Tag anders. Ohne Angabe gilt wieder der Wochenplan.
+Geruest/Kalender.cs	100	gilt	Bietet eine neue Version etwas nicht mehr an, bleibt der Tag leer, bis der Spieler ihn neu belegt
+Geruest/Karriereregeln.cs	11	gilt	Was fertig geladen und für alle Themen gleich ist: Länder, Berufe, Berge, Jahreszeiten und die vorgefertigten Figuren. Einmal gelesen, danach nur nachgeschlagen.
+Geruest/Karriereregeln.cs	20	gilt	Wer einen freien Tag auf zwei Sachen aufteilt, bekommt von jeder so viel.
+Geruest/Karrierewelt.cs	49	aus	Alle Themen in der Reihenfolge, in der sie anfangen und Meldungen hören. Leute zuerst, denn ohne sie gibt es nichts anzuhängen.
+Geruest/Karrierewelt.cs	82	gilt	Zuerst das Gerüst, damit ein Toter auf keiner Fahrt mehr steht, wenn die Themen davon hören
+Geruest/Karrierewelt.cs	111	gilt	beim Bauen der Welt kommt jeder gleich noch dran
+Geruest/Karrierewelt.cs	116	gilt	Jemand anderes spielt weiter. Er kommt erst jetzt in die Welt, damit ihn alle Themen von Anfang an als Spieler sehen und ihm niemand ein Leben auswürfelt (P198).
+Geruest/Karrierewelt.cs	127	gilt	Spult vor, bis etwas passiert, höchstens so viele Tage.
+Geruest/Karrierewelt.cs	130	gilt	Spult bis zum Morgen dieses Tages vor. Hält vorher an, wenn es einen Grund gibt. Es wird kein Tag übersprungen.
+Geruest/Karrierewelt.cs	171	aus	Hält das Spiel an diesem Morgen an, wenn der Spieler das nicht abgeschaltet hat (P77). In einer Welt ohne Spieler passiert nichts.
+Geruest/Karrierewelt.cs	195	aus	Baut die Welt aus einem Spielstand. Die Kartei des Kerns muss schon geladen sein. Kennt der Stand ein Thema noch nicht, fängt es für die laufende Welt neu an.
+Geruest/Meldungen.cs	3	gilt	Etwas ist passiert. Jede Art ist ein eigener kleiner Typ, sie stehen im Anschluss des Themas, das sie meldet.
+Geruest/Meldungen.cs	17	gilt	Der 1. Januar. Nur für das, was wirklich am Kalender hängt: Urlaub, neue Ausrüstung, Vereinsgeld, Kader, Rückgang beim Ansehen (P343).
+Geruest/Meldungen.cs	25	gilt	Alle sind wieder zuhause. Danach gibt es die Fahrt nicht mehr.
+Geruest/Meldungen.cs	36	gilt	Der eine Weg, auf dem ein Thema sagt, was passiert ist. Wer meldet, wartet nicht auf die anderen: Zugestellt wird, wenn der laufende Schritt fertig ist, immer in der
+Geruest/Meldungen.cs	37	gilt	Reihenfolge, in der gemeldet wurde. Gespeichert wird nichts, denn zwischen zwei Klicks ist nie eine Meldung unterwegs.
+Geruest/Messung.cs	5	aus	Misst, welches Thema wie viel Zeit braucht. Ausgeschaltet kostet es nichts, im Spiel ist es immer aus.
+Geruest/SpielkernKarriere.cs	27	aus	Beginnt eine Karriere am 1. Januar 1963, in einem eigenen Spielstand ( ). Solange eine einzelne Tour läuft, geht es nicht, denn ein Spielstand ist entweder eine Tour oder eine Karriere.
+Geruest/SpielkernKarriere.cs	38	gilt	Eine Tour in der Karriere räumt am Ende ihre Leute aus der Kartei, so wie jede. Wer zur Welt gehört, bleibt.
+Geruest/Thema.cs	12	gilt	Name im Spielstand und vor jeder eigenen Vormerkung, zum Beispiel geld. Ändert sich nie.
+Geruest/Thema.cs	15	gilt	Die Version des eigenen Teils im Spielstand. 0 heißt Platzhalter, sein Teil wird nie übernommen, sobald es ein echtes Thema gibt.
+Geruest/Thema.cs	22	gilt	Der eigene Würfel. Nur benutzen, wenn wirklich etwas passiert, nie beim Beantworten einer Frage. Dafür gibt es  .
+Geruest/Thema.cs	32	aus	Einmal beim Bauen der Welt, auch nach dem Laden: eigene Angaben anlegen, sagen was man hören will und was an eigenen Vormerkungen zu tun ist. Hier noch nichts rechnen.
+Geruest/Thema.cs	39	gilt	Nach dem Tod oder dem Aufhören spielt ab jetzt jemand anderes weiter (P22, P199). Was nur dem alten Spieler gehörte, kommt weg, und für den neuen fängt an, was sonst beim Start für den Spieler anfängt.
+Geruest/Thema.cs	42	gilt	Er war schon in der Welt und hat darin gelebt wie jeder andere. Sonst ist er eben erst dazugekommen, dann lief   schon mit ihm als Spieler.
+Geruest/Thema.cs	44	aus	Ein alter Spielstand kennt dieses Thema noch nicht. Ohne eigenen Weg fängt es für die laufende Welt so an wie bei einem neuen Spiel.
+Geruest/Thema.cs	49	gilt	Was außer den Angaben je Person noch in den Spielstand gehört. Nur, was später jemand liest.
+Geruest/Thema.cs	65	gilt	Eigene Werte je Person. Sie stehen von selbst im Spielstand, niemand sonst sieht sie.
+Geruest/Thema.cs	74	gilt	Eine feste Zahl von 0 bis unter 1. Dieselbe Frage gibt in dieser Welt immer dieselbe Zahl, egal wer wann fragt.
+Geruest/Thema.cs	81	gilt	---- Nur für das Gerüst -------------------------------------------------------------------------------------------------
+Geruest/Thema.cs	145	gilt	Braucht man die Angaben einer Person nicht mehr, etwa nach ihrem Tod, spart das Platz im Spielstand.
+Geruest/Thema.cs	150	gilt	Immer nach der Nummer, sonst wäre derselbe Stand nicht dieselbe Datei
+Geruest/Themenwahl.cs	5	gilt	Welche Themen in einer Welt stecken. Im Spiel immer alle echten. In Prüfungen darf nur das eigene echt sein, dann stören die Fehler der anderen nicht.
+Geruest/Themenwahl.cs	8	gilt	Leute zuerst, danach wer nur Angaben an sie hängt, zuletzt wer damit etwas unternimmt
+Geruest/Themenwahl.cs	34	gilt	Nur diese Themen sind echt, zum Beispiel "geld".
+Geruest/Themenwahl.cs	40	gilt	Legt ein weiteres Thema dazu, in Prüfungen etwa eines, das nur mitschreibt.
+Geruest/Vormerkliste.cs	7	aus	Die Nummer der Person oder 0. Ist sie bis dahin gestorben, fällt die Vormerkung weg, außer   ist ja.
+Geruest/Vormerkliste.cs	13	gilt	Die Vormerkliste: Jeder legt etwas auf einen Tag, und ein Tag kostet nur, was an ihm fällig ist. Am selben Tag gilt die Reihenfolge, in der vorgemerkt wurde.
+Geruest/Vormerkliste.cs	23	gilt	So viel darf an einem einzigen Tag fällig sein. Mehr heißt, dass sich etwas selbst immer wieder auf heute legt.
+Geruest/Vormerkliste.cs	66	gilt	Nimmt alles dieser Art heraus, mit einer Person nur, was für sie vorgemerkt ist.
+Geruest/Vormerkliste.cs	71	gilt	Alles für eine Person, das Nächste zuerst. Sucht durch die ganze Liste, deshalb nur für Seiten und Prüfungen.
+Geruest/Vormerkliste.cs	107	gilt	Je Art eine Liste, so steht ihr Name nur einmal da. Vorgemerktes für Tote fällt gleich weg, es käme doch nie dran
+Geruest/Vormerkliste.cs	127	gilt	ein Thema braucht diese Art nicht mehr
+Leute/Angaben.cs	15	gilt	Tag, seit dem er an seinem Ort wohnt, 0 heißt seit immer.
+Leute/Angaben.cs	17	gilt	Tag, an dem ein Leiter sie zuletzt nicht mitnehmen wollte, 0 nie (P274).
+Leute/Angaben.cs	41	gilt	Wie weit jemand in jeder Fähigkeit schon zum nächsten Wert ist, und seine Form.
+Leute/Kindheit/Jugend.cs	19	gilt	Was in einem Jahr an Stunden zusammenkommt: für jede Fähigkeit die Stunden und wie schwer es war.
+Leute/Kindheit/Jugend.cs	46	gilt	Bis 14 bringt jede Stunde die Hälfte, und was für dieses Talent bis 18 zu gut ist, lernt man nur noch zu einem Zehntel.
+Leute/Kindheit/Kinderregie.cs	8	gilt	Hält eine feste Tour auf ihrer Geschichte (P188): Der Weg bleibt der geplante, das Wetter ist, wie es sein soll, und niemand stirbt oder verletzt sich schwer. Alles andere rechnen die normalen Regeln.
+Leute/Kindheit/Kinderregie.cs	14	gilt	Man entscheidet wie später, die Regie hilft nur, wenn es gar nicht weitergeht.
+Leute/Kindheit/Kindertouren.cs	14	gilt	Nur die nächsten leichten Felsen bei diesem Ort, ein kurzes Stück zum Üben.
+Leute/Kindheit/Kindertouren.cs	15	gilt	Eigenname fürs Schild oben, leer gilt der Name des Bergs der Route.
+Leute/Kindheit/Kindertouren.cs	66	gilt	So schwer sind die Felsen zum Üben höchstens, und so hoch klettert man dort.
+Leute/Kindheit/Kindheit.cs	10	gilt	Kennungen, drei bis sechs vom Charakter und höchstens zwei vom Körper.
+Leute/Kindheit/Kindheit.cs	16	gilt	Mindestens eine. Bei nur einer geht es einfach weiter.
+Leute/Kindheit/Kindheit.cs	26	gilt	Kindheit und Jugend, das Tutorial (WM1.5: P35, P186, P188). Eine durchgehende Geschichte von 1949 bis zum 1. Januar 1963, mit festen Touren und immer mehr eigenen Entscheidungen. Hier ist nur
+Leute/Kindheit/Kindheit.cs	27	aus	der Kern: Szene, Frage, Folge. Die Welt gibt es noch nicht, bis Ende 1962 läuft sie nach der echten Geschichte. Ist man 18, übernimmt   alles in die neue Welt.
+Leute/Kindheit/Kindheit.cs	38	gilt	Die eigene Figur, der beste Freund und der erste Mentor stehen in der Kartei. Freund 0 heißt, er lebt nicht mehr.
+Leute/Kindheit/Kindheit.cs	93	gilt	Dieselben Regeln wie für jeden neuen Kletterer, nur ein Junge und noch ohne Können
+Leute/Kindheit/Kindheit.cs	107	gilt	Gleich alt, gleicher Schwerpunkt, und sein Charakter passt: kein Paar, das sich streitet, und wenn es geht, eine Eigenschaft, die zusammenschweißt.
+Leute/Kindheit/Kindheit.cs	178	gilt	Der Freund übt immer mindestens so viel wie in der Spalte Normal. Wer mehr mit ihm unternimmt, macht ihn noch besser
+Leute/Kindheit/KindheitSzenen.cs	9	gilt	Was man bei jeder Antwort ein bisschen übt, null für nichts.
+Leute/Kindheit/KindheitSzenen.cs	71	gilt	Wohin es geht, in der gewählten Sprache, für jede Region fest (P188). Mit 9 ist es der nächste Klettergarten, mit 14 sucht man selbst aus.
+Leute/Kindheit/KindheitTouren.cs	14	gilt	Welche feste Tour zu dieser Szene gehört. Leer, wenn es nur eine Szene ist.
+Leute/Kindheit/KindheitTouren.cs	39	gilt	Zum zweiten Mentor kommt der Freund nur mit, wenn er gut genug ist, und auf die große Tour nur, wenn er die Prüfung geschafft hat (P188).
+Leute/Kindheit/KindheitTouren.cs	65	gilt	Den Opa gibt es nur auf den Touren der Kindheit, in die Welt kommt er nicht mit. Er ist immer derselbe, sein Gesicht und sein Name hängen an der eigenen Figur.
+Leute/Kindheit/KindheitTouren.cs	74	gilt	Hat man sie wirklich gemacht? Sonst gilt sie wie bisher als gemacht.
+Leute/Kindheit/Lehrplan.cs	90	gilt	Der erste hohe Berg mit Mentor und Freund: wo man schläft, Kopfweh, warten oder weiter, und dass nur Absteigen hilft.
+Leute/Kindheit/Lehrtour.cs	12	gilt	Eine feste Tour der Kindheit, während sie läuft (WM-KIND). Die Tour selbst rechnet wie jede andere, hier steht nur, wann sie anhält, was man dann macht und was der Mentor dazu sagt.
+Leute/Kindheit/Lehrtour.cs	21	aus	Diese Felder gibt es nicht mehr, dort ist der Fels weggebrochen. Eine neue Linie darf nicht darüber.
+Leute/Kindheit/Lehrtour.cs	30	gilt	Leute, die es nur für diese Tour gibt, zum Beispiel der Opa.
+Leute/Kindheit/Lehrtour.cs	60	gilt	Sind sie von selbst umgekehrt, gibt es alles, was weiter oben kommt, heute nicht mehr. Den Gipfeltext gibt es auch auf geführten Touren nur, wenn sie oben waren (EICHEN-F).
+Leute/Kindheit/Lehrtour.cs	68	gilt	spätestens auf dem letzten Stück Eis, danach kommt nur noch Fels
+Leute/Kindheit/Lehrtour.cs	90	gilt	Ein Versuch an der schwersten Stelle, gewürfelt wie immer. Ja, wenn es damit entschieden ist: Er kommt hinüber, er tut sich weh, oder es war der letzte Versuch.
+Leute/Kindheit/Lehrtour.cs	130	aus	Kann man es selbst noch nicht gut genug, führt einem der Mentor die Hand
+Leute/Kindheit/Lektion.cs	26	aus	Das war es noch nicht: Der Mentor sagt etwas dazu, und man wählt noch einmal. Der Knopf ist dann weg.
+Leute/Kindheit/Lektion.cs	31	gilt	Wer etwas dazu sagt: opa, mentor, freund, zweiter oder niemand.
+Leute/Kindheit/Lektion.cs	37	gilt	Kommt bis zu diesem Anteil kein Fels, ist sie trotzdem dran.
+Leute/Kindheit/SpielkernKindheit.cs	15	gilt	Fängt mit vier Jahren an, in einem eigenen Spielstand wie jede Karriere.
+Leute/Lernregeln.cs	97	gilt	null heißt immer passend schwer, wie beim Training.
+Leute/Lernregeln.cs	98	gilt	Höher geht es nicht, durch Talent oder weil man dort nicht mehr lernt.
+Leute/Lernregeln.cs	114	gilt	Bis zu diesem Wert lernt man das zuhause, 0 heißt gar nicht. Eis gibt es daheim nur im Winter (P56).
+Leute/LeuteAlltag.cs	35	gilt	Nur beim Spieler: Tage mit Arbeit und mit Training in diesem Monat.
+Leute/LeuteAlltag.cs	44	gilt	Verletzungen stehen dort in Worten, nie in Prozent. Wo nichts war, steht auch nichts.
+Leute/LeuteAlltag.cs	81	gilt	Der Kopf ohne die Trauer. Beim Spieler zählt jeder Tag so, wie er ihn verbracht hat, bei allen anderen die Woche mit fünf Arbeits- oder Trainingstagen.
+Leute/LeuteBekannte.cs	112	gilt	Einer je Jahr seit dem 18. Geburtstag, höchstens 15.
+Leute/LeuteBekannte.cs	115	gilt	Halb aus der Gegend, viele von Touren bis 2.000 km weit weg und jeder Zehnte aus der ganzen Welt. null, wenn sich gerade niemand findet.
+Leute/LeuteBekannte.cs	142	gilt	Jeder Neue ab 1963 bekommt Partner, Truppe und Bekannte nach denselben Regeln, nur aus denen, die es schon gibt.
+Leute/LeuteBekannte.cs	156	gilt	Von weiter weg schaut er sich nur ein paar an, nie die ganze Welt
+Leute/LeuteExpeditionen.cs	30	gilt	Die genannten Leute aller Fahrten stehen fest, die holt sich niemand anderes ins Team
+Leute/LeuteExpeditionen.cs	64	gilt	Bekannt ist nur der Monat, in dem sie am Berg ankommen. ANNAHME: in den ersten drei Wochen
+Leute/LeuteExpeditionen.cs	69	gilt	ANNAHME: Wer nur erkundet, bleibt halb so lang
+Leute/LeuteFrauen.cs	5	gilt	Wer Frauen mitnimmt, was Feministen tun, und wann eine Expedition nur mit Frauen entsteht (P274). Beim Können gilt für alle dasselbe.
+Leute/LeuteFrauen.cs	25	gilt	Fehlt nur ein Punkt, bietet er ihr einen Platz im Basislager an. Auf kleinen Touren gibt es keins
+Leute/LeuteFrauen.cs	29	gilt	Nur aus dem Charakter, ohne dass er sie kennt.
+Leute/LeuteGesundheit.cs	6	gilt	Verletzt, krank, wieder gesund, und was für immer bleibt (P54, P65, P121, P210). Am Berg führt das der Körper des Kletterers, hier geht es zuhause weiter: Was heilt, wird jeden Tag
+Leute/LeuteGesundheit.cs	30	gilt	Losgehen darf man jederzeit, wenn man es riskieren will (P121). Nur aus dem Krankenhaus kommt man nicht heraus. Das gilt für den Spieler, die anderen warten.
+Leute/LeuteGesundheit.cs	94	gilt	ANNAHME: Zuhause geht jeder so lange ins Krankenhaus, wie es nötig ist.
+Leute/LeuteGesundheit.cs	125	gilt	Wer jung und gesund ist, bei dem zählt nur die Form
+Leute/LeuteGesundheit.cs	176	gilt	Ein Notfall, an dem niemand sofort stirbt: zehn Tage Krankenhaus und ein halbes Jahr Pause.
+Leute/LeuteGesundheit.cs	195	gilt	Zuhause erholt sich der Kopf jeden Tag ein Stück, aber nie über das hinaus, was die Trauer zulässt.
+Leute/LeuteKinder.cs	9	gilt	Ein Kind des Spielers. Talent und Charakter stehen von Geburt an fest, nur sieht man sie nicht. Bei den anderen reicht ein Wurf mit 18.
+Leute/LeuteKinder.cs	60	gilt	So viel bringt jede gemeinsame Stufe dafür, dass es mit 18 selbst klettert.
+Leute/LeuteKinder.cs	69	gilt	ANNAHME: Ein ängstliches Kind will nie, sonst hat es in jedem Monat einen eigenen Kopf, je weniger ihm das Klettern liegt, desto öfter keine Lust.
+Leute/LeuteKinder.cs	75	gilt	Drei Namen aus der Liste der Eltern, die zu Jahr und Geschlecht passen. Fest gewürfelt, damit es immer dieselben sind.
+Leute/LeuteKinder.cs	106	gilt	Mit niedrigem Talent klettert es höchstens als Hobby und wird keine feste Figur
+Leute/LeuteKindheit.cs	68	gilt	Eine Linie, die noch niemand gegangen ist: mit dem zweiten Mentor so schwer wie das, was man kann, einzelne Stellen einen Punkt darüber, mit dem ersten leicht und an einem kaum bekannten Berg. Beide bleiben möglichst in der eigenen Gegend.
+Leute/LeuteKindheit.cs	93	gilt	Gibt es in der Gegend keine solche Linie oder kein Blatt dafür, bleibt es bei einer schönen Idee
+Leute/LeuteLernen.cs	39	gilt	Höher kommt er mit seinem Talent nicht (P55). Ein Elite-Allrounder darf nur vier Neunen haben.
+Leute/LeuteLernen.cs	85	gilt	Im Klettergarten geht es auch über das hinaus, was man zuhause lernt (P56). ANNAHME: Ein Tag bringt dort so viele Punkte wie ein Trainingstag. Eis gibt es nur im Winter.
+Leute/LeuteLernen.cs	139	gilt	Mehrere Trainingstage zählen zusammen, höchstens einen Monat voraus.
+Leute/LeuteLernen.cs	180	gilt	So viele merkt er sich, zuerst vergisst er die, die er nur einmal gegangen ist.
+Leute/LeuteStart.cs	9	aus	Nur wahr, solange eine neue Welt gebaut wird.
+Leute/LeuteStart.cs	183	gilt	Mit der Sowjetunion ist 1990 Schluss, Russland hat danach immer einen freien
+Leute/LeuteStart.cs	201	gilt	Bruder, Schwester, Zwilling oder Cousin. Ein Paar sind zwei von hundert, deshalb würfelt man es nur bei jedem zweiten.
+Leute/LeuteStart.cs	244	gilt	Zwei verschiedene Touren im Jahr, höchstens dreißig. Jede dritte liegt eine Stufe unter seinem Können, höchstens auf 7, die anderen zwei darunter, höchstens auf 6
+Leute/LeuteUmzug.cs	19	gilt	Liegt der Ort im Land seiner Herkunft, gilt das. Manche Bergregion gehört zu mehreren Ländern.
+Leute/Leuteregeln.cs	7	gilt	Alle Zahlen für das Thema Leute, einmal aus daten/ gelesen (leute.json und was dazugehört). Danach wird nur noch nachgeschlagen.
+Leute/Leuteregeln.cs	11	gilt	Dieselben Daten geben immer dieselben Regeln, auch für mehrere Welten.
+Leute/Leuteregeln.cs	122	gilt	Altersgruppe und Alter. Am Anfang ist über die Hälfte 27 oder älter, Neue sind höchstens 26.
+Leute/Leuteregeln.cs	131	gilt	So viele Punkte hat jemand ab 24. Jünger gilt dieselbe Tabelle wie beim neuen Kletterer.
+Leute/Leuteregeln.cs	151	gilt	Der Ostblock bleibt bis 1989 unter sich, China kennt nur eigene Leute (P83).
+Leute/Leutethema.cs	7	gilt	Niemand wird ständig durchgegangen. Jeder hat seine eigenen Anlässe: den Geburtstag, eine Fahrt, eine Verletzung (P343).
+Leute/Leutethema.cs	117	gilt	Wessen Kind er war, bleibt stehen, denn danach fragt noch die Geschichte. Alles andere braucht niemand mehr
+Leute/Wuerfler.cs	59	gilt	ein Elite-Allrounder hat höchstens vier Neunen
+Planung/Denkstand.cs	15	aus	Etwas in seinem Plan. Solange   0 ist, weiß noch niemand davon.
+Planung/Denkstand.cs	42	gilt	Wen er bei der nächsten Tour zuerst fragt, 0 für niemand Bestimmtes.
+Planung/Denkstand.cs	45	gilt	Kennungen von Bergen und Routen stehen im Spielstand nur einmal, hier nur ihre Nummer
+Planung/PlanungArt.cs	14	gilt	Passt ein Ziel zu seiner Art? 0 heißt fremd, 1 ganz seins. Eine große Wand in großer Höhe ist beides, liegt ihm nur eins davon, gefällt sie ihm halb so gut. Ob er es kann, steht woanders.
+Planung/PlanungArt.cs	22	gilt	Die eine Abfrage, die überall gilt, wo sich jemand ein Ziel aussucht oder auf eine Einladung antwortet (P350)
+Planung/PlanungArt.cs	25	gilt	Beim Spieler zählt neben dem Talent auch, was er schon gemacht hat. Verboten wird ihm nichts, danach richten sich nur die Vorschläge seiner Figur. Hochträger sind beruflich dort, für sie passt alles.
+Planung/PlanungArt.cs	31	gilt	0 fremd, 1 seins, dazwischen halb. Sein Lebenstraum geht vor, an diesem Berg oder dieser Route passt es immer.
+Planung/PlanungMitkommen.cs	30	gilt	Als zweiter Mann reicht es, höchstens zwei Punkte schlechter zu sein als die schwerste Stelle, der andere steigt ja vor
+Planung/PlanungMitkommen.cs	46	gilt	Was er dafür absagen müsste. Nichts, wenn er da schon unterwegs ist, denn von dort springt keiner ab.
+Planung/PlanungMitkommen.cs	48	gilt	Er hat schon etwas vor. Andere sagen das Alte ab, wenn das Neue wirklich größer ist (P227). Der Spieler sagt nichts ab, seine Figur sagt nur, was sie täte.
+Planung/PlanungMitkommen.cs	60	gilt	Wer ohne guten Grund abspringt, bricht sein Wort, mehr als drei Monate vorher nur halb (P84). Was das für die Beziehung heißt, trägt das Thema Beziehungen ein.
+Planung/PlanungMitkommen.cs	73	gilt	Ab Ansehen 1.000 auch im Ausland alle unter 3.000, ab 3.000 jeder (P84)
+Planung/PlanungMitkommen.cs	82	gilt	Kletterer aus der Sowjetunion und China erreicht bis 1989 niemand von außen (P83).
+Planung/PlanungMitkommen.cs	88	gilt	Wie gut ein anderer ist, weiß man nur ungefähr, je besser man ihn kennt, desto genauer (P240). Mentor und Schützling kennen sich genau.
+Planung/PlanungMitkommen.cs	102	gilt	Wer schon etwas vorhat, wird nur für etwas Großes gefragt (P227). Die eigene Figur entscheidet das selbst
+Planung/PlanungMitkommen.cs	117	gilt	Eine Expedition nur mit Frauen (P274): weil sie davon träumt oder weil ein Leiter sie abgelehnt hat.
+Planung/PlanungMitkommen.cs	125	gilt	Wer sich etwas frei oder ohne Seil vorgenommen hat, klettert es auch so (Anfrage 67). Frei geht nur, wer die schwerste Stelle ohne Haken schaffen kann.
+Planung/PlanungMitkommen.cs	130	gilt	Allein geht nur, wer es mag und wem es nicht zu gefährlich ist, oder wenn sein Ziel genau das verlangt.
+Planung/PlanungMitkommen.cs	164	gilt	Gefahr verkauft nur, wer Schulden hat oder für ein eigenes großes Ziel spart
+Planung/PlanungRoute.cs	43	gilt	War dort noch niemand oben, kommt das dazu. Das ändert sich, während die Welt läuft, deshalb steht es nicht bei der Route.
+Planung/PlanungRoute.cs	67	gilt	Etwas Großes in einer fremden Art plant keiner von sich aus. Normale Touren schon, aber was er sonst mag, zählt dort nicht (P350)
+Planung/PlanungRoute.cs	72	gilt	Was sich an jemandem während einer Entscheidung nicht ändert. Bei tausend Bergen lohnt es sich, nur einmal nachzusehen.
+Planung/PlanungRoute.cs	87	gilt	An einem Berg, auf dem noch niemand war, gibt es keine bekannte Route. Dann nimmt er die leichteste Linie, die man von unten sieht
+Planung/PlanungRoute.cs	103	gilt	Der Teil der Linie, den er nicht kennt, 0 bis 1 (P222). Bilder und Freunde zählen mit, und alles, was er auf eigenen Touren in der Gegend gesehen hat. Fragt nur, kauft nichts.
+Planung/PlanungRoute.cs	109	gilt	Nur wer in der Gegend war, hat etwas davon gesehen. Alle anderen kennen höchstens Bilder
+Planung/PlanungRoute.cs	114	gilt	Ein Sucher schaut sich bei jeder Planung nach drei neuen Linien um, wer neue Routen mag, nach einer, alle anderen nur an ihrem Traumberg (P219). Er besorgt sich ein Bild, wenn es eins gibt, und fragt seine Freunde. Weiß er genug, kommt die Linie auf seine Merkliste.
+Planung/PlanungRoute.cs	131	gilt	Höchstens zehn. Was am längsten draufsteht, fällt zuerst weg.
+Planung/PlanungRoute.cs	167	gilt	Nach der Tour fragt sich der Leiter, ob sie gleich weiterziehen (P226). Heim fährt, wer arbeiten muss, zur Familie will, kein Geld mehr hat oder fertig ist.
+Planung/PlanungRoute.cs	174	gilt	Am Ende jeder Tour wird auch gefragt, wer nur mitgegangen ist (P226): Zieht der Leiter weiter, kann er mit, sonst überlegt er für sich selbst.
+Planung/PlanungRoute.cs	185	gilt	Wer nicht gleich weiterzieht, überlegt wie der Spieler, ob er noch dort bleibt (P226). Heim fährt, wer arbeiten muss, zur Familie will, kein Geld mehr hat oder fertig ist.
+Planung/PlanungRoute.cs	186	gilt	ANNAHME (angenommen in FIX-11, Frage 4): Es bleiben nur Leute ohne Familie und ohne feste Stelle, und nur in einem fremden Land.
+Planung/PlanungRoute.cs	214	gilt	Bucht das nächste Ziel gleich von hier aus. Wer nicht mehr will oder kann, fährt heim.
+Planung/PlanungRoute.cs	220	gilt	Jeder hat die Rückfahrt schon bezahlt und zahlt beim nächsten Aufbruch wieder hin und zurück. Beides fällt weg, dafür kommt die kurze Strecke dazu
+Planung/PlanungSaison.cs	42	gilt	Im Staatskader setzt der Staat die großen Touren an, selbst geht man nur an die Hausberge (P83, P187)
+Planung/PlanungSaison.cs	69	aus	Was er bis zum Stichtag aufbringt: Erspartes, was bis dahin dazukommt, und für ein großes Ziel der Kredit, den er sich traut (P220).
+Planung/PlanungSaison.cs	74	gilt	Bei gemeinsamem Geld redet der Partner mit (P259): Für eine Expedition gibt es dann vielleicht nur die Hälfte vom Ersparten oder gar nichts.
+Planung/PlanungSaison.cs	80	gilt	Reicht das Geld? Gefragt wird vorher, für alles zusammen, was er schon vorhat. Auf Stiftung und Verlag baut nur, wer das meiste selbst hat und dessen Antrag noch rechtzeitig dran ist.
+Planung/PlanungSaison.cs	89	aus	Solange er an einem Buch schreibt oder Vorträge hält, nimmt er sich nichts Großes vor (P254, P293).
+Planung/PlanungSaison.cs	90	aus	Wann es passt: ein guter Monat, das Land offen, die Fristen noch zu schaffen, der Kalender frei und das Geld bis dahin da. Je später, desto mehr ist gespart (P217, P244).
+Planung/PlanungSaison.cs	101	gilt	Fehlt nur das Geld, zählt der Termin nicht zu den acht, denn gespart wird bis zu drei Jahre (P217). Er springt gleich so weit nach vorn, wie er mindestens noch sparen muss
+Planung/PlanungSaison.cs	109	gilt	Vom Großen zum Kleinen (P217): Kann er seinen Traum schon angehen? Sonst nimmt er sich vor, was ihn ihm am nächsten bringt. Höchstens ein großes Projekt auf einmal.
+Planung/PlanungSaison.cs	132	gilt	Normal, wenn noch höchstens zwei Schritte fehlen. Bei den Abenteuern dürfen ihm in Ausdauer, Überleben, Orientierung und Nerven höchstens zwei Punkte fehlen.
+Planung/PlanungSaison.cs	154	gilt	Was ihn seinem Traum näher bringt (P217, P219): Touren mit ein oder zwei Schritten. Schließt eine nur einen Teil der Lücke, zählt sie nur mit diesem Teil.
+Planung/PlanungSaison.cs	169	gilt	Was in seiner Reichweite liegt, sieht er zuerst, sonst fragt er bei jedem Berg der Welt nach dem Preis. Bei Gleichstand gilt der nähere
+Planung/PlanungSaison.cs	197	gilt	So viel bringt er für die Kasse in drei Jahren höchstens auf (P241), ohne Reise und eigene Ausrüstung. Ein Teil darf wie sonst auch von einer Stiftung oder einem Verlag kommen.
+Planung/PlanungSaison.cs	206	gilt	Touren im nächsten halben Jahr. Man sucht, was ungefähr so schwer ist wie das eigene Können, und was man mag. Zuerst die Berge vor der Haustür und die eigene Liste, weiter weg nur, wenn Urlaub und Geld reichen.
+Planung/PlanungSaison.cs	218	gilt	Kennt er diesen Berg? Berühmte und nahe kennt jeder, von den kleinen weit weg nur einen Teil.
+Planung/PlanungSaison.cs	314	gilt	Ein Jahr später, wenn dann alle können. Geht nur einmal (P247).
+Planung/PlanungSaison.cs	332	gilt	Wie viel es rund um jeden Wohnort zu klettern gibt, getrennt nach Fels, Eis und Allgemeinem. Es zählt nur, was zu seiner Art passt (P350). Einmal gerechnet, bis in der Nähe eine neue Route dazukommt.
+Planung/PlanungSaison.cs	342	gilt	Wer fürs Klettern lebt, zieht dorthin, wo rund um den Ort am meisten zu holen ist. Wem es sehr wichtig ist, der zieht näher an die Berge, wenn er dieselbe Stelle behält. Wegen eines Hobbys zieht niemand um. Höchstens alle drei Jahre.
+Planung/PlanungSpieler.cs	23	aus	Ein fester Partner im Wochenplan (P85): Er kommt jede Woche mit in den Klettergarten, solange er kann und mag
+Planung/PlanungSpieler.cs	33	gilt	Nur Träume, deren Gefahr er noch in Kauf nimmt (P269).
+Planung/PlanungSpieler.cs	51	aus	gibt es nichts Ungefährlicheres, steht es nicht zur Wahl
+Planung/PlanungSpieler.cs	62	gilt	Der Reihe nach wie bei allen anderen (P217): zuerst der Traum, dann ein großes Projekt, dann eine Tour im nächsten halben Jahr. Mit Leuten, die Ja sagen würden. Rechnet nur, plant nichts.
+Planung/PlanungSpieler.cs	72	gilt	Im Staatskader schlägt niemand etwas vor, der Staat setzt an (P187)
+Planung/PlanungSpieler.cs	93	gilt	Selbst planen oder mitgehen (P241): Mitgehen kostet nur, was er extra verursacht, und die Reise
+Planung/PlanungSpieler.cs	100	aus	Weiterziehen, bleiben oder heimfahren (P226). In der Nähe ohne ein Ziel gibt es nichts zu fragen.
+Planung/PlanungSpieler.cs	122	aus	Die anderen bleiben nur, solange sie noch können, das Geld reicht und sie etwas in der Gegend vorhaben. Hat er sich nach einer Woche nichts ausgesucht, geht er heim
+Planung/PlanungSpieler.cs	129	gilt	So lange darf er überlegen (P84): fürs Wochenende einen Tag, für eine Tour drei, für eine Expedition zwei Wochen. Seit es Mails gibt, geht alles schneller. Kennen sie sich nur über einen Bekannten, dauert es doppelt so lange.
+Planung/PlanungSpieler.cs	139	gilt	Einem Bekannten fehlt nur noch ein zweiter Mann, und das wäre der Spieler.
+Planung/PlanungZiele.cs	53	gilt	Was an diesem Berg für ihn ein erstes Mal war, ist es danach nicht mehr.
+Planung/PlanungZiele.cs	80	gilt	Wie eine ferne Tour geklettert wurde, und die letzte Tour von jedem. Beides kommt im selben Schritt wie ihr Ende und wird deshalb nie gespeichert.
+Planung/PlanungZiele.cs	90	gilt	Wie geklettert wurde, sagt die Tour. ANNAHME: Eine ferne Expedition weiß nicht, ob es frei war, dort zählt es, wenn er mindestens einen Punkt besser ist als die schwerste Stelle.
+Planung/PlanungZiele.cs	144	gilt	Was er sich fest vorgenommen hat, gehört dazu, auch wenn es kein Ziel von der Liste ist
+Planung/PlanungZiele.cs	163	gilt	Darf er in dieses Land? Wer im Staatskader ist, klettert nur im eigenen, und ein gesperrtes Land ist für Fremde zu (P75, P229).
+Planung/PlanungZiele.cs	240	gilt	Er sucht sich einen neuen Traum. Gewürfelt wird nur unter den fünf, die am besten passen.
+Planung/PlanungZiele.cs	250	gilt	Mit Kindern kommt nur infrage, was ihm die Gefahr noch wert ist (P269)
+Planung/PlanungZiele.cs	267	gilt	Was er drei Jahre lang nicht angegangen ist, hat er nicht mehr vor, so weit plant er (P217). Dann ist Platz für ein anderes kleines Ziel.
+Planung/PlanungZiele.cs	283	gilt	Nach der Geburt fragt sich der Spieler nur etwas, wenn sein Traum gefährlicher ist, als er noch in Kauf nimmt (P269)
+Planung/PlanungZiele.cs	301	gilt	Den Verein zum besten des Landes machen kann sich nur vornehmen, wer einen hat (P278).
+Planung/PlanungZiele.cs	339	gilt	Hat es schon jemand geschafft, was am Anfang noch niemand geschafft hatte?
+Planung/PlanungZiele.cs	349	aus	Es zu glauben heißt noch nicht, es zu wollen. Dafür muss er gut genug sein, und es muss ihm die Gefahr wert sein
+Planung/PlanungZiele.cs	363	gilt	Höhe allein ist kein Schritt nach oben, wenn sie nicht zu ihm passt (P350)
+Planung/PlanungZiele.cs	372	gilt	Nur sein Lebenstraum macht ihm etwas Fremdes groß (P350)
+Planung/PlanungZiele.cs	378	gilt	Wie viel er in Kauf nimmt, mit Familie und knappem Geld (P170, P269, P270). Wer ruhiger geworden ist, höchstens so viel wie bei einem großen Projekt, in Halbrente nur noch so viel wie beim Training (P213, P289).
+Planung/PlanungZiele.cs	383	gilt	Lebt er vom Klettern, und reicht das Geld kein Jahr (P270)?
+Planung/Planungsregeln.cs	37	gilt	0 nur als kleineres Ziel, 1 auch als Lebenstraum, 2 nur für Organisatoren.
+Planung/Planungsregeln.cs	139	gilt	Nach so vielen gescheiterten Reisen fragt er sich, ob er noch will, Sture nie.
+Planung/Planungsregeln.cs	161	gilt	Damit wird seine Grenze malgenommen, wenn er Familie hat (P269). Ist das Geld knapp und er muss davon leben, zählt sie nur halb (P270).
+Planung/PlanungsregelnZahlen.cs	80	gilt	Lohnt sich vorher eine Reise nur zum Erkunden (P231)? Gibt das Geld für das ganze Ziel.
+Planung/PlanungsregelnZahlen.cs	109	gilt	Mehr als drei Monate vorher zählt ein gebrochenes Wort nur halb (P84).
+Planung/PlanungsregelnZahlen.cs	129	gilt	Was ein Pro verlangt, nichts, wenn er es für kein Geld macht (P233, Vorlage mitkommen_probe).
+Planung/PlanungsregelnZahlen.cs	146	gilt	Es fehlt etwas, und kein Ersatz hilft. Fährt er trotzdem, weil sonst zu viel eigenes Geld weg wäre?
+Planung/Planungstexte.cs	5	gilt	Die Texte des Themas für die Seiten. Zu jeder Kennung gibt es einen in spiel/texte/karriere_planung.en.json und .de.json, eine Prüfung achtet darauf.
+Planung/Planungsthema.cs	10	gilt	Gerechnet wird nur, wer gerade etwas entscheidet: nach jeder Tour, nach großen Einschnitten und spätestens ein halbes Jahr nach der letzten Planung (P343).
+Planung/Planungsthema.cs	20	gilt	Wer an diesem Berg als Erster oben sein will, und wer diese Linie auf der Merkliste hat. Damit muss niemand alle durchgehen.
+Planung/Planungsthema.cs	25	gilt	Entscheidet der Spieler das selbst? Ohne Seiten dafür macht es seine Figur wie jeder andere.
+Ruhm/RuhmAnsehen.cs	5	gilt	Ansehen, Ruhm und Lebenswerk über die Jahre (P34, P86, P88, P212). Niemand wird im Januar durchgegangen, gerechnet wird, wenn jemand fragt
+Ruhm/RuhmAnsehen.cs	37	gilt	Etwas Neues zählt: Der volle Wert kommt zum Ansehen dazu, höchstens bis zum Lebenswerk (P86). Bei einer Verbesserung nur, was über dem alten Wert liegt.
+Ruhm/RuhmAnsehen.cs	38	gilt	Dieselbe Sache zählt nur einmal, mit dem höheren Wert.
+Ruhm/RuhmAnsehen.cs	87	gilt	Beim Achttausender steckte noch der große Preis darin. Übrig bleibt höchstens, was eine gewöhnliche Tour dort bringt
+Ruhm/RuhmChronik.cs	6	gilt	Die Chronik: jede Tour seit 1963 und jeder Rekord (P32, P211, P337)
+Ruhm/RuhmChronik.cs	86	gilt	Bei einer Überschreitung zählt auch jeder weitere Gipfel
+Ruhm/RuhmChronik.cs	108	gilt	Weitere Gipfel einer Überschreitung. Sie stehen im Spielstand für sich, denn die Tour nennt nur ihr Ziel.
+Ruhm/RuhmChronik.cs	148	gilt	Was nur bei wenigen dabeisteht, bekommt eine eigene Liste
+Ruhm/RuhmEhrung.cs	9	aus	Wer genug Lebenswerk für eine Ehrung hat, die er noch nicht bekommen hat. Nur die werden im Januar angesehen.
+Ruhm/RuhmEhrung.cs	11	gilt	Was nach Legenden heißt. Es bleibt für immer.
+Ruhm/RuhmEhrung.cs	24	gilt	Geehrt wird, wer genug geleistet hat und tot ist, aufgehört hat oder mindestens 45 ist. Der Spieler hat keine Halbrente.
+Ruhm/RuhmEhrung.cs	30	gilt	Einmal ein Zehntel vom Lebenswerk. Kam vorher schon der Preis, zählt nur der Unterschied, denn dieselbe Ehrung steht nur einmal in seiner Liste
+Ruhm/RuhmEhrung.cs	33	gilt	Die Fachzeitung ehrt selbst, also steht es immer drin
+Ruhm/RuhmEhrung.cs	45	gilt	Wie viel die Leute auf ihn hören (P84, P197, P292): mit einer Ehrung mindestens so viel wie auf einen Star, und das Kind einer Legende kennt man auch, bis es 25 ist.
+Ruhm/RuhmEhrung.cs	76	gilt	Wer inzwischen gefunden wurde, ist nicht mehr vermisst
+Ruhm/RuhmEhrung.cs	103	gilt	Nach jedem neuen Ruhm: Ist er so bekannt wie nie zuvor? Beim ersten Mal passiert auf jeder Stufe etwas.
+Ruhm/RuhmEhrung.cs	109	gilt	Erst die Schule im Heimatort, dann die Straße, dann eine Hütte. Bei jeder Legende bleibt alles drei
+Ruhm/RuhmGeschichte.cs	51	gilt	Immer dieselbe Zahl für denselben Berg, in jeder Welt.
+Ruhm/RuhmGeschichte.cs	83	gilt	Wo jemand liegt, den niemand gefunden hat. Das weiß nur das Spiel.
+Ruhm/RuhmGeschichte.cs	85	gilt	Vorher findet ihn niemand, weil ihn Schnee oder Eis begraben hat.
+Ruhm/RuhmGeschichte.cs	87	gilt	Er stand oben, und niemand weiß es.
+Ruhm/RuhmGeschichte.cs	118	gilt	Nach der Tour: Wen niemand gefunden hat, der liegt ab jetzt irgendwo dort.
+Ruhm/RuhmGeschichte.cs	130	gilt	Von den Alten kennt niemand die Route, dann liegt er für diese Gruppe meist daneben
+Ruhm/RuhmGeschichte.cs	137	aus	Er war doch oben. Die Chronik wird berichtigt, wer bis dahin als Erster galt, behält Ansehen und Ruhm.
+Ruhm/RuhmKarriere.cs	5	gilt	Ruhiger werden, Halbrente, Rente und Comeback (P213, P280, P289 bis P291, P295, P296). Niemand wird regelmäßig gefragt, er fragt sich nur, wenn etwas passiert ist
+Ruhm/RuhmKarriere.cs	25	gilt	Greift er wirklich einen alten Rekord an? Eine schnellere Zeit nur den, der dort die Bestzeit hatte. Eine neue Route oder ein höchster Punkt nimmt niemandem etwas weg, alles andere übertrifft, was an dem Berg vorher war
+Ruhm/RuhmKarriere.cs	48	gilt	Von allein geht es immer nur weiter nach unten
+Ruhm/RuhmKarriere.cs	56	gilt	Lebt die Familie davon, dass er klettert, sucht er zuerst eine Stelle. Bis er sie hat, wird er nur ruhiger (P270).
+Ruhm/RuhmKarriere.cs	69	gilt	In Halbrente schafft der Körper irgendwann auch die kleineren Ziele nicht mehr (P291). ANNAHME: wenn Ausdauer und Kraft beide unter 2 liegen.
+Ruhm/RuhmKarriere.cs	76	gilt	Wer ganz aufhört, klettert nicht mehr. Das steht dann auch bei seinen Eigenschaften (P213)
+Ruhm/RuhmKarriere.cs	98	gilt	Nach jeder Tour: Ging es zum Traum und wieder nicht, oder war es schlimm?
+Ruhm/RuhmKarriere.cs	107	gilt	Sture geben nie auf, Ungeduldige und leicht Entmutigte fragen sich das schon nach der zweiten Reise (P216)
+Ruhm/RuhmKarriere.cs	120	gilt	Er kommt nur, wenn er noch Feuer hat und sein Körper das Ziel noch schafft. ANNAHME für den Körper: höchstens so weit unter der leichtesten Route wie jeder andere, und Höhe 5 ab 7.000 m.
+Ruhm/RuhmKarriere.cs	161	gilt	Nach so vielen gescheiterten Reisen zum Traum fragt er sich, ob er noch will. 0 heißt nie.
+Ruhm/RuhmKarriere.cs	165	gilt	Eine feste Zahl von 0 bis 1 für jede Stelle.
+Ruhm/RuhmNews.cs	11	gilt	Die Hürde für Personen gilt, sonst die für Touren.
+Ruhm/RuhmNews.cs	12	gilt	Neuerungen kommen immer hinein.
+Ruhm/RuhmNews.cs	13	gilt	Ein Rekord, eine neue Route oder eine große Expedition. Alles andere ist nur bei Bekannten und eigenen Zielen eine Meldung.
+Ruhm/RuhmNews.cs	48	gilt	Höchstens drei Namen, dann eine Zahl. So steht es hinter einem Doppelpunkt in jeder Sprache richtig.
+Ruhm/RuhmNews.cs	103	aus	Was in die Zeitung kommt (P194). Eigene Ziele zuerst, dann Bekannte, dann der höchste Wert. Eine Obergrenze gibt es nicht.
+Ruhm/RuhmPost.cs	26	gilt	Ist er mit dem Spieler schon einmal geklettert oder mögen sie sich? Nur dann geht es ihn persönlich an.
+Ruhm/RuhmPost.cs	36	gilt	Ein Toter schreibt nicht mehr, dann meldet sich jemand, der beide kennt
+Ruhm/RuhmPost.cs	49	gilt	Am Berg kommt nur an, was das Basislager erreicht: ein Telegramm auf einer Expedition. Alles andere liegt zuhause, bis man zurück ist.
+Ruhm/RuhmPost.cs	74	aus	Jemand plant etwas, das der Spieler auch will. Wer beide kennt, erzählt es ihm, solange noch Zeit ist, selbst schneller zu sein, mitzumachen oder abzuwarten.
+Ruhm/RuhmPrivat.cs	26	gilt	Von engen Freunden erfährt der Spieler es selbst, von allen anderen nur aus der Zeitung.
+Ruhm/RuhmRueckblick.cs	8	aus	Ein Kind des Spielers. Wer ist 0, solange es nicht selbst klettert.
+Ruhm/RuhmRueckblick.cs	19	aus	Was der Spieler am Berg an Rettungen erlebt hat, steht im Tourverlauf des Kerns, solange seine Tour noch da ist.
+Ruhm/RuhmRueckblick.cs	64	gilt	Mit einem neu erstellten Kletterer, er muss schon in der Kartei stehen. Der alte lebt in der Welt weiter, wenn er nur aufgehört hat.
+Ruhm/RuhmRueckblick.cs	67	aus	Mit dem Sohn oder der Tochter. Klettert das Kind noch nicht, fängt es jetzt an, die Kindheit spielt man nicht noch einmal.
+Ruhm/RuhmRueckblick.cs	78	gilt	im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn
+Ruhm/RuhmTouren.cs	6	gilt	Eine Tour ist zu Ende: Sie kommt in die Chronik, und jeder bekommt, was sie ihm bringt (P32, P189 bis P191)
+Ruhm/RuhmTouren.cs	9	aus	Neue Routen, die schon geklettert sind, deren Team aber noch nicht zurück ist.
+Ruhm/RuhmTouren.cs	12	gilt	Was eine ferne Tour kurz vor ihrer Rückkehr noch gesagt hat. Beides kommt im selben Schritt, gespeichert wird es nie.
+Ruhm/RuhmTouren.cs	17	aus	Wer auf einer Fahrt gerettet wurde, die noch nicht in der Chronik steht. Kommt im selben Schritt wie ihr Ende.
+Ruhm/RuhmTouren.cs	33	gilt	War die Tour ohne Genehmigung und keiner erzählt davon, erfährt es niemand. Erzählen sie es später, zählt sie dann (P283).
+Ruhm/RuhmTouren.cs	44	gilt	Kommt keiner von ihnen lebend herunter, erfährt es niemand (P308)
+Ruhm/RuhmTouren.cs	47	aus	War ein anderes Team vor ihnen oben und ist nur noch nicht zurück, sind sie nicht die Ersten
+Ruhm/RuhmTouren.cs	53	gilt	gesehen hat sie nur jemand weiter unten
+Ruhm/RuhmTouren.cs	87	gilt	Eine Expedition hat immer einen Leiter. Geht er selbst nicht mit hinauf, führt oben, wer am besten führen kann. Unter Freunden bekommt jeder, der oben war, alles, nur wer mit seinem Mentor dessen Route geht, ist Teilnehmer.
+Ruhm/RuhmTouren.cs	97	gilt	Wie hoch jeder Einzelne kam, sagt eine ferne Tour nicht. ANNAHME: Der Leiter und alle anderen waren zusammen am höchsten Punkt.
+Ruhm/RuhmTouren.cs	123	gilt	Nur der beste eigene Versuch zählt, und wer es später schafft, bei dem zählt nur noch der Erfolg
+Ruhm/RuhmTouren.cs	128	gilt	Dieselbe Route noch einmal bringt nur etwas mit einem neuen Rekord, oder wenn er sie diesmal frei statt mit Haken schafft
+Ruhm/RuhmVermarktung.cs	18	aus	Wessen Geschichte schon vor der Tour verkauft war, solange sie noch läuft.
+Ruhm/RuhmVermarktung.cs	53	gilt	Das zweite Buch über dieselbe Tour bringt nur die Hälfte, egal wer aus dem Team das erste schrieb. Beim Film zählt auch, wie weit gefilmt wurde.
+Ruhm/RuhmVermarktung.cs	124	aus	Solange er unterwegs ist, bleibt es liegen
+Ruhm/RuhmVermarktung.cs	139	gilt	Was sein Name allein bringt, bekommt er schon jeden Monat. Mit der neuen Geschichte ist jeder Abend mehr wert
+Ruhm/RuhmVermarktung.cs	144	gilt	Der alte Spieler lebt ohne ihn weiter. Was er angefangen hat, macht er fertig wie jeder andere.
+Ruhm/RuhmVermarktung.cs	228	gilt	Jeder fragt sich das nach derselben Regel. Hier ist es nur der Vorschlag seiner Figur
+Ruhm/RuhmVermarktung.cs	232	gilt	Jede Antwort nimmt die davor mit dazu
+Ruhm/RuhmVermarktung.cs	263	gilt	Ein Abend vor Publikum: höchstens 20 im Monat und 40 im Jahr. Ab Ruhm 300 gibt es Geld, sonst nur die Reise.
+Ruhm/RuhmVermarktung.cs	269	gilt	ANNAHME: Nach einem Jahr ist die Geschichte erzählt, dann zählt nur noch der Name, wie im Beispiel bei P271
+Ruhm/RuhmVermarktung.cs	345	gilt	Wer zwei oder drei Dinge davon hat, unterschreibt nie etwas (P253).
+Ruhm/RuhmWertung.cs	13	gilt	Preise, die es in dieser Welt nicht mehr gibt, und je Stil die höchste Stufe der Welt (P127).
+Ruhm/RuhmWertung.cs	20	gilt	Der Stand vom 1. Januar 1963, wenn hier seitdem noch niemand war.
+Ruhm/RuhmWertung.cs	30	gilt	Allein und im Alpinstil war 1963 noch niemand auf einem Achttausender (erfolge_bis_1962.json). Auf den anderen gilt der zweite als leicht unterwegs, wie im Rekordbuch
+Ruhm/RuhmWertung.cs	56	gilt	Alles, was bei den Zuschlägen zählt, für einen Menschen auf einem Gipfel oder am Ende einer Wand. Dieselben Regeln wie im Rekordbuch am Berg, nur mit der Chronik dieser Welt.
+Ruhm/RuhmWertung.cs	65	gilt	Erste Frau (P191): mit dem Zuschlag für wenige Leute zählt nur der höhere
+Ruhm/RuhmWertung.cs	90	gilt	Die großen Preise, die in dieser Welt noch keiner hat (P127, P212, P317).
+Ruhm/RuhmWertung.cs	112	gilt	Dass eine Wand groß und schwer genug ist, hat der Kern am Berg gemessen, oder es steht fest: ab Stelle 8 auf mindestens 300 Metern ohne Seil
+Ruhm/RuhmWertung.cs	124	gilt	Kein Gipfel der Karte, die Route endet vorher. -1 steht am Berg dafür auch.
+Ruhm/RuhmWertung.cs	133	gilt	Rechnet eine Tour, die der Kern am Berg nicht genau gewertet hat, mit den Angaben der Route. ANNAHME: die Gefahr nach Höhe und alten Toten, mit Haken zählt eine Stelle höchstens als 6 (daten/ruhm.json, fern).
+Ruhm/RuhmWertung.cs	169	gilt	In erschlossenen Gebirgen gilt eine Verbindung bis Wert 6 als gemacht, wie im Rekordbuch am Berg.
+Ruhm/RuhmWertung.cs	171	gilt	Neu ist sie, wenn mindestens die Hälfte der Verbindungen noch niemand in einem Zug gemacht hat.
+Ruhm/RuhmWertung.cs	190	gilt	Der Kern misst Stufe, Länge und Stil genau, kennt aber nur die echte Geschichte. Was hier wirklich zum ersten Mal war, sagt die Chronik dieser Welt (Anfragen 3 und 12). Weiß der Kern es selbst, kommt dasselbe heraus.
+Ruhm/Ruhmregeln.cs	7	gilt	Eine Liste zum Vollmachen (P127). Bei den Nordwänden zählt nur, wer über eine der Routen kam.
+Ruhm/Ruhmregeln.cs	99	gilt	Summe aller Touren, die beste voll, jede weitere 5 % weniger als die davor (P86).
+Ruhm/Ruhmregeln.cs	108	gilt	Eine neue Tour: Ihr voller Wert kommt dazu, höchstens bis zum Lebenswerk, und tiefer als die Grundlage geht es nie.
+Ruhm/Ruhmstand.cs	8	gilt	Nummer in der Namensliste: die Route, eine Sammelliste oder ein Versuch. 0, wenn es nur eine übliche Tour war.
+Ruhm/Ruhmstand.cs	68	aus	Nur nachsehen, -1 wenn es die Kennung noch nicht gibt.
+Ruhm/Ruhmstand.cs	81	gilt	Höchster Punkt, den ein Gescheiterter erreichte, und wer das war. Davor ist der alte Wert, den nur die eigenen Leute überboten haben.
+Ruhm/Ruhmthema.cs	7	gilt	Thema 7, Ruhm (WM6.1 bis WM6.5): Ansehen in der Szene, Ruhm in der Öffentlichkeit, Chronik, News, Karriereende und Vermarktung. Jeder Teil steht in einer eigenen Datei, hier ist, was sie zusammenhält.
+Zeit/Kartenlager.cs	6	gilt	Hält geladene Karten bereit (WM0.4, P312): das Stück, in dem der Spieler ist, und seine Nachbarn, höchstens drei zugleich. Was am längsten nicht gebraucht wurde, wird vergessen.
+Zeit/Kartenlager.cs	7	gilt	Die Nachbarn werden nebenher geladen, damit der Weg hinüber nicht warten muss. Auf einer Karte steht nur Gelände, das sich nie ändert, deshalb gehört das Lager nicht in den Spielstand.
+Zeit/Kartenlager.cs	16	gilt	Immer nur eine Karte zugleich einlesen, sonst bräuchten zwei große kurz doppelt so viel Speicher
+Zeit/Reiseregeln.cs	11	gilt	Preise, Tempo und Orte für jede Reise (P73, P80, P132), einmal aus daten/reisen.json und daten/orte.json gelesen. Der Rechenweg steht hier, wer was nimmt, entscheidet  .
+Zeit/Reiseregeln.cs	28	gilt	Mindestens so viel ist jedem ein Reisetag wert, in M.
+Zeit/Reiseregeln.cs	87	gilt	Wie viele Fähren man braucht, 0 auf derselben Landmasse, null wenn es nur über das Meer oder durch die Luft geht.
+Zeit/Reiseregeln.cs	158	gilt	Der Umweg um Afrika kostet nur Zeit, der Fahrpreis bleibt. ANNAHME
+Zeit/Reiseregeln.cs	174	gilt	So viel darf jeder ohne Aufpreis mitnehmen, in kg. Bei Bahn, Bus und Trampen das, was er tragen kann.
+Zeit/Reiseregeln.cs	192	gilt	Mit dem Kleinflugzeug oder Hubschrauber zum Berg (P73, P80). Der Preis gilt für den ganzen Flug.
+Zeit/SpielkernZeit.cs	22	gilt	Was dieser Kletterer in der Karriere wirklich besitzt, mit seinem Zustand, für den Rucksack vor der Tour (Anfrage 36). null, wenn keine Karriere läuft oder er nicht am Berg des Spielers ist. Dann gilt die übliche Grundausstattung.
+Zeit/SpielkernZeit.cs	27	gilt	Was die Leute auf der Expedition des Spielers lernen (FIX-9). Es bleibt auf dem Rückmarsch da und geht erst zuhause an die Welt. Außerhalb der Karriere zählt niemand mit.
+Zeit/SpielkernZeit.cs	33	gilt	Alles weg, was zur letzten Tour gehört, auch die Karte. Zuhause braucht sie niemand, und im Spielstand hätte sie nichts verloren.
+Zeit/SpielkernZeit.cs	42	aus	Solange der Spieler noch nicht unterwegs ist, läuft die Uhr der anderen mit dem Kalender. Danach treibt seine Tour sie an.
+Zeit/SpielkernZeit.cs	43	gilt	Eine fremde Expedition auf der Karte ist zu Ende: Ihre Hochträger gibt es danach nicht mehr (P164).
+Zeit/SpielkernZeit.cs	51	gilt	ANNAHME: Gerechnet wird je Feld, auf dem etwas hängt oder steht. Eine Lawine, die ein Lager streift, trifft das Seil daneben nur, wenn sie auch über dessen Feld geht.
+Zeit/Zeitthema.cs	25	aus	In einem alten Stand gab es dieses Thema noch nicht. Es hat keine Angaben je Person, laufende Fahrten rechnet weiter, wer sie schon hat.
+Zeit/ZeitthemaBerg.cs	87	gilt	Was sie von diesen Bergen schon kennen: jede Route, die sie selbst geklettert sind, und an ihren Hausbergen 90 % der Felder aller bekannten Routen. Wer umgezogen ist, kennt die neuen erst nach zwölf Monaten (P82, P205).
+Zeit/ZeitthemaBerg.cs	111	aus	Jeden Morgen, solange der Spieler am Berg ist: Wer fertig ist, trägt seine Folgen in die Welt, und wer unten wartet, geht bei gutem Wetter los.
+Zeit/ZeitthemaBerg.cs	152	gilt	Was aus ihr geworden ist, geht in die Welt: Tote, Verletzte, was sie voneinander halten, der Gipfel und die Familien der toten Hochträger. ANNAHME: Gelernt haben sie dabei nichts, das Lernbuch am Berg gibt es nur für das Team des Spielers.
+Zeit/ZeitthemaBerg.cs	183	gilt	Welche Lawinen jemanden dieser Fahrt erfasst haben, von der Karte und aus der Ferne (Anfrage 80). Nummer 0 heißt niemand.
+Zeit/ZeitthemaBerg.cs	211	gilt	Jemand holt sie heute weg, mitten in der Tour oder auf dem Weg. Was bis heute geschah, gilt (FIX-9, Anfrage 24).
+Zeit/ZeitthemaBerg.cs	225	aus	Routen, die ein Team auf der Karte des Spielers als Erstes geklettert hat und mit denen es noch nicht zurück ist.
+Zeit/ZeitthemaBerg.cs	271	gilt	Sind schon andere da, die dasselbe als Erste wollen? Dann entscheidet jeder Leiter mit denselben Punkten wie am Berg, ob er teilt.
+Zeit/ZeitthemaBerg.cs	281	gilt	Schafft keiner von ihnen die leichteste Linie sicher, brauchen sie die anderen.
+Zeit/ZeitthemaBerg.cs	309	gilt	Ein Team, das nicht mehr in der Gemeinschaft steht, ist nur dort schon fertig. Seine Tour muss dann hier stehen
+Zeit/ZeitthemaGefahr.cs	8	gilt	Fahrten, die der Zwischenfall trifft, bevor sie klettern. Sie rechnet niemand fern, sie warten am Berg auf ihren Tag.
+Zeit/ZeitthemaGefahr.cs	10	aus	Und an welchem Tag. Bis dahin klettern sie wie alle anderen, danach ist Schluss (FIX-9).
+Zeit/ZeitthemaGefahr.cs	14	gilt	Bei einem Raub ist weg, was jeder dabeihatte. ANNAHME, höchstens so viel M je Person. Was an Ausrüstung fehlt, regelt das Thema Geld, wenn es   hört.
+Zeit/ZeitthemaGefahr.cs	37	gilt	Würfelt bei der Ankunft jede Woche, die sie dort sein wollen. Ein Raub nimmt nur Geld, sie klettern weiter. Alles andere beendet die Reise an diesem Tag.
+Zeit/ZeitthemaGefahr.cs	38	aus	Bis dahin klettern sie, und was sie geschafft haben, gilt. Wer vor diesem Tag schon wieder weg ist, hat Glück gehabt.
+Zeit/ZeitthemaGefahr.cs	66	aus	Spielt der Spieler dort selbst, ruft die Seite Kern.KarriereVomBerg, sobald sie es ihm erzählt hat. Bis dahin steht hier, dass die Reise zu Ende ist
+Zeit/ZeitthemaGefahr.cs	71	gilt	Jede Woche ein Wurf: frei, tot oder noch eine Woche. Alles steht gleich fest, aber jeder erfährt es erst am richtigen Tag. Frei kommen sie zusammen, sterben kann jeder für sich.
+Zeit/ZeitthemaGeschichte.cs	6	gilt	Die Geschichte dieser Welt, so wie sie auf der Karte des Spielers gilt (FIX-9, Anfragen 3, 12 und 18)
+Zeit/ZeitthemaReisen.cs	32	gilt	Wer kein Geld mehr hat, trampt heim. Geht das nicht, kostet es ihn trotzdem etwas
+Zeit/ZeitthemaReisen.cs	47	gilt	Preise ändern sich nur am 1. Januar und wenn der Suezkanal zu- oder aufgeht, gemerkt wird je Monat. Zwei Orte können gleich heißen, deshalb zählt der ganze Ort, nicht nur sein Name
+Zeit/ZeitthemaReisen.cs	75	gilt	Ist der Leiter unterwegs gestorben, fragen die anderen trotzdem noch nach seinem Weg. Sein Geld gibt es dann nicht mehr
+Zeit/ZeitthemaReisen.cs	84	gilt	Getrampt wird nur, wenn das Geld für nichts anderes reicht (P226)
+Zeit/ZeitthemaReisen.cs	92	gilt	Jeder zahlt seine eigene Fahrt, wenn es losgeht, hin und zurück. Reicht das Geld nicht, legen es die anderen aus und niemand bucht etwas. ANNAHME, denn wer es sich nicht leisten kann, plant so etwas gar nicht erst.
+Zeit/ZeitthemaReisen.cs	115	gilt	250 km sind höchstens gut zwei Breitengrade, der Rest fällt sofort weg
+Zeit/Zielregeln.cs	21	gilt	Für diese Daten nur einmal gebaut.
+Zeit/Zielregeln.cs	74	gilt	Wie gut jeder Monat ist und welche gut sind. Zu heiße fallen weg, und der beste der übrigen hat 100. Klettergärten stehen ohne Höhe in der Liste, dort gilt die der Wettermessung. Hat eine Zone in daten/reisezeit.json noch kein Klima, wird es mit derselben Formel aus dem Wetter gerechnet: wie lange gutes Wetter hält, mal wie warm es ist. ANNAHME
+Zeit/Zielregeln.cs	91	gilt	Das Basislager eines Ziels: zuerst das, in dessen Liste der Berg steht, sonst das nächste bis 15 km. Ohne liegt der Berg höchstens einen Tag von der Straße.
+Zeit/Zielregeln.cs	103	gilt	Der Weg zum Basislager in diesem Jahr und wo die Reise dorthin endet. Gibt es einen Weg erst später, gilt der erste, denn wer dort hin darf, entscheidet das Thema Expeditionen. ANNAHME
+Zeit/Zielregeln.cs	153	gilt	Das Kartenstück, in dem dieses Ziel liegt. null bei Durchquerungen und kleinen Gipfeln, die auf keiner Liste stehen.
+Zeit/Zielwert.cs	10	gilt	Ein Vorsatz ohne Route meint den Berg, dann zählt dort jede Route. Steht eine dabei, zählt nur sie.
+Zeit/Zielwert.cs	15	gilt	Für alle, die zusammen gehen. ANNAHME: Hat es sich einer von ihnen vorgenommen, ist es für die ganze Gruppe ein großes Projekt, ein Lebenstraum bleibt es nur für den, der ihn hat.

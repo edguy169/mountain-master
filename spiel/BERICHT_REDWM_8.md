@@ -217,6 +217,13 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** Die ferne Welt trägt ihre Toten nicht ins Merkbuch ein (`Fernthema`), und die Regel für vorbeikommende Gruppen (`Verschollene.FernVorbei`) wird nirgends aufgerufen. Die Karriere liest auch nirgends, ob jemand gefunden wurde.
 - **Wo noch:** alle Toten aus fernen Touren, auch die nicht verschollenen. Die Verschollenen von vor 1963 stehen beim Start auch nicht im Merkbuch. Findet der Spieler selbst einen auf einer eigenen Tour, ändert das in Chronik und Nachrichten nichts (nur im Programm gesehen).
 
+### F31 · Art 7, 14 · Schwere B · Wer das Anhalten ausschaltet, verliert die Nachricht ganz
+- **Der Spieler erlebt:** Er will bei Einladungen nicht mehr angehalten werden. Danach erfährt er gar nicht mehr, wer zusagt oder absagt und warum. Die Leute stehen einfach im Team oder fehlen.
+- **Nachstellen:** `red ziel --faelle halt_aus`: vier Expeditionen nacheinander, abwechselnd mit und ohne Anhalten. Mit Anhalten kommen „kommt mit“ und „kommt nicht mit“ samt Grund an, ohne Anhalten kein einziger Satz, obwohl einmal jemand mitgekommen ist.
+- **Erwartet (Konzept, Vorspulen):** „Was davon stört, kann man abschalten“ betrifft das Anhalten, nicht die Auskunft.
+- **Ursache:** `Karrierewelt.Halte` legt den Satz nur ab, wenn für diesen Grund angehalten wird. Sonst fällt er weg, ein zweiter Weg für die Meldung fehlt.
+- **Wo noch (nur im Programm gesehen):** alle Antworten auf Einladungen und Anschreiben, der verlorene Gipfelplatz, „jemand will dasselbe als Erster“ und „ein anderer war schon oben“ (`PlanungSpieler`), und beim Grund „Geld aus“ der Satz, dass der Geldgeber weg ist (`GeldFahrt`, Krieg).
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.
@@ -228,6 +235,7 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **V4 · Art 7:** Nach einer Tour verschwindet verlorene oder kaputte Ausrüstung (in den Läufen viermal das Seil) ohne Satz im Kern. Ob der Tourbericht am Berg das nennt, habe ich nicht geprüft.
 - **V5:** Die Höchstzahl der Leute (15, 12) wird nur beim Antrag geprüft, nicht mehr bei der Entscheidung am Monatsende. Wer dazwischen dazukommt, zählt nicht. In 14 Jahren Spiel kam es nicht vor (43 Expeditionen, zu groß nur die feste erste).
 - **V6:** Beim Umschreiben vor Ort werden die Wartetage des Amts ausgerechnet, aber nirgends benutzt. Das Team zieht offenbar sofort weiter (nur im Programmtext gesehen).
+- **V7 · Art 26, 11 (Schwere C):** Ein Kommentar sagt, solange es keine eigenen Nachrichten gibt, wisse die Gegend von jeder Tour (`Beziehungen/Kennen.cs`). Die Nachrichten sind gebaut, das Programm verbreitet trotzdem alles. Ob das so bleiben soll, steht nirgends.
 
 ## Liste 1: Meldungen
 

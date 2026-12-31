@@ -302,6 +302,25 @@ public static partial class Red
                     Console.WriteLine($"    1963 bis 1977: am Berg tot {berg}, davon nicht eingerechnet: verschollen {ver}; im Merkbuch der Liegenden: {w.Kern.Verschollene.Alle.Count}");
                     foreach (var o in orte) Console.WriteLine("      " + o);
                 }
+                else if (fall == "halt_aus")
+                {
+                    int du = k.Spieler; Ohne(k); k.Geld.Bekomme(du, 500000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[du].Kletterer.Koennen[i] = 9; foreach (var alt in k.Fahrten.Von(du).ToArray()) k.Fahrten.Heraus(alt, du, Ausfallgrund.Abgesagt);
+                    var schon = new HashSet<int>();
+                    foreach (var (an, i0) in new[] { (true, 0), (false, 1), (true, 2), (false, 3) })
+                    {
+                        k.Kalender.SetzeHalt(Anhaltegrund.Einladung, an); foreach (var alt in k.Fahrten.Von(du).ToArray()) k.Fahrten.Heraus(alt, du, Ausfallgrund.Abgesagt); k.BisZu(k.Heute); Ohne(k);
+                        int a = k.Bestand.Lebende.First(p => p.Nummer != du && !schon.Contains(p.Nummer) && !k.Beziehungen.Kennt(du, p.Nummer) && p.Kletterer.Frau == false && k.Fahrten.Frei(p.Nummer, k.Heute, k.Heute.AddDays(400))).Nummer; schon.Add(a);
+                        BekannteTests.Befreunde(k, du, a, 90, 90); k.Geld.Bekomme(a, 500000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[a].Kletterer.Koennen[i] = 9; Ohne(k);
+                        Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", du, new[] { du }, k.Heute.AddDays(200 + i0 * 365), 60)).Fahrt); Ohne(k);
+                        if (t is null) { Console.WriteLine("    keine Fahrt, Lage " + k.Lage); continue; }
+                        k.BisZu(k.Heute); var texte = new List<string>();
+                        k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(t.Nr, a));
+                        var bis = k.Heute.AddDays(30);
+                        for (int i = 0; i < 80 && (i == 0 || k.Heute < bis); i++) { var v = k.BisZu(bis); foreach (var h in v.Halte) if (h.Text is { } r) { var x = Satz(de, r); texte.Add($"{h.Grund} [{r.Schluessel}] {x}"); } foreach (var q in k.Fragen.Offen.ToArray()) if (k.Fragen.Finde(q.Nr) is not null) k.Fragen.Beantworte(q.Nr, q.Vorschlag); }
+                        Console.WriteLine($"    Anhalten bei Einladungen {(an ? "an" : "aus")}: {k.Bestand[a].Name}, dabei {t.Leute.Contains(a)}, gehörte Sätze: {texte.Count}");
+                        foreach (var x in texte.Where(t => !t.StartsWith("Frage")).Take(6)) Console.WriteLine("      " + x);
+                    }
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);
