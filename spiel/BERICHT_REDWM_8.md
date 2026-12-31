@@ -188,6 +188,27 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** offen (vielleicht liefert der Berg diese Anlässe noch nicht).
 - **Wo noch:** Die offene Liste, Zeile 73, nennt nur andere Anlässe.
 
+### F27 · Art 26 · Schwere C · Die 12-Leute-Grenze der Trekkingberge gilt nie
+- **Der Spieler erlebt:** Er kann mit 16 Leuten auf einen Trekkingberg in Nepal, obwohl höchstens 12 erlaubt sind.
+- **Nachstellen:** `red ziel --faelle gross`: Imja Tse, April 2005, angenommen mit 16 Leuten.
+- **Erwartet (Konzept, Genehmigungstabelle):** höchstens 12.
+- **Ursache:** `hoechstens_leute` wird bei den einzelnen Bergen nicht geladen (Genehmigungsregeln.cs, `_einzelne`).
+- **Wo noch:** alle 18 Trekkingberge und die Liste ab 2002. Bei den Länderregeln (15, 12) greift die Grenze beim Antrag.
+
+### F28 · Art 26, 32 · Schwere B · Im Kriegsgebiet kommt trotzdem der Hubschrauber
+- **Der Spieler erlebt:** Am Noshaq 1990 oder am Pik Slesova 2000 herrscht Krieg, die Rettung per Hubschrauber gibt es trotzdem.
+- **Nachstellen:** `red ziel --faelle krieg`: beide melden "Krieg" und "Hubschrauber True".
+- **Erwartet (Konzept, Kriegsgebiete):** Es kommt kein Hubschrauber.
+- **Ursache:** Die Rettung richtet sich nur nach Gegend und Jahr (`Notfallregeln.Dienst`), nach Krieg fragt nur die Versicherung.
+- **Wo noch:** alle Kriegsgegenden, in denen es sonst einen Hubschrauber gibt (Hoher Hindukusch 1979 bis 2002, Pamir-Alai 2000 bis 2001). Gilt auch für die Teams fern vom Spieler.
+
+### F29 · Art 26 · Schwere B · Partner und Familie stört der Krieg nicht
+- **Der Spieler erlebt:** Er will in ein Kriegsgebiet, die Familie ist genauso einverstanden wie im Frieden.
+- **Nachstellen:** `red ziel --faelle krieg_partner`: Noshaq 1975 (sicher) und 1990 (Krieg), beide Male "Einverstanden".
+- **Erwartet (Konzept, Kriegsgebiete):** Partner und Familie raten ab.
+- **Ursache:** Die Gefahrenstufe (`Privatleben.Klingt`) kennt Höhe, Dauer, Wand, Tote, Winter und Alleingang, keinen Krieg.
+- **Wo noch:** alle Kriegsgegenden. Auch der Ärger zu Hause nach der Tour rechnet mit derselben Stufe.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.
@@ -197,6 +218,8 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **V3 · Art 7:** Verspätete Anreise, Freilassung nach einer Entführung, Weiterziehen zum nächsten Berg, größere Bekanntheit und ein erreichtes kleines Ziel schicken nur ein Zeichen, auf das niemand einen Satz schreibt. Nicht durchgespielt.
 
 - **V4 · Art 7:** Nach einer Tour verschwindet verlorene oder kaputte Ausrüstung (in den Läufen viermal das Seil) ohne Satz im Kern. Ob der Tourbericht am Berg das nennt, habe ich nicht geprüft.
+- **V5:** Die Höchstzahl der Leute (15, 12) wird nur beim Antrag geprüft, nicht mehr bei der Entscheidung am Monatsende. Wer dazwischen dazukommt, zählt nicht. In 14 Jahren Spiel kam es nicht vor (43 Expeditionen, zu groß nur die feste erste).
+- **V6:** Beim Umschreiben vor Ort werden die Wartetage des Amts ausgerechnet, aber nirgends benutzt. Das Team zieht offenbar sofort weiter (nur im Programmtext gesehen).
 
 ## Liste 1: Meldungen
 

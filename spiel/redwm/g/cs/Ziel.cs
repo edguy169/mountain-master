@@ -228,6 +228,48 @@ public static partial class Red
                     Console.WriteLine($"    Staatskader: {kader.Length}");
                     foreach (var g in kader.GroupBy(p => k.Geld.Lohn(p.Nummer)).Take(12)) Console.WriteLine($"      Lohn {g.Key} M ({g.Count()} Leute, z. B. Nr {g.First().Nummer})");
                 }
+                else if (fall == "gross")
+                {
+                    int du = k.Spieler; Ohne(k);
+                    var tag = new DateOnly(2005, 4, 1); string berg = k.Regeln.Berge.Alle.First(b => b.Name == "Imja Tse").Id;
+                    var mit = k.Bestand.Lebende.Select(p => p.Nummer).Where(n => n != du && k.Bestand.Alter(n) is > 20 and < 45 && k.Fahrten.Frei(n, tag, tag.AddDays(60))).Take(15).Prepend(du).ToArray();
+                    k.Verteiler.Schritt(() => { var e = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, berg, "", du, mit, tag, 60)); Console.WriteLine(e.Fahrt is { } t ? $"    angenommen mit {t.Leute.Count} Leuten, {t.Abreise:dd.MM.yyyy}" : $"    abgelehnt, verhindert {e.Verhindert.Count}"); }); Ohne(k);
+                    Console.WriteLine($"    {mit.Length} angefragt. {k.Expeditionen.Genehmigung(du, berg, tag, mit.Length)}");
+                }
+                else if (fall == "voll")
+                {
+                    var gesehen = new HashSet<int>(); int zahlN = 0, offen = 0;
+                    for (int t = 0; t < 12 * 14; t++)
+                    {
+                        Ohne(k); k.Weiter(30);
+                        foreach (var f in k.Fahrten.Alle.ToArray())
+                        {
+                            var b = k.Regeln.Berge.Alle.First(x => x.Id == f.Ziel); int max = b.Laender.Contains("Nepal") || b.Laender.Contains("Pakistan") ? 15 : b.Laender.Contains("Indien") ? 12 : 0;
+                            if (max == 0 || f.Art.ToString() != "Expedition" || f.Stand.ToString() == "Geplant" || !gesehen.Add(f.Nr)) continue; zahlN++;
+                            if (f.Leute.Count > max && offen++ < 8) Console.WriteLine($"    Fahrt {f.Nr} {b.Name} {f.Abreise:dd.MM.yyyy}: {f.Leute.Count} Leute (höchstens {max}), Stand {f.Stand}, von {f.Von}, {string.Join("/", b.Laender)}");
+                        }
+                        if (!k.SpielerLebt) break;
+                    }
+                    Console.WriteLine($"    geprüft {zahlN} Expeditionen nach Nepal, Pakistan, Indien bis {k.Heute:yyyy}, zu groß: {offen}");
+                }
+                else if (fall == "krieg")
+                {
+                    var n = k.Kern.Notfallregeln;
+                    foreach (var (nr, jahr, id) in new[] { (163, 1988, "SIULA"), (165, 2000, "SLESOV"), (179, 1990, "NOSHAQ"), (180, 1990, "MIR_SAMIR") })
+                    {
+                        var b = k.Regeln.Berge.Alle.First(x => x.Id.Contains(id)); var d = n.Dienst(n.Region(nr), jahr);
+                        Console.WriteLine($"    {b.Name} {jahr}: {k.Zeit.Sicherheit(b.Id, new DateOnly(jahr, 9, 1))}, Rettung {d.Stufe}, Hubschrauber {d.Hubschrauber}");
+                    }
+                }
+                else if (fall == "krieg_partner")
+                {
+                    Partner(k, 8, false); Ohne(k); var b = k.Regeln.Berge.Alle.First(x => x.Id.Contains("NOSHAQ"));
+                    foreach (int jahr in new[] { 1975, 1990 })
+                    {
+                        var von = new DateOnly(jahr, 7, 1);
+                        Console.WriteLine($"    Noshaq {jahr}: {k.Zeit.Sicherheit(b.Id, von)}, Familie sagt {k.Beziehungen.WasSagtDieFamilie(k.Spieler, b.Id, von, von.AddDays(30))}");
+                    }
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);
