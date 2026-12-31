@@ -43,7 +43,7 @@ public sealed partial class Spielwerte
         if (Eigen) return Seitennamen.Expedition;
         _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
     }
-    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm";
+    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben";
 
     /// <summary>Die eigene Seilschaft steht am Ausgangspunkt. Losgehen ist eine eigene Entscheidung.</summary>
     private void StelleTour(DateOnly tag, bool neu)
@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         StelleRekordbuch(); if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -108,12 +108,13 @@ public sealed partial class Spielwerte
     public JsonObject AmBerg()
     {
         if (Lektion is { } lektion && Gruppe is not null) return Lehrszene(lektion);
-        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
+        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
         bool offen = s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht); double essen = g.Lebende.Select(l => l.Rationen).DefaultIfEmpty(0).Average();
         return new JsonObject
         {
             ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
+            ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", schwach.Wer.Vorname)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
             ["leute"] = Liste(g.Leute.Select(l => Mensch(l.Wer, l.Koerper))), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
@@ -203,7 +204,7 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["zeilen"] = Liste(zeilen) };
+        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["zeilen"] = Liste(zeilen.Concat(Lawinenzeilen())) };
     }
     /// <summary>Was zu dem Ziel gehört, das gerade zu Ende ist, die Zeit auf der Uhr gleich nach den ersten drei Zeilen.</summary>
     private IEnumerable<JsonObject> Zielzeilen() { var z = (_t.Expedition ? Expeditionsbericht() : Tourzeilen()).ToList(); return z.Take(3).Concat(Zeitzeilen()).Concat(z.Skip(3)); }

@@ -41,7 +41,7 @@ public sealed partial class Spielwerte
     {
         _t.Zurueck = false; if (_t.Expedition) { Ex!.FahrHeim(); return NachTag(); }
         if (_t.Letzter is null || _kern.Bergtour!.Verlauf.Stuecke.Count > 0) return Beende();
-        _t.NurGemerkt = true; _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        _t.NurGemerkt = true; MerkeLawinen(); _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     /// <summary>Die Knöpfe dazu: noch ein Ziel, eine andere Route, mit anderen Leuten, nach Hause.</summary>

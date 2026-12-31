@@ -119,6 +119,8 @@ public sealed class Tourstand
     public string Gruppenfrage { get; set; } = "";
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
+    /// <summary>Die Lawinen, die jemanden von ihnen erfasst haben, für den Bericht.</summary>
+    public List<Leiten.Tourlawine> Lawinen { get; set; } = new();
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();
     public Tourbericht? Letzter { get; set; }

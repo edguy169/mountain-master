@@ -12,6 +12,8 @@ public static class Startregeln
     public const int AlterVon = 18, AlterBis = 23;
     /// <summary>Leute aus Vorlagen und gewürfelten Teams (P334, Startwerte).</summary>
     public const int VorlageAlterVon = 20, VorlageEliteAlterVon = 25, VorlageAlterBis = 40;
+    /// <summary>So alt kann man in einer einzelnen Tour oder Expedition jemanden machen. Dort enden die Tabellen in daten/koerper.json. Gewürfelt wird nur bis <see cref="VorlageAlterBis"/>.</summary>
+    public const int WahlAlterBis = 80;
     public const int KoerperHoechstens = 2, CharakterVon = 3, CharakterBis = 6;
     /// <summary>Wie viele Vorlieben die anderen höchstens bekommen (daten/eigenschaften_verteilung.json "anzahl").</summary>
     public const int MagHoechstens = 4, MachtNieHoechstens = 2, GegendHoechstens = 2;
@@ -27,8 +29,8 @@ public static class Startregeln
     public static IReadOnlyList<int> Alter(string land, int jahr) =>
         !Aufnahme(land, jahr) ? Array.Empty<int>() : Staatskader(land, jahr) ? new[] { 20, 21, 22, 23 } : new[] { 18, 19, 20, 21, 22, 23 };
 
-    /// <summary>Bei einer einzelnen Tour geht das Alter so weit hinauf wie bei allen anderen, die man dort mitnimmt (P334).</summary>
-    public static IReadOnlyList<int> AlterEinzeltour(string land, int jahr) => Alter(land, jahr) is { Count: > 0 } a ? Enumerable.Range(a[0], VorlageAlterBis - a[0] + 1).ToArray() : Array.Empty<int>();
+    /// <summary>Bei einer einzelnen Tour geht das Alter bis 80.</summary>
+    public static IReadOnlyList<int> AlterEinzeltour(string land, int jahr) => Alter(land, jahr) is { Count: > 0 } a ? Enumerable.Range(a[0], WahlAlterBis - a[0] + 1).ToArray() : Array.Empty<int>();
 
     // „Wie viel Können jemand bekommt“, Spalten 24 bis 26 und ab 27: 30 solide, 40 erfahren, 50 Könner, 65 Elite, 80 Weltklasse, 100 Legende, je in Prozent
     private static readonly (int Punkte, double Bis26, double Ab27)[] Aeltere = { (30, 43, 43), (40, 29, 28), (50, 14, 14), (65, 9, 9), (80, 5, 5), (100, 0, 1) };
@@ -39,7 +41,7 @@ public static class Startregeln
     {
         if (!Aufnahme(land, jahr)) return Array.Empty<int>();
         int von = stufe == Vorlagenstufe.Elite ? VorlageEliteAlterVon : VorlageAlterVon;
-        return Enumerable.Range(von, VorlageAlterBis - von + 1).ToArray();
+        return Enumerable.Range(von, WahlAlterBis - von + 1).ToArray();
     }
 
     /// <summary>Welche Punkte man in diesem Alter wählen kann.</summary>

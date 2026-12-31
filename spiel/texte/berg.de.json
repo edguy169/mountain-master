@@ -59,21 +59,35 @@
  },
  "berg.kleine_lawine_trifft": {
   "1": "Eine kleine Lawine läuft über dich hinweg. Danach hast du Schnee im Nacken und Herzklopfen.",
-  "4": "Eine kleine Lawine läuft über {wer} hinweg. {wer} steht noch da und schüttelt sich den Schnee ab."
+  "2": "Ein paar Sekunden lang schüttet es Schnee auf dich. Dann ist es vorbei, und du stehst noch da.",
+  "3": "Du duckst dich und lässt den Schnee über dich laufen. Nichts tut weh. Einen Moment brauchst du trotzdem.",
+  "4": "Eine kleine Lawine läuft über {wer} hinweg. {wer} steht noch da und schüttelt sich den Schnee ab.",
+  "5": "Vor lauter Schnee ist {wer} kurz nicht zu sehen. Dann hustet {wer} und winkt.",
+  "6": "{wer} bekommt von oben eine Ladung Schnee ab, wischt sie weg und sagt eine Weile nichts."
  },
  "berg.kleine_lawine_gesehen": {
-  "1": "In Sichtweite rutscht eine kleine Lawine einen Hang hinunter."
+  "1": "In Sichtweite rutscht eine kleine Lawine einen Hang hinunter.",
+  "2": "Drüben löst sich ein wenig Schnee und läuft eine Rinne hinunter.",
+  "3": "Du siehst zu, wie eine kleine Lawine unter den Felsen ausläuft. Es dauert nur ein paar Sekunden."
  },
  "berg.kleine_lawine_gehoert": {
-  "1": "Ganz in der Nähe rutscht Schnee einen Hang hinunter. Du hörst es, sehen kannst du nichts."
+  "1": "Ganz in der Nähe rutscht Schnee einen Hang hinunter. Du hörst es, sehen kannst du nichts.",
+  "2": "In der Nähe zischt es wie Sand auf einem Blechdach. Eine kleine Lawine, irgendwo außer Sicht.",
+  "3": "Nicht weit weg läuft Schnee eine Rinne hinunter, du hörst es. Dann ist es wieder still."
  },
  "berg.beben": {
-  "1": "Der Boden zittert ein paar Sekunden lang. Schnee und kleine Steine rieseln herunter, dann ist es wieder still."
+  "1": "Der Boden zittert ein paar Sekunden lang. Schnee und kleine Steine rieseln herunter, dann ist es wieder still.",
+  "2": "Ein Ruck geht durch den Berg. Du hältst dich fest und horchst.",
+  "3": "Der Fels zittert unter deinen Händen, nur kurz. Du rührst dich erst wieder, als es vorbei ist."
  },
  "berg.beben_stark": {
-  "1": "Der ganze Berg bebt. Eine halbe Minute lang könnt ihr euch kaum auf den Beinen halten, und von allen Seiten donnert es."
+  "1": "Der ganze Berg bebt. Eine halbe Minute lang könnt ihr euch kaum auf den Beinen halten, und von allen Seiten donnert es.",
+  "2": "Der Boden schwankt so stark, dass du auf die Knie fällst. Es hört lange nicht auf.",
+  "3": "Erst ein tiefes Grollen, dann schwankt alles. Von den Wänden ringsum steigt Schneestaub auf."
  },
  "berg.beben_ringsum": {
-  "1": "Auf den Hängen ringsum gehen Lawinen ab, eine nach der anderen."
+  "1": "Auf den Hängen ringsum gehen Lawinen ab, eine nach der anderen.",
+  "2": "Von nah und fern hörst du Lawinen, die das Beben ausgelöst hat.",
+  "3": "Auf der anderen Talseite laufen weiße Wolken die Hänge hinunter."
  }
 }

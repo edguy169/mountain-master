@@ -9,6 +9,9 @@ public static class KleineSeitenTests
     private static JsonObject? Zeile(JsonObject werte, string id) => werte["zeilen"]!.AsArray().Select(z => z!.AsObject()).FirstOrDefault(z => z["id"]!.GetValue<string>() == id);
     private static JsonObject Nimm(SeitenTests.Spieler s, string seite, string zeile, int nr) => s.Sende(seite, "zeile_waehlen", new JsonObject { ["zeile"] = zeile, ["nr"] = nr });
 
+    /// <summary>Alle im Team können genug, damit niemand vor dem Start absagt.</summary>
+    private static void Gut(SeitenTests.Spieler s) { foreach (var n in s.Kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]!.AsArray()) { var k = s.Kern.Kartei.Finde(n!.GetValue<int>())!; for (int i = 0; i < k.Koennen.Length; i++) k.Koennen[i] = Math.Max(k.Koennen[i], (byte)7); } }
+
     /// <summary>Was in der aufgeklappten Liste steht, kommt auch, und zwar in derselben Reihenfolge wie mit den Pfeilen.</summary>
     [Pruefung]
     public static void Jeder_Eintrag_einer_Liste_laesst_sich_waehlen()
@@ -24,7 +27,7 @@ public static class KleineSeitenTests
             }
         }
         Alle("ziel", "jahr", "monat", "route"); Nimm(s, "ziel", "route", 0); s.Sende("ziel", "weiter"); s.Sende("team", "neu"); Alle("heimat", "land", "ort", "alter"); Console.WriteLine($"       {zahl} Einträge gewählt");
-        Ist.Gleich("40", Zeile(s.Werte("heimat"), "alter")!["liste"]!.AsArray()[^1]!.GetValue<string>(), "bis 40"); Ist.Gleich("18", Zeile(s.Werte("heimat"), "alter")!["liste"]!.AsArray()[0]!.GetValue<string>(), "ab 18");
+        Ist.Gleich("80", Zeile(s.Werte("heimat"), "alter")!["liste"]!.AsArray()[^1]!.GetValue<string>(), "bis 80"); Ist.Gleich("18", Zeile(s.Werte("heimat"), "alter")!["liste"]!.AsArray()[0]!.GetValue<string>(), "ab 18");
     }
 
     /// <summary>Gegen die Uhr: Die Uhr läuft nur auf Wunsch, steht nach dem Laden gleich da, und die eigene Bestzeit gilt bei der nächsten Tour.</summary>
@@ -35,7 +38,7 @@ public static class KleineSeitenTests
         try
         {
             using var s = new SeitenTests.Spieler(ordner, 7); s.Sende("start", "neue_tour"); SpielstandSeitenTests.WaehleTod(s, false); for (int i = 0; i < 5 && Zeile(s.Werte("ziel"), "zeit") is null; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "stil", ["richtung"] = 1 });
-            Ist.Wahr(Zeile(s.Werte("ziel"), "zeit_best") is null, "ohne die Wahl steht nichts da"); s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "zeit", ["richtung"] = 1 }); s.Sende("ziel", "weiter"); s.Sende("team", "weiter"); s.Sende("packliste", "los"); Ist.Gleich(0, s.Kern.Werte.Zeituhr.Count, "vor dem Losgehen läuft keine Uhr");
+            Ist.Wahr(Zeile(s.Werte("ziel"), "zeit_best") is null, "ohne die Wahl steht nichts da"); s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "zeit", ["richtung"] = 1 }); s.Sende("ziel", "weiter"); s.Sende("team", "weiter"); Gut(s); s.Sende("packliste", "los"); if (s.Kern.Ablauf.Offen == "frage") s.Sende("frage", "antwort", new JsonObject { ["nr"] = 0 }); Ist.Gleich(0, s.Kern.Werte.Zeituhr.Count, "vor dem Losgehen läuft keine Uhr");
             string seite = s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 0, ["knopf"] = 0 })["seite"]!.GetValue<string>(); Ist.Gleich("berg", seite, "los"); var g = s.Kern.Bergtour!.Gruppen[0]; Ist.Wahr(g.AufZeit, "sie gehen auf Zeit"); int schritte = 0; var zeiten = new List<string>(); bool geladen = false;
             while (seite != "bericht" && schritte++ < 400)
             {
@@ -58,7 +61,7 @@ public static class KleineSeitenTests
             {
                 using var s = new SeitenTests.Spieler(null, saat); s.Sende("start", "neue_tour"); SpielstandSeitenTests.WaehleTod(s, false); s.Kern.Werte.GegendNehmen(karte, ""); while (Zeile(s.Werte("ziel"), "jahr")!["wert"]!.GetValue<string>() != jahr.ToString()) Nimm(s, "ziel", "jahr", jahr - int.Parse(Zeile(s.Werte("ziel"), "jahr")!["liste"]!.AsArray()[0]!.GetValue<string>())); Nimm(s, "ziel", "monat", 6);
                 for (int i = 0; i < 5 && Zeile(s.Werte("ziel"), "zeit") is null; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "stil", ["richtung"] = 1 });
-                s.Sende("ziel", "weiter"); s.Sende("team", "weiter"); s.Sende("packliste", "los"); s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 0, ["knopf"] = 0 });
+                s.Sende("ziel", "weiter"); s.Sende("team", "weiter"); Gut(s); s.Sende("packliste", "los"); if (s.Kern.Ablauf.Offen == "frage") s.Sende("frage", "antwort", new JsonObject { ["nr"] = 0 }); s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 0, ["knopf"] = 0 });
                 for (int n = 0; n < 60 && s.Kern.Ablauf.Seite == "berg"; n++)
                 {
                     s.Werte("berg"); var ort = s.Kern.Werte.Tourort!; da = Math.Max(da, ort.Andere.Count); fragen++; int zu = s.Kern.Ansicht.Bild("berg", s.Kern.Werte.Berg3D!, ort)["leute"]!.AsArray().Count; if (zu > 0) gesehen++; meiste = Math.Max(meiste, zu); s.Sende("berg", "wahl", new JsonObject { ["nr"] = 0 }); if (s.Kern.Ablauf.Offen == "frage") s.Sende("frage", "antwort", new JsonObject { ["nr"] = 0 });

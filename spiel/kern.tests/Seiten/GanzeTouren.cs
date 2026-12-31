@@ -18,7 +18,7 @@ public sealed class GanzeTour : IDisposable
     public string Weg { get; private set; } = "";
 
     public GanzeTour(int nr, TextWriter? aus = null) { _ordner = SeitenTests.NeuerOrdner(); _r = new Random(nr); _s = new SeitenTests.Spieler(_ordner, 1000 + nr); _aus = aus; Hole(); }
-    public Spielkern Kern => _s.Kern;
+    public Spielkern Kern => _s.Kern; internal string Ordner => _ordner;
 
     private string Hier => Drueber ?? Seite;
     private void Hole() { Werte = _s.Werte(Hier); Pruefe(); }

@@ -190,7 +190,7 @@ public sealed class Vorausschau
         IReadOnlyList<EigeneKarte>? karten = null; if (seil.All(l => l.Karte is not null)) { var k = new EigeneKarte[n]; for (int i = 0; i < n; i++) k[i] = seil[i].Karte!; karten = k; }
         Aussicht Frag(Vorgehen v) => karten is null ? U.Frage(leute, st, v, tag, uhr, lauf) : U.FrageGemeinsam(leute, st, v, tag, uhr, lauf, karten);
         var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
-        if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = U.WieWeit(st, n, tag, uhr, karten) }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
+        if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
             // Hinüberpendeln (P346) geht nur auf eine Art. Zurück kommt man nur, wenn noch ein Seil hängt

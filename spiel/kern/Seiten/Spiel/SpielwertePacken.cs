@@ -44,7 +44,7 @@ public sealed partial class Spielwerte
         _bedarfFuer = Packschluessel; return (_bedarf = (p, hoch)).Value;
     }
     private (Packergebnis Liste, double Hoch)? _bedarf; private string? _bedarfFuer;
-    private double[] Kann(IReadOnlyList<Kletterer> leute, double hoehe) => leute.Select(k => _kern.Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoehe, Bewegungsregeln.Lastgelaende.Steil)).ToArray();
+    private double[] Kann(IReadOnlyList<Kletterer> leute, double hoehe) => leute.Select(k => _kern.Unterwegs.Regeln.KannTragen(_kern.Koerperregeln.MitAlter(k, Faehigkeit.Kraft, Anfang), hoehe, Bewegungsregeln.Lastgelaende.Steil)).ToArray();
 
     private string Teilname(Packstueck x)
     {
