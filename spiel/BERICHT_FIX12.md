@@ -13,7 +13,7 @@ Stand 31.12.2026, Chat S4c. Alle elf Punkte sind eingebaut. Neue Zahlen sind kei
 | 5 Unsichere Stellen | Tabelle unten | siehe dort |
 | 6 Testspieler | Kennt die Seiten Route und Linie und den Knopf zum Umplanen. Beide Nebenfunde geprüft | 780 mal Route, 440 mal Linie |
 | 7 Liste | K164, K335 und K873 berichtigt, dazu fünf weitere (K103, K168, K499, K1001, K1053) | |
-| 8 Wand ohne Seil | Es zählt nur das Stück in der Wand mit einer Stelle ab Grad 8. Der Fall aus dem Spielen ist nachgestellt: vorher 25.000 Punkte, jetzt keine. Freerider zählt weiter | Prüfung |
+| 8 Wand ohne Seil | Es zählt nur das Stück in der Wand mit einer Stelle ab Grad 8. Der Fall aus dem Spielen ist nachgestellt: vorher 25.000 Punkte, jetzt keine. Freerider zählt weiter | Beide Routen über die Knöpfe bis zum Bericht gespielt, bleibt als Prüfung |
 | 9 Warnung | Rechnet jetzt wie die Stelle selbst | jede Frage am Berg |
 | 10 Kleine Fehler | Eingebaut, ausgeschaltet. Drei Vorschläge unten | Prüfung, weil aus |
 | 11 Ursache | Jeder Sturz weiß, womit er anfing und warum ihn nichts hielt. Der Tod allein am Seil ist geklärt | jeder Absturz |
@@ -68,7 +68,7 @@ Die Tage im Lager rechnet der Teil von S4e. Schaltet man die Regel dort einfach 
 | Reihenfolge beim Ändern eines Plans | Wartet auf die Karriere. Der Spieler ändert seinen Plan selbst |
 | Vorräte ablegen und Lager abbauen im Lagerbuch | Doppelt. Die Expedition führt ihre Vorräte selbst. Was am Berg liegen bleibt, braucht erst die Karriere |
 | Leere Flaschen wegwerfen | Überflüssig. Am Abend legt jeder seine Flaschen ab, und im Konzept steht dazu nichts |
-| Mit Hochträgern | Wartet. Expeditionen bekommen am Ende noch gar keine Wertung (Frage 4) |
+| Mit Hochträgern | Wartet. Expeditionen bekommen am Ende noch gar keine Wertung (Frage 5) |
 | Notruf | Gehört zum Funk von S4e, steht in `BRUECKE.md` |
 
 ## Punkt 10, drei Vorschläge
@@ -118,7 +118,8 @@ Alle Zahlen in Prozent. B macht aus einer eingeübten Route wieder etwas mit ein
 1. **Kleine Fehler:** A, B oder C? Vorschlag: B, zusammen mit den Kosten am Seil.
 2. **Der Freerider ist im Spiel viel tödlicher als im Konzept** (Können 9: 28 statt 9 %). Die Karte hat neun Stellen mit Grad 8, sicher mehr als in der Rechnung im Konzept. Vorschlag: zuerst die Stellen der Karte mit den echten Seillängen vergleichen, Zahlen bleiben.
 3. **Fernglas zum Mitnehmen:** Die Regel gibt es (wer neue Linien sucht, ist sich damit unterwegs sicherer), einpacken kann man keins. Vorschlag: als Teil in die Packliste, zusammen mit der nächsten Runde Ausrüstung.
-4. **Wertung für Expeditionen:** Am Ende einer Expedition steht nichts von Ansehen, Stil oder Rekord, nur bei Touren. Vorschlag: eigener Auftrag, damit hängt auch „mit Hochträgern“ zusammen.
+4. **Erste freie Begehung:** Am Freerider steht 2016 noch „erste freie Begehung“, obwohl die Hubers ihn 1998 schon frei geklettert sind. Die Karte sagt bei Routen nach 1962 nicht, ob sie frei gemacht wurden, das Spiel nimmt bei schweren Routen dann Haken an. Vorschlag: Die Angabe bei den Routen ab 1963 nachtragen, im Text der Karte steht sie meistens schon („5.13a frei“).
+5. **Wertung für Expeditionen:** Am Ende einer Expedition steht nichts von Ansehen, Stil oder Rekord, nur bei Touren. Vorschlag: eigener Auftrag, damit hängt auch „mit Hochträgern“ zusammen.
 
 ## Annahmen (im Code markiert)
 
@@ -130,6 +131,8 @@ Alle Zahlen in Prozent. B macht aus einer eingeübten Route wieder etwas mit ein
 ## Nebenbei gefunden und behoben
 
 - **Absturz des Programms:** Nach dem Laden unten eine andere Route wählen und losgehen brach ab. S4e hat denselben Fehler gleichzeitig behoben.
+- **Freerider ohne Seil zählte nicht immer.** Wer danach abseilte, galt manchmal nur als „allein“ statt „allein ohne Seil“, weil das erste Abseilen durch Runden noch zum Aufstieg zählte. Dann gab es weder Rekord noch Preis.
+- **Nach dem Laden lag das alte Gepäck im Rucksack.** Das war der zweite Nebenfund (die Leute standen anders da). Wer unten ankam, sich erst umsah und dann eine Route wählte, packte neu, nach dem Laden hatte er aber wieder die Sachen von der Ankunft. Deshalb wurden auf einmal andere zum Flicken eingeteilt.
 - Im Bericht hieß die Route nach dem Laden anders („The Nose“ statt „The Nose, free“).
 - Wer sich ohne Seil an einem brechenden Griff hielt, erschrak nicht, obwohl das Konzept es verlangt.
 - Der Spielstand der eigenen Karte sah je nach Laden verschieden aus, gewusst hat die Figur aber dasselbe.

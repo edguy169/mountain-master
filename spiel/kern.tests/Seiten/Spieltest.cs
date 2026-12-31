@@ -39,6 +39,24 @@ public static class Spieltest
         var g = MountainMaster.Tests.Welt.Probenhilfe.Gelaende(Ort.Yosemite); var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!; var pendel = nose.Pendel.Select(x => x.Glied).ToArray(); var keine = Array.Empty<MountainMaster.Kern.Route>();
         Ist.Wahr(MountainMaster.Kern.Linien.Umgehung.Suche(g, nose.Felder, pendel, keine, _ => false) is null, "ringsum glatt, dann geht es nicht"); var frei = MountainMaster.Kern.Linien.Umgehung.Suche(g, nose.Felder, pendel, keine)!; Ist.Gleich(0, MountainMaster.Kern.Linien.Umgehung.Pendel(g, frei).Length, "kein Pendel mehr"); Ist.Gleich(nose.Felder[^1], frei[^1], "oben dasselbe Ende"); Ist.Wahr(frei.Except(nose.Felder).Count() >= pendel.Length, "an jedem Pendel ein neues Stück"); Ist.Gleich(frei.Length, frei.Distinct().Count(), "kein Feld zweimal");
     }
+    /// <summary>FIX-12, Nebenfund aus RED-E: Erst ansehen, dann eine Route nehmen und packen. Nach dem Laden hat jeder die neuen Sachen und nicht die von der Ankunft.</summary>
+    [Pruefung] public static void Neu_gepackt_bleibt_nach_dem_Laden()
+    {
+        using var t = new GanzeTour(5); StelleEin(t, Plaene["nose_haken"] with { Leute = 4, Route = "Look at it first" }, false); t.Klick("vorspulen", ("wie", "tag")); Nimm(t, "Nose"); t.Klick("los"); if ((t.Drueber ?? t.Seite) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        string Sachen() => string.Join("; ", t.Kern.Expedition!.Leute.Select(l => $"{l.Nummer}: {l.M.Geher.LastKg:0.0} kg, " + string.Join(",", l.M.Geher.Ausstattung.Alle.Select(a => $"{a.Teil} {a.Geraet.Zustand}").Order())));
+        string vorher = Sachen(); t.Lade(); Ist.Gleich(vorher, Sachen(), "nach dem Laden");
+    }
+    /// <summary>FIX-12, Punkt 8, über die Knöpfe: Ohne Seil den Freerider hinauf steht der Preis für die Wand im Bericht, über die East Ledges nicht.</summary>
+    [Pruefung] public static void Wand_ohne_Seil_im_Bericht()
+    {
+        foreach (string plan in new[] { "ostleiste_solo", "freerider_solo" }) for (int nr = 0; ; nr++) { Ist.Wahr(nr < 6, plan + ": sechsmal nicht hinaufgekommen"); string b = OhneSeil(plan, nr); if (!b.Contains("You were on top and came back", StringComparison.Ordinal)) continue; Ist.Gleich(plan == "freerider_solo", b.Contains(Preiszeile, StringComparison.Ordinal), plan + ": " + b); break; }
+    }
+    private const string Preiszeile = "One of the great firsts in climbing";
+    /// <summary>Mit Können 10, bei trockenem Fels und ohne umzukehren.</summary>
+    public static string OhneSeil(string plan, int nr)
+    {
+        using var t = new GanzeTour(nr); var p = Plaene[plan]; StelleEin(t, p); var k = t.Kern.Kartei.Finde(t.Kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]![0]!.GetValue<int>())!; k.Koennen = k.Koennen.Select(_ => (byte)10).ToArray(); return Spiele(t, p, null, true);
+    }
     private static void Nimm(GanzeTour t, string route) { int n = t.Werte["jetzt"]!.AsArray()[0]!["knoepfe"]!.AsArray().Select(S).ToList().FindIndex(x => x is "Choose a route" or "Change the route"); if (n >= 0) t.Klick("jetzt", ("nr", 0), ("knopf", n)); else { t.Klick("plan"); t.Klick("aendern", ("id", "route")); } Ist.Gleich(Seitennamen.Route, t.Seite, "die Seite mit den Routen"); var r = t.Werte["routen"]!.AsArray().First(x => S(x!["name"]).Contains(route, StringComparison.Ordinal))!; if (!r["an"]!.GetValue<bool>()) t.Klick("waehlen", ("id", S(r["id"]))); t.Klick("planen"); }
     private static void Pruefe(string plan, string stufe) { using var t = new GanzeTour(2); Streng = true; Stufe = stufe; try { StelleEin(t, Plaene[plan]); string b = Spiele(t, Plaene[plan]); if (plan != "everest") Ist.Wahr(b.Contains("Summit:", StringComparison.Ordinal), "so kommt er nicht hinauf: " + b); } finally { Streng = false; Stufe = null; } }
 
@@ -50,6 +68,8 @@ public static class Spieltest
         ["nose"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 1),
         ["nose2"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 2),
         ["nose_haken"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 6, "Camps and fixed ropes", false, 2),
+        ["freerider_solo"] = new("massiv_09_yosemite", ElCap, "Freerider", 2016, 6, "Alone without a rope", true, 1),
+        ["ostleiste_solo"] = new("massiv_09_yosemite", ElCap, "East Ledges", 2016, 6, "Alone without a rope", true, 1),
         ["everest"] = new("massiv_01_everest", Everest, "South Col", 1975, 4, "Siege", false, 6),
     };
 
@@ -60,12 +80,12 @@ public static class Spieltest
     public static void StelleEin(GanzeTour t, Plan p, bool packt = true)
     {
         t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", p.Karte), ("berg", p.Berg)); Bis(t, "jahr", w => w == p.Jahr.ToString()); string monat = new DateTime(2000, p.Monat, 1).ToString("MMMM", System.Globalization.CultureInfo.InvariantCulture); Bis(t, "monat", w => w == monat);
-        Bis(t, "route", w => w.Contains(p.Route, StringComparison.OrdinalIgnoreCase)); Bis(t, "stil", w => w == p.Stil); Bis(t, "frei", w => w == (p.Frei ? "Yes" : "No")); t.Klick("weiter");
+        Bis(t, "route", w => w.Contains(p.Route, StringComparison.OrdinalIgnoreCase)); Bis(t, "stil", w => w == p.Stil); if (t.Werte["zeilen"]!.AsArray().Any(z => S(z!["id"]) == "frei")) Bis(t, "frei", w => w == (p.Frei ? "Yes" : "No")); t.Klick("weiter");
         for (int i = 0; i < 9 && !t.Werte["vorlage"]!.GetValue<string>().Contains(Stufe ?? p.Stufe, StringComparison.Ordinal); i++) t.Klick("vorlage_aendern", ("richtung", 1));
         // Sich selbst kann man nicht austauschen, die eigene Figur bekommt deshalb das Können der Vorlage
         List<int> Team() => t.Kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]!.AsArray().Select(n => n!.GetValue<int>()).ToList();
         while (Team().Count > 1) t.Klick("weg", ("nr", 1)); t.Klick("aus_vorlage"); var kartei = t.Kern.Kartei; var team = Team(); kartei.Finde(team[0])!.Koennen = kartei.Finde(team[^1])!.Koennen.ToArray(); t.Klick("weg", ("nr", team.Count - 1));
-        for (int i = 1; i < p.Leute; i++) t.Klick("aus_vorlage"); t.Klick("weiter");
+        for (int i = 1; i < p.Leute; i++) t.Klick("aus_vorlage"); if (p.Stil.StartsWith("Alone", StringComparison.Ordinal)) { t.Klick("zurueck"); Bis(t, "stil", w => w == p.Stil); t.Klick("weiter"); } t.Klick("weiter");       // der Zweite von eben hat „allein“ aufgehoben
     }
 
     public static bool Streng; public static string? Stufe;
@@ -74,7 +94,7 @@ public static class Spieltest
     public static string Jetzt(GanzeTour t) => string.Join(" || ", t.Werte["jetzt"]!.AsArray().Select(j => S(j!["titel"]) + (j["grund"] is { } g && S(g).Length > 0 ? " (" + S(g) + ")" : "") + " [" + string.Join("|", j["knoepfe"]!.AsArray().Select(S)) + "]"));
 
     /// <summary>Spielt bis zum Bericht. Gibt die Zeilen des Berichts.</summary>
-    public static string Spiele(GanzeTour t, Plan p, TextWriter? aus = null)
+    public static string Spiele(GanzeTour t, Plan p, TextWriter? aus = null, bool wartetBesser = false)
     {
         t.Klick("los"); if ((t.Drueber ?? t.Seite) == Seitennamen.Frage) { aus?.WriteLine("Frage: " + t.Werte.ToJsonString()); t.Klick("antwort", ("nr", 0)); } string vorher = ""; int gewartet = 0; var umgekehrt = new Dictionary<string, int>(); if (aus is not null) Etappen(t, aus);
         for (int n = 0; ; n++)
@@ -87,13 +107,13 @@ public static class Spieltest
                 var w = t.Werte["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(w.Count > 0, "Sackgasse am Berg"); if (w.Count > 1) aus?.WriteLine($"      {S(t.Werte["leiste"]!["uhr"])} {S(t.Werte["titel"])}: {string.Join(" / ", w.Select(x => S(x!["name"]) + (S(x["art"]).Length > 0 ? " <" + S(x["meinung"]) + ">" : "")))}");
                 // Was die Figur für zu gefährlich hält, lässt er sein. Mag sie es nur nicht, macht er es, und ist er dort schon einmal umgekehrt, versucht er es doch
                 if (w.Count > 1 && S(w[0]!["art"]).Length > 0) umgekehrt[S(t.Werte["titel"])] = umgekehrt.GetValueOrDefault(S(t.Werte["titel"])) + 1;
-                t.Klick("wahl", ("nr", (w.FirstOrDefault(x => S(x!["art"]).Length == 0 || S(x["meinung"]).Contains("might work") || umgekehrt.GetValueOrDefault(S(t.Werte["titel"])) >= 2) ?? w[0])!["nr"]!.DeepClone())); continue;
+                if (wartetBesser && w.FirstOrDefault(x => S(x!["name"]) == "Go on") is { } hin) { t.Klick("wahl", ("nr", hin["nr"]!.DeepClone())); continue; } t.Klick("wahl", ("nr", (w.FirstOrDefault(x => S(x!["art"]).Length == 0 || S(x["meinung"]).Contains("might work") || umgekehrt.GetValueOrDefault(S(t.Werte["titel"])) >= 2) ?? w[0])!["nr"]!.DeepClone())); continue;
             }
             Ist.Gleich(Seitennamen.Expedition, hier, "unerwartete Seite"); var j = t.Werte["jetzt"]!.AsArray(); string jetzt = Jetzt(t), plan = string.Join("; ", t.Werte["plan"]!.AsArray().Select(x => S(x!["name"]) + " " + S(x["wert"])));
             if (aus is not null && jetzt != vorher) aus.WriteLine($"{S(t.Werte["leiste"]!["datum"])} {S(t.Werte["leiste"]!["ort"])} | {jetzt} | {plan}"); vorher = jetzt;
             if (Streng) Ist.Wahr(j.Count > 0 && j.Any(x => S(x!["grund"]).Length > 0 || x["knoepfe"]!.AsArray().Count > 1), "unter „Was jetzt?“ steht nicht, warum: " + jetzt); var erster = j.FirstOrDefault(x => x!["knoepfe"]!.AsArray() is { Count: > 0 } k && !S(k[0]).Contains("back"));
             bool wartet = erster is not null && S(erster["knoepfe"]![0]).Contains("anyway"); gewartet = wartet ? gewartet + 1 : 0;          // zehn Tage wartet er auf gutes Wetter, dann geht er trotzdem los
-            if (erster is null || wartet && gewartet < 10) t.Klick("vorspulen", ("wie", t.Werte["abstieg"]!.GetValue<bool>() ? "ereignis" : "tag")); else t.Klick("jetzt", ("nr", erster["nr"]!.DeepClone()), ("knopf", 0));
+            if (wartetBesser && jetzt.Contains("Better wait", StringComparison.Ordinal) && n < 200) { t.Klick("vorspulen", ("wie", "tag")); continue; } if (erster is null || wartet && gewartet < 10) t.Klick("vorspulen", ("wie", t.Werte["abstieg"]!.GetValue<bool>() ? "ereignis" : "tag")); else t.Klick("jetzt", ("nr", erster["nr"]!.DeepClone()), ("knopf", 0));
         }
         return string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}"));
     }
@@ -109,6 +129,7 @@ public static class Spieltest
     public static int Lauf(string plan, int ab, int zahl, TextWriter aus)
     {
         if (plan == "umgehung") { var k = KletterHilfe.Neu(1); k.Betrete(Ort.Karte("massiv_09_yosemite")!); var g = k.Gelaende!; foreach (var r in g.Routen.Where(r => r.Pendel.Length > 0)) foreach (int jahr in new[] { 1970, 2015 }) { var f = MountainMaster.Kern.Linien.Umgehung.Suche(g, r.Felder, r.Pendel.Select(p => p.Glied).ToArray(), g.Routen.Where(x => x.Ziel == r.Ziel && !x.OhneLinie && x.Felder.Length > 1 && (x.Jahr ?? 0) <= jahr)); aus.WriteLine($"{r.Name} {jahr}: vorher {r.Felder.Length} Felder, schwerste {r.Felder.Max(x => g.Fels[x])}, Pendel {string.Join(",", r.Pendel.Select(p => p.Glied))}, frei " + (f is null ? "nein" : $"{f.Length} Felder, schwerste {f.Max(x => g.Fels[x])}, neu {string.Join(" ", f.Except(r.Felder).Select(x => $"{g.Z[x]:0}m/{g.Fels[x]}"))}")); } return 0; }
+        if (plan.EndsWith("_10", StringComparison.Ordinal)) { for (int i = ab; i < ab + zahl; i++) aus.WriteLine($"{plan} {i}: {OhneSeil(plan[..^3], i)}"); return 0; }
         int rot = 0; for (int i = ab; i < ab + zahl; i++) { using var t = new GanzeTour(i); try { var p = Plaene[plan]; StelleEin(t, p); aus.WriteLine($"== {plan} {i}"); aus.WriteLine("BERICHT " + Spiele(t, p, aus) + $" | {t.Klicks} Klicks"); } catch (Exception e) { rot++; aus.WriteLine("ROT " + (e is PruefungFehlt ? e.Message : e.ToString()) + "\n  Weg:" + t.Weg[Math.Max(0, t.Weg.Length - 700)..]); } aus.Flush(); }
         return rot;
     }

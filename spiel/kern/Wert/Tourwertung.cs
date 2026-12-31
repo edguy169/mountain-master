@@ -40,6 +40,8 @@ public sealed class Tourwertung
     private sealed record Ankunft(double Um, DateOnly Tag, int Ort, int BergOrt, IReadOnlyList<int> Leute, int? Chef);
     private sealed record Geleistet(Leistung Leistung, bool Winter, bool OhneFlasche, IReadOnlyList<Ankunft> Wo, IReadOnlyList<Tourstueck> Stuecke, (int Wand, int Gipfel)? Gerade);
 
+    /// <summary>Knapp eine halbe Sekunde, in Stunden. Das erste Abseilen beginnt in dem Augenblick, in dem er oben ankommt. Gerundet lag es manchmal davor und zählte zum Aufstieg, dann war er nicht mehr ohne Seil.</summary>
+    private const double Gleichzeitig = 1e-4;
     private double Zeit(Tourverlauf v, Tourstueck s) => v.Seit(s.Tag, s.Uhr);
 
     private List<Geleistet> Leistungen(Tourverlauf v, int k)
@@ -131,7 +133,7 @@ public sealed class Tourwertung
 
     private Geleistet Bewerte(Tourverlauf v, int k, Tourstueck[] stuecke, List<Ankunft> ziele, double start)
     {
-        var letzte = stuecke.Where(s => Zeit(v, s) < ziele[^1].Um).ToArray();
+        var letzte = stuecke.Where(s => Zeit(v, s) < ziele[^1].Um - Gleichzeitig).ToArray();
         int rang = Rang(v, k, letzte, start); bool ohneSeil = rang == 6;
         bool flasche = v.Von(k).Any(s => s.MitFlasche.Contains(k));
         var gipfel = new List<Gipfelleistung>(); var wieOft = new List<int>(); double vorher = double.NegativeInfinity; (int, int)? gerade = null; bool winter = false;
@@ -139,7 +141,7 @@ public sealed class Tourwertung
         {
             var z = ziele[i];
             // Zum ersten Gipfel zählt nur der Weg hinauf, danach alles, was ihn mit dem vorigen verbindet
-            var teil = stuecke.Where(s => Zeit(v, s) >= vorher && Zeit(v, s) < z.Um && (i > 0 || !s.Abwaerts)).ToArray();
+            var teil = stuecke.Where(s => Zeit(v, s) >= vorher - Gleichzeitig && Zeit(v, s) < z.Um - Gleichzeitig && (i > 0 || !s.Abwaerts)).ToArray();
             vorher = z.Um;
             var felder = Kette(teil);
             if (z.Ort >= 0 && _g.Orte[z.Ort].Feld is int gf and >= 0 && (felder.Count == 0 || felder[^1] != gf) && felder.Count > 0 && _g.SindNachbarn(felder[^1], gf)) felder.Add(gf);

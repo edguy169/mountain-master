@@ -262,6 +262,8 @@ public sealed partial class Spielkern
     private void SpeichereExpedition(JsonObject stand)
     {
         if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); if (_expeditionskarte!.Zeltfelder is { Length: > 0 } zl) o["zelte"] = new JsonArray(zl.Select(n => (JsonNode?)n).ToArray()); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
+        // Wer unten eine Route nimmt oder wechselt, hat neu gepackt. Die alte Tour steht noch im Spielstand, ihre Leute gelten dann nicht mehr (FIX-12, sonst lagen nach dem Laden die alten Sachen im Rucksack)
+        var alte = Bergtour?.Gruppen.SelectMany(g => g.Leute).Where(m => x.Leute.FirstOrDefault(l => l.Nummer == m.Nummer) is { } l && !ReferenceEquals(l.M, m)).Select(m => m.Nummer).Distinct().ToArray(); if (alte is { Length: > 0 }) o["neu_gepackt"] = new JsonArray(alte.Select(n => (JsonNode?)n).ToArray());
         if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
@@ -272,7 +274,7 @@ public sealed partial class Spielkern
         {
             _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default); if (o["zelte"] is JsonArray zl) _expeditionskarte.Zeltfelder = zl.Select(n => n!.GetValue<int>()).ToArray();
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
-            var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
+            var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new(); if (o["neu_gepackt"] is JsonArray np) foreach (var n in np) unterwegs.Remove(n!.GetValue<int>());
             Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));
             if (o["etappe"] is JsonArray e && Bergtour is not null) { var z = e.Take(6).Select(n => n!.GetValue<int>()).ToArray(); _etappenweg = e.Count > 6 ? e[6]!.GetValue<double>() : 0; _etappenauftrag = new Tagesauftrag(z[0], (Tagwerk)z[1], z[2], z[3], z[4], z[5] == 1); _etappe = Bergtour; }
         }

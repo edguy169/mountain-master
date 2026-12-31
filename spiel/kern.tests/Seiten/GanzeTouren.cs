@@ -40,7 +40,7 @@ public sealed class GanzeTour : IDisposable
     }
 
     /// <summary>Mitten im Spiel aufhören, in einem neuen Kern weitermachen. Es muss dasselbe dastehen.</summary>
-    private void Lade()
+    internal void Lade()
     {
         string vorher = Werte.ToJsonString(), seite = Hier, wurf = string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (Kern.Werte.IstAbenteuer) Ist.Gleich(wurf, string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos, "das Laden würfelt nicht");
         if (seite is Seitennamen.Route or Seitennamen.Linie) { Ist.Wahr(Hier == Kern.Werte.TourSeite, "vom Plan geht es nach dem Laden zur Tour"); return; }        // die 3D-Karte lädt erst, wenn man sie wieder aufmacht
