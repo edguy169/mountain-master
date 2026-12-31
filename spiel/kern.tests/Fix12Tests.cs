@@ -145,7 +145,7 @@ public static class Fix12Tests
     public static void Bohrhaken_stehen_im_Verlauf()
     {
         // 1963 war hier noch keiner, und glatte Stellen gehen nur mit Bohrhaken
-        var neu = BewegungHilfe.Welt(Ort.Yosemite, 1963, 1).Gelaende.Routen.First(r => r.Name == "Neptune"); double bohr = 0, haken = 0; int gemeldet = 0; for (int nr = 0; nr < 6 && bohr <= 0; nr++) { var a = Umkehrtouren.Lauf(new Umkehrtouren.Fall(Probetouren.Alle[3] with { Auf = neu.Id }, Zielgewicht.Gross, 7, 7, 8), nr, 7); bohr += a.Tour.Verlauf.Stuecke.Sum(s => s.Bohrhaken); haken += a.Tour.Verlauf.Stuecke.Sum(s => s.Haken); gemeldet += a.Tour.Ereignisse.Count(e => e.Kennung == "berg.bohrhaken"); }
+        double bohr = 0, haken = 0; int gemeldet = 0; foreach (var neu in BewegungHilfe.Welt(Ort.Yosemite, 1963, 1).Gelaende.Routen.Where(r => r.Jahr > 1970 && r.Felder.Length > 1 && r.Ziel.EndsWith("EL_CAPITAN", StringComparison.Ordinal))) for (int nr = 0; nr < 3 && bohr <= 0; nr++) { var a = Umkehrtouren.Lauf(new Umkehrtouren.Fall(Probetouren.Alle[3] with { Auf = neu.Id }, Zielgewicht.Gross, 7, 7, 8), nr, 7); bohr += a.Tour.Verlauf.Stuecke.Sum(s => s.Bohrhaken); haken += a.Tour.Verlauf.Stuecke.Sum(s => s.Haken); gemeldet += a.Tour.Ereignisse.Count(e => e.Kennung == "berg.bohrhaken"); }
         Ist.Wahr(bohr > 0 && haken > 0, $"{bohr:0.0} Bohrhaken, {haken:0.0} andere, {gemeldet} mal gemeldet");
     }
 

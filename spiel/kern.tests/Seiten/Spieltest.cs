@@ -63,29 +63,31 @@ public static class Spieltest
     public const string ElCap = "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN", Everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
     /// <param name="Route">Ein Stück vom Namen, leer für die, die dasteht.</param>
     public sealed record Plan(string Karte, string Berg, string Route, int Jahr, int Monat, string Stil, bool Frei, int Leute, string Stufe = "Elite");
+    public const string Freisolo = "Free solo";
     public static readonly Dictionary<string, Plan> Plaene = new()
     {
         ["nose"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 1),
         ["nose2"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 11, "Camps and fixed ropes", true, 2),
         ["nose_haken"] = new("massiv_09_yosemite", ElCap, "Nose", 1968, 6, "Camps and fixed ropes", false, 2),
-        ["freerider_solo"] = new("massiv_09_yosemite", ElCap, "Freerider", 2016, 6, "Alone without a rope", true, 1),
-        ["ostleiste_solo"] = new("massiv_09_yosemite", ElCap, "East Ledges", 2016, 6, "Alone without a rope", true, 1),
+        ["freerider_solo"] = new("massiv_09_yosemite", ElCap, "Freerider", 2016, 6, Freisolo, true, 1),
+        ["ostleiste_solo"] = new("massiv_09_yosemite", ElCap, "East Ledges", 2016, 6, Freisolo, true, 1),
         ["everest"] = new("massiv_01_everest", Everest, "South Col", 1975, 4, "Siege", false, 6),
     };
 
     public static string Zeile(GanzeTour t, string id) => t.Werte["zeilen"]!.AsArray().First(z => z!["id"]!.GetValue<string>() == id)!["wert"]!.GetValue<string>();
     private static void Bis(GanzeTour t, string id, Func<string, bool> gut, int richtung = 1) { for (int i = 0; i < 80 && !gut(Zeile(t, id)); i++) t.Klick("zeile_aendern", ("zeile", id), ("richtung", richtung)); Ist.Wahr(gut(Zeile(t, id)), $"{id} lässt sich nicht einstellen, es steht {Zeile(t, id)}"); }
 
+    private static void Stil(GanzeTour t, Plan p) { if (p.Stil != Freisolo) { Bis(t, "stil", w => w == p.Stil); return; } Bis(t, "stil", w => w is "One push" or "Alpine style"); Bis(t, "solo", w => w == "Solo"); Bis(t, "freisolo", w => w == "Yes"); }
     /// <summary>Vom Start bis zur Packliste.</summary>
     public static void StelleEin(GanzeTour t, Plan p, bool packt = true)
     {
         t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", p.Karte), ("berg", p.Berg)); Bis(t, "jahr", w => w == p.Jahr.ToString()); string monat = new DateTime(2000, p.Monat, 1).ToString("MMMM", System.Globalization.CultureInfo.InvariantCulture); Bis(t, "monat", w => w == monat);
-        Bis(t, "route", w => w.Contains(p.Route, StringComparison.OrdinalIgnoreCase)); Bis(t, "stil", w => w == p.Stil); if (t.Werte["zeilen"]!.AsArray().Any(z => S(z!["id"]) == "frei")) Bis(t, "frei", w => w == (p.Frei ? "Yes" : "No")); t.Klick("weiter");
+        Bis(t, "route", w => w.Contains(p.Route, StringComparison.OrdinalIgnoreCase)); Stil(t, p); if (t.Werte["zeilen"]!.AsArray().Any(z => S(z!["id"]) == "frei")) Bis(t, "frei", w => w == (p.Frei ? "Yes" : "No")); t.Klick("weiter");
         for (int i = 0; i < 9 && !t.Werte["vorlage"]!.GetValue<string>().Contains(Stufe ?? p.Stufe, StringComparison.Ordinal); i++) t.Klick("vorlage_aendern", ("richtung", 1));
         // Sich selbst kann man nicht austauschen, die eigene Figur bekommt deshalb das Können der Vorlage
         List<int> Team() => t.Kern.Werte.Stand()["vorher"]!["Teams"]![0]!["Leute"]!.AsArray().Select(n => n!.GetValue<int>()).ToList();
         while (Team().Count > 1) t.Klick("weg", ("nr", 1)); t.Klick("aus_vorlage"); var kartei = t.Kern.Kartei; var team = Team(); kartei.Finde(team[0])!.Koennen = kartei.Finde(team[^1])!.Koennen.ToArray(); t.Klick("weg", ("nr", team.Count - 1));
-        for (int i = 1; i < p.Leute; i++) t.Klick("aus_vorlage"); if (p.Stil.StartsWith("Alone", StringComparison.Ordinal)) { t.Klick("zurueck"); Bis(t, "stil", w => w == p.Stil); t.Klick("weiter"); } t.Klick("weiter");       // der Zweite von eben hat „allein“ aufgehoben
+        for (int i = 1; i < p.Leute; i++) t.Klick("aus_vorlage"); if (p.Stil == Freisolo) { t.Klick("zurueck"); Stil(t, p); t.Klick("weiter"); } t.Klick("weiter");       // der Zweite von eben hat „allein“ aufgehoben
     }
 
     public static bool Streng; public static string? Stufe;
