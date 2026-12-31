@@ -82,6 +82,7 @@ public sealed partial class Beziehungsthema
         Frage("mitkommen", (f, w) => NimmtPartnerMit((int)f.Zahl, w));
         Frage("aussprache", (f, w) => Aussprache(w));
         Frage("antrag", (f, w) => { if (w == 0 && HabPartner) Heirate(K.Spieler, Ich); });
+        Frage("zusammenziehen", (f, w) => { if (w == 0 && HabPartner && f.Von == Er) Frage(Privatfrage.Zusammenziehen); });
         Frage("kinderwunsch", (f, w) => { if (w == 0) Z.Kinderwunsch = true; });
         Auf<MonatVorbei>(_ => { if (K.SpielerLebt) MonatMitPartner(); });
         Auf<FahrtGeplant>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) ErfaehrtPlan(m.Fahrt); });
@@ -260,7 +261,7 @@ public sealed partial class Beziehungsthema
         if (l.HatPartner && Z.Kaufwunsch == 0 && !LebtLieber(z) && K.Geld.KannKaufen(ich) is not null) { Z.Kaufwunsch = Tag; Schreibe(er, TextRef.Von("karriere_beziehungen.will_kaufen", ("wer", Name(er)))); }
         if (!HeiratenWollen()) return;
         KinderWollen();
-        if (l.Heirat == 0 && !l.WohntMit && Z.NeinZusammen == 0 && Tag - l.Seit > D.Heirat.MonateZusammen * 30.44 && KopfReicht(er)) { Z.NeinZusammen = 1; Schreibe(er, TextRef.Von("karriere_beziehungen.will_zusammenziehen", ("wer", Name(er)))); }
+        if (l.Heirat == 0 && !l.WohntMit && Z.NeinZusammen == 0 && Tag - l.Seit > D.Heirat.MonateZusammen * 30.44 && KopfReicht(er)) { Z.NeinZusammen = 1; Schreibe(er, TextRef.Von("karriere_beziehungen.will_zusammenziehen", ("wer", Name(er)))); Stelle("zusammenziehen", TextRef.Von("karriere_beziehungen.frage_zusammenziehen", ("wer", Name(er))), new[] { "zusammenziehen_ja", "zusammenziehen_spaeter" }, 0, 1, 30, er); if (!HabPartner) return; }
         PruefeTrennung(false);
     }
     private double MonatsAnteilWeg()
@@ -415,11 +416,12 @@ public sealed partial class Beziehungsthema
     private Partnerarbeit SpielerPartnerarbeit(Leben l) => K.Bestand[l.Partner].Art != Personenart.Angehoeriger ? new("", 0) : new(K.Geld.Beruf(l.Partner), BleibtZuhause(l.Partner) || Z.AlleinSeit > 0 ? 0 : 1);
     public int KontoBei(int wer) => K.Bestand.Finde(wer) is { Art: Personenart.Angehoeriger } && _leben.Finde(wer) is { HatPartner: true, Partner: > 0 } l ? l.Partner : 0;
 
-    /// <summary>Mit dem eigenen Kind los (P200). Mehrere gehen auch, ihre Nummern stehen mit Komma dahinter. Allein schafft man höchstens drei.</summary>
+    /// <summary>Mit dem eigenen Kind los (P200). Mehrere gehen auch, ihre Nummern stehen mit Komma dahinter. Wie viele man allein schafft, hängt davon ab, was ihr macht.</summary>
     private void MitDemKind(string angabe, double anteil)
     {
         if (anteil < .999) return;
-        foreach (string t in angabe.Split(',').Take(3)) if (int.TryParse(t, out int nr) && K.Leute.Kind(K.Spieler, nr) is { } kind && K.Leute.KindMitnehmen(K.Spieler, nr)) Schreibe(0, TextRef.Von(kind.HatSpass ? "karriere_beziehungen.kind_spass" : "karriere_beziehungen.kind_naja"));
+        var alle = angabe.Split(',').Where(t => int.TryParse(t, out _)).Select(t => int.Parse(t, System.Globalization.CultureInfo.InvariantCulture)).ToArray();
+        foreach (int nr in alle.Take(K.Leute.KinderJeErwachsenem(K.Spieler, alle))) if (K.Leute.Kind(K.Spieler, nr) is { } kind && K.Leute.KindMitnehmen(K.Spieler, nr)) Schreibe(0, TextRef.Von(kind.HatSpass ? "karriere_beziehungen.kind_spass" : "karriere_beziehungen.kind_naja"));
     }
     private void TrifftFreund(int wer, double anteil)
     {

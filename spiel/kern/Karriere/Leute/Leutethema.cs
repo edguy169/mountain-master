@@ -84,6 +84,7 @@ public sealed partial class Leutethema : Thema, ILeute
     public Karrierestand StandAmAnfang(int wer) => _person.Finde(wer)?.Stand ?? Karrierestand.Aktiv;
     public int PartnerAmAnfang(int wer) => _person.Finde(wer)?.Partner ?? 0;
     public int Elternteil(int wer) => _person.Finde(wer)?.Eltern ?? 0;
+    public IReadOnlyList<int> Eltern(int wer) => _person.Finde(wer) is { Eltern: > 0 } p ? p.Eltern2 > 0 ? new[] { p.Eltern, p.Eltern2 } : new[] { p.Eltern } : Array.Empty<int>();
     public void IstKindVon(int wer, int elternteil) { if (_person.Finde(wer) is { } p) p.Eltern = elternteil; }
     public void VergissKinder(int wer) { K.Vormerkliste.StreicheAlle("leute/kind", wer); _kinder.RemoveAll(k => k.Eltern == wer); }
     /// <summary>Die Freunde und Mentoren aus der Kindheit gehörten zum alten Spieler.</summary>

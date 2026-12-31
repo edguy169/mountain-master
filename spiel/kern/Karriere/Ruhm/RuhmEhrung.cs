@@ -46,7 +46,7 @@ public sealed partial class Ruhmthema
     public double Gehoer(int wer)
     {
         double a = Ansehen(wer); var g = Ehren.GetProperty("gehoer"); if (Ehrung(wer) is var e and not Ehrenart.Keine) a = Math.Max(a, g.GetProperty(e == Ehrenart.HallOfFame ? "hall_of_fame" : "preis").GetDouble());
-        return K.Leute.Elternteil(wer) is > 0 and var eltern && K.Bestand.Alter(wer) < Ehren.GetProperty("kind_bis_alter").GetInt32() ? Math.Max(a, Lebenswerk(eltern)) : a;
+        return K.Leute.Eltern(wer) is { Count: > 0 } eltern && K.Bestand.Alter(wer) < Ehren.GetProperty("kind_bis_alter").GetInt32() ? Math.Max(a, eltern.Max(Lebenswerk)) : a;
     }
 
     // ---- Wer 1963 schon geehrt war -----------------------------------------------------------------------------------------------------------------------------

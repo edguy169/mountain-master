@@ -10,6 +10,8 @@ internal sealed class Person
     public Karrierestand Stand;
     /// <summary>Fester Partner und kletternder Elternteil, 0 ohne.</summary>
     public int Partner, Eltern;
+    /// <summary>Klettern beide Eltern, der andere.</summary>
+    public int Eltern2;
     /// <summary>Tag, seit dem er an seinem Ort wohnt, 0 heißt seit immer.</summary>
     public int WohntSeit;
     /// <summary>Tag, an dem ein Leiter sie zuletzt nicht mitnehmen wollte, 0 nie (P274).</summary>
@@ -22,14 +24,14 @@ internal sealed class Person
     public JsonNode Schreibe()
     {
         var a = new JsonArray(Gerechnet, Unterwegs, Partner);
-        if (Rolle != 0 || Stelle.Length > 0 || Beruf.Length > 0 || Stand != 0 || Eltern != 0 || WohntSeit != 0 || Abgelehnt != 0) { a.Add((int)Rolle); a.Add(Stelle); a.Add(Beruf); a.Add((int)Stand); a.Add(Eltern); a.Add(WohntSeit); a.Add(Abgelehnt); }
+        if (Rolle != 0 || Stelle.Length > 0 || Beruf.Length > 0 || Stand != 0 || Eltern != 0 || WohntSeit != 0 || Abgelehnt != 0 || Eltern2 != 0) { a.Add((int)Rolle); a.Add(Stelle); a.Add(Beruf); a.Add((int)Stand); a.Add(Eltern); a.Add(WohntSeit); a.Add(Abgelehnt); if (Eltern2 != 0) a.Add(Eltern2); }
         return a;
     }
     public static Person Lies(JsonNode n)
     {
         var a = n.AsArray(); int Z(int i) => a[i]!.GetValue<int>();
         var p = new Person { Gerechnet = Z(0), Unterwegs = Z(1), Partner = Z(2) };
-        if (a.Count > 3) { p.Rolle = (Leuterolle)Z(3); p.Stelle = a[4]!.GetValue<string>(); p.Beruf = a[5]!.GetValue<string>(); p.Stand = (Karrierestand)Z(6); p.Eltern = Z(7); p.WohntSeit = Z(8); p.Abgelehnt = Z(9); }
+        if (a.Count > 3) { p.Rolle = (Leuterolle)Z(3); p.Stelle = a[4]!.GetValue<string>(); p.Beruf = a[5]!.GetValue<string>(); p.Stand = (Karrierestand)Z(6); p.Eltern = Z(7); p.WohntSeit = Z(8); p.Abgelehnt = Z(9); if (a.Count > 10) p.Eltern2 = Z(10); }
         return p;
     }
 }

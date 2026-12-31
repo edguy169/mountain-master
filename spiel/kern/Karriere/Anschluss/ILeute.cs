@@ -65,6 +65,8 @@ public interface ILeute
     bool HoertNichtAuf(int wer) => false;
     /// <summary>Der Elternteil, der auch klettert, 0 wenn es keinen gibt (P197).</summary>
     int Elternteil(int wer) => 0;
+    /// <summary>Beide kletternden Eltern, oder der eine.</summary>
+    IReadOnlyList<int> Eltern(int wer) => Elternteil(wer) is > 0 and var e ? new[] { e } : Array.Empty<int>();
     /// <summary>Er ist das Kind von diesem. Für ein Kind, das erst jetzt anfängt zu klettern (P199).</summary>
     void IstKindVon(int wer, int elternteil) { }
     /// <summary>Seine Kinder gab es nie (P198). Nur für jemanden, der ab jetzt der Spieler ist.</summary>
@@ -138,7 +140,10 @@ public interface ILeute
     /// <summary>Ein Verein oder der Staat braucht einen neuen Organisator und findet niemanden (P161). Gibt seine Nummer.</summary>
     int NeuerOrganisator(string land, string stelle) => 0;
     /// <summary>Er hat ein Kind, das an diesem Tag geboren ist. Mit 18 klettert es vielleicht selbst (P197). Für Kinder, die im Spiel geboren werden, reicht <see cref="KindGeboren"/>.</summary>
-    void MerkeKind(int elternteil, int nummer, DateOnly geboren) { }
+    /// <param name="anderer">Der andere Elternteil, wenn er auch in der Welt steht.</param>
+    void MerkeKind(int elternteil, int nummer, DateOnly geboren, int anderer = 0) { }
+    /// <summary>So viele Kinder kann er auf die Tour mitnehmen, die für diese Kinder dran ist (P200).</summary>
+    int KinderJeErwachsenem(int elternteil, IReadOnlyList<int> nummern) => 3;
     /// <summary>Er nimmt sein Kind mit und bringt ihm die nächste Stufe bei, oder übt mit ihm. Gibt nein, wenn es dafür noch zu jung ist (P200).</summary>
     bool KindMitnehmen(int elternteil, int nummer, bool gezwungen = false) => false;
 

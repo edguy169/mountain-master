@@ -189,18 +189,18 @@ public sealed partial class Beziehungsthema
     {
         l.Kinder.Add(Tag); int von = l.KindVon; l.KindVon = 0;
         if (Wer(wer).Frau) l.Pause = K.Heute.AddMonths(D.Geburt.PauseBis).DayNumber;
-        Melde(new KindGeboren(wer, l.Kinder.Count));
+        int anderer = von > 0 && Lebt(von) ? von : von == 0 ? l.Partner : 0; Melde(new KindGeboren(wer, l.Kinder.Count, false, anderer));
         SchreibePaar(wer, von != 0 ? 0 : l.Partner, "kind");
         if (von != 0)
         {
             // Inzwischen sind sie getrennt oder der Vater ist tot. Das Kind bleibt bei der Mutter (P202)
             if (!Wer(wer).Frau) { l.Fort.Add(Tag); Unterhalt(wer, l); }
             if (von < 0 || _leben.Finde(von) is not { } v || !Lebt(von)) return;
-            v.Kinder.Add(Tag); v.Fort.Add(Tag); Melde(new KindGeboren(von, v.Kinder.Count, true)); Unterhalt(von, v); return;
+            v.Kinder.Add(Tag); v.Fort.Add(Tag); Melde(new KindGeboren(von, v.Kinder.Count, true, wer)); Unterhalt(von, v); return;
         }
         if (l.Partner == 0 || _leben.Finde(l.Partner) is not { } p) return;
         p.Kinder.Add(Tag); if (Wer(l.Partner).Frau) p.Pause = K.Heute.AddMonths(D.Geburt.PauseBis).DayNumber;
-        Melde(new KindGeboren(l.Partner, p.Kinder.Count, true));
+        Melde(new KindGeboren(l.Partner, p.Kinder.Count, true, wer));
     }
 
     /// <summary>
@@ -268,7 +268,7 @@ public sealed partial class Beziehungsthema
         if (_leben.Finde(wer) is not { Kinder.Count: > 0 } l) return;
         // Klettern beide, zählt das Kind nur einmal, bei der Mutter
         if (l.Partner != 0 && !Wer(wer).Frau && Lebt(l.Partner)) return;
-        for (int i = 0; i < l.Kinder.Count; i++) K.Leute.MerkeKind(wer, i + 1, DateOnly.FromDayNumber(l.Kinder[i]));
+        for (int i = 0; i < l.Kinder.Count; i++) K.Leute.MerkeKind(wer, i + 1, DateOnly.FromDayNumber(l.Kinder[i]), l.Partner != 0 && _leben.Finde(l.Partner)?.Kinder.Contains(l.Kinder[i]) == true ? l.Partner : 0);
     }
 
     // ---- Kletterpaare, einmal im Jahr und nach jeder gemeinsamen Tour (P196, P265) --------------------------------------------------------------------------------------

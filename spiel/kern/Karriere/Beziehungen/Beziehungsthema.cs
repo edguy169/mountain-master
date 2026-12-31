@@ -33,7 +33,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         Auf<Gestorben>(m => { VomOrt(m.Wer, Wer(m.Wer).Heimat); _camper.Remove(m.Wer); Merke(K.Heute.AddDays(1), "beziehungen/vergessen", m.Wer, 0, "", true); });
         Auf<Umgezogen>(m => { VomOrt(m.Wer, m.Von); ZumOrt(m.Wer); });
         Faellig("beziehungen/vergessen", v => Vergiss(v.Wer));
-        Auf<KindKlettert>(m => SindVerwandt(m.Wer, m.Elternteil));
+        Auf<KindKlettert>(m => { SindVerwandt(m.Wer, m.Elternteil); foreach (int e in K.Leute.Eltern(m.Wer)) SindVerwandt(m.Wer, e); });
         VerbindeTouren();
         VerbindeKennen();
         VerbindeStreit();

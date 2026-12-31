@@ -51,7 +51,7 @@ public sealed partial class Ruhmthema
         var a = Zahlen(teil["ich"]); foreach (var p in K.Bestand.Alle) if (_name.Finde(p.Nummer) is { Stand: Karrierestand.Halbrente } && p.Lebt) _halbrente.Add(p.Nummer);
         if (a[0] == K.Spieler) { (_fuerWen, _seit, _gerettet, _geholfen, _schwer) = (a[0], DateOnly.FromDayNumber(a[1]), a[2], a[3], a[4]); (_rivalen, _mentoren) = (Zahlen(teil["rivalen"]), Zahlen(teil["mentoren"])); var k = Zahlen(teil["kinder"]); for (int i = 0; i < k.Length; i += 3) _kinder.Add(new(k[i], k[i + 1], k[i + 2])); return; }
         // Jemand anderes spielt ab jetzt weiter: Briefe und Fragen des alten Spielers gehen ihn nichts an, die Zeitung bleibt
-        (_fuerWen, _seit, _fuer) = (K.Spieler, K.Heute, 0); _post.Clear(); _unterwegs.Clear(); _imKasten.Clear();
+        (_fuerWen, _seit, _fuer) = (K.Spieler, K.Heute, 0); _post.Clear(); _unterwegs.Clear(); _imKasten.Clear(); _freundeVon.Clear();
     }
 }
 

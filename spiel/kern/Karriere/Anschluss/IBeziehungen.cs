@@ -111,7 +111,8 @@ public interface IBeziehungen
     /// <summary>Würde der eine Mentor des anderen, ist er der Typ dafür, hat er Zeit und kann er genug (P273)?</summary>
     bool WuerdeMentor(int mentor, int schueler) => false;
     /// <summary>Würde er das tun (P240)? Gerechnet, nicht gewürfelt: die Versuchung gegen seinen Anstand und die Schwere des Tricks.</summary>
-    bool WuerdeTricksen(int wer, Trick was, int gegen, bool lebenstraum, bool anderer = true) => false;
+    /// <param name="gross">Es geht um ein großes Projekt von ihm. Bei kleineren Touren lohnt es sich kaum.</param>
+    bool WuerdeTricksen(int wer, Trick was, int gegen, bool lebenstraum, bool anderer = true, bool gross = true) => false;
     /// <summary>Was die beiden füreinander sind (P130).</summary>
     Verhaeltnis WieStehen(int wer, int zu) => new(Kennt(wer, zu) ? Freundschaft.Bekannter : Freundschaft.Fremd, false, false, false, false, false, false, false, 0);
     /// <summary>Alle, mit denen er mindestens so gut befreundet ist, nach Nummer.</summary>
@@ -189,8 +190,9 @@ public sealed record Zusammengezogen(int Wer, int Partner) : Meldung;
 public sealed record HaushaltGeaendert(int Wer) : Meldung;
 public sealed record Geheiratet(int Wer, int Partner) : Meldung;
 /// <param name="Nummer">Das wievielte Kind es ist.</param>
+/// <param name="Anderer">Der andere Elternteil, wenn er auch in der Welt steht.</param>
 /// <param name="Zweiter">Beide Eltern klettern, und das hier ist die Meldung für den anderen. Es ist dasselbe Kind.</param>
-public sealed record KindGeboren(int Elternteil, int Nummer, bool Zweiter = false) : Meldung;
+public sealed record KindGeboren(int Elternteil, int Nummer, bool Zweiter = false, int Anderer = 0) : Meldung;
 public sealed record Getrennt(int Wer, int Partner) : Meldung;
 /// <summary>Er weiß jetzt, dass der andere dort etwas vorhat (P238).</summary>
 public sealed record PlanVerraten(int Wer, int An, string Ziel) : Meldung;

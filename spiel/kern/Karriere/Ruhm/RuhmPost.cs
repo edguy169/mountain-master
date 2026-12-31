@@ -18,6 +18,7 @@ public sealed partial class Ruhmthema
         Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "karriere_ruhm.post_tot_berg" : m.Art == Todesart.Verschollen ? "karriere_ruhm.post_verschwunden" : "karriere_ruhm.post_tot", m.Ziel); });
         Auf<Verletzt>(m => { if (m.Schwere >= 3 && K.Bestand.Lebt(m.Wer) && MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Verletzt, m.Wer, "karriere_ruhm.post_verletzt", K.Fahrten.Laufende(m.Wer)?.Ziel ?? ""); });
         Auf<FahrtGeplant>(m => Geruecht(m.Fahrt));
+        Auf<Gestorben>(m => MerkeFreunde(m.Wer));
         K.Fragen.BeiAntwort("ruhm/abschied", (f, wahl) => Abschied((int)f.Zahl, wahl));
     }
 
@@ -86,8 +87,19 @@ public sealed partial class Ruhmthema
     {
         if (!K.SpielerLebt) return; var d = R.D.GetProperty("post").GetProperty("abschied");
         // Wer hingeht, steht den anderen Freunden des Toten danach näher
-        if (wahl == 0) foreach (int w in K.Beziehungen.Bekannte(K.Spieler)) if (K.Beziehungen.Kennt(w, wer)) { K.Beziehungen.Aendere(w, K.Spieler, d[0].GetDouble(), d[1].GetDouble()); K.Beziehungen.Aendere(K.Spieler, w, d[0].GetDouble(), d[1].GetDouble()); }
+        if (wahl == 0) foreach (int w in _freundeVon.GetValueOrDefault(wer, Array.Empty<int>())) if (K.Bestand.Lebt(w) && K.Beziehungen.Kennt(w, K.Spieler)) { K.Beziehungen.Aendere(w, K.Spieler, d[0].GetDouble(), d[1].GetDouble()); K.Beziehungen.Aendere(K.Spieler, w, d[0].GetDouble(), d[1].GetDouble()); }
         if (wahl == 1) _fuer = wer;
+        _freundeVon.Remove(wer);
+    }
+    /// <summary>
+    /// Wer den Toten kannte und den Spieler kennt. Festgehalten wird es am Todestag, denn am Tag danach vergessen ihn alle, und gefragt wird erst nach der Tour.
+    /// </summary>
+    private readonly SortedDictionary<int, int[]> _freundeVon = new();
+    private void MerkeFreunde(int wer)
+    {
+        if (!K.SpielerLebt || K.Fahrten.Laufende(K.Spieler) is not { } f || !f.Leute.Contains(wer)) return;
+        foreach (int alt in _freundeVon.Keys.Where(t => K.Bestand[t].Todestag is not { } am || am < K.Heute.AddYears(-1)).ToArray()) _freundeVon.Remove(alt);
+        _freundeVon[wer] = K.Beziehungen.Bekannte(K.Spieler).Where(w => K.Beziehungen.Kennt(w, wer)).ToArray();
     }
     /// <summary>Für wen der Spieler seine nächste Tour macht. Kommt er oben an, steht es in seinem Rückblick.</summary>
     private int _fuer;
@@ -95,6 +107,6 @@ public sealed partial class Ruhmthema
 
     private static JsonArray Briefe(IEnumerable<Nachricht> l) => new(l.Select(n => (JsonNode?)new JsonArray(n.Nr, n.Tag.DayNumber, (int)n.Art, (int)n.Weg, n.VonWem, n.Ueber, n.Ziel, Textstand.Schreibe(n.Text), n.Gelesen)).ToArray());
     private static IEnumerable<Nachricht> Briefe(JsonNode? l) => l!.AsArray().Select(n => new Nachricht(n![0]!.GetValue<long>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), (Postart)n[2]!.GetValue<int>(), (Postweg)n[3]!.GetValue<int>(), n[4]!.GetValue<int>(), n[5]!.GetValue<int>(), n[6]!.GetValue<string>(), Textstand.Lies(n[7]!.AsArray()), n[8]!.GetValue<bool>()));
-    private void SchreibePost(JsonObject teil) { teil["post"] = Briefe(_post); teil["postweg"] = Briefe(_unterwegs.Values); teil["kasten"] = Briefe(_imKasten); teil["postnr"] = _naechstePost; teil["fuer"] = _fuer; }
-    private void LiesPost(JsonObject teil) { _post.AddRange(Briefe(teil["post"])); foreach (var n in Briefe(teil["postweg"])) _unterwegs[n.Nr] = n; _imKasten.AddRange(Briefe(teil["kasten"])); _naechstePost = teil["postnr"]!.GetValue<long>(); _fuer = teil["fuer"]!.GetValue<int>(); }
+    private void SchreibePost(JsonObject teil) { teil["post"] = Briefe(_post); teil["postweg"] = Briefe(_unterwegs.Values); teil["kasten"] = Briefe(_imKasten); teil["postnr"] = _naechstePost; teil["fuer"] = _fuer; if (_freundeVon.Count > 0) teil["freunde_von"] = new JsonArray(_freundeVon.Select(x => (JsonNode?)new JsonArray(x.Key, new JsonArray(x.Value.Select(w => (JsonNode?)w).ToArray()))).ToArray()); }
+    private void LiesPost(JsonObject teil) { _post.AddRange(Briefe(teil["post"])); foreach (var n in Briefe(teil["postweg"])) _unterwegs[n.Nr] = n; _imKasten.AddRange(Briefe(teil["kasten"])); _naechstePost = teil["postnr"]!.GetValue<long>(); _fuer = teil["fuer"]!.GetValue<int>(); foreach (var n in teil["freunde_von"]?.AsArray() ?? new JsonArray()) _freundeVon[n![0]!.GetValue<int>()] = n[1]!.AsArray().Select(w => w!.GetValue<int>()).ToArray(); }
 }
