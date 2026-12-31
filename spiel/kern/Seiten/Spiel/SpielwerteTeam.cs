@@ -25,12 +25,16 @@ public sealed partial class Spielwerte
                 {
                     ["nr"] = i, ["name"] = k.Name, ["wer"] = T(ich ? "seite.spiel_du" : "seite.spiel_alter_ort", ("alter", k.Alter(Anfang)), ("ort", Ortsname(k.Heimat))),
                     ["woher"] = woher == 0 ? T("seite.spiel_selbst_erstellt") : T(woher > 0 ? "seite.spiel_aus_vorlage" : "seite.spiel_gewuerfelt", ("vorlage", ImSatz(T(Bezeichnungen.Schluessel((Vorlagenstufe)Math.Abs(woher)))))),
-                    ["ich"] = ich, ["werte"] = Faehigkeitsliste(k), ["gesicht"] = Gesicht(k),
+                    ["ich"] = ich, ["leitet"] = WaehltLeiter && n == Leiternummer, ["kann_leiten"] = WaehltLeiter && n != Leiternummer, ["werte"] = Faehigkeitsliste(k), ["gesicht"] = Gesicht(k),
                 };
             })),
             ["abenteuer"] = IstAbenteuer, ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
         };
     }
+    /// <summary>Einen Leiter gibt es nur bei einer Expedition mit Lagern und mehr als einem Menschen.</summary>
+    private bool WaehltLeiter => Eigenes && !IstAbenteuer && Kind is null && Lehre is null && MitLagern && _z.Teams[0].Leute.Count > 1;
+    private int Leiternummer => _z.Teams[0].Leute.Contains(_z.Leitet) ? _z.Leitet : _z.Teams[0].Leute[0];
+    public void LeiterWaehlen(int nr) { if (!_t.Laeuft && WaehltLeiter && nr >= 0 && nr < _z.Teams[0].Leute.Count) _z.Leitet = _z.Teams[0].Leute[nr]; }
     private static readonly Vorlagenstufe[] Stufen = Enum.GetValues<Vorlagenstufe>();
     private Reiseberg Zielberg(TeamStand t) => ReferenceEquals(t, _z.Teams[0]) ? Berg : Gebiet.Berge.FirstOrDefault(b => b.Id == t.Berg) ?? Berg;
 

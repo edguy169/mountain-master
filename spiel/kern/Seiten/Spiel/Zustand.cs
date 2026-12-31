@@ -69,6 +69,8 @@ public sealed class Zustand
     public int Vorlage { get; set; } = 2;
     /// <summary>Woher jemand kommt, 0 selbst erstellt, sonst seine Stufe, negativ wenn sie gewürfelt ist.</summary>
     public Dictionary<int, int> Woher { get; set; } = new();
+    /// <summary>Wer die Expedition leitet, als Nummer der Person. 0 oder jemand, der nicht mehr im Team ist, heißt man selbst (SPIELTEST-2, Punkt 5).</summary>
+    public int Leitet { get; set; }
     public Entwurfstand? Neu { get; set; }
     public int Profil { get; set; }
     /// <summary>Die Leute haben schon eine Tour hinter sich und bleiben, auch wenn sie einmal gewürfelt waren.</summary>

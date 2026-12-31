@@ -81,7 +81,7 @@ public sealed class TeamSeite : WerteSeite
         new Angabe("teams", Typ.Liste, "Namen aller Teams, das eigene zuerst, leer solange es nur das eigene gibt"),
         new Angabe("gezeigt", Typ.Zahl, "Nummer des gezeigten Teams, 0 ist das eigene"),
         new Angabe("ziel", Typ.Liste, "Nur bei weiteren Teams, wohin sie gehen. " + SeitenHilfe.ZeilenText),
-        new Angabe("leute", Typ.Liste, "je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), werte (Liste aus name und wert) und gesicht"),
+        new Angabe("leute", Typ.Liste, "je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), leitet und kann_leiten (ja oder nein, nur bei Expeditionen), werte (Liste aus name und wert) und gesicht"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja vor einem Abenteuer, dann gibt es keine weiteren Teams"),
         new Angabe("vorlage", Typ.Text, "Name der gewählten Vorlage"),
         new Angabe("kann_weiter", Typ.Wahrheit, "nein, solange einem Team Leute fehlen"),
@@ -101,6 +101,7 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("neu", "Create new (Antwort zeige)", _ => { W.NeuBeginnen(); return Seitennamen.Heimat; });
         Auswahl("weg", "Remove (Antwort werte)", d => { W.PersonWeg(Zahl(d, "nr")); return null; }, nr);
         Auswahl("profil", "Profile (Antwort zeige)", d => { W.ProfilWaehlen(Zahl(d, "nr")); return Seitennamen.Profil; }, nr);
+        Auswahl("leiter", "Diese Person leitet die Expedition (Antwort werte)", d => { W.LeiterWaehlen(Zahl(d, "nr")); return null; }, nr);
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Ziel);
         Auswahl("weiter", "Next (Antwort zeige)", _ => W.IstAbenteuer ? Seitennamen.Proviant : W.OhneRoute && !W.TourLaeuft ? kern.GeheLos() : Seitennamen.Packliste);
     }

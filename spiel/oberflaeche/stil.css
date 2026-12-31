@@ -279,6 +279,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ablauf.jetzt { color: var(--weiss); font-weight: 600; } .ablauf.jetzt strong { font-weight: 600; } .ablauf.jetzt i { background: var(--sand); border-color: var(--sand); }
 .streifen .hand { flex: 1 1 0; min-width: 0; max-height: 162px; overflow-y: auto; }
 .ding + .hand { padding-left: 28px; }
+.mitglied .unten .leitet { align-self: center; }
 .streifen .ding { min-width: 0; } .streifen .ding .knoepfe { flex-wrap: wrap; row-gap: 8px; }
 .expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
 .bergkarte { width: 760px; flex: none; }
