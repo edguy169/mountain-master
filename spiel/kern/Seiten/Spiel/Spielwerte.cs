@@ -61,7 +61,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     // ---- Leute ------------------------------------------------------------------------------------------------------------
 
     private Kletterer K(int nummer) => _kern.Kartei[nummer];
-    private DateOnly Anfang => IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new(_z.Jahr, _z.Monat, 1);
+    private DateOnly Anfang => IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new DateOnly(_z.Jahr, _z.Monat, 1).AddDays(_z.Anweg);
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 
     /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>

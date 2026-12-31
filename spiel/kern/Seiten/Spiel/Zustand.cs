@@ -52,6 +52,10 @@ public sealed class Zustand
     public bool Frei { get; set; }
     /// <summary>Statt einer Route: erst ansehen. Die Tour beginnt dann am Ausgangspunkt ohne Linie.</summary>
     public bool ErstAnsehen { get; set; }
+    /// <summary>Der Berg steht noch nicht fest, nur der Ausgangspunkt (Merkliste 10). <see cref="Anweg"/>: so viele Tage geht man von dort zum gewählten Berg.</summary>
+    public bool BergOffen { get; set; }
+    public int Ausgang { get; set; }
+    public int Anweg { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>

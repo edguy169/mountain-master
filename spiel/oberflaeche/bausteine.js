@@ -160,6 +160,7 @@
   /** Ein Foto des Bergs, sonst der Umriss der Route von der Seite. */
   function bergbild(datei, titel, profil) {
     if (datei) return h('img', '.bergbild', { src: 'bild/' + datei, alt: titel, draggable: 'false' });
+    if (!profil.length) return h('div', '.bergbild.ohne');
     return h('div', '.bergbild.ohne', null, umriss(profil.map(function (p) { return [90 + p[0] * 820, 520 - p[1] * 430]; }), 1000, 600));
   }
   function svg(name, eigen) { var e = document.createElementNS('http://www.w3.org/2000/svg', name); for (var k in eigen) e.setAttribute(k, eigen[k]); return e; }

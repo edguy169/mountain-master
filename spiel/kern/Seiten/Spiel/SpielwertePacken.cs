@@ -65,7 +65,7 @@ public sealed partial class Spielwerte
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
-        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
+        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); return aus;
     }
 
