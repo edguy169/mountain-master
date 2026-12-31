@@ -120,6 +120,8 @@ public sealed class Reiseregeln
         }
         if (Flug(a, b, luft, jahr) is { } flug) l.Add(flug);
         if (Schiff(a, b, tag) is { } schiff) l.Add(schiff);
+        // Wer schon dort wohnt, muss nicht reisen, auch nicht in der Antarktis, wo es weder Straße noch Hafen gibt
+        if (l.Count == 0 && luft < 1) l.Add(new(Reiseart.Trampen, 0, 0, a.Name, b.Name));
         return l.OrderBy(x => x.Preis).ThenBy(x => x.Tage).ToArray();
     }
 

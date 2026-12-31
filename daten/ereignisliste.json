@@ -78,6 +78,21 @@
    ]
   }
  },
+ "zuhause": {
+  "was": "Jedes Ereignis mit einer Kennung ab zuhause. steht hier mit allem, was das Spiel dazu weiß (WM-EREIGNISSE). Die Texte sind schlichte Arbeitstexte in spiel/texte/karriere_*.json",
+  "weg": {
+   "frage": "Das Spiel fragt und wartet auf eine Antwort",
+   "tagebuch": "Eine Zeile, die der Spieler liest",
+   "post": "Brief, Telegramm, Anruf oder Mail",
+   "zeitung": "Steht in der Zeitung der Szene",
+   "rueckblick": "Steht im Rückblick am Monatsende",
+   "halt": "Das Spiel hält an und sagt, warum"
+  },
+  "texte": "Welche Schlüssel dazu gehören",
+  "antworten": "So heißen die Antworten in den Schlüsseln, je nach Lage stehen nicht immer alle zur Wahl",
+  "werte": "Was der Text einsetzen oder unterscheiden kann",
+  "bedingungen": "Danach geht das Ereignis anders aus oder klingt anders. naehe heißt, wie nah dem Spieler der ist, um den es geht"
+ },
  "ereignisse": [
   {
    "nr": 1,
@@ -360,7 +375,39 @@
     "schweigen",
     "öffentlich machen"
    ],
-   "beispiel": "In der Zeitung steht, es sei deine Schuld gewesen"
+   "beispiel": "In der Zeitung steht, es sei deine Schuld gewesen",
+   "kennung": "zuhause.schuld",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_schuld"
+   ],
+   "antworten": [
+    "widerspricht",
+    "schweigt",
+    "macht_oeffentlich"
+   ],
+   "werte": [
+    "glauben",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 18,
@@ -373,7 +420,49 @@
     "Machen",
     "lassen"
    ],
-   "beispiel": "Er weiß nichts von deinem Plan"
+   "beispiel": "Er weiß nichts von deinem Plan",
+   "kennung": "zuhause.trick_moeglich",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_nach_berg",
+    "karriere_beziehungen.frage_was_vor",
+    "karriere_beziehungen.frage_bericht"
+   ],
+   "antworten": [
+    "erzaehlt_alles",
+    "erzaehlt_nichts",
+    "leichter_als_wahr",
+    "nur_gefahren",
+    "nur_im_tausch",
+    "schwerer_als_wahr",
+    "nennt_anderes",
+    "sagt_plan",
+    "weicht_aus",
+    "gibt_schuld",
+    "laesst_weg",
+    "wie_es_war"
+   ],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 19,
@@ -383,7 +472,22 @@
    "wo": "News",
    "wann": "Jemand schafft einen 8.000er im Alpinstil",
    "auswahl": [],
-   "beispiel": "Keiner hat geglaubt, dass das geht"
+   "beispiel": "Keiner hat geglaubt, dass das geht",
+   "kennung": "zuhause.alpinstil_achttausender",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_ersteralpinstil",
+    "karriere_ruhm.news_alpinstil"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "zahl",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 20,
@@ -397,7 +501,26 @@
     "kleiner",
     "Halbrente"
    ],
-   "beispiel": "Ist es das noch wert?"
+   "beispiel": "Ist es das noch wert?",
+   "kennung": "zuhause.traum_nach_unglueck",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_noch_unglueck",
+    "karriere_planung.frage_noch_schaden"
+   ],
+   "antworten": [
+    "noch_ja",
+    "noch_sicherer",
+    "noch_nein"
+   ],
+   "werte": [
+    "kinder",
+    "mal",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 21,
@@ -410,7 +533,24 @@
     "Annehmen",
     "ablehnen"
    ],
-   "beispiel": "Ein Fabrikant aus Augsburg will dich unterstützen"
+   "beispiel": "Ein Fabrikant aus Augsburg will dich unterstützen",
+   "kennung": "zuhause.foerderer",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.angebot_foerderer"
+   ],
+   "antworten": [
+    "ja",
+    "nein"
+   ],
+   "werte": [
+    "beitrag",
+    "fixum",
+    "name"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 22,
@@ -424,7 +564,26 @@
     "Annehmen",
     "ablehnen"
    ],
-   "beispiel": "Sie wollen dein Gesicht auf ihrem Katalog"
+   "beispiel": "Sie wollen dein Gesicht auf ihrem Katalog",
+   "kennung": "zuhause.firma",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.angebot_firma"
+   ],
+   "antworten": [
+    "ja",
+    "nein"
+   ],
+   "werte": [
+    "beitrag",
+    "fixum",
+    "jahr",
+    "name",
+    "tage"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 23,
@@ -437,7 +596,25 @@
     "Hingehen",
     "sausen lassen"
    ],
-   "beispiel": "Morgen Fotos, in einer Halle mit falschem Schnee"
+   "beispiel": "Morgen Fotos, in einer Halle mit falschem Schnee",
+   "kennung": "zuhause.auftritt",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_auftritt"
+   ],
+   "antworten": [
+    "hingehen",
+    "sausen_lassen"
+   ],
+   "werte": [
+    "fehlt",
+    "letzter",
+    "name",
+    "tage"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 24,
@@ -450,7 +627,52 @@
     "Verlängern",
     "wechseln"
    ],
-   "beispiel": "Sie suchen jetzt jemand Jüngeres"
+   "beispiel": "Sie suchen jetzt jemand Jüngeres",
+   "kennung": "zuhause.vertrag_vorbei",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.frage_verlaengern",
+    "karriere_geld.er_vertrag_aufgehoert",
+    "karriere_geld.er_vertrag_geber_weg",
+    "karriere_geld.er_vertrag_kader",
+    "karriere_geld.er_vertrag_nichts_passendes",
+    "karriere_geld.er_vertrag_selbst",
+    "karriere_geld.er_vertrag_tage_fehlen",
+    "karriere_geld.er_vertrag_zu_alt",
+    "karriere_geld.er_vertrag_zu_unbekannt",
+    "karriere_geld.er_keine_andere_firma"
+   ],
+   "antworten": [
+    "verlaengern",
+    "wechseln",
+    "aufhoeren"
+   ],
+   "werte": [
+    "alt_beitrag",
+    "alt_fixum",
+    "beitrag",
+    "fixum",
+    "geber",
+    "grund",
+    "jahr",
+    "name",
+    "tage"
+   ],
+   "bedingungen": {
+    "grund": [
+     "tage_fehlen",
+     "nichts_passendes",
+     "zu_alt",
+     "zu_unbekannt",
+     "geber_weg",
+     "kader",
+     "aufgehoert",
+     "selbst"
+    ]
+   }
   },
   {
    "nr": 25,
@@ -484,7 +706,40 @@
    "wo": "Zuhause",
    "wann": "Stiftung sagt Ja oder Nein",
    "auswahl": [],
-   "beispiel": "Leider passt Ihr Vorhaben nicht zu unseren Richtlinien"
+   "beispiel": "Leider passt Ihr Vorhaben nicht zu unseren Richtlinien",
+   "kennung": "zuhause.stiftung",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_stiftung_ja",
+    "karriere_geld.er_stiftung_nein_abgesagtohnegrund",
+    "karriere_geld.er_stiftung_nein_niemandausdemland",
+    "karriere_geld.er_stiftung_nein_passtnicht",
+    "karriere_geld.er_stiftung_nein_plannichtfertig",
+    "karriere_geld.er_stiftung_nein_schonbezahlt",
+    "karriere_geld.er_stiftung_nein_zuweitweg",
+    "karriere_geld.er_stiftung_nein_zuwenig"
+   ],
+   "antworten": [],
+   "werte": [
+    "betrag",
+    "grund",
+    "name",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": [
+     "ja",
+     "zuwenig",
+     "niemandausdemland",
+     "passtnicht",
+     "schonbezahlt",
+     "zuweitweg",
+     "abgesagtohnegrund",
+     "plannichtfertig"
+    ]
+   }
   },
   {
    "nr": 28,
@@ -497,7 +752,36 @@
     "Unterschreiben",
     "lassen"
    ],
-   "beispiel": "Und was ist Ihr Beruf, sagten Sie?"
+   "beispiel": "Und was ist Ihr Beruf, sagten Sie?",
+   "kennung": "zuhause.bank",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.frage_bank",
+    "karriere_geld.er_bank_nein_jung",
+    "karriere_geld.er_bank_nein_lohn",
+    "karriere_geld.er_bank_nein_raten"
+   ],
+   "antworten": [
+    "nicht_unterschreiben",
+    "unterschreiben"
+   ],
+   "werte": [
+    "betrag",
+    "hoechstens",
+    "jahre",
+    "offen",
+    "rate"
+   ],
+   "bedingungen": {
+    "grund": [
+     "jung",
+     "raten",
+     "lohn"
+    ]
+   }
   },
   {
    "nr": 29,
@@ -510,7 +794,25 @@
     "Annehmen",
     "ablehnen"
    ],
-   "beispiel": "Dreihundert Seiten in drei Jahren"
+   "beispiel": "Dreihundert Seiten in drei Jahren",
+   "kennung": "zuhause.verlag",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.verlag_buch",
+    "karriere_geld.verlag_exklusivrechte",
+    "karriere_geld.verlag_film"
+   ],
+   "antworten": [
+    "ja",
+    "nein"
+   ],
+   "werte": [
+    "berg",
+    "vorschuss"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 30,
@@ -520,7 +822,21 @@
    "wo": "Zuhause",
    "wann": "Buch ist fertig und erscheint",
    "auswahl": [],
-   "beispiel": "Es riecht noch nach Druckerschwärze"
+   "beispiel": "Es riecht noch nach Druckerschwärze",
+   "kennung": "zuhause.buch_fertig",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_buch",
+    "karriere_ruhm.news_film"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 31,
@@ -533,7 +849,30 @@
     "Wochenplan ändern",
     "um Aufschub bitten"
    ],
-   "beispiel": "Der Verlag fragt, ob es das Buch überhaupt gibt"
+   "beispiel": "Der Verlag fragt, ob es das Buch überhaupt gibt",
+   "kennung": "zuhause.buch_knapp",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.frage_buch_knapp",
+    "karriere_geld.er_aufschub_ja",
+    "karriere_geld.er_schreibt_mehr",
+    "karriere_geld.er_buch_nicht_geliefert"
+   ],
+   "antworten": [
+    "aufschub",
+    "mehr_schreiben",
+    "nicht_schreiben"
+   ],
+   "werte": [
+    "bis",
+    "fertig",
+    "geld",
+    "vorschuss"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 32,
@@ -546,7 +885,30 @@
     "Halten",
     "sausen lassen"
    ],
-   "beispiel": "Elf Leute, und einer schläft"
+   "beispiel": "Elf Leute, und einer schläft",
+   "kennung": "zuhause.lesung",
+   "weg": [
+    "frage",
+    "post",
+    "halt"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_lesung_buch",
+    "karriere_ruhm.frage_lesung_film",
+    "karriere_ruhm.post_lesungen",
+    "karriere_ruhm.termin_lesungen"
+   ],
+   "antworten": [
+    "lesung_ausfallen",
+    "lesung_halten"
+   ],
+   "werte": [
+    "bis",
+    "naehe",
+    "zahl",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 33,
@@ -556,7 +918,38 @@
    "wo": "Zuhause",
    "wann": "Buch wird Flop, Erfolg oder Bestseller",
    "auswahl": [],
-   "beispiel": "Es liegt jetzt sogar am Bahnhof"
+   "beispiel": "Es liegt jetzt sogar am Bahnhof",
+   "kennung": "zuhause.buch_erfolg",
+   "weg": [
+    "rueckblick",
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.buch_da_bestseller",
+    "karriere_ruhm.buch_da_gut",
+    "karriere_ruhm.buch_da_normal",
+    "karriere_ruhm.buch_da_schlecht",
+    "karriere_ruhm.film_da_bestseller",
+    "karriere_ruhm.film_da_gut",
+    "karriere_ruhm.film_da_normal",
+    "karriere_ruhm.film_da_schlecht",
+    "karriere_ruhm.news_buch_bestseller",
+    "karriere_ruhm.news_film_bestseller"
+   ],
+   "antworten": [],
+   "werte": [
+    "geld",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "ankommen": [
+     "schlecht",
+     "normal",
+     "gut",
+     "bestseller"
+    ]
+   }
   },
   {
    "nr": 34,
@@ -570,7 +963,27 @@
     "kürzer fahren",
     "so lassen"
    ],
-   "beispiel": "Du warst dieses Jahr mehr in Nepal als hier"
+   "beispiel": "Du warst dieses Jahr mehr in Nepal als hier",
+   "kennung": "zuhause.zu_lange_weg",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_zu_lange_weg",
+    "karriere_beziehungen.aerger_zu_lange_weg"
+   ],
+   "antworten": [
+    "kuerzer_fahren",
+    "so_lassen",
+    "zuhoeren"
+   ],
+   "werte": [
+    "naehe",
+    "tage",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 35,
@@ -580,7 +993,31 @@
    "wo": "Zuhause",
    "wann": "Heimkommen nach langer Zeit",
    "auswahl": [],
-   "beispiel": "Die Wohnung riecht fremd"
+   "beispiel": "Die Wohnung riecht fremd",
+   "kennung": "zuhause.heimkommen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.heimkommen_freut",
+    "karriere_beziehungen.heimkommen_gut",
+    "karriere_beziehungen.heimkommen_kuehl"
+   ],
+   "antworten": [],
+   "werte": [
+    "kinder",
+    "naehe",
+    "tage",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "stimmung": [
+     "freut",
+     "gut",
+     "kuehl"
+    ]
+   }
   },
   {
    "nr": 36,
@@ -595,7 +1032,38 @@
     "andere Reise versprechen",
     "Nein"
    ],
-   "beispiel": "Und ich? Ich sitze hier und gieße Blumen?"
+   "beispiel": "Und ich? Ich sitze hier und gieße Blumen?",
+   "kennung": "zuhause.partner_will_mit",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mitkommen_berg",
+    "karriere_beziehungen.frage_mitkommen_lager",
+    "karriere_beziehungen.aerger_nicht_mitgenommen",
+    "karriere_beziehungen.geld_reicht_nicht_mit"
+   ],
+   "antworten": [
+    "andere_reise",
+    "ins_basislager",
+    "nein_bleib",
+    "auf_den_berg"
+   ],
+   "werte": [
+    "grund",
+    "naehe",
+    "wer",
+    "wochen",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": [
+     "abenteuer",
+     "klettert",
+     "allein"
+    ]
+   }
   },
   {
    "nr": 37,
@@ -629,7 +1097,38 @@
     "verschieben",
     "brechen"
    ],
-   "beispiel": "Du hast gesagt, im Sommer"
+   "beispiel": "Du hast gesagt, im Sommer",
+   "kennung": "zuhause.gemeinsame_reise",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_reise_steht_an",
+    "karriere_beziehungen.reise_geplant",
+    "karriere_beziehungen.reise_verschoben",
+    "karriere_beziehungen.reise_geht_nicht",
+    "karriere_beziehungen.reise_vergessen"
+   ],
+   "antworten": [
+    "reise_fahren",
+    "reise_brechen",
+    "reise_verschieben"
+   ],
+   "werte": [
+    "am",
+    "bis",
+    "grund",
+    "naehe",
+    "tage",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": [
+     "geld",
+     "zeit"
+    ]
+   }
   },
   {
    "nr": 40,
@@ -643,7 +1142,31 @@
     "herunterspielen",
     "nichts sagen"
    ],
-   "beispiel": "Was machst du im August?"
+   "beispiel": "Was machst du im August?",
+   "kennung": "zuhause.tour_zu_gefaehrlich",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_gefahr",
+    "karriere_beziehungen.aerger_zu_gefaehrlich",
+    "karriere_beziehungen.doch_gefahren"
+   ],
+   "antworten": [
+    "halb_so_wild",
+    "sagt_nichts",
+    "sagt_wahrheit_gefaehrlich",
+    "sagt_wahrheit_gross"
+   ],
+   "werte": [
+    "naehe",
+    "stufe",
+    "wer",
+    "wochen",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 41,
@@ -656,7 +1179,34 @@
     "Zugeben",
     "abstreiten"
    ],
-   "beispiel": "Halb so wild, hast du gesagt"
+   "beispiel": "Halb so wild, hast du gesagt",
+   "kennung": "zuhause.luege_fliegt_auf",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_luege",
+    "karriere_beziehungen.glaubt_dir"
+   ],
+   "antworten": [
+    "gibt_zu",
+    "streitet_ab"
+   ],
+   "werte": [
+    "grund",
+    "naehe",
+    "stufe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": [
+     "tot",
+     "verletzt",
+     "news"
+    ]
+   }
   },
   {
    "nr": 42,
@@ -669,7 +1219,31 @@
     "Beruhigen",
     "umkehren"
    ],
-   "beispiel": "Komm einfach heim"
+   "beispiel": "Komm einfach heim",
+   "kennung": "zuhause.partner_hat_angst",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_angst",
+    "karriere_beziehungen.umgekehrt_fuer",
+    "karriere_beziehungen.wartet_auf_antwort"
+   ],
+   "antworten": [
+    "beruhigen",
+    "keine_antwort",
+    "umkehren"
+   ],
+   "werte": [
+    "grund",
+    "naehe",
+    "stufe",
+    "weg",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 43,
@@ -679,7 +1253,24 @@
    "wo": "News",
    "wann": "Zwei Kletterer werden ein Paar, heiraten oder trennen sich",
    "auswahl": [],
-   "beispiel": "Jetzt hängen die beiden auch noch zusammen am Seil"
+   "beispiel": "Jetzt hängen die beiden auch noch zusammen am Seil",
+   "kennung": "zuhause.paar_der_szene",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_paar",
+    "karriere_ruhm.news_hochzeit",
+    "karriere_ruhm.news_hochzeit_ohne_namen",
+    "karriere_ruhm.news_trennung"
+   ],
+   "antworten": [],
+   "werte": [
+    "partner",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 44,
@@ -689,7 +1280,24 @@
    "wo": "News",
    "wann": "Nachricht von einer der Expeditionen aus dem Jahr 1963",
    "auswahl": [],
-   "beispiel": "Vom Südsattel fehlt seit gestern jede Meldung"
+   "beispiel": "Vom Südsattel fehlt seit gestern jede Meldung",
+   "kennung": "zuhause.expedition_1963",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_expedition",
+    "karriere_ruhm.news_erstbesteigung"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "land",
+    "route",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 45,
@@ -704,7 +1312,32 @@
     "heimlich nehmen",
     "lassen"
    ],
-   "beispiel": "Das war für das Dach gedacht"
+   "beispiel": "Das war für das Dach gedacht",
+   "kennung": "zuhause.geld_fuer_den_berg",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_geld_berg",
+    "karriere_beziehungen.aerger_zu_teuer"
+   ],
+   "antworten": [
+    "ueberreden",
+    "weniger_nehmen",
+    "heimlich_nehmen",
+    "geld_lassen"
+   ],
+   "werte": [
+    "erlaubt",
+    "geld",
+    "naehe",
+    "stufe",
+    "traum",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 46,
@@ -717,7 +1350,27 @@
     "Zugeben",
     "abstreiten"
    ],
-   "beispiel": "Warum sind auf dem Konto noch 40 Mark?"
+   "beispiel": "Warum sind auf dem Konto noch 40 Mark?",
+   "kennung": "zuhause.heimlich_genommen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_heimlich",
+    "karriere_beziehungen.aerger_heimlich",
+    "karriere_beziehungen.nichts_geaendert"
+   ],
+   "antworten": [
+    "gibt_zu",
+    "streitet_ab"
+   ],
+   "werte": [
+    "naehe",
+    "stufen",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 47,
@@ -730,7 +1383,21 @@
     "Bitten",
     "lassen"
    ],
-   "beispiel": "Sie dreht den Stift in der Hand und unterschreibt nicht"
+   "beispiel": "Sie dreht den Stift in der Hand und unterschreibt nicht",
+   "kennung": "zuhause.haus_nein",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.haus_nein"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "traum",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 48,
@@ -744,7 +1411,28 @@
     "Nein",
     "erst heiraten"
    ],
-   "beispiel": "Und was sagt meine Mutter dazu?"
+   "beispiel": "Und was sagt meine Mutter dazu?",
+   "kennung": "zuhause.zusammenziehen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_zusammenziehen",
+    "karriere_beziehungen.zusammen_ja",
+    "karriere_beziehungen.zusammen_nein"
+   ],
+   "antworten": [
+    "erst_heiraten",
+    "zusammenziehen_ja",
+    "zusammenziehen_spaeter"
+   ],
+   "werte": [
+    "grund",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 49,
@@ -758,7 +1446,31 @@
     "zugeben",
     "zweites Zelt zeigen"
    ],
-   "beispiel": "Und die Dame ist Ihre Frau?"
+   "beispiel": "Und die Dame ist Ihre Frau?",
+   "kennung": "zuhause.polizei_im_zelt",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_polizei",
+    "karriere_beziehungen.polizei_geglaubt",
+    "karriere_beziehungen.polizei_heim",
+    "karriere_beziehungen.polizei_peinlich",
+    "karriere_beziehungen.polizei_zelt"
+   ],
+   "antworten": [
+    "verheiratet_stellen",
+    "zugeben_unverheiratet",
+    "zweites_zelt"
+   ],
+   "werte": [
+    "geld",
+    "jahr",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 50,
@@ -771,7 +1483,24 @@
     "Darauf eingehen",
     "überhören"
    ],
-   "beispiel": "Die Hanna heiratet jetzt auch"
+   "beispiel": "Die Hanna heiratet jetzt auch",
+   "kennung": "zuhause.andeutung",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_andeutung"
+   ],
+   "antworten": [
+    "darauf_eingehen",
+    "ueberhoeren"
+   ],
+   "werte": [
+    "jahre",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 51,
@@ -785,7 +1514,26 @@
     "Nein",
     "noch warten"
    ],
-   "beispiel": "Also gut, dann frage eben ich"
+   "beispiel": "Also gut, dann frage eben ich",
+   "kennung": "zuhause.antrag_vom_partner",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_antrag",
+    "karriere_beziehungen.aerger_will_nicht_heiraten"
+   ],
+   "antworten": [
+    "heiraten_ja",
+    "heiraten_nein",
+    "heiraten_spaeter"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 52,
@@ -798,7 +1546,26 @@
     "Fragen",
     "lassen"
    ],
-   "beispiel": "Auf dem Gipfel, mit klammen Fingern"
+   "beispiel": "Auf dem Gipfel, mit klammen Fingern",
+   "kennung": "zuhause.eigener_antrag",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.antrag_nein_gefuehl",
+    "karriere_beziehungen.antrag_nein_frueh"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": [
+     "gefuehl",
+     "frueh"
+    ]
+   }
   },
   {
    "nr": 53,
@@ -812,7 +1579,30 @@
     "ehrlich sein",
     "ausweichen"
    ],
-   "beispiel": "Nach dem K2, hast du gesagt. Das war vor zwei Jahren"
+   "beispiel": "Nach dem K2, hast du gesagt. Das war vor zwei Jahren",
+   "kennung": "zuhause.hingehalten",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_hingehalten",
+    "karriere_beziehungen.aerger_hingehalten",
+    "karriere_beziehungen.termin_steht",
+    "karriere_beziehungen.termin_vergessen"
+   ],
+   "antworten": [
+    "termin_versprechen",
+    "ehrlich_sein",
+    "ausweichen_heirat"
+   ],
+   "werte": [
+    "bis",
+    "jahre",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 54,
@@ -825,7 +1615,29 @@
     "Groß feiern",
     "klein feiern"
    ],
-   "beispiel": "Dein Seilpartner hält die Rede und vergisst die Hälfte"
+   "beispiel": "Dein Seilpartner hält die Rede und vergisst die Hälfte",
+   "kennung": "zuhause.hochzeit",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_hochzeit",
+    "karriere_beziehungen.hochzeit_gross",
+    "karriere_beziehungen.hochzeit_klein",
+    "karriere_beziehungen.geheiratet"
+   ],
+   "antworten": [
+    "gross_feiern",
+    "klein_feiern"
+   ],
+   "werte": [
+    "gaeste",
+    "geld",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 55,
@@ -838,7 +1650,26 @@
     "Haken setzen",
     "noch nicht"
    ],
-   "beispiel": "Deine Schwester hat jetzt schon zwei"
+   "beispiel": "Deine Schwester hat jetzt schon zwei",
+   "kennung": "zuhause.kinderwunsch",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_kinderwunsch",
+    "karriere_beziehungen.kind_nein",
+    "karriere_beziehungen.kind_nein_jetzt"
+   ],
+   "antworten": [
+    "kind_ja",
+    "kind_spaeter"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 56,
@@ -850,7 +1681,22 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Ich war heute beim Arzt. Setz dich mal hin"
+   "beispiel": "Ich war heute beim Arzt. Setz dich mal hin",
+   "kennung": "zuhause.schwanger",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.partner_schwanger",
+    "karriere_beziehungen.du_schwanger"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wann",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 57,
@@ -862,7 +1708,30 @@
    "auswahl": [
     "Namen geben"
    ],
-   "beispiel": "Es schreit lauter als der Sturm am Nanga Parbat"
+   "beispiel": "Es schreit lauter als der Sturm am Nanga Parbat",
+   "kennung": "zuhause.kind_da",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_kindname",
+    "karriere_beziehungen.kind_da"
+   ],
+   "antworten": [
+    "kindname_a",
+    "kindname_b",
+    "kindname_c"
+   ],
+   "werte": [
+    "a",
+    "b",
+    "c",
+    "naehe",
+    "nummer",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 58,
@@ -876,7 +1745,26 @@
     "sie arbeitet wieder",
     "der Vater bleibt zuhause"
    ],
-   "beispiel": "Das Büro hat angerufen, sie hätten wieder was frei"
+   "beispiel": "Das Büro hat angerufen, sie hätten wieder was frei",
+   "kennung": "zuhause.pause_vorbei",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_pause_vorbei",
+    "karriere_beziehungen.frage_pause_vorbei_du"
+   ],
+   "antworten": [
+    "mutter_bleibt",
+    "mutter_arbeitet",
+    "vater_bleibt"
+   ],
+   "werte": [
+    "fehlt",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 59,
@@ -890,7 +1778,28 @@
     "noch bis zur Tour durchhalten",
     "abwinken"
    ],
-   "beispiel": "Du verdienst wie ein Arzt, und wir wohnen wie die Studenten"
+   "beispiel": "Du verdienst wie ein Arzt, und wir wohnen wie die Studenten",
+   "kennung": "zuhause.zu_wenig_leben",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_zu_wenig_leben",
+    "karriere_beziehungen.aerger_zu_wenig_leben"
+   ],
+   "antworten": [
+    "mehr_goennen",
+    "durchhalten",
+    "abwinken"
+   ],
+   "werte": [
+    "haeuslich",
+    "naehe",
+    "stufen",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 60,
@@ -903,7 +1812,28 @@
     "Besser leben",
     "alles sparen"
    ],
-   "beispiel": "Dann könnten wir ja endlich aus dem Loch raus"
+   "beispiel": "Dann könnten wir ja endlich aus dem Loch raus",
+   "kennung": "zuhause.mehr_verdient",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mehr_verdient",
+    "karriere_beziehungen.leben_besser"
+   ],
+   "antworten": [
+    "besser_leben",
+    "alles_sparen"
+   ],
+   "werte": [
+    "art",
+    "lohn",
+    "naehe",
+    "vorher",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 61,
@@ -917,7 +1847,30 @@
     "noch warten",
     "erst der Berg"
    ],
-   "beispiel": "Haus oder Everest? Das fragst du mich jetzt nicht im Ernst"
+   "beispiel": "Haus oder Everest? Das fragst du mich jetzt nicht im Ernst",
+   "kennung": "zuhause.eigenes_haus",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_kaufen",
+    "karriere_beziehungen.gekauft",
+    "karriere_beziehungen.kauf_geplatzt"
+   ],
+   "antworten": [
+    "kaufen_ja",
+    "kaufen_warten",
+    "erst_der_berg"
+   ],
+   "werte": [
+    "naehe",
+    "preis",
+    "rate",
+    "wer",
+    "wohnung"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 62,
@@ -930,7 +1883,21 @@
     "Fragen",
     "lassen"
    ],
-   "beispiel": "Im Zelt. Das ganze Jahr. Gut, aber ich kriege die trockene Seite"
+   "beispiel": "Im Zelt. Das ganze Jahr. Gut, aber ich kriege die trockene Seite",
+   "kennung": "zuhause.mit_ins_zelt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.zelt_ja",
+    "karriere_beziehungen.zelt_nein"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 63,
@@ -942,7 +1909,34 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Am Nebentisch sitzt der Toni aus Innsbruck und erzählt von der Fleischbank"
+   "beispiel": "Am Nebentisch sitzt der Toni aus Innsbruck und erzählt von der Fleischbank",
+   "kennung": "zuhause.neu_getroffen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.getroffen_beruf",
+    "karriere_beziehungen.getroffen_huette",
+    "karriere_beziehungen.getroffen_klettergarten",
+    "karriere_beziehungen.getroffen_tour",
+    "karriere_beziehungen.getroffen_ueberfreunde",
+    "karriere_beziehungen.getroffen_verein"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "wo": [
+     "klettergarten",
+     "huette",
+     "verein",
+     "tour",
+     "ueberfreunde",
+     "beruf"
+    ]
+   }
   },
   {
    "nr": 64,
@@ -955,7 +1949,42 @@
     "Zusammen losgehen",
     "ein andermal"
    ],
-   "beispiel": "Du schon wieder. Langsam könnten wir auch zusammen gehen"
+   "beispiel": "Du schon wieder. Langsam könnten wir auch zusammen gehen",
+   "kennung": "zuhause.wiedergetroffen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_wiedergetroffen",
+    "karriere_beziehungen.tour_ausgemacht",
+    "karriere_beziehungen.kein_termin"
+   ],
+   "antworten": [
+    "ein_andermal",
+    "zusammen_los"
+   ],
+   "werte": [
+    "am",
+    "naehe",
+    "wer",
+    "wo",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 65,
@@ -968,7 +1997,37 @@
     "Ja",
     "Nein"
    ],
-   "beispiel": "Kann der Toni noch mit? Der ist gut, nur reden tut er nicht viel"
+   "beispiel": "Kann der Toni noch mit? Der ist gut, nur reden tut er nicht viel",
+   "kennung": "zuhause.freund_mitbringen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mitbringen"
+   ],
+   "antworten": [
+    "diesmal_nicht",
+    "kann_mit"
+   ],
+   "werte": [
+    "freund",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 66,
@@ -982,7 +2041,27 @@
     "versprechen, diesmal zuhause zu bleiben",
     "nichts ändern"
    ],
-   "beispiel": "Wenn du im Frühjahr wieder fährst, bin ich weg"
+   "beispiel": "Wenn du im Frühjahr wieder fährst, bin ich weg",
+   "kennung": "zuhause.aussprache",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_aussprache"
+   ],
+   "antworten": [
+    "bleibe_zuhause",
+    "nichts_aendern",
+    "tut_mir_leid"
+   ],
+   "werte": [
+    "grund",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": []
+   }
   },
   {
    "nr": 67,
@@ -995,7 +2074,33 @@
     "Gehen lassen",
     "noch einmal reden"
    ],
-   "beispiel": "Der Schlüssel liegt auf dem Tisch. Grüß den Nanga Parbat von mir"
+   "beispiel": "Der Schlüssel liegt auf dem Tisch. Grüß den Nanga Parbat von mir",
+   "kennung": "zuhause.trennung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_trennung",
+    "karriere_beziehungen.bleibt_doch",
+    "karriere_beziehungen.verlaesst_dich"
+   ],
+   "antworten": [
+    "gehen_lassen",
+    "noch_einmal_reden"
+   ],
+   "werte": [
+    "antwort",
+    "grund",
+    "jahre",
+    "kinder",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": []
+   }
   },
   {
    "nr": 68,
@@ -1008,7 +2113,30 @@
     "Weitermachen",
     "heimfahren"
    ],
-   "beispiel": "Der Brief war vier Wochen unterwegs"
+   "beispiel": "Der Brief war vier Wochen unterwegs",
+   "kennung": "zuhause.trennung_brief",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_trennung_brief"
+   ],
+   "antworten": [
+    "weitermachen",
+    "zurueckschreiben",
+    "heimfahren"
+   ],
+   "werte": [
+    "grund",
+    "jahre",
+    "kinder",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": []
+   }
   },
   {
    "nr": 69,
@@ -1021,7 +2149,24 @@
     "Trennen",
     "lassen"
    ],
-   "beispiel": "Das wird ein langer Abend"
+   "beispiel": "Das wird ein langer Abend",
+   "kennung": "zuhause.du_trennst_dich",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.du_trennst_dich",
+    "karriere_beziehungen.danach_kinder_bei_dir",
+    "karriere_beziehungen.danach_kinder_weg",
+    "karriere_beziehungen.danach_konto"
+   ],
+   "antworten": [],
+   "werte": [
+    "kinder",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 70,
@@ -1033,7 +2178,20 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Na gut. Dann pack halt deinen Rucksack"
+   "beispiel": "Na gut. Dann pack halt deinen Rucksack",
+   "kennung": "zuhause.wieder_gut",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.wieder_gut"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 71,
@@ -1047,7 +2205,31 @@
     "allein ziehen",
     "trennen"
    ],
-   "beispiel": "Nach Chamonix? Ich kann nicht mal Brot bestellen auf Französisch"
+   "beispiel": "Nach Chamonix? Ich kann nicht mal Brot bestellen auf Französisch",
+   "kennung": "zuhause.umzug",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_umzug",
+    "karriere_beziehungen.zieht_mit",
+    "karriere_beziehungen.bleibt_hier",
+    "karriere_beziehungen.ihr_bleibt"
+   ],
+   "antworten": [
+    "hier_bleiben",
+    "allein_ziehen",
+    "sich_trennen"
+   ],
+   "werte": [
+    "am",
+    "grund",
+    "naehe",
+    "ort",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 72,
@@ -1059,7 +2241,21 @@
    "auswahl": [
     "Los"
    ],
-   "beispiel": "Zelt, Seil, Topf. Fertig. Wohin?"
+   "beispiel": "Zelt, Seil, Topf. Fertig. Wohin?",
+   "kennung": "zuhause.zelt_weiter",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.zelt_weiter"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "ort",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 73,
@@ -1073,7 +2269,25 @@
     "ungefährlicheren Traum suchen",
     "Halbrente"
    ],
-   "beispiel": "So klein. Und im Frühjahr wollte ich in die Rupalwand"
+   "beispiel": "So klein. Und im Frühjahr wollte ich in die Rupalwand",
+   "kennung": "zuhause.kind_und_traum",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_noch_kind"
+   ],
+   "antworten": [
+    "noch_ja",
+    "noch_sicherer",
+    "noch_nein"
+   ],
+   "werte": [
+    "kinder",
+    "mal",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 74,
@@ -1085,7 +2299,26 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Für meine Tochter bin ich lieber ein alter Bergführer als ein toter Held"
+   "beispiel": "Für meine Tochter bin ich lieber ein alter Bergführer als ein toter Held",
+   "kennung": "zuhause.halbrente_wegen_kind",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_halbrente_kind"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "grund",
+    "kinder",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": [
+     "kind"
+    ]
+   }
   },
   {
    "nr": 75,
@@ -1099,7 +2332,27 @@
     "Arbeit als Bergführer suchen",
     "sparsam leben"
    ],
-   "beispiel": "Die Bank hat geschrieben. Und der Verlag auch"
+   "beispiel": "Die Bank hat geschrieben. Und der Verlag auch",
+   "kennung": "zuhause.geldsorgen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_geldsorgen"
+   ],
+   "antworten": [
+    "grosse_tour",
+    "bergfuehrer_werden",
+    "andere_arbeit",
+    "sparsam_leben"
+   ],
+   "werte": [
+    "fehlt",
+    "kinder",
+    "monate",
+    "rate"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 76,
@@ -1111,7 +2364,39 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Hab die Wohnung gekündigt. Wenn du mich suchst, ich bin in Chamonix"
+   "beispiel": "Hab die Wohnung gekündigt. Wenn du mich suchst, ich bin in Chamonix",
+   "kennung": "zuhause.bekannte_umgezogen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bekannte_umgezogen",
+    "karriere_beziehungen.bekannte_zelt"
+   ],
+   "antworten": [],
+   "werte": [
+    "grund",
+    "naehe",
+    "nah",
+    "ort",
+    "partner",
+    "von",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 77,
@@ -1123,7 +2408,33 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Miete? Wofür? Ich hab doch einen Schlafsack"
+   "beispiel": "Miete? Wofür? Ich hab doch einen Schlafsack",
+   "kennung": "zuhause.bekannte_aus_dem_zelt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bekannte_aus_zelt_arbeit",
+    "karriere_beziehungen.bekannte_aus_zelt_kind",
+    "karriere_beziehungen.bekannte_aus_zelt_sponsor",
+    "karriere_beziehungen.bekannte_bleibt_im_zelt"
+   ],
+   "antworten": [],
+   "werte": [
+    "grund",
+    "naehe",
+    "ort",
+    "partner",
+    "sponsor",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": [
+     "sponsor",
+     "kind",
+     "arbeit"
+    ]
+   }
   },
   {
    "nr": 78,
@@ -1136,7 +2447,25 @@
     "Kündigen",
     "Job behalten"
    ],
-   "beispiel": "Der Chef hat gefragt, ob ich mir das gut überlegt habe. Hab ich nicht"
+   "beispiel": "Der Chef hat gefragt, ob ich mir das gut überlegt habe. Hab ich nicht",
+   "kennung": "zuhause.reicht_zum_leben",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_stelle"
+   ],
+   "antworten": [
+    "stelle_lassen",
+    "stelle_nehmen"
+   ],
+   "werte": [
+    "beruf",
+    "grund",
+    "jahre",
+    "klettergeld"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 79,
@@ -1149,7 +2478,24 @@
     "Arbeit suchen",
     "weitermachen"
    ],
-   "beispiel": "In der Fabrik suchen sie noch Leute. Keiner hat mich erkannt"
+   "beispiel": "In der Fabrik suchen sie noch Leute. Keiner hat mich erkannt",
+   "kennung": "zuhause.reicht_nicht_mehr",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_arbeit"
+   ],
+   "antworten": [
+    "arbeit_suchen",
+    "weitermachen"
+   ],
+   "werte": [
+    "beruf",
+    "monate",
+    "war"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 80,
@@ -1161,7 +2507,35 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Der Max hat im Büro gekündigt. Wegen dem Buch. Der Max!"
+   "beispiel": "Der Max hat im Büro gekündigt. Wegen dem Buch. Der Max!",
+   "kennung": "zuhause.bekannte_profi",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bekannte_profi"
+   ],
+   "antworten": [],
+   "werte": [
+    "geld",
+    "naehe",
+    "war",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 81,
@@ -1175,7 +2549,38 @@
     "mit ihm losgehen",
     "lassen"
    ],
-   "beispiel": "Sie ist weg. Hast du am Wochenende was vor?"
+   "beispiel": "Sie ist weg. Hast du am Wochenende was vor?",
+   "kennung": "zuhause.freund_getrennt",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_freund_getrennt"
+   ],
+   "antworten": [
+    "anrufen",
+    "mit_ihm_los",
+    "nichts_tun"
+   ],
+   "werte": [
+    "kinder",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 82,
@@ -1189,7 +2594,40 @@
     "zu ihr halten",
     "raushalten"
    ],
-   "beispiel": "Im Juli wollten wir zu viert in die Dolomiten. Jetzt ruft jeder einzeln an"
+   "beispiel": "Im Juli wollten wir zu viert in die Dolomiten. Jetzt ruft jeder einzeln an",
+   "kennung": "zuhause.paar_getrennt",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_paar_getrennt",
+    "karriere_beziehungen.haelt_zu"
+   ],
+   "antworten": [
+    "zu_ihm",
+    "zu_ihr",
+    "raushalten"
+   ],
+   "werte": [
+    "naehe",
+    "partner",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 83,
@@ -1201,7 +2639,38 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Maria arbeitet gerade nicht, und der Kleine braucht Schuhe. Nächstes Jahr vielleicht"
+   "beispiel": "Maria arbeitet gerade nicht, und der Kleine braucht Schuhe. Nächstes Jahr vielleicht",
+   "kennung": "zuhause.freund_geld_fehlt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bekannte_geld_kinder",
+    "karriere_beziehungen.bekannte_geld_fehlt"
+   ],
+   "antworten": [],
+   "werte": [
+    "betrag",
+    "kinder",
+    "naehe",
+    "partner",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 84,
@@ -1214,7 +2683,36 @@
     "Ja",
     "Nein"
    ],
-   "beispiel": "Du hast Talent und keine Ahnung. Das zweite kriegen wir hin"
+   "beispiel": "Du hast Talent und keine Ahnung. Das zweite kriegen wir hin",
+   "kennung": "zuhause.mentor_bietet_sich_an",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mentor_angebot"
+   ],
+   "antworten": [
+    "mentor_ja",
+    "mentor_nein"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 85,
@@ -1227,7 +2725,31 @@
     "Fragen",
     "lassen"
    ],
-   "beispiel": "Ich? Ich kann nicht mal meinem Hund was beibringen"
+   "beispiel": "Ich? Ich kann nicht mal meinem Hund was beibringen",
+   "kennung": "zuhause.mentor_gefragt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.hast_mentor",
+    "karriere_beziehungen.mentor_nein_nicht_besser",
+    "karriere_beziehungen.mentor_nein_voll",
+    "karriere_beziehungen.mentor_nein_will_nicht",
+    "karriere_beziehungen.mentor_nein_zu_jung"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": [
+     "nicht_besser",
+     "zu_jung",
+     "voll",
+     "will_nicht"
+    ]
+   }
   },
   {
    "nr": 86,
@@ -1240,7 +2762,26 @@
     "Ja",
     "Nein"
    ],
-   "beispiel": "Darf ich wieder mit? Ich trag auch das Seil"
+   "beispiel": "Darf ich wieder mit? Ich trag auch das Seil",
+   "kennung": "zuhause.schuetzling_fragt",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mentor_annehmen",
+    "karriere_beziehungen.hast_schuetzling"
+   ],
+   "antworten": [
+    "mentor_ja",
+    "mentor_nein"
+   ],
+   "werte": [
+    "alter",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 87,
@@ -1253,7 +2794,34 @@
     "Zusagen",
     "absagen"
    ],
-   "beispiel": "Ich hab dem Chef gesagt, du kannst spuren. Blamier mich nicht"
+   "beispiel": "Ich hab dem Chef gesagt, du kannst spuren. Blamier mich nicht",
+   "kennung": "zuhause.mentor_empfiehlt",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_fuersprache",
+    "karriere_beziehungen.frage_platz_angebot"
+   ],
+   "antworten": [
+    "nimmt_ihn",
+    "nimmt_ihn_nicht",
+    "ist_dabei",
+    "nicht_dabei"
+   ],
+   "werte": [
+    "dabei",
+    "leiter",
+    "naehe",
+    "schueler",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "dabei": [
+     "1"
+    ]
+   }
   },
   {
    "nr": 88,
@@ -1266,7 +2834,28 @@
     "Vorschlagen",
     "lassen"
    ],
-   "beispiel": "Der Junge ist gut. Gib ihm das Lager zwei"
+   "beispiel": "Der Junge ist gut. Gib ihm das Lager zwei",
+   "kennung": "zuhause.schuetzling_vorschlagen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_vorschlagen",
+    "karriere_beziehungen.vorschlag_ja",
+    "karriere_beziehungen.vorschlag_nein"
+   ],
+   "antworten": [
+    "schlaegt_nicht_vor",
+    "schlaegt_vor"
+   ],
+   "werte": [
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 89,
@@ -1280,7 +2869,27 @@
     "einen Teil zahlen",
     "lassen"
    ],
-   "beispiel": "Mir hat damals auch einer den Flug gezahlt"
+   "beispiel": "Mir hat damals auch einer den Flug gezahlt",
+   "kennung": "zuhause.schuetzling_geld",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mentor_zahlt",
+    "karriere_beziehungen.mentor_hat_gezahlt"
+   ],
+   "antworten": [
+    "zahlt",
+    "zahlt_nicht",
+    "zahlt_die_haelfte"
+   ],
+   "werte": [
+    "betrag",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 90,
@@ -1292,7 +2901,21 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Ab heute gehst du vor. Ich bin alt genug für den Nachstieg"
+   "beispiel": "Ab heute gehst du vor. Ich bin alt genug für den Nachstieg",
+   "kennung": "zuhause.schuetzling_so_gut",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.schuetzling_so_gut",
+    "karriere_beziehungen.mentor_eingeholt"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 91,
@@ -1305,7 +2928,22 @@
     "Fragen",
     "lassen"
    ],
-   "beispiel": "Samstag, fünf Uhr, am Einstieg. Wenn du pünktlich bist, reden wir weiter"
+   "beispiel": "Samstag, fünf Uhr, am Einstieg. Wenn du pünktlich bist, reden wir weiter",
+   "kennung": "zuhause.bester_als_mentor",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.probetour_geplant"
+   ],
+   "antworten": [],
+   "werte": [
+    "am",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 92,
@@ -1317,7 +2955,20 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Komm wieder, wenn du nicht mehr zitterst"
+   "beispiel": "Komm wieder, wenn du nicht mehr zitterst",
+   "kennung": "zuhause.probetour_nichts",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.probetour_nichts"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 93,
@@ -1330,7 +2981,34 @@
     "Zusagen",
     "absagen"
    ],
-   "beispiel": "Ich fahr nicht mehr mit. Aber der Hans fährt, und der schuldet mir was"
+   "beispiel": "Ich fahr nicht mehr mit. Aber der Hans fährt, und der schuldet mir was",
+   "kennung": "zuhause.mentor_empfiehlt_von_zuhause",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_fuersprache",
+    "karriere_beziehungen.frage_platz_angebot"
+   ],
+   "antworten": [
+    "nimmt_ihn",
+    "nimmt_ihn_nicht",
+    "ist_dabei",
+    "nicht_dabei"
+   ],
+   "werte": [
+    "dabei",
+    "leiter",
+    "naehe",
+    "schueler",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "dabei": [
+     "0"
+    ]
+   }
   },
   {
    "nr": 94,
@@ -1473,7 +3151,23 @@
     "auf eigene Art, also neue Route oder Winter",
     "loslassen"
    ],
-   "beispiel": "Er war oben. Vor dir. Deine Figur starrt seit einer Stunde auf dasselbe Foto"
+   "beispiel": "Er war oben. Vor dir. Deine Figur starrt seit einer Stunde auf dasselbe Foto",
+   "kennung": "zuhause.anderer_schneller",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_schneller"
+   ],
+   "antworten": [
+    "schneller_trotzdem",
+    "schneller_eigen",
+    "schneller_lassen"
+   ],
+   "werte": [
+    "berg"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 105,
@@ -1487,7 +3181,46 @@
     "abraten",
     "raushalten"
    ],
-   "beispiel": "Und wenn schon. Der Berg steht ja noch"
+   "beispiel": "Und wenn schon. Der Berg steht ja noch",
+   "kennung": "zuhause.freund_verliert_traum",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_traum_weg_weiter",
+    "karriere_beziehungen.frage_traum_weg_schluss",
+    "karriere_beziehungen.hoert_nicht",
+    "karriere_beziehungen.sucht_neuen_traum",
+    "karriere_beziehungen.bleibt_dran",
+    "karriere_beziehungen.laesst_den_traum"
+   ],
+   "antworten": [
+    "mut_machen",
+    "abraten",
+    "raushalten"
+   ],
+   "werte": [
+    "naehe",
+    "weg",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ],
+    "weg": []
+   }
   },
   {
    "nr": 106,
@@ -1499,7 +3232,21 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Bis auf Weiteres geschlossen. Wie lange das ist, weiß auch der Beamte nicht"
+   "beispiel": "Bis auf Weiteres geschlossen. Wie lange das ist, weiß auch der Beamte nicht",
+   "kennung": "zuhause.traumberg_gesperrt",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_traum_gesperrt"
+   ],
+   "antworten": [],
+   "werte": [
+    "land",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 107,
@@ -1608,7 +3355,21 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Unten wollten sie sich noch überholen. Oben war nur Platz für ein Foto"
+   "beispiel": "Unten wollten sie sich noch überholen. Oben war nur Platz für ein Foto",
+   "kennung": "zuhause.geteilte_erstbesteigung",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_geteilt"
+   ],
+   "antworten": [],
+   "werte": [
+    "mit",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 115,
@@ -1673,7 +3434,57 @@
     "überreden wollen",
     "aufziehen"
    ],
-   "beispiel": "Ich will die Kinder noch mal sehen, bevor sie größer sind als ich"
+   "beispiel": "Ich will die Kinder noch mal sehen, bevor sie größer sind als ich",
+   "kennung": "zuhause.freund_wird_ruhiger",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_ruhiger_alter",
+    "karriere_ruhm.frage_ruhiger_gescheitert",
+    "karriere_ruhm.frage_ruhiger_kein_traum",
+    "karriere_ruhm.frage_ruhiger_kind",
+    "karriere_ruhm.frage_ruhiger_schaden",
+    "karriere_ruhm.frage_ruhiger_toter",
+    "karriere_ruhm.frage_ruhiger_traum",
+    "karriere_ruhm.bleibt_dabei",
+    "karriere_ruhm.macht_doch_weiter"
+   ],
+   "antworten": [
+    "aufziehen",
+    "ueberreden",
+    "verstehen"
+   ],
+   "werte": [
+    "alter",
+    "kinder",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ],
+    "grund": [
+     "traum",
+     "gescheitert",
+     "kein_traum",
+     "kind",
+     "schaden",
+     "alter",
+     "toter"
+    ]
+   }
   },
   {
    "nr": 119,
@@ -1685,7 +3496,39 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Keine Achttausender mehr, sagt er. Seine Frau hat mitgeschrieben"
+   "beispiel": "Keine Achttausender mehr, sagt er. Seine Frau hat mitgeschrieben",
+   "kennung": "zuhause.halbrente",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_halbrente",
+    "karriere_ruhm.news_halbrente_alter",
+    "karriere_ruhm.news_halbrente_gescheitert",
+    "karriere_ruhm.news_halbrente_kein_traum",
+    "karriere_ruhm.news_halbrente_kind",
+    "karriere_ruhm.news_halbrente_schaden",
+    "karriere_ruhm.news_halbrente_toter",
+    "karriere_ruhm.news_halbrente_traum"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "grund",
+    "kinder",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": [
+     "traum",
+     "gescheitert",
+     "kein_traum",
+     "schaden",
+     "alter",
+     "toter"
+    ]
+   }
   },
   {
    "nr": 120,
@@ -1722,7 +3565,24 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Der Pickel hängt jetzt über dem Kamin. Er hängt gerade"
+   "beispiel": "Der Pickel hängt jetzt über dem Kamin. Er hängt gerade",
+   "kennung": "zuhause.rente",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_rente"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "grund",
+    "kinder",
+    "wer"
+   ],
+   "bedingungen": {
+    "grund": []
+   }
   },
   {
    "nr": 123,
@@ -1735,7 +3595,26 @@
     "Freuen",
     "Interview geben"
    ],
-   "beispiel": "Ihr Bild hängt jetzt zwischen zwei Toten. Es ist ein Ehrenplatz"
+   "beispiel": "Ihr Bild hängt jetzt zwischen zwei Toten. Es ist ein Ehrenplatz",
+   "kennung": "zuhause.hall_of_fame",
+   "weg": [
+    "frage",
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_hall_of_fame",
+    "karriere_ruhm.post_hall_of_fame"
+   ],
+   "antworten": [
+    "freuen",
+    "interview_geben"
+   ],
+   "werte": [
+    "alter",
+    "naehe",
+    "touren"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 124,
@@ -1748,7 +3627,38 @@
     "Gratulieren",
     "weiterblättern"
    ],
-   "beispiel": "Er hat sich im Anzug unwohler gefühlt als je in einer Wand"
+   "beispiel": "Er hat sich im Anzug unwohler gefühlt als je in einer Wand",
+   "kennung": "zuhause.andere_hall_of_fame",
+   "weg": [
+    "frage",
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_gratulieren",
+    "karriere_ruhm.news_hall_of_fame"
+   ],
+   "antworten": [
+    "gratulieren",
+    "weiterblaettern"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 125,
@@ -1764,7 +3674,30 @@
     "Film",
     "alles absagen"
    ],
-   "beispiel": "Dürfen wir Sie anrufen? Wir stehen übrigens schon vor der Tür"
+   "beispiel": "Dürfen wir Sie anrufen? Wir stehen übrigens schon vor der Tür",
+   "kennung": "zuhause.anfragen_nach_der_tour",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.vermarkten_frage",
+    "karriere_ruhm.trotzdem_frage"
+   ],
+   "antworten": [
+    "vermarkten_nichts",
+    "vermarkten_interviews",
+    "vermarkten_vortraege",
+    "vermarkten_buch",
+    "vermarkten_dazu_vortraege",
+    "vermarkten_dazu_buch",
+    "trotzdem_nein",
+    "trotzdem_ja"
+   ],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 126,
@@ -1804,7 +3737,41 @@
     "Weiter",
     "als Leiter das Geld verlangen"
    ],
-   "beispiel": "Das Buch heißt Die ganze Wahrheit. Der Anwalt des Leiters liest es gerade"
+   "beispiel": "Das Buch heißt Die ganze Wahrheit. Der Anwalt des Leiters liest es gerade",
+   "kennung": "zuhause.gegen_die_rechte",
+   "weg": [
+    "frage",
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_rechte_geld",
+    "karriere_ruhm.news_gegen_rechte"
+   ],
+   "antworten": [
+    "geld_verlangen",
+    "geld_lassen"
+   ],
+   "werte": [
+    "betrag",
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 129,
@@ -1816,7 +3783,22 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "Er wollte nur noch wandern. Jetzt steht er wieder im Basislager"
+   "beispiel": "Er wollte nur noch wandern. Jetzt steht er wieder im Basislager",
+   "kennung": "zuhause.comeback",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_comeback"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "grund",
+    "kinder",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 130,
@@ -1830,7 +3812,43 @@
     "abraten",
     "mitkommen wollen"
    ],
-   "beispiel": "Einen noch, sagt er. Das hat er vor drei Jahren auch gesagt"
+   "beispiel": "Einen noch, sagt er. Das hat er vor drei Jahren auch gesagt",
+   "kennung": "zuhause.freund_will_zurueck",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_comeback",
+    "karriere_ruhm.laesst_es",
+    "karriere_ruhm.geht_trotzdem",
+    "karriere_ruhm.nimmt_dich_mit"
+   ],
+   "antworten": [
+    "zureden",
+    "abraten",
+    "mitkommen_wollen"
+   ],
+   "werte": [
+    "alter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   },
   {
    "nr": 131,
@@ -1858,7 +3876,29 @@
     "schreiben",
     "weiter"
    ],
-   "beispiel": "Er ist im Schlaf gestorben, mit 81. Bei seinen Touren hätte darauf keiner gewettet"
+   "beispiel": "Er ist im Schlaf gestorben, mit 81. Bei seinen Touren hätte darauf keiner gewettet",
+   "kennung": "zuhause.bekannter_gestorben",
+   "weg": [
+    "frage",
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_beerdigung",
+    "karriere_ruhm.frage_beerdigung_vorbei",
+    "karriere_ruhm.post_tot"
+   ],
+   "antworten": [
+    "hingehen",
+    "nichts_tun",
+    "schreiben"
+   ],
+   "werte": [
+    "alter",
+    "tage",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 133,
@@ -1870,7 +3910,32 @@
    "auswahl": [
     "Rückblick ansehen"
    ],
-   "beispiel": "Am Ende war es kein Berg"
+   "beispiel": "Am Ende war es kein Berg",
+   "kennung": "zuhause.eigener_tod",
+   "weg": [
+    "rueckblick"
+   ],
+   "texte": [
+    "karriere_ruhm.eigener_tod_alter",
+    "karriere_ruhm.eigener_tod_amberg",
+    "karriere_ruhm.eigener_tod_krankheit",
+    "karriere_ruhm.eigener_tod_unfall",
+    "karriere_ruhm.eigener_tod_verschollen"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "ziel"
+   ],
+   "bedingungen": {
+    "art": [
+     "amberg",
+     "verschollen",
+     "krankheit",
+     "alter",
+     "unfall"
+    ]
+   }
   },
   {
    "nr": 134,
@@ -1883,7 +3948,21 @@
     "Schule",
     "Lehre"
    ],
-   "beispiel": "Dein Vater legt den Lehrvertrag auf den Tisch. Studieren kannst du damit nicht mehr"
+   "beispiel": "Dein Vater legt den Lehrvertrag auf den Tisch. Studieren kannst du damit nicht mehr",
+   "kennung": "zuhause.mit_fuenfzehn",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_leute.szene_beruf"
+   ],
+   "antworten": [
+    "beruf_1",
+    "beruf_2",
+    "beruf_3"
+   ],
+   "werte": [],
+   "bedingungen": {}
   },
   {
    "nr": 135,
@@ -1897,7 +3976,29 @@
     "Lehre",
     "arbeiten"
    ],
-   "beispiel": "Das Zeugnis ist da. Die Dolomiten auch"
+   "beispiel": "Das Zeugnis ist da. Die Dolomiten auch",
+   "kennung": "zuhause.nach_der_schule",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_nach_der_schule",
+    "karriere_geld.frage_studium_was",
+    "karriere_geld.frage_lehre_was",
+    "karriere_geld.frage_arbeit_was"
+   ],
+   "antworten": [
+    "studium",
+    "lehre",
+    "arbeiten",
+    "beruf_construction",
+    "beruf_factory_industrial",
+    "beruf_general_worker",
+    "beruf_part_time_11",
+    "beruf_tradesperson"
+   ],
+   "werte": [],
+   "bedingungen": {}
   },
   {
    "nr": 136,
@@ -1910,7 +4011,23 @@
     "Im Beruf arbeiten",
     "etwas anderes suchen"
    ],
-   "beispiel": "Du bist jetzt Schreiner. Mit Brief und Stempel"
+   "beispiel": "Du bist jetzt Schreiner. Mit Brief und Stempel",
+   "kennung": "zuhause.ausgelernt",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_ausgelernt"
+   ],
+   "antworten": [
+    "etwas_anderes",
+    "im_beruf"
+   ],
+   "werte": [
+    "beruf",
+    "lohn"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 137,
@@ -1925,7 +4042,25 @@
     "einen neuen suchen",
     "aufgeben"
    ],
-   "beispiel": "Zum dritten Mal umgekehrt. Du nimmst das Bild von der Wand und hängst es wieder hin"
+   "beispiel": "Zum dritten Mal umgekehrt. Du nimmst das Bild von der Wand und hängst es wieder hin",
+   "kennung": "zuhause.traum_gescheitert",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_noch_gescheitert"
+   ],
+   "antworten": [
+    "noch_ja",
+    "noch_neu",
+    "noch_nein"
+   ],
+   "werte": [
+    "kinder",
+    "mal",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 138,
@@ -2001,7 +4136,22 @@
    "auswahl": [
     "Weiter"
    ],
-   "beispiel": "In der Hütte klang das alles ganz anders"
+   "beispiel": "In der Hütte klang das alles ganz anders",
+   "kennung": "zuhause.anders_als_gedacht",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.besser_als_gedacht",
+    "karriere_beziehungen.schlechter_als_gedacht"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "worin"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 142,
@@ -2011,7 +4161,22 @@
    "wo": "Unterwegs",
    "wann": "Reise mit Partner oder Familie ist vorbei",
    "auswahl": [],
-   "beispiel": "Drei Tage Regen am Gardasee, und ihr habt trotzdem gelacht"
+   "beispiel": "Drei Tage Regen am Gardasee, und ihr habt trotzdem gelacht",
+   "kennung": "zuhause.reise_vorbei",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.schoener_urlaub"
+   ],
+   "antworten": [],
+   "werte": [
+    "kinder",
+    "naehe",
+    "tage",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 143,
@@ -2021,7 +4186,20 @@
    "wo": "Zuhause",
    "wann": "Partner traut einem eine Stufe mehr zu",
    "auswahl": [],
-   "beispiel": "Diesmal fragt sie nicht mehr, ob es gefährlich ist. Nur, wann du wieder da bist"
+   "beispiel": "Diesmal fragt sie nicht mehr, ob es gefährlich ist. Nur, wann du wieder da bist",
+   "kennung": "zuhause.traut_dir_mehr_zu",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.traut_dir_mehr_zu"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 144,
@@ -2036,7 +4214,25 @@
     "herunterspielen",
     "ausweichen"
    ],
-   "beispiel": "Was machst du da oben eigentlich genau?"
+   "beispiel": "Was machst du da oben eigentlich genau?",
+   "kennung": "zuhause.was_machst_du",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_was_machst_du"
+   ],
+   "antworten": [
+    "ausweichen",
+    "halb_so_wild",
+    "sagt_wahrheit_gefaehrlich",
+    "sagt_wahrheit_gross"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 145,
@@ -2046,7 +4242,25 @@
    "wo": "News",
    "wann": "Die Suche nach einem Vermissten wird aufgegeben",
    "auswahl": [],
-   "beispiel": "Zuletzt sah man ihn auf 7.900 Metern, er ging nach oben"
+   "beispiel": "Zuletzt sah man ihn auf 7.900 Metern, er ging nach oben",
+   "kennung": "zuhause.suche_aufgegeben",
+   "weg": [
+    "zeitung",
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.news_verschwunden",
+    "karriere_ruhm.news_vermisst",
+    "karriere_ruhm.news_nachruf",
+    "karriere_ruhm.post_verschwunden"
+   ],
+   "antworten": [],
+   "werte": [
+    "familie",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 146,
@@ -2076,7 +4290,24 @@
    "wo": "News",
    "wann": "Jemand findet einen, der vor langer Zeit verschwunden ist",
    "auswahl": [],
-   "beispiel": "Nach 61 Jahren weiß man jetzt, was aus ihm wurde"
+   "beispiel": "Nach 61 Jahren weiß man jetzt, was aus ihm wurde",
+   "kennung": "zuhause.gefunden",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_gefunden",
+    "karriere_ruhm.news_gefunden_oben",
+    "karriere_ruhm.news_gefunden_erster"
+   ],
+   "antworten": [],
+   "werte": [
+    "finder",
+    "jahr",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
   },
   {
    "nr": 148,
@@ -9152,6 +11383,1450 @@
     "du",
     "er"
    ]
+  },
+  {
+   "nr": 467,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Für eine geplante Reise fehlt kurz vor dem Stichtag Geld",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.geld_fehlt_fuer_die_reise",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_geld_fehlt",
+    "karriere_geld.geldfehlt"
+   ],
+   "antworten": [
+    "bank_fragen",
+    "fahrt_absagen",
+    "noch_warten"
+   ],
+   "werte": [
+    "betrag",
+    "bis",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 468,
+   "regel": [
+    "P188"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Konto ist leer",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.geld_aus",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_geld_aus"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 469,
+   "regel": [
+    "P228"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man fängt eine neue Arbeit an",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.neue_stelle",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_neue_stelle"
+   ],
+   "antworten": [],
+   "werte": [
+    "beruf"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 470,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Auto wird verkauft, weil das Geld für die Raten fehlt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.auto_verkauft",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_auto_weg"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 471,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man muss wegen Schulden aus der Wohnung",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.wohnung_verloren",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_wohnung_weg"
+   ],
+   "antworten": [],
+   "werte": [
+    "alt",
+    "neu"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 472,
+   "regel": [
+    "P301"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man ist umgezogen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.umgezogen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_umgezogen"
+   ],
+   "antworten": [],
+   "werte": [
+    "ort",
+    "von"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 473,
+   "regel": [
+    "P141"
+   ],
+   "wo": "Post",
+   "wann": "Bestellte Ausrüstung ist da",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.paket_da",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_paket_da"
+   ],
+   "antworten": [],
+   "werte": [
+    "modell"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 474,
+   "regel": [
+    "P223"
+   ],
+   "wo": "Post",
+   "wann": "Ein Bild oder ein Buch über einen Berg ist angekommen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.bild_vom_berg",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.bild_da",
+    "karriere_geld.bild_von",
+    "karriere_geld.buch_berg_da"
+   ],
+   "antworten": [],
+   "werte": [
+    "seite",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 475,
+   "regel": [
+    "P143"
+   ],
+   "wo": "Zuhause",
+   "wann": "Bis zum Ende der Frist sind nicht mehr genug Tage frei für die Firma",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.auftritt_passt_nicht",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_auftritt_passt_nicht"
+   ],
+   "antworten": [],
+   "werte": [
+    "tage"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 476,
+   "regel": [
+    "P228"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man hat zu oft bei der Arbeit gefehlt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.fehltage",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.fehlt_nurderlohn",
+    "karriere_geld.fehlt_spruch",
+    "karriere_geld.fehlt_verwarnung",
+    "karriere_geld.fehlt_kuendigung"
+   ],
+   "antworten": [],
+   "werte": [
+    "tage"
+   ],
+   "bedingungen": {
+    "folge": [
+     "nurderlohn",
+     "spruch",
+     "verwarnung",
+     "kuendigung"
+    ]
+   }
+  },
+  {
+   "nr": 477,
+   "regel": [
+    "P265"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man verspricht, ein halbes Jahr zuhause zu bleiben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.zuhause_versprochen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.versprichst_zuhause"
+   ],
+   "antworten": [],
+   "werte": [
+    "bis",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 478,
+   "regel": [
+    "P226"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Man bleibt nach einer Reise dort, und der Partner ist allein zuhause",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.bleibt_dort",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bleibt_dort"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 479,
+   "regel": [
+    "P259"
+   ],
+   "wo": "Zuhause",
+   "wann": "Beim Kennenlernen geht es voran oder nicht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.treffen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.jetzt_paar",
+    "karriere_beziehungen.nichts_draus",
+    "karriere_beziehungen.eingeschlafen",
+    "karriere_beziehungen.treffen_gut",
+    "karriere_beziehungen.treffen_mittel",
+    "karriere_beziehungen.treffen_schlecht"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 480,
+   "regel": [
+    "P259"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand will einen wiedersehen oder mit einem zusammen sein",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kennenlernen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_offen",
+    "karriere_beziehungen.frage_wiedersehen",
+    "karriere_beziehungen.frage_will_treffen",
+    "karriere_beziehungen.frage_paar"
+   ],
+   "antworten": [
+    "offen_beide",
+    "offen_frauen",
+    "offen_maenner",
+    "offen_niemand",
+    "nicht_wiedersehen",
+    "wiedersehen",
+    "paar_ja",
+    "paar_nein"
+   ],
+   "werte": [
+    "alter",
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 481,
+   "regel": [
+    "P196"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner ist gestorben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.partner_tot",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.partner_tot"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 482,
+   "regel": [
+    "P199"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man nimmt sein Kind mit zum Klettern",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kind_unterwegs",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.kind_spass",
+    "karriere_beziehungen.kind_naja"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 483,
+   "regel": [
+    "P196"
+   ],
+   "wo": "Zuhause",
+   "wann": "Im Leben eines Bekannten ändert sich etwas",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.bekannte_leben",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.bekannte_paar",
+    "karriere_beziehungen.bekannte_paar_mit",
+    "karriere_beziehungen.bekannte_hochzeit",
+    "karriere_beziehungen.bekannte_hochzeit_mit",
+    "karriere_beziehungen.bekannte_kind",
+    "karriere_beziehungen.bekannte_kind_mit",
+    "karriere_beziehungen.bekannte_getrennt",
+    "karriere_beziehungen.bekannte_getrennt_mit"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "partner",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
+  },
+  {
+   "nr": 484,
+   "regel": [
+    "P130"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand wird zum Rivalen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.rivale",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.dein_rivale",
+    "karriere_beziehungen.sieht_dich_als_rivalen"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 485,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Freundschaft wird enger oder geht kaputt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.freundschaft",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.wird_besterfreund",
+    "karriere_beziehungen.wird_engerfreund",
+    "karriere_beziehungen.wird_freund",
+    "karriere_beziehungen.freundschaft_kuehler",
+    "karriere_beziehungen.freundschaft_vorbei",
+    "karriere_beziehungen.kann_dich_nicht_leiden",
+    "karriere_beziehungen.kannst_ihn_nicht_leiden"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "stufe": [
+     "freund",
+     "engerfreund",
+     "besterfreund"
+    ]
+   }
+  },
+  {
+   "nr": 486,
+   "regel": [
+    "P241"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einem Streit entschuldigt man sich oder der andere",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.entschuldigung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_entschuldigen",
+    "karriere_beziehungen.frage_annehmen",
+    "karriere_beziehungen.versoehnt",
+    "karriere_beziehungen.nimmt_nicht_an"
+   ],
+   "antworten": [
+    "entschuldigen",
+    "lassen",
+    "schwamm_drueber",
+    "nicht_annehmen"
+   ],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
+  },
+  {
+   "nr": 487,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man hört, was andere über jemanden erzählen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.ueber_dich_geredet",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.gehoert_gutes",
+    "karriere_beziehungen.gehoert_schlechtes"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "ueber",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 488,
+   "regel": [
+    "P84"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand bricht eine Absprache mit einem",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.wort_gebrochen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.wort_gebrochen"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 489,
+   "regel": [
+    "P240"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man fragt jemanden nach einem Berg",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.berg_erfragt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.berg_passt_nicht",
+    "karriere_beziehungen.berg_sagt",
+    "karriere_beziehungen.berg_sagt_nichts",
+    "karriere_beziehungen.berg_toedlich",
+    "karriere_beziehungen.berg_weiss_nichts",
+    "karriere_beziehungen.tausch_nichts"
+   ],
+   "antworten": [],
+   "werte": [
+    "bis",
+    "naehe",
+    "von",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 490,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein unfairer Trick kommt heraus, der eigene oder der eines anderen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.trick_kommt_heraus",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_zur_rede",
+    "karriere_beziehungen.frage_opfer_absprache",
+    "karriere_beziehungen.frage_opfer_belogen",
+    "karriere_beziehungen.frage_opfer_beschuldigt",
+    "karriere_beziehungen.streitet_ab",
+    "karriere_beziehungen.glaubt_dir_nicht",
+    "karriere_beziehungen.du_weisst_es",
+    "karriere_beziehungen.nicht_deine_art"
+   ],
+   "antworten": [
+    "gibt_zu",
+    "schiebt_weiter",
+    "streitet_ab",
+    "schweigt",
+    "stellt_zur_rede",
+    "macht_oeffentlich"
+   ],
+   "werte": [
+    "naehe",
+    "opfer",
+    "wer"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
+  },
+  {
+   "nr": 491,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Post",
+   "wann": "Die Szene redet über einen unfairen Trick",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.brief_nach_trick",
+   "weg": [
+    "post",
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.post_trick",
+    "karriere_ruhm.news_trick_absprache",
+    "karriere_ruhm.news_trick_falsch",
+    "karriere_ruhm.news_trick_opfer",
+    "karriere_ruhm.news_trick_plan"
+   ],
+   "antworten": [],
+   "werte": [
+    "gegen",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 492,
+   "regel": [
+    "P216"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man hat keinen Lebenstraum und kann einen wählen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.traum_waehlen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_traum"
+   ],
+   "antworten": [
+    "ziel",
+    "ohne_traum"
+   ],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 493,
+   "regel": [
+    "P217"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die eigene Figur schlägt Touren vor",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.tour_vorschlag",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_tour",
+    "karriere_planung.frage_tour_gross",
+    "karriere_planung.frage_tour_traum"
+   ],
+   "antworten": [
+    "vorschlag",
+    "vorschlag_mit",
+    "selbst_planen",
+    "heimfahren"
+   ],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 494,
+   "regel": [
+    "P298"
+   ],
+   "wo": "Einladung",
+   "wann": "Jemand fragt, ob man auf eine Tour mitkommt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.einladung_zur_tour",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_mitkommen",
+    "karriere_planung.frage_mitkommen_team"
+   ],
+   "antworten": [
+    "ja",
+    "ja_absagen",
+    "nein_weil",
+    "nein"
+   ],
+   "werte": [
+    "kosten",
+    "mit",
+    "monat",
+    "tage",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "grund": []
+   }
+  },
+  {
+   "nr": 495,
+   "regel": [
+    "P226"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Nach der Tour kann man gleich weiterziehen oder dort bleiben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.weiterziehen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_weiter",
+    "karriere_planung.frage_bleiben",
+    "karriere_planung.frage_weiter_mit"
+   ],
+   "antworten": [
+    "weiter_bleiben",
+    "weiter_ja",
+    "weiter_nein",
+    "weiter_mit_ja"
+   ],
+   "werte": [
+    "kosten",
+    "tage",
+    "tour",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 496,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Fahrt wird um ein Jahr verschoben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.reise_verschoben",
+   "weg": [
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.verschoben"
+   ],
+   "antworten": [],
+   "werte": [
+    "jahr"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 497,
+   "regel": [
+    "P285"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Ein anderes Team ist am selben Berg oder war schon oben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.konkurrenz_am_ziel",
+   "weg": [
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.konkurrenz",
+    "karriere_planung.schon_oben"
+   ],
+   "antworten": [],
+   "werte": [
+    "berg",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 498,
+   "regel": [
+    "P222"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Eine neue Route braucht einen Namen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.neue_route_benennen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_routenname",
+    "karriere_leute.frage_neue_route"
+   ],
+   "antworten": [
+    "neue_route_1",
+    "neue_route_2",
+    "routenname"
+   ],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 499,
+   "regel": [
+    "P52"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Jemand ist von der eigenen Tour nicht zurückgekommen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.abschied_nach_der_tour",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.abschied_frage"
+   ],
+   "antworten": [
+    "abschied_allein",
+    "abschied_beerdigung",
+    "abschied_tour"
+   ],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 500,
+   "regel": [
+    "P52"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Man hat eine Tour für einen toten Freund geschafft",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.tour_fuer_einen_toten",
+   "weg": [
+    "rueckblick"
+   ],
+   "texte": [
+    "karriere_ruhm.tour_fuer"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 501,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Post",
+   "wann": "Einem Freund ist am Berg etwas passiert",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.schlechte_nachricht",
+   "weg": [
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.post_tot_berg",
+    "karriere_ruhm.post_verletzt",
+    "karriere_ruhm.post_verletzt_daheim"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 502,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Post",
+   "wann": "Freunde oder die Familie schreiben nach einer Tour",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.post_von_freunden",
+   "weg": [
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.post_glueckwunsch",
+    "karriere_ruhm.post_glueckwunsch_mentor",
+    "karriere_ruhm.post_sorge",
+    "karriere_ruhm.post_familie",
+    "karriere_ruhm.post_gruss"
+   ],
+   "antworten": [],
+   "werte": [
+    "route",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 503,
+   "regel": [
+    "P196"
+   ],
+   "wo": "Post",
+   "wann": "Ein enger Freund heiratet oder bekommt ein Kind",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.post_privat",
+   "weg": [
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.post_hochzeit",
+    "karriere_ruhm.post_kind"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 504,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Post",
+   "wann": "Jemand anders plant, was man selbst vorhat",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.geruecht",
+   "weg": [
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.post_geruecht"
+   ],
+   "antworten": [],
+   "werte": [
+    "monat",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 505,
+   "regel": [
+    "P191"
+   ],
+   "wo": "Post",
+   "wann": "Man wird bekannter",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.bekannter_werden",
+   "weg": [
+    "post"
+   ],
+   "texte": [
+    "karriere_ruhm.post_ruhm_land",
+    "karriere_ruhm.post_ruhm_legende",
+    "karriere_ruhm.post_ruhm_ort",
+    "karriere_ruhm.post_ruhm_welt"
+   ],
+   "antworten": [],
+   "werte": [
+    "ort"
+   ],
+   "bedingungen": {
+    "stufe": [
+     "ort",
+     "land",
+     "welt",
+     "legende"
+    ]
+   }
+  },
+  {
+   "nr": 506,
+   "regel": [
+    "P292"
+   ],
+   "wo": "Post",
+   "wann": "Man bekommt den Preis für die Lebensleistung",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.preis",
+   "weg": [
+    "post",
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.post_preis",
+    "karriere_ruhm.news_preis"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 507,
+   "regel": [
+    "P191"
+   ],
+   "wo": "News",
+   "wann": "Eine Schule, eine Straße und eine Hütte werden nach jemandem benannt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.legende",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_legende"
+   ],
+   "antworten": [],
+   "werte": [
+    "ort",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 508,
+   "regel": [
+    "P143"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Firma will mit seinem Gesicht werben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.werbung",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.werbung_frage"
+   ],
+   "antworten": [
+    "werbung_ja",
+    "werbung_nein"
+   ],
+   "werte": [
+    "geld"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 509,
+   "regel": [
+    "P294"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Partner eines Toten fragt wegen seiner Geschichte",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.erbe",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.erbe_frage"
+   ],
+   "antworten": [
+    "erbe_ja",
+    "erbe_nein"
+   ],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 510,
+   "regel": [
+    "P194"
+   ],
+   "wo": "News",
+   "wann": "Jemand macht etwas als Erster",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.erste_am_berg",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_neueroute",
+    "karriere_ruhm.news_neueroute_ohne_namen",
+    "karriere_ruhm.news_ersteimwinter",
+    "karriere_ruhm.news_ersterallein",
+    "karriere_ruhm.news_ersteohneflasche",
+    "karriere_ruhm.news_erstefrau",
+    "karriere_ruhm.news_ersterausdemland",
+    "karriere_ruhm.news_schnellste",
+    "karriere_ruhm.news_ueberschreitung",
+    "karriere_ruhm.news_direttissima",
+    "karriere_ruhm.news_erstefrei",
+    "karriere_ruhm.news_hoechsterpunkt",
+    "karriere_ruhm.news_juengster",
+    "karriere_ruhm.news_aeltester"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "hoehe",
+    "land",
+    "route",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 511,
+   "regel": [
+    "P194"
+   ],
+   "wo": "News",
+   "wann": "Ein Bekannter war oben, oder jemand war am eigenen Ziel",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.tour_in_der_zeitung",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_tour"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 512,
+   "regel": [
+    "P194"
+   ],
+   "wo": "News",
+   "wann": "Am Berg ist etwas passiert",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.unglueck_in_der_zeitung",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_tot_berg",
+    "karriere_ruhm.news_knapp",
+    "karriere_ruhm.news_rettung",
+    "karriere_ruhm.news_berichtigung"
+   ],
+   "antworten": [],
+   "werte": [
+    "familie",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 513,
+   "regel": [
+    "P299"
+   ],
+   "wo": "News",
+   "wann": "Jemand ist gestorben, nicht am Berg",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.tod_in_der_zeitung",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_tot_alter",
+    "karriere_ruhm.news_tot_unfall"
+   ],
+   "antworten": [],
+   "werte": [
+    "alter",
+    "familie",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 514,
+   "regel": [
+    "P196"
+   ],
+   "wo": "News",
+   "wann": "Jemand bekommt ein Kind, oder ein Kind von jemandem klettert jetzt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kinder_in_der_zeitung",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_kind",
+    "karriere_ruhm.news_kind_geboren"
+   ],
+   "antworten": [],
+   "werte": [
+    "eltern",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 515,
+   "regel": [
+    "P127"
+   ],
+   "wo": "News",
+   "wann": "Jemand hat eine ganze Liste von Bergen geschafft",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.liste_voll",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_liste_achttausender",
+    "karriere_ruhm.news_liste_nordwaende_3",
+    "karriere_ruhm.news_liste_nordwaende_6",
+    "karriere_ruhm.news_liste_schneeleopard",
+    "karriere_ruhm.news_liste_seven_summits",
+    "karriere_ruhm.news_liste_viertausender"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 516,
+   "regel": [
+    "P327"
+   ],
+   "wo": "News",
+   "wann": "Neue Ausrüstung, neue Medizin, ein Land öffnet oder schließt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.neues_in_der_welt",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_modell",
+    "karriere_ruhm.news_land_auf",
+    "karriere_ruhm.news_land_zu",
+    "karriere_ruhm.news_berg_auf",
+    "karriere_ruhm.news_berg_zu",
+    "karriere_ruhm.news_medizin_1976",
+    "karriere_ruhm.news_medizin_1989"
+   ],
+   "antworten": [],
+   "werte": [
+    "land",
+    "was",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 517,
+   "regel": [
+    "P77"
+   ],
+   "wo": "Zuhause",
+   "wann": "Was im letzten Monat los war",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.monat_vorbei",
+   "weg": [
+    "rueckblick"
+   ],
+   "texte": [
+    "karriere_rueckblick.arbeit",
+    "karriere_rueckblick.arbeit_ein_tag",
+    "karriere_rueckblick.geld",
+    "karriere_rueckblick.kopf_besser",
+    "karriere_rueckblick.kopf_schlecht",
+    "karriere_rueckblick.krankheit_etwas",
+    "karriere_rueckblick.krankheit_fast",
+    "karriere_rueckblick.krankheit_kaum",
+    "karriere_rueckblick.reise",
+    "karriere_rueckblick.reise_oben",
+    "karriere_rueckblick.schulden",
+    "karriere_rueckblick.training",
+    "karriere_rueckblick.training_ein_tag",
+    "karriere_rueckblick.verletzung_etwas",
+    "karriere_rueckblick.verletzung_fast",
+    "karriere_rueckblick.verletzung_kaum",
+    "karriere_rueckblick.wieder_gesund"
+   ],
+   "antworten": [],
+   "werte": [
+    "aus",
+    "ein",
+    "stand",
+    "tage",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 518,
+   "regel": [
+    "P20"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man ist in etwas besser geworden",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.besser_geworden",
+   "weg": [
+    "rueckblick"
+   ],
+   "texte": [
+    "karriere_leute.besser_ausdauer",
+    "karriere_leute.besser_eis",
+    "karriere_leute.besser_fels",
+    "karriere_leute.besser_fuehrung",
+    "karriere_leute.besser_hoehe",
+    "karriere_leute.besser_kraft",
+    "karriere_leute.besser_nerven",
+    "karriere_leute.besser_orientierung",
+    "karriere_leute.besser_risiko",
+    "karriere_leute.besser_ueberleben"
+   ],
+   "antworten": [],
+   "werte": [
+    "wert"
+   ],
+   "bedingungen": {}
   }
  ]
 }

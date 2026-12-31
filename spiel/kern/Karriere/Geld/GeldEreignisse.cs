@@ -71,7 +71,7 @@ public sealed partial class Geldthema
     /// <summary>Mit 18 ist das Abitur da. Bis er sich entscheidet, zählt er als Student auf Lehramt, wie jeder Student ohne Fach.</summary>
     private void NachDerSchule(int wer, Geldstand g)
     {
-        if (!IstSpieler(wer) || !K.SpielerLebt || g.Beruf != Berufe.Student || g.BerufSeit != K.Heute || K.Bestand.Alter(wer) != 18 || !g.Abitur) return;
+        if (!IstSpieler(wer) || !K.SpielerLebt || g.Beruf != Berufe.Student || g.BerufSeit < K.Heute.AddDays(-1) && K.Heute > Karriereangaben.Beginn.AddDays(1) || K.Bestand.Alter(wer) != 18 || !g.Abitur) return;
         Frage("nach_der_schule", new[] { "studium", "lehre", "arbeiten" }, "studium", "studium", 30, 0, "");
     }
     /// <summary>Lehre oder Studium sind fertig. Gibt ja, wenn der Spieler gefragt wird.</summary>

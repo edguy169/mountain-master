@@ -21,7 +21,7 @@ public static class BergtexteTests
         var d = new Dictionary<string, Eintrag>();
         foreach (var e in Json("daten/ereignisliste.json").GetProperty("ereignisse").EnumerateArray())
         {
-            if (!e.TryGetProperty("kennung", out var k)) continue;
+            if (!e.TryGetProperty("kennung", out var k) || !k.GetString()!.StartsWith("berg.", StringComparison.Ordinal)) continue;
             string[] T(string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetString()!).ToArray();
             Ist.Wahr(d.TryAdd(k.GetString()!, new(k.GetString()!, e.GetProperty("haeufig").GetBoolean(), T("leute"), T("werte"), T("person"), e.TryGetProperty("unterschieden_nach", out var n) ? n.GetString() : null)), "jede Kennung steht nur einmal in der Liste: " + k);
             Ist.Wahr(T("regel").Length > 0 && e.GetProperty("wann").GetString()!.Length > 0 && e.GetProperty("beispiel").GetString()!.Length > 0, "Regel, Anlass und Beispiel sind ausgefüllt: " + k);

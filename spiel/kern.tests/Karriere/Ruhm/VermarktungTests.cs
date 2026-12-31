@@ -73,7 +73,7 @@ public static class VermarktungTests
         double ruhm = p.R.Leistungen(ich).Single(x => x.FahrtNr == f.Nr).Ruhm, an = p.R.Buecher(ich)[0].Ankommen switch { .7 => .35, 1 => .5, 1.5 => .75, _ => 1.5 }; Etwa(basis * (.6 + an), ruhm, "Schlagzeile, Interviews, Vorträge und Buch"); Ist.Wahr(k.Rueckblick.Zeilen.Any(z => z.Text.Schluessel.Contains("buch_da")), "er erfährt, wie es ankommt");
         // Lesungen: eine gehalten, den Rest nicht, dann ist der Verlag sauer
         var lesen = p.R.Lesungen(ich).Single(); Ist.Wahr(lesen.Soll is >= 1 and <= 4 && k.Kalender.Termine.Any(t => t.Text.Schluessel.EndsWith("termin_lesungen")), "der Verlag will Lesungen"); p.Lade(); k = p.K; Ist.Gleich(lesen, p.R.Lesungen(ich).Single(), "auch nach dem Laden");
-        for (int i = 0; i < 230; i++) Tag(p); Ist.Wahr(p.R.Lesungen(ich).Count == 0 && p.R.Post.Any(x => x.Art == Postart.Verlag), "Post vom Verlag");
+        for (int i = 0; i < 230; i++) { if (k.Fragen.Offen.FirstOrDefault(q => q.Art == "ruhm/lesung") is { } lesung) k.Fragen.Beantworte(lesung.Nr, 1); Tag(p); } Ist.Wahr(p.R.Lesungen(ich).Count == 0 && p.R.Post.Any(x => x.Art == Postart.Verlag), "Post vom Verlag");
         // Vorträge ohne neue Geschichte: höchstens 20 im Monat und 40 im Jahr
         int frei = p.R.AbendeFrei(ich); foreach (var t in Enum.GetValues<DayOfWeek>()) k.Kalender.SetzeWochentag(t, new Tagesplan(new Kern.Karriere.Tat("vortrag"))); var ab = new DateOnly(k.Heute.Year + 1, 1, 1); while (k.Heute < ab) Tag(p); Ist.Gleich(40, p.R.AbendeFrei(ich), "neues Jahr"); while (k.Heute.Month == 1) Tag(p); Ist.Gleich(20, p.R.AbendeFrei(ich), "zwanzig im Januar"); while (k.Heute.Month < 4) Tag(p); Ist.Gleich(0, p.R.AbendeFrei(ich), "mehr geht nicht");
     }
