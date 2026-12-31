@@ -2,7 +2,7 @@ import json,glob,os,math,collections
 S={}
 for p in glob.glob('/home/claude/mountain-master-maps/massiv_*/routen.json')+glob.glob('/home/claude/mountain-master/massive/massiv_*/routen.json'):
     S[os.path.basename(os.path.dirname(p))]=p
-ges=lin=senk=0;A=collections.Counter();Y=[];wich=[]
+ges=lin=0;A=collections.Counter();Y=[];wich=[]
 for k,p in sorted(S.items()):
     R=json.load(open(p,encoding='utf-8-sig'));R=R['routen'] if isinstance(R,dict) and 'routen' in R else R
     for r in R:
@@ -16,6 +16,10 @@ for k,p in sorted(S.items()):
         d=max(abs((q[0]-u0)*(z1-z0)-(q[1]-z0)*(u1-u0))/L for q in w)
         if d<.02*L:
             lin+=1;A[k]+=1
-            if r.get('wichtig')=='A': wich.append((k,r['name'],round(h),round(d)))
-        if k.endswith('09_yosemite'): Y.append((r['name'],round(h),round(d),r.get('wichtig')))
-print('Wandrouten ab 200 m',ges,'gerade (unter 2 % Abweichung)',lin); print(A.most_common(25)); print('wichtig A',len(wich)); print(wich[:70]); print(sorted(Y,key=lambda x:x[2]))
+            wich.append((k,r.get('id'),r['name'],r.get('wichtig') or '',round(h),round(d)))
+z=os.path.join(os.path.dirname(os.path.abspath(__file__)),'GERADE_LINIEN.md')
+wich.sort(key=lambda x:(x[3]!='A',x[0]!='massiv_09_yosemite',x[0],x[2]))
+with open(z,'w',encoding='utf-8') as f:
+    f.write(f"# Wandrouten, die fast schnurgerade sind\n\nGeschrieben von `verfahren/gerade_linien.py`. {lin} von {ges} Wandrouten ab 200 m weichen weniger als 2 % ihrer Länge zur Seite ab, {sum(x[3]=='A' for x in wich)} davon sind wichtig (A).\n\n| Karte | Kennung | Route | Wichtig | Höhe m | Abweichung m |\n|---|---|---|---|---|---|\n")
+    f.writelines('| '+' | '.join(str(y) for y in x)+' |\n' for x in wich)
+print(ges,lin)

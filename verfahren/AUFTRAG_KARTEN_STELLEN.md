@@ -34,3 +34,17 @@ Die Ursache aus Punkt 1 gilt auch für Weg B später, deshalb gleich im gemeinsa
 - Am Ende: Tabelle je Karte (Bänder, Stellen, Lager), alle Karten laden, Liste `verfahren/BERUEHMTE_STELLEN.md` neu.
 
 Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
+
+# KARTEN-S 3, Routen mit gerader Linie berichtigen (31.12.2026, freigegeben, Chat G1, nach KARTEN-S 2)
+
+292 von 2.328 Wandrouten ab 200 m sind auf der Karte fast schnurgerade, obwohl sie in echt queren, pendeln oder ausweichen (Liste `verfahren/GERADE_LINIEN.md`, gezählt mit `verfahren/gerade_linien.py`). Dadurch klettert man über falsche Felder, und schwere Stellen, Bänder und Gefahren stimmen nicht.
+
+1. **Reihenfolge.** Zuerst Yosemite, dann die übrigen wichtigen (A), zusammen 125. Danach die anderen 167, soweit es klare Angaben gibt.
+2. **Woher der Verlauf kommt,** in dieser Reihenfolge: Abschnitte und Wegpunkte der Route selbst (links, rechts, Quergang, Pendel, Verschneidung, Kamin), berühmte Stellen mit ihrer Lage, Nachbarrouten mit gemeinsamen Stücken, Recherche im Projekt, eigenes Wissen. Dazu das Gelände: Kamine, Risse und Bänder auf der Karte.
+3. **Keine erfundenen Zacken.** Gibt es keinen Hinweis auf eine Querung, bleibt die Linie gerade und bekommt den Vermerk „gerade geprüft“ mit Grund. Direttissimas dürfen gerade sein.
+4. **Was sich ändert.** Nur Wegpunkte, Linie und Felderfolge der Route, kein Neubau, Feldnummern bleiben. Abschnitte, Schwierigkeit, Haken, Pendel, Lagerplätze und berühmte Stellen wandern auf die richtigen Felder mit. Aufeinander folgende Felder sind Nachbarn. Die schwerste Stelle bleibt so schwer wie in der Route angegeben. Alte Spielstände laden weiter.
+5. **Muster, Regular Northwest Face am Half Dome.** Einstieg links im gegliederten Wandteil, rund neun Seillängen dort hinauf. Robbins Traverse nach rechts, Bohrhaken und Pendel. Kamine hinauf, auf dem großen Band nach rechts, Riss zur Big Sandy Ledge. Zig-Zags. Thank God Ledge rund 25 m nach links unter den Dächern des Visor, dann enger Kamin und Platten zum Gipfel. In der Liste der Stellen steht für das Band noch 12 m, auf rund 25 m berichtigen, die Karte braucht dort ein Band über die ganze Länge.
+6. **Prüfen.** Je Karte die Kartenprüfungen und `lagepruefung`, dazu Bilder der Wand vorher und nachher für jede wichtige Route in Yosemite und fünf weitere Karten. Etappenblätter der geänderten Karten neu. `gerade_linien.py` am Ende noch einmal, übrig bleiben darf nur, was als gerade geprüft vermerkt ist oder im Bericht mit Grund steht.
+7. **Unsicher** steht im Bericht, nicht im Spiel. Eine Tabelle: Route, vorher und nachher seitliche Abweichung, Grundlage, sicher oder geschätzt.
+
+Yosemite wird erst danach geeicht. Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
