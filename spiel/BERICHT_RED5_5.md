@@ -122,6 +122,23 @@ Bei Können 10 dauert die ganze Tour im Schnitt 5 statt 26 Tage. Im Beispiel: Ta
 
 **Vorschlag.** Bei der Wahl des Gipfellagers die Sturzgefahr des längeren Tages mitrechnen.
 
+### E8. Kurz über dem Start stecken geblieben und dort tagelang gewartet
+Klarer Menschenverstand, Art 13. Schwere B.
+
+**Was der Spieler erlebt.** Die Seilschaft kommt nach wenigen Metern nicht weiter, weil sie die Stelle nicht klettern kann. Statt heimzugehen, legt sie sich um zwei Uhr früh hin und liegt bei bestem Wetter vier bis fünf Tage sieben Meter über dem Start, bis das Essen halb ist oder das Wetter kippt.
+
+**Nachstellen.** `dotnet $T bergspur --nur matterhorn --nr 154 --anzahl 1` (ebenso Nr 111). Zählen: 600 Touren mit `bergspur --nr 0 --anzahl 600` in eine Datei, dann `python3 spiel/red5/e/schlafen.py <Datei>`.
+
+**Erwartet.** Wer an einer Stelle nicht klettern kann, lernt das nicht durch Warten. Umkehren noch am selben Tag.
+
+**Bekommen.** Matterhorn Hörnli: in 9 von 600 Touren zwei oder mehr Tage gutes Wetter an derselben Stelle, in 8 davon drei oder mehr, fast immer auf 3271 m (Start 3264 m). Ende: "Können geht so nicht" nach bis zu 121 Stunden. An fünf anderen Messbergen (je 600) kommen zwei Tage selten vor (1 bis 4 Touren).
+
+**Ursache.** `spiel/kern/Entscheiden/BergtourEntscheiden.cs`: Biwak wird auch angeboten, wenn von der Stelle aus kein Weg weiterführt, und zählt dabei als "will zum Ziel". Umkehren direkt am Start bekommt einen sehr kleinen Wunschwert (8 gegen 50) und verliert, solange weder Wetter noch Essen drängen.
+
+**Wo noch.** Trifft die anderen Seilschaften und den Spieler, der seine Tour überspringen lässt oder nur bei Gefahr gefragt werden will. An jeder Route, deren zweite Stelle zu schwer ist.
+
+**Vorschlag.** Wenn an einer Stelle niemand weiterkommt und der Grund das Können ist, kein Biwak anbieten, sondern umkehren.
+
 ## Art 27 Eingangsdaten: was versucht wurde
 | Gegenstand | Geprüft | Ergebnis |
 |---|---|---|

@@ -19,6 +19,24 @@ void Wertung(Spielkern k, Bergtour t)
 
 switch (args.Length > 0 ? args[0] : "")
 {
+    case "verlaeufe":   // Art 13: je Messberg die schnellsten, langsamsten und toedlichsten Touren mit Nummer (fuer bergspur --nr)
+    {
+        var haupt = (Spielkern)typeof(MountainMaster.Tests.Eichen.Bergmessung).GetMethod("Haupt", (System.Reflection.BindingFlags)(-1))!.Invoke(null, null)!;
+        foreach (string berg in Opt("berg").Split(','))
+        {
+            var b = MountainMaster.Tests.Eichen.Messberge.Alle(berg).First();
+            var l = MountainMaster.Tests.Eichen.Bergmessung.Miss(haupt, b, Zahl("zahl", 200)).Select((t, i) => (t, i)).Where(x => x.t.Los).ToArray();
+            string Z((MountainMaster.Tests.Eichen.Bergmessung.Tour t, int i) x) => $"Nr {x.i}: hinauf {x.t.Auf:0.0} h, ganz {x.t.Ganz:0.0} h, oben {(x.t.Oben ? "ja" : "nein")}, tot {x.t.Tote.Count}, K {string.Join("/", x.t.Koennen)}" + (x.t.Oben ? "" : $", {x.t.Ursache}");
+            Console.WriteLine($"== {berg}: {l.Length} Touren");
+            var ob = l.Where(x => x.t.Oben && x.t.Auf > 0).ToArray(); Console.WriteLine($" oben {ob.Length}: hinauf unter 12 h {ob.Count(x => x.t.Auf < 12)}, 12 bis 24 h {ob.Count(x => x.t.Auf >= 12 && x.t.Auf < 24)}, ueber 24 h {ob.Count(x => x.t.Auf >= 24)}; alle Touren ueber 48 h: {l.Count(x => x.t.Ganz > 48)}");
+            var fest = l.Where(x => !x.t.Oben && x.t.Ganz >= 48).ToArray(); Console.WriteLine($" ueber 48 h ohne Gipfel: {fest.Length}; " + string.Join(", ", fest.GroupBy(x => x.t.Ursache + "/" + x.t.Genau).OrderByDescending(g => g.Count()).Take(5).Select(g => $"{g.Key}: {g.Count()} (z. B. Nr {g.First().i})")));
+            Console.WriteLine(" schnellste oben: " + string.Join(" | ", l.Where(x => x.t.Oben).OrderBy(x => x.t.Auf > 0 ? x.t.Auf : x.t.Ganz).Take(5).Select(Z)));
+            Console.WriteLine(" langsamste: " + string.Join(" | ", l.OrderByDescending(x => x.t.Ganz).Take(5).Select(Z)));
+            Console.WriteLine(" kuerzeste: " + string.Join(" | ", l.OrderBy(x => x.t.Ganz).Take(5).Select(Z)));
+            Console.WriteLine(" toedlichste: " + string.Join(" | ", l.OrderByDescending(x => x.t.Tote.Count).Take(5).Where(x => x.t.Tote.Count > 0).Select(x => Z(x) + " " + string.Join(",", x.t.Tote.Select(q => q.Woran)))));
+        }
+        break;
+    }
     case "koennen":   // Stufe 6, 8, 10 am selben Berg: woran und wo sie sterben
     {
         var haupt = (Spielkern)typeof(MountainMaster.Tests.Eichen.Bergmessung).GetMethod("Haupt", (System.Reflection.BindingFlags)(-1))!.Invoke(null, null)!;
