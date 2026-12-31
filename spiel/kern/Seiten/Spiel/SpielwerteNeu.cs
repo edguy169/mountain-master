@@ -5,10 +5,10 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 // New climber in vier Schritten (P186, P311, P323). Gerechnet und geprüft wird im Entwurf des Kerns
 public sealed partial class Spielwerte
 {
-    private NeuerKletterer? _neu; private int _neuNummer, _neuStufe;
+    private NeuerKletterer? _neu; private int _neuNummer, _neuStufe; private bool _nameSelbst;      // selbst geschrieben: Eine andere Heimat würfelt ihn nicht weg
     private NeuerKletterer Neu { get { if (_neu is null) NeuBeginnen(); return _neu!; } }
 
-    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); (_neuNummer, _neuStufe) = (0, 0); }
+    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); _neu.Einzeltour = true; (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); }
 
     /// <summary>Denselben Menschen ändern. Kam er aus einer Vorlage, zählen auch jetzt keine Punkte.</summary>
     public void NeuBearbeiten()
@@ -17,7 +17,7 @@ public sealed partial class Spielwerte
         _neu = Entwurf(new Entwurfstand
         {
             Land = k.Land, Heimat = k.Heimat, Alter = k.Alter(new DateOnly(_z.Jahr, 1, 1)), Sherpa = k.Namensliste == Namen.Sherpa, Frau = k.Frau, Vorname = k.Vorname, Nachname = k.Nachname, Aussehen = k.Wahl ?? new AussehenWahl(), Talent = k.Talent, Schwerpunkt = k.Schwerpunkt,
-            Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher,
+            Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher, NameSelbst = woher == 0,
         });
         if (k.Wahl is null) _neu.WuerfleAussehen(W);           // gewürfelte Leute haben ein eigenes Gesicht, zur Auswahl stehen nur die fertigen
         if (_neu.AlterWahl is { Count: > 0 } wahl && !wahl.Contains(_neu.Alter)) _neu.Alter = _neu.AlterWahl.MinBy(a => Math.Abs(a - _neu.Alter));
@@ -26,11 +26,11 @@ public sealed partial class Spielwerte
     private NeuerKletterer Entwurf(Entwurfstand s)
     {
         // Mit einer eigenen Startzahl, denn beim Laden darf der Würfel des Spiels nicht weiterlaufen
-        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe) = (s.Nummer, s.Stufe);
+        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0;
         n.SetzeHeimat(s.Land, s.Heimat); (n.Alter, n.SherpaGewaehlt, n.Frau, n.Vorname, n.Nachname, n.Aussehen, n.Talent, n.Schwerpunkt, n.Punkte, n.Werte) = (s.Alter, s.Sherpa, s.Frau, s.Vorname, s.Nachname, s.Aussehen, s.Talent, s.Schwerpunkt, s.Punkte, s.Werte.ToArray());
         n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); return n;
     }
-    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe };
+    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe, NameSelbst = _nameSelbst };
 
     /// <summary>Was noch nicht passt. Der eigene Name darf bleiben, wenn man jemanden ändert.</summary>
     private List<Einwand> Einwaende(NeuerSchritt? schritt = null)
@@ -48,10 +48,10 @@ public sealed partial class Spielwerte
 
     public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); NeuFertig(); return Seitennamen.Team; }
 
-    private JsonObject NeuWerte(NeuerSchritt schritt, IEnumerable<JsonNode?>? zeilen = null)
+    private JsonObject NeuWerte(NeuerSchritt schritt, IEnumerable<JsonNode?>? zeilen = null, bool mitName = false)
     {
         var n = Neu; var e = Einwaende(schritt); var o = new JsonObject { ["name"] = (n.Vorname + " " + n.Nachname).Trim(), ["wer"] = _z.Kindheit.Length > 0 ? T("karriere_kindheit.neu_wer", ("ort", Wohnort(_z.Kindheitsort))) : T("seite.spiel_alter_aus", ("alter", n.Alter), ("ort", Ortsname(n.Heimat))), ["gesicht"] = NeuesGesicht(n), ["kann_weiter"] = e.Count == 0, ["grund"] = e.Count == 0 ? "" : e[0].In(_kern.Texte) };
-        if (zeilen is not null) o["zeilen"] = Liste(zeilen); return o;
+        if (zeilen is not null) o["zeilen"] = Liste(zeilen); if (mitName) { o["frau"] = n.Frau; o["fest"] = _z.Kindheit.Length > 0; o["vorname"] = n.Vorname; o["nachname"] = n.Nachname; } return o;
     }
     private JsonObject NeuesGesicht(NeuerKletterer n)
     {
@@ -66,8 +66,8 @@ public sealed partial class Spielwerte
     public JsonObject Heimat()
     {
         if (_z.Kindheit.Length > 0) return Kinderheimat();
-        var n = Neu; var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Count), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), _kern.Anlage.Namen.Orte(n.Land).Count()), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Count) };
-        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z);
+        var n = Neu; var orte = _kern.Anlage.Namen.Orte(n.Land).ToArray(); var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Select(l => T(Bezeichnungen.Laender[l])), Stelle(Laender, n.Land)), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), orte.Select(Ortsname), Stelle(orte, n.Heimat)), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Select(a => a.ToString()), Stelle(n.AlterWahl, n.Alter)) };
+        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z, true);
     }
     public void HeimatAendern(string zeile, int richtung)
     {
@@ -85,7 +85,7 @@ public sealed partial class Spielwerte
     /// <summary>Die Heimat schlägt Namen und Aussehen vor (P311), dazu gelten je Land andere Punkte.</summary>
     private void NachHeimat(string liste, bool name)
     {
-        var n = Neu; if (!n.AlterWahl.Contains(n.Alter)) n.Alter = n.AlterWahl[0]; if (name) n.WuerfleName(W);
+        var n = Neu; if (!n.AlterWahl.Contains(n.Alter)) n.Alter = n.AlterWahl[0]; if (name && !_nameSelbst) n.WuerfleName(W);
         if (name && _kern.Anlage.Namen.Typ(n.Namensliste) is var typ && typ != _kern.Anlage.Namen.Typ(liste)) n.Aussehen = n.Aussehen with { Typ = typ }; PassePunkteAn();
     }
     public void HeimatWuerfeln() { if (_z.Kindheit.Length > 0) { _z.Kindheitsregion = W.Choice(Regionen.Keys.ToList()); NimmHeimat(W.Choice(Regionen[_z.Kindheitsregion].ToList())); return; } var n = Neu; string l = n.Namensliste; n.WuerfleHeimat(W); NachHeimat(l, true); }
@@ -97,7 +97,7 @@ public sealed partial class Spielwerte
         var n = Neu; var a = n.Aussehen; var frisuren = _kern.Anlage.Frisuren(n.Frau, _z.Jahr); string Name(IReadOnlyDictionary<string, string> d, string k) => d.TryGetValue(k, out var s) ? T(s) : "";
         var z = new List<JsonNode?> { Zeile("typ", "seite.aussehen_typ", Name(Bezeichnungen.Typen, a.Typ), Typen.Count), Zeile("gesicht", "seite.aussehen_gesicht", T("seite.spiel_nr_von", ("nr", a.Gesicht + 1), ("zahl", AussehenWahl.Gesichter))), Zeile("haar", "seite.aussehen_haar", Name(Bezeichnungen.Frisuren, a.Frisur), frisuren.Count), Zeile("haarfarbe", "seite.aussehen_haarfarbe", Name(Bezeichnungen.Haarfarben, a.Haarfarbe)) };
         if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, a.Kopf)));
-        var o = NeuWerte(NeuerSchritt.Aussehen, z); o["frau"] = n.Frau; o["fest"] = _z.Kindheit.Length > 0; o["vorname"] = n.Vorname; o["nachname"] = n.Nachname; return o;
+        return NeuWerte(NeuerSchritt.Aussehen, z);
     }
     private IReadOnlyList<string> Typen => _kern.Anlage.GesichtsTypen.ToArray();
     public void AussehenAendern(string zeile, int richtung)
@@ -109,12 +109,12 @@ public sealed partial class Spielwerte
         };
     }
     public void AussehenWuerfeln() => Neu.WuerfleAussehen(W);
-    public void GeschlechtWaehlen(bool frau) { var n = Neu; if (n.Frau == frau || _z.Kindheit.Length > 0) return; n.Frau = frau; n.Aussehen = n.Aussehen with { Bart = "", Frisur = _kern.Anlage.Frisuren(frau, _z.Jahr)[0] }; n.WuerfleName(W); }
+    public void GeschlechtWaehlen(bool frau) { var n = Neu; if (n.Frau == frau || _z.Kindheit.Length > 0) return; n.Frau = frau; n.Aussehen = n.Aussehen with { Bart = "", Frisur = _kern.Anlage.Frisuren(frau, _z.Jahr)[0] }; if (!_nameSelbst) n.WuerfleName(W); }
     public void NameSchreiben(string vorname, string nachname)
     {
-        static string Sauber(string s) => new string(s.Where(c => !char.IsControl(c)).ToArray()).Trim() is var t && t.Length > NeuerKletterer.NameHoechstens ? t[..NeuerKletterer.NameHoechstens] : t; (Neu.Vorname, Neu.Nachname) = (Sauber(vorname), Sauber(nachname));
+        static string Sauber(string s) => new string(s.Where(c => !char.IsControl(c)).ToArray()).Trim() is var t && t.Length > NeuerKletterer.NameHoechstens ? t[..NeuerKletterer.NameHoechstens] : t; var (v, f) = (Sauber(vorname), Sauber(nachname)); if ((v, f) == (Neu.Vorname, Neu.Nachname)) return; (Neu.Vorname, Neu.Nachname) = (v, f); _nameSelbst = v.Length > 0;
     }
-    public void NameWuerfeln() => Neu.WuerfleName(W);
+    public void NameWuerfeln() { _nameSelbst = false; Neu.WuerfleName(W); }
 
     // ---- Talent (P186) ---------------------------------------------------------------------------------------------------------------------
 

@@ -103,7 +103,7 @@ public sealed partial class Spielwerte
         {
             ["zeilen"] = Liste(new[]
             {
-                Zeile("art", "seite.ziel_art", T("seite.ziel_art_abenteuer")), Zeile("gebiet", "seite.ziel_abenteuer", Abenteuertitel, Abenteuerziele.Length), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString(Fest)), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
+                Zeile("art", "seite.ziel_art", T("seite.ziel_art_abenteuer")), Zeile("gebiet", "seite.ziel_abenteuer", Abenteuertitel, Abenteuerziele.Length), Jahreszeile(Ziel1.Ab), Monatszeile(),
                 Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")),
             }),
             ["titel"] = Abenteuertitel, ["zeit"] = T("seite.abenteuer_laenge_zeit", ("laenge", Fmt.Strecke(a.Km)), ("zeit", Fmt.MonatJahr(_z.Monat, _z.Jahr))), ["bild"] = "", ["profil"] = new JsonArray(), ["karte"] = false, ["abenteuer"] = true, ["relief"] = Relief(Karte, 596, 600, _z.Jahr, null, 0, null, false),

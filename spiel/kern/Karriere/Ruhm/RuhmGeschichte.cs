@@ -70,13 +70,12 @@ public sealed partial class Ruhmthema
     }
 
     /// <summary>Der Spieler war als Erster auf einer Route. Er darf ihr jederzeit selbst einen Namen geben, hier stehen schon einmal ein paar zur Wahl.</summary>
-    private void FrageNachName(Chronikeintrag e)
+    private void FrageNachName(Chronikeintrag e, int wurf = 0)
     {
-        var t = K.Kern.Texte; string Nach(int w) => K.Bestand[w].Kletterer.Nachname is { Length: > 0 } n ? n : K.Bestand[w].Kletterer.Vorname; var andere = e.Wer.Where(w => w != K.Spieler).ToArray();
-        var namen = new List<string> { t.HoleIn(true, "karriere_fern.route_nach_einem", ("name", Nach(K.Spieler))) };
-        if (andere.Length > 0) { namen.Add(t.HoleIn(true, "karriere_fern.route_nach_zweien", ("eins", Nach(K.Spieler)), ("zwei", Nach(andere[0])))); namen.Add(t.HoleIn(true, "karriere_ruhm.route_freunde")); } else namen.Add(t.HoleIn(true, "karriere_ruhm.route_allein"));
-        namen.Add(t.HoleIn(true, "karriere_ruhm.route_jahr", ("jahr", e.Tag.Year)));
-        K.Fragen.Stelle("ruhm/routenname", TextRef.Von("karriere_ruhm.frage_routenname", ("ziel", K.Regeln.Berge[e.Ziel].Name)), namen.Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).ToArray(), 0, 0, K.Heute.AddDays(30), angabe: e.Ziel + "\n" + e.Route, grund: Anhaltegrund.Einladung);
+        string Nach(int w) => K.Bestand[w].Kletterer.Nachname is { Length: > 0 } n ? n : K.Bestand[w].Kletterer.Vorname; var ich = K.Bestand[K.Spieler].Kletterer; var r = K.Fern.Routen(e.Ziel).FirstOrDefault(x => x.Id == e.Route); var da = K.Fern.Routen(e.Ziel).Where(x => x.Id != e.Route).Select(x => x.Name).Concat(R.Altrouten(e.Ziel).Select(x => x.Name)).Concat(_routennamen.Where(x => x.Key.StartsWith(e.Ziel + "|", StringComparison.Ordinal)).Select(x => x.Value)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var lage = new Linien.Namenslage(ich.Land, e.Tag.Year, K.Fern.SeiteVon(e.Ziel, e.Route), r is { InDerWand: true } ? "wand" : "route", r is { InDerWand: true }, Nach(K.Spieler), e.Wer.Where(w => w != K.Spieler).Select(Nach).ToArray(), Array.Empty<string>(), "", Eigenschaften: ich.Eigenschaften.Select(x => K.Kern.Eigenschaften[x].Code).ToHashSet());
+        var namen = Linien.Routennamen.Vorschlaege(lage, (long)(Fest("routenname/" + e.Route, wurf, e.Tag) * 1e9), 3, da.Contains).Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).Append(TextRef.Von("karriere_ruhm.routenname_andere")).ToArray();
+        K.Fragen.Stelle("ruhm/routenname", TextRef.Von("karriere_ruhm.frage_routenname", ("ziel", K.Regeln.Berge[e.Ziel].Name)), namen, 0, 0, K.Heute.AddDays(30), angabe: e.Ziel + "\n" + e.Route + "\n" + wurf, grund: Anhaltegrund.Einladung);
     }
 
     // ---- Verschwunden und wiedergefunden (P308) ----------------------------------------------------------------------------------------------------------
@@ -93,7 +92,7 @@ public sealed partial class Ruhmthema
     private void VerbindeGeschichte()
     {
         Auf<Gestorben>(m => { if (m.Art is Todesart.AmBerg or Todesart.Verschollen && K.Fahrten.Laufende(m.Wer) is not null) _totAmBerg[m.Wer] = (int)m.Art * 100 + (int)m.Ursache; });
-        K.Fragen.BeiAntwort("ruhm/routenname", (f, wahl) => { var a = f.Angabe.Split('\n'); NenneRoute(a[0], a[^1], f.Antworten[wahl].Werte["name"]); });
+        K.Fragen.BeiAntwort("ruhm/routenname", (f, wahl) => { var a = f.Angabe.Split('\n'); if (f.Antworten[wahl].Werte.TryGetValue("name", out var name)) NenneRoute(a[0], a[1], name); else if (DarfBenennen(a[0], a[1])) FrageNachName(_chronik[_chronikAm[a[0]].First(i => _chronik[i] is { Art: Chronikart.NeueRoute } e && e.Route == a[1] && e.Wer.Contains(K.Spieler))], int.Parse(a[2], System.Globalization.CultureInfo.InvariantCulture) + 1); });
         Auf<RekordGeschafft>(m => { if (m.Eintrag.Art == Chronikart.NeueRoute && K.SpielerLebt && m.Eintrag.Wer.Contains(K.Spieler)) FrageNachName(m.Eintrag); });
     }
 

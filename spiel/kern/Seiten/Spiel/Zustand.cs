@@ -30,6 +30,8 @@ public sealed class Entwurfstand
     public Talentstufe Talent { get; set; } public Schwerpunkt Schwerpunkt { get; set; } public int Punkte { get; set; } public byte[] Werte { get; set; } = Array.Empty<byte>(); public List<string> Eigenschaften { get; set; } = new();
     /// <summary>Wen man ändert, 0 bei einem neuen.</summary>
     public int Nummer { get; set; }
+    /// <summary>Der Name ist selbst geschrieben.</summary>
+    public bool NameSelbst { get; set; }
     /// <summary>Kommt er aus einer Vorlage, zählen keine Punkte. 0 ohne Vorlage.</summary>
     public int Stufe { get; set; }
 }
@@ -157,4 +159,8 @@ public sealed class Tourbericht
     public int Glied { get; set; }
     /// <summary>Der Weg hinunter, auf dem Bild nur schwach zu sehen (SPIELTEST-2, Punkt 29).</summary>
     public int[] Ab { get; set; } = Array.Empty<int>();
+    /// <summary>Die eigene Linie war neu, und man ist sie als Erster ganz geklettert. Dann darf man ihr einen Namen geben (SPIELTEST-2, Punkt 16).</summary>
+    public bool Erste { get; set; }
+    /// <summary>Die Namen, die gerade zur Wahl stehen, und wie oft gewürfelt wurde.</summary>
+    public List<string> Vorschlaege { get; set; } = new(); public int Wurf { get; set; }
 }

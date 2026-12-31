@@ -8,7 +8,7 @@
   /** Schickt eine Auswahl der Seite, als Funktion für einen Knopf. */
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
   function zeilen(seite, liste, oeffnet) {
-    return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, oeffnet === z.id ? s(seite, z.id === 'gebiet' ? 'gegend' : z.id) : null); });
+    return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, oeffnet === z.id ? s(seite, z.id === 'gebiet' ? 'gegend' : z.id) : null, function (id, nr) { Bruecke.senden(seite, 'zeile_waehlen', { zeile: id, nr: nr }); }); });
   }
   function texte(schluessel) { return schluessel.map(function (k) { return t(k); }); }
   function tourkopf(seite, nr, abenteuer) { return B.kopf(t(abenteuer ? 'seite.alle_abenteuer_titel' : 'seite.alle_tour_titel'), texte(['seite.alle_tour_1', 'seite.alle_tour_2', 'seite.alle_tour_3']), nr, s(seite, 'menue')); }
@@ -44,8 +44,7 @@
     ];
   };
 
-  /** Für die Suche: klein und ohne Striche und Punkte über den Buchstaben. */
-  function glatt(text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase(); }
+  var glatt = B.glatt;
 
   // ---- Alle Gegenden: links die Teile der Welt, rechts was es dort gibt. Wer oben etwas eintippt, sucht in allen ----
   B.seiten.gegend = function (d) {
@@ -135,31 +134,31 @@
     ];
   }
 
-  B.seiten.heimat = function (d) { return neu('heimat', 0, d, 'seite.heimat_wuerfeln', h('div', '.kasten.zeilen-weit', null, zeilen('heimat', d.zeilen))); };
-
   var warte = 0;
-  B.seiten.aussehen = function (d) {
+  B.seiten.heimat = function (d) {
     function feld(schluessel, wert, merk) {
       var e = h('input', '', { type: 'text', value: wert, maxlength: 30, spellcheck: 'false', 'aria-label': t(schluessel), merk: merk });
-      function schicke() { clearTimeout(warte); Bruecke.senden('aussehen', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); }
+      function schicke() { clearTimeout(warte); Bruecke.senden('heimat', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); }
       e.addEventListener('change', schicke);
       e.addEventListener('input', function () { clearTimeout(warte); warte = setTimeout(schicke, 250); });      // sonst bliebe Weiter grau, bis man woanders hinklickt
       e.addEventListener('keydown', function (x) { if (x.key === 'Enter') e.blur(); });
       return e;
     }
-    var vor = feld('seite.aussehen_vorname', d.vorname, 'vorname'), nach = feld('seite.aussehen_nachname', d.nachname, 'nachname');
-    return neu('aussehen', 1, d, 'seite.aussehen_wuerfeln', [
+    var vor = feld('seite.heimat_vorname', d.vorname, 'vorname'), nach = feld('seite.heimat_nachname', d.nachname, 'nachname');
+    return neu('heimat', 0, d, 'seite.heimat_wuerfeln', [
       h('div', '.namen', null, [
         d.fest ? null : h('div', '.umschalter', { role: 'group' }, [
-          h('button', '', { bei: s('aussehen', 'geschlecht', { frau: false }), an: !d.frau, merk: 'mann' }, t('seite.aussehen_mann')),
-          h('button', '', { bei: s('aussehen', 'geschlecht', { frau: true }), an: d.frau, merk: 'frau' }, t('seite.aussehen_frau'))
+          h('button', '', { bei: s('heimat', 'geschlecht', { frau: false }), an: !d.frau, merk: 'mann' }, t('seite.heimat_mann')),
+          h('button', '', { bei: s('heimat', 'geschlecht', { frau: true }), an: d.frau, merk: 'frau' }, t('seite.heimat_frau'))
         ]),
         vor, nach,
-        h('button', '.wuerfelknopf', { bei: s('aussehen', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'name' }, B.zeichen('wuerfel', 26))
+        h('button', '.wuerfelknopf', { bei: s('heimat', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'name' }, B.zeichen('wuerfel', 26))
       ]),
-      h('div', '.kasten.zeilen-eng', null, zeilen('aussehen', d.zeilen))
+      h('div', '.kasten.zeilen-weit', null, zeilen('heimat', d.zeilen))
     ]);
   };
+
+  B.seiten.aussehen = function (d) { return neu('aussehen', 1, d, 'seite.aussehen_wuerfeln', h('div', '.kasten.zeilen-eng', null, zeilen('aussehen', d.zeilen))); };
 
   B.seiten.talent = function (d) {
     function knopf(f, r) {
@@ -258,6 +257,7 @@
       d.von_selbst ? h('button', '.gross', { aus: true, merk: 'speichern' }, t('seite.menue_von_selbst')) : [
       h('button', '.gross.haupt', { bei: s('menue', 'speichern'), aus: !d.kann_speichern, merk: 'speichern' }, d.gespeichert ? [B.zeichen('ok', 22, 2.2), t('seite.menue_gespeichert')] : t('seite.menue_speichern')),
       h('button', '.gross', { bei: s('menue', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.menue_laden') : t('seite.menue_kein_spielstand'))],
+      h('button', '.gross', { bei: s('menue', 'ordner'), merk: 'ordner' }, t('seite.menue_ordner')),
       B.gross(t('seite.menue_einstellungen'), s('menue', 'einstellungen')),
       B.gross(t('seite.menue_beenden'), s('menue', 'beenden')),
       d.meldung ? h('p', '', null, d.meldung) : null

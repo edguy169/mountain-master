@@ -15,6 +15,7 @@
   <ItemGroup>
     <EmbeddedResource Include="Daten\daten_pflicht.json" />
     <EmbeddedResource Include="Seiten\Spiel\*.json" />
+    <EmbeddedResource Include="Linien\routennamen.json" />
   </ItemGroup>
 
 </Project>

@@ -284,6 +284,10 @@
           h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', { id: 'ergebnis' }, d.zeilen.map(function (z, i) {
             return h('div', '.ergebniszeile', null, [h('span', '.name', null, i && d.zeilen[i - 1].name === z.name ? '' : z.name), z.art ? h('span', '.wert', null, stand({ art: z.art, text: z.wert })) : h('span', '.wert', null, z.wert)]);
           })),
+          d.taufe && d.taufe.frage ? h('div', '.kasten.taufe', null, [h('h2', '', null, d.taufe.frage),
+            h('div', '.taufnamen', null, [d.taufe.vorschlaege.map(function (n, i) { return h('button', '.klein', { bei: s('bericht', 'name_schreiben', { name: n }), an: n === d.taufe.name, merk: 'taufe' + i }, n); }), h('button', '.wuerfelknopf', { bei: s('bericht', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'taufwuerfel' }, B.zeichen('wuerfel', 26))]),
+            B.namensfeld(t('seite.bericht_name'), d.taufe.name, 'taufname', function (n) { Bruecke.senden('bericht', 'name_schreiben', { name: n }); }),
+            d.taufe.hinweis ? h('p', '.grund', null, d.taufe.hinweis) : null]) : null,
           B.fuss(B.gross(t('seite.bericht_nachlesen'), s('bericht', 'nachlesen')), B.gross(t(d.geschichte ? 'seite.alle_weiter' : d.abenteuer ? 'seite.bericht_neues_abenteuer' : 'seite.bericht_neue_tour'), s('bericht', 'neue_tour'), 'haupt'))
         ])
       ])

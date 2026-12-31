@@ -1,0 +1,41 @@
+{
+ "stand": "Wie neue Routen heißen (SPIELTEST-2, Punkt 16). Je Sprache die Himmelsrichtungen, die Formen, die Muster und freie Namen. Alle freien Namen sind erfunden.",
+ "laender": { "GERMAN": "de", "AUSTRIAN": "de", "SWISS": "de", "FRENCH": "fr", "ITALIAN": "it", "SPANISH": "es", "ARGENTINIAN": "es", "CHILEAN": "es", "PERUVIAN": "es", "BOLIVIAN": "es", "ECUADORIAN": "es", "COLOMBIAN": "es" },
+ "sprachen": {
+  "en": {
+   "lage": "{seite} {form}", "seite": { "nord": "North", "ost": "East", "sued": "South", "west": "West" },
+   "form": { "route": "Route", "wand": "Face", "grat": "Ridge", "riss": "Crack", "kamin": "Chimney", "verschneidung": "Corner", "dach": "Roof", "rinne": "Couloir", "eis": "Icefield", "platte": "Slabs" },
+   "person": "{name} Route", "zwei": "{eins}-{zwei} Route", "gedenken": "{name} Memorial Route", "heimat": "{ort} Route",
+   "sturm": ["Storm Route", "Four Winds", "Waiting for Blue Sky"], "sturz": ["The Long Fall", "Rope Burn", "Up, Down, Up"], "biwak": ["Cold Bivouac", "Night on a Ledge", "No Room for Two"],
+   "frei": ["Soup for Breakfast", "Wet Socks", "The Wrong Shoes", "Borrowed Rope", "One More Pitch", "Two Left Gloves", "Late for Work", "Who Packed the Stove", "Sandwich Theory", "Left the Kettle On", "Nobody Told the Neighbours", "Blame the Map", "Half an Umbrella", "Ask My Landlady", "Lunch Is Overrated", "The Quiet Accountant", "Seven Cold Potatoes", "A Letter to the Weatherman", "Grandmother's Shortcut", "Out of Coffee", "Slow Train Uphill", "The Missing Spoon"]
+  },
+  "de": {
+   "lage": "{seite}{form}", "seite": { "nord": "Nord", "ost": "Ost", "sued": "Süd", "west": "West" },
+   "form": { "route": "route", "wand": "wand", "grat": "grat", "riss": "riss", "kamin": "kamin", "verschneidung": "verschneidung", "dach": "dach", "rinne": "rinne", "eis": "eisfeld", "platte": "platten" },
+   "person": "{name}-Route", "zwei": "{eins}-{zwei}-Route", "gedenken": "{name}-Gedächtnisweg", "heimat": "{ort}-Route",
+   "sturm": ["Sturmroute", "Vier Winde", "Warten auf Blau"], "sturz": ["Der lange Flug", "Rauf, runter, rauf", "Seil verbrannt"], "biwak": ["Kaltes Biwak", "Nacht auf dem Band", "Kein Platz für zwei"],
+   "frei": ["Suppe zum Frühstück", "Nasse Socken", "Falsche Schuhe", "Geliehenes Seil", "Nur noch eine Seillänge", "Zwei linke Handschuhe", "Zu spät zur Arbeit", "Wer hat den Kocher", "Wurstbrot", "Der Herd ist noch an", "Die Karte ist schuld", "Halber Regenschirm", "Frag die Vermieterin", "Mittagessen wird überschätzt", "Der stille Buchhalter", "Sieben kalte Kartoffeln", "Brief an den Wetterdienst", "Omas Abkürzung", "Kaffee ist aus", "Bummelzug bergauf", "Der verlorene Löffel"]
+  },
+  "fr": {
+   "lage": "{form} {seite}", "seite": { "nord": "nord", "ost": "est", "sued": "sud", "west": "ouest" },
+   "form": { "route": "Voie", "wand": "Face", "grat": "Arête", "riss": "Fissure", "kamin": "Cheminée", "verschneidung": "Dièdre", "dach": "Toit", "rinne": "Couloir", "eis": "Glacis", "platte": "Dalles" },
+   "person": "Voie {name}", "zwei": "Voie {eins}-{zwei}", "gedenken": "Voie du souvenir {name}", "heimat": "Voie de {ort}",
+   "sturm": ["Voie de la tempête", "Les quatre vents"], "sturz": ["Le grand vol", "Montée, descente, montée"], "biwak": ["Bivouac glacé", "Une nuit sur la vire"],
+   "frei": ["Soupe au petit déjeuner", "Chaussettes mouillées", "Les mauvaises chaussures", "La corde empruntée", "Deux gants gauches", "En retard au bureau", "Plus de café", "Le raccourci de grand-mère", "La cuillère perdue", "Sept patates froides", "C'est la faute de la carte", "Un demi-parapluie"]
+  },
+  "it": {
+   "lage": "{form} {seite}", "seite": { "nord": "nord", "ost": "est", "sued": "sud", "west": "ovest" },
+   "form": { "route": "Via", "wand": "Parete", "grat": "Cresta", "riss": "Fessura", "kamin": "Camino", "verschneidung": "Diedro", "dach": "Tetto", "rinne": "Canalone", "eis": "Scivolo", "platte": "Placche" },
+   "person": "Via {name}", "zwei": "Via {eins}-{zwei}", "gedenken": "Via in memoria di {name}", "heimat": "Via di {ort}",
+   "sturm": ["Via della tempesta", "Quattro venti"], "sturz": ["Il lungo volo", "Su, giù, su"], "biwak": ["Bivacco gelido", "Una notte sulla cengia"],
+   "frei": ["Minestra a colazione", "Calze bagnate", "Le scarpe sbagliate", "Corda in prestito", "Due guanti sinistri", "In ritardo al lavoro", "Caffè finito", "La scorciatoia della nonna", "Il cucchiaio perduto", "Sette patate fredde", "Colpa della carta", "Mezzo ombrello"]
+  },
+  "es": {
+   "lage": "{form} {seite}", "seite": { "nord": "norte", "ost": "este", "sued": "sur", "west": "oeste" },
+   "form": { "route": "Vía", "wand": "Pared", "grat": "Arista", "riss": "Fisura", "kamin": "Chimenea", "verschneidung": "Diedro", "dach": "Techo", "rinne": "Canal", "eis": "Rampa", "platte": "Placas" },
+   "person": "Vía {name}", "zwei": "Vía {eins}-{zwei}", "gedenken": "Vía en memoria de {name}", "heimat": "Vía de {ort}",
+   "sturm": ["Vía de la tormenta", "Cuatro vientos"], "sturz": ["El vuelo largo", "Arriba, abajo, arriba"], "biwak": ["Vivac helado", "Una noche en la repisa"],
+   "frei": ["Sopa de desayuno", "Calcetines mojados", "Los zapatos equivocados", "Cuerda prestada", "Dos guantes izquierdos", "Tarde al trabajo", "Sin café", "El atajo de la abuela", "La cuchara perdida", "Siete papas frías", "La culpa es del mapa", "Medio paraguas"]
+  }
+ }
+}

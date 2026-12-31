@@ -55,6 +55,9 @@ public sealed class NeuerKletterer
     /// <summary>Kommt der Entwurf aus einer Vorlage, zählen keine Punkte, nur die Grenzen des Talents.</summary>
     public Vorlage? Vorlage { get; private set; }
 
+    /// <summary>Für eine einzelne Tour (P323) darf die eigene Figur auch älter sein, mit den Punkten, die Ältere in der Welt haben. In der Karriere bleibt es bei 18 bis 23 (P186).</summary>
+    public bool Einzeltour { get; set; }
+
     /// <summary>Gewürfelte Mitkletterer kommen nach den Länderanteilen (P82), der Spieler würfelt jedes Land gleich oft.</summary>
     private bool _wieAndere;
 
@@ -163,9 +166,15 @@ public sealed class NeuerKletterer
     }
 
     /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei Vorlagen 20 bis 40, Elite ab 25 (P334).</summary>
-    public IReadOnlyList<int> AlterWahl => Vorlage is null ? Startregeln.Alter(Land, Jahr) : Startregeln.AlterNachVorlage(Land, Jahr, Vorlage.Stufe);
+    public IReadOnlyList<int> AlterWahl => Vorlage is null ? Einzeltour ? Startregeln.AlterEinzeltour(Land, Jahr) : Startregeln.Alter(Land, Jahr) : Startregeln.AlterNachVorlage(Land, Jahr, Vorlage.Stufe);
 
-    public IReadOnlyList<int> PunkteWahl => Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
+    public IReadOnlyList<int> PunkteWahl => Alter > Startregeln.AlterBis && Einzeltour ? Startregeln.PunkteAeltere(Alter).Where(p => p <= Hoechstpunkte(p)).ToArray() : Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
+    /// <summary>So viele Punkte lassen sich mit diesem Talent überhaupt ausgeben.</summary>
+    private int Hoechstpunkte(int punkte)
+    {
+        var w = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Startregeln.Hoechstwert(punkte, Talent, Schwerpunkt, (Faehigkeit)i)).ToArray(); while (!Hoechstwerte.Passt(Talent, Schwerpunkt, w.Select(x => (byte)x).ToArray()) && w.Max() >= 9) w[Array.IndexOf(w, w.Max())] = 8;
+        return w.Sum(Startregeln.Kosten);
+    }
     public int Hoechstwert(Faehigkeit f) =>
         Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f);
     public int PunkteVerbraucht => Startregeln.Kosten(Werte);
@@ -224,7 +233,7 @@ public sealed class NeuerKletterer
         Talent = _a.WuerfleTalentstufe(r, Land, Sherpa, Alter, Jahr);
         if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
         Schwerpunkt = _a.Eigenschaften.WuerfleSchwerpunkt(r, Startregeln.TalentRegion(Land, Namensliste));
-        Punkte = _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
+        Punkte = Alter > Startregeln.AlterBis && Einzeltour ? r.Choices(PunkteWahl, PunkteWahl.Select(p => Startregeln.AnteilAeltere(p, Alter)).ToList())[0] : _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
         VerteilePunkte(r);
     }
 
@@ -251,6 +260,7 @@ public sealed class NeuerKletterer
     {
         var l = new List<Einwand>();
         PruefeHeimat(l);
+        PruefeName(l);
         PruefeAussehen(l);
         PruefeTalent(l);
         PruefeCharakter(l);
@@ -271,9 +281,10 @@ public sealed class NeuerKletterer
         }
     }
 
-    private void PruefeAussehen(List<Einwand> l)
+    /// <summary>Den Namen wählt man gleich im ersten Schritt.</summary>
+    private void PruefeName(List<Einwand> l)
     {
-        void Nein(string schluessel) => l.Add(new Einwand(NeuerSchritt.Aussehen, TextRef.Von(schluessel)));
+        void Nein(string schluessel) => l.Add(new Einwand(NeuerSchritt.Heimat, TextRef.Von(schluessel)));
         string vor = Vorname.Trim(), nach = Nachname.Trim();
         if (vor.Length == 0) Nein("kletterer.fehler_vorname");
         else if (!NameGehtSo(vor) || (nach.Length > 0 && !NameGehtSo(nach))) Nein("kletterer.fehler_name_zeichen");
@@ -283,6 +294,11 @@ public sealed class NeuerKletterer
             if (Vergeben(ganz)) Nein("kletterer.fehler_name_vergeben");
             else if (_a.Namen.Echt(ganz)) Nein("kletterer.fehler_name_echt");
         }
+    }
+
+    private void PruefeAussehen(List<Einwand> l)
+    {
+        void Nein(string schluessel) => l.Add(new Einwand(NeuerSchritt.Aussehen, TextRef.Von(schluessel)));
         var w = Aussehen;
         if (!_a.GibtGesicht(w.Typ, Frau, w.Gesicht)) Nein("kletterer.fehler_gesicht");
         if (!_a.Frisuren(Frau, Jahr).Contains(w.Frisur)) Nein("kletterer.fehler_frisur");

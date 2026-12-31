@@ -68,6 +68,7 @@ public sealed class LinieSeite : BergplanSeite
 {
     public LinieSeite(Spielkern kern) : base(kern, Seitennamen.Linie, "Eine eigene Linie ziehen oder den Weg am Berg ändern (P333)",
         new Angabe("felder", Typ.Text, "wie viele Felder die Linie hat, leer ohne Linie"),
+        new Angabe("name", Typ.Text, "der Arbeitsname, den man ihr gegeben hat, sonst leer"),
         new Angabe("zeilen", Typ.Liste, "zur Linie, je name, wert (kann leer sein) und art"),
         new Angabe("wert", Typ.Liste, "was die Tour ungefähr wert ist, ebenso"),
         new Angabe("meinung", Typ.Text, "was die Figur dazu sagt"),
@@ -81,11 +82,12 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("fertig", Typ.Text, "Beschriftung des Knopfs zum Fertigmachen"),
         new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"),
         new Angabe("genau", Typ.Wahrheit, "ja in einer steilen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten"),
-        new Angabe("zone", Typ.Objekt, "die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer"),
+        new Angabe("zone", Typ.Objekt, "die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text, nr minus 1 heißt nur der Satz) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer"),
         new Angabe("bekannte", Typ.Liste, "beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name"))
     {
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
         Auswahl("schritt_zurueck", "Undo (Antwort werte)", Tu((q, _) => A.Zurueck(q)));
+        Auswahl("name_schreiben", "Einen Arbeitsnamen für die Linie eintragen (Antwort werte)", Tu((q, d) => A.Benenne(q, Text(d, "name"))), new Angabe("name", Typ.Text, "der Name"));
         Auswahl("loeschen", "Clear (Antwort werte)", Tu((q, _) => A.Loesche(q)));
         Auswahl("bekannte", "Am Berg auf eine bekannte Route wechseln, die hier vorbeikommt (Antwort werte)", Tu((q, d) => A.NimmBekannte(q, Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
         Auswahl("zu_ende", "Die Figur macht die Linie fertig (Antwort werte)", Tu((q, _) => A.MacheFertig(q)));
@@ -101,7 +103,7 @@ public sealed class LinieSeite : BergplanSeite
     protected override JsonObject Inhalt(Bergfrage q) => A.Linienseite(q);
     protected override JsonObject Leer() => new()
     {
-        ["felder"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
+        ["felder"] = "", ["name"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
         ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["genau"] = true, ["zone"] = new JsonObject(), ["bekannte"] = new JsonArray(),
     };
 }

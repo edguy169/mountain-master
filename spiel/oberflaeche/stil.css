@@ -108,10 +108,18 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .luft { flex: 1 1 0; }
 .ziel .papier { width: 640px; flex: none; }
 .ziel .bergbild { height: 600px; }
-.ziel .kasten { flex: 1; justify-content: space-between; gap: 8px; }
+.ziel .rechts-spalte { min-height: 0; } .ziel .kasten { flex: 1; min-height: 0; overflow-y: auto; justify-content: space-between; gap: 5px; padding: 14px 24px; } .ziel .zeile { flex: 0 1 48px; min-height: 40px; } .ziel .zeile .wert, .ziel .zeile .pfeil { height: 100%; line-height: 1.15; } .ziel .fuss { flex: none; }
 .neu .papier { width: 480px; flex: none; }
 .zeilen-weit { gap: 18px; } .zeilen-eng { gap: 8px; } .zeilen-mittel { gap: 10px; padding: 20px 24px; }
 
+.linienname input, .taufe input { width: 100%; height: 42px; padding: 0 12px; border-radius: 4px; border: 1px solid var(--rand); background: var(--schiefer); font-size: 17px; font-weight: 500; user-select: text; }
+.linienname { padding: 2px 0 8px; }
+.taufe { flex: none; gap: 12px; padding: 16px 26px; } .taufe h2 { font-size: 20px; } .taufnamen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; } .taufnamen .klein[aria-pressed="true"] { background: var(--sand); color: var(--schiefer); } .taufnamen .wuerfelknopf { width: 42px; height: 42px; margin-left: auto; }
+.klappliste { position: absolute; z-index: 30; display: flex; flex-direction: column; background: #20262B; border: 1px solid var(--rand); border-radius: 4px; box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55); }
+.klappliste input { flex: none; height: 42px; margin: 8px 8px 0; padding: 0 12px; border-radius: 4px; border: 1px solid var(--rand); background: var(--schiefer); font-size: 17px; user-select: text; }
+.klappliste .eintraege { position: relative; min-height: 0; overflow-y: auto; padding: 8px; }
+.eintrag { display: block; width: 100%; padding: 9px 12px; border: 0; border-radius: 4px; background: none; text-align: left; font-size: 17px; line-height: 1.2; }
+.eintrag:hover { background: var(--flaeche); } .eintrag.gewaehlt { background: var(--sand); color: var(--schiefer); font-weight: 600; }
 .umschalter { display: flex; border: 1px solid var(--rand); border-radius: 4px; overflow: hidden; flex: none; }
 .umschalter button { height: 52px; padding: 0 22px; border: 0; font-size: 17px; font-weight: 500; background: var(--flaeche); white-space: nowrap; }
 .umschalter button + button { border-left: 1px solid var(--rand); }

@@ -114,20 +114,47 @@ public static class SpielstandDatei
     public const string Erste = "spielstand";
     private const string Endung = ".json", Unterordner = "spielstaende";
 
-    /// <summary>Wo der Spielstand mit dieser Kennung liegt.</summary>
-    public static string Pfad(string ordner, string kennung) => kennung == Erste ? Path.Combine(ordner, Erste + Endung) : Path.Combine(ordner, Unterordner, kennung + Endung);
+    // Auf der Platte heißt ein Spielstand „Otto Huber, Eiger, 1975-06-12 (1).json“ (SPIELTEST-2, Punkt 37). An der Nummer am Ende erkennt ihn das Spiel, der Rest ist für den Menschen und ändert sich mit.
+    // Alte Dateien (spielstand.json) gelten weiter und bekommen beim nächsten Speichern einen lesbaren Namen. Was jemand selbst umbenennt oder kopiert, behält seinen Namen.
+    private static readonly System.Text.RegularExpressions.Regex MitNummer = new(@"^(.*) \((\d{1,6})\)$", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+    private const int TitelHoechstens = 90;
+    private static string? Nummer(string kennung) => kennung == Erste ? "1" : kennung.Length is > 0 and <= 6 && kennung.All(char.IsAsciiDigit) && kennung != "1" ? kennung : null;
+    private static string Wo(string ordner, string kennung) => kennung == Erste ? ordner : Path.Combine(ordner, Unterordner);
+    private static string KennungVon(string pfad) => Path.GetFileNameWithoutExtension(pfad) is var n && MitNummer.Match(n) is { Success: true } m ? m.Groups[2].Value == "1" ? Erste : m.Groups[2].Value : n;
+
+    /// <summary>Wo der Spielstand mit dieser Kennung liegt. Gibt es ihn noch nicht, wo er ohne lesbaren Namen läge.</summary>
+    public static string Pfad(string ordner, string kennung)
+    {
+        string wo = Wo(ordner, kennung), alt = Path.Combine(wo, kennung + Endung); if (Nummer(kennung) is not { } nr || !Directory.Exists(wo)) return alt;
+        // Brach das Umbenennen einmal ab, liegen zwei da, dann gilt der neuere
+        return Directory.GetFiles(wo, $"* ({nr}){Endung}").Where(f => f.EndsWith(Endung, StringComparison.Ordinal)).Append(alt).Where(File.Exists).OrderByDescending(File.GetLastWriteTimeUtc).ThenBy(f => f, StringComparer.Ordinal).FirstOrDefault() ?? alt;
+    }
+
+    /// <summary>Speichert unter dieser Kennung mit einem Namen, den man im Ordner lesen kann. Der alte Name verschwindet erst, wenn der neue Stand ganz geschrieben ist.</summary>
+    public static void Speichern(string ordner, string kennung, string titel, Spielstand s)
+    {
+        string alt = Pfad(ordner, kennung), neu = Nummer(kennung) is { } nr && Sauber(titel) is { Length: > 0 } t ? Path.Combine(Wo(ordner, kennung), $"{t} ({nr}){Endung}") : alt; Speichern(neu, s);
+        if (neu != alt && File.Exists(alt)) try { File.Delete(alt); } catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
+    }
+    /// <summary>Nur Zeichen, die in jedem Dateinamen gehen.</summary>
+    private static string Sauber(string titel)
+    {
+        string t = new string(titel.Where(c => !char.IsControl(c) && !"<>:\"/\\|?*".Contains(c)).ToArray()).Trim(' ', '.', ','); return t.Length > TitelHoechstens ? t[..TitelHoechstens].Trim(' ', '.', ',') : t;
+    }
+    /// <summary>Die nächste freie Nummer. Die 1 gehört dem Spielstand, den es immer gab.</summary>
+    public static string NeueKennung(string? ordner) { var da = ordner is null ? new HashSet<string>() : Liste(ordner).Select(k => k.Kennung).ToHashSet(StringComparer.Ordinal); for (int i = 2; ; i++) if (!da.Contains(i.ToString(System.Globalization.CultureInfo.InvariantCulture))) return i.ToString(System.Globalization.CultureInfo.InvariantCulture); }
 
     /// <summary>Alle Spielstände in diesem Ordner, der zuletzt gespeicherte zuerst. Gelesen wird je Datei nur der Anfang, Sicherungen stehen nicht dabei.</summary>
     public static IReadOnlyList<Standkopf> Liste(string ordner)
     {
         var alle = new List<Standkopf>(); if (File.Exists(Pfad(ordner, Erste))) alle.Add(Kopf(Pfad(ordner, Erste))); string neben = Path.Combine(ordner, Unterordner);
         if (Directory.Exists(neben)) alle.AddRange(Directory.GetFiles(neben).Where(f => f.EndsWith(Endung, StringComparison.Ordinal)).Select(Kopf));
-        return alle.OrderByDescending(k => k.Gespeichert).ThenBy(k => k.Kennung, StringComparer.Ordinal).ToArray();
+        return alle.OrderByDescending(k => k.Gespeichert).ThenBy(k => k.Kennung, StringComparer.Ordinal).DistinctBy(k => k.Kennung).ToArray();
     }
 
     private static Standkopf Kopf(string pfad)
     {
-        string kennung = Path.GetFileNameWithoutExtension(pfad); var wann = File.GetLastWriteTime(pfad);
+        string kennung = KennungVon(pfad); var wann = File.GetLastWriteTime(pfad);
         try
         {
             var anfang = new byte[4096]; int n; using (var f = new FileStream(pfad, FileMode.Open, FileAccess.Read, FileShare.ReadWrite)) n = f.ReadAtLeast(anfang, anfang.Length, throwOnEndOfStream: false);

@@ -27,6 +27,14 @@ public static class Startregeln
     public static IReadOnlyList<int> Alter(string land, int jahr) =>
         !Aufnahme(land, jahr) ? Array.Empty<int>() : Staatskader(land, jahr) ? new[] { 20, 21, 22, 23 } : new[] { 18, 19, 20, 21, 22, 23 };
 
+    /// <summary>Bei einer einzelnen Tour geht das Alter so weit hinauf wie bei allen anderen, die man dort mitnimmt (P334).</summary>
+    public static IReadOnlyList<int> AlterEinzeltour(string land, int jahr) => Alter(land, jahr) is { Count: > 0 } a ? Enumerable.Range(a[0], VorlageAlterBis - a[0] + 1).ToArray() : Array.Empty<int>();
+
+    // „Wie viel Können jemand bekommt“, Spalten 24 bis 26 und ab 27: 30 solide, 40 erfahren, 50 Könner, 65 Elite, 80 Weltklasse, 100 Legende, je in Prozent
+    private static readonly (int Punkte, double Bis26, double Ab27)[] Aeltere = { (30, 43, 43), (40, 29, 28), (50, 14, 14), (65, 9, 9), (80, 5, 5), (100, 0, 1) };
+    public static double AnteilAeltere(int punkte, int alter) => Aeltere.First(x => x.Punkte == punkte) is var a && alter < 27 ? a.Bis26 : a.Ab27;
+    public static IReadOnlyList<int> PunkteAeltere(int alter) => Aeltere.Where(x => AnteilAeltere(x.Punkte, alter) > 0).Select(x => x.Punkte).ToArray();
+
     public static IReadOnlyList<int> AlterNachVorlage(string land, int jahr, Vorlagenstufe stufe)
     {
         if (!Aufnahme(land, jahr)) return Array.Empty<int>();

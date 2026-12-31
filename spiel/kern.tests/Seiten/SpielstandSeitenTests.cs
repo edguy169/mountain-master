@@ -33,7 +33,7 @@ public static class SpielstandSeitenTests
     /// <summary>Der Ordner lässt sich ab jetzt nicht mehr beschreiben, dort liegt eine Datei mit seinem Namen.</summary>
     private static void Sperre(string ordner) { if (Directory.Exists(ordner)) Directory.Delete(ordner, true); File.WriteAllText(ordner, "x"); }
     private static JsonObject Nr(int nr) => new() { ["nr"] = nr };
-    private static JsonNode Datei(string ordner) => JsonNode.Parse(File.ReadAllText(Path.Combine(ordner, "spielstand.json")))!;
+    private static JsonNode Datei(string ordner) => JsonNode.Parse(File.ReadAllText(SpielstandDatei.Pfad(ordner, SpielstandDatei.Erste)))!;
 
     // ---- A2 -----------------------------------------------------------------------------------------------------------------
 
@@ -441,7 +441,7 @@ public static class SpielstandSeitenTests
             {
                 var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art != "karriere").ToList();
                 var art = arten[r.Next(arten.Count)];
-                if (art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
+                if (art.Art == "zeile_waehlen" || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
                 if (seite == "ziel" && r.Next(3) == 0) WaehleTod(s, r.Next(2) == 0);
                 bool liefVorher = s.Kern.SpeichertVonSelbst;
                 string vorher = liefVorher ? Bild(s.Kern) : "", datei = liefVorher ? File.ReadAllText(s.Kern.SpielstandPfad!) : "";

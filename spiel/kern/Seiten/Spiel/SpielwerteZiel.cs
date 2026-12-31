@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
     public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
     /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
     private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
-    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? p.GleichWie.Length > 0 && Routenname(p.GleichWie) is { } gleich ? gleich : T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
+    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? p.GleichWie.Length > 0 && Routenname(p.GleichWie) is { } gleich ? gleich : p.Name.Length > 0 ? p.Name : T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
     private string Zielname => OhneRoute ? T("seite.route_erst_ansehen") : _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielroute is { } r ? Routenname(r.Id)! : "";
     /// <summary>Welche Wand oder Linie geplant ist, für den Titel über Bild und Bericht.</summary>
     private string Titel => OhneRoute ? Bergname(Berg) : T("seite.spiel_berg_route", ("berg", Bergname(Berg)), ("route", Zielname));
@@ -93,10 +93,10 @@ public sealed partial class Spielwerte
 
     public JsonObject Ziel()
     {
-        Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
+        Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); var l = new List<JsonNode?>
         {
-            Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
-            Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1) + 1), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
+            Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Bergzeile(b, berge), Jahreszeile(g.Ab), Monatszeile(),
+            Routenzeile(true), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
         };
         l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
@@ -104,7 +104,7 @@ public sealed partial class Spielwerte
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); }
-        if (!MitLagern && Routen(b) is { Count: > 1 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Count + 1));
+        if (!MitLagern && Routen(b) is { Count: > 1 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Select(r => r.Name).Prepend(T("seite.abstieg_selbst")), wege.ToList().FindIndex(r => r.Id == _z.Abstieg) + 1));
         l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
         // ANNAHME: ab der Höhe, bis zu der man sich oben erholt, sagt die Figur, was ohne Lager fehlt
         if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe")));
@@ -158,17 +158,26 @@ public sealed partial class Spielwerte
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
-            case "abstieg": var ids = Routen(Berg).Select(r => r.Id).Prepend("").ToList(); _z.Abstieg = ids[((Math.Max(0, ids.IndexOf(_z.Abstieg)) + richtung) % ids.Count + ids.Count) % ids.Count]; break;
+            case "abstieg": var ids = Routen(Berg).Select(r => r.Id).Prepend("").ToList(); _z.Abstieg = ids[Kreis(Math.Max(0, ids.IndexOf(_z.Abstieg)), richtung, ids.Count)]; break;
             case "worum": _z.Worum = (_z.Worum + 1) % Worumnamen.Length; break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }
     }
 
+    private JsonObject Routenzeile(bool mitErst)
+    {
+        var r = Routen(Berg); var alle = r.Select(x => Routenname(x.Id)!).ToList(); if (mitErst) alle.Add(T("seite.route_erst_ansehen")); bool eigen = _z.Linien.Gewaehlt is not null; if (eigen) alle.Add(Zielname);
+        return Zeile("route", "seite.ziel_route", Zielname, alle, eigen ? alle.Count - 1 : OhneRoute ? r.Count : r.ToList().FindIndex(x => x.Id == Zielroute?.Id));
+    }
     /// <summary>Hinter der letzten Route kommt „erst ansehen“, danach wieder die erste.</summary>
     private void NaechsteRoute(int richtung)
     {
-        var r = Routen(Berg); if (_z.ErstAnsehen) { _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = r[richtung > 0 ? 0 : r.Count - 1].Id; return; } if (_z.Linien.Gewaehlt is not null) { _z.Linien.Gewaehlt = null; return; }
+        var r = Routen(Berg); if (richtung >= SeitenHilfe.Stelle)
+        {
+            int nr = richtung - SeitenHilfe.Stelle; if (nr > r.Count) return; _z.ErstAnsehen = nr == r.Count; _z.Linien.Gewaehlt = null; if (nr < r.Count) _z.Route = r[nr].Id; return;      // hinter „erst ansehen“ steht die eigene Linie, die gilt schon
+        }
+        if (_z.ErstAnsehen) { _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = r[richtung > 0 ? 0 : r.Count - 1].Id; return; } if (_z.Linien.Gewaehlt is not null) { _z.Linien.Gewaehlt = null; return; }
         int i = r.ToList().FindIndex(x => x.Id == Zielroute!.Id); if (richtung > 0 ? i == r.Count - 1 : i == 0) _z.ErstAnsehen = true; else _z.Route = r[i + Math.Sign(richtung)].Id;
     }
 

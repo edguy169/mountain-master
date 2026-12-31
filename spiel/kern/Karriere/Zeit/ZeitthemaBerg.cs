@@ -196,11 +196,9 @@ public sealed partial class Zeitthema
 
     private void Eroeffne(Nah n, Fahrt f, Fernausgang a)
     {
-        if (K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == n.Route) is not { Bekannt: false } || a.Durch.FirstOrDefault(K.Bestand.Lebt) is not (> 0 and var erster)) return;
-        K.Fern.NeueRoute(n.Route, f.Ziel, NameNach(a.Durch.Contains(f.Leiter) && K.Bestand.Lebt(f.Leiter) ? f.Leiter : erster), K.Kern.Gelaende!.Route(n.Route)!.Felder, a.Durch, a.Gipfeltag ?? K.Heute); _neu.Add(n.Route);
+        if (K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == n.Route) is not { Bekannt: false } || !a.Durch.Any(K.Bestand.Lebt)) return;
+        K.Fern.NeueRoute(n.Route, f.Ziel, "", K.Kern.Gelaende!.Route(n.Route)!.Felder, a.Durch, a.Gipfeltag ?? K.Heute); _neu.Add(n.Route);
     }
-
-    private string NameNach(int wer) { var k = K.Bestand[wer].Kletterer; return K.Kern.Texte.HoleIn(true, "karriere_fern.route_nach_einem", ("name", k.Nachname.Length > 0 ? k.Nachname : k.Vorname)); }
 
     /// <summary>Jemand holt sie heute weg, mitten in der Tour oder auf dem Weg. Was bis heute geschah, gilt (FIX-9, Anfrage 24).</summary>
     private bool HoltSieWeg(Fahrt f)

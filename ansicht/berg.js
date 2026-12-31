@@ -31,7 +31,7 @@ float tief=0.;
 #endif
 }`;
 const FS=`precision highp float;precision highp sampler2D;
-uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uLage,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
+uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uLage,uMaske,uSchatten,uRand;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
 uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein,uMu,uPx,uHell,uSaum,uMausR;uniform vec4 uEnde;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;in float vSaum;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -122,7 +122,7 @@ void main(){
  float di=length(vWelt-uIch);if(uNacht>0.){float lampe=uSicht.z>0.?1.-smoothstep(uSicht.z*.3,uSicht.z,di):0.;col=mix(col,vec3(.012,.017,.03)+mix(alb,uc,deck)*vec3(1.,.88,.68)*lampe,uNacht);}
  if(uSicht.y>0.){float si=pow(.5,di/uSicht.x)*(1.-smoothstep(uSicht.y*.6,uSicht.y,di));col=mix(mix(vec3(.72,.75,.78),vec3(.03,.036,.047),uNacht),col,si);}
  // Am Rand der Karte geht alles in den Himmel ueber
- if(uSaum>0.){float e=min(min(vWelt.x,uGr.x-vWelt.x),min(vWelt.z,uGr.y-vWelt.z));if(e<uSaum)col=mix(himmelF(normalize(vNah),uSonne,uSicht,uNacht,uWarm),col,smoothstep(0.,uSaum,e));}
+ if(uSaum>0.){float e=min(min(min(vWelt.x,uGr.x-vWelt.x),min(vWelt.z,uGr.y-vWelt.z)),texture(uRand,vWelt.xz/uGr).r*255.*uSaum/200.);if(e<uSaum)col=mix(himmelF(normalize(vNah),uSonne,uSicht,uNacht,uWarm),col,smoothstep(0.,uSaum,e));}
  farbe=vec4(col,1.);}`;
 // Schatten rechnet die Grafikkarte aus den groben Hoehen, so geht es auch an grossen Massiven ohne Warten
 const SFS=`precision highp float;precision highp sampler2D;uniform sampler2D tH;uniform vec2 uN,uS;uniform float uR,uTn;layout(location=0) out vec4 o;
@@ -177,7 +177,7 @@ const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000);
 cv.addEventListener('wheel',rad,{passive:false});cv.addEventListener('pointerdown',e=>{griff=[e.button,e.offsetX,e.offsetY,e.ctrlKey||e.metaKey||e.shiftKey];zoomRest=0});cv.addEventListener('pointermove',e=>{if(griff&&e.buttons&&Math.hypot(e.offsetX-griff[1],e.offsetY-griff[2])>3){const g=griff;griff=null;greife(...g)}});      // vor OrbitControls angemeldet, damit das Mausrad hier ankommt
 const strg=new OrbitControls(kam,cv);
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.78;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
-const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uMu:{value:1},uHell:{value:0},uSaum:{value:0},uMausR:{value:0},uEnde:{value:new THREE.Vector4(0,0,0,0)},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
+const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uRand:{value:null},uMu:{value:1},uHell:{value:0},uSaum:{value:0},uMausR:{value:0},uEnde:{value:new THREE.Vector4(0,0,0,0)},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uNacht:{value:0},uKlar:{value:1},uWarm:{value:0},uIch:{value:new THREE.Vector3(1e9,0,0)},uSicht:{value:new THREE.Vector3(0,0,0)},uPick:{value:0},
  uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1},uFein:{value:0}};
 function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide,polygonOffset:!wand,polygonOffsetFactor:wand?0:4,polygonOffsetUnits:wand?0:8})}      // Gelaende liegt beim Zeichnen knapp hinter den Wandnetzen
@@ -422,7 +422,7 @@ function blickAuf(l,ms,rand=1.3,lager=-1){const F=S.F;if(!l.length||!F)return;co
  for(let k=0;k<6;k++,el+=.14){p.set(m[0]+dx*Math.cos(el)*d,m[1]+Math.sin(el)*d,m[2]+dz*Math.cos(el)*d);p.y=Math.max(p.y,boden(p.x,p.z)+40);kam.position.copy(p);const zu=stellen.filter(o=>verdeckt(o[0],o[1]+10,o[2])).length;if(!gut||zu<gut.zu)gut={zu,p:p.clone()};if(zu<=1)break}p.copy(gut.p);kam.position.copy(war);
  steht.gut=false;zoomRest=0;if(ms===0){flugz=null;strg.target.copy(z);kam.position.copy(p);strg.update();neu()}else flug(z,p,ms)}
 /** Schiebt den Blick so, dass dieses Feld gut im Bild ist, und laesst Richtung und Abstand, wie sie sind (Punkt 12). Ist es schon gut zu sehen, bleibt alles */
-function folge(f){if(f<0||!S.F)return;if(S.vorn){const p=wandPunkt(f),w=wc.clientWidth,h=wc.clientHeight;if(p&&(p[0]<w*.2||p[0]>w*.8||p[1]<h*.32||p[1]>h*.94)){WV.x+=(w*.5-p[0])*S.pr;WV.y+=(h*.6-p[1])*S.pr;S.wandNeu=true;neu()}return}
+function folge(f){if(f<0||!S.F)return;if(S.vorn){const p=wandPunkt(f),w=wc.clientWidth,h=wc.clientHeight;if(p&&(p[0]<w*.2||p[0]>w*.8||p[1]<h*.32||p[1]>h*.94)){WV.x+=(w*.5-p[0])*S.pr;WV.y+=(h*.6-p[1])*S.pr;wandHalt();S.wandNeu=true;neu()}return}
  const w=cv.clientWidth,h=cv.clientHeight,o=new THREE.Vector3(...fp(f)),p=schirm(fp(f));if(p&&p[0]>w*.2&&p[0]<w*.8&&p[1]>h*.32&&p[1]<h*.94)return;
  const d=strg.target.clone().sub(kam.position).normalize(),tiefe=Math.max(120,p?o.clone().sub(kam.position).dot(d):kam.position.distanceTo(strg.target)),oben=new THREE.Vector3(0,1,0).applyQuaternion(kam.quaternion),soll=o.clone().addScaledVector(d,-tiefe).addScaledVector(oben,tiefe*Math.tan(kam.fov*Math.PI/360)*.2);
  const ziel=soll.clone().addScaledVector(d,tiefe);soll.y=Math.max(soll.y,boden(soll.x,soll.z)+45);flug(ziel,soll,600)}      // liegt dort Boden, schaut man etwas von oben
@@ -431,7 +431,17 @@ const steht={p:new THREE.Vector3(),z:new THREE.Vector3(),gut:false},klemm=(v,a,b
 /** Hoehe des Gelaendes, glatt zwischen den Stuetzpunkten */
 function boden(x,z){if(!S.gh)return 0;const [nx,ny]=S.gn,u=klemm(x/S.gres,0,nx-1.001),v=klemm(z/S.gres,0,ny-1.001),j=u|0,i=v|0,a=u-j,b=v-i,H=S.gh,o=i*nx+j;return(H[o]*(1-a)+H[o+1]*a)*(1-b)+(H[o+nx]*(1-a)+H[o+nx+1]*a)*b}
 // Der Dunst am Rand reicht nie bis zu einer Route oder einem Gipfel
-function saum(){const [W,H]=S.K.groesse,F=S.F;let e=1e9;const n=(x,y)=>{e=Math.min(e,x,y,W-x,H-y)};for(const r of S.routen)for(const f of r.felder)n(F.x[f],F.y[f]);for(const o of S.orte)if(o.art==='gipfel')n(o.x,o.y);S.saum=klemm(e*.7,3*S.gres,.12*Math.min(W,H));U.uSaum.value=S.saum}
+// Viele Karten sind kein volles Rechteck: Wo Kacheln fehlen, hoert das Gelaende mitten in der Karte auf. randFern gibt je Kaestchen, wie weit es bis dorthin ist (SPIELTEST-2 C)
+function randFern(){const [W,H]=S.K.groesse,n=192,cx=W/n,cy=H/n,py=S.K.pyramide,max=py.stufen.length-1,da=py.stufen.map(s=>new Set((py.vorhanden[s.stufe]||[]).map(([x,y])=>x+'_'+y))),gr=py.stufen.map(s=>s.res*512);
+ const gibts=(x,y)=>{if(!da[0].has((x/gr[0]|0)+'_'+(y/gr[0]|0)))return false;for(let s=0;s<max;s++){const X=x/gr[s]|0,Y=y/gr[s]|0;let kinder=0;for(let a=0;a<2;a++)for(let b=0;b<2;b++)if(da[s+1].has((2*X+b)+'_'+(2*Y+a)))kinder++;if(!kinder)return true;if(!da[s+1].has((x/gr[s+1]|0)+'_'+(y/gr[s+1]|0)))return false}return true};
+ const d=new Float32Array(n*n),q=Math.hypot(cx,cy);for(let i=0;i<n;i++)for(let j=0;j<n;j++)d[i*n+j]=gibts((j+.5)*cx,(i+.5)*cy)?1e9:0;
+ const weite=d=>{
+ const zu=(o,i,j,w)=>{if(i>=0&&j>=0&&i<n&&j<n)d[o]=Math.min(d[o],d[i*n+j]+w)};
+ for(let i=0;i<n;i++)for(let j=0;j<n;j++){const o=i*n+j;zu(o,i,j-1,cx);zu(o,i-1,j,cy);zu(o,i-1,j-1,q);zu(o,i-1,j+1,q)}
+ for(let i=n-1;i>=0;i--)for(let j=n-1;j>=0;j--){const o=i*n+j;zu(o,i,j+1,cx);zu(o,i+1,j,cy);zu(o,i+1,j+1,q);zu(o,i+1,j-1,q)}};weite(d);
+ for(let o=0;o<n*n;o++)d[o]=Math.max(0,d[o]-Math.max(cx,cy)*1.2);return{d,n,cx,cy,weite}}
+function saum(){const [W,H]=S.K.groesse,F=S.F,R=randFern(),nah=new Float32Array(R.n*R.n).fill(1e9),stelle=(x,y)=>klemm(y/R.cy|0,0,R.n-1)*R.n+klemm(x/R.cx|0,0,R.n-1);let e=1e9;const n=(x,y)=>{nah[stelle(x,y)]=0;e=Math.min(e,x,y,W-x,H-y,R.d[stelle(x,y)])};for(const r of S.routen)for(const f of r.felder)n(F.x[f],F.y[f]);for(const o of S.orte)if(o.art==='gipfel')n(o.x,o.y);S.saum=klemm(e*.7,3*S.gres,.12*Math.min(W,H));U.uSaum.value=S.saum;R.weite(nah);const t=new Uint8Array(R.n*R.n*4);for(let o=0;o<R.n*R.n;o++)t[4*o]=Math.min(255,R.d[o]/klemm(nah[o]*.8,S.saum,.35*Math.min(W,H))*200);      // weit weg von allen Wegen ist der Dunst breit, an ihnen schmal
+ if(U.uRand.value)U.uRand.value.dispose();const x=new THREE.DataTexture(t,R.n,R.n,THREE.RGBAFormat);x.minFilter=x.magFilter=THREE.LinearFilter;x.needsUpdate=true;U.uRand.value=x}
 const weitest=()=>.9*Math.min(...S.K.groesse)/(2*Math.tan(kam.fov*Math.PI/360)*Math.max(1,kam.aspect));
 function halte(){if(!S.K||!S.gh)return;const c=kam.position,z=strg.target,[W,H]=S.K.groesse,s=S.saum,v=halte.v||(halte.v=new THREE.Vector3());
  // Schieben: vor dem Rand wird es immer zaeher und hoert dann auf
@@ -492,6 +502,8 @@ function wandGroesse(){const a=WV.a,w=WV.w,c=wc;if(!w)return;c.width=c.clientWid
  // ganz: die ganze Wand, so weit wirklich Fels ist, unter den Knoepfen
  if(WV.ganz){if(!w.voll){const b=[w.nu,0,w.nv,0];for(let i=0;i<w.nu*w.nv;i++)if(w.g[i]){const u=i%w.nu,v=i/w.nu|0;b[0]=Math.min(b[0],u);b[1]=Math.max(b[1],u+1);b[2]=Math.min(b[2],v);b[3]=Math.max(b[3],v+1)}w.voll=b}[u0,u1,v0,v1]=w.voll;oben=(S.obenFrei||0)*S.pr}
  WV.z=Math.min(c.width/((u1-u0)*1.04),(c.height-oben)/((v1-v0)*1.15));WV.x=-u0*WV.z+(c.width-(u1-u0)*WV.z)/2;WV.y=oben+(c.height-oben-(v1-v0)*WV.z)/2-(w.nv-v1)*WV.z;S.wandNeu=true;neu()}
+// Der Fels fuellt das Bild, so weit er reicht: ueber dem Gipfel und neben der Wand bleibt nichts Leeres stehen
+function wandHalt(){const w=WV.w,v=w&&w.voll;if(!v)return;const W=wc.width,H=wc.height,oben=((S.obenFrei||0)+34)*S.pr,x0=v[0]*WV.z,x1=v[1]*WV.z,y0=(w.nv-v[3])*WV.z,y1=(w.nv-v[2])*WV.z,eng=(p,a,b,von,bis)=>b-a<=bis-von?(von+bis-a-b)/2:klemm(p,bis-b,von-a);WV.x=eng(WV.x,x0,x1,0,W);WV.y=eng(WV.y,y0,y1,oben,H)}
 function wandZu(){S.vorn=false;opt.wand.style.display='none';neu()}
 /** Welche Wand der Karte (Nummer in waende) die meisten dieser Felder zeigt, -1 wenn sie in keiner liegen. kurz ist die Kennung des Wandnetzes */
 async function wandFuer(l,kurz){const w=await wandHol(kurz);if(!w)return-1;let s=0,n=0;for(const f of l){const e=w.mitte.get(f);if(e){s+=w.s0+e[0]/e[2]*w.ds;n++}}if(!n)return-1;s/=n;let best=-1,d=1e9;(S.K.waende||[]).forEach((a,i)=>{if(a.wand!==kurz)return;const q=Math.max(a.s[0]-s,0,s-a.s[1]);if(q<d){d=q;best=i}});return best}

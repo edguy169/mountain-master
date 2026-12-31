@@ -141,8 +141,8 @@ async def everest(neu,ok,ordner):
     p=await g.evaluate("(()=>{const A=Berg3D.ansicht,S=A.S,l=S.route.felder,b=document.querySelector('.berg3d .bild').getBoundingClientRect();const aus=[],da=new Set(l),fl=S.zonen.filter(z=>z.felder.some(f=>da.has(f))).flatMap(z=>z.felder);for(const f of fl){const p=A.ort(f);if(!p||p[2]||p[0]<20||p[1]<80||p[0]>b.width-20||p[1]>b.height-20)continue;const t=A.tippe(p[0],p[1]);if(t&&S.zoneVon.has(t.id)&&aus.length<30)aus.push([b.x+p[0],b.y+p[1]])}return aus})()");gut=False
     for x,y in p[::3]:
         await g.mouse.click(x,y);await g.wait_for_timeout(500);await s.berg()
-        if await g.locator('[data-merk=seitenweg1]').count():
-            gut=True;await s.pruefe('Zone mit zwei Wegen');await s.foto('spieltest2_everest_zone.jpg');vor=await felder(s);await s.klick(merk='seitenweg0');await s.berg();ok(await felder(s)!=vor,'links herum ändert die Linie');await s.foto('spieltest2_everest_links.jpg');break
+        if await g.locator('[data-merk^=seitenweg]').count():
+            gut=True;await s.pruefe('Zone mit zwei Wegen');await s.foto('spieltest2_everest_zone.jpg');vor=await felder(s);await s.klick(css='[data-merk^=seitenweg] >> nth=0');await s.berg();ok(await felder(s)!=vor,'außen herum ändert die Linie');await s.foto('spieltest2_everest_links.jpg');break
         if await g.locator('[data-merk=zone_zu]').count():await s.klick(merk='zone_zu')
     ok(gut,f'ein Klick auf eine Zone zeigt links und rechts herum ({len(p)} Stellen von Zonen auf der Linie sind zu sehen)')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))

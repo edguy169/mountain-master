@@ -53,7 +53,7 @@
     return rahmen(l, d, aufTour ? t('seite.alle_nav_berg') : d.titel, t(d.umplanen ? 'seite.alle_umplanen' : 'seite.linie_titel'), t(d.genau ? 'seite.linie_hilfe' : 'seite.linie_hilfe_berg'), [
       d.zone.titel ? h('section', '.papier.meinung.zone', null, h('div', '.blatt', null, [h('h3', '', null, d.zone.titel), h('p', '', null, d.zone.satz),
         d.zone.wege.length ? null : h('p', '.leise', null, t('seite.linie_zone_kein')),
-        d.zone.wege.map(function (w) { return h('button', '.moeglich', { bei: s(l, 'seitenweg', { nr: w.nr }), merk: 'seitenweg' + w.nr }, h('span', '.was', null, w.text)); }),
+        d.zone.wege.map(function (w) { return w.nr < 0 ? h('p', '', null, w.text) : h('button', '.moeglich', { bei: s(l, 'seitenweg', { nr: w.nr }), merk: 'seitenweg' + w.nr }, h('span', '.was', null, w.text)); }),
         h('button', '.moeglich', { bei: s(l, 'mitten_durch'), merk: 'mitten_durch' }, h('span', '.was', null, d.zone.durch)),
         tinte(t('seite.linie_zone_zu'), s(l, 'zone_zu'), '.niedrig', false, 'zone_zu')])) : null,
       d.bekannte.length ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.linie_bekannt')), h('div', '.liste', { id: 'bekannte' }, d.bekannte.map(function (x) {
@@ -67,6 +67,7 @@
         h('div', '.kastenkopf', null, [h('h2', '', null, t('seite.linie_deine')), h('span', '.leise', null, d.felder),
           h('button', '.klein', { bei: s(l, 'schritt_zurueck'), aus: !d.kann_zurueck, merk: 'undo' }, t('seite.linie_undo')),
           h('button', '.klein', { bei: s(l, 'loeschen'), aus: !d.kann_zurueck, merk: 'loeschen' }, t('seite.linie_loeschen'))]),
+        d.felder && !d.umplanen ? h('div', '.linienname', null, B.namensfeld(t('seite.linie_name'), d.name, 'linienname', function (n) { Bruecke.senden(l, 'name_schreiben', { name: n }); })) : null,
         d.zeilen.length ? d.zeilen.map(paar) : h('p', '.leise', null, t('seite.linie_leer')),
         d.wert.length ? h('div', '.angaben', null, d.wert.map(paar)) : null
       ]),

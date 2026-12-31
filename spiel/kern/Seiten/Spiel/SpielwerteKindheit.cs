@@ -23,7 +23,7 @@ public sealed partial class Spielwerte
     public string KindheitBeginnen(bool ganz)
     {
         if (!Bereit) return Seitennamen.Karriere; _kern.RaeumeTourAb(); _kern.Kindheit = null; _kern.Kartei.Leeren(); _t = new Tourstand(); _z = new Zustand { Weltsaat = Saat(), Jahr = Weltjahr.Erstes, EndgueltigerTod = false, Kindheit = ganz ? Kindheitsart.Ganz.ToString() : Kindheitsart.Gleich18.ToString(), Teams = { new TeamStand() } };
-        _neu = _kern.NeuerKletterer(_z.Jahr); (_neuNummer, _neuStufe) = (0, 0); if (_neu.Frau) { _neu.Frau = false; _neu.WuerfleAussehen(W); } _neu.Alter = 18; _z.Kindheitsregion = Regionen.Keys.First(); NimmHeimat(Regionen[_z.Kindheitsregion][0]); return Seitennamen.Heimat;
+        _neu = _kern.NeuerKletterer(_z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); if (_neu.Frau) { _neu.Frau = false; _neu.WuerfleAussehen(W); } _neu.Alter = 18; _z.Kindheitsregion = Regionen.Keys.First(); NimmHeimat(Regionen[_z.Kindheitsregion][0]); return Seitennamen.Heimat;
     }
     private IReadOnlyDictionary<string, IReadOnlyList<string>>? _regionen;
     /// <summary>Die Regionen und Wohnorte, deren Karten auf diesem Rechner liegen. Wer nur einen Teil der Karten hat, soll keine Kindheit anfangen, in der später ein Berg fehlt. Fehlt überall etwas, stehen alle da, und das Laden meldet die fehlende Karte.</summary>
@@ -46,7 +46,7 @@ public sealed partial class Spielwerte
         string liste = Neu.Namensliste; var (land, name) = Kindheit.Heimat(_kern, _z.Kindheitsregion, ort); _z.Kindheitsort = ort; Neu.SetzeHeimat(land, name); NachHeimat(liste, true);
     }
     /// <summary>Statt Land, Ort und Alter wählt man eine der sieben Regionen und einen Ort darin (P81).</summary>
-    private JsonObject Kinderheimat() => NeuWerte(NeuerSchritt.Heimat, new JsonNode?[] { Zeile("region", "karriere_kindheit.neu_region", T(Regionstext(_z.Kindheitsregion)), Regionen.Count), Zeile("ort", "seite.heimat_ort", Wohnort(_z.Kindheitsort), Regionen[_z.Kindheitsregion].Count) });
+    private JsonObject Kinderheimat() => NeuWerte(NeuerSchritt.Heimat, new JsonNode?[] { Zeile("region", "karriere_kindheit.neu_region", T(Regionstext(_z.Kindheitsregion)), Regionen.Keys.Select(r => T(Regionstext(r))), Stelle(Regionen.Keys.ToArray(), _z.Kindheitsregion)), Zeile("ort", "seite.heimat_ort", Wohnort(_z.Kindheitsort), Regionen[_z.Kindheitsregion].Select(Wohnort), Stelle(Regionen[_z.Kindheitsregion], _z.Kindheitsort)) }, true);
     private void KinderheimatAendern(string zeile, int richtung)
     {
         if (zeile == "region") { _z.Kindheitsregion = Naechstes(Regionen.Keys.ToArray(), _z.Kindheitsregion, richtung); NimmHeimat(Regionen[_z.Kindheitsregion][0]); } else if (zeile == "ort") NimmHeimat(Naechstes(Regionen[_z.Kindheitsregion], _z.Kindheitsort, richtung));
@@ -176,7 +176,7 @@ public sealed partial class Spielwerte
     }
     private JsonObject Kinderziel()
     {
-        var b = Berg; var zeilen = new List<JsonNode?>(); if (Gebiete.Count > 1) zeilen.Add(Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(Gebiet), Gebiete.Count)); zeilen.Add(Zeile("berg", "seite.ziel_berg", Bergname(b), Berge(Gebiet).Count)); zeilen.Add(Zeile("route", "seite.ziel_route", Zielname, Routen(b).Count));
+        var b = Berg; var zeilen = new List<JsonNode?>(); if (Gebiete.Count > 1) zeilen.Add(Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(Gebiet), Gebiete.Count)); zeilen.Add(Bergzeile(b, Berge(Gebiet))); zeilen.Add(Routenzeile(false));
         if (Zielroute is { } r) { zeilen.Add(Zeile("", "seite.route_schwerste", Fmt.Zahl(Anspruch.Aus(r, b.Hoehe, false).Schwerste), 0)); zeilen.Add(Zeile("", "seite.linie_hoehe", Fmt.Meter(r.Linie.Length > 1 ? r.Linie[^1].Z - r.Linie[0].Z : 0), 0)); }
         return new JsonObject { ["zeilen"] = Liste(zeilen), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr - JahreFrueher), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject() };
     }
