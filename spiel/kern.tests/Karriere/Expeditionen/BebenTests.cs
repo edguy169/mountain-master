@@ -72,6 +72,16 @@ public static class BebenTests
     }
 
     [Pruefung]
+    public static void Trotz_Beben_gefahren_oder_geblieben_und_heil_wieder_heim()
+    {
+        foreach (bool dort in new[] { false, true })
+        {
+            var (k, ich, leiter, f, tag, _) = Welt(true, dort ? 60 : 20, 330); var x = Los(k, ich, new[] { ich, f[0], f[1], f[2] }, dort ? tag.AddDays(-20) : tag.AddDays(35 + k.Zeit.Reise(ich, Everest, tag).TageHin), 60); var l = new List<string>(); while (k.Heute < tag) { k.Weiter(1); foreach (var o in k.Fragen.Offen.Where(o => o.Art != "expeditionen/beben").ToArray()) k.Fragen.NimmZurueck(o.Nr); }
+            Antworte(k, Offen(k, "beben"), dort ? "beben_bleiben" : "beben_fahren"); if (dort) Ist.Gleich(Fahrtstand.AmBerg, x.Stand, "sie bleiben"); l = BisHeim(k, x); Ist.Gleich(Fahrtstand.Vorbei, x.Stand, "bis zur Heimkehr"); Console.WriteLine($"  {(dort ? "geblieben" : "gefahren")}: {string.Join(" | ", l.Where(t => !t.Contains('/')).Distinct().TakeLast(3))}");
+        }
+    }
+
+    [Pruefung]
     public static void Ein_mittleres_Beben_haelt_niemanden_auf_und_kommt_nur_mit_Toten_in_die_Zeitung()
     {
         var (k, _, leiter, f, tag, lage) = Welt(false); int beben = 0; BebenInDerGegend? b = null; k.Verteiler.Hoere<BebenInDerGegend>("pruefung", m => { if (m.Lage == lage) { beben++; b = m; } }); while (k.Heute < tag) { k.Weiter(1); Raeume(k); } Ist.Gleich(1, beben, "genau einmal"); Ist.Wahr(b is { Stark: false }, "ein mittleres"); Ist.Wahr(!k.Expeditionen.BebenSperre(Everest, tag.AddDays(3)) && k.Expeditionen.AnmarschMal(Everest, tag.AddDays(3)) == 1, "niemand bleibt weg");

@@ -74,3 +74,58 @@ Dazu gefunden und behoben: Die Sowjetunion, die Tschechoslowakei und die DDR wur
 | P18, P165, einer fällt auf | gebaut. Gemessen: bei Führung 7 eine von 34 großen Expeditionen, bei 9 eine von 14 (Konzept 33 und 13) | Leitet er, wird er gefragt, ob er ihn ins Team nimmt. Bei anderen Leitern steht es dabei |
 | P163, danach ein normaler Kletterer | gebaut. Annahme: Er versteht sich mit dem Team wie eine Truppe, die sich von früher kennt | Er plant eigene Touren, ist Bergführer und kann gefragt werden |
 | Noch auf derselben Tour zum Gipfel | fehlt, Anfrage 84 | |
+
+## Nachmeldung, Erdbeben und ihre Folgen (AUFTRAG_LAWINEN, Teil 2)
+
+Der Kalender kommt aus `Erdbeben.Zwischen`, er wird nur gelesen. Die Zahlen stehen in `daten/expeditionen.json` unter `beben`.
+
+| Punkt | Stand | Wo der Spieler es merkt |
+|---|---|---|
+| 1, ferne Teams | gebaut. Oberhalb des Basislagers stirbt bei einem mittleren Beben einer von 500, bei einem starken einer von 50, im Basislager unter Eis ein Viertel davon. Trifft es ein Team, dann meistens mehrere. Gemessen an 45 Teams: stark 1,0 von 100 je Person (oben und unten gemischt), in 19 von 23 Fällen mehrere zugleich | Freunde und Bekannte sterben oder bleiben vermisst |
+| 2, Saison | gebaut. Gemessen: 31 von 45 Teams brechen nach einem starken Beben ab. Vier Wochen fährt niemand Neues hin, acht Wochen dauert der Anmarsch doppelt so lang | Fährt er bei jemandem mit, sagt eine Zeile, dass der Leiter abbricht oder um ein Jahr verschiebt |
+| 3, Rettung | `HubschrauberMal` gibt zehn Tage lang ein Viertel. In die Rettung am Berg muss es S4c einbauen, Anfrage 88 | sobald Anfrage 88 erledigt ist |
+| 4, der Spieler | zuhause gebaut: fahren, um ein Jahr verschieben oder absagen und etwas anderes suchen. Fährt er nur mit, darf er zuhause bleiben. Leitet er ein Team, das im Hintergrund klettert, entscheidet er, ob es abbricht. Am Berg selbst ist es L6 (S4c), Anfrage 89 | Frage gleich nach dem Beben |
+| 5, Genehmigung | gebaut. Wer wegen des Bebens abbricht, zahlt im nächsten Jahr am selben Berg die halbe Gebühr. Ist das Land dann zu, hilft es ihm nichts, wie beim Umbuchen | Eine Zeile nennt Berg und Jahr |
+| 6, Zeitung | gebaut. Ein starkes Beben steht immer darin, ein mittleres nur mit Toten. Vermisste stehen als Zahl dabei und bleiben vermisst | Meldung mit Gegend, Zahl der Bergsteiger dort und Namen |
+
+Annahmen, alle in `ZAHLEN_OFFEN.md`: Die Hälfte eines fernen Teams ist gerade oben. Vorsichtige Leiter brechen immer ab, waghalsige in einem von drei Fällen. Fünf von hundert Toten gelten erst als vermisst.
+
+Offen bei WM-LEUTE: Zuhause rechnet das Spiel noch mit einem eigenen Kalender (Anfrage 81). Bis das umgestellt ist, hört man dort von anderen Beben als denen am Berg.
+
+## Ganze Karrieren
+
+Für jede Frage läuft mindestens eine Karriere bis zur Heimkehr durch, die Welt geht dabei Tag für Tag weiter.
+
+| Frage | Prüfung |
+|---|---|
+| Einladung, verhandeln, danach gespeichert und geladen | `GanzeSpieleTests.Eingeladen…` |
+| Art, wen fragen, Antrag, Material, einlagern | `GanzeSpieleTests.Selbst_geplant…` |
+| Gegenangebot von einem, der kein Geld hat | `GanzeSpieleTests.Einer_ohne_Geld…` |
+| Zu wenige Leute | `GanzeSpieleTests.Zu_wenige…` |
+| Zu spät oder schon vergeben, nächster Termin | `GanzeSpieleTests.Zu_spaet…` |
+| Einen Leiter anschreiben | `GanzeSpieleTests.Er_schreibt…` |
+| Ohne Genehmigung, erwischt mit Strafe, oben und erzählt | `GanzeSpieleTests.Ohne_Genehmigung…` |
+| Für eine Firma führen | `GanzeSpieleTests.Als_Fuehrer…` |
+| Ein Hochträger fällt auf | `GanzeSpieleTests.Ein_Hochtraeger…` |
+| Im Westen bleiben oder heimfahren | `GanzeSpieleTests.Aus_dem_Osten…`, `StaatTests.Im_Westen…` |
+| Stelle im Verein, Auftrag | `VereinTests.Der_Spieler_leitet…` |
+| Zahlender Gast | `VereinTests.Fehlt_Geld…` |
+| Erdbeben, trotzdem fahren oder dort bleiben | `BebenTests.Trotz_Beben…` |
+
+## Gestrichene Platzhalter
+
+| Platzhalter | Jetzt |
+|---|---|
+| `ExpeditionenPlatzhalter` (jeder darf überall hin, keine Hochträger, keine Vereine) | wird im Spiel nicht mehr benutzt, nur noch in Prüfungen, die ohne dieses Thema laufen |
+| Genehmigung als bloßes Ja oder Nein | echte Regeln je Land und Jahr mit Antrag, Preis und Platz |
+| Alle Expeditionen sechs Leute | Größe nach Art und Berg |
+| Lohn für Mitkommen, eigenes Team (Anfrage 66) | benutzt beim Verhandeln und Anschreiben |
+| Partner hilft im Basislager nur mit (Anfrage 59) | hat einen Posten |
+| Vereine und Staat planen nichts (Anfrage 40) | planen im Januar |
+| Fremde Expeditionen neben dem Spieler rechnen fern (Anfrage 22) | klettern auf seiner Karte |
+
+Alle Datendateien des Pakets werden gelesen: `einladung`, `einlagern`, `organisieren`, `ohne_genehmigung`, `vereine_und_leiter`, `genehmigungen`. Ungelesen sind darin nur Erklärungen und die Beispiele echter Expeditionen.
+
+## Gegenprobe
+
+30 eigene Stellen verdreht (`Einladen`, `Fristen`, `Einlagern`, `Genehmigungen`, `Heimlich`, `Vereine`, `Staat`, `Hochtraeger`, `Beben`). Im ersten Durchgang fielen 26 auf. Von den vier anderen waren zwei schlecht gewählt, weil die Stelle danach dasselbe tat wie vorher, sie sind ausgetauscht. Für die zwei übrigen gibt es jetzt eine Prüfung: Wer eingeladen ist, zahlt nichts in die Kasse, und wer seine Strafe gezahlt hat, bleibt trotzdem fünf Jahre gesperrt. Danach fielen alle 30 auf.
