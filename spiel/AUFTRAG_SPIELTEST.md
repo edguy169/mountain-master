@@ -60,3 +60,15 @@ E10 (Anmarsch und Rückmarsch) wird bei der einzelnen Tour nicht angeschlossen, 
 Punkt 28 (vorher mit Seil erkunden) und 39 (Namen und Auswahl der Stile) hängen zusammen, denn Free solo wird ein Schalter für den Versuch.
 
 **Kein Paket (Auftraggeber, 31.12.2026).** Es reicht, wenn der Code auf `main` fertig und geprüft ist. Er spielt erst nach der nächsten Eichrunde, dann baut der Betreuer das Paket.
+
+## Teil C, freigegeben am 31.12.2026 (Chat S6)
+
+Zuerst drei Reste aus Teil A, gefunden bei der Abnahme an den Bildern:
+
+- **Rand am Everest:** Oben links endet die Karte mit einer harten, eckigen Kante im Dunst (`spieltest2_rand_everest_2.jpg`). Er soll weich verschwinden, auch beim Malen.
+- **Umweg um eine Zone:** „Around the right, 11,260 m more“ ist kein Vorschlag. Ist ein Weg unsinnig lang, sagt die Figur in einem Satz, dass es dort nicht sinnvoll geht. Grenze aus einer vorhandenen Regel für Umwege nehmen, sonst `ZAHLEN_OFFEN.md`.
+- **Wand von vorn am Eiger:** Am oberen Ende der Linie ist über die Hälfte des Bilds leer (`spieltest2_eiger_wand_oben.jpg`). Der Berg soll das Bild füllen, das Ende der Linie bleibt sichtbar.
+
+Danach die Punkte der Merkliste in dieser Reihenfolge: 1 (Listen zum Aufklappen), 2 (Alter der eigenen Figur bei einer einzelnen Tour), 11 (Geschlecht gleich sichtbar), 16 (eigene Route benennen, FIX-11 ist fertig), 37 (Spielstände mit lesbarem Namen, Knopf öffnet den Ordner), 19 (Firmengruppen am Berg und in 3D sehen), 18b (Tour auf Zeit).
+
+S4e arbeitet noch an Planung, Expedition und Am Berg. Dort nichts ändern, was gebraucht wird, kommt ans Ende von `spiel/BRUECKE.md`. Bericht `spiel/BERICHT_SPIELTEST2_C.md`.
