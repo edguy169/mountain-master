@@ -42,6 +42,8 @@ public sealed partial class Massiv : IDisposable
     public double HauptwindGrad { get; private set; }
     public double Baumgrenze { get; private set; }
     public double Schneegrenze { get; private set; }
+    /// <summary>So weit neben dem Weg der größten Lawine zählt die Karte noch Treffer, in Metern (KARTEN-S). 0 bei Karten von vor dem 31.12.2026.</summary>
+    public double LawineBreitM { get; private set; }
     public double Breite { get; private set; }
     public double Hoehe { get; private set; }
     public IReadOnlyDictionary<string, SpaltenInfo> SpaltenInfos { get; private set; } = new Dictionary<string, SpaltenInfo>();
@@ -114,6 +116,7 @@ public sealed partial class Massiv : IDisposable
         m.HauptwindGrad = Komma(kopf, "hauptwind_grad") ?? 0;
         m.Baumgrenze = Komma(kopf, "baumgrenze") ?? 0;
         m.Schneegrenze = Komma(kopf, "schneegrenze") ?? 0;
+        m.LawineBreitM = Komma(kopf, "lawine_breit_m") ?? 0;
         if (kopf.TryGetProperty("groesse", out var gr) && gr.ValueKind == JsonValueKind.Array && gr.GetArrayLength() == 2) { m.Breite = gr[0].GetDouble(); m.Hoehe = gr[1].GetDouble(); }
         if (kopf.TryGetProperty("stueck", out var st) && st.ValueKind == JsonValueKind.Object) m.Stueck = Text(st, "nr") ?? "";
         if ((Zahl(kopf, "format") ?? 0) != 1) b.Fehler(kurz + "/massiv.json", "massiv.format");

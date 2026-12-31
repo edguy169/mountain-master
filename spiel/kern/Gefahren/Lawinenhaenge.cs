@@ -62,6 +62,19 @@ public sealed class Lawinenhaenge
                     w[n] = t; offen.Enqueue((n, x.Von));
                 }
             }
+            // Neuere Karten zählen auch, was neben dem Weg liegt (KARTEN-S). Dann reicht die Bahn hier genauso weit zur Seite. Ob dort laut Karte wirklich eine ankommt, prüft Trifft
+            if (_g.LawineBreitM > 0)
+                foreach (var (f, t) in w.ToArray())
+                {
+                    var rand = new Queue<int>(); rand.Enqueue(f);
+                    while (rand.TryDequeue(out int a))
+                        foreach (int n in _g.Nachbarn(a))
+                        {
+                            double dx = (double)_g.X[n] - _g.X[f], dy = (double)_g.Y[n] - _g.Y[f]; double neu = double.IsInfinity(t) ? Math.Max(Gefaelle(f, n), flach) : t;
+                            if (dx * dx + dy * dy > _g.LawineBreitM * _g.LawineBreitM || w.TryGetValue(n, out double alt) && alt >= neu) continue;
+                            w[n] = neu; rand.Enqueue(n);
+                        }
+                }
             return _weite[hang] = w;
         }
     }

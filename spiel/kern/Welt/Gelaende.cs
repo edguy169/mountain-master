@@ -17,6 +17,8 @@ public sealed class Gelaende
     public double HauptwindGrad { get; }
     public double Baumgrenze { get; }
     public double Schneegrenze { get; }
+    /// <summary>Siehe <see cref="Massiv.LawineBreitM"/>.</summary>
+    public double LawineBreitM { get; }
 
     /// <summary>Felder, Nachbarn, Schwierigkeit und Gefahr für die Wegsuche.</summary>
     public Berg Berg { get; }
@@ -126,7 +128,7 @@ public sealed class Gelaende
     public Gelaende(Massiv m)
     {
         Name = m.Name; Ordner = Path.GetFileName(m.Ordner.TrimEnd('/', '\\')); Stueck = m.Stueck; Version = m.Version; N = m.N;
-        Suedhalbkugel = m.Suedhalbkugel; HauptwindGrad = m.HauptwindGrad; Baumgrenze = m.Baumgrenze; Schneegrenze = m.Schneegrenze;
+        Suedhalbkugel = m.Suedhalbkugel; HauptwindGrad = m.HauptwindGrad; Baumgrenze = m.Baumgrenze; Schneegrenze = m.Schneegrenze; LawineBreitM = m.LawineBreitM;
         Routen = m.Routen; Orte = m.Orte; Wandnetze = m.Wandnetze; Hoehen = m.Hoehen;
         X = m.F4("x"); Y = m.F4("y"); Z = m.F4("z"); ZMin = m.F4("zmin"); ZMax = m.F4("zmax"); Flaeche = m.F4("flaeche");
         Steil = m.U1("steil"); SteilLeicht = m.U1("steil_leicht"); SteilSchwer = m.U1("steil_schwer"); Richtung = m.U1("richtung");

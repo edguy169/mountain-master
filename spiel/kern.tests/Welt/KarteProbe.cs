@@ -210,7 +210,7 @@ public sealed class KarteProbe : IProbe
         r["unterwegs"] = unterwegs;
 
         var yo = Probenhilfe.Gelaende(Ort.Yosemite);
-        var cap = yo.Routen.Where(v => v.Wand == "elcap" && v.Felder.Length > 0).ToArray();
+        var cap = yo.Routen.Where(v => v.Wand == "e01elcap" && v.Felder.Length > 0).ToArray();
         var nose = cap.First(v => v.Name == "The Nose");
         int s0 = nose.Felder[0], s1 = nose.Felder[^1];
         var wand = Enumerable.Range(0, yo.N).Where(f => Math.Abs(yo.X[f] - yo.X[s0]) < 1500 && Math.Abs(yo.Y[f] - yo.Y[s0]) < 1200).ToArray();

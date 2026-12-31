@@ -59,7 +59,7 @@ public static class LinienplanerTests
     [Pruefung]
     public static void Aus_dem_Strich_wird_eine_Kette_und_Luecken_sind_markiert()
     {
-        var l = Am(Ort.Yosemite); var r = l.G.Routen.First(x => x.Felder.Length > 25 && x.Wand == "elcap" && x.Felder.Distinct().Count() == x.Felder.Length); var kopf = new Plankopf(new Blick(7, 5, 6, 6), 6, true); var karte = Geschaut(l, "strich", kopf);
+        var l = Am(Ort.Yosemite); var r = l.G.Routen.First(x => x.Felder.Length > 25 && x.Wand == "e01elcap" && x.Felder.Distinct().Count() == x.Felder.Length); var kopf = new Plankopf(new Blick(7, 5, 6, 6), 6, true); var karte = Geschaut(l, "strich", kopf);
         Linie Zieh(IReadOnlyList<int> s, Linie? davor = null) => l.Plan.AusStrich(s, karte, kopf, 4, 0, davor)!;
 
         var ganz = Zieh(r.Felder);
