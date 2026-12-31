@@ -8,6 +8,8 @@ const PALB=[[.6,.6,.6],[.99,.91,.14],[.74,.87,.15],[.48,.82,.32],[.21,.72,.47],[
 const GEF=[[.3,.68,.32],[.93,.85,.25],[.95,.55,.15],[.82,.16,.14]],ARTF=[[.86,.78,.56],[.7,.76,.8],null,[.25,.5,.9]];
 const GRAU=[.55,.56,.58],BLASS=[.84,.82,.77],BLASSE=[1,.56,.28,0],HW=[0,4,6,8,4];      // wie im Shader: nie gesehen grau, unsicher sehr blass, ziemlich sicher blass, bekannt volle Farbe (P110)
 export const FARBEN={PAL,PALB,GEF};
+// Der Himmel in dieser Blickrichtung. Dieselbe Formel nimmt das Gelaende am Rand der Karte an, so verschwindet er im Dunst statt an einer geraden Kante (SPIELTEST-2, Punkt 17)
+const HIMMEL='vec3 himmelF(vec3 d,vec3 so,vec3 si,float na,float wa){float h=clamp(d.y,0.,1.);vec3 c=mix(vec3(.72,.8,.9),vec3(.25,.45,.78),pow(h,.55));c+=vec3(1.,.85,.6)*pow(max(dot(d,so),0.),180.)*.9+vec3(.3,.25,.15)*pow(max(dot(d,so),0.),8.)*.35;c=mix(c,mix(vec3(.93,.62,.4),vec3(.3,.42,.66),pow(h,.4)),wa*.7);c=mix(c,mix(vec3(.075,.1,.16),vec3(.02,.03,.065),pow(h,.5)),na);if(si.y>0.)c=mix(vec3(.72,.75,.78),vec3(.03,.036,.047),na);return c;}';
 const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;out vec3 vNah;out float vSaum;uniform vec3 uKamera;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr,uGr;uniform float uRes,uHatMaske;
 // was ueber das Massiv hinausragt, faellt auf den Rand zusammen. So braucht der Shader kein discard, und die Grafikkarte kann Verdecktes vorher aussortieren
 void main(){vSaum=0.;vUv=uv;
@@ -30,7 +32,7 @@ float tief=0.;
 }`;
 const FS=`precision highp float;precision highp sampler2D;
 uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uLage,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
-uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein,uMu,uPx;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;in float vSaum;layout(location=0) out vec4 farbe;
+uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein,uMu,uPx,uHell,uSaum,uMausR;uniform vec4 uEnde;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;in float vSaum;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
@@ -42,6 +44,7 @@ vec3 fels(vec3 w,float dist){float q=w.x*.83+w.z*.56;float gross=fbm(vec2(q*.006
  float nah=1.-smoothstep(150.,900.,dist);float riss=1.-smoothstep(0.,.035,abs(vn(vec2(q*.3,w.y*.012))-.5));c=mix(c,c*.62,riss*.55*nah);c*=1.+nah*(fbm(vec2(q*1.7,w.y*1.3))-.5)*.22;return c;}
 // zuerst ein Blick auf die verkleinerte Maske: ist weit und breit keine Wand, spart das zwoelf Zugriffe
 float anWand(vec2 xz){if(textureLod(uMaske,(xz/uRes+.5)/uMaskeGr,3.).r<=0.)return 0.;float s=0.;for(int k=0;k<12;k++){float a=float(k)*2.618,r=(k<4?8.:(k<8?16.:26.));s+=step(.5,textureLod(uMaske,((xz+r*vec2(cos(a),sin(a)))/uRes+.5)/uMaskeGr,0.).r);}return smoothstep(0.,.55,s/12.);}
+${HIMMEL}
 // Muster auf den Feldern: 1 in einem Streifen der halben Breite w um d=0, weich um a (so breit ist ein Bildpunkt)
 float band(float d,float w,float a){return 1.-smoothstep(w-a,w+a,d);}
 void main(){
@@ -75,7 +78,8 @@ void main(){
  if(schnee>0.)alb=mix(alb,vec3(.95,.96,.99),schnee*smoothstep(.55,.8,n.y)*(.6+.4*fbm(vWelt.xz*.01)));
 #endif
  float sch=texture(uSchatten,vWelt.xz/uGr).r;float dif=max(dot(n,uSonne),0.);
- vec3 col=alb*(vec3(.36,.42,.52)*(.72+.28*n.y)+mix(vec3(1.08,1.,.88),vec3(1.1,.72,.45),uWarm)*dif*mix(.12,1.,sch));
+ // Beim Planen ist es die eigene Karte: Schattenwaende sind dann heller, damit man Farben und Formen sieht (uHell)
+ vec3 col=alb*(vec3(.36,.42,.52)*(1.+.75*uHell)*(.72+.28*n.y)+mix(vec3(1.08,1.,.88),vec3(1.1,.72,.45),uWarm)*dif*mix(.12+.4*uHell,1.,sch)*(1.-.18*uHell));
  // Felder
  float wertf=floor(fd.r*255.+.5);float fl=floor(fd.g*255.+.5);float art=mod(fl,4.);float gb=floor(fd.b*255.+.5);float ab=floor(fd.a*255.+.5);
  float law=mod(gb,4.),stn=mod(floor(gb/4.),4.),ser=mod(floor(gb/16.),4.),spa=floor(gb/64.),lag=mod(ab,4.),wec=mod(floor(ab/4.),4.),rk=mod(floor(fl/16.),2.),sdir=floor(fl/32.);
@@ -83,7 +87,10 @@ void main(){
  else{float g=uFarbe<1.5?max(law,max(stn,ser)):uFarbe<2.5?law:uFarbe<3.5?stn:uFarbe<4.5?ser:uFarbe<5.5?wec:3.-lag;fc=uGef[int(g)];}
  // Je Feld eine Stufe des Wissens (P110): nie gesehen grau, unsicher sehr blass, ziemlich sicher blass, bekannt volle Farbe. Schwierigkeit und Gefahr haben je ihre eigene
  float st=uFarbe>.5&&uFarbe<5.5?floor(ab/64.):mod(floor(ab/16.),4.);fc=st<.5?vec3(.55,.56,.58):mix(fc,vec3(.84,.82,.77),st<1.5?.56:st<2.5?.28:0.);
- float zeig=uZustand<.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));float gemalt=step(.5,zs.r)*step(zs.r,1.5);
+ float zeig=uZustand<.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));
+ // Zustand 3 beim Malen: Farben nur auf der Linie, rund um ihr Ende und unter der Maus (Punkt 5)
+ if(uZustand>2.5)zeig=max(zeig,max(uEnde.w>0.?1.-smoothstep(.72,1.,length(vWelt-uEnde.xyz)/uEnde.w):0.,1.-smoothstep(.72,1.,length(vWelt-uMaus)/max(uMausR,1.))));
+ float gemalt=step(.5,zs.r)*step(zs.r,1.5);
  float deck=zeig*.62;if(gemalt>.5)deck=.8;if(leer)deck=0.;
  vec3 uc=fc;
  if(uFarbe<.5&&zeig>.02){
@@ -110,6 +117,8 @@ void main(){
  // Nacht und schlechte Sicht (P303): Nachts zeigt nur die Lampe etwas, dahinter bleibt bei klarem Himmel der Umriss. Bei Nebel, Schneefall und Sturm ist der Berg nach uSicht.x Metern halb und nach uSicht.y ganz weg
  float di=length(vWelt-uIch);if(uNacht>0.){float lampe=uSicht.z>0.?1.-smoothstep(uSicht.z*.3,uSicht.z,di):0.;col=mix(col,vec3(.012,.017,.03)+mix(alb,uc,deck)*vec3(1.,.88,.68)*lampe,uNacht);}
  if(uSicht.y>0.){float si=pow(.5,di/uSicht.x)*(1.-smoothstep(uSicht.y*.6,uSicht.y,di));col=mix(mix(vec3(.72,.75,.78),vec3(.03,.036,.047),uNacht),col,si);}
+ // Am Rand der Karte geht alles in den Himmel ueber
+ if(uSaum>0.){float e=min(min(vWelt.x,uGr.x-vWelt.x),min(vWelt.z,uGr.y-vWelt.z));if(e<uSaum)col=mix(himmelF(normalize(vNah),uSonne,uSicht,uNacht,uWarm),col,smoothstep(0.,uSaum,e));}
  farbe=vec4(col,1.);}`;
 // Schatten rechnet die Grafikkarte aus den groben Hoehen, so geht es auch an grossen Massiven ohne Warten
 const SFS=`precision highp float;precision highp sampler2D;uniform sampler2D tH;uniform vec2 uN,uS;uniform float uR,uTn;layout(location=0) out vec4 o;
@@ -133,10 +142,10 @@ function mmw2(b){const dv=new DataView(b);if(dv.getUint8(3)!==0x33)return b;cons
 function hoch(e,X,Y){const n=513,h0=(X&1)*256,v0=(Y&1)*256,U=new Int32Array(n*n);      // wie packung.hoch: ganzzahlig bilinear aus der Elternkachel
  for(let i=0;i<n;i++){const a0=(v0+(i>>1))*n,a1=a0+n,oi=i&1;for(let j=0;j<n;j++){const c=h0+(j>>1),oj=j&1,a=e[a0+c];U[i*n+j]=!oi?(!oj?a:(a+e[a0+c+1]+1)>>1):(!oj?(a+e[a1+c]+1)>>1:(a+e[a0+c+1]+e[a1+c]+e[a1+c+1]+2)>>2)}}return U}
 function spalten(fj,buf){const F={},typ={f4:Float32Array,u1:Uint8Array,u2:Uint16Array,u4:Uint32Array,i2:Int16Array};for(const c of fj.spalten){const Ty=typ[c.typ];F[c.name]=new Ty(buf.slice(c.von,c.von+fj.n*Ty.BYTES_PER_ELEMENT))}return F}
-const leereEbene=()=>({linien:[],ringe:[],marken:[],leute:[],frage:-1,ich:null});
+const leereEbene=()=>({linien:[],ringe:[],marken:[],leute:[],frage:-1,ich:null,ende:-1,lager:null});
 
 /** Baut eine Ansicht. opt: leinwand, ebene (Leinwand fuer Linien, liegt darueber), wand (Kasten) und wandbild (Leinwand) fuer die Wand von vorn, schild (Kasten fuer Ortsnamen), basis (Ordner der Massive),
- *  pixel() (Bildpunkte je Seitenpunkt), foto, schrift, schilder (Ortsnamen aus der Karte zeigen), ohneNachbarn, ohnePng, dazu die Rufe lade(n), geladen(K), tipp(feld), strich(felder), marke(nr), bewegt(), spanne(von,bis). */
+ *  pixel() (Bildpunkte je Seitenpunkt), foto, schrift, schilder (Ortsnamen aus der Karte zeigen), ohneNachbarn, ohnePng, dazu die Rufe lade(n), geladen(K), tipp(feld), marke(nr), bewegt(), spanne(von,bis). */
 export function baueBerg(opt){
 const FOTO=!!opt.foto,BASIS=opt.basis,ruf=(n,...a)=>opt[n]&&opt[n](...a);
 const S={zustand:0,farbe:0,haken:0,blind:false,route:null,hover:-1,lade:0,holt:new Map(),hat:0,soll:0,bytes:0,t0:performance.now(),vorn:false,stift:false,still:false,folgt:false,pr:1,tief:0,az:0};
@@ -160,15 +169,17 @@ function feldfarbe(i){const d=S.feldDat,o=4*i,f=S.farbe,g=d[o+1],h=d[o+2],a=d[o+
 // ---------- Renderer ----------
 const cv=opt.leinwand,wc=opt.wandbild,ec=opt.ebene,R=new THREE.WebGLRenderer({canvas:cv,antialias:!FOTO&&!opt.grob,preserveDrawingBuffer:FOTO,powerPreference:'high-performance'});
 const pixel=()=>FOTO&&!opt.pixel?1:Math.min((opt.pixel||(()=>devicePixelRatio))(),mobil?1.5:2),mobil=Math.min(innerWidth,innerHeight)<600;
-const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000),strg=new OrbitControls(kam,cv);
-strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.497;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
-const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uMu:{value:1},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
+const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000);
+cv.addEventListener('wheel',rad,{passive:false});cv.addEventListener('pointerdown',greife);      // vor OrbitControls angemeldet, damit das Mausrad hier ankommt
+const strg=new OrbitControls(kam,cv);
+strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.78;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
+const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uMu:{value:1},uHell:{value:0},uSaum:{value:0},uMausR:{value:0},uEnde:{value:new THREE.Vector4(0,0,0,0)},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uNacht:{value:0},uKlar:{value:1},uWarm:{value:0},uIch:{value:new THREE.Vector3(1e9,0,0)},uSicht:{value:new THREE.Vector3(0,0,0)},uPick:{value:0},
  uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1},uFein:{value:0}};
 function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide,polygonOffset:!wand,polygonOffsetFactor:wand?0:4,polygonOffsetUnits:wand?0:8})}      // Gelaende liegt beim Zeichnen knapp hinter den Wandnetzen
 // ---------- Himmel ----------
 const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,24,12),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{uSonne:U.uSonne,uNacht:U.uNacht,uWarm:U.uWarm,uSicht:U.uSicht},vertexShader:'varying vec3 r;void main(){r=position;gl_Position=projectionMatrix*viewMatrix*vec4(position+cameraPosition,1.);}',
- fragmentShader:'varying vec3 r;uniform vec3 uSonne,uSicht;uniform float uNacht,uWarm;void main(){vec3 d=normalize(r);float h=clamp(d.y,0.,1.);vec3 c=mix(vec3(.72,.8,.9),vec3(.25,.45,.78),pow(h,.55));c+=vec3(1.,.85,.6)*pow(max(dot(d,uSonne),0.),180.)*.9+vec3(.3,.25,.15)*pow(max(dot(d,uSonne),0.),8.)*.35;c=mix(c,mix(vec3(.93,.62,.4),vec3(.3,.42,.66),pow(h,.4)),uWarm*.7);c=mix(c,mix(vec3(.075,.1,.16),vec3(.02,.03,.065),pow(h,.5)),uNacht);if(uSicht.y>0.)c=mix(vec3(.72,.75,.78),vec3(.03,.036,.047),uNacht);gl_FragColor=vec4(c,1.);}'}));
+ fragmentShader:HIMMEL+'varying vec3 r;uniform vec3 uSonne,uSicht;uniform float uNacht,uWarm;void main(){gl_FragColor=vec4(himmelF(normalize(r),uSonne,uSicht,uNacht,uWarm),1.);}'}));
 himmel.frustumCulled=false;himmel.renderOrder=1e9;szene.add(himmel);
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[];
 async function ladeMassiv(e){
@@ -183,7 +194,7 @@ async function ladeMassiv(e){
  // grobe Hoehen fuer Schatten, Kamera und feste Kacheln
  const py=K.pyramide,st=py.stufen[Math.min(1,py.stufen.length-1)];S.gn=[st.nx,st.ny];S.gres=st.res;S.gh=new Float32Array(st.nx*st.ny);
  await Promise.all(py.vorhanden[st.stufe].map(async([X,Y])=>{const k=await holKachel(st.stufe,X,Y);for(let i=0;i<513;i++){const gi=Y*512+i;if(gi>=st.ny)break;for(let j=0;j<513;j++){const gj=X*512+j;if(gj>=st.nx)break;S.gh[gi*st.nx+gj]=k.h[i*513+j]}}}));
- schattenKarte();
+ schattenKarte();saum();
  S.fest=[];S.ansichten=[];S.wdat=null;S.adat=null;
  if(K.wandnetze_dateien){      // grosses Stueck: je Einheit eine Datei, geladen wird nur, was in der Naehe liegt
   S.wdat=K.wandnetze_dateien.map(d=>({datei:d,z:'neu',box:[1e9,1e9,-1e9,-1e9],netze:[]}));for(const w of K.wandnetze_liste){const b=S.wdat[w.datei].box;b[0]=Math.min(b[0],w.ort[0]);b[1]=Math.min(b[1],w.ort[1]);b[2]=Math.max(b[2],w.ort[0]);b[3]=Math.max(b[3],w.ort[1])}
@@ -191,7 +202,7 @@ async function ladeMassiv(e){
  else{if((K.wandnetze||[]).length)for(const w of await ladeWaende(O+(K.wandnetze_datei||'waende/netze.mmw'))){wandnetze.push(w);if(!w.selbst)S.fest.push(w.box)}
   S.ansichten=K.ansichten_datei?await ladeAnsichten(O+K.ansichten_datei):[]}
  const g=K.groesse,ziel0=K.waende&&K.waende[0]?K.waende[0].mitte:[g[0]/2,g[1]/2,(K.zmin+K.zmax)/2];
- strg.target.set(ziel0[0],ziel0[2],ziel0[1]);kam.position.set(ziel0[0]-2200,ziel0[2]+900,ziel0[1]+4200);strg.update();if(opt.schilder)schilder(or.filter(o=>o.art==='gipfel'||o.art==='lager'||o.art==='huette').map(o=>({...o,name:o.name+(o.art==='gipfel'?' '+Math.round(o.hoehe_echt||o.z)+' m':''),z:o.art==='gipfel'?Math.max(o.hoehe_modell||o.z,o.z):o.z})));if(opt.geladen)opt.geladen(K);neu();
+ steht.gut=false;strg.target.set(ziel0[0],ziel0[2],ziel0[1]);kam.position.set(ziel0[0]-2200,ziel0[2]+900,ziel0[1]+4200);strg.update();if(opt.schilder)schilder(or.filter(o=>o.art==='gipfel'||o.art==='lager'||o.art==='huette').map(o=>({...o,name:o.name+(o.art==='gipfel'?' '+Math.round(o.hoehe_echt||o.z)+' m':''),z:o.art==='gipfel'?Math.max(o.hoehe_modell||o.z,o.z):o.z})));if(opt.geladen)opt.geladen(K);neu();
 }
 function nachbarliste(nb){const dv=new DataView(nb),m=nb.byteLength/12,grad=new Uint32Array(S.n+1);for(let i=0;i<m;i++){grad[dv.getUint32(i*12,true)+1]++;grad[dv.getUint32(i*12+4,true)+1]++}
  for(let i=0;i<S.n;i++)grad[i+1]+=grad[i];const ziel=new Uint32Array(2*m),lang=new Uint16Array(2*m),dz=new Int16Array(2*m),pos=grad.slice(0,S.n);
@@ -310,6 +321,8 @@ function sonne(hoch,richtung,dunkel=6){S.tief=hoch;S.az=richtung;const el=Math.m
  U.uNacht.value=Math.min(1,Math.max(0,-hoch/dunkel));U.uWarm.value=Math.min(1,Math.max(0,1-(hoch-1)/11));schatten()}
 function schatten(){neu();if(!schattenPass)return;const el=Math.max(1.5,S.tief)*Math.PI/180,az=S.az*Math.PI/180,u=schattenPass.m.uniforms;u.uS.value.set(Math.sin(az),-Math.cos(az));u.uTn.value=Math.tan(el);R.setRenderTarget(schattenPass.rt);R.render(schattenPass.s,kam);R.setRenderTarget(null)}
 /** Wie weit man sieht: bei schlechter Sicht nach halb Metern zur Haelfte und nach weg Metern gar nichts mehr, nachts so weit die Lampe reicht. Gemessen wird vom eigenen Ort */
+/** Heller fuer die eigene Karte beim Planen, ohne schwarze Schattenwaende */
+function hell(ja){U.uHell.value=ja?1:0;neu()}
 function sicht(halb,weg,lampe){U.uSicht.value.set(halb||0,weg||0,lampe||0);neu()}
 function hoehe(x,z){if(!S.gh)return 0;const [nx,ny]=S.gn,j=Math.min(Math.max(x/S.gres|0,0),nx-1),i=Math.min(Math.max(z/S.gres|0,0),ny-1);return S.gh[i*nx+j]}
 // liegt ein Berg zwischen der Kamera und diesem Punkt? Grob, mit den Hoehen der Schatten
@@ -329,7 +342,7 @@ function schirm(p){vk.set(p[0],p[1],p[2]).project(kam);return vk.z>1||vk.z<-1?nu
 function wandPunkt(f){const w=WV.w,e=w&&w.mitte.get(f);return e?[(WV.x+(e[0]/e[2]+.5)*WV.z)/S.pr,(WV.y+(w.nv-.5-e[1]/e[2])*WV.z)/S.pr]:null}
 const wandOrt=(s,h)=>{const w=WV.w;return[(WV.x+((s-w.s0)/w.ds+.5)*WV.z)/S.pr,(WV.y+(w.nv-.5-(h-w.h0)/w.dh)*WV.z)/S.pr]};
 const feldOrt=f=>S.vorn?wandPunkt(f):schirm(fp(f));
-const ARTEN={weg:['#fff',4.5,null,3.5],rest:['#fff',3,[9,8],3],route:['#fff',2.4,null,2],luecke:['#F2C14E',4,[4,6],3.5],umweg:['#8FC7E8',3.5,[8,6],3],seil:['#F4D133',2,null,1],spur:['#A9AEB2',1.8,null,1],irr:['#E58B78',3,[3,6],2.5],nebenan:['rgba(255,255,255,.4)',1.2,null,0],strich:['#F2C14E',3,null,3]};
+const ARTEN={weg:['#fff',4.5,null,3.5],rest:['#fff',3,[9,8],3],route:['#fff',2.4,null,2],luecke:['#F2C14E',4,[4,6],3.5],umweg:['#8FC7E8',3.5,[8,6],3],fussweg:['#E9D9B0',2.6,[2,7],2.4],seil:['#F4D133',2,null,1],spur:['#A9AEB2',1.8,null,1],irr:['#E58B78',3,[3,6],2.5],nebenan:['rgba(255,255,255,.4)',1.2,null,0]};
 function zieh(x,pts,art){const [farbe,breit,muster,rand]=ARTEN[art];x.lineJoin=x.lineCap='round';
  for(const hinten of [true,false]){const wege=[];let l=null;for(let i=0;i<pts.length;i++){const p=pts[i];if(!p){l=null;continue}const v=!!p[2]&&!!(pts[i-1]?pts[i-1][2]:p[2]);if(v!==hinten){l=null;continue}if(!l){l=[];wege.push(l);if(pts[i-1])l.push(pts[i-1])}l.push(p)}
   if(!wege.length)continue;x.globalAlpha=hinten?.22:1;x.beginPath();for(const q of wege)q.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));
@@ -345,7 +358,8 @@ let treffer=[];
 function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.pr),H=Math.round(h*S.pr);if(c.width!==W||c.height!==H){c.width=W;c.height=H}const x=c.getContext('2d');x.setTransform(S.pr,0,0,S.pr,0,0);x.clearRect(0,0,w,h);treffer=[];if(!S.F)return;
  if(S.vorn&&S.zustand===2)for(const r of S.routen)if(r.wand===WV.w.kurz&&!E.linien.some(l=>l.route===r))zieh(x,r.linie_wand.map(p=>wandOrt(p[0],p[1])),'nebenan');
  for(const l of E.linien)if(l.art!=='seil')zieh(x,linienPunkte(l),l.art);
- for(const f of E.ringe){const p=feldOrt(f);if(p&&!p[2])kreis(x,p,9,'rgba(255,255,255,.28)','#fff',2.4)}
+ const eng=E.ende>=0&&E.ringe.length>1&&(()=>{const m=feldOrt(E.ende),q=E.ringe.map(feldOrt).filter(Boolean);return m&&q.length&&q.reduce((s,p)=>s+Math.hypot(p[0]-m[0],p[1]-m[1]),0)/q.length<24})();      // von weitem lägen die Ringe uebereinander
+ if(!eng)for(const f of E.ringe){const p=feldOrt(f);if(p&&!p[2])kreis(x,p,9,'rgba(255,255,255,.28)','#fff',2.4)}
  const I=E.ich;if(I){const g=gang(I),a=I.pts,i=Math.floor(g),t=g-i,ort=i>=a.length-1?a[a.length-1]:a[i].map((v,k)=>v+(a[i+1][k]-v)*t);U.uIch.value.set(...ort);
   const flach=S.vorn?I.felder.map(wandPunkt):null,auf=S.vorn?null:schirm(ort),teil=(von,bis)=>S.vorn?flach.slice(von,bis+1):a.slice(von,bis+1).map(schirm);
   const j=S.vorn?Math.min(I.felder.length-1,Math.round(I.glied(g))):0,p=S.vorn?flach[j]:auf;
@@ -356,9 +370,18 @@ function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.
  for(const l of E.linien)if(l.art==='seil')zieh(x,linienPunkte(l),l.art);      // das Seil liegt auf der eigenen Linie
  for(const l of E.leute){const p=feldOrt(l.feld);if(!p||p[2]&&!l.blass)continue;x.globalAlpha=l.blass?.5:1;kreis(x,p,7,'#7FA0B0','#14181B',2);x.globalAlpha=1;tafel(x,p,l.name,l.blass)}
  for(const m of E.marken){const p=feldOrt(m.feld);if(!p||p[2])continue;treffer.push([p[0],p[1],m.nr]);const g=m.an?13:11,f=m.art==='gefahr'?'#E8AE5C':'#E58B78';x.beginPath();x.moveTo(p[0],p[1]-g-3);x.lineTo(p[0]+g,p[1]+g*.72);x.lineTo(p[0]-g,p[1]+g*.72);x.closePath();x.lineJoin='round';x.fillStyle=f;x.strokeStyle=m.an?'#fff':'#14181B';x.lineWidth=m.an?3:2;x.fill();x.stroke();schrift(x,14,700);x.fillStyle='#14181B';x.textAlign='center';x.textBaseline='middle';x.fillText('!',p[0],p[1]+1)}
- if(strich)zieh(x,strich.punkte,'strich')}
+ lagerzeichen(x,w,h)}
+/** Basislager oder Ausgangspunkt: immer zu sehen, hinter dem Berg blasser, ausserhalb des Bilds als Pfeil am Rand (Punkt 6) */
+function lagerzeichen(x,w,h){const l=E.lager;if(!l||!(l.feld>=0))return;let p,weg=null,oben=(S.obenFrei||0)+34;
+ if(S.vorn){p=wandPunkt(l.feld);if(!p){const W=WV.w,o=fp(l.feld),k=W.kurz+'|'+l.feld;if(!l.nah||l.nah[0]!==k){let b=1e18,f=-1;for(const [q] of W.mitte){const a=fp(q),d=(a[0]-o[0])**2+(a[2]-o[2])**2+.2*(a[1]-o[1])**2;if(d<b){b=d;f=q}}l.nah=[k,f]}const n=wandPunkt(l.nah[1]);p=[n[0],h+99];weg=1}}
+ else{const v=vk.set(...fp(l.feld)).applyMatrix4(kam.matrixWorldInverse),t=Math.tan(kam.fov*Math.PI/360),hinter=v.z>-1,z=hinter?1:-v.z;p=hinter?[w/2+v.x*1e4,h/2-v.y*1e4]:[(v.x/z/t/kam.aspect*.5+.5)*w,(-v.y/z/t*.5+.5)*h,verdeckt(...fp(l.feld))]}
+ const rx=38,drin=p[0]>=rx&&p[0]<=w-rx&&p[1]>=oben&&p[1]<=h-26;
+ if(!drin){const cx=w/2,cy=(oben+h-34)/2,dx=p[0]-cx,dy=p[1]-cy,k=Math.min((w/2-rx)/Math.max(1e-6,Math.abs(dx)),((h-34-oben)/2)/Math.max(1e-6,Math.abs(dy)));weg=Math.atan2(dy,dx);p=weg!==null&&S.vorn?[klemm(p[0],rx,w-rx),p[1]>h-26?h-34:oben]:[cx+dx*k,cy+dy*k];if(S.vorn)weg=p[1]>h/2?Math.PI/2:-Math.PI/2}else weg=null;
+ x.globalAlpha=p[2]&&weg===null?.7:1;kreis(x,p,15,'#F3EBD8','#14181B',2.5);x.beginPath();x.moveTo(p[0],p[1]-8);x.lineTo(p[0]+9,p[1]+7);x.lineTo(p[0]-9,p[1]+7);x.closePath();x.fillStyle='#B23A2C';x.fill();x.beginPath();x.moveTo(p[0],p[1]-1);x.lineTo(p[0]+3,p[1]+7);x.lineTo(p[0]-3,p[1]+7);x.closePath();x.fillStyle='#F3EBD8';x.fill();
+ if(weg!==null){const a=Math.cos(weg),b=Math.sin(weg);x.beginPath();x.moveTo(p[0]+a*30,p[1]+b*30);x.lineTo(p[0]+a*19-b*8,p[1]+b*19+a*8);x.lineTo(p[0]+a*19+b*8,p[1]+b*19-a*8);x.closePath();x.fillStyle='#F3EBD8';x.strokeStyle='#14181B';x.lineWidth=2;x.stroke();x.fill()}
+ schrift(x,14,500);const b=x.measureText(l.name).width+27,links=p[0]+b+10>w,q=[links?p[0]-b-15:p[0]+6,p[1]];tafel(x,q,l.name);x.globalAlpha=1}
 /** Alles, was ueber dem Bild liegt. linien: art und felder, punkte oder route; ringe: Felder; marken: nr, feld, art, an; leute: name, feld, blass; frage: Feld mit Fragezeichen */
-function zeig(d){E=Object.assign(leereEbene(),{ich:E.ich},d);neu()}
+function zeig(d){E=Object.assign(leereEbene(),{ich:E.ich,ende:E.ende},d);neu()}
 // ---------- Der eigene Punkt geht mit ----------
 function gang(I){if(!I.lauf)return I.steht;const t=Math.min(1,(performance.now()-I.lauf.t0)/I.lauf.ms);if(t>=1){I.steht=I.lauf.nach;I.lauf=null;ruf('angekommen');return I.steht}neu();return I.lauf.von+(I.lauf.nach-I.lauf.von)*(t*t*(3-2*t))}
 /** Die eigene Linie und wo man auf ihr ist (glied). weg.route ist eine Route der Karte, dann laeuft die Linie genau darauf. ms: so lange dauert der Weg vom alten Platz, 0 heisst sofort */
@@ -372,46 +395,73 @@ function ich(weg,ms){if(!weg){E.ich=null;U.uIch.value.set(1e9,0,0);neu();return}
 function sofort(){const I=E.ich;if(!I||!I.lauf)return false;I.steht=I.lauf.nach;I.lauf=null;neu();ruf('angekommen');return true}
 // ---------- Kamera ----------
 /** Zeigt diese Felder, in steilen Waenden von vorn, sonst schraeg von oben. ms 0 heisst sofort */
-function blickAuf(l,ms,rand=1.3){const F=S.F;if(!l.length||!F)return;const lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];let sx=0,sz=0,st=0;
+function blickAuf(l,ms,rand=1.3,lager=-1){const F=S.F;if(!l.length||!F)return;const lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];let sx=0,sz=0,st=0;
  for(const f of l){const p=fp(f);for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],p[k]);hi[k]=Math.max(hi[k],p[k])}st+=F.steil[f];if(F.richtung[f]!==255){const a=F.richtung[f]*2*Math.PI/180,g=.2+F.steil[f]/90;sx+=Math.sin(a)*g;sz-=Math.cos(a)*g}}
- st/=l.length;if(Math.hypot(sx,sz)<1e-3){sx=0;sz=1}const n=Math.hypot(sx,sz),dx=sx/n,dz=sz/n,m=[0,1,2].map(k=>(lo[k]+hi[k])/2),breit=Math.abs(hi[0]-lo[0])*Math.abs(dz)+Math.abs(hi[2]-lo[2])*Math.abs(dx),tief=Math.abs(hi[0]-lo[0])*Math.abs(dx)+Math.abs(hi[2]-lo[2])*Math.abs(dz);
- let el=(st>=60?6:st>=45?16:30)*Math.PI/180;const tan=Math.tan(kam.fov*Math.PI/360),hoch=(hi[1]-lo[1])*Math.cos(el)+tief*Math.sin(el),d=Math.max(260,hoch/(2*tan)*rand,breit/(2*tan*kam.aspect)*rand)+tief*.4,z=new THREE.Vector3(...m),p=new THREE.Vector3();
+ st/=l.length;if(Math.hypot(sx,sz)<1e-3){sx=0;sz=1}const n=Math.hypot(sx,sz),dx=sx/n,dz=sz/n,m=[0,1,2].map(k=>(lo[k]+hi[k])/2);
+ let el=(st>=60?3:st>=45?16:30)*Math.PI/180;const tan=Math.tan(kam.fov*Math.PI/360),abstand=()=>{const b=Math.abs(hi[0]-lo[0])*Math.abs(dz)+Math.abs(hi[2]-lo[2])*Math.abs(dx),t=Math.abs(hi[0]-lo[0])*Math.abs(dx)+Math.abs(hi[2]-lo[2])*Math.abs(dz),h=(hi[1]-lo[1])*Math.cos(el)+t*Math.sin(el);return Math.max(260,h/(2*tan)*rand,b/(2*tan*kam.aspect)*rand)+t*.4};let d=abstand();
+ // Das Basislager kommt mit ins Bild, wenn der Berg dabei nicht zu klein wird (Punkt 6)
+ if(lager>=0){const p=fp(lager),a=[lo.slice(),hi.slice()];for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],p[k]);hi[k]=Math.max(hi[k],p[k])}const e=abstand();if(e<=d*1.8){d=e;for(let k=0;k<3;k++)m[k]=(lo[k]+hi[k])/2}else{lo.splice(0,3,...a[0]);hi.splice(0,3,...a[1])}}
+ const z=new THREE.Vector3(...m),p=new THREE.Vector3();
  // Liegt die Linie hinter einem Grat, geht der Blick hoeher, bis man sie sieht. Geprueft werden Stellen auf der Linie selbst, die Mitte des Bergs steckt im Fels
  const war=kam.position.clone(),stellen=[...Array(9).keys()].map(k=>fp(l[Math.round(k*(l.length-1)/8)]));let gut=null;
- for(let k=0;k<6;k++,el+=.14){p.set(m[0]+dx*Math.cos(el)*d,m[1]+Math.sin(el)*d,m[2]+dz*Math.cos(el)*d);p.y=Math.max(p.y,hoehe(p.x,p.z)+40);kam.position.copy(p);const zu=stellen.filter(o=>verdeckt(o[0],o[1]+10,o[2])).length;if(!gut||zu<gut.zu)gut={zu,p:p.clone()};if(zu<=1)break}p.copy(gut.p);kam.position.copy(war);
- if(ms===0){flugz=null;strg.target.copy(z);kam.position.copy(p);strg.update();neu()}else flug(z,p,ms)}
+ for(let k=0;k<6;k++,el+=.14){p.set(m[0]+dx*Math.cos(el)*d,m[1]+Math.sin(el)*d,m[2]+dz*Math.cos(el)*d);p.y=Math.max(p.y,boden(p.x,p.z)+40);kam.position.copy(p);const zu=stellen.filter(o=>verdeckt(o[0],o[1]+10,o[2])).length;if(!gut||zu<gut.zu)gut={zu,p:p.clone()};if(zu<=1)break}p.copy(gut.p);kam.position.copy(war);
+ steht.gut=false;zoomRest=0;if(ms===0){flugz=null;strg.target.copy(z);kam.position.copy(p);strg.update();neu()}else flug(z,p,ms)}
+/** Schiebt den Blick so, dass dieses Feld gut im Bild ist, und laesst Richtung und Abstand, wie sie sind (Punkt 12). Ist es schon gut zu sehen, bleibt alles */
+function folge(f){if(f<0||!S.F)return;if(S.vorn){const p=wandPunkt(f),w=wc.clientWidth,h=wc.clientHeight;if(p&&(p[0]<w*.2||p[0]>w*.8||p[1]<h*.32||p[1]>h*.94)){WV.x+=(w*.5-p[0])*S.pr;WV.y+=(h*.6-p[1])*S.pr;S.wandNeu=true;neu()}return}
+ const w=cv.clientWidth,h=cv.clientHeight,o=new THREE.Vector3(...fp(f)),p=schirm(fp(f));if(p&&p[0]>w*.2&&p[0]<w*.8&&p[1]>h*.32&&p[1]<h*.94)return;
+ const d=strg.target.clone().sub(kam.position).normalize(),tiefe=Math.max(120,p?o.clone().sub(kam.position).dot(d):kam.position.distanceTo(strg.target)),oben=new THREE.Vector3(0,1,0).applyQuaternion(kam.quaternion),soll=o.clone().addScaledVector(d,-tiefe).addScaledVector(oben,tiefe*Math.tan(kam.fov*Math.PI/360)*.2);
+ const ziel=soll.clone().addScaledVector(d,tiefe);soll.y=Math.max(soll.y,boden(soll.x,soll.z)+45);flug(ziel,soll,600)}      // liegt dort Boden, schaut man etwas von oben
+// ---------- Grenzen der Kamera (Punkt 17): nie weiter weg, als die Karte das Bild fuellt, nie ueber den Rand, immer ueber dem Boden ----------
+const steht={p:new THREE.Vector3(),z:new THREE.Vector3(),gut:false},klemm=(v,a,b)=>Math.min(Math.max(v,a),b);
+/** Hoehe des Gelaendes, glatt zwischen den Stuetzpunkten */
+function boden(x,z){if(!S.gh)return 0;const [nx,ny]=S.gn,u=klemm(x/S.gres,0,nx-1.001),v=klemm(z/S.gres,0,ny-1.001),j=u|0,i=v|0,a=u-j,b=v-i,H=S.gh,o=i*nx+j;return(H[o]*(1-a)+H[o+1]*a)*(1-b)+(H[o+nx]*(1-a)+H[o+nx+1]*a)*b}
+// Der Dunst am Rand reicht nie bis zu einer Route oder einem Gipfel
+function saum(){const [W,H]=S.K.groesse,F=S.F;let e=1e9;const n=(x,y)=>{e=Math.min(e,x,y,W-x,H-y)};for(const r of S.routen)for(const f of r.felder)n(F.x[f],F.y[f]);for(const o of S.orte)if(o.art==='gipfel')n(o.x,o.y);S.saum=klemm(e*.7,3*S.gres,.12*Math.min(W,H));U.uSaum.value=S.saum}
+const weitest=()=>.9*Math.min(...S.K.groesse)/(2*Math.tan(kam.fov*Math.PI/360)*Math.max(1,kam.aspect));
+function halte(){if(!S.K||!S.gh)return;const c=kam.position,z=strg.target,[W,H]=S.K.groesse,s=S.saum,v=halte.v||(halte.v=new THREE.Vector3());
+ // Schieben: vor dem Rand wird es immer zaeher und hoert dann auf
+ const zaeh=(neu,alt,a,b)=>{if(steht.gut&&!flugz){const d=neu-alt,w=.15*(b-a),rest=d<0?alt-a:b-alt;if(rest<w)neu=alt+d*klemm(rest/w,0,1)}return klemm(neu,a,b)};
+ // Der Drehpunkt bleibt am Berg, sonst schaute man irgendwann nur noch in den Himmel
+ const um=Math.max(40,.05*c.distanceTo(z));let kuppe=boden(z.x,z.z);for(const [a,b] of [[um,0],[-um,0],[0,um],[0,-um]])kuppe=Math.max(kuppe,boden(z.x+a,z.z+b));
+ v.set(zaeh(z.x,steht.z.x,s,W-s),klemm(z.y,S.K.zmin,kuppe+um*.5),zaeh(z.z,steht.z.z,s,H-s)).sub(z);z.add(v);c.add(v);
+ let d=c.distanceTo(z);const m=weitest();let t=d>m?m/d:1;const r=s;
+ v.copy(c).sub(z);if(z.x+v.x*t<r)t=(r-z.x)/v.x;if(z.x+v.x*t>W-r)t=(W-r-z.x)/v.x;if(z.z+v.z*t<r)t=(r-z.z)/v.z;if(z.z+v.z*t>H-r)t=(H-r-z.z)/v.z;if(t<1){c.copy(z).addScaledVector(v,t);d*=t}
+ // Boden: ein wenig hebt er die Kamera an, vor einer Wand bleibt sie stehen
+ let hoch=boden(c.x,c.z);for(const [a,b] of [[18,0],[-18,0],[0,18],[0,-18]])hoch=Math.max(hoch,boden(c.x+a,c.z+b));hoch+=22;
+ if(c.y<hoch){if(hoch-c.y<=.3*d||!steht.gut||flugz)c.y=hoch;else{c.copy(steht.p);z.copy(steht.z)}}
+ steht.p.copy(c);steht.z.copy(z);steht.gut=true;kam.lookAt(z)}
+// ---------- Mausrad und Greifen ----------
+let zoomRest=0,anker=null,ankerWo=null;
+/** Das Mausrad geht auf die Stelle unter der Maus zu, nicht auf die Bildmitte (Punkt 12) */
+function rad(e){e.preventDefault();e.stopImmediatePropagation();if(!S.K)return;strg.dispatchEvent({type:'start'});if(!anker||Math.hypot(e.offsetX-ankerWo[0],e.offsetY-ankerWo[1])>8||Math.abs(zoomRest)<1e-3){const t=tippe(e.offsetX,e.offsetY);anker=t?t.punkt:strg.target.clone();ankerWo=[e.offsetX,e.offsetY]}zoomRest=klemm(zoomRest+(e.deltaMode===1?e.deltaY*30:e.deltaY)*.0014,-1.6,1.6);neu()}
+function zoome(){if(Math.abs(zoomRest)<1e-3){zoomRest=0;return}const q=zoomRest*.28;zoomRest-=q;const c=kam.position,z=strg.target,d=z.clone().sub(c),l=d.length();d.divideScalar(l);let f=Math.exp(q);const nah=c.distanceTo(anker),m=weitest();if(f<1)f=Math.max(f,Math.min(1,70/nah));else f=1+(f-1)*klemm((m-l)/(.3*m),0,1);
+ c.sub(anker).multiplyScalar(f).add(anker);const tiefe=Math.max(60,anker.clone().sub(c).dot(d));z.copy(c).addScaledVector(d,tiefe);neu()}
+/** Drehen geht um die Stelle in der Bildmitte, Schieben nimmt die Stelle unter der Maus mit. An einer steilen Wand geht es dabei auch hinauf und hinunter */
+function greife(e){if(!S.K||S.still&&!S.F)return;const links=e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey,c=kam.position,d=strg.target.clone().sub(c).normalize(),t=links?tippe(cv.clientWidth/2,cv.clientHeight/2):tippe(e.offsetX,e.offsetY);zoomRest=0;
+ if(!links)strg.screenSpacePanning=t?S.F.steil[t.id]>=55||Math.abs(d.y)<.3:Math.abs(d.y)<.3;if(!t)return;const tiefe=t.punkt.sub(c).dot(d);if(tiefe>40)strg.target.copy(c).addScaledVector(d,tiefe)}
 // ---------- Zeichnen und Antippen ----------
 const prt=new THREE.WebGLRenderTarget(1,1),pb=new Uint8Array(4);
 function groesse(){const pr=pixel();if(pr!==S.pr||R.getPixelRatio()!==pr){S.pr=pr;R.setPixelRatio(pr);if(S.vorn&&WV.a)S.wandGross=true}const w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.floor(w*R.getPixelRatio())||cv.height!==Math.floor(h*R.getPixelRatio())){R.setSize(w,h,false);kam.aspect=w/h;kam.updateProjectionMatrix();neu()}}
 // Massstab der Muster: rund ein Punkt des Bildschirms am Drehpunkt. Er springt erst, wenn es deutlich nicht mehr passt, und bleibt beim Drehen gleich
 function massstab(){const t=2*Math.tan(kam.fov*Math.PI/360),m=1.5*kam.position.distanceTo(strg.target)*t/cv.clientHeight,v=m/U.uMu.value;U.uPx.value=t/cv.height;if(v>1.8||v<.55)U.uMu.value=2**Math.round(Math.log2(m))}
-function zeichne(){if(!cv.clientWidth)return;groesse();strg.update();const c=kam.position,b=hoehe(c.x,c.z)+25;if(c.y<b)c.y=b;U.uKamera.value.copy(c);massstab();lod();R.setRenderTarget(null);if(!S.vorn)R.render(szene,kam);ebene();orte()}
+function zeichne(){if(!cv.clientWidth)return;groesse();zoome();strg.update();halte();const c=kam.position;U.uKamera.value.copy(c);massstab();lod();R.setRenderTarget(null);if(!S.vorn)R.render(szene,kam);ebene();orte()}
 function tippe(px,py){const w=cv.clientWidth,h=cv.clientHeight,pr=R.getPixelRatio();himmel.visible=false;kam.setViewOffset(w*pr,h*pr,px*pr,py*pr,1,1);R.setRenderTarget(prt);R.setClearColor(0xffffff,1);
  const lies=m=>{U.uPick.value=m;R.clear();R.render(szene,kam);R.readRenderTargetPixels(prt,0,0,1,1,pb);return pb[0]+pb[1]*256+pb[2]*65536};const id=lies(1),d=lies(2)/128;
  U.uPick.value=0;kam.clearViewOffset();R.setRenderTarget(null);himmel.visible=true;if(id>=S.n)return null;
  const v=new THREE.Vector3(px/w*2-1,-(py/h)*2+1,.5).unproject(kam).sub(kam.position).normalize();return{id,punkt:kam.position.clone().addScaledVector(v,d)}}
-// Nummern aller Felder im Bild auf einmal, damit beim Ziehen einer Linie jeder Punkt sofort ein Feld hat. Gilt, solange die Kamera steht
-const brt=new THREE.WebGLRenderTarget(1,1);
-function nummernbild(){const w=cv.clientWidth,h=cv.clientHeight,b=new Uint8Array(4*w*h),pr=R.getPixelRatio();brt.setSize(w,h);himmel.visible=false;U.uPick.value=1;R.setRenderTarget(brt);R.setClearColor(0xffffff,1);R.clear();R.render(szene,kam);R.readRenderTargetPixels(brt,0,0,w,h,b);U.uPick.value=0;R.setRenderTarget(null);himmel.visible=true;
- return(x,y)=>{x=Math.round(x);y=h-1-Math.round(y);if(x<0||y<0||x>=w||y>=h)return-1;const o=4*(y*w+x),id=b[o]+b[o+1]*256+b[o+2]*65536;return id<S.n?id:-1}}
-// ---------- Eine Linie mit gedrueckter Maustaste ziehen (P333) ----------
-let strich=null;
-function strichAb(e,bei){strich={bei,felder:[],punkte:[],weit:0};strichZu(e)}
-function strichZu(e){const s=strich,p=[e.offsetX,e.offsetY],l=s.punkte[s.punkte.length-1]||p,d=Math.hypot(p[0]-l[0],p[1]-l[1]),n=Math.max(1,Math.ceil(d/3));s.weit+=d;for(let k=1;k<=n;k++){const f=s.bei(l[0]+(p[0]-l[0])*k/n,l[1]+(p[1]-l[1])*k/n);if(f>=0&&f!==s.felder[s.felder.length-1])s.felder.push(f)}s.punkte.push(p);neu()}
-function strichAus(ab){const s=strich;strich=null;neu();if(!s||ab||!s.felder.length)return;if(s.weit<6)ruf('tipp',s.felder[0]);else ruf('strich',s.felder)}
-/** Mit Stift zieht die linke Taste eine Linie und die rechte dreht, ohne Stift dreht die linke */
-function stift(an){S.stift=an;strg.mouseButtons.LEFT=an?-1:THREE.MOUSE.ROTATE;strg.mouseButtons.RIGHT=an?THREE.MOUSE.ROTATE:THREE.MOUSE.PAN;strg.mouseButtons.MIDDLE=an?THREE.MOUSE.PAN:THREE.MOUSE.DOLLY;cv.style.cursor=wc.style.cursor=an?'crosshair':''}
+/** Beim Malen setzt ein kurzer Klick den naechsten Punkt. Drehen, schieben und naeher gehen wie immer (Punkt 5) */
+function stift(an){S.stift=an;cv.style.cursor=wc.style.cursor=an?'crosshair':''}
 const markeBei=e=>{const t=treffer.find(t=>Math.hypot(t[0]-e.offsetX,t[1]-e.offsetY)<15);if(!t)return false;ruf('marke',t[2]);return true};
 strg.addEventListener('start',()=>{if(S.folgt){S.folgt=false;ruf('bewegt')}flugz=null});
 let mausAlt=0,unten=null;
 const los=()=>{if(S.hover<0)return;U.uHover.value=S.hover=-1;U.uMaus.value.set(1e9,0,0);neu()};
-function schwebe(t){if(!t){los();return}U.uMaus.value.copy(t.punkt);U.uHover.value=S.hover=t.id;neu()}
-cv.addEventListener('pointermove',e=>{if(strich){strichZu(e);return}if(unten||S.still||!S.K||performance.now()-mausAlt<45)return;mausAlt=performance.now();schwebe(tippe(e.offsetX,e.offsetY))});
-cv.addEventListener('pointerleave',()=>{if(!strich)los()});
-cv.addEventListener('pointerdown',e=>{if(!S.K)return;if(sofort())return;if(S.stift&&e.button===0){if(!markeBei(e)){los();strichAb(e,nummernbild())}return}unten=[e.offsetX,e.offsetY,e.button]});
-cv.addEventListener('pointerup',e=>{if(strich){strichAus();return}const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);ruf('tipp',t.id)}neu()});
-cv.addEventListener('pointercancel',()=>{unten=null;strichAus(true)});
-cv.addEventListener('dblclick',e=>{if(S.stift)return;const t=tippe(e.offsetX,e.offsetY);if(t){strg.dispatchEvent({type:'start'});flug(t.punkt,kam.position.clone().sub(strg.target).multiplyScalar(.45).add(t.punkt))}});
+function schwebe(t){if(!t){los();return}U.uMaus.value.copy(t.punkt);U.uMausR.value=umkreis(t.id);U.uHover.value=S.hover=t.id;neu()}
+cv.addEventListener('pointermove',e=>{if(unten||S.still||!S.K||performance.now()-mausAlt<45)return;mausAlt=performance.now();schwebe(tippe(e.offsetX,e.offsetY))});
+cv.addEventListener('pointerleave',los);
+cv.addEventListener('pointerdown',e=>{if(!S.K)return;if(sofort())return;unten=[e.offsetX,e.offsetY,e.button]});
+cv.addEventListener('pointerup',e=>{const u=unten;unten=null;if(!u||u[2]!==0||!S.K||Math.hypot(e.offsetX-u[0],e.offsetY-u[1])>6||markeBei(e))return;const t=tippe(e.offsetX,e.offsetY);if(t){if(!S.still)schwebe(t);ruf('tipp',t.id)}neu()});
+cv.addEventListener('pointercancel',()=>{unten=null});
+cv.addEventListener('dblclick',e=>{if(S.stift||!S.K)return;const t=tippe(e.offsetX,e.offsetY);if(t){strg.dispatchEvent({type:'start'});flug(t.punkt,kam.position.clone().sub(strg.target).multiplyScalar(.45).add(t.punkt))}});
 let flugz=null;function flug(ziel,ort,ms=700){flugz={z0:strg.target.clone(),z1:ziel.clone(),p0:kam.position.clone(),p1:ort.clone(),t0:performance.now(),ms};neu()}
 let laeuft=0;
 function rahmen(){if(!laeuft)return;if(flugz){const f=flugz,t=Math.min(1,(performance.now()-f.t0)/f.ms),k=t*t*(3-2*t);strg.target.lerpVectors(f.z0,f.z1,k);kam.position.lerpVectors(f.p0,f.p1,k);if(t>=1)flugz=null;dirty=true}
@@ -420,39 +470,49 @@ function rahmen(){if(!laeuft)return;if(flugz){const f=flugz,t=Math.min(1,(perfor
 /** Schaltet das Zeichnen an und aus, zum Beispiel wenn eine andere Seite zu sehen ist */
 function an(ja){if(ja&&!laeuft){laeuft=1;neu();rahmen()}else if(!ja&&laeuft){cancelAnimationFrame(laeuft);laeuft=0}}
 // ---------- Wand von vorn (abgewickelt, dieselben Felder) ----------
-async function wandAuf(i,ganz){const a=S.K.waende[i];if(!a)return;let w=await wandHol(a.wand);if(!w)return;const b=a.bild!=null&&S.ansichten?await ansichtHol(a.bild):null;if(b){if(!b.mitte)b.mitte=mitten(b);w=b}WV.w=w;WV.a=a;WV.ganz=ganz;S.vorn=true;opt.wand.style.display='block';wandGroesse();S.wandAlt=true}
-function wandGroesse(){const a=WV.a,w=WV.w,c=wc;if(!w)return;c.width=c.clientWidth*S.pr;c.height=c.clientHeight*S.pr;const u0=WV.ganz?0:Math.max(0,(a.s[0]-w.s0)/w.ds),u1=WV.ganz?w.nu:Math.min(w.nu,(a.s[1]-w.s0)/w.ds);WV.z=Math.min(c.width/((u1-u0)*1.04),c.height/(w.nv*1.15));WV.x=-u0*WV.z+(c.width-(u1-u0)*WV.z)/2;WV.y=(c.height-w.nv*WV.z)/2;S.wandNeu=true;neu()}
+async function wandAuf(i,ganz){const a=S.K.waende[i];if(!a)return;let w=await wandHol(a.wand);if(!w)return;const b=a.bild!=null&&S.ansichten?await ansichtHol(a.bild):null;if(b){if(!b.mitte)b.mitte=mitten(b);w=b}WV.w=w;WV.a=a;WV.ganz=ganz;WV.weit=true;S.vorn=true;opt.wand.style.display='block';wandGroesse();S.wandAlt=true}
+function wandGroesse(){const a=WV.a,w=WV.w,c=wc;if(!w)return;c.width=c.clientWidth*S.pr;c.height=c.clientHeight*S.pr;let u0=Math.max(0,(a.s[0]-w.s0)/w.ds),u1=Math.min(w.nu,(a.s[1]-w.s0)/w.ds),v0=0,v1=w.nv,oben=0;
+ // ganz: die ganze Wand, so weit wirklich Fels ist, unter den Knoepfen
+ if(WV.ganz){if(!w.voll){const b=[w.nu,0,w.nv,0];for(let i=0;i<w.nu*w.nv;i++)if(w.g[i]){const u=i%w.nu,v=i/w.nu|0;b[0]=Math.min(b[0],u);b[1]=Math.max(b[1],u+1);b[2]=Math.min(b[2],v);b[3]=Math.max(b[3],v+1)}w.voll=b}[u0,u1,v0,v1]=w.voll;oben=(S.obenFrei||0)*S.pr}
+ WV.z=Math.min(c.width/((u1-u0)*1.04),(c.height-oben)/((v1-v0)*1.15));WV.x=-u0*WV.z+(c.width-(u1-u0)*WV.z)/2;WV.y=oben+(c.height-oben-(v1-v0)*WV.z)/2-(w.nv-v1)*WV.z;S.wandNeu=true;neu()}
 function wandZu(){S.vorn=false;opt.wand.style.display='none';neu()}
 /** Welche Wand der Karte (Nummer in waende) die meisten dieser Felder zeigt, -1 wenn sie in keiner liegen. kurz ist die Kennung des Wandnetzes */
 async function wandFuer(l,kurz){const w=await wandHol(kurz);if(!w)return-1;let s=0,n=0;for(const f of l){const e=w.mitte.get(f);if(e){s+=w.s0+e[0]/e[2]*w.ds;n++}}if(!n)return-1;s/=n;let best=-1,d=1e9;(S.K.waende||[]).forEach((a,i)=>{if(a.wand!==kurz)return;const q=Math.max(a.s[0]-s,0,s-a.s[1]);if(q<d){d=q;best=i}});return best}
-function wandBild(){const w=WV.w,{nu,nv}=w,m=3,W=nu*m,H=nv*m,c=WV.bild||(WV.bild=document.createElement('canvas'));c.width=W;c.height=H;const x=c.getContext('2d'),im=x.createImageData(W,H),d=im.data,F=S.F,n=S.n,zust=S.zustDat,gz=S.zustand;
+function wandBild(grau){const w=WV.w,{nu,nv}=w,m=3,W=nu*m,H=nv*m,wo=grau?'grau':'bild',c=WV[wo]||(WV[wo]=document.createElement('canvas'));c.width=W;c.height=H;const x=c.getContext('2d'),im=x.createImageData(W,H),d=im.data,F=S.F,n=S.n,zust=S.zustDat,gz=S.zustand;
  const idv=(u,v)=>{u=Math.min(Math.max(u,0),nu-1);v=Math.min(Math.max(v,0),nv-1);const i=v*nu+u;return w.g[i]?w.feld[i]:-1};
  for(let py=0;py<H;py++){const fv=(H-1-py+.5)/m-.5,v0=Math.floor(fv),ty=fv-v0;for(let px=0;px<W;px++){const fu=(px+.5)/m-.5,u0=Math.floor(fu),tx=fu-u0,a=idv(u0,v0),b=idv(u0+1,v0),cc=idv(u0,v0+1),dd=idv(u0+1,v0+1);
    const wa=(1-tx)*(1-ty),wb=tx*(1-ty),wc=(1-tx)*ty,wd=tx*ty,sa=wa+(b===a?wb:0)+(cc===a?wc:0)+(dd===a?wd:0),sb=wb+(a===b?wa:0)+(cc===b?wc:0)+(dd===b?wd:0),sc=wc+(a===cc?wa:0)+(b===cc?wb:0)+(dd===cc?wd:0),sd=wd+(a===dd?wa:0)+(b===dd?wb:0)+(cc===dd?wc:0);
    let id=a,be=sa;if(sb>be){be=sb;id=b}if(sc>be){be=sc;id=cc}if(sd>be){be=sd;id=dd}let zw=0;if(a!==id)zw=Math.max(zw,sa);if(b!==id)zw=Math.max(zw,sb);if(cc!==id)zw=Math.max(zw,sc);if(dd!==id)zw=Math.max(zw,sd);
    const o=4*(py*W+px);if(id<0){d[o]=20;d[o+1]=26;d[o+2]=34;d[o+3]=255;continue}
-   const st=w.steil[Math.min(Math.max(Math.round(fv),0),nv-1)*nu+Math.min(Math.max(Math.round(fu),0),nu-1)],hell=.72+.28*Math.min(1,Math.max(0,(st-45)/45));let f=feldfarbe(id);const zz=zust[4*id];let deck=gz===2?(zz===2?.95:.25):.9;
+   const st=w.steil[Math.min(Math.max(Math.round(fv),0),nv-1)*nu+Math.min(Math.max(Math.round(fu),0),nu-1)],hell=.72+.28*Math.min(1,Math.max(0,(st-45)/45));let f=feldfarbe(id);const zz=zust[4*id];let deck=grau?(zz===2?.8:.1):gz===2?(zz===2?.95:.25):.9;
    let [r,g,bb]=f;r=(r*deck+.62*(1-deck))*hell;g=(g*deck+.6*(1-deck))*hell;bb=(bb*deck+.56*(1-deck))*hell;
-   const rd=be-zw<.38?.5:1;d[o]=Math.min(255,r*255*rd);d[o+1]=Math.min(255,g*255*rd);d[o+2]=Math.min(255,bb*255*rd);d[o+3]=255}}
+   const rd=be-zw<.38?(grau?.8:.5):1;d[o]=Math.min(255,r*255*rd);d[o+1]=Math.min(255,g*255*rd);d[o+2]=Math.min(255,bb*255*rd);d[o+3]=255}}
  x.putImageData(im,0,0)}
-function wandZeichne(){const w=WV.w;if(!w)return;if(S.wandAlt){wandBild();S.wandAlt=false}const c=wc,x=c.getContext('2d'),z=WV.z,m=3,F=S.F;x.fillStyle='#0d1116';x.fillRect(0,0,c.width,c.height);x.imageSmoothingEnabled=z<m;x.drawImage(WV.bild,WV.x,WV.y,w.nu*z,w.nv*z);
- x.textAlign='center';x.textBaseline='middle';for(const [f,e] of w.mitte){const bw=(e[4]-e[3]+1)*z,bh=(e[6]-e[5]+1)*z;if(Math.min(bw,bh)<30*S.pr)continue;const st=S.feldDat[4*f+3]>>4&3;if(!st)continue;const p=[WV.x+(e[0]/e[2]+.5)*z,WV.y+(w.nv-.5-e[1]/e[2])*z];if(p[0]<0||p[1]<0||p[0]>c.width||p[1]>c.height)continue;const g=Math.min(20*S.pr,Math.min(bw,bh)*.36);
+function wandZeichne(){const w=WV.w;if(!w)return;const nurNah=S.zustand===3;if(S.wandAlt){wandBild();if(nurNah)wandBild(true);S.wandAlt=false}const c=wc,x=c.getContext('2d'),z=WV.z,m=3,F=S.F;x.fillStyle='#141a22';x.fillRect(0,0,c.width,c.height);x.imageSmoothingEnabled=z<m;x.drawImage(nurNah?WV.grau:WV.bild,WV.x,WV.y,w.nu*z,w.nv*z);
+ // Beim Malen stehen Farben und Zahlen nur um das Ende der Linie und unter der Maus
+ const kreise=nurNah?[E.ende,S.hover].filter(f=>f>=0&&w.mitte.has(f)).map(f=>{const e=w.mitte.get(f);return[WV.x+(e[0]/e[2]+.5)*z,WV.y+(w.nv-.5-e[1]/e[2])*z,umkreis(f)/w.ds*z]}):null;
+ if(kreise&&kreise.length){x.save();x.beginPath();for(const [a,b,k] of kreise){x.moveTo(a+k,b);x.arc(a,b,k,0,7)}x.clip();x.drawImage(WV.bild,WV.x,WV.y,w.nu*z,w.nv*z);x.restore()}
+ x.textAlign='center';x.textBaseline='middle';for(const [f,e] of w.mitte){const bw=(e[4]-e[3]+1)*z,bh=(e[6]-e[5]+1)*z;if(Math.min(bw,bh)<30*S.pr)continue;const st=S.feldDat[4*f+3]>>4&3;if(!st)continue;const p=[WV.x+(e[0]/e[2]+.5)*z,WV.y+(w.nv-.5-e[1]/e[2])*z];if(p[0]<0||p[1]<0||p[0]>c.width||p[1]>c.height||kreise&&!kreise.some(k=>Math.hypot(k[0]-p[0],k[1]-p[1])<k[2]*.95))continue;const g=Math.min(20*S.pr,Math.min(bw,bh)*.36);
   const W=S.W,klettert=F.art[f]===2,dunkel=st===3&&S.feldDat[4*f]>7&&S.farbe===0,t=S.farbe===0?(!klettert?'':!W?''+wert(f):W[4*f+3]>>4?opt.spanne(W[4*f+3]&15,(W[4*f+3]&15)+(W[4*f+3]>>4)):''+(W[4*f+3]&15)):W?'':''+[0,gefahr(f),F.gefahr_law[f],F.gefahr_stein[f],F.gefahr_serac[f],F.wechte[f],F.lager[f]][S.farbe];
   x.fillStyle=dunkel?'#fffd':'#000c';schrift(x,g*(t.length>2?.8:1),700);if(t)x.fillText(t,p[0],p[1]-g*.28);schrift(x,g*.6,500);x.fillText(F.steil[f]+'°',p[0],p[1]+(t?g*.55:0))}}
 {const c=wc;let zi=null,weit=null;const zeiger=new Map();
  const feldBei=(ox,oy)=>{const w=WV.w,dp=S.pr,u=Math.floor((ox*dp-WV.x)/WV.z),v=w.nv-1-Math.floor((oy*dp-WV.y)/WV.z);if(u<0||v<0||u>=w.nu||v>=w.nv)return-1;const i=v*w.nu+u;return w.g[i]?w.feld[i]:-1};
  c.addEventListener('contextmenu',e=>e.preventDefault());
- c.addEventListener('pointerdown',e=>{if(!WV.w)return;if(S.stift&&e.button===0){if(!markeBei(e)){c.setPointerCapture(e.pointerId);strichAb(e,feldBei)}return}c.setPointerCapture(e.pointerId);zeiger.set(e.pointerId,[e.offsetX,e.offsetY]);zi=[e.offsetX,e.offsetY,WV.x,WV.y,0];weit=null});
- c.addEventListener('pointermove',e=>{if(strich){strichZu(e);return}if(!zeiger.has(e.pointerId))return;zeiger.set(e.pointerId,[e.offsetX,e.offsetY]);const dp=S.pr;if(zeiger.size===2){const [a,b]=[...zeiger.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(weit){const f=d/weit,mx=(a[0]+b[0])/2*dp,my=(a[1]+b[1])/2*dp;WV.x=mx-(mx-WV.x)*f;WV.y=my-(my-WV.y)*f;WV.z*=f}weit=d;zi[4]=9}else if(zi){WV.x=zi[2]+(e.offsetX-zi[0])*dp;WV.y=zi[3]+(e.offsetY-zi[1])*dp;zi[4]=Math.max(zi[4],Math.hypot(e.offsetX-zi[0],e.offsetY-zi[1]))}S.wandNeu=true});
- c.addEventListener('pointercancel',()=>strichAus(true));
- c.addEventListener('pointerup',e=>{if(strich){strichAus();return}zeiger.delete(e.pointerId);if(zi&&zi[4]<6&&!markeBei(e)){const f=feldBei(e.offsetX,e.offsetY);if(f>=0)ruf('tipp',f)}zi=null;weit=null;S.wandNeu=true});
+ c.addEventListener('pointerdown',e=>{if(!WV.w)return;c.setPointerCapture(e.pointerId);zeiger.set(e.pointerId,[e.offsetX,e.offsetY]);zi=[e.offsetX,e.offsetY,WV.x,WV.y,0];weit=null});
+ c.addEventListener('pointermove',e=>{if(!zeiger.has(e.pointerId)){if(S.stift&&WV.w){const f=feldBei(e.offsetX,e.offsetY);if(f!==S.hover){S.hover=f;S.wandNeu=true}}return}zeiger.set(e.pointerId,[e.offsetX,e.offsetY]);const dp=S.pr;if(zeiger.size===2){const [a,b]=[...zeiger.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(weit){const f=d/weit,mx=(a[0]+b[0])/2*dp,my=(a[1]+b[1])/2*dp;WV.x=mx-(mx-WV.x)*f;WV.y=my-(my-WV.y)*f;WV.z*=f}weit=d;zi[4]=9}else if(zi){WV.x=zi[2]+(e.offsetX-zi[0])*dp;WV.y=zi[3]+(e.offsetY-zi[1])*dp;zi[4]=Math.max(zi[4],Math.hypot(e.offsetX-zi[0],e.offsetY-zi[1]))}S.wandNeu=true});
+ c.addEventListener('pointercancel',e=>{zeiger.delete(e.pointerId);zi=weit=null});c.addEventListener('pointerleave',()=>{S.hover=-1;S.wandNeu=true});
+ c.addEventListener('pointerup',e=>{zeiger.delete(e.pointerId);if(zi&&zi[4]<6&&!markeBei(e)){const f=feldBei(e.offsetX,e.offsetY);if(f>=0)ruf('tipp',f)}zi=null;weit=null;S.wandNeu=true});
  c.addEventListener('wheel',e=>{e.preventDefault();const f=Math.exp(-e.deltaY*.0015),dp=S.pr,mx=e.offsetX*dp,my=e.offsetY*dp;WV.x=mx-(mx-WV.x)*f;WV.y=my-(my-WV.y)*f;WV.z*=f;S.wandNeu=true},{passive:false})}
 // ---------- Was von aussen geht ----------
-function zustand(z){S.zustand=z;U.uZustand.value=z;S.wandAlt=S.wandNeu=true;neu()}
+/** So weit um ein Feld herum sind beim Malen Farben zu sehen: ein paar Felder in jede Richtung */
+function umkreis(f){return f>=0&&S.F?klemm(4.5*Math.sqrt(S.F.flaeche[f]),110,1600):0}
+/** Wo die Linie gerade aufhoert, -1 wenn nirgends */
+function ende(f){E.ende=f;if(f>=0&&S.F)U.uEnde.value.set(...fp(f),umkreis(f));else U.uEnde.value.set(0,0,0,0);S.wandNeu=true;neu()}
+function zustand(z){if(z===S.zustand)return;S.zustand=z;U.uZustand.value=z;S.wandAlt=S.wandNeu=true;neu()}
 function farbe(f){S.farbe=f;U.uFarbe.value=f;S.wandAlt=S.wandNeu=true;neu()}
 function blind(ja){S.blind=ja;U.uPal.value=pal().map(c=>new THREE.Vector3(...c));S.wandAlt=S.wandNeu=true;neu()}
 /** Zeichnet, bis alles geladen ist. Fuer Fotos und Pruefungen */
 async function fertig(hoechstens=400){for(let k=0;k<hoechstens;k++){zeichne();await new Promise(r=>setTimeout(r,FOTO?60:20));if(!S.lade&&[...kacheln.values()].every(k=>k.z!=='lädt'))break}zeichne();if(S.vorn){wandZeichne();ebene()}return{ms:Math.round(performance.now()-S.t0),mb:+(S.bytes/1e6).toFixed(1),kacheln:kacheln.size}}
 sonne(45,200);
-return{S,U,R,kam,strg,kacheln:()=>kacheln,treffer:()=>treffer,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,sicht,schilder,zeig,ich,sofort,blickAuf,flug,tippe,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
- blick(x,y,z,tx,ty,tz){flugz=null;kam.position.set(x,y,z);strg.target.set(tx,ty,tz);strg.update();neu()}}}
+return{S,U,R,kam,strg,kacheln:()=>kacheln,treffer:()=>treffer,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,hell,sicht,schilder,zeig,ich,sofort,blickAuf,folge,ende,ort:feldOrt,flug,tippe,umkreis,halte,boden,weitest,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
+ blick(x,y,z,tx,ty,tz){flugz=null;steht.gut=false;kam.position.set(x,y,z);strg.target.set(tx,ty,tz);strg.update();neu()}}}

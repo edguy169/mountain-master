@@ -172,6 +172,8 @@ public interface ISeitenwerte
     string Freihinweis(string route);
     bool GehtFrei(string route);
     bool PruefeFrei();
+    /// <summary>Basislager oder Ausgangspunkt der laufenden Tour mit seinem Namen. Feld minus 1 heißt, das steht noch nicht fest.</summary>
+    (int Feld, string Name) Ausgang => (-1, "");
     /// <summary>Unten am Ausgangspunkt kann man die Route noch wechseln (P323).</summary>
     bool KannWechseln { get; }
     /// <summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>

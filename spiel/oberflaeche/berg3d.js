@@ -9,7 +9,7 @@ const kasten = h('div', '.berg3d', null, [h('div', '.bild', null, [gl, wand, ebe
 karte.hidden = laden.hidden = true;
 wand.style.display = 'none';
 
-let seite = null, rechts = null, ordner = '', stand = '', wissen = null, schnee = null, bild = null, geladen = false, blickNr = null, vorn = false, farbe = 0, t0 = 0, nummer = 0, erste = true;
+let seite = null, rechts = null, ordner = '', stand = '', wissen = null, schnee = null, bild = null, geladen = false, blickNr = null, vorn = false, farbe = 0, t0 = 0, nummer = 0, erste = true, alle = false, ende = -1, malte = false;
 let teil = 0, umriss = null, ziel0 = '', route0 = '', spaet = 0, kaputt = '';
 
 // Nur für Proben ohne Grafikkarte: ?bildpunkte=0.3 zeichnet gröber und dafür schneller
@@ -20,7 +20,6 @@ try { A = baueBerg({
   leinwand: gl, ebene, wand, wandbild, schild, basis: '../../massive/', pixel, schrift: 'Barlow', ohnePng: true, ohneNachbarn: true,
   spanne: (von, bis) => t('seite.alle_3d_spanne', { von, bis }),
   tipp: f => Bruecke.senden(KANAL, 'feld', { seite, feld: f }),
-  strich: felder => Bruecke.senden(KANAL, 'strich', { seite, felder }),
   marke: nr => Bruecke.senden(KANAL, 'marke', { seite, nr }),
   bewegt: steuere, grob: PROBE > 0, anteil: a => { teil = a; melde(); }, routen: r => { umriss = r; melde(); }
 }); } catch (e) {
@@ -69,6 +68,7 @@ function vorschau(ziel, route) {
   A.stift(false);
   A.zustand(0);
   A.sicht(0, 0, 0);
+  A.hell(true);
   A.sonne(50, 200, 6);
   A.schilder([]);
   A.zeig(l.length ? { linien: [{ art: 'weg', route: l[0] }] } : {});      // die Linie ist schon da, bevor alles fein geladen ist
@@ -120,14 +120,16 @@ function zeichne() {
   A.stift(malen);
   A.farbe(farbe);
   A.felder(d.zeigt);
-  A.zustand(malen ? 1 : d.zeigt.length ? 2 : 0);
+  A.ende(malen ? d.ende : -1);
+  A.zustand(malen ? alle ? 1 : 3 : d.zeigt.length ? 2 : 0);
+  A.hell(!tour);
   A.sonne(L.hoch, L.richtung, L.dunkel);
   A.sicht(L.halb, L.weg, L.lampe);
   A.schilder(d.schilder);
   const route = id => A.S.routen.find(r => r.id === id);
   A.zeig({
     linien: d.linien.map(l => l.route ? { art: l.art, route: route(l.route) } : l).filter(l => l.route !== undefined || l.felder),
-    ringe: d.ringe, marken: d.marken, leute: d.leute, frage: d.frage
+    ringe: d.ringe, marken: d.marken, leute: d.leute, frage: d.frage, lager: d.lager.name ? d.lager : null
   });
   if (d.ich.felder) A.ich({ schluessel: d.ich.schluessel, route: d.ich.route ? route(d.ich.route) : null, felder: d.ich.felder, glied: d.ich.glied, irr: d.ich.irr }, d.ich.sekunden * 1000);
   else A.ich(null);
@@ -135,9 +137,12 @@ function zeichne() {
     const flug = blickNr !== null && blickNr.split('|')[0] === d.blick.nr.split('|')[0];
     blickNr = d.blick.nr;
     A.S.folgt = tour;
-    A.blickAuf(d.blick.felder, flug ? Math.max(700, d.ich.sekunden * 1000 || 0) : 0);
-    if (vorn && !d.blick.wand) zeigeWand(false);
-  }
+    A.blickAuf(d.blick.felder, flug ? Math.max(700, d.ich.sekunden * 1000 || 0) : 0, 1.3, d.lager.name && !tour ? d.lager.feld : -1);
+    if (vorn && !d.blick.wand) zeigeWand(false);;
+    ende = d.ende;
+  } else if (malen && d.ende !== ende) { ende = d.ende; A.folge(ende); }
+  if (malen && !malte && d.blick.wand && !vorn) zeigeWand(true);      // in einer Wand malt man gleich in der Wand von vorn (Punkt 12)
+  malte = malen;
   steuere();
 }
 
@@ -147,7 +152,7 @@ async function zeigeWand(ja) {
   steuere();
   if (!vorn) { A.wandZu(); return; }
   const n = await A.wandFuer(bild.blick.wandfelder, bild.blick.wand);
-  if (vorn && n >= 0) await A.wandAuf(n);
+  if (vorn && n >= 0) { await A.wandAuf(n, bild.modus === 'linie'); if (bild && bild.ende >= 0) A.folge(bild.ende); }
 }
 function faerbe(f) { farbe = f; A.farbe(f); steuere(); }
 
@@ -159,8 +164,9 @@ function steuere() {
   if (tour) { if (!A.S.folgt && seite === 'berg') oben.append(h('span'), knopf(t('seite.alle_3d_zurueck'), false, () => { A.S.folgt = true; A.blickAuf(bild.blick.felder, 700); steuere(); })); }
   else {
     oben.append(
-      h('span', '.knopfreihe', null, [knopf(t('seite.alle_3d_berg'), !vorn, () => zeigeWand(false)), bild.blick.wand ? knopf(t('seite.alle_3d_vorn'), vorn, () => zeigeWand(true)) : null]),
-      h('span', '.knopfreihe', null, [knopf(t('seite.alle_3d_schwierigkeit'), farbe === 0, () => faerbe(0)), knopf(t('seite.alle_3d_gefahr'), farbe > 0 && farbe < 6, () => faerbe(1)), knopf(t('seite.alle_3d_schlaf'), farbe === 6, () => faerbe(6))]));
+      h('span', '.knopfreihe', null, [knopf(t('seite.alle_3d_berg'), !vorn, () => zeigeWand(false)), bild.blick.wand ? knopf(t('seite.alle_3d_vorn'), vorn, () => zeigeWand(true)) : null,
+        bild.lager.name && !vorn ? knopf(bild.lager.name, false, () => A.blickAuf([bild.lager.feld], 700, 6)) : null]),
+      h('span', '.knopfreihe', null, [bild.modus === 'linie' ? knopf(t('seite.alle_3d_felder'), alle, () => { alle = !alle; A.zustand(alle ? 1 : 3); steuere(); }) : null, knopf(t('seite.alle_3d_schwierigkeit'), farbe === 0, () => faerbe(0)), knopf(t('seite.alle_3d_gefahr'), farbe > 0 && farbe < 6, () => faerbe(1)), knopf(t('seite.alle_3d_schlaf'), farbe === 6, () => faerbe(6))]));
     if (farbe > 0 && farbe < 6) oben.append(h('span', '.knopfreihe.zweite', null, ['seite.alle_3d_g_alle', 'seite.alle_3d_g_lawinen', 'seite.alle_3d_g_stein', 'seite.alle_3d_g_eis', 'seite.alle_3d_g_wechten'].map((k, i) => knopf(t(k), farbe === i + 1, () => faerbe(i + 1)))));
   }
   legende();

@@ -8,6 +8,11 @@ async def ziehe(s,punkte,taste='left'):
     for p in P[1:]:await s.g.mouse.move(*p,steps=6)
     await s.g.mouse.up(button=taste);await s.g.wait_for_timeout(400);await s.berg()
 
+async def setze(s,punkte):
+    """Setzt mit kurzen Klicks Punkt für Punkt eine Linie, punkte sind Anteile von Breite und Höhe."""
+    for x,y in punkte:
+        b=await s.g.locator('.berg3d .bild').bounding_box();await s.g.mouse.click(b['x']+b['width']*x,b['y']+b['height']*y);await s.g.wait_for_timeout(700);await s.berg()
+
 async def wie_viele(s):return int((await s.text('.werte .kastenkopf .leise >> nth=-1')).split()[0] or 0)
 
 async def berg3d_klicken(neu,ok,ordner):
@@ -22,8 +27,8 @@ async def berg3d_klicken(neu,ok,ordner):
     for n in('Danger','Rockfall','Places to sleep','Difficulty'):await s.klick(n);await s.berg();await s.pruefe('Farbe '+n)
     await s.klick(css='.route >> nth=2');await s.berg();ok('Plan ' in await s.text('.gross.blau'),'eine andere Route gewählt')
     await s.klick(merk='zeichnen',nach='linie');await s.berg();await s.pruefe('Linie leer')
-    await ziehe(s,[(.5,.8),(.51,.6),(.53,.45)]);n=await wie_viele(s);ok(n>8,f'mit gedrückter Maustaste gezogen, {n} Felder');await s.pruefe('Linie gezogen');ok(len((await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText')).strip())>5,'noch nicht oben, und das steht da: '+await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText'))
-    k=await g.evaluate(A);await ziehe(s,[(.5,.5),(.45,.5)],'right');await g.wait_for_timeout(1200);ok(await g.evaluate(A)!=k and await wie_viele(s)==n,'die rechte Taste dreht und zeichnet nicht')
+    await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.berg();await setze(s,[(.45,.8),(.47,.66),(.48,.5)]);n=await wie_viele(s);ok(n>8,f'mit drei Klicks gemalt, {n} Felder');await s.pruefe('Linie gezogen');ok(len((await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText')).strip())>5,'noch nicht oben, und das steht da: '+await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText'))
+    k=await g.evaluate(A);await ziehe(s,[(.5,.5),(.45,.5)]);await g.wait_for_timeout(1200);ok(await g.evaluate(A)!=k and await wie_viele(s)==n,'Ziehen dreht auch beim Malen und zeichnet nicht')
     # Marken stehen als Dreieck auf der Linie, ein Klick zeigt Umwege
     gefunden=False
     for i in range(6):
@@ -36,7 +41,7 @@ async def berg3d_klicken(neu,ok,ordner):
     await s.klick(merk='fertig');await s.berg();ok(await g.locator('[data-merk="planen"]').is_enabled(),'der Kletterer macht sie fertig, Planen geht');await s.pruefe('Linie fertig')
     await s.klick('Wall from the front');await s.berg();await g.wait_for_timeout(600);await s.pruefe('Wand von vorn');n=await wie_viele(s)
     await s.klick(merk='loeschen');await s.berg();ok(await g.locator('.werte .paar').count()==0 or 'field' not in await s.text('.werte .kastenkopf .leise >> nth=-1'),'Löschen')
-    await ziehe(s,[(.5,.8),(.5,.55),(.52,.35)]);ok(await wie_viele(s)>5,'in der Wand von vorn gezogen');await s.klick(merk='fertig');await s.berg()
+    await setze(s,[(.5,.8),(.5,.55),(.52,.35)]);ok(await wie_viele(s)>5,'in der Wand von vorn gemalt');await s.klick(merk='fertig');await s.berg()
     await s.klick(merk='merken',nach='route');await s.berg();ok(await g.locator('.gemerkt > div').count()==1,'gemerkte Linie steht neben den Routen');await s.pruefe('Routen mit gemerkter Linie')
     await s.klick(merk='vorschlagen',nach='linie');await s.berg();v=await g.locator('#vorschlaege .route').count();ok(1<=v<=3,f'{v} Vorschläge');await s.pruefe('Vorschläge')
     await s.klick(merk='planen',nach='ziel');ok('Your line' in await s.text('.unterschrift h2'),'die eigene Linie ist geplant')
@@ -52,7 +57,7 @@ async def fotos_berg3d(neu,ok,ordner):
             async def seite(n):
                 await s.berg();await s.pruefe(f'{wie} {n}');await s.foto(f'{n}.jpg' if haupt else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             await s.klick(merk='neue_tour',nach='ziel');await s.klick(merk='in_3d',nach='route');await seite('route')
-            await s.klick(merk='zeichnen',nach='linie');await s.berg();await ziehe(s,[(.5,.82),(.51,.62),(.53,.45)]);await seite('linie')
+            await s.klick(merk='zeichnen',nach='linie');await s.berg();await s.klick(css='.steuer .knopfreihe button >> nth=0');await setze(s,[(.45,.8),(.47,.66),(.48,.5)]);await seite('linie')
             await s.klick(css='.steuer .knopfreihe button >> nth=1');await g.wait_for_timeout(600);await seite('linie_wand')
             await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.klick(merk='zurueck',nach='route');await s.klick(merk='vorschlagen',nach='linie');await seite('linie_vorschlaege')
             await s.klick(merk='zurueck',nach='route');await s.klick(merk='zurueck',nach='ziel');await s.klick(merk='gebiet1')

@@ -233,7 +233,11 @@ public sealed partial class Bergansicht
     private JsonObject Schild(string name, string art, int feld, double x, double y, double z, bool wichtig = false) =>
         new() { ["name"] = name, ["art"] = art, ["feld"] = feld, ["x"] = x, ["y"] = y, ["z"] = z, ["wichtig"] = wichtig };
 
-    private JsonArray Schilder(Bergfrage q, IReadOnlyCollection<int> linie, bool aufTour)
+    /// <summary>Beim Malen stehen nur der Berg selbst und die Plätze an der Linie da, sonst sieht man vor Schildern die Wand nicht (SPIELTEST-2, Punkt 5).</summary>
+    private const double NahAnDerLinieM = 150;
+    private bool AnDerLinie(int f, IReadOnlyCollection<int> linie) => linie.Any(l => Math.Pow(G.X[l] - G.X[f], 2) + Math.Pow(G.Y[l] - G.Y[f], 2) + Math.Pow(G.Z[l] - G.Z[f], 2) < NahAnDerLinieM * NahAnDerLinieM);
+
+    private JsonArray Schilder(Bergfrage q, IReadOnlyCollection<int> linie, bool aufTour, bool malen = false)
     {
         var k = Welt.Karte(q.Wer); var aus = new JsonArray(); var schon = new HashSet<string>(StringComparer.Ordinal);
         foreach (var o in G.Orte.OrderByDescending(o => o.Feld >= 0 && linie.Contains(o.Feld)))
@@ -241,6 +245,7 @@ public sealed partial class Bergansicht
             bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette";
             if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
+            if (malen && (gipfel ? name != q.Berg : o.Feld < 0 || !AnDerLinie(o.Feld, linie))) continue;
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe
             name = _kern.Bergnamen.Ort(Welt.Gelaende.Ordner, name, _kern.Texte.Sprache == Texte.Grundsprache); name = char.ToUpperInvariant(name[0]) + name[1..]; if (!schon.Add(name)) continue;
             var schild = Schild(gipfel ? T("seite.feld_ort_hoehe", ("ort", name), ("hoehe", Fmt.Meter(o.Z))) : name, o.Art, o.Feld, o.X, o.Y, o.Z, linie.Contains(o.Feld)); if (gipfel && name == q.Berg) schild["ziel"] = true; aus.Add(schild);      // der Name des Bergs, auf den man will, geht vor
@@ -340,7 +345,7 @@ public sealed partial class Bergansicht
         else if (seite == Seitennamen.Linie)
         {
             LinieImBild(q, linien, ringe, marken);
-            (zeigt, blick) = (Array.Empty<int>(), GezeigteRoute(q)?.Felder ?? Bergfelder(q));
+            (zeigt, blick) = (Entwurf(q)?.Felder ?? Array.Empty<int>(), GezeigteRoute(q)?.Felder ?? Bergfelder(q));
             blickNr = $"plan|{q.Ziel}|{_route}";       // von den Routen her bleibt die Kamera, wo sie war
             if (Entwurf(q) is { } e) { vorn = e.Felder; if (_kern.Werte.TourLaeuft) (blick, blickNr) = Abbruchblick(q) is { } nah ? (nah, $"umplanen|{q.Ziel}|{nah[0]}") : (e.Felder, $"umplanen|{q.Ziel}"); }      // unterwegs geht es um den eigenen Weg, nicht um den ganzen Berg
         }
@@ -355,9 +360,25 @@ public sealed partial class Bergansicht
         {
             ["seite"] = seite, ["modus"] = seite == Seitennamen.Linie ? "linie" : ort is not null ? "tour" : "route",
             ["zeigt"] = Zahlen(zeigt), ["linien"] = linien, ["ringe"] = ringe, ["marken"] = marken, ["leute"] = leute, ["frage"] = frage, ["ich"] = ich,
-            ["schilder"] = Schilder(q, zeigt.Count > 0 ? zeigt.ToHashSet() : blick.ToHashSet(), ort is not null), ["licht"] = Licht(q, ort),
+            ["lager"] = Lagerzeichen(q, ort), ["ende"] = seite == Seitennamen.Linie ? Entwurf(q)?.Ziel ?? _start : -1,
+            ["schilder"] = Schilder(q, zeigt.Count > 0 ? zeigt.ToHashSet() : blick.ToHashSet(), ort is not null, seite == Seitennamen.Linie), ["licht"] = Licht(q, ort),
             ["blick"] = new JsonObject { ["nr"] = blickNr, ["felder"] = Zahlen(blick), ["wand"] = Wandkennung(vorn ?? blick), ["wandfelder"] = Zahlen(vorn ?? blick) },
         };
+    }
+
+    /// <summary>
+    /// Von wo man losgeht (SPIELTEST-2, Punkt 6): auf Tour das Basislager oder der Ausgangspunkt, davor der Anfang der gezeigten oder geplanten Route, sonst dort, wo die meisten bekannten Routen losgehen.
+    /// </summary>
+    private int Ausgangspunkt(Bergfrage q)
+    {
+        if (_kern.Werte.Ausgang.Feld is >= 0 and var da && da < G.N) return da;
+        if ((GezeigteRoute(q) ?? G.Route(_kern.Werte.GeplanteRoute)) is { Felder.Length: > 0 } r) return r.Felder[0];
+        return Routen(q).Select(r => r.Felder[0]).GroupBy(f => f).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).FirstOrDefault()?.Key ?? -1;
+    }
+    private JsonObject Lagerzeichen(Bergfrage q, Tourort? ort)
+    {
+        int f = ort is { Vorbei: true } ? Aus(ort.Linie).Start : Ausgangspunkt(q); string name = _kern.Werte.Ausgang.Name;
+        return f < 0 ? new JsonObject() : new JsonObject { ["feld"] = f, ["name"] = name.Length > 0 ? char.ToUpperInvariant(name[0]) + name[1..] : T("seite.spiel_ausgangspunkt") };
     }
 
     private JsonObject Ich(Tourort ort, Linie l, int glied)

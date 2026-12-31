@@ -25,7 +25,7 @@ public sealed partial class Bergansicht
 
     private void VergissLinie()
     {
-        _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
+        _fusswege.Clear(); _seiten.Clear(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
         _vorschlaege = Array.Empty<Vorschlag>(); _umwege = Array.Empty<Umweg>();
     }
 
@@ -70,7 +70,7 @@ public sealed partial class Bergansicht
     {
         Vorrat.Entwurf = l is null ? null : Plan(q, l);
         if (l is not null) _start = -1;
-        _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = false;
+        _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = _quer = false;
         _marken = null;
     }
 
@@ -185,10 +185,11 @@ public sealed partial class Bergansicht
         return l;
     }
 
-    private bool KommtOben(Bergfrage q, Linie l)
+    private bool KommtOben(Bergfrage q, Linie l) => KommtOben(q, l.Ziel);
+    private bool KommtOben(Bergfrage q, int f)
     {
-        var oben = Oben(q); int f = l.Ziel;
-        if (oben.Contains(f)) return true;
+        var oben = Oben(q);
+        if (oben.Contains(f) || AufDerKante(f)) return true;
         return G.Art[f] <= Gelaende.Gehgelaende && oben.Any(o => Math.Abs(G.Z[o] - G.Z[f]) < 60 && Math.Sqrt(Math.Pow(G.X[o] - G.X[f], 2) + Math.Pow(G.Y[o] - G.Y[f], 2)) < 400);
     }
 
@@ -247,6 +248,7 @@ public sealed partial class Bergansicht
             if (_start >= 0 && _start != f[0]) f.Insert(0, _start);
             if (f.Distinct().Count() < 2) { _start = f[0]; return; }
         }
+        else if (ZuFussDavor(l, f[0]) is { } zuFuss) davor = zuFuss;
         else if (l.Platz(f[0]) < 0)
         {
             int i = l.Anzahl - 1;
@@ -310,17 +312,19 @@ public sealed partial class Bergansicht
     public void MacheFertig(Bergfrage q)
     {
         if (Entwurf(q) is not { } l) return; if (Abbruch is { } sperre) { HilftFertig(q, l, sperre); return; } if (KommtOben(q, l)) return;
-        var v = Planer.Vorschlaege(Karte(q), q.Kopf, new[] { l.Ziel }, Oben(q).ToArray(), q.Wer, 1);
-        if (v.Count == 0) return;
-        var weg = v[0].Linie.Felder; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList();
+        // In einer Wand geht es nach oben zu ihrem Rand, sonst zöge er quer zum Ausstieg einer bekannten Route hinüber (SPIELTEST-2, Punkt 13)
+        int netz = WandAmEnde(l); IReadOnlyList<int>? weg = netz < 0 ? null : Hinauf(q, l, netz); bool quer = _quer;
+        if (weg is not null) weg = BisOben(q, weg.ToArray(), netz);
+        if (weg is null) { var v = Planer.Vorschlaege(Karte(q), q.Kopf, new[] { l.Ziel }, Oben(q).ToArray(), q.Wer, 1); if (v.Count == 0) return; weg = v[0].Linie.Felder; }
+        var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList();
         foreach (int f in weg.Skip(1)) { felder.Add(f); er.Add(true); }
-        Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
+        Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer)); _quer = quer;
     }
 
     /// <summary>Zwei oder drei Linien, wie die Figur sie auf ihrer Karte findet (P136). Los geht es am Fuß der Wand oder am Einstieg einer bekannten Route.</summary>
     public void SchlageVor(Bergfrage q)
     {
-        BeginneNeu(q);
+        BeginneNeu(q); _alleQuer = false;
         var gewaehlt = GezeigteRoute(q)?.Felder ?? Bergfelder(q);
         string wand = Wandkennung(gewaehlt);
         if (wand.Length > 0 && G.WandNachKurz(wand) is { } netz)
@@ -331,10 +335,14 @@ public sealed partial class Bergansicht
             var zuFuss = unten.Where(f => { foreach (int n in G.Nachbarn(f)) if (G.Z[n] < G.Z[f] && G.Art[n] <= Gelaende.Gehgelaende) return true; return false; }).ToArray();
             if (zuFuss.Length > 0) unten = zuFuss;
             double kante = oben.Length == 0 ? 0 : oben.Min(f => G.Z[f]);
-            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, unten, Oben(q).ToArray(), q.Wer, darf: f => G.Wand[f] == netz.Nr + 1 || G.Z[f] >= kante, kurz: Kurz.WennZuSchwer, wand: netz.Nr);
+            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, unten, Oben(q).ToArray(), q.Wer, darf: f => G.Wand[f] == netz.Nr + 1 || G.Z[f] >= kante, kurz: Kurz.WennZuSchwer, wand: netz.Nr); _vorschlaege = OhneQuergaenge(q, _vorschlaege, netz.Nr);
         }
         // Ohne Wand geht es von unten nach oben, wo er einen Weg sieht
-        if (_vorschlaege.Count == 0) _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, Fuesse(q, gewaehlt), Oben(q).ToArray(), q.Wer);
+        if (_vorschlaege.Count == 0)
+        {
+            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, Fuesse(q, gewaehlt), Oben(q).ToArray(), q.Wer); int durch = _vorschlaege.Count == 0 ? -1 : WandDurch(_vorschlaege[0].Linie);
+            if (durch >= 0) _vorschlaege = OhneQuergaenge(q, _vorschlaege, durch); _alleQuer |= wand.Length > 0;
+        }
         _keiner = _vorschlaege.Count == 0;
         if (!_keiner) NimmVorschlag(q, 0);
     }
@@ -364,7 +372,7 @@ public sealed partial class Bergansicht
     {
         if (nr < 0 || nr >= _vorschlaege.Count) return;
         var v = _vorschlaege; _gewaehlt = nr;
-        Setze(q, v[nr].Linie);
+        Setze(q, v[nr].Linie); _quer = _alleQuer;
     }
 
     // ---- Markierte Stellen und Umwege ----------------------------------------------------------------------------------------------------------------
@@ -393,7 +401,7 @@ public sealed partial class Bergansicht
     public bool Plane(Bergfrage q)
     {
         if (UeberAbbruch(q)) return false; if (Entwurf(q) is not { } l || l.Anzahl < 2 || _umplanen.Length > 0 && _fest > 0 && !_kern.Werte.KannUmplanen || !Planer.Ende(l, Karte(q), q.Kopf).Geht) return false;
-        _kern.Werte.RouteNehmen(Vorrat.Entwurf!);
+        _kern.Werte.RouteNehmen(MitFussweg(q, l));
         return true;
     }
 
@@ -412,10 +420,12 @@ public sealed partial class Bergansicht
         for (int i = 0; i < _vorschlaege.Count; i++) if (i != _gewaehlt) linien.Add(Strich("umweg", _vorschlaege[i].Linie.Felder));
         if (l is not null)
         {
+            if (Fussweg(q, l) is { Length: > 0 } fuss) linien.Add(Strich("fussweg", fuss.Append(l.Start)));
             // Der helle Strich zuerst ganz, darüber die Stücke, die der Kletterer ergänzt hat
             if (_fest > 1) linien.Add(Strich("spur", l.Felder.Take(_fest)));
             linien.Add(Strich("weg", l.Felder.Skip(Math.Max(0, _fest - 1))));
-            foreach (var s in l.Stuecke().Where(s => (s.Merkmal & Stueckmerkmal.Ergaenzt) != 0)) linien.Add(Strich("luecke", l.Felder.Skip(Math.Max(0, s.Von - 1)).Take(s.Bis - s.Von + 3)));
+            // Was zwischen zwei Klicks liegt, verbindet er immer. Gestrichelt ist nur, was er am Ende allein dazugetan hat
+            foreach (var s in l.Stuecke().Where(s => (s.Merkmal & Stueckmerkmal.Ergaenzt) != 0 && s.Bis == l.Anzahl - 1)) linien.Add(Strich("luecke", l.Felder.Skip(Math.Max(0, s.Von - 1)).Take(s.Bis - s.Von + 3)));
             foreach (var u in _umwege) linien.Add(Strich("umweg", u.Linie.Felder.Skip(Math.Max(0, u.Von - 1)).Take(u.Felder.Count + 2)));
             var m = Marken(q);
             for (int i = 0; i < m.Count; i++) marken.Add(new JsonObject { ["nr"] = i, ["feld"] = m[i].Feld, ["art"] = m[i].Art == Markierungsart.Gefahr ? "gefahr" : "schwer", ["an"] = i == _stelle });
@@ -434,15 +444,17 @@ public sealed partial class Bergansicht
         var l = Entwurf(q); var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false, bis = false; var wert = new JsonArray();
         if (l is not null)
         {
-            var m = Planer.Beurteile(l, Karte(q), q.Kopf);
-            var (gefahr, da) = Schlimmste(q, l); int schlaf = l.Felder.Count(f => G.Lager[f] >= 2 && !Karte(q).Grau(f)), nie = l.Unbekannte(Karte(q));
+            var fuss = Fussweg(q, l); if (fuss.Length > 0) zeilen.Add(Zeile(T("seite.linie_fussweg"), Fmt.Meter(Math.Round(Weit(fuss.Append(l.Start).ToArray()) / 10) * 10), fuss.Any(Klettert) ? "achtung" : ""));
+            var r = NurRoute(l);
+            var m = Planer.Beurteile(r, Karte(q), q.Kopf);
+            var (gefahr, da) = Schlimmste(q, r); int schlaf = r.Felder.Count(f => G.Lager[f] >= 2 && !Karte(q).Grau(f)), nie = r.Unbekannte(Karte(q));
             zeilen.Add(Zeile(T("seite.linie_hoehe"), Fmt.Meter(m.AufstiegM)));
-            zeilen.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l), TrautArt[(int)m.Zutrauen] == "ok" ? "" : "achtung"));
+            zeilen.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, r), TrautArt[(int)m.Zutrauen] == "ok" ? "" : "achtung"));
             zeilen.Add(Zeile(T("seite.linie_gefahr"), gefahr, da ? "achtung" : ""));
             zeilen.Add(Zeile(T("seite.linie_schlafplaetze"), schlaf == 0 ? T("seite.linie_noch_keine") : Fmt.Zahl(schlaf), schlaf == 0 && m.Tage > 1 ? "achtung" : ""));
             if (nie > 0) zeilen.Add(Zeile(T(nie == 1 ? "seite.linie_nie_eins" : "seite.linie_nie", ("zahl", nie)), "", "achtung"));
-            foreach (var z in Wert(q, l)) wert.Add(z);
-            meinung = string.Join(' ', m.Saetze.Where(x => x.Schluessel is not ("linie.kein_gipfel" or "linie.kein_stand")).Select(_kern.Texte.Hole));
+            foreach (var z in Wert(q, r)) wert.Add(z);
+            meinung = (_quer ? T("seite.linie_quer") + " " : "") + string.Join(' ', m.Saetze.Where(x => x.Schluessel is not ("linie.kein_gipfel" or "linie.kein_stand")).Select(_kern.Texte.Hole));
             // Ein Ende in der Wand ist erlaubt, wenn man dort abseilen kann. Dann steht da, was das heißt, statt dass der Knopf gesperrt ist (P340)
             var (wo, geht) = Planer.Ende(l, Karte(q), q.Kopf); bis = Abbruch is not null ? IstFertig(q) : KommtOben(q, l); oben = geht && l.Anzahl > 1;
             bool weg = UeberAbbruch(q); if (Abbruch is not null) oben &= bis && !weg; grund = weg ? T("karriere_kindheit.band_weg") : Abbruch is not null && !bis ? T("karriere_kindheit.band_unten") : !geht ? T("linie.kein_stand") : bis ? "" : T(wo == Linienende.InDerWand ? "seite.linie_ende_wand" : "seite.linie_ende_unten");

@@ -11,7 +11,7 @@ namespace MountainMaster.Tests;
 public static class BergansichtTests
 {
     /// <summary>Ein Spieler mit offener 3D-Ansicht, so wie die Oberfläche mit dem Kern redet.</summary>
-    private sealed class Betrachter : IDisposable
+    internal sealed class Betrachter : IDisposable
     {
         public readonly Spielkern Kern = new(Ort.Wurzel(), 5);
         public readonly List<JsonObject> Post = new();
@@ -28,7 +28,7 @@ public static class BergansichtTests
     }
 
     private static byte[] Aus(string text) { using var m = new MemoryStream(); using (var z = new GZipStream(new MemoryStream(Convert.FromBase64String(text)), CompressionMode.Decompress)) z.CopyTo(m); return m.ToArray(); }
-    private static int[] Felder(JsonNode n) => n.AsArray().Select(x => x!.GetValue<int>()).ToArray();
+    internal static int[] Felder(JsonNode n) => n.AsArray().Select(x => x!.GetValue<int>()).ToArray();
     private static JsonObject F(int f, string seite) => new() { ["seite"] = seite, ["feld"] = f };
 
     [Pruefung]
@@ -63,7 +63,7 @@ public static class BergansichtTests
         b.Sende("berg3d", "feld", F(felder[0], "linie")); var bild = b.Hole("berg3d", "bild")!; Ist.Wahr(Felder(bild["ringe"]!).Contains(felder[1]), "nach dem ersten Feld haben die Nachbarn einen Ring");
         b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(felder.Skip(1).Take(20).Where((_, i) => i is < 5 or > 8).Select(f => (JsonNode?)f).ToArray()) });
         bild = b.Hole("berg3d", "bild")!; var linie = Felder(bild["linien"]!.AsArray().First(l => l!["art"]!.GetValue<string>() == "weg")!["felder"]!);
-        for (int i = 1; i < linie.Length; i++) Ist.Wahr(g.SindNachbarn(linie[i - 1], linie[i]) || g.PendelVon(linie[i - 1], linie[i]) is not null, "die Kette hängt zusammen"); Ist.Wahr(bild["linien"]!.AsArray().Any(l => l!["art"]!.GetValue<string>() == "luecke"), "die Lücke ist markiert");
+        for (int i = 1; i < linie.Length; i++) Ist.Wahr(g.SindNachbarn(linie[i - 1], linie[i]) || g.PendelVon(linie[i - 1], linie[i]) is not null, "die Kette hängt zusammen"); Ist.Wahr(b.Kern.Werte.Linien.Entwurf!.Ergaenzt.Length > 0, "die Lücke ist als ergänzt gemerkt");
         Ist.Wahr(bild["marken"]!.AsArray().Count > 0, "schwere Stellen sind markiert"); var w = b.Hole("linie", "werte")!; Ist.Wahr(w["grund"]!.GetValue<string>().Length > 0, "es steht dabei, dass sie nicht bis oben geht");
         bool umweg = false;
         for (int nr = 0; nr < bild["marken"]!.AsArray().Count && !umweg; nr++)
