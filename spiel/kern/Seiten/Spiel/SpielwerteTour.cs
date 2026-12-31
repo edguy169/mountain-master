@@ -43,13 +43,13 @@ public sealed partial class Spielwerte
         if (Eigen) return Seitennamen.Expedition;
         _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
     }
-    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben";
+    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen";
 
     /// <summary>Die eigene Seilschaft steht am Ausgangspunkt. Losgehen ist eine eigene Entscheidung.</summary>
     private void StelleTour(DateOnly tag, bool neu)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, _z.Berg, _t.Ich); var g = _kern.Gelaende!; if (_z.Abstieg.Length > 0) ab = _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg); int gipfel = g.OrteAmFeld(linie.Ziel).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1);
-        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
+        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit); gr.Bescheid = _z.Bescheid; var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
         tour.Beginne(gr); UebeEin(); tour.Spielweise = _kern.Voreinstellung(gr.Leute.First(l => l.Nummer == _t.Ich), auf, ab, gr.Beginn);
     }
 
@@ -108,11 +108,11 @@ public sealed partial class Spielwerte
     public JsonObject AmBerg()
     {
         if (Lektion is { } lektion && Gruppe is not null) return Lehrszene(lektion);
-        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
+        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
         bool offen = s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht); double essen = g.Lebende.Select(l => l.Rationen).DefaultIfEmpty(0).Average();
         return new JsonObject
         {
-            ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
+            ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", schwach.Wer.Vorname)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
@@ -121,6 +121,9 @@ public sealed partial class Spielwerte
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }
+    /// <summary>Hilft er jemandem oder braucht er selbst Hilfe, steht oben, worum es gerade geht (RETTUNG Punkt 4).</summary>
+    private string Einsatzziel => _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", e.Opfer.Wer.Vorname)) : "";
+    public string EinsatzAbbrechen() { if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; f.BrichEinsatzAb(); return Weiter(); }
     /// <summary>Was heute dran ist, für welches Lager und wie weit es noch ist (SPIELTEST-2, Punkt 14).</summary>
     private string Heuteauftrag(Entscheiden.Berggruppe g)
     {

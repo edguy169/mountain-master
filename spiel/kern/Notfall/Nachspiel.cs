@@ -44,7 +44,7 @@ namespace MountainMaster.Kern
             }
             var am = toter?.Tag ?? damals ?? tour?.Verlauf.Beginn;
             if (l.Count == 0) l.Add(bekannt ? new("danach.dabei", am) : new("danach.niemand", null));
-            l.Add(toter is { Geborgen: true } ? new("danach.geborgen", null) : bekannt ? new("danach.liegt", null) : new("danach.vermisst_bleibt", null, 0, 0, toter?.ZuletztFeld ?? -1, toter?.ZuletztTag)); if (!bekannt && toter is { WieWeitGeklaert: false }) l.Add(new("danach.wie_weit", null));
+            l.Add(toter is { Geborgen: true } ? new("danach.geborgen", null) : bekannt ? new("danach.liegt", null) : l[0].Schluessel == "danach.niemand" ? new("danach.vermisst_bleibt", null) : new("danach.vermisst_bleibt", null, 0, 0, toter?.ZuletztFeld ?? -1, toter?.ZuletztTag)); if (!bekannt && toter is { WieWeitGeklaert: false }) l.Add(new("danach.wie_weit", null));
             if (x is not null)
             {
                 int mehr = x.Oben.Count - oben, starben = x.Leute.Count(m => !m.M.Lebt) - tote; if (mehr > 0) l.Add(new(mehr == 1 ? "danach.exp_oben_1" : "danach.exp_oben", null, 0, mehr)); if (starben > 0) l.Add(new(starben == 1 ? "danach.exp_tot_1" : "danach.exp_tot", null, 0, starben)); if (x.Leute.Any(m => m.M.Lebt)) l.Add(new("danach.exp_heim", x.Heute));

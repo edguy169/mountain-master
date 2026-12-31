@@ -51,7 +51,7 @@ public sealed partial class Expedition
             var (von, seit) = (alle[0].Vermisst!.Von, alle[0].Vermisst!.Seit); foreach (var x in alle.Where(Geht)) { x.Vermisst = null; x.Wo = von; Melde("berg.lager_erreicht", 12, x.Wo, werte: new[] { Ort(x.Wo), 12.0 }, dazu: new[] { x.Nummer }); }
             var weg = alle.Where(x => x.Vermisst is not null).ToArray(); if (weg.Length == 0) continue; int tage = TagNr - seit, ab = Funk ? 1 : 2; if (tage < ab) continue; if (tage == ab) { if (Funk) Melde("berg.funk_nichts_von_ihnen", 7, von); Melde("berg.vermisst", 7, von, new[] { weg[0].Nummer }); }
             var b = Berg.Etappe(von, Heute, false); double hin = b.Stunden / Basislager.TagStunden; var aussicht = Hoffnung(weg, von, tage, hin); var wetter = Berg.Wetter(Heute); if (wetter == Phase.Sturm) { if (aussicht == HilfeAussicht.Keine && tage > 6) SuchtNichtMehr(weg); continue; }
-            if (_suchantwort is Suchantwort.HeuteNicht) continue;
+            if (_suchantwort is Suchantwort.HeuteNicht or Suchantwort.SelbstGehen) continue;
             var sicht = wetter == Phase.Gut ? Bergwetter.Gut : Bergwetter.Schnee; var sucher = Suchleute(weg, von, b, aussicht, beschaeftigt).Take(4).ToArray();
             if (sucher.Length < 2) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); continue; }
             Melde("berg.suche", 8, von, new[] { sucher[0].Nummer, weg[0].Nummer }); foreach (var o in sucher) beschaeftigt.Add(o.Nummer); int runde = 0; bool gefunden = false;

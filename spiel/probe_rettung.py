@@ -1,0 +1,123 @@
+"""Die Rettung über die echten Knöpfe (RETTUNG): als Helfer, als Opfer, nach dem eigenen Tod und die Suche am Everest.
+Damit nicht hunderte Touren nötig sind, stellt das Testprogramm die Notlage her (kern.tests/Rettung/Notprobe.cs), danach wird nur geklickt.
+python3 spiel/probe_oberflaeche.py --nur rettung --fotos spiel/fotos/rettung"""
+from probe_spieltest import zum_ziel,bis,wo
+F='.fuss .haupt'
+W=".antworten .moeglich:not([disabled])"
+
+async def team(s,zahl):
+    g=s.g
+    while await g.locator('.mensch, .teamzeile').count()<0:pass
+    while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
+    for _ in range(9):
+        if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
+        await s.klick(merk='vorlage1')
+    for _ in range(zahl-1):await s.klick(merk='aus_vorlage')
+async def los(s,gegend,route,jahr,monat,stil,zahl):
+    await zum_ziel(s,gegend,route,jahr,monat,stil,'No');await s.klick(css=F,nach='team');await team(s,zahl);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition')
+async def waehle(s,*worte):
+    """Nimmt die erste Antwort, in der eines der Worte steht, sonst die erste, die geht."""
+    l=await s.g.locator(W+' .was').all_inner_texts()
+    for w in worte:
+        for i,t in enumerate(l):
+            if w.lower() in t.lower():await s.irgendwohin(css=f'{W} >> nth={i}');return t
+    if not l:return None
+    await s.irgendwohin(css=f'{W} >> nth=0');return l[0]
+async def bis_berg(s):
+    for _ in range(12):
+        if await wo(s)=='berg':return
+        l=s.g.locator('.jetzt .tinte');await s.irgendwohin(css='.jetzt .tinte >> nth=0' if await l.count() else '[data-merk="tag"]')
+    raise Exception('kommt nicht los')
+async def zeige(s,wann):print(f'     {wann}: {await wo(s)} | '+(await s.g.evaluate("(document.querySelector('.einsatzziel')||{innerText:''}).innerText"))+' | '+' / '.join(await s.g.locator('.antworten .moeglich .was').all_inner_texts()))
+
+async def helfer(neu,ok,ordner):
+    """Zwei gehen voraus, einer bricht sich das Bein. Der Spieler hört es, geht hin, versorgt ihn und bringt ihn hinunter."""
+    s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1966,'July','Alpine style',5);await s.malen(False);await bis_berg(s)
+    for _ in range(4):await waehle(s,'on','up')
+    s.kern.an('!not voraus');ziele=[];bilder=set()
+    for i in range(120):
+        if await wo(s)!='berg':break
+        z=await g.evaluate("(document.querySelector('.einsatzziel')||{innerText:''}).innerText")
+        if z and (not ziele or ziele[-1]!=z):ziele.append(z);await s.pruefe('Einsatz, '+z)
+        art=z.split(' ')[1] if ' ' in z else ''
+        if z and art not in bilder:bilder.add(art);await s.malen(True);await s.foto(f'einsatz_{len(bilder)}.jpg');await s.malen(False)
+        if i<40:await zeige(s,i)
+        await waehle(s,'Go and help','Everyone','Take everything','Treat','Take care','Carry','Bring','Climb down','Go on')
+    print('     '+' > '.join(ziele));ok(len(ziele)>=3,'das Ziel steht oben und wechselt mit jedem Schritt');ok(await wo(s) in('bericht','expedition'),'der Einsatz geht zu Ende')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+async def spiele(s,ok,name,worte,bilder=3,hoechstens=150):
+    """Klickt bis zum Ende, prüft jede Seite mit einem neuen Ziel und macht die ersten Bilder."""
+    g=s.g;ziele=[]
+    for i in range(hoechstens):
+        if await wo(s)!='berg':break
+        z=await g.evaluate("(document.querySelector('.einsatzziel')||{innerText:''}).innerText")
+        if z and (not ziele or ziele[-1]!=z):
+            if z not in ziele and len(set(ziele))<bilder:await s.pruefe(name+', '+z);await s.malen(True);await s.foto(f'{name}_{len(set(ziele))+1}.jpg');await s.malen(False)
+            ziele.append(z)
+        if z and len(ziele)<12:await zeige(s,i)
+        await waehle(s,*worte)
+    print('     '+' > '.join(ziele[:12]));return ziele
+
+async def opfer(neu,ok,ordner):
+    """Der Spieler ist allein und bricht sich das Bein. Jemand weiß, wann er zurück sein wollte."""
+    s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1985,'July','Alpine style',1);await s.malen(False);await bis_berg(s)
+    for _ in range(5):await waehle(s,'Go on','Climb')
+    s.kern.an('!not ich');z=await spiele(s,ok,'opfer',('Shout','Take shelter','Go on'));ok(any('You need help' in x for x in z),'oben steht, dass er Hilfe braucht');ok(await wo(s)=='bericht','die Tour geht zu Ende, '+await wo(s));await s.pruefe('Bericht danach');await s.malen(True);await s.foto('opfer_bericht.jpg')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+def abbrechen(wann):
+  async def lauf(neu,ok,ordner):
+    """Mitten im Einsatz bricht der Spieler ab."""
+    s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1966,'July','Alpine style',5);await s.malen(False);await bis_berg(s)
+    for _ in range(4):await waehle(s,'Go on','Climb')
+    s.kern.an('!not voraus');ab=False
+    for i in range(60):
+        if await wo(s)!='berg':break
+        z=await g.evaluate("(document.querySelector('.einsatzziel')||{innerText:''}).innerText")
+        if i<25:await zeige(s,i)
+        if not ab and wann in z:await s.pruefe('Abbrechen steht da');await s.malen(True);await s.foto('abbrechen.jpg');await s.malen(False);await s.irgendwohin(merk='einsatz_abbrechen');ab=True;continue
+        await waehle(s,'Go and help','Everyone','Travel light','Treat','Stay with',"Don't go",'Climb down','Go on')
+    ok(ab,'Abbrechen steht als Knopf da');ok(await wo(s) in('bericht','expedition'),'die Tour geht zu Ende');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+  return lauf
+
+def danach(bescheid):
+  async def lauf(neu,ok,ordner):
+    """Nach dem eigenen Tod: der Bericht, und der Knopf „What happened after“."""
+    if True:
+        s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'Eiger','West',1985,'July','Alpine style','No')
+        if not bescheid:await bis(s,'bescheid',lambda w:w=='No')
+        else:await s.pruefe('Wo und wann, mit Bescheid');await s.foto('bescheid.jpg')
+        await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s)
+        for _ in range(4):await waehle(s,'Go on','Climb')
+        s.kern.an('!not alle_tot')
+        for _ in range(6):
+            if await wo(s)!='berg':break
+            await waehle(s,'Go on')
+        ok(await wo(s)=='bericht','nach dem Tod kommt der Bericht');await s.klick(merk=None,text='What happened after');await g.wait_for_selector('#danach');t=await s.text('#danach');print('     '+t.replace('\n',' | '));await s.pruefe('What happened after');await s.malen(True);await s.foto(f'danach_{"bescheid" if bescheid else "ohne"}.jpg')
+        ok(('Nobody knew' in t)!=bescheid,'nur was die anderen wissen');await s.klick(text='The climb');ok(await g.locator('#ergebnis').count()==1,'zurück zum Ergebnis');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+  return lauf
+
+async def suche(neu,ok,ordner):
+    """Am Everest kommen zwei nicht zurück. Der Spieler wird gefragt und geht selbst."""
+    s=await neu(1600,900,.5);g=s.g;await los(s,'Everest','',1963,'April','Camps and fixed ropes',6);await s.malen(False)
+    async def tag():
+        n=await wo(s)
+        if n=='expedition':await s.irgendwohin(merk='tag')
+        elif n=='berg':await s.irgendwohin(css='.umschalter button >> nth=2')
+        elif n=='frage':print('     Frage: '+(await g.evaluate("document.getElementById('ueber').innerText")).replace('\n',' | '));await s.irgendwohin(merk='antwort0')
+        else:raise Exception('steht auf '+n)
+    for _ in range(9):await tag()
+    while await wo(s)!='expedition':await tag()
+    s.kern.an('!not fehlt')
+    for i in range(4):
+        if await wo(s)=='frage':break
+        await tag();print('     ',i,await wo(s))
+    ok(await wo(s)=='frage','er wird gefragt');t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.pruefe('Suchfrage');await s.foto('suche_frage.jpg')
+    for _ in range(5):
+        if 'yourself' in t:break
+        await s.irgendwohin(css='#ueber button:has-text("Send nobody")')
+        while await wo(s)!='frage':await tag()
+        t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.foto('suche_frage.jpg')
+    ok('yourself' in t,'selbst gehen steht da');await s.irgendwohin(merk='antwort0');ok(await wo(s)=='berg','er geht los');await zeige(s,'los');z=await spiele(s,ok,'suche',('Everyone','Treat','Help bring','Stay with','Go on','Climb down'),4)
+    ok(any('find' in x for x in z),'oben steht, dass er sie sucht');ok(await wo(s) in('expedition','frage','bericht'),'danach geht die Expedition weiter, '+await wo(s));await s.pruefe('Expedition danach');await s.foto('suche_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+RETTUNG=[('rettung_helfer',helfer),('rettung_opfer',opfer),('rettung_abbrechen_unterwegs',abbrechen('reach')),('rettung_abbrechen_dort',abbrechen('bring')),('rettung_danach_bescheid',danach(True)),('rettung_danach_ohne',danach(False)),('rettung_suche',suche)]

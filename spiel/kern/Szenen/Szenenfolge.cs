@@ -79,7 +79,6 @@ public sealed partial class Szenenfolge
         if (Offen is not { Gewaehlt: null } s) throw new InvalidOperationException("Es ist nichts zu wählen"); if (knopf < 0 || knopf >= s.Wahlen.Count || !s.Wahlen[knopf].Geht) throw new ArgumentOutOfRangeException(nameof(knopf));
         // Nach dem Laden stellt die Tour dieselbe Frage noch einmal
         if (s.Wahlen[knopf].Ja is { } ja) { if (Teamfrage is null) throw new InvalidOperationException("Es hat niemand gefragt"); s.Gewaehlt = knopf; AntworteTeam(ja); return; }
-        if (s.Wahlen[knopf].Hilfe == Nothandlung.Abbrechen) { s.Gewaehlt = knopf; _wahl = null; if (!_t.BrichEinsatzAb()) throw new InvalidOperationException("Es läuft kein Einsatz"); Hole(); return; }
         if (s.Wahlen[knopf].Hilfe is not null)
         {
             if (_t.Notfrage is null) _t.Schritt(); if (_t.Notfrage is not { } n) throw new InvalidOperationException("Die Tour hat keine Frage mehr"); s.Gewaehlt = knopf; _wahl = null; _t.AntworteNotfall(s.Wahlen[knopf].Nr); Hole(); return;
@@ -89,6 +88,9 @@ public sealed partial class Szenenfolge
         if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg or Lagenart.Gescheitert or Lagenart.Gipfel or Lagenart.Wetter or Lagenart.Koerper) _wahl = Geht(m.Art) ? (m.Art, f.Gefahr[nr], st.Wert, f.Gruppe.Abwaerts) : null;
         _selbstGewaehlt = true; Antworte(nr);
     }
+
+    /// <summary>Der Spieler bricht den Einsatz ab. Das geht in jedem Schritt, auch wenn gerade keine Frage offen ist (RETTUNG Punkt 4). Falsch, wenn keiner läuft.</summary>
+    public bool BrichEinsatzAb() { if (ZuEnde || !_t.BrichEinsatzAb()) return false; Offen = null; _wahl = null; Hole(); return true; }
 
     /// <summary>Alles auf einmal bis zum Ende, wie beim Überspringen. Offene Fragen beantwortet der Kletterer.</summary>
     public void BisZumEnde() { if (Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { int nr = s.Wahlen.ToList().FindIndex(w => w.Rat); Waehle(nr >= 0 ? nr : s.Wahlen.ToList().FindIndex(w => w.Geht)); } Spielweise = Spielweise.Ueberspringen; while (Weiter() is not null) { } }
@@ -216,7 +218,7 @@ public sealed partial class Szenenfolge
         }
         // Am Ende zählt nur noch, wie es ausging
         if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
-        if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, "berg.braucht_hilfe", not.Opfer.Nummer, null, gesagt.Count == 0); }
+        if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
         _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
@@ -239,7 +241,7 @@ public sealed partial class Szenenfolge
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
         foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) Erzaehler.Gelesen(s); _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(hier).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende");       // von dort geht es gleich auf einem anderen Weg hinunter
-        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, BisZiel = not is null && team is null && f is not null ? BisZiel(g, f) : null, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : g.Hilfsgang is { Von: >= 0 } && _t.Einsatz is { Abbrechen: true } ? Knoepfe(g, f).Append(new Szenenwahl(0, Was.Umkehren, Notfalltexte.Schluessel(Nothandlung.Abbrechen), null, null, Hilfe: Nothandlung.Abbrechen)).ToArray() : Knoepfe(g, f) };
+        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, BisZiel = not is null && team is null && f is not null ? BisZiel(g, f) : null, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
     /// <summary>Stehen sie noch an dem Ort, von dem der Satz redet? Ein Absatz in der Wand liegt oft ein Stück neben dem Ende der Seillänge. Hat dieses Ende selbst einen Namen, sind sie dort und nicht mehr am Absatz.</summary>
     private bool AmOrt(int ort, int satz, int feld)
@@ -256,7 +258,7 @@ public sealed partial class Szenenfolge
     {
         var ich = n.Wer.Jetzt(n.Gruppe.Jetzt); return n.Moeglich.Select((m, i) =>
         {
-            var dauer = m.Was is Nothandlung.Dableiben or Nothandlung.SauerstoffGeben ? null : Dauer(m.Stunden, false);
+            var dauer = m.Was is Nothandlung.Hinunterbringen or Nothandlung.HilfeHolen or Nothandlung.Weggehen or Nothandlung.Zurueck ? Dauer(m.Stunden, false) : m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.ZuZweit or Nothandlung.MitAllem or Nothandlung.Leicht or Nothandlung.ZuIhm ? Dauer(m.Stunden, true, true) : null;
             string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich"; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
         }).ToArray();
     }

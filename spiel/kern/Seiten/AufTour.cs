@@ -120,6 +120,8 @@ public sealed class BergSeite : TourSeite
         new Angabe("spielweise", Typ.Zahl, "0 alles spielen, 1 nur bei Gefahr fragen"),
         new Angabe("notfall", Typ.Wahrheit, "roter Streifen über der Szene"),
         new Angabe("titel", Typ.Text, "Überschrift der Szene"),
+        new Angabe("ziel", Typ.Text, "worum es gerade geht, wenn er jemandem hilft oder selbst Hilfe braucht, sonst leer"),
+        new Angabe("abbrechen", Typ.Wahrheit, "ja, wenn er den Einsatz jetzt abbrechen kann"),
         new Angabe("auftrag", Typ.Text, "was heute dran ist, für welches Lager und wie weit sie sind, leer ohne Auftrag"),
         new Angabe("text", Typ.Text, "höchstens vier Sätze"),
         new Angabe("zitate", Typ.Liste, "was die anderen sagen, je text und gesicht"),
@@ -133,6 +135,7 @@ public sealed class BergSeite : TourSeite
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
         Entscheidung("abstand", "Zusammen, mit Abstand oder einzeln durch den Lawinenhang (Antwort zeige)", d => W.AbstandWaehlen(Zahl(d, "nr")), nr);
+        Entscheidung("einsatz_abbrechen", "Break off the rescue (Antwort zeige)", _ => W.EinsatzAbbrechen());
         Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
         Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
         Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (W.KannAbstieg) return W.AbstiegFragen(); if (W.KannWechseln) return W.RouteSuchen(); if (!W.KannUmplanen) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
