@@ -44,3 +44,33 @@ Gemessen: vier Jahre mit 500 Leuten, 102 mal blieb jemand dort, 70 Fahrten ginge
 | P283, erzählen oder schweigen | gebaut | Frage gleich danach und noch einmal nach drei Jahren |
 | P284, Strafe | gebaut | Er zahlt oder darf nicht mehr hinein |
 | P76, Krieg | gebaut. Annahme: In der Hälfte der Jahre kommen dort keine Hochträger mit | Geldgeber ziehen zurück, Träger kosten das Doppelte |
+
+## Punkt 3, Vereine, Staaten und Firmen
+
+| Was | Stand | Wo der Spieler es merkt |
+|---|---|---|
+| P147, P161, jeder Verein hat einen Organisator | gebaut. Die Vorgefertigten leiten den Verein, der zu ihnen gehört. Wird eine Stelle frei, kommt der Beste aus dem Land, sonst jemand Neues | Die Zeitung meldet neue Leiter und Expeditionen. Er wird von Vereinen eingeladen |
+| P127, P250, was ein Verein will | gebaut. Bergwert mal Rekord, gewürfelt unter den fünf besten. Bringen mehrere gleich viel, nimmt der Organisator den aus seinem Traum | Vereine fahren an verschiedene Berge, je nach Schwerpunkt |
+| P149, P251, zahlende Gäste | gebaut. Annahme: Es kommt, wer den Leiter kennt oder aus seinem Land ist | Fehlt ihm Geld, will jemand mit ins Basislager und zahlt mit. Er sagt ja oder nein |
+| P156, Nachwuchs | gebaut, einmal im Jahr drei bis fünf Leute unter 25 und ein Besserer | Als junger Kletterer wird er so zur ersten Expedition eingeladen |
+| P275, Bilanz | gebaut. Annahme: Schlecht geführt war es, wenn der Leiter dafür zu wenig Führung hat | Nach schlechten Touren geben Förderer, Firmen und Verlage die Hälfte oder nichts |
+| P276, austauschen | gebaut | Leitet er selbst einen Verein, kann er abgesetzt werden, mit Grund |
+| P277, Kletterer wird Organisator | gebaut | Bekannte in Halbrente leiten auf einmal einen Verein |
+| P287, der Spieler leitet einen Verein | gebaut | Der Verein fragt ihn. Danach sagt er im Januar Ziel, Geld und Termin. Er nimmt an, verschiebt, will ein anderes Ziel oder lässt es |
+| P133, P278, große Leiter | gebaut. Das Ziel „den Verein zum besten des Landes machen“ zählt jetzt wirklich das Ansehen des Vereins | Auch Leute ohne Verein laden zu großen Expeditionen ein |
+| P83, P279, Sowjetunion und China | gebaut: Sommerlager, Meisterschaft, Gruppen aus dem Ostblock und aus dem Westen, Gegenbesuch, Expeditionen ins Ausland ab 1982, Chinas Takt. Annahme: Im Pamir gibt es im Lager eine Tour statt vier | Im Kader bekommt er gesagt, wohin er fährt. Aus dem Westen wird er in den Pamir eingeladen |
+| P83, der Pass | gebaut. Aus Polen und der Tschechoslowakei gehen so viele Expeditionen hinaus wie im Konzept | Eingeladene sagen ab, weil sie nicht hinausdürfen |
+| P187, im Westen bleiben | gebaut | Er wird am Ende einer Reise gefragt. Wer bleibt, steht in der Zeitung |
+| P166, Firmen | gebaut. Annahme: 65 % kommen hinauf, 0,75 von 100 Führern sterben, gemessen an der Belagerung am Everest | Ab 1995 jeden Januar ein Angebot, ab 2010 auch für den Herbst. Das Spiel rechnet die Fahrt im Hintergrund und sagt, wie es ausging |
+| Anfrage 34, die 20 Expeditionen vom Januar 1963 | gebaut. Everest mit 37 Hochträgern als Belagerung, der Antrag für Baltoro Kangri kommt am 1. Februar durch, nach den Erkundungen stehen Nanga Parbat und Shishapangma als Ziel fest | Sie stehen in der Zeitung, manche kann er anschreiben |
+| Anfrage 22, große fremde Expeditionen | gebaut. Sie bauen auf seiner Karte ihre Lager und klettern Tag für Tag neben ihm. Annahme: Sie lernen dabei nichts, das Lernbuch am Berg gibt es nur für sein Team | Er trifft sie am selben Berg |
+
+Dazu gefunden und behoben: Die Sowjetunion, die Tschechoslowakei und die DDR wurden bei den Genehmigungen nicht als Heimatland erkannt.
+
+## Punkt 4, Hochträger werden Bergsteiger
+
+| Was | Stand | Wo der Spieler es merkt |
+|---|---|---|
+| P18, P165, einer fällt auf | gebaut. Gemessen: bei Führung 7 eine von 34 großen Expeditionen, bei 9 eine von 14 (Konzept 33 und 13) | Leitet er, wird er gefragt, ob er ihn ins Team nimmt. Bei anderen Leitern steht es dabei |
+| P163, danach ein normaler Kletterer | gebaut. Annahme: Er versteht sich mit dem Team wie eine Truppe, die sich von früher kennt | Er plant eigene Touren, ist Bergführer und kann gefragt werden |
+| Noch auf derselben Tour zum Gipfel | fehlt, Anfrage 84 | |

@@ -44,6 +44,9 @@ public sealed class WeltAmBerg
     /// <summary>Gehört dieser Berg zur Welt einer Karriere? Auf der Karte des Spielers sagt es ihre Geschichte, ein Kern für ferne Touren bekommt es gesagt.</summary>
     public bool InDerKarriere { get => _inDerKarriere || Gelaende.Geschichte is not null; internal set => _inDerKarriere = value; }
     private bool _inDerKarriere;
+    private readonly Datenbestand _daten; private Erdbeben? _erdbeben;
+    /// <summary>Wann es in dieser Welt bebt (LAWINEN, L1). Die Großwetterlage hier steht in der Wetterzone.</summary>
+    public Erdbeben Erdbeben => _erdbeben ??= Erdbeben.Aus(_daten, Wetter.Saat);
 
     public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
     {
@@ -52,7 +55,7 @@ public sealed class WeltAmBerg
         Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
         Wetter = Wetter.Aus(daten, saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
-        Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
+        _daten = daten; Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
         Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));

@@ -153,6 +153,18 @@ public interface IPlanung
     void GibTraumAuf(int wer) { }
     /// <summary>Bei seiner nächsten Tour fragt er zuerst diesen hier.</summary>
     void FragtZuerst(int wer, int wen) { }
+    /// <summary>Alle Lebenden aus diesem Land, das deutsche Wort, so wie es heute heißt. Die Sowjetunion hat alle ihre Republiken.</summary>
+    IReadOnlyList<int> Landsleute(string land) => Array.Empty<int>();
+    /// <summary>Wer von diesen Leuten für diesen Berg gut genug ist, gesund und in der Zeit frei, der Beste zuerst (P147).</summary>
+    IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2) => Array.Empty<int>();
+    /// <summary>Die Berge, um die es bei seinem Lebenstraum geht und auf die er darf, der liebste zuerst. Leer, wenn der Traum nichts mit einem Berg zu tun hat.</summary>
+    IReadOnlyList<string> Traumberge(int wer) => Array.Empty<string>();
+    /// <summary>Wie schwer die schwerste Tour in seinem Tourenbuch war.</summary>
+    int SchwersteTour(int wer) => 0;
+    /// <summary>Etwas ist erreicht, das nicht am Berg entschieden wird, etwa verein, wenn sein Verein der beste im Land ist (P216).</summary>
+    void Erreicht(int wer, string was) { }
+    /// <summary>Er ist jetzt aus einem anderen Land.</summary>
+    void NeuesLand(int wer, string vorher) { }
     /// <summary>Seine Figur schlägt dem Spieler jetzt gleich eine Tour vor.</summary>
     void SchlagVor(int wer) { }
 

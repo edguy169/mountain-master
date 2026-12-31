@@ -76,6 +76,11 @@ public sealed partial class Leutethema
 
     public void SageUmzugAb(int wer) => K.Vormerkliste.StreicheAlle("leute/umzug", wer);
 
+    public bool ZiehtInsLand(int wer, string land)
+    {
+        var k = Wer(wer); if (!K.Bestand.Lebt(wer) || R.Orte.Alle.Where(o => R.Orte.In(o, land)).OrderBy(o => R.Orte.Km(k.Heimat, o)).ThenBy(o => o, StringComparer.Ordinal).FirstOrDefault() is not { } ort) return false;
+        string vorher = k.Land; k.Land = land; K.Planung.NeuesLand(wer, vorher); ZiehtUm(wer, ort); return true;
+    }
     public void ZiehtUm(int wer, string heimat)
     {
         var k = Wer(wer); string von = k.Heimat;

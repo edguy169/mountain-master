@@ -90,7 +90,7 @@ def rand(gegend,bild):
 async def gipfel(neu,ok,ordner):
     """Punkte 26 und 29: Die Linie geht bis ganz oben auf den Half Dome, und am Ende zeigt der Bericht die gekletterte Route, den Abstieg nur schwach."""
     from probe_spieltest import zum_ziel
-    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'Half Dome','Regular Northwest',1985,'August','Alpine style','No');await s.klick(css='.in3d',nach='route');await s.berg();await s.foto('spieltest2_gipfel_route.jpg')
+    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'Half Dome','Regular Northwest',1985,'August','One push','No');await s.klick(css='.in3d',nach='route');await s.berg();await s.foto('spieltest2_gipfel_route.jpg')
     await s.klick(merk='zurueck',nach='ziel');await s.klick(css='.fuss .haupt',nach='team')
     for _ in range(9):
         if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break

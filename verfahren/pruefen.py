@@ -93,6 +93,8 @@ def pruefen(nr):
     if bad:Mliste.append('Routen')
     lg=[o for o in D.orte if isinstance(o.get('lager'),(int,float)) and o['lager']>=2];lb=[o['name'] for o in lg if D.F['lager'][o['feld']]<2];print('4. Bekannte Lagerplätze %d, davon im Feld zu klein eingetragen %d %s'%(len(lg),len(lb),lb[:5]))
     if lb:Mliste.append('Lagerplätze')
+    import stellen;lf=stellen.lager_fehlt(D.F,D.orte)      # KARTEN-S 2: ein Lagerplatz, an dem man nach den Werten nicht lagern kann
+    if lf:print('   Lagerplätze ohne Güte',lf[:8]);Mliste.append('Lagerplätze ohne Güte')
     # Formregeln (form.py, Konzept P105): keine Felder in Feldern, keine schmalen Streifen, keine fehlenden Saeulen
     import form,cv2;from scipy import ndimage as ndi
     res=K['raster']['res'];nx,ny=K['raster']['nx'],K['raster']['ny'];mk=cv2.imread(D.O+K['maske'],0)>127 if K.get('maske') else np.zeros((ny,nx),bool)

@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Karriere.Expeditionen;
 /// <summary>Was das Thema je Expedition weiß.</summary>
 internal sealed class Expedition
 {
-    public required int Nr; public required Aufstellung Plan; public string Geber = ""; public readonly SortedDictionary<int, Absprache> Abgemacht = new();
+    public required int Nr; public required Aufstellung Plan; public string Geber = ""; public int Organisator; public readonly SortedDictionary<int, Absprache> Abgemacht = new();
     /// <summary>Wer im Basislager sitzt und nicht auf der Liste der Fahrt steht.</summary>
     public readonly List<(int Wer, Aufgabe Posten)> Unten = new();
     /// <summary>Wer sich am Berg verletzt hat, und wie schwer.</summary>
@@ -14,11 +14,11 @@ internal sealed class Expedition
     /// <summary>Wen der Leiter schon gefragt hat, und was sonst noch einmalig war.</summary>
     public readonly SortedSet<int> Gefragt = new(); public readonly SortedDictionary<string, int> Marken = new(StringComparer.Ordinal);
     public JsonNode Schreibe() => new JsonArray(Nr, (int)Plan.Art, Plan.Kletterer, Plan.Gebraucht, Plan.Posten, new JsonArray(Plan.Hochtraeger.Select(h => (JsonNode?)h).ToArray()), Plan.Flaschen, Geber,
-        new JsonArray(Abgemacht.Select(a => (JsonNode?)new JsonArray(a.Key, (int)a.Value.Geld, a.Value.Betrag, (int)a.Value.Aufgabe, (int)a.Value.Hoehe, a.Value.EigenesTeam ? 1 : 0)).ToArray()), new JsonArray(Unten.Select(u => (JsonNode?)new JsonArray(u.Wer, (int)u.Posten)).ToArray()), new JsonArray(Verletzt.Select(v => (JsonNode?)new JsonArray(v.Key, v.Value)).ToArray()), new JsonArray(Gefragt.Select(g => (JsonNode?)g).ToArray()), new JsonArray(Marken.Select(m => (JsonNode?)new JsonArray(m.Key, m.Value)).ToArray()));
+        new JsonArray(Abgemacht.Select(a => (JsonNode?)new JsonArray(a.Key, (int)a.Value.Geld, a.Value.Betrag, (int)a.Value.Aufgabe, (int)a.Value.Hoehe, a.Value.EigenesTeam ? 1 : 0)).ToArray()), new JsonArray(Unten.Select(u => (JsonNode?)new JsonArray(u.Wer, (int)u.Posten)).ToArray()), new JsonArray(Verletzt.Select(v => (JsonNode?)new JsonArray(v.Key, v.Value)).ToArray()), new JsonArray(Gefragt.Select(g => (JsonNode?)g).ToArray()), new JsonArray(Marken.Select(m => (JsonNode?)new JsonArray(m.Key, m.Value)).ToArray()), Organisator);
     public static Expedition Lies(JsonNode n)
     {
         int I(JsonNode? x) => x!.GetValue<int>(); var e = new Expedition { Nr = I(n[0]), Plan = new((Expeditionsart)I(n[1]), I(n[2]), I(n[3]), I(n[4]), n[5]!.AsArray().Select(I).ToArray(), I(n[6])), Geber = n[7]!.GetValue<string>() };
-        foreach (var a in n[8]!.AsArray()) e.Abgemacht[I(a![0])] = new((Beitragsart)I(a[1]), I(a[2]), (Aufgabe)I(a[3]), (Hoehengrenze)I(a[4]), I(a[5]) != 0); foreach (var u in n[9]!.AsArray()) e.Unten.Add((I(u![0]), (Aufgabe)I(u[1]))); foreach (var v in n[10]!.AsArray()) e.Verletzt[I(v![0])] = I(v[1]); foreach (var g in n[11]!.AsArray()) e.Gefragt.Add(I(g)); foreach (var m in n[12]!.AsArray()) e.Marken[m![0]!.GetValue<string>()] = I(m[1]); return e;
+        foreach (var a in n[8]!.AsArray()) e.Abgemacht[I(a![0])] = new((Beitragsart)I(a[1]), I(a[2]), (Aufgabe)I(a[3]), (Hoehengrenze)I(a[4]), I(a[5]) != 0); foreach (var u in n[9]!.AsArray()) e.Unten.Add((I(u![0]), (Aufgabe)I(u[1]))); foreach (var v in n[10]!.AsArray()) e.Verletzt[I(v![0])] = I(v[1]); foreach (var g in n[11]!.AsArray()) e.Gefragt.Add(I(g)); foreach (var m in n[12]!.AsArray()) e.Marken[m![0]!.GetValue<string>()] = I(m[1]); e.Organisator = I(n[13]); return e;
     }
 }
 
@@ -44,18 +44,18 @@ public sealed partial class Expeditionsthema : Thema, IExpeditionen
 
     protected override void Verbinde()
     {
-        VerbindeAufstellung(); VerbindeEinladen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich();
+        VerbindeAufstellung(); VerbindeEinladen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich(); VerbindeVereine(); VerbindeStaat(); VerbindeLeiter(); VerbindeFirmen(); VerbindeHochtraeger();
     }
 
     protected override void Schreibe(JsonObject teil)
     {
-        teil["expeditionen"] = new JsonArray(_exp.Values.Select(e => (JsonNode?)e.Schreibe()).ToArray()); SchreibeLager(teil); SchreibeMarsch(teil); SchreibeEinladen(teil); SchreibeGenehmigungen(teil);
+        teil["expeditionen"] = new JsonArray(_exp.Values.Select(e => (JsonNode?)e.Schreibe()).ToArray()); SchreibeLager(teil); SchreibeMarsch(teil); SchreibeEinladen(teil); SchreibeGenehmigungen(teil); SchreibeVereine(teil); SchreibeHochtraeger(teil);
     }
     protected override void Lies(JsonObject teil)
     {
-        _exp.Clear(); foreach (var n in teil["expeditionen"]!.AsArray()) { var e = Expedition.Lies(n!); _exp[e.Nr] = e; } LiesLager(teil); LiesMarsch(teil); LiesEinladen(teil); LiesGenehmigungen(teil); _da = true;
+        _exp.Clear(); foreach (var n in teil["expeditionen"]!.AsArray()) { var e = Expedition.Lies(n!); _exp[e.Nr] = e; } LiesLager(teil); LiesMarsch(teil); LiesEinladen(teil); LiesGenehmigungen(teil); LiesVereine(teil); LiesHochtraegerTeil(teil); _da = true;
     }
     /// <summary>Ein Spielstand aus der Zeit vor diesem Thema: Was schon geplant oder unterwegs ist, bekommt die übliche Aufstellung.</summary>
-    protected override void Nachtragen() { foreach (var f in K.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray()) Uebliche(f); _da = true; }
-    protected override void NeueWelt() => _da = true;
+    protected override void Nachtragen() { foreach (var f in K.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray()) Uebliche(f); _da = true; foreach (var p in K.Bestand.Lebende) Kommt(p); Merke(K.Heute.AddDays(1), "expeditionen/anfang"); }
+    protected override void NeueWelt() { _da = true; Merke(K.Heute.AddDays(1), "expeditionen/anfang"); }
 }

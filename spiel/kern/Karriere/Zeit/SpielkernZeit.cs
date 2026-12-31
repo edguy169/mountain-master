@@ -40,6 +40,10 @@ public sealed partial class Spielkern
     internal Bergtour LadeNahe(System.Text.Json.Nodes.JsonObject t) { var x = Entscheiden.Bergtour.Laden(t, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, Wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (x.InDerWand, x.Eintragen, x.Nutzt, x.NutztNachts, x.Rettung, x.SteinVon) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Teamdienst(), SteinVon); return x; }
 
     /// <summary>Solange der Spieler noch nicht unterwegs ist, läuft die Uhr der anderen mit dem Kalender. Danach treibt seine Tour sie an.</summary>
+    /// <summary>Eine fremde Expedition auf der Karte ist zu Ende: Ihre Hochträger gibt es danach nicht mehr (P164).</summary>
+    internal void RaeumeExpedition(Leiten.Expedition x) => Entlasse(x);
+    /// <summary>Stellt eine fremde Expedition wieder zu den anderen, wenn die Seite die Gemeinschaft neu begonnen hat.</summary>
+    internal AndereTeams.Team StelleDazu(AndereTeams.Team t) { var x = Gemeinschaft!; return x.Nimm(new AndereTeams.Team { Nr = x.NaechsteNr, Art = t.Art, Expedition = t.Expedition, Karte = t.Karte, Linie = t.Linie, Ziel = t.Ziel, Route = t.Route, Will = t.Will, TageUebrig = t.TageUebrig }); }
     internal void AndereBis(DateOnly tag) { if (Gemeinschaft is { } x && x.Heute < tag && Bergtour is null or { Fertig: true } && Expedition is null) UntenBis(tag); }
 
     /// <summary>

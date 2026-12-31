@@ -65,7 +65,8 @@ public sealed partial class Planungsthema
 
     public void SchlagVor(int wer)
     {
-        if (!SelbstDran(wer) || !K.SpielerLebt || K.Fragen.Offen.Any(f => f.Art == "planung/tour")) return; var l = Vorschlaege(wer); if (l.Count == 0) { Merke(K.Heute.AddDays(30), "planung/vorschlag", wer); return; } var t = l.Select(v => TextRef.Von(v.Mit.Count > 0 ? "karriere_planung.vorschlag_mit" : "karriere_planung.vorschlag", ("tour", Routenname(v.Ziel, v.Route)), ("monat", T(Planungstexte.Monat(v.Ab.Month))), ("tage", v.Tage), ("kosten", v.Kosten), ("wer", string.Join(", ", v.Mit.Take(3).Select(m => K.Bestand[m].Name))), ("was", v.Art == Vorhabenart.Erkundung ? ". " + T(Planungstexte.Von(v.Art)) : "")));
+        // Im Staatskader schlägt niemand etwas vor, der Staat setzt an (P187)
+        if (!SelbstDran(wer) || !K.SpielerLebt || K.Expeditionen.StaatPlant(wer) || K.Fragen.Offen.Any(f => f.Art == "planung/tour")) return; var l = Vorschlaege(wer); if (l.Count == 0) { Merke(K.Heute.AddDays(30), "planung/vorschlag", wer); return; } var t = l.Select(v => TextRef.Von(v.Mit.Count > 0 ? "karriere_planung.vorschlag_mit" : "karriere_planung.vorschlag", ("tour", Routenname(v.Ziel, v.Route)), ("monat", T(Planungstexte.Monat(v.Ab.Month))), ("tage", v.Tage), ("kosten", v.Kosten), ("wer", string.Join(", ", v.Mit.Take(3).Select(m => K.Bestand[m].Name))), ("was", v.Art == Vorhabenart.Erkundung ? ". " + T(Planungstexte.Von(v.Art)) : "")));
         K.Fragen.Stelle("planung/tour", TextRef.Von(l[0].Art switch { Vorhabenart.Traum => "karriere_planung.frage_tour_traum", Vorhabenart.Projekt => "karriere_planung.frage_tour_gross", _ => "karriere_planung.frage_tour" }), t.Append(TextRef.Von("karriere_planung.selbst_planen")).Concat(K.Zeit.WohntBei(wer).Length > 0 ? new[] { TextRef.Von("karriere_planung.heimfahren", ("kosten", K.Zeit.Heimweg(wer).Kosten)) } : Array.Empty<TextRef>()).ToArray(), 0, l.Count, K.Heute.AddDays(14), 0, 0, string.Join('\n', l.Select(Schreibe)));
     }
 
@@ -73,7 +74,7 @@ public sealed partial class Planungsthema
 
     public Fahrt? Plane(int wer, Tourvorschlag t, bool ohneHeimreise = false)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || t.Ab < K.Heute || R.Finde(t.Ziel) is not { } b) return null; var r = K.Zeit.Reise(wer, t.Ziel, t.Ab); var bis = t.Ab.AddDays(r.TageHin + t.Tage + r.TageZurueck);
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || t.Ab < K.Heute || R.Finde(t.Ziel) is not { } b) return null; if (K.Expeditionen.StaatPlant(wer) && !K.Zeit.IstHausberg(wer, t.Ziel)) { if (SelbstDran(wer)) K.Halte(Anhaltegrund.Termin, 0, TextRef.Von("karriere_expeditionen.staat_plant")); return null; } var r = K.Zeit.Reise(wer, t.Ziel, t.Ab); var bis = t.Ab.AddDays(r.TageHin + t.Tage + r.TageZurueck);
         // Beim Fragen hört man die Antwort. Wer Nein sagt, fährt nicht mit
         var team = new List<int> { wer }; foreach (int x in t.Mit.Distinct()) { if (x == wer || !K.Bestand.Lebt(x)) continue; var m = WasSagtEr(x, wer, t.Ziel, t.Route, t.Ab, bis, Art(b), t.Mit.Count + 1, true); if (m.Ja) team.Add(x); Melde(m.Ja ? new Zugesagt(x, wer, t.Ziel) : new Abgesagt(x, wer, t.Ziel, m.Nein)); }
         var e = K.Fahrten.Plane(new Fahrtplan(Kennung, Art(b), t.Ziel, t.Route, wer, team, t.Ab, Math.Max(1, t.Tage)) { OhneHeimreise = ohneHeimreise }); if (e.Fahrt is not { } f) return null; Notiere(f, 0, t.Art); Beitraege(f); return f;

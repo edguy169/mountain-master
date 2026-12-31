@@ -11,7 +11,7 @@ public sealed partial class Planungsthema
     private void VerbindeZiele()
     {
         Auf<FerneTourVorbei>(m => _stil[m.Fahrt.Nr] = m.Stil); Auf<RekordGeschafft>(m => Bestzeit(m.Eintrag)); Auf<FahrtVorbei>(m => _stil.Remove(m.Fahrt.Nr));
-        Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); });
+        Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); if (K.Expeditionen.Organisator(m.Fahrt.Nr) is > 0 and var chef && !m.Fahrt.Leute.Contains(chef) && K.Bestand.Lebt(chef)) WarAmBerg(chef, m.Fahrt, m.Ergebnis); });
         Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); VergissOrte(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
         Auf<Gipfel>(m => { if (_alsErster.TryGetValue(m.Fahrt.Ziel, out var l)) foreach (int w in l.ToArray()) if (!m.Oben.Contains(w)) AndererWarSchneller(w, m.Fahrt.Ziel); });
         Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen")); Auf<RettungAmBerg>(m => { foreach (int w in m.Retter) if (K.Bestand.Lebt(w)) Sonst(w, "rettung"); });
@@ -68,10 +68,10 @@ public sealed partial class Planungsthema
         {
             k.Hoch = Math.Max(k.Hoch, (int)b.Hoehe); if (blick is not null) k.Stufe = Math.Max(k.Stufe, blick.Stufe + (winter ? 1 : 0)); if (winter) k.Kennt |= Erstmal.Winter; if (f.Leute.Count == 1) k.Kennt |= Erstmal.Allein; if (b.Hoehe >= 7500 && !e.Flaschen) k.Kennt |= Erstmal.OhneFlasche; if (blick is { Bigwall: true }) k.Kennt |= Erstmal.Bigwall;
         }
-        var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, f.Leiter == wer, winter, !e.Flaschen, e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr, e.Wertung?.Beste is { } w1 ? w1.Gipfel.All(g => g.Frei) : _stil.GetValueOrDefault(f.Nr)?.Frei, e.Wertung?.Beste is { } w2 ? w2.Rang == 6 : _stil.GetValueOrDefault(f.Nr) is { OhneSeil: true }); if (oben) _letzte[wer] = t; else _letzte.Remove(wer);
+        var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, K.Expeditionen.Organisator(f.Nr) is > 0 and var chef ? chef == wer : f.Leiter == wer, winter, !e.Flaschen, e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr, e.Wertung?.Beste is { } w1 ? w1.Gipfel.All(g => g.Frei) : _stil.GetValueOrDefault(f.Nr)?.Frei, e.Wertung?.Beste is { } w2 ? w2.Rang == 6 : _stil.GetValueOrDefault(f.Nr) is { OhneSeil: true }); if (oben) _letzte[wer] = t; else _letzte.Remove(wer);
         if (k.Traum is { } traum) { if (Zaehlt(wer, R.Ziel(traum.Nr).Suche, traum, t) is { } was) Geschafft(wer, k, traum, was, t.Tag, true); else if (!oben && WillDorthin(traum, f, k)) Gescheitert(wer, k, traum, w); }
         foreach (var z in k.Kleine.ToArray()) if (Zaehlt(wer, R.Ziel(z.Nr).Suche, z, t) is { } was) Geschafft(wer, k, z, was, t.Tag, false);
-        if (projekt) Sonst(wer, "projekt"); if (!oben && !b.Abenteuer && blick is not null && (SelbstDran(wer) || PasstZuIhm(wer, k, b, blick) > 0)) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
+        if (projekt) Sonst(wer, "projekt"); if (!f.Leute.Contains(wer)) return; if (!oben && !b.Abenteuer && blick is not null && (SelbstDran(wer) || PasstZuIhm(wer, k, b, blick) > 0)) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
     }
     private static bool Streiche(Dictionary<string, SortedSet<int>> l, string was, int wer) { if (l.TryGetValue(was, out var s) && s.Remove(wer) && s.Count == 0) l.Remove(was); return true; }
     private bool WillDorthin(Vorsatzstand t, Fahrt f, Denkstand k) => t.Berg == f.Ziel || k.Plaene.Any(p => p.Fahrt == f.Nr && p.Art == Vorhabenart.Traum) || _fahrten.TryGetValue(f.Nr, out var n) && n.Art == Vorhabenart.Traum && Kandidaten(R.Ziel(t.Nr)).Any(b => b.Id == f.Ziel);
@@ -170,7 +170,7 @@ public sealed partial class Planungsthema
     /// <summary>Kann er davon träumen? Es muss einen Berg geben, auf den er darf, und er muss es für möglich halten.</summary>
     private bool TraeumtDavon(int wer, Zielangabe z, UInt128 w, Denkstand k)
     {
-        var s = z.Suche; var p = K.Bestand[wer]; bool leiter = p.Art == Personenart.Organisator || p.Art == Personenart.Legende; if (z.Traum == 0 || z.Traum == 2 != leiter) return false; if (z.Gruppe.StartsWith("Abenteuer", StringComparison.Ordinal) != (K.Ruhm.Stand(wer) == Karrierestand.Halbrente && !leiter)) return false;
+        var s = z.Suche; var p = K.Bestand[wer]; bool leiter = p.Art is Personenart.Organisator or Personenart.Legende || K.Leute.Rolle(wer) == Leuterolle.Organisator, wirdLeiter = !leiter && z.Traum == 2 && K.Expeditionen.WirdGrosserLeiter(wer); if (z.Traum == 0 || z.Traum == 2 != (leiter || wirdLeiter)) return false; if (z.Nr == Vereinsziel && K.Expeditionen.Verein(wer).Length == 0) return false; if (!wirdLeiter && z.Gruppe.StartsWith("Abenteuer", StringComparison.Ordinal) != (K.Ruhm.Stand(wer) == Karrierestand.Halbrente && !leiter)) return false;
         if (z.Unmoeglich && !(s.Acht || s.Berge.Length > 0 ? Moeglich(wer, z) : R.Hat(w, "visionär"))) return false; if (!Nur(wer, s)) return false; if ((s.Wie & (Zielart.Winter | Zielart.ErsteImWinter)) != 0 && R.Hat(w, "nie winter") || (s.Wie & Zielart.Allein) != 0 && R.Hat(w, "nie allein") || (s.Wie & Zielart.OhneSeil) != 0 && R.Hat(w, "nie frei allein") || (z.ErsteMale & Erstmal.Bigwall) != 0 && R.Hat(w, "nie bigwall")) return false;
         if (s.Wie == Zielart.Egal && s.Berge.Length > 0 && s.Zahl == 1 && !s.Alle && s.Berge.All(k.Oben.Contains) && s.Wand.Length == 0) return false; return !s.AmBerg || Erreichbar(wer, z).Any();
     }
@@ -285,6 +285,22 @@ public sealed partial class Planungsthema
         if (K.Leute.Verfassung(wer) >= 40 && !(R.Hat(w, "leicht entmutigt") && t.Gescheitert > 0) && TraumGefahr(wer, k, t) <= Grenze(wer, w, Zielgewicht.Traum)) return; GibtAuf(wer, k);
     }
     public void FragtZuerst(int wer, int wen) { if (_kopf.TryGetValue(wer, out var k)) k.Zuerst = wen; }
+    public IReadOnlyList<int> Landsleute(string land) => _landsleute.Where(x => K.Regeln.LandDeutsch(x.Key) == land || land == "Sowjetunion" && x.Key != "CHINESE" && Startregeln.Staatskader(x.Key, 1970)).OrderBy(x => x.Key, StringComparer.Ordinal).SelectMany(x => x.Value).Where(K.Bestand.Lebt).ToArray();
+    public IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2)
+    {
+        if (R.Finde(ziel) is not { } b) return Array.Empty<int>(); var r = Route(ziel, route) ?? LeichtesteRoute(ziel); var l = new List<(double Gut, int Wer)>(); foreach (int w in leute)
+        {
+            if (!Klettert(w) || !K.Leute.KannKlettern(w) || K.Ruhm.Stand(w) == Karrierestand.Rente || !K.Fahrten.Frei(w, von, bis)) continue; var k = Kraefte(w); double luft = r is null ? 0 : Luft(k, r.Route), hoch = k.Hoehe - R.HoeheBraucht(b.Hoehe); if (luft < -fehltHoechstens || b.Hoehe >= 6000 && hoch < -1) continue; l.Add((Math.Min(luft, 2) + (b.Hoehe >= 6000 ? Math.Min(hoch, 3) : 0) + K.Leute.Koennen(w, Faehigkeit.Ausdauer) * .4, w));
+        }
+        return l.OrderByDescending(x => x.Gut).ThenBy(x => x.Wer).Select(x => x.Wer).ToArray();
+    }
+    public IReadOnlyList<string> Traumberge(int wer) => _kopf.GetValueOrDefault(wer)?.Traum is not { } t || R.Ziel(t.Nr) is not { Suche: { AmBerg: true, Abenteuer.Length: 0 } } z ? Array.Empty<string>() : t.Berg.Length > 0 ? new[] { t.Berg } : Erreichbar(wer, z).Where(b => !t.Geschafft.Any(g => g.Was == b.Id)).Take(20).Select(b => b.Id).ToArray();
+    public int SchwersteTour(int wer) => _kopf.GetValueOrDefault(wer)?.Stufe ?? 0;
+    public void Erreicht(int wer, string was) { if (K.Bestand.Lebt(wer)) Sonst(wer, was); }
+    public void NeuesLand(int wer, string vorher) { if (_landsleute.TryGetValue(vorher, out var l)) l.Remove(wer); Landsmann(wer); PlaneNeu(wer); }
+    /// <summary>Den Verein zum besten des Landes machen kann sich nur vornehmen, wer einen hat (P278).</summary>
+    private const int Vereinsziel = 165;
+
     public void GibTraumAuf(int wer) { if (K.Bestand.Lebt(wer) && _kopf.TryGetValue(wer, out var k)) GibtAuf(wer, k); }
     private void GibtAuf(int wer, Denkstand k)
     {

@@ -281,8 +281,8 @@ def recherche(K,roh=False):
         D['orte']=D.get('orte',[])+[dict(o) for o in K.get('orte_zusatz',[]) if o.get('ziel',D['ziel'])==D['ziel']]
         nr_=any(isinstance(q.get('lager'),(int,float)) and q['lager']>3 for q in D['orte'])
         for o in D['orte']:
-            if nr_ and isinstance(o.get('lager'),(int,float)) and re.search(r'\bLager %d\b'%o['lager'],o['name']):o['lager']=None      # hier steht die Nummer des Lagers statt der Güte des Platzes (K2, Broad Peak und neun weitere Karten)
-            elif isinstance(o.get('lager'),(int,float)) and o['lager']>3:o['lager']=None
+            if nr_ and isinstance(o.get('lager'),(int,float)) and (re.search(r'\bLager %d\b'%o['lager'],o['name']) or o['lager']==0 and 'asislager' in o['name']):o['lager']=None      # hier steht die Nummer des Lagers statt der Güte des Platzes (K2, Broad Peak und neun weitere Karten)
+            elif isinstance(o.get('lager'),(int,float)) and o['lager']>3:o['lager']=3 if o['art']=='huette' else None      # bei Hütten stand hier die Zahl der Betten
             if o.get('lager') is None and o['name'] in lw:o['lager']=lw[o['name']]      # wie gut man dort liegt (0 bis 3)
             if o['art']=='lager' and K.get('lager_ohne_wert'):      # ein bekanntes Lager ohne Angabe ist ein enger Platz, ein Biwak oder eine Schneehöhle ein Notbiwak
                 if isinstance(o.get('lager'),str):o['_unterkunft']=o['lager']

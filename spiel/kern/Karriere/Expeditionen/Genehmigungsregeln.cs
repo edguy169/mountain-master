@@ -34,7 +34,7 @@ internal sealed partial class Expeditionsregeln
         _preise = g.GetProperty("preise"); AntragJahre = I(g.GetProperty("zwei_wollen_denselben_platz"), "fruehestens_jahre_vorher"); UmbuchenAnteil = Z(d["absagen"].GetProperty("umbuchen"), "preis_anteil_der_gebuehr"); var u = g.GetProperty("umschreiben"); Umschreiben = (I(u, "ab_jahr"), I(u, "amt_tage"), I(u, "funk_tage"));
         var x = d["expeditionen"]; foreach (var z in x.GetProperty("gebiete_zu").EnumerateArray()) _zu.Add((z.TryGetProperty("gebiete", out var a) ? Nummern(a) : null, z.TryGetProperty("nicht_gebiete", out var n) ? Nummern(n) : null, z.TryGetProperty("berge", out var be) ? Namen(be) : null, z.TryGetProperty("ausser", out var au) ? Namen(au) : null, z.TryGetProperty("land", out var l) ? l.GetString()! : "", Oder(z, "ab", 0), Oder(z, "bis", 9999), z.GetProperty("wer").GetString()!));
         foreach (var s in x.GetProperty("nur_diese_seite").EnumerateObject()) if (s.Name != "annahme") _nurSeite[s.Name] = s.Value.GetString()!;
-        var o = x.GetProperty("ostblock"); (_ostblock, _ostblockBis) = (Namen(o.GetProperty("laender")), I(o, "bis")); EinladungAb = Z(x.GetProperty("einladung_ab_ansehen"), "ab"); _saisonTage = I(x.GetProperty("grundlage_saison"), "tage"); KriegOhneTraeger = Z(x.GetProperty("krieg_ohne_traeger"), "anteil"); LiesHeimlich(d["ohne_genehmigung"]); KleinBis = Z(g.GetProperty("kleine_berge"), "hoechstens_m");
+        var ddr = d["geld"].GetProperty("ddr"); (_ddr, _ddrBis) = (Namen(ddr.GetProperty("orte")), I(ddr, "bis")); var o = x.GetProperty("ostblock"); (_ostblock, _ostblockBis) = (Namen(o.GetProperty("laender")), I(o, "bis")); EinladungAb = Z(x.GetProperty("einladung_ab_ansehen"), "ab"); _saisonTage = I(x.GetProperty("grundlage_saison"), "tage"); KriegOhneTraeger = Z(x.GetProperty("krieg_ohne_traeger"), "anteil"); LiesHeimlich(d["ohne_genehmigung"]); KleinBis = Z(g.GetProperty("kleine_berge"), "hoechstens_m");
     }
 
     /// <summary>In dieser Jahreszeit stehen sie voraussichtlich oben.</summary>
@@ -42,6 +42,9 @@ internal sealed partial class Expeditionsregeln
     private static string Kennung(Reisezeit r) => r switch { Reisezeit.Fruehjahr => "fruehjahr", Reisezeit.Sommer => "sommer", Reisezeit.Herbst => "herbst", _ => "winter" };
     /// <summary>So hieß das Land damals.</summary>
     public static string Damals(string land, int jahr) => jahr < 1990 && Sowjetunion.Contains(land) ? "Sowjetunion" : land == "Kirgisistan" ? "Kirgistan" : land.EndsWith(" disputed", StringComparison.Ordinal) ? land[..^" disputed".Length] : land;
+    private HashSet<string> _ddr = null!; private int _ddrBis;
+    /// <summary>Aus welchem Land er kommt, so wie es damals hieß: Bis Ende 1989 gibt es die Sowjetunion, die Tschechoslowakei und die DDR.</summary>
+    public string Herkunft(Kletterer k, string deutsch, int jahr) => jahr <= _ddrBis && _ddr.Contains(k.Heimat) && deutsch == "Deutschland" ? "DDR" : jahr <= _ostblockBis && deutsch is "Tschechien" or "Slowakei" ? "Tschechoslowakei" : jahr <= _ostblockBis && deutsch == "Slowenien" ? "Jugoslawien" : Damals(deutsch, jahr);
     public bool Ostblock(string herkunft, int jahr) => jahr <= _ostblockBis && _ostblock.Contains(herkunft);
 
     /// <summary>Die leichteste Seite: Steht der Berg auf einer Grenze, geht man von dort, wo es am ehesten geht.</summary>

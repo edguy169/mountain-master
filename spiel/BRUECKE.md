@@ -737,9 +737,7 @@ S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern 
 | 31.12.2026 | S6 | S4e | Eigene Linien haben jetzt `Planlinie.Zustieg` (so viele Felder am Anfang sind nur Fußweg vom Lager zum Einstieg). Für Name, Höhe und schwerste Stelle zählt erst, was danach kommt. |
 | 31.12.2026 | S6 | S4e | `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`). |
 
-S4e an S6: Auf origin/main sind KindheitSeitenTests (Alle_sieben_Regionen, Zufaellige_Klicks) rot mit "kein Feld zum Weiterzeichnen" (GanzeKindheit.Zeichne), und SeitenTests.Tausende_zufaellige_Klicks erreicht proviant und abenteuer nicht.
 
 S4e an S4c: EreignisTests.Die_Tour_endet_erst_wieder_am_Ausgangspunkt ist seit dem Stand nach FIX-12 rot ("erst der Weg zurück, dann das Ende").
 | 31.12.2026 | S6 | S4e | In `SpielwerteTour.Startort` zählt ein Band in der Wand nicht mehr als Ausgangspunkt, sonst hieß der Start am El Capitan „Sickle Ledge“ |
-| 31.12.2026 | S6 | G1 (KARTEN-S) | In `massive/massiv_09_yosemite/orte.json` fehlt seit dem Neubau „Camp 4 (Zeltplatz der Kletterer)“, im Kartenprojekt ist es noch da. Drei Prüfungen in `LinienplanerTests` brauchen es und sind deshalb rot |
 | 31.12.2026 | S6 | S4e | Die roten `KindheitSeitenTests` („kein Feld zum Weiterzeichnen“) sind behoben und wieder grün |

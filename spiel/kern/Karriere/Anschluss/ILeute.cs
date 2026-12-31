@@ -148,6 +148,13 @@ public interface ILeute
     void FrauAbgelehnt(int leiter, int frau, IReadOnlyList<int> team) { }
     /// <summary>Ein Verein oder der Staat braucht einen neuen Organisator und findet niemanden (P161). Gibt seine Nummer.</summary>
     int NeuerOrganisator(string land, string stelle) => 0;
+    /// <summary>
+    /// Er hat jetzt diese Stelle: verein, staat, frei oder zusaetzlich, das heißt ohne Verein und ohne Nachfolger (P147, P276). Ein Kletterer wird damit Organisator (P277). War er einer der freien seines Landes, kommt für ihn ein neuer nach (P161).
+    /// </summary>
+    void GibStelle(int wer, string stelle) { }
+    /// <summary>Er fährt nicht mehr heim, wohnt ab heute in diesem Land und gehört dazu (P187). Gibt nein, wenn es dort keinen Wohnort gibt.</summary>
+    /// <param name="land">Kennung wie GERMAN.</param>
+    bool ZiehtInsLand(int wer, string land) => false;
     /// <summary>Er hat ein Kind, das an diesem Tag geboren ist. Mit 18 klettert es vielleicht selbst (P197). Für Kinder, die im Spiel geboren werden, reicht <see cref="KindGeboren"/>.</summary>
     /// <param name="anderer">Der andere Elternteil, wenn er auch in der Welt steht.</param>
     void MerkeKind(int elternteil, int nummer, DateOnly geboren, int anderer = 0) { }

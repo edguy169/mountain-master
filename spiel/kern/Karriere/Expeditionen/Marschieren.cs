@@ -30,7 +30,7 @@ namespace MountainMaster.Kern.Karriere.Expeditionen
         }
         internal void ZahltFamilien(Fahrt f, int m, int tote)
         {
-            if (m <= 0) return; if (_exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0) { if (K.Geld.GeberZahlt(x.Geber, f.Nr, m)) return; } var da = f.Leute.Where(w => K.Bestand.Lebt(w) && Abgemacht(f.Nr, w)?.Geld is not (Beitragsart.Eingeladen or Beitragsart.Pro)).ToArray(); if (da.Length == 0) da = f.Leute.Where(K.Bestand.Lebt).ToArray(); foreach (int w in da) K.Geld.Muss(w, (int)Math.Ceiling(m / (double)da.Length), Zahlgrund.Traeger); if (da.Contains(K.Spieler)) Sage(Text(tote == 1 ? "familie_eins" : "familien", ("tote", tote), ("m", (int)Math.Ceiling(m / (double)da.Length))), 0);
+            if (m <= 0) return; if (_exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0) { if (K.Geld.GeberGibt(x.Geber, m)) return; } var da = f.Leute.Where(w => K.Bestand.Lebt(w) && Abgemacht(f.Nr, w)?.Geld is not (Beitragsart.Eingeladen or Beitragsart.Pro)).ToArray(); if (da.Length == 0) da = f.Leute.Where(K.Bestand.Lebt).ToArray(); foreach (int w in da) K.Geld.Muss(w, (int)Math.Ceiling(m / (double)da.Length), Zahlgrund.Traeger); if (da.Contains(K.Spieler)) Sage(Text(tote == 1 ? "familie_eins" : "familien", ("tote", tote), ("m", (int)Math.Ceiling(m / (double)da.Length))), 0);
         }
 
         private void SchreibeMarsch(JsonObject teil) { }

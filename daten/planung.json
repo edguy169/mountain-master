@@ -172,7 +172,7 @@
   "162": {"hoehe_ab": 7000, "wie": ["leiter", "neu"]},
   "163": {"acht": true, "wie": ["leiter"], "zahl": 8, "zaehlt": "touren"},
   "164": {"acht": true, "wie": ["leiter", "erster_aus_dem_land"]},
-  "165": {"hoehe_ab": 6000, "wie": ["leiter"], "zahl": 5, "zaehlt": "touren"},
+  "165": {"verein": true},
   "166": {"abenteuer": ["ANTARCTICA_SOUTH", "SOUTH_POLE"]},
   "167": {"abenteuer": ["ANTARCTICA_CONTINENTAL", "CROSSING"]},
   "168": {"abenteuer": ["GREENLAND"]},

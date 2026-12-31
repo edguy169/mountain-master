@@ -213,7 +213,8 @@
   "e05a193": 4,
   "e05a253": 3,
   "Nameless Tower, Südwand": 7,
-  "Great Trango Tower, Nordwestwand": 5
+  "Great Trango Tower, Nordwestwand": 5,
+  "e01a244": 4
  },
  "grob_rand": [
   0.12,
@@ -1651,7 +1652,8 @@
   "e05a193": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
   "e05a253": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
   "Nameless Tower, Südwand": "Die Route „Spanische Route (Gallego-Route), Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Great Trango Tower, Nordwestwand": "Die Route „Nordwand (Nordnordwestflanke), Selters und Woolums 1984, übliche Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "Great Trango Tower, Nordwestwand": "Die Route „Nordwand (Nordnordwestflanke), Selters und Woolums 1984, übliche Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a244": "Nachtrag von Routen: Der leichteste Weg liegt ganz auf Feldern echter Routen (Südwand (Polnische Linie, mittlere Rippe), Kukuczka und Piotrowski 1986), seine schwerste Stelle ist 4."
  },
  "leichteste_frei_netz": {
   "e01a214": 4,

@@ -43,6 +43,8 @@ public sealed partial class Geldthema
     // ---- Fragen ------------------------------------------------------------------------------------------------------------------------
 
     public IReadOnlyList<Geldgeber> AlleGeber(int jahr) => R.Geber.Where(g => g.Gibt(jahr)).Select(g => new Geldgeber(g.Id, g.Geberart, g.Name, g.Land, g.Groesse == "groß" || g.Art == "staat", g.ZieleIm(jahr))).ToArray();
+    public int Jahresgeld(string kennung) => R.Geber.FirstOrDefault(g => g.Id == kennung) is { Art: "verein" or "staat" } g ? Jahresbudget(g) : 0;
+    public double Fuehrerlohn(int wer) => R.Tageslohn(Berufe.Bergfuehrer, Land(wer), K.Heute.Year, K.Ruhm.Lebenswerk(wer));
     public int Geberkasse(string kennung) => _geberkasse.GetValueOrDefault(kennung);
     private IReadOnlyList<Vertrag> VertraegeVon(int wer) => _vertragVon.TryGetValue(wer, out var l) ? l.Where(v => !v.Angebot).ToArray() : Array.Empty<Vertrag>();
     public IReadOnlyList<Vertragsangabe> Vertraege(int wer) => VertraegeVon(wer).Select(v => { var g = R.Gib(v.Geber); return new Vertragsangabe(v.Nr, v.Geber, g.Name, g.Geberart, v.Fixum, v.Beitrag, v.Rest, v.Von, v.Bis, Firmentage(g), v.Tage); }).ToArray();
@@ -374,7 +376,7 @@ public sealed partial class Geldthema
             foreach (var v in VertraegeVon(w))
             {
                 string id = "v" + v.Nr;
-                int da = Frei(v, f.Abreise.Year);
+                int da = (int)(Frei(v, f.Abreise.Year) * (w == f.Leiter ? K.Expeditionen.Zutrauen(w) : 1));      // nach schlechten Touren nur die Hälfte oder nichts (P278)
                 if (da <= 0 || k.Topf.Any(z => z.Geber == id)) continue;
                 t ??= Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false);
                 if (!ZaehltFuer(v, t.Value)) continue;
@@ -387,11 +389,18 @@ public sealed partial class Geldthema
     public bool GeberZahlt(string kennung, int fahrtNr, int betrag)
     {
         if (betrag < 0) throw new ArgumentOutOfRangeException(nameof(betrag));
-        if (!_kassen.TryGetValue(fahrtNr, out var k) || k.Bezahlt || !_geberkasse.TryGetValue(kennung, out int da) || da < betrag) return false;
+        if (K.Fahrten.Finde(fahrtNr) is null || Kasse(fahrtNr) is not { Bezahlt: false } k || !_geberkasse.TryGetValue(kennung, out int da) || da < betrag) return false;
         _geberkasse[kennung] = da - betrag;
         k.Topf.Add(new Zuschuss { Geber = kennung, Betrag = betrag, Rest = betrag });
         k.Antrag = "";      // dann fördert keine Stiftung mehr (P252)
         return true;
+    }
+
+    public bool GeberGibt(string kennung, int betrag) { if (betrag < 0 || !_geberkasse.TryGetValue(kennung, out int da) || da < betrag) return false; _geberkasse[kennung] = da - betrag; return true; }
+    public bool GibtDazu(int fahrtNr, int wer, int betrag)
+    {
+        if (betrag <= 0 || K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant } || Kasse(fahrtNr) is not { Bezahlt: false } k || !Zahle(wer, betrag, Zahlgrund.Reise)) return false;
+        k.Topf.Add(new Zuschuss { Geber = "person_" + wer.ToString(System.Globalization.CultureInfo.InvariantCulture), Betrag = betrag, Rest = betrag }); return true;
     }
 
     /// <summary>Was übrig bleibt, geht zurück. Ein Jahresbeitrag gilt bis zum Jahresende auch für die nächste Tour (P142).</summary>
@@ -402,6 +411,7 @@ public sealed partial class Geldthema
             if (z.Geber[0] == 'v' && int.TryParse(z.Geber.AsSpan(1), out int nr)) { if (_vertraege.TryGetValue(nr, out var v)) { if (f.Abreise.Year > K.Heute.Year) v.Vorgriff = Math.Max(0, v.Vorgriff - z.Rest); else if (f.Abreise.Year == K.Heute.Year) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Rest); } }
             else if (z.Geber[0] == 'm' && int.TryParse(z.Geber.AsSpan(1), out int m)) MedienZurueck(m, z, geplatzt is not null);
             else if (_geberkasse.ContainsKey(z.Geber)) _geberkasse[z.Geber] += z.Rest;
+            else if (z.Geber.StartsWith("person_", StringComparison.Ordinal)) { if (z.Rest > 0 && int.Parse(z.Geber.AsSpan(7), System.Globalization.CultureInfo.InvariantCulture) is var p && K.Bestand.Lebt(p)) Bekomme(p, z.Rest, Einnahme.Zurueck); }
             // ANNAHME: Kein guter Grund ist, wenn der Leiter absagt oder das Geld nicht reicht (P84)
             else if (z.Geber.StartsWith("stiftung", StringComparison.Ordinal) && geplatzt is Platzgrund.Abgesagt or Platzgrund.KeinGeld && _geld.Finde(f.Leiter) is { } g) g.AbgesagtAm = K.Heute;
         }

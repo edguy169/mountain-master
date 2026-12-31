@@ -85,12 +85,13 @@ public sealed class Hochtraegerregeln
     /// <summary>Würfelt einen Hochträger und nimmt ihn in die Kartei auf. Er kommt aus dem Land der Bergseite, Spitzenleute im Himalaya sind immer Sherpas aus Nepal (P165).</summary>
     /// <param name="region">Wie in <see cref="Hochtraegerstand.Region"/>.</param>
     /// <param name="land">Land der Bergseite wie auf der Karte, etwa Nepal.</param>
-    public Kletterer Wuerfle(Anlage anlage, Kartei kartei, Zufall r, Hochtraegerstufe stufe, string region, string land, int jahr)
+    /// <param name="feste">So viele Punkte hat er genau, 0 würfelt sie nach seiner Stufe.</param>
+    public Kletterer Wuerfle(Anlage anlage, Kartei kartei, Zufall r, Hochtraegerstufe stufe, string region, string land, int jahr, int feste = 0)
     {
         var s = _stufen[(int)stufe];
         bool sherpa = stufe == Hochtraegerstufe.Spitze && region == "Himalaya";
         string herkunft = sherpa ? "NEPALESE" : Herkunft.GetValueOrDefault(land) ?? throw new ArgumentException("Hier gibt es keine Hochträger: " + land, nameof(land));
-        int punkte = r.Choices(s.Punkte, s.PunkteGewicht)[0];
+        int punkte = feste > 0 ? feste : r.Choices(s.Punkte, s.PunkteGewicht)[0];
         var (profil, schwerpunkt) = Profile[r.Choices(s.Profile, s.ProfileGewicht)[0]];
         return NeuerKletterer.AlsHochtraeger(anlage, kartei, r, stufe, herkunft, sherpa, punkte, profil, schwerpunkt, s.Hoehe, s.Kraft, s.Ausdauer, jahr);
     }

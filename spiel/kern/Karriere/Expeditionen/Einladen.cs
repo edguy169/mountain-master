@@ -192,7 +192,7 @@ public sealed partial class Expeditionsthema
 
     private void NachDemBerg(Fahrt f, Expedition x, Bergergebnis e)
     {
-        if (e.Oben.Count > 0) _zuletzt[f.Ziel] = x.Plan.Art; if (e.Oben.Count == 0) return;
+        if (Firmenfahrt(f.Nr)) return; if (e.Oben.Count > 0 && f.Art == Fahrtart.Expedition) _zuletzt[f.Ziel] = x.Plan.Art; BilanzNachTour(f, x, e); if (e.Oben.Count == 0) return;
         foreach (var (w, a) in x.Abgemacht)
         {
             if (w == f.Leiter || a.Hoehe != Hoehengrenze.Gipfelteam || !K.Bestand.Lebt(w) || !K.Bestand.Lebt(f.Leiter)) continue; if (e.Oben.Contains(w)) { K.Beziehungen.HaeltWort(f.Leiter, w, true, f.Nr); continue; }

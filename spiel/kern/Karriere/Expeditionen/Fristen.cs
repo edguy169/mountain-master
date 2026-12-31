@@ -45,7 +45,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Das Material fliegt. Was das mehr kostet als das Schiff, legen alle zusammen, die selbst zahlen.</summary>
     private void Fliegt(Fahrt f, Expedition x)
     {
-        x.Marken["material"] = 2; double kg = Bedarfkg(x.Plan, Math.Max(f.Leute.Count, 1)) - (_lager.TryGetValue(f.Leiter, out var l) ? l.Where(g => g.Start == Startort(f.Ziel)).Sum(g => g.Kg) : 0); int mehr = (int)Math.Round(Math.Max(0, kg) * Math.Max(0, K.Zeit.Fracht(f.Leiter, f.Ziel, f.Abreise, false).JeKg - R.SchiffM)); if (mehr <= 0 || x.Geber.Length > 0 && K.Geld.GeberZahlt(x.Geber, f.Nr, mehr)) return;
+        x.Marken["material"] = 2; double kg = Bedarfkg(x.Plan, Math.Max(f.Leute.Count, 1)) - (_lager.TryGetValue(f.Leiter, out var l) ? l.Where(g => g.Start == Startort(f.Ziel)).Sum(g => g.Kg) : 0); int mehr = (int)Math.Round(Math.Max(0, kg) * Math.Max(0, K.Zeit.Fracht(f.Leiter, f.Ziel, f.Abreise, false).JeKg - R.SchiffM)); if (mehr <= 0 || x.Geber.Length > 0 && K.Geld.GeberGibt(x.Geber, mehr)) return;
         var zahlt = f.Leute.Where(w => x.Abgemacht.GetValueOrDefault(w)?.Geld is not (Beitragsart.Eingeladen or Beitragsart.Pro)).ToArray(); foreach (int w in zahlt) if (K.Bestand.Lebt(w)) K.Geld.Muss(w, (int)Math.Ceiling(mehr / (double)zahlt.Length), Zahlgrund.Reise);
     }
 

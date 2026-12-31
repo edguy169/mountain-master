@@ -38,7 +38,9 @@ public sealed partial class Planungsthema
         if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || K.Ruhm.Stand(wer) == Karrierestand.Rente || K.Bestand.Alter(wer) < 18) return;
         // Verletzt oder krank: auskurieren, danach wird neu geplant
         if (K.Leute.KrankBis(wer) is { } krank) { DenktNach(wer, Math.Clamp(Tag(krank) - HeuteNr + 1, 1, R.NeuNachdenken)); return; } if (K.Fahrten.Laufende(wer) is not null) return; if (K.Beziehungen.Babypause(wer) is { } pause && pause > K.Heute) { DenktNach(wer, Math.Clamp(Tag(pause) - HeuteNr, 1, R.NeuNachdenken)); return; }
-        var w = Wesen(wer); var kraft = Kraefte(wer); if (k.Traum is null && !k.Aufgegeben) NeuerTraum(wer, k); ErneuereKleine(wer, k, w); SucheLinien(wer, k, w, kraft); PlaneGrosses(wer, k, w); PlaneTouren(wer, k, w, kraft); PlaneWochenenden(wer, k);
+        var w = Wesen(wer); var kraft = Kraefte(wer); if (k.Traum is null && !k.Aufgegeben) NeuerTraum(wer, k); ErneuereKleine(wer, k, w); SucheLinien(wer, k, w, kraft);
+        // Im Staatskader setzt der Staat die großen Touren an, selbst geht man nur an die Hausberge (P83, P187)
+        if (K.Expeditionen.StaatPlant(wer)) { PlaneWochenenden(wer, k); return; } PlaneGrosses(wer, k, w); PlaneTouren(wer, k, w, kraft); PlaneWochenenden(wer, k);
     }
 
     // ---- Kalender, freie Zeit, Familie, Geld (P217, P218) --------------------------------------------------------------------------------------------
@@ -94,7 +96,7 @@ public sealed partial class Planungsthema
         {
             // Geplant wird vom Gipfel zurück: Der Gipfeltag muss in die gute Zeit fallen (P244)
             var ab = Datum(HeuteNr + d); var gipfel = ab.AddDays((int)(tage * (art == Fahrtart.Expedition ? .7 : .3))); if (x.Winter ? !Winter(b, gipfel) : !gut.Contains(gipfel.Month)) continue; if (Tag(ab) <= schreibt) { grund |= Fehlt.Zeit; continue; } versuche++; if (weg is null || wegJahr != ab.Year) (weg, wegJahr) = (K.Zeit.Reise(wer, b.Id, ab), ab.Year); var r = weg; var bis = ab.AddDays(r.TageHin + tage + r.TageZurueck);
-            if (!heimlich && !Darf(wer, b, ab)) { grund |= Fehlt.Genehmigung; d += 60; continue; } var g = heimlich ? new Genehmigungsauskunft(Genehmigungsstand.Unnoetig) : K.Expeditionen.Genehmigung(wer, b.Id, ab, leute); if (g.Stand is Genehmigungsstand.Vergeben or Genehmigungsstand.Gesperrt) { grund |= Fehlt.Genehmigung; d += 45; continue; } if (g.Stand == Genehmigungsstand.Noetig && ab.AddMonths(-g.VorlaufMonate) < K.Heute) { grund |= Fehlt.Genehmigung; d = Math.Max(d, Tag(K.Heute.AddMonths(g.VorlaufMonate)) - HeuteNr - 15); continue; } if (K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) { grund |= Fehlt.Sicherheit; d += 90; continue; }
+            if (!heimlich && !Darf(wer, b, ab) || !K.Expeditionen.PassKlappt(wer, wer, b.Id, ab)) { grund |= Fehlt.Genehmigung; d += 60; continue; } var g = heimlich ? new Genehmigungsauskunft(Genehmigungsstand.Unnoetig) : K.Expeditionen.Genehmigung(wer, b.Id, ab, leute); if (g.Stand is Genehmigungsstand.Vergeben or Genehmigungsstand.Gesperrt) { grund |= Fehlt.Genehmigung; d += 45; continue; } if (g.Stand == Genehmigungsstand.Noetig && ab.AddMonths(-g.VorlaufMonate) < K.Heute) { grund |= Fehlt.Genehmigung; d = Math.Max(d, Tag(K.Heute.AddMonths(g.VorlaufMonate)) - HeuteNr - 15); continue; } if (K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) { grund |= Fehlt.Sicherheit; d += 90; continue; }
             if (!Kalenderfrei(wer, k, ab, bis, ausser)) { grund |= Fehlt.Zeit; continue; } if (!DarfFehlen(wer, ab, bis.AddDays(-1), gewicht)) { grund |= Fehlt.Zeit; continue; } var m = Geld(wer, b.Id, art, leute, ab, tage, traum, ausser, weg, plan); if (m.Ja) { fehlt = Fehlt.Nichts; return (ab, m.Braucht); }
             // Fehlt nur das Geld, zählt der Termin nicht zu den acht, denn gespart wird bis zu drei Jahre (P217). Er springt gleich so weit nach vorn, wie er mindestens noch sparen muss
             grund |= Fehlt.Geld; double imMonat = K.Geld.Ueberschuss(wer) * R.SparenMal, soll = m.Braucht * (art == Fahrtart.Expedition ? R.MitHoffnungAb : R.GeldLuft); if (imMonat <= 0) continue; versuche--; d += Math.Max(0, (int)Math.Min(4000, (soll - m.Da) / imMonat * 30.4 / 2) - 15);
@@ -265,9 +267,9 @@ public sealed partial class Planungsthema
     private void Wochenende(int wer, Denkstand k, Planstand p)
     {
         void Naechstes() { if (++p.Verschoben >= R.WartetWochenenden) { k.Plaene.Remove(p); return; } p.Ab += 7; p.Vormerkung = Merke(K.Heute.AddDays(7), "planung/los", wer, p.Nr); } var w = Wesen(wer); var kraft = Kraefte(wer); var sa = K.Heute.AddDays(2); if (!Kalenderfrei(wer, k, sa, sa.AddDays(2), p.Nr)) { Naechstes(); return; }
-        Routenwahl? best = null; int klettertage = 0; double wert = 0; var sinn = Sieht(wer, k, w, kraft); foreach (var (ziel, tage) in Wochenendziele(wer))
+        Routenwahl? best = null; int klettertage = 0; double wert = 0; var sinn = Sieht(wer, k, w, kraft); bool kader = K.Expeditionen.StaatPlant(wer); foreach (var (ziel, tage) in Wochenendziele(wer))
         {
-            var b = R.Berg(ziel); if (!K.Zeit.GuteMonate(ziel).Contains(sa.Month) || !KenntBerg(wer, b, true) || !SiehtGutAus(wer, ziel, 4)) continue; foreach (var r in Machbar(k, ziel)) if (Tourtage(ziel, r.Route) <= tage && Bewerte(sinn, b, r, Zielgewicht.Normal, false, false, R.ProjektLuftAb) is { Schritte: <= 1 } x && x.Gefallen / (1 + Weit(wer, b) / 500) is var g && g > wert) (best, klettertage, wert) = (x, tage, g);
+            var b = R.Berg(ziel); if (kader && !K.Zeit.IstHausberg(wer, ziel) || !K.Expeditionen.PassKlappt(wer, wer, ziel, sa) || !K.Zeit.GuteMonate(ziel).Contains(sa.Month) || !KenntBerg(wer, b, true) || !SiehtGutAus(wer, ziel, 4)) continue; foreach (var r in Machbar(k, ziel)) if (Tourtage(ziel, r.Route) <= tage && Bewerte(sinn, b, r, Zielgewicht.Normal, false, false, R.ProjektLuftAb) is { Schritte: <= 1 } x && x.Gefallen / (1 + Weit(wer, b) / 500) is var g && g > wert) (best, klettertage, wert) = (x, tage, g);
         }
         // Für einen einzelnen Klettertag fährt man schon am Freitag los
         if (best is null) { Naechstes(); return; } var ab = klettertage == 2 ? sa : sa.AddDays(-1); if (!Geld(wer, best.Berg.Id, Fahrtart.Tour, R.TourLeute, ab, klettertage, false, p.Nr).Ja) { Naechstes(); return; } if (klettertage == 1 && !DarfFehlen(wer, ab, ab.AddDays(2), Zielgewicht.Normal)) { Naechstes(); return; } (p.Ziel, p.Route, p.Ab, p.Tage) = (best.Berg.Id, best.Route, Tag(ab), klettertage); if (!Trommle(wer, k, p)) { p.Ziel = p.Route = ""; p.Ab = Tag(sa); Naechstes(); }
@@ -279,7 +281,7 @@ public sealed partial class Planungsthema
     private void Losgehen(int wer, long nr)
     {
         if (!_kopf.TryGetValue(wer, out var k) || k.Plaene.FirstOrDefault(x => x.Nr == nr) is not { Fahrt: 0 } p) return; if (!K.Leute.KannKlettern(wer) || K.Fahrten.Laufende(wer) is { } f && f.Rueckkehr >= Datum(p.Ab)) { Spaeter(wer, k, p); return; } if (p.Art == Vorhabenart.Wochenende) { Wochenende(wer, k, p); return; }
-        var b = R.Berg(p.Ziel); var ab = Datum(p.Ab); var art = Art(b); if (ab < K.Heute || !K.Fahrten.Frei(wer, ab, ab.AddDays(p.Tage)) || !p.Heimlich && !Darf(wer, b, ab) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(Wesen(wer))) { Spaeter(wer, k, p); return; } var r = K.Zeit.Reise(wer, p.Ziel, ab);
+        var b = R.Berg(p.Ziel); var ab = Datum(p.Ab); var art = Art(b); if (ab < K.Heute || !K.Fahrten.Frei(wer, ab, ab.AddDays(p.Tage)) || !p.Heimlich && !Darf(wer, b, ab) || !K.Expeditionen.PassKlappt(wer, wer, b.Id, ab) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(Wesen(wer))) { Spaeter(wer, k, p); return; } var r = K.Zeit.Reise(wer, p.Ziel, ab);
         var plan = PlanFuer(wer, p); if (!Geld(wer, p.Ziel, art, plan?.Kletterer ?? Soll(b), ab, p.Tage, p.Art == Vorhabenart.Traum, p.Nr, null, plan).Ja || !DarfFehlen(wer, ab, ab.AddDays(r.TageHin + p.Tage + r.TageZurueck - 1), p.Gewicht) || !Trommle(wer, k, p)) Spaeter(wer, k, p);
     }
 
