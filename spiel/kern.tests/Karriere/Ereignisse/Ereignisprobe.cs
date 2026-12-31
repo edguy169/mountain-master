@@ -91,7 +91,7 @@ public static class Ereignisprobe
         if (_proben.Length == 0) return; string datei = Path.Combine(_proben, f.Text.Schluessel + ".txt"); try { using var neu = new FileStream(datei, FileMode.CreateNew); } catch (IOException) { return; }
         var aus = new List<string>(); string Danach(int wahl, int tage, bool zweimal) { var w = Kopie(k); if (zweimal) w = Kopie(w); w.Fragen.Beantworte(f.Nr, wahl); Ruhig(w, tage); return Weltprobe.Stand(w); }
         var gleich = Enumerable.Range(0, f.Antworten.Count).Select(i => Danach(i, 0, false)).ToArray(); if (gleich.Distinct().Count() < gleich.Length) gleich = Enumerable.Range(0, f.Antworten.Count).Select(i => Danach(i, 21, false)).ToArray();
-        for (int i = 0; i < gleich.Length; i++) for (int j = i + 1; j < gleich.Length; j++) if (gleich[i] == gleich[j]) aus.Add($"GLEICH {f.Antworten[i].Schluessel} und {f.Antworten[j].Schluessel}");
+        for (int i = 0; i < gleich.Length; i++) for (int j = i + 1; j < gleich.Length; j++) if (gleich[i] == gleich[j]) aus.Add($"GLEICH {f.Antworten[i].Schluessel} und {f.Antworten[j].Schluessel} ({f.Angabe}; {string.Join(", ", f.Antworten[i].Werte.Values)} | {string.Join(", ", f.Antworten[j].Werte.Values)})");
         if (Danach(f.Vorschlag, 8, false) != Danach(f.Vorschlag, 8, true)) aus.Add("LADEN geht anders weiter"); File.WriteAllText(datei, aus.Count == 0 ? "gut, " + f.Antworten.Count + " Antworten\n" : string.Join('\n', aus) + "\n"); if (aus.Count > 0) { _aus.WriteLine($"{k.Heute} {f.Text.Schluessel}: " + string.Join(", ", aus)); _aus.Flush(); }
     }
     /// <summary>Eine zweite Welt mit eigenem Kern, die von hier aus weitergeht.</summary>

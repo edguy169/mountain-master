@@ -54,7 +54,7 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | WM-EREIGNISSE | Alte Bekannte wiedertreffen | Jeden einmal, höchstens alle 30 Tage jemanden | So lassen |
 | 31.12.2026 | WM-EREIGNISSE | Beerdigung | Findet innerhalb von 14 Tagen statt | So lassen |
 | 31.12.2026 | WM-EREIGNISSE | Lawine, vor der niemand gewarnt hat | Keiner nimmt es ihm übel. Er sich selbst so sehr, wie wenn er gegen seine Art handelt | So lassen |
-| 31.12.2026 | WM-EREIGNISSE | Eine Lawine schwerer darstellen, als sie war | Wirkt halb so stark wie ein offenes Gespräch | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Einen Berg schwerer darstellen, als er ist | Kommt es heraus, wiegt es halb so schwer wie ein Berg, den man leichter geredet hat | So lassen |
 | 31.12.2026 | WM-EREIGNISSE | Beben, Haus zerstört | Nach einem starken Beben verlieren zwei von drei Trägern, die dort wohnen, ihr Haus | Mit S4c abstimmen |
 | 31.12.2026 | WM-EREIGNISSE | Nach dem Beben helfen | Selbst helfen dauert 14 Tage, Geld schicken kostet 600 M, so viel wie 30 Urlaubstage | So lassen |
 | 31.12.2026 | WM-EREIGNISSE | Nach dem Beben, was der Träger davon hält | Geld zählt wie ein gehaltenes Wort, helfen wie Hilfe am Berg, nichts tun wie etwas Verschwiegenes | So lassen |

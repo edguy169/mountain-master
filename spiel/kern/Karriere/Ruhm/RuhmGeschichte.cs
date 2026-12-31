@@ -76,7 +76,7 @@ public sealed partial class Ruhmthema
         var namen = new List<string> { t.HoleIn(true, "karriere_fern.route_nach_einem", ("name", Nach(K.Spieler))) };
         if (andere.Length > 0) { namen.Add(t.HoleIn(true, "karriere_fern.route_nach_zweien", ("eins", Nach(K.Spieler)), ("zwei", Nach(andere[0])))); namen.Add(t.HoleIn(true, "karriere_ruhm.route_freunde")); } else namen.Add(t.HoleIn(true, "karriere_ruhm.route_allein"));
         namen.Add(t.HoleIn(true, "karriere_ruhm.route_jahr", ("jahr", e.Tag.Year)));
-        K.Fragen.Stelle("ruhm/routenname", TextRef.Von("karriere_ruhm.frage_routenname", ("ziel", K.Regeln.Berge[e.Ziel].Name)), namen.Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).ToArray(), 0, 0, K.Heute.AddDays(30), angabe: e.Ziel + "|" + e.Route, grund: Anhaltegrund.Einladung);
+        K.Fragen.Stelle("ruhm/routenname", TextRef.Von("karriere_ruhm.frage_routenname", ("ziel", K.Regeln.Berge[e.Ziel].Name)), namen.Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).ToArray(), 0, 0, K.Heute.AddDays(30), angabe: e.Ziel + "\n" + e.Route, grund: Anhaltegrund.Einladung);
     }
 
     // ---- Verschwunden und wiedergefunden (P308) ----------------------------------------------------------------------------------------------------------
@@ -93,7 +93,7 @@ public sealed partial class Ruhmthema
     private void VerbindeGeschichte()
     {
         Auf<Gestorben>(m => { if (m.Art is Todesart.AmBerg or Todesart.Verschollen && K.Fahrten.Laufende(m.Wer) is not null) _totAmBerg[m.Wer] = (int)m.Art * 100 + (int)m.Ursache; });
-        K.Fragen.BeiAntwort("ruhm/routenname", (f, wahl) => { var a = f.Angabe.Split('|'); NenneRoute(a[0], a[1], f.Antworten[wahl].Werte["name"]); });
+        K.Fragen.BeiAntwort("ruhm/routenname", (f, wahl) => { var a = f.Angabe.Split('\n'); NenneRoute(a[0], a[^1], f.Antworten[wahl].Werte["name"]); });
         Auf<RekordGeschafft>(m => { if (m.Eintrag.Art == Chronikart.NeueRoute && K.SpielerLebt && m.Eintrag.Wer.Contains(K.Spieler)) FrageNachName(m.Eintrag); });
     }
 

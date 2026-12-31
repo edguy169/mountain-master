@@ -45,8 +45,8 @@ public static class ChronikTests
     public static void Der_Spieler_gibt_seiner_Route_einen_Namen()
     {
         var p = Ruhmprobe.Neu(spieler: true); var k = p.K; int ich = k.Spieler, freund = p.Leute(1)[0]; p.VorDemEnde = f => k.Verteiler.Melde(new RouteEroeffnet(f.Ziel, f.Route, "Irgendwer Route", f.Leute.ToArray(), k.Heute));
-        p.Tour(Ruhmprobe.Eiger, "neue_linie", new[] { ich, freund }, Ruhmprobe.Oben(neu: true)); var frage = k.Fragen.Offen.Single(f => f.Art == "ruhm/routenname"); Console.WriteLine("  " + k.Kern.Texte.Hole(frage.Text) + " " + string.Join(" / ", frage.Antworten.Select(k.Kern.Texte.Hole)));
-        Ist.Wahr(k.Fragen.Beantworte(frage.Nr, 1), "beantwortet"); string name = p.R.Routenname(Ruhmprobe.Eiger, "neue_linie"); Ist.Gleich(k.Kern.Texte.Hole(frage.Antworten[1]), name, "der gewählte Name gilt"); Ist.Wahr(p.R.NenneRoute(Ruhmprobe.Eiger, "neue_linie", " Morgenrot "), "ein eigener geht auch"); p.Lade(); Ist.Gleich("Morgenrot", p.R.Routenname(Ruhmprobe.Eiger, "neue_linie"), "auch nach dem Laden");
+        p.Tour(Ruhmprobe.Eiger, "NEU|Eiger|neue_linie_1", new[] { ich, freund }, Ruhmprobe.Oben(neu: true)); var frage = k.Fragen.Offen.Single(f => f.Art == "ruhm/routenname"); Console.WriteLine("  " + k.Kern.Texte.Hole(frage.Text) + " " + string.Join(" / ", frage.Antworten.Select(k.Kern.Texte.Hole)));
+        Ist.Wahr(k.Fragen.Beantworte(frage.Nr, 1), "beantwortet"); string name = p.R.Routenname(Ruhmprobe.Eiger, "NEU|Eiger|neue_linie_1"); Ist.Gleich(k.Kern.Texte.Hole(frage.Antworten[1]), name, "der gewählte Name gilt"); Ist.Wahr(p.R.NenneRoute(Ruhmprobe.Eiger, "NEU|Eiger|neue_linie_1", " Morgenrot "), "ein eigener geht auch"); p.Lade(); Ist.Gleich("Morgenrot", p.R.Routenname(Ruhmprobe.Eiger, "NEU|Eiger|neue_linie_1"), "auch nach dem Laden");
         Ist.Wahr(!p.R.NenneRoute(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, "Meine"), "eine fremde Route nicht");
     }
 

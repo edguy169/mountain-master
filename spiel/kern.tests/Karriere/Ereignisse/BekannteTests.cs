@@ -34,6 +34,8 @@ public static class BekannteTests
         var (k, ich, frau, mann) = FamilieFundeTests.Welt(); int fremd = k.Fremde(4).First(w => w != mann && w != frau); foreach (int w in new[] { ich, fremd }) for (int i = 0; i < 10; i++) k.Bestand[w].Kletterer.Koennen[i] = 7; k.Geld.Bekomme(ich, 9000, Einnahme.Sonstiges); k.Geld.Bekomme(fremd, 9000, Einnahme.Sonstiges); void Abend() => Innen.Tue(k, k.Beziehungen, "TrifftWieder", ich, fremd, Kennenlernort.Huette);
         k.Beziehungen.LerntKennen(ich, fremd, Kennenlernort.Huette); Abend(); Ist.Gleich("huette", k.Offen("beziehungen/wiedergetroffen")?.Text.Werte["wo"], "auf der Hütte"); k.Antworte("beziehungen/wiedergetroffen", "zusammen_los"); var f = Verabredet(k, ich, fremd); Ist.Wahr(f is not null || Steht(k, "kein_termin"), "ausgemacht oder kein Termin"); Ist.Gleich(f is not null, Steht(k, "tour_ausgemacht"), "steht da"); Ist.Wahr(f is not null, "sie gehen zusammen");
         for (int i = 0; i < 40; i++) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); } Abend(); Ist.Wahr(k.Offen("beziehungen/wiedergetroffen") is null, "je Person nur einmal");
+        // Auch wer nie mit ihm loszog, fragt kein zweites Mal
+        { var (k2, a, _, m) = FamilieFundeTests.Welt(); int b = k2.Fremde(4).First(w => w != m && k2.Leute.KannKlettern(w)); k2.Beziehungen.LerntKennen(a, b, Kennenlernort.Huette); Innen.Tue(k2, k2.Beziehungen, "TrifftWieder", a, b, Kennenlernort.Huette); k2.Antworte("beziehungen/wiedergetroffen", "ein_andermal"); Innen.Setze(k2.Beziehungen, "_wiederAb", 0); Innen.Tue(k2, k2.Beziehungen, "TrifftWieder", a, b, Kennenlernort.Huette); Ist.Wahr(k2.Offen("beziehungen/wiedergetroffen") is null, "derselbe fragt nur einmal"); }
     }
 
     [Pruefung]
