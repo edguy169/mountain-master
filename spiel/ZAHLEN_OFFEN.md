@@ -70,3 +70,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | WM-EXPEDITIONEN | Beben, wer abbricht | Im Schnitt zwei von drei. Vorsichtige Leiter immer, waghalsige eins von drei | So lassen |
 | 31.12.2026 | WM-EXPEDITIONEN | Beben, Vermisste | 5 % der Toten gelten erst als vermisst, der Auftrag nennt keine Zahl | Später wie bei Lawinen |
 | 31.12.2026 | WM-EXPEDITIONEN | Beben, vor Ort in ruhigen Lagern | Als Basislager unter Eis oder Lawinenhängen zählt jede Expedition auf einer Route mit Gefahr | So lassen |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Sauerstoff ohne Lager | Wie viele Flaschen jeder selbst trägt, wenn er ohne Lager geht | Zwei je Kopf, wie die Gipfelleute einer Expedition. Aufgesetzt am Gipfeltag |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Ab wann die Figur vor der Höhe warnt | Ohne Lager und Anpassung, beim Aussuchen der Tour | Ab 6.800 m, das ist die Höhe, bis zu der man sich oben noch erholt |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Üben am Seil | Wie ein Tag zählt und wie viel höchstens | Ein Knopfdruck ist ein Tag, höchstens 30. Die Punkte kommen aus der Tabelle im Konzept (P71). Das Seil hängt dafür von oben |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Wann sich der Weg nach unten lohnt | Sturmvorschau, nach der einer von oben absteigt | Sturm in der Vorhersage für übermorgen |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Worum es dir geht | Gipfel, Route, Beides und Egal | Gipfel, Route und Beides wirken gleich (wie ein großes Ziel), nur Egal wie ein normales. Ein Unterschied zwischen Gipfel und Route bräuchte eine eigene Regel |
