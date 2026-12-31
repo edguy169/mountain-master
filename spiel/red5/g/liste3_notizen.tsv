@@ -1,0 +1,280 @@
+12	W	sagt, es sei schon warm, keine Bedingung zu Wetter oder Kälte
+69	GR	wer hier abgeht, pendelt, first or last: braucht Seil und zweite Person
+80	G	above your heads: Mehrzahl ohne Bedingung zur Gruppe
+112	R	The rope stops: braucht Seil
+310	O	"in here" setzt Rinne oder Gefahrenzone voraus, keine Bedingung
+368	W	"The rain is over": bei klarem Wetter nasser Fels, Regen nicht verlangt
+370	T	"overnight": keine Bedingung zur Tageszeit
+383	T	"It was not there this morning" steht auch am Morgen zur Wahl
+443	W	"left a lot of snow behind": nach Sturm ohne Schnee möglich
+451	X	"You wake up": keine Bedingung, dass man gerade geschlafen hat
+452	X	"You put your head out": setzt Zelt oder Biwak voraus
+464	X	"Your axe is humming": Pickel nicht verlangt
+478	O	"in the wall": Wand nicht verlangt
+482	O	"on this glacier": Gletscher nicht verlangt
+497	K	"it is warm" beim Sonnenaufgang: keine Bedingung zu Wärme oder Höhe
+503	G	"everybody is proud": keine Bedingung zur Gruppe
+609	T	"The bridges were hard this morning": keine Bedingung, dass man morgens da war
+631	X	"You heave": setzt voraus, dass du gezogen hast
+637	X	"You pull with all you have": setzt voraus, dass du ziehst
+669	X	"where you left them": setzt eigene Seile voraus
+671	T	"rattling all afternoon": setzt voraus, dass du nachmittags da warst
+680	O	"the gully": Rinne nicht verlangt
+682	O	"the big rib": Rippe nicht verlangt
+697	G	"the chatter": setzt Gesellschaft voraus
+702	X	"Crampons, axe": Steigeisen und Pickel nicht verlangt
+718	T	"For the first time in hours": Dauer nicht verlangt
+721	G	"before anybody can suggest": keine Bedingung zur Gruppe
+734	W	"but it is wet": keine Bedingung zur Nässe
+736	Z	ok
+748	O	"The world is a long way down": keine Höhe verlangt (am Fuß oder im Tal möglich)
+756	Z	ok Höhe 5500
+758	Z	ok
+764	Z	ok
+773	X	"your stove": ok
+793	Z	ok
+806	Z	ok
+809	G	close together: keine Bedingung zur Gruppe
+813	Z	ok
+819	Z	ok
+853	X	"runs the rope": ok
+857	X	"the bag": Haulsack nur an Wand; prüfen am Ereignis
+874	O	"until the valley": ok
+934	Z	ok
+950	T	"all night": Tageszeit nicht verlangt
+956	O	"looks at the wall": Wand nicht verlangt
+972	G	ok
+974	Z	ok
+980	X	"when you put your hand in the pack": ok
+983	O	"in front of the rock": Fels nicht verlangt (Durst/Hitze auf Gletscher)
+989	Z	ok
+1014	O	"twenty steps of camp": Lager nicht verlangt
+1015	T	"it is dark": keine Bedingung Nacht
+1016	X	"cough yourself awake": setzt Schlaf voraus
+1024	T	"In the morning": keine Bedingung zur Tageszeit (zweit ok)
+1047	O	"has not seen a thing for an hour": Dauer nicht verlangt
+1144	O	"rings all the way down": ok
+1151	T	"You slept well and woke up": setzt Schlaf voraus
+1155	Z	ok
+1163	X	"You sleep next to {wen}": Nacht nicht verlangt
+1168	Z	ok
+1232	G	"tea for one too many": ok
+1236	X	"since {wen} died": ok Trauer
+1242	Z	ok
+1244	Z	ok
+1246	X	"two cups": ok
+1259	Z	ok
+1267	Z	"walked all this way": ok (Anmarsch), Prototyp: Start am Basislager
+1286	T	"next year": ok
+1291	Z	ok
+1295	Z	ok
+1316	Z	ok
+1318	Z	ok
+1377	Z	ok
+1426	X	"You go on up, {wen} goes down": Richtung nicht verlangt, aber Ereignis teilt_sich
+1428	Z	ok wetter
+1441	X	"cold tea": ok
+1445	T	"for days": Dauer der Tour nicht verlangt (Tagestour)
+1449	Z	ok
+1456	Z	ok
+1462	Z	"making fun of you": ok
+1482	Z	ok
+1489	X	"tea": ok
+1508	W	"it is still cold": ok Berg
+1511	X	"the stove is humming": ok
+1521	Z	ok
+1525	W	ok
+1528	H	Hütte voll ok
+1532	Z	ok
+1537	X	"The stove purrs": Kocher nicht verlangt
+1539	Z	ok
+1541	G	"You move close together. Nobody has washed": keine Bedingung zur Gruppe (Biwak allein)
+1553	Z	ok
+1559	G	"Somebody snores": keine Bedingung zur Gruppe
+1565	Z	ok
+1572	Z	ok
+1575	Z	ok
+1583	X	"the same as an hour ago": ok
+1585	Z	ok
+1597	T	"It is three in the afternoon": keine Bedingung zur Uhrzeit
+1602	T	"since breakfast": ok
+1603	W	"Outside it goes on howling": keine Bedingung zu Wind
+1621	G	"people under it": Mehrzahl ohne Bedingung
+1623	T	ok nacht
+1624	Z	ok
+1631	Z	ok
+1634	Z	ok
+1636	O	ok
+1639	Z	ok
+1661	X	"Even the chocolate": ok
+1666	T	"for days": Dauer nicht verlangt
+1673	O	"in front of the tent": Zelt nicht verlangt (Ruhetag auch in Hütte)
+1675	W	"hot tea, bare feet" ok klar
+1676	O	"patters on the roof": bei Schneefall / im Zelt ok
+1677	Z	ok
+1680	Z	ok
+1684	Z	ok
+1686	T	"the evening": Tageszeit nicht verlangt
+1692	T	"hope for the evening": ok
+1694	Z	ok
+1696	X	"The tea gets cold, nobody goes to bed": Tageszeit nicht verlangt
+1697	G	nobody says anything: keine Bedingung zur Gruppe
+1699	Z	ok
+1737	O	"around the fire, and there is not even a fire": ok
+1750	Z	ok
+1764	Z	"even the soup": ok
+1771	Z	ok
+1772	O	"back to your tent": Zelt nicht verlangt (Hütte, Abenteuer)
+1776	Z	ok
+1782	Z	ok
+1788	X	"The big pack is still here": ok
+1801	X	"kitchen tent": Zelt ok Expedition
+1804	X	"put the radio down": Funk nicht verlangt (freie Hand auch ohne Funk)
+1808	X	Funk: Ereignis über Funk ok
+1839	Z	ok
+1840	X	"down the valley": ok
+1868	Z	ok
+1873	Z	ok
+1888	Z	ok
+1897	Z	ok
+1904	X	"a tent here ... tent": Zelt als Treffpunkt nicht verlangt
+1909	Z	ok
+1923	Z	ok
+1924	G	"with them": ok
+1943	O	"let down on the rope": Seil nicht verlangt (Tragen)
+1946	O	"lowered on the rope": Seil nicht verlangt
+1949	G	"all together": Zahl der Träger nicht verlangt
+1952	Z	ok
+1955	Z	ok
+1968	T	"hearing it for hours": ok
+1977	Z	ok
+1983	T	"supper gone cold twice": Zeit nicht verlangt
+1984	Z	ok
+1985	G	ok viele
+1991	G	"Those who stayed": setzt Zurückgebliebene voraus
+1996	Z	ok
+2021	X	"the summer": ok
+2025	Z	ok
+2035	O	ok
+2037	O	"In the ashes": Feuer im Lager (Abenteuer)
+2038	Z	ok
+2042	X	"in front of the tent": Zelt nicht verlangt
+2043	Z	ok
+2061	X	"You had been on the way down": Abstieg nicht verlangt
+2062	Z	ok
+2063	Z	ok
+2084	T	"very high up": ursache oedem, Höhe ok
+2098	T	"on an ordinary day, pot on the fire": Feuer nicht verlangt
+2099	T	"this morning": keine Bedingung zur Tageszeit; "tent": Zelt nicht verlangt
+2103	Z	ok
+2112	G	"Somebody pats the rock": keine Bedingung zur Gruppe (allein)
+2117	G	"nobody knows what to do with their hands": Mehrzahl ohne Bedingung
+2119	Z	ok
+2126	G	"You hug each other": keine Bedingung zur Gruppe (allein am Gipfel)
+2130	G	"Give me your hand": ok gesprochen
+2132	Z	ok
+2139	Z	ok
+2149	G	"You add yourselves": Mehrzahl ohne Bedingung
+2171	Z	ok
+2172	T	"for an hour": ok
+2184	Z	ok
+2188	Z	ok
+2198	X	"a pack here that nobody will come to collect": setzt Toten/Fehlenden voraus, ok
+2201	X	"The ropes are coiled": Seil nicht verlangt (Tour ohne Seil)
+2207	Z	ok
+2210	Z	Orte: ok
+2225	Z	ok
+2243	Z	ok
+2251	X	"An easy walk, with too much on your back": ok
+2262	Z	ok
+2268	W	"Outside there is not a cloud": Wetter jetzt nicht verlangt
+2279	X	"not on the side that fell": ok
+2287	Z	ok
+2288	Z	ok
+2302	X	"The stool is empty": Posten allgemein
+2305	Z	ok
+2312	Z	ok
+2316	O	"where you slept": ok Abenteuerstart
+2320	X	"The runners hiss, the poles squeak": setzt Schlitten/Skier voraus (eis)
+2323	X	"The sled": Schlitten nicht verlangt
+2326	W	"wind behind you": Wind nicht verlangt, ruhiger Tag
+2329	X	"the tent": ok
+2331	X	next sled length: Schlitten nicht verlangt
+2334	X	ok
+2336	X	"The sled tips over": Schlitten nicht verlangt (packeis)
+2338	Z	ok
+2341	G	"You keep well apart and do not talk": keine Bedingung zur Gruppe
+2345	Z	ok
+2346	X	"bread, tea": ok
+2350	X	ok
+2365	X	"You hang the hammock": Hängematte nicht verlangt
+2375	Z	ok
+2380	G	ok gruppe
+2381	G	Nobody says anything about it: keine Bedingung zur Gruppe
+2383	X	"the load": ok
+2384	Z	ok
+2390	X	"the soup": ok
+2399	X	"You take the load off": ok
+2401	G	"you all say": setzt mindestens drei voraus, keine Bedingung
+2403	G	ok
+2417	Z	ok
+2418	X	"a flag": ok
+2421	Z	ok
+2425	Z	ok
+2433	X	"without the tent": ok
+2438	X	"cans": ok Abenteuer
+2442	Z	ok
+2446	Z	ok
+2450	T	"This morning you would have been glad": ok
+2458	O	"wall stands in the south": Richtung frei erfunden, ok
+2469	X	"your tea": ok
+2474	Z	ok
+2482	X	"the bundle": ok
+2496	Z	ok
+2501	G	"You share out a piece of chocolate": ok allein
+2504	X	"You pack up the tent for the last time": ok
+2509	G	ok
+2544	X	"the pole on the upstream side": Stange nicht verlangt
+2546	Z	ok
+2547	Z	ok
+2550	X	"the pole": Stange nicht verlangt
+2562	G	ok gruppe
+2569	X	"push the pole across": ok Eis
+2574	Z	ok nur packeis
+2582	X	"the load down on a line": ok
+2597	X	"the spikes": Spikes nicht verlangt
+2607	X	"tracks over yours from yesterday": ok
+2610	X	"the cloth ... the mud beside your head": Zelt/Nacht
+2619	X	"You fire into the air": Gewehr nicht verlangt
+2620	X	"the sled cover": Schlitten nicht verlangt
+2632	X	"your bed": ok
+2677	X	"The tent wall comes in": Zelt nicht verlangt, Tageszeit nicht
+2679	G	"{wer} was the last in the row": ok E
+2710	T	"You sleep tonight": Tageszeit nicht verlangt
+2714	T	"while you were asleep": Zeit nicht verlangt
+2731	T	"three nice men from yesterday evening": Vorgeschichte frei erfunden
+2755	Z	ok
+2757	Z	ok
+2766	G	"all of you": keine Bedingung zur Zahl
+2771	Z	ok
+2785	Z	ok
+2786	T	"since this morning ... tonight": ok
+2791	T	"by lamplight": keine Bedingung Nacht
+2796	Z	ok
+2804	G	ok
+2808	X	"stones lying in the grass": Gras nicht verlangt (Gebirge/Fels)
+2811	X	"blue lumps": ok
+2812	Z	ok
+2816	X	"matches": ok
+2825	T	"By noon": Tageszeit nicht verlangt
+2835	Z	ok
+2842	T	"all night ... In the morning": ok
+2849	X	"the better cooker": ok
+2852	T	"for days nobody is quarrelling": setzt Streit voraus
+2865	Z	ok
+2870	X	"the door shuts": setzt Fahrzeug/Hubschrauber voraus, smells of petrol
+2881	T	"By evening": Uhrzeit nicht verlangt
+2904	Z	ok
+2921	T	"wrong time of day": ok
+2938	X	"goes into the tent": Zelt nicht verlangt
+2954	X	"The helicopter": Hubschrauber, Epoche prüfen

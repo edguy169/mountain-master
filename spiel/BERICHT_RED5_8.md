@@ -2,7 +2,7 @@
 
 ## Für den Auftraggeber in einfachen Worten
 
-Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen) und Liste 2 (Meldungen) sind fertig, die Listen 3 bis 5 folgen.
+Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig, die Listen 4 und 5 folgen.
 
 Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Zahlen, die das Spiel selbst ausrechnet. Deutsch und Englisch zeigen dieselben Werte. Gefunden habe ich:
 
@@ -18,6 +18,11 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 10. Ein Satz zum Abladen der Last (Depot) wird nirgends ausgelöst.
 11. 122 fertige Texte ruft das Programm nie ab, zum Beispiel warum eine Arbeit im Lager heute nicht geht.
 12. Beim Packen kann man Tragtiere wählen, das hat keine Wirkung.
+13. Wer allein unterwegs ist, liest manchmal Sätze über Begleiter („ihr umarmt euch“, „jemand schnarcht“).
+14. Zu zweit kommt ein Satz, der „ihr alle“ sagt.
+15. „Du wachst auf“ kann mitten im Klettern kommen.
+16. Im Abenteuer ist vom Schlitten die Rede, obwohl alles getragen wird.
+17. Nach einem Überfall heißt es „die drei netten Männer von gestern Abend“, die man nie getroffen hat.
 
 **Eine Entscheidung für dich:** In der Einstellung Fuß bleiben Gewichte in Kilogramm. Im Konzept stehen dafür nur Fuß und Fahrenheit. Mein Vorschlag: so lassen und ins Konzept schreiben „Gewichte immer in Kilogramm“.
 
@@ -105,6 +110,36 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Ursache:** `SpielwertePacken.cs` 72 bis 88, die gewählte Zahl liest sonst niemand.
 - **Wo noch:** Der Anmarsch selbst ist gebaut und wird nur von Prüfungen gestartet. Das passt zum Konzept.
 
+### F13 · Art 29 · Schwere C · Allein unterwegs, der Satz spricht von anderen
+- **Erlebt:** Wer allein klettert, liest zum Beispiel „Du wartest am Haken, dicht gedrängt, wie an der Bushaltestelle“.
+- **Nachstellen:** `massen tour 72 73 aus.tsv` (Nose, allein, Szene 11, `berg.abseilen_12`). `massen passt 0 0 aus.tsv spiel/red5/g/liste3_passt.tsv` fragt das Programm selbst: alle Zeilen „passt“.
+- **Erwartet:** Der Satz kommt nur mit Begleitung. **Bekommen:** Er kommt auch allein.
+- **Ursache:** Die Fassung hat keine Bedingung zur Zahl der Leute (`spiel/texte/berg.en.json`, `abenteuer.en.json`).
+- **Wo noch:** `gelaende_neu_57` (Seilschwung, „first or last“), `neue_stelle_8` („over your heads“), `wird_hell_7` („everybody is proud“), `wird_steiler_4` („the chatter“), `platz_erreicht_8`, `biwak_11` („You move close together“), `nacht_7` („Somebody snores“), `gipfel_4`, `gipfel_13` („You hug each other“), `andere_waren_hier_3`, `abenteuer.tag_packeis_11`, `abenteuer.kurzer_tag_1`. Auf Deutsch `berg.pendel_1` („Über euch“) und `pendel_daneben_7` („an euch vorbei“, auch wenn man nur zu zweit ist).
+- **Vorschlag:** Diesen Fassungen die Bedingung „gruppe“ oder „allein“ geben, wie bei den anderen.
+
+### F14 · Art 29 · Schwere C · Zu zweit, aber „you all say“
+- **Nachstellen:** `massen passt ...` wie oben, Zeile `abenteuer.kurzer_tag_21` mit zwei Leuten.
+- **Erwartet:** erst ab drei. **Bekommen:** auch zu zweit. In den Läufen 4 mal.
+- **Wo noch:** Alle Sätze mit „all of you“ und „everybody“ gesucht. Sonst nur unklare Fälle (siehe Liste).
+
+### F15 · Art 29 · Schwere C · „Du wachst auf“ mitten im Klettern
+- **Nachstellen:** `massen tour 517 518 aus.tsv`, Szene 6, `berg.wetter_besser_8` um 9.54 Uhr, nach Stunden in der Wand.
+- **Erwartet:** nur nach einer Nacht. **Bekommen:** jeder helle Morgen.
+- **Wo noch:** `berg.wetter_kippt_2` sagt „heute Morgen war das noch nicht da“ und darf schon am Morgen kommen (mit `passt` geprüft).
+
+### F16 · Art 3 und 29 · Schwere C · Schlitten, obwohl alles getragen wird
+- **Erlebt:** Man wählt beim Proviant „tragen“ und liest trotzdem vom Schlitten.
+- **Nachstellen:** `G_GETRAGEN=1 massen abenteuer 0 60 aus.tsv`, Südpol, Tag 8: „The sled is a dog that does not want to come along.“
+- **Wo noch:** `abenteuer.tag_eis_3` und `_6`, `tag_packeis_1` und `_6`, `tier_15`. In 260 Läufen ohne Schlitten alle fünf gesehen.
+- **Ursache:** Es gibt keine Bedingung „mit Schlitten“, obwohl das Abenteuer das weiß (`Abenteuer/Abenteuer.cs` 43).
+- **Vorschlag:** Bedingung einführen oder die Sätze ohne Schlitten schreiben.
+
+### F17 · Art 21 und 29 · Schwere C · „Die drei netten Männer von gestern Abend“, die es nicht gab
+- **Nachstellen:** `massen abenteuer 0 400 aus.tsv`, Lauf 272, Tag 109, `abenteuer.ueberfall_8`.
+- **Erwartet:** nur, wenn man die drei am Vortag getroffen hat. **Bekommen:** in 24 von 24 Fällen gab es am Vortag keine solche Begegnung.
+- **Wo noch:** Keine zweite Rückbeziehung auf ein bestimmtes früheres Treffen gefunden.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 (Art 26):** Der blasse Punkt „zuletzt gesehen um …“ am Berg kann nie erscheinen. Die einzige Stelle, die andere Leute anlegt (`SpielwerteTour.cs` 167), gibt nie einen Zeitpunkt mit. Nur gelesen.
@@ -114,6 +149,7 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **V5:** 55 Texte mit Zahl kamen in keinem Probespiel vor (in `liste1_teil_b.tsv` markiert). Sie werden in Liste 2 und 3 weiter verfolgt.
 - **V6 (Art 10):** Die Vorratstage am Berg zählen den, der am meisten hat (`SpielwerteTour.cs` 112), die Expeditionsseite den Schnitt. In 6 Probespielen kein Unterschied gesehen.
 - **V7:** „Everything is packed. You could leave around 12 am.“ erscheint sehr oft, die Touren beginnen dann wirklich um Mitternacht. Kein Anzeigefehler, Ursache offen.
+- V12: 88 Sätze setzen etwas voraus, das ihre Bedingung nicht verlangt, ich habe sie aber nicht in der falschen Lage gesehen oder konnte es aus dem Lauf nicht ablesen. 33 setzen einen Gegenstand oder eine Vorgeschichte voraus (Zelt, Seil, Stange, Kocher, Hängematte, Gewehr), 22 eine Tageszeit oder Dauer, 17 einen Ort („in der Wand“, „in der Rinne“), 8 ein Wetter, 6 Begleitung, 2 Sonstiges. Alle mit Grund in `red5/g/liste3.tsv`.
 
 ## Liste 1: Anzeigen
 
@@ -135,6 +171,12 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Änderungen am Zustand:** Stand der Expedition, Haltegrund, Tagesarbeit und Grund des Tages haben je einen Text (Anzahl im Programm gleich Anzahl der Texte). Körpermeldungen: Expedition F7, sonst V9.
 - **Wichtige Geschehnisse, die stimmen:** In der Expedition wurde alles selbst Miterlebte zu Tod (9 von 9), Lagerverlust (1 von 1) und kaputtem Zelt (4 von 4) gesagt. Auf der Tour stehen Sturz, Tod und verlorene Ausrüstung im Tagebuch, auch wenn die Szene übersprungen wurde.
 - **Massenlauf:** ganze Spiele ohne Oberfläche, `red5/g/massen/`. Er braucht Mitschreibstellen, die `kopie.py` nur in eine Kopie setzt (Aufruf steht oben in der Datei). Gelaufen: rund 850 Touren, 200 Expeditionen, 3000 Abenteuer. Danach `liste2_ergebnis.py`.
+
+## Liste 3: Sätze
+
+Geprüft 3022 von 3022 (Berg 2311, Abenteuer 572, Szenentexte 139), jeden einzeln gelesen. Deutsche Sätze gibt es nur 36 (Pendel), auch die gelesen. Ergebnis je Satz in `red5/g/liste3.tsv`: stimmt, Fund (F13 bis F17) oder Verdacht mit Grund.
+
+„Stimmt“ heißt hier: Beim Lesen keine Voraussetzung gefunden, die die Bedingung offen lässt. Ob das Ereignis selbst immer zur richtigen Zeit ausgelöst wird, habe ich nicht für jeden Satz einzeln im Lauf geprüft. Gegenprobe für die verdächtigen Sätze: rund 4.300 Probespiele (`red5/g/liste3_belege.py`).
 
 ## Nebenbei
 

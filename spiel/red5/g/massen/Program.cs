@@ -18,7 +18,21 @@ using var w = new StreamWriter(args[3]);
 string Sauber(string s) => s.Replace('\t', ' ').Replace('\n', ' ');
 var gesehen = new HashSet<object>(ReferenceEqualityComparer.Instance);
 
-if (was == "tour")
+if (was == "passt")
+{
+    // Fragt das Programm selbst, ob eine Fassung in einer bestimmten Lage gewählt werden darf. Eingabe (args[4]): schluessel TAB person TAB leute TAB zeit
+    var t0 = Szenentouren.Alle[0];
+    using var k = Szenentouren.Kern(t0, 1, default, 1, 4);
+    foreach (var z in File.ReadAllLines(args[4]))
+    {
+        var p = z.Split('\t'); string kennung = p[0][..p[0].LastIndexOf('_')]; int n = int.Parse(p[2]);
+        var lage = new Berglage(Person: p[1] == "-" ? null : p[1], Allein: n == 1, Zeit: p[3] == "-" ? null : p[3], Gelaende: p.Length > 4 ? p[4] : null) { Zahl = n };
+        var texte = kennung.StartsWith("abenteuer.") ? k.Texte.Abenteuer : k.Texte.Berg;
+        bool ja = texte.Passende(kennung, lage).Any(f => f.Schluessel == p[0]);
+        w.WriteLine($"{p[0]}\t{p[1]}\tleute={n}\tzeit={p[3]}\t{(ja ? "passt" : "passt nicht")}\t{texte.Englisch(p[0])}");
+    }
+}
+else if (was == "tour")
 {
     for (int n = von; n < bis; n++)
     {
@@ -109,7 +123,7 @@ if (was == "abenteuer")
         {
             kern.Kartei.Leeren(); kern.VergissKoerper();
             var team = Enumerable.Range(0, leute).Select(i => kern.AbenteuerMitglied(kern.Kartei.Nimm(new Kletterer { Vorname = "ABCDEFGH"[i].ToString(), Nachname = "Probe", Geburtstag = new DateOnly(jahr - 30, 1, 1), Koennen = Enumerable.Repeat((byte)ko, 10).ToArray() }).Nummer, i == 0)).ToArray();
-            var t = kern.BeginneAbenteuer(a.Ziel, Abenteuerregeln.Los(a, jahr).AddDays(r.Next(300) - 100), team, saat: 1000 + n);
+            var t = kern.BeginneAbenteuer(a.Ziel, Abenteuerregeln.Los(a, jahr).AddDays(r.Next(300) - 100), team, saat: 1000 + n, schlitten: Environment.GetEnvironmentVariable("G_GETRAGEN") != "1");
             int ich = t.Gruppen[0].Leute[0].Nummer; var sagt = new Abenteuererzaehler(kern, t, ich); int tagNr = 0;
             while (!t.Fertig && tagNr < 400)
             {
