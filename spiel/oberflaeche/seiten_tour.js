@@ -235,7 +235,7 @@
     return rahmen(b, d.leiste, h('div', '.umschalter.schmal', { role: 'group' }, arten.map(function (k, i) {
       return h('button', '', { bei: s(b, 'spielweise', { nr: i }), an: i === d.spielweise, merk: 'spiel' + i }, t(k));
     })), h('main', '.amberg', null, [
-      h('section', '.ansicht', { id: 'ansicht' }, B.platz3d('berg', d.umplanen ? h('button', '.klein', { bei: s('berg', 'umplanen'), merk: 'umplanen' }, t('seite.alle_umplanen')) : h('span'))),
+      h('section', '.ansicht', { id: 'ansicht' }, B.platz3d('berg', d.umplanen || d.hinunter ? h('button', '.klein', { bei: s('berg', 'umplanen'), merk: 'umplanen' }, t(d.hinunter ? 'seite.berg_hinunter' : 'seite.alle_umplanen')) : h('span'))),
       h('div', '.szenenspalte', { id: 'szene ' + d.leiste.datum + d.leiste.uhr + d.titel }, [
         h('section', '.papier.szene', null, h('div', '.blatt', null, [
           d.notfall ? h('div', '.notfall', null, [B.zeichen('warn', 19, 2), t('seite.berg_notfall')]) : null,

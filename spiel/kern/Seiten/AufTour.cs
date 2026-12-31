@@ -116,7 +116,7 @@ public sealed class BergSeite : TourSeite
 {
     public BergSeite(Spielkern kern) : base(kern, Seitennamen.AmBerg, "Am Berg, links der Berg in 3D, rechts die Szene (P303)",
         new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"),
-        new Angabe("umplanen", Typ.Wahrheit, "ja, solange man den Weg noch ändern kann"),
+        new Angabe("umplanen", Typ.Wahrheit, "ja, solange man den Weg noch ändern kann"), new Angabe("hinunter", Typ.Wahrheit, "ja, wenn man oben steht und auch anders hinunter kann"),
         new Angabe("spielweise", Typ.Zahl, "0 alles spielen, 1 nur bei Gefahr fragen"),
         new Angabe("notfall", Typ.Wahrheit, "roter Streifen über der Szene"),
         new Angabe("titel", Typ.Text, "Überschrift der Szene"),
@@ -133,7 +133,7 @@ public sealed class BergSeite : TourSeite
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
         Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
         Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
-        Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (W.KannWechseln) return W.RouteSuchen(); if (!W.KannUmplanen) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
+        Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (W.KannAbstieg) return W.AbstiegFragen(); if (W.KannWechseln) return W.RouteSuchen(); if (!W.KannUmplanen) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
         Auswahl("ganze_tour", "Whole trip (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
     }
     protected override JsonObject Werte() => W.AmBerg();

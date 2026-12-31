@@ -8,6 +8,12 @@ namespace MountainMaster.Kern.Entscheiden
     public sealed partial class Bergtour
     {
         /// <summary>Ab jetzt gilt der neue Weg. Dieselben Schritte wie bei einem Umweg, nur dass ihn der Spieler gezogen hat. Eine offene Frage fällt weg, denn sie galt dem alten Weg.</summary>
+        /// <summary>Oben am Gipfel nehmen sie doch einen anderen Weg hinunter.</summary>
+        internal void WaehleAbstieg(Berggruppe g, Weg ab)
+        {
+            if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }); g.Ab = g.Weg = ab; g.Stelle = 0; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);
+            g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel;
+        }
         internal void PlaneUm(Berggruppe g, Weg auf, Weg ab, int stelle)
         {
             if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }); (g.Auf, g.Stelle, g.Ab) = (auf, stelle, ab); g.Weg = g.Auf; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);

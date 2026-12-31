@@ -39,11 +39,13 @@ public sealed partial class Spielwerte
     /// <summary>Den eigenen Auftrag selbst gehen, Szene für Szene. Der Tag der anderen wird danach gerechnet.</summary>
     private string GeheEtappe()
     {
-        var a = Auftraege(); if (_kern.BeginneEtappe(a) is not { } tour) { EinTag(); return NachTag(); } var g = tour.Gruppen[0]; tour.Spielweise = _t.Weise ?? _kern.Voreinstellung(g.Leute.First(l => l.Nummer == _t.Ich), g.Auf, g.Ab, g.Beginn); _t.Heute = a.Select(x => HandAuftrag.Aus(x)).ToList(); _t.Unterwegs = true; _t.Gruende.Clear(); _kern.BeginneSzenen(_t.Ich); return Weiter();
+        var a = Auftraege(); // Wer vor dem Start eine andere Seite hinunter gewählt hat, geht am Gipfeltag dort hinunter. Über den eigenen Weg bleibt es bei den Lagern
+        Bewegung.Weg Hinunter(Bewegung.Weg auf, Bewegung.Weg ab) => _z.Abstieg.Length > 0 && _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg) is var w && AndereSeite(w, Ex!.Lager[0].Feld) ? w : ab;
+        if (_kern.BeginneEtappe(a, Hinunter) is not { } tour) { EinTag(); return NachTag(); } var g = tour.Gruppen[0]; tour.Spielweise = _t.Weise ?? _kern.Voreinstellung(g.Leute.First(l => l.Nummer == _t.Ich), g.Auf, g.Ab, g.Beginn); _t.Heute = a.Select(x => HandAuftrag.Aus(x)).ToList(); _t.Unterwegs = true; _t.Gruende.Clear(); _kern.BeginneSzenen(_t.Ich); return Weiter();
     }
     private string NachEtappe()
     {
-        _t.Tagebuch.AddRange(Szenentagebuch()); _t.Unterwegs = false; var a = _t.Heute.Select(h => h.Auftrag).ToArray(); _t.Heute.Clear(); Rechne(a); return NachTag();
+        _t.Tagebuch.AddRange(Szenentagebuch()); bool drueben = Drueben; _t.Unterwegs = false; var a = _t.Heute.Select(h => h.Auftrag).ToArray(); _t.Heute.Clear(); Rechne(a); return drueben ? Beende() : NachTag();
     }
     /// <summary>Ein Tag ohne den Spieler am Berg. Sein Auftrag wird dann grob gerechnet wie bei allen anderen. Gibt, warum man anhalten sollte.</summary>
     private IReadOnlyList<Haltegrund> EinTag() { Rechne(Auftraege()); return _t.Gruende; }
@@ -379,6 +381,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage == AbstiegFrage) return Bau(T("seite.abstieg_frage"), Abstiege().Select(a => Abstiegssatz(a.Name, a.Ab, a.Drueben)).Append(Abstiegssatz(T("seite.abstieg_bleibt"), Gruppe!.Ab, Abgeschnitten(Gruppe.Ab, _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt), true)));
         if (_t.Frage == NaechstesZiel) return Bau(T("seite.zurueck_anderer_berg"), AndereBerge().Select(b => Bergname(b)).Append(T("allgemein.zurueck")));
         if (_t.Frage is AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe) return Bau(T(_t.Frage == AbenteuerUmkehren ? "seite.abenteuer_frage_umkehren" : _t.Frage == AbenteuerAllein ? "seite.abenteuer_frage_allein" : "seite.abenteuer_frage_hilfe"), new[] { T(_t.Frage == AbenteuerUmkehren ? "entscheiden.was_umkehren" : _t.Frage == AbenteuerAllein ? "entscheiden.was_allein" : "seite.abenteuer_tat_hilfe"), T("seite.abenteuer_frage_nein") });
         if (_t.Frage == HeimFrage) return Bau(T("seite.heim_frage"), new[] { T("seite.heim_ja"), T("seite.heim_nein") });
@@ -396,6 +399,7 @@ public sealed partial class Spielwerte
             case KeineLagerHier: if (nr != 0) return Seitennamen.Packliste; if (Ex is { } laeuft && !NichtsAmBerg(laeuft)) return PackenAbbrechen(); SetzeStil(Expeditionsart.Alpinstil); Packe(); return FertigGepackt();
             case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
+            case AbstiegFrage: return AbstiegNehmen(nr);
             case NaechstesZiel: return nr >= 0 && AndereBerge().ElementAtOrDefault(nr) is { } neu ? AndererBerg(neu) : Seitennamen.Expedition;
             case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
             case HeimFrage: if (nr != 0 || Ex is not { } h) return Seitennamen.Expedition; h.GehHeim(_t.Ich); return NachTag();

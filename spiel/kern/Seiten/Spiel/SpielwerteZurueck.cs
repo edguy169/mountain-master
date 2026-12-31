@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Eine Tour ohne Lager ist zu Ende. Sind sie heil unten, fragt das Spiel, was noch kommt, sonst ist Schluss.</summary>
     private string ZurueckOderSchluss()
     {
-        if (!DarfBleiben || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0) return Beende();
+        if (!DarfBleiben || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
         StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
         var vorher = _kern.Bergtour!.Verlauf.Unten(ende); _t.Unterwegs = false; (_t.TageGewartet, _t.TageErkundet) = vorher;
         foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) Streiche(n);
@@ -69,6 +69,51 @@ public sealed partial class Spielwerte
         if (!_t.NeuesZiel) return; _t.NeuesZiel = false; _z.Berg = _t.BergVorher; _z.Route = _t.RouteVorher; _z.Linien.Gewaehlt = _t.LinieVorher;
         if (!_z.Teams[0].Leute.SequenceEqual(_t.TeamVorher)) { _z.Teams[0].Leute.Clear(); _z.Teams[0].Leute.AddRange(_t.TeamVorher); Packe(); }
     }
+
+    // ---- Am Gipfel den Weg hinunter ändern (SPIELTEST-2, Punkt 7 und Merkliste 8) ---------------------------------------------------------------------------------
+
+    private const string AbstiegFrage = "abstieg_wahl";
+    private static IEnumerable<int> Wegfelder(Bewegung.Weg w) => w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld);
+    /// <summary>Endet die Route so weit weg vom Basislager, dass es eine andere Seite ist?</summary>
+    private bool AndereSeite(Bewegung.Weg ab, int heim) => Umzugstage(ab.Stellen[^1].FeldBis, heim) > 0;
+    /// <summary>Kommen sie von dort auch zu Fuß nicht mehr zurück?</summary>
+    private bool Abgeschnitten(Bewegung.Weg ab, int heim) => AndereSeite(ab, heim) && Bewegung.Fussweg.Suche(_kern.Gelaende!, ab.Stellen[^1].FeldBis, heim) is null;
+    /// <summary>Die anderen Wege hinunter, solange sie oben stehen. In der Expedition führt der eigene Weg über die Lager, zur Wahl steht dann nur eine andere Seite.</summary>
+    private List<(string Name, Bewegung.Weg Ab, bool Drueben)> Abstiege()
+    {
+        var aus = new List<(string, Bewegung.Weg, bool)>();
+        if (!_t.Laeuft || !_t.Unterwegs || _t.Erkundet || Lehre is not null || Kind is not null || Gruppe is not { Abwaerts: true, Stelle: 0, WarOben: true, Stand: Gruppenstand.Unterwegs } g) return aus;
+        if (_t.Expedition && (Ex is not { } x || x.Leiter != _t.Ich && g.Fuehrer?.Nummer != _t.Ich) || _t.Expedition && !g.Gipfeltag) return aus;
+        int heim = _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt; var schon = new List<List<int>> { Wegfelder(g.Ab).ToList() };
+        // Zur Wahl stehen nur Wege, die man wirklich hinunter nimmt: der eigene und die üblichen Abstiege, nicht jede Linie durch die Wand
+        var eigen = g.Auf.Hinunter(); if (!_t.Expedition && schon.All(s => !s.SequenceEqual(Wegfelder(eigen)))) { schon.Add(Wegfelder(eigen).ToList()); aus.Add((T("seite.abstieg_eigen"), eigen, false)); }
+        foreach (var r in Reiseziele.Bekannte(Berg, _z.Jahr).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true }))
+        {
+            var w = _kern.GewaehlterAbstieg(g.Auf, g.Ab, r.Id); if (ReferenceEquals(w, g.Ab)) continue; bool drueben = Abgeschnitten(w, heim); var felder = Wegfelder(w).ToList();
+            if (_t.Expedition && !AndereSeite(w, heim) || schon.Any(s => s.SequenceEqual(felder))) continue; schon.Add(felder); aus.Add((Routenname(r.Id)!, w, drueben));
+        }
+        return aus.OrderBy(a => a.Item3).ThenBy(a => a.Item2.LaengeM).ToList();
+    }
+    /// <summary>Was man wissen muss, um zu wählen, in einem Satz: wie lange es dauert, was abzuseilen ist, wie schwer es wird und wo man unten ankommt.</summary>
+    private string Abstiegssatz(string name, Bewegung.Weg w, bool drueben, bool plan = false)
+    {
+        var g = Gruppe!; int stunden = Math.Max(1, (int)Math.Round(_kern.Vorausschau.Strecke(g.Lebende.ToList(), w, g.Jetzt, true).Stunden));
+        var teile = new List<string> { name, T(stunden == 1 ? "seite.spiel_etwa_stunde" : "seite.spiel_etwa_stunden", ("zahl", stunden)) };
+        double seil = w.Stellen.Where(s => s.Abseilen).Sum(s => s.LaengeM); int wert = w.Stellen.Where(s => s.Klettern && !s.Abseilen).Select(s => s.Wert).DefaultIfEmpty(0).Max();
+        if (seil >= 1) teile.Add(T("seite.abstieg_seil", ("meter", Fmt.Meter(Math.Max(10, Math.Round(seil / 10) * 10))))); teile.Add(wert > 0 ? T("seite.abstieg_wert", ("wert", wert)) : T(seil >= 1 ? "seite.abstieg_sonst_fuss" : "seite.abstieg_fuss"));
+        teile.Add(T(drueben ? "seite.abstieg_drueben" : !_t.Expedition ? "seite.abstieg_zurueck" : plan ? "seite.abstieg_lager" : "seite.abstieg_basis")); return string.Join(", ", teile);
+    }
+    public bool KannAbstieg => Abstiege().Count > 0;
+    public string AbstiegFragen() => Frage(AbstiegFrage);
+    private string AbstiegNehmen(int nr)
+    {
+        if (Abstiege() is var l && (nr < 0 || nr >= l.Count) || Gruppe is not { } g) return TourSeite; _kern.Bergtour!.WaehleAbstieg(g, l[nr].Ab); _kern.Szenen?.Umgeplant(); return Weiter();
+    }
+    /// <summary>Sie sind auf der anderen Seite heruntergekommen und kommen zu Fuß nicht zurück. Dort ist die Tour zu Ende.</summary>
+    private bool Drueben => Gruppe is { Stand: Gruppenstand.Unten, Daheim: < 0, WarOben: true } g && (_t.Expedition ? g.Gipfeltag && Abgeschnitten(g.Ab, Ex!.Lager[0].Feld) : AndereSeite(g.Ab, _kern.Bergtour!.Verlauf.Ausgangspunkt));
+
+    /// <summary>Vor dem Start stehen dieselben Wege hinunter zur Wahl wie oben: die üblichen, nicht jede Route am Berg.</summary>
+    private IReadOnlyList<Route> Abstiegsrouten(Reiseberg b) => Routen(b).Where(r => r.LeichtesterWeg).ToList();
 
     /// <summary>Wie viele Tage man zum nächsten Ausgangspunkt geht. Im Anmarsch nach Konzept P74 sind es rund 6 km Luftlinie am Tag.</summary>
     private int Umzugstage(int von, int nach) { var g = _kern.Gelaende!; double x = (double)g.X[von] - g.X[nach], y = (double)g.Y[von] - g.Y[nach]; double km = Math.Sqrt(x * x + y * y) / 1000; return km < .5 ? 0 : Math.Max(1, (int)Math.Ceiling(km / 6)); }
