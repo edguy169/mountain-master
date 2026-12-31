@@ -31,7 +31,7 @@ internal sealed class Ferngegend
 
     private Spielkern Neu(Spielkern haupt, Etappenblatt b, int jahr, long saat)
     {
-        var k = haupt.FuerBlatt(b, jahr, saat); k.Welt!.InDerKarriere = true; Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); return k;
+        var k = haupt.FuerBlatt(b, jahr, saat); k.Welt!.InDerKarriere = true; Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); k.Vorausschau.Staende.UnionWith(Zustand.Staende.Select(b.ImBlatt).Where(f => f >= 0)); return k;
     }
     internal static void Setze(Spielkern k, Etappenblatt b, JsonObject? haken, JsonObject? seile, IEnumerable<(int Feld, int Minute)> spur)
     {
@@ -43,7 +43,7 @@ internal sealed class Ferngegend
     public void Sichere()
     {
         if (_kern is not { } k || _blatt is not { } b) return; int Um(int f) => b.AufKarte[f]; var st = k.Unterwegs.Rechnung.Stecken!; st.VergissEigene(); var h = st.Speichern(); Zustand.Haken = h["linien"]!.AsObject().Count == 0 ? null : Bergzustand.HakenUm(h, Um);
-        Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeileUm(k.Unterwegs.Fixseile.Speichern(), Um); Zustand.Spur = k.Welt!.Spuren.Abzug().Select(s => (Um(s.Feld), s.Minute)).ToArray();
+        Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeileUm(k.Unterwegs.Fixseile.Speichern(), Um); Zustand.Spur = k.Welt!.Spuren.Abzug().Select(s => (Um(s.Feld), s.Minute)).ToArray(); Zustand.Staende = k.Vorausschau.Staende.Select(Um).Order().ToArray();
     }
     /// <summary>Lawinen und Eis reißen Fixseile weg, Steine einzelne Stücke, mit denselben festen Würfen wie auf der Karte des Spielers (FIX-9). Die Lager holt dieselbe Rechnung nach, sobald jemand die Karte betritt, bis dahin sieht sie niemand.</summary>
     /// <remarks>Es wird immer hier nachgeholt und gemerkt, bevor jemand einen eigenen Kern für die Gegend bekommt. So wird kein Tag zweimal gerechnet (Anfrage 68).</remarks>

@@ -43,7 +43,7 @@ public static class BebenTests
     }
 
     /// <summary>45 Leute in einem Lager unter einem Eisabbruch, mittleres Beben: Es kommt selten, trifft dann aber fast alle.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Ein_ganzes_Lager_unter_dem_Eis()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; int feld = BewegungHilfe.Feld(g, f => g.Serac[f] > 0 && g.Steil[f] < 25 && g.LawinenRichtung[f] == 0 && g.LawinenHang[f] == 0 && g.Stein[f] == 0); var leute = LawinenflaecheTests.Leute(u, 45); var w = new Zufall("lager"); int kam = 0; double verletzt = 0;
@@ -56,7 +56,7 @@ public static class BebenTests
     }
 
     /// <summary>Ein Basislager neben den Bahnen: Ohne Beben kommt dort nie eine Lawine an, bei einem mittleren auch nicht. Bei einem starken laufen sie weiter aus, dann reicht es manchmal.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Stark_reicht_es_bis_in_sonst_sichere_Lager()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; var bahn = Enumerable.Range(0, g.N).Where(f => g.LawinenRichtung[f] != 0).ToArray();
@@ -67,7 +67,7 @@ public static class BebenTests
     }
 
     /// <summary>Wer zuerst fragt, ist egal, und nach dem Laden ist es dasselbe Beben, auch mitten darin.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Fuer_alle_dasselbe_auch_nach_dem_Laden()
     {
         string Text(Unterwegs u, Beben b) { var s = u.Bebt(b); var g = u.Rechnung.G; return s.Eisabbrueche + "|" + string.Join(",", s.Haenge.Select(p => $"{p.Key}:{(int)p.Value}")) + "|" + string.Join(",", Enumerable.Range(0, g.N).Where(f => f % 61 == 0).Select(f => u.Trifft(s, f)).Where(t => t is not null)); }
@@ -78,7 +78,7 @@ public static class BebenTests
     }
 
     /// <summary>Wer ohne Seil im steilen Fels ist, stürzt manchmal ab, wer gesichert ist oder sitzt, nicht.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Ohne_Seil_faellt_mancher()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1990, 3); var g = u.Rechnung.G; int f = BewegungHilfe.Feld(g, i => g.Fels[i] >= 3 && g.Steil[i] >= 55 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.LawinenRichtung[i] == 0 && g.LawinenHang[i] == 0); int flach = BewegungHilfe.Feld(g, i => g.Fels[i] >= 3 && g.Steil[i] is < 50 and > 30 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.LawinenRichtung[i] == 0 && g.LawinenHang[i] == 0); var w = new Zufall("ohne");
@@ -132,7 +132,7 @@ public static class BebenTests
     }
 
     /// <summary>In den zehn Tagen nach einem starken Beben ist ein Hubschrauber viermal seltener frei. Sonst kommt er wie immer.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void Danach_fehlen_die_Hubschrauber()
     {
         var w = new Zufall("flug"); double Frei(double stundenDanach, Bebenstaerke s) { var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1990, 3); var um = new DateTime(1990, 7, 5, 8, 0, 0); Setze(u.Welt, um, s); int n = 0; for (int i = 0; i < 4000; i++) { var jetzt = um.AddHours(stundenDanach); var ab = jetzt.AddHours(3); var da = u.HubschrauberFrei(ab, jetzt, w); if (da == ab) n++; else Ist.Wahr(da == um.AddDays(10), "sonst gleich nach diesen Tagen"); } return n / 4000.0; }
