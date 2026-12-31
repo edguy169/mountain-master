@@ -100,7 +100,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | EICHEN-L | Berge eichen, elfte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, elfte Runde | Offen (28.12.2026) |
 | RED-E | Prüfung: programmiert, aber nie eingeschaltet. Auftrag `spiel/AUFTRAG_RED.md`, Einschaltprüfung | Fertig (31.12.2026). Bericht `spiel/BERICHT_RED_E.md`, 11 Funde |
 | KARTEN-S | **Chat G1.** Bänder, Eisabbrüche, berühmte Stellen, drei Probekarten. Auftrag `verfahren/AUFTRAG_KARTEN_STELLEN.md` | Freigegeben am 31.12.2026 |
-| FIX-12 | **Chat S4c.** Regeln am Berg einschalten, Funde aus RED-E. Auftrag `spiel/AUFTRAG_FIX.md` | Freigegeben am 31.12.2026 |
+| FIX-12 | **Chat S4c.** Regeln am Berg einschalten, Funde aus RED-E. Auftrag `spiel/AUFTRAG_FIX.md` | Alle elf Punkte eingebaut und hochgeladen (31.12.2026), Messung, lange Probespiele und Bericht laufen |
 | RETTUNG | Rettung als eigener Einsatz mit Zielen, Festsitzen ohne Seil, wer einen vermisst. Merkliste 40 und 42 | Angenommen (31.12.2026), wartet, bis SPIELTEST-2 Teil B und FIX-12 fertig sind, weil dieselben Dateien |
 | FIX-11 | **Chat WM-ZEIT.** Funde aus RED 4 und offene Anfragen. Auftrag `spiel/AUFTRAG_FIX.md` | Schritt 1 bis 3 fertig, Schritt 4: Prüfungen fertig, Gegenprobe mit den 32 verdrehten Stellen läuft |
 | SPIELTEST-2 | Nächste Version des Prototyps, Teil A (S6), Teil B (S4e), danach Teil C (S6). Auftrag `spiel/AUFTRAG_SPIELTEST.md` | Freigegeben am 31.12.2026. Teil A steht in der nächsten Zeile. **Teil B (S4e), läuft:** Fehler 22, 24/31, 25, 27, 32 behoben und hochgeladen; Punkt 4 (nach dem Versuch im Basislager selbst entscheiden) gebaut für Touren mit Expedition, offen darin anderer Berg und noch einmal mit anderen. |
