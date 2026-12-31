@@ -21,13 +21,27 @@ public sealed partial class Spielwerte
             Tagesgrund.KeinerKann when b.Lager > Ex!.Letztes => T(b.Eis ? "seite.grund_keiner_kann_gipfel_eis" : "seite.grund_keiner_kann_gipfel", ("braucht", Fmt.Zahl(b.Braucht)), ("kann", Fmt.Zahl(Math.Floor(b.Kann)))) + (b.Haken ? " " + T("seite.grund_mit_haken") : ""),
             Tagesgrund.KeinerKann => T(b.Eis ? "seite.grund_keiner_kann_eis" : "seite.grund_keiner_kann", ("lager", wo), ("braucht", Fmt.Zahl(b.Braucht)), ("kann", Fmt.Zahl(Math.Floor(b.Kann)))) + (b.Haken ? " " + T("seite.grund_mit_haken") : ""),
             Tagesgrund.Gipfeltag => T(b.Stunden > 14 ? "seite.grund_gipfeltag_lang" : "seite.grund_gipfeltag", ("stunden", Fmt.Zahl(Math.Round(b.Stunden)))),
+            Tagesgrund.SchlechtesWetter => T(schluessel, ("lager", wo), ("was", Wetterursache(Ex!.Lager[Math.Min(b.Lager, Ex.Letztes)].Feld, Tourtag) ?? T("seite.wetter_ursache_oben"))),
             _ => T(schluessel, ("lager", wo)),
         };
         if (b.Grund is Tagesgrund.Sturm or Tagesgrund.SchlechtesWetter or Tagesgrund.Pause or Tagesgrund.ZuGefaehrlich or Tagesgrund.Muede) text += " " + (b.Bis is { } bis ? T("seite.grund_bis", ("tag", Fmt.TagMonat(bis))) : T("seite.grund_bis_offen")); if (b.Grund == Tagesgrund.Gipfelwetter) text += " " + (b.Bis is { } tag ? T("seite.grund_fenster", ("tag", Fmt.TagMonat(tag))) : T("seite.grund_kein_fenster")); return text;
     }
 
     /// <summary>Vor dem Losgehen ohne Lager: wie das Wetter heute und morgen wird.</summary>
-    private string Startgrund(Entscheiden.Berggruppe g) { var w = Aussichten(2); return T(w[0] == Welt.Phase.Sturm ? "seite.grund_start_sturm" : w[0] == Welt.Phase.Schlecht ? "seite.grund_start_schlecht" : _z.Naechte > 0 && w[1] != Welt.Phase.Gut ? "seite.grund_start_kippt" : "seite.grund_start_gut"); }
+    private string Startgrund(Entscheiden.Berggruppe g)
+    {
+        var w = Aussichten(2); if (w[0] == Welt.Phase.Sturm) return T("seite.grund_start_sturm");
+        if (w[0] == Welt.Phase.Schlecht) return Wetterursache(g.Feld, Tourtag) is { } was ? T("seite.grund_start_schlecht", ("was", was)) : T("seite.grund_start_wolken");
+        return T(_z.Naechte > 0 && w[1] != Welt.Phase.Gut ? "seite.grund_start_kippt" : "seite.grund_start_gut");
+    }
+
+    /// <summary>Was heute an diesem Fleck wirklich gegen das Wetter spricht (SPIELTEST-2, Punkt 27): Gewitter, Schnee, Regen oder Wind, das Schlimmste zuerst. Wolken und Nebel allein halten niemanden ab, dann null.</summary>
+    private string? Wetterursache(int feld, DateOnly tag)
+    {
+        var w = _kern.Welt!; var tags = new[] { 6, 9, 12, 15 }.Select(uhr => w.WetterAn(feld, tag, uhr)).ToArray();
+        string? k = tags.Any(x => x.Gewitter) ? "gewitter" : tags.Any(x => x.SchneeCm > 0) ? "schnee" : tags.Any(x => x.RegenMm > 0) ? "regen" : tags.Any(x => x.Wind >= Welt.Windstufe.Sturm) ? "sturm" : tags.Any(x => x.Wind >= Welt.Windstufe.Kraeftig) ? "windig" : null;
+        return k is null ? null : T("seite.wetter_ursache_" + k);
+    }
 
     /// <summary>Steht für die eigene Figur heute nichts an, steht hier, warum. Kommt sie so gar nicht weiter, auch, was sie tun kann.</summary>
     private Ding Wartet(Expedition x)
