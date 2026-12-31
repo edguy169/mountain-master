@@ -36,7 +36,7 @@ def liste():
             if any(w.search(p['name']) and nah(p['z'],p['z']) for r in RT for p in r.get('wegpunkte',[])) or any(w.search(a['name']) and nah(min(a['von_z'],a['bis_z']),max(a['von_z'],a['bis_z'])) for r in RT for a in r.get('abschnitte',[])) or any(w.search(o['name']) and nah(o['z'],o['z']) for o in D.get('orte',[])):stand='nur Name'
             if karte:
                 if karte not in orte:orte[karte]=json.load(open(os.path.join(KP,karte,'orte.json'),encoding='utf8'))
-                if any(o['name']==s['name'] and o.get('stelle') for o in orte[karte]):stand='fertig'
+                if any(o.get('stelle') and (o['name']==s['name'] or o['name'].startswith(s['name']+' (')) for o in orte[karte]):stand='fertig'
         n[stand]+=1;out.append(dict(s,berg_name=name,karte=karte,stand=stand))
     T=['# Berühmte Stellen','','Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/beruehmt_*.txt` (dort ändern, nicht hier). Höhen mit * sind geschätzt oder die genaue Lage ist unsicher.','',
        '**Stand:** *fertig* heißt, die Stelle ist auf der Karte mit Namen markiert und die Werte des Felds sind geprüft. *nur Name* heißt, sie kommt in den Routen als Punkt oder Abschnitt vor, ist aber nicht markiert. *fehlt* heißt, sie steht noch nirgends. *Berg fehlt* heißt, der Berg ist nicht im Spiel.','',
