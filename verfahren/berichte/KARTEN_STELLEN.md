@@ -91,4 +91,9 @@ Reine Rechenzeit, wenn die Schritte nacheinander laufen. Hier liefen meist zwei 
 
 ## Prüfungen
 
-Alle drei Karten: FERTIG ja, WIDERSPRUCHSFREI ja. Etappenblätter der drei Karten neu geschrieben. PRUEFTEXT
+Alle drei Karten: FERTIG ja, WIDERSPRUCHSFREI ja. Etappenblätter der drei Karten neu geschrieben. Die Spielprüfungen sind einmal durchgelaufen bis auf die letzten Weltprüfungen (Wetter und Werte danach einzeln, in Ordnung). Was an der neuen Yosemite-Karte hing, ist angepasst und danach einzeln geprüft. Zwei bleiben rot, beide am Eiger, dessen Karte ich nicht angefasst habe. Sie sind auch ohne meine Änderung an den Lawinenbahnen rot:
+
+- `TeamTests.Die_genannten_Routen`, eine Angabe am Mittellegigrat passt nicht
+- `FixTests.C4_Stunde_fuer_Stunde`, Abweichung 0,00001
+
+`TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` brach im langen Lauf ab, weil der Speicher des Rechners voll war. Einzeln ist sie in Ordnung.
