@@ -224,6 +224,13 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** `Karrierewelt.Halte` legt den Satz nur ab, wenn für diesen Grund angehalten wird. Sonst fällt er weg, ein zweiter Weg für die Meldung fehlt.
 - **Wo noch (nur im Programm gesehen):** alle Antworten auf Einladungen und Anschreiben, der verlorene Gipfelplatz, „jemand will dasselbe als Erster“ und „ein anderer war schon oben“ (`PlanungSpieler`), und beim Grund „Geld aus“ der Satz, dass der Geldgeber weg ist (`GeldFahrt`, Krieg).
 
+### F32 · Art 26 · Schwere B · Bei der Versicherung darf man folgenlos schwindeln
+- **Der Spieler erlebt:** Er gibt eine harmlose Tour an, klettert etwas anderes und wird trotzdem bezahlt.
+- **Nachstellen:** `red ziel --faelle schwindel`: versichert mit schwerster Stelle 1 und „nicht allein“, dann allein losgegangen. Rettung für 5.000 M, vom Konto geht nichts ab.
+- **Erwartet (Konzept, Versicherung):** „Wer die Normalroute angibt und dann allein die Wand klettert, bekommt im Ernstfall nichts.“ Ein Kommentar im Programm sagt dasselbe (`Anschluss/IGeld.cs`, `Versichere`).
+- **Ursache:** Die Angaben werden nicht gespeichert, nur dass es eine Versicherung gibt. Das Zeichen „geschwindelt“ beim Bezahlen der Rettung setzt niemand (`ZeitthemaBerg`, `GeldKredit.BezahleRettung`).
+- **Wo noch (nur im Programm gesehen):** auch Winter und Höhe der Stelle. Beim Abschließen wird „ohne Seil“ nicht mitgegeben, obwohl allein ohne Seil niemand versichern soll.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.

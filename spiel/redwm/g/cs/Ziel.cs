@@ -321,6 +321,15 @@ public static partial class Red
                         foreach (var x in texte.Where(t => !t.StartsWith("Frage")).Take(6)) Console.WriteLine("      " + x);
                     }
                 }
+                else if (fall == "schwindel")
+                {
+                    Ohne(k); int w = Einer(k, false); k.Geld.Bekomme(w, 100000, Einnahme.Sonstiges); foreach (var alt in k.Fahrten.Von(w).ToArray()) k.Fahrten.Heraus(alt, w, Ausfallgrund.Abgesagt);
+                    Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT", "", w, new[] { w }, k.Heute.AddDays(30), 10)).Fahrt); Ohne(k);
+                    bool ok = k.Geld.Versichere(w, t!.Nr, 1, false, false);
+                    for (int i = 0; i < 80 && k.Fahrten.Laufende(w) is null; i++) { k.Weiter(1); Ohne(k); }
+                    int vorher = k.Geld.Konto(w); k.Verteiler.Schritt(() => k.Geld.BezahleRettung(new[] { w }, t.Ziel, 5000)); Ohne(k);
+                    Console.WriteLine($"    Versichert mit Stelle 1 und nicht allein: {ok}. Geht allein: {t.Leute.Count == 1}. Unterwegs: {k.Fahrten.Laufende(w) is not null}. Rettung 5000 M, vom Konto weg: {vorher - k.Geld.Konto(w)} M");
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);
