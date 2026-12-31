@@ -733,6 +733,7 @@ Der Kern liefert
 |---|---|---|
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
 
+
 ## Absprachen zwischen den Chats
 
 | Datum | Von | An | Worum es geht |
