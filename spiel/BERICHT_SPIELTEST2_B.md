@@ -68,7 +68,7 @@ Der Gesamtlauf wurde nach 50 Minuten von meiner Zeitgrenze beendet. Bis dahin wa
 | Neun Prüfungen zu Speichern, Laden, Karte und Tour auf Zeit | Die neue Frage vor dem Start (E11) kam dazwischen | grün, S6 hat die Prüfungen angepasst |
 | Zwei Prüfungen zu Routen und Hütten, dazu die Reiseplanung und (danach einzeln) die Vereine | Meine Karten waren vom 27.12. | grün mit den neuen Karten |
 | Gespeichert und geladen | nur im Gesamtlauf rot | allein grün |
-| Tausende zufällige Klicks | Einzelne Klicks beim Umplanen am Berg dauern 0,2 bis 0,4 Sekunden | grün, aber knapp: vier zu langsame, erlaubt sind fünf |
+| Tausende zufällige Klicks | Einzelne Klicks beim Umplanen am Berg dauern 0,2 bis 0,4 Sekunden | mit dem neuesten Stand zweimal grün. Behoben ist der langsame Schritt aber nicht, der Zufall kommt dort nur nicht mehr vorbei (siehe Frage 3) |
 
 Die Welt nach fünfzig Jahren, vor diesem Auftrag noch rot, ist jetzt grün (12 Minuten). Einen zweiten Gesamtlauf mit den neuen Karten gab es nicht.
 
