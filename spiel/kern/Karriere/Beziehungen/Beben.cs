@@ -1,33 +1,22 @@
-using System.Text.Json;
+using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Karriere.Beziehungen;
 
 /// <summary>Ein Erdbeben, so wie es zuhause ankommt.</summary>
 public readonly record struct Bebentag(string Lage, DateOnly Tag, bool Stark);
 
-/// <summary>PLATZHALTER für <c>Erdbeben.Zwischen</c> aus kern/Welt (AUFTRAG_LAWINEN, L1). Gleiche Saat, gleiche Beben, nichts wird gespeichert. Sobald es die echte Rechnung gibt, fällt diese Klasse mit daten/beben_platzhalter.json weg.</summary>
-internal sealed class Bebenkalender
+/// <summary>Was ein starkes Beben für Bekannte im Tal heißt (daten/beben_zuhause.json).</summary>
+internal sealed class Bebenfolgen
 {
-    private readonly (double Stark, double Mittel, string[] Lagen)[] _gruppen; public double HausWeg { get; } public int HilfeTage { get; } public int GeldTage { get; }
-    public Bebenkalender(Datenbestand d)
-    {
-        var e = d["beben_platzhalter"]; _gruppen = e.GetProperty("gruppen").EnumerateArray().Select(g => (g.GetProperty("stark_alle_jahre").GetDouble(), g.GetProperty("mittel_alle_jahre").GetDouble(), g.GetProperty("lagen").EnumerateArray().Select(x => x.GetString()!).ToArray())).ToArray();
-        var z = e.GetProperty("zuhause"); (HausWeg, HilfeTage, GeldTage) = (z.GetProperty("haus_zerstoert_nach_starkem").GetDouble(), z.GetProperty("hilfe_tage").GetInt32(), z.GetProperty("geld_urlaubstage").GetInt32());
-    }
-    private static bool Passt(string lage, string muster) => muster.EndsWith('*') ? lage.StartsWith(muster[..^1], StringComparison.Ordinal) : lage == muster;
-    /// <summary>Die Beben eines Jahres in einer Gegend, höchstens ein starkes und ein mittleres. Der Wurf ist eine feste Zahl von 0 bis 1.</summary>
-    public IEnumerable<Bebentag> ImJahr(string lage, int jahr, Func<int, double> wurf)
-    {
-        int i = Array.FindIndex(_gruppen, g => g.Lagen.Any(m => Passt(lage, m))); if (i < 0) yield break; var g = _gruppen[i]; DateOnly Am(int n) => new DateOnly(jahr, 1, 1).AddDays((int)(wurf(n) * 365));
-        if (wurf(0) < 1 / g.Stark) yield return new(lage, Am(1), true); if (wurf(2) < 1 / g.Mittel) yield return new(lage, Am(3), false);
-    }
+    public double HausWeg { get; } public int HilfeTage { get; } public int GeldTage { get; }
+    public Bebenfolgen(Datenbestand d) { var z = d["beben_zuhause"]; (HausWeg, HilfeTage, GeldTage) = (z.GetProperty("haus_zerstoert_nach_starkem").GetDouble(), z.GetProperty("hilfe_tage").GetInt32(), z.GetProperty("geld_urlaubstage").GetInt32()); }
 }
 
 // Ein Erdbeben, und jemand, den man kennt, ist dort. Oder man ist selbst dort, und zuhause haben sie Angst (AUFTRAG_LAWINEN Teil 3)
 public sealed partial class Beziehungsthema
 {
-    private Bebenkalender? _bebenkalender; private Bebenkalender Beben => _bebenkalender ??= new(K.Regeln.Daten); private string[]? _lagen;
-    private string[] Lagen => _lagen ??= K.Regeln.Berge.Alle.Select(b => K.Zeit.Wetterlage(b.Id)).Where(l => l.Length > 0).Distinct().Order(StringComparer.Ordinal).ToArray();
+    private Bebenfolgen? _bebenfolgen; private Bebenfolgen Beben => _bebenfolgen ??= new(K.Regeln.Daten); private Erdbeben? _bebenkalender; private Erdbeben Kalender => _bebenkalender ??= Erdbeben.Aus(K.Regeln.Daten, K.Saat); private string[]? _lagen;
+    private string[] Lagen => _lagen ??= K.Regeln.Berge.Alle.Select(b => K.Zeit.Wetterlage(b.Id)).Where(l => l.Length > 0 && Kalender.Lagen.Contains(l)).Distinct().Order(StringComparer.Ordinal).ToArray();
 
     private void VerbindeBeben()
     {
@@ -37,7 +26,8 @@ public sealed partial class Beziehungsthema
         BeiWahl("beben_melden", (f, w, _) => { if (!Lebt(f.Von)) return; if (w == "meldet_sich") Redet(f.Von); else { var (v, s, _) = D.Berg.Werte(Leiten.Folgeart.Verschwiegen); Wirkt(f.Von, K.Spieler, v, s); Schreibe(f.Von, TextRef.Von("karriere_beziehungen.beben_keine_nachricht", ("wer", Name(f.Von)))); } });
         BeiWahl("beben_haus", (f, w, x) => HilftImTal(f.Von, w, (int)f.Zahl, x));
     }
-    private void MerkeBeben(int jahr) { for (int i = 0; i < Lagen.Length; i++) { string lage = Lagen[i]; int nr = i; foreach (var b in Beben.ImJahr(lage, jahr, n => Fest("beben", nr * 10 + n, new DateOnly(jahr, 1, 1)))) if (b.Tag >= K.Heute) Merke(b.Tag, "beziehungen/beben", 0, b.Stark ? 1 : 0, lage); } }
+    /// <summary>Der feste Kalender dieser Welt. Nachbeben gehören zum selben Unglück, davon hört man nicht noch einmal.</summary>
+    private void MerkeBeben(int jahr) { foreach (string lage in Lagen) foreach (var b in Kalender.Zwischen(lage, K.Heute, new DateOnly(jahr, 12, 31))) if (!b.Nachbeben) Merke(b.Tag, "beziehungen/beben", 0, b.Staerke == Bebenstaerke.Stark ? 1 : 0, lage); }
 
     private bool InDerGegend(Fahrt f, string lage) => f.Stand == Fahrtstand.AmBerg && K.Zeit.Wetterlage(f.Ziel) == lage;
     /// <summary>Wo er gerade ist: am Berg, oder er wohnt nach einer Tour noch dort. Leer, wenn er nicht in dieser Gegend ist.</summary>
@@ -62,7 +52,7 @@ public sealed partial class Beziehungsthema
 
     // ---- Bekannte im Tal -------------------------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Ein Hochträger, der dort zuhause ist. Sein Dorf gehört zu dem Berg, der ihm am nächsten liegt. PLATZHALTER: Noch gibt es keine Hochträger als Personen, dann kommt hier niemand vor.</summary>
+    /// <summary>Ein Hochträger, der dort zuhause ist. Sein Dorf gehört zu dem Berg, der ihm am nächsten liegt.</summary>
     private bool WohntImTal(int wer, string lage) => K.Bestand.Finde(wer) is { Lebt: true, Art: Personenart.Hochtraeger } && Dorfberg(wer) is { Length: > 0 } z && K.Zeit.Wetterlage(z) == lage;
     private string Dorfberg(int wer) => K.Ruhm.TourenVon(wer).Select(t => t.Ziel).LastOrDefault() ?? "";
     private void HausWeg(Bebentag b)

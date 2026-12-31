@@ -79,10 +79,10 @@ public static class LawineBebenTests
     private static string Wetterlage(Karrierewelt k, string ziel) => k.Zeit.Wetterlage(ziel);
 
     [Pruefung]
-    public static void Beben_kommen_so_oft_wie_sie_sollen()
+    public static void Zuhause_gilt_derselbe_Kalender_wie_am_Berg()
     {
-        var k = Weltprobe.Neu(40, 1); string l = Wetterlage(k, Nanga); Ist.Wahr(l.StartsWith("HIMALAYA") || l.StartsWith("KARAKORAM"), "die Lage am Nanga Parbat: " + l); var kal = Innen.Feld<object>(k.Beziehungen, "Beben"); int stark = 0, mittel = 0, alpen = 0; var w = new Random(1); for (int j = 1; j <= 5000; j++) { foreach (Kern.Karriere.Beziehungen.Bebentag b in (System.Collections.IEnumerable)Innen.Rufe(kal, "ImJahr", l, 2000, (Func<int, double>)(_ => w.NextDouble()))!) if (b.Stark) stark++; else mittel++; alpen += ((System.Collections.IEnumerable)Innen.Rufe(kal, "ImJahr", Wetterlage(k, Eiger), 2000, (Func<int, double>)(_ => w.NextDouble()))!).Cast<object>().Count(); }
-        Console.WriteLine($"  in 5.000 Jahren {stark} starke, {mittel} mittlere"); Ist.Wahr(stark is > 65 and < 105 && mittel is > 360 and < 480 && alpen == 0, "alle 60 und alle 12 Jahre, am Eiger nie");
+        var k = Weltprobe.Neu(40, 1); var kal = Kern.Welt.Erdbeben.Aus(k.Regeln.Daten, k.Saat); int soll = 0; foreach (string l in k.Regeln.Berge.Alle.Select(b => k.Zeit.Wetterlage(b.Id)).Distinct().Where(kal.Lagen.Contains)) foreach (var b in kal.Zwischen(l, k.Heute, new DateOnly(k.Heute.Year, 12, 31))) if (!b.Nachbeben) soll++;
+        int da = Enumerable.Range(0, 366).Sum(i => k.Vormerkliste.Fuer(0).Count(v => v.Art == "beziehungen/beben" && v.Tag == k.Heute.AddDays(i))); Ist.Gleich(soll, da, "jedes Beben des Jahres einmal"); Console.WriteLine($"  {soll} Beben im ersten Jahr"); Ist.Gleich("keine", kal.GruppeVon(Wetterlage(k, Eiger)), "am Eiger nie");
     }
 
     [Pruefung]

@@ -1157,8 +1157,7 @@
     "halb_so_wild",
     "sagt_nichts",
     "sagt_wahrheit_gefaehrlich",
-    "sagt_wahrheit_wahnsinn",
-    "sagt_wahrheit_gross"
+    "sagt_wahrheit_wahnsinn"
    ],
    "werte": [
     "naehe",
@@ -1532,6 +1531,7 @@
     "heiraten_spaeter"
    ],
    "werte": [
+    "jahre",
     "naehe",
     "wer"
    ],
@@ -3994,9 +3994,9 @@
     "studium",
     "beruf_construction",
     "beruf_factory_industrial",
-    "beruf_forestry",
     "beruf_general_worker",
     "beruf_part_time_11",
+    "beruf_forestry",
     "beruf_tradesperson",
     "beruf_office_admin",
     "beruf_ski_work",
@@ -4230,8 +4230,7 @@
    "antworten": [
     "ausweichen",
     "halb_so_wild",
-    "sagt_wahrheit_gefaehrlich",
-    "sagt_wahrheit_gross"
+    "sagt_wahrheit_gefaehrlich"
    ],
    "werte": [
     "naehe",
@@ -12230,7 +12229,8 @@
    ],
    "antworten": [],
    "werte": [
-    "jahr"
+    "jahr",
+    "ziel"
    ],
    "bedingungen": {}
   },
