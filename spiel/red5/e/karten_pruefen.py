@@ -111,4 +111,4 @@ print('Doppelte Routenkennungen:', len(doppelt), list(doppelt)[:10])
 for k, v in sorted(F.items()):
     print(f'\n== {k}: {len(v)}')
     for z in v[: int(sys.argv[1]) if len(sys.argv) > 1 else 15]: print('  ', z)
-json.dump(F, open('/home/claude/scratch/karten_funde.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(F, open('karten_funde.json', 'w'), ensure_ascii=False, indent=1)

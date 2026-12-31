@@ -26,5 +26,41 @@ Prüfprogramm: `spiel/red5/e/Lauf` (ändert nichts am Spiel). Einmal bauen:
 - **Vorschlag:** Endet eine Route deutlich unter dem Gipfel, gilt dieselbe Regel wie bei Routen in der Wand: Route ja, Gipfel nein, Text „Ende der Route“. Ob sie das tut, steht schon in den Karten.
 - Nicht geprüft: Karriere.
 
-## Art 27 Eingangsdaten
-(in Arbeit)
+### E2. Berge auf gemeinsamen Karten bekommen das Wetter des Nachbargebiets
+- Art 27 und 10. Schwere C.
+- **Was der Spieler erlebt:** Am Cho Oyu fällt im Mai fast dreimal so viel Schnee wie in seinem eigenen Wettergebiet (2,7 statt 1,0 cm am Tag), gute Tage 39 statt 45 %.
+- **Nachstellen:** `dotnet $L klima TIBET_HIMALAYA:8188 ROLWALING_HIMAL:8188 --monat 5` (30 Jahre gemittelt). Liste der betroffenen Karten: `python3 spiel/red5/e/zonen.py`.
+- **Erwartet:** das Gebiet, das `daten/wetter.json` dem Berg zuordnet. **Bekommen:** das häufigste Gebiet der Karte.
+- **Ursache:** `kern/Welt/Wetter.cs` `ZoneVon` (ein Wetter je Karte, mit Absicht so gebaut).
+- **Wo noch:** 20 Karten, unter anderem Shishapangma (rechnet mit Langtang statt Tibet), Grand Combin (Mont-Blanc-Gebiet), Badile (Bernina). Außerhalb Himalaya und Karakorum waren die gemessenen Unterschiede klein.
+- **Vorschlag:** Das Gebiet des Zielbergs nehmen, nicht das der Karte.
+
+### E3. Hütten ohne Baujahr stehen seit 1963, auch wenn sie viel jünger sind
+- Art 27. Schwere C.
+- **Was der Spieler erlebt:** 1963 steht die „Unterkunft der Amerikaner 2015“ (Thugla) schon da, ebenso das Refuge de l’Envers des Aiguilles, das laut eigener Lagerliste erst nach 1963 gebaut wurde.
+- **Nachstellen:** `dotnet $L steht --karte massiv_01_everest --name Thugla`, `dotnet $L steht --karte massiv_05_mont_blanc --name Envers`.
+- **Ursache:** `kern/Daten/MassivTeile.cs` `StehtIm` („ohne Baujahr steht er schon immer“). `Weltjahr.UnterkunftOhneBaujahr` merkt sich die Zweifelsfälle, benutzt wird die Liste im Spiel nirgends.
+- **Wo noch:** 389 von 520 Hütten auf den Karten haben kein Baujahr, 363 davon sind auch in der Lagerliste nicht für 1963 belegt. Viele davon sind sicher alt.
+- **Entscheidung nötig:** Vorschlag: Baujahr auf den Karten nachtragen, zuerst wo die Lagerliste „nicht 1963“ sagt oder der Name ein späteres Jahr nennt.
+
+### E4. Einzelne falsche Werte in den Daten
+- Art 27. Schwere C.
+- Cotopaxi: erste Besteigung steht als 1880 (Whymper), richtig ist nach meinem Wissen 1872 (Reiss). `daten/erstbesteigungen.json`. Ohne Quelle geprüft.
+- 6 Routenkennungen gibt es zweimal für verschiedene Berge (Mitre Peak K2 und Fiordland, Mount Russell Alaska und Sierra, Mount Baker und Ruwenzori, je Aufstieg und Abstieg). Eine Folge im Spiel habe ich nicht nachgestellt (**Verdacht**).
+- **Verdacht:** Auf den höchsten Gipfeln ist der Sommer kaum wärmer als der Mai (Everest August −27 °C, Mai −28 °C, Januar −34 °C). Üblich genannt werden für den Sommer rund −19 °C. Ohne Quelle, mit `dotnet $L klima KHUMBU_MAHALANGUR_HIMAL:8849 --monat 8` nachzumessen.
+
+## Art 27 Eingangsdaten: was versucht wurde
+| Gegenstand | Geprüft | Ergebnis |
+|---|---|---|
+| Karten (`spiel/red5/e/karten_pruefen.py`) | 320 Karten, 12.215 Gipfel, 9.079 Routen, 60.840 Wegpunkte | E1; 6 doppelte Kennungen; nur 1 Gipfelfeld mehr als 100 m falsch (Spiz d’Agner Sud) |
+| Karten, nicht einzeln beurteilt | | 26 Gipfel mehr als 700 m neben der Lage in der Massivliste, 39 Routen älter als die erste Besteigung des Gipfels, 83 Routen mit großen Sprüngen zwischen zwei Feldern, 121 Wegpunkte mehr als 300 m neben der Linie |
+| `wetter.json` | 27 bekannte Orte und Monate, Zuordnung aller Berge | jeder Berg hat ein Gebiet; E2, ein Verdacht |
+| `erstbesteigungen.json` | 52 bekannte Jahre | 1 falsch (E4) |
+| `tote_bis_1962.json`, `achttausender_zuschlag.json` | 30 Werte | passt |
+| `bergwerte.json` | alle 4.114 mit Höhe gegen die Regeln im Konzept, Namensvettern | passt |
+| `anmarsch.json` | alle 125 Lager und 196 Wege auf Entfernung und Gehtage, 17 einzeln | passt |
+| `lager_und_huetten.json`, Hütten auf den Karten | rund 20 bekannte Hütten | Höhen passen; E3 |
+| `ausruestung.json` | alle Modelljahre | passt |
+| `genehmigungen.json` | Länder und Jahre gelesen | wirkt nur in der Karriere, nicht geprüft |
+
+Nicht geprüft: die übrigen Dateien in `daten/` (vor allem Karriere und Kindheit) und `spiel/wetter/` (gibt es auf diesem Zweig nicht). Die Werte für Körper, Bewegung und Gefahren prüfe ich über die Richtungstests.

@@ -78,5 +78,23 @@ switch (args.Length > 0 ? args[0] : "")
         Console.WriteLine(string.Join(", ", zahl.Select(x => $"{x.Key}: {x.Value}")));
         break;
     }
+    case "klima":   // zone:hoehe ... --monat M : Mittel ueber 30 Jahre
+    {
+        using var k = new Spielkern(Ort.Wurzel(), 1); k.Starte(); var we = Wetter.Aus(k.Daten, 1); int m = Zahl("monat", 5);
+        foreach (var a in args.Skip(1).Where(x => x.Contains(':')))
+        {
+            var p = a.Split(':'); double h = double.Parse(p[1]); var l = new List<Wetterschritt>(); int gut = 0, tage = 0;
+            for (int j = 1970; j < 2000; j++) for (var d = new DateOnly(j, m, 1); d.Month == m; d = d.AddDays(1)) { var t = we.Tag(p[0], h, d); l.AddRange(t); tage++; if (Wetter.GuterTag(t)) gut++; }
+            Console.WriteLine($"{p[0]} {h:0} m Monat {m}: {l.Average(x => x.Grad):0} Grad, Wind {l.Average(x => x.WindKmh):0} km/h, Sturm {100.0 * l.Count(x => x.Wind >= MountainMaster.Kern.Welt.Windstufe.Sturm) / l.Count:0} %, Schnee {l.Average(x => x.SchneeCm) * 3:0.0} cm/Tag, gute Tage {100.0 * gut / tage:0} %");
+        }
+        break;
+    }
+    case "steht":   // stehen diese Huetten im Jahr?
+    {
+        int jahr = Zahl("jahr", 1963); using var k = W.Neu(Opt("karte"), jahr, 1); var g = k.Gelaende!;
+        foreach (var o in g.Orte.Where(o => o.Art == "huette" && o.Name.Contains(Opt("name", ""))))
+            Console.WriteLine($"{jahr}: {o.Name}: steht {(k.Welt!.Jahr.Steht(o.Nr) ? "ja" : "nein")}, Baujahr {o.Baujahr?.ToString() ?? "unbekannt"}, in der Liste als unbekannt gefuehrt {(k.Welt.Jahr.UnterkunftOhneBaujahr.Contains(o.Nr) ? "ja" : "nein")}");
+        break;
+    }
     default: Console.WriteLine("Befehle: tour --karte K --route R [--saat N --jahr J --monat M --stufe S --leute N --wer Schwerpunkt]"); break;
 }
