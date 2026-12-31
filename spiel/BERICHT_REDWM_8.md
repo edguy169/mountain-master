@@ -1,6 +1,6 @@
 # Prüfer 8 (Worte und Zahlen), World Mode, Kern
 
-**Zwischenstand. Noch nicht abgegeben.** Listen 1 bis 3 sind durch, die Listen 4 und 5 sind offen.
+**Zwischenstand. Noch nicht abgegeben.** Listen 1 bis 4 sind durch, Liste 5 ist offen.
 
 Stand des Programms: Zweig redwm, 8dc079f0.
 
@@ -168,7 +168,7 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Der Spieler erlebt:** 1995 kostet der Kilimandscharo keinen Eintritt. Das Konzept (Zeile 5288) verlangt 100 M und ab 1991 einen Bergführer.
 - **Nachstellen:** `red ziel --faelle genehm`: Kilimandscharo 1995 „nicht nötig, 0 M“, zum Vergleich Aconcagua 1995 „100 M“.
 - **Ursache:** `daten/genehmigungen.json` schreibt „Kilimandscharo“, die Bergliste „Kilimanjaro“ (Genehmigungsregeln.cs vergleicht den Namen). Die Führerpflicht liest gar keine Stelle.
-- **Wo noch:** F24. `python3 spiel/redwm/g/liste4_berge.py` findet 19 Namen ohne Berg. 17 davon sind kleine Nepalgipfel, die nicht in der Bergliste stehen (ob sie beim Bauen dazukommen, habe ich nicht geprüft). Gesperrte Berge: 23 von 23 gefunden.
+- **Wo noch:** F24. `python3 spiel/redwm/g/liste4_berge.py` findet 18 Namen ohne Berg. 16 davon sind kleine Nepalgipfel, die nicht in der Bergliste stehen (ob sie beim Bauen dazukommen, habe ich nicht geprüft). Gesperrte Berge: 23 von 23 gefunden.
 
 ### F24 · Art 27, 10 · Schwere B · Am Yala Peak wird eine Expeditionsgenehmigung verlangt
 - **Der Spieler erlebt:** 2005 braucht er für den kleinen Yala Peak zwei Monate Vorlauf und zahlt 500 M.
@@ -243,6 +243,7 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **V5:** Die Höchstzahl der Leute (15, 12) wird nur beim Antrag geprüft, nicht mehr bei der Entscheidung am Monatsende. Wer dazwischen dazukommt, zählt nicht. In 14 Jahren Spiel kam es nicht vor (43 Expeditionen, zu groß nur die feste erste).
 - **V6:** Beim Umschreiben vor Ort werden die Wartetage des Amts ausgerechnet, aber nirgends benutzt. Das Team zieht offenbar sofort weiter (nur im Programmtext gesehen).
 - **V7 · Art 26, 11 (Schwere C):** Ein Kommentar sagt, solange es keine eigenen Nachrichten gibt, wisse die Gegend von jeder Tour (`Beziehungen/Kennen.cs`). Die Nachrichten sind gebaut, das Programm verbreitet trotzdem alles. Ob das so bleiben soll, steht nirgends.
+- **V8 · Art 26 (Schwere C):** Zwei Werte in `privatleben_karriere.json` (zusammen weg bis Ziel 1 Tag, erkundigt sich bei Neuigkeit 1000) liest niemand. Was sie bewirken sollen, steht nicht im Konzept.
 
 ## Liste 1: Meldungen
 
@@ -267,6 +268,16 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Geprüft: 211 von 211 Sätzen mit Zahl.** 169 stimmen, 32 tragen einen Fund, 9 stimmen mit Einschränkung („wohl“), 1 ist Verdacht. 118 kamen auch in den Spielläufen vor.
 - „Stimmt“ heißt: Zahl mit der Rechnung im Programm verglichen. Von Hand nachgestellt sind die Funde, dazu die Monatsabrechnung an 143 Monaten (Fall `monat`, keine Abweichung).
 - Beide Sprachen nennen in jedem dieser Sätze dieselben Zahlfelder.
+
+## Liste 4: Konzept und Kommentare
+
+`liste4_daten.py`, `liste4_berge.py` und `liste4_kommentare.py` in `spiel/redwm/g` erzeugen die Listen.
+
+- **Konzept:** alle 13 Textstücke zum World Mode gelesen und die Zahlen und Tabellen mit Programm und Daten verglichen. Nicht geprüft: die Zahlen zum Erzeugen der Welt und alles, was erst geeicht wird.
+- **Zahlen in den Daten:** 100 Dateien, 97.452 Zahlen. 135 Namen liest das Programm nicht wörtlich, alle 135 haben ein Ergebnis in `liste4_daten.tsv`: 55 wirken trotzdem, 29 wirken anders gebaut, 35 gehören zum Berg, 7 sind nur Angaben, 5 sind Funde (F23, F25, F26), 2 warten auf die Oberfläche, 2 sind Verdacht (V8).
+- **Bergnamen:** 125 von 125 verglichen, 18 ohne Berg (F23, F24).
+- **Kommentare:** 937 von 937 gelesen (828 sagen, was gilt, 109, was aus oder noch nicht da ist). Bei rund 45 mit klar prüfbarer Regel im Programm nachgesehen, daraus F31 und F32. Die übrigen beschreiben Aufbau und Zweck und sind nur gelesen, nicht ausgeführt.
+- **Hält:** ein Platz je Leiter und Berg (`horten`), Zelt für Aussteiger erst ab 3 Punkten, Träger im Krieg doppelt, Geschwister und Zwillinge bei 75, niemand stirbt unter 40 an Altersschwäche.
 
 ## Entscheidungen, die ich brauche
 

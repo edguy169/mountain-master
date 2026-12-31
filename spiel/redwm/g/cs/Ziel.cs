@@ -330,6 +330,15 @@ public static partial class Red
                     int vorher = k.Geld.Konto(w); k.Verteiler.Schritt(() => k.Geld.BezahleRettung(new[] { w }, t.Ziel, 5000)); Ohne(k);
                     Console.WriteLine($"    Versichert mit Stelle 1 und nicht allein: {ok}. Geht allein: {t.Leute.Count == 1}. Unterwegs: {k.Fahrten.Laufende(w) is not null}. Rettung 5000 M, vom Konto weg: {vorher - k.Geld.Konto(w)} M");
                 }
+                else if (fall == "horten")
+                {
+                    Ohne(k); int w = Einer(k, false); k.Geld.Bekomme(w, 3000000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[w].Kletterer.Koennen[i] = 9; foreach (var alt in k.Fahrten.Von(w).ToArray()) k.Fahrten.Heraus(alt, w, Ausfallgrund.Abgesagt);
+                    var zwei = new List<Fahrt>(); foreach (var tag in new[] { new DateOnly(1964, 3, 1), new DateOnly(1964, 9, 25) }) { Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", w, new[] { w }, tag, 60)).Fahrt); Ohne(k); if (t is null) Console.WriteLine($"    {tag:d}: nicht geplant"); else zwei.Add(t); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(t!.Nr)); Ohne(k); }
+                    for (int i = 0; i < 45; i++) { k.Weiter(1); Ohne(k); }
+                    int w2 = Einer(k, false, w); k.Geld.Bekomme(w2, 3000000, Einnahme.Sonstiges); foreach (var alt in k.Fahrten.Von(w2).ToArray()) k.Fahrten.Heraus(alt, w2, Ausfallgrund.Abgesagt);
+                    { Fahrt? t = null; k.Verteiler.Schritt(() => t = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", w2, new[] { w2 }, new DateOnly(1964, 9, 25), 60)).Fahrt); Ohne(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(t!.Nr)); for (int i = 0; i < 45; i++) { k.Weiter(1); Ohne(k); } Console.WriteLine($"    Zum Vergleich ein anderer Leiter, gleicher Herbsttermin: Erlaubnis da = {k.Expeditionen.DarfLos(t!.Nr)}"); }
+                    foreach (var t in zwei) Console.WriteLine($"    Everest ab {t.Abreise:dd.MM.yyyy}, derselbe Leiter: Erlaubnis da = {k.Expeditionen.DarfLos(t.Nr)}, Stand {t.Stand}");
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);

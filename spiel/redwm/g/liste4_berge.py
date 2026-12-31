@@ -1,7 +1,7 @@
 # Liste 4b: jeder Bergname in den Regeln für Genehmigungen und Sperren gegen die Namen der Bergliste.
 import json
 m = json.load(open("daten/massivliste.json", encoding="utf-8-sig"))
-namen = {z["name"] for x in m for z in x["ziele"]}
+namen = {z[k] for x in m for z in x["ziele"] for k in ("name", "id")}
 d = json.load(open("daten/genehmigungen.json", encoding="utf-8-sig"))
 gesamt = 0; fehlt = []
 def gehe(o, pfad, datei):
