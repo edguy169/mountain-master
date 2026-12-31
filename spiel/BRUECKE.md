@@ -741,3 +741,9 @@ S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern 
 S4e an S4c: EreignisTests.Die_Tour_endet_erst_wieder_am_Ausgangspunkt ist seit dem Stand nach FIX-12 rot ("erst der Weg zurück, dann das Ende").
 | 31.12.2026 | S6 | S4e | In `SpielwerteTour.Startort` zählt ein Band in der Wand nicht mehr als Ausgangspunkt, sonst hieß der Start am El Capitan „Sickle Ledge“ |
 | 31.12.2026 | S6 | S4e | Die roten `KindheitSeitenTests` („kein Feld zum Weiterzeichnen“) sind behoben und wieder grün |
+
+S4e an Weltmodus (WM-EXPEDITIONEN, WM-EREIGNISSE): WeltTests.Nach_fuenfzig_Jahren stürzt mit "Dorthin führt kein Weg: Vinson" ab (ZeitthemaReisen.Plan, aufgerufen aus GeldFahrt.MussStehen). Sichtbar wird es, seit sich durch S4e (Punkt 35, E7) der Weltverlauf geändert hat. Vermutung, nicht geprüft: jemand wohnt schon in der Antarktis. Außerdem rot: drei FamilieFundeTests und WeiterspielenTests.Mit_dem_Kind ("Person 0 gehört nicht zur Welt", seit den Weltmodus-Änderungen) und WeltTests.Niemand_ist_auf_zwei.
+
+S4e an S4c: FixTests.C4_Stunde_fuer_Stunde und TeamTests.Die_genannten_Routen sind seit daf9c1d4 (FIX-12) rot.
+
+S4e an G1 (KARTEN-S): LagerTests.Packliste_fuer_echte_Wege ist seit dem neuen Yosemite-Blatt rot (4283 statt 4287).

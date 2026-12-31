@@ -148,3 +148,372 @@ Alle drei Karten: FERTIG ja, WIDERSPRUCHSFREI ja. Etappenblätter der drei Karte
 
 **Frage.** Sollen die Bahnen so breit bleiben? Vorschlag: ja, und am K2 die Häufigkeit eichen, nicht die Breite.
 
+## Teil 2, die übrigen 317 Karten (Weg A)
+
+**Alle 317 Karten sind nachgetragen.** Je Karte wurde danach verglichen: Es haben sich nur Bänder, Orte und die Güte der Lager geändert. Felder, Feldnummern, Nachbarn, Routen, Schwierigkeiten und Gefahren sind Wert für Wert gleich, ebenso die Lage aller alten Orte.
+
+| | Zahl |
+|---|---|
+| Karten mit Bändern | 230 von 317 |
+| Felder mit schmalem Band | 48.476 |
+| Felder, die ganz Band sind | 13.732 |
+| Neu markierte Stellen | 256 auf 62 Karten |
+| Berichtigte Lagerplätze | 148 auf 36 Karten |
+
+**Liste der Stellen:** 331 von 361 fertig (vorher 75), 25 offen, bei 5 fehlt der Berg. Von den 232 „nur Name“ sind 230 markiert, die übrigen kamen aus den 49 fehlenden.
+
+**Lagerplätze.** Auf den zehn Karten stand die Nummer des Lagers (bis 9) oder die Zahl der Betten einer Hütte (bis 143). Hütten sind jetzt gute Plätze, Lager ohne andere Angabe enge Plätze, Biwaks Notbiwaks. Dieselbe Regel gilt für einzelne bekannte Lager ohne Angabe auf weiteren Karten.
+
+### Offen gelassen, mit Grund
+
+| Grund | Stellen |
+|---|---|
+| Höhe nur geschätzt, in den Routen kein Name | Gipfelcouloir (Dhaulagiri), Diamirscharte, Bananengrat, Nuptse-Südwand, Bergschrund unter der Kain Face, Ausstiegsdach der Rébuffat, Große Terrasse (Grand Capucin), Quergang der Comici, Quergang der Cassin, Pichlriss, Coffin, Rickety Crack, Prow (Roraima) |
+| Das Feld dort passt nicht, zum Beispiel Eis statt Fels | Kinshofer-Wand, Prow (Mount Hunter), Niche, Bohrhakenquergang, Kamine der Solleder, Whymper-Felsen |
+| Keine passende Route oder Höhe auf der Karte | Colle del Leone, Mummery-Riss, Vire à Bicyclette, Râteau de Chèvre |
+| Keine bestimmte Route | Middle Peak Hotel |
+| An dieser Höhe liegt schon ein Lager | Turm des Westpfeilers (Makalu) |
+
+### Markiert, aber die Karte stimmt dort nicht ganz
+
+Diese Stellen stehen in den Daten beim Namen, deshalb sind sie markiert. Die Werte der Felder durfte ich in Weg A nicht ändern.
+
+| Was | Stellen |
+|---|---|
+| Fels fehlt, dort ist Eis oder Schnee | Erste Stufe (Everest), Felsband (Cho Oyu), Headwall (Cerro Torre), Erstes Felsband, Denali Pass und Windy Corner (Denali), Gipfelturm des Ogers, Summit Rocks (Aoraki), Travesía (Aconcagua) |
+| Eis fehlt | Schneefleck (Bugaboos) |
+| Scharte steiler als 60 Grad | Scharte am Broad Peak, Col de Peuterey, Col Moore, Col de la Paciencia, Brecha de los Italianos, Colle della Speranza, Col de la Conquista, Brèche Zsigmondy, Brèche Lory, Zimmers Fenster, Keyhole |
+| Mehr als 120 m höher oder tiefer als in der Liste | Französisches Couloir, Schwieriger Riss, Rampe, Brüchiges Band, Corti-Biwak, Rasoir, Mulattiera, Disappointment Cleaver, Brecha de los Italianos, Die Birne, Löw-Eisfeld, Hängender Gletscher, Browne Tower, Shaft, Upside-Down-Verschneidungen, Westwand (Siula Grande), Arrow Glacier, Bratpfanne, Salzburger Band, Linda-Gletscher, Tower Gap, Sphinx, Schwarze Türme, Westwand (Changabang), Sickle |
+
+Am Eiger liegen einige Stellen auf demselben Feld (Drittes Eisfeld und Todesbiwak, Brüchiges Band und Götterquergang), weil die Felder dort groß sind.
+
+### Prüfungen
+
+PRUEF2
+
+### Fragen
+
+1. **Stellen, an denen die Karte nicht stimmt** (Tabelle oben). Vorschlag: die neun ohne Fels jetzt an der Stelle berichtigen, das ändert nur je ein Feld. Den Rest erst, wenn eine Karte ohnehin neu gebaut wird.
+2. **Die 25 offenen Stellen.** Vorschlag: so lassen, bis jemand die Lage nachliest.
+
+### Tabelle je Karte
+
+| Karte | Schmales Band | Ganz Band | Stellen | Lager berichtigt |
+|---|---|---|---|---|
+| 01_everest | 273 | 306 | 25 | 6 |
+| 02_rolwaling_cho_oyu | 171 | 300 | 2 | 0 |
+| 03_broad_peak | 34 | 80 | 4 | 26 |
+| 05_mont_blanc | 1.126 | 229 | 23 | 10 |
+| 06_bluemlisalp | 1.893 | 218 | 0 | 0 |
+| 06_eiger_moench_jungfrau | 2.345 | 340 | 20 | 7 |
+| 07_matterhorn | 2.319 | 391 | 16 | 1 |
+| 07_weissmies | 299 | 57 | 0 | 0 |
+| 08_dolomiten_marmolada | 3.727 | 673 | 3 | 14 |
+| 08_tre_cime | 5.570 | 716 | 5 | 8 |
+| 100_southern_washington_cascades_mount_adams | 32 | 10 | 0 | 0 |
+| 100_southern_washington_cascades_mount_rainier | 530 | 104 | 4 | 1 |
+| 101_manaslu | 73 | 254 | 3 | 1 |
+| 102_colombian_andes_nevado_del_huila | 0 | 0 | 0 | 0 |
+| 102_colombian_andes_nevado_del_ruiz | 0 | 0 | 0 | 0 |
+| 102_colombian_andes_pico_simon_bolivar | 0 | 0 | 0 | 0 |
+| 102_colombian_andes_ritacuba_blanco | 0 | 0 | 0 | 1 |
+| 103_central_washington_cascades_mount_index | 173 | 47 | 0 | 0 |
+| 103_central_washington_cascades_mount_stuart | 85 | 10 | 0 | 0 |
+| 104_rakaposhi_haramosh | 31 | 157 | 1 | 0 |
+| 105_daxue_mountains | 6 | 70 | 0 | 0 |
+| 106_qionglai_mountains | 0 | 3 | 0 | 0 |
+| 107_shishapangma | 161 | 362 | 0 | 0 |
+| 108_batura_muztagh | 12 | 24 | 0 | 0 |
+| 109_himachal_himalaya_hanuman_tibba | 1 | 7 | 0 | 0 |
+| 109_himachal_himalaya_indrasan | 0 | 3 | 0 | 0 |
+| 10_fitz_roy_cerro_torre | 19 | 8 | 13 | 0 |
+| 110_lofoten | 102 | 15 | 0 | 0 |
+| 111_oregon_cascades_mount_hood | 28 | 5 | 0 | 0 |
+| 111_oregon_cascades_mount_jefferson | 7 | 1 | 0 | 0 |
+| 112_kashmir_himalaya_nun | 4 | 14 | 0 | 0 |
+| 112_kishtwar | 34 | 252 | 0 | 0 |
+| 113_southern_carpathians_costila | 2 | 0 | 0 | 0 |
+| 113_southern_carpathians_moldoveanu | 0 | 0 | 0 | 0 |
+| 114_lyngen_alps | 217 | 11 | 0 | 0 |
+| 115_victorian_alps | 0 | 0 | 0 | 0 |
+| 116_apennin | 0 | 3 | 0 | 0 |
+| 117_kebnekaise_massif | 0 | 2 | 0 | 0 |
+| 118_nordland_mountains | 34 | 9 | 0 | 0 |
+| 119_sierra_nevada | 1 | 2 | 0 | 0 |
+| 120_korsika | 261 | 83 | 0 | 0 |
+| 122_warrumbungles | 5 | 4 | 0 | 0 |
+| 123_eastern_arthur_range | 3 | 0 | 0 | 0 |
+| 124_chibinen | 1 | 0 | 0 | 0 |
+| 125_krimgebirge | 5 | 5 | 0 | 0 |
+| 126_tasmanien_cradle_mountain | 0 | 0 | 0 | 0 |
+| 126_tasmanien_frenchmans_cap | 16 | 2 | 0 | 0 |
+| 127_devils_tower | 4 | 0 | 2 | 0 |
+| 128_wadi_rum | 9 | 184 | 0 | 0 |
+| 129_tasman_peninsula | 0 | 0 | 0 | 0 |
+| 12_dhaulagiri | 2 | 40 | 3 | 0 |
+| 130_damaraland_spitzkoppe | 1 | 0 | 0 | 0 |
+| 131_squamish_sea_to_sky | 30 | 36 | 0 | 0 |
+| 132_tahquitz | 9 | 2 | 0 | 0 |
+| 133_orkney | 43 | 3 | 0 | 0 |
+| 134_meteora | 0 | 0 | 0 | 0 |
+| 135_verdon_gorge | 197 | 49 | 0 | 0 |
+| 136_mount_piddington | 0 | 0 | 0 | 0 |
+| 137_smith_rock_state_park | 9 | 2 | 0 | 0 |
+| 138_navajo_volcanic_field | 12 | 0 | 1 | 0 |
+| 139_castleton_tower | 5 | 0 | 0 | 0 |
+| 13_nanga_parbat | 16 | 38 | 7 | 0 |
+| 140_fisher_towers_the_titan | 195 | 87 | 0 | 0 |
+| 141_sierra_madre_oriental | 0 | 0 | 0 | 0 |
+| 142_adersbach_und_teplitz | 0 | 5 | 0 | 0 |
+| 143_arapiles_und_grampians_mount_arapiles | 0 | 0 | 0 | 0 |
+| 143_arapiles_und_grampians_taipan_wall | 0 | 0 | 0 | 0 |
+| 144_boehmisches_paradies | 0 | 1 | 0 | 0 |
+| 145_calanques | 41 | 22 | 0 | 0 |
+| 146_cornwall | 1 | 0 | 0 | 0 |
+| 147_battert | 1 | 0 | 0 | 0 |
+| 147_donautal | 0 | 2 | 0 | 0 |
+| 148_eldorado_flatirons | 17 | 6 | 0 | 0 |
+| 149_fontainebleau | 0 | 0 | 0 | 0 |
+| 14_deborah | 0 | 15 | 0 | 0 |
+| 14_denali | 18 | 101 | 17 | 1 |
+| 14_russell | 0 | 4 | 0 | 0 |
+| 150_franconia_notch | 3 | 1 | 0 | 0 |
+| 151_hells_gate | 0 | 0 | 0 | 0 |
+| 152_joshua_tree | 7 | 0 | 0 | 0 |
+| 153_krakauer_jura | 0 | 1 | 0 | 0 |
+| 154_la_pedriza | 0 | 1 | 0 | 0 |
+| 155_nideggen_in_der_eifel | 0 | 0 | 0 | 0 |
+| 156_ogawayama_yaneiwa | 0 | 2 | 0 | 0 |
+| 157_peak_district | 0 | 0 | 0 | 0 |
+| 158_peilstein | 0 | 2 | 0 | 0 |
+| 159_pfaelzer_felsenland | 0 | 0 | 0 | 0 |
+| 15_torres_del_paine | 0 | 7 | 1 | 0 |
+| 160_shawangunks | 0 | 0 | 0 | 0 |
+| 161_stolby_bei_krasnojarsk | 0 | 0 | 0 | 0 |
+| 162_suesca | 3 | 2 | 0 | 0 |
+| 163_cordillera_huayhuash | 0 | 0 | 3 | 1 |
+| 164_bugaboos | 30 | 10 | 2 | 0 |
+| 165_pamir_alai | 6 | 9 | 0 | 0 |
+| 166_saint_elias_mountains_mount_blackburn | 0 | 3 | 0 | 0 |
+| 166_saint_elias_mountains_mount_bona | 0 | 5 | 0 | 0 |
+| 166_saint_elias_mountains_mount_fairweather | 10 | 6 | 0 | 0 |
+| 166_saint_elias_mountains_mount_logan | 1 | 37 | 1 | 0 |
+| 166_saint_elias_mountains_mount_lucania | 0 | 2 | 0 | 0 |
+| 166_saint_elias_mountains_mount_saint_elias | 0 | 6 | 0 | 0 |
+| 166_saint_elias_mountains_mount_vancouver | 0 | 9 | 0 | 0 |
+| 167_masherbrum_mountains_k7 | 4 | 22 | 0 | 0 |
+| 168_panmah_muztagh | 15 | 18 | 1 | 7 |
+| 169_sentinel_range | 1 | 2 | 1 | 0 |
+| 16_wetterstein_und_karwendel | 2.011 | 212 | 1 | 0 |
+| 170_baffin_island_auyuittuq | 155 | 33 | 2 | 0 |
+| 171_kilimanjaro | 0 | 0 | 4 | 2 |
+| 172_cordillera_darwin_monte_darwin | 0 | 1 | 0 | 0 |
+| 172_cordillera_darwin_monte_italia | 0 | 0 | 0 | 0 |
+| 172_cordillera_darwin_monte_sarmiento | 0 | 0 | 0 | 1 |
+| 173_guiana_highlands | 18 | 9 | 0 | 0 |
+| 175_selkirk_mountains | 3 | 0 | 0 | 0 |
+| 176_sudirman_range | 3 | 2 | 1 | 0 |
+| 177_lord_howe_island | 2 | 0 | 1 | 0 |
+| 178_mackenzie_mountains | 2 | 8 | 0 | 1 |
+| 179_high_hindu_kush_baba_tangi | 0 | 11 | 0 | 0 |
+| 179_high_hindu_kush_noshaq | 78 | 161 | 0 | 36 |
+| 180_central_hindu_kush_koh_e_bandaka | 115 | 82 | 0 | 1 |
+| 180_central_hindu_kush_koh_i_marchech | 48 | 147 | 0 | 3 |
+| 180_central_hindu_kush_mir_samir | 50 | 32 | 0 | 1 |
+| 181_central_volcanic_zone_llullaillaco | 0 | 0 | 0 | 1 |
+| 181_central_volcanic_zone_monte_pissis | 0 | 0 | 0 | 0 |
+| 181_central_volcanic_zone_ojos_del_salado | 0 | 0 | 0 | 0 |
+| 182_hispar_muztagh_kunyang_chhish | 4 | 47 | 0 | 3 |
+| 183_waddington_range | 2 | 2 | 1 | 0 |
+| 184_mulanje_massif | 2 | 1 | 0 | 0 |
+| 185_central_mexican_volcanoes_la_malinche | 0 | 0 | 0 | 0 |
+| 185_central_mexican_volcanoes_nevado_de_toluca | 0 | 0 | 0 | 0 |
+| 185_central_mexican_volcanoes_pico_de_orizaba | 0 | 0 | 0 | 0 |
+| 185_central_mexican_volcanoes_popocatepetl | 0 | 0 | 0 | 0 |
+| 186_siachen_muztagh_rimo_i | 4 | 28 | 0 | 0 |
+| 186_siachen_muztagh_saltoro_kangri | 48 | 199 | 0 | 0 |
+| 187_southern_patagonian_icefield_cerro_mayo | 0 | 0 | 0 | 0 |
+| 187_southern_patagonian_icefield_cerro_murallon | 1 | 0 | 0 | 1 |
+| 187_southern_patagonian_icefield_lautaro | 0 | 0 | 0 | 0 |
+| 188_wind_river_range_gannett_peak | 81 | 13 | 0 | 0 |
+| 188_wind_river_range_wolfs_head | 392 | 22 | 1 | 0 |
+| 18_kaisergebirge | 370 | 67 | 4 | 0 |
+| 191_rwenzori | 2 | 1 | 0 | 0 |
+| 192_ganesh_und_sringi | 92 | 409 | 0 | 0 |
+| 193_western_kokshaal_too | 48 | 151 | 0 | 0 |
+| 194_baffin_island_scott_island_towers | 47 | 22 | 0 | 0 |
+| 194_baffin_island_walker_citadel | 24 | 49 | 0 | 0 |
+| 195_bhutan_himalaya_gangkhar_puensum | 2 | 14 | 0 | 0 |
+| 195_bhutan_himalaya_jomolhari | 6 | 36 | 0 | 0 |
+| 196_suedgroenland_tasermiut | 127 | 48 | 0 | 0 |
+| 197_academy_of_sciences_range | 1 | 1 | 1 | 0 |
+| 198_cordillera_occidental | 0 | 0 | 0 | 2 |
+| 199_fenriskjeften | 7 | 0 | 0 | 0 |
+| 19_berchtesgadener_alpen | 2.064 | 272 | 3 | 1 |
+| 200_high_atlas_jebel_toubkal | 0 | 1 | 0 | 0 |
+| 200_high_atlas_m_goun | 0 | 0 | 0 | 0 |
+| 201_kongur_shan_muztagh_ata | 11 | 7 | 0 | 0 |
+| 201_kongur_tagh | 5 | 35 | 0 | 0 |
+| 202_northern_patagonian_icefield_monte_san_lorenzo | 0 | 0 | 0 | 0 |
+| 202_northern_patagonian_icefield_monte_san_valentin | 0 | 0 | 0 | 1 |
+| 203_altai_belukha | 0 | 0 | 0 | 1 |
+| 203_altai_khueiten_peak | 0 | 0 | 0 | 0 |
+| 204_black_canyon_of_the_gunnison | 419 | 45 | 0 | 0 |
+| 205_ndoto_mountains | 1 | 0 | 0 | 1 |
+| 206_pirin | 0 | 0 | 0 | 0 |
+| 207_shakhdara_range | 194 | 62 | 0 | 0 |
+| 208_california_cascades | 11 | 2 | 0 | 0 |
+| 209_gurans_himal_api | 14 | 67 | 0 | 0 |
+| 209_gurans_himal_saipal | 9 | 29 | 0 | 0 |
+| 20_allgaeuer_und_lechtaler_alpen | 777 | 138 | 0 | 0 |
+| 211_meili_snow_mountains | 2 | 25 | 0 | 0 |
+| 212_olympus_massif | 0 | 2 | 0 | 0 |
+| 213_rila | 0 | 0 | 0 | 0 |
+| 215_trans_alay_range | 0 | 0 | 2 | 0 |
+| 216_wrangell_mountains | 0 | 2 | 0 | 0 |
+| 217_yazgulem_range | 0 | 0 | 0 | 0 |
+| 218_antarctic_peninsula | 2 | 0 | 0 | 0 |
+| 219_ellesmere_island_barbeau_peak | 0 | 0 | 0 | 0 |
+| 219_ellesmere_island_commonwealth_mountain | 0 | 0 | 0 | 0 |
+| 220_gangdise_kailash_range | 2 | 7 | 0 | 0 |
+| 222_olympic_mountains | 1 | 6 | 0 | 0 |
+| 223_ross_island_mount_erebus | 0 | 2 | 0 | 0 |
+| 223_ross_island_mount_terror | 0 | 0 | 0 | 0 |
+| 224_sawatch_range | 22 | 14 | 0 | 0 |
+| 225_vatnajoekull_oerfi | 2 | 2 | 0 | 0 |
+| 226_zion_canyon | 1.107 | 129 | 0 | 0 |
+| 227_colima_volcanic_complex | 0 | 0 | 0 | 0 |
+| 228_costa_rica | 0 | 0 | 0 | 0 |
+| 229_ethiopian_highlands_abuna_yosef | 0 | 0 | 0 | 0 |
+| 229_ethiopian_highlands_ras_dashen | 0 | 0 | 0 | 0 |
+| 230_guatemalan_highlands | 0 | 0 | 0 | 0 |
+| 231_heritage_range | 0 | 0 | 0 | 0 |
+| 232_huangshan_massif | 0 | 0 | 0 | 0 |
+| 233_jayawijaya_mountains_puncak_mandala | 0 | 0 | 0 | 0 |
+| 233_jayawijaya_mountains_puncak_trikora | 0 | 0 | 0 | 0 |
+| 234_labuche_lapche_kang_group | 1 | 8 | 0 | 0 |
+| 235_meru_massif | 0 | 0 | 0 | 0 |
+| 236_mount_cameroon | 0 | 0 | 0 | 0 |
+| 237_nalakankar_himal | 8 | 14 | 0 | 0 |
+| 238_namcha_barwa_himal | 15 | 42 | 0 | 0 |
+| 239_queen_alexandra_range_mount_elizabeth | 0 | 0 | 0 | 0 |
+| 239_queen_alexandra_range_mount_kirkpatrick | 0 | 0 | 0 | 0 |
+| 23_hohe_tauern_hochalmspitze | 60 | 25 | 0 | 0 |
+| 241_tibesti_emi_koussi | 0 | 0 | 0 | 0 |
+| 241_tibesti_tousside | 0 | 1 | 0 | 0 |
+| 242_yulong_snow_mountains | 0 | 1 | 0 | 0 |
+| 243_admiralty_mountains | 0 | 0 | 0 | 0 |
+| 244_hoggar_ahaggar | 0 | 0 | 0 | 0 |
+| 245_humboldt_mountains | 1 | 0 | 0 | 0 |
+| 246_royal_society_range | 0 | 1 | 0 | 0 |
+| 247_schweizerland | 0 | 4 | 0 | 0 |
+| 24_grossglockner_zillertal | 932 | 280 | 4 | 0 |
+| 250_virunga | 0 | 0 | 0 | 0 |
+| 251_watkins_range | 0 | 1 | 0 | 0 |
+| 25_dachstein | 668 | 75 | 1 | 0 |
+| 26_gesaeuse_und_hochschwab_heukuppe_rax | 208 | 54 | 0 | 0 |
+| 26_gesaeuse_und_hochschwab_planspitze | 410 | 35 | 0 | 0 |
+| 26_hochschwab | 211 | 44 | 0 | 0 |
+| 27_ortler_adamello_brenta | 1.967 | 322 | 6 | 1 |
+| 29_bernina_bergell | 757 | 404 | 4 | 1 |
+| 31_urner_alpen_wendenstoecke | 1.182 | 285 | 0 | 1 |
+| 32_alpstein | 413 | 81 | 0 | 0 |
+| 33_ecrins | 1.327 | 222 | 5 | 0 |
+| 34_vercors_und_chartreuse_dent_de_crolles | 115 | 20 | 0 | 0 |
+| 34_vercors_und_chartreuse_grand_veymont | 157 | 8 | 0 | 0 |
+| 35_gran_paradiso | 278 | 44 | 0 | 0 |
+| 36_cottische_alpen | 215 | 66 | 0 | 0 |
+| 37_grigna_und_resegone | 58 | 79 | 0 | 0 |
+| 38_mount_whitney | 699 | 141 | 2 | 0 |
+| 38_temple_crag | 229 | 35 | 0 | 0 |
+| 39_tuolumne | 596 | 117 | 0 | 1 |
+| 40_raetikon | 136 | 31 | 0 | 0 |
+| 41_silvretta | 87 | 11 | 0 | 0 |
+| 43_wildspitze_stubai | 529 | 210 | 0 | 0 |
+| 45_totes_gebirge | 302 | 39 | 0 | 0 |
+| 47_saechsische_schweiz | 17 | 13 | 0 | 0 |
+| 48_fraenkische_schweiz | 1 | 2 | 0 | 0 |
+| 49_hida_gebirge_hotaka_dake | 40 | 28 | 0 | 1 |
+| 49_hida_gebirge_norden | 121 | 75 | 0 | 0 |
+| 51_tanigawa_gebirge | 2 | 1 | 0 | 0 |
+| 52_akaishi_gebirge_aka_dake | 40 | 45 | 0 | 0 |
+| 54_fuji | 1 | 1 | 0 | 0 |
+| 55_uebrige_berge_in_japan_daisen | 1 | 1 | 0 | 0 |
+| 55_uebrige_berge_in_japan_myogi | 14 | 30 | 0 | 0 |
+| 55_uebrige_berge_in_japan_rishiri | 13 | 11 | 0 | 0 |
+| 56_fiordland | 130 | 70 | 0 | 0 |
+| 56_neuseelaendische_alpen_aoraki_mount_cook | 1.011 | 141 | 3 | 0 |
+| 56_neuseelaendische_alpen_mount_aspiring | 152 | 23 | 1 | 0 |
+| 56_neuseelaendische_alpen_mount_earnslaw | 2 | 4 | 0 | 0 |
+| 56_neuseelaendische_alpen_mount_whitcombe | 200 | 37 | 0 | 0 |
+| 57_arthurs_pass | 15 | 31 | 0 | 0 |
+| 58_vulkane_der_nordinsel_ruapehu | 4 | 8 | 0 | 0 |
+| 58_vulkane_der_nordinsel_taranaki | 17 | 16 | 0 | 0 |
+| 60_ben_nevis_und_glencoe | 7 | 2 | 4 | 0 |
+| 62_central_cairngorms | 0 | 0 | 0 | 0 |
+| 63_black_cuillin | 2 | 0 | 0 | 0 |
+| 64_lake_district | 11 | 0 | 1 | 0 |
+| 66_snowdonia | 17 | 12 | 0 | 0 |
+| 68_hohe_tatra | 390 | 95 | 0 | 0 |
+| 69_julische_alpen | 1.451 | 238 | 2 | 1 |
+| 70_steiner_alpen | 682 | 89 | 0 | 0 |
+| 71_pyrenaeen_aneto | 7 | 23 | 0 | 0 |
+| 71_pyrenaeen_mallos_de_riglos | 0 | 4 | 0 | 0 |
+| 71_pyrenaeen_pic_du_midi_d_ossau | 331 | 150 | 0 | 1 |
+| 72_katalonische_berge_montserrat | 44 | 62 | 0 | 0 |
+| 72_katalonische_berge_pedraforca | 7 | 6 | 0 | 0 |
+| 73_picos_de_europa | 130 | 121 | 2 | 0 |
+| 74_kaukasus_mount_bazarduezue | 0 | 0 | 0 | 0 |
+| 74_kaukasus_mount_elbrus | 0 | 0 | 0 | 0 |
+| 74_kaukasus_mount_kazbek | 1 | 0 | 0 | 0 |
+| 74_kaukasus_tebulosmta | 0 | 0 | 0 | 0 |
+| 74_kaukasus_ushba | 4 | 0 | 3 | 0 |
+| 75_north_cascades_early_winters_spires | 321 | 29 | 0 | 0 |
+| 75_north_cascades_mount_baker | 347 | 66 | 0 | 1 |
+| 76_front_range | 235 | 46 | 5 | 0 |
+| 77_teton_range | 1.015 | 58 | 4 | 0 |
+| 78_banff_und_bow_valley | 59 | 24 | 0 | 0 |
+| 78_kanadische_rockies_mount_assiniboine | 23 | 2 | 1 | 0 |
+| 78_kanadische_rockies_mount_edith_cavell | 0 | 1 | 0 | 0 |
+| 78_kanadische_rockies_mount_robson | 1 | 0 | 1 | 0 |
+| 78_kanadische_rockies_mount_temple | 2 | 1 | 1 | 0 |
+| 78_kanadische_rockies_north_twin_peak | 0 | 1 | 1 | 0 |
+| 80_white_mountains_und_maine_katahdin | 4 | 1 | 0 | 0 |
+| 80_white_mountains_und_maine_mount_washington | 0 | 0 | 0 | 0 |
+| 81_ala_archa_kyrgyz_ala_too | 114 | 51 | 0 | 0 |
+| 82_transili_alatau | 126 | 133 | 0 | 0 |
+| 83_jotunheimen | 296 | 36 | 0 | 0 |
+| 84_romsdal_alps | 339 | 25 | 1 | 0 |
+| 85_bariloche_mit_frey_cerro_catedral | 5 | 0 | 0 | 0 |
+| 85_bariloche_mit_frey_tronador | 1 | 0 | 0 | 0 |
+| 86_cordon_del_plata | 0 | 0 | 0 | 0 |
+| 87_cajon_del_maipo | 0 | 0 | 0 | 0 |
+| 88_cordillera_blanca_huascaran_sur | 0 | 0 | 4 | 0 |
+| 88_cordillera_blanca_ranrapalca | 0 | 0 | 0 | 0 |
+| 89_mount_kenya | 3 | 0 | 3 | 0 |
+| 90_drakensberg_champagne_castle | 2 | 3 | 0 | 0 |
+| 90_drakensberg_giant_s_castle | 4 | 0 | 0 | 0 |
+| 90_drakensberg_mont_aux_sources | 8 | 14 | 0 | 0 |
+| 91_tafelberg_bei_kapstadt | 12 | 27 | 0 | 0 |
+| 92_cederberg | 5 | 1 | 0 | 0 |
+| 93_snowy_mountains | 0 | 0 | 0 | 0 |
+| 94_garhwal_himalaya_meru_peak | 200 | 461 | 2 | 0 |
+| 94_garhwal_himalaya_panchachuli_ii | 4 | 28 | 0 | 0 |
+| 94_nanda_devi_und_kumaon | 158 | 369 | 3 | 0 |
+| 95_kangchenjunga | 57 | 97 | 5 | 0 |
+| 96_cotopaxi | 0 | 0 | 1 | 0 |
+| 96_ecuadorian_andes_antisana | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_cayambe | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_chimborazo | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_el_altar_el_obispo | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_illiniza_sur | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_rucu_pichincha | 0 | 0 | 0 | 0 |
+| 96_ecuadorian_andes_sangay | 0 | 0 | 0 | 0 |
+| 97_cordillera_real_huayna_potosi | 0 | 0 | 0 | 0 |
+| 97_cordillera_real_illampu | 0 | 0 | 0 | 0 |
+| 97_cordillera_real_illimani | 0 | 0 | 0 | 0 |
+| 98_principal_cordillera_aconcagua | 0 | 0 | 5 | 0 |
+| 98_principal_cordillera_cerro_juncal | 0 | 0 | 0 | 0 |
+| 98_principal_cordillera_cerro_mercedario | 0 | 2 | 0 | 0 |
+| 98_principal_cordillera_cerro_tupungato | 0 | 0 | 0 | 0 |
+| 99_central_tien_shan | 31 | 43 | 2 | 0 |
