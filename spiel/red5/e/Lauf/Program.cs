@@ -19,6 +19,20 @@ void Wertung(Spielkern k, Bergtour t)
 
 switch (args.Length > 0 ? args[0] : "")
 {
+    case "wert":   // was ein Gipfel fuers Ansehen zaehlt; stdin: "karte|Name"
+    {
+        string z; while ((z = Console.ReadLine()) != null)
+        {
+            var t = z.Split('|'); using var k = W.Neu(t[0], Zahl("jahr", 1990), 1); var g = k.Gelaende!;
+            for (int i = 0; i < g.Orte.Count; i++)
+            {
+                var o = g.Orte[i]; if (o.Art != "gipfel" || o.Name != t[1]) continue;
+                var a = k.Tourwertung.Buch.Gipfel(i);
+                Console.WriteLine($"{t[0]}: {o.Name} {o.Z:0} m -> Bergwert {a.Ruhm:0}, Ansehen {a.Szene:0}, Eintrag '{a.Id}'");
+            }
+        }
+        break;
+    }
     case "tour":   // eine ganze Tour mit allen Texten und Bericht
     {
         int jahr = Zahl("jahr", 1990); long saat = Zahl("saat", 1);

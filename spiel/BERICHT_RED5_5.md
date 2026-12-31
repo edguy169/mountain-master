@@ -49,6 +49,28 @@ Prüfprogramm: `spiel/red5/e/Lauf` (ändert nichts am Spiel). Einmal bauen:
 - 6 Routenkennungen gibt es zweimal für verschiedene Berge (Mitre Peak K2 und Fiordland, Mount Russell Alaska und Sierra, Mount Baker und Ruwenzori, je Aufstieg und Abstieg). Eine Folge im Spiel habe ich nicht nachgestellt (**Verdacht**).
 - **Verdacht:** Auf den höchsten Gipfeln ist der Sommer kaum wärmer als der Mai (Everest August −27 °C, Mai −28 °C, Januar −34 °C). Üblich genannt werden für den Sommer rund −19 °C. Ohne Quelle, mit `dotnet $L klima KHUMBU_MAHALANGUR_HIMAL:8849 --monat 8` nachzumessen.
 
+### E5. Oben gewesen, aber kein Gipfel und oft gar kein Ansehen
+Art 27, auch Art 10. Schwere A.
+
+**Was der Spieler erlebt.** Er klettert die Route bis zum Ende, liest "Du warst oben", im Bericht steht aber nur "Ende der Linie: eine Stelle auf 380 m". Kein Gipfel. Bei vielen Felsen gibt es dafür 0 Ansehen und 0 Ruhm.
+
+**Nachstellen.** `L=spiel/red5/e/Lauf/bin/Release/net10.0/Lauf.dll`
+- Teufelsturm: `dotnet $L tour --karte massiv_47_saechsische_schweiz --route ROUTE_TEUFELSTURM_ALTER_WEG --jahr 1995 --stufe 8 --saat 1` (Ansehen 0).
+- Pillar Rock, Ostgipfel des Elbrus u. a.: `dotnet $L kurz --karte <Karte> --route <Route> --jahr 2005 --stufe 8 --zahl 1 --wertung`.
+- Matterhorn: `dotnet $L tour --karte massiv_07_matterhorn --route ROUTE_MATTERHORN_ZMUTT_RIDGE --jahr 2005 --stufe 8 --saat 1` (Ansehen 14, aber kein Gipfel im Bericht).
+
+**Erwartet.** Wer die Route ganz klettert, steht auf dem Gipfel.
+
+**Bekommen.** Stichprobe: 30 Gipfel, deren Höhe in der Gipfelliste nicht zur Karte passt, je eine Tour, alle oben: **20 ohne jede Wertung**. Darunter Teufelsturm, Pillar Rock, Presten, Mallos de Riglos, Meteora, Escalès (Verdon), Elbrus Ostgipfel.
+
+**Ursache.** (1) `kern/Entscheiden/Bergtour.cs` trägt einen Gipfel nur ein, wenn das letzte Feld der Route genau das Gipfelfeld ist. Liegt das Ende wenige Meter daneben, fehlt der Gipfel. (2) Die Ersatzrechnung in `kern/Wert/Tourwertung.cs` sucht den Berg über die Kennung aus der Gipfelliste. Die wird nur gefunden, wenn die Listenhöhe auf 40 m zur Karte passt. Bei vielen Klettergebieten steht in der Liste die Höhe 0 (Teufelsturm) oder eine andere Höhe (Pillar Rock 892, Karte 780).
+
+**Wo noch.** 1.344 von 6.890 Routen enden höchstens 60 m neben und 25 m unter oder über dem Gipfelfeld (289 Gipfel, `python3 spiel/red5/e/knapp_am_gipfel.py`). Bei 283 davon (90 Gipfel) passt die Liste nicht, dort ist 0 Ansehen zu erwarten. Bei den übrigen fehlt der Gipfel im Bericht und in den Rekorden für den Berg.
+
+**Nebenbefund.** Weil die Listenhöhe nicht passt, zählen Teufelsturm, Barbarine, Schrammsteine, The Trapps, Escalès, En-Vau, Asselstein, Pillar Rock und Tahquitz auch bei sonst richtiger Wertung nur 10 statt 40 Ansehen (`printf 'massiv_47_saechsische_schweiz|Barbarine\n' | dotnet $L wert`).
+
+**Vorschlag.** Den Gipfel auch dann eintragen, wenn die Route ihn als Ziel hat und unmittelbar daneben endet. Den Wert über die Kennung des Ziels suchen statt über die Höhe, oder die Höhen in der Liste nachtragen.
+
 ## Art 27 Eingangsdaten: was versucht wurde
 | Gegenstand | Geprüft | Ergebnis |
 |---|---|---|
