@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Prüfskripte von RED5-C. Nimmt die Hilfen aus kern.tests mit, ändert am Spiel nichts.
+       Bauen: dotnet build in Release    Aufruf steht in Start.cs. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>pruef</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\kern\kern.csproj" />
+    <Compile Include="..\..\..\fenster\Protokoll.cs" LinkBase="Fenster" />
+    <Compile Include="..\..\..\kern.tests\**\*.cs" Exclude="..\..\..\kern.tests\bin\**;..\..\..\kern.tests\obj\**;..\..\..\kern.tests\Program.cs" LinkBase="Aus" />
+  </ItemGroup>
+</Project>
