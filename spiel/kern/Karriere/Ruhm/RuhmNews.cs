@@ -112,14 +112,22 @@ public sealed partial class Ruhmthema
             if (e.Immer || eigen || bekannt || e.Neu && e.Wert >= huerde) seite.Add((e, eigen, bekannt));
         }
         if (seite.Count == 0) return; int n = 0;
-        var fertig = seite.OrderByDescending(x => x.Eigen).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Immer).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).Select(x => new Zeitungsmeldung(x.E.Tag, x.E.Art, x.E.Text, x.E.Ziel, x.E.Wer, n++ < _gross)).ToArray();
+        var reihe = seite.OrderByDescending(x => x.Eigen).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Immer).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).Select(x => x.E).ToList();
+        // Neue Bücher und Filme eines Monats stehen in einer Zeile, dort, wo der wichtigste davon stünde. Nur Bestseller bekommen eine eigene
+        var werke = reihe.Where(e => e.Text.Schluessel is "karriere_ruhm.news_buch" or "karriere_ruhm.news_film").ToArray(); bool zusammen = werke.Length > 1;
+        var fertig = reihe.Where(e => !zusammen || e == werke[0] || !werke.Contains(e)).Select(e => zusammen && e == werke[0] ? Werke(werke, n++ < _gross) : new Zeitungsmeldung(e.Tag, e.Art, e.Text, e.Ziel, e.Wer, n++ < _gross)).ToArray();
         _liegt.Add(new Zeitungsausgabe(jahr, monat, fertig)); if (K.Lage == Lebenslage.Zuhause) Liefere();
+    }
+    private Zeitungsmeldung Werke(Ereignis[] l, bool gross)
+    {
+        bool buch = l.Any(e => e.Text.Schluessel == "karriere_ruhm.news_buch"), film = l.Any(e => e.Text.Schluessel == "karriere_ruhm.news_film");
+        return new Zeitungsmeldung(l[0].Tag, Newsart.Buch, Ruhmtexte.Von(buch && film ? "karriere_ruhm.news_neue_buecher_filme" : buch ? "karriere_ruhm.news_neue_buecher" : "karriere_ruhm.news_neue_filme", ("liste", string.Join(", ", l.Select(e => e.Text.Werte["wer"] + " (" + e.Text.Werte["ziel"] + ")").Distinct())), ("zahl", l.Length)), "", l.SelectMany(e => e.Wer).Distinct().ToArray(), gross) { Ziele = l.Select(e => e.Ziel).Distinct().ToArray() };
     }
     /// <summary>Die Zeitung liegt zuhause. Wer unterwegs ist, liest sie erst nach der Rückkehr.</summary>
     private void Liefere() { foreach (var a in _liegt.ToArray()) { _zeitung.Add(a); if (K.SpielerLebt) Melde(new ZeitungDa(a.Jahr, a.Monat)); } _liegt.Clear(); }
 
     public IReadOnlyList<Zeitungsausgabe> Zeitung => _zeitung;
-    public IReadOnlyList<Zeitungsmeldung> NewsUeber(string ziel) => _zeitung.SelectMany(a => a.Meldungen).Where(m => m.Ziel == ziel).ToArray();
+    public IReadOnlyList<Zeitungsmeldung> NewsUeber(string ziel) => _zeitung.SelectMany(a => a.Meldungen).Where(m => m.Ziel == ziel || m.Ziele.Contains(ziel)).ToArray();
 
     // ---- Neuerungen in der Welt (P327) -------------------------------------------------------------------------------------------------------------------
 
@@ -139,8 +147,8 @@ public sealed partial class Ruhmthema
 
     // ---- Spielstand --------------------------------------------------------------------------------------------------------------------------------------
 
-    private static JsonArray Ausgaben(IEnumerable<Zeitungsausgabe> l) => new(l.Select(a => (JsonNode?)new JsonArray(a.Jahr, a.Monat, new JsonArray(a.Meldungen.Select(m => (JsonNode?)new JsonArray(m.Tag.DayNumber, (int)m.Art, Textstand.Schreibe(m.Text), m.Ziel, Zahlen(m.Wer), m.Gross)).ToArray()))).ToArray());
-    private static IEnumerable<Zeitungsausgabe> Ausgaben(JsonNode? l) => l!.AsArray().Select(a => new Zeitungsausgabe(a![0]!.GetValue<int>(), a[1]!.GetValue<int>(), a[2]!.AsArray().Select(m => new Zeitungsmeldung(DateOnly.FromDayNumber(m![0]!.GetValue<int>()), (Newsart)m[1]!.GetValue<int>(), Textstand.Lies(m[2]!.AsArray()), m[3]!.GetValue<string>(), Zahlen(m[4]), m[5]!.GetValue<bool>())).ToArray()));
+    private static JsonArray Ausgaben(IEnumerable<Zeitungsausgabe> l) => new(l.Select(a => (JsonNode?)new JsonArray(a.Jahr, a.Monat, new JsonArray(a.Meldungen.Select(m => (JsonNode?)new JsonArray(m.Tag.DayNumber, (int)m.Art, Textstand.Schreibe(m.Text), m.Ziel, Zahlen(m.Wer), m.Gross, new JsonArray(m.Ziele.Select(z => (JsonNode?)z).ToArray()))).ToArray()))).ToArray());
+    private static IEnumerable<Zeitungsausgabe> Ausgaben(JsonNode? l) => l!.AsArray().Select(a => new Zeitungsausgabe(a![0]!.GetValue<int>(), a[1]!.GetValue<int>(), a[2]!.AsArray().Select(m => new Zeitungsmeldung(DateOnly.FromDayNumber(m![0]!.GetValue<int>()), (Newsart)m[1]!.GetValue<int>(), Textstand.Lies(m[2]!.AsArray()), m[3]!.GetValue<string>(), Zahlen(m[4]), m[5]!.GetValue<bool>()) { Ziele = m.AsArray().Count > 6 ? m[6]!.AsArray().Select(z => z!.GetValue<string>()).ToArray() : Array.Empty<string>() }).ToArray()));
     private void SchreibeNews(JsonObject teil)
     {
         teil["zeitung"] = Ausgaben(_zeitung); teil["liegt"] = Ausgaben(_liegt);
