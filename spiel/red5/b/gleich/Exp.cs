@@ -25,6 +25,7 @@ public static class ExpGleich
             k.Koerperregeln.BeginneTour(k.Koerper(kl.Nummer), k.Wuerfel, beginn, basis); var m = k.Mitglied(kl.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teile), 6); leute.Add(new Mitglied(m.Geher, m.Wesen) { Blick = m.Blick, Karte = m.Karte, Ziel = Zielgewicht.Gross, Vertraut = m.Vertraut, Mag = m.Mag, Spieler = i == platz }); leute[^1].Karte!.Lerne(linie.Felder, 3);
         }
         var ht = k.StelleHochtraeger(EverestKarte.Ziel, Spielkern.Hochtraegerwunsch(traeger), basis, beginn, "Nepal"); leute.AddRange(ht); var htn = ht.Select(h => h.Nummer).ToHashSet();
+        if (Umgedreht) { var r = new List<Mitglied> { leute[0] }; r.AddRange(leute.Skip(1).Take(kletterer - 1).Reverse()); r.AddRange(leute.Skip(kletterer).Reverse()); leute = r; }
         var v = k.PlaneExpedition(leute[0].Nummer, leute, htn, linie, beginn, flaschen);
         if (v is null) return null;
         var e = k.BeginneExpedition(v, leute, htn, leute[0].Nummer, beginn, tage, 18);
@@ -38,7 +39,7 @@ public static class ExpGleich
             spur.Append($"{e.TagNr}:{string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))}/{e.Gipfel.Count} ");
             aus?.WriteLine($"Tag {e.TagNr,2} {e.Berg.Wetter(e.Heute),-8} {string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))} Gipfel {e.Gipfel.Count}");
         }
-        return new Ende(e.Oben.Count > 0, e.Oben.Count, e.Leute.Count(x => !x.M.Lebt), e.TagNr, e.Stand.ToString(), e.Leute.Count, e.SchnelleZuege, fragen, spur.ToString(), e.Leute.Count(x => x.Nummer == leute[1].Nummer && !x.M.Lebt));
+        Letzte = e; return new Ende(e.Oben.Count > 0, e.Oben.Count, e.Leute.Count(x => !x.M.Lebt), e.TagNr, e.Stand.ToString(), e.Leute.Count, e.SchnelleZuege, fragen, spur.ToString(), e.Leute.Count(x => x.Nummer == leute[1].Nummer && !x.M.Lebt));
     }
 
     // "Das dauert noch ungefaehr N Tage" (Weg) gegen die Tage, bis der Weg wirklich fertig ist
@@ -51,6 +52,27 @@ public static class ExpGleich
         foreach (var g in Dauern.GroupBy(x => x.Mal).OrderBy(g => g.Key)) Console.WriteLine($"  angesagt {g.Key} Tage: {g.Count()} mal, wirklich Mitte {g.Select(x => x.Echt).Order().ElementAt(g.Count() / 2)}, laengstens {g.Max(x => x.Echt)}");
     }
     static string Kurz(List<(int Mal, int Echt)> t) => t.Count == 0 ? "-" : $"genau oder frueher {t.Count(x => x.Echt <= x.Mal)}, bis doppelt {t.Count(x => x.Echt > x.Mal && x.Echt <= 2 * x.Mal)}, mehr als doppelt {t.Count(x => x.Echt > 2 * x.Mal)}";
+    public static bool Umgedreht; public static Expedition Letzte; public static List<int> Reihenfolge;
+    public static void Reihe(int zahl, int welche)
+    {
+        using var k = EverestKarte.Kern(); var f = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }[welche];
+        var s = new double[2, 4]; var platz = new double[2, 3]; int n = 0;
+        int start = int.TryParse(Environment.GetEnvironmentVariable("START"), out var st) ? st : 0;
+        for (int nr = start; nr < start + zahl; nr++)
+        {
+            var e = new Ende[2];
+            for (int i = 0; i < 2; i++)
+            {
+                Umgedreht = i == 1; e[i] = Eine(k, nr, f.Kl, f.Tr, f.Ko, f.Fl, -1); if (e[i] is null) break;
+                s[i, 0] += e[i].Oben ? 1 : 0; s[i, 1] += e[i].ObenZahl; s[i, 2] += e[i].Tote; s[i, 3] += e[i].Tage;
+                // Vorderes und hinteres Drittel der Liste (ohne Leiter): wer kommt hinauf?
+                var kl = Letzte.Leute.Where(x => !x.Hochtraeger).Skip(1).ToList(); int d = Math.Max(1, kl.Count / 3);
+                platz[i, 0] += kl.Take(d).Count(x => x.WarOben); platz[i, 1] += kl.Skip(kl.Count - d).Count(x => x.WarOben);
+            }
+            Umgedreht = false; if (e[0] != null) n++;
+        }
+        Console.WriteLine($"{f}: {n} Paare, Expeditionen mit Gipfel {s[0, 0]}/{s[1, 0]}, Leute oben {s[0, 1]}/{s[1, 1]}, Tote {s[0, 2]}/{s[1, 2]}, Tage {s[0, 3]}/{s[1, 3]}; oben im vorderen/hinteren Drittel: normal {platz[0, 0]}/{platz[0, 1]}, umgedreht {platz[1, 0]}/{platz[1, 1]}");
+    }
     public static void Lauf(int zahl, int welche, int ab)
     {
         using var k = EverestKarte.Kern();

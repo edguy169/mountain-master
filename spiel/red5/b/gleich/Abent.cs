@@ -1,4 +1,5 @@
 using MountainMaster.Kern;
+using Kern = MountainMaster.Kern;
 using MountainMaster.Kern.Abenteuer;
 using MountainMaster.Tests.Abenteuer;
 
@@ -48,6 +49,23 @@ static class AbGleich
             q.Sort(); if (q.Count > 0) Console.WriteLine($"{a.Kurz}: n {q.Count}, echt/angezeigt Mitte {q[q.Count / 2]:0.00}, von {q[0]:0.00} bis {q[^1]:0.00}; Beispiel angezeigt {roh[0].Item1:0} echt {roh[0].Item2}");
         }
         alle.Sort(); Console.WriteLine($"GESAMT Leute {leute}: {alle.Count} Vergleiche, Mitte {alle[alle.Count / 2]:0.00}, ein Zehntel unter {alle[alle.Count / 10]:0.00}, ein Zehntel über {alle[alle.Count * 9 / 10]:0.00}, mehr als 20 % länger: {alle.Count(x => x > 1.2)}");
+    }
+    public static void Reihe(int seeds, int leute)
+    {
+        var s = new double[2, 4]; int n = 0, gleich = 0;
+        using var k0 = MountainMaster.Tests.KletterHilfe.Neu(7); foreach (var a in k0.Abenteuerregeln.Alle) foreach (int p in new[] { 5, 8 }) for (int nr = 0; nr < seeds; nr++)
+        {
+            var spur = new string[2];
+            for (int i = 0; i < 2; i++)
+            {
+                using var k = MountainMaster.Tests.KletterHilfe.Neu(7); int j = a.VergleichJahr; var team = Abenteuerlauf.Team(k, p, leute, j, false); if (i == 1) team = team.Reverse().ToArray();
+                var t = k.BeginneAbenteuer(a.Ziel, Kern.Abenteuer.Abenteuerregeln.Los(a, j).AddDays(nr % 11 - 5), team, saat: 1000 + nr);
+                var sb = new System.Text.StringBuilder(); while (!t.Fertig && t.TagNr < 3000) { t.Tag(); if (t.Tage.Count > 0) sb.Append($"{t.Tage[^1].Tat}{t.Tage[^1].BisKm:0} "); t.Ereignisse.Clear(); }
+                var alle = t.Gruppen.SelectMany(g => g.Leute).ToArray(); s[i, 0] += t.AmZiel.Count; s[i, 1] += alle.Count(l => !l.Lebt); s[i, 2] += t.Gruppen.Where(g => g.Stand == Kern.Abenteuer.Abenteuerstand.Gerettet).Sum(g => g.Lebende.Count()); s[i, 3] += t.TagNr; spur[i] = sb.ToString(); k.BeendeAbenteuer();
+            }
+            n++; if (spur[0] == spur[1]) gleich++;
+        }
+        Console.WriteLine($"Abenteuer {n} Paare, {leute} Leute: am Ziel {s[0, 0]}/{s[1, 0]}, Tote {s[0, 1]}/{s[1, 1]}, gerettet {s[0, 2]}/{s[1, 2]}, Tage {s[0, 3]}/{s[1, 3]}, gleicher Weg {gleich}");
     }
     public static void Lauf(int seeds, int leute, string nur)
     {

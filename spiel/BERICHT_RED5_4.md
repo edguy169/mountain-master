@@ -1,18 +1,50 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 5. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Zwischenbericht 6, alle Punkte 5 bis 8 bearbeitet. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
-1. An großen Wänden und hohen Bergen spielt das Spiel nach anderen Regeln, sobald deine Figur dabei ist. Wer die Tour bis zum Ende überspringt, kommt mit derselben Seilschaft bis zu dreimal so oft oben an wie ohne Spielerfigur.
-2. Deine Figur wird nie schneeblind. Sie bekommt nur den Satz, dass die Brille fehlt, und sonst passiert nichts.
-3. In der Expedition dreht deine Figur beim Gipfelgang nie von selbst um und wird auch nicht gewarnt. Am Everest ohne Flaschen stirbt sie dadurch als Mitglied in 10 von 80 Läufen, als anderer Kletterer nur in 2.
-4. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
+1. **Am schwersten:** Stehen drei oder mehr Gruppen an derselben engen Stelle, stellen sich die Wartenden immer wieder hintereinander an und keine geht los. Von drei gleich starken Teams kommt dann nur das erste hinauf (10 von 30 statt 30 von 30). Das kann auch deine Gruppe treffen.
+2. An großen Wänden und hohen Bergen spielt das Spiel nach anderen Regeln, sobald deine Figur dabei ist. Wer die Tour bis zum Ende überspringt, kommt mit derselben Seilschaft bis zu dreimal so oft oben an wie ohne Spielerfigur.
+3. Deine Figur wird nie schneeblind. Sie bekommt nur den Satz, dass die Brille fehlt, und sonst passiert nichts.
+4. In der Expedition dreht deine Figur beim Gipfelgang nie von selbst um und wird auch nicht gewarnt. Am Everest ohne Flaschen stirbt sie dadurch als Mitglied in 10 von 80 Läufen, als anderer Kletterer nur in 2.
 5. Im Abenteuer kann deine Gruppe viel früher Hilfe rufen als eine Gruppe ohne dich. In 400 gleichen Läufen starben ohne dich 30 Leute, mit dir 6.
-6. Die Schneebrille und die Handschuhe kann man nur auf einer Bergtour verlieren. In Expeditionen und Abenteuern wird deshalb nie jemand schneeblind.
-7. In der Expedition steht oft "Das dauert noch ungefähr 1 Tag" oder 2 oder 3. In 25 von 59 Fällen dauerte es mehr als doppelt so lang, einmal 21 statt 3 Tage. Die Zeiten bis zum Gipfel am Berg und im Abenteuer passen dagegen meistens.
+6. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
+7. Die Schneebrille und die Handschuhe kann man nur auf einer Bergtour verlieren. In Expeditionen und Abenteuern wird deshalb nie jemand schneeblind.
+8. In der Expedition steht oft "Das dauert noch ungefähr 1 Tag" oder 2 oder 3. In 25 von 59 Fällen dauerte es mehr als doppelt so lang, einmal 21 statt 3 Tage. Die Zeiten bis zum Gipfel am Berg und im Abenteuer passen dagegen meistens.
+9. Wenn sich eine Gruppe teilt, stehen manche Meldungen mit einer früheren Uhrzeit hinter späteren.
+
+Die Reihenfolge der Leute in der Liste ändert am Gesamtergebnis nichts.
 
 ## Funde
+
+### F8 (Art 17 und 18, Schwere A) Ab zwei Wartenden kommt an der engen Stelle keiner mehr los
+
+**Was der Spieler erlebt.** Er schickt weitere Teams auf seine Route. Die Gruppen stehen stundenlang an derselben Stelle, oft mehr als einen Tag, bei voller Kraft, und kehren dann um. Geht der Spieler selbst 20 Minuten nach zwei anderen Teams los, hängt er auch fest.
+
+**Nachstellen.** Gleich.dll aus `./stellen_bauen.sh` (spiel/red5/b), Karte Eiger, 1966, Saat 9 bis 18, gutes Wetter am Starttag, je 2 Leute, 4 Tage lang gerechnet.
+
+| Lauf | Gruppen oben | mehr als 6 Stunden an einer Stelle |
+|---|---|---|
+| `teamzahl 10 Mittellegi 7`, 1 Team | 10 von 10 | 0 |
+| 2 Teams gleichzeitig | 20 von 20 | 0 |
+| 3 Teams gleichzeitig | 10 von 30 | 20 |
+| 4 Teams gleichzeitig | 10 von 40 | 30 |
+| 3 Teams, je 20 Minuten Abstand | 16 von 30 | 16 |
+| `teammenue 10 Mittellegi`, 3 Teams mit den Startzeiten, die das Spiel selbst vergibt (alle 03:30) | 10 von 30 | 20 |
+| `teammenue 10 Westflanke`, 3 gleich starke | 10 von 30 | 20 |
+| `teammenue 10 Westflanke`, Stärke 6, 7, 8 (Start 02:00, 04:00, 05:00) | 18 von 30 | 20 |
+| `teamspieler 10 Mittellegi 0.33`, Spieler 20 Minuten nach 2 Teams | Spieler 1 von 10 (allein oder nach 1 Team 10 von 10) | Spieler 10 |
+
+`teamspur 0 Mittellegi 7 4` mit `SCHRITTE=2`: Das zweite Team steht vom 01.07. 03:29 bis 02.07. 05:23 an Stelle 0, wartet immer wieder rund 86 Minuten, hat volle Kraft und geht dann hinunter.
+
+**Erwartet.** Konzept Zeile 15206: "An einer Engstelle geht zuerst, wer zuerst da ist." Zeile 10472: Sie warten, das kostet Zeit. Also warten, bis die vordere Gruppe durch ist, und dann gehen.
+
+**Ursache, gegengeprüft.** spiel/kern/Teams/Gemeinschaft.cs, `Besetzt`: Wer wartet, bekommt einen Platz in der Schlange (`_reserviert`). Beim nächsten Nachsehen zählt er auch die Plätze derer mit, die sich nach ihm angestellt haben, und wartet hinter ihnen. Die tun dasselbe. In einer Kopie ohne diese Zeile: `teammenue` Mittellegi 3 gleiche Teams 30 von 30 statt 10, Westflanke 30 statt 10, kein Warten über 6 Stunden mehr. (Die Zeile einfach zu streichen ist nicht die Lösung, dann gibt es keine Schlange mehr.)
+
+**Wo noch.** Jede Gruppe in der Nähe des Spielers geht durch `Besetzt`, auch die Gruppen, die das Spiel selbst hinschickt: `teamspiel 5 massiv_06_eiger_moench_jungfrau 1990 7` gibt bei 1.373 Gruppen 8 mit mehr als 6 Stunden an einer Stelle (längstens 90,5 Stunden), in der Kopie ohne die Zeile noch 1 (10,4 Stunden). 1966: 3 von 803. Expeditionen mit mehreren Teams: nicht gemessen.
+
+**Vorschlag.** Beim Warten nur die zählen, die früher da waren als man selbst (Ankunftszeit merken, bei Gleichstand die Teamnummer). Gilt für alle gleich.
 
 ### F1 (Art 1, Schwere A) Mit Spielerfigur fällt das Übernachten und das Umkehren nach dem ersten Tag weg
 
@@ -99,20 +131,6 @@ Der Rest von 5 gegen 2 kommt aus anderen Stellen, darunter F4.
 
 **Vorschlag.** Dem Spieler die Einschätzung als Frage zeigen (umkehren oder weiter). Wird er nicht gefragt (überspringen), entscheidet seine Figur wie alle anderen.
 
-### F4 (Art 1, Schwere B) Als Mitglied wird der Spieler nie gefragt, ob er heimgeht oder weitermacht
-
-**Was der Spieler erlebt.** Andere gehen heim, wenn sie genug haben, oder steigen nach einem Todesfall aus. Er bleibt immer dabei, ohne Knopf dafür.
-
-**Nachstellen.** `JAHR=1980 AUS=alle dotnet .../Gleich.dll expdiff 2 1 1,27,28,31,36,37`: alle sechs Saaten laufen wie ohne Spieler. Mit `AUS=90` allein werden 27, 31, 36 und 37 gleich, 1 und 28 erst mit den Stellen 34 bis 44.
-
-**Erwartet.** Der Spieler trifft diese Wahl selbst.
-
-**Ursache.** spiel/kern/Leiten/ExpeditionMorgen.cs Zeilen 59 und 121 (`!x.M.Spieler`). Die passenden Wege GehHeim, MeldetSich und LehntAb ruft niemand auf (siehe BERICHT_RED5_2.md, F2).
-
-**Wo noch.** Dieselbe Art (Spieler wird ausgenommen, eine Frage fehlt) siehe die Einteilung unten.
-
-**Vorschlag.** Beide Momente als Frage an den Spieler.
-
 ### F5 (Art 1, Schwere A) Im Abenteuer hat eine Gruppe mit Spielerfigur mehr Auswahl, auch die anderen in der Gruppe
 
 **Was der Spieler erlebt.** Seine Gruppe darf schon früh Hilfe rufen, umkehren oder pausieren. Der Rat schlägt das vor und die Gruppe stimmt mit. Gruppen ohne ihn dürfen erst rufen, wenn sie allein nicht mehr herauskommen, und sterben dann mit Funkgerät im Gepäck.
@@ -145,6 +163,20 @@ Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
 
 **Vorschlag.** Wann Hilfe rufen und Umkehren offen stehen, für alle gleich regeln. Will das Spiel dem Spieler mehr erlauben, dann nur als seine eigene Wahl, ohne dass die anderen dadurch anders abstimmen. Die Frage, ob andere zu spät rufen, gehört mit entschieden.
 
+### F4 (Art 1, Schwere B) Als Mitglied wird der Spieler nie gefragt, ob er heimgeht oder weitermacht
+
+**Was der Spieler erlebt.** Andere gehen heim, wenn sie genug haben, oder steigen nach einem Todesfall aus. Er bleibt immer dabei, ohne Knopf dafür.
+
+**Nachstellen.** `JAHR=1980 AUS=alle dotnet .../Gleich.dll expdiff 2 1 1,27,28,31,36,37`: alle sechs Saaten laufen wie ohne Spieler. Mit `AUS=90` allein werden 27, 31, 36 und 37 gleich, 1 und 28 erst mit den Stellen 34 bis 44.
+
+**Erwartet.** Der Spieler trifft diese Wahl selbst.
+
+**Ursache.** spiel/kern/Leiten/ExpeditionMorgen.cs Zeilen 59 und 121 (`!x.M.Spieler`). Die passenden Wege GehHeim, MeldetSich und LehntAb ruft niemand auf (siehe BERICHT_RED5_2.md, F2).
+
+**Wo noch.** Dieselbe Art (Spieler wird ausgenommen, eine Frage fehlt) siehe die Einteilung unten.
+
+**Vorschlag.** Beide Momente als Frage an den Spieler.
+
 ### F6 (Art 2 und 1, Schwere B) Verlorene Brille, verlorene Handschuhe und Schneeblindheit gibt es nur auf der Bergtour
 
 **Was der Spieler erlebt.** Wochen auf dem Eis, in der Expedition oder am Südpol, und nie geht eine Brille oder ein Handschuh verloren.
@@ -163,18 +195,6 @@ Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
 **Wo noch.** Füße am Bauch wärmen (BergtourEreignisse.cs, WaermenFuesse) gibt es auch nur auf der Bergtour (Verdacht, nicht gemessen).
 
 **Vorschlag.** Verlieren und Sonne auf Schnee an einer gemeinsamen Stelle rechnen, die alle drei Bereiche je Tag aufrufen.
-
-## Dieselbe Regel an mehreren Orten
-
-| Geprüft | Ergebnis |
-|---|---|
-| Ferne Rechnung (Blatt) gegen Karte, `fern --paare` für Eiger, Mont Blanc, Yosemite, je 100 Touren | in Ordnung im Mittel: oben 169 gegen 171, Tote 5 gegen 5, in 224 von 300 in allem gleich |
-| Schneeblindheit, Ausrüstung verlieren | nur Bergtour (F2, F6) |
-| Rückweg reicht nicht, umkehren | Expedition nimmt den Spieler aus (F3) |
-| Hilfe rufen | Abenteuer: verschieden mit und ohne Spieler (F5) |
-| Gipfeltrupp heimgehen oder weitermachen | Expedition: Spieler nie gefragt (F4) |
-
-**Art 2, frühere Korrekturen.** Die Geschichte des Zweigs ist ein einziger Stand. Gefunden wurden 10 Korrekturen, die im Code mit dem alten Verhalten beschrieben sind (EICHEN-B bis F, FIX-7, SPIELTEST-1). Die Schwesterstellen sind gelesen (Fels gegen Eis bei Teamwahl, Absturz ohne Rückweg in der gemeinsamen Einigung), ein neuer Fund daraus gibt es nicht. Den alten Fehler an jeder Schwesterstelle selbst auszulösen, ist nicht gemacht, außer: 1.200 Abenteuerpaare ohne Absturz.
 
 ### F7 (Art 9, Schwere C) "Das dauert noch ungefähr N Tage" zählt Arbeitstage, liest sich aber als Kalendertage
 
@@ -198,6 +218,30 @@ Zusammen: 22 genau oder früher, 12 bis doppelt so lang, 25 mehr als doppelt. 3 
 
 **Vorschlag.** Den Satz ändern ("noch etwa N Tage Arbeit") oder schlechte Tage der Vorhersage mitzählen.
 
+### F9 (Art 17, Schwere C) Nach einer Teilung der Gruppe laufen die Uhrzeiten in der Meldungsliste zurück
+
+**Nachstellen.** `Gleich.dll tourreihe 100` (6 Touren, Saat 0 bis 99, drei Besetzungen): 77 von 78.686 Meldungen in 68 Touren tragen eine frühere Zeit als die Meldung davor, bis zu 6,3 Stunden. Beispiel Nose 1963, Saat 63, Stufe 6, 3 Leute: "Platz erreicht" um 04:30, danach "Biwak im Seil" um 03:41.
+
+**Erwartet.** Meldungen in der Reihenfolge der Ereignisse.
+
+**Ursache.** Alle 77 Fälle stammen aus Touren mit mindestens zwei Gruppen, keiner aus einer Tour mit einer Gruppe. Die Gruppen werden nacheinander gerechnet und hängen ihre Meldungen in dieser Reihenfolge an (Entscheiden/Bergtour.cs:261, `Melde`).
+
+**Wo noch.** Ob der Spieler die Liste in den Szenen so zu sehen bekommt: Verdacht, nicht nachgestellt.
+
+**Vorschlag.** Beim Anzeigen nach Zeit sortieren.
+
+## Dieselbe Regel an mehreren Orten
+
+| Geprüft | Ergebnis |
+|---|---|
+| Ferne Rechnung (Blatt) gegen Karte, `fern --paare` für Eiger, Mont Blanc, Yosemite, je 100 Touren | in Ordnung im Mittel: oben 169 gegen 171, Tote 5 gegen 5, in 224 von 300 in allem gleich |
+| Schneeblindheit, Ausrüstung verlieren | nur Bergtour (F2, F6) |
+| Rückweg reicht nicht, umkehren | Expedition nimmt den Spieler aus (F3) |
+| Hilfe rufen | Abenteuer: verschieden mit und ohne Spieler (F5) |
+| Gipfeltrupp heimgehen oder weitermachen | Expedition: Spieler nie gefragt (F4) |
+
+**Art 2, frühere Korrekturen.** Die Geschichte des Zweigs ist ein einziger Stand. Gefunden wurden 10 Korrekturen, die im Code mit dem alten Verhalten beschrieben sind (EICHEN-B bis F, FIX-7, SPIELTEST-1). Die Schwesterstellen sind gelesen (Fels gegen Eis bei Teamwahl, Absturz ohne Rückweg in der gemeinsamen Einigung), ein neuer Fund daraus gibt es nicht. Den alten Fehler an jeder Schwesterstelle selbst auszulösen, ist nicht gemacht, außer: 1.200 Abenteuerpaare ohne Absturz.
+
 ## Angezeigte Zeiten gegen die Rechnung (Art 9)
 
 | Anzeige | gemessen | Ergebnis |
@@ -207,6 +251,21 @@ Zusammen: 22 genau oder früher, 12 bis doppelt so lang, 25 mehr als doppelt. 3 
 | Prozentzahlen für Gefahr oder Chance | in den Texten gibt es keine, Gefahr steht nur in Worten | nichts zu vergleichen |
 
 Nicht geprüft: die Zahl der Nächte in der Routenübersicht, die Dauer der einzelnen Schritte, die gezeichneten Linien gegen den gegangenen Weg, die Gefahrenworte gegen 1.000 Würfe.
+
+## Reihenfolge der Leute (Art 17)
+
+Dieselben Leute und Saaten, die Liste einmal normal, einmal umgedreht.
+
+| geprüft | Paare | normal | umgedreht | Ergebnis |
+|---|---|---|---|---|
+| Bergtour, ganze Liste (`tourreihe 100`) | 1.800 | 576 mal oben, 54 Tote | 577, 65 | in Ordnung |
+| Peuterey allein nachgerechnet, weil dort 10 gegen 18 Tote standen (`NUR=Peuterey tourreihe 500`) | 1.500 | 270 oben, 72 Tote | 272, 68 | war Zufall, in Ordnung |
+| Abenteuer, ganzes Team (`abreihe 10 4` und `abreihe 10 2`) | 800 | gleich | alle 800 Wege gleich | in Ordnung |
+| Expedition, Leiter bleibt vorn (`expreihe 24 0` bis `3`, `START=24 expreihe 48 0`) | 144 | Expeditionen mit Gipfel 58, Tote 23 | 56, 26 | in Ordnung im Ganzen |
+
+Beobachtung ohne Fund: In der großen Expedition (12 Kletterer) kommen die vorderen in der Liste öfter auf den Gipfel als die hinteren (46 gegen 27, umgedreht 39 gegen 20, 72 Paare). Vermutlich entscheidet bei gleichem Können die Reihenfolge, nicht einzeln nachgestellt.
+
+Nicht geprüft: die Reihenfolge der Meldungen in Expedition und Abenteuer.
 
 ## Einteilung aller Stellen, die nach dem Spieler fragen
 
@@ -241,4 +300,4 @@ Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich b
 | 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), alle Stellen eingeteilt |
 | 2 Nur an einer Stelle repariert | 10 beschriebene Korrekturen, Schwestern gelesen, F6 als Regel an nur einem Ort |
 | 9 Anzeige passt nicht zur Rechnung | F7, Zeiten am Berg (2.565) und im Abenteuer (66) passen im Mittel |
-| 17 Falsche Reihenfolge | offen |
+| 17 Falsche Reihenfolge | F8, F9. Reihenfolge der Leute: 1.800 Bergtouren, 800 Abenteuer, 144 Expeditionen. Reihenfolge der Teams: 1 bis 4 Teams, je 10 Tage |
