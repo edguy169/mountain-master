@@ -741,3 +741,5 @@ S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern 
 | 31.12.2026 | S6 | S4e | `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`). |
 
 S4e an S6: Auf origin/main sind KindheitSeitenTests (Alle_sieben_Regionen, Zufaellige_Klicks) rot mit "kein Feld zum Weiterzeichnen" (GanzeKindheit.Zeichne), und SeitenTests.Tausende_zufaellige_Klicks erreicht proviant und abenteuer nicht.
+
+S4e an S4c: EreignisTests.Die_Tour_endet_erst_wieder_am_Ausgangspunkt ist seit dem Stand nach FIX-12 rot ("erst der Weg zurück, dann das Ende").

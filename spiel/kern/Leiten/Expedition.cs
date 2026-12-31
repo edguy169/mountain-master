@@ -286,9 +286,9 @@ public sealed partial class Expedition
                 else if (t.Wo < ziel && WetterReicht(ziel) && Schafft(t, t.Wo, t.Wo + 1, .5, false)) { var u = P.Hoehe.Unterwegs(Plan.Basis, Plan.Hoehen, ziel - 1).Select(x => x + 1).Append(ziel).First(x => x > t.Wo && Lager[x].Steht); Gib(t, Tagwerk.Runde, u, rg); }
             }
             // Ist alles oben und gibt es nichts mehr zu tragen, wartet man im Basislager auf gutes Wetter. Dort erholt man sich, und oben bleiben die Plätze frei für die, die sich noch anpassen (P177, EICHEN-C)
-            if (NaechstesLager > Letztes && etappen.Count == 0 && Berg.Wetter(Heute) != Phase.Sturm) foreach (var t in Da.Where(t => Frei(t) && t.Wo > 0 && !LebtOben(t.Wo) && t.RundeZiel <= 0 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true).ToArray()) Gib(t, Tagwerk.Hinunter, 0, rg);
+            if (NaechstesLager > Letztes && etappen.Count == 0 && Berg.Wetter(Heute) != Phase.Sturm) foreach (var t in Da.Where(t => Frei(t) && t.Wo > 0 && LohntAbstieg(t) && !LebtOben(t.Wo) && t.RundeZiel <= 0 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true).ToArray()) Gib(t, Tagwerk.Hinunter, 0, rg);
             // Hoch oben sitzt keiner herum, wer nichts zu tun hat, geht hinunter
-            foreach (var t in Da.Where(t => Frei(t) && t.Wo > Plan.Gross + 1 && !LebtOben(t.Wo) && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true).ToArray()) if (Berg.Wetter(Heute) != Phase.Sturm) Gib(t, Tagwerk.Hinunter, Plan.Gross + 1, rg);
+            foreach (var t in Da.Where(t => Frei(t) && t.Wo > Plan.Gross + 1 && LohntAbstieg(t) && !LebtOben(t.Wo) && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true).ToArray()) if (Berg.Wetter(Heute) != Phase.Sturm) Gib(t, Tagwerk.Hinunter, Plan.Gross + 1, rg);
         }
         // Seile prüfen, Flicken, Fernglas
         if (!pause && NaechstesLager > 1 && WetterReicht(1) && Enumerable.Range(1, NaechstesLager - 1).FirstOrDefault(i => L.SeilePruefen(Lager[i].SeileSeit) && Hoch(i) == false) is > 0 and var pr)
@@ -335,6 +335,8 @@ public sealed partial class Expedition
     /// <summary>
     /// Bis 5.500 m zehrt die Höhe nicht (P60), dort kann man leben, sich anpassen und auf Wetter warten, solange für drei Tage Essen da ist. Darum muss am Denali keiner jedes Mal bis ganz nach unten (EICHEN-C).
     /// </summary>
+/// <summary>Hinunter geht nur, wem es etwas bringt: Nachschub, bessere Erholung oder Schutz vor Sturm (SPIELTEST-2, Punkt 35). Die Höhenanpassung läuft über die Runden. Sonst bleibt er oben, an jedem Berg nach derselben Regel.</summary>
+    private bool LohntAbstieg(Expeditionsteilnehmer t) => KnappHier(t.Wo) || Ausruhen(t) < t.Wo || HoeheVon(t.Wo) > Basislager.ErholungBis || Hoch(t.Wo) && Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] == Phase.Sturm;
     private bool LebtOben(int lager) => lager > 0 && Lager[lager].Steht && HoeheVon(lager) <= LebenBis && Lager[lager].Rationen >= 3 * Da.Count(x => x.Wo == lager);
     private const double LebenBis = 5500;
     /// <summary>In welchem Lager er nach diesem Auftrag schläft.</summary>
