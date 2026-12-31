@@ -24,12 +24,15 @@ public sealed partial class Ruhmthema
         Auf<FerneTourVorbei>(m => _fern[m.Fahrt.Nr] = m); Auf<RettungAmBerg>(m => _rettung[m.Fahrt.Nr] = m); Auf<FahrtVorbei>(m => _rettung.Remove(m.Fahrt.Nr));
         Auf<Verletzt>(m => { if (m.Schwere >= _dramaAb && K.Fahrten.Laufende(m.Wer) is { Stand: Fahrtstand.AmBerg } f) _drama.Add(f.Nr); });
         // Mit Gipfel kommt zuerst Gipfel, dann VomBergZurueck. Beides ist dieselbe Tour
-        Auf<Gipfel>(m => { if (_fertig.Add(m.Fahrt.Nr)) TourZuEnde(m.Fahrt, m.Ergebnis); });
-        Auf<VomBergZurueck>(m => { if (!_fertig.Remove(m.Fahrt.Nr)) TourZuEnde(m.Fahrt, m.Ergebnis); });
+        Auf<Gipfel>(m => { if (_fertig.Add(m.Fahrt.Nr)) Bekannt(m.Fahrt, m.Ergebnis); });
+        Auf<VomBergZurueck>(m => { if (!_fertig.Remove(m.Fahrt.Nr)) Bekannt(m.Fahrt, m.Ergebnis); });
     }
 
     private sealed record Anteilig(Rolle Rolle, double Mal);
 
+    /// <summary>War die Tour ohne Genehmigung und keiner erzählt davon, erfährt es niemand. Erzählen sie es später, zählt sie dann (P283).</summary>
+    private void Bekannt(Fahrt f, Bergergebnis e) { if (K.Expeditionen.Schweigt(f.Nr)) { _fern.Remove(f.Nr); _drama.Remove(f.Nr); return; } TourZuEnde(f, e); }
+    public void TraegtNach(Fahrt f, Bergergebnis e) => TourZuEnde(f, e);
     private void TourZuEnde(Fahrt f, Bergergebnis e)
     {
         _fern.Remove(f.Nr, out var fern); bool drama = _drama.Remove(f.Nr); if (f.Art == Fahrtart.Klettergarten || W.AngabeZu(f.Ziel) is not { } berg) return;
@@ -71,11 +74,11 @@ public sealed partial class Ruhmthema
 
     private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true };
 
-    /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. ANNAHME bei fernen Touren: Eine Expedition hat so viele Hochträger, wie dort üblich sind, ein kleines Team geht in einem Zug.</summary>
+    /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. Bei fernen Touren sagt die Aufstellung, wie viele Hochträger dabei waren. ANNAHME: Ein kleines Team geht in einem Zug.</summary>
     private int Rang(Fahrt f, Bergergebnis e, FerneTourVorbei? fern)
     {
         if (e.Wertung?.Beste is { } b) return b.Rang; if (f.Leute.Count == 1) return fern?.Stil is { OhneSeil: true } ? 6 : 5; if (!(fern?.Expedition ?? f.Art == Fahrtart.Expedition && f.Leute.Count > 2)) return 4;
-        int traeger = Spielkern.Hochtraegerwunsch((int)Math.Round(f.Leute.Count * Hochtraeger)).Sum(); return traeger >= W.BelagerungAb ? 1 : traeger > 0 ? 2 : 3;
+        int traeger = K.Expeditionen.Von(f.Nr)?.HochtraegerZahl ?? Spielkern.Hochtraegerwunsch((int)Math.Round(f.Leute.Count * Hochtraeger)).Sum(); return traeger >= W.BelagerungAb ? 1 : traeger > 0 ? 2 : 3;
     }
     private double Hochtraeger => _hochtraeger ??= K.Regeln.Daten["fern"].GetProperty("expedition").GetProperty("hochtraeger_je_kletterer").GetDouble(); private double? _hochtraeger;
 

@@ -1,0 +1,33 @@
+{
+ "stand": "31.12.2026, WM-EXPEDITIONEN",
+ "regel": "Was das Thema Expeditionen zum Rechnen braucht. Alle Werte stehen schon im Konzept oder in einer Vorlage, die Quelle steht dabei. Was ANNAHME heißt, steht nicht im Konzept",
+ "bedarf": {
+  "quelle": "P243, Vorlage teamgroesse_probe: Tage aus dem Planer (P98), je Zahl der Kletterer eine Zeile, je Zahl der Hochträger eine Spalte",
+  "hochtraeger": [0, 2, 4, 8, 12, 20, 30, 40],
+  "ab_8000": {"4": [84, 61, 75, 55, 48, 43, 39, 38], "6": [61, 75, 64, 51, 45, 42, 40, 39], "8": [75, 64, 55, 48, 44, 41, 40, 38], "10": [64, 55, 51, 45, 43, 41, 39, 38], "12": [55, 51, 48, 44, 43, 40, 38, 40], "19": [45, 44, 42, 42, 41, 41, 39, 40]},
+  "darunter": {"2": [33, 23, 18, 21, 18], "3": [31, 21, 17, 20, 17], "4": [23, 18, 20, 17, 18], "6": [18, 20, 21, 18, 17], "8": [20, 21, 17, 18, 18], "10": [21, 17, 18, 17, 17]},
+  "annahme": "Die Zeilen vom Everest gelten für alle Berge ab 8.000 m, die vom 7.000er für alle darunter. Unterstützt geht man zu viert los, wie im Beispiel im Konzept"
+ },
+ "unterstuetzt_leute": 4,
+ "flaschen": {"quelle": "P176, für zwei Gipfelleute und zwei Helfer sind es 21", "gipfelleute": 2, "zahl": 21, "annahme": "Es wird für so viele Gipfelleute geplant, wie Plätze im Gipfelteam da sind"},
+ "flasche_m": {"quelle": "P80", "jahre": [1963, 1970, 1980, 1990, 2000, 2010, 2020], "m": [100, 90, 80, 72, 68, 65, 65]},
+ "gipfelplaetze": {"belagerung": 4, "annahme": "Bei einer Belagerung sind zwei Gruppen zu zweit geplant, bei allen anderen Arten will jeder hinauf"},
+ "hochtraeger_ausruestung": {"quelle": "P140", "m": 200},
+ "gebiete_zu": [
+  {"quelle": "P75, Karakorum rund um Baltoro und Hispar", "gebiete": [3, 4, 167, 168, 182], "land": "Pakistan", "bis": 1973, "wer": "alle"},
+  {"quelle": "P75, Siachen und Saltoro", "gebiete": [186, 214], "bis": 1973, "wer": "alle"},
+  {"quelle": "P75, Siachen und Saltoro", "gebiete": [186, 214], "ab": 1982, "wer": "alle"},
+  {"quelle": "P75, Nanda Devi, inneres Becken", "berge": ["Nanda Devi", "Changabang", "Kalanka"], "bis": 1973, "wer": "auslaender"},
+  {"quelle": "P75, China öffnet 1980 zuerst acht Berge. ANNAHME: Everest, Shishapangma, Muztagh Ata, Kongur Tagh, Kongur Tiube, Minya Konka, Siguniang und Bogda", "land": "China", "ausser": ["Mount Everest", "Shishapangma", "Muztagh Ata", "Kongur Tagh", "Kongur Tiube", "Minya Konka", "Siguniang Shan - Yaomei Feng"], "ab": 1980, "bis": 1981, "wer": "auslaender"},
+  {"quelle": "P75, Sowjetunion für Kletterer aus dem Westen", "land": "Sowjetunion", "bis": 1973, "wer": "westen"},
+  {"quelle": "P185, von 1974 an über die Lager im Pamir", "land": "Sowjetunion", "nicht_gebiete": [197, 207, 215, 217], "ab": 1974, "bis": 1989, "wer": "westen"}
+ ],
+ "nur_diese_seite": {"annahme": "Die Kartenliste nennt die Länder je Gebirge. Diese Berge stehen ganz in einem davon", "Shishapangma": "China", "Jannu": "Nepal", "Dorje Lhakpa": "Nepal", "Siniolchu": "Indien", "Pandim": "Indien", "Ama Dablam": "Nepal"},
+ "ostblock": {"quelle": "P185", "laender": ["Sowjetunion", "Polen", "Tschechoslowakei", "DDR", "Ungarn", "Bulgarien", "Rumänien", "Jugoslawien"], "bis": 1989},
+ "einladung_ab_ansehen": {"quelle": "P84, ab diesem Ansehen hören auch Fremde im Ausland zu", "ab": 1000, "annahme": "Wo man nur mit Einladung hindarf, bekommt sie ein Leiter, den man dort kennt"},
+ "grundlage_saison": {"annahme": "Eine Genehmigung für eine Jahreszeit gilt, wenn der Gipfeltag hineinfällt, rund 35 Tage nach der Abreise. Frühjahr sind März bis Juni, Herbst August bis November, Winter Dezember bis Februar, Sommer Juni bis August", "tage": 35},
+ "krieg_ohne_traeger": {"annahme": "P76: Die Träger kosten das Doppelte oder kommen nicht. In der Hälfte der Jahre kommen keine Hochträger mit", "anteil": 0.5},
+ "hoch_wie": {"quelle": "P243, ein gleich hoher Berg ist höchstens so viel höher oder niedriger", "m": 350},
+ "material_kg": {"quelle": "P245, kleines Team 150 kg zu viert, Belagerung 2.000 kg zu zwölft", "klein_je_kopf": 37.5, "belagerung_je_kopf": 166.7},
+ "liste": {"quelle": "P92", "erinnerung_tage": 14, "leute_fragen_monate": 6, "schiff_tage": 56, "genehmigung_vor_leuten_monate": 1}
+}

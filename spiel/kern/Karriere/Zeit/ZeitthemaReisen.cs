@@ -102,7 +102,7 @@ public sealed partial class Zeitthema
             int teil = (int)Math.Round(2.0 * auto.Preis / mit.Length); if (mit.Length < 2 || mit.Any(w => 2 * preis[w].Womit.Preis < teil)) continue;
             foreach (int w in mit) { sitzt.Add(w); preis[w] = (preis[w].Womit, preis[w].M - 2 * preis[w].Womit.Preis + teil); }
         }
-        foreach (int w in da) if (preis[w].M > 0) K.Geld.Zahle(w, preis[w].M, Zahlgrund.Reise);
+        foreach (int w in da) if (preis[w].M > 0 && !K.Geld.ReiseFrei(f.Nr, w)) K.Geld.Zahle(w, preis[w].M, Zahlgrund.Reise);
         if (Fest("verspaetung", f.Nr, f.Abreise) < Z.Reisen.VerspaetungChance && f.BergAb > f.Abreise) Melde(new Verspaetung(f));
     }
 

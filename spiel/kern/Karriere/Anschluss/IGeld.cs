@@ -161,10 +161,18 @@ public interface IGeld
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
     bool Hat(int wer, string teil);
+    /// <summary>An diesem Tag muss das ganze Geld für eine Fahrt da sein (P247).</summary>
+    DateOnly Zahltag(Fahrt f) => f.Abreise;
+    /// <summary>Ist alles bezahlt?</summary>
+    bool IstBezahlt(int fahrtNr) => false;
+    /// <summary>Muss er seine Reise nicht selbst zahlen, weil er eingeladen ist oder bezahlt wird (P149)?</summary>
+    bool ReiseFrei(int fahrtNr, int wer) => false;
+    /// <summary>Lebenskosten eines Landes gegenüber Deutschland (P160).</summary>
+    double Lebenskosten(string land, int jahr) => 1;
     /// <summary>Was Material, Träger, Essen, Fracht und Genehmigung für diese Gruppe zusammen kosten.</summary>
-    Fahrtkosten Kosten(int leiter, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage) => new(Array.Empty<Kostenposten>(), 0);
+    Fahrtkosten Kosten(int leiter, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage, Aufstellung? plan = null) => new(Array.Empty<Kostenposten>(), 0);
     /// <summary>Könnte er diese Fahrt bezahlen, mit Reise, fehlender Ausrüstung und dem Kredit, den er sich dafür traut (P217, P220)?</summary>
-    bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage) => true;
+    bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage, Aufstellung? plan = null) => true;
     /// <summary>Was ihm für diese Art von Fahrt an Ausrüstung fehlt, in M.</summary>
     int FehlendeAusruestung(int wer, string ziel, Fahrtart art);
 

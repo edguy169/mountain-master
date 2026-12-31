@@ -16,6 +16,10 @@ internal sealed class Vorsatzstand
 internal sealed class Planstand
 {
     public required long Nr; public Vorhabenart Art; public string Ziel = "", Route = ""; public int Ab, Tage, Fahrt, Verschoben, Kosten; public long Vormerkung;
+    /// <summary>In welcher Art die Expedition gehen soll (P243), -1 ohne Festlegung.</summary>
+    public int Stil = -1;
+    /// <summary>Er versucht es ohne Genehmigung (P281).</summary>
+    public bool Heimlich;
     public Entscheiden.Zielgewicht Gewicht => Art switch { Vorhabenart.Traum => Entscheiden.Zielgewicht.Traum, Vorhabenart.Projekt => Entscheiden.Zielgewicht.Gross, _ => Entscheiden.Zielgewicht.Normal };
 }
 
@@ -41,7 +45,7 @@ internal sealed class Denkstand
     {
         JsonArray Vs(Vorsatzstand v) => new(v.Nr, nr(v.Berg), nr(v.Route), v.Schritte, v.Seit, v.Gescheitert, v.Zahl, v.EigeneArt, new JsonArray(v.Geschafft.SelectMany(g => new JsonNode?[] { nr(g.Was), g.Tag }).ToArray()));
         return new JsonArray(Stufe, Hoch, (int)Kennt, Traum is null ? null : Vs(Traum), new JsonArray(Kleine.Select(v => (JsonNode?)Vs(v)).ToArray()),
-            new JsonArray(Plaene.Select(p => (JsonNode?)new JsonArray(p.Nr, (int)p.Art, nr(p.Ziel), nr(p.Route), p.Ab, p.Tage, p.Fahrt, p.Verschoben, p.Kosten, p.Vormerkung)).ToArray()),
+            new JsonArray(Plaene.Select(p => (JsonNode?)new JsonArray(p.Nr, (int)p.Art, nr(p.Ziel), nr(p.Route), p.Ab, p.Tage, p.Fahrt, p.Verschoben, p.Kosten, p.Vormerkung, p.Stil + (p.Heimlich ? 100 : 0))).ToArray()),
             new JsonArray(Merkliste.SelectMany(m => new JsonNode?[] { nr(m.Ziel), nr(m.Route), m.Gescheitert }).ToArray()), new JsonArray(Oben.Select(o => (JsonNode?)nr(o)).ToArray()), nr(Dort), Naechste, Aufgegeben ? 1 : 0, GefragtAm, Halb, Zuletzt, nr(Sucht));
     }
 
@@ -52,7 +56,7 @@ internal sealed class Denkstand
         return new Denkstand
         {
             Stufe = I(a[0]), Hoch = I(a[1]), Kennt = (Erstmal)I(a[2]), Traum = a[3] is JsonArray t ? Vs(t) : null, Kleine = a[4]!.AsArray().Select(v => Vs(v!.AsArray())).ToList(),
-            Plaene = a[5]!.AsArray().Select(p => new Planstand { Nr = p![0]!.GetValue<long>(), Art = (Vorhabenart)I(p[1]), Ziel = N(p[2]), Route = N(p[3]), Ab = I(p[4]), Tage = I(p[5]), Fahrt = I(p[6]), Verschoben = I(p[7]), Kosten = I(p[8]), Vormerkung = p[9]!.GetValue<long>() }).ToList(),
+            Plaene = a[5]!.AsArray().Select(p => new Planstand { Nr = p![0]!.GetValue<long>(), Art = (Vorhabenart)I(p[1]), Ziel = N(p[2]), Route = N(p[3]), Ab = I(p[4]), Tage = I(p[5]), Fahrt = I(p[6]), Verschoben = I(p[7]), Kosten = I(p[8]), Vormerkung = p[9]!.GetValue<long>(), Stil = p.AsArray().Count <= 10 ? -1 : I(p[10]) is var st && st >= 99 ? st - 100 : st, Heimlich = p.AsArray().Count > 10 && I(p[10]) >= 99 }).ToList(),
             Merkliste = a[6]!.AsArray().Chunk(3).Select(m => (N(m[0]), N(m[1]), I(m[2]))).ToList(), Oben = a[7]!.AsArray().Select(N).ToList(), Dort = N(a[8]), Naechste = a[9]!.GetValue<long>(), Aufgegeben = I(a[10]) == 1, GefragtAm = I(a[11]), Halb = I(a[12]), Zuletzt = I(a[13]), Sucht = N(a[14]),
         };
     }

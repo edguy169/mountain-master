@@ -164,7 +164,7 @@ public sealed partial class Planungsthema
     private bool Darf(int wer, Bergblick b, DateOnly tag)
     {
         string land = Wer(wer).Land, name = Landname(wer); bool Eigenes(string l) => l == name || land != "CHINESE" && Startregeln.Staatskader(land, 1970) && tag.Year < 1990 && Sowjetunion.Contains(l); if (b.Info.Laender.Any(Eigenes)) return true;
-        return !Startregeln.Staatskader(land, tag.Year) && K.Expeditionen.Genehmigung(b.Id, tag, 1).Stand != Genehmigungsstand.Gesperrt;
+        return !Startregeln.Staatskader(land, tag.Year) && K.Expeditionen.Genehmigung(wer, b.Id, tag, 1).Stand != Genehmigungsstand.Gesperrt;
     }
 
     /// <summary>Kann er davon träumen? Es muss einen Berg geben, auf den er darf, und er muss es für möglich halten.</summary>

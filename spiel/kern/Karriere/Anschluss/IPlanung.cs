@@ -110,6 +110,12 @@ public interface IPlanung
     Ansicht WasDenktEr(int wer, Kopfblock block, double hoehe, int leiter = 0) => Ansicht.GehtNicht;
     /// <summary>Was er als Pro verlangen würde, nichts, wenn er es für kein Geld macht (P233).</summary>
     int? VerlangtAlsPro(int wer, string ziel, string route, DateOnly von, DateOnly bis) => null;
+    /// <summary>Was er wirklich braucht, um mitzukommen. Verlangen tut er oft mehr, denn beim Geld wird gepokert (P234).</summary>
+    int? EchterPreis(int wer, string ziel, string route, DateOnly von, DateOnly bis) => null;
+    /// <summary>Was er zu einer Einladung sagt, wenn er so viel in die Kasse zahlen müsste. Unter 0 heißt, geteilt wird wie üblich.</summary>
+    Mitkommer WasSagtEr(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, int zahlt = -1) => new(wer, false, Neingrund.KeineLust, Jagrund.Keiner);
+    /// <summary>Wen ein Leiter fragen kann und wer gut genug ist, der Liebste zuerst (P84). Würfelt, also nur, wenn er wirklich fragt.</summary>
+    IReadOnlyList<int> WenFragen(int leiter, string ziel, string route, DateOnly von, DateOnly bis, int hoechstens = 30) => Array.Empty<int>();
     /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
     bool NimmtEigenesTeam(int fahrtNr, int wer, bool wollenDasselbeAlsErste) => false;
     /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
@@ -137,6 +143,10 @@ public interface IPlanung
     /// </summary>
     /// <param name="antwort">Kennung einer eigenen Vormerkung des Fragenden. Sie kommt mit Wer = der Gefragte, Zahl = <paramref name="zahl"/> und Angabe = ja oder nein.</param>
     void Frage(int wer, int fragt, string ziel, DateOnly von, DateOnly bis, string antwort, long zahl);
+    /// <summary>Der Spieler hat etwas anderem zugesagt. Was er in dieser Zeit vorhatte, sagt er ab.</summary>
+    void MachtFrei(DateOnly von, DateOnly bis) { }
+    /// <summary>Ein großes Vorhaben rückt ein Jahr nach hinten, einmal (P247). Gibt nein, wenn das nicht geht.</summary>
+    bool VerschiebeUmEinJahr(int fahrtNr) => false;
     /// <summary>Etwas hat seine Pläne umgeworfen, er denkt in den nächsten Tagen neu nach (P343).</summary>
     void PlaneNeu(int wer);
     /// <summary>Er gibt seinen Lebenstraum auf und sucht sich nach einer Weile etwas anderes, etwa weil ihm ein guter Freund abgeraten hat.</summary>
