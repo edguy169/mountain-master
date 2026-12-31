@@ -61,10 +61,9 @@ public static class LawineBebenTests
     }
 
     [Pruefung]
-    public static void Ohne_Angaben_vom_Berg_gilt_der_Platzhalter()
+    public static void Ohne_Meldung_vom_Berg_ist_niemand_schuld()       // so stirbt man in einer Lawine nach einem Erdbeben
     {
-        var l = Lawine(false, false, melden: false); Ist.Wahr(Traut(l.K, l.Witwe, l.Ich) >= 60 && !Steht(l.K, "lawine_du_gingst_vor"), "war der Spieler dabei, wird keine Warnung erfunden"); Ist.Wahr(Steht(l.K, "lawine_vorwuerfe_tot"), "der Leiter ging vorn");
-        Ist.Gleich(Weltprobe.Stand(l.K), Weltprobe.Stand(l.K.Geladen(true)), "gespeichert");
+        foreach (bool ich in new[] { true, false }) { var l = Lawine(ich, false, melden: false); Ist.Wahr(Traut(l.K, l.Witwe, l.Ich) >= 60 && Traut(l.K, l.Witwe, l.Vorn) >= 60 && !Steht(l.K, "lawine_du_gingst_vor") && !Steht(l.K, "lawine_vorwuerfe_tot"), "keiner ist schuld"); Ist.Gleich(Weltprobe.Stand(l.K), Weltprobe.Stand(l.K.Geladen(true)), "gespeichert"); }
     }
 
     // ---- Erdbeben ----

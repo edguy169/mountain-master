@@ -26,7 +26,7 @@ public sealed partial class Beziehungsthema
 
     /// <summary>Der Partner redet nur über eine Sache auf einmal.</summary>
     private bool PartnerFragt => K.Fragen.Offen.Any(f => f.Von == Er && f.Art.StartsWith("beziehungen/", StringComparison.Ordinal) && f.Art != "beziehungen/gefahr" && f.Art != "beziehungen/mitkommen");
-    private (string, object) Wer2 => ("wer", Name(Er));
+    private (string, object) Wer2 => ("wer", Er > 0 ? Name(Er) : "");
     private bool WuerdeVerheimlichen(int gegen) => D.Trickst(Zuege(K.Spieler), Trick.PlanVerheimlichen, Sympathie(K.Spieler, gegen), false, false, false);
 
     private void VerbindeZuhause()
@@ -177,7 +177,7 @@ public sealed partial class Beziehungsthema
 
     private void KindIstDa(int nummer)
     {
-        Schreibe(Er, TextRef.Von("karriere_beziehungen.kind_da", Wer2, ("nummer", nummer)));
+        Schreibe(Er, TextRef.Von(HabPartner ? "karriere_beziehungen.kind_da" : "karriere_beziehungen.kind_da_allein", Wer2, ("nummer", nummer)));
         // Ist die Pause der Mutter vorbei, kann man umstellen. Vorher bleibt es, wie es damals war
         if (HabPartner && KannKinder) Merke(K.Heute.AddMonths(D.Geburt.PauseBis).AddDays(1), "beziehungen/pause", K.Spieler, Er);
         var namen = K.Leute.Kindernamen(K.Spieler, nummer); if (namen.Count < 3) return;

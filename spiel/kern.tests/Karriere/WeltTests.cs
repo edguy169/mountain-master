@@ -153,7 +153,7 @@ public static class WeltTests
             foreach (var f in k.Fahrten.Alle)
             {
                 Ist.Wahr(f.Leute.Contains(f.Leiter), "der Leiter ist dabei");
-                foreach (int w in f.Leute)
+                foreach (int w in f.Leute.Except(f.Geblieben))       // wer nach der Tour dort blieb, ist für die nächste frei (P226)
                 {
                     if (f.Stand == Fahrtstand.Geplant) Ist.Wahr(k.Bestand.Lebt(w), $"ein Toter steht auf einer geplanten Fahrt am {k.Heute}");
                     if (!je.TryGetValue(w, out var l)) je[w] = l = new();

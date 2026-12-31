@@ -68,7 +68,7 @@ public static class FamilieFundeTests
         foreach (bool faehrt in new[] { false, true })
         {
             var (k, ich, frau, _) = Welt(); k.Paar(ich, frau); k.Bestand.Wechsle(frau, Personenart.Angehoeriger); for (int i = 0; i < 10; i++) k.Bestand[frau].Kletterer.Koennen[i] = 1; k.Mit(frau, "ADVENTUROUS", "NO_CLIMBING"); k.Weiter(1); var f = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT", "", ich, new[] { ich }, k.Heute.AddDays(40), 40)).Fahrt!; Innen.Tue(k, k.Beziehungen, "ErfaehrtPlan", f);
-            int vor = k.Geld.Konto(ich); Innen.Tue(k, k.Beziehungen, "NimmtPartnerMit", f.Nr, 0); int bezahlt = vor - k.Geld.Konto(ich); Ist.Wahr(bezahlt > 100, $"sie kostet {bezahlt}"); string s = k.Teil(); k = k.Geladen(true); Ist.Gleich(s, k.Teil(), "gespeichert"); f = k.Fahrten.Finde(f.Nr)!;
+            int vor = k.Geld.Konto(ich); Innen.Tue(k, k.Beziehungen, "NimmtPartnerMit", f.Nr, "ins_basislager"); int bezahlt = vor - k.Geld.Konto(ich); Ist.Wahr(bezahlt > 100, $"sie kostet {bezahlt}"); string s = k.Teil(); k = k.Geladen(true); Ist.Gleich(s, k.Teil(), "gespeichert"); f = k.Fahrten.Finde(f.Nr)!;
             if (faehrt) { k.Bis("nie", 45); Ist.Wahr(f.Laeuft, "unterwegs"); Ist.Wahr(!k.Geld.Buchungen(ich).Any(b => b.Was == nameof(Einnahme.Zurueck)), "dann ist es ausgegeben"); continue; }
             vor = k.Geld.Konto(ich); int schon = k.Geld.Buchungen(ich).Where(b => b.Was == nameof(Einnahme.Zurueck)).Sum(b => b.Betrag); k.Fahrten.SageAb(f, Platzgrund.Abgesagt); Ist.Wahr(k.Geld.Buchungen(ich).Any(b => b.Was == nameof(Einnahme.Zurueck) && b.Betrag == bezahlt), $"{bezahlt} kommen zurück");
         }

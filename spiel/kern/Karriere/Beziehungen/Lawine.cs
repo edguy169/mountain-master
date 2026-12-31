@@ -26,15 +26,9 @@ public sealed partial class Beziehungsthema
     private int[] ZuHause(LawineAmBerg l) => Tote(l).SelectMany(t => _hinterblieben[t]).Where(w => Lebt(w) && !l.Fahrt.Leute.Contains(w)).Distinct().Order().ToArray();
     private static bool Schuldig(LawineAmBerg l) => l.Gewarnt.Any(w => w != l.Vorn);
 
-    /// <summary>
-    /// PLATZHALTER, bis der Berg es selbst meldet: Der Leiter ging vorn und trat sie los. Gewarnt hat, wer vorsichtig, ängstlich oder verantwortungsbewusst ist und die Gefahr erkannt hat. War der Spieler dabei, wird keine Warnung angenommen, denn er weiß, was geschah.
-    /// </summary>
-    private LawineAmBerg Angenommen(Fahrt f, int[] tote) => new(f, K.Heute, 0, f.Leiter, f.Leiter, tote, f.Leute.Where(Lebt).ToArray(), f.Leute.Contains(K.Spieler) ? Array.Empty<int>()
-        : f.Leute.Where(w => w != f.Leiter && (Wesen(w) & (Entscheiden.Wesen.Vorsichtig | Entscheiden.Wesen.Aengstlich | Entscheiden.Wesen.Verantwortungsbewusst)) != 0 && Fest("gewarnt", f.Nr * 1000 + w) < Erkennt(w)).ToArray());
-
+    /// <summary>Was der Berg gemeldet hat. Stirbt jemand in einer Lawine, die ein Erdbeben losgetreten hat, meldet er nichts, denn daran ist niemand schuld.</summary>
     private void NachLawinen(Fahrt f, int[] da)
     {
-        if (!_lawinen.Any(l => l.Fahrt == f) && f.Leute.Where(_hinterblieben.ContainsKey).ToArray() is { Length: > 0 } tote) _lawinen.Add(Angenommen(f, tote));
         foreach (var l in _lawinen.Where(l => l.Fahrt == f).ToArray()) { if (Schuldig(l)) GingVor(l, da); else NurPech(l); }
     }
 
