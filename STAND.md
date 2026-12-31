@@ -100,7 +100,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | EICHEN-L | Berge eichen, elfte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, elfte Runde | Offen (28.12.2026) |
 | RED-E | Prüfung: programmiert, aber nie eingeschaltet. Auftrag `spiel/AUFTRAG_RED.md`, Einschaltprüfung | Fertig (31.12.2026). Bericht `spiel/BERICHT_RED_E.md`, 11 Funde |
 | FIX-12 | **Chat S4c.** Regeln am Berg einschalten, Funde aus RED-E. Auftrag `spiel/AUFTRAG_FIX.md` | Vorbereitet, wartet auf Ansage des Auftraggebers |
-| FIX-11 | **Chat WM-ZEIT.** Funde aus RED 4 und offene Anfragen. Auftrag `spiel/AUFTRAG_FIX.md` | Freigegeben am 31.12.2026 |
+| FIX-11 | **Chat WM-ZEIT.** Funde aus RED 4 und offene Anfragen. Auftrag `spiel/AUFTRAG_FIX.md` | In Arbeit seit 31.12.2026. Schritt 1 fertig (Weiterspielen nach Tod oder Aufhören) |
 | SPIELTEST-2 | Nächste Version des Prototyps, Teil A (S6), Teil B (S4e), danach Teil C (S6). Auftrag `spiel/AUFTRAG_SPIELTEST.md` | Vorbereitet, wartet auf Ansage des Auftraggebers |
 | KARTEN-E | Karten nach dem Eichen berichtigen (Chat G1). Auftrag `verfahren/AUFTRAG_KARTEN_EICHEN.md` | Alles fertig, geprüft und angenommen (26.12.2026), Fragen wie vorgeschlagen. Folgeauftrag: 361 Stellen durchgesehen, 140 verlegt, 221 bleiben mit Grund. Nachtrag: The Nose, frei (1993) und Eternal Flame, frei (2009) sind eigene Routen. Zwei Fragen im Bericht `verfahren/berichte/KARTEN_EICHEN.md`. Gemeinsame Felder auf Graten (Mount Aspiring und vier weitere Routen) kommen mit dem Verkleinern der Karten |
 | WM-LEUTE | World Mode, Thema Leute. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_LEUTE.md` |
