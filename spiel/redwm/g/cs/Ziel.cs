@@ -88,6 +88,67 @@ public static partial class Red
                     Innen.Tue(k, kind, "NachEigenerTour", Array.Empty<MountainMaster.Kern.Karriere.Fern.Lernstoff>(), 3.0, 4, 1.0, false, true, false, false);
                     if (kind.Jetzt is { } s2) { Console.WriteLine($"    Alter {kind.Alter}, verletzt zurück, nicht oben"); foreach (var t in s2.Text) foreach (bool eng in new[] { false, true }) Console.WriteLine("    " + (eng ? "en: " : "de: ") + kern.Texte.HoleIn(eng, t.Schluessel, t.Werte.Select(w => (w.Key, (object)w.Value)).ToArray())); }
                 }
+                else if (fall == "schluessel")
+                {
+                    var asm = typeof(Karrierewelt).Assembly; var texte = k.Kern.Texte;
+                    foreach (var (vor, typ, frei) in new[] {
+                        ("karriere_planung.nein_", "Neingrund", ""), ("karriere_planung.ja_", "Jagrund", ""), ("karriere_planung.groesse_", "Zielgroesse", ""), ("karriere_planung.bedeutung_", "Bedeutung", ""), ("karriere_planung.vorhaben_", "Vorhabenart", ""), ("karriere_planung.weg_", "Zielweg", ""),
+                        ("karriere_planung.versuch_", "Versuchsantwort", ""), ("karriere_planung.angebot_", "Angebotsantwort", ""), ("karriere_planung.ansicht_", "Ansicht", ""), ("karriere_planung.fehlt_", "Fehlt", "Nichts"),
+                        ("karriere_ruhm.szenestufe_", "Szenestufe", ""), ("karriere_ruhm.bekanntheit_", "Bekanntheit", ""), ("karriere_ruhm.einstellung_", "Einstellung", ""), ("karriere_ruhm.karrierestand_", "Karrierestand", ""), ("karriere_ruhm.chronikart_", "Chronikart", ""), ("karriere_ruhm.leistungsart_", "Leistungsart", ""),
+                        ("karriere_ruhm.tourausgang_", "Tourausgang", ""), ("karriere_ruhm.chronikrolle_", "Chronikrolle", ""), ("karriere_ruhm.ehrenart_", "Ehrenart", ""), ("karriere_ruhm.vermarktung_", "Vermarktung", ""), ("karriere_ruhm.eigener_tod_", "Todesart", ""),
+                        ("karriere_beziehungen.getroffen_", "Kennenlernort", "VonFrueher"), ("karriere_beziehungen.ist_", "Freundschaft", "Fremd"), ("karriere_beziehungen.wird_", "Freundschaft", "Fremd Bekannter"), ("karriere_beziehungen.ruf_", "Partnerruf", "Keiner") })
+                    {
+                        var t = asm.GetTypes().FirstOrDefault(x => x.IsEnum && x.Name == typ && (x.Namespace ?? "").Contains("Karriere")); if (t is null) { Console.WriteLine($"    {vor}: Aufzählung {typ} nicht gefunden"); continue; }
+                        var werte = Enum.GetNames(t).Where(n => !frei.Split(' ').Contains(n)).ToArray(); var fehlt = werte.Where(n => !texte.Gibt(vor + n.ToLowerInvariant())).ToArray();
+                        Console.WriteLine($"    {vor} ({typ}): {werte.Length - fehlt.Length} von {werte.Length}" + (fehlt.Length > 0 ? ", FEHLT " + string.Join(" ", fehlt) : ""));
+                    }
+                }
+                else if (fall == "bank_spaeter")
+                {
+                    for (int t = 0; t < 800; t++) { Ohne(k); k.Weiter(1); } Ohne(k); int max = k.Geld.Kreditrahmen(ich).FirstOrDefault(x => x.Jahre == 5)?.Hoechstens ?? 0; Console.WriteLine($"    Beruf {k.Geld.Beruf(ich)}, Rahmen {max}"); k.Verteiler.Schritt(() => Innen.Tue(k, k.Geld, "FragtBank", max, 5)); var q = k.Fragen.Offen.FirstOrDefault(f => f.Art == "geld/bank");
+                    k.Verteiler.Schritt(() => k.Geld.NimmKredit(ich, max / 2, 5)); Console.WriteLine($"    dazwischen {max / 2} geliehen, Rahmen jetzt {k.Geld.Kreditrahmen(ich).FirstOrDefault(x => x.Jahre == 5)?.Hoechstens ?? 0}"); Zeige(); if (q is not null) k.Fragen.Beantworte(q.Nr, 0); else Console.WriteLine("    keine Frage");
+                }
+                else if (fall == "wiederholt")
+                {
+                    k.Geld.Bekomme(ich, 100000, Einnahme.Sonstiges); Ohne(k); foreach (var alt in k.Fahrten.Von(ich).ToArray()) k.Fahrten.Heraus(alt, ich, Ausfallgrund.Abgesagt);
+                    k.Verteiler.Schritt(() => Innen.Tue(k, k.Expeditionen, "Bestraft", new[] { ich }, ich, "Nepal", 2000, Beziehungsprobe.Everest, "erwischt")); Ohne(k);
+                    Fahrt? fahrt = null; k.Verteiler.Schritt(() => fahrt = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", ich, new[] { ich }, k.Heute.AddDays(2000), 60)).Fahrt); Ohne(k);
+                    Zeige(); var m = k.Expeditionen.GetType().GetMethod("Ohne", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+                    if (fahrt is not null && m is not null) RedMarke.Zeig!("auswahl", (TextRef)m.Invoke(k.Expeditionen, new object[] { fahrt })!);
+                    k.Verteiler.Schritt(() => Innen.Tue(k, k.Expeditionen, "Bestraft", new[] { ich }, ich, "Nepal", 2000, Beziehungsprobe.Everest, "erwischt"));
+                }
+                else if (fall == "monat")
+                {
+                    int zahl = 0, falsch = 0, figur = 0; long vorher = 0; bool hat = false;
+                    RedMarke.Zeig = (weg, r) =>
+                    {
+                        if (r.Schluessel is not ("karriere_rueckblick.geld" or "karriere_rueckblick.schulden") || weg != "rueckblick") return;
+                        long ein = long.Parse(r.Werte["ein"]), aus = long.Parse(r.Werte["aus"]), stand = long.Parse(r.Werte["stand"]) * (r.Schluessel.EndsWith("schulden") ? -1 : 1);
+                        if (hat && figur == k.Spieler) { zahl++; if (stand - vorher != ein - aus) { falsch++; if (falsch <= 8) Console.WriteLine($"    {k.Heute:dd.MM.yyyy}: Konto vorher {vorher}, jetzt {stand}, Unterschied {stand - vorher}; Meldung nennt ein {ein} aus {aus}, also {ein - aus}"); } }
+                        vorher = stand; figur = k.Spieler; hat = true;
+                    };
+                    WeiterspielenTests.Laufe(k, 365 * 12);
+                    Console.WriteLine($"    Monate verglichen {zahl}, passt nicht {falsch}");
+                }
+                else if (fall == "material")
+                {
+                    int Lauf(int wahl, out int sofort, double lager = 0)
+                    {
+                        var (w, ich, _, fr) = MountainMaster.Tests.Karriere.Expeditionen.Expeditionsprobe.Lage(300000); var leute = fr.Append(ich).ToArray();
+                        var f = MountainMaster.Tests.Karriere.Expeditionen.Expeditionsprobe.Plane(w, ich, leute, MountainMaster.Tests.Karriere.Expeditionen.EinladungTests.Pumori, Expeditionsart.Selbststaendig, 14); MountainMaster.Tests.Karriere.Expeditionen.Expeditionsprobe.Raeume(w);
+                        if (lager > 0) w.Verteiler.Schritt(() => Innen.Tue(w, w.Expeditionen, "LagereEin", ich, MountainMaster.Tests.Karriere.Expeditionen.EinladungTests.Pumori, lager));
+                        Karrierefrage? q = null; for (int i = 0; i < 420 && q is null; i++) { w.Weiter(1); q = w.Fragen.Offen.FirstOrDefault(x => x.Art == "expeditionen/material"); if (q is null) foreach (var x in w.Fragen.Offen.ToArray()) w.Fragen.Beantworte(x.Nr, x.OhneAntwort); }
+                        if (wahl == 0 || lager > 0) { Console.WriteLine($"    Lager am Ort: {lager} kg. Team {f.Leute.Count} Leute"); Console.WriteLine("    de: " + Satz(de, q!.Text)); foreach (var a in q.Antworten) Console.WriteLine("      - " + Satz(de, a)); }
+                        int vorher = w.Geld.Konto(ich); w.Fragen.Beantworte(q!.Nr, wahl); sofort = vorher - w.Geld.Konto(ich);
+                        for (int i = 0; i < 40 && !w.Geld.IstBezahlt(f.Nr); i++) { w.Weiter(1); foreach (var x in w.Fragen.Offen.ToArray()) w.Fragen.Beantworte(x.Nr, x.OhneAntwort); }
+                        return -w.Geld.Buchungen(ich).Where(b => b.Was is "Reise").Sum(b => b.Betrag);
+                    }
+                    RedMarke.Zeig = null;
+                    int schiff = Lauf(0, out int s0), luft = Lauf(1, out int s1);
+                    Console.WriteLine($"    Schiff gewählt: sofort abgebucht {s0} M, Reisekosten bis zum Zahltag {schiff} M");
+                    Console.WriteLine($"    Flugzeug gewählt: sofort abgebucht {s1} M, Reisekosten bis zum Zahltag {luft} M");
+                    Lauf(1, out int s2, 150); Console.WriteLine($"    Mit 150 kg im Lager und Flugzeug: sofort abgebucht {s2} M");
+                }
                 else Console.WriteLine("    unbekannt");
             }
             catch (Exception e) { Console.WriteLine("    FEHLER " + string.Join("\n", e.ToString().Split('\n').Take(8))); }

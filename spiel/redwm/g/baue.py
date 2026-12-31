@@ -35,6 +35,10 @@ ersetze("kern/Karriere/Geruest/Rueckblick.cs", "_zeilen.Add((_k.Heute, teil, tex
 ersetze("kern/Karriere/Beziehungen/Streit.cs", "_tagebuch.Add(new Tagebuchzeile(K.Heute, wer, MitNaehe(text, wer))); }",
     "_tagebuch.Add(new Tagebuchzeile(K.Heute, wer, MitNaehe(text, wer))); RedMarke.Zeig?.Invoke(\"tagebuch\", MitNaehe(text, wer)); }")
 
+# Nur Mitschrift für Prüfbücher: welcher Vertrag beim Erscheinen noch da ist
+ersetze("kern/Karriere/Ruhm/RuhmVermarktung.cs", "Mehr(wer, a.Fahrt, a.Was, V.Ankommen(mal) * halb); if (nr > 0)",
+    "if (wer == K.Spieler && Environment.GetEnvironmentVariable(\"RED_MIT\") is not null) Console.WriteLine($\"MITBUCH {K.Heute:dd.MM.yyyy} fahrt {a.Fahrt} {a.Was} arbeit {a.Nr} seit {a.Seit:dd.MM.yyyy} vertragDerArbeit {a.Vertrag} nr {nr} geld {geld} offeneVertraege [{string.Join(\", \", K.Geld.Medienvertraege(wer).Select(m => $\"{m.Nr}:Fahrt{m.FahrtNr}:{m.Was}:{m.Vorschuss}M:bis{m.Frist:dd.MM.yyyy}\"))}] angebot {(K.Geld.BietetDanach(wer, Punkte(wer, a.Fahrt), film ? Medium.Film : Medium.Buch, MalWert(a.Fahrt, film)) is { } an ? an.Vorschuss : -1)}\");\n        Mehr(wer, a.Fahrt, a.Was, V.Ankommen(mal) * halb); if (nr > 0)")
+
 r = subprocess.run(["dotnet", "build", "-c", "Release", ziel + "/spiel/kern.tests"], capture_output=True, text=True)
 print("\n".join(l for l in r.stdout.splitlines() if "error" in l or "Warn" in l or "Error" in l)[-4000:])
 sys.exit(r.returncode)

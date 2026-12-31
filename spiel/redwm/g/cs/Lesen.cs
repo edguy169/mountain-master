@@ -29,6 +29,7 @@ public static partial class Red
             g.zahl++; heute.Add(s);
             string Mach(Texte t) { try { return Ruhmtexte.Satz(t, r); } catch (Exception e) { return "FEHLER " + e.Message; } }
             string d = Mach(de), e = Mach(en), roh = de.Hole(r);
+            if (Environment.GetEnvironmentVariable("RED_MIT") is { Length: > 0 } mit && mit.Split(',').Any(s.Contains)) Console.WriteLine($"MIT {k.Heute:dd.MM.yyyy} Figur {k.Spieler} {s} | {d}");
             foreach (var (l, x) in new[] { (g.de, d), (g.en, e) }) if (l.Count < 5 && !l.Contains(x)) l.Add(x);
             foreach (string x in new[] { d, e })
                 if ((x.Contains('{') || x.Contains('[') || x.Contains('@') || x.Contains("  ") || x.Contains(" .") || x.Contains("..") || x.Contains(" ,") || x.Contains("FEHLER") || x.Contains("OBJ_") || x.Contains("ROUTE_") || System.Text.RegularExpressions.Regex.IsMatch(x, @"(^| )-\d")) && g.schlecht.Count < 4 && !g.schlecht.Contains(x)) g.schlecht.Add(x);
