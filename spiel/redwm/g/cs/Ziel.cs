@@ -1,0 +1,97 @@
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Ruhm;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Tests.Karriere;
+using MountainMaster.Tests.Karriere.Fix11;
+using MountainMaster.Tests.Karriere.Beziehungen;
+using MountainMaster.Tests.Karriere.Ereignisse;
+
+namespace MountainMaster.Tests.RedWM;
+
+/// <summary>Stellt nur die Lage her. Der Satz kommt aus dem Spiel und wird so ausgegeben, wie der Spieler ihn liest.</summary>
+public static partial class Red
+{
+    static void Ziel(string welche)
+    {
+        Texte Neu(string sprache) { var b = new LadeBericht(); var t = Texte.Lade(Path.Combine(Directory.GetCurrentDirectory(), "spiel", "texte"), b); typeof(Texte).GetProperty("Sprache")!.SetValue(t, sprache); return t; }
+        var de = Neu("de"); var en = Neu("en");
+        string Satz(Texte t, TextRef r) { try { return Ruhmtexte.Satz(t, r); } catch (Exception e) { return "FEHLER " + e.Message; } }
+        Karrierewelt Welt(long saat = 3) { var k = Weltprobe.Neu(80, saat, WeiterspielenTests.MitFragen, true); WeiterspielenTests.Laufe(k, 3); return k; }
+        void Zeige() => RedMarke.Zeig = (weg, r) => Console.WriteLine($"    [{weg}] {r.Schluessel}\n        de: {Satz(de, r)}\n        en: {Satz(en, r)}");
+        int Einer(Karrierewelt k, bool frau, params int[] nicht) => k.Bestand.Lebende.First(p => p.Nummer != k.Spieler && !nicht.Contains(p.Nummer) && p.Kletterer.Frau == frau && p.Art == Personenart.Kletterer && k.Leute.KannKlettern(p.Nummer) && k.Bestand.Alter(p.Nummer) is > 20 and < 45 && k.Fahrten.Laufende(p.Nummer) is null).Nummer;
+        void Ohne(Karrierewelt k) { foreach (var q in k.Fragen.Offen.ToArray()) if (k.Fragen.Finde(q.Nr) is not null) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
+        int Partner(Karrierewelt k, int jahre, bool heirat, params string[] zuege)
+        {
+            int ich = k.Spieler; k.Bestand[ich].Kletterer.Frau = false; int f = Einer(k, true); k.Allein(ich, f); k.Bestand.Wechsle(f, Personenart.Angehoeriger); k.Paar(ich, f); k.Mit(f, zuege); k.Beide(ich, f, 80, 90);
+            foreach (int w in new[] { ich, f }) { var l = k.Leben(w); Innen.Setze(l, "Seit", k.Heute.DayNumber - 365 * jahre); Innen.Setze(l, "Heirat", heirat ? k.Heute.DayNumber - 300 * jahre : 0); }
+            return f;
+        }
+        var alle = welche.Split(',');
+        foreach (string fall in alle)
+        {
+            Console.WriteLine("== " + fall);
+            try
+            {
+                var k = Welt(); int ich = k.Spieler;
+                if (fall == "ein_freund")
+                {
+                    Partner(k, 3, false); foreach (int w in k.Beziehungen.Freunde(ich).ToArray()) k.Beide(ich, w, 0, 0);
+                    int m = Einer(k, false); BekannteTests.Befreunde(k, ich, m, 80, 90); k.Geld.Bekomme(ich, 90000, Einnahme.Sonstiges);
+                    Console.WriteLine($"    Freunde: {k.Beziehungen.Freunde(ich).Count}"); Zeige(); Innen.Tue(k, k.Beziehungen, "FragtNachFest");
+                    if (k.Fragen.Offen.FirstOrDefault(q => q.Art.EndsWith("hochzeit")) is { } q) k.Fragen.Beantworte(q.Nr, 0);
+                }
+                else if (fall == "ein_jahr")
+                {
+                    Partner(k, 8, false); Ohne(k); Innen.Setze(Innen.Feld<object>(k.Beziehungen, "Z"), "WillSeit", k.Heute.DayNumber - 380); Zeige();
+                    for (int t = 0; t < 900; t++) { var q = k.Fragen.Offen.FirstOrDefault(q => q.Text.Schluessel.EndsWith("frage_hingehalten")); if (q is not null) break; Ohne(k); k.Weiter(1); }
+                }
+                else if (fall == "ein_arbeitstag") { Zeige(); k.Verteiler.Schritt(() => k.Verteiler.Melde(new Fehltage(ich, 1, Fehlfolge.Verwarnung))); }
+                else if (fall == "beben_einer") { Zeige(); var berg = k.Regeln.Berge.Alle.First(b => b.Id.Contains("NANGA")); k.Verteiler.Schritt(() => k.Verteiler.Melde(new BebenInDerGegend(k.Zeit.Wetterlage(berg.Id), true, 1, Array.Empty<int>(), Array.Empty<int>()))); for (int t = 0; t < 70; t++) { Ohne(k); k.Weiter(1); } foreach (var x in k.Ruhm.Zeitung.SelectMany(z => z.Meldungen).Where(x => x.Text.Schluessel.Contains("beben"))) Console.WriteLine($"    [zeitung] de: {Satz(de, x.Text)}\n        en: {Satz(en, x.Text)}"); }
+                else if (fall == "student_profi")
+                {
+                    int m = Einer(k, false); BekannteTests.Befreunde(k, ich, m, 80, 90); var g = (Geldthema)k.Geld; for (int i = 0; i < 10; i++) k.Bestand[m].Kletterer.Koennen[i] = 9; var n = Innen.Rufe(k.Ruhm, "Aktuell", m)!; foreach (string x in new[] { "Ruhm", "Ruhmeswerk", "Ansehen", "Lebenswerk" }) Innen.Setze(n, x, 3000.0); g.BeginneMit(m, Berufe.Student, 90000); var tab = Innen.Feld<object>(k.Geld, "_geld"); var stand = tab.GetType().GetMethod("Finde")!.Invoke(tab, new object[] { m })!; Innen.Setze(stand, "ProfiJahre", 20); Console.WriteLine($"    vorher: {k.Geld.Beruf(m)}"); Zeige(); bool ging = false; k.Verteiler.Schritt(() => ging = g.WechsleBeruf(m, Berufe.Profi)); Console.WriteLine($"    geht: {ging} {g.DarfBeruf(m, Berufe.Profi)}");
+                }
+                else if (fall == "strafe_ohne_geld")
+                {
+                    Zeige(); Innen.Tue(k, k.Expeditionen, "Bestraft", new[] { ich }, ich, "NEPAL", 20000, Beziehungsprobe.Everest, "erwischt");
+                    var q = k.Fragen.Offen.First(f => f.Art == "expeditionen/strafe"); Console.WriteLine($"    Konto {k.Geld.Konto(ich)}"); k.Fragen.Beantworte(q.Nr, 0); Console.WriteLine($"    nach Antwort 'zahlen': Konto {k.Geld.Konto(ich)}, Frage noch offen: {k.Fragen.Offen.Any(f => f.Art == "expeditionen/strafe")}");
+                }
+                else if (fall == "mitkommen")
+                {
+                    int f = Partner(k, 6, true, "ADVENTUROUS"); k.Geld.Bekomme(ich, 200000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[ich].Kletterer.Koennen[i] = 9; Ohne(k); foreach (var alt in k.Fahrten.Von(ich).ToArray()) k.Fahrten.Heraus(alt, ich, Ausfallgrund.Abgesagt);
+                    int m = Einer(k, false, f); Zeige(); string sag = ""; k.Verteiler.Schritt(() => { var e = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", ich, new[] { ich, m }, k.Heute.AddDays(200), 60)); sag = e.Fahrt is null ? "keine Fahrt" : "Fahrt geplant"; });
+                    Console.WriteLine($"    {sag}, Partnerin klettert: {k.Leute.KannKlettern(f)}"); for (int t = 0; t < 30 && !k.Fragen.Offen.Any(q => q.Text.Schluessel.Contains("frage_mitkommen")); t++) { Ohne(k); k.Weiter(1); }
+                }
+                else if (fall == "wort_frau")
+                {
+                    int f = Einer(k, true); BekannteTests.Befreunde(k, ich, f, 80, 90); Console.WriteLine($"    {k.Bestand[f].Name}, Frau: {k.Bestand[f].Kletterer.Frau}"); Zeige(); k.Verteiler.Schritt(() => k.Beziehungen.HaeltWort(f, ich, false));
+                }
+                else if (fall == "leiter_nein_geld")
+                {
+                    int m = Einer(k, false); int m2 = Einer(k, false, m); foreach (int w in new[] { m, m2 }) { k.Geld.Bekomme(w, 500000, Einnahme.Sonstiges); for (int i = 0; i < 10; i++) k.Bestand[w].Kletterer.Koennen[i] = 9; foreach (var alt in k.Fahrten.Von(w).ToArray()) k.Fahrten.Heraus(alt, w, Ausfallgrund.Abgesagt); }
+                    Fahrt? fahrt = null; k.Verteiler.Schritt(() => fahrt = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Beziehungsprobe.Everest, "", m, new[] { m, m2 }, k.Heute.AddDays(200), 60)).Fahrt); Ohne(k);
+                    var tab = Innen.Feld<System.Collections.IDictionary>(k.Expeditionen, "_exp"); if (fahrt is null || !tab.Contains(fahrt.Nr)) { Console.WriteLine($"    Fahrt {fahrt?.Nr}, Aufstellung da: {fahrt is not null && tab.Contains(fahrt.Nr)}"); }
+                    else
+                    {
+                        object x = tab[fahrt.Nr]!; var plan = Innen.Feld<object>(x, "Plan"); Console.WriteLine($"    im Team {fahrt.Leute.Count}, gebraucht {Innen.Feld<int>(plan, "Gebraucht")}, Kasse Leiter {k.Geld.Konto(m)}");
+                        var absp = k.Expeditionen.GetType().Assembly.GetType("MountainMaster.Kern.Karriere.Expeditionen.Absprache") ?? k.Expeditionen.GetType().Assembly.GetTypes().First(t => t.Name == "Absprache"); var a = System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(absp);
+                        var wunsch = k.Expeditionen.GetType().GetNestedType("Wunsch", System.Reflection.BindingFlags.NonPublic)!;
+                        Zeige(); Innen.Tue(k, k.Expeditionen, "Reagiere", fahrt, x, a, Enum.Parse(wunsch, "Lohn"), false);
+                    }
+                }
+                else if (fall == "kind_verletzt")
+                {
+                    var kern = KletterHilfe.Neu(4); var ein = KletterHilfe.Neu(7); var f = ein.NeuerKletterer().Fertig(ein.Kartei, ein.Wuerfel); string region = MountainMaster.Kern.Karriere.Leute.Kindheit.Regionen(kern).Keys.First();
+                    var kind = kern.BeginneKindheit(new MountainMaster.Kern.Karriere.Leute.Kindheitsangaben(region, MountainMaster.Kern.Karriere.Leute.Kindheit.Regionen(kern)[region][0], "Max", "Muster", ein.NeuerKletterer().Aussehen, Talentstufe.Elite, Schwerpunkt.FelsBigWall, f.Eigenschaften.Select(e => kern.Eigenschaften[e].Code).ToArray(), 1));
+                    for (int i = 0; i < 12 && kind.Jetzt is { } j; i++) kind.Antworte(j.Vorschlag);
+                    Innen.Tue(k, kind, "NachEigenerTour", Array.Empty<MountainMaster.Kern.Karriere.Fern.Lernstoff>(), 3.0, 4, 1.0, false, true, false, false);
+                    if (kind.Jetzt is { } s2) { Console.WriteLine($"    Alter {kind.Alter}, verletzt zurück, nicht oben"); foreach (var t in s2.Text) foreach (bool eng in new[] { false, true }) Console.WriteLine("    " + (eng ? "en: " : "de: ") + kern.Texte.HoleIn(eng, t.Schluessel, t.Werte.Select(w => (w.Key, (object)w.Value)).ToArray())); }
+                }
+                else Console.WriteLine("    unbekannt");
+            }
+            catch (Exception e) { Console.WriteLine("    FEHLER " + string.Join("\n", e.ToString().Split('\n').Take(8))); }
+            RedMarke.Zeig = null;
+        }
+    }
+}
