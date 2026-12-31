@@ -178,3 +178,25 @@ Schwere A: 16 von 16 bestätigt.
 6. Elf Prüfungen mit nur einer Behauptung der Art "mehr als nichts" (Ausgabe des Skripts).
 7. Eine vorhandene Prüfung ist rot: Fixseile_altern_und_reissen (P8-F21).
 Die 40 verdrehten Stellen aus dem Protokoll sind laut Auftrag nicht gemacht.
+
+## Prüfer 7 (alle), Befehle mit red5/f/werkzeug
+
+| Alt | Urteil | Beleg |
+|---|---|---|
+| P7-F1 (A) | bestätigt | route 8 4: mit Laden 4 von 4 Fehler, ohne 0 |
+| P7-F4 (A) | bestätigt | abfrage 380 36 und 392 49: Frage weg, ein Tag vergangen |
+| P7-F3 | bestätigt | rast: jede Stunde 7,94 |
+| P7-F7 | bestätigt | fuehrung 3: 91 von 91 Ladungen ohne Anführer, 5 Entscheidungen anders |
+| P7-F10 | bestätigt | lagerweg 0: 50 Essen, 5 Flaschen, 100 kg weg |
+| P7-F11 | bestätigt | depot 0: aus Essen und Flaschen werden 60 kg Material |
+| P7-F12 | bestätigt (Code) | FixseilLegen wird nirgends gesetzt |
+| P7-F13 | bestätigt | BeginneAnmarsch nur in Prüfungen |
+| P7-F14 | bestätigt | sturmseil 60: 37 Sturmtage, 0 Aufträge |
+| P7-F15 | bestätigt | schreck2 80: 38 von 41 sofort, 0 wartend |
+| P7-F16 | bestätigt | aussicht: 19 von 72 Lagen mit falscher Hoffnung |
+| P7-F17, F18 | bestätigt | Gruppenplan, FuerDieFamilien ohne Aufrufer |
+| P7-F2 | bestätigt | knopf 65: Frage keine_lager nach dem Laden zu |
+| P7-F5 | bestätigt | gleich knopf 0 60 10: 4 von 7 Spielen weichen ab |
+| P7-F6 | bestätigt (Code) | NeuerKletterer._liste nicht gespeichert |
+| P7-F8 | bestätigt | bericht 88 209: "free" fehlt nach dem Laden |
+| P7-F9 | bestätigt | ladebei 94 257: "A spot at 6,050 m" statt "Camp 1 above the Icefall" |
