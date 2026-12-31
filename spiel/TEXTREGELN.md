@@ -1,36 +1,87 @@
-# Regeln für alle Spieltexte (v1, 31.12.2026)
+# Textprotokoll v2, Teil 1: Schreiben
 
-Anlass: Der Auftraggeber findet die Texte zu nah an KI. Gezählt in `texte/berg.en.json`, 2.317 Sätze am Berg: 1.059 enden mit einem kurzen Pointensatz, 203 benutzen nobody oder somebody, 173 zählen drei Dinge auf, 130 vergleichen mit as if, like oder the way, in rund 50 hat ein Ding einen Willen (the wall does, the wind wants).
-Grundlage: "Signs of AI writing" (Wikipedia, WikiProject AI Cleanup), Übersicht bei decrypt.co zu Studien, Ratgeber zu kurzen Spieltexten (Failbetter, Game Developer), eigene Zählung.
+Stand 31.12.2026. Ersetzt v1. Gilt für alle Spieltexte, am Berg, im Abenteuer, zuhause und in der Kindheit. Teil 2 (`spiel/TEXTPRUEFUNG.md`) ist nur für den Prüfer. **Wer schreibt, liest Teil 2 nicht.** Dort stehen die schlechten Muster mit Beispielen, und was man gerade gelesen hat, schreibt man nach.
 
-## Was raus muss
+## 1. Wozu ein Text da ist
 
-1. **Kein Pointensatz am Ende.** Ist gesagt, was passiert, ist Schluss. Schlecht: "The first half hour is always bad. Your legs have not been told yet."
-2. **Keine Lebensweisheit.** Schlecht: "It costs time, and time is cheaper than some other things."
-3. **Kein "nicht X, sondern Y"** und keine Abwandlung davon.
-4. **Keine Dreierreihe** aus Gewohnheit. Eins oder zwei Dinge, die wirklich da sind.
-5. **Dinge haben keinen Willen.** Wand, Wind, Wetter und Berg wollen, denken und antworten nicht.
-6. **Vergleiche höchstens in jedem zwanzigsten Text,** und nur, wenn ein Kletterer ihn sagen würde.
-7. **Kein geheimnisvolles nobody oder somebody.** Es steht da, wer es ist.
-8. **Kein Rätsel.** Der Spieler muss nach einem Lesen wissen, was passiert ist.
-9. Keine Gedankenstriche, keine Wörter wie testament, silent witness, dance, whisper, relentless, unforgiving.
+Der Spieler will wissen, was gerade mit seinem Kletterer passiert, warum, und was das für ihn heißt. Der Text beantwortet das und hört auf. Stimmung entsteht aus dem, was wirklich da ist.
 
-## Was rein muss
+Vorbild ist das Tourenbuch eines Bergsteigers von 1963, abends im Zelt geschrieben, für Leute, die selbst klettern. Er schreibt auf, was war. Er will nicht auffallen.
 
-1. **Zuerst das Ereignis,** mit Ursache, wenn es eine gibt: Was ist passiert, wem, womit. Bei Sturz und Tod immer: Griff gebrochen, Haken gerissen, Seil gerissen, keine Sicherung, Steinschlag.
-2. **Zahlen und Namen, die das Spiel kennt:** Stelle, Höhe, Uhrzeit, Meter, Lager, Gerät.
-3. **Es muss zur Lage stimmen.** Ohne Seil keine Knoten, kein Sichern, kein letzter Stand. Allein kein "ihr". An einer Wand kein Gletscher. An Arbeitstagen kein Gipfelsatz.
-4. **Sprache wie im Tourenbuch.** Schlicht, trocken, Fachwörter der Kletterer. Humor darf sein, aber selten und von einer Person gesagt, passend zum Charakter.
-5. **Länge nach Wichtigkeit.** Alltag ein Satz oder gar keiner. Drei Sätze nur bei etwas Besonderem.
-6. **Satzbau wechseln.** Nicht jeder Text mit You anfangen, nicht jeder zwei kurze Sätze.
-7. **Lieber fünf gute Fassungen als zwölf,** die dasselbe anders verpacken.
+## 2. So entsteht jeder Text
 
-## Beispiele
+1. **Lage ansehen.** Welche Regel löst das Ereignis aus, wer ist dabei, welche Werte und Bedingungen gibt das Spiel mit?
+2. **Den einen Satz schreiben,** den der Kletterer ins Buch schreiben würde. Wer tut was, womit, wo.
+3. **Folge dazu,** wenn es eine gibt und der Spieler sie kennen muss: Zeit verloren, verletzt, Seil weg, Rückweg zu.
+4. **Eine Beobachtung dazu,** nur wenn sie etwas zeigt, das zur Lage gehört und bei der nächsten Entscheidung hilft oder die Stelle unverwechselbar macht.
+5. **Aufhören.** Der letzte Satz ist das letzte, was geschah oder zu sehen war.
+6. **Laut lesen** und fragen, ob ein Kletterer das so zu einem anderen sagen würde.
 
-| Alt | Neu |
+## 3. Was in den Text gehört
+
+| Regel | Gut |
 |---|---|
-| You check the knots, the straps and the sky, in that order. Then you go. | You leave camp at six. Clear sky, no wind. |
-| You fall, and it does not stop. The last thing you see is a very large sky. | A hold breaks 40 m above Big Sur Ledge. The piton below pulls and you fall to the ground. |
-| You go around it. It costs time, and time is cheaper than some other things. | You go around the loose section. That costs half an hour. |
+| Das Ereignis steht im ersten Satz | A hold breaks in your right hand. You stay on with the left. |
+| Die Ursache steht dabei, bei Sturz, Tod und Verletzung immer | The piton pulls and {wer} falls to the ledge below. |
+| Werte, die das Spiel kennt, statt ungefährer Wörter | You reach {ort} at {uhr}. |
+| Täter ist der Handelnde. Menschen tun etwas, Dinge fallen, brechen, reißen, rutschen | The rope catches on a flake and won't come down. |
+| Es wird gesagt, wer es ist | {wer} is melting snow. |
+| Fachwörter, wie sie Kletterer benutzen: belay, pitch, rappel, piton, crampons, bergschrund, spindrift | The belay is one piton and a sling. |
+| Normales gesprochenes Englisch mit Kurzformen (don't, can't, won't). Kein übersetztes Deutsch. Der Stand heißt belay, nie stand | You can't see the next belay. |
+| Alles stimmt mit der Lage überein: Seil, allein, Fels oder Schnee, Tageszeit, Jahr, Ausrüstung, Gipfel oder Arbeitstag | |
 
-Eine Neufassung beginnt mit 40 Texten zur Ansicht für den Auftraggeber. Erst nach seinem Ja kommt der Rest.
+**Weiß das Spiel die Ursache oder den Wert nicht,** wird nichts dazuerfunden und nichts verschleiert. Das Ereignis kommt auf die Liste „Dem Text fehlt ein Wert“ (Kennung, was fehlt, wofür), und die Programmierer reichen ihn nach.
+
+**Zuerst Bedingungen, dann Platzhalter.** Lieber drei Fassungen für Griff gebrochen, Haken gerissen und ausgerutscht als ein allgemeiner Satz für alle drei. Ganze Sätze bleiben Pflicht, ein Platzhalter steht nur für Namen, Orte, Uhrzeiten und Maße.
+
+## 4. Länge
+
+| Lage | Länge |
+|---|---|
+| Alltag, kommt in jeder Tour vor (Rast, Morgen, leichtes Gelände, Lager erreicht) | Ein Satz. Gibt es nichts zu sagen, kommt kein Text |
+| Etwas ändert sich (Wetter, Müdigkeit, Umweg, Seil klemmt) | Ein bis zwei Sätze, Lage und Folge |
+| Unfall, Rettung, Tod, Gipfel, erste Begehung | Zwei bis vier Sätze, der Reihe nach |
+
+Sätze dürfen lang sein, wenn zwei Dinge zusammengehören. Ein kurzer Satz steht da, weil er alles sagt.
+
+## 5. Wenn jemand spricht
+
+- Er sagt, was er will oder sieht, und warum. „I can't feel my toes. I want to go down.“
+- Er redet außer Atem und mit Leuten, die danebenstehen. Er erklärt ihnen nichts, was sie wissen.
+- Der Charakter zeigt sich daran, **was** er sagt. Der Vorsichtige nennt die Gefahr, der Ehrgeizige die verbleibende Strecke, der Sture wiederholt sich, der Unsichere fragt, der Gesellige redet über das Essen.
+- Verschiedene Leute klingen verschieden. Nicht jeder ist schlagfertig, die meisten sind müde.
+
+## 6. Humor, Tod, Schönes
+
+- **Humor** gibt es in den heiteren Szenen und nur aus dem Mund einer Person oder aus einer wirklich komischen Lage. „Did you bring the tin opener?“ „I thought you had it.“ Der Erzähler macht keine Witze.
+- **Tod und schwere Verletzung:** was geschah, wo, wer es sah oder wer ihn fand, was die anderen jetzt tun. Sachlich, ohne Trost und ohne Bild.
+- **Schönes und Ruhiges:** was man sieht, mit Himmelsrichtung, Farbe, Name des Bergs gegenüber. Das genügt.
+- **Bekannte Stellen:** was man dort tut und woran man sie erkennt, wie im Führer. „A bivouac ledge for four, out of the line of the stones.“
+
+## 7. Mehrere Fassungen
+
+- Fassungen unterscheiden sich in dem, **was geschieht,** also andere Ursache, anderes Wetter, andere Stelle, andere Reaktion. Dasselbe mit anderen Wörtern ist keine zweite Fassung.
+- Reihenfolge wechseln: einmal mit dem Ort beginnen, einmal mit der Zeit, mit dem Wetter, mit einer Person, mit dem Gerät.
+- Häufige Lagen brauchen acht, seltene drei Fassungen (wie bisher). Findet man keine acht verschiedenen Dinge, die dort geschehen, reicht eine kleinere Zahl, und das kommt in den Bericht.
+- Der Spieler liest jeden Text viele Male. Ein schlichter Satz hält das aus, ein auffälliger nutzt sich beim zweiten Mal ab.
+
+## 8. Vorbilder
+
+| Lage | So |
+|---|---|
+| Griff bricht | A foothold snaps off under you. You drop onto your arms and find another one lower down. |
+| Sturz, Haken hält | You slip on wet rock and fall {meter}. The piton holds. |
+| Sturz, verletzt | A hold breaks. You hit the slab below and your left ankle won't take weight. |
+| Tot, Eisschlag | Ice breaks off the serac above and hits {wer} on the traverse. {wer} is dead when you reach the spot. |
+| Lager erreicht | You reach {ort} at {uhr}. |
+| Lager erreicht, verschneit | You reach {ort} at {uhr} and dig out the tents before you can cook. |
+| Gipfel | You reach the top of {ort} at {uhr}. Cloud covers the valley, the peaks to the north are clear. |
+| Wetter kippt | Cloud is building over the ridge to the west and the wind has turned. |
+| Fels nass | The rock is wet. You climb more slowly and test every foothold. |
+| Nicht geschafft | You try the crack twice and come off both times. You can't climb it without pitons. |
+| Will umkehren | We've used half the food and we're not at the second camp. I say we go down. |
+| Seil klemmt | The rope jams behind a flake. {wer} climbs back up to free it. |
+
+Diese Sätze zeigen den Ton. Nicht abschreiben und nicht nach ihrem Muster in Serie bauen.
+
+**Kein Vorbild** sind das Feld `beispiel` in `daten/ereignisliste.json`, die Beispielsätze im Konzept und die bisherigen Texte. Aus ihnen kommt nur, **wann** ein Ereignis eintritt.
