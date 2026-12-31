@@ -23,6 +23,14 @@ Bisher spielen und messen die Prüfer. So findet man große Fehler, kleine Ände
 | Grenzwerte (Art 10, 18) | jeder Vergleich, der etwas erlaubt, verbietet oder auslöst: knapp darunter, genau darauf, knapp darüber, dazu null, eins und das Letzte |
 | Wer noch da ist (Art 14) | jede Liste von Leuten, Teams, Lagern und Sachen, die gezeigt oder benutzt wird: mit Toten, Leeren, Entfernten und Fremden füttern |
 
+**Nachtrag für Prüfer 7 (31.12.2026), aus dem Probelauf gelernt**
+
+1. **Bilanz je Stelle, mit allem im Gepäck.** Bevor eine Stelle geprüft wird, liegt von jeder Sorte etwas da, von jeder eine andere Menge. Danach je Sorte: vorher gleich nachher plus verbraucht plus zurückgelassen. „Die Änderung passt zum Vorgang“ reicht nicht, die Zahlen müssen aufgehen.
+2. **Das Letzte.** Bei jedem Vorrat und jeder Zahl, die etwas erlaubt: genau eins übrig, genau null übrig.
+3. **Von Hand herstellen, was Läufe nicht erreichen.** Kommt eine Zeile in den Läufen nicht vor, wird die Lage im laufenden Spiel hergestellt (genau auf der Grenze, einer tot, einer weggezogen, Liste leer) und die Stelle direkt gerufen. „Nie erreicht“ ist erst nach diesem Versuch ein Ergebnis.
+4. **Wichtiges zuerst.** Reihenfolge der Zeilen: was Leben, Geld, Leute und Beziehungen ändert oder dem Spieler gezeigt wird, dann der Rest. Im Bericht steht getrennt, wie viele der wichtigen Zeilen geprüft sind.
+5. **Gezeigtes gehört zur Liste „Wer noch da ist“.** Auch jede Liste, die nur etwas anzeigt oder in einer Meldung nennt.
+
 **Prüfer 8, Worte und Zahlen**
 
 | Liste | Jede Zeile |
