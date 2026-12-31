@@ -1,11 +1,13 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 1. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Zwischenbericht 2. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
 1. An großen Wänden und hohen Bergen spielt das Spiel nach anderen Regeln, sobald deine Figur dabei ist. Wer die Tour bis zum Ende überspringt, kommt mit derselben Seilschaft bis zu dreimal so oft oben an wie ohne Spielerfigur.
 2. Deine Figur wird nie schneeblind. Sie bekommt nur den Satz, dass die Brille fehlt, und sonst passiert nichts.
+3. In der Expedition dreht deine Figur beim Gipfelgang nie von selbst um und wird auch nicht gewarnt. Am Everest ohne Flaschen stirbt sie dadurch als Mitglied in 10 von 80 Läufen, als anderer Kletterer nur in 2.
+4. Als Mitglied wirst du in der Expedition nie gefragt, ob du heimgehen oder weitermachen willst.
 
 ## Funde
 
@@ -63,11 +65,82 @@ Saat 1, drei Leute, Stufe 6: mit Spieler oben nach 172,5 Stunden, ohne Spieler U
 
 **Vorschlag.** Die Wirkung für alle rechnen, der Satz bleibt zusätzlich beim Spieler.
 
+### F3 (Art 1, Schwere A) Die Spielerfigur dreht beim Gipfelgang nie um und sieht die Einschätzung nicht
+
+**Was der Spieler erlebt.** Andere kehren um, wenn die Kraft nicht mehr für den Rückweg reicht. Seine Figur steigt weiter, ohne Frage und ohne Warnung.
+
+**Nachstellen.**
+    export MM_KARTEN=<Karten>; export JAHR=1980
+    spiel/red5/b/stellen_bauen.sh /home/claude/work/s2
+    dotnet /home/claude/work/s2/bin/Gleich.dll exp 80 2 0              (wie das Spiel ist)
+    AUS=90 dotnet /home/claude/work/s2/bin/Gleich.dll exp 80 2 0       (mit abgeschalteter Spielerabfrage)
+Everest, 4 Kletterer, keine Träger, Können 8, ohne Flaschen.
+
+**Messung,** je 80 Läufe mit denselben Saaten. "Figur 2" ist die Figur, die im Fall "Mitglied" der Spieler ist.
+
+| Fall | Gipfel | Tote | Figur 2 tot | gleich wie ohne Spieler |
+|---|---|---|---|---|
+| kein Spieler | 17 | 17 | 2 | 80 |
+| Spieler Mitglied, wie das Spiel ist | 23 | 29 | 10 | 68 |
+| Spieler Leiter, wie das Spiel ist | 24 | 22 | (nicht der Spieler) | 62 |
+| Spieler Mitglied, Stelle 90 aus | 17 | 20 | 5 | 77 |
+| Spieler Leiter, Stelle 90 aus | 17 | 18 | (nicht der Spieler) | 75 |
+
+Der Rest von 5 gegen 2 kommt aus anderen Stellen, darunter F4.
+
+**Erwartet.** Konzept Zeilen 8391 bis 8397: jeder schätzt beim Gipfelgang, ob es noch für den Rückweg reicht. "Der Spieler bekommt dieselbe Einschätzung zu sehen und darf sie ignorieren."
+
+**Ursache, gemessen.** spiel/kern/Leiten/ExpeditionTag.cs Zeile 282 (`!Von(p.Nummer).M.Spieler &&` in der Liste `knapp`). Eine Frage oder ein Text mit der Einschätzung kommt dafür nirgends vor (gesucht in den Expeditionstexten).
+
+**Wo noch.** ExpeditionTag.cs:322 und SpielkernLeiten.cs:81: mit Spieler gibt es nie die schnelle Art für den Gipfeltrupp und nie den schnellen Plan (Verdacht, der schnelle Zug kommt in nur 2 von 100 Läufen vor).
+
+**Vorschlag.** Dem Spieler die Einschätzung als Frage zeigen (umkehren oder weiter). Wird er nicht gefragt (überspringen), entscheidet seine Figur wie alle anderen.
+
+### F4 (Art 1, Schwere B) Als Mitglied wird der Spieler nie gefragt, ob er heimgeht oder weitermacht
+
+**Was der Spieler erlebt.** Andere gehen heim, wenn sie genug haben, oder steigen nach einem Todesfall aus. Er bleibt immer dabei, ohne Knopf dafür.
+
+**Nachstellen.** `JAHR=1980 AUS=alle dotnet .../Gleich.dll expdiff 2 1 1,27,28,31,36,37`: alle sechs Saaten laufen wie ohne Spieler. Mit `AUS=90` allein werden 27, 31, 36 und 37 gleich, 1 und 28 erst mit den Stellen 34 bis 44.
+
+**Erwartet.** Der Spieler trifft diese Wahl selbst.
+
+**Ursache.** spiel/kern/Leiten/ExpeditionMorgen.cs Zeilen 59 und 121 (`!x.M.Spieler`). Die passenden Wege GehHeim, MeldetSich und LehntAb ruft niemand auf (siehe BERICHT_RED5_2.md, F2).
+
+**Wo noch.** Dieselbe Art (Spieler wird ausgenommen, eine Frage fehlt) siehe die Einteilung unten.
+
+**Vorschlag.** Beide Momente als Frage an den Spieler.
+
+## Einteilung aller Stellen, die nach dem Spieler fragen
+
+76 Stellen im Rechenkern (ohne Karriere, Kindheit und Anzeige), Liste mit Datei und Zeile in spiel/red5/b/spielerstellen.tsv. Gemessen sind nur die mit Fundnummer, die anderen sind gelesen.
+
+| Einteilung | Zahl |
+|---|---|
+| nur Frage stellen oder Anzeige | 18 |
+| Spieler wählt selbst statt seines Charakters | 38 |
+| rechnet anders, als Sicht des Spielers erklärbar | 6 |
+| rechnet anders, Fund (F1, F2) | 4 |
+| rechnet anders, Verdacht (Stelle 52: erfährt im selben Lager mehr) | 1 |
+| Regel fällt weg (F3, F4, schnelle Art) | 7 |
+| hängt an "Selbst einteilen", das nie an ist | 2 |
+
+## Expedition im Vergleich (Art 1)
+
+Everest, gleiche Saat ohne Spieler, als Mitglied und als Leiter, Jahr 1963.
+
+| Fall | Läufe | Gipfel ohne / Mitglied / Leiter | Tote ohne / Mitglied / Leiter | gleich Mitglied / Leiter |
+|---|---|---|---|---|
+| 12 Kletterer, 20 Träger, mit Flaschen | 50 | 28 / 28 / 30 | 15 / 15 / 17 | 49 / 39 |
+| 8 Kletterer, 4 Träger, mit Flaschen | 30 | 0 / 0 / 0 | 2 / 2 / 3 | 29 / 19 |
+| 4 Kletterer ohne Flaschen (Wahl für alle gleich, AUS=61) | 40 | 26 / 26 / 26 | 2 / 2 / 2 | 40 / 30 |
+
+Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich beantwortet (Lager: erster Weg). 1963 greift F3 kaum, 1980 deutlich.
+
 ## Stand je Art
 
 | Art | Stand |
 |---|---|
-| 1 Sonderweg | Bergtour gemessen (F1, F2). Expedition und Abenteuer offen |
+| 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), alle Stellen eingeteilt. Abenteuer offen |
 | 2 Nur an einer Stelle repariert | offen |
 | 9 Anzeige passt nicht zur Rechnung | offen |
 | 17 Falsche Reihenfolge | offen |

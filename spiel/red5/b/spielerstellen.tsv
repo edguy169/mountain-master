@@ -1,0 +1,77 @@
+Nr	Datei	Zeile	Einteilung
+1	spiel/kern/Abenteuer/AbenteuerEntscheiden.cs	26	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+2	spiel/kern/Abenteuer/AbenteuerEntscheiden.cs	84	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+3	spiel/kern/Abenteuer/AbenteuerEntscheiden.cs	100	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+4	spiel/kern/Abenteuer/AbenteuerGefahren.cs	108	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+5	spiel/kern/Abenteuer/AbenteuerNot.cs	45	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+6	spiel/kern/Abenteuer/AbenteuerNot.cs	60	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+7	spiel/kern/Abenteuer/AbenteuerTag.cs	27	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+8	spiel/kern/Abenteuer/AbenteuerTag.cs	28	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+9	spiel/kern/Entscheiden/BergtourAndere.cs	80	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+10	spiel/kern/Entscheiden/BergtourEntscheiden.cs	215	nur Frage oder Anzeige
+11	spiel/kern/Entscheiden/BergtourEntscheiden.cs	226	nur Frage oder Anzeige
+12	spiel/kern/Entscheiden/BergtourEntscheiden.cs	257	nur Frage oder Anzeige
+13	spiel/kern/Entscheiden/BergtourEntscheiden.cs	263	nur Frage oder Anzeige
+14	spiel/kern/Entscheiden/BergtourEntscheiden.cs	287	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+15	spiel/kern/Entscheiden/BergtourEreignisse.cs	17	nur Frage oder Anzeige
+16	spiel/kern/Entscheiden/BergtourHelfen.cs	15	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+17	spiel/kern/Entscheiden/BergtourHelfen.cs	39	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+18	spiel/kern/Entscheiden/BergtourHelfen.cs	86	rechnet anders, Fund F2 (gemessen)
+19	spiel/kern/Entscheiden/BergtourHelfen.cs	86	rechnet anders, Fund F2 (gemessen)
+20	spiel/kern/Entscheiden/BergtourSchlafen.cs	17	rechnet anders, Fund F1 (gemessen)
+21	spiel/kern/Entscheiden/BergtourSchlafen.cs	82	rechnet anders, Fund F1 (gemessen)
+22	spiel/kern/Entscheiden/BergtourSpeicher.cs	27	nur Frage oder Anzeige
+23	spiel/kern/Entscheiden/SpielkernEntscheiden.cs	43	nur Frage oder Anzeige
+24	spiel/kern/Leiten/ExpeditionLager.cs	84	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+25	spiel/kern/Leiten/ExpeditionLager.cs	173	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+26	spiel/kern/Leiten/ExpeditionLager.cs	191	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+27	spiel/kern/Leiten/ExpeditionLager.cs	211	nur Frage oder Anzeige
+28	spiel/kern/Leiten/ExpeditionLager.cs	211	nur Frage oder Anzeige
+29	spiel/kern/Leiten/ExpeditionLager.cs	211	nur Frage oder Anzeige
+30	spiel/kern/Leiten/ExpeditionLager.cs	218	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+31	spiel/kern/Leiten/ExpeditionLager.cs	218	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+32	spiel/kern/Leiten/ExpeditionLager.cs	262	nur Frage oder Anzeige
+33	spiel/kern/Leiten/ExpeditionLager.cs	269	nur Frage oder Anzeige
+34	spiel/kern/Leiten/ExpeditionMorgen.cs	27	nur Frage oder Anzeige
+35	spiel/kern/Leiten/ExpeditionMorgen.cs	56	faellt weg: Heimgehen und Weitermachen werden den Spieler nie gefragt (Pruefer 2, F2)
+36	spiel/kern/Leiten/ExpeditionMorgen.cs	59	faellt weg: Heimgehen und Weitermachen werden den Spieler nie gefragt (Pruefer 2, F2)
+37	spiel/kern/Leiten/ExpeditionMorgen.cs	76	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+38	spiel/kern/Leiten/ExpeditionMorgen.cs	119	faellt weg: Heimgehen und Weitermachen werden den Spieler nie gefragt (Pruefer 2, F2)
+39	spiel/kern/Leiten/ExpeditionMorgen.cs	121	faellt weg: Heimgehen und Weitermachen werden den Spieler nie gefragt (Pruefer 2, F2)
+40	spiel/kern/Leiten/ExpeditionMorgen.cs	142	nur Frage oder Anzeige
+41	spiel/kern/Leiten/ExpeditionMorgen.cs	159	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+42	spiel/kern/Leiten/ExpeditionMorgen.cs	170	haengt an Selbst einteilen, nie an (Pruefer 2, F3)
+43	spiel/kern/Leiten/ExpeditionMorgen.cs	200	haengt an Selbst einteilen, nie an (Pruefer 2, F3)
+44	spiel/kern/Leiten/ExpeditionMorgen.cs	214	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+45	spiel/kern/Leiten/ExpeditionNot.cs	30	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+46	spiel/kern/Leiten/ExpeditionNot.cs	34	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+47	spiel/kern/Leiten/ExpeditionNot.cs	49	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+48	spiel/kern/Leiten/ExpeditionNot.cs	114	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+49	spiel/kern/Leiten/ExpeditionNot.cs	114	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+50	spiel/kern/Leiten/ExpeditionNot.cs	122	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+51	spiel/kern/Leiten/ExpeditionNot.cs	151	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+52	spiel/kern/Leiten/ExpeditionSpaehen.cs	93	rechnet anders: der Spieler erfaehrt im selben Lager mehr als andere (Verdacht)
+53	spiel/kern/Leiten/ExpeditionSpaehen.cs	121	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+54	spiel/kern/Leiten/ExpeditionTag.cs	38	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+55	spiel/kern/Leiten/ExpeditionTag.cs	322	faellt weg: mit Spieler nie die schnelle Art (Verdacht)
+56	spiel/kern/Leiten/ExpeditionTag.cs	377	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+57	spiel/kern/Leiten/ExpeditionUmstand.cs	25	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+58	spiel/kern/Leiten/Marsch.cs	133	nur Frage oder Anzeige
+59	spiel/kern/Leiten/Marsch.cs	165	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+60	spiel/kern/Leiten/Marsch.cs	167	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+61	spiel/kern/Leiten/SpielkernLeiten.cs	44	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+62	spiel/kern/Leiten/SpielkernLeiten.cs	81	faellt weg: mit Spieler nie die schnelle Art (Verdacht)
+63	spiel/kern/Leiten/SpielkernLeiten.cs	188	nur Frage oder Anzeige
+64	spiel/kern/Leiten/SpielkernLeiten.cs	233	nur Frage oder Anzeige
+65	spiel/kern/Leiten/SpielkernSpaehen.cs	37	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+66	spiel/kern/Notfall/BergtourNotfall.cs	124	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+67	spiel/kern/Notfall/BergtourNotfall.cs	250	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+68	spiel/kern/Notfall/BergtourNotfall.cs	412	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+69	spiel/kern/Notfall/BergtourNotfall.cs	439	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+70	spiel/kern/Notfall/BergtourNotfall.cs	439	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+71	spiel/kern/Notfall/BergtourSuche.cs	72	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+72	spiel/kern/Notfall/Expeditionsnot.cs	84	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+73	spiel/kern/Notfall/Expeditionsnot.cs	91	Spieler waehlt selbst statt seines Charakters (gelesen, Wahl nicht je Stelle durchgeklickt)
+74	spiel/kern/Teams/Gemeinschaft.cs	24	rechnet anders, als Sicht des Spielers erklaerbar (gelesen)
+75	spiel/kern/Teams/SpielkernSteine.cs	26	nur Frage oder Anzeige
+90	spiel/kern/Leiten/ExpeditionTag.cs	282	faellt weg ohne Frage, Fund F3 (gemessen)
