@@ -119,7 +119,7 @@ public sealed partial class Spielkern
             if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = tageEssen; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
-        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
     }
     /// <summary>Ohne den Schalter Frei gehören Trittleitern dazu, sobald am Weg Kletterfels liegt.</summary>
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
@@ -129,9 +129,9 @@ public sealed partial class Spielkern
         if (dauert > Welt!.Vorhersage.LangeTour) tage *= 1 + (leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Vorsichtig)) ? .5 : leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Waghalsig)) ? .1 : .3); return (int)Math.Ceiling(tage - .1); }
     /// <summary>Wann sie losgehen, rechnet der, der am besten plant, wie bei jeder Gruppe (P177). Geht es sich an einem Tag nicht aus, gehen sie um sieben.</summary>
     /// <remarks>Gerechnet wird mit dem eigenen Tempo der Langsamsten, so wie sie die Strecke danach auch planen. Vorher galten die Minuten eines Musterkletterers aus der Karte, und am Mittellegigrat gingen alle um Mitternacht los und kletterten im Dunkeln (EICHEN-B).</remarks>
-    private double Aufbruch(IReadOnlyList<Mitglied> leute, Weg auf)
+    private double Aufbruch(IReadOnlyList<Mitglied> leute, Weg auf, DateOnly tag)
     {
-        var tag = _tourtag; var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; var seil = leute.Count <= 3 ? leute : leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]);
+        var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; var seil = leute.Count <= 3 ? leute : leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]);
         double stunden = Vorausschau.Strecke(seil, auf, Vorausschau.GuteZeit(tag.ToDateTime(TimeOnly.MinValue), hoch), false).StundenAb[0]; return Math.Max(0, Leiterregeln.Aufbruch(p.Jetzt(DateTime.MinValue), stunden) ?? 7);
     }
 

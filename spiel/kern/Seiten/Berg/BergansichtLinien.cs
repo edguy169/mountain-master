@@ -32,6 +32,9 @@ public sealed partial class Bergansicht
     /// <summary>Eine neue Tour beginnt. Was vorher am Berg war, gilt nicht mehr, die Karte selbst bleibt geladen.</summary>
     public void Vergiss() { _welt = null; _figur = ""; VergissLinie(); }
 
+    /// <summary>Die eigene geplante Linie heißt nach ihrem Inhalt. Ansehen darf am Spielstand nichts ändern, vorher zählte nach dem Laden jedes Ansehen die Liniennummer hoch.</summary>
+    private static string Planname(string k) { ulong h = 14695981039346656037; foreach (char c in k) h = (h ^ c) * 1099511628211; return "linie|p" + h.ToString("x16", System.Globalization.CultureInfo.InvariantCulture); }
+
     /// <summary>Aus dem, was im Spielstand steht, die Linie für den Planer. Passt sie nicht zur Karte, gibt es sie nicht.</summary>
     private Linie Aus(Planlinie p)
     {
@@ -41,7 +44,7 @@ public sealed partial class Bergansicht
         if (!p.Eigene) return _aus[k] = Linie.Aus(Hier.Route(p.Route) ?? throw new InvalidDataException("Route " + p.Route));
         var er = new bool[p.Felder.Length];
         foreach (int i in p.Ergaenzt) if (i >= 0 && i < er.Length) er[i] = true;
-        return _aus[k] = Linie.Neu(Hier, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er, auchZurueck: true);
+        return _aus[k] = Linie.Neu(Hier, Planname(k), Linienart.Gezeichnet, p.Felder, er, auchZurueck: true);
     }
 
     /// <summary>Die Linie zu dem, was geplant ist, in der betretenen Gegend.</summary>

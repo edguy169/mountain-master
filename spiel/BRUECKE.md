@@ -717,3 +717,5 @@ Der Kern liefert
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
+
+S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern seit 93a21a75 einen Parameter mehr hat und kern.tests/Karriere/Fern/Vergleich.cs Zeile 87 noch neun übergibt.
