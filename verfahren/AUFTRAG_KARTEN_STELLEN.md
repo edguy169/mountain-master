@@ -52,3 +52,14 @@ Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
 9. `LagerTests.Packliste_fuer_echte_Wege` ist seit der neuen Yosemite-Karte rot (4283 statt 4287). Danach in Ordnung bringen.
 
 Yosemite wird erst danach geeicht. Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
+
+# KARTEN-S 4, die nachgeschlagenen Verläufe einbauen (31.12.2026, freigegeben, Chat G1)
+
+Grundlage `verfahren/VERLAUF_RECHERCHE.md`, geprüft vom Betreuer. Werkzeug ist da (`linien_verlauf.py`, `verfahren/verlauf/`).
+
+1. **Sicher (20) und unsicher (10):** einbauen, was dort mit Richtung steht. Höhe aus der Seillänge schätzen (Länge der Route geteilt durch Zahl der Seillängen), fehlende Meter aus der Geländeart: Quergang oder Pendel ohne Maß eine halbe Seillänge, „weit“ oder „lang“ eine ganze, „wenige m“ und „Schritt“ gar nicht (unter Feldbreite). Steht ein Teil als widersprüchlich da, nur den belegten Teil.
+2. **Matterhorn, Schmid-Route:** Eisfeld gerade hinauf, rund in Wandmitte nach rechts, Rampe schräg nach rechts, oben zurück nach links zum Gipfel. Danach darf sie nicht mehr als Direttissima gelten.
+3. **Gerade (11):** Vermerk „gerade geprüft“ mit der Quelle.
+4. **Offen (66) und die 197 ohne Angabe:** Der Vermerk heißt ab jetzt „Verlauf unbekannt“ statt „gerade geprüft“, damit niemand glaubt, das sei nachgesehen. Sie bleiben, wie sie sind.
+5. `DIRETTISSIMA.md` neu. Eine Route mit „Verlauf unbekannt“ darf keine Wand als vergeben sperren: Liste dieser Fälle in den Bericht, dazu ein Vorschlag, wie die Karte es dem Spiel sagt.
+6. Kartenprüfungen, Etappenblätter der geänderten Karten, Bilder für Yosemite, Matterhorn und Fitz Roy.
