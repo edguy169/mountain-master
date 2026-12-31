@@ -31,6 +31,14 @@ public sealed partial class Szenenfolge
         return new(s.Tag, Erzaehler.Uhr(s.Uhr), Erzaehler.Ortsname(s.Ort), Text(Wichtigster(s)), s.Gewaehlt is { } g ? _k.Texte.Hole(s.Wahlen[g].Was) : null, ergebnis is null ? null : Text(ergebnis), s.Uebersprungen);
     }
 
+    /// <summary>Wer unterwegs einem Stück ausweicht, geht trotzdem die Route. Ein anderer Weg ist es erst ab 30 % neuen Feldern (P136), wie bei neuen Linien.</summary>
+    private bool BliebAuf(Bewegung.Weg? weg, string? route)
+    {
+        if (weg is null || route is null || _k.Gelaende?.Route(route) is not { } r) return false;
+        var felder = weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).Distinct().ToArray(); var dort = r.Felder.ToHashSet();
+        return felder.Length > 0 && felder.Count(dort.Contains) >= (1 - _k.Linienplaner.Regeln.NeuAb) * felder.Length;
+    }
+
     /// <summary>
     /// Der Bericht (P325): Ausgang, gegangene Linie, Dauer, Gipfel, Verletzungen und Tote, was neu ist, und bei übersprungenen Teilen, warum er so entschieden hat. Die Felder der Linie stehen im <see cref="Tourverlauf"/>.
     /// </summary>
@@ -39,7 +47,7 @@ public sealed partial class Szenenfolge
         var z = new List<Berichtszeile>(); var v = _t.Verlauf; int ich = Erzaehler.Spieler; var f = new Formate(_k); var T = _k.Texte; void Neu(string art, string name, string wert, params (string, object)[] w) => z.Add(new(art, TextRef.Von(name), TextRef.Von(wert, w)));
         string Wer(int nr) => nr == ich ? T.Hole("szene.du") : Erzaehler.Name(nr); var g = _b.Gruppe; bool gipfel = v.Gipfel.Any(x => x.Leute.Contains(ich)), oben = gipfel || g?.ObenUm is not null, tot = v.Tote.Contains(ich);
         Neu("ausgang", "szene.bericht_ausgang", tot ? "szene.ausgang_tot" : v.Stuecke.Count == 0 ? "szene.ausgang_nicht_los" : g?.Stand switch { Gruppenstand.BrauchtHilfe => "szene.ausgang_hilfe", Gruppenstand.SitztFest => "szene.ausgang_fest", Gruppenstand.Gerettet => oben ? "szene.ausgang_oben_gerettet" : "szene.ausgang_gerettet", Gruppenstand.AmZiel => "szene.ausgang_am_ziel", _ => oben ? v.Tote.Any() ? "szene.ausgang_oben_ohne" : "szene.ausgang_oben" : v.Tote.Any() ? "szene.ausgang_umgekehrt_ohne" : "szene.ausgang_umgekehrt" });
-        string linie = Erzaehler.Linienname(g?.Auf.Route?.Id ?? (oben ? "" : v.Ziellinie ?? "")); if (oben && g?.Ab.Route is { } a) Neu("linie", "szene.bericht_linie", "szene.linie_auf_ab", ("auf", linie), ("ab", Erzaehler.Linienname(a.Id))); else Neu("linie", "szene.bericht_linie", "szene.linie_nur", ("auf", linie));
+        string linie = Erzaehler.Linienname(g?.Auf.Route?.Id ?? (!oben || BliebAuf(g?.Auf, v.Ziellinie) ? v.Ziellinie ?? "" : "")); if (oben && g?.Ab.Route is { } a) Neu("linie", "szene.bericht_linie", "szene.linie_auf_ab", ("auf", linie), ("ab", Erzaehler.Linienname(a.Id))); else Neu("linie", "szene.bericht_linie", "szene.linie_nur", ("auf", linie));
         var ende = tot ? v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot && x.Kletterer == ich).Select(x => (x.Tag, x.Uhr)).First() : g is null ? v.Ende ?? (v.Beginn, v.BeginnUhr) : Vorausschau.Zeit(g.Jetzt);
         // Gezählt wird ab dem Losgehen. Was sie vorher unten gewartet oder erkundet haben, steht für sich
         int stunden = v.Los is { } los ? Math.Max(0, (int)Math.Round(v.Seit(ende.Item1, ende.Item2) - v.Seit(los.Tag, los.Uhr))) : 0, tage = stunden / 24, rest = stunden % 24; string St(int n) => T.Hole(n == 1 ? "szene.stunde" : "szene.stunden", ("zahl", n)); string Ta(int n) => T.Hole(n == 1 ? "szene.tag" : "szene.tage", ("zahl", n));
