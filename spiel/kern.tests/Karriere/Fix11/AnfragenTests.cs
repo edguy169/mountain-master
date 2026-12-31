@@ -62,6 +62,16 @@ public static class AnfragenTests
     }
 
     [Pruefung]
+    public static void Fern_ueber_zwei_Gipfel_ist_eine_Ueberschreitung()       // K-F9
+    {
+        var k = Weltprobe.Neu(60, 2, Themenwahl.Nur("fern", "zeit", "leute")); var regal = Innen.Feld<object>(k.Fern, "_regal"); var l = new List<(string Berg, string Route, string Anderer)>();
+        foreach (string z in MountainMaster.Tests.Karriere.Fern.Fernwelt.Ziele(k).Where(z => z.StartsWith("OBJ_ALPS", StringComparison.Ordinal))) foreach (var r in k.Fern.Routen(z).Where(r => r.Id.StartsWith("VERBINDUNG", StringComparison.Ordinal) && Math.Max(r.Fels, r.Eis) <= 5)) { var blatt = Innen.Rufe(k.Fern, "Blatt", Innen.Rufe(regal, "KarteVon", z))!; var felder = Innen.Feld<int[]>(Innen.Rufe(blatt, "Route", r.Id)!, "Felder"); foreach (var o in Innen.Feld<Array>(blatt, "Orte").Cast<MountainMaster.Kern.Bergort>()) if (o.Art == "gipfel" && felder.Contains(o.Feld) && k.Kern.Wertregeln.Angabe(o.Name, o.Z, o.NebengipfelVon).Id is { Length: > 0 } id && id != z) l.Add((z, r.Id, id)); }
+        Console.WriteLine($"  {l.Count} Verbindungen in den Alpen"); Ist.Wahr(l.Count > 0, "es gibt solche Wege"); Tourstil? wie = null; int los = 0, nr = 0; k.Verteiler.Hoere<FerneTourVorbei>("pruefung", m => { if (m.Fahrt.Nr == nr) wie = m.Stil; });
+        for (int i = 0; i < 24 && wie is not { Weitere.Count: > 0 }; i++) { var (berg, route, _) = l[i * l.Count / 24]; var team = k.Bestand.Lebende.Where(m => k.Leute.KannKlettern(m.Nummer) && k.Fahrten.Von(m.Nummer).Count == 0).Take(2).Select(m => m.Nummer).ToArray(); foreach (int w in team) for (int j = 0; j < 10; j++) k.Bestand[w].Kletterer.Koennen[j] = 9; var ab = k.Heute.AddDays(3); if (ab.Month is < 6 or > 8) ab = new DateOnly(ab.Month > 8 ? ab.Year + 1 : ab.Year, 7, 5); if (k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Tour, berg, route, team[0], team, ab, 12)).Fahrt is not { } f) continue; los++; nr = f.Nr; for (int t = 0; t < 420 && k.Fahrten.Finde(f.Nr) is not null; t++) k.Weiter(1); if (wie is not null) Console.WriteLine($"  {route}: {string.Join(", ", wie.Weitere)}"); }
+        Ist.Wahr(wie is { Weitere.Count: > 0 }, $"{los} Touren, bei keiner zählte der zweite Gipfel");
+    }
+
+    [Pruefung]
     public static void Ein_Anruf_ohne_Boten_stuerzt_nicht_ab()       // Anfrage 72 noch einmal
     {
         var (t, g) = Tour(); var leer = (Kern.Entscheiden.Berggruppe)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(g.GetType()); foreach (var x in g.GetType().GetFields(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public)) x.SetValue(leer, x.GetValue(g));

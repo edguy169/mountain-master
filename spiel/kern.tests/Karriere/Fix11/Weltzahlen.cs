@@ -24,7 +24,7 @@ public static class Weltzahlen
             }
         });
         double sek = 0; Exception? fehler = null; for (int j = 1963; j <= bis; j++) { try { sek += Weltprobe.Laufe(k, new DateOnly(j + 1, 1, 1)); } catch (Exception e) { fehler = e; Console.WriteLine($"  Absturz am {k.Heute}: " + e.GetBaseException()); break; } if ((j - 1962) % 5 == 0) Console.WriteLine($"  Ende {j}: {sek:0} s, {k.Bestand.AnzahlLebende} leben, {fahrten} Fahrten, {amBerg} am Berg geblieben"); }
-        Console.WriteLine($"  Können des Leiters minus schwerste Stelle, -4 bis 4: {string.Join(", ", luft)}"); foreach (var x in liste) Console.WriteLine("  verschwunden: " + x); foreach (var (w, n) in zahl) Console.WriteLine($"  {w}: {n}");
+        foreach (var b in kennt.Alle) foreach (var x in k.Ruhm.TourenAm(b.Id)) if (x.Ueberschreitung) Plus("Überschreitung" + (x.Weitere.Count > 0 ? "" : " an einem Berg")); Console.WriteLine($"  Können des Leiters minus schwerste Stelle, -4 bis 4: {string.Join(", ", luft)}"); foreach (var x in liste) Console.WriteLine("  verschwunden: " + x); foreach (var (w, n) in zahl) Console.WriteLine($"  {w}: {n}");
         Console.WriteLine($"  Tote am Berg je 1.000 Fahrten: {1000.0 * amBerg / Math.Max(1, fahrten):0.0}, davon verschwunden {100.0 * zahl.GetValueOrDefault("Tod Verschollen") / Math.Max(1, amBerg):0} %"); if (fehler is not null) throw fehler;
     }
 }

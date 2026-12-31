@@ -28,7 +28,15 @@ Welt mit 1.000 Leuten ohne Spieler, 1963 bis 1980, dieselbe Startzahl.
 
 **Verschwundene.** Bisher galt jeder als verschwunden, dessen ganze Seilschaft starb. Meist sind das Seilschaften, die an steilen, eher niedrigen Bergen festsitzen (Uschba, Tetnuldi, Peuterey-Grat) und dort verdursten oder erfrieren. Jetzt ist jemand nur verschwunden, wenn ihn wirklich niemand sterben sah: Er war allein, oder alle starben auf derselben Etappe, und an dem Berg war an diesem Tag sonst niemand unterwegs. Damit sind es 9 %. Das Konzept nennt rund 5 % (Frage 2).
 
-TEMPO
+**Tempo (Punkt 4).** Gemessen ohne andere Arbeit auf dem Rechner.
+
+| | Ziel | zuletzt | jetzt |
+|---|---|---|---|
+| Prüfung über 50 Jahre | 20 Minuten | 66 Minuten, seit dem Eichen mit 400 statt 1.000 Leuten 9 Minuten | 12 Minuten |
+| Eine Woche im Hochsommer, 1.000 Leute | 0,4 Sekunden | 1,3 Sekunden | 0,8 Sekunden |
+| Ruhige Woche und Hochsommerwoche zusammen | 2 Sekunden | 1,3 Sekunden | 1,0 Sekunden |
+
+Dass die 50 Jahre jetzt etwas länger dauern als zuletzt, kommt vermutlich von den schwereren Touren, gemessen wurde auf einem anderen Rechner. Die 0,4 Sekunden sind nicht erreicht. Schneller wurde vor allem die Suche nach einem Weg um eine schlimme Stelle herum. Der Rest verteilt sich auf viele kleine Teile der fernen Touren, da gibt es keine einzelne Bremse mehr (Frage 5).
 
 ## Schritt 1, Weiterspielen
 
@@ -62,7 +70,7 @@ TEMPO
 | K F6 | Man sucht, was etwas schwerer ist als das eigene Können, Zahlen siehe oben |
 | K F7 | Gespart und geplant wird auch drei Jahre voraus |
 | K F8 | Für etwas Größeres springt manchmal einer ab, 1.069 Mal in 18 Jahren. Auch der Spieler wird dafür gefragt |
-| K F9 | Überschreitungen und die erste gerade Linie durch eine Wand gibt es jetzt, mit dem Zuschlag aus P316 |
+| K F9 | Überschreitungen und die erste gerade Linie durch eine Wand gibt es jetzt, mit dem Zuschlag aus P316. Von 1963 bis 1970 waren es 353 Touren über mehr als einen Gipfel und 4 gerade Linien |
 | K F10 | Die Chronik merkt sich Gipfelteam, Hochträger, Bohrhaken, Gerettete und Retter |
 | K F11 | Auf Weltstars hören auch Fremde im Ausland |
 | K F13 | Verschlossene brauchen doppelt so viele Abende |
@@ -112,9 +120,13 @@ Dazu habe ich 16 meiner eigenen Behebungen aus Schritt 2 und 3 zurückgedreht, a
 3. **Partner, während man dort bleibt.** Wer nach der Tour monatelang am Berg wohnt, fehlt zuhause. Das wird noch nicht extra gerechnet. Vorschlag: die Tage zählen wie eine lange Fahrt.
 4. **Die anderen bleiben nie von selbst dort.** Nur der Spieler wird gefragt. Vorschlag: Abenteuerlustige ohne Familie und ohne Stelle bleiben manchmal auch.
 
+5. **Hochsommerwoche 0,8 statt 0,4 Sekunden.** Beim Spielen merkt man das kaum, ein Tag dauert rund eine Zehntelsekunde. Vorschlag: so lassen und nur wieder anfassen, wenn es beim Spielen stört.
+
 ## Gut zu wissen
 
 - Die Zahlen, die im Konzept fehlen, stehen mit Vorschlag in `spiel/ZAHLEN_OFFEN.md` (FIX-11).
 - Der Spieler sieht die Fragen erst, wenn das Thema Seiten den Schalter umlegt (Anfrage 64). In den Prüfungen ist er an.
 - Eine Geschichte über andere zu erzählen geht nur über eine Seite, die es noch nicht gibt.
 - Ein einzelner Berg ab 7.000 m wird fern fast nie über eine andere Seite verlassen. Überschreitungen sind deshalb fast immer zwei Gipfel.
+- Zum Schluss liefen alle Prüfungen des World Mode und die für Not am Berg, Linien, Texte und Spielstand, zusammen 484, alle in Ordnung. Dabei ist FIX-12 schon mit drin. Danach kam noch eine Änderung an den Überschreitungen, dafür liefen die betroffenen Prüfungen noch einmal.
+- Die Messung der Toten ist von vor FIX-12.

@@ -18,6 +18,8 @@ public static class RuhmFundeTests
         var ohne = Ruhmprobe.Neu(); var b = ohne.Leute(3); Fern(ohne, Stil()); ohne.Tour(Ruhmprobe.Everest, Ruhmprobe.Suedsattel, b, Ruhmprobe.Oben(new DateOnly(1963, 5, 1)), Fahrtart.Expedition, 60); double mit = p.R.Leistungen(a[0]).Single(x => x.FahrtNr > 0).Ansehen, einer = ohne.R.Leistungen(b[0]).Single(x => x.FahrtNr > 0).Ansehen;
         Console.WriteLine($"  Everest allein {einer:0}, mit Lhotse {mit:0}"); Ist.Wahr(mit > einer * 1.2, "sie ist mehr wert"); Ist.Wahr(!ohne.R.TourenAm(Ruhmprobe.Everest).Last().Ueberschreitung, "ohne zweiten Gipfel keine");
         p.Lade(); var c = p.Leute(3); Fern(p, Stil(new[] { Ruhmprobe.Lhotse })); p.Tour(Ruhmprobe.Everest, Ruhmprobe.Suedsattel, c, Ruhmprobe.Oben(new DateOnly(1964, 5, 1)), Fahrtart.Expedition, 60); Ist.Gleich(1, p.R.ChronikAm(Ruhmprobe.Everest).Count(e => e.Art == Chronikart.Ueberschreitung), "auch nach dem Laden weiß man, dass es sie schon gab"); Ist.Wahr(p.R.TourenAm(Ruhmprobe.Everest).Count(x => x.Ueberschreitung) == 2, "beide Touren stehen da");
+        // Auch wenn auf dem zweiten Gipfel vorher noch nie jemand war, muss der Spielstand wieder aufgehen
+        string selten = p.K.Regeln.Berge.Alle.Select(b => b.Id).Last(z => (int)Innen.Rufe(Innen.Feld<object>(p.R, "_id"), "Finde", z)! < 0 && p.K.Kern.Wertregeln.AngabeZu(z) is not null); var d = p.Leute(2); Fern(p, Stil(new[] { selten }), false); p.Tour(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, d, Ruhmprobe.Oben(new DateOnly(1965, 7, 1))); p.Lade(); Ist.Wahr(p.R.TourenAm(Ruhmprobe.Eiger).Last().Weitere.Contains(selten), "auch nach dem Laden");
     }
 
     [Pruefung]

@@ -115,12 +115,14 @@ internal sealed class Fernlauf
     {
         var g = _k.Gelaende!; int k = a.Oben.Length > 0 ? a.Oben[0] : a.Durch[0]; var zug = v.Stuecke.Where(s => s.Leute.Contains(k)).ToArray(); int oben = Array.FindLastIndex(zug, s => !s.Abwaerts && s.Geschafft && s.Felder.Length > 0 && s.Felder[^1] == ziel); var auf = zug.Take(oben + 1).Where(s => !s.Abwaerts).ToArray();
         bool Haken(Leiten.Tourstueck s) => s.Art is Leiten.Fortbewegung.MitHaken or Leiten.Fortbewegung.Pendeln; bool frei = !auf.Any(Haken), ohneSeil = auf.Length > 0 && auf.All(s => s.Leute.Length == 1 && (s.Art == Leiten.Fortbewegung.Gehen || s.Art == Leiten.Fortbewegung.Frei && s.Seil == Seilart.OhneSeil)) && auf.Any(s => s.Art == Leiten.Fortbewegung.Frei);
-        // Andere Gipfel unterwegs, ohne die Rast unten dazwischen
-        var gipfel = v.Gipfel.Where(x => x.Leute.Contains(k)).OrderBy(x => x.Tag).ThenBy(x => x.Uhr).DistinctBy(x => x.Ort).ToArray(); var weitere = new List<string>(); int schwer = 0; string Id(int ort) { var o = g.Orte[ort]; return _k.Wertregeln.Angabe(o.Name, o.Z, o.NebengipfelVon).Id; }
-        if (gipfel.Length > 1)
+        // Andere Gipfel im selben Zug: der Weg führt über sie hinweg, meist hinauf, manchmal erst beim Abstieg. Im Verlauf steht nur das Ziel, deshalb zählt, wo er wirklich war
+        string Id(int ort) { var o = g.Orte[ort]; return o.Art != "gipfel" ? "" : _k.Wertregeln.Angabe(o.Name, o.Z, o.NebengipfelVon).Id; }
+        var ab = zug.Skip(oben + 1).Where(s => s.Abwaerts).ToArray(); (List<string> Wer, int Schwer) Ueber(Leiten.Tourstueck[] l, bool vorZiel)
         {
-            foreach (var x in gipfel) if (Id(x.Ort) is { Length: > 0 } id && id != _x.Ziel) weitere.Add(id); double Um(Leiten.Tourstueck s) => s.Tag.DayNumber * 24 + s.Uhr; double von = gipfel[0].Tag.DayNumber * 24 + gipfel[0].Uhr, bis = gipfel[^1].Tag.DayNumber * 24 + gipfel[^1].Uhr; schwer = zug.Where(s => Um(s) >= von - 1e-6 && Um(s) < bis).Select(s => s.Wert).DefaultIfEmpty(0).Max();
+            var wer = new List<string>(); int schwer = 0, wert = 0; foreach (var s in l) { if (vorZiel ? wer.Count > 0 : true) wert = Math.Max(wert, s.Wert); foreach (int f in s.Felder) if (f != ziel) foreach (int o in g.OrteAmFeld(f)) if (Id(o) is { Length: > 0 } id && id != _x.Ziel && !wer.Contains(id)) { wer.Add(id); if (!vorZiel) schwer = wert; } }
+            return (wer, vorZiel ? wert : schwer);
         }
+        var (weitere, schwer) = Ueber(auf, true); if (weitere.Count == 0) { (weitere, schwer) = Ueber(ab, false); weitere.Reverse(); }
         var hinauf = auf.SelectMany(s => s.Felder).ToHashSet(); var hinab = zug.Skip(oben + 1).SelectMany(s => s.Felder).ToHashSet(); var linien = _r.Linien(_k.Daten!); bool andere = hinab.Count > 0 && hinab.Count(hinauf.Contains) <= linien.NeuAb * hinab.Count;
         // Die erste gerade Linie durch eine Wand, die schon gemachten der Karte zählen nicht. Was in dieser Welt schon war, weiß die Chronik
         double bohr = v.Stuecke.Where(s => s.Felder.Any(hinauf.Contains)).Sum(s => s.Bohrhaken); bool gerade = g.Route(_x.Route) is { } r && r.Vor1963 != true && !InDerWand(ziel) && Linien.Direttissima.Miss(g, r.Felder, ziel, linien) is { Gerade: true } d && bohr / d.WandhoeheM * 100 <= linien.DirektBohrhaken && !Linien.Direttissima.SchonGemacht(_k.Welt!, d.Wand, ziel, linien);

@@ -28,7 +28,7 @@ public sealed partial class Ruhmthema
 
     private void MerkeTour(Toureintrag t)
     {
-        _ = _id[t.Ziel]; _ = _id[t.Route];
+        _ = _id[t.Ziel]; _ = _id[t.Route]; foreach (string z in t.Weitere) _ = _id[z];       // beim Speichern stehen die Nummern schon fest
         int i = _touren.Count; _touren.Add(t); Dazu(_tourenAm, t.Ziel, i); foreach (int w in t.Oben.Concat(t.Dabei)) Dazu(_tourenVon, w, i);
         var b = AmBerg(t.Ziel); var an = t.Route.Length > 0 ? AufRoute(t.Ziel, t.Route) : null; var alle = t.Oben.Concat(t.Dabei).ToArray(); var ab = W.AngabeZu(t.Ziel); bool gipfel = t.Hoechster >= Math.Round(ab?.Hoehe ?? 0);
         if (t.Ausgang == Tourausgang.Oben)
@@ -147,7 +147,7 @@ public sealed partial class Ruhmthema
             .Concat(new JsonNode?[] { t.Oben.Count, t.Dabei.Count }).Concat(t.Oben.Concat(t.Dabei).Concat(t.Tote).Select(w => (JsonNode?)w)).ToArray())).ToArray());
         // Was nur bei wenigen dabeisteht, bekommt eine eigene Liste
         teil["mehr"] = new JsonArray(_touren.Select((t, i) => (T: t, I: i)).Where(x => x.T.Gipfelteam.Count > 0 && !x.T.Gipfelteam.SequenceEqual(x.T.Oben) || x.T.Hochtraeger.Count + x.T.Gerettet.Count + x.T.Retter.Count > 0 || x.T.Bohrhaken > 0 || x.T.Ueberschreitung)
-            .Select(x => (JsonNode?)new JsonArray(x.I, Zahlen(x.T.Gipfelteam), Zahlen(x.T.Hochtraeger), x.T.Bohrhaken, x.T.Ueberschreitung ? 1 : 0, Zahlen(x.T.Weitere.Select(z => _id[z])), Zahlen(x.T.Gerettet), Zahlen(x.T.Retter))).ToArray());
+            .Select(x => (JsonNode?)new JsonArray(x.I, Zahlen(x.T.Gipfelteam), Zahlen(x.T.Hochtraeger), x.T.Bohrhaken, x.T.Ueberschreitung ? 1 : 0, Zahlen(x.T.Weitere.Select(_id.Finde)), Zahlen(x.T.Gerettet), Zahlen(x.T.Retter))).ToArray());
         var ueber = new JsonObject(); foreach (var (kv, n) in _verbindung) ueber[kv] = n; teil["ueber"] = ueber; teil["gerade"] = new JsonArray(_gerade.Select(g => (JsonNode?)g).ToArray());
         teil["chronik"] = new JsonArray(_chronik.Select(e => (JsonNode?)new JsonArray(e.Tag.DayNumber, (int)e.Art, _id[e.Ziel], _id[e.Route], Zahlen(e.Wer), e.Name)).ToArray());
         teil["neu"] = new JsonArray(_neu.Values.Select(m => (JsonNode?)new JsonArray(m.Ziel, m.Route, m.Name, Zahlen(m.Leute), m.Am.DayNumber, _neuAm[m.Route].DayNumber)).ToArray());
