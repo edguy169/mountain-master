@@ -71,10 +71,10 @@ public sealed partial class Zeitthema
     /// </summary>
     private (Reiseangebot Womit, Anmarschauskunft Weg, int Tage, int Kosten) Plan(int wer, string ziel, DateOnly tag)
     {
-        var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); var l = Angebote(Zuhause(wer), start, tag, Eigenes(wer));
+        var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); double laenger = K.Expeditionen.AnmarschMal(ziel, tag); if (laenger > 1) weg = weg with { Gehtage = weg.Gehtage * laenger }; var l = Angebote(Zuhause(wer), start, tag, Eigenes(wer));
         // Ist der Leiter unterwegs gestorben, fragen die anderen trotzdem noch nach seinem Weg. Sein Geld gibt es dann nicht mehr
         bool lebt = K.Bestand.Lebt(wer); double tageswert = Math.Max(Z.Reisen.TagMindestensWert, lebt ? K.Geld.Lohn(wer) / 30.0 : 0); int konto = lebt ? K.Geld.Konto(wer) : int.MaxValue;
-        var flug = Z.Anmarsch(ziel, tag.Year, true, K.Kern.Marschregeln).Weg; var b = Z.Reisen.Bergflug; int fliegt = 0;
+        var flug = Z.Anmarsch(ziel, tag.Year, true, K.Kern.Marschregeln).Weg; if (laenger > 1) flug = flug with { Gehtage = flug.Gehtage * laenger }; var b = Z.Reisen.Bergflug; int fliegt = 0;
         if (flug.Flug > 0 && flug.Gehtage < weg.Gehtage && (!flug.Hubschrauber || flug.Hoehe < 3000) || weg.Start.Length > 0 && weg.Flug > 0)
         {
             int je = 2 * (int)Math.Ceiling((double)flug.Flug / b.Plaetze); if (weg.Flug > 0 || je < 2 * (weg.Gehtage + weg.Ruhetage - flug.Gehtage - flug.Ruhetage) * tageswert && je <= konto) (weg, fliegt) = (flug, je);

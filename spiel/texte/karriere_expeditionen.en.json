@@ -147,5 +147,20 @@
  "karriere_expeditionen.frage_hochtraeger": "{wer} carries loads for you on {ziel} and climbs better than most (ice {eis}, altitude {hoehe}, stamina {ausdauer}). Do you want {wer} on the team?",
  "karriere_expeditionen.hochtraeger_ja": "Yes, on the team",
  "karriere_expeditionen.hochtraeger_nein": "No",
- "karriere_expeditionen.hochtraeger_dabei": "{wer} carried loads for you and is now a climber on the team."
+ "karriere_expeditionen.hochtraeger_dabei": "{wer} carried loads for you and is now a climber on the team.",
+ "karriere_expeditionen.frage_beben": "There's been a strong earthquake near {ziel}, and you're leaving in {monat}. The trails are damaged and the walk in takes twice as long.",
+ "karriere_expeditionen.frage_beben_mit": "There's been a strong earthquake near {ziel}. {wer} still wants to go in {monat}. The walk in takes twice as long.",
+ "karriere_expeditionen.beben_fahren": "Go anyway",
+ "karriere_expeditionen.beben_verschieben": "Put it off for a year",
+ "karriere_expeditionen.beben_anders": "Cancel and look for something else",
+ "karriere_expeditionen.beben_mitfahren": "Go along",
+ "karriere_expeditionen.beben_absagen": "Stay home",
+ "karriere_expeditionen.frage_beben_dort": "A strong earthquake just hit {ziel}, and more could follow. You're leading, so it's your call.",
+ "karriere_expeditionen.beben_abbrechen": "Go home",
+ "karriere_expeditionen.beben_bleiben": "Stay",
+ "karriere_expeditionen.beben_ab": "{wer} calls off the trip to {ziel} because of the earthquake.",
+ "karriere_expeditionen.beben_ab_ich": "The earthquake hit your team at {ziel}. The trip is over.",
+ "karriere_expeditionen.beben_jahr": "{wer} puts off the trip to {ziel} for a year because of the earthquake there.",
+ "karriere_expeditionen.beben_aus": "{wer} cancels the trip to {ziel} because of the earthquake there.",
+ "karriere_expeditionen.beben_halbe": "You had to call off {ziel} because of the earthquake. If you go back in {jahr}, the permit costs half."
 }

@@ -44,18 +44,18 @@ public sealed partial class Expeditionsthema : Thema, IExpeditionen
 
     protected override void Verbinde()
     {
-        VerbindeAufstellung(); VerbindeEinladen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich(); VerbindeVereine(); VerbindeStaat(); VerbindeLeiter(); VerbindeFirmen(); VerbindeHochtraeger();
+        VerbindeAufstellung(); VerbindeEinladen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich(); VerbindeVereine(); VerbindeStaat(); VerbindeLeiter(); VerbindeFirmen(); VerbindeHochtraeger(); VerbindeBeben();
     }
 
     protected override void Schreibe(JsonObject teil)
     {
-        teil["expeditionen"] = new JsonArray(_exp.Values.Select(e => (JsonNode?)e.Schreibe()).ToArray()); SchreibeLager(teil); SchreibeMarsch(teil); SchreibeEinladen(teil); SchreibeGenehmigungen(teil); SchreibeVereine(teil); SchreibeHochtraeger(teil);
+        teil["expeditionen"] = new JsonArray(_exp.Values.Select(e => (JsonNode?)e.Schreibe()).ToArray()); SchreibeLager(teil); SchreibeMarsch(teil); SchreibeEinladen(teil); SchreibeGenehmigungen(teil); SchreibeVereine(teil); SchreibeHochtraeger(teil); SchreibeBeben(teil);
     }
     protected override void Lies(JsonObject teil)
     {
-        _exp.Clear(); foreach (var n in teil["expeditionen"]!.AsArray()) { var e = Expedition.Lies(n!); _exp[e.Nr] = e; } LiesLager(teil); LiesMarsch(teil); LiesEinladen(teil); LiesGenehmigungen(teil); LiesVereine(teil); LiesHochtraegerTeil(teil); _da = true;
+        _exp.Clear(); foreach (var n in teil["expeditionen"]!.AsArray()) { var e = Expedition.Lies(n!); _exp[e.Nr] = e; } LiesLager(teil); LiesMarsch(teil); LiesEinladen(teil); LiesGenehmigungen(teil); LiesVereine(teil); LiesHochtraegerTeil(teil); LiesBeben(teil); _da = true;
     }
     /// <summary>Ein Spielstand aus der Zeit vor diesem Thema: Was schon geplant oder unterwegs ist, bekommt die übliche Aufstellung.</summary>
-    protected override void Nachtragen() { foreach (var f in K.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray()) Uebliche(f); _da = true; foreach (var p in K.Bestand.Lebende) Kommt(p); Merke(K.Heute.AddDays(1), "expeditionen/anfang"); }
-    protected override void NeueWelt() { _da = true; Merke(K.Heute.AddDays(1), "expeditionen/anfang"); }
+    protected override void Nachtragen() { foreach (var f in K.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray()) Uebliche(f); _da = true; foreach (var p in K.Bestand.Lebende) Kommt(p); Merke(K.Heute.AddDays(1), "expeditionen/anfang"); Merke(K.Heute.AddDays(1), "expeditionen/bebenjahr"); }
+    protected override void NeueWelt() { _da = true; Merke(K.Heute.AddDays(1), "expeditionen/anfang"); Merke(K.Heute.AddDays(1), "expeditionen/bebenjahr"); }
 }

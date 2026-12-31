@@ -35,7 +35,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Was für diesen Leiter gilt: seine Herkunft, ob er dort gesperrt ist, ob man ihn einlädt und ob der Platz noch frei ist.</summary>
     public Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0)
     {
-        var r = Regel(wer, ziel, tag, leute, hochtraeger); if (r.Stand == Genehmigungsstand.Unnoetig && r.Land.Length == 0) return Als(r); if (r.Stand != Genehmigungsstand.Gesperrt && Gesperrt(wer, r.Land, tag) || r.Einladung && !Eingeladen(wer, r.Land, tag)) return Als(r) with { Stand = Genehmigungsstand.Gesperrt };
+        var r = Regel(wer, ziel, tag, leute, hochtraeger); if (_halbe.Count > 0) r = r with { Preis = (int)Math.Round(r.Preis * Gebuehrteil(wer, ziel, tag)) }; if (r.Stand == Genehmigungsstand.Unnoetig && r.Land.Length == 0) return Als(r); if (r.Stand != Genehmigungsstand.Gesperrt && Gesperrt(wer, r.Land, tag) || r.Einladung && !Eingeladen(wer, r.Land, tag)) return Als(r) with { Stand = Genehmigungsstand.Gesperrt };
         return r.Stand == Genehmigungsstand.Noetig && r.Platz != Platzart.Frei && WerHatPlatz(ziel, r, tag, tag.AddDays(90), 0) is not null ? Als(r) with { Stand = Genehmigungsstand.Vergeben } : Als(r);
     }
     /// <summary>In die Sowjetunion darf der Ostblock auf Einladung seiner eigenen Verbände. Sonst lädt man einen Leiter ein, den man dort kennt. ANNAHME: ab dem Ansehen, ab dem auch Fremde im Ausland zuhören (P84). In den Lagern im Pamir nehmen sie ab 1974 jeden auf.</summary>
@@ -82,7 +82,7 @@ public sealed partial class Expeditionsthema
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Unnoetig) return; bool start = K.Leute.Startexpedition(f.Nr) is not null;
         // Zu spät, zu früh, gesperrt, zu viele Leute, nicht eingeladen, oder er hält dort schon einen Platz: Dann gibt es keine
         if (!start && (r.Stand == Genehmigungsstand.Gesperrt || f.Abreise.AddMonths(-r.VorlaufMonate) < K.Heute || f.Abreise > K.Heute.AddYears(R.AntragJahre) || f.Leute.Count > r.Hoechstens || f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || r.Einladung && !Eingeladen(f.Leiter, r.Land, f.Abreise) || r.Platz != Platzart.Frei && _antrag.Values.Any(a => a.Ziel == f.Ziel && a.Land == r.Land && K.Fahrten.Finde(a.Fahrt)?.Leiter == f.Leiter))) { Abgelehnt(f); return; }
-        _antrag[f.Nr] = new Antrag { Fahrt = f.Nr, Land = r.Land, Ziel = f.Ziel, Preis = r.Preis, Platz = r.Platz, Gestellt = K.Heute.DayNumber, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Saison = R.Saison(f.Abreise) }; if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["antrag"] = 1;
+        _antrag[f.Nr] = new Antrag { Fahrt = f.Nr, Land = r.Land, Ziel = f.Ziel, Preis = (int)Math.Round(r.Preis * Gebuehrteil(Verantwortlich(f), f.Ziel, f.Abreise)), Platz = r.Platz, Gestellt = K.Heute.DayNumber, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Saison = R.Saison(f.Abreise) }; if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["antrag"] = 1;
         // Entschieden wird am Ende des Monats, über alle Anträge aus diesem Monat
         var ende = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(1); if (_entscheidAm != ende.DayNumber) { _entscheidAm = ende.DayNumber; Merke(ende, "expeditionen/entscheid"); }
     }

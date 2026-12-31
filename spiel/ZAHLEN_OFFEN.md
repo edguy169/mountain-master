@@ -65,3 +65,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | WM-EXPEDITIONEN | Alpentouren der Vereine | Klein schickt drei Leute, groß vier, einmal im Jahr. Das Konzept nennt bis zu 13 für den großen in Japan | Später mehrere Seilschaften je Jahr |
 | 31.12.2026 | WM-EXPEDITIONEN | Westliche Länder zum Dortbleiben | Alle Länder mit Verein, dazu Australien, Norwegen, Schweden | So lassen |
 | 31.12.2026 | WM-EXPEDITIONEN | Sommerlager im Pamir | Eine Tour statt vier, weil Berge dort Wochen dauern | So lassen |
+| 31.12.2026 | WM-EXPEDITIONEN | Beben, wer gerade oben ist | Fern weiß niemand, wer an dem Tag wo ist. Die Hälfte des Teams ist über dem Basislager, die andere unten | Später den Stand der fernen Rechnung nehmen |
+| 31.12.2026 | WM-EXPEDITIONEN | Beben, wie viele es zugleich trifft | Mittel erfasst 50 % des Teams, stark 80 %, wie L5 Punkt 9 bei groß und sehr groß | So lassen, bis L5 gemessen ist |
+| 31.12.2026 | WM-EXPEDITIONEN | Beben, wer abbricht | Im Schnitt zwei von drei. Vorsichtige Leiter immer, waghalsige eins von drei | So lassen |
+| 31.12.2026 | WM-EXPEDITIONEN | Beben, Vermisste | 5 % der Toten gelten erst als vermisst, der Auftrag nennt keine Zahl | Später wie bei Lawinen |
+| 31.12.2026 | WM-EXPEDITIONEN | Beben, vor Ort in ruhigen Lagern | Als Basislager unter Eis oder Lawinenhängen zählt jede Expedition auf einer Route mit Gefahr | So lassen |

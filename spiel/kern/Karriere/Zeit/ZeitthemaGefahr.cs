@@ -17,6 +17,7 @@ public sealed partial class Zeitthema
     private void VerbindeGefahr()
     {
         Faellig("zeit/zwischenfall", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) Trifft(f, Enum.Parse<Zwischenfallart>(v.Angabe)); });
+        Faellig("zeit/beben", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) { K.Expeditionen.BebenBeendet(f); BrichAb(f); } });
         Faellig("zeit/woche", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) WocheDesSpielers(f); });
         Faellig("zeit/gefangen", v => { if (K.Bestand.Lebt(v.Wer)) K.Leute.Stirbt(v.Wer, Todesart.Unfall); });
         Faellig("zeit/frei", v => { if (K.Fahrten.Finde((int)v.Zahl) is not { } f) return; _entfuehrt.Remove(f.Nr); Melde(new Freigekommen(f, f.Leute.Where(K.Bestand.Lebt).ToArray())); });
@@ -41,6 +42,8 @@ public sealed partial class Zeitthema
     {
         // Ohne Genehmigung kommen vielleicht die Beamten (P282)
         if (K.Expeditionen.FliegtAuf(f) is { } auf) { if (auf > f.BergBis) auf = f.BergBis; Merke(auf, "zeit/zwischenfall", 0, f.Nr, Zwischenfallart.Festgehalten.ToString()); (_trifft[f.Nr], _trifftAm[f.Nr]) = (Zwischenfallart.Festgehalten, auf); return auf; }
+        // Nach einem Erdbeben brechen viele ab (AUFTRAG_LAWINEN, Teil 2)
+        if (K.Expeditionen.Bebenschluss(f) is { } beben && beben <= f.BergBis) { Merke(beben, "zeit/beben", 0, f.Nr); _trifftAm[f.Nr] = beben; return beben; }
         for (var woche = K.Heute; woche <= f.BergBis; woche = woche.AddDays(7))
         {
             if (!Z.Gefahren.JeWoche.ContainsKey(Z.Sicherheit(f.Ziel, woche))) continue; if (Wurf(f.Ziel, woche) is not { } art) continue;
@@ -50,6 +53,7 @@ public sealed partial class Zeitthema
         return null;
     }
 
+    public void BrichAb(Fahrt f) { if (f.Stand == Fahrtstand.AmBerg && !HoltSieWeg(f)) BeendeBerg(f, Bergergebnis.Umgekehrt); }
     private void WocheDesSpielers(Fahrt f) { Merke(K.Heute.AddDays(7), "zeit/woche", 0, f.Nr); if (!_entfuehrt.ContainsKey(f.Nr) && !_trifft.ContainsKey(f.Nr) && Wurf(f.Ziel, K.Heute) is { } art) Trifft(f, art); }
 
     private void Trifft(Fahrt f, Zwischenfallart art)
@@ -82,11 +86,13 @@ public sealed partial class Zeitthema
     private void SchreibeGefahr(JsonObject teil)
     {
         if (_trifft.Count > 0) teil["trifft"] = new JsonArray(_trifft.Select(x => (JsonNode?)(_trifftAm.TryGetValue(x.Key, out var am) ? new JsonArray(x.Key, (int)x.Value, am.DayNumber) : new JsonArray(x.Key, (int)x.Value))).ToArray());
+        if (_trifftAm.Keys.Any(n => !_trifft.ContainsKey(n))) teil["bebt"] = new JsonArray(_trifftAm.Where(x => !_trifft.ContainsKey(x.Key)).Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.DayNumber)).ToArray());
         if (_entfuehrt.Count > 0) teil["entfuehrt"] = new JsonArray(_entfuehrt.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.DayNumber)).ToArray());
     }
     private void LiesGefahr(JsonObject teil)
     {
         _trifft.Clear(); _trifftAm.Clear(); foreach (var n in teil["trifft"]?.AsArray() ?? new JsonArray()) { int nr = n![0]!.GetValue<int>(); _trifft[nr] = (Zwischenfallart)n[1]!.GetValue<int>(); if (n.AsArray().Count > 2) _trifftAm[nr] = DateOnly.FromDayNumber(n[2]!.GetValue<int>()); }
+        foreach (var n in teil["bebt"]?.AsArray() ?? new JsonArray()) _trifftAm[n![0]!.GetValue<int>()] = DateOnly.FromDayNumber(n[1]!.GetValue<int>());
         _entfuehrt.Clear(); foreach (var n in teil["entfuehrt"]?.AsArray() ?? new JsonArray()) _entfuehrt[n![0]!.GetValue<int>()] = DateOnly.FromDayNumber(n[1]!.GetValue<int>());
     }
 }
