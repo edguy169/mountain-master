@@ -697,3 +697,128 @@ Mit eigenem Grund:
 | 29 bernina bergell | Via Belica und Koller | B | 9 m | Nach der Quelle ein gerader Riss. |
 
 Bei den übrigen 197 steht in Abschnitten, Wegpunkten und Recherche kein Quergang und kein Ausweichen. Sie stehen mit diesem Vermerk in `verfahren/GERADE_LINIEN.md`.
+
+# KARTEN-S 4 (31.12.2026, Chat G1)
+
+29 nachgeschlagene Verläufe sind eingebaut, 13 davon in Yosemite, darunter auch die Schmid-Route am Matterhorn. Zwei der belegten Routen gehen auf der Karte nicht (unten). Kein Neubau, Feldnummern und Gefahren sind gleich geblieben, ebenso die schwerste Stelle jeder Route.
+
+### Wie die Meter entstanden sind
+
+Höhe aus der Nummer der Seillänge. Quergang oder Pendel ohne Maß eine halbe Seillänge, „weit“ oder „lang“ eine ganze. Ist die Lage des Einstiegs nicht genannt, rückt der Einstieg zur Seite und nicht der Ausstieg, damit keine Querung dazukommt, die niemand beschreibt. Ausnahmen sind der Direct North Buttress und The Cruise, dort ist der Einstieg genannt oder liegt am Wandrand, also rückt der Ausstieg. Wo die Höhe eines Stücks nicht genannt ist, ist es weggelassen (Pendel nach links am Direct North Buttress und bei Chouinard-Herbert, fünfte Seillänge der Direttissima am Yamnuska). Viele Quergänge sind kürzer als ein Feld breit ist (rund 25 m) und fallen auf der Karte klein aus.
+
+### Tabelle
+
+Seitlich heißt, wie weit die Linie höchstens neben der geraden Verbindung von Einstieg und Ausstieg liegt.
+
+| Karte | Route | vorher | nachher | Was eingebaut ist (Quelle) | sicher oder geschätzt |
+|---|---|---|---|---|---|
+| 09 yosemite | Chouinard-Herbert | 4 m | 13 m | Achte Seillänge rechts über Blöcke und Bänder, zwölfte an den Afro-Cuban Flakes Quergang nach rechts, dann Riss gerade hoch. Quergang und Pendel nach links aus dem Bericht der Erstbegeher haben keine Höhe und fehlen (SummitPost, openbeta, American Alpine Journal (Chouinard), Mountain Project Foto (Abegg)). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 09 yosemite | East Buttress | 4 m | 12 m | Zweite Seillänge rechts aufwärts, fünfte rund 5 m links zur Hakenleiter und oben 3 m links, sechste rechts aufwärts (SummitPost (East Buttress Middle Cathedral), themtsarecalling.com). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | Tangerine Trip | 4 m | 16 m | Am großen Dachbogen im unteren Teil quert die Route nach rechts (American Alpine Journal (Aurora 1981), terragalleria.com). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 09 yosemite | Zodiac | 6 m | 22 m | Fünfte Seillänge im Bogen links und wieder rechts, vor dem grauen Kreis Quergang nach links, 13. links und zurück nach rechts, 15. im Zickzack (SummitPost, terragalleria.com (Topo-Notizen, Wurzer), andrew.cmu.edu Bericht). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 09 yosemite | Dihedral Wall | 6 m | 21 m | Lehnt durchweg nach links, sechste Seillänge am Dach nach rechts, 25. nach dem Kamin rechts an Haken (terragalleria.com (Wurzer), Mountain Project Forum, bigwall.com, openbeta). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | Direct North Buttress | 4 m | 33 m | Beginnt am rechten Rand, zweite Seillänge Rampe rechts hoch, fünfte rechts unter ein Dach, achte rund 15 m Quergang rechts, neunte weiter rechts, dann Risse und Kamine gerade. Das doppelte Pendel nach links hat keine Höhe und fehlt (Mountain Project (DNB), American Alpine Journal 1963). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 09 yosemite | East Buttress | 0 m | 16 m | Vierte Seillänge vom Baum links hoch, fünfte Quergang rechts in eine Ecke, dann Rampe nach links, elfte rechts aufwärts zum Ausstieg (SummitPost (East Buttress El Cap), Mountain Project (Beschreibung Haller)). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | Growing Up | 0 m | 12 m | Unten eine Verschneidung im großen Bogen, die sich allmählich nach links neigt, oben gerade zum Gipfel (American Alpine Journal (Growing Up), Mountain Project). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 09 yosemite | Karma | 0 m | 37 m | Der große Quarzgang zieht schräg von links nach rechts durch die Wand (American Alpine Journal (Karma), gripped.com, kletterblock.de). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | South Face | 4 m | 68 m | Zweite Seillänge zweimal Pendel nach rechts, siebte weit nach rechts und zurück nach links, neunte Schrägriss nach links, zwölfte rechts hoch (Mountain Project (Watkins South Face), terragalleria.com (Butler)). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | South Face | 4 m | 32 m | Erste Seillänge Platte nach links, vom Dinner Ledge auf dem Band nach links zum Kor-Dach, neunte aus dem Kamin rechts hoch, zehnte über das Dach zurück nach links (Mountain Project (South Face), American Alpine Journal 1965 (Kor), stephabegg.com). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | Stoner's Highway | 0 m | 44 m | Zweite Seillänge langer Quergang nach links, dritte links hoch und an einer Schuppe schräg rechts, im Mittelteil fast waagrecht nach rechts (Mountain Project (Stoner's Highway, samt Verbesserungsvorschlag)). | Richtung sicher, Meter geschätzt |
+| 09 yosemite | The Prow | 4 m | 7 m | Achte Seillänge Pendel nach rechts zu einem dünnen Riss, sonst nur kleine Schritte (terragalleria.com (Prow beta), SummitPost (The Prow)). | Richtung sicher, Meter geschätzt |
+| 02 rolwaling cho oyu | Westwand (amerikanisch-nepalesische Expedition 1979), Erstbesteigung des Hauptgipfels | 9 m | 18 m | Eisrippe gerade hinauf, dann Quergang nach links zu den Eisfeldern unter dem Gipfel (Himalayan Database (GAUR84101), explorersweb.com, American Alpine Journal 1980). | Richtung sicher, Meter geschätzt |
+| 05 mont blanc | Nordwand, Allain-Leininger (Petit Dru) | 10 m | 17 m | Unten Band nach rechts zum Lambert-Riss, über der Nische noch ein Band nach rechts (UKClimbing (Rockfax-Beschreibung), bergsteigen.com). | Richtung sicher, Meter geschätzt |
+| 07 matterhorn | Nordwand, Schmid-Route | 18 m | 149 m | Eisfeld rund 400 m gerade hinauf, fast waagrecht nach rechts, Rampe schräg nach rechts durch die Wandmitte, oben zurück nach links zum Gipfel (SummitPost (Schmid route), bergsteigen.com, scarpa.co.uk (McCune)). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 10 fitz roy cerro torre | Anglo-Americana (Westwand) | 5 m | 15 m | Nach der Schulter am Südgrat (rechter Rand der Wand) Quergang nach links zurück in die Westwand (pataclimb.com (Aguja Rafael Juarez West face)). | Richtung sicher, Meter geschätzt |
+| 10 fitz roy cerro torre | Anglo-Americana, Variante directa | 4 m | 19 m | Nach der Schulter am Südgrat (rechter Rand der Wand) Quergang nach links zurück in die Westwand (pataclimb.com (Aguja Rafael Juarez West face)). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 10 fitz roy cerro torre | El Flaco con Domingo (Nordwand) | 0 m | 49 m | Einstieg rechts der Tehuelche, in der sechsten Seillänge eine volle Seillänge Quergang nach links zur Tehuelche (American Alpine Journal 2008 (Hasson), pataclimb.com). | Richtung sicher, Meter geschätzt |
+| 10 fitz roy cerro torre | Historia Interminable (Südwestwand) | 6 m | 15 m | Nach einigen Seillängen am Pfeiler Quergang nach links (American Alpine Journal (Krajnc, Pot), pataclimb.com). | Richtung sicher, Meter geschätzt |
+| 10 fitz roy cerro torre | The Colorado Route (Südwand) | 3 m | 14 m | Nach der zweiten Seillänge Abzweig nach rechts, dann ein Riss gerade durch die glatte Wand (planetmountain.com (Villanueva 2021), alpinist.com, pataclimb.com). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 165 pamir alai | Direkte Nordwand Rutschkin und Odinzow | 16 m | 42 m | In der Wandmitte Pendel nach rechts, Quergang nach rechts über vereiste Platten, dann Band rechts hoch (summitx.info (Bericht Khandzhapov, 3. Begehung), American Alpine Journal 2000). | Richtung sicher, Meter geschätzt |
+| 165 pamir alai | Zentrale Nordwand Tschaplinski | 20 m | 29 m | Schwerer Quergang 40 m nach rechts, zwei Seillängen darüber Verschneidung links hoch zum Band (summitx.info (Winterbegehung der Chaplygin 1988)). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 204 black canyon of the gunnison | Hallucinogen Wall | 8 m | 38 m | Sechste Seillänge links unter ein Dach und Pendel nach links, elfte Quergang gerade nach rechts zum Biwak (Mountain Project (The Hallucinogen Wall)). | Richtung sicher, Meter geschätzt |
+| 204 black canyon of the gunnison | The Cruise (Südwand) | 4 m | 11 m | Zehnte Seillänge Quergang nach links über Schuppen, dann gerade hoch (Mountain Project (The Cruise, The Scenic Cruise)). | Richtung sicher, Meter geschätzt |
+| 75 north cascades early winters spires | Südturm, Direct East Buttress | 4 m | 16 m | Dritte Seillänge am Dach links herum, dann mit der Hakenleiter nach rechts oben um die Kante (SummitPost (Direct East Buttress, East Buttress Direct)). | Richtung sicher, Meter geschätzt |
+| 78 banff und bow valley | Direttissima | 4 m | 19 m | Erste Seillänge schräg nach links, dann Quergang nach rechts. Der lange Quergang der fünften hat keine Seite und fehlt (SummitPost (Direttissima)). | Richtung nur zum Teil belegt, Meter geschätzt |
+| 78 banff und bow valley | Grillmair Chimneys | 3 m | 10 m | Kaminreihe schräg nach rechts oben, vierte Seillänge Riss rechts hoch zum Kamin (SummitPost (Grillmair Chimneys), outdoorproject.com). | Richtung sicher, Meter geschätzt |
+| 78 banff und bow valley | Kahl Wall | 3 m | 36 m | Erste Seillänge Bänder nach links, zweite links hoch, rechts über den Pfeiler und weiter links um eine Kante, dritte rechts aufs Band (Mountain Project (Kahl Wall), gripped.com). | Richtung sicher, Meter geschätzt |
+
+Neue Pendel stehen am Mount Watkins (zwei), an The Prow, an der Hallucinogen Wall und bei Rutschkin und Odinzow am Ak-Su.
+
+**Von mir geschätzt, bitte wissen:** Zahl der Seillängen, wo sie im Projekt fehlt (Chouinard-Herbert 15, Watkins 19, Südwand am Washington Column 11, The Cruise 13). Am Gaurishankar ist die Höhe des Quergangs nicht genannt, er liegt jetzt auf rund 6.650 m unter dem letzten Felsgürtel.
+
+### Belegt, aber nicht eingebaut
+
+- **Muztagh Tower, Westgrat 1956.** Der Quergang nach rechts geht um eine 30 m hohe Stufe am Grat. Dort sind die Felder rund 50 m breit, und die Linie geht schon auf der Südseite.
+- **Mount Hooker, North Face.** Belegt sind nur 5 m nach links, das ist weniger als ein Feld. Die Richtung der Nietenreihe danach ist nicht genannt.
+
+### Schmid-Route am Matterhorn
+
+Eisfeld gerade hinauf bis 3.650 m, dort nach rechts, Rampe schräg nach rechts bis rund 3.950 m, darüber nach links zurück zum Gipfel. Sie gilt nicht mehr als Direttissima. Als erste gilt jetzt die Bonatti-Direkte von 1965.
+
+### Gerade geprüft, mit Quelle
+
+| Karte | Route | Beleg |
+|---|---|---|
+| 09 yosemite | Lost Arrow Chimney | Ein durchgehender Kamin führt zur Scharte; SL1 nach 20 m vom rechten in den linken Riss; SL3 Dach links oder direkt (Quelle: Mountain Project (Lost Arrow Chimney)). |
+| 03 k2 | Ostwand, Norwegerroute (Norwegian Buttress) 1984 | als direkte Linie am großen Nordostpfeiler beschrieben, über 1500 m glatter Granit, oben rund 6 SL Eis und Mischgelände (Quelle: explorersweb.com (Trango Towers), climbing.de). |
+| 10 fitz roy cerro torre | Gracias a la Vida (Westpfeiler, Westwand) | folgt einer großen rechtsoffenen Verschneidung, die die Wand teilt (Quelle: pataclimb.com (Gracias a la Vida)). |
+| 10 fitz roy cerro torre | Todo o Nada (Ostwand) | folgt der deutlichen Rinne der Ostwand (Quelle: pataclimb.com (Todo o Nada)). |
+| 14 deborah | Entropy Wall, direkte Nordwand (2006) | als direkte Linie durch die Nordwand beschrieben (Eis, Mischgelände, ein Dach) (Quelle: American Alpine Journal 2007 (The Entropy Wall)). |
+| 15 torres del paine | South African Route (Sudafricana, Nordostverschneidung) | folgt der großen durchgehenden Verschneidung der Ostwand; unten schräg über Schneefelder herauf (Quelle: patagonia.ca (Free South Africa), American Alpine Journal 1974, planetmountain.com). |
+| 15 torres del paine | Via delle Mamme (Westwand) | direkte Linie im rechten Risssystem, steile und überhängende Risse (Quelle: SummitPost (Via delle Mamme)). |
+| 173 guiana highlands | Nordsporn, britische Route | folgt dem deutlichen Verschneidungssystem am Sporn (Quelle: alpinist.com, gripped.com). |
+| 18 kaisergebirge | Plattendirettissima | 27 SL Direttissima durch die Plattenflucht, oben ein Dachriegel (Quelle: bergsteigen.com (Plattendirettissima)). |
+| 56 neuseelaendische alpen mount whitcombe | Original Ramsay Face Route | folgt einem deutlichen Pfeiler direkt zum Südgipfel (niedriger Gipfel) (Quelle: climbnz.org.nz (Original Ramsay Face Route)). |
+| 75 north cascades early winters spires | Liberty Crack | ein durchgehender senkrechter Riss, geht rechts am großen Dach vorbei; Zustieg 12 m von links herein (Quelle: Mountain Project (Liberty Crack)). |
+
+### Vermerk „Verlauf unbekannt“
+
+208 Routen tragen jetzt diesen Vermerk statt „gerade geprüft“, die 66 offenen und alle, zu denen nichts nachgeschlagen ist. Sie bleiben, wie sie sind. Neun weitere behalten „gerade geprüft“, weil ihr Grund im Projekt steht, etwa ein durchgehender Kamin. Alles steht in `verfahren/GERADE_LINIEN.md`.
+
+### Direttissima, wo ein unbekannter Verlauf eine Wand sperrt
+
+An 27 Wänden zählt heute mindestens eine Route mit unbekanntem Verlauf. An 17 davon wäre die Wand ohne sie frei.
+
+| Karte | Berg | Route mit unbekanntem Verlauf | Ohne sie gilt als erste |
+|---|---|---|---|
+| 08 dolomiten marmolada | Marmolada | Via Ombrello, Südwand der Punta Penia (1982) | Alte Südwand, Weg Bettega-Tomasson (Via classica) zur Punta Penia (1901) |
+| 08 dolomiten marmolada | Punta Rocca | Harlekin, Südwand der Punta Rocca (1977) | keine, die Wand wäre frei |
+| 08 dolomiten marmolada | Sass Rigais | Nordwestwand (Glanvell und von Saar) (1935) | keine, die Wand wäre frei |
+| 08 dolomiten marmolada | Cimon della Pala | Südwestwand (Leuchs-Route) (1905) | keine, die Wand wäre frei |
+| 08 dolomiten marmolada | Cimon della Pala | Via degli Allievi (Nordwand, Mischroute) (2019) | keine, die Wand wäre frei |
+| 08 dolomiten marmolada | Sass Maor | Masada (Ostwand) (2001) | Ostwand, Solleder-Kummer-Route (1926) |
+| 09 yosemite | Sentinel Rock | West Face (1960) | keine, die Wand wäre frei |
+| 10 fitz roy cerro torre | Aguja de la Silla | Carril Rápido (Südwand rechts) (2013) | keine, die Wand wäre frei |
+| 10 fitz roy cerro torre | Aguja de l'S | La Femme de ma Vie (Ostwand, Mitte) (1995) | Josh Aike (Südostwand links) (1994) |
+| 10 fitz roy cerro torre | Cerro Piergiorgio | Greenpeace (Nordwestwand, rechts) (1985) | Vía del Hermano (Nordwestwand) (2008) |
+| 15 torres del paine | Torre Central del Paine | Magico Est (Ostwand) (1986) | South African Route (Sudafricana, Nordostverschneidung) (1974) |
+| 15 torres del paine | Torre Central del Paine | La Ballena de los Vientos (Südostwand) (1991) | Insumisioa (Ostwand) (1994) |
+| 15 torres del paine | Torre Central del Paine | Rosso di Sera (Westwand) (1986) | Ragni di Lecco (Südwand) (1986) |
+| 15 torres del paine | Torre Sur del Paine | Aste (Nordwand und Nordgrat) (1963) | keine, die Wand wäre frei |
+| 15 torres del paine | Torre Sur del Paine | Wall of Paine (Südostwand) (2013) | In the Eye of the Hurricane (Ostwand) (1992) |
+| 163 cordillera huayhuash | Siula Grande | Westwand, Simpson-Yates (1985) | keine, die Wand wäre frei |
+| 164 bugaboos | Howser Spire | The Shooting Gallery (1981), Spicy Red Beans and Rice (1981) | keine, die Wand wäre frei |
+| 165 pamir alai | Rocky Ak-Su | Rechter Pfeiler Kostenko (1988) | Nordwand Troschtschinenko (1982) |
+| 16 wetterstein und karwendel | Grubenkarspitze | Die Hölle ist im Paradies (2007) | keine, die Wand wäre frei |
+| 16 wetterstein und karwendel | Laliderer Spitze | Magic Line (2012) | Nordwand Auckenthaler und Schmidhuber (1932) |
+| 170 baffin island auyuittuq | Mount Asgard | Nordturm, Porter Route in der Nordwestwand (1975) | keine, die Wand wäre frei |
+| 180 central hindu kush koh e bandaka | Koh-e Bandaka | Nordwestwand (Japaner 1969) (1969) | keine, die Wand wäre frei |
+| 194 baffin island walker citadel | Polar Sun Spire | Nordwand rechts und Ostpfeiler, Norwegerroute (2000) | keine, die Wand wäre frei |
+| 204 black canyon of the gunnison | Painted Wall | Forrest-Walker (1972), Stratosfear (1982) | keine, die Wand wäre frei |
+| 32 alpstein | Kreuzberg II | II. Kreuzberg Südwand (1938) | keine, die Wand wäre frei |
+| 43 wildspitze stubai | Pflerscher Tribulaun | Nordwestwand (Rainer und Eberharter) (1945) | keine, die Wand wäre frei |
+| 88 cordillera blanca ranrapalca | Ranrapalca | Ya Pe' Cholo in der Nordwestwand (2023) | keine, die Wand wäre frei |
+
+**Vorschlag, wie die Karte es dem Spiel sagt.** Die Route bekommt in der Karte die Angabe `"verlauf": "unbekannt"`. Das Spiel fragt sie an genau einer Stelle ab, bei „Hat diese Wand schon eine Direttissima?“, und überspringt solche Routen dort. Alles andere bleibt, man kann sie weiter klettern, und alte Spielstände laden weiter, weil dort nichts davon steht. Nicht eingebaut, weil es viele Karten und eine Datei im Spiel ändert.
+
+### Fragen an dich
+
+1. Soll ich die Angabe so in die Karten schreiben, und welcher Chat baut die Abfrage im Spiel ein? Mein Vorschlag ist ja, und die Abfrage gleich mit, es ist eine Zeile.
+2. Sollen auch die übrigen Direttissimas in der Liste, die nie auf ihren Verlauf geprüft wurden, erst zählen, wenn er belegt ist? Mein Vorschlag ist nein, sonst verlieren viele Wände ihre erste gerade Route, nur weil niemand nachgesehen hat.
+
+### Prüfungen
+
+- Alle neun geänderten Karten: Kartenprüfung und Widerspruchsprüfung ohne Fehler, `lagepruefung` Zeile für Zeile wie vorher.
+- Etappenblätter der neun Karten neu.
+- Grün: Daten, Gelände, Linienplaner, Pendeln, Lager, Ereignisse, Fix, Etappen.
+- Bilder vorher (rot) und nachher (grün) für Yosemite, Matterhorn und Fitz Roy in `verfahren/berichte/bilder_linien/`, Dateien mit `s4` am Anfang. Bei El Flaco con Domingo liegt das geänderte Stück im Vorbau unter der Wand, es ist nicht auf dem Bild.

@@ -439,5 +439,149 @@
 "nachher": 7,
 "art": "sicher",
 "grund": "Achte Seillänge Pendel nach rechts zu einem dünnen Riss, sonst nur kleine Schritte (terragalleria.com (Prow beta), SummitPost (The Prow))."
+},
+"ROUTE_MX_GAURISHANKAR_WEST_FACE_FIRST_ASCENT_OF_MAIN_SUMMIT": {
+"karte": "massiv_02_rolwaling_cho_oyu",
+"name": "Westwand (amerikanisch-nepalesische Expedition 1979), Erstbesteigung des Hauptgipfels",
+"wichtig": "A",
+"vorher": 9,
+"nachher": 18,
+"art": "sicher",
+"grund": "Eisrippe gerade hinauf, dann Quergang nach links zu den Eisfeldern unter dem Gipfel (Himalayan Database (GAUR84101), explorersweb.com, American Alpine Journal 1980)."
+},
+"ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER": {
+"karte": "massiv_05_mont_blanc",
+"name": "Nordwand, Allain-Leininger (Petit Dru)",
+"wichtig": "A",
+"vorher": 10,
+"nachher": 17,
+"art": "sicher",
+"grund": "Unten Band nach rechts zum Lambert-Riss, über der Nische noch ein Band nach rechts (UKClimbing (Rockfax-Beschreibung), bergsteigen.com)."
+},
+"ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE": {
+"karte": "massiv_07_matterhorn",
+"name": "Nordwand, Schmid-Route",
+"wichtig": "A",
+"vorher": 18,
+"nachher": 149,
+"art": "unsicher",
+"grund": "Eisfeld rund 400 m gerade hinauf, fast waagrecht nach rechts, Rampe schräg nach rechts durch die Wandmitte, oben zurück nach links zum Gipfel (SummitPost (Schmid route), bergsteigen.com, scarpa.co.uk (McCune))."
+},
+"MM_NEU_AGUJA_RAFAEL_JUAREZ_ANGLO_AMERICANA": {
+"karte": "massiv_10_fitz_roy_cerro_torre",
+"name": "Anglo-Americana (Westwand)",
+"wichtig": "A",
+"vorher": 5,
+"nachher": 15,
+"art": "sicher",
+"grund": "Nach der Schulter am Südgrat (rechter Rand der Wand) Quergang nach links zurück in die Westwand (pataclimb.com (Aguja Rafael Juarez West face))."
+},
+"MM_NEU_AGUJA_RAFAEL_JUAREZ_ANGLO_DIRECTA": {
+"karte": "massiv_10_fitz_roy_cerro_torre",
+"name": "Anglo-Americana, Variante directa",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 19,
+"art": "unsicher",
+"grund": "Nach der Schulter am Südgrat (rechter Rand der Wand) Quergang nach links zurück in die Westwand (pataclimb.com (Aguja Rafael Juarez West face))."
+},
+"ROUTE_FITZ_ROY_EL_FLACO_CON_DOMINGO": {
+"karte": "massiv_10_fitz_roy_cerro_torre",
+"name": "El Flaco con Domingo (Nordwand)",
+"wichtig": "A",
+"vorher": 0,
+"nachher": 49,
+"art": "sicher",
+"grund": "Einstieg rechts der Tehuelche, in der sechsten Seillänge eine volle Seillänge Quergang nach links zur Tehuelche (American Alpine Journal 2008 (Hasson), pataclimb.com)."
+},
+"ROUTE_AGUJA_POINCENOT_HISTORIA_INTERMINABLE": {
+"karte": "massiv_10_fitz_roy_cerro_torre",
+"name": "Historia Interminable (Südwestwand)",
+"wichtig": "A",
+"vorher": 6,
+"nachher": 15,
+"art": "sicher",
+"grund": "Nach einigen Seillängen am Pfeiler Quergang nach links (American Alpine Journal (Krajnc, Pot), pataclimb.com)."
+},
+"ROUTE_FITZ_ROY_THE_COLORADO_ROUTE": {
+"karte": "massiv_10_fitz_roy_cerro_torre",
+"name": "The Colorado Route (Südwand)",
+"wichtig": "A",
+"vorher": 3,
+"nachher": 14,
+"art": "unsicher",
+"grund": "Nach der zweiten Seillänge Abzweig nach rechts, dann ein Riss gerade durch die glatte Wand (planetmountain.com (Villanueva 2021), alpinist.com, pataclimb.com)."
+},
+"ROUTE_ROCKY_AK_SU_RUCHKIN_ODINTSOV_DIRECT_NORTH_FACE": {
+"karte": "massiv_165_pamir_alai",
+"name": "Direkte Nordwand Rutschkin und Odinzow",
+"wichtig": "A",
+"vorher": 16,
+"nachher": 42,
+"art": "sicher",
+"grund": "In der Wandmitte Pendel nach rechts, Quergang nach rechts über vereiste Platten, dann Band rechts hoch (summitx.info (Bericht Khandzhapov, 3. Begehung), American Alpine Journal 2000)."
+},
+"ROUTE_ROCKY_AK_SU_CHAPLINSKI_CENTRAL_NORTH_FACE": {
+"karte": "massiv_165_pamir_alai",
+"name": "Zentrale Nordwand Tschaplinski",
+"wichtig": "A",
+"vorher": 20,
+"nachher": 29,
+"art": "unsicher",
+"grund": "Schwerer Quergang 40 m nach rechts, zwei Seillängen darüber Verschneidung links hoch zum Band (summitx.info (Winterbegehung der Chaplygin 1988))."
+},
+"ROUTE_NORTH_CHASM_VIEW_HALLUCINOGEN_WALL": {
+"karte": "massiv_204_black_canyon_of_the_gunnison",
+"name": "Hallucinogen Wall",
+"wichtig": "A",
+"vorher": 8,
+"nachher": 38,
+"art": "sicher",
+"grund": "Sechste Seillänge links unter ein Dach und Pendel nach links, elfte Quergang gerade nach rechts zum Biwak (Mountain Project (The Hallucinogen Wall))."
+},
+"ROUTE_NORTH_CHASM_VIEW_THE_CRUISE": {
+"karte": "massiv_204_black_canyon_of_the_gunnison",
+"name": "The Cruise (Südwand)",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 11,
+"art": "sicher",
+"grund": "Zehnte Seillänge Quergang nach links über Schuppen, dann gerade hoch (Mountain Project (The Cruise, The Scenic Cruise))."
+},
+"ROUTE_EARLY_WINTERS_SPIRES_SOUTH_EARLY_WINTERS_SPIRE_DIRECT_EAST_BUTTRESS": {
+"karte": "massiv_75_north_cascades_early_winters_spires",
+"name": "Südturm, Direct East Buttress",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 16,
+"art": "sicher",
+"grund": "Dritte Seillänge am Dach links herum, dann mit der Hakenleiter nach rechts oben um die Kante (SummitPost (Direct East Buttress, East Buttress Direct))."
+},
+"MM_NEU_YAMNUSKA_DIRETTISSIMA": {
+"karte": "massiv_78_banff_und_bow_valley",
+"name": "Direttissima",
+"wichtig": "A",
+"vorher": 4,
+"nachher": 19,
+"art": "unsicher",
+"grund": "Erste Seillänge schräg nach links, dann Quergang nach rechts. Der lange Quergang der fünften hat keine Seite und fehlt (SummitPost (Direttissima))."
+},
+"MM_NEU_YAMNUSKA_GRILLMAIR_CHIMNEYS": {
+"karte": "massiv_78_banff_und_bow_valley",
+"name": "Grillmair Chimneys",
+"wichtig": "A",
+"vorher": 3,
+"nachher": 10,
+"art": "sicher",
+"grund": "Kaminreihe schräg nach rechts oben, vierte Seillänge Riss rechts hoch zum Kamin (SummitPost (Grillmair Chimneys), outdoorproject.com)."
+},
+"MM_NEU_YAMNUSKA_KAHL_WALL": {
+"karte": "massiv_78_banff_und_bow_valley",
+"name": "Kahl Wall",
+"wichtig": "A",
+"vorher": 3,
+"nachher": 36,
+"art": "sicher",
+"grund": "Erste Seillänge Bänder nach links, zweite links hoch, rechts über den Pfeiler und weiter links um eine Kante, dritte rechts aufs Band (Mountain Project (Kahl Wall), gripped.com)."
 }
 }

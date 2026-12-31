@@ -2,7 +2,8 @@
     python3 verfahren/direttissima_liste.py [KARTE ...]     schreibt verfahren/DIRETTISSIMA.md (ohne Angabe alle Karten)"""
 import sys,os,json,glob,math,re,collections,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
-import packung as PK
+import packung as PK,linien_verlauf as LV
+VM={i:v['art'] for d in LV.lesen().values() for i,v in d.items()};UB=lambda m:VM.get(m['id'])=='unbekannt'
 KP=os.path.join(H,'..','..','mountain-master-maps');NAME=re.compile(r'direttissim|direkt|\bdirect|\bdirecta|\bdiretta',re.I)
 def regeln():
     for f in glob.glob(os.path.join(H,'..','daten','*.json')):
@@ -40,11 +41,12 @@ if __name__=='__main__':
     json.dump(A,open('/tmp/direttissima.json','w'),ensure_ascii=False);ge=[m for m in A if m['gerade'] and not m['versuch']]
     W=collections.OrderedDict()
     for m in ge:W.setdefault((m['karte'],m['gipfel'],m['wand']),[]).append(m)
+    sperrt=[(k,g,l) for (k,g,_),l in W.items() if any(map(UB,l))];json.dump(sperrt,open('/tmp/direttissima_unbekannt.json','w'),ensure_ascii=False)
     na=[m for m in A if NAME.search(m['name']) and not m['versuch']]
     if not sys.argv[1:]:
         with open(os.path.join(H,'DIRETTISSIMA.md'),'w',encoding='utf8') as f:
-            f.write('# Welche Routen das Spiel als Direttissima zählt\n\nGeschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/Linien/Direttissima.cs`: Wand ab %g m, die Route endet am Gipfel, und sie weicht nirgends mehr als %g %% der Wandhöhe von der Senkrechten unter dem Gipfel ab. %d Routen an %d Wänden auf %d Karten.\n\n## Je Wand, die älteste zuerst\n\n| Karte | Berg | Routen (Jahr, größte Abweichung) |\n|---|---|---|\n'%(R['wand_ab_m'],R['abweichung_anteil']*100,len(ge),len(W),len({m['karte'] for m in ge})))
-            for (k,g,_),l in W.items():f.write('| %s | %s | %s |\n'%(k[7:],g,', '.join('%s (%s, %d m)'%(m['name'],m['jahr'] or 'ohne Jahr',m['weit']) for m in sorted(l,key=lambda m:m['jahr'] or 9999))))
+            f.write('# Welche Routen das Spiel als Direttissima zählt\n\nGeschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/Linien/Direttissima.cs`: Wand ab %g m, die Route endet am Gipfel, und sie weicht nirgends mehr als %g %% der Wandhöhe von der Senkrechten unter dem Gipfel ab. %d Routen an %d Wänden auf %d Karten.\n\n**Verlauf unbekannt** heißt, die Linie auf der Karte ist nur ein Platzhalter (`verfahren/verlauf/`). Eine solche Route darf keine Wand als vergeben sperren, heute tut sie es noch. Das betrifft %d Wände.\n\n## Je Wand, die älteste zuerst\n\n| Karte | Berg | Routen (Jahr, größte Abweichung) |\n|---|---|---|\n'%(R['wand_ab_m'],R['abweichung_anteil']*100,len(ge),len(W),len({m['karte'] for m in ge}),len(sperrt)))
+            for (k,g,_),l in W.items():f.write('| %s | %s | %s |\n'%(k[7:],g,', '.join('%s (%s, %d m%s)'%(m['name'],m['jahr'] or 'ohne Jahr',m['weit'],', Verlauf unbekannt' if UB(m) else '') for m in sorted(l,key=lambda m:m['jahr'] or 9999))))
             f.write('\n## Routen mit „Direttissima“ oder „Direct“ im Namen\n\n| Karte | Route | Jahr | Wandhöhe | Abweichung | zählt |\n|---|---|---|---|---|---|\n')
             for m in sorted(na,key=lambda m:(not m['gerade'],m['karte'],m['name'])):f.write('| %s | %s | %s | %d m | %d m (%d %%) | %s |\n'%(m['karte'][7:],m['name'],m['jahr'] or '',m['hoch'],m['weit'],round(m['anteil']*100),'ja' if m['gerade'] else 'nein, '+('Wand zu niedrig' if m['hoch']<R['wand_ab_m'] else 'endet nicht am Gipfel' if not m['oben'] else 'zu weit daneben')))
     print(R,len(A),'Routen',len(ge),'gelten',len(W),'Wände',len(na),'mit Namen, davon',sum(m['gerade'] for m in na))

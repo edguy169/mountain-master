@@ -3,7 +3,9 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import linien_verlauf as LV
 VM={i:v for d in LV.lesen().values() for i,v in d.items()}
 def vermerk(i):
-    v=VM.get(i);return 'offen' if not v else dict(gerade='gerade geprüft: ',unklar='gerade geblieben, Querung unklar: ').get(v['art'],'berichtigt, aber nur wenig seitlich: ')+v['grund'].replace('|','/')
+    v=VM.get(i)
+    if v and v['punkte'].startswith('kette'):return 'berichtigt, das Stück liegt in der Wand darunter und zählt hier nicht mit: '+v['grund'].replace('|','/')
+    return 'Verlauf unbekannt' if not v else dict(gerade='gerade geprüft: ',unbekannt='Verlauf unbekannt. ').get(v['art'],'berichtigt, aber nur wenig seitlich: ')+v['grund'].replace('|','/')
 S={}
 for p in glob.glob('/home/claude/mountain-master-maps/massiv_*/routen.json')+glob.glob('/home/claude/mountain-master/massive/massiv_*/routen.json'):
     S[os.path.basename(os.path.dirname(p))]=p
@@ -25,6 +27,6 @@ for k,p in sorted(S.items()):
 z=os.path.join(os.path.dirname(os.path.abspath(__file__)),'GERADE_LINIEN.md')
 wich.sort(key=lambda x:(x[3]!='A',x[0]!='massiv_09_yosemite',x[0],x[2]))
 with open(z,'w',encoding='utf-8') as f:
-    f.write(f"# Wandrouten, die fast schnurgerade sind\n\nGeschrieben von `verfahren/gerade_linien.py`. {lin} von {ges} Wandrouten ab 200 m weichen weniger als 2 % ihrer Länge zur Seite ab, {sum(x[3]=='A' for x in wich)} davon sind wichtig (A). Vor KARTEN-S 3 waren es 292, davon 125 wichtig.\n\n| Karte | Kennung | Route | Wichtig | Höhe m | Abweichung m | Vermerk (KARTEN-S 3) |\n|---|---|---|---|---|---|---|\n")
+    f.write(f"# Wandrouten, die fast schnurgerade sind\n\nGeschrieben von `verfahren/gerade_linien.py`. {lin} von {ges} Wandrouten ab 200 m weichen weniger als 2 % ihrer Länge zur Seite ab, {sum(x[3]=='A' for x in wich)} davon sind wichtig (A). Vor KARTEN-S 3 waren es 292, davon 125 wichtig.\n\n| Karte | Kennung | Route | Wichtig | Höhe m | Abweichung m | Vermerk |\n|---|---|---|---|---|---|---|\n")
     f.writelines('| '+' | '.join(str(y) for y in x)+' | '+vermerk(x[1])+' |\n' for x in wich)
 print(ges,lin)

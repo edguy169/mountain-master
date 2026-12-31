@@ -188,7 +188,7 @@ def lauf(o,projekt,probe=False,nur=None,bild=None):
         # Orte und Lager
         aw=set(alt)-set(ke)
         for x in O:
-            if x['feld'] not in alt or x['art']=='gipfel':continue
+            if x['feld'] not in alt or x['art']=='gipfel' or x.get('stelle') in('Scharte','Sattel','Grat','Gipfel'):continue      # eine Scharte bleibt, wo sie ist
             sein=x.get('route')==i or any(x['name']==n or str(x['name']).startswith(n) for n,_ in wp_alt)
             fremd=[y for y,_ in S.ueber(x['feld'],r)]
             if not sein:continue
