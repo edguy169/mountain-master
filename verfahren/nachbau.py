@@ -1,5 +1,6 @@
 """Nach dem Neubau einer schon fertigen Karte (KARTEN-S, 31.12.2026): was an der alten Karte von Hand berichtigt war, soll an der neuen auch stimmen.
     python3 verfahren/nachbau.py ALTER_ORDNER NEUER_ORDNER [--schreibe]
+    python3 verfahren/nachbau.py NEUER_ORDNER --stand        vor routen_nachtragen.py, wenn die Konfig spaeter_nachtragen hat oder Routen pendeln
 1. Vergleicht die Routen: fehlende, andere Werte, verlorene Pendel.
 2. Umleitungen in karten_eichen_wege.json bekommen die Feldnummern der neuen Karte (nächstes Feld der Route zur alten Stelle), danach karten_eichen.py richte laufen lassen.
 3. Hat ein letzter Abschnitt kein Feld bekommen (kurze Gipfelstufe) und ging damit der Wert der Route verloren, gehört das letzte Feld der Route zu ihm und trägt seinen Wert."""
@@ -40,4 +41,13 @@ def lauf(alt,neu,schreibe=False):
             for a_,b_ in um_:t=t.replace('"von": %d, "bis": %d'%a_,'"von": %d, "bis": %d'%b_)
             open(wf,'w',encoding='utf8').write(t)
     return 0
+def stand(neu):
+    """recherche_stand.json einer frisch gebauten Karte: eingebaut ist, was in der Karte steht. Routen aus spaeter_nachtragen fehlen, Routen mit Pendel gelten als geändert, beides holt danach routen_nachtragen.py"""
+    import routen_nachtragen as RN
+    neu=os.path.abspath(neu)+'/';J=RN.bau_recherche(os.path.basename(neu.rstrip('/')));ids={r['id'] for r in json.load(open(neu+'routen.json',encoding='utf8'))};st={}
+    for D in J['roh']:
+        for r in D['routen']:
+            if r['id'] in ids:st[r['id']]=RN.kennzahlen(r);r.get('pendel') and st[r['id']].update(linie='')
+    json.dump(st,open(neu+'recherche_stand.json','w',encoding='utf8'),ensure_ascii=False,indent=0,sort_keys=True);print('Stand geschrieben',len(st));return 0
+if __name__=='__main__' and '--stand' in sys.argv:sys.exit(stand(sys.argv[1]))
 if __name__=='__main__':a=[x for x in sys.argv[1:] if not x.startswith('--')];sys.exit(lauf(a[0],a[1],'--schreibe' in sys.argv))

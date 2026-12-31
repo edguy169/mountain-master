@@ -54,6 +54,7 @@ public static class Ort
         // seit Schritt 4c gepackt (.mmf, .mmn), die Höhen einer Stufe brauchen auch die Stufen darüber
         foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "felder.mmf", "nachbarn.json", "nachbarn.bin", "nachbarn.mmn", "routen.json", "orte.json", "waende/netze.mmw" }
                      .Where(n => File.Exists(Path.Combine(quelle, n)))
+                     .Concat(Directory.GetFiles(Path.Combine(quelle, "waende"), "netze_*.mmw").Select(f => Path.Combine("waende", Path.GetFileName(f))))
                      .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), "*.mmk").Where(f => Path.GetFileName(f)[0] - '0' <= 2).Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
         {
             Directory.CreateDirectory(Path.GetDirectoryName(Path.Combine(z2, n))!);

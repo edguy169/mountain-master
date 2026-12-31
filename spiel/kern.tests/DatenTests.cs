@@ -14,10 +14,10 @@ public static class DatenTests
             Ist.Wahr(bericht.Ok, "Laden meldet Fehler: " + bericht);
             Ist.Gleich(Datenbestand.Pflicht().Count, daten.Anzahl, "Zahl der Dateien in daten");
             Ist.Wahr(massiv is not null, "Massiv geladen");
-            Ist.Gleich(70619, massiv!.N, "Felder");                     // Neubau in Schritt 4c, 53 Routen nachgetragen in 4d (24.12.2026)
+            Ist.Gleich(70895, massiv!.N, "Felder");                     // Neubau für Bänder und berühmte Stellen (KARTEN-S, 31.12.2026)
             Ist.Gleich(125, massiv.Routenzahl, "Routen");
-            Ist.Gleich(80, massiv.Ortezahl, "Orte");
-            Ist.Gleich(205656, massiv.Nachbarn.Length, "Nachbarpaare");
+            Ist.Gleich(88, massiv.Ortezahl, "Orte");
+            Ist.Gleich(206395, massiv.Nachbarn.Length, "Nachbarpaare");
             Ist.Wahr(massiv.Name.Contains("Yosemite"), "Name");
             Ist.Wahr(bericht.Sekunden <= Grenzen.GegendSekunden, $"Laden dauerte {bericht.Sekunden:0.00} s");
         }
@@ -34,6 +34,31 @@ public static class DatenTests
             Ist.Wahr(massiv is not null && massiv.N > 500000, "Eiger geladen");
             Ist.Wahr(bericht.Sekunden <= Grenzen.GegendSekunden, $"Laden dauerte {bericht.Sekunden:0.00} s");
         }
+    }
+
+    [Pruefung]
+    public static void Baender_und_beruehmte_Stellen_stehen_auf_der_Karte()      // KARTEN-S
+    {
+        var (daten, massiv, _) = DatenLader.LadeGegend(Ort.Wurzel(), Ort.Yosemite);
+        using (daten) using (massiv!)
+        {
+            var o = massiv!.Orte.Single(x => x.Name == "Thank God Ledge");
+            Ist.Gleich("Band", o.Stelle, "Thank God Ledge ist ein Band");
+            Ist.Gleich((byte)2, massiv.Band()[o.Feld], "das ganze Feld ist ein Band");
+            Ist.Wahr(massiv.U1("art")[o.Feld] == 1 && massiv.U1("fels")[o.Feld] == 0, "man geht darauf");
+            Ist.Wahr(massiv.Routen.Single(r => r.Id == "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE").Felder.Contains(o.Feld), "die Route führt darüber");
+            Ist.Wahr(o.BreiteM is > 0 and < 1, "schmal");
+            Ist.Wahr(massiv.Band().Count(b => b == 1) > 100, "schmale Bänder in den Wänden");
+        }
+    }
+
+    [Pruefung]
+    public static void Alte_Karten_ohne_Baender_laden_weiter()      // KARTEN-S
+    {
+        if (Ort.Karte(Ort.Eiger) is not string ordner) return;
+        var b = new LadeBericht(); using var m = Massiv.Lade(ordner, b);
+        Ist.Wahr(m is not null && b.Ok, "Laden meldet Fehler: " + b);
+        if (!m!.HatSpalte("band")) Ist.Wahr(m.Band().Length == m.N && m.Band().All(x => x == 0), "ohne Angabe gibt es keine Bänder");
     }
 
     [Pruefung]

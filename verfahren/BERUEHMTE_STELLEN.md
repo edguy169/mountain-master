@@ -6,69 +6,69 @@ Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/berueh
 
 | Stand | Stellen |
 |---|---|
-| fertig | 20 |
-| nur Name | 284 |
-| fehlt | 52 |
+| fertig | 75 |
+| nur Name | 232 |
+| fehlt | 49 |
 | Berg fehlt | 5 |
 | zusammen | 361 |
 
 | Berg | Route | Stelle | Höhe | Was sie ist | Was sie für die Route bedeutet | Stand |
 |---|---|---|---|---|---|---|
-| El Capitan | The Nose | Sickle Ledge | 1420* | Band. Breites, sichelförmiges Band nach vier Seillängen | Erster Lagerplatz, bis hier hängen oft Fixseile | nur Name |
-| El Capitan | The Nose | Stoveleg-Risse | 1500* | Riss. Gleichmäßige Handrisse, 1957 mit abgesägten Ofenbeinen gesichert | Langer Riss ohne Rastplatz, erreichbar nur über ein Pendel | nur Name |
-| El Capitan | The Nose | Dolt Tower | 1620* | Band. Flacher Kopf eines Pfeilers | Guter Lagerplatz für mehrere Leute | nur Name |
-| El Capitan | The Nose | El Cap Tower | 1745* | Band. Großer Absatz auf einem abstehenden Pfeiler | Bester Lagerplatz der Route | nur Name |
-| El Capitan | The Nose | Texas Flake | 1765* | Kamin. Abstehende Schuppe, hinter der man hochstemmt | Kaum zu sichern, ein Sturz geht weit | nur Name |
-| El Capitan | The Nose | Boot Flake | 1805* | Riss. Stiefelförmige Schuppe mitten in glatter Wand | Von ihrer Oberkante geht es nur mit dem King Swing weiter | nur Name |
-| El Capitan | The Nose | King Swing | 1800* | Pendel. Größtes Pendel der Route, rund 30 m zur Seite | Danach ist der Rückzug schwer | nur Name |
-| El Capitan | The Nose | Camp IV | 1895* | Band. Kleine schräge Bänder unter dem Great Roof | Letzter Platz vor dem Dach, eng | nur Name |
-| El Capitan | The Nose | Great Roof | 1945* | Dach. Riesiges Dach, darunter ein dünner Riss | Schwerste Stelle neben Changing Corners, erst 1993 frei | nur Name |
-| El Capitan | The Nose | Camp V | 2005* | Band. Bänder in der oberen Verschneidung | Lagerplatz | nur Name |
-| El Capitan | The Nose | Camp VI | 2065* | Band. Dreieckiges Band in der Verschneidung | Letzter Lagerplatz vor dem Ausstieg | nur Name |
-| El Capitan | The Nose | Changing Corners | 2095* | Verschneidung. Glatte Verschneidung, man wechselt um die Kante | Schwerste freie Stelle | nur Name |
-| El Capitan | Salathé | Mammoth Terraces | 1650* | Band. Große Terrassen im unteren Drittel | Lagerplatz, Abseilpiste zum Boden | nur Name |
-| El Capitan | Salathé | Heart Ledges | 1625* | Band. Bänder unter dem herzförmigen Ausbruch | Lagerplatz, von hier Rückzug über Fixseile | nur Name |
-| El Capitan | Salathé | Hollow Flake | 1745* | Riss. Breiter Riss hinter einer hohlen Schuppe | Fast nicht zu sichern, vorher ein Pendel | nur Name |
-| El Capitan | Salathé | The Ear | 1865* | Kamin. Überhängender Kamin hinter einer ohrförmigen Schuppe | Gefürchtete Länge ohne gute Sicherung | nur Name |
-| El Capitan | Salathé | The Alcove | 1905* | Band. Nische hinter dem El Cap Spire | Geschützter Lagerplatz | nur Name |
-| El Capitan | Salathé | El Cap Spire | 1940* | Band. Freistehender Turm mit flachem Gipfel | Berühmtester Biwakplatz der Wand | nur Name |
-| El Capitan | Salathé | The Block | 2040* | Band. Abschüssiger Block | Schlechter Lagerplatz, aber der letzte vor dem Dach | nur Name |
-| El Capitan | Salathé | Salathé Headwall | 2130* | Riss. Leicht überhängende, glatte Wand mit einem einzigen Riss | Ausgesetzteste Länge, Rückzug kaum möglich | nur Name |
-| El Capitan | Salathé | Long Ledge | 2160* | Band. Schmales langes Band über der Headwall | Letzter Lagerplatz | nur Name |
-| El Capitan | Freerider | Freeblast-Platten | 1450* | Platte. Glatte Platten ohne Griffe im unteren Teil | Schlüssel für jeden ohne Seil | fehlt |
-| El Capitan | Freerider | Monster Offwidth | 1860* | Riss. Sehr breiter Riss, rund 60 m | Kraftraubendste Länge | nur Name |
-| El Capitan | Freerider | Boulder Problem | 1975* | Platte. Wenige Züge an winzigen Griffen | Schwerste Stelle, daneben als Umgehung die Teflon Corner | nur Name |
-| El Capitan | Freerider | Enduro Corner | 2070* | Verschneidung. Lange, anstrengende Verschneidung | Kostet Kraft kurz vor dem Ende | nur Name |
-| El Capitan | Freerider | Round Table Ledge | 2100* | Band. Band unter dem Ausstieg | Rastplatz | nur Name |
-| El Capitan | Dawn Wall | Dyno | 1730* | Platte. Sprung von rund 2,5 m zur Seite | Eine der schwersten Stellen, zu umgehen über eine lange Schleife | nur Name |
-| El Capitan | Dawn Wall | Quergänge der Längen 14 und 15 | 1700* | Quergang. Zwei Quergänge an rasierklingendünnen Leisten | Schwerste Längen der Wand | nur Name |
-| El Capitan | Dawn Wall | Wino Tower | 1960* | Band. Pfeilerkopf nach dem schweren Teil | Ab hier wird es leichter | nur Name |
-| El Capitan | North America Wall | Big Sur Ledge | 1750* | Band. Band in der steilen Ostseite | Lagerplatz zwischen zwei Pendeln | nur Name |
-| El Capitan | North America Wall | Black Cave | 1930* | Dach. Schwarze Höhle unter großen Dächern | Ausgesetztes Dach, kein Rückzug | nur Name |
-| El Capitan | North America Wall | Cyclops Eye | 2000* | Band. Rundes Loch in der Wand | Lagerplatz, darüber brüchiger Fels | nur Name |
-| El Capitan | North America Wall | The Igloo | 2060* | Band. Höhle nahe dem Ausstieg | Letzter Lagerplatz | nur Name |
-| El Capitan | The Shield | Shield Roof | 1930* | Dach. Dach unter der glatten Schildwand | Danach ist ein Rückzug kaum noch möglich | nur Name |
-| El Capitan | The Shield | Triple Cracks | 2030* | Riss. Drei haarfeine parallele Risse | Nur mit feinsten Haken, sehr ausgesetzt | nur Name |
-| El Capitan | The Shield | Chickenhead Ledge | 2090* | Band. Band nach der Schildwand | Erster richtiger Platz nach zwei hängenden Nächten | nur Name |
-| El Capitan | Zodiac | Zodiac Nipple | 1760* | Dach. Runder Überhang mit Riss | Schlüsselstelle in der weißen Wand | nur Name |
-| El Capitan | Zodiac | Peanut Ledge | 1900* | Band. Kleines Band im oberen Teil | Einziger Platz zum Sitzen | nur Name |
-| El Capitan | Lurking Fear | Thanksgiving Ledge | 2085* | Band. Sehr langes Band quer durch den oberen Westteil | Lagerplatz, Ausweg nach Westen, verbindet viele Routen | nur Name |
-| El Capitan | Pacific Ocean Wall | Island in the Sky | 1950* | Band. Kleiner Absatz in überhängender Wand | Einziger Rastplatz weit und breit | nur Name |
-| Half Dome | Regular Northwest Face | Robbins Traverse | 2343* | Quergang. Quergang nach rechts mit Bohrhaken und Pendel | Verbindet den unteren Riss mit den Kaminen, danach Rückzug schwer | nur Name |
-| Half Dome | Regular Northwest Face | Big Sandy Ledge | 2536* | Band. Großes sandiges Band nach 17 Seillängen | Üblicher Lagerplatz | nur Name |
-| Half Dome | Regular Northwest Face | Zig-Zags | 2580* | Riss. Drei Seillängen im Zickzack nach links oben | Schwerste Stelle | nur Name |
-| Half Dome | Regular Northwest Face | Thank God Ledge | 2622* | Band. Rund 12 m langes Band, am Anfang breit wie ein Gehweg, am Ende 30 cm | Führt unter dem Überhang des Gipfels hinaus. Man geht, kriecht oder hangelt, unter sich die ganze Wand | nur Name |
-| Half Dome | Regular Northwest Face | The Visor | 2655* | Dach. Überhang direkt unter dem Gipfel | Versperrt den geraden Weg, deshalb das Band | fehlt |
-| Half Dome | Weg mit den Stahlseilen | Stahlseile | 2620 | Platte. Zwei Stahlseile über 45 Grad steile Platten | Einziger Weg für Wanderer, bei Nässe und Gewitter gefährlich | nur Name |
-| Half Dome | Snake Dike | Snake Dike | 2400* | Platte. Heller Quarzgang, der wie eine Leiter hinaufzieht | Leicht, aber mit sehr weiten Abständen der Haken | nur Name |
-| Lost Arrow Spire | Lost Arrow Tip | Salathé Ledge | 2080* | Band. Band an der freistehenden Nadel | Standplatz über 400 m Luft | nur Name |
-| Lost Arrow Spire | Seilquergang | Seilbrücke | 2101* | Quergang. Waagrechtes Seil von der Spitze zum Rand | Üblicher Rückweg | nur Name |
-| Washington Column | South Face | Dinner Ledge | 1480* | Band. Großes Band nach drei Seillängen | Lagerplatz vieler erster Bigwalls | nur Name |
-| Washington Column | Astroman | Enduro Corner | 1560* | Verschneidung. 40 m gleichmäßiger Fingerriss | Schlüssellänge | nur Name |
-| Washington Column | Astroman | Harding Slot | 1600* | Kamin. Enger Schlitz, in den man sich hineinzwängt | Wer zu breit ist, kommt nicht durch | nur Name |
-| Sentinel Rock | Steck-Salathé | The Narrows | 1960* | Kamin. Enger Kamin, unten frei über dem Abgrund | Berühmteste Länge, größere Leute bleiben stecken | nur Name |
-| Leaning Tower | West Face | Ahwahnee Ledge | 1620* | Band. Breites Band in der überhängenden Wand | Lagerplatz | nur Name |
-| Mount Watkins | South Face | Sheraton Watkins | 2150* | Band. Band in der oberen Wand | Lagerplatz, 1964 Kampf mit dem Durst | fehlt |
+| El Capitan | The Nose | Sickle Ledge | 1420* | Band. Breites, sichelförmiges Band nach vier Seillängen | Erster Lagerplatz, bis hier hängen oft Fixseile | fertig |
+| El Capitan | The Nose | Stoveleg-Risse | 1500* | Riss. Gleichmäßige Handrisse, 1957 mit abgesägten Ofenbeinen gesichert | Langer Riss ohne Rastplatz, erreichbar nur über ein Pendel | fertig |
+| El Capitan | The Nose | Dolt Tower | 1620* | Band. Flacher Kopf eines Pfeilers | Guter Lagerplatz für mehrere Leute | fertig |
+| El Capitan | The Nose | El Cap Tower | 1745* | Band. Großer Absatz auf einem abstehenden Pfeiler | Bester Lagerplatz der Route | fertig |
+| El Capitan | The Nose | Texas Flake | 1765* | Kamin. Abstehende Schuppe, hinter der man hochstemmt | Kaum zu sichern, ein Sturz geht weit | fertig |
+| El Capitan | The Nose | Boot Flake | 1805* | Riss. Stiefelförmige Schuppe mitten in glatter Wand | Von ihrer Oberkante geht es nur mit dem King Swing weiter | fertig |
+| El Capitan | The Nose | King Swing | 1800* | Pendel. Größtes Pendel der Route, rund 30 m zur Seite | Danach ist der Rückzug schwer | fertig |
+| El Capitan | The Nose | Camp IV | 1895* | Band. Kleine schräge Bänder unter dem Great Roof | Letzter Platz vor dem Dach, eng | fertig |
+| El Capitan | The Nose | Great Roof | 1945* | Dach. Riesiges Dach, darunter ein dünner Riss | Schwerste Stelle neben Changing Corners, erst 1993 frei | fertig |
+| El Capitan | The Nose | Camp V | 2005* | Band. Bänder in der oberen Verschneidung | Lagerplatz | fertig |
+| El Capitan | The Nose | Camp VI | 2065* | Band. Dreieckiges Band in der Verschneidung | Letzter Lagerplatz vor dem Ausstieg | fertig |
+| El Capitan | The Nose | Changing Corners | 2095* | Verschneidung. Glatte Verschneidung, man wechselt um die Kante | Schwerste freie Stelle | fertig |
+| El Capitan | Salathé | Mammoth Terraces | 1650* | Band. Große Terrassen im unteren Drittel | Lagerplatz, Abseilpiste zum Boden | fertig |
+| El Capitan | Salathé | Heart Ledges | 1625* | Band. Bänder unter dem herzförmigen Ausbruch | Lagerplatz, von hier Rückzug über Fixseile | fertig |
+| El Capitan | Salathé | Hollow Flake | 1745* | Riss. Breiter Riss hinter einer hohlen Schuppe | Fast nicht zu sichern, vorher ein Pendel | fertig |
+| El Capitan | Salathé | The Ear | 1865* | Kamin. Überhängender Kamin hinter einer ohrförmigen Schuppe | Gefürchtete Länge ohne gute Sicherung | fertig |
+| El Capitan | Salathé | The Alcove | 1905* | Band. Nische hinter dem El Cap Spire | Geschützter Lagerplatz | fertig |
+| El Capitan | Salathé | El Cap Spire | 1940* | Band. Freistehender Turm mit flachem Gipfel | Berühmtester Biwakplatz der Wand | fertig |
+| El Capitan | Salathé | The Block | 2040* | Band. Abschüssiger Block | Schlechter Lagerplatz, aber der letzte vor dem Dach | fertig |
+| El Capitan | Salathé | Salathé Headwall | 2130* | Riss. Leicht überhängende, glatte Wand mit einem einzigen Riss | Ausgesetzteste Länge, Rückzug kaum möglich | fertig |
+| El Capitan | Salathé | Long Ledge | 2160* | Band. Schmales langes Band über der Headwall | Letzter Lagerplatz | fertig |
+| El Capitan | Freerider | Freeblast-Platten | 1450* | Platte. Glatte Platten ohne Griffe im unteren Teil | Schlüssel für jeden ohne Seil | fertig |
+| El Capitan | Freerider | Monster Offwidth | 1860* | Riss. Sehr breiter Riss, rund 60 m | Kraftraubendste Länge | fertig |
+| El Capitan | Freerider | Boulder Problem | 1975* | Platte. Wenige Züge an winzigen Griffen | Schwerste Stelle, daneben als Umgehung die Teflon Corner | fertig |
+| El Capitan | Freerider | Enduro Corner | 2070* | Verschneidung. Lange, anstrengende Verschneidung | Kostet Kraft kurz vor dem Ende | fertig |
+| El Capitan | Freerider | Round Table Ledge | 2100* | Band. Band unter dem Ausstieg | Rastplatz | fertig |
+| El Capitan | Dawn Wall | Dyno | 1730* | Platte. Sprung von rund 2,5 m zur Seite | Eine der schwersten Stellen, zu umgehen über eine lange Schleife | fertig |
+| El Capitan | Dawn Wall | Quergänge der Längen 14 und 15 | 1700* | Quergang. Zwei Quergänge an rasierklingendünnen Leisten | Schwerste Längen der Wand | fertig |
+| El Capitan | Dawn Wall | Wino Tower | 1960* | Band. Pfeilerkopf nach dem schweren Teil | Ab hier wird es leichter | fertig |
+| El Capitan | North America Wall | Big Sur Ledge | 1750* | Band. Band in der steilen Ostseite | Lagerplatz zwischen zwei Pendeln | fertig |
+| El Capitan | North America Wall | Black Cave | 1930* | Dach. Schwarze Höhle unter großen Dächern | Ausgesetztes Dach, kein Rückzug | fertig |
+| El Capitan | North America Wall | Cyclops Eye | 2000* | Band. Rundes Loch in der Wand | Lagerplatz, darüber brüchiger Fels | fertig |
+| El Capitan | North America Wall | The Igloo | 2060* | Band. Höhle nahe dem Ausstieg | Letzter Lagerplatz | fertig |
+| El Capitan | The Shield | Shield Roof | 1930* | Dach. Dach unter der glatten Schildwand | Danach ist ein Rückzug kaum noch möglich | fertig |
+| El Capitan | The Shield | Triple Cracks | 2030* | Riss. Drei haarfeine parallele Risse | Nur mit feinsten Haken, sehr ausgesetzt | fertig |
+| El Capitan | The Shield | Chickenhead Ledge | 2090* | Band. Band nach der Schildwand | Erster richtiger Platz nach zwei hängenden Nächten | fertig |
+| El Capitan | Zodiac | Zodiac Nipple | 1760* | Dach. Runder Überhang mit Riss | Schlüsselstelle in der weißen Wand | fertig |
+| El Capitan | Zodiac | Peanut Ledge | 1900* | Band. Kleines Band im oberen Teil | Einziger Platz zum Sitzen | fertig |
+| El Capitan | Lurking Fear | Thanksgiving Ledge | 2085* | Band. Sehr langes Band quer durch den oberen Westteil | Lagerplatz, Ausweg nach Westen, verbindet viele Routen | fertig |
+| El Capitan | Pacific Ocean Wall | Island in the Sky | 1950* | Band. Kleiner Absatz in überhängender Wand | Einziger Rastplatz weit und breit | fertig |
+| Half Dome | Regular Northwest Face | Robbins Traverse | 2343* | Quergang. Quergang nach rechts mit Bohrhaken und Pendel | Verbindet den unteren Riss mit den Kaminen, danach Rückzug schwer | fertig |
+| Half Dome | Regular Northwest Face | Big Sandy Ledge | 2536* | Band. Großes sandiges Band nach 17 Seillängen | Üblicher Lagerplatz | fertig |
+| Half Dome | Regular Northwest Face | Zig-Zags | 2580* | Riss. Drei Seillängen im Zickzack nach links oben | Schwerste Stelle | fertig |
+| Half Dome | Regular Northwest Face | Thank God Ledge | 2622* | Band. Rund 12 m langes Band, am Anfang breit wie ein Gehweg, am Ende 30 cm | Führt unter dem Überhang des Gipfels hinaus. Man geht, kriecht oder hangelt, unter sich die ganze Wand | fertig |
+| Half Dome | Regular Northwest Face | The Visor | 2655* | Dach. Überhang direkt unter dem Gipfel | Versperrt den geraden Weg, deshalb das Band | fertig |
+| Half Dome | Weg mit den Stahlseilen | Stahlseile | 2620 | Platte. Zwei Stahlseile über 45 Grad steile Platten | Einziger Weg für Wanderer, bei Nässe und Gewitter gefährlich | fertig |
+| Half Dome | Snake Dike | Snake Dike | 2400* | Platte. Heller Quarzgang, der wie eine Leiter hinaufzieht | Leicht, aber mit sehr weiten Abständen der Haken | fertig |
+| Lost Arrow Spire | Lost Arrow Tip | Salathé Ledge | 2080* | Band. Band an der freistehenden Nadel | Standplatz über 400 m Luft | fertig |
+| Lost Arrow Spire | Seilquergang | Seilbrücke | 2101* | Quergang. Waagrechtes Seil von der Spitze zum Rand | Üblicher Rückweg | fertig |
+| Washington Column | South Face | Dinner Ledge | 1480* | Band. Großes Band nach drei Seillängen | Lagerplatz vieler erster Bigwalls | fertig |
+| Washington Column | Astroman | Enduro Corner | 1560* | Verschneidung. 40 m gleichmäßiger Fingerriss | Schlüssellänge | fertig |
+| Washington Column | Astroman | Harding Slot | 1600* | Kamin. Enger Schlitz, in den man sich hineinzwängt | Wer zu breit ist, kommt nicht durch | fertig |
+| Sentinel Rock | Steck-Salathé | The Narrows | 1960* | Kamin. Enger Kamin, unten frei über dem Abgrund | Berühmteste Länge, größere Leute bleiben stecken | fertig |
+| Leaning Tower | West Face | Ahwahnee Ledge | 1620* | Band. Breites Band in der überhängenden Wand | Lagerplatz | fertig |
+| Mount Watkins | South Face | Sheraton Watkins | 2150* | Band. Band in der oberen Wand | Lagerplatz, 1964 Kampf mit dem Durst | fertig |
 | K2 | Abruzzi-Sporn | House-Kamin | 6600 | Kamin. 30 m hoher Kamin in rotem Fels | Felsstufe zwischen Lager 1 und 2, heute voller Seile | fertig |
 | K2 | Abruzzi-Sporn | Black Pyramid | 7200 | Grat. Pyramide aus dunklem, gemischtem Fels | Schwierigster Teil des Sporns, rund 350 m | fertig |
 | K2 | Abruzzi-Sporn | Schulter | 7850 | Lagerplatz. Flacher Schneerücken | Letztes Lager, bei Sturm eine Falle (1986, 1995) | fertig |

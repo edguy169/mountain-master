@@ -557,11 +557,13 @@ def zusammen(nr,nur=None):
     rf=[];drin=dom==1
     for sl_a,sl_b in (((slice(None),slice(None,-1)),(slice(None),slice(1,None))),((slice(None),slice(1,None)),(slice(None),slice(None,-1))),((slice(None,-1),slice(None)),(slice(1,None),slice(None))),((slice(1,None),slice(None)),(slice(None,-1),slice(None)))):
         s_=drin[sl_a]&~drin[sl_b]&(G[sl_a]>=0);ii,jj=np.nonzero(s_);oi=ii+(sl_b[0].start or 0)-(sl_a[0].start or 0);oj=jj+(sl_b[1].start or 0)-(sl_a[1].start or 0);rf.append(np.stack([G[sl_a][s_],oi+(sl_a[0].start or 0),oj+(sl_a[1].start or 0)],1))
-    rf=np.concatenate(rf);import nachbar;NB=[nachbar.lesen(sn,list(aff),(ny,nx),K['epsg'],('gebiet','feld')) for sn in nb]      # fertige Nachbarn: das Feld genau auf der anderen Seite der Grenze
+    for ii,jj,di,dj in ((np.zeros(nx,int),np.arange(nx),-1,0),(np.full(nx,ny-1),np.arange(nx),1,0),(np.arange(ny),np.zeros(ny,int),0,-1),(np.arange(ny),np.full(ny,nx-1),0,1)):      # ein volles Rechteck reicht bis an die Kante des Rasters
+        s_=drin[ii,jj]&(G[ii,jj]>=0);rf.append(np.stack([G[ii,jj][s_],ii[s_]+di,jj[s_]+dj],1))
+    aff1=list(aff);aff1[2]-=res;aff1[5]+=res;rf=np.concatenate(rf);import nachbar;NB=[nachbar.lesen(sn,aff1,(ny+2,nx+2),K['epsg'],('gebiet','feld')) for sn in nb]      # fertige Nachbarn: das Feld genau auf der anderen Seite der Grenze
     nf_=np.full(len(rf),0xFFFFFFFF,np.uint32);wn=np.zeros(len(rf),np.int64)
     for k,N in enumerate(NB):
         if N is None:continue
-        f_=N['feld'][rf[:,1],rf[:,2]];s_=(f_!=0xFFFFFFFF)&N['gebiet'][rf[:,1],rf[:,2]];nf_[s_]=f_[s_];wn[s_]=k+1
+        f_=N['feld'][rf[:,1]+1,rf[:,2]+1];s_=(f_!=0xFFFFFFFF)&N['gebiet'][rf[:,1]+1,rf[:,2]+1];nf_[s_]=f_[s_];wn[s_]=k+1
     paare=[(int(rf[i,0]),int(wn[i]),int(nf_[i])) for i in np.flatnonzero(wn)]
     o_=np.lexsort((wn==0,rf[:,0]));rf=rf[o_];nf_=nf_[o_];wn=wn[o_];_,ix=np.unique(rf[:,0],return_index=True);rf=rf[ix];nf_=nf_[ix];wn=wn[ix];la,lo=welt(rf[:,2]*res,rf[:,1]*res);wer=wn.copy()
     hz_={}      # von mehreren Feldern gegenueber zaehlt das mit der laengsten gemeinsamen Grenze

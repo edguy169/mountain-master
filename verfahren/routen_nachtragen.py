@@ -134,7 +134,7 @@ class Karte:
         return w[::-1]
     def hand(s,ziel):      # Nummer des von Hand gesetzten Netzes, durch das die Routen dieses Ziels laufen
         for w in s.kfg.get('waende',[]):
-            if w.get('recherche')==ziel:return s.kurz.index(w['kurz'])
+            if w.get('recherche')==ziel:return next(i for i,k in enumerate(s.kurz) if k==w['kurz'] or k[:1]=='e' and k[3:]==w['kurz'])      # das gemeinsame Programm setzt die Einheit davor (e01elcap)
         return None
     def verlauf(s,D,r,versatz=0.):
         """Punkte der Linie: je Punkt Ort, Abschnitt und Netzpunkt (Netz, Zeile, Säule) oder Feld im Gelände"""
@@ -511,7 +511,7 @@ class Karte:
                 else:ab.append(dict(b,felder_von=v,felder_bis=z))
                 js.append(x)
         wn=r.get('_wpn') or r['wegpunkte'];e.update(wand=s.kurz[wi] if wi is not None else None,laenge_m=int(sum(math.dist(a,b) for a,b in zip(lin,lin[1:]))),hoehenmeter=int(lin[-1][2]-lin[0][2]),felder=[int(f) for f in k],wegpunkte=[dict(name=p['name'],x=round(x,1),y=round(y,1),z=p['z'],lat=p['lat'],lon=p['lon'],genau=p.get('genau')) for p,(x,y) in zip(wn,r['_wp'])],abschnitte=ab,linie=lin,linie_wand=lw,_js=js)
-        pl=[dict(glied=i,name=x.get('name'),seitlich_m=x['seitlich_m'],tiefer_m=x['tiefer_m']) for i,q_ in enumerate(zip(e['felder'],e['felder'][1:])) for x in [s._pendel.get(q_)] if x]
+        pl=[dict(glied=i,name=x.get('name'),seitlich_m=x['seitlich_m'],tiefer_m=x['tiefer_m']) for i,q_ in enumerate(zip(e['felder'],e['felder'][1:])) for x in [s._pendel.get(q_)] if x and not (q_[1] in s.nb(q_[0]) and s.F['z'][q_[1]]>=s.F['z'][q_[0]])]      # liegt das Ziel auf der Karte nicht tiefer, aber gleich daneben, klettert man hinüber
         if pl:e['pendel']=pl
         if len(pl)<len(r.get('pendel') or []):print('  HINWEIS %s: %d von %d Pendeln haben in der Karte keinen Platz (Stand und Ziel liegen im selben Feld)'%(r['name'],len(r['pendel'])-len(pl),len(r['pendel'])))
         if r.get('_korr'):e['offen']+=' %d von %d Wegpunkten lagen nicht auf ihrer Höhe und sind an die nächste Stelle mit dieser Höhe verschoben.'%(r['_korr'],len(r['wegpunkte']))

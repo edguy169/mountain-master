@@ -117,6 +117,7 @@ def setze(S,s,r,f,felder,melde):
     F=S.F;q=s['setze'];alle=felder or [f]
     if s['art'] in BAU and f not in BELEGT and F['art'][f]==2 and (F['eis'][f]==0 or s['art']=='Rinne') and F['baustein'][f]!=BAU[s['art']] and (F['fels'][f]>0)==(s['art']!='Rinne' or F['fels'][f]>0) and F['gletscher'][f]==0:
         if s['art']!='Dach' or F['wand'][f]>0:
+            if s['art'] in ('Riss','Verschneidung') and F['haken'][f]>=3:F['haken'][f]=2      # wo ein Riss ist, hält auch ein Haken
             F['baustein'][f]=BAU[s['art']];BELEGT.add(f);melde.append('%s: Feld %d ist jetzt %s'%(s['name'],f,s['art']))
             if s['art']=='Dach':F['steil'][f]=max(F['steil'][f],95);F['steil_schwer'][f]=max(F['steil_schwer'][f],95)
     for k in ('fels','eis','haken'):
@@ -143,6 +144,8 @@ def lauf(o,projekt=KP,probe=False):
     if m.any():melde.append('Lagerplatz mit unmöglichem Wert auf %d Feldern, jetzt enger Platz'%int(m.sum()));F['lager'][m]=2
     for x in S.orte:
         if isinstance(x.get('lager'),(int,float)) and x['lager']>3:x['lager']=2
+    if S.kfg.get('risse'):      # von Hand festgelegte Risse der Konfig (risse.py), das gemeinsame Programm setzt sie nicht selbst
+        import risse;[melde.append('Riss der Konfig: Feld %d, Haken %d statt %d'%(f,e['risse'],a)) for e,f,a in risse.setzen(F,S.kfg['risse'],S.lokal) if a!=e['risse']]
     b,z=baender(S);F['band']=b;Z=SL.karten();da=[];fehlt=[]
     namen={k:D['name'] for k,D in Z.items()};ziele={r['ziel'] for r in S.routen}
     for s in SL.lesen():
@@ -167,11 +170,18 @@ def lauf(o,projekt=KP,probe=False):
             if g is None:
                 w_=[x for x in r['felder'] if F['wand'][x]>0 and x not in S.fest];f=min(w_,key=lambda x:abs(F['zmax'][x]-s['z'])) if w_ else f      # die Oberkante eines Felds, die der Höhe am nächsten liegt
                 g=schneide(S,r,f,s)
+            if g is not None and g in r['felder']:      # das Band gehört zu dem Abschnitt, der seinen Namen trägt
+                i=r['felder'].index(g)
+                for a_,b_ in zip(r['abschnitte'],r['abschnitte'][1:]):
+                    if a_['felder_bis']==i and a_['felder_von']<i and b_['felder_von']==i+1 and re.search(s['such'],b_['name'],re.I) and not re.search(s['such'],a_['name'],re.I):a_['felder_bis']-=1;b_['felder_von']-=1
             if g is not None:f=g;melde.append('%s: eigenes Feld %d'%(s['name'],g));wie='eigenes Feld'
         if s['art']=='Eisabbruch' and wie!='Eisabbruch der Konfig':      # die Eiskante selbst: das steilste Eis nahe dem Ort, sonst bleibt das Feld der Route
             c=alt['feld'] if alt else f;m=np.flatnonzero((np.hypot(F['x']-F['x'][c],F['y']-F['y'][c])<250)&(np.abs(F['z']-s['z'])<130)&((F['gletscher']>0)|(F['boden']==5)|(F['boden']==4))&(F['steil']>=48)&(F['eis']>0)&(F['fels']==0))
             if len(m):f=int(m[np.argmax(F['steil'][m].astype(float)-np.hypot(F['x'][m]-F['x'][c],F['y'][m]-F['y'][c])/20)])
-        if alt and alt['feld']!=f and (s['art']=='Eisabbruch' or abs(F['z'][alt['feld']]-s['z'])>40 or alt['feld'] not in r['felder']):alt.update(feld=int(f),x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),hoehe_modell=round(float(F['z'][f])))      # der Ort lag neben der Route
+        if alt and alt['feld']!=f and (s['art']=='Eisabbruch' or abs(F['z'][alt['feld']]-s['z'])>40):
+            a_=alt['feld']
+            if F['lager'][a_]>=2 and not any(x is not alt and x['feld']==a_ for x in S.orte):F['lager'][f]=max(F['lager'][f],F['lager'][a_]);F['h_lager'][f]=1;F['lager'][a_]=1      # der Lagerplatz zieht mit um
+            alt.update(feld=int(f),x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),hoehe_modell=round(float(F['z'][f])))      # der Ort lag neben der Route
         elif alt and wie!='eigenes Feld':f=alt['feld']
         setze(S,s,r,f,felder,melde)
         if s['art']=='Band' or 'band' in e:F['band'][f]=max(F['band'][f],2 if (F['art'][f]<=1) else 1)
