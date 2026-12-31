@@ -7,7 +7,7 @@ namespace Red5;
 /// <summary>Nach jedem Schritt und jedem Tag: Tote führen nicht, stehen an keinem Seil, haben keine Rolle. Wer lebt, ist an einem Ort, der zu seinem Lager passt.</summary>
 public static class Wechsel
 {
-    static void Toete(MountainMaster.Kern.Koerper k, List<MountainMaster.Kern.Koerpermeldung> m)
+    internal static void Toete(MountainMaster.Kern.Koerper k, List<MountainMaster.Kern.Koerpermeldung> m)
     {
         var st = typeof(MountainMaster.Kern.Koerperregeln).GetMethod("Stirbt", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
         var art = st.GetParameters()[1].ParameterType; st.Invoke(null, new object[] { k, Enum.GetValues(art).GetValue(1), m });

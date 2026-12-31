@@ -12,6 +12,16 @@ switch (arg.Count > 0 ? arg[0] : "")
     case "wechsel": Red5.Wechsel.Lauf(ab, zahl); break;
     case "kombi": Red5.Kombi.Lauf(ab, zahl); break;
     case "stil": Red5.StilProbe.Lauf(ab, zahl); break;
+    case "umbau": Red5.Umbau.Lauf(ab, zahl); break;
+    case "abbrechen": Red5.Abbrechen.Lauf(ab, zahl); break;
+    case "wand": Red5.WandProbe.Lauf(ab, zahl); break;
+    case "einzel": Red5.Einzel.Lauf(ab, zahl); break;
+    case "tod": Red5.Tod.Lauf(ab, zahl); break;
+    case "steine": Red5.Steine.Lauf(ab, zahl); break;
+    case "vermisst": Red5.Vermisst.Lauf(ab, zahl); break;
+    case "krise": Red5.Krise.Lauf(ab, zahl); break;
+    case "abbruch": Red5.Abbruch.Lauf(ab, zahl); break;
+    case "klickwechsel": Red5.Klickwechsel.Lauf(ab, zahl, args.Contains("--leer")); break;
     case "abent": Red5.Abent.Lauf(ab, zahl); break;
     case "erbe": Red5.Erbe.Lauf(ab, zahl); break;
     case "wieder": Red5.Wieder.Lauf(ab, zahl, arg.Contains("--allein")); break;
