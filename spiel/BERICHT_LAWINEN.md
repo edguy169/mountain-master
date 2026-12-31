@@ -2,7 +2,7 @@
 
 Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeige (L7) wartet, bis S4e mit Teil B fertig ist, und steht als „Bitte S4e“ in `STAND.md` und `BRUECKE.md`. Geeicht wurde nichts.
 
-@@OBEN@@
+**An keinem Berg ändern sich die Toten um mehr als die Hälfte.** Am Everest sah es mit 400 Expeditionen kurz so aus (0,63 zu 0,95 von 100). Dort sterben oft mehrere auf einmal, deshalb habe ich mit 1.600 nachgemessen, dann sind es 0,74 zu 0,81. Am meisten ändert sich der Mont Blanc (plus 22 %, 0,13 zu 0,16) und die Annapurna (plus 22 %).
 
 ## Was jetzt anders ist
 
@@ -15,13 +15,24 @@ Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeig
 | L5 Nur wer darin steht | Eine Lawine trifft nicht mehr alle auf einmal. Es zählt, wer wo steht, ob sie am Seil gehen und mit wie viel Abstand. Die Teams gehen bei wenig Gefahr zusammen, bei mittlerer mit Abstand, bei großer einzeln |
 | L6 Erdbeben am Berg | Alle am Berg spüren es in derselben Minute. Hänge gehen ab, Eis bricht, Steine fallen, wer ohne Seil im Fels ist, kann stürzen. Danach wird der Spieler gefragt, die anderen Teams entscheiden nach ihrer Art. Zwei von drei gehen heim |
 
-Dazu die Anfragen vom World Mode: Er erfährt jede Lawine mit allem, was für Schuld und Geschichten nötig ist, er weiß, wer nach einem Beben heimfährt, und in den zehn Tagen nach einem starken Beben kommt nur in einem von vier Fällen gleich ein Hubschrauber.
+Dazu die Anfragen vom World Mode (80, 88, 89): Er erfährt jede Lawine mit allem, was für Schuld und Geschichten nötig ist, er weiß, wer nach einem Beben heimfährt, und in den zehn Tagen nach einem starken Beben kommt nur in einem von vier Fällen gleich ein Hubschrauber.
+
+Anfrage 93 ist auch erledigt: Eine ferne Tour kam nach dem Laden manchmal anders heraus. Schuld waren Bohrhaken, die jemand für sein Bett in der Wand gesetzt hatte. Sie bleiben für alle danach stecken, standen aber nicht im Spielstand. Jetzt stehen sie dort.
 
 ## Vorher und nachher
 
-Dieselben Karten für beide Messungen. Je 400 Expeditionen (Everest bis Annapurna) oder 3.000 Touren.
+Dieselben Karten für beide Messungen. Everest 1.600 Expeditionen, K2, Broad Peak und Annapurna je 400, Eiger-Nordwand 3.000 und Mont Blanc 20.000 Touren.
 
-@@TABELLE@@
+| Berg | Leute oben vorher | nachher | Tote von 100 vorher | nachher | davon durch Lawinen vorher | nachher | Wartetage wegen Wetter vorher | nachher |
+|---|---|---|---|---|---|---|---|---|
+| Everest Süd | 22 % | 22 % | 0,74 | 0,81 | rund 1 % | rund 1 % | 26 | 26 |
+| K2 Abruzzi | 41 % | 40 % | 4,5 | 4,1 | unter 3 % | 4 % | 16 | 17 |
+| Broad Peak | 40 % | 42 % | 3,6 | 3,3 | 3 % | 5 % | 18 | 18 |
+| Annapurna Nord | 68 % | 64 % | 6,9 | 8,3 | 54 % | 58 % | 16 | 15 |
+| Eiger-Nordwand, Können 7 | 66 % | 67 % | 3,7 | 3,6 | keine | keine | | |
+| Mont Blanc | 55 % | 53 % | 0,13 | 0,16 | 3 % | 4 % | | |
+
+Bei K2, Broad Peak und Eiger liegt der Unterschied im Zufall.
 
 Wie viel Schnee in den Hängen liegt, als Anteil aller Tage in Prozent (mäßig, groß, sehr groß, der Rest ist ruhig), und wie oft oben gutes Wetter ist:
 
@@ -35,6 +46,14 @@ Wie viel Schnee in den Hängen liegt, als Anteil aller Tage in Prozent (mäßig,
 | Mont Blanc | 22,6 / 1,0 / 0,1 | 15,3 / 1,8 / 0,8 | 41 | 48 |
 
 Mehr gute Tage gibt es überall. Die Stufen groß und sehr groß sind häufiger, mäßig ist an Annapurna, Eiger und Mont Blanc seltener, weil es dort nicht mehr jeden zweiten Tag schneit.
+
+So viele Lawinen kommen je 100 Tage von selbst über die Hänge auf der Route (ruhig, mäßig, groß, sehr groß zusammengezählt, ohne die kleinen):
+
+| | Everest | K2 | Broad Peak | Annapurna | Eiger-Nordwand | Mont Blanc |
+|---|---|---|---|---|---|---|
+| Vorher | 0,05 | 0,04 | 0,04 | 0,13 | 0,01 | 0,06 |
+| Nachher | 0,05 | 0,06 | 0,04 | 0,22 | 0,01 | 0,15 |
+
 
 **In dieser Messung kommen keine Erdbeben vor.** Sie rechnet ferne Expeditionen, und deren Beben meldet der World Mode (Teil 2). Was ein Beben am Berg anrichtet, steht unten bei den Vergleichsfällen.
 

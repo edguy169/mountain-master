@@ -35,6 +35,14 @@ public static class KurzeRoutenAndererTests
             Ist.Wahr(fertig, $"in {versuche} Versuchen kommt einmal jemand oben und wieder unten an");
         }
     }
+    /// <summary>Bohrhaken, die jemand für sein Bett in der Wand gesetzt hat, helfen allen danach, auch nach dem Laden (Anfrage 93).</summary>
+    [Pruefung]
+    public static void Bohrhaken_am_Bett_bleiben_nach_dem_Laden()
+    {
+        static HashSet<int> Stecken(Spielkern k) => (HashSet<int>)typeof(Kern.Entscheiden.Vorausschau).GetProperty("Staende", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.GetValue(k.Vorausschau)!;
+        using var k = TeamHilfe.Kern(); int f = k.Gelaende!.Route(TeamHilfe.Nordwand)!.Felder[20]; Stecken(k).Add(f); using var neu = KletterHilfe.Neu(1); neu.Uebernehme(JsonSerializer.Deserialize<Spielstand>(JsonSerializer.Serialize(k.Speicherstand()))!); Ist.Wahr(Stecken(neu).SetEquals(new[] { f }), "sie stecken noch");
+    }
+
     private static Spielkern Geladen(Spielkern k) { var stand = JsonSerializer.Serialize(k.Speicherstand()); var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Ist.Wahr(b.Gemeinschaft is { Teams.Count: 1 }, "das Team ist nach dem Laden noch da"); return b; }
 
     [Pruefung]
