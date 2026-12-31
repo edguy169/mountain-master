@@ -73,7 +73,7 @@ KARTEN-S 4 ist geprüft und angenommen. Frage 1: ja, beides macht G1. Frage 2: n
 3. **Baujahre jüngerer Hütten** (Merkliste 51). Nur klar jüngere: Der Name nennt ein späteres Jahr, oder die Lagerliste sagt „nicht 1963“. Das Jahr aus Lagerliste oder Name, sonst 1964 als „nach 1963“ mit Vermerk im Bericht. Alte Hütten bleiben, wie sie sind.
 4. `DIRETTISSIMA.md` neu, betroffene Prüfungen.
 
-# KARTEN-S 6, doppelte Orte (31.12.2026, freigegeben, Chat G1)
+# KARTEN-S 6, Namen der Lagerplätze und doppelte Orte (31.12.2026, freigegeben, Chat G1)
 
 KARTEN-S 5 ist geprüft und angenommen, die Norwegian Route bleibt wie vorgeschlagen keine Wand.
 
@@ -81,9 +81,33 @@ KARTEN-S 5 ist geprüft und angenommen, die Norwegian Route bleibt wie vorgeschl
 
 1. **Liste** aller mehrfachen Namen je Karte, auch wenn sie nur leicht verschieden geschrieben sind (Rampe und Ramp, mit und ohne Artikel). Je Eintrag: dasselbe, zwei verschiedene Orte mit gleichem Namen, oder ein Fehler.
 2. **Dasselbe:** ein Eintrag bleibt, am richtigen Feld auf der Linie der Route. Welche Höhe stimmt, sagen Recherche, `BERUEHMTE_STELLEN.md` und die Wegpunkte in `routen.json`. Widersprechen die sich, gilt, was im Gelände passt. Wegpunkte und Abschnitte angleichen.
-3. **Verschiedene Orte mit gleichem Namen** (Lager 4 zweier Routen, zwei Gipfel): beide bleiben, der Name wird eindeutig, etwa mit der Route.
+3. **Verschiedene Orte mit gleichem Namen:** beide bleiben, der Name wird eindeutig, bei Lagerplätzen nach Teil B, sonst mit der Route oder der Lage.
 4. **Fehler,** etwa ein Gipfel weit unter seiner Höhe (Breithorn 3175 m, Wetterhorn 3233 m, Gletscherhorn 3220 m): nachsehen, was es ist, und berichtigen.
 5. **Fast gleich hohe:** nur zusammenlegen, wenn es derselbe Ort ist. Hängt ein Lager am einen und die berühmte Stelle am anderen, müssen beide Eigenschaften am bleibenden Eintrag stehen.
 6. **Eine Prüfung,** die alle Karten durchgeht und einen Namen mit zwei Höhen auf einer Karte meldet, damit es bei neuen Karten nicht wiederkommt. Der Bau der Karte soll es gleich richtig machen.
 
 Kein Neubau, wo es ohne geht. Nummern der Orte dürfen sich für gespeicherte Spiele und Etappenblätter nicht verschieben, sonst Etappenblätter nachziehen und alte Spielstände prüfen. Lagerplätze dürfen nicht verloren gehen: vorher und nachher zählen.
+
+## Teil B, Namen der Lagerplätze (Entscheidung des Auftraggebers, 31.12.2026)
+
+**Nummern gehören zur Expedition, nicht auf die Karte.** Von 1.711 Lagerplätzen haben rund 700 eine Nummer oder ein Jahr im Namen, viele auch eine Nation. Das Spiel beginnt 1963, „Lager 1 der Russen 2000“ darf es dort nicht geben.
+
+Der Platz heißt nach dem, was dort ist. Die erste Stufe, die passt, gilt:
+
+| Stufe | Wann | Beispiel |
+|---|---|---|
+| 1 | Der Ort hat einen eigenen Namen | Südsattel, Todesbiwak |
+| 2 | Ein benannter Ort liegt daneben | Unter dem House-Kamin, Über dem Eisbruch |
+| 3 | Sonst Gelände und Route, Grat, Wand oder Gletscher | Terrasse am Südostgrat |
+
+- Keine Nummer, keine Nation, kein Jahr, keine Quelle, keine Höhe in Klammern. Wer wann dort war, kommt in ein eigenes Feld der Karte (`geschichte`) und wird nirgends gezeigt.
+- Heißen zwei auf einer Karte gleich, kommt die Höhe dazu, auf 50 m gerundet, und wenn das nicht reicht genau: „Terrasse am Südostgrat, 6.700 m“.
+- Basislager genauso: „Basislager am Savoia-Gletscher“ statt „Basislager der Russen 2012“. Hütten, Zeltplätze und Biwakschachteln behalten ihren richtigen Namen.
+- Der Name behauptet nur, was die Karte an der Stelle wirklich hat. Sagt der alte Name „Schneesattel“ und dort ist Fels, gilt das Gelände.
+- Namen, die es 1963 noch nicht gab, nicht für Stufe 1 und 2 verwenden, wenn die Karte das Jahr kennt.
+- **Zwei Sprachen.** Zu jedem Platz deutscher und englischer Name und dazu die Wendung hinter „Lager 2“, etwa „unter dem House-Kamin“ und „below House's Chimney“, „auf der Terrasse am Südostgrat“ und „on the terrace on the southeast ridge“.
+- Wo sich aus dem alten Namen etwas machen lässt, die Beschreibung daraus nehmen. Sonst baut ein Programm den Namen aus Gelände und Umgebung. Danach alle ansehen, nicht nur Stichproben.
+- `daten/namen_am_berg.json`, Etappenblätter, Prüfungen und Skripte, die alte Namen benutzen, mitziehen. Auch der Bau neuer Karten vergibt Namen so.
+- **Nicht hier:** Die Anzeige im Spiel („Lager 2, unter dem House-Kamin“, Nummer von der Expedition, von unten nach oben) macht danach ein Programmierchat, Merkliste 53.
+
+Die Prüfung aus Punkt 6 meldet auch Lagernamen mit Nummer, Jahr oder Nation.
