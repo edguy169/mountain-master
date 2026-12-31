@@ -131,7 +131,7 @@ def ausschnitt_vorbereiten(K,A,d,b,regel):
 def laden_karte(nr,was=('z','eis','bild','osm')):
     """Ein Stück aus daten/karten.json (P312): Grenze im Tal aus groben Höhen, dazu 2 km Streifen der Nachbarn. Ohne Stück zählt der Kasten der Konfig (grenzen).
     dom.npy: 1 eigenes Stück, 2 Streifen der Nachbarn (wird mitgerechnet, aber nicht gespeichert), 0 außerhalb."""
-    import daten as d,grenze,nachbar,quellen
+    import daten as d,grenze,nachbar,quellen,aus_karte
     from scipy import ndimage as ndi
     from rasterio.features import rasterize
     from rasterio.transform import from_origin
@@ -144,13 +144,14 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         if kasten:xa,ya,xb,yb=ausschnitt_vorbereiten(K,A,d,kasten,regel);ziel=from_origin(xa,yb,res,res);form=(int((yb-ya)//res),int((xb-xa)//res))
         else:
             if not os.path.exists(A+'grob.npy'):grob_laden(d,K,A,stueck_daten(K['stueck'])['grenzen'])
-            if not os.path.exists(A+'grenze.json'):grenze.stueck(nr)
+            if not os.path.exists(A+'grenze.json') and not aus_karte.grenze(K,A):grenze.stueck(nr)
             G=json.load(open(A+'grob.json'));stg=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];rr,cc=np.nonzero(ndi.distance_transform_edt(~stg)*rg<=2000)
             xa,xb,ya,yb=x0+cc.min()*rg-100,x0+cc.max()*rg+100,y1-rr.max()*rg-100,y1-rr.min()*rg+100;xa,yb=math.floor(xa/100)*100,math.ceil(yb/100)*100;form=(int((yb-ya)//res),int((xb-xa)//res))
             mj=os.path.join(MASSIVE,K['ordner'],'massiv.json')
             if os.path.exists(mj):      # Neubau: dasselbe Gitter wie der gespeicherte Stand, damit Felder und ihre Nummern an derselben Stelle bleiben
                 M0=json.load(open(mj))
                 if M0.get('raster',{}).get('res')==res:xa,yb=M0['ursprung'][0]-res/2,M0['ursprung'][1]+res/2;form=(M0['raster']['ny'],M0['raster']['nx'])
+            if aus_karte.gitter(K):xa,yb,form=aus_karte.gitter(K)      # aus der fertigen Karte neu gebaut (aus_karte.py)
             ziel=from_origin(xa,yb,res,res)
         B=ecken(K,ziel.c,ziel.f-form[0]*res,ziel.c+form[1]*res,ziel.f);json.dump(dict(ziel=list(ziel)[:6],form=list(form),B=B),open(A+'gitter.json','w'));print('Gitter',form,'Kasten',[round(v,4) for v in B],'km²',round(form[0]*form[1]*res*res/1e6),flush=True)
     G=json.load(open(A+'gitter.json'));B=G['B'];dom=None
@@ -162,10 +163,16 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
     if not os.path.exists(A+'dom.npy'):
         if kasten:m=int(400/res);dom=np.full(form,2,'u1');dom[m:-m,m:-m]=1
         else:
-            L=json.load(open(A+'grenze.json'))['linie'];xy=[T.transform(lo,la) for la,lo,_ in L];dom=rasterize([dict(type='Polygon',coordinates=[xy+[xy[0]]])],out_shape=form,transform=ziel,dtype='uint8');dom=nachbar.anschliessen(K,A,G,dom)
+            L=json.load(open(A+'grenze.json'))['linie'];xy=[T.transform(lo,la) for la,lo,_ in L];dom=aus_karte.gebiet(K,form)
+            if dom is None:dom=rasterize([dict(type='Polygon',coordinates=[xy+[xy[0]]])],out_shape=form,transform=ziel,dtype='uint8')
+            dom=nachbar.anschliessen(K,A,G,dom)
             k=6;kl=dom[::k,::k]>0;s=np.kron((ndi.distance_transform_edt(~kl)*res*k<=2000)&~kl,np.ones((k,k),bool))[:form[0],:form[1]];dom[:s.shape[0],:s.shape[1]][s&(dom[:s.shape[0],:s.shape[1]]==0)]=2
         np.save(A+'dom.npy',dom);print('Stück km²',round(float((dom==1).sum())*res*res/1e6,1),'mit Streifen',round(float((dom>0).sum())*res*res/1e6,1),flush=True)
     if os.path.exists(A+'dom.npy') and dom is None:dom=np.load(A+'dom.npy')
+    if 'z' in was and not os.path.exists(A+'z.npy') and not kasten:
+        z=aus_karte.hoehen(K,A,G)
+        if z is not None and any('profil' in t_ for t_ in K.get('tuerme') or []):import tuerme;tuerme.formen(nr,z)      # nur für turm.npz (Umriss und Eis der Türme), ihre Form steckt schon in den Höhen
+        if z is not None:np.save(A+'z.npy.teil.npy',z.astype('f4'));os.replace(A+'z.npy.teil.npy',A+'z.npy');print('Höhen',z.shape,round(float(z.min())),round(float(z.max())),flush=True)
     if 'z' in was and not os.path.exists(A+'z.npy'):
         z=quellen.hoehen(K,A,B,ziel,form,res,dom);n=int((np.isnan(z)&(dom>0)).sum()) if dom is not None else int(np.isnan(z).sum())
         if n:print('Höhen fehlen im Gebiet an',n,'Punkten, dort gilt Copernicus',flush=True)
@@ -192,7 +199,7 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
             import cv2
             L=np.array([[(x-ziel.c)/res-.5,(ziel.f-y)/res-.5] for x,y in (T.transform(lo,la) for la,lo in q['linie'])],np.int32).reshape(-1,1,2);m=np.zeros(form,'u1');cv2.polylines(m,[L],False,1,int(q['breite']/res));e=np.where(m>0,1,e).astype(e.dtype)
         np.save(A+'eis.npy',e);print('Gletscher km²',km(e),flush=True)
-        if K.get('tuerme'):import tuerme;tuerme.eis_setzen(nr)
+        if any('profil' in t_ for t_ in K.get('tuerme') or []):import tuerme;tuerme.eis_setzen(nr)      # Türme ohne profil (grobe Kegel, hoehen_putzen.nachformen) haben keine eigene Eismaske
     if 'osm' in was and not os.path.exists(A+'osm.json'):
         # der Kasten steht im Dateinamen, sonst bliebe nach geänderter Grenze die alte Landkarte
         geduldig(d);o=d.osm_alles(*B,teile=int(K.get('osm_teile',max(1,min(10,math.ceil(max(form)*res/12000))))),name='osm_%s%s_%s.json'%(K['_schluessel'],probe(),'_'.join('%.3f'%v for v in B)));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)

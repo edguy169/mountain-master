@@ -98,8 +98,12 @@ public sealed class Route
     internal static bool IstLeichtesterWeg(string? art, string? name, string? bemerkung) => art == "ROUTE" && (LeichtImNamen.IsMatch(name ?? "") || LeichtInDerBemerkung.IsMatch(bemerkung ?? ""));
 }
 
-/// <summary>Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json.</summary>
-public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon, int? Abriss = null)
+/// <summary>
+/// Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json. Eine berühmte Stelle (KARTEN-S) hat dazu <c>Stelle</c> (was sie ist, zum Beispiel Band, Rinne, Eisabbruch),
+/// <c>Folge</c> (was sie für die Route bedeutet), bei Bändern die Breite und bei Engstellen <c>Engpass</c>. Ihre Werte stehen wie immer am Feld.
+/// </summary>
+public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon, int? Abriss = null,
+    string? Stelle = null, string? Folge = null, double? BreiteM = null, bool Engpass = false)
 {
     /// <summary>Eine Biwakschachtel ohne Wirt, erkannt am Namen.</summary>
     public bool Schachtel => Name.Contains("biwak", StringComparison.OrdinalIgnoreCase) || Name.Contains("bivacco", StringComparison.OrdinalIgnoreCase) || Name.Contains("bivouac", StringComparison.OrdinalIgnoreCase);

@@ -333,6 +333,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt)",
+     "lat": 35.87994,
+     "lon": 76.51361,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel K2",
      "lat": 35.8825,
      "lon": 76.51333,
@@ -522,8 +529,24 @@
      "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
     },
     {
-     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Gipfel K2, Querung links über schneebedeckten Fels unter dem Eisbalkon, dann lange steile Schneehänge",
+     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt), Quergang nach links über schneebedeckten Fels, direkt unter dem Eis",
      "von_z": 8350,
+     "bis_z": 8400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+    },
+    {
+     "name": "Von Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt) bis Gipfel K2, lange steile Schneehänge",
+     "von_z": 8400,
      "bis_z": 8611,
      "baustein": "Firnhang",
      "fels": 0,
@@ -616,6 +639,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt)",
+     "lat": 35.87994,
+     "lon": 76.51361,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel K2",
      "lat": 35.8825,
      "lon": 76.51333,
@@ -705,8 +735,24 @@
      "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201994_1.pdf"
     },
     {
-     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Gipfel K2, Querung unter dem Eisbalkon, dann lange Schneehänge",
+     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt), Quergang nach links über schneebedeckten Fels, direkt unter dem Eis",
      "von_z": 8350,
+     "bis_z": 8400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201994_1.pdf"
+    },
+    {
+     "name": "Von Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt) bis Gipfel K2, lange steile Schneehänge",
+     "von_z": 8400,
      "bis_z": 8611,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1616,6 +1662,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt)",
+     "lat": 35.87994,
+     "lon": 76.51361,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel K2",
      "lat": 35.8825,
      "lon": 76.51333,
@@ -1753,8 +1806,24 @@
      "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201978.pdf"
     },
     {
-     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Gipfel K2, Querung links unter dem Eisbalkon, dann lange Schneehänge",
+     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt), Quergang nach links über schneebedeckten Fels, direkt unter dem Eis",
      "von_z": 8350,
+     "bis_z": 8400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201978.pdf"
+    },
+    {
+     "name": "Von Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt) bis Gipfel K2, lange steile Schneehänge",
+     "von_z": 8400,
      "bis_z": 8611,
      "baustein": "Firnhang",
      "fels": 0,
@@ -3843,6 +3912,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt)",
+     "lat": 35.87994,
+     "lon": 76.51361,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel K2",
      "lat": 35.8825,
      "lon": 76.51333,
@@ -4028,8 +4104,24 @@
      "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
     },
     {
-     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Gipfel K2, Querung links über schneebedeckten Fels unter dem Eisbalkon, dann lange steile Schneehänge",
+     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt), Quergang nach links über schneebedeckten Fels, direkt unter dem Eis",
      "von_z": 8350,
+     "bis_z": 8400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+    },
+    {
+     "name": "Von Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt) bis Gipfel K2, lange steile Schneehänge",
+     "von_z": 8400,
      "bis_z": 8611,
      "baustein": "Firnhang",
      "fels": 0,
@@ -4162,6 +4254,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt)",
+     "lat": 35.87994,
+     "lon": 76.51361,
+     "z": 8400,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel K2",
      "lat": 35.8825,
      "lon": 76.51333,
@@ -4347,8 +4446,24 @@
      "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
     },
     {
-     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Gipfel K2, Querung links über schneebedeckten Fels unter dem Eisbalkon, dann lange steile Schneehänge",
+     "name": "Von Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt) bis Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt), Quergang nach links über schneebedeckten Fels, direkt unter dem Eis",
      "von_z": 8350,
+     "bis_z": 8400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+    },
+    {
+     "name": "Von Ende des Quergangs unter dem Eisbalkon (8400 m, geschätzt) bis Gipfel K2, lange steile Schneehänge",
+     "von_z": 8400,
      "bis_z": 8611,
      "baustein": "Firnhang",
      "fels": 0,

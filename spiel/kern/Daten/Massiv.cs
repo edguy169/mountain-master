@@ -68,6 +68,11 @@ public sealed partial class Massiv : IDisposable
     public short[] I2(string name) => Hole<short>(name, "i2");
     public uint[] U4(string name) => Hole<uint>(name, "u4");
     public bool HatSpalte(string name) => _spalten.ContainsKey(name);
+    /// <summary>
+    /// Kann man auf dem Feld in der Wand stehen und entlanglaufen (KARTEN-S)? 0 nein, 1 über das Feld läuft ein schmales Band, sonst ist es Kletterei, 2 das ganze Feld ist ein Band.
+    /// Etwas anderes als Griffe. Karten von vor dem 31.12.2026 haben die Angabe nicht, dort ist überall 0.
+    /// </summary>
+    public byte[] Band() => HatSpalte("band") ? U1("band") : new byte[N];
 
     private T[] Hole<T>(string name, string typ) where T : unmanaged
     {
@@ -226,7 +231,8 @@ public sealed partial class Massiv : IDisposable
         if (o.ValueKind != JsonValueKind.Array) b.Fehler(kurz + "/orte.json", "massiv.keine_liste");
         else
             Orte = o.EnumerateArray().Select((e, i) => new Bergort(i, Text(e, "art") ?? "ort", Text(e, "name") ?? "", Komma(e, "x") ?? 0, Komma(e, "y") ?? 0, Komma(e, "z") ?? 0,
-                Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"))).ToArray();
+                Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"),
+                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false)).ToArray();
         return true;
     }
 

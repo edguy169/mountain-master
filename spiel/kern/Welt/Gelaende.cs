@@ -69,6 +69,8 @@ public sealed class Gelaende
     public byte[] AnteilEis { get; }
     public byte[] Lager { get; }
     public byte[] Grat { get; }
+    /// <summary>Begehbares Band in der Wand: 0 keins, 1 ein schmales Band läuft über das Feld, 2 das ganze Feld ist ein Band. Siehe <see cref="Massiv.Band"/>.</summary>
+    public byte[] Band { get; }
     public uint[] LawinenHang { get; }
     public ushort[][] Lawinen { get; }
     public byte[] LawinenRichtung { get; }
@@ -130,7 +132,7 @@ public sealed class Gelaende
         Steil = m.U1("steil"); SteilLeicht = m.U1("steil_leicht"); SteilSchwer = m.U1("steil_schwer"); Richtung = m.U1("richtung");
         Art = m.U1("art"); Baustein = m.U1("baustein"); Boden = m.U1("boden"); Gletscher = m.U1("gletscher"); Gestein = m.U1("gestein");
         Griffe = m.U1("griffe"); Fest = m.U1("fest"); Fels = m.U1("fels"); Eis = m.U1("eis"); Haken = Hoechstens4(m.U1("haken")); AnteilEis = m.U1("anteil_eis");
-        Lager = m.U1("lager"); Grat = m.U1("grat");
+        Lager = m.U1("lager"); Grat = m.U1("grat"); Band = m.Band();
         LawinenHang = m.U4("law_hang"); Lawinen = new[] { m.U2("law_1"), m.U2("law_2"), m.U2("law_3"), m.U2("law_4") };
         LawinenRichtung = m.U1("law_richtung"); LawinenWand = m.U1("law_wand"); Serac = m.F4("serac"); Stein = m.F4("stein");
         Spalten = m.U1("spalten"); SpaltenRichtung = m.U1("spalten_richtung"); Randkluft = m.U1("randkluft");

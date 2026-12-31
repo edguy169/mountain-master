@@ -62,6 +62,10 @@ def NADEL():
     import nadel;return nadel
 def KG():
     import klettergarten;return klettergarten
+class Wandpunkt:
+    """nächster Wandpunkt (Zeile, Säule) zu einem Punkt der Recherche im Raum, die Höhe zählt dreifach. Eine eigene Klasse, damit stueck.py das Massiv samt Wänden von Hand ablegen kann (Yosemite)"""
+    def __init__(s,M,vu,b3):s.M,s.vu,s.b3=M,vu,b3
+    def __call__(s,p):x,y=s.M.lokal(p['lat'],p['lon']);return tuple(s.vu[s.b3.query([x,y,p['z']*3])[1]])
 class Massiv:
     def __init__(s,nr,einheit=None):
         s.nr=nr;s.K=konfig(nr);s.A=arbeit(nr);s.res=float(s.K['res']);g=json.load(open(s.A+'gitter.json'));s.aff=list(g['ziel']);s.einheit=einheit;s.fen=None
@@ -130,7 +134,7 @@ class Massiv:
         s.gf={}
         if os.path.exists(s.A+'gefahr.npz'):
             G_=np.load(s.A+'gefahr.npz');k25=int(G_['k25']);k10=int(G_['k10']) if 'k10' in G_ else 2      # Zellen der Gefahren in Gitterpunkten (5 und 2 bei 5 m)
-            for n_,k_ in (('law_hang',k25),('law_richtung',k25),('law_wand',k25),('serac',k25),('wechte_mittel',k25),('wechte_gross',k25),('spalten',k10),('spalten_richtung',k10),('randkluft',k10),('spalten_quelle',k10),('wechte',k10),('wechte_richtung',k10)):
+            for n_,k_ in (('law_hang',k25),('law_richtung',k25),('law_wand',k25),('serac',k25),('serac_bekannt',k25),('wechte_mittel',k25),('wechte_gross',k25),('spalten',k10),('spalten_richtung',k10),('randkluft',k10),('spalten_quelle',k10),('wechte',k10),('wechte_richtung',k10)):
                 if n_ in G_:s.gf[n_]=s.raster(G_[n_],k_)
             if 'law' in G_:
                 for q_ in range(4):s.gf['law_%d'%(q_+1)]=s.raster(G_['law'][q_],k25)
@@ -1524,6 +1528,9 @@ class Massiv:
             F['gefahr_law'][sl]=lawine_stufe(lh>0,[F['law_%d'%q][sl]*float(K.get('lawine_faktor',1)) for q in range(1,5)],stm,float(K.get('lawine_faktor',1)))
         if 'serac' in G:
             sv=mit(hol('serac'));F['serac'][sl]=sv;F['gefahr_serac'][sl]=np.select([sv>SERAC[2],sv>SERAC[1],sv>SERAC[0]],[3,2,1],0)
+        if 'serac_bekannt' in G:      # bekannter Eisabbruch aus der Konfig (gefahren.py, eisbrueche): die Kante selbst ist eine Eiswand, auch wenn das grobe Gelände sie zu flach zeigt
+            m_=(mit(hol('serac_bekannt'))>.5)&(art!=3)
+            bo[m_]=5;gl[m_]=True;F['gletscher'][sl]=gl;art[m_]=2;fe[m_]=0;gr[m_]=0;hk[m_]=0;ei[m_]=np.maximum(ew[m_],6);an[m_]=100;bs[m_]=6;F['lager'][sl][m_]=0;F['steil_schwer'][sl][m_]=np.maximum(F['steil_schwer'][sl][m_],85)
         if 'wechte' in G:
             w_=hol('wechte');a3=[mit(w_>=k_) for k_ in (1,2,3)];st=np.select([a3[2]>=.3,a3[1]>=.3,a3[0]>=.3],[3,2,1],0).astype('u1');st[~grat]=0;r_=hol('wechte_richtung');a=np.radians(r_.astype('f4')*2);ok=r_<180;si=mit(np.sin(a)*ok);co=mit(np.cos(a)*ok);st[(si==0)&(co==0)]=0
             F['wechte'][sl]=st;F['wechte_richtung'][sl]=np.where(st>0,np.round((np.degrees(np.arctan2(si,co))%360)/2)%180,255);F['h_wechte'][sl]=2
@@ -1554,9 +1561,7 @@ class Massiv:
             if not os.path.exists(f):continue
             D=json.load(open(f));lab=w['lab'];g=w['g'];nv,nu=lab.shape;w['D']=D
             vu=np.argwhere(g);baum=cKDTree(np.stack([vu[:,1]*w['ds'],vu[:,0]*w['dh']],1));b3=cKDTree(np.stack([w['X'][g],w['Y'][g],w['Z'][g]*3],1))
-            def pixel(p):
-                x,y=s.lokal(p['lat'],p['lon']);return tuple(vu[b3.query([x,y,p['z']*3])[1]])   # naechster Wandpunkt im Raum, die Hoehe zaehlt dreifach
-            w['pixel']=pixel
+            pixel=w['pixel']=Wandpunkt(s,vu,b3)
             def neu_feld(maske):
                 lab[maske]=w['n'];w['n']+=1;return w['n']-1
             rang={'A':0,'B':1,'C':2};pfade=[]

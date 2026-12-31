@@ -68,7 +68,14 @@
      "lon": -119.533566,
      "z": 2540,
      "genau": "geschätzt",
-     "name": "oberes Drittel"
+     "name": "Big Sandy Ledge"
+    },
+    {
+     "lat": 37.746077,
+     "lon": -119.533454,
+     "z": 2622,
+     "genau": "geschätzt",
+     "name": "Thank God Ledge"
     },
     {
      "lat": 37.745987,
@@ -108,9 +115,9 @@
      "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
     },
     {
-     "name": "Zickzack-Risse und Thank God Ledge",
+     "name": "Zickzack-Risse über der Big Sandy Ledge",
      "von_z": 2514,
-     "bis_z": 2684,
+     "bis_z": 2618,
      "baustein": "Riss",
      "fels": 8,
      "eis": 0,
@@ -120,6 +127,34 @@
      "markant": true,
      "gefahr": null,
      "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    },
+    {
+     "name": "Thank God Ledge nach links und enger Kamin darüber",
+     "von_z": 2618,
+     "bis_z": 2650,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
+    },
+    {
+     "name": "Platten unter dem Gipfelrand",
+     "von_z": 2650,
+     "bis_z": 2684,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "quelle": "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome"
     }
    ],
    "stufe": "B",
@@ -127,7 +162,7 @@
     "https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome",
     "https://www.mountainproject.com/route/105912416/regular-northwest-face-of-half-dome-rnwf"
    ],
-   "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erste Route des Grads VI in den USA. Rang bis 1962 aus allgemein bekanntem Wissen (fünf Tage in einem Zug)."
+   "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Erste Route des Grads VI in den USA. Rang bis 1962 aus allgemein bekanntem Wissen (fünf Tage in einem Zug). Oberster Teil am 31.12.2026 geteilt (Zickzack-Risse, Thank God Ledge mit Kamin, Platten), Höhen nach der Zahl der Seillängen geschätzt."
   },
   {
    "id": "ATTEMPT_HALF_DOME_1954_062",

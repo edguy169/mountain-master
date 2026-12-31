@@ -49,6 +49,12 @@ Steine bleiben auf flachem Gletscher liegen, außer direkt am Fuß einer Felswan
 ## Linie zu steil (seit 26.12.2026)
 Am Ende des Baus steht „ZU STEIL“, wo eine Linie mindestens 25 Grad steiler läuft als in der Recherche. Meist hat ein geschätzter Punkt sie in eine Wand gezogen. Dann `python3 ../linien_steil.py suche ORDNER --merken` und `python3 ../karten_eichen.py richte ORDNER`. Belegte Punkte bleiben. Die neue Lage steht in `verfahren/karten_eichen_wege.json` und gilt auch beim nächsten Neubau. Bleibt eine Stelle, mit Grund in den Bericht.
 
+## Bänder, berühmte Stellen, bekannte Eisabbrüche (seit 31.12.2026)
+`karte.py` ruft am Ende `../stellen.py`. Es trägt die Spalte `band` ein und markiert die Stellen aus `../stellen/beruehmt_*.txt`. Auf eine fertige Karte ohne Neubau: `python3 ../stellen.py richte ORDNER` (erst mit `--probe`). Neue Stelle: eine Zeile in `beruehmt_*.txt`, dann `python3 ../stellen_lesen.py liste`. Fehlt ein bekannter Eisabbruch, `eisbrueche` in die Konfig (Schreibweise in `FORMAT.md`), dann `karte.py KARTE ab gefahren`.
+
+## Neu bauen ohne Schlüssel und ohne Höhenquellen (seit 31.12.2026)
+Eine fertige Karte trägt ihre Höhen im vollen Raster bei sich. `MM_AUS_KARTE=1 python3 karte.py KARTE` baut sie daraus neu, mit demselben Gitter und derselben Grenze (`aus_karte.py`). Bei Karten mit NASA-Höhen geschieht das von selbst, wenn der Schlüssel fehlt. Nach einem Neubau noch einmal `routen_nachtragen.py`, `pendel_frei.py` und `karten_eichen.py richte`, wenn die Karte dort Einträge hat, danach `stellen.py`.
+
 ## Lagen setzen
 
 **Zuerst immer `lagen.py KARTE rechnen` (seit 24.12.2026, 23:40 Uhr).** Das Programm legt alle Routen selbst. Von Hand (`setzen`) nur, was `lagepruefung.py` als FALSCH meldet, dazu höchstens fünf berühmte Routen (Bekanntheit A). Alles andere bleibt als geschätzt stehen. Die Erfahrung aus der Probe weiter unten, dass alles von Hand gelegt wurde, gilt nicht mehr.

@@ -1,0 +1,189 @@
+"""Bänder und berühmte Stellen auf einer fertigen Karte (KARTEN-S, 31.12.2026). Kein Neubau nötig, läuft in Sekunden bis wenigen Minuten, karte.py ruft es am Ende jedes Baus.
+    python3 verfahren/stellen.py richte ORDNER [--projekt DIR] [--probe]     ORDNER unter DIR (sonst das Kartenprojekt), --probe schreibt nichts
+    python3 verfahren/stellen.py zaehle ORDNER [--projekt DIR]               wie viele Bänder und Stellen die Karte hat
+
+1. Spalte band in felder.json (u1). Kann man hier in der Wand stehen und entlanglaufen? Etwas anderes als Griffe.
+     0 nein   1 über das Feld läuft ein Band, das schmaler ist als das Feld, sonst bleibt es Kletterei   2 das ganze Feld ist ein Band
+   Woher: a) aus dem Gelände. Im Wandnetz ist ein Band eine Stelle, an der die Wand auf einer Zeile um mehrere Meter zurückspringt, darüber und darunter steil, mindestens LANG_M lang.
+              Im Gelände von oben ein Gehfeld mit steilem Fels darüber und darunter.
+          b) aus den Routen: Wegpunkte und Orte, die Ledge, Terrasse, Leiste, Band, Absatz heißen, und eingetragene Lagerplätze im Fels.
+   Alte Karten ohne die Spalte laden weiter, dort ist überall 0.
+2. Berühmte Stellen aus verfahren/stellen/beruehmt_*.txt (Schreibweise in stellen_lesen.py) als Ort in orte.json, art markant, dazu stelle (was es ist), was, folge, route, felder, breite_m, laenge_m, engpass.
+   Die Werte des Felds werden geprüft und, wo setze es sagt, gesetzt. "eigen" schneidet ein schmales Band als eigenes Feld aus der Wand (REGELN, Ausnahme für echte Bänder)."""
+import sys,os,re,json,math,glob,numpy as np
+from scipy import ndimage as ndi
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
+import stellen_lesen as SL
+KP=os.path.join(H,'..','..','mountain-master-maps')
+# ANNAHMEN, stehen in spiel/ZAHLEN_OFFEN.md
+BREIT_M=2.;LANG_M=12.;STEIL_UM=65.;TERRASSE_M2=4000.
+SERAC=(1/2000.,1/300.,1/60.)
+BAND=re.compile(r'(\bledges?\b|terrassen?\b|\bleisten?\b|\bsims\b|felssims|absatz\b|\bbänder\b|\bband\b|\w+band\b|\bcengia\b|\bvire\b)',re.I)
+KEIN=re.compile(r'(felsb[aä]nd|gelbes band|schieferband|eisband|serakband|bänderweg|^(unter|über|unterm|hinter|oberkante|fuß|rücken|abzweig|gletscher|schneehang|ende|quergang|risse?|zur?|von|vor)\b|\bunter (dem|der|den)\b|\büber (dem|der|den)\b|\bfuß (des|der)\b)',re.I)
+def ist_band(n):
+    n=re.sub(r'\(.*?\)','',n).strip();m=BAND.search(n)
+    return bool(m) and not KEIN.search(n[:m.end()])      # „Band unter der Wand“ ist ein Band, „Unter dem Band“ nicht
+def baender_im_netz(k,res):
+    """Maske der Bandpunkte eines Wandnetzes. Zurückgesprungen wird waagerecht um d je Zeile (dh hoch). Ein Band springt weiter zurück als die Wand ringsum"""
+    g=k['g'];X=np.where(g,k['X'],np.nan);Y=np.where(g,k['Y'],np.nan);dh=k['dh'];d=np.full(g.shape,np.nan);K=max(1,int(round(res/2/dh)))      # grobe Höhen verschmieren ein Band über mehrere Zeilen
+    if g.shape[0]<8 or g.shape[1]<3:return np.zeros(g.shape,bool)
+    d[:-1]=np.hypot(X[1:]-X[:-1],Y[1:]-Y[:-1]);ok=np.isfinite(d);n=int(round(20/dh));D=np.full(g.shape,np.nan);D[:-K]=np.hypot(X[K:]-X[:-K],Y[K:]-Y[:-K])
+    um=np.where(ok,d,0)
+    def mittel(v0,v1):      # Rücksprung je Zeile im Mittel zwischen v0 und v1 Zeilen daneben, nan ohne genug Wand
+        s=np.zeros(g.shape);c=np.zeros(g.shape)
+        for v in range(v0,v1+1):
+            a=np.roll(um,-v,0);b=np.roll(ok,-v,0).copy()
+            if v>0:b[-v:]=False
+            else:b[:-v]=False
+            s+=np.where(b,a,0);c+=b
+        return np.where(c>=max(2,(v1-v0+1)//2),s/np.maximum(c,1),np.nan)
+    oben,unten=mittel(K+1,K+n),mittel(-1-n,-2);steil=dh/math.tan(math.radians(STEIL_UM));breit=max(BREIT_M,res*.4)      # grobe Höhen zeigen nur breite Bänder
+    m=ok&(oben<=steil)&(unten<=steil)&(D-K*np.fmax(oben,unten)>=breit)
+    l,q=ndi.label(m,np.ones((3,3)))
+    for i,s in enumerate(ndi.find_objects(l),1):
+        if (s[1].stop-s[1].start)*k['ds']<LANG_M:m[l==i]=False
+    return m
+def paar_nachbarn(S):
+    N=S.paare();return np.r_[N['a'],N['b']].astype(np.int64),np.r_[N['b'],N['a']].astype(np.int64)
+def baender(S):
+    """Spalte band für die ganze Karte. Rückgabe band und Zahlen je Herkunft"""
+    F=S.F;b=np.zeros(S.n,'u1');z={}
+    fels=(F['boden']!=5)&(F['boden']!=4)&(F['boden']!=7)&(F['gletscher']==0)
+    for wi in range(len(S.kurz)):
+        k=S.netz(wi);m=baender_im_netz(k,S.res)
+        if not m.any():continue
+        v,u=np.nonzero(m);f=k['feld'][v,u];sp=np.unique(np.stack([f,u],1),axis=0);nr,n=np.unique(sp[:,0],return_counts=True);b[nr[(n*k['ds']>=LANG_M*.6)&(nr>=0)]]=1
+    b[~(fels&(F['art']==2))]=0;z['aus dem Gelände, in der Wand']=int((b==1).sum())
+    A,B=paar_nachbarn(S);st=(F['art']==2)&(F['steil']>=55)&fels;h=np.zeros(S.n,bool);t=np.zeros(S.n,bool);q=st[B]&(F['z'][B]>F['z'][A]+4);h[A[q]]=True;q=st[B]&(F['z'][B]<F['z'][A]-4);t[A[q]]=True
+    g=(F['art']<=1)&fels&h&t&(F['grat']==0)&(F['flaeche']<=TERRASSE_M2)&(F['steil']<=40);b[g]=2;z['Gehfeld zwischen steilem Fels']=int(g.sum())
+    n=0
+    for r in S.routen:      # aus den Routen
+        if not r['felder']:continue
+        K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
+        for p in r['wegpunkte']:
+            if not ist_band(p['name']):continue
+            f=int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))])
+            if fels[f] and abs(F['z'][f]-p['z'])<60 and F['steil'][f]>=40 and b[f]==0:b[f]=1;n+=1
+    z['aus Wegpunkten der Routen']=n;n=0
+    for o in S.orte:
+        f=o['feld']
+        if o['art']=='gipfel' or not 0<=f<S.n or not fels[f] or abs(F['z'][f]-o['z'])>60 or b[f]:continue
+        if ist_band(o['name']) or (isinstance(o.get('lager'),(int,float)) and o['lager']>=2 and F['steil'][f]>=40 and F['wand'][f]>0):b[f]=1 if F['art'][f]==2 else 2;n+=1
+    z['aus eingetragenen Orten']=n;return b,z
+BELEGT=set()      # Felder, deren Art eine Stelle schon bestimmt hat
+BAU={'Kamin':14,'Riss':13,'Verschneidung':15,'Dach':17,'Platte':12,'Quergang':18,'Rinne':7}
+def suche(S,s,ziel):
+    """(Route, Feld, alle Felder der Stelle, wie gefunden) auf der Karte. Zuerst der Name eines Wegpunkts, dann eines Abschnitts, sonst die Höhe auf der Route"""
+    F=S.F;w=re.compile(s['such'],re.I);RT=[r for r in S.routen if r['ziel']==ziel and r['felder'] and (s['route']=='*' or re.search(s['route'],r['name'],re.I) or re.search(s['route'],r['id'],re.I))];RT.sort(key=lambda r:(r.get('wichtig') or 'C',r.get('art')=='ATTEMPT',len(r['name'])))
+    if not RT:return None
+    for r in RT:
+        K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
+        for p in sorted(r['wegpunkte'],key=lambda p:abs(p['z']-s['z'])):
+            if w.search(p['name']) and abs(p['z']-s['z'])<=80:return r,int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))]),None,'Wegpunkt'
+    for r in RT:
+        for a in r['abschnitte']:
+            k=r['felder'][a['felder_von']:a['felder_bis']+1]
+            if w.search(a['name']) and k and min(a['von'],a['bis'])-150<=s['z']<=max(a['von'],a['bis'])+150:return r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt'
+    r=RT[0];K=np.array(r['felder'],dtype=np.int64);i=int(np.argmin(np.abs(F['z'][K]-s['z'])))
+    return (r,int(K[i]),None,'Höhe') if abs(F['z'][K[i]]-s['z'])<=60 else None
+def schneide(S,r,f,s):
+    """schmales Band als eigenes Feld an der Oberkante des Felds f, dort wo die Route ins nächste Feld geht. Rückgabe die neue Nummer oder None"""
+    F=S.F;k=r['felder'];i=k.index(f)
+    if F['wand'][f]==0 or i+1>=len(k) or f in S.fest:return None
+    n=S.netz(int(F['wand'][f])-1);fe=n['feld'];c=max(3,int(round(s['setze'].get('laenge_m',12)/n['ds'])));nx=k[i+1];best=None;L=np.array(r['linie']);p=L[np.argmin(np.abs(L[:,2]-s['z']))]
+    for u in range(fe.shape[1]-c+1):
+        for v in np.flatnonzero((fe[:-1,u]==f)&(fe[1:,u]==nx)).tolist():
+            if not (fe[v,u:u+c]==f).all():continue
+            mu=u+(c-1 if s['setze'].get('seite')=='links' else 0);e=float(np.hypot(n['X'][v,mu]-p[0],n['Y'][v,mu]-p[1]))+1.5*abs(float(n['Z'][v,mu])-s['z'])
+            if best is None or e<best[0]:best=(e,v,u)
+    if best is None:return None
+    _,v,u=best;P=S.punkte(f);ij=P[2];m=(ij[:,0]==v)&(ij[:,1]>=u)&(ij[:,1]<u+c);g=S.trenne(f,P,m)
+    if g not in r['felder']:
+        i=r['felder'].index(f);nach=r['felder'][i+1]
+        if nach not in S.nb(g):S.nbx[g]=set(S.nb(g))|{nach};S.nbx[nach]=set(S.nb(nach))|{g};S.ge_f|={g,nach}      # Zeile darüber gehört zum nächsten Feld, also grenzen sie aneinander
+        r['felder'].insert(i+1,g);F['routen'][g]+=1
+        for a in r['abschnitte']:
+            if a['felder_bis']<a['felder_von']:continue
+            if a['felder_von']>i:a['felder_von']+=1
+            if a['felder_bis']>i:a['felder_bis']+=1
+            elif a['felder_bis']==i:a['felder_bis']+=1
+        for a,b in zip(r['abschnitte'],r['abschnitte'][1:]):
+            if a['felder_bis']>=b['felder_von']>a['felder_von']:b['felder_von']=a['felder_bis']+1
+        for q in r.get('pendel') or []:q['glied']+=q['glied']>i
+    for x,w in dict(art=1,fels=0,eis=0,griffe=0,haken=0,anteil_eis=0,baustein=0,steil=30,steil_leicht=20,steil_schwer=35,lager=0,h_fels=1).items():F[x][g]=w
+    return g
+def setze(S,s,r,f,felder,melde):
+    """prüft und setzt die Werte am Feld der Stelle"""
+    F=S.F;q=s['setze'];alle=felder or [f]
+    if s['art'] in BAU and f not in BELEGT and F['art'][f]==2 and (F['eis'][f]==0 or s['art']=='Rinne') and F['baustein'][f]!=BAU[s['art']] and (F['fels'][f]>0)==(s['art']!='Rinne' or F['fels'][f]>0) and F['gletscher'][f]==0:
+        if s['art']!='Dach' or F['wand'][f]>0:
+            F['baustein'][f]=BAU[s['art']];BELEGT.add(f);melde.append('%s: Feld %d ist jetzt %s'%(s['name'],f,s['art']))
+            if s['art']=='Dach':F['steil'][f]=max(F['steil'][f],95);F['steil_schwer'][f]=max(F['steil_schwer'][f],95)
+    for k in ('fels','eis','haken'):
+        if k in q and F['art'][f]==2 and F[k][f]<q[k]:
+            grenze=max([int(x.get('wert_'+k) or 0) for x in S.routen if x['felder'] and f in S._fs(x)] or [10]) if k!='haken' else 9
+            if q[k]<=grenze:melde.append('%s: %s %d statt %d'%(s['name'],k,q[k],F[k][f]));F[k][f]=q[k]
+            if k=='fels' and F['griffe'][f]==0:F['griffe'][f]=3
+    if q.get('lager') and F['lager'][f]<q['lager']:melde.append('%s: Lagerplatz %d statt %d'%(s['name'],q['lager'],F['lager'][f]));F['lager'][f]=q['lager'];F['h_lager'][f]=1
+    st=q.get('serac_min',0)
+    for x in alle:
+        if F['gefahr_serac'][x]<st:F['gefahr_serac'][x]=st;F['serac'][x]=max(float(F['serac'][x]),SERAC[st-1]*1.05);melde.append('%s: Eisschlag Stufe %d auf Feld %d eingetragen'%(s['name'],st,x))
+def lauf(o,projekt=KP,probe=False):
+    import routen_nachtragen as RN
+    d=os.path.join(os.path.abspath(projekt),o)+'/'
+    try:J=RN.bau_recherche(o)
+    except SystemExit:J={'K':{}}
+    J=J or {'K':{}};S=RN.Karte(None,d,J);F=S.F;melde=[];n0=S.n
+    schon={x['name']:x['feld'] for x in S.orte if x.get('stelle') and x.get('quelle')=='verfahren/stellen' and x.get('eigen')}
+    S.orte[:]=[x for x in S.orte if not (x.get('stelle') and x.get('quelle')=='verfahren/stellen')]      # noch einmal gelaufen: alte Markierungen weg
+    for x in S.orte:[x.pop(k,None) for k in ('stelle','was','folge','route','felder','breite_m','laenge_m','engpass','eigen')]
+    S.fest=set(np.frombuffer(open(S.O+S.K['stueck']['rand_felder'],'rb').read(),[('feld','<u4'),('a','<u2'),('b','<u2'),('c','<u4')])['feld'].tolist())|{x['feld'] for x in S.orte} if S.K.get('stueck') else {x['feld'] for x in S.orte}
+    if 'band' in F:del F['band']
+    m=F['lager']>3      # auf elf Karten stand die Nummer des Lagers statt der Güte des Platzes (0 bis 3)
+    if m.any():melde.append('Lagerplatz mit unmöglichem Wert auf %d Feldern, jetzt enger Platz'%int(m.sum()));F['lager'][m]=2
+    for x in S.orte:
+        if isinstance(x.get('lager'),(int,float)) and x['lager']>3:x['lager']=2
+    b,z=baender(S);F['band']=b;Z=SL.karten();da=[];fehlt=[]
+    namen={k:D['name'] for k,D in Z.items()};ziele={r['ziel'] for r in S.routen}
+    for s in SL.lesen():
+        t=SL.berg(s,namen)
+        if t is None or t not in ziele:continue
+        q=suche(S,s,t)
+        if q is None:fehlt.append(s['name']);continue
+        r,f,felder,wie=q;e=s['setze'];alt=next((x for x in S.orte if x['name']==s['name'] and abs(x['z']-s['z'])<120 and x['art']!='gipfel'),None)
+        if e.get('eisabbruch') or s['art']=='Eisabbruch':
+            kb=[x for x in S.kfg.get('eisbrueche',[]) if x['name'].startswith(s['name'])]
+            if kb:      # die Kante selbst liegt neben der Route: das Feld mitten auf der Linie der Konfig
+                P=np.array([S.lokal(la,lo) for la,lo in kb[0]['linie']]);p=P.mean(0);m=np.flatnonzero(np.hypot(F['x']-p[0],F['y']-p[1])<120);m=m[(F['baustein'][m]==6)] if (F['baustein'][m]==6).any() else m;f=int(m[np.argmin(np.hypot(F['x'][m]-p[0],F['y'][m]-p[1]))]);felder=[int(x) for x in m];wie='Eisabbruch der Konfig'
+        if e.get('eigen'):
+            g=schon.get(s['name'])      # beim zweiten Lauf gibt es das eigene Feld schon
+            if g is None:
+                w_=[x for x in r['felder'] if F['wand'][x]>0 and x not in S.fest];f=min(w_,key=lambda x:abs(F['zmax'][x]-s['z'])) if w_ else f      # die Oberkante eines Felds, die der Höhe am nächsten liegt
+                g=schneide(S,r,f,s)
+            if g is not None:f=g;melde.append('%s: eigenes Feld %d'%(s['name'],g));wie='eigenes Feld'
+        if alt and wie!='eigenes Feld':f=alt['feld']
+        setze(S,s,r,f,felder,melde)
+        if s['art']=='Band' or 'band' in e:F['band'][f]=max(F['band'][f],2 if (F['art'][f]<=1) else 1)
+        x=alt if alt else dict(art='markant',name=s['name'],x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),z=s['z'],feld=int(f),hoehe_echt=s['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,unterkunft=None,quelle='verfahren/stellen',herkunft='belegt' if s['sicher'] and wie in('Wegpunkt','Abschnitt') else 'geschätzt')
+        x.update(stelle=s['art'],was=s['was'],folge=s['folge'],route=r['id'],**{k:e[k] for k in ('breite_m','laenge_m','engpass','eigen') if k in e})
+        if felder and len(felder)>1:x['felder']=felder
+        if not alt:S.orte.append(x)
+        da.append((s['name'],s['z'],f,wie,{k:int(F[k][f]) for k in ('z','steil','art','baustein','fels','eis','haken','griffe','lager','band','gefahr_law','gefahr_stein','gefahr_serac')}))
+    if len(S.F['band'])<S.n:F['band']=np.append(F['band'],np.zeros(S.n-len(F['band']),'u1'))
+    if not any(c['name']=='band' for c in S.D.fj['spalten']):S.D.fj['spalten'].append(dict(name='band',typ='u1',von=0,einheit='',herkunft='berechnet'))
+    S.D.F.setdefault('band',np.zeros(0,'u1'));kl=(F['art']==2)&(F['wand']>0)
+    print(o,'Bänder:',z,'| schmal',int((F['band']==1).sum()),'ganzes Feld',int((F['band']==2).sum()),'von',int(kl.sum()),'Wandfeldern')
+    print('  Stellen markiert',len(da),'nicht gefunden',fehlt)
+    for x in da:print('   ',x)
+    for m in melde:print('  *',m)
+    Fe=[x for x in S.pruefe([],set()) if not re.match(r'Form von Feld (%s)$'%'|'.join(str(x['feld']) for x in S.orte),x)] if S.geteilt or melde else []
+    if Fe:print('  NEIN',Fe[:8]);return 1
+    if not probe:
+        g=S.schreibe(None);t=json.dumps(S.orte,ensure_ascii=False)
+        if open(d+'orte.json',encoding='utf8').read().strip()!=t:open(d+'orte.json','w',encoding='utf8').write(t);g.append('orte.json')
+        print('  geschrieben',len(g),'Dateien')
+    print('  JA');return 0
+if __name__=='__main__':
+    a=[x for x in sys.argv[1:] if not x.startswith('--')];p=sys.argv[sys.argv.index('--projekt')+1] if '--projekt' in sys.argv else KP
+    if p in a:a.remove(p)
+    sys.exit(lauf(a[1],p,'--probe' in sys.argv or a[0]=='zaehle'))

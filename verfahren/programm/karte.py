@@ -41,7 +41,8 @@ class Karte:
     def zusammen(s):
         if not s.lauf('zusammen',['stueck.py','zusammen'],900+34*s.mio()):return False
         if s.K.get('felsen') or probe():return True
-        return s.lauf('glatt',['../routen_glatt.py',s.K['ordner'],MASSIVE],900+25*s.mio(),False) or True      # Zacken in den Routen glätten. Gelingt es nicht, bleibt die Karte, wie sie ist
+        s.lauf('glatt',['../routen_glatt.py',s.K['ordner'],MASSIVE],900+25*s.mio(),False)      # Zacken in den Routen glätten. Gelingt es nicht, bleibt die Karte, wie sie ist
+        s.lauf('stellen',['../stellen.py','richte',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False);return True      # Bänder und berühmte Stellen (KARTEN-S). Gelingt es nicht, bleibt die Karte ohne sie gültig
     def pruefen(s):
         r={}
         for w in ('pruefen','widerspruch','selbst'):

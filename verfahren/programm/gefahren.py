@@ -49,6 +49,20 @@ def nachschub(z,s,eis,smin,ab):
         if S[i]>=smin:inn[i]=acc[i];continue
         if D_[i]:acc[i+D_[i]]+=acc[i]+(1 if Zr[i]>ab else 0)
     return inn.reshape(z.shape)
+def bekannte(K,G,z,C):
+    """Bekannte Eisabbrüche, die die Rechnung nicht selbst findet (KARTEN-S). In der Konfig:
+      "eisbrueche":[{"name":"Eisbalkon über dem Flaschenhals","linie":[[Breite,Länge],...],"breite_m":50,"ha":10,"grund":"...","geschaetzt":true}]
+    linie ist die Kante, an der das Eis abbricht, ha die Gletscherfläche dahinter (daraus die Häufigkeit nach P102). Statt ha geht je_tag. Von dort fällt das Eis wie bei jedem anderen Serac"""
+    if not K.get('eisbrueche'):return []
+    import cv2
+    from pyproj import Transformer
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);x0,y1=G['ziel'][2],G['ziel'][5];o=[]
+    for e in K['eisbrueche']:
+        P=np.array([[(X-x0)/C-.5,(y1-Y)/C-.5] for X,Y in (T.transform(lo,la) for la,lo in e['linie'])]);m=np.zeros(z.shape,'u1')
+        cv2.polylines(m,[np.round(P).astype(np.int32).reshape(-1,1,2)],False,1,max(1,int(round(e.get('breite_m',50)/C))));m=m>0
+        if not m.any():print('Bekannter Eisabbruch',e['name'],'liegt außerhalb',flush=True);continue
+        o.append(dict(name=e['name'],maske=m,je_tag=float(e['je_tag']) if e.get('je_tag') else float(serac_je_tag(np.float64(e.get('ha',3))))))
+    return o
 def rechnen(nr):
     import daten as d,spalten as sp,wind
     from rasterio.transform import from_origin
@@ -61,10 +75,10 @@ def rechnen(nr):
     zs,zc,ks=zonen(np.where(m,((yy//n)*100000+(xx//n))*10+((asp+45)//90%4).astype(np.int64),-1),max(8,int(15000/C**2)))      # ab 1,5 ha, auch wenn die Zellen 20 statt 25 m groß sind
     nz=len(zs)-1;zid=np.zeros(z.size,np.uint32);zid[zc]=np.repeat(np.arange(1,nz+1),np.diff(zs)).astype(np.uint32);zri=(ks%10).astype(int);zbit=(1<<(zri*2)).astype('u1')      # Nord, Ost, Süd, West als Bit 0, 2, 4, 6
     N=np.zeros((4,h,w),np.uint16);RI=np.zeros((h,w),'u1');wand=((s>=60)&~eis).astype('u1');zwand=np.zeros(nz,'u1')
-    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7,zeiger(TA),max(1,int(round(KMIN*C/25))))      # schmalere Zellen treffen weniger Teilchen
+    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7,zeiger(TA),max(1,int(round(KMIN*C/25))),zeiger(BREITE))      # schmalere Zellen treffen weniger Teilchen
     lw=np.zeros(z.size,'u1');lw[zc]=np.repeat(zwand,np.diff(zs));O.update(k25=np.array(k),law_hang=zid.reshape(h,w),law=N,law_richtung=RI,law_wand=lw.reshape(h,w));print('Lawinenhänge',nz,'über eine Felswand',int(zwand.sum()),'getroffene km² bei Stufe 1 bis 4',[round(float((N[i]>0).sum())*C*C/1e6) for i in range(4)],flush=True)
     # Eisschlag
-    S=np.zeros((h,w),'f4');ns=0
+    S=np.zeros((h,w),'f4');ns=0;be=bekannte(K,G,z,C)
     if eis.any():
         inn=nachschub(z,s,eis,48,K.get('schneegrenze',2900)-200);m=(s>=48)&eis;zs2,zc2,_=zonen(np.where(m,ndi.label(m,np.ones((3,3)))[0] if K.get('serac_kante') else (yy//int(200/C))*100000+xx//int(200/C),-1),1);fl=np.add.reduceat(inn.ravel()[zc2],zs2[:-1]) if len(zc2) else np.zeros(0);ha=fl*C*C/1e4;ok=ha>=SERAC_MIN
         if ok.any():
@@ -72,6 +86,19 @@ def rechnen(nr):
             L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11,None,1,zeiger(BREITE_EIS))
             S*=25./C      # so geeicht
             kante=np.zeros(z.size,'f4');kante[zc3]=np.repeat(gew,np.diff(zs3));O['serac_kante']=kante.reshape(h,w);print('Seracs',ns,'größter Nachschub ha',round(float(ha.max())),'getroffen km²',round(float((S>0).sum())*C*C/1e6,1),flush=True)
+    if be:      # bekannte Eisabbrüche aus der Konfig. Was das Programm an derselben Kante schon selbst gefunden hat, zählt nicht doppelt
+        kn=O.get('serac_kante',np.zeros((h,w),'f4'));q=np.zeros((h,w),'u1');neu=[]
+        for b_ in be:
+            q[b_['maske']]=1;da=float((kn[b_['maske']]>0).mean())
+            if da>.3 and float(kn[b_['maske']].max())>=.7*b_['je_tag']:print('Bekannter Eisabbruch',b_['name'],'ist schon gefunden (%d %% der Kante)'%(da*100),flush=True)
+            else:neu.append(b_)
+        O['serac_bekannt']=q
+        if neu:
+            zs5=np.r_[0,np.cumsum([int(b_['maske'].sum()) for b_ in neu])].astype(np.int64);zc5=np.concatenate([np.flatnonzero(b_['maske'].ravel()) for b_ in neu]).astype(np.int32);S5=np.zeros((h,w),'f4')
+            L.faelle(h,w,zeiger(z),C,len(neu),zeiger(zs5),zeiger(zc5),NP*4,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(np.array([b_['je_tag'] for b_ in neu],'f4')),zeiger(S5),None,None,0,17,None,1,zeiger(BREITE_EIS))
+            S5*=25./C;S+=S5
+            for b_ in neu:kn[b_['maske']]=np.maximum(kn[b_['maske']],b_['je_tag'])
+            O['serac_kante']=kn;print('Bekannte Eisabbrüche aus der Konfig',[b_['name'] for b_ in neu],'getroffen ha',round(float((S5>0).sum())*C*C/1e4,1),'höchstens je Tag',round(float(S5.max()),4),flush=True)
     O['serac']=S
     # ---------- 10 m: Spalten und Wechten ---------- (8 m bei einem Gitter von 4 m) in Streifen mit Rand, das ganze Raster auf einmal braucht mehr als 3 GB
     k=max(1,int(round(10/res)));Z=float(k*res);z10=grob(z5,k).astype('f4') if k>1 else np.load(A+'z.npy').astype('f4');e10=((grob(e5,k)>.5) if k>1 else np.array(e5,bool)) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];B=G.get('B') or K['grenzen'];O['k10']=np.array(k);H10,W10=z10.shape;sg=K.get('schneegrenze',2900);RD=250;ST=int(K.get('gefahr_streifen',1000))

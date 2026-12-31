@@ -236,3 +236,12 @@ Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, 
 - **Neue Felder stehen immer am Ende.** Alte Nummern bleiben. Zu welchem Wandnetz ein Feld gehört, sagt nur die Spalte `wand`. `felder_von` und `felder` im Kopf eines Netzes nennen nur die Felder vom Bau. `massiv.json` nennt sie unter `felder_beim_bau`.
 - **`recherche_stand.json`** merkt sich je Route, welcher Stand der Recherche eingebaut ist (Kennzahlen für Linie, Werte und übrige Angaben). Das Spiel braucht die Datei nicht.
 - **`wechten_nachtrag.json`** zählt, was sich beim Nachtragen der Wechten geändert hat. Das Spiel braucht auch sie nicht.
+
+## Bänder und berühmte Stellen (KARTEN-S, 31.12.2026)
+
+Beides schreibt `verfahren/stellen.py` am Ende des Baus oder auf eine fertige Karte, ohne Neubau. Karten ohne diese Angaben bleiben gültig.
+
+- **Spalte `band`** (u1, letzte Spalte). Kann man auf dem Feld in der Wand stehen und entlanglaufen? 0 nein, 1 über das Feld läuft ein Band, das schmaler ist als das Feld (sonst bleibt es Kletterei mit seinen eigenen Werten), 2 das ganze Feld ist ein Band. Etwas anderes als `griffe` und `lager`. Fehlt die Spalte, gilt überall 0.
+- **Berühmte Stellen** stehen in `orte.json` mit `art` `markant` (oder behalten die Art eines Orts, den es schon gab) und haben zusätzlich `stelle` (Band, Riss, Kamin, Platte, Dach, Verschneidung, Quergang, Pendel, Rinne, Randkluft, Eisfeld, Eiswand, Eisabbruch, Hang, Grat, Scharte, Fels, Steinschlag, Lagerplatz), `was` und `folge` (je ein Satz), `route` (Kennung), wenn nötig `felder` (alle Felder der Stelle), `breite_m`, `laenge_m`, `engpass` und `eigen` (schmales Band als eigenes Feld). Was dort gilt, steht wie immer am Feld.
+- **Eigenes Feld für ein schmales Band.** Die Ausnahme aus den Formregeln (echte Bänder dürfen in einem anderen Feld liegen) nutzt nur, wer in `verfahren/stellen/beruehmt_*.txt` `"eigen":true` hat. Das Feld hat `art` 1, `band` 2 und steht am Ende der Nummern.
+- **`eisbrueche` in der Konfig.** Bekannte Eisabbrüche, die das Programm nicht selbst findet: `[{"name":"...","linie":[[Breite,Länge],...],"breite_m":50,"ha":10,"grund":"...","geschaetzt":true}]`. `linie` ist die Kante, `ha` die Gletscherfläche dahinter (daraus die Häufigkeit nach P102), statt `ha` geht `je_tag`. Die Kante wird Eiswand, das Eis fällt von dort wie bei jedem anderen Serac.
