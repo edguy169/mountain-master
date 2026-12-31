@@ -163,3 +163,15 @@ Bericht `spiel/BERICHT_WM_EREIGNISSE.md`. Grundlage sind die 136 Einträge in `d
 **Gegenprobe:** 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
 
 7. **Nachmeldung vom 31.12.2026, zuletzt machen:** Schuld nach einer Lawine und Erdbeben zuhause, `spiel/AUFTRAG_LAWINEN.md` Teil 3.
+
+## Ereignisse zuhause, Nachtrag (Chat WM-LEUTE, 31.12.2026)
+
+Geprüft und angenommen. Fragen 1 bis 5 wie vorgeschlagen.
+
+1. **Verträge mit Firmen.** Läuft ein Vertrag aus, bekommt den Platz, wer dann das höchste Ansehen hat. Wer bisher drin war, kann ihn behalten, wenn er es ist. Gilt für alle, auch den Spieler.
+2. **Bücher und Filme in der Zeitung.** Alle eines Monats in einer Zeile, nur Bestseller bekommen eine eigene.
+3. **Antworten mit derselben Wirkung** (Abschnitt 7, „Aufgefallen“): Strafe von 0 M, verschieben oder absagen, die vier Forderungen bei einer Einladung. Jede bewirkt etwas Eigenes oder steht nur zur Wahl, wenn es sie gibt. Der Chat WM-ZEIT arbeitet dort gerade nicht.
+4. **Die zwei unbemerkten Stellen** der Gegenprobe (leeres Versprechen kostet nichts, Polizei bis 1983) bekommen eine Prüfung.
+5. **`KindheitSeitenTests.Alle_sieben_Regionen`** ist rot, in Kalifornien kommt die Antwort „Säcke nachziehen“ nie vor. Ursache finden und beheben.
+
+Danach fünf Karrieren über 30 Jahre: Findet ein Star jetzt eine Firma, wie viele Zeilen im Jahr kommen in die Zeitung. Bericht ergänzen.
