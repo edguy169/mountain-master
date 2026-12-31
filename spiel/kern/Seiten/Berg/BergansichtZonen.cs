@@ -8,8 +8,8 @@ namespace MountainMaster.Kern.Seiten;
 // Zwei Arten zu planen (SPIELTEST-2, Punkt 15): in der Wand Feld für Feld, am Berg mit wenigen Wegpunkten und mit Gefahr als Zone. Gerechnet wird überall mit denselben Feldern
 public sealed partial class Bergansicht
 {
-    /// <summary>Dieselbe Grenze wie beim Bild der Wand (SpielwerteWand): mindestens 60 % ab 60 Grad steil. Die Höhe zählt hier nicht, auch in einer kleinen Kletterwand plant man Feld für Feld.</summary>
-    private const double WandAnteil = .6; private const int WandAbGrad = 60;
+    /// <summary>Dieselbe Grenze wie beim Bild der Wand (SpielwerteWand): mindestens 60 % ab 60 Grad steil. Über 250 m zählt sie immer, eine kleinere nur, wenn es an diesem Berg um die Wand geht, wie in einem Klettergarten. Ein Felsriegel am Gipfel des Everest ist keine.</summary>
+    private const double WandAnteil = .6, WandAbM = 250; private const int WandAbGrad = 60;
     /// <summary>Ab „now and then“ gehört ein Feld zu einer Gefahrenzone. Kleinere Flecken als das sieht man nicht als Zone, dort weicht die Figur selbst aus.</summary>
     private const int ZoneAbStufe = 2, ZoneAbFeldern = 6;
     /// <summary>So weit um die bekannten Wege herum werden Zonen gezeigt, in Metern.</summary>
@@ -29,13 +29,14 @@ public sealed partial class Bergansicht
         return _steileWand[netz] = f.Length > 0 && f.Count(x => G.Steil[x] >= WandAbGrad) >= WandAnteil * f.Length;
     }
     private bool InSteilerWand(int f) => G.Wand[f] > 0 && SteileWand(G.Wand[f] - 1);
+    private bool HoheWand(int f) => InSteilerWand(f) && (G.Wandnetze[G.Wand[f] - 1] is var w && w.Zeilen * w.SchrittH > WandAbM);
 
     /// <summary>Plant man hier Feld für Feld? Ja, wenn die Linie gerade in oder unter einer steilen Wand aufhört, ohne Linie, wenn es um eine Wand geht.</summary>
     private bool Genau(Bergfrage q)
     {
         if (_kern.Kindheit is not null) return true;                                     // die Kindheit ist die Schule dafür, dort sieht man die Felder
-        int ende = Entwurf(q)?.Ziel ?? _start; if (ende >= 0) return InSteilerWand(ende) || G.Nachbarn(ende).ToArray().Any(InSteilerWand);
-        var l = GezeigteRoute(q)?.Felder ?? Bergfelder(q); return l.Count(InSteilerWand) * 2 > l.Count;
+        var l = GezeigteRoute(q)?.Felder ?? Bergfelder(q); bool wand = l.Count(InSteilerWand) * 2 > l.Count; int ende = Entwurf(q)?.Ziel ?? _start; if (ende < 0) return wand;
+        return HoheWand(ende) || wand && InSteilerWand(ende) || G.Nachbarn(ende).ToArray().Any(f => HoheWand(f) || wand && InSteilerWand(f));
     }
 
     /// <summary>Zusammenhängende Gebiete, in denen nach Meinung der Figur öfter etwas kommt, in der Nähe der bekannten Routen. Gerechnet wird es einmal, nicht bei jedem Klick. Jede Art für sich, die größten zuerst.</summary>

@@ -38,7 +38,11 @@ async def male(s,route,teil=0):
     l=await s.g.evaluate("r=>Berg3D.ansicht.S.routen.find(x=>x.name.includes(r)&&x.felder.length>1).felder",route);h=len(l)*3//5;l=l[:h] if teil==0 else l[h:];gut=fehl=0;k=0;schritt=5 if h>16 else 3
     while k<len(l):
         if await klick_feld(s,l[k]):gut+=1;k=len(l)-1 if k<len(l)-1<k+schritt else k+schritt
-        else:fehl+=1;k+=1
+        else:
+            fehl+=1;k+=1
+            if k==len(l):      # der letzte Punkt ist verdeckt, dann einer der Felder gleich davor
+                for j in range(2,5):
+                    if await klick_feld(s,l[-j]):gut+=1;break
     return l,gut,fehl
 async def kopf(s):return await s.text('.werte .kastenkopf .leise >> nth=-1')
 
@@ -134,13 +138,13 @@ async def everest(neu,ok,ordner):
     da=await felder(s);ok(n>=5 and len(da)>50,f'Everest: {n} Klicks, {await kopf(s)}');await s.pruefe('Everest gemalt');await s.foto('spieltest2_everest_wegpunkte.jpg');await zeit(s,'Everest gemalt')
     if await g.locator('[data-merk=fertig]').count():await s.klick(merk='fertig');await s.berg();ok(await g.locator('[data-merk=fertig]').count()==0,'die Figur macht den Rest bis zum Gipfel')
     # eine Zone auf der Linie anklicken und links herum gehen
-    p=await g.evaluate("(()=>{const A=Berg3D.ansicht,S=A.S,l=S.route.felder,b=document.querySelector('.berg3d .bild').getBoundingClientRect();const aus=[];for(const f of l){if(!S.zoneVon.has(f))continue;const p=A.ort(f);if(!p||p[2]||p[0]<20||p[1]<80||p[0]>b.width-20||p[1]>b.height-20)continue;const t=A.tippe(p[0],p[1]);if(t&&S.zoneVon.has(t.id))aus.push([b.x+p[0],b.y+p[1]])}return aus})()");gut=False
+    p=await g.evaluate("(()=>{const A=Berg3D.ansicht,S=A.S,l=S.route.felder,b=document.querySelector('.berg3d .bild').getBoundingClientRect();const aus=[],da=new Set(l),fl=S.zonen.filter(z=>z.felder.some(f=>da.has(f))).flatMap(z=>z.felder);for(const f of fl){const p=A.ort(f);if(!p||p[2]||p[0]<20||p[1]<80||p[0]>b.width-20||p[1]>b.height-20)continue;const t=A.tippe(p[0],p[1]);if(t&&S.zoneVon.has(t.id)&&aus.length<30)aus.push([b.x+p[0],b.y+p[1]])}return aus})()");gut=False
     for x,y in p[::3]:
         await g.mouse.click(x,y);await g.wait_for_timeout(500);await s.berg()
         if await g.locator('[data-merk=seitenweg1]').count():
             gut=True;await s.pruefe('Zone mit zwei Wegen');await s.foto('spieltest2_everest_zone.jpg');vor=await felder(s);await s.klick(merk='seitenweg0');await s.berg();ok(await felder(s)!=vor,'links herum ändert die Linie');await s.foto('spieltest2_everest_links.jpg');break
         if await g.locator('[data-merk=zone_zu]').count():await s.klick(merk='zone_zu')
-    ok(gut,f'ein Klick auf eine Zone zeigt links und rechts herum ({len(p)} Stellen der Linie liegen in Zonen)')
+    ok(gut,f'ein Klick auf eine Zone zeigt links und rechts herum ({len(p)} Stellen von Zonen auf der Linie sind zu sehen)')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 MALEN=[('malen_muster',muster),('malen_elcap',el_cap),('malen_halfdome',half_dome),('malen_eiger',eiger),('malen_kamera',kamera),('malen_rand_alpstein',rand('Alpstein','alpstein')),('malen_rand_everest',rand('Everest','everest')),('malen_rand_denali',rand('Denali','denali')),('malen_gipfel',gipfel),('malen_lager',lager),('malen_everest',everest)]

@@ -25,7 +25,7 @@ public sealed partial class Bergansicht
 
     private void VergissLinie()
     {
-        _fusswege.Clear(); _seiten.Clear(); _steileWand.Clear(); _zonen = ("", Array.Empty<Zone>()); _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); _quer = false; _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
+        _fusswege.Clear(); _seiten.Clear(); _steileWand.Clear(); _zonen = ("", Array.Empty<Zone>()); _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); _quer = false; _schritte.Clear(); _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
         _vorschlaege = Array.Empty<Vorschlag>(); _umwege = Array.Empty<Umweg>();
     }
 
@@ -69,8 +69,11 @@ public sealed partial class Bergansicht
 
     private bool Gehoert(Bergfrage q, Planlinie p) => p.Gegend == q.Gegend && p.Ziel == q.Ziel && p.Felder.All(f => f >= 0 && f < G.N);
     private Linie? Entwurf(Bergfrage q) => Vorrat.Entwurf is { } p && Gehoert(q, p) ? Aus(p) : null;
+    /// <summary>Wie die Linie vor jedem Schritt aussah, für Undo. Wird nicht gespeichert, danach geht es wie bisher Stück für Stück zurück.</summary>
+    private readonly Stack<(Planlinie? Linie, int Start)> _schritte = new();
     private void Setze(Bergfrage q, Linie? l)
     {
+        _schritte.Push((Vorrat.Entwurf, _start));
         Vorrat.Entwurf = l is null ? null : Plan(q, l);
         if (l is not null) _start = -1;
         _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = _quer = false; _zone = -1; _seitenwege = Array.Empty<Seitenweg>();
@@ -204,7 +207,7 @@ public sealed partial class Bergansicht
         if (_kern.Werte.Tourort is not { } ort || ort.Vorbei) { _fest = 0; return; }
         var l = Aus(ort.Linie); _fest = Math.Clamp(ort.Glied, 0, l.Anzahl - 1) + 1;
         string s = $"{ort.Schluessel}|{l.Id}|{ort.Glied}";
-        if (_umplanen != s || Entwurf(q) is not { } e || !e.Felder.Take(_fest).SequenceEqual(l.Felder.Take(_fest))) { _umplanen = s; Setze(q, l); }
+        if (_umplanen != s || Entwurf(q) is not { } e || !e.Felder.Take(_fest).SequenceEqual(l.Felder.Take(_fest))) { _umplanen = s; Setze(q, l); _schritte.Clear(); }
         _vorschlaege = Array.Empty<Vorschlag>();
     }
 
@@ -231,6 +234,7 @@ public sealed partial class Bergansicht
     {
         _fest = 0; _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1;
         if (!behalten) { Setze(q, null); _start = -1; }
+        _schritte.Clear();
     }
 
     public void MacheWeiter(Bergfrage q, int nr)
@@ -298,8 +302,13 @@ public sealed partial class Bergansicht
 
     public void Zurueck(Bergfrage q)
     {
-        if (Entwurf(q) is not { } l) { _start = -1; return; }
+        if (Entwurf(q) is not { } l) { _start = -1; _schritte.Clear(); return; }
         if (l.Anzahl <= _fest) return;
+        if (_schritte.TryPop(out var vorher) && (vorher.Linie is null ? _fest == 0 && vorher.Start >= 0 : Gehoert(q, vorher.Linie) && Aus(vorher.Linie).Anzahl >= Math.Max(2, _fest)))
+        {
+            Setze(q, vorher.Linie is null ? null : Aus(vorher.Linie)); _schritte.Pop(); if (vorher.Linie is null) _start = vorher.Start; return;
+        }
+        _schritte.Clear();
         var neu = Planer.Zuruecknehmen(l);
         if (neu is null || neu.Anzahl < _fest) { if (_fest > 1) Setze(q, Bis(l, _fest)); else { int s = l.Start; Setze(q, null); _start = s; } }
         else Setze(q, neu);
@@ -308,7 +317,7 @@ public sealed partial class Bergansicht
     public void Loesche(Bergfrage q)
     {
         _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1; _start = _feld = -1;
-        Setze(q, _fest > 1 && Entwurf(q) is { } l ? Bis(l, _fest) : null);
+        Setze(q, _fest > 1 && Entwurf(q) is { } l ? Bis(l, _fest) : null); _schritte.Clear();
     }
 
     /// <summary>Der Kletterer macht die Linie bis oben fertig. Was er dazutut, ist als ergänzt markiert.</summary>

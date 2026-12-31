@@ -28,7 +28,7 @@ public sealed partial class Spielwerte
         get
         {
             if (_kern.Gelaende is not { } g || g.Ordner != _z.Gebiet) return T("seite.spiel_ausgangspunkt"); int f = _t.Laeuft && Ex is { } x ? x.Lager[0].Feld : _kern.Ansicht.LinieAus(Planlinie).Start;
-            var o = g.OrteInDerNaehe(g.X[f], g.Y[f], 400).Select(i => g.Orte[i]).Where(o => o.Art is "lager" or "huette" && o.Feld >= 0 && o.StehtIm(_z.Jahr) && Math.Abs(g.Z[o.Feld] - g.Z[f]) < 100).OrderBy(o => Math.Pow(o.X - g.X[f], 2) + Math.Pow(o.Y - g.Y[f], 2)).FirstOrDefault(); return MitLagern ? T("seite.spiel_basislager") : o is null ? T("seite.spiel_ausgangspunkt") : _kern.Bergnamen.Ort(_z.Gebiet, o.Name, Englisch);
+            var o = g.OrteInDerNaehe(g.X[f], g.Y[f], 400).Select(i => g.Orte[i]).Where(o => o.Art is "lager" or "huette" && o.Feld >= 0 && g.Wand[o.Feld] == 0 && o.StehtIm(_z.Jahr) && Math.Abs(g.Z[o.Feld] - g.Z[f]) < 100).OrderBy(o => Math.Pow(o.X - g.X[f], 2) + Math.Pow(o.Y - g.Y[f], 2)).FirstOrDefault(); return MitLagern ? T("seite.spiel_basislager") : o is null ? T("seite.spiel_ausgangspunkt") : _kern.Bergnamen.Ort(_z.Gebiet, o.Name, Englisch);
         }
     }
 

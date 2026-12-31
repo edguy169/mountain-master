@@ -28,7 +28,7 @@ async def berg3d_klicken(neu,ok,ordner):
     await s.klick('Salathé');await s.berg();ok('Plan ' in await s.text('.gross.blau'),'eine andere Route gewählt')
     await s.klick(merk='zeichnen',nach='linie');await s.berg();await s.pruefe('Linie leer')
     await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.berg();await setze(s,[(.45,.8),(.47,.66),(.48,.5)]);n=await wie_viele(s);ok(n>8,f'mit drei Klicks gemalt, {n} Felder');await s.pruefe('Linie gezogen');ok(len((await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText')).strip())>5,'noch nicht oben, und das steht da: '+await g.evaluate('(document.querySelector(".ende-hier")||document.querySelector("[data-merk=planen]")).innerText'))
-    k=await g.evaluate(A);await ziehe(s,[(.5,.5),(.45,.5)]);await g.wait_for_timeout(1200);ok(await g.evaluate(A)!=k and await wie_viele(s)==n,'Ziehen dreht auch beim Malen und zeichnet nicht')
+    k=await g.evaluate(A);await ziehe(s,[(.45,.5),(.47,.5)]);await g.wait_for_timeout(1200);ok(await g.evaluate(A)!=k and await wie_viele(s)==n,'Ziehen dreht auch beim Malen und zeichnet nicht')
     # Marken stehen als Dreieck auf der Linie, ein Klick zeigt Umwege
     gefunden=False
     for i in range(6):
