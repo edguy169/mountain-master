@@ -85,9 +85,11 @@ public sealed partial class Planungsthema
             if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is not { } x || best is not null && x.Gefallen <= best.Gefallen) continue; double offen = r.Route.Bekannt ? 0 : Unbekannt(wer, w, b, r.Route); if (offen > R.Grau(w) && !auchUnbekannt) continue; best = x with { Unbekannt = offen };
         }
         // An einem Berg, auf dem noch niemand war, gibt es keine bekannte Route. Dann nimmt er die leichteste Linie, die man von unten sieht
-        if (best is null && !neu && !K.Ruhm.SchonGeschafft(berg) && Routen(berg).All(r => !r.Route.Bekannt)) foreach (var r in Routen(berg).OrderBy(r => r.Stufe).Take(5)) if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is { } x && (best is null || x.Gefallen > best.Gefallen)) best = x;
+        if (best is null && !neu && !K.Ruhm.SchonGeschafft(berg) && Routen(berg).All(r => !r.Route.Bekannt)) foreach (var r in Routen(berg).OrderBy(r => r.Stufe).Take(5)) if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is { } x && (best is null || x.Gefallen > best.Gefallen)) best = x with { Unbekannt = Unbekannt(wer, w, b, r.Route) };
         return best;
     }
+    /// <summary>Einen Plan B hat, wer am selben Berg eine Route gut genug kennt (P225). Wo noch niemand oben war, ist das nur eine Linie, über die er genug weiß.</summary>
+    private Routenwahl? PlanB(int wer, string berg, UInt128 w) => BesteRoute(wer, berg, Zielgewicht.Normal) is { } x && x.Unbekannt <= R.Grau(w) ? x : null;
 
     public IReadOnlyList<string> Routen(int wer, string ziel)
     {
