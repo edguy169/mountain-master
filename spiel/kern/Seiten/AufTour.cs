@@ -39,6 +39,7 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
     {
         Entscheidung("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
+        Auswahl("lagerplatz", "Ein Lager in der Bergzeichnung setzen oder wegnehmen (Antwort werte)", d => { W.LagerplatzTu(Zahl(d, "feld")); return null; }, new Angabe("feld", Typ.Zahl, "feld des Platzes"));
         Entscheidung("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
         Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => W.MorgenOeffnen(Zahl(d, "gruppe")) ? Seitennamen.Morgen : Seitennamen.Expedition, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
         Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });

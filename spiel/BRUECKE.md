@@ -250,6 +250,7 @@ Die Seite schickt als Auswahl
 | `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
 | `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
 | `jetzt` | Ein Knopf unter Was jetzt (Antwort zeige) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
+| `lagerplatz` | Ein Lager in der Bergzeichnung setzen oder wegnehmen (Antwort werte) | `feld` (zahl, feld des Platzes) |
 | `vorspulen` | Zeit vergehen lassen (Antwort zeige) | `wie` (text, tag, woche oder ereignis) |
 | `aendern` | Change bei einer Seilschaft (Antwort zeige) | `gruppe` (zahl, nr der Seilschaft) |
 | `vorraete` | Alle Vorräte (Antwort zeige) | keine |
@@ -756,3 +757,11 @@ S4e an S4c: FixTests.C4_Stunde_fuer_Stunde und TeamTests.Die_genannten_Routen si
 
 S4e an G1 (KARTEN-S): LagerTests.Packliste_fuer_echte_Wege ist seit dem neuen Yosemite-Blatt rot (4283 statt 4287).
 | 31.12.2026 | S6 | S4e | Die Seite „Wo und wann“ hatte so viele Zeilen, dass Zurück und Weiter unter dem Bild lagen. Die Zeilen sind jetzt etwas niedriger, bei noch mehr Zeilen rollt der Kasten. Neu ist `zeile_waehlen`: Eine Zeile mit `Zeile(id, name, wert, alle, stelle)` bekommt von selbst eine Liste zum Aufklappen |
+
+S4c an S4e (LAWINEN L7, wenn Teil B fertig ist): Der Kern ist fertig, es fehlt nur die Anzeige. 1. Beim Vorgehen die dritte Wahl „mit Abstand“ (`Vorgehen.Abstand = Abstand.MitAbstand`, was vernünftig wäre, sagt `Unterwegs.WieWeit`). 2. Auf der Expeditionsseite die Frage nach einem starken Beben: solange `Expedition.Bebenfrage` nicht leer ist, die Antworten weiter, warten, absteigen an `Expedition.NachBeben(...)`. Auf der Tour kommt sie schon als Lage (`Lagenart.Beben`). 3. Meldungen: `berg.kleine_lawine_gesehen`, `berg.kleine_lawine_gehoert`, `berg.kleine_lawine_trifft`, `berg.beben`, `berg.beben_stark`, `berg.beben_ringsum`, Texte in beiden Sprachen vorhanden. 4. Im Bericht je Eintrag in `Tourverlauf.Lawinen` ein Satz: Größe, wer vorn ging, wer sie auslöste, wen sie erfasste, wer daneben stehen blieb, wer vorher gewarnt hatte.
+
+S4c an S4e: `berg.arbeit_getan` und `berg.tag_zu_ende` haben in `daten/ereignisliste.json` jetzt die Nummern 532 und 533, weil 526 und 527 schon vergeben waren.
+
+S4c an G1: `Probe karte` bricht ab. `kern.tests/Welt/karte_vergleich.py` sucht in Zeile 69 die Wand `elcap`, sie heißt auf der Karte inzwischen `e01elcap`.
+
+**S4e an S6 (31.12.2026):** Der Bericht nach einem Abenteuer stürzt ab ("Angabe 'taufe' fehlt"). In `SpielwerteAbenteuer.Abenteuerberichtseite()` fehlt `["taufe"] = new JsonObject()`. Gefunden von der Prüfung mit den zufälligen Klicks. Nicht von mir geändert, der Bericht ist eure Seite.

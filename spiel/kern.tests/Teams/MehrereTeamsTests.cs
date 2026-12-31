@@ -77,6 +77,30 @@ public static class MehrereTeamsTests
         u.Losgetreten!.Invoke(l! with { Wer = new[] { a.Leute.First().Nummer } }); Ist.Gleich(1, x.VonAnderenGetroffen, "wer sie selbst löst, ist hier nicht gemeint, den trifft sie schon in der eigenen Rechnung");
     }
 
+    private sealed class Danach(Action was) : IDisposable { public void Dispose() => was(); }
+    /// <summary>Wer wegen eines Hangs lieber gewartet hätte, steht hinterher als Warner da, aber nur, wenn doch gegangen wurde (LAWINEN L5 Punkt 8).</summary>
+    [Pruefung]
+    public static void Wer_vor_dem_Hang_warnte_steht_im_Verlauf()
+    {
+        int gewarnt = 0, beratungen = 0, geladen = 0;
+        for (int i = 0; i < 12 && (gewarnt < 3 || geladen < 1); i++)
+        {
+            // Mit Hängen, die leicht abgehen, sonst wäre man sich fast immer einig
+            using var k = TeamHilfe.Kern(1966, 9 + i); var loest = (double[])typeof(Kern.Gefahren.Gefahrenregeln).GetField("_loest", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.GetValue(k.Unterwegs.Gefahren.R)!; var echt = loest.ToArray(); Array.Fill(loest, .001 + .001 * (i % 6)); using var zurueck = new Danach(() => echt.CopyTo(loest, 0));
+            var tag = new DateOnly(1966, 1, 5).AddDays(i * 2); k.BeginneMitAnderen(tag, false); var leute = Leute(k, 1, 8, "RECKLESS").Concat(Leute(k, 1, 8, "CAUTIOUS")).ToArray(); var t = k.LegeTeamAn(leute, Westflanke, tag, beginn: Um(tag, 7)); var tour = t.Tour!;
+            tour.Nachgesehen = b =>
+            {
+                beratungen++; var plan = b.Beschluss.Plan; foreach (int nr in b.Gruppe.Gewarnt)
+                {
+                    int wer = Enumerable.Range(0, b.Leute.Count).Single(x => b.Leute[x].Nummer == nr); gewarnt++;
+                    Ist.Wahr(b.Moeglich[wer][b.Beschluss.Wuensche[wer].Nr].Art is Was.Umkehren or Was.Warten or Was.Biwak or Was.Pause, "wer warnte, wollte nicht weiter"); Ist.Wahr(b.Moeglich[wer][plan].Art is not (Was.Umkehren or Was.Warten or Was.Biwak or Was.Pause), "und es ging doch weiter");
+                }
+            };
+            Bis(k, Um(tag, 23), () => { if (tour.Gruppen.Count == 0 || tour.Gruppen[0].Gewarnt.Length == 0 || geladen > 0) return !t.AmBerg; geladen++; Ist.Wahr(tour.Speichern().ToJsonString().Contains("\"gewarnt\":[" + string.Join(",", tour.Gruppen[0].Gewarnt) + "]"), "steht im Spielstand"); return false; }); k.BeendeMitAnderen();
+        }
+        Console.WriteLine($"       {beratungen} Beratungen, {gewarnt} mal gewarnt"); Ist.Wahr(gewarnt > 0 && geladen > 0, "manchmal warnt einer");
+    }
+
     [Pruefung]
     public static void Hobbygruppen_kommen_klettern_und_gehen_wieder()
     {

@@ -331,6 +331,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Das Zelt kommt auf das Feld der Linie oder daneben, je nachdem, wo er die wenigste Gefahr sieht. Wer schlecht einschätzt, stellt es auch mal in die Schussbahn.</summary>
     internal int Zeltfeld(int stelle) => _zelte.TryGetValue(stelle, out int f) ? f : Linienfeld(stelle);
     private int Linienfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
+    /// <summary>Alle Felder der Linie, an denen ein Zelt stehen kann, dieselben, aus denen der Planer wählt.</summary>
+    public int[] Zeltplaetze() => Enumerable.Range(1, Math.Max(0, Hinauf.Stellen.Count - 1)).Select(Zeltfeld).Where(f => _g.Lager[f] >= 2 || _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt)).Distinct().ToArray();
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();
 }

@@ -19,6 +19,7 @@ public sealed record Rundenplan(IReadOnlyList<Runde> Runden, double Tage, double
 public sealed class Akklimatisierungsplaner
 {
     private readonly Koerperregeln _k; private readonly double _je, _erste, _hoechstens, _eineAb, _etappe, _kopfweh, _ernst, _gesund, _auslassen; private readonly int[] _naechte, _unten; private readonly int _zusatz;
+    public double JeRunde => _je;
     public double Kopfweh => _kopfweh; public double Hoechstens => _hoechstens; public double GesundUnter => _gesund;
 
     public Akklimatisierungsplaner(JsonElement expedition, Koerperregeln koerper)

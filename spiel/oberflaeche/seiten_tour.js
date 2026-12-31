@@ -74,7 +74,7 @@
       h('div', '.oben', null, [h('h2', '', null, b.titel), h('span', '.spaeter', null, h('button', '.tinte.niedrig', { bei: s('expedition', 'in_3d'), aus: !b.karte, merk: 'in_3d' }, t('seite.alle_in_3d')))]),
       h('div', '.zeichnungsflaeche', null, [
         bild, feld(716, 372, teile, 'linien'),
-        w.plaetze.map(function (p) { return h('div', '.wandschild.' + p.art, { stil: { right: '468px', top: p.schild + 'px' } }, [koepfe(p.leute), h('span', '', null, [h('strong', '', null, p.name), ' ' + p.hoehe, p.stand ? h('span', '.vorrat', null, p.stand) : null])]); }),
+        w.plaetze.map(function (p) { return h(p.feld > 0 ? 'button' : 'div', '.wandschild.' + p.art + (p.feld > 0 ? '.waehlbar' : ''), { bei: p.feld > 0 ? s('expedition', 'lagerplatz', { feld: p.feld }) : null, stil: { right: '468px', top: p.schild + 'px' } }, [koepfe(p.leute), h('span', '', null, [h('strong', '', null, p.name), ' ' + p.hoehe, p.stand ? h('span', '.vorrat', null, p.stand) : null])]); }),
         hier ? h('div', '.lagerschild.hier', { stil: { left: (hier.x + 16) + 'px', top: Math.min(hier.y - 10, 332) + 'px' } }, [koepfe(hier.leute), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null,
         w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), w.seil_ende && w.seil_ende.text ? w.seil_ende.text : t('seite.expedition_seile')]) : null
       ])
@@ -83,12 +83,12 @@
   function bergzeichnung(b) {
     if (b.wand) return wandzeichnung(b);
     var teile = [svg('path', { d: pfad(b.offen), class: 'berglinie-offen' }), svg('path', { d: pfad(b.begangen), class: 'berglinie' })];
-    b.lager.forEach(function (l) { teile.push(svg('path', { d: 'M' + (l.x - 10) + ',' + l.y + 'L' + l.x + ',' + (l.y - 17) + 'L' + (l.x + 10) + ',' + l.y + 'Z', class: l.steht ? 'zelt' : 'zelt-geplant' })); });
+    b.lager.forEach(function (l) { if (l.frei) { teile.push(svg('circle', { cx: l.x, cy: l.y, r: 5, class: 'zelt-geplant' })); return; } teile.push(svg('path', { d: 'M' + (l.x - 10) + ',' + l.y + 'L' + l.x + ',' + (l.y - 17) + 'L' + (l.x + 10) + ',' + l.y + 'Z', class: l.steht ? 'zelt' : 'zelt-geplant' })); });
     var hier = b.hier.hoehe ? b.hier : null;
     if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, class: 'hier' }));
     // Schilder stehen links über der Linie, dort ist Himmel
     function schild(o) {
-      return h('div', '.lagerschild', { stil: { right: (716 - o.rand) + 'px', top: (o.schild - 6) + 'px', transform: 'translateY(-50%)' } }, [
+      return h(o.feld > 0 ? 'button' : 'div', '.lagerschild' + (o.feld > 0 ? '.waehlbar' : '') + (o.frei ? '.frei' : ''), { bei: o.feld > 0 ? s('expedition', 'lagerplatz', { feld: o.feld }) : null, stil: { right: (716 - o.rand) + 'px', top: (o.schild - 6) + 'px', transform: 'translateY(-50%)' } }, [
         o.leute && o.leute.length ? h('span', '.koepfe', null, o.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })) : null,
         h('span', '', null, [h('strong', '', null, o.name), ' ' + o.hoehe, o.vorrat ? h('span', '.vorrat', null, o.vorrat) : null])
       ]);

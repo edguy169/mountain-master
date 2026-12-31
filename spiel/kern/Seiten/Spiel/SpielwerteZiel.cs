@@ -49,7 +49,15 @@ public sealed partial class Spielwerte
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private static readonly string[] Worumnamen = { "seite.worum_gipfel", "seite.worum_route", "seite.worum_beides", "seite.worum_egal" };
-    private Kern.Entscheiden.Zielgewicht Wichtigkeit => _z.Worum == 3 ? Kern.Entscheiden.Zielgewicht.Normal : Kern.Entscheiden.Zielgewicht.Gross;
+    /// <summary>Gipfel und Route haben je ein eigenes Gewicht (P183). Am Berg zählt das höhere (P170), ob man die Route wechselt, hängt am Abstand der beiden.</summary>
+    private (Kern.Entscheiden.Zielgewicht Gipfel, Kern.Entscheiden.Zielgewicht Route) Gewichte => _z.Worum switch
+    {
+        0 => (Kern.Entscheiden.Zielgewicht.Gross, Kern.Entscheiden.Zielgewicht.Training),
+        1 => (Kern.Entscheiden.Zielgewicht.Normal, Kern.Entscheiden.Zielgewicht.Gross),
+        2 => (Kern.Entscheiden.Zielgewicht.Gross, Kern.Entscheiden.Zielgewicht.Gross),
+        _ => (Kern.Entscheiden.Zielgewicht.Normal, Kern.Entscheiden.Zielgewicht.Training)
+    };
+    private Kern.Entscheiden.Zielgewicht Wichtigkeit => (Kern.Entscheiden.Zielgewicht)Math.Max((int)Gewichte.Gipfel, (int)Gewichte.Route);
     private bool MitFlaschen => Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
     private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
 

@@ -85,6 +85,7 @@ public interface ISeitenwerte
 
     JsonObject Expedition();
     string JetztErledigen(int nr, int knopf);
+    void LagerplatzTu(int feld);
     string Vorspulen(string wie);
     bool MorgenOeffnen(int gruppe);
     JsonObject Morgen();
