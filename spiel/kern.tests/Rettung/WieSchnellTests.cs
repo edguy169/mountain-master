@@ -43,6 +43,19 @@ public static class WieSchnellTests
         Ist.Wahr(tage["Bescheid"] is > 1, "wer Bescheid gesagt hat, wird vermisst"); Ist.Gleich(tage["Bescheid"], tage["lebt zusammen"], "wer mit jemandem zusammenlebt, fehlt nach derselben Zeit"); Ist.Wahr(tage["Freunde"] is not { } fr || fr >= tage["Bescheid"] + 1.9, "Freunde merken es später"); Ist.Wahr(tage["einzelne Tour"] is null, "ohne Bescheid und ohne Zuhause merkt es keiner");
     }
 
+    /// <summary>Wie lange man hofft, hängt daran, was man über ihren Zustand weiß (RED5, Fund 61). Es zählt nur, was gemeldet oder gesehen wurde.</summary>
+    [Pruefung("test")]
+    public static void Bei_der_Suche_zaehlt_was_man_zuletzt_wusste()
+    {
+        double Aufgegeben(bool verletzt, bool wusste)
+        {
+            using var l = Wand.Stelle(Ort.Eiger, "MM_NEU_EIGER_ABSTIEG", 1985, 41, 1, true, (_, w) => w.Stellen.Count / 3, monat: 7); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1985)); l.Gruppe.Leute[0].Rationen = 40; var sieht = typeof(Bergtour).GetMethod("Gesehen", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic)!;
+            sieht.Invoke(null, new object[] { l.Gruppe }); if (verletzt) l.Kern.Koerperregeln.Verletze(l.Gruppe.Leute[0].Koerper, Kern.Zustandsart.Beinbruch, Stufe.SehrSchwer); if (wusste) sieht.Invoke(null, new object[] { l.Gruppe }); if (!verletzt) Wand.Setze(l.Gruppe.Leute[0], "Hilflos", true);
+            l.Laufe(); var e = l.Tour.Verlauf.Draussen.First(x => x.Kennung is "notfall.fuer_tot_gehalten" or "berg.suche_aufgegeben"); return e.Tag.DayNumber - DateOnly.FromDateTime(l.Gruppe.Beginn).DayNumber + e.Uhr / 24;
+        }
+        double heimlich = Aufgegeben(true, false), bekannt = Aufgegeben(true, true); Console.WriteLine($"       aufgegeben nach {heimlich:0.0} Tagen, wenn keiner von der Verletzung weiß, nach {bekannt:0.0}, wenn sie gemeldet war"); Ist.Wahr(bekannt < heimlich - .4, "auf Schwerverletzte hofft man kürzer, wenn man davon weiß");
+    }
+
     /// <summary>Wer vor dem Losgehen tagelang auf Wetter wartet, wird nicht vermisst (RED5-A, Fund 42).</summary>
     [Pruefung("test")]
     public static void Warten_vor_dem_Losgehen_zaehlt_nicht()

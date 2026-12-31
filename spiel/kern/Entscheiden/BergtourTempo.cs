@@ -20,7 +20,7 @@ public sealed partial class Bergtour
     {
         if (g.PlanMal <= 0 || g.Abwaerts || g.PlanAuf is not { } p || g.Stelle >= p.StundenAb.Length) return 1;
         var t = E.R.Tempo; double soll = (p.StundenAb[0] - p.StundenAb[g.Stelle]) * g.PlanMal, spiel = p.Stunden * g.PlanMal > 20 ? t.SpielLang : t.SpielTagestour;
-        return Math.Clamp((g.Jetzt - g.Beginn).TotalHours / (soll + spiel), 1, t.Hoechstens);
+        return Math.Clamp((g.Jetzt - g.LosAb).TotalHours / (soll + spiel), 1, t.Hoechstens);
     }
 
     private const double GewoehnlicheNacht = 14;

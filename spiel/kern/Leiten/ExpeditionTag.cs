@@ -225,7 +225,7 @@ public sealed partial class Expedition
     /// <summary>Hat es keiner gesehen, der davon erzählen kann, weiß es niemand, bis sie ihn suchen.</summary>
     private void Stirbt(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei) { if (x.TotBekannt || _stumm.Contains(x.Nummer)) return; if (!Zeuge(x, dabei)) _stumm.Add(x.Nummer); else Tot(x, grund, uhr, dabei); }
     /// <summary>Am Abend: Wer heute starb, ohne dass es jemand gemeldet hat, wird vermisst oder steht jetzt als tot da. So geht kein Tod verloren.</summary>
-    private void OhneMeldung() { foreach (var x in Leute) if (!x.M.Lebt && !x.TotBekannt && x.Vermisst is null) if (_stumm.Contains(x.Nummer)) x.Vermisst = new(Math.Clamp(x.Wo, 0, Letztes), TagNr); else Tot(x, Todesgrund.Krankheit, 20, Array.Empty<Expeditionsteilnehmer>()); }
+    private void OhneMeldung() { foreach (var x in Leute) if (!x.M.Lebt && !x.TotBekannt && x.Vermisst is null) if (_stumm.Contains(x.Nummer)) x.Vermisst = Fehlt(x, Math.Clamp(x.Wo, 0, Letztes)); else Tot(x, Todesgrund.Krankheit, 20, Array.Empty<Expeditionsteilnehmer>()); }
     /// <summary>Feld für Feld gerechnet: Wer dabei gestorben ist, dessen Tod kennt das Team jetzt. Der Schreck derer, die dabei waren, ist dort schon gerechnet.</summary>
     /// <param name="mit">Alle, die auf dieser Etappe waren.</param>
     internal void StarbAufDerEtappe(IReadOnlySet<int> mit, IReadOnlyList<Tourvorfall>? vorfaelle = null)

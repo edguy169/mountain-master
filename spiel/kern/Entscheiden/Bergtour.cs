@@ -142,7 +142,7 @@ public sealed partial class Bergtour
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
         if (g.Unglueck is not null) { g.NotfrageOffen = false; Loese(g); return; }
         if (g.FrageOffen) { g.FrageOffen = g.NeuEntscheiden = false; _wieder = true; Entscheide(g, leute, g.Anlass); _wieder = false; return; }
-        if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
+        if ((g.Jetzt - g.LosAb).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
         // Einer ist kaum noch ansprechbar: Er wäre fast gestorben, und das trifft die anderen (P54)
         foreach (var l in leute) if (!l.FastTot && l.Koerper.KaumAnsprechbar) { l.FastTot = true; foreach (var o in leute) if (!ReferenceEquals(o, l)) Erlebe(g, o, Erlebnis.FastGestorben, 0, l); }
         if (Rettung is not null && NotfallSchritt(g, leute)) return;

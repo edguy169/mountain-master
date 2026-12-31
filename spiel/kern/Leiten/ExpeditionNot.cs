@@ -9,7 +9,9 @@ namespace MountainMaster.Kern.Leiten;
 /// <param name="Von">Zwischen diesem Lager und dem darüber.</param>
 /// <param name="Seit">Tag der Expedition, an dem er losging.</param>
 /// <param name="Aufgegeben">Sie suchen nicht mehr und halten ihn für tot.</param>
-public sealed record Vermisst(int Von, int Seit, bool Aufgegeben = false);
+/// <param name="Verletzt">So schwer war er verletzt, als ihn zuletzt jemand sah oder hörte, 0 bis 4 (RED5, Fund 61).</param>
+/// <param name="Oedem">Wusste man da schon, dass er ein Ödem hat?</param>
+public sealed record Vermisst(int Von, int Seit, bool Aufgegeben = false, int Verletzt = 0, bool Oedem = false);
 
 /// <summary>Wie es um die Zelte in einem Lager steht (P118).</summary>
 public readonly record struct Zeltstand(int Angeschlagen, int Kaputt, int Brauchbar, double SchneeCm, bool Weg);
@@ -25,10 +27,15 @@ public sealed partial class Expedition
     {
         if (_schon is not null || losgegangen.Count == 0) return;
         // Kamen andere zurück, fehlt nur der, den keiner mehr gesehen hat
-        if (losgegangen.Any(Geht)) { foreach (var x in losgegangen) if (_stumm.Contains(x.Nummer) && x.Vermisst is null) x.Vermisst = new(Math.Clamp(x.Wo, 0, Letztes), TagNr); return; }
+        if (losgegangen.Any(Geht)) { foreach (var x in losgegangen) if (_stumm.Contains(x.Nummer) && x.Vermisst is null) x.Vermisst = Fehlt(x, Math.Clamp(x.Wo, 0, Letztes)); return; }
         if (losgegangen.All(x => !x.M.Lebt && x.Vermisst is null && !_stumm.Contains(x.Nummer))) return;
-        int von = Math.Clamp(losgegangen.Min(x => x.Wo), 0, Letztes); foreach (var x in losgegangen) if (!x.M.Spieler && (x.M.Lebt || _stumm.Contains(x.Nummer))) x.Vermisst = new(von, TagNr);
+        int von = Math.Clamp(losgegangen.Min(x => x.Wo), 0, Letztes); foreach (var x in losgegangen) if (!x.M.Spieler && (x.M.Lebt || _stumm.Contains(x.Nummer))) x.Vermisst = Fehlt(x, von);
     }
+    /// <summary>Mitgegeben wird nur, was am Morgen im Lager zu sehen war oder über Funk kam. Was ihm danach passiert ist, weiß niemand.</summary>
+    private Vermisst Fehlt(Expeditionsteilnehmer x, int von) { var (verletzt, oedem) = _gesehen.GetValueOrDefault(x.Nummer); return new(von, TagNr, false, verletzt, oedem); }
+    private readonly Dictionary<int, (int Verletzt, bool Oedem)> _gesehen = new();
+    /// <summary>Jeden Morgen, bevor sie losgehen: So stand es zuletzt um jeden, den andere sehen oder über Funk hören. Eine Verletzung sieht man, ein Ödem nur, wenn er schon als krank gilt.</summary>
+    private void MerkeZustand() { foreach (var x in Da) if (x.Vermisst is null && (Funk || Da.Any(o => o != x && o.Wo == x.Wo))) _gesehen[x.Nummer] = (x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).Select(l => (int)l.Stufe).DefaultIfEmpty(0).Max(), x.Bekannt && Koerperregeln.HatOedem(x.M.Koerper)); }
     private readonly HashSet<int> _stumm = new();         // gestorben, ohne dass es jemand weiß
     /// <summary>War noch jemand dabei, der davon erzählen kann?</summary>
     private static bool Zeuge(Expeditionsteilnehmer x, IReadOnlyList<Expeditionsteilnehmer> dabei) => x.M.Spieler || dabei.Any(o => o != x && Geht(o));
@@ -39,12 +46,13 @@ public sealed partial class Expedition
     /// </summary>
     private void SucheVermisste()
     {
-        foreach (var g in Leute.Where(x => x.Vermisst is { Aufgegeben: false }).GroupBy(x => x.Vermisst!).ToArray())
+        MerkeZustand();
+        foreach (var g in Leute.Where(x => x.Vermisst is { Aufgegeben: false }).GroupBy(x => (x.Vermisst!.Von, x.Vermisst.Seit)).ToArray())
         {
             // Wer sich wieder aufrappelt, kommt selbst ins nächste Lager darunter
             foreach (var x in g.Where(Geht).ToArray()) { x.Vermisst = null; x.Wo = g.Key.Von; Melde("berg.lager_erreicht", 12, x.Wo, werte: new[] { Ort(x.Wo), 12.0 }, dazu: new[] { x.Nummer }); }
             var weg = g.Where(x => x.Vermisst is not null).ToArray(); if (weg.Length == 0) continue; int tage = TagNr - g.Key.Seit; if (tage < (Funk ? 1 : 2)) continue; if (tage == (Funk ? 1 : 2)) { if (Funk) Melde("berg.funk_nichts_von_ihnen", 7, g.Key.Von); Melde("berg.vermisst", 7, g.Key.Von, new[] { weg[0].Nummer }); }
-            int von = g.Key.Von; var b = Berg.Etappe(von, Heute, false); double hoehe = HoeheVon(von + 1), hin = b.Stunden / Basislager.TagStunden; var aussicht = L.Krise.Aussicht(hoehe, Schutz.Biwak, tage, hin); var wetter = Berg.Wetter(Heute); if (wetter == Phase.Sturm) { if (aussicht == HilfeAussicht.Keine && tage > 6) SuchtNichtMehr(weg); continue; }
+            int von = g.Key.Von; var b = Berg.Etappe(von, Heute, false); double hoehe = HoeheVon(von + 1), hin = b.Stunden / Basislager.TagStunden; var aussicht = L.Krise.Aussicht(hoehe, Schutz.Biwak, tage, hin, verletzt: weg.Max(x => x.Vermisst!.Verletzt), oedem: weg.Any(x => x.Vermisst!.Oedem)); var wetter = Berg.Wetter(Heute); if (wetter == Phase.Sturm) { if (aussicht == HilfeAussicht.Keine && tage > 6) SuchtNichtMehr(weg); continue; }
             var sicht = wetter == Phase.Gut ? Bergwetter.Gut : Bergwetter.Schnee; bool Traut(Expeditionsteilnehmer o) { var p = Jetzt(o); return E.Gefahr(p, Sicht(b, p, 2, true) with { ZumZiel = false }) <= E.GrenzeRettung(p, weg.Max(x => o.M.Naehe(x.Nummer)), o.M.Ziel, aussicht); }
             var sucher = Da.Where(o => !o.M.Spieler && Math.Abs(o.Wo - von) <= 1 && Kern.Notfall.Lagerhelfer.Taugt(o) && Traut(o)).OrderBy(o => Math.Abs(o.Wo - von)).ThenByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung)).Take(4).ToArray();
             if (sucher.Length < 2) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); continue; }
@@ -152,10 +160,11 @@ public sealed partial class Expedition
         if (!a.Frei && a.Was is not (Tagwerk.Ruhen or Tagwerk.Frei) && (!_gestern.TryGetValue(ich.Nummer, out var g) || g != (a.Was, a.Nach))) Melde("berg.auftrag", 7, ich.Wo, new[] { Leiter, ich.Nummer }, new[] { Ort(a.Nach) }); _gestern[ich.Nummer] = (a.Was, a.Nach);
     }
 
-    private JsonNode SpeichereNot() => new JsonObject { ["bahnen"] = new JsonArray(_bahnen.OrderBy(s => s).Select(s => (JsonNode?)s).ToArray()), ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["sturm"] = _sturmAntwort, ["sturm_gefragt"] = _sturmGefragt, ["gebrochen"] = new JsonArray(_gebrochen.Order().Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
+    private JsonNode SpeichereNot() => new JsonObject { ["bahnen"] = new JsonArray(_bahnen.OrderBy(s => s).Select(s => (JsonNode?)s).ToArray()), ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0, x.Vermisst.Verletzt, x.Vermisst.Oedem ? 1 : 0)).ToArray()), ["gesehen"] = new JsonArray(_gesehen.Where(p => p.Value.Verletzt > 0 || p.Value.Oedem).OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Verletzt, p.Value.Oedem ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["sturm"] = _sturmAntwort, ["sturm_gefragt"] = _sturmGefragt, ["gebrochen"] = new JsonArray(_gebrochen.Order().Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
     private void LadeNot(JsonObject? o)
     {
-        if (o is null) return; static int[] Z(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); foreach (var v in o["vermisst"]!.AsArray()) { var z = Z(v); Von(z[0]).Vermisst = new(z[1], z[2], z[3] == 1); }
+        if (o is null) return; static int[] Z(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); foreach (var v in o["vermisst"]!.AsArray()) { var z = Z(v); Von(z[0]).Vermisst = new(z[1], z[2], z[3] == 1, z.Length > 4 ? z[4] : 0, z.Length > 5 && z[5] == 1); }
+        foreach (var v in o["gesehen"]?.AsArray() ?? new JsonArray()) { var z = Z(v); _gesehen[z[0]] = (z[1], z[2] == 1); }
         _sturmAntwort = o["sturm"]?.GetValue<bool>(); _sturmGefragt = o["sturm_gefragt"]?.GetValue<int>() ?? -1; foreach (int n in Z(o["stumm"])) _stumm.Add(n); foreach (int n in Z(o["bahnen"])) _bahnen.Add(n); ZurueckVomTod.AddRange(Z(o["zurueck"])); _gebrochen.UnionWith(Z(o["gebrochen"])); foreach (var v in o["gestern"]!.AsArray()) { var z = Z(v); _gestern[z[0]] = ((Tagwerk)z[1], z[2]); }
     }
 }

@@ -17,7 +17,7 @@ public sealed partial class Bergtour
         foreach (int i in g.Nachtplan.Keys.Where(i => i >= g.Stelle).ToArray()) g.Nachtplan.Remove(i); if (g.Abwaerts || g.NurHin || g.NurHinunter || Verlauf.Expedition || g.SeiltAb || g.Leute.Any(l => l.Spieler)) return; var st = g.Auf.Stellen; double ziel = _g.Z[st[^1].FeldBis]; if (ziel < HochAb) return;
         var auf = g.PlanAuf!.StundenAb; var ab = g.PlanAb!; bool AnHuette(int feld) { foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") return true; return false; }
         // Wer an einer Hütte losgeht, hat dort schon geschlafen
-        if (Vorsichtig(auf[0] + ab.Stunden) <= (AnHuette(st[0].FeldVon) ? GipfeltagBis : OhneNachtBis)) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
+        if (Vorsichtig(auf[0] + ab.Stunden) <= (AnHuette(st[0].FeldVon) ? GipfeltagBis : OhneNachtBis)) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.LosAb, ziel).Date.AddHours(17);
         // Plätze, an denen sie gut schlafen, und wie weit es vom Gipfel zurück dorthin ist
         var plaetze = new List<int>(); for (int i = 1; i < st.Count; i++) if (V.SichererPlatz(leute, st[i].FeldVon, g.Zelt, gut)) plaetze.Add(i); if (plaetze.Count == 0) return;
         double Zurueck(int i) { double z = _g.Z[st[i].FeldVon]; for (int k = 0; k < g.Ab.Stellen.Count; k++) if (_g.Z[g.Ab.Stellen[k].FeldVon] <= z + 30) return ab.Stunden - ab.StundenAb[k]; return ab.Stunden; }
@@ -80,14 +80,14 @@ public sealed partial class Bergtour
     private bool SchlaeftImFels(Berggruppe g, List<Mitglied> leute)
     {
         if (g.Abwaerts || g.NurHin || g.Verirrt || Verlauf.Expedition || g.Stelle >= g.Weg.Stellen.Count || leute.Any(l => l.Spieler)) return false; var st = g.Weg.Stellen[g.Stelle]; if (!st.Klettern || !V.Lage(g.Feld, g.Jetzt).Dunkel) return false;
-        var rast = Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var wach = rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr); if ((g.Jetzt - wach).TotalHours < E.R.ImFels.WachBis || g.PlanAuf!.StundenAb[g.Stelle] < E.R.ImFels.FertigIn || g.PlanAuf.Stunden < E.R.ImFels.WachBis) return false;      // Touren, die an einem Tag gehen, kehren zur Umkehrzeit um
+        var rast = Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var wach = rast is null ? g.LosAb : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr); if ((g.Jetzt - wach).TotalHours < E.R.ImFels.WachBis || g.PlanAuf!.StundenAb[g.Stelle] < E.R.ImFels.FertigIn || g.PlanAuf.Stunden < E.R.ImFels.WachBis) return false;      // Touren, die an einem Tag gehen, kehren zur Umkehrzeit um
        
         if (g.PlanAuf.Stunden <= E.R.ImFels.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= E.R.ImFels.OhneSchlafAb)) return false; if (!V.KannSchlafen(leute, g.Feld, g.Zelt, g.Jetzt)) return false;
         if (rast is null && !g.Neuland)
         {
             // Was sie wollten, haben sie zu Hause geschätzt, mit dem Irrtum aus P68. Wer große Wände nicht kennt, hat die Zeit für die Säcke nicht mitgerechnet
             var w = E.R.ImFels; var fuehrt = Planer(g); bool kennt = !g.Nachziehen || leute.Max(l => l.Koerper.Koennen(Faehigkeit.Fels)) >= w.KenntAb;
-            double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.Beginn).TotalHours) * (kennt ? 1 : w.NachziehenMal); if (Rettung is not null) wollten = Rettung.Regeln.Schaetzt(wollten, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)), _w.Uniform(-1, 1));
+            double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.LosAb).TotalHours) * (kennt ? 1 : w.NachziehenMal); if (Rettung is not null) wollten = Rettung.Regeln.Schaetzt(wollten, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)), _w.Uniform(-1, 1));
             double chance = Math.Clamp((w.Genug - geschafft / Math.Max(.1, wollten)) / (w.Genug - w.WenigerAls), 0, 1);
             if (_w.Random() < chance && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur)) { KehreUm(g); return true; }
         }

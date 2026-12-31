@@ -203,18 +203,18 @@ public sealed partial class Bergtour
         if (Funkt(g) && jemand && HoertWer(g))
         {
             for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
-            if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); n.Entschieden = false; HoerenDavon(g, null); return; }
+            if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); Gesehen(g); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
         foreach (int nr in n.Boten)
         {
             var b = Gruppen[nr]; if (n.Angerufen is { } um && g.Jetzt >= um) { Angerufen(b, g, n); return; }
             if (b.Stand is not (Gruppenstand.Unten or Gruppenstand.AmZiel or Gruppenstand.Gerettet) || !b.Lebende.Any()) continue; var da = b.Jetzt.AddDays(Leiten.Krise.MeldungTage(false, Rettung!.GehtageBisTelefon)); if (g.Jetzt < da) continue;
-            n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(b, "berg.hilfe_gerufen", new[] { b.Lebende.First().Nummer }); n.Entschieden = false; HoerenDavon(g, b); return;
+            n.Gemeldet = g.Jetzt; Gesehen(g); Melde(b, "berg.hilfe_gerufen", new[] { b.Lebende.First().Nummer }); n.Entschieden = false; HoerenDavon(g, b); return;
         }
     }
 
     /// <summary>Der Anruf gilt, auch wenn dem Boten danach selbst etwas passiert ist oder er inzwischen bei einer anderen Gruppe ist, bevor die Gruppe oben so weit war.</summary>
-    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); var bote = wer.Lebende.FirstOrDefault(l => l.Koerper.EntscheidetMit) ?? wer.Lebende.FirstOrDefault() ?? wer.Leute.FirstOrDefault(); if (bote is not null) Melde(wer, "berg.ruft_an", new[] { bote.Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
+    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; Gesehen(g); var bote = wer.Lebende.FirstOrDefault(l => l.Koerper.EntscheidetMit) ?? wer.Lebende.FirstOrDefault() ?? wer.Leute.FirstOrDefault(); if (bote is not null) Melde(wer, "berg.ruft_an", new[] { bote.Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
 
     /// <summary>Wer aus derselben Tour ein Funkgerät hat oder unten ist, erfährt, dass oben etwas passiert ist (P54, P178).</summary>
     private void HoerenDavon(Berggruppe g, Berggruppe? bote) { foreach (var x in Gruppen) if (!ReferenceEquals(x, g) && !ReferenceEquals(x, bote) && x.Lebende.Any() && (x.Funk && x.Stand == Gruppenstand.Unterwegs || x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel)) Melde(x, "berg.unfall_gehoert"); }
@@ -505,11 +505,11 @@ public sealed partial class Bergtour
 
     private static void SpeichereNot(JsonObject o, Berggruppe g)
     {
-        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
+        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen, g.GesehenVerletzt, g.GesehenOedem); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
     }
     private static void LadeNot(JsonObject o, Berggruppe g)
     {
         if (o["not"] is JsonObject n) g.Not = Notlage.Laden(n); if (o["unglueck"] is JsonObject ug) g.Unglueck = Unglueck.Laden(ug); g.LosUm = o["los"]?.GetValue<DateTime>(); g.Bescheid = o["bescheid"]?.GetValue<bool>(); if (o["suche"] is JsonObject s) g.Suche = Kern.Notfall.Suche.Laden(s); g.Medizin = o["medizin"]?.GetValue<int>() ?? 0; if (o["geborgen"] is JsonArray ge) g.Geborgen.AddRange(Nummern(ge));
-        if (o["gesehen"] is JsonArray z) (g.GesehenFeld, g.GesehenUm, g.ToteBesprochen) = (z[0]!.GetValue<int>(), z[1]!.GetValue<DateTime>(), z[2]!.GetValue<int>()); else g.GesehenUm = g.Beginn;
+        if (o["gesehen"] is JsonArray { Count: > 4 } zu) (g.GesehenVerletzt, g.GesehenOedem) = (zu[3]!.GetValue<int>(), zu[4]!.GetValue<bool>()); if (o["gesehen"] is JsonArray z) (g.GesehenFeld, g.GesehenUm, g.ToteBesprochen) = (z[0]!.GetValue<int>(), z[1]!.GetValue<DateTime>(), z[2]!.GetValue<int>()); else g.GesehenUm = g.Beginn;
     }
 }
