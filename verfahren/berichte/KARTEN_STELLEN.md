@@ -189,7 +189,9 @@ Am Eiger liegen einige Stellen auf demselben Feld (Drittes Eisfeld und Todesbiwa
 
 ### Prüfungen
 
-PRUEF2
+- Alle 320 Karten laden im Spiel, dabei sind die Etappenblätter neu geschrieben. Die schon gefundenen Linien darauf blieben, nur die Blätter von Mount Everest, Cho Oyu und Broad Peak wurden ganz neu gesucht.
+- Die Kartenprüfung lief auf neun der 317 Karten ganz, fünf davon mit berichtigten Lagern von den zehn, alle FERTIG ja. Auf allen anderen lief nur der Vergleich mit der alten Karte und die neue Prüfung der Lagerplätze.
+- Betroffene Spielprüfungen einzeln gelaufen, kein Gesamtlauf. Rot sind drei, alle aus demselben Grund und nicht von den Karten: Die neue Datei `expeditionen` in `daten` ist in der Pflichtliste noch nicht eingetragen und noch nicht mitgezählt (`DatenTests` zwei, `BrueckeTests` eine). Das gehört dem Chat WM-ZEIT.
 
 ### Fragen
 
