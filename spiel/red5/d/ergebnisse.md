@@ -77,3 +77,25 @@ Schwere A: 16 von 16 bestätigt.
 | P5-E11 | bestätigt | schlafen.py 600 | 213 von 600 Nachtlager am Vormittag |
 | P5-E12 | bestätigt | abenteuer sahara_nord_sued Saat 1 bis 30; wueste.py | 22 von 30 mit Fluss |
 | P5-E13 | bestätigt | bergspur mittellegi 485 | unten 2327 m, dann 20 h zurück auf 3329 m |
+
+## Prüfer 8, Schwere A und B
+
+| Alt | Urteil | Beleg |
+|---|---|---|
+| P8-F21 (A) | bestätigt | Tests --filter Fixseil: Fixseile_altern_und_reissen ist ROT (0,34 erwartet, 0,08). Bewegung/Fixseile.cs 94 teilt durch 30 |
+| P8-F30 (A) | bestätigt (Code) | Abenteuer/Abenteuerkarte.cs Liste liest ohne Auffangen. Keine kaputte Kopie gebaut |
+| P8-F1 | bestätigt (Code) | SpielwerteTour.cs 100, Koerper/Verletzungen.cs 232: Krankheit zählt nicht, Anzeige "rested" |
+| P8-F2 | bestätigt | wie P1-44 |
+| P8-F3 | bestätigt (Code) | BergtourEntscheiden.cs 289, Bergtour.cs 177 geben Uhr(g) |
+| P8-F4 | bestätigt (Text) | texte/abenteuer.en.json "{km} km" |
+| P8-F7 | bestätigt | massen expedition 0 30: eigene Figur Flasche leer 0 von 12, krank 0 von 25 mit Satz. Leiten/Expedition.cs 59 Meldungen liest niemand |
+| P8-F12 | bestätigt | massen absage 1 20: 17 von 17 KriseOhneAusweg. ExpeditionMorgen.cs 233. Doppelt mit P1-34, P3-F11 |
+| P8-F18 | bestätigt (Code) | SpielwerteZiel.cs 41: Alpin (0,0) |
+| P8-F19 | bestätigt (Code) | BergtourEntscheiden.cs 140: nur frei, keine Not |
+| P8-F20 | bestätigt | BessereAus, Bemerkt ohne Aufrufer. Fixseile.cs 127-138 |
+| P8-F23 | bestätigt | wie P2-F1 |
+| P8-F25 | bestätigt | red5/g/werte: Lawine 1 zu 100000 statt 20000, Wechte 1 zu 100 statt 10. daten/gefahren.json |
+| P8-F26 | bestätigt | massen mit G_KG: 6,00 kg in allen Jahren 1963 bis 1996. Weltjahr.SauerstoffflascheKg ohne Leser |
+| P8-F28 | bestätigt (Code) | Koerper/Koerperregeln.cs 211: ohne Schalter |
+| P8-F31 | bestätigt (Code) | so festgelegt, Entscheidung für den Auftraggeber |
+| P8-F32 | bestätigt (Code) | Seiten/Spiel/Reiseziele.cs 57 wirft den Ladebericht weg |
