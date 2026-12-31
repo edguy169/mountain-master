@@ -1,12 +1,16 @@
-# Mountain Master Coding-Plan World Mode v15
+# Mountain Master Coding-Plan World Mode v16
 
-Dec 25, 2026 · @Pascal
+31.12.2026
 
-## Pause seit 26.12.2026
+## Wo es steht
 
-Der Auftraggeber hat den World Mode angehalten, das Limit ist knapp und das Eichen der Berge geht vor. Was schon läuft, wird fertig (RED4-C und P350 bei der Planung). Danach startet nichts Neues, bis er es sagt.
+Die Pause vom 26.12.2026 ist vorbei. Schritt 1 bis 6 sind fertig, zuletzt FIX-11.
 
-**So geht es danach weiter:** FIX-11 (mit den Funden aus RED 4), dann Expeditionen und Seiten, Ereignisse zuhause, RED 5 mit Beheben, Probekarrieren und Eichen der Welt.
+| Schritt | Was | Stand |
+| --- | --- | --- |
+| 7 | Expeditionen, Seiten, Ereignisse zuhause mit schlichten Arbeitstexten | Expeditionen freigegeben, Seiten warten auf S4e und S6 |
+| Texte | Englisch und Deutsch, macht der Textchat nach den Texten am Berg | wartet |
+| 8 | RED für das Ganze, Welt eichen, Probekarrieren, zuletzt fertig zum Veröffentlichen (Installer, Updates) | wartet, bis der Expedition Mode geeicht ist |
 
 ## Ziel und Umfang
 
@@ -66,7 +70,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM8.1 | RED 5 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
 | WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A7, A16, A27, A30, A33, A34, A43, A44, A45, A46, A51 | WM8.1 |
 | WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
-| WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A8 (mehr Kletterer aus Nepal und Pakistan), A9, A41 (Sperrjahre), A42 (Urlaub je Land) | keine | WM8.3 |
+| WM8.4 | Fertig zum Veröffentlichen | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A8 (mehr Kletterer aus Nepal und Pakistan), A9, A41 (Sperrjahre), A42 (Urlaub je Land) | keine | WM8.3 |
 
 ## Ablauf
 
