@@ -200,3 +200,8 @@ Die 40 verdrehten Stellen aus dem Protokoll sind laut Auftrag nicht gemacht.
 | P7-F6 | bestätigt (Code) | NeuerKletterer._liste nicht gespeichert |
 | P7-F8 | bestätigt | bericht 88 209: "free" fehlt nach dem Laden |
 | P7-F9 | bestätigt | ladebei 94 257: "A spot at 6,050 m" statt "Camp 1 above the Icefall" |
+
+## Lücken, selbst geprüft
+
+- Bewölkung hält keinen auf (red5/d/wolken.py): in K2 Saat 5 und 7 wartet die Expedition an 3 von 6 bewölkten Tagen mit "weather is too bad".
+- Zeitfolge der Meldungen: Expedition 1031 von 4830, Abenteuer 30 von 3551 Meldungen mit früherer Zeit als die davor (massen expedition 0 30, abenteuer 0 40).
