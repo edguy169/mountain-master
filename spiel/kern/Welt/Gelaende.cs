@@ -150,7 +150,7 @@ public sealed class Gelaende
         m.PaareFreigeben();
 
         Grund = this; Feldgrund = this; SchlageRoutenNach();
-        _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
+        _orteAmFeld = Orte.Where(o => o.Feld >= 0 && o.Art != "verweis").GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
         _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
         foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
         _felderNah = new Umkreis(X, Y, 100);
@@ -262,7 +262,7 @@ public sealed class Gelaende
     {
         var l = _orteNah.Suche(x, y, meter);
         double Weit(int i) { double dx = Orte[i].X - x, dy = Orte[i].Y - y; return dx * dx + dy * dy; }
-        l.Sort((a, b) => Weit(a) is var u && Weit(b) is var v && u != v ? u.CompareTo(v) : a.CompareTo(b));
+        l.RemoveAll(i => Orte[i].Art == "verweis"); l.Sort((a, b) => Weit(a) is var u && Weit(b) is var v && u != v ? u.CompareTo(v) : a.CompareTo(b));
         return l;
     }
     /// <summary>Nummern aller Gipfel samt Nebengipfeln.</summary>

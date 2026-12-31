@@ -58,6 +58,7 @@ namespace MountainMaster.Kern.Entscheiden
 {
     public sealed partial class Bergtour
     {
+        private static bool Trupp(string s) => s is "danach.trupp_steigt_auf" or "danach.trupp_kommt_nicht_hin" or "danach.trupp_verunglueckt";
         /// <summary>Was die anderen von der Gruppe dieses Menschen erfuhren, der Reihe nach. Ein Satz je Schritt der Suche, die Tage ohne Ergebnis zusammengezählt.</summary>
         internal void WasDraussenGeschah(int wer, List<Nachzeile> l)
         {
@@ -68,12 +69,12 @@ namespace MountainMaster.Kern.Entscheiden
                 int fremd = d.Wer.FirstOrDefault(nr => nr > 0 && g.Leute.All(m => m.Nummer != nr)); string? was = d.Kennung switch
                 {
                     "berg.vermisst" => null, "berg.suche" => "danach.suche_leute", "notfall.rettung_sucht" => "danach.suche_retter", "berg.suche_nichts" => null, "berg.suche_aufgegeben" => "danach.aufgegeben", "notfall.fuer_tot_gehalten" => "danach.fuer_tot", "berg.gefunden_tot" => "danach.gefunden_tot", "notfall.rettung_findet_tot" => "danach.retter_tot", "berg.gefunden_lebend" => "danach.gefunden_lebend", "notfall.rettung_findet_lebend" => "danach.retter_lebend",
-                    "suche.gesehen_heute" => "danach.wo_gesehen", "suche.plan_bekannt" => "danach.wo_plan", "suche.nur_richtung" => "danach.wo_richtung",
-                    "notfall.hubschrauber_kommt" or "notfall.hubschrauber_nicht_bis_hier" or "notfall.trupp_steigt_auf" or "notfall.trupp_kommt_nicht_hin" or "notfall.trupp_verunglueckt" or "notfall.helfer_verunglueckt" or "notfall.helfer_brechen_auf" or "notfall.freiwillige_kommen" or "notfall.bergrettung_kommt" => "danach." + d.Kennung[8..], _ => null,
+                    "wo:gesehen_heute" => "danach.wo_gesehen", "wo:plan_bekannt" => "danach.wo_plan", "wo:nur_richtung" => "danach.wo_richtung",
+                    "notfall.hubschrauber_kommt" => "danach.hubschrauber_kommt", "notfall.hubschrauber_nicht_bis_hier" => "danach.hubschrauber_nicht_bis_hier", "notfall.trupp_steigt_auf" => "danach.trupp_steigt_auf", "notfall.trupp_kommt_nicht_hin" => "danach.trupp_kommt_nicht_hin", "notfall.trupp_verunglueckt" => "danach.trupp_verunglueckt", "notfall.helfer_verunglueckt" => "danach.helfer_verunglueckt", "notfall.helfer_brechen_auf" => "danach.helfer_brechen_auf", "notfall.freiwillige_kommen" => "danach.freiwillige_kommen", "notfall.bergrettung_kommt" => "danach.bergrettung_kommt", _ => null,
                 };
                 if (d.Kennung == "berg.vermisst") { var o = Wartende(g).FirstOrDefault(m => !g.Leute.Contains(m)); l.Add(o is not null ? new("danach.vermisst_partner", d.Tag, o.Nummer) : new(g.Bescheid != false ? "danach.vermisst_angesagt" : "danach.vermisst_zuhause", d.Tag)); continue; }
                 if (d.Kennung == "berg.suche_nichts") { if (d.Tag != tag || nichts == 0) nichts++; tag = d.Tag; continue; }
-                if (was is null || was.StartsWith("danach.trupp", StringComparison.Ordinal) && !schon.Add(was + d.Tag.DayNumber) || !was.StartsWith("danach.trupp", StringComparison.Ordinal) && !schon.Add(was)) continue; Nichts(); letztes = l.Count; l.Add(new(was, d.Tag, fremd));
+                if (was is null || Trupp(was) && !schon.Add(was + d.Tag.DayNumber) || !Trupp(was) && !schon.Add(was)) continue; Nichts(); letztes = l.Count; l.Add(new(was, d.Tag, fremd));
             }
             Nichts(); if (zeuge is not null) { var v = Verlauf.Vorfaelle.LastOrDefault(x => x.Kletterer == wer && x.Art == Vorfallart.Tot); l.Insert(0, new("danach.zeuge", v?.Tag ?? DateOnly.FromDateTime(g.Jetzt), zeuge.Nummer)); } else if (g.Not is { Gemeldet: { } wann }) l.Insert(0, new("danach.gemeldet", DateOnly.FromDateTime(wann)));
         }

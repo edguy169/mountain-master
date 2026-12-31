@@ -11,7 +11,7 @@ public static class FestsitzenTests
 {
     private const string Frei = "Freerider";
     /// <summary>Mitten in der Wand, die nächste Stelle ist schwer. Auf einem Absatz oder an kleinen Griffen.</summary>
-    private static int Wo(Gelaende g, Weg w, bool band) { for (int i = w.Stellen.Count / 3; i < w.Stellen.Count; i++) if (w.Stellen[i].Klettern && w.Stellen[i].Wert >= 7 && (band ? w.Stellen[i - 1].Ort >= 0 && g.Steil[w.Stellen[i].FeldVon] >= 35 && (g.Lager[w.Stellen[i].FeldVon] < 1 || g.Steil[w.Stellen[i].FeldVon] >= 60) : w.Stellen[i - 1].Ort < 0 && g.Steil[w.Stellen[i].FeldVon] >= 70)) return i; throw new InvalidOperationException("keine Stelle " + band); }
+    internal static int Wo(Gelaende g, Weg w, bool band) { for (int i = w.Stellen.Count / 3; i < w.Stellen.Count; i++) if (w.Stellen[i].Klettern && w.Stellen[i].Wert >= 7 && (band ? w.Stellen[i - 1].Ort >= 0 && g.Steil[w.Stellen[i].FeldVon] >= 35 && (g.Lager[w.Stellen[i].FeldVon] < 1 || g.Steil[w.Stellen[i].FeldVon] >= 60) : w.Stellen[i - 1].Ort < 0 && g.Steil[w.Stellen[i].FeldVon] >= 70)) return i; throw new InvalidOperationException("keine Stelle " + band); }
 
     [Pruefung("test")]
     public static void Auf_einem_Band_steht_man_Stunden_an_kleinen_Griffen_Minuten()

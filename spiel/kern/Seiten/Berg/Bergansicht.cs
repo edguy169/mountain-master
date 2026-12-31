@@ -247,8 +247,8 @@ public sealed partial class Bergansicht
             bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette" || berg && o.Art == "scharte";
             if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
-            // Lager einer bestimmten Expedition („Lager 5 der Briten 1953“) sind keine Wegpunkte, davon stehen am Everest Hunderte
-            if (berg && platz && System.Text.RegularExpressions.Regex.IsMatch(name, @"\b1[89]\d\d\b|\b20\d\d\b")) continue;
+            // Lagerplätze, die nur eine bestimmte Expedition benutzt hat, sind keine Wegpunkte, davon stehen am Everest Hunderte
+            if (berg && platz && o.Expedition) continue;
             if (berg && name != q.Berg && (o.Feld < 0 || !AnDerLinie(o.Feld, weg, platz ? NahAmWegM : GipfelNahM))) continue;
             if (malen && !berg && (gipfel ? name != q.Berg : o.Feld < 0 || !AnDerLinie(o.Feld, linie))) continue;
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe

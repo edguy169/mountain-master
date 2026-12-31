@@ -1,0 +1,354 @@
+# Wörterbuch für die Namen der Lagerplätze. Je Zeile: Wort | Geschlecht | englisch | wo man steht (auf, in, an, bei) | englisches Wort für "an" und "in" (on, at, in, by)
+# Zusammengesetzte Himmelsrichtungen (Südostgrat) und Eigennamen mit Bindestrich (Abruzzi-Gletscher) macht das Programm selbst.
+grat|m|ridge|auf|on|on
+wand|f|face|in|on|on
+pfeiler|m|pillar|auf|on|on
+sporn|m|spur|auf|on|on
+flanke|f|flank|in|on|on
+rippe|f|rib|auf|on|on
+couloir|n|couloir|in|in|in
+kante|f|arête|auf|on|on
+schulter|f|shoulder|auf|on|on
+sattel|m|col|auf|at|at
+scharte|f|notch|in|at|in
+col|m|col|auf|at|at
+gipfel|m|summit|auf|at|at
+rinne|f|gully|in|in|in
+seite|f|side|auf|on|on
+gletscher|m|glacier|auf|on|on
+kar|n|cirque|in|in|in
+kessel|m|cirque|in|in|in
+moräne|f|moraine|auf|on|on
+rampe|f|ramp|auf|on|on
+hang|m|slope|auf|on|on
+Grat|m|ridge|auf|on|on
+Wand|f|face|in|on|on
+Pfeiler|m|pillar|auf|on|on
+Sporn|m|spur|auf|on|on
+Flanke|f|flank|in|on|on
+Rippe|f|rib|auf|on|on
+Couloir|n|couloir|in|in|in
+Schulter|f|shoulder|auf|on|on
+Sattel|m|col|auf|at|at
+Scharte|f|notch|in|at|in
+Rinne|f|gully|in|in|in
+Gletscher|m|glacier|auf|on|on
+Kar|n|cirque|in|in|in
+Kessel|m|cirque|in|in|in
+Moräne|f|moraine|auf|on|on
+Rampe|f|ramp|auf|on|on
+Tal|n|valley|in|in|in
+Pass|m|pass|auf|at|at
+Plateau|n|plateau|auf|on|on
+Hochplateau|n|high plateau|auf|on|on
+Fuß|m|foot|an|at|at
+Rand|m|edge|an|at|at
+Ende|n|end|an|at|at
+Beginn|m|start|an|at|at
+Eingang|m|entrance|in|at|in
+See|m|lake|an|by|in
+Seen|p|lakes|an|by|in
+Seeufer|n|lake shore|an|on|on
+Gletschersee|m|glacier lake|an|by|in
+Eissee|m|ice lake|an|by|in
+Westufer|n|west bank|an|on|on
+Ostende|n|east end|an|at|at
+Südwestende|n|southwest end|an|at|at
+Kopf|m|head|an|at|at
+Oberrand|m|upper edge|an|at|at
+Wandrand|m|edge of the face|an|at|at
+Wandfuß|m|foot of the face|an|at|at
+Westfuß|m|west foot|an|at|at
+Vulkanfuß|m|foot of the volcano|an|at|at
+Schutthang|m|scree slope|auf|on|on
+Schuttkegel|m|debris cone|auf|on|on
+Seitenmoräne|f|lateral moraine|auf|on|on
+Westmoräne|f|west moraine|auf|on|on
+Endmoräne|f|terminal moraine|auf|on|on
+Mittelmoräne|f|medial moraine|auf|on|on
+Moränenfläche|f|level ground on the moraine|auf|on|on
+Moränenabsatz|m|moraine shelf|auf|on|on
+Firnfläche|f|snowfield|auf|on|on
+Firnabsatz|m|snow ledge|auf|on|on
+Eisfläche|f|level ice|auf|on|on
+Eisabsatz|m|ice ledge|auf|on|on
+Felsterrasse|f|rock terrace|auf|on|on
+Felsabsatz|m|rock ledge|auf|on|on
+Geröllfläche|f|gravel flat|auf|on|on
+Geröllabsatz|m|scree shelf|auf|on|on
+Wiese|f|meadow|auf|on|on
+Wiesen|p|meadows|auf|on|on
+Waldplatz|m|clearing in the forest|auf|in|in
+Eisbruch|m|icefall|in|in|in
+Eisfall|m|icefall|in|in|in
+Eisabbruch|m|ice cliff|auf|at|on
+Eiswand|f|ice wall|in|on|on
+Eisstufe|f|ice step|auf|at|on
+Eisstufen|p|ice steps|auf|on|on
+Eishang|m|ice slope|auf|on|on
+Eisfeld|n|icefield|auf|on|on
+Eisfelder|p|icefields|auf|on|on
+Eisfeldern|p|icefields|auf|on|on
+Eisgrat|m|ice ridge|auf|on|on
+Eisrampe|f|ice ramp|auf|on|on
+Eisrinne|f|ice gully|in|in|in
+Eiscouloir|n|ice couloir|in|in|in
+Eisriegel|m|ice barrier|auf|at|on
+Eisbarriere|f|ice barrier|auf|at|on
+Eisbuckel|m|ice hump|auf|on|on
+Eisbuckeln|p|ice humps|auf|on|on
+Eiskanzel|f|ice pulpit|auf|on|on
+Eisturm|m|ice tower|auf|on|on
+Eissporn|m|ice spur|auf|on|on
+Eisdom|m|Ice Dome|auf|on|on
+Eisbecken|n|ice basin|in|in|in
+Eisfahne|f|ice streak|auf|on|on
+Eis|n|ice|auf|on|on
+Eisblöcken|p|ice blocks|bei|at|in
+Eishöhle|f|ice cave|in|in|in
+Serac|m|serac|auf|at|on
+Seracs|p|seracs|bei|at|among
+Seracsperre|f|serac barrier|bei|at|in
+Serachang|m|serac slope|auf|on|on
+Randkluft|f|bergschrund|an|at|in
+Bergschrund|m|bergschrund|an|at|in
+Spalte|f|crevasse|in|at|in
+Gletscherspalte|f|crevasse|in|at|in
+Schneehöhlen|p|snow caves|in|in|in
+Schneehöhle|f|snow cave|in|in|in
+Schneefeld|n|snowfield|auf|on|on
+Schneefelds|n|snowfield|auf|on|on
+Schneehänge|p|snow slopes|auf|on|on
+Schneehängen|p|snow slopes|auf|on|on
+Schneegrat|m|snow ridge|auf|on|on
+Schneekamm|m|snow crest|auf|on|on
+Schneerinne|f|snow gully|in|in|in
+Schneeschulter|f|snow shoulder|auf|on|on
+Schneeabsatz|m|snow ledge|auf|on|on
+Schneeterrasse|f|snow terrace|auf|on|on
+Schneeplateau|n|snow plateau|auf|on|on
+Schneekuppe|f|snow dome|auf|on|on
+Schneedom|m|snow dome|auf|on|on
+Schneepilzen|p|snow mushrooms|bei|at|at
+Schneeband|n|snow band|auf|on|on
+Schneesattel|m|snow col|auf|at|at
+Schnee|m|snow|in|on|in
+Schneegrenze|f|snow line|an|at|at
+Wächte|f|cornice|auf|on|on
+Wechte|f|cornice|auf|on|on
+Firngrat|m|snow ridge|auf|on|on
+Firnmulde|f|snow hollow|in|in|in
+Firnrücken|m|snow rise|auf|on|on
+Firnkuppel|f|snow dome|auf|on|on
+Hängegletscher|m|hanging glacier|auf|on|on
+Seitengletscher|m|side glacier|auf|on|on
+Gletscherplateau|n|glacier plateau|auf|on|on
+Gletscherbecken|n|glacier basin|in|in|in
+Gletscherterrasse|f|glacier terrace|auf|on|on
+Gletscherzunge|f|glacier tongue|an|at|at
+Gletschergabel|f|fork of the glacier|an|at|at
+Gletscherbiegung|f|bend of the glacier|an|at|at
+Gletschermulde|f|glacier hollow|in|in|in
+Gletscherende|n|end of the glacier|an|at|at
+Gletscherarm|m|arm of the glacier|auf|on|on
+Gletscherast|m|arm of the glacier|auf|on|on
+Westast|m|west arm|auf|on|on
+Nordarm|m|north arm|auf|on|on
+Zunge|f|tongue|an|at|at
+Zungenende|n|snout|an|at|at
+Felsband|n|rock band|auf|at|on
+Felsbänder|p|rock bands|auf|at|on
+Felsbändern|p|rock bands|auf|at|on
+Felsvorsprung|m|rock outcrop|auf|at|on
+Felssporn|m|rock spur|auf|on|on
+Felspfeiler|m|rock pillar|auf|on|on
+Felsgrat|m|rock ridge|auf|on|on
+Felsleiste|f|rock shelf|auf|on|on
+Felsriegel|m|rock barrier|auf|at|on
+Felsbarriere|f|rock barrier|auf|at|on
+Felsklippe|f|rock cliff|auf|at|on
+Felsblock|m|boulder|bei|at|on
+Block|m|boulder|bei|at|on
+Felsnische|f|rock niche|in|in|in
+Felsnase|f|rock nose|auf|on|on
+Felsplatten|p|rock slabs|auf|on|on
+Felsrippe|f|rock rib|auf|on|on
+Felsstufe|f|rock step|auf|at|on
+Felssattel|m|rock saddle|auf|at|at
+Felsturm|m|rock tower|auf|at|on
+Felszahn|m|rock tooth|auf|at|on
+Felsinsel|f|rock island|auf|on|on
+Felswand|f|rock wall|in|on|on
+Felsen|p|rocks|in|at|in
+Felsende|n|end of the rocks|an|at|at
+Felspyramide|f|rock pyramid|auf|at|on
+Fels|m|rock|auf|on|in
+Granitpfeiler|m|granite pillar|auf|on|on
+Granitband|n|granite band|auf|on|on
+Granit|m|granite|auf|on|in
+Band|n|ledge|auf|on|on
+Biwakband|n|bivouac ledge|auf|on|on
+Balkon|m|balcony|auf|on|on
+Absatz|m|ledge|auf|on|on
+Terrasse|f|terrace|auf|on|on
+Plattform|f|platform|auf|on|on
+Biwakplattform|f|bivouac platform|auf|on|on
+Zeltplattform|f|tent platform|auf|on|on
+Stelle|f|spot|auf|at|at
+Mulde|f|hollow|in|in|in
+Becken|n|basin|in|in|in
+Turm|m|tower|auf|on|on
+Gendarm|m|gendarme|bei|at|at
+Gendarmen|m|gendarme|bei|at|at
+Überhang|m|overhang|bei|at|at
+Überhangs|m|overhang|bei|at|at
+Kamin|m|chimney|in|in|in
+Headwall|f|headwall|in|on|on
+Stufe|f|step|auf|on|on
+Engstelle|f|narrows|an|at|in
+Querung|f|traverse|auf|on|on
+Schlüsselstelle|f|crux|an|at|at
+Kletterei|f|climbing|an|at|in
+Mischwand|f|mixed wall|in|on|on
+Gipfelgrat|m|summit ridge|auf|on|on
+Gipfelwand|f|summit face|in|on|on
+Gipfelrinne|f|summit gully|in|in|in
+Gipfelpyramide|f|summit pyramid|auf|at|on
+Gipfelpfeiler|m|summit pillar|auf|at|on
+Gipfelaufbau|m|summit block|auf|at|on
+Gipfelplateau|n|summit plateau|auf|on|on
+Gipfelhochfläche|f|summit plateau|auf|on|on
+Gipfelkessel|m|summit basin|in|in|in
+Gratgipfel|m|ridge summit|auf|at|on
+Gratrücken|m|crest of the ridge|auf|on|on
+Gratansatz|m|base of the ridge|an|at|at
+Seitengrat|m|side ridge|auf|on|on
+Messergrat|m|knife-edge ridge|auf|on|on
+Hauptgrat|m|main ridge|auf|on|on
+Mittelgrat|m|central ridge|auf|on|on
+Nebengipfel|m|subsidiary summit|auf|at|on
+Nebenrippe|f|side rib|auf|on|on
+Seitenkessel|m|side cirque|in|in|in
+Vorgipfel|m|foresummit|auf|at|on
+Pfeilerkopf|m|top of the pillar|auf|on|on
+Sporngipfel|m|top of the spur|auf|at|on
+Sporneskante|f|crest of the spur|auf|on|on
+Schlussrinne|f|final gully|in|in|in
+Lawinenrinne|f|avalanche gully|in|in|in
+Kamm|m|crest|auf|on|on
+Rücken|m|broad ridge|auf|on|on
+Höcker|m|hump|auf|on|on
+Dom|m|dome|auf|on|on
+Einschnitt|m|notch|in|at|in
+Ecke|f|corner|an|at|in
+Teil|m|part|auf|on|in
+Zusammenfluss|m|confluence|an|at|at
+Zufluss|m|tributary|an|at|at
+Zusammentreffen|n|junction|an|at|at
+Verebnung|f|flat|auf|on|on
+Westkessel|m|west cirque|in|in|in
+Hängetal|n|hanging valley|in|in|in
+Westtal|n|west valley|in|in|in
+Südtal|n|south valley|in|in|in
+Nordkar|n|north cirque|in|in|in
+Ostkar|n|east cirque|in|in|in
+Talboden|m|valley floor|auf|on|on
+Bachbett|n|stream bed|in|in|in
+Alm|f|alp|auf|on|on
+Yakweide|f|yak pasture|auf|on|on
+Weidegrund|m|pasture|auf|on|on
+Weideplatz|m|pasture|auf|on|on
+Waldgrenze|f|treeline|an|at|at
+Wald|m|forest|in|in|in
+Waldes|m|forest|in|in|in
+Ufer|n|shore|an|on|on
+Strand|m|beach|an|on|on
+Meer|n|sea|an|by|in
+Meereis|n|sea ice|auf|on|on
+Dorf|n|village|bei|at|in
+Bruchlinie|f|fracture line|an|at|at
+Labyrinth|n|labyrinth|bei|at|in
+Teehaus|n|teahouse|bei|at|at
+Türmen|p|towers|bei|at|at
+Kegel|m|cone|auf|on|on
+Kegels|m|cone|auf|on|on
+Westen|m|west|in|in|in
+Osten|m|east|in|in|in
+Norden|m|north|in|in|in
+Süden|m|south|in|in|in
+Südwesten|m|southwest|in|in|in
+Nordwesten|m|northwest|in|in|in
+Nordosten|m|northeast|in|in|in
+Berg|m|mountain|an|on|on
+Berges|m|mountain|an|on|on
+Bergs|m|mountain|an|on|on
+Biwakplatz|m|bivouac site|auf|at|at
+Biwakplätze|p|bivouac sites|auf|at|at
+Lagerplatz|m|campsite|auf|at|at
+Lagerplätze|p|campsites|auf|at|at
+Zeltplatz|m|campsite|auf|at|at
+Zeltplätze|p|campsites|auf|at|at
+Campingplatz|m|campground|auf|at|at
+Landeplatz|m|landing site|auf|at|at
+Felsbiwak|n|rock bivouac|bei|at|at
+Höhle|f|cave|in|in|in
+Grotte|f|grotto|in|in|in
+Hütte|f|hut|bei|at|at
+Notunterstand|m|emergency shelter|bei|at|at
+Basislager|n|Base Camp|in|at|at
+Mündung|f|mouth|an|at|at
+Gabelung|f|fork|an|at|at
+Vereinigung|f|junction|an|at|at
+Bresche|f|breach|in|in|in
+Höhe|f|height|auf|at|at
+Hälfte|f|half|auf|on|on
+Polster|n|snow cushion|auf|on|on
+Schneemesser|n|snow knife|auf|on|on
+Dreieck|n|triangle|auf|on|on
+Schwelle|f|threshold|auf|at|at
+Platz|m|site|auf|at|at
+Lawinenhang|m|avalanche slope|auf|on|on
+Verschneidung|f|dihedral|in|in|in
+Hochfläche|f|high plateau|auf|on|on
+Eck|n|corner|an|at|at
+Fläche|f|flat|auf|on|on
+Gipfelfels|m|summit rock|auf|on|on
+Schirmfelsen|m|umbrella rock|auf|at|on
+Hasenfelsen|m|hare rock|bei|at|at
+Kristallband|n|crystal band|auf|on|on
+Ausstieg|m|exit|an|at|at
+Einstieg|m|start of the climb|an|at|at
+Sperre|f|barrier|bei|at|at
+Rande|m|edge|an|at|at
+Kerbe|f|notch|in|at|in
+Lücke|f|gap|in|at|in
+Kuppe|f|dome|auf|on|on
+Buckel|m|hump|auf|on|on
+Bach|m|stream|an|by|in
+Gipfeln|p|summits|bei|at|at
+Moränenhang|m|moraine slope|auf|on|on
+Gipfel|m|summit|auf|at|at
+Col|m|col|auf|at|at
+Punkt|m|point|auf|at|on
+Plateaueingang|m|entrance to the plateau|an|at|at
+Spitze|f|tip|an|at|at
+Gebiet|n|area|in|in|in
+Lager|n|Camp|in|at|at
+Hochlager|n|High Camp|in|at|at
+Moränenlager|n|Moraine Camp|in|at|at
+Route|f|route|auf|on|on
+Wegs|m|trail|an|on|on
+Südosthang|m|southeast slope|in|on|on
+Nordhang|m|north slope|in|on|on
+Seite|f|side|auf|on|on
+Nordwandrippe|f|north face rib|auf|on|on
+Südwandrippe|f|south face rib|auf|on|on
+Südmoräne|f|south moraine|auf|on|on
+Firnschulter|f|snow shoulder|auf|on|on
+Weg|m|route|an|on|on
+Lawine|f|avalanche|bei|at|in
+Nordosthang|m|northeast slope|in|on|on
+Gipfelhang|m|summit slope|auf|on|on
+Passgipfel|m|pass summit|auf|at|at
+Absturz|m|drop|an|at|at
+Gratkamm|m|crest of the ridge|auf|on|on
