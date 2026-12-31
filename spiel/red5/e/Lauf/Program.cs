@@ -50,6 +50,29 @@ switch (args.Length > 0 ? args[0] : "")
         }
         break;
     }
+    case "ohne":   // Art 30: dieselben Leute am selben Tag mit und ohne ein Teil: --karte --route --jahr --teil seil,helm --leute 1 --stufe 7 --zahl 400 --wer Allrounder
+    {
+        int jahr = Zahl("jahr", 2000), zahl = Zahl("zahl", 400), n = Zahl("leute", 1), stufe = Zahl("stufe", 7); var wer = Enum.Parse<Schwerpunkt>(Opt("wer", "Allrounder"));
+        foreach (string teil in ("nichts," + Opt("teil", "seil")).Split(','))
+        {
+            Spielkern k = null; int los = 0, oben = 0, tote = 0, leuteZahl = 0; var stunden = new List<double>(); var woran = new Dictionary<string, int>();
+            for (int i = 0; i < zahl; i++)
+            {
+                if (i % 40 == 0) { k?.Dispose(); k = W.Neu(Opt("karte"), jahr, 100 + i / 40); }
+                var r = k.Gelaende!.Route(Opt("route"))!; var w = new Zufall($"red5e|ohne|{i}"); var leute = W.Leute(k, wer, stufe, n, jahr, w, i + 1);
+                var tag = W.Schoen(k, r, new DateOnly(jahr, 6 + i % 4, 1 + i % 27)); var tour = W.Beginne(k, leute, r, tag, w, kennt: teil == "kennt");
+                if (teil == "muede") foreach (var m in tour.Gruppen[0].Leute) m.Koerper.GetType().GetProperty("Energie").SetValue(m.Koerper, 45.0);
+                else if (teil == "wenigessen") foreach (var m in tour.Gruppen[0].Leute) m.Rationen = 1;
+                else if (teil != "nichts" && teil != "kennt") foreach (var m in tour.Gruppen[0].Leute) m.Geher.Ausstattung[teil] = null;
+                tour.Laufe(); los++; leuteZahl += n;
+                var oG = tour.Gruppen.Where(g => g.WarOben).ToArray(); if (oG.Length > 0) { oben++; stunden.Add((oG.Min(g => g.ObenUm)!.Value - tour.Gruppen[0].Beginn).TotalHours); }
+                foreach (var m in tour.Gruppen.SelectMany(g => g.Leute).Distinct()) if (!m.Lebt) { tote++; string u = m.Koerper.Ursache.ToString(); woran[u] = woran.GetValueOrDefault(u) + 1; }
+            }
+            stunden.Sort();
+            Console.WriteLine($"{Opt("route")} {n} Leute K{stufe} ohne {teil,-16} oben {100.0 * oben / los:0}%, Tote {100.0 * tote / leuteZahl:0.00} je 100 ({tote}; {string.Join(" ", woran.OrderByDescending(x => x.Value).Take(4).Select(x => x.Key + " " + x.Value))}), Stunden bis oben (Mitte) {(stunden.Count == 0 ? 0 : stunden[stunden.Count / 2]):0.0}");
+        }
+        break;
+    }
     case "gefahr":   // wie gefaehrlich eine Linie fuer gute Leute ist, je Probemonat; stdin: "karte route"
     {
         string z; while ((z = Console.ReadLine()) != null)
@@ -133,6 +156,9 @@ switch (args.Length > 0 ? args[0] : "")
         var g = k.Gelaende!; var gr = t.Gruppen[0];
         Console.WriteLine($"{r.Name} | Start {g.Z[gr.Auf.Stellen[0].FeldVon]:0} m, Ende der Route {g.Z[gr.Auf.Stellen[^1].FeldBis]:0} m | Abstieg {(gr.Ab.Route?.Id ?? "abseilen/anderer")} endet {g.Z[gr.Ab.Stellen[^1].FeldBis]:0} m");
         Console.WriteLine(Szenentouren.Lauf(k)); Wertung(k, t);
+        if (Opt("punkt") != null) { var h = t.Verlauf.Stuecke.OrderByDescending(x => x.HoechsterPunkt).First(); Console.WriteLine($"PUNKT eingetragen {t.Verlauf.HoechsterPunkt():0} m (Felder {string.Join(",", h.Felder.Select(f => g.Z[f].ToString("0")))}, geschafft {h.Geschafft}, hinunter {h.Abwaerts}); Gruppen stehen auf {string.Join(" ", t.Gruppen.Select(q => $"{g.Z[q.Feld]:0}"))} m; hoechstes je begangenes Feld {t.Verlauf.Stuecke.SelectMany(x => x.Felder).Max(f => g.Z[f]):0} m");
+            var folge = k.GetType().GetFields((System.Reflection.BindingFlags)(-1)).Select(f => f.GetValue(k)).OfType<MountainMaster.Kern.Szenen.Szenenfolge>().FirstOrDefault();
+            if (folge != null) foreach (var sz in folge.Tagebuch.TakeLast(int.Parse(Opt("punkt")))) Console.WriteLine($"SZENE {sz.Nr} Feld {g.Z[sz.Feld]:0} m Ort {(sz.Ort < 0 ? g.Z[-1 - sz.Ort].ToString("0") : g.Orte[sz.Ort].Name + " " + g.Orte[sz.Ort].Z.ToString("0"))}"); }
         break;
     }
     case "kurz":   // viele Saaten, je eine Zeile; hilft, passende Touren zu finden

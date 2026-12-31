@@ -139,6 +139,47 @@ Klarer Menschenverstand, Art 13. Schwere B.
 
 **Vorschlag.** Wenn an einer Stelle niemand weiterkommt und der Grund das Können ist, kein Biwak anbieten, sondern umkehren.
 
+### E9. Die Packliste gibt dem Spieler ein anderes Essen als die Rechnung der anderen Seilschaften
+Art 10, Art 27. Schwere C.
+
+**Was der Spieler erlebt.** Auf langen Wänden ist die vorgeschlagene Essensmenge mal viel zu klein, mal viel zu groß.
+
+**Nachstellen.** `echo "<Karte> <Route> <Jahr> <Können>" | dotnet $L essen`.
+
+**Erwartet.** Eine Rechnung für dieselbe Frage, nah an der wirklichen Dauer.
+
+**Bekommen.**
+
+| Route, Jahr, Können | Spieler packt (Tage) | Rechnung der Teams | wirklich gebraucht |
+|---|---|---|---|
+| Ridge of No Return 1995, 8 | 5 | 13 | 4,0 |
+| Walker-Sporn 1975, 6 | 8 | 4 | 12,0 (umgekehrt) |
+| Sea of Dreams 2000, 8 | 8 | 4 | 1,3 |
+| Infinite Spur 1995, 8 | 8 | 8 | 13,2 (umgekehrt) |
+
+**Ursache.** `Seiten/Spiel/SpielwertePacken.cs` nimmt die geschätzten Nächte plus eins. `Teams/SpielkernTeams.cs` nimmt das Größere aus diesem Wert und einer zweiten Rechnung (`Essenstage`). Die Schätzung der Nächte rechnet ohne das Tempo der Leute.
+
+**Wo noch.** Jede mehrtägige Route.
+
+**Vorschlag.** Beide Stellen dieselbe Rechnung benutzen lassen und das Tempo der Leute einrechnen.
+
+### E10. Unterwegs steht eine größere Höhe als im Schlussbericht
+Art 12 und 13. Schwere C.
+
+**Was der Spieler erlebt.** Er sitzt tagelang "auf 4.880 m", und im Bericht steht "Höchster Punkt: 4.842 m".
+
+**Nachstellen.** `dotnet $L tour --karte massiv_14_denali --route ROUTE_DENALI_CASSIN_RIDGE --jahr 1995 --monat 7 --tag 3 --stufe 7 --saat 1 --leute 2 --punkt 16`
+
+**Erwartet.** Der höchste Punkt liegt nie unter einer Stelle, an der man war.
+
+**Bekommen.** Szenen 21 bis 32 auf 4.883 m, höchstes begangenes Feld und Bericht 4.842 m. Ebenso Cassin Saat 2 (5.720 gegen 5.664) und Walker-Sporn 1975 Saat 3 (3.730 gegen 3.701), 3 von 16 gelesenen Touren mit deutlichem Unterschied nach oben.
+
+**Ursache.** Offen. Die Szene nimmt das Feld, auf dem die Gruppe liegt (`Szenen/Szenenfolge.cs`), der Bericht nur die Felder der gegangenen Stücke (`Entscheiden/BergtourGehen.cs`, `Leiten/Tourverlauf.cs`). Der Absatz zum Liegen liegt offenbar höher als das Ende des Stücks.
+
+**Wo noch.** Auch der Teilwert für "höher als alle davor" rechnet mit dem niedrigeren Wert.
+
+**Vorschlag.** Beim Rasten die Höhe des Liegeplatzes mit in den höchsten Punkt nehmen oder in der Szene dieselbe Höhe zeigen.
+
 ## Art 27 Eingangsdaten: was versucht wurde
 | Gegenstand | Geprüft | Ergebnis |
 |---|---|---|
@@ -154,3 +195,25 @@ Klarer Menschenverstand, Art 13. Schwere B.
 | `genehmigungen.json` | Länder und Jahre gelesen | wirkt nur in der Karriere, nicht geprüft |
 
 Nicht geprüft: die übrigen Dateien in `daten/` (vor allem Karriere und Kindheit) und `spiel/wetter/` (gibt es auf diesem Zweig nicht). Die Werte für Körper, Bewegung und Gefahren prüfe ich über die Richtungstests.
+
+## Art 30 Richtungstests: was versucht wurde
+
+Befehle: `python3 spiel/red5/e/richtung.py matterhorn nordwand7 nose denali everest` (je Zeile 3.000 Touren, Denali 800, Everest 300 Expeditionen), Nachrechnen mit `dotnet $L richt --zahl 20000`, Ausrüstung und Zustand mit `dotnet $L ohne --karte .. --route .. --teil ..`. Zahlen sind Tote je 100 Leute und Anteil oben.
+
+| Änderung | Ergebnis |
+|---|---|
+| Mehr Können | E7 (Denali). Sonst in Ordnung (Matterhorn, Nordwand, Nose) |
+| Waghalsig, vorsichtig | E6 |
+| Spätere Jahre | in Ordnung. Nordwand 1965/75/90/2015: 3,84 / 2,27 / 1,83 / 1,30, oben 64 bis 94 %. Sonst Unterschiede im Zufall |
+| Weniger Steinschlag | in Ordnung. Nordwand 3,84 auf 1,38. Andere Messberge haben auf der Linie kaum Steinschlag |
+| Flachere Wand (höchstens 55 Grad) | in Ordnung. Nordwand 3,84 auf 3,11. Matterhorn 0,12 auf 0,18 und Nose 0,12 auf 0,14, aber dort kommen viel mehr hinauf (57 auf 78 %, 58 auf 84 %), je Gipfelgänger gleich |
+| Doppelter Neuschnee | Denali 0,20 auf 0,50 (in Ordnung). Everest ändert sich nichts, Lawinen erst bei zehnfachem Schnee (siehe unten) |
+| Doppelter Wind | in Ordnung. Weniger Gipfel (Matterhorn 59 auf 45 %, Nordwand 64 auf 49 %, Denali 59 auf 30 %) |
+| Doppelte Nässe | in Ordnung. Denali 0,15 auf 0,40, Nordwand kaum Unterschied |
+| Ohne Seil | in Ordnung. Eiger 2,00 auf 6,00 und 25 auf 8 Stunden; Mittellegi 0,06 auf 0,28; Matterhorn 0,15 auf 0,27, gleich schnell |
+| Ohne Helm, Steigeisen, Pickel | in Ordnung. Matterhorn je 800 Touren: 0,25 auf 0,38 / 0,56 / 0,56 |
+| Ortskenntnis | kein klarer Unterschied (Matterhorn 8 gegen 12 Tote je 4.800 Leute, Eiger 64 gegen 60 je 3.200) |
+| Müde los (Kraft 45) | in Ordnung. Matterhorn 0,17 auf 0,35; Eiger 2,06 auf 3,44, oben 93 auf 66 % |
+| Zu wenig Essen (1 Tag) | in Ordnung. Eiger oben 93 auf 85 % |
+
+**Hinweis Everest.** In 300 Expeditionen (rund 13.000 Leute) stirbt niemand an einer Lawine, auch nicht bei doppeltem Neuschnee. Bei zehnfachem sind es 21. In der Saison fällt dort so wenig, dass die Schwelle für Lawinen nie erreicht wird. Kein Fund, aber beim Eichen ansehen (Startwerte).
