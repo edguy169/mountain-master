@@ -2434,6 +2434,32 @@
    ]
   },
   {
+   "nr": 466,
+   "regel": [
+    "P71",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Fuß oder eine Hand rutscht ab, und man hält sich oder hängt kurz im Seil (ausgeschaltet, FIX-12)",
+   "auswahl": [
+    "weiter",
+    "vorsichtig gehen",
+    "umkehren"
+   ],
+   "beispiel": "Dein linker Fuß rutscht vom Tritt, du hältst dich mit beiden Händen",
+   "kennung": "berg.fuss_rutscht",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
    "nr": 163,
    "regel": [
     "P124",

@@ -160,7 +160,11 @@ public sealed partial class Bergtour
         var (hell, _) = V.Hell(jetzt.Hour >= 12 ? jetzt.AddDays(1) : jetzt); if (hell <= jetzt) hell = V.Hell(jetzt.AddDays(1)).Von;
         var vorhersage = _welt.Vorhersage.Fuer(_welt.Zone, DateOnly.FromDateTime(jetzt), 5, Quelle(g), leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
         bool Gut(DateTime t) { int d = DateOnly.FromDateTime(t).DayNumber - DateOnly.FromDateTime(jetzt).DayNumber; return d < vorhersage.Length && vorhersage[d] == Phase.Gut; }
-        double[] NachNacht(double stunden) => leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + NachtBringt(g, leute, i) * Math.Min(1, stunden / 8))).ToArray();
+        double[] NachNacht(double stunden)
+        {
+            double fest = FestStunden(g, stunden); var plaetze = fest > 0 ? V.Nachtlager(leute, g.Feld, g.Zelt, g.Jetzt).Plaetze : null;          // wer hier oben festsitzt, wird schwächer statt ausgeruht (P61)
+            return leute.Select((l, i) => Math.Max(0, Math.Min(l.Koerper.Obergrenze, energie[i] + NachtBringt(g, leute, i) * Math.Min(1, (stunden - fest) / 8)) - (plaetze is null ? 0 : _k.FestsitzenKostet(l.Koerper, plaetze[i], _g.Z[g.Feld], l.Koerper.Flasche) * fest / 24))).ToArray();
+        }
         if (!b.OhneBiwak && (dunkelt || min < 45 || ueblich is null || lage == Lagenart.Koerper || schlecht && jetzt.Hour >= 15)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
         if (!b.OhnePause && !nacht && min < 45 && ueblich is not null)
         {

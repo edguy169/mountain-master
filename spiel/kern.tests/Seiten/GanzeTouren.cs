@@ -43,6 +43,7 @@ public sealed class GanzeTour : IDisposable
     private void Lade()
     {
         string vorher = Werte.ToJsonString(), seite = Hier, wurf = string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (Kern.Werte.IstAbenteuer) Ist.Gleich(wurf, string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos, "das Laden würfelt nicht");
+        if (seite is Seitennamen.Route or Seitennamen.Linie) { Ist.Wahr(Hier == Kern.Werte.TourSeite, "vom Plan geht es nach dem Laden zur Tour"); return; }        // die 3D-Karte lädt erst, wenn man sie wieder aufmacht
         Ist.Gleich(seite, Hier, "Laden zeigt die Seite von eben" + (seite == Hier ? "" : ", " + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())))[..Math.Min(1500, seite == Hier ? 0 : ", ".Length + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())).Length)]); string nachher = Werte.ToJsonString(); if (vorher != nachher) { int i = 0; while (i < Math.Min(vorher.Length, nachher.Length) && vorher[i] == nachher[i]) i++; throw new PruefungFehlt($"nach dem Laden steht auf {seite} etwas anderes: {vorher[Math.Max(0, i - 80)..Math.Min(vorher.Length, i + 80)]} statt {nachher[Math.Max(0, i - 80)..Math.Min(nachher.Length, i + 80)]}"); }
     }
 
@@ -57,19 +58,21 @@ public sealed class GanzeTour : IDisposable
         if (Zufall(4) > 0) Klick("wuerfeln"); if (gebiet is { } g) while (Kern.Werte.Berg3D!.Gegend != Gebiete[g]) Pfeil("gebiet"); if (karte is not null) { Klick("gegend"); Klick("nehmen", ("gegend", karte), ("berg", "")); Ist.Gleich(karte, Kern.Werte.Berg3D!.Gegend, "die gewählte Gegend"); } if (Zufall(3) == 0) Pfeil("berg", Zufall(4)); if (Zufall(2) == 0) Pfeil("route", Zufall(6)); Pfeil("stil", Zufall(6)); if (Zufall(3) == 0) Pfeil("frei"); if (L("zeilen").Any(z => z!["id"]!.GetValue<string>() == "flaschen") && Zufall(2) == 0) Pfeil("flaschen"); if (Zufall(2) == 0) Pfeil("tod");
         Klick("weiter"); if (Zufall(3) > 0) Klick("team_wuerfeln"); else if (Zufall(2) == 0) Klick("aus_vorlage"); if (Zufall(3) == 0) { Klick("neu"); while (Seite != Seitennamen.Team) { if (Zufall(2) == 0) Klick("wuerfeln"); if (!Werte["kann_weiter"]!.GetValue<bool>()) Klick("wuerfeln"); Klick("weiter"); } }
         if (Zufall(4) == 0) { Klick("team_dazu"); Klick("team_wuerfeln"); if (Zufall(2) == 0) Klick("zeile_aendern", ("zeile", "route"), ("richtung", 1)); }
-        Klick("weiter"); Ist.Gleich(Seitennamen.Packliste, Seite, "Packliste"); if (Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); _aus?.WriteLine($"  {Kern.Werte.Ziel()["titel"]}, {Kern.Werte.Ziel()["zeit"]}, {string.Join(", ", Kern.Werte.Ziel()["zeilen"]!.AsArray().Skip(5).Select(z => z!["wert"]))}, {L("spalten").Count - 1} Leute");
-        Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
+        Klick("weiter"); bool gleichHin = Seite == Seitennamen.Expedition && Kern.Werte.OhneRoute; if (!gleichHin) Ist.Gleich(Seitennamen.Packliste, Seite, "Packliste"); if (!gleichHin && Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); _aus?.WriteLine($"  {Kern.Werte.Ziel()["titel"]}, {Kern.Werte.Ziel()["zeit"]}, {string.Join(", ", Kern.Werte.Ziel()["zeilen"]!.AsArray().Skip(5).Select(z => z!["wert"]))}, {(gleichHin ? "ohne Route" : L("spalten").Count - 1)} Leute");
+        if (!gleichHin) Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
         while (Hier != Seitennamen.Bericht)
         {
             Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(60) == 0) Lade();
             switch (Hier)
             {
-                case Seitennamen.AmBerg: Szenen++; if (Zufall(80) == 0) { Klick("spielweise", ("nr", Zufall(2))); break; } if (ende && Zufall(5) == 0) { Klick("spielweise", ("nr", 2)); break; } if (Zufall(40) == 0) { Blaettere(); break; }
-                    var w = L("wahl").Where(x => x!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(w.Count > 0, "Sackgasse am Berg, keine Wahl geht"); Klick("wahl", ("nr", w[Zufall(w.Count)]!["nr"]!.DeepClone())); break;
+                case Seitennamen.AmBerg: Szenen++; if (Werte["umplanen"]!.GetValue<bool>() && Zufall(40) == 0) { Klick("umplanen"); break; } if (Zufall(80) == 0) { Klick("spielweise", ("nr", Zufall(2))); break; } if (ende && Zufall(5) == 0) { Klick("spielweise", ("nr", 2)); break; } if (Zufall(40) == 0) { Blaettere(); break; }
+                    var w = L("wahl").Where(x => x!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(w.Count > 0, "Sackgasse am Berg, keine Wahl geht"); Klick("wahl", ("nr", (w.FirstOrDefault(x => x!["name"]!.GetValue<string>().StartsWith("Take half", StringComparison.Ordinal) && Zufall(4) > 0) ?? w[Zufall(w.Count)])!["nr"]!.DeepClone())); break;     // Last abnehmen ist selten, deshalb meistens ja
                 case Seitennamen.Expedition:
                     var j = L("jetzt").SelectMany(x => Enumerable.Range(0, x!["knoepfe"]!.AsArray().Count).Select(k => (Nr: x["nr"]!.GetValue<int>(), k))).ToList(); int wurf = Zufall(20);
                     if (wurf < 10 && j.Count > 0) { var (nr, k) = j[ruhig++ > 4 ? 0 : Zufall(j.Count)]; Klick("jetzt", ("nr", nr), ("knopf", k)); } else if (wurf < 12 && L("gruppen").Count > 0) { Klick("aendern", ("gruppe", Zufall(L("gruppen").Count))); if (Drueber == Seitennamen.Morgen) TeileEin(); } else if (wurf == 12) Blaettere(); else if (Werte["kann_vorspulen"]!.GetValue<bool>()) Klick("vorspulen", ("wie", new[] { "tag", "woche", "ereignis", "ereignis" }[Zufall(4)])); else Klick("seite", ("id", Seitennamen.AmBerg)); break;
                 case Seitennamen.Frage: Klick("antwort", ("nr", Zufall(Math.Max(1, L("antworten").Count)))); break;
+                case Seitennamen.Route or Seitennamen.Linie: AmPlan(); break;
+                case Seitennamen.Packliste: Klick(Zufall(5) == 0 ? "zurueck" : "los"); break;     // unten für eine andere Linie gepackt
                 case Seitennamen.Ziel: return;                              // abgesagt, bevor es losging
                 default: throw new PruefungFehlt("Unerwartete Seite " + Hier);
             }
@@ -111,6 +114,42 @@ public sealed class GanzeTour : IDisposable
         }
         aus.WriteLine($"{zahl} Abenteuer, {rot} rot, {geladen} mal geladen, längster Schritt {lang:0.00} s ({lw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
     }
+    /// <summary>Die Seiten Route und Linie (FIX-12): eine bekannte Route nehmen, eine vorschlagen lassen oder selbst ziehen. Meistens wird sie geplant, manchmal geht es zurück.</summary>
+    private void AmPlan()
+    {
+        if (Werte["laedt"]!.GetValue<bool>()) Berg("offen", ("ordner", ""), ("stand", "")); Ist.Wahr(!Werte["laedt"]!.GetValue<bool>() && !Werte["kaputt"]!.GetValue<bool>(), "die Karte ist offen");
+        if (Hier == Seitennamen.Route)
+        {
+            Routenseiten++; int wurf = Zufall(10); var gemerkt = L("gemerkt");
+            if (wurf == 0) Klick("zurueck"); else if (wurf < 4) Klick("vorschlagen"); else if (wurf < 6) Klick("zeichnen"); else if (wurf == 6 && gemerkt.Count > 0) Klick("weiter", ("nr", gemerkt[Zufall(gemerkt.Count)]!["nr"]!.DeepClone()));
+            else if (Werte["planen"]!.GetValue<string>().Length > 0 && Zufall(3) > 0) Klick("planen"); else if (L("routen") is { Count: > 0 } r) Klick("waehlen", ("id", r[Zufall(r.Count)]!["id"]!.DeepClone())); else Klick("vorschlagen");
+            return;
+        }
+        Linienseiten++; for (int i = 0; i < 12 && Hier == Seitennamen.Linie; i++)
+        {
+            var vor = L("vorschlaege"); var umwege = Werte["stelle"] is JsonObject { Count: > 0 } s ? s["umwege"]!.AsArray() : new JsonArray(); bool gut = Werte["oben"]!.GetValue<bool>() && Werte["grund"]!.GetValue<string>().Length == 0; int wurf = Zufall(12);
+            if (gut && wurf < 5) { Klick("planen"); continue; } if (umwege.Count > 0 && wurf < 7) { Klick("umweg", ("nr", Zufall(umwege.Count))); continue; }
+            switch (wurf)
+            {
+                case 5: Berg("marke", ("nr", Zufall(3))); break;
+                case 6 when vor.Count > 0: Klick("vorschlag", ("nr", Zufall(vor.Count))); break;
+                case 7 when Werte["kann_zurueck"]!.GetValue<bool>(): Klick("schritt_zurueck"); break;
+                case 8 when Zufall(4) == 0: Klick("loeschen"); break;
+                case 9 when Zufall(3) == 0: Klick("merken"); break;
+                case 10 when Zufall(3) == 0: Klick("zurueck"); break;
+                default:
+                    if (Werte["kann_fertig"]!.GetValue<bool>() && Zufall(2) == 0) { Klick("zu_ende"); break; }
+                    var ringe = Kern.Ansicht.Bild(Seitennamen.Linie, Kern.Werte.Berg3D!, null)["ringe"]!.AsArray(); if (ringe.Count > 0) Berg("feld", ("feld", (double)ringe[Zufall(ringe.Count)]!.GetValue<int>())); break;
+            }
+        }
+        if (Hier == Seitennamen.Linie) Klick("zurueck");
+    }
+    /// <summary>Ein Klick in die 3D-Ansicht. Die Antwort ist die neu gerechnete Seite.</summary>
+    private void Berg(string art, params (string, JsonNode)[] daten)
+    {
+        var d = new JsonObject { ["seite"] = Hier }; foreach (var (k, v) in daten) d[k] = v; Klicks++; Weg += $" berg3d/{art}{d.ToJsonString()}"; _s.Sende(Seitennamen.Berg3D, art, d); Hole();
+    }
+    public int Routenseiten { get; private set; } public int Linienseiten { get; private set; }
     private void TeileEin()
     {
         var leute = L("leute"); if (leute.Count > 1 && Zufall(2) == 0) Klick("person", ("id", leute[Zufall(leute.Count)]!["id"]!.DeepClone())); var auf = L("am_berg").Concat(L("im_lager")).ToList(); if (auf.Count > 0) Klick("aufgabe", ("id", auf[Zufall(auf.Count)]!["id"]!.DeepClone())); if (Zufall(4) == 0) Klick("ruhig"); Klick(Zufall(5) == 0 ? "schliessen" : "fertig");
@@ -144,12 +183,12 @@ public sealed class GanzeTour : IDisposable
     /// <summary>Für die Konsole: so viele Touren ohne Oberfläche, mit Zeiten.</summary>
     public static int Lauf(int ab, int zahl, int? gebiet, TextWriter aus, string? nach = null)
     {
-        int rot = 0, ruhe = 0; double szene = 0, klick = 0; string sw = "", kw = ""; var uhr = Stopwatch.StartNew(); long klicks = 0; int geladen = 0;
+        int rot = 0, ruhe = 0; double szene = 0, klick = 0; string sw = "", kw = ""; var uhr = Stopwatch.StartNew(); long klicks = 0; int geladen = 0, route = 0, linie = 0;
         for (int i = ab; i < ab + zahl; i++)
         {
             GanzeTour? t = null; try { aus.WriteLine($"Tour {i}"); t = new GanzeTour(i, aus); t.Spiele(gebiet); } catch (Gefunden) { File.Copy(Path.Combine(t!._ordner, "spielstand.json"), nach!, true); aus.WriteLine($"gefunden in Tour {i} nach {t.Klicks} Klicks"); t.Dispose(); return 0; } catch (Exception e) { rot++; aus.WriteLine($"ROT  Tour {i}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 2600)..] : "")}"); }
-            if (t is null) continue; klicks += t.Klicks; geladen += t.Geladen; ruhe += t.Ruhetage; if (t.LaengsteSzene > szene) (szene, sw) = (t.LaengsteSzene, $"Tour {i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"Tour {i} {t.LaengsterWas}"); t.Dispose();
+            if (t is null) continue; klicks += t.Klicks; geladen += t.Geladen; ruhe += t.Ruhetage; route += t.Routenseiten; linie += t.Linienseiten; if (t.LaengsteSzene > szene) (szene, sw) = (t.LaengsteSzene, $"Tour {i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"Tour {i} {t.LaengsterWas}"); t.Dispose();
         }
-        aus.WriteLine($"{zahl} Touren, {rot} rot, {klicks} Klicks, {geladen} mal geladen, {ruhe} Ruhetage im Lager geprüft, {uhr.Elapsed.TotalSeconds:0} s. Längste Szene oder längster Tag {szene:0.00} s ({sw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
+        aus.WriteLine($"{zahl} Touren, {rot} rot, {klicks} Klicks, {geladen} mal geladen, {ruhe} Ruhetage im Lager geprüft, {route} mal die Seite Route und {linie} mal die Seite Linie, {uhr.Elapsed.TotalSeconds:0} s. Längste Szene oder längster Tag {szene:0.00} s ({sw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
     }
 }

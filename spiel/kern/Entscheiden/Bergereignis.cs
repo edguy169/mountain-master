@@ -61,6 +61,7 @@ public static class Bergereignisse
         new("berg.stelle_geschafft", Ereignisgruppe.Weg, true, new[] { "wer" }, Keine, "Eine Stelle, die ihm schwerfiel, liegt hinter ihnen"),
         new("berg.gescheitert", Ereignisgruppe.Weg, true, new[] { "wer" }, Keine, "Fehlversuch, er steht wieder am Anfang der Stelle"),
         new("berg.griff_bricht", Ereignisgruppe.Weg, false, new[] { "wer" }, Keine, "Ein Griff bricht aus, er hält sich"),
+        new("berg.fuss_rutscht", Ereignisgruppe.Weg, false, new[] { "wer" }, Keine, "Ein Fuß oder eine Hand rutscht ab, er hält sich oder hängt kurz im Seil (Merkliste 38, ausgeschaltet)"),
         new("berg.haken_stecken", Ereignisgruppe.Weg, false, Keine, Keine, "Hier stecken Haken von früher"),
         new("berg.alte_haken", Ereignisgruppe.Weg, false, Keine, Keine, "Die Haken hier sind alt und verrostet"),
         new("berg.spuren", Ereignisgruppe.Weg, true, new[] { "wer" }, Keine, "Tiefer Schnee, sie müssen spuren"),

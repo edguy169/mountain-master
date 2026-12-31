@@ -62,7 +62,7 @@ public sealed class Lernen
         double erkennt = _r.Erkennt(wer.Risiko), nah = _r.GefahrNah * erkennt * (freieSicht ? 1 : .5), fern = freieSicht ? _r.GefahrOhneFernglas * erkennt : 0;
         double anteil = freieSicht ? _r.Nebenbei(wer.Neugier) : 0;
         int stufe = fernglas && wer.Neugier == Neugier.Sucher ? 2 : 1;
-        foreach (var (f, e) in _sicht.Sichtbar(_sicht.AugenAuf(hier), freieSicht ? double.PositiveInfinity : Nah))
+        foreach (var (f, e) in Aussicht(hier, freieSicht))
         {
             if (anteil > 0 && schwer[f] < anteil) k.Lerne(f, Wissen.Packe(stufe, 0, Griffe(f, stufe), Gefahrenart.Keine));
             var da = Da(f);
@@ -71,6 +71,17 @@ public sealed class Lernen
             if ((da & ~u) != 0) k.Lerne(f, Wissen.Packe(0, e <= Nah ? 2 : stufe, false, u));      // was er nicht bemerkt, darüber denkt er auch nicht nach
         }
     }
+
+    /// <summary>Was man von diesen Plätzen sieht, für die letzten gemerkt: Die ganze Seilschaft schaut vom selben Platz, und auf dem Rückweg kommt sie dort noch einmal vorbei.</summary>
+    private List<(int Feld, double Entfernung)> Aussicht(int hier, bool freieSicht)
+    {
+        lock (_aussicht)
+        {
+            int i = _aussicht.FindIndex(x => x.Hier == hier && x.Frei == freieSicht); if (i < 0) { _aussicht.Add((hier, freieSicht, _sicht.Sichtbar(_sicht.AugenAuf(hier), freieSicht ? double.PositiveInfinity : Nah))); i = _aussicht.Count - 1; if (_aussicht.Count > 12) { _aussicht.RemoveAt(0); i--; } }
+            return _aussicht[i].Was;
+        }
+    }
+    private readonly List<(int Hier, bool Frei, List<(int Feld, double Entfernung)> Was)> _aussicht = new();
 
     /// <summary>
     /// Er nimmt sich Zeit und schaut mit dem Fernglas (ein Tag im Basislager). Alles Sichtbare ist danach ziemlich sicher, zwei Drittel der Gefahren mal Risikoeinschätzung erkennt er.

@@ -46,6 +46,39 @@ public enum Unfallfolge : byte { Heil, Leicht, Schwer, Tot }
 /// <summary>Was bei einem gehaltenen Sturz genau geschah, fürs Erzählen. Am Ausgang ändert es nichts.</summary>
 public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst, PendelAngeschlagen }
 
+/// <summary>Womit ein Sturz anfing (FIX-12). Nur zum Erzählen, am Ausgang ändert es nichts.</summary>
+public enum Sturzgrund : byte
+{
+    Keiner,
+    /// <summary>Die Stelle war zu schwer, er kam nicht weiter und fiel.</summary>
+    ZuSchwer,
+    /// <summary>Ein Griff oder Tritt brach aus.</summary>
+    GriffBricht,
+    /// <summary>Ein Fuß oder eine Hand rutschte ab.</summary>
+    Ausgerutscht,
+    /// <summary>Ein Stein oder Eis traf ihn und warf ihn hinaus.</summary>
+    Getroffen, Wechte, Fixseil, Abseilen, Pendel, Steigklemme,
+    /// <summary>Ein anderer am selben Seil riss ihn mit.</summary>
+    Mitgerissen,
+}
+
+/// <summary>Was ihn hielt oder warum ihn nichts hielt (FIX-12).</summary>
+public enum Sturzhalt : byte
+{
+    Keiner, Gehalten,
+    /// <summary>Er kletterte ohne Seil.</summary>
+    OhneSeil,
+    /// <summary>Alle Haken und der Stand rissen aus, und kein Partner hielt ihn.</summary>
+    HakenRissen,
+    SeilRiss,
+    /// <summary>Sie gingen gleichzeitig am Seil, und dazwischen war nichts, was hielt.</summary>
+    NichtsDazwischen,
+    /// <summary>Beim Fixseil hielt auch der Anker darunter nicht.</summary>
+    AnkerRiss,
+    /// <summary>Beim Abseilen hängt man an einem Punkt, da gibt es nichts Zweites.</summary>
+    Abseilstand,
+}
+
 /// <summary>Ein Sturz oder Treffer.</summary>
 /// <param name="HoeheM">Wie tief er gefallen ist, 0 wenn er nicht fiel.</param>
 /// <param name="Gehalten">Das Seil, der Partner oder er selbst hat ihn gehalten.</param>
@@ -55,7 +88,7 @@ public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst, P
 /// <param name="Lage">Wie er nach einer Lawine liegt (P72), sonst null.</param>
 /// <param name="Retter">Wer ihn aus der Lawine gegraben hat, null wenn niemand graben musste oder konnte.</param>
 /// <param name="Von">Wer den Stein losgetreten hat, null wenn er von selbst kam.</param>
-public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null, int? Von = null);
+public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null, int? Von = null, Sturzgrund Grund = Sturzgrund.Keiner, Sturzhalt Halt = Sturzhalt.Keiner);
 
 /// <summary>
 /// Das Ergebnis einer Bewegung für einen Kletterer (Auftrag S3). S3a füllt es, S3b macht daraus Energie, Kälte und Verletzung.
@@ -106,6 +139,8 @@ public sealed record Stueck
 
     /// <summary>Wie oft es nicht klappte. Jeder Fehlversuch kostet 3 Energie, die Zeit steckt schon in <see cref="Stunden"/>.</summary>
     public int Fehlversuche { get; init; }
+    /// <summary>Ausrutscher am Seil, in Teilen eines Fehlversuchs. So viel Kraft kosten sie.</summary>
+    public double Ausgerutscht { get; init; }
     /// <summary>Was ihm dabei heruntergefallen ist, eine Kennung aus <see cref="Teil"/>, sonst null (P125).</summary>
     public string? Verloren { get; init; }
     /// <summary>Er kann nur gestützt gehen, und einer hält ihn (P322).</summary>

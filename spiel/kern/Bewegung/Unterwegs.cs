@@ -78,6 +78,9 @@ public sealed partial class Unterwegs
         var plaene = new Kletterplan[leute.Count];
         double bricht = wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => _r.GriffBricht(Rechnung.Festigkeit(g.Feld, tag), g.LaengeM));
         double Griff(double summe) => wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => { int fest = Rechnung.Festigkeit(g.Feld, tag); return _r.GriffBricht(fest, g.LaengeM) * _r.HaeltNicht(wie.Gangart, summe, fest); });
+        // Ein Fuß oder eine Hand rutscht ab, mit und ohne Seil gleich oft (Merkliste 38). An Haken hängt er, da zählt es nicht
+        double gleitet = wie.MitHaken || _r.RutschtJe100 <= 0 ? 0 : _r.Rutscht(st.Glieder.Where(g => Rechnung.Schwerster(g.Feld) >= 3).Sum(g => g.LaengeM));
+        double Weg(double summe) => gleitet * _r.RutschtWeg(wie.Gangart, summe);
         double Zeit(int i, Punktstand s) => Rechnung.KletterStunden(leute[i], st, s, art, tag, uhr, wie.Abwaerts, wie.Gangart, spur, last[i]);
 
         if (art == Seilart.OhneSeil)
@@ -88,10 +91,10 @@ public sealed partial class Unterwegs
                 var s = stand[i]; int wert = Rechnung.Schwerster(s.Feld);
                 s = s.Plus(-_r.NervenAbzug(leute[i].Koennen(Faehigkeit.Nerven), s.Summe));
                 double p = _r.Klappt(s.Summe, wie.Gangart), q = _r.Sturz(s.Summe, wie.Gangart);
-                plaene[i] = new Kletterplan(leute[i], false, true, s, p, q + (1 - p - q) * _r.AbsturzOhneSeil(wert), Griff(s.Summe), Sicherung.FaelltOhneSeil(leute[i], st, s.Feld, lauf?.UeberBoden ?? 1000, tag, uhr), false, last[i]);
+                plaene[i] = new Kletterplan(leute[i], false, true, s, p, q + (1 - p - q) * _r.AbsturzOhneSeil(wert), Griff(s.Summe) + Weg(s.Summe), Sicherung.FaelltOhneSeil(leute[i], st, s.Feld, lauf?.UeberBoden ?? 1000, tag, uhr), false, last[i]) { Rutscht = Weg(s.Summe) };
                 if (lauf?.IstOben(leute[i]) != true) t = Math.Max(t, Zeit(i, s));
             }
-            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: bricht - Griff(stand.Max(x => x.Summe)));
+            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: bricht - Griff(stand.Max(x => x.Summe))) { RutschtGehalten = gleitet - Weg(stand.Max(x => x.Summe)) };
         }
 
         if (Ausstattung.Beste(leute, Teil.Seil) is not { } seil) return Versuchsplan.Nein(Hindernis.KeinSeil);
@@ -103,10 +106,10 @@ public sealed partial class Unterwegs
             for (int i = 0; i < leute.Count; i++)
             {
                 bool er = i == schwach;
-                plaene[i] = new Kletterplan(leute[i], false, er, stand[i], er ? _r.Klappt(stand[i].Summe, wie.Gangart) : 1, er ? _r.Sturz(stand[i].Summe, wie.Gangart) : 0, er ? Griff(stand[i].Summe) : 0,
-                    er ? Sicherung.FaelltGleichzeitig(leute, leute[i], leute[i == 0 ? 1 : 0], stand[i].Feld, tag, uhr) : Sturzausgang.Nichts, true, last[i]);
+                plaene[i] = new Kletterplan(leute[i], false, er, stand[i], er ? _r.Klappt(stand[i].Summe, wie.Gangart) : 1, er ? _r.Sturz(stand[i].Summe, wie.Gangart) : 0, er ? Griff(stand[i].Summe) + Weg(stand[i].Summe) : 0,
+                    er ? Sicherung.FaelltGleichzeitig(leute, leute[i], leute[i == 0 ? 1 : 0], stand[i].Feld, tag, uhr) : Sturzausgang.Nichts, true, last[i]) { Rutscht = er ? Weg(stand[i].Summe) : 0 };
             }
-            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: bricht - Griff(stand[schwach].Summe));
+            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: bricht - Griff(stand[schwach].Summe)) { RutschtGehalten = gleitet - Weg(stand[schwach].Summe) };
         }
 
         // Einer klettert, einer sichert. Der Bessere geht vor, beim Abklettern kommt er zuletzt
@@ -170,7 +173,8 @@ public sealed partial class Unterwegs
         else if (leute.Count > 2) stunden *= _r.ZuDrittMal;
         if (nach) { var n = Ausstattung.Beste(leute, Teil.Nachzug)!; stunden *= n.Angeschlagen ? _r.NachzugAltZeit : n.Werte.Zeit; }
         if (wie.Ziehen && !quer) stunden += _r.ZiehenStunden * (leute.Count - 1);
-        return new Versuchsplan(Hindernis.Keins, stunden + um, plaene, haken + bohr, bohr, sicherung, bricht - Griff(stand[vorn].Summe), z);
+        double rutschen = gleitet * plaene.Count(p => p.Wuerfelt) * _r.RutschtFehlversuch * _r.FehlversuchStunden;      // am Seil hängt er sich rein, schüttelt aus und klettert weiter
+        return new Versuchsplan(Hindernis.Keins, stunden + um + rutschen, plaene, haken + bohr, bohr, sicherung, bricht - Griff(stand[vorn].Summe), z) { RutschtGehalten = gleitet, RutschtStunden = rutschen };
     }
 
     private Versuchsplan AmFixseil(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double[] last)
@@ -252,13 +256,13 @@ public sealed partial class Unterwegs
             if (!plan.Geht) return Aussicht.Nein(plan.Hindernis);
             vorn = Math.Max(0, plan.Leute.ToList().FindIndex(k => k.Vorn));
             bool einzeln = !wie.AmFixseil && Art(leute, wie) == Seilart.OhneSeil;
-            double ganz = plan.Stunden * (wie.MitHaken && lauf is not null ? 1 - lauf.Fortschritt : 1);
+            double ganz = plan.Stunden * (wie.MitHaken && lauf is not null ? 1 - lauf.Fortschritt : 1), augen = Gefahren.Augen(Gefahrensorte.Sturz, Blickt(leute));      // wie beim Würfeln: Wer Absturzstellen erkennt, passt dort auf (FIX-12)
             var je = new List<(double Schafft, double Nochmal)>();
             foreach (int i in Reihe(leute, plan, wie, lauf))
             {
                 var k = plan.Leute[i];
                 // Bei jedem Versuch schafft er es, versucht es noch einmal, oder es ist aus. Bricht ein Griff aus, ist es ein Sturz wie jeder andere
-                double griff = k.Klappt * k.Griff, faellt = k.Sturz + griff, p = k.Klappt - griff, c = Math.Clamp(1 - p - faellt * k.Ausgang.Schlimm, 0, 1);
+                double griff = k.Klappt * k.Griff, faellt = k.Sturz * augen + griff, p = k.Klappt - griff, c = Math.Clamp(1 - p - faellt * k.Ausgang.Schlimm, 0, 1);
                 double n = c >= 1 ? hoechstens : (1 - Math.Pow(c, hoechstens)) / (1 - c), dran = einzeln ? 1 : ende;      // am Seil kommt er erst dran, wenn die vor ihm oben sind
                 klappt *= p; ende *= p * n; fehl += dran * Math.Max(0, n - p * n); je.Add((p, c));
                 if (wie.AmFixseil) { seil[i] = dran * n * k.Griff * k.Ausgang.Schlimm; seilTot[i] = dran * n * k.Griff * k.Ausgang.TotGesamt; continue; }
@@ -304,11 +308,16 @@ public sealed partial class Unterwegs
     public IReadOnlyList<Bedrohung> Droht(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, IReadOnlyList<EigeneKarte>? karten = null) =>
         Drohen(leute, st, wie, tag, uhr, stunden, karten is null ? null : new Blickende(leute, i => karten[i], true), 0, 0);
 
+    /// <summary>Wer im Trupp am besten sieht, sagt es den anderen.</summary>
+    private static double Blickt(IReadOnlyList<Geher> leute) { double r = 0; foreach (var l in leute) if (!l.Tot) r = Math.Max(r, l.Koennen(Faehigkeit.Risiko)); return r; }
+
     /// <summary>Die Gefahren einer Stelle für jeden, der dabei ist, Stunde für Stunde wie beim Würfeln.</summary>
     /// <param name="vorn">Wer vorn geht. Er tritt in die Spalten und auf die Wechten.</param>
     /// <param name="hinueber">So oft kommen sie wirklich hinüber. Wer scheitert, löst nichts aus.</param>
     private Bedrohung[] Drohen(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, Blickende? karte, int vorn, double hinueber)
     {
+        // Was er erkennt, dem weicht er aus. Das zählt vorher genauso wie nachher beim Würfeln, sonst warnt er vor mehr, als kommt (FIX-12)
+        double blick = Blickt(leute), augenL = Gefahren.Augen(Gefahrensorte.Lawine, blick), augenE = Gefahren.Augen(Gefahrensorte.Eis, blick), augenS = Gefahren.Augen(Gefahrensorte.Stein, blick);
         var r = new Bedrohung[leute.Count]; var g = Gefahren.R; double ab = uhr, beginn = Kletternde.Zeit(tag, uhr); var nummern = leute.Select(l => l.Wer.Nummer).ToArray(); int glied = -1, amSeil = AmSeil(leute, wie), helfer = leute.Count - 1;
         bool aus = !wie.AmFixseil && st.Klettern && Art(leute, wie) == Seilart.OhneSeil;      // aus der Wand geworfen
         var stein = Treffer.Stein(); double wirft = aus ? stein.Schwer + stein.Leicht * g.SteinLeichtFaellt : 0;
@@ -327,7 +336,7 @@ public sealed partial class Unterwegs
                 Gefahrenwerte alle = karte is null ? Gefahren.Echt(f, tag, t, nummern, beginn) : karte.Alle ? Gefahren.Gesehen(f, tag, t, karte.Leute, karte.Karte, nummern, beginn) : default;
                 for (int i = 0; i < r.Length; i++)
                 {
-                    var e = karte is { Alle: false } ? Gefahren.Gesehen(f, tag, t, leute[i], karte.Karte(i), beginn) : alle;
+                    var e = karte is { Alle: false } ? Gefahren.Gesehen(f, tag, t, leute[i], karte.Karte(i), beginn) : alle; e = e with { Lawine = e.Lawine * augenL, LawineLoesen = e.LawineLoesen * augenL, Serac = e.Serac * augenE, Stein = e.Stein * augenS };
                     // Einzeln trifft eine Lawine von oben nur einen von ihnen, und die anderen können graben
                     bool einzeln = wie.Einzeln && helfer > 0;
                     double lawTot = einzeln ? Treffer.LawineTot(wand, helfer, Treffer.Suchgeraet(leute[i], leute.Where((_, j) => j != i), null)) : Treffer.LawineTot(wand, 0, null);

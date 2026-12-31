@@ -43,7 +43,9 @@ public sealed partial class Bergtour
     /// <summary>Was beim Klettern auffällt: wer vorsteigt, wer ans Seil will, wer gezogen wird, Bohrhaken und ausgebrochene Griffe.</summary>
     private void Erzaehle(Berggruppe g, Stelle st, Seilschaft seil, Mitglied[] l, Stellenblick b, Ergebnis e, bool vorherOhneSeil)
     {
-        foreach (int nr in e.Griffe) if (l.Any(x => x.Nummer == nr && x.Lebt)) Melde(g, "berg.griff_bricht", new[] { nr });
+        foreach (int nr in e.Griffe) if (l.Any(x => x.Nummer == nr && x.Lebt)) Melde(g, "berg.griff_bricht", new[] { nr }); foreach (int nr in e.Ausgerutscht) if (l.Any(x => x.Nummer == nr && x.Lebt)) Melde(g, "berg.fuss_rutscht", new[] { nr });
+        // Ohne Seil kostet der Schreck Verfassung wie beinahe abgestürzt (P71), am Seil ist nichts dabei
+        if (!b.Abseilen && b.Wie.Seil == Seilart.OhneSeil && !b.Wie.AmFixseil && !b.Wie.MitHaken && st.Klettern) foreach (int nr in e.Griffe.Concat(e.Ausgerutscht)) if (l.FirstOrDefault(x => x.Nummer == nr) is { Lebt: true } er) Erlebe(g, er, Erlebnis.BeinaheAbgestuerzt);
         if (e.Bohrhaken >= .5) Melde(g, "berg.bohrhaken");
         if (st.Pendel is { } pendel) { ErzaehlePendel(g, pendel, l, b, e); return; }
         if (l.Length < 2) return;

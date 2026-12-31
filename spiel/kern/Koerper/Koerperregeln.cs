@@ -175,7 +175,7 @@ public sealed partial class Koerperregeln
     public double Kosten(Koerper k, Bewegung.Stueck s, bool flasche)
     {
         double hoehe = (s.HoeheVon + s.HoeheBis) / 2, zusatz = _zusatz[hoehe];
-        if (s.Art is Bewegung.Stueckart.Warten or Bewegung.Stueckart.Sichern) return zusatz * _zusatzSitzen * s.Stunden + s.Fehlversuche * _fehlversuch;
+        if (s.Art is Bewegung.Stueckart.Warten or Bewegung.Stueckart.Sichern) return zusatz * _zusatzSitzen * s.Stunden + (s.Fehlversuche + s.Ausgerutscht) * _fehlversuch;
         bool gehen = s.Art is Bewegung.Stueckart.Gehen or Bewegung.Stueckart.Spuren && !s.AmFixseil;
         double je = JeStunde(s, hoehe > _gehenObenAb);
         if (gehen && !s.AmFixseil && hoehe > _gehenObenAb) je *= _gehenObenMal;
@@ -187,7 +187,7 @@ public sealed partial class Koerperregeln
             je *= (1 + (_schnell[k.Koennen(Faehigkeit.Ausdauer)] - 1) * duenn) / (1 - (1 - zeit) * duenn);
         }
         else if (s.Gangart == Bewegung.Gangart.Vorsichtig) je *= _vorsichtigEnergie / _vorsichtigZeit;
-        return (je + zusatz) * s.Stunden + s.Fehlversuche * _fehlversuch + s.Ziehen switch { Bewegung.Ziehen.Zieht => _zieht, Bewegung.Ziehen.WirdGezogen => _gezogen, _ => 0 };
+        return (je + zusatz) * s.Stunden + (s.Fehlversuche + s.Ausgerutscht) * _fehlversuch + s.Ziehen switch { Bewegung.Ziehen.Zieht => _zieht, Bewegung.Ziehen.WirdGezogen => _gezogen, _ => 0 };
     }
 
     private double JeStunde(Bewegung.Stueck s, bool oben)
@@ -332,6 +332,8 @@ public sealed partial class Koerperregeln
         Nimm(k, Math.Max(0, NachtBringt(k, _nachtStunden, zelt, u, false) - NachtBringt(k, _nachtStunden, reste, u, false)) * Math.Min(1, stunden / _nachtStunden), m); Friere(k, stunden, reste.Kaelte, u, false, m, reste); HaeltDurch(k, stunden, u.Hoehe, reste.Kaelte, true, m);
     }
 
+    /// <summary>Ab dieser Höhe zehrt es, oben festzusitzen (P61).</summary>
+    public double FestsitzenAb => _festAb[0];
     /// <summary>Was ein ganzer Tag samt Nacht hier oben an Energie kostet (P61). Unter 7.000 m nichts.</summary>
     public double FestsitzenKostet(Koerper k, in Rastplatz platz, double hoehe, bool flasche)
     {
@@ -343,18 +345,19 @@ public sealed partial class Koerperregeln
     /// <summary>
     /// Ein ganzer Tag im Zelt samt Nacht, etwa im Sturm. Ab 7.000 m zehrt er (P61), darunter ist es Rast mit einer Nacht. Danach kommt <see cref="Tagesende"/>.
     /// </summary>
-    public void SitzeFest(Koerper k, in Rastplatz platz, in Umgebung u, Zufall r, List<Koerpermeldung>? m = null)
+    /// <param name="stunden">Ab 7.000 m auch ein Stück eines solchen Tags, anteilig.</param>
+    public void SitzeFest(Koerper k, in Rastplatz platz, in Umgebung u, Zufall r, List<Koerpermeldung>? m = null, double stunden = 24)
     {
-        if (k.Tot) return;
+        if (k.Tot || stunden <= 0) return;
         if (u.Hoehe < _festAb[0]) { Raste(k, 24 - _nachtStunden, platz, u, r, m); Schlafe(k, _nachtStunden, platz, u, r, m); return; }
-        ZaehleOben(k, 24, u.Hoehe);
+        ZaehleOben(k, stunden, u.Hoehe);
         bool mit = k.Flasche;
-        double reicht = mit ? Atme(k, 24, true, m) : 0;
-        Nimm(k, reicht / 24 * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht / 24) * FestsitzenKostet(k, platz, u.Hoehe, false), m);
-        k.SchliefMitFlasche = reicht / 24;
+        double reicht = mit ? Atme(k, stunden, true, m) / stunden : 0;
+        Nimm(k, (reicht * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht) * FestsitzenKostet(k, platz, u.Hoehe, false)) * stunden / 24, m);
+        k.SchliefMitFlasche = reicht;
         k.RastStunden = 0; k.Aufputschmittel = 0; k.Schmerztabletten = 0;
-        Friere(k, 24, platz.Kaelte, u, reicht / 24, m, platz);
-        HaeltDurch(k, 24, u.Hoehe, platz.Kaelte, true, m);
+        Friere(k, stunden, platz.Kaelte, u, reicht, m, platz);
+        HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
     }
 
     // ---- Der Tag ------------------------------------------------------------------------------------------------------------------------

@@ -172,7 +172,7 @@ public sealed class Tourwertung
                 var alt = felder.GetRange(0, ab + 1); var drin = alt.ToHashSet(); double t = _gefahr.JeBegehung(alt, ohneSeil);
                 wieder = Wiederholt(z, berg, b, kurz!, alt, NeueStelle(v, teil, drin), _r.GefahrStufen(t), t, teil.Where(s => s.Felder.Any(drin.Contains)).All(s => Geklettert(v, s).Frei), istWinter, flasche, rang, k);
             }
-            gipfel.Add(new Gipfelleistung(berg, z.Ort, weg, neu, frei, rechnung, rekorde) { Wiederholung = wieder, Felder = felder, InDerWand = inDerWand, Hoehenmeter = hoch, Laenge = Laenge(hoch, i > 0, z.Ort >= 0 && b.Begangen == 0) });
+            gipfel.Add(new Gipfelleistung(berg, z.Ort, weg, neu, frei, rechnung, rekorde) { Wiederholung = wieder, Felder = felder, InDerWand = inDerWand, WandM = WandHoehe(felder), Hoehenmeter = hoch, Laenge = Laenge(hoch, i > 0, z.Ort >= 0 && b.Begangen == 0) });
         }
         double ueber = 1; Rekordstufe? stufe = null;
         if (ziele.Count > 1) (stufe, ueber) = Buch.Ueberschreitung(wieOft);
@@ -372,7 +372,7 @@ public sealed class Tourwertung
                 if (l.UeberschreitungStufe is not null) Nimm("ueberschreitung_achttausender", _r.Preis("ueberschreitung_achttausender"));
             }
             bool wand = false;
-            if (l.Rang == 6 && !g.InDerWand && g.Rechnung.Stelle >= _r.WandOhneSeilAbWert && WandHoehe(g) >= _r.WandOhneSeilAbM && b.Ruhm >= 25)
+            if (l.Rang == 6 && !g.InDerWand && g.Rechnung.Stelle >= _r.WandOhneSeilAbWert && g.WandM >= _r.WandOhneSeilAbM && b.Ruhm >= 25)
             {
                 int? echt = _r.WandOhneSeilInEcht(b.Name); string merken = "wand_ohne_seil|" + b.Name;
                 if (Buch.NochDa(merken, echt))
@@ -388,9 +388,20 @@ public sealed class Tourwertung
         }
         return aus;
     }
-    /// <summary>Höhenmeter zwischen der untersten und der obersten Kletterstelle der Route.</summary>
-    private double WandHoehe(Gipfelleistung g) => _g.Route(g.Weg)?.Felder is { Length: > 1 } f ? Hoch(f) : _linie(g.Weg) is { } l ? Hoch(l.Felder) : 0;
-    private double Hoch(IEnumerable<int> felder) { double a = double.PositiveInfinity, b = double.NegativeInfinity; foreach (int f in felder) if (_g.Fels[f] >= _u.Regeln.KletternAb && _g.Wand[f] > 0) { a = Math.Min(a, _g.Z[f]); b = Math.Max(b, _g.Z[f]); } return Math.Max(0, b - a); }
+    /// <summary>
+    /// Wie hoch das Stück ist, das wirklich in einer Wand liegt und in dem eine sehr schwere Stelle steckt (P126, Merkliste 30). Der Weg zum Einstieg, Bänder außen herum und Kletterei neben der Wand zählen nicht.
+    /// Wer erst in der Wand umkehrt und dann außen herum hinaufgeht, bekommt sie dafür auch nicht: Es gilt, was nach dem letzten Mal ganz unten kam.
+    /// </summary>
+    private double WandHoehe(IReadOnlyList<int> felder)
+    {
+        if (felder.Count == 0) return 0; double tief = felder.Min(f => _g.Z[f]), beste = 0, unten = 0, oben = 0; int ab = felder.Count - 1, schwer = 0; while (_g.Z[felder[ab]] > tief + 1) ab--;
+        for (int i = ab; i <= felder.Count; i++)
+        {
+            bool wand = i < felder.Count && _g.Wand[felder[i]] > 0; if (!wand) { if (schwer >= _r.WandOhneSeilAbWert) beste = Math.Max(beste, oben - unten); (schwer, unten, oben) = (0, 0, 0); continue; }
+            int f = felder[i], w = Math.Max((int)_g.Fels[f], _g.Eis[f]); if (w < _u.Regeln.KletternAb) continue; if (schwer == 0) (unten, oben) = (_g.Z[f], _g.Z[f]); schwer = Math.Max(schwer, w); (unten, oben) = (Math.Min(unten, _g.Z[f]), Math.Max(oben, _g.Z[f]));
+        }
+        return beste;
+    }
 
     // ---- Verteilen (P189) -------------------------------------------------------------------------------------------------------------------------
 
@@ -525,7 +536,7 @@ public sealed class Tourwertung
             var rekorde = Rekorde(z, berg, b, an, neu, !mitHaken, winter, flasche, rang, 0, -1, weg, inDerWand);
             if (neu && ort >= 0 && Direttissima.Miss(_g, felder, _g.Orte[ort].Feld, _l) is { Gerade: true } d && !Buch.GeradeGemacht(d.Wand, _g.Orte[ort].Feld)) rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, _r.Direttissima));
             double hoch = Hoehenmeter(felder, weg, ort >= 0, ab);
-            gipfel.Add(new Gipfelleistung(berg, ort, weg, neu, !mitHaken, rechnung, rekorde) { Wiederholung = wieder, Felder = felder, InDerWand = inDerWand, Hoehenmeter = hoch, Laenge = Laenge(hoch, gipfel.Count > 0, ort >= 0 && b.Begangen == 0) });
+            gipfel.Add(new Gipfelleistung(berg, ort, weg, neu, !mitHaken, rechnung, rekorde) { Wiederholung = wieder, Felder = felder, InDerWand = inDerWand, WandM = WandHoehe(felder), Hoehenmeter = hoch, Laenge = Laenge(hoch, gipfel.Count > 0, ort >= 0 && b.Begangen == 0) });
         }
         double ueber = 1; Rekordstufe? stufe = null; if (wieOft.Count > 0) (stufe, ueber) = Buch.Ueberschreitung(wieOft);
         return new Leistung(gipfel, rang, _r.RangMal(rang, gipfel.Max(x => x.Berg.Hoehe)), ueber, stufe, Array.Empty<Preis>());

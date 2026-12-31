@@ -58,6 +58,7 @@ public sealed class Vorausschau
     /// </summary>
     internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.UntenHingenommen + (r.ObenHingenommen - r.UntenHingenommen) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
 
+    internal static DateTime Wann(DateOnly tag, double uhr) => tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr);
     internal static (DateOnly, double) Zeit(DateTime t) => (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours);
     public Wetterlage Lage(int feld, DateTime t) { var (d, h) = Zeit(t); return U.Rechnung.V.Um(feld, d, h); }
 
@@ -91,6 +92,10 @@ public sealed class Vorausschau
     public Func<IReadOnlyList<Mitglied>, Stelle, bool>? DarfAnsSeil { get; set; }
     /// <summary>Steht hier ein fremdes Zelt, in dem sie schlafen dürfen (P180)?</summary>
     public Func<IReadOnlyList<Mitglied>, int, bool>? FremdesZelt { get; set; }
+    /// <summary>Hier hat schon jemand für die Nacht in der Wand zwei Bohrhaken gesetzt. Sie bleiben stecken und helfen allen danach (P123).</summary>
+    internal HashSet<int> Staende { get; } = new();
+    /// <summary>So viele Bohrhaken braucht das Bett in der Wand hier, 0, wo gewöhnliche Haken halten.</summary>
+    internal int Bettbohrhaken(int feld, Unterkunft was) { if (was is Unterkunft.Haengematte or Unterkunft.Portaledge or Unterkunft.PortaledgeSturm) foreach (var b in L.Moeglich(U.Rechnung, feld, 0, Staende.Contains(feld))) if (b.Was == was) return b.Bohrhaken; return 0; }
     /// <summary>Haben andere in dieser Hütte schon alle Plätze (P169)? Dann bleibt der Boden.</summary>
     public Func<IReadOnlyList<Mitglied>, int, DateTime, bool>? HuetteVoll { get; set; }
 
@@ -104,7 +109,7 @@ public sealed class Vorausschau
         if (!huette)
         {
             var (d, h) = Zeit(jetzt); string? wand = a["schlafplatz"]?.Modell.Id; bool gefunden = false;
-            foreach (var x in L.Moeglich(U.Rechnung, feld, U.Rechnung.V.Schnee(d, h).Cm(feld)))
+            foreach (var x in L.Moeglich(U.Rechnung, feld, U.Rechnung.V.Schnee(d, h).Cm(feld), Staende.Contains(feld)))
             {
                 bool da = x.Was switch { Unterkunft.Zelt => zelt, Unterkunft.PortaledgeSturm => wand == "portaledge_sturm", Unterkunft.Portaledge => wand == "portaledge", Unterkunft.Haengematte => wand == "haengematte", Unterkunft.Biwaksack => leute.All(l => l.Geher.Ausstattung.Hat("biwaksack")), Unterkunft.ImSeil => a.Hat(Teil.Seil), Unterkunft.Windmauer or Unterkunft.Schneehoehle => false, _ => true };
                 // Im Steilen hängt man, auch mit Biwaksack (P123)
@@ -173,7 +178,7 @@ public sealed class Vorausschau
     /// <summary>Alles, wovon abhängt, wie gut er gerade klettert und geht, so grob, dass es sich nicht jede Stunde ändert.</summary>
     internal static int Stempel(Mitglied l)
     {
-        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel); h.Add(l.Geher.NurFrei);
+        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel); h.Add(l.Geher.NurFrei); h.Add(l.Geher.NurOhneSeil);
         foreach (var x in k.Leiden) { h.Add(x.Art); h.Add(x.Stufe); }
         h.Add(k.Wie(Zustandsart.Unterkuehlung)); h.Add(k.Wie(Zustandsart.Hoehenkrankheit)); h.Add(k.TaubeHaende); h.Add(k.TaubeFuesse); h.Add(k.Flasche); h.Add(k.Tot); h.Add(k.Schmerztabletten); h.Add(k.Aufputschmittel);
         return h.ToHashCode();
@@ -213,7 +218,8 @@ public sealed class Vorausschau
             {
                 if (technik != Technik.Gesichert || n < 2) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
-                if (n > 1 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
+                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken

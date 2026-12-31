@@ -90,12 +90,17 @@ public sealed partial class Fernblick
     {
         double b = 0; for (int i = 0; i < m.N; i++) if (_g.Fels[m.Feld[i]] >= 3) b += _r.GriffBricht(l[i].Fest, m.Laenge[i]) * _r.HaeltNicht(gang, summe, l[i].Fest); return b;
     }
+    /// <summary>So oft rutscht auf dieser Stelle ein Fuß oder eine Hand ab (Merkliste 38), wie in <see cref="Unterwegs.Plane"/>.</summary>
+    private double Rutscht(Form m)
+    {
+        if (_r.RutschtJe100 <= 0) return 0; double w = 0; for (int i = 0; i < m.N; i++) if (Math.Max(_g.Fels[m.Feld[i]], _g.Eis[m.Feld[i]]) >= 3) w += m.Laenge[i]; return _r.Rutscht(w);
+    }
     private double Umstellen(Kopf[] k, Seilart art) { foreach (var x in k) if (x.G.Zuletzt is Seilart z && z != art) return _r.UmstellenStunden; return 0; }
 
     private void Frei(Klettern e, Seilart art, Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, ReadOnlySpan<double> summe, ReadOnlySpan<int> feld, ReadOnlySpan<double> last, bool abwaerts, Gangart gang, Stellenlauf? lauf, double v, bool schon, bool spur, bool nach, bool ziehen, Geraet? sg, Geraet? fs, Geraet? eg)
     {
         int n = k.Length; if (art != Seilart.OhneSeil && sg is null || art == Seilart.Gesichert && !Sicherbar(m, n, fs, eg)) return;
-        e.Geht = true; e.Art = art; double Griff_(double s_) => Griff(m, l, gang, s_); double um = Umstellen(k, art); Eine(e, schon ? -1 : 0, k, summe, feld, last);
+        e.Geht = true; e.Art = art; double Griff_(double s_) => Griff(m, l, gang, s_); double rutscht = Rutscht(m); double um = Umstellen(k, art); Eine(e, schon ? -1 : 0, k, summe, feld, last);
         if (v > 0) { var b = Leer(); b.Geht = true; Eine(b, -1, k, summe, feld, last); e.Mische(b, v, n); }
 
         void Eine(Klettern z, double dazu, Kopf[] k, ReadOnlySpan<double> summe, ReadOnlySpan<int> feld, ReadOnlySpan<double> last)
@@ -105,12 +110,12 @@ public sealed partial class Fernblick
                 for (int i = 0; i < n; i++)
                 {
                     int f = m.Feld[feld[i]]; double s = summe[i] + dazu; s -= _r.NervenAbzug(k[i].Nerven, s); double kl = _r.Klappt(s, gang), st = _r.Sturz(s, gang);
-                    p[i] = new Steiger { Klappt = kl, Sturz = st + (1 - kl - st) * _r.AbsturzOhneSeil(Math.Max(_g.Fels[f], _g.Eis[f])), Griff = Griff_(s), Aus = OhneSeil(k[i], m, l[feld[i]], lauf?.UeberBoden ?? 1000) }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
+                    p[i] = new Steiger { Klappt = kl, Sturz = st + (1 - kl - st) * _r.AbsturzOhneSeil(Math.Max(_g.Fels[f], _g.Eis[f])), Griff = Griff_(s) + rutscht * _r.RutschtWeg(gang, s), Aus = OhneSeil(k[i], m, l[feld[i]], lauf?.UeberBoden ?? 1000) }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
                 }
             else if (art == Seilart.Gleichzeitig)
             {
                 int schwach = 0; for (int i = 0; i < n; i++) { if (summe[i] < summe[schwach]) schwach = i; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], summe[i] + dazu, art, abwaerts, gang, spur, last[i])); }
-                for (int i = 0; i < n; i++) p[i] = i != schwach ? new Steiger { Klappt = 1, Mit = true } : new Steiger { Klappt = _r.Klappt(summe[i] + dazu, gang), Sturz = _r.Sturz(summe[i] + dazu, gang), Griff = Griff_(summe[i] + dazu), Mit = true, Aus = Gleichzeitig(k[i], k[i == 0 ? 1 : 0], m, l, feld[i], sg!, fs, eg) };
+                for (int i = 0; i < n; i++) p[i] = i != schwach ? new Steiger { Klappt = 1, Mit = true } : new Steiger { Klappt = _r.Klappt(summe[i] + dazu, gang), Sturz = _r.Sturz(summe[i] + dazu, gang), Griff = Griff_(summe[i] + dazu) + rutscht * _r.RutschtWeg(gang, summe[i] + dazu), Mit = true, Aus = Gleichzeitig(k[i], k[i == 0 ? 1 : 0], m, l, feld[i], sg!, fs, eg) };
             }
             else
             {
@@ -125,22 +130,25 @@ public sealed partial class Fernblick
                 }
                 t = zw.Dauert(t, Kletterzeit(k[vorn], m, l, feld[vorn], sv, Seilart.Gleichzeitig, abwaerts, gang, spur, last[vorn]), m.St.LaengeM / _r.Sichern.SeillaengeM, _r.Sichern.Normal / 60);
                 if (n > 2) t *= _r.ZuDrittMal; if (nach) t *= Nachzug(k); if (ziehen && !quer) t += _r.ZiehenStunden * (n - 1);
+                if (rutscht > 0) { int kl = 0; for (int i = 0; i < n; i++) if (i == vorn || !(k[i].Steigklemmen && !quer && !abwaerts)) kl++; t += rutscht * kl * _r.RutschtFehlversuch * _r.FehlversuchStunden; }
             }
-            Zusammen(z, p, vorn, abwaerts, art == Seilart.OhneSeil, t + um, 1, art == Seilart.Gesichert);
+            Zusammen(z, p, Augen(k, Gefahrensorte.Sturz), vorn, abwaerts, art == Seilart.OhneSeil, t + um, 1, art == Seilart.Gesichert);
         }
     }
     private double Rutscht(Kopf k, Form m) => k.KlemmenAlt ? 1 - Math.Pow(1 - _r.SteigklemmenRutschen, m.St.LaengeM / _r.Sichern.SeillaengeM) : 0;
     private double Nachzug(Kopf[] k) { var n = Beste(k, Teil.Nachzug)!; return n.Angeschlagen ? _r.NachzugAltZeit : n.Werte.Zeit; }
 
     /// <summary>Alle, einer nach dem anderen: Bei jedem Versuch schafft er es, versucht es noch einmal, oder es ist aus.</summary>
-    private void Zusammen(Klettern z, ReadOnlySpan<Steiger> p, int vorn, bool abwaerts, bool einzeln, double stunden, double rest, bool gesichert)
+    /// <summary>Wie beim Würfeln: Was der Beste im Trupp erkennt, dem weichen sie aus.</summary>
+    private double Augen(Kopf[] k, Gefahrensorte was) { double r = 0; foreach (var x in k) r = Math.Max(r, x.Koennen[(int)Faehigkeit.Risiko]); return _gef.Augen(was, r); }
+    private void Zusammen(Klettern z, ReadOnlySpan<Steiger> p, double augen, int vorn, bool abwaerts, bool einzeln, double stunden, double rest, bool gesichert)
     {
         int n = p.Length; double klappt = 1, ende = 1, fehl = 0, ganz = stunden * rest; Array.Clear(z.Sturz); Array.Clear(z.Tot); Span<double> ps = stackalloc double[n], cs = stackalloc double[n]; z.Plan = ganz;
         for (int r = 0; r < n; r++)
         {
             // Hinauf geht der Vorsteiger zuerst, hinunter zuletzt
             int i = !gesichert ? r : !abwaerts ? r == 0 ? vorn : r <= vorn ? r - 1 : r : r == n - 1 ? vorn : r < vorn ? r : r + 1; ref readonly var x = ref p[i];
-            double griff = x.Klappt * x.Griff, faellt = x.Sturz + griff, k = x.Klappt - griff, c = Math.Clamp(1 - k - faellt * x.Aus.Schlimm, 0, 1), mal = c >= 1 ? Hoechstens : c == 0 ? 1 : (1 - c * c * c * c * c) / (1 - c), dran = einzeln ? 1 : ende;
+            double griff = x.Klappt * x.Griff, faellt = x.Sturz * augen + griff, k = x.Klappt - griff, c = Math.Clamp(1 - k - faellt * x.Aus.Schlimm, 0, 1), mal = c >= 1 ? Hoechstens : c == 0 ? 1 : (1 - c * c * c * c * c) / (1 - c), dran = einzeln ? 1 : ende;
             klappt *= k; ende *= k * mal; fehl += dran * Math.Max(0, mal - k * mal); ps[r] = k; cs[r] = c; double w = dran * faellt * mal; z.Sturz[i] += x.Aus.Schlimm * w; z.Tot[i] += x.Aus.Tot * w;
             if (x.Mit && x.Aus.Absturz > 0) for (int j = 0; j < n; j++) if (j != i) { z.Sturz[j] += w * x.Aus.Absturz; z.Tot[j] += w * x.Aus.Absturz; }
         }
@@ -173,7 +181,7 @@ public sealed partial class Fernblick
                 bool klemmen = k[i].Steigklemmen && !quer; if (!quer) s += 1; p[i] = klemmen ? new Steiger { Klappt = 1, Griff = Rutscht(k[i], m), Aus = Faellt(new Zwischensicherung(0, 0, 1, 0), sg!, 0) } : new Steiger { Klappt = _r.Klappt(s), Sturz = _r.Sturz(s), Aus = quer ? fall : default, Mit = quer };
             }
             double t = Math.Max(je, _s.HakenMindestens(m.St, frei)) * m.St.LaengeM / 100 * _r.SummeZeit(sv) * (leiter.Angeschlagen ? _r.LeiternAltZeit : 1) * (neuland ? _r.Haken.NeueLinie : 1) * _r.HoeheMal(_g.Z[m.Feld[feld[vorn]]], k[vorn].Flasche, true) * k[vorn].KletterZeit * (nach ? 1 : _r.LastZeit(schwerste));
-            if (n > 2) t *= _r.ZuDrittMal; if (nach) t *= Nachzug(k); Zusammen(z, p, vorn, false, false, t + um, rest, true);
+            if (n > 2) t *= _r.ZuDrittMal; if (nach) t *= Nachzug(k); Zusammen(z, p, Augen(k, Gefahrensorte.Sturz), vorn, false, false, t + um, rest, true);
         }
     }
 
@@ -191,6 +199,7 @@ public sealed partial class Fernblick
     private void Drohen(Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, double stunden, bool aus, int amSeil, Gangart gang, int vorn, double hinueber, ReadOnlySpan<Spurstand> spur, out Heil v, out Heil a, bool grob = false)
     {
         v = Heil.Ganz; a = Heil.Ganz; if (m.Droht == 0) return; int n = k.Length, tagNr = Wetter.TagNr(tag); double ab = uhr, wirft = aus ? _stein.Schwer + _stein.Leicht * _gr.SteinLeichtFaellt : 0, L = m.St.LaengeM; bool wissen = true; for (int i = 0; i < n; i++) wissen &= k[i].M.Karte is not null; Drohlage? d = null;
+        double augenL = Augen(k, Gefahrensorte.Lawine), augenE = Augen(k, Gefahrensorte.Eis), augenS = Augen(k, Gefahrensorte.Stein);
         for (int g = 0; g < m.N; g++)
         {
             int f = m.Feld[g]; double h = L > 0 ? stunden * m.Laenge[g] / L : 0, bis = ab + h; if (_droht[f] == 0) { ab = bis; continue; }
@@ -205,10 +214,10 @@ public sealed partial class Fernblick
             {
                 double voll = Math.Floor((grob ? (t + bis) / 2 : t) + 1e-9), ende = grob ? bis : Math.Min(bis, voll + 1), dt = ende - t; int dz = (int)Math.Floor(voll / 24), hier = (int)voll - dz * 24; var heute = dz == 0 ? tag : tag.AddDays(dz); if (d is null || d.Stunde != (tagNr + dz) * 24 + hier) d = Drohung(m, tagNr + dz, heute, hier);
                 ref var e = ref Echt(m, d, g, heute, tagNr + dz, hier); if (wechteFeld) { schlecht = _v.Um(f, tag, t).SchlechteSicht; wechteDa = false; if (wissen && (e.Wechte > 0 || e.WechteMittel > 0 || e.WechteGross > 0)) for (int i = 0; i < n && !wechteDa; i++) wechteDa = _gef.SiehtWechte(k[i].G, f, tag, schlecht); }
-                double lt = _g.LawinenWand[f] != 0 ? _lawTotWand : _lawTot, la = law ? e.Lawine * dt : 0, sp = 0, spT = 0, spA = 0, spAT = 0, we = 0, weA = 0;
+                double lt = _g.LawinenWand[f] != 0 ? _lawTotWand : _lawTot, la = law ? e.Lawine * augenL * dt : 0, sp = 0, spT = 0, spA = 0, spAT = 0, we = 0, weA = 0;
                 if (t == ab)
                 {
-                    if (law) la += e.LawineLoesen * weg * (gang == Gangart.Schnell ? _gr.SchnellMal : 1);
+                    if (law) la += e.LawineLoesen * augenL * weg * (gang == Gangart.Schnell ? _gr.SchnellMal : 1);
                     if (e.Spalte > 0 && weg > 0 && !(wissen && grauAlle)) { var w = _v.Um(f, tag, ab); double s = _gef.SpalteJe100(f, w, heute, hier, k[vorn].Koennen[(int)Faehigkeit.Risiko], spurGut) * _gef.SpaltenM(m.St, g) * hinueber; var (vt, vs) = _spalte[amSeil]; var (pt, ps) = _spaltePartner[amSeil]; (sp, spT, spA, spAT) = (s * (vt + vs), s * vt, s * (pt + ps), s * pt); }
                     if (e.Wechte > 0 && weg > 0)
                     {
@@ -217,7 +226,7 @@ public sealed partial class Fernblick
                     }
                 }
                 int st = _g.Steil[f]; double wmi = !wissen || wechteDa ? e.WechteMittel * dt : 0, wgr = !wissen || wechteDa ? e.WechteGross * dt : 0, um = _wechteMittel[st].Tot * wmi + _wechteGross[st].Tot * wgr, umS = (_wechteMittel[st].Tot + _wechteMittel[st].Schwer) * wmi + (_wechteGross[st].Tot + _wechteGross[st].Schwer) * wgr;
-                double ss = stein ? e.Stein * dt : 0, se = serac ? e.Serac * dt : 0, bl = e.Blitz * dt, S = 1 - ss * Math.Max(_stein.Tot + _stein.Schwer, _stein.Tot + wirft), La = 1 - Math.Min(1, la * Math.Min(1, lt + (1 - lt) * _lawSchwer)), Se = 1 - se * (_serac[st].Tot + _serac[st].Schwer), Bl = 1 - bl * (_r.BlitzTot + (1 - _r.BlitzTot) / 2), tot = ss * (_stein.Tot + wirft) + la * lt + se * _serac[st].Tot + um + bl * _r.BlitzTot;
+                double ss = stein ? e.Stein * augenS * dt : 0, se = serac ? e.Serac * augenE * dt : 0, bl = e.Blitz * dt, S = 1 - ss * Math.Max(_stein.Tot + _stein.Schwer, _stein.Tot + wirft), La = 1 - Math.Min(1, la * Math.Min(1, lt + (1 - lt) * _lawSchwer)), Se = 1 - se * (_serac[st].Tot + _serac[st].Schwer), Bl = 1 - bl * (_r.BlitzTot + (1 - _r.BlitzTot) / 2), tot = ss * (_stein.Tot + wirft) + la * lt + se * _serac[st].Tot + um + bl * _r.BlitzTot;
                 v.Stein *= S; v.Lawine *= La; v.Serac *= Se; v.Blitz *= Bl; v.Spalte *= 1 - sp; v.Wechte *= 1 - Math.Min(1, we + umS); v.Tot *= 1 - Math.Min(1, tot + spT + we);
                 a.Stein *= S; a.Lawine *= La; a.Serac *= Se; a.Blitz *= Bl; a.Spalte *= 1 - spA; a.Wechte *= 1 - Math.Min(1, weA + umS); a.Tot *= 1 - Math.Min(1, tot + spAT + weA);
                 t = ende; if (t >= bis - 1e-9) break;

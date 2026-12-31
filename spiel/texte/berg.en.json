@@ -254,6 +254,14 @@
   "11": {"person": "er", "spricht": true, "gelaende": ["Platte", "Steile Wand"], "text": "It's like a blackboard. There is no place for anything."},
   "12": {"person": "er", "spricht": true, "eigenschaft": ["pessimistic"], "text": "It won't hold. None of it will hold. I'm just telling you."}
  },
+ "berg.fuss_rutscht": {
+  "1": {"person": "du", "text": "Your left foot slips off a hold. You hang on with both hands and set it back."},
+  "2": {"person": "du", "text": "A foot slides off the rock. Your fingers hold."},
+  "3": {"person": "du", "text": "Your right hand slides out of its hold. You stay on with the left and both feet."},
+  "4": {"person": "er", "text": "{wer} slips with one foot, holds on and goes on climbing."},
+  "5": {"person": "er", "text": "One of {wer}'s hands comes off. {wer} stays on the rock."},
+  "6": {"person": "er", "text": "Above you {wer}'s boot scrapes down the wall. {wer} finds the foothold again."}
+ },
  "berg.griff_bricht": {
   "1": {"person": "du", "text": "The hold comes off in your hand. The other hand has understood faster than you did."},
   "2": {"person": "du", "text": "A crack, and the foothold is gone. You hang on by your arms and listen to it fall for a long time."},

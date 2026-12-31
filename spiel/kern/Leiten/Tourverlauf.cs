@@ -80,7 +80,10 @@ public sealed record Gipfelgang(int Ort, int Feld, DateOnly Tag, double Uhr, int
 public enum Vorfallart : byte { Leicht, Mittel, Schwer, SehrSchwer, Erfroren, Tot, Vermisst, Gerettet }
 
 /// <param name="Ursache">Bei einem Toten, woran er starb.</param>
-public sealed record Tourvorfall(int Kletterer, Vorfallart Art, int Feld, DateOnly Tag, double Uhr, Todesursache Ursache = Todesursache.Keine);
+/// <param name="Grund">Nach einem Sturz, womit er anfing (FIX-12). Bei allem anderen Keiner.</param>
+/// <param name="Halt">Nach einem Sturz, was ihn hielt oder warum ihn nichts hielt.</param>
+/// <param name="TiefeM">So tief fiel er, in Metern, sonst 0.</param>
+public sealed record Tourvorfall(int Kletterer, Vorfallart Art, int Feld, DateOnly Tag, double Uhr, Todesursache Ursache = Todesursache.Keine, Bewegung.Sturzgrund Grund = Bewegung.Sturzgrund.Keiner, Bewegung.Sturzhalt Halt = Bewegung.Sturzhalt.Keiner, double TiefeM = 0);
 
 /// <summary>Wer in einem Lager, in der Hütte oder unten war, von wann bis wann. Wer zwischen zwei Gipfeln am Ausgangspunkt war, hat keine Überschreitung gemacht (P316).</summary>
 /// <param name="AmAusgangspunkt">Basislager, Hütte im Tal oder Zeltplatz, an dem die Tour begann.</param>

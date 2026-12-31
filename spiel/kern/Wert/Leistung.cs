@@ -35,6 +35,8 @@ public sealed record Gipfelleistung(Bergangabe Berg, int Ort, string Weg, bool N
     public int Stufe => Rechnung.Stufe;
     /// <summary>Vom Einstieg bis zum Ende. Bei einer Verlängerung nur die neuen (P340).</summary>
     public double Hoehenmeter { get; init; }
+    /// <summary>So hoch ist das Stück davon, das in einer großen Wand liegt und sehr schwere Stellen hat. Minus 1, wenn es keiner gemessen hat, wie bei Touren weit weg.</summary>
+    public double WandM { get; init; } = -1;
     /// <summary>Wie viel die Länge zählt: ab 500 Höhenmetern voll, darunter anteilig. Für den ersten Menschen auf einem Gipfel immer voll (P340).</summary>
     public double Laenge { get; init; } = 1;
     /// <summary>Sie hört in der Wand auf, ohne Gipfel.</summary>

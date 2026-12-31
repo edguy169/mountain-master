@@ -42,10 +42,14 @@ public enum Hindernis : byte { Keins, KannNichtMehr, NichtVorsichtig, KeinSeil, 
 /// <param name="Wuerfelt">Muss er die Stelle selbst schaffen? Der Zweite an Steigklemmen und alle am Fixseil müssen es nicht.</param>
 /// <param name="Klappt">Chance bei einem Versuch.</param>
 /// <param name="Sturz">Chance auf einen Sturz bei einem Versuch, der nicht klappt.</param>
-/// <param name="Griff">Chance, dass unterwegs ein Griff ausbricht und er sich nicht hält.</param>
+/// <param name="Griff">Chance, dass unterwegs ein Griff ausbricht oder ein Fuß abrutscht und er sich nicht hält.</param>
 /// <param name="Ausgang">Wie ein Sturz ausgeht.</param>
 /// <param name="Mit">Fällt bei einem Absturz die ganze Seilschaft?</param>
-public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand Punkte, double Klappt, double Sturz, double Griff, Sturzausgang Ausgang, bool Mit, double LastAnteil);
+public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand Punkte, double Klappt, double Sturz, double Griff, Sturzausgang Ausgang, bool Mit, double LastAnteil)
+{
+    /// <summary>Der Teil von <see cref="Griff"/>, bei dem er ausrutscht (Merkliste 38).</summary>
+    public double Rutscht { get; init; }
+}
 
 /// <summary>Ein Versuch an einer Stelle, fertig durchgerechnet und noch nicht gewürfelt. Fragen und Würfeln gehen vom selben Plan aus, deshalb passen Chance und Ergebnis immer zusammen.</summary>
 /// <param name="Stunden">So lange dauert es, wenn es klappt.</param>
@@ -60,6 +64,10 @@ public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnly
     public double? FehlStunden { get; init; }
     /// <summary>Stunden fürs Ablassen vor dem ersten Versuch beim Pendeln. In <see cref="Stunden"/> sind sie schon dabei.</summary>
     public double Ablassen { get; init; }
+    /// <summary>Chance je Kletterer, dass unterwegs ein Fuß oder eine Hand abrutscht und nichts Schlimmes daraus wird: Am Seil kostet es Zeit und Kraft, ohne Seil hat er sich gehalten.</summary>
+    public double RutschtGehalten { get; init; }
+    /// <summary>So viele Stunden davon stecken im Mittel in <see cref="Stunden"/>.</summary>
+    public double RutschtStunden { get; init; }
     internal static Versuchsplan Nein(Hindernis h) => new(h, 0, Array.Empty<Kletterplan>(), 0);
 }
 
@@ -115,6 +123,8 @@ public sealed record Ergebnis(Ausgang Ausgang, Hindernis Hindernis, double Stund
     public double Bohrhaken { get; init; }
     /// <summary>Wem ein Griff ausbrach, ohne dass er stürzte (P71).</summary>
     public IReadOnlyList<int> Griffe { get; init; } = Array.Empty<int>();
+    /// <summary>Wem ein Fuß oder eine Hand abrutschte, ohne dass er stürzte (Merkliste 38).</summary>
+    public IReadOnlyList<int> Ausgerutscht { get; init; } = Array.Empty<int>();
 }
 
 /// <summary>Was jemandem an einer Stelle droht, als Chance und ohne Wurf. Jede Zahl heißt schwer verletzt oder tot, so zählt es beim Entscheiden (P170).</summary>

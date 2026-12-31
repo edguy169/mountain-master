@@ -719,3 +719,11 @@ Der Kern liefert
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
 
 S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern seit 93a21a75 einen Parameter mehr hat und kern.tests/Karriere/Fern/Vergleich.cs Zeile 87 noch neun übergibt.
+
+## Absprachen zwischen den Chats
+
+| Datum | Von | An | Worum es geht |
+|---|---|---|---|
+| 31.12.2026 | S4c (FIX-12) | S4e | **Festsitzen in den Lagern einer Expedition (P61).** In `ExpeditionTag.Abend` ruft ein ganzer Ruhetag in einem Lager ab 7.000 m noch `K.Raste` und `K.Schlafe`. Dort gehört `K.SitzeFest(k, schlaeft, Berg.Luft(hoehe, Heute, 12), _w, Meldungen)` hin, wenn `ruht`, `i > 0`, `x.Unterwegs <= 0` und `hoehe >= K.FestsitzenAb`. Wie sich Gipfel und Tote dadurch verschieben, steht in `BERICHT_FIX12.md` |
+| 31.12.2026 | S4c (FIX-12) | S4e | **Ursache eines Absturzes zum Anzeigen (Merkliste 36).** Steht in `Bergtour.Verlauf.Vorfaelle`: `Grund` (womit es anfing), `Halt` (was ihn hielt oder warum ihn nichts hielt) und `TiefeM`. Dieselben Angaben stehen am `Unfall` in jedem Stück. Texte dafür gibt es noch nicht |
+| 31.12.2026 | S4c (FIX-12) | S4e | **Notruf beim Vorspulen.** `Expedition.Notruf` wird gelesen und nie gesetzt. Das Konzept will, dass Vorspulen bei einem Notruf anhält. Setzen kann es, wer den Funk kennt |

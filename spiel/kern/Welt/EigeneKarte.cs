@@ -282,7 +282,7 @@ public sealed class EigeneKarte
             var neu = new byte[Berg.N];
             bool etwas = false;
             for (int f = 0; f < neu.Length; f++)
-                if (_eigen[f] != 0 && Wissen.Besser(Szene.Felder[f], _eigen[f]) != Szene.Felder[f]) { neu[f] = _eigen[f]; etwas = true; }
+                if (_eigen[f] != 0 && Wissen.Besser(Szene.Felder[f], _eigen[f]) is var w && w != Szene.Felder[f]) { neu[f] = w; etwas = true; }      // zusammen mit dem, was alle wissen: So steht dasselbe da, egal ob dazwischen geladen wurde
             if (etwas) o["felder"] = Packen(neu);
         }
         if (_stand.Count > 0) o["stand"] = new JsonObject(_stand.OrderBy(p => p.Key, StringComparer.Ordinal).Select(p => KeyValuePair.Create(p.Key, (JsonNode?)new JsonArray(p.Value.Zustand, p.Value.Tag, p.Value.Von, p.Value.Feld))));

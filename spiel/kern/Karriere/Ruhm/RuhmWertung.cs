@@ -110,7 +110,7 @@ public sealed partial class Ruhmthema
             }
             bool wand = l.Preise.FirstOrDefault(p => p.Name.StartsWith("wand_ohne_seil", StringComparison.Ordinal)) is not null && a.Ruhm >= 25;
             // Dass eine Wand groß und schwer genug ist, hat der Kern am Berg gemessen, oder es steht fest: ab Stelle 8 auf mindestens 300 Metern ohne Seil
-            wand |= l.Rang == 6 && !g.InDerWand && g.Rechnung.Stelle >= W.WandOhneSeilAbWert && g.Hoehenmeter >= W.WandOhneSeilAbM && a.Ruhm >= 25;
+            wand |= l.Rang == 6 && !g.InDerWand && g.Rechnung.Stelle >= W.WandOhneSeilAbWert && (g.WandM >= 0 ? g.WandM : g.Hoehenmeter) >= W.WandOhneSeilAbM && a.Ruhm >= 25;
             if (wand && !_preisWeg.Contains("wand_ohne_seil|" + a.Name)) wand = Nimm("wand_ohne_seil|" + a.Name, a.Ruhm < 100 ? W.Preis("wand_ohne_seil").Preis : W.Preis(_preisWeg.Contains("wand_ohne_seil_erste") ? "wand_ohne_seil_weltberuehmt" : "wand_ohne_seil_erste").Preis);
             else wand = false;
             if (!wand && !g.InDerWand && a.Ruhm >= W.WeltgrenzeBergwert && a.Hoehe < W.WeltgrenzeUnterM && !aus.Any(p => p.Name.StartsWith("weltgrenze", StringComparison.Ordinal)))

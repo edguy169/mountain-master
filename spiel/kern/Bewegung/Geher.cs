@@ -113,6 +113,8 @@ public sealed class Geher
     public double LastKg { get; set; }
     /// <summary>Der Schalter Frei ist an: Sie ziehen sich an keinem Haken hoch, auch wenn jemand Leitern dabeihat.</summary>
     public bool NurFrei { get; set; }
+    /// <summary>Er hat sich für allein ohne Seil entschieden. Das Seil, das er fürs Abseilen dabeihat, benutzt er beim Klettern nicht (P140).</summary>
+    public bool NurOhneSeil { get; set; }
     /// <summary>Wie gut er diese Route eingeübt hat, 0 bis 2,5 Punkte (P71).</summary>
     public double Eingeuebt { get; set; }
     /// <summary>Was er an einzelnen Routen eingeübt hat, nach Kennung der Route. Die Punkte gelten nur dort, mit und ohne Seil (P71).</summary>

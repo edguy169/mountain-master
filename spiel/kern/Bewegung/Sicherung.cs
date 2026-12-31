@@ -135,6 +135,14 @@ public sealed class Sicherung
         }
     }
 
+    /// <summary>Nichts hielt ihn. Wie wahrscheinlich ist es, dass das Seil riss und nicht alle Haken ausrissen? Dieselbe Rechnung wie <see cref="Faellt"/>.</summary>
+    public double WarSeilGerissen(Zwischensicherung z, Geraet seil, double kraftPartner)
+    {
+        double partner = Math.Clamp((kraftPartner - S.KraftAb) * S.KraftJePunkt, 0, 1), reisst = seil.Angeschlagen ? S.SeilReisst : 0, haken = 0; if (reisst <= 0) return 0;
+        for (int k = 0; k <= z.Teile; k++) haken += Math.Pow(1 - z.Haelt, k) / (z.Teile + 1) * (1 - z.StandHaelt) * (1 - partner);
+        double amSeil = (1 - haken) * reisst; return amSeil / (amSeil + haken);
+    }
+
     /// <summary>Er wurde gehalten, und so ging es aus. Wie wahrscheinlich ist es, dass dabei mindestens ein Teil ausgerissen ist? Dieselbe Rechnung wie <see cref="Faellt"/>.</summary>
     public double WarHakenGerissen(Zwischensicherung z, Geraet seil, double kraftPartner, Unfallfolge folge)
     {

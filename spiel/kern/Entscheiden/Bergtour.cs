@@ -82,7 +82,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
         if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) l.Geher.NurFrei = g.Frei; Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); PlaneTempo(g); SetzeUmkehrzeit(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); PlaneTempo(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
@@ -150,6 +150,7 @@ public sealed partial class Bergtour
         if (leute.FirstOrDefault(l => l.Hilflos) is { } liegt) { Hilfe(g, liegt); return; }
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
         // Schreck und Schock: Erst sammeln, dann geht es weiter
+        if (!NochInGefahr(g)) HoleNach(g);
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }
         // In Panik kommt niemand allein weiter, auch nicht hinunter (P129). Führt ihn keiner, der ruhig ist, hält er sich fest, bis sie vorbei ist
         if (leute.Any(l => l.Gemuet.InPanik(g.Jetzt) != Stufe.Keine) && leute.All(l => l.Gemuet.InPanik(g.Jetzt) != Stufe.Keine || !l.Koerper.EntscheidetMit)) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.PanikBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 3), false); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; return; }

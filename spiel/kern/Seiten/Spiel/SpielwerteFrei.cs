@@ -27,6 +27,6 @@ public sealed partial class Spielwerte
     public bool GehtFrei(string route) => FreieLinie(route) is not null;
     /// <summary>Beim Losgehen steht fest, wo es langgeht, auch wenn sie unterwegs doch Haken nehmen.</summary>
     private void HalteFreieLinie() { if (Planlinie is { Umgeht.Length: > 0 } l) _z.Linien.Gewaehlt = l; }
-    /// <summary>Nach der Tour steht auf der Seite Wo und wann wieder die Route selbst.</summary>
-    private void VergissFreieLinie() { if (!_t.Laeuft && _z.Linien.Gewaehlt is { Umgeht.Length: > 0 } l) { _z.Route = l.Umgeht; _z.Linien.Gewaehlt = null; } }
+    /// <summary>Nach der Tour steht auf der Seite Wo und wann wieder die Route selbst. Solange der Bericht offen ist, gilt noch die gegangene Linie, sonst heißt sie nach dem Laden anders.</summary>
+    private void VergissFreieLinie() { if (!_t.Laeuft && _t.Bericht is null && _z.Linien.Gewaehlt is { Umgeht.Length: > 0 } l) { _z.Route = l.Umgeht; _z.Linien.Gewaehlt = null; } }
 }

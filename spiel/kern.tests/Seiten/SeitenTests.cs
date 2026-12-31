@@ -24,7 +24,7 @@ public static class SeitenTests
             Kern.Bruecke.VonOberflaeche(Bruecke.Nachricht(seite, art, daten ?? new JsonObject()));
             var f = Antworten.FirstOrDefault(a => a["seite"]!.GetValue<string>() == Bruecke.FehlerSeite);
             Ist.Wahr(f is null, $"{seite}/{art} {daten?.ToJsonString()} geht nicht: {f?["daten"]?["grund"]}");
-            return Antworten.Count == 0 ? new JsonObject() : Antworten[^1]["daten"]!.AsObject();
+            return (Antworten.LastOrDefault(a => a["seite"]!.GetValue<string>() == seite && seite != Seitennamen.Berg3D) ?? Antworten.LastOrDefault())?["daten"]!.AsObject() ?? new JsonObject();
         }
         public JsonObject Werte(string seite) => Sende(seite, "start_fragen");
         public void Dispose() => Kern.Dispose();

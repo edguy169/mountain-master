@@ -13,7 +13,7 @@ public sealed partial class Unterwegs
         public readonly IReadOnlyList<Geher> Leute = leute; public readonly DateOnly Tag = tag; public readonly double Uhr = uhr; public readonly Zufall Wurf = wurf;
         public readonly List<Unfall>[] Unfaelle = leute.Select(_ => new List<Unfall>()).ToArray();
         public readonly bool[] Tot = leute.Select(l => l.Tot).ToArray(), Liegt = new bool[leute.Count];
-        public readonly string?[] Verloren = new string?[leute.Count];
+        public readonly string?[] Verloren = new string?[leute.Count]; public readonly double[] Rutscht = new double[leute.Count];
         /// <summary>Wie gut der beste hier Gefahren sieht, als Faktor auf das, was droht.</summary>
         public double Blick;
         /// <summary>Chance, dass einer rechtzeitig aufwacht, null wenn alle wach sind.</summary>
@@ -107,7 +107,7 @@ public sealed partial class Unterwegs
         }
     }
 
-    private static double BlickVon(Lauf a) => a.Leute.Where((_, i) => !a.Tot[i]).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max();
+    private static double BlickVon(Lauf a) { double r = 0; for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i]) r = Math.Max(r, a.Leute[i].Koennen(Faehigkeit.Risiko)); return r; }
 
     /// <summary>Was man selbst auslöst: eine Lawine, eine Spalte, die Wechte unter einem.</summary>
     private void Tritt(Lauf a, Stelle st, Vorgehen wie, int f, int glied, double m, double nach, int vorn, bool spur, bool ohneSeil)
@@ -136,10 +136,10 @@ public sealed partial class Unterwegs
             Gefahren.Wechten.Losgetreten(f, d);
             bool mit = !ohneSeil && groesse >= 3 && a.Wurf.Random() < Gefahren.R.WechteBeide, haelt = !ohneSeil && !mit && a.Wurf.Random() < Gefahren.R.WechtePartner;
             double tief = _g.ZMax[f] - _g.ZMin[f] + 100;
-            if (haelt) a.Neu(vorn, new Unfall(Unfallursache.Sturz, Unfallfolge.Heil, 10, true, nach, Hergang: Hergang.WechteBricht));
+            if (haelt) a.Neu(vorn, new Unfall(Unfallursache.Sturz, Unfallfolge.Heil, 10, true, nach, Hergang: Hergang.WechteBricht, Grund: Sturzgrund.Wechte, Halt: Sturzhalt.Gehalten));
             else
             {
-                for (int i = 0; i < a.Leute.Count; i++) if (i == vorn || mit && !a.Tot[i]) a.Neu(i, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, tief, false, nach));
+                for (int i = 0; i < a.Leute.Count; i++) if (i == vorn || mit && !a.Tot[i]) a.Neu(i, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, tief, false, nach, Grund: i == vorn ? Sturzgrund.Wechte : Sturzgrund.Mitgerissen, Halt: ohneSeil ? Sturzhalt.OhneSeil : Sturzhalt.NichtsDazwischen));
                 a.Stopp(nach, f);
             }
         }
@@ -173,7 +173,7 @@ public sealed partial class Unterwegs
             }
             a.Neu(i, new Unfall(ursache, folge, 0, false, nach, stufe, Von: von));
             // Ohne Seil wirft einen ein schwerer Treffer immer aus der Wand, ein leichter in der Hälfte der Fälle
-            if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach);
+            if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) { bool ab = Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach); a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.Getroffen, Halt = ab ? Sturzhalt.OhneSeil : Sturzhalt.Gehalten }; }
         }
         if (was == G_.Serac && st is not null) Fixseile.Loesche(st.Glieder.Select(g => g.Feld));
         if (was is G_.Serac or G_.WechteMittel or G_.WechteGross) Zerstoere(new[] { f }, a.Tag, a.Uhr + nach);
@@ -236,39 +236,47 @@ public sealed partial class Unterwegs
         lauf.Versuche++; var freigelegt = wie.AmFixseil ? Fixseile.An(st, tag).Where(x => Fixseile.Begraben(x, tag, uhr)).ToArray() : Array.Empty<Fixseilstueck>();
         if (!wie.AmFixseil) foreach (var l in leute) l.Zuletzt = Art(leute, wie);
         var reihe = Reihe(leute, plan, wie, lauf);
-        double augen = Gefahren.Augen(Gefahrensorte.Sturz, leute.Where(l => !l.Tot).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max());      // Absturzstellen: Wer sie erkennt, sichert und passt auf
+        double augen = Gefahren.Augen(Gefahrensorte.Sturz, Blickt(leute));      // Absturzstellen: Wer sie erkennt, sichert und passt auf
         int? wer = null; bool stuerzt = false;
         bool einzeln = !wie.AmFixseil && Art(leute, wie) == Seilart.OhneSeil;
-        var scheitert = new List<(int I, bool Sturz)>();
+        var scheitert = new List<(int I, bool Sturz, bool Griff)>();
         foreach (int i in reihe)
         {
             var k = plan.Leute[i];
             double u = k.Wuerfelt ? wurf.Random() : 0;
-            if (k.Wuerfelt && u >= k.Klappt) { scheitert.Add((i, u < k.Klappt + k.Sturz * augen)); }
-            else if (k.Griff > 0 && wurf.Random() < k.Griff) { scheitert.Add((i, true)); }
+            if (k.Wuerfelt && u >= k.Klappt) { scheitert.Add((i, u < k.Klappt + k.Sturz * augen, false)); }
+            else if (k.Griff > 0 && wurf.Random() < k.Griff) { scheitert.Add((i, true, true)); }
             else continue;
             if (!einzeln) break;
         }
         double fehlt = plan.FehlStunden is double pf ? plan.Ablassen + pf : _r.FehlversuchStunden, t = scheitert.Count == 0 ? plan.Stunden * rest : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden * rest, fehlt) : fehlt;
+        // Kleine Fehler (Merkliste 38): Wer sich hält oder im Seil hängt, klettert weiter. Am Seil kostet es Zeit und Kraft, ohne Seil bleibt der Schreck
+        var rutschte = plan.RutschtGehalten <= 0 || scheitert.Count > 0 ? Array.Empty<int>() : reihe.Where(i => plan.Leute[i].Wuerfelt && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 2) < plan.RutschtGehalten).ToArray();
+        if (plan.RutschtStunden > 0) t += rutschte.Length * _r.RutschtFehlversuch * _r.FehlversuchStunden - (scheitert.Count == 0 ? plan.RutschtStunden : 0);
         Gefahren.Kletternde.Klettert(leute, st.Glieder.Where(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2).Select(g => g.Feld).ToArray(), tag, uhr, t);
-        var a = new Lauf(leute, tag, uhr, wurf);
+        var a = new Lauf(leute, tag, uhr, wurf); if (plan.RutschtStunden > 0) foreach (int i in rutschte) a.Rutscht[i] = _r.RutschtFehlversuch;
         if (scheitert.Count == 0) Durchlauf(a, st, wie, t, wie.AmFixseil ? -1 : Math.Max(0, Array.FindIndex(plan.Leute.ToArray(), k => k.Vorn)), null); else Durchlauf(a, An(st, plan.Leute[scheitert[0].I].Punkte.Feld), wie, t, -1, null);
         if (a.Halt is not null) return Fertig(a, st, wie, t, Ausgang.Unfall, plan, null, null, 0);
 
-        foreach (var (i, sturz) in scheitert)
+        foreach (var (i, sturz, durchGriff) in scheitert)
         {
             wer ??= i;
             if (!sturz) continue;
             stuerzt = true; var k = plan.Leute[i]; double nach = t * wurf.Random();
             if (wie.AmFixseil) { foreach (var s in Fixseile.An(st, tag).Where(s => s.Zustand != Geraetezustand.Gut).Take(1).ToArray()) Fixseile.Entferne(s.Nr); }
+            var grund = wie.AmFixseil ? Sturzgrund.Fixseil : st.Pendel is not null ? Sturzgrund.Pendel : !durchGriff ? Sturzgrund.ZuSchwer : k.Ausgang.TotGesamt <= 0 && !k.Vorn && !k.Mit && !einzeln ? Sturzgrund.Steigklemme : Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 3) * k.Griff < k.Rutscht ? Sturzgrund.Ausgerutscht : Sturzgrund.GriffBricht;
             bool ab = Faellt(a, i, k.Ausgang, st.Pendel is { } p ? p.SeitlichM : k.Vorn || k.Mit ? _r.Sichern.SeillaengeM / 2 : 5, nach);
             var u = a.Unfaelle[i][^1]; if (!ab && wie.AmFixseil) a.Unfaelle[i][^1] = u with { Hergang = Hergang.FixseilReisst }; else if (!ab && st.Pendel is not null) a.Unfaelle[i][^1] = u with { Hergang = Hergang.PendelAngeschlagen };
             else if (!ab && k.Vorn && plan.Sichert is { } z && Ausstattung.Beste(leute, Teil.Seil) is { } am && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 1) < Sicherung.WarHakenGerissen(z, am, leute.Where((_, j) => j != i).Select(l => l.Koennen(Faehigkeit.Kraft)).DefaultIfEmpty(0).Max(), u.Folge)) a.Unfaelle[i][^1] = u with { Hergang = Hergang.HakenReisst };
-            if (ab && k.Mit) for (int j = 0; j < leute.Count; j++) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, Math.Max(100, lauf.UeberBoden), false, nach));
+            // Warum es ihn nicht hielt, wissen die Leute danach. Der Würfel des Spiels wird davon nicht berührt
+            var halt = !ab ? Sturzhalt.Gehalten : einzeln ? Sturzhalt.OhneSeil : wie.AmFixseil ? Sturzhalt.AnkerRiss : Art(leute, wie) == Seilart.Gleichzeitig ? Sturzhalt.NichtsDazwischen
+                : plan.Sichert is { } si && Ausstattung.Beste(leute, Teil.Seil) is { } sl && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 4) < Sicherung.WarSeilGerissen(si, sl, leute.Where((_, j) => j != i).Select(l => l.Koennen(Faehigkeit.Kraft)).DefaultIfEmpty(0).Max()) ? Sturzhalt.SeilRiss : Sturzhalt.HakenRissen;
+            a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = grund, Halt = halt };
+            if (ab && k.Mit) for (int j = 0; j < leute.Count; j++) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, Math.Max(100, lauf.UeberBoden), false, nach, Grund: Sturzgrund.Mitgerissen, Halt: halt));
             if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Seil) is { } seil && wurf.Random() < _r.Sichern.SeilLeidet) seil.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)seil.Zustand + 1);
         }
         if (scheitert.Count == 0) foreach (var x in freigelegt) Fixseile.GrabeAus(x, tag, uhr + t);
-        foreach (var (i, _) in scheitert) if (!wie.AmFixseil) Verliert(a, i, plan.Leute[i].Punkte.Feld);
+        foreach (var (i, _, _) in scheitert) if (!wie.AmFixseil) Verliert(a, i, plan.Leute[i].Punkte.Feld);
         // Wer es geschafft hat, ist oben, auch wenn der Nächste scheitert
         foreach (int i in reihe) { if (scheitert.Any(x => x.I == i)) { if (!einzeln) break; continue; } lauf.Oben.Add(leute[i]); }
         var aus = scheitert.Count == 0 ? Ausgang.Geschafft : stuerzt ? Ausgang.Sturz : Ausgang.Fehlversuch;
@@ -276,6 +284,7 @@ public sealed partial class Unterwegs
         {
             Vorn = plan.Leute.FirstOrDefault(k => k.Vorn)?.Wer.Wer.Nummer,
             Griffe = plan.GriffGehalten <= 0 ? Array.Empty<int>() : reihe.Where(i => plan.Leute[i].Griff > 0 && scheitert.All(x => x.I != i) && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 0) < plan.GriffGehalten).Select(i => leute[i].Wer.Nummer).ToArray(),
+            Ausgerutscht = rutschte.Select(i => leute[i].Wer.Nummer).ToArray(),
         };
         if (aus != Ausgang.Geschafft) return erg with { Wer = leute[wer!.Value] };
         Hinterlasse(ganz, wie, plan, rest);
@@ -283,7 +292,7 @@ public sealed partial class Unterwegs
     }
 
     /// <summary>Ein fester Wurf für das, was nur erzählt wird. Der Würfel des Spiels wird davon nicht berührt.</summary>
-    private double Zeigt(Geher wer, Stelle st, DateOnly tag, double uhr, int versuch, int was) => new FesterWurf($"{_welt.Wetter.Saat}|erzählt|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[((long)Rechnung.G.WurfNr(st.FeldVon) * 64 + versuch % 64) * 48 + (int)uhr * 2 + was];
+    private double Zeigt(Geher wer, Stelle st, DateOnly tag, double uhr, int versuch, int was) => new FesterWurf($"{_welt.Wetter.Saat}|erzählt{(was < 2 ? "" : was / 2)}|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[((long)Rechnung.G.WurfNr(st.FeldVon) * 64 + versuch % 64) * 48 + (int)uhr * 2 + was % 2];
 
     /// <summary>Nach einem Fehlversuch fällt manchmal etwas herunter, was man gerade in der Hand hat (P125): im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh. Auf Schnee und Eis kann es auch die Brille sein (Nachtrag S4.4c).</summary>
     private void Verliert(Lauf a, int i, int feld)
@@ -367,7 +376,7 @@ public sealed partial class Unterwegs
         var (t, haken, fehler, klemmt) = FrageAbseilen(leute, st, tag, uhr, standSteckt);
         var a = new Lauf(leute, tag, uhr, wurf); var wie = new Vorgehen { Abwaerts = true };
         Durchlauf(a, st, wie, t, -1, null);
-        if (a.Halt is null) for (int i = 0; i < leute.Count; i++) if (wurf.Random() < fehler[i]) { double nach = t * wurf.Random(); a.Neu(i, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, 100, false, nach)); a.Stopp(nach, st.FeldVon); }
+        if (a.Halt is null) for (int i = 0; i < leute.Count; i++) if (wurf.Random() < fehler[i]) { double nach = t * wurf.Random(); a.Neu(i, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, 100, false, nach, Grund: Sturzgrund.Abseilen, Halt: Sturzhalt.Abseilstand)); a.Stopp(nach, st.FeldVon); }
         bool fest = wurf.Random() < klemmt;
         return Fertig(a, st, wie, t, Ausgang.Geschafft, null, null, null, 0, Stueckart.Abseilen) with { Haken = haken, SeilKlemmt = fest && a.Halt is null };
     }
@@ -426,7 +435,7 @@ public sealed partial class Unterwegs
                 LastKg = wie.Nachziehen && (plan is not null || vorschau) ? 0 : g.LastKg, LastAnteil = last, GehAnteil = was == Stueckart.Klettern ? gehen : 0, Gesichert = gesichert, MitHaken = wie.MitHaken && (plan is not null || vorschau), AmFixseil = wie.AmFixseil && (plan is not null || vorschau),
                 Ziehen = gesichert && k is not null && wie.Ziehen && r.Length > 1 && !Rechnung.Quergang(k!.Punkte.Feld) ? k.Vorn ? Ziehen.Zieht : Ziehen.WirdGezogen : Ziehen.Nein,
                 StehtStunden = was is Stueckart.Warten or Stueckart.Sichern ? stunden : gesichert || was == Stueckart.Abseilen ? stunden * _r.StehtAmStand(r.Length) : 0,
-                Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Unfaelle = a.Unfaelle[i], Verloren = a.Verloren[i], WirdGestuetzt = stuetzt?[i] == 1, Stuetzt = stuetzt?[i] == 2,
+                Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Ausgerutscht = a.Rutscht[i], Unfaelle = a.Unfaelle[i], Verloren = a.Verloren[i], WirdGestuetzt = stuetzt?[i] == 1, Stuetzt = stuetzt?[i] == 2,
             };
         }
         if (da && art is null && !vorschau)

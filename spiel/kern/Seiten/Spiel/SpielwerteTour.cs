@@ -114,7 +114,7 @@ public sealed partial class Spielwerte
         {
             ["karte"] = true, ["umplanen"] = KannUmplanen, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
-            ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }))
+            ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", schwach.Wer.Vorname)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
             ["leute"] = Liste(g.Leute.Select(l => Mensch(l.Wer, l.Koerper))), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
@@ -133,9 +133,12 @@ public sealed partial class Spielwerte
     private static string Gross(string s) => s.Length == 0 ? s : char.ToUpper(s[0], System.Globalization.CultureInfo.InvariantCulture) + s[1..];
     private string Tage(int n) => T(n == 1 ? "seite.spiel_ein_tag" : "seite.spiel_tage", ("zahl", n));
 
+    /// <summary>Wem man gerade die halbe Last abnehmen kann (P130). Das ist ein Knopf mehr, danach wird dieselbe Frage neu gestellt.</summary>
+    private Mitglied? LastVon(Szene s) => s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht) && s.Wahlen.All(w => w.Ja is null && w.Hilfe is null) ? _kern.Bergtour?.BrauchtHilfeMitLast : null;
     public string Waehle(int nr)
     {
         if (Lektion is not null) return LehreWaehle(nr);
+        if (_t.Unterwegs && _kern.Szenen is { Offen: { } da } folge && nr == da.Wahlen.Count && LastVon(da) is not null) { HoleFrage(folge); if (_kern.Bergtour!.NimmLastAb()) folge.Umgeplant(); return Weiter(); }
         if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; if (f.Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { if (nr < 0 || nr >= s.Wahlen.Count || !s.Wahlen[nr].Geht) return Seitennamen.AmBerg; HoleFrage(f); f.Waehle(nr); } return Weiter();
     }
     /// <summary>0 alles spielen, 1 nur bei Gefahr fragen, 2 bis zum Ende überspringen (P36).</summary>
