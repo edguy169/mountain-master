@@ -17,3 +17,8 @@
 1.7.63 Hochkönig (Dietrich, neue Linie). Erwartet: Packliste, dann Tour; ich will bei einer Warnung umplanen und Route wechseln.
 1.7. 'Change the route' (jetzt0_5). Erwartet: Karte mit anderen Wegen auf den Hochkönig, ich wähle einen leichteren.
 1.7. 'Plan South Ascent through the Birgkar'. Erwartet: neue Route geplant, Rückkehr zur Expedition, ggf. neu packen ohne Hängematte.
+K2 Saat 12: Tod endgültig (tod_ja), dann 'als Erwachsener'. Erwartet: Figur 18-23 selbst bauen (Land, Ort, Alter, Name, Geschlecht, Eigenschaften), Spiel speichert selbst.
+K2 Talent: Next mit 6 unverteilten Punkten. Erwartet: Hinweis oder gesperrt.
+K2: 'Switch' zu Professional climber. Erwartet: Nachfrage mit Folgen (kein Lohn, Sponsoren, Miete).
+K2 Eiger 'Buy it, 0 M' bei 183 M. Erwartet laut Knopf: kostet nichts.
+K2 Eiger 'Plan this trip' mit 3 M, Mai 1963. Erwartet: Sperre oder Warnung wegen Geld; wenn angenommen, Fahrt im Kalender, Frage zu Wochen/Bezahlen.

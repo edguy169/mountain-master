@@ -39,3 +39,16 @@ Dazu "Alois says: That's too dangerous for me." ohne Angabe, was (Art 21).
 - Beobachtung: Bericht "What was decided on the way" nennt zur selben Stunde "Turn back" und "Bivouac until morning", beide "The others wanted it that way", obwohl ich geklickt habe. Nachstellen!
 
 - SPEICHER (prüfen, evtl. A): Kern starb zweimal mit "Out of memory." (k1b/kern_fehler.txt): 1) Dufourspitze bei Grenze 1,5 GB (meine), 2) Watzmann 24.9.63 bei Grenze 4 GB nach ca. 6 Touren, RSS 3,1 bis 3,6 GB (rss.txt). Anstieg 0,5 -> 3,6 GB, fällt nach Verlassen des Bergs nicht. Zu messen: wächst es je neuem Berg ohne Ende?
+
+- F-P (Art 21, C): K2 "Ask the bank" -> nur "The bank won't lend you anything right now." ohne Grund/Bedingung (k2/111).
+- F-Q (Art 8, C): Wechsel zum Berufsbergsteiger fragt nur "Really?", ohne Folgen (kein Lohn, -408 M/Monat, 183 M) (k2/110). "My money will not last half a year. I need a job." steht schon vorher und nachher gleich.
+- Art 6 (K2): Wohnung "Small flat" 72 M, Lebensart "Normal" 336 M, Wochenplan 5x Endurance + Crag ungefragt gesetzt. No job startet mit -408 M/Monat und 183 M.
+- Beobachtung: "18, from Bernese Alps" (Gebirge als Heimatort, ohne "the") = F-B wo noch.
+- F-E wo noch (K2, 2. Figur): Eiger Ostegg-Mittellegi, "Buy it, 0 M" bei 183 M -> 180 M weg (Trittleitern), Konto 3 M; Knopf sagt danach weiter "Buy it, 0 M", Rest fehlt. -> Schwere A. Nachstellen: Neue Figur Saat 12, Planning, Find a mountain "Eiger", Buy it.
+- "You have for it −1,333 M" bei 183 M: nicht erklärt (Art 21, C), ist wohl Vorausrechnung bis Mai.
+- F-E Zusatz (Art 7): zweiter Klick auf "Buy it, 0 M" tut nichts, keine Meldung.
+
+- F-R (Art 6, B): Frage "Your money lasts for 0 more months." -> "Look for work" (als "Erika would do this") -> Beruf sofort Labourer (GENERAL_WORKER), ohne Liste/Nachfrage. k2 verlauf 1.2.63: PROFESSIONAL_CLIMBER -> GENERAL_WORKER. Auch Text "lasts for 0 more months" (Art 29).
+- F-S (Art 8/12, B): Vorschlag "Mount Shuksan, Southeast Rib, June, 5 days, 2746 M" (gefragt 3.3.63). Angenommen -> Fahrt 5.6.bis 16.7.1964 (Jahr nicht genannt, 6 Wochen statt 5 Tage). Reiseseite: "Cost: Food and lifestyle 20 M, All together 20 M", Reisekosten fehlen ganz (k2/116). Reise wird getrennt bei Abfahrt gebucht (Dufourspitze "Reise -90"). FahrtSeite.cs:74-77, GeldFahrt.cs:70 "Eine Tour kostet nur das Essen". Wo noch: jede Tour mit Anreise.
+- Art 6 (K2): Traum-Frage und "Want to meet someone" gefragt. Eiger: "There is a pitch on this route that you cannot get up" erst am Berg.
+- Beobachtung: Wochenendziele aus den Berner Alpen nur Mont-Blanc-Gebiet (PlanenSeite.cs:57, Gehtage>0,5 fliegt raus): Daten, Prüfer 5.
