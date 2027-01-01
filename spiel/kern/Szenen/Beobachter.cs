@@ -145,7 +145,7 @@ public sealed class Beobachter
             var s = stuecke[i]; if (Array.IndexOf(s.Leute, _spieler) < 0) continue; gegangen = true; bool klettern = s.Art != Fortbewegung.Gehen; var ab = s.Tag.ToDateTime(TimeOnly.MinValue).AddHours(s.Uhr); int f = s.Felder[0]; int erster = s.Leute[0];
             if (seil is null && !klettern && !s.Abwaerts) Neu("berg.zustieg", wann: ab, wo: f);
             if (s.Art == Fortbewegung.Abseilen) { if (art != Fortbewegung.Abseilen) Neu("berg.abseilen", wann: ab, wo: f); }
-            else if (s.Seil != Seilart.OhneSeil && (seil is null or Seilart.OhneSeil)) Neu("berg.ans_seil", wann: ab, wo: f);
+            else if (s.Seil != Seilart.OhneSeil && (seil is null or Seilart.OhneSeil) && leute.Values.Any(l => l.Geher.Ausstattung.Hat(Bewegung.Teil.Seil))) Neu("berg.ans_seil", wann: ab, wo: f);
             else if (klettern && s.Seil == Seilart.OhneSeil && s.Wert >= 3 && _k.Gelaende!.Steil[f] >= _r.SteilOhneSeil) Neu("berg.ohne_seil", _spieler, wann: ab, wo: f);
             else if (klettern && s.Abwaerts && s.Wert >= 4) Neu("berg.abklettern", wann: ab, wo: f);
             if (klettern && s.Art != Fortbewegung.Pendeln && !s.Abwaerts && s.Seil == Seilart.Gesichert && s.Wert >= 4 && s.Leute.Length > 1 && s.Felder.Count(x => _t.V.U.Rechnung.Risse(x) >= 3) * 2 > s.Felder.Length) Neu("berg.kaum_sicherung", erster, wann: ab, wo: f);
@@ -163,7 +163,7 @@ public sealed class Beobachter
             if (jetzt.Klettert && !jetzt.Abwaerts && (erst || !vor.Klettert) && (g.Naechste.Linie ?? g.Auf.Route?.Id) is var linie) Neu("berg.einstieg", werte: new object[] { linie ?? "" });
             var G = _k.Gelaende!; if (erst || G.Baustein[jetzt.Feld] != G.Baustein[vor.Feld]) Neu("berg.gelaende_neu");
             if (g.Seile.Any(s => s.Lauf.Verfehlt == true && s.Leute.Any(l => l.Nummer == _spieler)) && gegangen) Neu("berg.verstiegen", g.Seile.First(s => s.Leute.Any(l => l.Nummer == _spieler)).Leute.First(l => l.Lebt || true).Nummer);
-            if (gegangen && jetzt.Jetzt > vor.Jetzt && vor.Dunkel != jetzt.Dunkel) { var (von, bis) = _t.V.Hell(g.Jetzt); if (jetzt.Dunkel) Neu("berg.wird_dunkel", werte: new object[] { bis.TimeOfDay.TotalHours }); else Neu("berg.wird_hell", werte: new object[] { von.TimeOfDay.TotalHours }); }
+            if (gegangen && jetzt.Jetzt > vor.Jetzt && vor.Dunkel != jetzt.Dunkel) { var (von, bis) = _t.V.Hell(g.Jetzt); DateTime Wann(DateTime z) { while (z > jetzt.Jetzt) z = z.AddDays(-1); return z < vor.Jetzt ? jetzt.Jetzt : z; } if (jetzt.Dunkel) Neu("berg.wird_dunkel", werte: new object[] { bis.TimeOfDay.TotalHours }, wann: Wann(bis)); else Neu("berg.wird_hell", werte: new object[] { von.TimeOfDay.TotalHours }, wann: Wann(von)); }
         }
         // 5 Nacht und Morgen
         if (!erst && !gegangen && _t.Verlauf.Rasten.Count > 0 && _t.Verlauf.Rasten[^1] is var rast && rast.Leute.Contains(_spieler) && (g.Jetzt - vor.Jetzt).TotalHours >= 3 && _t.V.Lage(g.Feld, vor.Jetzt.AddHours((g.Jetzt - vor.Jetzt).TotalHours / 2)).Dunkel && g.Stand == Gruppenstand.Unterwegs)

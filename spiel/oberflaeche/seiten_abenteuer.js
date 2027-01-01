@@ -32,7 +32,7 @@
     });
     var e = svg('svg', { viewBox: '0 0 ' + r.breite + ' ' + r.hoehe, 'aria-hidden': 'true', class: 'reliefwege' });
     function dazu(name, eigen) { e.appendChild(svg(name, eigen)); }
-    if (r.linie.length) { dazu('path', { d: pfad(r.linie), class: 'saum' }); dazu('path', { d: pfad(r.linie), class: r.gegangen.length || r.hier.length ? 'offen' : 'gegangen' }); }
+    if (r.linie.length) { dazu('path', { d: pfad(r.linie), class: 'saum' }); dazu('path', { d: pfad(r.linie), class: 'offen' }); }
     if (r.gegangen.length) dazu('path', { d: pfad(r.gegangen), class: 'gegangen' });
     r.orte.forEach(function (o) {
       if (o.art === 'depot') dazu('path', { d: 'M' + (o.x - 7) + ',' + (o.y + 5) + 'L' + o.x + ',' + (o.y - 8) + 'L' + (o.x + 7) + ',' + (o.y + 5) + 'Z', class: 'depot' });

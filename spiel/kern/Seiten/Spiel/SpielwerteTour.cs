@@ -64,7 +64,7 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Sie gehen los, ab hier läuft die Tour in Szenen.</summary>
-    private string GehLos() { _t.Unterwegs = true; StarteUhr(); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
+    private string GehLos() { _t.Unterwegs = true; StarteUhr(); if (Gruppe is { } los && _kern.Bergtour is { } lt) lt.Verlauf.Aufbruch ??= Entscheiden.Vorausschau.Zeit(los.Jetzt); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
 
     /// <summary>Die nächste Szene, oder was nach der letzten kommt.</summary>
     private string Weiter()
@@ -88,9 +88,13 @@ public sealed partial class Spielwerte
     {
         var w = _kern.Welt!; var x = feld >= 0 ? w.WetterAn(feld, tag, uhr) : w.Wetter.Um(w.Zone, Meer(feld), tag, uhr); return Himmelwort(x);
     }
+    /// <summary>Dasselbe Wort im Kopf der Seite und in den Sätzen (FIX-13, Fund 83).</summary>
+    private static bool IstSturm(Wetterschritt x) => x.Phase == Phase.Sturm || x.Wind >= Windstufe.Sturm;
+    /// <summary>Stürmt es dort an diesem Tag wirklich?</summary>
+    private bool Stuermt(int feld, DateOnly tag) => new[] { 6, 8, 9, 12, 15 }.Any(u => IstSturm(_kern.Welt!.WetterAn(feld, tag, u)));
     private (string Zeichen, string Text) Himmelwort(Wetterschritt x)
     {
-        string wort = x.Gewitter ? "seite.spiel_w_gewitter" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Sturm ? "seite.spiel_w_sturm" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
+        string wort = x.Gewitter ? "seite.spiel_w_gewitter" : IstSturm(x) ? "seite.spiel_w_sturm" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
         return (Wetterzeichen[x.SchneeCm > 0 || x.RegenMm > 0 || x.Gewitter ? 2 : x.Phase == Phase.Gut && !x.Nebel ? 0 : 1], T("seite.spiel_grad_wetter", ("grad", Fmt.Temperatur(x.Grad)), ("wetter", T(wort))));
     }
 
@@ -105,10 +109,12 @@ public sealed partial class Spielwerte
         };
     }
 
+    /// <summary>Was ihm fehlt, das Schlimmste zuerst, höchstens eine Verletzung und eine Krankheit (FIX-13, Fund 62). Mit Lungenentzündung oder Ödem ist niemand ausgeruht.</summary>
+    private static Zustandsart[] Leiden(Koerper k) => k.Leiden.Where(l => l.Stufe > Stufe.Keine && l.Art is not (Zustandsart.Hunger or Zustandsart.Durst or Zustandsart.Panik) || l.Stufe >= Stufe.Mittel).GroupBy(l => Koerperregeln.IstVerletzung(l.Art)).Select(g => g.OrderByDescending(l => l.Art is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Herzinfarkt or Zustandsart.Schlaganfall).ThenByDescending(l => l.Stufe).First()).OrderByDescending(l => l.Stufe).Select(l => l.Art).ToArray();
     /// <summary>Wie es jemandem geht, in Worten: zuerst was ihm fehlt, sonst wie müde er ist.</summary>
     private JsonObject Zustand(Koerper k)
     {
-        JsonObject Z(string text, string art) => new() { ["text"] = text, ["art"] = art }; if (k.Tot) return Z(T("seite.spiel_z_tot"), "achtung"); if (Koerperregeln.Schlimmste(k) >= Stufe.Leicht && k.Leiden.MaxBy(l => l.Stufe) is { } l) return Z(T(Koerpertexte.Schluessel(l.Art)), "achtung");
+        JsonObject Z(string text, string art) => new() { ["text"] = text, ["art"] = art }; if (k.Tot) return Z(T("seite.spiel_z_tot"), "achtung"); if (Leiden(k) is { Length: > 0 } l) return Z(string.Join(", ", l.Select(a => T(Koerpertexte.Schluessel(a)))), "achtung");
         return k.Energie >= 60 ? Z(T("seite.spiel_z_ausgeruht"), "ok") : k.Energie >= 30 ? Z(T("seite.spiel_z_muede"), "ok") : Z(T("seite.spiel_z_erschoepft"), "achtung");
     }
     private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); return z; }
@@ -132,7 +138,7 @@ public sealed partial class Spielwerte
         };
     }
     /// <summary>Hilft er jemandem oder braucht er selbst Hilfe, steht oben, worum es gerade geht (RETTUNG Punkt 4).</summary>
-    private string Einsatzziel => _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", e.Opfer.Wer.Vorname)) : "";
+    private string Einsatzziel => _kern.Gemeinschaft?.Frage is { Art: MountainMaster.Kern.AndereTeams.Teamfragenart.Helfen } hf && _t.Unterwegs && Gruppe == hf.Gruppe && hf.Ihre.Leute.FirstOrDefault(l => l.Nummer == hf.Opfer) is { } in_not ? T("seite.berg_wem_helfen", ("wer", in_not.Wer.Vorname)) : _kern.Bergtour is { Einsatz: null, Notfrage: { } nf } && nf.Opfer.Nummer != _t.Ich ? T("seite.berg_in_not", ("wer", nf.Opfer.Wer.Vorname)) : _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", e.Opfer.Wer.Vorname)) : "";
     public string EinsatzAbbrechen() { if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; return f.BrichEinsatzAb() ? Weiter() : Seitennamen.AmBerg; }
     /// <summary>Was heute dran ist, für welches Lager und wie weit es noch ist (SPIELTEST-2, Punkt 14).</summary>
     private string Heuteauftrag(Entscheiden.Berggruppe g)

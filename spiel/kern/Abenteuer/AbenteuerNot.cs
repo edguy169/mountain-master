@@ -114,7 +114,7 @@ public sealed partial class Abenteuer
 
     private void Gestorben(Abenteuergruppe g, Mitglied m, double uhr)
     {
-        if (!g.Tote.Add(m.Nummer)) return; g.Mitgenommen.Remove(m.Nummer); g.InSpalte.Remove(m.Nummer); Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { (int)m.Koerper.Ursache }, uhr % 24); (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Not); if (g.Leiter == m.Nummer) NeuerLeiter(g);
+        if (!g.Tote.Add(m.Nummer)) return; Tode[m.Nummer] = (Heute, uhr % 24, g.Km); g.Mitgenommen.Remove(m.Nummer); g.InSpalte.Remove(m.Nummer); Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { (int)m.Koerper.Ursache }, uhr % 24); (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Not); if (g.Leiter == m.Nummer) NeuerLeiter(g);
         foreach (var l in g.Lebende.ToArray()) U.G.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.TodDaneben, Abends, _w, naehe: l.Naehe(m.Nummer), dringend: g.InSpalte.Count > 0 || g.Lebende.Any(x => x.Koerper.Gehen.Kann != Kann.Selbst)); Schwer(g, Tourlage.VerletztOderTot);
     }
 }

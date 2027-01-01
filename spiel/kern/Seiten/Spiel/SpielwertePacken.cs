@@ -38,7 +38,8 @@ public sealed partial class Spielwerte
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
         packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
     }
-    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); return _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); }
+    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); _esstageFuer = Packschluessel; return _esstage; }
+    private int _esstage; private string? _esstageFuer;
     /// <summary>Was die eigene Figur für diese Linie, dieses Team und diese Zeit für nötig hält, und wie hoch es hinaufgeht.</summary>
     private (Packergebnis Liste, double Hoch) Bedarf()
     {

@@ -18,7 +18,7 @@ public sealed class Lagerszenen
     public Expedition Expedition => _x;
     public List<Szene> Tagebuch { get; } = new();
 
-    public Lagerszenen(Spielkern kern, Expedition x, Szenenregeln regeln, Bergnamen namen, int spieler) { (_k, _x, _r) = (kern, x, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, x.Leute.Select(l => l.Nummer)) { Lager = Nummer }; MerkeLager(); }
+    public Lagerszenen(Spielkern kern, Expedition x, Szenenregeln regeln, Bergnamen namen, int spieler) { (_k, _x, _r) = (kern, x, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, x.Leute.Select(l => l.Nummer)) { Lager = Nummer, Mit = (_, uhr) => uhr is >= 4 and < 10 ? new[] { "seil", "zelt", "kocher", "handschuhe", "geschlafen" } : new[] { "seil", "zelt", "kocher", "handschuhe" } }; MerkeLager(); }
     private void MerkeLager() { _morgens.Clear(); foreach (var l in _x.Leute) _morgens[l.Nummer] = l.Wo; }
     private int? Nummer(int feld) { int i = _x.Lager.FindIndex(l => l.Feld == feld); return i < 0 ? null : i; }
 

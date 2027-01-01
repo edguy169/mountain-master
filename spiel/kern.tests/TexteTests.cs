@@ -257,7 +257,7 @@ public static class TexteTests
         bool Anfang(string k) => k.EndsWith('_') && (kern.Texte.Schluessel.Any(s => s.StartsWith(k, StringComparison.Ordinal)) || berg.RootElement.EnumerateObject().Any(s => s.Name.StartsWith(k, StringComparison.Ordinal)) || kern.Texte.Abenteuer.Kennungen.Any(s => s.StartsWith(k, StringComparison.Ordinal)));
         var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !berg.RootElement.TryGetProperty(k, out _) && !Anfang(k)).OrderBy(k => k).ToList();
         Ist.Wahr(fehlt.Count == 0, "Schlüssel im Code ohne englischen Text: " + string.Join(", ", fehlt));
-        var anfaenge = verwendet.Where(k => k.EndsWith('_')).ToArray(); var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k) && !anfaenge.Any(a => k.StartsWith(a, StringComparison.Ordinal))).OrderBy(k => k).ToList();
+        var anfaenge = verwendet.Where(k => k.EndsWith('_')).ToArray(); var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k) && !(k.EndsWith(Texte.Einzahl, StringComparison.Ordinal) && verwendet.Contains(k[..^Texte.Einzahl.Length])) && !anfaenge.Any(a => k.StartsWith(a, StringComparison.Ordinal))).OrderBy(k => k).ToList();
         Ist.Wahr(unbenutzt.Count == 0, "Texte, die niemand braucht: " + string.Join(", ", unbenutzt));
         Ist.Wahr(kern.Texte.Fehlende.Count == 0, "kein Schlüssel fehlte beim Start: " + string.Join(", ", kern.Texte.Fehlende));
     }

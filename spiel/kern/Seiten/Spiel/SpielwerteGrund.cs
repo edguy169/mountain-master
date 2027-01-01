@@ -22,6 +22,7 @@ public sealed partial class Spielwerte
             Tagesgrund.KeinerKann => T(b.Eis ? "seite.grund_keiner_kann_eis" : "seite.grund_keiner_kann", ("lager", wo), ("braucht", Fmt.Zahl(b.Braucht)), ("kann", Fmt.Zahl(Math.Floor(b.Kann)))) + (b.Haken ? " " + T("seite.grund_mit_haken") : ""),
             Tagesgrund.Gipfeltag => T(b.Stunden > 14 ? "seite.grund_gipfeltag_lang" : "seite.grund_gipfeltag", ("stunden", Fmt.Zahl(Math.Round(b.Stunden)))),
             Tagesgrund.SchlechtesWetter => T(schluessel, ("lager", wo), ("was", Wetterursache(Ex!.Lager[Math.Min(b.Lager, Ex.Letztes)].Feld, Tourtag) ?? T("seite.wetter_ursache_oben"))),
+            Tagesgrund.Sturm when !Stuermt(Ex!.Lager[Math.Clamp(Mich2(Ex).Wo, 0, Ex.Letztes)].Feld, Tourtag) => T("seite.grund_schlechtes_wetter", ("lager", Ortsziel(Math.Min(Ex.Letztes + 1, Mich2(Ex).Wo + 1))), ("was", T("seite.wetter_ursache_oben"))),
             _ => T(schluessel, ("lager", wo)),
         };
         if (b.Grund is Tagesgrund.Sturm or Tagesgrund.SchlechtesWetter or Tagesgrund.Pause or Tagesgrund.ZuGefaehrlich or Tagesgrund.Muede) text += " " + (b.Bis is { } bis ? T("seite.grund_bis", ("tag", Fmt.TagMonat(bis))) : T("seite.grund_bis_offen")); if (b.Grund == Tagesgrund.Gipfelwetter) text += " " + (b.Bis is { } tag ? T("seite.grund_fenster", ("tag", Fmt.TagMonat(tag))) : T("seite.grund_kein_fenster")); return text;
@@ -31,8 +32,8 @@ public sealed partial class Spielwerte
     /// <summary>Gesagt wird, was an einem der Tage oben gegen das Losgehen spricht, für jeden Tag, den die Tour dauert (FIX-13, Fund 96). Ob es zu windig ist, entscheidet der Wind dort, wohin sie wollen.</summary>
     private string Startgrund(Entscheiden.Berggruppe g)
     {
-        int ziel = g.Auf.Stellen.Select(st => st.FeldBis).MaxBy(f => _kern.Gelaende!.Z[f]); var w = Aussichten(Math.Max(2, _z.Naechte + 1)); if (w[0] == Welt.Phase.Sturm) return T("seite.grund_start_sturm");
-        if (Wetterursache(ziel, Tourtag, w[0] == Welt.Phase.Gut) is { } was) return T("seite.grund_start_schlecht", ("was", was)); if (w[0] == Welt.Phase.Schlecht) return T("seite.grund_start_wolken");
+        int ziel = g.Auf.Stellen.Select(st => st.FeldBis).MaxBy(f => _kern.Gelaende!.Z[f]); var w = Aussichten(Math.Max(2, _z.Naechte + 1)); if (w[0] == Welt.Phase.Sturm && Stuermt(ziel, Tourtag)) return T("seite.grund_start_sturm");
+        if (Wetterursache(ziel, Tourtag, w[0] == Welt.Phase.Gut) is { } was) return T("seite.grund_start_schlecht", ("was", was)); if (w[0] != Welt.Phase.Gut) return T("seite.grund_start_wolken");
         int kippt = _z.Naechte == 0 ? -1 : w.ToList().FindIndex(p => p != Welt.Phase.Gut); return kippt < 0 ? T("seite.grund_start_gut") : T(w.Skip(kippt).Contains(Welt.Phase.Sturm) ? "seite.grund_start_kippt_sturm" : "seite.grund_start_kippt", ("tag", Fmt.TagMonat(Tourtag.AddDays(kippt))));
     }
 

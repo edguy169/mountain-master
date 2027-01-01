@@ -275,7 +275,7 @@ public sealed partial class Expedition
     private void Tot(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
     {
         MerkeBahn(x);
-        x.TotBekannt = true; x.Tod ??= new(x.Nummer, Vorfallart.Tot, -1, Heute, uhr, x.M.Koerper.Ursache);
+        x.TotBekannt = true; x.Tod ??= new(x.Nummer, Vorfallart.Tot, x.Wo >= 0 && x.Wo < Lager.Count ? Lager[x.Wo].Feld : -1, Heute, uhr, x.M.Koerper.Ursache);
         Melde("berg.tot", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(x.M.Koerper.Ursache) }); _tote.Add((x.Nummer, grund)); if (grund == Todesgrund.Krankheit) RatWarRichtig(x);
         foreach (var o in Da) if (o != x) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, dabei.Contains(o) ? Erlebnis.TodDaneben : Erlebnis.TodGehoert, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true, dringend: dabei.Contains(o)); SchwererTag(Tourlage.VerletztOderTot, Da);
     }

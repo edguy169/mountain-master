@@ -89,7 +89,7 @@ public sealed partial class Abenteuer
     private bool Begegnung(Abenteuergruppe g, Abschnittsgefahr x, double km, Tageswetter w, double uhr)
     {
         bool tier = x.Art == "tiere"; var r = tier ? Gr.Tiere : Gr.Menschen; if (!Wuerfelt(Gefahrregeln.Je(r.Je100Km, x.Stufe) / 100, km)) return true; string wer = Gr.Wer(x.Text); var da = Geher(g).ToArray(); if (da.Length == 0) return true;
-        if (Gr.Harmlos(wer) || _w.Random() >= r.Ernst * (1 - Merkt(g, Faehigkeit.Ueberleben, w.SchlechteSicht))) { if (Neu(g, x.Art)) Melde(g, tier ? "abenteuer.tier" : "abenteuer.menschen", null, new object[] { wer }, uhr % 24); return true; }
+        if (Gr.Harmlos(wer) || _w.Random() >= r.Ernst * (1 - Merkt(g, Faehigkeit.Ueberleben, w.SchlechteSicht))) { if (wer == Raeuber) g.Zuletzt[Raeuber] = Heute.DayNumber; if (Neu(g, x.Art)) Melde(g, tier ? "abenteuer.tier" : "abenteuer.menschen", null, new object[] { wer }, uhr % 24); return true; }
         var m = da[(int)(_w.Random() * da.Length)]; var folge = Kern.Gefahren.Treffer.Wirf(r.Folge[0], r.Folge[1], r.Folge[2], _w); if (tier) { Trifft(g, m, Unfallursache.Angriff, folge, uhr, "abenteuer.tier_greift_an", new object[] { wer }); return g.Lebende.Any() && g.Lebende.All(KannGehen); }
         // Sie nehmen einen Teil von allem, was etwas wert ist
         Melde(g, "abenteuer.ueberfall", null, new object[] { wer }, uhr % 24); g.Rationen *= 1 - r.Nehmen; g.Wasser *= 1 - r.Nehmen; g.Medizin = (int)Math.Round(g.Medizin * (1 - r.Nehmen)); g.Kamele -= (int)Math.Round(g.Kamele * r.Nehmen); (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Ausruestung); if (_w.Random() < r.Verletzt) Trifft(g, m, Unfallursache.Angriff, folge, uhr, "abenteuer.angegriffen"); return g.Lebende.Any() && g.Lebende.All(KannGehen);

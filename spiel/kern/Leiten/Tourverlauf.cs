@@ -141,7 +141,9 @@ public sealed class Tourverlauf
     // ---- Nachsehen --------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Wann sie wirklich losgingen. Wer unten wartet, ist noch nicht unterwegs. null, solange sie noch dort sind.</summary>
-    public (DateOnly Tag, double Uhr)? Los => Stuecke.Count == 0 ? null : (Stuecke[0].Tag, Stuecke[0].Uhr);
+    public (DateOnly Tag, double Uhr)? Los => Aufbruch ?? (Stuecke.Count == 0 ? null : (Stuecke[0].Tag, Stuecke[0].Uhr));
+    /// <summary>Wann der Spieler losgehen wollte. Ab da zählt die Tour, auch wenn sie danach noch tagelang am Ausgangspunkt bleiben (FIX-13, Fund 33).</summary>
+    public (DateOnly Tag, double Uhr)? Aufbruch { get; set; }
     /// <summary>So viele Tage waren sie unten, bevor es losging: gewartet und erkundet, getrennt.</summary>
     public (int Gewartet, int Erkundet) Unten(DateOnly heute) => (Vorher.Gewartet + Math.Max(0, (Los?.Tag ?? heute).DayNumber - Beginn.DayNumber - Geschaut), Vorher.Erkundet + Geschaut);
     /// <summary>Stunden seit dem Beginn, an dem sie unten bereit waren.</summary>
@@ -168,6 +170,7 @@ public sealed class Tourverlauf
         var o = Abgebildet();
         if (Lawinen.Count > 0) o["Lawinen"] = JsonSerializer.SerializeToNode(Lawinen);
         if (Draussen.Count > 0) o["Draussen"] = JsonSerializer.SerializeToNode(Draussen);
+        if (Aufbruch is { } ab) o["Aufbruch"] = new JsonArray(ab.Tag.DayNumber, ab.Uhr);
         if (NachBebenHeim) o["NachBebenHeim"] = true;
         if (Geholfen.Count > 0) o["Geholfen"] = new JsonArray(Geholfen.Select(x => (JsonNode?)x).ToArray());
         return o;
@@ -181,6 +184,7 @@ public sealed class Tourverlauf
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
         if (o["Lawinen"] is { } la) t.Lawinen.AddRange(la.Deserialize<List<Tourlawine>>()!);
         if (o["Draussen"] is { } dr) t.Draussen.AddRange(dr.Deserialize<List<Draussen>>()!);
+        if (o["Aufbruch"] is JsonArray ab) t.Aufbruch = (DateOnly.FromDayNumber(ab[0]!.GetValue<int>()), ab[1]!.GetValue<double>());
         t.NachBebenHeim = o["NachBebenHeim"]?.GetValue<bool>() ?? false;
         foreach (var x in o["Geholfen"]?.AsArray() ?? new JsonArray()) t.Geholfen.Add(x!.GetValue<int>());
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
