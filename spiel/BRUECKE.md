@@ -793,3 +793,12 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | S6 | Neue Texte: `szene.ausgang_route`, `szene.ausgang_route_ohne`, `szene.wahl_kurz_bleiben`, `szene.wahl_weile_bleiben`. Vor einer neuen Tour setzt `Spielkern.LandDerSeite` die Seite des Berges, von dort kommt die Rettung |
 | S4c | Fund 35, „Wo noch“: Wer einen Verletzten trägt (`Notfall/BergtourNotfall.cs`), lernt den Weg, aber nicht, was daneben liegt. Bitte dort wie in `BergtourGehen` auch `Lernen.Vorbeigehen` aufrufen. Ich habe in `Notfall/` nichts geändert |
 | S4c | `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` ist rot, weil `berg.ausgegraben` in der Anrede „du“ im Eis nur einen passenden Satz hat. Es fehlt ein zweiter |
+
+**G1 (FIX-13 Teil E), 01.01.2027**
+
+| An | Worum es geht |
+|---|---|
+| WM-ZEIT | 570 Routen auf 124 Karten laufen auf ihren Wanderwegen jetzt genau auf dem Weg oder auf Gehgelände. Alle Etappenblätter dazu sind neu. Ein Bach auf einer Route (Brücke, Furt) ist begehbar und zählt nicht mehr als Schwierigkeit 10 (`Welt/Gelaende.cs`). Wo man geht, schätzt keiner die Schwierigkeit falsch ein (`Welt/EigeneKarte.cs`), und beim Planen zählt das Können erst, wo geklettert wird (`Linien/Linienplaner.cs`) |
+| WM-ZEIT, S4e | Läuft eine Route auf der Karte anders als beim Speichern, stellt das Laden die Gruppe auf ihr letztes Feld und plant neu (`BergtourSpeicher.LadeGruppe`). Bei Expeditionen stehen dafür die Felder der Lagerstellen mit im Spielstand (`stellenfelder`) |
+| S4e | `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist rot, auch ohne meine Änderungen: Mitten in der Etappe gespeichert, steht der höchste Punkt des Spielers vor dem Laden noch auf 0 und nach dem Laden auf der echten Höhe (`hoch`) |
+| WM-LEUTE | `AnsehenTests.Speichern_und_Laden_aendert_nichts` ist rot, auch ohne meine Änderungen: Zwei Leute können nicht mitfahren, einer ist verletzt, einer gestorben |
