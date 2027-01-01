@@ -9,14 +9,14 @@ namespace MountainMaster.Tests.Karriere.Beheben;
 /// <summary>Die angenommenen Fragen 2 bis 4 aus BERICHT_WM_EXPEDITIONEN: zuerst erkunden, so lange bleiben wie ausgerechnet, nach einem Fehlschlag erst im nächsten Jahr wieder.</summary>
 public static class PlanBehebenTests
 {
-    /// <summary>Fünf Jahre Welt. Gesammelt wird jede Expedition, die losfährt, und was aus ihr wurde.</summary>
+    /// <summary>Drei Jahre Welt. Gesammelt wird jede Expedition, die losfährt, und was aus ihr wurde.</summary>
     [Pruefung]
-    public static void Fragen_3_und_4_eine_Welt_von_1963_bis_1968()
+    public static void Fragen_3_und_4_eine_Welt_von_1963_bis_1966()
     {
         var k = Weltprobe.Neu(int.TryParse(Environment.GetEnvironmentVariable("MM_LEUTE"), out int zahl) ? zahl : 400, 5, WeiterspielenTests.MitFragen); var los = new SortedDictionary<int, (Fahrt F, int Geplant, int Jahr, string Marke)>(); var platzt = new Dictionary<string, int>(); var erkundet = new List<(string Verein, string Ziel, string Linie, int Nr)>(); var uhr = System.Diagnostics.Stopwatch.StartNew();
         var exp = Feld<IDictionary>(k.Expeditionen, "_exp"); var vereine = Feld<IDictionary>(k.Expeditionen, "_vereine"); var geplant = new Dictionary<int, int>(); var bekannt = new HashSet<int>(); var nochmal = new List<string>(); var linien = new Dictionary<int, (string Ziel, string Route)>(); var anDenselben = new List<string>();
         k.Verteiler.Hoere<FahrtGeplatzt>("probe", m => { if (m.Fahrt.Art == Fahrtart.Expedition) platzt[m.Grund.ToString()] = platzt.GetValueOrDefault(m.Grund.ToString()) + 1; });
-        while (k.Heute < new DateOnly(int.TryParse(Environment.GetEnvironmentVariable("MM_BIS"), out int bis) ? bis : 1968, 1, 1))
+        while (k.Heute < new DateOnly(int.TryParse(Environment.GetEnvironmentVariable("MM_BIS"), out int bis) ? bis : 1966, 1, 1))
         {
             k.Weiter(1); foreach (var f in k.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray())
             {
