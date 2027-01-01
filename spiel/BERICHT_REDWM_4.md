@@ -32,6 +32,13 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Wo noch: im Konzept steht nur die Sperre bei offener Rate, die gilt für beide.
 - Vorschlag (Entscheidung nötig): eine Regel für beide. Ich würde die Sperre für beide streichen, weil sie im Konzept nicht steht.
 
+### 4.5 (B) Die gezeigte Gefahr, ohne Genehmigung erwischt zu werden, ist zu klein
+- Art 9. Nachstellen: `dotnet Wm.dll erwischt 150 1` (zwei Expeditionen am Denali, Juni 1965, dieselbe Fahrt 2.000 mal gewürfelt).
+- Erwartet: gewürfelt wie angezeigt. Bekommen: abgelegen angezeigt 3 %, gewürfelt 13,2 %. Bekannter Berg angezeigt 20 %, gewürfelt 31,4 %.
+- Ursache: `Karriere/Expeditionen/Genehmigungen.cs` (`Ohne`) rechnet mit 0 anderen Expeditionen, `Heimlich.cs` (`FliegtAuf`) zählt je weitere Expedition am Berg 10 Punkte dazu.
+- Wo noch: dieselbe Frage heißt beim Aufbruch ohne Genehmigung überall so. Ob die eigene Figur ohne Seiten (`MachtHeimlich`) mit derselben Zahl abwägt, ist nicht geprüft.
+- Vorschlag: die anderen, die zur selben Zeit dort angemeldet sind, mitrechnen, oder „mindestens … %“ sagen.
+
 ## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
 150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
 Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
@@ -41,5 +48,5 @@ Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 
 |---|---|
 | 1 Sonderweg Spieler | in Arbeit, 4 Funde |
 | 2 nur an einer Stelle behoben | offen |
-| 9 angezeigt gegen gerechnet | in Arbeit, 1 Fund |
+| 9 angezeigt gegen gerechnet | in Arbeit, 2 Funde |
 | 17 Reihenfolge | offen |

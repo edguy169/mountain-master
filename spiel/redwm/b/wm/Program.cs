@@ -12,6 +12,7 @@ switch (args[0])
     case "viele": Viele.Lauf(Z(1, 150), Z(2, 1), Z(3, 4), Z(4, 10)); break;
     case "kili": Kili.Zeige(Z(1, 150), Z(2, 1), Z(3, 1995)); break;
     case "kredit": Kreditprobe.Zeige(Z(1, 150), Z(2, 1)); break;
+    case "erwischt": Erwischtprobe.Zeige(Z(1, 150), Z(2, 1)); break;
     case "lang": Lang.Lauf(Z(1, 200), Z(2, 1), Z(3, 2000)); break;
     case "zufall": Zufallsspiel.Lauf(Z(1, 150), Z(2, 1), Z(3, 1985), args.Length > 4); break;
     case "welt":
