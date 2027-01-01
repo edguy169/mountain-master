@@ -355,3 +355,5 @@ Nachgesehen: Die Ungenauigkeit der Vorhersage ist gebaut (P80). Mit Radio stimme
 **Alte Flicken suchen (Auftraggeber, 01.01.2027):** Mehrmals wurde eine Mechanik verbogen, bis die Zahl am Ende passte, weil die wirkliche Ursache noch nicht bekannt war. Bestes Beispiel: `_gipfeltag` in den Daten (EICHEN-C, ANNAHME) macht den Gipfeltag pauschal länger und anstrengender, unter anderem „fürs Spuren“. Das war ein Ersatz für das fehlende Spuren. Wird das Spuren richtig gerechnet, zählt es sonst doppelt.
 
 Regel für die nächste Runde, **vor** jedem Drehen: Alle 148 Stellen mit „EICHEN“ im Programm und die in den Daten in eine Tabelle: was geändert, warum, steht es im Konzept oder gibt es eine echte Quelle, oder war es nur, damit die Zahl passt. Was nur die Zahl passend macht, wird zurückgenommen, sobald die Ursache behoben ist. Erst danach neu messen und drehen.
+
+**Noch ein Verdacht (Prüfer 8, 01.01.2027):** Über 6.800 m verlangt das Konzept zwei Ruhetage nach jeder Last, das Spiel gibt einen nach drei Lasten (offene Frage in `BERICHT_EICHEN_EVEREST.md`). Auch das macht die Höhe weniger anstrengend. Gehört in die Tabelle der alten Flicken.
