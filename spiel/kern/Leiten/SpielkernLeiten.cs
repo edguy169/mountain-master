@@ -44,7 +44,7 @@ public sealed partial class Spielkern
         if (!flaschen && !chef.Spieler && !chef.Wesen.Hat(Wesen.Visionaer) && Glaube.GiltAlsUnmoeglich(Unmoegliches.OhneFlasche, beginn.Year, g.Z[linie.Ziel], Hoechstes(b => b.OhneFlasche > 0))) flaschen = true;
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
         Func<int, bool> sicher = _ => true, grau = _ => false; double ruhig = Linienplaner.Regeln.GefahrRuhigBis; bool auchUnbekannt = false;
-        if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.SelectMany(f => g.Nachbarn(f).ToArray().Append(f)).Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); karte.Platzgefahr = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 ? x.Item1 : 100; sicher = f => schaetzt.TryGetValue(f, out var x) && (auchUnbekannt || !x.Item2) && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
+        if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef), tag); var schaetzt = linie.Felder.SelectMany(f => g.Nachbarn(f).ToArray().Append(f)).Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); karte.Platzgefahr = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 ? x.Item1 : 100; sicher = f => schaetzt.TryGetValue(f, out var x) && (auchUnbekannt || !x.Item2) && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
         else karte.Platzgefahr = f => v.U.Gefahren.Platzgefahr(f, chef.Wer.Nummer, chef.Wer[Faehigkeit.Risiko]);
         var gut = v.GuteZeit(wann, g.Z[linie.Ziel]); var (gt, gu) = Vorausschau.Zeit(gut); var hart = weg.Stellen.Where(s => s.Klettern).ToArray();
         var team = leute.Select(l => new Expeditionsmitglied(l.Jetzt(wann), l.Wer, hochtraeger.Contains(l.Nummer), hart.Length == 0 ? -9 : -hart.Min(s => Unterwegs.Rechnung.Summe(l.Geher, s, gt, gu, false).Summe), l.Ziel, l.Koerper.Obergrenze, Leiter: l.Nummer == leiter)).ToArray();
@@ -101,7 +101,7 @@ public sealed partial class Spielkern
 
     private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
     /// <summary>So gut klettern die Besten im Team, die am Gipfeltag und ohne Seile vorn gehen. Zu viert, im Schnitt und abgerundet. Mit weniger als 5 rechnet der Plan nicht (EICHEN-C, vorher galt immer 5).</summary>
-    private static (int Fels, int Eis, int Hoehe) Koennen(IEnumerable<Mitglied> kletterer) { int B(Faehigkeit f) => (int)kletterer.Select(l => (double)l.Wer[f]).OrderDescending().Take(4).DefaultIfEmpty(5).Average(); return (B(Faehigkeit.Fels), B(Faehigkeit.Eis), B(Faehigkeit.Hoehe)); }
+    private static (int Fels, int Eis, int Hoehe) Koennen(IEnumerable<Mitglied> kletterer) { int B(Faehigkeit f) => (int)kletterer.Select(l => l.Koerper.MitAlter(f)).OrderDescending().Take(4).DefaultIfEmpty(5).Average(); return (B(Faehigkeit.Fels), B(Faehigkeit.Eis), B(Faehigkeit.Hoehe)); }
     /// <summary>Zwei gewöhnliche Leute mit Ausdauer 5, die an der schwersten Stelle nicht scheitern und an die Höhe gewöhnt sind, denn die Runden dafür plant der Leiter eigens (P173). Ihre Zeiten sind die der Etappen.</summary>
     private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null, Linie? linie = null, (int Fels, int Eis, int Hoehe) koennen = default)
     {
@@ -138,7 +138,7 @@ public sealed partial class Spielkern
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)
     {
-        if (_expeditionslinie is not { } alt || x.Chef.M.Karte is not { } karte) return null; int tag = Wetter.TagNr(x.Heute); var kopf = Linien.Plankopf.Von(x.Chef.M.Wer, Eigenschaften); var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (leute.Length == 0) return null;
+        if (_expeditionslinie is not { } alt || x.Chef.M.Karte is not { } karte) return null; int tag = Wetter.TagNr(x.Heute); var kopf = Linien.Plankopf.Von(x.Chef.M); var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (leute.Length == 0) return null;
         foreach (var w in Linienplaner.Vorschlaege(karte, kopf, new[] { alt.Start }, new[] { alt.Ziel }, wieviele: 3, tag: tag))
         {
             if (!w.Meinung.TrautSich || w.Meinung.Zutrauen == Linien.Zutrauen.ZuSchwer || w.Linie.Felder.Count(f => alt.Platz(f) >= 0) > (1 - Linienplaner.Regeln.NeuAb) * w.Linie.Anzahl) continue;
@@ -155,7 +155,7 @@ public sealed partial class Spielkern
     private Linie UmGefahrHerum(Linie linie, Mitglied chef, int tag)
     {
         var g = Gelaende!; var felder = linie.Felder.ToArray(); var drauf = felder.ToHashSet(); bool anders = false;
-        var bild = chef.Karte is { } k ? Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag) : null;
+        var bild = chef.Karte is { } k ? Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef), tag) : null;
         double Gefahr(int f) => bild is not null ? bild.Gefahr[f] : Vorausschau.U.Gefahren.Platzgefahr(f, chef.Wer.Nummer, chef.Wer[Faehigkeit.Risiko]);
         for (int i = 1; i < felder.Length - 1; i++)
         {
@@ -222,7 +222,7 @@ public sealed partial class Spielkern
     private void LegtSeile(Berggruppe g, int von, int bis, double fertig, double stunden)
     {
         var neu = g.Auf.Stellen.Where(s => s.Klettern && _expeditionskarte!.Anteil(von, bis, s.FeldBis) > fertig + 1e-9).ToArray(); double minuten = neu.Sum(s => s.Minuten); if (minuten <= 0) return;
-        var zwei = g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true).Stunden;
+        var zwei = g.Leute.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true).Stunden;
         foreach (var s in neu) s.Seilarbeit = Math.Max(0, stunden - weg) * s.Minuten / minuten; Vorausschau.Vergiss();
     }
     /// <summary>ANNAHME: Dauern Hinweg und Rückweg am Gipfeltag länger, planen sie im steilen Fels mit Nächten in der Wand.</summary>

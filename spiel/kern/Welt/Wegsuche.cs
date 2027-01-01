@@ -64,7 +64,7 @@ public sealed class Wegsuche
         for (int f = 0; f < _b.N; f++) _grau[f] = karte.Grau(f);
     }
 
-    private double Koennen(Blick wer, bool? eis, int feld) => (eis ?? _nurEis is not null && _nurEis[feld] == 1) ? wer.Eis : wer.Fels;
+    private double Koennen(Blick wer, bool? eis, int feld) => wer.Fuer(eis ?? _nurEis is not null && _nurEis[feld] == 1, _schwer[feld]);
 
     // ---- Kürzester Weg -----------------------------------------------------------------------------------------------------------------------
 

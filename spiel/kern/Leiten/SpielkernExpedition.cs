@@ -137,7 +137,7 @@ public sealed partial class Spielkern
         var weg = g.Weg.Stellen; bool alt = lage is Lagenart.NeueStelle or Lagenart.Gescheitert && g.Stelle < weg.Count && Unterwegs.Fixseile.Liegt(weg[g.Stelle]) && Unterwegs.Fixseile.An(weg[g.Stelle], DateOnly.FromDateTime(g.Jetzt)).Any(s => s.Zustand != Geraetezustand.Gut);
         if (Leiten.Rollen.Passt(lage, alt) is not { } r) return null; if (Bergtour is { Verlauf.Expedition: true }) return Expedition?.Rolle(r); if (g.Leute.Count < Leiten.Rollen.AbLeuten) return null;
         bool eis = g.Auf.Stellen.MaxBy(s => s.Wert) is { } st && Gelaende!.Eis[st.FeldVon] >= Gelaende.Fels[st.FeldVon]; var chef = g.Fuehrer ?? g.Leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!;
-        return Leiten.Rollen.Bester(r, g.Lebende.Where(l => l != chef && l.Nummer > 0).Select(l => new Rollenanwaerter(l.Nummer, l.Wer, chef.Vertraut?.Invoke(l.Nummer) ?? 50)), eis);
+        return Leiten.Rollen.Bester(r, g.Lebende.Where(l => l != chef && l.Nummer > 0).Select(l => new Rollenanwaerter(l.Nummer, l.Wer, chef.Vertraut?.Invoke(l.Nummer) ?? 50, Koerper: l.Koerper)), eis);
     }
 
     // ---- Abnutzung (P139) ---------------------------------------------------------------------------------------------------------------------------

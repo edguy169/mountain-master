@@ -369,7 +369,7 @@ public sealed partial class Bergansicht
     /// <param name="sicher">Nur, was sie nach eigener Meinung schaffen.</param>
     internal bool SucheNeueLinie(Bergfrage q, string route, bool sicher)
     {
-        if (G.Route(route) is not { Felder.Length: > 1 } r) return false; _route = route; var ich = _kern.Kartei[q.Wer]; Welt.Lernen.Fernglas(Karte(q), Kern.Welt.Blick.Von(ich, _kern.Eigenschaften), r.Felder[0], Kern.Welt.Wetter.TagNr(q.Tag), true); SchlageVor(q);
+        if (G.Route(route) is not { Felder.Length: > 1 } r) return false; _route = route; var ich = _kern.Kartei[q.Wer]; Welt.Lernen.Fernglas(Karte(q), Kern.Welt.Blick.Von(ich, _kern.Eigenschaften).MitAlter(ich, _kern.Koerperregeln, q.Tag), r.Felder[0], Kern.Welt.Wetter.TagNr(q.Tag), true); SchlageVor(q);
         // Angeboten wird nur, was wirklich noch keiner gegangen ist. Am liebsten etwas, das sie schaffen können
         bool Neu(Vorschlag v) => v.Linie.Felder.Count(f => G.RoutenAmFeld(f).Any(Welt.Jahr.Kennt)) < v.Linie.Anzahl * SchonBegangen; _vorschlaege = _vorschlaege.Where(Neu).OrderBy(v => (int)v.Meinung.Zutrauen).ToArray(); if (_vorschlaege.Count == 0 || sicher && (int)_vorschlaege[0].Meinung.Zutrauen > 0) return false; NimmVorschlag(q, 0); return true;
     }

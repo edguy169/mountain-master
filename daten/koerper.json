@@ -218,6 +218,12 @@
   "herzschaden_anteil": 0.33333333333333331,
   "herz_ausdauer_hoechstens": 7.5
  },
+ "verschleiss": {
+  "_": "Auftrag ALTER: Chance im Jahr je Alter, Startwerte. Es trifft eins der drei Teile, gleich oft. Finger zählen wie eine Verletzung an Hand oder Finger",
+  "chance_im_jahr_ab": {"50": 0.015, "60": 0.035, "70": 0.07},
+  "teile": ["Knie", "Ruecken", "Hand"],
+  "nach_schwerer_verletzung_mal": 2
+ },
  "sauerstoff": {"teile": 16, "gehen_je_stunde": 3, "schlaf_je_stunde": 1, "geraet_kaputt_je_tag": {"1963": 0.02, "1980": 0.01}, "flicken_je_punkt_ueberleben": 0.1},
  "arzt_zaehlt_wie": 9,
  "merkt_je_punkt_und_tag": 0.1,

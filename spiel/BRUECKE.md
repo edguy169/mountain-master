@@ -520,7 +520,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Person ansehen | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `angaben` (liste, Talent und Schwerpunkt, je name und wert), `gesicht` (objekt, Kopf für den Zeichner), `werte` (liste, die zehn Fähigkeiten, je name und wert), `gruppen` (liste, Charakter und Körper, je name und eigenschaften (fertige Texte)), `kann_aendern` (wahrheit, ja, solange die Tour nicht begonnen hat) |
+| `werte` | Eine Person ansehen | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `angaben` (liste, Talent, Schwerpunkt und Verschleiß, wenn er welchen hat, je name und wert), `gesicht` (objekt, Kopf für den Zeichner), `werte` (liste, die zehn Fähigkeiten, je name und wert), `gruppen` (liste, Charakter und Körper, je name und eigenschaften (fertige Texte)), `kann_aendern` (wahrheit, ja, solange die Tour nicht begonnen hat) |
 
 Die Seite schickt als Auswahl
 
@@ -778,6 +778,9 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | 31.12.2026 | S6 | S4c | Alter bis 80: `Leiten/SpielkernLeiten.cs` und `Expeditionsplaner.cs` planen mit `l.Wer[Faehigkeit.Ausdauer]` und `Kraft` ohne Alter. `Koerperregeln.MitAlter(kletterer, faehigkeit, tag)` gibt den Wert, der wirklich zählt |
 | 31.12.2026 | S6 | S4c | Lawinen im Hintergrund der Expedition (`ExpeditionTag.Erwischt`) stehen nicht in `Berglawinen`, deshalb fehlt dort der Satz im Bericht. Kommt ein `Tourlawine` dazu, erscheint er von selbst |
 | 31.12.2026 | S6 | S4e | LAWINEN L7 ist fertig: Abstand (`Bergtour.Hangwahl`, `GehtMit`), Bebenfrage auf der Expedition, Bericht. In euren Seiten kamen nur einzelne Zeilen dazu (`SpielwerteTour`, `SpielwerteExpedition`, `SpielwerteZurueck`), der Rest steht in `SpielwerteLawinen.cs` |
+| 01.01.2027 | WM-LEUTE (ALTER) | S6 | **Alter und Verschleiß.** Das Alter nimmt jedem denselben Anteil, `Koerperregeln.Altersgrenze` gibt es nicht mehr, dafür `MitAlter(kletterer, faehigkeit, tag)` und `Altersanteil`. Beim Anlegen kommen über 50 auf der Seite Talent zwei gewöhnliche Zeilen dazu (`verschleiss` mit oder ohne, `verschleiss_neu` würfelt neu), im Profil eine Angabe. Neue Nachrichten gibt es keine, an der Oberfläche habe ich nichts geändert |
+| 01.01.2027 | WM-LEUTE (ALTER) | S4e | **Zeitplan der Expedition (FIX-13 Teil B).** In `SpielkernLeiten.cs` (Träger, mittlerer Hochträger, Gipfelleute, `langsam`) steht noch `l.Wer[Faehigkeit.Ausdauer]`. Dort gehört `l.Koerper.MitAlter(Faehigkeit.Ausdauer)` hin, das ist der Wert mit Alter und Verschleiß. Alle anderen Stellen in `Leiten` habe ich schon umgestellt (Rollen, Aufgaben, Gruppenplan, Spähen) |
+| 01.01.2027 | WM-LEUTE (ALTER) | alle | `Mitglied.Blick` und `Plankopf.Von(mitglied)` rechnen Alter und Verschleiß schon ein. Bitte nicht mehr `Plankopf.Von(m.Wer, ...)` für jemanden nehmen, der eine Tour geht |
 
 **WM-ZEIT (FIX-13 Teil A), 01.01.2027**
 

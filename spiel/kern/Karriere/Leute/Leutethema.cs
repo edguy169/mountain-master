@@ -26,7 +26,7 @@ public sealed partial class Leutethema : Thema, ILeute
         _krank = NeueAngaben("gesundheit", (Gesundheit g) => g.Schreibe(), Gesundheit.Lies);
         Auf<WeltSteht>(_ => WeltFertig());
         Auf<Gestorben>(IstTot);
-        Auf<Geburtstag>(m => { HoleNach(m.Wer); Altere(m.Wer, m.Alter); });
+        Auf<Geburtstag>(m => { HoleNach(m.Wer); Verschleisst(m.Wer, m.Alter); Altere(m.Wer, m.Alter); });
         VerbindeNachwuchs();
         VerbindeLernen();
         VerbindeRueckblick();
@@ -49,7 +49,7 @@ public sealed partial class Leutethema : Thema, ILeute
         if (_person.Finde(p.Nummer) is null) _person[p.Nummer] = new Person { Rolle = p.Art switch { Personenart.Organisator => Leuterolle.Organisator, Personenart.Gast => Leuterolle.Gast, Personenart.Legende => Leuterolle.Legende, _ => Leuterolle.Kletterer } };
         _person[p.Nummer].Gerechnet = Tag;
         _lern[p.Nummer] = Anfangsform(p.Nummer);
-        InsVerzeichnis(p.Kletterer);
+        InsVerzeichnis(p.Kletterer); VerschleissVonFrueher(p.Kletterer);
     }
 
     protected override void Lies(JsonObject teil)

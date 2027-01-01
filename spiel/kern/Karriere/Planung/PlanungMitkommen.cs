@@ -86,7 +86,7 @@ public sealed partial class Planungsthema
     private void Landsmann(int wer) { string land = Wer(wer).Land; if (!_landsleute.TryGetValue(land, out var l)) _landsleute[land] = l = new(); int i = l.BinarySearch(wer); if (i < 0) l.Insert(~i, wer); }
 
     /// <summary>Wie gut ein anderer ist, weiß man nur ungefähr, je besser man ihn kennt, desto genauer (P240). Mentor und Schützling kennen sich genau.</summary>
-    private Kraft Geschaetzt(int wer, int wen) => wer == wen || K.Beziehungen.Mentoren(wer).Contains(wen) || K.Beziehungen.Schuetzlinge(wer).Contains(wen) ? Kraefte(wen) : new(K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Fels).Mitte, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Eis).Mitte, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Hoehe).Mitte);
+    private Kraft Geschaetzt(int wer, int wen) => wer == wen || K.Beziehungen.Mentoren(wer).Contains(wen) || K.Beziehungen.Schuetzlinge(wer).Contains(wen) ? Kraefte(wen) : K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Fels).Mitte is var fels && K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Eis).Mitte is var eis ? new(fels, eis, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Hoehe).Mitte, fels, eis) : default;
     /// <summary>Ist er für diese Tour gut genug? Zu zweit muss er mithalten, auf einer Expedition reicht es, die Höhe zu vertragen.</summary>
     private bool GutGenug(int fragt, int wer, Bergblick b, Routenblick? r) { if (!Klettert(wer) || !K.Leute.KannKlettern(wer)) return false; var k = Geschaetzt(fragt, wer); return (r is null || Luft(k, r.Route) >= (b.Expedition ? -2 : -1)) && k.Hoehe - R.HoeheBraucht(b.Hoehe) >= -1; }
 

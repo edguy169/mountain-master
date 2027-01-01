@@ -91,15 +91,14 @@ public sealed partial class Koerperregeln
         if (k.HitzeTage > 0) Dazu(Zustandsart.Hitze);
         if (StufeAb(_krankAb, k.Hoehenkrankheit) is var h and not Stufe.Keine) s += _krankKostet[(int)h - 1][i];
         if (k.Hunger > 0) for (int j = _hungerPunkteAb.Length - 1; j >= 0; j--) if (k.Hunger >= _hungerPunkteAb[j]) { s += _hungerPunkte[j][i]; break; }
-        if (k._dauer.Count > 0 && (f is not (Faehigkeit.Fels or Faehigkeit.Eis) || feldwert >= _dauerAbWert)) s += DauerAbzug(k, i);
-        // Mehr als das Alter oder ein Herzschaden zulässt, geht nicht
-        if (f == Faehigkeit.Ausdauer && k.Herzschaden) s = Math.Max(s, k.Wer[f] - _herzHoechstens);
+        if (k.DauerZahl > 0 && (f is not (Faehigkeit.Fels or Faehigkeit.Eis) || feldwert >= _dauerAbWert)) s += DauerAbzug(k, i);
         if (k.Alt > 0)
         {
-            // ANNAHME: Lange steile Wände und kleine Tritte sind Fels und Eis ab Wert 5, dieselbe Grenze wie bei verlorenen Zehen und Fingern (P121)
-            var hoechstens = f switch { Faehigkeit.Kraft => _alterKraft, Faehigkeit.Ausdauer => _alterAusdauer, Faehigkeit.Fels when feldwert >= _dauerAbWert => _alterWand, Faehigkeit.Eis when feldwert >= _dauerAbWert => _alterTritt, _ => null };
-            if (hoechstens is not null) s = Math.Max(s, k.Wer[f] - hoechstens[k.Alt + DauerJahre(k)]);
+            // ANNAHME: Lange steile Wände und kleine Tritte sind Fels und Eis ab Wert 5, dieselbe Grenze wie bei verlorenen Zehen und Fingern (P121). Das Alter nimmt jedem denselben Anteil (Auftrag ALTER)
+            if ((f is not (Faehigkeit.Fels or Faehigkeit.Eis) || feldwert >= _dauerAbWert) && Altersanteil(f, k.Alt + DauerJahre(k)) is { } mal) s += k.Wer[f] * (1 - mal);
         }
+        // Mehr als ein Herzschaden zulässt, geht nicht
+        if (f == Faehigkeit.Ausdauer && k.Herzschaden) s = Math.Max(s, k.Wer[f] - _herzHoechstens);
         // Wer lange nichts getan hat, dem fehlt Form (P62). Sie kommt zu allem anderen dazu, nur in der Karriere (FIX-9)
         if (k.FormFehlt is { } form && i < form.Length) s += form[i];
         return s;
@@ -109,14 +108,14 @@ public sealed partial class Koerperregeln
     private double DauerAbzug(Koerper k, int f)
     {
         double s = 0;
-        for (int a = 0; a < k._dauer.Count; a++)
+        for (int a = 0; a < k.DauerZahl; a++)
         {
-            double p = DauerPunkte(k._dauer[a], f);
+            double p = DauerPunkte(k.Dauer(a), f);
             bool groesster = p > 0;
-            for (int b = 0; b < k._dauer.Count && groesster; b++)
-                if (b != a && _koerperteil[(int)k._dauer[b].Art] == _koerperteil[(int)k._dauer[a].Art])
+            for (int b = 0; b < k.DauerZahl && groesster; b++)
+                if (b != a && _koerperteil[(int)k.Dauer(b).Art] == _koerperteil[(int)k.Dauer(a).Art])
                 {
-                    double q = DauerPunkte(k._dauer[b], f);
+                    double q = DauerPunkte(k.Dauer(b), f);
                     if (q > p || (q == p && b < a)) groesster = false;
                 }
             if (groesster) s += p;

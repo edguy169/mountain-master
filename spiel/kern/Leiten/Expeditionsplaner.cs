@@ -67,7 +67,7 @@ public sealed class Expeditionsplaner
     /// <param name="nurDieExpedition">Er plant nur oder leitet für Verein oder Staat, dann nimmt er die Besten (P236).</param>
     public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false, IReadOnlyList<int>? felderFest = null)
     {
-        var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => (double)l.Wer[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
+        var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => l.Person[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
         // Ein kleines Team ohne Hochträger und ohne Flaschen zieht zusammen hinauf, wie im Alpinstil, solange oben keine Kletterstelle alle warten lässt (EICHEN-C, ANNAHME: bis sechs Leute)
         bool zusammen = !flaschen && team <= KleinBis && leute.All(l => !l.Hochtraeger) && berg.Oben != Gipfelgelaende.SteilOderUnbekannt;
         var plaene = new List<(Lagerzahl Zahl, List<Geplant> L, int Gross, double Tage)>();
@@ -135,12 +135,12 @@ public sealed class Expeditionsplaner
         var rolle = new Dictionary<int, (Bergaufgabe R, int G)>(); foreach (var l in kl) if (Gg(l) >= 0) rolle[l.Nummer] = (Bergaufgabe.Gipfel, Gg(l));
         // Der Weg: vier Starke, die nicht als Erste zum Gipfel sollen. In kleinen Teams reicht eine Seilschaft, und wenn sonst keiner da ist, macht es die zweite Gipfelgruppe oder auch die erste
         int vorne = leute.Count >= 8 ? 4 : 2; bool Kann(Expeditionsmitglied m) => -m.ZuSchwer >= FixseilUeberStelle;
-        foreach (var m in leute.OrderBy(l => Gg(l) switch { -1 => 0, 0 => 2, _ => 1 }).ThenByDescending(Kann).ThenByDescending(l => l.Wer[f] + (l.Wer[Faehigkeit.Hoehe] + l.Wer[Faehigkeit.Ausdauer]) / 4.0).Where(l => leute.Count >= 8 ? Gg(l) != 0 : true).Take(vorne)) rolle[m.Nummer] = (Bergaufgabe.WegVorbereiten, 0);
+        foreach (var m in leute.OrderBy(l => Gg(l) switch { -1 => 0, 0 => 2, _ => 1 }).ThenByDescending(Kann).ThenByDescending(l => l.Person[f] + (l.Person[Faehigkeit.Hoehe] + l.Person[Faehigkeit.Ausdauer]) / 4.0).Where(l => leute.Count >= 8 ? Gg(l) != 0 : true).Take(vorne)) rolle[m.Nummer] = (Bergaufgabe.WegVorbereiten, 0);
         var rest = leute.Where(l => !rolle.ContainsKey(l.Nummer)).ToList();
         if (leute.Count >= 8)
         {
             // Zwei Helfer tragen das letzte Lager hoch, das können die mit Kraft und Höhe
-            foreach (var m in rest.OrderByDescending(l => l.Wer[Faehigkeit.Hoehe] + l.Wer[Faehigkeit.Kraft]).Take(2).ToArray()) { rolle[m.Nummer] = (Bergaufgabe.Helfer, 0); rest.Remove(m); }
+            foreach (var m in rest.OrderByDescending(l => l.Person[Faehigkeit.Hoehe] + l.Person[Faehigkeit.Kraft]).Take(2).ToArray()) { rolle[m.Nummer] = (Bergaufgabe.Helfer, 0); rest.Remove(m); }
             // Ein Kletterer bleibt als Reserve, wenn einer übrig ist
             if (rest.Count(l => !l.Hochtraeger) >= 2 && rest.Where(l => !l.Hochtraeger).MaxBy(l => Gipfelwahl.Wert(l.Anwaerter, berg.Eis)) is { } ersatz) { rolle[ersatz.Nummer] = (Bergaufgabe.Reserve, 0); rest.Remove(ersatz); }
         }

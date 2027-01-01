@@ -83,11 +83,11 @@ public sealed partial class Spielkern
     private Berggruppe Gruppe(IReadOnlyList<int> leute, Weg auf, Weg ab, DateOnly tag, Zielgewicht ziel, bool frei, bool kenntWeg, DateTime? beginn = null, bool ohneSeil = false)
     {
         int n = leute.Count; var kl = leute.Select(i => Kartei[i]).ToArray(); var rechnung = Unterwegs.Rechnung; var liste = Lagerplaner.Packliste;
-        Packergebnis Liste(bool leitern) => liste.Baue(Kern.Packliste.Felder(auf, rechnung, tag), Kern.Packliste.Felder(ab, rechnung, tag), kl.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), tag.Year, n == 1 ? Stil.Allein : Stil.Alpinstil, frei, leitern: leitern);
+        Packergebnis Liste(bool leitern) => liste.Baue(Kern.Packliste.Felder(auf, rechnung, tag), Kern.Packliste.Felder(ab, rechnung, tag), kl.Select(k => (MitAlter(k, Faehigkeit.Fels, tag), MitAlter(k, Faehigkeit.Eis, tag))).ToArray(), tag.Year, n == 1 ? Stil.Allein : Stil.Alpinstil, frei, leitern: leitern);
         Ausstattung Traegt(Packergebnis p, int i) { var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year }; return a; }
         var p = Liste(false); BeginneTour(leute, auf.Stellen[0].FeldVon, tag);
         if (!frei && LeiternNoetig(p, auf)) p = Liste(true);
-        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(Koerperregeln.MitAlter(k, Faehigkeit.Kraft, tag), hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
+        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab, tag)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(Koerperregeln.MitAlter(k, Faehigkeit.Kraft, tag), hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
         // Hängen schon Seile am Weg, nehmen sie Steigklemmen mit, sonst nützen ihnen die Seile nichts
         var klemmen = !frei && auf.Stellen.Any(st => st.Klettern && Unterwegs.Fixseile.Liegt(st)) ? Welt!.Jahr.Neuestes(Teil.Steigklemmen) : null;
         var m = new Mitglied[n];
@@ -103,7 +103,7 @@ public sealed partial class Spielkern
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
 
     /// <summary>Für so viele Tage nehmen sie zu essen mit: hinauf und hinunter im Tempo des Langsamsten, geteilt durch einen Bergtag (EICHEN-B). Vorher galt der Weg hinauf eines Könners, und schwache Leute hatten am zweiten Tag nichts mehr zu essen und zu trinken.</summary>
-    private int Essenstage(Kletterer[] leute, Weg auf, Weg ab) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, k[Faehigkeit.Ausdauer]))); double dauert = h * langsam, tage = dauert / Lagerplaner.Packliste.Bergtag; // Auf langen Touren legen sie die Reserve aus P68 drauf: knapp, normal oder mit Spielraum, je nachdem wie vorsichtig sie sind (EICHEN-L)
+    private int Essenstage(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, MitAlter(k, Faehigkeit.Ausdauer, tag)))); double dauert = h * langsam, tage = dauert / Lagerplaner.Packliste.Bergtag; // Auf langen Touren legen sie die Reserve aus P68 drauf: knapp, normal oder mit Spielraum, je nachdem wie vorsichtig sie sind (EICHEN-L)
         if (dauert > Welt!.Vorhersage.LangeTour) tage *= 1 + (leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Vorsichtig)) ? .5 : leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Waghalsig)) ? .1 : .3); return (int)Math.Ceiling(tage - .1); }
     /// <summary>Wann sie losgehen, rechnet der, der am besten plant, wie bei jeder Gruppe (P177). Geht es sich an einem Tag nicht aus, gehen sie um sieben.</summary>
     /// <remarks>Gerechnet wird mit dem eigenen Tempo der Langsamsten, so wie sie die Strecke danach auch planen. Vorher galten die Minuten eines Musterkletterers aus der Karte, und am Mittellegigrat gingen alle um Mitternacht los und kletterten im Dunkeln (EICHEN-B).</remarks>
@@ -111,7 +111,7 @@ public sealed partial class Spielkern
     {
         // Allein ohne Seil geht niemand im Dunkeln los, sondern wenn es dämmert (FIX-13, Fund 25)
         if (leute.Count == 1 && (ohneSeil || !leute[0].Geher.Ausstattung.Hat(Teil.Seil)) && auf.Stellen.Any(s => s.Klettern)) return Vorausschau.Hell(tag.ToDateTime(TimeOnly.MinValue)).Von.TimeOfDay.TotalHours;
-        var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; var seil = leute.Count <= 3 ? leute : leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]);
+        var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; var seil = leute.Count <= 3 ? leute : leute.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).Take(2).ToArray(); double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]);
         double stunden = Vorausschau.Strecke(seil, auf, Vorausschau.GuteZeit(tag.ToDateTime(TimeOnly.MinValue), hoch), false).StundenAb[0]; return Math.Max(0, Leiterregeln.Aufbruch(p.Jetzt(DateTime.MinValue), stunden) ?? 7);
     }
 
@@ -164,7 +164,7 @@ public sealed partial class Spielkern
     public Team? LegeTeamAnDerWandAn(IReadOnlyList<int> leute, string ziel, DateOnly tag, bool nurEinTag = false, Zielgewicht gewicht = Zielgewicht.Gross, Zielart will = Zielart.Hinauf, bool frei = false, double tageUebrig = 1, DateTime? beginn = null)
     {
         if (Gemeinschaft is null) throw new InvalidOperationException("Erst BeginneMitAnderen"); if (leute.Count == 0) throw new ArgumentException("Ein Team braucht Leute", nameof(leute)); if (Linienplaner.WandVon(ziel) is not (>= 0 and var wand)) return null;
-        var chef = Mitglied(leute.MaxBy(nr => Math.Max(Kartei[nr][Faehigkeit.Fels], Kartei[nr][Faehigkeit.Eis])), frei ? new Ausstattung() : Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern)); var v = KurzeRoutenFuer(chef, wand, nurEinTag, haken: !frei, tag: Wetter.TagNr(tag));
+        var chef = Mitglied(leute.MaxBy(nr => Math.Max(MitAlter(Kartei[nr], Faehigkeit.Fels, tag), MitAlter(Kartei[nr], Faehigkeit.Eis, tag))), frei ? new Ausstattung() : Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern)); var v = KurzeRoutenFuer(chef, wand, nurEinTag, haken: !frei, tag: Wetter.TagNr(tag));
         return v.Count == 0 ? null : LegeTeamAn(leute, v.OrderBy(y => y.Meinung.Zutrauen).First().Linie, ziel, tag, gewicht, will, frei, tageUebrig, beginn);
     }
 

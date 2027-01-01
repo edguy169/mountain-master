@@ -67,7 +67,7 @@ public sealed class Gruppenplan
         return gefunden.Select((g, i) => new Gruppenvorschlag(g.L, g.Von, i == 0 ? 1 : Gleich(g.L, erste))).OrderByDescending(x => x.WieDieIdee).ToList();
     }
     private static double Gleich(Linie a, Linie b) { int n = 0; foreach (int f in a.Felder) if (b.Platz(f) >= 0) n++; return (double)n / a.Anzahl; }
-    private Plankopf Kopf(Mitglied m, bool haken) => Plankopf.Von(m.Wer, _alle, haken && m.Geher.Ausstattung.Hat(Teil.Trittleitern));
+    private Plankopf Kopf(Mitglied m, bool haken) => Plankopf.Von(m, haken && m.Geher.Ausstattung.Hat(Teil.Trittleitern));
 
     /// <summary>Wer einen Weg einbringt, erklärt ihn den anderen. Für sie ist er danach eine Stufe unsicherer als für ihn (P168).</summary>
     private static void Erklaere(IReadOnlyList<Mitglied> gruppe, IReadOnlyList<Gruppenvorschlag> v)
@@ -81,7 +81,7 @@ public sealed class Gruppenplan
     private Moeglichkeit Sieht(IReadOnlyList<Mitglied> gruppe, int i, Linie linie, DateTime wann, bool haken)
     {
         var m = gruppe[i]; var weg = linie.Weg(_v.U.Rechnung.G, _v.U.Regeln, false, _v.U.Welt.Jahr.Steht); var seil = new List<Mitglied> { m };
-        if (gruppe.Where((_, j) => j != i).MaxBy(x => x.Wer[Faehigkeit.Fels] + x.Wer[Faehigkeit.Eis]) is { } p) seil.Add(new Mitglied(p.Geher, p.Wesen) { Karte = m.Karte, Blick = m.Blick });
+        if (gruppe.Where((_, j) => j != i).MaxBy(x => x.Koerper.MitAlter(Faehigkeit.Fels) + x.Koerper.MitAlter(Faehigkeit.Eis)) is { } p) seil.Add(new Mitglied(p.Geher, p.Wesen) { Karte = m.Karte, Blick = m.Blick });
         double hoch = weg.Stellen.Max(s => _v.U.Rechnung.G.Z[s.FeldBis]), stunden = 0, chance = 0; double? summe = null; double schlimmste = -1; var t = _v.GuteZeit(wann, hoch).Date.AddHours(6); var ich = m.Jetzt(t);
         for (int k = 0; k < weg.Stellen.Count;)
         {

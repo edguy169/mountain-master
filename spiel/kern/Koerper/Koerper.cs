@@ -69,7 +69,10 @@ public sealed partial class Koerper
     /// <summary>Verletzungen und Krankheiten, die heilen müssen.</summary>
     public IReadOnlyList<Leiden> Leiden => _leiden;
     internal readonly List<Leiden> _leiden = new();
+    /// <summary>Was von Verletzungen für immer blieb. Der Verschleiß steht am Kletterer selbst und zählt genauso.</summary>
     public IReadOnlyList<Dauerschaden> Dauerschaeden => _dauer;
+    internal int DauerZahl => _dauer.Count + Wer.Verschleiss.Count;
+    internal Dauerschaden Dauer(int i) => i < _dauer.Count ? _dauer[i] : Wer.Verschleiss[i - _dauer.Count];
     internal readonly List<Dauerschaden> _dauer = new();
     /// <summary>Hatte er schon einen Schlaganfall, ist Höhe für immer gefährlich (P210).</summary>
     public bool HatteSchlaganfall { get; set; }
