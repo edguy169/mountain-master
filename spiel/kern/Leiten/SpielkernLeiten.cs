@@ -117,12 +117,14 @@ public sealed partial class Spielkern
     /// </summary>
     /// <param name="spieler">Will der Spieler ohne gehen?</param>
     /// <param name="muessen">Wem der Spieler als Leiter gesagt hat, dass er eine nehmen soll.</param>
-    public int[] WerOhneGeht(int leiter, IReadOnlyList<Mitglied> kletterer, Linie linie, DateOnly tag, bool spieler, IReadOnlyCollection<int>? muessen = null)
+    public int[] WerOhneGeht(int leiter, IReadOnlyList<Mitglied> kletterer, Linie linie, DateOnly tag, bool spieler, IReadOnlyCollection<int>? muessen = null) => WerOhneGeht(leiter, kletterer, linie, tag, spieler, out _, muessen);
+    /// <param name="zumSpieler">Was der Leiter dem Spieler sagt, wenn der ohne gehen will.</param>
+    public int[] WerOhneGeht(int leiter, IReadOnlyList<Mitglied> kletterer, Linie linie, DateOnly tag, bool spieler, out Flaschenwort zumSpieler, IReadOnlyCollection<int>? muessen = null)
     {
-        var wann = tag.ToDateTime(new TimeOnly(7, 0)); double gipfel = Gelaende!.Z[linie.Ziel]; var chef = kletterer.First(l => l.Nummer == leiter); var p = kletterer.ToDictionary(l => l.Nummer, l => new Person(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)l.Koerper.MitAlter((Faehigkeit)f)).ToArray()) { Nummer = l.Nummer, Wesen = l.Wesen, Vertraut = l.Vertraut });
-        bool geht = !GiltAlsUnmoeglich(linie, tag, true, false, false), glaubt = chef.Spieler || chef.Wesen.Hat(Wesen.Visionaer), er = geht || glaubt;
-        return Flaschenwahl.Ohne(p[leiter], p.Values, gipfel, x => geht || Glaube.MachtMit(x.Wesen.Hat(Wesen.Visionaer) || x.Nummer == leiter && glaubt, glaubt && x.Nummer != leiter, x.Vertrauen(p[leiter])), x => kletterer.First(l => l.Nummer == x.Nummer).Spieler ? spieler : null,
-            x => muessen?.Contains(x.Nummer) == true ? Flaschenwort.RedetEsAus : chef.Spieler ? Flaschenwort.Laesst : kletterer.First(l => l.Nummer == x.Nummer).Spieler ? Flaschenwahl.Wort(p[leiter], x, gipfel, er) == Flaschenwort.Verbietet ? Flaschenwort.Verbietet : Flaschenwort.Laesst : null);
+        double gipfel = Gelaende!.Z[linie.Ziel]; var chef = kletterer.First(l => l.Nummer == leiter); var p = kletterer.ToDictionary(l => l.Nummer, l => new Person(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)l.Koerper.MitAlter((Faehigkeit)f)).ToArray()) { Nummer = l.Nummer, Wesen = l.Wesen, Vertraut = l.Vertraut });
+        bool geht = !GiltAlsUnmoeglich(linie, tag, true, false, false), glaubt = chef.Spieler || chef.Wesen.Hat(Wesen.Visionaer), er = geht || glaubt; var ich = kletterer.FirstOrDefault(l => l.Spieler)?.Nummer; var sagt = zumSpieler = ich is not { } i || chef.Spieler ? Flaschenwort.Laesst : Flaschenwahl.Wort(p[leiter], p[i], gipfel, er);
+        return Flaschenwahl.Ohne(p[leiter], p.Values, gipfel, x => geht || Glaube.MachtMit(x.Wesen.Hat(Wesen.Visionaer) || x.Nummer == leiter && glaubt, glaubt && x.Nummer != leiter, x.Vertrauen(p[leiter])), x => x.Nummer == ich ? spieler : null,
+            x => muessen?.Contains(x.Nummer) == true ? Flaschenwort.RedetEsAus : chef.Spieler ? Flaschenwort.Laesst : x.Nummer != ich ? null : sagt == Flaschenwort.Verbietet ? sagt : Flaschenwort.Laesst);
     }
 
     /// <summary>Warum es beim letzten Mal keinen Plan mit Lagern gab.</summary>

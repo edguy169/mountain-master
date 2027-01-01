@@ -81,12 +81,13 @@ public sealed partial class Expeditionsthema
     public IReadOnlyList<int> WerOhneGeht(int leiter, IReadOnlyCollection<int> leute, string ziel, bool? spieler = null, IReadOnlyCollection<int>? muessen = null)
     {
         double h = K.Regeln.Berge[ziel].Hoehe; var w = K.Kern.Flaschenwahl; var da = leute.Where(n => K.Bestand.Finde(n) is not null).ToArray(); if (!w.Fraglich(h)) return spieler == false ? leute.Where(n => n != K.Spieler).ToArray() : leute.ToArray(); bool chef = spieler is not null && leiter == K.Spieler;
-        Entscheiden.Person P(int n) => new(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)K.Leute.Koennen(n, (Faehigkeit)f)).ToArray()) { Nummer = n, Wesen = Entscheiden.Wesenszuege.Von(Wer(n), K.Kern.Eigenschaften), Vertraut = o => K.Beziehungen.Vertrauen(n, o) };
-        var er = P(leiter); bool glaubt = K.Beziehungen.HaeltFuerMoeglich(leiter, leiter, Wagnis.OhneFlasche, h);
+        var er = Mensch(leiter);
         // Was einer will, sagt die Planung, dieselbe Frage wie zuhause. Den Spieler überredet keiner, und leitet er selbst, sagt er den anderen nur, was er will
-        return w.Ohne(er, da.Select(P).ToArray(), h, _ => true, p => p.Nummer == K.Spieler && spieler is { } s ? s : K.Planung.WasDenktEr(p.Nummer, Kopfblock.OhneFlasche, h, leiter) == Ansicht.WillEs,
-            p => muessen?.Contains(p.Nummer) == true ? Flaschenwort.RedetEsAus : chef ? Flaschenwort.Laesst : p.Nummer == K.Spieler && spieler is not null ? w.Wort(er, p, h, glaubt) == Flaschenwort.Verbietet ? Flaschenwort.Verbietet : Flaschenwort.Laesst : w.Wort(er, p, h, glaubt));
+        return w.Ohne(er, da.Select(Mensch).ToArray(), h, _ => true, p => p.Nummer == K.Spieler && spieler is { } s ? s : K.Planung.WasDenktEr(p.Nummer, Kopfblock.OhneFlasche, h, leiter) == Ansicht.WillEs,
+            p => muessen?.Contains(p.Nummer) == true ? Flaschenwort.RedetEsAus : chef ? Flaschenwort.Laesst : ZuFlasche(leiter, p.Nummer, ziel) is var wort && p.Nummer == K.Spieler && spieler is not null && wort == Flaschenwort.RedetEsAus ? Flaschenwort.Laesst : wort);
     }
+    public Flaschenwort ZuFlasche(int leiter, int wer, string ziel) { double h = K.Regeln.Berge[ziel].Hoehe; return K.Kern.Flaschenwahl.Wort(Mensch(leiter), Mensch(wer), h, K.Beziehungen.HaeltFuerMoeglich(leiter, leiter, Wagnis.OhneFlasche, h)); }
+    private Entscheiden.Person Mensch(int n) => new(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)K.Leute.Koennen(n, (Faehigkeit)f)).ToArray()) { Nummer = n, Wesen = Entscheiden.Wesenszuege.Von(Wer(n), K.Kern.Eigenschaften), Vertraut = o => K.Beziehungen.Vertrauen(n, o) };
     /// <summary>
     /// Gekauft werden Flaschen für die, die welche nehmen, höchstens für die Plätze im Gipfelteam. Solange noch Leute fehlen, rechnet der Leiter bei denen so, wie er selbst geht. Ohne Hochträger trägt sie niemand.
     /// </summary>

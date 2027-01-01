@@ -81,13 +81,13 @@ public sealed partial class Spielwerte
             })),
         };
         bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf(); if (!AufTour && karte && MitLagern && _plan is { } plan && Jahreszeitsatz(plan, Anfang) is { Length: > 0 } zeit) aus["gepackt"] = aus["gepackt"] + " " + zeit; if (!AufTour && karte && !MitLagern && KraftReichtKaum) aus["gepackt"] = aus["gepackt"] + " " + T("seite.pack_kraft_reicht_nicht", ("tage", Tage(Esstage(leute.Select(K).ToArray(), Bedarf().Liste))));
-        aus["zeilen"] = AufTour || MitLagern || !_z.Flaschen || hoch <= _kern.Basislagerregeln.FlascheAb ? new JsonArray() : new JsonArray(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan)));
+        aus["zeilen"] = AufTour || hoch <= _kern.Basislagerregeln.FlascheAb || !karte ? new JsonArray() : MitLagern || !_z.Flaschen ? Liste(Flaschenzeilen()) : Liste(Flaschenzeilen().Append(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan))));
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); aus["grund"] = AufTour ? "" : !Freigabe(Seitennamen.Packliste, "los") ? T("seite.pack_erst_verschieben") : Eigen && ZuLang ? T(Ferien ? "seite.pack_zu_lang_ferien" : "seite.pack_zu_lang") : ""; return aus;
     }
 
     private static readonly Entscheiden.Flaschenplan[] Flaschenplaene = { Entscheiden.Flaschenplan.AmGipfeltag, Entscheiden.Flaschenplan.AbHoehe, Entscheiden.Flaschenplan.NurImNotfall };
     private string Flaschenwort(Entscheiden.Flaschenplan p) => p switch { Entscheiden.Flaschenplan.AmGipfeltag => T("seite.packliste_flasche_gipfeltag"), Entscheiden.Flaschenplan.AbHoehe => T("seite.packliste_flasche_ab", ("hoehe", Fmt.Meter(_kern.Basislagerregeln.FlascheAb))), _ => T("seite.packliste_flasche_notfall") };
-    public void PackenAendern(string zeile, int richtung) { if (!AufTour && zeile == "flaschenplan") _z.Flaschenplan = Naechstes(Flaschenplaene, _z.Flaschenplan, richtung); }
+    public void PackenAendern(string zeile, int richtung) { if (!AufTour && zeile.StartsWith(Flaschenzeile, StringComparison.Ordinal) && int.TryParse(zeile[Flaschenzeile.Length..], out int wer)) { FlascheAendern(wer); return; } if (!AufTour && zeile == "flaschenplan") _z.Flaschenplan = Naechstes(Flaschenplaene, _z.Flaschenplan, richtung); }
 
     // ---- Tragtiere auf dem Anmarsch (P349) -----------------------------------------------------------------------------------------------
 
