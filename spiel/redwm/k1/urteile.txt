@@ -1,0 +1,8 @@
+160|teils|nein|F3: Höhengewöhnung beim Fliegen ja (Koerperregeln.NachAnmarsch). Reiseszene je Reise gibt es nicht (ReiseSeite Block "unterwegs": nur Ankunft und Foto).
+161|nein|nein|F4: Verspätung wird gewürfelt, verschiebt nichts und erscheint nirgends. Flugwetter fehlt ganz.
+162|ja|ja|Genehmigung läuft getrennt vom Reisen, die Zeile "Genehmigung" steht auf der Planungsseite (Bild 07_planung_mb).
+163|teils|nein|F1: Beim Planen keine Wahl "danach heimfahren". Dort wohnen, Miete, Fehlen im Job, Planung und Antrag von dort sind gerechnet.
+164|teils|teils|F2: Frage am Ende nur im Ausland oder mit nächster Tour; keine Warnung vor dem Meer. Andere entscheiden selbst (BleibtGern).
+168|teils|teils|F5: Ruhetage je 500 m gerechnet, vor dem Losgehen auf der Reiseseite stellbar. Unterwegs kann der leitende Spieler nichts ändern, beim Planen sieht er den Marschplan nicht.
+169|ja|ja|Ereignisse mit Wahl, wenn der Spieler leitet (ReiseSeite Block "marschfrage"; Leiten/Marsch.cs). Werte aus anmarsch.json.
+172|teils|nein|F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug.
