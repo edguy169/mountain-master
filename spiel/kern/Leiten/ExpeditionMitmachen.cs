@@ -54,7 +54,7 @@ public sealed partial class Expedition
     private IReadOnlyList<Tagesauftrag> NurAngeordnet()
     {
         var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0, kaputt = 0; foreach (var t in Da) if (t.Erkundet is not null) r[t.Nummer] = new(t.Nummer, Tagwerk.Erkunden, t.Wo, 0); if (Angriff is { } an) GipfelAuftraege(an, r, ref gruppe);
-        foreach (var t in Da) if (!r.ContainsKey(t.Nummer)) r[t.Nummer] = Freizeit(t, ref kaputt); return r.Values.OrderBy(a => a.Gruppe).ThenBy(a => a.Wer).ToArray();
+        foreach (var t in Da) if (!r.ContainsKey(t.Nummer)) r[t.Nummer] = Freizeit(t, ref kaputt); NichtFestsitzen(r); return r.Values.OrderBy(a => a.Gruppe).ThenBy(a => a.Wer).ToArray();
     }
 
     private JsonObject SpeichereMitmachen() => new() { ["frage"] = MitmachFrage is { } f ? new JsonArray((int)f.Grund, (int)f.Rat) : null, ["trotz"] = new JsonArray(_bleibtTrotz.OrderBy(t => t.Key).SelectMany(t => new JsonNode?[] { (int)t.Key, (int)t.Value }).ToArray()), ["heim"] = _willHeim };
