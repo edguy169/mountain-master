@@ -19,7 +19,7 @@ def urteil(x,a,leer,tot,fort):
     if s in VERDACHT and (tot or fort): return 'Verdacht',VERDACHT[s]
     if tot or fort:
         return 'stimmt',('mit Toten oder Entfernten gelaufen, Filter greift' if x['filter']!='ohne Filter' else 'mit Toten oder Entfernten gelaufen, Zeile von Hand angesehen')
-    if x['filter']=='Quelle schon gefiltert': return 'stimmt','Quelle siebt vorher, im Lauf kam kein Toter an'
+    if x['filter']=='Quelle schon gefiltert': return 'offen','nur gelesen: Quelle siebt vorher, im Lauf kam nie ein Toter an'
     return 'offen',('gelaufen, auch leer, aber nie mit Toten oder Entfernten' if leer else 'gelaufen, aber nie mit Toten, Entfernten oder Leeren')
 C=collections.Counter();G=collections.Counter();OHNE=[]
 with open('redproto7/ergebnisse/listen/wer.tsv','w') as o:

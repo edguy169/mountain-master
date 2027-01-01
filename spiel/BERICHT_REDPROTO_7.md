@@ -21,8 +21,8 @@ Alle Zeilen
 |---|--:|--:|--:|--:|--:|--:|
 | Speichern | 2368 | 1375 | 27 | 369 | 0 | 597 |
 | Bilanz | 394 | 394 | 0 | 0 | 0 | 0 |
-| Wer noch da ist | 3617 | 1112 | 5 | 2500 | 0 | 0 |
-| Grenzwerte | 7027 | 2250 | 0 | 1408 | 3369 | 0 |
+| Wer noch da ist | 3617 | 689 | 5 | 2923 | 0 | 0 |
+| Grenzwerte | 7027 | 2307 | 0 | 1351 | 3369 | 0 |
 
 Nur die wichtigen Zeilen (Leben, Leute, Beziehungen, Geld, Essen, Sauerstoff, alles Angezeigte)
 
@@ -30,16 +30,20 @@ Nur die wichtigen Zeilen (Leben, Leute, Beziehungen, Geld, Essen, Sauerstoff, al
 |---|--:|--:|--:|--:|--:|--:|
 | Speichern | 1136 | 801 | 16 | 181 | 0 | 138 |
 | Bilanz | 394 | 394 | 0 | 0 | 0 | 0 |
-| Wer noch da ist | 2488 | 793 | 5 | 1690 | 0 | 0 |
-| Grenzwerte | 5328 | 1132 | 0 | 827 | 3369 | 0 |
+| Wer noch da ist | 2488 | 496 | 5 | 1987 | 0 | 0 |
+| Grenzwerte | 5328 | 1165 | 0 | 794 | 3369 | 0 |
 
 Was „geprüft“ hier heißt
 
-- **Speichern** Das Feld wurde verändert oder beim Spielen beobachtet, gespeichert, geladen und verglichen. 176 reine Zwischenrechnungen sind nur über Spiele mit und ohne Laden auf Tour und im Abenteuer beurteilt. Bei einer davon war das Urteil falsch (Fund 6, dort in der Kindheit).
+- **Speichern** Das Feld wurde verändert oder beim Spielen beobachtet, gespeichert, geladen und verglichen. Bei 753 Feldern ging ein erfundener Wert beim Laden verloren, die echten Werte aus den Testspielen kamen aber immer gleich zurück (teils nur ein oder zweimal verglichen). 176 reine Zwischenrechnungen sind nur über Spiele mit und ohne Laden auf Tour und im Abenteuer beurteilt. Bei einer davon war das Urteil falsch (Fund 6, dort in der Kindheit).
 - **Bilanz** Geprüft je Funktion, nicht je einzelner Programmzeile.
-- **Wer noch da ist** Die Stelle lief mit einem Toten oder Entfernten, ohne Absturz, und sie siebt ihn aus oder die Zeile wurde angesehen.
+- **Wer noch da ist** Die Stelle lief mit einem Toten oder Entfernten, ohne Absturz, und sie siebt ihn aus oder die Zeile wurde angesehen. 450 Stellen, deren Liste schon vorher gesiebt wird und bei denen nie ein Toter ankam, zählen als offen.
 - **Grenzwerte** Beide Antworten (ja und nein) kamen vor, ohne Absturz. Ob die Richtung stimmt, ist nicht für jede Zeile einzeln angesehen.
 - **Von Hand hergestellt** wurde nur bei der Bilanz. Bei den anderen drei Listen heißt „offen“, dass die Lage in den Testspielen nicht vorkam und nicht eigens gebaut wurde. Nachtrag Punkt 3 ist dort also nicht erfüllt.
+
+Zusätzliche Testläufe von gut anderthalb Stunden haben nur noch 27 Zeilen bei „Wer noch da ist“ und 57 bei den Grenzwerten geschlossen. Mehr Zufallsläufe helfen also kaum noch.
+
+In den Läufen mit künstlich verstellten Werten gab es Abstürze, die nur durch die Verstellung entstehen (aus der Mannschaftsliste gestrichene Person, Ödem ohne Leiden, verstellte Spielregel). Sie sind kein Fund.
 
 ## Alte Funde
 
