@@ -68,13 +68,16 @@ public sealed partial class Expeditionsthema
     }
     private HashSet<int> Gebiete(params string[] namen) => namen.SelectMany(n => R.Staat.GetProperty("gebiete").GetProperty(n).EnumerateArray().Select(x => x.GetInt32())).ToHashSet();
 
+    /// <summary>Mit einer Expedition geht derselbe Leiter nicht zweimal im selben Jahr an denselben Berg, auch der Staat schickt ihn nicht (BERICHT_WM_EXPEDITIONEN Frage 4).</summary>
+    private bool NochmalImJahr(int leiter, string ziel, DateOnly ab) => K.Planung.DiesesJahrDort(leiter, ziel, ab.Year) || K.Fahrten.Von(leiter).Any(f => f.Ziel == ziel && f.Leiter == leiter && f.Abreise.Year == ab.Year);
+
     /// <summary>Eine Tour, die der Staat ansetzt. Keiner klettert mehr als einen Grad schwerer, als in seinem Tourenbuch steht (P83).</summary>
     private Fahrt? Staatstour(int[] gruppe, HashSet<int> wo, DateOnly ab, DateOnly bis, bool neu, string ausser)
     {
         int darf = gruppe.Min(K.Planung.SchwersteTour) + 1, leiter = gruppe.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First(); double kann = gruppe.Max(Kann), hoehe = gruppe.Min(w => K.Leute.Koennen(w, Faehigkeit.Hoehe)); (double Wert, string Ziel, string Route, int Tage, Fahrtart Art) best = (double.MinValue, "", "", 0, Fahrtart.Tour);
         foreach (var b in P.Berge)
         {
-            if (!wo.Contains(b.Info.Gebiet) || b.Abenteuer || b.Id == ausser || !K.Fern.HatBlatt(b.Id) || b.Hoehe >= 6000 && hoehe < P.HoeheBraucht(b.Hoehe) - 1) continue; bool frei = !K.Ruhm.SchonGeschafft(b.Id); int reise = -1; foreach (var r in K.Fern.Routen(b.Id))
+            if (!wo.Contains(b.Info.Gebiet) || b.Abenteuer || b.Id == ausser || b.Expedition && NochmalImJahr(leiter, b.Id, ab) || !K.Fern.HatBlatt(b.Id) || b.Hoehe >= 6000 && hoehe < P.HoeheBraucht(b.Hoehe) - 1) continue; bool frei = !K.Ruhm.SchonGeschafft(b.Id); int reise = -1; foreach (var r in K.Fern.Routen(b.Id))
             {
                 if (r.InDerWand || neu && r.Bekannt && !frei || !neu && !r.Bekannt) continue; int stufe = Math.Max(r.Fels, r.Eis); if (stufe > darf || stufe > kann) continue; int tage = K.Planung.Bergtage(b.Id, r.Id); if (reise < 0) reise = K.Zeit.Reise(leiter, b.Id, ab) is var x ? x.TageHin + x.TageZurueck : 0; if (ab.AddDays(tage + reise) > bis.AddDays(b.Expedition ? 14 : 0)) continue; double wert = stufe + Fest("staatstour", leiter * 4096 + b.Nr, ab) * 2; if (wert > best.Wert) best = (wert, b.Id, r.Id, tage, b.Expedition ? Fahrtart.Expedition : Fahrtart.Tour);
             }
@@ -94,7 +97,7 @@ public sealed partial class Expeditionsthema
     private Fahrt? StaatFaehrt(Vereinsstand v, Geldgeber g, DateOnly ab)
     {
         var b = P.Berg(v.Ziel); bool china = g.Land == "China"; int von = R.Staat.GetProperty("china_leute")[0].GetInt32(), bis = R.Staat.GetProperty("china_leute")[1].GetInt32(); string route = v.Route.Length > 0 && K.Fern.Routen(b.Id).Any(r => r.Id == v.Route) ? v.Route : china && b.Info.Name == "Mount Everest" ? K.Fern.Routen(b.Id).Where(r => r.Bekannt && !r.InDerWand && K.Fern.SeiteVon(b.Id, r.Id).StartsWith("n", StringComparison.Ordinal)).OrderBy(r => Math.Max(r.Fels, r.Eis)).FirstOrDefault()?.Id ?? Vereinsroute(b, false, 0) : Vereinsroute(b, v.Neu, 0); if (route.Length == 0) route = Vereinsroute(b, true, 0);
-        var plan = Arten(v.Chef, b.Id).Select(a => Stelle(a, v.Chef, b.Id, ab)).OfType<Aufstellung>().FirstOrDefault(); if (plan is null) return null; int soll = china ? von + (int)Wuerfel.RandRange(bis - von + 1) : plan.Kletterer; plan = plan with { Kletterer = Math.Max(plan.Kletterer, soll) }; var f = StelleAuf(v.Chef, g, b.Id, route, ab, plan, plan.Kletterer, Beste(china ? "China" : "Sowjetunion"), false); if (f is not null) v.Fahrt = f.Nr; return f;
+        var plan = Arten(v.Chef, b.Id).Select(a => Stelle(a, v.Chef, b.Id, ab)).OfType<Aufstellung>().FirstOrDefault(); if (plan is null) return null; int soll = china ? von + (int)Wuerfel.RandRange(bis - von + 1) : plan.Kletterer; plan = plan with { Kletterer = Math.Max(plan.Kletterer, soll) }; if (Erkundet(v, g, b, K.Geld.Kosten(v.Chef, b.Id, Fahrtart.Expedition, plan.Kletterer, ab, K.Planung.Bergtage(b.Id, route), plan).Summe, ab, Beste(china ? "China" : "Sowjetunion"), false)) return K.Fahrten.Finde(v.Fahrt); var f = StelleAuf(v.Chef, g, b.Id, route, ab, plan, plan.Kletterer, Beste(china ? "China" : "Sowjetunion"), false); if (f is not null) v.Fahrt = f.Nr; return f;
     }
 
     // ---- Gruppen auf Besuch (P83) --------------------------------------------------------------------------------------------------------------------------------------

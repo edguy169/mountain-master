@@ -141,14 +141,23 @@ internal sealed class Fernlauf
         foreach (var m in l) m.Geher.Ausstattung[Teil.Trittleitern] = new Geraet(g) { Gekauft = tag.Year };
     }
 
+    /// <summary>Der grobe Plan von zuhause (P172), mit denselben Schritten wie vor Ort. 0, wenn er keinen findet, nichts, wenn sie ohne Lager gehen, dann bleibt es bei den üblichen Tagen.</summary>
+    public int? TageNachPlan()
+    {
+        Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var l = Team(basis, route); var ht = Traeger(basis); var plan = _k.PlaneExpedition(_x.Leiter, l.Concat(ht).ToArray(), ht.Select(h => h.Nummer).ToHashSet(), linie, _x.Ab, _x.Flaschen, nurDieExpedition: _x.Gehoert == Leiten.Traegerschaft.Auftraggeber); _k.Frisch();
+        return plan is { } p ? p.Plan.Lager.Count == 0 ? null : p.Plan.Aufbau.Mitte >= Leiten.Aufbauplaner.Nie ? 0 : (int)Math.Ceiling(p.Plan.Tage) : gipfel < _r.OhnePlanBis ? null : 0;
+    }
+    private List<Mitglied> Team(double basis, Route route)
+    {
+        var welt = _k.Welt!; var l = new List<Mitglied>(); foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); } return l;
+    }
+    // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
+    private List<Mitglied> Traeger(double basis) { try { return _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { return new(); } }
+
     /// <summary>Lager und Dauer plant der Leiter am Anfang, danach läuft sie Tag für Tag von Lager zu Lager (P345). null, wenn es auf dieser Route keine Schlafplätze gibt, dann gehen sie als einfaches Team.</summary>
     public Fernausgang? Expedition(double gehtage)
     {
-        Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
-        foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
-        List<Mitglied> ht;
-        // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
-        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _x.Flaschen;
+        Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var l = Team(basis, route); var ht = Traeger(basis); var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _x.Flaschen;
         if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen, nurDieExpedition: _x.Gehoert == Leiten.Traegerschaft.Auftraggeber) is not { } plan)
         {
             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)

@@ -10,7 +10,7 @@ public sealed partial class Planungsthema
         Auf<FahrtGeplatzt>(m =>
         {
             var f = m.Fahrt; K.Fragen.FahrtWeg(f.Nr); if (!Betrifft(f) || f.Leiter == K.Spieler && m.Grund == Platzgrund.Abgesagt) return;
-            bool ich = f.Leiter == K.Spieler; string? was = m.Grund switch { Platzgrund.ZuWenigLeute or Platzgrund.NiemandDa => "leute", Platzgrund.KeineGenehmigung => "genehmigung", Platzgrund.KeinGeld => ich ? "geld_ich" : "geld", Platzgrund.Abgesagt => "abgesagt", _ => null };
+            bool ich = f.Leiter == K.Spieler; string? was = m.Grund switch { Platzgrund.ZuWenigLeute or Platzgrund.NiemandDa => "leute", Platzgrund.KeineGenehmigung => "genehmigung", Platzgrund.KeinGeld => ich ? "geld_ich" : "geld", Platzgrund.Abgesagt => "abgesagt", Platzgrund.KeinPlan => "kein_plan", _ => null };
             if (was is not null) Wichtig(f.Leiter, "karriere_planung.platzt_" + was, f);      // nach einem Beben sagen es die Expeditionen selbst
         });
         Auf<NichtDabei>(m =>

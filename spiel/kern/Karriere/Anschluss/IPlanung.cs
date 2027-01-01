@@ -148,6 +148,10 @@ public interface IPlanung
     /// <summary>Ein großes Vorhaben rückt ein Jahr nach hinten, einmal (P247). Gibt nein, wenn das nicht geht.</summary>
     /// <summary>Verschiebt eine geplante Fahrt auf diesen Tag, wenn dann alle können. Geht nur einmal (P247, P288).</summary>
     bool VerschiebeAuf(int fahrtNr, DateOnly ab) => false;
+    /// <summary>Hat er in diesem Jahr dort schon eine Expedition geleitet, bei der niemand hinaufkam?</summary>
+    bool DiesesJahrDort(int wer, string ziel, int jahr) => false;
+    /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
+    bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
     /// <summary>Ginge das, und können dann alle? Ändert nichts.</summary>
     bool GehtEinJahrSpaeter(int fahrtNr) => true;

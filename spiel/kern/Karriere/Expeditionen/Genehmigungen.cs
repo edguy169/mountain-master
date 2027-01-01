@@ -33,7 +33,7 @@ public sealed partial class Expeditionsthema
     private string Herkunft(int wer) => R.Herkunft(Wer(wer), K.Regeln.LandDeutsch(Wer(wer).Land), K.Heute.Year);
     private Erlaubnisregel Regel(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => R.Erlaubnis(K.Regeln.Berge[ziel], tag, wer == 0 ? "" : Herkunft(wer), leute, hochtraeger);
     public Genehmigungsauskunft Genehmigung(string ziel, DateOnly tag, int leute) => Als(Regel(0, ziel, tag, leute));
-    private static Genehmigungsauskunft Als(Erlaubnisregel r) => new(r.Stand, r.VorlaufMonate, r.Preis, r.Land);
+    private static Genehmigungsauskunft Als(Erlaubnisregel r) => new(r.Stand, r.VorlaufMonate, r.Preis, r.Land, r.Wochen);
     /// <summary>Was für diesen Leiter gilt: seine Herkunft, ob er dort gesperrt ist, ob man ihn einlädt und ob der Platz noch frei ist.</summary>
     public Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0)
     {

@@ -10,7 +10,7 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// Ferne Touren ohne Karte (WM-E, P345). Kommt eine Fahrt am Berg an, wird sie am Abend mit allen anderen dieses Tages gerechnet, je Karte nebeneinander. Was dabei geschah, erfährt die Welt erst an dem Tag, an dem es geschieht (P116).
 /// Gibt es zu einem Ziel noch kein Blatt, antwortet wie bisher der Platzhalter.
 /// </summary>
-public sealed partial class Fernthema : FernPlatzhalter
+public sealed partial class Fernthema : FernPlatzhalter, IFern
 {
     public override int Version => 1;
     /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 600 MB. Damit bleiben alle offen, denn ein Blatt aufzuschlagen dauert so lange wie die Tour darauf (FIX-9). ANNAHME</summary>
@@ -66,9 +66,16 @@ public sealed partial class Fernthema : FernPlatzhalter
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : K.Expeditionen.NimmtFlaschen(f.Leiter, f.Leute, f.Ziel)), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = Neu(f, karte, route, ab, bis < ab ? ab : bis, zurueck, gross, schluss);
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }
+
+    public int? TageNachPlan(Fahrt f)
+    {
+        if (f.Art != Fahrtart.Expedition || f.Leute.Count < R.ExpeditionLeute || !HatBlatt(f.Ziel) || f.Route.Length == 0) return null; string karte = _regal.KarteVon(f.Ziel)!; var b = Blatt(karte); if (b.Route(f.Route) is not { Felder.Length: > 1 } r || b.Hoehe(r.Felder[^1]) < R.ExpeditionAb || b.EndetInDerWand(r.Felder[^1])) return null;
+        var x = Neu(f, karte, f.Route, f.BergAb, f.BergBis, 0, true, null); var g = Gegend(karte); return Lauf(x, true).Auf(g.Eigener(K, _regal, x.Ziel)).TageNachPlan();
+    }
+    private Fernfahrt Neu(Fahrt f, string karte, string route, DateOnly ab, DateOnly bis, int zurueck, bool gross, DateOnly? schluss) => new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : K.Expeditionen.NimmtFlaschen(f.Leiter, f.Leute, f.Ziel)), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
 
     /// <summary>Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.</summary>
     private SortedDictionary<int, JsonObject> Koerper(IEnumerable<int> leute) { var l = new SortedDictionary<int, JsonObject>(); foreach (int w in leute) if (K.Bestand.Lebt(w) && K.Leute.KoerperAmBerg(w) is { } k && k.Speichern() is { Count: > 0 } o) l[w] = o; return l; }

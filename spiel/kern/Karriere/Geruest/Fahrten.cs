@@ -5,7 +5,7 @@ namespace MountainMaster.Kern.Karriere;
 public enum Fahrtart : byte { Klettergarten, Tour, Expedition, Abenteuer }
 public enum Fahrtstand : byte { Geplant, Hinreise, AmBerg, Rueckreise, Vorbei, Geplatzt }
 /// <summary>Warum aus einer geplanten Fahrt nichts wird.</summary>
-public enum Platzgrund : byte { Abgesagt, NiemandDa, ZuWenigLeute, KeineGenehmigung, KeinGeld, Wetter }
+public enum Platzgrund : byte { Abgesagt, NiemandDa, ZuWenigLeute, KeineGenehmigung, KeinGeld, Wetter, KeinPlan }
 public enum Ausfallgrund : byte { Gestorben, Verletzt, NochUnterwegs, Abgesagt, KeinGeld, DarfNicht }
 
 /// <summary>Wo jemand gerade steckt. Am Berg heißt vom ersten Tag des Anmarschs bis zum Ende des Rückmarschs (P78).</summary>

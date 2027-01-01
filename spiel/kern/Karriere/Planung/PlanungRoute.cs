@@ -212,6 +212,7 @@ public sealed partial class Planungsthema
         bool nochmal = gescheitert && Route(f.Ziel, f.Route) is { } alt && NochEinVersuch(wer, f.Ziel, f.Route, 99, Tourtage(f.Ziel, alt.Route), 1) == Versuchsantwort.Ja; var gewicht = v >= 60 ? Zielgewicht.Normal : Zielgewicht.Gross;
         foreach (var b in MitBlatt)
         {
+            if (b.Expedition && (b.Id == f.Ziel || DiesesJahrDort(wer, b.Id, ab.Year))) continue;      // war die Zeit um, fahren sie heim und kommen frühestens im nächsten Jahr wieder (BERICHT_WM_EXPEDITIONEN Frage 4)
             if (b.Info.Gebiet != hier.Info.Gebiet || b.Expedition && f.Leute.Count < 2 || !(Darf(wer, b, ab) || K.Expeditionen.WuerdeHeimlich(wer, b.Id, ab)) || !K.Zeit.GuteMonate(b.Id).Contains(ab.Month) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) continue; bool eigenes = k.Traum?.Berg == b.Id || k.Kleine.Any(z => z.Berg == b.Id) || k.Merkliste.Any(m => m.Ziel == b.Id);
             if (!eigenes && v < 60 || b.Id == f.Ziel && !gescheitert) continue; foreach (var r in Machbar(k, b.Id)) if ((nochmal || !(b.Id == f.Ziel && r.Route.Id == f.Route)) && Bewerte(sinn, b, r, eigenes ? Zielgewicht.Gross : gewicht, false, false, R.ProjektLuftAb) is { } x) { x = x with { Gefallen = x.Gefallen * (eigenes ? 4 : 1) }; if (best is null || x.Gefallen > best.Gefallen) best = x; }
         }

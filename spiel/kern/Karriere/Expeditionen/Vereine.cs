@@ -8,9 +8,9 @@ public sealed partial class Expeditionsthema
 {
     private sealed class Vereinsstand
     {
-        public string Id = "", Ziel = "", Route = "", Weg = ""; public int Chef, Zweiter, Fahrt, Versuche, Ab, Art; public bool Neu, Ruht, Pruefen, Wartet; public double Ansehen;
-        public JsonNode Schreibe() => new JsonArray(Id, Ziel, Route, Weg, Chef, Zweiter, Fahrt, Versuche, Ab, Art, (Neu ? 1 : 0) + (Ruht ? 2 : 0) + (Pruefen ? 4 : 0) + (Wartet ? 8 : 0), Ansehen);
-        public static Vereinsstand Lies(JsonNode n) { string S(int i) => n[i]!.GetValue<string>(); int I(int i) => n[i]!.GetValue<int>(); int b = I(10); return new() { Id = S(0), Ziel = S(1), Route = S(2), Weg = S(3), Chef = I(4), Zweiter = I(5), Fahrt = I(6), Versuche = I(7), Ab = I(8), Art = I(9), Neu = (b & 1) != 0, Ruht = (b & 2) != 0, Pruefen = (b & 4) != 0, Wartet = (b & 8) != 0, Ansehen = n[11]!.GetValue<double>() }; }
+        public string Id = "", Ziel = "", Route = "", Weg = "", Erkundet = ""; public int Chef, Zweiter, Fahrt, Versuche, Ab, Art; public bool Neu, Ruht, Pruefen, Wartet; public double Ansehen;
+        public JsonNode Schreibe() => new JsonArray(Id, Ziel, Route, Weg, Chef, Zweiter, Fahrt, Versuche, Ab, Art, (Neu ? 1 : 0) + (Ruht ? 2 : 0) + (Pruefen ? 4 : 0) + (Wartet ? 8 : 0), Ansehen, Erkundet);
+        public static Vereinsstand Lies(JsonNode n) { string S(int i) => n[i]!.GetValue<string>(); int I(int i) => n[i]!.GetValue<int>(); int b = I(10); return new() { Id = S(0), Ziel = S(1), Route = S(2), Weg = S(3), Chef = I(4), Zweiter = I(5), Fahrt = I(6), Versuche = I(7), Ab = I(8), Art = I(9), Neu = (b & 1) != 0, Ruht = (b & 2) != 0, Pruefen = (b & 4) != 0, Wartet = (b & 8) != 0, Ansehen = n[11]!.GetValue<double>(), Erkundet = n.AsArray().Count > 12 ? S(12) : "" }; }
     }
     private readonly SortedDictionary<string, Vereinsstand> _vereine = new(StringComparer.Ordinal);
     /// <summary>Die Punkte der letzten drei Touren je Leiter, die neueste zuletzt.</summary>
@@ -52,6 +52,8 @@ public sealed partial class Expeditionsthema
     {
         int wer = Verantwortlich(f, x); var v = _vereine.Values.FirstOrDefault(y => y.Fahrt == f.Nr); bool geschafft = e.Oben.Count > 0, ganz = geschafft && (v is null || !v.Neu || e.NeueRoute || v.Route.Length > 0 && e.Route == v.Route || !K.Ruhm.SchonGeschafft(f.Ziel)); int tote = f.Leute.Count(w => !K.Bestand.Lebt(w));
         bool schlecht = x.Marken.ContainsKey("schlecht_gefuehrt") || tote > 0 && f.Leute.Contains(f.Leiter) && K.Leute.Koennen(f.Leiter, Faehigkeit.Fuehrung) < P.NoetigeFuehrung(true, x.Plan.Art == Expeditionsart.Belagerung, Wesen(f.Leiter));
+        // Wer nur erkundet, wird nicht daran gemessen, ob er oben war. Danach kennen sie den Weg (P231)
+        if (v is not null && x.Marken.ContainsKey("erkundung")) { if (tote > 0 && K.Bestand.Lebt(wer)) NotiereBilanz(wer, tote * (schlecht ? R.BilanzSchlecht : R.BilanzTot)); v.Fahrt = 0; return; }
         if (K.Bestand.Lebt(wer)) NotiereBilanz(wer, (ganz ? R.BilanzGeschafft : geschafft ? R.BilanzTeil : R.BilanzNichts) + tote * (schlecht ? R.BilanzSchlecht : R.BilanzTot)); if (v is null) return;
         // Ansehen des Vereins: Es zählt, was die Tour dem gebracht hat, der am meisten davon hat (P278)
         v.Ansehen += f.Leute.Select(w => K.Ruhm.Leistungen(w).Where(l => l.FahrtNr == f.Nr).Sum(l => l.Ansehen)).DefaultIfEmpty(0).Max(); v.Versuche++; v.Fahrt = 0; bool nachwuchs = x.Marken.ContainsKey("nachwuchs"); if (nachwuchs || ganz || v.Versuche >= R.VereinVersuche) { v.Weg = ganz || nachwuchs ? "" : v.Ziel; (v.Ziel, v.Route, v.Versuche, v.Neu) = ("", "", 0, false); }
@@ -59,7 +61,8 @@ public sealed partial class Expeditionsthema
     }
     private void VereinsfahrtVorbei(Fahrt f, Platzgrund grund)
     {
-        if (_exp.TryGetValue(f.Nr, out var x) && f.Art == Fahrtart.Expedition && grund == Platzgrund.Abgesagt && K.Bestand.Lebt(Verantwortlich(f, x))) NotiereBilanz(Verantwortlich(f, x), R.BilanzAbgesagt); foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) { v.Fahrt = 0; if (++v.Versuche >= R.VereinVersuche) { v.Weg = v.Ziel; (v.Ziel, v.Route, v.Versuche, v.Neu) = ("", "", 0, false); } }
+        if (_exp.TryGetValue(f.Nr, out var x) && x.Marken.ContainsKey("erkundung")) { foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) v.Fahrt = 0; return; }
+        if (x is not null && f.Art == Fahrtart.Expedition && grund == Platzgrund.Abgesagt && K.Bestand.Lebt(Verantwortlich(f, x))) NotiereBilanz(Verantwortlich(f, x), R.BilanzAbgesagt); foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) { v.Fahrt = 0; if (++v.Versuche >= R.VereinVersuche) { v.Weg = v.Ziel; (v.Ziel, v.Route, v.Versuche, v.Neu) = ("", "", 0, false); } }
     }
 
     // ---- Am Anfang (P161, P209) ---------------------------------------------------------------------------------------------------------------------------------

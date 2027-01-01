@@ -54,6 +54,11 @@ public interface IFern
     /// <summary>Geht diese Route durch dieses Feld der Karte, und wie schwer ist es dort? Nichts, wenn sie dort nicht vorbeikommt oder das Etappenblatt das Feld nicht kennt.</summary>
     int? SchwereAn(string karte, string route, int feld) => null;
 
+    /// <summary>
+    /// So viele Tage am Berg rechnet der Leiter zuhause aus, ohne den Weg zum Basislager (P98, P172). 0 heißt, er findet keinen Plan, nichts heißt, hier plant niemand mit Lagern.
+    /// </summary>
+    int? TageNachPlan(Fahrt f) => null;
+
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>
     void Rechne(Fahrt f);

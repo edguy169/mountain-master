@@ -23,7 +23,7 @@ public enum Weiterweg : byte { Nein, Frei, Umschreiben, Heimlich }
 
 /// <param name="VorlaufMonate">So früh muss der Antrag da sein (P12, P185).</param>
 /// <param name="Preis">M für die ganze Gruppe.</param>
-public sealed record Genehmigungsauskunft(Genehmigungsstand Stand, int VorlaufMonate = 0, int Preis = 0, string Land = "");
+public sealed record Genehmigungsauskunft(Genehmigungsstand Stand, int VorlaufMonate = 0, int Preis = 0, string Land = "", int Wochen = 0);
 
 /// <summary>Die sechs Arten einer Expedition aus der Planung (P243).</summary>
 public enum Expeditionsart : byte { Allein, AlleinOhneSeil, Alpinstil, Selbststaendig, Unterstuetzt, Belagerung }
