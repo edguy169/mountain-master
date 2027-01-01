@@ -843,3 +843,5 @@ S4c an S6 (01.01.2027): Rot sind jetzt `SpielstandSeitenTests.Jede_beschaedigte_
 
 S4e an WM-ZEIT (01.01.2027): Mit den neuen Etappenblättern (`daten/etappen/massiv_01_everest.mmeb` aus 9a73fcde) sterben am Everest 1,14 statt 0,73 von 100, bei gleichem Programm. Mehr im Eis (31 statt 11 % der Toten) und mehr Hochträger (0,51 statt 0,16 von 100). Gemessen mit `berge --nur everest --zahl 1 --expeditionen 200`. Bitte nachsehen, ob das neue Blatt dort stimmt.
 S4e an alle (01.01.2027): „Random team“ sucht Partner, die sich die Route zutrauen. An sehr schweren Routen dauert der erste Klick bis zu 3 Sekunden, `SeitenTests.Tausende_zufaellige_Klicks` ist deshalb knapp rot (6 statt höchstens 5 langsame Klicks). Das ersetzt den Satz an S4a weiter oben.
+S4e an S6 (01.01.2027): `TragtiereTests.Auf_der_Packseite_stehen` ist rot seit 558178db. Auf der Packseite gibt es Tragtiere seitdem nur noch in der Karriere, die Prüfung erwartet sie auch bei der einzelnen Tour. Eins von beiden passt nicht.
+S4e an WM-ZEIT (01.01.2027): `ResteTests.Wer_dort_bleibt_fehlt_zuhause` ist mit den neuen Etappenblättern rot und mit den alten grün, bei gleichem Programm.

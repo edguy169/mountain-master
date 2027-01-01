@@ -100,7 +100,7 @@ Einen Lauf mit allen 1.385 Prüfungen auf einmal habe ich abgebrochen, er hätte
 
 - **Dabei gefunden und behoben:** Der Platz in der Schlange (Fund 9) stand nicht im Spielstand. Nach dem Laden ging es an der Engstelle anders weiter. Jetzt ist es mit und ohne Laden gleich (`TeamsMiteinanderTests.Gespeichert_und_geladen`).
 - **Grün sind** alle 28 Prüfungen zu diesem Auftrag.
-- **Noch rot, nicht aus diesem Auftrag:** Notfall nach dem Laden (war schon vorher rot), passende Sätze je Gegend, beschädigte Datei beim Laden, Sätze zur Ausrüstung, Nächte überall gleich, und Teufelsturm (die Karte fehlt hier). Alles steht in `spiel/BRUECKE.md`.
+- **Noch rot, nicht aus diesem Auftrag:** Notfall nach dem Laden (war schon vorher rot), passende Sätze je Gegend, beschädigte Datei beim Laden, Sätze zur Ausrüstung, Nächte überall gleich, Tragtiere auf der Packseite (seit Teil C), lange Abwesenheit von zu Hause (seit den neuen Etappenblättern) und Teufelsturm (die Karte fehlte hier beim Lauf). Alles steht in `spiel/BRUECKE.md`.
 - **Noch rot, zum Teil von mir:** die Prüfung mit tausenden zufälligen Klicks. Sechs Klicks waren zu langsam, erlaubt sind fünf. Der erste Klick auf „Random team“ dauert an sehr schweren Routen bis zu 3 Sekunden, weil Partner gesucht werden, die sich die Route zutrauen.
 - **Nur unter Last zu langsam:** einige Prüfungen mit Zeitgrenze. Drei davon waren einzeln wiederholt grün, die Mengenprüfung blieb mit 6 statt 5 Sekunden darüber, da lief nebenher noch anderes. Die übrigen habe ich nicht wiederholt.
 
