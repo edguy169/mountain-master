@@ -146,21 +146,21 @@ K	rechnet	spieler	nachweis	notiz
 476	ja	Antwort kommt als Nachricht	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
 477	ja	Liste der Fragbaren	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
 478	ja	Nachricht und Frage beim Abwerben	BERICHT_FIX11 K F8	behoben, nicht nachgemessen
-479	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
-480	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
-481	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+479	ja	ja	PlanungMitkommen.cs:22-34 Gesundheit, Vertrauen, Antwort (Planungsregeln Antwort), Zeit und Geld; Spieler sagt selbst (Einladen.cs:88)	einzeln in Runde 2
+480	ja	ja	Antwort: Training auf Expedition nur für großes Ziel; ohne Grund nur Pro (Einladen.cs:56)	einzeln in Runde 2
+481	ja	entfällt (Probezahlen)	einladung_probe, Werte in einladung.json	einzeln in Runde 2, nicht neu gemessen
 482	halb	halb (Gründe sieht man auch bei Fremden)	Seiten/Karriere/LeitenSeite.cs:37	Grund nicht erst ab Sympathie 68
-483	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
-484	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+483	ja	ja	PlanungsregelnZahlen.cs:131-135 Lohn nach Lust, je Gefahrstufe ein Jahreslohn, braucht Geld; will unten und will Lohn als Antworten	einzeln in Runde 2
+484	ja	ja	PlanungsregelnZahlen.cs:134 vorsichtig und verantwortungsbewusst mit Familie nichts, sonst eine oder zwei Stufen	einzeln in Runde 2
 485	ja	halb (nur als Eingeladener, nicht als Leiter)	Expeditionen/Einladen.cs:95-190	Fund N-BEDINGUNG
 486	ja	halb (Leiter kann nichts versprechen)	Expeditionen/Einladen.cs:39-43	Fund N-BEDINGUNG
 487	ja	ja	Expeditionen/Einladen.cs:158	
 488	ja	entfällt	Leiten/ExpeditionMorgen.cs:216,251	
-489	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
-490	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+489	ja	ja	PlanungSaison.cs VorDerFrist und Expeditionen Fristen mit Frage an den Spieler; Stellvertreter PlanungMitkommen.cs:150	einzeln in Runde 2, Umbuchen siehe B15
+490	ja	ja	PlanungsregelnZahlen.cs:147 Monatslohn und Jahreslohn mit stur, ungeduldig, Traum, vorsichtig	einzeln in Runde 2, Zahlen verglichen
 491	ja	ja (Meldung je Geber)	Geld/GeldGeber.cs:419 TopfZurueck	
 492	ja	halb (Umbuchen geschieht von selbst mit Gebühr)	Expeditionen/Genehmigungen.cs:154	
-493	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+493	ja	ja	was_vor verheimlichen oder Falsches, Lawine entscheidet er selbst (Lawine.cs:59), NachTourTricks nie für den Spieler	einzeln in Runde 2, Beschuldigen siehe B13
 494	ja	Personenseite nach Plan fragen	Beziehungen/Tricks.cs:144-176, Seiten/Karriere/PersonReden.cs:111	behoben (F4)
 495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
 496	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
@@ -171,7 +171,7 @@ K	rechnet	spieler	nachweis	notiz
 501	halb	Figur sagt ihre Meinung erst nach der Tat, mit Strafe	Beziehungen/Tricks.cs:72-76 (GegenDieArt); Knopf ohne Hinweis PersonReden.cs:57; Zweifel an fremder Auskunft vorhanden (Text berg_passt_nicht)	Fund N-MEINUNG
 502	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
 503	ja	ja	Beziehungen/Tricks.cs Beschuldige	
-504	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+504	ja	ja	FamilieSeite.cs Allein mit Offen niemand, Frauen, Männer, beide; mit Partner wirkt der Schalter nicht (Privatleben.cs:229)	einzeln in Runde 2
 505	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 506	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 507	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
