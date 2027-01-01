@@ -102,7 +102,7 @@ public sealed class Beobachter
         foreach (var e in tour)
         {
             string k = e.Kennung; int? wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : null; var u = k is "berg.beinahe" or "berg.in_der_spalte" ? unfaelle.Skip(n).FirstOrDefault(x => x.Wer.Nummer == wer && (k == "berg.beinahe" ? x.Was.Ursache == Unfallursache.Sturz && x.Was.Folge == Unfallfolge.Heil : x.Was.Ursache == Unfallursache.Spalte)) : default;
-            var wann = e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr); void Statt(string anders, int? w = null, object[]? werte = null, int? wen = null, string? unterkunft = null) => Neu(anders, w, werte, wen, null, unterkunft, wann, e.Feld).Wie(e);
+            var wann = e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr); Bergereignis Statt(string anders, int? w = null, object[]? werte = null, int? wen = null, string? unterkunft = null) => Neu(anders, w, werte, wen, null, unterkunft, wann, e.Feld).Wie(e);
             switch (k)
             {
                 case "berg.beinahe" when u.Was is { Gehalten: true } && Haelt(g, wer!.Value) is { } h: Statt("berg.sturz_gehalten", wer, null, h); break;
@@ -150,7 +150,7 @@ public sealed class Beobachter
             else if (klettern && s.Abwaerts && s.Wert >= 4) Neu("berg.abklettern", wann: ab, wo: f).Mit(("grund", leute.Values.Any(l => l.Geher.Ausstattung.Hat(Bewegung.Teil.Seil)) ? "ohne_abseilen" : "kein_seil"), ("wert", s.Wert));
             if (klettern && s.Art != Fortbewegung.Pendeln && !s.Abwaerts && s.Seil == Seilart.Gesichert && s.Wert >= 4 && s.Leute.Length > 1 && s.Felder.Count(x => _t.V.U.Rechnung.Risse(x) >= 3) * 2 > s.Felder.Length) Neu("berg.kaum_sicherung", erster, wann: ab, wo: f).Mit(("wert", s.Wert));
             if (s.FixseilGelegt > 0) Neu("berg.fixseil_liegt", wann: ab, wo: f).Mit(("meter", s.FixseilGelegt * _t.V.U.Regeln.Fixseil.StueckM));
-            if (vor.Dunkel && jetzt.Dunkel) Neu("berg.dunkel_weiter", wann: ab, wo: f);
+            if (vor.Dunkel && jetzt.Dunkel) Neu("berg.dunkel_weiter", wann: ab, wo: f).Mit(("klettern", s.Wert >= 3));
             if (s.Geschafft && klettern && Gefragt is { } q && q.Ab == s.Abwaerts && s.Wert >= q.Wert && s.Art != Fortbewegung.Abseilen) { Neu("berg.stelle_geschafft", erster).Mit(("versuch", Fehlversuche + 1), ("minuten", s.Stunden > 0 ? Math.Max(5, (int)Math.Round(s.Stunden * 12) * 5) : null), ("wert", s.Wert)); Gefragt = null; Fehlversuche = 0; }
             (seil, art) = (s.Seil, s.Art);
         }
@@ -219,10 +219,10 @@ public sealed class Beobachter
     }
 
     /// <summary>Waren schon andere auf diesem Berg? Das weiß die Liste der Erstbesteigungen, dieselbe, nach der die Tour bewertet wird.</summary>
-    private void Oben(Berggruppe g, Action<string, int?, object[]?, int?, string?> neu)
+    private void Oben(Berggruppe g, Func<string, int?, object[]?, int?, string?, Bergereignis> neu)
     {
         if (g.Auf.Route is not { } r || _k.Tourwertung.Buch.AmZiel(r.Ziel) is not { } bisher) return;
-        if (bisher.Begangen > 0) neu("berg.andere_waren_hier", null, null, null, null); else neu("berg.erste_oben", null, new[] { OrtAn(g.Auf.Stellen[^1].FeldBis) }, null, null);
+        string was = _k.Tourwertung.Buch.AnRoute(r.Id).Begangen > 0 ? "bekannte_route" : "neue_route"; if (bisher.Begangen > 0) neu("berg.andere_waren_hier", null, null, null, null).Mit(("was", was)); else neu("berg.erste_oben", null, new[] { OrtAn(g.Auf.Stellen[^1].FeldBis) }, null, null).Mit(("was", "gipfel"));
         if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) neu("berg.gipfel_worte", spricht.Nummer, null, null, null);
     }
 

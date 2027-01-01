@@ -283,9 +283,9 @@ public sealed partial class Szenenfolge
         {
             case Lagenart.Koerper when schwach.Koerper.Energie < 45: MerkeJetzt(g, schwach.Koerper.Energie < 10 ? "berg.erschoepft" : "berg.muede", schwach.Nummer, null, muss); break;
             case Lagenart.NeueStelle when g.Naechste.Klettern && !g.Abwaerts: MerkeJetzt(g, "berg.neue_stelle", g.Lebende.First().Nummer, null, muss); break;
-            case Lagenart.Gescheitert: MerkeJetzt(g, "berg.gescheitert", g.Lebende.First().Nummer, null, muss); break;
+            case Lagenart.Gescheitert: MerkeJetzt(g, "berg.gescheitert", g.Lebende.First().Nummer, null, muss, false, ("wert", g.Naechste.Wert), ("versuch", _b.Fehlversuche > 0 ? _b.Fehlversuche : null)); break;
             case Lagenart.Verirrt: MerkeJetzt(g, "berg.weg_nicht_gefunden", null, null, muss); break;
-            case Lagenart.Wetter when _t.V.Lage(g.Feld, g.Jetzt).Dunkel: MerkeJetzt(g, "berg.dunkel_weiter", null, null, muss); break;
+            case Lagenart.Wetter when _t.V.Lage(g.Feld, g.Jetzt).Dunkel: MerkeJetzt(g, "berg.dunkel_weiter", null, null, muss, false, ("klettern", g.Naechste.Klettern)); break;
             case Lagenart.Wetter when _t.V.Hell(g.Jetzt).Bis is var dunkel && (dunkel - g.Jetzt).TotalHours is >= 0 and < 4: MerkeJetzt(g, "berg.wird_dunkel", null, new object[] { dunkel.TimeOfDay.TotalHours }, muss); break;
             default: if (g.Abwaerts) MerkeJetzt(g, "berg.abstieg_lang", null, null, muss); else MerkeJetzt(g, "berg.leicht_voran", null, null, muss); break;
         }

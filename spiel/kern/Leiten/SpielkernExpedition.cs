@@ -119,7 +119,7 @@ public sealed partial class Spielkern
         if (Bergtour is not { } t) return; if (t.Verlauf.Expedition) { Expedition?.SchwererTagUnterwegs(lage, Dabei(g).Select(l => l.Nummer)); return; }
         // Wer abgebrüht ist und nach einem Todesfall einfach weitermacht, verliert bei den Mitfühlenden (P297)
         if (lage == Tourlage.VerletztOderTot) foreach (var tot in g.Leute.Where(l => !l.Lebt)) if (t.Zusammenhalt.NeuerToter(tot.Nummer)) foreach (var a in Dabei(g).Where(l => l.Wesen.Hat(Wesen.Abgebrueht))) foreach (var m in Dabei(g).Where(l => l != a && l.Wesen.Hat(Wesen.Mitfuehlend))) Trage(t, m.Nummer, a.Nummer, Folgeart.MachtEinfachWeiter, 1);
-        t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer) => t.Melde(g, k, wer));
+        t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer, mit) => t.Melde(g, k, wer).Mit(mit));
     }
     /// <summary>Auf einer Expedition zählt das schon die Einteilung in Trupps.</summary>
     private void TagZusammen(Berggruppe g) { if (Bergtour is { Verlauf.Expedition: false } t) t.Zusammenhalt.ImTrupp(g.TagFertig, Dabei(g).Select(l => l.Nummer).ToArray(), (a, b, art, mal) => Trage(t, a, b, art, mal)); }

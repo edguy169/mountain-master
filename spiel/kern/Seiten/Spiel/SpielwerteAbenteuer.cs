@@ -181,7 +181,7 @@ public sealed partial class Spielwerte
     /// <summary>Für die eigene Figur gibt es nichts mehr zu tun: angekommen, draußen oder tot.</summary>
     private bool Vorbei(Kern.Abenteuer.Abenteuer t) => t.Fertig || Meine(t) is var g && (!g.Aktiv || !g.Von(_t.Ich).Lebt);
     private Abenteuererzaehler? _erzaehler; private Kern.Abenteuer.Abenteuer? _erzaehltVon;
-    private Abenteuererzaehler Erzaehler(Kern.Abenteuer.Abenteuer t) { if (_erzaehler is null || !ReferenceEquals(_erzaehltVon, t)) { _erzaehler = new Abenteuererzaehler(_kern, t, _t.Ich); _erzaehler.Erinnere(As.Tagebuch.Select(s => s.Schluessel)); _erzaehltVon = t; } return _erzaehler; }
+    private Abenteuererzaehler Erzaehler(Kern.Abenteuer.Abenteuer t) { if (_erzaehler is null || !ReferenceEquals(_erzaehltVon, t)) { _erzaehler = new Abenteuererzaehler(_kern, t, _t.Ich); _erzaehler.Erinnere(As.Tagebuch); _erzaehltVon = t; } return _erzaehler; }
 
     private string StarteAbenteuer()
     {
@@ -193,7 +193,7 @@ public sealed partial class Spielwerte
     /// <param name="ab">Ab diesem Eintrag im Tagebuch beginnt die Szene. Sind es mehrere Tage, zählt nur der letzte, an dem etwas war.</param>
     private void Erzaehle(int ab)
     {
-        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse.OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) As.Tagebuch.Add(s); t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
+        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse.OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) { As.Tagebuch.Add(s); if (e.Verlust(s) is { } weg && x.Beteiligte.Count > 0) t.Verliert(x.Gruppe, x.Beteiligte[0], weg); } t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
         As.Szene = ab; if (As.Tagebuch.Count <= ab) return; var letzter = (As.Tagebuch.Skip(ab).LastOrDefault(s => !Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung)) ?? As.Tagebuch[^1]).Tag; As.Szene = As.Tagebuch.FindIndex(ab, s => s.Tag == letzter);
     }
 

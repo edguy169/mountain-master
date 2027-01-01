@@ -21,7 +21,7 @@ public sealed class Abenteuererzaehler
     private static IEnumerable<Bergfassung> Fassungen(Spielkern k, string kennung)
     {
         bool berg = kennung.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal); foreach (var f in k.Texte.Abenteuer.Fassungen(berg ? Bergtexte.VorsilbeAbenteuer + "berg_" + kennung[Bergtexte.Vorsilbe.Length..] : kennung)) yield return f; if (!berg) yield break;
-        foreach (var f in k.Texte.Berg.Fassungen(kennung)) if (!k.Abenteuerregeln.Bergwort.IsMatch(k.Texte.Berg.Englisch(f.Schluessel))) yield return f;
+        foreach (var f in k.Texte.Berg.Fassungen(kennung)) if (!f.MitOrt && !k.Abenteuerregeln.Bergwort.IsMatch(k.Texte.Berg.Englisch(f.Schluessel))) yield return f;
     }
     /// <summary>Wie viele Fassungen es in dieser Lage gibt.</summary>
     public static IReadOnlyList<Bergfassung> Passende(Spielkern k, string kennung, Berglage lage)
@@ -33,13 +33,30 @@ public sealed class Abenteuererzaehler
     public string? Satz(Abenteuerereignis e) => Waehle(e) is { } s ? Lies(_k, _t.Karte, s) : null;
     /// <summary>Was schon erzählt ist, das Älteste zuerst, damit sich nach dem Laden nichts anders wiederholt.</summary>
     public void Erinnere(IEnumerable<string> schluessel) { foreach (string s in schluessel) _dran[s] = ++_zahl; }
+    /// <summary>Dazu, was ihnen auf diesem Abenteuer schon geschah (TEXTWERTE Punkt 4 und 7).</summary>
+    public void Erinnere(IEnumerable<Abenteuersatz> saetze) { foreach (var s in saetze) { Erinnere(new[] { s.Schluessel }); Merke(s); } }
+    private void Merke(Abenteuersatz s) { double wann = s.Tag.DayNumber * 24 + s.Uhr; int? Wer(string n) => s.Werte.TryGetValue(n, out string? w) ? int.Parse(w, System.Globalization.CultureInfo.InvariantCulture) : null; _war.Merke(s.Kennung, new[] { Wer("wer"), Wer("wen") }.OfType<int>().ToArray(), s.Werte.GetValueOrDefault("verletzung"), wann); if (Fassung(s) is { } f) _war.Gelesen(f, Wer("wer"), wann); }
+    private readonly Szenen.Tourgedaechtnis _war = new();
+    private Bergfassung? Fassung(Abenteuersatz s) => (s.Schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? _k.Texte.Berg : _k.Texte.Abenteuer).Fassung(s.Schluessel);
+    /// <summary>Was dieser Satz wegnimmt, null, wenn nichts (TEXTWERTE Punkt 6).</summary>
+    public string? Verlust(Abenteuersatz s) => Fassung(s)?.Verlust;
 
     /// <summary>Liest einen Satz vor. In einem englischen Satz heißen die Orte englisch, auch wenn das Spiel auf Deutsch steht und es den Satz noch nicht auf Deutsch gibt.</summary>
     public static string Lies(Spielkern k, Abenteuerkarte karte, Abenteuersatz s)
     {
         string roh = k.Texte.Hole(s.Schluessel); bool englisch = k.Texte.Sprache == Texte.Grundsprache || roh == (s.Schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? k.Texte.Berg : k.Texte.Abenteuer).Englisch(s.Schluessel);
         if (k.Einstellungen.Einheiten == Einstellungen.EinheitenFuss && s.Werte.TryGetValue("km", out var strecke) && double.TryParse(strecke, System.Globalization.CultureInfo.InvariantCulture, out double km)) roh = Kilometer.Replace(roh, _ => k.Formate.Strecke(km)).Replace("{km}", k.Formate.Zahl(k.Formate.Km(km)));        // Meilen, wenn man sie eingestellt hat (FIX-13, Fund 64)
-        return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => k.Kartei.Finde(int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture))?.Vorname ?? "?", var x => s.Werte[x] });
+        return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => k.Kartei.Finde(int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture))?.Vorname ?? "?", var x => Wert(k, s, x, englisch) });
+    }
+
+    private static string Wert(Spielkern k, Abenteuersatz s, string luecke, bool en)
+    {
+        string n = Bergtexte.Klein(luecke), t; int Nr(string w) => int.Parse(s.Werte[w], System.Globalization.CultureInfo.InvariantCulture);
+        if (Szenen.Fuerwort.Ist(n)) t = Szenen.Fuerwort.Von(n) is var von && s.Werte.ContainsKey(von) ? Szenen.Fuerwort.Hole(n, k.Kartei.Finde(Nr(von))?.Frau == true, en) : "";
+        else if ((s.Kennung.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? Entscheiden.Bergereignisse.Hole(s.Kennung).Werte : Abenteuerereignisse.Finde(s.Kennung)?.Werte)?.Contains(n) == true || !Entscheiden.Bergangaben.Namen.TryGetValue(n, out var was)) t = s.Werte[n];
+        else if (was.Art == Entscheiden.Angabeart.Person) t = k.Kartei.Finde(Nr(n))?.Vorname ?? "?";
+        else t = Szenen.Erzaehler.Zahlwort(k, k.Formate, n, double.TryParse(s.Werte[n], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double z) ? z : s.Werte[n], en) ?? "";
+        return luecke.Length > 0 && char.IsUpper(luecke[0]) && t.Length > 0 ? char.ToUpperInvariant(t[0]) + t[1..] : t;
     }
 
     /// <summary>Sucht den Satz aus und merkt ihn sich, null wenn es keinen gibt.</summary>
@@ -49,12 +66,14 @@ public sealed class Abenteuererzaehler
         for (int i = 0; i < art.Leute.Count; i++) { if (art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i]; werte[art.Leute[i]] = e.Beteiligte[i].ToString(System.Globalization.CultureInfo.InvariantCulture); }
         for (int i = 0; i < art.Werte.Count; i++) { if (art.Werte[i] == "begegnung") { begegnung = (string)e.Werte[i]; continue; } int z = Convert.ToInt32(e.Werte[i], System.Globalization.CultureInfo.InvariantCulture); if (art.Werte[i] == "ort") { if (z >= 0) werte["ort"] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); } else if (art.Werte[i] == "ursache") ursache = Szenen.Erzaehler.Wort((Todesursache)z); else werte[art.Werte[i]] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); }
         int wieviele = _t.Gruppen[e.Gruppe].Lebende.Count(); var boden = _t.Boden(_t.Karte.AbschnittBei(e.Km)); var w = _t.Wetter.Am(e.Tag, _t.Karte.Hoehe(e.Km), boden.Boden == Untergrund.Dschungel); var s = w.Schritte[1]; var wetter = new List<string>(); if (s.RegenMm + s.SchneeCm <= 0 && !s.Nebel) wetter.Add(w.Phase == Phase.Gut ? "klar" : "trueb"); if (w.Sturm) wetter.Add("sturm"); else if (s.Wind == Windstufe.Kraeftig) wetter.Add("wind"); if (s.RegenMm > 0) wetter.Add("regen"); if (s.SchneeCm > 0) wetter.Add("schneefall"); if (s.Nebel) wetter.Add("nebel"); if (s.Grad < 0) wetter.Add("frost");
-        var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung, Zahl = wieviele, Mit = Dabei(e, boden) };
+        var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung, Zahl = wieviele, Mit = Dabei(e, boden), Angaben = e.Angaben, Gedaechtnis = _war, Um = wer, Wann = e.Tag.DayNumber * 24 + e.Uhr, Kann = was => wer is { } p && _t.KannVerlieren(e.Gruppe, p, was) };
         Bergfassung? best = null; (int, int, uint) wert = default; foreach (var f in Passende(_k, e.Kennung, lage))
         {
-            if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau - f.Worte.Count(w => w.Was == "leute"), Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
+            if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value) && !Hat(Bergtexte.Klein(m.Groups[1].Value)))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau - f.Worte.Count(w => w.Was == "leute"), Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
         }
-        if (best is null) return null; _dran[best.Schluessel] = ++_zahl; return new(e.Kennung, best.Schluessel, e.Tag, e.Uhr, werte, best.Gesprochen);
+        if (best is null) return null; _dran[best.Schluessel] = ++_zahl; if (e.Angaben is { } an) foreach (string n in best.Luecken.Concat(new[] { "verletzung" })) if (an.TryGetValue(n, out var x)) werte.TryAdd(n, Convert.ToString(x, System.Globalization.CultureInfo.InvariantCulture)!);
+        var satz = new Abenteuersatz(e.Kennung, best.Schluessel, e.Tag, e.Uhr, werte, best.Gesprochen); Merke(satz); return satz;
+        bool Hat(string n) => Szenen.Fuerwort.Ist(n) ? Szenen.Fuerwort.Von(n) is var von && (werte.ContainsKey(von) || e.Angaben?.ContainsKey(von) == true) : e.Angaben?.ContainsKey(n) == true;
     }
     /// <summary>Was sie dabeihaben und was gerade war, für die Bedingung „mit“ (FIX-13, Fund 102). Morgens sind sie immer eben erst aufgestanden.</summary>
     private List<string> Dabei(Abenteuerereignis e, Bodenart boden)

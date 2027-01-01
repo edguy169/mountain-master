@@ -234,12 +234,19 @@ public sealed class Erzaehler
     }
     private string? Zahlwort(string name, object x, bool en)
     {
+        if (!Bergangaben.Namen.TryGetValue(name, out var was)) return null;
+        return was.Art switch { Angabeart.Person => Name(Convert.ToInt32(x, CultureInfo.InvariantCulture)), Angabeart.Ort => Ortsname(Convert.ToInt32(x, CultureInfo.InvariantCulture), en), Angabeart.Uhr => Uhr(Convert.ToDouble(x, CultureInfo.InvariantCulture), en), Angabeart.Name => x is string l ? Linienname(l, en) : null, _ => Zahlwort(_k, _fmt, name, x, en) };
+    }
+    /// <summary>Ein Wert in Worten, soweit er keine Karte und keine Leute braucht. Das Abenteuer nimmt dasselbe (TEXTWERTE Punkt 7).</summary>
+    internal static string? Zahlwort(Spielkern k, Formate fmt, string name, object x, bool en)
+    {
         if (!Bergangaben.Namen.TryGetValue(name, out var was)) return null; double z = x is string ? 0 : Convert.ToDouble(x, CultureInfo.InvariantCulture);
         return was.Art switch
         {
-            Angabeart.Person => Name((int)z), Angabeart.Ort => Ortsname((int)z, en), Angabeart.Uhr => Uhr(z, en), Angabeart.Meter => _fmt.Meter(Runde(z)), Angabeart.Kilo => _fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => _fmt.Zentimeter(Math.Round(z / 10) * 10),
-            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? _k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture), Angabeart.Teil => x is string t ? _k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
-            Angabeart.Zustand => x is string v ? _k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, Angabeart.Name => x is string l ? Linienname(l, en) : null, _ => x is string m && _k.Ortswendungen.Masse.ContainsKey(m) ? _k.Ortswendungen.Mass(m, "", en) : null,
+            Angabeart.Meter => fmt.Meter(Runde(z)), Angabeart.Kilo => fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => fmt.Zentimeter(Math.Max(5, Math.Round(z / 5) * 5)),
+            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture),
+            Angabeart.Teil => x is string t ? k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
+            Angabeart.Zustand => x is string v ? k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, _ => x is string m && k.Ortswendungen.Masse.ContainsKey(m) ? k.Ortswendungen.Mass(m, "", en) : null,
         };
         static double Runde(double m) => m < 20 ? Math.Round(m) : m < 100 ? Math.Round(m / 5) * 5 : Math.Round(m / 10) * 10;
     }

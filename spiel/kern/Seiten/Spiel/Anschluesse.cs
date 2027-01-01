@@ -11,12 +11,12 @@ namespace MountainMaster.Kern.Entscheiden
         /// <summary>Oben am Gipfel nehmen sie doch einen anderen Weg hinunter.</summary>
         internal void WaehleAbstieg(Berggruppe g, Weg ab)
         {
-            if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }); g.Ab = g.Weg = ab; g.Stelle = 0; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);
+            if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }).Mit(("grund", "anderer_abstieg"), ("weg", Linienkennung(ab))); g.Ab = g.Weg = ab; g.Stelle = 0; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);
             g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel;
         }
         internal void PlaneUm(Berggruppe g, Weg auf, Weg ab, int stelle)
         {
-            if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }); (g.Auf, g.Stelle, g.Ab) = (auf, stelle, ab); g.Weg = g.Auf; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);
+            if (Frage?.Gruppe == g) { Frage = null; _offen = null; } Melde(g, "berg.umweg", new[] { (g.Fuehrer ?? g.Lebende.First()).Nummer }).Mit(("grund", "eigene_wahl"), ("weg", Linienkennung(auf))); (g.Auf, g.Stelle, g.Ab) = (auf, stelle, ab); g.Weg = g.Auf; g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, g.Gut);
             g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.NeuEntscheiden = true; g.Anlass = Lagenart.NeueStelle; SetzeUmkehrzeit(g);
         }
     }

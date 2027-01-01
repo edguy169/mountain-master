@@ -17,6 +17,9 @@ public static class Lagewerte
     /// <summary>Rechnet alles aus, auch wenn noch kein Text danach fragt. Für das Verzeichnis und die Prüfungen.</summary>
     public static bool Alles { get; set; }
 
+    /// <summary>Zählt mit, was vorkommt und mit welchen Werten. Nur für spiel/TEXTWERTE.md, im Spiel ist es leer.</summary>
+    public static Action<Bergereignis>? Zaehle { get; set; }
+
     /// <summary>Auf einer Tour: aus der Gruppe des Spielers.</summary>
     internal static void Fuelle(Bergereignis e, Spielkern k, Bergtour t, Berggruppe g, DateTime? sturmSeit = null)
     {
@@ -26,6 +29,7 @@ public static class Lagewerte
         if (e.Beteiligte.Count > 0 && g.Leute.FirstOrDefault(l => l.Nummer == e.Beteiligte[0]) is { } wer) Mensch(e, wer); Orte(e, k, weg, stelle, ziel); int oben = g.Auf.Stellen[^1].FeldBis; foreach (int o in G.OrteAmFeld(oben)) if (k.Welt!.Jahr.Steht(o)) { e.Mit(("ziel_ort", o)); break; }
         // Ist einer weiter unten oder oben als die anderen, weil sie sich geteilt haben, weiß man, wie weit
         foreach (int p in e.Beteiligte) if (g.Leute.All(l => l.Nummer != p) && t.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Nummer == p)) is { } andere && andere.Stand is not (Gruppenstand.Unten or Gruppenstand.Gerettet) && Math.Abs((double)G.Z[andere.Feld] - G.Z[g.Feld]) is >= 5 and var da) { e.Mit((G.Z[andere.Feld] > G.Z[g.Feld] ? "meter_ueber_dir" : "meter_unter_dir", da)); break; }
+        Zaehle?.Invoke(e);
     }
 
     /// <summary>Im Lager einer Expedition.</summary>
@@ -35,11 +39,15 @@ public static class Lagewerte
         e.Mit(("leute", Math.Max(1, hier.Length)), ("tag", Math.Max(1, e.Tag.DayNumber - x.Beginn.DayNumber + 1)), ("hoehe", l.Hoehe), ("lager", lager), ("essen_tage", lager == 0 ? null : (int)Math.Floor(l.Rationen / Math.Max(1, hier.Length))), ("flaschen", lager == 0 || l.Flaschen < 1 ? null : (int)l.Flaschen), ("funk", x.Funk), ("meter_weiter", Math.Max(0, x.Gipfelhoehe - l.Hoehe)));
         if (e.Beteiligte.Count > 0 && x.Leute.FirstOrDefault(p => p.Nummer == e.Beteiligte[0]) is { } wer) { Mensch(e, wer.M); e.Mit(("hochtraeger", wer.Hochtraeger)); } e.Mit(("letzter_ort", lager > 0 ? -1 - x.Lager[lager - 1].Feld : null), ("naechster_ort", lager + 1 < x.Lager.Count ? -1 - x.Lager[lager + 1].Feld : null), ("ort_hier", -1 - l.Feld), ("ort_lage", "da"));
         if (Gefragt(k, e, "gegenueber")) Gegenueber(e, k, null);
+        Zaehle?.Invoke(e);
     }
 
-    private static void Mensch(Bergereignis e, Mitglied wer)
+    private static void Mensch(Bergereignis e, Mitglied wer) => Mensch(wer, e.Mit);
+    internal delegate object Gib(params (string, object?)[] werte);
+    /// <summary>Wie es dem geht, von dem die Rede ist. Am Berg und auf Abenteuern dasselbe.</summary>
+    internal static void Mensch(Mitglied wer, Gib gib)
     {
-        var b = wer.Koerper; e.Mit(("lebt", b.Tot ? false : true), ("kann", b.Gehen.Kann), ("helm", wer.Geher.Ausstattung.Hat(Teil.Helm)), ("handschuhe", !b.HandschuhWeg), ("brille", !b.BrilleWeg), ("nass", b.Durchnaesst), ("muede", b.Energie < 25 ? "erschoepft" : b.Energie < 45 ? "muede" : "frisch"), ("verletzt", Koerperregeln.Schlimmste(b)), ("sauerstoff", b.Flasche), ("last", wer.Geher.LastKg >= 1 ? wer.Geher.LastKg : null));
+        var b = wer.Koerper; gib(("lebt", b.Tot ? false : true), ("kann", b.Gehen.Kann), ("helm", wer.Geher.Ausstattung.Hat(Teil.Helm)), ("handschuhe", !b.HandschuhWeg), ("brille", !b.BrilleWeg), ("nass", b.Durchnaesst), ("muede", b.Energie < 25 ? "erschoepft" : b.Energie < 45 ? "muede" : "frisch"), ("verletzt", Koerperregeln.Schlimmste(b)), ("sauerstoff", b.Flasche), ("last", wer.Geher.LastKg >= 1 ? wer.Geher.LastKg : null));
     }
     private static bool Gefragt(Spielkern k, Bergereignis e, string was) => Alles || k.Texte.Berg.Braucht(e.Kennung, was) || was == "gegenueber" && k.Texte.Berg.Braucht(e.Kennung, "gegenueber_richtung");
 

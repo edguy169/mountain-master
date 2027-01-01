@@ -24,6 +24,8 @@ public sealed class Tourgedaechtnis
         for (int i = 0; i < e.Art.Werte.Count; i++) if (e.Art.Werte[i] is "verletzung" or "teil" or "ursache") worte.Add(e.Kennung + ":" + Erzaehler.Wort(e.Werte[i])); foreach (string n in new[] { "verletzung", "ding" }) if (e.Angaben?.GetValueOrDefault(n) is string s && !worte.Contains(e.Kennung + ":" + s)) worte.Add(e.Kennung + ":" + s);
         foreach (string was in worte) foreach (var p in wer) Merke(was, p, wann);
     }
+    /// <summary>Auf einem Abenteuer, aus dem Tagebuch. Dort steht alles, was ihnen geschah.</summary>
+    internal void Merke(string kennung, IReadOnlyList<int> leute, string? verletzung, double wann) { foreach (string was in verletzung is null ? new[] { kennung } : new[] { kennung, kennung + ":" + verletzung }) { if (leute.Count == 0) Merke(was, null, wann); else foreach (int p in leute) Merke(was, p, wann); } }
     /// <param name="wer">Um wen es jetzt geht.</param>
     public bool Gilt(Vorherbedingung v, int? wer, double jetzt)
     {

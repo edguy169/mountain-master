@@ -49,4 +49,7 @@ public sealed partial class Expedition
     private JsonNode? SpeichereRollen() => !_vergeben ? null : new JsonArray(_rollen.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray((int)x.Key, x.Value)).ToArray());
     /// <summary>Ältere Spielstände kennen nur den Arzt, dann werden die anderen Rollen neu vergeben.</summary>
     private void LadeRollen(JsonNode? o, int? arzt) { if (o is JsonArray a) { _vergeben = true; foreach (var x in a) _rollen[(Teamrolle)x![0]!.GetValue<int>()] = x[1]!.GetValue<int>(); } else if (arzt is int n && Leute.Any(x => x.Nummer == n && x.Da)) GibRolle(Teamrolle.Arzt, n); }
+
+    /// <summary>Was jemandem auf die Stimmung drückt, für die Texte.</summary>
+    private static string Traurig(Expeditionsteilnehmer x) => x.M.Gemuet.Trauer > 0 ? "trauer" : x.M.Koerper.Energie < 45 ? "muede" : Koerperregeln.Schlimmste(x.M.Koerper) > Stufe.Keine ? "krank" : "stimmung";
 }

@@ -67,7 +67,7 @@ public sealed partial class Abenteuer
 
     private void Trifft(Abenteuergruppe g, Mitglied m, Unfallursache ursache, Unfallfolge folge, double uhr, string ereignis, object[]? werte = null)
     {
-        Melde(g, ereignis, new[] { m.Nummer }, werte, uhr % 24); if (folge == Unfallfolge.Heil) return; U.K.Verunglueckt(m.Koerper, new Unfall(ursache, folge, 0, false, uhr % 24), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); return; } Verletzt(g, m, folge >= Unfallfolge.Schwer ? 3 : 1, uhr);
+        Melde(g, ereignis, new[] { m.Nummer }, werte, uhr % 24).Mit(("folge", folge)); if (folge == Unfallfolge.Heil) return; U.K.Verunglueckt(m.Koerper, new Unfall(ursache, folge, 0, false, uhr % 24), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); return; } Verletzt(g, m, folge >= Unfallfolge.Schwer ? 3 : 1, uhr);
     }
 
     /// <summary>Eine Lawine erfasst einige von ihnen. Verschüttet, ausgraben und überleben wie am Berg (P72, P101). Gibt, wie viele Stunden das Graben dauert.</summary>
@@ -76,10 +76,10 @@ public sealed partial class Abenteuer
         var wen = da.Where(_ => _w.Random() < Gr.LawineJeden).ToList(); if (wen.Count == 0) wen.Add(da[(int)(_w.Random() * da.Length)]); var folge = wen.Select(m => (M: m, L: U.Treffer.WirfLawine(false, _w))).ToArray(); var helfer = da.Where(m => folge.All(x => x.M != m || x.L.Lage <= Verschuettung.Teilweise && x.L.Folge < Unfallfolge.Schwer)).ToList(); double minuten = 0;
         foreach (var (m, l) in folge.OrderBy(x => x.L.Lage))
         {
-            var f = l.Folge; Mitglied? retter = null; bool begraben = l.Lage >= Verschuettung.Flach && f != Unfallfolge.Tot; Melde(g, "berg.lawine_trifft", new[] { m.Nummer }, null, uhr % 24);
-            if (begraben) { Melde(g, "berg.verschuettet", new[] { m.Nummer }, null, uhr % 24); if (_w.Random() >= U.Treffer.Ueberlebt(l.Lage, helfer.Count, null, minuten)) f = Unfallfolge.Tot; if (helfer.Count > 0) { minuten += U.Gefahr.Graben(null, helfer.Count, l.Lage == Verschuettung.Tief); retter = helfer.MaxBy(h => h.Koerper.Koennen(Faehigkeit.Ueberleben)); } }
+            var f = l.Folge; Mitglied? retter = null; bool begraben = l.Lage >= Verschuettung.Flach && f != Unfallfolge.Tot; Melde(g, "berg.lawine_trifft", new[] { m.Nummer }, null, uhr % 24).Mit(("lage", l.Lage), ("folge", l.Folge), ("verschuettete", folge.Count(x => x.L.Lage >= Verschuettung.Flach)));
+            if (begraben) { Melde(g, "berg.verschuettet", new[] { m.Nummer }, null, uhr % 24).Mit(("lage", l.Lage)); if (_w.Random() >= U.Treffer.Ueberlebt(l.Lage, helfer.Count, null, minuten)) f = Unfallfolge.Tot; if (helfer.Count > 0) { minuten += U.Gefahr.Graben(null, helfer.Count, l.Lage == Verschuettung.Tief); retter = helfer.MaxBy(h => h.Koerper.Koennen(Faehigkeit.Ueberleben)); } }
             if (f > Unfallfolge.Heil) U.K.Verunglueckt(m.Koerper, new Unfall(Unfallursache.Lawine, f, 0, false, uhr % 24, Lage: l.Lage, Retter: retter?.Nummer), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); continue; }
-            if (begraben && retter is not null) { Melde(g, "berg.ausgegraben", new[] { retter.Nummer, m.Nummer }, null, uhr % 24); Trage(retter.Nummer, m.Nummer, Folgeart.Geholfen, 1); } Verletzt(g, m, f >= Unfallfolge.Schwer ? 3 : f == Unfallfolge.Leicht ? 1 : 0, uhr);
+            if (begraben && retter is not null) { Melde(g, "berg.ausgegraben", new[] { retter.Nummer, m.Nummer }, null, uhr % 24).Mit(("minuten", Math.Max(1, (int)Math.Round(minuten))), ("folge", f), ("verletzung", Bergtour.Schlimmstes(m)), ("kann", m.Koerper.Gehen.Kann)); Trage(retter.Nummer, m.Nummer, Folgeart.Geholfen, 1); } Verletzt(g, m, f >= Unfallfolge.Schwer ? 3 : f == Unfallfolge.Leicht ? 1 : 0, uhr);
         }
         return minuten / 60;
     }
