@@ -14,6 +14,7 @@ switch (args[0])
     case "kredit": Kreditprobe.Zeige(Z(1, 150), Z(2, 1)); break;
     case "erwischt": Erwischtprobe.Zeige(Z(1, 150), Z(2, 1)); break;
     case "lang": Lang.Lauf(Z(1, 200), Z(2, 1), Z(3, 2000)); break;
+  case "laden": Laden.Zeige(Z(1, 150), Z(2, 1), Z(3, 1968), Z(4, 5)); break;
   case "leer": Leer.Zeige(Z(1, 150), Z(2, 1), Z(3, 1964)); break;
   case "mitbringen": Mitbringen.Zeige(Z(1, 150), Z(2, 1)); break;
   case "grund": Grund.Zeige(Z(1, 150), Z(2, 1)); break;

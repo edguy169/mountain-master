@@ -72,7 +72,8 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 
 - **Ursache:** `Expeditionen/Genehmigungen.cs`, Zeile 21 und `Abgelehnt`: für andere nur `VerschiebeUmEinJahr`, sonst `SageAb`. `FrageLeer` gibt es nur für die Figur.
 - **Wo noch:** „Mit eigenem Team unter fremder Genehmigung“ kommt in allen Zählläufen nie vor, weil nur die Figur fragen kann. Fahrten anderer mit Herkunft `planung` haben in Zeile 21 gar keine Antwort auf eine Ablehnung (gelesen, nicht nachgestellt).
-- **Vorschlag:** Andere wählen aus denselben vier Wegen.
+- **Dazu Art 2:** Stand 201d53b hat genau das repariert („nächster Termin nur, wenn der Antrag dann geht“), aber nur für `NaechsterFreier`, also nur für die Figur. `PlanungSaison.Verschiebe` (ein Jahr später, für andere und für die Figur bei `fehlt_jahr`) prüft die Genehmigung im neuen Jahr nicht.
+- **Vorschlag:** Andere wählen aus denselben vier Wegen. „Ein Jahr später“ nur, wenn der Antrag dann geht.
 
 ## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
 150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
@@ -83,6 +84,6 @@ Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 
 | Art | Stand |
 |---|---|
 | 1 Sonderweg Spieler | in Arbeit, 7 Funde |
-| 2 nur an einer Stelle behoben | offen |
+| 2 nur an einer Stelle behoben | Letzte Korrekturen geprüft: 2 Treffer (in 4.6 und 4.8). Partnername ohne Partner (7dfdb03): die übrigen Stellen sind abgesichert (gelesen). Bohrhaken nach dem Laden (1699dea): `laden 150 1 1966 3`, `2 1972 2`, `3 1969 2`, ganzer Spielstand gleich. Namen mit Strich (a4f15cf, c2aab28): die zwei weiteren Stellen mit Trennung am Strich sind nicht erreichbar (gelesen). |
 | 9 angezeigt gegen gerechnet | in Arbeit, 2 Funde |
 | 17 Reihenfolge | offen |
