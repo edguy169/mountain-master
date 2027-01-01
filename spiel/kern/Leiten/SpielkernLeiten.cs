@@ -288,10 +288,17 @@ public sealed partial class Spielkern
 
     private void SpeichereExpedition(JsonObject stand)
     {
-        if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); if (_expeditionskarte!.Zeltfelder is { Length: > 0 } zl) o["zelte"] = new JsonArray(zl.Select(n => (JsonNode?)n).ToArray()); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
+        if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); if (_expeditionskarte!.Zeltfelder is { Length: > 0 } zl) o["zelte"] = new JsonArray(zl.Select(n => (JsonNode?)n).ToArray()); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["stellenfelder"] = new JsonArray(Enumerable.Range(1, _expeditionskarte.Lager.Length - 2).Select(i => (JsonNode?)_expeditionskarte.Feld(i)).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
         // Wer unten eine Route nimmt oder wechselt, hat neu gepackt. Die alte Tour steht noch im Spielstand, ihre Leute gelten dann nicht mehr (FIX-12, sonst lagen nach dem Laden die alten Sachen im Rucksack)
         var alte = Bergtour?.Gruppen.SelectMany(g => g.Leute).Where(m => x.Leute.FirstOrDefault(l => l.Nummer == m.Nummer) is { } l && !ReferenceEquals(l.M, m)).Select(m => m.Nummer).Distinct().ToArray(); if (alte is { Length: > 0 }) o["neu_gepackt"] = new JsonArray(alte.Select(n => (JsonNode?)n).ToArray());
         if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
+    }
+    /// <summary>An welchen Stellen des Wegs die Lager stehen. Läuft die Route auf der Karte seit dem Speichern anders, zählt das Feld, auf dem das Lager steht (in Ständen von vorher das der Zelte), und sonst die nächste Stelle der neuen Linie (FIX-13 E).</summary>
+    private int[] Lagerstellen(Bewegung.Weg hinauf, JsonObject o)
+    {
+        var g = Gelaende!; var stellen = o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(); bool genau = o["stellenfelder"] is JsonArray; var felder = genau ? o["stellenfelder"]!.AsArray().Select(f => f!.GetValue<int>()).ToArray() : o["lager"]!.AsArray().Select(l => l!["feld"]!.GetValue<int>()).ToArray(); if (felder.Length < stellen.Length) return stellen; felder = felder[^stellen.Length..]; int n = hinauf.Stellen.Count;
+        bool Passt(int i) => stellen[i] >= 1 && stellen[i] < n && hinauf.Stellen[stellen[i] - 1].FeldBis is var f && (f == felder[i] || !genau && g.SindNachbarn(f, felder[i])); if (Enumerable.Range(0, stellen.Length).All(Passt)) return stellen;
+        var neu = new int[stellen.Length]; for (int i = 0; i < neu.Length; i++) neu[i] = Math.Clamp(hinauf.StelleBei(g, felder[i]), i == 0 ? 1 : neu[i - 1] + 1, Math.Max(1, n - neu.Length + i)); return neu;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
     private void LadeExpedition(JsonObject stand, Zufall wuerfel)
@@ -299,7 +306,7 @@ public sealed partial class Spielkern
         VergissExpedition(); Lernbuch = stand["expeditionslernen"] is JsonObject lb ? Karriere.Fern.Expeditionslernen.Laden(lb, new(Karriereregeln.Daten["fern"])) : null; if (stand[ExpeditionImStand] is not JsonObject o) return;
         try
         {
-            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default); if (o["zelte"] is JsonArray zl) _expeditionskarte.Zeltfelder = zl.Select(n => n!.GetValue<int>()).ToArray();
+            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); var hinauf = _expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht); _expeditionskarte = Karte(hinauf, Lagerstellen(hinauf, o), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default); if (o["zelte"] is JsonArray zl) _expeditionskarte.Zeltfelder = zl.Select(n => n!.GetValue<int>()).ToArray();
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
             var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new(); if (o["neu_gepackt"] is JsonArray np) foreach (var n in np) unterwegs.Remove(n!.GetValue<int>());
             Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));

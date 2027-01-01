@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using MountainMaster.Kern;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Linien;
@@ -53,5 +54,19 @@ public static class WanderwegTests
                     var m = p.Beurteile(Kern.Linien.Linie.Aus(r), karte, kopf); Ist.Gleich(Zutrauen.Schafft, m.Zutrauen, $"{route}, {zug}, {stufe}, schwerste Stelle {m.Schwerste:0.0}"); Ist.Wahr(m.Schwerste < 3, $"{route}: nirgends Klettern ({m.Schwerste:0.0})");
                 }
         }
+    }
+
+    /// <summary>Ein Spielstand von unterwegs, und seitdem läuft die Route auf der Karte ein Stück anders: Sie stehen nach dem Laden am selben Ort und kommen an. So war es bei jeder Route, die FIX-13 E verlegt hat.</summary>
+    [Pruefung]
+    public static void Ein_alter_Spielstand_laedt_auch_wenn_die_Route_jetzt_anders_laeuft()
+    {
+        using var k = MountainMaster.Tests.AndereTeams.TeamHilfe.Kern(1975, 5); var tag = MountainMaster.Tests.AndereTeams.TeamHilfe.GuterTag(k, new DateOnly(1975, 7, 1)); MountainMaster.Tests.AndereTeams.TeamHilfe.Spieler(k, MountainMaster.Tests.AndereTeams.TeamHilfe.Mittellegi, tag, 4, 7, Kern.Entscheiden.Spielweise.Ueberspringen, MountainMaster.Tests.AndereTeams.TeamHilfe.Neutral);
+        var t = k.Bergtour!; while (t.Gruppen[0].Stelle < 3 && t.Schritt()) { } var g = t.Gruppen[0]; Ist.Wahr(g.Stelle >= 3, "sie sind unterwegs"); int feld = g.Feld; var wann = g.Jetzt;
+        var alt = JsonNode.Parse(JsonSerializer.Serialize(k.Speicherstand()))!.AsObject(); var x = alt.First(p => p.Value is JsonObject q && q.ContainsKey("bergtour")).Value!["bergtour"]!["gruppen"]![0]!.AsObject();
+        // Früher hatte die Linie am Anfang fünf Stellen mehr
+        x["stelle"] = x["stelle"]!.GetValue<int>() + 5; for (int w = 0; w < 3; w++) { x["schlafplatz"]![w] = "-----" + x["schlafplatz"]![w]!.GetValue<string>(); var h = x["plan"]![w]!["h"]!.AsArray(); for (int i = 0; i < 5; i++) { h.Insert(0, 99.0); x["plan"]![w]!["e"]!.AsArray().Insert(0, x["plan"]![w]!["e"]![0]!.DeepClone()); } }
+        using var neu = MountainMaster.Tests.AndereTeams.TeamHilfe.Kern(1975, 6); neu.Uebernehme(JsonSerializer.Deserialize<Spielstand>(alt.ToJsonString())!); var m = neu.Bergtour!.Gruppen[0];
+        Ist.Gleich(feld, m.Feld, "sie stehen, wo sie waren"); Ist.Gleich(wann, m.Jetzt, "zur selben Zeit"); neu.Bergtour.Spielweise = Kern.Entscheiden.Spielweise.Ueberspringen; neu.Bergtour.Laufe();
+        Ist.Wahr(neu.Bergtour.Gruppen.All(y => y.Stand != Kern.Entscheiden.Gruppenstand.Unterwegs), "die Tour geht zu Ende");
     }
 }
