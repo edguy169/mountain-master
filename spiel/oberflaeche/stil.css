@@ -185,7 +185,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .packlager { flex: 0 1 auto; min-height: 0; max-height: 55%; overflow-y: auto; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
 .packlager h3 { font-size: 19px; font-weight: 600; color: var(--sand); } .packlager .zeile2 { display: flex; justify-content: space-between; gap: 14px; } .packlager strong { font-weight: 600; } .packlager span { text-align: right; color: var(--hell); }
 .pack { gap: 8px; padding: 18px; }
-.pack .oben { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
+.pack .oben { display: flex; align-items: center; gap: 9px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
 .pack h2 { font-size: 24px; font-weight: 600; line-height: 1.1; }
 .pack .gewicht { margin-left: auto; font-size: 22px; font-weight: 600; white-space: nowrap; }
 .pack .gewicht.viel { color: var(--achtung); margin-left: 0; }
