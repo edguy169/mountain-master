@@ -89,7 +89,18 @@ GeldKredit.cs|Kreditrahmen|j <= 5|grenze6
 GeldKredit.cs|TrautSichKredit|GeldGrenze|grenze8
 GeldKredit.cs|ZahleRaten|g.RatenOffen > 0 && g.Stand > 0|grenze6
 GeldKredit.cs|KannKaufen|Konto(wer) >= Preis|grenze7
-GeldKredit.cs|RettungenZuletzt|t > ab|grenze6'''
+GeldKredit.cs|RettungenZuletzt|t > ab|grenze6
+GeldUrlaub.cs|Verspaetet|KrankBezahltBis > t|grenze9
+GeldUrlaub.cs|Verspaetet|y.Tag <= K.Heute.AddMonths|grenze9
+GeldUrlaub.cs|Verspaetet|alle >= r.GetProperty|grenze9
+GeldUrlaub.cs|KommtZurueck|letzter < x.Plan|grenze9
+GeldUrlaub.cs|FreiFuer|bis < f.Abreise|grenze9
+GeldUrlaub.cs|MeldeAn|y.Bis < K.Heute.AddDays(-40)|grenze9
+GeldUrlaub.cs|MeldeAn|j < K.Heute.Year|grenze9
+GeldUrlaub.cs|LiegtKrank|KrankBezahltBis > K.Heute|grenze9
+GeldUrlaub.cs|LiegtKrank|bis <= von|grenze9
+GeldAusruestung.cs|Kaufe|Konto(wer) + altes < a.Zusammen|grenze9
+GeldAusruestung.cs|ZuAlt|HaeltJahre|grenze9'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

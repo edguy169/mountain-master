@@ -1,0 +1,33 @@
+info	Verwarnung ab 3, Kündigung ab 10, in 12 Monaten
+info	Berufe: MOUNTAIN_GUIDE 63, FACTORY_INDUSTRIAL 15, STATE_CLIMBER 32, PROFESSIONAL_CLIMBER 11, SKI_WORK 6, TEACHER 17, OFFICE_ADMIN 23, DOCTOR 8, TRADESPERSON 16, LAWYER 6, PART_TIME_5 2, ENGINEER 10, CONSTRUCTION 12, WEALTHY 13, GENERAL_WORKER 8, PART_TIME_11 3, PART_TIME_16 2, FORESTRY 1, CAMERA 2, STUDENT 1
+info	Person 16, FACTORY_INDUSTRIAL
+stimmt	GeldUrlaub 274/281/284 Fehltage	mit diesem 2 Tage	soll Spruch	ist Spruch
+stimmt	GeldUrlaub 274/281/284 Fehltage	mit diesem 3 Tage	soll Verwarnung	ist Verwarnung
+stimmt	GeldUrlaub 274/281/284 Fehltage	mit diesem 9 Tage	soll Verwarnung	ist Verwarnung
+stimmt	GeldUrlaub 274/281/284 Fehltage	mit diesem 10 Tage	soll Kuendigung	ist Kuendigung
+stimmt	GeldUrlaub 274/281/284 Fehltage	alte Tage genau 12 Monate her zählen nicht	soll Spruch	ist Spruch
+stimmt	GeldUrlaub 274/281/284 Fehltage	alte Tage einen Tag jünger zählen	soll Kuendigung	ist Kuendigung
+stimmt	GeldUrlaub 274/281/284 Fehltage	entschuldigt	soll NurDerLohn	ist NurDerLohn
+stimmt	GeldUrlaub 274/281/284 Fehltage	verletzt bis über den Tag hinaus	soll nichts	ist nichts
+stimmt	GeldUrlaub 274/281/284 Fehltage	verletzt nur bis zu dem Tag	soll Spruch	ist Spruch
+stimmt	GeldUrlaub 253 früher zurück	Urlaub geplant bis gestern-1	soll False	ist False
+stimmt	GeldUrlaub 253 früher zurück	Urlaub geplant bis gestern+0	soll False	ist False
+stimmt	GeldUrlaub 253 früher zurück	Urlaub geplant bis gestern+1	soll True	ist True
+stimmt	GeldUrlaub 253 früher zurück	Rest bleibt: neuer Urlaub endet gestern	soll 11/30/1964	ist 11/30/1964
+stimmt	GeldUrlaub 228 frei bis zum Tag vor der Rückkehr	Rückkehr 0 Tage nach Abreise, frei von Tag 0 bis Tag	soll 0	ist 0
+stimmt	GeldUrlaub 228 frei bis zum Tag vor der Rückkehr	Rückkehr 1 Tage nach Abreise, frei von Tag 0 bis Tag	soll 0	ist 0
+stimmt	GeldUrlaub 228 frei bis zum Tag vor der Rückkehr	Rückkehr 2 Tage nach Abreise, frei von Tag 0 bis Tag	soll 1	ist 1
+stimmt	GeldUrlaub 228 frei bis zum Tag vor der Rückkehr	Rückkehr 5 Tage nach Abreise, frei von Tag 0 bis Tag	soll 4	ist 4
+stimmt	GeldUrlaub 167 alter Urlaub fällt weg	endete vor 41 Tagen	soll False	ist False
+stimmt	GeldUrlaub 167 alter Urlaub fällt weg	endete vor 40 Tagen	soll True	ist True
+stimmt	GeldUrlaub 167 alter Urlaub fällt weg	endete vor 39 Tagen	soll True	ist True
+stimmt	GeldUrlaub 168 alte Jahre fallen weg	letztes Jahr / dieses / nächstes noch da	soll False True True	ist False True True
+stimmt	GeldUrlaub 292 verletzt zuhause	schon bis Tag 10, jetzt bis Tag 9	soll 12/11/1964	ist 12/11/1964
+stimmt	GeldUrlaub 292 verletzt zuhause	schon bis Tag 10, jetzt bis Tag 10	soll 12/11/1964	ist 12/11/1964
+stimmt	GeldUrlaub 292 verletzt zuhause	schon bis Tag 10, jetzt bis Tag 11	soll 12/12/1964	ist 12/12/1964
+stimmt	GeldAusruestung 87 Kaufen	1 unter 90	soll False	ist False
+stimmt	GeldAusruestung 87 Kaufen	genau genug	soll True 0	ist True 0
+stimmt	GeldAusruestung 28 zu alt	6 Jahre, hält 7	soll False	ist False
+stimmt	GeldAusruestung 28 zu alt	7 Jahre, hält 7	soll True	ist True
+stimmt	GeldAusruestung 28 zu alt	8 Jahre, hält 7	soll True	ist True
+info	stimmt 29, Abweichung 0

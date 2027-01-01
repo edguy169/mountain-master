@@ -1073,14 +1073,14 @@ kein Tor	Rest	Geld/Fahrtkasse.cs	80	Lies	Speichern und Laden	if (o["gezahlt"] is
 kein Tor	Rest	Geld/Fahrtkasse.cs	81	Lies	Speichern und Laden	if (o["vertraege"] is JsonArray v) for (int i = 0; i < v.Count; i += 2) k.AusVertrag[Z(v, i)] = Z(v, i + 1);
 kein Tor	Geld	Geld/Fahrtkasse.cs	82	Lies	Speichern und Laden	if (o["topf"] is JsonArray t) for (int i = 0; i < t.Count; i += 4) k.Topf.Add(new Zuschuss { Geber = t[i]!.GetValue<string>(), Betrag = Z(t, i + 1), Rest = Z(t, i + 2), Wer = Z(t, i + 3) });
 Verdacht	Leute	Geld/Geberstand.cs	23	Lies	nur gelesen, Grenze nicht nachgerechnet	return new Vertrag { Nr = Z(0), Wer = Z(1), Geber = n[2]!.GetValue<string>(), Fixum = Z(3), Beitrag = Z(4), Rest = Z(5), Ohne = Z(6), Von = DateOnly.FromDayNumber(Z(7)), Bis = Z(8) == 0 ? null : DateOnly.FromDayNumber(Z(8)), Passte = (Z(9) & 1) != 0, Angebot = (Z(9) & 2) != 0, Verletzt = (Z(9) & 4) != 0, Tage = n[10]!.GetValue<double>(), Vorgriff = n.AsArray().Count > 11 ? Z(11) : 0 };
-Verdacht	Frist	Geld/GeldAusruestung.cs	28	ZuAlt	nur gelesen, Grenze nicht nachgerechnet	private bool ZuAlt(Stueck s) => s.Gebraucht || K.Heute.Year - s.Gekauft >= R.Ausruestung.Teil(TeilVon(s)).HaeltJahre;
+stimmt	Frist	Geld/GeldAusruestung.cs	28	ZuAlt	Probe grenze9	private bool ZuAlt(Stueck s) => s.Gebraucht || K.Heute.Year - s.Gekauft >= R.Ausruestung.Teil(TeilVon(s)).HaeltJahre;
 kein Tor	Rest	Geld/GeldAusruestung.cs	29	TeilVon	leer, Nummer in der Liste oder Größtes suchen	private string TeilVon(Stueck s) => s.Teil.Length > 0 ? s.Teil : s.Teil = R.TeilVon(s.Modell);
 Verdacht	Rest	Geld/GeldAusruestung.cs	38	Bestes	nur gelesen, Grenze nicht nachgerechnet	if (TeilVon(s) == teil && s.Zustand != Geraetezustand.Kaputt && (b is null || R.Ausruestung.Modell(s.Modell).KaufbarAb is var x && R.Ausruestung.Modell(b.Modell).KaufbarAb is var y && (x > y || x == y && Zustand(s) < Zustand(b)))) b = s;
 Verdacht	Rest	Geld/GeldAusruestung.cs	56	Verkaufswert	nur gelesen, Grenze nicht nachgerechnet	var teile = R.Braucht(eis >= 3 ? 4000 : 2000, Math.Min(6, fels), Math.Min(5, eis), 600, false, 10, jahr).ToList();
 Verdacht	Rest	Geld/GeldAusruestung.cs	57	Verkaufswert	nur gelesen, Grenze nicht nachgerechnet	if (fels >= 6 && (k.Schwerpunkt == Schwerpunkt.FelsBigWall || R.Hat(k, "Mag Bigwall"))) teile.AddRange(new[] { Teil.Trittleitern, Teil.Steigklemmen, Teil.Nachzug, Packliste.Schlafplatz });
 Verdacht	Rest	Geld/GeldAusruestung.cs	58	Verkaufswert	nur gelesen, Grenze nicht nachgerechnet	if (eis >= 4) { teile.Add(Packliste.Biwaksack); teile.Add(Packliste.Schlafsack); }
 Verdacht	Tor	Geld/GeldAusruestung.cs	84	Kaufe	nur gelesen, Grenze nicht nachgerechnet	bool bestellt = a.Tage > 0;
-Verdacht	Geld	Geld/GeldAusruestung.cs	87	Kaufe	nur gelesen, Grenze nicht nachgerechnet	if (Konto(wer) + altes < a.Zusammen) return false;
+stimmt	Geld	Geld/GeldAusruestung.cs	87	Kaufe	Probe grenze9	if (Konto(wer) + altes < a.Zusammen) return false;
 Verdacht	Tor	Geld/GeldAusruestung.cs	88	Kaufe	nur gelesen, Grenze nicht nachgerechnet	if (altes > 0) Verkaufe(wer, a.Teil);
 kein Tor	Rest	Geld/GeldAusruestung.cs	122	Angebot	leer, Nummer in der Liste oder Größtes suchen	if (billigstes is null || a.Zusammen < billigstes.Zusammen) billigstes = a;
 Verdacht	Frist	Geld/GeldAusruestung.cs	124	Angebot	nur gelesen, Grenze nicht nachgerechnet	if (neu is null) { neu = R.Bestellbar(K.Heute.Year, false).FirstOrDefault(a => a.Teil == teil); if (neu is not null && (billigstes is null || neu.Zusammen < billigstes.Zusammen)) billigstes = neu; }
@@ -1387,8 +1387,8 @@ Verdacht	Frist	Geld/GeldUrlaub.cs	144	VerlustIn	nur gelesen, Grenze nicht nachge
 Verdacht	Rest	Geld/GeldUrlaub.cs	148	VerlustIn	nur gelesen, Grenze nicht nachgerechnet	if (bezahlt > 0) { bezahlt--; continue; }
 Verdacht	Rest	Geld/GeldUrlaub.cs	149	VerlustIn	nur gelesen, Grenze nicht nachgerechnet	if (t >= von) summe += satz;
 stimmt	Tor	Geld/GeldUrlaub.cs	159	NimmFrei	Probe grenze	if (bis < von) return false;
-Verdacht	Frist	Geld/GeldUrlaub.cs	167	MeldeAn	nur gelesen, Grenze nicht nachgerechnet	g.Frei.RemoveAll(y => y.Bis < K.Heute.AddDays(-40));      // der letzte Monat zählt noch für den Lohn des Spielers
-Verdacht	Frist	Geld/GeldUrlaub.cs	168	MeldeAn	nur gelesen, Grenze nicht nachgerechnet	foreach (int j in g.UrlaubWeg.Keys.Where(j => j < K.Heute.Year).ToList()) g.UrlaubWeg.Remove(j);
+stimmt	Frist	Geld/GeldUrlaub.cs	167	MeldeAn	Probe grenze9	g.Frei.RemoveAll(y => y.Bis < K.Heute.AddDays(-40));      // der letzte Monat zählt noch für den Lohn des Spielers
+stimmt	Frist	Geld/GeldUrlaub.cs	168	MeldeAn	Probe grenze9	foreach (int j in g.UrlaubWeg.Keys.Where(j => j < K.Heute.Year).ToList()) g.UrlaubWeg.Remove(j);
 Verdacht	Rest	Geld/GeldUrlaub.cs	173	MeldeAn	nur gelesen, Grenze nicht nachgerechnet	if (x.Verschoben > 0 && g.Lernt.Length > 0)
 Verdacht	Rest	Geld/GeldUrlaub.cs	195	GibZurueck	nur gelesen, Grenze nicht nachgerechnet	foreach (var y in g.Frei.Where(y => y.Von <= x.Bis && x.Von <= y.Bis).ToArray()) { g.Frei.Remove(y); NurZurueck(wer, g, y); var neu = MeldeAn(wer, g, y.Von, y.Plan, y.Fahrt, y.Bezahlt); (neu.Entschuldigt, neu.KrankAb, neu.KrankBis) = (y.Entschuldigt, y.KrankAb, y.KrankBis); }
 Verdacht	Rest	Geld/GeldUrlaub.cs	201	NurZurueck	nur gelesen, Grenze nicht nachgerechnet	foreach (var (j, t) in x.Urlaub) if (g.UrlaubWeg.ContainsKey(j) && (g.UrlaubWeg[j] -= t) <= 0) g.UrlaubWeg.Remove(j);
@@ -1397,15 +1397,15 @@ Verdacht	Frist	Geld/GeldUrlaub.cs	214	HoleKrankNach	nur gelesen, Grenze nicht na
 Verdacht	Rest	Geld/GeldUrlaub.cs	217	HoleKrankNach	nur gelesen, Grenze nicht nachgerechnet	if (g.Frei.FirstOrDefault(y => y.Von <= t && t <= y.Bis) is { } y0) MerkeKrank(y0, t); else tage++;
 Verdacht	Rest	Geld/GeldUrlaub.cs	219	HoleKrankNach	nur gelesen, Grenze nicht nachgerechnet	if (tage > 0) Buche(wer, -(int)Math.Round(tage * Lohnsatz(wer, b, g, Land(wer))), nameof(Einnahme.Lohn));
 Verdacht	Frist	Geld/GeldUrlaub.cs	221	MerkeKrank	nur gelesen, Grenze nicht nachgerechnet	private static void MerkeKrank(Freizeit x, DateOnly t) { if (x.KrankAb is null || t < x.KrankAb) x.KrankAb = t; if (x.KrankBis is null || t >= x.KrankBis) x.KrankBis = t.AddDays(1); }
-Verdacht	Frist	Geld/GeldUrlaub.cs	228	FreiFuer	nur gelesen, Grenze nicht nachgerechnet	if (bis < f.Abreise) bis = f.Abreise;
+stimmt	Frist	Geld/GeldUrlaub.cs	228	FreiFuer	Probe grenze9	if (bis < f.Abreise) bis = f.Abreise;
 Verdacht	Frist	Geld/GeldUrlaub.cs	250	KommtZurueck	nur gelesen, Grenze nicht nachgerechnet	bool entschuldigt = x.Entschuldigt || K.Leute.KrankBis(wer) > K.Heute;
-Verdacht	Rest	Geld/GeldUrlaub.cs	252	KommtZurueck	nur gelesen, Grenze nicht nachgerechnet	if (letzter < x.Plan && letzter >= x.Von)
+stimmt	Rest	Geld/GeldUrlaub.cs	252	KommtZurueck	Probe grenze9	if (letzter < x.Plan && letzter >= x.Von)
 Verdacht	Rest	Geld/GeldUrlaub.cs	263	KommtZurueck	nur gelesen, Grenze nicht nachgerechnet	if (letzter > x.Bis) Verspaetet(wer, g, x, letzter, entschuldigt);
-Verdacht	Frist	Geld/GeldUrlaub.cs	274	Verspaetet	nur gelesen, Grenze nicht nachgerechnet	for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) tage++;
-Verdacht	Frist	Geld/GeldUrlaub.cs	281	Verspaetet	nur gelesen, Grenze nicht nachgerechnet	g.Fehlt.RemoveAll(y => y.Tag <= K.Heute.AddMonths(-r.GetProperty("in_monaten").GetInt32()));
-Verdacht	Rest	Geld/GeldUrlaub.cs	284	Verspaetet	nur gelesen, Grenze nicht nachgerechnet	var folge = alle >= r.GetProperty("kuendigung_ab").GetInt32() ? Fehlfolge.Kuendigung : alle >= r.GetProperty("verwarnung_ab").GetInt32() ? Fehlfolge.Verwarnung : Fehlfolge.Spruch;
-Verdacht	Frist	Geld/GeldUrlaub.cs	292	LiegtKrank	nur gelesen, Grenze nicht nachgerechnet	var von = g.KrankBezahltBis > K.Heute ? g.KrankBezahltBis.Value : K.Heute;
-Verdacht	Rest	Geld/GeldUrlaub.cs	293	LiegtKrank	nur gelesen, Grenze nicht nachgerechnet	if (bis <= von) return;
+stimmt	Frist	Geld/GeldUrlaub.cs	274	Verspaetet	Probe grenze9	for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) tage++;
+stimmt	Frist	Geld/GeldUrlaub.cs	281	Verspaetet	Probe grenze9	g.Fehlt.RemoveAll(y => y.Tag <= K.Heute.AddMonths(-r.GetProperty("in_monaten").GetInt32()));
+stimmt	Rest	Geld/GeldUrlaub.cs	284	Verspaetet	Probe grenze9	var folge = alle >= r.GetProperty("kuendigung_ab").GetInt32() ? Fehlfolge.Kuendigung : alle >= r.GetProperty("verwarnung_ab").GetInt32() ? Fehlfolge.Verwarnung : Fehlfolge.Spruch;
+stimmt	Frist	Geld/GeldUrlaub.cs	292	LiegtKrank	Probe grenze9	var von = g.KrankBezahltBis > K.Heute ? g.KrankBezahltBis.Value : K.Heute;
+stimmt	Rest	Geld/GeldUrlaub.cs	293	LiegtKrank	Probe grenze9	if (bis <= von) return;
 Verdacht	Rest	Geld/GeldUrlaub.cs	302	LiegtKrank	nur gelesen, Grenze nicht nachgerechnet	if (g.Frei.FirstOrDefault(x => x.Von <= t && t <= x.Bis) is { } frei) MerkeKrank(frei, t); else tage++;
 Verdacht	Rest	Geld/Geldregeln.cs	112	Kletterpunkte	nur gelesen, Grenze nicht nachgerechnet	return k.Talent >= Talentstufe.Elite ? Math.Max(0, n) : n;
 Verdacht	Rest	Geld/Geldregeln.cs	120	Land	nur gelesen, Grenze nicht nachgerechnet	if (jahr <= _ddrBis && _ddr.Contains(ort)) return "DDR";
