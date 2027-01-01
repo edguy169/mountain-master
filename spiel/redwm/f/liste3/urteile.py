@@ -230,6 +230,8 @@ Familie.cs|grenze38|83
 Tricks.cs|grenze38|217
 ZeitthemaReisen.cs|grenze38|85 102 105
 ZeitthemaGefahr.cs|grenze38|24 62
+RuhmWertung.cs|grenze39|106 108 111 114 118
+LeuteKinder.cs|grenze39|90 107 112 114 125
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
