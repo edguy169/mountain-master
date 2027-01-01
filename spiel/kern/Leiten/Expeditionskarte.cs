@@ -191,6 +191,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public int Fernglas(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); return wer.Karte is not { } k ? 0 : _welt.Lernen.Fernglas(k, wer.Blick, f, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); }
 
     private readonly HashSet<(int, int)> _gegangen = new();
+    /// <summary>Wer welche Etappe schon gegangen ist, für den Spielstand. Sonst lernte er nach dem Laden noch einmal dasselbe.</summary>
+    internal int[] SchonGegangen { get => _gegangen.OrderBy(x => x).SelectMany(x => new[] { x.Item1, x.Item2 }).ToArray(); set { _gegangen.Clear(); for (int i = 0; i + 1 < value.Length; i += 2) _gegangen.Add((value[i], value[i + 1])); } }
     public void Gegangen(Mitglied wer, int von, int bis, DateOnly tag)
     {
         int a = Math.Min(von, bis), b = Math.Max(von, bis); if (wer.Karte is not { } k || a < 0 || b >= Lager.Length || a == b) return; var felder = Hinauf.Stellen.Skip(Lager[a]).Take(Lager[b] - Lager[a]).SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(); k.Geklettert(felder);

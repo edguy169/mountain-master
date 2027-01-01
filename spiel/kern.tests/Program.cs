@@ -43,6 +43,7 @@ try
         case "enden-alle": MountainMaster.Tests.Bewegung.Abstiegszeiger.Enden(Console.Out); return 0;
         case "neue-linien": MountainMaster.Tests.Bewegung.Linienprobe.Lauf(int.Parse(Option("--berge") ?? "30"), int.Parse(Option("--je") ?? "11"), Console.Out); return 0;
         case "ohne-ort": MountainMaster.Tests.Bewegung.Abstiegszeiger.OhneOrt(Console.Out); return 0;
+        case "abstiege-blatt": foreach (string bk in (Option("--nur") ?? "massiv_06_eiger_moench_jungfrau").Split(',')) MountainMaster.Tests.Bewegung.Abstiegsprobe.Blatt(bk, int.Parse(Option("--jahr") ?? "2020"), Console.Out); return 0;   // Karte gegen Etappenblatt
         case "abstiege": MountainMaster.Tests.Bewegung.Abstiegsprobe.Lauf(Option("--nur") ?? "", int.Parse(Option("--jahr") ?? "2020"), Console.Out); return 0;   // der Weg hinunter für jede Route, FIX-13
         case "stufen": MountainMaster.Tests.Entscheiden.Umkehrtouren.Stufen(Console.Out, Option("--nur") ?? ""); return 0;   // P334, Auftrag S4.1
         case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3

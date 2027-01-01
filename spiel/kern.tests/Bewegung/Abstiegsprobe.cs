@@ -23,6 +23,18 @@ public static class Abstiegsprobe
         return new(g.Ordner, name, wert, Stunden(auf), Stunden(ab, true), Hinauf(g, ab), Stunden(auf.Hinunter(), true), Hinauf(g, auf.Hinunter()), seil, ab.Route is { } r ? r.Id == auf.Route?.Id ? "eigen" : "bekannt" : ab.Stellen[0].Linie == "abstieg" ? "gemischt" : "eigen", ende == start ? "Start" : Abstiegssuche.Talorte(g).Contains(ende) ? "Tal" : "sonst");
     }
 
+    /// <summary>Ist der Weg hinunter auf dem Etappenblatt derselbe wie auf der Karte? Sonst gingen ferne Touren anders aus.</summary>
+    public static (int Alle, int Anders) Blatt(string karte, int jahr, TextWriter aus)
+    {
+        using var haupt = KletterHilfe.Neu(1); if (!haupt.Betrete(karte).Ok) throw new PruefungFaelltAus(karte + " liegt nicht daneben"); haupt.BaueWelt(jahr, 1); var b = Kern.Karriere.Fern.Blattregal.Von(haupt).Hole(karte); using var k = Karriere.Fern.Vergleich.FuerBlatt(haupt, b, jahr, 1); int n = 0, anders = 0;
+        foreach (var r in k.Gelaende!.Routen.Where(r => r.Felder.Length > 1 && k.Welt!.Jahr.Kennt(r.Nr)))
+        {
+            if (haupt.Gelaende!.Route(r.Id) is not { } nah) continue; (Weg Auf, Weg Ab) W(Spielkern q, Kern.Route x) => ((Weg, Weg))Karriere.Fix11.Innen.Rufe(q, "Wege", Kern.Linien.Linie.Aus(x), true)!; Weg da, dort; try { da = W(haupt, nah).Ab; dort = W(k, r).Ab; } catch (Exception e) { aus.WriteLine($"FEHLER {r.Id} {e.Message}"); anders++; n++; continue; } n++;
+            var (g, h) = (haupt.Gelaende!, k.Gelaende!); double um = Math.Abs(Stunden(da, true) - Stunden(dort, true)), ende = Math.Abs(g.Z[da.Stellen[^1].FeldBis] - h.Z[dort.Stellen[^1].FeldBis]); if (um > .1 || ende > 5) { anders++; aus.WriteLine($"ANDERS {r.Id}: Karte {Stunden(da, true):0.0} h bis {g.Z[da.Stellen[^1].FeldBis]:0} m, Blatt {Stunden(dort, true):0.0} h bis {h.Z[dort.Stellen[^1].FeldBis]:0} m"); }
+        }
+        aus.WriteLine($"{karte}: {anders} von {n} anders"); return (n, anders);
+    }
+
     public static void Lauf(string nur, int jahr, TextWriter aus)
     {
         var w = Ort.Wurzel(); var alle = Karten.Ordner(w).SelectMany(Directory.GetDirectories).Select(x => Path.GetFileName(x)!).Where(x => x.StartsWith("massiv_") && !x.StartsWith("massiv_probe")).Distinct().Order(StringComparer.Ordinal).Where(x => nur.Length == 0 || nur.Split(',').Any(x.Contains)).ToArray(); int n = 0, schlecht = 0; var uhr = System.Diagnostics.Stopwatch.StartNew();
