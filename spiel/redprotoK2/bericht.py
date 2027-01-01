@@ -11,7 +11,7 @@ kopf=open(h+'/kopf.md').read()
 out=[kopf.rstrip(),'',f'**Stand:** {gepr} von {len(S)} Zeilen geprüft, {offen} offen. Davon sind {nichtbar} nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: {n["A"]} schwer (A), {n["B"]} mittel (B), {n["C"]} klein (C).','',
  '## Funde','','| Nr | Schwere | Regel | Was fehlt | Was der Spieler merkt | Nachweis | Vorschlag |','| --- | --- | --- | --- | --- | --- | --- |']
 out+=['| '+' | '.join(f)+' |' for f in s]
-out+=['','## Alle Zeilen','','Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt noch offen.','','| Nr | Rechnet | Spieler | Fund | Nachweis |','| --- | --- | --- | --- | --- |']
+out+=['','## Alle Zeilen','','Rechnet und Spieler: ja, halb, nein, Strich heißt nicht prüfbar, leer heißt noch offen.','','| Nr | Rechnet | Spieler | Fund | Nachweis |','| --- | --- | --- | --- | --- |']
 out+=['| '+' | '.join((z+['','','',''])[:5])+' |' for z in S]
 open(h+'/../BERICHT_REDPROTO_K2.md','w').write('\n'.join(out)+'\n')
 print(gepr,offen,n)
