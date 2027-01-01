@@ -324,11 +324,12 @@ async def kindheit(L,r,region=0,o={},**kw):
         elif x in('team','start'):break
         else:await L.sieh('unbekannt','unbekannt');break
 
-async def rettung(L,r,not_='voraus',team=5,gegend='Eiger',route=None,jahr=1966,monat='July',stil=0,vorher=4,o={},**kw):
+async def rettung(L,r,not_='voraus',team=5,gegend='Eiger',route=None,jahr=1966,monat='July',stil=0,vorher=4,o={},pfeile=(),**kw):
     await L.sieh('Start');await L.klick(merk='neue_tour')
     await gebiet(L,gegend);await nimm(L,'jahr',str(jahr));await nimm(L,'monat',monat)
     if route:await nimm(L,'route',route)
     for _ in range(stil):await L.klick(merk='stil1')
+    for m in pfeile:await L.klick(merk=m)
     await L.klick(css=F)
     for _ in range(12):
         if await L.g.locator(M('weg1')).count():await L.klick(merk='weg1')
@@ -377,7 +378,7 @@ LAEUFE={
  'ret_alle_tot':(rettung,dict(not_='alle_tot',team=1,jahr=1985),43,'de',False),
  'ret_ich_tot':(rettung,dict(not_='ich_tot',team=4),44,'en',True),
  'ret_versch':(rettung,dict(not_='verschuettet',team=4,jahr=1985),45,'de',True),
- 'ret_fest':(rettung,dict(not_='fest',team=1,jahr=2010,gegend='El Capitan',monat='June',stil=2),46,'en',False),
+ 'ret_fest':(rettung,dict(not_='fest',team=1,jahr=2010,gegend='El Capitan',monat='June',route='Freerider',pfeile=('solo1','freisolo1')),46,'en',False),
  'ret_suche':(rettung,dict(not_='fehlt',team=6,gegend='Everest',jahr=1963,monat='April',stil=5,vorher=0),47,'en',False),
  'ret_partner':(rettung,dict(not_='partner',team=2),48,'de',False),
 }

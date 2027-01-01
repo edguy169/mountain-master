@@ -4,14 +4,12 @@
 
 ## Das Wichtigste in einfachen Worten
 
-1. Nach einem Unglück fehlen in zwei Zeilen von „Was danach geschah“ die Namen. Da steht nur „ging mit anderen los, um dich zu suchen.“
-2. Bei mehreren Zielen sieht man im Bericht nur das erste. Dass man schieben kann, sieht man nicht. Der eigene Tod beim letzten Ziel steht so außer Sicht, und das Bild daneben zeigt einen anderen Berg.
-3. Der Todestag kann einen Tag zu früh im Bericht stehen.
-4. In der Not liest man „Nur du bist da“ und gleich dahinter, dass andere bei dir sind.
-5. Lehnen viele Leute ab, steht alles als riesige Überschrift in einem Fenster.
-6. Zwei Leute mit gleichem Vornamen kann man nicht unterscheiden.
-7. Kästen und Listen sind oft abgeschnitten, ohne Zeichen, dass es weitergeht.
-8. Das deutsche Spiel ist halb englisch. Das ist so geplant, sieht aber wie ein Fehler aus.
+1. Ein gestorbener Partner bleibt in der Mannschaft. Er bekommt einen Rucksack und steht auf der nächsten Tour in der Seilschaft.
+2. Nach einer Rettung oder Suche stimmt das Erzählte oft nicht. Namen fehlen, die Reihenfolge ist falsch, man liest „nur du“ und gleich dahinter, dass andere da sind.
+3. Der Bericht verschweigt Dinge. Bei mehreren Zielen sieht man nur das erste. Bei Toten steht „keine Verletzungen“. Der Todestag kann einen Tag zu früh stehen.
+4. Man wird nicht gewarnt. Ein Partner mit Beinbruch geht wieder mit, eine Tour startet, obwohl niemand vorsteigen kann.
+5. Kästen und Listen sind oft abgeschnitten, ohne Zeichen, dass es weitergeht.
+6. Das deutsche Spiel ist halb englisch. Das ist so geplant, sieht aber wie ein Fehler aus.
 
 Gespielt wurde unter Linux mit dem echten Spielkern und der echten Oberfläche, alles über die Knöpfe. Am Spiel wurde nichts geändert. Bauen ging mit 0 Warnungen und 0 Fehlern.
 
@@ -124,17 +122,67 @@ Neuling, Aufgabe 3. Der Knopf sieht benutzbar aus. Solange man selbst keinen Pun
 
 ![](redproto9/bilder/F18_undo.jpg)
 
-### 19. Namen im Team werden zu „Krzys...“ (C)
+### 19. Namen im Team werden gekürzt oder verschwinden (B)
 Steht ein langer Zustand daneben, wird der Name gekürzt, manchmal bis auf zwei Buchstaben.
 
+Auch ein einzelner Mensch mit viel Platz daneben wird zu „Al...“, oder der Name fehlt ganz (Startzahl 25, abt_5). Deshalb Schwere B.
+
 ![](redproto9/bilder/F19_name_gekuerzt.jpg)
+![](redproto9/bilder/F19_b_name_weg.jpg)
 
 ### 20. „Damit fühle ich mich wohl.“ unter fast jeder Antwort (C)
 Auch unter „Rufen und Zeichen geben“ im Notfall. Bild siehe Fund 5.
 
+### 21. Toter Partner bleibt in der Mannschaft (A)
+Startzahl 48 (ret_partner). Der Partner bricht sich in der Wand ein Bein, man steigt allein ab. Danach zeigt die Expedition ihn als „tot“ am Ausgangspunkt. Beim Packen bekommt er Ausrüstung, und am 14. Juni steht er in der Seilschaft.
+Erwartet war, dass er nicht mehr mitgeplant wird. Das Bein wurde mit der Prüfhilfe gebrochen, alles danach lief normal.
+Ursache offen.
+Vorschlag: Tote aus Mannschaft, Packen und Seilschaft nehmen und in einem Satz sagen, was aus ihnen wurde.
+
+![](redproto9/bilder/F21_a_tot_im_team.jpg)
+![](redproto9/bilder/F21_b_tot_am_berg.jpg)
+
+### 22. Partner mit Beinbruch geht ohne Warnung mit (B)
+Startzahl 41 (ret_voraus_de). Im Team steht klein „Beinbruch“. Darüber steht „Alles ist gepackt. Los ginge es gegen 7 Uhr.“ Man geht los und hat sofort wieder den Notfall um ihn.
+Vorschlag: vor dem Losgehen fragen.
+
+![](redproto9/bilder/F22_beinbruch_losgehen.jpg)
+
+### 23. „Verletzungen keine“, obwohl der Tote verletzt war (B)
+Startzahl 25 (abt_5) und 5 (tour_eiger_de). Vorher stand beim Namen „Verletzung an Hand oder Finger“ oder „erfrorene Zehen“. Beim Abenteuer steht als Todesgrund sogar „Verletzungen“.
+Ursache für Abenteuer in `kern/Seiten/Spiel/SpielwerteAbenteuer.cs`, die Liste nimmt nur Lebende auf. Für Bergtouren nicht nachgesehen.
+
+![](redproto9/bilder/F23_keine_verletzungen.jpg)
+
+### 24. Tagebuch schreibt nach dem Tod weiter (B)
+Startzahl 47 (ret_suche). Gestorben am 1. April. Am 2. April steht „You draw it in the snow with a stick“, als täte man es selbst.
+
+![](redproto9/bilder/F24_tagebuch_nach_tod.jpg)
+
+### 25. „Opa ist zufrieden“, obwohl Opa nicht dabei ist (C)
+Kindheit, Startzahl 31 (kind_1_de). In der Seilschaft stehen nur das Kind, Hermann und Piero.
+
+![](redproto9/bilder/F25_opa.jpg)
+
+### 26. Grauer Knopf „Das ist mein Plan“ ohne Grund (C)
+Kindheit, Wochenplan. Nirgends steht, dass man erst einen Tag verteilen muss.
+
+![](redproto9/bilder/F26_plan_grau.jpg)
+
+### 27. Hinweiskasten verdeckt die Rucksäcke (C)
+Kindheit, erstes Packen.
+
+![](redproto9/bilder/F27_kasten_verdeckt.jpg)
+
+## Nur mit künstlichem Fall gesehen, nicht gewertet
+
+Lässt die Prüfhilfe alle auf einmal sterben, fragt das Spiel den Toten „Wie ist der Plan?“ und der Bericht nennt keinen Tod. Das kann an der Prüfhilfe liegen.
+
+In meinen Bildern sind die Gesichter einfarbige Flächen, weil ich das Zeichnen der Gesichter für die langen Läufe ausgeschaltet hatte. Das ist kein Fund.
+
 ## Noch offen
 
-Die acht Listen, Rettung und Suche mit erzwungenen Fällen, Umplanen, Laden mit Rückfrage, Ansehen ändert nichts, Doppelklick, andere Bildschirmgrößen, Kindheit und Abenteuer, Abgleich mit den alten Funden.
+Die acht Listen, Umplanen, Laden mit Rückfrage, Ansehen ändert nichts, Doppelklick, andere Bildschirmgrößen, Gesichter, Abgleich mit den alten Funden.
 
 ## Nur unter Windows zu sehen
 
