@@ -66,11 +66,11 @@ public sealed class Gruppenplan
     public bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken) => Traut(ideeVon, er, linie, wann, haken, new());
     /// <summary>Dasselbe für viele nacheinander. Die Stelle, an der der Letzte nicht mehr wollte, kommt beim Nächsten zuerst, und wem ein Stück zu gefährlich ist, für den ist der Rest egal.</summary>
     public Func<Mitglied, bool> Zutrauen(Mitglied ideeVon, Linie linie, DateTime wann, bool haken) { var gemerkt = new Zuerst(); return er => Traut(ideeVon, er, linie, wann, haken, gemerkt); }
-    private sealed class Zuerst { public Weg? Weg; public int Stelle = -1; public double Hoechstens = double.PositiveInfinity; }
+    private sealed class Zuerst { public bool? Unmoeglich; public Weg? Weg; public int Stelle = -1; public double Hoechstens = double.PositiveInfinity; }
     private bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken, Zuerst z)
     {
         bool Selbst(Mitglied m) => m.Spieler || m.Wesen.Hat(Wesen.Visionaer); var p = er.Jetzt(wann); var q = ideeVon.Jetzt(wann);
-        if (Glaube is { } gl && GiltAlsUnmoeglich?.Invoke(linie, DateOnly.FromDateTime(wann), haken) == true && !gl.MachtMit(Selbst(er), Selbst(ideeVon), p.Vertrauen(q))) return false;
+        if (Glaube is { } gl && (z.Unmoeglich ??= GiltAlsUnmoeglich?.Invoke(linie, DateOnly.FromDateTime(wann), haken) == true) && !gl.MachtMit(Selbst(er), Selbst(ideeVon), p.Vertrauen(q))) return false;
         z.Hoechstens = _l.E.Grenze(p, new Zielumstand(er.Ziel, Familie: er.Familie, NachScheitern: er.NachScheitern)) - _l.E.Abstand(p); return Sieht(new[] { ideeVon, er }, 1, linie, wann, haken, z) is { } m && _l.E.Gefahr(p, m) <= z.Hoechstens;          // wohlfühlen heißt mit Abstand zur Grenze, wie beim Passen der Stufe
     }
 
