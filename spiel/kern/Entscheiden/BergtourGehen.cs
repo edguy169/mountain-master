@@ -76,8 +76,7 @@ public sealed partial class Bergtour
         if (Rettung?.Vorbei is not null) Findet(g, st);
         if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
-        // Der Platz, an dem sie gerade losgingen, zählt nicht als erreicht (FIX-13, Fund 113)
-        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count && (g.Abwaerts || _g.Orte[st.Ort].Feld != Verlauf.Ausgangspunkt)) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
+        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { if (g.Abwaerts || _g.Orte[st.Ort].Feld != Verlauf.Ausgangspunkt) Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); /* der Platz, an dem sie gerade losgingen, zählt nicht als erreicht (FIX-13, Fund 113), überlegen können sie dort trotzdem */ UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
     }
 
     /// <summary>Nach jedem Abschnitt der Tour, also an jedem Platz, bekommen sie nebenbei mit, was man von dort sieht (P221). Auf fernen Touren gibt es keine Aussicht, das Blatt kennt nur die Route.</summary>

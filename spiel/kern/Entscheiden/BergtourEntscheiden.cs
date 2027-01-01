@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public bool ObenHinaus; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
+        public int?[]? Vorab; public HashSet<int>? ObenHinaus; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -318,7 +318,7 @@ public sealed partial class Bergtour
         int sp = leute.FindIndex(l => l.Spieler);
         if (sp >= 0 && (_wieder || Spielweise != Spielweise.Ueberspringen) && b.Wahlen.Count > 1)
         {
-            var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = b.Vorab?[i] is int schon ? new(schon, Wunschart.Gern, E.Gefahr(b.Personen[i], ms[i][schon], b.Personen)) : E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
+            var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = b.Vorab?[i] is int schon ? new(schon, b.ObenHinaus?.Contains(i) == true ? Wunschart.MitBedenken : Wunschart.Gern, E.Gefahr(b.Personen[i], ms[i][schon], b.Personen)) : E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
             if (_wieder || Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
             {
                 _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray());
@@ -329,7 +329,7 @@ public sealed partial class Bergtour
         Beschliesse(b, null);
     }
     /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
-    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.ObenHinaus || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
+    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
     private int? _nochmal;
 
@@ -357,7 +357,7 @@ public sealed partial class Bergtour
             }
             int hin = -1; double beste = E.Gefahr(b.Personen[i], ms[i][um] with { Chance = zurueck[i] }, b.Personen);
             for (int k = 0; k < b.Wahlen.Count; k++) if (b.Wahlen[k].Was is Was.Weiter or Was.Schnell or Was.Haken && E.Gefahr(b.Personen[i], ms[i][k] with { Chance = Math.Max(drueber[i], ms[i][k].Chance) }, b.Personen) is var x && x < beste) (hin, beste) = (k, x);
-            if (hin >= 0) { (b.Vorab ??= new int?[b.Leute.Count])[i] = hin; b.ObenHinaus = true; }
+            if (hin >= 0) { (b.Vorab ??= new int?[b.Leute.Count])[i] = hin; (b.ObenHinaus ??= new()).Add(i); }
         }
     }
 
