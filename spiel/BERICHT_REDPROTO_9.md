@@ -153,6 +153,8 @@ Vorschlag: vor dem Losgehen fragen.
 
 ![](redproto9/bilder/F22_beinbruch_losgehen.jpg)
 
+Gleicher Art bei der Suche am Everest. Bei Hugh steht „broken leg, frostbitten toes“. Im Text ist er „up again“, kniet neben Michel, und eine Wahl heißt „Go down and get help“.
+
 ### 23. „Verletzungen keine“, obwohl der Tote verletzt war (B)
 Startzahl 25 (abt_5) und 5 (tour_eiger_de). Vorher stand beim Namen „Verletzung an Hand oder Finger“ oder „erfrorene Zehen“. Beim Abenteuer steht als Todesgrund sogar „Verletzungen“.
 Ursache für Abenteuer in `kern/Seiten/Spiel/SpielwerteAbenteuer.cs`, die Liste nimmt nur Lebende auf. Für Bergtouren nicht nachgesehen.
@@ -324,7 +326,10 @@ Erwartet war, dass der Kasten mitwächst oder der Name kleiner wird.
 Am Berg mit vier Leuten. Bei Nicolás steht „Verletzung an Hand oder Finger“. Der Text läuft rechts über den Kasten und aus dem Bild, sein Name ist ganz weg. Man sieht weder, wen es getroffen hat, noch den ganzen Zustand.
 Erwartet war, dass Name und Zustand untereinander stehen, wenn sie nicht nebeneinander passen.
 
+Dasselbe bei der Rettung (Everest, Suche). Die beiden Verletzten, um die es gerade geht, stehen ohne Namen da, nur Gesicht und halber Zustand.
+
 ![](redproto9/bilder/F47_zustand_aus_dem_bild.jpg)
+![](redproto9/bilder/F47_rettung_namen_weg.jpg)
 
 ### 48. „Am Berg“ steht leer in „Wer macht heute was?“ (C)
 Die linke Spalte hat nur die Überschrift, darunter nichts und kein Satz, warum.
@@ -339,6 +344,18 @@ Diesen Stand hat das Spiel selbst erspielt (Probe mit dem Programm, ohne Nachhel
 
 ![](redproto9/bilder/F49_abstieg_und_aufsteigen.jpg)
 ![](redproto9/bilder/F49_nach_go.jpg)
+
+### 50. Deutsche Ortsnamen in der englischen Fassung (C)
+Bei der Suche am Everest steht als Überschrift „Westkar“, mitten in englischem Text. Dieselbe Gegend heißt eine Zeile weiter „Western Cwm“. In den Karten haben rund 3000 von 17000 Orten einen Namen mit deutschen Wörtern ohne englische Fassung (grob über Wörter gezählt, darunter auch echte Eigennamen, die so bleiben dürfen).
+Erwartet war der englische Name, wo es einer ist, der nur beschreibt.
+
+![](redproto9/bilder/F50_westkar.jpg)
+
+### 51. Im Kasten „Plan“ wird die Überschrift zusammengequetscht (C)
+„Prepare the route“ steht in drei Zeilen untereinander, weil der Text daneben lang ist.
+Erwartet war der lange Text unter der Zeile.
+
+![](redproto9/bilder/F51_plan_gequetscht.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 
