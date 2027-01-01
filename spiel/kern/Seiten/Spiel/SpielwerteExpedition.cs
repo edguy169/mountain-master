@@ -84,6 +84,7 @@ public sealed partial class Spielwerte
             var teile = new[] { kg >= 1 ? T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(kg)))) : "", essen >= 1 ? T("seite.abend_essen", ("zahl", Fmt.Zahl(Math.Floor(essen)))) : "", luft >= 1 ? T("seite.abend_flaschen", ("zahl", Fmt.Zahl(Math.Floor(luft)))) : "" }.Where(s => s.Length > 0).ToArray();
             if (teile.Length > 0) z.Add(T("seite.abend_gebracht", ("lager", Lagername(i)), ("was", string.Join(", ", teile))));
         }
+        if (x.Sturmnacht is { } sn) z.Insert(0, T(sn.Wer == 0 ? "seite.sturm_keiner" : sn.Wer == _t.Ich ? "seite.sturm_du" : "seite.sturm_anderer", ("name", sn.Wer == 0 ? "" : K(sn.Wer).Vorname)) + " " + (sn.Angeschlagen + sn.Kaputt == 0 ? T("seite.sturm_heil") : T("seite.sturm_schaden", ("angeschlagen", sn.Angeschlagen), ("kaputt", sn.Kaputt))));
         Koerperliches(x, z); if (z.Count == 0) z.Add(T("seite.abend_nichts"));
         int fehlt = Enumerable.Range(1, x.Fest).Count(i => !x.Lager[i].Steht); z.Add(fehlt == 0 ? T("seite.abend_alle_lager") : T("seite.abend_fehlt", ("lager", Lagername(Enumerable.Range(1, x.Fest).First(i => !x.Lager[i].Steht))), ("zahl", Fmt.Zahl(fehlt))));
         if (MeinAuftrag is { } a) z.Add(T("seite.abend_morgen", ("was", Aufgabentext(a.Was, a.Nach))));
@@ -332,7 +333,7 @@ public sealed partial class Spielwerte
         var l = new List<Vorratsteil>(); if (Ex is not { } x) { double essen = Seilschaft.Select(m => m.Rationen).DefaultIfEmpty(0).Average(); l.Add(new(T("seite.berg_seilschaft"), new[] { (T("seite.berg_essen"), Tage((int)Math.Round(essen)), "") })); return l; }
         var lage = x.Lage(_t.Ich); for (int i = 0; i < lage.Lager.Count; i++) if (i == 0 || lage.Lager[i].Steht)
             {
-                var b = lage.Lager[i]; bool knapp = b.EssenTage < 3 && b.Leute > 0; var z = new List<(string, string, string)> { (T("seite.berg_essen"), i == 0 || b.Leute > 0 ? Tage((int)b.EssenTage) : T("seite.spiel_rationen", ("zahl", Fmt.Zahl(Math.Floor(b.Rationen)))), knapp ? "achtung" : "") }; if (x.Plan.Flaschen && i > 0) z.Add((T("seite.spiel_vor_flaschen"), Fmt.Zahl(x.Lager[i].Flaschen), "")); if (i == 0) z.Add((T("seite.spiel_vor_medizin"), Fmt.Zahl(lage.Medizin), "")); if (b.Stand < x.Heute.AddDays(-1)) z.Add((T("seite.spiel_vor_stand"), Fmt.TagMonat(b.Stand), "")); l.Add(new(Lagername(i), z));
+                var b = lage.Lager[i]; bool knapp = b.Rationen < 3 * b.Leute; var z = new List<(string, string, string)> { (T("seite.berg_essen"), i == 0 ? Tage((int)b.EssenTage) : T("seite.spiel_rationen", ("zahl", Fmt.Zahl(Math.Floor(b.Rationen)))), knapp ? "achtung" : "") }; if (x.Plan.Flaschen && i > 0) z.Add((T("seite.spiel_vor_flaschen"), Fmt.Zahl(x.Lager[i].Flaschen), "")); if (i == 0) z.Add((T("seite.spiel_vor_medizin"), Fmt.Zahl(lage.Medizin), "")); if (b.Stand < x.Heute.AddDays(-1)) z.Add((T("seite.spiel_vor_stand"), Fmt.TagMonat(b.Stand), "")); l.Add(new(Lagername(i), z));
             }
         return l;
     }
@@ -462,7 +463,7 @@ public sealed partial class Spielwerte
             case NochDabei: if (nr >= 0 && Ex is { } md && Mitmachwege().ElementAtOrDefault(nr) is var weg && nr < Mitmachwege().Count) md.AntworteMitmachen(weg); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();
             case Beben: if (nr < 0 || Ex is not { } be) return Ex is null ? Seitennamen.Bericht : Seitennamen.Expedition; be.NachBeben((Bebenantwort)nr); return NachTag();
             case Suchen: return Gesucht(nr);
-            case Sturm: if (nr >= 0) Ex?.AntworteSturm(nr == 0); return Ex is null ? Seitennamen.Bericht : Seitennamen.Expedition;         // wer das Blatt schließt, lässt die Figur selbst entscheiden
+            case Sturm: if (nr >= 0 && Ex is { } st) { st.AntworteSturm(nr == 0); _t.Abend.Insert(0, T(nr == 0 ? "seite.sturm_gehst" : "seite.sturm_bleibst")); } return Ex is null ? Seitennamen.Bericht : Seitennamen.Expedition;         // wer das Blatt schließt, lässt die Figur selbst entscheiden
             case LagerWeg when Ex?.LagerFrage is { } l: if (nr < 0) return Seitennamen.Expedition; if (nr > l.Wege.Count) return Seitennamen.Expedition; Ex.Waehle(l.Lager, nr < l.Wege.Count ? l.Wege[nr] : null); return NachTag();
             case Absagen or Abbrechen: return Seitennamen.Planung;                    // Aufgeben fragt auf der Seite der Expedition, dahin geht es auch zurück
         }
