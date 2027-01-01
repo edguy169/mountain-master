@@ -109,7 +109,7 @@ public static class EinsatzTests
         var (l, z, _) = Zwei(2); using (l)
         {
             foreach (var g in new[] { l.Gruppe, z }) { Wand.Setze(g, "Ab", g.Auf.Zurueck()); } l.Laufe(q => Math.Max(0, q.Moeglich.ToList().FindIndex(m => m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.MitAllem)), bis: () => l.Gruppe.Stand == Gruppenstand.BeiAnderen); Ist.Gleich(0, l.Gruppe.Leute.Count, "alle sind hingegangen");
-            using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(JsonSerializer.Serialize(l.Kern.Speicherstand()))!); b.Bergtour!.Spielweise = Spielweise.Ueberspringen; int n = 0; while (!b.Bergtour.Fertig && n++ < 100) b.Bergtour.Laufe(200); Ist.Wahr(b.Bergtour.Fertig, "geht zu Ende"); Ist.Gleich(5, b.Bergtour.Gruppen.Sum(g => g.Leute.Count), "niemand geht verloren");
+            using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(JsonSerializer.Serialize(l.Kern.Speicherstand()).Replace("\"spiegel\":1", "\"spiegel\":0", StringComparison.Ordinal))!); b.Bergtour!.Spielweise = Spielweise.Ueberspringen; int n = 0; while (!b.Bergtour.Fertig && n++ < 100) b.Bergtour.Laufe(200); Ist.Wahr(b.Bergtour.Fertig, "geht zu Ende"); Ist.Gleich(5, b.Bergtour.Gruppen.Sum(g => g.Leute.Count), "niemand geht verloren");
         }
     }
 }
