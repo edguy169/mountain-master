@@ -15,9 +15,10 @@ public static class UnglueckTests
     private const string Westflanke = "MM_NEU_EIGER_ABSTIEG";
     private static Wand Am(long saat, int leute, Spielweise weise) { var l = Wand.Stelle(Ort.Eiger, Westflanke, 1985, saat, leute, true, (_, w) => w.Stellen.Count / 2, weise: weise, monat: 7); return l; }
     /// <summary>Der Letzte der Gruppe liegt unter dem Schnee.</summary>
-    private static void Begrabe(Wand l, Verschuettung lage)
+    private static void Begrabe(Wand l, Verschuettung lage) => Begrabe(l.Gruppe, lage);
+    internal static void Begrabe(Berggruppe g, Verschuettung lage)
     {
-        var u = new Unglueck { Art = Unglueckart.Lawine }; var liste = typeof(Unglueck).GetProperty("Opfer", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!.GetValue(u)!; liste.GetType().GetMethod("Add")!.Invoke(liste, new object[] { (l.Gruppe.Leute[^1].Nummer, lage, Unfallfolge.Heil, false) }); Wand.Setze(l.Gruppe, "Unglueck", u);
+        var u = new Unglueck { Art = Unglueckart.Lawine }; var liste = typeof(Unglueck).GetProperty("Opfer", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!.GetValue(u)!; liste.GetType().GetMethod("Add")!.Invoke(liste, new object[] { (g.Leute[^1].Nummer, lage, Unfallfolge.Heil, false) }); Wand.Setze(g, "Unglueck", u);
     }
 
     /// <summary>Einer unter dem Schnee, einmal mit einem Helfer, einmal mit vier. Gerechnet wird nach P72, und was der Spieler tut, zählt.</summary>

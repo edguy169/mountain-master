@@ -1,0 +1,245 @@
+# Orte, die auf einer Karte doppelt standen (KARTEN-S 6). Schreibweise siehe doppelte_orte.py
+massiv_01_everest
+gleich: Gelbes Band ;7467 | Gelbes Band ;7600 => Gelbes Band
+gleich: Hillary Step ;8790 | Hillary-Stufe ;8790 => Hillary Step
+gleich: Lhotse ;8516 | Hauptgipfel des Lhotse (Beginn des Grats zum Lhotse Middle) ;8516 => Lhotse
+gleich: Lhotse Shar ;8383 | Gipfel Lhotse Shar ;8383 => Lhotse Shar
+gleich: Sattel zwischen Island Peak und Lhotse Shar ;5700 | Sattel am Nordgrat ;5700 => Sattel zwischen Island Peak und Lhotse Shar
+gleich: Schneekuppe am Ende der Fixseile 1998 ;8019 | Schneekuppe vor dem Gipfelaufbau ;8000 => Schneekuppe vor dem Gipfelaufbau
+gleich: Lager 2 auf dem Gelben Turm ;6080 | Lager 2 auf dem Turm ;5950 => Lager 2 auf dem Gelben Turm
+gleich: Lager 2 im Westlichen Cwm ;6400 | Lager 4 der Briten 1953, vorgeschobenes Basislager im Westlichen Cwm (6400) ;6400 => Lager 2 im Westlichen Cwm
+massiv_03_broad_peak
+gleich: Broad Col (Joch zwischen Mittelgipfel und Hauptgipfel, Seyfferth: Pass auf 7840 m) ;7840 | Scharte am Broad Peak ;7850 | Biwakplatz der Polen 1975 auf dem Joch (rund −35 Grad, ohne Zelt) ;7840 => Broad Col (Joch zwischen Mittelgipfel und Hauptgipfel, Seyfferth: Pass auf 7840 m)
+gleich: Sattel zwischen Gasherbrum II und Gasherbrum III (7550 m) ;7550 | Sattel zwischen Gasherbrum II und III (7550 m bei Seyfferth, 7591 m im AAJ) ;7550 | Zelt der Polen 1975 im Sattel (zurückgelassen, Rückkehr nach dem Gipfel im Dunkeln) ;7550 => Sattel zwischen Gasherbrum II und Gasherbrum III (7550 m)
+gleich: Chogolisa-Sattel (6335 m), Hochlager des Herzogs der Abruzzen 1909 auf der Nordseite ;6335 | Chogolisa-Sattel (6335 m), Hochlager des Herzogs der Abruzzen 1909 ;6335 => Chogolisa-Sattel (6335 m), Hochlager des Herzogs der Abruzzen 1909 auf der Nordseite
+massiv_03_k2
+gleich: Black Pyramid (höchster Punkt 7350 m) ;7350 | Black Pyramid ;7200 => Black Pyramid ;7200
+gleich: Negrotto-Sattel (6300 m) ;6208 | Negrotto-Sattel ;6300 => Negrotto-Sattel
+massiv_05_mont_blanc
+gleich: Grand Pilier d’Angle ;4243 | Grand Pilier d Angle ;4250 | Grand Pilier d'Angle ;4250 => Grand Pilier d’Angle
+gleich: Aiguille du Goûter ;3863 | Aiguille du Goûter ;3863 => Aiguille du Goûter
+gleich: Rifugio Torino ;3371 | Refuge Torino (neue Hütte) ;3371 | Rifugio Torino (neues und altes Haus, 3322 und 3375 m) ;3371 | Rifugio Torino (oberes Haus, unteres 3322 m) ;3371 => Rifugio Torino
+name: Refuge Torino (alte Hütte) ;3320 => Rifugio Torino, alte Hütte
+gleich: Refuge d'Argentière ;2772 | Refuge d Argentière ;2772 => Refuge d'Argentière
+gleich: Aiguille de la Bérangère ;3424 | Aiguille de la Bérangère ;3424 => Aiguille de la Bérangère
+gleich: Petit Mont Blanc ;3429 | Petit Mont Blanc (Gipfel, Abstecher von 10 Minuten) ;3424 => Petit Mont Blanc
+gleich: Aiguille Blanche de Peuterey ;4112 | Aiguille Blanche ;4112 => Aiguille Blanche de Peuterey
+gleich: Aiguilles du Diable, Pointe Chaubert ;4074 | Pointe Chaubert ;4069 => Aiguilles du Diable, Pointe Chaubert
+gleich: Refuge du Plan de l’Aiguille ;2201 | Hôtel du Plan de l’Aiguille ;2201 => Refuge du Plan de l’Aiguille
+gleich: Grand Couloir ;3350 | Goûter-Couloir ;3300 => Goûter-Couloir
+gleich: Refuge Vallot ;4362 | Vallot-Biwak ;4362 => Refuge Vallot
+gleich: Biwak Lampugnani (Eccles) ;3852 | Bivacco Lampugnani am Col Eccles ;3852 | Bivacchi Eccles ;3852 => Biwak Lampugnani (Eccles)
+gleich: Col Maudit ;4032 | Col Maudit zwischen Mont Blanc du Tacul und Mont Maudit ;4032 => Col Maudit
+gleich: Refuge Albert 1er ;2706 | Refuge Albert Premier ;2706 => Refuge Albert 1er
+gleich: Grand Combin ;4309 | Combin de Grafeneire ;4310 => Grand Combin
+gleich: Grandes Jorasses, Pointe Marguerite ;4065 | Pointe Marguerite ;4060 => Grandes Jorasses, Pointe Marguerite
+gleich: Grandes Jorasses, Pointe Elena ;4045 | Pointe Hélène ;4037 => Grandes Jorasses, Pointe Elena
+gleich: Bivacco Ettore Canzio ;3820 | Biwak Ettore Canzio am Col des Grandes Jorasses ;3820 => Bivacco Ettore Canzio
+gleich: Rifugio Boccalatte-Piolti ;2805 | Refuge Gabriele Boccalatte e Mario Piolti ;2805 => Rifugio Boccalatte-Piolti
+gleich: Pic Luigi Amedeo ;4469 | Pointe Louis Amédée (Picco Luigi Amedeo) ;4464 => Pic Luigi Amedeo
+massiv_06_eiger_moench_jungfrau
+gleich: Schwieriger Riss ;2720 | Schwieriger Riss ;2900 => Schwieriger Riss
+gleich: Hinterstoisser-Quergang ;2800 | Hinterstoisser-Quergang ;2950 => Hinterstoisser-Quergang
+gleich: Schwalbennest (Biwakplatz) ;2900 | Schwalbennest ;2980 => Schwalbennest (Biwakplatz)
+gleich: Todesbiwak ;3500 | Todesbiwak ;3340 => Todesbiwak
+gleich: Rampe ;3620 | Rampe ;3400 => Rampe
+gleich: Spinne (Weisse Spinne, Eisfeld) ;3780 | Spinne ;3650 => Spinne (Weisse Spinne, Eisfeld)
+gleich: Ausstiegsrisse ;3880 | Ausstiegsrisse ;3750 => Ausstiegsrisse
+gleich: Grosser Turm (Gendarm im Mittellegigrat) ;3692 | Großer Turm ;3700 => Grosser Turm (Gendarm im Mittellegigrat)
+gleich: Konkordiahütte (SAC) ;2850 | Konkordiahütte (SAC Grindelwald) ;2850 => Konkordiahütte (SAC)
+gleich: Mönchsjochhütte ;3657 | Mönchsjochhütte (SAC) ;3657 => Mönchsjochhütte
+name: Petersgrat (Gletscherkamm) ;3190 => Petersgrat bei der Wetterlücke
+gleich: Oberaarjochhütte (SAC) ;3258 | Oberaarjochhütte (SAC) ;3258 => Oberaarjochhütte (SAC)
+gleich: Oberaarjoch ;3205 | Oberaarjoch ;3216 => Oberaarjoch
+gleich: Oberaletschhütte (SAC) ;2640 | Oberaletschhütte (SAC Chasseral) ;2640 => Oberaletschhütte (SAC)
+gleich: Sattelhorn (3743 m) ;3743 | Sattelhorn ;3744 => Sattelhorn (3743 m)
+gleich: Finsteraarhornhütte (SAC) ;3048 | Finsteraarhornhütte (SAC Oberhasli) ;3048 => Finsteraarhornhütte (SAC)
+gleich: Äbeni Flue / Ebnefluh ;3961 | Ebnefluh ;3961 => Äbeni Flue / Ebnefluh
+gleich: Rottalhütte (SAC) ;2755 | Rottalhütte SAC ;2755 => Rottalhütte (SAC)
+gleich: Sattel zwischen Gletscherhorn und Ebnefluh ;3760 | Sattel zwischen Ebnefluh und Gletscherhorn ;3760 => Sattel zwischen Gletscherhorn und Ebnefluh
+gleich: Schmadrihütte SAC ;2262 | Schmadrihütte (AACB) ;2262 => Schmadrihütte SAC
+gleich: Oberes Studerjoch ;3398 | Obers Studerjoch ;3398 => Oberes Studerjoch
+name: Gletscherhorn ;3220 => Gletscherhorn beim Wilerhorn
+name: Wetterhorn ;3233 => Wetterhorn beim Tschingelhorn
+hoehe: Drittes Eisfeld ;3350 => Drittes Eisfeld ;3420
+hoehe: Brüchiges Band ;3580 => Brüchiges Band ;3700
+hoehe: Corti-Biwak ;3750 => Corti-Biwak ;3900
+massiv_07_matterhorn
+gleich: Grand Gendarme ;4327 | Grand Gendarme ;4329 => Grand Gendarme am Weisshorn
+name: Grand Gendarme ;4098 => Grand Gendarme der Dent Blanche
+gleich: Solvayhütte (Notbiwak) ;4003 | Solvayhütte ;4003 => Solvayhütte (Notbiwak)
+gleich: Capanna Gnifetti ;3647 | Capanna Giovanni Gnifetti ;3647 => Capanna Gnifetti
+gleich: Breithorn, Gendarm ;4106 | Gendarm (Breithornzwilling Ost) ;4106 => Breithorn, Gendarm
+gleich: Breithorn, Roccia Nera ;4075 | Roccia Nera ;4075 => Breithorn, Roccia Nera
+gleich: Schönbielhütte ;2694 | Schönbielhütte SAC ;2694 => Schönbielhütte
+gleich: Cabane de Tracuit ;3256 | Cabane de Tracuit CAS ;3256 => Cabane de Tracuit
+name: Breithorn ;3175 => Breithorn beim Färichhorn
+massiv_08_dolomiten_marmolada
+gleich: Passo del Travignolo ;2925 | Passo del Travignolo (Forcella del Travignolo) ;2925 => Passo del Travignolo
+gleich: Passo Bettega ;2667 | Passo Bettega (Passo Bottega) ;2667 => Passo Bettega
+gleich: Bivacco Fiamme Gialle ;3005 | Bivacco Fiamme Gialle (auf der Südschulter) ;3005 => Bivacco Fiamme Gialle
+gleich: Fünffingerscharte (Süden, zwischen Fünffingerspitze und Grohmannspitze) ;2780 | Fünffingerscharte (Ausgangspunkt der Normalroute) ;2780 => Fünffingerscharte
+gleich: Toni-Demetz-Hütte (Rifugio Toni Demetz) auf der Langkofelscharte ;2685 | Toni-Demetz-Hütte (Rifugio Demetz) ;2685 => Toni-Demetz-Hütte (Rifugio Toni Demetz) auf der Langkofelscharte
+gleich: Sellajoch (Schutzhaus, Talstation der Gondelbahn) ;2183 | Sellajoch (Passo Sella) mit Talstation der Seilbahn zur Langkofelscharte ;2180 => Sellajoch (Schutzhaus, Talstation der Gondelbahn)
+massiv_08_tre_cime
+gleich: Rifugio Giussani ;2580 | Rifugio Giussani (Forcella Fontananegra) ;2561 => Rifugio Giussani
+name: Punta Anna ;2679 => Punta Anna in den Cadini
+massiv_09_yosemite
+name: Enduro Corner ;2070 => Enduro Corner am El Capitan
+name: Enduro Corner ;1560 => Enduro Corner der Washington Column
+gleich: Stahlseile am Half Dome ;2620 | Stahlseile ;2620 => Stahlseile am Half Dome
+massiv_107_shishapangma
+gleich: Shishapangma Mittelgipfel ;8008 | Mittelgipfel ;8008 => Shishapangma Mittelgipfel
+gleich: Shishapangma Westgipfel ;7966 | Westgipfel ;7966 => Shishapangma Westgipfel
+name: Yala Peak ;5718 => Yala Peak, Nordgipfel
+massiv_10_fitz_roy_cerro_torre
+gleich: La Brecha de los Italianos ;2430 | Brecha de los Italianos ;2700 => La Brecha de los Italianos
+name: La Silla (Kopf der Eisflanke) ;2600 => Kopf der Eisflanke unter La Silla
+name: Fuß der Westwand (Bonapace Versuche) ;1900 => Fuß der Westwand der Aguja de la Silla
+name: Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne) ;1435 => Fuß der Westwand der Aguja de l'S
+name: Fuß der Westwand ;1700 => Fuß der Westwand des Cerro Marconi Central
+name: Fuß der Ostwand (Cara Este) ;1885 => Fuß der Ostwand der Aguja de l'S
+name: Fuß der Ostwand (Randkluft der La SuperWhillans) ;1800 => Fuß der Ostwand des Cerro Marconi Central
+name: Fuß der Ostwand (Cara Este) ;2370 => Fuß der Ostwand des Cerro Piergiorgio
+name: Fuß der Nordwand ;2250 => Fuß der Nordwand der Aguja Guillaumet
+name: Fuß der Nordwand ;1520 => Fuß der Nordwand des El Mocho
+name: Fuß der Nordwand (Escama del Dragón) ;2395 => Fuß der Nordwand des Cerro Pollone
+name: Fuß der Südwand ;1550 => Fuß der Südwand des El Mocho
+name: Fuß der Südwand (Cara Sur) ;2180 => Fuß der Südwand des Cerro Pollone
+name: Fuß des Gipfelpilzes ;2665 => Fuß des Gipfelpilzes am Torre Egger
+name: Fuß des Gipfelpilzes (Ostgrat) ;2712 => Fuß des Gipfelpilzes am Cerro Piergiorgio
+gleich: Laguna Sucia (Zustieg zur Ost- und Südseite) ;950 | Laguna Sucia (Zustieg zur Ostseite) ;950 => Laguna Sucia ;950
+gleich: Col de la Conquista (Egger-Torre-Col) ;2575 | Col de la Conquista ;2550 => Col de la Conquista (Egger-Torre-Col)
+gleich: Col de la Esperanza ;2600 | Colle della Speranza ;2550 => Col de la Esperanza
+gleich: Elmo (Eishelm) ;2730 | Helm (Elmo) ;2700 => Elmo (Eishelm)
+gleich: Col Puerta Blanca (Scharte zwischen Desmochada und Silla) ;2400 | Scharte der Puerta Blanca zwischen Desmochada und Aguja de la Silla ;2400 => Col Puerta Blanca (Scharte zwischen Desmochada und Silla)
+gleich: Col de los Austriacos ;2050 | Col de los Austriacos zwischen Aguja de l'S und Saint-Exupéry ;2050 => Col de los Austriacos
+name: Höchster Punkt 1994 (fünf Seillängen über dem Col) ;2800 => Höchster Punkt 1994 über dem Col
+name: Höchster Punkt 1994 (350 m unter dem Gipfel am Nordgrat) ;2778 => Höchster Punkt 1994 am Nordgrat
+name: Höchster Punkt 2012 (zwei Seillängen unter dem Nordgrat) ;2710 => Höchster Punkt 2012 unter dem Nordgrat
+name: Höchster Punkt 2012 (20 m unter dem Col de la Luz) ;2520 => Höchster Punkt 2012 unter dem Col de la Luz
+massiv_111_oregon_cascades_mount_hood
+gleich: Crater Rock ;3222 | Crater Rock ;3210 => Crater Rock
+massiv_118_nordland_mountains
+gleich: Halls fortopp ;1313 | Halls Fortopp ;1310 => Halls fortopp
+massiv_11_annapurna
+gleich: Dom, Schneeschulter am Nordwestgrat der Annapurna IV ;6401 | Dom, Schneeschulter am Nordwestgrat ;6401 => Dom, Schneeschulter am Nordwestgrat der Annapurna IV
+gleich: Khangsar Kang (Roc Noir) ;7485 | Roc Noir ;7485 => Khangsar Kang (Roc Noir)
+massiv_127_devils_tower
+gleich: The Meadows ;1540 | Meadows, Band unter dem Gipfel ;1503 => The Meadows
+massiv_12_dhaulagiri
+gleich: Scharte im Chorten-Grat (Übergang zum Ostgletscher des Churen) ;5518 | Scharte im Chorten-Grat (1963 auf 18.400 Fuß, 1973 auf 5650 m) ;5518 => Scharte im Chorten-Grat
+gleich: Sattel zwischen Dhaulagiri III und V, Lager 1979 (7200 m) ;7202 | Sattel zwischen Dhaulagiri V und III, vorgeschobenes Lager 1979 (7200 m) ;7202 => Sattel zwischen Dhaulagiri III und V, Lager 1979 (7200 m)
+gleich: Tsaurabong Peak ;6395 | White Peak (Tsaurabong Peak), Gratgipfel von 6300 bis 6395 m ;6395 => Tsaurabong Peak
+massiv_138_navajo_volcanic_field
+name: Biwak im Gipfelkessel 1939 ;2093 => Biwak im Gipfelkessel
+massiv_14_deborah
+name: Südgipfel ;3750 => Südgipfel des Mount Hayes
+name: Südgipfel (11.700 Fuß) ;3566 => Südgipfel des Mount Deborah
+massiv_14_denali
+gleich: Browne Tower ;4305 | Browne Tower ;4450 => Browne Tower
+massiv_15_torres_del_paine
+name: Fuß der Ostwand ;1260 => Fuß der Ostwand der Torres
+name: Fuß der Ostwand (Valle Francés) ;1147 => Fuß der Ostwand des Paine Grande
+name: Fuß der Westwand ;1740 => Fuß der Westwand der Torres
+name: Fuß der Westwand (Moräne im Valle del Francés) ;1460 => Fuß der Westwand der Cuernos
+gleich: Col Bich (Scharte zwischen Torre Central und Torre Norte) ;1790 | Col Bich (Scharte zwischen Torre Norte und Torre Central) ;1790 => Col Bich
+gleich: Col Condor (Scharte zwischen Torre Central und Torre Sur) ;1710 | Col Condor (Scharte zwischen Torre Sur und Torre Central) ;1710 => Col Condor
+massiv_179_high_hindu_kush_noshaq
+name: Ostgipfel ;7692 => Ostgipfel des Tirich Mir
+name: Ostgipfel ;7290 => Ostgipfel des Noshaq
+name: Fuß der Nordwestwand ;4980 => Fuß der Nordwestwand des Gumbaz-e-Safed
+name: Fuß der Nordwestwand ;5500 => Fuß der Nordwestwand des Akher Chioh
+name: Obere Wand ;6340 => Obere Wand am Gumbaz-e-Safed
+name: Obere Wand ;6500 => Obere Wand am Akher Chioh
+name: Mittelgipfel ;7370 => Mittelgipfel des Noshaq
+name: Mittelgipfel ;6959 => Mittelgipfel des Udren Zom
+name: Südgipfel ;6850 => Südgipfel des Langar Zom
+name: Südgipfel ;6850 => Südgipfel des Udren Zom
+name: Unterer Wandteil ;5450 => Unterer Wandteil am Langar Zom
+name: Unterer Wandteil ;6000 => Unterer Wandteil am Akher Chioh
+name: Mitte der Nordwand ;6920 => Mitte der Nordwand des Saraghrar
+name: Mitte der Nordwand ;6750 => Mitte der Nordwand des Udren Zom
+name: Fuß des Nordgrats ;5250 => Fuß des Nordgrats des Akher Chioh
+name: Fuß des Nordgrats ;5290 => Fuß des Nordgrats des Koh-e-Tez
+name: Unterer Pfeiler ;6250 => Unterer Pfeiler am Akher Chioh
+name: Unterer Pfeiler ;5400 => Unterer Pfeiler am Shakawr
+name: Unterer Pfeiler ;5580 => Unterer Pfeiler am Koh-i-Mandaras
+name: Oberer Pfeiler ;6700 => Oberer Pfeiler am Akher Chioh
+name: Oberer Pfeiler ;6650 => Oberer Pfeiler am Shakawr
+name: Wandfuß ;4750 => Wandfuß am Shakawr
+name: Wandfuß ;4950 => Wandfuß am Koh-i-Mandaras
+gleich: Felsnadel (Rock Pinnacle) ;7300 | Vorgipfel an der Felsnadel (höchster Punkt 1955) ;7300 => Felsnadel (Rock Pinnacle)
+gleich: Sattel vor den Hauptgipfeln (Lager 6) ;7080 | Sattel nördlich des Gipfels ;7080 => Sattel vor den Hauptgipfeln (Lager 6)
+massiv_182_hispar_muztagh_kunyang_chhish
+gleich: Trivor-Basislager 1960 ;4700 | Basislager 1964 ;4600 => Trivor-Basislager 1960 ;4700
+gleich: Sattel zwischen Momhil Sar und Trivor ;6500 | Nordwestsattel zwischen Trivor und Momhil Sar ;6600 => Sattel zwischen Momhil Sar und Trivor
+massiv_185_central_mexican_volcanoes_popocatepetl
+name: Tlamacas ;4014 => Cerro Tlamacas
+massiv_186_siachen_muztagh_saltoro_kangri
+name: Apsarasas Kangri I ;7189 => Apsarasas Kangri, Ostgipfel
+massiv_191_rwenzori
+gleich: Weismann ;4614 | Weismann Peak ;4613 => Weismann
+gleich: Hunwick-Lager ;4001 | Hunwick's Camp (Butawu) ;4001 => Hunwick's Camp
+massiv_197_academy_of_sciences_range
+gleich: Pik Duschanbe ;6950 | Pik Duschanbe ;6950 => Pik Duschanbe
+gleich: Pik Kuibyschew ;6189 | Pik Kuibyschew ;6189 => Pik Kuibyschew
+gleich: Pik Russland ;6875 | Pik Russland ;6875 => Pik Russland
+gleich: Pik Leningrad ;6507 | Pik Leningrad ;6472 => Pik Leningrad
+gleich: Pik Kirow ;6372 | Pik Kirow ;6372 => Pik Kirow
+gleich: Pik Moskau ;6785 | Pik Moskau ;6785 => Pik Moskau
+gleich: Pik Kalinin ;6509 | Pik Kalinin ;6509 => Pik Kalinin
+gleich: Pik Tschetyrech ;6230 | Pik Tschetyrech ;6230 => Pik Tschetyrech
+gleich: Mount Garmo ;6595 | Pik Garmo (Gratbeginn) ;6595 => Mount Garmo
+massiv_19_berchtesgadener_alpen
+gleich: Torsäule ;2586 | Torsäule ;2588 => Torsäule
+name: Hocheck ;2229 => Hocheck am Leiterkopf
+gleich: Watzmann-Südspitze ;2711 | Südspitze ;2712 => Watzmann-Südspitze
+massiv_200_high_atlas_jebel_toubkal
+gleich: Refuge du Toubkal ;3207 | Refuge du Toubkal (früher Neltner) ;3207 => Refuge du Toubkal
+massiv_212_olympus_massif
+gleich: Skala ;2882 | Skala ;2880 => Skala
+massiv_215_trans_alay_range
+gleich: Das Messer ;6795 | Messer ;6700 => Das Messer
+massiv_217_yazgulem_range
+gleich: Independence Peak, Südgipfel ;6919 | Südgipfel ;6917 => Independence Peak, Südgipfel
+massiv_235_meru_massif
+gleich: Rhino Point ;3876 | Rhino Point ;3800 => Rhino Point
+massiv_24_grossglockner_zillertal
+gleich: Obere Glocknerscharte ;3756 | Glocknerscharte ;3766 => Obere Glocknerscharte
+massiv_27_ortler_adamello_brenta
+gleich: Suldenjoch ;3395 | Suldenjoch (Passo di Solda) ;3416 => Suldenjoch
+gleich: Rifugio Tosa e Pedrotti ;2491 | Rifugio Tosa e Tommaso Pedrotti ;2491 => Rifugio Tosa e Pedrotti
+massiv_29_bernina_bergell
+gleich: Rifugio Luigi Gianetti ;2534 | Rifugio Gianetti ;2534 => Rifugio Luigi Gianetti
+gleich: Capanna Sasc Furä ;1904 | Rifugio Sasc Fura ;1904 => Capanna Sasc Furä
+massiv_45_totes_gebirge
+name: Nordwand ;2130 => Nordwand des Großen Priel
+name: Nordwand ;1100 => Nordwand des Schermbergs
+massiv_49_hida_gebirge_hotaka_dake
+gleich: Gendarme ;3160 | Gendarme ;3144 => Gendarme
+massiv_62_central_cairngorms
+gleich: Cairn Lochan ;1211 | Cairn Lochan ;1215 => Cairn Lochan
+massiv_66_snowdonia
+name: Foel-goch ;831 => Foel-goch am Elidir Fawr
+massiv_72_katalonische_berge_montserrat
+gleich: el Cavall Bernat ;1110 | Cavall Bernat ;1111 => el Cavall Bernat
+gleich: Roca de les Onze ;1137 | Serrat de les Onze ;1126 => Roca de les Onze
+massiv_72_katalonische_berge_pedraforca
+gleich: Pollegó Inferior ;2444 | Pollegó Inferior ;2444 => Pollegó Inferior
+massiv_74_kaukasus_ushba
+name: Mazeri ;3859 => Pik Mazeri
+massiv_75_north_cascades_mount_baker
+gleich: Nooksack Tower ;2521 | Nooksack Tower ;2530 => Nooksack Tower
+gleich: Colfax Peak ;2878 | Colfax Peak ;2851 => Colfax Peak
+gleich: Sherman Peak ;3089 | Sherman Peak am Kraterrand ;3095 => Sherman Peak
+massiv_90_drakensberg_mont_aux_sources
+gleich: Sentinel ;3144 | Sentinel ;3165 => Sentinel
+massiv_95_kangchenjunga
+gleich: Tête du Butoir ;6500 | Tête de Butoir ;6400 => Tête du Butoir ;6500
+gleich: Sattel zwischen Mittel- und Hauptgipfel (Lager 5) ;8200 | Scharte zwischen Mittel- und Hauptgipfel ;8250 => Sattel zwischen Mittelgipfel und Hauptgipfel
+massiv_97_cordillera_real_huayna_potosi
+gleich: Cerro Tarija ;5301 | Pico Tarija ;5320 => Cerro Tarija
+massiv_99_central_tien_shan
+gleich: Tschonteren-Pass ;5410 | Tschonteren-Pass (5500 m) ;5410 => Tschonteren-Pass
+gleich: Westsattel (5900 m) ;5826 | Westsattel ;5900 => Westsattel

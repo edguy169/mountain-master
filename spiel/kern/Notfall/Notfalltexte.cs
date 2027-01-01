@@ -10,7 +10,10 @@ public static class Notfalltexte
     private static readonly string[] Stufen = { "notfall.stufe_niemand", "notfall.stufe_zu_fuss", "notfall.stufe_selten", "notfall.stufe_schnell", "notfall.stufe_bergrettung" };
     public static string Schluessel(Nothandlung w) => Handlungen[(int)w];
     public static string Schluessel(HilfeAussicht a) => Aussichten[(int)a];
-    private static readonly string[] Ziele = { "notfall.ziel_lage", "notfall.ziel_trupp", "notfall.ziel_ausruestung", "notfall.ziel_hinkommen", "notfall.ziel_finden", "notfall.ziel_versorgen", "notfall.ziel_hinunterbringen", "notfall.ziel_hubschrauber", "notfall.ziel_warten", "notfall.ziel_selbst" };
+    private static readonly string[] Ziele = { "notfall.ziel_lage", "notfall.ziel_trupp", "notfall.ziel_ausruestung", "notfall.ziel_hinkommen", "notfall.ziel_finden", "notfall.ziel_versorgen", "notfall.ziel_hinunterbringen", "notfall.ziel_hubschrauber", "notfall.ziel_warten", "notfall.ziel_selbst", "notfall.ziel_herausholen" };
+    private static readonly string[] Unfallorte = { "notfall.liegt_lawine", "notfall.liegt_spalte", "notfall.liegt_absturz" }, Unfallkurz = { "notfall.kurz_lawine", "notfall.kurz_spalte", "notfall.kurz_absturz" };
+    /// <summary>Wo er nach dem Unglück ist, solange noch keiner entschieden hat, als Satz und kurz neben dem Namen.</summary>
+    public static string Schluessel(Unglueckart a) => Unfallorte[(int)a]; public static string Kurz(Unglueckart a) => Unfallkurz[(int)a];
     /// <summary>Das Ziel dieses Schritts, für die Zeile oben auf der Seite.</summary>
     public static string Schluessel(Einsatzschritt s) => Ziele[(int)s];
     public static string Schluessel(Rettungsstufe s) => Stufen[(int)s];

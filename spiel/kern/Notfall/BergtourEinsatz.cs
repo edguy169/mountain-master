@@ -7,7 +7,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Entscheiden;
 
 /// <summary>Woran man in einem Einsatz gerade ist (Merkliste 40). Das jeweilige Ziel steht auf der Seite oben.</summary>
-public enum Einsatzschritt : byte { Lage, Trupp, Ausruestung, Hinkommen, Finden, Versorgen, Hinunterbringen, BisZumHubschrauber, Warten, Selbst }
+public enum Einsatzschritt : byte { Lage, Trupp, Ausruestung, Hinkommen, Finden, Versorgen, Hinunterbringen, BisZumHubschrauber, Warten, Selbst, Herausholen }
 
 /// <summary>Was die Seite über den laufenden Einsatz wissen muss. Es steht nur drin, was der Spieler auch wissen kann.</summary>
 /// <param name="HaeltTage">So lange hält er nach eigener Schätzung noch durch, null, wenn man ihn noch nicht gesehen hat.</param>
@@ -178,6 +178,7 @@ public sealed partial class Bergtour
         {
             if (Rettung is null || Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler && l.Lebt)) is not { } g) return null;
             if (g.Hilfsgang is { Zurueck: false } h && !(h.Sucht && g.Abwaerts && g.Stelle >= g.Weg.Stellen.Count) && Gruppen.FirstOrDefault(x => x.Nr == h.Ziel)?.Leute.FirstOrDefault(l => l.Nummer == h.Wem) is { } wem) return new(h.Schritt == Einsatzschritt.Hinkommen && h.Sucht ? Einsatzschritt.Finden : h.Schritt, wem, null, ZielVon(h)?.Not?.Gemeldet is not null, true);
+            if (g.Unglueck is { } u && g.Leute.FirstOrDefault(l => u.Wen.Contains(l.Nummer)) is { Spieler: false } dort) return new(Einsatzschritt.Herausholen, dort, null, false, false);
             if (g.Not is not { } n || n.Art == Notart.Toter || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } o) return null; double haelt = Haelt(g, n, o, g.Lebende); bool selbst = o.Spieler || n.Art == Notart.SitzenFest || Helfer(g, n).All(l => !l.Spieler);
             return new(selbst ? Einsatzschritt.Selbst : !n.Versorgt ? Einsatzschritt.Versorgen : n.Unterwegs ? n.BisStelle < g.Weg.Stellen.Count ? Einsatzschritt.BisZumHubschrauber : Einsatzschritt.Hinunterbringen : n.Entschieden ? Einsatzschritt.Warten : Einsatzschritt.Lage, o, haelt, n.Gemeldet is not null, !selbst);
         }

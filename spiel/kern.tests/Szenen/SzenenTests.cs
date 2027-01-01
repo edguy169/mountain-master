@@ -149,7 +149,7 @@ public static class SzenenTests
             foreach (var o in Liste("orte")) { orte++; string name = o.GetProperty("name").GetString()!; if (n.OrtImSatz(karte, name, true) is not { } en) { ohne++; continue; } if (deutsch.IsMatch(en)) falsch.Add($"{karte}: {name} heißt {en}"); }
         }
         Console.WriteLine($"       {orte} Orte, {ohne} davon ohne eigenen Namen"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} deutsche: " + string.Join(" / ", falsch.Take(10)));
-        Ist.Gleich("the South Col", n.OrtImSatz(Ort.Everest, "Südsattel", true), "Südsattel"); Ist.Gleich("the Khumbu Base Camp", n.OrtImSatz(Ort.Everest, "Basislager Süd im Khumbu", true), "Basislager"); Ist.Gleich("Südsattel", n.OrtImSatz(Ort.Everest, "Südsattel", false), "auf Deutsch bleibt er"); Ist.Gleich("the North Ridge", n.OrtImSatz("massiv_95_kangchenjunga", "Nordgrat unter dem Gipfel", true), "auch auf Karten ohne eigene Liste");
+        Ist.Gleich("the South Col", n.OrtImSatz(Ort.Everest, "Südsattel", true), "Südsattel"); Ist.Gleich("the Khumbu Base Camp", n.OrtImSatz(Ort.Everest, "Basislager im Khumbu", true), "Basislager"); Ist.Gleich("Südsattel", n.OrtImSatz(Ort.Everest, "Südsattel", false), "auf Deutsch bleibt er"); Ist.Gleich("the North Ridge", n.OrtImSatz("massiv_95_kangchenjunga", "Nordgrat unter dem Gipfel", true), "auch auf Karten ohne eigene Liste");
     }
 
     /// <summary>

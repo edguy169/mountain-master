@@ -45,7 +45,9 @@ class Karte:
         s.lauf('linien_gefahr',['../linien_gefahr.py',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # auf einem Sporn läuft die Linie auf der Rippe, nicht in der Rinne daneben (KARTEN-S 2)
         s.lauf('linien_verlauf',['../linien_verlauf.py',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # von Hand festgelegte Verläufe aus verfahren/verlauf (KARTEN-S 3)
         s.lauf('stellen',['../stellen.py','richte',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # Bänder und berühmte Stellen (KARTEN-S). Gelingt es nicht, bleibt die Karte ohne sie gültig
-        s.lauf('angaben',['../karten_angaben.py',s.K['ordner'],'--projekt',MASSIVE],900,False);return True      # unbekannter Verlauf, Baujahre jüngerer Hütten (KARTEN-S 5)
+        s.lauf('angaben',['../karten_angaben.py',s.K['ordner'],'--projekt',MASSIVE],900,False)      # unbekannter Verlauf, Baujahre jüngerer Hütten (KARTEN-S 5)
+        for w in('doppelte_orte','lagernamen','ortsnamen_pruefen'):s.lauf(w,['../%s.py'%w,s.K['ordner'],'--projekt',MASSIVE],900,False)      # jeder Ort einmal, Lagerplätze heißen nach dem Ort (KARTEN-S 6)
+        t=open(s.A+'ortsnamen_pruefen.log',errors='replace').read().strip().split('\n');s.sag('Ortsnamen:',' / '.join(t[-6:])[:600]);return True
     def pruefen(s):
         r={}
         for w in ('pruefen','widerspruch','selbst'):
