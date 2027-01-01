@@ -41,7 +41,8 @@ public sealed class PostSeite : Lebensseite
     private string Ichform(TextRef t)
     {
         string Ich(string s) { string neu = "karriere_post.ich_" + s[(s.IndexOf('.') + 1)..]; return Kern.Texte.Gibt(neu) ? neu : s; }
-        string Wert(string w) { if (!w.StartsWith('@')) return w; var teile = w[1..].Split('|'); teile[0] = Ich(teile[0]); return "@" + string.Join('|', teile); }
+        string Wert(string w) => w.StartsWith('@') ? string.Join('\n', w.Split('\n').Select(Teil)) : w;
+        string Teil(string w) { if (!w.StartsWith('@')) return w; var teile = w[1..].Split('|'); teile[0] = Ich(teile[0]); return "@" + string.Join('|', teile); }
         return Satz(new TextRef(Ich(t.Schluessel), t.Werte.ToDictionary(x => x.Key, x => Wert(x.Value))));
     }
 
