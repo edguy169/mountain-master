@@ -122,6 +122,48 @@ Keine.
 * **Nachweis.** `Karriere/Expeditionen/Genehmigungen.cs:154-160`.
 * **Vorschlag.** Fragen „Umbuchen für die halbe Gebühr oder verfallen lassen“.
 
+### B16 Nebenjob im Studium wird vom Spiel gesetzt (K63, Konzeptzeile 1731)
+- **Fehlt:** Neben dem Studium geht laut Konzept einfache Teilzeitarbeit. Ob und wie viele Tage, kann der Spieler nicht wählen. Das Spiel setzt selbst 11 Tage (`Geld/GeldBeruf.cs:64, 81, 188`, dort als Annahme vermerkt). `Geldthema.SetzeNebenjob` (`GeldBeruf.cs:196`) rufen nur Prüfungen.
+- **Der Spieler merkt:** Auf der Arbeitsseite gibt es nur „kündigen“ oder einen anderen Beruf, der das Studium beendet. Auf der Wochenseite steht an Werktagen nur „Student“.
+- **Nachweis (nachgestellt):** Probelauf als Student, Seiten `karriere_arbeit` und `karriere_woche` ausgelesen.
+- **Wo noch:** Lehre und Schule nicht geprüft.
+- **Vorschlag:** Auf der Arbeitsseite wählen lassen, ob man nebenher gar nicht, wenig oder viel arbeitet.
+
+### B17 Alpenverein kann man nicht beitreten (K198 aus dem Teil von 5A, Konzeptzeile 9883)
+- **Fehlt:** Mitgliedschaft für 50 M im Jahr, eine Rettung im Jahr in den Alpen, Hütten halber Preis. `Geldthema.SetzeAlpenverein` (`Geld/GeldKredit.cs:117`) rufen nur Prüfungen. Selbsttätig treten nur die Leute des Spiels bei (`GeldHaushalt.cs:365`), für den Spieler endet die Jahresfrage vorher.
+- **Der Spieler merkt:** Der Alpenverein kommt nirgends vor.
+- **Nachweis:** Gelesen. Kein Text dazu in `texte/en*.json`, Suche über alle Karriereseiten im Probelauf ohne Treffer.
+- **Wo noch:** keine.
+- **Vorschlag:** Eintrag auf der Arbeits- oder Wohnungsseite, beitreten und austreten.
+
+### B18 Tabletten kann der Spieler nicht nehmen (Konzeptzeilen 1356 bis 1378)
+- **Fehlt:** Schmerzmittel und Aufputschmittel am Berg. `Spielkern.NimmTablette` (`Leiten/SpielkernLeiten.cs:253`) und `Bergtour.NimmTablette` (`BergtourHelfen.cs:42-44`) rufen nur Prüfungen. Das selbsttätige Einnehmen schließt den Spieler aus (`ExpeditionLager.cs:86`).
+- **Der Spieler merkt:** Medizin liegt im Gepäck, aber es gibt keinen Knopf dafür.
+- **Nachweis:** Gelesen. Kein Knopf und kein Text in Seiten, `texte` und `oberflaeche`.
+- **Wo noch:** Tour und Expedition.
+- **Vorschlag:** Knopf beim Ausruhen, sobald Medizin dabei ist.
+
+### B19 Freigepäck je Fahrzeug zählt nie (K170, K171 aus dem Teil von 5A, dort „Stimmt“)
+- **Fehlt:** Wie viel frei mitgeht, hängt laut Konzept vom Fahrzeug ab. `Reiseregeln.Freigepaeck` wird von keiner Rechnung gerufen. `Geld/GeldFahrt.cs:73` berechnet fest 80 kg Übergepäck, geteilt durch 4, je Person.
+- **Der Spieler merkt:** Mit großem Auto, Schiff oder Flugzeug kostet das Gepäck gleich.
+- **Nachweis:** Gelesen.
+- **Wo noch:** alle Reisen mit Expeditionsgepäck.
+- **Vorschlag:** Freigrenze des gewählten Fahrzeugs abziehen.
+
+### B20 Verletzt nach Hause fehlt (Konzeptzeilen 4796 bis 4815, nicht in der Liste)
+- **Fehlt:** Krankenhaus ab „schwer“, ein Begleiter, schwer Verletzte müssen fliegen, liegend braucht zwei Plätze, ohne Versicherung zahlt man das Krankenhaus im Ausland selbst. `Heimwegregeln.Verletzt` (`Notfall/Heimweg.cs:83`) wird nie gerufen, und im Geld gibt es keine Krankenhausrechnung.
+- **Der Spieler merkt:** Nach einem schweren Unfall kostet die Heimreise nichts Besonderes, die Versicherung macht dabei keinen Unterschied.
+- **Nachweis:** Gelesen. Nur die Sperrtage zu Hause gibt es (`LeuteGesundheit`).
+- **Wo noch:** Tour und Expedition.
+- **Vorschlag:** Die vorhandene Regel bei der Heimreise rufen und die Rechnung buchen.
+
+### B21 Flug zum Basislager entscheidet das Spiel (K159, K161 aus dem Teil von 5A, dort „Stimmt“, Konzeptzeilen 2958 bis 2966)
+- **Fehlt:** Wahl zwischen Fliegen und Gehen mit dem Nachteil, dass die Höhenanpassung fehlt, und die Möglichkeit, nur Material fliegen zu lassen. `ZeitthemaReisen.cs` (Plan, um Zeile 70 bis 87) fliegt selbst, wenn es schneller ist und sich rechnet. Material allein fliegt nie (`Bergflugregeln.MaterialKg` wird nie benutzt).
+- **Der Spieler merkt:** Er wird nicht gefragt und bezahlt den Flug mit.
+- **Nachweis (nachgestellt ohne Knöpfe):** Probelauf mit viel Geld, bei 161 Zielen ist die Reise kürzer als der Fußmarsch, ohne Rückfrage.
+- **Wo noch:** Touren mit denselben Zielen.
+- **Vorschlag:** Auf der Planungsseite wählen lassen, mit Preis, gesparten Tagen und dem Hinweis auf die Höhe.
+
 ## Schwere C
 
 | Nr | Regel | Was fehlt oder stört | Nachweis | Vorschlag |
@@ -134,6 +176,10 @@ Keine.
 | C6 | K364 | Eine zweite Fassung nimmt das erste Urteil nie zurück | `Beziehungen/NachDerTour.cs`, `Tricks.cs:351` | Beim vertrauteren Erzähler neu urteilen |
 | C7 | K355 | Lange im Zelt wirkt nicht stärker, nur einmal ab 3 Sturmtagen | `Leiten/Zusammenhalt.cs:33`, `ExpeditionTag.cs:536` | Je weiterem Tag noch einmal |
 | C8 | K411, K431 | Bei Leuten des Spiels wechselt die Bedeutung des Kletterns nur beim großen Traum, nicht schon bei verbauten Touren | `Planung/PlanungSaison.cs:52` und `:120` | Wie im Konzept zwei Stufen |
+| C9 | (Sammelziele) | Der Stand der Sammelziele wird nie gezeigt (das Konzept verlangt die Anzeige nicht ausdrücklich) | `Ruhm/RuhmTouren.cs:171`, nur Prüfungen | Im Tagebuch zeigen |
+| C10 | K161 | Bei Verspätung auf der Reise kommt der Satz (Anschluss verpasst, Straße gesperrt) nie, das Ereignis hört niemand | `Zeit/ZeitthemaReisen.cs:106` | Satz in der Reiseszene |
+| C11 | (Konzept Seite 186) | Der Hinweis, dass man in den Staatskader kann, erscheint nie | `NeuerKletterer.cs:191`, nur Prüfungen | Beim Erzeugen zeigen |
+| C12 | (Konzeptzeilen 4491 und 4534) | Wird das Geld auf der Expedition knapp (Hochträger heimschicken oder zahlen), kommt nie vor | `Krisenregeln.cs:88`, nur Prüfungen. Ob das Geld unterwegs überhaupt knapp werden kann, ist offen | Regel anschließen oder streichen |
 
 ## Verdacht oder offen
 
