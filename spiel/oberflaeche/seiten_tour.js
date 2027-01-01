@@ -123,7 +123,7 @@
       h('div', '.mitte', null, [
         bergzeichnung(d.berg),
         h('section', '.kasten.team', null, [
-          kastenkopf(t('seite.expedition_team')),
+          kastenkopf(t('seite.expedition_team'), d.einteilen ? B.klein(d.einteilen, s(e, 'einteilen'), 'einteilen') : null),
           h('div', '.gruppen' + (d.gruppen.length > 2 || d.gruppen.reduce(function (n, g) { return n + g.leute.length; }, 0) > 6 ? '.viele' : ''), { id: 'gruppen' }, d.gruppen.map(function (g) {
             return h('div', '.gruppe', null, [
               h('div', '.ort', null, g.ort),

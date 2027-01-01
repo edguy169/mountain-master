@@ -87,6 +87,7 @@ public interface ISeitenwerte
     string JetztErledigen(int nr, int knopf);
     void LagerplatzTu(int feld); void LeiterWaehlen(int nr); bool Umbesetzt { get; } string UmbesetztWeiter(); string UmbesetzenAbbrechen();
     string Vorspulen(string wie);
+    void SelbstEinteilen();
     bool MorgenOeffnen(int gruppe);
     JsonObject Morgen();
     void MorgenPerson(string id);
