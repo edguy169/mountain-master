@@ -111,7 +111,18 @@ async def main():
                 await q.click();await fe.ruhe()
                 if await fe.g.locator('#ueber button:has-text("Load")').count():await bild('bericht_laden_frage',['ende']);await klick('#ueber button:has-text("Load")')
                 await fe.g.wait_for_timeout(800);y=await bild('bericht_nach_laden',['ende']);print('gleich',y['seite']==x['seite'],y['text']==x['text'],flush=True)
-        for n,f in (('f1',f1),('f2',f2),('f3',f3),('f4',f4),('f5',f5),('f6',f6),('f7',f7),('f8',f8),('f9',f9),('f10',f10),('f11',f11),('f12',f12),('f13',f13),('f14',f14),('f15',f15)):
+        async def f16():          # alter Fund 132: Einstellungen lassen sich nicht speichern
+            d=tempfile.mkdtemp(prefix='r9u_');os.mkdir(d+'/einstellungen.json.neu')
+            s=await fe.neu('1',ordner=d);await klick('[data-merk=einstellungen]');await klick('#seite button.pfeil >> nth=3') if await fe.g.locator('#seite button.pfeil').count()>3 else await klick('#seite button[data-merk$="1"]');await bild('einst_nicht_gespeichert',['normal'])
+        async def f17():          # alter Fund 74: eine Karte ist kaputt (Kopie des Projekts mit einer kaputten Datei)
+            alt=P.REPO;P.REPO=K.R9+'/wz/mountain-master'
+            try:await fe.neu('1');await bild('karte_kaputt',['normal'])
+            finally:P.REPO=alt
+        async def f18():          # alter Fund 34: früh aufgegebenes Abenteuer, zeigt die Karte nur den gegangenen Teil?
+            await laden(ordner_von(ab));await klick('[data-merk=sonst_umkehren]')
+            if await fe.g.evaluate('!document.getElementById("ueber").hidden'):await klick('#ueber button:not(.kreuz)')
+            await bis_bericht(300);await bild('abenteuer_aufgegeben',['ende'])
+        for n,f in (('f1',f1),('f2',f2),('f3',f3),('f4',f4),('f5',f5),('f6',f6),('f7',f7),('f8',f8),('f9',f9),('f10',f10),('f11',f11),('f12',f12),('f13',f13),('f14',f14),('f15',f15),('f16',f16),('f17',f17),('f18',f18)):
             if not os.environ.get('NUR') or n in os.environ['NUR'].split():await fall(n,f)
         await fe.zu();await b.close()
 asyncio.run(main())

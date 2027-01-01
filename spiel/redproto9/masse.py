@@ -49,7 +49,7 @@ async def main():
                 erg['seite']=(await fe.sehen())['seite']
                 erg['lauf']=await fe.g.evaluate(LAUF)
                 await fe.g.screenshot(path=f'{AUS}/{name}_{SPRACHE}.jpg',type='jpeg',quality=80)
-                if SPRACHE=='en':
+                if True:   # Größen in beiden Sprachen
                     basis=await fe.g.evaluate(AUFBAU);erg['groessen']={}
                     for w,h in GROESSEN:
                         await fe.g.set_viewport_size(dict(width=w,height=h));await fe.g.wait_for_timeout(250)

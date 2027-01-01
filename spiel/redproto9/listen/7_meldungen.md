@@ -1,6 +1,6 @@
 # Liste 7, Meldungen und Fragen
 
-2347 Meldungen mit 4938 Fassungen. 1589 am Bildschirm gesehen, 704 nicht ausgelöst, gelesen, 54 nur Platzhalter.
+2347 Meldungen mit 4938 Fassungen. 1590 am Bildschirm gesehen, 703 nicht ausgelöst, gelesen, 54 nur Platzhalter.
 
 „gelesen“ heißt: den englischen Wortlaut der ersten Fassung gelesen, Platzhalter in allen Fassungen und beiden Sprachen maschinell verglichen (alle gleich). Wie die Meldung im Spiel aussieht, ist damit nicht geprüft.
 
@@ -483,7 +483,7 @@ Wer, was, warum, Reihenfolge und mehrere gleichzeitig sind an den gesehenen Meld
 | einstellungen.meter | Metres and Celsius | 1 | am Bildschirm gesehen | ok |
 | einstellungen.name_de | Deutsch | 1 | am Bildschirm gesehen | ok |
 | einstellungen.name_en | English | 1 | am Bildschirm gesehen | ok |
-| einstellungen.nicht_gespeichert | The settings could not be saved. They only last until you close the game. | 1 | nicht ausgelöst, Wortlaut gelesen | ok |
+| einstellungen.nicht_gespeichert | The settings could not be saved. They only last until you close the game. | 1 | am Bildschirm gesehen | ok |
 | einstellungen.sprache | Language | 1 | am Bildschirm gesehen | ok |
 | einstellungen.titel | Settings | 1 | am Bildschirm gesehen | ok |
 | einstellungen.vollbild | Full screen | 1 | am Bildschirm gesehen | ok |
