@@ -47,7 +47,7 @@ public sealed class Berggruppe
     /// <summary>Sind sie im Auftrag einer Expedition unterwegs?</summary>
     public bool Auftrag { get; init; }
     /// <summary>Leitet jemand, der nicht dabei ist? Nach ihm richtet sich, wer sich an Absprachen hält (P177).</summary>
-    public Person? Leiter { get; init; }
+    public Person? Leiter { get; internal set; }
 
     public required Weg Auf { get; set; }
     /// <summary>Der geplante Abstieg vom Ziel. Hört der Aufstieg mitten in der Wand auf, setzt ihn die Tour beim Losgehen selbst: Dann wird auf derselben Linie abgeseilt (P340).</summary>

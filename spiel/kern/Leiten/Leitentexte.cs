@@ -13,7 +13,7 @@ public static class Leitentexte
     };
     private static readonly string[] Expeditionsstands =
     {
-        "leiten.stand_laeuft", "leiten.stand_fertig", "leiten.stand_zeit_vorbei", "leiten.stand_nach_unglueck", "leiten.stand_keiner_mehr", "leiten.stand_zu_gefaehrlich", "leiten.stand_ohne_ausweg", "leiten.stand_alle_tot", "expedition.stand_zeit_reicht_nicht", "expedition.stand_kleineres_ziel",
+        "leiten.stand_laeuft", "leiten.stand_fertig", "leiten.stand_zeit_vorbei", "leiten.stand_nach_unglueck", "leiten.stand_keiner_mehr", "leiten.stand_zu_gefaehrlich", "leiten.stand_ohne_ausweg", "leiten.stand_alle_tot", "expedition.stand_zeit_reicht_nicht", "expedition.stand_kleineres_ziel", "expedition.stand_abgebrochen",
     };
     private static readonly string[] Auswegarts =
     {

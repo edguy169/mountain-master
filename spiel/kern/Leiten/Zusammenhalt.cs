@@ -42,7 +42,7 @@ public sealed class Zusammenhalt
     }
 
     private static JsonArray Feld(Dictionary<(int, int), int> d) => new(d.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key.Item1, x.Key.Item2, x.Value)).ToArray());
-    public JsonObject? Speichern() => _streit.Count + _tage.Count + _hatte.Sum(h => h.Count) + _tote.Count == 0 ? null : new() { ["streit"] = Feld(_streit), ["tage"] = Feld(_tage), ["woche"] = _woche.DayNumber, ["hatte"] = new JsonArray(_hatte.Select(h => (JsonNode?)new JsonArray(h.Order().Select(n => (JsonNode?)n).ToArray())).ToArray()), ["tote"] = new JsonArray(_tote.Select(n => (JsonNode?)n).ToArray()) };
+    public JsonObject? Speichern() => _streit.Count + _tage.Count + _hatte.Sum(h => h.Count) + _tote.Count == 0 && _woche == default ? null : new() { ["streit"] = Feld(_streit), ["tage"] = Feld(_tage), ["woche"] = _woche.DayNumber, ["hatte"] = new JsonArray(_hatte.Select(h => (JsonNode?)new JsonArray(h.Order().Select(n => (JsonNode?)n).ToArray())).ToArray()), ["tote"] = new JsonArray(_tote.Select(n => (JsonNode?)n).ToArray()) };
     public void Laden(JsonObject? o)
     {
         if (o is null) return; static void In(JsonNode? n, Dictionary<(int, int), int> d) { foreach (var x in n!.AsArray()) d[(x![0]!.GetValue<int>(), x[1]!.GetValue<int>())] = x[2]!.GetValue<int>(); }

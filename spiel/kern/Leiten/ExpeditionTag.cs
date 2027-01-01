@@ -64,7 +64,9 @@ public sealed partial class Expedition
             case Tagwerk.Suchen: Gang(t, a.Von, bis, .2, true); break;
             case Tagwerk.Hinunter: Hinunter(t, bis); break;
             case Tagwerk.Gipfelgang: Gipfelgang(t); break;
-            case Tagwerk.SeilePruefen: var (schlecht, fort) = Berg.Seile(bis, Heute); if (Gang(t, a.Von, bis, .3, true).Count > 0) { Lager[bis].SeileSeit = 0; Berg.Vorbereitet(bis, Heute); if (schlecht) Melde("berg.altes_fixseil", 11, bis, new[] { t[0].Nummer }); if (fort) Melde("berg.fixseile_weg", 11, bis); Melde("berg.fixseil_ausgebessert", 13, bis, dazu: Nr(t)); } break;
+            case Tagwerk.SeilePruefen:
+                // Ausgebessert wird, was sie finden. Versteckte Schäden übersieht auch, wer gezielt prüft, je nach Risikoeinschätzung (P99, FIX-13, Funde 69 und 125)
+                if (Gang(t, a.Von, bis, .3, true) is { Count: > 0 } prueft) { Lager[bis].SeileSeit = 0; Lager[bis].SeileFraglich = false; var (schaeden, fort) = Berg.PruefeSeile(prueft.Select(x => x.M).ToArray(), bis, Heute); if (schaeden > 0) Melde("berg.altes_fixseil", 11, bis, new[] { t[0].Nummer }); if (fort) Melde("berg.fixseile_weg", 11, bis); if (schaeden > 0 || fort) Melde("berg.fixseil_ausgebessert", 13, bis, dazu: Nr(t)); } break;
             case Tagwerk.Abbauen: Baue(t, a.Nach); break;
         } } finally { if (a.Nach != a.Von) FehltEiner(los); }
     }

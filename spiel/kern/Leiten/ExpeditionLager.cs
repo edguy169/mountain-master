@@ -13,7 +13,7 @@ public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank
 public sealed record Haltangabe(int[] Wer, int Lager = -1);
 
 /// <summary>Was unten über ein Lager bekannt ist.</summary>
-/// <param name="EssenTage">So lange reicht das Essen für die, die zuletzt dort waren, für einen, wenn dort niemand ist.</param>
+/// <param name="EssenTage">So lange reicht das Essen dort für alle, die noch da und am Leben sind (FIX-13, Fund 30).</param>
 /// <param name="Weg">Wie weit der Weg dorthin vorbereitet ist, 0 bis 1.</param>
 public sealed record Lagerblick(int Nr, double Hoehe, bool Steht, double Weg, double Rationen, double EssenTage, int Leute, DateOnly Stand);
 /// <param name="Wo">Wo er zuletzt gemeldet war.</param>
@@ -260,7 +260,7 @@ public sealed partial class Expedition
     public Lagebild Lage(int fuer)
     {
         var x = Von(fuer); var auf = Vorschlag().ToDictionary(a => a.Wer); DateOnly T(int n) => Beginn.AddDays(n);
-        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, g.Leute), g.Leute, T(g.Tag)); }).ToArray(),
+        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, Da.Count()), g.Leute, T(g.Tag)); }).ToArray(),
             Berg.Vorhersage(Heute, 5, x.M.Koerper.Koennen(Faehigkeit.Risiko)), Leute.Where(o => !o.Heim).Select(o => { bool da = o.Wo == x.Wo; return new Leuteblick(o.Nummer, da ? o.Wo : o.GemeldetWo, da ? Heute : T(o.GemeldetAm), auf.TryGetValue(o.Nummer, out var a) ? a : null, o.Bekannt || o == x ? o.M.Koerper.Hoehenkrankheit : 0, Koerperregeln.Schlimmste(o.M.Koerper), o.M.Lebt); }).ToArray(), TageUebrig, Lager[0].Medizin);
     }
 

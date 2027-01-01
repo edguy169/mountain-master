@@ -28,18 +28,20 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Vor dem Losgehen ohne Lager: wie das Wetter heute und morgen wird.</summary>
+    /// <summary>Gesagt wird, was an einem der Tage oben gegen das Losgehen spricht, für jeden Tag, den die Tour dauert (FIX-13, Fund 96). Ob es zu windig ist, entscheidet der Wind dort, wohin sie wollen.</summary>
     private string Startgrund(Entscheiden.Berggruppe g)
     {
-        var w = Aussichten(2); if (w[0] == Welt.Phase.Sturm) return T("seite.grund_start_sturm");
-        if (w[0] == Welt.Phase.Schlecht) return Wetterursache(g.Feld, Tourtag) is { } was ? T("seite.grund_start_schlecht", ("was", was)) : T("seite.grund_start_wolken");
-        return T(_z.Naechte > 0 && w[1] != Welt.Phase.Gut ? "seite.grund_start_kippt" : "seite.grund_start_gut");
+        int ziel = g.Auf.Stellen.Select(st => st.FeldBis).MaxBy(f => _kern.Gelaende!.Z[f]); var w = Aussichten(Math.Max(2, _z.Naechte + 1)); if (w[0] == Welt.Phase.Sturm) return T("seite.grund_start_sturm");
+        if (Wetterursache(ziel, Tourtag, w[0] == Welt.Phase.Gut) is { } was) return T("seite.grund_start_schlecht", ("was", was)); if (w[0] == Welt.Phase.Schlecht) return T("seite.grund_start_wolken");
+        int kippt = _z.Naechte == 0 ? -1 : w.ToList().FindIndex(p => p != Welt.Phase.Gut); return kippt < 0 ? T("seite.grund_start_gut") : T(w.Skip(kippt).Contains(Welt.Phase.Sturm) ? "seite.grund_start_kippt_sturm" : "seite.grund_start_kippt", ("tag", Fmt.TagMonat(Tourtag.AddDays(kippt))));
     }
 
-    /// <summary>Was heute an diesem Fleck wirklich gegen das Wetter spricht (SPIELTEST-2, Punkt 27): Gewitter, Schnee, Regen oder Wind, das Schlimmste zuerst. Wolken und Nebel allein halten niemanden ab, dann null.</summary>
-    private string? Wetterursache(int feld, DateOnly tag)
+    /// <summary>Was an diesem Tag auf diesem Feld gegen das Wetter spricht: Gewitter, Schnee, Regen, Wind oder Nebel, das Schlimmste zuerst. Wolken allein halten niemanden ab, dann null.</summary>
+    /// <param name="nurSturm">Der Tag ist sonst gut, dann zählt nur ein Sturmwind.</param>
+    private string? Wetterursache(int feld, DateOnly tag, bool nurSturm = false)
     {
         var w = _kern.Welt!; var tags = new[] { 6, 9, 12, 15 }.Select(uhr => w.WetterAn(feld, tag, uhr)).ToArray();
-        string? k = tags.Any(x => x.Gewitter) ? "gewitter" : tags.Any(x => x.SchneeCm > 0) ? "schnee" : tags.Any(x => x.RegenMm > 0) ? "regen" : tags.Any(x => x.Wind >= Welt.Windstufe.Sturm) ? "sturm" : tags.Any(x => x.Wind >= Welt.Windstufe.Kraeftig) ? "windig" : null;
+        string? k = tags.Any(x => x.Wind >= Welt.Windstufe.Sturm) && nurSturm ? "sturm" : nurSturm ? null : tags.Any(x => x.Gewitter) ? "gewitter" : tags.Any(x => x.SchneeCm > 0) ? "schnee" : tags.Any(x => x.RegenMm > 0) ? "regen" : tags.Any(x => x.Wind >= Welt.Windstufe.Sturm) ? "sturm" : tags.Any(x => x.Wind >= Welt.Windstufe.Kraeftig) ? "windig" : tags.Any(x => x.Nebel) ? "nebel" : null;
         return k is null ? null : T("seite.wetter_ursache_" + k);
     }
 
