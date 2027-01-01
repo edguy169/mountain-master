@@ -232,6 +232,14 @@ ZeitthemaReisen.cs|grenze38|85 102 105
 ZeitthemaGefahr.cs|grenze38|24 62
 RuhmWertung.cs|grenze39|106 108 111 114 118
 LeuteKinder.cs|grenze39|90 107 112 114 125
+RuhmTouren.cs|grenze40|159 166
+ZeitthemaGeschichte.cs|grenze40|25
+RuhmRueckblick.cs|grenze40|44
+RuhmPrivat.cs|grenze40|40
+RuhmEreignisse.cs|grenze40|108
+RuhmEhrung.cs|grenze40|27
+LeuteLernen.cs|grenze40|123
+Fernlauf.cs|grenze40|35 63 71 79 157
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
