@@ -52,3 +52,21 @@ F19 C g11: "a good one ... For a moment that is all you want" und im selben Absa
 F20 C Tod: "A fall of 100 m" am Fuß der Route (g04), Höhe und Ort passen nicht zum Bildschirm (g04, g05).
 F21 C Allein: "we won't get back down", "Rope or rappel pitons are missing" obwohl Haken gepackt; Knopf "Add a climber" bei Solo (g04).
 Alt 43 nicht behoben (Stil vor und zurück macht aus Solo wieder "With partners", g04). Alt 46 behoben (Tod mit Datum, Uhr, Ort).
+
+## Spiele 12 bis 19 (1.1.2027)
+12. g12 nur Erkundung (Figur anlegen), zählt nicht.
+13.-15. g13/g14/g15 Saat 212, Eiger West Juli 1985, Figur "Sehr gut" mit 25, 60, 80 Jahren. geladen gleich; Warnungen übergangen; g13 umgekehrt, g14/g15 fast oben, Ende im Tal. Alter wirkt kaum (unter den Deckeln des Konzepts), kein Fund.
+16. g16 Saat 216, K2 Abruzzi Juni 1975 als Mitglied, Sauerstoff ja, ohne Funk. Bis zum Bericht "Too dangerous". Gespeichert nur nach dem Bericht, kein Abbrechen, keine Warnung.
+17. g17 Saat 217, Everest Februar 1980 allein (Dreierteam weigert sich), Umkehr am Basislager.
+18. g18 Saat 217 noch einmal: Basislager, nur warten/biwakieren/umkehren, Erfrierungen, Tod im Basislager, Bericht. geladen gleich (Bericht); Warnungen übergangen.
+19. g19/g19b Saat 1067, Matterhorn März 1965 zu viert ohne Seil, echter Absturz eines Partners (ohne Probe). geladen gleich; Warnungen übergangen; umgekehrt; alle tot; zweimal gleich nachgespielt.
+Spaltensturz: nicht erzeugbar (keine Probe, in den Suchläufen nicht aufgetreten).
+
+## Funde aus Spiel 14 bis 19
+F22 B Partner stürzt: derselbe Absatz sagt "You stand around Mark with your hats in your hands. Nobody is any good at speeches." und "It will be close.", Knopf "Climb down to them", Mark steht als "fallen". Abschied verrät den Tod, bevor jemand bei ihm war. Dazu "hangs there for a while / boots come down" (Fehlversuch-Satz) bei ungehaltenem Sturz. Code: Szenen/Beobachter.cs 184; Entscheiden/BergtourGehen.cs 65. (g19, g19b)
+F23 B "What is the plan? There is still time." und "Shout and signal for help: I feel fine about this." Nach dem zweiten Rufen fallen alle vier ("No strength left to hold on"), Anzeige nur "panic", nie erschöpft, alles um 1 pm. Code: Notfall/BergtourFestsitzen.cs 31-45. (g19, g19b)
+F24 B Um Hilfe rufen gewählt, die Figur klettert stattdessen selbst ab (g14: 3.300 auf 2.900 m, später 2.720 m bis zur Station), ohne Satz dass niemand kommt. Code: Notfall/BergtourFestsitzen.cs 36 (Wage).
+F25 B Expedition endet ohne Ansage mit "Too dangerous" (Tag davor "Good weather is coming"). Code: Leiten/ExpeditionMorgen.cs 178-181. (g16)
+F26 C "We can see you, says the radio." obwohl Funk "No". Code: Leiten/ExpeditionLager.cs 255. (g16)
+F27 B Everest Februar, erster Bildschirm am Basislager: kein "Go on", "You stand in a blind alley", Essen 13 Tage bei 32 Nächten Plan, danach Tod durch Kälte im eigenen Basislager (nur Biwaksack, kein Zelt). (g17, g18)
+F28 C Bericht "Injuries and frostbite: none" trotz erfrorener Zehen, weil Tote nicht mitzählen. Code: Szenen/Tourende.cs 57, Expedition SpielwerteExpedition.cs 510. (g18)
