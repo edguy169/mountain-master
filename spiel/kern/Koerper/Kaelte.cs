@@ -82,7 +82,7 @@ public sealed partial class Koerperregeln
     /// </summary>
     /// <param name="luft">Die Luft so viele Stunden nach jetzt.</param>
     /// <param name="merkt">So weit voraus merkt er einen Umschwung. Danach glaubt er, dass der Wind so bleibt, wie kalt die Nacht wird, weiß er.</param>
-    public int KaltNach(Koerper k, double stunden, Kaelteort ort, Func<double, Umgebung> luft, double merkt, bool flasche, Rastplatz? platz = null)
+    public Kaeltefolge KaltNach(Koerper k, double stunden, Kaelteort ort, Func<double, Umgebung> luft, double merkt, bool flasche, Rastplatz? platz = null)
     {
         bool trocken = platz?.Kunstfaser ?? false, sack = platz is { Schlafsack: not Schlafsack.Keiner } && !k.OhneEssen;
         double fuss = k.FrostFuesse, hand = k.FrostHaende, kalt = k.Unterkuehlung, mal = k.FrostGlueck > 0 ? (_frostGlueckVon + _frostGlueckBis) / 2 / k.FrostGlueck : 1; Umgebung? dort = null;
@@ -92,7 +92,7 @@ public sealed partial class Koerperregeln
             double f = FrostJeStunde(k, ort, u, flasche, false, trocken) * mal, a = FrostJeStunde(k, ort, u, flasche, true, trocken) * mal; bool warm = ort is Kaelteort.Zelt or Kaelteort.Warm || Zeile(u.Gefuehlt) == 0;
             fuss = Math.Max(0, fuss + h * (f > 0 ? f : warm ? -_warmJeStunde : 0)); hand = Math.Max(0, hand + h * (a > 0 ? a : warm ? -_warmJeStunde : 0)); kalt = Math.Clamp(kalt + h * AuskuehlenJeStunde(k, ort, u, trocken, sack), 0, 100);
         }
-        return Math.Min(3, Math.Max((int)StufeAb(_unterkuehltAb, kalt), Math.Min(2, (int)StufeAb(_erfrorenAb, Math.Max(fuss, hand)))));
+        int erfroren = (int)StufeAb(_erfrorenAb, Math.Max(fuss, hand)); return new(Math.Min(3, Math.Max((int)StufeAb(_unterkuehltAb, kalt), Math.Min(2, erfroren))), Math.Min(3, erfroren));
     }
 
     /// <summary>Kälte und Nässe über diese Stunden. Wird er mittendrin nass oder trocken, zählt jeder Teil für sich.</summary>

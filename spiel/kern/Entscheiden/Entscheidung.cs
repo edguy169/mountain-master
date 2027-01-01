@@ -22,12 +22,13 @@ public sealed class Entscheidung
         if (m.Summe is double s) g += R.JePunktZuSchwer * Math.Max(0, -s) + R.JeFehlversuch * m.Fehlversuche;
         double hoff = p.Wesen.Hat(Wesen.Optimistisch) ? .85 : p.Wesen.Hat(Wesen.Pessimistisch) ? 1.15 : 1;
         g += hoff * (R.Wetter(m.Wetter) + R.Rueckweg(m.Rueckweg) + (m.Nacht ? R.Nacht : 0));
-        g += R.Verletzung(p.Verletzt) + R.Kaelte(Math.Max(p.Kalt, m.KaltDanach)) + R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach)) + R.HoeheOben(m.KrankOben);
+        int verletzt = Math.Max(p.Verletzt, m.KaltDanach.Erfroren);          // schwere Erfrierungen sind eine schwere Verletzung, auch wenn sie erst noch kommen (EICHEN-N Punkt 7)
+        g += R.Verletzung(verletzt) + R.Kaelte(Math.Max(p.Kalt, m.KaltDanach.Kalt)) + R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach)) + R.HoeheOben(m.KrankOben);
         double andere = 0;
         if (gruppe is not null) for (int i = 0; i < gruppe.Count; i++) if (!ReferenceEquals(gruppe[i], p)) andere = Math.Max(andere, R.Andere(gruppe[i].WieSchlimm));
         g += andere + (m.ReichtNicht ? R.ReichtNicht : 0) + (m.VorratKnapp ? R.VorratKnapp : 0) + (m.WegWeit ? R.WegWeit : 0);
         if (m.KeineRettung && p.Wesen.Hat(Wesen.Vorsichtig | Wesen.Aengstlich | Wesen.Verantwortungsbewusst)) g += R.KeineRettung;
-        return Math.Min(100, g * R.Schlimmer(p.Energie, p.Verfassung, p.Verletzt));
+        return Math.Min(100, g * R.Schlimmer(p.Energie, p.Verfassung, verletzt));
     }
 
     /// <summary>Was ihm daran am meisten Sorgen macht, mit denselben Punkten wie in <see cref="Gefahr"/>. Nur zum Erzählen, "geht_gut" heißt, nichts davon (TEXTWERTE).</summary>
@@ -36,7 +37,7 @@ public sealed class Entscheidung
         double andere = 0; if (gruppe is not null) for (int i = 0; i < gruppe.Count; i++) if (!ReferenceEquals(gruppe[i], p)) andere = Math.Max(andere, R.Andere(gruppe[i].WieSchlimm));
         string was = "geht_gut"; double beste = 0; void Zaehle(string w, double punkte) { if (punkte > beste) (was, beste) = (w, punkte); }
         Zaehle("gefaehrlich", R.Chance(m.Chance)); Zaehle("zu_schwer", m.Summe is double s ? R.JePunktZuSchwer * Math.Max(0, -s) + R.JeFehlversuch * m.Fehlversuche : 0); Zaehle("wetter", R.Wetter(m.Wetter)); Zaehle("kraft", Math.Max(R.Rueckweg(m.Rueckweg), p.Energie < 25 ? R.Rueckweg(1) : 0)); Zaehle("zu_spaet", m.Nacht ? R.Nacht : 0);
-        Zaehle("unfall", R.Verletzung(p.Verletzt)); Zaehle("kaelte", R.Kaelte(Math.Max(p.Kalt, m.KaltDanach))); Zaehle("krank", Math.Max(R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach)), R.HoeheOben(m.KrankOben))); Zaehle("andere", andere); Zaehle("vorrat", (m.ReichtNicht ? R.ReichtNicht : 0) + (m.VorratKnapp ? R.VorratKnapp : 0)); Zaehle("weg_weit", m.WegWeit ? R.WegWeit : 0); return was;
+        Zaehle("unfall", R.Verletzung(p.Verletzt)); Zaehle("kaelte", R.Kaelte(Math.Max(p.Kalt, m.KaltDanach.Kalt)) + (m.KaltDanach.Erfroren > p.Verletzt ? R.Verletzung(m.KaltDanach.Erfroren) : 0)); Zaehle("krank", Math.Max(R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach)), R.HoeheOben(m.KrankOben))); Zaehle("andere", andere); Zaehle("vorrat", (m.ReichtNicht ? R.ReichtNicht : 0) + (m.VorratKnapp ? R.VorratKnapp : 0)); Zaehle("weg_weit", m.WegWeit ? R.WegWeit : 0); return was;
     }
     /// <summary>Alle Wörter, die <see cref="Sorge"/> gibt.</summary>
     public static readonly string[] Sorgen = { "geht_gut", "gefaehrlich", "zu_schwer", "wetter", "kraft", "zu_spaet", "unfall", "kaelte", "krank", "andere", "vorrat", "weg_weit" };
