@@ -2,8 +2,8 @@ using System.Text.Json.Nodes;
 
 namespace MountainMaster.Kern.Seiten;
 
-/// <summary>Was das Spiel selbst fragt. Es geht dabei immer um den einen Spielstand.</summary>
-public enum Rueckfragenart { Beenden, BeendenOhneSpeichern, NichtGespeichert, LosgehenErsetzt, SpeichernErsetzt, LadenVerwirft }
+/// <summary>Was das Spiel selbst fragt. Es geht dabei immer um den laufenden Spielstand.</summary>
+public enum Rueckfragenart { Beenden, BeendenOhneSpeichern, NichtGespeichert, LadenVerwirft }
 
 public enum Rueckfragenantwort { SpeichernUndBeenden, OhneSpeichernBeenden, NochEinmal, Ersetzen, Weiterspielen, Zurueck }
 
@@ -30,19 +30,13 @@ public sealed class Rueckfrage
 /// <summary>Zeigt die offene Frage über der Seite, auf der man gerade ist.</summary>
 public sealed class RueckfrageSeite : WerteSeite
 {
-    public RueckfrageSeite(Spielkern kern) : base(kern, Seitennamen.Rueckfrage, "Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge",
+    public RueckfrageSeite(Spielkern kern) : base(kern, Seitennamen.Rueckfrage, "Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn beim Laden etwas verloren ginge",
         new Angabe("titel", Typ.Text, "die Frage"),
         new Angabe("text", Typ.Text, "was man dazu wissen muss, sonst leer"),
         new Angabe("antworten", Typ.Liste, "Texte der Antworten"))
     {
         Auswahl("antwort", "Eine Antwort (Antwort zeige, beim Beenden keine)", d => kern.BeantworteRueckfrage(kern.Rueckfrage?.Antworten.ElementAtOrDefault(Zahl(d, "nr")) ?? Rueckfragenantwort.Zurueck), new Angabe("nr", Typ.Zahl, "Nummer der Antwort"));
         Auswahl("schliessen", "Das Kreuz, zählt wie Zurück (Antwort zeige)", _ => kern.BeantworteRueckfrage(kern.Rueckfrage?.Antworten[^1] ?? Rueckfragenantwort.Zurueck));
-    }
-
-    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
-    {
-        base.BeiAuswahl(art, daten, bruecke);
-        Kern.NachRueckfrage();
     }
 
     protected override JsonObject Werte()
@@ -53,9 +47,8 @@ public sealed class RueckfrageSeite : WerteSeite
         f.Gesehen = true;
         string text = f.Art switch
         {
-            Rueckfragenart.LosgehenErsetzt or Rueckfragenart.SpeichernErsetzt => T("seite.rueckfrage_ersetzt"),
             Rueckfragenart.LadenVerwirft => T("seite.rueckfrage_laden_text"),
-            Rueckfragenart.Beenden => Kern.AndereTourGespeichert ? T("seite.rueckfrage_ersetzt") : "",
+            Rueckfragenart.Beenden => "",
             _ => Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
         };
         return new JsonObject
@@ -64,8 +57,7 @@ public sealed class RueckfrageSeite : WerteSeite
             {
                 Rueckfragenart.Beenden => T("seite.rueckfrage_beenden"),
                 Rueckfragenart.BeendenOhneSpeichern or Rueckfragenart.NichtGespeichert => T("seite.rueckfrage_nicht_gespeichert"),
-                Rueckfragenart.LadenVerwirft => T("seite.rueckfrage_laden"),
-                _ => T("seite.rueckfrage_andere_tour"),
+                _ => T("seite.rueckfrage_laden"),
             },
             ["text"] = text,
             ["antworten"] = new JsonArray(f.Antworten.Select(a => (JsonNode?)JsonValue.Create(a switch
@@ -73,7 +65,7 @@ public sealed class RueckfrageSeite : WerteSeite
                 Rueckfragenantwort.SpeichernUndBeenden => T(f.Art == Rueckfragenart.Beenden ? "seite.rueckfrage_speichern_beenden" : "seite.rueckfrage_noch_einmal"),
                 Rueckfragenantwort.OhneSpeichernBeenden => T("seite.rueckfrage_ohne_speichern"),
                 Rueckfragenantwort.NochEinmal => T("seite.rueckfrage_noch_einmal"),
-                Rueckfragenantwort.Ersetzen => T(f.Art == Rueckfragenart.LadenVerwirft ? "seite.menue_laden" : f.Art == Rueckfragenart.LosgehenErsetzt ? "seite.packliste_los" : "seite.rueckfrage_trotzdem"),
+                Rueckfragenantwort.Ersetzen => T("seite.menue_laden"),
                 Rueckfragenantwort.Weiterspielen => T("seite.rueckfrage_weiterspielen"),
                 _ => T("allgemein.zurueck"),
             })).ToArray()),

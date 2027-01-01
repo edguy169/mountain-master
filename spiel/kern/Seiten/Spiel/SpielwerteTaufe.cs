@@ -39,6 +39,7 @@ public sealed partial class Spielwerte
         if (_t.Bericht is not { Erste: true, Linie: { } l }) return; name = SaubererName(name); _t.Taufhinweis = ""; if (name.Length == 0) return; if (NameVergeben(name, l)) { _t.Taufhinweis = T("seite.bericht_name_vergeben"); return; }
         l.Name = name; foreach (var x in _z.Linien.Gemerkt.Append(_z.Linien.Gewaehlt).OfType<Planlinie>().Where(x => SelbeLinie(x, l))) x.Name = name;
     }
+    public string Bergname(string gebiet, string berg) => _ziele?.Gebiete.FirstOrDefault(g => g.Karte == gebiet)?.Berge.FirstOrDefault(b => b.Id == berg) is { } b ? _kern.Bergnamen.Ort(gebiet, b.Name, Englisch) : "";
     public (string Name, string Ort) Standtitel
     {
         get

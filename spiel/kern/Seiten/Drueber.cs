@@ -16,13 +16,13 @@ public sealed class MenueSeite : WerteSeite
         new Angabe("gespeichert", Typ.Wahrheit, "ja, direkt nach dem Speichern"),
         new Angabe("meldung", Typ.Text, "fertiger Text, wenn Speichern oder Laden nicht ging, sonst leer"))
     {
-        Auswahl("speichern", "Save (Antwort werte, oder zeige mit einer Frage)", _ =>
+        Auswahl("speichern", "Save (Antwort werte)", _ =>
         {
-            string? frage = kern.SpeichereVonHand();
-            _gespeichert = frage is null && !kern.SpeichertVonSelbst && kern.SpielstandProblem is null && kern.KannSpeichern;
-            return frage;
+            kern.SpeichereVonHand();
+            _gespeichert = !kern.SpeichertVonSelbst && kern.SpielstandProblem is null && kern.KannSpeichern;
+            return null;
         });
-        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
+        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, der Liste oder einer Frage, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
         Auswahl("ordner", "Den Ordner mit den Spielständen aufmachen (keine Antwort)", _ => { kern.ZeigeOrdner(); return Nichts; });
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit (keine Antwort, oder zeige mit einer Frage)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
@@ -35,12 +35,45 @@ public sealed class MenueSeite : WerteSeite
         {
             ["von_selbst"] = Kern.SpeichertVonSelbst,
             ["kann_speichern"] = Kern.KannSpeichern && !Kern.SpeichertVonSelbst,
-            ["kann_laden"] = Kern.KannLaden && !Kern.SpeichertVonSelbst,
+            ["kann_laden"] = Kern.KannLaden && (!Kern.SpeichertVonSelbst || Kern.Spielstaende.Any(x => x.Kennung != Kern.Standkennung)),
             ["gespeichert"] = _gespeichert,
             ["meldung"] = Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
         };
         _gespeichert = false;
         return w;
+    }
+}
+
+/// <summary>Alle Spielstände, einzelne Touren und Karrieren, der zuletzt gespeicherte zuerst (Anfrage 7). Die Liste liegt über der Seite, auf der man ist.</summary>
+public sealed class StaendeSeite : WerteSeite
+{
+    public StaendeSeite(Spielkern kern) : base(kern, Seitennamen.Staende, "Alle Spielstände",
+        new Angabe("staende", Typ.Liste, "je id, art (fertiger Text, Tour oder Karriere), name, wo (Berg und Tag im Spiel), wann (wann gespeichert), jetzt (ja, wenn er gerade läuft), geht (ja, wenn man ihn laden kann), grund (warum nicht, sonst leer) und kopie (ja, wenn man ihn kopieren kann)"),
+        new Angabe("meldung", Typ.Text, "fertiger Text, wenn das Laden nicht ging, sonst leer"))
+    {
+        Auswahl("laden", "Einen Spielstand laden (Antwort zeige, auch mit einer Frage, oder werte mit einer Meldung)", d => kern.LadeVonHand(Text(d, "id")), new Angabe("id", Typ.Text, "Kennung"));
+        Auswahl("kopieren", "Einen Spielstand kopieren, nicht bei endgültigem Tod (Antwort werte)", d => { kern.KopiereStand(Text(d, "id")); return null; }, new Angabe("id", Typ.Text, "Kennung"));
+        Auswahl("schliessen", "Das Kreuz (Antwort zeige mit der Seite darunter)", _ => kern.Ablauf.Seite);
+    }
+
+    protected override JsonObject Werte()
+    {
+        string T(string s, params (string, object)[] w) => Kern.Texte.Hole(s, w); var f = Kern.Formate; bool laeuft = Kern.Werte.TourLaeuft || Kern.Karrierewelt is not null || Kern.Kindheit is not null;
+        string Tag(string t) => DateOnly.TryParseExact(t, "yyyy-MM-dd", out var d) ? f.TagMonatJahr(d) : DateOnly.TryParseExact(t, "yyyy-MM", out var m) ? f.MonatJahr(m.Month, m.Year) : "";
+        return new JsonObject
+        {
+            ["staende"] = new JsonArray(Kern.Spielstaende.Select(k =>
+            {
+                var a = k.Angaben; bool jetzt = laeuft && k.Kennung == Kern.Standkennung, kind = k.Art == Spielart.Tour && a is { Gebiet.Length: 0, Laeuft: true }, selbst = jetzt && Kern.SpeichertVonSelbst; string berg = a is { Berg.Length: > 0 } ? Kern.Werte.Bergname(a.Gebiet, a.Berg) : "";
+                return (JsonNode?)new JsonObject
+                {
+                    ["id"] = k.Kennung, ["art"] = T(k.Art == Spielart.Karriere ? "seite.staende_karriere" : kind ? "seite.staende_kindheit" : a is { Laeuft: false } ? "seite.staende_tour_vorbei" : "seite.staende_tour"), ["name"] = a is { Name.Length: > 0 } ? a.Name : k.Lesbar ? T("seite.staende_ohne_name") : k.Kennung,
+                    ["wo"] = string.Join(", ", new[] { berg, a is null ? "" : Tag(a.Tag) }.Where(x => x.Length > 0)), ["wann"] = T("seite.staende_gespeichert", ("tag", f.TagMonatJahr(DateOnly.FromDateTime(k.Gespeichert))), ("uhr", k.Gespeichert.ToString("HH:mm", System.Globalization.CultureInfo.InvariantCulture))),
+                    ["jetzt"] = jetzt, ["geht"] = k.Lesbar && !selbst, ["grund"] = !k.Lesbar ? T("seite.staende_unlesbar") : selbst ? T("seite.staende_laeuft") : "", ["kopie"] = k.Lesbar && a is { Endgueltig: false },
+                };
+            }).ToArray()),
+            ["meldung"] = Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
+        };
     }
 }
 

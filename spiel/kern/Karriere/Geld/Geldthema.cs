@@ -25,6 +25,7 @@ public sealed partial class Geldthema : Thema, IGeld
         Auf<Geburtstag>(m => { if (_geld.Finde(m.Wer) is not null) Jahresfrage(m.Wer); });
         Auf<MonatVorbei>(m => { if (K.SpielerLebt) SpielerMonat(m.Jahr, m.Monat); });
         VerbindeKonto(); VerbindeBeruf(); VerbindeUrlaub(); VerbindeFuehren(); VerbindeHaushalt(); VerbindeAusruestung(); VerbindeFahrt(); VerbindeGeber();
+        VerbindeErbe();
         // Zuletzt, damit alle Teile noch wissen, wem etwas gehörte
         Auf<Gestorben>(m => _geld.Entferne(m.Wer));
     }
@@ -43,14 +44,21 @@ public sealed partial class Geldthema : Thema, IGeld
     protected override void SpielerWechselt(int alt, bool kannteWelt) { _buchungen.Clear(); _ratNein.Clear(); (_sorgeAm, _arbeitAm) = (0, 0); foreach (int w in new[] { alt, K.Spieler }) if (K.Bestand.Lebt(w)) Rechne(w, _geld[w]); }
     private bool IstSpieler(int wer) => wer == K.Spieler && wer != 0;
 
+    /// <summary>Womit jemand anfängt, gewürfelt nach dem Beruf. Mit den Jahren hat man mehr gespart, und wo das Leben billig ist, entsprechend weniger (P158, RED3-K, R20).</summary>
+    private int Gespart(Kletterer k, string beruf)
+    {
+        string land = R.Land(k, K.Heute.Year); var (von, bis) = R.Erspartes(R.Staatsland(land, K.Heute.Year) ? Berufe.Staat : beruf);
+        return (int)Math.Round((int)Wuerfel.RandInt(von, bis) * R.SparfaktorAlter(k.Alter(K.Heute)) * R.Lebenskosten(land, K.Heute.Year));
+    }
+    /// <summary>Der Spieler hat sich am Anfang einen Beruf ausgesucht. Das Geld wird dafür gewürfelt wie bei allen anderen.</summary>
+    public void BeginneMit(int wer, string beruf) { _ = K.Regeln.Beruf(beruf); BeginneMit(wer, beruf, 0); var g = _geld[wer]; g.Stand = Gespart(Wer(wer), g.Beruf); g.SchuldenSeit = null; Rechne(wer, g); }
+
     protected override void Kommt(Mensch p)
     {
         var g = new Geldstand { Seit = K.Heute };
         _geld[p.Nummer] = g;
         ErsterBeruf(p, g);
-        var (von, bis) = R.Erspartes(R.Staatsland(Land(p.Nummer), K.Heute.Year) ? Berufe.Staat : g.Beruf);
-        // Mit den Jahren hat man mehr gespart, und wo das Leben billig ist, entsprechend weniger (P158, RED3-K, R20)
-        g.Stand = (int)Math.Round((int)Wuerfel.RandInt(von, bis) * R.SparfaktorAlter(p.Kletterer.Alter(K.Heute)) * R.Lebenskosten(Land(p.Nummer), K.Heute.Year));
+        g.Stand = Gespart(p.Kletterer, g.Beruf);
         foreach (var t in K.Leute.Vorgeschichte(p.Nummer)) g.WarSchwer = Math.Max(g.WarSchwer, t.Stufe);
         KommtHaushalt(p, g);
         KommtAusruestung(p, g);

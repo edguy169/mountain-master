@@ -72,15 +72,42 @@ async def kind(neu,ok,ordner):
 
 async def anfang(neu,ok,ordner):
     async def tun(s,g,ok,bild,wie):
-        await s.klick(merk='karriere',nach='karriere');await bild('new_career');await s.klick(merk='tod_ja');ok(await g.locator('[data-merk=tod_ja][aria-pressed=true]').count()==1,f'{wie}: endgültiger Tod gewählt');await s.klick(merk='erwachsen',nach='heimat')
-        if not await g.locator('[data-merk=geld1]').count():await bild('state_squad')
+        await s.klick(merk='karriere',nach='karriere');ok(await g.locator('.anfang').count()==2,f'{wie}: zwei Anfänge');await bild('new_career');await s.klick(merk='tod_ja');ok(await g.locator('[data-merk=tod_ja][aria-pressed=true]').count()==1,f'{wie}: endgültiger Tod gewählt');await s.klick(merk='erwachsen',nach='heimat')
+        if not await g.locator('[data-merk=beruf1]').count():await bild('state_squad')
         for _ in range(30):
-            if await g.locator('[data-merk=geld1]').count():break
+            if await g.locator('[data-merk=beruf1]').count():break
             await s.klick(merk='land1')
-        await s.klick(merk='geld1');await s.klick(merk='beruf1');await bild('start_as_adult')
+        await s.klick(merk='beruf1');ok(await g.locator('[data-merk=geld1]').count()==0,f'{wie}: Geld sucht man sich nicht aus');await bild('start_as_adult')
         for x in('aussehen','talent','charakter','karriere_zuhause'):
             await s.klick(css='.fuss .haupt',nach=x)
             if x!='karriere_zuhause':await s.pruefe(f'{wie} {x}')
         await s.klick(merk='ich',nach='karriere_person');await bild('first_day');await s.klick(merk='woche')
     await jede(neu,ok,ordner,None,tun)
-WM_LEUTE=[('wm_leute_leben',leben),('wm_leute_ende',ende),('wm_leute_kind',kind),('wm_leute_anfang',anfang)]
+
+async def tod(neu,ok,ordner):
+    """Ein echter Tod am Berg: packen, losgehen, abstürzen, Bericht, Rückblick, Beenden und What happened after, in einem zweiten Lauf weiter als eigenes Kind."""
+    import probe_karriere as pk
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS,exist_ok=True)
+    for als_kind in(False,True):
+        w=await pk.welt(neu,ok,'tod','tod');g=w.g
+        async def bild(name):
+            await g.wait_for_timeout(150);await w.s.pruefe('tod '+name);await w.s.foto(f'wm_{name}.jpg')
+        s=await pk.unterwegs(w,'tod_hin','packliste');ok(s=='packliste','nach der Reise wird gepackt, es steht '+str(s))
+        s=await pk.oben(w);ok(s=='bericht','der Bericht steht da, es steht '+str(s));await bild('death_report')
+        await g.locator('.fuss .haupt').first.click();await w.warte()
+        for _ in range(20):
+            s=await w.seite()
+            if s=='karriere_ende':break
+            if s=='karriere_frage':await w.klick('antwort0')
+            elif await w.da('tag'):await w.klick('tag')
+            else:await w.klick('kbis_da')
+        ok(s=='karriere_ende','dann kommt der Rückblick, es steht '+str(s));await bild('death_career_end');schluss=await g.locator('#seite main').inner_text();ok('the Eiger' in schluss,'mit Artikel')
+        await w.klick('ich');await w.klick('reiter_geschichte');await g.locator('[data-merk^="lesen"]').first.click();await g.wait_for_timeout(300);ok(await g.locator('.tourbuch .lesezeile').count()>3,'der Bericht der letzten Tour ist aufgehoben');await bild('death_climb_to_read');await w.klick('rueckblick')
+        if als_kind:
+            await g.locator('[data-merk^=kind]').first.click();await w.warte();await w.fragen();ok((await w.seite())=='karriere_zuhause','zuhause als eigenes Kind');await bild('death_as_your_child')
+        else:
+            await w.klick('beenden');await w.klick('ja');await w.klick('danach');ok(await g.locator('.danachzeile, #danach *').count()>0,'What happened after steht da');await bild('death_what_happened_after')
+        ok(not w.s.fehler,'keine Fehler '+' | '.join(w.s.fehler[:3]));await g.close()
+
+WM_LEUTE=[('wm_leute_tod',tod),('wm_leute_leben',leben),('wm_leute_ende',ende),('wm_leute_kind',kind),('wm_leute_anfang',anfang)]

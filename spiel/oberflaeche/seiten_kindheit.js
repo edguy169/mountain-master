@@ -12,7 +12,7 @@
     }
     return [
       B.kopf(t('seite.karriere_titel'), null, 0, s('karriere', 'menue')),
-      h('main', '.haupt-ganz.karriere', null, [h('div', '.anfaenge', null, [wahl('kindheit', 'baum'), wahl('achtzehn', 'ende'), wahl('erwachsen', 'beruf')]), h('div', '.todwahl', null, [h('span', '', null, t('seite.karriere_tod')), h('div', '.reiter.hell', null, [false, true].map(function (x) { return h('button', '', { an: d.endgueltig === x, bei: s('karriere', 'tod', { endgueltig: x }), merk: x ? 'tod_ja' : 'tod_nein' }, t(x ? 'seite.karriere_tod_endgueltig' : 'seite.karriere_tod_laden')); }))]), B.fuss([], B.gross(t('allgemein.zurueck'), s('karriere', 'zurueck')))])
+      h('main', '.haupt-ganz.karriere', null, [h('div', '.anfaenge', null, [wahl('kindheit', 'baum'), wahl('erwachsen', 'beruf')]), h('div', '.todwahl', null, [h('span', '', null, t('seite.karriere_tod')), h('div', '.reiter.hell', null, [false, true].map(function (x) { return h('button', '', { an: d.endgueltig === x, bei: s('karriere', 'tod', { endgueltig: x }), merk: x ? 'tod_ja' : 'tod_nein' }, t(x ? 'seite.karriere_tod_endgueltig' : 'seite.karriere_tod_laden')); }))]), B.fuss([], B.gross(t('allgemein.zurueck'), s('karriere', 'zurueck')))])
     ];
   };
 

@@ -19,6 +19,8 @@ public sealed class Standangaben
     [JsonPropertyName("name")] public string Name { get; set; } = "";
     /// <summary>Läuft die Tour, oder ist sie noch in der Planung oder schon vorbei? In der Karriere immer ja.</summary>
     [JsonPropertyName("laeuft")] public bool Laeuft { get; set; }
+    /// <summary>Die Tour ist vorbei und abgeräumt, es gibt darin nichts mehr zu spielen. So einer steht nicht in der Liste, und die nächste Tour nimmt seinen Platz.</summary>
+    [JsonPropertyName("leer")] public bool Leer { get; set; }
     /// <summary>Mit endgültigem Tod. So einen Stand kann man nicht kopieren, sonst gäbe es das freie Laden doch wieder (P22).</summary>
     [JsonPropertyName("endgueltig")] public bool Endgueltig { get; set; }
 }

@@ -18,7 +18,7 @@ public sealed partial class Spielkern
     public string? Standpfad => _einstellungenOrdner is null ? null : SpielstandDatei.Pfad(_einstellungenOrdner, Standkennung);
 
     /// <summary>Alle Spielstände für die Liste, der zuletzt gespeicherte zuerst, jeder mit seiner Art.</summary>
-    public IReadOnlyList<Standkopf> Spielstaende => _einstellungenOrdner is null ? Array.Empty<Standkopf>() : SpielstandDatei.Liste(_einstellungenOrdner);
+    public IReadOnlyList<Standkopf> Spielstaende => _einstellungenOrdner is null ? Array.Empty<Standkopf>() : SpielstandDatei.Liste(_einstellungenOrdner).Where(k => k.Angaben is not { Leer: true }).ToArray();
 
     /// <summary>
     /// Eine neue Tour oder eine neue Karriere im Menü. Was gerade läuft, wird gespeichert und aus dem Speicher genommen, danach ist das Spiel leer und hat eine neue Kennung.
@@ -33,6 +33,16 @@ public sealed partial class Spielkern
         Uebernehme(Spielstand.Von(new Zufall(NeueStartzahl())));
         Gewechselt(neu);
         return true;
+    }
+
+    /// <summary>
+    /// Single climb oder New career im Menü: Was noch läuft, wird gespeichert, und das Neue bekommt seinen eigenen Spielstand, sobald unter der alten Kennung schon etwas liegt. So überschreibt nie etwas Neues etwas Altes.
+    /// Nach einer beendeten Tour bleibt im Speicher, was <see cref="ISeitenwerte.NeueTour"/> übernimmt, deshalb räumt nur eine Karriere ganz.
+    /// </summary>
+    internal bool NeuesSpiel()
+    {
+        if (Karrierewelt is not null) return NeuerSpielstand(); SpielstandProblem = null; if (Standpfad is null) return true;
+        if ((Werte.TourLaeuft || Kindheit is not null) && !SpeichereStand()) return false; Gewechselt(Spielstaende.Any(k => k.Kennung == Standkennung) ? SpielstandDatei.NeueKennung(_einstellungenOrdner) : Standkennung); return true;
     }
 
     /// <summary>
@@ -51,16 +61,7 @@ public sealed partial class Spielkern
     }
 
     /// <summary>Speichert den laufenden Spielstand unter seiner eigenen Kennung.</summary>
-    public bool SpeichereStand()
-    {
-        if (Standpfad is null) return false;
-        if (Standkennung == SpielstandDatei.Erste) return Speichere(mitKoepfen: false);
-        SpielstandProblem = null;
-        try { var s = Speicherstand(); SpielstandDatei.Speichern(_einstellungenOrdner!, Standkennung, Standtitel(s), s); }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return false; }
-        _ungespeichert = _gemeldet = false;
-        return true;
-    }
+    public bool SpeichereStand() => Speichere(mitKoepfen: false);
 
     /// <summary>Name, Berg und Tag, so heißt die Datei im Ordner (SPIELTEST-2, Punkt 37).</summary>
     private string Standtitel(Spielstand s)
@@ -106,10 +107,11 @@ public sealed partial class Spielkern
     private Standangaben Angaben(JsonObject stand)
     {
         if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true, Endgueltig = KarriereEndgueltig };
+        if (Kindheit is { } kind) return new() { Name = Kartei.Finde(kind.Spieler)?.Name ?? "", Laeuft = true };      // ohne Gegend, daran erkennt man die Kindheit
         var w = Wahl(stand); int ich = stand["werte"]?["tour"]?["Ich"]?.GetValue<int>() ?? 0;
         return new()
         {
-            Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? "", Laeuft = Werte.TourLaeuft, Endgueltig = Werte.EndgueltigerTod,
+            Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? Werte.Standtitel.Name, Laeuft = Werte.TourLaeuft, Leer = !Werte.TourLaeuft && stand["seite"]?.GetValue<string>() == Seiten.Seitennamen.Start, Endgueltig = Werte.EndgueltigerTod,
             Tag = Bergtag is { } t ? Tagwort(t) : w is null ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
         };
     }

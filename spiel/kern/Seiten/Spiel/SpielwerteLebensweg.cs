@@ -33,22 +33,22 @@ public sealed partial class Spielwerte
 
     private string LebensbeginnFertig()
     {
-        if (_kern.Karrierewelt is { } da) Neu.Stichtag = da.Heute; var k = Neu.Fertig(_kern.Kartei, W); bool weiter = _z.Karriere == InDerselbenWelt; var (beruf, geld) = (_z.Startberuf, _z.Startgeld); (_z, _neu) = (new Zustand(), null);
-        if (weiter) Weiterspielen.MitNeuem(_kern, k); else { _kern.SelbstSpielen = true; _kern.BeginneKarriere(new Karriereangaben(Spieler: k.Nummer, Saat: Saat())); } return InDieWelt(beruf, geld);
+        if (_kern.Karrierewelt is { } da) Neu.Stichtag = da.Heute; var k = Neu.Fertig(_kern.Kartei, W); bool weiter = _z.Karriere == InDerselbenWelt; string beruf = _z.Startberuf; (_z, _neu) = (new Zustand(), null);
+        if (weiter) Weiterspielen.MitNeuem(_kern, k); else { _kern.SelbstSpielen = true; _kern.BeginneKarriere(new Karriereangaben(Spieler: k.Nummer, Saat: Saat())); } return InDieWelt(beruf);
     }
     /// <summary>Nach der Kindheit entsteht die Welt, mit dem Freund, den Mentoren und allem, was man kann.</summary>
-    private string NachDerKindheit() { _kern.RaeumeTourAb(); _t = new Tourstand(); (_z, _neu) = (new Zustand(), null); _kern.SelbstSpielen = true; _kern.KarriereNachKindheit(new Karriereangaben(Saat: Saat())); _kern.Kindheit = null; return InDieWelt("", null); }
-    private string InDieWelt(string beruf, int? geld)
+    private string NachDerKindheit() { _kern.RaeumeTourAb(); _t = new Tourstand(); (_z, _neu) = (new Zustand(), null); _kern.SelbstSpielen = true; _kern.KarriereNachKindheit(new Karriereangaben(Saat: Saat())); _kern.Kindheit = null; return InDieWelt(""); }
+    private string InDieWelt(string beruf)
     {
         var k = _kern.Karrierewelt!; if (k.Seiten is Seitenthema s) s.Endgueltig = KarriereEndgueltig; int ich = k.Spieler;
-        if (beruf.Length > 0 || geld is not null) k.Verteiler.Schritt(() => k.Geld.BeginneMit(ich, beruf.Length > 0 && k.Geld.DarfBeruf(ich, beruf) == Berufshindernis.Keins ? beruf : k.Geld.Beruf(ich), geld ?? Math.Max(0, k.Geld.Konto(ich)))); return Karriereseitennamen.Zuhause;
+        // Das Geld ist gewürfelt wie bei allen anderen, nach Beruf und Alter (P158, Auftraggeber 01.01.2027). Hat man sich einen Beruf ausgesucht, wird es für den noch einmal gewürfelt
+        if (beruf.Length > 0 && k.Geld.DarfBeruf(ich, beruf) == Berufshindernis.Keins) k.Verteiler.Schritt(() => k.Geld.BeginneMit(ich, beruf)); return Karriereseitennamen.Zuhause;
     }
 
-    // ---- Beruf und Startgeld (P186) ------------------------------------------------------------------------------------------------------------------
+    // ---- Der Beruf am Anfang (P186) ------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Womit man mit 18 bis 23 anfangen kann. Lehrer, Arzt und die anderen brauchen ein Studium, Bergführer und Profi die nötige Erfahrung.</summary>
     private static readonly string[] Startberufe = { "", Berufe.Arbeitslos, Berufe.Student, Berufe.Hilfsarbeit, Berufe.Fabrik, Berufe.Buero, Berufe.Handwerk, Berufe.Bau, Berufe.Wald, Berufe.Ski };
-    private static readonly int?[] Startgelder = { null, 0, 500, 1_000, 2_000, 5_000, 10_000, 20_000 };
     private string[] Berufswahl(NeuerKletterer n) { var g = Karrieregeld; return Startberufe.Where(b => b.Length == 0 || b == Berufe.Arbeitslos || b == Berufe.Student || g.GibtArbeit(n.Heimat, b, _z.Jahr)).ToArray(); }
     private Geldregeln Karrieregeld => _geldregeln ??= new Geldregeln(_kern.Karriereregeln, _kern.Anlage);
     private Geldregeln? _geldregeln;
@@ -58,10 +58,9 @@ public sealed partial class Spielwerte
     {
         if (ImKader(n)) yield break;         // dort bestimmt der Staat, was man tut, und zahlt dafür
         var b = Berufswahl(n); if (!b.Contains(_z.Startberuf)) _z.Startberuf = ""; string Name(string x) => x.Length == 0 ? T("karriere_start.wie_es_kommt") : _kern.Texte.Hole(Geldtexte.Beruf(x)); yield return Zeile("beruf", "karriere_start.beruf", Name(_z.Startberuf), b.Select(Name), Array.IndexOf(b, _z.Startberuf));
-        string Geld(int? g) => g is { } x ? T("karriere_start.betrag", ("betrag", Fmt.Zahl(x))) : T("karriere_start.wie_es_kommt"); yield return Zeile("geld", "karriere_start.geld", Geld(_z.Startgeld), Startgelder.Select(Geld), Array.IndexOf(Startgelder, _z.Startgeld));
     }
     private bool KarrierezeileAendern(string zeile, int richtung)
     {
-        if (!FuerKarriere) return false; if (zeile == "beruf") _z.Startberuf = Naechstes(Berufswahl(Neu), _z.Startberuf, richtung); else if (zeile == "geld") _z.Startgeld = Naechstes(Startgelder, _z.Startgeld, richtung); else return false; return true;
+        if (!FuerKarriere) return false; if (zeile == "beruf") _z.Startberuf = Naechstes(Berufswahl(Neu), _z.Startberuf, richtung); else return false; return true;
     }
 }

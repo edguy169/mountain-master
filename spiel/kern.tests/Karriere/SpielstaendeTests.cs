@@ -27,7 +27,7 @@ public static class SpielstaendeTests
             Ist.Wahr(kern.Art == Spielart.Karriere && zwei != eins && !kern.Werte.TourLaeuft && kern.Expedition is null && kern.Bergtour is null && kern.Welt is null, "von der Tour ist im Speicher nichts mehr da"); int leute = k.Bestand.Alle.Count(); Ist.Wahr(leute is >= 160 and < 175, $"die Leute dieser Karriere, dazu ein paar Neue seit Januar ({leute})"); Ist.Wahr(kern.Kartei.Anzahl <= leute + 2, "dazu höchstens der Vorschlag für die nächste Auswahl vor einer Tour");
             var k2 = Karriere(kern, 5); string karriere2 = Weltprobe.Stand(k2), drei = kern.Standkennung;
             Ist.Wahr(kern.NeuerSpielstand(), "eine neue Tour im Menü"); Ist.Wahr(kern.Karrierewelt is null && kern.Art == Spielart.Tour && kern.Kartei.Anzahl <= 2, "die Karriere läuft nicht im Hintergrund mit"); kern.KarriereFolgtDemBerg();
-            string vier = kern.Standkennung; kern.Werte.NeueTour(); Ist.Wahr(kern.SpeichereStand(), "auch die zweite Tour lässt sich speichern");
+            string vier = kern.Standkennung; kern.Werte.NeueTour(); kern.Ablauf.Geladen(MountainMaster.Kern.Seiten.Seitennamen.Ziel); Ist.Wahr(kern.SpeichereStand(), "auch die zweite Tour lässt sich speichern");
             // Die Liste nennt die Art, und jeder Stand ist genau so, wie er verlassen wurde
             var liste = kern.Spielstaende.ToDictionary(x => x.Kennung); Ist.Gleich(4, liste.Count, "vier nebeneinander"); Ist.Wahr(liste.Values.All(x => x.Lesbar && x.Angaben is not null), "alle lesbar");
             Ist.Folge(new[] { Spielart.Tour, Spielart.Karriere, Spielart.Karriere, Spielart.Tour }, new[] { eins, zwei, drei, vier }.Select(x => liste[x].Art).ToArray(), "die Art steht in der Liste");

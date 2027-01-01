@@ -41,7 +41,7 @@ public sealed partial class Beziehungsthema
         BeiWahl("hingehalten", (f, w, _) => Hingehalten(w, (int)f.Zahl));
         BeiWahl("hochzeit", (f, w, _) => Feiert(w));
         BeiWahl("kindname", (f, w, x) => { int i = "abc".IndexOf(w[^1]); K.Leute.NenneKind(K.Spieler, (int)f.Zahl, x.Split(';')[i]); });
-        BeiWahl("pause_vorbei", (f, w, _) => { if (HabPartner) Frage(w == "mutter_bleibt" ? Privatfrage.MutterBleibtZuhause : w == "mutter_arbeitet" ? Privatfrage.MutterArbeitetWieder : Privatfrage.VaterBleibtZuhause); });
+        BeiWahl("pause_vorbei", (f, w, _) => { if (HabPartner) Frage(w.StartsWith("mutter_bleibt", StringComparison.Ordinal) ? Privatfrage.MutterBleibtZuhause : w.StartsWith("mutter_arbeitet", StringComparison.Ordinal) ? Privatfrage.MutterArbeitetWieder : Privatfrage.VaterBleibtZuhause); });
         BeiWahl("zu_wenig_leben", (f, w, _) => ZuWenigLeben(w, (int)f.Zahl));
         BeiWahl("mehr_verdient", (f, w, _) => { if (w == "besser_leben") LebtBesser(); });
         BeiWahl("kaufen", (f, w, _) => Kaufen(w));
@@ -185,10 +185,10 @@ public sealed partial class Beziehungsthema
     }
     private void PauseVorbei()
     {
-        if (!KannKinder || Kinder(K.Spieler) == 0 || _leben[Mutter].Pause > Tag) return; bool ich = Mutter == K.Spieler;
-        // Was seine Figur täte: Wer mehr verdient, arbeitet, wenn das Geld sonst nicht reicht
-        string vorschlag = K.Geld.Ueberschuss(K.Spieler) >= 0 ? "mutter_bleibt" : "mutter_arbeitet";
-        FrageMit("pause_vorbei", TextRef.Von(ich ? "karriere_beziehungen.frage_pause_vorbei_du" : "karriere_beziehungen.frage_pause_vorbei", Wer2, ("fehlt", Math.Max(0, -K.Geld.Ueberschuss(K.Spieler)))), new[] { "mutter_bleibt", "mutter_arbeitet", "vater_bleibt" }, vorschlag, "mutter_bleibt", 30, Er);
+        if (!KannKinder || Kinder(K.Spieler) == 0 || _leben[Mutter].Pause > Tag) return; bool ich = Mutter == K.Spieler; string du = ich ? "_du" : "", erDu = ich ? "" : "_du";
+        // Mit Namen statt Mutter und Vater. Was seine Figur täte: Wer mehr verdient, arbeitet, wenn das Geld sonst nicht reicht
+        string vorschlag = K.Geld.Ueberschuss(K.Spieler) >= 0 ? "mutter_bleibt" + du : "mutter_arbeitet" + du;
+        FrageMit("pause_vorbei", TextRef.Von(ich ? "karriere_beziehungen.frage_pause_vorbei_du" : "karriere_beziehungen.frage_pause_vorbei", Wer2, ("fehlt", Math.Max(0, -K.Geld.Ueberschuss(K.Spieler)))), new[] { "mutter_bleibt" + du, "mutter_arbeitet" + du, "vater_bleibt" + erDu }, vorschlag, "mutter_bleibt" + du, 30, Er);
     }
 
     // ---- Das gemeinsame Leben (P264) ----------------------------------------------------------------------------------------------------------------------------------------------------------

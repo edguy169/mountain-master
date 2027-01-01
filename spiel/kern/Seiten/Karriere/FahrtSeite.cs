@@ -27,6 +27,7 @@ public sealed class FahrtSeite : Blattseite
             new(T("karriere_fahrt.am_berg"), Von(f.BergAb, f.BergBis)), new(T("karriere_fahrt.leiter"), leite ? T("karriere_fahrt.du") : NameVon(f.Leiter)),
         };
         if (K.Expeditionen.Firmenfahrt(f.Nr)) z.Add(new(T("karriere_fahrt.firma"), T("karriere_fahrt.firma_satz"))); z.Add(Erlaubnis(f, offen, leite)); z.Add(Ausruestungszeile(ich, f.Ziel, f.Route, f.Art));
+        if (offen && K.Beziehungen.Partner is { } zuhause && !f.Leute.Contains(zuhause.Nummer) && K.Beziehungen.WasSagtDieFamilie(ich, f.Ziel, f.Abreise, f.Rueckkehr) is not Familienantwort.KeinPartner and var sagt) z.Add(new(K.Bestand[zuhause.Nummer].Kletterer.Vorname, T("karriere_familie.sagt_" + sagt.ToString().ToLowerInvariant()), sagt == Familienantwort.Einverstanden ? "ok" : "achtung"));
         string art = A.Absagen == f.Nr ? "karriere_fahrt.wirklich" : "karriere_fahrt.absagen"; var knoepfe = new List<Knopf> { new("absagen", T(art), () => { if (A.Absagen != f.Nr) { A.Absagen = f.Nr; return null; } A.Absagen = 0; VorhabenSeite.SageAb(K, f); return Karriereseitennamen.Vorhaben; }, offen ? "" : T("karriere_fahrt.schon_los")) }; if (A.Absagen == f.Nr) knoepfe.Add(new("bleibt", T("karriere_fahrt.doch_nicht"), () => { A.Absagen = 0; return null; }));
         yield return new Block("fahrt", T("karriere_tour.plan"), "links", false, z, knoepfe.ToArray()) { Text = A.Meldung.Length > 0 ? new[] { A.Meldung } : Array.Empty<string>() };
         if (Aufstellung(f, nurLeiter) is { } plan) yield return plan;

@@ -74,21 +74,22 @@ public sealed partial class PersonSeite
             ["nur"] = _nur, ["filter"] = Liste(new[] { "alles", "touren", "leben" }.Concat(tagebuch ? new[] { "tagebuch" } : Array.Empty<string>()).Select(f => new JsonObject { ["id"] = f, ["name"] = T(P + "nur_" + f) })), ["auf"] = _aeltesteZuerst, ["leer"] = l.Count > 0 ? "" : T(P + (p is not null && Ich(p.Nummer) ? "noch_nichts" : "weiss_nichts_davon")),
             ["zeilen"] = Liste(reihe.Select(x => new JsonObject { ["wann"] = x.z.Wann, ["was"] = x.z.Was, ["mit"] = x.z.Mit, ["wie"] = x.z.Wie, ["art"] = x.z.Art, ["farbe"] = x.z.Farbe, ["nr"] = x.z.Tour })),
         };
-        if (_tour >= 0 && _tour < touren.Length && p is not null && KenntTour(p.Nummer, touren[_tour])) o["tour"] = Tourblatt(touren[_tour]);
+        if (_tour >= 0 && _tour < touren.Length && p is not null && KenntTour(p.Nummer, touren[_tour])) o["tour"] = Tourblatt(touren[_tour], Lebenslauf?.Bericht(p.Nummer, touren[_tour].Ziel, touren[_tour].Tag));
     }
 
     private (string Wie, string Farbe) Ausgang(Toureintrag t, int w) => t.Tote.Contains(w) ? (T(P + (t.Ausgang == Tourausgang.Verschwunden ? "ging_verschwunden" : "ging_tot")), "achtung") : t.Oben.Contains(w) ? (T(P + (t.Leiter == w && t.Expedition ? "ging_geleitet" : "ging_oben")), "ok")
         : t.Ausgang == Tourausgang.Oben || t.Oben.Count > 0 ? (T(P + "ging_geholfen"), "") : (T(P + "ging_umgekehrt"), "achtung");
 
-    /// <summary>Alles, was die Chronik über eine Tour weiß. Das Tagebuch einer Tour Stunde für Stunde speichert das Spiel nicht.</summary>
-    private JsonObject Tourblatt(Toureintrag t)
+    /// <summary>Alles, was die Chronik über eine Tour weiß. Von den eigenen Touren dazu der Bericht und das Tagebuch.</summary>
+    private JsonObject Tourblatt(Toureintrag t, Seitenthema.Tourbuch? b)
     {
         var z = new List<JsonObject>(); void Dazu(string name, string wert) { if (wert.Length > 0) z.Add(Paar(T(P + "blatt_" + name), wert)); } var leute = t.Oben.Concat(t.Dabei).Distinct().ToArray();
         Dazu("ausgang", T(Ruhmtexte.Name(t.Ausgang).Schluessel)); if (t.Hoechster > 0) Dazu("hoechster", F.Meter(t.Hoechster)); if (t.Stunden > 0) Dazu("stunden", T(P + "stunden", ("zahl", F.Zahl(t.Stunden, t.Stunden < 10 ? 1 : 0))));
         Dazu("art", string.Join(", ", new[] { t.Expedition ? "art_expedition" : leute.Length == 1 ? "art_allein" : "", t.Winter ? "art_winter" : "", t.Flaschen ? "art_flaschen" : "", t.Ueberschreitung ? "art_ueberschreitung" : "" }.Where(x => x.Length > 0).Select(x => T(P + x))));
         if (t.Bohrhaken >= 1) Dazu("bohrhaken", F.Zahl(t.Bohrhaken)); if (t.Gerettet.Count > 0) Dazu("gerettet", string.Join(", ", t.Gerettet.Select(NameVon)));
+        if (b is not null) { z.Clear(); z.AddRange(b.Zeilen.Select(x => Paar(x[0], x[1]))); }
         string Rolle(int w) => string.Join(", ", t.Rollen(w).Select(r => T(Ruhmtexte.Name(r).Schluessel)).Concat(t.Tote.Contains(w) ? new[] { T(P + "ging_tot") } : t.Oben.Contains(w) ? new[] { T(P + "ging_oben") } : Array.Empty<string>()));
-        return new JsonObject { ["titel"] = Namen.Tour(t.Ziel, t.Route), ["zeit"] = F.TagMonatJahr(t.Tag), ["zeilen"] = Liste(z), ["leute"] = Liste(leute.Concat(t.Retter.Except(leute)).Where(w => K.Bestand.Finde(w) is not null).Select(w => new JsonObject { ["id"] = Nr(w), ["name"] = NameVon(w), ["was"] = Rolle(w) })) };
+        return new JsonObject { ["titel"] = Namen.Tour(t.Ziel, t.Route), ["zeit"] = F.TagMonatJahr(t.Tag), ["zeilen"] = Liste(z), ["teile"] = Liste((b?.Teile ?? Array.Empty<(string, string[][])>()).Select(x => new JsonObject { ["titel"] = x.Item1, ["zeilen"] = Liste(x.Item2.Select(y => new JsonObject { ["links"] = y[0], ["rechts"] = y[1] })) })), ["leute"] = Liste(leute.Concat(t.Retter.Except(leute)).Where(w => K.Bestand.Finde(w) is not null).Select(w => new JsonObject { ["id"] = Nr(w), ["name"] = NameVon(w), ["was"] = Rolle(w) })) };
     }
 
     private string Lebenssatz(Lebensereignis e)

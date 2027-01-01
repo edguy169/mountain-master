@@ -443,8 +443,8 @@ Die Seite schickt als Auswahl
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
-| `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung) | keine |
+| `speichern` | Save (Antwort werte) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, der Liste oder einer Frage, oder werte mit einer Meldung) | keine |
 | `ordner` | Den Ordner mit den Spielständen aufmachen (keine Antwort) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
@@ -623,7 +623,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
+| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn beim Laden etwas verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
 
 Die Seite schickt als Auswahl
 
@@ -632,6 +632,25 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `antwort` | Eine Antwort (Antwort zeige, beim Beenden keine) | `nr` (zahl, Nummer der Antwort) |
 | `schliessen` | Das Kreuz, zählt wie Zurück (Antwort zeige) | keine |
+
+### Seite `staende`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Alle Spielstände | `staende` (liste, je id, art (fertiger Text, Tour oder Karriere), name, wo (Berg und Tag im Spiel), wann (wann gespeichert), jetzt (ja, wenn er gerade läuft), geht (ja, wenn man ihn laden kann), grund (warum nicht, sonst leer) und kopie (ja, wenn man ihn kopieren kann)), `meldung` (text, fertiger Text, wenn das Laden nicht ging, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `laden` | Einen Spielstand laden (Antwort zeige, auch mit einer Frage, oder werte mit einer Meldung) | `id` (text, Kennung) |
+| `kopieren` | Einen Spielstand kopieren, nicht bei endgültigem Tod (Antwort werte) | `id` (text, Kennung) |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
 ### Seite `start`
 
@@ -650,7 +669,7 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `neue_tour` | Single climb (Antwort zeige) | keine |
 | `karriere` | New career (Antwort zeige) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit, das Fenster schließt sich (keine Antwort) | keine |
 
@@ -879,3 +898,15 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 8. Die Frage, die von selbst aufgeht, kommt nur noch auf Seiten der Karriere, nicht mehr über den Einstellungen im Hauptmenü.
 9. Einen Kopf in langen Listen mit `B.gesicht(g, klasse, true)` bauen, dann wird er erst gezeichnet, wenn er zu sehen ist.
 10. Eine Karriere beginnt über New career. `SelbstSpielen` wird dabei eingeschaltet. Mit endgültigem Tod (`Seitenthema.Endgueltig`) speichert das Spiel nach jeder `Entscheidung` von selbst.
+
+### 01.01.2027, WM-LEUTE an WM-ZEIT, S6 und den Chat, der den Kern prüft (Nacharbeit zu Teil C)
+
+1. **Einladen aus dem Profil (WM-ZEIT).** Der Knopf macht `A.Plan = new Tourplan { Gast = nummer }` und zeigt `karriere_tour`. Der Gast bleibt in `Mit`, egal welchen Berg man danach aussucht, auch nach „anderer Berg“. Nimmt man ihn aus dem Team, ist er kein Gast mehr. Die Überschrift heißt dann „Where to with ...?“. Kein Vormerken mehr, `Planung.FragtZuerst` nutzt nur noch der Rücktritt (Ruhm).
+2. **Warnung der Familie (Anfrage 56, Punkt 7).** Beim Planen und auf der geplanten Fahrt steht eine Zeile mit dem Vornamen des Partners und dem, was er sagt. Sie fehlt, wenn er selbst mitkommt.
+3. **Wer bei den Kindern bleibt (S6).** `Karriereseite.WerBleibt()` gibt die Knöpfe für Familie und Climbers, mit Namen und nur, was gerade geht. Die alten Texte mit Mutter und Vater sind weg, auch bei der Frage nach der Babypause.
+4. **Farbe hinter dem Gesicht.** `Karriereseite.Gesicht(wer)` entscheidet für alle Seiten: Fremde haben die normale Farbe, bei Bekannten gilt der letzte bekannte Stand (`Seitenthema.ErfaehrtZustand`, `ZuletztGesehen`). Niemand soll `Zustandsbild.Farbe` auf einer Seite des World Mode selbst fragen.
+5. **Artikel vor Bergen.** In den Texten steht jetzt `{ziel!the}` auf Englisch und `{ziel!an}`, `{ziel!zu}`, `{ziel!von}`, `{ziel!bei}`, `{ziel!der}`, `{ziel!den}`, `{ziel!dem}` auf Deutsch, ebenso mit `berg`. Das Wort davor gehört in die Lücke, also „gestorben {ziel!an}“. Die Regeln stehen in `kern/Bergartikel.cs`. Neue Texte bitte genauso schreiben. Ein Name allein in einer Zeile bleibt `{ziel}`.
+6. **Brief ungelesen.** `Seitenthema.HatGeschrieben(wer)`. Gelesen ist ein Brief, wenn er als Frage aufging oder die Post offen war.
+7. **Aufgehobene Berichte.** `Seitenthema.Berichte` und `Bericht(wer, ziel, tag)`, geschrieben beim Weiter auf dem Bericht einer Tour.
+8. **Im Kern geändert, weil die Punkte es brauchen.** Neu `Geld/GeldErbe.cs` (Erbe für alle, Meldungen `Nachlass` und `Geerbt`), `IGeld.BeginneMit(wer, beruf)` mit gewürfeltem Ersparten, `IGeld.NimmErbe`. In den Beziehungen sagt `Hindernis` jetzt auch für `MutterBleibtZuhause` und für große Kinder Bescheid, und `Frage` hält sich daran.
+9. **New career** zeigt nur noch zwei Karten. Die Nachricht `achtzehn` bleibt für Prüfungen.

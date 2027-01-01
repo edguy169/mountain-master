@@ -55,8 +55,8 @@ public sealed class Zustand
 {
     /// <summary>Es geht gegen die Uhr (SPIELTEST-2, Punkt 18). Dazu die besten eigenen Zeiten, sie bleiben über die Touren hinweg.</summary>
     public bool AufZeit { get; set; } public Dictionary<string, Eigenzeit> Bestzeiten { get; set; } = new();
-    /// <summary>neu oder weiter, solange man die eigene Figur für die Karriere baut, sonst leer. Dazu ihr Beruf und ihr Startgeld, leer heißt, wie es kommt (P186).</summary>
-    public string Karriere { get; set; } = ""; public string Startberuf { get; set; } = ""; public int? Startgeld { get; set; }
+    /// <summary>neu oder weiter, solange man die eigene Figur für die Karriere baut, sonst leer. Dazu ihr Beruf, leer heißt, wie es kommt (P186).</summary>
+    public string Karriere { get; set; } = ""; public string Startberuf { get; set; } = "";
     /// <summary>klettern oder abenteuer (S8.2).</summary>
     public string Art { get; set; } = "klettern";
     public Abenteuerauswahl? Abenteuer { get; set; }

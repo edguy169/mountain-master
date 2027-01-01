@@ -7,11 +7,11 @@
   "karriere_frage.noch": "{zahl} more questions after this",
   "karriere_frage.weiter": "Go on",
   "karriere_frage.heim": "Go home",
-  "karriere_frage.vorfall_raub": "Armed men stop you near {berg}. They take your money and your gear.",
-  "karriere_frage.vorfall_festgehalten": "Soldiers come into camp at {berg} and hold you there. They send you home. The trip is over.",
-  "karriere_frage.vorfall_erwischt": "Two officials walk into camp at {berg} and ask for the permit. You do not have one. They wait until everything is packed. The trip is over.",
-  "karriere_frage.vorfall_entfuehrt": "Armed men take you away from {berg}. Nobody knows for how long.",
-  "karriere_frage.vorfall_ueberfall": "Your camp at {berg} is attacked at night. The trip is over.",
+  "karriere_frage.vorfall_raub": "Armed men stop you near {berg!the}. They take your money and your gear.",
+  "karriere_frage.vorfall_festgehalten": "Soldiers come into camp at {berg!the} and hold you there. They send you home. The trip is over.",
+  "karriere_frage.vorfall_erwischt": "Two officials walk into camp at {berg!the} and ask for the permit. You do not have one. They wait until everything is packed. The trip is over.",
+  "karriere_frage.vorfall_entfuehrt": "Armed men take you away from {berg!the}. Nobody knows for how long.",
+  "karriere_frage.vorfall_ueberfall": "Your camp at {berg!the} is attacked at night. The trip is over.",
   "karriere_frage.vorfall_tot": "One of you is dead.",
   "karriere_frage.vorfall_tote": "{zahl} of you are dead."
 }

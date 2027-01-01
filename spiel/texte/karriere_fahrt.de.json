@@ -29,7 +29,7 @@
   "karriere_fahrt.anmarsch": "Anmarsch",
   "karriere_fahrt.anmarsch_wert": "{tage} bis {ort}",
   "karriere_fahrt.eingelagert": "Eingelagert",
-  "karriere_fahrt.eingelagert_wert": "{kg} kg am {berg}",
+  "karriere_fahrt.eingelagert_wert": "{kg} kg {berg!an}",
   "karriere_fahrt.art_alpinstil": "In einem Zug",
   "karriere_fahrt.art_selbststaendig": "Ihr tragt alles selbst",
   "karriere_fahrt.art_unterstuetzt": "Mit Hochträgern",

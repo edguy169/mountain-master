@@ -109,11 +109,23 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Der Kopf einer Person. Der Grund dahinter zeigt, wie es ihr geht (Merkliste 56).</summary>
     protected JsonObject Gesicht(int wer)
     {
-        var p = K.Bestand[wer]; var k = p.Lebt ? K.Leute.KoerperAmBerg(wer) : null;
-        return _ablauf.Koepfe(Kern).Kopf(Kern.Bild(p.Kletterer, p.Todestag ?? K.Heute, k is null ? null : new Befinden(0, (int)k.Energie, (int)(k.Verfassung / 25) * 25, Koerperregeln.Schlimmste(k) >= Stufe.Schwer)), Zustandsbild.Farbe(k, !p.Lebt));
+        // Wie es jemandem geht, sieht man nur bei Leuten, die man kennt, und nur so, wie man es zuletzt erfahren hat. Fremde haben die normale Farbe (Auftraggeber, 01.01.2027)
+        var p = K.Bestand[wer]; var k = p.Lebt && Erfaehrt(wer) ? K.Leute.KoerperAmBerg(wer) : null; var farbe = !p.Lebt ? Zustandsfarbe.Grau : Erfaehrt(wer) ? Seitenthema.FarbeHeute(K, wer) : K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer) ? (K.Seiten as Seitenthema)?.ZuletztGesehen(wer) ?? Zustandsfarbe.Gruen : Zustandsfarbe.Gruen;
+        return _ablauf.Koepfe(Kern).Kopf(Kern.Bild(p.Kletterer, p.Todestag ?? K.Heute, k is null ? null : new Befinden(0, (int)k.Energie, (int)(k.Verfassung / 25) * 25, Koerperregeln.Schlimmste(k) >= Stufe.Schwer)), farbe);
     }
+    /// <summary>Erfährt man gerade, was er macht und wie es ihm geht? Von sich selbst, von Freunden, von Bekannten aus der eigenen Gegend und von allen, mit denen man unterwegs ist.</summary>
+    protected bool Erfaehrt(int wer) => K.Spieler != 0 && (wer == K.Spieler || (K.Seiten as Seitenthema)?.ErfaehrtZustand(wer) == true);
     /// <summary>Das Wort neben dem Kopf, text und art (ok oder achtung).</summary>
     protected JsonObject Zustand(int wer) => K.Bestand[wer].Lebt ? Zustandstext.Von(Kern.Texte, K.Leute.KoerperAmBerg(wer)) : Zustandstext.Tot(Kern.Texte);
+
+    /// <summary>Wer bei den Kindern bleibt (P263), mit Namen und nur, was gerade geht: Wer zuhause ist, kann wieder arbeiten. Arbeiten beide, kann einer zuhause bleiben.</summary>
+    protected IEnumerable<(Privatfrage Was, string Text)> WerBleibt()
+    {
+        var b = K.Beziehungen; if (!K.SpielerLebt || b.Partner is not { } x || b.Kinder(K.Spieler) == 0 || b.Hindernis(Privatfrage.MutterBleibtZuhause) is not null) yield break;
+        bool ichMutter = K.Bestand[K.Spieler].Kletterer.Frau; int mutter = ichMutter ? K.Spieler : x.Nummer, vater = ichMutter ? x.Nummer : K.Spieler; string Satz(string du, string was, int wer) => wer == K.Spieler ? T(du) : T(was, ("name", K.Bestand[wer].Kletterer.Vorname));
+        if (b.BleibtZuhause(mutter)) yield return (Privatfrage.MutterArbeitetWieder, Satz("karriere_familie.arbeitet_wieder_du", "karriere_familie.arbeitet_wieder", mutter)); else if (b.BleibtZuhause(vater)) yield return (Privatfrage.MutterArbeitetWieder, Satz("karriere_familie.arbeitet_wieder_du", "karriere_familie.arbeitet_wieder", vater));
+        else { yield return (Privatfrage.MutterBleibtZuhause, Satz("karriere_familie.bleibt_zuhause_du", "karriere_familie.bleibt_zuhause", mutter)); yield return (Privatfrage.VaterBleibtZuhause, Satz("karriere_familie.bleibt_zuhause_du", "karriere_familie.bleibt_zuhause", vater)); }
+    }
 
     /// <summary>Eine Fahrt, wie sie auf mehreren Seiten steht.</summary>
     protected JsonObject FahrtWerte(Fahrt f) => new()

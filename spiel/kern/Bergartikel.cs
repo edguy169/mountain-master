@@ -1,0 +1,32 @@
+using System.Text.RegularExpressions;
+
+namespace MountainMaster.Kern;
+
+/// <summary>
+/// Der Artikel vor einem Berg (Auftraggeber, 01.01.2027): „the Eiger“, aber „Everest“, und auf Deutsch „am Eiger“, „an der Jungfrau“. In den Texten steht hinter der Lücke, was gebraucht wird, etwa {ziel!the} oder {ziel!zu}.
+/// Auf Englisch haben nur wenige Berge einen, meistens die aus den Alpen, auf Deutsch fast alle. Was kein Berg ist, etwa eine Durchquerung, bekommt keinen.
+/// </summary>
+public static class Bergartikel
+{
+    private const RegexOptions O = RegexOptions.CultureInvariant;
+    private static readonly Regex Keiner = new(@"^(The|La|Le|Les|L'|L’|El|Il|Lo|Los|Las|Ski|Solo|Unsupported|Full) ?\S|\b(Crossing|Traverse|Expedition|Recreation|objectives|area|Rim)\b|[,.]", O);
+    private static readonly Regex Englisch = new(@"^(Aiguilles?|Dent|Grand|Grandes?|Petite?s?|Barre|Dômes?|Pique|Pointe|Pigne|Rocher|Tre Cime|Cinque Torri|Campanile|Crozzon|Crast'|Cimon|Cuerno|Mallos|Tofana|Tour|Old Man|Pic du|Pic Luigi|Torre (Trieste|Central|Sur|Norte))\b"
+        + @"|(?i:horn|spitzen?|wand|wände|kogel|kofel|kopf|stock|stöcke|stuhl|stein|hütl|nadeln?|fluh|mies|glockner|venediger|priel|kugel|bank|kirchl|feiler|wanner|kalter|könig|gall|türme|turm|turms|Höhe|höhe|zinnen?|Halt|Flue|Spitze|Turm|Mandl|Dachstein|Möseler)$"
+        + @"|^(Eiger|Jungfrau|Mönch|Ortler|Dom|Liskamm|Alphubel|Watzmann|Olperer|Similaun|Nordend|Trugberg|Marmolada|Maladeta|Totem Pole|Nameless Tower|Muztagh Tower|Great Trango Tower|Leaning Tower|Lotus Flower Tower|Stawamus Chief|Marble Wall|Painted Wall|Escalès Wall|Vajolet Towers|Early Winters Spires|Serra Peaks|Scott Island towers|Meteora Towers|Moose's Tooth|Giant's Castle)$", O);
+    private static readonly Regex Mehrere = new(@"^(Grandes Jorasses|Petites|Aiguilles|Dômes|Tre|Cinque|Mallos|Drei)\b|(?i:Towers|Spires|Peaks|Dihedrals|spitzen|stöcke|türme|wände|zinnen|nadeln)$", O);
+    private static readonly Regex Weiblich = new(@"^(Aiguille|Dent|Grande|Petite|Barre|Pique|Pointe|Pigne|Aguja|Punta|Cima|Tofana|Crast'|Tour|Annapurna|Nanda|Ama|Marmolada|Maladeta|Bellavista|Santa|Jungfrau|Vysoká|Škrlatica|Zamarła|Jastrabia|Uschba|Ushba)\b|(?i:spitze|wand|Wall|nadel|fluh|Flue|kugel|bank|Halt|höhe|Höhe|zinne|Zinne|mies|Palisade|Pyramid|Column|Citadel)$", O);
+    private static readonly Regex Saechlich = new(@"(?i:horn|hütl|kirchl|mandl|nordend|joch|eck)$", O), Eigenschaft = new(@"^(Groß|Klein|Hoh|Hinter|Vorder|Mittler|Ober|Unter|Westlich|Östlich|Nördlich|Südlich)(er|es|e) (?=\p{Lu})", O);
+
+    /// <summary>Der Name, wie er nach dem Wort steht, das in der Lücke verlangt ist.</summary>
+    /// <param name="wie">the auf Englisch. Auf Deutsch der Fall (der, den, dem) oder das Wort davor (zu, bei, an, von).</param>
+    public static string Mit(string name, string wie)
+    {
+        int ende = name.IndexOfAny(new[] { '(', '/' }); string kern = (ende > 0 ? name[..ende] : name).Trim(); bool ohne = kern.Length == 0 || Keiner.IsMatch(kern); if (wie == "the") return !ohne && Englisch.IsMatch(kern) ? "the " + name : name;
+        string davor = wie is "der" or "den" or "dem" ? "" : wie; if (ohne) return davor.Length > 0 ? davor + " " + name : name;
+        bool viele = Mehrere.IsMatch(kern), frau = !viele && Weiblich.IsMatch(kern), ding = !viele && !frau && Saechlich.IsMatch(kern); char fall = wie == "der" ? 'n' : wie == "den" ? 'a' : 'd';
+        // „Großer Priel“ heißt im Satz „der Große Priel“ oder „am Großen Priel“
+        name = Eigenschaft.Replace(name, m => m.Groups[1].Value + (fall == 'd' || viele || fall == 'a' && !frau && !ding ? "en " : "e "), 1);
+        string artikel = viele ? fall == 'd' ? "den" : "die" : frau ? fall == 'd' ? "der" : "die" : ding ? fall == 'd' ? "dem" : "das" : fall == 'n' ? "der" : fall == 'a' ? "den" : "dem";
+        string zusammen = (davor, artikel) switch { ("", _) => artikel, ("zu", "dem") => "zum", ("zu", "der") => "zur", ("bei", "dem") => "beim", ("an", "dem") => "am", ("von", "dem") => "vom", _ => davor + " " + artikel }; return zusammen + " " + name;
+    }
+}

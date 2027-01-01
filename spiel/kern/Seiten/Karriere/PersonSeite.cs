@@ -25,7 +25,7 @@ public sealed partial class PersonSeite : Karriereseite
         new Angabe("faehig", Typ.Objekt, "Skills, leer ohne: hinweis, erklaert (ja, wenn gerade die Bedeutung der Zahlen dasteht), kann_erklaeren, zeilen (je name, balken von 0 bis 10 oder minus 1 ohne Balken, wert als fertiger Text und achtung) und warnungen"),
         new Angabe("kaesten", Typ.Liste, "rechts davon, je titel, marken (je text und offen), zeilen (je name, wert und art), saetze und touren (je jahr, was und mit)"),
         new Angabe("geschichte", Typ.Objekt, "leer, wenn der Reiter nicht offen ist: nur, filter (je id und name), auf (ja, wenn das Älteste oben steht), leer (Satz, wenn nichts dasteht) und zeilen (je wann, was, mit, wie, art (tour, leben oder tagebuch), farbe (ok, achtung oder leer) und nr, minus 1 wenn es nichts zu lesen gibt)"),
-        new Angabe("tour", Typ.Objekt, "die aufgeschlagene Tour, leer ohne: titel, zeit, zeilen (je name und wert) und leute (je id, name und was)"),
+        new Angabe("tour", Typ.Objekt, "die aufgeschlagene Tour, leer ohne: titel, zeit, zeilen (je name und wert), leute (je id, name und was) und teile (das Tagebuch der eigenen Tour, je titel und zeilen mit links und rechts, leer ohne)"),
         new Angabe("reden", Typ.Liste, "was man miteinander klären kann, leer, wenn der Reiter nicht offen ist: je titel, saetze und dinge. Ein Ding ist eine Zeile mit Pfeilen (" + SeitenHilfe.ZeilenText + ", pfeile ist ja) oder ein Knopf (pfeile ist nein, dazu id, name, hilfe, geht und fragt, das heißt, es will noch ein Ja)"),
         new Angabe("antwort", Typ.Liste, "was auf den letzten Knopf hin geschah, fertige Sätze"))
     {
@@ -87,11 +87,9 @@ public sealed partial class PersonSeite : Karriereseite
     private static int Naehe(Verhaeltnis v) => (v.Paar ? 100 : 0) + (v.Familie ? 50 : 0) + (v.Mentor ? 40 : 0) + (v.Schuetzling ? 30 : 0) + 5 * (int)v.Stufe + (v.Rivale ? 12 : 0);
     private string Wort(Verhaeltnis v) => T(P + "wort_" + (v.Paar ? "paar" : v.Familie ? "familie" : v.Mentor ? "mentor" : v.Schuetzling ? "schuetzling" : v.Rivale && v.Stufe < Freundschaft.EngerFreund ? "rivale" : v.Stufe.ToString().ToLowerInvariant()));
     private string Beziehungswort(int wer) => K.SpielerLebt && K.Bestand.Lebt(wer) && K.Beziehungen.Kennt(K.Spieler, wer) ? Wort(K.Beziehungen.WieStehen(K.Spieler, wer)) : "";
-    /// <summary>Erfährt man, was er gerade macht? Von Freunden und von Leuten aus der eigenen Gegend, die man kennt.</summary>
-    private bool WeissWoErIst(int wer) => K.SpielerLebt && (Ich(wer) || (Lebenslauf?.ErfaehrtPrivates(wer) ?? false) || K.Beziehungen.Kennt(K.Spieler, wer) && K.Zeit.WohnenNah(K.Spieler, wer));
     private string Neuigkeit(Mensch p)
     {
-        int w = p.Nummer; if (Ich(w) || !p.Lebt || !K.SpielerLebt) return ""; if (K.Ruhm.Post.Any(n => n.VonWem == w && !n.Gelesen)) return T(P + "hat_geschrieben"); if (!WeissWoErIst(w)) return "";
+        int w = p.Nummer; if (Ich(w) || !p.Lebt || !K.SpielerLebt) return ""; if (Lebenslauf?.HatGeschrieben(w) == true) return T(P + "hat_geschrieben"); if (!Erfaehrt(w)) return "";
         return K.Leute.KrankBis(w) is { } bis ? T(P + "verletzt_bis", ("tag", F.TagMonat(bis))) : K.Fahrten.Laufende(w) is { } f ? T(P + "unterwegs", ("ziel", Berg(f.Ziel))) : "";
     }
 
@@ -112,7 +110,7 @@ public sealed partial class PersonSeite : Karriereseite
         if (p.Lebt)
         {
             unter = beruf.Length > 0 ? T(P + "unter_beruf", ("alter", K.Bestand.Alter(w)), ("beruf", beruf), ("ort", ort)) : T(P + "unter", ("alter", K.Bestand.Alter(w)), ("ort", ort));
-            if (Ich(w)) unter += " " + T(P + "unter_talent", ("talent", T(P + "talent_" + k.Talent.ToString().ToLowerInvariant())), ("feld", Klein(T(Bezeichnungen.Schluessel(k.Schwerpunkt))))); else if (WeissWoErIst(w) && K.Fahrten.Laufende(w) is { } f) unter += " " + T(P + "gerade_in", ("ziel", Berg(f.Ziel)));
+            if (Ich(w)) unter += " " + T(P + "unter_talent", ("talent", T(P + "talent_" + k.Talent.ToString().ToLowerInvariant())), ("feld", Klein(T(Bezeichnungen.Schluessel(k.Schwerpunkt))))); else if (Erfaehrt(w) && K.Fahrten.Laufende(w) is { } f) unter += " " + T(P + "gerade_in", ("ziel", Berg(f.Ziel)));
             if (p.Art != Personenart.Angehoeriger)
             {
                 werte.Add(Paar(T(P + "in_der_szene"), T(Ruhmtexte.Name(K.Ruhm.InDerSzene(w)).Schluessel))); werte.Add(Paar(T(P + "oeffentlich"), T(Ruhmtexte.Name(K.Ruhm.Bekannt(w)).Schluessel)));

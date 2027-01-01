@@ -1,7 +1,7 @@
 namespace MountainMaster.Kern.Karriere;
 
 public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung }
-public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck }
+public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck, Erbe }
 /// <summary>Woher Geld für eine Fahrt kommt (P142 bis P157).</summary>
 public enum Geberart : byte { Firma, Stiftung, Foerderer, Verein, Staat, Verlag, Sender }
 
@@ -365,8 +365,12 @@ public interface IGeld
     /// <summary>Die Rechnung nach einem Einsatz (P151). Alle Geretteten teilen sie sich. Wer abgesichert ist, zahlt nichts, bei allen anderen geht sie sofort vom Konto ab, auch in die Schulden.</summary>
     /// <param name="geschwindelt">Sie sind etwas anderes geklettert als angegeben.</param>
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
-    /// <summary>Die eigene Figur beim Erstellen: Beruf und Startgeld sind frei wählbar (P186).</summary>
+    /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }
+    /// <summary>Er fängt mit diesem Beruf an. Sein Erspartes wird gewürfelt wie bei allen anderen, nach Beruf und Alter (P158).</summary>
+    void BeginneMit(int wer, string beruf) { }
+    /// <summary>Er ist das Kind, das an diesem Tag geboren ist. Was der tote Elternteil ihm hinterlassen hat, bekommt er jetzt.</summary>
+    void NimmErbe(int kind, int elternteil, DateOnly geboren) { }
     /// <summary>Er fängt diesen Beruf an, oder die Ausbildung dazu, wenn er sie noch braucht. Gibt nein, wenn er es nicht darf.</summary>
     bool WechsleBeruf(int wer, string beruf) => false;
     void Kuendige(int wer) { }
@@ -416,3 +420,14 @@ public sealed record StiftungEntschieden(int FahrtNr, string Kennung, int Betrag
 public sealed record GegenRechteVeroeffentlicht(int Wer, int Leiter, int FahrtNr, int Betrag) : Meldung;
 /// <param name="Mal">Einnahmen im Verhältnis zum Vorschuss, unter 1 ist es ein Flop, ab 2 ein Erfolg, ab 3 ein Riesenerfolg.</param>
 public sealed record MedienErschienen(int Wer, Medium Was, int Einnahmen, double Mal) : Meldung;
+
+/// <summary>Jemand ist gestorben, und sein Geld ist verteilt: Da ist immer Schulden plus Leute plus Wartet plus Draussen plus Verfallen.</summary>
+/// <param name="Da">Was auf dem Konto war, dazu der Erlös, wenn die Wohnung verkauft werden musste.</param>
+/// <param name="Schulden">Was davon die Schulden bezahlt hat.</param>
+/// <param name="Leute">Was Menschen dieser Welt bekommen haben.</param>
+/// <param name="Wartet">Was für Kinder aufgehoben ist.</param>
+/// <param name="Draussen">Was Partner und erwachsene Kinder bekommen haben, die nur ein Name sind.</param>
+/// <param name="Verfallen">Es gibt niemanden.</param>
+public sealed record Nachlass(int Wer, int Da, int Schulden, int Leute, int Wartet, int Draussen, int Verfallen) : Meldung;
+/// <summary>Jemand hat geerbt.</summary>
+public sealed record Geerbt(int Wer, int Von, int Geld, bool Wohnung, int Sachen) : Meldung;
