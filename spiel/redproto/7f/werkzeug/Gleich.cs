@@ -58,7 +58,7 @@ public static class Gleich
         else if (n is JsonArray a) foreach (var u in a) if (u is not null) Streiche(u);
     }
 
-    static void Spiele(string art, int nr)
+    internal static void Spiele(string art, int nr)
     {
         if (art == "knopf") Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (_, _) => { });
         else Laeufe.Abenteuer(nr, null, (_, _) => { });

@@ -62,3 +62,46 @@ public static class Nach
         _s.Dispose();
     }
 }
+
+/// <summary>Der Kindheitsfreund stirbt, danach speichern und laden.</summary>
+public static class Freundtod
+{
+    public static void Lauf(int ab, int zahl)
+    {
+        const System.Reflection.BindingFlags I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        string[] regionen = { "Schweiz", "Österreich", "Französische Alpen" };
+        var lade = typeof(KindheitLauf).GetMethod("Lade", I)!;
+        int versucht = 0, kaputt = 0, erwaehnt = 0;
+        for (int nr = ab; nr < ab + zahl; nr++)
+        {
+            using var t = new KindheitLauf(nr, true) { Stark = true };
+            bool tot = false, innen = false; string name = ""; int nach = 0;
+            t.Halt = (k, _) =>
+            {
+                if (innen || k.Kindheit is not { } kh) return;
+                var z = k.Werte.GetType().GetField("_z", I)!.GetValue(k.Werte)!;
+                var teams = (System.Collections.IEnumerable)(z.GetType().GetProperty("Teams", I)?.GetValue(z) ?? z.GetType().GetField("Teams", I)!.GetValue(z))!;
+                var nummern = teams.Cast<object>().SelectMany(tm => (IEnumerable<int>)(tm.GetType().GetProperty("Leute", I)?.GetValue(tm) ?? tm.GetType().GetField("Leute", I)!.GetValue(tm))!).ToList();
+                if (!tot && kh.Alter >= 11 && kh.Freund != 0 && nummern.Contains(kh.Freund) && !k.Werte.TourLaeuft && t.Werte["art"] is not null)
+                {
+                    tot = true; versucht++; name = k.Kartei[kh.Freund].Vorname;
+                    typeof(MountainMaster.Kern.Karriere.Leute.Kindheit).GetMethod("FreundStirbt", I)!.Invoke(kh, null);
+                    Console.WriteLine($"Spiel {nr}: Freund {name} stirbt mit {kh.Alter}, Seite {t.Seite}, Team {string.Join(",", nummern)}");
+                    innen = true;
+                    try { lade.Invoke(t, null); Console.WriteLine("   lädt"); }
+                    catch (System.Reflection.TargetInvocationException e) { kaputt++; Console.WriteLine("   " + Graph.Kurz(e.InnerException!.Message, 200)); throw new InvalidOperationException("Ende"); }
+                    finally { innen = false; }
+                    return;
+                }
+                if (tot && name.Length > 2)
+                {
+                    string s = t.Werte.ToJsonString();
+                    if (System.Text.RegularExpressions.Regex.IsMatch(s, "\\b" + System.Text.RegularExpressions.Regex.Escape(name) + "\\b")) { erwaehnt++; Console.WriteLine($"   nach dem Tod wieder {name}: {t.Seite}: {Graph.Kurz(s, 300)}"); throw new InvalidOperationException("Ende"); }
+                    if (++nach > 120) throw new InvalidOperationException("Ende");
+                }
+            };
+            try { t.Spiele(regionen[nr % 3], 0, true); } catch (Exception e) { if (!e.Message.Contains("Ende")) Console.WriteLine($"   Spiel {nr}: {Graph.Kurz((e.InnerException ?? e).Message, 200)}"); }
+        }
+        Console.WriteLine($"FERTIG: {zahl} Spiele, Freundtod bei {versucht}, danach kaputt {kaputt}, wieder genannt {erwaehnt}");
+    }
+}
