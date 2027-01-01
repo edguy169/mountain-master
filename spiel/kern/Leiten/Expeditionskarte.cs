@@ -25,7 +25,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         _v = v; Hinauf = hinauf; Hinunter = hinauf.Zurueck(); _wer = wer; _mitLuft = mitLuft; _g = v.U.Rechnung.G; _welt = v.U.Welt; _zone = _welt.Zone; _quelle = quelle; Lager = Array.Empty<int>(); Setze(lager ?? Array.Empty<int>());
     }
     /// <summary>Woher sie oben wissen, wie das Wetter wird. Das hängt an der Ausrüstung der Expedition.</summary>
-    public Wetterquelle Quelle { get => _quelle; set { _quelle = value; _heute.Clear(); _aussicht.Clear(); } }
+    public Wetterquelle Quelle { get => _quelle; set { _quelle = value; _heute.Clear(); _ketten.Clear(); _aussicht.Clear(); } }
     /// <summary>Welche Stellen Lager sind, vom untersten zum obersten.</summary>
     public void Setze(IReadOnlyList<int> lager) { Lager = lager.Prepend(0).Append(Hinauf.Stellen.Count).ToArray(); _heute.Clear(); }
     public void OhneLager(int lager) => Setze(Lager[1..^1].Where((_, i) => i != lager - 1).ToArray());
@@ -51,8 +51,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private int FeldAuf(double hoehe) { int f = Hinauf.Stellen[0].FeldVon; foreach (var s in Hinauf.Stellen) if (Math.Abs(_g.Z[s.FeldBis] - hoehe) < Math.Abs(_g.Z[f] - hoehe)) f = s.FeldBis; return f; }
 
     private int _seileBis = int.MaxValue;
-    private bool _seileOben; public void SeileZumGipfel(bool liegen) { if (_seileOben != liegen) { _seileOben = liegen; _heute.Clear(); } }
-    public void SeileNurBis(int lager) { if (_seileBis != lager) { _seileBis = lager; _heute.Clear(); } }
+    private bool _seileOben; public void SeileZumGipfel(bool liegen) { if (_seileOben != liegen) { _seileOben = liegen; _heute.Clear(); _ketten.Clear(); } }
+    public void SeileNurBis(int lager) { if (_seileBis != lager) { _seileBis = lager; _heute.Clear(); _ketten.Clear(); } }
     /// <summary>Die Bahn, in der etwas herunterkam oder sich auftat: die Stelle in der Etappe, an der diese Gefahr liegt, und alle Stellen davor und danach, an denen sie auch liegt (EICHEN-L). Leer, wenn die Ursache nicht am Ort liegt.</summary>
     public IReadOnlyList<int> Bahn(int von, DateOnly tag, Unfallursache art, double wurf)
     {
@@ -174,13 +174,13 @@ public sealed class Expeditionskarte : IExpeditionsberg
         var (d, h) = Vorausschau.Zeit(wann); return _v.U.Rechnung.FixseilStunden(wer[0].Geher, st, d, h, ab, 0);
     }
     /// <summary>Jetzt hängen Seile an den Kletterstellen bis zu diesem Lager, auch für alle, die Feld für Feld gehen.</summary>
-    public void Vorbereitet(int lager, DateOnly tag) { for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && !(_v.U.Fixseile.Liegt(st) && _v.U.Fixseile.An(st, tag).All(s => s.Zustand == Geraetezustand.Gut))) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); }
+    public void Vorbereitet(int lager, DateOnly tag) { for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && !(_v.U.Fixseile.Liegt(st) && _v.U.Fixseile.An(st, tag).All(s => s.Zustand == Geraetezustand.Gut))) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); _ketten.Clear(); }
 
     /// <summary>Wer am Weg arbeitet, geht am fertigen Teil an den Seilen, die dort schon hängen, und legt am neuen Teil welche (P98). So hängen sie auch für alle, die Feld für Feld gehen, sonst kletterten sie jeden Tag alles von vorn ohne Seil.</summary>
     /// <param name="felder">Die Felder von diesem Teil der Etappe.</param>
     internal void HaengeSeile(IReadOnlyCollection<int> felder, int lager, DateOnly tag)
     {
-        for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && st.Glieder.All(g => felder.Contains(g.Feld)) && !_v.U.Fixseile.Liegt(st)) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss();
+        for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && st.Glieder.All(g => felder.Contains(g.Feld)) && !_v.U.Fixseile.Liegt(st)) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); _ketten.Clear();
     }
     /// <summary>Welcher Teil der Etappe hinter ihnen liegt, wenn sie bis zu diesem Feld gekommen sind, gemessen wie in <see cref="Felder"/>.</summary>
     internal double Anteil(int von, int bis, int feld)
@@ -283,6 +283,20 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Hängen oben nach dem Plan Seile, gehen an steilen Stellen mehr zusammen als ohne.</summary>
     public Gipfelgelaende GipfelgelaendeFuer(Expeditionsplan plan) => plan.Gipfelseile && Oben == Gipfelgelaende.SteilOderUnbekannt ? Gipfelgelaende.SteilMitFixseil : Oben;
 
+    /// <summary>Die Zeiten über die ganze Linie. Beim Planen werden sie viele Male gebraucht und hängen nur an Tag, Flaschen und Seilen, deshalb werden sie einmal gerechnet (FIX-13, Umplanen war zu langsam).</summary>
+    private sealed record Zeitkette(double[] Auf, double[] Luft, double[] Frei, double[] SteilAuf, double[] SteilZu, double[] KletterAuf, double[] Ab, DateTime Wann);
+    private readonly Dictionary<(DateOnly, bool, bool), Zeitkette> _ketten = new(); private readonly Dictionary<int, bool> _stufe = new();
+    private Zeitkette Kette(DateOnly tag, bool flaschen, bool gipfelseile)
+    {
+        int n = Hinauf.Stellen.Count; var auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var steilAuf = new double[n + 1]; var steilZu = new double[n + 1]; var kletterAuf = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
+        // Zum Gipfel geht es erst an einem ordentlichen Tag gegen Ende der Reise, darauf warten sie. Mit dem Wind vom ersten Tag zu rechnen, brächte Lager bis auf den Gipfel (EICHEN-C, ANNAHME: der beste von vier guten Tagen in Woche 4 bis 7)
+        var oben = wann; double kurz = double.MaxValue; int ab0 = Math.Max(0, n - Math.Max(5, n / 4));
+        foreach (int t in Gipfeltage) { var d0 = _v.GuteZeit(tag.AddDays(t).ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]); double h = 0; for (int i = ab0; i < n; i++) h += Zeit(_wer, Hinauf.Stellen[i], d0, false, gipfelseile, out _); if (h < kurz) (kurz, oben) = (h, d0); }
+        for (int i = n - 1; i >= 0; i--) { double za = Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); auf[i] = auf[i + 1] + za; steilZu[i] = steilZu[i + 1] + (Hinauf.Stellen[i].Klettern ? za * _v.U.Rechnung.FixseilKletterAnteil(_wer[0].Geher, Hinauf.Stellen[i]) : 0); double h = Zeit(_wer, Hinauf.Stellen[i], oben, false, gipfelseile, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], oben, false, gipfelseile, out _) : h); kletterAuf[i] = kletterAuf[i + 1] + (Hinauf.Stellen[i].Klettern ? h * (gipfelseile ? _v.U.Rechnung.FixseilKletterAnteil(_wer[0].Geher, Hinauf.Stellen[i]) : 1) : 0); steilAuf[i] = steilAuf[i + 1] + (Hinauf.Stellen[i].Klettern ? h * (1 - _v.U.Rechnung.GehAnteil(Hinauf.Stellen[i])) : 0); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], oben, true, gipfelseile, out _); }
+        // Am Seil hinunter bis zu jeder Stelle, damit jede Etappe nur noch eine Differenz ist
+        var ab = new double[n + 1]; for (int i = 0; i < n; i++) ab[i + 1] = ab[i] + Zeit(_wer, Zurueck(i), wann, true, true, out _);
+        return new(auf, luft, frei, steilAuf, steilZu, kletterAuf, ab, wann);
+    }
     /// <summary>
     /// Der Berg für den Planer: alle Stellen, an denen ein Zelt stehen könnte, mit den Zeiten dazwischen. Ob ein Platz sicher ist, schätzt der Leiter.
     /// </summary>
@@ -294,20 +308,17 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private static readonly int[] Gipfeltage = { 24, 31, 38, 45 };
     public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt, double? amGipfel = null, Func<double, double, double, double, bool>? traegt = null, Func<double, double, double, double, double>? gipfelKraft = null, Func<Func<int, int, (double Auf, double Steil, double Von, double Bis)>, Lagerplaner.Angriffsblick>? angriff = null, bool gipfelseile = false)
     {
-        int n = Hinauf.Stellen.Count; _auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var steilAuf = new double[n + 1]; var steilZu = new double[n + 1]; var kletterAuf = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
-        // Zum Gipfel geht es erst an einem ordentlichen Tag gegen Ende der Reise, darauf warten sie. Mit dem Wind vom ersten Tag zu rechnen, brächte Lager bis auf den Gipfel (EICHEN-C, ANNAHME: der beste von vier guten Tagen in Woche 4 bis 7)
-        var oben = wann; double kurz = double.MaxValue; int ab0 = Math.Max(0, n - Math.Max(5, n / 4));
-        foreach (int t in Gipfeltage) { var d0 = _v.GuteZeit(tag.AddDays(t).ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]); double h = 0; for (int i = ab0; i < n; i++) h += Zeit(_wer, Hinauf.Stellen[i], d0, false, gipfelseile, out _); if (h < kurz) (kurz, oben) = (h, d0); }
-        for (int i = n - 1; i >= 0; i--) { double za = Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); _auf[i] = _auf[i + 1] + za; steilZu[i] = steilZu[i + 1] + (Hinauf.Stellen[i].Klettern ? za * _v.U.Rechnung.FixseilKletterAnteil(_wer[0].Geher, Hinauf.Stellen[i]) : 0); double h = Zeit(_wer, Hinauf.Stellen[i], oben, false, gipfelseile, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], oben, false, gipfelseile, out _) : h); kletterAuf[i] = kletterAuf[i + 1] + (Hinauf.Stellen[i].Klettern ? h * (gipfelseile ? _v.U.Rechnung.FixseilKletterAnteil(_wer[0].Geher, Hinauf.Stellen[i]) : 1) : 0); steilAuf[i] = steilAuf[i + 1] + (Hinauf.Stellen[i].Klettern ? h * (1 - _v.U.Rechnung.GehAnteil(Hinauf.Stellen[i])) : 0); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], oben, true, gipfelseile, out _); }
+        int n = Hinauf.Stellen.Count; if (!_ketten.TryGetValue((tag, flaschen, gipfelseile), out var kette)) _ketten[(tag, flaschen, gipfelseile)] = kette = Kette(tag, flaschen, gipfelseile);
+        double[] auf = _auf = kette.Auf, luft = kette.Luft, frei = kette.Frei, steilAuf = kette.SteilAuf, steilZu = kette.SteilZu, kletterAuf = kette.KletterAuf; var wann = kette.Wann;
         double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
         for (int i = 1; i < n; i++)
         {
-            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; bool stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
+            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; if (!_stufe.TryGetValue(f, out bool stufe)) _stufe[f] = stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
             pl.Add(new(f, _g.Z[f], _g.Lager[f], sicher(f), stufe, steil)); stelle.Add(i);
         }
         Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
         // Von einem Platz zum anderen, Stunden hinauf und hinunter an den Fixseilen
-        bool AnEinemTag(int von, int platz) { double auf = _auf[stelle[von]] - _auf[stelle[platz]], ab = 0; for (int i = stelle[von]; i < stelle[platz]; i++) ab += Zeit(_wer, Zurueck(i), wann, true, true, out _); return traegt!(auf, ab, _g.Z[Hinauf.Stellen[stelle[von]].FeldVon], _g.Z[Hinauf.Stellen[stelle[platz]].FeldVon]); }
+        bool AnEinemTag(int von, int platz) { double hin = auf[stelle[von]] - auf[stelle[platz]], ab = kette.Ab[stelle[platz]] - kette.Ab[stelle[von]]; return traegt!(hin, ab, _g.Z[Hinauf.Stellen[stelle[von]].FeldVon], _g.Z[Hinauf.Stellen[stelle[platz]].FeldVon]); }
         int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
         // Gute Ausdauer macht nur das Gehen schneller, nicht das Klettern (EICHEN-D, Punkt 20)
         double Dehnt(double ganz, double steil, double tempo) => ganz <= 0 ? 0 : (ganz - steil) * tempo + steil * Math.Max(1, tempo);
