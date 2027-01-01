@@ -181,7 +181,9 @@ public sealed class Beobachter
             if (erst && l.Geher.Ausstattung.Alle.Any(x => x.Geraet.Zustand == Geraetezustand.Angeschlagen)) Neu("berg.teil_alt", l.Nummer);
         }
         // 7 Wer weitergeht, lässt die Toten zurück
-        if (gegangen) foreach (var tot in g.Leute.Where(l => !l.Lebt && !Verabschiedet.Contains(l.Nummer)).ToArray()) { Verabschiedet.Add(tot.Nummer); if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } wer) Neu("berg.abschied", wer.Nummer, wen: tot.Nummer); }
+        // Abschied nimmt nur, wer bei ihm war. Solange noch keiner weiß, was mit dem Gestürzten ist, steht auch noch nichts davon da (FIX-14, Punkt 39)
+        foreach (var e in tour) if (e.Kennung is "berg.bei_ihm" or "berg.ausgegraben" or "berg.gefunden_tot" && e.Beteiligte.Count > 0 && !Erreicht.Contains(e.Beteiligte[^1])) Erreicht.Add(e.Beteiligte[^1]);
+        if (gegangen && g.Unglueck is null) foreach (var tot in g.Leute.Where(l => !l.Lebt && !Verabschiedet.Contains(l.Nummer)).ToArray()) { Verabschiedet.Add(tot.Nummer); if (WarBei(tot) && g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } wer) Neu("berg.abschied", wer.Nummer, wen: tot.Nummer); }
         if (gegangen && Verabschiedet.Count > 0 && g.Lebende.FirstOrDefault(l => l.Gemuet.Trauer > 0) is { } traurig) Neu("berg.trauert", traurig.Nummer, wen: Verabschiedet[^1]);
         if (vor.Leute.Count > 1 && g.Leute.Count(l => l.Lebt) == 0 && abgestuerzt < 2) Neu("berg.seilschaft_tot");
         // 8 Beraten
@@ -203,6 +205,9 @@ public sealed class Beobachter
 
     /// <summary>Über diese Stelle hat der Spieler zuletzt nachgedacht. Ist sie geschafft, darf er sich freuen.</summary>
     public (bool Ab, int Wert)? Gefragt { get; set; }
+    /// <summary>Lag der Tote dort, wo die anderen waren? Wer ungehalten abstürzt oder unter dem Schnee liegt, ist weg, bis jemand bei ihm war.</summary>
+    private bool WarBei(Mitglied tot) => Erreicht.Contains(tot.Nummer) || !(Notfall.Verschollenregeln.Begraben(tot.Koerper.Ursache) || tot.Koerper.Ursache == Todesursache.Sturz && _t.Verlauf.Vorfaelle.LastOrDefault(v => v.Kletterer == tot.Nummer && v.Art == Leiten.Vorfallart.Tot) is not { Halt: Bewegung.Sturzhalt.Gehalten });
+    internal readonly List<int> Erreicht = new();
     internal readonly List<int> Verabschiedet = new(); internal DateTime Vorhersagetag; internal Phase FuerMorgen; internal DateTime? AlleinSeit, AbSeit;
 
     private object OrtAn(int feld) { var o = _k.Gelaende!.OrteAmFeld(feld); return o.Count > 0 ? o[0] : -1 - feld; }

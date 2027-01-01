@@ -396,7 +396,7 @@
   "4": {"person": "du", "text": "Both feet at once, as in a silly film. It is less funny from the inside."},
   "5": {"person": "er", "text": "{wer} is there, and then {wer} is lying there. The ice does not even have a scratch on it."},
   "6": {"person": "er", "text": "There is a slap, as if somebody had dropped a sack. The sack is {wer}."},
-  "7": {"person": "er", "text": "{wer} skates for two lovely metres and then comes down hard."},
+  "7": {"person": "er", "text": "{wer} skates for {laenge_2} and then comes down hard."},
   "8": {"person": "er", "text": "{wer} turns round to warn you about the ice, and that is how it happens."}
  },
  "abenteuer.tier": {
@@ -458,7 +458,7 @@
   "56": {"wer": ["maultiere"], "text": "You wait at the bend until the last one has gone through. It turns its head and sneezes on you."},
   "57": {"wer": ["robben"], "text": "A big seal is lying across the beach. It rears up and roars, and its breath gets to you before the noise does."},
   "58": {"wer": ["robben"], "text": "The seals lie there like sacks. You weave your way through, and one of the sacks opens an eye."},
-  "59": {"wer": ["robben"], "text": "A bull seal charges for about three metres. Then it has to lie down."},
+  "59": {"wer": ["robben"], "text": "A bull seal charges for about {laenge_3}. Then it has to lie down."},
   "60": {"wer": ["robben"], "text": "You had thought it was a boulder. The boulder belches."},
   "61": {"wer": ["robben"], "text": "The whole bay is grunting and stinking. You hold your nose and your distance."},
   "62": {"wer": ["robben"], "text": "Two of them are fighting, chest against chest, and the ground shakes. You go round the outside."},

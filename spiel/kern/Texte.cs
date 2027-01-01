@@ -164,7 +164,7 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Fuelle(text, werte);
+        return Fuelle(Laengen(text), werte);
     }
     /// <summary>Setzt die Werte in die Lücken. Steht hinter einer ein Wort wie in {ziel!the}, kommt der Artikel des Bergs dazu (<see cref="Bergartikel"/>), am Anfang eines Satzes groß.</summary>
     private static string Fuelle(string text, IReadOnlyDictionary<string, string> werte) => MitKomma(Luecke.Replace(text, m =>
@@ -177,6 +177,14 @@ public sealed class Texte
     public const char Beisatz = '\u2063';
     private static readonly Regex NachBeisatz = new("\u2063+(?=\\s+[\\p{L}\\p{N}(])", RegexOptions.CultureInvariant);
     public static string MitKomma(string text) => text.Contains(Beisatz) ? NachBeisatz.Replace(text, ",").Replace(Beisatz.ToString(), "", StringComparison.Ordinal) : text;
+    /// <summary>Hat der Spieler Fuß eingestellt?</summary>
+    public Func<bool>? InFuss { get; set; }
+    private static readonly System.Text.RegularExpressions.Regex Laenge = new(@"\{([Ll])aenge_(\d+)\}", System.Text.RegularExpressions.RegexOptions.Compiled);
+    /// <summary>Kleine Längen mitten im Satz, {laenge_10} wird „zehn Meter“ oder „dreißig Fuß“, mit großem L am Satzanfang (FIX-14, Punkt 57).</summary>
+    private string Laengen(string text, bool englisch = false) => !text.Contains("aenge_", StringComparison.Ordinal) ? text : Laenge.Replace(text, m =>
+    {
+        string k = (InFuss?.Invoke() == true ? "allgemein.fuss_" : "allgemein.meter_") + m.Groups[2].Value, w = (englisch || Sprache == Grundsprache ? null : _de.GetValueOrDefault(k)) ?? _en[k]; return m.Groups[1].Value == "L" ? char.ToUpper(w[0]) + w[1..] : w;
+    });
     public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
 
     /// <summary>Steht dieser Satz gerade auf Englisch da? Im deutschen Spiel ist das so, solange es am Berg noch keinen deutschen gibt. Dann passen auch Namen und Uhrzeit darin.</summary>
@@ -191,7 +199,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        return Fuelle(text, Werte(werte));
+        return Fuelle(Laengen(text, true), Werte(werte));
     }
 
     /// <summary>

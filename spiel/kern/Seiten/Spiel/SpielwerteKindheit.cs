@@ -10,6 +10,9 @@ public sealed partial class Spielwerte
 {
     private Kindheit? Kind => _kern.Kindheit;
     private Lehrtour? Lehre => Kind?.Lehrtour;
+    /// <summary>Eine geführte Übungstour. Ihr Weg ist nicht die eigene Linie, und niemand ist dort der Erste (FIX-14, Punkt 105). Nur mit 18 sucht man sich wirklich eine neue Route.</summary>
+    public bool Uebungstour => Lehre is { Plan.Id: not "18" };
+    public string Uebungsziel => Bergname(Berg);
     /// <summary>Läuft gerade eine Lektion am Berg?</summary>
     private Lektion? Lektion => _t.Unterwegs && Lehre?.Jetzt is { Seite.Length: 0 } l ? l : null;
     public bool InKindheit => Kind is not null || _z.Kindheit.Length > 0;
@@ -113,7 +116,8 @@ public sealed partial class Spielwerte
     /// <summary>Ein Satz der Kindheit, mit den Namen, die darin vorkommen.</summary>
     private string Kindertext(string schluessel)
     {
-        var k = Kind!; string muster = _kern.Texte.HoleIn(true, schluessel); var l = Lehre; string Name(int nr) => nr != 0 && _kern.Kartei.Finde(nr) is { } x ? x.Vorname : ""; var s = k.Jetzt;
+        // Hat es mit 16 nicht geklappt, kommt man mit 17 noch einmal dorthin und hört nicht wörtlich dasselbe (FIX-14, Punkt 107)
+        var k = Kind!; if (k.Alter > 16 && schluessel.Contains(".t16_", StringComparison.Ordinal) && _kern.Texte.Gibt(schluessel + "_wieder")) schluessel += "_wieder"; string muster = _kern.Texte.HoleIn(true, schluessel); var l = Lehre; string Name(int nr) => nr != 0 && _kern.Kartei.Finde(nr) is { } x ? x.Vorname : ""; var s = k.Jetzt;
         var werte = new (string, Func<object>)[] { ("mentor", () => Name(k.Mentor)), ("freund", () => Name(k.Freund)), ("zweiter", () => l is null ? k.ZweiterMentor : k.ZweiterMentor[(k.ZweiterMentor.IndexOf(' ') + 1)..]), ("ich", () => Name(k.Spieler)), ("fuehrer", () => l is null ? "" : K(l.Wer("fuehrer")).Vorname), ("ziel", () => s?.Ziel ?? ""), ("berg", () => _z.Teams.Count > 0 && _z.Gebiet.Length > 0 ? Bergname(Berg) : s?.Ziel ?? "") };
         return T(schluessel, werte.Where(w => (muster.Contains("{" + w.Item1 + "}", StringComparison.Ordinal) || muster.Contains("{" + w.Item1 + "!", StringComparison.Ordinal))).Select(w => (w.Item1, w.Item2())).ToArray());
     }
@@ -210,6 +214,8 @@ public sealed partial class Spielwerte
     private JsonObject Lehrszene(Lektion s)
     {
         var l = Lehre!; var g = Gruppe!; bool falsch = l.Folge.Length > 0 && l.Folge.StartsWith(l.Text(s.Id + "_"), StringComparison.Ordinal); string sagt = falsch ? l.Folge : l.Text(s.Id + "_sagt"); var text = new List<string>(); if (l.Folge.Length > 0 && !falsch) text.Add(Kindertext(l.Folge)); text.Add(Kindertext(l.Text(s.Id + "_lage")));
+        // Gehen sie im Dunkeln, steht es da (FIX-14, Punkt 69)
+        if (g.Stand == Entscheiden.Gruppenstand.Unterwegs && g.Stelle > 0 && !s.Id.Contains("nacht", StringComparison.Ordinal) && _kern.Vorausschau.Lage(g.Feld, g.Jetzt).Dunkel) text.Add(T("szene.mit_lampe"));
         return new JsonObject
         {
             ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = s.Notfall, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = Kindertext(l.Text(s.Id)), ["text"] = string.Join(' ', text), ["zitate"] = s.Wer.Length > 0 && _kern.Texte.Gibt(sagt) ? Liste(new JsonNode?[] { new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", Kindertext(sagt))), ["gesicht"] = Gesicht(l.Wer(s.Wer)) } }) : new JsonArray(), ["abstand"] = new JsonArray(),

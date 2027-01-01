@@ -70,4 +70,23 @@ public static class Notfall14Tests
         }
         Console.WriteLine("     " + string.Join(" / ", gelesen)); Ist.Wahr(gelesen.Count > 0, "die Lage kam nicht vor");
     }
+
+    /// <summary>Punkte 25, 27, 32 und 39: Auf jeder Karte einer Rettung steht nur, was zur Not gehört. „Schnell durch“ ist kürzer als „Weitergehen“, „mit den anderen“ sagt, was sie wollen, und Abschied gibt es erst, wenn jemand bei dem Toten war.</summary>
+    [Pruefung] public static void Karten_einer_Rettung()
+    {
+        int karten = 0, mit = 0, schnell = 0; var fremd = new SortedDictionary<string, int>(StringComparer.Ordinal); string[] nie = { "berg.gipfel_nah", "berg.leicht_voran", "berg.allein", "berg.heiterer_moment", "berg.ruhiger_moment", "berg.rast", "berg.wetter_besser", "berg.sicht_frei", "berg.wird_leichter", "berg.morgen", "berg.sonne_auf_schnee", "berg.neue_stelle", "berg.gelaende_neu", "berg.panik_rennt" };
+        foreach (string not in new[] { "voraus", "verschuettet", "ich", "partner" }) for (int nr = 1; nr <= 4; nr++)
+        {
+            using var t = new GanzeTour(nr); Spieltest.StelleEin(t, Zurueck14Tests.West()); t.Klick("los"); int n = 0;
+            Notprobe14.Spiele(t, nr % 2 == 0 ? Notprobe14.Hilft : Notprobe14.Hilft.Prepend("Stick to it").ToArray(), x =>
+            {
+                if (Notprobe14.Hier(x) != "berg") return n > 4; if (n++ == 4) Notprobe.Tu(x.Kern, not); if (x.Kern.Szenen!.Offen is not { } s) return false; var g = x.Kern.Bergtour!.Gruppen.First(g => g.Leute.Any(l => l.Spieler)); var saetze = s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt).ToArray();
+                foreach (var w in s.Wahlen.Where(w => w.Art is Was.MitDenAnderen or Was.Trennen)) { mit++; Ist.Wahr(x.Kern.Szenen.Knopfname(w).EndsWith(')'), x.Kern.Szenen.Knopfname(w)); }
+                if (s.Wahlen.FirstOrDefault(w => w.Art == Was.Schnell) is { } sch && s.Wahlen.FirstOrDefault(w => w.Art is Was.Weiter or Was.Abstieg) is { } normal) { schnell++; Ist.Wahr(x.Kern.Texte.Hole(sch.Dauer!) != x.Kern.Texte.Hole(normal.Dauer!), "schnell dauert gleich lang: " + x.Kern.Texte.Hole(sch.Dauer!)); }
+                foreach (var a in saetze.Where(a => a.Kennung == "berg.abschied" && a.Wen is not null)) { var v = x.Kern.Bergtour.Verlauf.Vorfaelle.Last(v => v.Kletterer == a.Wen && v.Art == Vorfallart.Tot); Ist.Wahr(g.Unglueck is null && (v.Ursache != Todesursache.Sturz || v.Halt == MountainMaster.Kern.Bewegung.Sturzhalt.Gehalten || x.Kern.Szenen.Tagebuch.Any(z => z.Ergebnis.Concat(z.Jetzt).Any(y => y.Kennung is "berg.bei_ihm" or "berg.ausgegraben"))), "Abschied, bevor jemand bei ihm war"); }
+                if (g.Not is { Art: not Notart.Toter } && g.Lebende.Any()) { karten++; foreach (var y in saetze.Where(y => nie.Contains(y.Kennung))) fremd[y.Kennung] = fremd.GetValueOrDefault(y.Kennung) + 1; } return false;
+            });
+        }
+        Console.WriteLine($"     {karten} Rettungskarten, {mit} Mal mit den anderen, {schnell} Mal schnell, fremde Sätze: " + string.Join(", ", fremd.Select(x => x.Key + " " + x.Value))); Ist.Wahr(karten > 40 && mit > 0, "zu wenige Karten"); Ist.Gleich(0, fremd.Values.Sum(), "fremde Sätze auf Rettungskarten");
+    }
 }

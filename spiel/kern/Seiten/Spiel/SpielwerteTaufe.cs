@@ -14,7 +14,7 @@ public sealed partial class Spielwerte
     /// <summary>Am Ende der Tour: Eine eigene Linie bleibt unter den gemerkten, und wer sie als Erster ganz geklettert hat, darf ihr einen Namen geben.</summary>
     private void NachEigenerLinie(Tourbericht b)
     {
-        _t.Taufhinweis = ""; if (_t.OhneRoute || b.Linie is not { } l || !WirklichEigen(l) || l.Felder.Length < 2 || _kern.Gelaende is not { } g) return; if (!_z.Linien.Gemerkt.Any(x => SelbeLinie(x, l))) _z.Linien.Gemerkt.Add(l);
+        _t.Taufhinweis = ""; if (Uebungstour || _t.OhneRoute || b.Linie is not { } l || !WirklichEigen(l) || l.Felder.Length < 2 || _kern.Gelaende is not { } g) return; if (!_z.Linien.Gemerkt.Any(x => SelbeLinie(x, l))) _z.Linien.Gemerkt.Add(l);
         bool lebt = !_kern.Koerper(_t.Ich).Tot, oben = b.Glied >= l.Felder.Length - 1 || Ex is { } x && x.Gipfel.Any(p => p.Leute.Contains(_t.Ich)); if (!lebt || !oben) return; var bekannt = Bekannte(Berg).Select(r => r.Id).ToHashSet(StringComparer.Ordinal); var weg = l.Felder.Skip(l.Zustieg).ToArray();
         b.Erste = Neuheit.Klettert(g, weg) && Neuheit.NeueFelder(g, weg, r => bekannt.Contains(r.Id)) >= _kern.Linienplaner.Regeln.NeuAb; if (b.Erste) WuerfleRoutennamen();
     }

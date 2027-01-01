@@ -15,7 +15,9 @@ public sealed partial class Szenenfolge
     public string Weiterknopf => _k.Texte.Hole("szene.weiter");
     public string Text(Satz s) => Erzaehler.Text(s);
     /// <summary>Was auf einem Knopf steht: was man tut und wie lange es etwa dauert.</summary>
-    public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", _k.Texte.Hole(w.Was)), ("dauer", _k.Texte.Hole(d))) : _k.Texte.Hole(w.Was);
+    public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", Knopfname(w)), ("dauer", _k.Texte.Hole(d))) : Knopfname(w);
+    /// <summary>Was man tut. Bei „mit den anderen“ steht dabei, was sie wollen.</summary>
+    public string Knopfname(Szenenwahl w) => w.Eigentlich is { } tat ? _k.Texte.Hole("szene.wahl_tat", ("was", _k.Texte.Hole(w.Was)), ("tat", _k.Texte.Hole(tat))) : _k.Texte.Hole(w.Was);
 
     /// <summary>Die letzten Szenen von heute mit Uhrzeit, für die Spalte "Heute" (P325). Es ist je Szene der wichtigste Satz.</summary>
     public IReadOnlyList<(string Uhr, string Satz)> Heute(int wieviele = 3)
@@ -28,7 +30,7 @@ public sealed partial class Szenenfolge
     public Tagebuchzeile Zeile(int nr)
     {
         var s = Tagebuch[nr]; var danach = nr + 1 < Tagebuch.Count ? Tagebuch[nr + 1] : null; var ergebnis = s.Gewaehlt is null || danach is null ? null : danach.Ergebnis.Concat(danach.Jetzt).FirstOrDefault();
-        return new(s.Tag, Erzaehler.Uhr(s.Uhr), Erzaehler.Ortsname(s.Ort), Text(Wichtigster(s)), s.Gewaehlt is { } g ? _k.Texte.Hole(s.Wahlen[g].Was) : null, ergebnis is null ? null : Text(ergebnis), s.Uebersprungen);
+        return new(s.Tag, Erzaehler.Uhr(s.Uhr), Erzaehler.Ortsname(s.Ort), Text(Wichtigster(s)), s.Gewaehlt is { } g ? Knopfname(s.Wahlen[g]) : null, ergebnis is null ? null : Text(ergebnis), s.Uebersprungen);
     }
 
     /// <summary>Wer unterwegs einem Stück ausweicht, geht trotzdem die Route. Ein anderer Weg ist es erst ab 30 % neuen Feldern (P136), wie bei neuen Linien.</summary>
@@ -57,7 +59,7 @@ public sealed partial class Szenenfolge
         var verletzt = new List<string>(); foreach (var t in v.Teilnehmer) if (!v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { } k) { var was = k.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => T.Hole(Koerpertexte.Schluessel(l.Art))).Distinct().ToArray(); if (was.Length > 0) verletzt.Add(T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", string.Join(", ", was)))); }
         Neu("verletzt", "szene.bericht_verletzt", verletzt.Count == 0 ? "szene.niemand" : "szene.wert", ("wert", string.Join("; ", verletzt)));
         foreach (var x in v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot)) Neu("tot", "szene.bericht_tot", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)));
-        if (v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
+        if (!_k.Werte.Uebungstour && v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
         foreach (var x in WichtigeGruende()) Neu("warum", "szene.bericht_warum", "szene.warum_satz", ("uhr", Erzaehler.Uhr(x.Uhr)), ("was", T.Hole(Entscheidungstexte.Schluessel(x.Was))), ("grund", T.Hole(x.Grund))); return z;
     }
 

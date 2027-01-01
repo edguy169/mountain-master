@@ -8,6 +8,8 @@ namespace MountainMaster.Kern.Seiten;
 /// </summary>
 public interface ISeitenwerte
 {
+    /// <summary>Läuft gerade eine geführte Übungstour der Kindheit, und wohin geht sie?</summary>
+    bool Uebungstour => false; string Uebungsziel => "";
     /// <summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
     void Bereite();
     /// <summary>Nein, wenn beim Start Dateien fehlten. Dann lässt sich keine Tour anfangen.</summary>

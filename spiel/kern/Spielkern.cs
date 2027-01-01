@@ -54,7 +54,7 @@ public sealed partial class Spielkern : IDisposable
         (Daten, _, Bericht) = DatenLader.LadeGegend(Wurzel);
         Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht);
         if (gegend is not null) Bericht.Sekunden += Betrete(gegend, Bericht);
-        Texte = Texte.Lade(_texteOrdner, Bericht);
+        Texte = Texte.Lade(_texteOrdner, Bericht); Texte.InFuss = () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
         Texte.WaehleSprache(Einstellungen.Sprache);
         StarteSeiten();
