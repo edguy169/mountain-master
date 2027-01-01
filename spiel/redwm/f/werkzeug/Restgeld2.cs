@@ -50,11 +50,11 @@ public static partial class Befehle
         var kandidaten = k.Fahrten.Alle.Where(f => f.Stand == Fahrtstand.Geplant && f.Art == Fahrtart.Expedition && f.Leute.Count >= 3 && kassen.Contains(f.Nr) && !(bool)Feld(kassen[f.Nr]!, "Bezahlt") ).ToList();
         Console.WriteLine($"info\tunbezahlte Expeditionen mit 3+: {kandidaten.Count}");
         int nrf = 0;
-        foreach (var fall in new[] { "Absage ohne Mitfahrerlohn", "Absage mit Mitfahrerlohn", "Mitfahrer fällt aus, Fahrt findet statt" })
+        foreach (var fall in new[] { "Absage ohne Mitfahrerlohn", "Absage mit Mitfahrerlohn", "Mitfahrer fällt aus, Fahrt findet statt", "Mitfahrer bleibt dabei, Fahrt findet statt" })
         {
             var w2 = Welt.Neu(saat, 250); FragtSeiten.Fragt = true; w2.K.Weiter(400); FragtSeiten.Fragt = false;
             var k2 = w2.K; var geld2 = Thema(k2, "Geld"); var ka = (IDictionary)Feld(geld2, "_kassen")!;
-            var f = k2.Fahrten.Alle.FirstOrDefault(x => x.Stand == Fahrtstand.Geplant && x.Art == Fahrtart.Expedition && x.Leute.Count >= 3 && !x.Leute.Contains(w2.Ich) && ka.Contains(x.Nr) && !(bool)Feld(ka[x.Nr]!, "Bezahlt"));
+            var f = k2.Fahrten.Alle.FirstOrDefault(x => x.Stand == Fahrtstand.Geplant && x.Art == Fahrtart.Expedition && x.Leute.Count >= 3 && !x.Leute.Contains(w2.Ich) && !x.Leute.Any(n => (bool)Ruf(geld2, "ImKader", n)) && Ruf(Feld(k2, "Leute"), "Startexpedition", x.Nr) is null && ka.Contains(x.Nr) && !(bool)Feld(ka[x.Nr]!, "Bezahlt"));
             if (f is null) { Console.WriteLine("info\tkeine passende Expedition"); break; }
             var kasse = ka[f.Nr]!; var beitrag = (IDictionary)Feld(kasse, "Beitrag")!; beitrag.Clear(); ((IList)Feld(kasse, "Topf")!).Clear(); Thema(k2, "Geld");
             var leute = f.Leute.ToArray(); var pro = leute.Last(n => n != f.Leiter);
@@ -65,7 +65,7 @@ public static partial class Befehle
             k2.Verteiler.Schritt(() => Ruf(geld2, "MussStehen", f, false));
             var gezahlt = leute.ToDictionary(n => n, n => vorher[n] - k2.Geld.Konto(n));
             if (fall.StartsWith("Absage")) k2.Verteiler.Schritt(() => k2.Fahrten.SageAb(f, Platzgrund.Wetter));
-            else { k2.Verteiler.Schritt(() => k2.Fahrten.Heraus(f, pro, Ausfallgrund.Abgesagt)); k2.Verteiler.Schritt(() => k2.Verteiler.Melde(new FahrtVorbei(f))); }
+            else { if (!fall.Contains("bleibt")) k2.Verteiler.Schritt(() => k2.Fahrten.Heraus(f, pro, Ausfallgrund.Abgesagt)); k2.Verteiler.Schritt(() => k2.Verteiler.Melde(new FahrtVorbei(f))); }
             var verlust = leute.ToDictionary(n => n, n => vorher[n] - k2.Geld.Konto(n));
             Console.WriteLine($"info\t{fall}: Fahrt {f.Nr} {f.Ziel}, Mitfahrer {pro}; zuerst gezahlt {string.Join(" ", leute.Select(n => $"{n}:{gezahlt[n]}"))}; am Ende fehlt {string.Join(" ", leute.Select(n => $"{n}:{verlust[n]}"))}; Summe weg {verlust.Values.Sum()}");
         }

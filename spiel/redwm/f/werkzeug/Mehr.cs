@@ -11,6 +11,9 @@ public static partial class Befehle
     static bool Mehr(string[] a)
     {
         if (a[0] == "rettfund") { Rettfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "restgeld5") { Restgeld5(int.Parse(a[1])); return true; }
+        if (a[0] == "restgeld4") { Restgeld4(int.Parse(a[1])); return true; }
+        if (a[0] == "restgeld3") { Restgeld3(int.Parse(a[1])); return true; }
         if (a[0] == "restgeld2") { Restgeld2(int.Parse(a[1])); return true; }
         if (a[0] == "restgeld") { Restgeld(int.Parse(a[1])); return true; }
         if (a[0] == "namen") { Namensfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
