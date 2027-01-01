@@ -219,7 +219,7 @@ public sealed partial class Bergtour
         var w = Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, was, g.Jetzt, _w, stufe, wer is null ? Entscheiden.Naehe.Fremder : m.Naehe(wer.Nummer), fuehrung, wer is not null && Seilpartner?.Invoke(m.Nummer, wer.Nummer) == true, dringend: Dringend(g, was));
         if (w.Reaktion != Reaktion.Nichts && m.Gemuet.Wartend == Reaktion.Nichts) Melde(g, w.Reaktion == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { m.Nummer }).Mit(("grund", was), ("um_wen", wer?.Nummer));
         if (w.Panik == Stufe.Keine) return;
-        Melde(g, "berg.panik", new[] { m.Nummer }).Mit(("grund", was), ("um_wen", wer?.Nummer), ("boden", Boden(g.Feld)), ("klettern", g.Stelle < g.Weg.Stellen.Count && g.Naechste.Klettern)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper;
+        (g.PanikWarum, g.PanikUm) = (was, wer?.Nummer); if (RenntLos(g, m, w.Panik)) (g.Rennt, g.RenntSchon, g.NeuEntscheiden) = (m.Nummer, false, true); else InPanik(g, m, "berg.panik");
         // Wer selbst ruhig ist, kümmert sich um ihn (P129)
         Mitglied? hilft = null; foreach (var l in g.Lebende) if (!ReferenceEquals(l, m) && l.Gemuet.InPanik(g.Jetzt) == Stufe.Keine && (hilft is null || l.Koerper.Koennen(Faehigkeit.Fuehrung) > hilft.Koerper.Koennen(Faehigkeit.Fuehrung))) hilft = l;
         if (hilft is not null) { Gemuet.Beruhigt(m.Koerper, m.Gemuet, hilft.Koerper.Koennen(Faehigkeit.Fuehrung), g.Jetzt); Melde(g, "berg.beruhigt", new[] { hilft.Nummer, m.Nummer }).Mit(("grund", was)); }

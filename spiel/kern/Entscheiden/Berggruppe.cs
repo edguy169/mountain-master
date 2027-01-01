@@ -93,6 +93,8 @@ public sealed class Berggruppe
     /// <summary>Haben sie ein Zelt dabei?</summary>
     public bool Zelt { get => ZeltDabei; init => ZeltDabei = value; }
     internal bool ZeltDabei;
+    /// <summary>Sie packen noch, und so viel wiegt ein Zelt für jeden (EICHEN-O Punkt 4). null, wenn schon feststeht, was dabei ist, wie beim Spieler.</summary>
+    internal double? PacktNochZelt;
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>
     /// <remarks>Wer sich einmal hochzieht, für den ist frei für den Rest der Tour vorbei, eine zweite Frage gibt es nicht (P126).</remarks>
     public bool Frei { get => _frei && !Hochgezogen; init => _frei = value; }
@@ -186,6 +188,12 @@ public sealed class Berggruppe
     internal int GesehenVerletzt; internal bool GesehenOedem;
     /// <summary>Der Spieler hat um Hilfe gerufen und kommt jetzt doch wieder auf die Beine. Ob er weitergeht oder wartet, entscheidet er selbst (FIX-14, Punkt 21).</summary>
     internal bool NachRuf;
+    /// <summary>Wer gerade in Panik losgerannt ist, sonst 0 (P129).</summary>
+    internal int Rennt;
+    /// <summary>Hat man schon gelesen, dass er rennt? Erst wenn er es wirklich tut, steht es da.</summary>
+    internal bool RenntSchon;
+    /// <summary>Was die letzte Panik ausgelöst hat, und um wen es ging.</summary>
+    internal Erlebnis PanikWarum; internal int? PanikUm;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>

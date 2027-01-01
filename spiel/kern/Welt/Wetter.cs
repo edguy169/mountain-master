@@ -323,7 +323,14 @@ public sealed class Wetter
     /// <summary>Das Wetter zu einer Uhrzeit.</summary>
     public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => MitRegie(tag, stunde, hoehe, Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2).Zur(stunde));
     /// <summary>Auf den festen Touren der Kindheit gehört das Wetter zur Geschichte (P188). Sonst ist hier nichts, und das Wetter ist, wie es ist.</summary>
-    public Func<DateOnly, double, double, Wetterschritt, Wetterschritt>? Regie { get; set; }
+    public Func<DateOnly, double, double, Wetterschritt, Wetterschritt>? Regie { get => _regie; set { if (_regie is null && value is null) return; _regie = value; Fassung++; } }
+    private Func<DateOnly, double, double, Wetterschritt, Wetterschritt>? _regie;
+    /// <summary>Zählt, wie oft sich das erzählte Wetter geändert hat. Wer sich Wetter merkt, rechnet dann neu (FIX-14 E, Fund 6).</summary>
+    internal int Fassung { get; private set; }
+    /// <summary>Die Geschichte will ab jetzt ein anderes Wetter. Es gilt sofort.</summary>
+    internal void GeschichteGeaendert() => Fassung++;
+    /// <summary>Was die Geschichte zu dieser Uhrzeit will, auch wenn das gemerkte Wetter für acht Stunden gilt.</summary>
+    internal Wetterschritt Erzaehlt(DateOnly tag, double stunde, double hoehe, Wetterschritt w) => MitRegie(tag, stunde, hoehe, w);
     private Wetterschritt MitRegie(DateOnly tag, double stunde, double hoehe, Wetterschritt w) => Regie is null ? w : Regie(tag, stunde, hoehe, w);
 
     /// <summary>Die drei Schritte eines Tages.</summary>

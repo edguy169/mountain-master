@@ -42,6 +42,10 @@ public sealed record Expeditionsplan(Lagerzahl Zahl, IReadOnlyList<Geplant> Lage
     public bool Gipfelseile { get; init; }
     /// <summary>So viel wiegt in diesem Jahr eine Sauerstoffflasche (FIX-13, Fund 71, vorher immer 6 kg).</summary>
     public double FlascheKg { get; init; } = 6;
+    /// <summary>Wer ohne Flasche geht, obwohl das Team welche hat (EICHEN-P). Leer, wenn alle gleich gehen.</summary>
+    public IReadOnlyList<int> Ohne { get; init; } = Array.Empty<int>();
+    /// <summary>Nimmt er Flaschen? Hochträger tun es, sobald welche da sind.</summary>
+    public bool MitFlasche(int wer) => Flaschen && !Ohne.Contains(wer);
     public Eingeteilt? Von(int nummer) => Leute.FirstOrDefault(l => l.Wer == nummer);
 }
 
@@ -67,9 +71,11 @@ public sealed class Expeditionsplaner
     /// <param name="zahl">Wenige, normal oder viele Lager, null lässt den Leiter wählen.</param>
     /// <param name="mehrRunden">Der Spieler will so viele Runden mehr oder weniger, als vorgeschlagen.</param>
     /// <param name="nurDieExpedition">Er plant nur oder leitet für Verein oder Staat, dann nimmt er die Besten (P236).</param>
-    public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false, IReadOnlyList<int>? felderFest = null)
+    /// <param name="ohne">Wer ohne Flasche geht, wenn das Team welche hat.</param>
+    public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false, IReadOnlyList<int>? felderFest = null, IReadOnlyCollection<int>? ohne = null)
     {
         var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => l.Person[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
+        int[] ohneLuft = !flaschen || ohne is null ? Array.Empty<int>() : leute.Where(l => !l.Hochtraeger && ohne.Contains(l.Nummer)).Select(l => l.Nummer).ToArray();
         // Ein kleines Team ohne Hochträger und ohne Flaschen zieht zusammen hinauf, wie im Alpinstil, solange oben keine Kletterstelle alle warten lässt (EICHEN-C, ANNAHME: bis sechs Leute)
         bool zusammen = !flaschen && team <= KleinBis && leute.All(l => !l.Hochtraeger) && berg.Oben != Gipfelgelaende.SteilOderUnbekannt;
         var plaene = new List<(Lagerzahl Zahl, List<Geplant> L, int Gross, double Tage)>();
@@ -106,9 +112,15 @@ public sealed class Expeditionsplaner
         double angepasst = einteilung.Where(e => e.Gipfelgruppe >= 0).Select(e => runden[e.Wer].Tage).DefaultIfEmpty(0).Max(), runter = Math.Ceiling(wahl.L.Count / 3.0);
         // Gebaut und angepasst wird nebeneinander, zum Gipfel geht es erst, wenn beides fertig ist
         double tage = (Math.Max(aufbau.Item1, angepasst + (wahl.L.Count == 0 ? 1 : Hoehe.Unterwegs(basis, hoehen, wahl.L.Count - 1).Count + 2)) + runter) * (1 + anteil) * Lager.Irrtum(leiter[Faehigkeit.Fuehrung], zufall);
-        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch) { FlascheKg = flascheKg };
+        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch) { FlascheKg = flascheKg, Ohne = ohneLuft };
 
-        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, flaschen && team >= FlaschenFuerAlle ? leute.Count(x => !x.Hochtraeger) : Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg, zusammen);
+        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe)
+        {
+            int kl = leute.Count(x => !x.Hochtraeger), oben = flaschen && team >= FlaschenFuerAlle ? kl : Math.Min(gruppe * 2, Math.Max(2, kl));
+            // Gehen nicht alle mit Flasche, kann trotzdem jeder dran sein, der eine nimmt. Sicher gerechnet sind also möglichst viele von ihnen im Gipfelteam
+            (int, int)? luft = ohneLuft.Length == 0 ? null : Math.Min(oben, kl - ohneLuft.Length) is var mit ? (mit, Math.Min(oben - mit, ohneLuft.Length)) : null;
+            return Lager.Bedarf(l.Count, gross, team, gruppe, oben, flaschen, anteil, flascheKg, zusammen, luft);
+        }
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)
         {
             var h = l.Select(x => berg.Plaetze[x.Platz].Hoehe).Prepend(berg.Plaetze[0].Hoehe).ToArray(); var st = new double[l.Count]; for (int i = 0; i < st.Length; i++) st[i] = berg.OhneLast(i == 0 ? 0 : l[i - 1].Platz, l[i].Platz);

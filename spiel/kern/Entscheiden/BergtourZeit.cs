@@ -19,7 +19,7 @@ public sealed partial class Bergtour
     /// <param name="stunden">Klettern vom Platz <paramref name="ab"/> bis zum Ziel.</param>
     /// <param name="braucht">Was jeden das an Kraft kostet.</param>
     /// <param name="nach">So lange bleiben sie vorher noch hier.</param>
-    private Rastbedarf BisZumZiel(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht, double stunden, Weg weg, int ab, Streckenplan plan, double nach = 0)
+    private Rastbedarf BisZumZiel(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht, double stunden, Weg weg, int ab, Streckenplan plan, double nach = 0, List<(int Feld, DateTime Ab, double Stunden)>? buch = null, double[]? amEnde = null)
     {
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
         var rast = nach >= 3 || Verlauf.Rasten.Count == 0 ? null : Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var los = g.Jetzt.AddHours(nach); var t = los; var wach = nach >= 3 ? t : rast is null ? g.LosAb : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr);
@@ -28,7 +28,7 @@ public sealed partial class Bergtour
         {
             var bringt = NachtAn(g, leute, weg, s); for (; zahl > 0; zahl--)
             {
-                var hell = Wachtag(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = Wachtag(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); naechte++;
+                var hell = Wachtag(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = Wachtag(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); buch?.Add((weg.Stellen[s].FeldVon, t, h)); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); naechte++;
             }
         }
         for (int s = ab; s < ende; s++)
@@ -46,9 +46,43 @@ public sealed partial class Bergtour
             }
             for (int i = 0; i < n; i++) e[i] = Math.Max(0, e[i] - Kostet(i, s)); klettern += h; t = t.AddHours(h);
         }
-        return new(Math.Max(0, (t - los).TotalHours - klettern), naechte);
+        if (amEnde is not null) e.CopyTo(amEnde, 0); return new(Math.Max(0, (t - los).TotalHours - klettern), naechte);
         double Kostet(int i, int s) => plan.Energie(leute[i].Nummer, s, s + 1) * mal[i]; bool Dunkel(DateTime z) { var (von, bis) = Wachtag(z); return z < von || z >= bis; }
     }
+
+    /// <summary>
+    /// Reicht ihr Schlafzeug für die Nächte auf dieser Route (EICHEN-O Punkt 4)? Geht den ganzen Weg hinauf und hinunter durch wie <see cref="BisZumZiel"/> und rechnet für jeden, wie kalt ihm in diesen Nächten und auf dem Weg dazwischen wird, bei gutem Wetter dieser Jahreszeit. Leer, wenn sie unterwegs nicht schlafen.
+    /// </summary>
+    internal Kaeltefolge[] Nachtkaelte(Berggruppe g)
+    {
+        // Beim Spieler steht noch nicht fest, wo sie schlafen. Gerechnet wird, als planten sie es wie alle anderen, danach ist alles wie vorher
+        if (!g.NaechteGeplant && g.Nachtplan.Count == 0 && g.Stelle == 0 && g.PlanAuf is not null)
+        {
+            var stand = g.Leute.Select(l => (l.Rationen, l.Geher.LastKg)).ToArray(); PlaneNaechte(g); if (g.Nachtplan.Count > 0) { try { return Nachtkaelte(g); } finally { g.Nachtplan.Clear(); for (int i = 0; i < stand.Length; i++) (g.Leute[i].Rationen, g.Leute[i].Geher.LastKg) = stand[i]; } }
+        }
+        var leute = g.Lebende.ToList(); if (g.PlanAuf is not { } p || leute.Count == 0 || g.Abwaerts || g.NurHin || g.NurHinunter || Verlauf.Expedition) return Array.Empty<Kaeltefolge>(); var buch = new List<(int Feld, DateTime Ab, double Stunden)>(); g.NachtAn.Clear(); var kraft = new double[leute.Count];
+        var auf = BisZumZiel(g, leute, leute.Select(l => l.Koerper.Energie).ToArray(), leute.Select(l => p.Energie(l.Nummer, 0, g.Auf.Stellen.Count)).ToArray(), p.Stunden, g.Auf, 0, p, buch: buch, amEnde: kraft);
+        if (auf.Naechte < NaechteZaehltBis && g.PlanAb is { } ab1) BisZumZiel(g, leute, kraft, leute.Select(l => ab1.Energie(l.Nummer, 0, g.Ab.Stellen.Count)).ToArray(), ab1.Stunden, g.Ab, 0, ab1, p.Stunden + auf.Dazu, buch); g.NachtAn.Clear(); if (buch.Count == 0) return Array.Empty<Kaeltefolge>();
+        var abends = g.Gut.Date.AddHours(21); Func<double, Umgebung> Luft(int feld, DateTime ab, DateTime? am = null) => h => { var t = ab.AddHours(h); var (d, u) = Vorausschau.Zeit((am ?? g.Gut).Date.AddHours(t.TimeOfDay.TotalHours)); return _welt.Luft(feld, d, u); };
+        // Dauert es länger, als man das Wetter voraus kennt, rechnen sie mit einer Sturmnacht, und zwar an dem Platz, an dem es am kältesten ist (ANNAHME). So wie beim Essen zählt auf langen Touren nicht nur das gute Wetter
+        int sturm = -1; DateTime schlecht = default; if (p.Stunden + (g.PlanAb?.Stunden ?? 0) > _welt.Vorhersage.LangeTour) { sturm = Enumerable.Range(0, buch.Count).MinBy(n => Luft(buch[n].Feld, buch[n].Ab)(buch[n].Stunden / 2).Gefuehlt); if (V.SturmZeit(abends, buch[sturm].Feld) is { } wann) schlecht = wann; else sturm = -1; }
+        var betten = buch.Select(n => V.Nachtlager(leute, n.Feld, g.Zelt, abends).Plaetze).ToArray(); var imSturm = sturm < 0 ? null : V.Nachtlager(leute, buch[sturm].Feld, g.Zelt, schlecht).Plaetze;
+        return leute.Select((l, i) =>
+        {
+            var teile = new List<Kaltstueck>(); for (int n = 0; n < buch.Count; n++) { var (f, ab, h) = buch[n]; if (n > 0 && ab - buch[n - 1].Ab.AddHours(buch[n - 1].Stunden) is { TotalHours: > 0 } tag) teile.Add(new(tag.TotalHours, Kaelteort.Unterwegs, Luft(f, ab - tag), 99, null)); bool sturmnacht = n == sturm; var bett = sturmnacht ? imSturm![i] : betten[n][i]; teile.Add(new(h, bett.Kaelte, Luft(f, ab, sturmnacht ? schlecht : g.Gut), 99, bett)); }
+            return _k.KaltNach(l.Koerper, teile, l.Koerper.Flasche);
+        }).ToArray();
+    }
+
+    /// <summary>Beim Packen: Wird jemandem mit Schlafsack und Biwaksack auf dieser Route zu kalt, und ist es mit Zelt besser? ANNAHME: Zu kalt heißt, dass er danach mindestens leicht unterkühlt ist oder Erfrierungen hat.</summary>
+    internal bool BrauchtZelt(Berggruppe g)
+    {
+        if (g.Zelt) return false; var ohne = Nachtkaelte(g); if (ohne.All(k => k.Kalt + k.Erfroren == 0)) return false; g.ZeltDabei = true; var mit = Nachtkaelte(g); g.ZeltDabei = false; return mit.Sum(k => k.Kalt + k.Erfroren) < ohne.Sum(k => k.Kalt + k.Erfroren);
+    }
+    /// <summary>Dann kommt es mit, und mit dem Gewicht planen sie noch einmal.</summary>
+    private void MitZelt(Berggruppe g, double kg, DateTime gut) { g.ZeltDabei = true; foreach (var l in g.Leute) l.Geher.LastKg += kg; g.NachtAn.Clear(); g.PlanAuf = g.PlanAb = g.PlanZurueck = null; V.Vergiss(); Plane(g, gut); if (g.NaechteGeplant) PlaneNaechte(g); }
+    /// <summary>Für die Seiten vor der Tour: Gehört auf dieser Route ein Zelt in die Rucksäcke? Gerechnet wie bei allen anderen.</summary>
+    internal bool Zeltplan(Berggruppe g) { double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]); g.Weg = g.Auf; g.Jetzt = g.LosAb; Plane(g, V.GuteZeit(g.Beginn, hoch)); PlaneNaechte(g); return BrauchtZelt(g); }
 
     /// <summary>Wann sie beim Schätzen wach sind. Wo es nachts nicht dunkel wird, etwa in Alaska im Juni, rechnen sie trotzdem mit einer Nacht (EICHEN-G). ANNAHME: wach von 5 bis 22 Uhr.</summary>
     private (DateTime Von, DateTime Bis) Wachtag(DateTime tag) { var (von, bis) = V.Hell(tag); return (bis - von).TotalHours >= 23.5 ? (tag.Date.AddHours(5), tag.Date.AddHours(22)) : (von, bis); }

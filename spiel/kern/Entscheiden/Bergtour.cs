@@ -84,7 +84,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei. Wer mitten in der Tour zum Helfen geht, hat nur, was noch da ist (FIX-14, Punkt 86)
         if (!Verlauf.Expedition && g.Medizin == 0 && g.Hilfsgang is null) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } PlaneTempo(g); SetzeUmkehrzeit(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } if (g.PacktNochZelt is { } kg && BrauchtZelt(g)) MitZelt(g, kg, gut); PlaneTempo(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : !Verlauf.Expedition && l.Wer.Hochtraeger is not null ? Tourrolle.Hochtraeger : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
@@ -165,6 +165,7 @@ public sealed partial class Bergtour
         g.KollapsGefragt = false;
         if (leute.FirstOrDefault(l => l.Hilflos) is { } liegt) { Hilfe(g, liegt); return; }
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
+        if (Rennt(g, leute)) return;
         // Schreck und Schock: Erst sammeln, dann geht es weiter
         if (!NochInGefahr(g)) HoleNach(g);
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }
@@ -197,7 +198,7 @@ public sealed partial class Bergtour
         // Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie (EICHEN-L)
         bool knapp = leute.Any(l => ReichtNicht(g, l)); if (knapp && !g.ZuLangsam) { g.ZuLangsam = true; Melde(g, "berg.zu_langsam", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", Esstage(leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Koerper; }
         // Meldet ihr Bericht schlechtes Wetter, bevor sie wieder unten wären, reden sie auch (EICHEN-L)
-        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", SturmIn(g, leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Wetter; }
+        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", SturmIn(g, leute)), ("bericht", Quelle(g) != Wetterquelle.NurHimmel), ("radio", Quelle(g) == Wetterquelle.Radio), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Wetter; }
         if (!kommt) g.WetterGewarnt = false;
         if (anders) return Lagenart.Wetter;
         // Es wird dunkel, bevor sie über die nächste Stelle sind

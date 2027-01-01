@@ -1,3 +1,5 @@
+using MountainMaster.Kern.Leiten;
+
 namespace MountainMaster.Kern.Karriere.Expeditionen;
 
 // Stil, Größe, Hochträger, Flaschen und Posten im Basislager (P241 bis P243, P163 bis P165)
@@ -6,8 +8,8 @@ public sealed partial class Expeditionsthema
     private void VerbindeAufstellung()
     {
         Auf<FahrtGeplant>(m => { if (m.Fahrt.Art == Fahrtart.Expedition && !_exp.ContainsKey(m.Fahrt.Nr) && m.Fahrt.Stand != Fahrtstand.Geplatzt) Uebliche(m.Fahrt); });
-        Auf<KommtDazu>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x) && !x.Abgemacht.ContainsKey(m.Wer)) x.Abgemacht[m.Wer] = Ueblich(m.Fahrt, x, m.Wer); });
-        Auf<NichtDabei>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x)) x.Abgemacht.Remove(m.Wer); });
+        Auf<KommtDazu>(m => { if (!_exp.TryGetValue(m.Fahrt.Nr, out var x)) return; if (!x.Abgemacht.ContainsKey(m.Wer)) x.Abgemacht[m.Wer] = Ueblich(m.Fahrt, x, m.Wer); if (m.Fahrt.Art == Fahrtart.Expedition && m.Fahrt.Stand == Fahrtstand.Geplant) x.Plan = x.Plan with { Flaschen = FlaschenFuer(m.Fahrt, x.Plan) }; });
+        Auf<NichtDabei>(m => { if (!_exp.TryGetValue(m.Fahrt.Nr, out var x)) return; x.Abgemacht.Remove(m.Wer); if (m.Fahrt.Art == Fahrtart.Expedition && m.Fahrt.Stand == Fahrtstand.Geplant) x.Plan = x.Plan with { Flaschen = FlaschenFuer(m.Fahrt, x.Plan) }; });
         Faellig("expeditionen/platz", v => PlatzFrei((int)v.Zahl));
         Auf<FahrtGeplatzt>(m => { VereinsfahrtVorbei(m.Fahrt, m.Grund); _exp.Remove(m.Fahrt.Nr); });
         Auf<AmBergVerletzt>(m => { if (K.Fahrten.Laufende(m.Wer) is { } f && _exp.TryGetValue(f.Nr, out var x)) x.Verletzt[m.Wer] = Math.Max(x.Verletzt.GetValueOrDefault(m.Wer), (int)m.Stufe); });
@@ -75,11 +77,23 @@ public sealed partial class Expeditionsthema
         return new Aufstellung(art, k, braucht, posten, Bekommt(ziel, Spielkern.Hochtraegerwunsch(ht), ab, 0), flaschen ? R.Flaschen(Math.Min(k, R.GipfelplaetzeBelagerung)) : 0);
     }
 
-    public bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel)
+    public bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel) => WerOhneGeht(leiter, leute, ziel).Count < leute.Count;
+    public IReadOnlyList<int> WerOhneGeht(int leiter, IReadOnlyCollection<int> leute, string ziel, bool? spieler = null, IReadOnlyCollection<int>? muessen = null)
     {
-        double h = K.Regeln.Berge[ziel].Hoehe; var w = K.Kern.Flaschenwahl; if (!w.Fraglich(h)) return false;
-        Entscheiden.Person P(int n) => new(Wer(n).Koennen.Select(x => (double)x).ToArray()) { Nummer = n, Wesen = Entscheiden.Wesenszuege.Von(Wer(n), K.Kern.Eigenschaften), Vertraut = o => K.Beziehungen.Vertrauen(n, o) };
-        return w.Nimmt(P(leiter), leute.Where(n => K.Bestand.Finde(n) is not null).Select(P).ToArray(), h, p => K.Beziehungen.HaeltFuerMoeglich(p.Nummer, leiter, Wagnis.OhneFlasche, h));
+        double h = K.Regeln.Berge[ziel].Hoehe; var w = K.Kern.Flaschenwahl; var da = leute.Where(n => K.Bestand.Finde(n) is not null).ToArray(); if (!w.Fraglich(h)) return spieler == false ? leute.Where(n => n != K.Spieler).ToArray() : leute.ToArray(); bool chef = spieler is not null && leiter == K.Spieler;
+        var er = Mensch(leiter);
+        // Was einer will, sagt die Planung, dieselbe Frage wie zuhause. Den Spieler überredet keiner, und leitet er selbst, sagt er den anderen nur, was er will
+        return w.Ohne(er, da.Select(Mensch).ToArray(), h, _ => true, p => p.Nummer == K.Spieler && spieler is { } s ? s : K.Planung.WasDenktEr(p.Nummer, Kopfblock.OhneFlasche, h, leiter) == Ansicht.WillEs,
+            p => muessen?.Contains(p.Nummer) == true ? Flaschenwort.RedetEsAus : chef ? Flaschenwort.Laesst : ZuFlasche(leiter, p.Nummer, ziel) is var wort && p.Nummer == K.Spieler && spieler is not null && wort == Flaschenwort.RedetEsAus ? Flaschenwort.Laesst : wort);
+    }
+    public Flaschenwort ZuFlasche(int leiter, int wer, string ziel) { double h = K.Regeln.Berge[ziel].Hoehe; return K.Kern.Flaschenwahl.Wort(Mensch(leiter), Mensch(wer), h, K.Beziehungen.HaeltFuerMoeglich(leiter, leiter, Wagnis.OhneFlasche, h)); }
+    private Entscheiden.Person Mensch(int n) => new(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)K.Leute.Koennen(n, (Faehigkeit)f)).ToArray()) { Nummer = n, Wesen = Entscheiden.Wesenszuege.Von(Wer(n), K.Kern.Eigenschaften), Vertraut = o => K.Beziehungen.Vertrauen(n, o) };
+    /// <summary>
+    /// Gekauft werden Flaschen für die, die welche nehmen, höchstens für die Plätze im Gipfelteam. Solange noch Leute fehlen, rechnet der Leiter bei denen so, wie er selbst geht. Ohne Hochträger trägt sie niemand.
+    /// </summary>
+    private int FlaschenFuer(Fahrt f, Aufstellung plan)
+    {
+        if (plan.HochtraegerZahl <= 0 || f.Leute.Count == 0) return 0; var ohne = WerOhneGeht(f.Leiter, f.Leute, f.Ziel); int mit = f.Leute.Count - ohne.Count, fehlen = Math.Max(0, plan.Kletterer - f.Leute.Count); if (!ohne.Contains(f.Leiter)) mit += fehlen; return mit <= 0 || !K.Kern.Flaschenwahl.Fraglich(K.Regeln.Berge[f.Ziel].Hoehe) ? 0 : R.Flaschen(Math.Min(mit, R.GipfelplaetzeBelagerung));
     }
 
     /// <summary>Wen man noch bekommt. Die Guten sind knapp, wer spät fragt, bekommt nur Einfache und Solide (P164).</summary>
@@ -94,12 +108,12 @@ public sealed partial class Expeditionsthema
     private void Uebliche(Fahrt f)
     {
         int n = f.Leute.Count; var start = K.Leute.Startexpedition(f.Nr); int ht = start?.Hochtraeger ?? 0; var art = ht >= R.Grenzen(Expeditionsart.Belagerung).HtVon ? Expeditionsart.Belagerung : ht > 0 ? Expeditionsart.Unterstuetzt : n == 1 ? Expeditionsart.Allein : Expeditionsart.Selbststaendig;
-        Trage(f, new Aufstellung(art, n, Math.Min(n, 2), 0, Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(ht), f.Abreise, f.Nr), ht > 0 && NimmtFlaschen(f.Leiter, f.Leute, f.Ziel) ? R.Flaschen(R.GipfelplaetzeBelagerung) : 0), null);
+        Trage(f, new Aufstellung(art, n, Math.Min(n, 2), 0, Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(ht), f.Abreise, f.Nr), 0), null);
     }
     public void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { if (Geplant(fahrtNr) is { } f && f.Art == Fahrtart.Expedition) Trage(f, plan with { Hochtraeger = Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(plan.HochtraegerZahl), f.Abreise, f.Nr) }, abgemacht); }
     private Expedition Trage(Fahrt f, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht)
     {
-        var alt = _exp.GetValueOrDefault(f.Nr); var x = new Expedition { Nr = f.Nr, Plan = plan, Geber = alt?.Geber ?? "", Organisator = alt?.Organisator ?? 0 }; if (alt is not null) { foreach (var (w, a) in alt.Abgemacht) x.Abgemacht[w] = a; x.Unten.AddRange(alt.Unten); x.Gefragt.UnionWith(alt.Gefragt); foreach (var (m, z) in alt.Marken) x.Marken[m] = z; } _exp[f.Nr] = x; if (abgemacht is not null) foreach (var (w, a) in abgemacht) Vereinbare(f, x, w, a);
+        if (f.Art == Fahrtart.Expedition) plan = plan with { Flaschen = FlaschenFuer(f, plan) }; var alt = _exp.GetValueOrDefault(f.Nr); var x = new Expedition { Nr = f.Nr, Plan = plan, Geber = alt?.Geber ?? "", Organisator = alt?.Organisator ?? 0 }; if (alt is not null) { foreach (var (w, a) in alt.Abgemacht) x.Abgemacht[w] = a; x.Unten.AddRange(alt.Unten); x.Gefragt.UnionWith(alt.Gefragt); foreach (var (m, z) in alt.Marken) x.Marken[m] = z; } _exp[f.Nr] = x; if (abgemacht is not null) foreach (var (w, a) in abgemacht) Vereinbare(f, x, w, a);
         foreach (int w in f.Leute) if (!x.Abgemacht.ContainsKey(w)) x.Abgemacht[w] = Ueblich(f, x, w); if (f.Art != Fahrtart.Expedition) return x; VersprichPlaetze(f, x); if (x.Plan.Posten > 0 || x.Organisator > 0) BesetzePosten(f, x); FristenFuer(f, x); if (f.Leute.Count < plan.Kletterer && !x.Marken.ContainsKey("fuersprache")) { x.Marken["fuersprache"] = 1; Merke(K.Heute.AddDays(1), "expeditionen/platz", 0, f.Nr); } return x;
     }
     private void Vereinbare(Fahrt f, Expedition x, int wer, Absprache a) { x.Abgemacht[wer] = a; K.Geld.SetzeBeitrag(f.Nr, wer, a.Geld, a.Betrag); Melde(new Ausgemacht(f.Nr, wer, a)); }

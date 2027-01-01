@@ -62,12 +62,12 @@ public sealed partial class Spielkern
     private const int Flaschen_je_Kopf = 2;
 
     /// <summary>Die eigene Seilschaft am Ausgangspunkt, fertig zum Losgehen. Wann sie aufbricht, rechnet wie bei allen der, der am besten plant (P177).</summary>
-    internal Berggruppe StelleGruppe(IReadOnlyList<Rucksack> leute, int ich, Weg auf, Weg ab, DateOnly tag, bool frei, bool neuland, bool neu, double? uhr = null, bool flaschen = false, bool funk = false, bool radio = false, Entscheiden.Zielgewicht ziel = Entscheiden.Zielgewicht.Normal, bool ohneSeil = false, Flaschenplan flaschenplan = Flaschenplan.AmGipfeltag)
+    internal Berggruppe StelleGruppe(IReadOnlyList<Rucksack> leute, int ich, Weg auf, Weg ab, DateOnly tag, bool frei, bool neuland, bool neu, double? uhr = null, bool flaschen = false, bool funk = false, bool radio = false, Entscheiden.Zielgewicht ziel = Entscheiden.Zielgewicht.Normal, bool ohneSeil = false, Flaschenplan flaschenplan = Flaschenplan.AmGipfeltag, IReadOnlyCollection<int>? ohneFlasche = null)
     {
         // Nach einer Erkundung sind sie schon da, dann bleibt jeder, wie es ihm geht
         if (neu) BeginneTour(leute.Select(l => l.Wer), auf.Stellen[0].FeldVon, tag); // Ohne Lager trägt jeder seine Flaschen selbst und setzt sie am Gipfeltag auf (P29, P176). ANNAHME: zwei je Kopf, wie die Gipfelleute einer Expedition
-        double kg = flaschen ? Flaschen_je_Kopf * Welt!.Jahr.SauerstoffflascheKg : 0; var m = leute.Select(l => MitgliedMit(l with { Kg = l.Kg + kg + (funk && l.Wer == ich ? Abenteuerumfeld.FunkKg(tag.Year) : 0) }, l.Wer == ich)).ToArray();
-        if (flaschen) foreach (var x in m) { while (x.Koerper.Sauerstoff.Teile.Count > 0) x.Koerper.Sauerstoff.Ablegen(0); for (int i = 0; i < Flaschen_je_Kopf; i++) x.Koerper.Sauerstoff.Lade(); x.Flaschenplan = flaschenplan; x.FlascheAbM = Basislagerregeln.FlascheAb; }
+        bool Mit(int n) => flaschen && ohneFlasche?.Contains(n) != true; double kg = flaschen ? Flaschen_je_Kopf * Welt!.Jahr.SauerstoffflascheKg : 0; var m = leute.Select(l => MitgliedMit(l with { Kg = l.Kg + (Mit(l.Wer) ? kg : 0) + (funk && l.Wer == ich ? Abenteuerumfeld.FunkKg(tag.Year) : 0) }, l.Wer == ich)).ToArray();
+        if (flaschen) foreach (var x in m) if (!Mit(x.Nummer)) x.Flaschenplan = Flaschenplan.NurImNotfall; else { while (x.Koerper.Sauerstoff.Teile.Count > 0) x.Koerper.Sauerstoff.Ablegen(0); for (int i = 0; i < Flaschen_je_Kopf; i++) x.Koerper.Sauerstoff.Lade(); x.Flaschenplan = flaschenplan; x.FlascheAbM = Basislagerregeln.FlascheAb; }
         foreach (var x in m.Where(x => x.Spieler)) x.Ziel = ziel;
         var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr ?? Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Neuland = neuland, Nachziehen = m.Any(x => x.Geher.Ausstattung.Hat(Teil.Nachzug)), Funk = funk, Radio = radio }; g.Leute.AddRange(m); return g;
     }

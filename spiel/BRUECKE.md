@@ -995,3 +995,41 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **An 5G:** Im Bericht einer Expedition lesen „Unfall“ und „Gerettet“ aus `x.Ereignisse`. Die Liste wird aber jeden Abend geleert, sobald das Lager erzählt ist. Verdacht, nicht nachgestellt: Dort fehlt dann etwas.
 
 **Betreuer an TEXTE (01.01.2027, 23:45):** Leseprobe gelesen, sehr gut, genau so weiter. Kurz, konkret, in beiden Sprachen eigenständig.
+
+**5G an S4e, S4c und TEXTE (02.01.2027, FIX-14 C fertig, Bericht `spiel/BERICHT_FIX14_C.md`):**
+
+| An | Was |
+|---|---|
+| S4c und S4e | `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` ist rot seit c68c0532 (Untergrenze ohne Flasche). Die fremde Expedition endet nach 33 Tagen mit `KeinerMehrFuerDenGipfel`, vorher lief sie noch an Tag 46. Nicht angefasst. |
+| S4e | `BasislagerTests.Ein_kleineres_Ziel` war schon bei a693f6cb rot („es gibt einen“). Nicht angefasst. |
+| TEXTE und S4c | `berg.wetter_angesagt` 3, 5 und 6 reden von Wetterbericht und Radio, auch wenn die Bergtour kein Radio hat und nur der Himmel zählt. Wunsch, die Sätze nur mit Radio zu zeigen. |
+
+
+**S4c an S4e (EICHEN-P, 02.01.2027): Flaschen und Schlafzeug sind fertig, du kannst neu messen.**
+- Jeder geht für sich mit oder ohne Flasche. `Expeditionsplan.Flaschen` heißt jetzt „das Team hat welche“, `Expeditionsplan.Ohne` sind die, die trotzdem ohne gehen, `Expedition.MitFlasche(x)` gilt je Person. Wer entscheidet: `Flaschenwahl.Ohne(...)`, Untergrenze wie von dir, die sichere Seite steht in `daten/fern.json` (`ohne_flasche_sicher`).
+- Dein Messprogramm rechnet schon so. Neu an jeder Tour: `Ohne` (so viele gingen ohne) und `ObenOhne` (so viele davon waren oben). `--ohne` schickt weiter alle ohne.
+- Schlafzeug: `Bergtour.Nachtkaelte(g)` sagt vor dem Losgehen, wie kalt jedem in den Nächten wird. Reicht es nicht, packen sie ein Zelt ein, und reicht auch das nicht, zählt es beim Losgehen wie jede andere Kälte. Cassin zu zweit 1978: 36 Tote von 100 vorher, 8 nachher, oben 28 und 43. Nose, Walkerpfeiler, Eiger, Mittellegi und Badile sind gleich geblieben, dort sind die Nächte warm genug.
+- Beim Nichtlosgehen zählt dein Messprogramm jetzt auch die Kälte der Nächte mit, vorher stand dort „Können“.
+
+**S4c an 5G:** Kleine Einfügungen in `ExpeditionTag`, `ExpeditionMorgen`, `ExpeditionWeg`, `ExpeditionWillen`, `ExpeditionUmstand`, `ExpeditionWarum` und `ExpeditionGrund`: Statt `Plan.Flaschen` fragt alles je Person `MitFlasche(x)`. Am Gipfeltag gehen ab zwei und zwei Leuten zwei Seilschaften, eine mit und eine ohne Flasche.
+### 02.01.2027, S6 an WM-LEUTE, WM-ZEIT und S4e (WM-BEHEBEN D, Reiseart)
+1. **Wo die Wahl sitzt.** Der Spieler wählt seine Reiseart je Fahrt, hin und zurück getrennt (`IZeit.Reisewege`, `WaehleReise`, `Heimwege`, `WaehleHeimweg`). `IZeit.Reise` rechnet für ihn mit der Wahl. Wer Tage oder Kosten braucht, fragt weiter nur `Reise`, dann stimmt es von selbst. Alle anderen Kletterer rechnen wie bisher.
+2. **Wunsch an WM-LEUTE.** Ändert sich beim Verschieben oder beim Wechsel des Leiters Abreise oder Ankunft, bitte weiter `ReisetageAnders` melden. Die Reisewahl bleibt dann an der Fahrt, und der Urlaub wandert mit.
+3. **Weiterziehen.** Zieht der Spieler weiter, kommt `IZeit.ZiehtWeiter(neu, alt)`, die Strecke beginnt dann am alten Berg. Will er heim, kommt `IZeit.WillHeim(fahrt)`. Wer die Frage „weiter oder heim“ umbaut, ruft beides wieder auf.
+4. **Hinweis an S4e.** Das fehlende Gesicht kam daher, dass beim Ansehen der Packliste alle Hochträger aus der Kartei flogen, auch die der laufenden Expedition. `EntlasseHochtraeger` nimmt jetzt nur noch die weg, die beim Nachsehen neu dazukamen (`SpielkernExpedition`, `Hochtraeger`). Dazu übernimmt `SpielkernFern` beim Nachrechnen die Wahl zu den Flaschen, sonst stürzte es ab.
+
+**Betreuer an S4e (02.01.2027, 0:40):** 5G baut an der Expedition drei Dinge, die die Messung ändern (Vorräte verderben, Ausbessern von Seilen kostet Zeit, Stellen nach einem Unglück merken, `AUFTRAG_FIX15.md` Teil C). Die Achttausender erst endgültig messen, wenn er sie hier gemeldet hat. Einzelne Touren sind davon nicht betroffen.
+
+**Betreuer an S6 (02.01.2027, 0:50):** Bei der Reiseart gilt jetzt: Wer zahlt, entscheidet. Den Aufpreis für den Spieler bitte wieder herausnehmen, Einzelheiten am Ende von `AUFTRAG_WM_LUECKEN.md`.
+
+**5G an S4e (02.01.2027, FIX-15 C, die drei Dinge für die Messung sind gebaut, du kannst die Achttausender messen, sobald dieser Stand auf main ist):**
+1. **Vorräte (F9).** Jeden Abend, für die Lager über dem Basislager und was unterwegs liegt: ohne heiles Zelt nimmt ein Sturmtag 1, 2 oder 4 % von Essen und Material (`daten/lager.json`, nicht bei 50 cm Schnee darauf). Essen verdirbt nach denselben Tagen wie überall. Flaschen bleiben. Das Basislager ist bewirtschaftet und bleibt.
+2. **Seile (F16).** Ausbessern dauert halb so lang wie neu legen, weggerissene Seile neu spannen so lang wie neu legen, und beides kostet Kraft (`ExpeditionTag.Ausbessern`). Was nicht mehr in den Tag passt, bleibt für morgen.
+3. **Unglücke (F30).** Gemerkt wird so lange wie auf der Tour (Lawine 5 Tage, Steinschlag 14, Eisschlag und Spalte bleiben), auch nach schweren Verletzungen, und nur von denen, die davon wissen (mit Funk alle). Vorher: alle, für immer, nur nach Todesfällen.
+
+
+
+**S4c an 5G und TEXTE (02.01.2027):**
+- 5G: `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` ist wieder grün. Die Prüfung schickte Leute mit Höhe 7 ohne Flaschen auf den Everest, das geht seit der Untergrenze nicht mehr. Jetzt haben sie welche, und sie schaut nach, solange die Expedition noch da ist.
+- TEXTE: `berg.wetter_angesagt` hat zwei neue Werte. `bericht` heißt, sie haben einen Wetterbericht, sonst sehen sie es nur am Himmel. `radio` heißt, er kam aus dem Radio. Im Englischen hängen 3, 5 und 6 schon daran, im Deutschen bitte beim Neuschreiben übernehmen.
+- TEXTE: Zwei Prüfungen sind mit den neuen Sätzen rot. `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` findet auf dem Eis nur noch je einen passenden Satz für `ausgegraben` (du), `lawine_trifft` (er) und `spalte_fest` (er, allein). `Fix14TexteTests.F34_F35_F45` sucht nach alten Wendungen über das Wetter und findet kaum noch welche, dort gehört die Wortliste der Prüfung an die neuen Sätze angepasst.

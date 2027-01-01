@@ -294,6 +294,13 @@ public sealed class Vorausschau
         return wann.Date.AddHours(9);
     }
 
+    /// <summary>Der nächste Abend mit Sturm an diesem Platz, von hier aus gesehen. So kalt kann es dort um diese Jahreszeit werden. null, wenn es zwei Monate lang keinen gibt.</summary>
+    public DateTime? SturmZeit(DateTime abends, int feld)
+    {
+        for (int i = 0; i <= 60; i++) foreach (int v in i == 0 ? new[] { 0 } : new[] { i, -i }) { var t = abends.AddDays(v); if (DateOnly.FromDateTime(t) >= Wetter.Weltbeginn && Lage(feld, t).Sturm) return t; }
+        return null;
+    }
+
     // ---- Bis zum nächsten Platz ------------------------------------------------------------------------------------------------------------------
 
     /// <summary>

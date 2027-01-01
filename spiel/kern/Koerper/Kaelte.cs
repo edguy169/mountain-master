@@ -82,15 +82,20 @@ public sealed partial class Koerperregeln
     /// </summary>
     /// <param name="luft">Die Luft so viele Stunden nach jetzt.</param>
     /// <param name="merkt">So weit voraus merkt er einen Umschwung. Danach glaubt er, dass der Wind so bleibt, wie kalt die Nacht wird, weiß er.</param>
-    public Kaeltefolge KaltNach(Koerper k, double stunden, Kaelteort ort, Func<double, Umgebung> luft, double merkt, bool flasche, Rastplatz? platz = null)
+    public Kaeltefolge KaltNach(Koerper k, double stunden, Kaelteort ort, Func<double, Umgebung> luft, double merkt, bool flasche, Rastplatz? platz = null) => KaltNach(k, new[] { new Kaltstueck(stunden, ort, luft, merkt, platz) }, flasche);
+    /// <summary>Dasselbe über mehrere Stücke hintereinander, etwa Tage in der Wand und die Nächte dazwischen (EICHEN-O Punkt 4). Was in einer Nacht nicht weggeht, zählt in der nächsten weiter.</summary>
+    public Kaeltefolge KaltNach(Koerper k, IEnumerable<Kaltstueck> stuecke, bool flasche)
     {
-        bool trocken = platz?.Kunstfaser ?? false, sack = platz is { Schlafsack: not Schlafsack.Keiner } && !k.OhneEssen;
-        double fuss = k.FrostFuesse, hand = k.FrostHaende, kalt = k.Unterkuehlung, mal = k.FrostGlueck > 0 ? (_frostGlueckVon + _frostGlueckBis) / 2 / k.FrostGlueck : 1; Umgebung? dort = null;
-        for (double t = 0; t < stunden - 1e-9; t += 3)
+        double fuss = k.FrostFuesse, hand = k.FrostHaende, kalt = k.Unterkuehlung, mal = k.FrostGlueck > 0 ? (_frostGlueckVon + _frostGlueckBis) / 2 / k.FrostGlueck : 1;
+        foreach (var (stunden, ort, luft, merkt, platz) in stuecke)
         {
-            double h = Math.Min(3, stunden - t), mitte = t + h / 2; var u = luft(mitte); if (mitte > merkt) { var m = dort ??= luft(merkt); u = u with { Gefuehlt = u.Grad + m.Gefuehlt - m.Grad, Nass = m.Nass }; }
-            double f = FrostJeStunde(k, ort, u, flasche, false, trocken) * mal, a = FrostJeStunde(k, ort, u, flasche, true, trocken) * mal; bool warm = ort is Kaelteort.Zelt or Kaelteort.Warm || Zeile(u.Gefuehlt) == 0;
-            fuss = Math.Max(0, fuss + h * (f > 0 ? f : warm ? -_warmJeStunde : 0)); hand = Math.Max(0, hand + h * (a > 0 ? a : warm ? -_warmJeStunde : 0)); kalt = Math.Clamp(kalt + h * AuskuehlenJeStunde(k, ort, u, trocken, sack), 0, 100);
+            bool trocken = platz?.Kunstfaser ?? false, sack = platz is { Schlafsack: not Schlafsack.Keiner } && !k.OhneEssen; Umgebung? dort = null;
+            for (double t = 0; t < stunden - 1e-9; t += 3)
+            {
+                double h = Math.Min(3, stunden - t), mitte = t + h / 2; var u = luft(mitte); if (mitte > merkt) { var m = dort ??= luft(merkt); u = u with { Gefuehlt = u.Grad + m.Gefuehlt - m.Grad, Nass = m.Nass }; }
+                double f = FrostJeStunde(k, ort, u, flasche, false, trocken) * mal, a = FrostJeStunde(k, ort, u, flasche, true, trocken) * mal; bool warm = ort is Kaelteort.Zelt or Kaelteort.Warm || Zeile(u.Gefuehlt) == 0;
+                fuss = Math.Max(0, fuss + h * (f > 0 ? f : warm ? -_warmJeStunde : 0)); hand = Math.Max(0, hand + h * (a > 0 ? a : warm ? -_warmJeStunde : 0)); kalt = Math.Clamp(kalt + h * AuskuehlenJeStunde(k, ort, u, trocken, sack), 0, 100);
+            }
         }
         int erfroren = (int)StufeAb(_erfrorenAb, Math.Max(fuss, hand)); return new(Math.Min(3, Math.Max((int)StufeAb(_unterkuehltAb, kalt), Math.Min(2, erfroren))), Math.Min(3, erfroren));
     }

@@ -283,6 +283,8 @@ public sealed partial class Bergansicht
     /// <summary>Wo der Weg aufhört, den sie heute gehen wollten. Dorthin soll auch die neue Linie.</summary>
     private int Endziel => _kern.Werte.Tourort is { } o ? Aus(o.Linie).Ziel : -1;
     private int[]? Aussenherum(Bergfrage q, int von, IReadOnlySet<int> weg) { var b = Planer.Bild.Lies(Karte(q), q.Kopf); b.OhneAufschlag(); b.Gesperrt = weg; return b.Suche(new[] { von }, new[] { Endziel }, new Bergbild.Suchart { ZuSchwerMal = ZurNot }); }
+    /// <summary>Was beim neuen Zeichnen nicht geht: das abgebrochene Stück und der Weg, den sie schon gegangen sind, denn darauf lässt sich keine Linie weiterzeichnen. Kommt man sonst nirgends hin, zählt nur das abgebrochene Stück.</summary>
+    private int[]? Umgehung(Bergfrage q, IReadOnlyList<int> gegangen, int von, IReadOnlySet<int> weg) { var zu = weg.Concat(gegangen).ToHashSet(); zu.Remove(von); return Aussenherum(q, von, zu) ?? Aussenherum(q, von, weg); }
     private int Schwer(IEnumerable<int> felder) => felder.Select(f => (int)Math.Max(G.Fels[f], G.Eis[f])).DefaultIfEmpty(0).Max();
     /// <summary>Ein kurzes Stück des eigenen Wegs, gleich vor ihnen, um das man außen herumkommt, ohne dass es viel schwerer wird. Leer, wenn es das nicht gibt.</summary>
     internal IReadOnlyList<int> SucheAbbruch()
@@ -290,7 +292,7 @@ public sealed partial class Bergansicht
         if (Frage is not { } q || !Offen(q) || _kern.Werte.Tourort is not { } ort) return Array.Empty<int>(); var l = Aus(ort.Linie).Felder; int hier = Math.Clamp(ort.Glied, 0, l.Count - 1), vorher = Schwer(l.Skip(hier)); int[]? bester = null; int wie = int.MaxValue;
         for (int i = hier + AbbruchAb; i <= hier + AbbruchBis; i++) foreach (int n in Abbruchlaenge)
         {
-            if (i + n > l.Count - 1) continue; var weg = l.Skip(i).Take(n).ToHashSet(); if (weg.Overlaps(l.Take(i)) || Aussenherum(q, l[hier], weg) is not { } um) continue; int s = Math.Max(0, Schwer(um) - vorher); if (s < wie) (bester, wie) = (weg.ToArray(), s); if (s == 0) return bester!;
+            if (i + n > l.Count - 1) continue; var weg = l.Skip(i).Take(n).ToHashSet(); if (weg.Overlaps(l.Take(i)) || Umgehung(q, l.Take(hier).ToArray(), l[hier], weg) is not { } um) continue; int s = Math.Max(0, Schwer(um) - vorher); if (s < wie) (bester, wie) = (weg.ToArray(), s); if (s == 0) return bester!;
         }
         return bester ?? (IReadOnlyList<int>)Array.Empty<int>();
     }
@@ -300,12 +302,13 @@ public sealed partial class Bergansicht
     public bool Weitergezeichnet(Bergfrage q) => Entwurf(q) is { } l && l.Anzahl > _fest;
     public bool IstFertig(Bergfrage q) => Entwurf(q) is { } l && l.Ziel == Endziel && !UeberAbbruch(q);
     /// <summary>Ist das selbst Gezeichnete viel schwerer als der beste Weg außen herum?</summary>
-    public bool UnnoetigSchwer(Bergfrage q) => Abbruch is { } w && Entwurf(q) is { } l && l.Anzahl > _fest && _fest > 0 && Aussenherum(q, l.Felder[_fest - 1], w) is { } um && Schwer(l.Felder.Skip(_fest)) > Schwer(um.Skip(1)) + 1;
+    /// <remarks>Auch was von dort bis oben noch käme, zählt schon mit. Sonst lobt der Mentor den Anfang, macht ihn selbst fertig und lehnt sein eigenes Ende wieder ab, und das hört nie auf (FIX-14 E).</remarks>
+    public bool UnnoetigSchwer(Bergfrage q) => Abbruch is { } w && Entwurf(q) is { } l && l.Anzahl > _fest && _fest > 0 && Umgehung(q, l.Felder.Take(_fest - 1).ToArray(), l.Felder[_fest - 1], w) is { } um && Schwer(l.Felder.Skip(_fest).Concat(l.Ziel == Endziel || UeberAbbruch(q) ? Array.Empty<int>() : Umgehung(q, l.Felder.Take(_fest).ToArray(), l.Ziel, w) ?? Array.Empty<int>())) > Schwer(um.Skip(1)) + 1;
     /// <summary>Wohin man beim Zeichnen schaut: wo sie stehen, das Stück, das fehlt, und wie es dahinter weitergeht.</summary>
     private int[]? Abbruchblick(Bergfrage q) { if (Abbruch is not { } w || _kern.Werte.Tourort is not { } o) return null; var l = Aus(o.Linie).Felder; int hier = Math.Clamp(o.Glied, 0, l.Count - 1), bis = l.ToList().FindLastIndex(w.Contains); return bis < 0 ? null : l.Skip(Math.Max(0, hier - 1)).Take(bis - hier + 5).ToArray(); }
     private void HilftFertig(Bergfrage q, Linie l, IReadOnlySet<int> weg)
     {
-        if (UeberAbbruch(q) || Aussenherum(q, l.Ziel, weg) is not { } um) return; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList(); foreach (int f in um.Skip(1)) { int da = felder.IndexOf(f); if (da >= Math.Max(0, _fest - 1)) { felder.RemoveRange(da + 1, felder.Count - da - 1); er.RemoveRange(da + 1, er.Count - da - 1); continue; } felder.Add(f); er.Add(true); } Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
+        if (UeberAbbruch(q) || Umgehung(q, l.Felder.Take(_fest).ToArray(), l.Ziel, weg) is not { } um) return; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList(); foreach (int f in um.Skip(1)) { int da = felder.IndexOf(f); if (da >= Math.Max(0, _fest - 1)) { felder.RemoveRange(da + 1, felder.Count - da - 1); er.RemoveRange(da + 1, er.Count - da - 1); continue; } felder.Add(f); er.Add(true); } Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
     }
 
     /// <summary>Beim Umplanen gibt es nichts zurückzunehmen, solange man selbst nichts gezeichnet hat (FIX-14, Punkt 102).</summary>

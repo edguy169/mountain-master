@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>
     private string Bereitsatz(Entscheiden.Berggruppe g)
     {
-        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
+        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); string kalt = g.Stelle == 0 && !MitLagern && _z.GepacktFuer == Packschluessel && Betritt() && ZuKalt() ? " " + Kaltsatz : ""; return (fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr))) + kalt;
     }
     private JsonArray Fehlendes()
     {
@@ -44,7 +44,7 @@ public sealed partial class Spielwerte
     /// <summary>Was für jedes Lager im Basislager bereitliegt, nach dem Plan des Leiters. Leer ohne Lager.</summary>
     private JsonArray Lagerbedarf()
     {
-        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _plan = v?.Plan; _lager = v?.Plan.Bedarf.Select((b, i) => (v.Karte.Feld(i + 1), v.Plan.Hoehen[i], b)).ToArray() ?? Array.Empty<(int, double, Lagerbedarf)>(); }
+        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Planschluessel) { _lagerFuer = Planschluessel; var v = Planprobe(); _plan = v?.Plan; _lager = v?.Plan.Bedarf.Select((b, i) => (v.Karte.Feld(i + 1), v.Plan.Hoehen[i], b)).ToArray() ?? Array.Empty<(int, double, Lagerbedarf)>(); }
         return Liste(_lager.Select((q, i) =>
         {
             var b = q.Bedarf; var was = new List<string>(); if (b.MaterialKg >= .5) was.Add(T("seite.pack_material", ("kg", Fmt.Zahl(Math.Round(b.MaterialKg))))); if (b.Rationen >= 1) was.Add(T("seite.abend_essen", ("zahl", Fmt.Zahl(Math.Ceiling(b.Rationen))))); if (b.Flaschen >= 1) was.Add(T(_plan is { Flaschen: false } ? "seite.pack_notflaschen" : "seite.pack_flaschen", ("zahl", Fmt.Zahl(Math.Round(b.Flaschen)))));
@@ -58,15 +58,60 @@ public sealed partial class Spielwerte
     /// </summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {
+        foreach (int n in _z.Teams[0].Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);        // wie beim Losgehen, der Leiter plant mit dem, was er auf den Bildern gesehen hat (P223)
         var packs = Gepackt(); var linie = _kern.Ansicht.LinieAus(Planlinie); return _kern.NurGerechnet("packprobe|" + Packschluessel, () =>
         {
-            _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
+            if (_kern.Marsch is not { Angekommen: true, Heimwaerts: false }) KommtAn(packs, linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
             int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : leute.Any(l => l.Nummer == Ichnummer) ? Ichnummer : leute[0].Nummer; var wem = MeineFahrt is { } f ? Kw!.Expeditionen.GehoertWem(f.Nr) : Leiten.Traegerschaft.Freunde;
-            if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, _z.Flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber) is not { } v) return null;
-            return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Math.Clamp((int)Math.Ceiling(v.Plan.Tage * 1.5), 14, 90), wem) };
-        });
+            _wollenOhne = WerOhne(leitet, leute, nummern, linie, Anfang, true).Ohne; var (flaschen, ohne) = WerOhne(leitet, leute, nummern, linie, Anfang); _gehenOhne = ohne;
+            if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber, ohne: ohne) is not { } v) return null;
+            return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Expeditionstage(v.Plan.Tage, Anfang), wem) };
+        }, _z.Teams[0].Leute);
+    }
+    /// <summary>So viele Tage bleiben sie: der Plan des Leiters und die Hälfte dazu, im World Mode mindestens so lange, wie sie für den Berg geplant haben. Beim Packen und beim Losgehen dieselbe Rechnung (EICHEN-P).</summary>
+    private int Expeditionstage(double plan, DateOnly tag)
+    {
+        var marsch = _kern.Marsch is { Angekommen: true, Heimwaerts: false } m ? m : null; int geplant = MeineFahrt is { } f ? f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)) : 0; return Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan * 1.5)), 14, 90);
+    }
+    /// <summary>Woran der Plan hängt: an allem wie die Rucksäcke und dazu an den Flaschen und am Leiter. Wer nur die Flaschen umstellt, soll nicht neu packen müssen.</summary>
+    private string Planschluessel => string.Join('|', Packschluessel, _z.Flaschen, _z.Leitet, string.Join(',', _z.Flaschenpflicht));
+    private IReadOnlyList<int> _gehenOhne = Array.Empty<int>(), _wollenOhne = Array.Empty<int>();
+
+    // ---- Wer mit Flasche geht (EICHEN-P) ------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Hat das Team Flaschen, und wer geht trotzdem ohne? Jeder entscheidet für sich. Gibt es keine Hochträger, trägt sie jeder selbst, dann nimmt das Team nur welche mit, wenn der Spieler es so will. Im World Mode gibt es nur, was vor der Reise gekauft wurde.
+    /// </summary>
+    private (bool Flaschen, IReadOnlyList<int> Ohne) WerOhne(int leitet, IReadOnlyList<Entscheiden.Mitglied> leute, IReadOnlySet<int> traeger, Linien.Linie linie, DateOnly tag, bool vonSelbst = false)
+    {
+        var kl = leute.Where(l => !traeger.Contains(l.Nummer)).ToArray(); var alle = kl.Select(l => l.Nummer).ToArray(); var fahrt = MeineFahrt; bool gibtEs = fahrt is null || Firma ? _z.Flaschen || traeger.Count > 0 : Kw!.Expeditionen.Von(fahrt.Nr)?.Flaschen > 0; if (!gibtEs || _kern.Gelaende!.Z[linie.Ziel] <= _kern.Basislagerregeln.FlascheAb) return (false, alle);
+        var pflicht = vonSelbst ? Array.Empty<int>() : _z.Flaschenpflicht.Where(n => leitet == Ichnummer).ToArray(); var rat = Leiten.Flaschenwort.Laesst; var ohne = fahrt is not null && !Firma ? Kw!.Expeditionen.WerOhneGeht(leitet, alle, fahrt.Ziel, !_z.Flaschen, pflicht) : Firma ? _z.Flaschen ? Array.Empty<int>() : new[] { Ichnummer } : _kern.WerOhneGeht(leitet, kl, linie, tag, !_z.Flaschen, out rat, pflicht);
+        if (fahrt is not null && !Firma && leitet != Ichnummer) rat = Kw!.Expeditionen.ZuFlasche(leitet, Ichnummer, fahrt.Ziel); _redetAus = rat == Leiten.Flaschenwort.RedetEsAus; return (ohne.Count < alle.Length, ohne);
+    }
+    private const string Flaschenzeile = "flasche_";
+    /// <summary>Auf der Packliste steht bei jedem, ob er mit oder ohne geht. Die eigene Wahl kann man ändern. Wer leitet, kann den anderen sagen, dass sie eine nehmen sollen, aber niemanden ohne losschicken, der eine will.</summary>
+    private IEnumerable<JsonObject> Flaschenzeilen()
+    {
+        var alle = _z.Teams[0].Leute; int leitet = alle.Contains(_z.Leitet) ? _z.Leitet : Ichnummer; bool ich = leitet == Ichnummer, da = MeineFahrt is not { } f || Firma || Kw!.Expeditionen.Von(f.Nr)?.Flaschen > 0; if (!da) yield break;
+        if (!MitLagern) { var linie = _kern.Ansicht.LinieAus(Planlinie); var leute = Gepackt().Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToArray(); _wollenOhne = WerOhne(leitet, leute, new HashSet<int>(), linie, Anfang, true).Ohne; _gehenOhne = WerOhne(leitet, leute, new HashSet<int>(), linie, Anfang).Ohne; }
+        foreach (int n in alle.Where(n => n == Ichnummer || _kern.Flaschenwahl.Fraglich(Berg.Hoehe) && (MitLagern || _z.Flaschen))) { var z = Zeile(Flaschenzeile + n, "seite.pack_flasche_wer", T(_gehenOhne.Contains(n) ? "seite.pack_flasche_ohne" : "seite.pack_flasche_mit"), n == Ichnummer || ich && (_wollenOhne.Contains(n) || _z.Flaschenpflicht.Contains(n)) ? 2 : 1); z["name"] = T("seite.pack_flasche_wer", ("name", Rufname(n))); yield return z; }
+        if (!_z.Flaschen && !ich) { if (!_gehenOhne.Contains(Ichnummer)) yield return Satzzeile("seite.pack_flasche_verbot", leitet); else if (_redetAus) yield return Satzzeile("seite.pack_flasche_rat", leitet); }
+    }
+    private JsonObject Satzzeile(string satz, int wer) => Zeile("", "seite.ziel_stil_was", T(satz, ("name", Rufname(wer))), 1);
+    private bool _redetAus;
+    private void FlascheAendern(int wer)
+    {
+        if (wer == Ichnummer) { _z.Flaschen = !_z.Flaschen; return; } if (!_z.Teams[0].Leute.Contains(wer) || _z.Teams[0].Leute.Contains(_z.Leitet) && _z.Leitet != Ichnummer) return; if (!_z.Flaschenpflicht.Remove(wer) && _gehenOhne.Contains(wer)) _z.Flaschenpflicht.Add(wer);
     }
     private int Ichnummer => _t.Laeuft && _t.Ich > 0 ? _t.Ich : _z.Teams[0].Leute[0];
+    /// <summary>Alle sind am Fuß des Bergs. Wie gut sie sich bis dahin angepasst haben, ist beim Packen und beim Losgehen dasselbe, sonst stünde danach ein Lager mehr oder weniger da (EICHEN-P).</summary>
+    private void KommtAn(IReadOnlyList<Spielkern.Rucksack> packs, int start, DateOnly tag) => _kern.MitWurf($"ankunft|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{string.Join(',', _z.Teams[0].Leute)}", () => { _kern.BeginneTour(packs.Select(p => p.Wer), start, tag); return true; });
     /// <summary>Die Hochträger, die mitkommen. Es sind beim Packen und beim Losgehen dieselben, sonst stünden die Lager danach woanders.</summary>
-    private List<Entscheiden.Mitglied> Heuere(int start, DateOnly tag, string? seite) => _z.Hochtraeger <= 0 || !MitTraegern ? new() : _kern.MitWurf($"hochtraeger|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{_z.Hochtraeger}|{string.Join(',', _z.Teams[0].Leute)}", () => _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), _kern.Gelaende!.Z[start], tag, seite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)));
+    private List<Entscheiden.Mitglied> Heuere(int start, DateOnly tag, string? seite)
+    {
+        // Im World Mode steht schon vor der Reise fest, wie viele und welche mitkommen und von welcher Seite. Eine Firma stellt ihre eigenen Führer
+        var f = MeineFahrt; var wunsch = Firma ? new[] { 0, 0, _z.Hochtraeger, 0 } : f is not null ? Kw!.Expeditionen.Von(f.Nr)?.Hochtraeger ?? new int[4] : _z.Hochtraeger > 0 && MitTraegern ? Spielkern.Hochtraegerwunsch(_z.Hochtraeger) : new int[4];
+        if (wunsch.Sum() == 0) return new(); if (f is not null && Kw!.Expeditionen.SeiteVon(f) is { Length: > 0 } dort) seite = dort; string land = seite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg);
+        List<Entscheiden.Mitglied> Wer() => _kern.MitWurf($"hochtraeger|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{_z.Hochtraeger}|{string.Join(',', _z.Teams[0].Leute)}", () => _kern.StelleHochtraeger(_z.Berg, wunsch, _kern.Gelaende!.Z[start], tag, land)); if (f is null) return Wer(); try { return Wer(); } catch (ArgumentException) { return new(); }
+    }
 }

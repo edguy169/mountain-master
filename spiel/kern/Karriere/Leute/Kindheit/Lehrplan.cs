@@ -81,8 +81,10 @@ public static class Lehrplan
         new("wandnacht", Lektionsort.Hinauf, .3, Mentor, new[] { K("anbinden", "nacht"), Falsch("ohne") }, Vorher: "abend", Lernt: L("nacht"), Wenn: "wand"),
         new("nebel", Lektionsort.Hinauf, .38, Freund, new[] { K("karte", "zeit:0.5"), Falsch("gerade", "zeit:0.5 kraft:-5") }, Vorher: "nebel:1", Lernt: L("nebel")),
         new("vorstieg", Lektionsort.Fels, .4, Mentor, new[] { K("ich"), Falsch("mentor") }, Lernt: L("vorstieg"), Spaetestens: .58),
-        new("hand", Lektionsort.Hinauf, .6, Freund, new[] { K("verbinden", "verbinden zeit:0.3"), Falsch("weiter") }, Vorher: "wunde", Lernt: L("verletzten_versorgen"), Notfall: true),
-        new("band", Lektionsort.Hinauf, .6, Mentor, new[] { K("zeichnen", "seite:linie"), K("umkehren", "umkehren marke:umgekehrt") }, Vorher: "band", Lernt: L("route_aendern")),
+        new("hand", Lektionsort.Hinauf, .6, Freund, new[] { K("verbinden", "verbinden zeit:0.3"), Falsch("weiter") }, Vorher: "wunde band", Lernt: L("verletzten_versorgen"), Notfall: true),
+        // Ob es hier ein Stück gibt, um das man außen herumkommt, steht schon fest, wenn der Fels kommt. Gibt es keines, hält das Band, und der Mentor sagt, was man sonst getan hätte (FIX-14 E)
+        new("band", Lektionsort.Hinauf, .6, Mentor, new[] { K("zeichnen", "seite:linie"), K("umkehren", "umkehren marke:umgekehrt") }, Wenn: "band", Lernt: L("route_aendern")),
+        new("band_haelt", Lektionsort.Hinauf, .6, Mentor, new[] { K("weiter") }, Wenn: "!band", Lernt: L("route_aendern")),
         new("oben", Lektionsort.Oben, 0, Freund, new[] { K("hinunter") }, Wenn: "!umgekehrt"),
         new("heim", Lektionsort.Zuhause, 0, Mentor, new[] { K("ende") }),
     }, VonDerSeite: true, Planen: true, Uhr: 12);

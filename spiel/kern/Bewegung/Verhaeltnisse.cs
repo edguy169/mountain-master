@@ -40,7 +40,9 @@ public sealed class Verhaeltnisse
     private readonly double[] _grenze;
     private Schneelage? _lage;
     private int _lageTag = -1, _lageAbgaenge, _lageJetzt; private double _lageStunde = -1;
-    private readonly object _schloss = new();
+    private readonly object _schloss = new(); private int _fassung;
+    /// <summary>Hat die Geschichte ein anderes Wetter bestellt, gilt nichts mehr, was gemerkt ist (FIX-14 E, Fund 6).</summary>
+    private void Frisch() { if (_fassung == Welt.Wetter.Fassung) return; _fassung = Welt.Wetter.Fassung; _roh.Clear(); _wetter.Clear(); _eislage.Clear(); _lage = null; }
 
     public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln)
     {
@@ -91,6 +93,8 @@ public sealed class Verhaeltnisse
     {
         int nr = Wetter.TagNr(Zeit(tag, uhr).Tag), stufe = Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]); double lage;
         lock (_schloss)
+        {
+            Frisch();
             if (!_eislage.TryGetValue((stufe, nr), out lage))
             {
                 double summe = 0; bool trocken = true;
@@ -98,6 +102,7 @@ public sealed class Verhaeltnisse
                 if (_eislage.Count >= Hoechstens) _eislage.Clear();
                 _eislage[(stufe, nr)] = lage = _eisanteil.Lage(summe / (_eisanteil.Tage * 3), trocken);
             }
+        }
         return _eisanteil.Anteil(Welt.Gelaende.AnteilEis[feld] / 100.0, lage);
     }
 
@@ -111,7 +116,7 @@ public sealed class Verhaeltnisse
     }
 
     /// <summary>Das Wetter einer Höhenstufe in einem Schritt von acht Stunden, drei je Tag seit Weltbeginn.</summary>
-    public Wetterschritt Schritt(int stufe, int schritt) { lock (_schloss) return Roh(stufe, schritt); }
+    public Wetterschritt Schritt(int stufe, int schritt) { lock (_schloss) { Frisch(); return Roh(stufe, schritt); } }
 
     private Wetterschritt Roh(int stufe, int schritt)
     {
@@ -155,14 +160,14 @@ public sealed class Verhaeltnisse
     }
 
     /// <summary>Wetter und Licht an diesem Feld. Die Uhrzeit darf über 24 hinausgehen.</summary>
-    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr, Welt.Talwind.Mal(Welt.Gelaende, feld)); }
+    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) { Frisch(); return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr, Welt.Talwind.Mal(Welt.Gelaende, feld)); } }
 
     private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr, double wind)
     {
         (tag, uhr) = Zeit(tag, uhr);
         var a = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2)); var w = a.W; double nass = a.Rest / a.Ganz; bool vereist = a.Vereist;
         if (w.Kurz && w.RegenMm > 0) { int h = (int)uhr % 8; /* auf ganze Stunden, so rechnet auch der Fernblick */ if (h < w.NassVon) (nass, vereist) = (a.DavorNass, a.DavorVereist); else nass = h < w.NassBis ? 1 : Math.Max(0, a.Rest - (h + 1 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal)) / a.Ganz; }
-        w = w.Zur(uhr);
+        w = w.Zur(uhr); if (Welt.Wetter.Regie is not null) { w = Welt.Wetter.Erzaehlt(tag, uhr, Welt.Schnee.Mitte(stufe), w); if (w.RegenMm > 0) nass = 1; }
         return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist) { Bewoelkt = w.Bewoelkt };
     }
 
@@ -173,6 +178,7 @@ public sealed class Verhaeltnisse
         double stunde = Math.Floor(uhr); int nr = Wetter.TagNr(tag), jetzt = Welt.Schnee.LetzterAbgang(MountainMaster.Kern.Welt.Schnee.Minute(tag, stunde), MountainMaster.Kern.Welt.Schnee.Minute(tag, uhr));
         lock (_schloss)
         {
+            Frisch();
             if (_lage is null || _lageTag != nr || _lageStunde != stunde || _lageAbgaenge != Welt.Schnee.Aenderung || _lageJetzt != jetzt) (_lage, _lageTag, _lageStunde, _lageAbgaenge, _lageJetzt) = (Welt.Schnee.Lage(tag, stunde, jetzt), nr, stunde, Welt.Schnee.Aenderung, jetzt);
             return _lage;
         }

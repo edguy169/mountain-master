@@ -77,7 +77,9 @@ public sealed class Lehrtour
         if (_nr >= Plan.Lektionen.Length) { if (s.ZuEnde) return Lehrstand.Fertig; s.Halt = null; return s.Weiter() is not null ? Lehrstand.Szene : Lehrstand.Fertig; }
         Oeffne(); return Lehrstand.Lektion;
     }
-    private void Oeffne() { _offen = true; _weg.Clear(); if (Plan.Lektionen[_nr].Vorher is { Length: > 0 } v) Tu(v); }
+    /// <summary>Auf einer festen Tour wird niemand ernst verletzt. Dazu gehört auch, dass eine kleine Wunde in der zweiten Nacht nicht schlimmer wird, der Mentor passt darauf auf (FIX-14 E).</summary>
+    private void PasstAuf() { if (!Plan.Frei && Gruppe is { } g) foreach (var l in g.Leute) foreach (var x in l.Koerper.Leiden) if (x.Art == Zustandsart.OffeneWunde && x.Stufe > Stufe.Leicht) x.Stufe = Stufe.Leicht; }
+    private void Oeffne() { PasstAuf(); _offen = true; _weg.Clear(); if (Plan.Lektionen[_nr].Vorher is { Length: > 0 } v) Tu(v); }
 
     /// <summary>Man drückt einen Knopf der Lektion. Ja, wenn es damit weitergeht.</summary>
     internal bool Waehle(int nr)
@@ -91,7 +93,7 @@ public sealed class Lehrtour
     private bool Versuche(Lektion l)
     {
         _versuche++; Tu("kraft:-6 zeit:0.3 marke:probiert"); bool? wie = _kind.EinVersuch(_versuche); Folge = Text(l.Id + (wie is null ? "_daneben_folge" : wie == true ? "_drueber_folge" : _versuche >= _kind.Hoechstversuche ? "_genug_folge" : "_verletzt_folge")); if (wie is null) return false;
-        _marken.Add("geprueft"); if (wie == true) { _marken.Add("geschafft"); _marken.Add("gestiegen"); } else if (_versuche < _kind.Hoechstversuche && Gruppe is { } g) _k.Koerperregeln.Verletze(g.Leute.First(x => x.Nummer == _kind.Spieler).Koerper, Zustandsart.OffeneWunde, Stufe.Leicht); return true;
+        _marken.Add("geprueft"); if (wie == true) { _marken.Add("geschafft"); _marken.Add("gestiegen"); } else if (_versuche < _kind.Hoechstversuche && Gruppe is { } g) { var ko = g.Leute.First(x => x.Nummer == _kind.Spieler).Koerper; _k.Koerperregeln.Verletze(ko, Zustandsart.OffeneWunde, Stufe.Leicht); ko.Leiden.First(x => x.Art == Zustandsart.OffeneWunde).Verbunden = true; /* der Mentor verbindet sie gleich, sonst entzündet sie sich auf einer langen Tour (FIX-14 E) */ } return true;
     }
     /// <summary>Dasselbe auf einer anderen Seite als der am Berg.</summary>
     internal void Nimm(Lehrknopf k) { if (Jetzt is null) return; int nr = Knoepfe.ToList().IndexOf(k); if (nr >= 0) Waehle(nr); }
@@ -116,8 +118,8 @@ public sealed class Lehrtour
                 case "rast": if (unterwegs) { double vorher = ich.Energie; tour.RegieRuhe(g, zahl, false); ich.Energie = Math.Min(ich.Obergrenze, Math.Max(ich.Energie, vorher + 15)); } break;
                 case "zeit": if (unterwegs) tour.RegieZeit(g, zahl); break;
                 // Das Gewitter kommt in so vielen Stunden und bleibt vier
-                case "gewitter": _gewitter ??= g.Jetzt.AddHours(zahl); if (_gewitter > g.Jetzt.AddHours(zahl)) _gewitter = g.Jetzt.AddHours(zahl); _k.Vorausschau.Vergiss(); break;
-                case "nebel": _nebel ??= g.Jetzt.AddHours(zahl); _k.Vorausschau.Vergiss(); break;
+                case "gewitter": _gewitter ??= g.Jetzt.AddHours(zahl); if (_gewitter > g.Jetzt.AddHours(zahl)) _gewitter = g.Jetzt.AddHours(zahl); NeuesWetter(); break;
+                case "nebel": _nebel ??= g.Jetzt.AddHours(zahl); NeuesWetter(); break;
                 case "saecke": g.Nachziehen = true; _k.Vorausschau.Vergiss(); break;
                 // Ist es noch früh, suchen sie sich in Ruhe einen Platz
                 case "abend": if (unterwegs && g.Jetzt.Hour is >= Frueh and < Abends) tour.RegieZeit(g, (g.Jetzt.Date.AddHours(Abends) - g.Jetzt).TotalHours); break;
@@ -135,6 +137,8 @@ public sealed class Lehrtour
         }
     }
 
+    /// <summary>Erzählter Nebel und erzähltes Gewitter gelten sofort, auch beim Klettern und beim Entscheiden, und nicht erst, wenn nach dem Laden alles neu gerechnet wird (FIX-14 E, Fund 6).</summary>
+    private void NeuesWetter() { _k.Welt?.Wetter.GeschichteGeaendert(); _k.Vorausschau.Vergiss(); }
     private Koerper? Freundkoerper(Berggruppe g) => g.Leute.FirstOrDefault(l => l.Nummer == _kind.Freund)?.Koerper;
     private const int Abends = 19, Frueh = 5; private const double Kopfweh = 20;
     /// <summary>Sie bleiben über Nacht.</summary>
@@ -156,12 +160,13 @@ public sealed class Lehrtour
 
     internal JsonObject Speichern()
     {
-        var o = new JsonObject { ["id"] = Plan.Id, ["teil"] = Teil, ["nr"] = _nr, ["versuche"] = _versuche, ["offen"] = _offen, ["folge"] = Folge, ["marken"] = new JsonArray(_marken.Select(x => (JsonNode?)x).ToArray()), ["weg"] = new JsonArray(_weg.Select(x => (JsonNode?)x).ToArray()), ["gaeste"] = new JsonObject(Gaeste.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
+        var o = new JsonObject { ["id"] = Plan.Id, ["teil"] = Teil, ["nr"] = _nr, ["von"] = Plan.Lektionen.Length, ["versuche"] = _versuche, ["offen"] = _offen, ["folge"] = Folge, ["marken"] = new JsonArray(_marken.Select(x => (JsonNode?)x).ToArray()), ["weg"] = new JsonArray(_weg.Select(x => (JsonNode?)x).ToArray()), ["gaeste"] = new JsonObject(Gaeste.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
         if (Erlebt.Count > 0) o["erlebt"] = new JsonArray(Erlebt.Select(e => (JsonNode?)new JsonArray(e.Wann, e.Id, e.Folge)).ToArray()); if (_gewitter is { } g) o["gewitter"] = g; if (_nebel is { } n) o["nebel"] = n; if (_gesperrt.Count > 0) o["gesperrt"] = new JsonArray(_gesperrt.Order().Select(x => (JsonNode?)x).ToArray()); return o;
     }
     internal static Lehrtour Laden(Spielkern k, Kindheit kind, JsonObject o)
     {
         var t = new Lehrtour(k, kind, Lehrplan.Hole(o["id"]!.GetValue<string>()) ?? throw new FormatException("lehrtour"), o["teil"]!.GetValue<int>()) { _nr = o["nr"]!.GetValue<int>(), _versuche = o["versuche"]?.GetValue<int>() ?? 0, _offen = o["offen"]!.GetValue<bool>(), Folge = o["folge"]!.GetValue<string>(), _gewitter = o["gewitter"]?.GetValue<DateTime>(), _nebel = o["nebel"]?.GetValue<DateTime>() }; if (o["erlebt"] is JsonArray er) foreach (var x in er) t.Erlebt.Add((x![0]!.GetValue<DateTime>(), x[1]!.GetValue<string>(), x[2]!.GetValue<string>())); if (o["gesperrt"] is JsonArray weg) foreach (var x in weg) t._gesperrt.Add(x!.GetValue<int>());
+        if (o["von"] is null && t._nr > Array.FindIndex(t.Plan.Lektionen, l => l.Id == "band") && t.Plan.Lektionen.Any(l => l.Id == "band_haelt")) t._nr++;      // ältere Spielstände kennen diese Lektion nicht
         foreach (var x in o["marken"]!.AsArray()) t._marken.Add(x!.GetValue<string>()); foreach (var x in o["weg"]!.AsArray()) t._weg.Add(x!.GetValue<string>()); foreach (var (n, x) in o["gaeste"]!.AsObject()) t.Gaeste[n] = x!.GetValue<int>(); return t;
     }
 }

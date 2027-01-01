@@ -1,0 +1,729 @@
+{
+ "abenteuer.los": {
+  "1": "Es geht los. Vor dir liegen {km} km.",
+  "2": "{ort}. Hier fängt es an. Du prüfst noch einmal die Riemen und gehst.",
+  "3": "In der ersten Stunde bleibst du ständig stehen und richtest etwas. Dann wird es besser.",
+  "4": "Du schaust auf den Kompass, suchst dir einen Punkt und gehst darauf zu.",
+  "5": "Du gehst los. So schwer wie heute ist die Last später nie mehr.",
+  "6": "Ihr gebt euch die Hand, obwohl ihr denselben Weg habt. Dann geht es los."
+ },
+ "abenteuer.tag_eis": {
+  "1": "{km} km heute. Am Abend reicht die Spur zurück, so weit du siehst.",
+  "2": "Eine Stunde gehen, zehn Minuten Pause, den ganzen Tag. {km} km.",
+  "3": "Der Schnee ist zu harten Wellen gefroren. Bis zum Abend stolperst du darüber.",
+  "4": "Du richtest dich nach dem eigenen Schatten und schaust jede halbe Stunde auf den Kompass.",
+  "5": "Bei der Mittagsrast trinkst du die Suppe im Stehen. Zum Sitzen ist es zu kalt.",
+  "6": "Der Schnee ist heute stumpf wie Sand und bremst. {km} km, und jeder war mühsam.",
+  "7": "Den ganzen Tag siehst du nur Weiß und einen Strich, wo der Himmel anfängt.",
+  "8": "Heute ist der Boden gut. {km} km, und erst am Abend merkst du, wie müde du bist.",
+  "9": "Am Abend muss der Schal erst über dem Kocher auftauen, bevor er vom Kragen geht.",
+  "10": "Zweimal weichst du Rissen aus. Am Ende sind es {km} km.",
+  "11": "Du singst, und als dir keine Lieder mehr einfallen, zählst du. {km} km.",
+  "12": "Ein Handschuh trocknet unter der Jacke, und du gehst inzwischen mit dem Ersatz.",
+  "13": "Viermal kippt der Schlitten um. Viermal gehst du zurück und stellst ihn wieder auf.",
+  "14": "Der Schlitten läuft heute gut und fährt dir ab und zu in die Fersen."
+ },
+ "abenteuer.tag_packeis": {
+  "1": "Du suchst einen Weg zwischen den Schollen, links, rechts und wieder zurück. {km} km.",
+  "2": "Blöcke, hoch wie ein Tisch, und dahinter noch mehr. Es geht langsam.",
+  "3": "Unter den Füßen ächzt das Eis, und irgendwo kommt eine Antwort.",
+  "4": "Mit dem Pickel schlägst du einen Durchgang. Ein Stück weiter brauchst du ihn gleich wieder.",
+  "5": "Endlich eine flache Scholle. Du machst lange Schritte, bis sie aufhört. {km} km heute.",
+  "6": "Du steigst auf einen Block und suchst den Weg. Eis in jeder Richtung, und flach ist es nirgends.",
+  "7": "Du gehst den ganzen Tag, und am Ende sind es {km} km.",
+  "8": "Hinter dir reißt das Eis mit einem Knall auf. Lange drehst du dich nicht um.",
+  "9": "Du steigst von Scholle zu Scholle und wartest jedes Mal, bis sie ruhig liegt.",
+  "10": "Am Abend suchst du für das Zelt die dickste Scholle aus.",
+  "11": "Vor dir steht dunkler Dunst, das heißt offenes Wasser. Du gehst in weitem Bogen herum.",
+  "12": "Zweimal fällst du hin, beide Male auf dasselbe Knie. {km} km.",
+  "13": "Du ziehst den Schlitten über einen Eiswall, und drüben hältst du ihn fest. So geht es den ganzen Tag.",
+  "14": "Einer zieht, einer schiebt. Jeder Schlitten kommt hinüber, und danach zittern euch die Hände."
+ },
+ "abenteuer.tag_wueste": {
+  "1": "{km} km heute. Am Abend schüttest du den Sand aus den Schuhen.",
+  "2": "Du gehst, solange es kühl ist, und rastest, wenn die Schatten am kürzesten sind.",
+  "3": "Der Sand ist weich. Zwei Schritte vor, einen rutschst du zurück.",
+  "4": "Den ganzen Tag Kies, flach und dunkel. Das Gehen ist leicht, und zu sehen gibt es nichts.",
+  "5": "Das Wasser misst du mit dem Deckel ab und trinkst es in kleinen Schlucken.",
+  "6": "Du gehst oben auf den Dünen entlang, weil der Sand dort fester ist.",
+  "7": "Zu Mittag spannst du ein Tuch zwischen zwei Stöcke und legst dich darunter.",
+  "8": "Den ganzen Tag liegt vor dir ein See, und er kommt nie näher.",
+  "9": "Wenn du dich umdrehst, hat der Wind die Spur schon verwischt. {km} km.",
+  "10": "Du findest einen dürren Strauch und kochst damit Tee. Das ist die beste Stunde am Tag.",
+  "11": "Du hältst den Mund zu und atmest durch das Tuch. {km} km.",
+  "12": "Nach Sonnenuntergang wird es schnell kalt. Du ziehst alles an, was mittags zu viel war.",
+  "13": "Du stößt auf alte Kamelspuren und folgst ihnen. Am Abend sind es {km} km."
+ },
+ "abenteuer.tag_dschungel": {
+  "1": "Du schlägst dir den Weg frei. Bis zum Abend sind es {km} km.",
+  "2": "Es tropft von den Blättern, obwohl es seit Stunden nicht mehr regnet.",
+  "3": "Du siehst drei Meter weit, und das ist schon den ganzen Tag so.",
+  "4": "Du findest einen Wildwechsel und folgst ihm, bis er abbiegt.",
+  "5": "Du ziehst dir die Blutegel von den Beinen und gehst weiter. {km} km.",
+  "6": "Das Hemd wird nicht mehr trocken. Du hängst es auch nicht mehr auf.",
+  "7": "Du watest in einem Bach, weil es im Wasser leichter geht als im Gestrüpp.",
+  "8": "Zu Mittag ist die Machete stumpf. Du setzt dich hin und schleifst sie.",
+  "9": "Über einen umgestürzten Baum kletterst du, unter dem nächsten kriechst du durch, um den dritten gehst du herum.",
+  "10": "Den ganzen Tag schreien über dir Vögel, und du siehst keinen einzigen.",
+  "11": "Du versinkst bis zu den Knöcheln im Schlamm. {km} km, und die Schuhe wiegen das Doppelte.",
+  "12": "Unter den Bäumen wird es schnell dunkel. Einen Platz für die Nacht findest du gerade noch.",
+  "13": "Vor dem Anziehen klopfst du die Schuhe aus. Es fällt tatsächlich etwas heraus."
+ },
+ "abenteuer.tag_land": {
+  "1": "{km} km heute, über Steine und Gras.",
+  "2": "Der Weg ist gut, und beim Gehen kann man an etwas anderes denken.",
+  "3": "Den ganzen Tag lose Steine. Am Abend sind die Knöchel dick.",
+  "4": "An der Ferse hast du eine Blase. Zu Mittag klebst du ein Pflaster darauf, am Abend noch eines.",
+  "5": "Du findest früh Wasser und füllst alle Flaschen. {km} km.",
+  "6": "Zu Mittag liegst du ohne Schuhe im Gras. Dann kommt die zweite Hälfte.",
+  "7": "Vor dir läuft ein Hase davon. Sonst geschieht den ganzen Tag nichts.",
+  "8": "Der Weg teilt sich. Du nimmst den linken, und nach einer Stunde weißt du, dass er stimmt.",
+  "9": "Hinauf, hinunter und wieder hinauf. {km} km.",
+  "10": "Du schläfst hinter einer Steinmauer, die jemand für die Tiere gebaut hat.",
+  "11": "Am Abend stopfst du einen Socken. Gegangen bist du {km} km.",
+  "12": "Du isst im Gehen, weil du weiterkommen willst.",
+  "13": "Den schwersten Rucksack tragt ihr abwechselnd. {km} km."
+ },
+ "abenteuer.handschuh_weg": {
+  "1": "Für einen Knoten ziehst du den Handschuh aus. Der Wind packt ihn, und er ist weg.",
+  "2": "Dein Handschuh rollt über den Schnee davon. Du läufst hinterher, und er ist schneller.",
+  "3": "Du hast ihn unter den Arm geklemmt. Jetzt ist nur noch ein Handschuh da.",
+  "4": "Der Wind reißt dir den Handschuh aus den Zähnen. Die Hand steckst du unter die Jacke.",
+  "5": "{wer} hält eine bloße Hand hoch. Den Handschuh hat der Wind.",
+  "6": "{wer} fliegt ein Handschuh davon. {Er} läuft ein paar Schritte und gibt auf.",
+  "7": "{wer} hat einen Handschuh verloren und wickelt sich den Schal um die Hand.",
+  "8": "Eine Bö, und {wer} hat nur noch einen Handschuh."
+ },
+ "abenteuer.brille_weg": {
+  "1": "Deine Schneebrille ist weg. Du leerst den Rucksack aus und findest sie nicht.",
+  "2": "Du greifst dir an die Stirn, und die Brille ist nicht mehr da.",
+  "3": "Das Band ist gerissen, und die Brille liegt irgendwo im Schnee.",
+  "4": "Du gehst in der eigenen Spur zurück und suchst die Brille. Du findest sie nicht.",
+  "5": "{wer} hat die Schneebrille verloren.",
+  "6": "{wer} kneift die Augen zusammen und fragt, ob jemand die Brille gesehen hat.",
+  "7": "{wer} sucht in allen Taschen. Die Schneebrille ist weg.",
+  "8": "Die Brille von {wer} muss bei der letzten Rast liegen geblieben sein. Zu finden ist sie nicht."
+ },
+ "abenteuer.kurzer_tag": {
+  "1": "Du kannst nicht mehr. Das Zelt wird früh aufgebaut, nach {km} km.",
+  "2": "Die Beine machen nicht mehr mit. Für heute ist Schluss.",
+  "3": "Du setzt dich hin und stehst nicht mehr auf. Also bleibst du hier.",
+  "4": "Du bittest um eine Pause, und daraus wird der Feierabend. {km} km.",
+  "5": "Du bleibst immer weiter zurück. Nach dem dritten Warten wird hier Schluss gemacht.",
+  "6": "Du schwankst beim Gehen. Besser jetzt aufhören, solange du noch ein Zelt aufbauen kannst.",
+  "7": "{km} km schaffst du heute und keinen mehr.",
+  "8": "Die Kraft geht dir heute zu früh aus. Du hörst auf.",
+  "9": "Mit dem Löffel in der Hand schläfst du ein. Gut, dass heute früh Schluss war.",
+  "10": "Du wolltest weiter. Der Körper nicht. {km} km.",
+  "11": "Du stolperst über die eigenen Füße. Du bleibst, wo du gerade bist.",
+  "12": "Du lässt dich mit dem Rucksack nach hinten fallen. Für heute war es das.",
+  "13": "{wer} kann nicht mehr. Nach {km} km ist Schluss für heute.",
+  "14": "{wer} hat sich hingesetzt und schüttelt den Kopf. Das Zelt kommt hierher.",
+  "15": "{wer} bleibt immer weiter zurück. Es wird früher Schluss gemacht als sonst.",
+  "16": "{wer} ist völlig fertig. {km} km müssen für heute reichen.",
+  "17": "{wer} sagt „nur kurz“ und schläft schon.",
+  "18": "Es wird ein kurzer Tag, wegen {wer}. {Er} entschuldigt sich dreimal.",
+  "19": "{wer} geht immer langsamer und bleibt dann stehen. Weiter geht heute niemand.",
+  "20": "Du nimmst {wer} die Last ab, und trotzdem geht es nicht mehr. Schluss für heute.",
+  "21": "{wer} schwankt. Ihr haltet an, und {er} widerspricht nicht einmal.",
+  "22": "Mehr schafft {wer} heute nicht. {km} km.",
+  "23": "{wer} zieht die Schuhe aus und kommt nicht mehr hinein. Ihr bleibt hier.",
+  "24": "Heute wird früh gekocht. {wer} muss wieder zu Kräften kommen.",
+  "25": "Ich kann nicht mehr. Tut mir leid. Bleiben wir hier."
+ },
+ "abenteuer.abschnitt": {
+  "1": "Der Boden wird anders. Ab hier geht es sich nicht mehr wie bisher.",
+  "2": "Ein neuer Abschnitt fängt an, {km} km lang.",
+  "3": "Hier hört der eine Boden auf, und ein anderer fängt an. Du bindest dir die Schuhe neu.",
+  "4": "Was bis jetzt unter den Füßen war, ist zu Ende. Du gehst langsamer, bis du dich gewöhnt hast.",
+  "5": "Schon von Weitem hat man gesehen, dass es hier anders wird. Jetzt bist du da."
+ },
+ "abenteuer.ort": {
+  "1": "{ort}. Du suchst es auf der Karte und machst ein Kreuz.",
+  "2": "Du kommst an einem Punkt mit Namen vorbei. {ort}.",
+  "3": "{ort}. Hier machst du Rast.",
+  "4": "So weit bist du jetzt, {ort}. Du schaust einmal zurück und gehst weiter.",
+  "5": "Das muss es sein, {ort}. Karte und Gelände passen zusammen.",
+  "6": "{ort}. Du schreibst dir Tag und Uhrzeit auf."
+ },
+ "abenteuer.nachschub": {
+  "1": "{ort}. Der Nachschub ist da. Er reicht {tage} Tage.",
+  "2": "Die Kisten stehen dort, wo sie stehen sollen. Du hakst die Liste ab.",
+  "3": "Du machst die erste Kiste auf. Ganz oben liegt eine Dose Pfirsiche, und bis zum Abend wartest du nicht.",
+  "4": "Neue Vorräte für {tage} Tage. Die Last ist wieder so schwer wie am Anfang.",
+  "5": "Du findest den Nachschub und packst alles um. Was nicht gebraucht wird, bleibt da."
+ },
+ "abenteuer.dorf": {
+  "1": "Ein Dorf. Du bekommst Essen für {tage} Tage.",
+  "2": "Erst riecht man Rauch, dann stehen da Häuser. Jemand bringt dir Brot.",
+  "3": "Du kaufst, was es gibt, Reis, Eier und etwas in Blätter Gewickeltes.",
+  "4": "Du redest mit den Händen, und es klappt. Am Ende steht ein voller Sack vor dir.",
+  "5": "Die Kinder gehen bis zum letzten Haus neben dir her.",
+  "6": "Es gibt Tee und dann noch einmal Tee. Erst danach wird über das Essen geredet.",
+  "7": "Im Dorf schläfst du unter einem Dach. Die Vorräte reichen wieder {tage} Tage.",
+  "8": "Eine alte Frau schaut auf deine Füße und holt heißes Wasser.",
+  "9": "Du tauschst Kleinkram gegen einen Sack Mehl und getrocknetes Fleisch.",
+  "10": "Die Hunde bellen, bis jemand sie zurückruft. Dann darfst du dich ans Feuer setzen.",
+  "11": "Du fragst nach dem Weg. Drei Leute zeigen in drei Richtungen und lachen dabei.",
+  "12": "Der Laden im Dorf ist ein Tisch mit einem Tuch darüber. Du nimmst fast alles.",
+  "13": "Du isst, bis du nicht mehr kannst. Danach kommt erst das Hauptgericht."
+ },
+ "abenteuer.brunnen": {
+  "1": "Ein Brunnen. Du lässt den Eimer hinunter und hörst, wie er aufs Wasser schlägt.",
+  "2": "Erst trinkst du, dann füllst du die Kanister.",
+  "3": "Das Wasser schmeckt nach Eisen. Du trinkst drei Becher davon.",
+  "4": "Da ist der Brunnen, ein Ring aus Steinen. Alle Kanister sind wieder voll.",
+  "5": "Du gießt das Wasser durch ein Tuch. Was im Tuch bleibt, schaust du dir lieber nicht an.",
+  "6": "Zum ersten Mal seit Tagen wäschst du dir das Gesicht. Das Wasser in der Schüssel wird braun.",
+  "7": "Mit dem kleinen Eimer dauert es lange, bis die Kanister voll sind. Die Zeit hast du.",
+  "8": "Zuerst siehst du die Spuren von Ziegen und Kamelen. Sie führen alle zum Brunnen.",
+  "9": "Das Seil am Brunnen ist zu kurz. Du knotest ein Stück von deinem an.",
+  "10": "Wasser. Du hältst den ganzen Kopf hinein.",
+  "11": "Der Brunnen ist mit Brettern abgedeckt. Darunter ist das Wasser kalt und klar.",
+  "12": "Du füllst alles, was dicht ist, auch den Kochtopf.",
+  "13": "Die Kanister sind voll, und die Last ist wieder schwer. Heute stört dich das nicht."
+ },
+ "abenteuer.wasser_knapp": {
+  "1": "Das Wasser reicht nicht bis zum nächsten Brunnen.",
+  "2": "Du schüttelst die Kanister und rechnest. Es geht sich nicht aus, bis zum nächsten Brunnen fehlt etwas.",
+  "3": "Ab jetzt gibt es nur noch dreimal am Tag Wasser. Reichen wird es trotzdem nicht.",
+  "4": "Du hältst den Kanister gegen das Licht. Es ist weniger darin, als du gedacht hast."
+ },
+ "abenteuer.wasser_leer": {
+  "1": "Das Wasser ist aus.",
+  "2": "Du drehst den letzten Kanister um. Ein paar Tropfen fallen auf die Hand, und du leckst sie ab.",
+  "3": "Zu trinken ist nichts mehr da. Du steckst dir einen Kiesel in den Mund. Ein paar Minuten hilft das.",
+  "4": "Das war der letzte Schluck."
+ },
+ "abenteuer.sandsturm": {
+  "1": "Ein Sandsturm. Du legst dich hinter das Gepäck und ziehst dir ein Tuch über den Kopf.",
+  "2": "Der Horizont wird braun und kommt auf dich zu. Dann siehst du die eigene Hand nicht mehr.",
+  "3": "Der Sand kommt überall hinein, in die Ohren, zwischen die Zähne und in den geschlossenen Beutel.",
+  "4": "Du liegst den ganzen Tag da. Ab und zu schüttelst du dich frei, damit du nicht zugeweht wirst.",
+  "5": "Erst zischt der Sand kniehoch über den Boden. Eine Stunde später ist die Sonne weg.",
+  "6": "Atmen kann man nur durch ein Tuch. An Weitergehen ist nicht zu denken.",
+  "7": "Der Sturm reibt dir die Hände wund. Du setzt dich darauf.",
+  "8": "Die Kanister zählst du mit den Händen. Mit offenen Augen würdest du auch nicht mehr sehen.",
+  "9": "Es ist so dunkel wie am Abend. Der Sand prasselt gegen alles.",
+  "10": "Der Sturm kostet einen Tag. Darin kann niemand gehen.",
+  "11": "Als du kurz aufstehst, wirft dich der Wind um. Du bleibst liegen.",
+  "12": "Der Mund ist voller Sand, und Ausspülen kostet Wasser. Du spuckst aus."
+ },
+ "abenteuer.nachts_gehen": {
+  "1": "Bei Tag ist es zu heiß. Ab jetzt gehst du in der Nacht los.",
+  "2": "Geschlafen wird im Schatten, und aufgestanden, wenn die Sterne kommen. So machst du es ab jetzt.",
+  "3": "Du vertauschst Tag und Nacht. Der Boden ist jetzt kühl unter den Füßen.",
+  "4": "In der Sonne wird nicht mehr gegangen. Du brichst im Dunkeln auf und hältst an, wenn es heiß wird."
+ },
+ "abenteuer.zweimal_gehen": {
+  "1": "Es ist zu schwer. Du bringst die eine Hälfte voraus, gehst zurück und holst den Rest.",
+  "2": "Jedes Stück gehst du dreimal, hin mit der ersten Last, leer zurück und wieder hin.",
+  "3": "Alles auf einmal geht nicht. Ab jetzt wird das Gepäck in zwei Teilen nachgeholt.",
+  "4": "Du teilst die Last in zwei Haufen. Den ersten trägst du voraus, dann gehst du um den zweiten zurück."
+ },
+ "abenteuer.zieht_ihn": {
+  "1": "Jemand kann nicht mehr gehen und muss mitgenommen werden. Es geht sehr langsam.",
+  "2": "Ziehen, rasten, ziehen. Weil da ein Mensch liegt, suchst du die glatten Stellen.",
+  "3": "Wer nicht gehen kann, wird mitgenommen. Du hältst oft an und fragst, wie es geht.",
+  "4": "Ab hier muss jemand getragen oder gezogen werden. Die übrige Last wird aufgeteilt."
+ },
+ "abenteuer.aufgeben": {
+  "1": "Du gibst auf. Jetzt geht es zum nächsten Ort, von dem man heimkommt. {ort}.",
+  "2": "Du sagst es laut. Hier ist Schluss. Jetzt musst du nur noch hinaus.",
+  "3": "Du faltest die Karte dort, wo du bist. Den Rest brauchst du nicht mehr.",
+  "4": "Du willst nicht weiter, und du kannst auch nicht. Du nimmst den kürzesten Weg hinaus.",
+  "5": "{wer} gibt auf. Jetzt geht es nur noch zum nächsten Ort. {ort}.",
+  "6": "{wer} sagt, dass es nicht mehr geht. Ihr nehmt den kürzesten Weg hinaus.",
+  "7": "{wer} stellt die Last hin und schüttelt den Kopf. Es ist vorbei, es geht heim.",
+  "8": "{wer} entscheidet, dass Schluss ist. {Er} schaut dabei niemanden an."
+ },
+ "abenteuer.aufgegeben": {
+  "1": "{ort}. Von hier kann dich jemand mitnehmen. Nach {tage} Tagen ist es vorbei.",
+  "2": "Du bist draußen, {ort}. Dort, wo du hinwolltest, bist du nicht angekommen.",
+  "3": "Du setzt dich auf dein Gepäck und wartest, bis dich jemand mitnimmt.",
+  "4": "Es ist vorbei. Du bekommst ein Bett und schläfst vierzehn Stunden.",
+  "5": "Du bist in Sicherheit. Auf die Frage, wie weit du gekommen bist, zeigst du es auf der Karte."
+ },
+ "abenteuer.halb": {
+  "1": "Die Hälfte ist geschafft.",
+  "2": "Du misst auf der Karte nach. Ab hier ist es zum Ziel kürzer als zurück.",
+  "3": "Halbzeit. Du isst die Tafel Schokolade, die du dafür aufgehoben hast.",
+  "4": "Vor dir liegt noch einmal so viel, wie du schon gegangen bist."
+ },
+ "abenteuer.letzter_tag": {
+  "1": "Wenn nichts dazwischenkommt, bist du heute am Ziel.",
+  "2": "Du bist wach, bevor es Zeit ist. Heute Abend könntest du dort sein.",
+  "3": "Du packst zusammen, vielleicht zum letzten Mal.",
+  "4": "Heute kannst du ankommen. Du gehst schneller, als gut ist.",
+  "5": "Zum Frühstück gibt es alles, was noch gut ist. Heute kannst du ankommen."
+ },
+ "abenteuer.ziel": {
+  "1": "{ort}. Du bist da, nach {tage} Tagen.",
+  "2": "Du hast es geschafft. Du nimmst die Last ab und weißt eine Weile nicht, wohin mit den Händen.",
+  "3": "Die letzten Schritte gehst du ganz langsam. Dann bist du da.",
+  "4": "{ort}. Weiter geht es nicht, und das muss es auch nicht.",
+  "5": "Nach {tage} Tagen bist du am Ziel. Du setzt dich hin und ziehst die Schuhe aus.",
+  "6": "Kurz vor dem Ziel bleibt ihr stehen. Die letzten Schritte geht ihr nebeneinander."
+ },
+ "abenteuer.erste": {
+  "1": "Das hat vor dir noch niemand geschafft.",
+  "2": "Vor dir war das noch keinem gelungen. Morgen steht es in der Zeitung, heute weißt es nur du.",
+  "3": "Zum ersten Mal überhaupt. Unter die letzte Seite schreibst du das Datum.",
+  "4": "Bis hierher ist auf diesem Weg noch nie jemand gekommen."
+ },
+ "abenteuer.fluss": {
+  "1": "Ein Fluss, genau quer zu deinem Weg.",
+  "2": "Erst hörst du den Fluss, dann stehst du am Ufer. Eine Brücke gibt es nicht.",
+  "3": "Du wirfst einen Stein hinein, um zu sehen, wie tief es ist. Am Geräusch merkst du es nicht.",
+  "4": "Das Wasser ist braun, und den Grund sieht man nicht. Du musst auf die andere Seite.",
+  "5": "Am Rand steckst du einen Stock ins Wasser. Zwei Schritte weiter reicht er nicht mehr bis zum Grund."
+ },
+ "abenteuer.wildwasser": {
+  "1": "Reißendes Wasser. Man hört, wie am Grund die Steine rollen.",
+  "2": "Das Wasser schießt so schnell vorbei, dass dir vom Hinsehen schwindlig wird.",
+  "3": "Ein ganzer Baum treibt vorbei. Durch dieses Wasser müsstest du.",
+  "4": "Das Wasser ist so laut, dass man schreien muss. Es liegt genau im Weg."
+ },
+ "abenteuer.rinne": {
+  "1": "Offenes Wasser zwischen den Schollen. Es ist schwarz und dampft.",
+  "2": "Hier hört das Eis auf. Drüben geht es weiter, zu weit zum Springen.",
+  "3": "Vor dir ist eine Wasserrinne, und darauf liegt dünnes neues Eis.",
+  "4": "Die Scholle, auf der du stehst, hat eine Kante. Dahinter ist Wasser."
+ },
+ "abenteuer.furt": {
+  "1": "Du findest eine Stelle, an der der Fluss breit und flach ist. Das Wasser reicht nur bis zum Knie.",
+  "2": "Am Ufer sind Spuren. Hier gehen Tiere hinüber, also kannst du es auch.",
+  "3": "Du hängst dir die Schuhe um den Hals und watest hinüber. Die Stelle ist gut.",
+  "4": "Hier schauen Steine aus dem Wasser, fast bis ans andere Ufer."
+ },
+ "abenteuer.feste_stelle": {
+  "1": "Alle paar Schritte prüfst du das Eis mit dem Pickel. Hier trägt es.",
+  "2": "Du findest eine Stelle, an der sich die Schollen übereinandergeschoben haben. Dort kommst du hinüber.",
+  "3": "Hier ist das Eis weiß und nicht grau, das heißt, es ist dick. Du kommst hinüber.",
+  "4": "Du gehst am Wasser entlang, bis der Spalt nur noch einen Schritt breit ist."
+ },
+ "abenteuer.fluss_umweg": {
+  "1": "Du gehst am Fluss entlang, bis du hinüberkommst. Das kostet einen Tag.",
+  "2": "Den ganzen Tag folgst du dem Ufer. Am Abend bist du drüben und sonst nicht viel weiter.",
+  "3": "Hier versuchst du es nicht. Weiter oben teilt sich der Fluss, und dort kommst du durch.",
+  "4": "Ein Tag Umweg, wegen des Wassers."
+ },
+ "abenteuer.fluss_durch": {
+  "1": "Du gehst durch. Das Wasser zieht an den Beinen, dann bist du drüben, ganz nass.",
+  "2": "Mit einem Stock stemmst du dich gegen die Strömung, immer nur ein Fuß nach dem anderen. Du kommst hinüber.",
+  "3": "In der Mitte reicht das Wasser bis zur Brust. Die Last hältst du auf dem Kopf, und du kommst durch.",
+  "4": "Nass, aber drüben. Du wringst die Hose aus."
+ },
+ "abenteuer.mitgerissen": {
+  "1": "Die Strömung reißt dir die Beine weg. Du schluckst Wasser, bevor du etwas zu fassen bekommst.",
+  "2": "Du trittst in ein Loch, und der Fluss nimmt dich mit.",
+  "3": "Das Wasser dreht dich um. Du schlägst gegen einen Stein und dann gegen noch einen.",
+  "4": "Es reißt dich mit. Erst ein ganzes Stück weiter unten bekommst du wieder Boden unter die Füße.",
+  "5": "Der Fluss reißt {wer} die Beine weg.",
+  "6": "{wer} geht unter und taucht ein ganzes Stück weiter unten wieder auf.",
+  "7": "{wer} rutscht aus, und die Strömung nimmt {ihn} mit. Du läufst am Ufer nebenher.",
+  "8": "{wer} wird vom Wasser mitgerissen und bleibt an einem Ast hängen."
+ },
+ "abenteuer.rinne_umweg": {
+  "1": "Du gehst um das offene Wasser herum. Das dauert Stunden.",
+  "2": "Du gehst am Rand entlang, bis sich die Rinne schließt. Auf der anderen Seite gehst du wieder zurück.",
+  "3": "Auf das dünne Eis wagst du dich nicht. Außen herum findet sich ein Weg.",
+  "4": "Es ist ein langer Umweg, aber die Füße bleiben trocken."
+ },
+ "abenteuer.rinne_drueber": {
+  "1": "Das Eis biegt sich unter dir. Du bleibst nicht stehen, und es hält.",
+  "2": "Du rutschst auf dem Bauch hinüber, Arme und Beine weit auseinander. Es hält.",
+  "3": "Du hältst die Luft an, bis wieder dickes Eis unter dir ist.",
+  "4": "Einzeln und mit viel Abstand kommt ihr über das dünne Eis.",
+  "5": "Das dünne Eis quietscht bei jedem Schritt. Dann bist du drüben."
+ },
+ "abenteuer.eingebrochen": {
+  "1": "Das Eis bricht, und du steckst bis zum Hals im Wasser.",
+  "2": "Du brichst ein. Die Kälte nimmt dir den Atem, und die Jacke saugt sich voll.",
+  "3": "Es kracht, und die Scholle kippt unter dir. Du rutschst ins Wasser.",
+  "4": "Du brichst bis zur Hüfte ein. Bei jedem Versuch herauszukommen, bricht wieder ein Stück vom Rand ab.",
+  "5": "{wer} bricht durch das Eis.",
+  "6": "Es knackt, und {wer} liegt im Wasser.",
+  "7": "{wer} ist eingebrochen und hält sich mit beiden Armen am Rand fest.",
+  "8": "Das dünne Eis gibt unter {wer} nach. {Er} steckt bis zum Hals im Wasser."
+ },
+ "abenteuer.drift_zurueck": {
+  "1": "Während du geschlafen hast, hat dich das Eis {km} km zurückgetrieben.",
+  "2": "Du bestimmst den Standort, und dann noch einmal. {km} km zurück, über Nacht.",
+  "3": "Das Eis ist in die falsche Richtung getrieben. {km} km musst du noch einmal gehen.",
+  "4": "Du bist weiter hinten als gestern Abend, um {km} km. Erst einmal wird gefrühstückt."
+ },
+ "abenteuer.drift_vor": {
+  "1": "Das Eis hat dich in der Nacht nach vorn getrieben, {km} km.",
+  "2": "Du prüfst den Standort. {km} km weiter, ohne einen Schritt zu tun.",
+  "3": "Diesmal war die Drift auf deiner Seite. {km} km.",
+  "4": "Im Schlaf bist du {km} km näher gekommen."
+ },
+ "abenteuer.steil": {
+  "1": "Ein steiles Stück. Du nimmst die Hände dazu, und es geht.",
+  "2": "Es wird steil. Du gehst langsam und schaust wenig hinunter. Dann ist es vorbei.",
+  "3": "Das steile Stück dauert eine Stunde. Es passiert nichts.",
+  "4": "Auf dem steilen Stück prüfst du jeden Tritt. Sie halten alle."
+ },
+ "abenteuer.abgerutscht": {
+  "1": "An der steilen Stelle verlierst du den Halt und rutschst.",
+  "2": "Der Stein, auf dem du stehst, löst sich, und du rutschst mit.",
+  "3": "Du rutschst auf dem Rücken den Hang hinunter, bis dich ein Block aufhält.",
+  "4": "Ein falscher Schritt, und du liegst ein Stück weiter unten.",
+  "5": "{wer} rutscht an der steilen Stelle ab.",
+  "6": "{wer} bricht der Boden unter den Füßen weg.",
+  "7": "{wer} rutscht an dir vorbei und kann nicht bremsen.",
+  "8": "Man hört Steine, dann {wer}. {Er} liegt unter dem steilen Stück."
+ },
+ "abenteuer.eis_am_weg": {
+  "1": "Der Weg ist vereist. Du gehst daneben, und es geht gut.",
+  "2": "Auf dem Weg liegt Eis. Du machst kurze Schritte und kommst hinüber.",
+  "3": "Auf das Eis streust du Sand, für jeden Schritt eine Handvoll. Niemand fällt.",
+  "4": "Das Eis zieht sich quer über den Weg. Du kriechst auf allen vieren hinüber."
+ },
+ "abenteuer.ausgerutscht": {
+  "1": "Auf dem Eis schießen dir die Füße weg, und du landest auf dem Rücken.",
+  "2": "Das Eis hast du nicht gesehen. Du fällst hart.",
+  "3": "Du rutschst aus, willst dich mit der Hand abfangen und fällst darauf.",
+  "4": "Ein Schritt auf das Eis, und du liegst.",
+  "5": "{wer} rutscht auf dem Eis aus und fällt.",
+  "6": "{wer} fällt hin, und die ganze Last fällt obendrauf.",
+  "7": "{wer} dreht sich um und will etwas sagen, da rutschen {ihm} die Füße weg.",
+  "8": "Hinter dir gibt es einen dumpfen Schlag. {wer} liegt auf dem Eis."
+ },
+ "abenteuer.tier": {
+  "1": "Auf dem Weg liegt eine Schlange. Du wartest, und sie verschwindet.",
+  "2": "Was du für eine Wurzel gehalten hast, bewegt sich. Du machst einen großen Schritt zurück.",
+  "3": "Du hebst einen Stein auf, und darunter liegt eine Schlange. Du legst den Stein wieder hin.",
+  "4": "Eine Schlange kriecht vor deinen Schuhen vorbei und beachtet dich nicht.",
+  "5": "Am Morgen liegt eine Schlange neben deinem Schlafsack. Du stehst ganz langsam auf.",
+  "6": "Es zischt, und du bleibst mit einem Fuß in der Luft stehen. Dann raschelt es, und sie ist weg.",
+  "7": "Auf Höhe deines Gesichts hängt eine dünne Schlange. Du gehst in weitem Bogen herum.",
+  "8": "Du trittst fest auf, wegen der Schlangen. Eine siehst du, und sie kriecht davon.",
+  "9": "Du findest eine Schlangenhaut, länger als du selbst. Die Schlange dazu siehst du nicht.",
+  "10": "Mücken, so viele, dass du sie einatmest.",
+  "11": "Du isst mit dem Netz über dem Kopf. Der Löffel kommt von unten hinein.",
+  "12": "Ameisen haben den Zucker gefunden. Du schüttelst sie heraus, so gut es geht.",
+  "13": "In deinem Schuh sitzt eine Spinne, groß wie ein Handteller. Sie läuft davon.",
+  "14": "Die Hände sind von den Stichen geschwollen. Die Finger lassen sich kaum biegen.",
+  "15": "Gegen die Mücken schmierst du dir Schlamm auf den Nacken. Das hilft, bis er trocken ist.",
+  "16": "Ein Bienenschwarm zieht vorbei, laut wie ein Motor. Du liegst flach am Boden.",
+  "17": "Du kratzt dich, bis es blutet, und dann kratzt du woanders.",
+  "18": "Die Fliegen setzen sich auf alles, was feucht ist, zuerst auf die Augen.",
+  "19": "Zwei Augen schauen aus dem Wasser. Du gehst ein Stück weiter oben ans Ufer.",
+  "20": "Der Baumstamm auf der Sandbank macht das Maul auf. Du hältst Abstand.",
+  "21": "Wasser holst du heute nur mit dem Topf an einem langen Stock, wegen der Kaimane.",
+  "22": "Am anderen Ufer zählst du elf Kaimane. Keiner rührt sich.",
+  "23": "Es platscht, und die Sandbank ist leer. Jetzt weißt du nicht, wo er ist.",
+  "24": "Im Licht der Lampe leuchten auf dem Wasser rote Punkte, immer zwei nebeneinander.",
+  "25": "Genau dort, wo du schlafen wolltest, liegt ein Kaiman. Du suchst einen anderen Platz.",
+  "26": "Du gehst an einem Kaiman vorbei, zwanzig Schritte entfernt. Er macht die Augen wieder zu.",
+  "27": "Dir kommt eine Maultierkarawane entgegen. Du stellst dich auf die Bergseite des Wegs.",
+  "28": "Die Glocken hörst du lange, bevor du die Maultiere siehst. Sie gehen vorbei, ohne Eile.",
+  "29": "Mitten auf dem Weg hat sich ein Maultier hingelegt. Der Treiber zuckt die Schultern. Du wartest.",
+  "30": "Im Vorbeigehen zieht dir ein Maultier das Tuch aus der Tasche und frisst es.",
+  "31": "Die Lasten der Maultiere stehen auf beiden Seiten weit heraus. Du drückst dich an den Hang.",
+  "32": "Dreißig Maultiere ziehen vorbei, danach gibt es eine Weile nur Staub.",
+  "33": "Das letzte Maultier in der Reihe dreht sich immer wieder nach dir um.",
+  "34": "Der Treiber hält die Maultiere an. Mit Händen und ein paar Worten tauscht man Neuigkeiten aus.",
+  "35": "Neben ihrem Loch liegt eine Robbe. Sie lässt dich ganz nah heran, bevor sie ins Wasser rutscht.",
+  "36": "Aus dem Wasser kommt ein runder Kopf, schaut dich an und taucht wieder ab.",
+  "37": "Du hältst sie für Steine, bis einer davon gähnt. Es sind Robben.",
+  "38": "Die Robben bellen dich an. Du gehst in weitem Bogen um sie herum.",
+  "39": "Aus einem Loch im Eis hörst du jemanden atmen. Es ist eine Robbe, die Luft holt.",
+  "40": "Eine halbe Stunde lang schwimmt eine Robbe an der Eiskante neben dir her.",
+  "41": "Im Schnee liegt ein junges Tier, ganz weiß. Du lässt es in Ruhe und gehst weiter.",
+  "42": "Der große Bulle richtet sich auf, und du gehst eine Weile rückwärts.",
+  "43": "Ein Bär. Er frisst Beeren und schaut einmal auf. Du gehst ein Stück zurück und dann außen herum.",
+  "44": "Im Schlamm ist ein frischer Tatzenabdruck. Du legst die Hand hinein, und sie ist viel zu klein.",
+  "45": "Du redest laut beim Gehen, damit sich kein Bär erschreckt. Einer trabt vor dir davon.",
+  "46": "Ein Bär stellt sich auf, um dich besser zu sehen. Dann lässt er sich fallen und geht.",
+  "47": "Das Essen hängst du hoch in einen Baum. Am Morgen sind Kratzer am Stamm.",
+  "48": "Am Hang spielen zwei junge Bären. Wo die Mutter ist, wartest du nicht ab.",
+  "49": "Auf der anderen Seite des Bachs fischt ein Bär. Er lässt dich vorbei.",
+  "50": "Draußen schnüffelt im Dunkeln etwas Großes herum. Du schlägst auf den Topf, bis es geht.",
+  "51": "Ein Eisbär, gelblich vor dem Schnee. Er bleibt stehen, hebt die Nase und geht dann seinen eigenen Weg.",
+  "52": "Die Spur eines Eisbären kreuzt deine. Vor einer Stunde war sie noch nicht da.",
+  "53": "Seit Mittag geht ein Eisbär hinter dir her. Am Abend biegt er ab.",
+  "54": "Du machst so viel Lärm, wie du kannst. Der Eisbär setzt sich, schaut eine Weile zu und geht.",
+  "55": "Ein Eisbär liegt neben einem Robbenloch und wartet. Du machst einen großen Bogen.",
+  "56": "In dieser Nacht schläfst du wenig. Irgendwo da draußen ist ein Eisbär.",
+  "57": "In der Ferne zieht eine Eisbärin mit zwei Jungen vorbei. Du rührst dich nicht, bis sie weg sind.",
+  "58": "Am Morgen sind rund um den Schlafplatz Tatzenabdrücke. Sie gehen bis dorthin, wo dein Kopf lag."
+ },
+ "abenteuer.tier_greift_an": {
+  "1": "Der Bär kommt aus dem Gebüsch und wirft dich um. Dann lässt er von dir ab und läuft davon.",
+  "2": "Du bist zwischen die Bärin und ihre Jungen geraten. Sie schlägt einmal zu.",
+  "3": "Du liegst auf dem Bauch, die Hände im Nacken. Der Bär beißt zu, dann geht er.",
+  "4": "Ein Bär greift {wer} an. Du schreist und wirfst Steine, bis er loslässt.",
+  "5": "{wer} hat den Bären beim Fressen überrascht. Der Bär war schneller.",
+  "6": "Der Bär erwischt {wer} mit einem Prankenhieb.",
+  "7": "Der Eisbär ist über dir, bevor du ihn gehört hast. Er schleift dich ein Stück und lässt dann los.",
+  "8": "Du wachst auf, weil etwas am Schlafsack zerrt. Es ist ein Eisbär, und er beißt zu.",
+  "9": "Der Eisbär kommt genau auf dich zu. Du schlägst ihm auf die Nase, aber er hat dich schon erwischt.",
+  "10": "Ein Eisbär hat {wer} gepackt. Erst als du Lärm machst, lässt er los.",
+  "11": "{wer} war nur zehn Schritte vom Zelt weg. Dem Eisbären hat das gereicht.",
+  "12": "Der Eisbär greift {wer} an und läuft dann über das Eis davon.",
+  "13": "Du greifst ins Holz, und etwas sticht dich in die Hand. Es war eine Schlange.",
+  "14": "Du bist auf eine Schlange getreten. Sie beißt dich knapp über dem Schuh.",
+  "15": "Zwei kleine rote Löcher in der Wade. Von der Schlange siehst du nur noch das Ende.",
+  "16": "{wer} schreit auf und hält sich den Knöchel. Eine Schlange hat {ihn} gebissen.",
+  "17": "Eine Schlange hat {wer} in die Hand gebissen.",
+  "18": "{wer} hat sich hingesetzt, ohne vorher zu schauen. Die Schlange hat sofort zugebissen.",
+  "19": "Vor dir schießt es aus dem Wasser. Der Kaiman hat dich am Bein und lässt dann wieder los.",
+  "20": "Du wolltest nur Wasser holen. Der Kaiman lag gleich am Ufer.",
+  "21": "Beim Durchwaten schnappt ein Kaiman zu. Du ziehst dich ans Ufer.",
+  "22": "Ein Kaiman hat {wer} am Bein. Du schlägst mit einem Ast auf ihn ein, bis er loslässt.",
+  "23": "{wer} steht im flachen Wasser, als der Kaiman zubeißt.",
+  "24": "Es platscht, und jemand schreit. Ein Kaiman hat {wer} angegriffen.",
+  "25": "Die Robbe ist schneller, als sie aussieht. Sie beißt dir durch den Ärmel.",
+  "26": "Aus dem Spalt schießt eine Robbe und schnappt nach deinem Bein.",
+  "27": "Du bist dem Bullen zu nahe gekommen. Er wirft sich mit dem ganzen Gewicht auf dich.",
+  "28": "Eine Robbe hat {wer} gebissen.",
+  "29": "Die Robbe kommt aus dem Wasser genau auf {wer} zu und beißt.",
+  "30": "{wer} wollte an den Robben vorbei. Eine hat zugebissen."
+ },
+ "abenteuer.menschen": {
+  "1": "Soldaten. Sie wollen die Papiere sehen und halten sie verkehrt herum. Dann lassen sie dich weiter.",
+  "2": "Eine Streife hält dich an. Nach einer Stunde darfst du weiter.",
+  "3": "Die Soldaten durchsuchen dein Gepäck und finden nichts.",
+  "4": "Ein Soldat fragt, wohin du willst. Als du es sagst, holt er die anderen dazu.",
+  "5": "Die Soldaten schenken dir Zigaretten und winken dich durch.",
+  "6": "Du wartest an der Schranke, bis der Offizier gegessen hat. Dann bekommst du einen Stempel.",
+  "7": "Soldaten kommen dir entgegen. Sie nicken, du nickst, und das war es.",
+  "8": "Neben dir hält ein Lastwagen mit Soldaten. Sie schauen dich an, dann fährt er weiter.",
+  "9": "Auf dem Weg stehen Männer mit Gewehren. Du nimmst den Hut ab und grüßt. Sie lassen dich durch.",
+  "10": "Männer mit Gewehren fragen, wer du bist. Sie beraten lange, dann zeigt einer in deine Richtung.",
+  "11": "Jemand mit einem Gewehr geht eine Stunde neben dir her, ohne ein Wort. Dann bleibt er zurück.",
+  "12": "Zum Ausweichen siehst du sie zu spät. Sie haben Waffen, aber sie wollen nur wissen, ob du Medikamente hast.",
+  "13": "Die Männer am Feuer haben Gewehre auf den Knien. Sie bieten dir einen Platz an, und du setzt dich.",
+  "14": "In der Ferne fällt ein Schuss. Dann steht ein Mann auf und winkt dich weiter.",
+  "15": "Du hältst die Hände so, dass sie zu sehen sind. Nach einer Weile senken sie die Gewehre.",
+  "16": "Am Weg sitzen drei Bewaffnete und schauen dir nach. Du drehst dich nicht um.",
+  "17": "Am Weg stehen Männer, die mehr auf dein Gepäck schauen als auf dich. Du gehst weiter.",
+  "18": "Man hat dich vor Räubern gewarnt. In dieser Nacht machst du kein Feuer, und es kommt niemand.",
+  "19": "Reiter kommen näher, reiten einmal um dich herum und wieder davon.",
+  "20": "Seit dem Morgen folgt dir jemand. Am Abend ist der Weg hinter dir leer.",
+  "21": "Einer fragt, was in dem Sack ist. Reis, sagst du. Er hebt ihn an und glaubt es.",
+  "22": "Du kommst an eine Stelle, wo andere ausgeraubt wurden. Da liegen eine leere Kiste und ein Schuh.",
+  "23": "Du liegst hinter einer Kuppe, bis die Männer vorbei sind.",
+  "24": "Sie sehen arm und hungrig aus, und sie haben Messer. Du gibst ihnen Brot, und sie gehen."
+ },
+ "abenteuer.ueberfall": {
+  "1": "Sie nehmen mit, was sie tragen können. Du stehst mit erhobenen Händen daneben.",
+  "2": "Du wirst ausgeraubt. Nach zehn Minuten ist ein Teil vom Essen weg.",
+  "3": "Sie schneiden die Säcke auf und suchen sich etwas aus. Den Rest lassen sie liegen.",
+  "4": "Die Räuber kommen in der Nacht. Du hörst sie erst, als sie mit den Säcken davonlaufen.",
+  "5": "Ein Messer und eine Hand, die auf dein Gepäck zeigt. Du trittst zurück.",
+  "6": "Schon wieder Räuber, den zweiten Tag hintereinander. Sie nehmen, was gestern übrig geblieben ist.",
+  "7": "Drei Gewehre zeigen auf dich. Du packst aus, was sie haben wollen.",
+  "8": "Sie nennen es Wegzoll. Es ist ein guter Teil der Vorräte.",
+  "9": "Die Soldaten beschlagnahmen einen Teil der Vorräte. Eine Quittung bekommst du nicht.",
+  "10": "Die Soldaten laden einen Teil deiner Sachen auf ihren Lastwagen. Dagegen kannst du nichts machen."
+ },
+ "abenteuer.angegriffen": {
+  "1": "Einer schlägt zu, obwohl du alles hergegeben hast.",
+  "2": "Du hältst den Sack einen Augenblick zu lange fest. Dann liegst du am Boden.",
+  "3": "Den Schlag hast du nicht kommen sehen.",
+  "4": "Es kommt zu einem Gerangel, und du wirst verletzt.",
+  "5": "{wer} will nichts hergeben, und sie schlagen zu.",
+  "6": "{wer} wird dabei verletzt.",
+  "7": "{wer} tritt vor und bekommt einen Schlag ab.",
+  "8": "Als sie weg sind, liegt {wer} am Boden und hält sich die Seite."
+ },
+ "abenteuer.kamel_tot": {
+  "1": "Die Kamele waren zu lange ohne Wasser. {zahl} tot.",
+  "2": "Am Morgen steht eines nicht mehr auf. Du nimmst ihm die Last ab.",
+  "3": "Verloren sind an Kamelen {zahl}. Die Lasten müssen neu verteilt werden.",
+  "4": "Ein Kamel geht in die Knie und legt den Kopf in den Sand. Du bleibst dabei, bis es vorbei ist.",
+  "5": "Ohne Wasser können auch Kamele nicht mehr. Die Sättel bleiben ebenfalls liegen."
+ },
+ "abenteuer.essen_zurueck": {
+  "1": "Alles kannst du nicht tragen. Ein Teil vom Essen bleibt im Sand liegen.",
+  "2": "Du musst zwischen Essen und Wasser wählen. Das Essen bleibt hier.",
+  "3": "Du lässt Essen im Schnee zurück. Vorher isst du, so viel du kannst.",
+  "4": "Es ist zu schwer. An Rationen bleiben {zahl} zurück.",
+  "5": "Du sortierst das Essen und lässt die schweren Dosen stehen.",
+  "6": "Was nicht mehr zu tragen ist, legst du ab. Es ist gutes Essen.",
+  "7": "Ein Teil vom Essen bleibt hier. Du legst einen Zettel dazu, falls es jemand findet."
+ },
+ "abenteuer.wartet_am_brunnen": {
+  "1": "Vom Brunnen kommst du nicht mehr weg. Du wartest hier, bis Hirten kommen.",
+  "2": "Wasser gibt es hier und sonst nirgends. Also bleibst du und wartest, dass jemand vorbeikommt.",
+  "3": "Du spannst ein Tuch als Schatten auf und wartest. Irgendwann muss hier jemand seine Tiere tränken.",
+  "4": "Mit so wenig Wasser kannst du nicht weiter. Du wartest am Brunnen."
+ },
+ "abenteuer.hirten": {
+  "1": "Hirten kommen mit ihren Ziegen. Sie nehmen dich mit, und damit ist die Reise zu Ende.",
+  "2": "Erst siehst du Staub, dann Tiere, dann Menschen. Sie nehmen dich mit. Es ist vorbei.",
+  "3": "Die Hirten geben dir Milch, bevor sie etwas fragen. Dann setzen sie dich auf ein Kamel.",
+  "4": "Die Hirten schütteln den Kopf darüber, wie wenig du dabeihast. Sie bringen dich ins nächste Dorf."
+ },
+ "abenteuer.auf_kamel": {
+  "1": "Du kannst nicht mehr gehen. Man bindet dich auf ein Kamel, damit du nicht herunterfällst.",
+  "2": "Du reitest jetzt. Jeder Schritt vom Kamel geht dir durch den ganzen Körper.",
+  "3": "Ein Kamel trägt dich. Du siehst den Boden vorbeiziehen.",
+  "4": "Einem Kamel wird die Last abgenommen, und dafür kommst du hinauf.",
+  "5": "{wen} kann nicht mehr gehen und reitet auf einem Kamel.",
+  "6": "{wen} wird auf ein Kamel gehoben. Jemand geht nebenher und hält {ihn_wen} fest.",
+  "7": "Ab hier trägt ein Kamel {wen}. Die Last wird verteilt.",
+  "8": "{wen} hängt mehr auf dem Kamel, als dass {er_wen} sitzt. Aber es geht weiter."
+ },
+ "abenteuer.holt_hilfe": {
+  "1": "Du gehst allein ins nächste Dorf und holst Leute.",
+  "2": "Du nimmst nur Wasser und ein Stück Brot mit. Je schneller du im Dorf bist, desto besser.",
+  "3": "Den Rückweg zeichnest du an, damit du wieder herfindest. Dann gehst du, so schnell du kannst.",
+  "4": "Du versprichst, mit Hilfe zurückzukommen. Dann brichst du zum Dorf auf.",
+  "5": "{wer} geht allein ins nächste Dorf und holt Hilfe.",
+  "6": "{wer} lässt den Rucksack hier und geht los. {Er} will Leute aus dem Dorf holen.",
+  "7": "{wer} macht sich auf den Weg ins Dorf, um Leute zu holen.",
+  "8": "Du zeigst {wer} auf der Karte das Dorf. {Er} nickt und geht."
+ },
+ "abenteuer.hilfe_aus_dorf": {
+  "1": "Leute aus dem Dorf sind da. Aus zwei Stangen und einer Decke bauen sie eine Trage. Die Reise ist zu Ende.",
+  "2": "Aus dem Dorf kommen Leute und wechseln sich beim Tragen ab. Hier ist die Reise zu Ende.",
+  "3": "Man hört Stimmen, und du winkst. Die Leute aus dem Dorf sind gekommen und tragen den Verletzten hinaus.",
+  "4": "Aus dem Dorf ist Hilfe gekommen. Von hier geht es hinaus und nicht mehr weiter."
+ },
+ "abenteuer.berg_nebel": {
+  "1": "Nebel in der Wüste. Du breitest ein Tuch aus und wringst es später aus.",
+  "2": "Es wird neblig, und der Sand ist auf einmal dunkel und feucht.",
+  "3": "Die Dünen sind nicht mehr zu sehen. Du gehst nach dem Kompass.",
+  "4": "Nebel, und ausnahmsweise keine Sonne. Heute trinkst du weniger als sonst.",
+  "5": "Zwischen den Bäumen hängt Nebel. Du hörst den Wald, aber du siehst ihn nicht.",
+  "6": "Es dampft aus dem Boden, und nach zehn Schritten sind die Bäume nur noch grau.",
+  "7": "Nebel bis in die Farne. Du schlägst Zeichen in die Stämme, damit du nicht im Kreis gehst.",
+  "8": "Der Nebel ist so dicht, dass du die Lianen erst siehst, wenn sie dir im Gesicht hängen."
+ },
+ "abenteuer.berg_hitze": {
+  "1": "Es ist so heiß, dass der Sand durch die Sohlen brennt.",
+  "2": "Die Schnallen am Rucksack kann man nicht mehr anfassen. Du wickelst Lappen darum.",
+  "3": "Die Luft flimmert. Der Schweiß trocknet, bevor du ihn merkst.",
+  "4": "Du suchst Schatten und findest nur deinen eigenen.",
+  "5": "Das Wasser im Kanister ist heiß wie Tee. Du trinkst es trotzdem.",
+  "6": "Heiß und feucht. Der Schweiß trocknet nicht, er rinnt nur.",
+  "7": "Unter den Bäumen rührt sich kein Lüftchen. Alle hundert Schritte bleibst du stehen.",
+  "8": "Es ist so schwül, dass die Streichhölzer nicht mehr angehen.",
+  "9": "Du legst dich samt den Kleidern in den Bach, bis dir kühler ist.",
+  "10": "Die Hitze ist kaum auszuhalten. Zu Mittag rastest du, und weiter geht es erst, wenn sie nachlässt.",
+  "11": "Du bindest dir ein nasses Taschentuch um den Hals. Zehn Minuten später ist es trocken."
+ },
+ "abenteuer.berg_zelt_beschaedigt": {
+  "1": "An einer Ecke hat der Sand das Zelt durchgescheuert. Du nähst einen Flicken darauf.",
+  "2": "Der Wind hat eine Stange verbogen. Du schienst sie mit einem Löffel.",
+  "3": "Im Zelt ist ein Riss, und der Sand kommt herein.",
+  "4": "Der Verschluss am Zelt ist voller Sand und geht nicht mehr zu. Du steckst den Eingang mit Nadeln zu.",
+  "5": "Das Zelt hat ein Loch abbekommen. Schlafen kann man noch darin."
+ },
+ "abenteuer.berg_zelt_kaputt": {
+  "1": "Der Sturm hat das Zelt zerrissen. Was übrig ist, taugt noch als Sonnendach.",
+  "2": "Das Zelt reißt, und der Sand bläst mitten durch.",
+  "3": "Am Morgen ist das halbe Zelt zugeweht und die andere Hälfte weg.",
+  "4": "Das Zelt ist hin. Ab jetzt schläfst du zwischen den Kanistern.",
+  "5": "Das Zelt ist nicht mehr zu flicken. Die guten Stücke schneidest du heraus und hebst sie auf.",
+  "6": "Der Sturm hat das Zelt geholt, samt den Heringen.",
+  "7": "Eine Stange sticht durch den Stoff, und dann reißt er von einem Ende zum anderen.",
+  "8": "Das war das Zelt. Ab jetzt schläfst du ohne."
+ },
+ "abenteuer.berg_lawine": {
+  "1": "Quer über deinen Weg geht Schnee ab. Ein Stück vor dir bleibt er liegen.",
+  "2": "Es grollt, dann ist alles weiß. Als du wieder etwas siehst, liegt auf dem Weg ein Haufen Schnee.",
+  "3": "Eine Lawine. Du läufst zur Seite, so weit du kommst.",
+  "4": "Über dir bricht Schnee los und rauscht vorbei. Du spürst den Wind davon."
+ },
+ "abenteuer.berg_lawinenhang_voraus": {
+  "1": "Über dem Weg liegt viel frischer Schnee. Er könnte abgehen.",
+  "2": "Der Weg führt unter einem weißen Hang durch. Unten liegen alte Haufen von abgegangenem Schnee.",
+  "3": "Hier klingt der Schnee hohl. Du bleibst stehen.",
+  "4": "Auf einmal redet ihr leiser. Über dem Weg hängt der Schnee in Falten."
+ },
+ "abenteuer.berg_steinschlag_voraus": {
+  "1": "Auf dem Weg liegen frische Steine. Sie sind von dort oben gekommen.",
+  "2": "Auf das nächste Stück vom Weg fallen immer wieder Steine. Du schaust eine Weile zu.",
+  "3": "Vor dir rollt ein Stein über den Weg, groß wie ein Brot. Wo er herkommt, sind noch mehr."
+ },
+ "abenteuer.berg_eisschlag": {
+  "1": "Eis bricht ab und kommt herunter. Die Stücke rutschen über den Weg.",
+  "2": "Es knallt, dann fällt Eis. Du hältst dir den Rucksack über den Kopf.",
+  "3": "Neben dir schlagen Eisbrocken auf und zerspringen.",
+  "4": "Das Eis fällt dorthin, wo du vor einer Minute gestanden hast."
+ },
+ "abenteuer.berg_regen": {
+  "1": "Der Regen fängt von einem Augenblick auf den anderen an und wird gleich stark.",
+  "2": "Du hörst den Regen in den Blättern, bevor du ihn spürst.",
+  "3": "Es schüttet. Aus dem Weg ist ein Bach geworden, und du gehst darin.",
+  "4": "Du schneidest ein großes Blatt ab und hältst es über dich. Für das Gesicht reicht es.",
+  "5": "Es regnet wieder, und trockenes Holz findest du keines mehr.",
+  "6": "Regen, mitten in der Wüste. Du stellst alles hinaus, worin sich Wasser sammelt.",
+  "7": "Zehn Minuten lang regnet es. Du stehst da mit offenem Mund.",
+  "8": "Der Regen schlägt Löcher in den Sand. Eine Stunde später ist davon nichts mehr zu sehen.",
+  "9": "Es regnet. Du ziehst die Plane über das Gepäck und gehst weiter.",
+  "10": "Es regnet und hört nicht auf. In den Schuhen quatscht das Wasser."
+ },
+ "abenteuer.berg_sturm_vorbei": {
+  "1": "Der Sandsturm ist vorbei. Du gräbst die Kanister und den Topf aus.",
+  "2": "Es ist still. Die Dünen sehen anders aus als vorher.",
+  "3": "Der Wind ist weg. Aus dem Schlafsack schüttest du eine ganze Schaufel Sand.",
+  "4": "Die Sonne ist wieder zu sehen. Die Augen sind verklebt, und du reibst sie sauber.",
+  "5": "Der Sturm ist vorbei. Auf dem Weg liegen Äste und Steine.",
+  "6": "Der Wind hat nachgelassen. Du sammelst deine Sachen ein, die überall liegen.",
+  "7": "Es ist wieder ruhig. Du hängst die Decken zum Trocknen auf."
+ },
+ "abenteuer.berg_hilfe_gerufen": {
+  "1": "Der Hilferuf ist draußen. Jetzt heißt es warten.",
+  "2": "Den Standort sagst du zweimal durch, damit ihn niemand falsch aufschreibt.",
+  "3": "Jemand hat dich gehört. Sie kommen, sobald sie können.",
+  "4": "Die Hilfe ist gerufen. Du breitest etwas Buntes aus, das man von Weitem sieht."
+ },
+ "abenteuer.berg_weg_gefunden": {
+  "1": "Du findest deine eigenen Spuren wieder. Jetzt weißt du, wo du bist.",
+  "2": "Da sind die alten Steinhaufen wieder, die den Weg zeigen. Du bist zurück auf der Piste.",
+  "3": "Von der höchsten Düne aus siehst du die Piste wieder.",
+  "4": "Du wartest auf die Sterne und rechnest die Richtung noch einmal aus. Jetzt stimmt sie."
+ },
+ "abenteuer.berg_tot": {
+  "1": "{wer} ist verdurstet.",
+  "2": "{wer} wacht nicht mehr auf. Es hat zu lange kein Wasser gegeben.",
+  "3": "{wer} ist tot. Zu trinken war am Ende nichts mehr da.",
+  "4": "Du stehst nicht mehr auf. Du bist verdurstet.",
+  "5": "Du legst dich hin und wachst nicht mehr auf. Es war kein Wasser mehr da."
+ },
+ "abenteuer.berg_teilt_sich": {
+  "1": "Hier geht es auseinander. Du gehst weiter, und {wen} geht zurück.",
+  "2": "Du teilst mit {wen} Essen und Wasser. Dann geht jeder seinen Weg.",
+  "3": "Du gibst {wen} die Hand. {Er_wen} kehrt um, und du gehst weiter.",
+  "4": "{wer} geht weiter, und du gehst zurück.",
+  "5": "{wer} gibt dir die Hälfte vom Wasser. {Er} geht weiter, und für dich geht es heim.",
+  "6": "Du schaust {wer} nach, bis nichts mehr zu erkennen ist. Dann kehrst du um.",
+  "7": "{wer} geht weiter, und {wen} geht zurück.",
+  "8": "Hier teilt sich die Gruppe. {wer} geht ohne {wen} weiter.",
+  "9": "{wer} und {wen} teilen das Essen. {wer} geht weiter, {wen} geht heim."
+ },
+ "abenteuer.berg_wird_begleitet": {
+  "1": "Du gehst mit {wen} zurück. Allein kann man {ihn_wen} nicht gehen lassen.",
+  "2": "Du nimmst auch die Last von {wen} und gehst mit {ihm_wen} mit.",
+  "3": "Du bleibst bei {wen}, bis {er_wen} in Sicherheit ist.",
+  "4": "{wer} geht mit dir. Allein zurück musst du nicht.",
+  "5": "{wer} nimmt deine Last und geht neben dir her.",
+  "6": "„Ich komme mit dir“, sagt {wer}, und damit ist es entschieden.",
+  "7": "{wer} geht mit {wen} zurück.",
+  "8": "{wen} geht nicht allein. {wer} kommt mit.",
+  "9": "{wer} hakt {wen} unter, und die zwei machen sich auf den Rückweg."
+ },
+ "abenteuer.berg_braucht_hilfe": {
+  "1": "Du kannst nicht mehr weiter. Jemand muss dir helfen.",
+  "2": "Du willst aufstehen, und die Beine knicken weg. Allein kommst du hier nicht fort.",
+  "3": "Du setzt dich hin und weißt, dass du es allein nicht mehr schaffst.",
+  "4": "{wer} kann nicht mehr weiter und braucht Hilfe.",
+  "5": "{wer} kommt nicht mehr hoch. {Ihn} muss jemand hinausbringen.",
+  "6": "Ohne Hilfe kommt {wer} hier nicht weg."
+ },
+ "abenteuer.berg_gerettet": {
+  "1": "{wen} ist in Sicherheit.",
+  "2": "Sie haben {wen} geholt. {Er_wen} wird jetzt versorgt.",
+  "3": "{wen} wird weggebracht und hebt noch die Hand.",
+  "4": "Sie sind gekommen, um dich zu holen. Du bekommst etwas zu trinken und eine Decke.",
+  "5": "Du bist in Sicherheit. Du schläfst ein, bevor sie dich abgelegt haben.",
+  "6": "Fremde heben dich auf. Du musst jetzt nichts mehr tun."
+ }
+}

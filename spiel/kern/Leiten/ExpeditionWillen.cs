@@ -56,7 +56,7 @@ public sealed partial class Expedition
         var p = Jetzt(x); p.Energie = 80;
         for (int i = von; i < bis; i++)
         {
-            var b = Berg.Etappe(i, Heute, i == Letztes && Plan.Flaschen); bool seile = i < Math.Min(Fest, NaechstesLager - 1);
+            var b = Berg.Etappe(i, Heute, i == Letztes && MitFlasche(x)); bool seile = i < Math.Min(Fest, NaechstesLager - 1);
             if (E.Gefahr(p, Sicht(b, p, 2, seile) with { Wetter = Bergwetter.Gut, KaltDanach = los is { } uhr ? KaltNach(x, i, uhr, b.Auf(Tempo(x)), 0, false) : default }) > E.Grenze(p, Umstand(x, i, UeberHalb(i)))) return false;
         }
         return true;
@@ -95,7 +95,7 @@ public sealed partial class Expedition
     /// <summary>Will er selbst noch einmal, mit dem, was er jetzt von sich und vom Berg weiß?</summary>
     private bool WillNoch(Expeditionsteilnehmer x)
     {
-        var p = Jetzt(x); var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); if (Umplanen is not { } u) return L.FitFuerGipfel(p, x.M.Koerper.Obergrenze);
+        var p = Jetzt(x); var b = Berg.Etappe(Letztes, Heute, MitFlasche(x)); if (Umplanen is not { } u) return L.FitFuerGipfel(p, x.M.Koerper.Obergrenze);
         // Wie lange es noch reicht, prüft der Leiter für alle. Was man unten auskurieren kann, entscheidet sich bis zum nächsten Mal
         return u.NochEinmal(p, x.M.Koerper.Obergrenze, x.M.Ziel, TageUebrig, GipfelWeg.Length + 3, 0, Math.Max(0, Als(x, b).ZuSchwer), Frei == false) is Versuchsende.Keines or Versuchsende.ZeitUm;
     }
@@ -123,7 +123,7 @@ public sealed partial class Expedition
     /// <summary>Er fragt, ob er noch hinauf darf. Der Leiter urteilt wie bei jeder Meldung zum Gipfelteam, verglichen mit ihm selbst, denn es nimmt niemandem den Platz weg (P236). Gefragt wird einmal.</summary>
     public (bool Ja, Absagegrund Grund) FragtNachGipfel(int wer)
     {
-        if (!DarfFragen(wer)) return (false, Absagegrund.Keiner); var x = Von(wer); x.Gefragt = true; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); var a = Als(x, b); double w = Gipfelwahl.Wert(a, b.Eis);
+        if (!DarfFragen(wer)) return (false, Absagegrund.Keiner); var x = Von(wer); x.Gefragt = true; var b = Berg.Etappe(Letztes, Heute, MitFlasche(x)); var a = Als(x, b); double w = Gipfelwahl.Wert(a, b.Eis);
         var (chance, grund) = P.Gipfel.SagtJa(a, w, w, Jetzt(Chef).Vertrauen(Jetzt(x))); bool ja = chance > 0 && _w.Random() < chance; x.Erlaubt = ja; Melde(ja ? "berg.melden_ja" : "berg.melden_nein", 8, x.Wo, new[] { Leiter }).Mit(("grund", ja || grund == Absagegrund.Keiner ? null : grund), ("wofuer", "gipfel"), ("um_wen", x.Nummer)); return (ja, ja ? Absagegrund.Keiner : grund);
     }
 

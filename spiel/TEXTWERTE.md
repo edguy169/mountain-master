@@ -490,7 +490,7 @@ Hier stehen die Werte, die dieses Ereignis zusätzlich hat oder genauer meint al
 | `umkehrzeit` | Die ausgemachte Uhrzeit ist erreicht (P177) | 67 | – | {wer}, {uhr} | `stunden` |
 | `umkehrzeit_gebrochen` | Er geht trotzdem weiter | 1 | – | {wer}, {uhr} | `minuten` (10), `stunden` (1) |
 | `zu_langsam` | Sie sind viel langsamer als geplant, der Vorrat reicht so nicht mehr (EICHEN-L) | – | – | {wer} | `tage`, `tage_weg` |
-| `wetter_angesagt` | Der Wetterbericht meldet schlechtes Wetter, bevor sie wieder unten wären (EICHEN-L) | 8 | – | {wer}, `tage` (1 bis 7), `tage_weg` (4 bis 14) |  |
+| `wetter_angesagt` | Der Wetterbericht meldet schlechtes Wetter, bevor sie wieder unten wären (EICHEN-L) | 8 | – | {wer}, `tage` (1 bis 7), `tage_weg` (4 bis 14), `bericht` (ja, nein), `radio` (ja, nein) |  |
 | `umgestellt_auf_haken` | Es geht nicht mehr frei, er zieht sich hoch (P126) | – | – | {wer} | `grund`, `versuch`, `wert` |
 | `teilt_sich` | Die Gruppe teilt sich, wer geht hinauf, wen geht hinunter | 155 | – | {wer}, {wen} |  |
 | `allein_weiter` | Er geht allein weiter | 71 | – | {wer} |  |
