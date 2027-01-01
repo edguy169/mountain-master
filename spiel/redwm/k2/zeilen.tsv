@@ -202,28 +202,28 @@ K	rechnet	spieler	nachweis	notiz
 532	ja	ja	5/15/30, höchstens einmal in 12 Monaten (Sorge, SchonDurch)	einzeln in Runde 2
 533	ja	ja	Wahrheit, halb so wild (nicht bei Weltberühmt oder Vertrauen unter 50), nichts	einzeln in Runde 2
 534	ja	ja	fliegt_auf schwer verletzt, Toter, News; dann Wortbruch	einzeln in Runde 2
-535	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-536	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-537	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-538	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-539	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-540	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+535	ja	ja	partner.json vertrauen: bekannte Stufe, je 3 Touren eine mehr, zurück bei Lüge, Verletzung, Tod	einzeln in Runde 2
+536	ja	ja	hoechstens 3, je passende Eigenschaft bis 4, ängstlich 2	einzeln in Runde 2
+537	ja	ja	Frage vor dem Paar mit Wahrheit, herunterspielen, ausweichen; Treffen zählen von vorn (Privatleben.cs:190)	einzeln in Runde 2
+538	ja	ja	bekannt_als 3 in 2 Jahren oder ab Schwere 7	einzeln in Runde 2
+539	ja	ja	partner.json geld Stufen, plus, minus, Sympathie 80, Kinder, Traum	einzeln in Runde 2
+540	ja	ja	5/15/30, heimlich 1,2,4, fällt am Monatsende auf; Haus nie heimlich; Hauskredit siehe B12	einzeln in Runde 2
 541	halb	fehlt: kein Kredit aufs Haus wählbar	Geldstufe.KreditAufsHaus wird nirgends erzeugt (Planung/PlanungSaison.cs:77)	Fund N-HAUS
 542	ja	Frage zusammenziehen, Knopf Familie	Beziehungen/Privatleben.cs:296, FamilieSeite.cs:37	behoben (F16)
-543	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-544	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-545	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+543	ja	ja	heirat sagt_ja, Sympathie 75, will selbst 2/3/5/6, Faktoren	einzeln in Runde 2
+544	ja	ja	latte_frau und latte_mann	einzeln in Runde 2
+545	ja	ja	hinhalten 5/10/15, geduldig halb, ungeduldig doppelt; eigener Kopf fragt nie	einzeln in Runde 2
 546	fehlt	fehlt: am Berg kein Knopf für die Frage	Seiten/Karriere/FamilieSeite.cs:37 ist der einzige Weg	Fund N-ANTRAG
-547	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
-548	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+547	ja	ja	Haken mit Knopf, 75, Wille WillKind je Jahr, Ansprechen nach 2 Jahren (Privatleben.cs:394,435)	einzeln in Runde 2
+548	ja	ja	Knöpfe Vater bleibt zuhause und Mutter bleibt zuhause (Privatleben.cs:440-441)	einzeln in Runde 2
 549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
-552	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-553	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-554	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-555	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-556	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+552	ja	ja	trennung Punkt 45, frueher und spaeter je 5, treu 10, ehe_tiefer, Kinder 5	einzeln in Runde 2
+553	ja	ja	0,05 je Punkt bis 0,9, ohne Anlass ab 10 je Punkt 0,01	einzeln in Runde 2
+554	ja	ja	erst Aussprache, gewarnt bis 10 darüber; Knopf trennen (FamilieSeite.cs:39)	einzeln in Runde 2
+555	ja	ja	partner.json umziehen Punkte und Lagen; Antworten bei Nein	einzeln in Runde 2
+556	halb	halb	GeldHaushalt.cs:277 verkauft die eigene Wohnung bei jeder Trennung, behalten und auszahlen gibt es nicht und es wird nicht gefragt	Fund B24
 557	halb	Kind wählbar, aber wenn es nicht will oder unter 7 ist passiert still nichts; Zwingen unmöglich	Seiten/Karriere/WocheSeite.cs:59; Leute/LeuteKinder.cs:84-92; Beziehungen/Privatleben.cs:457-461; Versuch redwm/k2/K2Probe_Kind.cs.txt	Fund N-KIND
 558	halb	Das Kind entscheidet selbst; Zwang kann beim Spieler nie vorkommen	Leute/LeuteKinder.cs:98-106; KindMitnehmen nie mit gezwungen gerufen (Privatleben.cs:461)	Fund N-KIND
 559	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
