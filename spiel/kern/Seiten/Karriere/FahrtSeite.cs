@@ -18,7 +18,7 @@ public sealed class FahrtSeite : Blattseite
 
     protected override IEnumerable<Block> Bloecke()
     {
-        int ich = K.Spieler; if (Die is not { } f) { yield return new Block("weg", T("karriere_fahrt.vorbei"), "breit", true, Array.Empty<Blattzeile>()); yield break; }
+        int ich = K.Spieler; if (Die is not { } f) { yield return new Block("dahin", T("karriere_fahrt.vorbei"), "breit", true, Array.Empty<Blattzeile>()); yield break; }
         bool leite = f.Leiter == ich, offen = f.Stand == Fahrtstand.Geplant; string nurLeiter = !offen ? T("karriere_fahrt.schon_los") : leite ? "" : T("karriere_fahrt.nur_leiter", ("name", NameVon(f.Leiter))); var linie = Linie(f);
         var z = new List<Blattzeile>
         {

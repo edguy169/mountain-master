@@ -8,7 +8,7 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// Thema 8, Seiten (WM7.1, WM7.2). Es sagt den anderen Themen, ob jemand vor dem Bildschirm sitzt, der gefragt werden will und seine Touren selbst klettert. In Prüfungen und Messungen ist das meistens nicht so,
 /// deshalb schaltet es die Oberfläche ein, bevor die Karriere beginnt (<see cref="Spielkern.SelbstSpielen"/>). Danach steht es im Spielstand.
 /// </summary>
-public sealed partial class Seitenthema : SeitenPlatzhalter
+public partial class Seitenthema : SeitenPlatzhalter
 {
     private bool? _spielt;
     /// <summary>Führungen spielt man selbst oder überspringt sie, einmal für alle eingestellt (P90).</summary>

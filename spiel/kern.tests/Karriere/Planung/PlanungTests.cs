@@ -13,7 +13,7 @@ public static class PlanungTests
 {
     private const string Eiger = Geldprobe.Eiger, Everest = Geldprobe.Everest, ElCapitan = "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN", Zugspitze = "ZUGSPITZE", Matterhorn = "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN";
     private static DateOnly T(int j, int m, int t) => new(j, m, t);
-    private sealed class Fragt : SeitenPlatzhalter { public override int Version => 1; public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
+    private sealed class Fragt : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
     private static Themenwahl MitFragen => Themenwahl.Echt.Statt("seiten", () => new Fragt());
     private static int Dazu(Karrierewelt k, string beruf, int geld, string[]? wesen = null, int koennen = 6, string land = "GERMAN", string ort = "München", int alter = 30)
     {

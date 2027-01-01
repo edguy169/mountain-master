@@ -56,4 +56,11 @@ Nur was die Seiten brauchen, die Liste steht in `BRUECKE.md` unter den Absprache
 - Wochenplan ändern, Post, Arbeit und Geld, Wohnung, Familie: Teil D.
 - Am Berg gehen Fragen erst im Lager auf, nicht mitten in der Wand. Das ist Absicht.
 
-PRUEFSTAND
+## Geprüft
+
+- Jede Seite im Browser über die echten Knöpfe bedient, in 1280x720 und 1920x1080, auf Deutsch und Englisch. Nichts abgeschnitten, keine Fehler. Ganze Wege: eine Tour, eine Expedition, eine Führung, eine Fahrt für eine Firma.
+- Ein Gesamtlauf aller Prüfungen. Er brach einmal wegen Speichermangel ab, der Rest lief danach weiter, es wurde nichts ausgelassen. Was rot war, ist einzeln nachgeprüft.
+- Rot bleiben drei Prüfungen, die nicht aus dieser Arbeit kommen:
+  - `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei`, zwei fehlende Sätze, liegt beim Textchat.
+  - `SeitenTests.Tausende_zufaellige_Klicks`, Team würfeln dauert zu lange, von S4e gemeldet.
+  - `MengenTests.Speicher_Spielstand_und_Zeit`, auf diesem Rechner 6 statt 5 Sekunden, auf dem Stand vor dieser Arbeit genauso.

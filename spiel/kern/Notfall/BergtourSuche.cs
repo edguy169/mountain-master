@@ -13,7 +13,9 @@ public sealed partial class Bergtour
     /// </summary>
     public DateTime Verabredet(Berggruppe g)
     {
-        double h = g.NurHinunter ? g.PlanAb!.Stunden : g.NurHin ? g.PlanAuf!.Stunden : g.PlanAuf!.Stunden + g.PlanAb!.Stunden + RueckwegStunden(g.Ab); var los = g.LosUm ?? g.Beginn; double tage = h * (1 + Leiten.Krise.Reserve(Planer(g).Jetzt(los))) / Rettung!.Regeln.StundenAmTag; return los.Date.AddDays(Math.Ceiling(tage)).AddHours(-4);
+        double h = g.NurHinunter ? g.PlanAb!.Stunden : g.NurHin ? g.PlanAuf!.Stunden : g.PlanAuf!.Stunden + g.PlanAb!.Stunden + RueckwegStunden(g.Ab); var los = g.LosUm ?? g.Beginn; double tage = h / Rettung!.Regeln.StundenAmTag;
+        // Nächte, die sie unterwegs zum Anpassen einplanen, gehören dazu. Sonst werden sie gesucht, während sie nach Plan in der Hütte liegen (EICHEN-N Punkt 10, Kilimandscharo)
+        if (!g.NurHinunter && g.Nachtplan.Count > 0) tage = Math.Max(tage, g.Nachtplan.Sum(n => n.Value) + 1 + (g.NurHin ? 0 : g.PlanAb!.Stunden / Rettung.Regeln.StundenAmTag)); tage *= 1 + Leiten.Krise.Reserve(Planer(g).Jetzt(los)); return los.Date.AddDays(Math.Ceiling(tage)).AddHours(-4);
     }
 
     /// <summary>Wer aus derselben Tour schon unten oder im Lager ist und suchen kann.</summary>
@@ -30,13 +32,9 @@ public sealed partial class Bergtour
     /// <summary>Stehen sie noch dort, wo sie losgehen wollen, und warten nur?</summary>
     private static bool NochNichtLos(Berggruppe g) => g.Stelle == 0 && g.Not is null && (g.NurHinunter || !g.Abwaerts) && g.Seile.All(s => s.Lauf.Fortschritt <= 0 && s.Fehlversuche == 0);
     /// <summary>
-    /// Sie sind gefunden: Kommen sie allein weiter, oder muss sie jemand holen? ANNAHME: Geholt wird, wer nicht mehr gehen kann, sofort hinuntermuss, fast keine Kraft mehr hat oder seit zwölf Stunden nicht weitergekommen ist.
+    /// Sie sind gefunden: Kommen sie allein weiter, oder muss sie jemand holen? ANNAHME: Geholt wird nur, wer nicht mehr selbst gehen kann (EICHEN-N Punkt 10). Wem nur die Höhe zusetzt oder wer müde ist, steigt selbst ab, und wer rastet oder sich an die Höhe gewöhnt, braucht niemanden.
     /// </summary>
-    private bool MussGeholtWerden(Berggruppe g)
-    {
-        if (g.Lebende.Any(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst || l.Koerper.WillSofortHinunter || l.Koerper.Energie <= Rettung!.Regeln.HelferEnergieAb)) return true;
-        for (int i = Verlauf.Stuecke.Count - 1; i >= 0; i--) { var s = Verlauf.Stuecke[i]; if (s.Geschafft && s.Leute.Any(nr => g.Leute.Any(l => l.Nummer == nr))) return (g.Jetzt - s.Tag.ToDateTime(TimeOnly.MinValue).AddHours(s.Uhr + s.Stunden)).TotalHours >= 12; } return (g.Jetzt - (g.LosUm ?? g.Beginn)).TotalHours >= 12;
-    }
+    private static bool MussGeholtWerden(Berggruppe g) => g.Lebende.Any(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst);
 
     /// <summary>Jemand sieht oder hört sie. Was er dabei erfährt, ist das Letzte, was die anderen wissen: wo sie sind und wie schlimm es um sie steht (RED5, Fund 61). Was danach geschieht, weiß draußen keiner.</summary>
     private static void Gesehen(Berggruppe g)

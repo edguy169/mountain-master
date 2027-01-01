@@ -11,7 +11,7 @@ public sealed record Lebensereignis(DateOnly Tag, Momentart Art, int Wer = 0, in
 
 // Der Lebenslauf für die Seite Climbers (WM-SEITEN Teil C). Das Tagebuch hält nur die letzten 80 Zeilen, hier steht, was fürs ganze Leben zählt.
 // Vom Spieler alles, von anderen was öffentlich ist, und Privates nur, wenn er es damals als Freund mitbekam
-public sealed partial class Seitenthema
+public partial class Seitenthema
 {
     private sealed class Lebenslauf
     {

@@ -74,6 +74,8 @@ public sealed class Zustand
     public int Anweg { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
+    /// <summary>Wer hier als zahlender Gast einer Firma mitgeht.</summary>
+    public List<int> Gaeste { get; set; } = new();
     /// <summary>Die gewählte Zahl je Stil, was bei „frei“ stand, bevor man ohne Seil einstellte, und der Stil, den es an einem Berg ohne Hochträger nicht gab. So geht beim Blättern nichts verloren.</summary>
     public Dictionary<Expeditionsart, int> HochtraegerJe { get; set; } = new(); public bool FreiVorher { get; set; } public Expeditionsart? Stilwunsch { get; set; }
     public Dictionary<string, Bergwahlstand> JeBerg { get; set; } = new();
