@@ -17,18 +17,19 @@ public static class Fix13BKleineTests
     [Pruefung]
     public static void Seile_pruefen_und_Warten()
     {
-        using var k = EverestKarte.Kern() ?? throw new PruefungFaelltAus("die Karte vom Everest ist hier nicht da"); int auftraege = 0, fraglich = 0, gefunden = 0, uebersehen = 0, schlecht = 0, nurWolken = 0; for (int nr = 0; nr < 12; nr++)
+        using var k = EverestKarte.Kern() ?? throw new PruefungFaelltAus("die Karte vom Everest ist hier nicht da"); int auftraege = 0, fraglich = 0, gefunden = 0, uebersehen = 0, schlecht = 0, nurWolken = 0, gesehen = 0; for (int nr = 0; nr < 12; nr++)
         {
             var (e, v, _) = EverestKarte.Beginne(k, nr, 12, 20, 7); int ab = 0; while (e.Stand == Expeditionsstand.Laeuft)
             {
                 foreach (var a in e.Vorschlag().Where(a => a.Was == Tagwerk.SeilePruefen).GroupBy(a => a.Nach)) { auftraege++; if (e.Lager[a.Key].SeileFraglich) fraglich++; }
                 if (e.Berg.Wetter(e.Heute) == Phase.Schlecht) { schlecht++; if (Enumerable.Range(1, e.Letztes).Any(i => e.Berg.Hindert(i, e.Heute) == Wetterhindernis.Nichts)) nurWolken++; }
-                k.RechneTag(); var neu = e.Ereignisse.Skip(ab).Select(x => x.Kennung).ToArray(); ab = e.Ereignisse.Count; int aus = neu.Count(x => x == "berg.fixseil_ausgebessert"), da = neu.Count(x => x is "berg.altes_fixseil" or "berg.fixseile_weg"); Ist.Wahr(aus <= da, "ausgebessert nur, was kaputt war"); gefunden += aus;
+                bool schoen = e.Berg.Wetter(e.Heute) == Phase.Gut; var heil = Enumerable.Range(1, e.Letztes).Where(i => e.Lager[i].Steht && !e.Lager[i].SeileFraglich).ToArray();
+                k.RechneTag(); if (schoen) gesehen += heil.Count(i => e.Lager[i].SeileFraglich && !e.Ereignisse.Skip(ab).Any(x => x.Kennung.Contains("lawine", StringComparison.Ordinal))); var neu = e.Ereignisse.Skip(ab).Select(x => x.Kennung).ToArray(); ab = e.Ereignisse.Count; int aus = neu.Count(x => x == "berg.fixseil_ausgebessert"), da = neu.Count(x => x is "berg.altes_fixseil" or "berg.fixseile_weg"); Ist.Wahr(aus <= da, "ausgebessert nur, was kaputt war"); gefunden += aus;
                 for (int i = 1; i < e.NaechstesLager && i <= e.Letztes; i++) if (e.Lager[i].SeileSeit == 0 && v.Karte.Seile(i, e.Heute).Beschaedigt) uebersehen++;
             }
         }
-        Console.WriteLine($"       {auftraege} mal geprüft, {fraglich} davon nach Sturm, Schnee oder gesehenem Schaden, {gefunden} mal ausgebessert, {uebersehen} mal blieb danach ein Schaden; {schlecht} schlechte Tage, an {nurWolken} davon ist es wenigstens in einem Lager nur bewölkt");
-        Ist.Wahr(fraglich > 0, "nach einem Sturm wird geprüft"); Ist.Wahr(auftraege > gefunden, "nicht jede Prüfung findet etwas"); Ist.Wahr(nurWolken > 0, "Wolken allein halten keinen auf");
+        Console.WriteLine($"       {auftraege} mal geprüft, {fraglich} davon nach Sturm, Schnee oder gesehenem Schaden, {gefunden} mal ausgebessert, {uebersehen} mal blieb danach ein Schaden; an schönen Tagen sah {gesehen} mal einer im Vorbeigehen einen Schaden; {schlecht} schlechte Tage, an {nurWolken} davon ist es wenigstens in einem Lager nur bewölkt");
+        Ist.Wahr(fraglich > 0, "nach einem Sturm wird geprüft"); Ist.Wahr(gesehen > 0, "wer vorbeigeht, sieht einen offenen Schaden"); Ist.Wahr(auftraege > gefunden, "nicht jede Prüfung findet etwas"); Ist.Wahr(nurWolken > 0, "Wolken allein halten keinen auf");
     }
 
     /// <summary>28: Kein Lager steht auf dem Gipfel, am Nanga Parbat auf keiner Route.</summary>
