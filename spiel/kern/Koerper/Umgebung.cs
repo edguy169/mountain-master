@@ -67,3 +67,5 @@ public readonly record struct Tageslage(DateOnly Tag, double Schlafhoehe, Aufent
 /// <param name="Kalt">0 bis 3, wie beim Entscheiden.</param>
 /// <param name="Erfroren">Wie schwer die Erfrierungen dann sind, 0 bis 3, wie bei Verletzungen.</param>
 public readonly record struct Kaeltefolge(int Kalt, int Erfroren);
+/// <summary>Ein Stück Zeit an einem Ort, für die Frage, wie kalt einem bis dahin wird.</summary>
+public readonly record struct Kaltstueck(double Stunden, Kaelteort Ort, Func<double, Umgebung> Luft, double Merkt, Rastplatz? Platz);

@@ -97,7 +97,7 @@ public sealed partial class Spielkern
             if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = tageEssen; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
-        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); g.PacktNochZelt = liste.Schlafzelt(n, tag.Year).Kg / n; return g;
     }
     /// <summary>Ohne den Schalter Frei gehören Trittleitern dazu, sobald am Weg Kletterfels liegt.</summary>
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
@@ -116,6 +116,14 @@ public sealed partial class Spielkern
     }
     /// <summary>So viele Nächte rechnet diese Gruppe auf diesem Weg, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
     internal int NaechteFuerSpieler(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Naechteplan(g));
+    /// <summary>Gehört für die Nächte auf dieser Route ein Zelt dazu? Dieselbe Frage wie bei allen anderen Gruppen (EICHEN-O Punkt 4).</summary>
+    internal bool ZeltNoetig(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Zeltplan(g));
+    /// <summary>Wird jemandem mit dem, was sie gepackt haben, in den Nächten auf der Route zu kalt?</summary>
+    internal bool SchlafzeugFehlt(IReadOnlyList<Rucksack> packs, Weg auf, Weg ab, DateOnly tag, bool frei, bool zelt) => Probe(packs.Select(p => Kartei[p.Wer]).ToArray(), auf, ab, tag, frei, (t, g) =>
+    {
+        for (int i = 0; i < packs.Count; i++) { foreach (string teil in new[] { Kern.Packliste.Schlafsack, Kern.Packliste.Biwaksack, Kern.Packliste.Schlafplatz, Teil.Seil }) g.Leute[i].Geher.Ausstattung[teil] = packs[i].Ausstattung[teil]; g.Leute[i].Geher.LastKg = packs[i].Kg; }
+        t.Zeltplan(g); g.ZeltDabei = zelt; return t.Nachtkaelte(g).Any(k => k.Kalt + k.Erfroren > 0);
+    });
     /// <summary>Eine Gruppe nur zum Rechnen. Danach ist alles wieder wie vorher.</summary>
     private T Probe<T>(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei, Func<Bergtour, Berggruppe, T> was)
     {
