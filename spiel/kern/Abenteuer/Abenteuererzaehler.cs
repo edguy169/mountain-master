@@ -14,7 +14,7 @@ public sealed record Abenteuersatz(string Kennung, string Schluessel, DateOnly T
 /// </summary>
 public sealed class Abenteuererzaehler
 {
-    private readonly Spielkern _k; private readonly Abenteuer _t; private readonly int _spieler; private readonly Dictionary<string, int> _dran = new(StringComparer.Ordinal); private int _zahl; private static readonly Regex Luecke = new(@"\{(\w+)\}", RegexOptions.Compiled);
+    private readonly Spielkern _k; private readonly Abenteuer _t; private readonly int _spieler; private readonly Dictionary<string, int> _dran = new(StringComparer.Ordinal); private int _zahl; private static readonly Regex Kilometer = new(@"\{km\} ?(km|Kilometer|kilomet\w+)\b", RegexOptions.Compiled), Luecke = new(@"\{(\w+)\}", RegexOptions.Compiled);
     public Abenteuererzaehler(Spielkern kern, Abenteuer abenteuer, int spieler = 0) { _k = kern; _t = abenteuer; _spieler = spieler; }
 
     /// <summary>Alle Fassungen, die auf einem Abenteuer stimmen: die eigenen aus abenteuer.en.json und die vom Berg ohne Bergwörter. Eigene für ein Ereignis vom Berg stehen unter abenteuer.berg_ und dem Rest der Kennung.</summary>
@@ -38,6 +38,7 @@ public sealed class Abenteuererzaehler
     public static string Lies(Spielkern k, Abenteuerkarte karte, Abenteuersatz s)
     {
         string roh = k.Texte.Hole(s.Schluessel); bool englisch = k.Texte.Sprache == Texte.Grundsprache || roh == (s.Schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? k.Texte.Berg : k.Texte.Abenteuer).Englisch(s.Schluessel);
+        if (k.Einstellungen.Einheiten == Einstellungen.EinheitenFuss && s.Werte.TryGetValue("km", out var strecke) && double.TryParse(strecke, System.Globalization.CultureInfo.InvariantCulture, out double km)) roh = Kilometer.Replace(roh, _ => k.Formate.Strecke(km)).Replace("{km}", k.Formate.Zahl(k.Formate.Km(km)));        // Meilen, wenn man sie eingestellt hat (FIX-13, Fund 64)
         return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => k.Kartei.Finde(int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture))?.Vorname ?? "?", var x => s.Werte[x] });
     }
 
@@ -48,12 +49,18 @@ public sealed class Abenteuererzaehler
         for (int i = 0; i < art.Leute.Count; i++) { if (art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i]; werte[art.Leute[i]] = e.Beteiligte[i].ToString(System.Globalization.CultureInfo.InvariantCulture); }
         for (int i = 0; i < art.Werte.Count; i++) { if (art.Werte[i] == "begegnung") { begegnung = (string)e.Werte[i]; continue; } int z = Convert.ToInt32(e.Werte[i], System.Globalization.CultureInfo.InvariantCulture); if (art.Werte[i] == "ort") { if (z >= 0) werte["ort"] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); } else if (art.Werte[i] == "ursache") ursache = Szenen.Erzaehler.Wort((Todesursache)z); else werte[art.Werte[i]] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); }
         int wieviele = _t.Gruppen[e.Gruppe].Lebende.Count(); var boden = _t.Boden(_t.Karte.AbschnittBei(e.Km)); var w = _t.Wetter.Am(e.Tag, _t.Karte.Hoehe(e.Km), boden.Boden == Untergrund.Dschungel); var s = w.Schritte[1]; var wetter = new List<string>(); if (s.RegenMm + s.SchneeCm <= 0 && !s.Nebel) wetter.Add(w.Phase == Phase.Gut ? "klar" : "trueb"); if (w.Sturm) wetter.Add("sturm"); else if (s.Wind == Windstufe.Kraeftig) wetter.Add("wind"); if (s.RegenMm > 0) wetter.Add("regen"); if (s.SchneeCm > 0) wetter.Add("schneefall"); if (s.Nebel) wetter.Add("nebel"); if (s.Grad < 0) wetter.Add("frost");
-        var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung };
+        var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung, Zahl = wieviele, Mit = Dabei(e, boden) };
         Bergfassung? best = null; (int, int, uint) wert = default; foreach (var f in Passende(_k, e.Kennung, lage))
         {
             if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau - f.Worte.Count(w => w.Was == "leute"), Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
         }
         if (best is null) return null; _dran[best.Schluessel] = ++_zahl; return new(e.Kennung, best.Schluessel, e.Tag, e.Uhr, werte, best.Gesprochen);
+    }
+    /// <summary>Was sie dabeihaben und was gerade war, für die Bedingung „mit“ (FIX-13, Fund 102). Morgens sind sie immer eben erst aufgestanden.</summary>
+    private List<string> Dabei(Abenteuerereignis e, Bodenart boden)
+    {
+        var l = new List<string>(5); var g = _t.Gruppen[e.Gruppe]; if (_t.Schlitten && boden.Eis) l.Add("schlitten"); if (g.Zelte.Count > 0) l.Add("zelt"); if (boden.Eis) l.Add("handschuhe"); if (_t.MitSeil) l.Add("seil"); if (e.Uhr is >= 4 and < 10) l.Add("geschlafen");
+        if (g.Raeuber is { } tag && e.Tag.DayNumber - tag == 1) l.Add("raeuber_gestern"); return l;
     }
     /// <summary>Unter gleich guten Sätzen entscheidet der Tag, damit nicht jedes Abenteuer mit demselben anfängt.</summary>
     private static uint Streu(string s, int tag) { uint h = 2166136261 ^ (uint)tag; foreach (char c in s) h = unchecked((h ^ c) * 16777619); return h; }

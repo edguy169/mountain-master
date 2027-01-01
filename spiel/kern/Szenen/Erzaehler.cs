@@ -41,7 +41,22 @@ public sealed class Bergnamen
     /// <summary>Wie in der Karte, ohne das, was in Klammern steht.</summary>
     public static string Kurz(string name) { string s = Klammer.Replace(name, "").Split(" / ")[0].Trim(); return s.Length == 0 ? name : s; }
     /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
-    public string Ort(string karte, string name, bool englisch) => !englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Seiten.Spiel.Titel.Englisch(Punkt.Replace(Kurz(name), "Point $1$2"), true);
+    public string Ort(string karte, string name, bool englisch) => Masse(!englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name)));
+    /// <summary>Steht in einem Namen eine Höhe, kommt sie in der eingestellten Einheit (FIX-13, Fund 119).</summary>
+    internal Func<double, string>? Hoehe { get; set; } internal bool Fuss { get; set; }
+    private static readonly Regex Meter = new(@"\b(\d{1,2}[.,]?\d{3}) ?m\b", RegexOptions.Compiled), Fuesse = new(@"\b(\d{1,2}[.,]?\d{3}) ?(Fuß|Fuss|ft|feet)\b", RegexOptions.Compiled);
+    private string Masse(string name)
+    {
+        if (Hoehe is null) return name; static double Zahl(Match m) => double.Parse(m.Groups[1].Value.Replace(".", "").Replace(",", ""), CultureInfo.InvariantCulture);
+        return Fuss ? Meter.Replace(name, m => Hoehe(Zahl(m))) : Fuesse.Replace(name, m => Hoehe(Math.Round(Zahl(m) * .3048 / 10) * 10));
+    }
+    private static readonly Regex Lagername = new(@"^(Vorgeschobenes Basislager|Basislager|Sturmlager|Hochlager|Zwischenlager|Lager|Biwakplatz|Biwak)\b(?: (\d{1,2}|[IVX]+)\b(?![.,]?\d))?(?:.*?\b(1[89]\d\d|20\d\d)\b)?", RegexOptions.Compiled), NochDeutsch = new(@"[äöüß]|\b(der|die|das|des|dem|den|vom|am|im|auf|unter|über|an|bei|und|mit|von|zum|zur|Lager|Basislager|Biwak|Kopf|Seite|Gletscher|\w*gletscher|\w*moräne)\b", RegexOptions.Compiled);
+    /// <summary>Ganz oder gar nicht: Ein Lager, dessen Name sich nicht ganz übersetzen lässt, heißt nur Camp, Base Camp oder Bivouac, mit Nummer und Jahr. Die richtigen Namen kommen mit den Karten.</summary>
+    private static string Ganz(string kurz)
+    {
+        string wird = Seiten.Spiel.Titel.Englisch(Punkt.Replace(kurz, "Point $1$2"), true); if (Lagername.Match(kurz) is not { Success: true } m || !NochDeutsch.IsMatch(wird)) return wird;
+        string art = m.Groups[1].Value switch { "Vorgeschobenes Basislager" => "Advanced Base Camp", "Basislager" => "Base Camp", "Sturmlager" or "Hochlager" => "High Camp", "Zwischenlager" => "Intermediate Camp", "Lager" => "Camp", _ => "Bivouac" }; return art + (m.Groups[2].Success ? " " + m.Groups[2].Value : "") + (m.Groups[3].Success ? " " + m.Groups[3].Value : "");
+    }
     public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
     public string? OrtImSatz(string karte, string name, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
@@ -139,8 +154,10 @@ public sealed class Erzaehler
         var welt = _k.Welt!; var g = _k.Gelaende!; var u = _k.Unterwegs; (tag, uhr) = Bewegung.Verhaeltnisse.Zeit(tag, uhr); var w = u.Rechnung.V.Um(feld, tag, uhr); var schnee = u.Rechnung.V.Schnee(tag, uhr).Stufe(feld);
         return new Berglage(wer == Spieler ? "du" : wen == Spieler ? "dich" : wer is null && wen is null ? null : "er", g.Bausteine.Count > g.Baustein[feld] ? g.Bausteine[g.Baustein[feld]] : null, Wetterworte(feld, tag, uhr, w), Zeitwort(tag, uhr),
             (wer ?? wen) is { } x ? Eigenschaften(x) : null, allein, welt.Jahr.Jahr, g.Z[feld], richtung, u.Rechnung.AufSchnee(feld, tag, schnee), schnee switch { Schneestufe.Knoecheltief => "knoecheltief", Schneestufe.Knietief => "knietief", Schneestufe.Huefttief => "hueftief", Schneestufe.Brusttief => "brusttief", _ => null },
-            teil, zustaende, null, ursache, ort is >= 0 ? g.Orte[ort.Value].Name : null);
+            teil, zustaende, null, ursache, ort is >= 0 ? g.Orte[ort.Value].Name : null) { Mit = Mit?.Invoke(tag, uhr) };
     }
+    /// <summary>Was die Gruppe gerade dabeihat und ob sie eben geschlafen hat, für die Bedingung „mit“.</summary>
+    internal Func<DateOnly, double, IReadOnlyCollection<string>>? Mit { get; init; }
 
     private List<string> Wetterworte(int feld, DateOnly tag, double uhr, Bewegung.Wetterlage w)
     {

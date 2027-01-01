@@ -71,6 +71,8 @@ public sealed class Abenteuergruppe
     internal readonly Dictionary<int, Spaltenlage> InSpalte = new(); internal readonly Dictionary<int, int> Geredet = new(); internal readonly HashSet<int> Tote = new(); internal readonly Dictionary<string, int> Zuletzt = new(StringComparer.Ordinal); internal int Notfall, BeiIhm, WasserStufe; internal string? AmWasser; internal double RestUhr, RestStunden, UmwegStunden, VonKm;
     internal Bergwetter LetztesWetter; internal Lagenart Anlass = Lagenart.Planen; internal bool Morgens, NeuEntscheiden, WasserGemeldet, KnappGemeldet, HeissGemeldet, DoppeltGemeldet, KeineHilfeGemeldet; internal int Knapp, GefragtAm;
 
+    /// <summary>An diesem Tag haben sie zuletzt Räuber getroffen, die ihnen nichts taten.</summary>
+    internal int? Raeuber => Zuletzt.TryGetValue(Abenteuer.Raeuber, out int t) ? t : null;
     public IEnumerable<Mitglied> Lebende { get { foreach (var l in Leute) if (l.Lebt) yield return l; } }
     public bool Aktiv => Stand == Abenteuerstand.Unterwegs;
     public Mitglied Von(int nummer) => Leute.First(l => l.Nummer == nummer);

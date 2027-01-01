@@ -204,6 +204,8 @@ public sealed class Tourstand
     public Entscheiden.Spielweise? Weise { get; set; }
     /// <summary>So viele Tagesmeldungen gab es vor dem letzten Tag. Nur was danach kam, ist neu.</summary>
     public int Gemeldet { get; set; }
+    /// <summary>Die Hochträger einer Tour im Alpinstil, höchstens zwei (P29).</summary>
+    public List<int> Traeger { get; set; } = new();
     /// <summary>Warum es zuletzt anhielt.</summary>
     public List<Haltegrund> Gruende { get; set; } = new();
     /// <summary>Und um wen und welches Lager es dabei ging.</summary>

@@ -156,10 +156,11 @@
     var m = 'morgen';
     function aufgaben(liste) {
       return liste.map(function (a) {
-        return h('button', '.aufgabe', { bei: s(m, 'aufgabe', { id: a.id }), an: a.an, merk: a.id }, [
+        return h('button', '.aufgabe', { bei: s(m, 'aufgabe', { id: a.id }), an: a.an, merk: a.id, aus: !!a.grund }, [
           h('span', '.was', null, a.name),
           a.warnung ? h('span', '.dunkelwarnung', null, [B.zeichen('warn', 16, 2), a.warnung]) : null,
-          a.zeit ? h('span', '', null, a.zeit) : null
+          a.zeit ? h('span', '', null, a.zeit) : null,
+          a.grund ? h('span', '', null, a.grund) : null
         ]);
       });
     }

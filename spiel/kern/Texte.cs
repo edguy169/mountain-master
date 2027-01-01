@@ -24,6 +24,8 @@ public sealed class Texte
     private const string VonS6 = "seite.";
     public static readonly IReadOnlyList<string> Sprachen = new[] { "en", "de" };
 
+    /// <summary>So endet ein Text für genau eins.</summary>
+    public const string Einzahl = "_eins";
     private static readonly Regex Luecke = new(@"\{([a-z_0-9]+)\}", RegexOptions.Compiled);
 
     private Dictionary<string, string> _en = new(StringComparer.Ordinal);
@@ -154,7 +156,8 @@ public sealed class Texte
 
     public string Hole(string schluessel, IReadOnlyDictionary<string, string> werte)
     {
-        string? deutsch = null;
+        // Eine Stelle für Einzahl und Mehrzahl: Gibt es einen Text mit _eins, gilt er, sobald die Zahl eins ist (FIX-13, Fund 120)
+        if ((werte.TryGetValue("zahl", out var eins) || werte.TryGetValue("stunden", out eins)) && eins == "1" && _en.ContainsKey(schluessel + Einzahl)) schluessel += Einzahl; string? deutsch = null;
         if (!_en.TryGetValue(schluessel, out var englisch) && !Viele(schluessel, out englisch, out deutsch))
         {
             if (!_fehlend.Contains(schluessel)) _fehlend.Add(schluessel);

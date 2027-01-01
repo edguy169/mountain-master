@@ -85,7 +85,7 @@ public sealed partial class Bergtour
         if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } PlaneTempo(g); SetzeUmkehrzeit(g);
-        foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
+        foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : !Verlauf.Expedition && l.Wer.Hochtraeger is not null ? Tourrolle.Hochtraeger : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
         SchautErst?.Invoke(this, g); if (g.Lebende.Any()) Melde(g, "berg.aufbruch", null, new object[] { OrtAn(g.Feld), Uhr(g) });
