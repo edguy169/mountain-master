@@ -33,6 +33,12 @@ public sealed record Fahrtplan(string Von, Fahrtart Art, string Ziel, string Rou
 /// <param name="Wertung">Die genaue Wertung der Tour, wenn sie der Kern am Berg gerechnet hat, sonst nichts.</param>
 public sealed record Bergergebnis(IReadOnlyList<int> Oben, DateOnly? Gipfeltag, string Route = "", bool NeueRoute = false, bool Flaschen = false, Wert.Tourergebnis? Wertung = null)
 {
+    /// <summary>Hatte das Team Flaschen: wer trotzdem ohne ging (EICHEN-P). Hatte es keine, gingen alle ohne.</summary>
+    public IReadOnlyList<int> Ohne { get; init; } = Array.Empty<int>();
+    /// <summary>War er ohne Flasche unterwegs?</summary>
+    public bool OhneFlasche(int wer) => !Flaschen || Ohne.Contains(wer);
+    /// <summary>Hat es wenigstens einer ohne geschafft, oder, wenn keiner oben war, ohne versucht?</summary>
+    public bool EinerOhne => !Flaschen || (Oben.Count > 0 ? Oben.Any(Ohne.Contains) : Ohne.Count > 0);
     public static readonly Bergergebnis Umgekehrt = new(Array.Empty<int>(), null);
 }
 

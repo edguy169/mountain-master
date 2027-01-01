@@ -148,10 +148,10 @@ public sealed partial class Expedition
         for (int i = von; i < bis && oben.Count > 0; i++)
         {
             var b = Berg.Etappe(i, Heute, false); double h = b.Auf(oben.Max(Tempo)) * (1 + .34 * last) * teil;
-            bool luft = MitLuft(i, i + 1, oben.Count); if (luft) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - oben.Count * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
+            int mit = oben.Count(MitFlasche); bool welche = MitLuft(i, i + 1, mit); if (welche) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - mit * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
             foreach (var x in oben.ToArray())
             {
-                if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
+                bool luft = welche && MitFlasche(x); if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
                 NutzeAb(x, b, oben, x.Heute == Tagwerk.WegVorbereiten); double eigen = h * Eigen(x, oben), ab = !legtAb || last <= OhneLast ? 1 : _abgelegt.Contains(x.Nummer) ? 0 : LegtAb(x, i, eigen, rest, last, uhr, b, luft);
                 if (ab > 0) Geht(x, i, i + 1, eigen * ab, uhr, last, b); if (ab < 1) { _abgelegt.Add(x.Nummer); if (x.M.Lebt) Geht(x, i, i + 1, eigen * (1 - ab) * (1 + .34 * OhneLast) / (1 + .34 * last), uhr + eigen * ab, OhneLast, b); } if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
                 if (zurueck && x.M.Lebt) Geht(x, i + 1, i, b.Ab(Tempo(x)) * teil, uhr + h, 0, b, true);
@@ -168,7 +168,7 @@ public sealed partial class Expedition
     /// <summary>Wann sie angekommen sind, für die Meldung. Feld für Feld gerechnet steht es dort genau.</summary>
     private double An(double sonst) => _angekommen is { } a ? Math.Min(21, Math.Round(a * 2) / 2) : sonst;
     /// <summary>Gehen sie hier mit Flasche? Über 7.500 m, wenn der Plan es vorsieht und welche da sind.</summary>
-    private bool MitLuft(int von, int bis, int leute) => Plan.Flaschen && HoeheVon(bis) > Basislager.FlascheAb && Lager[Math.Min(von, Letztes)].Flaschen - FuerKranke(Math.Min(von, Letztes), Array.Empty<Expeditionsteilnehmer>()) >= 2 * leute;
+    private bool MitLuft(int von, int bis, int leute) => Plan.Flaschen && leute > 0 && HoeheVon(bis) > Basislager.FlascheAb && Lager[Math.Min(von, Letztes)].Flaschen - FuerKranke(Math.Min(von, Letztes), Array.Empty<Expeditionsteilnehmer>()) >= 2 * leute;
     /// <summary>Wievielmal so lange er braucht wie ein gewöhnlicher Kletterer.</summary>
     private static double Tempo(Expeditionsteilnehmer x) { double v = x.M.Koerper.Koennen(Faehigkeit.Ausdauer); return 400 / (150 + 50 * Math.Max(1, v)) * Math.Min(3, x.M.Koerper.Gehen.Zeit); }
     /// <summary>Da sind sie, wenn der Langsamste da ist. ANNAHME: Schnellere gehen ihr eigenes Tempo und warten zwischendurch, das Warten kostet keine Kraft.</summary>
@@ -327,15 +327,24 @@ public sealed partial class Expedition
     private void Gipfelgang(List<Expeditionsteilnehmer> t)
     {
         if (Angriff is not { } an) return;
+        // Wer ohne Flasche geht, ist viel langsamer. Sind es zwei oder mehr von jeder Art, gehen sie am selben Tag in zwei Seilschaften, jede mit ihrer eigenen Zeit und ihrer eigenen Entscheidung (EICHEN-P Punkt 2)
+        if (_schon is null && Plan.Ohne.Count > 0 && t.Where(OhneLuft).ToList() is { Count: >= 2 } ohne && t.Where(x => !OhneLuft(x)).ToList() is { Count: >= 2 } mitLuft)
+        {
+            int vorher = an.ObenGewartet; bool eben = an.Geschafft; var fertig = new List<Expeditionsteilnehmer>(); int wartet = 0, gewartet = vorher; var grund = Umkehrgrund.Keiner;
+            foreach (var seil in new[] { ohne, mitLuft }) { var alle = seil.ToArray(); (an.Zurueck, an.ObenGewartet) = (false, vorher); Gipfelgang(seil); eben |= an.Geschafft; gewartet = Math.Max(gewartet, an.ObenGewartet); if (an.Zurueck) { fertig.AddRange(alle); if (!an.Geschafft) grund = an.Grund; } else wartet++; an.Geschafft = false; if (Angriff is null) return; }
+            (an.Geschafft, an.ObenGewartet, an.Zurueck, an.Grund) = (eben, gewartet, wartet == 0, eben ? Umkehrgrund.Keiner : grund);
+            // Eine Seilschaft wartet oben noch, die andere ist fertig und geht ohne sie hinunter
+            if (wartet == 1) { foreach (var x in fertig.Where(x => x.Da && !x.WarOben)) SteigtAus(x); an.Leute = an.Leute.Where(n => fertig.All(x => x.Nummer != n)).ToArray(); } return;
+        }
         if (_schon is { } genau)
         {
             var war = t.Where(x => genau.Contains(x.Nummer)).ToArray(); foreach (var x in war) { x.WarOben = true; Erreicht(x, Letztes, 1); } if (war.Length > 0) { Gipfel.Add((Heute, Nr(war))); Geschafft(war); } an.Zurueck = true; an.Geschafft = war.Length > 0; return;
         }
-        double vorrat = Lager[Letztes].Flaschen - FuerKranke(Letztes, t); bool luft = Plan.Flaschen && vorrat >= t.Count; var b = Berg.Etappe(Letztes, Heute, luft);
-        double je = 0; if (luft) { je = Math.Min(2, Math.Floor(vorrat / t.Count)); foreach (var x in t) { for (int i = 0; i < je; i++) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } Lager[Letztes].Flaschen -= je * t.Count; }
+        double vorrat = Lager[Letztes].Flaschen - FuerKranke(Letztes, t); var nimmt = t.Where(MitFlasche).ToArray(); bool luft = nimmt.Length > 0 && vorrat >= nimmt.Length; var b = Berg.Etappe(Letztes, Heute, luft && nimmt.Length == t.Count);          // am selben Seil gibt der ohne Flasche das Tempo vor
+        double je = 0; if (luft) { je = Math.Min(2, Math.Floor(vorrat / nimmt.Length)); foreach (var x in nimmt) { for (int i = 0; i < je; i++) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } Lager[Letztes].Flaschen -= je * nimmt.Length; }
         var chef = Jetzt(Chef); var pers = t.Select(Jetzt).ToArray(); _inGruppe = t.Count;
         // Wer es sich zutraut, geht den Gipfeltag schnell und in einem Zug (Punkt 21)
-        if (SchnellerZug(t, b, luft) is { } eilig) { b = eilig; SchnelleZuege++; }
+        if (SchnellerZug(t, b, luft && nimmt.Length == t.Count) is { } eilig) { b = eilig; SchnelleZuege++; }
         var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Auf(t.Max(Tempo)), hinunter = b.Ab(t.Max(Tempo));
         double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter);
         // Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor (EICHEN-D)
@@ -348,9 +357,9 @@ public sealed partial class Expedition
         void Um(double uhr, Umkehrgrund grund) { hinunter *= Berg.ObenSturm(Heute, uhr) ? 1 + 1 / Berg.MerktStunden(Blick(t)) : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)).Mit(("grund", grund), ("gipfeltag", true)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }
         foreach (var x in t) NutzeAb(x, b, t, true); SchwererTag(Tourlage.WeiterOderUmkehren, t);
         // Mal hat man einen guten Tag, mal einen schlechten. Und an der Flasche geht manchmal das Gerät kaputt, wie unterwegs auch (P98)
-        var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in t) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
+        var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in nimmt) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
         // Der Plan rechnet oben mit Seilen: Erst hängt das Gipfelteam sie auf, an einem anderen Tag geht es hinauf
-        if (Plan.Gipfelseile && !b.Schnell && LegtGipfelseile(t, b, los)) { foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) Schluss(false, Umkehrgrund.Unfall); else if (WartetOben(an, t.Count, true)) Melde("berg.ruhetag", 15, Letztes, dazu: Nr(t)); else Schluss(false, Umkehrgrund.Kraft); return; }
+        if (Plan.Gipfelseile && !b.Schnell && LegtGipfelseile(t, b, los)) { foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) Schluss(false, Umkehrgrund.Unfall); else if (WartetOben(an, t, true)) Melde("berg.ruhetag", 15, Letztes, dazu: Nr(t)); else Schluss(false, Umkehrgrund.Kraft); return; }
         bool dunkel, geschlafen = false;
         // Jeder schätzt selbst, ob es für den Rückweg noch reicht, und kann sich irren. Der Irrtum ist so groß wie beim Leiter (P68), nur zählt hier sein Überleben (Konzept, Höhe: „Reicht es noch für den Rückweg?“)
         var irrt = t.ToDictionary(x => x.Nummer, x => P.Lager.Irrtum(x.M.Koerper.Koennen(Faehigkeit.Ueberleben), _w.Uniform(-1, 1)));
@@ -386,7 +395,7 @@ public sealed partial class Expedition
                     pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); be = null!;
                 }
             }
-            if (keiner || be is not null && (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich))) { if (halb == 0) { if (Warum(hinauf) == Umkehrgrund.Kraft && !b.Schnell) LegtGipfelseile(t, b, los); foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) { Schluss(false, Umkehrgrund.Unfall); return; } /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count, Warum(hinauf) == Umkehrgrund.Kraft)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false, Warum(hinauf)); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)).Mit(("grund", an.Grund), ("gipfeltag", true)); } else Um(los + hinauf / 2, Warum(rest)); return; }
+            if (keiner || be is not null && (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich))) { if (halb == 0) { if (Warum(hinauf) == Umkehrgrund.Kraft && !b.Schnell) LegtGipfelseile(t, b, los); foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) { Schluss(false, Umkehrgrund.Unfall); return; } /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t, Warum(hinauf) == Umkehrgrund.Kraft)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false, Warum(hinauf)); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)).Mit(("grund", an.Grund), ("gipfeltag", true)); } else Um(los + hinauf / 2, Warum(rest)); return; }
             if (halb == 1) foreach (var x in t.Where(x => kaputt.Contains(x.Nummer))) { x.M.Koerper.Flasche = false; Melde("berg.flasche_kaputt", los + hinauf / 2, Letztes, new[] { x.Nummer }).Mit(("geflickt", false), ("flaschen", x.M.Koerper.Sauerstoff.Teile.Count(s => s > 0))); }
             double ab = halb == 0 ? los : geschlafen ? 4 : los + hinauf / 2;
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) x.M.Koerper.Energie = Math.Clamp(x.M.Koerper.Energie - form[x.Nummer] * Kraft(x, Letztes, Letztes + 1, hinauf / 2, .3, b, x.M.Koerper.Flasche), 0, x.M.Koerper.Obergrenze);

@@ -28,9 +28,7 @@ public sealed partial class Zeitthema
     public void BleibeBei(int wer, string ziel) { _ = K.Regeln.Berge[ziel]; _bleibt[wer] = ziel; }
     public (int Tage, int Kosten) Heimweg(int wer)
     {
-        if (!_bleibt.TryGetValue(wer, out var ziel)) return (0, 0); var l = Angebote(Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Start, Wohnort(wer), K.Heute); int konto = K.Geld.Konto(wer);
-        // Wer kein Geld mehr hat, trampt heim. Geht das nicht, kostet es ihn trotzdem etwas
-        var womit = l.Where(a => a.Art != Reiseart.Trampen && a.Preis <= konto).MinBy(a => a.Preis) ?? l.FirstOrDefault(a => a.Art == Reiseart.Trampen) ?? l.MinBy(a => a.Preis)!; return (Math.Max(1, (int)Math.Ceiling(womit.Tage - .5)), womit.Preis);
+        if (!_bleibt.TryGetValue(wer, out var ziel)) return (0, 0); if (wer == K.Spieler && _heimFest is { } h) return h; var womit = HeimWomit(wer, Angebote(Strasse(ziel, K.Heute.Year), Wohnort(wer), K.Heute), _heimwahl); return (Math.Max(1, Ganze(womit.Tage)), womit.Preis);
     }
     public void FahrHeim(int wer) { if (_bleibt.ContainsKey(wer)) Merke(K.Heute.AddDays(Heimweg(wer).Tage), "zeit/heim", wer); }
 
@@ -64,12 +62,12 @@ public sealed partial class Zeitthema
     public override IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) => Angebote(Z.Anmarsch(von, tag.Year, false, K.Kern.Marschregeln).Start, Z.Anmarsch(nach, tag.Year, false, K.Kern.Marschregeln).Start, tag);
     public override Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => Z.Reisen.Fracht(tag, perSchiff, Z.Reisen.DurchSuez(Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start));
     public override double Freigepaeck(Reiseart art, double kannTragen, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1) => Z.Reisen.Freigepaeck(art, kannTragen, fahrzeug, leute);
-    public override Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) => Z.Anmarsch(ziel, jahr, fliegen, K.Kern.Marschregeln).Weg;
+    public override Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) => Z.Anmarsch(ziel, jahr, fliegen || GeradeGeflogen(ziel), K.Kern.Marschregeln).Weg;
 
     /// <summary>
     /// Womit er fährt: was ihn am wenigsten kostet, wenn ein Reisetag wie ein Tageslohn zählt. Reicht sein Geld für nichts hin und zurück, trampt er, und wo das nicht geht, legen die anderen das Billigste für ihn aus. Dazu der Flug zum Berg, wenn er sich genauso lohnt.
     /// </summary>
-    private (Reiseangebot Womit, Anmarschauskunft Weg, int Tage, int Kosten) Plan(int wer, string ziel, DateOnly tag)
+    private (Reiseangebot Womit, Anmarschauskunft Weg, int Tage, int Kosten, int Flug) Plan(int wer, string ziel, DateOnly tag)
     {
         var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); double laenger = K.Expeditionen.AnmarschMal(ziel, tag); if (laenger > 1) weg = weg with { Gehtage = weg.Gehtage * laenger }; var l = Angebote(Zuhause(wer), start, tag, Eigenes(wer));
         // Ist der Leiter unterwegs gestorben, fragen die anderen trotzdem noch nach seinem Weg. Sein Geld gibt es dann nicht mehr
@@ -84,23 +82,31 @@ public sealed partial class Zeitthema
         // Getrampt wird nur, wenn das Geld für nichts anderes reicht (P226)
         foreach (var a in l) { if (a.Art == Reiseart.Trampen || 2 * a.Preis + fliegt > konto) continue; double m = 2 * (a.Preis + a.Tage * tageswert); if (m < wenig) (womit, wenig) = (a, m); }
         // Ein halber Tag geht am Tag der Ankunft mit, dann ist man noch am selben Tag am Berg
-        int tage = (int)Math.Ceiling(womit.Tage - .5) + (suedpol ? b.AntarktisTage : 0); return (womit, weg, tage, 2 * womit.Preis + fliegt);
+        int tage = (int)Math.Ceiling(womit.Tage - .5) + (suedpol ? b.AntarktisTage : 0); return (womit, weg, tage, 2 * womit.Preis + fliegt, fliegt);
     }
 
-    public override Reiseweg Reise(int wer, string ziel, DateOnly tag) { var (_, weg, tage, kosten) = Plan(wer, ziel, tag); return new Reiseweg(tage, tage, kosten, weg.Gehtage); }
+    public override Reiseweg Reise(int wer, string ziel, DateOnly tag) { if (Gewaehlt(wer, ziel, tag) is { } g) return new Reiseweg(g.TageHin, g.TageZurueck, g.Summe, g.Weg.Gehtage); var (_, weg, tage, kosten, _) = Plan(wer, ziel, tag); return new Reiseweg(tage, tage, kosten, weg.Gehtage); }
 
     /// <summary>Jeder zahlt seine eigene Fahrt, wenn es losgeht, hin und zurück. Reicht das Geld nicht, legen es die anderen aus und niemand bucht etwas. ANNAHME, denn wer es sich nicht leisten kann, plant so etwas gar nicht erst.</summary>
     private void ReiseBeginnt(Fahrt f)
     {
-        var da = f.Leute.Where(K.Bestand.Lebt).ToArray(); var preis = da.ToDictionary(w => w, w => (Womit: Plan(w, f.Ziel, f.Abreise).Womit, M: Reise(w, f.Ziel, f.Abreise).Kosten)); if (f.OhneHeimreise && preis.TryGetValue(f.Leiter, out var nurHin)) preis[f.Leiter] = (nurHin.Womit, nurHin.M - nurHin.Womit.Preis); var sitzt = new HashSet<int>();      // zurück zahlt er erst, wenn er fährt (P226)
-        // Wer ein Auto hat, nimmt mit, wer in der Nähe wohnt, und alle im Auto teilen sich das Benzin (P73). ANNAHME: Das machen sie, wenn es für jeden darin billiger ist als seine eigene Fahrt und sie rechtzeitig ankommen
-        foreach (int fahrer in da)
+        int ich = K.Spieler; var da = f.Leute.Where(K.Bestand.Lebt).ToArray(); var preis = da.ToDictionary(w => w, w => { var p = Plan(w, f.Ziel, f.Abreise); return (p.Womit, M: p.Kosten, p.Flug); }); var l = da.Contains(ich) ? LageFuer(ich, f.Ziel, f.Abreise) : null; var g = Gewaehlt(ich, f.Ziel, f.Abreise); if (l is null) g = null;
+        if (f.OhneHeimreise && f.Leiter != ich && preis.TryGetValue(f.Leiter, out var nurHin)) preis[f.Leiter] = nurHin with { M = nurHin.M - nurHin.Womit.Preis };      // zurück zahlt er erst, wenn er fährt (P226)
+        // Hat der Spieler seine Plätze gewählt, sitzen die anderen danach. Zurück kann er anders fahren als hin, dann teilen sich die übrigen das Benzin
+        var autos = new List<Autofahrt>(); if (l is not null && g is not null) autos = Autos(l with { Wahl = l.Wahl with { Hin = g.Hin.Id } }); else { var sitzt = new HashSet<int>(); foreach (int fahrer in da) if (AutoVon(fahrer, da, f.Ziel, f.Abreise, f.BergAb.DayNumber - f.Abreise.DayNumber, sitzt) is { } a) { autos.Add(a); foreach (int w in a.Mit) sitzt.Add(w); } }
+        int gezahlt = preis.TryGetValue(ich, out var eigen) ? eigen.Womit.Preis : 0; string womit = l is null ? "" : g?.Hin.Id ?? Kennwort(eigen.Womit.Art);
+        foreach (var a in autos)
         {
-            var eigen = Eigenes(fahrer); if (eigen is Fahrzeug.Keins or Fahrzeug.Motorrad || sitzt.Contains(fahrer) || preis[fahrer].Womit.Art == Reiseart.Trampen) continue;
-            if (Reisearten(fahrer, f.Ziel, f.Abreise).FirstOrDefault(x => x.Art == Reiseart.Auto) is not { } auto || (int)Math.Ceiling(auto.Tage - .5) > f.BergAb.DayNumber - f.Abreise.DayNumber) continue;
-            var mit = da.Where(w => w != fahrer && !sitzt.Contains(w) && preis[w].Womit.Art != Reiseart.Trampen && WohnenNah(w, fahrer)).Take(Z.Reisen.Fahrzeuge[eigen].Plaetze - 1).Prepend(fahrer).ToArray();
-            int teil = (int)Math.Round(2.0 * auto.Preis / mit.Length); if (mit.Length < 2 || mit.Any(w => 2 * preis[w].Womit.Preis < teil)) continue;
-            foreach (int w in mit) { sitzt.Add(w); preis[w] = (preis[w].Womit, preis[w].M - 2 * preis[w].Womit.Preis + teil); }
+            int hin = a.Mit.Length, zurueck = hin; if (g is not null) { if (a.Mit.Contains(ich) && g.Zurueck.Id != g.Hin.Id) zurueck--; else if (!a.Mit.Contains(ich) && g.Zurueck.Fahrer == a.Fahrer) zurueck++; } int teil = hin == zurueck ? (int)Math.Round(2.0 * a.Auto.Preis / hin) : Teil(a.Auto, hin) + Teil(a.Auto, Math.Max(1, zurueck));
+            foreach (int w in a.Mit) { preis[w] = preis[w] with { M = preis[w].M - 2 * preis[w].Womit.Preis + teil }; if (w == ich && g is null) (gezahlt, womit) = (teil / 2, a.Fahrer == ich ? Karriere.Reisewahl.Mitnehmen : Karriere.Reisewahl.Mitfahren + a.Fahrer); }
+        }
+        // Fliegt das Team zum Berg, weil der Spieler es so will, fliegen alle, und jeder zahlt seinen Platz
+        if (g is not null && f.Leiter == ich && l!.Wahl.Bergflug is not null) foreach (int w in da) if (w != ich) preis[w] = preis[w] with { M = Math.Max(0, preis[w].M - preis[w].Flug + g.Flug) };
+        if (l is not null)
+        {
+            if (g is not null) { preis[ich] = preis[ich] with { M = g.Summe }; gezahlt = g.Zurueck.Preis; } if (f.OhneHeimreise && f.Leiter == ich) { preis[ich] = preis[ich] with { M = preis[ich].M - gezahlt }; gezahlt = 0; }
+            var s = Stand(f); s.Frei = K.Geld.ReiseFrei(f.Nr, ich); s.Geflogen = Bergwege(f.Ziel, f.Abreise) is not null && (f.Leiter == ich ? g?.Weg ?? Plan(ich, f.Ziel, f.Abreise).Weg : Plan(f.Leiter, f.Ziel, f.Abreise).Weg).Flug > 0; (s.Hin, s.Gezahlt) = (womit, gezahlt); if (f.Leiter == ich && Bergwege(f.Ziel, f.Abreise) is not null) s.Flug = s.Geflogen;
+            if (s.Frei && g is not null && g.Summe > eigen.M) K.Geld.Muss(ich, g.Summe - eigen.M, Zahlgrund.Reise);      // was er über das Vorgeschlagene hinaus gewählt hat
         }
         foreach (int w in da) if (preis[w].M > 0 && !K.Geld.ReiseFrei(f.Nr, w)) K.Geld.Zahle(w, preis[w].M, Zahlgrund.Reise);
         if (Fest("verspaetung", f.Nr, f.Abreise) < Z.Reisen.VerspaetungChance && f.BergAb > f.Abreise) Melde(new Verspaetung(f));

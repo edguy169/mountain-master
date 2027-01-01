@@ -58,6 +58,8 @@ public sealed partial class Spielwerte
         if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
         Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => (_kern.MitAlter(k, Faehigkeit.Fels, Anfang), _kern.MitAlter(k, Faehigkeit.Eis, Anfang))).ToArray(), _z.Jahr, Packstil, _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: MitLagern ? _z.Hochtraeger : 0, naechteMindestens: Kindernaechte, leitern: leitern);
         var p = Liste(false); _leicht = false; if (AufZeit && Leicht(p, auf, ab) is { } leicht) (p, _leicht) = (leicht, true); else if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
+        // Wird es in den Nächten auf der Route mit Schlafsack und Biwaksack zu kalt, gehört ein Zelt dazu (EICHEN-O Punkt 4)
+        if (!MitLagern && !_leicht && _kern.ZeltNoetig(leute, auf, ab, Anfang, _z.Frei)) p = p with { Zeilen = p.Zeilen.Append(_kern.Lagerplaner.Packliste.Schlafzelt(leute.Length, _z.Jahr)).ToArray() };
         _bedarfFuer = Packschluessel; return (_bedarf = (p, hoch)).Value;
     }
     private (Packergebnis Liste, double Hoch)? _bedarf; private string? _bedarfFuer;
@@ -65,7 +67,7 @@ public sealed partial class Spielwerte
 
     private string Teilname(Packstueck x)
     {
-        if (x.Teil == Essen) return T(x.Menge == 1 ? "seite.spiel_teil_essen_eins" : "seite.spiel_teil_essen", ("zahl", Fmt.Zahl(x.Menge, 1))); if (x.Teil == Flaschen) return T(x.Menge == 1 ? "seite.pack_flaschen_eins" : "seite.pack_flaschen", ("zahl", Fmt.Zahl(x.Menge))); if (x.Teil == Funkgeraet) return T("seite.plan_funk"); if (x.Modell.Length == 0) return T(x.Teil == Kern.Packliste.Fixseil ? "seite.spiel_teil_fixseil" : "seite.spiel_teil_abseilhaken", ("zahl", Fmt.Zahl(x.Menge)));
+        if (x.Teil == Essen) return T(x.Menge == 1 ? "seite.spiel_teil_essen_eins" : "seite.spiel_teil_essen", ("zahl", Fmt.Zahl(x.Menge, 1))); if (x.Teil == Flaschen) return T(x.Menge == 1 ? "seite.pack_flaschen_eins" : "seite.pack_flaschen", ("zahl", Fmt.Zahl(x.Menge))); if (x.Teil == Funkgeraet) return T("seite.plan_funk"); if (x.Teil == Kern.Packliste.Zelt) return T(x.Menge == 1 ? "seite.spiel_teil_zelt_eins" : "seite.spiel_teil_zelt", ("zahl", Fmt.Zahl(x.Menge))); if (x.Modell.Length == 0) return T(x.Teil == Kern.Packliste.Fixseil ? "seite.spiel_teil_fixseil" : "seite.spiel_teil_abseilhaken", ("zahl", Fmt.Zahl(x.Menge)));
         var t = _kern.Lagerplaner.Packliste.Markt.Teil(x.Teil); return T(t.Modelle.FirstOrDefault(m => m.Id == x.Modell)?.TextSchluessel ?? t.TextSchluessel);
     }
 
@@ -82,14 +84,25 @@ public sealed partial class Spielwerte
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
-        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf(); if (!AufTour && karte && MitLagern && _plan is { } plan && Jahreszeitsatz(plan, Anfang) is { Length: > 0 } zeit) aus["gepackt"] = aus["gepackt"] + " " + zeit; if (!AufTour && karte && !MitLagern && KraftReichtKaum) aus["gepackt"] = aus["gepackt"] + " " + T("seite.pack_kraft_reicht_nicht", ("tage", Tage(Esstage(leute.Select(K).ToArray(), Bedarf().Liste))));
-        aus["zeilen"] = AufTour || MitLagern || !_z.Flaschen || hoch <= _kern.Basislagerregeln.FlascheAb ? new JsonArray() : new JsonArray(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan)));
+        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf(); if (!AufTour && karte && MitLagern && _plan is { } plan && Jahreszeitsatz(plan, Anfang) is { Length: > 0 } zeit) aus["gepackt"] = aus["gepackt"] + " " + zeit; if (!AufTour && karte && !MitLagern && KraftReichtKaum) aus["gepackt"] = aus["gepackt"] + " " + T("seite.pack_kraft_reicht_nicht", ("tage", Tage(Esstage(leute.Select(K).ToArray(), Bedarf().Liste)))); if (!AufTour && karte && !MitLagern && ZuKalt()) aus["gepackt"] = aus["gepackt"] + " " + Kaltsatz;
+        aus["zeilen"] = AufTour || hoch <= _kern.Basislagerregeln.FlascheAb || !karte ? new JsonArray() : MitLagern || !_z.Flaschen ? Liste(Flaschenzeilen()) : Liste(Flaschenzeilen().Append(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan))));
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); aus["grund"] = AufTour ? "" : !Freigabe(Seitennamen.Packliste, "los") ? T("seite.pack_erst_verschieben") : Eigen && ZuLang ? T(Ferien ? "seite.pack_zu_lang_ferien" : "seite.pack_zu_lang") : ""; return aus;
     }
 
+    /// <summary>Haben sie ein Zelt dabei, in das alle passen? Eines ist für zwei.</summary>
+    private bool ZeltGepackt => _z.Packliste is { } p && p.SkipLast(1).Sum(s => s.Where(x => x.Teil == Kern.Packliste.Zelt).Sum(x => x.Menge)) * 2 >= _z.Teams[0].Leute.Count;
+    private string Kaltsatz => T(_z.Teams[0].Leute.Count == 1 ? "seite.pack_zu_kalt_allein" : "seite.pack_zu_kalt");
+    /// <summary>Reicht das, was jetzt in den Rucksäcken ist, für die Nächte auf der Route? Gerechnet wie bei allen anderen (EICHEN-O Punkt 4).</summary>
+    private bool ZuKalt()
+    {
+        if (_z.Naechte <= 0 || _z.Packliste is not { } packs) return false; string s = Packschluessel + "|" + ZeltGepackt + "|" + string.Join(';', packs.Select(p => string.Join(',', p.Where(x => x.Teil is Kern.Packliste.Schlafsack or Kern.Packliste.Biwaksack or Kern.Packliste.Schlafplatz or Teil.Seil).Select(x => x.Teil + x.Modell)))); if (_kaltFuer == s) return _zuKalt;
+        var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _zuKalt = _kern.SchlafzeugFehlt(Gepackt(), auf, ab, Anfang, _z.Frei, ZeltGepackt); _kaltFuer = s; return _zuKalt;
+    }
+    private string? _kaltFuer; private bool _zuKalt;
+
     private static readonly Entscheiden.Flaschenplan[] Flaschenplaene = { Entscheiden.Flaschenplan.AmGipfeltag, Entscheiden.Flaschenplan.AbHoehe, Entscheiden.Flaschenplan.NurImNotfall };
     private string Flaschenwort(Entscheiden.Flaschenplan p) => p switch { Entscheiden.Flaschenplan.AmGipfeltag => T("seite.packliste_flasche_gipfeltag"), Entscheiden.Flaschenplan.AbHoehe => T("seite.packliste_flasche_ab", ("hoehe", Fmt.Meter(_kern.Basislagerregeln.FlascheAb))), _ => T("seite.packliste_flasche_notfall") };
-    public void PackenAendern(string zeile, int richtung) { if (!AufTour && zeile == "flaschenplan") _z.Flaschenplan = Naechstes(Flaschenplaene, _z.Flaschenplan, richtung); }
+    public void PackenAendern(string zeile, int richtung) { if (!AufTour && zeile.StartsWith(Flaschenzeile, StringComparison.Ordinal) && int.TryParse(zeile[Flaschenzeile.Length..], out int wer)) { FlascheAendern(wer); return; } if (!AufTour && zeile == "flaschenplan") _z.Flaschenplan = Naechstes(Flaschenplaene, _z.Flaschenplan, richtung); }
 
     // ---- Tragtiere auf dem Anmarsch (P349) -----------------------------------------------------------------------------------------------
 

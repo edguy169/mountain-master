@@ -26,7 +26,7 @@ public sealed partial class Zeitthema
         if (m.Oben.Any(x => K.Bestand.Finde(x)?.Kletterer.Frau == true)) { _vergeben.Add("frau|" + b.Id); if (e.Route.Length > 0) _vergeben.Add("frau|" + b.Id + "|" + e.Route); }
         if (!b.Hauptgipfel8000) return; if (!_aufAchttausendern.TryGetValue(b.Id, out var l8)) _aufAchttausendern[b.Id] = l8 = new(); l8.UnionWith(m.Oben);
         if (r.IstWinter(e.Gipfeltag ?? K.Heute, b.Breite)) Vergib("achttausender_winter|" + b.Name, b.Name);
-        if (!e.Flaschen) { if (b.Name is "Mount Everest" or "K2") Vergib("erster_achttausender_ohne_flasche_everest_k2", b.Name); else Vergib("achttausender_ohne_flasche|" + b.Name, b.Name); }
+        if (e.EinerOhne) { if (b.Name is "Mount Everest" or "K2") Vergib("erster_achttausender_ohne_flasche_everest_k2", b.Name); else Vergib("achttausender_ohne_flasche|" + b.Name, b.Name); }
         if (m.Fahrt.Leute.Count == 1) { Vergib("achttausender_allein", b.Name); if (b.Name == "Mount Everest") Vergib("everest_allein", b.Name); }
     }
     /// <summary>Der erste ohne Flasche auf einem der beiden höchsten Berge nimmt den Preis für diesen Berg mit, und die erste große Wand ohne Seil gibt es weltweit einmal, wie im Rekordbuch.</summary>

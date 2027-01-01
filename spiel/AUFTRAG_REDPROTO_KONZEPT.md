@@ -15,3 +15,5 @@
 
 **Aufteilung:** 5F K001 bis K530 und die Kindheit. 5H K531 bis K1057.
 **Bericht** `spiel/BERICHT_REDPROTO_K1.md` (5F) und `_K2.md` (5H): Schwere, Regel, was fehlt, was der Spieler merkt, Nachweis, Vorschlag.
+
+**Zweite Runde für 5F (Betreuer, 02.01.2027, 0:05):** 21 Funde angenommen, aber 373 Zeilen sind nur zusammen mit ähnlichen beurteilt. Jede davon einzeln: den Absatz im Konzept lesen, jede Wahl und jede Folge darin nennen, den Weg von der Seite bis zur Rechnung suchen und umgekehrt. Dazu einmal alle öffentlichen Aufrufe des Kerns auflisten, die nur von Prüfungen benutzt werden (so kamen F01, F17 und F03 heraus), und jeden bewerten. Die Funde, die nur gelesen sind, über die Knöpfe nachstellen.

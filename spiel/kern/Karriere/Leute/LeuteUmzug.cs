@@ -7,7 +7,7 @@ public sealed partial class Leutethema
 {
     private void VerbindeUmzug()
     {
-        Auf<ReisetageAnders>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) K.Beziehungen.Notiere(m.Fahrt.Leiter == K.Spieler ? 0 : m.Fahrt.Leiter, TextRef.Von(m.Fahrt.Leiter == K.Spieler ? "karriere_leute.reise_anders" : "karriere_leute.reise_anders_leiter", ("wer", Wer(m.Fahrt.Leiter).Name), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("ab", m.Fahrt.BergAb.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)), ("bis", m.Fahrt.Rueckkehr.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)))); });
+        Auf<ReisetageAnders>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler) && !K.Zeit.WaehltGerade) K.Beziehungen.Notiere(m.Fahrt.Leiter == K.Spieler ? 0 : m.Fahrt.Leiter, TextRef.Von(m.Fahrt.Leiter == K.Spieler ? "karriere_leute.reise_anders" : "karriere_leute.reise_anders_leiter", ("wer", Wer(m.Fahrt.Leiter).Name), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("ab", m.Fahrt.BergAb.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)), ("bis", m.Fahrt.Rueckkehr.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)))); });
         Faellig("leute/umzug", v =>
         {
             if (K.Fahrten.Laufende(v.Wer) is not null) { Merke(Monatsanfang(K.Heute.AddMonths(1)), "leute/umzug", v.Wer, 0, v.Angabe); return; }      // er ist gerade weg

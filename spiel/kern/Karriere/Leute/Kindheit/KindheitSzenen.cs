@@ -89,8 +89,9 @@ public sealed partial class Kindheit
         {
             case "tour_14" when Region == "Kalifornien": _gelernt.Add("saecke"); break;
             case "wochenplan":
-                var (tage, _, _) = _jugend.Spalte(wahl == 0 ? "wenig" : wahl == 1 ? "normal" : "alles"); var t = _jugend.Aufgeteilt(tage);
-                SetzeTraining(t[0], t[1], t[2], t[3]); _gelernt.Add("wochenplan"); break;
+                // Wer seine Tage selbst verteilt hat, behält sie, sie gelten schon für das kommende Jahr (FIX-15, F04)
+                if (_training.Sum() == 0) { var (tage, _, _) = _jugend.Spalte(wahl == 0 ? "wenig" : wahl == 1 ? "normal" : "alles"); var t = _jugend.Aufgeteilt(tage); SetzeTraining(t[0], t[1], t[2], t[3]); }
+                _gelernt.Add("wochenplan"); break;
             case "band": SeilGeschenkt = true; break;
             case "beruf": Beruf = wahl switch { 0 => "", 1 => "OFFICE_ADMIN", _ => "TRADESPERSON" }; break;
             case "wie_oft": _oft = wahl; break;
@@ -104,6 +105,14 @@ public sealed partial class Kindheit
         do _szene++; while (_szene < Szenen.Length && !Kommt(Szenen[_szene]));
         if (k == "ende") { _szene = Szenen.Length - 1; Beende(); return; }
         while (Alter < Szenen[_szene].Alter) EinJahr();
+    }
+
+    /// <summary>Führt diese Antwort zu jedem freien Tag, dem Schwersten und allein? Dann warnt der Mentor vorher und fragt noch einmal (FIX-15, F05).</summary>
+    public bool VorherWarnen(int wahl) => Jetzt is { } s && Ohne(s.Kennung) switch { "mit_wem" => wahl == 1 && _oft == 2 && _schwer == 2, "wie_schwer" => wahl == 2 && _oft == 2 && Freund == 0, _ => false };
+    /// <summary>Nach der Warnung überlegt man neu, ab der Frage, wie oft.</summary>
+    public void NochmalUeberlegen()
+    {
+        int i = _szene; while (i > 0 && Ohne(Szenen[i].Kennung) != "wie_oft") i--; if (Ohne(Szenen[i].Kennung) == "wie_oft" && Szenen[i].Alter == Alter) (_szene, _folge) = (i, "");
     }
 
     private void Uebe(Faehigkeit f)

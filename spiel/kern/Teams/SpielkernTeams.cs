@@ -97,7 +97,7 @@ public sealed partial class Spielkern
             if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = tageEssen; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
-        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); g.PacktNochZelt = liste.Schlafzelt(n, tag.Year).Kg / n; return g;
     }
     /// <summary>Ohne den Schalter Frei gehören Trittleitern dazu, sobald am Weg Kletterfels liegt.</summary>
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
@@ -116,6 +116,14 @@ public sealed partial class Spielkern
     }
     /// <summary>So viele Nächte rechnet diese Gruppe auf diesem Weg, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
     internal int NaechteFuerSpieler(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Naechteplan(g));
+    /// <summary>Gehört für die Nächte auf dieser Route ein Zelt dazu? Dieselbe Frage wie bei allen anderen Gruppen (EICHEN-O Punkt 4).</summary>
+    internal bool ZeltNoetig(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Zeltplan(g));
+    /// <summary>Wird jemandem mit dem, was sie gepackt haben, in den Nächten auf der Route zu kalt?</summary>
+    internal bool SchlafzeugFehlt(IReadOnlyList<Rucksack> packs, Weg auf, Weg ab, DateOnly tag, bool frei, bool zelt) => Probe(packs.Select(p => Kartei[p.Wer]).ToArray(), auf, ab, tag, frei, (t, g) =>
+    {
+        for (int i = 0; i < packs.Count; i++) { foreach (string teil in new[] { Kern.Packliste.Schlafsack, Kern.Packliste.Biwaksack, Kern.Packliste.Schlafplatz, Teil.Seil }) g.Leute[i].Geher.Ausstattung[teil] = packs[i].Ausstattung[teil]; g.Leute[i].Geher.LastKg = packs[i].Kg; }
+        t.Zeltplan(g); g.ZeltDabei = zelt; return t.Nachtkaelte(g).Any(k => k.Kalt + k.Erfroren > 0);
+    });
     /// <summary>Eine Gruppe nur zum Rechnen. Danach ist alles wieder wie vorher.</summary>
     private T Probe<T>(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei, Func<Bergtour, Berggruppe, T> was)
     {
@@ -191,11 +199,11 @@ public sealed partial class Spielkern
     /// <summary>
     /// Ein weiteres Team mit Lagern, etwa eine große Expedition von früher, wenn der Spieler sie selbst anlegt. Sie läuft wie jede Expedition von Lager zu Lager. null, wenn es auf dieser Route keine Schlafplätze gibt.
     /// </summary>
-    public Team? LegeExpeditionAn(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, string route, DateOnly tag, int tage, bool flaschen = false, Zielart will = Zielart.Hinauf, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? versprochen = null)
+    public Team? LegeExpeditionAn(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, string route, DateOnly tag, int tage, bool flaschen = false, Zielart will = Zielart.Hinauf, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? versprochen = null, IReadOnlyCollection<int>? ohne = null)
     {
-        var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); var r = Gelaende!.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route); var linie = Linien.Linie.Aus(r); if (PlaneExpedition(leiter, leute, hochtraeger, linie, tag, flaschen, nurDieExpedition: gehoert == Traegerschaft.Auftraggeber) is not { } v) return null; var karte = v.Karte;
+        var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); var r = Gelaende!.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route); var linie = Linien.Linie.Aus(r); if (PlaneExpedition(leiter, leute, hochtraeger, linie, tag, flaschen, nurDieExpedition: gehoert == Traegerschaft.Auftraggeber, ohne: ohne is { Count: > 0 } ? ohne : null) is not { } v) return null; var karte = v.Karte;
         BeginneTour(leute.Select(l => l.Nummer), karte.Feld(0), tag); var e = new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, v.Plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer), Versprochen = versprochen?.Contains(l.Nummer) == true }), leiter, tag, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gehoert = gehoert, Gelaende = karte.GipfelgelaendeFuer(v.Plan), Gipfelhoehe = Gelaende.Z[linie.Ziel] };
-        (e.Neuland, e.Rekord) = WasNeuWaere(linie, v.Plan.Flaschen, tag.AddDays((int)v.Plan.Tage)); MitNachbarn(MitUmstaenden(e)); e.MitRollen(); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
+        (e.Neuland, e.Rekord) = WasNeuWaere(linie, AlleMitFlasche(v.Plan), tag.AddDays((int)v.Plan.Tage)); MitNachbarn(MitUmstaenden(e)); e.MitRollen(); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
     }
 
     // ---- Firmen (P166) ----------------------------------------------------------------------------------------------------------------------------------------

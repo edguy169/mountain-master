@@ -27,12 +27,13 @@ public static class RedprotoSeitenTests
         }
     }
 
-    /// <summary>85: Ohne Flaschen gewählt, liegt beim Packen in keinem Lager eine.</summary>
+    /// <summary>85: Ohne Flasche gewählt, gilt das beim Packen. Seit EICHEN-P wählt jeder für sich, für die anderen liegen weiter welche oben.</summary>
     [Pruefung]
     public static void Ohne_Sauerstoff_gilt_auch_beim_Packen()
     {
         using var t = Everest(2); t.Klick("zurueck"); Ist.Gleich(Seitennamen.Team, t.Seite, "zurück zum Team"); t.Klick("zurueck"); var z = t.Werte["zeilen"]!.AsArray().First(q => S(q!["id"]) == "flaschen")!; if (S(z["wert"]) != "No") t.Klick("zeile_aendern", ("zeile", "flaschen"), ("richtung", 1)); Ist.Gleich("No", S(t.Werte["zeilen"]!.AsArray().First(q => S(q!["id"]) == "flaschen")!["wert"]), "ohne Sauerstoff"); t.Klick("weiter"); t.Klick("weiter");
-        Ist.Gleich(Seitennamen.Packliste, t.Seite, "Packliste"); Ist.Wahr(t.Werte["lager"]!.AsArray().Count > 0, "es gibt Lager"); foreach (var l in t.Werte["lager"]!.AsArray()) Ist.Wahr(!S(l!["was"]).Contains("oxygen", StringComparison.Ordinal) || S(l["was"]).Contains("emergency", StringComparison.Ordinal), $"nur für den Notfall (P176), keine Flaschen in {l["name"]}: {l["was"]}");
+        Ist.Gleich(Seitennamen.Packliste, t.Seite, "Packliste"); Ist.Wahr(t.Werte["lager"]!.AsArray().Count > 0, "es gibt Lager"); var zeilen = t.Werte["zeilen"]!.AsArray().Where(x => S(x!["id"]).StartsWith("flasche_", StringComparison.Ordinal)).ToArray(); Ist.Gleich("Without", S(zeilen[0]!["wert"]), "ich gehe ohne"); bool andere = zeilen.Any(x => S(x!["wert"]) != "Without");
+        Ist.Gleich(andere, t.Werte["lager"]!.AsArray().Any(l => S(l!["was"]).Contains("oxygen bottles", StringComparison.Ordinal)), "Flaschen liegen nur oben, wenn jemand welche nimmt (P176)");
     }
 
     /// <summary>64: Das Essen reicht für die Nächte, die dastehen, oder es steht da, dass es nicht reicht.</summary>

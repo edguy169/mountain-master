@@ -61,8 +61,8 @@
     if (z.kopf) return h('h3', '.zwischen', null, [z.name, z.wert ? h('small', '', null, z.wert) : null]);
     if (z.balken !== undefined) { for (var b = [], i = 0; i < 10; i++) b.push(h('i', i < z.balken ? '.voll' : '')); return h('div', '.reihe.balken', null, [h('span', '.name', null, z.name), h('span', '.stab', { 'aria-hidden': 'true' }, b), h('span', '.wert', null, z.wert)]); }
     if (z.vorn !== undefined || z.unten !== undefined || z.klick) {
-      var innen = [z.vorn !== undefined ? h('span', '.vorn', null, z.vorn) : null, z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40', true) : null, h('span', '.was', null, [h('span', '.name', null, z.name), z.unten ? h('span', '.klein2', null, z.unten) : null]), wert(z)];
-      var hin = z.klick ? h('button', '.hin' + (z.klick.an ? '.gilt' : ''), { bei: s(seite, 'knopf', { id: z.klick.id }), merk: 'k' + z.klick.id, 'aria-pressed': z.klick.an ? 'true' : null }, innen) : null;
+      var innen = [z.vorn !== undefined ? h('span', '.vorn', null, z.vorn) : null, z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40', true) : null, h('span', '.was', null, [h('span', '.name', null, z.name), z.klick && z.klick.grund ? h('span', '.klein2', null, z.klick.grund) : z.unten ? h('span', '.klein2', null, z.unten) : null]), wert(z)];
+      var hin = z.klick ? h('button', '.hin' + (z.klick.an ? '.gilt' : ''), { bei: s(seite, 'knopf', { id: z.klick.id }), aus: !!z.klick.grund, merk: 'k' + z.klick.id, 'aria-pressed': z.klick.an ? 'true' : null }, innen) : null;
       return h('div', (hin ? '.reihe.mitklick' : '.reihe.dick') + (z.art && !z.wert ? '.art-' + z.art : ''), null, (hin ? [hin] : innen).concat(z.knoepfe.map(function (k) { return knopf(seite, k, papier); })));
     }
     return h('div', '.reihe' + (z.wert ? '' : '.satz') + (z.art && !z.wert ? '.art-' + z.art : ''), null, [z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40', true) : null, h('span', '.name', null, z.name), wert(z), z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
@@ -153,6 +153,8 @@
   };
   B.seiten.karriere_tour = function (d) { return rahmen('karriere_tour', d, spalten('karriere_tour', d)); };
   B.seiten.karriere_fahrt = function (d) { return rahmen('karriere_fahrt', d, spalten('karriere_fahrt', d)); };
+
+  B.seiten.karriere_anreise = function (d) { return rahmen('karriere_anreise', d, spalten('karriere_anreise', d)); };
 
   // ---- Unterwegs ----
   B.seiten.karriere_reise = function (d) {

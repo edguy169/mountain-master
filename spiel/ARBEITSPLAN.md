@@ -86,3 +86,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **23:15 Uhr:** Arbeit von S4e aufgeteilt (S4e Eichen, S4c Flaschen und Packen, 5G Fehlerliste Expedition), siehe Ende von `AUFTRAG_EICHEN.md`. TEXTE gilt auf dem Weg zur Alpha nicht als etwas, worauf gewartet wird.
 
 **23:45 Uhr, Stand für die Nacht:** WM-ZEIT (FIX-14 B) angenommen, neuer Auftrag FIX-14 E und World Mode Teil C. S4e hat vor der Übergabe die ganze Fehlerliste der Expedition behoben, 5G prüft nach. Leseprobe von TEXTE angenommen. Es laufen S4e, S4c, 5G, WM-ZEIT, WM-LEUTE, S6, G1, TEXTE, 5A, 5B, 5C, 5E, 5F, 5H, 5I. 5D wartet auf die Prüfer.
+
+**02.01.2027, 0:05 Uhr:** 5E (K2 World Mode, 15 mittel, 8 klein) und 5F (K1 Prototyp, 8 mittel, 13 klein) haben abgegeben, Funde angenommen, beide gehen in eine zweite Runde, weil viele Zeilen nur gruppenweise beurteilt sind. 5D behebt die Funde von 5F (`AUFTRAG_FIX15.md`), danach Gegenprüfer World Mode.

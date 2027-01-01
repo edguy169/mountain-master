@@ -31,20 +31,20 @@ public sealed record Packergebnis(double Stunden, int Naechte, IReadOnlyList<Pac
 /// <summary>Welche Teile ein Team für eine Linie, einen Stil und ein Jahr braucht (P140). Gegenstück zu verfahren/spiel/packliste.py.</summary>
 public sealed class Packliste
 {
-    public const string Fixseil = "fixseil", Abseilhaken = "abseilhaken", Schlafsack = "schlafsack", Biwaksack = "biwaksack", Schlafplatz = "schlafplatz";
+    public const string Fixseil = "fixseil", Abseilhaken = "abseilhaken", Schlafsack = "schlafsack", Biwaksack = "biwaksack", Schlafplatz = "schlafplatz", Zelt = "zelt";
 
     private readonly Ausruestung _markt;
     /// <summary>Alle Teile und Modelle, aus denen die Liste wählt.</summary>
     public Ausruestung Markt => _markt;
     private readonly Dictionary<int, double> _aid;
-    private readonly double _gesichert, _ohneSichern, _gehen, _steckt, _tag, _draussen, _abFels, _abGrad, _abMeter, _hakenPreis, _hakenKg, _fixFels, _fixEis, _fixWert, _fixM, _fixKg, _eisenGrad, _pickelGrad, _wandGrad, _sackAb;
+    private readonly double _platzKg, _gesichert, _ohneSichern, _gehen, _steckt, _tag, _draussen, _abFels, _abGrad, _abMeter, _hakenPreis, _hakenKg, _fixFels, _fixEis, _fixWert, _fixM, _fixKg, _eisenGrad, _pickelGrad, _wandGrad, _sackAb;
     private readonly int _eisgeraete, _helm, _suchgeraet;
     private readonly (int[] Jahre, double[] Werte) _material;
 
     public Packliste(Ausruestung markt, JsonElement lager)
     {
         _markt = markt;
-        var d = lager.GetProperty("packen");
+        var d = lager.GetProperty("packen"); _platzKg = lager.GetProperty("schlafplatz_kg").GetDouble();
         double Z(string n) => d.GetProperty(n).GetDouble();
         _aid = d.GetProperty("stunden_je_100_m_mit_haken").EnumerateObject().ToDictionary(p => int.Parse(p.Name, CultureInfo.InvariantCulture), p => p.Value.GetDouble());
         _gesichert = Z("frei_gesichert"); _ohneSichern = Z("ohne_sichern"); _gehen = Z("gehen"); _steckt = Z("steckt"); _tag = Z("std_tag"); _draussen = Z("nacht_draussen_mal"); _abFels = Z("abseilen_ab_fels"); _abGrad = Z("abseilen_ab_grad"); _abMeter = Z("abseilen_m"); _hakenPreis = Z("haken_preis"); _hakenKg = Z("haken_kg");
@@ -141,6 +141,9 @@ public sealed class Packliste
         if (staende > 0) l.Add(new Packzeile(Abseilhaken, null, staende, staende * _hakenPreis, Wetter.AufZehntel(staende * _hakenKg), false, "lager.grund_abseilhaken"));
         return new Packergebnis(h, naechte, l);
     }
+
+    /// <summary>Ein Zelt ist für zwei. Ein Schlafplatz darin wiegt und kostet so viel wie überall am Berg (P69), der Schlafsack kommt dazu (EICHEN-O Punkt 4).</summary>
+    public Packzeile Schlafzelt(int leute, int jahr) { int zelte = (leute + 1) / 2; return new Packzeile(Zelt, null, zelte, zelte * 2 * MaterialPreis(jahr), zelte * 2 * _platzKg, false, "lager.grund_zelt"); }
 
     private Modell? Neuestes(string teil, int jahr) => _markt.Teil(teil).Modelle.LastOrDefault(m => m.GibtEs(jahr));
     public static double Preis(Modell m, int jahr) => m.AuslaufAb is int a && jahr >= a && m.AuslaufPreis is double p ? p : m.Preis;
