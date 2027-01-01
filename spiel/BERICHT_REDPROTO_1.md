@@ -249,11 +249,11 @@ Bilder zu C, soweit vorhanden, tragen die Nummer im Namen (`F05`, `F29`, `F30`, 
 |---|---|---|
 | 6 Entscheidung ohne Spieler | F04, F24, F36, F45, F49, F54 | alle Spiele, dazu 10 mal Umkehren |
 | 7 keine Rückmeldung | F15, F33, F44, F53 | jeder Klick auf den Bildern verglichen, alle Spiele |
-| 8 Folgen vorher unsichtbar | F10, F13, F23, F31, F32, F59 | alle Fragen in allen Spielenn |
+| 8 Folgen vorher unsichtbar | F10, F13, F23, F31, F32, F59 | alle Fragen in allen Spielen |
 | 12 läuft, aber Unsinn | F02, F08, F12, F14, F28, F29, F37, F40, F41, F42, F46, F61, F62 | alle Spiele |
 | 16 Prüfung nach der Zusage | F27, F34 | Packseite und Startseite in jedem Spiel |
-| 20 Beschriftung verkehrt | **nichts gefunden** | alle Knöpfe in allen Spielenn, Richtung von „Turn back“ in 10 Läufen gemessen, „Go down“ und „Move up“ in 5 Expeditionen |
-| 21 Meldung ohne Zusammenhang | F06, F07, F11, F25, F48, F57, F58, F63 | jede Meldung in allen Spielenn |
+| 20 Beschriftung verkehrt | **nichts gefunden** | alle Knöpfe in allen Spielen, Richtung von „Turn back“ in 10 Läufen gemessen, „Go down“ und „Move up“ in 5 Expeditionen |
+| 21 Meldung ohne Zusammenhang | F06, F07, F11, F25, F48, F57, F58, F63 | jede Meldung in allen Spielen |
 | 29 Text passt nicht | F01, F03, F09, F16, F17, F18, F19, F20, F21, F22, F26, F30, F35, F39, F43, F47, F50, F51, F52, F55, F56, F60, F64 | jeder Text auf den Bildern |
 
 ## Spiele
