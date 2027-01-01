@@ -6,3 +6,31 @@
 168|teils|teils|F5: Ruhetage je 500 m gerechnet, vor dem Losgehen auf der Reiseseite stellbar. Unterwegs kann der leitende Spieler nichts ändern, beim Planen sieht er den Marschplan nicht.
 169|ja|ja|Ereignisse mit Wahl, wenn der Spieler leitet (ReiseSeite Block "marschfrage"; Leiten/Marsch.cs). Werte aus anmarsch.json.
 172|teils|nein|F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug.
+173|ja|ja|Sperrjahre je Land, Gebirge und Berg (genehmigungen.json, expeditionen.json gebiete_zu, Bhutan über 6.000 m); Planungsseite und Genehmigungsseite zeigen gesperrt.
+227|ja|—|Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen.
+232|ja|—|Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen.
+248|ja|ja|Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene.
+249|ja|teils|Partner, Heirat, Kinder, Trennung, Kletterpaare, Weiterspielen mit dem Kind sind da (Fragen, Personenseite, Familie). Siehe F7 und F8.
+250|ja|ja|Anteil ins Leben je Partnertyp gerechnet (GeldHaushalt.FehltAmLeben), Beschwerde kommt als Frage mit Antworten.
+251|ja|—|Partnerlohn je nach Kinderalter (Beziehungen/Familie.cs). Nichts zu wählen.
+252|ja|nein|F7: Konto und Schulden halbiert, Unterhalt gezahlt. Haus oder Wohnung wird immer von selbst verkauft.
+312|ja|—|Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen.
+314|ja|ja|Block im Kopf in Leiten/Glaube.cs; Mitkletterer sagen ab, die Absage steht auf der Planungsseite.
+260|teils|teils|F10: Everest und Cho Oyu ab 1995 mit Teams, Führerstelle und Seilen; alle späteren Firmenberge (2010, 2015) fehlen.
+261|ja|ja|Testspiel 1963, Everest: Belagerung 12 Kletterer je 9.458 M (rund 113.000, Konzept 127.000), drei weitere Formen mit Preis zur Wahl. Spätere Jahre nicht nachgemessen.
+262|ja|teils|Organisator, Ziel, Kosten, Geldgeber, Teilen, Gäste, Einladen sind da (Planen, Seite Leiten, Fragen). F11: bei fehlendem Geld kein Verschieben.
+275|ja|ja|Januarziel in Vereinsziele.cs (Wert mal Rekord, unter den besten gewürfelt); leitet der Spieler, wählt er das Ziel selbst (Frage "auftrag").
+276|ja|ja|Vertrag, Stiftung, Teilen, Buch vorab, höchstens zwei Gäste (Frage), Rest teilen, Kredit (Frage Bank). Zum Verschieben siehe F11.
+284|ja|teils|Einladung zur Expedition nennt Leiter, Ziel, Zeit, Art, Rolle, Geld, Rechte, Begleiter, Nein geht immer. F9: als Leiter legt der Spieler die Rechte nicht fest.
+239|ja|ja|Einschätzung mit Spannen (3, 1, genau), Taten, Gegend, Startwerte 1963 (Kennen.cs, zum_start_1963); Personenseite zeigt "geschätzt" mit Spanne.
+258|ja|ja|Jahresrechnung der anderen (PlanungSaison.WillUmziehen, GeldHaushalt Wohnen/Zelt, Kind/Partner raus aus dem Zelt); der Spieler wählt auf der Seite Wohnung selbst.
+285|ja|ja|Organisatoren je Verein, Januar Ziel und Geld, Nachfolge nach Passung, Führung, Bilanz, Ansehen; Spieler bekommt die Stelle als Frage, Stellvertreter wählt er am Berg (Rollen).
+286|ja|ja|Nachwuchsexpedition eines Talente-Förderers (Vereinsziele.cs Nachwuchs, 3 bis 5 unter 25, 6.000 bis 8.000 m).
+287|ja|—|Punkte wie in der Tabelle (Vereine.cs BilanzNachTour und Platz). Nichts zu wählen.
+288|ja|ja|Tausch, große Leiter, Staat (Vereine.cs, Staat.cs, PlanungZiele). Spieler als Organisator bekommt Fragen "stelle" und "auftrag".
+294|ja|ja|Chronik auf der Bergseite (Geschichte, Touren, Zeitung, offene Rekorde), Verschwundene samt Finden, Hall of Fame mit Seite.
+295|ja|—|33 Tote und 22 Lebende in den Daten (hall_of_fame_*.json), Seite Hall of Fame. Nichts zu wählen.
+296|ja|—|Ehrung ab 2.000, Preis ab 1.000, Alter 45, Januar (RuhmEhrung.cs, ruhm.json ehrungen). Nichts zu wählen.
+297|ja|ja|Verfassung, Ruhm und Gehör nach der Tabelle (ruhm.json, RuhmEhrung.cs); Meldung in der Zeitung.
+298|ja|—|startansehen_1963.json mit 194 Leuten. Nichts zu wählen.
+299|teils|nein|F13: erfundene Namen da, der Schalter auf echte Namen fehlt.

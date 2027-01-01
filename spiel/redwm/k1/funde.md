@@ -34,3 +34,45 @@
 - Nachweis: `Karriere/Expeditionen/Fristen.cs` FrageMaterial.
 - Vorschlag: dritte Antwort "vor Ort kaufen" mit Hinweis, was es dort nicht gibt.
 
+### F7 (B) K252, P202. Bei der Trennung wird das Haus von selbst verkauft
+- Fehlt: "Ein Haus oder eine gekaufte Wohnung wird verkauft und der Erlös geteilt, oder einer behält es und zahlt dem anderen die Hälfte aus." Die zweite Möglichkeit gibt es nicht.
+- Der Spieler merkt: Nach der Trennung ist sein Eigentum weg und er wohnt in der kleinen Wohnung, ohne dass er gefragt wurde.
+- Nachweis: `spiel/kern/Karriere/Geld/GeldHaushalt.cs` Trennen: `VerkaufeEigenes` und `Wohnung.Klein` ohne Frage.
+- Vorschlag: Frage "behalten und die Hälfte auszahlen (Betrag) oder verkaufen", behalten nur, wenn Geld oder Kredit reicht.
+
+### F8 (C) K249, P200. Nur ein Kind auf einmal zum Klettern
+- Fehlt: "Mehrere Kinder auf einmal gehen auch." Der Kern kann es (`Privatleben.MitDemKind` liest eine Liste), Familien- und Wochenseite bieten nur einen Knopf je Kind. Auf der Familienseite wählt das Spiel auch den Tag (den nächsten freien).
+- Der Spieler merkt: Mit drei Kindern braucht er drei freie Tage.
+- Nachweis: `Seiten/Karriere/FamilieSeite.cs` Kind (Knopf "kindtag"), `WocheSeite.cs` ein Knopf je Kind.
+- Vorschlag: Auswahl "alle, die so weit sind" und auf der Familienseite den Tag blättern lassen.
+
+### F9 (B) K284, P149/P53. Wer die Geschichte erzählen darf, legt als Leiter nicht der Spieler fest
+- Fehlt: "Auch die Rechte an der Geschichte stehen in der Einladung, der Leiter legt sie fest." Es gibt `SetzeRechte`, aber niemand ruft es auf. Leitet der Spieler, setzt das Spiel die Rechte nach dem Charakter seiner Figur.
+- Der Spieler merkt: Er verliert Begleiter an "Wir werden uns nicht einig, wer davon erzählen darf", ohne dass er das je eingestellt hat.
+- Nachweis: Suche nach `SetzeRechte(` in `spiel/kern` findet nur die Definition (`Karriere/Geld/GeldRechte.cs`); `LeitenSeite` hat keine Zeile dazu.
+- Vorschlag: auf der Seite "Leiten" eine Zeile "Wer darf davon erzählen" mit den drei Stufen.
+
+### F10 (B) K260, P166. Firmen gibt es nur am Everest und am Cho Oyu
+- Fehlt: Ab 2010 Lhotse, Manaslu, Ama Dablam, ab 2015 K2, Broad Peak und die übrigen 8.000er in Nepal. Dort kommen keine Firmenteams, es hängen keine Seile, und niemand kann dort für eine Firma führen.
+- Der Spieler merkt: Am K2 oder Manaslu ist er 2018 so allein wie 1963.
+- Nachweis: `daten/firmen_am_berg.json` nennt die Berge, erkannt werden aber nur die drei Wege aus `daten/andere_teams.json` (Everest Süd, Everest Nord, Cho Oyu). `Firmen.cs` und `SpielkernTeams.RichteHer` überspringen jeden Weg ohne Ziel und Seite.
+- Vorschlag: für die anderen Berge Ziel und Normalroute eintragen (Karten für K2, Broad Peak und Manaslu liegen vor) und die Teamzahlen aus `teams_2020_andere` nehmen.
+
+### F11 (C) K262, P133. Fehlt Geld, kann der Leiter nicht verschieben
+- Fehlt: Der Ablauf im Konzept endet mit "bis zur Frist sonst kleiner, verschieben oder absagen". Die Frage zum fehlenden Geld bietet nur Bank, anders auftreiben oder absagen. Verschieben gibt es nur in der Frage zu fehlenden Leuten, die Seite "Leiten" hat dafür keinen Knopf.
+- Der Spieler merkt: Reicht das Geld nicht, bleibt nur absagen und alles neu planen. Wer nicht zahlt, fliegt am Tag vor der Abreise heraus.
+- Nachweis: `Geld/GeldEreignisse.cs` (Wahl "geld_fehlt": bank_fragen, noch_warten, fahrt_absagen), `Geld/GeldFahrt.cs` MussStehen, `Expeditionen/Fristen.cs` (nur "expeditionen/fehlt" kennt "jahr").
+- Vorschlag: in der Geldfrage des Leiters auch "Kleiner gehen" und "Um ein Jahr verschieben" anbieten.
+
+### F12 (C) K271, P254. Bei "Halten" sucht das Spiel die Lesetage aus, auch mit Urlaub
+- Fehlt: "Jede Lesung kostet einen Tag. Wann, sucht man sich selbst aus." Die Antwort "Halten" legt die Tage selbst in den Kalender und nimmt dafür bei Bedarf Urlaubstage.
+- Der Spieler merkt: Urlaub ist weg, ohne dass er gefragt wurde, an welchen Tagen er liest.
+- Nachweis: `Ruhm/RuhmEreignisse.cs` PlantLesungen (erst freie Tage, dann Arbeitstage mit `NimmFrei`). Selbst setzen geht nur, wer die Frage nicht mit "Halten" beantwortet (Seite Woche, Tat Lesung).
+- Vorschlag: "Halten" merkt nur vor, der Spieler setzt die Tage auf der Wochenseite. Alternativ ein Satz mit den Tagen und dem Urlaub, bevor er zusagt.
+
+### F13 (C) K299, P211. Der Schalter "echte Routennamen" fehlt in der Karriere
+- Fehlt: Die erfundenen Namen sind da ("Caselli Ridge", "Heckmoser Route"). Man kann aber nicht auf die echten umstellen. Laut AUFTRAG_RED.md (24.12.2026) sollte die Einstellung "mit der Karriere" kommen.
+- Der Spieler merkt: Wer die echten Namen kennt und will, findet keine Einstellung dafür.
+- Nachweis: `kern/Daten/Massiv.cs` und `Ruhmregeln.cs` nehmen immer `name_spiel`, wenn es einen gibt; kein Schalter in den Einstellungen.
+- Vorschlag: Schalter in den Einstellungen. Nebenbei: "North Face – Bonatti Direct" und "Bonatti-Vaucher" haben noch keinen erfundenen Namen.
+
