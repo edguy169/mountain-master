@@ -64,3 +64,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **20:55 Uhr:** Angenommen: S6 (FIX-14 A), WM-LEUTE (WM-BEHEBEN A), 5H (Prüfer 7, 6 Funde, Listen nicht vollständig, Rest wird nicht einzeln geprüft). WM-BEHEBEN B geht an WM-LEUTE statt WM-ZEIT, damit niemand wartet. WM-ZEIT: FIX-14 B gebaut, Endprüfung läuft, danach Teil E. S4c: Werte und Teil D hochgeladen, Bericht fehlt noch. S4e: letzter Upload 18:54.
 
 Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker ist nur, was nicht schwerer ist als die schwerste eigene Tour. So rechnet auch `Planungsregeln.cs`. Nichts zu ändern. Alle anderen Fragen aus beiden Berichten wie vorgeschlagen.
+
+**22:00 Uhr:** S4e (EICHEN-N) angenommen. Nächster Auftrag EICHEN-O (Fehlerliste Expedition, Messung mit echter Mischung der Auftraggeber). Mit den neuen Karten sterben an Annapurna und Manaslu noch zu viele (9 bis 13 von 100, echt 4 und 2,9), das ist Sache des Eichens nach KARTEN-S 9. Flicken 1 (Eis trifft nur 0,4 mal so oft) gehört mit der Abnahme von KARTEN-S 9 zusammen geprüft.
