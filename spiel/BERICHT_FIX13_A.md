@@ -50,12 +50,12 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 
 ## Alle Abstiege
 
-**Alle Routen aller Karten.** 8.463 Routen auf 320 Karten gerechnet, bei keiner ein Fehler. Jede endet dort, wo man losging (6.809), oder unten in einem anderen Tal (1.654).
+**Alle Routen aller Karten.** 8.463 Routen auf 320 Karten gerechnet, bei keiner ein Fehler. Jede endet dort, wo man losging (6.806), oder unten in einem anderen Tal (1.657).
 
-Nach Punkt 50 der Merkliste habe ich aufgelistet, was mehr als 100 m wieder hinaufführt oder länger dauert als nötig, zusammen 386 Routen. Die Liste habe ich durchgesehen und die auffälligsten einzeln nachgerechnet.
+Nach Punkt 50 der Merkliste habe ich aufgelistet, was mehr als 100 m wieder hinaufführt oder länger dauert als nötig, zusammen 384 Routen. Die ganze Liste steht in `spiel/abstiege_zum_ansehen.csv`. Ich habe sie durchgesehen und die auffälligsten einzeln nachgerechnet.
 
-- **305 Routen** führen mehr als 100 m höher hinauf als der eigene Weg zurück. Bei 280 davon ist man so trotzdem schneller unten. Bei den übrigen 25 dauert es etwas länger, dafür geht es nicht durch eine schwere Wand zurück.
-- **86 Routen** dauern mehr als ein Viertel länger als der eigene Weg zurück, weil der schwerer oder gefährlicher ist. Bei der Hälfte geht es um höchstens eine halbe Stunde, die größten zwei sind Wände mit Wert 7 und 8 im Hindukusch (rund 7 Stunden mehr).
+- **306 Routen** führen mehr als 100 m höher hinauf als der eigene Weg zurück. Bei 282 davon ist man so trotzdem schneller unten. Bei den übrigen 24 dauert es etwas länger, dafür geht es nicht durch eine schwere Wand zurück.
+- **85 Routen** dauern mehr als ein Viertel länger als der eigene Weg zurück, weil der schwerer oder gefährlicher ist. Bei der Hälfte geht es um höchstens eine halbe Stunde, die größten zwei sind Wände mit Wert 7 und 8 im Hindukusch (rund 7 Stunden mehr).
 - **10 Routen** dauern hinunter länger als hinauf, fast alle sind kurze Felsen, an denen man außen herum geht.
 
 Die größten Gegenanstiege, je Karte und Umweg einmal:
@@ -63,17 +63,17 @@ Die größten Gegenanstiege, je Karte und Umweg einmal:
 | Karte | Route | Hinauf | Hinunter | davon wieder hinauf | Eigener Weg zurück |
 |---|---|---|---|---|---|
 | dhaulagiri | Südwestgrat, neue Route, vierte Besteigung nach der Zählung der Datenbank | 42,4 h | 17,4 h | 1608 m | 33,4 h |
-| everest | Südwand | 69,6 h | 22,9 h | 981 m | 74,8 h |
+| everest | Südwand | 68,7 h | 22,9 h | 981 m | 73,6 h |
 | shishapangma | Südwestwand, Slowenische Route | 38,5 h | 14,8 h | 803 m | 24,0 h |
 | central hindu kush koh e bandaka | Nordwestwand | 22,1 h | 10,2 h | 971 m | 14,9 h |
 | kangchenjunga | Von Sikkim über den Kabrugletscher und den Nordgrat | 69,8 h | 13,4 h | 1221 m | 72,4 h |
 | rolwaling cho oyu | Südwand Peine Prolongée | 54,3 h | 20,1 h | 822 m | 37,0 h |
 | kangchenjunga | Südgrat von Sikkim | 71,5 h | 14,1 h | 1255 m | 77,4 h |
-| high hindu kush noshaq | Nordpfeiler 1969 | 40,2 h | 18,4 h | 851 m | 35,5 h |
 | shishapangma | Südwand, Mittelrinne | 39,5 h | 18,1 h | 721 m | 25,7 h |
 | nanga parbat | Mazeno-Grat und Südwestgrat, Erstbesteigung | 103,6 h | 31,3 h | 1374 m | 107,5 h |
 | eiger moench jungfrau | Nordwand, Kato-Route | 28,3 h | 11,8 h | 640 m | 17,3 h |
 | everest | Nordostwand | 47,8 h | 18,6 h | 855 m | 29,2 h |
+| cordillera blanca huascaran sur | Mirton Novice Extreme | 23,6 h | 10,1 h | 627 m | 17,3 h |
 
 Länger hinunter als hinauf:
 
@@ -85,12 +85,14 @@ Länger hinunter als hinauf:
 | tuolumne | Eichorn Pinnacle, North Face | 0,7 h | 0,9 h | 0 m | 0,7 h |
 | fraenkische schweiz | Devil's Crack | 0,4 h | 0,5 h | 0 m | 0,1 h |
 | tanigawa gebirge | Sechste Rinne rechter Ast | 3,2 h | 3,7 h | 262 m | 2,8 h |
-| neuseelaendische alpen mount earnslaw | Wright Robertson Route | 3,9 h | 4,3 h | 32 m | 3,4 h |
+| neuseelaendische alpen mount earnslaw | Wright Robertson Route | 3,9 h | 4,1 h | 32 m | 3,4 h |
 | lake district | Deep Ghyll | 0,5 h | 0,6 h | 0 m | 0,6 h |
-| lake district | Mickledore Grooves | 0,7 h | 0,9 h | 0 m | 0,4 h |
+| lake district | Mickledore Grooves | 0,7 h | 0,9 h | 0 m | 0,7 h |
 | white mountains und maine mount washington | Abstieg über den Lion Head Trail | 1,1 h | 1,7 h | 596 m | 1,7 h |
 
-**Neue Linien.** 418 Linien an 30 Bergen, verlangt waren 300: vom Spiel vorgeschlagen, auf Gipfel, Grat und in die Wand gemalt, gekürzt. Keine endet falsch. 37 führen mehr als 100 m wieder hinauf oder dauern länger als der eigene Weg, die habe ich durchgesehen. Auch dort geht es auf dem leichteren Weg hinunter statt durch die Wand.
+**Ferne Berge.** Wo der Spieler nicht ist, rechnet das Spiel auf kleinen Auszügen der Karten. Die sind alle neu geschrieben, damit auch dort jeder den Weg hinunter findet, den es auf der Karte gibt. Nachgeprüft für die Jahre 1985 und 2020 an allen 8.463 Routen: Der Weg ist derselbe wie auf der Karte, nur am Meru Peak 1985 bei drei Routen nicht. Eine ferne Tour geht jetzt in 411 von 420 Vergleichen genauso aus wie auf der Karte.
+
+**Neue Linien.** 418 Linien an 30 Bergen, verlangt waren 300: vom Spiel vorgeschlagen, auf Gipfel, Grat und in die Wand gemalt, gekürzt. Keine endet falsch. 38 führen mehr als 100 m wieder hinauf oder dauern länger als der eigene Weg, die habe ich durchgesehen. Auch dort geht es auf dem leichteren Weg hinunter statt durch die Wand.
 
 ## Gipfel oder Route, einmal durchgezählt
 
@@ -112,18 +114,18 @@ Jeder Gipfel, auf den eine Route führt, hat jetzt einen Wert. Vorher bekam man 
 
 | | Oben vorher | Oben nachher | Tote von 100 vorher | Tote von 100 nachher |
 |---|---|---|---|---|
-| Eiger-Nordwand | 66 % | 67 % | 4,09 ± 0,19 | 4,05 ± 0,19 |
-| El Capitan, The Nose | 61 % | 61 % | 0,20 ± 0,04 | 0,21 ± 0,04 |
+| Eiger-Nordwand | 66 % | 68 % | 4,09 ± 0,19 | 4,15 ± 0,19 |
+| El Capitan, The Nose | 61 % | 61 % | 0,20 ± 0,04 | 0,15 ± 0,04 |
 | Matterhorn, Hörnligrat | 56 % | 60 % | 0,12 ± 0,03 | 0,16 ± 0,04 |
 | Matterhorn-Nordwand | 95 % | 91 % | 0,81 ± 0,09 | 0,74 ± 0,08 |
-| Mont Blanc | 52 % | 51 % | 0,16 ± 0,03 | 0,15 ± 0,03 |
-| Eiger-Westflanke | 47 % | 60 % | 0,50 ± 0,07 | 0,58 ± 0,07 |
+| Mont Blanc | 52 % | 51 % | 0,16 ± 0,03 | 0,17 ± 0,03 |
+| Eiger-Westflanke | 47 % | 57 % | 0,50 ± 0,07 | 0,33 ± 0,05 |
 
-Die Toten liegen überall im Rahmen des Zufalls. An der Westflanke kommen mehr hinauf. Dort drehten fast alle um, weil die Zeit nicht reichte, und der Abstieg ist jetzt kürzer, weil er an der Bahn endet. Am Hörnligrat ist es vermutlich dasselbe, einzeln nachgerechnet habe ich es nicht.
+Die Zahl der Toten bleibt im Rahmen des Zufalls, an der Westflanke sind es eher weniger. An der Westflanke kommen mehr hinauf. Dort kehrten fast alle um, weil die Zeit nicht reichte, und der Abstieg ist jetzt kürzer, weil er an der Bahn endet. Am Hörnligrat ist es vermutlich dasselbe, einzeln nachgerechnet habe ich es nicht.
 
 **Abenteuer (Fund 13).** Je 200 Gruppen auf allen Abenteuern, fast gleich. Nur am Amazonas zu Fuß kommen weniger ans Ziel, 77 statt 83 von 100 bei mittlerem und 88 statt 93 bei hohem Können.
 
-**Fund 49, waghalsig oder vorsichtig.** Je 5.000 Seilschaften mit demselben Können.
+**Fund 49, waghalsig oder vorsichtig.** Je 5.000 Seilschaften mit demselben Können, gerechnet vor den letzten kleinen Änderungen.
 
 | | Oben | Tote von 100 |
 |---|---|---|
@@ -171,8 +173,19 @@ Zwei davon laufen jetzt als Prüfung mit (`Fix13KnoepfeTests`).
 Alles steht in `spiel/BRUECKE.md`.
 
 - **S6:** Der Auftrag sagt, wer beim Alleingang eine andere Zeit will, stellt sie ein. Der Kern kann das, auf der Seite fehlt noch die Zeile dafür.
-- **S4c:** Wer einen Verletzten trägt, lernt nur den Weg, nicht was daneben liegt. Dem Ereignis „ausgegraben“ fehlt ein Satz. Und lädt man genau dann, wenn der Verunglückte selbst gefragt ist, stürzt das Spiel ab. Ursache und Lösung habe ich aufgeschrieben, geändert habe ich im Ordner der Bergrettung nichts.
+- **S4c:** Wer einen Verletzten trägt, lernt nur den Weg, nicht was daneben liegt. Das gehört zu Fund 35 und liegt im Ordner der Bergrettung, dort habe ich nichts geändert.
 - **P323 im Konzept** muss noch angepasst werden. Vorschlag für den Inhalt: Eine Tour endet unten im Tal, an Straße, Bahn oder Ort, auf dem sinnvollen Weg, oder dort, wo man losging, wenn das kaum länger ist. Die Heimfahrt ist ein Satz. Ich habe das Konzept nicht selbst geändert.
+
+## Endprüfung
+
+Nach dem Zusammenführen mit FIX-13 B, C und E, RETTUNG und KARTEN-S 7 habe ich die Prüfungen zu Berg, Abstieg, Notfall, fernen Touren, Kindheit und Expedition noch einmal laufen lassen. Zu diesem Teil ist keine rot. Der ganze Kern lief vorher in Teilen einmal durch.
+
+Diese Prüfungen waren zuletzt noch rot und gehören nicht zu diesem Teil:
+
+- Flaschen auf der Expedition (`Fix6Tests.Fund_5`, bei S4e gemeldet)
+- Beschädigte Spielstände und zwei Prüfungen mit wilden Klicks (bei S6 gemeldet)
+- Zu wenige Sätze für „ausgegraben“ (bei S4c gemeldet)
+- `Spieltest.The_Nose_mit_zu_wenig_Koennen`, schon vor diesem Auftrag
 
 ## Fragen
 
