@@ -30,7 +30,7 @@ public static class KarriereseitenTests
         var kern = KletterHilfe.Neu(1);
         Ist.Wahr(!kern.Bruecke.Seiten.Any(s => s.Name.StartsWith("karriere_")), "im Prototyp gibt es sie nicht");
         kern.BeginneKarriere(new Karriereangaben(160)); kern.BeginneKarriere(new Karriereangaben(160));
-        Ist.Folge(new[] { "karriere_alle", "karriere_ende", "karriere_person", "karriere_vorhaben", "karriere_welt", "karriere_zuhause" }, kern.Bruecke.Seiten.Select(s => s.Name).Where(n => n.StartsWith("karriere_")).Order().ToList(), "einmal angemeldet");
+        Ist.Folge(Karriereseiten.Alle(kern).Select(s => s.Name).Order().ToArray(), kern.Bruecke.Seiten.Select(s => s.Name).Where(n => n.StartsWith("karriere_")).Order().ToList(), "einmal angemeldet");
     }
 
     [Pruefung]

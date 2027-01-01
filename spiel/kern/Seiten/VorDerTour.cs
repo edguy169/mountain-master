@@ -206,7 +206,7 @@ public sealed class PacklisteSeite : WerteSeite
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Packt ? W.PackenAbbrechen() : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Packt ? W.PackenAbbrechen() : W.TourLaeuft ? W.TourSeite : W.KarriereSeite(Seitennamen.Packliste, false) ?? W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
         Entscheidung("los", "Start climb (Antwort zeige)", _ => W.Packt ? W.FertigGepackt() : W.TourLaeuft ? W.TourSeite : kern.GeheLos());
     }
     protected override JsonObject Werte() => W.Packliste();

@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed partial class Spielwerte
 {
     /// <summary>Eine einzelne Tour ist mit dem Tod zu Ende, dort kommt der Knopf gleich. In der Kindheit und nach einem Abenteuer gibt es ihn nicht.</summary>
-    private bool KannDanach => _t.Bericht is not null && Kind is null && _t.Abenteuer is null && _kern.Kartei.Finde(_t.Ich) is not null && _kern.Koerper(_t.Ich).Tot;
+    private bool KannDanach => !InKarriere && _t.Bericht is not null && Kind is null && _t.Abenteuer is null && _kern.Kartei.Finde(_t.Ich) is not null && _kern.Koerper(_t.Ich).Tot;
 
     /// <summary>Hin zu „What happened after“ und wieder zurück zum Ergebnis. Gerechnet wird beim ersten Mal, danach steht es fest.</summary>
     public void ZeigeDanach()

@@ -9,4 +9,6 @@ public interface ISeiten
     bool FragtSpieler { get; }
     /// <summary>Spielt der Spieler seine Touren selbst am Berg? Solange nicht, rechnet Thema 1 sie wie bei allen anderen.</summary>
     bool SpieltAmBerg { get; }
+    /// <summary>Der Spieler klettert diese Fahrt gerade auf der Karte und will heim (Anfrage 79). Ja heißt, die Seiten bringen ihn hinunter, sonst endet die Fahrt sofort.</summary>
+    bool BringtHeim(Fahrt f) => false;
 }

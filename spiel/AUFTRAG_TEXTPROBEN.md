@@ -43,3 +43,15 @@ Der Auftraggeber hat zu den ersten 40 zwei Dinge gesagt. Beides wird jetzt an ze
 **Deutsch:** Der Erzähler schreibt neutrales Hochdeutsch, ohne süddeutsche Wörter und Wendungen. Mundart nur, wenn jemand spricht, der von dort kommt, und nur ein Wort. Bergsteigerwörter (Firn, Kar, Kamin, Stand) bleiben. Das ist ein Vorschlag des Betreuers, der Auftraggeber sieht es an den Proben.
 
 **Ergebnis:** `spiel/TEXTPROBEN_2.md`, am Ende wieder die kurze Liste, wo eine Regel im Weg stand und wo ein Wert fehlt.
+
+# Dritte Runde (01.01.2027, freigegeben, Chat TEXTE)
+
+**Urteil des Auftraggebers zur zweiten Runde:** viel besser, teils ein bisschen holprig. Der Ton ist damit entschieden. Diese Runde probt nur noch, ob die Texte auch beim zehnten Mal gut sind.
+
+1. **Drei häufige Lagen mit je acht Fassungen:** 10 (Rast), 1 (Sturz in den Haken), 17 (Regen in der Wand). Regel 7: In jeder Fassung geschieht etwas anderes. Es darf nicht jedes Mal die linke Ferse, die linke Hand oder der nasse Ärmel sein. Finden sich keine acht verschiedenen Dinge, weniger schreiben und sagen, woran es lag. Je Fassung die Bedingung, unter der sie passt.
+2. **Eine Tour am Stück:** Eiger Nordwand, August 1966, mit Anton, von 3 Uhr früh bis zum Biwak, rund 25 Meldungen, so wie man sie im Spiel nacheinander liest. Ruhige und gefährliche gemischt, mindestens drei Entscheidungen des Spielers mit Antworten und Folgetext. Orte aus der Karte. Darunter mindestens zwei Fassungen aus Punkt 1.
+3. **Neu schreiben:** Lage 1 („kommst 9 m tiefer zum Hängen“ sagt niemand) und Lage 23 (klingt nach Navigationsgerät).
+
+**Darauf achten:** nicht jede Meldung beginnt mit Ort oder Uhrzeit, der Satzbau wechselt, nicht jede Meldung hat drei Sätze, Zahlen nur, wenn sie dem Spieler etwas nützen. Zum Schluss die Tour einmal am Stück lesen und aufschreiben, was sich wiederholt hat und geändert wurde.
+
+**Ergebnis:** `spiel/TEXTPROBEN_3.md`, die Tour zuerst. Je Meldung Englisch, darunter Deutsch.

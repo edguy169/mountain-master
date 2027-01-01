@@ -36,7 +36,7 @@ public sealed partial class Spielwerte
 
     public string TourStarten()
     {
-        if (Kinderplanung) return KinderLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null || Eigen && ZuLang) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; HalteFreieLinie(); if (_z.BergOffen) { _t = new Tourstand { Frage = Bergwahl }; return Seitennamen.Frage; } if (Einwand_vor_dem_Start()) return Seitennamen.Frage; SchickeGeparkteHeim(); _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern && !_z.ErstAnsehen, OhneRoute = _z.ErstAnsehen }; 
+        if (Kinderplanung) return KinderLos(); if (InKarriere) return KarriereLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null || Eigen && ZuLang) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; HalteFreieLinie(); if (_z.BergOffen) { _t = new Tourstand { Frage = Bergwahl }; return Seitennamen.Frage; } if (Einwand_vor_dem_Start()) return Seitennamen.Frage; SchickeGeparkteHeim(); _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern && !_z.ErstAnsehen, OhneRoute = _z.ErstAnsehen }; 
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
@@ -76,7 +76,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         StelleRekordbuch(); if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -109,14 +109,8 @@ public sealed partial class Spielwerte
         };
     }
 
-    /// <summary>Was ihm fehlt, das Schlimmste zuerst, höchstens eine Verletzung und eine Krankheit (FIX-13, Fund 62). Mit Lungenentzündung oder Ödem ist niemand ausgeruht.</summary>
-    private static Zustandsart[] Leiden(Koerper k) => k.Leiden.Where(l => l.Stufe > Stufe.Keine && l.Art is not (Zustandsart.Hunger or Zustandsart.Durst or Zustandsart.Panik) || l.Stufe >= Stufe.Mittel).GroupBy(l => Koerperregeln.IstVerletzung(l.Art)).Select(g => g.OrderByDescending(l => l.Art is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Herzinfarkt or Zustandsart.Schlaganfall).ThenByDescending(l => l.Stufe).First()).OrderByDescending(l => l.Stufe).Select(l => l.Art).ToArray();
     /// <summary>Wie es jemandem geht, in Worten: zuerst was ihm fehlt, sonst wie müde er ist.</summary>
-    private JsonObject Zustand(Koerper k)
-    {
-        JsonObject Z(string text, string art) => new() { ["text"] = text, ["art"] = art }; if (k.Tot) return Z(T("seite.spiel_z_tot"), "achtung"); if (Leiden(k) is { Length: > 0 } l) return Z(string.Join(", ", l.Select(a => T(Koerpertexte.Schluessel(a)))), "achtung");
-        return k.Energie >= 60 ? Z(T("seite.spiel_z_ausgeruht"), "ok") : k.Energie >= 30 ? Z(T("seite.spiel_z_muede"), "ok") : Z(T("seite.spiel_z_erschoepft"), "achtung");
-    }
+    private JsonObject Zustand(Koerper k) => Zustandstext.Von(_kern.Texte, k);
     private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); return z; }
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------

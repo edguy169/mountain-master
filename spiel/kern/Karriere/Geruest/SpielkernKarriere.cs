@@ -10,6 +10,9 @@ public sealed partial class Spielkern
     private Karriereregeln? _karriereregeln;
     private Datenbestand? _karriereregelnAus;
 
+    /// <summary>Vor <see cref="BeginneKarriere"/> einschalten, wenn jemand vor dem Bildschirm sitzt: Er wird gefragt und klettert seine Touren selbst. Danach steht es im Spielstand (WM-SEITEN).</summary>
+    public bool SelbstSpielen { get; set; }
+
     /// <summary>Die laufende Karriere oder nichts.</summary>
     public Karrierewelt? Karrierewelt { get; private set; }
 

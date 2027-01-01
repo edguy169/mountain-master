@@ -87,7 +87,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gesicht { display: block; flex: none; overflow: hidden; background: #6F858E; }
 .gesicht img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gesicht.rundbild { border-radius: 50%; }
-.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; }
+.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; } .grund-grau { background: #7E807E; }
 .gesicht.portraet { width: 436px; height: 436px; }
 .g72 { width: 72px; height: 72px; } .g52 { width: 52px; height: 52px; }
 
@@ -585,7 +585,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bericht .relief { margin: 0; }
 
 /* ---- Kindheit und Jugend (WM-KIND) ---- */
-.karriere { display: flex; flex-direction: column; padding: 44px 56px 34px; min-height: 0; flex: 1; }
+.haupt-ganz.karriere { display: flex; flex-direction: column; padding: 44px 56px 34px; min-height: 0; flex: 1; }
 .anfaenge { flex: 1; display: flex; justify-content: center; align-items: center; gap: 56px; }
 .anfang { width: 560px; padding: 0; border: 0; background: none; text-align: left; }
 .anfang .blatt { gap: 14px; padding: 22px 22px 30px; }
@@ -635,11 +635,7 @@ button.lagerschild.frei, button.wandschild.frei { border-style: dashed; opacity:
 
 /* ---- World Mode: Rahmen und die Seiten zu den Leuten (WM-SEITEN Teil C) ---- */
 .g104 { width: 104px; height: 104px; } .buchstabe { display: grid; place-items: center; flex: none; background: #6F858E; color: var(--tinte); font-family: var(--schmal); font-weight: 700; border-radius: 50%; } .g36.buchstabe { font-size: 20px; } .g104.buchstabe { font-size: 52px; }
-.wm .leiste { gap: 28px; } .wm .leiste strong { color: var(--weiss); font-weight: 600; } .offenezahl { margin-left: auto; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 12px; display: grid; place-items: center; background: var(--achtung); color: var(--schiefer); font-family: "Barlow", sans-serif; font-size: 14px; letter-spacing: 0; }
-.spulen:disabled { background: #252C31; border-color: var(--kante); color: #78848B; }
-.angehalten { flex: none; display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 7px 28px; background: rgba(232, 174, 92, 0.14); border-bottom: 1px solid var(--kante); color: var(--achtung); font-weight: 500; }
 .wmseite { flex: 1; min-height: 0; padding: 18px 28px 26px; display: flex; flex-direction: column; gap: 16px; overflow: hidden; } .wmseite p { line-height: 1.4; }
-.wmfrage { gap: 12px; } .wmfrage .knoepfe { flex-wrap: wrap; }
 .wmseite input { height: 42px; padding: 0 13px; border-radius: 4px; border: 1px solid var(--rand); background: #20262B; font-size: 16px; user-select: text; min-width: 0; } .wmseite input::placeholder { color: #8B979E; }
 .wmseite .kasten.eng { padding: 16px 20px; gap: 9px; }
 .reiter.hell { gap: 8px; } .reiter.hell button { height: 40px; padding: 0 14px; border-color: var(--rand); font-size: 15px; } .reiter.hell button[aria-pressed="true"] { background: var(--sand); border-color: var(--sand); color: var(--schiefer); font-weight: 600; }
@@ -652,7 +648,7 @@ button.lagerschild.frei, button.wandschild.frei { border-style: dashed; opacity:
 .profilspalten { flex: 1; min-height: 0; display: grid; grid-template-columns: 492px 1fr; gap: 18px; } .profilspalten.einspaltig { grid-template-columns: 1fr; } .kaesten { min-height: 0; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; } .kaesten .kasten { flex: none; }
 .faehigkasten { min-height: 0; padding: 16px 20px; } .koennen { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-evenly; } .kann { display: flex; align-items: center; gap: 12px; min-height: 28px; } .kann .name { width: 142px; flex: none; color: var(--hell); } .balken { display: flex; gap: 3px; } .balken i { width: 22px; height: 15px; border-radius: 2px; background: #3A444A; } .balken .voll { background: #8FB4C4; } .kann .wert { margin-left: auto; text-align: right; font-weight: 600; } .koennen.erklaert .name { width: 30px; } .koennen.erklaert .wert { margin-left: 0; text-align: left; font-weight: 400; }
 .rostet { flex: none; display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 11px; border-top: 1px solid var(--kastenrand); } .rostet div { display: flex; align-items: center; gap: 8px; font-size: 15px; }
-.marken.rund { gap: 7px; } .marken.rund span { border-radius: 16px; padding: 4px 12px; } .marken.rund .offen { border-style: dashed; color: var(--leise); } .paar.nachlinks { justify-content: flex-start; } .paar.nachlinks .name { width: 72px; flex: none; } .paar.nachlinks .wert { text-align: left; }
+.marken.rund { gap: 7px; } .marken.rund span { border-radius: 16px; padding: 4px 12px; } .marken.rund .ungewiss { border-style: dashed; color: var(--leise); } .paar.nachlinks { justify-content: flex-start; } .paar.nachlinks .name { width: 72px; flex: none; } .paar.nachlinks .wert { text-align: left; }
 .tourzeile { display: flex; gap: 12px; } .tourzeile span:first-child { width: 42px; flex: none; } .tourzeile span:nth-child(2) { flex: 1; min-width: 0; } .tourzeile span:last-child { text-align: right; max-width: 48%; }
 .geschichte { flex: 1; min-height: 0; padding: 0 20px 10px; } .gzeilen { flex: 1; min-height: 0; overflow-y: auto; } .gzeilen > p { padding: 16px 0; } .gz { display: grid; grid-template-columns: 132px minmax(0, 1fr) 220px 190px 76px; gap: 12px; align-items: center; min-height: 41px; padding: 3px 0; border-bottom: 1px solid var(--kante); } .gz.breit { grid-template-columns: 132px minmax(0, 1fr) 76px; } .gz > :last-child { justify-self: end; } .gz .klein { height: 33px; }
 .gz.oben { position: sticky; top: 0; background: #2A3137; min-height: 46px; font-size: 15px; color: var(--hell); border-color: var(--rand); } .sortiert, .gz.oben button, .az.oben button { display: flex; align-items: center; gap: 5px; padding: 0; border: 0; background: none; font-size: 15px; text-align: left; } .sortiert { font-weight: 600; color: var(--weiss); } .gz.tour .was { font-weight: 600; } .gz.leben .was { color: #E2C37D; }

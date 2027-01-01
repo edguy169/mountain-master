@@ -53,7 +53,7 @@ public sealed partial class Zeitthema
         return null;
     }
 
-    public void BrichAb(Fahrt f) { if (f.Stand == Fahrtstand.AmBerg && !HoltSieWeg(f)) BeendeBerg(f, Bergergebnis.Umgekehrt); }
+    public void BrichAb(Fahrt f) { if (f.Stand == Fahrtstand.AmBerg && !K.Seiten.BringtHeim(f) && !HoltSieWeg(f)) BeendeBerg(f, Bergergebnis.Umgekehrt); }
     private void WocheDesSpielers(Fahrt f) { Merke(K.Heute.AddDays(7), "zeit/woche", 0, f.Nr); if (!_entfuehrt.ContainsKey(f.Nr) && !_trifft.ContainsKey(f.Nr) && Wurf(f.Ziel, K.Heute) is { } art) Trifft(f, art); }
 
     private void Trifft(Fahrt f, Zwischenfallart art)

@@ -33,4 +33,10 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 | 5F | World Mode, Rest von Liste 3, Zweig redwm |
 | 5D | World Mode, Gegenprüfer, Zweig redwm (seit etwa 10:37 Uhr) |
 
-Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), S6, WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
+TEXTE: Proberunden fertig, wartet auf TEXTWERTE. Prompt ausgegeben (11:33 Uhr): S4c, `AUFTRAG_TEXTWERTE.md`, danach Funde des World Mode beheben.
+
+S6: Entwürfe angenommen, Prompt zum Bauen ausgegeben (11:37 Uhr, Teil D samt Seiten aus Teil A).
+
+Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
+
+**Grenzwerte gekürzt (Auftraggeber, 01.01.2027, 11:41 Uhr).** 5F: nur noch Geld und Verbote, dann abgeben. 5H: nur Leben, Essen und Sauerstoff, Zeiten, Verbote. Der Rest wird nicht einzeln geprüft, das brachte 1 Fund auf 259 Stellen.

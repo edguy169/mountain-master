@@ -240,12 +240,15 @@ public sealed partial class Zeitthema
         f.TageZurueck += NochGefangen(f); base.BeendeBerg(f, ergebnis);
     }
 
+    private void Lernen(Fahrt f, Bergtour t) { var k = K.Kern; foreach (var (wer, was) in FernR.Gelernt(t.Verlauf, k.Gelaende!, t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(), f.Leiter)) if (was.Length > 0 && f.Leute.Contains(wer) && K.Bestand.Lebt(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
+    public void NachVersuch() { if (_hier.Length > 0 && K.SpielerAmBerg is { } f && K.Kern.Bergtour is { Verlauf.Stuecke.Count: > 0, Verlauf.Expedition: false } t) K.Verteiler.Schritt(() => { Lernen(f, t); Einsaetze(f); Anlaesse(f, VomKern(f).Concat(Fernlauf.Hilfe(t.Verlauf)).ToArray()); Lawinen(f, Array.Empty<Tourlawine>()); }); }
+
     /// <summary>Was die Tour des Spielers mit ihm und seinen Leuten gemacht hat. Es steht in ihren Körpern und in dem, was sie voneinander halten, egal ob es eine Tour oder eine Expedition war (Anfrage 2).</summary>
     private void SpielerFolgen(Fahrt f, Bergergebnis e)
     {
         var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray();
         if (k.Lernbuch is { } lb) foreach (var (wer, was) in lb.Fertig()) { if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
-        else if (k.Bergtour is { Fertig: true, Verlauf.Expedition: false } t) foreach (var (wer, was) in FernR.Gelernt(t.Verlauf, k.Gelaende!, t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(), f.Leiter)) if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was));
+        else if (k.Bergtour is { Fertig: true, Verlauf.Expedition: false } t) Lernen(f, t);
         foreach (int w in leute)
         {
             var x = k.Koerper(w); if (x.Tot) { K.Leute.Stirbt(w, k.Verschollene.Verschwunden.Any(v => v.Nummer == w) ? Todesart.Verschollen : Todesart.AmBerg, f.Ziel, x.Ursache); continue; }

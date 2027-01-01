@@ -23,7 +23,6 @@ public sealed partial class Seitenthema
     /// <summary>Wer einmal der Spieler war. Von ihm bleibt alles stehen, auch wenn jemand anderes weiterspielt.</summary>
     private readonly SortedSet<int> _gespielt = new();
 
-    public override int Version => 1;
     /// <summary>Nach dem Tod oder dem Aufhören hat der Spieler Beenden gewählt. Danach spielt in dieser Welt niemand mehr weiter.</summary>
     public bool Beendet { get; private set; }
     /// <summary>Der Tod ist endgültig, und das Spiel speichert von selbst (P22). Gewählt auf der Seite New career.</summary>
@@ -38,7 +37,7 @@ public sealed partial class Seitenthema
     public IReadOnlyList<Lebensereignis> Leben(int wer) => _leben.Finde(wer)?.Liste ?? (IReadOnlyList<Lebensereignis>)Array.Empty<Lebensereignis>();
     public bool WarSpieler(int wer) => wer == K.Spieler || _gespielt.Contains(wer);
 
-    protected override void Verbinde()
+    private void VerbindeLeben()
     {
         _leben = NeueAngaben("leben", (Lebenslauf l) => l.Schreibe(), Lebenslauf.Lies);
         Auf<Zusammengekommen>(m => Beide(m.Wer, m.Partner, Momentart.Zusammen)); Auf<Geheiratet>(m => Beide(m.Wer, m.Partner, Momentart.Hochzeit)); Auf<Getrennt>(m => Beide(m.Wer, m.Partner, Momentart.Getrennt));
@@ -67,6 +66,6 @@ public sealed partial class Seitenthema
         // Was der alte von seinen Freunden wusste, weiß der neue nicht
         _gespielt.Add(alt); Beendet = false; _nachspiel.Clear(); foreach (var p in K.Bestand.Alle) if (!_gespielt.Contains(p.Nummer) && _leben.Finde(p.Nummer) is { } l && l.Liste.RemoveAll(e => e.Art is not (Momentart.Ehrung or Momentart.Halbrente or Momentart.Aufgehoert or Momentart.Comeback or Momentart.Buch or Momentart.Film or Momentart.Tod)) > 0 && l.Liste.Count == 0) _leben.Entferne(p.Nummer);
     }
-    protected override void Schreibe(JsonObject teil) { if (_gespielt.Count > 0) teil["gespielt"] = new JsonArray(_gespielt.Select(x => (JsonNode?)x).ToArray()); if (Beendet) teil["beendet"] = true; if (Endgueltig) teil["endgueltig"] = true; if (_nachspiel.Count > 0) teil["nachspiel"] = new JsonArray(_nachspiel.Select(z => (JsonNode?)new JsonArray(z.Tag?.DayNumber ?? 0, Textstand.Schreibe(z.Text))).ToArray()); }
-    protected override void Lies(JsonObject teil) { foreach (var n in teil["gespielt"]?.AsArray() ?? new JsonArray()) _gespielt.Add(n!.GetValue<int>()); Beendet = teil["beendet"]?.GetValue<bool>() ?? false; Endgueltig = teil["endgueltig"]?.GetValue<bool>() ?? false; foreach (var n in teil["nachspiel"]?.AsArray() ?? new JsonArray()) _nachspiel.Add((n![0]!.GetValue<int>() is > 0 and var t ? DateOnly.FromDayNumber(t) : null, Textstand.Lies(n[1]!.AsArray()))); }
+    private void SchreibeLeben(JsonObject teil) { if (_gespielt.Count > 0) teil["gespielt"] = new JsonArray(_gespielt.Select(x => (JsonNode?)x).ToArray()); if (Beendet) teil["beendet"] = true; if (Endgueltig) teil["endgueltig"] = true; if (_nachspiel.Count > 0) teil["nachspiel"] = new JsonArray(_nachspiel.Select(z => (JsonNode?)new JsonArray(z.Tag?.DayNumber ?? 0, Textstand.Schreibe(z.Text))).ToArray()); }
+    private void LiesLeben(JsonObject teil) { foreach (var n in teil["gespielt"]?.AsArray() ?? new JsonArray()) _gespielt.Add(n!.GetValue<int>()); Beendet = teil["beendet"]?.GetValue<bool>() ?? false; Endgueltig = teil["endgueltig"]?.GetValue<bool>() ?? false; foreach (var n in teil["nachspiel"]?.AsArray() ?? new JsonArray()) _nachspiel.Add((n![0]!.GetValue<int>() is > 0 and var t ? DateOnly.FromDayNumber(t) : null, Textstand.Lies(n[1]!.AsArray()))); }
 }

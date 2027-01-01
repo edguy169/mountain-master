@@ -23,7 +23,7 @@ async def jede(neu,ok,ordner,stand,tun):
 
 async def leben(neu,ok,ordner):
     async def tun(s,g,ok,bild,wie):
-        await s.klick(merk='laden',nach='karriere_zuhause');await bild('rahmen');await s.klick(merk='navkarriere_person',nach='karriere_person');await bild('climbers_you')
+        await s.klick(merk='laden',nach='karriere_zuhause');await s.klick(merk='navkarriere_person',nach='karriere_person');await bild('climbers_you')
         ok(await g.locator('.balken .voll').count()>0,f'{wie}: eigenes Können mit Balken')
         await s.klick(merk='zahlen');await bild('climbers_numbers');await s.klick(merk='zahlen')
         await s.klick(merk='reiter_geschichte');await bild('your_history');await s.klick(merk='nur_tagebuch');await bild('diary');await s.klick(merk='nur_leben');await bild('your_life');await s.klick(merk='nur_alles');await s.klick(merk='umdrehen')
@@ -43,7 +43,7 @@ async def leben(neu,ok,ordner):
         await g.locator('.azeilen .az:not(.oben)').nth(1).click();await s.steht('karriere_person');await bild('climbers_famous');await s.klick(merk='alle',nach='karriere_alle')
         await s.klick(merk='nur_tot');await g.locator('.azeilen .az:not(.oben)').first.click();await s.steht('karriere_person');await bild('climber_dead_profile');await s.klick(merk='reiter_geschichte');await bild('climber_dead_history')
         await s.klick(merk='ich');ok(await s.text('.wertext h1')==await s.text('.nav .ich span:last-child'),f'{wie}: das eigene Bild führt zu einem selbst')
-        vorher=await s.text('.datum');await s.klick(merk='vor_tag');ok(await s.text('.datum')!=vorher,f'{wie}: ein Tag weiter');await s.klick(merk='vor_bis');await bild('stopped')
+        vorher=await s.text('.datum');await s.klick(merk='tag');ok(await s.text('.datum')!=vorher,f'{wie}: ein Tag weiter');await s.klick(merk='bis');await bild('stopped')
         await s.klick(merk='menue',nach='menue');await s.pruefe(f'{wie} Menü')
     await jede(neu,ok,ordner,'leben',tun)
 
@@ -56,7 +56,9 @@ async def ende(neu,ok,ordner):
         # Jemand Neues in derselben Welt, und der Alte bleibt zum Nachlesen
         if wie.endswith('1920'):
             await s.klick(merk='neu',nach='heimat');await bild('new_climber')
-            for x in('aussehen','talent','charakter','karriere_zuhause'):await s.klick(css='.fuss .haupt',nach=x);await s.pruefe(f'{wie} {x}')
+            for x in('aussehen','talent','charakter','karriere_zuhause'):
+                await s.klick(css='.fuss .haupt',nach=x)
+                if x!='karriere_zuhause':await s.pruefe(f'{wie} {x}')      # Zuhause hat seine eigene Probe
             await s.klick(merk='ich',nach='karriere_person');await bild('new_in_old_world')
         else:
             await s.klick(merk='beenden');await s.klick(merk='ja');await bild('ended');await s.klick(merk='danach');await bild('what_happened_after');await s.klick(merk='danach');await s.klick(merk='start',nach='start')
@@ -76,7 +78,9 @@ async def anfang(neu,ok,ordner):
             if await g.locator('[data-merk=geld1]').count():break
             await s.klick(merk='land1')
         await s.klick(merk='geld1');await s.klick(merk='beruf1');await bild('start_as_adult')
-        for x in('aussehen','talent','charakter','karriere_zuhause'):await s.klick(css='.fuss .haupt',nach=x);await s.pruefe(f'{wie} {x}')
-        await s.klick(merk='ich',nach='karriere_person');await bild('first_day');await s.klick(merk='vor_woche')
+        for x in('aussehen','talent','charakter','karriere_zuhause'):
+            await s.klick(css='.fuss .haupt',nach=x)
+            if x!='karriere_zuhause':await s.pruefe(f'{wie} {x}')
+        await s.klick(merk='ich',nach='karriere_person');await bild('first_day');await s.klick(merk='woche')
     await jede(neu,ok,ordner,None,tun)
 WM_LEUTE=[('wm_leute_leben',leben),('wm_leute_ende',ende),('wm_leute_kind',kind),('wm_leute_anfang',anfang)]

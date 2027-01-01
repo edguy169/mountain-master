@@ -132,6 +132,7 @@ public static class LeuteseitenTests
         s.Tu("zurueck"); Ist.Gleich(Seitennamen.Karriere, s.Seite, "zurück zur Wahl"); s.Tu("erwachsen"); JsonNode Zeile(string id) => s.Werte["zeilen"]!.AsArray().First(z => z!["id"]!.GetValue<string>() == id)!;
         var alter = new HashSet<string>(); for (int i = 0; i < 12; i++) { alter.Add(Zeile("alter")["wert"]!.GetValue<string>()); s.Tu("zeile_aendern", new() { ["zeile"] = "alter", ["richtung"] = 1 }); } Ist.Gleich("18,19,20,21,22,23", string.Join(",", alter.Order()), "18 bis 23"); Ist.Wahr(s.Werte["zeilen"]!.AsArray().Any(z => z!["id"]!.GetValue<string>() == "beruf"), "Beruf");
         for (int i = 0; i < 4; i++) s.Tu("zeile_aendern", new() { ["zeile"] = "geld", ["richtung"] = 1 }); string geld = Zeile("geld")["wert"]!.GetValue<string>(); Ist.Wahr(geld.Contains('2'), geld); Baue(s); var k = kern.Karrierewelt!; Ist.Gleich(Karriereseitennamen.Zuhause, s.Seite, "zuhause"); Ist.Gleich(2000, k.Geld.Konto(k.Spieler), "Startgeld");
+        s.Tu("weiter", new() { ["tage"] = 7 }); s.Oeffne(Seitennamen.Start); s.Tu("einstellungen"); Ist.Gleich(Seitennamen.Einstellungen, s.Seite, "die Einstellungen gehen auf");
         Ist.Wahr(kern.SpeichertVonSelbst && !kern.Lade(), "gespeichert wird von selbst, laden geht nicht"); Ist.Wahr(((Seitenthema)Weltprobe.NachDemLaden(k).Seiten).Endgueltig, "und das steht im Spielstand");
     }
 

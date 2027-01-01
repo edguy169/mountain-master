@@ -88,6 +88,7 @@ public sealed partial class Spielkern
     /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
     private string SeiteNachDemLaden(string gespeichert)
     {
+        if (Karrierewelt is not null && !Werte.TourLaeuft) return Werte.KarriereNachLaden(gespeichert);
         if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Werte.KinderNachLaden(gespeichert);
         if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste || gespeichert == Seitennamen.Route && Werte.KannWechseln && Werte.Berg3D is not null || gespeichert == Seitennamen.Team && Werte.Umbesetzt ? gespeichert : Werte.TourSeite;
         bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);

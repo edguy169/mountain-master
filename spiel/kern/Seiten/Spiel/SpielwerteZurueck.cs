@@ -15,8 +15,8 @@ public sealed partial class Spielwerte
     /// <summary>Eine Tour ohne Lager ist zu Ende. Sind sie heil unten, fragt das Spiel, was noch kommt, sonst ist Schluss.</summary>
     private string ZurueckOderSchluss()
     {
-        if (!DarfBleiben || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
-        StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
+        if (!DarfBleiben || InKarriere && Gruppe is { WarOben: true } || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
+        if (MeineFahrt is not null) Kw!.Zeit.NachVersuch(); StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
         var vorher = _kern.Bergtour!.Verlauf.Unten(ende); _t.Unterwegs = false; (_t.TageGewartet, _t.TageErkundet) = vorher;
         foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) Streiche(n);
         StelleTour(ende, false); BisHeute(ende); _t.Zurueck = true; return Seitennamen.Expedition;
@@ -41,16 +41,16 @@ public sealed partial class Spielwerte
     {
         _t.Zurueck = false; if (_t.Expedition) { Ex!.FahrHeim(); return NachTag(); }
         if (_t.Letzter is null || _kern.Bergtour!.Verlauf.Stuecke.Count > 0) return Beende();
-        _t.NurGemerkt = true; MerkeLawinen(); _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        _t.NurGemerkt = true; MerkeLawinen(); _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     /// <summary>Die Knöpfe dazu: noch ein Ziel, eine andere Route, mit anderen Leuten, nach Hause.</summary>
     private List<(string, Func<string>)> Weitermachen(bool heim)
     {
         var l = new List<(string, Func<string>)>();
-        if (Berge(Gebiet).Count() > 1) l.Add((T("seite.zurueck_anderer_berg"), () => Frage(NaechstesZiel)));
+        if (!InKarriere && Berge(Gebiet).Count() > 1) l.Add((T("seite.zurueck_anderer_berg"), () => Frage(NaechstesZiel)));
         if (Ex is not null && KannWechseln) l.Add((T("seite.grund_andere_route"), RouteSuchen));          // ohne Lager steht der Knopf schon darunter
-        if (Ex is null || Ex.Leiter == _t.Ich) l.Add((T("seite.zurueck_andere_leute"), Umbesetzen));
+        if (!InKarriere && (Ex is null || Ex.Leiter == _t.Ich)) l.Add((T("seite.zurueck_andere_leute"), Umbesetzen));
         if (heim) l.Add((T("seite.spiel_heimfahren"), NachHause));
         return l;
     }
@@ -89,7 +89,7 @@ public sealed partial class Spielwerte
         int heim = _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt; var schon = new List<List<int>> { Wegfelder(g.Ab).ToList() };
         // Zur Wahl stehen nur Wege, die man wirklich hinunter nimmt: der eigene und die üblichen Abstiege, nicht jede Linie durch die Wand
         var eigen = g.Auf.Hinunter(); if (!_t.Expedition && schon.All(s => !s.SequenceEqual(Wegfelder(eigen)))) { schon.Add(Wegfelder(eigen).ToList()); aus.Add((T("seite.abstieg_eigen"), eigen, false)); }
-        foreach (var r in Reiseziele.Bekannte(Berg, _z.Jahr).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true }))
+        foreach (var r in Bekannte(Berg).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true }))
         {
             var w = _kern.GewaehlterAbstieg(g.Auf, g.Ab, r.Id); if (ReferenceEquals(w, g.Ab)) continue; bool drueben = Abgeschnitten(w, heim) || !_t.Expedition && EndetImTal(w, heim); var felder = Wegfelder(w).ToList();
             if (_t.Expedition && !AndereSeite(w, heim) || schon.Any(s => s.SequenceEqual(felder))) continue; schon.Add(felder); aus.Add((Routenname(r.Id)!, w, drueben));

@@ -1,177 +1,146 @@
-/* Der World Mode: der gemeinsame Rahmen für alle seine Seiten und die Seiten zu den Leuten (WM-SEITEN Teil C): Climbers, All climbers und das Karriereende.
-   Hier steht kein Text und keine Regel. Jede Seite im World Mode baut sich mit B.karriere(name, werte, inhalt) in diesen Rahmen. */
+/* Die Seiten des World Mode aus Teil B: Zuhause, eine Frage, Planung, Tour planen, eine Fahrt und die Reise.
+   Alle sind aus Kästen mit Zeilen und Knöpfen gebaut, die fertig vom Kern kommen. Klicks gehen nur als Auswahl an den Kern. */
 (function () {
   'use strict';
 
   var B = window.Bau, h = B.h, t = B.t;
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
-  var NAV = { karriere_zuhause: 'haus', karriere_welt: 'berge', karriere_person: 'leute', karriere_vorhaben: 'plan' };
 
-  /** Menü links, Leiste oben mit Datum, Geld und den drei Knöpfen zum Vorspulen, darunter der Inhalt. */
-  B.karriere = function (seite, d, inhalt) {
-    var k = d.kopf, zuhause = k.lage === 'zuhause';
-    function vor(text, art, daten, haupt) { return h('button', haupt ? '.spulen.haupt' : '.spulen', { bei: s(seite, art, daten), aus: !zuhause, merk: 'vor_' + text }, haupt ? [t('seite.alle_wm_' + text), B.zeichen('vor', 18, 1.9)] : t('seite.alle_wm_' + text)); }
-    return h('div', '.tour.wm', null, [
+  // ---- Rahmen: links das Menü, oben Datum, Ort, Geld und die Zeit ----
+  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_person: 'leute', karriere_vorhaben: 'plan' };
+  function rahmen(seite, d, inhalt) {
+    var k = d.kopf, z = k.zeit;
+    return h('div', '.tour.karriere', null, [
       h('nav', '.nav', { 'aria-label': t('seite.alle_nav') }, [
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
-        k.seiten.map(function (p) { return h('button', p.an ? '.navknopf.an' : '.navknopf', { bei: s(seite, 'seite', { id: p.id }), merk: 'nav' + p.id, 'aria-current': p.an ? 'page' : null }, [B.zeichen(NAV[p.id], 22, 1.7), p.name, p.offen ? h('span', '.offenezahl', null, String(p.offen)) : null]); }),
-        h('button', '.ich', { bei: s(seite, 'ich'), merk: 'ich' }, [k.gesicht.schluessel ? B.gesicht(k.gesicht, '.rundbild.g52') : null, h('span', '', null, k.name)])
+        k.seiten.map(function (p) { return h('button', p.an ? '.navknopf.an' : '.navknopf', { bei: s(seite, 'seite', { id: p.id }), merk: 'nav' + p.id, 'aria-current': p.an ? 'page' : null }, [B.zeichen(NAVZEICHEN[p.id], 22, 1.7), p.name]); }),
+        h('button', '.ich', { bei: s(seite, 'ich'), merk: 'ich' }, [k.gesicht.farbe ? B.gesicht(k.gesicht, '.rundbild.g52') : null, h('span', '', null, k.name)])
       ]),
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
-          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort),
-          k.geld ? h('div', '.geld', null, [t('seite.alle_wm_geld') + ' ', h('strong', '', null, t('seite.alle_wm_betrag', { betrag: k.geld }))]) : null,
-          k.vorbei ? null : h('span', '.stand.art-' + (k.gesund ? 'ok' : 'achtung'), null, [B.zeichen(k.gesund ? 'ok' : 'warn', 16, 2), t(k.gesund ? 'seite.alle_wm_gesund' : 'seite.alle_wm_krank')]),
+          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld),
           h('div', '.rechtsoben', null, [
-            k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.spulen.haupt', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.9)]) : [vor('tag', 'weiter', { tage: 1 }), vor('woche', 'weiter', { tage: 7 }), vor('bis', 'bis_etwas_passiert', {}, true)],
+            k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
+            k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
+            h('button', '.zeitknopf', { bei: s(seite, 'bis_etwas_passiert'), aus: !z.frei, merk: 'bis' }, [z.bis, B.zeichen('vor', 18, 1.8)])],
             h('button', '.menuezeichen', { bei: s(seite, 'menue'), beschriftung: t('seite.alle_menue'), merk: 'menue' }, B.zeichen('menue', 22, 1.7))
           ])
         ]),
-        k.halte.length || !zuhause && !k.vorbei ? h('div', '.angehalten', null, [B.zeichen('warn', 17, 1.9), h('span', '', null, !zuhause ? t('seite.alle_wm_' + (k.lage === 'berg' ? 'berg' : 'unterwegs')) : k.halte.map(function (x) { return x.text; }).join(' '))]) : null,
+        k.halte.length ? h('div', '.halte', { role: 'status' }, k.halte.map(function (x) { return h('span', '', null, x.text); })) : null,
         inhalt
       ])
     ]);
-  };
+  }
 
-  function kasten(titel, rechts, kinder, klasse) { return h('section', '.kasten' + (klasse || ''), null, [h('div', '.kastenkopf', null, [h('h2', '', null, titel), rechts]), kinder]); }
-  function weiter(text, bei, merk) { return h('button', '.weiter', { bei: bei, merk: merk }, [text, B.zeichen('vor', 16, 1.7)]); }
-  function wert(z) { return h('span', '.wert' + (z.art && z.art !== 'links' ? '.art-' + z.art : ''), null, z.wert); }
-  function suchfeld(seite, text, wer) { return B.namensfeld(text, wer, 'suche', function (x) { Bruecke.senden(seite, 'suchen', { text: x }); }); }
+  /** Für die Seiten in den anderen Dateien. */
+  B.karriere = rahmen;
 
-  // ---- Solange eine Seite noch nicht gebaut ist, steht wenigstens da, was auf eine Antwort wartet. Wer sie baut, setzt seine eigene darüber ----
-  ['karriere_zuhause', 'karriere_welt', 'karriere_vorhaben'].forEach(function (n) {
-    B.seiten[n] = function (d) {
-      return B.karriere(n, d, h('main', '.wmseite', { id: 'wm_' + n }, (d.fragen || []).map(function (f) {
-        return h('section', '.kasten.wmfrage', null, [h('p', '', null, f.text), h('div', '.knoepfe', null, f.antworten.map(function (a, i) { return h('button', '.klein', { bei: s(n, 'antworten', { nr: f.nr, wahl: i }), merk: 'frage' + f.nr + '_' + i }, a); }))]);
-      })));
-    };
-  });
+  // ---- Das aufgeklebte Foto ----
+  function umriss(f) {
+    if (!f.umriss || f.umriss.length < 2) return null;
+    var e = B.svg('svg', { viewBox: '0 0 320 200', class: 'umriss', 'aria-hidden': 'true' });
+    e.appendChild(B.svg('path', { d: B.pfad(f.umriss.map(function (p) { return [Math.round(20 + p[0] * 280), Math.round(185 - p[1] * 165)]; })) })); return e;
+  }
+  /** Erst steht der Umriss der Route da, das Foto aus der 3D-Ansicht kommt dazu, sobald es gezeichnet ist. */
+  function foto(f, klasse) {
+    if (!f) return null;
+    var platz = h('div', '.abzug', null, umriss(f)), bild = h('figure', '.foto' + (klasse || ''), null, [platz, h('figcaption', '.hand', null, f.titel)]);
+    function hole() { window.Berg3D.foto(f).then(function (u) { if (u) { platz.textContent = ''; platz.appendChild(h('img', '', { src: u, alt: f.titel, draggable: 'false' })); document.body.setAttribute('data-foto', f.ziel); } }); }
+    if (f.ordner) { if (window.Berg3D) hole(); else window.addEventListener('berg3d-da', hole, { once: true }); }
+    return bild;
+  }
 
-  // ---- Climbers ----
-  var P = 'karriere_person';
-  function links(d) {
-    return h('section', '.kasten.leuteliste', null, [
-      suchfeld(P, t('karriere_person.suchen'), d.suche),
-      h('div', '.leute', { id: 'leute' }, d.gruppen.map(function (g) {
-        return [g.titel ? h('div', '.gruppentitel', null, g.titel) : null, g.leute.map(function (l) {
-          return h('button', l.an ? '.einer.an' : '.einer', { bei: s(P, 'person', { id: l.id }), merk: 'einer' + l.id }, [
-            l.gesicht ? B.gesicht(l.gesicht, '.rundbild.g36', true) : h('span', '.rundbild.g36.buchstabe', null, l.name.charAt(0)),
-            h('span', '', null, [h('strong', '', null, l.name), l.was || l.neu ? h('span', '.was', null, [l.was, l.was && l.neu ? ', ' : '', l.neu ? h('span', '.art-achtung', null, l.neu) : null]) : null])
-          ]);
-        })];
-      })),
-      h('div', '.leutefuss', null, weiter(t('karriere_person.alle'), s(P, 'alle'), 'alle'))
-    ]);
+  // ---- Kästen ----
+  function knopf(seite, k, papier) {
+    var e = h('button', papier ? k.haupt ? '.tinte.haupt' : '.tinte' : k.haupt ? '.klein.wichtig' : '.klein', { bei: s(seite, 'knopf', { id: k.id }), aus: !!k.grund, merk: 'k' + k.id, title: k.grund || null }, k.text);
+    return k.grund ? h('span', '.gesperrt', null, [e, h('span', '.grund', null, k.grund)]) : e;
   }
-  function oben(p) {
-    return B.papier('.werkopf', [
-      p.gesicht.schluessel ? B.gesicht(p.gesicht, '.rundbild.g104') : h('span', '.rundbild.g104.buchstabe', null, p.anfang),
-      h('div', '.wertext', null, [
-        h('h1', '', null, [p.name, p.stern ? B.zeichen('stern', 24, 1.6) : null]), h('p', '', null, p.unter),
-        h('div', '.werwerte', null, p.werte.map(function (w) { return h('div', '', null, [h('span', '', null, w.name), h('strong', '', null, w.wert)]); }))
-      ])
-    ]);
+  function wert(z) { return z.wert ? h('span', '.wert' + (z.art ? '.art-' + z.art : ''), null, [z.art === 'achtung' ? B.zeichen('warn', 16, 2) : z.art === 'ok' ? B.zeichen('ok', 16, 2) : null, z.wert]) : null; }
+  function zeile(seite, z, papier) {
+    if (z.pfeile) return h('div', '.reihe.waehlen', null, [B.zeile({ id: z.id, name: z.name, wert: z.wert, frei: true, liste: z.liste, stelle: z.stelle }, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(seite, 'zeile_waehlen', { zeile: id, nr: nr }); }), z.art === 'achtung' ? B.zeichen('warn', 18, 2, 'achtung') : null, z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
+    return h('div', '.reihe' + (z.wert ? '' : '.satz') + (z.art && !z.wert ? '.art-' + z.art : ''), null, [z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40') : null, h('span', '.name', null, z.name), wert(z), z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
   }
-  function koennen(f) {
-    return kasten(t('karriere_person.koennen'), f.kann_erklaeren ? weiter(t(f.erklaert ? 'karriere_person.zahlen_zu' : 'karriere_person.zahlen'), s(P, 'zahlen'), 'zahlen') : h('span', '.leise', null, f.hinweis), [
-      h('div', '.koennen' + (f.erklaert ? '.erklaert' : ''), null, f.zeilen.map(function (z) {
-        var balken = []; for (var i = 0; i < 10; i++) balken.push(h('i', i < z.balken ? '.voll' : ''));
-        return h('div', '.kann', null, [h('span', '.name', null, z.name), z.balken >= 0 ? h('span', '.balken', { 'aria-hidden': 'true' }, balken) : null, h('span', '.wert' + (z.achtung ? '.art-achtung' : ''), null, z.wert)]);
-      })),
-      f.warnungen.length ? h('div', '.rostet', null, f.warnungen.map(function (w) { return h('div', '.art-achtung', null, [B.zeichen('warn', 16, 1.9), w]); })) : null
-    ], '.faehigkasten');
+  function suchfeld(seite, b) {
+    var e = h('input', '.suche', { type: 'text', value: b.suche, maxlength: 60, spellcheck: 'false', placeholder: b.titel, 'aria-label': b.titel, merk: 'suche' }), warte = 0;
+    e.addEventListener('input', function () { clearTimeout(warte); warte = setTimeout(function () { Bruecke.senden(seite, 'suchen', { text: e.value }); }, 300); }); return e;
   }
-  function rechterKasten(k) {
-    return kasten(k.titel, null, [
-      k.marken.length ? h('div', '.marken.rund', null, k.marken.map(function (m) { return h('span', m.offen ? '.offen' : '', null, m.text); })) : null,
-      k.zeilen.map(function (z) { return h('div', z.art === 'links' ? '.paar.nachlinks' : '.paar', null, [h('span', '.name', null, z.name), wert(z)]); }),
-      k.saetze.map(function (x) { return h('p', '', null, x); }),
-      k.touren.map(function (x) { return h('div', '.tourzeile', null, [h('span', '.leise', null, x.jahr), h('span', '', null, x.was), h('span', '.leise', null, x.mit ? t('karriere_person.mit', { wer: x.mit }) : '')]); })
-    ], '.eng');
+  /** Ein Kasten oder ein Blatt Papier. */
+  function kasten(seite, b, mehr) {
+    if (!b) return null;
+    var innen = [
+      b.titel ? b.papier ? h('h2', '', null, b.titel) : h('div', '.kastenkopf', null, h('h2', '', null, b.titel)) : null,
+      b.foto && b.papier ? foto(b.foto) : null,
+      b.text.length ? h('div', '.saetze', null, b.text.map(function (x) { return h('p', '', null, x); })) : null,
+      b.suche !== undefined ? suchfeld(seite, b) : null, mehr || null,
+      b.zeilen.length ? h('div', '.reihen', { id: 'reihen_' + b.id }, b.zeilen.map(function (z) { return zeile(seite, z, b.papier); })) : null,
+      b.knoepfe.length ? h('div', '.unten', null, b.knoepfe.map(function (k) { return knopf(seite, k, b.papier); })) : null
+    ];
+    return b.papier ? h('section', '.papier.block.b-' + b.id, null, h('div', '.blatt', null, innen)) : h('section', '.kasten.block.b-' + b.id, null, innen);
   }
-  function geschichte(g) {
-    var mit = g.zeilen.some(function (z) { return z.mit || z.wie; });
-    return h('section', '.kasten.geschichte', null, [
-      h('div', '.gzeilen', { id: 'geschichte' }, [h('div', '.gz.oben', null, [h('button', '.sortiert', { bei: s(P, 'umdrehen'), merk: 'umdrehen' }, [t('karriere_person.wann'), B.zeichen(g.auf ? 'oben' : 'unten', 15, 2)]), h('span', '', null, t('karriere_person.was')), h('span', '', null, mit ? t('karriere_person.mit_wem') : ''), h('span', '', null, mit ? t('karriere_person.wie') : ''), h('span')]),
-        g.leer ? h('p', '.leise', null, g.leer) : g.zeilen.map(function (z) {
-        return h('div', '.gz.' + z.art + (z.mit || z.wie ? '' : '.breit'), null, [h('span', '', null, z.wann), h('span', '.was', null, z.was), z.mit || z.wie ? [h('span', '', null, z.mit), h('span', z.farbe ? '.art-' + z.farbe : '', null, z.wie)] : null, z.nr >= 0 ? h('button', '.klein', { bei: s(P, 'lesen', { nr: z.nr }), merk: 'lesen' + z.nr }, t('karriere_person.lesen')) : h('span')]);
-      })])
-    ]);
+  function hol(d, id) { return d.bloecke.filter(function (b) { return b.id === id; })[0]; }
+  function titel(seite, d) { return d.titel || d.zurueck ? h('div', '.titel', null, [d.zurueck ? h('button', '.weiter', { bei: s(seite, 'zurueck'), merk: 'zurueck' }, [B.zeichen('zurueck', 17, 1.7), d.zurueck]) : null, h('h1', '', null, d.titel)]) : null; }
+  /** Links und rechts je eine Spalte, was breit ist, steht darüber. */
+  function spalten(seite, d, dazwischen) {
+    function seiteVon(ort) { return d.bloecke.filter(function (b) { return b.ort === ort; }).map(function (b) { return kasten(seite, b); }); }
+    return h('main', '.karriereseite', { id: 'inhalt_' + seite }, [titel(seite, d), seiteVon('breit'), dazwischen || null, h('div', '.zweispalten', null, [h('div', '.spalte', null, seiteVon('links')), h('div', '.spalte', null, seiteVon('rechts'))])]);
   }
-  function tourblatt(x) {
-    return B.papier('.tourblatt', [
-      h('div', '.tourkopf', null, [h('h2', '', null, x.titel), h('span', '', null, x.zeit), h('button', '.tinte', { bei: s(P, 'lesen', { nr: -1 }), merk: 'zu' }, t('karriere_person.zu'))]),
-      h('div', '.tourinhalt', { id: 'tourblatt' }, [
-        h('div', '', null, x.zeilen.map(function (z) { return h('div', '.paar', null, [h('span', '', null, z.name), h('strong', '', null, z.wert)]); })),
-        h('div', '', null, [h('h3', '', null, t('karriere_person.im_team')), x.leute.map(function (l) { return h('div', '.paar', null, [h('button', '.tintenname', { bei: s(P, 'person', { id: l.id }), merk: 'im_team' + l.id }, l.name), h('span', '', null, l.was)]); })])
-      ])
-    ]);
-  }
-  function reden(d) {
-    function ding(x) {
-      if (x.pfeile) return B.zeile(x, function (id, r) { Bruecke.senden(P, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(P, 'zeile_waehlen', { zeile: id, nr: nr }); });
-      return h('div', '.bitte', null, [
-        h('button', '.klein', { bei: s(P, 'tun', { id: x.id }), aus: !x.geht || x.fragt, merk: 'tu_' + x.id }, x.name),
-        x.fragt ? h('span', '.nachfrage', null, [h('span', '.art-achtung', null, t('karriere_person.sicher')), h('button', '.klein', { bei: s(P, 'tun', { id: x.id }), merk: 'ja' }, t('karriere_person.ja')), h('button', '.klein', { bei: s(P, 'doch_nicht'), merk: 'nein' }, t('karriere_person.nein'))]) : h('span', x.geht ? '.leise' : '.art-achtung', null, x.hilfe)
-      ]);
-    }
-    return h('div', '.reden', { id: 'reden' }, [
-      d.antwort.length ? B.papier('.antwort', d.antwort.map(function (x) { return h('p', '', null, x); })) : null,
-      d.reden.map(function (g) { return kasten(g.titel, null, [g.saetze.map(function (x) { return h('p', '', null, x); }), g.dinge.map(ding)], '.eng'); })
-    ]);
-  }
-  B.seiten[P] = function (d) {
-    var p = d.person, offen = p.reiter.filter(function (r) { return r.an; })[0].id;
-    return B.karriere(P, d, h('main', '.wmseite.climbers', null, [links(d), h('div', '.werseite', null, [
-      oben(p),
-      h('div', '.reiterzeile', null, [
-        h('div', '.reiter.hell', null, p.reiter.map(function (r) { return h('button', '', { an: r.an, bei: s(P, 'reiter', { id: r.id }), merk: 'reiter_' + r.id }, r.name); })),
-        offen === 'geschichte' ? h('div', '.reiter.hell', null, d.geschichte.filter.map(function (f) { return h('button', '', { an: f.id === d.geschichte.nur, bei: s(P, 'filtern', { nur: f.id }), merk: 'nur_' + f.id }, f.name); })) : null
-      ]),
-      offen === 'profil' ? h('div', '.profilspalten' + (d.faehig.zeilen ? '' : '.einspaltig'), null, [d.faehig.zeilen ? koennen(d.faehig) : null, h('div', '.kaesten', { id: 'kaesten' }, d.kaesten.map(rechterKasten))])
-        : offen === 'geschichte' ? (d.tour.titel ? tourblatt(d.tour) : geschichte(d.geschichte)) : reden(d)
-    ])]));
-  };
 
-  // ---- All climbers ----
-  var A = 'karriere_alle';
-  B.seiten[A] = function (d) {
-    function zeile(z) {
-      return h('button', z.ich ? '.az.ich' : '.az', { bei: s(A, 'person', { id: z.id }), merk: 'zeile' + z.id }, [h('span', '.leise', null, z.platz), h('span', '.wer', null, [z.name, z.stern ? B.zeichen('stern', 16, 1.8) : null]), h('span', '', null, z.geboren), h('span', '', null, z.land), h('span', '', null, z.bekannt_fuer), h('span', z.farbe === 'ok' ? '.art-ok' : z.farbe ? '.' + z.farbe : '', null, z.jetzt), h('span', '.zahl', null, z.lebenswerk)]);
-    }
-    var land = d.land;
-    return B.karriere(A, d, h('main', '.wmseite.allekletterer', null, [
-      h('div', '.alletitel', null, [h('button', '.weiter', { bei: s(A, 'zurueck'), merk: 'zurueck' }, [B.zeichen('zurueck', 18, 1.8), t('karriere_alle.zurueck')]), h('h1', '', null, t('karriere_alle.titel')), suchfeld(A, t('karriere_alle.suchen'), d.suche)]),
-      h('div', '.reiterzeile', null, [
-        h('div', '.reiter.hell', null, d.filter.map(function (f) { return h('button', '', { an: f.an, bei: s(A, 'filtern', { nur: f.id }), merk: 'nur_' + f.id }, f.name); })),
-        h('button', '.klein.landwahl', { bei: function (e) { B.aufklappen(e.currentTarget, land, function (id, nr) { Bruecke.senden(A, 'zeile_waehlen', { zeile: id, nr: nr }); }); }, merk: land.id + '_liste' }, [land.wert, B.zeichen('unten', 16, 2)])
-      ]),
-      h('section', '.kasten.alletabelle', null, [
-        h('div', '.azeilen', { id: 'alle' }, [h('div', '.az.oben', null, [h('span')].concat(d.spalten.map(function (x) { return h('button', x.an ? '.sortiert' : '', { bei: s(A, 'sortieren', { nach: x.id }), merk: 'nach_' + x.id, 'aria-sort': x.an ? (x.auf ? 'ascending' : 'descending') : null }, [x.name, x.an ? B.zeichen(x.auf ? 'oben' : 'unten', 15, 2) : null]); }))),
-          d.leute.map(zeile)]),
-        d.ich.id ? h('div', '.azunten', null, zeile(d.ich)) : null,
-        d.zahl ? h('div', '.blaettern', null, [h('span', '.leise', null, d.zahl), d.vorher || d.nachher ? [h('button', '.klein', { bei: s(A, 'blaettern', { richtung: -1 }), aus: !d.vorher, merk: 'vorige' }, t('karriere_alle.vorige')), h('button', '.klein', { bei: s(A, 'blaettern', { richtung: 1 }), aus: !d.nachher, merk: 'naechste' }, t('karriere_alle.naechste'))] : null]) : null
-      ])
+  // ---- Zuhause ----
+  function streifen(seite, b, bild) {
+    return h('section', '.papier.streifen.jetzt', null, h('div', '.blatt', null, [
+      h('h2', '', null, b.titel),
+      h('div', '.dinge', null, b.zeilen.map(function (z) { return h('div', '.ding', null, [z.wert ? h('span', '.wann', null, z.wert) : null, h('div', '.was', null, [z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40') : null, h('strong', '', null, z.name)]), z.knoepfe.length ? h('div', '.unten', null, z.knoepfe.map(function (k) { return knopf(seite, k, true); })) : null]); })),
+      bild
+    ]));
+  }
+  function woche(d) {
+    return h('section', '.kasten.woche', null, [h('div', '.kastenkopf', null, h('h2', '', null, t('karriere_zuhause.woche'))), h('div', '.tage', null, d.woche.map(function (w) {
+      function feld(x, arbeit) { return x && x.was ? h('span', '.tat.t-' + (arbeit ? 'arbeit' : x.was), null, x.name) : null; }
+      return h('div', w.abstand === 0 ? '.tag.heute' : '.tag', null, [h('span', '.welcher', null, [w.tag, h('small', '', null, w.datum)]), w.arbeit && w.erste.was !== 'fahrt' ? feld({ was: 'arbeit', name: t('karriere_zuhause.tat_arbeit') }, true) : null, feld(w.erste), feld(w.zweite)]);
+    }))]);
+  }
+  B.seiten.karriere_zuhause = function (d) {
+    var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));
+    return rahmen(z, d, h('main', '.zuhause', null, [
+      streifen(z, j, n ? foto(n.foto, '.schief') : null),
+      h('div', '.mitte', null, [woche(d), kasten(z, n && { id: n.id, titel: n.titel, papier: false, text: [], zeilen: [{ name: n.foto ? n.foto.titel : '', wert: '', art: '', knoepfe: [] }].concat(n.zeilen), knoepfe: n.knoepfe })]),
+      h('div', '.dreier', null, ['fuehrung', 'rueckblick', 'arbeit', 'form', 'familie'].map(function (id) { return kasten(z, hol(d, id)); }))
     ]));
   };
 
-  // ---- Das Ende einer Karriere ----
-  var E = 'karriere_ende';
-  B.seiten[E] = function (d) {
-    var w = d.wer, x = d.weiter;
-    function zeile(z) { return h('div', '.rueckzeile', null, [z.links ? h('span', '.leise', null, z.links) : null, z.id ? h('button', '.weiter', { bei: s(E, 'person', { id: z.id }), merk: 'wer' + z.id }, z.text) : h('span', '.was', null, z.text), z.rechts ? h('span', '.leise.rechts', null, z.rechts) : null]); }
-    return B.karriere(E, d, h('main', '.wmseite.karriereende', null, [
-      B.papier('.werkopf', [B.gesicht(w.gesicht, '.rundbild.g104'), h('div', '.wertext', null, [h('h1', '', null, [w.name, w.stern ? B.zeichen('stern', 24, 1.6) : null]), h('p', '', null, w.unter), h('p', '.schluss', null, w.schluss)])]),
-      d.danach.offen ? kasten(t('karriere_ende.danach'), null, h('div', '.danachzeilen', { id: 'danach' }, d.danach.zeilen.map(function (z) { return h('div', '.rueckzeile', null, [h('span', '.leise', null, z.tag), h('span', '.was', null, z.text)]); })), '.danach')
-        : h('div', '.rueckblick', { id: 'rueckblick' }, [
-          d.zahlen.length ? h('section', '.kasten.endzahlen', null, d.zahlen.map(function (z) { return h('div', '', null, [h('span', '', null, z.name), h('strong', '', null, z.wert)]); })) : null,
-          h('div', '.endkaesten', null, d.kaesten.map(function (k) { return kasten(k.titel, null, k.zeilen.map(zeile), '.eng'); }))
-        ]),
-      h('div', '.endwahl', null, x.beendet ? [
-        d.danach.geht ? B.gross(t(d.danach.offen ? 'karriere_ende.danach_zu' : 'karriere_ende.danach'), s(E, 'danach'), '', null, 'danach') : null, B.gross(t('karriere_ende.start'), s(E, 'start'), 'haupt', null, 'start')
-      ] : x.fragt ? [h('span', '.grund', null, t('karriere_ende.fragt')), B.gross(t('karriere_ende.nein'), s(E, 'doch_nicht'), '', null, 'nein'), B.gross(t('karriere_ende.ja'), s(E, 'beenden'), '', null, 'ja')] : [
-        B.gross(t('karriere_ende.beenden'), s(E, 'beenden'), '', null, 'beenden'), x.kinder.map(function (k) { return B.gross(k.name, s(E, 'kind', { nr: k.nr }), '', null, 'kind' + k.nr); }), B.gross(t('karriere_ende.neu'), s(E, 'neu'), 'haupt', null, 'neu')
-      ])
+  // ---- Eine Frage ----
+  B.seiten.karriere_frage = function (d) {
+    var f = 'karriere_frage';
+    return h('section', '.papier.dialog.karrierefrage', { role: 'dialog' }, h('div', '.blatt', null, [
+      h('div', '.fragekopf', null, [d.gesicht.farbe ? B.gesicht(d.gesicht, '.rundbild.g60') : null, h('div', '', null, [d.name ? h('div', '.wer', null, d.name) : null, d.bis ? h('div', '.wann', null, d.bis) : null])]),
+      h('p', '.fragetext', null, d.text),
+      d.gedanke ? h('p', '.hand', null, d.gedanke) : null,
+      h('div', '.antworten', { id: 'antworten' }, d.antworten.map(function (a, i) { return h('button', '.moeglich', { bei: s(f, 'antwort', { nr: i }), merk: 'antwort' + i }, h('span', '.was', null, a)); })),
+      d.spaeter || d.mehr ? h('div', '.ende', null, [h('span', '', null, d.mehr), d.spaeter ? h('button', '.tinte.niedrig', { bei: s(f, 'schliessen'), merk: 'schliessen' }, d.spaeter) : null]) : null
     ]));
+  };
+
+  // ---- Planung ----
+  function strahl(d) {
+    var x = d.strahl, zeilen = []; function p(v) { return (v * 100).toFixed(2) + '%'; }
+    x.fahrten.forEach(function (f) { var i = 0; while (zeilen[i] !== undefined && zeilen[i] > f.x - .01) i++; zeilen[i] = f.x + Math.max(f.breite, .16); f.zeile = i; });
+    return h('section', '.kasten.strahl', null, [h('div', '.kastenkopf', null, h('h2', '', null, x.titel)), h('div', '.bahn', { stil: { height: 34 + 36 * Math.max(1, zeilen.length) + 'px' } }, [
+      x.monate.map(function (m) { return h('span', '.monat', { stil: { left: p(m.x) } }, m.name); }),
+      x.fahrten.map(function (f) { return h(f.nr ? 'button' : 'span', f.sicher ? '.strich' : '.strich.offen', { bei: f.nr ? s('karriere_vorhaben', 'fahrt', { nr: f.nr }) : null, merk: 'strich' + f.nr, stil: { left: p(f.x), top: 32 + 36 * f.zeile + 'px' } }, [h('i', '', { stil: { width: Math.max(8, f.breite * 1290) + 'px' } }), f.name]); })
+    ])]);
+  }
+  B.seiten.karriere_vorhaben = function (d) {
+    var v = 'karriere_vorhaben', m = hol(d, 'traum'); if (!m) return rahmen(v, d, spalten(v, d));
+    return rahmen(v, d, h('main', '.vorhaben', null, [
+      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [h('span', '.wann', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
+      strahl(d), h('div', '.dreier', null, ['geplant', 'ideen', 'ziele'].map(function (id) { return kasten(v, hol(d, id)); }))
+    ]));
+  };
+  B.seiten.karriere_tour = function (d) { return rahmen('karriere_tour', d, spalten('karriere_tour', d)); };
+  B.seiten.karriere_fahrt = function (d) { return rahmen('karriere_fahrt', d, spalten('karriere_fahrt', d)); };
+
+  // ---- Unterwegs ----
+  B.seiten.karriere_reise = function (d) {
+    var w = d.weg; return rahmen('karriere_reise', d, spalten('karriere_reise', d, w.von ? h('section', '.marschweg', null, [h('span', '.ende', null, w.von), h('div', '.spur', null, h('div', '.punkt', { stil: { left: (w.anteil * 100).toFixed(1) + '%' } }, h('span', '', null, w.hoehe))), h('span', '.ende', null, w.bis)]) : null));
   };
 })();

@@ -43,6 +43,12 @@ public interface IFern
     /// <summary>Bis zu welchem Tag schon nachgeholt ist, was Lawinen und Steine auf dieser Karte von den Fixseilen weggerissen haben, damit derselbe Stein nicht zweimal fällt.</summary>
     DateOnly SeileBis(string karte);
 
+    /// <summary>Die Felder einer Route oder möglichen Linie auf der Karte, von unten nach oben, leer, wenn sie niemand kennt (WM-SEITEN).</summary>
+    IReadOnlyList<int> Felder(string ziel, string route) => Array.Empty<int>();
+
+    /// <summary>Wie hoch diese Route Feld für Feld ist, von unten nach oben, für ihren Umriss ohne Karte. Leer, wenn sie niemand kennt (WM-SEITEN).</summary>
+    IReadOnlyList<double> Hoehen(string ziel, string route) => Array.Empty<double>();
+
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>
     void Rechne(Fahrt f);

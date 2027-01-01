@@ -126,6 +126,7 @@ int BrueckeStdio()
     while ((zeile = Console.In.ReadLine()) is not null)
     {
         if (zeile.StartsWith("!not ")) { Console.Error.WriteLine("     Notlage " + zeile[5..] + ": " + MountainMaster.Tests.Rettung.Notprobe.Tu(kern, zeile[5..])); continue; }          // nur für probe_rettung.py
+        if (zeile.StartsWith("!karriere ")) { MountainMaster.Tests.Seiten.Karrierestart.Zeige(kern, zeile[10..]); Console.Out.Flush(); continue; }   // der Startweg in den World Mode, nur für die Proben
         kern.Bruecke.VonOberflaeche(zeile);
         Console.Out.Flush();
     }

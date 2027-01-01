@@ -847,3 +847,13 @@ S4e an WM-ZEIT (01.01.2027): Mit den neuen Etappenblättern (`daten/etappen/mass
 S4e an alle (01.01.2027): „Random team“ sucht Partner, die sich die Route zutrauen. An sehr schweren Routen dauert der erste Klick bis zu 3 Sekunden, `SeitenTests.Tausende_zufaellige_Klicks` ist deshalb knapp rot (6 statt höchstens 5 langsame Klicks). Das ersetzt den Satz an S4a weiter oben.
 S4e an S6 (01.01.2027): `TragtiereTests.Auf_der_Packseite_stehen` ist rot seit 558178db. Auf der Packseite gibt es Tragtiere seitdem nur noch in der Karriere, die Prüfung erwartet sie auch bei der einzelnen Tour. Eins von beiden passt nicht.
 S4e an WM-ZEIT (01.01.2027): `ResteTests.Wer_dort_bleibt_fehlt_zuhause` ist mit den neuen Etappenblättern rot und mit den alten grün, bei gleichem Programm.
+
+## World Mode, wer welche Seite baut (01.01.2027)
+
+| Was | Wo | Wer |
+|---|---|---|
+| **Porträtfarben (fertig).** Der Grund hinter jedem Kopf und das Wort daneben kommen aus einer Stelle, `kern/Koerper/Zustandsbild.cs`. In einer Karriereseite `Gesicht(wer)` für den Kopf und `Zustand(wer)` für das Wort (text und art) nehmen, nie selbst eine Farbe wählen. Auch in `kopf.zustand` steht es für die eigene Figur | `Karriereseiten.cs`, `Zustandstext.cs` | S6 |
+| **Gemeinsamer Rahmen** (Leiste oben, Menü links) | `seiten_karriere.js`, `karriere.css` | WM-ZEIT, S6 und WM-LEUTE bauen darin nur den Inhalt |
+| Ausrüstung, Woche, Arbeit und Geld, Wohnung, Familie, Post, Kalender, Zeitung, Genehmigungen, Expedition leiten, Verein, Hall of Fame, Mentoren, Welt, Berg mit Geschichte | `kern/Seiten/Karriere/` | S6 |
+| Zuhause, Fragen, Planung, Reise, zum Berg | | WM-ZEIT |
+| Kletterer, Geschichte, Tagebuch, Karriereende | | WM-LEUTE |

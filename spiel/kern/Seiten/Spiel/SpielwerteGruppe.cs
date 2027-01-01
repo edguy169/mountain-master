@@ -37,7 +37,7 @@ public sealed partial class Spielwerte
     {
         var ohne = _t.Ohne; bool gehtOhne = ohne.Count < _z.Teams[0].Leute.Count - 1;
         if (nr < 0) { _t = new Tourstand(); return Seitennamen.Packliste; }
-        if (!gehtOhne || nr != 0) { _t = new Tourstand(); return Seitennamen.Ziel; }
+        if (!gehtOhne || nr != 0) { _t = new Tourstand(); return InKarriere ? Seitennamen.Packliste : Seitennamen.Ziel; }
         foreach (int n in ohne) _z.Teams[0].Leute.Remove(n); _t = new Tourstand(); _gehoert = true; return TourStarten();
     }
 }

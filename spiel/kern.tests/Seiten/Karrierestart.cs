@@ -1,0 +1,104 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Karriere.Expeditionen;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests.Seiten;
+
+/// <summary>Der Startweg in den World Mode, nur für Prüfungen und Proben. Im Menü bleibt er gesperrt, bis ihn der Betreuer freigibt (AUFTRAG_WM_SEITEN, Punkt 12).</summary>
+internal static class Karrierestart
+{
+    public const string Matterhorn = "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN", Eiger = "OBJ_ALPS_BERNESE_ALPS_EIGER", Pumori = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI";
+
+    /// <summary>Eine kleine Welt mit einer Figur, die etwas kann, Freunde hat und gefragt wird.</summary>
+    /// <param name="beruf">Ihr Beruf, leer für Büro.</param>
+    public static (Karrierewelt K, int Ich, int[] Freunde) Welt(Spielkern kern, string beruf = "", int geld = 9000, int koennen = 8, long saat = 3, int leute = 120)
+    {
+        kern.SelbstSpielen = true; var x = kern.NeuerKletterer().Fertig(kern.Kartei, kern.Wuerfel); (x.Land, x.Heimat, x.Frau, x.Vorname, x.Nachname) = ("GERMAN", "München", false, "Anton", "Huber"); var k = kern.BeginneKarriere(new Karriereangaben(leute, x.Nummer, saat));
+        int ich = k.Spieler; for (int i = 0; i < 10; i++) x.Koennen[i] = (byte)koennen; ((Geldthema)k.Geld).BeginneMit(ich, beruf.Length > 0 ? beruf : Berufe.Buero, geld); k.Allein(ich); var fr = Enumerable.Range(0, 3).Select(i => Expeditionsprobe.Mensch(k, koennen)).ToArray(); foreach (int w in fr) Expeditionsprobe.Freunde(k, ich, w); foreach (int a in fr) foreach (int b in fr) if (a < b) Expeditionsprobe.Freunde(k, a, b);
+        k.Verteiler.Schritt(() => k.Geld.KaufeFehlendes(ich, kern.Lagerplaner.Packliste.Markt.Teile.Select(t => t.Id).ToArray())); return (k, ich, fr);
+    }
+
+    /// <summary>Bringt die Welt dorthin, wo man etwas ansehen will: heim, tour, expedition, fuehrer.</summary>
+    public static Karrierewelt Bringe(Spielkern kern, string was)
+    {
+        var t = was.Split(' '); switch (t[0])
+        {
+            case "tour": { var (k, ich, fr) = Welt(kern); Fahre(k, Plane(k, ich, t.Length > 1 ? t[1] : Matterhorn, Fahrtart.Tour, fr[0], ich)); return k; }
+            case "expedition": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000); var f = Plane(k, ich, t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
+            case "fuehrer": { var (k, _, _) = Welt(kern, Berufe.Bergfuehrer); foreach (var d in new[] { DayOfWeek.Friday, DayOfWeek.Saturday, DayOfWeek.Sunday }) k.Kalender.SetzeWochentag(d, new Tagesplan(new Tat("arbeit"))); for (int i = 0; i < 400 && !(Fuehrung(k) is { Skikurs: false } f && k.Zeit.HatKarte(f.Ziel)); i++) { k.Weiter(1); Antworte(k); } return k; }
+            default: { var (k, _, _) = Welt(kern); k.Weiter(20); return k; }
+        }
+    }
+    public static Fuehrung? Fuehrung(Karrierewelt k) => k.Kalender.Am(k.Heute).Erste.Was == "arbeit" ? k.Geld.Fuehrt(k.Spieler, k.Heute) : null;
+    public static Fahrt Plane(Karrierewelt k, int ich, string ziel, Fahrtart art, params int[] leute)
+    {
+        Fahrt? f = null; var ab = k.Heute.AddDays(20); var gut = k.Zeit.GuteMonate(ziel); while (gut.Count > 0 && !gut.Contains(ab.Month)) ab = ab.AddDays(10);
+        if (art == Fahrtart.Expedition) return Expeditionsprobe.Plane(k, ich, leute, ziel, Expeditionsart.Unterstuetzt, 12 + (ab.Year - k.Heute.Year) * 12 + ab.Month - k.Heute.Month, 60);
+        k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", art, ziel, k.Planung.Routen(ich, ziel).FirstOrDefault() ?? "", ich, leute, ab, 8)).Fahrt); return f ?? throw new PruefungFehlt("die Fahrt ging nicht");
+    }
+    public static void Antworte(Karrierewelt k) { foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.Art == "expeditionen/fehlt" ? Math.Max(0, q.Antworten.ToList().FindIndex(a => a.Schluessel.EndsWith("trotzdem", StringComparison.Ordinal))) : q.OhneAntwort); }
+    public static void Fahre(Karrierewelt k, Fahrt f) { var gefragt = new List<string>(); for (int i = 0; i < 700 && f.Stand != Fahrtstand.AmBerg; i++) { Ist.Wahr(f.Stand != Fahrtstand.Geplatzt, $"die Fahrt ist geplatzt am {k.Heute}, Abreise {f.Abreise}, " + string.Join(", ", gefragt)); k.Weiter(1); gefragt.AddRange(k.Fragen.Offen.Select(q => q.Art + " " + q.Antworten[q.OhneAntwort].Schluessel)); Antworte(k); } Ist.Gleich(Fahrtstand.AmBerg, f.Stand, "am Berg"); }
+
+    /// <summary>Für die Proben im Browser: danach zeigt die Oberfläche die Seite, auf der man jetzt ist.</summary>
+    public static void Zeige(Spielkern kern, string was)
+    {
+        var k = Bringe(kern, was); string seite = k.Lage == Lebenslage.Zuhause ? Karriereseitennamen.Zuhause : Karriereseitennamen.Reise; kern.Bruecke.Senden("start", "zeige", new JsonObject { ["seite"] = seite, ["ueber"] = false });
+    }
+}
+
+/// <summary>Der Tag und die Reise im World Mode, über die Knöpfe bedient (WM-SEITEN Teil B).</summary>
+public static class KarriereWegTests
+{
+    private static void Zu(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+    private static string Knopf(GanzeTour t, string id) { var k = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["knoepfe"]!.AsArray().Concat(b["zeilen"]!.AsArray().SelectMany(z => z!["knoepfe"]!.AsArray()))).FirstOrDefault(x => x!["id"]!.GetValue<string>() == id) ?? throw new PruefungFehlt($"{t.Seite}: kein Knopf {id}, nur " + t.Werte["bloecke"]!.ToJsonString()); return k["grund"]!.GetValue<string>(); }
+    private static void Druecke(GanzeTour t, string id) { Zu(t); string grund = Knopf(t, id); Ist.Gleich("", grund, $"{id} geht"); t.Klick("knopf", ("id", id)); }
+
+    private static void TourSpielen(int nr, string was)
+    {
+        using var t = new GanzeTour(nr, k => Karrierestart.Bringe(k, was), Console.Out); var k = t.Kern.Karrierewelt!; var f = k.SpielerAmBerg!; t.Klick("seite", ("id", Karriereseitennamen.Reise)); if (t.Seite != Karriereseitennamen.Reise) t.Klick("weiter", ("tage", 1)); Ist.Gleich(Karriereseitennamen.Reise, t.Seite, "am Ende der Straße"); int ich = k.Spieler; int geld = k.Geld.Konto(ich);
+        Druecke(t, "zum_berg"); for (int i = 0; i < 300 && t.Seite == Karriereseitennamen.Reise; i++) { if (t.Drueber is not null) { t.Klick("antwort", ("nr", 0)); continue; } var b = t.Werte["bloecke"]!.ToJsonString(); Druecke(t, b.Contains("\"wahl0\"") ? "wahl0" : b.Contains("\"da\",\"text\"") ? "da" : b.Contains("\"packen\"") ? "packen" : i % 2 == 0 ? "ein_tag" : "bis_da"); }
+        Ist.Gleich(Seitennamen.Packliste, t.Seite, "erst wird gepackt"); Console.WriteLine($"  {k.Heute} {t.Werte["gepackt"]} fehlt: {string.Join(", ", t.Werte["fehlt"]!.AsArray().Select(x => x!["name"]))}"); t.Klick("los"); bool bericht = t.BisZumBericht(); k = t.Kern.Karrierewelt!; f = k.Fahrten.Finde(f.Nr) ?? f;
+        if (bericht) { Console.WriteLine("  " + string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}"))); t.Klick("neue_tour"); }
+        for (int i = 0; i < 400 && t.Kern.Karrierewelt!.Lage != Lebenslage.Zuhause; i++) { if (t.Drueber is not null) { t.Klick("antwort", ("nr", t.Werte["antworten"]!.AsArray().Count - 1)); continue; } var b = t.Werte["bloecke"]!.ToJsonString(); Druecke(t, b.Contains("\"wahl0\"") ? "wahl0" : b.Contains("\"da\",\"text\"") ? "da" : b.Contains("\"bis_da\"") ? "bis_da" : "ankommen"); }
+        k = t.Kern.Karrierewelt!; Ist.Gleich(Lebenslage.Zuhause, k.Lage, "wieder zuhause"); Ist.Wahr(t.Kern.Gelaende is null && t.Kern.Bergtour is null && t.Kern.Expedition is null, "vom Berg bleibt zuhause nichts liegen"); var tour = k.Ruhm.TourenVon(ich).LastOrDefault(); Console.WriteLine($"  {k.Heute}, lebt {k.SpielerLebt}, {t.Klicks} Klicks, im Tourenbuch: {tour?.Ziel} {tour?.Route} {tour?.Ausgang}, oben {tour?.Oben.Count}");
+        Ist.Wahr(tour is not null && tour.Ziel == f.Ziel, "die Tour steht im Tourenbuch");
+    }
+    [Pruefung] public static void Eine_Tour_ueber_die_Knoepfe_von_der_Strasse_bis_wieder_nach_Hause() { foreach (int nr in new[] { 1, 2, 3 }) TourSpielen(nr, "tour"); }
+    [Pruefung] public static void Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe() { foreach (int nr in new[] { 4, 5 }) TourSpielen(nr, "expedition"); }
+
+    /// <summary>Eine Führung, selbst gespielt (P90): Der Lohn kommt aus dem Wochenplan, die Kunden sind danach wieder weg, und niemand ist auf einer Fahrt.</summary>
+    [Pruefung]
+    public static void Eine_Fuehrung_selbst_gespielt()
+    {
+        using var t = new GanzeTour(6, k => Karrierestart.Bringe(k, "fuehrer"), Console.Out); var k = t.Kern.Karrierewelt!; var f = Karrierestart.Fuehrung(k)!; int ich = k.Spieler, geld = k.Geld.Konto(ich), leute = t.Kern.Kartei.Alle.Count(), bestand = k.Bestand.Alle.Count(); var am = k.Heute; Zu(t);
+        Druecke(t, "fuehren"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "gepackt wird wie immer"); var namen = t.Werte["spalten"]!.AsArray().Select(s => s!["name"]!.GetValue<string>()).ToArray(); foreach (string n in f.Kunden) Ist.Wahr(namen.Contains(n), $"{n} kommt mit, {string.Join(", ", namen)}"); t.Klick("los"); if (t.BisZumBericht()) { Console.WriteLine("  " + string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}"))); t.Klick("neue_tour"); }
+        k = t.Kern.Karrierewelt!; Console.WriteLine($"  {am} bis {k.Heute}, {f.Ziel}, {geld} M, danach {k.Geld.Konto(ich)} M, lebt {k.SpielerLebt}"); Ist.Wahr(k.Heute > am, "die Tage sind vergangen"); Ist.Wahr(k.Heute.DayNumber - am.DayNumber <= f.Tage + 3, "länger als gebucht warten die Kunden nicht"); Ist.Gleich(leute, t.Kern.Kartei.Alle.Count() - (k.Bestand.Alle.Count() - bestand), "von den Kunden bleibt niemand in der Kartei"); Ist.Wahr(t.Kern.Gelaende is null, "und keine Karte"); Ist.Gleich(0, k.Fahrten.Von(ich).Count, "keine Fahrt");
+    }
+
+    /// <summary>Jede Seite öffnen und wieder verlassen ändert am Spielstand nichts (AUFTRAG_WM_SEITEN, Punkt 8).</summary>
+    [Pruefung]
+    public static void Ansehen_aendert_nichts()
+    {
+        foreach (string was in new[] { "heim", "tour", "fuehrer" })
+        {
+            using var t = new GanzeTour(7, k => Karrierestart.Bringe(k, was)); var k = t.Kern.Karrierewelt!; string Stand() => System.Text.Json.JsonSerializer.Serialize(t.Kern.Speicherstand().Stand.Where(x => x.Key is not ("seite" or "ueber" or "teile")).ToDictionary(x => x.Key, x => x.Value?.ToJsonString())); t.Klick("seite", ("id", Karriereseitennamen.Zuhause)); Zu(t); string vorher = Stand(); void Gleich(string wo) { string n = Stand(); if (n == vorher) return; int i = 0; while (i < Math.Min(n.Length, vorher.Length) && n[i] == vorher[i]) i++; throw new PruefungFehlt($"{was}: {wo} hat den Spielstand geändert, {vorher[Math.Max(0, i - 120)..Math.Min(vorher.Length, i + 60)]} statt {n[Math.Max(0, i - 120)..Math.Min(n.Length, i + 60)]}"); }
+            foreach (string s in Karriereseitennamen.Menue) { t.Klick("seite", ("id", s)); Gleich(s); } t.Klick("seite", ("id", Karriereseitennamen.Vorhaben)); Druecke(t, "neu"); Gleich("Tour planen"); t.Klick("suchen", ("text", "Matterhorn")); Druecke(t, "berg0"); Gleich("ein Berg"); for (int i = 0; i < 3; i++) t.Klick("zeile_aendern", ("zeile", "ab"), ("richtung", 1)); if (was == "tour") Ist.Wahr(Knopf(t, "in_3d").Length > 0, "am Berg steht dabei, warum es gerade nicht geht"); else { Druecke(t, "in_3d"); Ist.Gleich(Seitennamen.Route, t.Seite, "die Routen in 3D"); t.Berg("offen", ("ordner", ""), ("stand", "")); t.Klick("zurueck"); Ist.Gleich(Karriereseitennamen.Tour, t.Seite, "zurück zum Plan"); Gleich("Routen in 3D"); } t.Klick("zurueck"); Gleich("zurück");
+            if (k.Fragen.Offen.Count > 0) { t.Klick("fragen"); Gleich("eine Frage"); }
+        }
+    }
+
+    /// <summary>Zuhause planen, die Route in 3D aussuchen und die Fahrt wieder absagen, alles über die Knöpfe.</summary>
+    [Pruefung]
+    public static void Eine_Tour_planen_aendern_und_absagen()
+    {
+        using var t = new GanzeTour(8, k => Karrierestart.Bringe(k, "heim")); var k = t.Kern.Karrierewelt!; int ich = k.Spieler; Zu(t); foreach (var f0 in k.Fahrten.Von(ich).ToArray()) VorhabenWeg(k, f0); t.Klick("seite", ("id", Karriereseitennamen.Vorhaben)); Druecke(t, "neu"); t.Klick("suchen", ("text", "Matterhorn")); Druecke(t, "berg0"); Console.WriteLine("  " + string.Join("; ", t.Werte["bloecke"]!.AsArray()[0]!["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}")));
+        Druecke(t, "in_3d"); t.Berg("offen", ("ordner", ""), ("stand", "")); var routen = t.Werte["routen"]!.AsArray(); Ist.Wahr(routen.Count > 2, "es gibt Routen"); string welche = routen[1]!["id"]!.GetValue<string>(); if (!routen[1]!["an"]!.GetValue<bool>()) t.Klick("waehlen", ("id", welche)); t.Klick("planen"); Ist.Gleich(Karriereseitennamen.Tour, t.Seite, "zurück zum Plan"); var freund = t.Werte["bloecke"]!.AsArray().First(b => b!["id"]!.GetValue<string>() == "wer")!["zeilen"]!.AsArray().SelectMany(z => z!["knoepfe"]!.AsArray()).FirstOrDefault(x => x!["grund"]!.GetValue<string>() == ""); if (freund is not null) Druecke(t, freund["id"]!.GetValue<string>());
+        Druecke(t, "planen"); Ist.Gleich(Karriereseitennamen.Fahrt, t.Seite, "die Fahrt steht"); var f = k.Fahrten.Von(ich).Last(); Ist.Gleich(welche, f.Route, "mit der Route aus der 3D-Ansicht"); var ab = f.Abreise; t.Klick("zeile_aendern", ("zeile", "ab"), ("richtung", 1)); Console.WriteLine($"  {f.Ziel} {f.Route} {ab} dann {f.Abreise}, {f.Leute.Count} Leute"); Ist.Gleich(ab.AddDays(7), f.Abreise, "eine Woche später"); Druecke(t, "absagen"); Ist.Gleich(Fahrtstand.Geplant, f.Stand, "erst nach der Rückfrage"); Druecke(t, "absagen"); Ist.Gleich(Fahrtstand.Geplatzt, f.Stand, "abgesagt");
+    }
+    private static void VorhabenWeg(Karrierewelt k, Fahrt f) => k.Verteiler.Schritt(() => { if (f.Stand == Fahrtstand.Geplant) { if (f.Leiter == k.Spieler) k.Fahrten.SageAb(f, Platzgrund.Abgesagt); else k.Fahrten.Heraus(f, k.Spieler, Ausfallgrund.Abgesagt); } });
+}

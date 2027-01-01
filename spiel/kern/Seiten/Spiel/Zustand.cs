@@ -22,6 +22,8 @@ public sealed class Packstueck
     /// <summary>Beim Essen die Tagesrationen, sonst die Stückzahl.</summary>
     public double Menge { get; set; } = 1;
     public double Kg { get; set; }
+    /// <summary>In der Karriere: wem es gehört, 0 sonst.</summary>
+    public int Wessen { get; set; }
 }
 
 /// <summary>Was jemand beim Erstellen eines Kletterers gerade eingestellt hat.</summary>
@@ -126,6 +128,14 @@ public sealed class Zustand
     public bool Kindertour { get; set; } public string Kinderberg { get; set; } = "";
     /// <summary>Eine eigene Tour von 15 bis 17, und mit wem: freund, allein oder ohne_seil.</summary>
     public bool Eigene { get; set; } public string Mit { get; set; } = "";
+    /// <summary>In der Karriere die Nummer der Fahrt, zu der das alles gehört, minus 1, wenn man zuhause nur einen Berg ansieht, 0 bei einer einzelnen Tour (WM-SEITEN).</summary>
+    public int Fahrt { get; set; }
+    /// <summary>Der erste Tag der Führung, die man gerade selbst spielt.</summary>
+    public DateOnly Fuehrung { get; set; } public int Fuehrungstage { get; set; }
+    /// <summary>Der Name für die neue Route und was oben herauskam, solange man noch auf dem Rückmarsch ist.</summary>
+    public string Taufname { get; set; } = ""; public Zwischenergebnis? Ergebnis { get; set; }
+    /// <summary>Für wen die Rucksäcke gepackt sind, in derselben Reihenfolge.</summary>
+    public List<int> Gepackte { get; set; } = new();
     /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
     public bool Kinderplan { get; set; }
 }

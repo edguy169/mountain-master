@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     private void NachEigenerLinie(Tourbericht b)
     {
         _t.Taufhinweis = ""; if (_t.OhneRoute || b.Linie is not { } l || !WirklichEigen(l) || l.Felder.Length < 2 || _kern.Gelaende is not { } g) return; if (!_z.Linien.Gemerkt.Any(x => SelbeLinie(x, l))) _z.Linien.Gemerkt.Add(l);
-        bool lebt = !_kern.Koerper(_t.Ich).Tot, oben = b.Glied >= l.Felder.Length - 1 || Ex is { } x && x.Gipfel.Any(p => p.Leute.Contains(_t.Ich)); if (!lebt || !oben) return; var bekannt = Reiseziele.Bekannte(Berg, _z.Jahr).Select(r => r.Id).ToHashSet(StringComparer.Ordinal); var weg = l.Felder.Skip(l.Zustieg).ToArray();
+        bool lebt = !_kern.Koerper(_t.Ich).Tot, oben = b.Glied >= l.Felder.Length - 1 || Ex is { } x && x.Gipfel.Any(p => p.Leute.Contains(_t.Ich)); if (!lebt || !oben) return; var bekannt = Bekannte(Berg).Select(r => r.Id).ToHashSet(StringComparer.Ordinal); var weg = l.Felder.Skip(l.Zustieg).ToArray();
         b.Erste = Neuheit.Klettert(g, weg) && Neuheit.NeueFelder(g, weg, r => bekannt.Contains(r.Id)) >= _kern.Linienplaner.Regeln.NeuAb; if (b.Erste) WuerfleRoutennamen();
     }
     private static bool SelbeLinie(Planlinie a, Planlinie b) => a.Gegend == b.Gegend && a.Ziel == b.Ziel && a.Route == b.Route && a.Felder.AsSpan().SequenceEqual(b.Felder);
@@ -43,7 +43,7 @@ public sealed partial class Spielwerte
     {
         get
         {
-            if (Kind is { } k) return (_kern.Kartei.Finde(k.Spieler)?.Name ?? "", Ortsname(_kern.Kartei.Finde(k.Spieler)?.Heimat ?? "")); if (_ziele is null || _z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) return ("", ""); string name = _kern.Kartei.Finde(_t.Laeuft || _t.Bericht is not null ? _t.Ich : _z.Teams[0].Leute[0])?.Name ?? "";
+            if (_kern.Karrierewelt is { } kw && Kind is null) return kw.Bestand.Finde(kw.Spieler) is { } ich ? (ich.Name, Fmt.Tag(kw.Heute)) : ("", ""); if (Kind is { } k) return (_kern.Kartei.Finde(k.Spieler)?.Name ?? "", Ortsname(_kern.Kartei.Finde(k.Spieler)?.Heimat ?? "")); if (_ziele is null || _z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) return ("", ""); string name = _kern.Kartei.Finde(_t.Laeuft || _t.Bericht is not null ? _t.Ich : _z.Teams[0].Leute[0])?.Name ?? "";
             return (name, IstAbenteuer ? Abenteuertitel : _ziele.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet)?.Berge.FirstOrDefault(b => b.Id == _z.Berg) is { } b ? Bergname(b) : "");
         }
     }

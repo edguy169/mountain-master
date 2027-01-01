@@ -11,7 +11,7 @@ export function korn(f,seed){const n=floor(S/f)+2,z=zufall(seed+f*97+1),r=new Fl
 const M=f=>{const o=new Float32Array(N);for(let i=0;i<N;i++)o[i]=f(i,i%S,i/S|0);return o};
 function gross({o,gr}){const r=[0,1,2,3].map(()=>new Float32Array(N));for(let y=0;y<S;y++){const v=cl((y+.5)*gr/S-.5,0,gr-1.001),i=v|0,u=v-i;for(let x=0;x<S;x++){const w=cl((x+.5)*gr/S-.5,0,gr-1.001),j=w|0,t=w-j,k=(i*gr+j)*4,l=k+gr*4;for(let q=0;q<4;q++)r[q][y*S+x]=(o[k+q]*(1-t)+o[k+4+q]*t)*(1-u)+(o[l+q]*(1-t)+o[l+4+q]*t)*u}}return r}
 function grenzen(a,al,lo,hi){const h=new Uint32Array(1024);let n=0;for(let i=0;i<N;i+=3)if(al[i]>.5){h[cl(a[i]*1023,0,1023)|0]++;n++}let s=0,A=0,Z=1;for(let i=0;i<1024;i++){const v=s;s+=h[i];if(v<=n*lo&&s>n*lo)A=i/1023;if(v<=n*hi&&s>n*hi)Z=i/1023}return[A,max(Z,A+.01)]}
-const PAP=[224,215,195],TIN=[35,33,28],FARBE={blau:[111,133,142],ocker:[196,150,84],rost:[176,102,76],moos:[132,140,104],sand:[205,192,163]};
+const PAP=[224,215,195],TIN=[35,33,28],FARBE={blau:[111,133,142],ocker:[196,150,84],rost:[176,102,76],moos:[132,140,104],sand:[205,192,163],grau:[126,128,126]};
 function holz(q,al,{per=9.5,lo=.3,hi=.7,seed=0,ton=1}){const[a,b]=grenzen(q,al,.02,.98),t=g(M(i=>cl((q[i]-a)/(b-a))**.8*ton),1.6),ti=g(t,14),k=g(korn(64,seed),6),k3=korn(3,seed+1),cy=cos(.35),cx=sin(.35);
   const d=M((i,x,y)=>{const w=.5+.5*sin((y*cy+x*cx+ti[i]*70+k[i]*26)*2*PI/per),s=cl((t[i]-lo)/(hi-lo));let e=t[i]<lo?-1:t[i]>hi?1:s-w*.96-.02;return e+(k3[i]-.5)*.22>0?1:0});const r=g(d,.9);for(let i=0;i<N;i++)r[i]=cl((r[i]-.5)*5+.5);return r}
 const heb=(p,z=255)=>{const b=new Uint8ClampedArray(N*4);for(let i=0;i<N;i++){const c=p(i,i%S,i/S|0);b[i*4]=c[0]*z;b[i*4+1]=c[1]*z;b[i*4+2]=c[2]*z;b[i*4+3]=255}return b};
