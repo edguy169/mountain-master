@@ -1,0 +1,26 @@
+stimmt	KeineChance	Abreise genau Vorlauf entfernt	soll False	ist False
+stimmt	KeineChance	einen Tag zu spät	soll True	ist True
+stimmt	KeineChance	genau 3 Jahre im Voraus	soll False	ist False
+stimmt	KeineChance	3 Jahre und 1 Tag	soll True	ist True
+stimmt	KeineChance	genau so viele Leute wie erlaubt (20)	soll False	ist False
+stimmt	KeineChance	einer zu viel	soll True	ist True
+stimmt	Lagermiete	eine Mark unter 9: Ware weg, Geld bleibt	soll 0 8	ist 0 8
+stimmt	Lagermiete	genau 9: bezahlt	soll 1 0	ist 1 0
+stimmt	KaufeFahrzeug	eine Mark unter 4000	soll False	ist False
+stimmt	KaufeFahrzeug	genau genug	soll True 0	ist True 0
+stimmt	KaufeFahrzeug	zweites Auto	soll False	ist False
+stimmt	Hochzeitsfest	eine Mark unter 80: keine Wahl	soll False	ist False
+info	Konto 80, Freunde 2, Fragen beziehungen/hochzeit
+stimmt	Hochzeitsfest	genau genug: Wahl kommt	soll True	ist True
+stimmt	Hochzeitsfest	groß feiern mit genau genug: Konto danach	soll 0	ist 0
+stimmt	Zusammenziehen	182 Tage zusammen	soll GehtNicht	ist GehtNicht
+stimmt	Zusammenziehen	183 Tage zusammen: eine Antwort kommt	soll False	ist False
+stimmt	Zusammenziehen	Nein vor 364 Tagen	soll GehtNicht	ist GehtNicht
+stimmt	Zusammenziehen	Nein vor genau 365 Tagen	soll False	ist False
+stimmt	Heiraten	schon verheiratet	soll GehtNicht	ist GehtNicht
+stimmt	FragtNachTreffen	365 Tage nach dem Nein	soll GehtNicht	ist GehtNicht
+stimmt	FragtNachTreffen	366 Tage nach dem Nein: wieder möglich	soll False	ist False
+stimmt	KindMitnehmen	ein Tag vor 7	soll False	ist False
+stimmt	KindMitnehmen	genau 7	soll True	ist True
+stimmt	KindMitnehmen	genau 18	soll False	ist False
+stimmt 24, Abweichung 0
