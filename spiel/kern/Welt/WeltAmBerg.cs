@@ -22,6 +22,13 @@ public sealed class WeltAmBerg
     public Talwind Talwind { get; }
     /// <summary>Das Wetter an einem Feld, tief im Tal mit weniger Wind. Ohne Höhe gilt die des Felds.</summary>
     public Wetterschritt WetterAn(int feld, DateOnly tag, double stunde, double? hoehe = null) => Wetter.Weniger(Wetter.Um(Zone, hoehe ?? Gelaende.Z[feld], tag, stunde), Talwind.Mal(Gelaende, feld));
+    /// <summary>Stürmt es an dem Tag auf diesem Gipfel, morgens um sechs?</summary>
+    public bool Gipfelsturm(int feld, DateOnly tag) => WetterAn(feld, tag, 6).Wind >= Windstufe.Sturm;
+    /// <summary>Die Vorhersage für einen, der auf diesen Gipfel will: Ab dem Tag, an dem er oben wäre, ist ein Tag mit angesagtem Sturm am Gipfel kein guter, auch wenn der Himmel klar ist (EICHEN-N Punkt 6).</summary>
+    public Phase[] VorhersageFuerGipfel(int gipfel, DateOnly heute, int tage, int gipfeltag, Wetterquelle quelle, double risiko)
+    {
+        var v = Vorhersage.Fuer(Zone, heute, tage, quelle, risiko); for (int d = Math.Max(0, gipfeltag); d < v.Length; d++) if (v[d] == Phase.Gut && Vorhersage.GipfelsturmAngesagt(Zone, heute, d, quelle, risiko, t => Gipfelsturm(gipfel, t))) v[d] = Phase.Schlecht; return v;
+    }
     /// <summary>Was an diesem Feld auf den Körper wirkt.</summary>
     public Umgebung Luft(int feld, DateOnly tag, double stunde, double? hoehe = null, bool nass = false) => Umgebung.Von(Wetter, WetterAn(feld, tag, stunde, hoehe), Zone, hoehe ?? Gelaende.Z[feld], tag, stunde, nass);
     public Spuren Spuren { get; }

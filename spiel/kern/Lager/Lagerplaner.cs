@@ -133,14 +133,26 @@ public sealed class Lagerplaner
             if (gut >= 0 && plaetze[gut].Hoehe - plaetze[hier].Hoehe < MindestensHoeher && Math.Max(eng, engWeit) is >= 0 and var besser && plaetze[besser].Hoehe >= plaetze[gut].Hoehe + MindestensHoeher) { gut = -1; if (eng < 0) eng = engWeit; }
             // Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
             if (tag && gut < 0 && engWeit >= 0 && (eng < 0 || plaetze[eng].Hoehe - plaetze[hier].Hoehe < _reichtNicht * (plaetze[engWeit].Hoehe - plaetze[hier].Hoehe))) eng = engWeit;
+            // Der Mindestabstand gilt auch für enge Plätze: Liegt der nächste kaum höher, nimmt er einen weiter oben, solange er an einem Tag zu erreichen ist (EICHEN-N Punkt 8)
+            if (gut < 0 && eng >= 0 && plaetze[eng].Hoehe - plaetze[hier].Hoehe < MindestensHoeher && engWeit >= 0 && plaetze[engWeit].Hoehe - plaetze[hier].Hoehe >= MindestensHoeher) eng = engWeit;
             int wahl = gut >= 0 ? gut : eng;
             // Ab hier nimmt die Gipfelgruppe ihr Zelt mit: Der ganze Angriff zählt, nicht die einzelne Etappe
-            if (angriff is not null && gipfelKraft is not null && l.Count > 0 && (wahl < 0 || plaetze[wahl].Hoehe > angriff.FestBis)) { if (Angriff(plaetze, hier, stunden, gipfelUndZurueck, gipfelKraft, angriff) is not { } oben) return null; l.AddRange(oben); return l; }
+            if (angriff is not null && gipfelKraft is not null && l.Count > 0 && (wahl < 0 || plaetze[wahl].Hoehe > angriff.FestBis)) { if (Angriff(plaetze, hier, stunden, gipfelUndZurueck, gipfelKraft, angriff) is not { } oben) return null; SchautZurueck(); l.AddRange(oben); return l; }
             if (wahl < 0) { if (l.Count > 0 && gipfelUndZurueck(hier) <= _gipfeltagNotfalls) break; return null; }
             l.Add(new Geplant(wahl, stunden(hier, wahl), gut < 0));
             hier = wahl;
         }
-        return l;
+        SchautZurueck(); return l;
+
+        // Steht ein Lager fest, sieht er noch einmal auf das darunter: Kommt man auch von dem davor an einem Tag mit Last bis hierher, oder liegt das mittlere kaum höher als das davor, braucht es das mittlere nicht (EICHEN-N Punkt 8)
+        void SchautZurueck()
+        {
+            for (int i = l.Count - 2; i >= 0; i--)
+            {
+                int davor = i == 0 ? 0 : l[i - 1].Platz, danach = l[i + 1].Platz; double t = stunden(davor, danach); if (i == 0 && anEinemTag is not null && anEinemTag(0, l[0].Platz) && !anEinemTag(0, danach)) continue;
+                if (t <= normal || plaetze[l[i].Platz].Hoehe - plaetze[davor].Hoehe < MindestensHoeher && t <= _hoechstens) { l[i + 1] = l[i + 1] with { Stunden = t }; l.RemoveAt(i); }
+            }
+        }
     }
 
     /// <summary>

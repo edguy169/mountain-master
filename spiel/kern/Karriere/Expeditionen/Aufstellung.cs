@@ -68,9 +68,16 @@ public sealed partial class Expeditionsthema
             default: k = braucht = 1; break;
         }
         if (kletterer > 0) k = Math.Clamp(kletterer, von, bis); if (art == Expeditionsart.Unterstuetzt) ht = Math.Max(1, R.HochtraegerFuer(h, k, htBis));
-        // Flaschen nach derselben Regel wie am Berg: vor 1978 ab 8.000 m, danach nur, wem die Höhe dafür fehlt. Im Alpinstil trägt sie niemand
-        bool flaschen = art is Expeditionsart.Belagerung or Expeditionsart.Unterstuetzt && FernR.MitFlaschen(h, ab.Year, new[] { Wer(leiter) });
+        // Flaschen nach Berg, Jahr und Ansicht (EICHEN-N Punkt 9). Wer mitkommt, steht hier noch nicht fest, also entscheidet der Leiter. Ohne Hochträger trägt sie niemand
+        bool flaschen = art is Expeditionsart.Belagerung or Expeditionsart.Unterstuetzt && NimmtFlaschen(leiter, new[] { leiter }, ziel);
         return new Aufstellung(art, k, braucht, posten, Bekommt(ziel, Spielkern.Hochtraegerwunsch(ht), ab, 0), flaschen ? R.Flaschen(Math.Min(k, R.GipfelplaetzeBelagerung)) : 0);
+    }
+
+    public bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel)
+    {
+        double h = K.Regeln.Berge[ziel].Hoehe; var w = K.Kern.Flaschenwahl; if (!w.Fraglich(h)) return false;
+        Entscheiden.Person P(int n) => new(Wer(n).Koennen.Select(x => (double)x).ToArray()) { Nummer = n, Wesen = Entscheiden.Wesenszuege.Von(Wer(n), K.Kern.Eigenschaften), Vertraut = o => K.Beziehungen.Vertrauen(n, o) };
+        return w.Nimmt(P(leiter), leute.Where(n => K.Bestand.Finde(n) is not null).Select(P).ToArray(), h, p => K.Beziehungen.HaeltFuerMoeglich(p.Nummer, leiter, Wagnis.OhneFlasche, h));
     }
 
     /// <summary>Wen man noch bekommt. Die Guten sind knapp, wer spät fragt, bekommt nur Einfache und Solide (P164).</summary>
@@ -85,7 +92,7 @@ public sealed partial class Expeditionsthema
     private void Uebliche(Fahrt f)
     {
         int n = f.Leute.Count; var start = K.Leute.Startexpedition(f.Nr); int ht = start?.Hochtraeger ?? 0; var art = ht >= R.Grenzen(Expeditionsart.Belagerung).HtVon ? Expeditionsart.Belagerung : ht > 0 ? Expeditionsart.Unterstuetzt : n == 1 ? Expeditionsart.Allein : Expeditionsart.Selbststaendig;
-        Trage(f, new Aufstellung(art, n, Math.Min(n, 2), 0, Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(ht), f.Abreise, f.Nr), ht > 0 && FernR.MitFlaschen(K.Regeln.Berge[f.Ziel].Hoehe, f.Abreise.Year, f.Leute.Select(Wer)) ? R.Flaschen(R.GipfelplaetzeBelagerung) : 0), null);
+        Trage(f, new Aufstellung(art, n, Math.Min(n, 2), 0, Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(ht), f.Abreise, f.Nr), ht > 0 && NimmtFlaschen(f.Leiter, f.Leute, f.Ziel) ? R.Flaschen(R.GipfelplaetzeBelagerung) : 0), null);
     }
     public void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { if (Geplant(fahrtNr) is { } f && f.Art == Fahrtart.Expedition) Trage(f, plan with { Hochtraeger = Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(plan.HochtraegerZahl), f.Abreise, f.Nr) }, abgemacht); }
     private Expedition Trage(Fahrt f, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht)
