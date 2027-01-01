@@ -17,3 +17,22 @@ F07 | C | Kindheit 7 (Z2424-2427 "Pause machen oder umkehren") | Auf der gespiel
 F08 | C | Kindheit 16, Bonus (Z2574-2578) | Der zweite Mentor mag einen bei einer großen Leistung mehr, sagt aber den Satz "Wow, Junge..." nie. Der Spieler erfährt nichts. | Nachweis: `LeuteKindheit` rechnet `Spektakulaer` nur in die Sympathie, in texte/ gibt es keinen solchen Satz. | Vorschlag: ein Satz beim Treffen. | im Programm gelesen
 
 F09 | C | Kindheit, Training mit dem Freund (Z2478 "wenn man ihn einträgt") | Im Wochenplan kann man den Freund nicht eintragen. Er trainiert immer für sich nach Spalte Normal. | Nachweis: `Kindheit.SetzeTraining` hat nur Fels, Eis, Ausdauer, Kraft, `EinJahr` rechnet den Freund fest mit "normal". | Vorschlag: Zeile "Mit {Freund}" im Plan. | im Programm gelesen
+
+## Halbe Regeln der Liste
+
+F10 | B | K075, K222 (§ 20, P71, Z3180, Z6490-6496) Tempo als Wahl | "Vorsichtig, normal oder schnell" kann man weder vor noch auf der Tour einstellen. "Vorsichtig" gibt es für den Spieler nirgends, "Schnell" nur als gelegentlichen Vorschlag am Berg (wenn es mit der Zeit knapp ist) und im Modus auf Zeit. Organisation, Stil, Seil und Frei sind auf der Zielseite wählbar (die Liste ist da veraltet). | Nachweis: `SpielwerteZiel` keine Zeile für Tempo, `BergtourEntscheiden` bietet nur `Was.Schnell`, `Gangart.Vorsichtig` wird in Entscheiden, Leiten und Seiten nie gesetzt. | Vorschlag: Zeile "Tempo" mit drei Stufen beim Planen und am Berg. | im Programm gelesen
+
+F11 | C | K492 (P211, Z16727-16737) | Beim Anklicken von Berg oder Route steht nicht, wer sie wann als Erster gemacht hat. | Nachweis: keine Seite zeigt Erstbegeher oder Jahr (`SpielwerteZiel`, Routenseite), Texte dazu fehlen. Die Liste führt es als "Karriere", es ist aber eine Regel für jede Auswahl. | Vorschlag: eine Zeile "Erstbegehung 1938, Name" auf der Zielseite. | im Programm gelesen
+
+F12 | C | K088, K947 (P171, P170, Z14986) | Auf einer Tour zählt die passende Rolle bei Uneinigkeit nicht, niemand bekommt die 6 Punkte. Nur auf Expeditionen. | Nachweis: `Bergtour.Rolle` wird nur gelesen (`BergtourEntscheiden` 394), nirgends gesetzt. Die Liste führt es als halb, das stimmt noch. | Vorschlag: beim Anlegen der Tour setzen oder die Rollenwahl dort weglassen. | im Programm gelesen
+
+F13 | C | K458 (P305, Z10826-10876) | Fremdes Können soll man nur ungefähr kennen (Spanne 3, ab 3 gemeinsamen Touren genau). Das Profil jedes Mitgehers zeigt alle Werte genau. | Nachweis: `SpielwerteTeam.Profil` ruft `Faehigkeitsliste(k)` für jeden. | Vorschlag: Spanne anzeigen, oder im Prototyp ausdrücklich so lassen (Entscheidung Betreuer). | im Programm gelesen
+
+Erledigt seit der Liste (nachgesehen): K151 (Lhotse Shar und Middle gelten als unbestiegen), K320 (Eiger-Nordwand Eis 6, Mittellegi Eis 2), K360, K362, K469, K508, K520 (die dort verwiesenen Zeilen sind mit FIX-5a und 5b behoben).
+Bleibt: K168 (kein Fernglas, als Frage in FIX-12), K491 (keine erfundenen Routennamen, kein Umschalter, Routen tragen echte Namen).
+
+## Still entschieden
+
+F14 | C | K245 (P125, Z6777-6778 "noch einmal hinauf oder abschneiden") | Klemmt das Seil, entscheidet das Spiel, auch wenn die eigene Figur gemeint ist. Gefragt wird man nie. | Nachweis: `BergtourEreignisse.SeilKlemmt` (nur Gefahr gegen Grenze, keine Frage). | Vorschlag: Frage mit zwei Antworten, wenn die eigene Figur hinauf müsste. | im Programm gelesen
+
+F15 | C | K293 (Schneehöhle, P178) | Ob gegraben wird, entscheidet das Spiel. Es gräbt, wenn noch drei Stunden Nacht bleiben. Der Spieler erfährt nur das Ergebnis. | Nachweis: `BergtourEreignisse.GrabenHoehle`. | Vorschlag: Wahl "Höhle graben / so biwakieren", wenn die eigene Figur führt. | im Programm gelesen
