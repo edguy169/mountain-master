@@ -1026,3 +1026,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. **Seile (F16).** Ausbessern dauert halb so lang wie neu legen, weggerissene Seile neu spannen so lang wie neu legen, und beides kostet Kraft (`ExpeditionTag.Ausbessern`). Was nicht mehr in den Tag passt, bleibt für morgen.
 3. **Unglücke (F30).** Gemerkt wird so lange wie auf der Tour (Lawine 5 Tage, Steinschlag 14, Eisschlag und Spalte bleiben), auch nach schweren Verletzungen, und nur von denen, die davon wissen (mit Funk alle). Vorher: alle, für immer, nur nach Todesfällen.
 
+
+
+**S4c an 5G und TEXTE (02.01.2027):**
+- 5G: `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` ist wieder grün. Die Prüfung schickte Leute mit Höhe 7 ohne Flaschen auf den Everest, das geht seit der Untergrenze nicht mehr. Jetzt haben sie welche, und sie schaut nach, solange die Expedition noch da ist.
+- TEXTE: `berg.wetter_angesagt` hat zwei neue Werte. `bericht` heißt, sie haben einen Wetterbericht, sonst sehen sie es nur am Himmel. `radio` heißt, er kam aus dem Radio. Im Englischen hängen 3, 5 und 6 schon daran, im Deutschen bitte beim Neuschreiben übernehmen.
+- TEXTE: Zwei Prüfungen sind mit den neuen Sätzen rot. `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` findet auf dem Eis nur noch je einen passenden Satz für `ausgegraben` (du), `lawine_trifft` (er) und `spalte_fest` (er, allein). `Fix14TexteTests.F34_F35_F45` sucht nach alten Wendungen über das Wetter und findet kaum noch welche, dort gehört die Wortliste der Prüfung an die neuen Sätze angepasst.

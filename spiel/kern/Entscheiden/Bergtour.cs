@@ -198,7 +198,7 @@ public sealed partial class Bergtour
         // Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie (EICHEN-L)
         bool knapp = leute.Any(l => ReichtNicht(g, l)); if (knapp && !g.ZuLangsam) { g.ZuLangsam = true; Melde(g, "berg.zu_langsam", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", Esstage(leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Koerper; }
         // Meldet ihr Bericht schlechtes Wetter, bevor sie wieder unten wären, reden sie auch (EICHEN-L)
-        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", SturmIn(g, leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Wetter; }
+        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", SturmIn(g, leute)), ("bericht", Quelle(g) != Wetterquelle.NurHimmel), ("radio", Quelle(g) == Wetterquelle.Radio), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Wetter; }
         if (!kommt) g.WetterGewarnt = false;
         if (anders) return Lagenart.Wetter;
         // Es wird dunkel, bevor sie über die nächste Stelle sind
