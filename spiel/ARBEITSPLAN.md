@@ -30,6 +30,6 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 | Chat | Woran | Danach |
 |---|---|---|
 | 5F | World Mode, Rest von Liste 3 | abgeben |
-| 5G | arbeitet laut Auftraggeber, auf GitHub noch nichts Neues | erst abgeben, dann Prüfer 8 am Prototyp, falls er nicht schon daran sitzt |
+| 5G | Prototyp, Prüfer 8 (Worte und Zahlen), Zweig redproto | abgeben |
 
 Noch nicht abgeschickt: 5A, 5H, 5I und S4e.
