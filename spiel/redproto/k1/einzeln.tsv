@@ -50,3 +50,21 @@
 70	Anlage.cs WuerfleOrt: Stadt 60 % (Nepal, Pakistan 10 %), häufige und seltene Regionen nach Gewicht, ohne seltene fällt der Anteil an die häufigen; Probe 60 und 10 %	Wohnort ist bei neuem Kletterer wählbar oder gewürfelt.	stimmt
 17	Gemuet.cs Reagiert und Charakter, verfassung.json: furchtlos erschrickt nicht bei Beinaheabsturz, abgebrüht und gefühlskalt trauern viel weniger, ruhig nie Panik; Helfen 0,65 bei gefühlskalt (entscheiden_am_berg.json, Entscheidung.GrenzeRettung). Später trauern ist nicht eigens gebaut, nur viel weniger	Keine Wahl in der Regel, Züge sind bei neuem Kletterer wählbar; Folge als Meinung und Verfassung sichtbar.	stimmt
 18	Jeder Zug am Berg nachgesucht: waghalsig, vorsichtig, stur, geduldig, ungeduldig, ruhig, Panik, entschlossen, unentschlossen, optimistisch, pessimistisch, starr, diszipliniert, stolz werden gelesen (Entscheidung.cs, Leiterregeln.cs, Gemuet.cs, ExpeditionLager.cs). Anpassungsfähig nicht, siehe V5	Keine Wahl in der Regel; Folge als Meinung am Berg.	Verdacht V5
+89	Jeder Kletterer hat eine eigene Karte (Mitglied.Karte), die Vorausschau rechnet damit; die 3D-Ansicht zeigt nur Wissen (BRUECKE, 4 Byte je Feld). Ausnahme Können anderer, siehe F13	Keine Wahl.	stimmt
+94	wenn_es_schiefgeht.json irrtum_fuehrung 0,35 bis 0,03; lager.json planer.reserve 0,1, 0,3, 0,5 und stur_mal 0,5; Expeditionsplaner.Pech 25, 18, 10, 5, 2 % (Expedition.cs:176)	Reserve stellbar auf der Planungsseite (seite.plan_reserve).	stimmt
+96	lager.json bauen.zelt_stunden 1, 2,5, 4 Stunden, Lagerregeln.Aufbauzeit; allein doppelt	Lager aufstellen ist Arbeit der Träger, Zeit zählt im Tag.	stimmt
+97	lager.json hoch_oder_sturm_mal 1,5 ab 7.000 m, Lagerregeln.cs:100	Keine Wahl in der Regel; zählt in der Zeit.	stimmt
+98	bewegung.json fixseil.legen_mal 1,8, Unterwegs.cs:171	Keine Wahl in der Regel; Weg vorbereiten ist wählbar.	stimmt
+99	bewegung.json legen_ab_summe 1, Unterwegs.cs:119 lehnt sonst mit nicht gut genug ab	Keine Wahl in der Regel; der Grund wird angezeigt.	stimmt
+100	Fixseilstueck.Zustand Gut, Angeschlagen, Kaputt je 50 m, wöchentlicher Wurf Fixseile.cs:95 bis 99	Seile prüfen ist als Arbeit wählbar (leiten.auftrag_seile); Schäden und Sturz werden am Abend gemeldet.	stimmt
+101	bewegung.json fixseil kg 4, 3,5, 2,5, 2 und 4, 3, 2, 1,5 % je Woche	Keine Wahl in der Regel; Gewicht zählt beim Tragen.	stimmt
+102	im_eisbruch_mal 3, geschuetzte_felswand_mal 0,5, Fixseile.cs:95	Keine Wahl in der Regel; Folge am Seil.	stimmt
+103	Begraben ab 30 cm und Ausgraben (Fixseile.cs:113, Unterwegs.cs:193). Abreißen durch Lawine, Stein, Eis nur bei Seilen mit Leuten dran, siehe F22	Seile prüfen ist als Arbeit wählbar (leiten.auftrag_seile); Schäden und Sturz werden am Abend gemeldet.	Fund F22
+104	bewegung.json ausbessern_mal 0,5 wird gelesen, aber nirgends gerechnet: Seile prüfen bessert alles sofort aus, fehlende Stücke hängen ohne Zeit neu (Expeditionskarte.cs:259 bis 266), nur gelesen	Seile prüfen ist als Arbeit wählbar (leiten.auftrag_seile); Schäden und Sturz werden am Abend gemeldet.	Verdacht V6
+105	reisst_angeschlagen 0,0002, Kaputt reißt sofort (Fixseile.cs:24), versteckt 0,5	Seile prüfen ist als Arbeit wählbar (leiten.auftrag_seile); Schäden und Sturz werden am Abend gemeldet.	stimmt
+106	wissen_lernen.json risikoeinschaetzung 20, 35, 50, 67, 89, 95, 100 % und findet_versteckte 10 bis 67 %, Fixseile.cs:138	Seile prüfen ist als Arbeit wählbar (leiten.auftrag_seile); Schäden und Sturz werden am Abend gemeldet.	stimmt
+107	schlechte_sicht_mal 0,5, Fixseile.cs:139	Keine Wahl in der Regel; Folge am Seil.	stimmt
+109	anker_haelt 1963 0,6, ab 1970 0,95, Fixseile.cs:145	Keine Wahl in der Regel; Sturz wird gemeldet.	stimmt
+110	anker_haelt_folge 0,4, 0,35, 0,2, 0,05	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt
+111	Fixseile.cs:144 bis 146 und Sicherung.FaengtSich: flach nichts, harter Firn 10 %, weicher 50 %, Fels und Eis Absturz; fangen nur mit Pickel oder Eisgerät	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt
+112	sturz_im_firn je_punkt_eis_ueber_5 0,05, Sicherung.cs:162	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt

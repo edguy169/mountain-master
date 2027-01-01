@@ -27,6 +27,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "koerper": KoerperLauf(); break;
     case "wuerfeln": Wuerfeln(); break;
     case "freiallein": FreiAllein(); break;
+    case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }
 
 // Zweimal dieselbe Kindheit bis zum Wochenplan. Einmal alles auf Fels, einmal alles auf Eis, dann weiter bis 14.
@@ -364,4 +365,31 @@ static void FreiAllein()
             var kl = tour.Verlauf.Stuecke.Where(s => s.Wert >= 3).ToArray();
             Console.WriteLine($"{t.Name} | {(zug ? "Nie frei allein" : "ohne den Zug ")} | Kletterstellen {kl.Length}, davon ohne Seil {kl.Count(s => s.Seil == Seilart.OhneSeil)}, schwerste ohne Seil {kl.Where(s => s.Seil == Seilart.OhneSeil).Select(s => s.Wert).DefaultIfEmpty(0).Max()} | Felder {tour.Verlauf.Stuecke.Sum(s => s.Felder.Length)}");
         }
+}
+
+// Expedition ohne Funk: Was zeigt die Seite über die Gruppen, die nicht bei einem selbst sind?
+static void OhneFunk(int saat)
+{
+    using var t = new MountainMaster.Tests.GanzeTour(saat);
+    string Seite() => t.Drueber ?? t.Seite;
+    t.Klick("neue_tour"); t.Klick("wuerfeln");
+    t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_01_everest"), ("berg", ""));
+    t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("weiter");
+    Console.WriteLine("nach dem Team: " + Seite());
+    if (Seite() == "packliste") t.Klick("los");
+    if (Seite() == "frage") t.Klick("antwort", ("nr", 0));
+    Console.WriteLine("Seite: " + Seite() + ", Funk " + t.Kern.Expedition?.Funk);
+    if (t.Kern.Expedition is null) { Console.WriteLine(t.Werte.ToJsonString()[..Math.Min(1500, t.Werte.ToJsonString().Length)]); return; }
+    t.Klick("seite", ("id", "planung")); var zeilen = t.Werte["zeilen"]?.ToJsonString() ?? ""; Console.WriteLine("Planung: " + zeilen[..Math.Min(900, zeilen.Length)]);
+    if (t.Kern.Expedition.Funk) t.Klick("aendern", ("id", "funk"));
+    Console.WriteLine("Funk jetzt " + t.Kern.Expedition.Funk);
+    t.Klick("seite", ("id", "expedition"));
+    for (int i = 0; i < 40 && Seite() is "expedition" or "frage"; i++)
+    {
+        if (Seite() == "frage") { t.Klick("antwort", ("nr", 0)); continue; }
+        var g = t.Werte["gruppen"]?.AsArray(); var ex = t.Kern.Expedition; if (ex is null) break;
+        var orte = g?.Select(x => x!["ort"]!.GetValue<string>()).ToArray() ?? Array.Empty<string>();
+        if (i > 3 && orte.Distinct().Count() > 1 || i == 39) { Console.WriteLine($"Tag {ex.TagNr}, Funk {ex.Funk}"); foreach (var x in g) Console.WriteLine("  " + x!.ToJsonString()[..Math.Min(700, x.ToJsonString().Length)]); break; }
+        t.Klick("vorspulen", ("wie", "tag"));
+    }
 }
