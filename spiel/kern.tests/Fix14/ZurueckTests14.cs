@@ -14,8 +14,7 @@ public static class Zurueck14Tests
     private static void BisZurueck(GanzeTour t, string not, bool abbrechen, Action<string>? sag = null, int wann = 4)
     {
         Spieltest.StelleEin(t, West()); t.Klick("los"); int n = 0;
-        string[] worte = { "Break off", "Go and help", "Everyone", "Take everything", "Treat", "Take care", "Bring", "Carry", "Climb down", "Leave", "Go down", "Go on", "Continue" };
-        Spiele(t, worte, x => { if (Hier(x) == "expedition") return n > wann; if (Hier(x) != "berg") return false; if (n++ == wann) { string wer = Notprobe.Tu(x.Kern, not); sag?.Invoke("NOT " + not + " " + wer); } if (abbrechen && n > wann + 3 && Hier(x) == "berg" && x.Werte["abbrechen"]?.GetValue<bool>() == true) { sag?.Invoke("ABBRUCH " + Lage(x)); x.Klick("einsatz_abbrechen"); } return false; }, sag);
+        Spiele(t, Hilft, x => { if (Hier(x) == "expedition") return n > wann; if (Hier(x) != "berg") return false; if (n++ == wann) { string wer = Notprobe.Tu(x.Kern, not); sag?.Invoke("NOT " + not + " " + wer); } if (abbrechen && n > wann + 3 && Hier(x) == "berg" && x.Werte["abbrechen"]?.GetValue<bool>() == true) { sag?.Invoke("ABBRUCH " + Lage(x)); x.Klick("einsatz_abbrechen"); } return false; }, sag);
     }
     private static string Jetzt(GanzeTour t) => string.Join(" ", t.Werte["jetzt"]!.AsArray().Select(j => S(j!["titel"]) + " " + S(j["grund"])));
     private static void Druecke(GanzeTour t, string knopf) { foreach (var j in t.Werte["jetzt"]!.AsArray()) { int k = j!["knoepfe"]!.AsArray().Select(S).ToList().IndexOf(knopf); if (k >= 0) { t.Klick("jetzt", ("nr", j["nr"]!.DeepClone()), ("knopf", k)); return; } } throw new PruefungFehlt("Kein Knopf " + knopf); }
@@ -54,7 +53,13 @@ public static class Zurueck14Tests
         }
     }
 
-    public static void Lauf(int nr, string not, Action<string> sag, bool abbrechen) { using var t = new GanzeTour(nr); BisZurueck(t, not, abbrechen, sag); sag($"ENDE {Hier(t)}: {Lage(t)}\n  DAVOR {Lage(Davor)}"); }
+    /// <summary>Spielt mit eigener Reihenfolge der Knöpfe. Umgebung: N14W die Knöpfe mit Komma, N14L wie viele Leute, N14J das Jahr, N14P ein Plan aus Spieltest, N14T nach wie vielen Karten die Notlage kommt, N14K wie viele Karten.</summary>
+    public static void Lauf(int nr, string not, Action<string> sag, bool abbrechen)
+    {
+        string? U(string n) => Environment.GetEnvironmentVariable(n); if (U("N14W") is null && U("N14P") is null && U("N14L") is null) { using var t = new GanzeTour(nr); BisZurueck(t, not, abbrechen, sag); sag($"ENDE {Hier(t)}: {Lage(t)}\n  DAVOR {Lage(Davor)}"); return; }
+        using var x = new GanzeTour(nr); var plan = U("N14P") is { } pl ? Spieltest.Plaene[pl] : West(int.Parse(U("N14L") ?? "4"), "Strong", int.Parse(U("N14J") ?? "1985")); Spieltest.StelleEin(x, plan); x.Klick("los"); int n = 0, wann = int.Parse(U("N14T") ?? "4"), karten = int.Parse(U("N14K") ?? "40");
+        string h = Spiele(x, (U("N14W") ?? "Go on").Split(','), y => { if (Hier(y) == "expedition") return n > wann; if (Hier(y) != "berg") return false; if (n++ == wann && not != "nichts") sag("NOT " + Notprobe.Tu(y.Kern, not)); return n > karten; }, sag); sag($"ENDE {h}: {Lage(x)}");
+    }
     /// <summary>Zum Nachstellen von Hand: N14 die Notlagen, N14N wie viele Startzahlen, N14A=1 bricht jede Rettung ab. Ohne N14 tut sie nichts.</summary>
     [Pruefung] public static void Probe_nachstellen() { foreach (string not in (Environment.GetEnvironmentVariable("N14") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries)) for (int i = 1; i <= int.Parse(Environment.GetEnvironmentVariable("N14N") ?? "1"); i++) { Console.WriteLine($"=== {not} {i}"); Lauf(i, not, Console.WriteLine, Environment.GetEnvironmentVariable("N14A") == "1"); } }
 }

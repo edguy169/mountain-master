@@ -62,6 +62,8 @@ public sealed record Moeglichkeit(Was Art)
     public double Nachtstunden { get; init; }
     /// <summary>So lange dauert der Schritt selbst, den sie jetzt täten, etwa bis zum nächsten Platz, bis zum Morgen oder das Hinüberpendeln. Umkehren zählt ganz bis unten.</summary>
     public double Schritt { get; init; }
+    /// <summary>So lange dauert dasselbe Stück nach dem Plan, ohne sich zu beeilen. Ein schneller Schritt reicht oft weiter, deshalb zählt zum Vergleichen das Verhältnis.</summary>
+    public double SchrittNormal { get; init; }
     /// <summary>Das Essen reicht nicht für die Zeit bis zum Ziel. Nur ein Hinweis, die Gefahr rechnet mit <see cref="VorratKnapp"/>.</summary>
     public bool EssenFehlt { get; init; }
     /// <summary>Chance, dass es ihn auf dem nächsten Stück schwer erwischt oder tötet.</summary>

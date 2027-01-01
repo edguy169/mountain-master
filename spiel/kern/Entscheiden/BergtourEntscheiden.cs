@@ -133,7 +133,7 @@ public sealed partial class Bergtour
                 bool knapp = l.Rationen - vorher / 24 < 1;
                 return new Moeglichkeit(was)
                 {
-                    Stunden = ziel, Schritt = vorher > 0 ? vorher : schritt, EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = (noch.Naechte > 0 ? noch.Dazu : 0) + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
+                    Stunden = ziel, Schritt = vorher > 0 ? vorher : schritt, SchrittNormal = Math.Max(0, plan.StundenAb[ab] - plan.StundenAb[bis]), EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = (noch.Naechte > 0 ? noch.Dazu : 0) + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
                     HoeheDanach = was is Was.Warten or Was.Biwak ? Oben(i, vorher) : 0, VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
             }, weg.Stellen[bis - 1].FeldBis);
@@ -326,9 +326,9 @@ public sealed partial class Bergtour
         if (sp >= 0 && (_wieder || Spielweise != Spielweise.Ueberspringen) && b.Wahlen.Count > 1)
         {
             var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = b.Vorab?[i] is int schon ? new(schon, b.ObenHinaus?.Contains(i) == true ? Wunschart.MitBedenken : Wunschart.Gern, E.Gefahr(b.Personen[i], ms[i][schon], b.Personen)) : E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
-            if (_wieder || Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
+            if (_wieder || g.NachRuf || Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
             {
-                _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray());
+                g.NachRuf = false; _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray());
                 // Geladen wurde mitten in der Rückfrage, ob er mit den anderen geht oder sich trennt
                 if (_nochmal is int schonGewaehlt) { _nochmal = null; if (schonGewaehlt < ms[sp].Count) { (Frage, _offen) = (null, null); Beschliesse(b, schonGewaehlt); } } return;
             }

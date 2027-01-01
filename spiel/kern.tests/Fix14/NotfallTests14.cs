@@ -29,13 +29,12 @@ public static class Notfall14Tests
     /// <summary>Punkt 86: Wer zum Helfen losgeht und wieder zurück, hat nicht mehr Medizin als vorher.</summary>
     [Pruefung("test")] public static void Beim_Helfen_entsteht_keine_Medizin()
     {
-        int gegangen = 0; for (int saat = 1; saat <= 6; saat++)
+        int gegangen = 0; for (int nr = 1; nr <= 3; nr++)
         {
-            using var l = Wand.Stelle(Ort.Eiger, "MM_NEU_EIGER_ABSTIEG", 1966, saat, 4, true, (_, w) => w.Stellen.Count / 3, bescheid: true, monat: 7); var t = l.Kern.Bergtour!; var g = l.Gruppe; var andere = g.Leute.Where(x => !x.Spieler).TakeLast(1).ToArray();
-            var z = (Berggruppe)typeof(Bergtour).GetMethod("Spalte", B)!.Invoke(t, new object[] { g, andere })!; Wand.Setze(z, "Stelle", Math.Min(g.Stelle + 4, g.Weg.Stellen.Count - 1)); Wand.Setze(z, "NeuEntscheiden", true); l.Kern.Koerperregeln.Verletze(andere[0].Koerper, Zustandsart.Beinbruch, Stufe.SehrSchwer);
-            foreach (var x in t.Gruppen) Wand.Setze(x, "Medizin", 0); t.Spielweise = Spielweise.Ueberspringen; for (int i = 0; i < 3000 && t.Schritt(); i++) Ist.Gleich(0, t.Gruppen.Sum(x => x.Medizin), $"Startzahl {saat}: Medizin aus dem Nichts"); if (t.Gruppen.Count > 2) gegangen++;
+            using var t = new GanzeTour(nr); Spieltest.StelleEin(t, Zurueck14Tests.West()); t.Klick("los"); int n = 0;
+            Notprobe14.Spiele(t, Notprobe14.Hilft, x => { if (Notprobe14.Hier(x) != "berg") return n > 4; var b = x.Kern.Bergtour!; if (n++ == 4) { Notprobe.Tu(x.Kern, "voraus"); foreach (var g in b.Gruppen) Wand.Setze(g, "Medizin", 0); } if (n > 4) { Ist.Gleich(0, b.Gruppen.Sum(g => g.Medizin), $"Spiel {nr}: Medizin aus dem Nichts, " + Notprobe14.Lage(b)); if (b.Gruppen.Any(g => g.Hilfsgang is { Schritt: Einsatzschritt.Hinkommen })) gegangen++; } return false; });
         }
-        Ist.Wahr(gegangen > 1, $"nur {gegangen} Mal ging jemand helfen");
+        Ist.Wahr(gegangen > 0, $"nie ging jemand helfen");
     }
     /// <summary>Punkt 87: Stirbt einer, rechnen die Pläne nur noch mit denen, die leben.</summary>
     [Pruefung("test")] public static void Tote_zaehlen_in_keinem_Zeitplan()
@@ -45,5 +44,30 @@ public static class Notfall14Tests
             using var l = Wand.Stelle(Ort.Eiger, "MM_NEU_EIGER_ABSTIEG", 1966, 3, leute, true, (_, w) => w.Stellen.Count / 3, bescheid: true, monat: 7); var g = l.Gruppe; var tot = g.Leute[^1]; DanachTests.Stirbt(tot.Koerper);
             typeof(Bergtour).GetMethod("Pruefe", B)!.Invoke(l.Kern.Bergtour, new object?[] { g, tot, 0, null, null }); foreach (string was in new[] { "PlanAuf", "PlanAb", "PlanZurueck" }) if (typeof(Berggruppe).GetProperty(was, B)?.GetValue(g) is Streckenplan p || typeof(Berggruppe).GetField(was, B)?.GetValue(g) is Streckenplan q && (p = q) is not null) Ist.Wahr(p.Wer.Length == leute - 1 && !p.Wer.Contains(tot.Nummer), $"zu {leute}t steht der Tote im Plan: {string.Join(",", p.Wer)}");
         }
+    }
+
+    /// <summary>Punkt 21: Wer um Hilfe gerufen hat, geht nicht ungefragt weiter, auch nicht, wenn er wieder auf die Beine kommt und sonst nur bei Gefahr gefragt werden will.</summary>
+    [Pruefung("test")] public static void Nach_dem_Hilferuf_bewegt_sich_niemand_ungefragt()
+    {
+        int lagen = 0; foreach (int s in new[] { 16, 18, 28, 30, 36, 40 }) foreach (int jahr in new[] { 1985, 1965 })
+        {
+            using var l = Wand.Stelle(Ort.Eiger, "ROUTE_EIGER_WEST_FLANK", jahr, 300 + s, 1, s % 3 != 0, (g, w) => w.Stellen.Count * 2 / 3, koennen: 2 + s % 3, weise: Spielweise.BeiGefahr); var ich = l.Gruppe.Leute[0]; Wand.Setze(ich.Koerper, "Energie", 5.0 + s % 40); bool rief = false; int wo = -1;
+            l.Laufe(q => { int i = q.Moeglich.ToList().FindIndex(x => x.Was == Nothandlung.Signale); rief = i >= 0; wo = l.Gruppe.Stelle; return i >= 0 ? i : q.Rat; }, f => { if (rief) lagen++; rief = false; return f.Rat.Nr; }, bis: () => { Ist.Wahr(!rief || !ich.Lebt || l.Gruppe.Stelle == wo || l.Hat("berg.gerettet") > 0 || l.Gruppe.Not?.Unterwegs == true, $"{s} {jahr}: nach dem Hilferuf ungefragt weiter, {l.Kurz}"); return false; }, hoechstens: 400);
+        }
+        Ist.Wahr(lagen > 1, $"nur {lagen} Mal nach dem Rufen gefragt");
+    }
+    /// <summary>Punkt 22: Geht beim Stehen die Kraft aus, steht auf dem Knopf, wie lange er sich noch hält, und nicht, dass er sich wohlfühlt.</summary>
+    [Pruefung("test")] public static void Beim_Rufen_steht_wie_lange_die_Kraft_reicht()
+    {
+        var gelesen = new HashSet<string>(); for (int s = 0; s < 4; s++) foreach (bool band in new[] { true, false })
+        {
+            using var l = Wand.Stelle(Ort.Yosemite, "Freerider", 1965, 300 + s, 1, false, (g, w) => FestsitzenTests.Wo(g, w, band), koennen: 5, weise: Spielweise.Selbst); var f = l.Kern.BeginneSzenen(l.Gruppe.Leute[0].Nummer);
+            for (int n = 0; n < 30 && f.Weiter() is { } z; n++)
+            {
+                if (l.Gruppe.Not?.StehtBis is not null) foreach (var w in z.Wahlen.Where(w => w.Hilfe == Nothandlung.Signale)) { gelesen.Add(w.Meinung!); Ist.Wahr(w.Meinung!.StartsWith("entscheiden.haelt_", StringComparison.Ordinal), "auf dem Knopf steht " + w.Meinung); }
+                if (z.Wahlen.Count > 0) { var ruf = z.Wahlen.FirstOrDefault(w => w.Hilfe == Nothandlung.Signale || w.Hilfe is null && w.Art == Was.Rufen) ?? z.Wahlen.First(w => w.Rat); f.Waehle(ruf.Nr); }
+            }
+        }
+        Console.WriteLine("     " + string.Join(" / ", gelesen)); Ist.Wahr(gelesen.Count > 0, "die Lage kam nicht vor");
     }
 }

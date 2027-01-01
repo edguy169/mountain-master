@@ -68,7 +68,7 @@ public sealed partial class Bergtour
         if (n.Art == Notart.SitzenFest && g.Jetzt >= n.Wieder)
         {
             // ANNAHME: Wer festsitzt, versucht es jeden Morgen noch einmal
-            n.Wieder = Morgen(g); if (n.Entschieden && (n.Gemeldet is null || KeineRettung(g.Feld) && leute.Min(l => l.Rationen) < 1)) { n.Probiert = true; n.Stelle = g.Stelle; g.OhneFortschritt = 36; g.NeuEntscheiden = true; foreach (var s in g.Seile) s.Fehlversuche = 0; return false; }
+            n.Wieder = Morgen(g); if (n.Entschieden && Entscheidet(g) && (n.Gemeldet is null || KeineRettung(g.Feld) && leute.Min(l => l.Rationen) < 1)) { n.Probiert = true; n.Stelle = g.Stelle; g.OhneFortschritt = 36; g.NeuEntscheiden = true; foreach (var s in g.Seile) s.Fehlversuche = 0; return false; }
             n.Entschieden = true;
         }
         else if (n.Art != Notart.SitzenFest && (!n.Entschieden || g.Jetzt >= n.Wieder)) { if (n.Entschieden && opfer.Koerper.EntscheidetMit && g.Lebende.Count() > 1) Melde(g, "berg.haelt_durch", new[] { opfer.Nummer }); if (!EntscheideNot(g, n, opfer)) return true; if (n.Unterwegs || g.Not is null) return true; }
@@ -114,7 +114,7 @@ public sealed partial class Bergtour
     }
 
     private void NotVorbei(Berggruppe g, Notlage n, Mitglied? opfer)
-    {
+    { if (n.Tat is not null && g.Lebende.Any(l => l.Spieler)) { g.NachRuf = true; g.NeuEntscheiden = true; }
         g.Not = null; g.Hilflos = null; Bezahle(g, n, opfer is { Lebt: true });
         if (opfer is { Lebt: true }) { if (n.Unterwegs && g.Stelle >= g.Weg.Stellen.Count) { Melde(g, "berg.gerettet", new[] { opfer.Nummer }); Geholt(g, opfer); Dankt(g, n, new[] { opfer }); } }
         else if (opfer is not null)
@@ -532,11 +532,11 @@ public sealed partial class Bergtour
 
     private static void SpeichereNot(JsonObject o, Berggruppe g)
     {
-        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Hilfsgang is { } hg) o["hilfsgang"] = hg.Speichern(); if (g.Versteckt) o["versteckt"] = true; if (g.Dort) o["dort"] = true; if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen, g.GesehenVerletzt, g.GesehenOedem); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
+        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Hilfsgang is { } hg) o["hilfsgang"] = hg.Speichern(); if (g.Versteckt) o["versteckt"] = true; if (g.Dort) o["dort"] = true; if (g.NachRuf) o["nachruf"] = true; if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen, g.GesehenVerletzt, g.GesehenOedem); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
     }
     private static void LadeNot(JsonObject o, Berggruppe g)
     {
-        if (o["not"] is JsonObject n) g.Not = Notlage.Laden(n); if (o["hilfsgang"] is JsonArray hg) g.Hilfsgang = Hilfsgang.Laden(hg); g.Dort = o["dort"]?.GetValue<bool>() ?? false; g.Versteckt = o["versteckt"]?.GetValue<bool>() ?? false; if (o["unglueck"] is JsonObject ug) g.Unglueck = Unglueck.Laden(ug); g.LosUm = o["los"]?.GetValue<DateTime>(); g.Bescheid = o["bescheid"]?.GetValue<bool>(); if (o["suche"] is JsonObject s) g.Suche = Kern.Notfall.Suche.Laden(s); g.Medizin = o["medizin"]?.GetValue<int>() ?? 0; if (o["geborgen"] is JsonArray ge) g.Geborgen.AddRange(Nummern(ge));
+        if (o["not"] is JsonObject n) g.Not = Notlage.Laden(n); if (o["hilfsgang"] is JsonArray hg) g.Hilfsgang = Hilfsgang.Laden(hg); g.Dort = o["dort"]?.GetValue<bool>() ?? false; g.NachRuf = o["nachruf"]?.GetValue<bool>() ?? false; g.Versteckt = o["versteckt"]?.GetValue<bool>() ?? false; if (o["unglueck"] is JsonObject ug) g.Unglueck = Unglueck.Laden(ug); g.LosUm = o["los"]?.GetValue<DateTime>(); g.Bescheid = o["bescheid"]?.GetValue<bool>(); if (o["suche"] is JsonObject s) g.Suche = Kern.Notfall.Suche.Laden(s); g.Medizin = o["medizin"]?.GetValue<int>() ?? 0; if (o["geborgen"] is JsonArray ge) g.Geborgen.AddRange(Nummern(ge));
         if (o["gesehen"] is JsonArray { Count: > 4 } zu) (g.GesehenVerletzt, g.GesehenOedem) = (zu[3]!.GetValue<int>(), zu[4]!.GetValue<bool>()); if (o["gesehen"] is JsonArray z) (g.GesehenFeld, g.GesehenUm, g.ToteBesprochen) = (z[0]!.GetValue<int>(), z[1]!.GetValue<DateTime>(), z[2]!.GetValue<int>()); else g.GesehenUm = g.Beginn;
     }
 }

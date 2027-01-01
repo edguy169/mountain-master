@@ -270,7 +270,9 @@ public sealed partial class Szenenfolge
         var ich = n.Wer.Jetzt(n.Gruppe.Jetzt); return n.Moeglich.Select((m, i) =>
         {
             var dauer = m.Was is Nothandlung.Hinunterbringen or Nothandlung.HilfeHolen or Nothandlung.Weggehen or Nothandlung.Zurueck ? Dauer(m.Stunden, false) : m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.ZuZweit or Nothandlung.MitAllem or Nothandlung.Leicht or Nothandlung.ZuIhm ? Dauer(m.Stunden, true, true) : null;
-            string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich"; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
+            string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich";
+            // Steht er ohne Halt und die Kraft geht aus, sagt der Knopf, wie lange noch (FIX-14, Punkt 22)
+            if (m.Was is Nothandlung.Signale or Nothandlung.Schutz && n.Gruppe.Not?.StehtBis is { } bis) meinung = (bis - n.Gruppe.Jetzt).TotalMinutes switch { < 15 => "entscheiden.haelt_minuten", < 45 => "entscheiden.haelt_halbe", < 90 => "entscheiden.haelt_eine", _ => "entscheiden.haelt_stunden" }; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
         }).ToArray();
     }
 
@@ -318,6 +320,7 @@ public sealed partial class Szenenfolge
         return min < 55 ? TextRef.Von("szene.schritt_minuten", ("zahl", min)) : stunden < 1.25 ? TextRef.Von("szene.schritt_stunde") : stunden < 1.75 ? TextRef.Von("szene.schritt_anderthalb") : TextRef.Von("szene.schritt_stunden", ("zahl", h));
     }
 
+    private static bool Gleich(TextRef? a, TextRef? b) => a?.Schluessel == b?.Schluessel && (b is null || b.Werte.All(w => Equals(a!.Werte.GetValueOrDefault(w.Key), w.Value)));
     /// <summary>Angeboten wird, was in dieser Lage geht, mit geschätzter Dauer. Zweimal dasselbe gibt es nicht.</summary>
     private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
     {
@@ -326,7 +329,13 @@ public sealed partial class Szenenfolge
         {
             var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : Entscheidungstexte.Schluessel(m.Art);
             var dauer = m.Art == Was.Umkehren ? Dauer(m.Schritt, false) : Schrittdauer(m.Schritt);
-            int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && (dauer is null || dauer.Werte.All(w => x.Dauer!.Werte.GetValueOrDefault(w.Key) == w.Value))); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
+            // Schnell steht nur da, wenn es für dasselbe Stück auch sichtbar schneller geht (FIX-14, Punkt 27)
+            if (m.Art == Was.Schnell && l.FindIndex(x => x.Art is Was.Weiter or Was.Abstieg) is >= 0 and var normal)
+            {
+                var n = f.Moeglich[l[normal].Nr]; double mal = m.SchrittNormal > 0 && n.SchrittNormal > 0 && n.Schritt > 0 ? m.Schritt / m.SchrittNormal / (n.Schritt / n.SchrittNormal) : 1; dauer = Schrittdauer(n.Schritt * Math.Min(1, mal));
+                if (Gleich(dauer, l[normal].Dauer)) { if (i == f.Rat.Nr) l[normal] = l[normal] with { Rat = true }; continue; }
+            }
+            int doppelt = l.FindIndex(x => x.Art == m.Art && Gleich(x.Dauer, dauer)); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
             l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr, EssenFehlt: m.EssenFehlt && m.ZumZiel));
         }
         if (!g.Abwaerts && g.Naechste.Klettern && f.Moeglich[f.Rat.Nr].Summe is < 3 && l.All(x => x.Art != Was.Haken) && Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Trittleitern) is null) l.Add(new Szenenwahl(-1, Was.Haken, Entscheidungstexte.Schluessel(Was.Haken), null, null, false, "szene.grund_keine_trittleitern"));
