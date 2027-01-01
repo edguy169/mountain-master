@@ -1,0 +1,73 @@
+# Auftrag WM-SEITEN, die Oberfläche des World Mode (01.01.2027)
+
+Punkte WM7.1, WM7.2 und WM7.6 im Codingplan World Mode. Der Kern ist gebaut, es fehlt alles, was der Spieler sieht und anklickt.
+
+## Für alle Teile
+
+1. **Erst lesen:** `REGELN.md`, `konzept/Codingplan_World_Mode_v16.md` (Schritt 8), P304 und P303 im Konzept, `oberflaeche/LIESMICH.md`, in `spiel/WM_ANFRAGEN.md` alle offenen Zeilen an „8 Seiten“, in `spiel/MERKLISTE_NAECHSTE_VERSION.md` die Punkte 54 bis 57.
+2. **Aussehen:** wie die Entwürfe in `oberflaeche/` und die fertigen Seiten des Prototyps. Dieselben Bausteine nehmen (`kern/Seiten`, `SeitenHilfe`, `stil.css`), nichts doppelt bauen.
+3. **3D Bild statt Zeichnung** (Punkt 55): Zuhause, Planung und Berg zeigen ein aufgeklebtes Foto aus der 3D Ansicht mit der Route.
+4. **Hintergrund der Porträts zeigt den Zustand** (Punkt 56): Grün, Gelb, Rot, Grau nach der Tabelle, überall, auch in der einzelnen Tour. Die Farbe kommt aus einer einzigen Stelle im Kern. Das baut Teil D, die anderen benutzen es.
+5. **Keine Unterzeile, die nichts sagt.** Nichts wiederholen, was schon dasteht.
+6. **Nie Zahlen für Vertrauen, Sympathie und das Können anderer,** nur was die Figur weiß (P176).
+7. **Die Seite rechnet nichts selbst.** Jede Zahl kommt aus dem Kern. Fehlt dort etwas, in `WM_ANFRAGEN.md` eintragen und mit einem schlichten Platzhalter weiterbauen.
+8. **Ansehen ändert nichts.** Jede Seite öffnen und wieder verlassen lässt den Spielstand gleich. Dafür eine feste Prüfung.
+9. **Was nicht geht, sagt warum,** und zwar vor dem Drücken.
+10. **Arbeitstexte** sind schlicht und englisch, die fertigen Texte kommen später.
+11. Erledigte Anfragen im selben Schritt als erledigt eintragen.
+12. Der World Mode bleibt im Menü gesperrt, bis der Betreuer ihn freigibt. Zum Probieren gibt es einen Startweg nur für die Prüfungen.
+13. Jeder baut in eigenen Dateien unter `spiel/kern/Seiten/Karriere/`. Gemeinsame Dateien (`Seitenliste.cs`, `stil.css`, Übersetzungen) nur klein und oft hochladen.
+
+## Teil A, Entwürfe der fehlenden Seiten (S6, zuerst)
+
+Gezeichnete Bilder in `oberflaeche/`, 1600 mal 900, im selben Aussehen wie die vorhandenen, mit echten Beispielen aus einer Karriere. Noch nichts davon bauen, der Auftraggeber sieht sie zuerst an.
+
+| Nr. | Seite | Was drauf ist |
+|---|---|---|
+| 1 | Ausrüstung | Drei Reiter Zuhause, Eingelagert, Dabei, genau nach Punkt 57 der Merkliste |
+| 2 | Wochenplan | Training, Arbeit, Familie, Freunde, Klettergarten |
+| 3 | Arbeit und Geld | Konto, Beruf, Urlaub, Kredit mit dem Knopf „Bank fragen“, Sponsor, Anfragen 42 und 78 |
+| 4 | Wohnung und Umzug | Wohnung, Ort, Kosten, was näher oder ferner rückt |
+| 5 | Partner und Familie | In Worten, nie in Zahlen, Anfrage 56 |
+| 6 | Post | Briefe und Anfragen, Anfrage 45 |
+| 7 | Kalender | Alle Fristen und Fahrten eines Jahres |
+| 8 | Zeitung | Aufmacher, Schlagzeilen, alte Ausgaben, Anfrage 45 |
+| 9 | Genehmigungen | Was nötig ist, Kosten, Fristen, freie Plätze, ohne gehen mit der echten Gefahr |
+| 10 | Große Expedition leiten | Leute, Geld, Genehmigung, Material, Anreise, was noch fehlt und bis wann |
+| 11 | Verein und eigene Stiftung | Anfrage 86 |
+| 12 | Hall of Fame | Anfrage 44 |
+| 13 | Mentor und Schützling | Wer wen lehrt und was |
+
+Je Bild höchstens eine Zeile dazu, was offen ist. Übersichtsbild mit allen 13 in `oberflaeche/wm_uebersicht.png`.
+
+## Teil B, der Tag und die Reise (WM-ZEIT)
+
+Nach den vorhandenen Entwürfen `home`, `question`, `planning`, `trip`, `expedition_*`.
+
+1. **Zuhause** mit Weiter in der Zeit (ein Tag, eine Woche, bis etwas geschieht) und der Seite für Fragen.
+2. **Planung:** Lebenstraum, Ziele, Jahresplan, Merkliste, Tour planen mit Auskunft (Anfrage 64), neue Route malen.
+3. **Reise planen** und unterwegs, auch zum nächsten Berg weiterziehen.
+4. **Zum Berg und zurück** (Anfragen 1, 19, 36, 76, 77, 79): betreten, Tage am Berg, Ende, mit eigener Ausrüstung und eigenem Team. Über dieselben Seiten wie die einzelne Tour, kein zweiter Weg.
+5. **Führungen** selbst spielen oder überspringen (WM7.6, Anfragen 42 und 85).
+
+## Teil C, die Leute (WM-LEUTE)
+
+Nach den Entwürfen `climbers_you`, `climbers_other`, `climber_*`, `your_history`, `all_climbers`, `new_climber`.
+
+1. **Kletterer:** du selbst, andere, Tote, Profil und Geschichte.
+2. **Alle Kletterer** mit Suchen und Sortieren.
+3. **Beziehungen** im Profil, in Worten (Anfrage 56).
+4. **Eigene Geschichte und Tagebuch.**
+5. **Karriereende, Rückblick und Weiterspielen** mit neuer Figur oder Kind (Anfrage 46), dazu „What happened after“ erst nach dem Beenden (Anfrage 98).
+6. **Neue Karriere** mit dem Übergang aus der Kindheit (Anfrage 28).
+
+## Teil D, die Welt (S6, nach Teil A)
+
+1. **Welt** und **Berg mit Geschichte** (Anfrage 44), mit dem 3D Foto.
+2. **Porträtfarben** überall (Punkt 56), auch in der einzelnen Tour.
+3. **Spielstände** der Karrieren im Menü (Anfrage 7).
+4. Danach die Seiten aus Teil A, sobald der Auftraggeber die Entwürfe gesehen hat.
+
+## Fertig heißt
+
+Jede Seite über die echten Knöpfe bedient, in 1280 mal 720 und 1920 mal 1080, in beiden Sprachen nichts abgeschnitten, Bilder in `spiel/fotos/wm/`, Bericht `spiel/BERICHT_WM_SEITEN_<Teil>.md` mit je einem Bild pro Seite.
