@@ -89,12 +89,12 @@ K	rechnet	spieler	nachweis	notiz
 419	ja	ja	PlanungSaison.cs PlaneGrosses (Projekt, Beruf, Suche nach Leuten) und auskurieren; VorhabenSeite zeigt was fehlt	einzeln in Runde 2
 420	ja	ja	planung.json traut_sich 2/1/3, feste Schritte höchstens 2	einzeln in Runde 2, Zahlen verglichen
 421	ja	Planen zeigt Termine	Planung/PlanungSaison.cs:93-103	behoben (F7)
-422	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-423	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+422	ja	ja	Fristen.cs Fristen (Genehmigung, Leute, Material, Geld, Abreise) mit Erinnerung für den Spieler, Kalenderfrei keine zwei Touren (PlanungSaison.cs)	einzeln in Runde 2
+423	ja	ja	Spieler als Leiter wird gefragt kleiner, ein Jahr, absagen (Fristen.cs:10); andere: PlanungSaison.cs VorDerFrist und Spaeter	einzeln in Runde 2
 424	ja	entfällt	daten/planung.json passt_nach_luft, projekt_luft_ab	behoben (F6)
-425	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+425	ja	ja	PlaneTouren und PlaneWochenenden (Vorliebe, fehlendes Können); Spieler bekommt Vorschläge und wählt	einzeln in Runde 2, Mengenbeispiele nicht nachgemessen
 426	halb	Vorschlag mit Wann, Dauer, Kosten, ohne Begründung und ohne Mitkommende	Seiten/Karriere/PlanenSeite.cs:55-56	Fund N-VORSCHLAG
-427	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+427	ja	ja	DarfFehlen und Braucht (entgangener Lohn) in PlanungSaison.cs; Lehrer und Student über Urlaub	einzeln in Runde 2, Ankündigung beim Studium siehe B7
 428	ja	halb (Seite sagt nichts von der Verschiebung)	Geld/GeldUrlaub.cs:102-125, PlanenSeite.cs:99	Fund N-STUDIUM
 429	ja	ja	Planung/PlanungSaison.cs:256 Wochenendziele	
 430	ja	ja (Seite Arbeit mit Gründen)	Geld/GeldBeruf.cs:134 DarfBeruf; Seiten/Karriere/ArbeitSeite.cs	
@@ -105,36 +105,36 @@ K	rechnet	spieler	nachweis	notiz
 435	ja	entfällt	GeldJahresfrage.cs JahreBisProfi	
 436	ja	entfällt	GeldJahresfrage.cs KlettergeldImMonat, KletterNeu	
 437	halb	entfällt	GeldJahresfrage.cs Rat	unter 1 Jahr erst große Tour noch zu prüfen
-438	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+438	ja	ja	WoLeben am Geburtstag (nur NPC), Spieler zieht über die Wohnungsseite selbst um (WohnungSeite.cs:50-66)	einzeln in Runde 2
 439	ja	entfällt (Spieler wählt auf der Seite Wohnung)	Geld/GeldHaushalt.cs:340-356; Planung/PlanungSaison.cs:352 WillUmziehen	
 440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
 441	ja	ja (Seite Arbeit)	Geld/GeldJahresfrage.cs Rat	
-442	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+442	ja	ja	Planungsregeln.cs:162-166 mit 10/20/30 % und halb nur mit Partner	einzeln in Runde 2
 443	ja	Frage ob Traum noch gilt	Planung/PlanungZiele.cs:251,284	behoben (F15)
 444	ja	Frage mit Auswahl, wenn der Platz weg ist	Karriere/Expeditionen/Genehmigungen.cs:90-140	
-445	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
-446	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
-447	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
-448	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
-449	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+445	ja	ja	Bewerte und Termin (PlanungRoute.cs:70, PlanungSaison.cs) Jahreszeit, Genehmigung, Gefahr, Geld; Projekte nur näher am Traum PlanungSaison.cs:166-174	einzeln in Runde 2
+446	ja	ja	route_aussuchen.json gefallen 2, 1,4, 1,4, 1,4, 2 und Teil der Lücke; kein Würfel	einzeln in Runde 2, Zahlen verglichen
+447	ja	ja	Neugierig (PlanungsregelnZahlen.cs:51); Anteile nicht neu gemessen	einzeln in Runde 2
+448	ja	ja	Merkliste 10, Ideen 3/1/1, erst bei Gefahr unter der Grenze, RouteEroeffnet streicht (PlanungZiele.cs:15)	einzeln in Runde 2
+449	halb	halb	Welt/Blick.cs:38 Stufe nur aus der beim Erstellen gewählten Vorliebe, eigene neue Route ändert nichts; Mentorfrage leute/neue_route da	Fund C19
 450	ja	entfällt (geschieht von selbst, sichtbar auf der Karte)	Welt/Lernen.cs:58 Vorbeigehen	
 451	ja	fehlt: kein Knopf zum Bild- oder Buchkauf	Geld/GeldAusruestung.cs:282 BestelleBild nur von PlanungRoute.cs:130 aufgerufen	Fund N-BILDKAUF
-452	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
-453	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+452	halb	entfällt (nur ferne Kletterer)	PlanungRoute.cs:109-119 Unbekannt, Grau 5/15/30; Gefahr immer die wahre (Bewerte, Fernroute hat nur eine Zahl)	Fund C20
+453	ja	ja	SucheLinien: 3/1/1 Ideen, Freunde nach Bildern (Unbekannt), andere nur Traumberg und eigene Berge	einzeln in Runde 2
 454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
 455	halb	Antwort des Gefragten sichtbar	Beziehungen/Tricks.cs:124 (beim Fragen nach dem Berg); Geld/GeldAusruestung.cs:294-309 (beim Bild nicht)	Klein: Fragen nach einem Bild verrät nichts
 456	ja	halb (Figur sagt den Satz zu den Griffen nicht)	Welt/Wissensregeln.cs:119	Fund N-GRIFFSATZ
 457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
-458	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
-459	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
-460	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
-461	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+458	ja	ja	FaehrtHin (PlanungsregelnZahlen.cs:76) 10/40/80, eine Stufe weniger, vorsichtig nur vor Ort, kein Kredit (versuche.json)	einzeln in Runde 2, Zahlen verglichen
+459	ja	ja	versuche.json 40/60, 70, 4 Ruhetage, ab 3 zu schwer; Spieler entscheidet mit dem Knopf nochmal (SpielwerteExpedition.cs:226)	einzeln in Runde 2, Zahlen verglichen
+460	ja	ja	gescheiterte Linie bleibt auf der Merkliste mit Zähler (PlanungZiele.cs:74)	einzeln in Runde 2
+461	halb	ja	PlanungSaison.cs:156 Erkundung nur wenn am selben Berg schon eine bekannte Route da ist (PlanB)	Fund C21
 462	ja	Frage nach der Tour, Zimmer wird abgebucht	Planung/PlanungSpieler.cs:117-125; daten/weiterziehen.json 60+100 mal Landeskosten	
 463	ja	Frage bleiben, weiter, heim	Planung/PlanungSpieler.cs:101-112	behoben (F19)
-464	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+464	ja	ja	PlanungRoute.cs:199 Verfassung, Familie, Geld, Arbeit (OhneDienst)	einzeln in Runde 2
 465	ja	Frage bei Abwerben	BERICHT_FIX11 K F8 (1.069 Mal in 18 Jahren)	behoben
 466	ja	Frage mit Wortbruch	Planung/PlanungMitkommen.cs:137ff; BERICHT_FIX11	
-467	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+467	ja	ja	WieWichtig und RouteWechseln (Krisenregeln.cs:62-66), benutzt in Krisenregeln.cs:76 und ExpeditionMorgen.cs:165; Anführer und Absagen in Leiten	einzeln in Runde 2
 468	halb	nein, wird für den Spieler entschieden	Zeit/ZeitthemaBerg.cs:276-285, Planung/PlanungRoute.cs:30, Ruhm/RuhmEreignisse.cs:35	Fund N-KONKURRENZ; nur Erster wird geprüft, allein und schneller nicht
 469	ja	entfällt (Antworten der anderen)	Planung/PlanungMitkommen.cs:33 Antwort	Anteile nicht nachgemessen
 470	halb	nur weiter versuchen oder abbrechen	Seiten/Spiel/SpielwerteExpedition.cs:249; SpielwerteZurueck.cs:75 (anderer Berg nur außerhalb der Karriere); Leiten/ExpeditionSpaehen.cs:111-129	Fund N-ZEIT
