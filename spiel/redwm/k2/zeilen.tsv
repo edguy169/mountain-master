@@ -5,14 +5,21 @@ K	rechnet	spieler	nachweis	notiz
 354	ja	entfällt	Leiten/ExpeditionLager.cs:53-57	
 355	halb	entfällt	Leiten/Zusammenhalt.cs:33, ExpeditionTag.cs:536, BergtourGehen.cs:327	Dauer im Zelt zählt nicht stärker, nur einmal ab 3 Sturmtagen
 356	ja	ja (berg.streit, berg.zelt_freunde)	Leiten/Zusammenhalt.cs Schwer, daten schwere_tage	
+358	ja	Beerdigung und Trauer über Fragen und Tagebuch	BERICHT_FIX11 (Trauer); Anschluss/ILeute.cs:94-105	Behoben laut Bericht, Programmstelle gelesen
 359	halb	ja	Leiten/Expeditionsteile.cs:21 Folgeart	bekannt: BERICHT_REDWM 56
 360	halb	ja	wie K359	bekannt: BERICHT_REDWM 56
+362	ja	entfällt	Karriere/Beziehungen/Tricks.cs:17,22,255 Tabelle	behoben (F20)
 364	halb	entfällt	Beziehungen/NachDerTour.cs ErzaehltFreunden, Tricks.cs:351	zweite Fassung nimmt das erste Urteil nie zurück
 372	ja	entfällt	Leiten/Zusammenhalt.cs StreitMal, SpielkernExpedition.cs:121, ExpeditionMorgen.cs:136	
+374	ja	entfällt	Beziehungen/NachDerTour.cs:191 Verschlossen; Entscheiden/Entscheidung.cs:54 NachScheitern, Bergtour.cs:145	behoben (F13)
 400	ja	ja (Ziele auf der Vorhabenseite)	Planung/PlanungZiele.cs:228 Fasse Sammlungen; PlanungSaison.cs:164 Projekte	
 406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
+407	ja	Auswahl der Träume	BERICHT_FIX11 K F5	behoben, nicht nachgemessen
 411	halb	entfällt (beim Spieler wählt er selbst)	daten/bedeutung_des_kletterns.json; PlanungSaison.cs:52 DarfFehlen; GeldBeruf BerufVerbautTour	Lebensinhalt wechselt nicht schon bei jeder verbauten Tour, nur beim Traum
 412	ja	ja (Beruf auf der Seite Arbeit)	Geld/Geldregeln.cs Berufswuerfel	
+414	ja	entfällt (Spieler hat keine Halbrente)	BERICHT_FIX11 K F22, Ruhm/RuhmKarriere.cs	behoben
+421	ja	Planen zeigt Termine	Planung/PlanungSaison.cs:93-103	behoben (F7)
+424	ja	entfällt	daten/planung.json passt_nach_luft, projekt_luft_ab	behoben (F6)
 428	ja	halb (Seite sagt nichts von der Verschiebung)	Geld/GeldUrlaub.cs:102-125, PlanenSeite.cs:99	Fund N-STUDIUM
 429	ja	ja	Planung/PlanungSaison.cs:256 Wochenendziele	
 430	ja	ja (Seite Arbeit mit Gründen)	Geld/GeldBeruf.cs:134 DarfBeruf; Seiten/Karriere/ArbeitSeite.cs	
@@ -26,15 +33,22 @@ K	rechnet	spieler	nachweis	notiz
 439	ja	entfällt (Spieler wählt auf der Seite Wohnung)	Geld/GeldHaushalt.cs:340-356; Planung/PlanungSaison.cs:352 WillUmziehen	
 440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
 441	ja	ja (Seite Arbeit)	Geld/GeldJahresfrage.cs Rat	
+443	ja	Frage ob Traum noch gilt	Planung/PlanungZiele.cs:251,284	behoben (F15)
 450	ja	entfällt (geschieht von selbst, sichtbar auf der Karte)	Welt/Lernen.cs:58 Vorbeigehen	
 451	ja	fehlt: kein Knopf zum Bild- oder Buchkauf	Geld/GeldAusruestung.cs:282 BestelleBild nur von PlanungRoute.cs:130 aufgerufen	Fund N-BILDKAUF
 454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
 456	ja	halb (Figur sagt den Satz zu den Griffen nicht)	Welt/Wissensregeln.cs:119	Fund N-GRIFFSATZ
 457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
+462	ja	Frage nach der Tour, Zimmer wird abgebucht	Planung/PlanungSpieler.cs:117-125; daten/weiterziehen.json 60+100 mal Landeskosten	
+463	ja	Frage bleiben, weiter, heim	Planung/PlanungSpieler.cs:101-112	behoben (F19)
 471	ja	halb (als Leiter keine Wahl der Art beim Einladen)	Expeditionen/Einladen.cs:34 Ueblich, LadeEin; Seiten/Karriere/LeitenSeite.cs:37	Fund N-BEDINGUNG
 472	ja	ja (Gäste als Frage)	Geld/GeldFahrt.cs:98-126	
 473	ja	bekannt (AUFTRAG_WM_BEHEBEN Teil C)	Planung/PlanungMitkommen.cs:168	
 474	ja	ja (Knopf Mitfragen auf der Genehmigungsseite)	Seiten/Karriere/GenehmigungSeite.cs:43	
+475	ja	Einladen auf Personenseite	BERICHT_FIX11 K F11	behoben, nicht nachgemessen
+476	ja	Antwort kommt als Nachricht	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
+477	ja	Liste der Fragbaren	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
+478	ja	Nachricht und Frage beim Abwerben	BERICHT_FIX11 K F8	behoben, nicht nachgemessen
 482	halb	halb (Gründe sieht man auch bei Fremden)	Seiten/Karriere/LeitenSeite.cs:37	Grund nicht erst ab Sympathie 68
 485	ja	halb (nur als Eingeladener, nicht als Leiter)	Expeditionen/Einladen.cs:95-190	Fund N-BEDINGUNG
 486	ja	halb (Leiter kann nichts versprechen)	Expeditionen/Einladen.cs:39-43	Fund N-BEDINGUNG
@@ -42,22 +56,32 @@ K	rechnet	spieler	nachweis	notiz
 488	ja	entfällt	Leiten/ExpeditionMorgen.cs:216,251	
 491	ja	ja (Meldung je Geber)	Geld/GeldGeber.cs:419 TopfZurueck	
 492	ja	halb (Umbuchen geschieht von selbst mit Gebühr)	Expeditionen/Genehmigungen.cs:154	
+494	ja	Personenseite nach Plan fragen	Beziehungen/Tricks.cs:144-176, Seiten/Karriere/PersonReden.cs:111	behoben (F4)
 495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
+498	ja	entfällt	Beziehungen/Tricks.cs:32,66; BERICHT_FIX11 K F14	behoben
 503	ja	ja	Beziehungen/Tricks.cs Beschuldige	
 517	ja	entfällt (Warnung beim Planen über Worte)	Beziehungen/Privatleben.cs MonatMitPartner	nur gelesen, nicht nachgerechnet
 521	ja	entfällt	daten/geld.json kind_unterhalt; Geld/GeldHaushalt.cs:77	nur gelesen
 526	ja	ja (Frage mitkommen)	Beziehungen/Privatleben.cs:625-645 PostenFuer	
 541	halb	fehlt: kein Kredit aufs Haus wählbar	Geldstufe.KreditAufsHaus wird nirgends erzeugt (Planung/PlanungSaison.cs:77)	Fund N-HAUS
+542	ja	Frage zusammenziehen, Knopf Familie	Beziehungen/Privatleben.cs:296, FamilieSeite.cs:37	behoben (F16)
 546	fehlt	fehlt: am Berg kein Knopf für die Frage	Seiten/Karriere/FamilieSeite.cs:37 ist der einzige Weg	Fund N-ANTRAG
 549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
+557	ja	Meldung welche Kinder mitkommen	Beziehungen/Privatleben.cs:461, Leute/LeuteKinder.cs:52	behoben (F17)
+567	ja	Ende-Seite Weiterspielen	kern.tests Weiterspielen 7 in Ordnung 0 rot (dotnet run ... tests --filter Weiterspielen)	
+568	ja	Knopf mit Kind weiterspielen	Seiten/Karriere/EndeSeite.cs:27; Prüfung wie K567	
+577	ja	entfällt	Beziehungen/Mentor.cs:23-66	Anzahl der Paare nicht nachgemessen
 579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
 580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
 581	ja	entfällt	Wert/Wertregeln.cs:186-189	
 583	ja	entfällt	Wert/Leistung.cs Stufenrechnung.FremdesFixseil	
 586	ja	entfällt	Wert/Leistung.cs InDerWand, Wiederholung, Verbunden	
 588	ja	entfällt	Wert/Leistung.cs Rekordart FreiRoute, RangRoute, Zeit	
+590	ja	ergibt sich am Berg	Ruhm/RuhmWertung.cs:145-178 Direttissima	behoben (F9), nicht nachgemessen
+591	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
+592	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
 594	ja	entfällt	Wert/Leistung.cs Gipfelleistung.Frei, Stufenrechnung.Stelle	
 595	ja	entfällt	Wert/Wertregeln.cs:69 FreiJeBegehung, FreiBergMehr	
 613	ja	entfällt	kern.tests/Karriere/Ruhm/VermarktungTests.cs:28	Grundwerte in der Prüfung vorgegeben, Herzog nicht nachgerechnet
@@ -70,6 +94,9 @@ K	rechnet	spieler	nachweis	notiz
 623	ja	Seiten Berg und Hall of Fame	früher gerechnet	
 624	ja	Schalter und Namensfeld	früher gelesen	
 625	ja	entfällt	früher gelesen	
+627	ja	News	BERICHT_FIX11 K F23	behoben, nicht nachgemessen
+649	ja	Ende-Seite mit Rückblick und Weiterspielen	Prüfung Weiterspielen 7 in Ordnung 0 rot; EndeSeite.cs	behoben (F1)
+650	ja	Knopf Aufhören	Prüfung Weiterspielen 7 in Ordnung 0 rot	behoben
 655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
 656	ja	Frage zum Comeback nur für Spieler siehe K668	früher gelesen	
 657	ja	Spieler wird nie in Halbrente gesetzt	Planung/PlanungSpieler.cs:49	
