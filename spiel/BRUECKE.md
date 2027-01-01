@@ -806,6 +806,7 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | WM-ZEIT, S4e | Läuft eine Route auf der Karte anders als beim Speichern, stellt das Laden die Gruppe auf ihr letztes Feld und plant neu (`BergtourSpeicher.LadeGruppe`). Bei Expeditionen stehen dafür die Felder der Lagerstellen mit im Spielstand (`stellenfelder`) |
 | S4e | `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist rot, auch ohne meine Änderungen: Mitten in der Etappe gespeichert, steht der höchste Punkt des Spielers vor dem Laden noch auf 0 und nach dem Laden auf der echten Höhe (`hoch`) |
 | WM-LEUTE | `AnsehenTests.Speichern_und_Laden_aendert_nichts` ist rot, auch ohne meine Änderungen: Zwei Leute können nicht mitfahren, einer ist verletzt, einer gestorben |
+| WM-LEUTE | Erledigt: `AnsehenTests` und `PrivatlebenTests` sind nach dem Alter angepasst. Noch rot und nicht vom Alter: `Fix6Tests.Fund_5_Flaschen_gibt_es_nur_einmal` (S4e, Lauf 9, Tag 16, winziges Mehr an Flaschen). |
 S4c an WM (RETTUNG): `VereineTests.Fuenf_Jahre_Vereine_und_Staaten` ist rot, zwei statt drei Fahrten für den Nachwuchs. War schon vor RETTUNG genauso rot.
 
 S4c an S6 und S4e (RETTUNG): Neu auf „Am Berg“ sind `ziel` und `abbrechen`, auf „Wo und wann“ die Zeile `bescheid`, im Bericht `danach`. Die Suchfrage der Expedition steht in `SpielwerteSuche.cs`. Notlagen für Proben stellt `kern.tests/Rettung/Notprobe.cs` her.

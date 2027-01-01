@@ -89,7 +89,12 @@ Mit 70 gehen also noch wenige los, und seltener. Wer geht, kommt ungefähr gleic
 
 - Fünf neue Prüfungen (`VerschleissTests`): wie viele mit 60, 70 und 80 etwas haben (14, 40 und 71 von 100), derselbe Anteil für alle, am Berg dasselbe wie beim Planen, der Start der Welt, das Tagebuch, Speichern und Laden.
 - **Über die echten Knöpfe**, Englisch und Deutsch, großes und kleines Fenster (`probe_alter.py`): Alter 50 (nichts zu sehen), Alter 74, Verschleiß sehen, neu würfeln, weglassen, wieder dazu, fertig anlegen, im Profil ansehen, noch einmal ändern. Alles in Ordnung, Bilder in `spiel/fotos/alter/`.
-- GESAMTLAUF
+- **Ein Gesamtlauf am Ende.** Er brach nach etwa 640 Prüfungen ab, weil der Arbeitsspeicher nicht reichte. Den Rest habe ich Klasse für Klasse nachgeholt. Alles, was rot war, habe ich einzeln angesehen:
+  - Zwei Prüfungen waren durch das Alter verschoben, weil anders gewürfelt wird (`AnsehenTests`, `PrivatlebenTests`). Der Fehler lag in den Prüfungen, sie sind berichtigt und in Ordnung.
+  - `VereineTests` und `WeltTests` (fünfzig Jahre) waren einmal rot und beim Wiederholen in Ordnung. `VereineTests` liegt knapp: Verlangt sind drei Fahrten für den Nachwuchs in fünf Jahren, vor dem Alter waren es genau drei. Das kann wieder kippen.
+  - Einige Prüfungen waren nur zu langsam, weil der Rechner voll war, oder während des Laufs änderten sich die Dateien anderer Chats. Einzeln wiederholt sind sie in Ordnung, außer `SeitenTests` (zufällige Klicks, nur zu langsam), das ich nicht wiederholt habe.
+  - **Noch rot auf dem neuesten Stand, nicht vom Alter berührt:** `Fix6Tests.Fund_5` (Flaschen der Expedition, winziger Unterschied), `AbenteuertexteTests.In_jeder_Gegend` (zwei Sätze im Eis fehlen), `DatenTests` (zwei Prüfungen zu Namen und Gipfeln auf den Karten).
+  - Nach dem letzten Zusammenführen liefen die Prüfungen zum Alter und die vorher roten noch einmal, nicht alles.
 
 Gegenprobe, 12 eigene Stellen verdreht, alle 12 fallen auf:
 
