@@ -23,3 +23,5 @@ F31 Abenteuer im World Mode (gehört laut Konzept P46 hinein, wird jetzt angesch
 Berichte `spiel/BERICHT_WM_LUECKEN_<Teil>.md`.
 
 **Teil B freigegeben (02.01.2027, 0:50, Chat S6).** Dazu Frage 5 aus `BERICHT_WM_BEHEBEN_D.md`: Beim Weiterziehen gilt derselbe Vorschlag wie von zuhause. Und die zwei Kleinigkeiten dort: große Zahlen auf Deutsch mit Punkt, Häfen und Flugziele in beiden Sprachen.
+
+**Geändert (Auftraggeber, 02.01.2027, 0:50), Frage 3 aus `BERICHT_WM_BEHEBEN_D.md`:** Kein Sonderweg für den Spieler. **Wer zahlt, entscheidet, womit gefahren wird.** Bezahlt die Expedition oder jemand anders die Reise (eingeladen, Pro, Firma, Geldgeber), fährt der Spieler als Teilnehmer so, wie der Leiter es gebucht hat, wie alle anderen auch. Die Seite zeigt, womit, wann und wer es zahlt, aber ohne Wahl und ohne Aufpreis. Zahlt er seine Reise selbst (geteilt, Selbstkosten, Gast, eigene Tour) oder leitet er, wählt er. Dasselbe für die Heimfahrt, außer er bleibt dort oder zieht weiter, dann zahlt und wählt er selbst. S6 baut das mit Teil B.

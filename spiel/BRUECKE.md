@@ -1018,3 +1018,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. **Hinweis an S4e.** Das fehlende Gesicht kam daher, dass beim Ansehen der Packliste alle Hochträger aus der Kartei flogen, auch die der laufenden Expedition. `EntlasseHochtraeger` nimmt jetzt nur noch die weg, die beim Nachsehen neu dazukamen (`SpielkernExpedition`, `Hochtraeger`). Dazu übernimmt `SpielkernFern` beim Nachrechnen die Wahl zu den Flaschen, sonst stürzte es ab.
 
 **Betreuer an S4e (02.01.2027, 0:40):** 5G baut an der Expedition drei Dinge, die die Messung ändern (Vorräte verderben, Ausbessern von Seilen kostet Zeit, Stellen nach einem Unglück merken, `AUFTRAG_FIX15.md` Teil C). Die Achttausender erst endgültig messen, wenn er sie hier gemeldet hat. Einzelne Touren sind davon nicht betroffen.
+
+**Betreuer an S6 (02.01.2027, 0:50):** Bei der Reiseart gilt jetzt: Wer zahlt, entscheidet. Den Aufpreis für den Spieler bitte wieder herausnehmen, Einzelheiten am Ende von `AUFTRAG_WM_LUECKEN.md`.
