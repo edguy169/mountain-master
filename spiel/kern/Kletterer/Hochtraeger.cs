@@ -132,8 +132,9 @@ public sealed partial class Spielkern
     }
 
     /// <summary>Die Expedition ist vorbei: Hochträger werden nicht behalten (P164).</summary>
-    public void EntlasseHochtraeger()
+    /// <param name="nur">Nur diese. Wer bloß zur Probe plant, schickt nur die eigenen wieder fort, die auf der Expedition bleiben.</param>
+    public void EntlasseHochtraeger(IReadOnlySet<int>? nur = null)
     {
-        foreach (var k in Kartei.Alle.Where(k => k.Hochtraeger is not null).ToArray()) { Kartei.Entferne(k); _koerper.Remove(k.Nummer); }
+        foreach (var k in Kartei.Alle.Where(k => k.Hochtraeger is not null && nur?.Contains(k.Nummer) != false).ToArray()) { Kartei.Entferne(k); _koerper.Remove(k.Nummer); }
     }
 }
