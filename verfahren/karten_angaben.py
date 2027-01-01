@@ -8,7 +8,10 @@ import linien_verlauf as L
 HUETTEN={('massiv_01_everest','Thugla, Unterkunft der Amerikaner 2015'):2015,      # Jahr im Namen
  ('massiv_213_rila','Everest 84 am Eissee'):1984,      # Jahr im Namen
  ('massiv_78_kanadische_rockies_mount_assiniboine','R.C. Hind Hut'):1971,      # Lagerliste: nicht 1963, Hütte von 1971
- ('massiv_08_tre_cime','Rifugio Tissi'):1963}      # Lagerliste: nicht im März 1963, eröffnet im Lauf des Jahres 1963
+ ('massiv_08_tre_cime','Rifugio Tissi'):1963,      # Lagerliste: nicht im März 1963, eröffnet im Lauf des Jahres 1963
+ ('massiv_96_ecuadorian_andes_illiniza_sur','Refugio Nuevos Horizontes'):1965,      # Lagerliste: 1965 gebaut, 1963 war dort nur ein Lagerplatz (FIX-13 E, Fund 110)
+ ('massiv_89_mount_kenya','Austrian Hut'):1973}      # Lagerliste: erst 1972/73 gebaut (Fund 110)
+DAZU={'massiv_89_mount_kenya':[('Firmin Hut','Austrian Hut',1959,'daten/lager_und_huetten.json')]}      # neben dieser Hütte stand schon eine ältere (Lagerliste: 1959 am selben Platz gebaut). Neue Orte kommen ans Ende, damit die Nummern bleiben
 def schreib(p,D,alt):
     t=next((s for s in(json.dumps(D[0],ensure_ascii=False,indent=i) for i in(None,0,1,2)) if s==alt.rstrip('\n')),None);assert t is not None,p
     i=next(i for i in(None,0,1,2) if json.dumps(D[0],ensure_ascii=False,indent=i)==alt.rstrip('\n'));neu=json.dumps(D[1],ensure_ascii=False,indent=i)+('\n' if alt.endswith('\n') else '')
@@ -21,11 +24,14 @@ def lauf(k,projekt,probe=False,V=None):
     if u-da:print('  FEHLT auf der Karte',k,u-da)
     if n and not probe:schreib(p,(A,R),alt)
     h=0;p=os.path.join(d,'orte.json')
-    if any(q[0]==k for q in HUETTEN):
+    if any(q[0]==k for q in HUETTEN) or k in DAZU:
         alt=open(p,encoding='utf8').read();A,O=json.loads(alt),json.loads(alt)
         for o in O:
             j=HUETTEN.get((k,o['name']))
             if j and o['art']=='huette' and o.get('baujahr') is None:o['baujahr']=j;h+=1
+        for neu,bei,j,q in DAZU.get(k,[]):
+            b=next((o for o in O if o['name']==bei),None)
+            if b and not any(o['name']==neu for o in O):O.append(dict(b,name=neu,baujahr=j,quelle=q));h+=1
         if h and not probe:schreib(p,(A,O),alt)
     if n or h:print('%s: %d Routen mit neuer Angabe, %d Hütten mit Baujahr'%(k,n,h),flush=True)
     return n,h

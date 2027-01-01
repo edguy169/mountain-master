@@ -206,6 +206,8 @@ public sealed class Tourstand
     public int Gemeldet { get; set; }
     /// <summary>Warum es zuletzt anhielt.</summary>
     public List<Haltegrund> Gruende { get; set; } = new();
+    /// <summary>Und um wen und welches Lager es dabei ging.</summary>
+    public Dictionary<Haltegrund, Haltangabe> Haltangaben { get; set; } = new();
     /// <summary>Was vom Ausgangspunkt aus und auf früheren Etappen passiert ist. Die Szenen der laufenden Tour stehen im Tagebuch des Kerns.</summary>
     public List<Tagebucheintrag> Tagebuch { get; set; } = new();
 }

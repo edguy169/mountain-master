@@ -54,6 +54,10 @@ Am Ende des Baus steht „ZU STEIL“, wo eine Linie mindestens 25 Grad steiler 
 
 **Ortsnamen (KARTEN-S 6).** Danach laufen `../doppelte_orte.py` (ein Ort, der doppelt steht, wird einer, Entscheidungen in `../lagernamen/doppelte.txt`), `../lagernamen.py` (Lagerplätze heißen nach dem Ort, von Hand gesetzte Namen in `../lagernamen/von_hand.txt`, Wörter in `woerter.txt`, `eigenschaften.txt` und `eigennamen.txt`) und die Prüfung `../ortsnamen_pruefen.py`. Meldet sie etwas, eine Zeile in `doppelte.txt` oder `von_hand.txt` schreiben und die drei Programme noch einmal laufen lassen. Alle neuen Namen einmal ansehen (`python3 ../lagernamen.py ORDNER --probe --liste DATEI`), dann `python3 ../lagernamen_liste.py` für die englischen Texte.
 
+**Wanderwege (FIX-13 E).** `karte.py` ruft auch `../wanderwege.py`: Auf einem Abschnitt, der als Weg eingetragen ist, geht man. Die Linie wird auf den Weg verlegt, ist die Karte zu grob, bekommen die Felder den Wert des Abschnitts. Klettersteige und alles mit Drahtseil, Ketten oder Leitern bleiben. Prüfen: `python3 ../wanderwege.py pruefe`, eine fertige Karte richten: `python3 ../wanderwege.py richte ORDNER`.
+
+**Gipfelnamen (FIX-13 E).** `../gipfelnamen.py` sorgt dafür, dass auf einer Karte kein Gipfelname und keine Kennung zweimal vorkommt (Himmelsrichtung dazu). Der erste behält Namen und Kennung, sonst finden alte Spielstände ihn nicht.
+
 ## Neu bauen ohne Schlüssel und ohne Höhenquellen (seit 31.12.2026)
 Eine fertige Karte trägt ihre Höhen im vollen Raster bei sich. `MM_AUS_KARTE=1 python3 karte.py KARTE` baut sie daraus neu, mit demselben Gitter und derselben Grenze (`aus_karte.py`). Bei Karten mit NASA-Höhen geschieht das von selbst, wenn der Schlüssel fehlt. Nach einem Neubau noch einmal `routen_nachtragen.py`, `pendel_frei.py` und `karten_eichen.py richte`, wenn die Karte dort Einträge hat, danach `stellen.py`.
 

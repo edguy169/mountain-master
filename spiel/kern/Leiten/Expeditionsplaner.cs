@@ -40,6 +40,8 @@ public sealed record Expeditionsplan(Lagerzahl Zahl, IReadOnlyList<Geplant> Lage
     public double Kg => Bedarf.Sum(b => b.Kg);
     /// <summary>Der Plan geht nur auf, wenn auch über dem letzten Lager Seile hängen. Das Gipfelteam legt sie zuerst.</summary>
     public bool Gipfelseile { get; init; }
+    /// <summary>So viel wiegt in diesem Jahr eine Sauerstoffflasche (FIX-13, Fund 71, vorher immer 6 kg).</summary>
+    public double FlascheKg { get; init; } = 6;
     public Eingeteilt? Von(int nummer) => Leute.FirstOrDefault(l => l.Wer == nummer);
 }
 
@@ -104,7 +106,7 @@ public sealed class Expeditionsplaner
         double angepasst = einteilung.Where(e => e.Gipfelgruppe >= 0).Select(e => runden[e.Wer].Tage).DefaultIfEmpty(0).Max(), runter = Math.Ceiling(wahl.L.Count / 3.0);
         // Gebaut und angepasst wird nebeneinander, zum Gipfel geht es erst, wenn beides fertig ist
         double tage = (Math.Max(aufbau.Item1, angepasst + (wahl.L.Count == 0 ? 1 : Hoehe.Unterwegs(basis, hoehen, wahl.L.Count - 1).Count + 2)) + runter) * (1 + anteil) * Lager.Irrtum(leiter[Faehigkeit.Fuehrung], zufall);
-        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch);
+        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch) { FlascheKg = flascheKg };
 
         Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, flaschen && team >= FlaschenFuerAlle ? leute.Count(x => !x.Hochtraeger) : Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg, zusammen);
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)

@@ -44,6 +44,13 @@ public sealed class Expeditionskarte : IExpeditionsberg
 
     public bool ObenSturm(DateOnly tag, double stunde) => _welt.WetterAn(Hinauf.Stellen[^1].FeldBis, stunde >= 24 ? tag.AddDays(1) : tag, stunde % 24) is var w && (w.Wind >= Windstufe.Sturm || w.Phase == Phase.Sturm);
     public bool ObenSturm(DateOnly tag) => _welt.WetterAn(Hinauf.Stellen[^1].FeldBis, tag, 6).Wind >= Windstufe.Sturm;
+    /// <summary>Es zählt das Wetter auf der Höhe, zu der sie wollen, am Tag zwischen Morgen und Nachmittag: Regen, Schnee und Gewitter, kräftiger Wind und Nebel.</summary>
+    public Wetterhindernis Hindert(int lager, DateOnly tag)
+    {
+        int feld = lager < Lager.Length - 1 ? Feld(lager) : Hinauf.Stellen[^1].FeldBis; bool nebel = false, wind = false, nass = false; foreach (int uhr in new[] { 6, 9, 12, 15 }) { var w = _welt.WetterAn(feld, tag, uhr); nass |= w.Gewitter || w.SchneeCm > 0 || w.RegenMm > 0; wind |= w.Wind >= Windstufe.Kraeftig; nebel |= w.Nebel; }
+        return nass ? Wetterhindernis.Niederschlag : wind ? Wetterhindernis.Wind : nebel ? Wetterhindernis.Sicht : Wetterhindernis.Nichts;
+    }
+    public double NeuschneeCm(int feld, DateOnly tag) { double cm = 0; foreach (int uhr in new[] { 4, 12, 20 }) cm += _welt.WetterAn(feld, tag, uhr).SchneeCm; return cm; }
     public Phase Wetter(DateOnly tag) => _welt.Vorhersage.Tagesphase(_zone, tag);
     public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => _welt.Vorhersage.Fuer(_zone, heute, tage, _quelle, risiko);
     public Umgebung Luft(double hoehe, DateOnly tag, double stunde) => _welt.Luft(FeldAuf(hoehe), tag, stunde, hoehe);
@@ -231,6 +238,19 @@ public sealed class Expeditionskarte : IExpeditionsberg
         var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
     }
     public bool FlickeZelt(int feld, double ueberleben) { if (Buch is null) return false; foreach (var l in Buch().Alle) if (l.Feld == feld && l.Besitzer == Besitzer && l.TourLaeuft) for (int i = 0; i < l.Zelte.Count; i++) if (l.Zelte[i] == Geraetezustand.Angeschlagen) return Buch().Flicke(l, i, ueberleben); return false; }
+    public (int Schaeden, bool Fort) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag)
+    {
+        var fix = _v.U.Fixseile; int schaeden = 0; bool fort = false, sicht = _welt.WetterAn(Feld(lager), tag, 12).SchlechteSicht; for (int i = Lager[lager - 1]; i < Lager[lager]; i++)
+        {
+            var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; if (!fix.Liegt(st)) { fix.Lege(st, tag); fort = true; continue; }
+            foreach (var s in fix.An(st, tag)) { if (fix.Begraben(s, tag, 9)) { fix.GrabeAus(s, tag, 9); fort = true; } if (s.Zustand != Geraetezustand.Gut && leute.Any(l => fix.Bemerkt(s, l.Geher, tag, true, sicht))) { fix.BessereAus(s, tag); schaeden++; } }
+        }
+        if (schaeden > 0 || fort) { _v.Vergiss(); _ketten.Clear(); _heute.Clear(); } return (schaeden, fort);
+    }
+    public bool SiehtSchaden(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag)
+    {
+        var fix = _v.U.Fixseile; bool? sicht = null; for (int i = Lager[lager - 1]; i < Lager[lager]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st) { if (!fix.Liegt(st)) return true; foreach (var s in fix.An(st, tag)) if (s.Zustand != Geraetezustand.Gut && s.SchadenSichtbar && leute.Any(l => fix.Bemerkt(s, l.Geher, tag, false, sicht ??= _welt.WetterAn(Feld(lager), tag, 12).SchlechteSicht))) return true; } return false;
+    }
     public (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag)
     {
         bool schlecht = false, weg = false; for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; if (!_v.U.Fixseile.Liegt(st)) { weg = true; continue; } foreach (var s in _v.U.Fixseile.An(st, tag)) { schlecht |= s.Zustand != Geraetezustand.Gut; weg |= _v.U.Fixseile.Begraben(s, tag, 9); } } return (schlecht, weg);
@@ -315,7 +335,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
         for (int i = 1; i < n; i++)
         {
-            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; if (!_stufe.TryGetValue(f, out bool stufe)) _stufe[f] = stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
+            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; if (f == Oberstes) continue; if (!_stufe.TryGetValue(f, out bool stufe)) _stufe[f] = stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
             pl.Add(new(f, _g.Z[f], _g.Lager[f], sicher(f), stufe, steil)); stelle.Add(i);
         }
         Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
@@ -340,11 +360,13 @@ public sealed class Expeditionskarte : IExpeditionsberg
             for (int s = 1; s < Hinauf.Stellen.Count; s++)
             {
                 int f = Linienfeld(s), beste = f; double am = value(f);
-                foreach (int n in _g.Nachbarn(f)) if (_g.Lager[n] >= _g.Lager[f] && Math.Abs(_g.Z[n] - _g.Z[f]) <= 60 && value(n) is var x && x < am) { am = x; beste = n; }
+                foreach (int n in _g.Nachbarn(f)) if (n != Oberstes && _g.Lager[n] >= _g.Lager[f] && Math.Abs(_g.Z[n] - _g.Z[f]) <= 60 && value(n) is var x && x < am) { am = x; beste = n; }
                 if (beste != f) _zelte[s] = beste;
             }
         }
     }
+    /// <summary>Auf dem Gipfel steht nie ein Lager (FIX-13, Fund 28).</summary>
+    private int Oberstes => Hinauf.Stellen[^1].FeldBis;
     private readonly Dictionary<int, int> _zelte = new();
     /// <summary>Die Zelte neben der Linie, je Stelle und Feld. Gehört in den Spielstand, denn nach dem Laden weiß niemand mehr, was der Leiter damals sah.</summary>
     public int[] Zeltfelder
@@ -356,7 +378,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     internal int Zeltfeld(int stelle) => _zelte.TryGetValue(stelle, out int f) ? f : Linienfeld(stelle);
     private int Linienfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
     /// <summary>Alle Felder der Linie, an denen ein Zelt stehen kann, dieselben, aus denen der Planer wählt.</summary>
-    public int[] Zeltplaetze() => Enumerable.Range(1, Math.Max(0, Hinauf.Stellen.Count - 1)).Select(Zeltfeld).Where(f => _g.Lager[f] >= 2 || _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt)).Distinct().ToArray();
+    public int[] Zeltplaetze() => Enumerable.Range(1, Math.Max(0, Hinauf.Stellen.Count - 1)).Select(Zeltfeld).Where(f => f != Oberstes && (_g.Lager[f] >= 2 || _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt))).Distinct().ToArray();
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();
 }

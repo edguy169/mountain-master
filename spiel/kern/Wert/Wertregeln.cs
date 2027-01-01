@@ -158,11 +158,13 @@ public sealed class Wertregeln
 
     // ---- Berge ------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Was ein Gipfel zählt. Gleiche Namen unterscheidet die Höhe.</summary>
+    /// <summary>Was ein Gipfel zählt. Gleiche Namen unterscheiden Höhe und Hauptgipfel.</summary>
     public Bergangabe Angabe(string name, double hoehe, string? nebengipfelVon = null)
     {
         JsonElement? z = null; string id = "";
-        if (_nachName.TryGetValue(name, out var l)) { double b = 40; foreach (var (e, i) in l) if (Math.Abs(e.GetProperty("hoehe").GetDouble() - hoehe) is var x && x < b) (z, id, b) = (e, i, x); }
+        // „Punkt 5.700 (5700 m)“ gibt es in mehreren Gebirgen: Ein Nebengipfel gehört zu dem Hauptgipfel, der auf der Karte steht (FIX-13 E, Fund 106)
+        bool Fremd(JsonElement e, string i) => nebengipfelVon is not null && i.StartsWith("NEBEN_", StringComparison.Ordinal) && e.TryGetProperty("nebengipfel_von", out var von) && von.ValueKind == JsonValueKind.String && von.GetString() != nebengipfelVon;
+        if (_nachName.TryGetValue(name, out var l)) { double b = 40; foreach (var (e, i) in l) if (Math.Abs(e.GetProperty("hoehe").GetDouble() - hoehe) is var x && x < b && !Fremd(e, i)) (z, id, b) = (e, i, x); }
         return Angabe(name, hoehe, id, z, nebengipfelVon);
     }
     /// <summary>Was ein Ziel aus der Massivliste zählt.</summary>

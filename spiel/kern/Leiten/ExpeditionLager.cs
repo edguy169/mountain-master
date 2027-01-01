@@ -8,10 +8,12 @@ namespace MountainMaster.Kern.Leiten;
 public enum Lagergrund : byte { Geht, NichtUnten, ZuHoch, KeineKraft, Krank, NichtsAngeschlagen, NiemandKrank, SchlechteSicht, SchonGeredet, KeinStreit, NiemandDa, Sturm, Unterwegs, NichtsNeues }
 
 /// <summary>Warum „Weiter, bis etwas passiert“ anhält (P78).</summary>
-public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank, Notruf, EssenKnapp, Frage, Todesfall, LagerWeg, Ende, ZeitReichtNicht }
+public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank, Notruf, EssenKnapp, Frage, Todesfall, LagerWeg, Ende, ZeitReichtNicht, Gipfel }
+/// <summary>Um wen und um welches Lager es dabei geht. Lager minus 1 heißt, es geht um keines.</summary>
+public sealed record Haltangabe(int[] Wer, int Lager = -1);
 
 /// <summary>Was unten über ein Lager bekannt ist.</summary>
-/// <param name="EssenTage">So lange reicht das Essen für die, die zuletzt dort waren, für einen, wenn dort niemand ist.</param>
+/// <param name="EssenTage">So lange reicht das Essen dort für alle, die noch da und am Leben sind (FIX-13, Fund 30).</param>
 /// <param name="Weg">Wie weit der Weg dorthin vorbereitet ist, 0 bis 1.</param>
 public sealed record Lagerblick(int Nr, double Hoehe, bool Steht, double Weg, double Rationen, double EssenTage, int Leute, DateOnly Stand);
 /// <param name="Wo">Wo er zuletzt gemeldet war.</param>
@@ -258,7 +260,7 @@ public sealed partial class Expedition
     public Lagebild Lage(int fuer)
     {
         var x = Von(fuer); var auf = Vorschlag().ToDictionary(a => a.Wer); DateOnly T(int n) => Beginn.AddDays(n);
-        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, g.Leute), g.Leute, T(g.Tag)); }).ToArray(),
+        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, Da.Count()), g.Leute, T(g.Tag)); }).ToArray(),
             Berg.Vorhersage(Heute, 5, x.M.Koerper.Koennen(Faehigkeit.Risiko)), Leute.Where(o => !o.Heim).Select(o => { bool da = o.Wo == x.Wo; return new Leuteblick(o.Nummer, da ? o.Wo : o.GemeldetWo, da ? Heute : T(o.GemeldetAm), auf.TryGetValue(o.Nummer, out var a) ? a : null, o.Bekannt || o == x ? o.M.Koerper.Hoehenkrankheit : 0, Koerperregeln.Schlimmste(o.M.Koerper), o.M.Lebt); }).ToArray(), TageUebrig, Lager[0].Medizin);
     }
 
@@ -266,10 +268,10 @@ public sealed partial class Expedition
 
     /// <summary>Ruft jemand von außen um Hilfe, etwa ein anderes Team am selben Berg?</summary>
     public Func<DateOnly, bool>? Notruf { get; set; }
-    private sealed record Merkzettel(bool GutesWetter, Dictionary<int, int> Wo, HashSet<int> Krank, HashSet<int> Not, bool EssenKnapp, int Tote, int LagerDa);
+    private sealed record Merkzettel(bool GutesWetter, Dictionary<int, int> Wo, HashSet<int> Krank, HashSet<int> Not, bool EssenKnapp, HashSet<int> Tote, bool[] LagerDa);
     /// <summary>Wer oben nicht mehr weiterkann, so wie es auch bei den eigenen Leuten das Vorspulen anhält.</summary>
     internal IEnumerable<int> InNot() => Da.Where(x => x.Wo > 0 && Schwer(x)).Select(x => x.Nummer);
-    private Merkzettel Merke() => new(WetterWirdGut(), Leute.ToDictionary(x => x.Nummer, x => x.Wo), Da.Where(x => IstKrank(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Da.Where(x => x.Wo > 0 && Schwer(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Lager.Sum(l => l.Rationen) < Da.Count() * TageUebrig, Leute.Count(x => !x.M.Lebt), Lager.Count(l => l.Steht));
+    private Merkzettel Merke() => new(WetterWirdGut(), Leute.ToDictionary(x => x.Nummer, x => x.Wo), Da.Where(x => IstKrank(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Da.Where(x => x.Wo > 0 && Schwer(x) && Weiss(x)).Select(x => x.Nummer).ToHashSet(), Lager.Sum(l => l.Rationen) < Da.Count() * TageUebrig, Leute.Where(x => !x.M.Lebt).Select(x => x.Nummer).ToHashSet(), Lager.Select(l => l.Steht).ToArray());
     private bool WetterWirdGut() => Berg.Vorhersage(Heute, Basislager.WetterTageGut + 1, Hier.M.Koerper.Koennen(Faehigkeit.Risiko)).Skip(1).All(p => p == Phase.Gut);
     private Expeditionsteilnehmer Hier => Da.FirstOrDefault(x => x.M.Spieler) ?? Chef;
     private bool Weiss(Expeditionsteilnehmer x) => x.Wo == Hier.Wo || x.GemeldetAm >= TagNr - 1;
@@ -289,12 +291,24 @@ public sealed partial class Expedition
         for (int tage = 0; ; tage++)
         {
             var an = StehtAn(); if (an.Count > 0 && !(tage == 0 && auftragAnnehmen && an.All(g => g == Haltegrund.Auftrag)) || tage >= hoechstens) { if (an.Contains(Haltegrund.Frage)) _sturmGefragt = TagNr; return (an, tage); }
-            var v = Merke(); if (TagRechnen is { } rechnen) rechnen(); else Tag(); var r = new List<Haltegrund>(); var n = Merke();
-            if (n.Tote > v.Tote) r.Add(Haltegrund.Todesfall); if (n.LagerDa < v.LagerDa) r.Add(Haltegrund.LagerWeg); if (n.Not.Any(x => !v.Not.Contains(x)) || Notruf?.Invoke(Heute) == true) r.Add(Haltegrund.Notruf); if (n.Krank.Any(x => !v.Krank.Contains(x))) r.Add(Haltegrund.JemandKrank);
-            if (n.GutesWetter && !v.GutesWetter) r.Add(Haltegrund.GutesWetter); if (Da.Any(x => x.Wo == 0 && v.Wo[x.Nummer] > 0 && x != Hier) && Hier.Wo == 0) r.Add(Haltegrund.GruppeZurueck); if (n.EssenKnapp && !v.EssenKnapp) r.Add(Haltegrund.EssenKnapp);
-            if (Nachgerechnet is { Reicht: false } nr && nr.Tag == TagNr && Hier.Nummer == Leiter && Stand == Expeditionsstand.Laeuft) r.Add(Haltegrund.ZeitReichtNicht);
+            var v = Merke(); if (TagRechnen is { } rechnen) rechnen(); else Tag(); var r = Gruende(v);
             if (r.Count > 0) { r.AddRange(StehtAn().Where(g => !r.Contains(g))); if (r.Contains(Haltegrund.Frage)) _sturmGefragt = TagNr; return (r, tage + 1); }
         }
+    }
+    /// <summary>Wen und was die Gründe von zuletzt betreffen (FIX-13, Fund 27, vorher hieß es nur „jemand“ und „ein Lager“).</summary>
+    public IReadOnlyDictionary<Haltegrund, Haltangabe> Haltangaben => _angaben; private readonly Dictionary<Haltegrund, Haltangabe> _angaben = new();
+    /// <summary>Von diesen weiß man unten schon, dass sie oben waren.</summary>
+    private readonly HashSet<int> _gipfelGesagt = new();
+    /// <summary>Was seit gestern passiert ist und ein Anhalten wert ist.</summary>
+    private List<Haltegrund> Gruende(Merkzettel v)
+    {
+        _angaben.Clear(); var n = Merke(); var r = new List<Haltegrund>(); void Halt(Haltegrund g, IEnumerable<int>? wer = null, int lager = -1) { r.Add(g); _angaben[g] = new((wer ?? Array.Empty<int>()).ToArray(), lager); }
+        if (!n.Tote.SetEquals(v.Tote)) Halt(Haltegrund.Todesfall, n.Tote.Except(v.Tote)); if (Enumerable.Range(1, Math.Max(0, Math.Min(v.LagerDa.Length, n.LagerDa.Length) - 1)).Where(i => v.LagerDa[i] && !n.LagerDa[i]).ToArray() is { Length: > 0 } weg) Halt(Haltegrund.LagerWeg, null, weg[0]);
+        if (n.Not.Except(v.Not).ToArray() is { Length: > 0 } not) Halt(Haltegrund.Notruf, not); if (Notruf?.Invoke(Heute) == true && !r.Contains(Haltegrund.Notruf)) Halt(Haltegrund.Notruf); if (n.Krank.Except(v.Krank).ToArray() is { Length: > 0 } krank) Halt(Haltegrund.JemandKrank, krank);
+        // Oben war jemand, und hier weiß man es: über Funk, oder weil er es selbst erzählt (Fund 26, vorher sprang das Vorspulen darüber)
+        var oben = Leute.Where(x => x.WarOben && !_gipfelGesagt.Contains(x.Nummer) && (Funk || x.M.Spieler || !x.Da || Weiss(x))).ToArray(); foreach (var x in oben) _gipfelGesagt.Add(x.Nummer); if (oben.Any(x => !x.M.Spieler)) Halt(Haltegrund.Gipfel, oben.Select(x => x.Nummer));
+        if (n.GutesWetter && !v.GutesWetter) Halt(Haltegrund.GutesWetter); if (Hier.Wo == 0 && Da.Where(x => x.Wo == 0 && v.Wo[x.Nummer] > 0 && x != Hier).Select(x => x.Nummer).ToArray() is { Length: > 0 } zurueck) Halt(Haltegrund.GruppeZurueck, zurueck); if (n.EssenKnapp && !v.EssenKnapp) Halt(Haltegrund.EssenKnapp);
+        if (Nachgerechnet is { Reicht: false } nr && nr.Tag == TagNr && Hier.Nummer == Leiter && Stand == Expeditionsstand.Laeuft) Halt(Haltegrund.ZeitReichtNicht); return r;
     }
     /// <summary>So wird ein Tag gerechnet, wenn der Spielkern noch etwas dazu tut, etwa Notfälle und das Speichern (P72, P325).</summary>
     public Action? TagRechnen { get; set; }
