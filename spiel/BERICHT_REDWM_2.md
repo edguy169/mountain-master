@@ -41,11 +41,18 @@ Bauen: `cd spiel/redwm/b && ./bauen.sh`, ausführen aus dem Wurzelordner mit `MM
   - Flicken kostet nichts, ein Bild 10 M (`Geld/GeldAusruestung.cs:105` und `:269`), Preise ohne Entscheidung.
 - Vorschlag (Entscheidung nötig): eine gemeinsame Liste aller Annahmen mit Ja oder Nein je Zeile.
 
+### 2.6 (C) Ist ein Begleiter gesperrt, sagt das Spiel „es ist zu spät“
+- Art 18. Nachstellen: `dotnet Wm.dll grund 150 1` (März 1963, Everest, Abreise April 1964, 2 Leute, Sperre für Nepal beim Begleiter, in der Probe von Hand gesetzt).
+- Erwartet: der Grund ist die Sperre des Begleiters. Bekommen: `leer_spaet` („Für … ist es zu spät“). Zum Vergleich: ohne Sperre kommt 13 Monate vorher die gewöhnliche Antragsfrage, bei gesperrtem Leiter richtig `leer_strafe`.
+- Ursache: `Karriere/Expeditionen/Genehmigungen.cs` (`FrageLeer`) prüft nur die Sperre des Leiters, `KeineChance` die aller Mitfahrer. Was übrig bleibt, heißt „zu spät“.
+- Wo noch: derselbe Rest fängt „mehr als drei Jahre im Voraus“ (gelesen, nicht nachgestellt). Auch nur gelesen: Bei einem Land mit Einladung steht „ohne Einladung“, selbst wenn man eingeladen und nur zu spät ist.
+- Vorschlag: den Grund in derselben Reihenfolge und mit denselben Fragen bestimmen wie in `KeineChance`, mit eigenem Text für den Begleiter.
+
 ## Arten
 | Art | Stand |
 |---|---|
 | 5 stilles Ausweichen | in Arbeit, Zählläufe laufen |
-| 18 harte Sperre | offen |
+| 18 harte Sperre | 1 Fund. 50 Ablehnungsgründe aus acht Listen haben alle einen deutschen Text |
 | 19 Annahmen und Schalter | 161 Stellen gelistet, 1 Fund |
 | 26 nie angeschlossen | in Arbeit, 4 Funde |
-| 32 zwei Regeln widersprechen sich | offen |
+| 32 zwei Regeln widersprechen sich | Genehmigungspreise Konzept gegen Daten: 90 Werte gleich. Widersprüche stecken in 2.1, 2.2, 2.5 und 4.6 |
