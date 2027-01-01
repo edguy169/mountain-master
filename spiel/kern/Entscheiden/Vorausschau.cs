@@ -331,6 +331,19 @@ public sealed class Vorausschau
         return new Streckenplan { Weg = weg, Wer = seil.Select(l => l.Nummer).ToArray(), StundenAb = h, EnergieAb = e };
     }
 
+    /// <summary>Chance je Person, dass es sie auf dieser ganzen Strecke schwer erwischt, von jetzt an Stelle für Stelle gerechnet (FIX-13, Fund 49). Was gar nicht geht, zählt nur mit seiner Zeit.</summary>
+    /// <returns>Die Chancen, und wann sie am Ende sind.</returns>
+    internal (double[] Schlimm, DateTime An) Ganz(IReadOnlyList<Mitglied> leute, Weg weg, int von, DateTime jetzt, bool abwaerts, bool nachziehen, bool neuland)
+    {
+        var heil = new double[leute.Count]; Array.Fill(heil, 1); var seil = leute.Count <= 3 ? leute : leute.Take(2).ToArray();
+        for (int i = von; i < weg.Stellen.Count; i++)
+        {
+            var st = weg.Stellen[i]; if (Stelle(seil, st, Technik.Ueblich, jetzt, abwaerts, null, nachziehen, neuland) is not { } s) { jetzt = jetzt.AddHours(st.Minuten / 60); continue; }
+            for (int k = 0; k < heil.Length; k++) heil[k] *= 1 - s.Schlimm[Math.Min(k, s.Schlimm.Length - 1)]; jetzt = jetzt.AddHours(s.Stunden);
+        }
+        for (int k = 0; k < heil.Length; k++) heil[k] = 1 - heil[k]; return (heil, jetzt);
+    }
+
     // ---- Umsehen -------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>

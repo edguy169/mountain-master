@@ -464,11 +464,12 @@ public sealed partial class Expedition
     /// <summary>Ihr Lager gibt es nicht mehr: Sie kommen im nächsten darunter unter, das noch steht.</summary>
     private void Raeume(int lager) { int z = lager - 1; while (z > 0 && !Lager[z].Steht) z--; foreach (var x in Da.Where(x => x.Wo == lager)) x.Wo = z; }
     private const double RuheStunden = 8, SchlafStunden = 9;
+    /// <summary>Erst helfen, dann zittern (P129): Was den Tag über warten musste, kommt abends, und was nachts geschah, am Morgen.</summary>
+    private void HoltNach(double uhr) { foreach (var x in Da.ToArray()) if (x.M.Gemuet.Wartend != Reaktion.Nichts) Melde(G.Nachholen(x.M.Koerper, x.M.Gemuet, Uhr(uhr)) == Reaktion.Schock ? "berg.schock" : "berg.schreck", uhr, x.Wo, new[] { x.Nummer }); }
     private void Abend(Dictionary<int, Tagesauftrag> heute)
     {
         bool sturm = Berg.Wetter(Heute) == Phase.Sturm; foreach (var x in Da) LegtFlaschenAb(x);
-        // Erst helfen, dann zittern (P129): Was den Tag über warten musste, kommt abends
-        foreach (var x in Da.ToArray()) if (x.M.Gemuet.Wartend != Reaktion.Nichts) Melde(G.Nachholen(x.M.Koerper, x.M.Gemuet, Uhr(19)) == Reaktion.Schock ? "berg.schock" : "berg.schreck", 19, x.Wo, new[] { x.Nummer });
+        HoltNach(19);
         for (int i = 0; i < Lager.Count; i++)
         {
             var hier = Da.Where(x => x.Wo == i).ToArray(); if (hier.Length == 0) continue; var l = Lager[i]; double teilt = hier.Max(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben)), satt = P.Lager.Regeln.RationJeTag(l.Rationen, hier.Length, i == 0 ? Math.Min(5, Math.Max(0, TageUebrig)) : 1, teilt);

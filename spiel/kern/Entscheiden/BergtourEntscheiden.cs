@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
+        public int?[]? Vorab; public bool ObenHinaus; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -313,6 +313,7 @@ public sealed partial class Bergtour
         }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         else if (lage == Lagenart.Koerper && g.AusGefragt && Aus(g, leute) && b.Wahlen.FindIndex(w => w.Was == Was.Umkehren) is >= 0 and var heim) b.Vorab = leute.Select(_ => (int?)heim).ToArray();          // alle anderen kehrten jetzt um, das ist auch sein Rat (FIX-13, Fund 38)
+        ObenHinaus(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);
         if (sp >= 0 && (_wieder || Spielweise != Spielweise.Ueberspringen) && b.Wahlen.Count > 1)
@@ -328,7 +329,7 @@ public sealed partial class Bergtour
         Beschliesse(b, null);
     }
     /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
-    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
+    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.ObenHinaus || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
     private int? _nochmal;
 
@@ -338,6 +339,26 @@ public sealed partial class Bergtour
         if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
         if (nr < 0 || nr >= Frage.Moeglich.Count) throw new ArgumentOutOfRangeException(nameof(nr));
         Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); Speichert?.Invoke();
+    }
+
+    /// <summary>
+    /// Wer heim will, nimmt den Weg, der ihn sicherer heimbringt (FIX-13, Fund 49). Weiter und umkehren werden sonst nur bis zum nächsten Platz verglichen. Hoch in einer Wand ist der Weg zurück aber viel länger unter Steinen als oben drüber und den üblichen Abstieg hinunter.
+    /// Deshalb rechnet, wer umkehren will, beides ganz durch, und geht oben hinaus, wenn das weniger gefährlich ist. Wer als Spieler umkehren wählt, kehrt trotzdem um.
+    /// </summary>
+    private void ObenHinaus(Lagebild b)
+    {
+        var g = b.G; int um = b.Wahlen.FindIndex(w => w.Was == Was.Umkehren); if (g.Abwaerts || g.Auftrag || um < 0 || g.Stelle == 0 || !b.Wahlen.Any(w => w.Was is Was.Weiter or Was.Schnell or Was.Haken)) return; var ms = b.JePerson(); double[]? zurueck = null, drueber = null;
+        for (int i = 0; i < b.Leute.Count; i++)
+        {
+            if (b.Vorab?[i] is not null || b.Personen[i].Panik || E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, false).Nr != um) continue;
+            if (zurueck is null || drueber is null)
+            {
+                zurueck = V.Ganz(b.Leute, Rueckzug(g), g.Auf.Stellen.Count - g.Stelle, g.Jetzt, true, g.Nachziehen, g.Neuland).Schlimm; var (rauf, an) = V.Ganz(b.Leute, g.Auf, g.Stelle, g.Jetzt, false, g.Nachziehen, g.Neuland); var (runter, _) = V.Ganz(b.Leute, g.Ab, 0, an, true, g.Nachziehen, g.Neuland); drueber = rauf.Zip(runter, (x, y) => 1 - (1 - x) * (1 - y)).ToArray();
+            }
+            int hin = -1; double beste = E.Gefahr(b.Personen[i], ms[i][um] with { Chance = zurueck[i] }, b.Personen);
+            for (int k = 0; k < b.Wahlen.Count; k++) if (b.Wahlen[k].Was is Was.Weiter or Was.Schnell or Was.Haken && E.Gefahr(b.Personen[i], ms[i][k] with { Chance = Math.Max(drueber[i], ms[i][k].Chance) }, b.Personen) is var x && x < beste) (hin, beste) = (k, x);
+            if (hin >= 0) { (b.Vorab ??= new int?[b.Leute.Count])[i] = hin; b.ObenHinaus = true; }
+        }
     }
 
     /// <summary>Die Umkehrzeit ist da (P177): Zuerst rechnet der Gruppenführer, ohne Führer jeder für sich. Wer sich daran hält, will jetzt umkehren.</summary>
