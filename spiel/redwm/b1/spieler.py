@@ -24,6 +24,7 @@ class Kern:
             except Exception:s.log.write('!'+z.decode(errors='replace'));continue
             if 'b1stand' in n:s.stand.set_result(n['b1stand']);continue
             if n.get('seite') not in('gesicht','berg3d') and n.get('art')!='texte':s.log.write(z.decode());s.log.flush()
+            if os.environ.get('MM_OHNE3D') and n.get('seite')=='berg3d':continue
             try:await s.g.evaluate('n=>window.__vomKern(n)',n)
             except Exception as e:print('!!',e,z[:300])
         print('DER KERN IST WEG, siehe kern_fehler.txt',flush=True)

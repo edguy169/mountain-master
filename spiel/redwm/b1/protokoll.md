@@ -22,3 +22,4 @@ K2 Talent: Next mit 6 unverteilten Punkten. Erwartet: Hinweis oder gesperrt.
 K2: 'Switch' zu Professional climber. Erwartet: Nachfrage mit Folgen (kein Lohn, Sponsoren, Miete).
 K2 Eiger 'Buy it, 0 M' bei 183 M. Erwartet laut Knopf: kostet nichts.
 K2 Eiger 'Plan this trip' mit 3 M, Mai 1963. Erwartet: Sperre oder Warnung wegen Geld; wenn angenommen, Fahrt im Kalender, Frage zu Wochen/Bezahlen.
+Chimborazo nach Laden: Pack, Start, Set out. Erwartet: Tour neu, Bericht, Next führt heim. Risiko: wieder Fehler.
