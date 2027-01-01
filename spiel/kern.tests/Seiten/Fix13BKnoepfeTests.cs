@@ -102,6 +102,15 @@ public static class Fix13BKnoepfeTests
         using (var t = new GanzeTour(3)) { t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_09_yosemite"), ("berg", Spieltest.ElCap)); Ist.Wahr(t.Werte["zeilen"]!.AsArray().All(z => S(z!["id"]) != "traeger"), "wo es keine gibt, fehlt die Zeile"); }
     }
 
+    /// <summary>SPIELTEST-2, Punkt 19: Auch auf der Seite der Expedition steht, wie viele Leute von Firmen in der Nähe sind und wo.</summary>
+    [Pruefung]
+    public static void Leute_von_Firmen_stehen_auf_der_Seite()
+    {
+        using var t = new GanzeTour(3); Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Stil = "Siege", Leute = 6, Jahr = 2005 }); } finally { Spieltest.Stufe = null; } t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var gesehen = new HashSet<string>(); for (int i = 0; i < 12 && t.Kern.Expedition is not null; i++) { Tage(t, 1); if (Hier(t) == Seitennamen.Expedition) foreach (var a in t.Werte["andere"]!.AsArray()) gesehen.Add(S(a!["name"]) + ", " + S(a["wert"])); }
+        Console.WriteLine("       " + string.Join(" / ", gesehen.Take(8))); Ist.Wahr(gesehen.Any(g => g.Contains("guiding companies", StringComparison.Ordinal)), "Leute von Firmen sind zu sehen");
+    }
+
     /// <summary>Merkliste 53: Lager heißen nach ihrer Nummer in der Expedition und dem, was dort ist, auf der Seite, auf der Karte, auf der Packseite und in den Sätzen.</summary>
     [Pruefung]
     public static void Merkliste_53_Namen_der_Lager()

@@ -823,3 +823,11 @@ S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab,
 | WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
 | S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |
 S4c an alle (RETTUNG): Ist ein Abstieg nur der Aufstieg rückwärts, steht im Spielstand jetzt `spiegel`, und das Laden baut ihn wieder so. Vorher kamen manchmal andere Stellen heraus, und die Gruppe galt fälschlich als verlegt.
+
+| Von S4e, FIX-13 B (01.01.2027) | |
+|---|---|
+| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst |
+| S4c | `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` ist rot („Die Tour hat keine Frage mehr“, nach dem Laden mitten im Notfall). Es war schon vor FIX-13 rot (Stand 4f587b49) |
+| S4c | `ExpeditionNot` und `Expeditionsnot` fragen an einigen Stellen nach dem Spieler (Zeilen mit `Spieler`). Dort entscheidet er selbst, ob er hilft oder Hilfe ruft. Nicht geändert |
+| S6 | Neu auf der Seite Expedition: Knopf „Your climber assigns“ (`einteilen`), Gründe bei allem, was im Lager gerade nicht geht (`im_lager`, `grund`), Zeilen für Leute von Firmen in `andere`. In `stil.css` darf der Kasten „The day“ jetzt so hoch werden, wie er muss, und die Wetterwörter stoßen nicht mehr aneinander |
+| S4a | Der erste Klick auf „Random team“ rechnet für jede Stufe die ganze Route (`Planblick`), an langen Routen rund 2 Sekunden. Danach ist es gemerkt. `SeitenTests.Tausende_zufaellige_Klicks` ist deshalb rot |
