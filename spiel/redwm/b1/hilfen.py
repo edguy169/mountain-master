@@ -103,3 +103,18 @@ async def seiten(liste,pre='s'):
         if not await k(m): continue
         await warte(); await foto(f'{pre}_{m}'); await sicht(knoepfe=True,zeichen=1800)
 H['ns']['seiten']=seiten
+
+async def weiter(n=1, z=700):
+    """'Until something happens' n mal. Hält an, sobald nicht mehr die Zuhause-Seite steht."""
+    for i in range(n):
+        x=await roh()
+        if x['steht']!='karriere_zuhause': await k('navkarriere_zuhause'); await warte()
+        await k('bis'); await asyncio.sleep(1.5); await warte()
+        x=await roh(); txt=x['text'].replace('\n',' · ')
+        merk_text(x['steht'],txt)
+        kopf=txt.find('Until something happens')
+        print(f"== {x['steht']}{' (oben)' if x['oben'] else ''}: {txt[kopf+23 if kopf>=0 else 0:][:z]}")
+        await neu_seit()
+        if x['steht']!='karriere_zuhause' or x['oben']:
+            print('   Knöpfe: '+' ; '.join(f"{k_['m']}={k_['t']}" for k_ in x['knoepfe'] if not k_['aus'] and not k_['m'].startswith('nav') and k_['m'] not in('tag','woche','menue','ich','bis'))[:900]); return
+H['ns']['weiter']=weiter

@@ -13,3 +13,29 @@ Dazu: Georg sagt "Look who has too much", aber niemand hat zu viel (zu_viel=fals
 K1b, 2.1.1963, Fahrt Totenkirchl Dülfer Route (Vorschlag angenommen). Kauft biwaksack, nachzug, Hängematte, Daunenschlafsack, Steigklemmen, Trittleitern (6 Buchungen 180/60/60/30/150/40).
 Ursache Blattseite.cs:148/149: Liste aus Braucht(ich,ziel,route,art), Preis aus FehlendeAusruestung(ich,ziel,art) = Braucht(..,"",..) (GeldAusruestung.cs:152-157). Foto k1b/031_fahrt.
 Dazu Art 12: Bigwall-Ausrüstung (Trittleitern, Steigklemmen, Nachzugsystem, Schlafplatz in der Wand) für klassische Kletterroute.
+## F-F B (Art 16/12): Vom Spiel selbst vorgeschlagene Tour ("Peter would do this"), erst am Berg: "There is a pitch on this route that none of you can lead"
+K1b: Vorschlag 2.1.63 Totenkirchl Dülfer Route mit Alois, angenommen; 7 Urlaubstage, 520 M Ausrüstung (F-E); am 2.5.63 erst nach Packseite und "Alois: too dangerous" die Meldung. Fotos k1b/030, 043.
+Dazu "Alois says: That's too dangerous for me." ohne Angabe, was (Art 21).
+## F-G C: Bericht "Route · the route" (Totenkirchl Führerweg), auch "Route · the normal route" nach geänderter Linie, "the way up the Hochkalter"
+## F-H C: "We said we'd turn back if it got like this" / "We said {uhr}" (berg.en.json:1647/1806) ohne dass je etwas ausgemacht wurde (Verdacht, prüfen ob es eine Umkehrzeit gibt)
+## F-G Ursache: Erzaehler.cs:74/286: deutsch klingender Routenname -> RouteImSatz liefert null -> "the route" (auch "Up the route, down the route" Fleischbank). Englisch ist Grundsprache.
+## F-I B: Route am Berg gewechselt (Dülfer -> Führerweg), Tour zählt weiter als Dülfer Route (Trip-Seite, letzte_tour Route=DUELFER). Foto k1b/048. Prüfen: auch bei Gipfel?
+## F-J B/C Art 6: Mentor still gewechselt Georg Brandner -> Dietrich Hauser nach erster Tour
+## F-K C: Banner "You are at the mountain." während "On the way home" (Foto k1b/048)
+## F-I Nachtrag: nur der frühe Umkehrfall (KarriereZurueck -> Bergergebnis.Umgekehrt ohne Route, Fahrten.cs:258). C. Lebenslauf: "Totenkirchl, West Face – Dülmer Route, turned back", nie betreten.
+## Notiz (Prüfer 5): dieselbe Route heißt "Dülfer Route" (Routenliste, Tourseite) und "West Face – Dülmer Route" (Lebenslauf), routen.json name_spiel
+## Beobachtung: Einladung Dufourspitze kommt am 13.6. mit "Answer by 13 June" (Abfahrt 14.6.), ohne Kosten, Route, Schwierigkeit (Art 8/16)
+
+- Beobachtung Speicher (kein eigener Fund, an Technik): "Go to the mountain" an der Dufourspitze hebt den Kern von ca. 1,5 GB auf 3,0 GB (VmRSS, /home/claude/b1/rss.txt, 2.1. 23:51). Erster Absturz "Out of memory" lag an meiner Grenze 1,5 GB. Mit 4 GB läuft es.
+
+- F-F wo noch (2. Fall): Dufourspitze auf Einladung (Georg Leiter, Alois fragt): nach Anreise "none of you can lead" (k1b/058). "Stay here anyway" -> Set out -> nach wenigen Minuten Sackgasse, umgekehrt. Vorher "That's too dangerous for me" ohne Grund.
+- F-L (Art 12, C): Bericht "Highest point 4,541 m", Start war die Hütte auf 4,554 m (k1b/061). Ursache vermutlich Tourende.cs:76-80: v.HoechsterPunkt(wer) zählt den Ausgangspunkt nur, wenn es keinen begangenen Wert gibt.
+- F-M (Art 29, C): um 4 Uhr, Minuten nach dem Aufbruch, alle "rested": Begleiter "I need to lie down, and I need to do it soon. This spot will do." texte/berg.en.json:1681 ohne "zeit"; wo noch dort 9, 11, 14 ohne zeit.
+- Beobachtung: Kopfzeile "Dufourspitze, 4,554 m" bzw. "4,523 m" ist die eigene Höhe, liest sich als Berghöhe (Berg ist 4,634 m). SpielwerteTour.cs:109 seite.spiel_ort_hoehe. Für Prüfer 9.
+- Beobachtung: "Top of the route 4,606 m", Gipfel 4,634 m (Daten, Prüfer 5). "You gain height" obwohl der erste Abschnitt abwärts geht.
+
+- F-N (Art 21/7, C): am Fuß der Aiguille du Dru sagt die Startseite "What now? Nothing to do right now.", alle Zeitknöpfe grau, ohne Grund; was zu tun ist ("Pack") steht nur auf der Seite Trip. k1b/069. 
+- F-O (Art 6/12, B): "Plan a tour together" (Kurt Graf) legt sofort Watzmann Berchtesgadener Weg an, 22.9. bis 8.10. (17 Tage, Wohnort Berchtesgaden, 5 Tage Urlaub übrig), ohne Ziel/Termin zu fragen und ohne Meldung (k1b/070; verlauf.txt von=beziehungen). Noch prüfen: wo noch.
+- Beobachtung: Bericht "What was decided on the way" nennt zur selben Stunde "Turn back" und "Bivouac until morning", beide "The others wanted it that way", obwohl ich geklickt habe. Nachstellen!
+
+- SPEICHER (prüfen, evtl. A): Kern starb zweimal mit "Out of memory." (k1b/kern_fehler.txt): 1) Dufourspitze bei Grenze 1,5 GB (meine), 2) Watzmann 24.9.63 bei Grenze 4 GB nach ca. 6 Touren, RSS 3,1 bis 3,6 GB (rss.txt). Anstieg 0,5 -> 3,6 GB, fällt nach Verlassen des Bergs nicht. Zu messen: wächst es je neuem Berg ohne Ende?
