@@ -442,7 +442,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung) | keine |
 | `ordner` | Den Ordner mit den Spielständen aufmachen (keine Antwort) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
@@ -596,7 +596,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name) |
+| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name), `meldung` (text, fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)) |
 
 Die Seite schickt als Auswahl
 

@@ -145,7 +145,7 @@ public sealed class GanzeTour : IDisposable
         if (Hier == Seitennamen.Linie) Klick("zurueck");
     }
     /// <summary>Ein Klick in die 3D-Ansicht. Die Antwort ist die neu gerechnete Seite.</summary>
-    private void Berg(string art, params (string, JsonNode)[] daten)
+    internal void Berg(string art, params (string, JsonNode)[] daten)
     {
         var d = new JsonObject { ["seite"] = Hier }; foreach (var (k, v) in daten) d[k] = v; Klicks++; Weg += $" berg3d/{art}{d.ToJsonString()}"; _s.Sende(Seitennamen.Berg3D, art, d); Hole();
     }
