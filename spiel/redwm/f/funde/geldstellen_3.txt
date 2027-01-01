@@ -1,0 +1,73 @@
+stimmt	MieteWohnung Spieler	soll -100	ist -100
+stimmt	MieteWohnung Spieler ohne Geld bleibt alles	soll (0, Gross)	ist (0, Gross)
+stimmt	KaufeWohnung Spieler (Preis 14400, Kredit 10477) gekauft	soll True	ist True
+stimmt	KaufeWohnung Spieler Konto	soll -4123	ist -4123
+stimmt	KaufeWohnung Spieler Restschuld angezeigt	soll 10477	ist 10477
+stimmt	VerkaufeWohnung Spieler	soll 3203	ist 3203
+stimmt	VerkaufeWohnung Spieler Kredit weg	soll 0	ist 0
+stimmt	VerkaufeWohnung Spieler zweites Mal nichts	soll 0	ist 0
+stimmt	KaufeFahrzeug Spieler	soll 4000	ist 4000
+stimmt	KaufeFahrzeug Spieler zweites nicht	soll 0	ist 0
+stimmt	VerkaufeFahrzeug Spieler	soll 2000	ist 2000
+stimmt	VerkaufeFahrzeug Spieler zweites Mal nichts	soll 0	ist 0
+stimmt	KaufeFahrzeug Spieler 1 M zu wenig	soll 0	ist 0
+stimmt	KaufeFahrzeug Spieler genau genug	soll -4000	ist -4000
+stimmt	Kaufe Spieler seil_1963	soll -45	ist -45
+stimmt	Kaufe Spieler Stück da	soll 1	ist 1
+ABWEICHUNG	Kaufe Spieler mit Eintausch (Stücke danach)	soll 1	ist 2
+stimmt	Kaufe Spieler mit Eintausch Konto (Verkauf minus Preis)	soll -45	ist -45
+stimmt	Verkaufe Spieler	soll 0	ist 0
+stimmt	Verkaufe Spieler zweites Mal nichts	soll 0	ist 0
+stimmt	Kaufe Spieler 1 M zu wenig	soll 0	ist 0
+stimmt	Kaufe Spieler genau genug	soll -45	ist -45
+stimmt	NimmKredit Spieler 1 über dem Rahmen	soll 0	ist 0
+stimmt	NimmKredit Spieler 0	soll 0	ist 0
+stimmt	NimmKredit Spieler genau Rahmen 2882	soll 2882	ist 2882
+stimmt	NimmKredit Spieler Restschuld	soll 2882	ist 2882
+stimmt	Alpenverein Spieler Beitritt	soll 1	ist 1
+stimmt	Alpenverein Spieler raus und wieder rein im selben Jahr	soll 0	ist 0
+ABWEICHUNG	MieteWohnung anderer	soll -340	ist 0
+stimmt	MieteWohnung anderer ohne Geld bleibt alles	soll (0, Gross)	ist (0, Gross)
+stimmt	KaufeWohnung anderer (Preis 24480, Kredit 19584) gekauft	soll True	ist True
+stimmt	KaufeWohnung anderer Konto	soll -5236	ist -5236
+stimmt	KaufeWohnung anderer Restschuld angezeigt	soll 19584	ist 19584
+stimmt	VerkaufeWohnung anderer	soll 3672	ist 3672
+stimmt	VerkaufeWohnung anderer Kredit weg	soll 0	ist 0
+stimmt	VerkaufeWohnung anderer zweites Mal nichts	soll 0	ist 0
+stimmt	KaufeFahrzeug anderer	soll 4000	ist 4000
+stimmt	KaufeFahrzeug anderer zweites nicht	soll 0	ist 0
+stimmt	VerkaufeFahrzeug anderer	soll 2000	ist 2000
+stimmt	VerkaufeFahrzeug anderer zweites Mal nichts	soll 0	ist 0
+stimmt	KaufeFahrzeug anderer 1 M zu wenig	soll 0	ist 0
+stimmt	KaufeFahrzeug anderer genau genug	soll -4000	ist -4000
+stimmt	Kaufe anderer seil_1963	soll -90	ist -90
+stimmt	Kaufe anderer Stück da	soll 1	ist 1
+stimmt	Kaufe anderer mit Eintausch (Stücke danach)	soll 1	ist 1
+stimmt	Kaufe anderer mit Eintausch Konto (Verkauf minus Preis)	soll -45	ist -45
+stimmt	Verkaufe anderer	soll 45	ist 45
+stimmt	Verkaufe anderer zweites Mal nichts	soll 0	ist 0
+stimmt	Kaufe anderer 1 M zu wenig	soll 0	ist 0
+stimmt	Kaufe anderer genau genug	soll -90	ist -90
+stimmt	NimmKredit anderer 1 über dem Rahmen	soll 0	ist 0
+stimmt	NimmKredit anderer 0	soll 0	ist 0
+stimmt	NimmKredit anderer genau Rahmen 38770	soll 38770	ist 38770
+stimmt	NimmKredit anderer Restschuld	soll 38770	ist 38770
+stimmt	Alpenverein anderer Beitritt	soll 0	ist 0
+stimmt	Alpenverein anderer raus und wieder rein im selben Jahr	soll 0	ist 0
+info	Alpenverein am 12/01/1965: im Dezember gebucht 0, nach Austritt und Eintritt am selben Tag noch einmal 50
+stimmt	Monat: Auto gebucht wie angezeigt	soll 25	ist 25
+stimmt	Monat: Rate gebucht wie angezeigt	soll 43	ist 43
+stimmt	Monat: Wohnen gebucht wie angezeigt	soll 30	ist 30
+info	Monat: angezeigt Leben 140, gebucht Essen 140 + Familie 0; Buchungen Lohn 245, Kreditrate -43, Wohnen -30, Essen -140, Fahrzeug -25
+Unhandled exception. System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Collections.Generic.KeyNotFoundException: Für Person 1 gibt es keine Angaben mit dem Namen stand
+   at MountainMaster.Kern.Karriere.Angaben`1.get_Item(Int32 wer) in /home/claude/mm-wm/spiel/kern/Karriere/Geruest/Thema.cs:line 141
+   at InvokeStub_Angaben`1.get_Item(Object, Span`1)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Redwm.Befehle.<>c__DisplayClass15_0.<Geldstellen>g__St|1(Int32 wer) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Geldstellen.cs:line 18
+   at Redwm.Befehle.Geldstellen(Int32 saat) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Geldstellen.cs:line 125
+   at Redwm.Befehle.Mehr(String[] a) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Mehr.cs:line 50
+   at Redwm.Befehle.Weitere(String[] args) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Weitere.cs:line 12
+   at Program.<Main>$(String[] args) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Program.cs:line 7

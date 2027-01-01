@@ -1,0 +1,15 @@
+Saat 2 OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN Fahrt 20, Leute 6,7,8: 6 rettet 7, 7 lässt 8 zurück
+   vor dem Speichern:  gemerkter Ausgang der Expedition 1, gemerkte Rettung 1, gemerkt 'zurückgelassen' [(20, 7)]
+   nach dem Laden:     gemerkter Ausgang der Expedition 0, gemerkte Rettung 0, gemerkt 'zurückgelassen' []
+   ohne Laden am Ende: Vorbei 1963-01-19, Chronik: Gerettet [7] Retter [6], Ruf von 7 'zurückgelassen' 1
+   nach Laden am Ende: Vorbei 1963-01-19, Chronik: Gerettet [] Retter [], Ruf von 7 'zurückgelassen' 0
+Saat 3 OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN Fahrt 21, Leute 6,7,8: 6 rettet 7, 7 lässt 8 zurück
+   vor dem Speichern:  gemerkter Ausgang der Expedition 1, gemerkte Rettung 1, gemerkt 'zurückgelassen' [(21, 7)]
+   nach dem Laden:     gemerkter Ausgang der Expedition 0, gemerkte Rettung 0, gemerkt 'zurückgelassen' []
+   ohne Laden am Ende: Vorbei 1963-01-16, Chronik: Gerettet [7] Retter [6], Ruf von 7 'zurückgelassen' 1
+   nach Laden am Ende: Vorbei 1963-01-16, Chronik: Gerettet [] Retter [], Ruf von 7 'zurückgelassen' 0
+Unhandled exception. System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at Redwm.Befehle.Rettfund(Int32 ab, Int32 wieviele) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Rettfund.cs:line 13
+   at Redwm.Befehle.Mehr(String[] a) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Mehr.cs:line 13
+   at Redwm.Befehle.Weitere(String[] args) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Weitere.cs:line 12
+   at Program.<Main>$(String[] args) in /home/claude/mm-wm/spiel/redwm/f/werkzeug/Program.cs:line 7

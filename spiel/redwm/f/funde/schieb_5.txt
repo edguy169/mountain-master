@@ -1,0 +1,15 @@
+  Zahltag vorher 05/08/1965, nach dem Verschieben 05/08/1966, schon bezahlt True
+Saat 5 am 05/28/1965: Fahrt 1024 Expedition von 07/07/1965 auf 07/07/1966 verschoben. Mensch 123: Urlaubsrest 1965 vorher 0, nachher 0 (gebucht 1965:11); Freizeit zur Fahrt steht noch ab 07/07/1965
+    am 08/19/1965 (Fahrt Geplant, dabei True, bezahlt True, Abreise 07/07/1966, Leute 3): Urlaubsrest 1965 0, Freizeit ab 07/07/1965, frei genommen nur dafür
+  Zahltag vorher 10/01/1965, nach dem Verschieben 10/01/1966, schon bezahlt False
+Saat 5 am 08/19/1965: Fahrt 1269 Expedition von 11/30/1965 auf 11/30/1966 verschoben. Mensch 271: Urlaubsrest 1965 vorher 0, nachher 0 (gebucht 1965:18); Freizeit zur Fahrt steht noch ab 11/30/1965
+    offen beim Verschieben am 08/19/1965; kassiert am 10/01/1965: True, Abreise erst 11/30/1966; vorher 3 Leute, jetzt 3; Konten 271:13906>13638 103:17640>17778 94:44822>36495
+    am 01/03/1966 (Fahrt Geplant, dabei True, bezahlt True, Abreise 11/30/1966, Leute 3): Urlaubsrest 1965 0, Freizeit ab 11/30/1965, frei genommen nur dafür
+  Zahltag vorher 02/24/1966, nach dem Verschieben 02/24/1967, schon bezahlt False
+Saat 5 am 01/17/1966: Fahrt 1553 Expedition von 04/25/1966 auf 04/25/1967 verschoben. Mensch 261: Urlaubsrest 1966 vorher 0, nachher 0 (gebucht 1966:9); Freizeit zur Fahrt steht noch ab 04/25/1966
+    offen beim Verschieben am 01/17/1966; kassiert am 02/19/1966: False, Abreise erst 04/25/1967; vorher 4 Leute, jetzt 4; Konten 57:1462>962 62:34199>35703 261:16626>17532 32:16236>16544
+    am 02/19/1966 (Fahrt Geplatzt, dabei True, bezahlt False, Abreise 04/25/1967, Leute 4): Urlaubsrest 1966 9, Freizeit ab keine, frei genommen nur dafür
+  Zahltag vorher 03/18/1966, nach dem Verschieben 03/18/1967, schon bezahlt False
+Saat 5 am 02/19/1966: Fahrt 1605 Expedition von 05/17/1966 auf 05/17/1967 verschoben. Mensch 291: Urlaubsrest 1966 vorher 0, nachher 0 (gebucht 1966:13); Freizeit zur Fahrt steht noch ab 05/17/1966
+    offen beim Verschieben am 02/19/1966; kassiert am 03/18/1966: True, Abreise erst 05/17/1967; vorher 6 Leute, jetzt 6; Konten 264:6834>6393 12:17790>17728 291:5608>5015 113:19804>19911 67:3057>2770 6:10126>10967
+    am 06/27/1966 (Fahrt Geplant, dabei True, bezahlt True, Abreise 05/17/1967, Leute 5): Urlaubsrest 1966 0, Freizeit ab 05/17/1966, frei genommen nur dafür

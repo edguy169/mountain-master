@@ -1,0 +1,17 @@
+info	Buchungen: Wohnen -30, Essen -140
+info	allein: angezeigt Wohnen 30, Leben 140; gebucht Wohnen 30, Essen 140, Familie 0, Partnergeld 0
+stimmt	allein: Wohnen gebucht wie angezeigt	soll 30	ist 30
+stimmt	allein: Essen und Familie gebucht wie angezeigtes Leben (±2)	soll True	ist True
+info	Partner 8: Art Kletterer, KontoBei 0, HatPartner True
+info	Buchungen: Wohnen -15, Essen -140
+info	mit Partner, getrennte Konten: angezeigt Wohnen 30, Leben 280; gebucht Wohnen 15, Essen 140, Familie 0, Partnergeld 0
+ABWEICHUNG	mit Partner, getrennte Konten: Wohnen gebucht wie angezeigt	soll 30	ist 15
+ABWEICHUNG	mit Partner, getrennte Konten: Essen und Familie gebucht wie angezeigtes Leben (±2)	soll True	ist False
+stimmt	Zusammen weg, 10 Tage: Preis	soll 400	ist 400
+stimmt	Zusammen weg, dieselbe Zeit noch einmal	soll 0	ist 0
+info	unbezahlte Expeditionen mit 3+: 17
+info	Absage ohne Mitfahrerlohn: Fahrt 21 OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK, Mitfahrer 108; zuerst gezahlt 10:60 11:1553 9:1553 13:0 12:1553 108:1493; am Ende fehlt 10:60 11:739 9:739 13:0 12:739 108:679; Summe weg 2956
+info	Absage mit Mitfahrerlohn: Fahrt 21 OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK, Mitfahrer 108; zuerst gezahlt 10:60 11:2670 9:2670 13:0 12:2670 108:0; am Ende fehlt 10:60 11:1247 9:1247 13:0 12:1247 108:0; Summe weg 3801
+info	Mitfahrer fällt aus, Fahrt findet statt: Fahrt 21 OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK, Mitfahrer 108; zuerst gezahlt 10:60 11:2670 9:2670 13:0 12:2670 108:0; am Ende fehlt 10:60 11:2670 9:2670 13:0 12:2670 108:0; Summe weg 8070
+info	Mitfahrer bleibt dabei, Fahrt findet statt: Fahrt 21 OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK, Mitfahrer 108; zuerst gezahlt 10:60 11:2670 9:2670 13:0 12:2670 108:0; am Ende fehlt 10:60 11:2670 9:2670 13:0 12:2670 108:-3000; Summe weg 5070
+stimmt 4, Abweichung 2

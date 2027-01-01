@@ -1,0 +1,9 @@
+stimmt	Bestellung: bezahlt	soll 92	ist 92
+stimmt	Bestellung: noch nichts da	soll 0	ist 0
+info	bestellt seil seil_1963 am 01/09/1964, Tage 49, jetzt 02/29/1964, lebt True, Sachen seil_1963; offen planung/los@03/01/1964,planung/los@03/15/1964,planung/los@03/25/1964,planung/los@03/26/1964,planung/los@04/03/1964,planung/los@04/16/1964,planung/los@04/16/1964,geld/tantieme@04/17/1964,planung/planen@04/28/1964,geruest/geburtstag@06/22/1964,geld/tantieme@07/17/1964,geld/tantieme@10/17/1964,geld/tantieme@01/17/1965,geld/buchfrist@02/06/1966,geld/stufe@01/01/1970,leute/kind@11/10/1974
+stimmt	Bestellung: nach der Lieferzeit genau ein Stück mehr	soll True	ist True
+stimmt	Verloren am Berg: ein eigenes Stück (seil) weniger	soll 0	ist 0
+stimmt	Leihen (steigeisen): b bekommt eins aus dem Team	soll True	ist True
+ABWEICHUNG	Geliehenes Stück geht am Berg verloren: zusammen eins weniger	soll 1	ist 2
+stimmt	Raub: alle auf der Fahrt ohne Ausrüstung	soll 0	ist 0
+stimmt 6, Abweichung 1

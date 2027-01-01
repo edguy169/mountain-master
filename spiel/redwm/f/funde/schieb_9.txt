@@ -1,0 +1,13 @@
+  Zahltag vorher 01/07/1963, nach dem Verschieben 01/08/1964, schon bezahlt True
+Saat 9 am 03/01/1963: Fahrt 5 Expedition von 03/08/1963 auf 03/08/1964 verschoben. Mensch 31: Urlaubsrest 1963 vorher 0, nachher 0 (gebucht 1963:9); Freizeit zur Fahrt steht noch ab 03/08/1963
+    am 04/21/1963 (Fahrt Geplant, dabei True, bezahlt True, Abreise 03/08/1964, Leute 8): Urlaubsrest 1963 0, Freizeit ab 03/08/1963, frei genommen nur dafür
+  Zahltag vorher 03/10/1963, nach dem Verschieben 03/10/1964, schon bezahlt True
+Saat 9 am 04/21/1963: Fahrt 8 Expedition von 05/09/1963 auf 05/09/1964 verschoben. Mensch 227: Urlaubsrest 1963 vorher 0, nachher 0 (gebucht 1963:9); Freizeit zur Fahrt steht noch ab 05/09/1963
+    am 06/21/1963 (Fahrt Geplant, dabei True, bezahlt True, Abreise 05/09/1964, Leute 7): Urlaubsrest 1963 0, Freizeit ab 05/09/1963, frei genommen nur dafür
+  Zahltag vorher 04/23/1963, nach dem Verschieben 04/23/1964, schon bezahlt True
+Saat 9 am 06/21/1963: Fahrt 14 Expedition von 06/22/1963 auf 06/22/1964 verschoben. Mensch 192: Urlaubsrest 1963 vorher 0, nachher 0 (gebucht 1963:12); Freizeit zur Fahrt steht noch ab 06/22/1963
+    am 08/05/1963 (Fahrt Geplant, dabei True, bezahlt True, Abreise 06/22/1964, Leute 6): Urlaubsrest 1963 0, Freizeit ab 06/22/1963, frei genommen nur dafür
+  Zahltag vorher 10/05/1963, nach dem Verschieben 10/05/1964, schon bezahlt False
+Saat 9 am 08/05/1963: Fahrt 23 Expedition von 12/04/1963 auf 12/04/1964 verschoben. Mensch 125: Urlaubsrest 1963 vorher 1, nachher 1 (gebucht 1963:3); Freizeit zur Fahrt steht noch ab 12/04/1963
+    offen beim Verschieben am 08/05/1963; kassiert am 10/05/1963: True, Abreise erst 12/04/1964; vorher 5 Leute, jetzt 4; Konten 125:6270>7452 (raus) 2:10319>12138 10:23174>32028 9:8074>13706 11:9414>15055
+    am 01/03/1964 (Fahrt Geplant, dabei False, bezahlt True, Abreise 12/04/1964, Leute 4): Urlaubsrest 1963 4, Freizeit ab keine, frei genommen nur dafür
