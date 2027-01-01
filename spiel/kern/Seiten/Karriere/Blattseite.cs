@@ -116,6 +116,8 @@ public abstract class Blattseite : Karriereseite
 
     /// <summary>Ein Schritt in einer Auswahl oder gleich an eine Stelle.</summary>
     protected static int Schritt(int jetzt, int richtung, int zahl) => zahl == 0 ? 0 : richtung >= SeitenHilfe.Stelle ? Math.Min(richtung - SeitenHilfe.Stelle, zahl - 1) : ((jetzt + Math.Sign(richtung)) % zahl + zahl) % zahl;
+    /// <summary>Der Weg zu Fuß, wie er für diese Fahrt gewählt ist, auch wenn ein Stück geflogen wird.</summary>
+    protected Anmarschauskunft Fussweg(Fahrt f) => K.Zeit.Anmarsch(f.Ziel, f.Abreise.Year, K.Zeit.Reisewege(f)?.Berg.Any(b => b.An && b.Fliegt) == true);
     protected string M(int betrag) => T("karriere_zuhause.geld", ("m", F.Zahl(betrag)));
     protected string Tage(int n) => T(n == 1 ? "karriere_reise.ein_tag" : "karriere_reise.tage", ("zahl", F.Zahl(n)));
     protected string Von(DateOnly a, DateOnly b) => T("karriere_reise.von_bis", ("zeit", F.VonBis(a, b)), ("jahr", b.Year));
