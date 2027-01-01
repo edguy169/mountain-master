@@ -22,8 +22,8 @@ Eine gespeicherte und neu geladene Welt läuft genauso weiter. Ob jemand früher
 
 **Deine Entscheidungen**
 
-1. Bank: Soll für alle gleich gerechnet werden? Mein Vorschlag ist ja, und wer noch kein Jahr im Spiel ist, zählt mit seinem heutigen Lohn.
-2. Neuer Kredit trotz Schulden: Eine Regel für alle? Mein Vorschlag ist, dass nur eine offene Rate sperrt, so wie es im Konzept steht.
+1. Soll die Bank für alle gleich rechnen? Mein Vorschlag ist ja, und wer noch kein Jahr im Spiel ist, zählt mit seinem heutigen Lohn.
+2. Soll beim neuen Kredit trotz Schulden eine Regel für alle gelten? Mein Vorschlag ist, dass nur eine offene Rate sperrt, so wie es im Konzept steht.
 
 **Was ich nicht prüfen konnte**
 Die Seiten des World Mode gibt es noch nicht. Viele Stellen, an denen das Programm nach deiner Figur fragt, habe ich nur gelesen.

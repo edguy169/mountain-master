@@ -12,7 +12,7 @@ Ich habe geprüft, ob im World Mode etwas gebaut und nie angeschlossen ist, stil
 4. Stirbt jemand auf einer Tour in der Ferne durch eine Lawine, reagiert niemand darauf. Keine Schuld, kein Vorwurf, kein Gerede.
 5. Die Programmierer haben an 161 Stellen selbst etwas angenommen. Das läuft alles, und die Liste der offenen Punkte nennt davon nur einen Teil.
 
-**Kleiner:** Ist ein Mitfahrer im Land gesperrt, sagt das Spiel, es sei zu spät. Das stimmt nicht.
+**Außerdem, weniger schlimm.** Ist ein Mitfahrer im Land gesperrt, sagt das Spiel, es sei zu spät. Das stimmt nicht.
 
 **Deine Entscheidung**
 Soll es eine gemeinsame Liste aller Annahmen geben, in der du je Zeile Ja oder Nein sagst? Mein Vorschlag ist ja, sortiert nach dem, was man im Spiel merkt.
