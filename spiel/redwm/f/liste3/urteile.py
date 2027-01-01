@@ -170,7 +170,8 @@ nach = [z.split('|') for z in N.splitlines()]
 # Ab grenze21 je Zeile eingetragen: Datei, Zeilennummer, Probe
 Z = {}
 for teil in '''Privatleben.cs|grenze21|137 170 212 223 400 412 414 434 439 518 519 574 584 595
-Privatleben.cs|grenze22|229 230 306 325 495 511 548 614 622 678 707'''.splitlines():
+Privatleben.cs|grenze22|229 230 306 325 495 511 548 614 622 678 707
+PlanungSaison.cs|grenze23|38 40 63 72 77 85'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
 benutzt = collections.Counter()

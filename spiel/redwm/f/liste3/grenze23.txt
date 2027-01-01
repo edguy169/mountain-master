@@ -1,0 +1,84 @@
+    0 Error(s)
+info	232 Planer
+stimmt	PlanungSaison 38 geplant wird erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	PlanungSaison 38 nächstes Nachdenken	18 Jahre-1 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 38 geplant wird erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	PlanungSaison 38 nächstes Nachdenken	18 Jahre+0 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 38 geplant wird erst ab 18	18 Jahre+1 Tage	soll True	ist True
+stimmt	PlanungSaison 38 nächstes Nachdenken	18 Jahre+1 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 40 krank, nach dem Auskurieren neu	noch 1 Tage	soll 05/17/1964	ist 05/17/1964
+stimmt	PlanungSaison 40 krank, nichts geplant	noch 1 Tage	soll 0	ist 0
+stimmt	PlanungSaison 40 krank, nach dem Auskurieren neu	noch 181 Tage	soll 11/13/1964	ist 11/13/1964
+stimmt	PlanungSaison 40 krank, nichts geplant	noch 181 Tage	soll 0	ist 0
+stimmt	PlanungSaison 40 krank, nach dem Auskurieren neu	noch 182 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 40 krank, nichts geplant	noch 182 Tage	soll 0	ist 0
+stimmt	PlanungSaison 40 krank, nach dem Auskurieren neu	noch 183 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 40 krank, nichts geplant	noch 183 Tage	soll 0	ist 0
+stimmt	PlanungSaison 40 krank, nach dem Auskurieren neu	noch 213 Tage	soll 11/14/1964	ist 11/14/1964
+stimmt	PlanungSaison 40 krank, nichts geplant	noch 213 Tage	soll 0	ist 0
+stimmt	PlanungSaison 40 wieder gesund, dann wird geplant	krank bis heute+0	soll True	ist True
+stimmt	PlanungSaison 40 wieder gesund, dann wird geplant	krank bis heute-1	soll True	ist True
+stimmt	PlanungSaison 63 Klettergarten kostet nichts	Klettergarten	soll 0	ist 0
+stimmt	PlanungSaison 63 Anteil, Reise, Ausrüstung, Lohn	zahlt -1: Anteil 1357, Reise 1360, Ausrüstung 0, Lohn 0	soll 2717	ist 2717
+stimmt	PlanungSaison 63 Anteil, Reise, Ausrüstung, Lohn	zahlt 0: Anteil 0, Reise 1360, Ausrüstung 0, Lohn 0	soll 0	ist 0
+stimmt	PlanungSaison 63 Anteil, Reise, Ausrüstung, Lohn	zahlt 1: Anteil 1, Reise 1360, Ausrüstung 0, Lohn 0	soll 1361	ist 1361
+stimmt	PlanungSaison 63 Anteil, Reise, Ausrüstung, Lohn	zahlt 500: Anteil 500, Reise 1360, Ausrüstung 0, Lohn 0	soll 1860	ist 1860
+stimmt	PlanungSaison 63 geteilt durch mindestens einen	0 Leute	soll 1810	ist 1810
+stimmt	PlanungSaison 63 geteilt durch mindestens einen	1 Leute	soll 3053	ist 3053
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Expedition, Abreise in 59 Tagen, Überschuss 1922	soll 18576	ist 18576
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Expedition, Abreise in 60 Tagen, Überschuss 1922	soll 18576	ist 18576
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Expedition, Abreise in 61 Tagen, Überschuss 1922	soll 18626	ist 18626
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Expedition, Abreise in 364 Tagen, Überschuss 1922	soll 33952	ist 33952
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Tour, Abreise in 6 Tagen, Überschuss 1922	soll -50	ist -50
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Tour, Abreise in 7 Tagen, Überschuss 1922	soll -50	ist -50
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Tour, Abreise in 8 Tagen, Überschuss 1922	soll 0	ist 0
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto -50, Tour, Abreise in 311 Tagen, Überschuss 1922	soll 15326	ist 15326
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Expedition, Abreise in 59 Tagen, Überschuss 1922	soll 18626	ist 18626
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Expedition, Abreise in 60 Tagen, Überschuss 1922	soll 18626	ist 18626
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Expedition, Abreise in 61 Tagen, Überschuss 1922	soll 18676	ist 18676
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Expedition, Abreise in 364 Tagen, Überschuss 1922	soll 34002	ist 34002
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Tour, Abreise in 6 Tagen, Überschuss 1922	soll 0	ist 0
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Tour, Abreise in 7 Tagen, Überschuss 1922	soll 0	ist 0
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Tour, Abreise in 8 Tagen, Überschuss 1922	soll 50	ist 50
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 0, Tour, Abreise in 311 Tagen, Überschuss 1922	soll 15376	ist 15376
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Expedition, Abreise in 59 Tagen, Überschuss 1922	soll 19626	ist 19626
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Expedition, Abreise in 60 Tagen, Überschuss 1922	soll 19626	ist 19626
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Expedition, Abreise in 61 Tagen, Überschuss 1922	soll 19676	ist 19676
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Expedition, Abreise in 364 Tagen, Überschuss 1922	soll 35002	ist 35002
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Tour, Abreise in 6 Tagen, Überschuss 1922	soll 1000	ist 1000
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Tour, Abreise in 7 Tagen, Überschuss 1922	soll 1000	ist 1000
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Tour, Abreise in 8 Tagen, Überschuss 1922	soll 1050	ist 1050
+stimmt	PlanungSaison 72 Erspartes, Zuwachs bis zum Stichtag, Kredit	Konto 1000, Tour, Abreise in 311 Tagen, Überschuss 1922	soll 16376	ist 16376
+stimmt	PlanungSaison 77 Aufbau	Spieler mit Partner	soll True	ist True
+info	Grenze 2
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 0 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 1 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 499 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 500 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 501 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 999 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 1000 bei Konto 1000	soll 	ist 
+stimmt	PlanungSaison 77 halbes, ganzes Erspartes oder Kredit	Kosten 1001 bei Konto 1000	soll 4	ist 4
+stimmt	PlanungSaison 77 nur bei Expeditionen	Tour, Kosten 5000	soll 	ist 
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Geld reicht oder Hoffnung auf Antrag	da 52513 von 9972 (Anteil 5.27), Termin möglich True	soll True	ist True
+stimmt	PlanungSaison 85 Antrag muss vor der Frist liegen	Abreise in 70 Tagen, Termin False, Anteil 2.43	soll True	ist True
+stimmt	PlanungSaison 85 Antrag muss vor der Frist liegen	Abreise in 560 Tagen, Termin True, Anteil 4.24	soll True	ist True
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute-1, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute-1, Fahrt 5	soll 0	ist 0
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute+0, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute+0, Fahrt 5	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute+1, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR, Stichtag heute+1, Fahrt 5	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute-1, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute-1, Fahrt 5	soll 0	ist 0
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute+0, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute+0, Fahrt 5	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute+1, Fahrt 0	soll 700	ist 700
+stimmt	PlanungSaison 67 zurückgelegt bis zum Stichtag	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, Stichtag heute+1, Fahrt 5	soll 700	ist 700
+info	PlaneGrosses 120 und 122 siehe grenze24
+info	stimmt 79, Abweichung 0
