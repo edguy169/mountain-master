@@ -111,3 +111,16 @@ Der Platz heißt nach dem, was dort ist. Die erste Stufe, die passt, gilt:
 - **Nicht hier:** Die Anzeige im Spiel („Lager 2, unter dem House-Kamin“, Nummer von der Expedition, von unten nach oben) macht danach ein Programmierchat, Merkliste 53.
 
 Die Prüfung aus Punkt 6 meldet auch Lagernamen mit Nummer, Jahr oder Nation.
+
+# KARTEN-S 7, Stellen, die nach Menschen heißen (01.01.2027, freigegeben, Chat G1, nach FIX-13 Teil E)
+
+Entscheidung des Auftraggebers, `spiel/MERKLISTE_NAECHSTE_VERSION.md` Punkt 54. Es geht um **Stellen am Berg** (Rinne, Riss, Quergang, Stufe, Pfeiler, Band, Ausstieg), nicht um Routen. Im World Mode gibt es vor der ersten Begehung keinen Messner-Ausstieg.
+
+1. **Liste** aller Stellen in `orte.json` auf allen Karten, die nach einem Menschen heißen, je mit: seit wann sie so heißt (Jahr der ersten Route durch die Stelle, aus der Recherche), auf welcher Route sie liegt. Hinterstoisser und Hillary Step sind vor 1963, Messner-Ausstieg und Casarotto-Schulter danach. Hornbein-Couloir: Mai 1963, also danach.
+2. **Felder je Stelle:** `name_ab` (Jahr), `name_lage` und `name_lage_en` (Name nach der Lage, wie bei den Lagerplätzen in KARTEN-S 6, für die Zeit davor) und `name_art` mit dem Muster für einen neuen Namen, Deutsch und Englisch: „{Name}-Couloir“, „{Name} Couloir“.
+3. **Benennbare Stellen ohne Menschennamen:** markante Stellen, die nur beschrieben sind („Schmale Rinne unter dem Gipfelfeld“) und nach ihrer Art gut einen Namen tragen könnten, bekommen ebenfalls `name_art`. Nicht dabei sind Gipfel, Pässe, Hütten, Gletscher, Lagerplätze und alles mit einem eigenen echten Namen (Götterquergang, Great Roof). Auch nicht auf Klettergärten.
+4. **Lagerplätze und Abschnitte, die so eine Stelle im Namen haben** („Im Hornbein-Couloir“), verweisen auf die Stelle (`an_stelle` mit ihrer Nummer und der Wendung), damit sie ihren Namen mitwechseln. Der feste Name bleibt für die einzelne Tour.
+5. **Vor 1963 benannt:** nur `name_ab` eintragen. Die Namen aus dem Spiel (Hilliard Step) kommen nicht von hier. **Keine Liste echter Name zu Spielname ins Projekt schreiben.**
+6. `BERUEHMTE_STELLEN.md` um die Spalte „heißt so seit“ ergänzen, die Prüfung über alle Karten erweitern: Jede Stelle mit Menschennamen hat `name_ab`, und ab 1963 auch Namen nach der Lage.
+
+Am Aussehen und an den Regeln ändert sich nichts, das Programm dazu baut ein anderer Chat.
