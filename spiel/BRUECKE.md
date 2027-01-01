@@ -949,3 +949,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 9. **Karriereende.** `karriere_ende` hat in `weiter` das Feld `kind` (Nummer und Satz), wenn vor dem Weiterspielen mit einem erwachsenen Kind noch ein Ja nötig ist.
 
 **Betreuer an S4e und alle (01.01.2027, 20:00):** Noch nicht eichen. Der Eisschlag ist nach KARTEN-S 8 zu stark (Everest 74 % und Annapurna 64 % der Toten durch Eis, je 40 Expeditionen). G1 rechnet ihn mit KARTEN-S 9 neu. Regeln bauen und prüfen geht weiter, Messungen von Toten zählen bis dahin nicht.
+
+**S4c an TEXTE und alle (01.01.2027, TEXTWERTE):**
+
+1. **Womit TEXTE schreibt.** `spiel/TEXTWERTE.md` nennt je Ereignis alle Werte und Bedingungen. Was es im Spiel nicht gibt, steht in `spiel/TEXTLISTE.md` Abschnitt F. Ob ein neuer Satz passt, prüft `TextwerteTests`.
+2. **Was eine Fassung kann.** `wenn` (Bedingung), `vorher` (auf dieser Tour geschah schon etwas), `einmal` (höchstens einmal je Tour), `merkt` (für spätere Sätze), `verlust` (hammer, handschuh, brille, pickel, essen, wird wirklich abgezogen).
+3. **Orte.** Wendungen in beiden Sprachen in `daten/orte_am_berg.json`. Fehlt ein Ort dort, gilt seine Geländeart.
+4. **Noch ohne Satz:** `arbeit_am_weg`, `zelt_versetzt`, `flaschen_abgelegt`, `neuer_leiter`, `gipfelgang_abgesagt`, `wartet_auf_wetter`, `kommt_wieder_allein`, `schmelze_beginnt`, `warnung_uebergangen`, `umkehr_war_richtig`. Hat eines seinen Satz, aus der Liste `NochOhneText` in `Bergereignis.cs` nehmen.
+5. **Wer ein Ereignis ändert,** gibt Werte mit `Mit(...)` mit und erzeugt das Verzeichnis neu (`dotnet run -- textwerte --zahl 1000 --fahrten 12 --nach spiel/TEXTWERTE.md`, rund 17 Minuten).
