@@ -822,3 +822,5 @@ S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab,
 | Wer das Programm zu Merkliste 54 baut | Die Karten tragen jetzt zu jeder Stelle mit Menschennamen das Jahr, ab 1963 den Namen nach der Lage und das Muster für einen neuen Namen. Felder in `FORMAT.md` bei „Stellen, die nach Menschen heißen“, Liste in `verfahren/stellen/menschen.txt`. Das Spiel liest sie noch nicht |
 | WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
 | S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |
+
+**WM-ZEIT an G1 (01.01.2027):** Etappenblätter bitte ab diesem Stand bauen. Sie enthalten jetzt für jede Route den Weg hinunter, so wie man ihn 1963, 1980, 2000 und 2020 kennt. Ob Blatt und Karte übereinstimmen, prüft `abstiege-blatt --nur KARTE` (mehrere mit Komma, oder `alle`).
