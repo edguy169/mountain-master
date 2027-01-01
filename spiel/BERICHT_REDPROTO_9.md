@@ -222,7 +222,7 @@ Dazu gehört, dass der Umschalter selbst nur den Zustand nennt („Your climber 
 
 ### 33. Es ist weniger Essen gepackt, als der Plan Nächte ansagt (B)
 Kindheit mit 15 Jahren am Hochkalter. Im Plan stehen 7 Nächte unterwegs, auf der Karte am Berg 6 Nächte bis oben, gepackt ist Essen für 6 Tage.
-Auch bei der einzelnen Tour, zum Beispiel am Makalu (31 Nächte, Essen für 19 Tage) oder am Taboche (32 Nächte, 10 Tage). Gesehen an allen 16 hohen Bergen, für die beides angezeigt wurde. An den 3 niedrigen Bergen mit Nächten passte es. Gezählt mit `gezielt.py essen_naechte`.
+Auch bei der einzelnen Tour, zum Beispiel am Makalu (31 Nächte, Essen für 19 Tage), am Taboche (32 Nächte, 10 Tage) oder am Nordpfeiler des Eiger (25 Nächte, 17 Tage). Gesehen an allen 16 hohen Bergen, für die beides angezeigt wurde. An den 3 niedrigen Bergen mit Nächten passte es. Gezählt mit `gezielt.py essen_naechte`.
 Erwartet war Essen für alle Nächte und einen Tag mehr, so steht es als Regel im Programm. Wenn ein Teil der Nächte unten am Lager verbracht wird, sagt das Spiel das nirgends.
 Ursache für niedrige Berge in `kern/Teams/SpielkernTeams.cs`. Unterhalb der Höhe, ab der man sich anpassen muss, wird das Essen nur aus der Gehzeit geschätzt, die Nächte aber anders gerechnet. Ursache bei den hohen Bergen offen.
 Vorschlag ist, beide Zahlen aus derselben Rechnung zu nehmen oder dazuzuschreiben, wo die übrigen Nächte gegessen wird.
@@ -356,6 +356,13 @@ Erwartet war der englische Name, wo es einer ist, der nur beschreibt.
 Erwartet war der lange Text unter der Zeile.
 
 ![](redproto9/bilder/F51_plan_gequetscht.jpg)
+
+### 52. Bei „What matters to you“ geht auch der Pfeil nach links vorwärts (B)
+Seite Ziel. Von „The summit“ führt der rechte Pfeil zu „The route“. Der linke Pfeil führt dann nicht zurück, sondern weiter zu „Both“.
+Erwartet war zurück zu „The summit“. Alle anderen geprüften Pfeile gehen in beide Richtungen richtig.
+Im Programm zählt dieser eine Eintrag immer um eins hoch, egal welcher Pfeil gedrückt wird (`kern/Seiten/Spiel/SpielwerteZiel.cs`, Fall „worum“).
+
+![](redproto9/bilder/F52_pfeil_links.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 

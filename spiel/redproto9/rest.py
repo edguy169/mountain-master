@@ -24,7 +24,7 @@ async def main():
             try:await f()
             except Exception as e:print('NICHT ERREICHT',name,str(e)[:300],flush=True)
         async def tiere():
-            s=await fe.neu('1');await zum_ziel(s,'Aconcagua','',1985,'January','Camps and fixed ropes','No');await bild('acon_ziel');await s.klick(css='.fuss .haupt',nach='team')
+            s=await fe.neu('1');await zum_ziel(s,'Everest','',1964,'April','Camps and fixed ropes','No');await bild('acon_ziel');await s.klick(css='.fuss .haupt',nach='team')
             for _ in range(5):
                 if await fe.g.locator('.mitglied').count()<6:await klick('.dazu .gross >> nth=1')
             await s.klick(css='.fuss .haupt',nach='packliste');x=await bild('acon_pack');print(x['text'][-900:].replace('\n',' / '))
@@ -46,8 +46,8 @@ async def main():
             if await w.count():
                 await w.first.click();await fe.ruhe();y=await bild('lager_gesetzt');a,b_=x['text'].split('\n'),y['text'].split('\n');print('neu',[q for q in b_ if q not in a][:5],'weg',[q for q in a if q not in b_][:5])
         async def ende():
-            s=await fe.neu('1');await klick('[data-merk=beenden]');await fe.g.wait_for_timeout(500);await bild('start_beenden')
-            s=await fe.neu('1');await A.losgehen(s);await klick('[data-merk=menue]');await bild('menue');await klick('#ueber [data-merk=beenden]');await bild('menue_beenden')
-        await teil('tiere',tiere);await teil('lager',lager);await teil('ende',ende)
+            s=await fe.neu('1');await klick('button:has-text("Quit")');await fe.g.wait_for_timeout(500);await bild('start_beenden')
+            s=await fe.neu('1');await A.losgehen(s);await klick('[data-merk=menue]');await bild('menue');await klick('#ueber button:has-text("Quit")');await bild('menue_beenden')
+        await teil('tiere',tiere);await teil('ende',ende)
         print('Fehler',fe.fehler[:5]);await fe.zu();await b.close()
 asyncio.run(main())
