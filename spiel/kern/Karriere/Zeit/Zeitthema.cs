@@ -17,11 +17,11 @@ public sealed partial class Zeitthema : ZeitPlatzhalter, IZeit
     protected override void Verbinde()
     {
         base.Verbinde();
-        VerbindeReisen(); VerbindeGefahr(); VerbindeBerg(); VerbindeGeschichte();
+        VerbindeReisen(); VerbindeWahl(); VerbindeGefahr(); VerbindeBerg(); VerbindeGeschichte();
     }
 
-    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); SchreibeGeschichte(teil); if (_bleibt.Count > 0) teil["bleibt"] = new JsonArray(_bleibt.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray()); }
-    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); LiesGeschichte(teil); _bleibt.Clear(); foreach (var b in (teil["bleibt"]?.AsArray() ?? new JsonArray()).Chunk(2)) _bleibt[b[0]!.GetValue<int>()] = b[1]!.GetValue<string>(); }
+    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); SchreibeGeschichte(teil); SchreibeWahl(teil); if (_bleibt.Count > 0) teil["bleibt"] = new JsonArray(_bleibt.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray()); }
+    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); LiesGeschichte(teil); LiesWahl(teil); _bleibt.Clear(); foreach (var b in (teil["bleibt"]?.AsArray() ?? new JsonArray()).Chunk(2)) _bleibt[b[0]!.GetValue<int>()] = b[1]!.GetValue<string>(); }
     /// <summary>In einem alten Stand gab es dieses Thema noch nicht. Es hat keine Angaben je Person, laufende Fahrten rechnet weiter, wer sie schon hat.</summary>
     protected override void Nachtragen() { }
 }

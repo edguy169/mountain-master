@@ -79,7 +79,7 @@ public sealed partial class Geldthema
         // Wo es Tragtiere gibt, mietet jeder Leiter welche, mit Yaks spart man ein Drittel (P349)
         double mitTieren = K.Kern.Marschregeln.KostenMal(K.Zeit.Anmarsch(ziel, jahr).Tier);
         l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * alle * (krieg ? 2 : 1)) + (plan is null ? 0 : (int)Math.Round(plan.Hochtraeger.Select((n, i) => n * K.Kern.Hochtraegerregeln.AmTag((Hochtraegerstufe)i)).Sum() * bergtage * (krieg ? 2 : 1)))));
-        l.Add(new(Zahlgrund.Reise, (int)Math.Round(fracht * leute) + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
+        l.Add(new(Zahlgrund.Reise, Math.Max(0, (int)Math.Round(fracht * leute) + K.Zeit.GepaeckMehr(leiter, ziel, abreise, fracht)) + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
         return new Fahrtkosten(l, (int)Math.Round(essen + material + fracht));
     }
 
@@ -111,7 +111,7 @@ public sealed partial class Geldthema
 
     /// <summary>Wer eingeladen ist oder bezahlt wird, zahlt auch seine Reise nicht. Die kommt aus der Kasse (P149).</summary>
     private static bool Umsonst(Fahrtkasse k, int wer) => k.Beitrag.TryGetValue(wer, out var b) && b.Art is Beitragsart.Eingeladen or Beitragsart.Pro;
-    private int ReisenAusDerKasse(Fahrt f, Fahrtkasse k) => f.Leute.Where(w => Umsonst(k, w) && !ImKader(w)).Sum(w => K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten);
+    private int ReisenAusDerKasse(Fahrt f, Fahrtkasse k) => f.Leute.Where(w => Umsonst(k, w) && !ImKader(w)).Sum(w => K.Zeit.ReiseAusDerKasse(w, f.Ziel, f.Abreise));
     /// <summary>Was jeder in die Kasse zahlt, ohne seine eigene Reise und Ausrüstung.</summary>
     private SortedDictionary<int, int> Teile(Fahrt f, Fahrtkasse k)
     {
@@ -236,7 +236,7 @@ public sealed partial class Geldthema
     /// </summary>
     private void LohnZurueck(Fahrt f, int wer)
     {
-        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; int frei = (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten);
+        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; int frei = (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.ReiseAusDerKasse(wer, f.Ziel, f.Abreise));
         var zahler = k.Gezahlt.Where(z => z.Key != wer && z.Value.Betrag > 0 && _geld.Finde(z.Key) is not null).ToArray(); int alle = zahler.Sum(z => z.Value.Betrag), zurueck = Math.Min(frei, alle), offen = zurueck;
         for (int i = 0; i < zahler.Length; i++)
         {
