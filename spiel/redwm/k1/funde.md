@@ -154,3 +154,9 @@
 - Der Spieler merkt: "Armed men take you away ... Nobody knows for how long." Danach kommt dazu nichts mehr.
 - Nachweis: ZeitthemaGefahr.cs:23 meldet Freigekommen, keine Stelle im Programm hört darauf.
 - Vorschlag: Beim Freikommen ein Brief oder Blatt mit der Zahl der Wochen.
+
+### F27 (B) K313, P80. Eigener Wetterdienst fehlt, Wetterbericht kostet nichts
+- Fehlt: Die Wahl, für die Expedition einen eigenen Wetterdienst zu bezahlen. Die Kosten je Tag für Bericht und Dienst.
+- Der Spieler merkt: Nur Ja oder Nein beim Bericht (kleine Touren), bei großen Fahrten gar nichts. Es wird nie Geld dafür abgezogen.
+- Nachweis: Wetterquelle.EigenerDienst wird außerhalb Welt/Vorhersage.cs nirgends benutzt. Vorhersage.Kosten (Zeile 120) ruft niemand auf. SpielwerteZiel.cs:138 zeigt "radio" nur ohne Lager.
+- Vorschlag: Zeile "Forecast: none, radio, own service" mit Preis je Tag beim Planen, Kosten in die Rechnung.

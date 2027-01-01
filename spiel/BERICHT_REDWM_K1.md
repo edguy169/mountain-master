@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 137 von 331 Zeilen, 194 sind noch offen. Funde bisher: 2 A, 11 B, 13 C.
+**Zwischenstand.** Wirklich geprüft: 216 von 331 Zeilen, 115 sind noch offen. Funde bisher: 2 A, 12 B, 13 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -164,6 +164,12 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: ZeitthemaGefahr.cs:23 meldet Freigekommen, keine Stelle im Programm hört darauf.
 - Vorschlag: Beim Freikommen ein Brief oder Blatt mit der Zahl der Wochen.
 
+### F27 (B) K313, P80. Eigener Wetterdienst fehlt, Wetterbericht kostet nichts
+- Fehlt: Die Wahl, für die Expedition einen eigenen Wetterdienst zu bezahlen. Die Kosten je Tag für Bericht und Dienst.
+- Der Spieler merkt: Nur Ja oder Nein beim Bericht (kleine Touren), bei großen Fahrten gar nichts. Es wird nie Geld dafür abgezogen.
+- Nachweis: Wetterquelle.EigenerDienst wird außerhalb Welt/Vorhersage.cs nirgends benutzt. Vorhersage.Kosten (Zeile 120) ruft niemand auf. SpielwerteZiel.cs:138 zeigt "radio" nur ohne Lager.
+- Vorschlag: Zeile "Forecast: none, radio, own service" mit Preis je Tag beim Planen, Kosten in die Rechnung.
+
 ## Alle geprüften Zeilen
 
 "—" heißt: hier gibt es nichts zu wählen oder zu zeigen.
@@ -196,9 +202,34 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K71 | ja | ja | Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler. |
 | K77 | teils | nein | F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren. |
 | K78 | ja | ja | Auto weg, dann Wohnung, mit Satz an den Spieler. |
+| K79 | ja | ja | Kindheit: Region und Ort wählbar |
+| K80 | ja | ja | Direktstart: Land, Ort, Alter, Punkte |
+| K81 | ja | ja | Staatsstart sagt, dass der Staat Stelle und Klettern zahlt |
+| K82 | ja | ja | Erst Land, dann Ort |
+| K83 | ja | — | Daten |
 | K84 | teils | — | F20: Hausberge bis 250 km sind da. Dass man zu Hause die Wege zu 90 % kennt, fehlt. |
+| K85 | ja | — | Daten |
+| K86 | ja | — | Daten |
+| K87 | ja | — | Nichts zu wählen |
+| K88 | ja | — | Nichts zu wählen |
+| K89 | ja | ja | Umzugsseite zeigt Kosten und Packtage |
+| K90 | ja | teils | Überfahrt fürs Auto steckt still in der Summe, verkaufen geht auf derselben Seite |
+| K91 | ja | — | Beispiele |
+| K92 | ja | ja | Umzugsseite nennt Datum, Stelle und Hilfsarbeit |
 | K93 | teils | teils | F20: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt. |
+| K94 | ja | ja | Gesperrte Orte mit Grund (border is closed, state decides) |
 | K100 | teils | — | F18: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht. |
+| K103 | ja | ja | Beim Erstellen wählbar (Schritt Character) |
+| K104 | ja | ja | Vorlieben, Gegenden, Never does beim Erstellen wählbar |
+| K105 | ja | — | Würfelreihenfolge |
+| K106 | ja | — | Daten |
+| K107 | ja | — | Daten |
+| K108 | ja | — | Nur Rechnung |
+| K109 | ja | — | Nur Rechnung |
+| K110 | ja | — | Nur Rechnung |
+| K111 | ja | — | Nur Rechnung |
+| K112 | ja | — | Nur Rechnung |
+| K113 | ja | ja | Unpassendes ist beim Erstellen grau, mit Hinweis |
 | K115 | teils | nein | F22: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan. |
 | K116 | teils | nein | F22: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers. |
 | K117 | ja | — | Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen. |
@@ -206,7 +237,34 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K119 | ja | — | China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen. |
 | K121 | ja | — | Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen. |
 | K122 | ja | teils | Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen. |
+| K123 | ja | ja | Kindheit gespielt bis zur ersten Tour |
+| K124 | ja | — | Nichts zu wählen |
+| K125 | ja | — | Nichts zu wählen |
+| K126 | ja | — | Kindheit nur als Junge, so gewollt |
+| K127 | ja | ja | Ablauf mit Antworten, Trainingsplan ab 13 (Make a plan) |
+| K128 | ja | ja | Change training plan |
+| K129 | ja | — | Ergebnis der Kindheit |
+| K130 | ja | — | Nur Rechnung |
+| K131 | ja | — | Nur Rechnung |
+| K132 | ja | — | Nichts zu wählen |
+| K133 | ja | — | Nichts zu wählen |
+| K134 | ja | — | Nichts zu wählen |
+| K135 | ja | — | Nichts zu wählen |
+| K136 | ja | — | Nichts zu wählen |
+| K137 | ja | ja | Prüfung als gespielte Tour mit Antworten |
+| K138 | ja | — | Folge der Prüfung |
+| K139 | ja | ja | Knopf für eigene Touren (d.eigene) |
+| K140 | ja | ja | Mentor verbietet oder rät ab, Text auf der Seite |
+| K141 | ja | — | Feste Touren |
+| K142 | ja | — | Daten |
+| K143 | ja | ja | Frei oder Haken als Antwort mit 12 |
+| K144 | ja | — | Lerninhalt |
+| K145 | ja | ja | Route neu zeichnen mit 14, mit 18 ansehen oder No, thank you |
+| K146 | ja | — | Nichts zu wählen |
+| K147 | ja | ja | Talent, Aussehen, Charakter, Körper wählbar |
 | K148 | ja | — | Schule führt jetzt zum Studenten mit Abitur (Leute/LeuteKindheit.cs:25). |
+| K149 | ja | — | Nichts zu wählen |
+| K150 | ja | — | Nichts zu wählen |
 | K151 | ja | ja | Über die Heimat: Kalifornien bringt die Big-Wall-Touren, alle anderen Regionen die alpinen (daten/kindheit.json, leute.json). |
 | K152 | ja | — | Nur Rechnung |
 | K153 | ja | nein | Reiseart wählt das Programm, bekannt (AUFTRAG_WM_BEHEBEN Teil D) |
@@ -237,6 +295,20 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K178 | ja | — | Nichts zu wählen |
 | K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
 | K198 | ja | nein | F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten. |
+| K202 | ja | — | Erzeugung |
+| K203 | ja | — | Erzeugung |
+| K204 | ja | — | Erzeugung |
+| K205 | ja | — | Daten |
+| K206 | ja | — | Daten |
+| K207 | ja | — | Erzeugung |
+| K208 | ja | — | Erzeugung |
+| K209 | ja | — | Erzeugung |
+| K210 | ja | ja | Talent beim Erstellen wählbar |
+| K211 | ja | ja | Punkte beim Erstellen verteilbar |
+| K212 | ja | — | Erzeugung |
+| K213 | ja | ja | Seite Talent: Punkte selbst verteilen |
+| K214 | ja | — | Nur Rechnung |
+| K215 | ja | ja | Name beim Erstellen wählbar oder gewürfelt |
 | K216 | ja | — | Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen. |
 | K217 | ja | — | Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen). |
 | K218 | ja | — | Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen. |
@@ -258,8 +330,17 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K234 | ja | ja | Unfälle bei Hobbygruppen, Helfen als Frage (Helfen.cs). |
 | K235 | ja | — | wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs. |
 | K236 | ja | — | Nur Rechnung |
+| K237 | ja | — | Regel für die anderen, man kann als Frau spielen |
+| K238 | ja | — | Regel für die anderen |
 | K239 | ja | ja | Einschätzung mit Spannen (3, 1, genau), Taten, Gegend, Startwerte 1963 (Kennen.cs, zum_start_1963); Personenseite zeigt "geschätzt" mit Spanne. |
+| K240 | ja | — | Erzeugung |
+| K241 | ja | — | Erzeugung |
+| K242 | ja | — | Daten |
+| K243 | ja | — | Daten |
 | K244 | ja | — | Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs). |
+| K245 | ja | — | Erzeugung |
+| K246 | ja | — | Erzeugung |
+| K247 | ja | — | Erzeugung |
 | K248 | ja | ja | Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene. |
 | K249 | ja | teils | Partner, Heirat, Kinder, Trennung, Kletterpaare, Weiterspielen mit dem Kind sind da (Fragen, Personenseite, Familie). Siehe F7 und F8. |
 | K250 | ja | ja | Anteil ins Leben je Partnertyp gerechnet (GeldHaushalt.FehltAmLeben), Beschwerde kommt als Frage mit Antworten. |
@@ -294,7 +375,9 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K308 | ja | — | Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert. |
 | K309 | ja | — | Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs). |
 | K310 | ja | — | Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen. |
+| K311 | ja | — | Stützwerte |
 | K312 | ja | — | Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen. |
+| K313 | teils | teils | Eigener Wetterdienst nicht wählbar, Kosten des Berichts werden nie bezahlt (F27) |
 | K314 | ja | ja | Block im Kopf in Leiten/Glaube.cs; Mitkletterer sagen ab, die Absage steht auf der Planungsseite. |
 | K315 | ja | — | Gebiete bis 30 km und Stücke bis 40x40 km aus daten/karten.json, Rettung über das Gebiet. Nur Daten und Code gesehen. |
 | K316 | ja | — | 303 Gebiete in daten/karten.json. |
@@ -302,8 +385,10 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K318 | ja | — | Halbwertszeit, Tauen 3 cm, Regen 6 cm, steile Hänge, Aufweichen, Südhalbkugel (Welt/Schnee.cs). |
 | K319 | ja | — | Wetter aus Welt und Datum, drei Schritte am Tag (Welt/Wetter.cs, Tageslicht.cs). Nichts zu wählen. |
 | K320 | ja | teils | Zustand, Sturm, Vorräte, Gletscher (Lager/Lager.cs, Abnutzung.cs); Meldung "verlassenes Lager", Zelt mitbenutzen geht. Dass man sich dort Vorräte nehmen kann, habe ich nicht nachgewiesen. |
+| K321 | ja | — | Nur Rechnung |
 | K322 | ja | ja | Alte Spur, Seile, Lager und Neuschnee wirken (Karriere/Fern/Bergzustand.cs, Welt/Spuren.cs). |
 | K323 | — | — | Nicht im Spiel prüfbar: Größe der Auslieferung und Kartenpaket sind eine Frage der Verpackung. |
 | K324 | nein | — | F14: keine Stelle, an der sich der Spielstand die Größe der Welt beim Start merkt. |
 | K325 | ja | ja | Yosemite jetzt richtig; die guten Monate stehen im Plan. |
+| K326 | ja | — | Nichts zu wählen |
 | K327 | ja | teils | F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen. |
