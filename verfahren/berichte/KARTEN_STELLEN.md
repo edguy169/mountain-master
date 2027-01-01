@@ -2080,3 +2080,142 @@ Die 74 und 64 % des Betreuers kamen aus je 40 Expeditionen. Zum Vergleich in ech
 - **Zwei am Eiger**, dieselben wie bei KARTEN-S 8, bleiben für S4e: `Ein_kleineres_Ziel` und `Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`.
 - **`Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter`** ist auch mit den alten Karten rot. Die Prüfung ruft eine Rechnung im Spiel auf, die jetzt andere Angaben braucht. Das gehört dem, der das Programm zuletzt geändert hat.
 - **`Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe`** ist mit den alten Karten grün und jetzt rot. Die Expedition (Pumori 1964) verläuft mit den neuen Karten anders und kommt an eine Stelle, an der auf der Seite für den nächsten Tag bei jemandem das Gesicht fehlt. Das ist ein Anzeigefehler im Spiel, den der alte Verlauf nicht gezeigt hat. Vorschlag: S6 sieht nach. Ich habe im Spielprogramm nichts geändert.
+
+## 10. KARTEN-S 10, Lawinen am Manaslu (02.01.2027)
+
+### Kurz gesagt
+- **Die Karte hatte einen Fehler, er ist behoben.** Oberhalb von Lager 1 lief der Normalweg 400 bis 1.200 m zu weit östlich, mitten durch die Flanke mit den meisten Lawinenhängen. Die Landkarte und die Recherche zeigen ihn westlicher, unter dem Nordcol hindurch. So liegt er jetzt.
+- Tote Mitglieder von 100: vorher 9,4, jetzt rund 7 (drei Messungen: 7,4, 6,9 und 7,1). In echt sind es 2,9. Oben sind weiter nur 9 von 100 Leuten (echt 24).
+- **Der Rest kommt vom Schnee.** Mit dem Schnee vom Dhaulagiri sterben auf derselben Karte 2,9 von 100, mit dem der Annapurna 5,2. Umgekehrt steigt die Annapurna mit dem Schnee vom Manaslu von 4,8 auf 7,8. Ob am Manaslu in echt so viel fällt, sagt keine Messung im Projekt.
+- **Die Leute sehen die Gefahr richtig und gehen trotzdem.** Bei 3 bis 10 % Gefahr an einem Tag gehen 85 von 100 mit. Beim Abstieg und im Lager fragt das Spiel gar nicht danach. Das ist für S4e.
+- Kein Hang zählt doppelt. Von den anderen Achttausendern ist keiner bei Lawinen auffällig.
+
+Keine Häufigkeit geändert, nichts nach der Zahl der Toten eingestellt, auch am Schnee nichts.
+
+### 1. Wo und wann sie sterben
+Vorher 134 Lawinentote in 59 von 150 Expeditionen, nach der Berichtigung 154 in 76 von 200.
+
+| | Vorher | Mit dem neuen Weg |
+|---|---|---|
+| Basislager (3.850 m) bis zum ersten Lager | 30 % | 33 % |
+| Erstes bis zweites Lager | 47 % | 47 % |
+| Darüber | 23 % | 20 % |
+| Ruhen im Lager | 27 % | 28 % |
+| Runde zum Anpassen (Weg und Nächte oben) | 19 % | 31 % |
+| Abstieg | 24 % | 18 % |
+| Seile prüfen, Umzug, Tragen | rund 17 % | 19 % |
+| Sehr große Lawine (Stufe 4 von 4) | 83 % | 80 % |
+| Ein Toter je Abgang | 44 % | 37 % |
+
+- 81 % starben vorher beim Aufbau und 11 % am Gipfeltag, jetzt 93 % beim Aufbau.
+- Bei Sturm geht niemand hinauf. Rund 40 % der Toten liegen also im Lager, nicht am Weg.
+- Unterwegs kommen zwei Drittel von oben, ein Drittel tritt die Lawine selbst los.
+- Wenige Tage tragen fast alles: 2,3 % der Gänge haben 73 % der Gefahr.
+- Meist liegen mehr als 50 cm Neuschnee. Auf dem neuen Weg trifft es unterwegs vor allem zwischen 4.200 und 4.700 m (45 %) und zwischen 5.000 und 5.300 m (30 %). Dort geht auch der Pfad der Landkarte entlang.
+
+### 2. Weg und Lager
+| Ab Lager 1 | Alt | Neu |
+|---|---|---|
+| Steilste Stelle | 69 Grad | 49 Grad |
+| Mitte | 34 Grad | 27 Grad |
+| Anteil im Lawinenhang | 46 % | 31 % |
+| Sehr große Hänge über einer Stelle, im Schnitt | 12,3 | 6,7 |
+| Stellen mit 20 und mehr solchen Hängen | 34 | 5 |
+
+- **Belege:** OpenStreetMap hat den ganzen Weg samt Lager 1, 3, 4, Naike-Col und Nordcol. Bis Lager 1 stimmte unsere Linie damit auf 3 bis 78 m. Die Recherche nennt „Lager 4 unter dem Nordcol“.
+- Neu verlegt sind der Normalweg von 1956 und der Versuch von 1953. Lager 4, 5 und 6 sind mitgezogen, ihre Höhen aus dem Bericht von 1956 bleiben, die Lage ist geschätzt. Neu als Platz ist Lager 2 auf dem Naike-Col.
+- Der Eisabbruch von 2012 liegt jetzt über dem neuen Lager 3, die Lage ist geschätzt.
+
+### 3. Hänge
+| Hänge über einer Stelle des Wegs, klein bis sehr groß | |
+|---|---|
+| Manaslu, alter Weg | 1,4 / 3,1 / 6,2 / 12,9 |
+| Annapurna | 1,7 / 3,0 / 6,5 / 19,9 |
+| Dhaulagiri | 1,0 / 3,4 / 6,1 / 10,1 |
+| Cho Oyu | 0,8 / 1,2 / 2,4 / 4,2 |
+| Kangchendzönga | 2,3 / 4,7 / 8,8 / 14,0 |
+
+- Der Manaslu hat also nicht mehr Hänge als die anderen. Jeder Hang zählt einmal.
+- Die Richtungen stimmen am Manaslu. An Annapurna, Dhaulagiri und Cho Oyu verteilt das Spiel die Lawinen gleichmäßig auf alle Richtungen, in der Karte kommen sie vor allem von Norden (Annapurna 80 %, im Spiel 52 %).
+- Die Hänge am Manaslu liegen auf der windabgewandten Seite. Dort sammelt sich nach dem Konzept der verwehte Schnee. Am Cho Oyu, Everest und Broad Peak liegt der Weg im Wind.
+
+### 4. Schnee
+| März bis Mai auf 6.500 m, cm je Monat | Im Spiel | Wetterdaten |
+|---|---|---|
+| Manaslu | 122 | 106 |
+| Annapurna | 77 | 75 |
+| Dhaulagiri | 51 | 51 |
+| Kangchendzönga | 120 | 131 |
+| Khumbu | 23 | 15 |
+
+- Das Spiel trifft seine Wetterdaten. Diese Daten sind aber gerechnet und laut `WETTERWERTE_v4.md` oben am Berg eher Obergrenzen.
+- Am Manaslu kommen zwei Dinge zusammen, viel Schnee und windabgewandte Hänge. Große und sehr große Lawinen sind dort auf 17 % der Tage möglich, an der Annapurna auf 2 %.
+
+| Probe, je 200 Expeditionen, nichts davon eingebaut | Tote Mitglieder von 100 |
+|---|---|
+| Manaslu, eigener Schnee | 7,1 |
+| Manaslu mit dem Schnee der Annapurna | 5,2 |
+| Manaslu mit dem Schnee vom Dhaulagiri | 2,9 |
+| Annapurna mit dem Schnee vom Manaslu | 7,8 |
+
+- **Unten fällt zu viel als Schnee statt als Regen.** Auf 4.435 m an der Annapurna sind es im Spiel 2.133 mm Schnee und 506 mm Regen im Jahr, gemessen sind 1.408 und 2.089 mm (Putkonen 2004). Das trifft gerade das untere Stück, auf dem am Manaslu viele sterben. Vorschlag an den, der das Wetter pflegt, nicht geändert.
+
+### 5. Sehen sie die Gefahr? (für S4e, nur festgestellt)
+Jeder wird gefragt, bevor er hinaufgeht. Gezählt sind 200 Expeditionen am Manaslu.
+
+| Gefahr an dem Tag | Fragen | Sie schätzen im Schnitt | Gehen nicht |
+|---|---|---|---|
+| unter 0,3 % | 20.642 | 0,03 % | unter 1 % |
+| 0,3 bis 1 % | 1.118 | 0,5 % statt 0,5 % | 0 % |
+| 1 bis 3 % | 371 | 1,8 % statt 1,7 % | unter 1 % |
+| 3 bis 10 % | 288 | 5,6 % statt 5,3 % | 15 % |
+| über 10 % | 69 | 12,9 % statt 12,7 % | 53 % |
+
+1. **Sie sehen sie und gehen trotzdem.** Bei 3 bis 10 % liegt die Gefahr im Schnitt 16 Punkte über ihrer eigenen Grenze. Auf Anweisung des Leiters bleibt aber erst unten, wer rund 20 Punkte darüber ist.
+2. **Beim Abstieg fragt niemand.** Dort sterben 18 %.
+3. **Im Lager fragt niemand.** Kein Lager wird wegen Neuschnee geräumt oder verlegt. Über Lager 1 am Manaslu (4.800 m) liegen 25 sehr große Hänge, auch in echt ein Platz am Gletscher.
+4. **Der Leiter wartet nur an schönen Tagen.** Seine eigene Prüfung, ob es zu gefährlich ist, läuft nur bei gutem Wetter. Bei schlechtem Wetter mit frischem Schnee entfällt sie.
+
+| Beispiel | Was sie taten | Gefahr | Neuschnee | Tote |
+|---|---|---|---|---|
+| Expedition 2, 1. April | Runde zum Anpassen, 5.165 m | 15 % | 173 cm | 3 von 6 |
+| Expedition 118, 25. April | Runde zum Anpassen, 5.165 m | 7 % | 139 cm | 3 von 9 |
+| Expedition 62, 30. April | Abstieg ins Basislager | 27 % | 486 cm | 1 von 8 |
+| Expedition 63, 21. April | Abstieg ins Basislager | 8 % | 32 cm | 2 von 2 |
+| Expedition 73, 15. Mai | Seile prüfen | 10 % | 0 cm unten | 2 von 2 |
+
+### 6. Die anderen Achttausender
+Je 150 Expeditionen.
+
+| Berg | Tote Mitglieder von 100 | Echt | Häufigste Ursache | Anteil Lawine | Oben von 100 Leuten | Echt |
+|---|---|---|---|---|---|---|
+| Manaslu, neuer Weg | 7,4 | 2,9 | Lawine 88 % | 88 % | 9 | 24 |
+| Kangchendzönga | 3,7 | 2,8 | Eis 50 % | 14 % | 14 | 23 |
+| Nanga Parbat | 1,9 | nicht bekannt | Absturz 57 % | 0 % | 18 | nicht bekannt |
+| K2 | 1,9 | nicht bekannt | Absturz 61 % | 4 % | 15 | nicht bekannt |
+| Dhaulagiri | 1,8 | 2,7 | Absturz und Lawine je 29 % | 29 % | 19 | 24 |
+| Broad Peak | 1,6 | nicht bekannt | Absturz 58 %, Steine 42 % | 0 % | 11 | nicht bekannt |
+| Cho Oyu | 1,3 | 0,5 | Absturz 75 % | 6 % | 24 | 40 |
+| Lhotse | 1,1 | 1,7 | Absturz 92 % | 0 % | 10 | 27 |
+
+Die echten Zahlen stehen in `EICHEN_ECHTE_ZAHLEN_v2.md`, für Pakistan gibt es kein Verzeichnis je Mensch.
+
+- **Kangchendzönga, Eis:** Fast alles kommt aus dem unteren Eisbruch. Die Werte dort stehen als Mindestwert aus der Recherche fest. Bei 44 Toten passt die Zahl noch zur echten, daher nichts geändert.
+- **Broad Peak, Steine:** Unser Weg verlässt unten den Westsporn und geht rechts herum durch eine Flanke mit fünfmal so viel Steinschlag. Eine grobe Linie in OpenStreetMap (10 Punkte, ohne Quelle) folgt dagegen dem Sporn, 500 bis 1.000 m weiter nördlich. **Nicht geändert,** der Beleg ist zu dünn, und fünf weitere Routen und sechs Lager hängen daran.
+- **K2:** Der Zugang zu Lager 1 liegt in OpenStreetMap 500 bis 900 m weiter östlich, ist dort aber selbst als geschätzt gekennzeichnet. Nicht geändert.
+- **Everest:** Lager 1 bis 4 der Südseite liegen 49 bis 81 m neben denen der Landkarte, passt.
+- Für die übrigen hat OpenStreetMap keinen Weg am Berg selbst.
+
+### So entschieden
+1. Der Weg am Manaslu folgt der Landkarte. Wo er genau liegt, ist nicht danach ausgesucht, wie viele sterben.
+2. Am Schnee nichts geändert. Vorschlag: erst das Verhalten (Punkt 5, S4e), dann Schnee und Regen unter 5.000 m, danach neu messen.
+3. Broad Peak bleibt, bis eine gute Quelle da ist. Vorschlag: den Weg auf den Sporn legen, sobald ein Bild oder eine Skizze ihn zeigt.
+
+### Später nachsehen
+- Gemessener Schnee am Manaslu im Frühjahr, am besten um 5.000 m.
+- Ob das Basislager 1956 auf 3.850 m und das heutige auf 4.800 m auch im Spiel nach Jahr getrennt gehören.
+- Verlauf am Broad Peak zwischen 4.900 und 7.200 m, und am K2 der Zugang zu Lager 1.
+- Eis im unteren Eisbruch am Kangchendzönga: Gibt es Zahlen zu Unfällen?
+
+### Prüfungen
+@@PRUEF@@
