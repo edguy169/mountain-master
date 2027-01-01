@@ -205,6 +205,10 @@ for l in open("RED_K_LISTE.md", encoding="utf-8"):
         c = [x.strip() for x in l.split("|")[1:-1]]
         liste[int(m.group(1))] = c
 zahl = {}
+EINZELN = {}
+for l in open("redproto/k1/einzeln.tsv", encoding="utf-8"):
+    c = l.rstrip("\n").split("\t")
+    if len(c) >= 3: EINZELN[int(c[0])] = (c[1], c[2], c[3] if len(c) > 3 else "")
 with open("redproto/k1/zeilen.tsv", "w", newline="", encoding="utf-8") as o:
     w = csv.writer(o, delimiter="\t", lineterminator="\n")
     GRUND={95:"gleiche Probe steht als K685 bei 5H",121:"gleiche Probe steht als K701 bei 5H",127:"wie viele krank werden und sterben, laut Auftrag kein Fund",
@@ -219,7 +223,10 @@ with open("redproto/k1/zeilen.tsv", "w", newline="", encoding="utf-8") as o:
         if n == 92: wie, text = E, "Fund F18, Anfuehrer und Aufgaben erfaehrt man nicht"
         if n == 403: wie, text = E, "Fund F19, der Satz fehlt"
         if n == 113: wie, text = E, "Satz zum Seilriss; Seil bleibt vielleicht ganz (V2)"
-        if n in SELBST: rechnet = "selbst nachgesehen: " + SELBST[n]; zahl["selbst"] = zahl.get("selbst",0)+1
+        ez = EINZELN.get(n)
+        if ez: wie, text = E, ez[1]
+        if ez: rechnet = "selbst nachgesehen: " + ez[0]; zahl["selbst"] = zahl.get("selbst",0)+1
+        elif n in SELBST: rechnet = "selbst nachgesehen: " + SELBST[n]; zahl["selbst"] = zahl.get("selbst",0)+1
         elif wie == P: rechnet = "nicht geprueft, Probelauf (Liste: %s)" % stand
         elif wie == K: rechnet = "nicht im Prototyp"
         elif stand == "Stimmt": rechnet = "ja laut Liste (%s)" % ("nachgerechnet" if "achgerechnet" in c[5] else "gelesen")
@@ -231,6 +238,7 @@ with open("redproto/k1/zeilen.tsv", "w", newline="", encoding="utf-8") as o:
         elif wie == K: erg = "nicht im Prototyp"
         elif rechnet.startswith("Liste:"): erg = "Rechnung offen"
         else: erg = "stimmt"
+        if ez and ez[2]: erg = ez[2]
         zahl[wie] = zahl.get(wie,0)+1; zahl["erg "+erg.split()[0].rstrip(":")] = zahl.get("erg "+erg.split()[0].rstrip(":"),0)+1
         w.writerow(["K%03d"%n, c[1], c[3], rechnet, text, wie, erg])
 print(zahl)

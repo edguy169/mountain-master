@@ -75,6 +75,32 @@ void Laufe()
     }
 }
 Laufe();
+// Mit "felder": Angaben, die geladen oder gesetzt, aber von keinem erreichten Aufruf je gelesen werden (außer im Baumeister)
+if (args.Length > 1 && args[1] == "felder")
+{
+    var gelesen = new HashSet<ISymbol>(SymbolEqualityComparer.Default);
+    foreach (var baum in kern)
+    {
+        var m = ko.GetSemanticModel(baum);
+        foreach (var n in baum.GetRoot().DescendantNodes().OfType<SimpleNameSyntax>())
+        {
+            var z = m.GetSymbolInfo(n).Symbol; if (z is not (IFieldSymbol or IPropertySymbol)) continue;
+            SyntaxNode a = n; if (a.Parent is MemberAccessExpressionSyntax ma && ma.Name == a) a = ma;
+            if (a.Parent is AssignmentExpressionSyntax zu && zu.Left == a && zu.IsKind(Microsoft.CodeAnalysis.CSharp.SyntaxKind.SimpleAssignmentExpression)) continue;
+            var von = Glied(m, n); if (von is null || !erreicht.Contains(Kopf(von))) continue;
+            if (von is IMethodSymbol { MethodKind: MethodKind.Constructor or MethodKind.StaticConstructor }) continue;
+            gelesen.Add(z.OriginalDefinition);
+        }
+    }
+    foreach (var t in typen.Where(t => erreicht.Contains(t) && !t.IsRecord).OrderBy(t => t.Locations[0].SourceTree?.FilePath))
+        foreach (var x in t.GetMembers())
+        {
+            if (x is not IFieldSymbol f || f.IsImplicitlyDeclared || f.IsConst || gelesen.Contains(f)) continue;
+            var l = x.Locations[0].GetLineSpan(); var p = Path.GetRelativePath(Path.Combine(wurzel, "kern"), l.Path); if (p.StartsWith("Karriere")) continue;
+            Console.WriteLine($"DATEN\t{t.Name}.{x.Name}\t{p}:{l.StartLinePosition.Line + 1}");
+        }
+    return;
+}
 var zurueck = new Dictionary<ISymbol, List<string>>(SymbolEqualityComparer.Default);
 foreach (var (von, h) in kanten) foreach (var z in h) { if (!zurueck.TryGetValue(z, out var l)) zurueck[z] = l = new(); if (!SymbolEqualityComparer.Default.Equals(von, z)) l.Add(von.ContainingType?.Name + "." + von.Name); }
 // Namen, die die Prüfungen benutzen

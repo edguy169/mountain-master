@@ -23,6 +23,8 @@ switch (args.Length > 0 ? args[0] : "")
     case "seile": Seile(); break;
     case "allein": Allein(); break;
     case "erste": Erste(); break;
+    case "merkmale": Merkmale(); break;
+    case "wuerfeln": Wuerfeln(); break;
 }
 
 // Zweimal dieselbe Kindheit bis zum Wochenplan. Einmal alles auf Fels, einmal alles auf Eis, dann weiter bis 14.
@@ -222,4 +224,66 @@ static void Erste()
         Console.WriteLine($"Saat {saat}: anderes Team oben um {Oben(v) % 24:0.0} Uhr ({Art(erst)}), Spieler um {Oben(t.Verlauf) % 24:0.0} Uhr ({Art(mein)}); Rekordbuch vorher {vorher}, nachher {nachher}");
     }
     Console.WriteLine($"{oben} Mal oben, {gemerkt} Mal im Rekordbuch vermerkt");
+}
+
+// K009 bis K018: wirkt jede Körpereigenschaft in der Rechnung mit dem Wert aus dem Konzept?
+static void Merkmale()
+{
+    var k = new MountainMaster.Kern.Spielkern(MountainMaster.Tests.Ort.Wurzel(), 5); k.Starte();
+    var r = new MountainMaster.Kern.Zufall(5);
+    var kl = MountainMaster.Kern.NeuerKletterer.Gewuerfelt(k.Anlage, k.Kartei, r, 1980).Fertig(k.Kartei, r);
+    var m = k.Koerperregeln.GetType().GetMethod("MerkmaleVon", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!;
+    var bleibt = kl.Eigenschaften.ToList();
+    foreach (var code in new[] { "", "COLD_RESISTANT", "COLD_SENSITIVE", "HEAT_TOLERANT", "HEAT_SENSITIVE", "DEEP_RESERVES", "SHALLOW_RESERVES", "FAST_RECOVERY", "SLOW_RECOVERY", "INJURY_RESISTANT", "FRAGILE", "STRONG_STOMACH", "WEAK_STOMACH", "ALTITUDE_APPETITE", "LOW_APPETITE_AT_ALTITUDE", "LIGHT_SLEEPER", "HEAVY_SLEEPER" })
+    {
+        kl.Eigenschaften.Clear(); if (code.Length > 0) kl.Eigenschaften.Add(k.Anlage.Eigenschaften.Finde(code)!.Nr);
+        Console.WriteLine($"{(code.Length == 0 ? "ohne" : code),-26} {m.Invoke(k.Koerperregeln, new object[] { kl })}");
+    }
+}
+// K020 bis K038: würfelt das Spiel so, wie die Tabellen es sagen?
+static void Wuerfeln()
+{
+    var k = new MountainMaster.Kern.Spielkern(MountainMaster.Tests.Ort.Wurzel(), 5); k.Starte();
+    var e = k.Anlage.Eigenschaften; var r = new MountainMaster.Kern.Zufall(11); const int N = 40000;
+    var talente = Enum.GetValues<MountainMaster.Kern.Schwerpunkt>();
+    foreach (var region in e.Regionen)
+    {
+        var z = new int[talente.Length]; for (int i = 0; i < N; i++) z[(int)e.WuerfleSchwerpunkt(r, region)]++;
+        Console.WriteLine($"Talent {region,-24} {string.Join(" ", z.Select(x => $"{100.0 * x / N:0}"))}");
+    }
+    var anz = new Dictionary<MountainMaster.Kern.EigenschaftArt, Dictionary<int, int>>(); var verbot = 0;
+    var neu = 0; var jeTalent = new Dictionary<(int, string), int>(); var talentZahl = new int[talente.Length];
+    string[] mag = { "NEW_ROUTES", "BIG_WALL", "WINTER", "ALTITUDE", "SIEGE", "SPEED" };
+    for (int i = 0; i < N * 3; i++)
+    {
+        var t = e.WuerfleSchwerpunkt(r, "Westeuropa"); talentZahl[(int)t]++;
+        var hat = e.Wuerfle(r, "Westeuropa", t).Select(n => e[n]).ToList();
+        foreach (var art in Enum.GetValues<MountainMaster.Kern.EigenschaftArt>())
+        {
+            if (!anz.TryGetValue(art, out var d)) anz[art] = d = new(); int n = hat.Count(x => x.Art == art); d[n] = d.GetValueOrDefault(n) + 1;
+        }
+        for (int a = 0; a < hat.Count; a++) for (int b = a + 1; b < hat.Count; b++) if (e.Gegensatz(hat[a], hat[b])) verbot++;
+        foreach (var x in hat) if (x.Art == MountainMaster.Kern.EigenschaftArt.Mag) { jeTalent[((int)t, x.Code)] = jeTalent.GetValueOrDefault(((int)t, x.Code)) + 1; if (x.Code.Contains("NEW_ROUTE")) neu++; }
+    }
+    foreach (var (art, d) in anz) Console.WriteLine($"Anzahl {art,-10} {string.Join("  ", d.OrderBy(x => x.Key).Select(x => $"{x.Key}: {100.0 * x.Value / (N * 3):0} %"))}");
+    Console.WriteLine($"Verbotene Paare gewürfelt: {verbot}");
+    Console.WriteLine($"Mag neue Routen (Westeuropa): {100.0 * neu / (N * 3):0} %");
+    foreach (var code in jeTalent.Keys.Select(x => x.Item2).Distinct().OrderBy(x => x))
+        Console.WriteLine($"Vorliebe {code,-22} {string.Join(" ", talente.Select(t => $"{100.0 * jeTalent.GetValueOrDefault(((int)t, code)) / Math.Max(1, talentZahl[(int)t]):0}"))}");
+    Console.WriteLine("Talentreihe: " + string.Join(" ", talente));
+    // K028 bis K030: Sherpas
+    foreach (var land in k.Anlage.Laender.Where(l => l.Contains("NEPAL", StringComparison.OrdinalIgnoreCase) || l.Contains("IND", StringComparison.OrdinalIgnoreCase) && !l.Contains("INDO")))
+    {
+        var orte = new Dictionary<string, (int Alle, int Sherpa)>(); int sh = 0; const int M = 20000;
+        var talentS = new SortedDictionary<int, int>(); var talentA = new SortedDictionary<int, int>(); double punkteS = 0, punkteA = 0; int nS = 0, nA = 0;
+        for (int i = 0; i < M; i++)
+        {
+            var (ort, ist) = k.Anlage.WuerfleHeimat(r, land); var n = new MountainMaster.Kern.NeuerKletterer(k.Anlage, k.Kartei, 1980); n.SetzeHeimat(land, ort);
+            n.SherpaGewaehlt = ist ?? (k.Anlage.Namen.Anteile(land, ort, 1980 - n.Alter + 18) is var an && an.TryGetValue(MountainMaster.Kern.Namen.Sherpa, out var s) && r.Random() * an.Values.Sum() < s);
+            n.WuerfleTalent(r);
+            var o = orte.GetValueOrDefault(n.Heimat); orte[n.Heimat] = (o.Alle + 1, o.Sherpa + (n.Sherpa ? 1 : 0)); if (n.Sherpa) { sh++; nS++; punkteS += n.Punkte; talentS[(int)n.Talent] = talentS.GetValueOrDefault((int)n.Talent) + 1; } else { nA++; punkteA += n.Punkte; talentA[(int)n.Talent] = talentA.GetValueOrDefault((int)n.Talent) + 1; }
+        }
+        Console.WriteLine($"{land}: gewürfelt {orte.Values.Sum(x => x.Alle)}, Sherpa {sh}; Orte " + string.Join(", ", orte.OrderByDescending(x => x.Value.Alle).Take(5).Select(x => $"{x.Key} {x.Value.Alle}/{x.Value.Sherpa}")));
+        Console.WriteLine($"{land}: Talentstufen Sherpa {string.Join(" ", talentS.Select(x => x.Key + ":" + x.Value))} | andere {string.Join(" ", talentA.Select(x => x.Key + ":" + x.Value))}; Punkte im Schnitt Sherpa {(nS > 0 ? punkteS / nS : 0):0.0}, andere {(nA > 0 ? punkteA / nA : 0):0.0}");
+    }
 }
