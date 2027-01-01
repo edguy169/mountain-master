@@ -1,6 +1,6 @@
 # Prüfbericht 7 (Zustand), World Mode Kern
 
-**Zwischenbericht vom 01.01.2027. Noch nicht fertig.** Liste 3 (Grenzen) ist offen: die meisten Stellen sind nicht geprüft (siehe unten).
+**Stand 01.01.2027.** Liste 3 (Grenzen) wurde auf Entscheidung des Auftraggebers gekürzt: Fristen, Leute und übrige Rechenschritte sind dort nur zum Teil geprüft.
 
 ## Eine Seite für den Auftraggeber
 
@@ -19,11 +19,15 @@ Tote verschwinden sauber. In allen Versuchen stand kein Toter auf einer geplante
 5. Wer beschlossen hat aufzuhören, plant trotzdem weiter neue Fahrten, teils jahrelang (Fund 9).
 6. Nach einer Trennung bleibt manches hängen. Die Ex reist weiter als Begleitung mit, das Geld dafür ist weg, und sie gilt teils weiter als Familie (Funde 10 und 18).
 
-**Was noch fehlt**
+**Was bei den Grenzen geprüft ist**
 
-Bei den Grenzen sind 165 von rund 2.100 Stellen wirklich nachgerechnet. Alle 165 stimmen. Die übrigen 1.928 sind nicht geprüft, davon 582 bei Geld, Fristen, Verboten und Leuten. Dort können noch Fehler stecken. In einer früheren Fassung stand, der Rest sei gelesen. Das war falsch, ich habe nur einzelne Stellen davon angesehen.
+Von 2.091 Stellen mit einer möglichen Grenze sind 408 nachgerechnet. 407 stimmen, eine ist Fund 19. Bei Geld sowie Verboten und Erlaubnissen ist alles nachgerechnet bis auf zwei Stellen bei Geld.
 
-Die Einordnung „keine Grenze“ in den Tabellen unten stammt aus einem Skript, diese Zeilen habe ich nicht alle einzeln angesehen.
+**Was nicht geprüft ist**
+
+1.681 Stellen sind nicht geprüft, gestrichen: 186 Fristen, 149 bei Leuten und 1.346 übrige Rechenschritte. Sie wurden weder nachgerechnet noch einzeln gelesen. Dort können noch Fehler stecken. Zwei Stellen bei Geld blieben außerdem offen (siehe unten).
+
+Weitere 397 Zeilen haben nach Einordnung eines Skripts keine Grenze. Nur zwei davon habe ich von Hand angesehen.
 
 **Zwei Entscheidungen für dich, jeweils mit Vorschlag**
 
@@ -123,6 +127,13 @@ Alle Befehle vom Wurzelordner mit `Werkzeug.dll <Befehl>` aus `spiel/redwm/f/wer
 - `exfamilie 3`, `exfamilie 8`. Bei Ehen, die schon zu Spielbeginn bestanden, gilt der Ex nach der Trennung weiter als Angehöriger.
 - Ursache in `Beziehungen/Familie.cs` Zeile 171, das Merkmal wird nie entfernt. Später geschlossene Ehen setzen es gar nicht.
 
+**Fund 19. Art 9. Falscher Grund bei einer Absage.**
+- `grenze26b 1`, 3 Personen (78, 81, 225). Wer gesund ist, aber in Rente oder in Babypause, und gefragt wird mitzukommen, sagt „Ich bin noch nicht wieder gesund.“
+- Erwartet wird ein Grund, der zur Lage passt.
+- Ursache in `Planung/PlanungMitkommen.cs` Zeile 26. Die Abfrage auf Gesundheit greift zuerst, die Zeile für die Rente dahinter wird nie erreicht.
+- Wo noch? Dieselbe Funktion beantwortet auch, wer mitkäme und was jemand sagt.
+- Vorschlag ist, Rente und Babypause vor der Gesundheit abzufragen.
+
 ## Verdacht (nicht nachgestellt oder nicht sicher ein Fehler)
 
 - V1. Art 11. Gelerntes aus einer Tour in der Nähe wird täglich geleert, bevor das Team zurück ist.
@@ -145,8 +156,8 @@ Siehe oben auf der ersten Seite (Übernehmen einer Figur, `Beziehungsthema` Spie
 | 3 Übergang nur halb | 2, 7 bis 15, 18 | alle vier Listen |
 | 6 Entscheidung ohne Spieler | keiner | nur nebenbei |
 | 7 Keine Rückmeldung | 16 | Liste 2 |
-| 9 Anzeige passt nicht | 17 | Liste 2 |
-| 10 Falscher Ersatzwert | keiner | Liste 3, nur 165 Stellen nachgerechnet |
+| 9 Anzeige passt nicht | 17, 19 | Liste 2 und 3 |
+| 10 Falscher Ersatzwert | keiner | Liste 3, nur 408 Stellen nachgerechnet |
 | 11 Falscher Zeitraum | 3, 7, 8 | Liste 2 |
 | 14 Abgeschaltetes kommt zurück | keiner | Liste 4 |
 | 18 Harte Sperre | 1 | Liste 3 und Läufe |
@@ -160,19 +171,22 @@ Siehe oben auf der ersten Seite (Übernehmen einer Figur, `Beziehungsthema` Spie
 | 1 Speichern | 3.079 | 881 stimmt, 4 Fund, 2.194 ohne eigenen Stand |
 | 2 Bilanz | 253 | 174 stimmt, 41 nur mitgezählt, 14 Fund, 3 Verdacht, 21 keine Stelle |
 | 2 davon wichtig (Geld, Schulden, Leute, Plätze) | 165 | 115 stimmt, 41 nur mitgezählt, 8 Fund, 1 Verdacht |
-| 3 Grenzwerte | 2.488 | 165 stimmt, 395 keine Grenze, 1.928 nicht geprüft (**offen**) |
-| 3 davon Geld | 198 | 48 stimmt, 23 keine Grenze, 127 nicht geprüft |
-| 3 davon Fristen | 283 | 43 stimmt, 18 keine Grenze, 222 nicht geprüft |
-| 3 davon Verbote und Erlaubnisse | 119 | 57 stimmt, 3 keine Grenze, 59 nicht geprüft |
-| 3 davon Leute | 309 | 10 stimmt, 125 keine Grenze, 174 nicht geprüft |
-| 3 davon übrige Rechenschritte | 1.579 | 7 stimmt, 226 keine Grenze, 1.346 nicht geprüft |
+| 3 Grenzwerte | 2.488 | 407 stimmt, 1 Fund, 397 keine Grenze, 1.681 nicht geprüft, gestrichen, 2 nicht geprüft |
+| 3 davon Geld | 198 | 172 stimmt, 1 Fund, 23 keine Grenze, 2 nicht geprüft |
+| 3 davon Verbote und Erlaubnisse | 119 | 114 stimmt, 5 keine Grenze |
+| 3 davon Fristen | 283 | 79 stimmt, 18 keine Grenze, 186 nicht geprüft, gestrichen |
+| 3 davon Leute | 309 | 35 stimmt, 125 keine Grenze, 149 nicht geprüft, gestrichen |
+| 3 davon übrige Rechenschritte | 1.579 | 7 stimmt, 226 keine Grenze, 1.346 nicht geprüft, gestrichen |
 | 4 Wer noch da ist | 1.040 | 102 stimmt, 83 Speicher je Person, 544 ohne Personen, 3 Fund, 308 nicht erreicht |
 
 „Nur mitgezählt“ heißt, die Summe ging nach jedem Schritt auf, die einzelne Stelle wurde nicht für sich gerechnet.
 
 ## Was nicht geprüft werden konnte
 
-- Liste 3 bis auf 165 Stellen. Die Proben sind `grenze`, `grenze2` bis `grenze20`, die Ausgaben liegen in `spiel/redwm/f/liste3/`, jede Zeile mit ihrem Stand in `liste3/ergebnis.tsv`.
+- Liste 3, die gestrichenen Stellen. Die Proben sind `grenze`, `grenze2` bis `grenze40`, die Ausgaben liegen in `spiel/redwm/f/liste3/`, jede Zeile mit ihrem Stand in `liste3/ergebnis.tsv`.
+- `Zeit/ZeitthemaBerg.cs` 150 (Geld): braucht eine große fremde Expedition auf der Karte des Spielers, nicht nachgestellt.
+- `Fern/Fernblick.cs` 236 (Geld): die Schwelle wählt nur den Speicherplatz in der Sichtrechnung, nicht nachgestellt.
+- Bei einer Probe (`grenze36`) gab es 10 Abweichungen zu `Expeditionen/Leiter.cs` 32: Das Geld reichte, ein späterer Schritt lehnte trotzdem ab. Nach meiner Einordnung kein Fehler.
 - Bei Fotos unter Bekannten (`Geld/GeldAusruestung.cs` 289) kam keine passende Lage zustande.
 - 308 Listen in Liste 4, meist Ergebnisobjekte einzelner Bergereignisse, Kindheit und Arbeitsspeicher von Rechnungen.
 - Nicht gebaute Teile laut Abschnitt 11.

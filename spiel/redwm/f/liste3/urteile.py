@@ -246,6 +246,9 @@ PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 3
 # Zeilen mit Fund
 F = {('PlanungMitkommen.cs', '26'): 'Fund 19, Probe grenze26b'}
 KEIN = {('Mentor.cs', '32'): 'von Hand gelesen: legt nur eine Liste an, keine Schwelle', ('Leuteregeln.cs', '162'): 'von Hand gelesen: legt nur eine Liste an, keine Schwelle'}
+# Bei Geld und Verboten offen geblieben, mit Grund
+OFFEN = {('ZeitthemaBerg.cs', '150'): 'braucht eine große fremde Expedition auf der Karte des Spielers, nicht nachgestellt',
+         ('Fernblick.cs', '236'): 'Schwelle wählt nur den Speicherplatz in der Sichtrechnung, nicht nachgestellt'}
 benutzt = collections.Counter()
 out = []
 for r in rows:
@@ -259,7 +262,8 @@ for r in rows:
         elif f: urteil, grund = 'Fund', f
         elif z: urteil, grund = 'stimmt', 'Probe ' + z
         elif treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
-        else: urteil, grund = 'nicht geprüft', 'vom Skript eingetragen, nicht nachgerechnet, keine Einzeldurchsicht festgehalten'
+        elif art in ('Geld', 'Tor'): urteil, grund = 'nicht geprüft', OFFEN[(datei.rsplit('/', 1)[-1], zeile)]
+        else: urteil, grund = 'nicht geprüft, gestrichen', 'Kürzung durch den Auftraggeber am 1.1.2027, nicht nachgerechnet und nicht einzeln gelesen'
     out.append((urteil, art, datei, zeile, methode, grund, code))
 pathlib.Path('spiel/redwm/f/liste3/ergebnis.tsv').write_text(''.join('\t'.join(o) + '\n' for o in out))
 print(collections.Counter(o[0] for o in out))
