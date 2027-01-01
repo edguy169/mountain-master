@@ -49,7 +49,7 @@ public sealed class RueckfrageSeite : WerteSeite
         {
             Rueckfragenart.LadenVerwirft => T("seite.rueckfrage_laden_text"),
             Rueckfragenart.Beenden => "",
-            _ => Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
+            _ => Kern.SpielstandMeldung,
         };
         return new JsonObject
         {

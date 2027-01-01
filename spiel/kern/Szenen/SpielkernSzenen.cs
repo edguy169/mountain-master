@@ -14,7 +14,7 @@ public sealed partial class Spielkern
     public Ortswendungen Ortswendungen { get { LadeSzenenregeln(); return _wendungen!; } } private Datenbestand? _szenenAus;
     private void LadeSzenenregeln() { var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (ReferenceEquals(d, _szenenAus)) return; (_szenenregeln, _bergnamen, _wendungen, _szenenAus) = (new Szenenregeln(d["szenen"]), new Bergnamen(d["namen_am_berg"]), new Ortswendungen(d["orte_am_berg"]), d); }
     public Szenenregeln Szenenregeln { get { LadeSzenenregeln(); return _szenenregeln!; } }
-    public Bergnamen Bergnamen { get { LadeSzenenregeln(); var b = _bergnamen!; b.Hoehe ??= m => Formate.Meter(m); b.Fuss = Einstellungen.Einheiten == Einstellungen.EinheitenFuss; return b; } }
+    public Bergnamen Bergnamen { get { LadeSzenenregeln(); var b = _bergnamen!; b.Hoehe ??= m => Formate.Meter(m); b.InFuss ??= () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss; return b; } }
 
     private Szenenfolge? _szenen;
     /// <summary>Die Szenen der laufenden Tour, null ohne Tour oder wenn sie noch keiner begonnen hat.</summary>

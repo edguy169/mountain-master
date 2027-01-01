@@ -12,6 +12,7 @@ from probe_malen import MALEN
 from probe_wm_leute import WM_LEUTE
 from probe_kleines import KLEINES
 from probe_fix13 import FIX13
+from probe_fix14 import FIX14
 from probe_karriere import KARRIERE
 from probe_welt import WELT
 from probe_touren import TOUREN,VORAB,OHNE_MALEN
@@ -305,4 +306,4 @@ def fotos_tour(deutsch,w,h):
     return lauf
 FOTOS_TOUR=[(f'fotos_tour_{"de" if d else "en"}_{w}',fotos_tour(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]
 
-ABLAUF=KARRIERE+FIX13+[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+KINDHEIT+SPIELTEST+ALTER+RETTUNG+MALEN+KLEINES+WM_LEUTE+WELT+TOUREN
+ABLAUF=KARRIERE+FIX13+FIX14+[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+KINDHEIT+SPIELTEST+ALTER+RETTUNG+MALEN+KLEINES+WM_LEUTE+WELT+TOUREN

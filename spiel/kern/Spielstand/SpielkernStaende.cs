@@ -54,7 +54,7 @@ public sealed partial class Spielkern
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.All(k => k.Kennung != kennung)) return false;
         if (kennung == Standkennung ? LaeuftVonSelbst : !SichereVorDemWechsel()) return false;
-        try { Uebernehme(SpielstandDatei.Laden(SpielstandDatei.Pfad(_einstellungenOrdner, kennung)).Spielstand); }
+        try { Uebernehme(Lies(SpielstandDatei.Pfad(_einstellungenOrdner, kennung))); }
         catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
         Gewechselt(kennung);
         return true;
@@ -80,7 +80,7 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.FirstOrDefault(k => k.Kennung == kennung) is not { Lesbar: true } kopf || Endgueltig(kopf)) return null;
-        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner);
+        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner); _beimLaden = false;
         try { SpielstandDatei.Kopiere(_einstellungenOrdner, kennung, neu); return neu; }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return null; }
     }
@@ -115,7 +115,7 @@ public sealed partial class Spielkern
         return new()
         {
             Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? Werte.Standtitel.Name, Laeuft = Werte.TourLaeuft, Leer = !Werte.TourLaeuft && stand["seite"]?.GetValue<string>() == Seiten.Seitennamen.Start, Endgueltig = Werte.EndgueltigerTod,
-            Tag = Bergtag is { } t ? Tagwort(t) : w is null ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
+            Tag = Bergtag is { } t ? Tagwort(t) : w is null || Werte.InKindheit ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
         };
     }
     private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);

@@ -24,7 +24,7 @@ public sealed class StartSeite : WerteSeite
         var meldungen = new JsonArray();
         foreach (var m in Kern.Bericht.Meldungen.Where(m => m.Schwere != Schwere.Hinweis))
             meldungen.Add(Kern.Texte.Hole("meldung.fehler", ("datei", m.Datei), ("text", Kern.Texte.Hole(m.Text))));
-        if (Kern.SpielstandProblem is TextRef p) meldungen.Add(Kern.Texte.Hole(p));
+        if (Kern.SpielstandProblem is not null) meldungen.Add(Kern.SpielstandMeldung);
         return new JsonObject { ["kann_laden"] = Kern.KannLaden, ["karriere"] = Environment.GetEnvironmentVariable("MM_KARRIERE") == "1", ["daten_ok"] = Kern.Bericht.Ok, ["meldungen"] = meldungen };
     }
 }
@@ -193,6 +193,7 @@ public sealed class PacklisteSeite : WerteSeite
     public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
         new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"), new Angabe("berg", Typ.Text, "im World Mode der Berg als Überschrift, sonst leer"),
         new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)"),
+        new Angabe("grund", Typ.Text, "warum man noch nicht losgehen kann, dann ist der Knopf grau, sonst leer"),
         new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
         new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),
         new Angabe("lager", Typ.Liste, "was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer"),

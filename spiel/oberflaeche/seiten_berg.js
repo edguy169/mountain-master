@@ -36,7 +36,7 @@
           return h('button', '.route', { bei: s(r, 'waehlen', { id: x.id }), an: x.an, merk: x.id }, [h('span', '', null, [h('strong', '', null, x.name), x.jahr ? h('span', '.leise', null, x.jahr) : null]), h('span', '.kann.art-' + (x.art || 'ohne'), null, x.kann)]);
         }) : h('p', '.leise', null, t('seite.route_keine'))),
         d.angaben.length ? h('div', '.angaben', null, d.angaben.map(paar)) : null,
-        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, h('span', '.kurz', { 'data-frei': '' }, d.planen)) : null
+        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, d.planen) : null
       ]),
       h('section', '.papier.neueroute', null, h('div', '.blatt', null, [
         h('h2', '', null, t('seite.route_neu')),
@@ -68,8 +68,8 @@
       h('section', '.kasten.werte', null, [
         h('div', '.kastenkopf', null, [h('h2', '', null, t('seite.linie_deine')), h('span', '.leise', null, d.felder),
           h('button', '.klein', { bei: s(l, 'schritt_zurueck'), aus: !d.kann_zurueck, merk: 'undo' }, t('seite.linie_undo')),
-          h('button', '.klein', { bei: s(l, 'loeschen'), aus: !d.kann_zurueck, merk: 'loeschen' }, t('seite.linie_loeschen'))]),
-        d.felder && !d.umplanen ? h('div', '.linienname', null, B.namensfeld(t('seite.linie_name'), d.name, 'linienname', function (n) { Bruecke.senden(l, 'name_schreiben', { name: n }); })) : null,
+          h('button', '.klein', { bei: s(l, 'loeschen'), aus: !d.kann_loeschen, merk: 'loeschen' }, t('seite.linie_loeschen'))]),
+        d.felder && !d.umplanen ? h('div', '.linienname', null, B.namensfeld(t('seite.linie_name'), d.linienname, 'linienname', function (n) { Bruecke.senden(l, 'name_schreiben', { name: n }); })) : null,
         d.zeilen.length ? d.zeilen.map(paar) : h('p', '.leise', null, t('seite.linie_leer')),
         d.wert.length ? h('div', '.angaben', null, d.wert.map(paar)) : null
       ]),

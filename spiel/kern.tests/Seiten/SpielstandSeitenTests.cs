@@ -196,7 +196,7 @@ public static class SpielstandSeitenTests
                 s.Sende("berg", "menue");
                 s.Sende("menue", "laden");        // der einzige in der Liste, die laufende Tour wird vorher gespeichert
                 string meldung = s.Werte("menue")["meldung"]!.GetValue<string>();
-                Ist.Wahr(meldung.StartsWith("The saved game ", StringComparison.Ordinal) || meldung.StartsWith("The climbers in the saved game", StringComparison.Ordinal), $"{name}, der Spieler bekommt einen Satz und nicht '{meldung}'");
+                Ist.Wahr(meldung.StartsWith("The saved game ", StringComparison.Ordinal) || meldung.StartsWith("The climbers in the saved game", StringComparison.Ordinal) || meldung.StartsWith("There is nothing in this saved game", StringComparison.Ordinal), $"{name}, der Spieler bekommt einen Satz und nicht '{meldung}'");
                 Ist.Wahr(vorher == Bild(s.Kern), name + ", das Spiel läuft unverändert weiter");
             }
         }
@@ -524,7 +524,7 @@ public static class SpielstandSeitenTests
             Sperre(ordner);
             Ist.Gleich("rueckfrage", (s.Sende("berg", "wahl", Nr(0))["seite"] ?? "")!.GetValue<string>(), "nach einer Entscheidung sagt das Spiel, dass es nicht speichern konnte");
             var f = s.Werte("rueckfrage");
-            Ist.Wahr(f["text"]!.GetValue<string>().StartsWith("The game could not be saved (", StringComparison.Ordinal) || f["titel"]!.GetValue<string>().StartsWith("The game could not be saved", StringComparison.Ordinal), "mit dem Grund: " + f.ToJsonString());
+            Ist.Wahr(f["text"]!.GetValue<string>().StartsWith("The game could not be saved. Perhaps", StringComparison.Ordinal) || f["titel"]!.GetValue<string>().StartsWith("The game could not be saved", StringComparison.Ordinal), "mit dem Grund: " + f.ToJsonString());
             Ist.Gleich("berg", s.Sende("rueckfrage", "antwort", Nr(1))["seite"]!.GetValue<string>(), "weiterspielen geht");
             s.Sende("berg", "wahl", Nr(0));
             Ist.Wahr(s.Antworten.All(a => a["daten"]!["seite"]!.GetValue<string>() != "rueckfrage"), "und es fragt nicht nach jedem Klick wieder");

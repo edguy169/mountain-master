@@ -64,6 +64,8 @@ public sealed class Zustand
     public string Gebiet { get; set; } = ""; public string Berg { get; set; } = ""; public string Route { get; set; } = "";
     public int Jahr { get; set; } = 1963; public int Monat { get; set; } = 6;
     public Expeditionsart Stil { get; set; } = Expeditionsart.Alpinstil;
+    /// <summary>Wie er zuletzt im Alpinstil gehen wollte: mit Partnern, allein oder allein ohne Seil.</summary>
+    public Expeditionsart AlpinWar { get; set; } = Expeditionsart.Alpinstil;
     /// <summary>Niemand zieht sich an einem Haken hoch (P126).</summary>
     public bool Frei { get; set; }
     /// <summary>Statt einer Route: erst ansehen. Die Tour beginnt dann am Ausgangspunkt ohne Linie.</summary>
@@ -157,11 +159,13 @@ public sealed class Tourstand
     public List<string> Abend { get; set; } = new();
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
-    public string Gruppenfrage { get; set; } = "";
+    public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
     /// <summary>Die Lawinen, die jemanden von ihnen erfasst haben, für den Bericht.</summary>
     public List<Leiten.Tourlawine> Lawinen { get; set; } = new();
+    /// <summary>Was auf den eigenen Etappen einer Expedition geschah, für den Bericht. Den Tod hält die Expedition selbst fest.</summary>
+    public List<Leiten.Tourvorfall> Vorfaelle { get; set; } = new();
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();
     public Tourbericht? Letzter { get; set; }
@@ -198,6 +202,8 @@ public sealed class Tourstand
     public DateOnly Beginn { get; set; }
     public Tourbericht? Bericht { get; set; }
     public Eigenergebnis? Ergebnis { get; set; }
+    /// <summary>Der Bericht, festgeschrieben, als die Tour zu Ende war: je Zeile Name, Wert und Art. Was danach noch geschieht, ändert ihn nicht mehr (FIX-14, Punkt 5). Null bei älteren Spielständen.</summary>
+    public List<string[]>? Zeilen { get; set; }
     /// <summary>„What happened after“, je Zeile Tag und Satz, null, solange es niemand sehen wollte. Und ob es gerade zu sehen ist.</summary>
     public List<string[]>? Danach { get; set; }
     public bool ZeigtDanach { get; set; }

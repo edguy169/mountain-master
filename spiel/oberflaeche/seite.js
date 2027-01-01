@@ -25,6 +25,19 @@
       }
     }
     document.body.setAttribute('data-steht', seite);
+    requestAnimationFrame(function () { rollzeichen(platz, rollen); });
+  }
+
+  /** Jede Liste, in der es weitergeht, zeigt das: unten läuft sie aus, und der Balken ist zu sehen (FIX-14, Punkt 95). Was gewählt ist, steht beim Aufschlagen im Sichtbaren. */
+  function rollzeichen(platz, rollen) {
+    platz.querySelectorAll('div, section, main, p').forEach(function (e) {
+      var runter = e.scrollHeight > e.clientHeight + 4, quer = e.scrollWidth > e.clientWidth + 4; if (!runter && !quer) return;
+      var stil = getComputedStyle(e); runter = runter && /auto|scroll/.test(stil.overflowY); quer = quer && /auto|scroll/.test(stil.overflowX); if (!runter && !quer) return;
+      function zeig() { e.classList.toggle('mehr-unten', runter && e.scrollTop + e.clientHeight < e.scrollHeight - 4); e.classList.toggle('mehr-rechts', quer && e.scrollLeft + e.clientWidth < e.scrollWidth - 4); }
+      e.classList.add('rollt'); e.addEventListener('scroll', zeig);
+      if (runter && e.id && !rollen[e.id]) { var an = e.querySelector(':scope > [aria-pressed="true"]'); if (an && an.offsetTop + an.offsetHeight > e.scrollTop + e.clientHeight) e.scrollTop = an.offsetTop - e.offsetTop - e.clientHeight / 2; }
+      zeig();
+    });
   }
 
   // Ist die Maus gerade gedrückt, wartet das Neubauen bis nach dem Loslassen. Sonst verschwände der Knopf unter der Maus, und der Klick ginge verloren.
@@ -41,6 +54,17 @@
     if (seite === darueber) { oben.hidden = false; baue(oben, seite); }
     else if (seite === gezeigt) baue(unten, seite);
   }
+
+  // Der zweite Druck eines Doppelklicks trifft oft schon einen neuen Knopf an derselben Stelle, den niemand gelesen hat. Er zählt deshalb nicht (FIX-14, Punkt 28).
+  // Blättern mit Pfeilen, Zähler und Zurücknehmen gehen weiter so schnell, wie man drückt, dort steht derselbe Knopf wieder da
+  var vorher = null;
+  window.addEventListener('click', function (e) {
+    var knopf = e.target.closest && e.target.closest('button');
+    if (!knopf || !e.isTrusted || e.detail === 0) return;      // mit der Tastatur gibt es keinen Doppelklick
+    var gleich = vorher && e.timeStamp - vorher.timeStamp < 300 && Math.hypot(e.clientX - vorher.clientX, e.clientY - vorher.clientY) < 8;
+    if ((e.detail > 1 || gleich) && !knopf.matches('.pfeil, .plus, [data-merk="undo"]')) { e.stopPropagation(); e.preventDefault(); return; }
+    vorher = e;
+  }, true);
 
   function zeige(seite, ueber) {
     B.zuklappen();
@@ -59,7 +83,7 @@
 
   Object.keys(B.seiten).forEach(function (seite) {
     Bruecke.auf(seite, 'texte', function (d) {
-      B.setzeTexte(d.texte);
+      B.setzeTexte(d.texte, d.sprache !== document.documentElement.getAttribute('lang'));
       document.documentElement.setAttribute('lang', d.sprache);
       document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = B.t(e.getAttribute('data-t')); });
     });

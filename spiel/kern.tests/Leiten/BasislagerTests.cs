@@ -38,7 +38,7 @@ public static class BasislagerTests
         var gruende = new Dictionary<Haltegrund, int>(); int tage = 0, halte = 0; double geschrieben = 0;
         for (int nr = 1; nr <= 12; nr++)
         {
-            var e = ExpeditionTests.Neu(nr, 10, 10, spieler: 3, gefahr: 2); var ich = Ich(e); ich.Dauerliste.Add(Tagwerk.Schreiben); while (e.Stand == Expeditionsstand.Laeuft && ich.Da) { int vor = e.TagNr; var (g, t) = e.Weiter(true); Ist.Wahr(g.Count > 0, "es gibt einen Grund"); Ist.Gleich(vor + t, e.TagNr, "gezählte Tage"); tage += t; halte++; foreach (var x in g) gruende[x] = gruende.GetValueOrDefault(x) + 1; if (t == 0) break; }
+            var e = ExpeditionTests.Neu(nr, 10, 10, spieler: 3, gefahr: 2); var ich = Ich(e); e.SchreibtAnBuch = _ => true; ich.Dauerliste.Add(Tagwerk.Schreiben); while (e.Stand == Expeditionsstand.Laeuft && ich.Da) { int vor = e.TagNr; var (g, t) = e.Weiter(true); Ist.Wahr(g.Count > 0, "es gibt einen Grund"); Ist.Gleich(vor + t, e.TagNr, "gezählte Tage"); tage += t; halte++; foreach (var x in g) gruende[x] = gruende.GetValueOrDefault(x) + 1; if (t == 0) break; }
             geschrieben += ich.Schreibtage;
         }
         Console.WriteLine($"       {tage} Tage in {halte} Sprüngen, {geschrieben:0} Tage geschrieben; " + string.Join(", ", gruende.OrderByDescending(x => x.Value).Select(x => $"{x.Key} {x.Value}"))); Ist.Wahr(tage > halte * 1.2, "es überspringt etwas"); Ist.Wahr(geschrieben > 10, "die Dauerliste gilt"); Ist.Wahr(gruende.Count >= 6, "viele verschiedene Gründe");
