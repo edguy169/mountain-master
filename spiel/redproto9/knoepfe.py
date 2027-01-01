@@ -118,30 +118,47 @@ VOR={'start':_start,'einstellungen':_einst,'ziel':_ziel,'gegend':_gegend,'klappl
      'heimat':_heimat,'aussehen':_aussehen,'talent':_talent,'charakter':_charakter,'packliste':_packliste,'abenteuerziel':_abenteuerziel,'proviant':_proviant}
 
 # Auf der Tour: einmal hinspielen, speichern, danach jedes Mal laden
-async def _expedition(s):await A.losgehen(s)
+async def _expedition(s):await A.losgehen(s,frei=True)
 async def _expedition_gross(s):
-    await s.klick(css='[data-merk=neue_tour]',nach='ziel');await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');await A.art(s,4);await s.klick(css=F,nach='team')
+    await s.klick(css='[data-merk=neue_tour]',nach='ziel');await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');await A.art(s,4);await s.klick(merk='tod1');await s.klick(css=F,nach='team')
     for n in range(6):
         if await s.g.locator('.mitglied').count()<6:await s.klick(css='.dazu .gross >> nth=1')
     await weiter(s,'packliste');await s.klick(css=F);await s.g.wait_for_function('["expedition","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
     for _ in range(4):
         if await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':await s.irgendwohin(merk='antwort0')
-async def _planung(s):await A.losgehen(s);await s.klick(merk='navplanung',nach='planung')
-async def _berg(s):await A.losgehen(s);await s.klick(merk='jetzt0_0',nach='berg')
-async def _frage(s):await A.losgehen(s);await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage')
+async def _planung(s):await A.losgehen(s,frei=True);await s.klick(merk='navplanung',nach='planung')
+async def _berg(s):await A.losgehen(s,frei=True);await s.klick(merk='jetzt0_0',nach='berg')
+async def _frage(s):await A.losgehen(s,frei=True);await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage')
 async def _abenteuer(s):
-    await zu_ziel(s,1);await weiter(s,'team','proviant');await s.klick(css=F);await s.g.wait_for_function('["abenteuer","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
+    await zu_ziel(s,1);await s.klick(merk='tod1');await weiter(s,'team','proviant');await s.klick(css=F);await s.g.wait_for_function('["abenteuer","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
     for _ in range(3):
         if await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':await s.irgendwohin(merk='antwort0')
 TOUR={'expedition':_expedition,'expedition_gross':_expedition_gross,'planung':_planung,'berg':_berg,'frage':_frage,'abenteuer':_abenteuer}
 
+# Seiten, zu denen man etwas spielen muss
+async def _route(s):await zu_ziel(s);await s.klick(merk='in_3d',nach='route');await s.berg(60)
+async def _linie(s):await _route(s);await s.klick(merk='vorschlagen',nach='linie')
+async def _einsatz(s):
+    await _expedition_gross(s);await s.klick(merk='einteilen',nach='morgen')
+async def _berg3d(s):await A.losgehen(s,frei=True);await s.klick(merk='in_3d',nach='berg3d')
+async def _blatt(s):await _berg(s);await s.klick(css='.heute .weiter',nach='blatt')
+async def _bericht(s):
+    await A.losgehen(s,frei=True)
+    for _ in range(120):
+        w=await s.g.evaluate('document.body.getAttribute("data-steht")')
+        if w=='bericht':return
+        c={'expedition':'[data-merk=jetzt0_0], [data-merk=ereignis]','berg':'[data-merk=spiel2], [data-merk^=wahl]:not([disabled])','frage':'[data-merk=antwort0]'}.get(w)
+        await s.irgendwohin(css=c)
+async def _frage_beenden(s):await A.losgehen(s,frei=True);await s.klick(merk='menue',nach='menue');await s.klick('Quit',nach='rueckfrage')
+async def _karriere(s):await s.klick(merk='karriere',nach='karriere')
+async def _kindheit(s):await _karriere(s);await s.klick(merk='kindheit',nach='kindheit')
+VOR.update({'route':_route,'linie':_linie,'morgen':_einsatz,'berg3d':_berg3d,'blatt':_blatt,'bericht':_bericht,'rueckfrage':_frage_beenden,'karriere':_karriere,'kindheit':_kindheit})
 async def herstellen(fe,lage,stand,saat):
     if lage in VOR:
         s=await fe.neu(saat);await VOR[lage](s)
     else:
-        s=await fe.neu(saat)
-        f=stand
-        shutil.copy(f,fe.ordner+'/spielstand.json');await s.g.reload();await s.steht('start');await s.malen(False)
+        d=tempfile.mkdtemp(prefix='r9k_');shutil.copy(stand,d+'/'+os.path.basename(stand))   # vor dem Start des Kerns
+        s=await fe.neu(saat,ordner=d)
         await s.klick(css='[data-merk=laden]');await fe.ruhe()
     await fe.ruhe();return s
 
@@ -153,7 +170,7 @@ async def lage(fe,name,saat='1'):
         s=await fe.neu(saat);await TOUR[name](s);await fe.ruhe();vorher=await fe.sehen()
         t=await fe.speicher()
         if t is None:print(name,'speichert nicht von Hand');return erg
-        stand=f'{KN}/{name}.stand.json';open(stand,'w').write(t)
+        d=f'{KN}/{name}_stand';os.makedirs(d,exist_ok=True);stand=d+'/'+os.path.basename(A.stand(fe.ordner));open(stand,'w').write(t)
         await herstellen(fe,name,stand,saat);nachher=await fe.sehen();erg['laden']=dict(vorher=(vorher['seite'],vorher['ueber']),nachher=(nachher['seite'],nachher['ueber']),text_gleich=vorher['text']==nachher['text'],vorher_text=vorher['text'],nachher_text=nachher['text'])
     await herstellen(fe,name,stand,saat);basis=await fe.sehen();erg['seite']=basis['seite'];erg['text']=basis['text']
     ursprung=None
@@ -184,7 +201,8 @@ async def lage(fe,name,saat='1'):
                 for _ in range(3):
                     n=await fe.sehen()
                     if n['seite']==vor['seite'] and not n['ueber']:break
-                    c=fe.g.locator('#ueber:not([hidden]) .kreuz, [data-merk=zurueck], .seil .weiter, [data-merk=nav'+{'expedition':'expedition','planung':'planung','berg':'berg'}.get(vor['seite'],'expedition')+']')
+                    c=fe.g.locator('#ueber:not([hidden]) .kreuz')
+                    if not await c.count():c=fe.g.locator('[data-merk=zurueck], .seil .weiter, [data-merk=nav'+{'planung':'planung','berg':'berg'}.get(vor['seite'],'expedition')+']')
                     if not await c.count():break
                     zur=await c.first.get_attribute('data-merk');await c.first.click(timeout=8000);await fe.ruhe()
                 n=await fe.sehen()
