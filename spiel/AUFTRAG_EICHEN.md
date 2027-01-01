@@ -431,3 +431,7 @@ Die Karten sind fertig bis auf den Manaslu (G1, KARTEN-S 10). Gleich anfangen mi
 7. Nach jeder Runde Tabelle hochladen: was geändert, warum, vorher, nachher.
 
 Bericht `spiel/BERICHT_EICHEN_Q.md`.
+
+**Übergabe (23:18 Uhr):** S4e hatte EICHEN-O schon angefangen und lädt seinen Stand hoch. S4c und 5G beginnen sofort mit Lesen und Nachstellen und ändern Programmstellen erst, wenn in `BRUECKE.md` steht, was S4e erledigt hat. Steht dort nach einer Stunde noch nichts, fangen sie mit dem an, was auf main sichtbar offen ist.
+
+S4c: Bericht `spiel/BERICHT_EICHEN_P.md`. 5G: Bericht `spiel/BERICHT_FIX14_C.md`.
