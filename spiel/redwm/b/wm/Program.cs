@@ -10,7 +10,10 @@ switch (args[0])
     case "lauf": Lauf.Zeige(Z(1, 150), Z(2, 1), Z(3, 3), Enum.Parse<Art>(args[4])); break;
     case "geld": Geldlauf.Zeige(Z(1, 150), Z(2, 1), Z(3, 3), Enum.Parse<Art>(args[4])); break;
     case "viele": Viele.Lauf(Z(1, 150), Z(2, 1), Z(3, 4), Z(4, 10)); break;
+    case "kili": Kili.Zeige(Z(1, 150), Z(2, 1), Z(3, 1995)); break;
+    case "kredit": Kreditprobe.Zeige(Z(1, 150), Z(2, 1)); break;
     case "lang": Lang.Lauf(Z(1, 200), Z(2, 1), Z(3, 2000)); break;
+    case "zufall": Zufallsspiel.Lauf(Z(1, 150), Z(2, 1), Z(3, 1985), args.Length > 4); break;
     case "welt":
     {
         var k = Weltprobe.Neu(Z(1, 300), Z(2, 1), mitSpieler: true);

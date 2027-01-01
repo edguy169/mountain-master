@@ -15,7 +15,22 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 
 ### 4.2 (B) Ohne Seiten plant die eigene Figur wie alle, beim Geld aber nicht
 - Art 1. `PlanungSpieler.cs` und `Planungsthema.cs` behandeln den Spieler ohne Seiten wie jeden anderen. `Geldthema.IstSpieler` fragt nicht nach den Seiten. Darum gibt es für die eigene Figur weder den Wechsel auf sparsam noch das Flicken nach fernen Touren (`GeldAusruestung.cs:237`), und sie kann beides auch nicht selbst wählen, solange die Seiten fehlen.
-- Noch einzeln nachzustellen: Flicken, Versicherung, Kredit (bis dahin Verdacht).
+- Noch einzeln nachzustellen: Flicken, Versicherung (bis dahin Verdacht).
+
+### 4.3 (B) Die Bank leiht der eigenen Figur am Anfang viel weniger als derselben Figur ohne Spieler
+- Art 1. Konzept „Was als Monatslohn zählt“: alle Einnahmen der letzten 12 Monate, geteilt durch 12.
+- Nachstellen: `WM_LAND=GERMAN dotnet Wm.dll kredit 150 1`.
+- Erwartet: gleicher Rahmen. Bekommen (5 Jahre, Student mit gleichem Lohn): Februar 1963 294 M gegen 3.529 M, Juli 1963 1.524 gegen 3.529, Februar 1964 3.289 gegen 3.529.
+- Ursache: `Karriere/Geld/GeldKredit.cs` Banklohn. Spieler: Summe der Buchungen der letzten 12 Monate. Andere: heutiger Lohn, sofort voll.
+- Wo noch: derselbe Lohn trägt den Wohnungskauf (`BesterKredit`) und `TrautSichKredit`. Auch nach einem Wechsel des Berufs zu erwarten (noch nicht nachgestellt).
+- Vorschlag (Entscheidung nötig): für beide gleich rechnen, und wer noch keine 12 Monate im Spiel ist, bekommt den heutigen Lohn als Vorgeschichte.
+
+### 4.4 (B) Mit Kredit und Schulden bekommt nur die eigene Figur einen neuen Kredit
+- Art 1. Nachstellen: derselbe Befehl, letzte Zeile je Figur (100 M Kredit, dann eine teure Rettungsrechnung).
+- Bekommen: Spieler bei Konto −60.097 weiter bis 3.148 M auf 5 Jahre, der andere bei −58.981 nichts.
+- Ursache: `GeldKredit.cs` Kreditrahmen sperrt nur, wenn `!IstSpieler(wer)`.
+- Wo noch: im Konzept steht nur die Sperre bei offener Rate, die gilt für beide.
+- Vorschlag (Entscheidung nötig): eine Regel für beide. Ich würde die Sperre für beide streichen, weil sie im Konzept nicht steht.
 
 ## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
 150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
@@ -24,7 +39,7 @@ Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 
 ## Arten
 | Art | Stand |
 |---|---|
-| 1 Sonderweg Spieler | in Arbeit, 2 Funde |
+| 1 Sonderweg Spieler | in Arbeit, 4 Funde |
 | 2 nur an einer Stelle behoben | offen |
 | 9 angezeigt gegen gerechnet | in Arbeit, 1 Fund |
 | 17 Reihenfolge | offen |

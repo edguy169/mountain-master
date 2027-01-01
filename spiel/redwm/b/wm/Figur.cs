@@ -9,6 +9,7 @@ public static class Figur
         n.SetzeHeimat(land, kern.Anlage.Namen.Orte(land).First());
         n.Alter = int.Parse(Environment.GetEnvironmentVariable("WM_ALTER") ?? "20");
         n.Frau = Environment.GetEnvironmentVariable("WM_FRAU") == "1";
+        if (n.Frau) n.WuerfleAussehen(kern.Wuerfel);
         return n.Fertig(kern.Kartei, kern.Wuerfel).Nummer;
     }
 }
