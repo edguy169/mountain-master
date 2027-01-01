@@ -49,8 +49,18 @@ public sealed partial class Spielwerte
     private void StelleTour(DateOnly tag, bool neu)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, Gepackt().Any(l => l.Ausstattung.Hat(Teil.Seil))); var g = _kern.Gelaende!; if (_z.Abstieg.Length > 0) ab = _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg); int gipfel = _kern.GipfelVon(auf);
-        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil, flaschenplan: _z.Flaschenplan, uhr: _z.Losgehzeit); gr.Bescheid = _z.Bescheid; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
+        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil, flaschenplan: _z.Flaschenplan, uhr: _z.Losgehzeit); gr.Bescheid = _z.Bescheid; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); TraegerMit(gr, g.Z[linie.Start], tag, neu); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
         tour.Beginne(gr); UebeEin(); tour.Spielweise = _kern.Voreinstellung(gr.Leute.First(l => l.Nummer == _t.Ich), auf, ab, gr.Beginn);
+    }
+
+    /// <summary>
+    /// Auch im Alpinstil dürfen bis zu zwei Hochträger mit (P29, FIX-13, Fund 67). Sie gehen den ganzen Weg mit und tragen ihren Teil, deshalb zählt die Tour danach als unterstützt (P126).
+    /// </summary>
+    private void TraegerMit(Entscheiden.Berggruppe gr, double basis, DateOnly tag, bool neu)
+    {
+        if (_z.Stil != Leiten.Expeditionsart.Alpinstil || !MitTraegern || _z.Hochtraeger <= 0 || gr.Leute.Count < 2) return;
+        var ht = neu || _t.Traeger.Count == 0 ? _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), basis, tag, _kern.LandDerSeite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)) : _t.Traeger.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).Select(n => _kern.Mitglied(n, Ausstattung.Neueste(_kern.Welt!.Jahr, Hochtraegerregeln.Ausruestung.ToArray()))).ToList();
+        _t.Traeger = ht.Select(h => h.Nummer).ToList(); if (ht.Count == 0) return; double essen = gr.Leute.Average(l => l.Rationen), kg = (gr.Leute.Sum(l => l.Geher.LastKg) + ht.Count * essen * _kern.Lagerregeln.RationKg) / (gr.Leute.Count + ht.Count); foreach (var h in ht) h.Rationen = essen; gr.Leute.AddRange(ht); foreach (var l in gr.Leute) l.Geher.LastKg = kg;
     }
 
     /// <summary>Sie gehen los, ab hier läuft die Tour in Szenen.</summary>

@@ -47,7 +47,7 @@ public sealed partial class Spielwerte
     private Expeditionsart[] MoeglicheStile => Weisen.Where(a => a is not (Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung) || GibtHochtraeger(_z.Berg)).ToArray();
     private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
-    private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
+    private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung || _z.Stil == Expeditionsart.Alpinstil && GibtHochtraeger(_z.Berg);
     private static readonly string[] Worumnamen = { "seite.worum_gipfel", "seite.worum_route", "seite.worum_beides", "seite.worum_egal" };
     /// <summary>Gipfel und Route haben je ein eigenes Gewicht (P183). Am Berg zählt das höhere (P170), ob man die Route wechselt, hängt am Abstand der beiden.</summary>
     private (Kern.Entscheiden.Zielgewicht Gipfel, Kern.Entscheiden.Zielgewicht Route) Gewichte => _z.Worum switch
@@ -59,13 +59,13 @@ public sealed partial class Spielwerte
     };
     private Kern.Entscheiden.Zielgewicht Wichtigkeit => (Kern.Entscheiden.Zielgewicht)Math.Max((int)Gewichte.Gipfel, (int)Gewichte.Route);
     private bool MitFlaschen => Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
-    private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
+    private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : a == Expeditionsart.Alpinstil ? (0, 2) : (0, 0);
 
     private void SetzeStil(Expeditionsart a)
     {
         // Blättern ändert nichts, was man vorher gewählt hat: Jeder Stil merkt sich seine Hochträger, „frei“ kommt wieder, und wer bei Solo nicht mitkäme, wartet (FIX-13, Fund 43)
         var (bisher, war) = (_z.Stil, MitTraegern); if (war && _z.Hochtraeger > 0) _z.HochtraegerJe[bisher] = _z.Hochtraeger; _z.Stil = a; var (von, bis) = Traeger(a);
-        _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.HochtraegerJe.GetValueOrDefault(a, a == Expeditionsart.Unterstuetzt ? 4 : 20), von, bis);
+        _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.HochtraegerJe.GetValueOrDefault(a, a == Expeditionsart.Unterstuetzt ? 4 : a == Expeditionsart.Alpinstil ? 0 : 20), von, bis);
         if (a == Expeditionsart.AlleinOhneSeil) { if (bisher != a) _z.FreiVorher = _z.Frei; _z.Frei = true; } else if (bisher == Expeditionsart.AlleinOhneSeil) _z.Frei = _z.FreiVorher;                      // ohne Seil heißt immer frei (P126)
         if (_z.Teams.Count == 0) return; var ich = _z.Teams[0]; if (Allein) { ich.Geparkt.AddRange(ich.Leute.Skip(1)); ich.Leute.RemoveRange(Math.Min(1, ich.Leute.Count), Math.Max(0, ich.Leute.Count - 1)); } else { ich.Leute.AddRange(ich.Geparkt); ich.Geparkt.Clear(); }          // allein heißt nur man selbst
     }

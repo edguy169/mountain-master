@@ -85,4 +85,20 @@ public static class Fix13BKnoepfeTests
         using (var t = new GanzeTour(4)) { Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, new(Nanga, Berg, "Rupal", 1975, 6, "Camps and fixed ropes", false, 2)); } finally { Spieltest.Stufe = null; } t.Klick("los"); Ist.Gleich(Seitennamen.Frage, Hier(t), "hier gibt es keinen Plan mit Lagern"); Ist.Wahr(!S(t.Werte["titel"]).Contains("no place", StringComparison.Ordinal), "und nicht, weil kein Platz wäre: " + S(t.Werte["titel"])); }
         using (var t = new GanzeTour(4)) { Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, new(Nanga, Berg, "Rakhiot", 1975, 6, "Siege", false, 6)); } finally { Spieltest.Stufe = null; } int pack = t.Werte["lager"]!.AsArray().Count; t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); Console.WriteLine($"       auf der Packseite {pack} Lager, am Berg {Ex(t).Letztes}"); Ist.Wahr(Math.Abs(pack - Ex(t).Letztes) <= 1, "dieselbe Zahl"); }
     }
+
+    /// <summary>67: Im Alpinstil darf man bis zu zwei Hochträger mitnehmen, wo es welche gibt. Sie gehen mit, tragen mit, und die Tour zählt danach als unterstützt.</summary>
+    [Pruefung]
+    public static void Fund_67_Alpinstil_mit_Hochtraegern()
+    {
+        const string Imja = "massiv_01_everest"; using (var t = new GanzeTour(3))
+        {
+            t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", Imja), ("berg", "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE")); for (int i = 0; i < 9 && Spieltest.Zeile(t, "stil") != "Alpine style"; i++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1)); Ist.Gleich("0", Spieltest.Zeile(t, "traeger"), "zuerst keine"); var werte = new List<string>(); for (int i = 0; i < 3; i++) { werte.Add(Spieltest.Zeile(t, "traeger")); t.Klick("zeile_aendern", ("zeile", "traeger"), ("richtung", 1)); } Ist.Folge(new[] { "0", "1", "2" }, werte, "höchstens zwei"); t.Klick("zeile_aendern", ("zeile", "traeger"), ("richtung", -1));
+            Ist.Gleich("2", Spieltest.Zeile(t, "traeger"), "zwei"); t.Klick("weiter"); t.Klick("weiter"); t.Klick("los"); while (Hier(t) == Seitennamen.Frage) { var a = t.Werte["antworten"]!.AsArray().Select(S).ToList(); if (a.Count == 1) break; t.Klick("antwort", ("nr", 0)); }
+            if (t.Kern.Bergtour is not { } tour) { Console.WriteLine("       " + S(t.Werte["titel"])); Ist.Wahr(false, "die Tour beginnt"); return; } var g = tour.Gruppen[0]; int ht = g.Leute.Count(l => l.Wer.Hochtraeger is not null); Ist.Gleich(2, ht, "zwei Hochträger gehen mit"); Ist.Gleich(2, tour.Verlauf.Hochtraeger, "und stehen als Hochträger in der Tour"); Ist.Wahr(g.Leute.All(l => Math.Abs(l.Geher.LastKg - g.Leute[0].Geher.LastKg) < 1e-6), "alle tragen gleich viel"); Console.WriteLine($"       {g.Leute.Count} Leute, jeder {g.Leute[0].Geher.LastKg:0.0} kg");
+            t.Lade(); Ist.Gleich(2, t.Kern.Bergtour!.Gruppen[0].Leute.Count(l => l.Wer.Hochtraeger is not null), "auch nach dem Laden");
+            for (int i = 0; i < 1500 && Hier(t) != Seitennamen.Bericht; i++) { if (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); else if (Hier(t) == Seitennamen.AmBerg) { var w = t.Werte["wahl"]!.AsArray().Where(q => q!["geht"]!.GetValue<bool>()).ToList(); t.Klick("wahl", ("nr", (w.FirstOrDefault(q => S(q!["art"]).Length == 0) ?? w[0])!["nr"]!.DeepClone())); } else if (!Druecke(t, "Go home", "Set out")) t.Klick("vorspulen", ("wie", "tag")); }
+            Ist.Gleich(Seitennamen.Bericht, Hier(t), "die Tour geht bis zum Bericht"); string bericht = string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}")); Console.WriteLine("       " + bericht[..Math.Min(600, bericht.Length)]);
+        }
+        using (var t = new GanzeTour(3)) { t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_09_yosemite"), ("berg", Spieltest.ElCap)); Ist.Wahr(t.Werte["zeilen"]!.AsArray().All(z => S(z!["id"]) != "traeger"), "wo es keine gibt, fehlt die Zeile"); }
+    }
 }
