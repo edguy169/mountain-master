@@ -70,3 +70,19 @@ F25 B Expedition endet ohne Ansage mit "Too dangerous" (Tag davor "Good weather 
 F26 C "We can see you, says the radio." obwohl Funk "No". Code: Leiten/ExpeditionLager.cs 255. (g16)
 F27 B Everest Februar, erster Bildschirm am Basislager: kein "Go on", "You stand in a blind alley", Essen 13 Tage bei 32 Nächten Plan, danach Tod durch Kälte im eigenen Basislager (nur Biwaksack, kein Zelt). (g17, g18)
 F28 C Bericht "Injuries and frostbite: none" trotz erfrorener Zehen, weil Tote nicht mitzählen. Code: Szenen/Tourende.cs 57, Expedition SpielwerteExpedition.cs 510. (g18)
+
+## Spiele 21 bis 24
+21. g21 Saat 233, K2 Januar 1988 allein: Sturm, Knieverletzung, Biwak im Sturm (Warnung übergangen), geladen gleich, umgekehrt, Bericht.
+22. g22 Saat 241, Mönch 1966 zu zweit: eigene Linie gemalt, "Nordrippe Eins", unterwegs auf Lauper-Route umgeplant, Warnung übergangen, geladen gleich, umgekehrt, Bericht.
+23. g23 Saat 1067, Matterhorn Juli 1965: Linie gemalt, "Linker Grat", "Save for later", nach Neustart weg. Keine ganze Tour.
+24. g24 Saat 1067, Matterhorn Juli 1965 zu dritt: Linie "Kurzer Grat", los, Warnungen übergangen, unterwegs verlängert (31/60 auf 69 Felder), geladen gleich, umgekehrt, Bericht.
+
+## Funde aus Spiel 21 bis 24
+F29 C Feld für den Routennamen zeigt den Vornamen ("Harry", "Madeleine") statt des getippten Namens; der Name bleibt aber. BergansichtLinien.cs 494 gegen BergSeiten.cs 17. (g22, g23)
+F30 C Karte halb deutsch: "Einmündung der Lauper-Route in the Northeast Ridge" (orte.json massiv_06; daten/namen_am_berg.json 449 nicht angewendet). (g22)
+F31 C Zweimal der Knopf "Wait for better weather" (24 h und 1 h) auf demselben Bildschirm. BergtourEntscheiden.cs 179/181. Auch "Rush through" 13 h länger als "Go on" 9 h (g22, g24 12 h gegen 9 h).
+F32 B Dieselbe eigene Linie: vorher "Level 6, 654 m, 29 Felder", am Berg ohne Änderung "72 Felder, 1.487 m, Level 7, still too hard". Ursache offen. (g22)
+F33 B "Save for later" vor dem Aufbruch wird nicht gespeichert, Menü sagt "Saves by itself"; nach Neustart weg. SpielkernSeiten.cs NachEntscheidung speichert nur bei laufender Tour. (g23)
+F34 C "Nights on the way 13" bei 7 Tagen Essen und "Everything is packed"; kurz davor "About 35 hours, 9 nights". Zu alt 75 und alt 32. (g24)
+F35 C "a storm is coming ... It turns bad from 3 July on": 3 July ist nur wechselhaft, Wetterfeld "from the sky" zeigt So, Mo gut. SpielwerteGrund.cs 37. (g24)
+Zu F09: "The sky opens ..." bei laufendem Sturm (g21); "You are finished. You only go on because stopping would need a decision" nach der Ankunft an der Hütte (g24).
