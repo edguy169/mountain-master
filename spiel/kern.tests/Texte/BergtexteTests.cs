@@ -271,7 +271,7 @@ public static class BergtexteTests
             b = new LadeBericht(); t = Texte.Lade(ordner, b); t.WaehleSprache("de");
             Ist.Gleich("Nachts, X", t.Hole("berg.a_1", ("ort", "X")), "der deutsche Satz");
             Ist.Gleich("At X", t.Hole("berg.a_2", ("ort", "X")), "mit falscher Lücke gilt der englische");
-            Ist.Folge(new[] { "texte.kein_text", "texte.kein_text", "texte.luecken", "texte.unbekannter_schluessel" }, b.Meldungen.Select(m => m.Schluessel).OrderBy(x => x).ToList(), "Hinweise");
+            Ist.Folge(new[] { "texte.kein_text", "texte.kein_text", "texte.luecken", "texte.unbekannter_schluessel" }, b.Meldungen.Where(m => m.Schwere == Schwere.Hinweis).Select(m => m.Schluessel).OrderBy(x => x).ToList(), "Hinweise");
 
             File.Delete(Path.Combine(ordner, "berg.en.json"));
             b = new LadeBericht(); Texte.Lade(ordner, b);

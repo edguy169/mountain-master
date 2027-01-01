@@ -1,12 +1,13 @@
 namespace MountainMaster.Kern;
 
-public enum Schwere { Hinweis, Fehler }
+/// <summary>Hinweis: nur für die Entwickler. Warnung: Das Spiel läuft, aber es fehlt etwas, das sagt die Startseite. Fehler: So kann man nicht spielen.</summary>
+public enum Schwere { Hinweis, Warnung, Fehler }
 
 /// <summary>Eine Meldung beim Laden: welche Datei und was damit ist. Der Text kommt erst bei der Anzeige aus den Sprachdateien (Schlüssel und Werte).</summary>
 public sealed record LadeMeldung(Schwere Schwere, string Datei, TextRef Text)
 {
     public string Schluessel => Text.Schluessel;
-    public override string ToString() => $"{(Schwere == Schwere.Fehler ? "FEHLER" : "Hinweis")} {Datei}: {Text}";
+    public override string ToString() => $"{(Schwere == Schwere.Fehler ? "FEHLER" : Schwere == Schwere.Warnung ? "Warnung" : "Hinweis")} {Datei}: {Text}";
 }
 
 /// <summary>Was beim Start gelesen wurde, wie lange es gedauert hat und was fehlt oder kaputt ist.</summary>
@@ -24,6 +25,11 @@ public sealed class LadeBericht
 
     public void Hinweis(string datei, string schluessel, params (string Name, object Wert)[] werte) =>
         _meldungen.Add(new LadeMeldung(Schwere.Hinweis, datei, TextRef.Von(schluessel, werte)));
+
+    public void Warnung(string datei, string schluessel, params (string Name, object Wert)[] werte) => Dazu(new LadeMeldung(Schwere.Warnung, datei, TextRef.Von(schluessel, werte)));
+    /// <summary>Übernimmt Meldungen von etwas, ohne das das Spiel auch geht, etwa von einer einzelnen Karte. Jede nur einmal.</summary>
+    internal void Warne(IEnumerable<LadeMeldung> andere) { foreach (var m in andere) Dazu(m with { Schwere = Schwere.Warnung }); }
+    private void Dazu(LadeMeldung m) { if (!_meldungen.Any(x => x.Datei == m.Datei && x.Schluessel == m.Schluessel && x.Text.ToString() == m.Text.ToString())) _meldungen.Add(m); }
 
     /// <summary>Hängt an, was ein Teil beim Laden nebenher gemeldet hat.</summary>
     internal void Uebernimm(LadeBericht teil)

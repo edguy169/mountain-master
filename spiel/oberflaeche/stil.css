@@ -629,3 +629,6 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 button.waehlbar { cursor: pointer; border: 1px solid #1E1B16; border-radius: 4px; font: inherit; color: inherit; pointer-events: auto; }
 button.lagerschild.frei, button.wandschild.frei { border-style: dashed; opacity: .85; }
 .wandband.frei { stroke-dasharray: 3 3; }
+
+/* Ein Klick ging nicht, der Satz steht ein paar Sekunden über allem */
+#innen { position: absolute; left: 50%; bottom: 84px; transform: translateX(-50%); z-index: 90; max-width: 620px; margin: 0; padding: 12px 20px; background: var(--tinte); color: var(--rot); border: 1px solid var(--rot); border-radius: 6px; font-size: 17px; cursor: pointer; }

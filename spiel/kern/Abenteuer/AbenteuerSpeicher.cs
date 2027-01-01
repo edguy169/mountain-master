@@ -7,7 +7,7 @@ using MountainMaster.Kern.Notfall;
 namespace MountainMaster.Kern.Abenteuer;
 
 // Das laufende Abenteuer im Spielstand. Körper, Beziehungen und Würfel speichert der Kern an ihren eigenen Stellen.
-// Eine offene Frage steht nicht im Stand: Beim nächsten Tag nach dem Laden kommt sie genauso wieder.
+// Auch eine offene Frage steht darin, mit allem, was zur Wahl steht. Sie noch einmal zu rechnen, hat sie manchmal beantwortet (FIX-13, Fund 18).
 public sealed partial class Abenteuer
 {
     private static JsonArray Feld<T>(IEnumerable<T> x) => new(x.Select(y => (JsonNode?)JsonValue.Create(y)).ToArray());
@@ -20,6 +20,7 @@ public sealed partial class Abenteuer
             ["ziel"] = Karte.Ziel, ["beginn"] = Beginn.DayNumber, ["heute"] = Heute.DayNumber, ["neuland"] = Neuland, ["los"] = Losgegangen, ["dran"] = _dran, ["am_ziel"] = new JsonArray(AmZiel.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.DayNumber)).ToArray()),
             ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g)).ToArray()), ["ereignisse"] = new JsonArray(Ereignisse.Select(e => (JsonNode?)e.Speichern()).ToArray()), ["tage"] = new JsonArray(Tage.Select(t => (JsonNode?)new JsonArray(t.Tag.DayNumber, t.Gruppe, (int)t.Tat, t.VonKm, t.BisKm, t.Stunden)).ToArray()),
         };
+        if (Frage is { } f) o["frage"] = new JsonObject { ["gruppe"] = f.Gruppe, ["anlass"] = (int)f.Anlass, ["wer"] = f.Wer, ["rat"] = f.Rat, ["worum"] = f.Worum, ["wahlen"] = new JsonArray(f.Wahlen.Select(w => (JsonNode?)new JsonArray((int)w.Tat, w.Gefahr, Math.Min(w.Tage, 1e9), w.Meinung)).ToArray()) };
         if (Wasserwahl != Wasserwahl.Fragen) o["wasserwahl"] = (int)Wasserwahl; if (!Schlitten) o["getragen"] = true;
         if (_zusammen.Speichern() is { } z) o["zusammenhalt"] = z; return o;
     }
@@ -51,6 +52,7 @@ public sealed partial class Abenteuer
             if (x["zuletzt"] is JsonObject zu) foreach (var (k, v) in zu) g.Zuletzt[k] = v!.GetValue<int>(); if (x["mitgenommen"] is { } m) g.Mitgenommen.UnionWith(Ganze(m)); if (x["tote"] is { } to) g.Tote.UnionWith(Ganze(to)); if (x["geredet"] is JsonArray ge) foreach (var y in ge) g.Geredet[y![0]!.GetValue<int>()] = y[1]!.GetValue<int>();
             if (x["in_spalte"] is JsonArray sp) foreach (var y in sp) g.InSpalte[y![0]!.GetValue<int>()] = new() { Tiefe = y[1]!.GetValue<double>(), Wand = y[2]!.GetValue<int>(), Versuche = y[3]!.GetValue<int>(), Verletzt = (Unfallfolge)y[4]!.GetValue<int>(), Gehalten = y[5]!.GetValue<bool>(), Gemeldet = y[6]!.GetValue<bool>() }; t.Gruppen.Add(g);
         }
+        if (o["frage"] is JsonObject f) t.Frage = new(f["gruppe"]!.GetValue<int>(), (Lagenart)f["anlass"]!.GetValue<int>(), f["wer"]!.GetValue<int>(), f["wahlen"]!.AsArray().Select(w => new Abenteuerwahl((Abenteuertat)w![0]!.GetValue<int>(), w[1]!.GetValue<double>(), w[2]!.GetValue<double>()) { Meinung = w[3]?.GetValue<string>() }).ToArray(), f["rat"]!.GetValue<int>()) { Worum = f["worum"]?.GetValue<string>() };
         t._zusammen.Laden(o["zusammenhalt"] as JsonObject); return t;
     }
 }

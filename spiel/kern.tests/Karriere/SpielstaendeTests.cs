@@ -47,7 +47,7 @@ public static class SpielstaendeTests
         try
         {
             using (var s = new SeitenTests.Spieler(ordner, 7)) { SpielstandSeitenTests.GeheLos(s, 2); Ist.Wahr(s.Kern.Speichere(), "gespeichert"); }
-            string pfad = SpielstandDatei.Pfad(ordner, SpielstandDatei.Erste); var o = JsonNode.Parse(File.ReadAllText(pfad))!.AsObject(); Ist.Folge(new[] { "version", "art", "angaben", "wuerfel", "stand" }, o.Select(x => x.Key).ToArray(), "Art und Angaben stehen vorn");
+            string pfad = SpielstandDatei.Pfad(ordner, SpielstandDatei.Erste); var o = JsonNode.Parse(File.ReadAllText(pfad))!.AsObject(); Ist.Folge(new[] { "version", "art", "angaben", "wuerfel", "summe", "stand" }, o.Select(x => x.Key).ToArray(), "Art und Angaben stehen vorn");
             o.Remove("art"); o.Remove("angaben"); File.WriteAllText(pfad, o.ToJsonString());      // so sah er vorher aus
             using var n = new SeitenTests.Spieler(ordner, 8); var kern = n.Kern; Ist.Wahr(kern.Spielstaende.Single() is { Kennung: SpielstandDatei.Erste, Art: Spielart.Tour, Lesbar: true, Angaben: null }, "ein alter gilt als Tour");
             Ist.Wahr(kern.LadeStand(SpielstandDatei.Erste) && kern.Werte.TourLaeuft && kern.Art == Spielart.Tour, "und lädt weiter");

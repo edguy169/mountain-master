@@ -1,3 +1,4 @@
+using System.Text.Json.Nodes;
 namespace MountainMaster.Kern.Entscheiden;
 
 /// <summary>Wozu ein Ereignis gehört.</summary>
@@ -22,6 +23,12 @@ public sealed record Ereignisart(string Kennung, Ereignisgruppe Gruppe, bool Hae
 public sealed record Bergereignis(Ereignisart Art, DateOnly Tag, double Uhr, int Feld, IReadOnlyList<int> Beteiligte, IReadOnlyList<object> Werte, IReadOnlyList<int>? Dazu = null, IReadOnlyList<int>? Bemerkt = null)
 {
     public string Kennung => Art.Kennung;
+
+    private static JsonArray? Liste(IReadOnlyList<int>? x) => x is null ? null : new(x.Select(n => (JsonNode?)n).ToArray());
+    private static int[]? Nummern(JsonNode? x) => x?.AsArray().Select(n => n!.GetValue<int>()).ToArray();
+    /// <summary>Für den Spielstand, solange es noch keiner erzählt hat. Ganze Zahlen und Kommazahlen bleiben, was sie sind, eine Kommazahl steht dafür in einer eigenen Klammer.</summary>
+    public JsonArray Speichern() => new(Kennung, Tag.DayNumber, Uhr, Feld, Liste(Beteiligte), new JsonArray(Werte.Select(w => (JsonNode?)(w switch { string s => JsonValue.Create(s), int i => JsonValue.Create(i), _ => new JsonArray(Convert.ToDouble(w, System.Globalization.CultureInfo.InvariantCulture)) })).ToArray()), Liste(Dazu), Liste(Bemerkt));
+    internal static Bergereignis Laden(JsonNode n) => Neu(n[0]!.GetValue<string>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), n[2]!.GetValue<double>(), n[3]!.GetValue<int>(), Nummern(n[4]), n[5]!.AsArray().Select(w => w is JsonArray k ? k[0]!.GetValue<double>() : w!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)w.GetValue<string>() : w.GetValue<int>()).ToArray(), Nummern(n[6]), Nummern(n[7]));
 
     /// <summary>Legt ein Ereignis an und prüft, dass Beteiligte und Werte zur Liste passen.</summary>
     public static Bergereignis Neu(string kennung, DateOnly tag, double uhr, int feld, IReadOnlyList<int>? beteiligte = null, IReadOnlyList<object>? werte = null, IReadOnlyList<int>? dazu = null, IReadOnlyList<int>? bemerkt = null)

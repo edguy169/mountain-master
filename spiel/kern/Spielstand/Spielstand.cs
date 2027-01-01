@@ -37,6 +37,10 @@ public sealed class Spielstand
     [JsonPropertyName("art"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? ArtImStand { get; set; }
     [JsonPropertyName("angaben"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public Standangaben? Angaben { get; set; }
     [JsonPropertyName("wuerfel")] public Zufall.ZustandsDaten? Wuerfel { get; set; }
+    /// <summary>Prüfsumme über <see cref="Stand"/>. Fehlt darin später etwas, gilt die Datei als beschädigt, statt dass es still neu angelegt wird (FIX-13, Fund 129). Ältere Stände haben keine.</summary>
+    [JsonPropertyName("summe"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? Summe { get; set; }
+    /// <summary>Passt der Inhalt zur Prüfsumme?</summary>
+    [JsonIgnore] public bool Heil { get; set; } = true;
     [JsonPropertyName("stand")] public JsonObject Stand { get; set; } = new();
 
     [JsonIgnore] public Spielart Art { get => ArtAus(ArtImStand); set => ArtImStand = value == Spielart.Karriere ? "karriere" : "tour"; }

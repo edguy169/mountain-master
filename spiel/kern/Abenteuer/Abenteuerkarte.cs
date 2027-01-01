@@ -100,19 +100,23 @@ public sealed class Abenteuerkarte
         return (Path.GetFileName(Path.TrimEndingDirectorySeparator(pfad)), k.RootElement.GetProperty("laenge_km").GetDouble(), r.RootElement.TryGetProperty("anreise", out var a) && a.ValueKind == JsonValueKind.Object && a.TryGetProperty("ab_jahr", out var j) && j.ValueKind == JsonValueKind.Number ? j.GetInt32() : null);
     }
 
+    internal static bool Lesefehler(Exception e) => e is JsonException or IOException or UnauthorizedAccessException or KeyNotFoundException or InvalidOperationException or FormatException or ArgumentException or InvalidDataException;
+    internal static void Warne(LadeBericht? b, string datei, Exception e) { var (k, w) = e is JsonException j ? Texte.KaputtArt("laden.kaputt", "laden.kaputt_stelle", j) : e is KeyNotFoundException ? ("laden.unvollstaendig", Array.Empty<(string, object)>()) : ("laden.nicht_lesbar", new (string, object)[] { ("grund", e.Message) }); b?.Warnung(datei, k, w); }
+
     /// <summary>Alle Abenteuerkarten, die es auf diesem Rechner gibt. Was in daten/abenteuer.json gestrichen ist oder dort fehlt, gibt es nicht.</summary>
     /// <returns>Kennung des Ziels und Pfad des Ordners.</returns>
-    public static IReadOnlyList<(string Ziel, string Name, string Pfad)> Liste(IEnumerable<string> kartenordner, Abenteuerregeln regeln)
+    public static IReadOnlyList<(string Ziel, string Name, string Pfad)> Liste(IEnumerable<string> kartenordner, Abenteuerregeln regeln, LadeBericht? bericht = null)
     {
         var aus = new List<(string, string, string)>();
         foreach (string o in kartenordner)
         {
-            string datei = Path.Combine(o, "index.json"); if (!File.Exists(datei)) continue; using var ix = JsonDocument.Parse(Dateizugriff.LiesAlles(datei));
-            foreach (var e in ix.RootElement.EnumerateArray())
+            string datei = Path.Combine(o, "index.json"); if (!File.Exists(datei)) continue; JsonElement ix; try { using var d = JsonDocument.Parse(Dateizugriff.LiesAlles(datei)); ix = d.RootElement.Clone(); } catch (Exception e) when (Lesefehler(e)) { Warne(bericht, Path.GetFileName(o) + "/index.json", e); continue; } if (ix.ValueKind != JsonValueKind.Array) continue;
+            foreach (var e in ix.EnumerateArray()) try
             {
-                if (!e.TryGetProperty("art", out var art) || art.GetString() != "Abenteuer" || e.GetProperty("ordner").GetString() is not { } ordner) continue; string pfad = Path.Combine(o, ordner), kopf = Path.Combine(pfad, "karte.json"); if (!File.Exists(kopf)) continue;
+                if (e.ValueKind != JsonValueKind.Object || !e.TryGetProperty("art", out var art) || art.GetString() != "Abenteuer" || e.GetProperty("ordner").GetString() is not { } ordner) continue; string pfad = Path.Combine(o, ordner), kopf = Path.Combine(pfad, "karte.json"); if (!File.Exists(kopf)) { if (Directory.Exists(pfad)) bericht?.Warnung(ordner + "/karte.json", "laden.fehlt"); continue; }
                 using var k = JsonDocument.Parse(Dateizugriff.LiesAlles(kopf)); string ziel = k.RootElement.GetProperty("ziel").GetString()!; if (regeln.Gibt(ziel) && aus.All(x => x.Item1 != ziel)) aus.Add((ziel, k.RootElement.GetProperty("name").GetString()!, pfad));
             }
+            catch (Exception x) when (Lesefehler(x)) { Warne(bericht, (e.ValueKind == JsonValueKind.Object && e.TryGetProperty("ordner", out var wo) ? wo.ToString() : Path.GetFileName(o)) + "/karte.json", x); }          // Eine kaputte Karte fehlt in der Auswahl, das Spiel startet trotzdem (FIX-13, Fund 20)
         }
         return aus;
     }

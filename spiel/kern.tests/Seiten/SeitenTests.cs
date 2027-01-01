@@ -12,9 +12,9 @@ public static class SeitenTests
     {
         public readonly Spielkern Kern;
         public readonly List<JsonObject> Antworten = new();
-        public Spieler(string? ordner = null, long start = 1)
+        public Spieler(string? ordner = null, long start = 1, string? wurzel = null)
         {
-            Kern = new Spielkern(Ort.Wurzel(), start, null, ordner);
+            Kern = new Spielkern(wurzel ?? Ort.Wurzel(), start, null, ordner);
             Kern.Starte();
             Kern.Bruecke.AnOberflaeche += t => Antworten.Add(JsonNode.Parse(t)!.AsObject());
         }

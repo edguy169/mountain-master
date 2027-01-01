@@ -72,9 +72,13 @@ public sealed class Texte
                 t._de.Remove(schluessel);
             }
         }
+        foreach (string name in Gebaut) if (!File.Exists(Path.Combine(ordner, name + ".json")) && name is not (Grundsprache or "de") && !(name.EndsWith("." + Grundsprache, StringComparison.Ordinal) && !name.StartsWith("karriere", StringComparison.Ordinal) && name != "gegenden." + Grundsprache)) bericht.Warnung($"texte/{name}.json", "laden.fehlt");
         t.Berg = Bergtexte.Lade(ordner, bericht); t.Abenteuer = Bergtexte.Lade(ordner, bericht, "abenteuer");
         return t;
     }
+
+    /// <summary>Die Sprachdateien, die es gab, als das Spiel gebaut wurde. Fehlt später eine, sagt es die Startseite (FIX-13, Fund 130).</summary>
+    public static IReadOnlyList<string> Gebaut { get; } = typeof(Texte).Assembly.GetCustomAttributes(typeof(System.Reflection.AssemblyMetadataAttribute), false).Cast<System.Reflection.AssemblyMetadataAttribute>().FirstOrDefault(a => a.Key == "Sprachdateien")?.Value?.Split(',', StringSplitOptions.RemoveEmptyEntries) ?? Array.Empty<string>();
 
     /// <summary>Texte aus dem Speicher, für Tests.</summary>
     public static Texte Aus(IDictionary<string, string> en, IDictionary<string, string>? de = null)
@@ -101,15 +105,15 @@ public sealed class Texte
         string anzeige = $"texte/{kuerzel}.json";
         var leer = new Dictionary<string, string>(StringComparer.Ordinal);
         string pfad = Path.Combine(ordner, kuerzel + ".json");
-        void Melde(string schluessel, params (string, object)[] w) { if (fehlendIstFehler) b.Fehler(anzeige, schluessel, w); else b.Hinweis(anzeige, schluessel, w); }
+        void Melde(string schluessel, params (string, object)[] w) { if (fehlendIstFehler) b.Fehler(anzeige, schluessel, w); else b.Warnung(anzeige, schluessel, w); }
         if (!File.Exists(pfad)) { Melde("laden.fehlt"); return leer; }
         byte[] roh;
         try { roh = File.ReadAllBytes(pfad); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Melde("laden.nicht_lesbar", ("grund", e.Message)); return leer; }
         b.DateienGelesen++;
         b.BytesGelesen += roh.Length;
-        // Deutsch darf leer sein, dann gilt Englisch. Ohne Englisch gäbe es im ganzen Spiel keinen Text
-        void Leer() { if (fehlendIstFehler) b.Fehler(anzeige, "laden.leer"); }
+        // Ist Deutsch leer, gilt Englisch. Ohne Englisch gäbe es im ganzen Spiel keinen Text
+        void Leer() => Melde("laden.leer");
         if (roh.Length == 0) { Leer(); return leer; }
         try
         {

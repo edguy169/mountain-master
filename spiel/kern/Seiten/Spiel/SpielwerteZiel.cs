@@ -63,22 +63,30 @@ public sealed partial class Spielwerte
 
     private void SetzeStil(Expeditionsart a)
     {
-        _z.Stil = a; var (von, bis) = Traeger(a); _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.Hochtraeger, a == Expeditionsart.Unterstuetzt && _z.Hochtraeger == 0 ? 4 : a == Expeditionsart.Belagerung && _z.Hochtraeger < 13 ? 20 : von, bis);
-        if (a == Expeditionsart.AlleinOhneSeil) _z.Frei = true;                      // ohne Seil heißt immer frei (P126)
-        if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
+        // Blättern ändert nichts, was man vorher gewählt hat: Jeder Stil merkt sich seine Hochträger, „frei“ kommt wieder, und wer bei Solo nicht mitkäme, wartet (FIX-13, Fund 43)
+        var (bisher, war) = (_z.Stil, MitTraegern); if (war && _z.Hochtraeger > 0) _z.HochtraegerJe[bisher] = _z.Hochtraeger; _z.Stil = a; var (von, bis) = Traeger(a);
+        _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.HochtraegerJe.GetValueOrDefault(a, a == Expeditionsart.Unterstuetzt ? 4 : 20), von, bis);
+        if (a == Expeditionsart.AlleinOhneSeil) { if (bisher != a) _z.FreiVorher = _z.Frei; _z.Frei = true; } else if (bisher == Expeditionsart.AlleinOhneSeil) _z.Frei = _z.FreiVorher;                      // ohne Seil heißt immer frei (P126)
+        if (_z.Teams.Count == 0) return; var ich = _z.Teams[0]; if (Allein) { ich.Geparkt.AddRange(ich.Leute.Skip(1)); ich.Leute.RemoveRange(Math.Min(1, ich.Leute.Count), Math.Max(0, ich.Leute.Count - 1)); } else { ich.Leute.AddRange(ich.Geparkt); ich.Geparkt.Clear(); }          // allein heißt nur man selbst
     }
+    /// <summary>Jetzt steht fest, dass er allein geht. Wer wartete, ist nicht mehr dabei.</summary>
+    private void SchickeGeparkteHeim() { foreach (var t in _z.Teams) { foreach (int n in t.Geparkt) { _z.Woher.Remove(n); if (_kern.Kartei.Finde(n) is { } k) _kern.Kartei.Entferne(k); } t.Geparkt.Clear(); } }
 
     // ---- Wählen -------------------------------------------------------------------------------------------------------------------
 
     private void NimmBerg(Reiseberg b)
     {
-        _z.Berg = b.Id; _z.BergOffen = false; _z.Anweg = 0; _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; if (!MoeglicheStile.Contains(Weise(_z.Stil))) SetzeStil(Expeditionsart.Alpinstil);
+        MerkeBerg(); var routen = Routen(b); var war = _z.JeBerg.GetValueOrDefault(b.Id); if (war is not null && routen.All(r => r.Id != war.Route)) war = null;
+        _z.Berg = b.Id; _z.BergOffen = false; _z.Anweg = 0; _z.ErstAnsehen = war?.ErstAnsehen ?? false; _z.Linien.Gewaehlt = war?.Linie; _z.Abstieg = war?.Abstieg ?? ""; _z.Route = war?.Route ?? (routen.FirstOrDefault(r => r.Wichtig == "A") ?? routen[0]).Id;
+        var stil = _z.Stilwunsch ?? _z.Stil; if (MoeglicheStile.Contains(Weise(stil))) { _z.Stilwunsch = null; if (stil != _z.Stil) SetzeStil(stil); } else { _z.Stilwunsch = stil; SetzeStil(Expeditionsart.Alpinstil); }
     }
+    /// <summary>Was an diesem Berg eingestellt ist. Eine Route, die nur wegen des Jahres einspringt, zählt nicht.</summary>
+    private void MerkeBerg() { if (_z.Berg.Length > 0 && !_z.BergOffen && _z.Bergwunsch.Length == 0) _z.JeBerg[_z.Berg] = new() { Route = _z.Route, Linie = _z.Linien.Gewaehlt, ErstAnsehen = _z.ErstAnsehen, Abstieg = _z.Abstieg }; }
     /// <summary>Gegenden, in denen man in diesem Jahr eine Route kennt.</summary>
     private IReadOnlyList<Reisegebiet> Gebiete => _ziele!.Gebiete.Where(g => g.Ab <= _z.Jahr && (Kinderwahl is null && !Eigen || Berge(g).Count > 0)).ToArray();
     private void NimmGebiet(Reisegebiet g, int? jahr = null, string? berg = null)
     {
-        if (jahr is { } j) { _z.Gebiet = g.Karte; _z.Berg = ""; _z.Linien.Gewaehlt = null; SetzeJahr(j); } _z.Gebiet = g.Karte; var berge = Berge(g); NimmBerg(berge.FirstOrDefault(b => b.Id == berg) ?? berge[0]);
+        MerkeBerg(); _z.Bergwunsch = _z.Routenwunsch = ""; if (jahr is { } j) { _z.Gebiet = g.Karte; _z.Berg = ""; _z.Linien.Gewaehlt = null; SetzeJahr(j); } _z.Gebiet = g.Karte; var berge = Berge(g); NimmBerg(berge.FirstOrDefault(b => b.Id == berg) ?? berge[0]);
         foreach (var t in _z.Teams.Skip(1)) (t.Berg, t.Route) = (_z.Berg, _z.Route);
     }
     /// <summary>Berge, auf die man in diesem Jahr eine Route kennt.</summary>
@@ -86,7 +94,7 @@ public sealed partial class Spielwerte
 
     private void SetzeJahr(int jahr)
     {
-        if (jahr == _z.Jahr) return; VerschiebeAlter(jahr);
+        if (jahr == _z.Jahr) return; if (_z.Bergwunsch.Length == 0 && _z.Berg.Length > 0 && !_z.BergOffen) { MerkeBerg(); (_z.Bergwunsch, _z.Routenwunsch) = (_z.Berg, _z.Route); } VerschiebeAlter(jahr); if (_z.Bergwunsch.Length > 0 && Berge(Gebiet).FirstOrDefault(b => b.Id == _z.Bergwunsch) is { } w && Routen(w).Any(x => x.Id == _z.Routenwunsch)) { NimmBerg(w); _z.Bergwunsch = _z.Routenwunsch = ""; }
         if (!Berge(Gebiet).Any(b => b.Id == _z.Berg)) { NimmBerg(Berge(Gebiet)[0]); }
         var r = Routen(Berg); if (_z.Linien.Gewaehlt is { Eigene: false }) _z.Linien.Gewaehlt = null; if (r.All(x => x.Id != _z.Route)) _z.Route = (r.FirstOrDefault(x => x.Wichtig == "A") ?? r[0]).Id;      // die Route bleibt, wenn es sie in diesem Jahr schon gibt
         foreach (var t in _z.Teams.Skip(1)) PasseZielAn(t);
@@ -95,7 +103,7 @@ public sealed partial class Spielwerte
     private void VerschiebeAlter(int jahr)
     {
         int um = jahr - _z.Jahr; if (um == 0) return; _z.Jahr = jahr;
-        foreach (var k in _z.Teams.SelectMany(t => t.Leute).Select(K)) { k.Geburtstag = k.Geburtstag.AddYears(um); k.Entstanden = jahr; if (k.Wahl is { } w && _kern.Anlage.Frisuren(k.Frau, jahr) is var f && !f.Contains(w.Frisur)) k.Wahl = w with { Frisur = f[0] }; }
+        foreach (var k in _z.Teams.SelectMany(t => t.Leute.Concat(t.Geparkt)).Select(K)) { k.Geburtstag = k.Geburtstag.AddYears(um); k.Entstanden = jahr; if (k.Wahl is { } w && _kern.Anlage.Frisuren(k.Frau, jahr) is var f && !f.Contains(w.Frisur)) k.Wahl = w with { Frisur = f[0] }; }
     }
     private void PasseZielAn(TeamStand t) { var b = Berge(Gebiet).FirstOrDefault(x => x.Id == t.Berg) ?? Berg; if (t.Berg != b.Id) (t.Berg, t.Route) = (b.Id, ""); if (Routen(b) is var r && r.All(x => x.Id != t.Route)) t.Route = r[0].Id; }
 
@@ -112,6 +120,7 @@ public sealed partial class Spielwerte
         if (KannAufZeit && !OhneRoute && !_z.BergOffen) { l.Add(Zeile("zeit", "seite.zeit_zeile", JaNein(_z.AufZeit))); if (_z.AufZeit) l.Add(Zeile("", "seite.zeit_bestzeile", Bestwort, 0)); }
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
+        if (!MitLagern) l.Add(Zeile("los", "seite.ziel_los", Loswort(_z.Losgehzeit), Loszeiten.Select(Loswort), Array.IndexOf(Loszeiten, _z.Losgehzeit)));
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); l.Add(Zeile("bescheid", "seite.ziel_bescheid", JaNein(_z.Bescheid))); }
         if (!_z.BergOffen && Abstiegsrouten(b) is { Count: > 0 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Select(r => r.Name).Prepend(T("seite.abstieg_selbst")), wege.ToList().FindIndex(r => r.Id == _z.Abstieg) + 1));
         l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
@@ -153,6 +162,7 @@ public sealed partial class Spielwerte
     public void ZielAendern(string zeile, int richtung)
     {
         Sicher(); if (_t.Laeuft || EigenAendern(zeile, richtung)) return; if (zeile == "art") { WechsleArt(); return; } if (IstAbenteuer) { AbenteuerAendern(zeile, richtung); return; }
+        if (zeile is "gebiet" or "berg" or "ausgang" or "route") _z.Bergwunsch = _z.Routenwunsch = ""; else if (zeile is "stil" or "solo" or "freisolo") _z.Stilwunsch = null;
         switch (zeile)
         {
             case "gebiet": NimmGebiet(Naechstes(Gebiete, Gebiet, richtung)); break;
@@ -164,9 +174,10 @@ public sealed partial class Spielwerte
             case "stil": SetzeStil(Naechstes(MoeglicheStile, Weise(_z.Stil), richtung)); break;
             case "solo": if (Weise(_z.Stil) == Expeditionsart.Alpinstil) SetzeStil(Allein ? Expeditionsart.Alpinstil : Expeditionsart.Allein); break;
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
-            case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
+            case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); _z.HochtraegerJe[_z.Stil] = _z.Hochtraeger; } break;
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "zeit": if (KannAufZeit) _z.AufZeit = !_z.AufZeit; break;
+            case "los": if (!MitLagern) _z.Losgehzeit = Naechstes(Loszeiten, _z.Losgehzeit, richtung); break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
             case "bescheid": _z.Bescheid = !_z.Bescheid; break;
@@ -177,6 +188,9 @@ public sealed partial class Spielwerte
         }
     }
 
+    /// <summary>Wann sie am ersten Tag losgehen: wann die Figur es für richtig hält, oder zu einer vollen Stunde (Auftrag FIX-13, Entscheidung zum Alleingang).</summary>
+    private static readonly int?[] Loszeiten = Enumerable.Range(0, 24).Select(h => (int?)h).Prepend(null).ToArray();
+    private string Loswort(int? h) => h is { } x ? Fmt.Uhr(x) : T("seite.ziel_los_selbst");
     private JsonObject Routenzeile(bool mitErst)
     {
         var r = Routen(Berg); var alle = r.Select(x => Routenname(x.Id)!).ToList(); if (mitErst) alle.Add(T("seite.route_erst_ansehen")); bool eigen = _z.Linien.Gewaehlt is not null; if (eigen) alle.Add(Zielname);
@@ -195,7 +209,7 @@ public sealed partial class Spielwerte
 
     public void ZielWuerfeln()
     {
-        Sicher(); if (_t.Laeuft) return; if (IstAbenteuer) { AbenteuerWuerfeln(); return; } int jahr = (int)W.RandInt(Weltjahr.Erstes, Weltjahr.Letztes); NimmGebiet(W.Choice(_ziele!.Gebiete.Where(g => g.Ab <= jahr).ToList()), jahr); _z.Monat = (int)W.RandInt(1, 12); NimmBerg(W.Choice(Berge(Gebiet).ToList())); _z.Route = W.Choice(Routen(Berg).ToList()).Id;
+        Sicher(); if (_t.Laeuft) return; if (IstAbenteuer) { AbenteuerWuerfeln(); return; } int jahr = (int)W.RandInt(Weltjahr.Erstes, Weltjahr.Letztes); NimmGebiet(W.Choice(_ziele!.Gebiete.Where(g => g.Ab <= jahr).ToList()), jahr); _z.Monat = (int)W.RandInt(1, 12); NimmBerg(W.Choice(Berge(Gebiet).ToList())); _z.Route = W.Choice(Routen(Berg).ToList()).Id; _z.Linien.Gewaehlt = null; _z.ErstAnsehen = false;
     }
 
     // ---- Für die 3D-Ansicht -------------------------------------------------------------------------------------------------------
@@ -225,7 +239,7 @@ public sealed partial class Spielwerte
 
     public void RouteNehmen(Planlinie linie)
     {
-        if (_t.Laeuft) { if (KannWechseln) PackeFuer(linie); else PlaneUm(linie); return; } _z.ErstAnsehen = false; _z.BergOffen = false; _z.Anweg = 0; NimmLinie(linie);      // wer am 3D-Berg eine Linie plant, hat den Berg gewählt
+        if (_t.Laeuft) { if (KannWechseln) PackeFuer(linie); else PlaneUm(linie); return; } _z.Bergwunsch = _z.Routenwunsch = ""; _z.ErstAnsehen = false; _z.BergOffen = false; _z.Anweg = 0; NimmLinie(linie);      // wer am 3D-Berg eine Linie plant, hat den Berg gewählt
     }
     private void NimmLinie(Planlinie linie)
     {
