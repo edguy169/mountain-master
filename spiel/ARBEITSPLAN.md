@@ -50,3 +50,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **15:20 Uhr:** 5D abgegeben und angenommen, `BERICHT_REDWM.md` auf `redwm`, 82 Punkte (8 schwer, 43 mittel, 31 klein). Damit ist die Prüfung des World Mode Kerns fertig, die Liste ist der Auftrag zum Beheben. Fragen 1 bis 4 wie vorgeschlagen. Frage 5 (161 Annahmen) geht der Betreuer durch und legt nur vor, was man im Spiel merkt.
 
 **16:20 Uhr:** S6 mit Teil D fertig, angenommen (Prüfungen grün). WM-LEUTE hat bis 15:58 hochgeladen, der Bericht zur Nacharbeit fehlt noch. WM-ZEIT, Teil B: alle Seiten gebaut, Bericht noch Zwischenstand. 5F arbeitet am Prototyp (`BERICHT_REDPROTO_7F.md`), doppelt zu 5H, soll mit den zwei Funden zur Kindheit abgeben.
+
+**16:25 Uhr, Prompts ausgegeben:** S4e (EICHEN-N, Regeln), G1 (KARTEN-S 8), 5D (Gegenprüfer am Prototyp, beginnt mit 1, 8 und 7F). 5F hat abgegeben und ist frei.
