@@ -57,14 +57,44 @@ K	rechnet	spieler	nachweis	notiz
 387	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
 388	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
 389	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+390	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+391	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+392	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+393	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+394	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+395	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+396	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+397	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+398	ja	Vorhaben-Seite, fünf Träume zur Wahl	Seiten/Karriere/VorhabenSeite.cs:38-43	
+399	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
 400	ja	ja (Ziele auf der Vorhabenseite)	Planung/PlanungZiele.cs:228 Fasse Sammlungen; PlanungSaison.cs:164 Projekte	
+401	ja	Frage ob noch	Planung/PlanungSpieler.cs:50-53	
+402	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+403	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327, FrageSchneller	
+404	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
+405	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
 406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
 407	ja	Auswahl der Träume	BERICHT_FIX11 K F5	behoben, nicht nachgemessen
+408	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+409	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+410	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
 411	halb	entfällt (beim Spieler wählt er selbst)	daten/bedeutung_des_kletterns.json; PlanungSaison.cs:52 DarfFehlen; GeldBeruf BerufVerbautTour	Lebensinhalt wechselt nicht schon bei jeder verbauten Tour, nur beim Traum
 412	ja	ja (Beruf auf der Seite Arbeit)	Geld/Geldregeln.cs Berufswuerfel	
+413	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
 414	ja	entfällt (Spieler hat keine Halbrente)	BERICHT_FIX11 K F22, Ruhm/RuhmKarriere.cs	behoben
+415	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+416	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+417	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+418	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+419	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+420	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
 421	ja	Planen zeigt Termine	Planung/PlanungSaison.cs:93-103	behoben (F7)
+422	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+423	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
 424	ja	entfällt	daten/planung.json passt_nach_luft, projekt_luft_ab	behoben (F6)
+425	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+426	halb	Vorschlag mit Wann, Dauer, Kosten, ohne Begründung und ohne Mitkommende	Seiten/Karriere/PlanenSeite.cs:55-56	Fund N-VORSCHLAG
+427	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
 428	ja	halb (Seite sagt nichts von der Verschiebung)	Geld/GeldUrlaub.cs:102-125, PlanenSeite.cs:99	Fund N-STUDIUM
 429	ja	ja	Planung/PlanungSaison.cs:256 Wochenendziele	
 430	ja	ja (Seite Arbeit mit Gründen)	Geld/GeldBeruf.cs:134 DarfBeruf; Seiten/Karriere/ArbeitSeite.cs	
@@ -75,20 +105,36 @@ K	rechnet	spieler	nachweis	notiz
 435	ja	entfällt	GeldJahresfrage.cs JahreBisProfi	
 436	ja	entfällt	GeldJahresfrage.cs KlettergeldImMonat, KletterNeu	
 437	halb	entfällt	GeldJahresfrage.cs Rat	unter 1 Jahr erst große Tour noch zu prüfen
+438	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
 439	ja	entfällt (Spieler wählt auf der Seite Wohnung)	Geld/GeldHaushalt.cs:340-356; Planung/PlanungSaison.cs:352 WillUmziehen	
 440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
 441	ja	ja (Seite Arbeit)	Geld/GeldJahresfrage.cs Rat	
+442	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
 443	ja	Frage ob Traum noch gilt	Planung/PlanungZiele.cs:251,284	behoben (F15)
 444	ja	Frage mit Auswahl, wenn der Platz weg ist	Karriere/Expeditionen/Genehmigungen.cs:90-140	
+445	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+446	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+447	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+448	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
+449	ja	Planen- und Vorhaben-Seite	früher nachgelesen (Stimmt); PlanenSeite.cs, VorhabenSeite.cs	-
 450	ja	entfällt (geschieht von selbst, sichtbar auf der Karte)	Welt/Lernen.cs:58 Vorbeigehen	
 451	ja	fehlt: kein Knopf zum Bild- oder Buchkauf	Geld/GeldAusruestung.cs:282 BestelleBild nur von PlanungRoute.cs:130 aufgerufen	Fund N-BILDKAUF
+452	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+453	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
 454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
+455	halb	Antwort des Gefragten sichtbar	Beziehungen/Tricks.cs:124 (beim Fragen nach dem Berg); Geld/GeldAusruestung.cs:294-309 (beim Bild nicht)	Klein: Fragen nach einem Bild verrät nichts
 456	ja	halb (Figur sagt den Satz zu den Griffen nicht)	Welt/Wissensregeln.cs:119	Fund N-GRIFFSATZ
 457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
+458	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+459	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+460	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
+461	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
 462	ja	Frage nach der Tour, Zimmer wird abgebucht	Planung/PlanungSpieler.cs:117-125; daten/weiterziehen.json 60+100 mal Landeskosten	
 463	ja	Frage bleiben, weiter, heim	Planung/PlanungSpieler.cs:101-112	behoben (F19)
+464	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
 465	ja	Frage bei Abwerben	BERICHT_FIX11 K F8 (1.069 Mal in 18 Jahren)	behoben
 466	ja	Frage mit Wortbruch	Planung/PlanungMitkommen.cs:137ff; BERICHT_FIX11	
+467	ja	Planen-Seite, Spieler wählt selbst	früher nachgelesen (Stimmt); PlanenSeite.cs	-
 468	halb	nein, wird für den Spieler entschieden	Zeit/ZeitthemaBerg.cs:276-285, Planung/PlanungRoute.cs:30, Ruhm/RuhmEreignisse.cs:35	Fund N-KONKURRENZ; nur Erster wird geprüft, allein und schneller nicht
 469	ja	entfällt (Antworten der anderen)	Planung/PlanungMitkommen.cs:33 Antwort	Anteile nicht nachgemessen
 470	halb	nur weiter versuchen oder abbrechen	Seiten/Spiel/SpielwerteExpedition.cs:249; SpielwerteZurueck.cs:75 (anderer Berg nur außerhalb der Karriere); Leiten/ExpeditionSpaehen.cs:111-129	Fund N-ZEIT
@@ -100,43 +146,144 @@ K	rechnet	spieler	nachweis	notiz
 476	ja	Antwort kommt als Nachricht	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
 477	ja	Liste der Fragbaren	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
 478	ja	Nachricht und Frage beim Abwerben	BERICHT_FIX11 K F8	behoben, nicht nachgemessen
+479	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+480	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+481	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
 482	halb	halb (Gründe sieht man auch bei Fremden)	Seiten/Karriere/LeitenSeite.cs:37	Grund nicht erst ab Sympathie 68
+483	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+484	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
 485	ja	halb (nur als Eingeladener, nicht als Leiter)	Expeditionen/Einladen.cs:95-190	Fund N-BEDINGUNG
 486	ja	halb (Leiter kann nichts versprechen)	Expeditionen/Einladen.cs:39-43	Fund N-BEDINGUNG
 487	ja	ja	Expeditionen/Einladen.cs:158	
 488	ja	entfällt	Leiten/ExpeditionMorgen.cs:216,251	
+489	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
+490	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
 491	ja	ja (Meldung je Geber)	Geld/GeldGeber.cs:419 TopfZurueck	
 492	ja	halb (Umbuchen geschieht von selbst mit Gebühr)	Expeditionen/Genehmigungen.cs:154	
+493	ja	Einladen über Personen-, Leiten- und Hallen-Seite, Rückfragen als Karte	Seiten/Karriere/PersonReden.cs:39, LeitenSeite.cs:37, HalleSeite.cs:74; Fragen expeditionen/fehlt, leer, gegenangebot	siehe N-BEDINGUNG
 494	ja	Personenseite nach Plan fragen	Beziehungen/Tricks.cs:144-176, Seiten/Karriere/PersonReden.cs:111	behoben (F4)
 495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
+496	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
+497	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
 498	ja	entfällt	Beziehungen/Tricks.cs:32,66; BERICHT_FIX11 K F14	behoben
+499	halb	Der Weg Gegen die Absprache (weitererzählen, zur Rede stellen) entsteht nie	MerkeTrick mit GegenDieAbsprache nur in kern.tests; Beziehungen/Tricks.cs:315-318; Text frage_zur_rede_gegendieabsprache nie erreichbar	Fund N-ABSPRACHE
+500	halb	Keine Warnung und Rückfrage vor dem Brechen einer Absprache am Berg	Seiten/Spiel/SpielwerteExpedition.cs:410 (Gipfelteam ohne Hinweis auf Versprochene); Leiten/ExpeditionMorgen.cs:248-257	Fund N-ABSPRACHE
+501	halb	Figur sagt ihre Meinung erst nach der Tat, mit Strafe	Beziehungen/Tricks.cs:72-76 (GegenDieArt); Knopf ohne Hinweis PersonReden.cs:57; Zweifel an fremder Auskunft vorhanden (Text berg_passt_nicht)	Fund N-MEINUNG
+502	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
 503	ja	ja	Beziehungen/Tricks.cs Beschuldige	
+504	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+505	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+506	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+507	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+508	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+509	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+510	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+511	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+512	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+513	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+514	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+515	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+516	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 517	ja	entfällt (Warnung beim Planen über Worte)	Beziehungen/Privatleben.cs MonatMitPartner	nur gelesen, nicht nachgerechnet
+518	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+519	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+520	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 521	ja	entfällt	daten/geld.json kind_unterhalt; Geld/GeldHaushalt.cs:77	nur gelesen
+522	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+523	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+524	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+525	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 526	ja	ja (Frage mitkommen)	Beziehungen/Privatleben.cs:625-645 PostenFuer	
+527	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+528	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+529	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+530	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+531	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+532	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+533	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+534	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+535	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+536	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+537	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+538	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+539	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+540	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 541	halb	fehlt: kein Kredit aufs Haus wählbar	Geldstufe.KreditAufsHaus wird nirgends erzeugt (Planung/PlanungSaison.cs:77)	Fund N-HAUS
 542	ja	Frage zusammenziehen, Knopf Familie	Beziehungen/Privatleben.cs:296, FamilieSeite.cs:37	behoben (F16)
+543	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+544	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+545	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 546	fehlt	fehlt: am Berg kein Knopf für die Frage	Seiten/Karriere/FamilieSeite.cs:37 ist der einzige Weg	Fund N-ANTRAG
+547	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
+548	ja	Familien- und Personen-Seite, Wochenplan, Antwortkarten; Partner sagt wie es steht, Familie warnt beim Planen	Seiten/Karriere/FamilieSeite.cs:26-75, PlanenSeite.cs:81, FahrtSeite.cs:30, WocheSeite.cs:57-58; Beziehungen/Privatleben.cs:600 (Gefahr), :135 (Geld)	-
 549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
-557	ja	Meldung welche Kinder mitkommen	Beziehungen/Privatleben.cs:461, Leute/LeuteKinder.cs:52	behoben (F17)
+552	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+553	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+554	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+555	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+556	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+557	halb	Kind wählbar, aber wenn es nicht will oder unter 7 ist passiert still nichts; Zwingen unmöglich	Seiten/Karriere/WocheSeite.cs:59; Leute/LeuteKinder.cs:84-92; Beziehungen/Privatleben.cs:457-461; Versuch redwm/k2/K2Probe_Kind.cs.txt	Fund N-KIND
+558	halb	Das Kind entscheidet selbst; Zwang kann beim Spieler nie vorkommen	Leute/LeuteKinder.cs:98-106; KindMitnehmen nie mit gezwungen gerufen (Privatleben.cs:461)	Fund N-KIND
+559	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+560	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+561	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+562	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+563	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+564	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+565	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+566	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
 567	ja	Ende-Seite Weiterspielen	kern.tests Weiterspielen 7 in Ordnung 0 rot (dotnet run ... tests --filter Weiterspielen)	
 568	ja	Knopf mit Kind weiterspielen	Seiten/Karriere/EndeSeite.cs:27; Prüfung wie K567	
+569	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+570	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
 571	ja	Mentorfrage auf der Personenseite	Beziehungen/Mentor.cs:23-66, daten/mentor.json	Anteile sind Sache fürs Eichen
+572	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+573	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+574	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+575	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+576	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
 577	ja	entfällt	Beziehungen/Mentor.cs:23-66	Anzahl der Paare nicht nachgemessen
+578	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
 580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
 581	ja	entfällt	Wert/Wertregeln.cs:186-189	
+582	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 583	ja	entfällt	Wert/Leistung.cs Stufenrechnung.FremdesFixseil	
+584	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+585	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 586	ja	entfällt	Wert/Leistung.cs InDerWand, Wiederholung, Verbunden	
+587	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 588	ja	entfällt	Wert/Leistung.cs Rekordart FreiRoute, RangRoute, Zeit	
+589	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 590	ja	ergibt sich am Berg	Ruhm/RuhmWertung.cs:145-178 Direttissima	behoben (F9), nicht nachgemessen
 591	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
 592	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
+593	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 594	ja	entfällt	Wert/Leistung.cs Gipfelleistung.Frei, Stufenrechnung.Stelle	
 595	ja	entfällt	Wert/Wertregeln.cs:69 FreiJeBegehung, FreiBergMehr	
+596	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+597	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+598	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+599	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+600	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+601	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+602	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+603	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+604	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+605	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+606	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+607	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+608	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+609	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+610	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+611	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+612	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 613	ja	entfällt	kern.tests/Karriere/Ruhm/VermarktungTests.cs:28	Grundwerte in der Prüfung vorgegeben, Herzog nicht nachgerechnet
+614	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+615	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+616	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 617	halb	kein Wahlbedarf	bekannt aus früherem Bericht (F10)	nur Anzeige
 618	halb	entfällt	bekannt aus früherem Bericht (F21)	
 619	ja	erfährt News und Profil	früher gelesen und bestätigt	Spielerseite nur gelesen
@@ -146,20 +293,47 @@ K	rechnet	spieler	nachweis	notiz
 623	ja	Seiten Berg und Hall of Fame	früher gerechnet	
 624	ja	Schalter und Namensfeld	früher gelesen	
 625	ja	entfällt	früher gelesen	
+626	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
 627	ja	News	BERICHT_FIX11 K F23	behoben, nicht nachgemessen
+628	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+629	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+630	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+631	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+632	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+633	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+634	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+635	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+636	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+637	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
 638	halb	als Eingeladener sichtbar, als Leiter nicht wählbar	Expeditionen/Einladen.cs:86; kein Aufruf von SetzeRechte außer in Prüfungen	Fund N-RECHTE
 639	halb	nein, Stufe setzt das Spiel	Geld/GeldRechte.cs:14-27, Geld/GeldregelnGeber.cs:88-93	Fund N-RECHTE
 640	halb	nein, Nachverhandeln wird nie aufgerufen	Geld/GeldRechte.cs:47 VerhandeltRechte ohne Aufrufer (nur kern.tests)	Fund N-RECHTE
 641	ja	Frage trotzdem veröffentlichen	Ruhm/RuhmVermarktung.cs:229; Prüfung Vermarktung 6 in Ordnung 0 rot	
+642	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
 643	ja	Vertragsfrage, Arbeit-Seite	Geld/GeldGeber.cs:297; Prüfung GeldgeberTests 15 in Ordnung 0 rot	
 644	ja	entfällt	Geld/GeldregelnGeber.cs:70-72	
 645	ja	Beträge in den Angeboten	Geld/GeldregelnGeber.cs:73; Prüfung Vermarktung	
 646	ja	Vertragsfrage mit Vorschuss	Geld/GeldGeber.cs:26,297	
+647	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+648	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
 649	ja	Ende-Seite mit Rückblick und Weiterspielen	Prüfung Weiterspielen 7 in Ordnung 0 rot; EndeSeite.cs	behoben (F1)
 650	ja	Knopf Aufhören	Prüfung Weiterspielen 7 in Ordnung 0 rot	behoben
+651	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+652	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+653	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+654	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
 655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
 656	ja	Frage zum Comeback nur für Spieler siehe K668	früher gelesen	
 657	ja	Spieler wird nie in Halbrente gesetzt	Planung/PlanungSpieler.cs:49	
+658	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+659	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+660	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
 661	halb	entfällt	bekannt (EICHEN)	
+662	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
 663	ja	entfällt	Ruhm/RuhmKarriere.cs:169 HalbrenteZiel Gewichte	Anteile der Tabelle nicht nachgemessen
+664	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+665	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+666	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
 667	ja	Mentorfrage über Personenseite	Leute/LeuteStart.cs:92-106, daten/hall_of_fame_lebende.json 20 Halbrente 2 Rente	
+668	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+669	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)

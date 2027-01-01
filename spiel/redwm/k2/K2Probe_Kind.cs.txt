@@ -1,0 +1,57 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Seiten;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests;
+
+public static class K2Probe
+{
+    private static IEnumerable<JsonObject> Knoepfe(GanzeTour t)
+    {
+        var w = t.Werte; IEnumerable<JsonNode?> L(JsonNode? n) => n as JsonArray ?? new JsonArray(); foreach (var k in L(w["reiter"]).Concat(L(w["oben"]))) yield return k!.AsObject();
+        foreach (var b in L(w["bloecke"])) { if (b!["hin"] is JsonObject h) yield return h; foreach (var k in L(b["knoepfe"]).Concat(L(b["wahl"]).SelectMany(x => L(x!["knoepfe"]))).Concat(L(b["zeilen"]).SelectMany(z => L(z!["knoepfe"]).Append(z["klick"])))) if (k is JsonObject o) yield return o; }
+    }
+    private static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+
+    [Pruefung]
+    public static void K2_Kind_im_Wochenplan()
+    {
+        using var t = new GanzeTour(9001, k => Karrierestart.Bringe(k, "klein"), Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        var liste = Karriere.Fix11.Innen.Feld<List<int>>(k.Leben(ich), "Kinder");
+        foreach (int alter in new[] { 3, 8, 8, 9 })
+        {
+            var geboren = k.Heute.AddYears(-alter).AddDays(-30);
+            liste.Add(geboren.DayNumber); k.Leute.MerkeKind(ich, liste.Count, geboren);
+        }
+        for (int i = 1; i <= liste.Count; i++) Console.WriteLine($"Kind {i}: {k.Leute.Kind(ich, i)}");
+
+        void Behalte() { if (Knoepfe(t).Any(y => y["id"]!.GetValue<string>() == "behalten")) { t.Klick("knopf", ("id", "behalten")); Weg(t); } else Console.WriteLine("   (kein Behalten)"); }
+        void Vor(int tage) { var bis = k.Heute.AddDays(tage); for (int i = 0; i < 60 && k.Heute < bis; i++) { foreach (var q in k.Fragen.Offen.ToList()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); k.Weiter(bis.DayNumber - k.Heute.DayNumber); } }
+        var faelle = new HashSet<string>();
+        for (int runde = 0; runde < 40 && faelle.Count < 4; runde++)
+        {
+            foreach (var (knopf, nr) in new[] { ("w8", 1), ("w9", 2), ("w10", 3), ("w11", 4) })
+            {
+                var vor = k.Leute.Kind(ich, nr)!; string fall = vor.Alter < 7 ? "unter7_" + vor.Will : "ab7_" + vor.Will;
+                if (faelle.Contains(fall)) continue;
+                t.Zeig(Karriereseitennamen.Woche); Weg(t); t.Klick("knopf", ("id", "feld5_0")); Weg(t);
+                var x = Knoepfe(t).First(x => x["id"]!.GetValue<string>() == knopf);
+                if (x["grund"]!.GetValue<string>().Length > 0) continue;
+                faelle.Add(fall);
+                var von = k.Heute; t.Klick("knopf", ("id", knopf)); Weg(t); Behalte(); Vor(8);
+                var nach = k.Leute.Kind(ich, nr)!;
+                Console.WriteLine($"FALL {fall}: {von} Knopf frei, Kind {nr} alter {vor.Alter} will {vor.Will}. Bis {k.Heute}: Stufen {vor.Stufen} -> {nach.Stufen}, weitere {nach.WeitereTouren}");
+                t.Zeig(Karriereseitennamen.Tagebuch); Weg(t);
+                var postt = ""; foreach (var s2 in new[] { Karriereseitennamen.Post, Karriereseitennamen.Familie }) { t.Zeig(s2); Weg(t); postt += " " + string.Join(" / ", t.Werte.ToJsonString().Split('"').Where(z => z.Contains("your kid", StringComparison.OrdinalIgnoreCase)).Distinct().Take(3)); } Console.WriteLine("   Post/Familie zum Kind: " + postt); t.Zeig(Karriereseitennamen.Tagebuch); Weg(t);
+                Console.WriteLine("   Tagebuch zum Kind: " + string.Join(" / ", t.Werte.ToJsonString().Split('"').Where(z => z.Contains("your kid", StringComparison.OrdinalIgnoreCase)).Distinct().Take(5)));
+                // Samstag wieder frei machen
+                t.Zeig(Karriereseitennamen.Woche); Weg(t); t.Klick("knopf", ("id", "feld5_0")); Weg(t); var r = Knoepfe(t).First(y => y["text"]!.GetValue<string>() == "Rest"); t.Klick("knopf", ("id", r["id"]!.GetValue<string>())); Weg(t); Behalte();
+            }
+            Vor(31);
+        }
+    }
+}
