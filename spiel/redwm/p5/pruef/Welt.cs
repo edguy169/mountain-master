@@ -27,7 +27,7 @@ public static class Bau
             if (leben == "jung") n.Alter = n.AlterWahl.Min();
             if (leben == "alt") n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - 45)).First();
             if (leben == "familie") n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - 28)).First();
-            if (leben == "frau") n.Frau = true;
+            if (leben == "frau") { n.Frau = true; n.Aussehen = n.Aussehen with { Frisur = kern.Anlage.Frisuren(true, 1963)[0], Bart = "", Gesicht = n.Aussehen.Gesicht }; }
             n.WuerfleName(kern.Wuerfel); n.VerteilePunkte(kern.Wuerfel);
         }
         catch (Exception e) { Console.WriteLine("Erstellung: " + e.Message); }
