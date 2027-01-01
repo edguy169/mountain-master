@@ -85,9 +85,10 @@ public abstract class Blattseite : Karriereseite
     /// <summary>Wie eine Route heißt. Eine Linie, die noch keiner geklettert ist, hat keinen Namen, dann steht da, in welcher Seite des Bergs sie liegt.</summary>
     protected string Routenname(string ziel, string route)
     {
-        if (route.Length == 0) return T("karriere_tour.route_offen"); if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen; 
-        // Auf der Karte heißt sie so wie später am Berg, erst danach gilt der Name aus dem Buch
-        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Name; if (Kern.Werte.Routenname(route) is { Length: > 0 } buch) return buch; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
+        if (route.Length == 0) return T("karriere_tour.route_offen");
+        // Zuerst heißt sie so wie später am Berg, das Tourenbuch kennt dieselbe Route manchmal unter einem anderen Namen
+        if (Kern.Werte.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch) return buch; if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen;
+        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
     }
 
     /// <summary>Was das aufgeklebte Foto zeigen soll (Merkliste 55): die Karte, den Berg und die Linie. Ohne Karte bleibt der Umriss der Route, und gibt es auch den nicht, steht nichts da.</summary>

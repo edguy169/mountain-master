@@ -31,8 +31,20 @@ internal static class Karrierestart
             case "tour": { var (k, ich, fr) = Welt(kern); Fahre(k, Plane(k, ich, t.Length > 1 ? t[1] : Matterhorn, Fahrtart.Tour, fr[0], ich)); return k; }
             case "expedition": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000); var f = Plane(k, ich, t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
             case "fuehrer": { var (k, _, _) = Welt(kern, Berufe.Bergfuehrer); foreach (var d in new[] { DayOfWeek.Friday, DayOfWeek.Saturday, DayOfWeek.Sunday }) k.Kalender.SetzeWochentag(d, new Tagesplan(new Tat("arbeit"))); for (int i = 0; i < 400 && !(Fuehrung(k) is { Skikurs: false } f && k.Zeit.HatKarte(f.Ziel)); i++) { k.Weiter(1); Antworte(k); } return k; }
+            // Ein Angebot einer Firma am Everest (P166), 1996 und gleich angekommen
+            case "firma":
+            {
+                var (k, ich, _) = Welt(kern, Berufe.Bergfuehrer, 20000, 9); foreach (var x in k.Fahrten.Alle.ToArray()) if (x.Stand == Fahrtstand.Geplant) k.Verteiler.Schritt(() => k.Fahrten.SageAb(x, Platzgrund.Wetter)); k.Fragen.Offen.ToList().ForEach(q => k.Fragen.Beantworte(q.Nr, q.OhneAntwort));
+                Springe(k, new DateOnly(1996, 3, 1)); var weg = kern.Teamregeln.Firmen.Wege.First(w => w.Seite is not null && w.Ziel is not null && w.Route is not null); Karriere.Fix11.Innen.Tue(k, k.Expeditionen, "FuehrtFirma", ich, weg.Ziel!, weg.Route!, new DateOnly(1996, 4, 1)); Fahre(k, k.Fahrten.Von(ich).First(x => k.Expeditionen.Firmenfahrt(x.Nr))); return k;
+            }
             default: { var (k, _, _) = Welt(kern); k.Weiter(20); return k; }
         }
+    }
+    /// <summary>Viele Jahre auf einmal, nur für Proben: Der Kalender springt, und alles Vorgemerkte rutscht um gleich viele Tage mit.</summary>
+    private static void Springe(Karrierewelt k, DateOnly tag)
+    {
+        int um = tag.DayNumber - k.Heute.DayNumber; var liste = typeof(Karrierewelt).GetFields(System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).Select(f => f.GetValue(k)).OfType<Vormerkliste>().First(); var tage = Karriere.Fix11.Innen.Feld<SortedDictionary<int, List<Vormerkung>>>(liste, "_tage"); var alt = tage.ToArray(); tage.Clear();
+        foreach (var (t, l) in alt) { foreach (var v in l) Karriere.Fix11.Innen.Setze(v, "<Tag>k__BackingField", v.Tag.AddDays(um)); tage[t + um] = l; } Karriere.Expeditionen.VereinTests.Am(k, tag);
     }
     public static Fuehrung? Fuehrung(Karrierewelt k) => k.Kalender.Am(k.Heute).Erste.Was == "arbeit" ? k.Geld.Fuehrt(k.Spieler, k.Heute) : null;
     public static Fahrt Plane(Karrierewelt k, int ich, string ziel, Fahrtart art, params int[] leute)
@@ -70,6 +82,17 @@ public static class KarriereWegTests
     }
     [Pruefung] public static void Eine_Tour_ueber_die_Knoepfe_von_der_Strasse_bis_wieder_nach_Hause() { foreach (int nr in new[] { 1, 2, 3 }) TourSpielen(nr, "tour"); }
     [Pruefung] public static void Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe() { foreach (int nr in new[] { 4, 5 }) TourSpielen(nr, "expedition"); }
+
+    /// <summary>Für eine Firma am Everest führen (P166, Anfrage 85): mit Kunden, anderen Führern und Hochträgern auf der Karte. Danach sind die Fremden wieder weg.</summary>
+    [Pruefung]
+    public static void Eine_Firmenfahrt_mit_Kunden_auf_der_Karte()
+    {
+        using var t = new GanzeTour(9, k => Karrierestart.Bringe(k, "firma"), Console.Out); var k = t.Kern.Karrierewelt!; var f = k.SpielerAmBerg!; int ich = k.Spieler, leute = t.Kern.Kartei.Alle.Count(), bestand = k.Bestand.Alle.Count(); var g = t.Kern.Teamregeln.Firmen.Everest(k.Heute.Year, t.Kern.Teamregeln.Firmen.Wege.First(w => w.Ziel == f.Ziel && w.Route == f.Route).Seite!); Console.WriteLine($"  {k.Heute} {k.Lage} {f.Stand} bis {f.BergBis} Karte {k.Zeit.HatKarte(f.Ziel)} selbst {!k.Expeditionen.FirmaVonSelbst(f)}"); t.Klick("seite", ("id", Karriereseitennamen.Reise)); if (t.Seite != Karriereseitennamen.Reise) t.Klick("weiter", ("tage", 1)); Zu(t);
+        Druecke(t, "zum_berg"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "gepackt wird wie immer"); Console.WriteLine($"  {k.Heute} {f.Ziel}, {t.Werte["spalten"]!.AsArray().Count - 1} Leute, {g}, fehlt: {string.Join(", ", t.Werte["fehlt"]!.AsArray().Select(x => x!["name"]))}"); Ist.Gleich(g.Kunden + g.FuehrerAusland, t.Werte["spalten"]!.AsArray().Count - 1, "Kunden und Führer"); t.Klick("los"); Ist.Gleich(Seitennamen.Expedition, t.Seite, "im Basislager"); Ist.Wahr(t.Kern.Expedition!.Leute.Count(l => l.Hochtraeger) > 0, "mit Hochträgern");
+        if (t.BisZumBericht()) { Console.WriteLine("  " + string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["name"]}: {z["wert"]}"))); t.Klick("neue_tour"); } k = t.Kern.Karrierewelt!;
+        for (int i = 0; i < 400 && k.Lage != Lebenslage.Zuhause; i++) { if (t.Drueber is not null) { t.Klick("antwort", ("nr", t.Werte["antworten"]!.AsArray().Count - 1)); continue; } Druecke(t, "ankommen"); } var tour = k.Ruhm.TourenVon(ich).LastOrDefault(); Console.WriteLine($"  {k.Heute}, lebt {k.SpielerLebt}, {t.Klicks} Klicks, {tour?.Ausgang}, oben {tour?.Oben.Count}");
+        Ist.Gleich(Lebenslage.Zuhause, k.Lage, "wieder zuhause"); Ist.Gleich(leute, t.Kern.Kartei.Alle.Count() - (k.Bestand.Alle.Count() - bestand), "von den Kunden bleibt niemand in der Kartei");
+    }
 
     /// <summary>Eine Führung, selbst gespielt (P90): Der Lohn kommt aus dem Wochenplan, die Kunden sind danach wieder weg, und niemand ist auf einer Fahrt.</summary>
     [Pruefung]

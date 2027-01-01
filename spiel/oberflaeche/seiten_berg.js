@@ -23,12 +23,13 @@
       h('section', '.bergfeld', null, d.kaputt ? h('div', '.kartelaedt', null, t('seite.alle_3d_kaputt')) : B.platz3d(seite))
     ]), h('div', '.rechtespalte', null, spalte)]);
     if (d.leiste.seiten) return B.rahmen(seite, d.leiste, null, inhalt);
+    if (d.karriere) return [B.kopf(t('seite.alle_nav_planung'), null, 0, s(seite, 'menue')), inhalt];
     return [B.kopf(t('seite.alle_tour_titel'), [t('seite.alle_tour_1'), t('seite.alle_tour_2'), t('seite.alle_tour_3')], 0, s(seite, 'menue')), inhalt];
   }
 
   B.seiten.route = function (d) {
     var r = 'route', aufTour = !!d.leiste.seiten;
-    return rahmen(r, d, t(aufTour ? 'seite.alle_nav_expedition' : 'seite.alle_tour_1'), d.titel, '', [
+    return rahmen(r, d, t(aufTour ? 'seite.alle_nav_expedition' : d.karriere ? 'allgemein.zurueck' : 'seite.alle_tour_1'), d.titel, '', [
       h('section', '.kasten.routen', null, [
         kastenkopf(t('seite.route_bekannt'), d.routen.length || ''),
         h('div', '.liste', { id: 'routen' }, d.routen.length || d.laedt ? d.routen.map(function (x) {

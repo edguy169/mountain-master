@@ -13,6 +13,7 @@ public abstract class BergplanSeite : WerteSeite
             new("leiste", Typ.Objekt, "wie auf den Seiten der Tour, leer vor der Tour"),
             new("laedt", Typ.Wahrheit, "ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer"),
             new("kaputt", Typ.Wahrheit, "ja, wenn sich die Karte nicht laden ließ"),
+            new("karriere", Typ.Wahrheit, "ja im World Mode, dann gehört die Seite zur Planung und nicht zur einzelnen Tour"),
             new("titel", Typ.Text, "Name des Bergs"),
             new("name", Typ.Text, "Vorname der eigenen Figur"),
             new("gesicht", Typ.Objekt, "ihr Kopf"),
@@ -32,6 +33,7 @@ public abstract class BergplanSeite : WerteSeite
         o["leiste"] = W.TourLaeuft ? W.Leiste(Name) : new JsonObject();
         o["laedt"] = q is not null && !offen && !A.Kaputt;
         o["kaputt"] = q is null || A.Kaputt;
+        o["karriere"] = Kern.Karrierewelt is not null;
         o["titel"] = q?.Berg ?? "";
         o["name"] = q?.Name ?? "";
         o["gesicht"] = W.EigenerKopf();

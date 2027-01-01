@@ -1,5 +1,5 @@
 """Die Seiten des World Mode aus Teil B in der echten Oberfläche: Zuhause, Fragen, Planung, Tour planen, Fahrt, Reise, zum Berg und zurück, Führung.
-Aufruf: python3 spiel/probe_oberflaeche.py --nur karriere_ --fotos ORDNER (Teile karriere_heim, karriere_tour, karriere_expedition, karriere_fuehrung), dazu in der Umgebung WM_SPRACHE (en, de), WM_GROESSE (1920x1080) und WM_FOTO=0 ohne das Foto aus der 3D-Ansicht"""
+Aufruf: python3 spiel/probe_oberflaeche.py --nur karriere_ --fotos ORDNER (Teile karriere_heim, karriere_tour, karriere_expedition, karriere_fuehrung, karriere_firma), dazu in der Umgebung WM_SPRACHE (en, de), WM_GROESSE (1920x1080) und WM_FOTO=0 ohne das Foto aus der 3D-Ansicht"""
 import os
 DEUTSCH=os.environ.get('WM_SPRACHE','en')=='de';W,H=map(int,os.environ.get('WM_GROESSE','1920x1080').split('x'));FOTO=os.environ.get('WM_FOTO','1')=='1'
 
@@ -77,7 +77,7 @@ async def oben(w):
             e=g.locator((('#ueber ' if x[0] else '#seite ')+c)+':not([disabled])')
             if await e.count():
                 try:await e.first.click(timeout=15000)
-                except Exception as f:ok=w.ok(False,f'{steht}: {c} lässt sich nicht drücken');return steht
+                except Exception as f:w.ok(False,f'{steht}: {c} lässt sich nicht drücken '+str(f)[-700:]);return steht
                 break
         else:w.ok(False,f'auf {steht} gibt es nichts zu drücken');return steht
         await w.warte()
@@ -110,4 +110,4 @@ def fahrt(was,name):
         s=await unterwegs(w,name+'_zurueck','karriere_zuhause');await w.fragen();await w.bild(name+'_daheim');ok(await w.seite()=='karriere_zuhause','wieder zuhause, es steht '+str(await w.seite()));await w.g.close()
     return lauf
 
-KARRIERE=[('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung'))]
+KARRIERE=[('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]

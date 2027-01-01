@@ -7,7 +7,7 @@
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
 
   // ---- Rahmen: links das Menü, oben Datum, Ort, Geld und die Zeit ----
-  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_archiv: 'leute', karriere_vorhaben: 'plan' };
+  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_archiv: 'leute', karriere_vorhaben: 'plan', karriere_reise: 'zelt' };
   function rahmen(seite, d, inhalt) {
     var k = d.kopf, z = k.zeit;
     return h('div', '.tour.wm', null, [

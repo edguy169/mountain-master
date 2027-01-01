@@ -40,7 +40,7 @@ public sealed partial class Zeitthema
     }
 
     /// <summary>Spielt der Spieler diese Fahrt selbst am Berg?</summary>
-    private bool SpieltSelbst(Fahrt f) => !K.Expeditionen.Firmenfahrt(f.Nr) && K.Seiten.SpieltAmBerg && K.Spieler != 0 && f.Leute.Contains(K.Spieler);
+    private bool SpieltSelbst(Fahrt f) => !K.Expeditionen.FirmaVonSelbst(f) && K.Seiten.SpieltAmBerg && K.Spieler != 0 && f.Leute.Contains(K.Spieler);
 
     private List<int> Bei(string ziel) { if (!_amBerg.TryGetValue(ziel, out var l)) _amBerg[ziel] = l = new(); return l; }
     public override IReadOnlyList<Fahrt> WerIstAm(string ziel) => _amBerg.TryGetValue(ziel, out var l) ? l.Select(K.Fahrten.Finde).OfType<Fahrt>().Where(f => f.Stand == Fahrtstand.AmBerg).ToArray() : Array.Empty<Fahrt>();
