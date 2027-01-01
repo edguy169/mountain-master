@@ -1,0 +1,644 @@
+# Prüfer 4: alle Stellen im World Mode, die nach der eigenen Figur fragen. Art: vorsortiert, nicht nachgestellt.
+# Datei	Zeile	Art
+schluss/ISeiten.cs	9	Zweig fuer die Figur
+schluss/Platzhalter/GeldPlatzhalter.cs	86	sagt oder fragt nur
+schluss/Platzhalter/PlanungPlatzhalter.cs	23	Zweig fuer die Figur
+schluss/Platzhalter/PlanungPlatzhalter.cs	39	Zweig fuer die Figur
+schluss/Platzhalter/PlanungPlatzhalter.cs	57	Zweig fuer die Figur
+schluss/Platzhalter/PlanungPlatzhalter.cs	83	schliesst aus oder rechnet anders
+schluss/Platzhalter/LeutePlatzhalter.cs	39	sagt oder fragt nur
+schluss/Platzhalter/LeutePlatzhalter.cs	113	schliesst aus oder rechnet anders
+schluss/Platzhalter/LeutePlatzhalter.cs	126	sagt oder fragt nur
+schluss/Platzhalter/SeitenPlatzhalter.cs	7	Zweig fuer die Figur
+ziehungen/Kennen.cs	119	Zweig fuer die Figur
+ziehungen/Kennen.cs	124	Zweig fuer die Figur
+ziehungen/Kennen.cs	125	Zweig fuer die Figur
+ziehungen/NachDerTour.cs	25	schliesst aus oder rechnet anders
+ziehungen/NachDerTour.cs	27	nur: lebt die Figur noch
+ziehungen/NachDerTour.cs	68	schliesst aus oder rechnet anders
+ziehungen/NachDerTour.cs	144	Zweig fuer die Figur
+ziehungen/NachDerTour.cs	212	sagt oder fragt nur
+ziehungen/NachDerTour.cs	217	nur: lebt die Figur noch
+ziehungen/NachDerTour.cs	218	Zweig fuer die Figur
+ziehungen/Privatleben.cs	67	Zweig fuer die Figur
+ziehungen/Privatleben.cs	69	Zweig fuer die Figur
+ziehungen/Privatleben.cs	89	nur: lebt die Figur noch
+ziehungen/Privatleben.cs	90	Zweig fuer die Figur
+ziehungen/Privatleben.cs	91	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	92	Zweig fuer die Figur
+ziehungen/Privatleben.cs	93	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	95	Zweig fuer die Figur
+ziehungen/Privatleben.cs	97	sagt oder fragt nur
+ziehungen/Privatleben.cs	98	Zweig fuer die Figur
+ziehungen/Privatleben.cs	99	nur: lebt die Figur noch
+ziehungen/Privatleben.cs	100	nur: lebt die Figur noch
+ziehungen/Privatleben.cs	101	Zweig fuer die Figur
+ziehungen/Privatleben.cs	106	nur: lebt die Figur noch
+ziehungen/Privatleben.cs	140	sagt oder fragt nur
+ziehungen/Privatleben.cs	148	Zweig fuer die Figur
+ziehungen/Privatleben.cs	156	Zweig fuer die Figur
+ziehungen/Privatleben.cs	165	Zweig fuer die Figur
+ziehungen/Privatleben.cs	187	Zweig fuer die Figur
+ziehungen/Privatleben.cs	207	Zweig fuer die Figur
+ziehungen/Privatleben.cs	220	Zweig fuer die Figur
+ziehungen/Privatleben.cs	221	nur: lebt die Figur noch
+ziehungen/Privatleben.cs	229	Zweig fuer die Figur
+ziehungen/Privatleben.cs	230	Zweig fuer die Figur
+ziehungen/Privatleben.cs	240	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	258	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	274	Zweig fuer die Figur
+ziehungen/Privatleben.cs	301	Zweig fuer die Figur
+ziehungen/Privatleben.cs	314	Zweig fuer die Figur
+ziehungen/Privatleben.cs	345	Zweig fuer die Figur
+ziehungen/Privatleben.cs	351	sagt oder fragt nur
+ziehungen/Privatleben.cs	356	Zweig fuer die Figur
+ziehungen/Privatleben.cs	386	Zweig fuer die Figur
+ziehungen/Privatleben.cs	387	Zweig fuer die Figur
+ziehungen/Privatleben.cs	421	Zweig fuer die Figur
+ziehungen/Privatleben.cs	450	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	461	sagt oder fragt nur
+ziehungen/Privatleben.cs	481	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	482	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	492	Zweig fuer die Figur
+ziehungen/Privatleben.cs	527	Zweig fuer die Figur
+ziehungen/Privatleben.cs	529	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	530	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	531	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	542	Zweig fuer die Figur
+ziehungen/Privatleben.cs	556	Zweig fuer die Figur
+ziehungen/Privatleben.cs	557	Zweig fuer die Figur
+ziehungen/Privatleben.cs	558	Zweig fuer die Figur
+ziehungen/Privatleben.cs	565	Zweig fuer die Figur
+ziehungen/Privatleben.cs	576	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	580	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	595	Zweig fuer die Figur
+ziehungen/Privatleben.cs	605	Zweig fuer die Figur
+ziehungen/Privatleben.cs	621	schliesst aus oder rechnet anders
+ziehungen/Privatleben.cs	622	Zweig fuer die Figur
+ziehungen/Privatleben.cs	623	Zweig fuer die Figur
+ziehungen/Privatleben.cs	629	Zweig fuer die Figur
+ziehungen/Privatleben.cs	650	Zweig fuer die Figur
+ziehungen/Privatleben.cs	669	Zweig fuer die Figur
+ziehungen/Privatleben.cs	677	Zweig fuer die Figur
+ziehungen/Privatleben.cs	678	Zweig fuer die Figur
+ziehungen/Privatleben.cs	707	Zweig fuer die Figur
+ziehungen/Privatleben.cs	717	Zweig fuer die Figur
+ziehungen/Privatleben.cs	722	Zweig fuer die Figur
+ziehungen/Beziehungsthema.cs	55	Zweig fuer die Figur
+ziehungen/Beziehungsthema.cs	86	Zweig fuer die Figur
+ziehungen/Beziehungsthema.cs	130	schliesst aus oder rechnet anders
+ziehungen/Beziehungsthema.cs	141	Zweig fuer die Figur
+ziehungen/Glaube.cs	44	Zweig fuer die Figur
+ziehungen/Familie.cs	74	Zweig fuer die Figur
+ziehungen/Familie.cs	132	schliesst aus oder rechnet anders
+ziehungen/Familie.cs	228	schliesst aus oder rechnet anders
+ziehungen/Familie.cs	262	Zweig fuer die Figur
+ziehungen/Familie.cs	278	Zweig fuer die Figur
+ziehungen/Familie.cs	297	Zweig fuer die Figur
+ziehungen/Familie.cs	358	Zweig fuer die Figur
+ziehungen/Tricks.cs	55	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	56	Zweig fuer die Figur
+ziehungen/Tricks.cs	58	sagt oder fragt nur
+ziehungen/Tricks.cs	59	sagt oder fragt nur
+ziehungen/Tricks.cs	74	Zweig fuer die Figur
+ziehungen/Tricks.cs	98	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	108	Zweig fuer die Figur
+ziehungen/Tricks.cs	109	Zweig fuer die Figur
+ziehungen/Tricks.cs	170	Zweig fuer die Figur
+ziehungen/Tricks.cs	187	Zweig fuer die Figur
+ziehungen/Tricks.cs	188	Zweig fuer die Figur
+ziehungen/Tricks.cs	189	Zweig fuer die Figur
+ziehungen/Tricks.cs	190	Zweig fuer die Figur
+ziehungen/Tricks.cs	192	Zweig fuer die Figur
+ziehungen/Tricks.cs	198	Zweig fuer die Figur
+ziehungen/Tricks.cs	200	Zweig fuer die Figur
+ziehungen/Tricks.cs	202	Zweig fuer die Figur
+ziehungen/Tricks.cs	208	Zweig fuer die Figur
+ziehungen/Tricks.cs	217	Zweig fuer die Figur
+ziehungen/Tricks.cs	218	Zweig fuer die Figur
+ziehungen/Tricks.cs	221	Zweig fuer die Figur
+ziehungen/Tricks.cs	227	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	228	Zweig fuer die Figur
+ziehungen/Tricks.cs	229	Zweig fuer die Figur
+ziehungen/Tricks.cs	241	Zweig fuer die Figur
+ziehungen/Tricks.cs	248	sagt oder fragt nur
+ziehungen/Tricks.cs	263	Zweig fuer die Figur
+ziehungen/Tricks.cs	279	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	280	Zweig fuer die Figur
+ziehungen/Tricks.cs	289	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	300	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	306	schliesst aus oder rechnet anders
+ziehungen/Tricks.cs	330	Zweig fuer die Figur
+ziehungen/Tricks.cs	342	Zweig fuer die Figur
+ziehungen/Tricks.cs	355	Zweig fuer die Figur
+ziehungen/Streit.cs	12	sagt oder fragt nur
+ziehungen/Streit.cs	13	Zweig fuer die Figur
+ziehungen/Streit.cs	40	Zweig fuer die Figur
+ziehungen/Streit.cs	48	Zweig fuer die Figur
+ziehungen/Streit.cs	62	Zweig fuer die Figur
+ziehungen/Streit.cs	71	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	83	sagt oder fragt nur
+ziehungen/Streit.cs	124	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	146	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	151	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	152	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	155	sagt oder fragt nur
+ziehungen/Streit.cs	158	schliesst aus oder rechnet anders
+ziehungen/Streit.cs	159	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	21	Zweig fuer die Figur
+ziehungen/Zuhause.cs	30	Zweig fuer die Figur
+ziehungen/Zuhause.cs	40	Zweig fuer die Figur
+ziehungen/Zuhause.cs	43	Zweig fuer die Figur
+ziehungen/Zuhause.cs	52	Zweig fuer die Figur
+ziehungen/Zuhause.cs	53	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	54	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	55	nur: lebt die Figur noch
+ziehungen/Zuhause.cs	56	nur: lebt die Figur noch
+ziehungen/Zuhause.cs	57	nur: lebt die Figur noch
+ziehungen/Zuhause.cs	69	Zweig fuer die Figur
+ziehungen/Zuhause.cs	70	sagt oder fragt nur
+ziehungen/Zuhause.cs	92	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	99	sagt oder fragt nur
+ziehungen/Zuhause.cs	100	sagt oder fragt nur
+ziehungen/Zuhause.cs	103	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	110	sagt oder fragt nur
+ziehungen/Zuhause.cs	132	Zweig fuer die Figur
+ziehungen/Zuhause.cs	139	Zweig fuer die Figur
+ziehungen/Zuhause.cs	149	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	159	sagt oder fragt nur
+ziehungen/Zuhause.cs	160	Zweig fuer die Figur
+ziehungen/Zuhause.cs	166	Zweig fuer die Figur
+ziehungen/Zuhause.cs	167	Zweig fuer die Figur
+ziehungen/Zuhause.cs	171	Zweig fuer die Figur
+ziehungen/Zuhause.cs	182	sagt oder fragt nur
+ziehungen/Zuhause.cs	183	Zweig fuer die Figur
+ziehungen/Zuhause.cs	188	Zweig fuer die Figur
+ziehungen/Zuhause.cs	190	Zweig fuer die Figur
+ziehungen/Zuhause.cs	191	sagt oder fragt nur
+ziehungen/Zuhause.cs	197	Zweig fuer die Figur
+ziehungen/Zuhause.cs	203	sagt oder fragt nur
+ziehungen/Zuhause.cs	208	Zweig fuer die Figur
+ziehungen/Zuhause.cs	209	sagt oder fragt nur
+ziehungen/Zuhause.cs	214	Zweig fuer die Figur
+ziehungen/Zuhause.cs	220	Zweig fuer die Figur
+ziehungen/Zuhause.cs	221	sagt oder fragt nur
+ziehungen/Zuhause.cs	225	Zweig fuer die Figur
+ziehungen/Zuhause.cs	226	Zweig fuer die Figur
+ziehungen/Zuhause.cs	231	Zweig fuer die Figur
+ziehungen/Zuhause.cs	243	Zweig fuer die Figur
+ziehungen/Zuhause.cs	245	Zweig fuer die Figur
+ziehungen/Zuhause.cs	247	sagt oder fragt nur
+ziehungen/Zuhause.cs	254	Zweig fuer die Figur
+ziehungen/Zuhause.cs	255	Zweig fuer die Figur
+ziehungen/Zuhause.cs	257	Zweig fuer die Figur
+ziehungen/Zuhause.cs	268	sagt oder fragt nur
+ziehungen/Zuhause.cs	269	Zweig fuer die Figur
+ziehungen/Zuhause.cs	274	sagt oder fragt nur
+ziehungen/Zuhause.cs	279	schliesst aus oder rechnet anders
+ziehungen/Zuhause.cs	285	sagt oder fragt nur
+ziehungen/Zuhause.cs	297	sagt oder fragt nur
+ziehungen/Zuhause.cs	306	Zweig fuer die Figur
+ziehungen/Zuhause.cs	311	Zweig fuer die Figur
+ziehungen/Beben.cs	26	sagt oder fragt nur
+ziehungen/Beben.cs	38	Zweig fuer die Figur
+ziehungen/Beben.cs	51	nur: lebt die Figur noch
+ziehungen/Beben.cs	60	Zweig fuer die Figur
+ziehungen/Beben.cs	62	Zweig fuer die Figur
+ziehungen/Beben.cs	63	Zweig fuer die Figur
+ziehungen/Beben.cs	69	Zweig fuer die Figur
+ld/GeldEreignisse.cs	13	Zweig fuer die Figur
+ld/GeldEreignisse.cs	14	Zweig fuer die Figur
+ld/GeldEreignisse.cs	15	Zweig fuer die Figur
+ld/GeldEreignisse.cs	17	Zweig fuer die Figur
+ld/GeldEreignisse.cs	18	Zweig fuer die Figur
+ld/GeldEreignisse.cs	19	Zweig fuer die Figur
+ld/GeldEreignisse.cs	20	sagt oder fragt nur
+ld/GeldEreignisse.cs	24	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	25	nur: lebt die Figur noch
+ld/GeldEreignisse.cs	26	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	27	Zweig fuer die Figur
+ld/GeldEreignisse.cs	28	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	29	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	30	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	31	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	32	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	33	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	34	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	51	Zweig fuer die Figur
+ld/GeldEreignisse.cs	69	Zweig fuer die Figur
+ld/GeldEreignisse.cs	74	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	80	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	94	Zweig fuer die Figur
+ld/GeldEreignisse.cs	115	sagt oder fragt nur
+ld/GeldEreignisse.cs	119	sagt oder fragt nur
+ld/GeldEreignisse.cs	122	Zweig fuer die Figur
+ld/GeldEreignisse.cs	128	Zweig fuer die Figur
+ld/GeldEreignisse.cs	135	schliesst aus oder rechnet anders
+ld/GeldEreignisse.cs	138	Zweig fuer die Figur
+ziehungen/Mentor.cs	41	Zweig fuer die Figur
+ziehungen/Mentor.cs	45	sagt oder fragt nur
+ziehungen/Mentor.cs	46	sagt oder fragt nur
+ziehungen/Mentor.cs	48	sagt oder fragt nur
+ziehungen/Mentor.cs	49	sagt oder fragt nur
+ziehungen/Mentor.cs	63	schliesst aus oder rechnet anders
+ziehungen/Mentor.cs	82	sagt oder fragt nur
+ziehungen/Mentor.cs	91	sagt oder fragt nur
+ziehungen/Mentor.cs	119	Zweig fuer die Figur
+ziehungen/Mentor.cs	129	Zweig fuer die Figur
+ziehungen/Mentor.cs	130	nur: lebt die Figur noch
+ziehungen/Mentor.cs	147	Zweig fuer die Figur
+ziehungen/Mentor.cs	187	Zweig fuer die Figur
+ziehungen/Mentor.cs	200	Zweig fuer die Figur
+ziehungen/Mentor.cs	201	sagt oder fragt nur
+ziehungen/Mentor.cs	222	schliesst aus oder rechnet anders
+ziehungen/Mentor.cs	232	schliesst aus oder rechnet anders
+ziehungen/Mentor.cs	238	Zweig fuer die Figur
+ziehungen/Mentor.cs	258	sagt oder fragt nur
+ziehungen/Mentor.cs	267	sagt oder fragt nur
+ld/GeldKredit.cs	8	schliesst aus oder rechnet anders
+ld/GeldKredit.cs	15	Zweig fuer die Figur
+ld/GeldKredit.cs	45	schliesst aus oder rechnet anders
+ld/GeldKredit.cs	116	schliesst aus oder rechnet anders
+ziehungen/Lawine.cs	39	sagt oder fragt nur
+ziehungen/Lawine.cs	54	sagt oder fragt nur
+ziehungen/Lawine.cs	55	sagt oder fragt nur
+ziehungen/Lawine.cs	60	schliesst aus oder rechnet anders
+ziehungen/Lawine.cs	66	sagt oder fragt nur
+ziehungen/Lawine.cs	84	Zweig fuer die Figur
+ziehungen/Lawine.cs	87	schliesst aus oder rechnet anders
+ziehungen/Lawine.cs	91	Zweig fuer die Figur
+ziehungen/Bekannte.cs	18	sagt oder fragt nur
+ziehungen/Bekannte.cs	19	sagt oder fragt nur
+ziehungen/Bekannte.cs	29	sagt oder fragt nur
+ziehungen/Bekannte.cs	32	schliesst aus oder rechnet anders
+ziehungen/Bekannte.cs	39	Zweig fuer die Figur
+ziehungen/Bekannte.cs	45	Zweig fuer die Figur
+ziehungen/Bekannte.cs	61	sagt oder fragt nur
+ziehungen/Bekannte.cs	62	Zweig fuer die Figur
+ziehungen/Bekannte.cs	81	Zweig fuer die Figur
+ziehungen/Bekannte.cs	88	Zweig fuer die Figur
+ziehungen/Bekannte.cs	96	Zweig fuer die Figur
+ld/GeldBeruf.cs	14	schliesst aus oder rechnet anders
+ld/GeldBeruf.cs	115	Zweig fuer die Figur
+ld/GeldBeruf.cs	237	Zweig fuer die Figur
+ld/GeldBeruf.cs	245	Zweig fuer die Figur
+ld/GeldUrlaub.cs	19	schliesst aus oder rechnet anders
+ld/GeldUrlaub.cs	63	Zweig fuer die Figur
+ld/GeldUrlaub.cs	99	Zweig fuer die Figur
+ld/GeldUrlaub.cs	140	Zweig fuer die Figur
+ld/GeldUrlaub.cs	187	schliesst aus oder rechnet anders
+ld/GeldUrlaub.cs	203	schliesst aus oder rechnet anders
+ld/GeldUrlaub.cs	216	Zweig fuer die Figur
+ld/GeldUrlaub.cs	242	schliesst aus oder rechnet anders
+ld/GeldUrlaub.cs	265	schliesst aus oder rechnet anders
+ld/GeldUrlaub.cs	274	Zweig fuer die Figur
+ld/GeldUrlaub.cs	301	Zweig fuer die Figur
+ld/GeldMedien.cs	11	Zweig fuer die Figur
+ld/GeldMedien.cs	67	Zweig fuer die Figur
+ld/GeldMedien.cs	104	Zweig fuer die Figur
+ld/GeldMedien.cs	146	schliesst aus oder rechnet anders
+ld/GeldMedien.cs	175	schliesst aus oder rechnet anders
+ld/GeldAusruestung.cs	225	schliesst aus oder rechnet anders
+ld/GeldAusruestung.cs	237	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	9	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	11	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	19	Zweig fuer die Figur
+ld/GeldHaushalt.cs	64	Zweig fuer die Figur
+ld/GeldHaushalt.cs	116	Zweig fuer die Figur
+ld/GeldHaushalt.cs	127	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	138	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	145	schliesst aus oder rechnet anders
+ld/GeldHaushalt.cs	330	schliesst aus oder rechnet anders
+ld/GeldStiftung.cs	45	schliesst aus oder rechnet anders
+ld/GeldStiftung.cs	46	Zweig fuer die Figur
+ld/GeldStiftung.cs	131	schliesst aus oder rechnet anders
+ld/GeldJahresfrage.cs	9	schliesst aus oder rechnet anders
+ld/GeldJahresfrage.cs	14	Zweig fuer die Figur
+ld/GeldJahresfrage.cs	30	schliesst aus oder rechnet anders
+ld/GeldJahresfrage.cs	52	Zweig fuer die Figur
+ld/GeldJahresfrage.cs	133	Zweig fuer die Figur
+ld/GeldJahresfrage.cs	150	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	63	Zweig fuer die Figur
+ld/GeldGeber.cs	73	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	197	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	280	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	289	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	316	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	342	schliesst aus oder rechnet anders
+ld/GeldGeber.cs	357	schliesst aus oder rechnet anders
+ld/GeldFuehren.cs	20	schliesst aus oder rechnet anders
+ld/GeldFuehren.cs	82	Zweig fuer die Figur
+ld/GeldKonto.cs	47	schliesst aus oder rechnet anders
+ld/GeldKonto.cs	62	Zweig fuer die Figur
+ld/GeldKonto.cs	67	sagt oder fragt nur
+ld/GeldKonto.cs	76	schliesst aus oder rechnet anders
+ld/GeldKonto.cs	81	schliesst aus oder rechnet anders
+ld/GeldKonto.cs	113	schliesst aus oder rechnet anders
+ld/GeldKonto.cs	118	Zweig fuer die Figur
+anung/PlanungArt.cs	29	Zweig fuer die Figur
+ld/Geldthema.cs	26	nur: lebt die Figur noch
+ld/Geldthema.cs	43	Zweig fuer die Figur
+ld/Geldthema.cs	44	Zweig fuer die Figur
+ld/GeldFahrt.cs	137	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	148	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	177	sagt oder fragt nur
+ld/GeldFahrt.cs	188	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	193	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	218	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	221	Zweig fuer die Figur
+ld/GeldFahrt.cs	224	schliesst aus oder rechnet anders
+ld/GeldFahrt.cs	229	schliesst aus oder rechnet anders
+anung/PlanungSaison.cs	15	schliesst aus oder rechnet anders
+anung/PlanungSaison.cs	24	Zweig fuer die Figur
+anung/PlanungSaison.cs	26	Zweig fuer die Figur
+anung/PlanungSaison.cs	38	Zweig fuer die Figur
+anung/PlanungSaison.cs	77	Zweig fuer die Figur
+anung/PlanungSaison.cs	299	Zweig fuer die Figur
+anung/PlanungSaison.cs	300	schliesst aus oder rechnet anders
+anung/PlanungSaison.cs	322	Zweig fuer die Figur
+anung/Planungsthema.cs	26	Zweig fuer die Figur
+anung/Planungsthema.cs	46	sagt oder fragt nur
+anung/Planungsthema.cs	53	schliesst aus oder rechnet anders
+anung/Planungsthema.cs	59	schliesst aus oder rechnet anders
+anung/PlanungSpieler.cs	10	sagt oder fragt nur
+anung/PlanungSpieler.cs	11	Zweig fuer die Figur
+anung/PlanungSpieler.cs	12	sagt oder fragt nur
+anung/PlanungSpieler.cs	13	sagt oder fragt nur
+anung/PlanungSpieler.cs	14	sagt oder fragt nur
+anung/PlanungSpieler.cs	15	Zweig fuer die Figur
+anung/PlanungSpieler.cs	16	Zweig fuer die Figur
+anung/PlanungSpieler.cs	18	sagt oder fragt nur
+anung/PlanungSpieler.cs	20	schliesst aus oder rechnet anders
+anung/PlanungSpieler.cs	22	Zweig fuer die Figur
+anung/PlanungSpieler.cs	36	nur: lebt die Figur noch
+anung/PlanungSpieler.cs	73	schliesst aus oder rechnet anders
+anung/PlanungSpieler.cs	81	sagt oder fragt nur
+anung/PlanungSpieler.cs	103	Zweig fuer die Figur
+anung/PlanungSpieler.cs	110	Zweig fuer die Figur
+anung/PlanungSpieler.cs	123	Zweig fuer die Figur
+anung/PlanungSpieler.cs	130	Zweig fuer die Figur
+anung/PlanungSpieler.cs	138	Zweig fuer die Figur
+anung/PlanungSpieler.cs	142	Zweig fuer die Figur
+anung/PlanungSpieler.cs	143	Zweig fuer die Figur
+anung/PlanungZiele.cs	22	schliesst aus oder rechnet anders
+anung/PlanungZiele.cs	74	Zweig fuer die Figur
+anung/PlanungZiele.cs	110	schliesst aus oder rechnet anders
+anung/PlanungZiele.cs	133	schliesst aus oder rechnet anders
+anung/PlanungZiele.cs	284	sagt oder fragt nur
+anung/PlanungZiele.cs	307	schliesst aus oder rechnet anders
+anung/PlanungZiele.cs	318	schliesst aus oder rechnet anders
+anung/PlanungZiele.cs	324	sagt oder fragt nur
+anung/PlanungZiele.cs	372	schliesst aus oder rechnet anders
+anung/PlanungRoute.cs	24	Zweig fuer die Figur
+anung/PlanungRoute.cs	164	Zweig fuer die Figur
+anung/PlanungRoute.cs	172	schliesst aus oder rechnet anders
+anung/PlanungRoute.cs	177	sagt oder fragt nur
+anung/PlanungRoute.cs	182	sagt oder fragt nur
+anung/PlanungRoute.cs	188	schliesst aus oder rechnet anders
+anung/PlanungRoute.cs	210	schliesst aus oder rechnet anders
+anung/PlanungRoute.cs	218	schliesst aus oder rechnet anders
+anung/PlanungMitkommen.cs	8	Zweig fuer die Figur
+anung/PlanungMitkommen.cs	43	schliesst aus oder rechnet anders
+anung/PlanungMitkommen.cs	52	Zweig fuer die Figur
+anung/PlanungMitkommen.cs	56	Zweig fuer die Figur
+anung/PlanungMitkommen.cs	103	schliesst aus oder rechnet anders
+anung/PlanungMitkommen.cs	104	Zweig fuer die Figur
+anung/PlanungMitkommen.cs	115	sagt oder fragt nur
+anung/PlanungMitkommen.cs	142	Zweig fuer die Figur
+anung/PlanungMitkommen.cs	152	schliesst aus oder rechnet anders
+anung/PlanungMitkommen.cs	153	Zweig fuer die Figur
+it/ZeitthemaBerg.cs	38	schliesst aus oder rechnet anders
+it/ZeitthemaBerg.cs	43	schliesst aus oder rechnet anders
+it/ZeitthemaBerg.cs	254	Zweig fuer die Figur
+it/ZeitthemaBerg.cs	298	schliesst aus oder rechnet anders
+it/ZeitthemaGefahr.cs	67	sagt oder fragt nur
+ute/LeuteAlltag.cs	15	Zweig fuer die Figur
+ute/LeuteAlltag.cs	41	Zweig fuer die Figur
+ute/LeuteAlltag.cs	47	nur: lebt die Figur noch
+ute/LeuteAlltag.cs	52	Zweig fuer die Figur
+ute/LeuteAlltag.cs	64	Zweig fuer die Figur
+ute/LeuteAlltag.cs	68	Zweig fuer die Figur
+ute/LeuteAlltag.cs	82	schliesst aus oder rechnet anders
+it/ZeitthemaReisen.cs	18	Zweig fuer die Figur
+ute/Leutethema.cs	96	Zweig fuer die Figur
+ute/Leutethema.cs	104	sagt oder fragt nur
+ute/LeuteStart.cs	171	schliesst aus oder rechnet anders
+ute/LeuteStart.cs	242	Zweig fuer die Figur
+ute/LeuteBekannte.cs	56	schliesst aus oder rechnet anders
+ute/LeuteKinder.cs	24	schliesst aus oder rechnet anders
+ute/LeuteKinder.cs	33	Zweig fuer die Figur
+ute/LeuteExpeditionen.cs	27	schliesst aus oder rechnet anders
+peditionen/Vereine.cs	28	Zweig fuer die Figur
+peditionen/Vereine.cs	90	Zweig fuer die Figur
+peditionen/Vereine.cs	104	sagt oder fragt nur
+peditionen/Vereine.cs	109	sagt oder fragt nur
+peditionen/Vereine.cs	113	Zweig fuer die Figur
+peditionen/Vereine.cs	115	sagt oder fragt nur
+ute/LeuteLernen.cs	59	Zweig fuer die Figur
+ute/LeuteLernen.cs	102	Zweig fuer die Figur
+ute/LeuteLernen.cs	134	schliesst aus oder rechnet anders
+ute/LeuteLernen.cs	157	schliesst aus oder rechnet anders
+ute/LeuteLernen.cs	160	schliesst aus oder rechnet anders
+peditionen/Vereinsziele.cs	16	Zweig fuer die Figur
+peditionen/Vereinsziele.cs	102	Zweig fuer die Figur
+peditionen/Vereinsziele.cs	111	sagt oder fragt nur
+peditionen/Vereinsziele.cs	122	Zweig fuer die Figur
+ute/LeuteGesundheit.cs	43	schliesst aus oder rechnet anders
+ute/LeuteGesundheit.cs	53	sagt oder fragt nur
+peditionen/Staat.cs	13	Zweig fuer die Figur
+peditionen/Staat.cs	82	sagt oder fragt nur
+peditionen/Staat.cs	113	schliesst aus oder rechnet anders
+peditionen/Staat.cs	116	sagt oder fragt nur
+peditionen/Staat.cs	138	sagt oder fragt nur
+peditionen/Marschieren.cs	21	sagt oder fragt nur
+peditionen/Marschieren.cs	33	sagt oder fragt nur
+ute/LeuteKindheit.cs	10	schliesst aus oder rechnet anders
+ute/LeuteKindheit.cs	13	schliesst aus oder rechnet anders
+ute/LeuteKindheit.cs	14	Zweig fuer die Figur
+ute/LeuteKindheit.cs	23	Zweig fuer die Figur
+ute/LeuteKindheit.cs	25	Zweig fuer die Figur
+ute/LeuteKindheit.cs	31	Zweig fuer die Figur
+ute/LeuteKindheit.cs	72	Zweig fuer die Figur
+ute/LeuteKindheit.cs	92	nur: lebt die Figur noch
+ute/LeuteKindheit.cs	103	Zweig fuer die Figur
+peditionen/Aufstellung.cs	101	schliesst aus oder rechnet anders
+peditionen/Aufstellung.cs	120	schliesst aus oder rechnet anders
+peditionen/Heimlich.cs	22	schliesst aus oder rechnet anders
+peditionen/Heimlich.cs	23	Zweig fuer die Figur
+peditionen/Heimlich.cs	44	schliesst aus oder rechnet anders
+peditionen/Heimlich.cs	59	Zweig fuer die Figur
+peditionen/Heimlich.cs	67	schliesst aus oder rechnet anders
+peditionen/Heimlich.cs	71	Zweig fuer die Figur
+peditionen/Heimlich.cs	87	Zweig fuer die Figur
+peditionen/Heimlich.cs	95	sagt oder fragt nur
+peditionen/Heimlich.cs	99	sagt oder fragt nur
+peditionen/Einladen.cs	21	sagt oder fragt nur
+peditionen/Einladen.cs	42	schliesst aus oder rechnet anders
+peditionen/Einladen.cs	54	schliesst aus oder rechnet anders
+peditionen/Einladen.cs	58	schliesst aus oder rechnet anders
+peditionen/Einladen.cs	68	sagt oder fragt nur
+peditionen/Einladen.cs	84	Zweig fuer die Figur
+peditionen/Einladen.cs	91	Zweig fuer die Figur
+peditionen/Einladen.cs	96	Zweig fuer die Figur
+peditionen/Einladen.cs	113	Zweig fuer die Figur
+peditionen/Einladen.cs	135	Zweig fuer die Figur
+peditionen/Einladen.cs	166	schliesst aus oder rechnet anders
+peditionen/Einladen.cs	167	sagt oder fragt nur
+peditionen/Einladen.cs	173	sagt oder fragt nur
+peditionen/Einladen.cs	177	Zweig fuer die Figur
+peditionen/Einladen.cs	201	sagt oder fragt nur
+peditionen/Fristen.cs	24	schliesst aus oder rechnet anders
+peditionen/Fristen.cs	26	sagt oder fragt nur
+peditionen/Fristen.cs	31	schliesst aus oder rechnet anders
+peditionen/Fristen.cs	38	schliesst aus oder rechnet anders
+peditionen/Fristen.cs	55	schliesst aus oder rechnet anders
+peditionen/Firmen.cs	10	Zweig fuer die Figur
+peditionen/Firmen.cs	21	schliesst aus oder rechnet anders
+peditionen/Firmen.cs	22	schliesst aus oder rechnet anders
+peditionen/Firmen.cs	32	sagt oder fragt nur
+peditionen/Firmen.cs	39	Zweig fuer die Figur
+peditionen/Firmen.cs	48	Zweig fuer die Figur
+peditionen/Leiter.cs	11	schliesst aus oder rechnet anders
+peditionen/Leiter.cs	24	sagt oder fragt nur
+peditionen/Leiter.cs	44	sagt oder fragt nur
+peditionen/Leiter.cs	50	Zweig fuer die Figur
+peditionen/Leiter.cs	64	sagt oder fragt nur
+peditionen/Leiter.cs	70	schliesst aus oder rechnet anders
+peditionen/Hochtraeger.cs	17	Zweig fuer die Figur
+peditionen/Hochtraeger.cs	46	schliesst aus oder rechnet anders
+peditionen/Hochtraeger.cs	55	schliesst aus oder rechnet anders
+peditionen/Beben.cs	48	Zweig fuer die Figur
+peditionen/Beben.cs	58	schliesst aus oder rechnet anders
+peditionen/Beben.cs	67	sagt oder fragt nur
+peditionen/Beben.cs	77	Zweig fuer die Figur
+peditionen/Beben.cs	78	schliesst aus oder rechnet anders
+peditionen/Beben.cs	87	Zweig fuer die Figur
+peditionen/Beben.cs	88	Zweig fuer die Figur
+peditionen/Beben.cs	95	sagt oder fragt nur
+peditionen/Genehmigungen.cs	21	schliesst aus oder rechnet anders
+peditionen/Genehmigungen.cs	82	sagt oder fragt nur
+peditionen/Genehmigungen.cs	100	sagt oder fragt nur
+peditionen/Genehmigungen.cs	106	schliesst aus oder rechnet anders
+peditionen/Genehmigungen.cs	158	sagt oder fragt nur
+peditionen/Genehmigungen.cs	162	sagt oder fragt nur
+peditionen/Genehmigungen.cs	182	schliesst aus oder rechnet anders
+peditionen/Expeditionsthema.cs	40	Zweig fuer die Figur
+peditionen/Einlagern.cs	17	Zweig fuer die Figur
+peditionen/Einlagern.cs	46	sagt oder fragt nur
+peditionen/Einlagern.cs	65	schliesst aus oder rechnet anders
+peditionen/Einlagern.cs	66	sagt oder fragt nur
+peditionen/Einlagern.cs	67	sagt oder fragt nur
+ruest/Rueckblick.cs	20	Zweig fuer die Figur
+ruest/Fahrten.cs	232	nur: lebt die Figur noch
+ruest/Fragen.cs	39	nur: lebt die Figur noch
+ruest/Fragen.cs	45	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	19	nur: lebt die Figur noch
+hm/RuhmEreignisse.cs	21	schliesst aus oder rechnet anders
+hm/RuhmEreignisse.cs	28	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	39	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	48	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	61	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	68	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	77	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	82	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	91	sagt oder fragt nur
+hm/RuhmEreignisse.cs	92	sagt oder fragt nur
+hm/RuhmEreignisse.cs	97	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	106	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	108	sagt oder fragt nur
+hm/RuhmEreignisse.cs	110	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	122	Zweig fuer die Figur
+hm/RuhmEreignisse.cs	124	Zweig fuer die Figur
+ruest/Karrierewelt.cs	54	nur: lebt die Figur noch
+ruest/Karrierewelt.cs	56	nur: lebt die Figur noch
+ruest/Karrierewelt.cs	155	nur: lebt die Figur noch
+ruest/Karrierewelt.cs	174	nur: lebt die Figur noch
+hm/RuhmNews.cs	19	nur: lebt die Figur noch
+hm/RuhmNews.cs	40	schliesst aus oder rechnet anders
+hm/RuhmNews.cs	53	schliesst aus oder rechnet anders
+hm/RuhmNews.cs	58	Zweig fuer die Figur
+hm/RuhmNews.cs	65	Zweig fuer die Figur
+hm/RuhmNews.cs	98	Zweig fuer die Figur
+hm/RuhmNews.cs	106	Zweig fuer die Figur
+hm/RuhmNews.cs	108	Zweig fuer die Figur
+hm/RuhmNews.cs	111	schliesst aus oder rechnet anders
+hm/RuhmNews.cs	119	nur: lebt die Figur noch
+hm/RuhmNews.cs	134	Zweig fuer die Figur
+hm/RuhmGeschichte.cs	66	Zweig fuer die Figur
+hm/RuhmGeschichte.cs	75	Zweig fuer die Figur
+hm/RuhmGeschichte.cs	76	schliesst aus oder rechnet anders
+hm/RuhmGeschichte.cs	95	sagt oder fragt nur
+hm/RuhmGeschichte.cs	96	sagt oder fragt nur
+hm/RuhmGeschichte.cs	101	Zweig fuer die Figur
+hm/RuhmEhrung.cs	34	schliesst aus oder rechnet anders
+hm/RuhmEhrung.cs	35	Zweig fuer die Figur
+hm/RuhmEhrung.cs	112	Zweig fuer die Figur
+hm/RuhmKarriere.cs	17	Zweig fuer die Figur
+hm/RuhmKarriere.cs	47	Zweig fuer die Figur
+hm/RuhmKarriere.cs	62	schliesst aus oder rechnet anders
+hm/RuhmKarriere.cs	64	schliesst aus oder rechnet anders
+hm/RuhmKarriere.cs	70	schliesst aus oder rechnet anders
+hm/RuhmKarriere.cs	80	schliesst aus oder rechnet anders
+hm/RuhmKarriere.cs	103	Zweig fuer die Figur
+hm/RuhmKarriere.cs	123	Zweig fuer die Figur
+hm/RuhmAnsehen.cs	60	schliesst aus oder rechnet anders
+hm/RuhmRueckblick.cs	14	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	15	schliesst aus oder rechnet anders
+hm/RuhmRueckblick.cs	16	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	22	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	23	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	39	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	40	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	43	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	44	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	48	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	52	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	54	Zweig fuer die Figur
+hm/RuhmRueckblick.cs	62	nur: lebt die Figur noch
+hm/RuhmRueckblick.cs	93	nur: lebt die Figur noch
+hm/RuhmVermarktung.cs	36	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	37	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	72	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	83	sagt oder fragt nur
+hm/RuhmVermarktung.cs	112	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	131	schliesst aus oder rechnet anders
+hm/RuhmVermarktung.cs	140	schliesst aus oder rechnet anders
+hm/RuhmVermarktung.cs	147	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	166	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	168	schliesst aus oder rechnet anders
+hm/RuhmVermarktung.cs	179	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	180	schliesst aus oder rechnet anders
+hm/RuhmVermarktung.cs	217	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	218	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	224	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	229	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	231	sagt oder fragt nur
+hm/RuhmVermarktung.cs	234	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	240	nur: lebt die Figur noch
+hm/RuhmVermarktung.cs	242	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	244	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	251	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	287	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	295	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	302	Zweig fuer die Figur
+hm/RuhmVermarktung.cs	303	Zweig fuer die Figur
+hm/RuhmPrivat.cs	14	schliesst aus oder rechnet anders
+hm/RuhmPrivat.cs	22	Zweig fuer die Figur
+hm/RuhmPrivat.cs	29	Zweig fuer die Figur
+hm/RuhmChronik.cs	94	schliesst aus oder rechnet anders
+hm/RuhmPost.cs	17	schliesst aus oder rechnet anders
+hm/RuhmPost.cs	18	Zweig fuer die Figur
+hm/RuhmPost.cs	25	Zweig fuer die Figur
+hm/RuhmPost.cs	27	schliesst aus oder rechnet anders
+hm/RuhmPost.cs	28	Zweig fuer die Figur
+hm/RuhmPost.cs	29	Zweig fuer die Figur
+hm/RuhmPost.cs	40	Zweig fuer die Figur
+hm/RuhmPost.cs	45	nur: lebt die Figur noch
+hm/RuhmPost.cs	52	nur: lebt die Figur noch
+hm/RuhmPost.cs	61	Zweig fuer die Figur
+hm/RuhmPost.cs	77	Zweig fuer die Figur
+hm/RuhmPost.cs	89	nur: lebt die Figur noch
+hm/RuhmPost.cs	91	Zweig fuer die Figur
+hm/RuhmPost.cs	101	Zweig fuer die Figur
+hm/RuhmPost.cs	103	Zweig fuer die Figur
+hm/RuhmPost.cs	107	Zweig fuer die Figur

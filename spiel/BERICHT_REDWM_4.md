@@ -1,8 +1,40 @@
-# RED World Mode, Prüfer 4 (Gleichheit): ZWISCHENSTAND
+# RED World Mode, Prüfer 4 (Gleichheit)
 
-Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
+## Für den Auftraggeber, in einfachen Worten
 
-## Funde bisher
+Ich habe geprüft, ob für deine Figur dasselbe gilt wie für alle anderen. An mehreren Stellen gilt es nicht. Am Spiel habe ich nichts geändert.
+
+**Schwer**
+
+1. Wer Schulden hat, soll sparsam leben. Deine Figur isst trotzdem normal und kommt aus den Schulden nicht heraus. Nach drei Jahren steht sie bei minus 157 M, dieselbe Figur als anderer Kletterer bei plus 3.119 M.
+
+**Mittel**
+
+2. Die Bank leiht deiner Figur am Anfang viel weniger als anderen.
+3. Mit Kredit und Schulden bekommt nur deine Figur noch einen neuen Kredit.
+4. Fragst du dich, ob du ohne Genehmigung gehen sollst, zeigt das Spiel eine zu kleine Gefahr an (3 statt 13 von 100).
+5. Stirbt auf einer fernen Tour jemand in der Lawine, hat das unter den Leuten keine Folgen.
+6. Freunde nehmen einander auf kleine Touren mit. Deine Figur nehmen sie nie mit, und sie wird auch nicht gefragt.
+7. Ist ein Platz am Berg vergeben, bekommst du vier Auswege. Andere werden nur um ein Jahr verschoben, und manchmal platzt ihre Expedition dadurch.
+
+**In Ordnung, soweit geprüft**
+Eine gespeicherte und neu geladene Welt läuft genauso weiter. Ob jemand früher oder später gerechnet wird, brachte bei den gewöhnlichen Leuten keinen Vorteil.
+
+**Deine Entscheidungen**
+
+1. Bank: Soll für alle gleich gerechnet werden? Mein Vorschlag ist ja, und wer noch kein Jahr im Spiel ist, zählt mit seinem heutigen Lohn.
+2. Neuer Kredit trotz Schulden: Eine Regel für alle? Mein Vorschlag ist, dass nur eine offene Rate sperrt, so wie es im Konzept steht.
+
+**Was ich nicht prüfen konnte**
+Die Seiten des World Mode gibt es noch nicht. Viele Stellen, an denen das Programm nach deiner Figur fragt, habe ich nur gelesen.
+
+---
+
+Bauen: `cd spiel/redwm/b && ./bauen.sh`, ausführen aus dem Wurzelordner mit `MM_KARTEN` auf die Karten: `dotnet <Ziel>/bin/Wm.dll <Probe> ...`.
+
+## Funde nach Schwere
+
+Schwere A: 4.1. Schwere B: 4.3 bis 4.8. Schwere C: keiner. 4.2 ist ein Verdacht.
 
 ### 4.1 (A) Wer Schulden hat, isst trotzdem „normal“ und kommt nicht heraus (nur die eigene Figur)
 - Art 1 und 9. Konzept § „Wenn das Geld ausgeht“: Solange man Schulden offen hat, lebt man sparsam.
@@ -13,9 +45,11 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Wo noch: alles, was `SchuldenSeit` liest. Die 12 Monate bis zur kleineren Wohnung beginnen jeden Monat neu (jeden Monat eine neue Vormerkung `geld/schulden`). Partnerlohn, Fixum und Raten laufen in derselben Reihenfolge vor dem Essen.
 - Vorschlag: Lebensart einmal vor allen Buchungen des Monats bestimmen.
 
-### 4.2 (B) Ohne Seiten plant die eigene Figur wie alle, beim Geld aber nicht
+### 4.2 (Verdacht, B) Ohne Seiten plant die eigene Figur wie alle, beim Geld aber nicht
 - Art 1. `PlanungSpieler.cs` und `Planungsthema.cs` behandeln den Spieler ohne Seiten wie jeden anderen. `Geldthema.IstSpieler` fragt nicht nach den Seiten. Darum gibt es für die eigene Figur weder den Wechsel auf sparsam noch das Flicken nach fernen Touren (`GeldAusruestung.cs:237`), und sie kann beides auch nicht selbst wählen, solange die Seiten fehlen.
-- Noch einzeln nachzustellen: Flicken, Versicherung (bis dahin Verdacht).
+- Nur gelesen, nicht nachgestellt.
+- Wo noch: Versicherung, Ausrüstung und Kredit vor einer Fahrt (`GeldFahrt.cs:218` bis `:229`) macht das Programm nur für andere von selbst.
+- Vorschlag: ohne Seiten auch beim Geld wie jeden anderen behandeln.
 
 ### 4.3 (B) Die Bank leiht der eigenen Figur am Anfang viel weniger als derselben Figur ohne Spieler
 - Art 1. Konzept „Was als Monatslohn zählt“: alle Einnahmen der letzten 12 Monate, geteilt durch 12.
@@ -48,7 +82,7 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Wo noch: `WM_ANFRAGEN.md` Nr. 80 steht auf erledigt („von der Karte und aus der Ferne“). Seile und Lager, die eine Lawine fern holt, fehlen laut Nr. 24 ebenfalls, das ist dort bekannt.
 - Vorschlag: In `KommHeim` melden wie in `ZeitthemaBerg.Folgen` und in der Fernrechnung bei jedem Treffer einen Eintrag anlegen.
 
-## 4.7 (B, Art 1) Beim Mitbringen auf kleine Touren wird die eigene Figur immer übergangen
+### 4.7 (B, Art 1) Beim Mitbringen auf kleine Touren wird die eigene Figur immer übergangen
 
 - **Was der Spieler erlebt:** Ein Mitkletterer fragt den Leiter, ob ein Freund noch mitdarf. Ist dieser Freund die eigene Figur, passiert nichts. Er wird weder mitgenommen noch gefragt.
 - **Nachstellen:** `Wm.dll mitbringen 150 <Saat>`, Saaten 2, 4, 6, 7, 8. Zwei andere planen eine Tour im Sommer 1963, der Mitkletterer hat als einzigen engen Freund die Figur. Dieselbe Welt einmal mit der Figur als Spieler, einmal als anderer.
@@ -58,7 +92,7 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - **Wo noch:** Dieselbe Zeile überspringt auch die Figur als Mitkletterer (`IstSpieler(w)`). Das ist richtig, denn die Figur soll selbst entscheiden, aber eine Frage „willst du jemanden mitbringen“ gibt es dafür nicht (nur gelesen, nicht nachgestellt).
 - **Vorschlag:** Die eigene Figur nicht überspringen, sondern ihr die Einladung als Frage stellen.
 
-## 4.8 (B, Art 1) Ist der Platz vergeben, bekommt die Figur vier Auswege, alle anderen nur „ein Jahr später“
+### 4.8 (B, Art 1) Ist der Platz vergeben, bekommt die Figur vier Auswege, alle anderen nur „ein Jahr später“
 
 - **Was der Spieler erlebt:** Will seine Expedition an einen vergebenen Platz, darf er den nächsten freien Termin nehmen, beim anderen Leiter anfragen, ohne Genehmigung gehen oder absagen. Ein anderer Leiter wird nur um ein Jahr verschoben, auch wenn im selben Herbst frei wäre. Fällt das neue Jahr in eine Sperre, platzt seine Expedition ganz.
 - **Nachstellen:** `Wm.dll leer 150 <Saat> <Jahr>`. Eine Expedition holt sich Everest Süd im April, dann will eine zweite dasselbe, einmal mit der Figur als Leiter, einmal mit einem anderen.
@@ -76,14 +110,22 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - **Vorschlag:** Andere wählen aus denselben vier Wegen. „Ein Jahr später“ nur, wenn der Antrag dann geht.
 
 ## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
-150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
+150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`).
 Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
 
-## Arten
+## Verdacht (nur gelesen, nicht nachgestellt)
+- **V4 (C, Art 9)** „Ohne gehen“ nennt die ganze Geldstrafe. Bezahlt wird nur der Anteil je Kopf (`Expeditionen/Heimlich.cs`, `Bestraft`). Die Anzeige wäre dann zu hoch.
+- Dazu 4.2.
 
-| Art | Stand |
-|---|---|
-| 1 Sonderweg Spieler | in Arbeit, 7 Funde |
-| 2 nur an einer Stelle behoben | Letzte Korrekturen geprüft: 2 Treffer (in 4.6 und 4.8). Partnername ohne Partner (7dfdb03): die übrigen Stellen sind abgesichert (gelesen). Bohrhaken nach dem Laden (1699dea): `laden 150 1 1966 3`, `2 1972 2`, `3 1969 2`, ganzer Spielstand gleich. Namen mit Strich (a4f15cf, c2aab28): die zwei weiteren Stellen mit Trennung am Strich sind nicht erreichbar (gelesen). |
-| 9 angezeigt gegen gerechnet | in Arbeit, 2 Funde |
-| 17 Reihenfolge | offen |
+## Arten
+| Art | Gefunden | Versucht und Zahl der Fälle |
+|---|---|---|
+| 1 Sonderweg Spieler | 6 Funde (4.1, 4.3, 4.4, 4.6, 4.7, 4.8), 1 Verdacht (4.2) | 642 Stellen sortiert (`redwm/b/spielerabfragen.tsv`): 104 sagen oder fragen nur, 32 prüfen nur, ob die Figur lebt, 180 schließen aus oder rechnen anders (gelesen, Verdächtiges nachgestellt), 326 sind Zweige für die Figur (nicht einzeln nachgestellt). Proben: `geld`, `kredit`, `viele` (8 Figuren, 10 Jahre), `lawine` (rund 15.000 ferne Touren), `mitbringen` (43 Lagen), `leer` (4 Lagen). Für Arbeit, Altern, Sterben und Ansehen ohne Fund nur gelesen, darum nicht „in Ordnung“ |
+| 2 nur an einer Stelle behoben | 2 Treffer (in 4.6 und 4.8) | Letzte Korrekturen angesehen. Bohrhaken nach dem Laden (1699dea): `laden 150 1 1966 3`, `2 1972 2`, `3 1969 2`, ganzer Spielstand gleich. Partnername ohne Partner (7dfdb03) und Namen mit Strich (a4f15cf, c2aab28): übrige Stellen nur gelesen |
+| 9 angezeigt gegen gerechnet | 2 Funde (4.1, 4.5), 1 Verdacht (V4) | `erwischt 150 1`, je 2.000 Würfe. Prozent beim späteren Erzählen: Anzeige und Wurf nutzen dieselbe Rechnung (gelesen). Kreditraten und Dauerangaben nicht gegen den Verlauf gemessen |
+| 17 Reihenfolge | 0 Funde | `drittel 420 <Saat> 1967` mit `AB_NUMMER=190`, Saaten 1, 7, 23, je rund 50 Paare: Touren früher gegen später 15,1 zu 20,0, 16,9 zu 17,0, 18,3 zu 17,6, keine feste Richtung. Genehmigung im selben Monat: erst Staat und Verein, dann Ansehen, wie im Konzept (gelesen). Ereignisse ferner Touren werden an ihrem Tag verbucht (gelesen) |
+
+## Was nicht geprüft werden konnte
+- Die Seiten des World Mode und das Spielen der eigenen Expedition auf der Karte (noch nicht gebaut).
+- Die 326 Zweige für die Figur einzeln.
+- Ob die Welt richtig geeicht ist. Das ist noch offen und kein Fund.
