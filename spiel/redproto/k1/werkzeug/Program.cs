@@ -27,6 +27,8 @@ switch (args.Length > 0 ? args[0] : "")
     case "koerper": KoerperLauf(); break;
     case "wuerfeln": Wuerfeln(); break;
     case "freiallein": FreiAllein(); break;
+    case "ruhe": Ruhetage(args.Length > 1 ? int.Parse(args[1]) : 5); break;
+    case "still": Verschwiegen(args.Length > 1 ? int.Parse(args[1]) : 5); break;
     case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }
 
@@ -374,13 +376,17 @@ static void OhneFunk(int saat)
     string Seite() => t.Drueber ?? t.Seite;
     t.Klick("neue_tour"); t.Klick("wuerfeln");
     t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_01_everest"), ("berg", ""));
+    for (int j = 0; j < 8 && t.Werte.ToJsonString().Contains("Siege") == false; j++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1));
+    Console.WriteLine("Stil gewählt");
     t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("weiter");
     Console.WriteLine("nach dem Team: " + Seite());
     if (Seite() == "packliste") t.Klick("los");
-    if (Seite() == "frage") t.Klick("antwort", ("nr", 0));
+    for (int j = 0; j < 6 && Seite() == "frage"; j++) { Console.WriteLine("Frage: " + t.Werte["titel"]); t.Klick("antwort", ("nr", 0)); }
     Console.WriteLine("Seite: " + Seite() + ", Funk " + t.Kern.Expedition?.Funk);
-    if (t.Kern.Expedition is null) { Console.WriteLine(t.Werte.ToJsonString()[..Math.Min(1500, t.Werte.ToJsonString().Length)]); return; }
-    t.Klick("seite", ("id", "planung")); var zeilen = t.Werte["zeilen"]?.ToJsonString() ?? ""; Console.WriteLine("Planung: " + zeilen[..Math.Min(900, zeilen.Length)]);
+    for (int j = 0; j < 0; j++) { if (Seite() == "frage") t.Klick("antwort", ("nr", 0)); else if (Seite() == "expedition" && t.Werte["jetzt"]!.AsArray().Count > 0) t.Klick("jetzt", ("nr", 0), ("knopf", 0)); else break; }
+    Console.WriteLine("Seite " + Seite() + ", Expedition " + (t.Kern.Expedition != null) + ", Tag " + t.Kern.Expedition?.TagNr);
+    if (t.Kern.Expedition is null) { Console.WriteLine(t.Werte.ToJsonString()[..Math.Min(1200, t.Werte.ToJsonString().Length)]); return; }
+    t.Klick("seite", ("id", "planung")); var zeilen = t.Werte["zeilen"]?.ToJsonString() ?? ""; Console.WriteLine("Planung: " + zeilen[..Math.Min(1500, zeilen.Length)]);
     if (t.Kern.Expedition.Funk) t.Klick("aendern", ("id", "funk"));
     Console.WriteLine("Funk jetzt " + t.Kern.Expedition.Funk);
     t.Klick("seite", ("id", "expedition"));
@@ -389,7 +395,71 @@ static void OhneFunk(int saat)
         if (Seite() == "frage") { t.Klick("antwort", ("nr", 0)); continue; }
         var g = t.Werte["gruppen"]?.AsArray(); var ex = t.Kern.Expedition; if (ex is null) break;
         var orte = g?.Select(x => x!["ort"]!.GetValue<string>()).ToArray() ?? Array.Empty<string>();
-        if (i > 3 && orte.Distinct().Count() > 1 || i == 39) { Console.WriteLine($"Tag {ex.TagNr}, Funk {ex.Funk}"); foreach (var x in g) Console.WriteLine("  " + x!.ToJsonString()[..Math.Min(700, x.ToJsonString().Length)]); break; }
+        if (i > 3 && ex.Da.Any(l => l.Wo != ex.Leute.First(m => m.M.Spieler).Wo) || i == 39) { Console.WriteLine($"Tag {ex.TagNr}, Funk {ex.Funk}"); foreach (var x in g) Console.WriteLine($"  {x!["ort"]}: {string.Join("; ", x["leute"]!.AsArray().Select(l => $"{l!["name"]} ({l["text"]})"))} | {x["auftrag"]?.ToJsonString()}"); Console.WriteLine("  Ich: " + ex.Leute.First(l => l.M.Spieler).M.Nummer + " in Lager " + ex.Leute.First(l => l.M.Spieler).Wo + "; andere: " + string.Join(", ", ex.Da.Where(l => !l.M.Spieler).Select(l => l.M.Nummer + "=" + l.Wo))); break; }
+        t.Klick("vorspulen", ("wie", "tag"));
+    }
+}
+static void Ruhetage(int saat)
+{
+    using var t = new MountainMaster.Tests.GanzeTour(saat);
+    string Seite() => t.Drueber ?? t.Seite;
+    t.Klick("neue_tour"); t.Klick("wuerfeln");
+    t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_01_everest"), ("berg", ""));
+    for (int j = 0; j < 8 && t.Werte.ToJsonString().Contains("Siege") == false; j++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1));
+    Console.WriteLine("Stil gewählt");
+    t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("weiter");
+    Console.WriteLine("nach dem Team: " + Seite());
+    if (Seite() == "packliste") t.Klick("los");
+    for (int j = 0; j < 6 && Seite() == "frage"; j++) { Console.WriteLine("Frage: " + t.Werte["titel"]); t.Klick("antwort", ("nr", 0)); }
+    Console.WriteLine("Seite: " + Seite() + ", Funk " + t.Kern.Expedition?.Funk);
+    for (int j = 0; j < 0; j++) { if (Seite() == "frage") t.Klick("antwort", ("nr", 0)); else if (Seite() == "expedition" && t.Werte["jetzt"]!.AsArray().Count > 0) t.Klick("jetzt", ("nr", 0), ("knopf", 0)); else break; }
+    Console.WriteLine("Seite " + Seite() + ", Expedition " + (t.Kern.Expedition != null) + ", Tag " + t.Kern.Expedition?.TagNr);
+    if (t.Kern.Expedition is null) { Console.WriteLine(t.Werte.ToJsonString()[..Math.Min(1200, t.Werte.ToJsonString().Length)]); return; }
+    t.Klick("seite", ("id", "planung")); var zeilen = t.Werte["zeilen"]?.ToJsonString() ?? ""; Console.WriteLine("Planung: " + zeilen[..Math.Min(1500, zeilen.Length)]);
+    if (t.Kern.Expedition.Funk) t.Klick("aendern", ("id", "funk"));
+    Console.WriteLine("Funk jetzt " + t.Kern.Expedition.Funk);
+    t.Klick("seite", ("id", "expedition"));
+    for (int i = 0; i < 20 && Seite() is "expedition" or "frage"; i++)
+    {
+        if (Seite() == "frage") { t.Klick("antwort", ("nr", 0)); continue; }
+        var ex = t.Kern.Expedition; if (ex is null) break;
+        var vor = ex.Da.ToDictionary(l => l.M.Nummer, l => (l.M.Koerper.Energie, l.M.Koerper.Verfassung, l.Wo));
+        t.Klick("vorspulen", ("wie", "tag"));
+        foreach (var l in ex.Da.Where(l => l.Heute == MountainMaster.Kern.Leiten.Tagwerk.Ruhen && vor.ContainsKey(l.M.Nummer)).Take(2))
+            Console.WriteLine($"Tag {ex.TagNr}: Lager {vor[l.M.Nummer].Wo} Ruhetag, Energie {vor[l.M.Nummer].Energie:0} auf {l.M.Koerper.Energie:0}, Verfassung {vor[l.M.Nummer].Verfassung:0.0} auf {l.M.Koerper.Verfassung:0.0}");
+    }
+}
+static void Verschwiegen(int saat)
+{
+    using var t = new MountainMaster.Tests.GanzeTour(saat);
+    string Seite() => t.Drueber ?? t.Seite;
+    t.Klick("neue_tour"); t.Klick("wuerfeln");
+    t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_01_everest"), ("berg", ""));
+    for (int j = 0; j < 8 && t.Werte.ToJsonString().Contains("Siege") == false; j++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1));
+    Console.WriteLine("Stil gewählt");
+    t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("weiter");
+    Console.WriteLine("nach dem Team: " + Seite());
+    if (Seite() == "packliste") t.Klick("los");
+    for (int j = 0; j < 6 && Seite() == "frage"; j++) { Console.WriteLine("Frage: " + t.Werte["titel"]); t.Klick("antwort", ("nr", 0)); }
+    Console.WriteLine("Seite: " + Seite() + ", Funk " + t.Kern.Expedition?.Funk);
+    for (int j = 0; j < 0; j++) { if (Seite() == "frage") t.Klick("antwort", ("nr", 0)); else if (Seite() == "expedition" && t.Werte["jetzt"]!.AsArray().Count > 0) t.Klick("jetzt", ("nr", 0), ("knopf", 0)); else break; }
+    Console.WriteLine("Seite " + Seite() + ", Expedition " + (t.Kern.Expedition != null) + ", Tag " + t.Kern.Expedition?.TagNr);
+    if (t.Kern.Expedition is null) { Console.WriteLine(t.Werte.ToJsonString()[..Math.Min(1200, t.Werte.ToJsonString().Length)]); return; }
+    t.Klick("seite", ("id", "planung")); var zeilen = t.Werte["zeilen"]?.ToJsonString() ?? ""; Console.WriteLine("Planung: " + zeilen[..Math.Min(1500, zeilen.Length)]);
+    if (t.Kern.Expedition.Funk) t.Klick("aendern", ("id", "funk"));
+    Console.WriteLine("Funk jetzt " + t.Kern.Expedition.Funk);
+    t.Klick("seite", ("id", "expedition"));
+    for (int i = 0; i < 40 && Seite() is "expedition" or "frage"; i++)
+    {
+        if (Seite() == "frage") { t.Klick("antwort", ("nr", 0)); continue; }
+        var ex = t.Kern.Expedition; if (ex is null) break;
+        var still = ex.Da.Where(l => !l.Bekannt && !l.M.Spieler && l.M.Koerper.Hoehenkrankheit >= 24 && l.M.Koerper.Hoehenkrankheit < 46).ToArray();
+        if (still.Length > 0)
+        {
+            Console.WriteLine($"Tag {ex.TagNr}: verschwiegen bei " + string.Join(", ", still.Select(l => $"Nr {l.M.Nummer} ({l.M.Koerper.Hoehenkrankheit:0}, Lager {l.Wo})")) + "; zugegeben: " + ex.Da.Count(l => l.Bekannt));
+            foreach (var x in t.Werte["gruppen"]!.AsArray()) Console.WriteLine($"  {x!["ort"]}: " + string.Join("; ", x["leute"]!.AsArray().Where(l => l!["art"]!.GetValue<string>() != "ok").Select(l => $"{l!["name"]} ({l["text"]})")));
+            break;
+        }
         t.Klick("vorspulen", ("wie", "tag"));
     }
 }

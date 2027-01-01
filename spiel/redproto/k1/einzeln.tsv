@@ -68,3 +68,22 @@
 110	anker_haelt_folge 0,4, 0,35, 0,2, 0,05	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt
 111	Fixseile.cs:144 bis 146 und Sicherung.FaengtSich: flach nichts, harter Firn 10 %, weicher 50 %, Fels und Eis Absturz; fangen nur mit Pickel oder Eisgerät	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt
 112	sturz_im_firn je_punkt_eis_ueber_5 0,05, Sicherung.cs:162	Keine Wahl in der Regel; Folge wird gemeldet.	stimmt
+114	Lagerplaner.cs:103 bis 128 (6 h, unter 60 % bis 9 h, sonst enger Platz oder Stufe, Gipfel und zurueck 16 h), daten/lager.json planer	Plaetze vor dem Start auf der Karte setzen und wegnehmen (Planung, Zeile lager; SpielwerteExpedition.LagerplatzTu)	stimmt
+115	lager.json abstand 4/6/9, laenger 0,1, vorsichtig 0,25; Expeditionsplaner.cs:70 bis 81	Zahl der Lager ueber Setzen und Wegnehmen auf der Karte; die Namen viele/normal/wenige gibt es nicht als Wahl	stimmt
+116	lager.json planer unter/gross/darueber/letztes, Lagerplaner	Keine Wahl in der Regel; Vorrat steht an jedem Lager auf der Seite	stimmt
+117	lager.json schlafplatz_kg 4, ration_kg 1	Keine Wahl	stimmt
+118	Expeditionsplaner.cs:126 bis 152 (bis 3 alles zusammen, bis 7 eine Seilschaft vor, ab 8 alle Aufgaben und zwei Gipfelgruppen); Warnung beim Alleingehen SpielwerteExpedition.cs:393	Leiter vergibt Rollen auf der Planungsseite; Spieler wird eingeteilt wie alle; Warnung wenn er allein losgeht. Alleinschicken durch den Leiter siehe F23	stimmt
+120	Expedition.cs:248 (Wind nur unter oben_ab_m 6800, Sturm niemand), Expedition.cs:409 (gemeinsame Ruhe nach Jahren), ExpeditionTag.cs:104	Keine Wahl. Pause ueber 6800 m erst nach drei Lasten zwei Tage statt nach jeder: schon bei 5H als K697 und als Frage gemeldet	bekannt
+122	Lauf funk 5 (werkzeug): ohne Funk zeigt die Expeditionsseite Lager 1 samt Zustand	Funk in der Planung abwaehlbar, man sieht trotzdem alle Gruppen: schon bei 5H als F17 (K703) gemeldet	bekannt
+123	expedition.json ausruhen_verfassung 1,7; Lauf ruhe: am Ruhetag Energie voll	Ruhen als Tagesaufgabe waehlbar. Die Zahl rund 70 Energie nicht gemessen (alle Laeufe starteten fast voll)	offen
+124	ExpeditionLager.cs:120 bis 124 und 205 (ein Teil je Tag, nur Angeschlagenes)	Flicken als Tagesaufgabe, Satz ausruestung_geflickt	stimmt
+128	leiten.json krank_runter, verschweigen, auffallen, reden wie im Konzept; ExpeditionMorgen.cs:95 bis 104, Leiterregeln.cs:134 und 145; Seite: SpielwerteTour.cs:115 mit Zustandstext.cs nimmt den echten Koerper	Spieler wird gefragt, ob er es sagt (FragtObErsSagt/SagtEs). Die Seite zeigt Leiden anderer, ohne zu fragen, ob sie zugegeben sind (V7)	Verdacht V7
+131	ExpeditionTag.cs:45 (Hochtraeger weigern), leiten.json gruppenfuehrer, aufbruch ankunft_spaetestens 14, seile_pruefen_alle_tage 7, abgeben	Funk und Rollen waehlbar, Aufgaben abgeben im Plan; Aufbruchszeit nicht stellbar (siehe F16)	stimmt
+132	leiten.json seile_pruefen_alle_tage, Seilwerte wie K100 bis K102	Seile pruefen als Tagesaufgabe waehlbar	stimmt
+133	Gipfelwahl.cs:35 bis 59 (fit, versprochen, Leiter, Art, Wert 0 bis 100, einer kann vorsteigen)	Leiter kann selbst waehlen, wen er zum Gipfel schickt (Aufgabe Gipfelgang, SpielwerteExpedition.cs:410); Satz bei Nichtauswahl	stimmt
+134	expedition.json gipfelgruppe (2, 3 Rest, 4, 8, enger Platz 2, Helfer 2, 10 %), Gipfelwahl.cs:70 bis 82	Leiter waehlt die Leute je Gipfelgang selbst	stimmt
+136	ExpeditionMorgen.cs:133 bis 175, Krisenregeln, wenn_es_schiefgeht.json	Spielender Leiter wird bei zerstoertem Lager gefragt (LagerFrage), nach Todesfall jeder. Geld gibt es im Prototyp nicht	stimmt
+137	wenn_es_schiefgeht.json haelt_durch_tage und haelt_durch_wer genau wie Konzept	Keine Wahl in der Regel	stimmt
+138	leiten.json alleingang, ExpeditionTag.cs:478 bis 492	Spieler kann selbst zum Gipfel gehen. Wer vorne geht, wird nicht gefragt, ob er wartet, zurueckschickt oder weitergeht (V8)	Verdacht V8
+139	leiten.json teilen wie Konzept, Teams/Teilen.cs:62 bis 74	Das Spiel fragt selbst und bietet nur nichts oder Wissen an; Hilfe beim Seil, Material, Geld kommen nie vor, der Gefragte entscheidet nicht selbst (V9). Start am selben Tag siehe V4	Verdacht V9
+142	SpielwerteExpedition.cs:155 (zwei Leute), versuche.json zuschauen_hoechstens_tage 14, ExpeditionLager.cs:156	Erkunden, Zuschauen, Route aendern per Knopf	stimmt
