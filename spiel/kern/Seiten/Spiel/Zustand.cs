@@ -85,7 +85,10 @@ public sealed class Zustand
     public string Bergwunsch { get; set; } = ""; public string Routenwunsch { get; set; } = "";
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
     public int? Tragtiere { get; set; }
+    /// <summary>Geht die eigene Figur oben mit Flasche? Die anderen entscheiden selbst (EICHEN-P).</summary>
     public bool Flaschen { get; set; }
+    /// <summary>Wem der Spieler als Leiter gesagt hat, dass er eine nehmen soll.</summary>
+    public List<int> Flaschenpflicht { get; set; } = new();
     public bool Funk { get; set; }
     public bool Radio { get; set; }
     /// <summary>Jemand weiß, wohin sie gehen und wann sie zurück sein wollen (RETTUNG Punkt 1).</summary>
@@ -142,6 +145,8 @@ public sealed class Zustand
     public List<int> Gepackte { get; set; } = new();
     /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
     public bool Kinderplan { get; set; }
+    /// <summary>Der Mentor hat gewarnt und wartet auf die Antwort (FIX-15, F05).</summary>
+    public bool Kinderwarnung { get; set; }
 }
 
 /// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>

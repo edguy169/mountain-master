@@ -15,7 +15,8 @@ internal sealed class Fernausgang
     public List<Fernereignis> Ereignisse { get; } = new();
     public int[] Oben = Array.Empty<int>(); public DateOnly? Gipfeltag;
     /// <summary>An diesem Tag sind alle wieder unten oder tot.</summary>
-    public DateOnly Ende; public bool Flaschen; public int Versuche;
+    public DateOnly Ende; public bool Flaschen; public int Versuche; /// <summary>Wer ohne ging, obwohl das Team Flaschen hatte.</summary>
+    public int[] Ohne = Array.Empty<int>();
     /// <summary>Warum eine Expedition beim letzten Versuch umgekehrt ist.</summary>
     public Leiten.Umkehrgrund Grund;
     /// <summary>Die Route wurde bis zu ihrem Ende geklettert, bei einer kurzen in der Wand zählt ihr letzter Stand.</summary>
@@ -41,7 +42,7 @@ internal sealed class Fernausgang
         if (Ereignisse.Count > 0) o["was"] = new JsonArray(Ereignisse.Select(e => (JsonNode?)Z(new[] { e.Tag.DayNumber, e.Wer, (int)e.Art, e.Zahl, e.Tage })).ToArray()); if (SahAlles.Length > 0) o["sah"] = Z(SahAlles); if (Rettung.Count > 0) o["rettung"] = new JsonArray(Rettung.Select(x => (JsonNode?)new JsonArray(x.Kosten, Z(x.Fuer))).ToArray());
         if (Gelernt.Count > 0) o["gelernt"] = new JsonArray(Gelernt.Select(g => (JsonNode?)new JsonArray(g.Wer, new JsonArray(g.Was.Select(l => (JsonNode?)new JsonArray((int)l.Faehigkeit, l.Punkte, l.Schwere, l.Hoechstens)).ToArray()))).ToArray());
         if (Folgen.Count > 0) o["folgen"] = new JsonArray(Folgen.Select(f => (JsonNode?)new JsonArray(f.Wer, f.Zu, f.Vertrauen, f.Sympathie)).ToArray()); if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone(); if (Lager is not null) o["lager"] = Lager.DeepClone(); if (Stil is { } st) o["stil"] = new JsonArray(st.Frei ? 1 : 0, st.OhneSeil ? 1 : 0, st.Bohrhaken, st.Verbindung, st.AndereSeite ? 1 : 0, st.Gerade ? 1 : 0, new JsonArray(st.Weitere.Select(s => (JsonNode?)s).ToArray()));
-        if (Grund != 0) o["grund"] = (int)Grund;
+        if (Grund != 0) o["grund"] = (int)Grund; if (Ohne.Length > 0) o["ohne"] = Z(Ohne);
         if (Lawinen.Count > 0) o["lawinen"] = System.Text.Json.JsonSerializer.SerializeToNode(Lawinen);
         if (Anlaesse.Count > 0) o["anlaesse"] = Z(Anlaesse.SelectMany(x => new[] { x.Wem, x.Von, (int)x.Art })); return o;
     }
@@ -50,7 +51,7 @@ internal sealed class Fernausgang
         var w = Z(o["werte"]); var a = new Fernausgang { Ende = DateOnly.FromDayNumber(o["ende"]!.GetValue<int>()), Gipfeltag = w[0] == 0 ? null : DateOnly.FromDayNumber(w[0]), Flaschen = w[1] != 0, Versuche = w[2], Geschafft = w[3] != 0, Hochtraegertote = w[4], Stunden = o["zeit"]![0]!.GetValue<double>(), Hoechster = o["zeit"]![1]!.GetValue<double>(), Oben = Z(o["oben"]), Durch = Z(o["durch"]), Haken = o["haken"]?.DeepClone().AsObject(), Seile = o["seile"]?.DeepClone().AsObject(), Lager = o["lager"]?.DeepClone().AsArray() };
         foreach (var e in o["was"]?.AsArray() ?? new JsonArray()) { var z = Z(e); a.Ereignisse.Add(new(DateOnly.FromDayNumber(z[0]), z[1], (Fernart)z[2], z[3], z[4])); } if (o["sah"] is { } s) a.SahAlles = Z(s); foreach (var x in o["rettung"]?.AsArray() ?? new JsonArray()) a.Rettung.Add((x![0]!.GetValue<int>(), Z(x[1])));
         if (o["stil"] is JsonArray st) a.Stil = new Tourstil(st[0]!.GetValue<int>() == 1, st[1]!.GetValue<int>() == 1, st[2]!.GetValue<double>(), st[6]!.AsArray().Select(x => x!.GetValue<string>()).ToArray(), st[3]!.GetValue<int>(), st[4]!.GetValue<int>() == 1, st[5]!.GetValue<int>() == 1);
-        a.Grund = (Leiten.Umkehrgrund)(o["grund"]?.GetValue<int>() ?? 0);
+        if (o["ohne"] is { } oh) a.Ohne = Z(oh); a.Grund = (Leiten.Umkehrgrund)(o["grund"]?.GetValue<int>() ?? 0);
         if (o["lawinen"] is { } la) a.Lawinen.AddRange(System.Text.Json.JsonSerializer.Deserialize<List<Leiten.Tourlawine>>(la)!);
         if (o["anlaesse"] is { } an) foreach (var x in Z(an).Chunk(3)) a.Anlaesse.Add(new(x[0], x[1], (Notfall.Berganlassart)x[2]));
         foreach (var g in o["gelernt"]?.AsArray() ?? new JsonArray()) a.Gelernt.Add((g![0]!.GetValue<int>(), g[1]!.AsArray().Select(l => new Lernstoff((Faehigkeit)l![0]!.GetValue<int>(), l[1]!.GetValue<double>(), l[2]!.GetValue<double>(), l[3]!.GetValue<int>())).ToArray()));
@@ -84,6 +85,8 @@ internal sealed class Fernfahrt
     public bool Krieg { get; init; }
     /// <summary>Haben sie Flaschen dabei? Das steht fest, bevor sie losfahren.</summary>
     public bool Flaschen { get; init; }
+    /// <summary>Wer trotzdem ohne geht, jeder hat das für sich entschieden (EICHEN-P).</summary>
+    public int[] Ohne { get; init; } = Array.Empty<int>();
     /// <summary>So viele Ereignisse kennt die Welt schon.</summary>
     public int Bekannt;
     /// <summary>Der Spieler ist dort, das Team klettert gerade auf der Karte.</summary>
@@ -94,7 +97,7 @@ internal sealed class Fernfahrt
     {
         if (Aus is null && Rechnet is not null) Aus = Rechnet.GetAwaiter().GetResult();
         var o = new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }.Concat(Schluss is { } sch ? new[] { sch.DayNumber } : Array.Empty<int>())), ["aus"] = Aus?.Speichern() };
-        if (Gehoert != Leiten.Traegerschaft.Freunde) o["gehoert"] = (int)Gehoert; if (Flaschen) o["flaschen"] = true; if (Krieg) o["krieg"] = true; if (Stil != default) o["kletterstil"] = (int)Stil; if (Versprochen.Length > 0) o["versprochen"] = Bergzustand.Zahlen(Versprochen);
+        if (Gehoert != Leiten.Traegerschaft.Freunde) o["gehoert"] = (int)Gehoert; if (Flaschen) o["flaschen"] = true; if (Ohne.Length > 0) o["ohne"] = Bergzustand.Zahlen(Ohne); if (Krieg) o["krieg"] = true; if (Stil != default) o["kletterstil"] = (int)Stil; if (Versprochen.Length > 0) o["versprochen"] = Bergzustand.Zahlen(Versprochen);
         if (Koerper.Count > 0) o["koerper"] = new JsonObject(Koerper.Select(k => KeyValuePair.Create(k.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)k.Value.DeepClone()))); if (Geuebt.Count > 0) o["geuebt"] = new JsonArray(Geuebt.Select(g => (JsonNode?)new JsonArray(g.Key, g.Value)).ToArray()); if (Gewicht is { } gw) o["gewicht"] = Bergzustand.Zahlen(gw.Select(g => (int)g)); return o;
     }
     internal static SortedDictionary<int, JsonObject> KoerperAus(JsonNode? o) { var l = new SortedDictionary<int, JsonObject>(); foreach (var (nr, k) in o?.AsObject() ?? new()) l[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = k!.DeepClone().AsObject(); return l; }
@@ -102,6 +105,6 @@ internal sealed class Fernfahrt
     {
         var l = o["leute"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
         return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Schluss = z.Length > 6 ? DateOnly.FromDayNumber(z[6]) : null, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null,
-            Flaschen = o["flaschen"]?.GetValue<bool>() ?? false, Krieg = o["krieg"]?.GetValue<bool>() ?? false, Stil = (Kletterstil)(o["kletterstil"]?.GetValue<int>() ?? 0), Gehoert = (Leiten.Traegerschaft)(o["gehoert"]?.GetValue<int>() ?? 0), Versprochen = o["versprochen"]?.AsArray().Select(v => v!.GetValue<int>()).ToArray() ?? Array.Empty<int>(), Koerper = KoerperAus(o["koerper"]), Geuebt = new(o["geuebt"]?.AsArray().ToDictionary(g => g![0]!.GetValue<int>(), g => g![1]!.GetValue<double>()) ?? new()), Gewicht = o["gewicht"]?.AsArray().Select(g => (Zielgewicht)g!.GetValue<int>()).ToArray() };
+            Flaschen = o["flaschen"]?.GetValue<bool>() ?? false, Ohne = o["ohne"]?.AsArray().Select(v => v!.GetValue<int>()).ToArray() ?? Array.Empty<int>(), Krieg = o["krieg"]?.GetValue<bool>() ?? false, Stil = (Kletterstil)(o["kletterstil"]?.GetValue<int>() ?? 0), Gehoert = (Leiten.Traegerschaft)(o["gehoert"]?.GetValue<int>() ?? 0), Versprochen = o["versprochen"]?.AsArray().Select(v => v!.GetValue<int>()).ToArray() ?? Array.Empty<int>(), Koerper = KoerperAus(o["koerper"]), Geuebt = new(o["geuebt"]?.AsArray().ToDictionary(g => g![0]!.GetValue<int>(), g => g![1]!.GetValue<double>()) ?? new()), Gewicht = o["gewicht"]?.AsArray().Select(g => (Zielgewicht)g!.GetValue<int>()).ToArray() };
     }
 }

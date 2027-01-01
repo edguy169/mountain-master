@@ -44,7 +44,7 @@ public sealed partial class Ruhmthema
 
     /// <summary>Trägt die Tour und alles ein, was dabei zum ersten Mal war.</summary>
     private void TrageEin(Fahrt f, string route, DateOnly tag, int[] oben, int[] geheim, int[] tote, int rang, bool winter, bool flaschen, bool frei, bool drama, double hoechster, double stunden, Leistung? l, bool gipfel, RouteEroeffnet? eroeffnet,
-        IReadOnlyList<(int Wer, Leistung? Beste, double Ansehen, double Basis, bool Hoch, double Ohne)> wer, Tourstil? tourstil, (int[] Gerettet, int[] Retter)? hilfe)
+        IReadOnlyList<(int Wer, Leistung? Beste, double Ansehen, double Basis, bool Hoch, double Ohne)> wer, Tourstil? tourstil, (int[] Gerettet, int[] Retter)? hilfe, int[] ohneFlasche)
     {
         var neu = new List<Chronikeintrag>(); void Eintrag(Chronikart a, string ziel, string weg, IReadOnlyList<int> leute) { if (neu.All(x => x.Art != a || x.Ziel != ziel)) neu.Add(new Chronikeintrag(tag, a, ziel, weg, leute)); }
         if (eroeffnet is not null && oben.Length > 0) _routennamen[f.Ziel + "|" + route] = eroeffnet.Name;
@@ -59,7 +59,7 @@ public sealed partial class Ruhmthema
                         case Rekordart.Berg: Eintrag(Chronikart.Erstbesteigung, z, weg, oben); break;
                         case Rekordart.Route: Eintrag(Chronikart.NeueRoute, z, weg, oben); break;
                         case Rekordart.Winter or Rekordart.WinterRoute: Eintrag(Chronikart.ErsteImWinter, z, weg, oben); break;
-                        case Rekordart.OhneSauerstoff: Eintrag(Chronikart.ErsteOhneFlasche, z, weg, oben); break;
+                        case Rekordart.OhneSauerstoff: Eintrag(Chronikart.ErsteOhneFlasche, z, weg, ohneFlasche.Length > 0 ? ohneFlasche : oben); break;
                         case Rekordart.FreiRoute or Rekordart.FreiBerg: Eintrag(Chronikart.ErsteFrei, z, weg, oben); break;
                         case Rekordart.RangBerg or Rekordart.RangRoute: if (l.Rang >= 5) Eintrag(Chronikart.ErsterAllein, z, weg, oben); else if (l.Rang == 4 && g.Berg.Hoehe >= W.RangAbM) Eintrag(Chronikart.ErsterAlpinstil, z, weg, oben); break;
                         case Rekordart.Zeit: Eintrag(Chronikart.Schnellste, z, weg, oben); break;

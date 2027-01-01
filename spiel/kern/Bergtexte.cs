@@ -220,7 +220,9 @@ public sealed class Bergtexte
     /// <summary>Beide Sätze brauchen dieselben Werte. Wie ein Ort oder er und sie darin stehen, darf verschieden sein, denn die Sätze sind anders gebaut.</summary>
     private static bool Gleich(string en, string de, bool berg)
     {
-        static HashSet<string> Nur(string s) => Texte.Luecken(s).Select(Klein).Where(x => !Szenen.Fuerwort.Ist(x) && !Szenen.Ortswendungen.Ist(x)).ToHashSet(StringComparer.Ordinal); return berg ? Nur(en).SetEquals(Nur(de)) && Gebraucht(de).All(Gebraucht(en).Contains) : Texte.Luecken(en).SetEquals(Texte.Luecken(de));
+        static HashSet<string> Nur(string s) => Texte.Luecken(s).Select(Klein).Where(x => !Szenen.Fuerwort.Ist(x) && !Szenen.Ortswendungen.Ist(x)).ToHashSet(StringComparer.Ordinal); if (berg) return Nur(en).SetEquals(Nur(de)) && Gebraucht(de).All(Gebraucht(en).Contains);
+        // Auf dem Abenteuer dürfen sich nur die Fürwörter unterscheiden, im Deutschen braucht man sie an anderen Stellen
+        static HashSet<string> Ohne(string s) => Texte.Luecken(s).Where(x => !Szenen.Fuerwort.Ist(Klein(x))).ToHashSet(StringComparer.Ordinal); return Ohne(en).SetEquals(Ohne(de)) && Gebraucht(de).All(Gebraucht(en).Contains);
     }
 
     /// <summary>Liest „wenn“. Der Name allein verlangt ein Wort, mit _ab und _bis eine Zahl, mit true oder false, dass es den Wert gibt.</summary>

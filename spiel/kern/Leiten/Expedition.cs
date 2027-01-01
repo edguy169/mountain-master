@@ -96,7 +96,7 @@ public sealed partial class Expedition
     private Expeditionsplan MitWegflaschen(Expeditionsplan plan)
     {
         if (!plan.Flaschen) return plan; var be = plan.Bedarf.ToArray(); double eine = be.Length == 0 || be[^1].Flaschen <= 0 ? plan.FlascheKg : (be[^1].Kg - be[^1].MaterialKg - be[^1].Rationen * P.Lager.Regeln.RationKg) / be[^1].Flaschen;
-        for (int i = 1; i < be.Length; i++) if (plan.Hoehen[i] > Basislager.FlascheAb) { double fl = Math.Ceiling(P.Aufbau.Wegtage(Berg.Etappe(i, Heute, false)) * P.Aufbau.Vorne * 1.5); be[i - 1] = be[i - 1] with { Flaschen = be[i - 1].Flaschen + fl, Kg = be[i - 1].Kg + fl * eine }; }
+        for (int i = 1; i < be.Length; i++) if (plan.Hoehen[i] > Basislager.FlascheAb) { double fl = Math.Ceiling(P.Aufbau.Wegtage(Berg.Etappe(i, Heute, false)) * P.Aufbau.Vorne * 1.5 * AnteilMit(plan)); be[i - 1] = be[i - 1] with { Flaschen = be[i - 1].Flaschen + fl, Kg = be[i - 1].Kg + fl * eine }; }
         return plan with { Bedarf = be };
     }
 
@@ -168,7 +168,7 @@ public sealed partial class Expedition
     /// Für wie viele Gipfelleute reicht, was im letzten Lager wirklich liegt: Schlafplätze, zwei Tage Essen und drei Flaschen für jeden (P98). Dauert es länger, als der Plan im schlechten Fall vorsah, rechnet der Leiter damit weiter und schickt eine
     /// kleinere Gruppe, statt zu warten, bis alle zu müde sind.
     /// </summary>
-    public int ReichtFuer { get { if (Letztes == 0) return 0; var l = Lager[Fest]; return l.Steht ? (int)Math.Min(Schlafplaetze(Fest), Math.Min(l.Rationen / Obentage(Letztes - Fest), Plan.Flaschen ? l.Flaschen / 3 : 99) + 1e-9) : 0; } }
+    public int ReichtFuer { get { if (Letztes == 0) return 0; var l = Lager[Fest]; return l.Steht ? (int)Math.Min(Schlafplaetze(Fest), Math.Min(l.Rationen / Obentage(Letztes - Fest), Plan.Flaschen ? l.Flaschen / 3 + Da.Count(x => OhneLuft(x)) : 99) + 1e-9) : 0; } }
     public bool GenugFuerEine => ReichtFuer >= (Da.Count() == 1 ? 1 : 2);
     private bool Bereit => Voll || TagNr >= Plan.Aufbau.Bis && GenugFuerEine;
     /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
@@ -183,7 +183,7 @@ public sealed partial class Expedition
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
     private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
     {
-        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Auf(Tempo(t)) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.Ab(Tempo(t)), 0, b, false, true); }
+        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Auf(Tempo(t)) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitFlasche(t) && MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.Ab(Tempo(t)), 0, b, false, true); }
         return t.M.Koerper.Energie - e >= Basislager.BleibtUebrig;
     }
     /// <summary>Käme einer mit voller Last an einem Tag zu einem Lager und zurück, mit derselben Stunde Spielraum wie beim Vorschlag für den Tag? Danach sucht der Leiter den Platz für Lager 1 aus.</summary>
@@ -217,7 +217,7 @@ public sealed partial class Expedition
     /// <summary>Wie viel von einem Arbeitstag am Weg er heute noch schafft, 0 bis 1.</summary>
     public double Wegteil(Expeditionsteilnehmer t, int bis)
     {
-        var b = Berg.Etappe(bis - 1, Heute, false); double w = Wegtag(t, bis), e = Kraft(t, bis - 1, bis, b.Auf(Tempo(t)) * 1.17 * w, .5, b, MitLuft(bis - 1, bis, 2)) + Kraft(t, bis, bis - 1, b.Ab(Tempo(t)) * w, 0, b, false, true); return Math.Clamp((t.M.Koerper.Energie - Basislager.BleibtUebrig) / Math.Max(1, e), 0, 1);
+        var b = Berg.Etappe(bis - 1, Heute, false); double w = Wegtag(t, bis), e = Kraft(t, bis - 1, bis, b.Auf(Tempo(t)) * 1.17 * w, .5, b, MitFlasche(t) && MitLuft(bis - 1, bis, 2)) + Kraft(t, bis, bis - 1, b.Ab(Tempo(t)) * w, 0, b, false, true); return Math.Clamp((t.M.Koerper.Energie - Basislager.BleibtUebrig) / Math.Max(1, e), 0, 1);
     }
     /// <summary>Wie viel vom Weg eine Gruppe heute schafft, in Tagen aus dem Plan, und wie viele Stunden sie dafür hin und zurück unterwegs ist. Das gilt beim Einteilen, in der groben Rechnung und Feld für Feld.</summary>
     public (double Tage, double Stunden) WegHeute(IReadOnlyList<Expeditionsteilnehmer> t, int bis)

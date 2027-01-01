@@ -57,7 +57,7 @@ public sealed class FahrtSeite : Blattseite
     private Block? Aufstellung(Fahrt f, string nurLeiter)
     {
         if (f.Art != Fahrtart.Expedition || K.Expeditionen.Von(f.Nr) is not { } p) return null; var gehen = Arten.Where(a => a == p.Art || K.Expeditionen.Stelle(a, f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is not null).ToArray(); void Setze(Aufstellung neu) => K.Verteiler.Schritt(() => K.Expeditionen.Stelle(f.Nr, neu));
-        var weg = K.Zeit.Anmarsch(f.Ziel, f.Abreise.Year); var z = new List<Blattzeile>
+        var weg = Fussweg(f); var z = new List<Blattzeile>
         {
             new(T("karriere_tour.wie"), T("karriere_fahrt.art_" + p.Art.ToString().ToLowerInvariant())) { Id = "art", Pfeile = nurLeiter.Length > 0 || gehen.Length < 2 ? null : r => { if (K.Expeditionen.Stelle(gehen[Schritt(Math.Max(0, Array.IndexOf(gehen, p.Art)), r, gehen.Length)], f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { } neu) Setze(neu); } },
             new(T("karriere_fahrt.kletterer"), T("karriere_fahrt.von_noetig", ("zahl", f.Leute.Count), ("braucht", p.Gebraucht)), f.Leute.Count < p.Gebraucht ? "achtung" : ""),

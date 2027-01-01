@@ -93,6 +93,8 @@ public sealed class Berggruppe
     /// <summary>Haben sie ein Zelt dabei?</summary>
     public bool Zelt { get => ZeltDabei; init => ZeltDabei = value; }
     internal bool ZeltDabei;
+    /// <summary>Sie packen noch, und so viel wiegt ein Zelt für jeden (EICHEN-O Punkt 4). null, wenn schon feststeht, was dabei ist, wie beim Spieler.</summary>
+    internal double? PacktNochZelt;
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>
     /// <remarks>Wer sich einmal hochzieht, für den ist frei für den Rest der Tour vorbei, eine zweite Frage gibt es nicht (P126).</remarks>
     public bool Frei { get => _frei && !Hochgezogen; init => _frei = value; }

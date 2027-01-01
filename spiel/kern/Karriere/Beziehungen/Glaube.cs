@@ -32,7 +32,7 @@ public sealed partial class Beziehungsthema
     {
         if (e.Oben.Count == 0 || !e.Oben.Any(Lebt)) return;
         var b = K.Regeln.Berge[f.Ziel];
-        if (!e.Flaschen) Schafft(Wagnis.OhneFlasche, b.Hoehe);
+        if (e.EinerOhne) Schafft(Wagnis.OhneFlasche, b.Hoehe);
         if (b.Achttausender && K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, e.Gipfeltag ?? K.Heute)) Schafft(Wagnis.AchttausenderImWinter, 1);
     }
 

@@ -60,25 +60,25 @@ public sealed partial class Ruhmthema
         // Beide Teams hielten sich für die Ersten, das bleibt umstritten (P51, P130)
         if (zuSpaet) foreach (int w in durch) foreach (int x in _neu.Values.Where(x => x.Ziel == f.Ziel && x.Am < tag).SelectMany(x => x.Leute).Where(K.Bestand.Lebt).Distinct().Order().ToArray()) if (K.Bestand.Lebt(w) && w != x && K.Beziehungen.Kennt(w, x)) K.Beziehungen.VerliertGegen(w, x, Verlorenart.Umstritten);
         int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Leute.Koennen(w, Faehigkeit.Fels, stelle)) >= stelle;
-        var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, e.Flaschen, rang, frei, fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
+        var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, !e.EinerOhne, rang, frei, fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
         if (geheim.Length > 0) hoechster = Math.Min(hoechster, berg.Hoehe * .9);       // gesehen hat sie nur jemand weiter unten
 
         int vorher = bergstand.Begangen; if (gipfel && unbestiegen) bergstand.Begangen = zuSpaet ? Math.Max(1, vorher) : 0;
         // Erst alles rechnen, dann eintragen, sonst wäre der Zweite im Team schon eine Wiederholung
         var ergebnis = new List<(int Wer, Leistung? Beste, double Ansehen, double Basis, bool Hoch, double Ohne)>();
-        if (wertung) foreach (var p in e.Wertung!.Leute.Where(p => p.Rolle != Rolle.NichtImTeam && f.Leute.Contains(p.Kletterer))) ergebnis.Add(VomKern(p, winter, e.Flaschen, drama));
+        if (wertung) foreach (var p in e.Wertung!.Leute.Where(p => p.Rolle != Rolle.NichtImTeam && f.Leute.Contains(p.Kletterer))) ergebnis.Add(VomKern(p, winter, !e.OhneFlasche(p.Kletterer), drama));
         else
         {
             var beste = durch.Length > 0 ? Schaetze(angaben, 0) : null;
             foreach (int w in f.Leute)
             {
-                var a = WelcheRolle(f, w, durch, route); if (beste is null) { double h = Hoechster(angaben, hoechster, w); ergebnis.Add((w, null, h * (a.Rolle == Wert.Rolle.LeiterUnten || a.Rolle == Wert.Rolle.Unten ? HochRolle(f, w) : a.Mal), drama && K.Bestand.Lebt(w) ? berg.Ruhm * W.Drama : 0, true, 0)); continue; }
-                bool oben = durch.Contains(w); var l = oben ? Schaetze(angaben, w)! : beste; ergebnis.Add((w, oben ? l : null, l.Wert(W) * a.Mal, l.RuhmPunkte(W, drama, oben && gipfel && ErsterAusDemLand(f.Ziel, w)) * a.Mal, false, oben ? OhneRekorde(l) * a.Mal : 0));
+                var a = WelcheRolle(f, w, durch, route); if (beste is null) { double h = Hoechster(angaben with { Flaschen = !e.OhneFlasche(w) }, hoechster, w); ergebnis.Add((w, null, h * (a.Rolle == Wert.Rolle.LeiterUnten || a.Rolle == Wert.Rolle.Unten ? HochRolle(f, w) : a.Mal), drama && K.Bestand.Lebt(w) ? berg.Ruhm * W.Drama : 0, true, 0)); continue; }
+                bool oben = durch.Contains(w); var l = oben ? Schaetze(angaben with { Flaschen = !e.OhneFlasche(w) }, w)! : beste; ergebnis.Add((w, oben ? l : null, l.Wert(W) * a.Mal, l.RuhmPunkte(W, drama, oben && gipfel && ErsterAusDemLand(f.Ziel, w)) * a.Mal, false, oben ? OhneRekorde(l) * a.Mal : 0));
             }
         }
         bergstand.Begangen = vorher; var beleg = ergebnis.Select(x => x.Beste).OfType<Leistung>().OrderByDescending(l => l.Wert(W)).FirstOrDefault();
-        foreach (var (w, l, ansehen, basis, hoch, ohne) in ergebnis) Bekommt(f, w, l, route, ansehen, basis, hoch, ohne, winter, e.Flaschen, rang, tag);
-        TrageEin(f, route, tag, durch, geheim, tote, rang, winter, e.Flaschen, frei, drama, hoechster, fern?.Stunden ?? beleg?.Stunden ?? 0, beleg, gipfel, eroeffnet, ergebnis, fern?.Stil, hilfe);
+        foreach (var (w, l, ansehen, basis, hoch, ohne) in ergebnis) Bekommt(f, w, l, route, ansehen, basis, hoch, ohne, winter, !e.OhneFlasche(w), rang, tag);
+        TrageEin(f, route, tag, durch, geheim, tote, rang, winter, !e.EinerOhne, frei, drama, hoechster, fern?.Stunden ?? beleg?.Stunden ?? 0, beleg, gipfel, eroeffnet, ergebnis, fern?.Stil, hilfe, durch.Where(e.OhneFlasche).ToArray());
         if (eroeffnet is not null && eroeffnet.Leute.Any(f.Leute.Contains)) { _neu.Remove(route); _neuAm.Remove(route); }
         if (route.Length > 0) Suchen(f, route);
     }

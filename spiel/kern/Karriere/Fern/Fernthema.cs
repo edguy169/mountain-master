@@ -75,7 +75,11 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
         if (f.Art != Fahrtart.Expedition || f.Leute.Count < R.ExpeditionLeute || !HatBlatt(f.Ziel) || f.Route.Length == 0) return null; string karte = _regal.KarteVon(f.Ziel)!; var b = Blatt(karte); if (b.Route(f.Route) is not { Felder.Length: > 1 } r || b.Hoehe(r.Felder[^1]) < R.ExpeditionAb || b.EndetInDerWand(r.Felder[^1])) return null;
         var x = Neu(f, karte, f.Route, f.BergAb, f.BergBis, 0, true, null); var g = Gegend(karte); return Lauf(x, true).Auf(g.Eigener(K, _regal, x.Ziel)).TageNachPlan();
     }
-    private Fernfahrt Neu(Fahrt f, string karte, string route, DateOnly ab, DateOnly bis, int zurueck, bool gross, DateOnly? schluss) => new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : K.Expeditionen.NimmtFlaschen(f.Leiter, f.Leute, f.Ziel)), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+    private Fernfahrt Neu(Fahrt f, string karte, string route, DateOnly ab, DateOnly bis, int zurueck, bool gross, DateOnly? schluss)
+    {
+        var ohne = gross ? K.Expeditionen.WerOhneGeht(f.Leiter, f.Leute, f.Ziel) : Array.Empty<int>(); bool flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : ohne.Count < f.Leute.Count);
+        return new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+    }
 
     /// <summary>Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.</summary>
     private SortedDictionary<int, JsonObject> Koerper(IEnumerable<int> leute) { var l = new SortedDictionary<int, JsonObject>(); foreach (int w in leute) if (K.Bestand.Lebt(w) && K.Leute.KoerperAmBerg(w) is { } k && k.Speichern() is { Count: > 0 } o) l[w] = o; return l; }
@@ -152,7 +156,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
         if (!a.Geschafft && a.Grund != 0) K.Beziehungen.Gescheitert(f, a.Grund);
         foreach (var (kosten, fuer) in a.Rettung) K.Zeit.Gerettet(f, fuer, kosten); K.Zeit.Anlaesse(f, a.Anlaesse); K.Zeit.Lawinen(f, a.Lawinen);
         foreach (int w in a.SahAlles) if (K.Bestand.Lebt(w)) Sah(w, x.Route); Melde(new FerneTourVorbei(f, a.Hoechster, a.Stunden, a.Versuche, x.Expedition, a.Hochtraegertote, a.Stil));
-        bool neu = a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen));
+        bool neu = a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen) { Ohne = a.Ohne });
     }
 
     // ---- Neue Routen (P222, P345) --------------------------------------------------------------------------------------------------------------------
