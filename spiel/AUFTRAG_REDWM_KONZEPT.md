@@ -12,3 +12,5 @@
 
 **Aufteilung:** Prüfer 1 nimmt K1 bis K331 (RED3-K), Prüfer 2 K332 bis K669 (RED4-K). Zweig `redwm`, fester Stand, Commit 307b44a2 (main vom 01.01.2027, 22:52). main nicht hineinholen.
 **Bericht:** `spiel/BERICHT_REDWM_K1.md` und `_K2.md`, Schwere A, B, C, Regel, was fehlt, was der Spieler merkt, Nachweis, Vorschlag.
+
+**Zweite Runde für K2 (Betreuer, 02.01.2027, 0:05):** 15 Funde B und 8 C angenommen, aber rund 200 der 338 Zeilen sind nur gruppenweise beurteilt. Gerade dort lagen bisher die Lücken. Jede dieser Zeilen einzeln: den Absatz im Konzept lesen, jede Wahl und jede Folge darin einzeln nennen, im Programm den Weg von der Seite bis zur Rechnung suchen und umgekehrt. Ruft eine Rechnung keine Seite auf, ist das ein Fund. Dazu einmal alle öffentlichen Aufrufe des Kerns auflisten, die nur von Prüfungen benutzt werden (so kamen B1, B10, B11 heraus), und jeden bewerten. Alle B Funde, die nur gelesen sind, über die Knöpfe nachstellen.

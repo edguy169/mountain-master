@@ -159,8 +159,11 @@ public sealed partial class Spielwerte
     {
         var k = Kw!; Packe(); var f = MeineFahrt; if (f is null && _z.Fahrt != Fuehrt || _kern.Welt is null || _z.Packliste is null) return NachDerFahrt(); HalteFreieLinie(); if (Einwand_vor_dem_Start()) return Seitennamen.Frage;
         bool lager = MitLagern && !_z.ErstAnsehen; _t = new Tourstand { Laeuft = true, Ich = k.Spieler, Leute = _z.Teams[0].Leute.ToList(), Beginn = k.Heute, Expedition = lager, OhneRoute = _z.ErstAnsehen }; foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);
+        // Wer bis ins Basislager geflogen ist, ist noch so wenig an die Höhe gewöhnt wie zuhause (P73, § 61.5.5)
+        var ungewohnt = f is not null && k.Zeit.InsLagerGeflogen(f) ? _t.Leute.ToDictionary(n => n, n => _kern.Koerper(n).Anpassung) : null;
         if (lager) { if (f is null || !StarteKarriereexpedition(k, f)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } }
         else { bool marsch = _kern.Marsch is not null; if (marsch) _kern.BeendeMarsch(); StelleTour(k.Heute, !marsch); }
+        if (ungewohnt is not null) foreach (var (n, hoehe) in ungewohnt) _kern.Koerper(n).Anpassung = Math.Min(hoehe, _kern.Koerper(n).Anpassung);
         _kern.BeginneMitAnderen(k.Heute); if (f is not null) _kern.KarriereBetrittBerg(); return KannWerVor();
     }
     private bool StarteKarriereexpedition(Karrierewelt k, Fahrt f)

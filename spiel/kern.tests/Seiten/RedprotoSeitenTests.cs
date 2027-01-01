@@ -13,6 +13,7 @@ public static class RedprotoSeitenTests
     {
         var t = new GanzeTour(saat); Spieltest.Stufe = stufe; try { Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Monat = monat, Leute = leute, Stil = stil }); } finally { Spieltest.Stufe = null; } return t;
     }
+    private static void Setze(object o, string name, object wert) => o.GetType().GetProperty(name)!.GetSetMethod(true)!.Invoke(o, new[] { wert });
     private static void Los(GanzeTour t) { t.Klick("los"); for (int i = 0; i < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; i++) t.Klick("antwort", ("nr", 0)); }
 
     /// <summary>66: Auf der Packseite stehen so viele Lager und so viel darin wie danach in der Expedition.</summary>
@@ -119,5 +120,36 @@ public static class RedprotoSeitenTests
         Tag(); Ist.Wahr(x.Ereignisse.All(e => e.Kennung != "berg.gerettet"), "der Abend hat die Liste geleert"); x.BrichAb(); for (int i = 0; i < 10 && t.Seite != Seitennamen.Bericht; i++) Tag();
         Ist.Gleich(Seitennamen.Bericht, t.Seite, "Bericht"); var namen = t.Werte["zeilen"]!.AsArray().Select(z => S(z!["name"]) + "|" + S(z["wert"])).ToArray(); string alles = string.Join("\n", namen);
         Ist.Wahr(namen.Count(z => z.StartsWith("Accident|", StringComparison.Ordinal)) == 1, "der Unfall einmal: " + alles); Ist.Wahr(namen.Count(z => z.StartsWith("Rescue|", StringComparison.Ordinal)) == 1, "die Rettung einmal: " + alles);
+    }
+
+    /// <summary>92: Wer nicht trainieren darf, weil er krank ist, wird auch nicht ohne Warnung hinaufgeschickt.</summary>
+    [Pruefung]
+    public static void Was_das_Training_sperrt_warnt_auch_oben()
+    {
+        using var t = Everest(4); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); Setze(er.M.Koerper, "Hoehenkrankheit", 45.0); Setze(er, "Bekannt", false); Ist.Gleich(Lagergrund.Krank, x.KannHeute(er.Nummer, Tagwerk.Erkunden), "Erkunden gesperrt"); Ist.Wahr(x.ZuKrankFuerOben(er.Nummer), "dann auch oben eine Warnung");
+    }
+
+    /// <summary>67: Auf der Höhenzeichnung steht die Höhe nur einmal, nicht noch im Namen, auch in Fuß.</summary>
+    [Pruefung]
+    public static void Die_Hoehe_steht_auf_der_Zeichnung_nur_einmal()
+    {
+        var m = typeof(MountainMaster.Kern.Seiten.Spiel.Spielwerte).GetMethod("OhneHoehe", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static)!;
+        foreach (var (rein, raus) in new[] { ("the Base Camp in the Barun Valley at 4,850 m", "The Base Camp in the Barun Valley"), ("Base Camp in the Barun Valley, 4,700 m", "Base Camp in the Barun Valley"), ("Camp 2, on the glacier at 19,000 ft", "Camp 2, on the glacier"), ("Camp 1", "Camp 1") }) Ist.Gleich(raus, (string)m.Invoke(null, new object[] { rein })!, rein);
+        using var t = Everest(3); Los(t); foreach (var l in t.Werte["berg"]!["lager"]!.AsArray()) Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(S(l!["name"]), @"\d (m|ft)$"), S(l["name"]));
+    }
+
+    /// <summary>20: Wer zusammenbricht, von dem steht am Abend da, wo er ist und wer bei ihm ist.</summary>
+    [Pruefung]
+    public static void Wer_zusammenbricht_steht_am_Abend_mit_Ort_da()
+    {
+        int gesehen = 0;
+        for (int saat = 1; saat <= 10 && gesehen < 2; saat++)
+        {
+            using var t = Everest(saat); Los(t); var x = t.Kern.Expedition!; void Tag() { t.Klick("vorspulen", ("wie", "tag")); for (int k = 0; k < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; k++) t.Klick("antwort", ("nr", 0)); }
+            for (int i0 = 0; i0 < 12 && t.Seite == Seitennamen.Expedition && x.Da.Count(o => o.Wo > 0) < 2; i0++) Tag(); if (t.Seite != Seitennamen.Expedition) continue; foreach (var l in x.Leute.Where(l => !l.M.Spieler)) Setze(l.M.Koerper, "Energie", 0.5); Tag(); if (t.Seite != Seitennamen.Expedition) continue;
+            var abend = t.Werte["abend"]!.AsArray().Select(S).ToArray(); int i = Array.FindIndex(abend, z => z.Contains("cannot go on", StringComparison.Ordinal)); if (i < 0) continue; gesehen++;
+            Console.WriteLine("       " + string.Join(" | ", abend)); Ist.Wahr(i + 1 < abend.Length && (abend[i + 1].Contains("camp", StringComparison.OrdinalIgnoreCase) || abend[i + 1].Contains("disappeared", StringComparison.Ordinal)), "danach steht, wo er ist: " + string.Join(" | ", abend));
+        }
+        Ist.Wahr(gesehen > 0, "jemand ist zusammengebrochen");
     }
 }

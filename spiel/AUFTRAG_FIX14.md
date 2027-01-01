@@ -32,4 +32,6 @@ Bericht `BERICHT_REDPROTO_7.md` auf `redproto`. Seine Funde 1, 2, 4 und 5 sind m
 2. **Alter Fund 58.** Fixseil und Steigklemmen nicht einpacken, wo man sie auf der Tour nicht benutzen kann.
 3. **Verdachtsfälle nachstellen und beheben:** Kindheit, in der der Mentor die gezeichnete Linie endlos ablehnt (`ganze-kindheit --ab 53 --zahl 1`). Die Lektion zum Neuzeichnen fällt ohne Hinweis weg. Vorräte und Biwaksack eines Toten zählen bei der Suche mit. Tote zählen bei Funk und Wetterbericht mit.
 
+4. **Panik** (Frage 1 aus `BERICHT_FIX14_B.md`, entschieden): Es gilt das Konzept (P129). Im Steilen klammert er sich fest. Wo man gehen kann, rennt er bei schwerer Panik ungesichert los. Der Satz passt dann zu dem, was er tut. Die Fragen 2 und 3 gelten wie vorgeschlagen.
+
 Die offenen Zeilen seiner Listen werden nicht einzeln nachgestellt (Betreuer). Wer noch da ist, entscheidet seit Teil B eine einzige Stelle, und die Abschlussprüfung nach dem Eichen schaut noch einmal hin.

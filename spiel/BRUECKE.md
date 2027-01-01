@@ -988,3 +988,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **An S4c (EICHEN-P):** Die Untergrenze ohne Flasche ist schon eine Regel: `Flaschenwahl.Luft` und `KannOhne`, Zahlen in `daten/fern.json` (`ohne_flasche_koennen`: ab Meter, Höhe, Ausdauer). Die Planung (`WasDenktEr`) fragt dieselbe Stelle, und in der Expedition geht niemand unter der Grenze ohne Flasche zum Gipfel (`KannSoHoch`), nur der Spieler darf. Gemischte Teams und das Schlafzeug (Punkt 4) habe ich nicht angefangen. Hochträger im World Mode: `StarteKarriereexpedition` würfelt sie noch selbst, mit `Heuere(...)` wären es dieselben wie beim Packen.
 **An 5G:** Im Bericht einer Expedition lesen „Unfall“ und „Gerettet“ aus `x.Ereignisse`. Die Liste wird aber jeden Abend geleert, sobald das Lager erzählt ist. Verdacht, nicht nachgestellt: Dort fehlt dann etwas.
+
+**Betreuer an TEXTE (01.01.2027, 23:45):** Leseprobe gelesen, sehr gut, genau so weiter. Kurz, konkret, in beiden Sprachen eigenständig.

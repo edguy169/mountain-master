@@ -55,4 +55,23 @@ async def wm_welt(neu,ok,ordner):
         await k('nav'+H+'vorhaben','vorhaben');await bild('planning');await k('kgenehmigung','genehmigung');await bild('permits');await zurueck('vorhaben');await k('kverein','verein');await bild('clubs');await zurueck('vorhaben')
         await erster('.b-geplant .reihe .klein');await s.steht(H+'fahrt');await k('kleiten','leiten');await bild('lead');await k('kfragen');await bild('lead_ask');await zurueck('fahrt');await zurueck('vorhaben')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
-WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt)]
+async def wm_reise(neu,ok,ordner):
+    """Womit man fährt, über die echten Knöpfe vom Berg zum Plan und zurück. Große Bilder auf Englisch, der Rest in pruefung/."""
+    from probe_ablauf import sprache
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS+'/pruefung',exist_ok=True);H='karriere_'
+    for deutsch,w,h in ((False,1920,1080),(True,1280,720),(False,1280,720)):
+        s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}'
+        async def bild(name):await g.wait_for_timeout(150);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch and w==1920 else f'pruefung/wm_{name}_{wie}.jpg')
+        async def k(merk,nach=None):await s.klick(merk=merk,nach=nach and H+nach);await g.wait_for_timeout(60);await spaeter(s)
+        for lage,berge in (('heim',('Mont Blanc','El Capitan')),('leben 1973',('Mount Everest',))):
+            await auf(s,lage,H+'zuhause')
+            for berg in berge:
+                name=berg.split()[-1].lower();await k('nav'+H+'welt','welt');await g.fill('.suche',berg);await g.wait_for_timeout(700);await g.locator('.b-gegend .hin').first.click();await s.steht(H+'berg');await k('kplanen','tour')
+                await k('kanreise','anreise');await bild('travel_'+name);vor=await g.inner_text('.b-ergebnis')
+                await g.locator('.b-zurueck .hin:not([disabled]):not(.gilt)').last.click();await g.wait_for_timeout(300)
+                if await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').count():await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').first.click();await g.wait_for_timeout(300)
+                ok(await g.inner_text('.b-ergebnis')!=vor,f'{wie} {berg}: eine andere Art ändert Preis und Tage');await bild('travel_'+name+'_changed');await k('zurueck','tour');await bild('plan_'+name);await k('zurueck')
+        await k('nav'+H+'vorhaben','vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('trip');await k('kanreise','anreise');await bild('travel_planned')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
+WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise)]

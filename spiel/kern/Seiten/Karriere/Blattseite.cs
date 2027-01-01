@@ -142,6 +142,12 @@ public abstract class Blattseite : Karriereseite
             ["titel"] = route.Length > 0 || linie is not null ? T("karriere_tour.berg_route", ("berg", Bergname(ziel)), ("route", linie is null ? Routenname(ziel, route) : Linienname(linie))) : Bergname(ziel),
         };
     }
+    /// <summary>Womit er fährt, in einer Zeile: hin, zurück, wenn es anders ist, und was es ihn kostet.</summary>
+    protected string Reisewort(Reiseauskunft q)
+    {
+        string Wort(Reisezeile z) => z.Fahrer > 0 ? T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer))) : T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()); var hin = q.Hin.FirstOrDefault(z => z.An); var zurueck = q.Zurueck.FirstOrDefault(z => z.An); string weg = hin is null ? "" : Wort(hin), heim = zurueck is null ? "" : Wort(zurueck);
+        string was = weg.Length == 0 || weg == heim || heim.Length == 0 ? (weg.Length > 0 ? weg : heim) : T("karriere_anreise.hin_und_zurueck", ("hin", weg), ("zurueck", heim)); return hin is null ? was : T("karriere_anreise.kurz", ("womit", was), ("m", q.Kosten == 0 ? T("karriere_anreise.umsonst") : M(q.Kosten)));
+    }
     /// <summary>Was ihm für diese Tour noch fehlt, mit dem Knopf zum Kaufen (P139, P140).</summary>
     protected Blattzeile Ausruestungszeile(int ich, string ziel, string route, Fahrtart art)
     {

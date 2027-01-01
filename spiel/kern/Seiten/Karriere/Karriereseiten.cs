@@ -7,7 +7,7 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Die Namen der Seiten im World Mode. Es gibt sie nur, solange eine Karriere läuft.</summary>
 public static class Karriereseitennamen
 {
-    public const string Zuhause = "karriere_zuhause", Vorhaben = "karriere_vorhaben", Welt = "karriere_welt", Leute = "karriere_person", Alle = "karriere_alle", Ende = "karriere_ende", Reise = "karriere_reise", Frage = "karriere_frage", Tour = "karriere_tour", Fahrt = "karriere_fahrt";
+    public const string Zuhause = "karriere_zuhause", Vorhaben = "karriere_vorhaben", Welt = "karriere_welt", Leute = "karriere_person", Alle = "karriere_alle", Ende = "karriere_ende", Reise = "karriere_reise", Frage = "karriere_frage", Tour = "karriere_tour", Fahrt = "karriere_fahrt", Anreise = "karriere_anreise";
     /// <summary>Die Seiten aus WM-SEITEN Teil D. Man kommt von einer der vier oder von einer Fahrt dorthin.</summary>
     public const string Ausruestung = "karriere_ausruestung", Woche = "karriere_woche", Arbeit = "karriere_arbeit", Kredit = "karriere_kredit", Buecher = "karriere_buecher", Wohnung = "karriere_wohnung", Familie = "karriere_familie", Tagebuch = "karriere_tagebuch", Post = "karriere_post",
         Kalender = "karriere_kalender", Zeitung = "karriere_zeitung", Genehmigung = "karriere_genehmigung", Leiten = "karriere_leiten", Verein = "karriere_verein", Halle = "karriere_halle", Mentor = "karriere_mentor", Berg = "karriere_berg";
@@ -152,9 +152,11 @@ internal sealed class Karriereablauf
     public void Zeige(string wer) => (Wer, Reiter) = (wer, "profil");
     private Karrierewelt? _welt;
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler, dann ist nichts mehr aufgeschlagen.</summary>
-    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); (Berg, BergVon) = ("", ""); Eingeladen.Clear(); Zeige(""); } _welt = k; }
+    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); (Berg, BergVon) = ("", ""); Anreise = 0; Eingeladen.Clear(); Zeige(""); } _welt = k; }
     /// <summary>Die Tour, die gerade geplant wird, und die geplante Fahrt, die gerade zu sehen ist.</summary>
     public Tourplan Plan = new(); public int Fahrt; public long Frage;
+    /// <summary>Für welche Fahrt man gerade aussucht, womit man fährt: 0 für den Plan, unter 0 für den Heimweg, wenn man dort geblieben ist.</summary>
+    public int Anreise;
     /// <summary>Was gerade passiert ist, zum Beispiel wer abgesagt hat, welche Fahrt man gerade absagen will und wen man schon eingeladen hat.</summary>
     public string Meldung = ""; public int Absagen; public (int Fahrt, DateOnly Tag) Verschieben; public bool NeuerTraum; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
     /// <summary>Die Führung, die heute beginnt und übersprungen ist, nach ihrem ersten Tag.</summary>
@@ -168,7 +170,7 @@ internal sealed class Karriereablauf
 /// <summary>Alle Seiten im World Mode. Eine neue kommt nur hier dazu.</summary>
 public static class Karriereseiten
 {
-    public static IEnumerable<Seite> Alle(Spielkern k) { var a = new Karriereablauf(); return new Seite[] { new ZuhauseSeite(k, a), new VorhabenSeite(k, a), new WeltSeite(k, a), new PersonSeite(k, a), new AlleSeite(k, a), new EndeSeite(k, a), new FragenSeite(k, a), new PlanenSeite(k, a), new FahrtSeite(k, a), new ReiseSeite(k, a), new AusruestungSeite(k, a), new WocheSeite(k, a), new ArbeitSeite(k, a), new KreditBlatt(k, a), new BuecherBlatt(k, a), new WohnungSeite(k, a), new FamilieSeite(k, a), new TagebuchSeite(k, a), new PostSeite(k, a), new KalenderSeite(k, a), new ZeitungSeite(k, a), new GenehmigungSeite(k, a), new LeitenSeite(k, a), new VereinSeite(k, a), new HalleSeite(k, a), new MentorSeite(k, a), new BergSeite(k, a) }; }
+    public static IEnumerable<Seite> Alle(Spielkern k) { var a = new Karriereablauf(); return new Seite[] { new ZuhauseSeite(k, a), new VorhabenSeite(k, a), new WeltSeite(k, a), new PersonSeite(k, a), new AlleSeite(k, a), new EndeSeite(k, a), new FragenSeite(k, a), new PlanenSeite(k, a), new FahrtSeite(k, a), new AnreiseSeite(k, a), new ReiseSeite(k, a), new AusruestungSeite(k, a), new WocheSeite(k, a), new ArbeitSeite(k, a), new KreditBlatt(k, a), new BuecherBlatt(k, a), new WohnungSeite(k, a), new FamilieSeite(k, a), new TagebuchSeite(k, a), new PostSeite(k, a), new KalenderSeite(k, a), new ZeitungSeite(k, a), new GenehmigungSeite(k, a), new LeitenSeite(k, a), new VereinSeite(k, a), new HalleSeite(k, a), new MentorSeite(k, a), new BergSeite(k, a) }; }
 
     /// <summary>Meldet die Seiten an, sobald zum ersten Mal eine Karriere läuft. Der Prototyp merkt davon nichts.</summary>
     internal static void MeldeAn(Spielkern k)

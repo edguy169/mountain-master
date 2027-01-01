@@ -172,7 +172,7 @@ public sealed partial class Expedition
     /// <summary>Krank oder verletzt ist auch, wer es nur leicht ist. Um ihn kümmern kann man sich schon dann (RED Prototyp 42).</summary>
     private bool BrauchtPflege(Expeditionsteilnehmer o) => IstKrank(o) || o.M.Koerper.Leiden.Any(l => l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst));
     /// <summary>So krank oder verletzt, dass niemand ihn von sich aus höher schicken würde (RED Prototyp 18 und 92).</summary>
-    public bool ZuKrankFuerOben(int wer) { var x = Von(wer); return Schwer(x) || x.Bekannt && x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh; }
+    public bool ZuKrankFuerOben(int wer) { var x = Von(wer); return Schwer(x) || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh && (x.Bekannt || x.Wo == 0); }   // im Basislager sagt es schon das graue „Trainieren“, dann warnt auch der Weg nach oben (RED Prototyp 92)
     private bool IstKrank(Expeditionsteilnehmer o) => o.Bekannt || Koerperregeln.Schlimmste(o.M.Koerper) >= Stufe.Mittel;
 
     /// <summary>Was er tut, wenn er keinen Auftrag hat (P119): der Spieler nach seiner Dauerliste, alle anderen flicken, solange etwas angeschlagen ist, Gesellige reden oder besuchen jemanden, sonst ruhen sie.</summary>

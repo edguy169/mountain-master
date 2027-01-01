@@ -233,6 +233,8 @@ public sealed partial class Planungsthema
     }
     private void SpartDieHeimreise(int wer, Fahrt von, int neu, string ziel, DateOnly ab)
     {
+        // Der Spieler wählt selbst, womit er weiterfährt. Er zahlt die neue Strecke, wenn es losgeht, und bekommt die alte Heimfahrt zurück
+        if (wer == K.Spieler && K.Zeit.ZiehtWeiter(neu, von.Nr) is { } schon) { K.Geld.SpartHeimreise(neu, wer, schon); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen); return; }
         var weiter = K.Zeit.Weiterreise(von.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0, gespart = (K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten + K.Zeit.Reise(wer, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.SpartHeimreise(neu, wer, gespart); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
     }
 

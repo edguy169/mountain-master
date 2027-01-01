@@ -125,6 +125,35 @@ public interface IZeit
     /// <summary>Der Ordner seiner Karte, leer, wenn es keine gibt.</summary>
     string KarteVon(string ziel) => "";
 
+    // ---- Womit der Spieler fährt (WM-BEHEBEN D) ----
+    /// <summary>Was er für diese Fahrt wählen kann. null, wenn es nichts mehr zu wählen gibt. Ändert nichts.</summary>
+    Reiseauskunft? Reisewege(Fahrt f) => null;
+    /// <summary>Dasselbe für eine Fahrt, die erst geplant wird.</summary>
+    Reiseauskunft? Reisewege(Reiseentwurf e) => null;
+    /// <summary>Was er für diese Fahrt gewählt hat.</summary>
+    Reisewahl Reisewahl(Fahrt f) => new();
+    /// <summary>Er entscheidet sich um. Vor der Abreise geht alles, danach nur noch die Heimfahrt, bis sie beginnt. Leitet er, verschieben sich Ankunft und Heimkehr für alle.</summary>
+    void WaehleReise(Fahrt f, Reisewahl wahl) { }
+    /// <summary>Solange das gilt, rechnet <see cref="Reise"/> für den Spieler mit diesem Entwurf, und eine Fahrt, die jetzt geplant wird, übernimmt seine Wahl. Gespeichert wird es nicht.</summary>
+    IDisposable? Entwirf(Reiseentwurf entwurf) => null;
+    /// <summary>Hat er die Reisetage gerade selbst geändert? Dann muss ihm das niemand melden.</summary>
+    bool WaehltGerade => false;
+    /// <summary>Wer nach einer Tour dort geblieben ist: womit er heimfahren kann. Leer, wenn er nicht dort ist oder schon fährt.</summary>
+    IReadOnlyList<Reisezeile> Heimwege() => Array.Empty<Reisezeile>();
+    void WaehleHeimweg(string id) { }
+    /// <summary>Der Spieler zieht von einer Fahrt gleich zur nächsten weiter. Gibt, was er für die alte Heimfahrt schon bezahlt hat, null, wenn man es nicht weiß.</summary>
+    int? ZiehtWeiter(int neu, int alt) => null;
+    /// <summary>Der Spieler hat gesagt, dass er nach dieser Tour heimfährt, und weder bleibt noch weiterzieht.</summary>
+    void WillHeim(Fahrt f) { }
+    /// <summary>So viel mehr oder weniger als sonst kostet das übrige Gepäck des Spielers auf dieser Expedition, je nachdem, womit er fährt (P132, P139).</summary>
+    int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst) => 0;
+    /// <summary>Was die Kasse für jemanden zahlt, dessen Reise umsonst ist: das Vorgeschlagene. Was er darüber hinaus wählt, zahlt er selbst.</summary>
+    int ReiseAusDerKasse(int wer, string ziel, DateOnly tag) => Reise(wer, ziel, tag).Kosten;
+    /// <summary>So viele Tage dauert dieser Weg zum Berg und zurück mit Pausen. Sie zählen schon zur Zeit am Berg.</summary>
+    int Wegtage(Bergwegzeile b) => 0;
+    /// <summary>Ist das Team des Spielers bis ins Basislager geflogen? Dann ist noch niemand an die Höhe gewöhnt.</summary>
+    bool InsLagerGeflogen(Fahrt f) => false;
+
     // ---- Nur für die Seiten ----
     /// <summary>Wo ein Wohnort auf der Karte liegt, nichts, wenn ihn die Liste nicht kennt.</summary>
     (double Breite, double Laenge)? Ortslage(string ort) => null;

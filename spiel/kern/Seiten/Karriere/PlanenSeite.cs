@@ -7,7 +7,7 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Was man sich beim Planen gerade vorstellt. Nichts davon steht im Spielstand, erst mit dem Knopf wird eine Fahrt daraus.</summary>
 public sealed class Tourplan
 {
-    public string Ziel = "", Route = "", Suche = "", Meldung = ""; public Planlinie? Linie; public DateOnly Ab; public int Tage; public readonly List<int> Mit = new(); public Kletterstil Stil;
+    public string Ziel = "", Route = "", Suche = "", Meldung = ""; public Planlinie? Linie; public DateOnly Ab; public int Tage; public readonly List<int> Mit = new(); public Kletterstil Stil; public Reisewahl Wahl = new();
     /// <summary>Wen man aus seinem Profil eingeladen hat. Er bleibt im Team, egal welchen Berg man danach aussucht.</summary>
     public int Gast;
     private string _fuer = ""; private IReadOnlyList<Mitkommer> _wer = Array.Empty<Mitkommer>(); private Tourauskunft? _auskunft;
@@ -20,13 +20,15 @@ public sealed class Tourplan
     }
     public void Nimm(Karrierewelt k, string ziel, string route)
     {
-        (Ziel, Linie, Meldung, Suche) = (ziel, null, "", ""); Mit.Clear(); if (Gast != 0) Mit.Add(Gast); Route = route.Length > 0 ? route : k.Planung.Routen(k.Spieler, ziel).FirstOrDefault() ?? k.Fern.Routen(ziel).FirstOrDefault(r => r.Bekannt)?.Id ?? ""; Ab = Passt(k, ziel); Tage = k.Planung.Bergtage(ziel, Route);
+        (Ziel, Linie, Meldung, Suche, Wahl) = (ziel, null, "", "", new()); Mit.Clear(); if (Gast != 0) Mit.Add(Gast); Route = route.Length > 0 ? route : k.Planung.Routen(k.Spieler, ziel).FirstOrDefault() ?? k.Fern.Routen(ziel).FirstOrDefault(r => r.Bekannt)?.Id ?? ""; Ab = Passt(k, ziel); Tage = k.Planung.Bergtage(ziel, Route);
     }
-    public void Nimm(Tourvorschlag v) { (Ziel, Route, Ab, Tage, Linie, Meldung, Suche) = (v.Ziel, v.Route, v.Ab, v.Tage, null, "", ""); Mit.Clear(); Mit.AddRange(v.Mit); if (Gast != 0 && !Mit.Contains(Gast)) Mit.Add(Gast); }
+    public void Nimm(Tourvorschlag v) { (Ziel, Route, Ab, Tage, Linie, Meldung, Suche) = (v.Ziel, v.Route, v.Ab, v.Tage, null, "", ""); Wahl = new(); Mit.Clear(); Mit.AddRange(v.Mit); if (Gast != 0 && !Mit.Contains(Gast)) Mit.Add(Gast); }
 
+    /// <summary>Womit er fährt, gehört zum Plan. Solange der Kern damit rechnet, zählt es wie bei einer echten Fahrt.</summary>
+    public Reiseentwurf Entwurf(Karrierewelt k) => new(Ziel, Ab, Tage, Mit.Prepend(k.Spieler).ToArray(), k.Regeln.Fahrtart(Ziel), Wahl);
     private void Rechne(Karrierewelt k)
     {
-        string s = string.Join('|', Ziel, Route, Ab, Tage, Mit.Count, k.Heute, k.Geld.Konto(k.Spieler)); if (s == _fuer) return; _fuer = s; var r = k.Zeit.Reise(k.Spieler, Ziel, Ab);
+        string s = string.Join('|', Ziel, Route, Ab, Tage, string.Join(',', Mit), Wahl, k.Heute, k.Geld.Konto(k.Spieler)); if (s == _fuer) return; _fuer = s; using var _ = k.Zeit.Entwirf(Entwurf(k)); var r = k.Zeit.Reise(k.Spieler, Ziel, Ab);
         _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
     }
     public Tourauskunft? Auskunft(Karrierewelt k) { Rechne(k); return _auskunft; }
@@ -64,7 +66,7 @@ public sealed class PlanenSeite : Blattseite
 
     private IEnumerable<Block> Plan()
     {
-        int ich = K.Spieler; var a = P.Auskunft(K); var fehlt = a?.Fehlt ?? Fehlt.Nichts; var reise = K.Zeit.Reise(ich, P.Ziel, P.Ab); var bis = P.Ab.AddDays(reise.TageHin + P.Tage + reise.TageZurueck); string Art(Fehlt f) => (fehlt & f) != 0 ? "achtung" : "";
+        using var _ = K.Zeit.Entwirf(P.Entwurf(K)); int ich = K.Spieler; var a = P.Auskunft(K); var fehlt = a?.Fehlt ?? Fehlt.Nichts; var reise = K.Zeit.Reise(ich, P.Ziel, P.Ab); var bis = P.Ab.AddDays(reise.TageHin + P.Tage + reise.TageZurueck); string Art(Fehlt f) => (fehlt & f) != 0 ? "achtung" : "";
         var routen = K.Fern.Routen(P.Ziel).Where(r => r.Bekannt).Select(r => r.Id).Concat(K.Planung.Routen(ich, P.Ziel)).Append(P.Route).Where(r => r.Length > 0).Distinct().ToArray(); int jetzt = Array.IndexOf(routen, P.Route);
         var z = new List<Blattzeile>
         {
@@ -92,7 +94,7 @@ public sealed class PlanenSeite : Blattseite
     }
     private Blattzeile Anreise(int ich, Reiseweg r)
     {
-        string wert = T("karriere_tour.anreise_wert", ("tage", Tage(r.TageHin)), ("m", M(r.Kosten))); if (Math.Ceiling(r.Gehtage) >= 1) wert += ", " + T("karriere_tour.zu_fuss", ("tage", Tage((int)Math.Ceiling(r.Gehtage)))); var s = K.Zeit.Sicherheit(P.Ziel, P.Ab); return new(T("karriere_tour.anreise"), s >= Unsicherheit.Unsicher ? wert + ". " + T("karriere_tour.unsicher_" + s.ToString().ToLowerInvariant()) : wert, s >= Unsicherheit.Unsicher ? "achtung" : "");
+        var q = K.Zeit.Reisewege(P.Entwurf(K)); string wert = q is null ? T("karriere_tour.anreise_wert", ("tage", Tage(r.TageHin)), ("m", M(r.Kosten))) : Reisewort(q); if (Math.Ceiling(r.Gehtage) >= 1) wert += ", " + T("karriere_tour.zu_fuss", ("tage", Tage((int)Math.Ceiling(r.Gehtage)))); var s = K.Zeit.Sicherheit(P.Ziel, P.Ab); return new(T("karriere_tour.anreise"), s >= Unsicherheit.Unsicher ? wert + ". " + T("karriere_tour.unsicher_" + s.ToString().ToLowerInvariant()) : wert, s >= Unsicherheit.Unsicher ? "achtung" : "", q is null ? Array.Empty<Knopf>() : new[] { Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = 0) });
     }
     private Blattzeile Ausruestung(int ich) => Ausruestungszeile(ich, P.Ziel, P.Route, Fahrtartvon(P.Ziel));
     private Fahrtart Fahrtartvon(string ziel) => K.Zeit.Anmarsch(ziel, P.Ab.Year).Gehtage > 0 && K.Expeditionen.Stelle(Expeditionsart.Alpinstil, K.Spieler, ziel, P.Ab) is not null && K.Regeln.Berge[ziel].Hoehe >= 6000 ? Fahrtart.Expedition : Fahrtart.Tour;
@@ -124,7 +126,7 @@ public sealed class PlanenSeite : Blattseite
     /// <summary>Aus dem Plan wird eine Fahrt. Die anderen antworten gleich.</summary>
     private string? Plane()
     {
-        int ich = K.Spieler; Fahrt? f = null; var gefragt = P.Mit.ToArray(); K.Verteiler.Schritt(() => { f = K.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Tour, P.Ziel, P.Linie is null ? P.Route : P.Linie.GleichWie, P.Ab, P.Tage, P.Auskunft(K)?.Kosten ?? 0, gefragt)); if (f is not null && P.Stil != Kletterstil.Ueblich && (P.Stil != Kletterstil.OhneSeil || f.Leute.Count == 1)) f.Stil = P.Stil; });
+        int ich = K.Spieler; Fahrt? f = null; var gefragt = P.Mit.ToArray(); using var _ = K.Zeit.Entwirf(P.Entwurf(K)); K.Verteiler.Schritt(() => { f = K.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Tour, P.Ziel, P.Linie is null ? P.Route : P.Linie.GleichWie, P.Ab, P.Tage, P.Auskunft(K)?.Kosten ?? 0, gefragt)); if (f is not null && P.Stil != Kletterstil.Ueblich && (P.Stil != Kletterstil.OhneSeil || f.Leute.Count == 1)) f.Stil = P.Stil; });
         if (f is null) { P.Meldung = T("karriere_tour.geht_nicht"); return null; } if (P.Linie is { GleichWie.Length: 0 } eigen && K.Seiten is Seitenthema th) th.Linien[f.Nr] = eigen;
         var nein = gefragt.Where(w => !f.Leute.Contains(w)).ToArray(); A.Fahrt = f.Nr; A.Meldung = nein.Length == 0 ? "" : T(nein.Length == 1 ? "karriere_fahrt.sagt_ab" : "karriere_fahrt.sagen_ab", ("namen", Namen(nein))); A.Plan = new Tourplan(); return Karriereseitennamen.Fahrt;
     }
