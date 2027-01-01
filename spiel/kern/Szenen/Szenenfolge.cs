@@ -349,7 +349,7 @@ public sealed partial class Szenenfolge
             else
             {
                 var sorgen = new (string Was, double Punkte)[] { ("szene.grund_wetter", r.Wetter(hart.Wetter)), ("szene.grund_nacht", hart.Nacht ? r.Nacht : 0), ("szene.grund_kraft", Math.Max(r.Rueckweg(hart.Rueckweg), p.Energie < 25 ? r.Rueckweg(1) : 0)), ("szene.grund_schwer", r.JePunktZuSchwer * Math.Max(0, -(hart.Summe ?? 0)) + r.JeFehlversuch * hart.Fehlversuche + r.Chance(hart.Chance)),
-                    ("szene.grund_verletzt", r.Verletzung(p.Verletzt)), ("szene.grund_kaelte", r.Kaelte(p.Kalt)), ("szene.grund_hoehe", r.Hoehe(p.Hoehenkrank)), ("szene.grund_anderer", b.Leute.Where(x => x != p).Select(x => r.Andere(x.WieSchlimm)).DefaultIfEmpty(0).Max()), ("szene.grund_vorrat", hart.VorratKnapp ? r.VorratKnapp : 0) };
+                    ("szene.grund_verletzt", r.Verletzung(p.Verletzt)), ("szene.grund_kaelte", r.Kaelte(Math.Max(p.Kalt, hart.KaltDanach))), ("szene.grund_hoehe", r.Hoehe(p.Hoehenkrank)), ("szene.grund_anderer", b.Leute.Where(x => x != p).Select(x => r.Andere(x.WieSchlimm)).DefaultIfEmpty(0).Max()), ("szene.grund_vorrat", hart.VorratKnapp ? r.VorratKnapp : 0) };
                 var groesste = sorgen.MaxBy(x => x.Punkte); warum = groesste.Punkte <= 0 ? "szene.grund_sicher" : groesste.Was;
             }
         }

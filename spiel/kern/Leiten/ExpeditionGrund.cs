@@ -75,7 +75,7 @@ public sealed partial class Expedition
         int s = NaechstesLager, ziel = Math.Min(Letztes, s); if (Berg.Wetter(Heute) == Phase.Sturm) return new(Tagesgrund.Sturm, x.Wo, Bis: Ab(p => p != Phase.Sturm));
         if (IstKrank(x) || Schwer(x) || x.BleibtUnten) return new(Tagesgrund.Krank); if (TagNr < _pauseBis) return new(_ungefaehrlich > 0 ? Tagesgrund.ZuGefaehrlich : Tagesgrund.Pause, Bis: Beginn.AddDays(_pauseBis)); if (GemeinsameRuhe()) { var (nach10, steil) = P.Aufbau.Gemeinsam(Jahr, Da.Count()); int n = 10 + nach10; return new(Tagesgrund.Pause, Bis: Heute.AddDays(Math.Max(1, nach10 > 0 && _arbeitstage % n >= 10 ? n - _arbeitstage % n : steil))); }
         if (SchautErst(Unten())) return new(Tagesgrund.ErstAnsehen, ziel);
-        bool imTeam = Angriff is { Zurueck: false } an && an.Leute.Contains(x.Nummer); if (!KannArbeiten(x) || imTeam && !Ausgeruht(x)) return new(Tagesgrund.Muede, Bis: Heute.AddDays(Math.Max(1, x.Pause)));
+        if (Angriff is null && s > Letztes && _ungefaehrlich > 0 && !x.WarOben && Bereit || Angriff is { Gefaehrlich: true, Zurueck: false } ga && ga.Leute.Contains(x.Nummer)) return new(Tagesgrund.ZuGefaehrlich); bool imTeam = Angriff is { Zurueck: false } an && an.Leute.Contains(x.Nummer); if (!KannArbeiten(x) || imTeam && !Ausgeruht(x)) return new(Tagesgrund.Muede, Bis: Heute.AddDays(Math.Max(1, x.Pause)));
         if (imTeam || s > Letztes && Bereit) return new(Tagesgrund.Gipfelwetter, Letztes + 1, Bis: Fenster(x, vh)); if (!WetterReicht(ziel)) return new(Tagesgrund.SchlechtesWetter, ziel, Bis: Ab(p => p == Phase.Gut));
         if (Vorschlag().Any(a => a.Wer != x.Nummer && a.Von != a.Nach)) return new(!Angepasst(x, ziel) ? Tagesgrund.NichtAngepasst : Tagesgrund.AndereArbeiten, ziel); if (!Angepasst(x, ziel)) return new(Tagesgrund.NichtAngepasst, ziel);
         return s > Letztes && !Bereit ? Am(Tagesgrund.Ruhetag, Enumerable.Range(1, Letztes).FirstOrDefault(i => Kg(Fehlt(i)) > .5, 1)) : new(Tagesgrund.Ruhetag);
@@ -84,7 +84,7 @@ public sealed partial class Expedition
     /// <summary>An welchem Tag der Leiter nach der Vorhersage zum Gipfel losgehen würde, null, wenn noch keiner in Sicht ist.</summary>
     private DateOnly? Fenster(Expeditionsteilnehmer x, IReadOnlyList<Phase> vh)
     {
-        var chef = Jetzt(Chef); int hin = Math.Max(0, GipfelWeg.Count(i => i > x.Wo) + (x.Wo > 0 ? 0 : 1) - 1); for (int i = 1; i < vh.Count; i++) if (L.Start(chef, vh.Skip(i).ToArray(), hin, TageUebrig - i, hin + 3) == Gipfelstart.Los && vh[i] != Phase.Sturm) return Heute.AddDays(i); return null;
+        var chef = Jetzt(Chef); int hin = Math.Max(0, GipfelWeg.Count(i => i > x.Wo) + (x.Wo > 0 ? 0 : 1) - 1); for (int i = 1; i < vh.Count; i++) if (L.Start(chef, Berg.Gipfelvorhersage(Heute, 8, hin + i, chef[Faehigkeit.Risiko]).Skip(i).ToArray(), hin, TageUebrig - i, hin + 3) == Gipfelstart.Los && vh[i] != Phase.Sturm) return Heute.AddDays(i); return null;
     }
 
     /// <summary>Der ganze Ablauf in vier Teilen und wo sie gerade stehen.</summary>

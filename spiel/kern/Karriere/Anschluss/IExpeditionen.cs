@@ -134,6 +134,12 @@ public interface IExpeditionen
     int Organisator(int fahrtNr) => 0;
     /// <summary>Welcher Verein oder Staat diese Expedition macht, leer ohne.</summary>
     string GeberVon(int fahrtNr) => "";
+    /// <summary>Wem diese Fahrt gehört. Daran hängt, was nach dem ersten Gipfel geschieht (EICHEN-N).</summary>
+    Leiten.Traegerschaft GehoertWem(int fahrtNr) => Firmenfahrt(fahrtNr) ? Leiten.Traegerschaft.Firma : GeberVon(fahrtNr).Length > 0 ? Leiten.Traegerschaft.Auftraggeber : Leiten.Traegerschaft.Freunde;
+    /// <summary>Nähme dieses Team Flaschen (P59, P195)?</summary>
+    bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel) => false;
+    /// <summary>Wem ein Platz im Gipfelteam versprochen ist (P234).</summary>
+    IReadOnlySet<int> MitGipfelplatz(Fahrt f) => f.Leute.Where(w => Abgemacht(f.Nr, w)?.Hoehe == Hoehengrenze.Gipfelteam).ToHashSet();
     /// <summary>Die Bilanz eines Leiters aus seinen letzten drei Touren (P275), 0 ohne.</summary>
     int Bilanz(int wer) => 0;
     /// <summary>Welchen Teil Förderer, Firmen und Verlage einem Leiter mit dieser Bilanz noch geben: alles, die Hälfte oder nichts (P278).</summary>

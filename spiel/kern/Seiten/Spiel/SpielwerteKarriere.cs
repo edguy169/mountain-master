@@ -115,7 +115,7 @@ public sealed partial class Spielwerte
     private void NimmFirma(Karrierewelt k, Fahrt f)
     {
         var g = Firmengroesse(k, f); var w = new Zufall($"{k.Saat}/firma/{f.Nr}"); byte fuehrer = (byte)Math.Round(k.Regeln.Daten["firmen_am_berg"].GetProperty("leiter").GetProperty("westen").GetProperty("hoehe_ab").GetDouble());
-        for (int i = 1; i < g.Kunden + g.FuehrerAusland; i++) _z.Teams[0].Leute.Add(AndereTeams.Hobbyleute.Person(_kern.Anlage, _kern.Kartei, w, i < g.FuehrerAusland ? Enumerable.Repeat(fuehrer, Begriffe.AnzahlFaehigkeiten).ToArray() : AndereTeams.Hobbyleute.Koennen(_kern.Teamregeln, w), Spieljahr(k)).Nummer);
+        _z.Gaeste.Clear(); for (int i = 1; i < g.Kunden + g.FuehrerAusland; i++) { _z.Teams[0].Leute.Add(AndereTeams.Hobbyleute.Person(_kern.Anlage, _kern.Kartei, w, i < g.FuehrerAusland ? Enumerable.Repeat(fuehrer, Begriffe.AnzahlFaehigkeiten).ToArray() : AndereTeams.Hobbyleute.Koennen(_kern.Teamregeln, w), Spieljahr(k)).Nummer); if (i >= g.FuehrerAusland) _z.Gaeste.Add(_z.Teams[0].Leute[^1]); }
         (_z.Flaschen, _z.Stil, _z.Hochtraeger) = (true, Bergstil.Unterstuetzt, g.FuehrerNepal);
     }
     private AndereTeams.Firmenregeln.Groesse Firmengroesse(Karrierewelt k, Fahrt f) => _kern.Teamregeln.Firmen.Everest(k.Heute.Year, _kern.Teamregeln.Firmen.Wege.FirstOrDefault(x => x.Ziel == f.Ziel && x.Route == f.Route)?.Seite ?? "");
@@ -173,10 +173,11 @@ public sealed partial class Spielwerte
             leute = marsch.Leute.Where(l => packs.Any(p => p.Wer == l.Nummer)).Select(l => l.M).ToList(); foreach (var l in leute) { var p = packs.First(x => x.Wer == l.Nummer); var hat = l.Geher.Ausstattung; foreach (var (teil, _) in hat.Alle.ToArray()) hat[teil] = null; foreach (var (teil, geraet) in p.Ausstattung.Alle) hat[teil] = geraet; l.Geher.LastKg = p.Kg; l.Rationen = p.Rationen; }
         }
         var ht = new List<Entscheiden.Mitglied>(); var stufen = Firma ? new[] { 0, 0, _z.Hochtraeger, 0 } : aufstellung?.Hochtraeger ?? new int[4]; if (stufen.Sum() > 0) try { ht = _kern.StelleHochtraeger(_z.Berg, stufen, g.Z[linie.Start], tag, k.Expeditionen.SeiteVon(f) is { Length: > 0 } seite ? seite : _kern.LandDerSeite); } catch (ArgumentException) { ht = new(); }
-        var alle = leute.Concat(ht).ToArray(); var nummern = ht.Select(h => h.Nummer).ToHashSet(); int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : _t.Ich; if (_kern.PlaneExpedition(leitet, alle, nummern, linie, tag, _z.Flaschen) is not { } plan) { _kern.EntlasseHochtraeger(); return false; }
+        var alle = leute.Concat(ht).ToArray(); var nummern = ht.Select(h => h.Nummer).ToHashSet(); int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : _t.Ich; if (_kern.PlaneExpedition(leitet, alle, nummern, linie, tag, _z.Flaschen, nurDieExpedition: k.Expeditionen.GehoertWem(f.Nr) == Leiten.Traegerschaft.Auftraggeber) is not { } plan) { _kern.EntlasseHochtraeger(); return false; }
         // So lange, wie sie für den Berg geplant haben, mindestens aber wie bei der einzelnen Tour der Plan des Leiters und die Hälfte dazu. Danach richtet sich auch das Essen
         int geplant = f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)), tage = Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan.Plan.Tage * 1.5)), 14, 90);
-        if (marsch is null) _kern.BeginneExpedition(plan, alle, nummern, leitet, tag, tage); else _kern.BeginneNachAnmarsch(plan, ht, tage, marsch.Gehtage);
+        var wem = k.Expeditionen.GehoertWem(f.Nr); var platz = k.Expeditionen.MitGipfelplatz(f); var gaeste = _z.Gaeste.ToHashSet();
+        if (marsch is null) _kern.BeginneExpedition(plan, alle, nummern, leitet, tag, tage, gehoert: wem, gaeste: gaeste, versprochen: platz); else _kern.BeginneNachAnmarsch(plan, ht, tage, marsch.Gehtage, gehoert: wem, gaeste: gaeste, versprochen: platz);
         _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;
     }
 

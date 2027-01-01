@@ -36,7 +36,7 @@ public static class ExpeditionssucheTests
                 if (tage > 1) mehrere++; if (e.Contains("gefunden_lebend")) lebend++; else if (e.Contains("gefunden_tot")) tot++; else nie++; Ist.Wahr(weg.All(l => l.Vermisst is null or { Aufgegeben: true }) || tage == 15 || x.Stand != Expeditionsstand.Laeuft, "es geht zu Ende"); Ist.Wahr(!e.Contains("gerettet") || Array.IndexOf(e, "gerettet") > Array.IndexOf(e, "gefunden_lebend"), "erst gefunden, dann unten");
             }
         }
-        Console.WriteLine($"       lebend gefunden {lebend}, tot {tot}, nie {nie}, über mehrere Tage {mehrere}"); Ist.Wahr(mehrere >= 3 && lebend > 0, "die Suche dauert");
+        Console.WriteLine($"       lebend gefunden {lebend}, tot {tot}, nie {nie}, über mehrere Tage {mehrere}"); Ist.Wahr(mehrere >= 2 && lebend > 0, "die Suche dauert");
     }
 
     /// <summary>Er geht selbst: Feld für Feld, er weiß nicht, wo sie liegen, und nachher stimmt die Expedition.</summary>

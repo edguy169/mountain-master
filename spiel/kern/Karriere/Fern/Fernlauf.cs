@@ -40,12 +40,12 @@ internal sealed class Fernlauf
     private Wetterquelle Radio(double stunden) => _k.Welt!.Vorhersage.Ausruestung(_leute.Count, _leute.Any(l => Wesenszuege.Von(l, _k.Eigenschaften).Hat(Wesen.Vorsichtig)), stunden);
 
     /// <summary>Wann das Wetter passt und sie losgehen, null wenn nicht mehr (P98, ANNAHME in daten/fern.json).</summary>
-    private DateOnly? Losgehen(DateOnly tag, int tage, double stunden)
+    private DateOnly? Losgehen(DateOnly tag, int tage, double stunden, int gipfel)
     {
         var welt = _k.Welt!; double risiko = _leute.Max(l => l[Faehigkeit.Risiko]);
         for (; tag <= _x.Bis; tag = tag.AddDays(1))
         {
-            bool letzte = tag.AddDays(tage) > _x.Bis; var v = welt.Vorhersage.Fuer(welt.Zone, tag, letzte ? 1 : Math.Min(tage, Math.Max(1, welt.Vorhersage.Reichweite(welt.Zone, tag.Year, Radio(stunden), risiko))), Radio(stunden), risiko); bool gut = true; foreach (var p in v) if (p != Phase.Gut) gut = false; if (gut) return tag;
+            bool letzte = tag.AddDays(tage) > _x.Bis; var v = welt.VorhersageFuerGipfel(gipfel, tag, letzte ? 1 : Math.Min(tage, Math.Max(1, welt.Vorhersage.Reichweite(welt.Zone, tag.Year, Radio(stunden), risiko))), tage / 2, Radio(stunden), risiko); bool gut = true; foreach (var p in v) if (p != Phase.Gut) gut = false; if (gut) return tag;
         }
         return null;
     }
@@ -57,7 +57,7 @@ internal sealed class Fernlauf
         var a = new Fernausgang { Ende = _x.Ab }; var tag = _x.Ab; bool kennt = _leute.Any(l => _kennt(l.Nummer)) || _k.Welt!.Jahr.Kennt(route.Nr);
         while (true)
         {
-            if (Losgehen(tag, tage, stunden / 60) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
+            if (Losgehen(tag, tage, stunden / 60, route.Felder[^1]) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
             if (bis is { } b0 && los.ToDateTime(TimeOnly.MinValue) >= b0) { Anfang(); return null; }
             Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, _x.Gewicht?.Min() ?? Zielgewicht.Normal, _w, _x.Stil != Kletterstil.Ueblich, kennt, _x.Koerper, _x.Gewicht, _x.Stil == Kletterstil.OhneSeil && _leute.Count == 1); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
             if (bis is { } b) { while (t.Gruppen.Any(g => g.Stand == Gruppenstand.Unterwegs && g.Jetzt < b) && t.Schritt()) { } if (!t.Fertig) { Offen = t; return null; } } else LaufeBis(t, _x.Schluss);
@@ -145,13 +145,13 @@ internal sealed class Fernlauf
         foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
         List<Mitglied> ht;
         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
-        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _r.MitFlaschen(gipfel, jahr, _leute);
-        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan)
+        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _x.Flaschen;
+        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen, nurDieExpedition: _x.Gehoert == Leiten.Traegerschaft.Auftraggeber) is not { } plan)
         {
             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
             _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
         }
-        var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage);
+        var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage, gehoert: _x.Gehoert, versprochen: _x.Versprochen.ToHashSet());
         var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan.Flaschen); var lebte = new HashSet<int>();
         void Anlaesse() { foreach (var f in e.Folgen) if (f.Wer < 1_000_000 && f.Zu < 1_000_000 && f.Art is Folgeart.PlatzBekommen or Folgeart.AbspracheGebrochen) a.Anlaesse.Add(f.Art == Folgeart.PlatzBekommen ? new(f.Wer, f.Zu, Notfall.Berganlassart.PlatzUnfair) : new(f.Zu, f.Wer, Notfall.Berganlassart.AbspracheGebrochen)); }
         while (e.Stand == Expeditionsstand.Laeuft && !(_x.Schluss <= e.Heute))

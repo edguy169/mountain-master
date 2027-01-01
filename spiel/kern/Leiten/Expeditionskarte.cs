@@ -53,6 +53,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public double NeuschneeCm(int feld, DateOnly tag) { double cm = 0; foreach (int uhr in new[] { 4, 12, 20 }) cm += _welt.WetterAn(feld, tag, uhr).SchneeCm; return cm; }
     public Phase Wetter(DateOnly tag) => _welt.Vorhersage.Tagesphase(_zone, tag);
     public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => _welt.Vorhersage.Fuer(_zone, heute, tage, _quelle, risiko);
+    public IReadOnlyList<Phase> Gipfelvorhersage(DateOnly heute, int tage, int gipfeltag, double risiko) => _welt.VorhersageFuerGipfel(Hinauf.Stellen[^1].FeldBis, heute, tage, gipfeltag, _quelle, risiko);
     public Umgebung Luft(double hoehe, DateOnly tag, double stunde) => _welt.Luft(FeldAuf(hoehe), tag, stunde, hoehe);
     /// <summary>Das Feld am Weg, das dieser Höhe am nächsten liegt. Danach zählt, ob dort der Wind ankommt.</summary>
     private int FeldAuf(double hoehe) { int f = Hinauf.Stellen[0].FeldVon; foreach (var s in Hinauf.Stellen) if (Math.Abs(_g.Z[s.FeldBis] - hoehe) < Math.Abs(_g.Z[f] - hoehe)) f = s.FeldBis; return f; }
@@ -96,7 +97,24 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Angeschlagene Stücke auf dem Weg: Reißt eines, gilt die Regel wie am Berg (P99), meist fängt der nächste Anker. ANNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
         double riss = 0, rissTot = 0;
         if (!frei) for (int i = Lager[von]; i < Lager[von + 1]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st && _v.U.Fixseile.Liegt(st)) foreach (var g in st.Glieder) foreach (var q in _v.U.Fixseile.An(st, tag).Where(q => q.Feld == g.Feld && q.Zustand == Geraetezustand.Angeschlagen)) { var aus = _v.U.Fixseile.Riss(wer[0].Geher, g.Feld, _v.U.Sicherung, _v.U.Rechnung, tag, 9); riss += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.Schlimm; rissTot += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.TotGesamt; }
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss, Lawinenstufe = ursache[(int)Unfallursache.Lawine] > 0 ? SchlimmsteLawine(ab0, hin, tag) : 0 };
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { SchneeHin = Boden(Lager[von], hin, tag), SchneeHer = Boden(Lager[von], her, tag), Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss, Lawinenstufe = ursache[(int)Unfallursache.Lawine] > 0 ? SchlimmsteLawine(ab0, hin, tag) : 0 };
+    }
+    /// <summary>Was unter den Füßen liegt, nach denselben Regeln wie Feld für Feld: Schneetiefe, Spur und Boden, gewichtet mit der Zeit, in der sie dort gehen. Am Seil geklettert wird extra gerechnet.</summary>
+    private Schneeteil[] Boden(int erste, IReadOnlyList<(double Std, Bedrohung? Droht)> zeit, DateOnly tag)
+    {
+        var l = new Dictionary<(Schneestufe, bool, Untergrund), double>(); double ganz = 0; var schnee = _welt.Schnee.Lage(tag, 9); var r = _v.U.Rechnung;
+        for (int i = 0; i < zeit.Count; i++)
+        {
+            var st = Hinauf.Stellen[erste + i]; double std = zeit[i].Std * (st.Klettern ? r.GehAnteil(st) : 1); if (std <= 0 || st.LaengeM <= 0) continue;
+            foreach (var g in st.Glieder) { var (tief, spur) = Stellenrechnung.Tiefe(schnee.Stufe(g.Feld), _welt.Spuren.Stand(g.Feld, tag, 9)); double t = std * g.LaengeM / st.LaengeM; var art = (tief, spur, r.Boden(g.Feld, tag, 9)); l[art] = l.GetValueOrDefault(art) + t; ganz += t; }
+        }
+        return ganz <= 0 ? Array.Empty<Schneeteil>() : l.OrderBy(x => x.Key).Select(x => new Schneeteil(x.Key.Item1, x.Key.Item2, x.Key.Item3, x.Value / ganz)).ToArray();
+    }
+    public void Tritt(int etappe, double anteil, DateOnly tag, double uhr)
+    {
+        if (etappe < 0 || etappe >= Lager.Length - 1) return; if (uhr is < 0 or >= 24) { int d = (int)Math.Floor(uhr / 24); tag = tag.AddDays(d); uhr -= 24 * d; } double ganz = 0, bisher = 0; for (int i = Lager[etappe]; i < Lager[etappe + 1]; i++) ganz += Hinauf.Stellen[i].Minuten; var schnee = _welt.Schnee.Lage(tag, uhr); bool neu = false;
+        for (int i = Lager[etappe]; i < Lager[etappe + 1] && (i == Lager[etappe] || bisher < anteil * ganz - 1e-9); i++) { bisher += Hinauf.Stellen[i].Minuten; foreach (var g in Hinauf.Stellen[i].Glieder) if (_v.U.Rechnung.AufSchnee(g.Feld, tag, schnee.Stufe(g.Feld))) { neu |= _welt.Spuren.Stand(g.Feld, tag, uhr) != Spurstand.Gut; _welt.Spuren.Tritt(g.Feld, tag, uhr); } }
+        if (neu) { _v.Vergiss(); _heute.Clear(); _ketten.Clear(); }
     }
     /// <summary>Nur zum Messen (EICHEN-J Punkt 9): je Stelle Feld, Richtung und was dort droht. Ändert nichts.</summary>
     public Action<int, bool, double[]>? Sammle { get; set; }

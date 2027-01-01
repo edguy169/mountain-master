@@ -4148,5 +4148,32 @@
     3391
    ]
   }
- }
+ },
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3070 m, Route Nordwand der Pointe Fourastier, Voie Fourastier",
+   "linie": [
+    [
+     44.89255,
+     6.36639
+    ],
+    [
+     44.89223,
+     6.36554
+    ],
+    [
+     44.8923,
+     6.36497
+    ],
+    [
+     44.89223,
+     6.36415
+    ]
+   ],
+   "breite_m": 65,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Die Rinne links unter dem Hängegletscher, erste Länge über der Randkluft steil und dünn“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }

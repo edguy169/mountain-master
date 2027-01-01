@@ -12,17 +12,19 @@ public enum Planhindernis : byte { KeinPlatz, ZuGefaehrlich, ZuWeit }
 /// <summary>Was der Rechenkern zum Leiten hält (S4.2): planen, sich einigen, eine Expedition Tag für Tag.</summary>
 public sealed partial class Spielkern
 {
-    private Umplanen? _umplanen; private Erzaehlregeln? _erzaehlregeln; private Basislagerregeln? _basislager; private Expeditionsplaner? _expeditionsplaner; private Glaube? _glaube; private Datenbestand? _leitenAus;
+    private Umplanen? _umplanen; private Erzaehlregeln? _erzaehlregeln; private Basislagerregeln? _basislager; private Expeditionsplaner? _expeditionsplaner; private Glaube? _glaube; private Flaschenwahl? _flaschenwahl; private Datenbestand? _leitenAus;
     private void LadeLeitregeln()
     {
         var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_umplanen is not null && ReferenceEquals(d, _leitenAus)) return; var e = d["expedition"];
-        _umplanen = new Umplanen(d["leiten"], d["versuche"], d["umplanen"], Leiterregeln); _erzaehlregeln = new Erzaehlregeln(d["erzaehlen"]); _basislager = new Basislagerregeln(e); _glaube = new Glaube(d["glaube"]);
+        _umplanen = new Umplanen(d["leiten"], d["versuche"], d["umplanen"], Leiterregeln); _erzaehlregeln = new Erzaehlregeln(d["erzaehlen"]); _basislager = new Basislagerregeln(e); _glaube = new Glaube(d["glaube"]); _flaschenwahl = new Flaschenwahl(d, Leiterregeln.E);
         _expeditionsplaner = new Expeditionsplaner(Lagerplaner, new Aufbauplaner(e), new Akklimatisierungsplaner(e, Koerperregeln), new Gipfelwahl(e), Leiterregeln); _leitenAus = d;
     }
     public Umplanen Umplanen { get { LadeLeitregeln(); return _umplanen!; } }
     public Erzaehlregeln Erzaehlregeln { get { LadeLeitregeln(); return _erzaehlregeln!; } }
     public Basislagerregeln Basislagerregeln { get { LadeLeitregeln(); return _basislager!; } }
     public Expeditionsplaner Expeditionsplaner { get { LadeLeitregeln(); return _expeditionsplaner!; } }
+    /// <summary>Wer an einem Achttausender Flaschen nimmt (P59, P195).</summary>
+    public Flaschenwahl Flaschenwahl { get { LadeLeitregeln(); return _flaschenwahl!; } }
     /// <summary>Was die Leute für unmöglich halten (P195, P242).</summary>
     public Glaube Glaube { get { LadeLeitregeln(); return _glaube!; } }
     /// <summary>Gemeinsam planen ohne Chef, in der gebauten Welt (P182).</summary>
@@ -126,11 +128,11 @@ public sealed partial class Spielkern
     private Expeditionskarte? _expeditionskarte; private Linie? _expeditionslinie; private Bergtour? _etappe; private Tagesauftrag? _etappenauftrag;
 
     /// <summary>Sie sind im Basislager und fangen an.</summary>
-    public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false)
+    public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? gaeste = null, IReadOnlySet<int>? versprochen = null)
     {
         var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null; foreach (var l in leute) Altere(l.Geher, beginn); var (neu, rekord) = WasNeuWaere(linie, plan.Flaschen, beginn.AddDays((int)plan.Tage));
         Lernbuch = Karrierewelt is { SpielerAmBerg: not null } kw ? new(new(Karriereregeln.Daten["fern"]), leute.Select(l => l.Nummer).Where(n => !hochtraeger.Contains(n)), linie.Route is { } lr ? lr.WertEis > lr.WertFels : linie.Felder.Max(f => Gelaende!.Eis[f]) > linie.Felder.Max(f => Gelaende!.Fels[f]), Gelaende!.Z[linie.Ziel], plan.Flaschen) : null;
-        return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gelaende = karte.GipfelgelaendeFuer(plan), Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch, Neuland = neu, Rekord = rekord }).MitRollen().Geruestet();
+        return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer), Gast = gaeste?.Contains(l.Nummer) == true, Versprochen = versprochen?.Contains(l.Nummer) == true }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gelaende = karte.GipfelgelaendeFuer(plan), Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, Gehoert = gehoert, NurDieExpedition = nurDieExpedition || gehoert == Traegerschaft.Auftraggeber, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch, Neuland = neu, Rekord = rekord }).MitRollen().Geruestet();
     }
     private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Zeltfeld(k.Stellen[l.Platz]);
     /// <summary>Sie sind fertig. Die Hochträger gehen heim und werden nicht behalten (P164).</summary>
@@ -141,7 +143,7 @@ public sealed partial class Spielkern
     internal Tagesauftrag? Etappenauftrag => _etappenauftrag;
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
-    private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Abtransport = (von, mit) => von + 1 < _expeditionskarte!.Lager.Length ? BisInsLagerDarunter(von + 1, mit) : null; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
+    private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Abtransport = (von, mit) => von + 1 < _expeditionskarte!.Lager.Length ? BisInsLagerDarunter(von + 1, mit) : null; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
 
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)

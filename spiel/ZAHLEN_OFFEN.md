@@ -143,3 +143,10 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | S4e, EICHEN-M | Kälte in der Vorausschau | Ob Leute sehen, dass sie erfrieren werden | Mit derselben Rechnung wie unterwegs, keine neue Zahl | Vorschlag, nichts eingebaut |
 | 01.01.2027 | S4e, EICHEN-M | Wen die Rettung holt | Ab wann Gefundene heruntergebracht werden | Nur wer nicht selbst gehen kann. Die zwölf Stunden ohne Weitergehen fallen weg, Nächte zum Anpassen zählen zur verabredeten Rückkehr | Vorschlag, nichts eingebaut |
 | 01.01.2027 | S4e, EICHEN-M | Flaschen beim Messen | Mit welcher Mischung verglichen wird | Erst nachsehen, wie viele Expeditionen damals Flaschen hatten (Bericht EICHEN-M, Frage 2) | Vorschlag, nichts eingebaut |
+| 01.01.2027 | S4e, EICHEN-N | Gefahr beim Entscheiden | Ob der ganze Weg zusammengezählt wird oder das schlimmste Stück zählt | Das schlimmste Stück, wie auf der einzelnen Tour (P170), mit den vorhandenen Grenzen | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Obere Lager | Wer nach dem ersten Gipfel „schon oben steht“ | Wer in einem der zwei höchsten Lager ist | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Falsche Vorhersage für den Gipfelwind | Was angesagt wird, wenn die Ansage danebenliegt | Was dort an einem anderen Tag der letzten zwei Wochen war. Trefferchance wie beim Wetter | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Kälte in der Vorausschau | Mit wie viel Glück sie rechnen | Mit dem Mittel, und wer umkehrt, rechnet mit der halben Zeit | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Essen zu Ende im Lager | Ab wann das Spiel anhält und fragt | Sobald kein Gas oder Essen mehr für den nächsten Tag da ist | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Ohne Flasche | Wie viel Können in Höhe man braucht | Zwei Stellen sagen Verschiedenes: 6 und ab 8.400 m 9 in `fern.json`, 8 und 9 in der Planung. Eine davon muss gelten | Offen, Vorschlag 6 und 9 |
+| 01.01.2027 | S4e, EICHEN-N | Zwanzig Werte aus alten Eichrunden | Ob sie bleiben | Tabelle mit Vorschlag je Wert in `FLICKEN_EICHEN.md` | Offen, nach den Karten |

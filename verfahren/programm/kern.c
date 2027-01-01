@@ -125,12 +125,13 @@ void spanne(long n,const int*lab,const float*a,const float*b,double*lo,double*hi
    kmin eine Zone trifft eine Zelle erst, wenn mindestens kmin ihrer Teilchen dort durchlaufen (1 wie bisher); die aeussersten
         Teilchen der Zufallswege zaehlen so nicht als Lawine (Schritt 4c, A18) */
 void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,int nl,const float*MU,const float*MD,
-            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat,const float*TA,int kmin,const float*BR){
+            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat,const float*TA,int kmin,const float*BR,const float*BZ){
+  /* BZ (darf 0 sein) für Eisschlag je Abbruch die Breite zu jeder Seite statt BR[0] (KARTEN-S 8). */
   /* BR (darf 0 sein) je Stufe, wie viele Meter eine Lawine zu jeder Seite neben dem Weg ihrer Teilchen noch trifft (EICHEN-J).
      Verbreitert wird erst, wenn alle Teilchen einer Zone gelaufen sind, und nur von ihrem Weg aus, nie vom neuen Rand. */
   int32_t*kern_=0,*breit=0; long nk=0,platz=0; float*se=0;
   if(N&&BR){ breit=(int32_t*)calloc((size_t)nl*h*w,sizeof(int32_t)); platz=(long)h*w; kern_=(int32_t*)malloc(platz*sizeof(int32_t)); }
-  if(S&&BR&&BR[0]>0) se=(float*)calloc((size_t)h*w,sizeof(float));
+  if(S&&((BR&&BR[0]>0)||BZ)) se=(float*)calloc((size_t)h*w,sizeof(float));
 /* Eine Zelle gehoert zum Weg der Zone: ohne BR gleich gezaehlt, sonst gemerkt */
 #define TRIFF(o) { if(!breit){ if(N[o]<65535) N[o]++; } else { if(nk>=platz){ platz*=2; kern_=(int32_t*)realloc(kern_,platz*sizeof(int32_t)); } kern_[nk++]=(int32_t)(o); } }
   long n=(long)h*w; int32_t*st=N?(int32_t*)calloc((size_t)nl*n,sizeof(int32_t)):0; uint8_t*ct=(N&&kmin>1)?(uint8_t*)calloc((size_t)nl*n,1):0; if(kmin>255) kmin=255;
@@ -151,8 +152,8 @@ void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,
         for(int L=0;L<nl;L++) if(al[L]&&N){ long o=L*n+cur;
           if(!ct){ if(st[o]!=zi+1){ st[o]=zi+1; TRIFF(o) } }
           else{ if(st[o]!=zi+1&&st[o]!=-(zi+1)){ st[o]=-(zi+1); ct[o]=0; } if(st[o]==-(zi+1)&&++ct[o]>=kmin){ st[o]=zi+1; TRIFF(o) } } }
-        if(al[0]&&S&&zgew){ if(!se) S[cur]+=zgew[zi]/np_; else { int r=(int)(BR[0]/C+.5f),ci=cur/w,cj=cur%w; float m=(float)((long)zi*np_+p+1);
-          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||(y*y+x*x)*C*C>BR[0]*BR[0]+1) continue; long o=(long)a_*w+b_; if(se[o]!=m){ se[o]=m; S[o]+=zgew[zi]/np_; } } } }
+        if(al[0]&&S&&zgew){ if(!se) S[cur]+=zgew[zi]/np_; else { float B_=BZ?BZ[zi]:BR[0]; int r=(int)(B_/C+.5f),ci=cur/w,cj=cur%w; float m=(float)((long)zi*np_+p+1);
+          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||(y*y+x*x)*C*C>B_*B_+1) continue; long o=(long)a_*w+b_; if(se[o]!=m){ se[o]=m; S[o]+=zgew[zi]/np_; } } } }
         if(RI&&zbit&&al[nl>2?2:nl-1]) RI[cur]|=zbit[zi];
         if(wand&&zwand&&al[wl<nl?wl:nl-1]&&wand[cur]) zwand[zi]=1; }
     }

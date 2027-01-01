@@ -466,5 +466,282 @@
    },
    "grund": "Gemischtes Gelände (WI4, M5), kein reiner Überhang."
   }
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 2970 m, Route Caroline Face, Clit Route",
+   "linie": [
+    [
+     -43.60579,
+     170.15263
+    ],
+    [
+     -43.60615,
+     170.15311
+    ],
+    [
+     -43.60648,
+     170.15331
+    ],
+    [
+     -43.60721,
+     170.15441
+    ]
+   ],
+   "breite_m": 110,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Große Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3320 m, Route White Dream",
+   "linie": [
+    [
+     -43.6096,
+     170.1343
+    ],
+    [
+     -43.60965,
+     170.1351
+    ],
+    [
+     -43.60956,
+     170.13568
+    ],
+    [
+     -43.60968,
+     170.13649
+    ]
+   ],
+   "breite_m": 100,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Links am Eisabbruch vorbei“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3180 m, Route South Face, Direct",
+   "linie": [
+    [
+     -43.6133,
+     170.13764
+    ],
+    [
+     -43.61259,
+     170.13837
+    ],
+    [
+     -43.61222,
+     170.13878
+    ],
+    [
+     -43.61182,
+     170.13992
+    ]
+   ],
+   "breite_m": 75,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Gerade um die Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3070 m, Route The Gates of Steel",
+   "linie": [
+    [
+     -43.61311,
+     170.13889
+    ],
+    [
+     -43.61379,
+     170.13827
+    ],
+    [
+     -43.6139,
+     170.13796
+    ],
+    [
+     -43.61421,
+     170.13759
+    ]
+   ],
+   "breite_m": 65,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Pfeiler rechts der Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3190 m, Route Romeo and Juliet",
+   "linie": [
+    [
+     -43.61421,
+     170.13997
+    ],
+    [
+     -43.61404,
+     170.14106
+    ],
+    [
+     -43.61348,
+     170.14106
+    ],
+    [
+     -43.61322,
+     170.14225
+    ]
+   ],
+   "breite_m": 30,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Neben dem Eisabbruch“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3280 m, Route Barcham-Waterhouse",
+   "linie": [
+    [
+     -43.58859,
+     170.13924
+    ],
+    [
+     -43.58937,
+     170.13874
+    ],
+    [
+     -43.58979,
+     170.13834
+    ],
+    [
+     -43.59015,
+     170.13784
+    ]
+   ],
+   "breite_m": 100,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Quergang nach links über die Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3090 m, Route Right Buttress",
+   "linie": [
+    [
+     -43.58799,
+     170.12771
+    ],
+    [
+     -43.58837,
+     170.1288
+    ],
+    [
+     -43.58829,
+     170.12962
+    ],
+    [
+     -43.58875,
+     170.13021
+    ]
+   ],
+   "breite_m": 95,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Eisfelder und Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 2750 m, Route For Whom the Bell Tolls",
+   "linie": [
+    [
+     -43.68503,
+     170.04296
+    ],
+    [
+     -43.68549,
+     170.04438
+    ],
+    [
+     -43.68585,
+     170.04462
+    ],
+    [
+     -43.68649,
+     170.04526
+    ]
+   ],
+   "breite_m": 50,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Eisabbruch, um die 14. Seillänge“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3280 m, Route Balfour Face, Left Buttress",
+   "linie": [
+    [
+     -43.56551,
+     170.15363
+    ],
+    [
+     -43.56617,
+     170.15443
+    ],
+    [
+     -43.56631,
+     170.15516
+    ],
+    [
+     -43.56661,
+     170.15601
+    ]
+   ],
+   "breite_m": 95,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Steiler Fels rechts der großen Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3240 m, Route North Buttress",
+   "linie": [
+    [
+     -43.56284,
+     170.16057
+    ],
+    [
+     -43.56237,
+     170.16171
+    ],
+    [
+     -43.56207,
+     170.16198
+    ],
+    [
+     -43.56166,
+     170.16269
+    ]
+   ],
+   "breite_m": 105,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Links durch die Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3300 m, Route Abel Janszoon Face",
+   "linie": [
+    [
+     -43.56346,
+     170.15839
+    ],
+    [
+     -43.56406,
+     170.15753
+    ],
+    [
+     -43.56443,
+     170.15724
+    ],
+    [
+     -43.56512,
+     170.15636
+    ]
+   ],
+   "breite_m": 140,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Rinne links der auffälligen Eisabbrüche“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }
