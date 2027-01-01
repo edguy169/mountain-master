@@ -23,7 +23,7 @@ public sealed partial class Bergtour
     private bool MussWarten(Berggruppe g)
     {
         if (Besetzt is null || !g.Naechste.Klettern || g.Seile.Any(s => s.Drueber || s.Lauf.Fortschritt > 0) || Besetzt(g) is not (> .02 and var h)) return false;
-        if (g.GewartetAn != (g.Weg, g.Stelle)) { g.GewartetAn = (g.Weg, g.Stelle); Melde(g, "berg.engstelle"); }
+        if (g.GewartetAn != (g.Weg, g.Stelle)) { g.GewartetAn = (g.Weg, g.Stelle); Melde(g, "berg.engstelle").Mit(("minuten", (int)Math.Max(5, Math.Round(h * 60)))); }
         Ruhe(g, h, false); if (h >= LangesWarten && !g.NeuEntscheiden) { g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Wetter; }
         return true;
     }

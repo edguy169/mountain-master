@@ -78,7 +78,7 @@ public sealed partial class Expedition
         {
             if (!an.Leute.Contains(x.Nummer) && !an.Geschafft) continue; bool will = WillNoch(x);
             if (x.M.Spieler) { if (x.Nummer != Leiter && !AuftragErfuellt) FragtIhn(x, Mitmachgrund.NachVersuch, will ? Mitmachen.MachtMit : Mitmachen.BleibtUnten); }
-            else if (!will) { x.HatGenug = true; Melde("berg.wer_macht_weiter", 10, x.Wo, new[] { x.Nummer }); }
+            else if (!will) { x.HatGenug = true; Melde("berg.wer_macht_weiter", 10, x.Wo, new[] { x.Nummer }).Mit(("antwort", "hat_genug")); }
         }
     }
     /// <summary>Er geht aus dem Gipfelteam, die anderen gehen weiter. Auch für ihn war es ein Versuch.</summary>
@@ -89,7 +89,7 @@ public sealed partial class Expedition
     private bool WegZuGefaehrlich(Gipfelangriff an, Expeditionsteilnehmer[] team, int wo)
     {
         an.Gefaehrlich = false; if (Berg.Wetter(Heute) != Phase.Gut || Chef.M.Spieler && SelbstEinteilen) return false; double los = Aufbruch(team.ToList(), wo, wo + 1); var nein = team.Where(x => x.Wo == wo && !x.Hochtraeger && !x.M.Spieler && !TrautSich(x, wo, wo + 1, los)).ToArray(); int reicht = Allein || Leute.Count == 1 ? 1 : 2;
-        if (TrautSich(Chef, wo, wo + 1, los) && (nein.Length == 0 || team.Length - nein.Length >= reicht)) { an.GefahrGewartet = 0; if (nein.Length == 0) return false; foreach (var x in nein) { SteigtAus(x); Melde("berg.umkehr", 7, wo, werte: new[] { Ort(wo + 1) }, dazu: new[] { x.Nummer }); } an.Leute = an.Leute.Where(n => nein.All(x => x.Nummer != n)).ToArray(); return false; }
+        if (TrautSich(Chef, wo, wo + 1, los) && (nein.Length == 0 || team.Length - nein.Length >= reicht)) { an.GefahrGewartet = 0; if (nein.Length == 0) return false; foreach (var x in nein) { SteigtAus(x); Melde("berg.umkehr", 7, wo, werte: new[] { Ort(wo + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Umkehrgrund.Verhaeltnisse)); } an.Leute = an.Leute.Where(n => nein.All(x => x.Nummer != n)).ToArray(); return false; }
         an.Gefaehrlich = true; double essen = wo == 0 ? 99 : Lager[wo].Rationen / Math.Max(1, team.Length); if (L.WieLangeWarten(HoeheVon(wo), essen) is { } t && ++an.GefahrGewartet > Math.Min(t, UntenHoechstens)) { an.Zurueck = true; an.Grund = Umkehrgrund.Verhaeltnisse; } return true;
     }
     /// <summary>Will er selbst noch einmal, mit dem, was er jetzt von sich und vom Berg weiß?</summary>
@@ -108,7 +108,7 @@ public sealed partial class Expedition
         if (!AuftragErfuellt || !an.Geschafft || Letztes < 1 || Chef.M.Spieler || !Gipfelwetter) return false;
         var vh = Berg.Gipfelvorhersage(Heute, 2, 1, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)); int ab = Math.Max(1, Letztes - 1); var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen);
         var nach = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.HatGenug && !an.Leute.Contains(x.Nummer) && x.Wo >= ab && (x.Wo == Letztes || vh[1] == Phase.Gut) && !x.BleibtUnten && !Schwer(x) && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && HaeltFuerMoeglich(x) && P.Gipfel.KommtInFrage(Als(x, b)) && Kosten(x, b.Auf(Tempo(x)), b.Ab(Tempo(x)), b) < x.M.Koerper.Energie && TrautSich(x, x.Wo, Letztes + 1)).ToArray();
-        if (nach.Length < 2) return false; Los(Nr(nach), Array.Empty<int>()); Angriff!.Aufgebrochen = true; foreach (var x in nach) Melde("berg.gipfelteam", 7, x.Wo, new[] { x.Nummer }); return true;
+        if (nach.Length < 2) return false; Los(Nr(nach), Array.Empty<int>()); Angriff!.Aufgebrochen = true; foreach (var x in nach) Melde("berg.gipfelteam", 7, x.Wo, new[] { x.Nummer }).Mit(("leute", nach.Length), ("mit", nach.First(o => o != x).Nummer)); return true;
     }
 
     /// <summary>
@@ -124,7 +124,7 @@ public sealed partial class Expedition
     public (bool Ja, Absagegrund Grund) FragtNachGipfel(int wer)
     {
         if (!DarfFragen(wer)) return (false, Absagegrund.Keiner); var x = Von(wer); x.Gefragt = true; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); var a = Als(x, b); double w = Gipfelwahl.Wert(a, b.Eis);
-        var (chance, grund) = P.Gipfel.SagtJa(a, w, w, Jetzt(Chef).Vertrauen(Jetzt(x))); bool ja = chance > 0 && _w.Random() < chance; x.Erlaubt = ja; Melde(ja ? "berg.melden_ja" : "berg.melden_nein", 8, x.Wo, new[] { Leiter }); return (ja, ja ? Absagegrund.Keiner : grund);
+        var (chance, grund) = P.Gipfel.SagtJa(a, w, w, Jetzt(Chef).Vertrauen(Jetzt(x))); bool ja = chance > 0 && _w.Random() < chance; x.Erlaubt = ja; Melde(ja ? "berg.melden_ja" : "berg.melden_nein", 8, x.Wo, new[] { Leiter }).Mit(("grund", ja || grund == Absagegrund.Keiner ? null : grund), ("wofuer", "gipfel"), ("um_wen", x.Nummer)); return (ja, ja ? Absagegrund.Keiner : grund);
     }
 
     private JsonNode SpeichereWillen() => new JsonArray((int)Gehoert, _weiterNachGipfel ? 1 : 0, _nachGipfelGefragt ? 1 : 0, _essenBleibt);

@@ -12,7 +12,10 @@
    "wen": "Name des anderen",
    "ort": "Name eines Orts, Lagers oder Gipfels auf Englisch, ohne Vorwort und ohne Artikel",
    "linie": "Name der Route oder der eigenen Linie",
-   "uhr": "Uhrzeit als kurzer Text auf Englisch, zum Beispiel 2 pm"
+   "uhr": "Uhrzeit als kurzer Text auf Englisch, zum Beispiel 2 pm",
+   "wert": "Jeder Wert aus spiel/TEXTWERTE.md, der kein reines Wort ist, zum Beispiel {meter}, {stunden}, {helfer}. Hat das Ereignis ihn nicht, passt die Fassung nicht. Auf Englisch und Deutsch dieselben",
+   "orte": "Wo es ist: {wo}, {wohin}, {von_wo}, {darueber}, {darunter}. Dasselbe für einen anderen Ort: {naechster_wo}, {letzter_von_wo}, {ziel_name}, {gegenueber_name}, {wohin_ort_wohin}, {von_ort_von_wo}. Groß geschrieben am Satzanfang {Wo}. Die Wendungen stehen in daten/orte_am_berg.json",
+   "fuerwoerter": "{er}, {ihn}, {ihm}, {sich}, {sein}, {seine}, {seinen}, {seinem}, {seiner} für wer, mit _wen für den anderen und mit dem Namen eines Werts für den, der dort steht, zum Beispiel {er_helfer}"
   },
   "bedingungen": {
    "person": [
@@ -76,7 +79,12 @@
    "hilfe": [
     "funk",
     "bote"
-   ]
+   ],
+   "wenn": "Ein Wert, der stimmen muss. {\"grund\": \"wetter\"} verlangt ein Wort, eine Liste davon eins aus mehreren, {\"meter_ab\": 10} und {\"meter_bis\": 30} eine Zahl, {\"helfer\": true} nur, dass es den Wert gibt, false, dass es ihn nicht gibt. Ja und nein sind Wörter. Die Namen stehen in spiel/TEXTWERTE.md",
+   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste",
+   "einmal": "true: diese Fassung kommt höchstens einmal je Tour. Ein Wort statt true: von allen Fassungen mit diesem Wort kommt höchstens eine",
+   "merkt": "Ein Wort, das sich die Tour merkt, wenn dieser Satz gelesen wurde. Eine andere Fassung fragt danach mit vorher",
+   "verlust": "Das nimmt das Spiel wirklich weg, wenn dieser Satz gelesen wird: hammer, handschuh, brille, pickel oder essen. Hat er es nicht mehr, passt die Fassung nicht"
   }
  },
  "zuhause": {
@@ -13553,6 +13561,152 @@
    ],
    "werte": [],
    "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 548,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Tag Arbeit am Weg zum nächsten Lager, fertig ist er noch nicht",
+   "auswahl": [],
+   "beispiel": "Half the way is fixed. The other half is still above you.",
+   "kennung": "berg.arbeit_am_weg",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 549,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie nehmen ihr Zelt mit in ein anderes Lager",
+   "auswahl": [],
+   "beispiel": "The tent goes on your back and up you go.",
+   "kennung": "berg.zelt_versetzt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 550,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er lässt volle Flaschen im Lager",
+   "auswahl": [],
+   "beispiel": "{wer} lays the full bottles in the snow and marks the spot.",
+   "kennung": "berg.flaschen_abgelegt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "ort"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 551,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Leiter ist ausgefallen, ab jetzt führt ein anderer",
+   "auswahl": [],
+   "beispiel": "From today {wer} decides.",
+   "kennung": "berg.neuer_leiter",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 552,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Gang zum Gipfel fällt aus, bevor jemand oben umkehren musste",
+   "auswahl": [],
+   "beispiel": "{wer} unpacks the rucksack again.",
+   "kennung": "berg.gipfelgang_abgesagt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 553,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er hat heute nichts zu tun, und der Plan weiß warum",
+   "auswahl": [],
+   "beispiel": "{wer} waits and looks at the sky.",
+   "kennung": "berg.wartet_auf_wetter",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 554,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Vermisster schafft es selbst zurück",
+   "auswahl": [],
+   "beispiel": "{wer} walks into camp as if nothing had happened.",
+   "kennung": "berg.kommt_wieder_allein",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": [
+    "du",
     "er"
    ]
   }

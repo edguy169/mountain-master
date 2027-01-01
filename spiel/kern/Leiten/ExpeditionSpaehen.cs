@@ -81,7 +81,7 @@ public sealed partial class Expedition
         bool geschaut = e.Geschaut; if (!geschaut && !krank && Berg.Wetter(Heute) != Phase.Sturm && (kurz || e.Tag + 1 < ErkundenBis) && Berg.SchauVon(t.M, e.Feld, Heute)) { geschaut = true; if (t.Nummer != Leiter) Erzaehle(t); }
         if (krank || e.Tag + 1 >= ErkundenBis || e.Geschaut || geschaut && kurz)
         {
-            Weg(e.Hoehe, unten, e.Feld, Lager[0].Feld, 13); t.Erkundet = null; if (t.M.Lebt && Da.All(o => o == t || o.Erkundet?.Feld != e.Feld)) Melde("berg.erkundung_zurueck", 16, 0, dazu: Da.Where(o => o == t || heuteErkundet(o)).Select(o => o.Nummer).ToArray()); return;
+            Weg(e.Hoehe, unten, e.Feld, Lager[0].Feld, 13); t.Erkundet = null; if (t.M.Lebt && Da.All(o => o == t || o.Erkundet?.Feld != e.Feld)) Melde("berg.erkundung_zurueck", 16, 0, dazu: Da.Where(o => o == t || heuteErkundet(o)).Select(o => o.Nummer).ToArray()).Mit(("was", geschaut ? "viel_gesehen" : "nichts_gesehen"), ("grund", krank ? "krank" : null), ("tage", e.Tag + 1)); return;
             bool heuteErkundet(Expeditionsteilnehmer o) => o.Heute == Tagwerk.Erkunden;
         }
         t.Erkundet = e with { Tag = e.Tag + 1, Geschaut = geschaut };

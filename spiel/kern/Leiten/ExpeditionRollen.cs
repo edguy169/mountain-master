@@ -31,11 +31,17 @@ public sealed partial class Expedition
     /// <summary>Fällt jemand aus, rückt der Nächstbeste nach.</summary>
     private void RueckeNach()
     {
-        bool frei = false; foreach (var (r, n) in Rollen.ToArray()) if (!Von(n).Da || n == Leiter && r == Teamrolle.Stellvertreter) { frei |= !Von(n).Da; Besetze(r); }
-        if (frei && Da.Any()) Melde("berg.posten_frei", 7, 0);
+        bool frei = false; Teamrolle? welche = null; int? wer = null; foreach (var (r, n) in Rollen.ToArray()) if (!Von(n).Da || n == Leiter && r == Teamrolle.Stellvertreter) { if (!Von(n).Da) { frei = true; (welche, wer) = (r, n); } Besetze(r); }
+        if (frei && Da.Any()) Melde("berg.posten_frei", 7, 0).Mit(("posten", welche), ("um_wen", wer), ("neu_wer", Rolle(welche!.Value)), ("grund", Ausfall(Von(wer!.Value))));
     }
     /// <summary>Ist der Leiter ausgefallen, übernimmt immer der Stellvertreter, sonst der mit der besten Führung (P178).</summary>
-    private void NeuerLeiter() { Leiter = Rolle(Teamrolle.Stellvertreter) is int n && Von(n).Da ? n : Da.OrderBy(x => x.Hochtraeger).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Fuehrung)).First().Nummer; RueckeNach(); }
+    private void NeuerLeiter() { var alt = Chef; Leiter = Rolle(Teamrolle.Stellvertreter) is int n && Von(n).Da ? n : Da.OrderBy(x => x.Hochtraeger).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Fuehrung)).First().Nummer; Melde("berg.neuer_leiter", 7, 0, new[] { Leiter }).Mit(("zuletzt", alt.Nummer), ("grund", Ausfall(alt))); RueckeNach(); }
+    /// <summary>Warum jemand nicht mehr da ist.</summary>
+    private static string Ausfall(Expeditionsteilnehmer x) => !x.M.Lebt ? "tot" : x.Vermisst is not null ? "vermisst" : x.Heim ? "heim" : "weg";
+    /// <summary>Warum jemand heimgeht.</summary>
+    private string Heimwort(Expeditionsteilnehmer x) => Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel ? "verletzt" : x.M.Koerper.Leiden.Any(l => l.Art is Zustandsart.Lungenentzuendung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem) || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh ? "krank" : TagNr <= _letztesUnglueck + 3 && _letztesUnglueck >= 0 ? "trauer" : "will_nicht_mehr";
+    private static string? Schlimmstes(Expeditionsteilnehmer x) => x.M.Koerper.Leiden.Where(l => l.Art != Zustandsart.Panik).MaxBy(l => l.Stufe) is { } l ? Bergangaben.Zustand(l.Art) : x.M.Koerper.Hoehenkrankheit >= 46 ? Bergangaben.Zustand(Zustandsart.Hoehenkrankheit) : null;
+    private static string Depotwort((double MaterialKg, double Rationen, double Flaschen) d) => d.Flaschen > 0 ? "flaschen" : d.Rationen > d.MaterialKg ? "essen" : "material";
 
     /// <summary>Wen der Leiter fürs Versorgen bestimmt hat (P120). Fällt er aus, rückt der Nächstbeste nach.</summary>
     public int? ArztNummer { get => Rolle(Teamrolle.Arzt); set => GibRolle(Teamrolle.Arzt, value); }

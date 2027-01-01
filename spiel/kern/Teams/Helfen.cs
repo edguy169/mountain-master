@@ -41,7 +41,7 @@ public sealed partial class Gemeinschaft
                 var ab = g.Jetzt > not.Jetzt ? g.Jetzt : not.Jetzt; var h1 = new Helfer(t, g, leute, ab.AddHours(h), woher, kraft);
                 if (t == Spieler)
                 {
-                    t.Tour.Melde(g, woher is Woher.Dabei or Woher.Rufweite ? "berg.fremder_in_not" : "berg.notruf_gehoert");
+                    t.Tour.Melde(g, woher is Woher.Dabei or Woher.Rufweite ? "berg.fremder_in_not" : "berg.notruf_gehoert").Mit(("womit", woher), ("um_wen", n.Wer), ("minuten", Math.Max(1, (int)Math.Round(h * 60))));
                     if (FragtIhn(g)) { _fragen.Add(new(Teamfragenart.Helfen, g, fuer, not, false, n.Wer, h1.Da, kraft)); continue; }
                 }
                 r.Add(h1);
@@ -90,7 +90,7 @@ public sealed partial class Gemeinschaft
             if (!_teamVon.TryGetValue(wer[0], out var o) || o == t || o.Tour is null || Zusammen.Any(v => v.Hilft && v.Gaeste.Any(l => wer.Contains(l.Nummer))) || o.Tour.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Nummer == wer[0])) is not { } b) continue;
             for (int i = Zusammen.Count - 1; i >= 0; i--) if (Zusammen[i].A == b || Zusammen[i].B == b) Trenne(Zusammen[i]);
             var gehen = b.Leute.Where(l => wer.Contains(l.Nummer)).ToList(); if (gehen.Count == 0) continue; var trupp = b; if (b.Lebende.Any(l => !gehen.Contains(l))) { trupp = o.Tour.Teile(b, gehen); Bergtour.RedetNeu(b, b.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle); }
-            tour.Melde(g, "berg.hilfe_angeboten", new[] { gehen[0].Nummer }); double kraft = wieviel(b); foreach (var l in gehen) l.Koerper.Energie = Math.Max(1, l.Koerper.Energie - kraft); if (_wo.Remove(trupp, out var alt)) Raeume(alt); trupp.Stand = Gruppenstand.BeiAnderen; trupp.Seile.Clear(); Geholfen++; foreach (var l in gehen) o.Tour.Verlauf.Geholfen.Add(l.Nummer);
+            tour.Melde(g, "berg.hilfe_angeboten", new[] { gehen[0].Nummer }).Mit(("leute", gehen.Count())); double kraft = wieviel(b); foreach (var l in gehen) l.Koerper.Energie = Math.Max(1, l.Koerper.Energie - kraft); if (_wo.Remove(trupp, out var alt)) Raeume(alt); trupp.Stand = Gruppenstand.BeiAnderen; trupp.Seile.Clear(); Geholfen++; foreach (var l in gehen) o.Tour.Verlauf.Geholfen.Add(l.Nummer);
             var ver = tour.Verlauf; Zusammen.Add(new Verbund { TeamA = t, A = g, TeamB = o, B = trupp, Fest = true, Hilft = true, KommtUm = da, Gaeste = gehen, Stuecke = ver.Stuecke.Count, Gipfel = ver.Gipfel.Count, Vorfaelle = ver.Vorfaelle.Count, Rasten = ver.Rasten.Count });
         }
     }

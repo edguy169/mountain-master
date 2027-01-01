@@ -63,7 +63,7 @@ public sealed partial class Bergtour
     public IEnumerable<int> TotGeglaubt => Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Where(nr => Verlauf.Vorfaelle.Any(v => v.Kletterer == nr && v.Art == Vorfallart.Vermisst));
 
     /// <summary>Retter bringen jemanden zurück, den alle für tot hielten. Die anderen erfahren es sofort.</summary>
-    private void WiederDa(Berggruppe g, IEnumerable<Mitglied> wer) { if (g.Suche?.Aufgegeben is not null) foreach (var l in wer.ToArray()) MeldeDraussen(g, "berg.todgeglaubter_zurueck", new[] { l.Nummer }); }
+    private void WiederDa(Berggruppe g, IEnumerable<Mitglied> wer) { if (g.Suche?.Aufgegeben is not null) foreach (var l in wer.ToArray()) MeldeDraussen(g, "berg.todgeglaubter_zurueck", new[] { l.Nummer }, null, ("kann", l.Koerper.Gehen.Kann)); }
 
     /// <summary>
     /// Sie stehen wieder am Ausgangspunkt, obwohl man sie aufgegeben hatte (P192). Nach einem Todesfall machen die anderen drei Tage Pause, enge Freunde fünf, und packen zwei Tage. Kommen sie später, ist niemand mehr da.
@@ -71,12 +71,12 @@ public sealed partial class Bergtour
     private void KommtWieder(Berggruppe g, DateTime seit)
     {
         g.GlaubtenSeit = null; var andere = Gruppen.Where(x => !ReferenceEquals(x, g) && x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel).SelectMany(x => x.Lebende).ToArray(); if (andere.Length == 0) return; bool eng = andere.Any(a => g.Leute.Any(l => a.Naehe(l.Nummer) == Entscheiden.Naehe.Eng));
-        if (!Heimwegregeln.NochDa((g.Jetzt - seit).TotalDays, Leiten.Krise.Pause(1, eng), Rettung!.Regeln.PackenTage)) { foreach (var l in g.Lebende.ToArray()) Melde(g, "berg.leeres_lager", new[] { l.Nummer }); return; }
-        foreach (var l in g.Lebende.ToArray()) Melde(g, "berg.noch_jemand_da", new[] { l.Nummer }); foreach (var l in g.Lebende.ToArray()) MeldeDraussen(g, "berg.todgeglaubter_zurueck", new[] { l.Nummer });
+        if (!Heimwegregeln.NochDa((g.Jetzt - seit).TotalDays, Leiten.Krise.Pause(1, eng), Rettung!.Regeln.PackenTage)) { foreach (var l in g.Lebende.ToArray()) Melde(g, "berg.leeres_lager", new[] { l.Nummer }).Mit(("tage", Math.Max(1, (int)(g.Jetzt - seit).TotalDays))); return; }
+        foreach (var l in g.Lebende.ToArray()) Melde(g, "berg.noch_jemand_da", new[] { l.Nummer }).Mit(("tage", Math.Max(1, (int)(g.Jetzt - seit).TotalDays))); foreach (var l in g.Lebende.ToArray()) MeldeDraussen(g, "berg.todgeglaubter_zurueck", new[] { l.Nummer }, null, ("kann", l.Koerper.Gehen.Kann));
     }
 
     /// <summary>Das bekommen nur die mit, die nicht bei dieser Gruppe sind.</summary>
-    private void MeldeDraussen(Berggruppe g, string kennung, int[] wer, DateTime? um = null) { var (tag, uhr) = Vorausschau.Zeit(um ?? _sucheUm ?? g.Jetzt); Verlauf.Draussen.Add(new(kennung, tag, uhr, g.Feld, wer)); Ereignisse.Add(Bergereignis.Neu(kennung, tag, uhr, g.Feld, wer, null, null, Gruppen.Where(x => !ReferenceEquals(x, g)).SelectMany(x => x.Leute).Select(l => l.Nummer).ToArray())); }
+    private void MeldeDraussen(Berggruppe g, string kennung, int[] wer, DateTime? um = null, params (string, object?)[] mit) { var (tag, uhr) = Vorausschau.Zeit(um ?? _sucheUm ?? g.Jetzt); Verlauf.Draussen.Add(new(kennung, tag, uhr, g.Feld, wer)); Ereignisse.Add(Bergereignis.Neu(kennung, tag, uhr, g.Feld, wer, null, null, Gruppen.Where(x => !ReferenceEquals(x, g)).SelectMany(x => x.Leute).Select(l => l.Nummer).ToArray()).Mit(mit).Mit(("tage", g.Suche is { } gs ? Math.Max(1, (int)Math.Ceiling(((um ?? _sucheUm ?? g.Jetzt) - gs.Vermisst).TotalDays)) : null), ("leute", g.Leute.Count))); }
 
     /// <summary>
     /// Vier Stunden suchen, danach wird neu entschieden (P170). Gesucht wird bei Tag und nicht im Sturm, auf dem Weg, den sie gehen wollten. Sind alle Aussichten vorbei, suchen nur noch die Engsten.
@@ -99,18 +99,18 @@ public sealed partial class Bergtour
             var trupp = Leiten.Krise.Suchtrupp(leute, Nah, Zielgewicht.Normal, leute.Select(p => E.Gefahr(p, Moeglich(weg, g, p))).Average(), aussicht); foreach (var p in trupp) { var l = da.First(x => x.Nummer == p.Nummer); suchen.Add((l.Koerper.Koennen(Faehigkeit.Orientierung), l.Koerper.Koennen(Faehigkeit.Ueberleben), l.Nummer)); }
         }
         s.Finder = Array.Empty<int>(); if (suchen.Count == 0) { if (aussicht == HilfeAussicht.Keine || tageVermisst > 14) Aus(); else s.Naechste = Frueh(); return; }
-        var bester = suchen.MaxBy(x => 4.5 * x.Orientierung + 2.5 * x.Ueberleben); int wen = g.Leute[0].Nummer; if (s.Runden++ == 0) { if (bester.Nummer > 0) MeldeDraussen(g, "berg.suche", new[] { bester.Nummer, wen }); else Sage("notfall.rettung_sucht", g, wen); }
+        var bester = suchen.MaxBy(x => 4.5 * x.Orientierung + 2.5 * x.Ueberleben); int wen = g.Leute[0].Nummer; if (s.Runden++ == 0) { if (bester.Nummer > 0) MeldeDraussen(g, "berg.suche", new[] { bester.Nummer, wen }, null, ("sucher", suchen.Count)); else Sage("notfall.rettung_sucht", g, wen); }
         // Jede Runde beginnt mit dem Fernglas (P178): Steht kein Grat im Weg, sieht man sie vom Ausgangspunkt aus bis 5 km weit (P303)
         bool gesehen = !unauffindbar && !lage.SchlechteSicht && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(Verlauf.Ausgangspunkt), g.Feld) is >= 0 and var weit && weit <= _welt.Regeln.SichtHoechstensM;
         var (bekannt, felder) = WoSuchen(g, wann); if (s.Runden == 1) Verlauf.Draussen.Add(new("wo:" + bekannt, DateOnly.FromDateTime(wann), wann.TimeOfDay.TotalHours + .01, g.GesehenFeld, new[] { wen })); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
         if (gesehen || _w.Random() < chance)
         {
-            _sucheUm = wann.AddHours(lang / 2); s.Gefunden = true; if (bester.Nummer > 0) s.Finder = suchen.Where(x => x.Nummer > 0).Select(x => x.Nummer).ToArray(); bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
+            _sucheUm = wann.AddHours(lang / 2); s.Gefunden = true; if (bester.Nummer > 0) s.Finder = suchen.Where(x => x.Nummer > 0).Select(x => x.Nummer).ToArray(); bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }, null, ("womit", gesehen ? "fernglas" : "gesucht"), ("kann", lebt ? g.Leute.First(l => l.Nummer == wer).Koerper.Gehen.Kann : null), ("ursache", lebt ? null : g.Leute.First(l => l.Nummer == wer).Koerper.Ursache)); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
             // Haben sie nur gesucht und muss niemand geholt werden, kostet das trotzdem einen Einsatz (P151)
             if (r.Dienst.Stufe != Rettungsstufe.Niemand && bester.Nummer == 0 && (g.Not is null || !lebt)) { var (tag, _) = Vorausschau.Zeit(wann); r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), lebt, 0)); }
             return;
         }
-        if (s.Runden % r.Regeln.RundenAmTag == 0) MeldeDraussen(g, "berg.suche_nichts", new[] { wen }); s.Naechste = s.Runden % r.Regeln.RundenAmTag == 0 ? Frueh() : wann.AddHours(lang);
+        if (s.Runden % r.Regeln.RundenAmTag == 0) MeldeDraussen(g, "berg.suche_nichts", new[] { wen }, null, ("sucher", suchen.Count), ("wieder", true)); s.Naechste = s.Runden % r.Regeln.RundenAmTag == 0 ? Frueh() : wann.AddHours(lang);
 
         void Aus()
         {
@@ -152,7 +152,7 @@ public sealed partial class Bergtour
     private void Findet(Berggruppe g, Stelle st)
     {
         var f = new int[st.Glieder.Length]; for (int i = 0; i < f.Length; i++) f[i] = st.Glieder[i].Feld;
-        foreach (var t in Rettung!.Vorbei!(g, f)) if (g.Lebende.FirstOrDefault() is { } wer) { if (DateOnly.FromDateTime(g.Jetzt).DayNumber - t.Tag.DayNumber >= 365) Melde(g, "berg.toter_gefunden", feld: t.Feld); else Melde(g, "berg.gefunden_tot", new[] { wer.Nummer, t.Nummer }, feld: t.Feld); }
+        foreach (var t in Rettung!.Vorbei!(g, f)) if (g.Lebende.FirstOrDefault() is { } wer) { if (DateOnly.FromDateTime(g.Jetzt).DayNumber - t.Tag.DayNumber >= 365) Melde(g, "berg.toter_gefunden", feld: t.Feld).Mit(("jahre", (DateOnly.FromDateTime(g.Jetzt).DayNumber - t.Tag.DayNumber) / 365), ("um_wen", t.Nummer)); else Melde(g, "berg.gefunden_tot", new[] { wer.Nummer, t.Nummer }, feld: t.Feld).Mit(("womit", "zufall"), ("tage", DateOnly.FromDateTime(g.Jetzt).DayNumber - t.Tag.DayNumber)); }
     }
 
     private bool _toteGeklaert;

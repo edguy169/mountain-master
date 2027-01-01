@@ -76,7 +76,7 @@ public sealed partial class Expedition
             if (x.M.Koerper.Hoehenkrankheit < P.Hoehe.GesundUnter && Koerperregeln.Schlimmste(x.M.Koerper) == Stufe.Keine) { x.Gepflegt = 0; x.RatUebergangen = false; }
             if (Arzt(x) is not { } a || a.Wo != x.Wo) continue; double kann = Heilkunst(a); var k = x.M.Koerper;
             if (k.FrostUnbemerkt && _w.Random() < .1 * kann) K.Nachsehen(k, Meldungen);
-            foreach (var was in new[] { Behandlung.Verbinden, Behandlung.Schienen }) while (K.Versorge(was, a.M.Koerper, k, Jahr, Lager[0].Medizin, a.ArztVonBeruf) is { Geht: true } v) { Lager[0].Medizin -= v.Medizin; Melde("berg.versorgt", 8, x.Wo, new[] { a.Nummer, x.Nummer }); Hilft(a, x); }
+            foreach (var was in new[] { Behandlung.Verbinden, Behandlung.Schienen }) while (K.Versorge(was, a.M.Koerper, k, Jahr, Lager[0].Medizin, a.ArztVonBeruf) is { Geht: true } v) { Lager[0].Medizin -= v.Medizin; Melde("berg.versorgt", 8, x.Wo, new[] { a.Nummer, x.Nummer }).Mit(("was", was == Behandlung.Verbinden ? "verbunden" : "geschient"), ("verletzung", Schlimmstes(x)), ("kann", x.M.Koerper.Gehen.Kann)); Hilft(a, x); }
             if (Koerperregeln.HatOedem(k) && k.OedemAufgehalten < 24 && K.Versorge(Behandlung.Hoehenmedizin, a.M.Koerper, k, Jahr, Lager[0].Medizin, a.ArztVonBeruf) is { Geht: true } o) Lager[0].Medizin -= o.Medizin;
         }
     }
@@ -89,15 +89,15 @@ public sealed partial class Expedition
     internal bool NimmTablette(Expeditionsteilnehmer x, Tablette was, int wo, double uhr)
     {
         var k = x.M.Koerper; if (Lager[0].Medizin < 1 || !x.M.Lebt) return false; Lager[0].Medizin--; if (was == Tablette.Schmerz) K.NimmSchmerztablette(k, Meldungen); else K.NimmAufputschmittel(k, Meldungen);
-        Melde((was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", uhr, wo, new[] { x.Nummer }); return true;
+        Melde((was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", uhr, wo, new[] { x.Nummer }).Mit(("was", was), ("noch", Lager[0].Medizin)); return true;
     }
     /// <summary>Wer gepflegt wird, vergisst das nicht. Zählt je Krankheit einmal.</summary>
-    private void Hilft(Expeditionsteilnehmer wer, Expeditionsteilnehmer wem) { if (wem.Gepflegt == wer.Nummer) return; wem.Gepflegt = wer.Nummer; Folge(wer.Nummer, wem.Nummer, Folgeart.Geholfen); if (wem.M.Lebt) Melde("berg.dank", 19, wem.Wo, new[] { wem.Nummer }); }
+    private void Hilft(Expeditionsteilnehmer wer, Expeditionsteilnehmer wem) { if (wem.Gepflegt == wer.Nummer) return; wem.Gepflegt = wer.Nummer; Folge(wer.Nummer, wem.Nummer, Folgeart.Geholfen); if (wem.M.Lebt) Melde("berg.dank", 19, wem.Wo, new[] { wem.Nummer }).Mit(("helfer", wer.Nummer)); }
     /// <summary>Was der Arzt selbst raten würde: Ab Übelkeit und Schwindel oder schwer krank gehört man hinunter (P175).</summary>
     public bool ArztRaetHinunter(Expeditionsteilnehmer x) => x.Wo > 0 && x.Bekannt && x.M.Koerper.Hoehenkrankheit >= 46 && Arzt(x) is not null;
     private void MerkeRat(Dictionary<int, Tagesauftrag> heute)
     {
-        foreach (var x in Da) if (ArztRaetHinunter(x)) { var a = heute[x.Nummer]; if (a.Was == Tagwerk.Hinunter || a.Nach < a.Von) continue; if (!x.RatUebergangen) Melde("berg.arzt_rat", 7, x.Wo, new[] { Arzt(x)!.Nummer }); x.RatUebergangen = true; }
+        foreach (var x in Da) if (ArztRaetHinunter(x)) { var a = heute[x.Nummer]; if (a.Was == Tagwerk.Hinunter || a.Nach < a.Von) continue; if (!x.RatUebergangen) Melde("berg.arzt_rat", 7, x.Wo, new[] { Arzt(x)!.Nummer }).Mit(("um_wen", x.Nummer), ("verletzung", Schlimmstes(x)), ("stufe", x.M.Koerper.Wie(Zustandsart.Hoehenkrankheit) is > Stufe.Keine and var kra ? kra : null)); x.RatUebergangen = true; }
     }
     private void RatWarRichtig(Expeditionsteilnehmer x) { if (!x.RatUebergangen) return; x.RatUebergangen = false; SchlechtGefuehrt(x, !x.M.Lebt ? Folgeart.SchlechtGefuehrtTot : Folgeart.SchlechtGefuehrtFastTot); }
 
@@ -116,9 +116,10 @@ public sealed partial class Expedition
     }
     /// <summary>Lässt sich hier noch etwas flicken? Zu Altes bleibt angeschlagen, Kaputtes ist Müll.</summary>
     private (string Teil, Geraet Geraet)? Angeschlagenes(Expeditionsteilnehmer x) { foreach (var (t, g) in x.M.Geher.Ausstattung.Alle) if (g.Angeschlagen && Abnutzung?.ZuAlt(t, g, Jahr) != true) return (t, g); return null; }
+    private string? _geflickt;
     private bool Flicke(Expeditionsteilnehmer wer)
     {
-        foreach (var x in Da.OrderBy(x => x == wer ? 0 : 1).ThenByDescending(x => x.Rolle is Bergaufgabe.Gipfel or Bergaufgabe.WegVorbereiten)) if (x.Wo == wer.Wo && Angeschlagenes(x) is var (teil, g)) { if (Abnutzung is { } ab) { if (!ab.Flicke(teil, g, Jahr)) continue; } else g.Zustand = Geraetezustand.Gut; return true; }
+        foreach (var x in Da.OrderBy(x => x == wer ? 0 : 1).ThenByDescending(x => x.Rolle is Bergaufgabe.Gipfel or Bergaufgabe.WegVorbereiten)) if (x.Wo == wer.Wo && Angeschlagenes(x) is var (teil, g)) { if (Abnutzung is { } ab) { if (!ab.Flicke(teil, g, Jahr)) continue; } else g.Zustand = Geraetezustand.Gut; _geflickt = teil; return true; }
         return false;
     }
     /// <summary>Wem Steigeisen oder Pickel kaputtgehen, der bekommt sie von einem, der sie nicht mehr braucht (P139). Hat keiner welche übrig, bleibt er unten.</summary>
@@ -196,14 +197,14 @@ public sealed partial class Expedition
     /// <summary>Was einer heute im Lager tut. Gibt falsch, wenn es kein Lagertag ist.</summary>
     private bool ImLager(Expeditionsteilnehmer t, Tagesauftrag a)
     {
-        if (a.Was is Tagwerk.KrankeVersorgen or Tagwerk.Flicken or Tagwerk.Fernglas or Tagwerk.Zuschauen && !a.Frei && DruecktSich(t)) { t.ZuletztGedrueckt = TagNr; t.Heute = Tagwerk.Ruhen; Melde("berg.auftrag_abgelehnt", 8, t.Wo, new[] { t.Nummer, Leiter }); Folge(t.Nummer, Leiter, Folgeart.EgoistischGehandelt); return true; }
+        if (a.Was is Tagwerk.KrankeVersorgen or Tagwerk.Flicken or Tagwerk.Fernglas or Tagwerk.Zuschauen && !a.Frei && DruecktSich(t)) { t.ZuletztGedrueckt = TagNr; t.Heute = Tagwerk.Ruhen; Melde("berg.auftrag_abgelehnt", 8, t.Wo, new[] { t.Nummer, Leiter }).Mit(("grund", "keine_lust"), ("arbeit", a.Was)); Folge(t.Nummer, Leiter, Folgeart.EgoistischGehandelt); return true; }
         switch (a.Was)
         {
-            case Tagwerk.Flicken: if (Flicke(t)) Melde("berg.ausruestung_geflickt", 12, t.Wo, dazu: new[] { t.Nummer }); return true;
-            case Tagwerk.Fernglas: bool sieht = Berg.Fernglas(t.M, t.Wo, Heute) > 0; if (sieht) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }); if (sieht) Warnt(t); return true;
+            case Tagwerk.Flicken: if (Flicke(t)) Melde("berg.ausruestung_geflickt", 12, t.Wo, dazu: new[] { t.Nummer }).Mit(("ding", _geflickt)); return true;
+            case Tagwerk.Fernglas: bool sieht = Berg.Fernglas(t.M, t.Wo, Heute) > 0; if (sieht) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }).Mit(("sieht", sieht)); if (sieht) Warnt(t); return true;
             case Tagwerk.Zuschauen: Berg.Zuschauen(t.M, t.Wo, Heute); Erzaehle(t); return true;
             case Tagwerk.Erkunden: Erkunde(t); return true;
-            case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && IstKrank(x)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }); Hilft(t, kr); } return true;
+            case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && IstKrank(x)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }).Mit(("was", "gepflegt"), ("verletzung", Schlimmstes(kr)), ("kann", kr.M.Koerper.Gehen.Kann)); Hilft(t, kr); } return true;
             case Tagwerk.Trainieren: t.Trainingstage += Basislager.TrainierenAnteil; return true;
             case Tagwerk.Schreiben: t.Schreibtage += Basislager.SchreibtagAnteil; return true;
             case Tagwerk.Besuchen: BesucheAndere?.Invoke(this, t); return true;
@@ -226,7 +227,7 @@ public sealed partial class Expedition
     {
         var x = Von(wer); if (x.Wo > 0) return (false, Heimgrund.KrankNichtAllein); var r = L.KannHeim(Jetzt(x), Gehtage, begleitung, Lager[0].Rationen, 1, 0, x.M.Koerper.Hoehenkrankheit); if (!r.Ja) return r;
         bool grund = GuterGrund(x) || L.MachtNochMit(Jetzt(x), Jetzt(Chef)) >= Mitmachen.BleibtUnten; if (!grund) foreach (var o in Da.Where(o => o != x)) Folge(wer, o.Nummer, Folgeart.EgoistischGehandelt, o.Nummer == Leiter ? 1 : _bez?.R.DabeiMal ?? 1);
-        x.Heim = true; Lager[0].Rationen = Math.Max(0, Lager[0].Rationen - Gehtage); Melde("berg.heimgehen", 9, 0, new[] { wer }); return r;
+        x.Heim = true; Lager[0].Rationen = Math.Max(0, Lager[0].Rationen - Gehtage); Melde("berg.heimgehen", 9, 0, new[] { wer }).Mit(("grund", Heimwort(x))); return r;
     }
     private bool GuterGrund(Expeditionsteilnehmer x) => x.M.Koerper.Energie < Basislager.AusruhenUnter || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel;
 
@@ -251,8 +252,8 @@ public sealed partial class Expedition
     private void Melden(IReadOnlyDictionary<int, int> morgens)
     {
         void Lagerstand(int i) { var l = Lager[i]; l.Gemeldet = (TagNr, l.Rationen, Da.Count(x => x.Wo == i), l.Steht); } Lagerstand(0); double p = 1 - Math.Pow(1 - FunkKommtDurch, L.Funkversuche);
-        if (Funk && Da.Any() && Da.All(x => x.Wo > 0) && morgens.Values.Any(w => w == 0)) Melde("berg.posten_frei", 19, 0);          // am Funk im Basislager sitzt keiner mehr (P243)
-        bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0); if (sagt && jemand && !gemeldet) { gemeldet = true; Melde("berg.funk_meldung", 19, i); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
+        if (Funk && Da.Any() && Da.All(x => x.Wo > 0) && morgens.Values.Any(w => w == 0)) Melde("berg.posten_frei", 19, 0).Mit(("posten", "funker"), ("grund", "alle_oben"));          // am Funk im Basislager sitzt keiner mehr (P243)
+        bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0).Mit(("von_lager", i), ("tage", 2)); if (sagt && jemand && !gemeldet) { gemeldet = true; Melde("berg.funk_meldung", 19, i).Mit(("was", Da.Any(x => x.Wo == i && IstKrank(x)) ? "krank" : morgens.Values.All(w => w != i) ? "ankunft" : Berg.Wetter(Heute) != Phase.Gut ? "wetter" : "alles_gut"), ("leute", Da.Count(x => x.Wo == i))); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
         foreach (var x in Leute) if (x.Wo == 0) (x.GemeldetWo, x.GemeldetAm) = (0, TagNr);
     }
     /// <summary>Was man heute im Basislager weiß.</summary>

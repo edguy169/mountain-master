@@ -86,7 +86,7 @@ public sealed partial class Bergtour
             // Ausgeschlafen. Wem der Kopf noch weh tut, der geht nicht höher: wird es hier in einer Nacht besser, warten sie die ab, sonst geht es gleich hinunter
             if (Krank() < _k.KopfwehAb) { g.Nachtplan.Remove(g.Stelle); return false; }
             double hierBesser = leute.Where(l => l.Lebt).Max(l => _k.NachNacht(l.Koerper, l.Koerper.Anpassung, l.Koerper.Hoehenkrankheit, _g.Z[g.Feld]).Krank); double essen = leute.Min(l => l.Rationen);
-            if (naechte < 0 || hierBesser >= _k.KopfwehAb) { if (essen < 3 || Krank() >= _k.UebelAb || ++g.Hinuntergegangen > HinunterBis || !SteigtAbZumSchlafen(g, leute)) { g.Nachtplan.Clear(); KehreUm(g); } return true; }
+            if (naechte < 0 || hierBesser >= _k.KopfwehAb) { if (essen < 3 || Krank() >= _k.UebelAb || ++g.Hinuntergegangen > HinunterBis || !SteigtAbZumSchlafen(g, leute)) { g.Nachtplan.Clear(); KehreUm(g, essen < 3 ? "vorrat" : "krank"); } return true; }
             g.Nachtplan[g.Stelle] = -1;
         }
         else g.Nachtplan[g.Stelle] = naechte - 1;
@@ -121,7 +121,7 @@ public sealed partial class Bergtour
             var w = E.R.ImFels; var fuehrt = Planer(g); bool kennt = !g.Nachziehen || leute.Max(l => l.Koerper.Koennen(Faehigkeit.Fels)) >= w.KenntAb;
             double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.LosAb).TotalHours) * (kennt ? 1 : w.NachziehenMal); if (Rettung is not null) wollten = Rettung.Regeln.Schaetzt(wollten, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)), _w.Uniform(-1, 1));
             double chance = Math.Clamp((w.Genug - geschafft / Math.Max(.1, wollten)) / (w.Genug - w.WenigerAls), 0, 1);
-            if (_w.Random() < chance && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur)) { KehreUm(g); return true; }
+            if (_w.Random() < chance && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur)) { KehreUm(g, "zu_langsam"); return true; }
         }
         var (hell, _) = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt); if (hell <= g.Jetzt) return false;
         Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) }); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true); g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
