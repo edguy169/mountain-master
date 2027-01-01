@@ -1,0 +1,47 @@
+ABBRUCH knopf 34 nach 'knopf:expedition': NullReferenceException Object reference not set to an instance of an object. []
+FERTIG knapp: 99 Spiele ohne Abbruch, 1 mit
+gesetzt	Abenteuergruppe.Kamele=0	6
+gesetzt	Abenteuergruppe.Kamele=1	17
+gesetzt	Abenteuergruppe.Medizin=0	3
+gesetzt	Abenteuergruppe.Medizin=1	14
+gesetzt	Abenteuergruppe.Rationen=0	6
+gesetzt	Abenteuergruppe.Rationen=1	11
+gesetzt	Abenteuergruppe.Wasser=0	6
+gesetzt	Abenteuergruppe.Wasser=1	8
+gesetzt	Berggruppe.Haken=0	28
+gesetzt	Berggruppe.Haken=1	34
+gesetzt	Berggruppe.Medizin=0	38
+gesetzt	Berggruppe.Medizin=1	44
+gesetzt	Expeditionslager.Flaschen=0	135
+gesetzt	Expeditionslager.Flaschen=1	122
+gesetzt	Expeditionslager.MaterialKg=0	103
+gesetzt	Expeditionslager.MaterialKg=4	138
+gesetzt	Expeditionslager.Medizin=0	127
+gesetzt	Expeditionslager.Medizin=1	91
+gesetzt	Expeditionslager.Rationen=0	140
+gesetzt	Expeditionslager.Rationen=1	118
+gesetzt	Mitglied.Rationen=0	989
+gesetzt	Mitglied.Rationen=1	957
+gesetzt	Vorraete.Fixseile=0	25
+gesetzt	Vorraete.Fixseile=1	19
+gesetzt	Vorraete.Material=0	19
+gesetzt	Vorraete.Material=1	31
+gesetzt	Vorraete.Medizin=0	28
+gesetzt	Vorraete.Medizin=1	26
+gesetzt	Vorraete.Rationen=0	40
+gesetzt	Vorraete.Rationen=1	27
+geprueft	Abenteuergruppe.Kamele	453	negativ 0	
+geprueft	Abenteuergruppe.Medizin	453	negativ 0	
+geprueft	Abenteuergruppe.Rationen	453	negativ 0	
+geprueft	Abenteuergruppe.Wasser	453	negativ 0	
+geprueft	Berggruppe.Haken	1312	negativ 0	
+geprueft	Berggruppe.Medizin	1312	negativ 0	
+geprueft	Expeditionslager.Flaschen	6009	negativ 0	
+geprueft	Expeditionslager.MaterialKg	6009	negativ 0	
+geprueft	Expeditionslager.Medizin	6009	negativ 0	
+geprueft	Expeditionslager.Rationen	6009	negativ 0	
+geprueft	Mitglied.Rationen	16658	negativ 0	
+geprueft	Vorraete.Fixseile	1429	negativ 0	
+geprueft	Vorraete.Material	1429	negativ 0	
+geprueft	Vorraete.Medizin	1429	negativ 0	
+geprueft	Vorraete.Rationen	1429	negativ 0	

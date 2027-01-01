@@ -1,0 +1,87 @@
+#spiele	476
+M	Abenteuer/Abenteuer.cs:Abenteuer.Beginne	476
+M	Abenteuer/Abenteuer.cs:Abenteuer.Brauche	11032
+S	Abenteuer/Abenteuer.cs:Abenteuer.Brauche	Essen	6939	56096.85	-200.203	637.375	-200.203 abenteuer 448 Schritt 15	637.375 abenteuer 396 Schritt 18
+M	Abenteuer/Abenteuer.cs:Abenteuer.FuelleWasser	6024
+S	Abenteuer/Abenteuer.cs:Abenteuer.FuelleWasser	Wasser	3115	127428.33	-110.000	600.000	-110.000 abenteuer 31 Schritt 24	600.000 abenteuer 31 Schritt 17
+M	Abenteuer/Abenteuer.cs:Abenteuer.KameleFuer	500
+M	Abenteuer/Abenteuer.cs:Abenteuer.Packe	10185
+S	Abenteuer/Abenteuer.cs:Abenteuer.Packe	Essen	6707	-4336.55	-518.308	26.552	-518.308 abenteuer 396 Schritt 18	26.552 abenteuer 457 Schritt 14
+M	Abenteuer/Abenteuer.cs:Abenteuer.Packvorschlag	1453
+M	Abenteuer/Abenteuer.cs:Abenteuer.TeileEssenEin	441
+M	Abenteuer/AbenteuerEntscheiden.cs:Abenteuer.Trenne	258
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	59108
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Essen	12	-170.30	-69.000	0.000	-69.000 abenteuer 383 Schritt 43	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Medizin	12	-13.00	-2.000	0.000	-2.000 abenteuer 383 Schritt 43	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Kamele	3	-3.00	-1.000	0.000	-1.000 abenteuer 40 Schritt 59	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Wasser	7	-91.67	-25.000	0.000	-25.000 abenteuer 383 Schritt 43	
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Erleichtere	33803
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Erleichtere	Essen	55	-416.13	-130.029	0.000	-130.029 abenteuer 440 Schritt 11	
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.KameleDursten	40922
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.KameleDursten	Kamele	5	-7.00	-2.000	0.000	-2.000 abenteuer 31 Schritt 11	
+M	Abenteuer/AbenteuerNot.cs:Abenteuer.Gestorben	74
+M	Abenteuer/AbenteuerNot.cs:Abenteuer.Not	41885
+M	Abenteuer/AbenteuerNot.cs:Abenteuer.Versorge	40958
+S	Abenteuer/AbenteuerNot.cs:Abenteuer.Versorge	Medizin	3	-3.00	-1.000	0.000	-1.000 abenteuer 21 Schritt 16	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Abend	40958
+S	Abenteuer/AbenteuerTag.cs:Abenteuer.Abend	Wasser	11899	-139111.67	-20.000	0.000	-20.000 abenteuer 8 Schritt 9	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Frueh	40854
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Teile	40958
+S	Abenteuer/AbenteuerTag.cs:Abenteuer.Teile	Essen	40867	-65741.57	-3.333	0.000	-3.333 abenteuer 8 Schritt 15	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.ZeltPruefen	40958
+Z	11	72360
+Z	12	21217
+Z	13	21217
+Z	16	141
+Z	17	516
+Z	18	516
+Z	19	12
+Z	20	34368
+Z	21	34368
+Z	23	122874
+Z	166	1453
+Z	167	476
+Z	168	516
+Z	169	516
+Z	170	12
+Z	171	132685
+Z	172	66340
+Z	178	790
+Z	179	952
+Z	180	952
+Z	181	952
+Z	183	44739
+Z	184	44703
+Z	209	1453
+Z	210	476
+Z	211	283
+Z	212	283
+Z	214	500
+Z	215	469
+Z	216	149
+Z	217	516
+Z	218	516
+Z	219	12
+Z	220	40933
+Z	222	12048
+Z	223	12048
+Z	224	516
+Z	225	516
+Z	226	12
+Z	228	23848
+Z	232	1453
+Z	233	476
+Z	234	928
+Z	235	928
+Z	275	258
+Z	276	74
+Z	290	476
+Z	291	258
+Z	293	335
+Z	294	335
+Z	295	41885
+Z	296	41885
+Z	297	2
+Z	299	74
+Z	308	74
+Z	310	15

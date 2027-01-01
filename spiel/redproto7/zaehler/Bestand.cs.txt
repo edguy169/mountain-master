@@ -1,0 +1,46 @@
+#nullable disable
+using MountainMaster.Kern.Bewegung;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using MountainMaster.Kern.Entscheiden;
+namespace MountainMaster.Kern;
+
+// Nur in der Messkopie: zählt alles, was gerade irgendwo liegt oder getragen wird.
+public sealed partial class Spielkern
+{
+    public static readonly string[] RedSorten = { "Essen", "Flaschen", "Material_kg", "Medizin", "Zelte", "Funk", "Fixseile", "Leute_Tour", "Leute_Tour_verschieden", "Leute_Abenteuer", "Leute_Abenteuer_verschieden", "Leute_Expedition", "Traeger_Tiere", "Kamele", "Wasser", "Last_kg" };
+    public double[] RedBestand()
+    {
+        var s = new double[16]; var koerper = new HashSet<object>(ReferenceEqualityComparer.Instance);
+        var tour = Expedition is not null ? _etappe : Bergtour; var gezaehlt = new HashSet<object>(ReferenceEqualityComparer.Instance);
+        var x = Expedition;
+        if (x is not null)
+        {
+            foreach (var l in x.Lager.Concat(x.Abseits)) { s[0] += l.Rationen; s[1] += l.Flaschen; s[2] += l.MaterialKg + l.Depot.MaterialKg; s[3] += l.Medizin; s[0] += l.Depot.Rationen; s[1] += l.Depot.Flaschen; }
+            s[11] = x.Leute.Count; foreach (var t in x.Leute) { s[0] += t.M.Rationen; gezaehlt.Add(t.M); }
+            foreach (var t in x.Leute) if (t.M.Lebt && koerper.Add(t.M.Koerper)) s[1] += t.M.Koerper.Sauerstoff.Summe / Sauerstoff.Voll;
+        }
+        if (tour is not null)
+        {
+            var alle = new HashSet<object>(ReferenceEqualityComparer.Instance);
+            foreach (var g in tour.Gruppen)
+            {
+                s[3] += g.Medizin; if (g.ZeltDabei) s[4]++; if (g.Funk) s[5]++; s[7] += g.Leute.Count;
+                foreach (var m in g.Leute) { alle.Add(m); if (!gezaehlt.Contains(m)) s[0] += m.Rationen; s[15] += m.Geher.LastKg; if (m.Lebt && koerper.Add(m.Koerper)) s[1] += m.Koerper.Sauerstoff.Summe / Sauerstoff.Voll; }
+            }
+            s[8] = alle.Count;
+        }
+        if (Abenteuer is { } a)
+        {
+            var alle = new HashSet<object>(ReferenceEqualityComparer.Instance);
+            foreach (var g in a.Gruppen) { s[0] += g.Rationen; s[3] += g.Medizin; s[4] += g.Zelte.Count; if (g.Funk) s[5]++; s[9] += g.Leute.Count; foreach (var m in g.Leute) alle.Add(m); s[13] += g.Kamele; s[14] += g.Wasser; }
+            s[10] = alle.Count;
+        }
+        if (Marsch is { } marsch) { s[0] += marsch.Rationen; s[12] = marsch.Traeger + marsch.Tiere; }
+        if (_lagerbuch is { } lb && typeof(Lagerbuch).GetField("_alle", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).GetValue(lb) is Dictionary<int, Lager> alleLager)
+            foreach (var l in alleLager.Values) { s[0] += l.Vorrat.Rationen; s[1] += l.Vorrat.Flaschen.Sum() / Sauerstoff.Voll; s[2] += l.Vorrat.Material; s[3] += l.Vorrat.Medizin; s[4] += l.Zelte.Count; }
+        s[6] = _unterwegs?.Fixseile.Anzahl ?? 0;
+        return s;
+    }
+}

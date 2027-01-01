@@ -1,0 +1,103 @@
+#spiele	116
+M	Bewegung/SpielkernBewegung.cs:Spielkern.Geher	2314
+M	Entscheiden/Berggruppe.cs:Berggruppe.?	55644
+M	Entscheiden/Bergtour.cs:Bergtour.Angekommen	605
+M	Entscheiden/Bergtour.cs:Bergtour.Beginne	788
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Essen	117	1214.00	0.000	30.000		30.000 szenen 64 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Medizin	117	351.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour	117	351.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour_verschieden	117	351.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Last_kg	117	2923.00	0.000	55.000		55.000 szenen 64 Schritt 0
+M	Entscheiden/Bergtour.cs:Bergtour.Hilfe	30
+M	Entscheiden/Bergtour.cs:Bergtour.Mach	13509
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Entscheide	3215
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Fuehre	3222
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Spalte	53
+M	Entscheiden/BergtourEreignisse.cs:Bergtour.Hoehenmedizin	569
+M	Entscheiden/BergtourGehen.cs:Bergtour.Gehe	11125
+M	Entscheiden/BergtourGehen.cs:Bergtour.Vor	13455
+S	Entscheiden/BergtourGehen.cs:Bergtour.Vor	Essen	97	-154.74	-4.839	0.000	-4.839 szenen 64 Schritt 5	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.GibtLastZurueck	12757
+M	Entscheiden/BergtourHelfen.cs:Bergtour.LastZuViel	32998
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	8
+S	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	Medizin	2	-2.00	-1.000	0.000	-1.000 szenen 43 Schritt 12	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Uebernimmt	2
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.PlaneNaechte	696
+M	Leiten/Zusammenhalt.cs:Zusammenhalt.NeuerToter	2
+M	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	1
+S	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	Essen	1	-6.00	-6.000	0.000	-6.000 szenen 99 Schritt 10	
+S	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	Medizin	1	-1.00	-1.000	0.000	-1.000 szenen 99 Schritt 10	
+S	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	Leute_Tour	1	-1.00	-1.000	0.000	-1.000 szenen 99 Schritt 10	
+S	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	Leute_Tour_verschieden	1	-1.00	-1.000	0.000	-1.000 szenen 99 Schritt 10	
+S	Notfall/BergtourEinsatz.cs:Bergtour.GehHin	Last_kg	1	-11.00	-11.000	0.000	-11.000 szenen 99 Schritt 10	
+M	Notfall/BergtourEinsatz.cs:Bergtour.KommtAn	1
+M	Notfall/BergtourEinsatz.cs:Bergtour.Leichter	2
+M	Notfall/BergtourEinsatz.cs:Bergtour.RaeumeEinsaetzeAuf	27018
+M	Notfall/BergtourNotfall.cs:Bergtour.AusDerTour	1
+M	Notfall/BergtourNotfall.cs:Bergtour.InSicherheit	1
+M	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	531
+M	Notfall/BergtourNotfall.cs:Bergtour.NotfallSchritt	13506
+M	Notfall/BergtourNotfall.cs:Bergtour.Versorge	26
+S	Notfall/BergtourNotfall.cs:Bergtour.Versorge	Medizin	1	-1.00	-1.000	0.000	-1.000 szenen 34 Schritt 3	
+M	Notfall/Verschollene.cs:Verschollene.Dazu	9
+M	Teams/Begegnung.cs:Gemeinschaft.Trenne	2
+M	Teams/Helfen.cs:Gemeinschaft.Aufbruch	331
+M	Teams/SpielkernTeams.cs:Spielkern.Gruppe	671
+Z	0	1743
+Z	1	958
+Z	10	1964
+Z	120	2314
+Z	121	2298
+Z	122	2298
+Z	123	6
+Z	124	6
+Z	125	4
+Z	126	4
+Z	127	486
+Z	132	6
+Z	133	6
+Z	138	2
+Z	139	36768
+Z	149	1575
+Z	150	159
+Z	151	159
+Z	153	16
+Z	155	1
+Z	156	1
+Z	157	1
+Z	162	116
+Z	163	2
+Z	164	2
+Z	200	1
+Z	201	53
+Z	204	1
+Z	207	1
+Z	240	151
+Z	241	151
+Z	245	2
+Z	246	2
+Z	256	9
+Z	257	9
+Z	258	4
+Z	259	4
+Z	263	671
+Z	264	2494
+Z	280	18
+Z	281	18
+Z	285	1576
+Z	287	53
+Z	311	1
+Z	316	518
+Z	323	1
+Z	324	1
+Z	325	1
+Z	330	31776
+Z	331	31776
+Z	332	31776
+Z	333	7
+Z	334	7
+Z	335	2
+Z	339	3
+Z	340	1
+Z	341	1
+Z	343	2

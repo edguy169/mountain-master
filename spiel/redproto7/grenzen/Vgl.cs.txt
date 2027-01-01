@@ -1,0 +1,38 @@
+#nullable disable
+using System;
+using System.IO;
+using System.Linq;
+using System.Globalization;
+namespace MountainMaster.Kern;
+
+// Nur in der Messkopie.
+public static class Vgl
+{
+    private const int N = 8000;
+    [ThreadStatic] private static double[] _links;
+    public static readonly long[] Kleiner = new long[N], Gleich = new long[N], Groesser = new long[N];
+    public static readonly double[] Naechste = Enumerable.Repeat(double.MaxValue, N).ToArray();
+    private static System.Threading.Timer _uhr;
+    static Vgl()
+    {
+        string aus = Environment.GetEnvironmentVariable("VGL_AUS"); if (aus is null) return;
+        AppDomain.CurrentDomain.ProcessExit += (_, _) => Schreibe(aus);
+        _uhr = new System.Threading.Timer(_ => Schreibe(aus), null, 30000, 30000);
+    }
+    public static void Schreibe(string aus)
+    {
+        lock (Naechste) using (var w = new StreamWriter(aus))
+            for (int i = 0; i < N; i++) if (Kleiner[i] + Gleich[i] + Groesser[i] > 0) w.WriteLine(string.Join('\t', i, Kleiner[i], Gleich[i], Groesser[i], Naechste[i] == double.MaxValue ? "" : Naechste[i].ToString("R", CultureInfo.InvariantCulture)));
+    }
+    private static double Zahl<T>(T v) => v switch { null => double.NaN, int i => i, double d => d, float f => f, long l => l, DateTime t => t.Ticks, DateOnly d => d.DayNumber, TimeSpan s => s.Ticks, TimeOnly u => u.Ticks, Enum en => Convert.ToDouble(en), IConvertible c => c.ToDouble(CultureInfo.InvariantCulture), _ => double.NaN };
+    private static void Zaehle(int id, double a, double b)
+    {
+        if (double.IsNaN(a) || double.IsNaN(b)) return;
+        if (a == b) Gleich[id]++; else { if (a < b) Kleiner[id]++; else Groesser[id]++; double d = Math.Abs(a - b); if (d < Naechste[id]) Naechste[id] = d; }
+    }
+    public static T L<T>(int id, T v) { (_links ??= new double[N])[id] = Zahl(v); return v; }
+    public static T R<T>(int id, T v) { Zaehle(id, (_links ??= new double[N])[id], Zahl(v)); return v; }
+    public static T F<T>(int id, T v, double fest) { Zaehle(id, Zahl(v), fest); return v; }
+    public static T Q<T>(int id, T v, double fest) { Zaehle(id, fest, Zahl(v)); return v; }
+    public static T P<T>(T v, double[] paare) { double a = Zahl(v); for (int i = 0; i < paare.Length; i += 2) Zaehle((int)paare[i], a, paare[i + 1]); return v; }
+}

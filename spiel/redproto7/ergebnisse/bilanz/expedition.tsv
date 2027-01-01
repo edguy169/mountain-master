@@ -1,0 +1,232 @@
+#spiele	137
+M	Bewegung/Fixseile.cs:Fixseile.Entferne	92
+S	Bewegung/Fixseile.cs:Fixseile.Entferne	Fixseile	92	-92.00	-1.000	0.000	-1.000 expedition 0 Schritt 122	
+M	Bewegung/Fixseile.cs:Fixseile.Lege	3653
+S	Bewegung/Fixseile.cs:Fixseile.Lege	Fixseile	3653	9103.00	0.000	5.000		5.000 expedition 0 Schritt 17
+M	Bewegung/SpielkernBewegung.cs:Spielkern.Geher	1196
+M	Entscheiden/Berggruppe.cs:Berggruppe.?	41307
+M	Entscheiden/Bergtour.cs:Bergtour.Angekommen	985
+M	Entscheiden/Bergtour.cs:Bergtour.Beginne	639
+M	Entscheiden/Bergtour.cs:Bergtour.Hilfe	47
+M	Entscheiden/Bergtour.cs:Bergtour.Mach	35590
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Entscheide	5445
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Fuehre	5485
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Spalte	166
+M	Entscheiden/BergtourEreignisse.cs:Bergtour.Hoehenmedizin	1262
+M	Entscheiden/BergtourGehen.cs:Bergtour.Gehe	31490
+M	Entscheiden/BergtourGehen.cs:Bergtour.Vor	35015
+S	Entscheiden/BergtourGehen.cs:Bergtour.Vor	Essen	215	-568.57	-20.000	0.000	-20.000 expedition 84 Schritt 20	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.GibtLastZurueck	33684
+M	Entscheiden/BergtourHelfen.cs:Bergtour.LastZuViel	81612
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	8
+S	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	Medizin	8	-8.00	-1.000	0.000	-1.000 expedition 15 Schritt 95	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Uebernimmt	18
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.PlaneNaechte	270
+M	Entscheiden/Schnellgang.cs:Schnellgang.Schaetze	109
+M	Koerper/Koerperregeln.cs:Koerperregeln.Atme	625
+M	Koerper/Sauerstoff.cs:Sauerstoff.Ablegen	370
+S	Koerper/Sauerstoff.cs:Sauerstoff.Ablegen	Flaschen	129	-22.50	-0.644	0.000	-0.644 expedition 57 Schritt 101	
+M	Koerper/Sauerstoff.cs:Sauerstoff.Atme	625
+S	Koerper/Sauerstoff.cs:Sauerstoff.Atme	Flaschen	625	-347.50	-1.000	0.000	-1.000 expedition 0 Schritt 47	
+M	Koerper/Sauerstoff.cs:Sauerstoff.Lade	658
+S	Koerper/Sauerstoff.cs:Sauerstoff.Lade	Flaschen	370	370.00	0.000	1.000		1.000 expedition 75 Schritt 137
+M	Lager/Lager.cs:Lagerbuch.Baue	232
+S	Lager/Lager.cs:Lagerbuch.Baue	Zelte	232	238.00	0.000	2.000		2.000 expedition 21 Schritt 43
+M	Lager/Lager.cs:Lagerbuch.Flicke	50
+M	Lager/Lager.cs:Lagerbuch.HoleNach	21664
+M	Lager/Lager.cs:Lagerbuch.RechneVorraete	4969
+M	Lager/Lager.cs:Lagerbuch.StelleZeltAuf	258
+S	Lager/Lager.cs:Lagerbuch.StelleZeltAuf	Zelte	258	465.00	0.000	11.000		11.000 expedition 108 Schritt 16
+M	Leiten/Expedition.cs:Expedition.?	137
+M	Leiten/ExpeditionBeben.cs:Expedition.Bebt	3022
+M	Leiten/ExpeditionLager.cs:Expedition.NimmTablette	12
+S	Leiten/ExpeditionLager.cs:Expedition.NimmTablette	Medizin	12	-12.00	-1.000	0.000	-1.000 expedition 0 Schritt 92	
+M	Leiten/ExpeditionLager.cs:Expedition.Visite	3010
+M	Leiten/ExpeditionMorgen.cs:Expedition.Abschluss	3187
+M	Leiten/ExpeditionMorgen.cs:Expedition.Beraten	3022
+M	Leiten/ExpeditionMorgen.cs:Expedition.NachUnglueck	115
+M	Leiten/ExpeditionMorgen.cs:Expedition.Waehle	7
+M	Leiten/ExpeditionMorgen.cs:Expedition.WillHeim	4
+S	Leiten/ExpeditionMorgen.cs:Expedition.WillHeim	Essen	2	-4.00	-2.000	0.000	-2.000 expedition 41 Schritt 17	
+M	Leiten/ExpeditionNot.cs:Expedition.Bekannt	1
+M	Leiten/ExpeditionNot.cs:Expedition.EineNacht	42
+S	Leiten/ExpeditionNot.cs:Expedition.EineNacht	Essen	27	-26.50	-1.000	0.000	-1.000 expedition 2 Schritt 67	
+M	Leiten/ExpeditionNot.cs:Expedition.FehltEiner	3826
+M	Leiten/ExpeditionNot.cs:Expedition.SchlepptSich	1
+M	Leiten/ExpeditionNot.cs:Expedition.SuchtNichtMehr	1
+M	Leiten/ExpeditionNot.cs:Expedition.Zelte	3022
+S	Leiten/ExpeditionNot.cs:Expedition.Zelte	Material_kg	22	-208.00	-24.000	0.000	-24.000 expedition 15 Schritt 119	
+M	Leiten/ExpeditionSuche.cs:Expedition.SucheVermisste	3022
+M	Leiten/ExpeditionTag.cs:Expedition.Abend	3022
+S	Leiten/ExpeditionTag.cs:Expedition.Abend	Essen	3015	-22842.39	-22.500	0.000	-22.500 expedition 84 Schritt 1	
+S	Leiten/ExpeditionTag.cs:Expedition.Abend	Flaschen	64	-77.00	-4.000	0.000	-4.000 expedition 0 Schritt 92	
+M	Leiten/ExpeditionTag.cs:Expedition.AufEigeneFaust	3022
+M	Leiten/ExpeditionTag.cs:Expedition.Bleibe	1115
+M	Leiten/ExpeditionTag.cs:Expedition.Bringe	2003
+M	Leiten/ExpeditionTag.cs:Expedition.Gang	2667
+S	Leiten/ExpeditionTag.cs:Expedition.Gang	Flaschen	104	-236.59	-7.605	0.000	-7.605 expedition 93 Schritt 54	
+M	Leiten/ExpeditionTag.cs:Expedition.Gipfelgang	104
+M	Leiten/ExpeditionTag.cs:Expedition.Hinunter	1048
+M	Leiten/ExpeditionTag.cs:Expedition.Mach	9126
+M	Leiten/ExpeditionTag.cs:Expedition.OhneMeldung	3022
+M	Leiten/ExpeditionTag.cs:Expedition.Proviant	1369
+M	Leiten/ExpeditionTag.cs:Expedition.Raeume	11
+M	Leiten/ExpeditionTag.cs:Expedition.StarbAufDerEtappe	2785
+M	Leiten/ExpeditionTag.cs:Expedition.Tot	115
+M	Leiten/ExpeditionWeg.cs:Expedition.Leere	26156
+M	Leiten/ExpeditionWeg.cs:Expedition.LegtFlaschenAb	28293
+M	Leiten/ExpeditionWeg.cs:Expedition.NimmtFlasche	1973
+S	Leiten/ExpeditionWeg.cs:Expedition.NimmtFlasche	Flaschen	2	-2.00	-1.000	0.000	-1.000 expedition 0 Schritt 129	
+M	Leiten/ExpeditionZelt.cs:Expedition.MitDemZelt	25
+M	Leiten/ExpeditionZelt.cs:Expedition.Trage	33
+M	Leiten/Expeditionskarte.cs:Expeditionskarte.?	144
+M	Leiten/Expeditionsteile.cs:Expeditionslager.GibAn	1
+M	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	2785
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Funk	346	346.00	0.000	1.000		1.000 expedition 0 Schritt 10
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Leute_Tour	639	1972.00	0.000	21.000		21.000 expedition 0 Schritt 52
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Leute_Tour_verschieden	639	1972.00	0.000	21.000		21.000 expedition 0 Schritt 52
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Last_kg	639	10776.00	0.000	66.000		66.000 expedition 34 Schritt 79
+M	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	2785
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Funk	346	-346.00	-1.000	0.000	-1.000 expedition 0 Schritt 17	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Leute_Tour	639	-2090.00	-24.000	0.000	-24.000 expedition 84 Schritt 25	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Leute_Tour_verschieden	639	-2090.00	-24.000	0.000	-24.000 expedition 84 Schritt 25	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Last_kg	639	-11106.00	-66.000	0.000	-66.000 expedition 27 Schritt 42	
+M	Notfall/BergtourEinsatz.cs:Bergtour.RaeumeEinsaetzeAuf	71187
+M	Notfall/BergtourNotfall.cs:Bergtour.AusDerTour	33
+M	Notfall/BergtourNotfall.cs:Bergtour.InSicherheit	12
+M	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	1516
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Leute_Tour	22	118.00	0.000	17.000		17.000 expedition 84 Schritt 19
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Leute_Tour_verschieden	22	118.00	0.000	17.000		17.000 expedition 84 Schritt 19
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Last_kg	18	330.00	0.000	42.000		42.000 expedition 10 Schritt 83
+M	Notfall/BergtourNotfall.cs:Bergtour.NotfallSchritt	35570
+M	Notfall/BergtourNotfall.cs:Bergtour.Versorge	45
+M	Notfall/Verschollene.cs:Verschollene.Dazu	89
+Z	0	3090
+Z	5	126
+Z	6	5916
+Z	29	5
+Z	31	279
+Z	32	279
+Z	33	320
+Z	34	5196
+Z	35	1885
+Z	36	10246
+Z	38	66
+Z	39	66
+Z	40	2
+Z	41	2
+Z	43	5916
+Z	52	2196
+Z	53	306
+Z	54	4
+Z	57	137
+Z	60	320
+Z	61	5196
+Z	62	1885
+Z	63	104
+Z	65	154
+Z	67	2
+Z	68	1975
+Z	69	40
+Z	70	40
+Z	71	2
+Z	72	2
+Z	79	658
+Z	80	740
+Z	81	625
+Z	88	22
+Z	89	684
+Z	90	684
+Z	91	320
+Z	92	5196
+Z	93	1885
+Z	95	66
+Z	96	66
+Z	97	2
+Z	98	2
+Z	116	9103
+Z	117	92
+Z	120	1196
+Z	121	327
+Z	122	327
+Z	123	54
+Z	124	54
+Z	125	36
+Z	126	36
+Z	129	282
+Z	130	282
+Z	138	18
+Z	139	92482
+Z	142	33560
+Z	143	16762
+Z	144	24
+Z	147	1278
+Z	148	639
+Z	149	639
+Z	150	474
+Z	151	474
+Z	153	16
+Z	154	1278
+Z	162	149
+Z	163	2
+Z	164	2
+Z	186	238
+Z	187	465
+Z	188	50
+Z	191	23
+Z	192	16306
+Z	193	144
+Z	194	4542
+Z	200	1
+Z	201	166
+Z	203	639
+Z	207	1
+Z	240	461
+Z	241	461
+Z	243	639
+Z	255	23
+Z	256	18
+Z	257	18
+Z	258	4
+Z	259	4
+Z	264	9383
+Z	269	3010
+Z	270	230
+Z	271	1
+Z	273	89
+Z	274	115
+Z	280	178
+Z	281	178
+Z	285	1278
+Z	287	166
+Z	301	1
+Z	311	23
+Z	314	218
+Z	316	518
+Z	321	27
+Z	330	94896
+Z	331	94896
+Z	332	94896
+Z	339	7
+Z	340	12
+Z	345	16
+Z	348	70
+Z	354	2540
+Z	355	254
+Z	356	4
+Z	357	39
+Z	358	1351
+Z	359	2569
+Z	360	2
+Z	361	11
+Z	362	40
+Z	367	16
+Z	368	7271
+Z	369	36
+Z	370	1
+Z	375	60
+Z	385	31772
+Z	390	156
+Z	391	1
+Z	392	214
+Z	393	625
