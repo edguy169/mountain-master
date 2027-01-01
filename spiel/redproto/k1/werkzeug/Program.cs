@@ -26,6 +26,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "merkmale": Merkmale(); break;
     case "koerper": KoerperLauf(); break;
     case "wuerfeln": Wuerfeln(); break;
+    case "freiallein": FreiAllein(); break;
 }
 
 // Zweimal dieselbe Kindheit bis zum Wochenplan. Einmal alles auf Fels, einmal alles auf Eis, dann weiter bis 14.
@@ -338,4 +339,29 @@ static void KoerperLauf()
         Console.WriteLine($"{land}: Städte {100.0 * z.Where(x => !x.Key.Contains("__")).Sum(x => x.Value) / N:0} %, " + string.Join(", ", z.OrderByDescending(x => x.Value).Take(4).Select(x => $"{x.Key} {100.0 * x.Value / N:0}")));
     }
     Console.WriteLine(string.Join(",", k.Anlage.Laender));
+}
+
+// Allein am Berg, einmal ohne und einmal mit dem Zug "Nie frei allein". Gezählt werden Kletterstellen (ab Wert 3) ohne Seil.
+static void FreiAllein()
+{
+    var daten = MountainMaster.Tests.Welt.JahrTests.Daten;
+    using var k = new MountainMaster.Kern.Spielkern(MountainMaster.Tests.Ort.Wurzel(), 1); k.Starte();
+    var r = new Bewegungsregeln(daten["bewegung"], daten["entscheiden_am_berg"]);
+    foreach (var f in MountainMaster.Tests.Entscheiden.Umkehrtouren.Alle)
+        foreach (bool zug in new[] { false, true })
+        {
+            var t = f.Tour; int nr = 1, stufe = Math.Max(6, f.Passend);
+            k.Betrete(t.Gegend); var welt = new WeltAmBerg(daten, k.Gelaende!, t.Jahr, 7000 + nr); var w = new Zufall($"frei|{t.Name}"); var u = Unterwegs.Baue(daten, welt); var g = welt.Gelaende;
+            var leute = MountainMaster.Tests.Entscheiden.Umkehrtouren.Leute(f, welt, stufe, w, 1);
+            var ich = leute[0]; var m = new Mitglied(ich.Geher, zug ? ich.Wesen | Wesen.NieFreiAllein : ich.Wesen & ~(Wesen.NieFreiAllein | Wesen.NieAllein)) { Karte = ich.Karte, Blick = ich.Blick, Ziel = ich.Ziel, Rationen = ich.Rationen, Spieler = true };
+            var tag = new DateOnly(t.Jahr, t.Monate.Von, 15); var ziel = g.Route(t.Auf)!;
+            while (!Wetter.GuterTag(welt.Wetter.Tag(welt.Zone, g.Z[ziel.Felder[^1]], tag))) tag = tag.AddDays(1);
+            Func<int, bool> steht = welt.Jahr.Steht;
+            var v = new Vorausschau(u, k.Koerperregeln, new Lagerregeln(daten["lager"]), new Entscheidungsregeln(daten["entscheiden_am_berg"]));
+            var tour = new Bergtour(v, MountainMaster.Tests.Entscheiden.Umkehrtouren.E.Value, MountainMaster.Tests.Entscheiden.Umkehrtouren.G.Value, MountainMaster.Tests.Entscheiden.Umkehrtouren.L.Value, new Tourverlauf { Gegend = t.Gegend, Beginn = tag, BeginnUhr = t.Start, Ausgangspunkt = ziel.Felder[0] }, w);
+            var gr = new Berggruppe { Auf = Weg.Auf(g, ziel, r, false, steht), Ab = Weg.Auf(g, g.Route(t.Ab)!, r, true, steht), Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(t.Start), Nachziehen = t.Wand }; gr.Leute.Add(m);
+            tour.Beginne(gr); int n = 0; while (tour.Schritt() && n++ < 4000) { }
+            var kl = tour.Verlauf.Stuecke.Where(s => s.Wert >= 3).ToArray();
+            Console.WriteLine($"{t.Name} | {(zug ? "Nie frei allein" : "ohne den Zug ")} | Kletterstellen {kl.Length}, davon ohne Seil {kl.Count(s => s.Seil == Seilart.OhneSeil)}, schwerste ohne Seil {kl.Where(s => s.Seil == Seilart.OhneSeil).Select(s => s.Wert).DefaultIfEmpty(0).Max()} | Felder {tour.Verlauf.Stuecke.Sum(s => s.Felder.Length)}");
+        }
 }
