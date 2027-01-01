@@ -115,6 +115,12 @@ public sealed class Weg
         return new Weg(g, Glieder(g, felder, 1, pendel), regeln, steht, null, linie, pendel);
     }
 
+    /// <summary>Die Stelle, die auf diesem Feld beginnt, sonst die nächste daneben. So viele Stellen, wie der Weg hat, heißt am Ende.</summary>
+    internal int StelleBei(Gelaende g, int feld)
+    {
+        double Weit(int f) { double x = g.X[f] - g.X[feld], y = g.Y[f] - g.Y[feld], z = g.Z[f] - g.Z[feld]; return x * x + y * y + z * z; }
+        int best = Stellen.Count; double b = Weit(Stellen[^1].FeldBis); for (int i = Stellen.Count - 1; i >= 0; i--) if (Weit(Stellen[i].FeldVon) is var w && w < b) (best, b) = (i, w); return best;
+    }
     /// <summary>Eine Route aus der Karte, hinauf oder hinunter. Hinunter kommt man über ein Pendel nicht zurück, dort wird gerade abgeseilt.</summary>
     public static Weg Auf(Gelaende g, Route route, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null, int[]? versetzt = null)
     {

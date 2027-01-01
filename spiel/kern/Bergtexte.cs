@@ -19,6 +19,8 @@ public sealed record Berglage(
     public string? Gegend { get; init; }
     /// <summary>Nur auf Abenteuern: welches Tier oder welche Leute, das Wort aus daten/abenteuer.json.</summary>
     public string? Wer { get; init; }
+    /// <summary>Was sie dabeihaben oder was gerade war: seil, zelt, schlitten, handschuhe, kocher, geschlafen, raeuber_gestern. Eine Fassung mit „mit“ passt nur, wenn alles davon stimmt (FIX-13, Fund 100 und 102).</summary>
+    public IReadOnlyCollection<string>? Mit { get; init; }
     /// <summary>So viele sind beisammen, der Spieler mitgezählt. Fehlt sie, passt keine Fassung, die genau zwei oder mindestens drei verlangt.</summary>
     public int? Zahl { get; init; }
 }
@@ -60,7 +62,7 @@ public sealed class Bergfassung
                 "gelaende" => Eins(werte, l.Gelaende), "wetter" => Mehrere(werte, l.Wetter), "zeit" => Eins(werte, l.Zeit), "eigenschaft" => Mehrere(werte, l.Eigenschaften),
                 "leute" => werte[0] switch { "zweit" => l.Zahl == 2, "viele" => l.Zahl >= 3, _ => l.Allein is bool a && werte[0] == (a ? "allein" : "gruppe") }, "richtung" => Eins(werte, l.Richtung), "boden" => l.SchneeLiegt == (werte[0] == "schnee"),
                 "schnee" => Eins(werte, l.Schnee), "teil" => Eins(werte, l.Teil), "zustand" => Mehrere(werte, l.Zustaende), "unterkunft" => Eins(werte, l.Unterkunft),
-                "ursache" => Eins(werte, l.Ursache), "stelle" => Eins(werte, l.Stelle), "hilfe" => Eins(werte, l.Hilfe), "gegend" => Eins(werte, l.Gegend), "wer" => Eins(werte, l.Wer),
+                "ursache" => Eins(werte, l.Ursache), "stelle" => Eins(werte, l.Stelle), "hilfe" => Eins(werte, l.Hilfe), "gegend" => Eins(werte, l.Gegend), "wer" => Eins(werte, l.Wer), "mit" => l.Mit is { } m && Array.TrueForAll(werte, w => m.Contains(w)),
                 _ => false,
             };
             if (!ja) return false;
@@ -87,7 +89,7 @@ public sealed class Bergtexte
     public const string Vorsilbe = "berg.";
     public static readonly IReadOnlySet<string> Bedingungen = new HashSet<string>(StringComparer.Ordinal)
     {
-        "person", "spricht", "gelaende", "boden", "wetter", "zeit", "eigenschaft", "leute", "richtung", "schnee", "hoehe_ab", "jahr_ab", "jahr_bis", "teil", "zustand", "unterkunft", "ursache", "stelle", "hilfe",
+        "person", "spricht", "gelaende", "boden", "wetter", "zeit", "eigenschaft", "leute", "richtung", "schnee", "hoehe_ab", "jahr_ab", "jahr_bis", "teil", "zustand", "unterkunft", "ursache", "stelle", "hilfe", "mit",
     };
 
     /// <summary>Dazu kommen diese in abenteuer.en.json (S8.1b).</summary>

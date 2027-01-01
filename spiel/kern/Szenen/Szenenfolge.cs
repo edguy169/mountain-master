@@ -34,7 +34,7 @@ public sealed partial class Szenenfolge
 
     public Szenenfolge(Spielkern kern, Bergtour tour, Szenenregeln regeln, Bergnamen namen, int spieler)
     {
-        (_k, _t, _r) = (kern, tour, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, tour.Verlauf.Teilnehmer.Select(t => t.Kletterer)); _b = new Beobachter(kern, tour, regeln, spieler);
+        (_k, _t, _r) = (kern, tour, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, tour.Verlauf.Teilnehmer.Select(t => t.Kletterer)) { Mit = Dabei }; _b = new Beobachter(kern, tour, regeln, spieler);
     }
 
     /// <summary>Wie der Spieler die Tour spielen will (P36). Umschalten geht jederzeit, auch mitten in der Tour.</summary>
@@ -97,6 +97,12 @@ public sealed partial class Szenenfolge
 
     private bool Vorbei(Berggruppe g) => g.Hilfsgang is not { Von: >= 0 } && !g.Dort && g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
     /// <summary>Wartet die Tour auf eine Antwort, am Berg oder im Notfall?</summary>
+    /// <summary>Was sie gerade dabeihaben und ob sie eben erst aufgestanden sind, damit kein Satz von einem Seil redet, das keiner hat (FIX-13, Fund 100).</summary>
+    private IReadOnlyCollection<string> Dabei(DateOnly tag, double uhr)
+    {
+        var l = new List<string>(4) { "kocher" }; if (_b.Gruppe is not { } g) return l; if (g.Lebende.Any(x => x.Geher.Ausstattung.Hat(Bewegung.Teil.Seil))) l.Add("seil"); if (g.Zelt) l.Add("zelt"); l.Add("handschuhe");
+        double jetzt = tag.DayNumber * 24 + uhr; if (_t.Verlauf.Rasten.Count > 0 && _t.Verlauf.Rasten[^1] is var r && r.Leute.Contains(Erzaehler.Spieler) && jetzt - (r.Bis.DayNumber * 24 + r.BisUhr) is >= -1 and <= 1.5 && (r.Bis.DayNumber - r.Von.DayNumber) * 24 + r.BisUhr - r.VonUhr >= 4) l.Add("geschlafen"); return l;
+    }
     private bool Gefragt => _t.Frage is not null || _t.Notfrage is not null || Teamfrage is not null;
     /// <summary>Ein anderes Team will etwas vom Spieler: zusammen gehen oder Hilfe (S4.6).</summary>
     private Teamfrage? Teamfrage => _k.Gemeinschaft is { Frage: { } f } && ReferenceEquals(_k.Bergtour, _t) && _b.Dabei(f.Gruppe) ? f : null;
@@ -217,7 +223,7 @@ public sealed partial class Szenenfolge
             }
         }
         // Am Ende zählt nur noch, wie es ausging
-        if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
+        if (ende) _wartet.RemoveAll(s => s.Kennung != "berg.rueckweg" && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0 && g.Unglueck is { } un && un.Wen.Contains(not.Opfer.Nummer)) { Erzaehler.Kommt(not.Opfer.Nummer); _wartet.Add(new Satz("berg.braucht_hilfe", Notfalltexte.Schluessel(un.Art), d, h, g.Feld, not.Opfer.Nummer)); } else if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
@@ -226,6 +232,10 @@ public sealed partial class Szenenfolge
         _wartet.RemoveAll(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Ort is { } dort && !AmOrt(dort, s.Feld, hier));
         if (_wartet.Count == 0 && not is null && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
         var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
+        // In einem Notfall liest man nichts von netten Begegnungen (FIX-13, Fund 31)
+        if (not is not null || team is { Art: Teamfragenart.Helfen } || _wartet.Any(x => _r.IstNotfall(x.Kennung))) _wartet.RemoveAll(x => !_r.IstNotfall(x.Kennung) && (Gruppe(x) == Ereignisgruppe.Andere || x.Kennung is "berg.heiterer_moment" or "berg.ruhiger_moment"));
+        // Was vom Licht erzählt, gilt nur, solange es noch so ist (Fund 80)
+        bool finster = Erzaehler.Zeitwort(tag, uhr) is "nacht" or "abend"; _wartet.RemoveAll(x => x.Kennung is "berg.wird_dunkel" or "berg.dunkel_weiter" && !finster && x.Zeit < jetztUm.AddHours(-2) || x.Kennung == "berg.wird_hell" && finster && x.Zeit < jetztUm.AddHours(-2));
         // Wo jemand stirbt, steht nichts anderes daneben
         if (da.Contains("berg.tot")) { var tote = _wartet.Where(s => s.Kennung == "berg.tot").Select(s => s.Wer).ToHashSet(); _wartet.RemoveAll(s => s.Kennung is "berg.heiterer_moment" or "berg.ruhiger_moment" or "berg.leicht_voran" or "berg.gelaende_neu" || s.Kennung is "berg.gescheitert" or "berg.gescheitert_wieder" or "berg.stelle_geschafft" && tote.Contains(s.Wer)); }
         var folge = _wartet.ToList();
@@ -234,7 +244,8 @@ public sealed partial class Szenenfolge
         {
             if (nimmt.Count >= platz) break; if (nimmt.Any(x => x.Kennung == s.Kennung && (x.Wer == s.Wer || !_r.IstNotfall(s.Kennung)))) continue; bool normal = !_r.IstSzene(s.Kennung); if (normal && (s.Zeit < jetztUm.AddHours(-1) || nimmt.Count > 0) && ++vomWeg > _r.SaetzeVomWeg) continue; nimmt.Add(s);
         }
-        if (nimmt.Count == 0 && gesagt.Count == 0) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.First(x => x == "szene.weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
+        // Nie nur ein Zitat: Dazu gehört ein Satz, worum es geht (Fund 82)
+        if (nimmt.All(s => s.Gesprochen)) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.First(x => x == "szene.weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
         gesagt.AddRange(nimmt.Where(s => s.Gesprochen)); nimmt.RemoveAll(s => s.Gesprochen);
         // Erst, was bis hierher war, der Reihe nach. Dann das Neueste, das Wichtigste zuerst, und was dazu noch auffällt
         var wann = nimmt.Where(s => _r.IstSzene(s.Kennung)).Select(s => (DateTime?)s.Zeit).Max(); bool Davor(Satz s) => wann is { } w ? s.Zeit < w.AddMinutes(-6) || s.Zeit <= w && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Seil : s.Zeit < jetztUm.AddMinutes(-15);

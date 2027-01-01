@@ -91,7 +91,7 @@ public sealed partial class Expedition
                 if (vor.SchneeCm > VerschneitAbCm) Melde("berg.lager_verschneit", 14, i, werte: new[] { Ort(i) }); double h = P.Lager.Regeln.FreilegenStunden(vor.SchneeCm, 1, hier.Length, l.Hoehe); if (!double.IsInfinity(h)) foreach (var x in hier) K.Arbeite(x.M.Koerper, Math.Min(4, h), Berg.Luft(l.Hoehe, Heute, 15), _w, Meldungen);
             }
             bool flach = false; if (hier.Length == 0 && Da.Any(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i) && Berg.Vorhersage(Heute, 3, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)).Contains(Phase.Sturm)) { flach = true; Melde("berg.zelte_flachgelegt", 8, i, werte: new[] { Ort(i) }); }
-            var sichert = sturm ? WerSichert(l, hier) : null; var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null); if (neu is not { } n || alt is not { } a) continue;
+            var sichert = sturm ? WerSichert(l, hier) : null; if (sturm && hier.Any(x => x.M.Spieler)) Sturmnacht = (sichert?.Nummer ?? 0, i, 0, 0); var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null); if (neu is not { } n || alt is not { } a) continue; if (sturm && hier.Any(x => x.M.Spieler)) Sturmnacht = (sichert?.Nummer ?? 0, i, Math.Max(0, n.Angeschlagen - a.Angeschlagen), Math.Max(0, n.Kaputt - a.Kaputt));
             if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
             else if (sichert is not null && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { sichert.Nummer });
             if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); OhneLagerHinunter(i, hier); Raeume(i); }
@@ -108,12 +108,14 @@ public sealed partial class Expedition
         if (wer is not null) { K.Arbeite(wer.M.Koerper, Math.Min(3, .5 * ((hier.Length + 1) / 2)), Berg.Luft(l.Hoehe, Heute, 22), _w, Meldungen); if (!wer.M.Lebt) { Tot(wer, Todesgrund.Krankheit, 22, hier); return null; } } return wer;
     }
     private static bool KannHinaus(Expeditionsteilnehmer x) => x.M.Lebt && x.M.Koerper.Energie >= 20 && x.M.Koerper.EntscheidetMit && Koerperregeln.Schlimmste(x.M.Koerper) < Stufe.Mittel;
+    /// <summary>Wie die letzte Sturmnacht im Lager des Spielers ausging: wer draußen war (0 keiner), in welchem Lager, wie viele Zelte angeschlagen und wie viele zerstört sind. null ohne Sturm.</summary>
+    public (int Wer, int Lager, int Angeschlagen, int Kaputt)? Sturmnacht { get; private set; }
     private bool? _sturmAntwort; private int _sturmGefragt = -1;
     /// <summary>
     /// Heute ist Sturm, und der Spieler sitzt in diesem Lager im Zelt: Geht er hinaus und sichert, oder wartet er drinnen ab? null, wenn es nichts zu fragen gibt. Antwortet er nicht, hält es seine Figur wie alle anderen.
     /// </summary>
     public int? Sturmfrage => Stand == Expeditionsstand.Laeuft && _sturmAntwort is null && Berg.Wetter(Heute) == Phase.Sturm && Da.FirstOrDefault(x => x.M.Spieler) is { Wo: > 0 } ich && Lager[ich.Wo].Steht && KannHinaus(ich) ? ich.Wo : null;
-    /// <summary>Er geht hinaus und sichert die Zelte, oder er bleibt drinnen. Gilt für heute.</summary>
+    /// <summary>Er geht hinaus und sichert die Zelte, oder er bleibt drinnen. Gilt, bis der Sturm vorbei ist, gefragt wird also nur einmal (FIX-13, Fund 94).</summary>
     public void AntworteSturm(bool hinaus) { if (Sturmfrage is not null) _sturmAntwort = hinaus; }
     /// <summary>
     /// Mitten in der Nacht geben Zelte nach. Wer rechtzeitig aufwacht, 50 %, mit leichtem Schlaf 60 %, mit tiefem 39 % (P15), zieht sich an und kommt bei den anderen unter. Wer weiterschläft, liegt bis zum Morgen in den Resten.

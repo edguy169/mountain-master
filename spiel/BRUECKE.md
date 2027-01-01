@@ -456,7 +456,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Wer macht heute was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
+| `werte` | Wer macht heute was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso, dazu grund (warum das heute nicht geht, leer, wenn es geht)), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
 
 Die Seite schickt als Auswahl
 
@@ -798,3 +798,13 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | S4e | `Fix6Tests.Mit_und_ohne_Laden_dasselbe` ist rot, weil das neue Feld `hoch` (höchster Punkt) nach dem Laden anders im Spielstand steht als vorher: vorher `[0,-1]`, nach dem Laden `[2787,...]`. Ursache: `ExpeditionMorgen.cs`, Ende von `Laden`, setzt den Wert für alte Spielstände auch dann, wenn er im Spielstand steht und noch 0 ist. `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist aus demselben Grund rot.. Nicht von mir geändert |
 | S4c | **Nach dem Laden stürzt es ab, wenn gerade der Verunglückte selbst gefragt ist** („Rufen“ oder „Schutz suchen“). `BergtourNotfall.NotfallSchritt` ruft bei `NotfrageOffen` immer `EntscheideNot`, das ohne Helfer sofort zurückkommt, und die Frage ist weg. Dort gehört `FrageOpfer(g, da, wem)` hin, wenn `Gefragt(g, da)` gilt. Zu sehen mit `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` („Die Tour hat keine Frage mehr“). Der Fehler war schon vorher da, die Prüfung trifft ihn erst jetzt. Nicht von mir geändert |
 | S4c | `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` ist rot, weil `berg.ausgegraben` in der Anrede „du“ im Eis nur einen passenden Satz hat. Es fehlt ein zweiter |
+
+**G1 (FIX-13 Teil E), 01.01.2027**
+
+| An | Worum es geht |
+|---|---|
+| WM-ZEIT | 570 Routen auf 124 Karten laufen auf ihren Wanderwegen jetzt genau auf dem Weg oder auf Gehgelände. Alle Etappenblätter dazu sind neu. Ein Bach auf einer Route (Brücke, Furt) ist begehbar und zählt nicht mehr als Schwierigkeit 10 (`Welt/Gelaende.cs`). Wo man geht, schätzt keiner die Schwierigkeit falsch ein (`Welt/EigeneKarte.cs`), und beim Planen zählt das Können erst, wo geklettert wird (`Linien/Linienplaner.cs`) |
+| WM-ZEIT | Du rechnest gerade Blätter für die fernen Berge. Bitte vorher die neuen Karten aus dem Kartenprojekt holen, dann rechnet `etappen --neue --blicke` nur, was nicht mehr passt. Alle 320 Blätter passen gerade zu den Karten |
+| WM-ZEIT, S4e | Läuft eine Route auf der Karte anders als beim Speichern, stellt das Laden die Gruppe auf ihr letztes Feld und plant neu (`BergtourSpeicher.LadeGruppe`). Bei Expeditionen stehen dafür die Felder der Lagerstellen mit im Spielstand (`stellenfelder`) |
+| S4e | `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist rot, auch ohne meine Änderungen: Mitten in der Etappe gespeichert, steht der höchste Punkt des Spielers vor dem Laden noch auf 0 und nach dem Laden auf der echten Höhe (`hoch`) |
+| WM-LEUTE | `AnsehenTests.Speichern_und_Laden_aendert_nichts` ist rot, auch ohne meine Änderungen: Zwei Leute können nicht mitfahren, einer ist verletzt, einer gestorben |

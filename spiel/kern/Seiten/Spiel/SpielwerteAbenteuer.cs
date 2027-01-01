@@ -49,7 +49,8 @@ public sealed class Abenteuerbericht
     public List<string> Neu { get; set; } = new();
     public double? Ansehen { get; set; } public double? Ruhm { get; set; }
 }
-public sealed record Leidender(int Wer, List<string> Was);
+/// <param name="Tag">Wann und bei welchem Kilometer jemand starb, sonst leer.</param>
+public sealed record Leidender(int Wer, List<string> Was, DateOnly? Tag = null, double Uhr = 0, double Km = 0);
 
 // Abenteuer ohne Klettern (S8.2): wählen, packen, unterwegs, Bericht. Gerechnet wird alles in kern/Abenteuer
 public sealed partial class Spielwerte
@@ -295,7 +296,7 @@ public sealed partial class Spielwerte
         double platz = aus.MeterJePunkt * 150 / 1000 * Fmt.Km(1), mal = Math.Pow(10, Math.Floor(Math.Log10(platz))); double rund = platz / mal >= 5 ? 5 * mal : platz / mal >= 2 ? 2 * mal : mal;
         var r = new JsonObject
         {
-            ["bild"] = schluessel, ["breite"] = breite, ["hoehe"] = hoehe, ["linie"] = Weg(0, k.LaengeKm), ["gegangen"] = hier is null || weitester <= 0 ? new JsonArray() : Weg(0, weitester), ["orte"] = Liste(orte), ["hier"] = hier is { } hk && Drin(Im(hk)) ? P(Im(hk)) : new JsonArray(), ["tagesziel"] = tagesziel is { } tz && hier is { } hh && Math.Abs(tz - hh) > .01 && Drin(Im(tz), 8) ? P(Im(tz)) : new JsonArray(),
+            ["bild"] = schluessel, ["breite"] = breite, ["hoehe"] = hoehe, ["linie"] = Weg(0, k.LaengeKm), ["gegangen"] = weitester <= 0 ? new JsonArray() : Weg(0, Math.Min(weitester, k.LaengeKm)), ["orte"] = Liste(orte), ["hier"] = hier is { } hk && Drin(Im(hk)) ? P(Im(hk)) : new JsonArray(), ["tagesziel"] = tagesziel is { } tz && hier is { } hh && Math.Abs(tz - hh) > .01 && Drin(Im(tz), 8) ? P(Im(tz)) : new JsonArray(),
             ["massstab"] = new JsonObject { ["breite"] = Math.Round(rund / Fmt.Km(1) * 1000 / aus.MeterJePunkt, 1), ["text"] = Fmt.Strecke(rund / Fmt.Km(1)) }, ["nah"] = nah, ["kann_nah"] = kannNah,
         };
         return r;
@@ -311,7 +312,7 @@ public sealed partial class Spielwerte
         {
             Km = As.Weitester, Ganz = t.Karte.LaengeKm, Tage = t.AmZiel.TryGetValue(_t.Ich, out var an) ? an.DayNumber - t.Beginn.DayNumber + 1 : tage, Gerettet = t.Gruppen.Where(x => x.Stand == Abenteuerstand.Gerettet).SelectMany(x => x.Leute).Where(l => l.Lebt).Select(l => l.Nummer).ToList(),
             Ausgang = tot ? "szene.ausgang_tot" : g.Stand switch { Abenteuerstand.AmZiel => alle.Any(n => _kern.Koerper(n).Tot) ? "seite.bericht_am_ziel_ohne" : "seite.bericht_am_ziel", Abenteuerstand.Gerettet => "seite.bericht_geholt", _ => alle.Any(n => _kern.Koerper(n).Tot) ? "seite.bericht_aufgegeben_ohne" : "seite.bericht_aufgegeben" },
-            Tot = alle.Where(n => _kern.Koerper(n).Tot).Select(n => new Leidender(n, new() { Koerpertexte.Schluessel(_kern.Koerper(n).Ursache) })).ToList(),
+            Tot = alle.Where(n => _kern.Koerper(n).Tot).Select(n => new Leidender(n, new() { Koerpertexte.Schluessel(_kern.Koerper(n).Ursache) }, t.Tode.TryGetValue(n, out var td) ? td.Tag : null, td.Uhr, td.Km)).ToList(),
             Verletzt = alle.Where(n => !_kern.Koerper(n).Tot).Select(n => new Leidender(n, _kern.Koerper(n).Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => Koerpertexte.Schluessel(l.Art)).Distinct().ToList())).Where(x => x.Was.Count > 0).ToList(),
         };
         if (_kern.BeendeAbenteuer().FirstOrDefault(w => w.Kletterer == _t.Ich) is { } w)
@@ -326,7 +327,7 @@ public sealed partial class Spielwerte
     {
         var b = As.Bericht!; var k = Karte; string Wer(int n) => n == _t.Ich ? T("szene.du") : _kern.Kartei.Finde(n)?.Vorname ?? "?"; string Leid(Leidender l) => T("szene.wer_was", ("wer", Wer(l.Wer)), ("was", string.Join(", ", l.Was.Select(x => T(x)))));
         var z = new List<JsonNode?> { Paar(T("szene.bericht_ausgang"), T(b.Ausgang), b.Ausgang == "szene.ausgang_tot" ? "achtung" : b.Ausgang.StartsWith("seite.bericht_am_ziel", StringComparison.Ordinal) ? "ok" : ""), Paar(T("seite.bericht_strecke"), T("seite.bericht_strecke_von", ("km", Fmt.Zahl(Fmt.Km(b.Km))), ("ganz", Fmt.Strecke(b.Ganz)))), Paar(T("szene.bericht_dauer"), Tage(b.Tage)) };
-        if (b.Gerettet.Count > 0) z.Add(Paar(T("seite.bericht_gerettet"), string.Join(", ", b.Gerettet.Select(Wer)))); z.Add(Paar(T("szene.bericht_verletzt"), b.Verletzt.Count == 0 ? T("szene.niemand") : string.Join("; ", b.Verletzt.Select(Leid)))); foreach (var x in b.Tot) z.Add(Paar(T("szene.bericht_tot"), Leid(x), "achtung")); foreach (string n in b.Neu) z.Add(Paar(T("wert.neues"), T(n), "ok"));
+        if (b.Gerettet.Count > 0) z.Add(Paar(T("seite.bericht_gerettet"), string.Join(", ", b.Gerettet.Select(Wer)))); z.Add(Paar(T("szene.bericht_verletzt"), b.Verletzt.Count == 0 ? T("szene.niemand") : string.Join("; ", b.Verletzt.Select(Leid)))); foreach (var x in b.Tot) z.Add(Paar(T("szene.bericht_tot"), x.Tag is { } am ? T("szene.wer_was", ("wer", Wer(x.Wer)), ("was", T("seite.bericht_tod_abenteuer", ("was", string.Join(", ", x.Was.Select(w => T(w)))), ("tag", Fmt.TagMonat(am)), ("uhr", Fmt.Uhr((int)Math.Round(x.Uhr) % 24)), ("strecke", Fmt.Strecke(x.Km))))) : Leid(x), "achtung")); foreach (string n in b.Neu) z.Add(Paar(T("wert.neues"), T(n), "ok"));
         if (b.Ansehen is { } a) z.Add(Paar(T("wert.ansehen"), Fmt.Zahl(a))); if (b.Ruhm is { } r) z.Add(Paar(T("wert.ruhm"), Fmt.Zahl(r)));
         return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, b.Km, null, false), ["zeilen"] = Liste(z) };
     }

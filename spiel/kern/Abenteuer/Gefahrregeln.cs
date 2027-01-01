@@ -6,7 +6,8 @@ namespace MountainMaster.Kern.Abenteuer;
 /// <param name="Je100Km">Wie oft es im Weg ist, je Stufe der Karte.</param>
 /// <param name="Erwischt">Chance je Person, die hindurchgeht.</param>
 /// <param name="Nass">Wird jeder nass, der hindurchgeht, oder nur, wen es erwischt?</param>
-public sealed record Wasserregel(double[] Je100Km, double UmwegStunden, double[] Erwischt, bool Nass, double[] Folge);
+/// <param name="RegenTage">Führt nur Wasser, wenn es in so vielen Tagen bis heute geregnet hat (Sturzflut in der Wüste), 0 heißt immer.</param>
+public sealed record Wasserregel(double[] Je100Km, double UmwegStunden, double[] Erwischt, bool Nass, double[] Folge, int RegenTage = 0);
 /// <summary>Etwas trifft jemanden, oder er rutscht. Ohne Folge gelten die vom Berg.</summary>
 public sealed record Trefferregel(double[] Je10Km, double[]? Folge, double? BisGrad);
 public sealed record Begegnungsregel(double[] Je100Km, double Ernst, double[] Folge, double Nehmen, double Verletzt);
@@ -24,7 +25,7 @@ public sealed class Gefahrregeln
     {
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble(); static double[] L(JsonElement e) => e.EnumerateArray().Select(x => x.GetDouble()).ToArray(); static bool Obj(JsonProperty p) => p.Value.ValueKind == JsonValueKind.Object;
         Vermieden = Z(d, "vermieden"); GuteStelle = Z(d, "gute_stelle"); var w = d.GetProperty("wasser"); RegenMal = Z(w, "regen_mal"); HindurchStunden = Z(w, "hindurch_stunden");
-        foreach (var p in w.EnumerateObject().Where(Obj)) _wasser[p.Name] = new(L(p.Value.GetProperty("je_100_km")), Z(p.Value, "umweg_stunden"), L(p.Value.GetProperty("erwischt")), p.Value.GetProperty("nass").GetBoolean(), L(p.Value.GetProperty("folge")));
+        foreach (var p in w.EnumerateObject().Where(Obj)) _wasser[p.Name] = new(L(p.Value.GetProperty("je_100_km")), Z(p.Value, "umweg_stunden"), L(p.Value.GetProperty("erwischt")), p.Value.GetProperty("nass").GetBoolean(), L(p.Value.GetProperty("folge")), p.Value.TryGetProperty("regen_tage", out var rt) ? rt.GetInt32() : 0);
         var t = d.GetProperty("treffer"); BeinaheMal = Z(t, "beinahe_mal"); foreach (var p in t.EnumerateObject().Where(Obj)) _treffer[p.Name] = new(L(p.Value.GetProperty("je_10_km")), p.Value.TryGetProperty("folge", out var f) ? L(f) : null, p.Value.TryGetProperty("bis_grad", out var g) ? g.GetDouble() : null);
         var la = t.GetProperty("lawinen"); NeuschneeMal = Z(la, "neuschnee_mal"); NeuschneeTage = (int)Z(la, "neuschnee_tage"); NeuschneeCm = Z(la, "neuschnee_cm"); LawineJeden = Z(la, "jeden");
         _drift = d.GetProperty("drift").GetProperty("km_je_nacht").EnumerateArray().Select(L).ToArray(); var b = d.GetProperty("begegnung"); var ti = b.GetProperty("tiere"); Tiere = new(L(ti.GetProperty("je_100_km")), Z(ti, "ernst"), L(ti.GetProperty("folge")), 0, 1); var me = b.GetProperty("menschen"); Menschen = new(L(me.GetProperty("je_100_km")), Z(me, "ernst"), L(me.GetProperty("folge")), Z(me, "nehmen"), Z(me, "verletzt"));

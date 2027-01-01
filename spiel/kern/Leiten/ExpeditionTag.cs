@@ -64,7 +64,9 @@ public sealed partial class Expedition
             case Tagwerk.Suchen: Gang(t, a.Von, bis, .2, true); break;
             case Tagwerk.Hinunter: Hinunter(t, bis); break;
             case Tagwerk.Gipfelgang: Gipfelgang(t); break;
-            case Tagwerk.SeilePruefen: var (schlecht, fort) = Berg.Seile(bis, Heute); if (Gang(t, a.Von, bis, .3, true).Count > 0) { Lager[bis].SeileSeit = 0; Berg.Vorbereitet(bis, Heute); if (schlecht) Melde("berg.altes_fixseil", 11, bis, new[] { t[0].Nummer }); if (fort) Melde("berg.fixseile_weg", 11, bis); Melde("berg.fixseil_ausgebessert", 13, bis, dazu: Nr(t)); } break;
+            case Tagwerk.SeilePruefen:
+                // Ausgebessert wird, was sie finden. Versteckte Schäden übersieht auch, wer gezielt prüft, je nach Risikoeinschätzung (P99, FIX-13, Funde 69 und 125)
+                if (Gang(t, a.Von, bis, .3, true) is { Count: > 0 } prueft) { Lager[bis].SeileSeit = 0; Lager[bis].SeileFraglich = false; var (schaeden, fort) = Berg.PruefeSeile(prueft.Select(x => x.M).ToArray(), bis, Heute); if (schaeden > 0) Melde("berg.altes_fixseil", 11, bis, new[] { t[0].Nummer }); if (fort) Melde("berg.fixseile_weg", 11, bis); if (schaeden > 0 || fort) Melde("berg.fixseil_ausgebessert", 13, bis, dazu: Nr(t)); } break;
             case Tagwerk.Abbauen: Baue(t, a.Nach); break;
         } } finally { if (a.Nach != a.Von) FehltEiner(los); }
     }
@@ -233,11 +235,26 @@ public sealed partial class Expedition
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe, b.Lawinenstufe) is not { } woran) return false; x.Unfallort = etappe; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe, b.Lawinenstufe) is not { } woran) return false; x.Unfallort = etappe; if (woran == Unfallursache.Lawine) MerkeLawine(x, b, etappe, uhr, dabei); bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true, dringend: true); SchwererTag(Tourlage.VerletztOderTot, dabei);
         return true;
+    }
+    private readonly Dictionary<int, (double Uhr, Lawinenstufe Stufe, int Vorn, List<int> Erfasst, HashSet<int> Dabei)> _lawinen = new();
+    /// <summary>
+    /// Eine Lawine auf einer Etappe, die der Spieler nicht mitgeht. Auch von ihr erzählt der Bericht, wen sie erfasste und wer vorn ging (FIX-13, Nachtrag).
+    /// ANNAHME: Vorn geht im Trupp, wer im Eis am besten ist. So gehen auch die Seilschaften, die Feld für Feld gerechnet werden.
+    /// </summary>
+    private void MerkeLawine(Expeditionsteilnehmer x, Etappenblick b, int etappe, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
+    {
+        if (etappe >= 1 && etappe <= Letztes) Lager[etappe].SeileFraglich = true; var alle = dabei.Append(x).Distinct().ToArray();
+        if (!_lawinen.TryGetValue(etappe, out var l)) _lawinen[etappe] = l = (uhr, b.Lawinenstufe, alle.OrderByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Eis)).ThenBy(o => o.Nummer).First().Nummer, new(), new()); if (!l.Erfasst.Contains(x.Nummer)) l.Erfasst.Add(x.Nummer); l.Dabei.UnionWith(alle.Select(o => o.Nummer));
+    }
+    /// <summary>Die Lawinen dieses Tags, und danach sind sie vergessen.</summary>
+    internal IReadOnlyList<Tourlawine> HoleLawinen(DateOnly tag)
+    {
+        var r = _lawinen.OrderBy(l => l.Key).Select(l => new Tourlawine(tag, l.Value.Uhr % 24, new Lawinenhergang(l.Value.Stufe, 0, Lager[Math.Min(l.Key, Letztes)].Feld, l.Value.Vorn, -1, l.Value.Erfasst.ToArray(), l.Value.Dabei.Except(l.Value.Erfasst).Order().ToArray(), Abstand.MitAbstand, false), Array.Empty<int>())).ToArray(); _lawinen.Clear(); return r;
     }
     /// <summary>Hat es keiner gesehen, der davon erzählen kann, weiß es niemand, bis sie ihn suchen.</summary>
     private void Stirbt(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei) { if (x.TotBekannt || _stumm.Contains(x.Nummer)) return; if (!Zeuge(x, dabei)) _stumm.Add(x.Nummer); else Tot(x, grund, uhr, dabei); }
@@ -258,7 +275,7 @@ public sealed partial class Expedition
     private void Tot(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
     {
         MerkeBahn(x);
-        x.TotBekannt = true; x.Tod ??= new(x.Nummer, Vorfallart.Tot, -1, Heute, uhr, x.M.Koerper.Ursache);
+        x.TotBekannt = true; x.Tod ??= new(x.Nummer, Vorfallart.Tot, x.Wo >= 0 && x.Wo < Lager.Count ? Lager[x.Wo].Feld : -1, Heute, uhr, x.M.Koerper.Ursache);
         Melde("berg.tot", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(x.M.Koerper.Ursache) }); _tote.Add((x.Nummer, grund)); if (grund == Todesgrund.Krankheit) RatWarRichtig(x);
         foreach (var o in Da) if (o != x) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, dabei.Contains(o) ? Erlebnis.TodDaneben : Erlebnis.TodGehoert, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true, dringend: dabei.Contains(o)); SchwererTag(Tourlage.VerletztOderTot, Da);
     }

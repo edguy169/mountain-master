@@ -145,13 +145,15 @@ public sealed class Expeditionslager
     }
     /// <summary>Tage, seit jemand die Seile auf dem Weg hierher geprüft hat.</summary>
     public int SeileSeit { get; internal set; }
+    /// <summary>Seit der letzten Prüfung hat es dort gestürmt, viel geschneit oder eine Lawine gegeben, oder jemand hat im Vorbeigehen einen Schaden gesehen. Dann wird geprüft, ohne die Woche abzuwarten (FIX-13, Fund 59).</summary>
+    public bool SeileFraglich { get; internal set; }
     /// <summary>Einheiten Medizin (P326).</summary>
     public int Medizin { get; internal set; }
     /// <summary>Was unten zuletzt über dieses Lager bekannt war: an welchem Tag, wie viele Rationen, wie viele Leute, ob es stand.</summary>
     public (int Tag, double Rationen, int Leute, bool Stand) Gemeldet { get; internal set; }
 
-    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, Depot.MaterialKg, Depot.Rationen, Depot.Flaschen, WegVorher), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
-    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], Depot = (w[4], w.Length > 5 ? w[5] : 0, w.Length > 6 ? w[6] : 0), WegVorher = w.Length > 7 ? w[7] : 0, SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
+    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, Depot.MaterialKg, Depot.Rationen, Depot.Flaschen, WegVorher, SeileFraglich ? 1 : 0), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
+    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], Depot = (w[4], w.Length > 5 ? w[5] : 0, w.Length > 6 ? w[6] : 0), WegVorher = w.Length > 7 ? w[7] : 0, SeileFraglich = w.Length > 8 && w[8] > 0, SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
 }
 
 /// <summary>Wie eine Etappe an einem Tag aussieht, so wie es die Leute erwarten.</summary>
@@ -206,9 +208,19 @@ public sealed record Wegblick(double[] Droht, double Tot, double Summe, double A
 }
 
 /// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
+/// <summary>Was vom Wetter aufhält.</summary>
+public enum Wetterhindernis : byte { Nichts, Wind, Niederschlag, Sicht }
 public interface IExpeditionsberg
 {
     Phase Wetter(DateOnly tag);
+    /// <summary>Was an diesem Tag dort oben gegen das Gehen spricht. Wolken allein halten keinen auf (FIX-13).</summary>
+    Wetterhindernis Hindert(int lager, DateOnly tag) => Wetter(tag) == Phase.Gut ? Wetterhindernis.Nichts : Wetterhindernis.Wind;
+    /// <summary>So viel schneit es an diesem Tag auf diesem Feld.</summary>
+    double NeuschneeCm(int feld, DateOnly tag) => 0;
+    /// <summary>Diese Leute prüfen die Seile bis zu diesem Lager und bessern aus, was sie finden. Gibt, wie viele Schäden sie fanden und ob Stücke fehlten oder begraben waren.</summary>
+    (int Schaeden, bool Fort) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag) => (0, false);
+    /// <summary>Sieht einer von ihnen im Vorbeigehen, dass an den Seilen etwas nicht stimmt?</summary>
+    bool SiehtSchaden(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag) => false;
     /// <summary>Diesen Weg ist er jetzt gegangen, von einem Lager zum nächsten. Seine Karte kennt danach die Stellen, die Felder daneben und was man von oben sieht (FIX-13, Fund 35).</summary>
     void Gegangen(Mitglied wer, int von, int bis, DateOnly tag) { }
     /// <summary>Fällt ihm auf dieser Etappe etwas hinunter? Gibt das Teil (FIX-13, Fund 47).</summary>

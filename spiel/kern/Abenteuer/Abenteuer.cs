@@ -30,6 +30,9 @@ public sealed partial class Abenteuer
     public int Losgegangen { get; private set; }
     /// <summary>Wer am Ziel ist und seit wann.</summary>
     public SortedDictionary<int, DateOnly> AmZiel { get; } = new();
+    /// <summary>Wer wann und bei welchem Kilometer starb, für den Bericht (FIX-13, Fund 46).</summary>
+    public SortedDictionary<int, (DateOnly Tag, double Uhr, double Km)> Tode { get; } = new();
+    internal const string Raeuber = "raeuber";
     /// <summary>War vor ihnen noch niemand da (P339)?</summary>
     public bool Neuland { get; private set; }
     public Rettungsdienst Dienst { get; }
@@ -41,6 +44,8 @@ public sealed partial class Abenteuer
     public Wasserwahl Wasserwahl { get; set; }
     /// <summary>Ziehen sie auf Schnee und Eis einen Schlitten, oder tragen sie alles?</summary>
     public bool Schlitten { get; set; } = true;
+    /// <summary>Gehört auf diesem Weg ein Seil ins Gepäck?</summary>
+    public bool MitSeil => _seil;
     private int _dran;
 
     public Abenteuer(Abenteuerkarte karte, Abenteuerumfeld umfeld, Abenteuerwetter wetter, Rettungsdienst dienst, DateOnly beginn, bool neuland, Zufall wurf, Beziehungen? beziehungen = null)

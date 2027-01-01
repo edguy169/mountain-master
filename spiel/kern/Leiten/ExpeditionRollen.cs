@@ -16,7 +16,7 @@ public sealed partial class Expedition
     /// <summary>Beim Beginn, sobald feststeht, wer da ist. Sonst stünden sie erst im Spielstand, wenn jemand sie angesehen hat.</summary>
     internal Expedition MitRollen() { _vergeben = false; _ = Rollen; return this; }
     public int? Rolle(Teamrolle r) => Rollen.TryGetValue(r, out int n) ? n : null;
-    private bool GibtEsRolle(Teamrolle r) => Leute.Count >= Leiten.Rollen.AbLeuten && (r != Teamrolle.Verbindung || Leute.Any(x => x.Hochtraeger));
+    private bool GibtEsRolle(Teamrolle r) => Da.Count() >= Leiten.Rollen.AbLeuten && (r != Teamrolle.Verbindung || Leute.Any(x => x.Hochtraeger));
     private void Besetze(Teamrolle r) { _rollen.Remove(r); if (GibtEsRolle(r) && Leiten.Rollen.Bester(r, Da.Where(x => !x.Hochtraeger && x.Nummer != Leiter && !x.BleibtUnten || r == Teamrolle.Arzt && !x.Hochtraeger && x.Nummer != Leiter).Select(x => new Rollenanwaerter(x.Nummer, x.M.Wer, Chef.M.Vertraut?.Invoke(x.Nummer) ?? 50, x.ArztVonBeruf, x.M.Koerper)), _eisroute ??= SchwersteIstEis()) is { } n) _rollen[r] = n; }
     private bool? _eisroute;
     /// <summary>„Fels oder Eis“ heißt: was an der schwersten Etappe zählt.</summary>
