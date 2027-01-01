@@ -10,7 +10,7 @@ Vieles kommt beim Spieler an: Lager im Schnee und Sturm, die 3D-Ansicht mit alle
 
 Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellungen haben keinen (K626). Mein Vorschlag: so lassen, bis die Namen übersetzt sind.
 
-**Stand:** 80 von 527 Zeilen geprüft, 447 offen. Davon sind 15 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 5 mittel (B), 7 klein (C).
+**Stand:** 268 von 527 Zeilen geprüft, 259 offen. Davon sind 11 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 11 mittel (B), 14 klein (C).
 
 ## Funde
 
@@ -21,6 +21,12 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F4 | B | K672 | Der Anführer einer Gruppe ab vier wird berechnet und dann nicht übernommen. | Eine gewöhnliche Tour hat keinen Anführer, auch wenn einer weit vorne liegt. | Gruppenergebnis.Anfuehrer aus Lagerplaner.Anfuehrer wird nie gelesen. Einen Führer gibt es nur beim Anschluss an andere (BergtourAndere.cs 60). | Beim Start der Tour in die Gruppe übernehmen. |
 | F5 | B | K674, K675 | Die Regeln, in welcher Reihenfolge ein Plan geändert wird, ruft niemand auf. Ebenso Ruhetage, Rückschlag, Erkunden vorab. | Klappt ein Plan nicht, schlägt niemand vor, früher zu starten, mehr Reserve oder mehr Leute mitzunehmen oder die Route zu wechseln. | Umplanen.Aenderungen, Ruhetage, Rueckschlag, FaehrtHin, ErstErkunden ohne Aufrufer. Nur WasJetzt wird benutzt. | Nach einer gescheiterten Tour die Vorschläge in dieser Reihenfolge anbieten. |
 | F9 | B | K539 (S4e) | Vorräte in den Lagern der Expedition verderben nie, verwehen nie und gehen im Eisbruch nicht verloren. | Essen und Flaschen liegen beliebig lange unversehrt. | Lagerbuch.LegeAb, Iss, BaueAb werden nie erreicht. Die Lager führen eigene Zahlen, nur Zerstörung oder Essen nimmt etwas weg. | Die Lager der Expedition an das Lagerbuch anschließen. |
+| F13 | B | K680, K706, K717 (S4e) | Wer nicht leitet, kann auf der Expedition im Morgenblatt seinen eigenen Auftrag frei ändern, auch auf 'Go for the summit'. Es fragt niemanden und zählt nicht als Ablehnen | Als einfaches Mitglied ignoriert man den Leiter ohne Folgen und macht sich selbst zum Gipfelteam, statt sich zu melden | SpielwerteExpedition.DarfEinteilen (eigene Gruppe reicht) und MorgenFertig ohne LehntAb; ExpeditionMorgen.SchickeZumGipfel prüft den Leiter nicht. Nachgespielt: redprotoK2/lauf2 'mitglied' an Cho Oyu, Mont Blanc, Marmolada (Gipfelteam danach nur das eigene Mitglied) | Für Nichtleiter: anderes als den Befehl wie 'Stay here today' zählen lassen, Gipfel nur als Melden beim Leiter |
+| F17 | B | K703, K702 (S4e) | Ohne Funk sieht man trotzdem jede Gruppe in jedem Lager, und als Leiter gibt man ihnen Befehle | Die Wahl 'Radios' hat kaum Folgen, man führt auch ohne Funk wie mit | Expeditionsseite 'gruppen' und SpielwerteExpedition.DarfEinteilen fragen den Funk nicht. Nachgespielt: redprotoK2/lauf2 'funk 5' (Funk Nein, Spieler im Lager 1 befiehlt dem Basislager) | Ohne Funk bei anderen Lagern nur letzten bekannten Stand zeigen und Befehle erst bei Wiedersehen |
+| F19 | B | K719 (S4e) | Die Dauerliste für ruhige Tage gibt es nicht zum Anklicken. Das Programm liest sie, aber niemand füllt sie | Man muss jeden ruhigen Tag neu wählen oder ruht einfach | Expeditionsteile.cs 91 Dauerliste, nur Laden/Speichern, kein Knopf in der Brücke | Im Morgenblatt 'Do this on quiet days' anbieten |
+| F21 | B | K754 (S4e) | Will die Gipfelgruppe nach der Umkehrzeit weiter, soll sie den Leiter über Funk fragen. Ist der Spieler Leiter, wird er nie gefragt, das Spiel antwortet selbst | Als Leiter im Basislager hat man oben am Gipfeltag nichts zu sagen, man liest nur danach, was war | ExpeditionTag.cs 396 bis 410; in SpielwerteExpedition.Frage gibt es keine Funkfrage | Eine Frage 'Let them go on / Call them down' einbauen |
+| F23 | B | K740, K764 (S4e) | Überfällig wird nicht gerechnet. Kommt eine Gruppe nicht mehr vom Fleck, weiß man das noch am selben Tag, mit und ohne Funk | Ohne Funk erfährt man sofort, dass oben jemand fehlt. Kein Bangen über zwei verpasste Meldungen oder den verabredeten Tag | Krisenregeln.Ueberfaellig (Zeile 97) ruft niemand; ExpeditionNot.FehltEiner setzt Vermisst sofort | Vermisst erst nach zwei Meldungen bzw. einen Tag nach Verabredung melden |
+| F24 | B | K779, K780 (S4e) | Um Erlaubnis für fremde Seile, Spur oder Lager fragt das Spiel selbst und antwortet auch selbst. Der Spielerleiter wird nie gefragt und kann nichts anbieten | Ob man andere an die eigenen Seile lässt oder für fremde etwas gibt, entscheidet man nie; man liest nur 'erlaubt' oder 'abgelehnt' | Teilen.Darf/FragNach (kern/Teams/Teilen.cs 62 bis 74); Teamfragenart kennt nur Zusammen und Helfen | Beim Spielerleiter eine Teamfrage stellen (ja, nein, mit Gegenleistung) |
 | F3 | C | K671 | Die Aufgaben ohne Chef (Route, Wetter, Packen) werden berechnet und nirgends benutzt. | Man erfährt nie, wer was übernommen hat, und es ändert nichts. | Gruppenergebnis.Aufgaben wird gesetzt und nie gelesen. | Auf der Team-Seite anzeigen und beim Packen und Wetter verwenden, oder im Konzept streichen. |
 | F6 | C | K919 | Das Können anderer soll man erst nur ungefähr kennen. Man sieht es sofort genau. | Bei jedem Fremden stehen alle zehn Werte als Zahl. | Team-Seite. daten/kennen.json liest nur die Karriere. | Spanne 3, nach ein bis zwei gemeinsamen Touren 1, dann genau. |
 | F7 | C | K593 | Der Pfeil für die Stufe wirkt nicht auf "Random team". | Man stellt Elite ein, würfelt ein Team und bekommt trotzdem eine andere Stufe. | SpielwerteTeam.TeamWuerfeln ruft Gewuerfelt immer ohne Stufe. Über "aus Vorlage" geht es einzeln. | Eine Zeile "Stufe: passend zur Route oder fest" und sie beim Würfeln beachten. |
@@ -28,6 +34,13 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F10 | C | K599 | Szenen haben bis zu acht Sätze statt höchstens vier. "Go on" und "Turn back" zeigen keine Dauer. | Lange Textblöcke, und man weiß nicht, wie lange Weitergehen oder Umkehren braucht. | 108 Touren über die Knöpfe: 59 verschiedene zu lange Texte, Dauer fehlt 75 mal bei Go on und 27 mal bei Turn back. | Beim Zusammensetzen nach vier Sätzen abschneiden, Dauer bis zur nächsten Stelle anzeigen. |
 | F11 | C | K947 | Die 6 Punkte für die passende Rolle bekommt weiterhin niemand. | Wer in der Gruppe etwa fürs Wetter zuständig ist, hat dabei nicht mehr Gewicht. | Bergtour.Rolle wird nirgends gesetzt. | Aus den Aufgaben von F3 setzen. |
 | F12 | C | K985 | Dass weit entfernte Teams auf der Route einen Verschollenen finden, kommt im Spiel nie vor. | Ein Toter abseits der eigenen Wege wird von anderen nie gefunden. | Verschollene.FernVorbei ruft nur eine Prüfung auf. | Beim Jahreswechsel oder bei anderen Gruppen aufrufen. |
+| F14 | C | K680 (S4e) | Vertraut der Leiter dem Spieler, soll er ihm einen Teil der Planung geben können (zum Beispiel alle Lasten). Das gibt es nicht | Als Mitglied plant man nie selbst etwas, egal wie sehr der Leiter einem vertraut | SpielwerteExpedition.KannEinteilen nur für den Leiter, Materialchef hat nur Eignung (Rollen.cs) | Ab hohem Vertrauen dem Materialchef die Lasten zum Einteilen geben |
+| F15 | C | K686 (S4e) | Auf Anpassungsrunde schicken kann man nur, wenn der Vorschlag heute von diesem Lager schon eine enthält | Will man selbst jemanden zum Anpassen hinaufschicken, fehlt der Knopf oft. Man kann nur die Zahl der Runden in der Planung stellen | SpielwerteExpedition.Aufgaben: Anpassen kommt nur über x.Vorschlag() in die Liste | 'Acclimatize' immer anbieten, wenn das nächste Lager steht |
+| F16 | C | K689 (S4e) | Dass Ausbessern halb so lang dauert wie neu legen, rechnet niemand. Die Zahl 0,5 wird gelesen und nie benutzt. Gerissene oder angeschlagene Seile werden beim Prüfen in der reinen Gehzeit wieder gut | Kaum etwas, Seile sind nach dem Prüfgang sofort heil | daten/bewegung.json ausbessern_mal, Bewegungsregeln.AusbessernMal ohne Aufrufer; ExpeditionTag.cs 68 bis 70 | Beim Prüfen je beschädigtem Stück die halbe Legezeit dazuzählen |
+| F18 | C | K714 (S4e) | Reden, Mut machen und Streit klären soll niemand befehlen können. Der Leiter kann im Morgenblatt andere dafür einteilen | Man schickt Leute zum Reden oder Versöhnen wie zum Tragen | SpielwerteExpedition.MorgenFertig teilt diese drei für alle gewählten Leute ein, ohne Prüfung | Diese drei nur für die eigene Figur anbieten |
+| F20 | C | K734 (S4e) | Auch wenn der Spieler leitet, führt das Spiel seine Gespräche jeden Tag selbst (Mut machen, Streit klären), ungefragt | Man hat als Leiter schon geredet, ohne es gewählt zu haben; das Blatt 'Talk to someone' kommt obendrauf | ExpeditionMorgen.Gespraeche (Zeile 108), läuft auch bei Spielerleiter und bei Selbst einteilen | Beim Spielerleiter nur vorschlagen, ausführen über das Morgenblatt |
+| F22 | C | K738 (S4e) | Wann am Gipfeltag losgegangen wird, legt das Spiel allein fest, auch wenn der Spieler führt | Die Uhrzeit, von der alles abhängt, kann man nicht früher oder später legen | Leiterregeln.Aufbruch, ExpeditionWillen.cs 91, keine Frage und keine Zeile dazu | Beim Gipfeltag die vorgeschlagene Uhrzeit zeigen und verschieben lassen |
+| F25 | C | Lücke, Konzept um Zeile 4030 (P173) | 'Ein Nachbarberg geht auch' (erste Anpassungsrunde auf einem leichten Berg daneben) gibt es nicht und steht in keiner Regelzeile | Man passt sich immer nur am eigenen Berg an, auch wenn der Weg zu Lager 1 gefährlich ist | Kein Nachbarberg in kern/Leiten | Als Wahl in die Anpassungszeile der Planung, oder in die Regelliste als offen |
 
 ## Alle Zeilen
 
@@ -48,41 +61,41 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K541 | ja | ja | - | Lagerregeln/Lagerbuch, Expeditionskarte.Nacht, ExpeditionNot (Meldungen zelt_beschaedigt, zelt_kaputt, lager_verschneit, lager_weg) |
 | K542 | ja | - | - | Kartenbau, Stücke 40x40 km in massive/ |
 | K543 | ja | - | - | heute keine zwei gleichen Routen in massiv_01 und massiv_06 nachgezählt |
-| K544 |  |  |  |  |
-| K545 |  |  |  |  |
-| K546 |  |  |  |  |
-| K547 |  |  |  |  |
-| K548 |  |  |  |  |
-| K549 |  |  |  |  |
-| K550 |  |  |  |  |
-| K551 |  |  |  |  |
-| K552 |  |  |  |  |
-| K553 |  |  |  |  |
-| K554 |  |  |  |  |
-| K555 |  |  |  |  |
-| K556 |  |  |  |  |
-| K557 |  |  |  |  |
-| K558 |  |  |  |  |
+| K544 | ja | ja | - | Nachgerechnet (Vorprüfung Welt); merkbar über Wege und Stellen |
+| K545 | ja | ja | - | Schnee je Höhenstufe, Spuren: Szenensätze berg.spuren, berg.fremde_spur (texte/berg.en.json) |
+| K546 | ja | ja | - | Schnee je Höhenstufe, Spuren: Szenensätze berg.spuren, berg.fremde_spur (texte/berg.en.json) |
+| K547 | ja | ja | - | Nachgerechnet (Vorprüfung Welt); merkbar über Wege und Stellen |
+| K548 | ja | ja | - | Schnee.Weich; Sätze berg.firn_hart, berg.schnee_weich, berg.bruchharsch |
+| K549 | ja | ja | - | Nachgerechnet (Vorprüfung Welt); merkbar über Wege und Stellen |
+| K550 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K551 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K552 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K553 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K554 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K555 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K556 | ja | ja | - | Wetter.Dunkel; Lampe in der 3D-Ansicht, Szenen bei Dunkelheit |
+| K557 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
+| K558 | ja | ja | - | Welt/Wetter (nachgerechnet); Wetter in der Kopfleiste und im Wetterbericht |
 | K559 | ja | - | - | Kartenwert, Kartenbau bau.py |
 | K560 | - | - | - | Karriere |
-| K561 |  |  |  |  |
-| K562 |  |  |  |  |
-| K563 |  |  |  |  |
-| K564 |  |  |  |  |
-| K565 |  |  |  |  |
-| K566 |  |  |  |  |
+| K561 | ja | ja | - | Schnee je Höhenstufe, Spuren: Szenensätze berg.spuren, berg.fremde_spur (texte/berg.en.json) |
+| K562 | ja | ja | - | Schnee je Höhenstufe, Spuren: Szenensätze berg.spuren, berg.fremde_spur (texte/berg.en.json) |
+| K563 | ja | ja | - | Sätze für fels_nass, fels_vereist, fels_bruechig, eis_weich, eis_hart, blankeis vorhanden |
+| K564 | ja | ja | - | Sätze für fels_nass, fels_vereist, fels_bruechig, eis_weich, eis_hart, blankeis vorhanden |
+| K565 | ja | ja | - | Sätze für fels_nass, fels_vereist, fels_bruechig, eis_weich, eis_hart, blankeis vorhanden |
+| K566 | ja | ja | - | Schnee.Weich; Sätze berg.firn_hart, berg.schnee_weich, berg.bruchharsch |
 | K567 | nein | nein | F8 | Schnee.Weich nur nach Temperatur; Wolken zählen nicht |
-| K568 |  |  |  |  |
-| K569 |  |  |  |  |
-| K570 |  |  |  |  |
+| K568 | ja | ja | - | Schnee.Weich; Sätze berg.firn_hart, berg.schnee_weich, berg.bruchharsch |
+| K569 | ja | ja | - | Steinschlag nach Sonne, Geländeformen stehen im Feld (seite.feld_f_*) |
+| K570 | ja | ja | - | Steinschlag nach Sonne, Geländeformen stehen im Feld (seite.feld_f_*) |
 | K571 | ja | ja | - | Kartenwert; Yosemite 37 von 37 Routen genau nach Tabelle; Ziel zeigt "Schwerste Stelle" |
-| K572 |  |  |  |  |
+| K572 | ja | ja | - | Stellenrechnung, Steckend; am Berg Wahl, beliebig viele Versuche |
 | K573 | ja | ja | - | Kartenwert; Yosemite 37 von 37 Routen genau nach Tabelle; Ziel zeigt "Schwerste Stelle" |
-| K574 |  |  |  |  |
+| K574 | ja | ja | - | Stellenrechnung, Steckend; am Berg Wahl, beliebig viele Versuche |
 | K575 | ja | ja | - | Kartenwert; Yosemite 37 von 37 Routen genau nach Tabelle; Ziel zeigt "Schwerste Stelle" |
-| K576 |  |  |  |  |
-| K577 |  |  |  |  |
-| K578 |  |  |  |  |
+| K576 | ja | ja | - | Stellenrechnung, Steckend; am Berg Wahl, beliebig viele Versuche |
+| K577 | ja | ja | - | Stellenrechnung, Steckend; am Berg Wahl, beliebig viele Versuche |
+| K578 | ja | ja | - | Stellenrechnung, Steckend; am Berg Wahl, beliebig viele Versuche |
 | K579 | ja | - | - | Kartenbau bau.py waende_sperren |
 | K580 | ja | ja | - | kern/Seiten/Berg Bergansicht (anschauen, Linie, Tour), schritt_zurueck |
 | K581 | ja | ja | - | kern/Seiten/Berg Bergansicht (anschauen, Linie, Tour), schritt_zurueck |
@@ -105,71 +118,71 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K598 | ja | ja | - | Seiten Expedition und Am Berg vorhanden |
 | K599 | ja | teil | F10 | 108 Touren: Szenen bis 8 Sätze; "Go on" und "Turn back" ohne Dauer. Graue Knöpfe nennen den Grund |
 | K600 | ja | ja | - | 108 Touren: keine doppelte Anzeige gefunden (Packgründe nur beim Draufzeigen) |
-| K601 |  |  |  |  |
-| K602 |  |  |  |  |
-| K603 |  |  |  |  |
-| K604 |  |  |  |  |
-| K605 |  |  |  |  |
-| K606 |  |  |  |  |
-| K607 |  |  |  |  |
-| K608 |  |  |  |  |
+| K601 | ja | ja | - | Seiten Ziel, Team, Expedition, Am Berg: höchstens sechs Bereiche |
+| K602 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K603 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K604 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K605 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K606 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K607 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
+| K608 | ja | ja | - | daten/gesichter.json, Porträts unterwegs und nach Jahrzehnt |
 | K609 | ja | ja | - | Aussehen-Seite: Typ, Gesicht von 30, Haar, Farbe, Bart, Brille, Kopfbedeckung |
-| K610 |  |  |  |  |
-| K611 |  |  |  |  |
-| K612 |  |  |  |  |
-| K613 |  |  |  |  |
-| K614 |  |  |  |  |
+| K610 | ja | ja | - | Aussehen-Seite nur Pfeile und Würfel |
+| K611 | ja | ja | - | Einstellungen: Sprache, Einheiten, Anzeige |
+| K612 | ja | ja | - | 108 Touren: keine internen Namen auf den Seiten gesehen |
+| K613 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
+| K614 | ja | ja | - | Einstellungen: Sprache, Einheiten, Anzeige |
 | K615 | - | - | - | Tempoziel, nicht über Knöpfe prüfbar (Windows fehlt) |
 | K616 | ja | ja | - | BRUECKE.md, BergSeiten liefert Zeilen je Feld |
 | K617 | ja | ja | - | Routenseite: "schaffst du", "schwer für dich", "noch zu schwer" |
-| K618 |  |  |  |  |
-| K619 |  |  |  |  |
-| K620 |  |  |  |  |
-| K621 |  |  |  |  |
-| K622 |  |  |  |  |
-| K623 |  |  |  |  |
-| K624 |  |  |  |  |
+| K618 | ja | ja | - | Tagebuch, Bericht, Packliste je Person, neuer Kletterer in vier Schritten |
+| K619 | ja | ja | - | Tagebuch, Bericht, Packliste je Person, neuer Kletterer in vier Schritten |
+| K620 | ja | ja | - | Tagebuch, Bericht, Packliste je Person, neuer Kletterer in vier Schritten |
+| K621 | ja | ja | - | Tagebuch, Bericht, Packliste je Person, neuer Kletterer in vier Schritten |
+| K622 | ja | ja | - | Gesichter, Speichern nach jeder Entscheidung |
+| K623 | ja | ja | - | Gesichter, Speichern nach jeder Entscheidung |
+| K624 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
 | K625 | ja | ja | - | Klick auf Feld (BergSeiten "feld"): Gelände, frei, mit Haken, Gefahren, Form und Grad, Schlafplatz |
-| K626 |  |  |  |  |
+| K626 | ja | ja | - | Drei Einstellungen wie beschlossen; Schalter Routennamen siehe Entscheidung oben |
 | K627 | - | - | - | Technik, nicht über Knöpfe prüfbar; kein Netzzugriff im Kern, Windows nicht hier |
-| K628 |  |  |  |  |
-| K629 |  |  |  |  |
-| K630 |  |  |  |  |
-| K631 |  |  |  |  |
-| K632 |  |  |  |  |
-| K633 |  |  |  |  |
-| K634 |  |  |  |  |
-| K635 |  |  |  |  |
-| K636 |  |  |  |  |
-| K637 |  |  |  |  |
+| K628 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
+| K629 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
+| K630 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
+| K631 | ja | - | - | Spielstand und Würfel, nicht über Knöpfe zu sehen (Vorprüfung nachgerechnet) |
+| K632 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
+| K633 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
+| K634 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
+| K635 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
+| K636 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
+| K637 | ja | ja | - | Haken (nachgerechnet); Sätze berg.alte_haken, berg.haken_stecken |
 | K638 | - | - | - | Karriere bzw. Geld, nicht im Prototyp |
-| K639 |  |  |  |  |
-| K640 |  |  |  |  |
+| K639 | ja | ja | - | Welt und Gefahren (nachgerechnet) |
+| K640 | ja | ja | - | Welt und Gefahren (nachgerechnet) |
 | K641 | ja | ja | - | Gefahrenlage.Spalten, bewegung.json umstellen_minuten 5 |
-| K642 |  |  |  |  |
-| K643 |  |  |  |  |
-| K644 |  |  |  |  |
-| K645 |  |  |  |  |
-| K646 |  |  |  |  |
+| K642 | ja | ja | - | Übernachten im Seil, Durchnässt: koerper.durchnaesst, Szenensätze |
+| K643 | ja | ja | - | Übernachten im Seil, Durchnässt: koerper.durchnaesst, Szenensätze |
+| K644 | ja | ja | - | Übernachten im Seil, Durchnässt: koerper.durchnaesst, Szenensätze |
+| K645 | ja | ja | - | Lagerregeln Schneehöhle, Meldung lager.schneehoehle_misslungen |
+| K646 | ja | ja | - | Welt und Gefahren (nachgerechnet) |
 | K647 | ja | ja | - | Verhaeltnisse.Schneegrenzen je Monat |
-| K648 |  |  |  |  |
-| K649 |  |  |  |  |
-| K650 |  |  |  |  |
-| K651 |  |  |  |  |
-| K652 |  |  |  |  |
-| K653 |  |  |  |  |
-| K654 |  |  |  |  |
-| K655 |  |  |  |  |
-| K656 |  |  |  |  |
-| K657 |  |  |  |  |
-| K658 |  |  |  |  |
-| K659 |  |  |  |  |
-| K660 |  |  |  |  |
-| K661 |  |  |  |  |
-| K662 |  |  |  |  |
-| K663 |  |  |  |  |
-| K664 |  |  |  |  |
-| K665 |  |  |  |  |
+| K648 | ja | ja | - | Bericht unterscheidet Ausgang; Frei bleibt ohne Hochziehen |
+| K649 | ja | ja | - | Wahl "Rush through" am Berg |
+| K650 | ja | ja | - | (S4e) Stil "Siege" mit Hochträgern auf der Ziel-Seite |
+| K651 | ja | ja | - | Ziel-Seite Zeile "frei" und Stil allein ohne Seil |
+| K652 | ja | ja | - | Ziel-Seite Zeile "frei" und Stil allein ohne Seil |
+| K653 | ja | ja | - | Ziel-Seite Zeile "frei" und Stil allein ohne Seil |
+| K654 | ja | ja | - | Am Berg "Use pitons to pull up", "Go on", "Turn back"; ohne Leiter grau mit Grund |
+| K655 | ja | ja | - | Am Berg "Use pitons to pull up", "Go on", "Turn back"; ohne Leiter grau mit Grund |
+| K656 | ja | ja | - | Am Berg "Use pitons to pull up", "Go on", "Turn back"; ohne Leiter grau mit Grund |
+| K657 | ja | ja | - | Am Berg "Use pitons to pull up", "Go on", "Turn back"; ohne Leiter grau mit Grund |
+| K658 | ja | ja | - | Am Berg "Use pitons to pull up", "Go on", "Turn back"; ohne Leiter grau mit Grund |
+| K659 | ja | ja | - | Bericht unterscheidet Ausgang; Frei bleibt ohne Hochziehen |
+| K660 | ja | ja | - | (S4e) Rollen-Seite mit Pfeilen und "vorschlagen" |
+| K661 | ja | ja | - | (S4e) Rollen-Seite mit Pfeilen und "vorschlagen" |
+| K662 | ja | ja | - | (S4e) Rollen-Seite mit Pfeilen und "vorschlagen" |
+| K663 | ja | ja | - | (S4e) ExpeditionMorgen, Nachrichten nur mit Funk oder Boten |
+| K664 | ja | ja | - | (S4e) Expedition-Seite "einteilen" |
+| K665 | ja | ja | - | (S4e) ExpeditionMorgen, Nachrichten nur mit Funk oder Boten |
 | K666 | teil | nein | F1 | Bergtour.SetzeUmkehrzeit entscheidet still; keine Wahl, vorher nie gezeigt |
 | K667 |  |  |  |  |
 | K668 | ja | ja | - | Idee stammt vom Spieler, er plant |
@@ -183,118 +196,118 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K676 |  |  |  |  |
 | K677 |  |  |  |  |
 | K678 |  |  |  |  |
-| K679 | ja | ja | - | Ziel-Seite Zeile "worum" |
-| K680 |  |  |  |  |
-| K681 |  |  |  |  |
-| K682 |  |  |  |  |
-| K683 |  |  |  |  |
-| K684 |  |  |  |  |
-| K685 | - | - | - | Proben mit Zielzahlen (Eichwerte, Geld), laut Auftrag kein Fund |
-| K686 |  |  |  |  |
-| K687 |  |  |  |  |
-| K688 |  |  |  |  |
-| K689 |  |  |  |  |
-| K690 |  |  |  |  |
-| K691 |  |  |  |  |
-| K692 |  |  |  |  |
-| K693 |  |  |  |  |
-| K694 |  |  |  |  |
-| K695 |  |  |  |  |
-| K696 |  |  |  |  |
-| K697 |  |  |  |  |
-| K698 |  |  |  |  |
-| K699 |  |  |  |  |
-| K700 |  |  |  |  |
-| K701 | - | - | - | Proben mit Zielzahlen (Eichwerte, Geld), laut Auftrag kein Fund |
-| K702 |  |  |  |  |
-| K703 |  |  |  |  |
-| K704 |  |  |  |  |
-| K705 |  |  |  |  |
-| K706 |  |  |  |  |
-| K707 |  |  |  |  |
-| K708 |  |  |  |  |
-| K709 |  |  |  |  |
-| K710 |  |  |  |  |
-| K711 |  |  |  |  |
-| K712 |  |  |  |  |
-| K713 |  |  |  |  |
-| K714 |  |  |  |  |
-| K715 |  |  |  |  |
-| K716 |  |  |  |  |
-| K717 |  |  |  |  |
-| K718 |  |  |  |  |
-| K719 |  |  |  |  |
-| K720 |  |  |  |  |
-| K721 |  |  |  |  |
-| K722 |  |  |  |  |
-| K723 |  |  |  |  |
-| K724 |  |  |  |  |
-| K725 |  |  |  |  |
-| K726 | - | - | - | Proben mit Zielzahlen (Eichwerte, Geld), laut Auftrag kein Fund |
-| K727 |  |  |  |  |
-| K728 |  |  |  |  |
-| K729 |  |  |  |  |
-| K730 |  |  |  |  |
-| K731 | ja | ja | - | (S4e) ExpeditionMorgen.Kranke; Spieler wird gefragt "Tell the leader" (SpielwerteExpedition 238) |
-| K732 |  |  |  |  |
-| K733 |  |  |  |  |
-| K734 |  |  |  |  |
-| K735 |  |  |  |  |
-| K736 |  |  |  |  |
-| K737 |  |  |  |  |
-| K738 |  |  |  |  |
-| K739 |  |  |  |  |
-| K740 |  |  |  |  |
-| K741 |  |  |  |  |
-| K742 |  |  |  |  |
-| K743 |  |  |  |  |
-| K744 |  |  |  |  |
-| K745 |  |  |  |  |
-| K746 |  |  |  |  |
-| K747 |  |  |  |  |
-| K748 |  |  |  |  |
-| K749 | ja | ja | - | (S4e) Hochträger auf der Ziel-Seite wählbar |
-| K750 |  |  |  |  |
-| K751 |  |  |  |  |
-| K752 |  |  |  |  |
-| K753 |  |  |  |  |
-| K754 |  |  |  |  |
-| K755 |  |  |  |  |
-| K756 |  |  |  |  |
-| K757 |  |  |  |  |
-| K758 |  |  |  |  |
-| K759 |  |  |  |  |
-| K760 |  |  |  |  |
-| K761 |  |  |  |  |
-| K762 |  |  |  |  |
-| K763 | - | - | - | Karriere bzw. Geld, nicht im Prototyp |
-| K764 |  |  |  |  |
-| K765 |  |  |  |  |
-| K766 |  |  |  |  |
-| K767 |  |  |  |  |
-| K768 |  |  |  |  |
-| K769 |  |  |  |  |
-| K770 |  |  |  |  |
-| K771 |  |  |  |  |
-| K772 |  |  |  |  |
-| K773 | - | - | - | Proben mit Zielzahlen (Eichwerte, Geld), laut Auftrag kein Fund |
-| K774 |  |  |  |  |
-| K775 |  |  |  |  |
-| K776 |  |  |  |  |
+| K679 | Ja | Ja |  | Zielseite Zeile What matters to you (SpielwerteZiel.cs 140), geht als Gewichte in die Expedition |
+| K680 | Ja | Halb | F13 | SpielwerteExpedition.cs 239/375/404; redprotoK2/lauf2 mitglied |
+| K681 | Ja | - |  | Expeditionsplaner.cs 108, ExpeditionTag.cs 343; Irrtum ist keine Wahl |
+| K682 | Ja | Ja |  | Planungszeile Reserve vor dem Start (SpielwerteExpedition 435); Charakterreserve Expeditionsplaner.cs 72 |
+| K683 | Ja | - |  | Expedition.cs 177 Verplant, Expeditionsplaner.Pech |
+| K684 | Ja | Ja |  | Selbst einteilen (KannEinteilen), Essen je Lager auf der Karte, Zustand je Mann, Reserve vor dem Start |
+| K685 | Ja | - |  | Eichprobe zur Quote, kein Fund |
+| K686 | Ja | Halb | F15 | Morgenblatt, SpielwerteExpedition.Aufgaben |
+| K687 | Ja | Ja |  | Pause und Ausgeruhte: Expedition.KannArbeiten 182, Vorschlag 300ff; Nachweis im Spiel Jetzt-Zeile |
+| K688 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K689 | Nein | - | F16 | Bewegungsregeln.AusbessernMal ohne Aufrufer |
+| K690 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K691 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K692 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K693 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K694 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K695 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K696 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K697 | Halb | - |  | Oben: Pause erst nach 3 Lasten 2 Tage (Eichen Everest Frage 5, noch offen) |
+| K698 | Ja | Ja |  | Expedition.Vorschlag, Lagerplaner.Bedarf 184, Expeditionsplaner.Einteilen 126; Morgenblatt mit Warnung 'solo' |
+| K699 | Ja | - |  | Expedition.Bereit und GemeinsameRuhe (Expedition.cs 411) |
+| K700 | Ja | - |  | Expedition.Bereit und GemeinsameRuhe (Expedition.cs 411) |
+| K701 | Ja | - |  | Eichprobe, kein Fund |
+| K702 | Ja | Ja |  | Marsch und Expedition im Kalender |
+| K703 | Ja | Halb | F17 | redprotoK2/lauf2 funk 5 |
+| K704 | Ja | Ja |  | Lagerliste ExpeditionLager.cs 142, Morgenblatt 'im_lager' mit Grund wenn es nicht geht |
+| K705 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K706 | Ja | Halb | F13 | Melden beim Gipfelteam; Morgenblatt umgeht die Zustimmung |
+| K707 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K708 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K709 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K710 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K711 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K712 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K713 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K714 | Ja | Halb | F18 | MorgenFertig |
+| K715 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K716 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K717 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K718 | Ja | Ja |  | ExpeditionLager.cs (KannHeute 150, Freizeit 175, ImLager 190), ExpeditionTag.cs 535 Ruhetag; Morgenblatt; Absagen und Heim in der Planung |
+| K719 | Halb | Nein | F19 | Dauerliste ohne Knopf |
+| K720 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K721 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K722 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K723 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K724 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K725 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K726 | Ja | - |  | Eichprobe, kein Fund |
+| K727 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K728 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K729 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K730 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K731 | Ja | - |  | Eichproben, kein Fund |
+| K732 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K733 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K734 | Ja | Halb | F20 | ExpeditionMorgen.Gespraeche |
+| K735 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K736 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K737 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K738 | Ja | Nein | F22 | Leiterregeln.Aufbruch ohne Wahl |
+| K739 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K740 | Nein | Nein | F23 | Krisenregeln.Ueberfaellig ohne Aufrufer |
+| K741 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K742 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K743 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K744 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K745 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K746 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K747 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K748 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K749 | Ja | - |  | Eichproben, kein Fund |
+| K750 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K751 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K752 | Ja | Halb | F1 | Umkehrzeit nicht stellbar |
+| K753 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K754 | Ja | Nein | F21 | keine Funkfrage an den Spielerleiter |
+| K755 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K756 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K757 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K758 | Ja | - |  | Eichproben, kein Fund |
+| K759 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K760 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K761 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K762 | Ja | - |  | Eichproben, kein Fund |
+| K763 | - | - |  | Geld, kein Fund |
+| K764 | Nein | Nein | F23 | Krisenregeln.Ueberfaellig ohne Aufrufer |
+| K765 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K766 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K767 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K768 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K769 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K770 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K771 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K772 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K773 | Ja | - |  | Eichproben, kein Fund |
+| K774 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K775 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K776 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K777 | - | - | - | Proben mit Zielzahlen (Eichwerte, Geld), laut Auftrag kein Fund |
-| K778 |  |  |  |  |
-| K779 |  |  |  |  |
-| K780 |  |  |  |  |
-| K781 |  |  |  |  |
-| K782 |  |  |  |  |
-| K783 |  |  |  |  |
-| K784 |  |  |  |  |
-| K785 |  |  |  |  |
-| K786 |  |  |  |  |
-| K787 |  |  |  |  |
-| K788 |  |  |  |  |
-| K789 |  |  |  |  |
-| K790 |  |  |  |  |
+| K778 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K779 | Ja | Nein | F24 | Teilen.cs 62 bis 74 |
+| K780 | Ja | Nein | F24 | Teilen.cs 62 bis 74 |
+| K781 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K782 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K783 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K784 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K785 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K786 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K787 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K788 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K789 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
+| K790 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K791 |  |  |  |  |
 | K792 |  |  |  |  |
 | K793 |  |  |  |  |

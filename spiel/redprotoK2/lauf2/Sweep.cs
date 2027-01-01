@@ -29,6 +29,9 @@ Laeufe.Haken = t =>
     Sammle(w, "");
     foreach (var g in alle.GroupBy(x => x).Where(g => g.Count() > 1)) Zaehl(doppelt, seite + " | " + g.Key); if (Environment.GetEnvironmentVariable("K2ZEIG") == seite) { Console.WriteLine(w.ToJsonString().Substring(0, Math.Min(3000, w.ToJsonString().Length))); Environment.Exit(0); }
 };
+if (args[0] == "blick") { Blick.Lauf(int.Parse(args[1]), int.Parse(args[2]), args.Length > 3); return; }
+if (args[0] == "mitglied") { AlsMitglied.Lauf(int.Parse(args[1]), int.Parse(args[2])); return; }
+if (args[0] == "funk") { OhneFunk.Lauf(int.Parse(args[1])); return; }
 if (args[0] == "everest") { Everest.Lauf(int.Parse(args[1]), 0); return; }
 int von = int.Parse(args[0]), bis = int.Parse(args[1]); var uhr = System.Diagnostics.Stopwatch.StartNew(); int laeufe = 0;
 for (int nr = von; nr < bis && uhr.Elapsed.TotalMinutes < 14; nr++) { try { Laeufe.Knoepfe(nr, null, (k, s) => { }, 500); laeufe++; } catch (Exception e) { Console.WriteLine($"!! {nr}: {e.Message.Split('\n')[0]}"); } }
