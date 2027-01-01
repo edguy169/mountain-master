@@ -10,7 +10,7 @@ Vieles kommt beim Spieler an: Lager im Schnee und Sturm, die 3D-Ansicht mit alle
 
 Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellungen haben keinen (K626). Mein Vorschlag: so lassen, bis die Namen übersetzt sind.
 
-**Stand:** 268 von 527 Zeilen geprüft, 259 offen. Davon sind 11 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 11 mittel (B), 14 klein (C).
+**Stand:** 445 von 527 Zeilen geprüft, 82 offen. Davon sind 21 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 13 mittel (B), 14 klein (C).
 
 ## Funde
 
@@ -20,18 +20,20 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F2 | B | K669 | Beim Planen bringen Begleiter nie einen eigenen Weg ein. | Man hört nur "ohne uns" oder plant neu. Ein Gegenvorschlag kommt nie. | SpielwerteGruppe.Einwand_vor_dem_Start ruft Gruppenplan.Plane immer mit nurIdee. | Gegenvorschlag der Gruppe als weitere Antwort auf der Einwand-Seite. |
 | F4 | B | K672 | Der Anführer einer Gruppe ab vier wird berechnet und dann nicht übernommen. | Eine gewöhnliche Tour hat keinen Anführer, auch wenn einer weit vorne liegt. | Gruppenergebnis.Anfuehrer aus Lagerplaner.Anfuehrer wird nie gelesen. Einen Führer gibt es nur beim Anschluss an andere (BergtourAndere.cs 60). | Beim Start der Tour in die Gruppe übernehmen. |
 | F5 | B | K674, K675 | Die Regeln, in welcher Reihenfolge ein Plan geändert wird, ruft niemand auf. Ebenso Ruhetage, Rückschlag, Erkunden vorab. | Klappt ein Plan nicht, schlägt niemand vor, früher zu starten, mehr Reserve oder mehr Leute mitzunehmen oder die Route zu wechseln. | Umplanen.Aenderungen, Ruhetage, Rueckschlag, FaehrtHin, ErstErkunden ohne Aufrufer. Nur WasJetzt wird benutzt. | Nach einer gescheiterten Tour die Vorschläge in dieser Reihenfolge anbieten. |
-| F9 | B | K539 (S4e) | Vorräte in den Lagern der Expedition verderben nie, verwehen nie und gehen im Eisbruch nicht verloren. | Essen und Flaschen liegen beliebig lange unversehrt. | Lagerbuch.LegeAb, Iss, BaueAb werden nie erreicht. Die Lager führen eigene Zahlen, nur Zerstörung oder Essen nimmt etwas weg. | Die Lager der Expedition an das Lagerbuch anschließen. |
+| F9 | B | K539 (S4e) | Vorräte in den Lagern der Expedition verderben nie und verwehen nie. Verloren geht nur, wenn Lawine, Eis oder Sturm das Lager zerstören | Essen und Flaschen liegen beliebig lange unversehrt. | Lagerbuch.LegeAb, Iss, BaueAb werden nie erreicht. Die Lager führen eigene Zahlen, nur Zerstörung oder Essen nimmt etwas weg. | Die Lager der Expedition an das Lagerbuch anschließen. |
 | F13 | B | K680, K706, K717 (S4e) | Wer nicht leitet, kann auf der Expedition im Morgenblatt seinen eigenen Auftrag frei ändern, auch auf 'Go for the summit'. Es fragt niemanden und zählt nicht als Ablehnen | Als einfaches Mitglied ignoriert man den Leiter ohne Folgen und macht sich selbst zum Gipfelteam, statt sich zu melden | SpielwerteExpedition.DarfEinteilen (eigene Gruppe reicht) und MorgenFertig ohne LehntAb; ExpeditionMorgen.SchickeZumGipfel prüft den Leiter nicht. Nachgespielt: redprotoK2/lauf2 'mitglied' an Cho Oyu, Mont Blanc, Marmolada (Gipfelteam danach nur das eigene Mitglied) | Für Nichtleiter: anderes als den Befehl wie 'Stay here today' zählen lassen, Gipfel nur als Melden beim Leiter |
 | F17 | B | K703, K702 (S4e) | Ohne Funk sieht man trotzdem jede Gruppe in jedem Lager, und als Leiter gibt man ihnen Befehle | Die Wahl 'Radios' hat kaum Folgen, man führt auch ohne Funk wie mit | Expeditionsseite 'gruppen' und SpielwerteExpedition.DarfEinteilen fragen den Funk nicht. Nachgespielt: redprotoK2/lauf2 'funk 5' (Funk Nein, Spieler im Lager 1 befiehlt dem Basislager) | Ohne Funk bei anderen Lagern nur letzten bekannten Stand zeigen und Befehle erst bei Wiedersehen |
 | F19 | B | K719 (S4e) | Die Dauerliste für ruhige Tage gibt es nicht zum Anklicken. Das Programm liest sie, aber niemand füllt sie | Man muss jeden ruhigen Tag neu wählen oder ruht einfach | Expeditionsteile.cs 91 Dauerliste, nur Laden/Speichern, kein Knopf in der Brücke | Im Morgenblatt 'Do this on quiet days' anbieten |
 | F21 | B | K754 (S4e) | Will die Gipfelgruppe nach der Umkehrzeit weiter, soll sie den Leiter über Funk fragen. Ist der Spieler Leiter, wird er nie gefragt, das Spiel antwortet selbst | Als Leiter im Basislager hat man oben am Gipfeltag nichts zu sagen, man liest nur danach, was war | ExpeditionTag.cs 396 bis 410; in SpielwerteExpedition.Frage gibt es keine Funkfrage | Eine Frage 'Let them go on / Call them down' einbauen |
-| F23 | B | K740, K764 (S4e) | Überfällig wird nicht gerechnet. Kommt eine Gruppe nicht mehr vom Fleck, weiß man das noch am selben Tag, mit und ohne Funk | Ohne Funk erfährt man sofort, dass oben jemand fehlt. Kein Bangen über zwei verpasste Meldungen oder den verabredeten Tag | Krisenregeln.Ueberfaellig (Zeile 97) ruft niemand; ExpeditionNot.FehltEiner setzt Vermisst sofort | Vermisst erst nach zwei Meldungen bzw. einen Tag nach Verabredung melden |
 | F24 | B | K779, K780 (S4e) | Um Erlaubnis für fremde Seile, Spur oder Lager fragt das Spiel selbst und antwortet auch selbst. Der Spielerleiter wird nie gefragt und kann nichts anbieten | Ob man andere an die eigenen Seile lässt oder für fremde etwas gibt, entscheidet man nie; man liest nur 'erlaubt' oder 'abgelehnt' | Teilen.Darf/FragNach (kern/Teams/Teilen.cs 62 bis 74); Teamfragenart kennt nur Zusammen und Helfen | Beim Spielerleiter eine Teamfrage stellen (ja, nein, mit Gegenleistung) |
+| F26 | B | K922 | Wer vorsteigt, wählt immer das Spiel (der Beste an der Stelle). Nach einem Fehlversuch gibt es kein 'ein anderer steigt vor', auch nicht an einer neuen Stelle | Man kann weder sich selbst noch den Partner vorschicken | Vorgehen.Vorn wird am Berg nie gesetzt, Person.cs Was hat keine solche Wahl; Konzept Tabelle 'Alle Lagen am Berg' | Bei Neue Stelle und Gescheitert eine Wahl 'wer geht vor' |
+| F27 | B | K895 | An Engstellen entscheidet das Spiel, ob man vorbeilässt oder überholt, auch für den Spieler | Man liest nur, dass überholt oder vorgelassen wurde, und wird nicht gefragt | Teams/Gemeinschaft.cs Besetzt (Vorlassen automatisch), keine Teamfrage dafür; Konzept: Andere Gruppe in der Nähe, vorbeilassen, überholen | Ist der Spieler in einer der beiden Gruppen, fragen |
+| F28 | B | K997,K1050 | Andere Teams gehen am Berg des Spielers nie eine kurze Route in der Wand mit Abseilen | In einer Wand trifft man nie ein Team, das nur ein Stück klettert und abseilt | SpielkernTeams.LegeTeamAnDerWandAn wird nirgends aufgerufen (SpielwerteTour.cs 44 legt nur ganze Routen an) | Beim Anlegen anderer Teams diese Funktion nutzen |
 | F3 | C | K671 | Die Aufgaben ohne Chef (Route, Wetter, Packen) werden berechnet und nirgends benutzt. | Man erfährt nie, wer was übernommen hat, und es ändert nichts. | Gruppenergebnis.Aufgaben wird gesetzt und nie gelesen. | Auf der Team-Seite anzeigen und beim Packen und Wetter verwenden, oder im Konzept streichen. |
 | F6 | C | K919 | Das Können anderer soll man erst nur ungefähr kennen. Man sieht es sofort genau. | Bei jedem Fremden stehen alle zehn Werte als Zahl. | Team-Seite. daten/kennen.json liest nur die Karriere. | Spanne 3, nach ein bis zwei gemeinsamen Touren 1, dann genau. |
 | F7 | C | K593 | Der Pfeil für die Stufe wirkt nicht auf "Random team". | Man stellt Elite ein, würfelt ein Team und bekommt trotzdem eine andere Stufe. | SpielwerteTeam.TeamWuerfeln ruft Gewuerfelt immer ohne Stufe. Über "aus Vorlage" geht es einzeln. | Eine Zeile "Stufe: passend zur Route oder fest" und sie beim Würfeln beachten. |
 | F8 | C | K567 | Eine bewölkte Nacht lässt den Schnee nicht weich bleiben. | Nach bedeckter Nacht ist der Firn morgens so hart wie nach klarer. | Welt/Schnee.cs Weich rechnet nur mit der Temperatur. | Bei bewölkter Nacht die Zeit bis hart verlängern. |
-| F10 | C | K599 | Szenen haben bis zu acht Sätze statt höchstens vier. "Go on" und "Turn back" zeigen keine Dauer. | Lange Textblöcke, und man weiß nicht, wie lange Weitergehen oder Umkehren braucht. | 108 Touren über die Knöpfe: 59 verschiedene zu lange Texte, Dauer fehlt 75 mal bei Go on und 27 mal bei Turn back. | Beim Zusammensetzen nach vier Sätzen abschneiden, Dauer bis zur nächsten Stelle anzeigen. |
+| F10 | C | K599, K835 | Szenen haben bis zu acht Sätze statt höchstens vier. "Go on" und "Turn back" zeigen keine Dauer. | Lange Textblöcke, und man weiß nicht, wie lange Weitergehen oder Umkehren braucht. | 108 Touren über die Knöpfe: 59 verschiedene zu lange Texte, Dauer fehlt 75 mal bei Go on und 27 mal bei Turn back. | Beim Zusammensetzen nach vier Sätzen abschneiden, Dauer bis zur nächsten Stelle anzeigen. |
 | F11 | C | K947 | Die 6 Punkte für die passende Rolle bekommt weiterhin niemand. | Wer in der Gruppe etwa fürs Wetter zuständig ist, hat dabei nicht mehr Gewicht. | Bergtour.Rolle wird nirgends gesetzt. | Aus den Aufgaben von F3 setzen. |
 | F12 | C | K985 | Dass weit entfernte Teams auf der Route einen Verschollenen finden, kommt im Spiel nie vor. | Ein Toter abseits der eigenen Wege wird von anderen nie gefunden. | Verschollene.FernVorbei ruft nur eine Prüfung auf. | Beim Jahreswechsel oder bei anderen Gruppen aufrufen. |
 | F14 | C | K680 (S4e) | Vertraut der Leiter dem Spieler, soll er ihm einen Teil der Planung geben können (zum Beispiel alle Lasten). Das gibt es nicht | Als Mitglied plant man nie selbst etwas, egal wie sehr der Leiter einem vertraut | SpielwerteExpedition.KannEinteilen nur für den Leiter, Materialchef hat nur Eignung (Rollen.cs) | Ab hohem Vertrauen dem Materialchef die Lasten zum Einteilen geben |
@@ -39,7 +41,7 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F16 | C | K689 (S4e) | Dass Ausbessern halb so lang dauert wie neu legen, rechnet niemand. Die Zahl 0,5 wird gelesen und nie benutzt. Gerissene oder angeschlagene Seile werden beim Prüfen in der reinen Gehzeit wieder gut | Kaum etwas, Seile sind nach dem Prüfgang sofort heil | daten/bewegung.json ausbessern_mal, Bewegungsregeln.AusbessernMal ohne Aufrufer; ExpeditionTag.cs 68 bis 70 | Beim Prüfen je beschädigtem Stück die halbe Legezeit dazuzählen |
 | F18 | C | K714 (S4e) | Reden, Mut machen und Streit klären soll niemand befehlen können. Der Leiter kann im Morgenblatt andere dafür einteilen | Man schickt Leute zum Reden oder Versöhnen wie zum Tragen | SpielwerteExpedition.MorgenFertig teilt diese drei für alle gewählten Leute ein, ohne Prüfung | Diese drei nur für die eigene Figur anbieten |
 | F20 | C | K734 (S4e) | Auch wenn der Spieler leitet, führt das Spiel seine Gespräche jeden Tag selbst (Mut machen, Streit klären), ungefragt | Man hat als Leiter schon geredet, ohne es gewählt zu haben; das Blatt 'Talk to someone' kommt obendrauf | ExpeditionMorgen.Gespraeche (Zeile 108), läuft auch bei Spielerleiter und bei Selbst einteilen | Beim Spielerleiter nur vorschlagen, ausführen über das Morgenblatt |
-| F22 | C | K738 (S4e) | Wann am Gipfeltag losgegangen wird, legt das Spiel allein fest, auch wenn der Spieler führt | Die Uhrzeit, von der alles abhängt, kann man nicht früher oder später legen | Leiterregeln.Aufbruch, ExpeditionWillen.cs 91, keine Frage und keine Zeile dazu | Beim Gipfeltag die vorgeschlagene Uhrzeit zeigen und verschieben lassen |
+| F22 | C | K738 (S4e) | Wann am Gipfeltag losgegangen wird, legt das Spiel allein fest, auch wenn der Spieler führt | Die Uhrzeit, von der alles abhängt, kann man nicht früher oder später legen | Leiterregeln.Aufbruch, ExpeditionWillen.cs 91, keine Frage und keine Zeile dazu; Konzept um Zeile 3355 gibt die Wahl früher oder später | Beim Gipfeltag die vorgeschlagene Uhrzeit zeigen und verschieben lassen |
 | F25 | C | Lücke, Konzept um Zeile 4030 (P173) | 'Ein Nachbarberg geht auch' (erste Anpassungsrunde auf einem leichten Berg daneben) gibt es nicht und steht in keiner Regelzeile | Man passt sich immer nur am eigenen Berg an, auch wenn der Weg zu Lager 1 gefährlich ist | Kein Nachbarberg in kern/Leiten | Als Wahl in die Anpassungszeile der Planung, oder in die Regelliste als offen |
 
 ## Alle Zeilen
@@ -108,11 +110,11 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K588 | ja | ja | - | massiv_01_everest ist da, Ziel-Seite Gebiet wählbar |
 | K589 | ja | ja | - | Ziel-Seite Jahr, Team-Seite Vorlagen, team_dazu, Bericht am Ende |
 | K590 | ja | ja | - | Ziel-Seite Jahr, Team-Seite Vorlagen, team_dazu, Bericht am Ende |
-| K591 |  |  |  |  |
+| K591 | Ja | - |  | Koerperregeln.cs 160 NachAnmarsch am Ausgangspunkt |
 | K592 | ja | ja | - | Ziel-Seite Jahr, Team-Seite Vorlagen, team_dazu, Bericht am Ende |
 | K593 | ja | teil | F7 | TeamWuerfeln ruft Gewuerfelt mit stufe null: der Stufenpfeil wirkt nicht auf "Random team" |
-| K594 |  |  |  |  |
-| K595 |  |  |  |  |
+| K594 | Ja | - |  | NeuerKletterer.cs 204, Startregeln.cs 40, Vorlagen.cs 13 |
+| K595 | Ja | Ja |  | Tour endet am Ausgangspunkt mit Bericht, in Läufen nachgespielt |
 | K596 | ja | ja | - | Ziel-Seite Jahr, Team-Seite Vorlagen, team_dazu, Bericht am Ende |
 | K597 | - | - | - | Blindprobe neuer Linien, keine Regel für Knöpfe; siehe K1021 |
 | K598 | ja | ja | - | Seiten Expedition und Am Berg vorhanden |
@@ -184,18 +186,18 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K664 | ja | ja | - | (S4e) Expedition-Seite "einteilen" |
 | K665 | ja | ja | - | (S4e) ExpeditionMorgen, Nachrichten nur mit Funk oder Boten |
 | K666 | teil | nein | F1 | Bergtour.SetzeUmkehrzeit entscheidet still; keine Wahl, vorher nie gezeigt |
-| K667 |  |  |  |  |
+| K667 | Ja | Halb | F22 | Auf der Expedition wird zur Uhrzeit nie gefragt |
 | K668 | ja | ja | - | Idee stammt vom Spieler, er plant |
 | K669 | teil | nein | F2 | SpielwerteGruppe.Einwand_vor_dem_Start ruft Plane mit nurIdee: Begleiter schlagen nie Wege vor |
 | K670 | ja | ja | - | Absager bleiben weg, Gründe werden gezeigt |
 | K671 | ja | nein | F3 | Gruppenergebnis.Aufgaben wird berechnet und nirgends benutzt |
 | K672 | ja | nein | F4 | Gruppenergebnis.Anfuehrer wird berechnet und nicht übernommen |
-| K673 |  |  |  |  |
+| K673 | Ja | Ja |  | Zielseite worum, Umplanen.WasJetzt, linien.json neu_ab_anteil |
 | K674 | nein | nein | F5 | Umplanen.Aenderungen, Ruhetage, Rueckschlag, FaehrtHin, ErstErkunden nie aufgerufen |
 | K675 | nein | nein | F5 | Umplanen.Aenderungen, Ruhetage, Rueckschlag, FaehrtHin, ErstErkunden nie aufgerufen |
-| K676 |  |  |  |  |
-| K677 |  |  |  |  |
-| K678 |  |  |  |  |
+| K676 | Ja | Ja |  | SpielkernSpaehen.cs 70 bis 84, Knöpfe 'Wie weiter' |
+| K677 | Ja | Ja |  | Zielseite worum, Umplanen.WasJetzt, linien.json neu_ab_anteil |
+| K678 | Ja | Ja |  | Zielseite worum, Umplanen.WasJetzt, linien.json neu_ab_anteil |
 | K679 | Ja | Ja |  | Zielseite Zeile What matters to you (SpielwerteZiel.cs 140), geht als Gewichte in die Expedition |
 | K680 | Ja | Halb | F13 | SpielwerteExpedition.cs 239/375/404; redprotoK2/lauf2 mitglied |
 | K681 | Ja | - |  | Expeditionsplaner.cs 108, ExpeditionTag.cs 343; Irrtum ist keine Wahl |
@@ -257,7 +259,7 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K737 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K738 | Ja | Nein | F22 | Leiterregeln.Aufbruch ohne Wahl |
 | K739 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
-| K740 | Nein | Nein | F23 | Krisenregeln.Ueberfaellig ohne Aufrufer |
+| K740 | ja | ja |  | ExpeditionSuche.cs SucheVermisste: Meldung berg.vermisst erst nach 1 oder 2 Tagen |
 | K741 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K742 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K743 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
@@ -281,7 +283,7 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K761 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K762 | Ja | - |  | Eichproben, kein Fund |
 | K763 | - | - |  | Geld, kein Fund |
-| K764 | Nein | Nein | F23 | Krisenregeln.Ueberfaellig ohne Aufrufer |
+| K764 | ja | ja |  | ExpeditionSuche.cs SucheVermisste: Meldung berg.vermisst erst nach 1 oder 2 Tagen |
 | K765 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K766 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K767 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
@@ -308,21 +310,21 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K788 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K789 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
 | K790 | Ja | Ja |  | kern/Leiten (Akklimatisierungsplaner, Leiterregeln, Aufbruch, Gipfelwahl, ExpeditionNot/Suche/Morgen); Wahlen über Planung, Morgenblatt und Fragen |
-| K791 |  |  |  |  |
-| K792 |  |  |  |  |
-| K793 |  |  |  |  |
-| K794 |  |  |  |  |
-| K795 |  |  |  |  |
-| K796 |  |  |  |  |
-| K797 |  |  |  |  |
+| K791 | ja | ja |  | Marsch.cs, SpielkernNotfall.cs 54-64 (Heimweg.Gehe, Boten) |
+| K792 | ja | ja |  | Marsch.cs, SpielkernNotfall.cs 54-64 (Heimweg.Gehe, Boten) |
+| K793 | ja | ja |  | Marsch.cs, SpielkernNotfall.cs 54-64 (Heimweg.Gehe, Boten) |
+| K794 | ja | ja |  | Marsch.cs, SpielkernNotfall.cs 54-64 (Heimweg.Gehe, Boten) |
+| K795 | - | - |  | Rechenprobe |
+| K796 | ja | ja |  | Gipfelwahl.SagtJa, Knopf 'melden', berg.melden_nein mit Grund |
+| K797 | ja | ja |  | Gipfelwahl.SagtJa, Knopf 'melden', berg.melden_nein mit Grund |
 | K798 |  |  |  |  |
 | K799 |  |  |  |  |
-| K800 |  |  |  |  |
-| K801 |  |  |  |  |
-| K802 |  |  |  |  |
-| K803 |  |  |  |  |
-| K804 |  |  |  |  |
-| K805 |  |  |  |  |
+| K800 | ja | ja |  | ExpeditionMorgen ZuGefaehrlich (Spielerleiter selbst), koerper.json arzt, Verletzungen.cs |
+| K801 | ja | ja |  | ExpeditionMorgen ZuGefaehrlich (Spielerleiter selbst), koerper.json arzt, Verletzungen.cs |
+| K802 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
+| K803 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
+| K804 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
+| K805 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
 | K806 |  |  |  |  |
 | K807 |  |  |  |  |
 | K808 |  |  |  |  |
@@ -340,202 +342,202 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K820 |  |  |  |  |
 | K821 |  |  |  |  |
 | K822 |  |  |  |  |
-| K823 |  |  |  |  |
+| K823 | ja | ja |  | entscheiden_am_berg.json suche |
 | K824 |  |  |  |  |
 | K825 |  |  |  |  |
 | K826 |  |  |  |  |
-| K827 |  |  |  |  |
+| K827 | ja | ja |  | Gewarnt, warnung_rufen, warnung_funk |
 | K828 |  |  |  |  |
 | K829 |  |  |  |  |
-| K830 |  |  |  |  |
+| K830 | ja | ja |  | Szenenfolge.cs, Knopf spielweise |
 | K831 |  |  |  |  |
-| K832 |  |  |  |  |
+| K832 | ja | ja |  | Szenenfolge.cs, Tourende.cs |
 | K833 |  |  |  |  |
 | K834 | ja | ja | - | (S4e) 29 Everest-Läufe: Sätze über andere nennen den Namen, Ankunft nur bei eigener Beteiligung (dazu:) |
-| K835 |  |  |  |  |
+| K835 | halb | halb | F10 | Szenen mit mehr als 4 Sätzen |
 | K836 | ja | teil | - | "Way down" zeigt deutsche Routennamen; bekannt als Fund 53 (Texte) |
 | K837 |  |  |  |  |
 | K838 |  |  |  |  |
 | K839 |  |  |  |  |
 | K840 | ja | ja | - | ereignisliste; Sturmfrage hinaus/drinnen |
-| K841 |  |  |  |  |
+| K841 | ja | ja |  | Szenenwahlen, szenen.json, Bewegung |
 | K842 | ja | ja | - | ereignisliste; Sturmfrage hinaus/drinnen |
 | K843 |  |  |  |  |
 | K844 |  |  |  |  |
 | K845 |  |  |  |  |
-| K846 |  |  |  |  |
+| K846 | ja | ja |  | Szenenwahlen, szenen.json, Bewegung |
 | K847 |  |  |  |  |
 | K848 |  |  |  |  |
-| K849 |  |  |  |  |
+| K849 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
 | K850 |  |  |  |  |
 | K851 |  |  |  |  |
 | K852 |  |  |  |  |
-| K853 |  |  |  |  |
-| K854 |  |  |  |  |
+| K853 | ja | ja |  | haken.json, Hakenbuch |
+| K854 | ja | ja |  | haken.json, Hakenbuch |
 | K855 |  |  |  |  |
 | K856 | - | - | - | Proben mit Zielzahlen, laut Auftrag kein Fund |
-| K857 |  |  |  |  |
-| K858 |  |  |  |  |
-| K859 |  |  |  |  |
-| K860 |  |  |  |  |
-| K861 |  |  |  |  |
-| K862 |  |  |  |  |
-| K863 |  |  |  |  |
-| K864 |  |  |  |  |
-| K865 |  |  |  |  |
-| K866 |  |  |  |  |
-| K867 |  |  |  |  |
-| K868 |  |  |  |  |
-| K869 |  |  |  |  |
-| K870 |  |  |  |  |
-| K871 |  |  |  |  |
-| K872 |  |  |  |  |
-| K873 |  |  |  |  |
-| K874 |  |  |  |  |
-| K875 |  |  |  |  |
-| K876 |  |  |  |  |
-| K877 |  |  |  |  |
+| K857 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
+| K858 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
+| K859 | ja | ja |  | ExpeditionTag.cs 360-376, Meinung in Szenen |
+| K860 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K861 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K862 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K863 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K864 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K865 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K866 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K867 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K868 | ja | ja |  | verfassung.json, koerper.json, Gemuet.cs Erlebt/Tag, Aufrufe in BergtourGehen, Marsch, ExpeditionTag, LeuteGesundheit |
+| K869 | - | - |  | Rechenproben |
+| K870 | - | - |  | Rechenproben |
+| K871 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K872 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K873 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K874 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K875 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K876 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
+| K877 | ja | ja |  | verfassung.json, Gemuet.cs, BergtourEntscheiden.cs 251, Meldungen berg.schreck/schock/panik |
 | K878 | - | - | - | Proben mit Zielzahlen, laut Auftrag kein Fund |
-| K879 |  |  |  |  |
-| K880 |  |  |  |  |
-| K881 |  |  |  |  |
-| K882 |  |  |  |  |
-| K883 |  |  |  |  |
-| K884 |  |  |  |  |
-| K885 |  |  |  |  |
-| K886 |  |  |  |  |
-| K887 |  |  |  |  |
-| K888 |  |  |  |  |
-| K889 |  |  |  |  |
-| K890 |  |  |  |  |
+| K879 | ja | - |  | BergtourGehen NahDaneben, Gemeinschaft |
+| K880 | ja | ja |  | Tourende.cs Todeshergang im Bericht |
+| K881 | ja | halb | F17 | Notfallregeln, Funk; auf der Expedition ohne Funk trotzdem alles sichtbar |
+| K882 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K883 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K884 | - | - |  | Rechenbeispiel oder Statistik |
+| K885 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K886 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K887 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K888 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
+| K889 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K890 | - | - |  | Rechenbeispiel oder Statistik |
 | K891 |  |  |  |  |
 | K892 |  |  |  |  |
 | K893 |  |  |  |  |
-| K894 |  |  |  |  |
-| K895 |  |  |  |  |
-| K896 |  |  |  |  |
-| K897 |  |  |  |  |
-| K898 |  |  |  |  |
-| K899 |  |  |  |  |
-| K900 |  |  |  |  |
-| K901 |  |  |  |  |
-| K902 |  |  |  |  |
-| K903 |  |  |  |  |
-| K904 |  |  |  |  |
-| K905 |  |  |  |  |
-| K906 |  |  |  |  |
-| K907 |  |  |  |  |
-| K908 |  |  |  |  |
-| K909 |  |  |  |  |
+| K894 | ja | ja |  | Teamfrage Helfen, Hilft |
+| K895 | ja | halb | F27 | Gemeinschaft.Besetzt |
+| K896 | - | - |  | Rechenbeispiel oder Statistik |
+| K897 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K898 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K899 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K900 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K901 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K902 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
+| K903 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K904 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K905 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K906 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K907 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K908 | ja | ja |  | beziehungen.json, Beziehungen.cs |
+| K909 | ja | ja |  | beziehungen.json, Beziehungen.cs |
 | K910 | - | - | - | Karriere bzw. Geld, nicht im Prototyp |
-| K911 |  |  |  |  |
+| K911 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K912 |  |  |  |  |
-| K913 |  |  |  |  |
-| K914 |  |  |  |  |
-| K915 |  |  |  |  |
-| K916 |  |  |  |  |
+| K913 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
+| K914 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
+| K915 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
+| K916 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K917 |  |  |  |  |
-| K918 |  |  |  |  |
+| K918 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K919 | nein | nein | F6 | Team-Seite zeigt fremde Fähigkeiten auf den Punkt; daten/kennen.json liest nur die Karriere |
-| K920 |  |  |  |  |
-| K921 |  |  |  |  |
-| K922 |  |  |  |  |
-| K923 |  |  |  |  |
-| K924 |  |  |  |  |
-| K925 |  |  |  |  |
-| K926 |  |  |  |  |
-| K927 |  |  |  |  |
-| K928 |  |  |  |  |
-| K929 |  |  |  |  |
-| K930 |  |  |  |  |
-| K931 |  |  |  |  |
-| K932 |  |  |  |  |
-| K933 |  |  |  |  |
-| K934 |  |  |  |  |
-| K935 |  |  |  |  |
-| K936 |  |  |  |  |
-| K937 |  |  |  |  |
-| K938 |  |  |  |  |
-| K939 |  |  |  |  |
-| K940 |  |  |  |  |
-| K941 |  |  |  |  |
-| K942 |  |  |  |  |
-| K943 |  |  |  |  |
-| K944 |  |  |  |  |
-| K945 |  |  |  |  |
+| K920 | ja | ja | F26 | Entscheidungsregeln.cs Lagenart, Szenen mit Wahlen |
+| K921 | ja | ja | F26 | Entscheidungsregeln.cs Lagenart, Szenen mit Wahlen |
+| K922 | halb | halb | F26 | kein 'anderer steigt vor' |
+| K923 | ja | ja |  | BergtourEntscheiden.cs Wahlen je Lage |
+| K924 | ja | ja |  | BergtourEntscheiden.cs Wahlen je Lage |
+| K925 | ja | ja |  | Pause, Flasche, Tabletten (BergtourHelfen.NimmTablette) |
+| K926 | ja | ja |  | BergtourEntscheiden.cs Wahlen je Lage |
+| K927 | ja | ja |  | BergtourEntscheiden.cs Wahlen je Lage |
+| K928 | ja | ja |  | Nothandlung, Notfallfrage |
+| K929 | ja | ja |  | Was.Bleiben kurz/lang, Abseilen/Umweg/Biwak |
+| K930 | ja | ja |  | Was.Bleiben kurz/lang, Abseilen/Umweg/Biwak |
+| K931 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K932 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K933 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K934 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K935 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K936 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K937 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K938 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K939 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K940 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K941 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K942 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K943 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K944 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
+| K945 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
 | K946 |  |  |  |  |
 | K947 | ja | teil | F11 | Bergtour.Rolle wird nirgends gesetzt, 6 Punkte bekommt niemand |
-| K948 |  |  |  |  |
-| K949 |  |  |  |  |
+| K948 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
+| K949 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K950 |  |  |  |  |
-| K951 |  |  |  |  |
-| K952 |  |  |  |  |
-| K953 |  |  |  |  |
-| K954 |  |  |  |  |
-| K955 |  |  |  |  |
-| K956 |  |  |  |  |
+| K951 | - | - |  | Rechenbeispiele |
+| K952 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
+| K953 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
+| K954 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
+| K955 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
+| K956 | - | - |  | Rechenbeispiele |
 | K957 |  |  |  |  |
 | K958 |  |  |  |  |
 | K959 |  |  |  |  |
 | K960 |  |  |  |  |
-| K961 |  |  |  |  |
+| K961 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
 | K962 |  |  |  |  |
-| K963 |  |  |  |  |
-| K964 |  |  |  |  |
-| K965 |  |  |  |  |
-| K966 |  |  |  |  |
-| K967 |  |  |  |  |
-| K968 |  |  |  |  |
-| K969 |  |  |  |  |
-| K970 |  |  |  |  |
-| K971 |  |  |  |  |
-| K972 |  |  |  |  |
-| K973 |  |  |  |  |
-| K974 |  |  |  |  |
-| K975 |  |  |  |  |
-| K976 |  |  |  |  |
-| K977 |  |  |  |  |
-| K978 |  |  |  |  |
-| K979 |  |  |  |  |
-| K980 |  |  |  |  |
+| K963 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
+| K964 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
+| K965 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
+| K966 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
+| K967 | - | - |  | Rechenbeispiele |
+| K968 | ja | ja |  | entscheiden_am_berg.json, Umplanen.WasJetzt, Nothandlung |
+| K969 | ja | ja |  | entscheiden_am_berg.json, Umplanen.WasJetzt, Nothandlung |
+| K970 | ja | ja |  | entscheiden_am_berg.json, Umplanen.WasJetzt, Nothandlung |
+| K971 | ja | ja |  | entscheiden_am_berg.json, Umplanen.WasJetzt, Nothandlung |
+| K972 | ja | ja |  | entscheiden_am_berg.json, Umplanen.WasJetzt, Nothandlung |
+| K973 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K974 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K975 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K976 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K977 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K978 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K979 | ja | ja |  | suche_vermisst, suche_verirrt, verirren, Flaschenplan-Wahl |
+| K980 | ja | ja |  | Szenenwahlen, Stimme |
 | K981 | ja | - | - | Proben; Projektprüfung zu den zehn Lagen vorhanden, Regeln einzeln nachgerechnet |
 | K982 | ja | - | - | Proben; Projektprüfung zu den zehn Lagen vorhanden, Regeln einzeln nachgerechnet |
 | K983 | ja | - | - | Proben; Projektprüfung zu den zehn Lagen vorhanden, Regeln einzeln nachgerechnet |
-| K984 |  |  |  |  |
+| K984 | ja | ja |  | verschollen.json, Verschollene.cs, ZeitthemaBerg.cs 255 |
 | K985 | ja | - | F12 | Verschollene.FernVorbei ruft nur eine Prüfung auf, im Spiel nie |
-| K986 |  |  |  |  |
-| K987 |  |  |  |  |
-| K988 |  |  |  |  |
-| K989 |  |  |  |  |
+| K986 | ja | ja |  | verschollen.json, Verschollene.cs, ZeitthemaBerg.cs 255 |
+| K987 | ja | ja |  | verschollen.json, Verschollene.cs, ZeitthemaBerg.cs 255 |
+| K988 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K989 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K990 |  |  |  |  |
-| K991 |  |  |  |  |
-| K992 |  |  |  |  |
+| K991 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K992 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K993 |  |  |  |  |
 | K994 |  |  |  |  |
 | K995 |  |  |  |  |
 | K996 |  |  |  |  |
-| K997 |  |  |  |  |
-| K998 |  |  |  |  |
-| K999 |  |  |  |  |
+| K997 | halb | nein | F28 | LegeTeamAnDerWandAn ohne Aufrufer |
+| K998 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K999 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1000 |  |  |  |  |
 | K1001 |  |  |  |  |
 | K1002 |  |  |  |  |
 | K1003 |  |  |  |  |
 | K1004 |  |  |  |  |
 | K1005 |  |  |  |  |
-| K1006 |  |  |  |  |
+| K1006 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1007 |  |  |  |  |
 | K1008 |  |  |  |  |
 | K1009 |  |  |  |  |
-| K1010 |  |  |  |  |
-| K1011 |  |  |  |  |
-| K1012 |  |  |  |  |
-| K1013 |  |  |  |  |
-| K1014 |  |  |  |  |
+| K1010 | - | - |  | Beispieltabelle |
+| K1011 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K1012 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K1013 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K1014 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1015 |  |  |  |  |
-| K1016 |  |  |  |  |
-| K1017 |  |  |  |  |
-| K1018 |  |  |  |  |
+| K1016 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
+| K1017 | ja | ja |  | Tourwertung.cs, Wertregeln.cs, Leistung.cs, Linienplanung |
+| K1018 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1019 |  |  |  |  |
 | K1020 | ja | - | - | Kartenbau waende_sperren und Linienvorschlag; Blindprobe kein Knopf |
 | K1021 | ja | - | - | Kartenbau waende_sperren und Linienvorschlag; Blindprobe kein Knopf |
@@ -546,32 +548,32 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K1026 |  |  |  |  |
 | K1027 |  |  |  |  |
 | K1028 |  |  |  |  |
-| K1029 |  |  |  |  |
-| K1030 |  |  |  |  |
-| K1031 |  |  |  |  |
-| K1032 |  |  |  |  |
+| K1029 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
+| K1030 | ja | ja | F7 | SpielwerteTour.cs 44, Teamwahl |
+| K1031 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
+| K1032 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
 | K1033 |  |  |  |  |
 | K1034 |  |  |  |  |
 | K1035 |  |  |  |  |
 | K1036 |  |  |  |  |
 | K1037 |  |  |  |  |
 | K1038 |  |  |  |  |
-| K1039 |  |  |  |  |
-| K1040 |  |  |  |  |
-| K1041 |  |  |  |  |
+| K1039 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
+| K1040 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1041 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
 | K1042 |  |  |  |  |
 | K1043 |  |  |  |  |
-| K1044 |  |  |  |  |
-| K1045 |  |  |  |  |
-| K1046 |  |  |  |  |
-| K1047 |  |  |  |  |
-| K1048 |  |  |  |  |
-| K1049 |  |  |  |  |
-| K1050 |  |  |  |  |
-| K1051 |  |  |  |  |
-| K1052 |  |  |  |  |
+| K1044 | ja | - |  | Speichert, ExpeditionSuche.cs |
+| K1045 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
+| K1046 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
+| K1047 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
+| K1048 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1049 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1050 | halb | nein | F28 | LegeTeamAnDerWandAn ohne Aufrufer |
+| K1051 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1052 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1053 |  |  |  |  |
-| K1054 |  |  |  |  |
-| K1055 |  |  |  |  |
-| K1056 |  |  |  |  |
+| K1054 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1055 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
+| K1056 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1057 |  |  |  |  |
