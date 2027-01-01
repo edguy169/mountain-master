@@ -397,3 +397,11 @@ EICHEN-N ist angenommen. Gedreht wird weiter nichts, und gemessen wird erst, wen
 
 Danach der nächste Schritt, eigener Auftrag: neue Karten messen, Flicken herausnehmen, messen, drehen.
 Bericht `spiel/BERICHT_EICHEN_O.md`.
+
+# EICHEN-P, Flaschen für jeden einzeln (Auftraggeber, 01.01.2027, 22:20, Chat S4e, nach EICHEN-O, vor der großen Messung)
+
+Ersetzt in EICHEN-O die Punkte 2 und 3 zu den Flaschen.
+
+1. **Gemischte Teams gehen.** Jeder entscheidet für sich, auch der Spieler. Der Leiter plant Flaschen und Lasten für die, die welche nehmen. Er kann es jemandem ausreden oder verbieten, nach seinem Charakter und dem Vertrauen.
+2. **Wer ohne geht,** geht möglichst mit anderen ohne in einer Seilschaft, weil das Tempo sonst nicht passt. Ob er im Notfall eine Flasche bekommt, hängt daran, ob oben eine übrig ist.
+3. **Ab wann jemand ohne geht.** Untergrenze ab 8.400 m ist Höhe 8 und Ausdauer 8 (Konzept), darunter Höhe 6 (ANNAHME). Die Untergrenze ist nicht die sichere Seite: Mit 8 kommen laut Probe im Konzept 74 von 100 heil zurück, mit 9 sind es 93. Jeder vergleicht dieses Risiko mit der eigenen Grenze aus seinem Charakter. Waghalsige gehen schon mit 8, die meisten erst mit 9, Vorsichtige nehmen auch dann eher die Flasche. Kein eigener neuer Wert dafür, es gelten die vorhandenen Grenzen. In der Expedition und beim Planen dieselbe Regel.

@@ -45,3 +45,16 @@ Dazu: Versicherung zurückzahlen, solange noch niemand abgereist ist (Frage 3). 
 ## Fertig heißt
 
 Jeder Punkt behoben oder mit Grund offen, die Probe aus dem Bericht läuft jetzt richtig, dazu feste Prüfungen je Gruppe. Eine Karriere von 1963 bis 2000 ohne Absturz. Bericht `spiel/BERICHT_WM_BEHEBEN_A.md` oder `_B.md` mit einer Zeile je Nummer.
+
+# Teil C, eigenes Team auf fremder Genehmigung ganz bauen (Auftraggeber, 01.01.2027, 22:20, Chat noch offen)
+
+Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit eigenem Plan schließt sich einer großen Expedition an.
+
+**Gebaut (Betreuer, nachgesehen):** Den Leiter anschreiben und mit eigenem Team fragen (`Einladen.cs`), sein Ja oder Nein (`PlanungMitkommen.cs`, `NimmtEigenesTeam`), die Genehmigung mitbenutzen und die Gebühr teilen (`Genehmigungen.cs`, `UnterDach`). Das Team bleibt eine eigene Fahrt mit eigenem Plan.
+
+**Fehlt, soweit zu sehen:**
+1. **Was man ausmacht:** Geld oder Hilfe, Hilfe bis wohin, was man mitbenutzt (Basislager, Lager, Fixseile), wer zuerst zum Gipfel darf. Als Angebot und Gegenangebot, von beiden Seiten.
+2. **Am Berg gilt es:** zuerst die Hilfe, danach entscheidet das Team selbst. Wer vorher losgeht, bricht sein Wort. Lager und Seile sind ohne neue Frage frei, soweit ausgemacht. Eigener Entschluss zu Flaschen.
+3. **Andere tun es auch:** untereinander, und sie fragen den Spieler, wenn er die Genehmigung hat. Auch weit weg vom Spieler benutzen sie dann Lager und Seile der großen Expedition (heute benutzen ferne Teams fremde Lager nie, `Fern/Bergzustand.cs`).
+4. **Höchstzahl, erlaubte Berge und Routen** der Genehmigung gelten für beide zusammen. Prüfen, ob das schon so ist.
+5. Der Spieler kann von sich aus fragen, nicht nur, wenn die Frage aufgeht. Prüfen.
