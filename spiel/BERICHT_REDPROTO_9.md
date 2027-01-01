@@ -75,6 +75,10 @@ Vorschlag: bei Gleichheit den Nachnamen mit nennen.
 
 ![](redproto9/bilder/F08_zwei_krzysztof.jpg)
 
+Auch unter den Hochträgern am Makalu stehen zwei „Gang“ und zwei „Guangming“ nebeneinander im Fenster „Who does what today?“.
+
+![](redproto9/bilder/F08_zwei_gang.jpg)
+
 ### 9. Tour startet, obwohl niemand vorsteigen kann (B)
 Startzahl 6 (tour_allein). Beim Packen steht „Ready for the camps“. Gleich nach dem Start heißt es, so komme man nicht weiter, Eisklettern 3 sei nötig und der Beste habe 2.
 Vorschlag: das schon vor dem Start sagen.
@@ -209,6 +213,12 @@ Vorschlag: ein eigener Satz, zum Beispiel ob der Ordner schreibgeschützt oder v
 
 ![](redproto9/bilder/F30_speichern_meldung.jpg)
 
+Beim Laden ist es ähnlich (kaputte Dateien von Hand erzeugt). Bei einem halben Spielstand steht auf der Startseite „line 1, position 69031, Expected end of string … BytePositionInLine: 69030“. Fehlt ein Teil, steht ein innerer Name da („one part is missing (szenen_lager)“). Und jedes Mal heißt es „The running game stays as it is“, obwohl auf der Startseite gar kein Spiel läuft. Bei kaputten Einstellungen erscheint derselbe Rechnertext.
+
+![](redproto9/bilder/F30_laden_halb.jpg)
+
+![](redproto9/bilder/F30_laden_kaputt.jpg)
+
 ### 31. „Fehlt in den Rucksäcken“ sagt nicht, bei wem (C)
 Legt man die Steigklemmen eines Partners ins Basislager, steht nur „Steigklemmen. Damit steigt ihr an den Fixseilen hinauf.“ Man selbst hat welche, also muss man die Karten durchsehen.
 Vorschlag: den Namen mit nennen.
@@ -310,6 +320,10 @@ Auf der Seite Expedition läuft bei einem langen Routennamen die Höhenlinie der
 
 ![](redproto9/bilder/F43_routenname_ueber_hoehenbild.jpg)
 
+Auch der Knopf „In 3D ansehen“ liegt auf einer Beschriftung (The Titan, die Höhe am Standort ist nicht lesbar).
+
+![](redproto9/bilder/F43_knopf_ueber_hoehe.jpg)
+
 ### 44. Planung zeigt acht Gesichter für neun Leute und bei den Rollen ein Gesicht ohne Wort (C)
 Startzahl 1, Mount Everest mit neun Leuten, Seite Planung. Bei „Who“ stehen neun Namen und acht Gesichter. Bei „Roles“ steht nur ein Gesicht, ohne Namen und ohne Rolle. Wer was ist, sieht man erst nach „Change“.
 Vorschlag ist, bei den Rollen „Name, Rolle“ zu schreiben und bei mehr als acht Leuten „und weitere“ hinter die Gesichter zu setzen.
@@ -323,6 +337,10 @@ Erwartet war, dass die Meldung oder die Zeile bei seinem Namen den Grund nennt (
 Ursache offen.
 
 ![](redproto9/bilder/F45_kann_nicht_allein_ausgeruht.jpg)
+
+Dasselbe bei Höhenkrankheit. Martin ist laut Text krank („altitude sickness (mild)“), oben und im Team steht trotzdem „rested“.
+
+![](redproto9/bilder/F45_krank_ausgeruht.jpg)
 
 ### 46. Ein langer Routenname ragt aus seinem Kasten (C)
 Seite Team, Auswahl der Route für ein zweites Team (Piz Bernina). Der Name läuft über drei Zeilen und steht oben und unten über den Rand des Kastens hinaus.
@@ -338,6 +356,10 @@ Dasselbe bei der Rettung (Everest, Suche). Die beiden Verletzten, um die es gera
 
 ![](redproto9/bilder/F47_zustand_aus_dem_bild.jpg)
 ![](redproto9/bilder/F47_rettung_namen_weg.jpg)
+
+Unterwegs ohne Klettern schreibt sich der Zustand quer über den Nachbarn, beides ist nicht mehr lesbar.
+
+![](redproto9/bilder/F47_text_ueber_name.jpg)
 
 ### 48. „Am Berg“ steht leer in „Wer macht heute was?“ (C)
 Die linke Spalte hat nur die Überschrift, darunter nichts und kein Satz, warum.
@@ -371,6 +393,30 @@ Erwartet war zurück zu „The summit“. Alle anderen geprüften Pfeile gehen i
 Im Programm zählt dieser eine Eintrag immer um eins hoch, egal welcher Pfeil gedrückt wird (`kern/Seiten/Spiel/SpielwerteZiel.cs`, Fall „worum“).
 
 ![](redproto9/bilder/F52_pfeil_links.jpg)
+
+### 53. Im Bericht steht unter „selbst entschieden“, was die anderen wollten (C)
+Die Überschrift heißt „What you decided on your own, and why“. Darunter steht „Around 9 am (Turn back). The others wanted it that way.“
+Erwartet war, dass dort nur eigene Entscheidungen stehen oder die Überschrift „Was unterwegs entschieden wurde“ sagt.
+
+![](redproto9/bilder/F53_selbst_entschieden.jpg)
+
+### 54. „Stays at Starting point“ (C)
+Seite Packen, dritter Kasten. „Starting“ steht mitten im Satz groß und ohne „the“. Auf Deutsch stimmt es („Ausgangspunkt, bleibt hier“).
+Erwartet war „Stays at the starting point“.
+
+![](redproto9/bilder/F54_starting_point.jpg)
+
+### 55. Der Kranke darf Lasten tragen, aber nicht trainieren (C)
+Martin hat Höhenkrankheit. Im Fenster „Who does what today?“ sind „Train“ und „A short climb nearby“ grau mit „Not while sick or hurt.“. Gleichzeitig bietet dasselbe Fenster ihm „Carry loads, Camp 1“ (etwa 18 Stunden, allein) und „Move up to camp“ an.
+Vielleicht Absicht. Für den Spieler sieht es falsch aus, weil nirgends steht, warum Lasten tragen krank gehen soll.
+
+![](redproto9/bilder/F55_krank_lasten.jpg)
+
+### 56. Laden tut nichts und sagt nichts (C)
+Fehlt im Spielstand der ganze Inhalt (von Hand erzeugt), bleibt man nach „Load“ auf der Startseite und es erscheint keine Meldung.
+Erwartet war ein Satz, dass der Spielstand beschädigt ist, wie bei den anderen Schäden.
+
+![](redproto9/bilder/F56_laden_still.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 
