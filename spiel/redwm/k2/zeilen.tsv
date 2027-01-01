@@ -31,3 +31,24 @@ K	rechnet	spieler	nachweis	notiz
 454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
 456	ja	halb (Figur sagt den Satz zu den Griffen nicht)	Welt/Wissensregeln.cs:119	Fund N-GRIFFSATZ
 457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
+471	ja	halb (als Leiter keine Wahl der Art beim Einladen)	Expeditionen/Einladen.cs:34 Ueblich, LadeEin; Seiten/Karriere/LeitenSeite.cs:37	Fund N-BEDINGUNG
+472	ja	ja (Gäste als Frage)	Geld/GeldFahrt.cs:98-126	
+473	ja	bekannt (AUFTRAG_WM_BEHEBEN Teil C)	Planung/PlanungMitkommen.cs:168	
+474	ja	ja (Knopf Mitfragen auf der Genehmigungsseite)	Seiten/Karriere/GenehmigungSeite.cs:43	
+482	halb	halb (Gründe sieht man auch bei Fremden)	Seiten/Karriere/LeitenSeite.cs:37	Grund nicht erst ab Sympathie 68
+485	ja	halb (nur als Eingeladener, nicht als Leiter)	Expeditionen/Einladen.cs:95-190	Fund N-BEDINGUNG
+486	ja	halb (Leiter kann nichts versprechen)	Expeditionen/Einladen.cs:39-43	Fund N-BEDINGUNG
+487	ja	ja	Expeditionen/Einladen.cs:158	
+488	ja	entfällt	Leiten/ExpeditionMorgen.cs:216,251	
+491	ja	ja (Meldung je Geber)	Geld/GeldGeber.cs:419 TopfZurueck	
+492	ja	halb (Umbuchen geschieht von selbst mit Gebühr)	Expeditionen/Genehmigungen.cs:154	
+495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
+503	ja	ja	Beziehungen/Tricks.cs Beschuldige	
+517	ja	entfällt (Warnung beim Planen über Worte)	Beziehungen/Privatleben.cs MonatMitPartner	nur gelesen, nicht nachgerechnet
+521	ja	entfällt	daten/geld.json kind_unterhalt; Geld/GeldHaushalt.cs:77	nur gelesen
+526	ja	ja (Frage mitkommen)	Beziehungen/Privatleben.cs:625-645 PostenFuer	
+541	halb	fehlt: kein Kredit aufs Haus wählbar	Geldstufe.KreditAufsHaus wird nirgends erzeugt (Planung/PlanungSaison.cs:77)	Fund N-HAUS
+546	fehlt	fehlt: am Berg kein Knopf für die Frage	Seiten/Karriere/FamilieSeite.cs:37 ist der einzige Weg	Fund N-ANTRAG
+549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
+550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
+551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
