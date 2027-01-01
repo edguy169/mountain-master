@@ -147,8 +147,8 @@ public sealed partial class Spielwerte
     private string MarschAmZiel(Karrierewelt k, Marsch m)
     {
         if (m.Heimwaerts) return KarriereZurueck(); if (MeineFahrt is not { } f) return KarriereAbgebrochen();
-        // Wer unterwegs aufgeben musste oder gestorben ist, klettert nicht mehr mit
-        foreach (var l in m.Leute.Where(l => !l.M.Lebt || l.Aufgegeben)) _z.Teams[0].Leute.Remove(l.Nummer); if (!m.Leute.Any(l => l.Nummer == k.Spieler && l.M.Lebt && !l.Aufgegeben) || _z.Teams[0].Leute.Count == 0) { _kern.KarriereImBasislager(); return KarriereFertig(Bergergebnis.Umgekehrt); }
+        // Wer unterwegs aufgeben musste, gestorben ist oder verletzt ankommt, klettert nicht mehr mit. Im Basislager einer Expedition erholt er sich (FIX-14, Punkte 1 bis 3)
+        foreach (var l in m.Leute.Where(l => !l.M.Lebt || l.Aufgegeben || !MitLagern && l.Nummer != k.Spieler && Kern.Notfall.Rueckkehr.Von(l.M.Koerper) != Kern.Notfall.Verbleib.Bereit)) _z.Teams[0].Leute.Remove(l.Nummer); if (!m.Leute.Any(l => l.Nummer == k.Spieler && l.M.Lebt && !l.Aufgegeben) || _z.Teams[0].Leute.Count == 0) { _kern.KarriereImBasislager(); return KarriereFertig(Bergergebnis.Umgekehrt); }
         if (_z.Teams[0].Leute.Count > 1 && _z.Stil is Bergstil.Allein or Bergstil.AlleinOhneSeil) _z.Stil = Bergstil.Alpinstil; return AnDenFuss(k, f);
     }
 

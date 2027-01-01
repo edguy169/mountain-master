@@ -163,7 +163,7 @@ internal sealed class Fernlauf
         }
         Anlaesse(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
         a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; if (e.Berg.OhneGipfel) a.Oben = Array.Empty<int>(); a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
-        if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) a.Gipfeltag = null;
+        if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) { a.Gipfeltag = null; a.Grund = e.Umgekehrt.LastOrDefault(); }
         foreach (var t in e.Leute) if (!t.Hochtraeger && t.M.Lebt) { Koerperlich(a, t.M, a.Ende); } foreach (var (wer, was) in lernt.Fertig()) if (e.Leute.Any(t => t.Nummer == wer && t.M.Lebt)) Merke(wer, was); a.SahAlles = e.Leute.Where(t => !t.Hochtraeger && t.M.Lebt && t.WarOben).Select(t => t.Nummer).ToArray();
         // Was sie am Berg lassen, kommt erst dazu, wenn sie fertig sind, denn sie rechnen neben den anderen her
         var b = _k.Blatt!; int Um(int f) => b.AufKarte[f]; a.Haken = Bergzustand.HakenDazu(hakenVorher, _k.Unterwegs.Rechnung.Stecken.Speichern()); a.Seile = Bergzustand.SeileUm(Bergzustand.SeileAb(_k.Unterwegs.Fixseile.Speichern(), seilVorher), Um);

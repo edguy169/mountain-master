@@ -30,6 +30,17 @@ public sealed class Entscheidung
         return Math.Min(100, g * R.Schlimmer(p.Energie, p.Verfassung, p.Verletzt));
     }
 
+    /// <summary>Was ihm daran am meisten Sorgen macht, mit denselben Punkten wie in <see cref="Gefahr"/>. Nur zum Erzählen, "geht_gut" heißt, nichts davon (TEXTWERTE).</summary>
+    public string Sorge(Person p, Moeglichkeit m, IReadOnlyList<Person>? gruppe = null)
+    {
+        double andere = 0; if (gruppe is not null) for (int i = 0; i < gruppe.Count; i++) if (!ReferenceEquals(gruppe[i], p)) andere = Math.Max(andere, R.Andere(gruppe[i].WieSchlimm));
+        string was = "geht_gut"; double beste = 0; void Zaehle(string w, double punkte) { if (punkte > beste) (was, beste) = (w, punkte); }
+        Zaehle("gefaehrlich", R.Chance(m.Chance)); Zaehle("zu_schwer", m.Summe is double s ? R.JePunktZuSchwer * Math.Max(0, -s) + R.JeFehlversuch * m.Fehlversuche : 0); Zaehle("wetter", R.Wetter(m.Wetter)); Zaehle("kraft", Math.Max(R.Rueckweg(m.Rueckweg), p.Energie < 25 ? R.Rueckweg(1) : 0)); Zaehle("zu_spaet", m.Nacht ? R.Nacht : 0);
+        Zaehle("unfall", R.Verletzung(p.Verletzt)); Zaehle("kaelte", R.Kaelte(Math.Max(p.Kalt, m.KaltDanach))); Zaehle("krank", Math.Max(R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach)), R.HoeheOben(m.KrankOben))); Zaehle("andere", andere); Zaehle("vorrat", (m.ReichtNicht ? R.ReichtNicht : 0) + (m.VorratKnapp ? R.VorratKnapp : 0)); Zaehle("weg_weit", m.WegWeit ? R.WegWeit : 0); return was;
+    }
+    /// <summary>Alle Wörter, die <see cref="Sorge"/> gibt.</summary>
+    public static readonly string[] Sorgen = { "geht_gut", "gefaehrlich", "zu_schwer", "wetter", "kraft", "zu_spaet", "unfall", "kaelte", "krank", "andere", "vorrat", "weg_weit" };
+
     /// <summary>Wie viel Gefahr er für dieses Ziel in Kauf nimmt.</summary>
     public double Grenze(Person p, Zielumstand z)
     {

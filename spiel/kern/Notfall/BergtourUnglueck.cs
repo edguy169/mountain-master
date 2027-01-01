@@ -52,7 +52,7 @@ public sealed partial class Bergtour
         var aussicht = Chance(u, frei.Count) is var c && c >= .5 ? HilfeAussicht.Gut : c >= .1 ? HilfeAussicht.Gering : HilfeAussicht.Keine; double h = Math.Max(.1, Dauert(u, frei.Count) / 60);
         var droht = frei.Count > 0 ? V.Bleiben(frei, g.Feld, g.Jetzt, h) : Array.Empty<double>(); var machen = new List<Mitglied>(); for (int i = 0; i < frei.Count; i++) if (fragt && frei[i] == ich ? wahl != Nothandlung.InSicherheit : E.Gefahr(frei[i].Jetzt(g.Jetzt), Dabei(g, droht[i])) <= E.GrenzeRettung(frei[i].Jetzt(g.Jetzt), frei[i].Naehe(opfer.Nummer), frei[i].Ziel, aussicht == HilfeAussicht.Keine ? HilfeAussicht.Gering : aussicht)) machen.Add(frei[i]);
         bool ruft = fragt ? wahl == Nothandlung.HilfeRufen : machen.Count >= 3 || machen.Count == 1 && u.Art == Unglueckart.Spalte; var nahe = ruft ? InRufweite(g) : new(); double erst = wahl == Nothandlung.ErstSchauen || ruft && machen.Count == 1 ? Rettung!.Regeln.ErstWartenStunden * 60 : 0;
-        if (ruft) Melde(g, nahe.Count > 0 ? "berg.rufen_gehoert" : "berg.rufen_ohne_antwort");
+        if (ruft) Melde(g, nahe.Count > 0 ? "berg.rufen_gehoert" : "berg.rufen_ohne_antwort").Mit(("leute", nahe.Count > 0 ? nahe.Count : null), ("minuten", nahe.Count > 0 ? (int)Math.Ceiling(nahe.Min(n => n.Minuten)) : null));
         if (u.Art == Unglueckart.Lawine) GrabeAus(g, u, machen, nahe, erst);
         else if (u.Art == Unglueckart.Spalte) { if (erst > 0) Vor(g, erst / 60); if (machen.Count == 0) Geht(); if (opfer.Lebt) AusDerSpalte(g, opfer, new Unfall(Unfallursache.Spalte, u.Opfer[0].Folge, u.TiefeM, u.Gehalten, InDerSpalte: true), machen.Concat(nahe.Select(x => x.Wer)).ToArray()); }
         else Hinunter(g, u, opfer, machen, erst, wahl);
@@ -84,22 +84,22 @@ public sealed partial class Bergtour
     /// <summary>Suchen und graben (P72). Die flach Liegenden zuerst, einer nach dem anderen, und wer später dazukommt, hilft ab dann mit.</summary>
     private void GrabeAus(Berggruppe g, Unglueck u, List<Mitglied> wer, List<(Mitglied Wer, double Minuten)> nahe, double erst)
     {
-        double minuten = erst; if (wer.Count + nahe.Count > 0) Melde(g, "berg.graben"); var aus = new List<(Mitglied M, Unfallfolge Folge, int? Retter)>();
-        foreach (var o in u.Opfer.OrderBy(o => o.Lage)) { var m = g.Leute.First(l => l.Nummer == o.Wer); if (!m.Lebt) continue; var da = wer.Concat(nahe.Where(n => n.Minuten <= minuten + 1e-9 || wer.Count == 0).Select(n => n.Wer)).ToList(); if (wer.Count == 0 && nahe.Count > 0) minuten = Math.Max(minuten, nahe.Min(n => n.Minuten)); var (f, r) = _u.Grabe(m.Geher, o.Lage, o.Folge, da.Select(l => l.Geher).ToList(), _w, ref minuten, !o.Schlaeft); aus.Add((m, f, r)); }
+        double minuten = erst; if (wer.Count + nahe.Count > 0) Melde(g, "berg.graben").Mit(("leute", wer.Count + nahe.Count), ("verschuettete", u.Opfer.Count)); var aus = new List<(Mitglied M, Unfallfolge Folge, int? Retter)>(); var dauer = new List<double>(); var lag = new List<Verschuettung>();
+        foreach (var o in u.Opfer.OrderBy(o => o.Lage)) { var m = g.Leute.First(l => l.Nummer == o.Wer); if (!m.Lebt) continue; var da = wer.Concat(nahe.Where(n => n.Minuten <= minuten + 1e-9 || wer.Count == 0).Select(n => n.Wer)).ToList(); if (wer.Count == 0 && nahe.Count > 0) minuten = Math.Max(minuten, nahe.Min(n => n.Minuten)); var (f, r) = _u.Grabe(m.Geher, o.Lage, o.Folge, da.Select(l => l.Geher).ToList(), _w, ref minuten, !o.Schlaeft); aus.Add((m, f, r)); dauer.Add(minuten); lag.Add(o.Lage); }
         var danach = new List<Action>(); if (erst > 0) Vor(g, erst / 60); Droht(g, wer.Where(l => l.Lebt).ToArray(), (minuten - erst) / 60, danach); Vor(g, (minuten - erst) / 60);
         foreach (var (m, f, r) in aus)
         {
             if (!m.Lebt) continue; if (f == Unfallfolge.Tot) { int vorher = Verletzt(m.Koerper); var x = new Unfall(Unfallursache.Lawine, f, 0, false); _k.Verunglueckt(m.Koerper, x, _w, Meldungen, m.Geher.Ausstattung.Hat(Teil.Helm)); Pruefe(g, m, vorher, danach); }
-            else if (r is { } retter) Melde(g, "berg.ausgegraben", new[] { retter, m.Nummer }); else Melde(g, "berg.lawine_obenauf", new[] { m.Nummer });
+            else { int nr = aus.FindIndex(x => x.M == m); var wie = new (string, object?)[] { ("minuten", Math.Max(1, (int)Math.Round(dauer[nr]))), ("lage", lag[nr]), ("folge", f), ("leute", wer.Count + nahe.Count) }; if (r is { } retter) Melde(g, "berg.ausgegraben", new[] { retter, m.Nummer }).Mit(wie); else Melde(g, "berg.lawine_obenauf", new[] { m.Nummer }).Mit(wie); }
         }
-        foreach (var d in danach) d(); if (wer.Count == 0 && KannHelfen(g, u) is { Count: > 0 } sahen) foreach (var l in sahen) if (nahe.Count == 0) { var (m, _, _) = aus[0]; Melde(g, "berg.zurueckgelassen", new[] { l.Nummer, m.Nummer }); Erlebe(g, l, Erlebnis.Zurueckgelassen, 0, m); var z = Rettung!.Regeln.HatZurueckgelassen; if (m.Lebt) { Rettung.Denkt?.Invoke(m.Nummer, l.Nummer, z.Vertrauen, z.Sympathie); Rettung.Merkt?.Invoke(new(m.Nummer, l.Nummer, Berganlassart.Zurueckgelassen)); } }
+        foreach (var d in danach) d(); if (wer.Count == 0 && KannHelfen(g, u) is { Count: > 0 } sahen) foreach (var l in sahen) if (nahe.Count == 0) { var (m, _, _) = aus[0]; Melde(g, "berg.zurueckgelassen", new[] { l.Nummer, m.Nummer }).Mit(("lebt", m.Lebt), ("hoffnung", m.Lebt)); Erlebe(g, l, Erlebnis.Zurueckgelassen, 0, m); var z = Rettung!.Regeln.HatZurueckgelassen; if (m.Lebt) { Rettung.Denkt?.Invoke(m.Nummer, l.Nummer, z.Vertrauen, z.Sympathie); Rettung.Merkt?.Invoke(new(m.Nummer, l.Nummer, Berganlassart.Zurueckgelassen)); } }
     }
 
     /// <summary>Er ist aus ihrem Blick gestürzt. Was mit ihm ist, sehen sie erst, wenn sie bei ihm sind. ANNAHME: Hinunter geht es so schnell wie beim Ablassen (P72).</summary>
     private void Hinunter(Berggruppe g, Unglueck u, Mitglied opfer, List<Mitglied> wer, double erst, Nothandlung wahl)
     {
-        var danach = new List<Action>(); if (erst > 0) Vor(g, erst / 60); if (wer.Count > 0) { double h = Dauert(u, wer.Count) / 60; Droht(g, wer.Where(l => l.Lebt).ToArray(), h, danach); Vor(g, h); Melde(g, "berg.bei_ihm", new[] { wer.FirstOrDefault(l => l.Lebt)?.Nummer ?? wer[0].Nummer, opfer.Nummer }); }
-        if (u.TotErst is not null) Melde(g, "berg.tot", new[] { opfer.Nummer }, new object[] { opfer.Koerper.Ursache }); foreach (var d in danach) d();
+        var danach = new List<Action>(); if (erst > 0) Vor(g, erst / 60); if (wer.Count > 0) { double h = Dauert(u, wer.Count) / 60; Droht(g, wer.Where(l => l.Lebt).ToArray(), h, danach); Vor(g, h); Melde(g, "berg.bei_ihm", new[] { wer.FirstOrDefault(l => l.Lebt)?.Nummer ?? wer[0].Nummer, opfer.Nummer }).Mit(("meter", u.TiefeM), ("minuten", Math.Max(1, (int)Math.Round(h * 60))), ("lebt", opfer.Lebt), ("kann", opfer.Lebt ? opfer.Koerper.Gehen.Kann : null)); }
+        if (u.TotErst is not null) Melde(g, "berg.tot", new[] { opfer.Nummer }, new object[] { opfer.Koerper.Ursache }).Mit(("meter", u.TiefeM), ("sofort", false)); foreach (var d in danach) d();
         if (opfer.Lebt && wer.Count == 0 && g.Not is null) Hilfe(g, opfer);
     }
 }

@@ -153,7 +153,7 @@ public sealed class Berggruppe
     /// <summary>Ist das der Gipfelgang einer Expedition? Dann nehmen die ihre Flasche, die es so geplant haben.</summary>
     public bool Gipfeltag { get; init; }
     /// <summary>Sie sind nicht mehr auf der Linie. Ob sie es schon gemerkt haben, steht daneben (P170, Den Weg wiederfinden).</summary>
-    internal bool Verirrt, VerirrtGemerkt, HalbeRationen;
+    internal bool Verirrt, VerirrtGemerkt, HalbeRationen; internal DateTime? VerirrtSeit;          // nur zum Erzählen, wie viel Zeit es gekostet hat
     /// <summary>Sind die Nächte geplant? Entscheidet der Spieler selbst, erst wenn er sie seiner Figur überlässt (FIX-13, Fund 10). Über die Gründe aus <see cref="Bergtour"/>.Aus wird er einmal gefragt (Fund 38).</summary>
     internal bool NaechteGeplant, AusGefragt;
     /// <summary>Beim Speichern war eine Frage offen. Nach dem Laden kommt genau sie wieder, ohne dass vorher noch einmal gewürfelt wird.</summary>

@@ -141,7 +141,7 @@ public sealed partial class Spielwerte
         switch (was)
         {
             // Wer seit gestern krank ist oder verletzt zurückkam, bleibt da. Man sieht es, bevor man losgeht
-            case Los: if (WerFehlt()) { StelleTour(tag, false); return Seitennamen.Expedition; } return GehLos();
+            case Los: if (WerFehlt()) { StelleTour(tag, false); return Seitennamen.Expedition; } return AlleinVorDerDaemmerung(g) is null ? GehLos() : Frage(NachtLos);
             case Warten: t.WarteUnten(g, 1); break;
             case Anpassen: PasseAn(); break;
             case Glas: case Zuschauen: var (_, klar) = t.Spaehe(g, was == Glas ? Spaehart.Fernglas : Spaehart.Zuschauen); _t.Tagebuch.Add(new(tag, 12, T(klar > 0 ? was == Glas ? "seite.spiel_tag_fernglas" : "seite.spiel_tag_zugeschaut" : "seite.spiel_tag_nichts_gesehen"))); break;
@@ -446,6 +446,7 @@ public sealed partial class Spielwerte
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T(_kern.KeinPlan switch { Planhindernis.ZuGefaehrlich => "seite.spiel_keine_lager_gefahr", Planhindernis.ZuWeit => "seite.spiel_keine_lager_weit", _ => "seite.spiel_keine_lager" }), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
         if (_t.Frage == NiemandVor) return Bau(Niemandsatz() ?? T("seite.niemand_vor"), new[] { T("seite.niemand_trotzdem"), T(KannWechseln ? "seite.grund_andere_route" : "allgemein.zurueck") });
+        if (_t.Frage == NachtLos) return Bau(T("seite.nacht_allein", ("uhr", Fmt.Uhr(Gruppe?.Jetzt.Hour ?? 0))), new[] { T("seite.nacht_los"), T("seite.nacht_warten", ("uhr", Fmt.Uhr((Gruppe is { } allein ? AlleinVorDerDaemmerung(allein) : null) ?? 6))), T("allgemein.zurueck") });
         if (_t.Frage == Bergwahl) return Bau(T("seite.los_frage"), Bergantworten());
         if (_t.Frage == Routenwahl) return Bau(T("seite.los_welche_route"), Routenantworten());
         if (_t.Frage == Mitreden) return Bau(_t.Gruppenfrage, Mitredeantworten());
@@ -472,6 +473,9 @@ public sealed partial class Spielwerte
             case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
             case NiemandVor: return nr == 0 || !KannWechseln ? Seitennamen.Expedition : RouteSuchen();
+            case NachtLos:
+                if (nr == 0) return GehLos(); if (nr != 1 || Gruppe is not { } wartet || AlleinVorDerDaemmerung(wartet) is not { } hell) return Seitennamen.Expedition;
+                _kern.Bergtour!.WarteBis(wartet, hell); return GehLos();
             case Bergwahl: _t = new Tourstand(); return BergNehmen(nr);
             case Routenwahl: _t = new Tourstand(); return RouteNehmen(nr);
             case Mitreden: return Mitgeredet(nr);

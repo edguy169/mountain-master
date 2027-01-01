@@ -115,5 +115,11 @@
  "karriere_leute.verschleiss_hand": "Your finger joints are worn. It won't go away",
  "karriere_leute.verschleiss_knie_mehr": "Your knees are worse. It won't go away",
  "karriere_leute.verschleiss_ruecken_mehr": "Your back is worse. It won't go away",
- "karriere_leute.verschleiss_hand_mehr": "Your finger joints are worse. It won't go away"
+ "karriere_leute.verschleiss_hand_mehr": "Your finger joints are worse. It won't go away",
+ "karriere_leute.reise_anders": "After your move the trip takes a different time. You reach {ziel!the} on {ab} and are home on {bis}.",
+ "karriere_leute.reise_anders_leiter": "{wer} leads from a different place now. You reach {ziel!the} on {ab} and are home on {bis}.",
+ "karriere_leute.krank": "You're at home with an injury or illness ({was}) and can't climb until {bis}.",
+ "karriere_leute.krank_herz": "You've had a heart attack. You spend ten days in hospital and can't climb until {bis}.",
+ "karriere_leute.krank_schlag": "You've had a stroke. You spend ten days in hospital and can't climb until {bis}.",
+ "karriere_leute.bleibt_zurueck": "It has healed, but not completely ({was}). Something will always stay."
 }

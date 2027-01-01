@@ -232,7 +232,7 @@ public static class GeldgeberTests
         Ist.Wahr(nr > 0, "verkauft");
         p.K.Verteiler.Hoere("test", (VertragGeschlossen m) => vor = m.Betrag);
         p.Bis(1966, 9, 1);
-        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach drei Jahren zahlt er alles zurück");
+        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag is < 0 and > -5000), "nach drei Jahren zahlt er zurück, was der Verlag nach der Tour noch nicht wiederhatte");
         p.G.BeginneMit(p.Ich, "DOCTOR", 80000);
         var g = Fahrt(p, T(1967, 6, 1), p.Ich);
         Ist.Wahr(p.G.Bietet(p.Ich, g.Nr, Medium.Buch) is { Erwartet: 10000 }, "danach zählt nur noch der Name");
@@ -292,8 +292,8 @@ public static class GeldgeberTests
         for (int i = 1; i < 20 && nr == 0; i++) if (p.G.BitteUmAufschub(i)) nr = i;
         Ist.Wahr(nr > 0 && !p.G.BitteUmAufschub(nr), "Aufschub gibt es einmal");
         p.Bis(1967, 12, 1);
-        Ist.Wahr(!p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach drei Jahren muss er noch nichts zurückzahlen");
+        Ist.Wahr(!p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag < 0), "nach drei Jahren muss er noch nichts zurückzahlen");
         p.Bis(1968, 9, 1);
-        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach vier schon");
+        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag is < 0 and > -5000), "nach vier schon");
     }
 }

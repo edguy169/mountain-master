@@ -16,6 +16,7 @@ try
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
         case "dateien": { string w = Ort.Wurzel(Option("--repo")); using var ds = new Dateiserver(w, Karten.Nebenan(w)); ds.Fehlt += was => Console.Error.WriteLine("fehlt " + was); Console.WriteLine(ds.Adresse); Console.In.ReadToEnd(); return 0; }   // derselbe Dateiserver wie im Fenster, für die Proben der Oberfläche
+        case "gleich": GleicheTouren.Lauf(int.Parse(Option("--zahl") ?? "20"), Console.Out); return 0;   // TEXTWERTE: endet dieselbe Tour gleich
         case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
         case "rueckzug": MountainMaster.Tests.Eichen.Bergmessung.Rueckzug(Option("--nur") ?? "nordwand7", int.Parse(Option("--zahl") ?? "1000"), Console.Out); return 0;   // umkehren oder weiter, FIX-13 Fund 49
         case "fix13": MountainMaster.Tests.Fix13KnoepfeTests.Zeige(Console.Out); return 0;   // FIX-13 über die Knöpfe

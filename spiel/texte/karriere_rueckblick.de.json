@@ -1,9 +1,9 @@
 {
  "karriere_rueckblick.geld": "Eingenommen {ein} M, ausgegeben {aus} M. Auf dem Konto sind {stand} M.",
  "karriere_rueckblick.schulden": "Eingenommen {ein} M, ausgegeben {aus} M. Du hast {stand} M Schulden.",
- "karriere_rueckblick.arbeit": "Du hast {tage} Tage gearbeitet.",
+ "karriere_rueckblick.arbeit": "Du hast {tage} {tage?Tag|Tage} gearbeitet.",
  "karriere_rueckblick.arbeit_ein_tag": "Du hast einen Tag gearbeitet.",
- "karriere_rueckblick.training": "Du hast an {tage} Tagen trainiert.",
+ "karriere_rueckblick.training": "Du hast an {tage} {tage?Tag|Tagen} trainiert.",
  "karriere_rueckblick.training_ein_tag": "Du hast an einem Tag trainiert.",
  "karriere_rueckblick.verletzung_kaum": "Deine Verletzung ist noch kaum besser.",
  "karriere_rueckblick.verletzung_etwas": "Deine Verletzung ist etwas besser.",
@@ -14,6 +14,6 @@
  "karriere_rueckblick.wieder_gesund": "Du bist wieder gesund.",
  "karriere_rueckblick.kopf_schlecht": "Dir geht es im Kopf noch nicht gut.",
  "karriere_rueckblick.kopf_besser": "Im Kopf geht es dir langsam wieder besser.",
- "karriere_rueckblick.reise": "Du bist zurück {ziel!von}. Du warst {tage} Tage weg.",
- "karriere_rueckblick.reise_oben": "Du bist zurück {ziel!von} und warst oben. Du warst {tage} Tage weg."
+ "karriere_rueckblick.reise": "Du bist zurück {ziel!von}. Du warst {tage} {tage?Tag|Tage} weg.",
+ "karriere_rueckblick.reise_oben": "Du bist zurück {ziel!von} und warst oben. Du warst {tage} {tage?Tag|Tage} weg."
 }

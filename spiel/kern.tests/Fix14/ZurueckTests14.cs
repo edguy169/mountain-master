@@ -53,6 +53,16 @@ public static class Zurueck14Tests
         }
     }
 
+    /// <summary>Allein vor der Dämmerung fragt das Spiel nach. Wer wartet, geht im Hellen los. Zu zweit oder bei Tag kommt keine Frage.</summary>
+    [Pruefung] public static void Allein_im_Dunkeln_wird_nachgefragt()
+    {
+        foreach (var (leute, antwort) in new[] { (1, 0), (1, 1), (1, 2), (2, -1) })
+        {
+            using var t = new GanzeTour(2); Spieltest.StelleEin(t, West(leute)); for (int i = 0; i < 4 && Hier(t) != "expedition"; i++) t.Klick(Hier(t) == "frage" ? "antwort" : "los", Hier(t) == "frage" ? new (string, JsonNode)[] { ("nr", 0) } : Array.Empty<(string, JsonNode)>());
+            var g = t.Kern.Bergtour!.Gruppen[0]; Wand.Setze(g, "Jetzt", g.Jetzt.Date.AddHours(1)); Druecke(t, "Set out"); bool gefragt = Hier(t) == "frage"; Ist.Gleich(leute == 1, gefragt, $"zu {leute}t"); if (!gefragt) continue;
+            Ist.Wahr(S(t.Werte["titel"]).Contains("dark", StringComparison.Ordinal), S(t.Werte["titel"])); t.Klick("antwort", ("nr", antwort)); Ist.Gleich(antwort == 2 ? "expedition" : "berg", Hier(t), "danach"); if (antwort == 1) Ist.Wahr(t.Kern.Bergtour!.Verlauf.Aufbruch is { Item2: >= 4 and <= 8 }, "erst im Hellen los, " + t.Kern.Bergtour.Verlauf.Aufbruch);
+        }
+    }
     /// <summary>Spielt mit eigener Reihenfolge der Knöpfe. Umgebung: N14W die Knöpfe mit Komma, N14L wie viele Leute, N14J das Jahr, N14P ein Plan aus Spieltest, N14T nach wie vielen Karten die Notlage kommt, N14K wie viele Karten.</summary>
     public static void Lauf(int nr, string not, Action<string> sag, bool abbrechen)
     {

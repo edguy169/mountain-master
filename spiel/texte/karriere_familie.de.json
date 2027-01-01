@@ -56,7 +56,7 @@
   "karriere_familie.offen_maenner": "Männer",
   "karriere_familie.offen_beide": "Beide",
   "karriere_familie.fragen": "Nach einem Treffen fragen",
-  "karriere_familie.alter": "{zahl} Jahre alt",
+  "karriere_familie.alter": "{zahl} {zahl?Jahr|Jahre} alt",
   "karriere_familie.frag": "Fragen",
   "karriere_familie.antwort_ja": "hat Ja gesagt",
   "karriere_familie.antwort_nein": "hat Nein gesagt",

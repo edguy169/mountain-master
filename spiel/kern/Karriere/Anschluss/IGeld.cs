@@ -360,6 +360,8 @@ public interface IGeld
     /// <summary>Nach einer Trennung: So viele Kinder leben beim anderen, für jedes zahlt er bis zu diesem Tag Unterhalt (P202).</summary>
     void SetzeUnterhalt(int wer, int kinder, DateOnly bis) { }
     void SetzeAlpenverein(int wer, bool mitglied) { }
+    /// <summary>Er zieht gleich zur nächsten Fahrt weiter und spart sich die Heimreise. Fällt diese Fahrt aus, geht die Gutschrift wieder ab.</summary>
+    void SpartHeimreise(int fahrtNr, int wer, int betrag) => Bekomme(wer, betrag, Einnahme.Zurueck);
     /// <summary>Versichert ihn für diese Fahrt. Was er dabei angibt, gilt. Klettert er etwas anderes, zahlt sie nichts.</summary>
     bool Versichere(int wer, int fahrtNr, int schwersteStelle, bool allein, bool winter) => false;
     /// <summary>Die Rechnung nach einem Einsatz (P151). Alle Geretteten teilen sie sich. Wer abgesichert ist, zahlt nichts, bei allen anderen geht sie sofort vom Konto ab, auch in die Schulden.</summary>

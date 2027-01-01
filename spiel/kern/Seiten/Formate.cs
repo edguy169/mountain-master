@@ -53,8 +53,11 @@ public sealed class Formate
     /// <summary>Nur Zahl und Gradzeichen, für die schmale Vorhersage.</summary>
     public string Grad(double celsius) => Zahl(Fuss ? celsius * 1.8 + 32 : celsius) + "°";
 
+    /// <summary>Neuschnee und Ähnliches, in Zentimetern oder Zoll.</summary>
+    public string Zentimeter(double cm) => Fuss ? T("seite.fmt_zoll", ("zahl", Zahl(cm / 2.54))) : T("seite.fmt_zentimeter", ("zahl", Zahl(cm)));
     public string Gewicht(double kg) => T("seite.fmt_kg", ("zahl", Zahl(kg, 1)));
 
+    public static string Monatsname(int monat) => Monate[monat - 1];
     public string Monat(int monat) => T(Monate[monat - 1]);
     public string MonatJahr(int monat, int jahr) => T("seite.fmt_monat_jahr", ("monat", Monat(monat)), ("jahr", jahr));
 

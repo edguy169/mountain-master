@@ -29,7 +29,7 @@ public sealed partial class Expedition
         if (f.Grund == Mitmachgrund.NachVersuch) { x.HatGenug = true; return; }
         if (x.Nummer == Leiter && f.Grund == Mitmachgrund.Todesfall) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.NachUnglueckSchluss); return; }
         if (was == Mitmachen.BleibtUnten) { x.BleibtUnten = true; return; }
-        if (f.Grund == Mitmachgrund.Krank) { if (x.Wo > 0) { _willHeim = x.BleibtUnten = true; return; } x.Heim = true; Melde("berg.heimgehen", 9, 0, new[] { x.Nummer }); NachAbholung(); return; }
+        if (f.Grund == Mitmachgrund.Krank) { if (x.Wo > 0) { _willHeim = x.BleibtUnten = true; return; } x.Heim = true; Melde("berg.heimgehen", 9, 0, new[] { x.Nummer }).Mit(("grund", Heimwort(x)), ("verletzung", Schlimmstes(x))); NachAbholung(); return; }
         _willHeim = true; WillHeim(x); if (x.Heim) NachAbholung();
     }
     /// <summary>Er bleibt unten und will wieder mitmachen.</summary>

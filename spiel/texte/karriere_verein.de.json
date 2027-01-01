@@ -6,7 +6,7 @@
   "karriere_verein.vereine": "Vereine",
   "karriere_verein.andere": "Andere Vereine",
   "karriere_verein.ein_versuch": "1 Versuch",
-  "karriere_verein.versuche": "{zahl} Versuche",
+  "karriere_verein.versuche": "{zahl} {zahl?Versuch|Versuche}",
   "karriere_verein.zeile": "{land}, {leiter}, {ziel}",
   "karriere_verein.ohne_leiter": "ohne Leiter",
   "karriere_verein.ziel": "Ziel des Vereins",

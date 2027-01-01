@@ -24,6 +24,8 @@ public sealed record AmBergAngekommen(Fahrt Fahrt) : Meldung;
 public sealed record VomBergZurueck(Fahrt Fahrt, Bergergebnis Ergebnis) : Meldung;
 /// <summary>Alle sind wieder zuhause. Danach gibt es die Fahrt nicht mehr.</summary>
 public sealed record FahrtVorbei(Fahrt Fahrt) : Meldung;
+/// <summary>Der Tag der Abreise bleibt, aber Anreise, Zeit am Berg und Heimkehr liegen jetzt anders, weil der Leiter woanders wohnt oder ein anderer leitet.</summary>
+public sealed record ReisetageAnders(Fahrt Fahrt) : Meldung;
 public sealed record FahrtGeplatzt(Fahrt Fahrt, Platzgrund Grund) : Meldung;
 /// <summary>Er fährt nach der Tour nicht mit den anderen heim, sondern bleibt dort (P226).</summary>
 public sealed record BleibtDort(Fahrt Fahrt, int Wer) : Meldung;

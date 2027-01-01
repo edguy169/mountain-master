@@ -1766,3 +1766,194 @@ Auf den Karten im Pamir und Tien Shan heißen viele Punkte nach der Route („My
 - Neu im Spiel: `DatenTests.Stellen_mit_Menschennamen_haben_ihr_Jahr_und_einen_Namen_davor`. Grün sind auch die übrigen Prüfungen der Daten, der fernen Berge, der Etappenblätter und der alten Spielstände.
 - Verglichen: Auf allen 165 geänderten Karten ist außer den neuen Feldern alles gleich. Die Etappenblätter haben deshalb nur ihre Prüfzahl neu bekommen, an drei Karten neu gerechnet und gleich.
 - `verfahren/BERUEHMTE_STELLEN.md` hat die Spalte „heißt so seit“.
+
+## 8. KARTEN-S 8, die richtige Breite der Lawinen (01.01.2027)
+
+### Kurz gesagt
+Lawinen und fallendes Eis waren auf fast allen Karten zu schmal. Jetzt zählt auf jeder Karte auch, was neben dem Weg niedergeht. Neu gerechnet sind alle 267 Karten, auf denen es Lawinenhänge oder Gletscher gibt. Die übrigen 53 haben beides nicht. Berge, Wege, Lager und Nummern sind gleich geblieben, alte Spielstände laden weiter.
+
+- **Die Breite stimmt mit echten Lawinen überein.** Die kleinste ist in einer Rinne rund 50 m breit, die zweite rund 110 m, die dritte rund 170 m, die größte rund 290 m. Auf offenem Hang sind es 225, 335, 435 und 600 m. Die Lawine am Manaslu 2012 war 300 bis 700 m breit. Die 225 m aus dem Auftrag waren nur ausgerechnet, nicht gemessen. Darum musste die größte Stufe nicht breiter werden.
+- **Fallendes Eis** trifft jetzt umso breiter, je größer der Gletscher dahinter ist, von 75 bis 225 m. Dafür gibt es keine Quelle, es ist eine Annahme.
+- **Drei echte Unglücke passen, ohne dass etwas gedreht wurde.** Manaslu, Broad Peak und der Eisbruch am Everest liegen in der Bahn. Am Manaslu fehlte der Eisabbruch über Lager 3, er ist jetzt eingetragen.
+- **Eingetragen sind 44 Eisabbrüche**, die in der Recherche stehen und die das Programm nicht gefunden hat. Ihre genaue Lage ist geschätzt.
+- **Ein Fehler, der nebenbei auffiel:** Wohin nur die allergrößte Lawine reicht, galt im Spiel bisher als sicher, weil auf der Karte nicht stand, woher sie kommt. Das ist behoben.
+- **Die Lager 1, 2 und 4 am Everest** heißen jetzt „im unteren Westlichen Cwm“, „im oberen Westlichen Cwm“ und „auf dem Südsattel am Fuß des Südostgrats“.
+- **Zwei Prüfungen im Spiel sind jetzt rot**, beide am Eiger, weil die Leute mehr Gefahr sehen. Das gehört zum Eichen, Einzelheiten unten.
+- **Für das Eichen wichtig:** Hohe Berge sind jetzt deutlich gefährlicher. Auf dem Normalweg am Everest treffen im Mittel dreimal so viele Hänge jede Stelle, wenn die größte Lawine kommt. An der Annapurna fällt an der schlimmsten Stelle auf 4.800 m rechnerisch an jedem zweiten Tag Eis auf den Weg. Das ist wohl zu oft. Ich habe es nicht gedreht, denn das gehört zur Häufigkeit und nicht zur Breite.
+
+### 1. Breite je Stufe
+Gemessen an 1.000 Hängen auf Manaslu, Matterhorn, Mont Blanc und Everest, ganze Breite quer zur Bahn. In Klammern der Bereich, in dem 70 von 100 liegen.
+
+| Stufe | In der Rinne | Auf offenem Hang | Echt | Herkunft |
+|---|---|---|---|---|
+| 1, klein | 50 m (25 bis 80) | 225 m (212 bis 256) | von Menschen ausgelöst 50 m | Schweizer und Lütschg 2001 |
+| 2, mittel | 112 m (75 bis 160) | 336 m (287 bis 400) | tödliche 80 m, mittlere 50 bis 80 m | Schweizer und Lütschg 2001, SLF |
+| 3, groß | 168 m (128 bis 262) | 437 m (350 bis 560) | keine Breite genannt | ANNAHME |
+| 4, sehr groß | 288 m (237 bis 464) | 600 m (475 bis 800) | Manaslu 2012 300 bis 700 m | Alan Arnette, Alpine Journal 2013 |
+
+Zu jeder Seite neben dem Weg des Schnees zählen dafür 0, 25, 50 und 100 m dazu. Ohne diesen Zuschlag waren alle Stufen nur 100 bis 125 m breit. Auf offenem Hang sind die kleinen Lawinen breiter als in Wirklichkeit, weil nach dem Konzept (P101) immer der ganze Hang von rund 280 m abgeht. Das habe ich nicht geändert.
+
+Eisschlag: 3 Hektar Gletscher dahinter rund 75 m, 10 Hektar 100 m, 100 Hektar 185 m, ab 190 Hektar 225 m. ANNAHME, die Breite wächst wie die Seitenlänge der Eismasse.
+
+### 2. Bekannte Unglücke
+Werte der Karten vorher und nachher. Zahl der Hänge, die die Stelle bei Stufe 1, 2, 3 und 4 treffen, und Eisschlag je Tag.
+
+| Unglück | Stelle | Hänge vorher | Hänge nachher | Eis je Tag |
+|---|---|---|---|---|
+| Manaslu, 23.09.2012 | Lager 3, 6.800 m | 2, 3, 3, 3 | 2, 5, 7, 10 | 0 → 0,06 % |
+| Manaslu, 23.09.2012 | Lager 2, 6.300 m | 1, 1, 2, 2 | 1, 2, 8, 13 | 0 → 0,24 % |
+| Broad Peak, 30.07.2026 | Normalweg, 6.600 m | 10, 10, 10, 10 | 10, 12, 15, 17 | 0,07 → 0,12 % |
+| Everest, Eisbruch 2014 | 5.800 m | 1, 1, 1, 2 | 1, 2, 7, 16 | 0,35 → 0,35 % |
+
+Alle drei Stellen liegen in der Bahn. Am Manaslu kommen die großen Lawinen von 7.580 bis 7.620 m, in Wirklichkeit brach das Eis um 7.400 m ab. Diesen Abbruch fand die Rechnung auch mit der richtigen Breite nicht, er ist eingetragen (Punkt 5). Lager 2 traf 2012 nur der Luftdruck, im Spiel reicht dort die große Lawine selbst hin. Auffällig hoch ist das Eis am Broad Peak auf 5.600 m, jetzt 2,8 % je Tag statt 1,0 %.
+
+### 3. Das Werkzeug
+`verfahren/gefahr_neu.py` rechnet auf einer fertigen Karte nur Lawinen und Eisschlag neu. Nachgerechnet mit der alten Breite kommt fast genau die alte Karte heraus (Übereinstimmung bei Lawinen 0,96 bis 0,98, bei Eis 0,89 bis 0,99). Auf die alte Karte kommt nur der Unterschied dazu, darum sinkt nirgends ein Wert. Das Spiel sucht schon 100 m zur Seite, an `Lawinenhaenge.cs` war nichts zu ändern.
+
+Die Richtung, aus der eine Lawine kommt, zählte bisher nur bis zur großen Stufe. Felder, die nur die sehr große erreicht, hatten keine, und das Spiel hielt sie für sicher. Am Manaslu waren das nach der Verbreiterung 24.035 von 343.147 Feldern, jetzt 110.
+
+### 4. Alle Karten
+267 Karten neu, auch Annapurna, K2, Yosemite und die Karten mit eigenem Programm. Auf diesen drei ändert sich bei den Lawinen nichts, sie hatten die Breite schon, nur das Eis und die Richtung. Verglichen Wert für Wert mit dem Stand davor: Geändert haben sich nur die Gefahren von oben. Danach sind alle Etappenblätter neu gerechnet, 320 Blätter, keines fehlt und keines passt nicht.
+
+### 5. Eingetragene Eisabbrüche
+Gesucht ist im Gelände über der genannten Stelle die steilste Gletscherkante, deren Bahn den Weg trifft. Die Lage ist geschätzt.
+
+| Karte | Abbruch | Was die Recherche sagt | Gletscher dahinter |
+|---|---|---|---|
+| 05 mont blanc | Serac auf rund 3910 m, Route Nordwand, Chabod und Grivel | Dünne Gratschneide unter dem Serac (Höhen geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3900 m, Route Nordwand, Rinne rechts des Seracs, Bastien, Coutin, Gaudin und Julien | Rinne rechts des Seracs der Nordwand (Höhen und Werte geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3490 m, Route Nordwand, Couloir Chéré (Aiguille du Midi) | Eiscouloir, Eis bis 70 Grad unter dem Hängegletscher | 3 ha |
+| 05 mont blanc | Serac auf rund 3450 m, Route Nordwand direkt, Dilleman, Charlet und Simond | Hängegletscher Glacier du Plan unter dem Serac, der rechte Rand des oberen Sporns (Werte geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 4050 m, Route Normalweg über die Nordwand vom Col du Midi | Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen gesc | 4 ha |
+| 05 mont blanc | Serac auf rund 4200 m, Route Trois-Monts-Weg: vom Col du Midi über die Schulter des Mont Blanc du Tacul, Col Maudit und Col du Mont Maudit, dann Nordwestgrat zum Gipfel | Steiler Firnhang unter dem Serac des Col Maudit zum Col du Mont Maudit, die letzten rund 50 m mit etwa 50 Grad und Randkluft, Helm empfohlen | 3 ha |
+| 05 mont blanc | Serac auf rund 3490 m, Route Ostgrat, Forbes-Kante | Rinne mit Nordwestlage zum Fuß der Bosse, links Spalten und Seracs (Höhen geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3920 m, Route Nordwestflanke, Voie du Gardien (von der Cabane de Panossière) | Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad | 3 ha |
+| 05 mont blanc | Serac auf rund 2980 m, Route Gallet-Grat (Ostnordostgrat) vom Bivouac du Dolent | Vom Biwak auf dem linken Ufer des Dolent-Gletschers nach Westen, Spaltenzone auf 2800 m, etwa 3000 m vor den großen Séracs, Neigung geschätzt | 4 ha |
+| 06 eiger moench jungfrau | Serac auf rund 3600 m, Route Südliche Ostwandrippe vom Oberen Studerjoch | Felsrippe südlich des Hängegletschers, Serac und Steinschlag | 3 ha |
+| 07 matterhorn | Serac auf rund 3760 m, Route Leichtester Weg: von Punta Indren über den Indrengletscher | Gletscher wird zunehmend steiler, großer Serac links | 6 ha |
+| 07 matterhorn | Serac auf rund 4450 m, Route Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti | Unter dem Seserjoch hindurch zum Colle Gnifetti, Lawinen und Eisschlag von der Liskamm-Nordwand möglich | 3 ha |
+| 07 matterhorn | Serac auf rund 3240 m, Route Normalweg von der Cabane des Vignettes über die ESE-Flanke | Rücken über ein Fels- und Schuttband (rechts, nordwestlich halten, der alte Weg direkt am Serac nur bei besten Verhältnissen) | 3 ha |
+| 10 fitz roy cerro torre | Serac auf rund 1920 m, Route De Doná-Giongo Linie (Ostwand, umstritten) | Verschneidungen links des großen Séracs bis zum Col de la Luz | 3 ha |
+| 101 manaslu | Serac über Lager 3 | Lawine vom 23.09.2012 | 9 ha |
+| 11 annapurna | Serac auf rund 7120 m, Route Südseite zum Sattel zur Annapurna III und Ostgrat, Erstbesteigung (Deutsche 1965) | Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt | 3 ha |
+| 11 annapurna | Serac auf rund 5650 m, Route Nordseite über den Dom und den Nordwestgrat, Erstbesteigung (Deutsche 1955) | Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß | 3 ha |
+| 11 annapurna | Serac auf rund 6410 m, Route Ostsattel und Ostgrat von Süden, Erstbesteigung (Briten aus Hongkong 1974) | Rund 1000 Fuß schmaler, morscher, beidseitig steiler Schneegrat mit Wechten zur großen Serac-Wand, Gelände nach Isherwood Schnee und Eis, kein Fels | 3 ha |
+| 104 rakaposhi haramosh | Serac auf rund 7460 m, Route Nordsporn (Japanerpfeiler) | Eisabbruch bei 7010 m, Hochlager rund 7400 m | 3 ha |
+| 105 daxue mountains | Serac auf rund 6050 m, Route Ostwand: Ame ni mo Makezu (2011) | Zum Unterschlupf unter dem Serac | 3 ha |
+| 105 daxue mountains | Serac auf rund 6490 m, Route Ostwand und Südgrat: The Rose of No-Man's Land (2010) | Durch eine Serackreihe auf den runden Südgrat und zum Gipfel | 3 ha |
+| 105 daxue mountains | Serac auf rund 6120 m, Route Westgrat (Erstbesteigung 2004) | Zerfurchte Eisabbrüche kurz unter dem breiten Gipfel | 3 ha |
+| 14 denali | Serac auf rund 3620 m, Route North Buttress, Moonflower Buttress (Bibler und Klewin, 1983) | Randkluft und Eis- und Firnhang zum ersten Eisband, Lawinen und Eisschlag | 3 ha |
+| 14 denali | Serac auf rund 3470 m, Route Southeast Spur (Südostsporn, 1978) | Hängender Gletscher und Schneefeld bis 11.000 Fuß, Eisklippe, Wächte zum Südgrat | 3 ha |
+| 168 panmah muztagh | Serac auf rund 6390 m, Route Nordwand, Versuch Normand und Pierson 2015 bis 6600 m | Eisbarriere in der großen Steinschlagrinne, dann links unter einen Serac | 3 ha |
+| 193 western kokshaal too | Serac auf rund 4970 m, Route Nordnordostgrat (1998) | Fels-Eis-Grat mit Stein- und Eisschlag, tiefer Schnee auf Gleiteis | 7 ha |
+| 27 ortler adamello brenta | Serac auf rund 3660 m, Route Serac (linker Teil der Nordwand) | Eisseillängen direkt neben den Seracs (WI4) | 3 ha |
+| 29 bernina bergell | Serac auf rund 3670 m, Route Querung der Bellavista Terrasse | Leicht steigend unter den Bellavista Gipfeln über die grosse Terrasse, Spalten und Eisschlag | 3 ha |
+| 07 weissmies | Serac auf rund 3560 m, Route Nordwand, Wienerroute | Untere Wand, 40 bis 45 Grad bis zur Felsinsel, links davon oder rechts wegen Eisschlag | 3 ha |
+| 07 weissmies | Serac auf rund 3860 m, Route Nordwand, Wienerroute | Ab der Felsinsel steiler, 45 bis 50 Grad, durch die Seracs unter dem Nordwestgrat, meist rechts | 3 ha |
+| 33 ecrins | Serac auf rund 3070 m, Route Nordwand der Pointe Fourastier, Voie Fourastier | Die Rinne links unter dem Hängegletscher, erste Länge über der Randkluft steil und dünn | 3 ha |
+| 35 gran paradiso | Serac auf rund 3380 m, Route Ostwand, Frassy und Jeantet | Gletscher unter den Séracs hinauf zur oberen Ebene | 20 ha |
+| 31 urner alpen wendenstoecke | Serac auf rund 3180 m, Route Nordgrat vom Tiefengletscher (Albert-Heim-Hütte) | An den Séracs vorbei nach links zum Fuss der Felswand | 4 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 2970 m, Route Caroline Face, Clit Route | Große Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3320 m, Route White Dream | Links am Eisabbruch vorbei | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3180 m, Route South Face, Direct | Gerade um die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3070 m, Route The Gates of Steel | Pfeiler rechts der Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3190 m, Route Romeo and Juliet | Neben dem Eisabbruch | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3280 m, Route Barcham-Waterhouse | Quergang nach links über die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3090 m, Route Right Buttress | Eisfelder und Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 2750 m, Route For Whom the Bell Tolls | Eisabbruch, um die 14. Seillänge | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3280 m, Route Balfour Face, Left Buttress | Steiler Fels rechts der großen Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3240 m, Route North Buttress | Links durch die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3300 m, Route Abel Janszoon Face | Rinne links der auffälligen Eisabbrüche | 3 ha |
+
+**Später nachsehen.** An diesen Stellen nennt die Recherche Eis, aber im Gelände der Karte ist darüber keine passende Gletscherkante, oder das Eis liegt nur daneben. Dort ist nichts eingetragen.
+
+| Karte | Stelle | Höhe |
+|---|---|---|
+| annapurna | Hänge zu Lager 2, am 17. Oktober auf 6150 m (Novak nennt rund 5900 m), Steinschl | 5600 bis 6150 |
+| annapurna | Wand bis 6400 m, rund 850 m Fixseil zwischen Lager 2 und dem höchsten Punkt, unt | 5700 bis 6400 |
+| central hindu  | Hängegletscher unter der Bowling-Rinne | 4500 bis 4940 |
+| daxue mountain | Zurück nach links, Eiszunge zwischen senkrechtem Eisabbruch rechts und Nordwandb | 5500 bis 5700 |
+| dhaulagiri | Neue Linie über die Flanke des Nordgrats der Ghustung, links des Seitengletscher | 5300 bis 5750 |
+| dhaulagiri | Obere Hälfte der nördlicheren von zwei Rinnen, die vom Chorten-Grat absteigen, p | 4999 bis 5304 |
+| dhaulagiri | Südwand bis rund 6000 m, nach der Seite oft Lawinen, am 15. Mai 1985 Stein- oder | 4600 bis 6000 |
+| dhaulagiri | Zustieg dem Gletscher nach, Route der Tomari-Expedition vom Gurja Himal, Eisbruc | 4100 bis 4700 |
+| ecrins | Den Bach unter den Séracs queren, Geröll und Schneefelder unter den Rochers Roug | 2915 bis 3130 |
+| ecrins | Rechter Ast der Rinne über einige Mixedstufen zum Schneefeld links vom Hängeglet | 3177 bis 3323 |
+| eiger moench ju | Hängegletscher und Randkluft zur Scharte | 2825 bis 3205 |
+| eiger moench ju | Pfeiler neben der Eisrinne, Eis und Fels, Rinne mit Stein- und Eisschlag rechts | 3430 bis 3710 |
+| everest | Durch die Séracs, letzte schwere Seillänge | 6553 bis 6620 |
+| everest | Eiscouloir links der Serac Sperre, rund 200 m lang, 50 bis 55 Grad (AAJ) bzw. 55 | 6050 bis 6250 |
+| everest | Granitwand mit steilen Platten und Verschneidungen, zwei kurze Seillängen mit Ru | 5700 bis 5950 |
+| everest | Pfeiler mit Umgehung nach links wegen Stein- und Eisschlag (steiler, aber sicher | 7350 bis 7800 |
+| fitz roy cerro  | Ganze Route, Pfeiler durch Seracs, Rissystem, Kamin, 200 m Schneefeld, Ostgrat m | 1900 bis 2500 |
+| k2 | Von Basislager 1956 auf dem Muztagh-Gletscher (4285 m) bis Lager I zwischen Sera | 4285 bis 4835 |
+| kangchenjunga | Nordgrat bis unter den großen Serachang | 6900 bis 7400 |
+| kishtwar | Seracwand von 30 m, dann vier Schneetürme auf der Spornschneide, über ein Felsba | 4600 bis 5000 |
+| matterhorn | Von der Hütte zum Col des Vignettes, dann am Fuß des steilen Firnhangs unter ein | 3160 bis 3164 |
+| mont blanc | Eishänge links eines hängenden Seracs, dann nach rechts zum Grat | 4043 bis 4150 |
+| mont blanc | Grand Plateau bis zum Col du Dôme, Seraczone | 3900 bis 4240 |
+| mont blanc | Obere Wand mit Serac und Eisrinnen zur Sans Nom | 3500 bis 4007 |
+| mont blanc | Serac, Abfahrt mit rund 40 m Abseilstelle durch die Mitte (Höhenlage geschätzt) | 3900 bis 3940 |
+| mont blanc | Serac-Querung und steile Ausstiegswand zur Sans Nom | 3350 bis 4007 |
+| mont blanc | Zwillings-Séracs am oberen Ende, der Schlüssel zum Sporn | 3700 bis 3780 |
+| nanda devi und  | Flaches Geröll nordwärts, Lawinenbahn des Hängegletschers gequert | 5400 bis 5600 |
+| ortler adamello | Gletscher, stark spaltig und mäßig steil, unter den Seracs des Bärenlochs | 3180 bis 3290 |
+| ortler adamello | Randkluft, teils gerade unter dem Hängegletscher | 3045 bis 3075 |
+| qionglai mount | Eisabbrüche versperren den Weg, abseilen und nach rechts queren | 5800 bis 5950 |
+| qionglai mount | Rechts am Hängegletscher vorbei auf den Grat | 5500 bis 5900 |
+| qionglai mount | Seitengrat unter den Hängegletscher und links herum hinauf | 5700 bis 5900 |
+| qionglai mount | Zwei Längen M5 über den Eisabbrüchen und lange Querung | 5250 bis 5580 |
+| vulkane der nor | Ausgesetzter Grat mit Steinschlag und Eisschlag | 1750 bis 2250 |
+| weissmies | Gletscher nach Norden queren, auf der Westseite bleiben wegen Eisschlag vom Flet | 2700 bis 2900 |
+| weissmies | Obere Wand mit Serac, Eiswand zum Gipfel | 3800 bis 4017 |
+| western koksha | Fels-Eis-Grat mit Stein- und Eisschlag, tiefer Schnee auf Gleiteis | 4750 bis 5200 |
+
+Abschnitte, die nur über einen Hängegletscher führen und keine Gefahr nennen, sind nicht eingetragen.
+
+### 6. Lager am Everest
+| Lager | Höhe auf der Karte | Name |
+|---|---|---|
+| 1 | 6.240 m | Im unteren Westlichen Cwm |
+| 2 | 6.594 m | Im oberen Westlichen Cwm |
+| 4 | 7.904 m | Auf dem Südsattel, am Fuß des Südostgrats |
+
+Die Plätze liegen dort, wo das Spiel die Lager wirklich aufstellt. Alle drei sind flach genug für mehrere Zelte. Sie stehen am Ende der Liste, damit sich keine Nummer verschiebt. In der Probe (1966, 1985 und 2005, acht Leute) stehen die Lager genau dort. Lager 3 stellte das Spiel dabei auf 7.520 m auf, der nächste benannte Platz an der Lhotse-Flanke ist 320 m entfernt. Dort heißt es weiter nur „Lager 3“. Ich habe es nicht geändert, weil nur 1, 2 und 4 gefragt waren.
+
+### 7. Vorher und nachher
+Im Mittel über alle Stellen der Route, wie viele Hänge eine Stelle treffen können. Dazu die schlimmste Stelle, und an wie vielen Stellen Eis droht (öfter als einmal in 2.000 Tagen).
+
+| Route | Hänge je Feld, Stufe 1 | 2 | 3 | 4 | höchster Wert, 4 | Felder mit Eisschlag | Eis je Tag, höchster Wert |
+|---|---|---|---|---|---|---|---|
+| Everest, Südsattel | 1,8 → 1,8 | 2,1 → 3,1 | 2,7 → 5,8 | 3,9 → 11,6 | 22 → 57 | 42 → 47 von 143 | 1,97 % → 10,26 % |
+| Lhotse | 2,0 → 2,0 | 2,4 → 3,5 | 3,1 → 6,5 | 4,4 → 13,2 | 22 → 57 | 42 → 47 von 124 | 1,97 % → 10,26 % |
+| K2, Abruzzigrat | 1,9 → 1,9 | 3,4 → 3,4 | 6,0 → 6,0 | 11,0 → 11,0 | 40 → 40 | 57 → 64 von 140 | 5,50 % → 5,50 % |
+| Broad Peak, Normalweg | 2,6 → 2,6 | 2,8 → 3,7 | 2,8 → 5,1 | 2,8 → 7,7 | 12 → 25 | 40 → 62 von 139 | 1,51 % → 5,48 % |
+| Manaslu, Normalweg | 1,4 → 1,4 | 1,9 → 3,1 | 2,5 → 6,2 | 3,2 → 12,9 | 28 → 44 | 28 → 51 von 194 | 4,33 % → 8,70 % |
+| Annapurna, Franzosenweg | 1,7 → 1,7 | 3,0 → 3,0 | 6,5 → 6,5 | 19,9 → 19,9 | 61 → 61 | 67 → 70 von 122 | 15,62 % → 49,55 % |
+| Cho Oyu, Normalweg | 0,8 → 0,8 | 0,9 → 1,2 | 1,1 → 2,4 | 1,4 → 4,2 | 7 → 15 | 35 → 41 von 156 | 1,75 % → 3,32 % |
+| Kangchendzönga, Südwestseite | 2,3 → 2,3 | 3,3 → 4,7 | 4,6 → 8,8 | 5,3 → 14,0 | 34 → 65 | 91 → 94 von 207 | 3,48 % → 17,62 % |
+| Nanga Parbat, Kinshofer | 1,5 → 1,5 | 1,9 → 2,8 | 2,6 → 5,3 | 2,9 → 10,0 | 44 → 60 | 60 → 79 von 239 | 4,73 % → 10,17 % |
+| Dhaulagiri, Nordostgrat | 1,0 → 1,0 | 2,5 → 3,4 | 3,7 → 6,1 | 4,7 → 10,1 | 51 → 92 | 50 → 57 von 148 | 5,58 % → 25,34 % |
+| Mont Blanc, Goûter | 0,5 → 0,5 | 0,5 → 0,7 | 0,8 → 1,5 | 1,0 → 2,5 | 4 → 11 | 0 → 0 von 81 | 0,00 % → 0,00 % |
+| Mont Blanc, Trois Monts | 0,9 → 0,9 | 1,0 → 1,2 | 1,0 → 1,6 | 1,1 → 2,1 | 6 → 8 | 1 → 20 von 80 | 0,13 % → 1,62 % |
+| Mont Blanc, Grands Mulets | 0,5 → 0,5 | 0,5 → 0,7 | 0,6 → 1,4 | 1,1 → 7,1 | 13 → 56 | 9 → 20 von 162 | 0,57 % → 1,62 % |
+| Matterhorn, Hörnligrat | 0,2 → 0,2 | 0,2 → 0,2 | 0,2 → 0,3 | 0,2 → 0,7 | 1 → 2 | 0 → 0 von 63 | 0,00 % → 0,00 % |
+| Matterhorn, Nordwand | 0,1 → 0,1 | 0,1 → 0,3 | 0,1 → 0,6 | 0,1 → 1,0 | 1 → 4 | 0 → 0 von 54 | 0,00 % → 0,00 % |
+| Eiger, Westflanke | 0,9 → 0,9 | 1,0 → 1,5 | 1,0 → 2,5 | 1,1 → 4,5 | 4 → 16 | 0 → 0 von 53 | 0,00 % → 0,00 % |
+| Eiger, Nordwand | 0,3 → 0,3 | 0,3 → 0,5 | 0,4 → 0,5 | 0,4 → 0,9 | 2 → 5 | 0 → 0 von 73 | 0,00 % → 0,00 % |
+| Denali, West Buttress | 0,4 → 0,4 | 0,5 → 0,6 | 0,6 → 1,2 | 0,8 → 2,7 | 7 → 18 | 8 → 15 von 217 | 0,43 % → 1,46 % |
+| Huascarán, Normalweg | 0,5 → 0,5 | 0,7 → 1,1 | 1,1 → 2,3 | 2,5 → 8,0 | 25 → 46 | 37 → 45 von 120 | 1,75 % → 4,59 % |
+
+### So entschieden
+1. Die Breite der Lawinen bleibt bei 0, 25, 50 und 100 m Zuschlag je Seite, weil sie gemessen zu den echten passt.
+2. Eisschlag nach der Gletscherfläche dahinter, höchstens 225 m breit.
+3. Kleine Gletscherstücke hinter einem genannten Eisabbruch zählen mindestens als 3 Hektar.
+4. Die Häufigkeit ist nicht angefasst.
+
+### Prüfungen
+- Alle 267 Karten Wert für Wert mit dem Stand davor verglichen: 0 Fehler. `gefahr_neu.py pruefe`: 320 Karten, 0 Fehler. Lagernamen und Stellennamen: 0 Fehler.
+- Im Spiel nur die betroffenen Prüfungen: 309 grün, 2 rot. Alte Spielstände laden (43 Prüfungen zu Spielständen grün).
+- **Die zwei roten kommen von den neuen Karten und gehören zum Eichen (S4e).** Beide spielen am Eiger und sind mit der alten Karte grün.
+  - `BasislagerTests.Ein_kleineres_Ziel`: Wenn der Gipfel nicht mehr geht, soll der Leiter einen kleineren Berg vorschlagen. Er findet keinen mehr, weil ihm jetzt alle Wege vom Lager Guggi zum Mönch zu gefährlich sind. Dort müsste entschieden werden, ab wann ein Leiter einen Weg meidet (`gefahr_gross_ab`).
+  - `LinienplanerTests.Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`: Eine vorsichtige Anfängerin und ein waghalsiger Könner wählen ähnlichere Wege als verlangt (0,27 statt über 0,30).
+- Nicht geprüft: die Messung der Todesfälle an den Bergen. Das ist das Eichen.

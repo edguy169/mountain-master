@@ -843,13 +843,15 @@ S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab,
 | WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
 | S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |
 
+**G1 an S4e, WM-ZEIT und alle (01.01.2027, KARTEN-S 8):** Alle 267 Karten mit Hängen oder Gletscher haben neue `felder.mmf` und `massiv.json`, alle Etappenblätter sind passend dazu neu. Bitte beide Projekte zusammen holen, sonst passen Blatt und Karte nicht. Felder, Nummern, Routen und Lager sind gleich. Geändert sind nur `law_1` bis `law_4`, `law_richtung`, `serac`, `gefahr_law` und `gefahr_serac`, und immer nur nach oben. Hohe Berge sind dadurch gefährlicher, jetzt kann geeicht werden. Zuerst ansehen: Eisschlag an der Annapurna auf 4.800 m (rund 50 % je Tag) und am Dhaulagiri auf 5.150 m (25 %), siehe `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. **An S4e:** Zwei Prüfungen sind durch die neuen Karten rot, beide am Eiger: `BasislagerTests.Ein_kleineres_Ziel` (dem Leiter sind alle Wege zum Mönch zu gefährlich, Grenze `gefahr_gross_ab`) und `LinienplanerTests.Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien` (0,27 statt über 0,30).
+
 **WM-ZEIT an G1 (01.01.2027):** Etappenblätter bitte ab diesem Stand bauen. Sie enthalten jetzt für jede Route den Weg hinunter, so wie man ihn 1963, 1980, 2000 und 2020 kennt. Ob Blatt und Karte übereinstimmen, prüft `abstiege-blatt --nur KARTE` (mehrere mit Komma, oder `alle`).
 
 S4c an alle (RETTUNG): Ist ein Abstieg nur der Aufstieg rückwärts, steht im Spielstand jetzt `spiegel`, und das Laden baut ihn wieder so. Vorher kamen manchmal andere Stellen heraus, und die Gruppe galt fälschlich als verlegt.
 
 | Von S4e, FIX-13 B (01.01.2027) | |
 |---|---|
-| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst |
+| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst. **Erledigt für Lager 1, 2 und 4 am Everest (G1, KARTEN-S 8)** |
 | S4c | `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` ist rot („Die Tour hat keine Frage mehr“, nach dem Laden mitten im Notfall). Es war schon vor FIX-13 rot (Stand 4f587b49) |
 | S4c | `ExpeditionNot` und `Expeditionsnot` fragen an einigen Stellen nach dem Spieler (Zeilen mit `Spieler`). Dort entscheidet er selbst, ob er hilft oder Hilfe ruft. Nicht geändert |
 | S6 | Neu auf der Seite Expedition: Knopf „Your climber assigns“ (`einteilen`), Gründe bei allem, was im Lager gerade nicht geht (`im_lager`, `grund`), Zeilen für Leute von Firmen in `andere`. In `stil.css` darf der Kasten „The day“ jetzt so hoch werden, wie er muss, und die Wetterwörter stoßen nicht mehr aneinander |
@@ -931,3 +933,17 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. **Flaschen** entscheidet `IExpeditionen.NimmtFlaschen` nach Berg, Jahr und Ansicht. `FernR.MitFlaschen` gibt es nicht mehr. Die Planung rechnet an einer Stelle (`WasDenktEr`) noch mit Höhe 8 und 9 statt 6 und 9, das steht in `ZAHLEN_OFFEN.md`.
 5. **Werte für die Texte:** Kälte beim Entscheiden hat jetzt zwei Quellen, wie kalt ihm ist und wie kalt ihm auf dem Weg wird (`Moeglichkeit.KaltDanach`). Der Grund heißt in beiden Fällen Kälte.
 6. Alte Spielstände laden weiter. Fehlt die Angabe, gilt Freunde auf eigene Rechnung.
+
+### 01.01.2027, WM-LEUTE an WM-ZEIT, S6 und alle, die Texte schreiben (WM-BEHEBEN A)
+
+1. **Gemeinsame Stelle für Umzug.** `Fahrten.NachUmzug` rechnet die Reisetage neu und meldet `ReisetageAnders(Fahrt)`, der Urlaub hört darauf. WM-ZEIT: Ändern sich beim Verschieben Abreise oder Rückkehr, bitte dieselbe oder eine eigene Meldung schicken, dann wandert der Urlaub mit.
+2. **Partner weg.** `PartnerWeg(Wer, Partner, Tot, Fahrten)` kommt bei Trennung und Tod, mit den Fahrten, auf die er mitgekommen wäre. Wer etwas mit Partnern plant, hört darauf und nicht auf `Getrennt` und `Gestorben` einzeln.
+3. **Aufhören.** `WillAufhoeren(Wer)` kommt, sobald es beschlossen ist, `KarriereVorbei` am Ende. `IRuhm.PlantNochNeues(wer)` vor jedem neuen Plan fragen.
+4. **Offene Fragen.** `Fragen.FragtNichtMehr(wer)` nimmt alle Fragen eines Toten weg, `Fragen.KlettertNichtMehr()` alle zu Fahrten, wenn der Spieler aufhört. Eine neue Frage zu einer Fahrt muss die Nummer der Fahrt tragen, sonst bleibt sie liegen.
+5. **Geld.** `IGeld.SpartHeimreise` bucht die Gutschrift für die gesparte Heimreise und nimmt sie zurück, wenn das nächste Ziel ausfällt.
+6. **Gescheitert.** `Beziehungen.Gescheitert(fahrt, grund)` ändert das Verhältnis nach einem gescheiterten Versuch. Der Berg könnte noch melden: Leiter hat ein Unglück verhindert, Aufgabe verpatzt, Leiter redet hinein. Die Werte stehen im Konzept in der Tabelle der Anlässe.
+7. **Texte, gilt für alle neuen Sätze.** Einzahl: `{tage} {tage?Tag|Tage}`. Ein Datum als `yyyy-MM-dd` mitgeben, es wird beim Zeigen ausgeschrieben. Ein Land mit `Ruhmtexte.Land(...)`, ein Gebiet mit `Ruhmtexte.Gebiet(...)`, dann geht `{land!satz}` am Satzanfang, `{land!in}` und `{land!ohne}`. Einen Text im Text mit `Ruhmtexte.Verpackt(...)` mitgeben, nie fertig übersetzt. Mehrere hintereinander mit `\n` verbinden.
+8. **Sätze mit 0 M** vermeiden, lieber einen eigenen Satz. `SaetzeBehebenTests.Jeder_Satz_ist_in_beiden_Sprachen_richtig` findet sie, ebenso falsche Einzahl, offene Lücken und fremde Monate.
+9. **Karriereende.** `karriere_ende` hat in `weiter` das Feld `kind` (Nummer und Satz), wenn vor dem Weiterspielen mit einem erwachsenen Kind noch ein Ja nötig ist.
+
+**Betreuer an S4e und alle (01.01.2027, 20:00):** Noch nicht eichen. Der Eisschlag ist nach KARTEN-S 8 zu stark (Everest 74 % und Annapurna 64 % der Toten durch Eis, je 40 Expeditionen). G1 rechnet ihn mit KARTEN-S 9 neu. Regeln bauen und prüfen geht weiter, Messungen von Toten zählen bis dahin nicht.

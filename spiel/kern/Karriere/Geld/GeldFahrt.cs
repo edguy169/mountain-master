@@ -17,12 +17,13 @@ public sealed partial class Geldthema
             Merke(frist > K.Heute ? frist : K.Heute, "geld/frist", 0, f.Nr);
         });
         Faellig("geld/frist", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) MussStehen(f, v.Angabe == "letzte"); });
-        Auf<NichtDabei>(m => Zurueck(m.Fahrt, m.Wer));
+        Auf<NichtDabei>(m => { LohnZurueck(m.Fahrt, m.Wer); Zurueck(m.Fahrt, m.Wer); GutschriftZurueck(m.Fahrt, m.Wer); VersicherungZurueck(m.Fahrt, m.Wer); BleibtAllein(m.Fahrt); });
         Auf<FahrtGeplatzt>(m =>
         {
-            foreach (int w in m.Fahrt.Leute.ToArray()) Zurueck(m.Fahrt, w);
+            var leute = m.Fahrt.Leute.ToArray(); foreach (int w in leute) LohnZurueck(m.Fahrt, w); foreach (int w in leute) { Zurueck(m.Fahrt, w); GutschriftZurueck(m.Fahrt, w); VersicherungZurueck(m.Fahrt, w); }
             if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) { if (k.Bezahlt) k.Lege(0, (int)Math.Round(k.Topf.Where(z => z.Wer == 0).Sum(z => z.Betrag - z.Rest) * (1 - WegAnteil(Kosten(m.Fahrt, k))))); TopfZurueck(m.Fahrt, k, m.Grund); _kassen.Remove(m.Fahrt.Nr); }
         });
+        Auf<FahrtBeginnt>(m => { foreach (int w in m.Fahrt.Leute) MeldetAenderung(w, m.Fahrt); if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) k.Gespart.Clear(); });
         Auf<FahrtBeginnt>(m => { if (!_kassen.TryGetValue(m.Fahrt.Nr, out var k)) return; if (SchonBezahlt(m.Fahrt, k)) return; FuelleVertraege(m.Fahrt, k); foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g && !k.Gezahlt.ContainsKey(w)) Zahlt(m.Fahrt, k, w, g, Teile(m.Fahrt, k)); });
         Auf<FahrtVorbei>(m =>
         {
@@ -221,13 +222,34 @@ public sealed partial class Geldthema
             if (IstSpieler(wer)) { int rest = eigen; foreach (var p in kosten.Posten) { int x = p == kosten.Posten[^1] ? rest : Math.Min(rest, (int)Math.Round(eigen * (p.Betrag / (double)Math.Max(1, kosten.Summe)))); Buche(wer, -x, p.Was.ToString()); rest -= x; } }
             else Buche(wer, -eigen, nameof(Zahlgrund.Traeger));
             k.Gezahlt[wer] = (eigen, (int)Math.Round(eigen * weg));
-            if (SichertSichAb(Wer(wer)) && !IstSpieler(wer)) { var (fels, eis) = Schwerste(f.Ziel, f.Route); Versichere(wer, f.Nr, Math.Max(fels, eis), f.Leute.Count == 1, false); }
+            if (IstSpieler(wer)) FragtNachVersicherung(f); else if (SichertSichAb(Wer(wer))) VersichereEhrlich(wer, f);
         }
         else k.Gezahlt[wer] = (0, 0);
         // Den Teil, den Geldgeber zahlen, nimmt sich die Kasse aus dem Topf
         if (wer == f.Leiter) k.Nimm(0, Math.Max(0, Kosten(f, k).Summe + ReisenAusDerKasse(f, k) - teile.Values.Sum()));
         if (!IstSpieler(wer)) Ruestet(wer, g, f);
     }
+
+    /// <summary>
+    /// Ein bezahlter Mitfahrer fährt doch nicht. Sein Lohn und seine Reise waren schon eingesammelt und gehen an die zurück, die sie bezahlt haben, auch die Reise von einem Eingeladenen (REDWM 39).
+    /// Die Geldgeber zahlen zuerst, deshalb bekommen zuerst die Leute etwas zurück, und was darüber hinausgeht, kommt in den Topf.
+    /// </summary>
+    private void LohnZurueck(Fahrt f, int wer)
+    {
+        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; int frei = (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten);
+        var zahler = k.Gezahlt.Where(z => z.Key != wer && z.Value.Betrag > 0 && _geld.Finde(z.Key) is not null).ToArray(); int alle = zahler.Sum(z => z.Value.Betrag), zurueck = Math.Min(frei, alle), offen = zurueck;
+        for (int i = 0; i < zahler.Length; i++)
+        {
+            var (w, z) = zahler[i]; int x = i == zahler.Length - 1 ? Math.Min(offen, z.Betrag) : (int)(zurueck * (long)z.Betrag / alle); offen -= x; Buche(w, x, nameof(Einnahme.Zurueck)); k.Gezahlt[w] = (z.Betrag - x, (int)Math.Round(z.Weg * ((z.Betrag - x) / (double)z.Betrag)));
+        }
+        k.Lege(0, frei - zurueck + offen);
+    }
+
+    /// <summary>Wer von unterwegs gleich weiterzieht, spart eine Heimreise. Platzt das neue Ziel, muss er sie doch bezahlen (REDWM 40).</summary>
+    public void SpartHeimreise(int fahrtNr, int wer, int betrag) { if (betrag <= 0) return; Bekomme(wer, betrag, Einnahme.Zurueck); if (Kasse(fahrtNr) is { } k) k.Gespart[wer] = betrag; }
+    private void GutschriftZurueck(Fahrt f, int wer) { if (_kassen.TryGetValue(f.Nr, out var k) && k.Gespart.Remove(wer, out int m) && _geld.Finde(wer) is not null) Buche(wer, -m, nameof(Zahlgrund.Reise)); }
+    /// <summary>Springen die anderen ab, hat keiner geschwindelt, der jetzt allein ist. Die Versicherung weiß davon.</summary>
+    private void BleibtAllein(Fahrt f) { if (f.Leute.Count == 1 && _geld.Finde(f.Leute[0])?.Versichert is { } l && l.FindIndex(p => p.Fahrt == f.Nr) is >= 0 and var i) l[i] = l[i] with { Allein = true }; }
 
     /// <summary>Er fährt doch nicht. Träger, Fracht und Genehmigung sind weg, der Rest kommt zurück (P247).</summary>
     private void Zurueck(Fahrt f, int wer)

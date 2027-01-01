@@ -41,8 +41,10 @@ public sealed partial class Geldthema : Thema, IGeld
     private string Land(int wer) => R.Land(Wer(wer), K.Heute.Year);
     private bool ImSueden(int wer) => R.ImSueden(Wer(wer).Heimat);
     /// <summary>Beim Spieler wird jeden Monat einzeln gebucht, bei allen anderen nachgerechnet. Der alte und der neue tauschen.</summary>
-    protected override void SpielerWechselt(int alt, bool kannteWelt) { _buchungen.Clear(); _ratNein.Clear(); (_sorgeAm, _arbeitAm) = (0, 0); foreach (int w in new[] { alt, K.Spieler }) if (K.Bestand.Lebt(w)) Rechne(w, _geld[w]); }
+    protected override void SpielerWechselt(int alt, bool kannteWelt) { _spieltSeit = K.Heute; foreach (var k in _geld.Finde(K.Spieler)?.Kredite ?? new()) k.Bezahlt = Monate(k.Seit, K.Heute); _buchungen.Clear(); _ratNein.Clear(); (_sorgeAm, _arbeitAm) = (0, 0); foreach (int w in new[] { alt, K.Spieler }) if (K.Bestand.Lebt(w)) Rechne(w, _geld[w]); }
     private bool IstSpieler(int wer) => wer == K.Spieler && wer != 0;
+    /// <summary>Seit wann jede Buchung einzeln da steht. Davor kennt die Bank nur den heutigen Lohn.</summary>
+    private DateOnly _spieltSeit = Karriereangaben.Beginn;
 
     /// <summary>Womit jemand anfängt, gewürfelt nach dem Beruf. Mit den Jahren hat man mehr gespart, und wo das Leben billig ist, entsprechend weniger (P158, RED3-K, R20).</summary>
     private int Gespart(Kletterer k, string beruf)

@@ -178,7 +178,7 @@ public sealed partial class Bergtour
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
         foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM && (l.Flaschenplan == Flaschenplan.AbHoehe || l.Flaschenplan == Flaschenplan.AmGipfeltag && HeuteHinauf(g))) Flasche(g, l);
-        if (Regie is null && Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
+        if (Regie is null && Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g, g.Leute.Any(l => !l.Lebt) ? "unfall" : leute.Any(l => l.Koerper.Leiden.Any(x => x.Art == Zustandsart.Lungenentzuendung)) ? "krank" : "vorrat"); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
         if (!g.NaechteGeplant && Regie is null && !FragtSpieler(leute)) { g.NaechteGeplant = true; if (!g.Abwaerts) { PlaneNaechte(g); if (g.Nachtplan.Count > 0) SetzeUmkehrzeit(g); } }
         if (SchlaeftHoch(g, leute) || SchlaeftImFels(g, leute)) return;
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }
@@ -195,9 +195,9 @@ public sealed partial class Bergtour
         if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u.AddHours(-FruehereUmkehr(g)) && !DarfDraussenBleiben(g, leute) && !ObenDrueberKuerzer(g)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { u.TimeOfDay.TotalHours }); return Lagenart.Umkehrzeit; }
         if (schlechter) return Lagenart.Koerper;
         // Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie (EICHEN-L)
-        bool knapp = leute.Any(l => ReichtNicht(g, l)); if (knapp && !g.ZuLangsam) { g.ZuLangsam = true; Melde(g, "berg.zu_langsam", new[] { (g.Fuehrer ?? leute[0]).Nummer }); return Lagenart.Koerper; }
+        bool knapp = leute.Any(l => ReichtNicht(g, l)); if (knapp && !g.ZuLangsam) { g.ZuLangsam = true; Melde(g, "berg.zu_langsam", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", Esstage(leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Koerper; }
         // Meldet ihr Bericht schlechtes Wetter, bevor sie wieder unten wären, reden sie auch (EICHEN-L)
-        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }); return Lagenart.Wetter; }
+        bool kommt = leute.Any(l => WetterKommt(g, l)); if (kommt && !g.WetterGewarnt) { g.WetterGewarnt = true; Melde(g, "berg.wetter_angesagt", new[] { (g.Fuehrer ?? leute[0]).Nummer }).Mit(("tage", SturmIn(g, leute)), ("tage_weg", (int)Math.Ceiling(Rest(g) * Geschaetzt(g, g.Fuehrer ?? leute[0]) / 24))); return Lagenart.Wetter; }
         if (!kommt) g.WetterGewarnt = false;
         if (anders) return Lagenart.Wetter;
         // Es wird dunkel, bevor sie über die nächste Stelle sind
@@ -226,7 +226,7 @@ public sealed partial class Bergtour
 
     /// <summary>Ist heute der Gipfeltag? Es geht hinauf, kein Lager ist mehr geplant, und bis oben ist es nicht weiter als ein langer Tag. Auf einer Expedition sagt es der Auftrag (FIX-13, Fund 40).</summary>
     private bool HeuteHinauf(Berggruppe g) => g.Gipfeltag || !Verlauf.Expedition && !g.Abwaerts && !g.NurHin && !g.Nachtplan.Any(n => n.Key > g.Stelle && n.Value > 0) && g.PlanAuf is { } p && p.StundenAb[Math.Min(g.Stelle, p.StundenAb.Length - 1)] <= E.R.Tempo.BergtagStunden;
-    private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }); Atemgeraet(g, l); }
+    private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }).Mit(("flaschen", l.Koerper.Sauerstoff.Teile.Count(t => t > 0))); Atemgeraet(g, l); }
 
     private void Angekommen(Berggruppe g, List<Mitglied> leute)
     {
@@ -236,7 +236,7 @@ public sealed partial class Bergtour
         if (g.Abwaerts)
         {
             GehenZurueck(g, leute); leute = g.Lebende.ToList(); if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; } if (Rueckweg(feld) is { } heim) feld = g.Daheim = heim.Stellen[^1].FeldBis;
-            g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) }); if (g.GlaubtenSeit is { } seit) KommtWieder(g, seit);
+            g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) }).Mit(Ende(g)); if (g.GlaubtenSeit is { } seit) KommtWieder(g, seit);
             foreach (var l in leute)
             {
                 Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.SicherZurueck, g.Jetzt, _w, sicher: true);
@@ -284,9 +284,9 @@ public sealed partial class Bergtour
 
     // ---- Melden ------------------------------------------------------------------------------------------------------------------------------------
 
-    internal void Melde(Berggruppe g, string kennung, IReadOnlyList<int>? wer = null, IReadOnlyList<object>? werte = null, IReadOnlyList<int>? dazu = null, int? feld = null)
+    internal Bergereignis Melde(Berggruppe g, string kennung, IReadOnlyList<int>? wer = null, IReadOnlyList<object>? werte = null, IReadOnlyList<int>? dazu = null, int? feld = null)
     {
-        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Ereignisse.Add(Bergereignis.Neu(kennung, tag, uhr, feld ?? g.Feld, wer, werte, dazu, g.Leute.Select(l => l.Nummer).ToArray()));
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = Bergereignis.Neu(kennung, tag, uhr, feld ?? g.Feld, wer, werte, dazu, g.Leute.Select(l => l.Nummer).ToArray()); Ereignisse.Add(e); return e;
     }
     private static object Uhr(Berggruppe g) => g.Jetzt.TimeOfDay.TotalHours;
     /// <summary>Nummer des Orts an diesem Feld, sonst -1 minus Feld, dann nennt die Anzeige die Höhe.</summary>

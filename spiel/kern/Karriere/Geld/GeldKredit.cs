@@ -1,3 +1,4 @@
+using System.Text.Json.Nodes;
 using MountainMaster.Kern.Notfall;
 
 namespace MountainMaster.Kern.Karriere.Geld;
@@ -5,7 +6,9 @@ namespace MountainMaster.Kern.Karriere.Geld;
 // Kredit (P138, P220), Alpenverein, Versicherung und die Rechnung nach einer Rettung (P151)
 public sealed partial class Geldthema
 {
-    private double Rest(int wer, Kredit k) => R.Restschuld(k.Betrag, k.Jahre, IstSpieler(wer) ? k.Bezahlt : Monate(k.Seit, K.Heute));
+    private double Rest(int wer, Kredit k) => R.Restschuld(k.Betrag, k.Jahre, Abbezahlt(wer, k));
+    /// <summary>So viele Raten sind weg. Beim Spieler wird jede gezählt, bei allen anderen läuft der Kredit Monat für Monat ab.</summary>
+    private int Abbezahlt(int wer, Kredit k) => IstSpieler(wer) ? k.Bezahlt : Monate(k.Seit, K.Heute);
     private static int Monate(DateOnly von, DateOnly bis) => Math.Max(0, (bis.Year - von.Year) * 12 + bis.Month - von.Month - (bis.Day < von.Day ? 1 : 0));
 
     /// <summary>Was bei der Bank als Monatslohn zählt: alle Einnahmen der letzten zwölf Monate und der Name. Geliehenes, Verkauftes und Expeditionsgeld zählen nicht.</summary>
@@ -17,9 +20,12 @@ public sealed partial class Geldthema
             var ab = K.Heute.AddMonths(-12);
             lohn = 0;
             foreach (var b in _buchungen) if (b.Tag > ab && b.Was is nameof(Einnahme.Lohn) or nameof(Einnahme.Fuehren) or nameof(Einnahme.Buch) or nameof(Einnahme.Vortrag) or nameof(Einnahme.Film) or nameof(Einnahme.Presse) or nameof(Einnahme.Werbung) or nameof(Einnahme.Firma) or nameof(Einnahme.Foerderer) && b.Tag > ab) lohn += b.Betrag;
-            lohn = Math.Max(0, lohn) / 12;
+            // Für die Monate, von denen es keine Buchungen gibt, zählt der heutige Lohn, wie bei allen anderen (REDWM 13)
+            int fehlen = 12 - Math.Min(12, Monate(_spieltSeit, K.Heute));
+            lohn = (Math.Max(0, lohn) + fehlen * Heute()) / 12;
         }
-        else lohn = Grundlohn(wer, g) + FixumImMonat(wer) + g.KletterJahr / 12.0;
+        else lohn = Heute();
+        double Heute() => Grundlohn(wer, g) + FixumImMonat(wer) + g.KletterJahr / 12.0;
         return lohn + R.PromiAnteil(K.Ruhm.Ruhm(wer));
     }
 
@@ -42,7 +48,7 @@ public sealed partial class Geldthema
     public IReadOnlyList<Kreditangebot> Kreditrahmen(int wer)
     {
         var g = _geld[wer];
-        if (g.RatenSeit is not null || !IstSpieler(wer) && g.Kredite.Count > 0 && g.SchuldenSeit is not null || K.Bestand.Alter(wer) < 18) return Array.Empty<Kreditangebot>();
+        if (g.RatenSeit is not null || K.Bestand.Alter(wer) < 18) return Array.Empty<Kreditangebot>();
         return R.Laufzeiten.Where(j => j <= 5 || g.Eigen > 0).Select(j => new Kreditangebot(j, R.Zins(j), LohnTeil(wer, g, j), BesitzTeil(wer, g, j))).ToArray();
     }
 
@@ -141,16 +147,55 @@ public sealed partial class Geldthema
 
     private Rettungsstufe Hilfe(Berginfo b, int jahr) { var n = K.Kern.Notfallregeln; return n.Dienst(n.Region(b.Gebiet), jahr).Stufe; }
 
+    /// <summary>Was bei der Versicherung stand und was sie gekostet hat (P151).</summary>
+    internal sealed record Police(int Fahrt, int Stelle, bool Allein, bool Winter, int Bezahlt)
+    {
+        public JsonArray Schreibe() => new(Fahrt, Stelle, (Allein ? 1 : 0) + (Winter ? 2 : 0), Bezahlt);
+        public static Police Lies(JsonNode n) { int Z(int i) => n[i]!.GetValue<int>(); return new(Z(0), Z(1), (Z(2) & 1) != 0, (Z(2) & 2) != 0, Z(3)); }
+    }
+    /// <summary>Was sie auf dieser Fahrt wirklich machen, so wie es die Versicherung fragt.</summary>
+    private (int Stelle, bool Allein, bool Winter, bool OhneSeil) Angaben(Fahrt f)
+    {
+        // Am eigenen Berg zählt die Linie, auf der sie wirklich sind
+        string route = f.Leute.Contains(K.Spieler) && K.SpielerLebt && K.Seiten.SpieltAmBerg && f.Stand == Fahrtstand.AmBerg && K.Kern.Bergtour?.Verlauf.Ziellinie is { Length: > 0 } hier ? hier : f.Route;
+        var (fels, eis) = Schwerste(f.Ziel, route); return (Math.Max(fels, eis), f.Leute.Count == 1, K.Regeln.Jahreszeiten.Winterbegehung(K.Regeln.Berge[f.Ziel].Breite, f.BergAb), f.Stil == Kletterstil.OhneSeil);
+    }
+    private bool Geschwindelt(Fahrt f, Police p) { var (stelle, allein, winter, ohne) = Angaben(f); return stelle > p.Stelle || allein && !p.Allein || winter && !p.Winter || ohne && allein; }
+    private int Versicherungspreis(Fahrt f, int imMonat) => imMonat * Math.Max(1, (int)Math.Ceiling((f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / Geldregeln.TageImMonat));
+    private bool VersichereEhrlich(int wer, Fahrt f) { var (stelle, allein, winter, ohne) = Angaben(f); return !(ohne && allein) && Versichere(wer, f.Nr, stelle, allein, winter); }
+    /// <summary>Solange niemand abgereist ist, gibt es das Geld für die Versicherung zurück (Frage 3 aus BERICHT_REDWM).</summary>
+    private void VersicherungZurueck(Fahrt f, int wer)
+    {
+        if (_geld.Finde(wer) is not { } g || g.Versichert.Find(p => p.Fahrt == f.Nr) is not { } p) return; g.Versichert.Remove(p); if (f.Abreise >= K.Heute && p.Bezahlt > 0) Buche(wer, p.Bezahlt, nameof(Einnahme.Zurueck));
+    }
+    /// <summary>Hat sich seit dem Abschluss etwas geändert, sagen die anderen es der Versicherung und schließen neu ab. Der Spieler muss selbst daran denken.</summary>
+    private void MeldetAenderung(int wer, Fahrt f) { if (!IstSpieler(wer) && _geld.Finde(wer)?.Versichert.Find(p => p.Fahrt == f.Nr) is { } p && Geschwindelt(f, p)) { VersicherungZurueck(f, wer); VersichereEhrlich(wer, f); } }
+
+    /// <summary>Ist die Fahrt bezahlt, fragt sich auch der Spieler, ob er sich versichert, so wie es die anderen für sich entscheiden. Er darf dabei schwindeln (P151).</summary>
+    private void FragtNachVersicherung(Fahrt f)
+    {
+        int ich = K.Spieler; if (!K.SpielerLebt || f.Art != Fahrtart.Expedition || f.AbreiseNach(K.Heute) < 2 || K.Fragen.Offen.Any(q => q.Art == "geld/versicherung" && q.Zahl == f.Nr)) return;
+        var (stelle, allein, winter, ohne) = Angaben(f); var wahr = Versicherung(ich, f.Ziel, stelle, allein, winter, f.Abreise, ohne); var (fels, eis) = Schwerste(f.Ziel, ""); int leicht = Math.Min(stelle, Math.Max(fels, eis)); var falsch = Versicherung(ich, f.Ziel, leicht, false, false, f.Abreise);
+        bool geht = wahr.Nein == Versicherungsnein.Keins, luege = falsch.Nein == Versicherungsnein.Keins && (!geht || falsch.ImMonat < wahr.ImMonat); if (!geht && !luege) return;
+        var l = new List<string>(); if (geht) l.Add("versichern"); if (luege) l.Add("schwindeln"); l.Add("nicht_versichern"); string warum = geht ? "ja" : "nein_" + wahr.Nein.ToString().ToLowerInvariant();
+        Frage("versicherung", l.ToArray(), geht && SichertSichAb(Wer(ich)) ? "versichern" : "nicht_versichern", "nicht_versichern", f.AbreiseNach(K.Heute) - 1 is var bis && bis > 14 ? 14 : bis, f.Nr, warum, ("ziel", K.Regeln.Berge[f.Ziel].Name), ("preis", Versicherungspreis(f, wahr.ImMonat)), ("falsch", Versicherungspreis(f, falsch.ImMonat)));
+    }
+    private void NachVersicherungsfrage(Karrierefrage q, string w)
+    {
+        if (w == "nicht_versichern" || K.Fahrten.Finde((int)q.Zahl) is not { Stand: Fahrtstand.Geplant } f) return; int ich = K.Spieler; var (fels, eis) = Schwerste(f.Ziel, "");
+        if (!(w == "versichern" ? VersichereEhrlich(ich, f) : Versichere(ich, f.Nr, Math.Min(Angaben(f).Stelle, Math.Max(fels, eis)), false, false))) Sage("versicherung_kein_geld");
+    }
+
     public bool Versichere(int wer, int fahrtNr, int schwersteStelle, bool allein, bool winter)
     {
         var g = _geld[wer];
-        if (K.Fahrten.Finde(fahrtNr) is not { } f || !f.Leute.Contains(wer) || g.Versichert.Contains(fahrtNr)) return false;
+        if (K.Fahrten.Finde(fahrtNr) is not { } f || !f.Leute.Contains(wer) || g.Versichert.Any(p => p.Fahrt == fahrtNr)) return false;
         var a = Versicherung(wer, f.Ziel, schwersteStelle, allein, winter, f.Abreise);
         if (a.Nein != Versicherungsnein.Keins) return false;
-        int monate = Math.Max(1, (int)Math.Ceiling((f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / Geldregeln.TageImMonat));
-        if (!Zahle(wer, a.ImMonat * monate, Zahlgrund.Versicherung)) return false;
-        g.Versichert.RemoveAll(n => K.Fahrten.Finde(n) is null);
-        g.Versichert.Add(fahrtNr);
+        int preis = Versicherungspreis(f, a.ImMonat), vorher = Kontostand(g);
+        if (!Zahle(wer, preis, Zahlgrund.Versicherung)) return false;
+        g.Versichert.RemoveAll(p => K.Fahrten.Finde(p.Fahrt) is null);
+        g.Versichert.Add(new Police(fahrtNr, schwersteStelle, allein, winter, vorher - Kontostand(g)));      // was aus dem Topf kam, geht beim Absagen mit dem Topf zurück
         return true;
     }
 
@@ -164,12 +209,15 @@ public sealed partial class Geldthema
             var g = _geld[w];
             int teil = (int)Math.Round(kosten / (double)leute.Length);
             if (alpen && g.Alpenverein && g.AlpenvereinJahr != K.Heute.Year) { g.AlpenvereinJahr = K.Heute.Year; continue; }      // eine im Jahr, egal was man geklettert ist
-            if (!geschwindelt && K.Zeit.Sicherheit(ziel, K.Heute) != Unsicherheit.Krieg && K.Fahrten.Laufende(w) is { } f && g.Versichert.Contains(f.Nr))
+            var p = K.Fahrten.Laufende(w) is { } f ? g.Versichert.Find(x => x.Fahrt == f.Nr) : null; bool falsch = geschwindelt || p is not null && Geschwindelt(K.Fahrten.Laufende(w)!, p), ich = IstSpieler(w) && K.SpielerLebt;
+            if (p is not null && !falsch && K.Zeit.Sicherheit(ziel, K.Heute) != Unsicherheit.Krieg)
             {
+                if (ich) Sage("versicherung_zahlt", ("betrag", teil));
                 g.Rettungen.RemoveAll(t => t <= K.Heute.AddYears(-5));
                 g.Rettungen.Add(K.Heute);
                 continue;
             }
+            if (ich && p is not null) Sage(falsch ? "versicherung_geschwindelt" : "versicherung_krieg", ("betrag", teil));
             Muss(w, teil, Zahlgrund.Rettung);
         }
     }

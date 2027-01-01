@@ -97,10 +97,10 @@ public sealed partial class Expeditionsthema
         foreach (var (a, f) in neu)
         {
             var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); bool start = K.Leute.Startexpedition(f.Nr) is not null; if (!start && (r.Stand == Genehmigungsstand.Gesperrt || WerHatPlatz(f.Ziel, r with { Platz = a.Platz }, f.Abreise, f.Rueckkehr, f.Nr) is not null)) { _antrag.Remove(f.Nr); Abgelehnt(f); continue; }
-            a.Erteilt = true; Melde(new GenehmigungEntschieden(f.Nr, true)); if (_exp.TryGetValue(f.Nr, out var x)) Melde(new ExpeditionAngekuendigt(f.Nr, x.Geber)); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_ja", ("land", Landwort(a.Land)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("m", a.Preis)), f.Leiter);
+            a.Erteilt = true; Melde(new GenehmigungEntschieden(f.Nr, true)); if (_exp.TryGetValue(f.Nr, out var x)) Melde(new ExpeditionAngekuendigt(f.Nr, x.Geber)); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text(a.Preis > 0 ? "antrag_ja" : "antrag_ja_frei", ("land", Landwort(a.Land)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("m", a.Preis)), f.Leiter);
         }
     }
-    private static string Landwort(string land) => land;
+    private static string Landwort(string land) => Ruhm.Ruhmtexte.Land(land);
     private void Abgelehnt(Fahrt f)
     {
         if (!SelbstDran(f.Leiter)) { if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_nein", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel))), f.Leiter); Melde(new GenehmigungEntschieden(f.Nr, false)); return; }
@@ -111,10 +111,10 @@ public sealed partial class Expeditionsthema
     private void FrageAntrag(Fahrt f)
     {
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (KeineChance(f, r, f.Abreise) || WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is not null) { FrageLeer(f); return; }
-        K.Fragen.Stelle("expeditionen/antrag", Text("frage_antrag", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), new[] { Text("beantragen"), Ohne(f), Text("fehlt_absagen") }, 0, 0, Spaetestens(f, r), 0, f.Nr, "antrag heimlich ab");
+        K.Fragen.Stelle("expeditionen/antrag", Text(r.Preis > 0 ? "frage_antrag" : "frage_antrag_frei", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), new[] { Text("beantragen"), Ohne(f), Text("fehlt_absagen") }, 0, 0, Spaetestens(f, r), 0, f.Nr, "antrag heimlich ab");
     }
     private DateOnly Spaetestens(Fahrt f, Erlaubnisregel r) { var bis = f.Abreise.AddMonths(-r.VorlaufMonate); var bald = K.Heute.AddDays(14); return bis < bald ? bis < K.Heute ? K.Heute : bis : bald; }
-    private TextRef Ohne(Fahrt f) { var wo = Wo(f.Leiter, f.Ziel, f.Abreise); return Text("ohne_gehen", ("prozent", (int)Math.Round(100 * R.Erwischt(wo, 0, (Von(f.Nr)?.HochtraegerZahl ?? 0) > 0))), ("m", Expeditionsregeln.Geldstrafe(Gebuehr(f), f.Abreise.Year)), ("jahre", R.SperreJahre)); }
+    private TextRef Ohne(Fahrt f) { var wo = Wo(f.Leiter, f.Ziel, f.Abreise); int strafe = Expeditionsregeln.Geldstrafe(Gebuehr(f), f.Abreise.Year); return Text(strafe > 0 ? "ohne_gehen" : "ohne_gehen_frei", ("prozent", (int)Math.Round(100 * R.Erwischt(wo, 0, (Von(f.Nr)?.HochtraegerZahl ?? 0) > 0))), ("m", strafe), ("jahre", R.SperreJahre)); }
     private void FrageLeer(Fahrt f)
     {
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); var hat = WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr); if (hat is not null && Geplant(hat.Fahrt) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen")));

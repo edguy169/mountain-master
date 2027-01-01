@@ -76,13 +76,13 @@ public sealed partial class Expeditionsthema
     {
         if (a.Geld is Beitragsart.Eingeladen or Beitragsart.Pro) return 0; int leute = Math.Max(f.Leute.Count + 1, x.Plan.Gebraucht); var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, leute, f.Abreise, Bergtage(f), x.Plan); int je = (int)Math.Ceiling(k.Summe / (double)leute); return a.Geld switch { Beitragsart.Selbstkosten => Math.Min(je, k.Selbstkosten), Beitragsart.Gast => k.Selbstkosten + a.Betrag, _ => je };
     }
-    private TextRef Geldsatz(Fahrt f, Expedition x, Absprache a, int wer) => a.Geld switch { Beitragsart.Eingeladen => Text("geld_frei"), Beitragsart.Pro => Text("geld_pro", ("m", a.Betrag)), _ => Text("geld_teil", ("m", Zahlt(f, x, a)), ("reise", K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten)) };
+    private TextRef Geldsatz(Fahrt f, Expedition x, Absprache a, int wer) => a.Geld switch { Beitragsart.Eingeladen => Text("geld_frei"), Beitragsart.Pro => Text("geld_pro", ("m", a.Betrag)), _ => K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten is var reise && reise > 0 ? Text("geld_teil", ("m", Zahlt(f, x, a)), ("reise", reise)) : Text("geld_teil_ohne_reise", ("m", Zahlt(f, x, a))) };
 
     /// <summary>In der Einladung stehen Leiter, Ziel, Zeitraum, Stil, Rolle, Geld, Rechte und wer noch mitkommt.</summary>
     private void FrageEinladung(Fahrt f, Expedition x, Absprache a, bool letztes, TextRef? vorher)
     {
         int ich = K.Spieler; var m = K.Planung.WasSagtEr(ich, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, Zahlt(f, x, a)); var rechte = K.Geld.Rechte(f.Nr); string mit = string.Join(", ", f.Leute.Where(w => w != f.Leiter).Take(4).Select(Name));
-        string satz = string.Join(" ", new[] { vorher, Text("einladung", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("tage", f.Rueckkehr.DayNumber - f.Abreise.DayNumber)), Text("stil_" + (int)x.Plan.Art, ("leute", Math.Max(x.Plan.Kletterer, f.Leute.Count + 1)), ("traeger", x.Plan.HochtraegerZahl)), mit.Length > 0 ? Text("mit_dabei", ("mit", mit)) : null, Geldsatz(f, x, a, ich),
+        string satz = string.Join('\n', new[] { vorher, Text("einladung", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("tage", f.Rueckkehr.DayNumber - f.Abreise.DayNumber)), Text("stil_" + (int)x.Plan.Art, ("leute", Math.Max(x.Plan.Kletterer, f.Leute.Count + 1)), ("traeger", x.Plan.HochtraegerZahl)), mit.Length > 0 ? Text("mit_dabei", ("mit", mit), ("leute", mit.Split(", ").Length)) : null, Geldsatz(f, x, a, ich),
             a.Hoehe == Hoehengrenze.Gipfelteam ? Text("hoehe_gipfel") : a.Hoehe == Hoehengrenze.NurBasislager ? Text("hoehe_unten") : null, a.Aufgabe == Aufgabe.Klettern ? null : Text("aufgabe_" + (int)a.Aufgabe), rechte == Rechtestufe.JederAlles ? null : Text("rechte_" + (int)rechte) }.OfType<TextRef>().Select(T));
         // Verlangen kann er nur, was der Leiter gerade auch geben könnte. Sonst wäre jede Forderung dieselbe Absage
         var l = new List<(Wunsch W, TextRef T)> { (Wunsch.Zusagen, Text("sagt_zu")) }; if (!letztes) foreach (var (w, t) in new[] { (Wunsch.Umsonst, Text("will_umsonst")), (Wunsch.Lohn, Text("will_lohn", ("m", Forderung(f)))), (Wunsch.Gipfel, Text("will_gipfel")), (Wunsch.Basislager, Text("will_unten")) }) if (Neu(a, w) && Gibt(f, x, a, w).Gibt) l.Add((w, t));
@@ -156,7 +156,7 @@ public sealed partial class Expeditionsthema
     {
         // Ab Sympathie 68 merkt man, dass er blufft (P234)
         bool blufft = a.Geld == Beitragsart.Pro && K.Beziehungen.Sympathie(f.Leiter, wer) >= R.GrundAbSympathie && K.Planung.EchterPreis(wer, f.Ziel, f.Route, f.Abreise, f.Rueckkehr) < a.Betrag; var text = a.Geld == Beitragsart.Pro ? Text(blufft ? "will_geld_blufft" : "will_geld", ("wer", Name(wer)), ("m", a.Betrag)) : a.Geld == Beitragsart.Eingeladen ? Text("hat_kein_geld", ("wer", Name(wer)), ("m", Mitnehmen(f.Leiter, wer, f.Ziel, f.Abreise, f.Rueckkehr))) : Text("will_platz", ("wer", Name(wer)), ("frei", Math.Max(0, Gipfelplaetze(x) - x.Abgemacht.Count(y => y.Value.Hoehe == Hoehengrenze.Gipfelteam))));
-        var l = new List<TextRef> { Text("einverstanden") }; if (a.Geld == Beitragsart.Pro) l.Add(Text("biete_haelfte", ("m", a.Betrag / 2))); else if (a.Hoehe == Hoehengrenze.Gipfelteam) l.Add(Text("ohne_platz")); l.Add(Text("dann_nicht")); K.Fragen.Stelle("expeditionen/gegenangebot", text, l, 0, l.Count - 1, K.Heute.AddDays(14), wer, f.Nr, Schreibe(a), Anhaltegrund.Einladung);
+        var l = new List<TextRef> { Text("einverstanden") }; if (a.Geld == Beitragsart.Pro) { if (a.Betrag / 2 > 0) l.Add(Text("biete_haelfte", ("m", a.Betrag / 2))); } else if (a.Hoehe == Hoehengrenze.Gipfelteam) l.Add(Text("ohne_platz")); l.Add(Text("dann_nicht")); K.Fragen.Stelle("expeditionen/gegenangebot", text, l, 0, l.Count - 1, K.Heute.AddDays(14), wer, f.Nr, Schreibe(a), Anhaltegrund.Einladung);
     }
     private void NachGegenangebot(Fahrt f, Expedition x, int wer, Absprache a, int wahl, int wahlen)
     {
@@ -209,7 +209,7 @@ public sealed partial class Expeditionsthema
             if (w == f.Leiter || a.Hoehe != Hoehengrenze.Gipfelteam || !K.Bestand.Lebt(w) || !K.Bestand.Lebt(f.Leiter)) continue; if (e.Oben.Contains(w)) { K.Beziehungen.HaeltWort(f.Leiter, w, true, f.Nr); continue; }
             // Andere waren oben, er nicht. Ein guter Grund ist nur, dass er krank, verletzt oder zu schwach war. ANNAHME: War er gesund, hielt ihn der Leiter für zu schwach
             double mal = SiehtEsEin(w, f, x.Verletzt.GetValueOrDefault(w, -1)) ? 0 : x.Abgemacht.Count(y => y.Value.Hoehe == Hoehengrenze.Gipfelteam) > Gipfelplaetze(x) ? 1 : R.VersprechenHalb; if (mal > 0) K.Beziehungen.HaeltWort(f.Leiter, w, false, f.Nr, mal);
-            if (w == K.Spieler) Sage(Text(mal > 0 ? "platz_verloren" : "platz_verloren_grund", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("oben", string.Join(", ", e.Oben.Take(3).Select(Name)))), f.Leiter); K.Beziehungen.VerliertGegen(w, e.Oben[0], mal > 0 ? Verlorenart.Unfair : Verlorenart.Fair);
+            if (w == K.Spieler) Sage(Text(mal > 0 ? "platz_verloren" : "platz_verloren_grund", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("oben", string.Join(", ", e.Oben.Take(3).Select(Name))), ("leute", Math.Min(3, e.Oben.Count()))), f.Leiter); K.Beziehungen.VerliertGegen(w, e.Oben[0], mal > 0 ? Verlorenart.Unfair : Verlorenart.Fair);
         }
     }
     private bool SiehtEsEin(int wer, Fahrt f, int verletzt)

@@ -19,7 +19,16 @@ public sealed partial class Leutethema
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
-        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); });
+        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); if (m.Fahrt.Leute.Contains(K.Spieler)) SagtWasIhmFehlt(); });
+        Auf<Verletzt>(m => { if (m.Wer == K.Spieler && K.Fahrten.Laufende(m.Wer) is null) SagtWasIhmFehlt(); });
+    }
+
+    /// <summary>Zuhause erfährt der Spieler, was ihm fehlt und wie lange er nicht klettern kann (REDWM 24). Am Berg sagt es ihm sein Körper.</summary>
+    private void SagtWasIhmFehlt()
+    {
+        if (!K.SpielerLebt || KrankBis(K.Spieler) is not { } bis || _krank.Finde(K.Spieler) is not { Leiden.Count: > 0 } g) return; var l = g.Leiden.OrderByDescending(x => x.Bis).ThenByDescending(x => x.Stufe).First(); string tag = bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
+        var text = l.Art switch { Zustandsart.Herzinfarkt => TextRef.Von("karriere_leute.krank_herz", ("bis", tag)), Zustandsart.Schlaganfall => TextRef.Von("karriere_leute.krank_schlag", ("bis", tag)), _ => TextRef.Von("karriere_leute.krank", ("was", "@" + Koerpertexte.Schluessel(l.Art)), ("bis", tag)) };
+        K.Beziehungen.Notiere(0, text); if (l.Stufe >= Stufe.Schwer) K.Halte(Anhaltegrund.UnfallBeiFreunden, 0, text);
     }
 
     private Gesundheit Krank(int wer) { if (_krank.Finde(wer) is { } g) return g; return _krank[wer] = new Gesundheit(); }
@@ -88,7 +97,7 @@ public sealed partial class Leutethema
         {
             var bleibt = art switch { Zustandsart.Herzinfarkt => new Dauerschaden(art, l.Stufe), Zustandsart.Schlaganfall => new(Zustandsart.Gehirnerschuetterung, Stufe.Mittel), _ => new(art, Koerperlich.WasBleibt(art, l.Stufe)) };
             if (art == Zustandsart.Herzinfarkt) g.Herzschaden = true; else g.Dauer.Add(bleibt);
-            Melde(new SchadenGeblieben(wer, bleibt.Art, bleibt.Stufe));
+            Melde(new SchadenGeblieben(wer, bleibt.Art, bleibt.Stufe)); if (wer == K.Spieler && K.SpielerLebt) K.Beziehungen.Notiere(0, TextRef.Von("karriere_leute.bleibt_zurueck", ("was", "@" + Koerpertexte.Schluessel(bleibt.Art))));
         }
         Raeume(wer);
     }

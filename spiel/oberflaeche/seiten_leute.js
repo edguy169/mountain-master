@@ -133,7 +133,7 @@
         ]),
       h('div', '.endwahl', null, x.beendet ? [
         d.danach.geht ? B.gross(t(d.danach.offen ? 'karriere_ende.danach_zu' : 'karriere_ende.danach'), s(E, 'danach'), '', null, 'danach') : null, B.gross(t('karriere_ende.start'), s(E, 'start'), 'haupt', null, 'start')
-      ] : x.fragt ? [h('span', '.grund', null, t('karriere_ende.fragt')), B.gross(t('karriere_ende.nein'), s(E, 'doch_nicht'), '', null, 'nein'), B.gross(t('karriere_ende.ja'), s(E, 'beenden'), '', null, 'ja')] : [
+      ] : x.fragt ? [h('span', '.grund', null, t('karriere_ende.fragt')), B.gross(t('karriere_ende.nein'), s(E, 'doch_nicht'), '', null, 'nein'), B.gross(t('karriere_ende.ja'), s(E, 'beenden'), '', null, 'ja')] : x.kind ? [h('span', '.grund', null, x.kind.satz), B.gross(t('karriere_ende.nein'), s(E, 'doch_nicht'), '', null, 'nein'), B.gross(t('karriere_ende.kind_ja'), s(E, 'kind', { nr: x.kind.nr }), '', null, 'ja')] : [
         B.gross(t('karriere_ende.beenden'), s(E, 'beenden'), '', null, 'beenden'), x.kinder.map(function (k) { return B.gross(k.name, s(E, 'kind', { nr: k.nr }), '', null, 'kind' + k.nr); }), B.gross(t('karriere_ende.neu'), s(E, 'neu'), 'haupt', null, 'neu')
       ])
     ]));

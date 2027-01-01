@@ -26,7 +26,7 @@ public sealed partial class Gemeinschaft
     {
         if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
-        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
+        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter").Mit(Andere(f.Andere, f.Ihre)).Mit(("grund", "wir_wollen_nicht")); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter").Mit(Andere(t, f.Gruppe)).Mit(("grund", "andere_wollen_nicht")); } return; }
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
         // Ab jetzt hängt alles an der Tour des Spielers: Trupp, Ausrüstung, der Weg dorthin und was er dort tut (RETTUNG Punkt 4)
         var h = t.Tour!.Verlauf; var gaeste = f.Ihre.Leute.ToList(); var v = new Verbund { TeamA = t, A = t.Tour.Uebernimm(f.Ihre), TeamB = f.Andere, B = f.Ihre, Fest = true, Hilft = true, Gaeste = gaeste }; (v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) = (h.Stuecke.Count, h.Gipfel.Count, h.Vorfaelle.Count, h.Rasten.Count);
@@ -218,7 +218,7 @@ public sealed partial class Gemeinschaft
                 if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || !Vor(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
                 if (b.Gruppe is { } vorn && b.Abwaerts == g.Abwaerts && !g.Abwaerts && je < R.VorlassenUnter * b.StundenJe100 && _teamVon.GetValueOrDefault(vorn.Leute[0].Nummer) is { } tv && !SindKonkurrenten(t, tv))
                 {
-                    _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt"); tv.Tour!.Melde(vorn, "berg.vorbeigelassen"); Vorgelassen++; continue;
+                    _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt").Mit(Andere(tv, vorn)); tv.Tour!.Melde(vorn, "berg.vorbeigelassen").Mit(Andere(t, g)); Vorgelassen++; continue;
                 }
                 if (b.Bis > bis) bis = b.Bis;
             }

@@ -748,7 +748,9 @@
   "6": {"person": "du", "text": "You have {wen}'s head free. Two eyes open and look at you, very surprised."},
   "7": {"person": "er", "text": "{wer} has got hold of a hood, and there is a head in it. {wen} is breathing."},
   "8": {"person": "er", "text": "{wer} pulls {wen} out by the shoulders. {wen} is blue, spitting snow, and alive."},
-  "9": {"person": "er", "text": "{wer} shouts for help with the digging, and then shouts again, quite differently. {wen} is alive."}
+  "9": {"person": "er", "text": "{wer} shouts for help with the digging, and then shouts again, quite differently. {wen} is alive."},
+  "10": {"person": "du", "text": "Your hand finds a glove, and there is a hand in it. It holds on to yours. {wen} is alive."},
+  "11": {"person": "du", "text": "You dig with everything you have. Then the snow moves by itself, and {wen} takes a breath."}
  },
  "berg.serac_voraus": {
   "1": "There is an ice cliff hanging above the way. It leans, and it does not say for how long.",
@@ -949,7 +951,7 @@
  },
  "berg.weg_gefunden": {
   "1": "There it is again, the way, as if nothing had happened. You were not even far off.",
-  "2": "You know this place. You could kiss the ground, but it is wet.",
+  "2": "You know this place. You could kiss the ground, and you nearly do.",
   "3": "All at once everything fits again. Up is up, and the way goes where it should.",
   "4": {"person": "du", "text": "You recognise a rock, an ordinary one, and you have never been so pleased to see a rock."},
   "5": {"person": "er", "text": "{wer} calls out from the side. That is it, over there. You had been too far across all this time."},
@@ -2699,7 +2701,9 @@
   "52": {"person": "er", "ursache": ["angriff"], "text": "It was over in a moment. {wer} is dead, and everything around you is perfectly quiet."},
   "53": {"person": "er", "ursache": ["angriff"], "text": "You tie the bandage and tie it again. {wer} does not need it any more."},
   "54": {"person": "du", "ursache": ["angriff"], "text": "You did not see it until it was there. It was not even angry."},
-  "55": {"person": "du", "ursache": ["angriff"], "text": "So that is how it ends, on an ordinary day, with the pot still on the fire."}
+  "55": {"person": "du", "ursache": ["angriff"], "text": "So that is how it ends, on an ordinary day, with the pot still on the fire."},
+  "56": {"person": "er", "ursache": ["kaelte"], "text": "The cold was stronger. {wer} is dead, and you pull the hood over the face."},
+  "57": {"person": "er", "ursache": ["kaelte"], "text": "{wer} stopped shivering a while ago. Now you know why."}
  },
  "berg.seilschaft_tot": {
   "1": {"zeit": ["mittag", "nachmittag", "abend", "nacht"], "text": "None of them is coming back. There were so many boots outside the tent this morning."},
@@ -3037,10 +3041,10 @@
   "3": "White clouds are running down the slopes across the valley."
  },
  "berg.schleppt_sich": {
-  "1": {"person": "du", "text": "You get on your feet and start down on your own, {laenge_5} at a time."},
+  "1": {"person": "du", "text": "You get on your feet and start down on your own, a little at a time."},
   "2": {"person": "du", "text": "Nobody is coming. You start down alone, sitting down after every few steps."},
   "3": {"person": "du", "text": "You tie up what hurts and begin to work your way down, mostly on your backside."},
-  "4": {"person": "er", "text": "{wer} gets up and starts down alone, {laenge_5} at a time."},
+  "4": {"person": "er", "text": "{wer} gets up and starts down alone, a little at a time."},
   "5": {"person": "er", "text": "Nobody is coming, so {wer} starts down alone, resting after every few steps."},
   "6": {"person": "er", "text": "{wer} begins to crawl and slide down the way you came."}
  },

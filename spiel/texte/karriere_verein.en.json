@@ -6,7 +6,7 @@
   "karriere_verein.vereine": "Clubs",
   "karriere_verein.andere": "Other clubs",
   "karriere_verein.ein_versuch": "1 try",
-  "karriere_verein.versuche": "{zahl} tries",
+  "karriere_verein.versuche": "{zahl} {zahl?try|tries}",
   "karriere_verein.zeile": "{land}, {leiter}, {ziel}",
   "karriere_verein.ohne_leiter": "no leader",
   "karriere_verein.ziel": "The club's goal",

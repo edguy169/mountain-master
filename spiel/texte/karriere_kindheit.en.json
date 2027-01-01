@@ -299,8 +299,8 @@
  "karriere_kindheit.plan_kraft": "Strength",
  "karriere_kindheit.plan_erholung": "Rest",
  "karriere_kindheit.plan_ein_tag": "1 day",
- "karriere_kindheit.plan_tage": "{zahl} days",
- "karriere_kindheit.plan_hilfe": "You have {tage} free days a month. Use the arrows to decide what you train. Days that are left over are for resting, and you need some of those too. The plan runs by itself until you change it.",
+ "karriere_kindheit.plan_tage": "{zahl} {zahl?day|days}",
+ "karriere_kindheit.plan_hilfe": "You have {tage} free {tage?day|days} a month. Use the arrows to decide what you train. Days that are left over are for resting, and you need some of those too. The plan runs by itself until you change it.",
  "karriere_kindheit.plan_fertig": "That is my plan",
  "karriere_kindheit.plan_aendern": "Change training plan",
  "karriere_kindheit.kopfweh": "headache",
@@ -561,5 +561,6 @@
  "karriere_kindheit.rueck_freund": "Your best friend",
  "karriere_kindheit.rueck_freund_tot": "He is no longer alive",
  "karriere_kindheit.rat_weit": "You will be sleeping out more nights than I would on a mountain like this. Take something shorter first.",
- "karriere_kindheit.in_die_welt": "Into the world"
+ "karriere_kindheit.in_die_welt": "Into the world",
+ "karriere_kindheit.eigene_unfall": "You're back from your own trip. You didn't make it to the top, and something went wrong on the way."
 }

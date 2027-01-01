@@ -30,7 +30,7 @@
   "karriere_genehmigung.kostet": "Permit",
   "karriere_genehmigung.vorlauf": "Apply",
   "karriere_genehmigung.vor_ort": "on the spot",
-  "karriere_genehmigung.monate": "{zahl} months ahead",
+  "karriere_genehmigung.monate": "{zahl} {zahl?month|months} ahead",
   "karriere_genehmigung.plaetze": "Places",
   "karriere_genehmigung.platz_frei": "as many as want to",
   "karriere_genehmigung.platz_einteamjesaison": "1 team each season",
@@ -53,5 +53,6 @@
   "karriere_genehmigung.gefahr": "Chance of getting caught",
   "karriere_genehmigung.strafe": "Fine",
   "karriere_genehmigung.sperre_land": "Banned from {land}",
-  "karriere_genehmigung.anderer": "Find another mountain"
+  "karriere_genehmigung.anderer": "Find another mountain",
+  "karriere_genehmigung.landname": "{land!ohne}"
 }

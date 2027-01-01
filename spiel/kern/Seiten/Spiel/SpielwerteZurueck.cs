@@ -94,6 +94,15 @@ public sealed partial class Spielwerte
         if (!_z.Teams[0].Leute.SequenceEqual(_t.TeamVorher)) { _z.Teams[0].Leute.Clear(); _z.Teams[0].Leute.AddRange(_t.TeamVorher); Packe(); }
     }
 
+    // ---- Allein und noch im Dunkeln (FIX-14, Teil B) --------------------------------------------------------------------------------------------------------------
+
+    private const string NachtLos = "nacht_los";
+    /// <summary>Die volle Stunde, in der es hell ist, wenn jemand allein und vor der Dämmerung losgehen will, sonst null. In der Kindheit und auf Zeit wird nicht gefragt.</summary>
+    private int? AlleinVorDerDaemmerung(Entscheiden.Berggruppe g)
+    {
+        if (g.Lebende.Count() != 1 || Lehre is not null || Kind is not null || AufZeit || !_kern.Vorausschau.Lage(g.Feld, g.Jetzt).Dunkel) return null; var hell = _kern.Vorausschau.Hell(g.Jetzt).Von; return hell.Date == g.Jetzt.Date && hell > g.Jetzt ? hell.Hour + (hell.Minute > 0 ? 1 : 0) : null;
+    }
+
     // ---- Kommt überhaupt jemand hinauf? (FIX-14, Punkt 4) ---------------------------------------------------------------------------------------------------------
 
     private const string NiemandVor = "niemand_vor";

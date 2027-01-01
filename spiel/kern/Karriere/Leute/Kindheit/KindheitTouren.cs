@@ -83,7 +83,7 @@ public sealed partial class Kindheit
     internal void NachEigenerTour(IReadOnlyList<Fern.Lernstoff> gelernt, double tage, int stufe, double wert, bool oben, bool verletzt, bool gestorben, bool freundGestorben)
     {
         _was.Clear(); EigeneTour(gelernt, tage, stufe, wert, gestorben, freundGestorben); if (gestorben) return; if (verletzt) { _verletzt = Math.Max(_verletzt, _e.GetProperty("verletzt_kostet").GetDouble()); _was.Add("verletzt"); } if (freundGestorben) _was.Add("freund_tot");
-        _folge = tage <= 0 ? "" : oben ? "karriere_kindheit.eigene_oben" : "karriere_kindheit.eigene_nicht"; Ich.Koennen = Ganze(_koennen, Ich.Talent, Ich.Schwerpunkt);
+        _folge = tage <= 0 ? "" : oben ? "karriere_kindheit.eigene_oben" : verletzt || freundGestorben ? "karriere_kindheit.eigene_unfall" : "karriere_kindheit.eigene_nicht"; Ich.Koennen = Ganze(_koennen, Ich.Talent, Ich.Schwerpunkt);
     }
     private void NachPruefung(int alter)
     {
