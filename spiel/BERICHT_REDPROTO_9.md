@@ -247,6 +247,34 @@ Bild siehe Fund 33.
 Profil öffnen, ganzes Tagebuch öffnen oder „Change the route“ öffnen und zurückgehen. Auf dem Schirm ist alles wie vorher, im gespeicherten Stand ist danach etwas anders (welches Profil zuletzt offen war, welches Blatt, ein Entwurf der Linie).
 Man merkt davon nichts, und es wird auch nicht nach Ungespeichertem gefragt. Aufgeführt, weil die Regel für diese Prüfung Wort für Wort denselben Stand verlangt.
 
+### 38. „Schnell durch“ dauert genauso lang oder länger als „Weitergehen“ (B)
+Am Berg stehen beide Knöpfe untereinander, jeder mit seiner Dauer. In den Läufen dieser Prüfung war das 45 Mal der Fall. 28 Mal stand bei beiden dieselbe Zeit, 8 Mal war „Schnell durch“ sogar länger (zum Beispiel 16 statt 15 Stunden, Mont Blanc), nur 9 Mal kürzer.
+Erwartet war, dass schnell auch schneller ist, oder dass dasteht, was man sonst davon hat und was es kostet.
+Ursache offen. Die beiden Zeiten werden getrennt vorausberechnet (`kern/Entscheiden/BergtourEntscheiden.cs` Zeile 137 und 138). Ob der Unterschied vom Zufall in dieser Rechnung kommt, ist nicht nachgeprüft.
+Vorschlag ist, den Knopf nur anzubieten, wenn er wirklich Zeit spart.
+
+![](redproto9/bilder/F38_schnell_laenger.jpg)
+
+### 39. Auf Deutsch ragt die Warnung aus dem Knopf und wird abgeschnitten (B)
+Hat eine Wahl zwei Warnungen („Mir wird das zu heiß, aber es könnte gehen. So lange reicht unser Essen nicht.“), läuft die Zeile rechts über den Kasten und den Bildschirmrand hinaus. Das Wichtigste, dass das Essen nicht reicht, ist nicht zu Ende zu lesen.
+Nachstellen mit einer Tour am Mont Blanc mit zwölf Leuten auf Deutsch und Fuß (Lauf `tour_zwoelf_de`).
+Erwartet war ein Umbruch in die nächste Zeile.
+Wo noch, überall, wo unter einem Knopf zwei Sätze stehen.
+
+![](redproto9/bilder/F39_text_abgeschnitten.jpg)
+
+### 40. In „Was danach geschah“ fehlt bei der letzten Zeile das Datum (C)
+„Deine Leiche wurde geborgen.“ steht ohne Tag da, alle Zeilen darüber haben einen.
+Gesehen nach einem tödlichen Absturz am Eiger. Vielleicht ist der Tag absichtlich unbekannt, dann sollte das dastehen.
+
+![](redproto9/bilder/F40_ohne_datum.jpg)
+
+## Verdacht, nicht sicher nachgestellt
+
+Am Everest kam die Frage „You are too ill or too badly hurt to stay at base camp“ (zu krank fürs Basislager), während dahinter noch stand, dass der Kranke in Lager 1 ist. Darunter wird „I carry on“ angeboten, also weitermachen, was zu „zu krank zum Bleiben“ nicht passt. Einmal gesehen.
+
+![](redproto9/bilder/V1_zu_krank.jpg)
+
 ## Nur mit künstlichem Fall gesehen, nicht gewertet
 
 Lässt die Prüfhilfe alle auf einmal sterben, fragt das Spiel den Toten „Wie ist der Plan?“ und der Bericht nennt keinen Tod. Das kann an der Prüfhilfe liegen.
