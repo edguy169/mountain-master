@@ -19,8 +19,6 @@ public sealed partial class Bergtour
     /// <param name="stunden">Klettern vom Platz <paramref name="ab"/> bis zum Ziel.</param>
     /// <param name="braucht">Was jeden das an Kraft kostet.</param>
     /// <param name="nach">So lange bleiben sie vorher noch hier.</param>
-    // ANNAHME (EICHEN-H): An Wänden, die mehr als einen Tag reines Klettern sind, rechnen sie mit der Hälfte mehr Zeit für Pausen, Stürme und Müdigkeit. Sonst schätzen sie die Nächte zu knapp (Cassin, Eiger)
-    private const double LangeWandAb = 24, LangeWandMehr = 2;
     private Rastbedarf BisZumZiel(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht, double stunden, Weg weg, int ab, Streckenplan plan, double nach = 0)
     {
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
@@ -35,7 +33,7 @@ public sealed partial class Bergtour
         }
         for (int s = ab; s < ende; s++)
         {
-            double h = (plan.StundenAb[s] - plan.StundenAb[s + 1]) * hMal * (plan.Stunden > LangeWandAb ? LangeWandMehr : 1); if (naechte >= NaechteZaehltBis) { klettern += h; t = t.AddHours(h); continue; }
+            double h = (plan.StundenAb[s] - plan.StundenAb[s + 1]) * hMal * (plan.Stunden > E.R.LangeWand.Ab ? E.R.LangeWand.Mal : 1); if (naechte >= NaechteZaehltBis) { klettern += h; t = t.AddHours(h); continue; }
             if (s > ab && !g.Abwaerts && ReferenceEquals(weg, g.Auf) && g.Nachtplan.TryGetValue(s, out int geplant) && geplant > 0) Nacht(s, geplant);
             else if (imFels && weg.Stellen[s].Klettern && (t - wach).TotalHours >= w.WachBis && plan.StundenAb[s] >= w.FertigIn && Dunkel(t) && NachtAn(g, leute, weg, s).Min() >= Vorausschau.ErholungMindestens) Nacht(s);
             // Reicht die Kraft nicht, rasten sie. Hilft das nicht genug oder wird es dunkel, bleiben sie über Nacht
