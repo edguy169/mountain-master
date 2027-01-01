@@ -97,6 +97,8 @@ public sealed partial class Bergtour
         g.Nr = Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => LadeMitglied(y!.AsObject(), geher, alle))); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
         var schlaf = x["schlafplatz"]!.AsArray().Select(y => y!.GetValue<string>()).ToArray();
         var wege = new[] { g.Auf, g.Ab, g.Auf.Hinunter(x["ab_pendel"]?.GetValue<int>() ?? -1) };
+        // Der eigene Weg zurück ist umgedreht manchmal anders eingeteilt, als wenn man ihn aus seinen Feldern neu baut. Dann gilt die Einteilung von vorher (FIX-13)
+        if (x["ab"] is JsonObject af && af["felder"] is { } fe && schlaf[1].Length != g.Ab.Stellen.Count) { var felder = Nummern(fe); foreach (var w in new[] { g.Auf.Zurueck(), g.Auf.Hinunter() }) if (w.Stellen.Count == schlaf[1].Length && w.Stellen.SelectMany(s => s.Glieder).Select(y => y.Feld).SequenceEqual(felder)) { g.Ab = wege[1] = w; break; } }
         // Die Karte hat sich seit dem Speichern geändert, und die Route läuft ein Stück anders. Dann stehen sie dort, wo sie waren, oder an der nächsten Stelle der neuen Linie, und planen neu (FIX-13 E)
         bool verlegt = schlaf.Where((y, i) => y.Length != wege[i].Stellen.Count).Any(); if (verlegt) wege[2] = g.Auf.Hinunter(-1);
         g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
