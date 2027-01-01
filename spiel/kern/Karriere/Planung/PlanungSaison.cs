@@ -16,9 +16,9 @@ public sealed partial class Planungsthema
         // Ist die letzte geplante Tour vorbei oder geplatzt, wird neu geplant (P217)
         Auf<FahrtVorbei>(m => { _fahrten.Remove(m.Fahrt.Nr); foreach (int w in m.Fahrt.Leute) Fertig(w, m.Fahrt.Nr); });
         Auf<VomBergZurueck>(m => ZiehtWeiter(m.Fahrt, m.Ergebnis));
-        Auf<FahrtGeplant>(m => { NenntRoute(m.Fahrt); Teilnehmer(m.Fahrt); }); Auf<NichtDabei>(m => Fertig(m.Wer, m.Fahrt.Nr));
+        Auf<FahrtVerschoben>(m => IstVerschoben(m.Fahrt)); Auf<FahrtGeplant>(m => { NenntRoute(m.Fahrt); Teilnehmer(m.Fahrt); }); Auf<NichtDabei>(m => Fertig(m.Wer, m.Fahrt.Nr));
         Auf<FahrtGeplatzt>(m => { var n = _fahrten.GetValueOrDefault(m.Fahrt.Nr); _fahrten.Remove(m.Fahrt.Nr); foreach (int w in m.Fahrt.Leute) Fertig(w, m.Fahrt.Nr); if (n is { Art: Vorhabenart.Projekt or Vorhabenart.Traum, Verschoben: 0 } && K.Bestand.Lebt(m.Fahrt.Leiter)) NaechstesJahr(m.Fahrt, n); });
-        Auf<GenehmigungEntschieden>(m => { if (!m.Erteilt && K.Fahrten.Finde(m.FahrtNr) is { Stand: Fahrtstand.Geplant, Von: "planung" } f) LeerAusgegangen(f); }); Auf<Genesen>(m => PlaneNeu(m.Wer)); Auf<Umgezogen>(m => PlaneNeu(m.Wer));
+        Auf<Genesen>(m => PlaneNeu(m.Wer)); Auf<Umgezogen>(m => PlaneNeu(m.Wer));
     }
 
     private void Fertig(int wer, int fahrt) { if (!K.Bestand.Lebt(wer) || !_kopf.TryGetValue(wer, out var k)) return; k.Plaene.RemoveAll(p => p.Fahrt == fahrt); if (k.Plaene.Count == 0) { if (SelbstDran(wer)) { if (K.Fahrten.Von(wer).Count == 0) SchlagVor(wer); } else DenktNach(wer, 3 + (int)Wuerfel.RandRange(18)); } }
@@ -27,7 +27,11 @@ public sealed partial class Planungsthema
     private void Streiche(Denkstand k, Planstand p) { K.Vormerkliste.Streiche(p.Vormerkung); k.Plaene.Remove(p); }
     /// <summary>Eine geplante Fahrt steht bei jedem im Kalender, der mitfährt.</summary>
     private void Teilnehmer(Fahrt f) { foreach (int w in f.Leute) if (_kopf.TryGetValue(w, out var k) && !k.Plaene.Any(p => p.Fahrt == f.Nr)) k.Plaene.Add(new Planstand { Nr = _planNr++, Art = _fahrten.GetValueOrDefault(f.Nr)?.Art ?? (f.Art == Fahrtart.Expedition ? Vorhabenart.Projekt : Vorhabenart.Tour), Ziel = f.Ziel, Route = f.Route, Ab = Tag(f.Abreise), Tage = Tag(f.BergBis) - Tag(f.BergAb) + 1, Fahrt = f.Nr, Kosten = Braucht(w, f.Ziel, f.Art, f.Leute.Count, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1) }); }
-    private void Notiere(Fahrt f, long plan, Vorhabenart art, int verschoben = 0) { _fahrten[f.Nr] = new Fahrtnotiz(plan, art, verschoben); if (f.Art == Fahrtart.Tour || f.Art == Fahrtart.Expedition) { int frist = Tag(f.Abreise) - (f.Art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour) - R.PruefenVorFrist; if (frist > HeuteNr) Merke(Datum(frist), "planung/frist", 0, f.Nr); } if (K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count).Stand != Genehmigungsstand.Unnoetig) K.Expeditionen.Beantrage(f.Nr); }
+    /// <summary>An diesem Tag fragt der Leiter nach, ob bei allen das Geld da ist. Verschiebt sich die Fahrt, verschiebt sich das mit, und der alte Tag gilt nicht mehr.</summary>
+    private int PruefTag(Fahrt f) => Tag(f.Abreise) - (f.Art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour) - R.PruefenVorFrist;
+    private void MerkePruefung(Fahrt f) { if ((f.Art == Fahrtart.Tour || f.Art == Fahrtart.Expedition) && PruefTag(f) is var tag && tag > HeuteNr) Merke(Datum(tag), "planung/frist", 0, f.Nr); }
+    private void IstVerschoben(Fahrt f) { MerkePruefung(f); foreach (int w in f.Leute) if (_kopf.TryGetValue(w, out var k)) foreach (var p in k.Plaene) if (p.Fahrt == f.Nr) p.Ab = Tag(f.Abreise); }
+    private void Notiere(Fahrt f, long plan, Vorhabenart art, int verschoben = 0) { _fahrten[f.Nr] = new Fahrtnotiz(plan, art, verschoben); MerkePruefung(f); if (K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count).Stand != Genehmigungsstand.Unnoetig) K.Expeditionen.Beantrage(f.Nr); }
 
     public IReadOnlyList<Vorhaben> Jahresplan(int wer) => _kopf.GetValueOrDefault(wer)?.Plaene.OrderBy(p => p.Ab).ThenBy(p => p.Nr).Select(p => K.Fahrten.Finde(p.Fahrt) is { } f ? new Vorhaben(p.Art, f.Ziel, f.Route, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1, f.Nr) : new Vorhaben(p.Art, p.Ziel, p.Route, Datum(p.Ab), p.Tage, 0)).ToArray() ?? Array.Empty<Vorhaben>();
 
@@ -304,7 +308,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private void VorDerFrist(int nr)
     {
-        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || K.Leute.Startexpedition(nr) is not null) return; int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) MerktDerPartner(K.Spieler, f, Braucht(K.Spieler, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage)); bool Reicht(int w) => ImKader(w) || w == K.Spieler && SelbstDran(w) || Rechnet(w, f, tage);
+        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || K.Leute.Startexpedition(nr) is not null) return; if (PruefTag(f) > HeuteNr) return; int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) MerktDerPartner(K.Spieler, f, Braucht(K.Spieler, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage)); bool Reicht(int w) => ImKader(w) || w == K.Spieler && SelbstDran(w) || Rechnet(w, f, tage);
         foreach (int w in f.Leute.Where(w => w != f.Leiter && !Reicht(w)).ToArray()) { if (f.Stand != Fahrtstand.Geplant) return; Ersetze(f, w); } if (f.Stand != Fahrtstand.Geplant) return; if (!Reicht(f.Leiter) && !SelbstDran(f.Leiter)) {
             // Reicht es dem Leiter nicht, wird sie erst kleiner, dann ein Jahr später, und erst dann sagt er ab (P247)
             while (f.Art == Fahrtart.Expedition && K.Expeditionen.MachKleiner(nr)) if (Reicht(f.Leiter)) return; if (!Verschiebe(f)) K.Fahrten.SageAb(f, Platzgrund.KeinGeld); return;
@@ -316,22 +320,26 @@ public sealed partial class Planungsthema
         bool traum = K.Planung.Lebenstraum(w)?.Berg == f.Ziel; int da = (int)Eigenes(w, f.Art, traum) + ((f.Art == Fahrtart.Expedition || traum) && K.Beziehungen.GeldGrenze(w, traum) >= (int)Geldstufe.Kredit ? K.Geld.TrautSichKredit(w, traum) : 0); int braucht = Braucht(w, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage, null, K.Expeditionen.Von(f.Nr), K.Expeditionen.Abgemacht(f.Nr, w)?.Geld is Beitragsart.Eingeladen or Beitragsart.Pro ? 0 : -1) - K.Geld.FehlendeAusruestung(w, f.Ziel, f.Art); return da >= braucht || f.Art == Fahrtart.Expedition && K.Geld.Vertraege(w).Sum(v => v.BeitragRest) + da >= braucht;
     }
 
+    /// <summary>Auf diesen Tag, wenn dann alle können. Auch das geht nur einmal (P247).</summary>
+    public bool VerschiebeAuf(int fahrtNr, DateOnly ab)
+    {
+        if (K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant } f) return false; var n = _fahrten.GetValueOrDefault(f.Nr) ?? new Fahrtnotiz(0, Vorhabenart.Tour, 0); if (!Verschiebbar(f, n)) return false; _fahrten[f.Nr] = n with { Verschoben = 1 }; if (K.Fahrten.Verschiebe(f, ab).Count == 0) return true; _fahrten[f.Nr] = n; return false;
+    }
+    /// <summary>In einem Jahr ist das Land vielleicht zu. Dann hilft auch kein Verschieben (REDWM 16).</summary>
+    private bool DannOffen(Fahrt f) => K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise.AddYears(1), f.Leute.Count).Stand != Genehmigungsstand.Gesperrt;
     public bool VerschiebeUmEinJahr(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Stand: Fahrtstand.Geplant } f && Verschiebe(f);
-    public bool GehtEinJahrSpaeter(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Stand: Fahrtstand.Geplant } f && Verschiebbar(f, _fahrten.GetValueOrDefault(f.Nr)) && f.Leute.All(w => K.Fahrten.Frei(w, f.Abreise.AddYears(1), f.Rueckkehr.AddYears(1), f));
+    public bool GehtEinJahrSpaeter(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Stand: Fahrtstand.Geplant } f && Verschiebbar(f, _fahrten.GetValueOrDefault(f.Nr)) && DannOffen(f) && f.Leute.All(w => K.Fahrten.Frei(w, f.Abreise.AddYears(1), f.Rueckkehr.AddYears(1), f));
     private static bool Verschiebbar(Fahrt f, Fahrtnotiz? n) => (n?.Verschoben ?? 0) == 0 && (f.Art == Fahrtart.Expedition || n?.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung);
     /// <summary>Ein Jahr später, wenn dann alle können. Geht nur einmal (P247).</summary>
     private bool Verschiebe(Fahrt f)
     {
-        var n = _fahrten.GetValueOrDefault(f.Nr) ?? new Fahrtnotiz(0, Vorhabenart.Tour, 0); if (!Verschiebbar(f, n)) return false; var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, alt.AddYears(1)).Count > 0) return false; Notiere(f, n.Plan, n.Art, 1); foreach (int w in f.Leute) if (_kopf.TryGetValue(w, out var k)) foreach (var p in k.Plaene) if (p.Fahrt == f.Nr) p.Ab = Tag(f.Abreise); Melde(new FahrtVerschoben(f, alt)); return true;
+        return DannOffen(f) && VerschiebeAuf(f.Nr, f.Abreise.AddYears(1));
     }
 
     private void NaechstesJahr(Fahrt f, Fahrtnotiz n)
     {
         int wer = f.Leiter; if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer) || k.Plaene.Any(p => p.Gewicht >= Zielgewicht.Gross) || !K.Leute.KannKlettern(wer) && K.Leute.KrankBis(wer) is null) return; var ab = f.Abreise.AddYears(1); if (ab < K.Heute) return; MerkeVor(wer, k, new Planstand { Nr = _planNr++, Art = n.Art, Ziel = f.Ziel, Route = f.Route, Ab = Tag(ab), Tage = Tag(f.BergBis) - Tag(f.BergAb) + 1, Verschoben = 1, Kosten = Braucht(wer, f.Ziel, f.Art, Math.Max(2, f.Leute.Count), ab, Tag(f.BergBis) - Tag(f.BergAb) + 1) }, Math.Max(f.Art == Fahrtart.Expedition ? R.FragtExpedition : R.FragtTour, Vorlauf(wer, f.Ziel)));
     }
-
-    /// <summary>Der Platz am Berg ist vergeben (P288): der nächste freie Termin, sonst ein anderes Ziel.</summary>
-    private void LeerAusgegangen(Fahrt f) { if (!Verschiebe(f)) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); }
 
     // ---- Wo und wovon man lebt (P268) -----------------------------------------------------------------------------------------------------------------
 

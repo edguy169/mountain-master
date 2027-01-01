@@ -216,6 +216,8 @@ public sealed partial class Planungsthema
             if (!eigenes && v < 60 || b.Id == f.Ziel && !gescheitert) continue; foreach (var r in Machbar(k, b.Id)) if ((nochmal || !(b.Id == f.Ziel && r.Route.Id == f.Route)) && Bewerte(sinn, b, r, eigenes ? Zielgewicht.Gross : gewicht, false, false, R.ProjektLuftAb) is { } x) { x = x with { Gefallen = x.Gefallen * (eigenes ? 4 : 1) }; if (best is null || x.Gefallen > best.Gefallen) best = x; }
         }
         if (best is null || best.Gefallen < 1) return null; if (!SelbstDran(wer) && K.Expeditionen.VonHierAus(f.Nr, wer, best.Berg.Id, ab) == Weiterweg.Nein) return null; int tage = Bergtage(best.Berg.Id, best.Route); var reise = K.Zeit.Reise(wer, best.Berg.Id, ab); var bis = ab.AddDays(tage + reise.TageZurueck + reise.TageHin); if (!Kalenderfrei(wer, k, ab, bis, 0) || !DarfFehlen(wer, ab, bis, best.Groesse >= Zielgroesse.Gross ? Zielgewicht.Gross : Zielgewicht.Normal)) return null;
+        // Muss er die Genehmigung umschreiben lassen, wartet er, bis das Amt geantwortet hat (P185, REDWM 55)
+        if (K.Expeditionen.VonHierAus(f.Nr, wer, best.Berg.Id, ab) == Weiterweg.Umschreiben && K.Heute.AddDays(K.Expeditionen.Umschreiben(f.Nr, best.Berg.Id).Tage) is var darf && darf > ab) { ab = darf; if (!Kalenderfrei(wer, k, ab, ab.AddDays(tage + reise.TageZurueck + reise.TageHin), 0)) return null; }
         double monate = (Tag(ab) - HeuteNr + tage) / 30.4; int kosten = Math.Max(0, (int)(K.Geld.Kosten(wer, best.Berg.Id, Art(best.Berg), f.Leute.Count, ab, tage).Summe / (double)Math.Max(1, f.Leute.Count) + R.UnterwegsImMonat(best.Berg.Info.Laender[0], ab.Year) * monate)); return K.Geld.Konto(wer) - Zurueckgelegt(wer) < kosten * 1.3 + reise.Kosten / 2.0 ? null : (best, ab, tage, kosten);
     }
 

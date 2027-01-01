@@ -39,7 +39,7 @@ public sealed partial class Zeitthema
     private Weltgeschichte Geschichte(Gelaende g)
     {
         var w = new Weltgeschichte(); foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(Benannt(r)); foreach (string p in _vergeben) w.Vergeben(p); foreach (string r in g.Routen.Select(r => r.Id).Concat(w.Routen.Select(r => r.Id))) if (K.Fern.Bestzeit(r) is > 0 and var h) w.Zeit(r, h);
-        foreach (string z in g.Ziele) Trage(w, z); return w;
+        foreach (string z in g.Ziele) Trage(w, z); w.Stellen = K.Kern.Stellennamen.FuerWelt(g.Ordner, s => K.Ruhm.Stellenname(s.Karte, s.Ort)); return w;
     }
     /// <summary>Hat der Spieler seiner Route selbst einen Namen gegeben, heißt sie auf der Karte so.</summary>
     private Neuroute Benannt(Neuroute r) => K.Ruhm.Routenname(r.Ziel, r.Id) is { Length: > 0 } n && n != r.Name ? r with { Name = n } : r;

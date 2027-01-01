@@ -52,7 +52,7 @@ public sealed partial class Spielkern : IDisposable
         Daten?.Dispose();
         Verlasse();
         (Daten, _, Bericht) = DatenLader.LadeGegend(Wurzel);
-        Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht);
+        Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht); foreach (string datei in Karriere.Fern.Blattregal.Von(this).Kaputt) Bericht.Warnung("etappen/" + datei, "laden.karte_kaputt");
         if (gegend is not null) Bericht.Sekunden += Betrete(gegend, Bericht);
         Texte = Texte.Lade(_texteOrdner, Bericht); Texte.InFuss = () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);

@@ -13,10 +13,11 @@ public sealed partial class Geldthema
             if (f.Art == Fahrtart.Klettergarten) return;
             Kasse(f.Nr);
             PlaneGeld(f);
-            var frist = Frist(f);
-            Merke(frist > K.Heute ? frist : K.Heute, "geld/frist", 0, f.Nr);
+            MerkeFrist(f);
         });
-        Faellig("geld/frist", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) MussStehen(f, v.Angabe == "letzte"); });
+        // Verschiebt sich die Fahrt, verschieben sich Zahltag und Förderung mit (REDWM 3 und 5)
+        Auf<FahrtVerschoben>(m => { if (m.Fahrt.Stand != Fahrtstand.Geplant || !_kassen.TryGetValue(m.Fahrt.Nr, out var k)) return; if (!k.Bezahlt) MerkeFrist(m.Fahrt); FoerderungZiehtMit(m.Fahrt, k); });
+        Faellig("geld/frist", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f && (Frist(f) <= K.Heute) && (v.Angabe != "letzte" || f.Abreise <= K.Heute.AddDays(1))) MussStehen(f, v.Angabe == "letzte"); });
         Auf<NichtDabei>(m => { LohnZurueck(m.Fahrt, m.Wer); Zurueck(m.Fahrt, m.Wer); GutschriftZurueck(m.Fahrt, m.Wer); VersicherungZurueck(m.Fahrt, m.Wer); BleibtAllein(m.Fahrt); });
         Auf<FahrtGeplatzt>(m =>
         {
@@ -42,6 +43,7 @@ public sealed partial class Geldthema
         foreach (int w in f.Leute) if (w != f.Leiter && _geld.Finde(w) is not null && K.Bestand.Lebt(w) && Beruf(w) == Berufe.Kamera) Bekomme(w, tage * amTag, Einnahme.Film);
     }
 
+    private void MerkeFrist(Fahrt f) { var frist = Frist(f); Merke(frist > K.Heute ? frist : K.Heute, "geld/frist", 0, f.Nr); }
     /// <summary>An diesem Tag muss das ganze Geld da sein (P247). ANNAHME: bei Expeditionen 60 Tage vorher, bei Touren eine Woche.</summary>
     private DateOnly Frist(Fahrt f) => f.Abreise.AddDays(-R.D.GetProperty("fahrt").GetProperty("frist_tage").GetProperty(f.Art == Fahrtart.Tour ? "tour" : "expedition").GetInt32());
 
@@ -67,6 +69,7 @@ public sealed partial class Geldthema
         l.Add(new(Zahlgrund.Essen, essen * (art == Fahrtart.Expedition ? alle : leute)));
         var g = K.Expeditionen.Genehmigung(leiter, ziel, abreise, leute, plan?.HochtraegerZahl ?? 0);
         if (g.Preis > 0) l.Add(new(Zahlgrund.Genehmigung, g.Preis));
+        if (K.Expeditionen.FuehrerFehlt(ziel, abreise, Array.Empty<int>())) l.Add(new(Zahlgrund.Traeger, FuehrerVorOrt(ziel, abreise, bergtage)));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);
         double P(string n) => R.InStufen(n, jahr);
         double material = d.GetProperty("material_je_kopf").GetDouble() * P("material") + d.GetProperty("medizin_je_kopf").GetDouble() * P("medizin");
@@ -86,6 +89,8 @@ public sealed partial class Geldthema
     private Fahrtkosten Kosten(Fahrt f, Fahrtkasse k)
     {
         var x = Kosten(f.Leiter, f.Ziel, f.Art, Math.Max(1, f.Leute.Count), f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, f.Art == Fahrtart.Expedition ? K.Expeditionen.Von(f.Nr) : null);
+        // Ist selbst ein Bergführer dabei, braucht es keinen von dort
+        if (x.Posten.Any(p => p.Was == Zahlgrund.Traeger) && K.Expeditionen.FuehrerFehlt(f.Ziel, f.Abreise, Array.Empty<int>()) && !K.Expeditionen.FuehrerFehlt(f.Ziel, f.Abreise, f.Leute)) { int weg = FuehrerVorOrt(f.Ziel, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1); bool schon = false; x = new Fahrtkosten(x.Posten.Where(p => { if (schon || p.Was != Zahlgrund.Traeger || p.Betrag != weg) return true; schon = true; return false; }).ToArray(), x.Selbstkosten); }
         return k.Genauer.Count == 0 ? x : new Fahrtkosten(x.Posten.Where(p => !k.Genauer.ContainsKey(p.Was)).Concat(k.Genauer.Select(g => new Kostenposten(g.Key, g.Value))).ToArray(), x.Selbstkosten);
     }
 
@@ -164,7 +169,7 @@ public sealed partial class Geldthema
         foreach (int w in f.Leute)
         {
             if (_geld.Finde(w) is not { } g || !k.Gezahlt.TryAdd(w, (0, 0))) continue;
-            foreach (string t in Braucht(w, f.Ziel, f.Route, f.Art)) if (Bestes(g, t) is null && R.Ausruestung.Teil(t).Modelle.LastOrDefault(m => m.GibtEs(K.Heute.Year)) is { } neu) Bekommt(g, neu.Id, 0, true, false);
+            foreach (string t in Braucht(w, f.Ziel, f.Route, f.Art)) if (Bestes(g, t, Ort(f.Ziel)) is null && R.Ausruestung.Teil(t).Modelle.LastOrDefault(m => m.GibtEs(K.Heute.Year)) is { } neu) Bekommt(g, neu.Id, 0, true, false);
         }
         return k.Bezahlt = true;
     }
@@ -173,7 +178,7 @@ public sealed partial class Geldthema
     private void MussStehen(Fahrt f, bool letzte)
     {
         if (!_kassen.TryGetValue(f.Nr, out var k)) return;
-        if (SchonBezahlt(f, k)) return;
+        if (k.Bezahlt || SchonBezahlt(f, k)) return;
         // In ein Kriegsgebiet geben Geldgeber nichts. Was sie schon zugesagt hatten, ziehen sie zurück (P76)
         bool krieg = K.Zeit.Sicherheit(f.Ziel, f.Abreise) == Unsicherheit.Krieg; if (krieg && k.Topf.Count > 0) { TopfZurueck(f, k, Platzgrund.KeineGenehmigung); k.Topf.Clear(); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) K.Halte(Anhaltegrund.GeldAus, K.Spieler, TextRef.Von("karriere_expeditionen.geber_weg", ("ziel", K.Regeln.Berge[f.Ziel].Name))); }
         if (!krieg) FuelleVertraege(f, k);
@@ -197,7 +202,7 @@ public sealed partial class Geldthema
                 Merke(f.Abreise.AddDays(-1), "geld/frist", 0, f.Nr, "letzte");
                 return;
             }
-            K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt);
+            K.Fahrten.Heraus(f, wer, Ausfallgrund.KeinGeld);
         }
         if (f.Stand != Fahrtstand.Geplant) return;
         k.Bezahlt = true;
@@ -236,13 +241,24 @@ public sealed partial class Geldthema
     /// </summary>
     private void LohnZurueck(Fahrt f, int wer)
     {
-        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; int frei = (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten);
-        var zahler = k.Gezahlt.Where(z => z.Key != wer && z.Value.Betrag > 0 && _geld.Finde(z.Key) is not null).ToArray(); int alle = zahler.Sum(z => z.Value.Betrag), zurueck = Math.Min(frei, alle), offen = zurueck;
+        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; GibZurueck(k, wer, (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten), false);
+    }
+    /// <summary>Etwas, das schon bezahlt war, kommt zurück. Jeder bekommt seinen Teil, und was darüber hinausgeht, war von den Geldgebern und kommt in den Topf.</summary>
+    /// <param name="verloren">Es war der Teil, der bei einer Absage weg gewesen wäre, etwa die Gebühr.</param>
+    private void GibZurueck(Fahrtkasse k, int ausser, int frei, bool verloren)
+    {
+        var zahler = k.Gezahlt.Where(z => z.Key != ausser && z.Value.Betrag > 0 && _geld.Finde(z.Key) is not null).ToArray(); int alle = zahler.Sum(z => z.Value.Betrag), zurueck = Math.Min(frei, alle), offen = zurueck;
         for (int i = 0; i < zahler.Length; i++)
         {
-            var (w, z) = zahler[i]; int x = i == zahler.Length - 1 ? Math.Min(offen, z.Betrag) : (int)(zurueck * (long)z.Betrag / alle); offen -= x; Buche(w, x, nameof(Einnahme.Zurueck)); k.Gezahlt[w] = (z.Betrag - x, (int)Math.Round(z.Weg * ((z.Betrag - x) / (double)z.Betrag)));
+            var (w, z) = zahler[i]; int x = i == zahler.Length - 1 ? Math.Min(offen, z.Betrag) : (int)(zurueck * (long)z.Betrag / alle); offen -= x; Buche(w, x, nameof(Einnahme.Zurueck)); k.Gezahlt[w] = (z.Betrag - x, verloren ? Math.Max(0, z.Weg - x) : (int)Math.Round(z.Weg * ((z.Betrag - x) / (double)z.Betrag)));
         }
         k.Lege(0, frei - zurueck + offen);
+    }
+    public void GebuehrZurueck(int fahrtNr, int gebuehr, int umgebucht)
+    {
+        if (K.Fahrten.Finde(fahrtNr) is not { } f) return; if (umgebucht > 0 && _geld.Finde(f.Leiter) is not null && !ImKader(f.Leiter)) Bekomme(f.Leiter, umgebucht, Einnahme.Zurueck); if (!_kassen.TryGetValue(fahrtNr, out var k)) return;
+        // Vor dem Zahltag hat sie noch niemand bezahlt, sie steht nur in der Rechnung
+        if (k.Bezahlt && gebuehr > 0) GibZurueck(k, 0, gebuehr, true); k.Genauer.Remove(Zahlgrund.Genehmigung);
     }
 
     /// <summary>Wer von unterwegs gleich weiterzieht, spart eine Heimreise. Platzt das neue Ziel, muss er sie doch bezahlen (REDWM 40).</summary>

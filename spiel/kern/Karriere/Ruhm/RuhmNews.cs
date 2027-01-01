@@ -25,7 +25,7 @@ public sealed partial class Ruhmthema
         // Aus den Vereinen: neue Leiter, wer gehen musste, was sie vorhaben und wer im Westen geblieben ist (P147, P187, P276). Wichtig ist es so sehr, wie der bekannt ist, um den es geht
         string Vereinsname(string id) => K.Geld.AlleGeber(K.Heute.Year).FirstOrDefault(g => g.Kennung == id)?.Name ?? "";
         Auf<ImWestenGeblieben>(m => Melden(Newsart.Land, Ruhmtexte.Von("karriere_ruhm.news_im_westen", ("wer", NameVon(m.Wer)), ("alter", K.Bestand.Alter(m.Wer)), ("land", Ruhmtexte.Land(m.Land))), "", new[] { m.Wer }, Lebenswerk(m.Wer), true));
-        Auf<NeuerVereinsleiter>(m => { string v = Vereinsname(m.Verein); if (v.Length == 0) return; int wer = m.Wer > 0 ? m.Wer : m.Vorher; if (wer > 0) Melden(Newsart.Expedition, Ruhmtexte.Von(m.Wer > 0 ? "karriere_ruhm.news_vereinsleiter" : "karriere_ruhm.news_verein_trennt", ("wer", NameVon(wer)), ("verein", v)), "", new[] { wer }, Lebenswerk(wer), true); });
+        Auf<NeuerVereinsleiter>(m => { string v = Vereinsname(m.Verein); if (v.Length == 0) return; int wer = m.Wer > 0 ? m.Wer : m.Vorher; if (wer > 0) Melden(Newsart.Expedition, Ruhmtexte.Von(m.Wer > 0 ? "karriere_ruhm.news_vereinsleiter" : m.MussteGehen ? "karriere_ruhm.news_verein_trennt" : "karriere_ruhm.news_verein_abgegeben", ("wer", NameVon(wer)), ("verein", v)), "", new[] { wer }, Lebenswerk(wer), true); });
         // Ein Beben: wo, wie viele dort waren, wer tot ist, und wie viele vermisst sind. Die bekanntesten Namen stehen vorn
         Auf<BebenInDerGegend>(m =>
         {

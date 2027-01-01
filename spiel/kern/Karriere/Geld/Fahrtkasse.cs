@@ -9,6 +9,8 @@ internal sealed class Zuschuss
     public int Betrag, Rest;
     /// <summary>Für wen er gedacht ist, 0 für das ganze Team. Ein Beitrag aus einem Vertrag gehört nur dem, der den Vertrag hat.</summary>
     public int Wer;
+    /// <summary>Aus welchem Jahr der Beitrag stammt, wenn er aus einem Vertrag kommt. 0 steht für alte Spielstände, dort zählt das Jahr der Abreise.</summary>
+    public int Jahr;
 }
 
 /// <summary>Die Kasse einer Fahrt: was sie kostet, wer wie viel zahlt und was von Geldgebern kommt. Es gibt sie von der Planung bis zur Rückkehr.</summary>
@@ -66,6 +68,7 @@ internal sealed class Fahrtkasse
         if (AusVertrag.Count > 0) o["vertraege"] = new JsonArray(AusVertrag.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray());
         if (Gespart.Count > 0) o["gespart"] = new JsonArray(Gespart.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray());
         if (Topf.Count > 0) o["topf"] = new JsonArray(Topf.SelectMany(z => new JsonNode?[] { z.Geber, z.Betrag, z.Rest, z.Wer }).ToArray());
+        if (Topf.Any(z => z.Jahr > 0)) o["topfjahr"] = new JsonArray(Topf.Select(z => (JsonNode?)z.Jahr).ToArray());
         if (Antrag.Length > 0) o["antrag"] = Antrag;
         if (Gefragt.Length > 0) o["gefragt"] = Gefragt;
         if (Rechte is { } r) o["rechte"] = (int)r;
@@ -84,6 +87,7 @@ internal sealed class Fahrtkasse
         if (o["vertraege"] is JsonArray v) for (int i = 0; i < v.Count; i += 2) k.AusVertrag[Z(v, i)] = Z(v, i + 1);
         if (o["gespart"] is JsonArray s) for (int i = 0; i < s.Count; i += 2) k.Gespart[Z(s, i)] = Z(s, i + 1);
         if (o["topf"] is JsonArray t) for (int i = 0; i < t.Count; i += 4) k.Topf.Add(new Zuschuss { Geber = t[i]!.GetValue<string>(), Betrag = Z(t, i + 1), Rest = Z(t, i + 2), Wer = Z(t, i + 3) });
+        if (o["topfjahr"] is JsonArray j) for (int i = 0; i < j.Count; i++) k.Topf[i].Jahr = Z(j, i);
         return k;
     }
 }

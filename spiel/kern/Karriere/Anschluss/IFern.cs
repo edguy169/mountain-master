@@ -49,6 +49,11 @@ public interface IFern
     /// <summary>Wie hoch diese Route Feld für Feld ist, von unten nach oben, für ihren Umriss ohne Karte. Leer, wenn sie niemand kennt (WM-SEITEN).</summary>
     IReadOnlyList<double> Hoehen(string ziel, string route) => Array.Empty<double>();
 
+    /// <summary>Alle Routen dieser Karte, die schon jemand geklettert ist, vor 1963 oder in dieser Welt seitdem (Merkliste 54).</summary>
+    IReadOnlyList<(string Route, bool VonFrueher)> Begangene(string karte) => Array.Empty<(string, bool)>();
+    /// <summary>Geht diese Route durch dieses Feld der Karte, und wie schwer ist es dort? Nichts, wenn sie dort nicht vorbeikommt oder das Etappenblatt das Feld nicht kennt.</summary>
+    int? SchwereAn(string karte, string route, int feld) => null;
+
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>
     void Rechne(Fahrt f);

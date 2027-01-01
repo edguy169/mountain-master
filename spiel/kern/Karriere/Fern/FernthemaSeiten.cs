@@ -47,6 +47,8 @@ public sealed partial class Fernthema
     public override bool? SiehtSeite(string ziel, string route, string seite) => Seiten(ziel)?.Sieht(route, seite);
 
     private readonly Dictionary<(string Route, int Jahr, int Monat, int Fels, int Eis), string[]> _packt = new();
+    public IReadOnlyList<(string Route, bool VonFrueher)> Begangene(string karte) { if (_regal.Kopf(karte) is null) return Array.Empty<(string, bool)>(); var schon = Gegend(karte).Zustand.Begangen; return Blatt(karte).Routen.Where(r => !r.Versuch && (VonFrueher(r) || schon.ContainsKey(r.Id))).Select(r => (r.Id, VonFrueher(r))).ToArray(); }
+    public int? SchwereAn(string karte, string route, int feld) => _regal.Kopf(karte) is not null && Blatt(karte) is var b && b.ImBlatt(feld) is >= 0 and var hier && b.Route(route) is { } r && Array.IndexOf(r.Felder, hier) >= 0 ? Math.Max(((byte[])b.Spalten["fels"])[hier], ((byte[])b.Spalten["eis"])[hier]) : null;
     public override IReadOnlyList<string>? Packt(string ziel, string route, int fels, int eis, DateOnly tag)
     {
         if (route.Length == 0 || !HatBlatt(ziel)) return null; var wann = (route, Math.Clamp(tag.Year, Startregeln.ErstesJahr, 2020), tag.Month, fels, eis); if (_packt.TryGetValue(wann, out var da)) return da;

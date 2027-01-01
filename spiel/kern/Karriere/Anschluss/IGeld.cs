@@ -174,7 +174,7 @@ public interface IGeld
     int Ueberschuss(int wer);
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
-    bool Hat(int wer, string teil);
+    bool Hat(int wer, string teil, string ziel = "");
     /// <summary>An diesem Tag muss das ganze Geld für eine Fahrt da sein (P247).</summary>
     DateOnly Zahltag(Fahrt f) => f.Abreise;
     /// <summary>Ist alles bezahlt?</summary>
@@ -253,6 +253,10 @@ public interface IGeld
     int Jahresgeld(string kennung) => 0;
     /// <summary>Was er als Bergführer am Tag verdienen würde (P89).</summary>
     double Fuehrerlohn(int wer) => 0;
+    /// <summary>Was ein Bergführer aus diesem Land für so viele Tage kostet, wo man ohne keinen Zutritt hat.</summary>
+    int FuehrerVorOrt(string ziel, DateOnly tag, int tage) => 0;
+    /// <summary>Das Land sperrt seine Berge und gibt die Gebühr zurück, an die, die sie bezahlt haben. Die für das Umbuchen hat der Leiter bezahlt.</summary>
+    void GebuehrZurueck(int fahrtNr, int gebuehr, int umgebucht) { }
     /// <summary>Nimmt dieser Verein ihn mit? Eigenes Land und Ansehen ab 100, bei großen Vereinen für den Himalaya ab 600.</summary>
     bool VereinNimmt(string kennung, int wer, bool himalaya) => true;
     /// <summary>Passt er zu diesem Schwerpunkt (P150)? Beim Spieler zählt nur, was er schon gemacht hat.</summary>
@@ -330,7 +334,14 @@ public interface IGeld
     /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
     bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
     /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
-    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile) => Array.Empty<string>();
+    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "") => Array.Empty<string>();
+    /// <summary>Eigene Teile, die an diesem Ort eingelagert sind (Merkliste 58).</summary>
+    IReadOnlyList<Ausruestungsstueck> TeileBei(int wer, string ort) => Array.Empty<Ausruestungsstueck>();
+    double Teilegewicht(int wer, string ort) => 0;
+    /// <summary>Ein Teil bleibt an diesem Ort. Die Miete rechnet und nimmt Thema 5.</summary>
+    bool LegeTeilHin(int wer, string modell, string ort) => false;
+    /// <summary>Was dort liegt, hat er wieder bei sich, oder es ist weg.</summary>
+    void TeileZurueck(int wer, string ort, bool weg) { }
     bool Verkaufe(int wer, string teil) => false;
     /// <summary>Aus angeschlagen wird wieder gut (P139).</summary>
     bool Flicke(int wer, string teil) => false;
@@ -384,6 +395,8 @@ public interface IGeld
     void SuchtStelle(int wer) { }
     /// <summary>Er kommt zu spät von dieser Fahrt, weil er gerettet wurde oder jemandem in Not geholfen hat. Dann fehlt nur der Lohn (P79). Muss vor <see cref="FahrtVorbei"/> kommen.</summary>
     void Entschuldige(int wer, int fahrtNr) { }
+    /// <summary>Bitte: Dieser Bergführer bekommt in diesem Monat keine Kunden mehr (Anfrage 115).</summary>
+    void KeineKunden(int fuehrer) { }
     /// <summary>Er muss bezahlen, auch wenn er es nicht hat. Was fehlt, bleibt als Schuld stehen (P79).</summary>
     void Muss(int wer, int betrag, Zahlgrund wofuer) { if (!Zahle(wer, betrag, wofuer)) Zahle(wer, Math.Max(0, Konto(wer)), wofuer); }
     /// <summary>Bezahlt etwas. Gibt nein und bucht nichts, wenn das Geld nicht reicht.</summary>

@@ -28,7 +28,7 @@ public sealed class FahrtSeite : Blattseite
         };
         if (K.Expeditionen.Firmenfahrt(f.Nr)) z.Add(new(T("karriere_fahrt.firma"), T("karriere_fahrt.firma_satz"))); z.Add(Erlaubnis(f, offen, leite)); z.Add(Ausruestungszeile(ich, f.Ziel, f.Route, f.Art));
         if (offen && K.Beziehungen.Partner is { } zuhause && !f.Leute.Contains(zuhause.Nummer) && K.Beziehungen.WasSagtDieFamilie(ich, f.Ziel, f.Abreise, f.Rueckkehr) is not Familienantwort.KeinPartner and var sagt) z.Add(new(K.Bestand[zuhause.Nummer].Kletterer.Vorname, T("karriere_familie.sagt_" + sagt.ToString().ToLowerInvariant()), sagt == Familienantwort.Einverstanden ? "ok" : "achtung"));
-        string art = A.Absagen == f.Nr ? "karriere_fahrt.wirklich" : "karriere_fahrt.absagen"; var knoepfe = new List<Knopf> { new("absagen", T(art), () => { if (A.Absagen != f.Nr) { A.Absagen = f.Nr; return null; } A.Absagen = 0; VorhabenSeite.SageAb(K, f); return Karriereseitennamen.Vorhaben; }, offen ? "" : T("karriere_fahrt.schon_los")) }; if (A.Absagen == f.Nr) knoepfe.Add(new("bleibt", T("karriere_fahrt.doch_nicht"), () => { A.Absagen = 0; return null; }));
+        string art = A.Absagen == f.Nr ? "karriere_fahrt.wirklich" : "karriere_fahrt.absagen"; var knoepfe = new List<Knopf> { new("absagen", T(art), () => { if (A.Absagen != f.Nr) { A.Absagen = f.Nr; return null; } A.Absagen = 0; VorhabenSeite.SageAb(K, f); return Karriereseitennamen.Vorhaben; }, offen ? "" : T("karriere_fahrt.schon_los")) }; if (leite && offen && f.Art == Fahrtart.Expedition) knoepfe.Add(new("jahr", T("karriere_fahrt.jahr_spaeter"), () => { Verschiebe(f, f.Abreise.AddYears(1), true); return null; }, K.Planung.GehtEinJahrSpaeter(f.Nr) ? "" : T("karriere_fahrt.jahr_geht_nicht"))); if (A.Absagen == f.Nr) knoepfe.Add(new("bleibt", T("karriere_fahrt.doch_nicht"), () => { A.Absagen = 0; return null; }));
         yield return new Block("fahrt", T("karriere_tour.plan"), "links", false, z, knoepfe.ToArray()) { Text = A.Meldung.Length > 0 ? new[] { A.Meldung } : Array.Empty<string>() };
         if (Aufstellung(f, nurLeiter) is { } plan) yield return plan;
         var fristen = K.Expeditionen.Fristen(f.Nr); if (fristen.Count > 0) yield return new Block("fristen", T("karriere_fahrt.fristen"), "rechts", true, fristen.Select(x => new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), x.Erledigt ? T("karriere_fahrt.erledigt") : F.Tag(x.Bis), x.Erledigt ? "ok" : x.Bis <= K.Heute.AddDays(14) ? "achtung" : "")).ToArray());
@@ -40,9 +40,12 @@ public sealed class FahrtSeite : Blattseite
     {
         K.Verteiler.Schritt(() => { string neu = linie is null ? route : linie.GleichWie; if (neu != f.Route) K.Fahrten.SetzeZiel(f, f.Ziel, neu); }); if (K.Seiten is Seitenthema th) { if (linie is { GleichWie.Length: 0 }) th.Linien[f.Nr] = linie; else th.Linien.Remove(f.Nr); } A.Meldung = "";
     }
-    private void Verschiebe(Fahrt f, DateOnly tag)
+    private void Verschiebe(Fahrt f, DateOnly tag, bool umEinJahr = false)
     {
-        if (tag <= K.Heute) return; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => nein = K.Fahrten.Verschiebe(f, tag)); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
+        if (tag <= K.Heute) return;
+        // Was das die Genehmigung kostet, steht vorher da. Erst beim zweiten Mal wird verschoben
+        if (K.Expeditionen.WennVerschoben(f.Nr, tag) is { } u && A.Verschieben != (f.Nr, tag)) { A.Verschieben = (f.Nr, tag); A.Meldung = T(u.Geht ? "karriere_fahrt.umbuchen" : "karriere_fahrt.verfaellt", ("m", F.Zahl(u.Kosten))); return; }
+        A.Verschieben = default; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => { if (umEinJahr) K.Planung.VerschiebeUmEinJahr(f.Nr); else nein = K.Fahrten.Verschiebe(f, tag); }); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
     }
 
     private Blattzeile Erlaubnis(Fahrt f, bool offen, bool leite)

@@ -45,7 +45,7 @@ public sealed class Fragen
         if (!_k.Seiten.FragtSpieler) { Beantworte(f.Nr, vorschlag); return f; }
         if (bis > _k.Heute) _k.Vormerkliste.Merke(bis, LetzterTagArt, 0, f.Nr);
         _k.Vormerkliste.Merke(bis.AddDays(1), FristVorbeiArt, 0, f.Nr);
-        _k.Halte(bis == _k.Heute ? Anhaltegrund.Frage : grund, von, text);
+        _k.HalteNur(bis == _k.Heute ? Anhaltegrund.Frage : grund, von, text);
         return f;
     }
 
@@ -73,6 +73,10 @@ public sealed class Fragen
     internal void FragtNichtMehr(int wer, bool nurFahrten = false) { if (wer != 0 && wer != _k.Spieler) foreach (var f in _offen.Values.Where(f => f.Von == wer && (!nurFahrten || UeberFahrten(f.Art))).ToArray()) _offen.Remove(f.Nr); }
     /// <summary>Der Spieler hört auf. Alles, was noch zu Fahrten offen war, gilt als nicht beantwortet, so wie nach Ablauf der Frist (REDWM 34).</summary>
     internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art)).ToArray()) Beantworte(f.Nr, f.OhneAntwort); }
+
+    /// <summary>Eine geplante Fahrt ist weg, oder der Spieler fährt nicht mehr mit. Was dazu noch offen war, hat sich erledigt.</summary>
+    internal void FahrtWeg(int nr) { foreach (var f in _offen.Values.Where(f => f.Zahl == nr && ZurFahrt.Contains(f.Art)).ToArray()) _offen.Remove(f.Nr); }
+    private static readonly HashSet<string> ZurFahrt = new(StringComparer.Ordinal) { "expeditionen/antrag", "expeditionen/leer", "expeditionen/fehlt", "expeditionen/material", "expeditionen/art", "expeditionen/wen", "expeditionen/einladung", "expeditionen/gegenangebot", "expeditionen/anschreiben", "expeditionen/beben", "beziehungen/mitgenommen", "beziehungen/wen_mitbringen" };
 
     internal JsonObject Speichern() => new()
     {

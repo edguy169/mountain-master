@@ -156,7 +156,7 @@ internal sealed class Karriereablauf
     /// <summary>Die Tour, die gerade geplant wird, und die geplante Fahrt, die gerade zu sehen ist.</summary>
     public Tourplan Plan = new(); public int Fahrt; public long Frage;
     /// <summary>Was gerade passiert ist, zum Beispiel wer abgesagt hat, welche Fahrt man gerade absagen will und wen man schon eingeladen hat.</summary>
-    public string Meldung = ""; public int Absagen; public bool NeuerTraum; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
+    public string Meldung = ""; public int Absagen; public (int Fahrt, DateOnly Tag) Verschieben; public bool NeuerTraum; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
     /// <summary>Die Führung, die heute beginnt und übersprungen ist, nach ihrem ersten Tag.</summary>
     public DateOnly Uebersprungen;
     /// <summary>Welcher Berg auf den Seiten Berg und Genehmigung aufgeschlagen ist und von welcher Seite man kam.</summary>

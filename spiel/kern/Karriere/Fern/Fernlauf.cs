@@ -17,7 +17,7 @@ internal sealed class Fernlauf
 
     public Fernlauf(Fernfahrt x, IReadOnlyList<Kletterer> leute, Fernregeln r, long saat, IReadOnlyList<(int, int, double, double)> zueinander, Func<int, bool> kennt) => (_x, _leute, _r, _w, _zueinander, _jetzt, _kennt) = (x, leute, r, new Zufall($"{saat}/fern/{x.Nr}"), zueinander, zueinander, kennt);
     /// <summary>Auf diesem Kern wird gerechnet.</summary>
-    public Fernlauf Auf(Spielkern k) { _k = k; return this; }
+    public Fernlauf Auf(Spielkern k) { _k = k; if (k.Karrierewelt is null) k.KriegHier = _x.Krieg ? () => true : null; return this; }
 
     private IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _jetzt;
     /// <summary>Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.</summary>
@@ -94,7 +94,10 @@ internal sealed class Fernlauf
     private bool Werte(Fernausgang a, Bergtour t, int naechte, int start, int ziel)
     {
         var v = t.Verlauf; var leute = t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(); a.Ende = v.Ende?.Tag ?? Hoechstens(DateOnly.FromDateTime(t.Gruppen.Max(q => q.Jetzt))); bool heil = true; var g = _k.Gelaende!;
-        a.Lawinen.AddRange(v.Lawinen); foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, NiemandWeiss(t, x.Kletterer) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
+        a.Lawinen.AddRange(v.Lawinen);
+        // Die Rechnung je Etappe weiß nicht immer, welcher Hang es war. Wen die Lawine erwischt hat, weiß sie trotzdem (REDWM 48)
+        foreach (var x in v.Vorfaelle.Where(x => x.Ursache == Todesursache.Lawine && !v.Lawinen.Any(l => l.Tag == x.Tag && l.Was.Erfasst.Contains(x.Kletterer))).GroupBy(x => (x.Tag, x.Feld))) a.Lawinen.Add(new(x.Key.Tag, x.First().Uhr, new(Welt.Lawinenstufe.Ruhig, 0, x.Key.Feld, -1, -1, x.Select(y => y.Kletterer).Distinct().Order().ToArray(), Array.Empty<int>(), Abstand.Zusammen, false), Array.Empty<int>()));
+        foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, NiemandWeiss(t, x.Kletterer) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
         foreach (var l in leute) if (!l.Lebt) { heil = false; if (a.Ereignisse.All(e => e.Wer != l.Nummer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(a.Ende, l.Nummer, NiemandWeiss(t, l.Nummer) ? Fernart.Verschollen : Fernart.Tot, (int)l.Koerper.Ursache)); } else { Koerperlich(a, l, a.Ende); if (l.Koerper.Leiden.Any(x => x.Stufe >= Stufe.Leicht && !_x.WarSchon(l.Nummer, x))) heil = false; }
         if (v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(v.Geholfen).Distinct().Order().ToArray() is { Length: > 0 } entschuldigt) { a.Rettung.Add((0, entschuldigt)); a.Anlaesse.AddRange(Hilfe(v)); }
         var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
@@ -161,7 +164,7 @@ internal sealed class Fernlauf
             foreach (var t in e.Leute) if (!t.M.Lebt && lebte.Contains(t.Nummer)) { if (t.Hochtraeger) a.Hochtraegertote++; else a.Ereignisse.Add(new(tag, t.Nummer, t.Vermisst is null ? Fernart.Tot : Fernart.Verschollen, (int)t.M.Koerper.Ursache)); }
             a.Versuche = Math.Max(a.Versuche, e.Versuche);
         }
-        Anlaesse(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
+        Anlaesse(); a.Lawinen.AddRange(_k.Berglawinen); _k.Berglawinen.Clear(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
         a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; if (e.Berg.OhneGipfel) a.Oben = Array.Empty<int>(); a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
         if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) { a.Gipfeltag = null; a.Grund = e.Umgekehrt.LastOrDefault(); }
         foreach (var t in e.Leute) if (!t.Hochtraeger && t.M.Lebt) { Koerperlich(a, t.M, a.Ende); } foreach (var (wer, was) in lernt.Fertig()) if (e.Leute.Any(t => t.Nummer == wer && t.M.Lebt)) Merke(wer, was); a.SahAlles = e.Leute.Where(t => !t.Hochtraeger && t.M.Lebt && t.WarOben).Select(t => t.Nummer).ToArray();

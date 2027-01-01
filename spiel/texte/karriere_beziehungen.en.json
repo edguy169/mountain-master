@@ -422,5 +422,7 @@
  "karriere_beziehungen.frage_zur_rede_planverheimlichen": "{wer} knows that you kept your plans to yourself and wants an answer.",
  "karriere_beziehungen.frage_zur_rede_falscheserzaehlen": "{wer} knows that what you said wasn't true and wants an answer.",
  "karriere_beziehungen.frage_zur_rede_gegendieabsprache": "{wer} knows that you didn't stick to what you had agreed and wants an answer.",
- "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} knows that you blamed someone who did nothing wrong, and wants an answer."
+ "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} knows that you blamed someone who did nothing wrong, and wants an answer.",
+ "karriere_beziehungen.kunden_tot": "{tote} {tote?client|clients} died on {ziel} while you were guiding. You blame yourself, and nobody books you for the rest of this month.",
+ "karriere_beziehungen.kunden_tot_ruf": "{tote} {tote?client|clients} died on {ziel} while you were guiding. It isn't the first time. People now call you reckless, and nobody books you for the rest of this month."
 }

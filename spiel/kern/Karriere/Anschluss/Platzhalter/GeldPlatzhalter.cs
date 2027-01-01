@@ -74,7 +74,7 @@ public class GeldPlatzhalter : Thema, IGeld
         return new Urlaubsauskunft(true, (int)Math.Round(tage * Lohn(wer) / ArbeitstageImMonat), false);
     }
 
-    public virtual bool Hat(int wer, string teil) => true;
+    public virtual bool Hat(int wer, string teil, string ziel = "") => true;
     public virtual int FehlendeAusruestung(int wer, string ziel, Fahrtart art) => 0;
 
     public virtual bool Zahle(int wer, int betrag, Zahlgrund wofuer)

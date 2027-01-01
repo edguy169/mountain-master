@@ -6,7 +6,7 @@ public enum Fahrtart : byte { Klettergarten, Tour, Expedition, Abenteuer }
 public enum Fahrtstand : byte { Geplant, Hinreise, AmBerg, Rueckreise, Vorbei, Geplatzt }
 /// <summary>Warum aus einer geplanten Fahrt nichts wird.</summary>
 public enum Platzgrund : byte { Abgesagt, NiemandDa, ZuWenigLeute, KeineGenehmigung, KeinGeld, Wetter }
-public enum Ausfallgrund : byte { Gestorben, Verletzt, NochUnterwegs, Abgesagt }
+public enum Ausfallgrund : byte { Gestorben, Verletzt, NochUnterwegs, Abgesagt, KeinGeld, DarfNicht }
 
 /// <summary>Wo jemand gerade steckt. Am Berg heißt vom ersten Tag des Anmarschs bis zum Ende des Rückmarschs (P78).</summary>
 public enum Lebenslage : byte { Zuhause, Reise, Berg }
@@ -131,7 +131,10 @@ public sealed class Fahrten
         return (ab, bis, bis.AddDays(1 + r.TageZurueck), r.TageZurueck);
     }
 
-    /// <summary>Verschiebt eine geplante Fahrt. Gibt, wer dann nicht kann. In dem Fall bleibt alles, wie es war.</summary>
+    /// <summary>
+    /// Verschiebt eine geplante Fahrt. Gibt, wer dann nicht kann. In dem Fall bleibt alles, wie es war. Das ist die eine Stelle für jedes Verschieben: Sie meldet es allen,
+    /// und Zahltag, Urlaub, Förderung, Genehmigung und Erinnerungen wandern darauf mit (REDWM 2 bis 6).
+    /// </summary>
     public IReadOnlyList<int> Verschiebe(Fahrt f, DateOnly abreise, int? bergtage = null)
     {
         NurGeplant(f);
@@ -139,9 +142,11 @@ public sealed class Fahrten
         var (ab, bis, zurueck, tage) = Zeiten(f.Leiter, f.Ziel, abreise, bergtage ?? f.BergBis.DayNumber - f.BergAb.DayNumber + 1);
         var nein = f.Leute.Where(w => !Frei(w, abreise, zurueck, f)).ToArray();
         if (nein.Length > 0) return nein;
+        var alt = f.Abreise; bool gleich = alt == abreise && f.BergAb == ab && f.BergBis == bis && f.Rueckkehr == zurueck;
         (f.Abreise, f.BergAb, f.BergBis, f.Rueckkehr, f.TageZurueck) = (abreise, ab, bis, zurueck, tage);
         foreach (int w in f.Leute) Ordne(w);
         Danach(f, f.Abreise);
+        if (!gleich) _k.Verteiler.Melde(alt == abreise ? new ReisetageAnders(f) : new FahrtVerschoben(f, alt));
         return nein;
     }
 
@@ -153,12 +158,12 @@ public sealed class Fahrten
         (f.Ziel, f.Route) = (ziel, route);
     }
 
-    /// <summary>Noch jemand kommt mit. Gibt nein, wenn er in dieser Zeit nicht kann.</summary>
+    /// <summary>Noch jemand kommt mit. Gibt nein, wenn er in dieser Zeit nicht kann oder dort nicht mehr Leute erlaubt sind.</summary>
     public bool Dazu(Fahrt f, int wer)
     {
         NurGeplant(f);
         if (f.Leute.Contains(wer)) return true;
-        if (!_k.Bestand.Lebt(wer) || !Frei(wer, f.Abreise, f.Rueckkehr)) return false;
+        if (!_k.Bestand.Lebt(wer) || !Frei(wer, f.Abreise, f.Rueckkehr) || !_k.Expeditionen.PlatzImTeam(f)) return false;
         f.LeuteListe.Add(wer);
         TrageBei(wer, f);
         _k.Verteiler.Melde(new KommtDazu(f, wer));
@@ -176,7 +181,8 @@ public sealed class Fahrten
         if (_k.Planung.FaehrtTrotzdem(f, wer) is not { } leiter) { Platze(f, Platzgrund.ZuWenigLeute); return; }
         if (!f.Leute.Contains(leiter)) throw new InvalidOperationException("Der neue Leiter fährt gar nicht mit");
         if (f.Leiter == leiter) return;
-        f.Leiter = leiter;
+        int alt = f.Leiter; f.Leiter = leiter;
+        _k.Verteiler.Melde(new LeiterWechsel(f, alt));
         ReiseWieDerLeiter(f);
     }
 

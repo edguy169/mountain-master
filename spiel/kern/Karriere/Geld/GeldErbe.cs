@@ -85,7 +85,7 @@ public sealed partial class Geldthema
         var g = _geld[wer]; if (geld > 0) Buche(wer, geld, nameof(Einnahme.Erbe)); if (eigen > 0 && g.Eigen == 0) SetzeWohnung(wer, g, Max(haus, R.Mindestens(K.Beziehungen.Kinder(wer))), eigen, false); else eigen = 0;
         // Solange ein Kind auf das Haus wartet, ruht der Kredit. ANNAHME
         if (eigen > 0) foreach (var k in kredite) { k.Seit = K.Heute.AddMonths(-k.Bezahlt); if (k.Bezahlt >= 12 * k.Jahre) continue; g.Kredite.Add(k); Merke(k.Seit.AddYears(k.Jahre), "geld/kredit", wer); }
-        Rechne(wer, g); g.Sachen.AddRange(sachen); if (geld == 0 && eigen == 0 && sachen.Count == 0) return;
+        Rechne(wer, g); foreach (var s in sachen) s.Ort = ""; g.Sachen.AddRange(sachen);      // was irgendwo eingelagert war, holen sie heim if (geld == 0 && eigen == 0 && sachen.Count == 0) return;
         Melde(new Geerbt(wer, von, geld, eigen > 0, sachen.Count)); if (!IstSpieler(wer) || !K.SpielerLebt) return;
         var was = new List<string>(); if (geld > 0) was.Add("geld"); if (eigen > 0) was.Add("haus"); if (sachen.Count > 0) was.Add("sachen"); var text = TextRef.Von("karriere_geld.er_erbe_" + string.Join("_", was), ("wer", K.Bestand[von].Name), ("betrag", geld));
         K.Beziehungen.Notiere(0, text); K.Halte(Anhaltegrund.Gestorben, von, text);

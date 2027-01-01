@@ -47,11 +47,10 @@
   "karriere_ausruestung.miete_knapp": "You cannot pay the next year, {m}, on {tag}. Then it is gone.",
   "karriere_ausruestung.heimschicken": "Ship it home, {m}",
   "karriere_ausruestung.verschenken": "Give it away",
-  "karriere_ausruestung.noch_nicht_von_hier": "You can only do this on the spot, after an expedition.",
   "karriere_ausruestung.material_daheim": "Tents, ropes and stoves at home",
   "karriere_ausruestung.nichts_eingelagert": "Nothing stored",
   "karriere_ausruestung.mehr_einlagern": "Store something",
-  "karriere_ausruestung.einlagern_satz": "After an expedition you can leave your things in the town where the walk-in starts.",
+  "karriere_ausruestung.einlagern_satz": "In any town where a walk-in starts, you can leave single items and pick them up on your next trip there. Until then you don't have them at home or on other mountains.",
   "karriere_ausruestung.nutzt_seil": "It catches you when you fall, and you need it to rappel.",
   "karriere_ausruestung.nutzt_steigeisen": "For hard snow and ice where boots would slip.",
   "karriere_ausruestung.nutzt_pickel": "For snow, ice and glaciers. It stops you when you slip.",
@@ -69,5 +68,7 @@
   "karriere_ausruestung.kein_fehlt": "missing",
   "karriere_ausruestung.kein_keins": "none",
   "karriere_ausruestung.kein_noch_nicht": "not invented yet",
-  "karriere_ausruestung.kein_nicht_hier": "not sold here"
+  "karriere_ausruestung.kein_nicht_hier": "not sold here",
+  "karriere_ausruestung.einlagern_hier": "You can leave things here right now. Choose them under your gear.",
+  "karriere_ausruestung.hier_lassen": "Leave it here, {m} a year"
 }

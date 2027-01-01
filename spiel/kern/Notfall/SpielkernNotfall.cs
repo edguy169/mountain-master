@@ -30,7 +30,9 @@ public sealed partial class Spielkern
     public Func<int, Zuhause?>? WerWartetZuhause { get; set; }
 
     /// <summary>Wer hier und in diesem Jahr von außen kommt.</summary>
-    public Rettungsdienst Rettungsdienst => Notfallregeln.Dienst(Notfallregeln.Region(Notfallregeln.Kartennummer(Gelaende!.Ordner), LandDerSeite), Welt!.Jahr.Jahr);
+    public Rettungsdienst Rettungsdienst => Notfallregeln.Dienst(Notfallregeln.Region(Notfallregeln.Kartennummer(Gelaende!.Ordner), LandDerSeite), Welt!.Jahr.Jahr) switch { var d when KriegHier?.Invoke() == true => d with { Stufe = Rettungsstufe.Niemand }, var d => d };
+    /// <summary>Ist hier gerade Krieg? Dann kommt keine Rettung, auch kein Hubschrauber (P76, REDWM 51). Das sagt die Karriere, ohne sie ist nie Krieg.</summary>
+    public Func<bool>? KriegHier { get; set; }
 
     private Notfalldienst Notdienst()
     {

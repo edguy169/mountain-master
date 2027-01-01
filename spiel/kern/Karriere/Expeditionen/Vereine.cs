@@ -22,7 +22,7 @@ public sealed partial class Expeditionsthema
 
     private void VerbindeVereine()
     {
-        Faellig("expeditionen/anfang", _ => Anfang()); Faellig("expeditionen/januar", _ => Januar()); Faellig("expeditionen/stelle_frei", v => { if (_vereine.TryGetValue(v.Angabe, out var x) && x.Chef == 0) SucheChef(x); }); Faellig("expeditionen/verein", v => EsGehtLos(v.Angabe, (int)v.Zahl)); Auf<JahrBeginnt>(_ => Merke(K.Heute.AddDays(1), "expeditionen/januar"));
+        Faellig("expeditionen/anfang", _ => Anfang()); Faellig("expeditionen/januar", _ => Januar()); Faellig("expeditionen/stelle_frei", v => { if (_vereine.TryGetValue(v.Angabe, out var x) && x.Chef == 0) SucheChef(x, v.Wer); }); Faellig("expeditionen/verein", v => EsGehtLos(v.Angabe, (int)v.Zahl)); Auf<JahrBeginnt>(_ => Merke(K.Heute.AddDays(1), "expeditionen/januar"));
         Auf<Gestorben>(m => { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); _bilanz.Remove(m.Wer); GibtAb(m.Wer); OhneOrganisator(m.Wer, true); }); Auf<KarriereGeaendert>(m => { if (m.Neu == Karrierestand.Rente) { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); GibtAb(m.Wer); OhneOrganisator(m.Wer, false); } }); Auf<WillAufhoeren>(m => GibtAb(m.Wer));
         Auf<FahrtVorbei>(m => { foreach (var v in _vereine.Values) if (v.Fahrt == m.Fahrt.Nr) v.Fahrt = 0; });
         K.Fragen.BeiAntwort("expeditionen/stelle", (q, wahl) => { if (_vereine.TryGetValue(q.Angabe, out var v)) { if (wahl == 0) SetzeChef(v, K.Spieler, false); else { v.Wartet = false; SucheChef(v, K.Spieler); } } });
@@ -80,6 +80,15 @@ public sealed partial class Expeditionsthema
     /// <summary>Wer eine Expedition organisiert hat und tot ist oder aufhört, gibt die Aufgabe an ihren Leiter weiter (REDWM 36). Ist die Expedition schon unterwegs, bringt er sie noch zu Ende, solange er lebt.</summary>
     private void OhneOrganisator(int wer, bool tot) { foreach (var x in _exp.Values) if (x.Organisator == wer && (tot || Geplant(x.Nr) is not null)) { x.Organisator = 0; if (Geplant(x.Nr) is { } f) { x.Unten.RemoveAll(u => u.Wer == wer); if (K.SpielerLebt && f.Leiter == K.Spieler) Sage(Text("organisator_weg", ("wer", Name(wer)), ("ziel", Berg(f.Ziel))), wer); } } }
     private void GibtAb(int wer) { foreach (var v in _vereine.Values) { if (v.Zweiter == wer) v.Zweiter = 0; if (v.Chef != wer) continue; v.Chef = 0; if (Geber(v.Id)?.Art == Geberart.Verein) Merke(K.Heute.AddDays(30), "expeditionen/stelle_frei", 0, 0, v.Id); } }
+
+    private Vereinsstand? MeinAmt(int wer) => K.Bestand.Lebt(wer) ? _vereine.Values.FirstOrDefault(v => v.Chef == wer && Geber(v.Id)?.Art == Geberart.Verein) : null;
+    public bool KannAmtAbgeben(int wer) => MeinAmt(wer) is not null;
+    /// <summary>Eine Expedition, die er schon leitet, bringt er noch zu Ende. Was er nur organisiert hat, übernimmt ihr Leiter. Offene Fragen des Vereins an ihn fallen weg.</summary>
+    public bool GibAmtAb(int wer)
+    {
+        if (MeinAmt(wer) is not { } v) return false; v.Chef = 0; v.Pruefen = false; K.Leute.GibStelle(wer, "zusaetzlich"); OhneOrganisator(wer, false); foreach (var q in K.Fragen.Offen.Where(q => wer == K.Spieler && q.Art == "expeditionen/auftrag").ToArray()) K.Fragen.NimmZurueck(q.Nr);
+        Merke(K.Heute.AddDays(30), "expeditionen/stelle_frei", wer, 0, v.Id); Melde(new NeuerVereinsleiter(v.Id, 0, wer, false)); if (wer == K.Spieler && K.SpielerLebt) Sage(Text("amt_abgegeben", ("verein", Geber(v.Id)?.Name ?? "")), 0); return true;
+    }
 
     /// <summary>Punkte dafür, ob ein Kletterer der Typ für einen Organisator ist (P277). Wer zu Panik neigt, wird es nie.</summary>
     private int Typ(int wer) { var w = Wesen(wer); if (R.TypNie.Any(z => P.Hat(w, z))) return -100; return R.TypPlus2.Count(z => P.Hat(w, z)) * 2 + R.TypPlus.Count(z => P.Hat(w, z)) - R.TypMinus.Count(z => P.Hat(w, z)) + (K.Planung.Bedeutung(wer) == Bedeutung.Lebensinhalt ? 1 : 0); }

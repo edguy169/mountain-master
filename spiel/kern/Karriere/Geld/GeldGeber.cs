@@ -44,6 +44,8 @@ public sealed partial class Geldthema
 
     public IReadOnlyList<Geldgeber> AlleGeber(int jahr) => R.Geber.Where(g => g.Gibt(jahr)).Select(g => new Geldgeber(g.Id, g.Geberart, g.Name, g.Land, g.Groesse == "groß" || g.Art == "staat", g.ZieleIm(jahr))).ToArray();
     public int Jahresgeld(string kennung) => R.Geber.FirstOrDefault(g => g.Id == kennung) is { Art: "verein" or "staat" } g ? Jahresbudget(g) : 0;
+    /// <summary>ANNAHME: Er bekommt den üblichen Tageslohn eines Bergführers in diesem Land.</summary>
+    public int FuehrerVorOrt(string ziel, DateOnly tag, int tage) => (int)Math.Round(R.Tageslohn(Berufe.Bergfuehrer, K.Regeln.Berge[ziel].Laender[0], tag.Year, 0) * tage);
     public double Fuehrerlohn(int wer) => R.Tageslohn(Berufe.Bergfuehrer, Land(wer), K.Heute.Year, K.Ruhm.Lebenswerk(wer));
     public int Geberkasse(string kennung) => _geberkasse.GetValueOrDefault(kennung);
     private IReadOnlyList<Vertrag> VertraegeVon(int wer) => _vertragVon.TryGetValue(wer, out var l) ? l.Where(v => !v.Angebot).ToArray() : Array.Empty<Vertrag>();
@@ -392,9 +394,22 @@ public sealed partial class Geldthema
                 if (da <= 0 || k.Topf.Any(z => z.Geber == id)) continue;
                 t ??= Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false);
                 if (!ZaehltFuer(v, t.Value)) continue;
-                k.Topf.Add(new Zuschuss { Geber = id, Betrag = da, Rest = da, Wer = w });
+                k.Topf.Add(new Zuschuss { Geber = id, Betrag = da, Rest = da, Wer = w, Jahr = Math.Max(f.Abreise.Year, K.Heute.Year) });
                 if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = Math.Max(0, v.Rest - da);
             }
+        }
+    }
+
+    /// <summary>
+    /// Ein Jahresbeitrag gilt für die Fahrten seines Jahres. Wandert die Fahrt ins nächste, nimmt sie dessen Beitrag, und der von diesem Jahr ist wieder frei (REDWM 5). Reicht der neue nicht, bleibt es beim alten.
+    /// </summary>
+    private void FoerderungZiehtMit(Fahrt f, Fahrtkasse k)
+    {
+        foreach (var z in k.Topf)
+        {
+            if (z.Geber[0] != 'v' || !int.TryParse(z.Geber.AsSpan(1), out int nr) || !_vertraege.TryGetValue(nr, out var v) || z.Jahr == 0) continue; int neu = Math.Max(f.Abreise.Year, K.Heute.Year); if (neu == z.Jahr || Frei(v, neu) < z.Betrag) continue;
+            if (z.Jahr > K.Heute.Year) v.Vorgriff = Math.Max(0, v.Vorgriff - z.Betrag); else if (z.Jahr == K.Heute.Year) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Betrag);
+            if (neu > K.Heute.Year) v.Vorgriff += z.Betrag; else v.Rest = Math.Max(0, v.Rest - z.Betrag); z.Jahr = neu;
         }
     }
 
@@ -420,7 +435,7 @@ public sealed partial class Geldthema
     {
         foreach (var z in k.Topf)
         {
-            if (z.Geber[0] == 'v' && int.TryParse(z.Geber.AsSpan(1), out int nr)) { if (_vertraege.TryGetValue(nr, out var v)) { if (f.Abreise.Year > K.Heute.Year) v.Vorgriff = Math.Max(0, v.Vorgriff - z.Rest); else if (f.Abreise.Year == K.Heute.Year) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Rest); } }
+            if (z.Geber[0] == 'v' && int.TryParse(z.Geber.AsSpan(1), out int nr)) { if (_vertraege.TryGetValue(nr, out var v)) { int jahr = z.Jahr > 0 ? z.Jahr : f.Abreise.Year; if (jahr > K.Heute.Year) v.Vorgriff = Math.Max(0, v.Vorgriff - z.Rest); else if (jahr == K.Heute.Year) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Rest); } }
             else if (z.Geber[0] == 'm' && int.TryParse(z.Geber.AsSpan(1), out int m)) MedienZurueck(m, z, geplatzt is not null);
             else if (_geberkasse.ContainsKey(z.Geber)) _geberkasse[z.Geber] += z.Rest;
             else if (z.Geber.StartsWith("person_", StringComparison.Ordinal)) { if (z.Rest > 0 && int.Parse(z.Geber.AsSpan(7), System.Globalization.CultureInfo.InvariantCulture) is var p && K.Bestand.Lebt(p)) Bekomme(p, z.Rest, Einnahme.Zurueck); }

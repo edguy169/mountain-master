@@ -14,7 +14,7 @@ public partial class Seitenthema : SeitenPlatzhalter
     /// <summary>Führungen spielt man selbst oder überspringt sie, einmal für alle eingestellt (P90).</summary>
     public bool FuehrtSelbst { get; set; }
     /// <summary>Der erste Tag der letzten Führung, die er selbst gespielt hat.</summary>
-    internal DateOnly GefuehrtAm { get; set; }
+    public DateOnly GefuehrtAm { get; internal set; }
     /// <summary>Welche eigene Linie für welche geplante Fahrt gemalt ist. Die Welt kennt Linien erst, wenn sie jemand geklettert ist.</summary>
     internal SortedDictionary<int, Planlinie> Linien { get; } = new();
 

@@ -39,11 +39,14 @@ public sealed class Bergnamen
         foreach (var k in d.GetProperty("karten").EnumerateObject()) _karten[k.Name] = (L(k.Value.GetProperty("orte")), L(k.Value.GetProperty("routen")));
         _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
     }
+    private readonly Dictionary<(string Karte, string Name), string> _hier = new();
+    /// <summary>Namen, die es nur in dieser Welt oder in diesem Jahr gibt, mit ihrem englischen Namen (Merkliste 54).</summary>
+    internal void Merke(string karte, IEnumerable<Welt.Ortsname> namen) { foreach (var k in _hier.Keys.Where(k => k.Karte == karte).ToArray()) _hier.Remove(k); foreach (var n in namen) if (n.En.Length > 0) { _hier[(karte, n.De)] = n.En; _hier[(karte, Kurz(n.De))] = Kurz(n.En); } }
     private static readonly Regex Klammer = new(@"\s*\([^)]*\)", RegexOptions.Compiled), Punkt = new(@"^Punkt (\d)\.?(\d{3})$", RegexOptions.Compiled);
     /// <summary>Wie in der Karte, ohne das, was in Klammern steht.</summary>
     public static string Kurz(string name) { string s = Klammer.Replace(name, "").Split(" / ")[0].Trim(); return s.Length == 0 ? name : s; }
     /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
-    public string Ort(string karte, string name, bool englisch) => Masse(!englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name)));
+    public string Ort(string karte, string name, bool englisch) => Masse(!englisch ? Kurz(name) : _hier.TryGetValue((karte, name), out var neu) ? neu : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name)));
     /// <summary>Steht in einem Namen eine Höhe, kommt sie in der eingestellten Einheit (FIX-13, Fund 119).</summary>
     internal Func<double, string>? Hoehe { get; set; } internal Func<bool>? InFuss { get; set; } private bool Fuss => InFuss?.Invoke() == true;
     private static readonly Regex Meter = new(@"\b(\d{1,2}[.,]?\d{3}) ?m\b", RegexOptions.Compiled), Fuesse = new(@"\b(\d{1,2}[.,]?\d{3}) ?(Fuß|Fuss|ft|feet)\b", RegexOptions.Compiled);
@@ -65,7 +68,7 @@ public sealed class Bergnamen
     }
     public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
-    public string? OrtImSatz(string karte, string name, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
+    public string? OrtImSatz(string karte, string name, bool englisch) => name.Length == 0 ? null : !englisch || _hier.ContainsKey((karte, name)) || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
     public string? RouteImSatz(string karte, Route r, bool englisch) => r.NurHier || !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
     private string? Uebersetzt(string kurz, bool ort)
     {
@@ -243,7 +246,7 @@ public sealed class Erzaehler
     }
     private string Ortswendung(int ort, string form, bool en)
     {
-        var g = _k.Gelaende!; var w = _k.Ortswendungen; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
+        var g = _k.Gelaende!; var w = _k.Ortswendungen; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort; if (ort >= 0 && g.Orte[ort].Name.Length == 0) ort = -1 - feld;
         if (Lager?.Invoke(feld) is { } lager) { string n = lager == 0 ? w.Mass("basislager", "", en) : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)); return Ortswendungen.Frei(n, en ? "at" : "in", form, en); }
         if (ort >= 0) { string name = Bergnamen.Kurz(g.Orte[ort].Name); if (w.Ort(g.Ordner, name, form, en) is { } fertig) return fertig; string heisst = _namen.Ort(g.Ordner, g.Orte[ort].Name, en); return Ortswendungen.Frei(g.Orte[ort].Art == "gipfel" ? en ? Bergartikel.Mit(heisst, "the") : Bergartikel.Mit(heisst, "der") : heisst, en ? "at" : "an", form, en); }
         return w.Gelaende(Lagewerte.Baustein(g, feld), form, en) ?? w.Mass("hoehe", _fmt.Meter(Math.Round(g.Z[feld] / 10.0) * 10), en);
@@ -276,7 +279,7 @@ public sealed class Erzaehler
     /// <summary>Name des Orts. Ohne Namen nennt er die Höhe.</summary>
     public string Ortsname(int ort, bool? englisch = null)
     {
-        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
+        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort; if (ort >= 0 && g.Orte[ort].Name.Length == 0) ort = -1 - feld;
         // Ein Lager heißt nach seiner Nummer in dieser Expedition, dahinter steht, wo es ist (Merkliste 53). Der Platz selbst hat keine Nummer
         if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + _k.Bergnamen.Masse(wo) + Texte.Beisatz : "");
         if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && platz.Name.Contains("lager", StringComparison.OrdinalIgnoreCase) && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", _k.Bergnamen.Masse(lage)));

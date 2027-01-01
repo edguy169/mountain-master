@@ -19,7 +19,7 @@ public sealed partial class Geldthema
             Melde(new PostVomBerg(v.Wer, v.Angabe[..i], v.Angabe[(i + 1)..], (int)v.Zahl));
         });
         // Bei einem Raub sind Geld und Ausrüstung weg (P76). Das Geld nimmt Thema 1. Was danach vom Berg zurückkommt, gehört ihm nicht mehr
-        Auf<Zwischenfall>(m => { if (m.Art == Zwischenfallart.Raub) foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) { g.Sachen.Clear(); g.ZurueckVon = m.Fahrt.Nr; } });
+        Auf<Zwischenfall>(m => { if (m.Art == Zwischenfallart.Raub) foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) { g.Sachen.RemoveAll(s => s.Ort.Length == 0); g.ZurueckVon = m.Fahrt.Nr; } });
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) NutztAb(w, g, m.Fahrt); });
     }
 
@@ -31,18 +31,32 @@ public sealed partial class Geldthema
     private Geraetezustand Zustand(Stueck s) => s.Zustand == Geraetezustand.Gut && ZuAlt(s) ? Geraetezustand.Angeschlagen : s.Zustand;
 
     /// <summary>Sein bestes Stück davon: das neueste Modell, bei gleichem Modell das bessere.</summary>
-    private Stueck? Bestes(Geldstand g, string teil)
+    /// <param name="ort">Was dort eingelagert ist, zählt mit. Was woanders liegt, hat er nicht (Merkliste 58).</param>
+    private Stueck? Bestes(Geldstand g, string teil, string ort = "")
     {
         Stueck? b = null;
         foreach (var s in g.Sachen)
-            if (TeilVon(s) == teil && s.Zustand != Geraetezustand.Kaputt && (b is null || R.Ausruestung.Modell(s.Modell).KaufbarAb is var x && R.Ausruestung.Modell(b.Modell).KaufbarAb is var y && (x > y || x == y && Zustand(s) < Zustand(b)))) b = s;
+            if ((s.Ort.Length == 0 || s.Ort == ort) && TeilVon(s) == teil && s.Zustand != Geraetezustand.Kaputt && (b is null || R.Ausruestung.Modell(s.Modell).KaufbarAb is var x && R.Ausruestung.Modell(b.Modell).KaufbarAb is var y && (x > y || x == y && Zustand(s) < Zustand(b)))) b = s;
         return b;
     }
 
-    public bool Hat(int wer, string teil) => Bestes(_geld[wer], teil) is not null;
+    public bool Hat(int wer, string teil, string ziel = "") => Bestes(_geld[wer], teil, Ort(ziel)) is not null;
+    private string Ort(string ziel) => ziel.Length == 0 ? "" : K.Expeditionen.Startort(ziel);
+
+    // ---- Eigene Teile einlagern (Merkliste 58) -------------------------------------------------------------------------------------------
+
+    public IReadOnlyList<Ausruestungsstueck> TeileBei(int wer, string ort) => _geld.Finde(wer) is not { } g || ort.Length == 0 ? Array.Empty<Ausruestungsstueck>() : g.Sachen.Where(s => s.Ort == ort).Select(Als).ToArray();
+    public double Teilegewicht(int wer, string ort) { double kg = 0; if (ort.Length > 0 && _geld.Finde(wer) is { } g) foreach (var s in g.Sachen) if (s.Ort == ort) kg += R.Ausruestung.Modell(s.Modell).Kg; return kg; }
+    public bool LegeTeilHin(int wer, string modell, string ort)
+    {
+        if (ort.Length == 0 || _geld.Finde(wer) is not { } g || g.Sachen.Where(s => s.Ort.Length == 0 && s.Modell == modell && s.Zustand != Geraetezustand.Kaputt).OrderByDescending(Zustand).FirstOrDefault() is not { } s0) return false; s0.Ort = ort; return true;
+    }
+    public void TeileZurueck(int wer, string ort, bool weg) { if (_geld.Finde(wer) is not { } g || ort.Length == 0) return; if (weg) g.Sachen.RemoveAll(s => s.Ort == ort); else foreach (var s in g.Sachen) if (s.Ort == ort) s.Ort = ""; }
+
 
     public IReadOnlyList<Ausruestungsstueck> Ausruestung(int wer) =>
-        _geld[wer].Sachen.Select(s => new Ausruestungsstueck(TeilVon(s), s.Modell, Zustand(s), s.Gekauft, ZuAlt(s), Verkaufswert(s))).ToArray();
+        _geld[wer].Sachen.Where(s => s.Ort.Length == 0).Select(Als).ToArray();
+    private Ausruestungsstueck Als(Stueck s) => new(TeilVon(s), s.Modell, Zustand(s), s.Gekauft, ZuAlt(s), Verkaufswert(s));
     private int Verkaufswert(Stueck s) => s.Geschenkt || s.Halb || ZuAlt(s) || s.Zustand != Geraetezustand.Gut ? 0 : R.Verkaufswert(s.Bezahlt);
 
     /// <summary>
@@ -95,7 +109,7 @@ public sealed partial class Geldthema
     public bool Verkaufe(int wer, string teil)
     {
         var g = _geld[wer];
-        var s = g.Sachen.Where(x => TeilVon(x) == teil).OrderByDescending(Verkaufswert).FirstOrDefault();
+        var s = g.Sachen.Where(x => x.Ort.Length == 0 && TeilVon(x) == teil).OrderByDescending(Verkaufswert).FirstOrDefault();
         if (s is null || Verkaufswert(s) is var wert && wert == 0) return false;
         g.Sachen.Remove(s);
         Buche(wer, wert, nameof(Einnahme.Verkauf));
@@ -105,7 +119,7 @@ public sealed partial class Geldthema
     /// <summary>ANNAHME: Flicken kostet nichts, das Konzept nennt keinen Preis.</summary>
     public bool Flicke(int wer, string teil)
     {
-        var s = _geld[wer].Sachen.FirstOrDefault(x => TeilVon(x) == teil && x.Zustand == Geraetezustand.Angeschlagen && !ZuAlt(x));
+        var s = _geld[wer].Sachen.FirstOrDefault(x => x.Ort.Length == 0 && TeilVon(x) == teil && x.Zustand == Geraetezustand.Angeschlagen && !ZuAlt(x));
         if (s is null) return false;
         s.Zustand = Geraetezustand.Gut;
         return true;
@@ -126,12 +140,12 @@ public sealed partial class Geldthema
         return billigstes is not null && billigstes.Zusammen <= geld ? billigstes : null;
     }
 
-    public IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile)
+    public IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "")
     {
         var offen = new List<string>();
         foreach (string t in teile)
         {
-            if (Hat(wer, t)) continue;
+            if (Hat(wer, t, ziel)) continue;
             if (Angebot(wer, t, Math.Max(0, Konto(wer)), false) is not { } a || !Kaufe(wer, a)) offen.Add(t);
         }
         return offen;
@@ -153,7 +167,7 @@ public sealed partial class Geldthema
     {
         if (ImKader(wer)) return 0;     // für den Kader kauft der Staat (P141)
         int m = 0;
-        foreach (string t in Braucht(wer, ziel, "", art)) if (!Hat(wer, t)) m += Angebot(wer, t, int.MaxValue, false)?.Zusammen ?? 0;
+        foreach (string t in Braucht(wer, ziel, "", art)) if (!Hat(wer, t, ziel)) m += Angebot(wer, t, int.MaxValue, false)?.Zusammen ?? 0;
         return m;
     }
 
@@ -163,11 +177,11 @@ public sealed partial class Geldthema
     /// </summary>
     private void Ruestet(int wer, Geldstand g, Fahrt f)
     {
-        foreach (string t in Braucht(wer, f.Ziel, f.Route, f.Art))
+        string ort = Ort(f.Ziel); foreach (string t in Braucht(wer, f.Ziel, f.Route, f.Art))
         {
             bool alle = Geldregeln.FuerAlle.Contains(t);
-            if (alle && (wer != f.Leiter || f.Leute.Any(w => w != wer && _geld.Finde(w) is { } x && Bestes(x, t) is { } y && !ZuAlt(y)))) continue;
-            var da = Bestes(g, t);
+            if (alle && (wer != f.Leiter || f.Leute.Any(w => w != wer && _geld.Finde(w) is { } x && Bestes(x, t, ort) is { } y && !ZuAlt(y)))) continue;
+            var da = Bestes(g, t, ort);
             double viertel = Konto(wer) * R.D.GetProperty("markt").GetProperty("besser_hoechstens_anteil").GetDouble();
             if (ImKader(wer)) { if (da is null || ZuAlt(da)) Bekommt(g, R.Ausruestung.Teil(t).Modelle.Last(m => m.GibtEs(K.Heute.Year)).Id, 0, true, false); continue; }
             var neu = Angebot(wer, t, int.MaxValue, false);
@@ -175,9 +189,9 @@ public sealed partial class Geldthema
             if (da is not null && !ZuAlt(da) && !besser) continue;
             if (Angebot(wer, t, Math.Max(0, Konto(wer)), neu is null || neu.Zusammen > viertel) is not { } a) continue;
             // Es kommt rechtzeitig an, deshalb hat er es gleich in der Hand
-            if (da is not null && Verkaufswert(da) > 0) Verkaufe(wer, t);
+            if (da is { Ort.Length: 0 } && Verkaufswert(da) > 0) Verkaufe(wer, t);
             Buche(wer, -a.Zusammen, nameof(Zahlgrund.Ausruestung));
-            g.Sachen.RemoveAll(s => TeilVon(s) == t);
+            g.Sachen.RemoveAll(s => s.Ort.Length == 0 && TeilVon(s) == t);
             Bekommt(g, a.Modell, a.Preis, false, a.Gebraucht);
         }
     }
@@ -202,7 +216,7 @@ public sealed partial class Geldthema
     /// <summary>Wer im Team zwei davon hat, leiht das schlechtere her.</summary>
     private (Geldstand Von, Stueck Was)? Uebrig(int wer, string teil, IReadOnlyList<int> team)
     {
-        foreach (int w in team) if (w != wer && _geld.Finde(w) is { } x && Bestes(x, teil) is { } gut && x.Sachen.Find(y => TeilVon(y) == teil && y.Zustand != Geraetezustand.Kaputt && y != gut) is { } s) return (x, s);
+        foreach (int w in team) if (w != wer && _geld.Finde(w) is { } x && Bestes(x, teil) is { } gut && x.Sachen.Find(y => y.Ort.Length == 0 && TeilVon(y) == teil && y.Zustand != Geraetezustand.Kaputt && y != gut) is { } s) return (x, s);
         return null;
     }
 
@@ -246,7 +260,7 @@ public sealed partial class Geldthema
             }
             SagtWasWegIst(wer, weg);
         }
-        if (!IstSpieler(wer)) foreach (var s in g.Sachen) if (s.Zustand == Geraetezustand.Angeschlagen && !ZuAlt(s)) s.Zustand = Geraetezustand.Gut;
+        if (!IstSpieler(wer)) foreach (var s in g.Sachen) if (s.Ort.Length == 0 && s.Zustand == Geraetezustand.Angeschlagen && !ZuAlt(s)) s.Zustand = Geraetezustand.Gut;
     }
 
     // ---- Bilder und Bücher vom Berg (P223) ---------------------------------------------------------------------------------------------------

@@ -194,6 +194,8 @@ public interface IRuhm
     int ToteAm(string ziel) => 0;
     /// <summary>Wie eine Route in dieser Welt heißt (P211), leer wenn sie noch keinen Namen hat.</summary>
     string Routenname(string ziel, string route) => "";
+    /// <summary>Nach wem eine Stelle am Berg in dieser Welt heißt (Merkliste 54), nur der Nachname, leer, solange sie nach ihrer Lage heißt.</summary>
+    string Stellenname(string karte, int ort) => "";
     /// <summary>War der Spieler dort der Erste? Dann darf er ihr einen Namen geben, auch später noch.</summary>
     bool DarfBenennen(string ziel, string route) => false;
     /// <summary>Bitte: Die Route des Spielers heißt ab jetzt so. Gibt nein, wenn er nicht darf oder der Name leer oder zu lang ist.</summary>

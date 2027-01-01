@@ -7,7 +7,7 @@ public sealed partial class Expeditionsthema
 {
     private void VerbindeFirmen()
     {
-        K.Fragen.BeiAntwort("expeditionen/firma", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) FuehrtFirma(K.Spieler, q.Angabe.Split('|')[0], q.Angabe.Split('|')[1], DateOnly.FromDayNumber((int)q.Zahl)); });
+        K.Fragen.BeiAntwort("expeditionen/firma", (q, wahl) => { if (wahl == 0 && K.SpielerLebt && !FuehrtFirma(K.Spieler, q.Angabe.Split('|')[0], q.Angabe.Split('|')[1], DateOnly.FromDayNumber((int)q.Zahl))) Sage(Text("firma_geht_nicht"), 0); });
         Faellig("expeditionen/firmaende", v => FirmaFertig((int)v.Zahl));
     }
     public bool Firmenfahrt(int fahrtNr) => _exp.TryGetValue(fahrtNr, out var x) && x.Marken.ContainsKey("firma");
@@ -31,14 +31,14 @@ public sealed partial class Expeditionsthema
     /// <summary>Jeden Januar ein Angebot für das Frühjahr am Everest, ab 2010 auch eines für den Herbst.</summary>
     private void FirmaFragt(Firmenregeln r, int jahr)
     {
-        var a = R.Firmen.GetProperty("angebot_spieler"); foreach (bool herbst in new[] { false, true }) { if (jahr < I(a, herbst ? "herbst_ab" : "everest_ab") || r.Wege.FirstOrDefault(w => w.Jahr <= jahr && w.Ziel is not null && w.Route is not null && (herbst ? w.Saison == "Herbst" : w.Seite is not null)) is not { Ziel: { } ziel, Route: { } route } weg) continue; var ab = Firmenstart(ziel, jahr, weg.Saison); K.Fragen.Stelle("expeditionen/firma", Text("frage_firma", ("ziel", Berg(ziel)), ("monat", Monat(ab)), ("tage", Firmentage), ("m", Firmenlohn(K.Spieler))), new[] { Text("firma_ja"), Text("firma_nein") }, 1, 1, K.Heute.AddDays(30), 0, ab.DayNumber, ziel + "|" + route, Anhaltegrund.Einladung); }
+        var a = R.Firmen.GetProperty("angebot_spieler"); foreach (bool herbst in new[] { false, true }) { if (jahr < I(a, herbst ? "herbst_ab" : "everest_ab") || r.Wege.FirstOrDefault(w => w.Jahr <= jahr && w.Ziel is not null && w.Route is not null && (herbst ? w.Saison == "Herbst" : w.Seite is not null)) is not { Ziel: { } ziel, Route: { } route } weg) continue; var ab = Firmenstart(ziel, jahr, weg.Saison); K.Fragen.Stelle("expeditionen/firma", Text("frage_firma", ("ziel", Berg(ziel)), ("monat", Monat(ab)), ("tage", Firmentage), ("m", Firmenlohn(K.Spieler))), new[] { Zusage(Text("firma_ja"), Text("firma_ja_unterwegs"), was => Text("firma_ja_absagen", ("was", was)), ab, ab.AddDays(Firmentage + 20)), Text("firma_nein") }, 1, 1, K.Heute.AddDays(30), 0, ab.DayNumber, ziel + "|" + route, Anhaltegrund.Einladung); }
     }
     private int Firmentage => I(R.Annahmen.GetProperty("firma_tage"), "tage"); private int Firmenlohn(int wer) => (int)Math.Round(K.Geld.Fuehrerlohn(wer) * Firmentage);
 
     /// <summary>Solange er dort arbeitet, hat er keine Zeit für eigene Touren. Die Firma zahlt Reise, Genehmigung und Ausrüstung.</summary>
     private bool FuehrtFirma(int wer, string ziel, string route, DateOnly ab)
     {
-        if (ab <= K.Heute || !K.Leute.KannKlettern(wer)) return false; if (SelbstDran(wer)) K.Planung.MachtFrei(ab, ab.AddDays(Firmentage + 20)); if (K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Expedition, ziel, route, wer, new[] { wer }, ab, Firmentage)).Fahrt is not { } f) return false; var x = _exp[f.Nr] = new Expedition { Nr = f.Nr, Plan = new Aufstellung(Expeditionsart.Unterstuetzt, 1, 1, 0, new int[4], 0) }; x.Marken["firma"] = x.Marken["besuch"] = x.Marken["material"] = 1; x.Abgemacht[wer] = new Absprache(Beitragsart.Pro, Firmenlohn(wer)); K.Geld.SetzeBeitrag(f.Nr, wer, Beitragsart.Pro, Firmenlohn(wer)); return true;
+        if (ab <= K.Heute || !K.Leute.KannKlettern(wer)) return false; if (SelbstDran(wer) && K.Planung.WasFaelltWeg(ab, ab.AddDays(Firmentage + 20)) is null) return false; if (SelbstDran(wer)) K.Planung.MachtFrei(ab, ab.AddDays(Firmentage + 20)); if (K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Expedition, ziel, route, wer, new[] { wer }, ab, Firmentage)).Fahrt is not { } f) return false; var x = _exp[f.Nr] = new Expedition { Nr = f.Nr, Plan = new Aufstellung(Expeditionsart.Unterstuetzt, 1, 1, 0, new int[4], 0) }; x.Marken["firma"] = x.Marken["besuch"] = x.Marken["material"] = 1; x.Abgemacht[wer] = new Absprache(Beitragsart.Pro, Firmenlohn(wer)); K.Geld.SetzeBeitrag(f.Nr, wer, Beitragsart.Pro, Firmenlohn(wer)); return true;
     }
 
     /// <summary>
