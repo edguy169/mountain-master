@@ -6,7 +6,7 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 
 | Schritt | Wer | Wartet auf |
 |---|---|---|
-| 1 Prüfen, alle gleichzeitig, Zweig `redproto` | 5A (1), 5B (2 und 4), 5C (3), 5E (5), 5H neu (7), 5G (8), 5I neu (9) | nichts |
+| 1 Prüfen, alle gleichzeitig, Zweig `redproto`. Nur was seit dem 31.12. neu oder geändert ist, ob die 125 Funde behoben sind, und was nie geprüft wurde (Oberfläche). Die Prüfer 2 bis 5 laufen nicht noch einmal | 5A (1, spielt), 5H neu (7), 5G (8), 5I neu (9) | nichts |
 | 1b Messen, was beim Eichen nicht passt, samt Everest im Eis. Nur messen, nichts ändern | S4e | nichts |
 | 2 Gegenprüfen, eine Liste | 5D | 1 |
 | 3 Beheben | S4e, S6, G1 | 2 |
