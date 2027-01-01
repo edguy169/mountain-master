@@ -207,7 +207,7 @@ public sealed class Erzaehler
         bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
         // Ein Lager heißt nach seiner Nummer in dieser Expedition, dahinter steht, wo es ist (Merkliste 53). Der Platz selbst hat keine Nummer
         if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + wo + Texte.Beisatz : "");
-        if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", lage));
+        if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && platz.Name.Contains("lager", StringComparison.OrdinalIgnoreCase) && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", lage));
         if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - feld;
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }

@@ -63,11 +63,15 @@ public sealed class Gruppenplan
     /// <summary>
     /// Traut sich einer diesen Weg mit dem zu, der ihn vorschlägt? Dieselbe Rechnung wie beim Planen: Er hält es für möglich (P195), und es ist ihm nicht zu gefährlich (P170, P182). Danach sucht sich der Spieler gewürfelte Partner aus (P334, FIX-13).
     /// </summary>
-    public bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken)
+    public bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken) => Traut(ideeVon, er, linie, wann, haken, new());
+    /// <summary>Dasselbe für viele nacheinander. Die Stelle, an der der Letzte nicht mehr wollte, kommt beim Nächsten zuerst, und wem ein Stück zu gefährlich ist, für den ist der Rest egal.</summary>
+    public Func<Mitglied, bool> Zutrauen(Mitglied ideeVon, Linie linie, DateTime wann, bool haken) { var gemerkt = new Zuerst(); return er => Traut(ideeVon, er, linie, wann, haken, gemerkt); }
+    private sealed class Zuerst { public Weg? Weg; public int Stelle = -1; public double Hoechstens = double.PositiveInfinity; }
+    private bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken, Zuerst z)
     {
         bool Selbst(Mitglied m) => m.Spieler || m.Wesen.Hat(Wesen.Visionaer); var p = er.Jetzt(wann); var q = ideeVon.Jetzt(wann);
         if (Glaube is { } gl && GiltAlsUnmoeglich?.Invoke(linie, DateOnly.FromDateTime(wann), haken) == true && !gl.MachtMit(Selbst(er), Selbst(ideeVon), p.Vertrauen(q))) return false;
-        return _l.E.Gefahr(p, Sieht(new[] { ideeVon, er }, 1, linie, wann, haken)) <= _l.E.Grenze(p, new Zielumstand(er.Ziel, Familie: er.Familie, NachScheitern: er.NachScheitern)) - _l.E.Abstand(p);          // wohlfühlen heißt mit Abstand zur Grenze, wie beim Passen der Stufe
+        z.Hoechstens = _l.E.Grenze(p, new Zielumstand(er.Ziel, Familie: er.Familie, NachScheitern: er.NachScheitern)) - _l.E.Abstand(p); return Sieht(new[] { ideeVon, er }, 1, linie, wann, haken, z) is { } m && _l.E.Gefahr(p, m) <= z.Hoechstens;          // wohlfühlen heißt mit Abstand zur Grenze, wie beim Passen der Stufe
     }
 
     /// <summary>Die Idee zuerst, dahinter, was die anderen auf ihrer Karte finden, das Ähnlichste vorn. Was zu mehr als 70 % gleich ist, zählt nur einmal.</summary>
@@ -91,16 +95,20 @@ public sealed class Gruppenplan
     }
 
     /// <summary>Wie einer diesen Weg sieht: das gefährlichste Stück bei gutem Wetter und ausgeruht (P170), mit seiner eigenen Karte und dem Besten der anderen am Seil.</summary>
-    private Moeglichkeit Sieht(IReadOnlyList<Mitglied> gruppe, int i, Linie linie, DateTime wann, bool haken)
+    private Moeglichkeit Sieht(IReadOnlyList<Mitglied> gruppe, int i, Linie linie, DateTime wann, bool haken) => Sieht(gruppe, i, linie, wann, haken, null)!;
+    /// <summary>Mit <paramref name="z"/> ist das Ergebnis null, sobald ihm ein Stück zu gefährlich ist.</summary>
+    private Moeglichkeit? Sieht(IReadOnlyList<Mitglied> gruppe, int i, Linie linie, DateTime wann, bool haken, Zuerst? z)
     {
-        var m = gruppe[i]; var weg = linie.Weg(_v.U.Rechnung.G, _v.U.Regeln, false, _v.U.Welt.Jahr.Steht); var seil = new List<Mitglied> { m };
+        var m = gruppe[i]; var weg = z?.Weg ?? linie.Weg(_v.U.Rechnung.G, _v.U.Regeln, false, _v.U.Welt.Jahr.Steht); if (z is not null) z.Weg = weg; var seil = new List<Mitglied> { m };
         if (gruppe.Where((_, j) => j != i).MaxBy(x => x.Koerper.MitAlter(Faehigkeit.Fels) + x.Koerper.MitAlter(Faehigkeit.Eis)) is { } p) seil.Add(new Mitglied(p.Geher, p.Wesen) { Karte = m.Karte, Blick = m.Blick });
         double hoch = weg.Stellen.Max(s => _v.U.Rechnung.G.Z[s.FeldBis]), stunden = 0, chance = 0; double? summe = null; double schlimmste = -1; var t = _v.GuteZeit(wann, hoch).Date.AddHours(6); var ich = m.Jetzt(t);
+        double Gef(Stueckblick? q) => q is null ? double.PositiveInfinity : _l.E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Chance = q.Schlimm[0], Summe = q.Summe[0] });
+        (Stueckblick?, double) Besser(int k) { Stueckblick? a = _v.Stueck(seil, weg, k, Technik.Ueblich, t, false, false), h = haken ? _v.Stueck(seil, weg, k, Technik.Haken, t, false, false) : null; double ga = Gef(a), gh = Gef(h); return gh < ga ? (h, gh) : (a, ga); }
+        if (z is { Stelle: >= 0 } && Besser(z.Stelle).Item2 > z.Hoechstens) return null;
         for (int k = 0; k < weg.Stellen.Count;)
         {
-            Stueckblick? a = _v.Stueck(seil, weg, k, Technik.Ueblich, t, false, false), h = haken ? _v.Stueck(seil, weg, k, Technik.Haken, t, false, false) : null; double Gef(Stueckblick? q) => q is null ? double.PositiveInfinity : _l.E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Chance = q.Schlimm[0], Summe = q.Summe[0] });
-            double ga = Gef(a), gh = Gef(h); var b = gh < ga ? h : a; if (b is null) { stunden += weg.Stellen[k].Minuten / 60; schlimmste = double.PositiveInfinity; chance = .5; summe = -9; k++; continue; }          // darüber kommen sie nach seiner Meinung nicht
-            if (Math.Min(ga, gh) > schlimmste) { schlimmste = Math.Min(ga, gh); chance = b.Schlimm[0]; summe = b.Summe[0]; } stunden += b.Stunden; k = Math.Max(k + 1, b.Bis);
+            var (b, g) = Besser(k); if (z is not null && g > z.Hoechstens) { z.Stelle = k; return null; } if (b is null) { stunden += weg.Stellen[k].Minuten / 60; schlimmste = double.PositiveInfinity; chance = .5; summe = -9; k++; continue; }          // darüber kommen sie nach seiner Meinung nicht
+            if (g > schlimmste) { schlimmste = g; chance = b.Schlimm[0]; summe = b.Summe[0]; } stunden += b.Stunden; k = Math.Max(k + 1, b.Bis);
         }
         // Wie schwer es ist, weiß er nur von seiner Karte, und da irrt sich jeder anders
         if (m.Karte is { } eigene) { var bild = _p.Bild.Lies(eigene, Kopf(m, haken), Wetter.TagNr(DateOnly.FromDateTime(wann))); double drueber = double.NegativeInfinity; foreach (int f in linie.Felder) if (!bild.Grau[f] && _v.U.Rechnung.G.Art[f] == Gelaende.Klettern) drueber = Math.Max(drueber, bild.Drueber(f)); summe = double.IsInfinity(drueber) ? null : -drueber; }
