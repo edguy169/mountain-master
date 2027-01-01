@@ -85,6 +85,8 @@ public sealed class Zustand
     public int Profil { get; set; }
     /// <summary>Die Leute haben schon eine Tour hinter sich und bleiben, auch wenn sie einmal gewürfelt waren.</summary>
     public bool Bewaehrt { get; set; }
+    /// <summary>War er schon auf der Seite Team?</summary>
+    public bool TeamGesehen { get; set; }
     /// <summary>Je Person ein Rucksack, zuletzt was am Ausgangspunkt bleibt. Null, solange noch keiner gepackt hat.</summary>
     public List<List<Packstueck>>? Packliste { get; set; }
     /// <summary>Wofür gepackt ist. Ändert sich etwas davon, packt die Figur neu.</summary>

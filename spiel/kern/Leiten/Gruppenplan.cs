@@ -40,14 +40,17 @@ public sealed class Gruppenplan
 
     /// <param name="ideeVon">Stelle in der Gruppe, wer die Tour vorgeschlagen hat.</param>
     /// <param name="idee">Die Linie, um die es geht. Ohne Angabe sucht der, der plant, selbst eine.</param>
+    /// <param name="nurIdee">Es geht nur um diese eine Linie, wie auf dem Plan des Spielers. Sonst sagt einer für eine Linie ab, die gar niemand gehen will.</param>
     /// <param name="spieler">Der Spieler hat schon gewählt: seine Nummer und der Vorschlag.</param>
-    public Gruppenergebnis Plane(IReadOnlyList<Mitglied> gruppe, int ideeVon, Linie? idee, IReadOnlyList<int> starts, IReadOnlyList<int> ziele, DateTime wann, bool hatLust = true, bool haken = true, (int Wer, int Nr)? spieler = null)
+    public Gruppenergebnis Plane(IReadOnlyList<Mitglied> gruppe, int ideeVon, Linie? idee, IReadOnlyList<int> starts, IReadOnlyList<int> ziele, DateTime wann, bool hatLust = true, bool haken = true, (int Wer, int Nr)? spieler = null, bool nurIdee = false)
     {
         int tag = Wetter.TagNr(DateOnly.FromDateTime(wann)); var wer = gruppe.Select(m => m.Wer).ToArray(); var pers = gruppe.Select(m => m.Jetzt(wann)).ToArray(); int planer = Lagerplaner.WerPlant(wer, ideeVon, hatLust, pers[ideeVon].Wesen.Hat(Wesen.Verantwortungslos));
-        var v = Vorschlaege(gruppe, planer, ideeVon, idee, starts, ziele, tag, haken); Erklaere(gruppe, v);
+        var v = nurIdee && idee is not null ? new List<Gruppenvorschlag> { new(idee, ideeVon, 1) } : Vorschlaege(gruppe, planer, ideeVon, idee, starts, ziele, tag, haken); Erklaere(gruppe, v);
         var sicht = gruppe.Select((_, i) => (IReadOnlyList<Moeglichkeit>)v.Select(x => Sieht(gruppe, i, x.Linie, wann, haken)).ToArray()).ToArray(); var grenzen = pers.Select((p, i) => _l.E.Grenze(p, new Zielumstand(gruppe[i].Ziel, Familie: gruppe[i].Familie, NachScheitern: gruppe[i].NachScheitern))).ToArray();
         var gibt = spieler is { } s ? (pers.First(p => p.Nummer == s.Wer), s.Nr) : ((Person, int)?)null; var (plan, kommt, ab, _) = _l.PlanEinigen(pers, sicht, pers[planer], grenzen, gibt);
         var ein = new List<(int, Planeinwand)>(); for (int i = 0; i < gruppe.Count; i++) { var m = sicht[i][0]; if (_l.E.Gefahr(pers[i], m) > grenzen[i]) ein.Add((wer[i].Nummer, m.Summe is < -2 ? Planeinwand.ZuSchwer : m.WegWeit ? Planeinwand.ZuUnbekannt : Planeinwand.ZuGefaehrlich)); }
+        // Wer absagt, sagt auch, warum
+        foreach (var p in ab) if (ein.All(e => e.Item1 != p.Nummer)) ein.Add((p.Nummer, Planeinwand.ZuGefaehrlich));
         // Was als unmöglich gilt, macht nur mit, wer selbst visionär ist oder dem genug vertraut, der die Idee hat und daran glaubt (P195)
         if (plan >= 0 && Glaube is { } gl && GiltAlsUnmoeglich?.Invoke(v[plan].Linie, DateOnly.FromDateTime(wann), haken) == true)
         {
@@ -55,6 +58,16 @@ public sealed class Gruppenplan
             foreach (int i in nicht) { ein.RemoveAll(e => e.Item1 == wer[i].Nummer); ein.Add((wer[i].Nummer, Planeinwand.Unmoeglich)); } var weg = nicht.Select(i => wer[i].Nummer).ToHashSet(); (kommt, ab) = (kommt.Where(p => !weg.Contains(p.Nummer)).ToArray(), ab.Concat(kommt.Where(p => weg.Contains(p.Nummer))).ToArray());
         }
         return new(planer, v, sicht, grenzen, plan, kommt.Select(p => p.Nummer).ToArray(), ab.Select(p => p.Nummer).ToArray(), ein, Lagerplaner.Aufgaben(wer), Lagerplaner.Anfuehrer(wer, (a, b) => pers[a].Vertrauen(pers[b])));
+    }
+
+    /// <summary>
+    /// Traut sich einer diesen Weg mit dem zu, der ihn vorschlägt? Dieselbe Rechnung wie beim Planen: Er hält es für möglich (P195), und es ist ihm nicht zu gefährlich (P170, P182). Danach sucht sich der Spieler gewürfelte Partner aus (P334, FIX-13).
+    /// </summary>
+    public bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken)
+    {
+        bool Selbst(Mitglied m) => m.Spieler || m.Wesen.Hat(Wesen.Visionaer); var p = er.Jetzt(wann); var q = ideeVon.Jetzt(wann);
+        if (Glaube is { } gl && GiltAlsUnmoeglich?.Invoke(linie, DateOnly.FromDateTime(wann), haken) == true && !gl.MachtMit(Selbst(er), Selbst(ideeVon), p.Vertrauen(q))) return false;
+        return _l.E.Gefahr(p, Sieht(new[] { ideeVon, er }, 1, linie, wann, haken)) <= _l.E.Grenze(p, new Zielumstand(er.Ziel, Familie: er.Familie, NachScheitern: er.NachScheitern)) - _l.E.Abstand(p);          // wohlfühlen heißt mit Abstand zur Grenze, wie beim Passen der Stufe
     }
 
     /// <summary>Die Idee zuerst, dahinter, was die anderen auf ihrer Karte finden, das Ähnlichste vorn. Was zu mehr als 70 % gleich ist, zählt nur einmal.</summary>

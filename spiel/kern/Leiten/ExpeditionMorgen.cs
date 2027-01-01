@@ -53,7 +53,7 @@ public sealed partial class Expedition
     /// <summary>Beim Abzug geht jeder hinunter, so weit das Wetter es zulässt. Ohne Essen warten sie auch den Sturm nicht ab.</summary>
     private IReadOnlyList<Tagesauftrag> Abzug()
     {
-        bool sturm = Berg.Wetter(Heute) == Phase.Sturm; return Da.Select(x => x.Erkundet is not null ? new Tagesauftrag(x.Nummer, Tagwerk.Erkunden, x.Wo, 0) : x.Wo == 0 || sturm && Lager[x.Wo].Rationen >= Da.Count(o => o.Wo == x.Wo) ? new(x.Nummer, Tagwerk.Ruhen, x.Wo, x.Wo) : new(x.Nummer, Tagwerk.Hinunter, x.Wo, 0, x.Wo)).ToArray();
+        bool sturm = Berg.Wetter(Heute) == Phase.Sturm; return Da.Select(x => x.Erkundet is not null ? new Tagesauftrag(x.Nummer, Tagwerk.Erkunden, x.Wo, 0) : x.Wo == 0 || sturm && !MussHinunter(x) && Lager[x.Wo].Rationen >= Da.Count(o => o.Wo == x.Wo) ? new(x.Nummer, Tagwerk.Ruhen, x.Wo, x.Wo) : new(x.Nummer, Tagwerk.Hinunter, x.Wo, 0, x.Wo)).ToArray();
     }
     /// <summary>Er wurde geholt oder ist heimgegangen. War er der Leiter, übernimmt gleich ein anderer.</summary>
     internal void NachAbholung() { if (Stand != Expeditionsstand.Laeuft) return; if (!Da.Any()) Keiner(); else if (!Chef.Da) { NeuerLeiter(); Melde("berg.plan_geaendert", 7, 0, new[] { Leiter }); } Abschluss(); }
@@ -259,7 +259,7 @@ public sealed partial class Expedition
     private void Oben_(Gipfelangriff an, Expeditionsteilnehmer[] team)
     {
         if (an.Zurueck) return; if (team.Any(x => x.M.Koerper.Hoehenkrankheit >= 46 || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || Schwer(x)) || team.Length < 2 && Leute.Count > 1 && !Allein) { an.Zurueck = true; an.Grund = team.Any(x => x.M.Koerper.Leiden.Any(l => Koerperregeln.IstVerletzung(l.Art) && l.Stufe >= Stufe.Mittel)) ? Umkehrgrund.Unfall : Umkehrgrund.Krank; return; }
-        int wo = team.Min(x => x.Wo); if (wo < Letztes && KommtNichtWeiter(an, team, wo)) return; an.WartetHeute = WartetAufsFenster(an, wo); if (an.WartetHeute || an.Zurueck) return; if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) { an.Zurueck = true; an.Grund = WetterReicht(Letztes) ? Umkehrgrund.Kraft : Umkehrgrund.Wetter; } return; } if (Gipfelwetter) return; WartetOben(an, team.Length);
+        int wo = team.Min(x => x.Wo); if (!(wo == Letztes && Gipfelwetter) && team.Any(MussHinunter)) { an.Zurueck = true; an.Grund = Umkehrgrund.Kraft; return; } if (wo < Letztes && KommtNichtWeiter(an, team, wo)) return; an.WartetHeute = WartetAufsFenster(an, wo); if (an.WartetHeute || an.Zurueck) return; if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) { an.Zurueck = true; an.Grund = WetterReicht(Letztes) ? Umkehrgrund.Kraft : Umkehrgrund.Wetter; } return; } if (Gipfelwetter) return; WartetOben(an, team.Length);
     }
     /// <summary>
     /// Ausgeruht, und trotzdem reicht die Kraft nicht bis ins nächste Lager: Warten hilft dann nicht (FIX-13, Fund 29, vorher saßen sie so bis zum Ende der Zeit). Nach drei solchen Tagen geht, wer es nicht schafft, aus dem Gipfelteam, die anderen gehen weiter.

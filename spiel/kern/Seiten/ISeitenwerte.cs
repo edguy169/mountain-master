@@ -38,6 +38,8 @@ public interface ISeitenwerte
     void TeamDazu();
     void TeamWeg();
     void TeamWuerfeln();
+    /// <summary>Vom Ziel zum Team: Wer am Anfang dabei war und sich die gewählte Route nicht zutraut, wird ausgetauscht (P334).</summary>
+    void TeamZurRoute();
     void TeamZielAendern(string zeile, int richtung);
     void VorlageAendern(int richtung);
     void AusVorlage();

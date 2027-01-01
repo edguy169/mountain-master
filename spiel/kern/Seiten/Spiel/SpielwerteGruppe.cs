@@ -18,7 +18,7 @@ public sealed partial class Spielwerte
         int ich = _z.Teams[0].Leute[0]; var linie = _kern.Ansicht.LinieAus(Planlinie);
         var gruppe = Gepackt().Where(r => _z.Teams[0].Leute.Contains(r.Wer)).Select(r => _kern.MitgliedMit(r, r.Wer == ich)).ToList(); int wer = gruppe.FindIndex(m => m.Wer.Nummer == ich); if (wer < 0 || gruppe.Count < 2) return false;
         gruppe[wer].Ziel = Wichtigkeit;
-        var e = _kern.Gruppenplan.Plane(gruppe, wer, linie, new[] { linie.Start }, new[] { linie.Ziel }, Anfang.ToDateTime(new TimeOnly(9, 0)), haken: !_z.Frei, spieler: (ich, 0));
+        var e = _kern.Gruppenplan.Plane(gruppe, wer, linie, new[] { linie.Start }, new[] { linie.Ziel }, Anfang.ToDateTime(new TimeOnly(9, 0)), haken: !_z.Frei, spieler: (ich, 0), nurIdee: true);
         var sagen = e.Einwaende.Where(x => x.Wer != ich).GroupBy(x => x.Wer).Select(g => g.Last()).ToList(); if (sagen.Count == 0) return false;
         var ohne = e.SagtAb.Where(n => n != ich).ToList();
         string Vorname(int n) => _kern.Kartei.Finde(n)?.Name.Split(' ')[0] ?? "";

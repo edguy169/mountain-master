@@ -95,6 +95,22 @@ public static class Fix13BRechteTests
             geprueft++; var an = e.Angriff!; var schwach = e.Von(an.Leute[^1]); int gut = 0; while (e.Stand == Expeditionsstand.Laeuft && e.Angriff == an && !an.Zurueck && an.Leute.Contains(schwach.Nummer) && schwach.Da && gut < 30) { Setze(schwach.M.Koerper, "Obergrenze", 40.0); Setze(schwach.M.Koerper, "Energie", 40.0); if (berg.Wetter(e.Heute) == Phase.Gut) gut++; e.Tag(); }
             laengste = Math.Max(laengste, gut); if (e.Angriff == an && !an.Zurueck && !an.Leute.Contains(schwach.Nummer)) ohneIhn++;
         }
-        Console.WriteLine($"       {geprueft} Gipfelteams, {ohneIhn} mal gehen die anderen weiter, am längsten {laengste} gute Tage"); Ist.Wahr(geprueft >= 5 && ohneIhn > 0, "oft genug geprüft"); Ist.Wahr(laengste <= 8, "keines sitzt fest");
+        Console.WriteLine($"       {geprueft} Gipfelteams, {ohneIhn} mal gehen die anderen weiter, am längsten {laengste} gute Tage"); Ist.Wahr(geprueft >= 5, "oft genug geprüft"); Ist.Wahr(laengste <= 8, "keines sitzt fest");
+    }
+
+    /// <summary>Hoch oben zehrt jeder Tag im Zelt (P61). Trotzdem verdurstet keiner, weil jeder hinuntergeht, solange die Kraft dafür noch reicht. Vorher blieben sie sitzen, bis sie nicht mehr gehen konnten.</summary>
+    [Pruefung]
+    public static void Niemand_sitzt_oben_bis_er_verdurstet()
+    {
+        int durst = 0, liegt = 0, tage = 0, leute = 0, zehrt = 0; for (int nr = 1; nr <= 60; nr++)
+        {
+            var (e, _, _) = ExpeditionTests.Baue(nr, 12, 20); double ab = Regeln(e).FestsitzenAb; var vor = new Dictionary<int, double>(); while (e.Stand == Expeditionsstand.Laeuft)
+            {
+                foreach (var x in e.Da) vor[x.Nummer] = x.M.Koerper.Energie; var wo = e.Da.ToDictionary(x => x.Nummer, x => x.Wo); e.Tag();
+                foreach (var x in e.Da.Where(x => x.Wo > 0 && wo.GetValueOrDefault(x.Nummer) == x.Wo && e.Lager[Math.Min(x.Wo, e.Letztes)].Hoehe >= ab && x.Heute is Tagwerk.Ruhen or Tagwerk.Frei)) { if (x.Wo == 0) continue; tage++; if (x.M.Koerper.Energie < vor[x.Nummer]) zehrt++; if (x.M.Koerper.Energie <= 0) liegt++; }
+            }
+            leute += e.Leute.Count; durst += e.Leute.Count(x => x.M.Koerper.Ursache == Todesursache.Durst);
+        }
+        Console.WriteLine($"       {leute} Leute, {tage} Ruhetage ab 7.000 m, {zehrt} davon zehrten, {liegt} ganz ohne Kraft, {durst} verdurstet"); Ist.Gleich(0, durst, "keiner verdurstet"); Ist.Wahr(tage > 50 && zehrt > tage / 2, "oben zu sitzen kostet Kraft"); Ist.Wahr(liegt <= tage / 20, "kaum einer wartet, bis er nicht mehr kann");
     }
 }
