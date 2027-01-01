@@ -308,7 +308,7 @@ public interface IExpeditionsberg
     /// <summary>Eine Nacht für die Zelte dort (P118). Gibt den Stand davor und danach.</summary>
     /// <param name="flach">Der Letzte hat sie flachgelegt.</param>
     /// <param name="gesichert">Es geht jemand hinaus und spannt nach.</param>
-    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true) => (null, null);
+    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true, int zelte = int.MaxValue) => (null, null);
     bool FlickeZelt(int feld, double ueberleben) => false;
     /// <summary>Wie die Fixseile zu diesem Lager aussehen: Sind welche beschädigt, sind welche weg oder begraben (P99)?</summary>
     (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag) => (false, false);

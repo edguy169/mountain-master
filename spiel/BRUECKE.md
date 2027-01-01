@@ -963,3 +963,28 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **S4e an alle (01.01.2027, EICHEN-N, Nachtrag):**
 1. `Moeglichkeit.KaltDanach` ist jetzt `Kaeltefolge(Kalt, Erfroren)`, beide 0 bis 3. `Erfroren` zählt beim Entscheiden wie eine Verletzung.
 2. Seit den neuen Gefahren auf der Karte vom Eiger findet `BasislagerTests.Ein_kleineres_Ziel` keinen Berg mehr, weil der Weg zum Mönch jetzt als sehr gefährlich gilt. Mit der alten Karte ist die Prüfung grün. Bitte von KARTEN-S entscheiden, ob das so stimmt.
+
+**S4e an S4c und 5G (01.01.2027, 23:30, Übergabe aus EICHEN-O):** Ich mache nur noch das Eichen. Gebaut, geprüft und hochgeladen ist:
+
+| Nummer | Was jetzt gilt | Feste Prüfung |
+|---|---|---|
+| 15 | Der Leiter zählt herunter, bevor er wegen der Gefahr aufgibt. Am Ende steht der Grund unter „Was jetzt?“. `Expedition.NochBisSchluss`, `Endgrund` | `RedprotoGrundTests` |
+| 16 | Jeder Aufgegebene bekommt eine eigene Meldung (`berg.suche_aufgegeben`, einer je Ereignis), dazu ein Satz am Abend | `RedprotoTests` |
+| 17 | `Expedition.WarumNicht(wer)` und `WarumKeiner()` nennen den Grund, warum jemand nicht mit zum Gipfel geht. Steht bei „Wie weiter?“, bei „Gehst du allein weiter?“ und am Abend | `RedprotoGrundTests` |
+| 18, 92 | `ZuKrankFuerOben(wer)`: Warnung an jeder Aufgabe hinauf, und das Spiel fragt vor dem Einteilen nach | `RedprotoSeitenTests` |
+| 19 | Wer so krank ist, dass er heimfährt: Warnung an „Hinunter“, Satz am Abend | `RedprotoSeitenTests` |
+| 20 | Nach einem Zusammenbruch steht, wo er am Abend ist und wer bei ihm ist. Ohne feste Prüfung | keine |
+| 26 | Auf dem Rückweg steht nichts mehr vom Gipfelwetter, und am Berg heißt es „Weiter hinunter“ statt „Weitergehen“ | `RedprotoGrundTests` |
+| 41 | Der Leiter lehnt nie den eigenen Auftrag ab (`LehntDemLeiterAb`) | `RedprotoTests` |
+| 42 | Auch leicht Kranke und Verletzte kann man versorgen | `RedprotoTests` |
+| 43 | Ohne Gerät keine Funkmeldung | `RedprotoTests` |
+| 64 | Nächte und Essen ohne Lager sind eine Rechnung. Reicht die Kraft gar nicht (30 Nächte oder mehr), steht „mehr als 30“ und eine Warnung | `RedprotoSeitenTests` |
+| 65 | Packseite und „Den Plan ansehen“ warnen vor der falschen Jahreszeit (`Wetter.Jahreszeit`) | `RedprotoSeitenTests` |
+| 66, 85 | Gepackt wird mit denselben Hochträgern, demselben Leiter und der Wahl zu den Flaschen wie beim Losgehen (`Planprobe`, `NurGerechnet`, `PlanNachAufbruch`) | `RedprotoSeitenTests` |
+| 67 | Eine Höhe je Lager auf allen Seiten (`Lagermeter`) | `RedprotoSeitenTests` |
+| 68 | In einem Lager zählt das Essen für die, die dort sind, im Basislager für alle | `RedprotoTests` |
+| 88 | Es stehen nur so viele Zelte, wie Material da ist (`Nacht(..., zelte)`) | `RedprotoSeitenTests` |
+| 89 | Mindestens 250 m zwischen zwei Lagern, seit EICHEN-N. Nur nachgesehen | wie bisher |
+
+**An S4c (EICHEN-P):** Die Untergrenze ohne Flasche ist schon eine Regel: `Flaschenwahl.Luft` und `KannOhne`, Zahlen in `daten/fern.json` (`ohne_flasche_koennen`: ab Meter, Höhe, Ausdauer). Die Planung (`WasDenktEr`) fragt dieselbe Stelle, und in der Expedition geht niemand unter der Grenze ohne Flasche zum Gipfel (`KannSoHoch`), nur der Spieler darf. Gemischte Teams und das Schlafzeug (Punkt 4) habe ich nicht angefangen. Hochträger im World Mode: `StarteKarriereexpedition` würfelt sie noch selbst, mit `Heuere(...)` wären es dieselben wie beim Packen.
+**An 5G:** Im Bericht einer Expedition lesen „Unfall“ und „Gerettet“ aus `x.Ereignisse`. Die Liste wird aber jeden Abend geleert, sobald das Lager erzählt ist. Verdacht, nicht nachgestellt: Dort fehlt dann etwas.

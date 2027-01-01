@@ -38,7 +38,10 @@ public sealed partial class Spielwerte
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
         packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = MitLagern ? p.Naechte : Naechte(Planlinie); _z.GepacktFuer = Packschluessel;
     }
-    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); _esstageFuer = Packschluessel; return _esstage; }
+    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei, Naechte(Planlinie)); _esstageFuer = Packschluessel; return _esstage; }
+    /// <summary>So viele Nächte zählt die Rechnung höchstens. Dann reicht ihnen die Kraft auf diesem Weg gar nicht.</summary>
+    private bool KraftReichtKaum => _z.Naechte >= Entscheiden.Bergtour.NaechteZaehltBis;
+    private string Naechtewort(int n) => n == 0 ? T("seite.route_naechte_keine") : n >= Entscheiden.Bergtour.NaechteZaehltBis ? T("seite.route_naechte_viele", ("zahl", Fmt.Zahl(n))) : Fmt.Zahl(n);
     private int _esstage; private string? _esstageFuer;
     private readonly Dictionary<string, int> _naechte = new(StringComparer.Ordinal);
     private int Naechte(Planlinie l)
@@ -77,7 +80,7 @@ public sealed partial class Spielwerte
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
-        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
+        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf(); if (!AufTour && karte && MitLagern && _plan is { } plan && Jahreszeitsatz(plan, Anfang) is { Length: > 0 } zeit) aus["gepackt"] = aus["gepackt"] + " " + zeit; if (!AufTour && karte && !MitLagern && KraftReichtKaum) aus["gepackt"] = aus["gepackt"] + " " + T("seite.pack_kraft_reicht_nicht", ("tage", Tage(Esstage(leute.Select(K).ToArray(), Bedarf().Liste))));
         aus["zeilen"] = AufTour || MitLagern || !_z.Flaschen || hoch <= _kern.Basislagerregeln.FlascheAb ? new JsonArray() : new JsonArray(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan)));
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); aus["grund"] = AufTour ? "" : !Freigabe(Seitennamen.Packliste, "los") ? T("seite.pack_erst_verschieben") : Eigen && ZuLang ? T(Ferien ? "seite.pack_zu_lang_ferien" : "seite.pack_zu_lang") : ""; return aus;
     }

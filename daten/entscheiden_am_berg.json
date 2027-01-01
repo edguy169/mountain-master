@@ -262,6 +262,7 @@
   "_": "EICHEN-C, ANNAHMEN: So viele Stunden sind sie auf den Beinen, bevor sie an Schlafen denken. Fehlen nur noch so viele Stunden bis oben, klettern sie im Dunkeln fertig. Ab diesem Können in Ausdauer geht eine Route bis so viele Stunden in einem Zug",
   "wach_bis": 8, "fertig_in": 2, "ohne_schlaf_ab": 8, "ein_zug_bis": 24,
   "_umkehren": "Nach dem ersten Tag vergleichen sie, was sie geschafft haben, mit dem, was sie wollten. Haben sie weniger als weniger_als davon, kehrt keiner mehr weiter hinauf, bis genug kehren immer weniger um. Wer noch nicht so gut ist, rechnet das Nachziehen der Säcke nicht mit (P140, die Hälfte der Zeit obendrauf)",
+  "_lange_wand": "ANNAHME (EICHEN-H, Flicken 12): Wände mit mehr als 24 Kletterstunden rechnen sie mit so viel mehr Zeit", "lange_wand_ab": 24, "lange_wand_mal": 2,
   "weniger_als": 0.5, "genug": 0.75, "kennt_nachziehen_ab": 7, "nachziehen_mal": 1.5
  },
  "verirren": {

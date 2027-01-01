@@ -17,7 +17,8 @@ public sealed partial class Szenenfolge
     /// <summary>Was auf einem Knopf steht: was man tut und wie lange es etwa dauert.</summary>
     public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", Knopfname(w)), ("dauer", _k.Texte.Hole(d))) : Knopfname(w);
     /// <summary>Was man tut. Bei „mit den anderen“ steht dabei, was sie wollen.</summary>
-    public string Knopfname(Szenenwahl w) => w.Eigentlich is { } tat ? _k.Texte.Hole("szene.wahl_tat", ("was", _k.Texte.Hole(w.Was)), ("tat", _k.Texte.Hole(tat))) : _k.Texte.Hole(w.Was);
+    /// <remarks>Auf dem Abstieg steht dabei, dass es hinuntergeht. „Weitergehen“ klang dort wie hinauf (RED Prototyp 26).</remarks>
+    public string Knopfname(Szenenwahl w) => w.Was == "entscheiden.was_weiter" && w.Eigentlich is null && _t.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Nummer == Erzaehler.Spieler)) is { Abwaerts: true } ? _k.Texte.Hole("entscheiden.was_weiter_ab") : w.Eigentlich is { } tat ? _k.Texte.Hole("szene.wahl_tat", ("was", _k.Texte.Hole(w.Was)), ("tat", _k.Texte.Hole(tat))) : _k.Texte.Hole(w.Was);
 
     /// <summary>Die letzten Szenen von heute mit Uhrzeit, für die Spalte "Heute" (P325). Es ist je Szene der wichtigste Satz.</summary>
     public IReadOnlyList<(string Uhr, string Satz)> Heute(int wieviele = 3)

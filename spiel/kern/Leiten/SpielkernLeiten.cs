@@ -130,10 +130,20 @@ public sealed partial class Spielkern
     /// <summary>Sie sind im Basislager und fangen an.</summary>
     public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? gaeste = null, IReadOnlySet<int>? versprochen = null)
     {
-        var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null; foreach (var l in leute) Altere(l.Geher, beginn); var (neu, rekord) = WasNeuWaere(linie, plan.Flaschen, beginn.AddDays((int)plan.Tage));
+        var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null; if (!_nurProbe) foreach (var l in leute) Altere(l.Geher, beginn); var (neu, rekord) = WasNeuWaere(linie, plan.Flaschen, beginn.AddDays((int)plan.Tage));
         Lernbuch = Karrierewelt is { SpielerAmBerg: not null } kw ? new(new(Karriereregeln.Daten["fern"]), leute.Select(l => l.Nummer).Where(n => !hochtraeger.Contains(n)), linie.Route is { } lr ? lr.WertEis > lr.WertFels : linie.Felder.Max(f => Gelaende!.Eis[f]) > linie.Felder.Max(f => Gelaende!.Fels[f]), Gelaende!.Z[linie.Ziel], plan.Flaschen) : null;
         return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer), Gast = gaeste?.Contains(l.Nummer) == true, Versprochen = versprochen?.Contains(l.Nummer) == true }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gelaende = karte.GipfelgelaendeFuer(plan), Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, Gehoert = gehoert, NurDieExpedition = nurDieExpedition || gehoert == Traegerschaft.Auftraggeber, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch, Neuland = neu, Rekord = rekord }).MitRollen().Geruestet();
     }
+    /// <summary>
+    /// Nur zum Ansehen beim Packen: der Plan, wie er nach dem Losgehen dasteht, mit allem, was die Expedition selbst noch verteilt (mitgenommene Zelte, Flaschen für den Weg und für Notfälle). Es beginnt dabei nichts (RED Prototyp 66).
+    /// </summary>
+    internal Expeditionsplan PlanNachAufbruch(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, Traegerschaft gehoert)
+    {
+        var (x, buch, karte, linie, etappe, auftrag) = (Expedition, Lernbuch, _expeditionskarte, _expeditionslinie, _etappe, _etappenauftrag); _nurProbe = true;
+        try { return BeginneExpedition(vorhaben, leute, hochtraeger, leiter, beginn, tage, gehoert: gehoert).Plan; }
+        finally { (Expedition, Lernbuch, _expeditionskarte, _expeditionslinie, _etappe, _etappenauftrag, _nurProbe) = (x, buch, karte, linie, etappe, auftrag, false); }
+    }
+    private bool _nurProbe;
     private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Zeltfeld(k.Stellen[l.Platz]);
     /// <summary>Sie sind fertig. Die Hochträger gehen heim und werden nicht behalten (P164).</summary>
     public void BeendeExpedition() => BeendeExpedition(Expedition?.Lager[0].Rationen ?? 0);

@@ -191,7 +191,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>
     /// Gehstunden bis hinter die letzte Stelle, die gefroren sein sollte (P176). ANNAHME: Das gilt für eine Etappe, auf der Eisschlag, Lawinen und Steine hinauf zusammen 0,02 % ausmachen (vor EICHEN-B 0,3 %, vor EICHEN-C 0,15 %, seither ist weniger Eis und Schnee unterwegs, und der Khumbu-Eisbruch soll weiter dazugehören). Dahinter liegt, was weniger als ein Zehntel davon beiträgt.
     /// </summary>
-    private static double GefrorenBis(List<(double Bis, double Droht)> stellen) { double ganz = stellen.Sum(s => s.Droht); if (ganz < .0002) return 0; double bis = 0; foreach (var s in stellen) if (s.Droht >= .1 * ganz) bis = s.Bis; return bis > 0 ? bis : stellen[^1].Bis; }
+    private double GefrorenBis(List<(double Bis, double Droht)> stellen) { double ganz = stellen.Sum(s => s.Droht); if (ganz <= 0 || ganz < _v.U.Gefahren.R.FruehGehenAb) return 0; double bis = 0; foreach (var s in stellen) if (s.Droht >= .1 * ganz) bis = s.Bis; return bis > 0 ? bis : stellen[^1].Bis; }
     /// <param name="seil">Hängen an den Kletterstellen Fixseile? Dann zählt die Zeit am Seil.</param>
     private double Zeit(IReadOnlyList<Mitglied> wer, Stelle st, DateTime wann, bool ab, bool seil, out Bedrohung? droht)
     {
@@ -249,9 +249,10 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public bool Verschuettet(int feld, DateOnly tag) { if (Buch is null) return false; bool weg = false; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && l.Weg) { weg = true; Buch().Vergiss(l); } return weg; }
     private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
     public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
-    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true)
+    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true, int zelte = int.MaxValue)
     {
-        if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, (bewohner.Count + 1) / 2); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
+        // Mehr Zelte, als Material da ist, stehen nirgends. Reicht es nicht, rücken sie zusammen (RED Prototyp 88)
+        if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, Math.Min(zelte, (bewohner.Count + 1) / 2)); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
         if (bewohner.Count > 0) { if (l.BrauchbareZelte < braucht) b.StelleZeltAuf(l, tag, braucht - l.BrauchbareZelte); b.ZiehEin(l, tag, bewohner); } else if (l.Bewohner > 0 || flach) b.ZiehAus(l, tag, flach);
         var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
     }
