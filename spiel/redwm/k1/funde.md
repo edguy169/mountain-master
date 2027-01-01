@@ -130,3 +130,27 @@
 - Nachweis: Spiel s1 (Startzahl 51, Land Russia): Planning, Suche "Nanga", "Plan this trip", Antwort "Carry it ourselves"; danach "Nanga Parbat 2 July to 23 August 1963" unter "Planned", im April die Frage nach dem letzten Schiff. `PassKlappt` rufen nur `Karriere/Planung/PlanungSaison.cs` (für die anderen) und `PlanungMitkommen.cs`, nicht die Planungsseite.
 - Vorschlag: auf der Planungsseite für Staatskletterer nur Ziele im Land und Einladungen zulassen, sonst grau mit Grund.
 
+### F23 (C) K60, P85. Der feste Partner sagt nie Ja und fehlt ohne Wort
+- Fehlt: "Dazu muss er einmal Ja gesagt haben" und die Nachricht, wenn er absagt.
+- Der Spieler merkt: Er trägt jeden Freund in der Nähe ein. Kommt der nicht (schlechte Stimmung, verletzt, unterwegs), passiert an dem Tag einfach nichts.
+- Nachweis: `Seiten/Karriere/WocheSeite.cs:56` bietet die Freunde an; `Karriere/Planung/PlanungSpieler.cs:24` kehrt still zurück.
+- Vorschlag: beim Eintragen fragen (Ja oder Nein mit Grund), und einen Satz im Tagebuch, wenn er nicht kommt.
+
+
+### F24 (B) K27, K28, P77. Vorspulen: Monat und Datum fehlen, Anhalten lässt sich nicht einstellen
+- Fehlt: Vorspulen um einen Monat oder bis zu einem Datum. Ein Ort, an dem man das Anhalten bei Einladung, Unfall bei Freunden, Geld aus oder verheilter Verletzung abschaltet.
+- Der Spieler merkt: Oben stehen nur "1 day", "1 week", "Until something happens". Was stört, hält immer wieder.
+- Nachweis: Seite Home (Spiel s1), Knöpfe tag, woche, bis und sonst keiner. Karriereseiten.cs:77 liefert nur drei Texte. ZuhauseSeite.cs:21 hat die Aktion halt_setzen und Zeile 100 die Liste "halte", in spiel/oberflaeche benutzt sie niemand.
+- Vorschlag: Zwei Knöpfe "1 month" und "To a date" und ein Kasten auf Home "Stop for" mit Häkchen.
+
+### F25 (C) K175, P76. Schutzgeld in Nepal wird still abgebucht
+- Fehlt: Ansage beim Planen, dass je Person rund 30 M Schutzgeld fällig werden, und eine Meldung, wenn gezahlt wird.
+- Der Spieler merkt: Nichts, außer dass Geld fehlt.
+- Nachweis: PlanenSeite.cs:95 warnt nur bei Unsicherheit ab "Unsicher", Schutzgeld liegt darunter (IZeit.cs:32). ZeitthemaGefahr.cs:24 zahlt ohne Text.
+- Vorschlag: Zeile "Protection money, 30 M a head" in den Kosten und ein Satz bei Ankunft.
+
+### F26 (C) K177, P131. Nach einer Entführung erfährt man die Freilassung nie
+- Fehlt: Meldung, wann man freikommt und wie lange man weg war.
+- Der Spieler merkt: "Armed men take you away ... Nobody knows for how long." Danach kommt dazu nichts mehr.
+- Nachweis: ZeitthemaGefahr.cs:23 meldet Freigekommen, keine Stelle im Programm hört darauf.
+- Vorschlag: Beim Freikommen ein Brief oder Blatt mit der Zahl der Wochen.

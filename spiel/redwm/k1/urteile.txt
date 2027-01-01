@@ -93,3 +93,45 @@
 121|ja|—|Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen.
 122|ja|teils|Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen.
 19|ja|—|Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs).
+59|ja|ja|Trampen, Motorrad und Auto mit den Kilometern je Tag wie in der Tabelle (daten/reisen.json); Fahrzeug kauft man auf der Wohnungsseite.
+60|ja|teils|F23: Partner im Wochenplan wählbar. Er wird nicht gefragt, und wenn er nicht kommt, steht nichts da.
+301|ja|ja|Neuer Kletterer, weiter mit dem Kind, Hauptmenü; aufhören auf der eigenen Seite.
+308|ja|—|Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert.
+325|ja|ja|Yosemite jetzt richtig; die guten Monate stehen im Plan.
+10|ja|—|Mit Flasche ab 7.000 m halbe Punkte und leichtere Stufe (Karriere/Fern/Fernregeln.cs:46).
+16|ja|—|Gescheiterte Stellen zählen anteilig (Fernregeln.cs, "zaehlt").
+20|ja|ja|Klettergarten im Wochenplan lehrt über die Heimgrenze hinaus.
+148|ja|—|Schule führt jetzt zum Studenten mit Abitur (Leute/LeuteKindheit.cs:25).
+68|ja|—|Neue Lebensart gilt ab dem nächsten Monat (Geld/GeldHaushalt.cs:204).
+26|ja|ja|Wochenplan und "Change a single day" auf der Seite Your week
+27|ja|teils|Nur 1 Tag, 1 Woche, bis etwas passiert; Monat und Datum fehlen (F24)
+28|ja|nein|Halten lässt sich nirgends abschalten, Aktion halt_setzen hat keinen Knopf (F24)
+29|ja|—|Nichts zu wählen
+30|ja|—|Nur Rechnung
+31|ja|ja|Your week sagt, wie viel der Abend zählt
+32|ja|—|Nichts zu wählen
+219|ja|—|Nur Rechnung
+220|ja|—|Nur Rechnung
+221|ja|—|Nur Rechnung
+226|ja|—|Prüfung im Programm
+229|ja|—|Nur Rechnung
+233|ja|—|Nur Rechnung
+236|ja|—|Nur Rechnung
+152|ja|—|Nur Rechnung
+153|ja|nein|Reiseart wählt das Programm, bekannt (AUFTRAG_WM_BEHEBEN Teil D)
+154|ja|nein|Flug als Wahl fehlt, bekannt (Teil D); Tage und Preis stehen auf der Planungsseite
+155|ja|—|Nur Rechnung
+156|ja|—|Nur Rechnung
+157|ja|—|Beispiele, nichts zu wählen
+158|ja|ja|Fahrzeug kaufen und verkaufen unter Flat and moving
+159|ja|teils|Fahrzeug verkaufen geht; Flug ans Basislager als Wahl fehlt, bekannt (Teil D)
+165|ja|ja|Planungsseite nennt Gehtage
+166|ja|—|Nichts zu wählen
+167|ja|—|Daten
+170|ja|ja|Frage Schiff oder Flugzeug für das Material
+171|ja|teils|Freigepäck hängt an der Reiseart, die man nicht wählt, bekannt (Teil D)
+174|ja|ja|Planungsseite warnt: There is a war there / The area is not safe
+175|ja|teils|Warnung für unsicher und Krieg ja, Schutzgeld wird still abgebucht (F25)
+176|ja|ja|Vorfall wird als Frage-Blatt erzählt (karriere_frage.vorfall_*)
+177|ja|teils|Entführung wird erzählt, Freilassung nie (F26)
+178|ja|—|Nichts zu wählen

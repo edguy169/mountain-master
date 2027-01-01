@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 95 von 331 Zeilen, 236 sind noch offen. Funde bisher: 2 A, 10 B, 10 C.
+**Zwischenstand.** Wirklich geprüft: 137 von 331 Zeilen, 194 sind noch offen. Funde bisher: 2 A, 11 B, 13 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -139,6 +139,30 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: Spiel s1 (Startzahl 51, Land Russia): Planning, Suche "Nanga", "Plan this trip", Antwort "Carry it ourselves"; danach "Nanga Parbat 2 July to 23 August 1963" unter "Planned", im April die Frage nach dem letzten Schiff. `PassKlappt` rufen nur `Karriere/Planung/PlanungSaison.cs` (für die anderen) und `PlanungMitkommen.cs`, nicht die Planungsseite.
 - Vorschlag: auf der Planungsseite für Staatskletterer nur Ziele im Land und Einladungen zulassen, sonst grau mit Grund.
 
+### F23 (C) K60, P85. Der feste Partner sagt nie Ja und fehlt ohne Wort
+- Fehlt: "Dazu muss er einmal Ja gesagt haben" und die Nachricht, wenn er absagt.
+- Der Spieler merkt: Er trägt jeden Freund in der Nähe ein. Kommt der nicht (schlechte Stimmung, verletzt, unterwegs), passiert an dem Tag einfach nichts.
+- Nachweis: `Seiten/Karriere/WocheSeite.cs:56` bietet die Freunde an; `Karriere/Planung/PlanungSpieler.cs:24` kehrt still zurück.
+- Vorschlag: beim Eintragen fragen (Ja oder Nein mit Grund), und einen Satz im Tagebuch, wenn er nicht kommt.
+
+
+### F24 (B) K27, K28, P77. Vorspulen: Monat und Datum fehlen, Anhalten lässt sich nicht einstellen
+- Fehlt: Vorspulen um einen Monat oder bis zu einem Datum. Ein Ort, an dem man das Anhalten bei Einladung, Unfall bei Freunden, Geld aus oder verheilter Verletzung abschaltet.
+- Der Spieler merkt: Oben stehen nur "1 day", "1 week", "Until something happens". Was stört, hält immer wieder.
+- Nachweis: Seite Home (Spiel s1), Knöpfe tag, woche, bis und sonst keiner. Karriereseiten.cs:77 liefert nur drei Texte. ZuhauseSeite.cs:21 hat die Aktion halt_setzen und Zeile 100 die Liste "halte", in spiel/oberflaeche benutzt sie niemand.
+- Vorschlag: Zwei Knöpfe "1 month" und "To a date" und ein Kasten auf Home "Stop for" mit Häkchen.
+
+### F25 (C) K175, P76. Schutzgeld in Nepal wird still abgebucht
+- Fehlt: Ansage beim Planen, dass je Person rund 30 M Schutzgeld fällig werden, und eine Meldung, wenn gezahlt wird.
+- Der Spieler merkt: Nichts, außer dass Geld fehlt.
+- Nachweis: PlanenSeite.cs:95 warnt nur bei Unsicherheit ab "Unsicher", Schutzgeld liegt darunter (IZeit.cs:32). ZeitthemaGefahr.cs:24 zahlt ohne Text.
+- Vorschlag: Zeile "Protection money, 30 M a head" in den Kosten und ein Satz bei Ankunft.
+
+### F26 (C) K177, P131. Nach einer Entführung erfährt man die Freilassung nie
+- Fehlt: Meldung, wann man freikommt und wie lange man weg war.
+- Der Spieler merkt: "Armed men take you away ... Nobody knows for how long." Danach kommt dazu nichts mehr.
+- Nachweis: ZeitthemaGefahr.cs:23 meldet Freigekommen, keine Stelle im Programm hört darauf.
+- Vorschlag: Beim Freikommen ein Brief oder Blatt mit der Zahl der Wochen.
 
 ## Alle geprüften Zeilen
 
@@ -148,14 +172,27 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 |---|---|---|---|
 | K5 | ja | ja | Talent und Schwerpunkt auf Seite 3 beim neuen Kletterer, mit 18 und ab Kindheit. |
 | K7 | ja | — | Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden. |
+| K10 | ja | — | Mit Flasche ab 7.000 m halbe Punkte und leichtere Stufe (Karriere/Fern/Fernregeln.cs:46). |
+| K16 | ja | — | Gescheiterte Stellen zählen anteilig (Fernregeln.cs, "zaehlt"). |
 | K19 | ja | — | Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs). |
+| K20 | ja | ja | Klettergarten im Wochenplan lehrt über die Heimgrenze hinaus. |
 | K23 | ja | — | Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs). |
+| K26 | ja | ja | Wochenplan und "Change a single day" auf der Seite Your week |
+| K27 | ja | teils | Nur 1 Tag, 1 Woche, bis etwas passiert; Monat und Datum fehlen (F24) |
+| K28 | ja | nein | Halten lässt sich nirgends abschalten, Aktion halt_setzen hat keinen Knopf (F24) |
+| K29 | ja | — | Nichts zu wählen |
+| K30 | ja | — | Nur Rechnung |
+| K31 | ja | ja | Your week sagt, wie viel der Abend zählt |
+| K32 | ja | — | Nichts zu wählen |
 | K33 | ja | ja | Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen. |
 | K46 | ja | ja | Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund. |
+| K59 | ja | ja | Trampen, Motorrad und Auto mit den Kilometern je Tag wie in der Tabelle (daten/reisen.json); Fahrzeug kauft man auf der Wohnungsseite. |
+| K60 | ja | teils | F23: Partner im Wochenplan wählbar. Er wird nicht gefragt, und wenn er nicht kommt, steht nichts da. |
 | K63 | ja | ja | Lehre, Abitur, Studium mit Studienjahren und Sommerferien; gesperrte Berufe stehen mit Grund auf der Arbeitsseite. |
 | K65 | ja | teils | F19: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis. |
 | K66 | ja | ja | Zelt, Einziehen des Partners und Miete unterwegs sind drin. |
 | K67 | ja | teils | F19: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis. |
+| K68 | ja | — | Neue Lebensart gilt ab dem nächsten Monat (Geld/GeldHaushalt.cs:204). |
 | K71 | ja | ja | Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler. |
 | K77 | teils | nein | F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren. |
 | K78 | ja | ja | Auto weg, dann Wohnung, mit Satz an den Spieler. |
@@ -169,32 +206,58 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K119 | ja | — | China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen. |
 | K121 | ja | — | Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen. |
 | K122 | ja | teils | Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen. |
+| K148 | ja | — | Schule führt jetzt zum Studenten mit Abitur (Leute/LeuteKindheit.cs:25). |
 | K151 | ja | ja | Über die Heimat: Kalifornien bringt die Big-Wall-Touren, alle anderen Regionen die alpinen (daten/kindheit.json, leute.json). |
+| K152 | ja | — | Nur Rechnung |
+| K153 | ja | nein | Reiseart wählt das Programm, bekannt (AUFTRAG_WM_BEHEBEN Teil D) |
+| K154 | ja | nein | Flug als Wahl fehlt, bekannt (Teil D); Tage und Preis stehen auf der Planungsseite |
+| K155 | ja | — | Nur Rechnung |
+| K156 | ja | — | Nur Rechnung |
+| K157 | ja | — | Beispiele, nichts zu wählen |
+| K158 | ja | ja | Fahrzeug kaufen und verkaufen unter Flat and moving |
+| K159 | ja | teils | Fahrzeug verkaufen geht; Flug ans Basislager als Wahl fehlt, bekannt (Teil D) |
 | K160 | teils | nein | F3: Höhengewöhnung beim Fliegen ja (Koerperregeln.NachAnmarsch). Reiseszene je Reise gibt es nicht (ReiseSeite Block "unterwegs": nur Ankunft und Foto). |
 | K161 | nein | nein | F4: Verspätung wird gewürfelt, verschiebt nichts und erscheint nirgends. Flugwetter fehlt ganz. |
 | K162 | ja | ja | Genehmigung läuft getrennt vom Reisen, die Zeile "Genehmigung" steht auf der Planungsseite (Bild 07_planung_mb). |
 | K163 | teils | nein | F1: Beim Planen keine Wahl "danach heimfahren". Dort wohnen, Miete, Fehlen im Job, Planung und Antrag von dort sind gerechnet. |
 | K164 | teils | teils | F2: Frage am Ende nur im Ausland oder mit nächster Tour; keine Warnung vor dem Meer. Andere entscheiden selbst (BleibtGern). |
+| K165 | ja | ja | Planungsseite nennt Gehtage |
+| K166 | ja | — | Nichts zu wählen |
+| K167 | ja | — | Daten |
 | K168 | teils | teils | F5: Ruhetage je 500 m gerechnet, vor dem Losgehen auf der Reiseseite stellbar. Unterwegs kann der leitende Spieler nichts ändern, beim Planen sieht er den Marschplan nicht. |
 | K169 | ja | ja | Ereignisse mit Wahl, wenn der Spieler leitet (ReiseSeite Block "marschfrage"; Leiten/Marsch.cs). Werte aus anmarsch.json. |
+| K170 | ja | ja | Frage Schiff oder Flugzeug für das Material |
+| K171 | ja | teils | Freigepäck hängt an der Reiseart, die man nicht wählt, bekannt (Teil D) |
 | K172 | teils | nein | F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug. |
 | K173 | ja | ja | Sperrjahre je Land, Gebirge und Berg (genehmigungen.json, expeditionen.json gebiete_zu, Bhutan über 6.000 m); Planungsseite und Genehmigungsseite zeigen gesperrt. |
+| K174 | ja | ja | Planungsseite warnt: There is a war there / The area is not safe |
+| K175 | ja | teils | Warnung für unsicher und Krieg ja, Schutzgeld wird still abgebucht (F25) |
+| K176 | ja | ja | Vorfall wird als Frage-Blatt erzählt (karriere_frage.vorfall_*) |
+| K177 | ja | teils | Entführung wird erzählt, Freilassung nie (F26) |
+| K178 | ja | — | Nichts zu wählen |
 | K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
 | K198 | ja | nein | F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten. |
 | K216 | ja | — | Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen. |
 | K217 | ja | — | Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen). |
 | K218 | ja | — | Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen. |
+| K219 | ja | — | Nur Rechnung |
+| K220 | ja | — | Nur Rechnung |
+| K221 | ja | — | Nur Rechnung |
 | K222 | ja | ja | Gemeinsame Uhr und Hilfe für andere Teams (Gemeinschaft.cs, Helfen.cs); der Spieler wird gefragt. |
 | K223 | ja | ja | Spur und Seile nutzbar, Steine von oben, Warten an Engstellen, Helfen, Zusammengehen mit Frage (Teams/). Nur Code gelesen. |
 | K224 | ja | — | Ferne bekommen Punkte für Biwak, Notlage und bei Einzeltouren fürs Helfen (Fernregeln.cs Zeile 78-81, Expeditionslernen.cs). Auf fernen Expeditionen gibt es keine Hilfe für fremde Teams. |
 | K225 | ja | — | Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs). |
+| K226 | ja | — | Prüfung im Programm |
 | K227 | ja | — | Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen. |
 | K228 | ja | — | Etappen an Lager, Biwak und Wechsel der Schwere (Karriere/Fern). Code gelesen, nicht nachgemessen. |
+| K229 | ja | — | Nur Rechnung |
 | K230 | ja | — | Startgeld jetzt mit Alter und Land (Karriere/Geld/Geldthema.cs:53). |
 | K231 | ja | — | Alter und Land wirken auf das Startgeld (Geldthema.cs:53). |
 | K232 | ja | — | Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen. |
+| K233 | ja | — | Nur Rechnung |
 | K234 | ja | ja | Unfälle bei Hobbygruppen, Helfen als Frage (Helfen.cs). |
 | K235 | ja | — | wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs. |
+| K236 | ja | — | Nur Rechnung |
 | K239 | ja | ja | Einschätzung mit Spannen (3, 1, genau), Taten, Gegend, Startwerte 1963 (Kennen.cs, zum_start_1963); Personenseite zeigt "geschätzt" mit Spanne. |
 | K244 | ja | — | Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs). |
 | K248 | ja | ja | Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene. |
@@ -222,11 +285,13 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K298 | ja | — | startansehen_1963.json mit 194 Leuten. Nichts zu wählen. |
 | K299 | teils | nein | F13: erfundene Namen da, der Schalter auf echte Namen fehlt. |
 | K300 | ja | teils | F17: Wert, Rekorde, Preise, Anteile, Ansehen, Ruhm und Zeitung werden gerechnet. Beim Planen steht nicht, was die Tour wert ist, und kein Hinweis auf eine fehlende Direttissima. |
+| K301 | ja | ja | Neuer Kletterer, weiter mit dem Kind, Hauptmenü; aufhören auf der eigenen Seite. |
 | K302 | ja | ja | Aktiv, Halbrente, Rente (PlanungZiele, Einstellung), Grenze in Halbrente 25; der Spieler hat "Für immer mit dem Klettern aufhören" auf seiner Seite. |
 | K303 | ja | — | Anlässe, Grundwert, Alterspunkte und Eigenschaften wie im Konzept (ruhiger_werden.json). Nur für die anderen. |
 | K304 | ja | — | Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen. |
 | K305 | ja | — | Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen. |
 | K306 | ja | — | Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied. |
+| K308 | ja | — | Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert. |
 | K309 | ja | — | Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs). |
 | K310 | ja | — | Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen. |
 | K312 | ja | — | Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen. |
@@ -240,4 +305,5 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K322 | ja | ja | Alte Spur, Seile, Lager und Neuschnee wirken (Karriere/Fern/Bergzustand.cs, Welt/Spuren.cs). |
 | K323 | — | — | Nicht im Spiel prüfbar: Größe der Auslieferung und Kartenpaket sind eine Frage der Verpackung. |
 | K324 | nein | — | F14: keine Stelle, an der sich der Spielstand die Größe der Welt beim Start merkt. |
+| K325 | ja | ja | Yosemite jetzt richtig; die guten Monate stehen im Plan. |
 | K327 | ja | teils | F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen. |
