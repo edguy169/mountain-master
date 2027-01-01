@@ -207,11 +207,26 @@ GeldFahrt.cs|grenze36|68 134 148 218
 GeldEreignisse.cs|grenze36|26 63 88 102
 GeldStiftung.cs|grenze36|122 133
 Leiter.cs|grenze36|32 33 62
+Mentor.cs|grenze37|24
+Privatdaten.cs|grenze37|231
+Tricks.cs|grenze37|36
+Glaube.cs|grenze37|42 44
+RuhmVermarktung.cs|grenze37|100 346
+Leuteregeln.cs|grenze37|146 147
+Reiseregeln.cs|grenze37|83 189
+RuhmChronik.cs|grenze37|121
+Kinderregie.cs|grenze37|33
+Etappenblatt.cs|grenze37|75
+Denkstand.cs|grenze37|61
+Angaben.cs|grenze37|36
+LeuteGesundheit.cs|grenze37|97
+LeuteFrauen.cs|grenze37|24 44
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
 # Zeilen mit Fund
 F = {('PlanungMitkommen.cs', '26'): 'Fund 19, Probe grenze26b'}
+KEIN = {('Mentor.cs', '32'): 'von Hand gelesen: legt nur eine Liste an, keine Schwelle', ('Leuteregeln.cs', '162'): 'von Hand gelesen: legt nur eine Liste an, keine Schwelle'}
 benutzt = collections.Counter()
 out = []
 for r in rows:
@@ -221,7 +236,8 @@ for r in rows:
         treffer = [n for n in nach if datei.endswith('/' + n[0]) and methode == n[1] and n[2] in code]
         z = next((v for (d, n), v in Z.items() if datei.endswith('/' + d) and n == zeile), None)
         f = next((v for (d, n), v in F.items() if datei.endswith('/' + d) and n == zeile), None)
-        if f: urteil, grund = 'Fund', f
+        if (datei.rsplit('/', 1)[-1], zeile) in KEIN: urteil, grund = 'kein Tor', KEIN[(datei.rsplit('/', 1)[-1], zeile)]
+        elif f: urteil, grund = 'Fund', f
         elif z: urteil, grund = 'stimmt', 'Probe ' + z
         elif treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
         else: urteil, grund = 'nicht geprüft', 'vom Skript eingetragen, nicht nachgerechnet, keine Einzeldurchsicht festgehalten'
