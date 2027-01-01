@@ -121,6 +121,8 @@ public interface IExpeditionen
     bool PassKlappt(int wer, int fragt, string ziel, DateOnly von) => true;
     /// <summary>Führt er auf dieser Fahrt ein Team für eine Firma (P166)? Die rechnet das Spiel im Hintergrund.</summary>
     bool Firmenfahrt(int fahrtNr) => false;
+    /// <summary>Rechnet das Spiel diese Firmenfahrt von selbst? Führt der Spieler und gibt es die Karte, kann er sie selbst spielen (Anfrage 85).</summary>
+    bool FirmaVonSelbst(Fahrt f) => Firmenfahrt(f.Nr);
     /// <summary>Nur vom Thema Zeit bei der Ankunft: Gibt ja, wenn es eine Firmenfahrt ist, dann rechnet Thema 5 sie zu Ende.</summary>
     bool RechneFirma(Fahrt f) => false;
     /// <summary>Von welchem Land aus sie an den Berg gehen, so wie es in der Genehmigung steht. Von dort kommen auch ihre Hochträger (P165).</summary>

@@ -191,7 +191,7 @@ public sealed class CharakterSeite : NeuSeite
 public sealed class PacklisteSeite : WerteSeite
 {
     public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
-        new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"),
+        new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"), new Angabe("berg", Typ.Text, "im World Mode der Berg als Überschrift, sonst leer"),
         new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)"),
         new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
         new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),

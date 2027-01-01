@@ -12,6 +12,8 @@ public sealed partial class Expeditionsthema
     }
     public bool Firmenfahrt(int fahrtNr) => _exp.TryGetValue(fahrtNr, out var x) && x.Marken.ContainsKey("firma");
 
+    public bool FirmaVonSelbst(Fahrt f) => Firmenfahrt(f.Nr) && !(K.Seiten.SpieltAmBerg && K.SpielerLebt && f.Leiter == K.Spieler && K.Zeit.HatKarte(f.Ziel));
+
     /// <summary>
     /// Jeden Januar suchen die Firmen für jedes Team einen echten Leiter. Aus dem Westen kommen nur Bergführer mit Lebenswerk ab 3.000, aus Nepal jeder Bergführer, beide mit Höhe ab 7. Bis 2009 zuerst die aus dem Westen, danach zuerst die Nepalesen. Reichen die Leute nicht, bleibt der Leiter namenlos.
     /// </summary>

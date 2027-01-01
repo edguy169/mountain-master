@@ -227,8 +227,8 @@ public interface ISeitenwerte
     string RouteSuchen();
     string PackenAbbrechen();
     string FertigGepackt();
-    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
-    string? Routenname(string id);
+    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat. Steht sie auf mehreren Karten, gilt die genannte, sonst die gewählte.</summary>
+    string? Routenname(string id, string karte = "");
     /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>
     JsonObject Leiste(string seite);
     JsonObject EigenerKopf();

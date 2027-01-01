@@ -39,7 +39,7 @@ public sealed class VorhabenSeite : Blattseite
     {
         if (K.Planung.Lebenstraum(ich) is not { } t || A.NeuerTraum)
         {
-            var wahl = K.Planung.Traumvorschlaege(ich).Select((v, i) => new Blattzeile(Zieltext(v), "", "", new Knopf("traum" + i, T("karriere_vorhaben.nehmen"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }))).ToList();
+            var wahl = K.Planung.Traumvorschlaege(ich).Select((v, i) => new Blattzeile(Zieltext(v), "", "", new Knopf("traum" + i, T("karriere_vorhaben.nehmen"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }))).ToList(); if (wahl.Count == 0) wahl.Add(new(T("karriere_vorhaben.kein_traum"), ""));
             return new Block("traum", T("karriere_vorhaben.traum_wahl"), "rechts", true, wahl, K.Planung.Lebenstraum(ich) is null ? Array.Empty<Knopf>() : new[] { new Knopf("ohne", T("karriere_planung.ohne_traum"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, null)); return null; }), new Knopf("bleibt", T("karriere_vorhaben.bleibt"), () => { A.NeuerTraum = false; return null; }) });
         }
         string berg = t.Berg.Length > 0 ? t.Berg : K.Planung.Traumberge(ich).FirstOrDefault() ?? ""; var z = new List<Blattzeile>(); if (K.Planung.Zielstaende(ich).FirstOrDefault() is { Von: > 1 } s) z.Add(new(T("karriere_vorhaben.weit"), T("karriere_vorhaben.von", ("zahl", s.Geschafft), ("alle", s.Von))));

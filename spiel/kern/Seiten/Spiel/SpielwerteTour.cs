@@ -223,7 +223,7 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(zeilen.Concat(Lawinenzeilen())) };
+        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(zeilen.Concat(Lawinenzeilen())) };
     }
     /// <summary>Was zu dem Ziel gehört, das gerade zu Ende ist, die Zeit auf der Uhr gleich nach den ersten drei Zeilen.</summary>
     private IEnumerable<JsonObject> Zielzeilen() { var z = (_t.Expedition ? Expeditionsbericht() : Tourzeilen()).ToList(); return z.Take(3).Concat(Zeitzeilen()).Concat(z.Skip(3)); }

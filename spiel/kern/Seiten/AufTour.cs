@@ -164,7 +164,7 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("karte", Typ.Wahrheit, "ja, wenn die fertige Linie in 3D zu sehen ist"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja nach einem Abenteuer ohne Klettern"),
         new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
-        new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit, dann geht es danach in der Geschichte weiter"),
+        new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit und im World Mode, dann geht es danach mit Weiter zurück in die Geschichte"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"),
         new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"),
         new Angabe("danach", Typ.Objekt, "was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert"))

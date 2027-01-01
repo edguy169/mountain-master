@@ -19,7 +19,7 @@ Alle sechs Punkte sind gebaut. Jede Seite ist über die echten Knöpfe bedient, 
 
 ## Fragen mit Vorschlag
 
-1. **Eine alte Tour nachlesen.** Das Spiel hebt nur die Eckdaten auf, nicht den Ablauf Tag für Tag. Vorschlag: bei eigenen Touren den Bericht mit aufheben (Anfrage 113).
+1. **Eine alte Tour nachlesen.** Das Spiel hebt nur die Eckdaten auf, nicht den Ablauf Tag für Tag. Vorschlag: bei eigenen Touren den Bericht mit aufheben (Anfrage 117).
 2. **Die Farbe hinter dem Gesicht** zeigt auch bei Fremden, wie es ihnen gerade geht. Das kann die Figur eigentlich nicht wissen. Vorschlag: nur bei Leuten, die man kennt, bei Fremden immer die normale Farbe.
 3. **Direkt aus dem Profil einladen** wie im Entwurf geht noch nicht. Der Knopf merkt vor, dass man bei der nächsten Fahrt zuerst dort fragt. Vorschlag: so lassen, eingeladen wird beim Planen.
 4. **Startgeld.** Im Konzept stehen keine Beträge. Vorschlag steht in `ZAHLEN_OFFEN.md`.

@@ -14,7 +14,7 @@ public sealed partial class Expeditionsthema
         Faellig("expeditionen/hochtraeger", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) Aufgefallen(f, Wuerfle(f, v.Angabe == "legende")); });
         K.Fragen.BeiAntwort("expeditionen/hochtraeger", (q, wahl) => { if (!_entdeckt.Remove((int)q.Zahl, out int nr) || K.Kern.Kartei.Finde(nr) is not { } wer) return; if (wahl == 0) SteigtAuf(wer, q.Angabe.Split(' ').Select(s => int.Parse(s, System.Globalization.CultureInfo.InvariantCulture)).ToArray()); else K.Kern.Kartei.Entferne(wer); });
     }
-    private bool SpieltAmBerg(Fahrt f) => K.Seiten.SpieltAmBerg && K.SpielerLebt && f.Leute.Contains(K.Spieler) && !Firmenfahrt(f.Nr);
+    private bool SpieltAmBerg(Fahrt f) => K.Seiten.SpieltAmBerg && K.SpielerLebt && f.Leute.Contains(K.Spieler) && !FirmaVonSelbst(f);
 
     /// <summary>Infrage kommen nur Legenden mit 100 Punkten und außergewöhnliche Talente mit mindestens 50, beides einer von hundert. Ob der Leiter es merkt, hängt an seiner Führung. ANNAHME: Es passiert nach der halben Zeit am Berg.</summary>
     private void FaelltEinerAuf(Fahrt f, Expedition x)

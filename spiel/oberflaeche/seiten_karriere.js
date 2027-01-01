@@ -7,10 +7,10 @@
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
 
   // ---- Rahmen: links das Menü, oben Datum, Ort, Geld und die Zeit ----
-  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_person: 'leute', karriere_vorhaben: 'plan' };
+  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_person: 'leute', karriere_vorhaben: 'plan', karriere_reise: 'zelt' };
   function rahmen(seite, d, inhalt) {
     var k = d.kopf, z = k.zeit;
-    return h('div', '.tour.karriere', null, [
+    return h('div', '.tour.wm', null, [
       h('nav', '.nav', { 'aria-label': t('seite.alle_nav') }, [
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
         k.seiten.map(function (p) { return h('button', p.an ? '.navknopf.an' : '.navknopf', { bei: s(seite, 'seite', { id: p.id }), merk: 'nav' + p.id, 'aria-current': p.an ? 'page' : null }, [B.zeichen(NAVZEICHEN[p.id], 22, 1.7), p.name]); }),
@@ -18,7 +18,7 @@
       ]),
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
-          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld),
+          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
           h('div', '.rechtsoben', null, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
             k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
@@ -44,7 +44,7 @@
   /** Erst steht der Umriss der Route da, das Foto aus der 3D-Ansicht kommt dazu, sobald es gezeichnet ist. */
   function foto(f, klasse) {
     if (!f) return null;
-    var platz = h('div', '.abzug', null, umriss(f)), bild = h('figure', '.foto' + (klasse || ''), null, [platz, h('figcaption', '.hand', null, f.titel)]);
+    var platz = h('div', '.abzug', null, umriss(f)), bild = h('figure', '.foto' + (klasse || ''), { 'data-frei': '' }, [platz, h('figcaption', '.hand', null, f.titel)]);
     function hole() { window.Berg3D.foto(f).then(function (u) { if (u) { platz.textContent = ''; platz.appendChild(h('img', '', { src: u, alt: f.titel, draggable: 'false' })); document.body.setAttribute('data-foto', f.ziel); } }); }
     if (f.ordner) { if (window.Berg3D) hole(); else window.addEventListener('berg3d-da', hole, { once: true }); }
     return bild;
@@ -103,8 +103,8 @@
     var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));
     return rahmen(z, d, h('main', '.zuhause', null, [
       streifen(z, j, n ? foto(n.foto, '.schief') : null),
-      h('div', '.mitte', null, [woche(d), kasten(z, n && { id: n.id, titel: n.titel, papier: false, text: [], zeilen: [{ name: n.foto ? n.foto.titel : '', wert: '', art: '', knoepfe: [] }].concat(n.zeilen), knoepfe: n.knoepfe })]),
-      h('div', '.dreier', null, ['fuehrung', 'rueckblick', 'arbeit', 'form', 'familie'].map(function (id) { return kasten(z, hol(d, id)); }))
+      h('div', '.mitte', null, [woche(d), kasten(z, n && { id: n.id, titel: n.titel, papier: false, text: [], zeilen: [{ name: n.foto ? n.foto.titel : '', wert: '', art: '', knoepfe: [] }].concat(n.zeilen), knoepfe: n.knoepfe }), kasten(z, hol(d, 'rueckblick'))]),
+      h('div', '.dreier', null, ['fuehrung', 'arbeit', 'form', 'familie'].map(function (id) { return kasten(z, hol(d, id)); }))
     ]));
   };
 
@@ -114,8 +114,7 @@
     return h('section', '.papier.dialog.karrierefrage', { role: 'dialog' }, h('div', '.blatt', null, [
       h('div', '.fragekopf', null, [d.gesicht.farbe ? B.gesicht(d.gesicht, '.rundbild.g60') : null, h('div', '', null, [d.name ? h('div', '.wer', null, d.name) : null, d.bis ? h('div', '.wann', null, d.bis) : null])]),
       h('p', '.fragetext', null, d.text),
-      d.gedanke ? h('p', '.hand', null, d.gedanke) : null,
-      h('div', '.antworten', { id: 'antworten' }, d.antworten.map(function (a, i) { return h('button', '.moeglich', { bei: s(f, 'antwort', { nr: i }), merk: 'antwort' + i }, h('span', '.was', null, a)); })),
+      h('div', '.antworten', { id: 'antworten' }, d.antworten.map(function (a, i) { return h('button', '.moeglich', { bei: s(f, 'antwort', { nr: i }), merk: 'antwort' + i }, [h('span', '.was', null, a), i === d.vorschlag ? h('span', '.hand', null, d.gedanke) : null]); })),
       d.spaeter || d.mehr ? h('div', '.ende', null, [h('span', '', null, d.mehr), d.spaeter ? h('button', '.tinte.niedrig', { bei: s(f, 'schliessen'), merk: 'schliessen' }, d.spaeter) : null]) : null
     ]));
   };
@@ -132,7 +131,7 @@
   B.seiten.karriere_vorhaben = function (d) {
     var v = 'karriere_vorhaben', m = hol(d, 'traum'); if (!m) return rahmen(v, d, spalten(v, d));
     return rahmen(v, d, h('main', '.vorhaben', null, [
-      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [h('span', '.wann', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
+      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [m.text.length ? h('span', '.wann', null, m.titel) : h('h2', '', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
       strahl(d), h('div', '.dreier', null, ['geplant', 'ideen', 'ziele'].map(function (id) { return kasten(v, hol(d, id)); }))
     ]));
   };
@@ -141,6 +140,6 @@
 
   // ---- Unterwegs ----
   B.seiten.karriere_reise = function (d) {
-    var w = d.weg; return rahmen('karriere_reise', d, spalten('karriere_reise', d, w.von ? h('section', '.marschweg', null, [h('span', '.ende', null, w.von), h('div', '.spur', null, h('div', '.punkt', { stil: { left: (w.anteil * 100).toFixed(1) + '%' } }, h('span', '', null, w.hoehe))), h('span', '.ende', null, w.bis)]) : null));
+    var w = d.weg; return rahmen('karriere_reise', d, spalten('karriere_reise', d, w.von ? h('section', '.marschweg', null, [h('span', '.ende', null, w.von), h('div', '.spur', null, h('div', '.punkt', { 'data-frei': '', stil: { left: (w.anteil * 100).toFixed(1) + '%' } }, h('span', '', null, w.hoehe))), h('span', '.ende', null, w.bis)]) : null));
   };
 })();

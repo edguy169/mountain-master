@@ -12,6 +12,8 @@ public static class Karriereseitennamen
     public static readonly IReadOnlyList<string> Menue = new[] { Zuhause, Welt, Leute, Vorhaben };
     /// <summary>Gehört die Seite zu einer laufenden Karriere?</summary>
     public static bool Gehoert(string seite) => seite.StartsWith("karriere_", StringComparison.Ordinal);
+    /// <summary>Wer unterwegs ist, hat ganz oben seine Reise, damit er von den anderen Seiten wieder dorthin kommt.</summary>
+    public static IEnumerable<string> MenueVon(Karrierewelt k) => k.Lage != Lebenslage.Zuhause || k.SpielerAmBerg is not null ? Menue.Prepend(Reise) : Menue;
 }
 
 /// <summary>
@@ -30,7 +32,7 @@ public abstract class Karriereseite : WerteSeite
     {
         _ablauf = ablauf;
         MitMenue();
-        Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => Karriereseitennamen.Menue.Contains(Text(d, "id")) ? Text(d, "id") : null, new Angabe("id", Typ.Text, "Name der Seite"));
+        Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => Karriereseitennamen.MenueVon(K).Contains(Text(d, "id")) ? Text(d, "id") : null, new Angabe("id", Typ.Text, "Name der Seite"));
         Entscheidung("weiter", "1 day oder 1 week (Antwort werte, nach dem Tod zeige mit dem Rückblick)", d => Vor(Math.Clamp(Zahl(d, "tage"), 1, 366)), new Angabe("tage", Typ.Zahl, "so viele Tage"));
         Entscheidung("bis_etwas_passiert", "Until something happens (Antwort werte, nach dem Tod zeige mit dem Rückblick)", _ => Vor(366));
         Auswahl("fragen", "Das Zeichen mit der Zahl, alles noch einmal ansehen, was offen ist (Antwort zeige)", _ => K.Fragen.Offen.Count > 0 ? Karriereseitennamen.Frage : null);
@@ -46,7 +48,7 @@ public abstract class Karriereseite : WerteSeite
     protected virtual string Menuepunkt => Name;
 
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
-        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text)");
+        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
     private Karrierewelt? _welt;
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler: Was man vorher gesucht und aufgeschlagen hatte, gilt nicht mehr.</summary>
@@ -70,9 +72,9 @@ public abstract class Karriereseite : WerteSeite
             ["datum"] = F.Tag(K.Heute), ["ort"] = ich is null ? "" : Wo(ich), ["geld"] = ich is { Lebt: true } ? T("karriere_zuhause.geld", ("m", F.Zahl(K.Geld.Konto(ich.Nummer)))) : "",
             ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["frei"] = !Vorbei && K.SpielerAmBerg is null },
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
-            ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.Menue.Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
+            ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
-            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Satz(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
+            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung)).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Satz(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
         };
     }
 

@@ -182,7 +182,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .packsatz { flex: none; font-size: 20px; line-height: 1.35; min-height: 27px; } .packsatz strong { font-weight: 600; margin-right: 6px; }
 .packfehlt { flex: none; max-height: 132px; overflow-y: auto; padding: 12px 18px; border: 1px solid var(--achtung); border-radius: 4px; font-size: 17px; line-height: 1.4; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
 .packfehlt h3 { display: flex; align-items: center; gap: 8px; font-size: 19px; font-weight: 600; color: var(--achtung); } .packfehlt strong { font-weight: 600; margin-right: 6px; }
-.packlager { flex: none; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
+.packlager { flex: 0 1 auto; min-height: 0; max-height: 55%; overflow-y: auto; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
 .packlager h3 { font-size: 19px; font-weight: 600; color: var(--sand); } .packlager .zeile2 { display: flex; justify-content: space-between; gap: 14px; } .packlager strong { font-weight: 600; } .packlager span { text-align: right; color: var(--hell); }
 .pack { gap: 8px; padding: 18px; }
 .pack .oben { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
