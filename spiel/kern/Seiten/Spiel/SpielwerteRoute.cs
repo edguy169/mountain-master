@@ -28,8 +28,8 @@ public sealed partial class Spielwerte
         if (!_t.Packt || _t.NeueLinie is not { } linie) return TourSeite; var alt = Ex; var tag = Tourtag; if (_t.NeuesZiel) return BeginneNeuesZiel(linie); var vorher = alt is null ? _kern.Bergtour!.Verlauf.Unten(tag) : (_t.TageGewartet, _t.TageErkundet); _t.Zurueck = false;
         // Läuft die Expedition schon, wird immer umgebaut. Die Zeit läuft weiter, und im Basislager liegt, was noch da ist (FIX-13, Fund 45). Nur vor dem ersten Tag wird ganz neu geplant
         if (alt is not null && (!NichtsAmBerg(alt) || MitLagern && alt.Heute > alt.Beginn)) { if (!BaueUm(alt)) return Frage(KeineLagerHier); _kern.PackeUm(alt, Gepackt()); Gilt(linie); return Seitennamen.Expedition; }
-        if (MitLagern) { _t.Tagebuch.AddRange(Lagertagebuch()); bool lief = _t.Expedition; _t.Expedition = true; if (!StarteExpedition(tag, alt)) { _t.Expedition = lief; return Frage(KeineLagerHier); } }
-        else { if (alt is not null) { _t.Tagebuch.AddRange(Lagertagebuch()); _kern.BeendeExpedition(); } _t.Expedition = false; (_t.TageGewartet, _t.TageErkundet) = vorher; }
+        if (MitLagern) { HefteEin(Lagertagebuch); bool lief = _t.Expedition; _t.Expedition = true; if (!StarteExpedition(tag, alt)) { _t.Expedition = lief; return Frage(KeineLagerHier); } }
+        else { if (alt is not null) { WerFehlt(); HefteEin(Lagertagebuch); _kern.BeendeExpedition(); } _t.Expedition = false; (_t.TageGewartet, _t.TageErkundet) = vorher; }
         Gilt(linie); if (!_t.Expedition) StelleTour(tag, false); return Seitennamen.Expedition;
     }
     private void Gilt(Planlinie linie)

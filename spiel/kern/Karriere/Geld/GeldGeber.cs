@@ -393,7 +393,7 @@ public sealed partial class Geldthema
                 t ??= Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false);
                 if (!ZaehltFuer(v, t.Value)) continue;
                 k.Topf.Add(new Zuschuss { Geber = id, Betrag = da, Rest = da, Wer = w });
-                if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = 0;
+                if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = Math.Max(0, v.Rest - da);
             }
         }
     }

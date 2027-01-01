@@ -84,6 +84,8 @@ public sealed class Vorausschau
         for (var t = jetzt.Date.AddHours(Math.Floor(jetzt.TimeOfDay.TotalHours / 8) * 8 + 8); t <= weit; t = t.AddHours(8)) w = Schlimmeres(w, Grob(Lage(feld, t.AddMinutes(1))));
         return w;
     }
+    /// <summary>Wie schlimm ihm die Kälte zusetzt, wenn er so lange dort ist oder geht.</summary>
+    public Kaeltefolge KaltNach(Mitglied l, int feld, DateTime jetzt, double stunden, Kaelteort ort, double merkt, Rastplatz? platz = null) => K.KaltNach(l.Koerper, stunden, ort, h => { var (d, u) = Zeit(jetzt.AddHours(h)); return U.Welt.Luft(feld, d, u); }, merkt, l.Koerper.Flasche, platz);
     public double MerktStunden(IReadOnlyList<Mitglied> leute) => U.Welt.Vorhersage.MerktUmschwungStunden(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
 
     // ---- Schlafen ------------------------------------------------------------------------------------------------------------------------------

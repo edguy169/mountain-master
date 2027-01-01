@@ -91,6 +91,7 @@ public sealed partial class Bergansicht
 
     private Route? GezeigteRoute(Bergfrage q) => Routen(q).FirstOrDefault(r => r.Id == _route);
 
+    internal string GewaehlteRoute => _route;
     public void WaehleRoute(string id) { _route = _route == id ? "" : id; _gemerkt = null; }
     /// <summary>Öffnet die Seite mit den Routen, gewählt ist die, die gerade geplant ist. Ohne Karte bleibt man, wo man ist.</summary>
     public string? Beginne(string route)
@@ -307,8 +308,11 @@ public sealed partial class Bergansicht
         if (UeberAbbruch(q) || Aussenherum(q, l.Ziel, weg) is not { } um) return; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList(); foreach (int f in um.Skip(1)) { int da = felder.IndexOf(f); if (da >= Math.Max(0, _fest - 1)) { felder.RemoveRange(da + 1, felder.Count - da - 1); er.RemoveRange(da + 1, er.Count - da - 1); continue; } felder.Add(f); er.Add(true); } Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
     }
 
+    /// <summary>Beim Umplanen gibt es nichts zurückzunehmen, solange man selbst nichts gezeichnet hat (FIX-14, Punkt 102).</summary>
+    private bool KannZurueck(Linie? l) => _start >= 0 || l is not null && l.Anzahl > Math.Max(1, _fest) && (_fest == 0 || _schritte.Count > 0);
     public void Zurueck(Bergfrage q)
     {
+        if (!KannZurueck(Entwurf(q))) return;
         if (Entwurf(q) is not { } l) { _start = -1; _schritte.Clear(); return; }
         if (l.Anzahl <= _fest) return;
         if (_schritte.TryPop(out var vorher) && (vorher.Linie is null ? _fest == 0 && vorher.Start >= 0 : Gehoert(q, vorher.Linie) && Aus(vorher.Linie).Anzahl >= Math.Max(2, _fest)))
@@ -463,11 +467,11 @@ public sealed partial class Bergansicht
     /// <summary>Die Werte der Seite zum Ziehen einer Linie (Vorlage new_route.png).</summary>
     public JsonObject Linienseite(Bergfrage q)
     {
-        var l = Entwurf(q); var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false, bis = false; var wert = new JsonArray();
+        var l = Entwurf(q); int felder = l?.Anzahl ?? 0; var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false, bis = false; var wert = new JsonArray();
         if (l is not null)
         {
             var fuss = Fussweg(q, l); if (fuss.Length > 0) zeilen.Add(Zeile(T("seite.linie_fussweg"), Fmt.Meter(Math.Round(Weit(fuss.Append(l.Start).ToArray()) / 10) * 10), fuss.Any(Klettert) ? "achtung" : ""));
-            var r = NurRoute(l);
+            var r = NurRoute(l); felder = r.Anzahl;
             var m = Planer.Beurteile(r, Karte(q), q.Kopf);
             var (gefahr, da) = Schlimmste(q, r); int schlaf = r.Felder.Count(f => G.Lager[f] >= 2 && !Karte(q).Grau(f)), nie = r.Unbekannte(Karte(q));
             zeilen.Add(Zeile(T("seite.linie_hoehe"), Fmt.Meter(m.AufstiegM)));
@@ -491,10 +495,10 @@ public sealed partial class Bergansicht
             };
         return new JsonObject
         {
-            ["name"] = Arbeitsname(q), ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
+            ["linienname"] = Arbeitsname(q), ["felder"] = l is null ? "" : T(felder == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", felder)),
             ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 && Genau(q) ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
-            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,
+            ["kann_zurueck"] = KannZurueck(l), ["kann_loeschen"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,
             ["fertig"] = T("seite.linie_fertig", ("name", Abbruch is not null && _kern.Kartei.Finde(_kern.Kindheit!.Mentor) is { } m1 ? m1.Vorname : q.Name)), ["umplanen"] = _fest > 0,
             ["genau"] = Genau(q), ["zone"] = Zonenkasten(q),
             ["bekannte"] = new JsonArray(Vorbei(q).Select(x => (JsonNode?)new JsonObject { ["id"] = x.Route.Id, ["name"] = Routenname(x.Route.Id, x.Route.Name) }).ToArray()),

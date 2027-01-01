@@ -108,11 +108,20 @@ public sealed partial class Abenteuer
         // Einigen: Der Leiter hat das letzte Wort, lässt sich aber umstimmen
         var chef = Array.Find(ps, p => p.Nummer == g.Leiter); Beschluss Einige() => U.E.Einigen(ps, ms, grenzen, anlass, chef, spieler: wahl >= 0 ? (ps[sp], wahl) : null, abstieg: g.GibtAuf); var b = Einige();
         if (n > 1 && !ms[0][b.Plan].ZumZiel && !g.GibtAuf && zelt && Enumerable.Range(0, n).Any(k => ms[k][b.Wuensche[k].Nr].ZumZiel && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein))) { for (int k = 0; k < n; k++) if (ms[k].All(m => !m.Allein)) ms[k] = ms[k].Append(alleine).ToArray(); b = Einige(); }
+        // Der Spieler will weiter, und die anderen setzen sich durch: Dann steht da, wer warum umkehren will, und er entscheidet, ob er mitgeht oder allein weiterzieht (FIX-14, Punkt 24)
+        if (sp >= 0 && wahl >= 0 && ms[sp][wahl].ZumZiel && !g.GibtAuf && taten.IndexOf(Abenteuertat.Allein) is >= 0 and var solo)
+        {
+            var (a2, nr2, _, _, _) = U.E.Aufloesen(ps, b, ms, Teil, zelt, g.GibtAuf); if (a2 != Entscheidung.Trennung.Teilen && (a2 == Entscheidung.Trennung.AlleKehrenUm || (nr2 >= 0 && nr2 < taten.Count ? taten[nr2] : Abenteuertat.Umkehren) == Abenteuertat.Umkehren))
+            {
+                int gegen = Enumerable.Range(0, n).Where(k => k != sp && !ms[k][b.Wuensche[k].Nr].ZumZiel).OrderBy(k => ps[k].Nummer == g.Leiter ? 0 : 1).DefaultIfEmpty(-1).First(); if (gegen < 0) gegen = Enumerable.Range(0, n).First(k => k != sp); var beide = new[] { ms[sp][zurueckNr], ms[sp][solo] }; var gef = beide.Select(m => U.E.Gefahr(ps[sp], m, ps)).ToArray(); var sagt = Meinungen(ps[sp], beide, gef, grenzen[sp]); var davon = ms[gegen][wahl];
+                g.NeuEntscheiden = true; Frage = new Abenteuerfrage(g.Nr, Lagenart.Uneinig, ps[gegen].Nummer, new[] { new Abenteuerwahl(Abenteuertat.Umkehren, gef[0], tage[zurueckNr]) { Meinung = sagt[0] }, new Abenteuerwahl(Abenteuertat.Allein, gef[1], tage[solo]) { Meinung = sagt[1] } }, 0) { Worum = davon.VorratKnapp ? "seite.abenteuer_stimmt_essen" : davon.Chance >= U.E.R.KleinsteChance ? "seite.abenteuer_stimmt_gefahr" : "seite.abenteuer_stimmt_genug" }; return null;
+            }
+        }
         for (int k = 0; k < n; k++)
         {
-            int wer = ps[k].Nummer; if (b.Wuensche[k].Art == Wunschart.MitBedenken) Melde(g, "berg.wird_zu_heiss", new[] { wer }); if (b.Haltungen[k] == Haltung.Murrt) Melde(g, "berg.murrt", new[] { wer }); else if (b.Haltungen[k] == Haltung.Widerspricht) Melde(g, "berg.widerspricht", new[] { wer }); else if (b.Haltungen[k] == Haltung.WeigertSich) Melde(g, "berg.weigert_sich", new[] { wer });
+            int wer = ps[k].Nummer; if (b.Wuensche[k].Art == Wunschart.MitBedenken) Melde(g, "berg.wird_zu_heiss", new[] { wer }).Mit(("grund", U.E.Sorge(ps[k], ms[k][Math.Min(b.Plan, ms[k].Count - 1)], ps))); if (b.Haltungen[k] == Haltung.Murrt) Melde(g, "berg.murrt", new[] { wer }).Mit(("was", ms[0][b.Plan].Art), ("grund", U.E.Sorge(ps[k], ms[k][Math.Min(b.Plan, ms[k].Count - 1)], ps))); else if (b.Haltungen[k] == Haltung.Widerspricht) Melde(g, "berg.widerspricht", new[] { wer }).Mit(("was", ms[0][b.Plan].Art), ("was_anders", b.Wuensche[k].Nr < ms[k].Count ? ms[k][b.Wuensche[k].Nr].Art : null), ("grund", U.E.Sorge(ps[k], ms[k][Math.Min(b.Plan, ms[k].Count - 1)], ps))); else if (b.Haltungen[k] == Haltung.WeigertSich) Melde(g, "berg.weigert_sich", new[] { wer }).Mit(("grund", U.E.Sorge(ps[k], ms[k][Math.Min(b.Plan, ms[k].Count - 1)], ps)));
         }
-        if (b.Umgestimmt && chef is not null) for (int k = 0; k < n; k++) if (b.Wuensche[k].Nr == b.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { chef.Nummer, ps[k].Nummer }); break; }
+        if (b.Umgestimmt && chef is not null) for (int k = 0; k < n; k++) if (b.Wuensche[k].Nr == b.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { chef.Nummer, ps[k].Nummer }).Mit(("was", ms[0][b.Plan].Art)); break; }
         if (!g.GibtAuf && Enumerable.Range(0, n).Select(k => ms[k][b.Wuensche[k].Nr].ZumZiel).Distinct().Count() > 1) Schwer(g, Tourlage.WeiterOderUmkehren);
         Entscheidung.Gruppenteil Teil(IReadOnlyList<int> wer, bool weiter) => new(wer.Select(k => ps[k]).ToArray(), 9, wer.Count == 1 ? U.E.Gefahr(ps[wer[0]], weiter ? alleine : ms[wer[0]][zurueckNr] with { Chance = risikoAllein }) : 0, grenzen[wer[0]]);
         var (art, nr, hinauf, zurueck, _) = U.E.Aufloesen(ps, b, ms, Teil, zelt, g.GibtAuf);

@@ -24,7 +24,7 @@ public sealed partial class Ruhmthema
         Auf<NeuesModell>(m => { if (K.Heute.Year > Startregeln.ErstesJahr) Neuerung(K.Heute, Newsart.Ausruestung, Ruhmtexte.Von("karriere_ruhm.news_modell", ("was", Ruhmtexte.Schluessel("welt.geraet_" + m.Modell)))); });
         // Aus den Vereinen: neue Leiter, wer gehen musste, was sie vorhaben und wer im Westen geblieben ist (P147, P187, P276). Wichtig ist es so sehr, wie der bekannt ist, um den es geht
         string Vereinsname(string id) => K.Geld.AlleGeber(K.Heute.Year).FirstOrDefault(g => g.Kennung == id)?.Name ?? "";
-        Auf<ImWestenGeblieben>(m => Melden(Newsart.Land, Ruhmtexte.Von("karriere_ruhm.news_im_westen", ("wer", NameVon(m.Wer)), ("alter", K.Bestand.Alter(m.Wer)), ("land", m.Land)), "", new[] { m.Wer }, Lebenswerk(m.Wer), true));
+        Auf<ImWestenGeblieben>(m => Melden(Newsart.Land, Ruhmtexte.Von("karriere_ruhm.news_im_westen", ("wer", NameVon(m.Wer)), ("alter", K.Bestand.Alter(m.Wer)), ("land", Ruhmtexte.Land(m.Land))), "", new[] { m.Wer }, Lebenswerk(m.Wer), true));
         Auf<NeuerVereinsleiter>(m => { string v = Vereinsname(m.Verein); if (v.Length == 0) return; int wer = m.Wer > 0 ? m.Wer : m.Vorher; if (wer > 0) Melden(Newsart.Expedition, Ruhmtexte.Von(m.Wer > 0 ? "karriere_ruhm.news_vereinsleiter" : "karriere_ruhm.news_verein_trennt", ("wer", NameVon(wer)), ("verein", v)), "", new[] { wer }, Lebenswerk(wer), true); });
         // Ein Beben: wo, wie viele dort waren, wer tot ist, und wie viele vermisst sind. Die bekanntesten Namen stehen vorn
         Auf<BebenInDerGegend>(m =>
@@ -32,7 +32,7 @@ public sealed partial class Ruhmthema
             if (!m.Stark && m.Tote.Count + m.Vermisste.Count == 0) return; var berge = K.Regeln.Berge.Alle.Where(b => K.Zeit.Wetterlage(b.Id) == m.Lage).ToArray(); if (berge.Length == 0) return;
             var berg = berge.MaxBy(b => b.Hoehe)!; var tote = m.Tote.OrderByDescending(Lebenswerk).ToArray(); var alle = tote.Concat(m.Vermisste).ToArray();
             string art = m.Bergsteiger == 0 ? "_leer" : tote.Length > 0 ? m.Vermisste.Count > 0 ? "_beides" : "_tote" : m.Vermisste.Count > 0 ? "_vermisst" : "";
-            Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_beben" + art, ("gegend", berg.Gebietsname), ("zahl", m.Bergsteiger), ("namen", tote.Length > 0 ? Namen(tote) : ""), ("vermisst", m.Vermisste.Count)), berg.Id, alle, alle.Select(Lebenswerk).DefaultIfEmpty(0).Max(), true);
+            Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_beben" + art, ("gegend", Ruhmtexte.Gebiet(K.Kern.Texte, berg)), ("zahl", m.Bergsteiger), ("namen", tote.Length > 0 ? Namen(tote) : ""), ("vermisst", m.Vermisste.Count)), berg.Id, alle, alle.Select(Lebenswerk).DefaultIfEmpty(0).Max(), true);
         });
         Auf<HochtraegerAufgestiegen>(m => Melden(Newsart.Neuling, Ruhmtexte.Von("karriere_ruhm.news_hochtraeger", ("wer", NameVon(m.Wer))), "", new[] { m.Wer }, Lebenswerk(m.Wer), true));
         Auf<ExpeditionAngekuendigt>(m => { if (K.Fahrten.Finde(m.FahrtNr) is { } f && Vereinsname(m.Geber) is { Length: > 0 } v) Melden(Newsart.Expedition, Ruhmtexte.Von("karriere_ruhm.news_verein_plant", ("verein", v), ("ziel", K.Regeln.Berge[f.Ziel].Name)), f.Ziel, new[] { f.Leiter }, Lebenswerk(f.Leiter), true); });
@@ -111,6 +111,9 @@ public sealed partial class Ruhmthema
             bool eigen = e.Ziel.Length > 0 && ziele.Contains(e.Ziel), bekannt = e.Wer.Any(w => w != K.Spieler && K.Beziehungen.Kennt(K.Spieler, w)); double huerde = (e.Person ? _huerdePerson : _huerdeTour)[Wo(e)];
             if (e.Immer || eigen || bekannt || e.Neu && e.Wert >= huerde) seite.Add((e, eigen, bekannt));
         }
+        // Von einem Berg steht höchstens eine gewöhnliche Tour und eine Rekordzeit im Monat darin, die wichtigste. Sonst füllt ein Klettergarten, an dem jeden Tag jemand unterwegs ist, die ganze Seite
+        static string Gewoehnlich(Ereignis e) => e.Ziel.Length == 0 ? "" : e.Text.Schluessel is "karriere_ruhm.news_tour" or "karriere_ruhm.news_schnellste" ? e.Text.Schluessel + e.Ziel : "";
+        var schon = new HashSet<string>(StringComparer.Ordinal); foreach (var x in seite.OrderByDescending(x => x.E.Wer.Contains(K.Spieler)).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).ToArray()) if (Gewoehnlich(x.E) is { Length: > 0 } s && !schon.Add(s)) seite.Remove(x);
         if (seite.Count == 0) return; int n = 0;
         var reihe = seite.OrderByDescending(x => x.Eigen).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Immer).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).Select(x => x.E).ToList();
         // Neue Bücher und Filme eines Monats stehen in einer Zeile, dort, wo der wichtigste davon stünde. Nur Bestseller bekommen eine eigene

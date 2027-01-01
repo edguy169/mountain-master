@@ -184,10 +184,10 @@
       return [
         h('div', '.titelzeile', null, [h('span', '', null, g.name), h('span', '', null, g.stand)]),
         h('div', '.wahl', null, g.eigenschaften.map(function (e) {
-          return h('button', '', { bei: s('charakter', 'eigenschaft', { id: e.id }), an: e.an, aus: !e.frei, merk: e.id }, e.name);
+          return h('button', '', { bei: s('charakter', 'eigenschaft', { id: e.id }), an: e.an, aus: !e.frei, merk: e.id, title: e.grund || null }, e.name);
         }))
       ];
-    })));
+    }).concat([h('p', '.leise', null, t('seite.charakter_grau'))])));
   };
 
   // ---- Packliste: Teile ziehen, oder ein Teil anklicken und dann die Spalte ----
@@ -232,7 +232,7 @@
       return k;
     }
     return [
-      d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
+      d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : d.berg ? B.kopf(d.berg, null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
         satz,
         d.fehlt.length ? h('section', '.packfehlt', { role: 'status' }, [h('h3', '', null, [B.zeichen('warn', 20, 2), t('seite.packliste_fehlt')]), d.fehlt.map(function (f) { return h('p', '', null, [h('strong', '', null, f.name), ' ' + f.grund]); })]) : null,
@@ -248,7 +248,7 @@
           x.kosten ? h('span', '.kosten', null, x.kosten) : null
         ]); }),
         B.fuss(d.auf_tour ? null : B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
-          d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
+          d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), d.grund ? h('span', '.grund', null, d.grund) : null, B.gross(t('seite.packliste_los'), s('packliste', 'los'), d.grund ? 'aus' : 'haupt')])
       ])
     ];
   };
@@ -264,6 +264,21 @@
       B.gross(t('seite.menue_einstellungen'), s('menue', 'einstellungen')),
       B.gross(t('seite.menue_beenden'), s('menue', 'beenden')),
       d.meldung ? h('p', '', null, d.meldung) : null
+    ]);
+  };
+
+  /** Alle Spielstände, Touren und Karrieren nebeneinander. */
+  B.seiten.staende = function (d) {
+    return h('section', '.kasten.menue.staende', { role: 'dialog' }, [
+      h('div', '.oben', null, [h('h2', '', null, t('seite.staende_titel')), kreuz('staende')]),
+      d.meldung ? h('p', '', null, d.meldung) : null,
+      h('div', '.standliste', { id: 'standliste' }, d.staende.map(function (x) {
+        return h('div', x.jetzt ? '.spielstand.jetzt' : '.spielstand', null, [
+          h('div', '.wer', null, [h('strong', '', null, x.name), h('span', '', null, x.art)]), h('div', '.wo', null, [h('span', '', null, x.wo), h('span', '.leise', null, x.wann), x.grund ? h('span', '.grund', null, x.grund) : null]),
+          x.kopie ? h('button', '.klein', { bei: s('staende', 'kopieren', { id: x.id }), merk: 'kopieren' + x.id }, t('seite.staende_kopieren')) : null,
+          h('button', '.klein.wichtig', { bei: s('staende', 'laden', { id: x.id }), aus: !x.geht, merk: 'stand' + x.id }, t('seite.staende_laden'))
+        ]);
+      }))
     ]);
   };
 

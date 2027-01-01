@@ -10,6 +10,9 @@ public sealed partial class Spielwerte
 {
     private Kindheit? Kind => _kern.Kindheit;
     private Lehrtour? Lehre => Kind?.Lehrtour;
+    /// <summary>Eine geführte Übungstour. Ihr Weg ist nicht die eigene Linie, und niemand ist dort der Erste (FIX-14, Punkt 105). Nur mit 18 sucht man sich wirklich eine neue Route.</summary>
+    public bool Uebungstour => Lehre is { Plan.Id: not "18" };
+    public string Uebungsziel => Bergname(Berg);
     /// <summary>Läuft gerade eine Lektion am Berg?</summary>
     private Lektion? Lektion => _t.Unterwegs && Lehre?.Jetzt is { Seite.Length: 0 } l ? l : null;
     public bool InKindheit => Kind is not null || _z.Kindheit.Length > 0;
@@ -65,12 +68,12 @@ public sealed partial class Spielwerte
 
     public JsonObject Kindheitsseite()
     {
-        if (Kind is not { } k) return new JsonObject { ["art"] = "leer", ["titel"] = "", ["zeit"] = "", ["bild"] = "", ["text"] = new JsonArray(), ["antworten"] = new JsonArray(), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true };
+        if (Kind is not { } k) return new JsonObject { ["art"] = "leer", ["titel"] = "", ["zeit"] = "", ["bild"] = "", ["text"] = new JsonArray(), ["antworten"] = new JsonArray(), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true, ["grund"] = "" };
         if (PlanOffen(k)) return Wochenplanseite(k); if (k.Jetzt is null) return Schlussseite(k);
         var s = k.Jetzt; bool tour = s?.Tour.Length > 0; var text = s?.Text.Select(t => _kern.Texte.Hole(t)).ToList() ?? new(); if (tour) text[^1] = Kindertext(Lehrplan.Hole(k.Plan(s!.Tour, 0))!.Texte + "vor"); var o = new JsonObject
         {
             ["art"] = s is null ? k.Stand == Kindheitsstand.Gestorben ? "tot" : "rueckblick" : "szene", ["titel"] = T("karriere_kindheit.alter", ("alter", k.Alter)), ["zeit"] = s is null ? "" : Fmt.MonatJahr(tour ? Lehrplan.Hole(k.Plan(s.Tour, 0))!.Monat : s.Tag.Month, s.Tag.Year), ["bild"] = s is null ? "ende" : tour ? "tour" : Bildname(s.Kennung), ["text"] = Texteliste(text),
-            ["antworten"] = tour ? Texteliste(new[] { T("karriere_kindheit.losgehen"), T("karriere_kindheit.ueberspringen") }) : Texteliste(s?.Antworten.Select(t => _kern.Texte.Hole(t)) ?? new[] { T("karriere_kindheit.zum_start") }), ["tour"] = tour, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = s is not null && k.Alter < 18 && k.Gelernt.Contains("wochenplan") ? T("karriere_kindheit.plan_aendern") : "", ["eigene"] = KannEigene(k) ? T("karriere_kindheit.eigene_planen") : "", ["geht"] = true,
+            ["antworten"] = tour ? Texteliste(new[] { T("karriere_kindheit.losgehen"), T("karriere_kindheit.ueberspringen") }) : Texteliste(s?.Antworten.Select(t => _kern.Texte.Hole(t)) ?? new[] { T("karriere_kindheit.zum_start") }), ["tour"] = tour, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = s is not null && k.Alter < 18 && k.Gelernt.Contains("wochenplan") ? T("karriere_kindheit.plan_aendern") : "", ["eigene"] = KannEigene(k) ? T("karriere_kindheit.eigene_planen") : "", ["geht"] = true, ["grund"] = "",
         };
         return o;
     }
@@ -87,7 +90,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["art"] = "szene", ["titel"] = T("karriere_kindheit.alter", ("alter", k.Alter)), ["zeit"] = Fmt.MonatJahr(k.Jetzt.Tag.Month, k.Jetzt.Tag.Year), ["bild"] = "wochenplan", ["text"] = Texteliste(erste ? k.Jetzt.Text.Select(t => _kern.Texte.Hole(t)).Append(T("karriere_kindheit.plan_hilfe", ("tage", k.FreieTageImMonat))) : new[] { T("karriere_kindheit.plan_hilfe", ("tage", k.FreieTageImMonat)) }),
-            ["antworten"] = Texteliste(new[] { T("karriere_kindheit.plan_fertig") }), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = Liste(zeilen), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = !erste || rest < k.FreieTageImMonat,
+            ["antworten"] = Texteliste(new[] { T("karriere_kindheit.plan_fertig") }), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = Liste(zeilen), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = !erste || rest < k.FreieTageImMonat, ["grund"] = !erste || rest < k.FreieTageImMonat ? "" : T("karriere_kindheit.plan_erst"),
         };
     }
     private int Planrest(Kindheit k) => k.FreieTageImMonat - (int)k.Training.Sum();
@@ -105,7 +108,7 @@ public sealed partial class Spielwerte
     /// <summary>Man antwortet auf eine Szene der Geschichte. Gehört eine Tour dazu, heißt die erste Antwort losgehen und die zweite überspringen.</summary>
     public string KindheitAntwort(int nr)
     {
-        if (Kind is not { } k) return Seitennamen.Start; if (k.Jetzt is not { } s) { if (k.Stand == Kindheitsstand.Fertig && k.NeueRoute == 0) { if (nr == 0) return StarteNeueRoute(); k.NeueRoute = 1; return Seitennamen.Kindheit; } _kern.Kindheit = null; _z = new Zustand(); return Seitennamen.Start; }
+        if (Kind is not { } k) return Seitennamen.Start; if (k.Jetzt is not { } s) { if (k.Stand == Kindheitsstand.Fertig && k.NeueRoute == 0) { if (nr == 0) return StarteNeueRoute(); k.NeueRoute = 1; return Seitennamen.Kindheit; } if (k.Stand == Kindheitsstand.Fertig) return NachDerKindheit(); _kern.Kindheit = null; _z = new Zustand(); return Seitennamen.Start; }
         if (PlanOffen(k)) return PlanFertig(k); if (s.Tour.Length > 0) { if (nr == 0) return StarteLehrtour(s.Tour); if (nr == 1) k.Antworte(s.Vorschlag); return Seitennamen.Kindheit; }
         if (nr >= 0 && nr < s.Antworten.Count) k.Antworte(nr); return Seitennamen.Kindheit;
     }
@@ -113,9 +116,10 @@ public sealed partial class Spielwerte
     /// <summary>Ein Satz der Kindheit, mit den Namen, die darin vorkommen.</summary>
     private string Kindertext(string schluessel)
     {
-        var k = Kind!; string muster = _kern.Texte.HoleIn(true, schluessel); var l = Lehre; string Name(int nr) => nr != 0 && _kern.Kartei.Finde(nr) is { } x ? x.Vorname : ""; var s = k.Jetzt;
+        // Hat es mit 16 nicht geklappt, kommt man mit 17 noch einmal dorthin und hört nicht wörtlich dasselbe (FIX-14, Punkt 107)
+        var k = Kind!; if (k.Alter > 16 && schluessel.Contains(".t16_", StringComparison.Ordinal) && _kern.Texte.Gibt(schluessel + "_wieder")) schluessel += "_wieder"; string muster = _kern.Texte.HoleIn(true, schluessel); var l = Lehre; string Name(int nr) => nr != 0 && _kern.Kartei.Finde(nr) is { } x ? x.Vorname : ""; var s = k.Jetzt;
         var werte = new (string, Func<object>)[] { ("mentor", () => Name(k.Mentor)), ("freund", () => Name(k.Freund)), ("zweiter", () => l is null ? k.ZweiterMentor : k.ZweiterMentor[(k.ZweiterMentor.IndexOf(' ') + 1)..]), ("ich", () => Name(k.Spieler)), ("fuehrer", () => l is null ? "" : K(l.Wer("fuehrer")).Vorname), ("ziel", () => s?.Ziel ?? ""), ("berg", () => _z.Teams.Count > 0 && _z.Gebiet.Length > 0 ? Bergname(Berg) : s?.Ziel ?? "") };
-        return T(schluessel, werte.Where(w => muster.Contains("{" + w.Item1 + "}", StringComparison.Ordinal)).Select(w => (w.Item1, w.Item2())).ToArray());
+        return T(schluessel, werte.Where(w => (muster.Contains("{" + w.Item1 + "}", StringComparison.Ordinal) || muster.Contains("{" + w.Item1 + "!", StringComparison.Ordinal))).Select(w => (w.Item1, w.Item2())).ToArray());
     }
 
     // ---- Eine feste Tour --------------------------------------------------------------------------------------------------------------------------------
@@ -201,7 +205,7 @@ public sealed partial class Spielwerte
         if (Lehre is { Plan.Id: "17" }) return StarteLehrtour("17", 1);                  // nach dem leichten Berg gleich zum großen Ziel
         if (!Lehre!.Plan.Bericht) return NachLehre(true); if (_t.Laeuft) Beende(); return Seitennamen.Bericht;
     }
-    public string NachBericht() { if (Lehre is not null) return NachLehre(true); if (Eigen) return EigeneFertig(); NeueTour(); return Seitennamen.Ziel; }
+    public string NachBericht() { if (InKarriere) return NachKarrieretour(); if (Lehre is not null) return NachLehre(true); if (Eigen) return EigeneFertig(); NeueTour(); return Seitennamen.Ziel; }
     /// <summary>Zurück in die Geschichte.</summary>
     private string NachLehre(bool gegangen) { var k = Kind!; if (Lehre is { Plan.Id: "18" } l18) { k.NeueRoute = 2; if (gegangen) k.NeueRouteAusgang = _t.Ergebnis is { Tot: true } ? "tot" : l18.Hat("oben") ? "oben" : "nicht"; } k.NachLehrtour(gegangen); _kern.RaeumeTourAb(); _t = new Tourstand(); _z = new Zustand { Weltsaat = Saat(), Jahr = Weltjahr.Erstes, EndgueltigerTod = false, Teams = { new TeamStand { Leute = new List<int> { k.Spieler } } } }; return Seitennamen.Kindheit; }
     private string Uebersprungen() => NachLehre(false);
@@ -210,6 +214,8 @@ public sealed partial class Spielwerte
     private JsonObject Lehrszene(Lektion s)
     {
         var l = Lehre!; var g = Gruppe!; bool falsch = l.Folge.Length > 0 && l.Folge.StartsWith(l.Text(s.Id + "_"), StringComparison.Ordinal); string sagt = falsch ? l.Folge : l.Text(s.Id + "_sagt"); var text = new List<string>(); if (l.Folge.Length > 0 && !falsch) text.Add(Kindertext(l.Folge)); text.Add(Kindertext(l.Text(s.Id + "_lage")));
+        // Gehen sie im Dunkeln, steht es da (FIX-14, Punkt 69)
+        if (g.Stand == Entscheiden.Gruppenstand.Unterwegs && g.Stelle > 0 && !s.Id.Contains("nacht", StringComparison.Ordinal) && _kern.Vorausschau.Lage(g.Feld, g.Jetzt).Dunkel) text.Add(T("szene.mit_lampe"));
         return new JsonObject
         {
             ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = s.Notfall, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = Kindertext(l.Text(s.Id)), ["text"] = string.Join(' ', text), ["zitate"] = s.Wer.Length > 0 && _kern.Texte.Gibt(sagt) ? Liste(new JsonNode?[] { new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", Kindertext(sagt))), ["gesicht"] = Gesicht(l.Wer(s.Wer)) } }) : new JsonArray(), ["abstand"] = new JsonArray(),

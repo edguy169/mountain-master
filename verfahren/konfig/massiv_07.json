@@ -1316,5 +1316,32 @@
    "art": "wand",
    "grund": "Südostpfeiler, der Einstieg lag südwestlich"
   }
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 4450 m, Route Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti",
+   "linie": [
+    [
+     45.93218,
+     7.86941
+    ],
+    [
+     45.93263,
+     7.87022
+    ],
+    [
+     45.93296,
+     7.87054
+    ],
+    [
+     45.93343,
+     7.87198
+    ]
+   ],
+   "breite_m": 110,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Unter dem Seserjoch hindurch zum Colle Gnifetti, Lawinen und Eisschlag von der Liskamm-Nordwand möglich“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

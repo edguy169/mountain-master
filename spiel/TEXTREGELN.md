@@ -86,3 +86,11 @@ Sätze dürfen lang sein, wenn zwei Dinge zusammengehören. Ein kurzer Satz steh
 Diese Sätze zeigen den Ton. Nicht abschreiben und nicht nach ihrem Muster in Serie bauen.
 
 **Kein Vorbild** sind das Feld `beispiel` in `daten/ereignisliste.json`, die Beispielsätze im Konzept und die bisherigen Texte. Aus ihnen kommt nur, **wann** ein Ereignis eintritt.
+
+## 10. Entschieden nach der dritten Proberunde (Auftraggeber, 01.01.2027)
+
+- **Der Ton steht.** Maßstab ist die Tour in `spiel/TEXTPROBEN_3.md`. Original ist Englisch.
+- **Das Spiel merkt sich, was auf einer Tour geschah,** für spätere Texte derselben Tour. Ein Text darf verlangen, dass vorher etwas Bestimmtes geschehen ist (Knie angeschlagen, Topf verbeult, Leute getroffen). Ohne dieses Ereignis kommt er nicht.
+- **Was ein Text wegnimmt, nimmt das Spiel auch weg** (halber Tee, Hammer). Geht das nicht, den Text ohne Verlust schreiben.
+- **Wer vorsteigt,** wird nur an schweren Stellen und nach einem Sturz gefragt, sonst wechseln sie ab.
+- **Auffällige oder lustige Fassungen** kommen höchstens einmal je Tour.

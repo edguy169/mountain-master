@@ -77,7 +77,7 @@ public static class SaetzeTests
 
     [Pruefung] public static void F62_Ein_Oedem_heisst_nicht_mehr_ausgeruht()
     {
-        using var t = new GanzeTour(5); Spieltest.StelleEin(t, Eiger); Los(t); var m = t.Kern.Bergtour!.Gruppen[0].Leute[1]; t.Kern.Koerperregeln.Verletze(m.Koerper, Zustandsart.Knoechel, Stufe.Mittel); t.Kern.Koerperregeln.Verletze(m.Koerper, Zustandsart.Lungenoedem, Stufe.Schwer); t.Klick("jetzt", ("nr", 0), ("knopf", 0));
+        using var t = new GanzeTour(5); Spieltest.StelleEin(t, Eiger); Los(t); t.Klick("jetzt", ("nr", 0), ("knopf", 0)); var m = t.Kern.Bergtour!.Gruppen[0].Leute[1]; t.Kern.Koerperregeln.Verletze(m.Koerper, Zustandsart.Knoechel, Stufe.Mittel); t.Kern.Koerperregeln.Verletze(m.Koerper, Zustandsart.Lungenoedem, Stufe.Schwer); t.Zeig(Seitennamen.AmBerg);        // erst unterwegs, sonst bleibt er zu Hause (FIX-14, Fund 3)
         string da = t.Werte["leute"]!.AsArray()[1]!.ToJsonString(); foreach (var z in new[] { Zustandsart.Lungenoedem, Zustandsart.Knoechel }) Ist.Wahr(da.Contains(t.Kern.Texte.Hole(Koerpertexte.Schluessel(z)), StringComparison.Ordinal), z + " steht beim Namen: " + da);
     }
 

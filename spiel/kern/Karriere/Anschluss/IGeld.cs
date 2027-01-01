@@ -1,7 +1,7 @@
 namespace MountainMaster.Kern.Karriere;
 
 public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung }
-public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck }
+public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck, Erbe }
 /// <summary>Woher Geld für eine Fahrt kommt (P142 bis P157).</summary>
 public enum Geberart : byte { Firma, Stiftung, Foerderer, Verein, Staat, Verlag, Sender }
 
@@ -90,6 +90,20 @@ public sealed record Fahrtkosten(IReadOnlyList<Kostenposten> Posten, int Selbstk
 /// <param name="Gaeste">So viele Gäste braucht es, höchstens zwei.</param>
 /// <param name="JeGast">Das zahlt ein Gast über seine Selbstkosten hinaus.</param>
 public sealed record Aufteilung(int JeZahler, int Gaeste, int JeGast);
+
+/// <summary>Warum er so nicht wohnen kann.</summary>
+public enum Wohnhindernis : byte { Keins, MitDerStelle, MitKindern, ZuTeuer }
+/// <param name="Umzug">Was der Umzug am selben Ort kostet.</param>
+/// <param name="Kredit">So viel gäbe die Bank höchstens dafür.</param>
+/// <param name="KannKaufen">Reicht, was er hat, zusammen mit dem Kredit?</param>
+public sealed record Wohnangebot(Wohnung Wohnung, int ImMonat, Wohnhindernis Nein, int Umzug, int Kaufpreis, int Kredit, bool KannKaufen);
+/// <param name="Name">Leer, wenn der Geber keinen Namen hat.</param>
+public sealed record Geldquelle(string Name, int Betrag);
+/// <summary>Das Geld für eine Fahrt auf einen Blick.</summary>
+/// <param name="Teile">Was jeder in die Kasse zahlt, ohne seine eigene Reise.</param>
+/// <param name="Fehlt">So viel kann das Team gerade nicht aufbringen.</param>
+/// <param name="Antrag">Bei dieser Stiftung liegt ein Antrag, leer ohne.</param>
+public sealed record Fahrtgeld(IReadOnlyList<Kostenposten> Posten, int Summe, IReadOnlyList<Geldquelle> Geber, IReadOnlyDictionary<int, int> Teile, int Fehlt, string Antrag);
 
 /// <summary>Was ein Geldgeber fördert (P146). Mehrere zugleich gehen.</summary>
 [Flags]
@@ -266,6 +280,27 @@ public interface IGeld
     /// <summary>Was bei den Rechten herauskommt, wenn der Eingeladene nachverhandelt: die Stufe, auf die sie sich einigen, oder nichts, dann sagt er ab.</summary>
     Rechtestufe? VerhandeltRechte(int fahrtNr, int eingeladen, bool brauchtIhn, bool lebenstraum) => Rechtestufe.JederAlles;
 
+    // Nur für die Seiten
+    /// <summary>Was er in einem anderen Beruf im Monat bekäme, aufs Jahr verteilt (Anfrage 102).</summary>
+    int LohnAls(int wer, string beruf) => 0;
+    /// <summary>Alle vier Arten zu wohnen mit Preis und warum es nicht geht.</summary>
+    IReadOnlyList<Wohnangebot> Wohnungen(int wer) => Array.Empty<Wohnangebot>();
+    /// <summary>Was er für seine eigene Wohnung bekäme, ohne den Kredit abzuziehen, 0 ohne eigene.</summary>
+    int VerkaufWohnung(int wer) => 0;
+    /// <summary>Food and Lifestyle im Monat für ihn und wer mit ihm wohnt.</summary>
+    int LebenKostet(int wer, Lebensart a) => 0;
+    (int Preis, int ImMonat, int Verkauf) FahrzeugKostet(Fahrzeug f) => (0, 0, 0);
+    /// <summary>So viele Jahre müsste er dafür erst lernen oder studieren.</summary>
+    int Lernjahre(int wer, string beruf) => 0;
+    /// <summary>Bis dahin kann er von einer Teilzeitstelle nicht in eine andere wechseln (P79).</summary>
+    DateOnly? GebundenBis(int wer) => null;
+    /// <summary>Die Rate im Monat für diesen Kredit.</summary>
+    int Kreditrate(int betrag, int jahre) => 0;
+    /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
+    int Preis(int wer, IReadOnlyList<string> teile) => 0;
+    /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
+    Fahrtgeld? GeldFuer(int fahrtNr) => null;
+
     // ---- Bitten ----
     /// <summary>Stellt für eine geplante Fahrt einen Antrag bei einer Stiftung. Entschieden wird am 31. Januar oder 30. September mit <see cref="StiftungEntschieden"/>.</summary>
     Stiftungsnein StelleAntrag(int fahrtNr, string kennung) => Stiftungsnein.PasstNicht;
@@ -325,13 +360,19 @@ public interface IGeld
     /// <summary>Nach einer Trennung: So viele Kinder leben beim anderen, für jedes zahlt er bis zu diesem Tag Unterhalt (P202).</summary>
     void SetzeUnterhalt(int wer, int kinder, DateOnly bis) { }
     void SetzeAlpenverein(int wer, bool mitglied) { }
+    /// <summary>Er zieht gleich zur nächsten Fahrt weiter und spart sich die Heimreise. Fällt diese Fahrt aus, geht die Gutschrift wieder ab.</summary>
+    void SpartHeimreise(int fahrtNr, int wer, int betrag) => Bekomme(wer, betrag, Einnahme.Zurueck);
     /// <summary>Versichert ihn für diese Fahrt. Was er dabei angibt, gilt. Klettert er etwas anderes, zahlt sie nichts.</summary>
     bool Versichere(int wer, int fahrtNr, int schwersteStelle, bool allein, bool winter) => false;
     /// <summary>Die Rechnung nach einem Einsatz (P151). Alle Geretteten teilen sie sich. Wer abgesichert ist, zahlt nichts, bei allen anderen geht sie sofort vom Konto ab, auch in die Schulden.</summary>
     /// <param name="geschwindelt">Sie sind etwas anderes geklettert als angegeben.</param>
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
-    /// <summary>Die eigene Figur beim Erstellen: Beruf und Startgeld sind frei wählbar (P186).</summary>
+    /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }
+    /// <summary>Er fängt mit diesem Beruf an. Sein Erspartes wird gewürfelt wie bei allen anderen, nach Beruf und Alter (P158).</summary>
+    void BeginneMit(int wer, string beruf) { }
+    /// <summary>Er ist das Kind, das an diesem Tag geboren ist. Was der tote Elternteil ihm hinterlassen hat, bekommt er jetzt.</summary>
+    void NimmErbe(int kind, int elternteil, DateOnly geboren) { }
     /// <summary>Er fängt diesen Beruf an, oder die Ausbildung dazu, wenn er sie noch braucht. Gibt nein, wenn er es nicht darf.</summary>
     bool WechsleBeruf(int wer, string beruf) => false;
     void Kuendige(int wer) { }
@@ -381,3 +422,14 @@ public sealed record StiftungEntschieden(int FahrtNr, string Kennung, int Betrag
 public sealed record GegenRechteVeroeffentlicht(int Wer, int Leiter, int FahrtNr, int Betrag) : Meldung;
 /// <param name="Mal">Einnahmen im Verhältnis zum Vorschuss, unter 1 ist es ein Flop, ab 2 ein Erfolg, ab 3 ein Riesenerfolg.</param>
 public sealed record MedienErschienen(int Wer, Medium Was, int Einnahmen, double Mal) : Meldung;
+
+/// <summary>Jemand ist gestorben, und sein Geld ist verteilt: Da ist immer Schulden plus Leute plus Wartet plus Draussen plus Verfallen.</summary>
+/// <param name="Da">Was auf dem Konto war, dazu der Erlös, wenn die Wohnung verkauft werden musste.</param>
+/// <param name="Schulden">Was davon die Schulden bezahlt hat.</param>
+/// <param name="Leute">Was Menschen dieser Welt bekommen haben.</param>
+/// <param name="Wartet">Was für Kinder aufgehoben ist.</param>
+/// <param name="Draussen">Was Partner und erwachsene Kinder bekommen haben, die nur ein Name sind.</param>
+/// <param name="Verfallen">Es gibt niemanden.</param>
+public sealed record Nachlass(int Wer, int Da, int Schulden, int Leute, int Wartet, int Draussen, int Verfallen) : Meldung;
+/// <summary>Jemand hat geerbt.</summary>
+public sealed record Geerbt(int Wer, int Von, int Geld, bool Wohnung, int Sachen) : Meldung;

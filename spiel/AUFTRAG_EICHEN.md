@@ -335,3 +335,73 @@ Für den World Mode heißen die Stufen (Auftraggeber, 31.12.2026): 1 Umwelt sind
 **Vergleichsfall für Stufe 1, Broad Peak, 30. Juli 2026** (Quelle Wikipedia „2026 Broad Peak avalanche“, dazu Aljazeera und Climbing). Lawine gegen 9:30 Uhr auf rund 6.600 m zwischen Lager 2 und 3 auf dem Normalweg, Sturm am 18. Juli und vermutlich Neuschnee bis zum 29. Juli, zehn Leute am Hang, alle tot. Einer fiel rund 800 m, andere fast bis zum Fuß. Hubschrauber am nächsten Morgen, Suche auch zu Fuß. Breite und Auslöser sind nicht genannt. Im Spiel muss so etwas an diesem Hang nach so einem Wetter möglich sein, selten, aber mit der ganzen Gruppe, wenn sie zusammen quert. Heute kommt eine große Lawine dort gar nicht vor (`ZAHLEN_OFFEN.md`). Keine Namen ins Spiel.
 
 **Vergleichsfall Teil der Gruppe, Shishapangma, 24. September 2014** (Quellen pistehors.com, wildsnow.com, NDR Film 2026). Gegen 6:55 Uhr auf 7.900 m, fünf Leute im tiefen Neuschnee im offenen Hang statt näher am Grat. Drei wurden rund 600 m mitgerissen, zwei davon starben, die beiden oben wurden nicht erfasst. Der Überlebende lag obenauf, schwer am Kopf verletzt, und brauchte sechs Stunden für 400 m bis zum Lager. Hilfe erreichte ihn erst im Lager 3, in dem er eine Nacht allein lag. Passt zu Merkliste 44.
+
+## Vorgemerkt am 01.01.2027 für die Runde nach EICHEN-M: Warum Expeditionen scheitern (Auftraggeber)
+
+**Beobachtung des Betreuers,** Annapurna, 40 Expeditionen: 93 % der Teams oben, 71 % der Leute (echt 24), 7,96 Tote von 100 (echt 4). Nur drei scheiterten, im Schnitt 4,2 Gipfelversuche je Expedition. 18 Tage wurde auf Wetter gewartet, **0 Tage wegen der Verhältnisse.** 48 % der Expeditionen haben Tote, und 89 % von denen kommen trotzdem oben an. Kleine Probe, aber deutlich: **Es gibt kaum jemand auf.**
+
+**Zum Vergleich,** Himalayan Database, alle Berge in Nepal, vor 2000 (climbing-history.org, Termination Reasons): 1.774 von 3.630 Expeditionen kamen auf den Hauptgipfel. Gründe der übrigen: Wetter 507, Verhältnisse (Tiefschnee, Lawinen) 460, Route zu schwer oder zu wenig Erfahrung 207, Unfall 161, Krankheit, Erschöpfung oder Erfrierung 119, Nachschub 75, Zeit 41. Für die Achttausender allein kann die Verteilung anders sein.
+
+**Was zu tun ist:** Woran gescheitert wird, ist ab jetzt ein eigenes Ziel neben Gipfeln und Toten. Zuerst klären, warum der Leiter nie wegen der Verhältnisse wartet oder heimgeht und warum nach Toten weitergemacht wird, obwohl die Regeln dazu gebaut sind. Keine feste Abbruchquote, die Abbrüche müssen aus Wetter, Schnee, Kraft, Vorräten, Zeit und Charakter kommen und für alle Berge gleich gelten. Danach erst an der Gefahr selbst drehen, sonst wird zweimal geeicht.
+
+**Ergänzung (Auftraggeber, 01.01.2027):** Das gute Fenster hält oft nicht so lange wie angesagt. Man geht für vier gute Tage los, hat zwei gute und einen schlechten, der vierte wäre lebensgefährlich, also dreht man um.
+
+Nachgesehen: Die Ungenauigkeit der Vorhersage ist gebaut (P80). Mit Radio stimmen am Himalaya 1990 vier angesagte gute Tage nur in rund 34 % der Fälle alle, 1970 in rund 19 %. Umgekehrt wird auch, es gibt ja 4,2 Versuche je Expedition. **Offen ist, was ein abgebrochener Versuch kostet.** Die Zahlen sehen danach aus, dass er fast nichts kostet: 19 Tage Angriff und 18 Tage Warten für 4,2 Versuche. Zu messen, je Versuch: wie viel Kraft und Form fehlt danach und wie lange, wie viele Vorräte in den oberen Lagern sind weg, ob Spur, Zelte und Seile nach dem Schneefall neu gemacht werden müssen, wie hoch die Lawinengefahr in den Tagen danach ist und ob der Leiter darauf wartet, ob jemand nach einem Versuch heimgeht, und ob die Saison dafür reicht. Erst wenn das stimmt, die Zahl der Versuche beurteilen.
+
+**EICHEN-M, Teil 2 (Nachmeldung an S4e, 01.01.2027).** Zuerst die Bedingungen, dann die Reaktion, dann erst Gipfel und Tote. Nicht jeder dreht um: Waghalsige, Sture und Ehrgeizige gehen weiter und zahlen dafür öfter, Vorsichtige drehen früher um. Die Streuung soll aus dem Charakter kommen, nicht aus einer Quote.
+
+**Gefunden im Programm (Betreuer, 01.01.2027, auf Frage des Auftraggebers, ob Spuren zu wenig anstrengt):** Auf Expeditionen rechnet die Kraft immer mit „knöcheltief, fertige Spur“, egal wie viel Schnee liegt. Stellen: `ExpeditionTag.cs` `Geht` (Zeile 177) und `Kraft` (Zeile 455), dazu die Planung in `SpielkernLeiten.cs` (Zeile 58). Nach dem Konzept kostet das Spuren je Stunde 9 (knietief) bis 11 (brusttief) für den Ersten, in der fertigen Spur 4 bis 5,5. Hier sind es immer 4. Auf der einzelnen Tour ist es richtig (`UnterwegsWurf.cs`, mit Platz in der Reihe). Vorschlag: die Expedition nimmt dieselbe Rechnung: Tiefe vom Tag, Spur vorhanden oder verschneit, vorn wechseln. Der Leiter plant mit derselben Zahl, sonst schickt er sie in etwas, das sie nicht schaffen. Zuerst messen, was es an Versuchen, Gipfeln und Toten ändert.
+
+**Alte Flicken suchen (Auftraggeber, 01.01.2027):** Mehrmals wurde eine Mechanik verbogen, bis die Zahl am Ende passte, weil die wirkliche Ursache noch nicht bekannt war. Bestes Beispiel: `_gipfeltag` in den Daten (EICHEN-C, ANNAHME) macht den Gipfeltag pauschal länger und anstrengender, unter anderem „fürs Spuren“. Das war ein Ersatz für das fehlende Spuren. Wird das Spuren richtig gerechnet, zählt es sonst doppelt.
+
+Regel für die nächste Runde, **vor** jedem Drehen: Alle 148 Stellen mit „EICHEN“ im Programm und die in den Daten in eine Tabelle: was geändert, warum, steht es im Konzept oder gibt es eine echte Quelle, oder war es nur, damit die Zahl passt. Was nur die Zahl passend macht, wird zurückgenommen, sobald die Ursache behoben ist. Erst danach neu messen und drehen.
+
+**Noch ein Verdacht (Prüfer 8, 01.01.2027):** Über 6.800 m verlangt das Konzept zwei Ruhetage nach jeder Last, das Spiel gibt einen nach drei Lasten (offene Frage in `BERICHT_EICHEN_EVEREST.md`). Auch das macht die Höhe weniger anstrengend. Gehört in die Tabelle der alten Flicken.
+
+## Nach EICHEN-M (Betreuer, 01.01.2027)
+
+- **Flaschen, nachgesehen** (ExplorersWeb nach Himalayan Database, Leute auf dem Gipfel bis 1999, davon ohne Flaschen): Annapurna 96 von 107, Dhaulagiri 231 von 299, Makalu 96 von 156. Unsere Messung nahm immer Flaschen, an den kleineren Achttausendern war das die Ausnahme. Künftig in dieser Mischung messen, und die Expeditionen im Spiel sollen auch so wählen.
+- **Spuren:** Der Fehler ist echt, ändert aber fast nichts. Trotzdem beheben.
+- **Breite der Lawinen, entschieden (Auftraggeber, 01.01.2027, 15:16 Uhr):** Zuerst die richtige Breite herausfinden, dann **alle** Karten umbauen, dann eichen. Die Breite kommt aus echten Lawinen, nicht aus der Zahl der Toten. Heute sind 25, 75, 125 und 225 m eine ANNAHME. Erster Anhalt: SLF, Lawinengrößen, eine typische tödliche Lawine mittlerer Größe hat ein Schneebrett von rund 50 mal 80 m. Umbau als Weg B (nur Gefahren, Felder bleiben), geschätzt 5 bis 15 Stunden, Chat G1.
+- **Nach dem ersten Gipfel, Vorschlag nach dem Hinweis des Auftraggebers („Mission erfolgreich, ab nach Hause“), angenommen (16:07 Uhr):** Es hängt daran, wem die Expedition gehört. Verein, Staat oder ein Geldgeber: Mit dem ersten Gipfel ist das Ziel erreicht, der Leiter bricht ab. Nur wer schon in den oberen Lagern steht und im selben guten Wetter noch kann, darf noch hinauf, ebenso wem ein Platz im Gipfelteam versprochen ist. Zahlende Gäste einer Firma: alle bekommen ihren Versuch. Freunde auf eigene Rechnung: jeder entscheidet selbst.
+
+# EICHEN-N, zuerst Regeln (freigegeben, Auftraggeber, 01.01.2027, Chat S4e)
+
+Reihenfolge: erst Bedingungen und Entscheidungen bauen, dann warten, bis G1 die Karten umgebaut hat und die Funde behoben sind, dann messen und drehen. In dieser Runde wird **keine Gefahr und kein Wert gedreht.** Grundlage ist `BERICHT_EICHEN_M.md`, Teil 2, Abschnitt 5.
+
+1. **Nach dem ersten Gipfel** hängt es daran, wem die Expedition gehört. Verein, Staat, Geldgeber: Ziel erreicht, der Leiter bricht ab. Hinauf darf nur noch, wer schon in einem oberen Lager steht und im selben guten Wetter kann, und wem ein Gipfelplatz versprochen ist. Firma mit Gästen: jeder zahlende Gast bekommt seinen Versuch. Freunde auf eigene Rechnung: jeder entscheidet selbst, nach Ziel, Gefahr, Kraft, Vorräten und Charakter. Ist der Spieler Leiter, wird er gefragt, ist er Mitglied, erfährt er es und darf fragen. In der einzelnen Expedition des Prototyps gilt Freunde auf eigene Rechnung, ab 1985 am Everest auch Firmen, wie schon gebaut. Gibt es dort eine Wahl der Art, gilt die.
+2. **Der Leiter prüft jeden Tag** den ganzen Weg, auch wenn alle Lager stehen, mit seinen vorhandenen Grenzen.
+3. **Nach einem gescheiterten Versuch** wird jeder gefragt, ob er noch will. Vier Ruhetage nach einem Versuch gelten für jeden, der oben war.
+4. **Charakter beim Einzelnen:** Vorsichtige, Ehrgeizige, Sture, Waghalsige müssen sich in ihren Entscheidungen unterscheiden, auch wenn sie nur Mitglied sind.
+5. **Spuren** kostet Kraft wie auf der einzelnen Tour, auch die eigene Spur zählt. Der Ersatz dafür am Gipfeltag fliegt raus.
+6. **Gipfelwind** gehört in die Vorhersage und den Blick des Leiters, mit derselben Ungenauigkeit.
+7. **Kälte vorausrechnen,** überall, auch auf der einzelnen Tour.
+8. **Lager:** nach dem Planen einmal zurückschauen, ob das untere noch nötig ist. Der Mindestabstand gilt auch für enge Plätze (Fund 8 von Prüfer 8).
+9. **Flaschen:** Wer welche nimmt, hängt an Berg, Jahr und Ansicht der Leute. Anhalt bis 1999: Annapurna 96 von 107 Gipfel ohne, Dhaulagiri 231 von 299, Makalu 96 von 156. Everest war bis 1978 ohne undenkbar (P195).
+10. **Rettung** holt nur, wer nicht selbst gehen kann. Nächte zum Anpassen gehören in die verabredete Rückkehr (Kilimandscharo).
+11. **Verdursten und Verhungern im Lager** (Prüfer 1, F54, Anfrage 116): Wer noch gehen kann, steigt von selbst ab, das Vorspulen hält vorher an und fragt.
+12. **Alte Flicken:** Tabelle aller Stellen mit „EICHEN“ im Programm und in den Daten: was, warum, Konzept oder echte Quelle, oder nur damit die Zahl passte. Noch nichts zurücknehmen außer Punkt 5, erst Vorschlag.
+13. Danach eine Vergleichsmessung wie in EICHEN-M, mit und ohne Flaschen in der Mischung aus Punkt 9.
+
+# EICHEN-O, aufräumen vor dem Eichen (Betreuer, 01.01.2027, 22:00, Chat S4e)
+
+EICHEN-N ist angenommen. Gedreht wird weiter nichts, und gemessen wird erst, wenn G1 mit KARTEN-S 9 (Eisabbrüche) fertig ist.
+
+1. **Fehlerliste Prototyp, Expedition.** In `BERICHT_REDPROTO.md` alle offenen Punkte mit „(S4e)“, dazu 64 und 85: 15 bis 20, 26, 41 bis 43, 64 bis 68, 85, 88, 89, 92. Punkt 74 macht WM-ZEIT. Was EICHEN-N schon erledigt hat (15, 17, 89), nur nachprüfen und eintragen. 65: Gründe nennen und vor dem Aufbruch warnen.
+2. **Ohne Flasche, ab wann,** überall dieselbe Regel, in der Expedition und beim Planen: ab 8.400 m Höhe 8 und Ausdauer 8 (Konzept, Probe am Everest: 8 und 8 ist das Minimum, mit 9 eine sehr gute Chance), darunter Höhe 6 (ANNAHME). Die 9 war nach der Zahl gewählt.
+3. **Flaschen nur für alle oder keinen** bleibt vorerst. **Vorsichtige ganz oder gar nicht** bleibt.
+4. **Schlafzeug prüfen.** Beim Packen und vor dem Losgehen fragt sich jeder, ob das Schlafzeug für die Nächte auf der Route reicht (Cassin zu zweit). Gilt für alle Touren.
+5. **Messen wie in echt.** Die Messung in EICHEN-N lief ganz als „Freunde“. Gegenprobe des Betreuers mit den Karten von 21:00 Uhr, je 150 Expeditionen, Flaschen gemischt, Leute oben und Tote (alle) von 100, Freunde gegen Auftraggeber: Annapurna 30 und 17 oben, 13,1 und 9,2 tot. Cho Oyu 59 und 24 oben, 2,2 und 0,6 tot. Manaslu 14 und 9 oben, 9,5 und 9,1 tot. Wem die Expedition gehört, ist also ein großer Hebel. Baue eine Mischung für die Messung, die aus der Zusammenstellung des World Mode kommt (wie viele Fahrten an Achttausendern gehören dort in welchem Jahrzehnt wem), nicht von Hand gewählt, und lege daneben, zu welchen Jahren die echten Zahlen gehören.
+6. **Flicken 1 bis 5, 9 bis 12 und 14** so vorbereiten, dass jeder einzeln an und aus geht, nur zum Messen (`--setze` reicht, wenn es das schon kann). Noch nichts herausnehmen.
+7. **Rote Prüfungen:** `Zufällige Klicks mit Spielstand` (alter Ort der Datei) und die Zeitgrenze beim Lesen der Blätter in Ordnung bringen. Die zwei am Eiger erst nach KARTEN-S 9 ansehen.
+
+Danach der nächste Schritt, eigener Auftrag: neue Karten messen, Flicken herausnehmen, messen, drehen.
+Bericht `spiel/BERICHT_EICHEN_O.md`.
+
+# EICHEN-P, Flaschen für jeden einzeln (Auftraggeber, 01.01.2027, 22:20, Chat S4e, nach EICHEN-O, vor der großen Messung)
+
+Ersetzt in EICHEN-O die Punkte 2 und 3 zu den Flaschen.
+
+1. **Gemischte Teams gehen.** Jeder entscheidet für sich, auch der Spieler. Der Leiter plant Flaschen und Lasten für die, die welche nehmen. Er kann es jemandem ausreden oder verbieten, nach seinem Charakter und dem Vertrauen.
+2. **Wer ohne geht,** geht möglichst mit anderen ohne in einer Seilschaft, weil das Tempo sonst nicht passt. Ob er im Notfall eine Flasche bekommt, hängt daran, ob oben eine übrig ist.
+3. **Ab wann jemand ohne geht.** Untergrenze ab 8.400 m ist Höhe 8 und Ausdauer 8 (Konzept), darunter Höhe 6 (ANNAHME). Die Untergrenze ist nicht die sichere Seite: Mit 8 kommen laut Probe im Konzept 74 von 100 heil zurück, mit 9 sind es 93. Jeder vergleicht dieses Risiko mit der eigenen Grenze aus seinem Charakter. Waghalsige gehen schon mit 8, die meisten erst mit 9, Vorsichtige nehmen auch dann eher die Flasche. Kein eigener neuer Wert dafür, es gelten die vorhandenen Grenzen. In der Expedition und beim Planen dieselbe Regel.

@@ -83,10 +83,12 @@ public sealed class Karrierewelt
         Verteiler.Hoere<Gestorben>(g, m =>
         {
             Fahrten.IstGestorben(m.Wer);
+            Fragen.FragtNichtMehr(m.Wer);
             if (m.Wer != Spieler) return;
             Fragen.SpielerIstTot();
             _halte.Add(new Halt(Anhaltegrund.Gestorben, m.Wer));
         });
+        Verteiler.Hoere<KarriereGeaendert>(g, m => { if (m.Neu == Karrierestand.Rente) Fragen.FragtNichtMehr(m.Wer, true); });
         foreach (var x in Themen) x.Verbinde(this);
     }
 

@@ -48,13 +48,13 @@ public sealed partial class Expedition
         foreach (var alle in Fehlende(false).ToArray())
         {
             // Wer sich wieder aufrappelt, kommt selbst ins nächste Lager darunter
-            var (von, seit) = (alle[0].Vermisst!.Von, alle[0].Vermisst!.Seit); foreach (var x in alle.Where(Geht)) { x.Vermisst = null; x.Wo = von; Melde("berg.lager_erreicht", 12, x.Wo, werte: new[] { Ort(x.Wo), 12.0 }, dazu: new[] { x.Nummer }); }
-            var weg = alle.Where(x => x.Vermisst is not null).ToArray(); if (weg.Length == 0) continue; int tage = TagNr - seit, ab = Funk ? 1 : 2; if (tage < ab) continue; if (tage == ab) { if (Funk) Melde("berg.funk_nichts_von_ihnen", 7, von); Melde("berg.vermisst", 7, von, new[] { weg[0].Nummer }); }
+            var (von, seit) = (alle[0].Vermisst!.Von, alle[0].Vermisst!.Seit); foreach (var x in alle.Where(Geht)) { x.Vermisst = null; x.Wo = von; Melde("berg.kommt_wieder_allein", 12, x.Wo, new[] { x.Nummer }, new[] { Ort(x.Wo), 12.0 }, new[] { x.Nummer }).Mit(("tage", Math.Max(1, TagNr - seit)), ("verletzung", Schlimmstes(x))); }
+            var weg = alle.Where(x => x.Vermisst is not null).ToArray(); if (weg.Length == 0) continue; int tage = TagNr - seit, ab = Funk ? 1 : 2; if (tage < ab) continue; if (tage == ab) { if (Funk) Melde("berg.funk_nichts_von_ihnen", 7, von).Mit(("von_lager", von), ("tage", tage)); Melde("berg.vermisst", 7, von, new[] { weg[0].Nummer }).Mit(("zahl", weg.Length), ("tage", tage)); }
             var b = Berg.Etappe(von, Heute, false); double hin = b.Stunden / Basislager.TagStunden; var aussicht = Hoffnung(weg, von, tage, hin); var wetter = Berg.Wetter(Heute); if (wetter == Phase.Sturm) { if (aussicht == HilfeAussicht.Keine && tage > 6) SuchtNichtMehr(weg); continue; }
             if (_suchantwort is Suchantwort.HeuteNicht or Suchantwort.SelbstGehen) continue;
             var sicht = wetter == Phase.Gut ? Bergwetter.Gut : Bergwetter.Schnee; var sucher = Suchleute(weg, von, b, aussicht, beschaeftigt).Take(4).ToArray();
             if (sucher.Length < 2) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); continue; }
-            Melde("berg.suche", 8, von, new[] { sucher[0].Nummer, weg[0].Nummer }); foreach (var o in sucher) beschaeftigt.Add(o.Nummer); int runde = 0; bool gefunden = false;
+            Melde("berg.suche", 8, von, new[] { sucher[0].Nummer, weg[0].Nummer }).Mit(("sucher", sucher.Length), ("tage", tage), ("von_lager", von)); foreach (var o in sucher) beschaeftigt.Add(o.Nummer); int runde = 0; bool gefunden = false;
             for (; runde < RundenAmTag && !gefunden; runde++)
             {
                 var da = sucher.Where(o => o.M.Lebt).ToArray(); if (da.Length < 2) break; double uhr = 8 + runde * RundeStunden;
@@ -62,8 +62,8 @@ public sealed partial class Expedition
                 da = sucher.Where(o => o.M.Lebt).ToArray(); if (da.Length < 2) break; foreach (var x in weg) x.Vermisst = x.Vermisst! with { Runden = x.Vermisst.Runden + 1 };
                 gefunden = _w.Random() < E.R.FindetVermissten(da.Max(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung)), da.Max(o => o.M.Koerper.Koennen(Faehigkeit.Ueberleben)), PlanBekannt, RundeStunden, sicht);
             }
-            foreach (var o in sucher) o.Pause = Math.Max(o.Pause, 1); if (!gefunden) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); else Melde("berg.suche_nichts", 17, von, new[] { weg[0].Nummer }); continue; }
-            int wer = sucher.First(o => o.M.Lebt).Nummer; double um = 8 + runde * RundeStunden; foreach (var x in weg) { Melde(x.M.Lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", um, von, new[] { wer, x.Nummer }); if (x.M.Lebt) { x.Vermisst = x.Vermisst! with { Gefunden = true }; Versorgt(Von(wer), x, um); Hilft(Von(wer), x); } else { x.Vermisst = null; x.Wo = von; x.TotBekannt = true; Bekannt(x, um); } }
+            foreach (var o in sucher) o.Pause = Math.Max(o.Pause, 1); if (!gefunden) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); else Melde("berg.suche_nichts", 17, von, new[] { weg[0].Nummer }).Mit(("sucher", sucher.Length), ("tage", tage), ("wieder", true)); continue; }
+            int wer = sucher.First(o => o.M.Lebt).Nummer; double um = 8 + runde * RundeStunden; foreach (var x in weg) { Melde(x.M.Lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", um, von, new[] { wer, x.Nummer }).Mit(("tage", tage), ("womit", "gesucht"), ("kann", x.M.Lebt ? x.M.Koerper.Gehen.Kann : null), ("ursache", x.M.Lebt ? null : x.M.Koerper.Ursache), ("verletzung", x.M.Lebt ? Schlimmstes(x) : null)); if (x.M.Lebt) { x.Vermisst = x.Vermisst! with { Gefunden = true }; Versorgt(Von(wer), x, um); Hilft(Von(wer), x); } else { x.Vermisst = null; x.Wo = von; x.TotBekannt = true; Bekannt(x, um); } }
             var lebt = weg.Where(x => x.M.Lebt).ToArray(); if (lebt.Length > 0) BringtHinunter(lebt, sucher.Where(o => o.M.Lebt).ToArray(), Suchtag - runde * RundeStunden, beschaeftigt);
         }
         _suchantwort = null;
@@ -76,7 +76,7 @@ public sealed partial class Expedition
     /// <summary>Verbinden, schienen und Höhenmedizin, aus dem Vorrat der Expedition (P326).</summary>
     private void Versorgt(Expeditionsteilnehmer wer, Expeditionsteilnehmer x, double uhr)
     {
-        bool etwas = false; foreach (var was in new[] { Behandlung.Hoehenmedizin, Behandlung.Verbinden, Behandlung.Schienen }) for (int i = 0; i < 4 && K.Versorge(was, wer.M.Koerper, x.M.Koerper, Jahr, Lager[0].Medizin, wer.ArztVonBeruf) is { Geht: true } v; i++) { Lager[0].Medizin -= v.Medizin; etwas = true; if (was == Behandlung.Hoehenmedizin) break; } if (etwas) Melde("berg.versorgt", uhr, x.Vermisst?.Von ?? x.Wo, new[] { wer.Nummer, x.Nummer });
+        bool etwas = false; string? was1 = null; foreach (var was in new[] { Behandlung.Hoehenmedizin, Behandlung.Verbinden, Behandlung.Schienen }) for (int i = 0; i < 4 && K.Versorge(was, wer.M.Koerper, x.M.Koerper, Jahr, Lager[0].Medizin, wer.ArztVonBeruf) is { Geht: true } v; i++) { Lager[0].Medizin -= v.Medizin; etwas = true; was1 = was switch { Behandlung.Verbinden => "verbunden", Behandlung.Schienen => "geschient", _ => "hoehenmedizin" }; if (was == Behandlung.Hoehenmedizin) break; } if (etwas) Melde("berg.versorgt", uhr, x.Vermisst?.Von ?? x.Wo, new[] { wer.Nummer, x.Nummer }).Mit(("was", was1), ("verletzung", Schlimmstes(x)), ("kann", x.M.Koerper.Gehen.Kann));
     }
     /// <summary>Sie bringen ihn ins untere Lager. Sind sie zu wenige, kommen welche dazu, und bis dahin bleiben sie bei ihm.</summary>
     /// <param name="da">Wer schon bei ihm ist, null am nächsten Morgen.</param>
@@ -85,12 +85,12 @@ public sealed partial class Expedition
         foreach (var x in wen)
         {
             if (!x.M.Lebt) { x.Wo = x.Vermisst!.Von; x.Vermisst = null; x.TotBekannt = true; _stumm.Add(x.Nummer); Bekannt(x, 8); continue; } int von = x.Vermisst!.Von;
-            if (Geht(x)) { x.Vermisst = null; x.Wo = von; Melde("berg.lager_erreicht", 12, von, werte: new[] { Ort(von), 12.0 }, dazu: new[] { x.Nummer }); continue; }
+            if (Geht(x)) { x.Vermisst = null; x.Wo = von; Melde("berg.kommt_wieder_allein", 12, von, new[] { x.Nummer }, new[] { Ort(von), 12.0 }, new[] { x.Nummer }).Mit(("verletzung", Schlimmstes(x))); continue; }
             if (Berg.Wetter(Heute) == Phase.Sturm) continue; var b = Berg.Etappe(von, Heute, false); var t = Hinunter(von, x.M.Koerper.EntscheidetMit && Koerperregeln.Schlimmste(x.M.Koerper) < Stufe.SehrSchwer);
             var helfer = (da ?? Array.Empty<Expeditionsteilnehmer>()).ToList(); double h = da is null ? Suchtag : stunden; if (helfer.Count < t.Helfer) helfer.AddRange(Suchleute(wen, von, b, HilfeAussicht.Gut, beschaeftigt).Where(o => !helfer.Contains(o)).Take(t.Helfer - helfer.Count).ToArray()); foreach (var o in helfer) beschaeftigt.Add(o.Nummer);
-            if (helfer.Count < t.Helfer) continue; if (x.Vermisst.GetragenH <= 0) Melde("berg.wird_getragen", 8, von, new[] { x.Nummer }); double jetzt = Math.Min(h, t.Stunden - x.Vermisst.GetragenH);
+            if (helfer.Count < t.Helfer) continue; if (x.Vermisst.GetragenH <= 0) Melde("berg.wird_getragen", 8, von, new[] { x.Nummer }).Mit(("leute", helfer.Count), ("verletzung", Schlimmstes(x)), ("zu_lager", von)); double jetzt = Math.Min(h, t.Stunden - x.Vermisst.GetragenH);
             foreach (var o in helfer) { K.Arbeite(o.M.Koerper, Math.Max(0, jetzt), Berg.Luft(HoeheVon(von), Heute, 13), _w, Meldungen); if (o.M.Lebt) Trifft(o, b, von, 13, helfer); o.Pause = Math.Max(o.Pause, 1); }
-            double fertig = x.Vermisst.GetragenH + jetzt; if (fertig >= t.Stunden - 1e-6) { x.Vermisst = null; x.Wo = von; Melde("berg.gerettet", 17, von, new[] { x.Nummer }); } else x.Vermisst = x.Vermisst with { GetragenH = fertig };
+            double fertig = x.Vermisst.GetragenH + jetzt; if (fertig >= t.Stunden - 1e-6) { x.Vermisst = null; x.Wo = von; Melde("berg.gerettet", 17, von, new[] { x.Nummer }).Mit(("womit", "getragen"), ("zu_lager", von)); } else x.Vermisst = x.Vermisst with { GetragenH = fertig };
         }
     }
 
@@ -117,5 +117,5 @@ public sealed partial class Expedition
         foreach (var x in Leute.Where(x => x.Vermisst is not null)) if (gefunden.Contains(x.Nummer)) { x.Wo = x.Vermisst!.Von; x.Vermisst = null; if (!x.M.Lebt) { x.TotBekannt = true; _stumm.Add(x.Nummer); Bekannt(x, 12); } else if (heim.Contains(x.Nummer)) x.Heim = true; } else x.Vermisst = x.Vermisst! with { Runden = x.Vermisst.Runden + 1 };
     }
     /// <summary>Gilt für heute. Geht er selbst, beginnt danach <c>Spielkern.BeginneSuche</c> die Etappe.</summary>
-    public void AntworteSuche(Suchantwort a) { if (Suchfrage is not { } s) return; if (!s.Antworten.Contains(a)) throw new ArgumentOutOfRangeException(nameof(a)); _suchGefragt = TagNr; _suchantwort = a; if (a == Suchantwort.Aufhoeren) { var weg = Leute.Where(x => s.Wer.Contains(x.Nummer)).ToArray(); Melde("berg.suche_aufgegeben", 8, s.Von, new[] { weg[0].Nummer }); SuchtNichtMehr(weg); } }
+    public void AntworteSuche(Suchantwort a) { if (Suchfrage is not { } s) return; if (!s.Antworten.Contains(a)) throw new ArgumentOutOfRangeException(nameof(a)); _suchGefragt = TagNr; _suchantwort = a; if (a == Suchantwort.Aufhoeren) { var weg = Leute.Where(x => s.Wer.Contains(x.Nummer)).ToArray(); Melde("berg.suche_aufgegeben", 8, s.Von, new[] { weg[0].Nummer }).Mit(("tage", weg[0].Vermisst is { } wv ? Math.Max(1, TagNr - wv.Seit) : null)); SuchtNichtMehr(weg); } }
 }

@@ -73,8 +73,8 @@ public sealed partial class Geldthema
         var g = _geld[wer];
         var a = WieErLebt(wer, g);
         double land = R.Lebenskosten(Land(wer), K.Heute.Year);
-        return new Haushaltslage(g.Wohnung, g.Eigen > 0, a, g.Fahrzeug, R.Erholung(g.Wohnung, a), R.Verfassung(a, true), R.Verfassung(a, false), (int)Math.Round(Wohnkosten(g, land)),
-            (int)Math.Round(R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * land), R.FahrzeugImMonat(g.Fahrzeug), Raten(g), (int)Math.Round(g.Kredite.Sum(k => Rest(wer, k))), g.SchuldenSeit is not null);
+        return new Haushaltslage(g.Wohnung, g.Eigen > 0, a, g.Fahrzeug, R.Erholung(g.Wohnung, a), R.Verfassung(a, true), R.Verfassung(a, false), (int)Math.Round(Wohnkosten(g, land) * Hausanteil(wer)),
+            (int)Math.Round(R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * land * Hausanteil(wer)), R.FahrzeugImMonat(g.Fahrzeug), Raten(g), (int)Math.Round(g.Kredite.Sum(k => Rest(wer, k))), g.SchuldenSeit is not null);
     }
 
     /// <summary>Alles, was beim Spieler im Monat fällig ist, einzeln gebucht.</summary>
@@ -95,7 +95,7 @@ public sealed partial class Geldthema
         if (partner || kinder > 0) Buche(ich, -(int)Math.Round((haus < 1 ? R.Leben(a, 0, kinder) * haus : R.Leben(a, partner ? 1 : 0, kinder)) * land), nameof(Zahlgrund.Familie));
         if (g.UnterhaltKinder > 0) Buche(ich, -(int)Math.Round(g.UnterhaltKinder * R.D.GetProperty("familie").GetProperty("kind_unterhalt").GetDouble() * land), nameof(Zahlgrund.Familie));
         Buche(ich, -R.FahrzeugImMonat(g.Fahrzeug), nameof(Zahlgrund.Fahrzeug));
-        if (g.Alpenverein && monat == 12 && g.VereinBezahlt != jahr) Buche(ich, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung));
+        if (g.Alpenverein && monat == 12 && g.VereinBezahlt != jahr) { g.VereinBezahlt = jahr; Buche(ich, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung)); }
         g.Unterwegs.RemoveAll(u => u.Bis < new DateOnly(jahr, monat, 1));
         if (g.LebensartNeu is { } neu) (g.Lebensart, g.LebensartNeu) = (neu, null);
     }
@@ -286,15 +286,16 @@ public sealed partial class Geldthema
         // Beide schulden danach zusammen genauso viel wie vorher (RED3-C, C1). Klettert der Partner nicht, nimmt er seine Hälfte mit
         var (meine, seine) = (g.Kredite.ToArray(), partner != 0 ? _geld.Finde(partner) : null);
         var vomPartner = seine?.Kredite.ToArray() ?? Array.Empty<Kredit>();
-        foreach (var k in meine) { var h = Halbiert(k); if (seine is not null) { seine.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", partner); } }
-        foreach (var k in vomPartner) { var h = Halbiert(k); g.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", wer); }
+        foreach (var k in meine) { var h = Halbiert(wer, k); if (seine is not null) { seine.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", partner); } }
+        foreach (var k in vomPartner) { var h = Halbiert(partner, k); g.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", wer); }
         if (seine is not null) Rechne(partner, seine);
         Rechne(wer, g);
     }
 
     /// <summary>Lässt die eine Hälfte stehen und gibt die andere.</summary>
-    private Kredit Halbiert(Kredit k)
+    private Kredit Halbiert(int wer, Kredit k)
     {
+        k.Bezahlt = Abbezahlt(wer, k);
         var h = new Kredit { Betrag = k.Betrag / 2, Jahre = k.Jahre, Seit = k.Seit, BesitzTeil = k.BesitzTeil / 2, Bezahlt = k.Bezahlt, Wohnung = k.Wohnung };
         (k.Betrag, k.BesitzTeil) = (k.Betrag - h.Betrag, k.BesitzTeil - h.BesitzTeil);
         (k.Rate, h.Rate) = (R.Rate(k.Betrag, k.Jahre), R.Rate(h.Betrag, h.Jahre));

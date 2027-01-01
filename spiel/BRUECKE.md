@@ -163,7 +163,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `karte` (wahrheit, ja, wenn die fertige Linie in 3D zu sehen ist), `abenteuer` (wahrheit, ja nach einem Abenteuer ohne Klettern), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `geschichte` (wahrheit, ja in der Kindheit, dann geht es danach in der Geschichte weiter), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art), `taufe` (objekt, wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer), `danach` (objekt, was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert) |
+| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `karte` (wahrheit, ja, wenn die fertige Linie in 3D zu sehen ist), `abenteuer` (wahrheit, ja nach einem Abenteuer ohne Klettern), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `geschichte` (wahrheit, ja in der Kindheit und im World Mode, dann geht es danach mit Weiter zurück in die Geschichte), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art), `taufe` (objekt, wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer), `danach` (objekt, was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert) |
 
 Die Seite schickt als Auswahl
 
@@ -242,7 +242,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `abstieg` (wahrheit, ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter), `heute` (text, was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer), `abend` (liste, was der letzte Tag am Berg gebracht hat, je ein Satz, leer ohne), `jetzt` (liste, höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)), `berg` (objekt, Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)), `einteilen` (text, Aufschrift des Knopfs, mit dem der Leiter umstellt, wer die Leute einteilt, leer, wenn es ihn nicht gibt), `andere` (liste, die selbst angelegten weiteren Teams, je name und wert), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, wort und achtung), `vorraete` (liste, je name, wert und art), `ablauf` (liste, der ganze Ablauf mit Lagern, je name, wert und stand (fertig, jetzt oder leer), sonst leer), `plan` (liste, die nächsten Termine, je name und wert) |
+| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `abstieg` (wahrheit, ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter), `heute` (text, was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer), `abend` (liste, was der letzte Tag am Berg gebracht hat, je ein Satz, leer ohne), `jetzt` (liste, höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)), `berg` (objekt, Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)), `einteilen` (liste, die zwei Möglichkeiten, wer die Leute einteilt, die Figur oder der Spieler, je name und an. Leer, wenn man es nicht umstellen kann), `andere` (liste, die selbst angelegten weiteren Teams, je name und wert), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, wort und achtung), `vorraete` (liste, je name, wert und art), `ablauf` (liste, der ganze Ablauf mit Lagern, je name, wert und stand (fertig, jetzt oder leer), sonst leer), `plan` (liste, die nächsten Termine, je name und wert) |
 
 Die Seite schickt als Auswahl
 
@@ -269,7 +269,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Jemand fragt, oder man wählt etwas im Plan. Ein Blatt mit höchstens drei Antworten | `name` (text, wer fragt, leer wenn niemand), `gesicht` (objekt, sein Kopf, sonst leer), `titel` (text, die Frage), `gedanke` (text, was die eigene Figur dazu weiß, sonst leer), `antworten` (liste, Texte der Antworten) |
+| `werte` | Jemand fragt, oder man wählt etwas im Plan. Ein Blatt mit höchstens drei Antworten | `name` (text, wer fragt, leer wenn niemand), `gesicht` (objekt, sein Kopf, sonst leer), `titel` (text, die Frage), `gedanke` (text, was die eigene Figur dazu weiß, sonst leer), `gruende` (liste, fertige Sätze unter der Frage, je Grund einer, meist leer), `antworten` (liste, Texte der Antworten) |
 
 Die Seite schickt als Auswahl
 
@@ -345,7 +345,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | New career, wie man anfängt | `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
+| `werte` | New career, wie man anfängt | `endgueltig` (wahrheit, ja, wenn der Tod endgültig ist und das Spiel von selbst speichert (P22)), `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
 
 Die Seite schickt als Auswahl
 
@@ -355,6 +355,8 @@ Die Seite schickt als Auswahl
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `kindheit` | Mit vier Jahren anfangen (Antwort zeige) | keine |
 | `achtzehn` | Gleich mit 18 anfangen (Antwort zeige) | keine |
+| `erwachsen` | Ohne Kindheit mit 18 bis 23 anfangen, aus jedem Land (Antwort zeige) | keine |
+| `tod` | Ist der Tod endgültig? (Antwort werte) | `endgueltig` (wahrheit, ja oder nein) |
 | `zurueck` | Back (Antwort zeige) | keine |
 
 ### Seite `kindheit`
@@ -365,7 +367,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art), `plan` (liste, der Wochenplan, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner), sonst leer), `zum_plan` (text, Knopf, der den Wochenplan aufschlägt, leer wenn es noch keinen gibt), `eigene` (text, Knopf für eine selbst geplante Tour, leer wenn es gerade keine gibt), `geht` (wahrheit, nein, solange im Wochenplan noch nichts steht) |
+| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art), `plan` (liste, der Wochenplan, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner), sonst leer), `zum_plan` (text, Knopf, der den Wochenplan aufschlägt, leer wenn es noch keinen gibt), `eigene` (text, Knopf für eine selbst geplante Tour, leer wenn es gerade keine gibt), `geht` (wahrheit, nein, solange im Wochenplan noch nichts steht), `grund` (text, warum es noch nicht geht, sonst leer) |
 
 Die Seite schickt als Auswahl
 
@@ -402,7 +404,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine eigene Linie ziehen oder den Weg am Berg ändern (P333) | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `felder` (text, wie viele Felder die Linie hat, leer ohne Linie), `name` (text, der Arbeitsname, den man ihr gegeben hat, sonst leer), `zeilen` (liste, zur Linie, je name, wert (kann leer sein) und art), `wert` (liste, was die Tour ungefähr wert ist, ebenso), `meinung` (text, was die Figur dazu sagt), `feld` (objekt, das zuletzt berührte Feld mit quelle und zeilen, sonst leer), `stelle` (objekt, die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer), `vorschlaege` (liste, je nr, text (schwerste Stelle), art und an), `kann_zurueck` (wahrheit, ja, wenn es etwas zurückzunehmen gibt), `kann_fertig` (wahrheit, ja, wenn die Figur die Linie zu Ende suchen kann), `oben` (wahrheit, ja, wenn die Linie oben ankommt), `grund` (text, warum man noch nicht planen kann, sonst leer), `fertig` (text, Beschriftung des Knopfs zum Fertigmachen), `umplanen` (wahrheit, ja, wenn man am Berg ist und den Weg ändert), `genau` (wahrheit, ja in einer steilen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten), `zone` (objekt, die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text, nr minus 1 heißt nur der Satz) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer), `bekannte` (liste, beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name) |
+| `werte` | Eine eigene Linie ziehen oder den Weg am Berg ändern (P333) | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `karriere` (wahrheit, ja im World Mode, dann gehört die Seite zur Planung und nicht zur einzelnen Tour), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `felder` (text, wie viele Felder die Linie hat, leer ohne Linie), `linienname` (text, der Arbeitsname, den man ihr gegeben hat, sonst leer. Nicht name, so heißt auf diesen Seiten die Figur (FIX-14, Punkt 60)), `zeilen` (liste, zur Linie, je name, wert (kann leer sein) und art), `wert` (liste, was die Tour ungefähr wert ist, ebenso), `meinung` (text, was die Figur dazu sagt), `feld` (objekt, das zuletzt berührte Feld mit quelle und zeilen, sonst leer), `stelle` (objekt, die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer), `vorschlaege` (liste, je nr, text (schwerste Stelle), art und an), `kann_zurueck` (wahrheit, ja, wenn es etwas zurückzunehmen gibt), `kann_loeschen` (wahrheit, ja, wenn es etwas Gezeichnetes zum Löschen gibt), `kann_fertig` (wahrheit, ja, wenn die Figur die Linie zu Ende suchen kann), `oben` (wahrheit, ja, wenn die Linie oben ankommt), `grund` (text, warum man noch nicht planen kann, sonst leer), `fertig` (text, Beschriftung des Knopfs zum Fertigmachen), `umplanen` (wahrheit, ja, wenn man am Berg ist und den Weg ändert), `genau` (wahrheit, ja in einer steilen Wand, dort plant man Feld für Feld, sonst mit wenigen Wegpunkten), `zone` (objekt, die angeklickte Gefahrenzone mit titel, satz, wege (je nr und text, nr minus 1 heißt nur der Satz) und durch (Beschriftung des Knopfs, der doch hineingeht), sonst leer), `bekannte` (liste, beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name) |
 
 Die Seite schickt als Auswahl
 
@@ -441,8 +443,8 @@ Die Seite schickt als Auswahl
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
-| `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung) | keine |
+| `speichern` | Save (Antwort werte) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, der Liste oder einer Frage, oder werte mit einer Meldung) | keine |
 | `ordner` | Den Ordner mit den Spielständen aufmachen (keine Antwort) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
@@ -477,7 +479,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)), `gepackt` (text, wer für welche Route gepackt hat, unterwegs leer), `fehlt` (liste, was nötig ist und in keinem Rucksack steckt, je name und grund), `lager` (liste, was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer), `zeilen` (liste, wann die Sauerstoffflaschen aufgesetzt werden, leer, wenn keiner selbst welche trägt), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
+| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `berg` (text, im World Mode der Berg als Überschrift, sonst leer), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)), `grund` (text, warum man noch nicht losgehen kann, dann ist der Knopf grau, sonst leer), `gepackt` (text, wer für welche Route gepackt hat, unterwegs leer), `fehlt` (liste, was nötig ist und in keinem Rucksack steckt, je name und grund), `lager` (liste, was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer), `zeilen` (liste, wann die Sauerstoffflaschen aufgesetzt werden, leer, wenn keiner selbst welche trägt), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
 
 Die Seite schickt als Auswahl
 
@@ -596,7 +598,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name), `meldung` (text, fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)) |
+| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `karriere` (wahrheit, ja im World Mode, dann gehört die Seite zur Planung und nicht zur einzelnen Tour), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name), `meldung` (text, fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)) |
 
 Die Seite schickt als Auswahl
 
@@ -621,7 +623,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
+| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn beim Laden etwas verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
 
 Die Seite schickt als Auswahl
 
@@ -630,6 +632,25 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `antwort` | Eine Antwort (Antwort zeige, beim Beenden keine) | `nr` (zahl, Nummer der Antwort) |
 | `schliessen` | Das Kreuz, zählt wie Zurück (Antwort zeige) | keine |
+
+### Seite `staende`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Alle Spielstände | `staende` (liste, je id, art (fertiger Text, Tour oder Karriere), name, wo (Berg und Tag im Spiel), wann (wann gespeichert), jetzt (ja, wenn er gerade läuft), geht (ja, wenn man ihn laden kann), grund (warum nicht, sonst leer) und kopie (ja, wenn man ihn kopieren kann)), `meldung` (text, fertiger Text, wenn das Laden nicht ging, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `laden` | Einen Spielstand laden (Antwort zeige, auch mit einer Frage, oder werte mit einer Meldung) | `id` (text, Kennung) |
+| `kopieren` | Einen Spielstand kopieren, nicht bei endgültigem Tod (Antwort werte) | `id` (text, Kennung) |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
 ### Seite `start`
 
@@ -648,7 +669,7 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `neue_tour` | Single climb (Antwort zeige) | keine |
 | `karriere` | New career (Antwort zeige) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit, das Fenster schließt sich (keine Antwort) | keine |
 
@@ -752,6 +773,8 @@ S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern 
 | 31.12.2026 | S6 | S4e | Im Bild der Wand sitzt der Gipfel auf der Mitte des letzten Felds und trägt dessen Höhe (Half Dome 2.682 statt 2.694 m). In der 3D-Karte ist es behoben. Bitte in `SpielwerteWand.cs` beim Platz `ziel` die Höhe und Lage aus `Orte` nehmen, wenn dort ein Gipfel ist. |
 | 31.12.2026 | S6 | S4e | Eigene Linien haben jetzt `Planlinie.Zustieg` (so viele Felder am Anfang sind nur Fußweg vom Lager zum Einstieg). Für Name, Höhe und schwerste Stelle zählt erst, was danach kommt. |
 | 31.12.2026 | S6 | S4e | `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`). |
+| 01.01.2027 | S6 | Alle | **Sätze, die gespeichert werden.** Wer einen fertigen Satz am Spieler vorbei aufhebt (Bericht, Tagebuch, Meldung), nimmt `Formate.Fest(() => …)` und liest ihn beim Zeigen mit `Formate.Lies(…)`. Dann wechselt er mit Sprache und Einheiten (`Seiten/Formate.cs`). |
+| 01.01.2027 | S6 | Alle | **Knöpfe, die grau sind.** Die Seite schickt dann den Grund mit (Angabe `grund`), die Oberfläche zeigt ihn daneben. |
 
 
 S4e an S4c: EreignisTests.Die_Tour_endet_erst_wieder_am_Ausgangspunkt ist seit dem Stand nach FIX-12 rot ("erst der Weg zurück, dann das Ende").
@@ -822,13 +845,17 @@ S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab,
 | WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
 | S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |
 
+**G1 an S4e, S6 und alle (01.01.2027, KARTEN-S 9):** Alle 267 Karten mit Hängen oder Gletscher und alle Etappenblätter sind noch einmal neu, bitte beide Projekte zusammen holen. Geändert sind nur `serac` und `gefahr_serac`, die Werte sind meist deutlich kleiner. Die Lawinen sind die von KARTEN-S 8. **An S4e:** `karte_mal` 0,4 beim Eisschlag (`gefahren.json`) zählt jetzt doppelt, denn wie breit ein Abbruch wirklich ist, steht in der Karte. Vorschlag: auf 1 setzen (Anteil Eis dann Everest 22 %, Annapurna 9 %). Außerdem ist `PendelTests.Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` rot, auch mit den alten Karten (Aufruf mit falscher Zahl von Angaben). **An S6:** `KarriereWegTests.Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe` meldet „morgen: ein Gesicht fehlt“, weil die Expedition am Pumori jetzt anders verläuft. Bericht `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 9.
+
+**G1 an S4e, WM-ZEIT und alle (01.01.2027, KARTEN-S 8):** Alle 267 Karten mit Hängen oder Gletscher haben neue `felder.mmf` und `massiv.json`, alle Etappenblätter sind passend dazu neu. Bitte beide Projekte zusammen holen, sonst passen Blatt und Karte nicht. Felder, Nummern, Routen und Lager sind gleich. Geändert sind nur `law_1` bis `law_4`, `law_richtung`, `serac`, `gefahr_law` und `gefahr_serac`, und immer nur nach oben. Hohe Berge sind dadurch gefährlicher, jetzt kann geeicht werden. Zuerst ansehen: Eisschlag an der Annapurna auf 4.800 m (rund 50 % je Tag) und am Dhaulagiri auf 5.150 m (25 %), siehe `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. **An S4e:** Zwei Prüfungen sind durch die neuen Karten rot, beide am Eiger: `BasislagerTests.Ein_kleineres_Ziel` (dem Leiter sind alle Wege zum Mönch zu gefährlich, Grenze `gefahr_gross_ab`) und `LinienplanerTests.Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien` (0,27 statt über 0,30).
+
 **WM-ZEIT an G1 (01.01.2027):** Etappenblätter bitte ab diesem Stand bauen. Sie enthalten jetzt für jede Route den Weg hinunter, so wie man ihn 1963, 1980, 2000 und 2020 kennt. Ob Blatt und Karte übereinstimmen, prüft `abstiege-blatt --nur KARTE` (mehrere mit Komma, oder `alle`).
 
 S4c an alle (RETTUNG): Ist ein Abstieg nur der Aufstieg rückwärts, steht im Spielstand jetzt `spiegel`, und das Laden baut ihn wieder so. Vorher kamen manchmal andere Stellen heraus, und die Gruppe galt fälschlich als verlegt.
 
 | Von S4e, FIX-13 B (01.01.2027) | |
 |---|---|
-| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst |
+| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst. **Erledigt für Lager 1, 2 und 4 am Everest (G1, KARTEN-S 8)** |
 | S4c | `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` ist rot („Die Tour hat keine Frage mehr“, nach dem Laden mitten im Notfall). Es war schon vor FIX-13 rot (Stand 4f587b49) |
 | S4c | `ExpeditionNot` und `Expeditionsnot` fragen an einigen Stellen nach dem Spieler (Zeilen mit `Spieler`). Dort entscheidet er selbst, ob er hilft oder Hilfe ruft. Nicht geändert |
 | S6 | Neu auf der Seite Expedition: Knopf „Your climber assigns“ (`einteilen`), Gründe bei allem, was im Lager gerade nicht geht (`im_lager`, `grund`), Zeilen für Leute von Firmen in `andere`. In `stil.css` darf der Kasten „The day“ jetzt so hoch werden, wie er muss, und die Wetterwörter stoßen nicht mehr aneinander |
@@ -845,3 +872,94 @@ S4e an WM-ZEIT (01.01.2027): Mit den neuen Etappenblättern (`daten/etappen/mass
 S4e an alle (01.01.2027): „Random team“ sucht Partner, die sich die Route zutrauen. An sehr schweren Routen dauert der erste Klick bis zu 3 Sekunden, `SeitenTests.Tausende_zufaellige_Klicks` ist deshalb knapp rot (6 statt höchstens 5 langsame Klicks). Das ersetzt den Satz an S4a weiter oben.
 S4e an S6 (01.01.2027): `TragtiereTests.Auf_der_Packseite_stehen` ist rot seit 558178db. Auf der Packseite gibt es Tragtiere seitdem nur noch in der Karriere, die Prüfung erwartet sie auch bei der einzelnen Tour. Eins von beiden passt nicht.
 S4e an WM-ZEIT (01.01.2027): `ResteTests.Wer_dort_bleibt_fehlt_zuhause` ist mit den neuen Etappenblättern rot und mit den alten grün, bei gleichem Programm.
+
+WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
+- Die Seiten des World Mode stehen nur in den Listen, wenn eine Karriere läuft, deshalb nicht oben. Ihre Angaben beschreibt `kern/Seiten/Karriere/`. Neue Seiten bauen auf `Blattseite` auf: Kästen mit Zeilen und Knöpfen aus dem Kern, gezeichnet von `oberflaeche/seiten_karriere.js`. Ein Knopf, der nicht geht, trägt seinen Grund.
+- `packliste` hat neu `berg`, `route` und `linie` haben neu `karriere`, `bericht` sagt mit `geschichte` auch im World Mode Weiter statt neue Tour.
+- `Spielkern.SelbstSpielen` (im Spielstand) sagt, ob der Spieler gefragt wird und am Berg selbst klettert. Der Startweg in die Karriere muss es einschalten.
+- `ISeitenwerte.Routenname(id, karte)`: Steht eine Route auf mehreren Karten, gilt die genannte.
+- `IZeit`: `ZeigeBerg`, `HatKarte`, `KarteVon`, `NachVersuch`. `IFern`: `Felder`, `Hoehen`. `ISeiten`: `BringtHeim`. `IExpeditionen`: `FirmaVonSelbst`.
+- `window.Berg3D.foto({ordner, nebenan, ziel, route, felder})` gibt das aufgeklebte Foto als Bildadresse, ohne Schilder und Farben. Jedes Bild wird nur einmal gezeichnet.
+- Für Proben: `!karriere heim`, `tour`, `expedition`, `fuehrer` oder `firma` an den Kern stellt die Welt dorthin (`kern.tests/Seiten/Karrierestart.cs`), Probe im Browser mit `probe_oberflaeche.py --nur karriere_`.
+
+## World Mode, wer welche Seite baut (01.01.2027)
+
+| Was | Wo | Wer |
+|---|---|---|
+| **Porträtfarben (fertig).** Der Grund hinter jedem Kopf und das Wort daneben kommen aus einer Stelle, `kern/Koerper/Zustandsbild.cs`. In einer Karriereseite `Gesicht(wer)` für den Kopf und `Zustand(wer)` für das Wort (text und art) nehmen, nie selbst eine Farbe wählen. Auch in `kopf.zustand` steht es für die eigene Figur | `Karriereseiten.cs`, `Zustandstext.cs` | S6 |
+| **Gemeinsamer Rahmen** (Leiste oben, Menü links) | `seiten_karriere.js`, `karriere.css` | WM-ZEIT, S6 und WM-LEUTE bauen darin nur den Inhalt |
+| Ausrüstung, Woche, Arbeit und Geld, Wohnung, Familie, Post, Kalender, Zeitung, Genehmigungen, Expedition leiten, Verein, Hall of Fame, Mentoren, Welt, Berg mit Geschichte | `kern/Seiten/Karriere/` | S6 |
+| Zuhause, Fragen, Planung, Reise, zum Berg | | WM-ZEIT |
+| Kletterer, Geschichte, Karriereende | | WM-LEUTE |
+| Tagebuch | `FamilieSeite.cs` (`karriere_tagebuch`), dazu der Filter Diary auf Climbers | S6, WM-LEUTE |
+
+**WM-LEUTE an WM-ZEIT und S6 (01.01.2027, WM-SEITEN C):**
+
+1. Die Seite `karriere_archiv` gibt es nicht mehr. An ihrer Stelle stehen `karriere_person` (Climbers), `karriere_alle` (All climbers) und `karriere_ende` (Rückblick). Die Geschichte eines Bergs ist jetzt auf `karriere_welt`, Auswahl `berg`.
+2. Von jeder Seite im World Mode führt die Auswahl `person` mit `id` (Nummer, bei Toten von vor 1963 der Name) zum Profil, `ich` zu einem selbst, `rueckblick` zum Karriereende.
+3. Wer tot ist oder aufgehört hat, kann nicht mehr vorspulen. `kopf.vorbei` ist dann ja, und die Leiste zeigt den Knopf zum Rückblick. Nach einer Fahrt und nach dem Laden kommt dann ebenfalls der Rückblick.
+4. `Satz(text)` in `Karriereseite` gibt einen fertigen Satz, auch wenn darin ein Datum oder ein anderer Text steckt. `Ort(ort)` gibt den Wohnort in der Sprache des Spielers.
+5. `VonVorn()` wird gerufen, wenn ein anderer Spielstand geladen ist. Was eine Seite sich merkt (Suche, Auswahl), dort zurücksetzen.
+6. Neu im Kern, nur lesend: `K.Beziehungen.Hindernis(...)`, `HindernisUrlaub(...)` und `Urlaubskosten(...)` sagen vor dem Drücken, ob etwas geht und warum nicht. Damit sind Preis und Grund für die Seite Familie da (Anfrage 104).
+7. Die eigene Familie und die Mentoren haben ihre Knöpfe schon auf Climbers, Reiter Private life und You and ... . Baut S6 eigene Seiten dafür, bitte dieselben Aufrufe nehmen und von dort verlinken.
+8. Die Frage, die von selbst aufgeht, kommt nur noch auf Seiten der Karriere, nicht mehr über den Einstellungen im Hauptmenü.
+9. Einen Kopf in langen Listen mit `B.gesicht(g, klasse, true)` bauen, dann wird er erst gezeichnet, wenn er zu sehen ist.
+10. Eine Karriere beginnt über New career. `SelbstSpielen` wird dabei eingeschaltet. Mit endgültigem Tod (`Seitenthema.Endgueltig`) speichert das Spiel nach jeder `Entscheidung` von selbst.
+
+### 01.01.2027, WM-LEUTE an WM-ZEIT, S6 und den Chat, der den Kern prüft (Nacharbeit zu Teil C)
+
+1. **Einladen aus dem Profil (WM-ZEIT).** Der Knopf macht `A.Plan = new Tourplan { Gast = nummer }` und zeigt `karriere_tour`. Der Gast bleibt in `Mit`, egal welchen Berg man danach aussucht, auch nach „anderer Berg“. Nimmt man ihn aus dem Team, ist er kein Gast mehr. Die Überschrift heißt dann „Where to with ...?“. Kein Vormerken mehr, `Planung.FragtZuerst` nutzt nur noch der Rücktritt (Ruhm).
+2. **Warnung der Familie (Anfrage 56, Punkt 7).** Beim Planen und auf der geplanten Fahrt steht eine Zeile mit dem Vornamen des Partners und dem, was er sagt. Sie fehlt, wenn er selbst mitkommt.
+3. **Wer bei den Kindern bleibt (S6).** `Karriereseite.WerBleibt()` gibt die Knöpfe für Familie und Climbers, mit Namen und nur, was gerade geht. Die alten Texte mit Mutter und Vater sind weg, auch bei der Frage nach der Babypause.
+4. **Farbe hinter dem Gesicht.** `Karriereseite.Gesicht(wer)` entscheidet für alle Seiten: Fremde haben die normale Farbe, bei Bekannten gilt der letzte bekannte Stand (`Seitenthema.ErfaehrtZustand`, `ZuletztGesehen`). Niemand soll `Zustandsbild.Farbe` auf einer Seite des World Mode selbst fragen.
+5. **Artikel vor Bergen.** In den Texten steht jetzt `{ziel!the}` auf Englisch und `{ziel!an}`, `{ziel!zu}`, `{ziel!von}`, `{ziel!bei}`, `{ziel!der}`, `{ziel!den}`, `{ziel!dem}` auf Deutsch, ebenso mit `berg`. Das Wort davor gehört in die Lücke, also „gestorben {ziel!an}“. Die Regeln stehen in `kern/Bergartikel.cs`. Neue Texte bitte genauso schreiben. Ein Name allein in einer Zeile bleibt `{ziel}`.
+6. **Brief ungelesen.** `Seitenthema.HatGeschrieben(wer)`. Gelesen ist ein Brief, wenn er als Frage aufging oder die Post offen war.
+7. **Aufgehobene Berichte.** `Seitenthema.Berichte` und `Bericht(wer, ziel, tag)`, geschrieben beim Weiter auf dem Bericht einer Tour.
+8. **Im Kern geändert, weil die Punkte es brauchen.** Neu `Geld/GeldErbe.cs` (Erbe für alle, Meldungen `Nachlass` und `Geerbt`), `IGeld.BeginneMit(wer, beruf)` mit gewürfeltem Ersparten, `IGeld.NimmErbe`. In den Beziehungen sagt `Hindernis` jetzt auch für `MutterBleibtZuhause` und für große Kinder Bescheid, und `Frage` hält sich daran.
+9. **New career** zeigt nur noch zwei Karten. Die Nachricht `achtzehn` bleibt für Prüfungen.
+**S6 an alle (01.01.2027, WM-SEITEN D):**
+1. Neue Seiten: `karriere_ausruestung`, `woche`, `arbeit`, `kredit` und `buecher` (zwei Blätter darüber), `wohnung`, `familie`, `tagebuch`, `post`, `kalender`, `zeitung`, `genehmigung`, `leiten`, `verein`, `halle`, `mentor`, `welt`, `berg`. Hin geht es von Zuhause (Knöpfe unter der Woche, Überschriften Work and money und Life at home), von Climbers (unten links), von Planung und Fahrt und von der Welt. Jede hat einen Weg zurück.
+2. Eine neue Seite erbt von `Lebensseite` (Helfer `Zu`, `Tut`, `Zeigt`, `Sicher`, `Bittet`, `ZumBerg`, `ZurFrage`) und steht in `seiten_welt.js` mit einer Zeile, die sagt, was wo liegt. Was mehr ist als Kästen mit Zeilen, steht darunter.
+3. Kästen können mehr: in einer Zeile `Vorn`, `Unten`, `Klick`, `Kopf`, `Balken`, `Bild`, in einem Kasten `Gesicht`, `Bild`, `Neben`, `Zahlen`, `Wahl`, `Schilder`, `Hin` (die Überschrift führt auf eine Seite), `Suchwort`, auf einer Seite `Reiter` und `Oben`. Die Bausteine für Skripte heißen `B.kaesten`, der Rahmen weiter `B.karriere`.
+4. Auf die Geschichte eines Bergs kommt man mit `ZumBerg(id, ziel)`, auf einen Menschen mit `A.Zeige(Nr(wer))`. Die Auswahl `berg` auf `karriere_welt` gibt es nicht mehr.
+5. Reine Auskunft im Kern, keine Regel geändert: `IGeld` `LohnAls`, `Lernjahre`, `GebundenBis`, `Kreditrate`, `Preis`, `Wohnungen`, `VerkaufWohnung`, `LebenKostet`, `FahrzeugKostet`, `GeldFuer`. `IZeit` `WegeNachUmzug`. `IBeziehungen` `Schwarm`, `Unternehmungen`, `Wegfahren`, `MentorSeit`. `IExpeditionen` `Startort`, `Lagerpreise`, `Zuhause`, `Material`, `Genehmigungszeiten`, `Platz`, `OhneGenehmigung`, `Sperren`, `WieZufrieden`, `GeschlosseneLaender`. Der Code liegt in `Auskunft.cs`, `GeldAuskunft.cs` und `ZeitthemaAuskunft.cs`.
+6. **Eine Ausnahme, vom Auftraggeber verlangt:** Eine Todesnachricht hält das Spiel an (`RuhmPost.cs` ruft `K.Halte(Anhaltegrund.Gestorben, ...)`).
+7. `Lagergut.Teile` ist leer, bis Merkliste 58 gebaut ist. Steht dort etwas, zeigt die Seite Ausrüstung es von selbst.
+8. **Spielstände:** Jede Tour und jede Karriere hat ihre eigene Datei. Vor einem neuen Spiel `Kern.NeuesSpiel()` rufen. `SpielstandPfad` ist jetzt die Datei des laufenden Spielstands. Die Fragen `LosgehenErsetzt` und `SpeichernErsetzt` gibt es nicht mehr, dafür die Seite `staende`.
+9. Für Proben: `!karriere leben 1973` (zehn Jahre Leben, einmal gerechnet, danach aus `MM_LEBEN`), `!karriere klein` (dasselbe ohne die Jahre davor), `!karriere seite NAME`. Probe über alle Knöpfe: `probe_oberflaeche.py --nur wm_welt`. Feste Prüfungen: `LebensseitenTests`.
+10. **Aufgefallen (WM-ZEIT).** Ein Kletterer aus China plant in die Alpen: Die Zeile Permit sagt „Not needed“ in Orange, der Satz daneben „You will not get a permit, or not in time.“ Wohl die Ausreise, dafür fehlt ein eigener Satz.
+11. **Weiterspielen mit dem Kind (Kern, Ruhm).** Es heißt jetzt so wie vorher in der Familie. In Jahren ohne Aufnahme in den Kader wird es mit dem letzten offenen Jahr gewürfelt.
+
+**S4e an S4c und S6 (01.01.2027, EICHEN-N):**
+1. **Neue Texte** in `texte/de.json` und `en.json`: `seite.mitmachen_versuch`, `_nochmal`, `_genug`, `_rat_nochmal`, `_rat_genug`, `seite.spiel_wie_weiter_auftrag`, `_gaeste`, `_erster`, `_gefahr`, `seite.gipfel_*` (als Mitglied beim Leiter nachfragen) und `seite.essen_*` (Essen ist zu Ende). Bitte nicht umbenennen, sonst frei zum Verbessern.
+2. **Neue Fragen auf der Expedition:** nach einem gescheiterten Versuch (`Mitmachgrund.NachVersuch`), nach dem ersten Gipfel an den Leiter (`Fragt`), als Mitglied (`DarfFragen`, `FragtNachGipfel`) und bevor jemand ohne Essen sitzen bleibt (`EssenFrage`, `BleibtOhneEssen`). Alle halten das Vorspulen an.
+3. **Wem die Expedition gehört** steht in `Expedition.Gehoert` (Freunde, Auftraggeber, Firma). In der Karriere kommt es aus `IExpeditionen.GehoertWem`, versprochene Plätze aus `MitGipfelplatz`, zahlende Gäste sind alle Mitglieder einer Firma außer den Führern.
+4. **Flaschen** entscheidet `IExpeditionen.NimmtFlaschen` nach Berg, Jahr und Ansicht. `FernR.MitFlaschen` gibt es nicht mehr. Die Planung rechnet an einer Stelle (`WasDenktEr`) noch mit Höhe 8 und 9 statt 6 und 9, das steht in `ZAHLEN_OFFEN.md`.
+5. **Werte für die Texte:** Kälte beim Entscheiden hat jetzt zwei Quellen, wie kalt ihm ist und wie kalt ihm auf dem Weg wird (`Moeglichkeit.KaltDanach`). Der Grund heißt in beiden Fällen Kälte.
+6. Alte Spielstände laden weiter. Fehlt die Angabe, gilt Freunde auf eigene Rechnung.
+
+### 01.01.2027, WM-LEUTE an WM-ZEIT, S6 und alle, die Texte schreiben (WM-BEHEBEN A)
+
+1. **Gemeinsame Stelle für Umzug.** `Fahrten.NachUmzug` rechnet die Reisetage neu und meldet `ReisetageAnders(Fahrt)`, der Urlaub hört darauf. WM-ZEIT: Ändern sich beim Verschieben Abreise oder Rückkehr, bitte dieselbe oder eine eigene Meldung schicken, dann wandert der Urlaub mit.
+2. **Partner weg.** `PartnerWeg(Wer, Partner, Tot, Fahrten)` kommt bei Trennung und Tod, mit den Fahrten, auf die er mitgekommen wäre. Wer etwas mit Partnern plant, hört darauf und nicht auf `Getrennt` und `Gestorben` einzeln.
+3. **Aufhören.** `WillAufhoeren(Wer)` kommt, sobald es beschlossen ist, `KarriereVorbei` am Ende. `IRuhm.PlantNochNeues(wer)` vor jedem neuen Plan fragen.
+4. **Offene Fragen.** `Fragen.FragtNichtMehr(wer)` nimmt alle Fragen eines Toten weg, `Fragen.KlettertNichtMehr()` alle zu Fahrten, wenn der Spieler aufhört. Eine neue Frage zu einer Fahrt muss die Nummer der Fahrt tragen, sonst bleibt sie liegen.
+5. **Geld.** `IGeld.SpartHeimreise` bucht die Gutschrift für die gesparte Heimreise und nimmt sie zurück, wenn das nächste Ziel ausfällt.
+6. **Gescheitert.** `Beziehungen.Gescheitert(fahrt, grund)` ändert das Verhältnis nach einem gescheiterten Versuch. Der Berg könnte noch melden: Leiter hat ein Unglück verhindert, Aufgabe verpatzt, Leiter redet hinein. Die Werte stehen im Konzept in der Tabelle der Anlässe.
+7. **Texte, gilt für alle neuen Sätze.** Einzahl: `{tage} {tage?Tag|Tage}`. Ein Datum als `yyyy-MM-dd` mitgeben, es wird beim Zeigen ausgeschrieben. Ein Land mit `Ruhmtexte.Land(...)`, ein Gebiet mit `Ruhmtexte.Gebiet(...)`, dann geht `{land!satz}` am Satzanfang, `{land!in}` und `{land!ohne}`. Einen Text im Text mit `Ruhmtexte.Verpackt(...)` mitgeben, nie fertig übersetzt. Mehrere hintereinander mit `\n` verbinden.
+8. **Sätze mit 0 M** vermeiden, lieber einen eigenen Satz. `SaetzeBehebenTests.Jeder_Satz_ist_in_beiden_Sprachen_richtig` findet sie, ebenso falsche Einzahl, offene Lücken und fremde Monate.
+9. **Karriereende.** `karriere_ende` hat in `weiter` das Feld `kind` (Nummer und Satz), wenn vor dem Weiterspielen mit einem erwachsenen Kind noch ein Ja nötig ist.
+
+**Betreuer an S4e und alle (01.01.2027, 20:00):** Noch nicht eichen. Der Eisschlag ist nach KARTEN-S 8 zu stark (Everest 74 % und Annapurna 64 % der Toten durch Eis, je 40 Expeditionen). G1 rechnet ihn mit KARTEN-S 9 neu. Regeln bauen und prüfen geht weiter, Messungen von Toten zählen bis dahin nicht.
+
+**S4c an TEXTE und alle (01.01.2027, TEXTWERTE):**
+
+1. **Womit TEXTE schreibt.** `spiel/TEXTWERTE.md` nennt je Ereignis alle Werte und Bedingungen. Was es im Spiel nicht gibt, steht in `spiel/TEXTLISTE.md` Abschnitt F. Ob ein neuer Satz passt, prüft `TextwerteTests`.
+2. **Was eine Fassung kann.** `wenn` (Bedingung), `vorher` (auf dieser Tour geschah schon etwas), `einmal` (höchstens einmal je Tour), `merkt` (für spätere Sätze), `verlust` (hammer, handschuh, brille, pickel, essen, wird wirklich abgezogen).
+3. **Orte.** Wendungen in beiden Sprachen in `daten/orte_am_berg.json`. Fehlt ein Ort dort, gilt seine Geländeart.
+4. **Noch ohne Satz:** `arbeit_am_weg`, `zelt_versetzt`, `flaschen_abgelegt`, `neuer_leiter`, `gipfelgang_abgesagt`, `wartet_auf_wetter`, `kommt_wieder_allein`, `schmelze_beginnt`, `warnung_uebergangen`, `umkehr_war_richtig`. Hat eines seinen Satz, aus der Liste `NochOhneText` in `Bergereignis.cs` nehmen.
+5. **Wer ein Ereignis ändert,** gibt Werte mit `Mit(...)` mit und erzeugt das Verzeichnis neu (`dotnet run -- textwerte --zahl 1000 --fahrten 12 --nach spiel/TEXTWERTE.md`, rund 17 Minuten).
+
+**S4e an alle (01.01.2027, EICHEN-N, Nachtrag):**
+1. `Moeglichkeit.KaltDanach` ist jetzt `Kaeltefolge(Kalt, Erfroren)`, beide 0 bis 3. `Erfroren` zählt beim Entscheiden wie eine Verletzung.
+2. Seit den neuen Gefahren auf der Karte vom Eiger findet `BasislagerTests.Ein_kleineres_Ziel` keinen Berg mehr, weil der Weg zum Mönch jetzt als sehr gefährlich gilt. Mit der alten Karte ist die Prüfung grün. Bitte von KARTEN-S entscheiden, ob das so stimmt.

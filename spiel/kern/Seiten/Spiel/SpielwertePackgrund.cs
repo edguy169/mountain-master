@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>
     private string Bereitsatz(Entscheiden.Berggruppe g)
     {
-        string uhr = Fmt.Uhr(g.Jetzt.Hour); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
+        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
     }
     private JsonArray Fehlendes()
     {
@@ -24,7 +24,9 @@ public sealed partial class Spielwerte
         {
             double da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == z.Teil).Sum(x => x.Modell.Length > 0 ? 1 : x.Menge)); if (da >= z.Menge) continue;
             string name = Teilname(new Packstueck { Teil = z.Teil, Modell = z.Modell?.Id ?? "", Menge = z.Menge - da }); bool heim = z.Teil == Kern.Packliste.Abseilhaken || z.Teil == Teil.Seil && (z.Grund == "lager.grund_seil_abseilen" || p.Zeilen.Any(y => y.Teil == Kern.Packliste.Abseilhaken));
-            l.Add(Z(z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name, heim ? T("seite.warnung_rueckweg") : Wofuer(z.Teil)));
+            // Braucht jeder eins, steht dabei, wem es fehlt (FIX-14, Fund 103)
+            var leute = _z.Teams[0].Leute; var wem = leute.Count > 1 && Math.Abs(z.Menge - leute.Count) < .01 ? leute.Where((_, i) => i < packs.Count - 1 && !packs[i].Any(x => x.Teil == z.Teil)).Select(Rufname).ToArray() : Array.Empty<string>();
+            string teil = z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name; l.Add(Z(wem.Length is > 0 and var ohne && ohne < leute.Count ? T("seite.pack_fehlt_wem", ("was", teil), ("wer", string.Join(", ", wem))) : teil, heim ? T("seite.warnung_rueckweg") : Wofuer(z.Teil)));
         }
         if (!MitLagern) { double soll = Esstage(_z.Teams[0].Leute.Select(K).ToArray(), p) * _z.Teams[0].Leute.Count, da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (da < soll - .01) l.Add(Z(Teilname(new Packstueck { Teil = Essen, Menge = soll - da }), Wofuer(Essen))); }
         return Liste(l);
@@ -42,14 +44,15 @@ public sealed partial class Spielwerte
     /// <summary>Was für jedes Lager im Basislager bereitliegt, nach dem Plan des Leiters. Leer ohne Lager.</summary>
     private JsonArray Lagerbedarf()
     {
-        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _lager = v?.Plan.Bedarf.Select((b, i) => ((string?)Lagerwo(v.Karte.Feld(i + 1), v.Plan.Hoehen[i]), b)).ToArray() ?? Array.Empty<(string?, Lagerbedarf)>(); }
+        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _lager = v?.Plan.Bedarf.Select((b, i) => (v.Karte.Feld(i + 1), v.Plan.Hoehen[i], b)).ToArray() ?? Array.Empty<(int, double, Lagerbedarf)>(); }
         int leute = _z.Teams[0].Leute.Count; return Liste(_lager.Select((q, i) =>
         {
             var b = q.Bedarf; var was = new List<string>(); if (b.MaterialKg >= .5) was.Add(T("seite.pack_material", ("kg", Fmt.Zahl(Math.Round(b.MaterialKg))))); if (b.Rationen >= 1) was.Add(T("seite.pack_essen", ("tage", Tage((int)Math.Ceiling(b.Rationen / leute))))); if (b.Flaschen >= 1) was.Add(T("seite.pack_flaschen", ("zahl", Fmt.Zahl(Math.Round(b.Flaschen)))));
-            return (JsonNode?)new JsonObject { ["name"] = T("seite.spiel_lager", ("nr", i + 1)) + (q.Name is { } wo ? ", " + wo : ""), ["was"] = was.Count == 0 ? T("seite.pack_zelt_mit") : string.Join(", ", was) };
+            return (JsonNode?)new JsonObject { ["name"] = T("seite.spiel_lager", ("nr", i + 1)) + ", " + Lagerwo(q.Feld, q.Hoehe), ["was"] = was.Count == 0 ? T("seite.pack_zelt_mit") : string.Join(", ", was) };
         }));
     }
-    private IReadOnlyList<(string? Name, Lagerbedarf Bedarf)> _lager = Array.Empty<(string?, Lagerbedarf)>(); private string? _lagerFuer;
+    /// <summary>Nur die Plätze, keine fertigen Namen, sonst blieben sie nach dem Umstellen in den alten Einheiten stehen (FIX-14, Fund 61).</summary>
+    private IReadOnlyList<(int Feld, double Hoehe, Lagerbedarf Bedarf)> _lager = Array.Empty<(int, double, Lagerbedarf)>(); private string? _lagerFuer;
     /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Für die Hochträger, die erst mit dem Losgehen angeheuert werden, stehen so lange andere da, sonst käme ein anderer Plan heraus als auf der Karte (FIX-13, Fund 93).</summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {

@@ -23,6 +23,8 @@ internal sealed class Fahrtkasse
     public SortedDictionary<int, (int Betrag, int Weg)> Gezahlt = new();
     /// <summary>Was jeder davon aus seinen Verträgen bezahlt hat.</summary>
     public SortedDictionary<int, int> AusVertrag = new();
+    /// <summary>Was jeder für eine gesparte Heimreise bekommen hat, solange diese Fahrt nicht losgeht.</summary>
+    public SortedDictionary<int, int> Gespart = new();
     public List<Zuschuss> Topf = new();
     /// <summary>Kennung der Stiftung, bei der ein Antrag liegt, und die einzige, die man für diese Fahrt noch fragen darf (P252).</summary>
     public string Antrag = "", Gefragt = "";
@@ -62,6 +64,7 @@ internal sealed class Fahrtkasse
         if (Genauer.Count > 0) o["genauer"] = new JsonArray(Genauer.SelectMany(b => new JsonNode?[] { (int)b.Key, b.Value }).ToArray());
         if (Gezahlt.Count > 0) o["gezahlt"] = new JsonArray(Gezahlt.SelectMany(b => new JsonNode?[] { b.Key, b.Value.Betrag, b.Value.Weg }).ToArray());
         if (AusVertrag.Count > 0) o["vertraege"] = new JsonArray(AusVertrag.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray());
+        if (Gespart.Count > 0) o["gespart"] = new JsonArray(Gespart.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray());
         if (Topf.Count > 0) o["topf"] = new JsonArray(Topf.SelectMany(z => new JsonNode?[] { z.Geber, z.Betrag, z.Rest, z.Wer }).ToArray());
         if (Antrag.Length > 0) o["antrag"] = Antrag;
         if (Gefragt.Length > 0) o["gefragt"] = Gefragt;
@@ -79,6 +82,7 @@ internal sealed class Fahrtkasse
         if (o["genauer"] is JsonArray g) for (int i = 0; i < g.Count; i += 2) k.Genauer[(Zahlgrund)Z(g, i)] = Z(g, i + 1);
         if (o["gezahlt"] is JsonArray z) for (int i = 0; i < z.Count; i += 3) k.Gezahlt[Z(z, i)] = (Z(z, i + 1), Z(z, i + 2));
         if (o["vertraege"] is JsonArray v) for (int i = 0; i < v.Count; i += 2) k.AusVertrag[Z(v, i)] = Z(v, i + 1);
+        if (o["gespart"] is JsonArray s) for (int i = 0; i < s.Count; i += 2) k.Gespart[Z(s, i)] = Z(s, i + 1);
         if (o["topf"] is JsonArray t) for (int i = 0; i < t.Count; i += 4) k.Topf.Add(new Zuschuss { Geber = t[i]!.GetValue<string>(), Betrag = Z(t, i + 1), Rest = Z(t, i + 2), Wer = Z(t, i + 3) });
         return k;
     }

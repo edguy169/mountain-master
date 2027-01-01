@@ -21,8 +21,9 @@ public sealed partial class Spielwerte
         var e = _kern.Gruppenplan.Plane(gruppe, wer, linie, new[] { linie.Start }, new[] { linie.Ziel }, Anfang.ToDateTime(new TimeOnly(9, 0)), haken: !_z.Frei, spieler: (ich, 0), nurIdee: true);
         var sagen = e.Einwaende.Where(x => x.Wer != ich).GroupBy(x => x.Wer).Select(g => g.Last()).ToList(); if (sagen.Count == 0) return false;
         var ohne = e.SagtAb.Where(n => n != ich).ToList();
-        string Vorname(int n) => _kern.Kartei.Finde(n)?.Name.Split(' ')[0] ?? "";
-        _t = new Tourstand { Frage = Mitreden, Ohne = ohne, Gruppenfrage = string.Join(" ", sagen.Select(x => T(ohne.Contains(x.Wer) ? "seite.gruppe_nicht" : "seite.gruppe_sagt", ("name", Vorname(x.Wer)), ("was", T(Einwandschluessel(x.Was)))))) };
+        _t = new Tourstand { Frage = Mitreden, Ohne = ohne, Gruppenfrage = Fmt.Fest(() => T(ohne.Count == 0 ? "seite.gruppe_titel" : ohne.Count == 1 ? "seite.gruppe_titel_einer" : "seite.gruppe_titel_mehrere", ("zahl", ohne.Count))),
+            // Je Grund eine Zeile mit allen, die ihn nennen. Zuerst, wer gar nicht mitkommt (FIX-14, Punkt 99)
+            Gruppengruende = Fmt.Fest(() => sagen.GroupBy(x => (Nicht: ohne.Contains(x.Wer), x.Was)).OrderByDescending(g => g.Key.Nicht).ThenByDescending(g => g.Count()).Select(g => new[] { T(g.Key.Nicht ? g.Count() == 1 ? "seite.gruppe_nicht" : "seite.gruppe_nicht_mehrere" : g.Count() == 1 ? "seite.gruppe_sagt" : "seite.gruppe_sagt_mehrere", ("name", string.Join(", ", g.Select(x => Rufname(x.Wer)))), ("was", T(Einwandschluessel(g.Key.Was)))) })).Select(z => z[0]).ToList() };
         return true;
     }
     private static string Einwandschluessel(Planeinwand e) => e switch { Planeinwand.ZuSchwer => "leiten.einwand_zu_schwer", Planeinwand.ZuUnbekannt => "leiten.einwand_zu_unbekannt", Planeinwand.Unmoeglich => "leiten.einwand_unmoeglich", _ => "leiten.einwand_zu_gefaehrlich" };
@@ -37,7 +38,7 @@ public sealed partial class Spielwerte
     {
         var ohne = _t.Ohne; bool gehtOhne = ohne.Count < _z.Teams[0].Leute.Count - 1;
         if (nr < 0) { _t = new Tourstand(); return Seitennamen.Packliste; }
-        if (!gehtOhne || nr != 0) { _t = new Tourstand(); return Seitennamen.Ziel; }
+        if (!gehtOhne || nr != 0) { _t = new Tourstand(); return InKarriere ? Seitennamen.Packliste : Seitennamen.Ziel; }
         foreach (int n in ohne) _z.Teams[0].Leute.Remove(n); _t = new Tourstand(); _gehoert = true; return TourStarten();
     }
 }

@@ -16,9 +16,10 @@ public static class Kleinkram
         if (eis()) { string geraet = eisgeraete && g.Ausstattung.Hat(Teil.Eisgeraete) ? Teil.Eisgeraete : Teil.Pickel; if (klettert && g.Ausstattung.Hat(geraet)) teile.Add(geraet); if (!g.Koerper.BrilleWeg) teile.Add(Teil.Brille); }
         else if (klettert && g.Ausstattung[Teil.Felssicherung] is { } fs && fs.Modell.KaufbarAb <= r.HammerBis) teile.Add(Teil.Hammer);
         if (teile.Count == 0) return null; string was = teile[(int)(wurf.Random() * teile.Count)];
-        if (was == Teil.Handschuh) g.Koerper.HandschuhWeg = true; else if (was == Teil.Brille) g.Koerper.BrilleWeg = true; else g.Ausstattung.Verliere(was == Teil.Hammer ? Teil.Felssicherung : was);       // ohne Hammer lassen sich die Haken nicht mehr schlagen
-        return was;
+        Nimm(g, was); return was;
     }
+    /// <summary>Das Teil ist weg, für den Rest der Tour. Ohne Hammer lassen sich die Haken nicht mehr schlagen.</summary>
+    internal static void Nimm(Geher g, string was) { if (was == Teil.Handschuh) g.Koerper.HandschuhWeg = true; else if (was == Teil.Brille) g.Koerper.BrilleWeg = true; else g.Ausstattung.Verliere(was == Teil.Hammer ? Teil.Felssicherung : was); }
 
     /// <summary>Wer keine Brille mehr hat, wird in der Sonne auf Schnee schneeblind (P65).</summary>
     public static bool Blendet(Koerperregeln k, Koerper wer, bool sonne, bool schnee, double stunden, Zufall wurf, List<Koerpermeldung>? meldungen)

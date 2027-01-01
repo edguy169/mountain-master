@@ -27,7 +27,7 @@ internal sealed class Vertrag
 /// <summary>Ein Vorschuss, für den noch etwas zu liefern ist (P142).</summary>
 internal sealed class Medienvertrag
 {
-    public int Nr, Wer, Fahrt, Vorschuss, Erwartet, Privat, Wert = -1;
+    public int Nr, Wer, Fahrt, Vorschuss, Erwartet, Privat, Zurueck, Wert = -1;
     public Medium Was;
     public Medienvertragsart Art;
     public DateOnly Frist;
@@ -36,8 +36,8 @@ internal sealed class Medienvertrag
     public bool MitGeschichte;
     /// <summary>Um den einen Aufschub hat er schon gebeten.</summary>
     public bool Aufschub;
-    public JsonArray Schreibe() => new(Nr, Wer, Fahrt, Vorschuss, Erwartet, (int)Was, Frist.DayNumber, (MitGeschichte ? 1 : 0) + (Aufschub ? 2 : 0), Privat, Wert, (int)Art);
-    public static Medienvertrag Lies(JsonNode n) { int Z(int i) => n[i]!.GetValue<int>(); return new() { Nr = Z(0), Wer = Z(1), Fahrt = Z(2), Vorschuss = Z(3), Erwartet = Z(4), Was = (Medium)Z(5), Frist = DateOnly.FromDayNumber(Z(6)), MitGeschichte = (Z(7) & 1) != 0, Aufschub = (Z(7) & 2) != 0, Privat = Z(8), Wert = Z(9), Art = (Medienvertragsart)Z(10) }; }
+    public JsonArray Schreibe() => new(Nr, Wer, Fahrt, Vorschuss, Erwartet, (int)Was, Frist.DayNumber, (MitGeschichte ? 1 : 0) + (Aufschub ? 2 : 0), Privat, Wert, (int)Art, Zurueck);
+    public static Medienvertrag Lies(JsonNode n) { int Z(int i) => n[i]!.GetValue<int>(); return new() { Nr = Z(0), Wer = Z(1), Fahrt = Z(2), Vorschuss = Z(3), Erwartet = Z(4), Was = (Medium)Z(5), Frist = DateOnly.FromDayNumber(Z(6)), MitGeschichte = (Z(7) & 1) != 0, Aufschub = (Z(7) & 2) != 0, Privat = Z(8), Wert = Z(9), Art = (Medienvertragsart)Z(10), Zurueck = n.AsArray().Count > 11 ? Z(11) : 0 }; }
 }
 
 /// <summary>Wer eine vergangene Tour vermarkten darf. Steht nur da, solange nicht jeder alles darf.</summary>

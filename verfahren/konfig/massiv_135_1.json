@@ -338,5 +338,57 @@
   0.13,
   0.14,
   0.15
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 6050 m, Route Ostwand: Ame ni mo Makezu (2011)",
+   "linie": [
+    [
+     29.67483,
+     101.85055
+    ],
+    [
+     29.67465,
+     101.85076
+    ],
+    [
+     29.67428,
+     101.85142
+    ],
+    [
+     29.67398,
+     101.85233
+    ]
+   ],
+   "breite_m": 30,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Zum Unterschlupf unter dem Serac“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 6490 m, Route Ostwand und Südgrat: The Rose of No-Man's Land (2010)",
+   "linie": [
+    [
+     29.73404,
+     101.91393
+    ],
+    [
+     29.73335,
+     101.91361
+    ],
+    [
+     29.7329,
+     101.91363
+    ],
+    [
+     29.73222,
+     101.91323
+    ]
+   ],
+   "breite_m": 115,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Durch eine Serackreihe auf den runden Südgrat und zum Gipfel“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

@@ -125,12 +125,13 @@ void spanne(long n,const int*lab,const float*a,const float*b,double*lo,double*hi
    kmin eine Zone trifft eine Zelle erst, wenn mindestens kmin ihrer Teilchen dort durchlaufen (1 wie bisher); die aeussersten
         Teilchen der Zufallswege zaehlen so nicht als Lawine (Schritt 4c, A18) */
 void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,int nl,const float*MU,const float*MD,
-            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat,const float*TA,int kmin,const float*BR){
+            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat,const float*TA,int kmin,const float*BR,const float*BZ){
+  /* BZ (darf 0 sein) für Eisschlag je Abbruch die Breite zu jeder Seite statt BR[0] (KARTEN-S 8). */
   /* BR (darf 0 sein) je Stufe, wie viele Meter eine Lawine zu jeder Seite neben dem Weg ihrer Teilchen noch trifft (EICHEN-J).
      Verbreitert wird erst, wenn alle Teilchen einer Zone gelaufen sind, und nur von ihrem Weg aus, nie vom neuen Rand. */
   int32_t*kern_=0,*breit=0; long nk=0,platz=0; float*se=0;
   if(N&&BR){ breit=(int32_t*)calloc((size_t)nl*h*w,sizeof(int32_t)); platz=(long)h*w; kern_=(int32_t*)malloc(platz*sizeof(int32_t)); }
-  if(S&&BR&&BR[0]>0) se=(float*)calloc((size_t)h*w,sizeof(float));
+  if(S&&((BR&&BR[0]>0)||BZ)) se=(float*)calloc((size_t)h*w,sizeof(float));
 /* Eine Zelle gehoert zum Weg der Zone: ohne BR gleich gezaehlt, sonst gemerkt */
 #define TRIFF(o) { if(!breit){ if(N[o]<65535) N[o]++; } else { if(nk>=platz){ platz*=2; kern_=(int32_t*)realloc(kern_,platz*sizeof(int32_t)); } kern_[nk++]=(int32_t)(o); } }
   long n=(long)h*w; int32_t*st=N?(int32_t*)calloc((size_t)nl*n,sizeof(int32_t)):0; uint8_t*ct=(N&&kmin>1)?(uint8_t*)calloc((size_t)nl*n,1):0; if(kmin>255) kmin=255;
@@ -151,8 +152,8 @@ void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,
         for(int L=0;L<nl;L++) if(al[L]&&N){ long o=L*n+cur;
           if(!ct){ if(st[o]!=zi+1){ st[o]=zi+1; TRIFF(o) } }
           else{ if(st[o]!=zi+1&&st[o]!=-(zi+1)){ st[o]=-(zi+1); ct[o]=0; } if(st[o]==-(zi+1)&&++ct[o]>=kmin){ st[o]=zi+1; TRIFF(o) } } }
-        if(al[0]&&S&&zgew){ if(!se) S[cur]+=zgew[zi]/np_; else { int r=(int)(BR[0]/C+.5f),ci=cur/w,cj=cur%w; float m=(float)((long)zi*np_+p+1);
-          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||(y*y+x*x)*C*C>BR[0]*BR[0]+1) continue; long o=(long)a_*w+b_; if(se[o]!=m){ se[o]=m; S[o]+=zgew[zi]/np_; } } } }
+        if(al[0]&&S&&zgew){ if(!se) S[cur]+=zgew[zi]/np_; else { float B_=BZ?BZ[zi]:BR[0]; int r=(int)(B_/C+.5f),ci=cur/w,cj=cur%w; float m=(float)((long)zi*np_+p+1);
+          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||(y*y+x*x)*C*C>B_*B_+1) continue; long o=(long)a_*w+b_; if(se[o]!=m){ se[o]=m; S[o]+=zgew[zi]/np_; } } } }
         if(RI&&zbit&&al[nl>2?2:nl-1]) RI[cur]|=zbit[zi];
         if(wand&&zwand&&al[wl<nl?wl:nl-1]&&wand[cur]) zwand[zi]=1; }
     }
@@ -162,6 +163,29 @@ void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,
     nk=0; }
   if(st) free(st); if(ct) free(ct); if(kern_) free(kern_); if(breit) free(breit); if(se) free(se);
 #undef TRIFF
+}
+
+/* Eisschlag je Abbruch (P102, KARTEN-S 9). Jede Zone bricht zgew mal am Tag, und jeder Abbruch hat eine von nk Groessen.
+   Je Zone zi und Groesse k: GE Anteil an allen Abbruechen mal Korrektur fuer die Breite, TA wie flach die Linie vom Abbruch hoechstens
+   sein darf, RA wie viele Zellen zu jeder Seite getroffen werden. Die Groessen stehen aufsteigend, die groesste laeuft am weitesten.
+   S: Treffer je Tag und Zelle. SG (darf 0 sein): dasselbe nur fuer Groessen ab gross. */
+void eisfall(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,float MU,float MD,const float*zgew,int nk,
+             const float*GE,const float*TA,const int*RA,int gross,float*S,float*SG,uint32_t saat){
+  const int di[8]={-1,-1,-1,0,0,1,1,1},dj[8]={-1,0,1,-1,1,-1,0,1}; const float ln[8]={1.414f,1,1.414f,1,1,1.414f,1,1.414f};
+  long n=(long)h*w; int32_t*se=(int32_t*)calloc((size_t)nk*n,sizeof(int32_t)); int32_t marke=0; uint32_t s=saat?saat:1;
+  for(int zi=0;zi<nz;zi++){ long a=zs[zi],b=zs[zi+1]; if(b<=a) continue; const float*ge=GE+(long)zi*nk,*ta=TA+(long)zi*nk; const int*ra=RA+(long)zi*nk;
+    for(int p=0;p<np_;p++){ marke++; long cur=zc[a+zufall(&s)%(uint32_t)(b-a)]; const long c0=cur; const float z0=z[c0]; float v2=25; int prev=-1,ab=0;      /* ab: kleinste Groesse, die noch laeuft */
+      for(int it=0;it<500&&ab<nk;it++){ int i=cur/w,j=cur%w; if(i<2||j<2||i>h-3||j>w-3) break;
+        float pr[8],sum=0; for(int d=0;d<8;d++){ long t=(long)(i+di[d])*w+(j+dj[d]); float g=(z[cur]-z[t])/(ln[d]*C),bon=0;
+          if(prev>=0){int e=abs(d-prev); if(e>2)e=2; bon=.18f*(1.f-e/2.f);} float q=g+bon; q=q>0?q*q*q:0; pr[d]=q+1e-12f; sum+=pr[d]; }
+        float u=(zufall(&s)>>8)*(1.f/16777216.f)*sum,acc=0; int d=0; for(;d<7;d++){acc+=pr[d]; if(acc>u) break;}
+        long t=(long)(i+di[d])*w+(j+dj[d]); float l=ln[d]*C; v2=(v2+2*9.81f*(z[cur]-z[t]-MU*l))*expf(-2*l/MD); if(!(v2>4.f)) break;
+        float hd=C*hypotf((float)(t/w-c0/w),(float)(t%w-c0%w)); if(hd>2*C) while(ab<nk&&z0-z[t]<ta[ab]*hd) ab++;
+        cur=t; prev=d; int ci=cur/w,cj=cur%w;
+        for(int k=ab;k<nk;k++){ int r=ra[k]; float g=zgew[zi]*ge[k]/np_; int32_t*sk=se+(long)k*n;
+          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||y*y+x*x>r*r) continue;
+            long o=(long)a_*w+b_; if(sk[o]!=marke){ sk[o]=marke; S[o]+=g; if(SG&&k>=gross) SG[o]+=g; } } } } } }
+  free(se);
 }
 
 /* Schartenhoehe aller Gipfel eines Rasters (P215). o: Zellen von oben nach unten sortiert. prom: Hoehe ueber der Scharte zum

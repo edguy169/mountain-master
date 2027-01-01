@@ -3182,5 +3182,32 @@
   "Das Basislager am Choktoi-Gletscher liegt auf dem Eis am südlichen Rand, in echt vermutlich am Nordufer außerhalb der Karte.",
   "Die Westscharte des Ogre ist im Gelände 6.400 m hoch (Bericht 1977: 6.250 m), die Scharte zwischen Ogre und Ogre II 5.779 m (Bericht: 5.650 m).",
   "Gestein durchgehend Granit, nur das Felsband der Ogre-Nordwand brüchiger Schiefer. Verlauf des Bands geschätzt."
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 6390 m, Route Nordwand, Versuch Normand und Pierson 2015 bis 6600 m",
+   "linie": [
+    [
+     35.95179,
+     75.75415
+    ],
+    [
+     35.95109,
+     75.75369
+    ],
+    [
+     35.95058,
+     75.75372
+    ],
+    [
+     35.94986,
+     75.7534
+    ]
+   ],
+   "breite_m": 165,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Eisbarriere in der großen Steinschlagrinne, dann links unter einen Serac“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

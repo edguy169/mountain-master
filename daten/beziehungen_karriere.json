@@ -19,7 +19,7 @@
   "anlass": {"zurueckgelassen_vertrauen": -20, "zurueckgelassen_sympathie": -24, "ruecksichtslos_vertrauen": -8, "egoistisch_vertrauen": -5, "_": "ANNAHME: Der Berg meldet nur Summen, deshalb sagt der Verlust an Vertrauen, was es war. Beim Leiter zählt der große Verlust als schlecht geführt"}
  },
  "entschuldigung": {"vertrauen_ab": 40, "wieder_nach_tagen": 7, "nach_streit_ab": -10, "erste_nach_tagen": 7, "_": "P119. ANNAHME: Wer nach einer Tour im Streit heimkommt, meldet sich nach einer Woche einmal"},
- "wort_gehalten": [7, 3], "gerettet": [28, 27], "zurueckgelassen": [-20, -24], "aufgabe_verpatzt": [-5, -3], "gescheitert_durch_ihn": [-2, -2], "alle_in_gefahr": [-10, -6],
+ "wort_gehalten": [7, 3], "gerettet": [28, 27], "zurueckgelassen": [-20, -24], "aufgabe_verpatzt": [-5, -3], "gescheitert_durch_ihn": [-2, -2], "alle_in_gefahr": [-10, -6], "am_wetter_gescheitert": [0, 0.5], "recht_behalten": [5, 0.5], "hochtraeger_entdeckt": [8, 6],
  "familie": {"_": "P203", "geschwister": 75},
  "bekannte_hoechstens": {"andere": 30, "spieler": 400, "_": "ANNAHME: Bei den anderen fallen die flüchtigsten Bekannten heraus, sonst wächst der Spielstand ohne Ende. Freunde und wer zusammen auf Tour war, bleiben"},
  "abende": {"nah_mal": 2, "zeltplatz_je_tour": 2, "klettergarten_tage_im_jahr": {"Hobby": 15, "SehrWichtig": 40, "Lebensinhalt": 60}, "_": "nah_mal aus P73. ANNAHME: Wer auf dem Zeltplatz wohnt, sieht jede Gruppe in der Nähe zwei Abende. Klettergartentage der anderen nach ihren Bergtagen (P55)"},

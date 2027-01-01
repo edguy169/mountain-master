@@ -299,7 +299,7 @@ public sealed partial class Beziehungsthema
         Melde(new TrickAufgeflogen(g.Taeter, g.Opfer, g.Was, g.Fahrt));
         if (IstSpieler(g.Taeter) && Lebt(g.Opfer))
         {
-            Fragt("zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { "karriere_beziehungen.antwort_gibt_zu", "karriere_beziehungen.antwort_streitet_ab", "karriere_beziehungen.antwort_schiebt_weiter" }.Take(g.Mitwisser.Any(Lebt) ? 3 : 2).Select(a => TextRef.Von(a)).ToArray(), 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
+            Fragt("zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede_" + g.Was.ToString().ToLowerInvariant(), ("wer", Name(g.Opfer))), new[] { "karriere_beziehungen.antwort_gibt_zu", "karriere_beziehungen.antwort_streitet_ab", "karriere_beziehungen.antwort_schiebt_weiter" }.Take(g.Mitwisser.Any(Lebt) ? 3 : 2).Select(a => TextRef.Von(a)).ToArray(), 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
             return;
         }
         Folge(g, 1); LawineKommtHeraus(g);
@@ -333,7 +333,7 @@ public sealed partial class Beziehungsthema
         // Ab Vertrauen 50 hält er ihn für unschuldig (P130). Glaubt er es nicht, kommt das Leugnen noch dazu
         if (Vertrauen(g.Opfer, ich) >= D.Berg.UnschuldigAb) { if (wahl == 2 && g.Mitwisser.FirstOrDefault(Lebt) is var m and > 0) { var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, m, v, s); }
             // Wem man nicht glaubt, der sagt es kein zweites Mal. Nur wer noch schweigt, kann es später noch verraten
-            var still = g.Mitwisser.Where(x => !Redet(x, ich)).ToArray(); if (still.Length > 0) Geheim(g with { Mitwisser = still }); return; }
+            var still = g.Mitwisser.Where(x => !Redet(x, ich)).ToArray(); if (still.Length > 0) Geheim(g with { Mitwisser = still }); Schreibe(g.Opfer, TextRef.Von("karriere_beziehungen.glaubt_dir", ("wer", Name(g.Opfer)))); return; }
         Folge(g, 1); LawineKommtHeraus(g); var (v3, s3, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, ich, v3, s3); if (wahl == 2 && g.Mitwisser.FirstOrDefault(Lebt) is var bock and > 0) Wirkt(bock, ich, v3, s3); Schreibe(g.Opfer, TextRef.Von("karriere_beziehungen.glaubt_dir_nicht", ("wer", Name(g.Opfer))));
     }
 

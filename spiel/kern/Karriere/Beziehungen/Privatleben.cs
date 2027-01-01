@@ -106,7 +106,7 @@ public sealed partial class Beziehungsthema
     private bool HabPartner => K.SpielerLebt && !Ich.Allein && Ich.Partner != 0;
     private void Frage(string art, Action<Karrierefrage, int> tun) => K.Fragen.BeiAntwort("beziehungen/" + art, tun);
     private void Stelle(string art, TextRef text, string[] antworten, int vorschlag, int ohne, int tage, int von = 0, long zahl = 0) =>
-        Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a)).ToArray(), vorschlag, ohne, K.Heute.AddDays(tage), von, zahl);
+        Fragt(art, text, antworten.Select(a => new TextRef("karriere_beziehungen.antwort_" + a, text.Werte)).ToArray(), vorschlag, ohne, K.Heute.AddDays(tage), von, zahl);
 
     private void KommtPrivat(Mensch p) => KommtFamilie(p);
     private void JahrPrivat(int wer) { PruefeKletterpaar(wer); WillDenSpielerTreffen(wer); JahrMentor(wer); }
@@ -436,9 +436,9 @@ public sealed partial class Beziehungsthema
                 Z.Kinderwunsch = true; return Privatantwort.Ja;
             case Privatfrage.DochKeinKind: Z.Kinderwunsch = false; return Privatantwort.Ja;
             case Privatfrage.MutterArbeitetWieder or Privatfrage.VaterBleibtZuhause:
-                if (Kinder(ich) == 0 || !KannKinder || _leben[Mutter].Pause > Tag) return Privatantwort.GehtNicht;
+                if (Kinder(ich) == 0 || !KannKinder || _leben[Mutter].Pause > Tag || Juengstes(l) >= D.Mutterlohn.VollAb) return Privatantwort.GehtNicht;
                 l.ArbeitetWieder = true; Z.VaterZuhause = was == Privatfrage.VaterBleibtZuhause; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
-            case Privatfrage.MutterBleibtZuhause: l.ArbeitetWieder = false; Z.VaterZuhause = false; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
+            case Privatfrage.MutterBleibtZuhause: if (Hindernis(was) is not null) return Privatantwort.GehtNicht; l.ArbeitetWieder = false; Z.VaterZuhause = false; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
             default: Schreibe(er, TextRef.Von("karriere_beziehungen.du_trennst_dich", ("wer", Name(er)))); TrenneSpieler(); return Privatantwort.Ja;
         }
     }
@@ -567,11 +567,13 @@ public sealed partial class Beziehungsthema
 
     // ---- Der Partner und die Tour (P256, P257, P307) -----------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Wie gefährlich eine Fahrt klingt. ANNAHME: Eine große Wand über mehrere Tage ist eine Route in der Wand ab 20 Stunden.</summary>
-    private int Klingt(string ziel, string route, DateOnly ab, DateOnly bis, int leute)
+    /// <summary>Wie gefährlich eine Fahrt klingt. ANNAHME: Eine große Wand über mehrere Tage ist eine Route in der Wand ab 20 Stunden.
+    /// ANNAHME: Ein Kriegsgebiet klingt so gefährlich wie ein Berg mit vielen Toten (REDWM 52).</summary>
+    private int Klingt(Fahrt f) => Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count, f.Stil == Kletterstil.OhneSeil);
+    private int Klingt(string ziel, string route, DateOnly ab, DateOnly bis, int leute, bool ohneSeil = false)
     {
         var b = K.Regeln.Berge[ziel]; var r = route.Length > 0 ? K.Fern.Routen(ziel).FirstOrDefault(x => x.Id == route) : null;
-        return D.Klingt(b.Hoehe, (bis.DayNumber - ab.DayNumber) / 7.0, r is { InDerWand: true, Stunden: >= 20 }, D.VieleTote(ziel, K.Ruhm.ToteAm(ziel)), K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, ab), leute == 1);
+        return D.Klingt(b.Hoehe, (bis.DayNumber - ab.DayNumber) / 7.0, r is { InDerWand: true, Stunden: >= 20 }, D.VieleTote(ziel, K.Ruhm.ToteAm(ziel)) || K.Zeit.Sicherheit(ziel, ab) == Unsicherheit.Krieg, K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, ab), leute == 1, ohneSeil, r is { InDerWand: true } ? r.Hoehenmeter : 0, r?.Fels ?? 0);
     }
     private int RuhigBis(Leben l) => (l.Partner == 0 ? D.RuhigBis(0) : IstSpieler(_leben[l.Partner].Partner) ? Z.Ruhig : D.RuhigBis(Zuege(l.Partner))) - (KleinesKind(l) ? D.Gefahr.KindMinus : 0);
 
@@ -588,8 +590,9 @@ public sealed partial class Beziehungsthema
     {
         if (!HabPartner || IstDabei(f, Er)) return;
         WillMitkommen(f);
+        if (HabPartner && !IstDabei(f, Er) && K.Zeit.Sicherheit(f.Ziel, f.Abreise) == Unsicherheit.Krieg) Schreibe(Er, TextRef.Von("karriere_beziehungen.krieg_bleib_hier", ("wer", Name(Er)), ("ziel", K.Regeln.Berge[f.Ziel].Name)));
         if (!HabPartner || IstDabei(f, Er) || Z.Gesagt.ContainsKey(f.Nr)) return;
-        int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count);
+        int stufe = Klingt(f);
         if (stufe <= RuhigBis(Ich) || SchonDurch(stufe)) { Z.Gesagt[f.Nr] = (stufe, Gesagt.Wahrheit); return; }
         // Wer selbst klettert oder wen das ganze Land kennt, dem braucht man nichts zu erzählen
         if (K.Bestand[Er].Art == Personenart.Kletterer || K.Ruhm.Ruhm(K.Spieler) >= D.Gefahr.Ruhm) { SagtZurTour(f.Nr, Gesagt.Wahrheit); return; }
@@ -601,7 +604,7 @@ public sealed partial class Beziehungsthema
     private void SagtZurTour(int nr, Gesagt was)
     {
         if (!HabPartner || K.Fahrten.Finde(nr) is not { } f) return;
-        int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count), klingt = stufe;
+        int stufe = Klingt(f), klingt = stufe;
         if (was == Gesagt.HalbSoWild) { if (D.Weltberuehmt(f.Ziel) || Vertrauen(Er, K.Spieler) < D.Berg.Grundwert) { was = Gesagt.Wahrheit; var (v, s, _) = D.Berg.Werte(Folgeart.Verschwiegen); Wirkt(Er, K.Spieler, v, s); } else klingt--; }      // glaubt er es nicht, hat man es auch noch versucht
         Z.Gesagt[nr] = (stufe, was);
         if (was != Gesagt.Nichts) Sorge(klingt);
@@ -621,7 +624,7 @@ public sealed partial class Beziehungsthema
         if (klettert && !passt && !posten && (w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 || f.Leiter != K.Spieler && (!passt && !posten || Vertrauen(f.Leiter, K.Spieler) < D.Fuersprache.Vertraut)) return;
         if (Kinder(K.Spieler) > 0 || Babypause(er) is not null || !K.Fahrten.Frei(er, f.Abreise, f.Rueckkehr)) return;
         var wohin = new List<string>(); if (klettert && passt) wohin.Add("auf_den_berg"); if (f.Leiter == K.Spieler || posten) wohin.Add("ins_basislager"); wohin.Add("andere_reise"); wohin.Add("nein_bleib");
-        FrageMit("mitkommen", TextRef.Von((w & Entscheiden.Wesen.Abenteuerlustig) != 0 || klettert ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager", ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("wochen", (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 7), ("grund", (w & Entscheiden.Wesen.Abenteuerlustig) != 0 ? "abenteuer" : klettert ? "klettert" : "allein")), wohin.ToArray(), wohin[0], "nein_bleib", Math.Min(14, f.Abreise.DayNumber - Tag - 1), er, f.Nr);
+        FrageMit("mitkommen", TextRef.Von(wohin.Contains("auf_den_berg") ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager", ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("wochen", (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 7), ("grund", (w & Entscheiden.Wesen.Abenteuerlustig) != 0 ? "abenteuer" : klettert ? "klettert" : "allein")), wohin.ToArray(), wohin[0], "nein_bleib", Math.Min(14, f.Abreise.DayNumber - Tag - 1), er, f.Nr);
     }
     private void NimmtPartnerMit(int nr, string wahl)
     {
@@ -647,7 +650,7 @@ public sealed partial class Beziehungsthema
     }
 
     /// <summary>Bis zur Abreise lässt sich alles zurückholen, auch was für den Partner im Basislager schon bezahlt war.</summary>
-    private void PartnerBleibtDoch(Fahrt f) { if (K.SpielerLebt && _begleiter.GetValueOrDefault(f.Nr) == Er && Z.Bezahlt.Remove(f.Nr, out int geld)) { _begleiter.Remove(f.Nr); K.Geld.Bekomme(K.Spieler, geld, Einnahme.Zurueck); } }
+    private void PartnerBleibtDoch(Fahrt f) { if (!K.SpielerLebt || Er == 0 || _begleiter.GetValueOrDefault(f.Nr) != Er) return; _begleiter.Remove(f.Nr); if (Z.Bezahlt.Remove(f.Nr, out int geld)) K.Geld.Bekomme(K.Spieler, geld, Einnahme.Zurueck); }
 
     private void FaehrtLos(Fahrt f)
     {
@@ -677,7 +680,7 @@ public sealed partial class Beziehungsthema
         if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler)) return;
         int ich = K.Spieler; bool tot = f.Leute.Any(w => !Lebt(w)), schwer = K.Leute.KrankBis(ich) is { } bis && bis.DayNumber - Tag >= 28;
         double hart = _gelernt.TryGetValue(ich, out var g) ? g.Where(x => x.Faehigkeit is Faehigkeit.Fels or Faehigkeit.Eis or Faehigkeit.Hoehe).Select(x => x.Schwere).DefaultIfEmpty(0).Max() : 0; var wert = e.Wertung?.Von(ich)?.Leistungen.FirstOrDefault(); if (wert is not null) hart = wert.Stufe;
-        int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count); if (wert is { Rang: 6 }) stufe = Math.Min(4, stufe + 1);
+        int stufe = Klingt(f); if (wert is { Rang: 6 }) stufe = Math.Min(4, stufe + 1);
         Z.Touren.Add((Tag, stufe, (int)hart));
         bool inDenNews = hart >= D.Taten.Ueberall && e.Oben.Contains(ich);
         if (!HabPartner) return;

@@ -369,6 +369,8 @@ public sealed class NeuerKletterer
 
     /// <summary>Wer geändert wird, behält seinen Tag. Ein anderes Alter verschiebt nur das Jahr.</summary>
     internal DateOnly? Geburtstag { get; set; }
+    /// <summary>An diesem Tag ist er so alt, wie es dasteht. Ohne Angabe am 1. Januar seines Jahrs.</summary>
+    internal DateOnly? Stichtag { get; set; }
     /// <summary>Legt den Kletterer an. Passt etwas nicht, kommt <see cref="UngueltigeAngaben"/> und nichts ändert sich.</summary>
     public Kletterer Fertig(Kartei kartei, Zufall r)
     {
@@ -377,8 +379,7 @@ public sealed class NeuerKletterer
         if (einwaende.Count > 0) throw new UngueltigeAngaben(einwaende);
 
         // Am 1. Januar ist man so alt wie gewählt. Der Tag ist gewürfelt.
-        var frueh = new DateOnly(Jahr - Alter - 1, 1, 2);
-        var spaet = new DateOnly(Jahr - Alter, 1, 1);
+        var tag = Stichtag ?? new DateOnly(Jahr, 1, 1); var spaet = tag.AddYears(-Alter); var frueh = spaet.AddYears(-1).AddDays(1);
         var k = new Kletterer
         {
             Vorname = Vorname.Trim(), Nachname = Nachname.Trim(), Frau = Frau,

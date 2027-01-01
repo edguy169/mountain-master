@@ -50,7 +50,8 @@ public sealed partial class Ruhmthema
     private void Bringe(Nachricht n)
     {
         if (!K.SpielerLebt) return; if (K.Lage != Lebenslage.Zuhause && !(n.Weg is Postweg.Telegramm or Postweg.Anruf && K.SpielerAmBerg is { Art: Fahrtart.Expedition })) { _imKasten.Add(n); return; }
-        _post.Add(n with { Tag = K.Heute }); if (_post.Count > _postHoechstens) _post.RemoveAt(0); Melde(new PostDa(n.VonWem, n.Nr)); FrageBeerdigung(n);
+        _post.Add(n with { Tag = K.Heute }); if (_post.Count > _postHoechstens) _post.RemoveAt(0); Melde(new PostDa(n.VonWem, n.Nr)); if (n.Art == Postart.Gestorben) K.Halte(Anhaltegrund.Gestorben, n.Ueber, n.Text);      // die Todesnachricht hält das Spiel an (Auftraggeber, 01.01.2027)
+        FrageBeerdigung(n);
     }
 
     // ---- Anlässe ---------------------------------------------------------------------------------------------------------------------------------------------

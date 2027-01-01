@@ -8,19 +8,19 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 // Wo und wann (P323), dazu alles, was die 3D-Ansicht vor der Tour wissen muss
 public sealed partial class Spielwerte
 {
-    private Reisegebiet Gebiet => _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
+    private Reisegebiet Gebiet => InKarriere ? Karrieregebiet() : _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
     private Reiseberg Berg => Gebiet.Berge.FirstOrDefault(b => b.Id == _z.Berg) ?? throw new FormatException("berg");
-    private IReadOnlyList<Route> Routen(Reiseberg b) => Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Eigen ? Umkreis.ContainsKey(b.Id) ? Reiseziele.Bekannte(b, _z.Jahr).Where(GabEs).ToArray() : Array.Empty<Route>() : Reiseziele.Bekannte(b, _z.Jahr);
+    private IReadOnlyList<Route> Routen(Reiseberg b) => InKarriere ? Weltrouten(b) : Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Eigen ? Umkreis.ContainsKey(b.Id) ? Reiseziele.Bekannte(b, _z.Jahr).Where(GabEs).ToArray() : Array.Empty<Route>() : Reiseziele.Bekannte(b, _z.Jahr);
     /// <summary>Die gewählte Route der Karte, null wenn man eine eigene Linie geht.</summary>
     private Route? Zielroute => _z.Linien.Gewaehlt is { Eigene: true } ? null : Berg.Routen.FirstOrDefault(r => r.Id == (_z.Linien.Gewaehlt?.Route ?? _z.Route));
     public Linienvorrat Linien => _z.Linien;
 
     private string Gebietsname(Reisegebiet g) => _kern.Texte.Gibt(g.Name) ? T(g.Name) : g.Kartenname;
     private string Bergname(Reiseberg b) => _z.Kinderberg.Length > 0 && b.Id == _z.Berg ? _kern.Bergnamen.Ort(_z.Gebiet, _z.Kinderberg, Englisch) : _kern.Bergnamen.Ort(_z.Gebiet, b.Name, Englisch);
-    public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
+    public string? Routenname(string id, string karte = "") => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == (karte.Length > 0 ? karte : _z.Gebiet) ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
     /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
     private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
-    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? p.GleichWie.Length > 0 && Routenname(p.GleichWie) is { } gleich ? gleich : p.Name.Length > 0 ? p.Name : T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
+    private string Linienname(Planlinie p) => Uebungstour && p.Eigene && p.Umgeht.Length == 0 && p.GleichWie.Length == 0 ? T("szene.uebungsweg", ("ziel", Uebungsziel)) : p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? p.GleichWie.Length > 0 && Routenname(p.GleichWie) is { } gleich ? gleich : p.Name.Length > 0 ? p.Name : T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
     private string Zielname => OhneRoute ? T("seite.route_erst_ansehen") : _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielroute is { } r ? Routenname(r.Id)! : "";
     /// <summary>Welche Wand oder Linie geplant ist, für den Titel über Bild und Bericht.</summary>
     private string Titel => OhneRoute ? Bergname(Berg) : T("seite.spiel_berg_route", ("berg", Bergname(Berg)), ("route", Zielname));
@@ -185,7 +185,10 @@ public sealed partial class Spielwerte
             case "jahr": SetzeJahr(Gebiet.Ab + Kreis(_z.Jahr - Gebiet.Ab, richtung, Weltjahr.Letztes - Gebiet.Ab + 1)); break;
             case "monat": _z.Monat = 1 + Kreis(_z.Monat - 1, richtung, 12); break;
             case "route": if (!_z.BergOffen) NaechsteRoute(richtung); break;
-            case "stil": SetzeStil(Naechstes(MoeglicheStile, Weise(_z.Stil), richtung)); break;
+            case "stil":
+                // Wer allein gehen wollte und sich nur die anderen Stile ansieht, geht danach wieder allein (FIX-14, Punkt 94)
+                var (stil, vorher) = (Naechstes(MoeglicheStile, Weise(_z.Stil), richtung), _z.Stil); if (Weise(vorher) == Expeditionsart.Alpinstil && stil != Expeditionsart.Alpinstil) _z.AlpinWar = vorher;
+                SetzeStil(stil == Expeditionsart.Alpinstil && Weise(vorher) != Expeditionsart.Alpinstil ? _z.AlpinWar : stil == Expeditionsart.Alpinstil ? vorher : stil); break;
             case "solo": if (Weise(_z.Stil) == Expeditionsart.Alpinstil) SetzeStil(Allein ? Expeditionsart.Alpinstil : Expeditionsart.Allein); break;
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); _z.HochtraegerJe[_z.Stil] = _z.Hochtraeger; } break;
@@ -196,7 +199,7 @@ public sealed partial class Spielwerte
             case "radio": _z.Radio = !_z.Radio; break;
             case "bescheid": _z.Bescheid = !_z.Bescheid; break;
             case "abstieg": var ids = Abstiegsrouten(Berg).Select(r => r.Id).Prepend("").ToList(); _z.Abstieg = ids[Kreis(Math.Max(0, ids.IndexOf(_z.Abstieg)), richtung, ids.Count)]; break;
-            case "worum": _z.Worum = (_z.Worum + 1) % Worumnamen.Length; break;
+            case "worum": _z.Worum = Kreis(_z.Worum, richtung, Worumnamen.Length); break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }

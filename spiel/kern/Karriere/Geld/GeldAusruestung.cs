@@ -193,26 +193,37 @@ public sealed partial class Geldthema
             var s = Bestes(g, t.Id);
             // Wem etwas fehlt, der bekommt ein altes Teil von jemandem im Team, der zwei hat (P139)
             if (s is null && team is not null && !Geldregeln.FuerAlle.Contains(t.Id))
-                foreach (int w in team)
-                    if (w != wer && _geld.Finde(w) is { } x && x.Sachen.Where(y => TeilVon(y) == t.Id && y.Zustand != Geraetezustand.Kaputt && y != Bestes(x, t.Id)).ToList() is { Count: > 0 } uebrig) { s = uebrig[0]; break; }
+                s = Uebrig(wer, t.Id, team)?.Was;
             if (s is not null) a[t.Id] = new Geraet(R.Ausruestung.Modell(s.Modell), Zustand(s)) { Gekauft = s.Gebraucht ? K.Heute.Year - t.HaeltJahre : s.Gekauft, Halb = s.Halb };
         }
         return a;
     }
 
+    /// <summary>Wer im Team zwei davon hat, leiht das schlechtere her.</summary>
+    private (Geldstand Von, Stueck Was)? Uebrig(int wer, string teil, IReadOnlyList<int> team)
+    {
+        foreach (int w in team) if (w != wer && _geld.Finde(w) is { } x && Bestes(x, teil) is { } gut && x.Sachen.Find(y => TeilVon(y) == teil && y.Zustand != Geraetezustand.Kaputt && y != gut) is { } s) return (x, s);
+        return null;
+    }
+
     public void NachDerTour(int wer, Ausstattung a)
     {
+        var weg2 = new List<string>(); var team = K.Fahrten.Laufende(wer)?.Leute ?? Array.Empty<int>();
         if (_geld.Finde(wer) is not { } g) return;
         g.ZurueckVon = K.Fahrten.Laufende(wer)?.Nr ?? 0;
-        foreach (string t in a.Verloren) if (Bestes(g, t) is { } weg) g.Sachen.Remove(weg);
+        foreach (string t in a.Verloren) if (Bestes(g, t) is { } weg) { g.Sachen.Remove(weg); weg2.Add(t); } else if (Uebrig(wer, t, team) is { } u) u.Von.Sachen.Remove(u.Was);      // geliehen, dann fehlt es dem, der es hergegeben hat (REDWM 43)
         foreach (var (t, x) in a.Alle)
         {
-            if (Bestes(g, t) is not { } s || s.Modell != x.Modell.Id) continue;     // geliehen
-            if (x.Zustand == Geraetezustand.Kaputt) { g.Sachen.Remove(s); continue; }
+            if (Bestes(g, t) is not { } s) { if (Uebrig(wer, t, team) is { } u && u.Was.Modell == x.Modell.Id) { if (x.Zustand == Geraetezustand.Kaputt) u.Von.Sachen.Remove(u.Was); else if (x.Zustand > u.Was.Zustand) u.Was.Zustand = x.Zustand; } continue; }
+            if (s.Modell != x.Modell.Id) continue;
+            if (x.Zustand == Geraetezustand.Kaputt) { g.Sachen.Remove(s); weg2.Add(t); continue; }
             if (x.Zustand > s.Zustand && !ZuAlt(s)) s.Zustand = x.Zustand;
             s.Halb = x.Halb;
         }
+        SagtWasWegIst(wer, weg2);
     }
+    /// <summary>Der Spieler erfährt, was verloren oder kaputt ist (REDWM 28).</summary>
+    private void SagtWasWegIst(int wer, List<string> teile) { if (IstSpieler(wer) && K.SpielerLebt && teile.Count > 0) Sage("sachen_weg", ("zahl", teile.Count), ("was", string.Join('\n', teile.Distinct().Select(t => "@" + R.Ausruestung.Teil(t).TextSchluessel)))); }
 
     /// <summary>
     /// Nach einer fernen Tour, bei der niemand Stück für Stück mitgezählt hat: An jedem Tag im Einsatz wird ein Teil mit seiner kleinen Chance schlechter.
@@ -225,14 +236,15 @@ public sealed partial class Geldthema
         if (IstSpieler(wer) && K.Seiten.SpieltAmBerg) return;
         if (!schon)
         {
-            double tage = Math.Max(1, f.BergBis.DayNumber - f.BergAb.DayNumber + 1) * (f.Art == Fahrtart.Expedition ? .5 : 1);
+            var weg = new List<string>(); double tage = Math.Max(1, f.BergBis.DayNumber - f.BergAb.DayNumber + 1) * (f.Art == Fahrtart.Expedition ? .5 : 1);
             foreach (string t in Braucht(wer, f.Ziel, f.Route, f.Art))
             {
                 if (Bestes(g, t) is not { } s) continue;
                 double p = 1 - Math.Pow(1 - K.Kern.Abnutzung.JeEinsatztag(t), tage);
                 if (Wuerfel.Random() >= p) continue;
-                if (s.Zustand == Geraetezustand.Gut && !ZuAlt(s)) s.Zustand = Geraetezustand.Angeschlagen; else g.Sachen.Remove(s);
+                if (s.Zustand == Geraetezustand.Gut && !ZuAlt(s)) s.Zustand = Geraetezustand.Angeschlagen; else { g.Sachen.Remove(s); weg.Add(t); }
             }
+            SagtWasWegIst(wer, weg);
         }
         if (!IstSpieler(wer)) foreach (var s in g.Sachen) if (s.Zustand == Geraetezustand.Angeschlagen && !ZuAlt(s)) s.Zustand = Geraetezustand.Gut;
     }

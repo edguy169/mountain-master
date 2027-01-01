@@ -15,7 +15,7 @@ public sealed partial class Spielkern
     /// <summary>Die Karte fehlt auf diesem Rechner (P329): Die Fahrt des Spielers läuft wie bei allen anderen, bis er wieder vom Berg herunter ist oder etwas passiert, wobei das Spiel anhält.</summary>
     public void KarriereBergFern()
     {
-        if (Karrierewelt is not { SpielerAmBerg: { } f } k) return; k.Verteiler.Schritt(() => k.Fern.Rechne(f)); for (int i = 0; i < 400 && k.SpielerAmBerg is not null; i++) k.FolgeDemBerg(k.Heute.AddDays(1));
+        if (Karrierewelt is not { SpielerAmBerg: { } f } k) return; k.Verteiler.Schritt(() => { if (!k.Expeditionen.RechneFirma(f)) k.Fern.Rechne(f); }); for (int i = 0; i < 400 && k.SpielerAmBerg is not null; i++) k.FolgeDemBerg(k.Heute.AddDays(1));
     }
 
     /// <summary>

@@ -1,0 +1,81 @@
+/* Die Seiten des World Mode aus Teil B. Farben, Papier, Knöpfe und Kästen kommen aus stil.css, hier steht nur, was dort noch fehlt. */
+.fotokammer { position: fixed; left: -5000px; top: 0; width: 960px; height: 620px; }
+.fotokammer .berg3d { width: 960px; height: 620px; } .fotokammer .legende, .fotokammer .steuer { display: none; }
+
+.wm .leiste { gap: 24px; } .wm .leiste .ort { overflow: hidden; text-overflow: ellipsis; } .wm .leiste .geld { font-weight: 600; color: var(--weiss); }
+.wm .leiste .zustand { display: flex; align-items: center; gap: 7px; } .wm .leiste .rechtsoben { gap: 9px; } .wm .leiste .klein { height: 44px; background: var(--flaeche); border-color: var(--rand); font-weight: 600; }
+.zeitknopf { height: 44px; padding: 0 18px; border-radius: 4px; border: 0; background: var(--sand); color: var(--schiefer); font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+.zeitknopf:disabled { background: #252C31; color: #78848B; }
+.wm .offen { min-width: 30px; height: 30px; padding: 0 8px; border-radius: 15px; border: 0; background: var(--achtung); color: #23221E; font-weight: 700; font-size: 15px; }
+.wm .nav div.ich { cursor: default; }
+.halte { flex: none; padding: 9px 28px; display: flex; flex-wrap: wrap; gap: 4px 28px; background: rgba(232, 174, 92, 0.13); border-bottom: 1px solid var(--kante); color: #F0D3A4; font-size: 16px; max-height: 62px; overflow: hidden; }
+
+/* ---- Kästen mit Zeilen ---- */
+.wm .block { min-height: 0; gap: 12px; } .wm .kasten.block { padding: 18px 22px; } .wm .papier.block .blatt { height: auto; padding: 20px 24px; gap: 12px; }
+.wm .papier.block h2 + .foto { margin-top: 12px; } .wm .papier.block h2 { font-size: 24px; line-height: 1.15; }
+.reihen { display: flex; flex-direction: column; gap: 3px; min-height: 0; overflow-y: auto; }
+.reihe { display: flex; align-items: center; gap: 12px; min-height: 34px; font-size: 16px; flex: none; }
+.reihe > .name { flex: 1 1 0; min-width: min-content; color: var(--hell); } .reihe > .wert { flex: 0 1 auto; max-width: 64%; text-align: right; font-weight: 500; display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
+.reihe.satz > .name { flex: 1; font-weight: 500; color: var(--weiss); } .reihe .klein { height: 34px; }
+.papier .reihe > .name { color: #55503F; } .papier .reihe.satz > .name, .papier .reihe > .wert { color: var(--tinte); font-weight: 600; } .papier .reihe .tinte { height: 36px; padding: 0 14px; font-size: 15px; }
+.reihe .art-achtung, .reihe .achtung { color: var(--achtung); } .reihe .art-ok { color: var(--gut); } .papier .reihe .art-achtung { color: #96490F; } .papier .reihe .art-ok { color: #47653A; } .papier .reihe.satz.art-achtung > .name { color: #96490F; }
+.reihe.waehlen { min-height: 46px; } .reihe.waehlen .zeile { flex: 1; min-width: 0; } .reihe.waehlen .zeile .wert { height: 40px; font-size: 16px; } .reihe.waehlen .zeile .name { width: 138px; font-size: 16px; } .reihe.waehlen .pfeil { height: 40px; }
+.wm .saetze { display: flex; flex-direction: column; gap: 5px; font-size: 17px; }
+.wm .unten { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: none; } .wm .unten .klein { height: 42px; font-size: 16px; } .klein.wichtig { background: var(--gewaehlt); border-color: var(--blau); font-weight: 600; }
+.gesperrt { display: inline-flex; align-items: center; gap: 8px; } .gesperrt .grund { font-size: 14px; color: var(--leise); max-width: 230px; line-height: 1.2; } .papier .gesperrt .grund { color: #55503F; }
+.suche { height: 44px; flex: none; padding: 0 14px; border-radius: 4px; border: 1px solid var(--rand); background: #20262B; font-size: 17px; }
+
+/* ---- Zwei Spalten: Tour planen, eine Fahrt, unterwegs ---- */
+.karriereseite { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
+.karriereseite .titel { display: flex; align-items: center; gap: 20px; flex: none; } .karriereseite .titel h1 { font-size: 34px; line-height: 1.1; }
+.zweispalten { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.12fr 1fr; gap: 18px; } .zweispalten .spalte { display: flex; flex-direction: column; gap: 16px; min-height: 0; min-width: 0; overflow-y: auto; } .zweispalten .block { flex: none; } .zweispalten .kasten .reihen { overflow: visible; }
+
+/* ---- Das aufgeklebte Foto ---- */
+.foto { margin: 0; position: relative; flex: none; align-self: center; padding: 9px 9px 6px; background: #F7F4EB; box-shadow: 0 2px 7px rgba(0, 0, 0, 0.38); transform: rotate(-.8deg); }
+.foto::before, .foto::after { content: ""; position: absolute; top: -11px; width: 74px; height: 23px; background: rgba(222, 206, 158, 0.74); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18); } .foto::before { left: -20px; transform: rotate(-32deg); } .foto::after { right: -20px; transform: rotate(31deg); }
+.foto .abzug { width: 440px; height: 272px; background: linear-gradient(#CBD5D5, #E8E1CE); overflow: hidden; display: grid; grid-template: 100% / 100%; place-items: center; } .foto .abzug img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.foto figcaption { overflow: hidden; padding: 4px 4px 0; font-size: 17px; color: #37342B; text-align: center; max-width: 440px; line-height: 1.55; }
+.foto .umriss { width: 84%; height: 88%; } .foto .umriss path { fill: none; stroke: #5A5547; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.papier.b-bild .blatt { align-items: center; }
+
+/* ---- Zuhause ---- */
+.zuhause, .vorhaben { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
+.wm .papier.streifen { flex: none; } .wm .papier.streifen .blatt { flex: 1; min-width: 0; height: auto; flex-direction: row; gap: 30px; padding: 20px 30px; }
+.wm .jetzt .blatt { min-height: 186px; padding-top: 15px; padding-bottom: 15px; } .jetzt h2 { font-size: 34px; line-height: 1.06; width: 104px; flex: none; }
+.jetzt .dinge { flex: 1; min-width: 0; display: flex; flex-direction: row; gap: 0; } .jetzt .dinge > .ding { gap: 8px; flex-direction: column; } .jetzt .ding { flex: 1; min-width: 0; padding: 0 22px; display: flex; flex-direction: column; gap: 8px; } .jetzt .ding + .ding { border-left: 1px solid #B9AE97; }
+.jetzt .ding .was { display: flex; gap: 10px; align-items: flex-start; } .jetzt .ding strong { font-family: var(--schmal); font-size: 19px; line-height: 1.2; font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; } .jetzt .ding .unten { margin-top: auto; }
+.wm .wann, .karrierefrage .wann { color: #96490F; font-size: 15px; font-weight: 600; }
+.jetzt .foto { margin-left: auto; } .jetzt .foto .abzug { width: 264px; height: 138px; } .jetzt .foto { margin: -4px 0; } .jetzt .foto figcaption { overflow: hidden; max-width: 264px; font-size: 15px; line-height: 1.35; }
+.zuhause .mitte { flex: none; display: flex; gap: 16px; } .zuhause .woche { flex: 2.5; } .zuhause .mitte .block { flex: 1; min-width: 0; } .zuhause .mitte .b-rueckblick .reihen { max-height: 132px; } .b-rueckblick .reihe > .wert { font-weight: 500; color: #96490F; }
+.woche .tage { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding-top: 12px; } .woche .tag { padding: 5px; border-radius: 5px; border: 1px solid transparent; display: flex; flex-direction: column; gap: 6px; min-width: 0; } .woche .heute { border-color: var(--sand); background: rgba(255, 255, 255, 0.05); }
+.woche .welcher { text-align: center; font-weight: 600; color: var(--hell); line-height: 1.2; } .woche .welcher small { display: block; font-weight: 400; font-size: 14px; color: var(--leise); } .woche .heute .welcher { color: var(--weiss); }
+.woche .tat { width: 100%; min-height: 34px; padding: 4px 6px; border-radius: 3px; display: grid; place-items: center; text-align: center; font-size: 14px; line-height: 1.15; background: var(--gewaehlt); overflow-wrap: break-word; hyphens: auto; } .woche .t-arbeit { background: #3D474D; } .woche .t-erholung { background: none; border: 1px solid var(--rand); color: var(--hell); } .woche .t-fahrt { background: var(--achtung); color: #23221E; font-weight: 600; }
+.wm .dreier { flex: 1; min-height: 0; display: flex; gap: 16px; } .wm .dreier .block { flex: 1; min-width: 0; } .wm .dreier .papier.block .blatt { height: 100%; }
+
+/* ---- Planung ---- */
+.traum .blatt { min-height: 226px; } .traum .worum { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; } .traum .worum h2 { width: auto; padding: 0; font-size: 34px; line-height: 1.08; } .traum .worum .unten { margin-top: auto; } .traum .reihen { flex: 1.25; padding-left: 26px; border-left: 1px solid #B9AE97; }
+.traum .foto .abzug { width: 330px; height: 176px; } .traum .foto figcaption { overflow: hidden; max-width: 330px; font-size: 15px; line-height: 1.35; }
+.strahl { flex: none; } .strahl .bahn { position: relative; margin-top: 10px; } .strahl .monat { position: absolute; top: 0; bottom: 0; padding-left: 7px; border-left: 1px solid var(--kastenrand); font-size: 14px; color: var(--leise); white-space: nowrap; }
+.strahl .strich { position: absolute; height: 28px; padding: 0; border: 0; background: none; display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; white-space: nowrap; } .strahl .strich i { display: block; height: 24px; border-radius: 3px; background: var(--blau); } .strahl .strich.offen { color: var(--achtung); } .strahl .strich.offen i { background: rgba(232, 174, 92, 0.25); border: 1px dashed var(--achtung); }
+
+/* ---- Frage ---- */
+#ueber .karrierefrage { width: 760px; } .karrierefrage .wer { font-family: var(--schmal); font-size: 24px; font-weight: 600; max-height: none; display: block; } .karrierefrage .fragetext { font-size: 20px; line-height: 1.4; max-height: 250px; overflow-y: auto; } .karrierefrage .antworten { display: flex; flex-direction: column; gap: 9px; max-height: 330px; }
+
+/* ---- Marsch ---- */
+.marschweg { flex: none; display: flex; align-items: center; gap: 22px; padding: 30px 12px 8px; font-weight: 600; } .marschweg .spur { flex: 1; height: 0; border-top: 3px dashed var(--blau); position: relative; } .marschweg .punkt { position: absolute; top: -12px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--achtung); border: 3px solid var(--schiefer); } .marschweg .punkt span { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); white-space: nowrap; font-size: 15px; color: var(--achtung); }
+
+/* Im schmalen Kasten braucht die Auswahl nur so viel Platz wie ihr Wort */
+.wm .dreier .waehlen .zeile .name { width: auto; flex: 1; } .wm .dreier .waehlen .zeile .wert { flex: none; width: 126px; font-size: 16px; } .wm .dreier .b-fuehrung { flex: 1.25; } .wm .dreier .waehlen .pfeil { width: 40px; }
+.karrierefrage .moeglich .hand { flex: none; font-size: 18px; color: #47653A; }
+.wm .dreier .reihe { min-height: 29px; } .wm .dreier .reihen { gap: 1px; } .wm .dreier .block { gap: 8px; } .wm .dreier .kasten.block { padding: 14px 22px; }
+
+/* Eine Überschrift, die auf eine andere Seite führt */
+.wm .kopfweg { display: flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--sand); font-family: var(--schmal); font-size: 20px; font-weight: 600; letter-spacing: 0.03em; } .wm .kopfweg:hover { color: var(--weiss); }
+.zuhause .woche { display: flex; flex-direction: column; } .zuhause .woche > .unten { margin-top: auto; padding-top: 12px; flex-wrap: wrap; }
+.leutefuss { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
+.wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }
+.zuhause { gap: 12px; padding-bottom: 18px; } .wm .zuhause .woche > .unten { padding-top: 8px; } .wm .zuhause .woche > .unten .klein { height: 34px; }
+.vorhaben .dreier .b-ideen { flex: 1.6; } .vorhaben .dreier .b-geplant { flex: 1.3; }
+/* Die untere Reihe zeigt alle ihre Zeilen ganz (Nacharbeit zu WM-SEITEN Teil D) */
+.zuhause .jetzt .blatt { padding-top: 12px; padding-bottom: 12px; } .zuhause .jetzt .ding strong { font-size: 18px; line-height: 1.17; }
+.wm .zuhause .dreier .reihe { min-height: 27px; } .wm .zuhause .dreier .kasten.block { padding-top: 11px; padding-bottom: 11px; gap: 6px; }

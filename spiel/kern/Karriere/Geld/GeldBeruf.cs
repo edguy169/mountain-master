@@ -24,7 +24,7 @@ public sealed partial class Geldthema
             if (R.Studienjahre(neu) > 0 || Geldregeln.BrauchtLehre(neu)) g.Gelernt.Add(neu);
             if (!Ausgelernt(v.Wer, neu)) SetzeBeruf(v.Wer, g, neu);
         });
-        Auf<Umgezogen>(m => { if (_geld.Finde(m.Wer) is { } g) Zieht(m.Wer, g, m.Von, m.Nach); });
+        Auf<Umgezogen>(m => { if (_geld.Finde(m.Wer) is { } g) Zieht(m.Wer, g, m.Von, m.Nach, m.NichtsDabei); });
     }
 
     // ---- Am Anfang ------------------------------------------------------------------------------------------------------------------
@@ -112,7 +112,7 @@ public sealed partial class Geldthema
         }
         (g.Beruf, g.BerufSeit) = (beruf, K.Heute);
         (g.Stand, g.Seit, g.SchuldenSeit) = (geld, K.Heute, null);
-        if (IstSpieler(wer)) _buchungen.Clear();
+        if (IstSpieler(wer)) { _buchungen.Clear(); _spieltSeit = K.Heute; }
         Rechne(wer, g);
     }
 
@@ -209,17 +209,18 @@ public sealed partial class Geldthema
         if (!lernt && g.Lernt.Length > 0) { g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null; }
         if (alt == neu) { Rechne(wer, g); return; }
         // Was er schon freihatte, muss er bei der neuen Stelle neu anmelden
-        var frei = g.Frei.Where(x => x.Bis >= K.Heute).ToList();
-        foreach (var x in frei) g.Frei.Remove(x);
-        foreach (var x in frei) NurZurueck(wer, g, x);
+        var frei = NimmFreiesWeg(wer, g);
         (g.Beruf, g.BerufSeit) = (neu, K.Heute);
         if (neu == Berufe.Bergfuehrer) g.WillFuehren = false;
         g.Fehlt.Clear();
-        foreach (var x in frei) { var neu2 = MeldeAn(wer, g, x.Von, x.Plan, x.Fahrt, x.Bezahlt); (neu2.Entschuldigt, neu2.KrankAb, neu2.KrankBis) = (x.Entschuldigt, x.KrankAb, x.KrankBis); }
+        MeldeWiederAn(wer, g, frei);
         NachBerufswechsel(wer, g);
         Rechne(wer, g);
         Melde(new BerufGewechselt(wer, alt, neu));
     }
+    /// <summary>Alles, was er noch frei hätte, kommt aus der Liste und wird zurückgerechnet.</summary>
+    private List<Freizeit> NimmFreiesWeg(int wer, Geldstand g) { var frei = g.Frei.Where(x => x.Bis >= K.Heute).ToList(); foreach (var x in frei) g.Frei.Remove(x); foreach (var x in frei) NurZurueck(wer, g, x); return frei; }
+    private void MeldeWiederAn(int wer, Geldstand g, List<Freizeit> frei) { foreach (var x in frei) { var neu = MeldeAn(wer, g, x.Von, x.Plan, x.Fahrt, x.Bezahlt); (neu.Entschuldigt, neu.KrankAb, neu.KrankBis) = (x.Entschuldigt, x.KrankAb, x.KrankBis); } }
     partial void NachBerufswechsel(int wer, Geldstand g);
 
     /// <summary>Er ist seine Stelle los und findet nach einem Monat wieder so eine (P79).</summary>
@@ -247,18 +248,20 @@ public sealed partial class Geldthema
     }
 
     /// <summary>Was ein Umzug mit der Stelle macht (P205). Kosten und Wohnung stehen beim Haushalt.</summary>
-    private void Zieht(int wer, Geldstand g, string von, string nach)
+    private void Zieht(int wer, Geldstand g, string von, string nach, bool nichtsDabei = false)
     {
         var k = Wer(wer);
         string alt = R.Land(k.Land, von, K.Heute.Year), neu = R.Land(k.Land, nach, K.Heute.Year);
         double km = R.Lage(von) is { } a && R.Lage(nach) is { } b ? Geldregeln.Km(a, b) : 0;
         var u = K.Regeln.Daten["umziehen"];
-        ZiehtKosten(wer, g, alt, neu, km, K.Zeit.Fahrpreis(von, nach, K.Heute));
+        // Wer einfach nicht heimfährt, hat keinen Möbelwagen. Was er zuhause hatte, ist weg (P187)
+        if (nichtsDabei) { g.Kredite.RemoveAll(c => c.Wohnung); if (g.Eigen > 0 || g.Wohnung > Wohnung.Klein) SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
+        else ZiehtKosten(wer, g, alt, neu, km, K.Zeit.Fahrpreis(von, nach, K.Heute));
         MerkeStufe(wer, g);
         if (!Berufe.OhneDienst(g.Beruf) && km > u.GetProperty("stelle_bleibt_bis_km").GetDouble())
         {
-            g.BerufSeit = K.Heute;      // beim Urlaub zählt das wie eine neue Stelle
-            g.UrlaubWeg.Clear();
+            // Beim Urlaub zählt das wie eine neue Stelle. Die Tage, die er dieses Jahr schon hatte, bleiben weg (REDWM 30)
+            var frei = NimmFreiesWeg(wer, g); g.BerufSeit = K.Heute; MeldeWiederAn(wer, g, frei);
             bool ausland = alt != neu && !(alt is "DDR" or "Deutschland" && neu is "DDR" or "Deutschland");
             if (ausland)
             {

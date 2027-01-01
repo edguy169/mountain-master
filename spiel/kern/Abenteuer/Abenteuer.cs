@@ -169,7 +169,16 @@ public sealed partial class Abenteuer
     }
 
     private DateTime Morgen => Heute.ToDateTime(new TimeOnly(7, 0)); private DateTime Abends => Heute.ToDateTime(new TimeOnly(18, 0));
-    private void Melde(Abenteuergruppe g, string was, IReadOnlyList<int>? leute = null, IReadOnlyList<object>? werte = null, double uhr = 8) => Ereignisse.Add(Abenteuerereignis.Neu(was, Heute, uhr, g.Km, g.Nr, leute, werte));
+    private Abenteuerereignis Melde(Abenteuergruppe g, string was, IReadOnlyList<int>? leute = null, IReadOnlyList<object>? werte = null, double uhr = 8) { var e = Mitlage(Abenteuerereignis.Neu(was, Heute, uhr, g.Km, g.Nr, leute, werte), g); Ereignisse.Add(e); return e; }
+    /// <summary>Was zu jedem Ereignis gehört, mit denselben Namen wie am Berg (TEXTWERTE Punkt 7).</summary>
+    private Abenteuerereignis Mitlage(Abenteuerereignis e, Abenteuergruppe g)
+    {
+        int n = g.Lebende.Count(); e.Mit(("leute", n), ("tag", Heute.DayNumber - Beginn.DayNumber + 1), ("hoehe", Karte.Hoehe(g.Km)), ("essen_tage", n == 0 ? null : (int)Math.Floor(EssenTage(g))), ("funk", g.Funk), ("zelt", g.Zelte.Any(z => z != Geraetezustand.Kaputt)));
+        if (e.Beteiligte.Count > 0 && g.Leute.FirstOrDefault(l => l.Nummer == e.Beteiligte[0]) is { } wer) Szenen.Lagewerte.Mensch(wer, e.Mit); return e;
+    }
+    /// <summary>Kann dieser kleine Verlust aus einem Text hier wirklich eintreten (TEXTWERTE Punkt 6)? Ausrüstung zum Klettern gibt es auf Abenteuern nicht.</summary>
+    public bool KannVerlieren(int gruppe, int wer, string was) => Gruppen[gruppe] is var g && g.Leute.FirstOrDefault(l => l.Nummer == wer) is { Lebt: true } m && (was == "essen" ? g.Rationen > Bergtour.Mahlzeit * 2 : was == Teil.Handschuh ? !m.Koerper.HandschuhWeg : was == Teil.Brille && !m.Koerper.BrilleWeg);
+    internal void Verliert(int gruppe, int wer, string was) { if (!KannVerlieren(gruppe, wer, was)) return; if (was == "essen") Gruppen[gruppe].Rationen -= Bergtour.Mahlzeit; else Kleinkram.Nimm(Gruppen[gruppe].Von(wer).Geher, was); }
 
     /// <summary>Was sie einpacken würden, gerechnet vor der Tour (S8.2). Die Körper sind ausgeruht, gewürfelt wird nichts, und niemand geht los.</summary>
     public Abenteuergruppe Packvorschlag(IReadOnlyList<Mitglied> leute, int leiter, IEnumerable<int> nachschub, int? kamele, double? rationen, bool funk)

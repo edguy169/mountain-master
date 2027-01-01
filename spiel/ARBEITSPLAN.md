@@ -1,0 +1,82 @@
+# Arbeitsplan (01.01.2027, 10:45 Uhr, Betreuer)
+
+Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der alte abgegeben ist. Keine Nachmeldungen in laufende Chats.
+
+## Prototyp
+
+| Schritt | Wer | Wartet auf |
+|---|---|---|
+| 1 Prüfen, alle gleichzeitig, Zweig `redproto`. Nur was seit dem 31.12. neu oder geändert ist, ob die 125 Funde behoben sind, und was nie geprüft wurde (Oberfläche). Die Prüfer 2 bis 5 laufen nicht noch einmal | 5A (1, spielt), 5H neu (7), 5G (8), 5I neu (9) | nichts |
+| 1b Messen, was beim Eichen nicht passt, samt Everest im Eis. Nur messen, nichts ändern | S4e | nichts |
+| 2 Gegenprüfen, eine Liste | 5D | 1 |
+| 3 Beheben | S4e, S6, G1 | 2 |
+| 4 Eichen | S4e | 3 |
+| 5 Paket für den Auftraggeber | S6 | 4 |
+
+## World Mode
+
+| Schritt | Wer | Wartet auf |
+|---|---|---|
+| 1 Rest von Prüfer 7 | 5F | nichts |
+| 2 Gegenprüfen, eine Liste | 5D | 1 nur für die letzte Liste |
+| 3 Beheben, dazu Merkliste 54 und 58 | S4c | 2 |
+| 4 Seiten bauen | S6 (13 Entwürfe, dann Welt), WM-ZEIT (Zuhause, Planung, Reise), WM-LEUTE (Kletterer) | nichts |
+| 5 Seiten prüfen und beheben | 5A, 5E, 5I, danach die Erbauer | 4 |
+| 6 Eichen | S4e | 3, 5 und das Eichen am Berg |
+| 7 Texte, Installer | Textchat, S6 | 6 |
+
+## Läuft gerade (01.01.2027, 10:56 Uhr)
+
+| Chat | Woran |
+|---|---|
+| 5A, 5H, 5I | Prototyp, Prüfer 1, 7 und 9, Zweig redproto |
+| 5F | World Mode, Rest von Liste 3, Zweig redwm |
+| 5D | World Mode, Gegenprüfer, Zweig redwm (seit etwa 10:37 Uhr) |
+
+TEXTE: Proberunden fertig, wartet auf TEXTWERTE. Prompt ausgegeben (11:33 Uhr): S4c, `AUFTRAG_TEXTWERTE.md`, danach Funde des World Mode beheben.
+
+S6: Entwürfe angenommen, Prompt zum Bauen ausgegeben (11:37 Uhr, Teil D samt Seiten aus Teil A).
+
+Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
+
+**Grenzwerte gekürzt (Auftraggeber, 01.01.2027, 11:41 Uhr).** 5F: nur noch Geld und Verbote, dann abgeben. 5H: nur Leben, Essen und Sauerstoff, Zeiten, Verbote. Der Rest wird nicht einzeln geprüft, das brachte 1 Fund auf 259 Stellen.
+
+**5G abgegeben und angenommen (01.01.2027, 12:28 Uhr):** Prüfer 8 am Prototyp, 20 Funde, keiner schwer. Seine Entscheidungen: Unterzeile nur, wenn sich die Antworten unterscheiden. Anmarschtexte nicht streichen, WM-ZEIT braucht sie für den Anmarsch (Anfrage 76). Konzept erst nach dem Eichen nachziehen. 5G ist frei.
+
+**WM-LEUTE abgegeben und angenommen (13:30 Uhr),** Seiten der Kletterer. Nacharbeit mit acht kleinen Punkten steht in `AUFTRAG_WM_SEITEN.md`, Prompt ausgegeben (13:58 Uhr), zehn Punkte.
+
+**14:50 Uhr, geprüft und angenommen:** 5A (Prüfer 1 am Prototyp, 61 Funde, 3 schwer), 5F (Prüfer 7 im World Mode, 19 Funde), S4e (EICHEN-M, beide Teile, nur gemessen). Am Prototyp fehlen noch 5H und 5I, dann 5D. Im World Mode fehlt nur noch 5D, von ihm kam seit dem Start nichts auf GitHub.
+
+**15:20 Uhr:** 5D abgegeben und angenommen, `BERICHT_REDWM.md` auf `redwm`, 82 Punkte (8 schwer, 43 mittel, 31 klein). Damit ist die Prüfung des World Mode Kerns fertig, die Liste ist der Auftrag zum Beheben. Fragen 1 bis 4 wie vorgeschlagen. Frage 5 (161 Annahmen) geht der Betreuer durch und legt nur vor, was man im Spiel merkt.
+
+**16:20 Uhr:** S6 mit Teil D fertig, angenommen (Prüfungen grün). WM-LEUTE hat bis 15:58 hochgeladen, der Bericht zur Nacharbeit fehlt noch. WM-ZEIT, Teil B: alle Seiten gebaut, Bericht noch Zwischenstand. 5F arbeitet am Prototyp (`BERICHT_REDPROTO_7F.md`), doppelt zu 5H, soll mit den zwei Funden zur Kindheit abgeben.
+
+**16:25 Uhr, Prompts ausgegeben:** S4e (EICHEN-N, Regeln), G1 (KARTEN-S 8), 5D (Gegenprüfer am Prototyp, beginnt mit 1, 8 und 7F). 5F hat abgegeben und ist frei.
+
+**16:45 Uhr:** WM-LEUTE Nacharbeit angenommen, der Chat ist frei und kann mit den 82 Punkten aus `BERICHT_REDWM.md` anfangen, sobald der Auftraggeber es sagt. WM-ZEIT fehlt noch (Bericht Teil B ist ein Zwischenstand).
+
+**16:58 Uhr:** Prompt für WM-LEUTE ausgegeben, `AUFTRAG_WM_BEHEBEN.md` Teil A. Teil B bekommt WM-ZEIT, sobald die Seiten abgegeben sind.
+
+**18:50 Uhr:** 5I (Prüfer 9, 61 Funde) und 5D (Gegenprüfer Prototyp, 106 offene Punkte: 4 schwer, 59 mittel, 43 klein) angenommen. 5H fehlt noch, letzter Upload 17:13. Auftrag zum Beheben steht, `AUFTRAG_FIX14.md`, Prompts noch nicht ausgegeben. WM-ZEIT, Seiten Teil B, seit 16:55 fertig und angenommen, Fragen wie vorgeschlagen. Von S4c (TEXTWERTE) ist seit dem Start um 11:33 nichts auf GitHub.
+
+**20:00 Uhr:** G1, KARTEN-S 8 angenommen (Lawinen auf 267 Karten). Eisschlag ist danach zu stark, Folgeauftrag KARTEN-S 9. S4c lädt wieder hoch (19:25). Eichen wartet auf KARTEN-S 9.
+
+**20:55 Uhr:** Angenommen: S6 (FIX-14 A), WM-LEUTE (WM-BEHEBEN A), 5H (Prüfer 7, 6 Funde, Listen nicht vollständig, Rest wird nicht einzeln geprüft). WM-BEHEBEN B geht an WM-LEUTE statt WM-ZEIT, damit niemand wartet. WM-ZEIT: FIX-14 B gebaut, Endprüfung läuft, danach Teil E. S4c: Werte und Teil D hochgeladen, Bericht fehlt noch. S4e: letzter Upload 18:54.
+
+Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker ist nur, was nicht schwerer ist als die schwerste eigene Tour. So rechnet auch `Planungsregeln.cs`. Nichts zu ändern. Alle anderen Fragen aus beiden Berichten wie vorgeschlagen.
+
+**22:00 Uhr:** S4e (EICHEN-N) angenommen. Nächster Auftrag EICHEN-O (Fehlerliste Expedition, Messung mit echter Mischung der Auftraggeber). Mit den neuen Karten sterben an Annapurna und Manaslu noch zu viele (9 bis 13 von 100, echt 4 und 2,9), das ist Sache des Eichens nach KARTEN-S 9. Flicken 1 (Eis trifft nur 0,4 mal so oft) gehört mit der Abnahme von KARTEN-S 9 zusammen geprüft.
+
+**22:20 Uhr:** Auftraggeber: gemischte Teams mit und ohne Flaschen (EICHEN-P, nach EICHEN-O). Eigenes Team auf fremder Genehmigung ist nur halb gebaut, Rest steht als Teil C in `AUFTRAG_WM_BEHEBEN.md`, Chat noch offen.
+
+**22:50 Uhr:** Reiseart wählen fehlt im World Mode, steht als Teil D in `AUFTRAG_WM_BEHEBEN.md`, geht zusammen mit Teil C an denselben Chat.
+
+**22:55 Uhr:** Lücke im Plan: Der Vergleich des World Mode mit dem Konzept wurde nach dem Bau der Seiten nie wiederholt. Auftrag `AUFTRAG_REDWM_KONZEPT.md` für zwei freie Prüfer, Prompts noch nicht ausgegeben.
+
+**23:00 Uhr:** G1 (KARTEN-S 9) und S4c (TEXTWERTE, FIX-14 D) angenommen. Messung des Betreuers mit den fertigen Karten, je 150 Expeditionen als Auftraggeber, Flaschen gemischt, Leute oben und tote Mitglieder von 100: Everest 22 und 0,8 (echt 22 und 2,2), Annapurna 20 und 4,8 (echt 24 und 4), Manaslu 8 und 9,4 (echt 24 und 2,9, fast alles Lawinen). Der Abzug auf 40 % beim Eis (Flicken 1) fällt beim Eichen weg. Anzeigefehler aus dem Bericht von G1 (Gesicht fehlt auf der Seite für den nächsten Tag, Pumori 1964) und die rote Prüfung `Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` gehen an S6.
+
+**RED World Mode, zweiter Teil:** Konzeptvergleich K1 (5A) und K2 (5E), Prompts ausgegeben. Prüfer 1 (5B), 5 (5C) und 9 (5I) nach `AUFTRAG_REDWM_SEITEN.md`, Prompts ausgegeben (23:02 Uhr). Gegenprüfer danach 5D.
+
+**23:03 Uhr:** S6 macht `AUFTRAG_WM_BEHEBEN.md` Teil D (Reiseart) und zwei kleine Fehler im Prototyp, Prompt ausgegeben. Teil C wartet auf WM-ZEIT und S4e.
+
+**23:08 Uhr, Prompts ausgegeben (Prototyp):** TEXTE (`AUFTRAG_TEXTE_1.md`), G1 (KARTEN-S 10, Manaslu), 5F und 5H (`AUFTRAG_REDPROTO_KONZEPT.md`).

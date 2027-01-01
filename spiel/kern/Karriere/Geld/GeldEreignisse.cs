@@ -17,10 +17,11 @@ public sealed partial class Geldthema
         foreach (string art in new[] { "studium_was", "lehre_was", "arbeit_was" }) Wahl(art, (f, w) => WechsleBeruf(K.Spieler, w["beruf_".Length..].ToUpperInvariant()));
         Wahl("ausgelernt", (f, w) => { var g = _geld[K.Spieler]; if (w == "im_beruf") SetzeBeruf(K.Spieler, g, f.Angabe.Split('|')[1]); else FragtWas("arbeit_was", JobsHier(true).Where(b => b != f.Angabe.Split('|')[1]).ToArray()); });
         Wahl("geld_fehlt", (f, w) => { if (w == "bank_fragen") FragtBank((int)f.Zahl, 5); else if (w == "fahrt_absagen" && K.Fahrten.Finde(int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture)) is { Stand: Fahrtstand.Geplant } x && x.Leute.Contains(K.Spieler)) K.Fahrten.Heraus(x, K.Spieler, Ausfallgrund.Abgesagt); });
-        Wahl("bank", (f, w) => { if (w == "unterschreiben" && !NimmKredit(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))) Sage("bank_nein_lohn", ("betrag", (int)f.Zahl), ("hoechstens", 0)); });
+        Wahl("bank", (f, w) => { if (w == "unterschreiben" && !NimmKredit(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))) SagtBankNein((int)f.Zahl, Kreditrahmen(K.Spieler).FirstOrDefault(x => x.Jahre == int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))?.Hoechstens ?? 0); });
+        Wahl("versicherung", NachVersicherungsfrage);
         Wahl("verlaengern", (f, w) => { if (!_vertraege.TryGetValue((int)f.Zahl, out var v)) return; if (w == "verlaengern") Unterschrieben(v); else if (w == "wechseln") WechsleFirma(v); else Beende(v, "selbst"); });
         Wahl("auftritt", (f, w) => { if (w == "hingehen") LegeAuftritte((int)f.Zahl); });
-        Wahl("buch_knapp", (f, w) => { if (w == "aufschub") { if (BitteUmAufschub((int)f.Zahl) && _medien.TryGetValue((int)f.Zahl, out var m)) { MerkeKnapp(m); Sage("aufschub_ja", ("bis", Tagwort(m.Frist))); } } else if (w == "mehr_schreiben") SchreibtMehr(); });
+        Wahl("buch_knapp", (f, w) => { if (w == "aufschub") { if (BitteUmAufschub((int)f.Zahl) && _medien.TryGetValue((int)f.Zahl, out var m)) { MerkeKnapp(m); Sage("aufschub_ja_" + m.Was.ToString().ToLowerInvariant(), ("bis", Tagwort(m.Frist))); } } else if (w == "mehr_schreiben") SchreibtMehr(); else if (w == "erzaehlen" && K.Ruhm.Vermarktungsarbeiten(K.Spieler).FirstOrDefault(x => x.VertragNr == f.Zahl) is { } a) LegeTage((int)Math.Ceiling(a.Resttage), "interviews", "erzaehlen_passt_nicht"); });
         Faellig("geld/buch_knapp", v => { if (_medien.TryGetValue((int)v.Zahl, out var m) && IstSpieler(m.Wer) && K.SpielerLebt) BuchWirdKnapp(m); });
         Faellig("geld/auftritt", v => { if (K.SpielerLebt) StehtAuftrittAn(v.Zahl == 2); });
         Auf<GeldFehlt>(m => { if (IstSpieler(m.Wer) && m.Fahrt.Stand == Fahrtstand.Geplant && m.Fahrt.AbreiseNach(K.Heute) > 1) GeldFehltIhm(m); });
@@ -40,7 +41,7 @@ public sealed partial class Geldthema
     private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
     private void Wahl(string art, Action<Karrierefrage, string> tun) => K.Fragen.BeiAntwort("geld/" + art, (f, w) => tun(f, f.Angabe.Split('|')[0].Split(',')[w]));
     private void Frage(string art, string[] antworten, string vorschlag, string ohne, int tage, long zahl, string extra, params (string, object)[] werte) =>
-        K.Fragen.Stelle("geld/" + art, TextRef.Von("karriere_geld.frage_" + art, werte), antworten.Select(a => a.StartsWith("beruf_", StringComparison.Ordinal) ? Geldtexte.Beruf(a[6..]) : TextRef.Von("karriere_geld.antwort_" + a, werte)).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), 0, zahl, string.Join(',', antworten) + "|" + extra);
+        K.Fragen.Stelle("geld/" + art, TextRef.Von("karriere_geld.frage_" + art + (art == "versicherung" || art == "buch_knapp" && extra.Length > 0 ? "_" + extra.ToLowerInvariant() : ""), werte), antworten.Select(a => a.StartsWith("beruf_", StringComparison.Ordinal) ? Geldtexte.Beruf(a[6..]) : TextRef.Von("karriere_geld.antwort_" + a, werte)).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), 0, zahl, string.Join(',', antworten) + "|" + extra);
     private bool Offen(string art) => K.Fragen.Offen.Any(f => f.Art == "geld/" + art);
 
     // ---- Beruf (P228, P270, P271, P300, P320) ---------------------------------------------------------------------------------------------------------------------------
@@ -88,12 +89,13 @@ public sealed partial class Geldthema
         Frage("geld_fehlt", new[] { "bank_fragen", "noch_warten", "fahrt_absagen" }, TrautSichKredit(m.Wer, traum) >= m.Betrag ? "bank_fragen" : "noch_warten", "noch_warten", Math.Min(14, m.Fahrt.AbreiseNach(K.Heute) - 2), m.Betrag, m.Fahrt.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), ("betrag", m.Betrag), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("bis", Tagwort(m.Fahrt.Abreise.AddDays(-1))));
     }
 
+    private void SagtBankNein(int betrag, int rahmen) { if (rahmen > 0) Sage("bank_nein_lohn", ("betrag", betrag), ("hoechstens", rahmen)); else Sage("bank_nein_garnichts"); }
     /// <summary>Der Spieler fragt die Bank. Sagt sie Ja, liegt der Vertrag zum Unterschreiben da, sonst steht im Tagebuch, warum nicht.</summary>
     public bool FragtBank(int betrag, int jahre)
     {
         int ich = K.Spieler; if (!K.SpielerLebt || betrag <= 0) return false; var g = _geld[ich];
         if (K.Bestand.Alter(ich) < 18) { Sage("bank_nein_jung"); return false; } if (g.RatenSeit is not null) { Sage("bank_nein_raten", ("offen", g.RatenOffen)); return false; }
-        if (Kreditrahmen(ich).FirstOrDefault(x => x.Jahre == jahre) is not { } a || a.Hoechstens < betrag) { Sage("bank_nein_lohn", ("betrag", betrag), ("hoechstens", Kreditrahmen(ich).FirstOrDefault(x => x.Jahre == jahre)?.Hoechstens ?? 0)); return false; }
+        int rahmen = Kreditrahmen(ich).FirstOrDefault(x => x.Jahre == jahre)?.Hoechstens ?? 0; if (rahmen < betrag) { SagtBankNein(betrag, rahmen); return false; }
         Frage("bank", new[] { "unterschreiben", "nicht_unterschreiben" }, "unterschreiben", "nicht_unterschreiben", 14, betrag, jahre.ToString(System.Globalization.CultureInfo.InvariantCulture), ("betrag", betrag), ("rate", R.Rate(betrag, jahre)), ("jahre", jahre)); return true;
     }
 
@@ -123,19 +125,27 @@ public sealed partial class Geldthema
         double fehlt = l.Sum(v => Firmentage(R.Gib(v.Geber)) - v.Tage); int tage = (int)Math.Ceiling(letzter ? fehlt : fehlt / 2);
         Frage("auftritt", new[] { "hingehen", "sausen_lassen" }, "hingehen", "sausen_lassen", 14, tage, "", ("name", R.Gib(l[0].Geber).Name), ("tage", tage), ("fehlt", (int)Math.Ceiling(fehlt)), ("letzter", letzter ? 1 : 0));
     }
-    private void LegeAuftritte(int tage)
+    private void LegeAuftritte(int tage) => LegeTage(tage, "firma", "auftritt_passt_nicht");
+    private void LegeTage(int tage, string was, string passtNicht)
     {
-        int ich = K.Spieler, n = tage; for (int i = 1; n > 0 && i <= 120; i++) { var t = K.Heute.AddDays(i); if (K.Kalender.Einzeln(t) || Arbeitet(ich, t) || !K.Fahrten.Frei(ich, t, t.AddDays(1))) continue; K.Kalender.SetzeTag(t, new Tagesplan(new Karriere.Tat("firma"))); n--; }
-        if (n > 0) Sage("auftritt_passt_nicht", ("tage", n));
+        int ich = K.Spieler, n = tage; for (int i = 1; n > 0 && i <= 120; i++) { var t = K.Heute.AddDays(i); if (K.Kalender.Einzeln(t) || Arbeitet(ich, t) || !K.Fahrten.Frei(ich, t, t.AddDays(1))) continue; K.Kalender.SetzeTag(t, new Tagesplan(new Karriere.Tat(was))); n--; }
+        if (n > 0) Sage(passtNicht, ("tage", n));
     }
 
     // ---- Das Buch (P142, P254) ------------------------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>ANNAHME: Der Verlag meldet sich ein halbes Jahr vor der Frist. So lange wie bei den Lesungen, und so lange schreibt man neben der Arbeit ungefähr an einem Buch.</summary>
-    private void MerkeKnapp(Medienvertrag m) { if (IstSpieler(m.Wer) && m.Was == Medium.Buch) Merke(m.Frist.AddMonths(-6) is var t && t > K.Heute ? t : K.Heute.AddDays(1), "geld/buch_knapp", m.Wer, m.Nr); }
+    private void MerkeKnapp(Medienvertrag m) { if (IstSpieler(m.Wer)) Merke(m.Frist.AddMonths(-6) is var t && t > K.Heute ? t : K.Heute.AddDays(1), "geld/buch_knapp", m.Wer, m.Nr); }
     private void BuchWirdKnapp(Medienvertrag m)
     {
-        if (m.Frist > K.Heute.AddMonths(7)) return; var a = K.Ruhm.Vermarktungsarbeiten(K.Spieler).FirstOrDefault(x => x.VertragNr == m.Nr); string[] antworten = m.Aufschub ? new[] { "mehr_schreiben", "nicht_schreiben" } : new[] { "mehr_schreiben", "aufschub", "nicht_schreiben" };
+        if (m.Frist > K.Heute.AddMonths(7)) return; var a = K.Ruhm.Vermarktungsarbeiten(K.Spieler).FirstOrDefault(x => x.VertragNr == m.Nr);
+        if (m.Was != Medium.Buch)
+        {
+            if (m.Was == Medium.Film && a is not null) return;      // der Film wird ohne ihn fertig
+            var l = new List<string>(); if (m.Was == Medium.Exklusivrechte && a is not null && K.Kalender.Angebot.Contains("interviews")) l.Add("erzaehlen"); if (!m.Aufschub) l.Add("aufschub"); if (l.Count == 0) return; l.Add("nicht_schreiben");
+            Frage("buch_knapp", l.ToArray(), l[0], "nicht_schreiben", 30, m.Nr, m.Was.ToString(), ("bis", Tagwort(m.Frist)), ("vorschuss", m.Vorschuss), ("tage", (int)Math.Ceiling(a?.Resttage ?? 0))); return;
+        }
+        string[] antworten = m.Aufschub ? new[] { "mehr_schreiben", "nicht_schreiben" } : new[] { "mehr_schreiben", "aufschub", "nicht_schreiben" };
         Frage("buch_knapp", antworten, a is { Fertig: > .5 } || m.Aufschub ? "mehr_schreiben" : "aufschub", "nicht_schreiben", 30, m.Nr, "", ("bis", Tagwort(m.Frist)), ("fertig", (int)Math.Round(100 * (a?.Fertig ?? 0))), ("vorschuss", m.Vorschuss));
     }
     /// <summary>Fünf Abende und ein Tag am Wochenende, wie in der Tabelle bei P254.</summary>

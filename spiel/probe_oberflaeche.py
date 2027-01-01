@@ -4,6 +4,7 @@ Vorbereiten: dotnet build spiel/kern.tests -c Release, dazu pip install playwrig
 Aufruf: python3 spiel/probe_oberflaeche.py [--nur TEIL,TEIL] [--fotos ORDNER]     (--nur filtert nach Namen der Abschnitte)"""
 import traceback,sys,os,json,asyncio,shutil,tempfile,time,subprocess,functools
 from playwright.async_api import async_playwright
+os.environ.setdefault('MM_DEUTSCH','1')      # geprüft wird in beiden Sprachen, auch solange das Spiel Deutsch nicht anbietet
 SPIEL=os.path.dirname(os.path.abspath(__file__));REPO=os.path.dirname(SPIEL)
 arg=lambda n,s=None:sys.argv[sys.argv.index(n)+1] if n in sys.argv else s
 NUR=arg('--nur');NUR=NUR.split(',') if NUR else None
@@ -27,7 +28,7 @@ class Kern:
             for g in s.seiten:
                 try:await g.evaluate('n=>window.__vomKern(n)',json.loads(z))
                 except Exception as e:
-                    if 'closed' not in str(e):print('!!',e)
+                    if 'closed' not in str(e):print('!!',e,z[:600])
     def an(s,n):
         s.p.stdin.write((n+'\n').encode())
     async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
@@ -39,10 +40,10 @@ PRUEF='''()=>{
  // 1. Text, der breiter oder höher ist als sein Kasten, oder über die Seite hinausragt
  const rollt=e=>{for(let p=e;p&&p!==wurzel;p=p.parentElement){const o=getComputedStyle(p);if(/auto|scroll/.test(o.overflowX+o.overflowY))return true}return false};
  for(const e of wurzel.querySelectorAll('*')){if(!sicht(e)||e.closest('svg'))continue;const c=getComputedStyle(e),r=e.getBoundingClientRect(),rl=rollt(e);
-  if(!/auto|scroll/.test(c.overflowX+c.overflowY)&&c.display!=='inline'&&e.tagName!=='INPUT'&&(e.scrollWidth>e.clientWidth+1&&e.clientWidth>0||e.scrollHeight>e.clientHeight+2&&e.clientHeight>0)&&!e.hasAttribute('data-frei'))aus.push('läuft über '+name(e)+' '+[e.scrollWidth,e.clientWidth,e.scrollHeight,e.clientHeight]);
+  if(!/auto|scroll/.test(c.overflowX+c.overflowY)&&c.display!=='inline'&&e.tagName!=='INPUT'&&(e.scrollWidth>e.clientWidth+1&&e.clientWidth>0||!rl&&e.scrollHeight>e.clientHeight+2&&e.clientHeight>0)&&!e.hasAttribute('data-frei'))aus.push('läuft über '+name(e)+' '+[e.scrollWidth,e.clientWidth,e.scrollHeight,e.clientHeight]);
   if(!rl&&(r.left<s.left-1||r.right>s.right+1||r.top<s.top-1||r.bottom>s.bottom+1)&&!e.closest('[data-frei]'))aus.push('ragt hinaus '+name(e))}
  // 2. Texte und Knöpfe, die übereinander liegen
- const T=[];const w=document.createTreeWalker(wurzel,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||!sicht(n.parentElement)||n.parentElement.closest('[data-frei]'))continue;const q=document.createRange();q.selectNodeContents(n);let k=null;for(let p=n.parentElement;p&&p!==wurzel;p=p.parentElement)if(/auto|scroll/.test(getComputedStyle(p).overflowY)){k=p.getBoundingClientRect();break}for(const r of q.getClientRects())if(!k||r.top>=k.top-2&&r.bottom<=k.bottom+2)T.push([r,n.parentElement])}
+ const T=[];const w=document.createTreeWalker(wurzel,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||!sicht(n.parentElement)||n.parentElement.closest('[data-frei]'))continue;const q=document.createRange();q.selectNodeContents(n);let k=null;for(let p=n.parentElement;p&&p!==wurzel;p=p.parentElement)if(/auto|scroll/.test(getComputedStyle(p).overflowY)){const b=p.getBoundingClientRect();k=k?{top:Math.max(k.top,b.top),bottom:Math.min(k.bottom,b.bottom)}:b}for(const r of q.getClientRects())if(!k||r.top>=k.top-2&&r.bottom<=k.bottom+2)T.push([r,n.parentElement])}
  for(let i=0;i<T.length;i++)for(let j=i+1;j<T.length;j++){const[a,x]=T[i],[b,y]=T[j];if(x===y)continue;const u=Math.min(a.right,b.right)-Math.max(a.left,b.left),v=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);if(u>2*f&&v>5*f)aus.push('übereinander '+name(x)+' und '+name(y))}
  // 3. Leere Beschriftungen und Lücken, die niemand gefüllt hat
  for(const e of wurzel.querySelectorAll('button,h1,h2')){if(sicht(e)&&!e.textContent.trim()&&!e.getAttribute('aria-label'))aus.push('ohne Text '+e.outerHTML.slice(0,80))}
@@ -60,14 +61,19 @@ class Seite:
     async def klick(s,text=None,nach=None,merk=None,css=None):
         """Klickt auf einen Knopf (Text oder data-merk). nach ist die Seite, die danach stehen soll."""
         e=s.g.locator(css) if css else s.g.locator(f'[data-merk="{merk}"]') if merk else s.g.locator('button',has_text=text)
-        e=e.last
+        e=e.last;await s.einzeln()
         if nach:await s.g.evaluate('document.body.removeAttribute("data-steht")')
         await e.click(timeout=60000)
         if nach:await s.steht(nach)
         else:await s.g.evaluate(RUHE);await s.g.wait_for_timeout(40)
+    async def einzeln(s):
+        """Zwei Klicks auf dieselbe Stelle in weniger als 0,3 s zählen als Doppelklick, der zweite gilt dann nicht (FIX-14). So schnell klickt hier keiner."""
+        rest=.32-(time.time()-getattr(s,'zuletzt',0))
+        if rest>0:await asyncio.sleep(rest)
+        s.zuletzt=time.time()
     async def irgendwohin(s,css=None,merk=None):
         """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
-        await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
+        await s.einzeln();await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);s.zuletzt=time.time();await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
     async def waehle(s,karte):
         """Auf der Seite Ort und Zeit eine Gegend nehmen, über das Blatt mit allen Gegenden."""
         await s.klick(merk='gebiet_liste',nach='gegend')
@@ -87,7 +93,7 @@ class Seite:
         await s.berg();await s.g.evaluate(RUHE)      # das Betreten einer Gegend hat seine eigene Grenze
         ms=await s.g.evaluate("""([c,n])=>new Promise((f,r)=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();setTimeout(()=>r(new Error('nach '+c+' kommt nicht '+n+', sondern '+document.body.getAttribute('data-steht'))),40000);document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
         zeiten.append((ms/1000,nach,css))
-    async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
+    async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht:not(.wartet)")].every(e=>e.querySelector("img"))',timeout=120000)
     async def text(s,css):return (await s.g.locator(css).first.inner_text()).strip()
     async def pruefe(s,was):
         a=await s.g.evaluate(PRUEF);ok(not a,f'{was}, nichts abgeschnitten oder übereinander'+(''.join('\n       '+x for x in a[:12]) if a else ''))
@@ -114,7 +120,7 @@ async def main():
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
             kern.seiten=[g];await g.goto(ADRESSE+'spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
-            if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
+            if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_','karriere_','wm_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
             try:await f(functools.partial(neu,kern),ok,ordner)
             except Exception as e:

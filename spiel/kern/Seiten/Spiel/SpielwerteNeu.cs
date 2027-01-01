@@ -28,7 +28,7 @@ public sealed partial class Spielwerte
     private NeuerKletterer Entwurf(Entwurfstand s)
     {
         // Mit einer eigenen Startzahl, denn beim Laden darf der Würfel des Spiels nicht weiterlaufen
-        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0; n.Verschleisswurf = s.Verschleiss;
+        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0 && !FuerKarriere; n.Verschleisswurf = s.Verschleiss;
         n.SetzeHeimat(s.Land, s.Heimat); (n.Alter, n.SherpaGewaehlt, n.Frau, n.Vorname, n.Nachname, n.Aussehen, n.Talent, n.Schwerpunkt, n.Punkte, n.Werte) = (s.Alter, s.Sherpa, s.Frau, s.Vorname, s.Nachname, s.Aussehen, s.Talent, s.Schwerpunkt, s.Punkte, s.Werte.ToArray());
         n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); if (s.Liste.Length > 0) n.Namensliste = s.Liste; (_vorher, _geburtstag, _eigenesGesicht) = (s.Vorher, s.Geburtstag, s.EigenesGesicht); return n;
     }
@@ -55,7 +55,7 @@ public sealed partial class Spielwerte
         if (_z.Profil == _neuNummer) _z.Profil = k.Nummer; _neu = null; _neuNummer = _neuStufe = 0;
     }
 
-    public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); NeuFertig(); return Seitennamen.Team; }
+    public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); if (FuerKarriere) return Einwaende().Count > 0 ? Seitennamen.Charakter : LebensbeginnFertig(); NeuFertig(); return Seitennamen.Team; }
 
     private JsonObject NeuWerte(NeuerSchritt schritt, IEnumerable<JsonNode?>? zeilen = null, bool mitName = false)
     {
@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     {
         var a = _kern.Anlage; if (!a.GibtGesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht)) return new JsonObject(); var codes = n.Eigenschaften.Select(a.Eigenschaften.Finde).Where(e => e is not null).ToList(); long zahl = a.Gesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht).Zahl;
         var k = new Kletterer { Vorname = n.Vorname, Nachname = n.Nachname, Frau = n.Frau, Geburtstag = new DateOnly(_z.Jahr - n.Alter, 1, 1), Land = n.Land, Heimat = n.Heimat, Namensliste = n.Namensliste, Eigenschaften = codes.Select(e => e!.Nr).ToList(), Zahl = zahl, Wahl = n.Aussehen, Entstanden = _z.Jahr }; if (BehaeltGesicht(n)) { var g = K(_neuNummer); zahl = k.Zahl = g.Zahl; k.Wahl = null; } k.Miene = a.Gesichter.Miene(zahl, codes.Select(e => e!.Code).ToList(), Gesichter.Jahrzehnt(_z.Jahr));
-        return _kopf.Kopf(_kern.Bild(k, Anfang), _neuNummer);
+        return _kopf.Kopf(_kern.Bild(k, Anfang), Zustandsfarbe.Gruen);
     }
 
     // ---- Heimat ---------------------------------------------------------------------------------------------------------------------
@@ -76,11 +76,11 @@ public sealed partial class Spielwerte
     {
         if (_z.Kindheit.Length > 0) return Kinderheimat();
         var n = Neu; var orte = _kern.Anlage.Namen.Orte(n.Land).ToArray(); var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Select(l => l == n.Land ? Landname(l, n.Heimat) : Landname(l, _kern.Anlage.Namen.Orte(l).First())), Stelle(Laender, n.Land)), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), orte.Select(Ortsname), Stelle(orte, n.Heimat)), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Select(a => a.ToString()), Stelle(n.AlterWahl, n.Alter)) };
-        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z, true);
+        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); if (FuerKarriere) z.AddRange(Karrierezeilen(n)); var o = NeuWerte(NeuerSchritt.Heimat, z, true); if (FuerKarriere && ImKader(n) && (bool)o["kann_weiter"]!) o["grund"] = T("karriere_start.kader"); return o;
     }
     public void HeimatAendern(string zeile, int richtung)
     {
-        if (_z.Kindheit.Length > 0) { KinderheimatAendern(zeile, richtung); return; } var n = Neu; string liste = n.Namensliste;
+        if (_z.Kindheit.Length > 0) { KinderheimatAendern(zeile, richtung); return; } if (KarrierezeileAendern(zeile, richtung)) return; var n = Neu; string liste = n.Namensliste;
         switch (zeile)
         {
             case "land": string land = Naechstes(Laender, n.Land, richtung); n.SetzeHeimat(land, _kern.Anlage.Namen.Orte(land).First()); n.SherpaGewaehlt = false; break;
@@ -105,7 +105,7 @@ public sealed partial class Spielwerte
     {
         var n = Neu; var a = n.Aussehen; var frisuren = _kern.Anlage.Frisuren(n.Frau, _z.Jahr); string Name(IReadOnlyDictionary<string, string> d, string k) => d.TryGetValue(k, out var s) ? T(s) : "";
         var z = new List<JsonNode?> { Zeile("typ", "seite.aussehen_typ", Name(Bezeichnungen.Typen, a.Typ), Typen.Count), Zeile("gesicht", "seite.aussehen_gesicht", T("seite.spiel_nr_von", ("nr", a.Gesicht + 1), ("zahl", AussehenWahl.Gesichter))), Zeile("haar", "seite.aussehen_haar", Name(Bezeichnungen.Frisuren, a.Frisur), frisuren.Count), Zeile("haarfarbe", "seite.aussehen_haarfarbe", Name(Bezeichnungen.Haarfarben, a.Haarfarbe)) };
-        if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, a.Kopf)));
+        if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, n.Frau && a.Kopf == "hut" ? "muetze" : a.Kopf)));
         return NeuWerte(NeuerSchritt.Aussehen, z);
     }
     private IReadOnlyList<string> Typen => _kern.Anlage.GesichtsTypen.ToArray();
@@ -114,7 +114,7 @@ public sealed partial class Spielwerte
         var n = Neu; var a = n.Aussehen; n.Aussehen = zeile switch
         {
             "typ" => a with { Typ = Naechstes(Typen, a.Typ, richtung) }, "gesicht" => a with { Gesicht = Kreis(a.Gesicht, richtung, AussehenWahl.Gesichter) }, "haar" => a with { Frisur = Naechstes(_kern.Anlage.Frisuren(n.Frau, _z.Jahr), a.Frisur, richtung) }, "haarfarbe" => a with { Haarfarbe = Naechstes(_kern.Anlage.Haarfarben.ToArray(), a.Haarfarbe, richtung) },
-            "bart" when !n.Frau => a with { Bart = Naechstes(AussehenWahl.Baerte, a.Bart, richtung) }, "brille" => a with { Brille = !a.Brille }, "kopf" => a with { Kopf = Naechstes(AussehenWahl.Koepfe, a.Kopf, richtung) }, _ => a,
+            "bart" when !n.Frau => a with { Bart = Naechstes(AussehenWahl.Baerte, a.Bart, richtung) }, "brille" => a with { Brille = !a.Brille }, "kopf" => a with { Kopf = Naechstes(n.Frau ? AussehenWahl.Koepfe.Where(x => x != "hut").ToArray() : AussehenWahl.Koepfe, n.Frau && a.Kopf == "hut" ? "muetze" : a.Kopf, richtung) }, _ => a,
         };
     }
     public void AussehenWuerfeln() => Neu.WuerfleAussehen(W);
@@ -169,12 +169,17 @@ public sealed partial class Spielwerte
         var alle = _kern.Eigenschaften; var hat = Neu.Eigenschaften.Select(alle.Finde).Where(x => x is not null).ToList(); if (hat.Contains(e)) return true;
         return hat.Count(x => x!.Art == e.Art) < Eigenschaftsgruppen.First(g => g.Art == e.Art).Bis && !hat.Any(x => alle.Gegensatz(x!, e)) && (Neu.Schwerpunkt == Schwerpunkt.FelsBigWall || !alle.NurMitFelstalent(e));
     }
+    /// <summary>Warum eine Eigenschaft grau ist (FIX-14, Punkt 102).</summary>
+    private string Nichtgrund(Eigenschaft e, bool voll)
+    {
+        var alle = _kern.Eigenschaften; if (Neu.Eigenschaften.Select(alle.Finde).FirstOrDefault(x => x is not null && alle.Gegensatz(x, e)) is { } gegen) return T("seite.charakter_passt_nicht", ("was", T(Bezeichnungen.Schluessel(gegen)))); return T(voll ? "seite.charakter_voll" : "seite.charakter_nur_fels");
+    }
     public JsonObject Charakter()
     {
         var n = Neu; var alle = _kern.Eigenschaften; var o = NeuWerte(NeuerSchritt.Charakter); o["gruppen"] = Liste(Eigenschaftsgruppen.Select(g =>
         {
             var da = alle.Alle.Where(e => e.Art == g.Art && e.Code != KlettertNicht).ToArray(); int zahl = da.Count(e => n.Eigenschaften.Contains(e.Code));
-            return new JsonObject { ["name"] = T(g.Name), ["stand"] = g.Von > 0 ? T("seite.spiel_von_bis", ("zahl", zahl), ("von", g.Von), ("bis", g.Bis)) : T("seite.spiel_hoechstens", ("zahl", zahl), ("bis", g.Bis)), ["eigenschaften"] = Liste(da.Select(e => new JsonObject { ["id"] = e.Code, ["name"] = T(Bezeichnungen.Schluessel(e)), ["an"] = n.Eigenschaften.Contains(e.Code), ["frei"] = Frei(e) })) };
+            return new JsonObject { ["name"] = T(g.Name), ["stand"] = g.Von > 0 ? T("seite.spiel_von_bis", ("zahl", zahl), ("von", g.Von), ("bis", g.Bis)) : T("seite.spiel_hoechstens", ("zahl", zahl), ("bis", g.Bis)), ["eigenschaften"] = Liste(da.Select(e => new JsonObject { ["id"] = e.Code, ["name"] = T(Bezeichnungen.Schluessel(e)), ["an"] = n.Eigenschaften.Contains(e.Code), ["frei"] = Frei(e), ["grund"] = Frei(e) ? "" : Nichtgrund(e, zahl >= g.Bis) })) };
         })); return o;
     }
     public void EigenschaftUmschalten(string id) { if (Neu.Eigenschaften.Remove(id)) return; if (id != KlettertNicht && _kern.Eigenschaften.Finde(id) is { } e && Frei(e)) Neu.Eigenschaften.Add(id); }

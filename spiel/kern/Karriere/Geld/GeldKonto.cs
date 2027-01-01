@@ -59,13 +59,15 @@ public sealed partial class Geldthema
         var g = _geld[wer];
         int vorher = Kontostand(g);
         (g.Stand, g.Seit) = (vorher + betrag, K.Heute);
-        if (IstSpieler(wer)) { _buchungen.Add(new Buchung(K.Heute, was, betrag)); Schulden(wer, g); if (g.Stand <= 0 && vorher > 0) MeldeLeer(wer); return; }
+        if (IstSpieler(wer)) { _buchungen.Add(new Buchung(K.Heute, was, betrag)); if (!_imMonat) Schulden(wer, g); if (g.Stand <= 0 && vorher > 0) MeldeLeer(wer); return; }
         if (g.Stand <= 0 && vorher > 0) MeldeLeer(wer);
         Rechne(wer, g);
     }
 
     private void MeldeLeer(int wer) { Melde(new GeldAus(wer)); if (IstSpieler(wer)) K.Halte(Anhaltegrund.GeldAus, wer); }
 
+    /// <summary>Solange der Monat abgerechnet wird, bleibt es dabei, ob er Schulden hat. Sonst löscht der Lohn sie für einen Augenblick, und er isst normal (REDWM 10).</summary>
+    private bool _imMonat;
     /// <summary>Beginnt oder beendet die Zeit mit Schulden. Solange sie offen sind, lebt er sparsam.</summary>
     private void Schulden(int wer, Geldstand g)
     {
@@ -118,9 +120,11 @@ public sealed partial class Geldthema
         int ich = K.Spieler;
         var g = _geld[ich];
         _buchungen.RemoveAll(b => b.Tag < K.Heute.AddYears(-2));
+        _imMonat = true;
         Buche(ich, (int)Math.Round(LohnFuer(ich, g, jahr, monat)), nameof(Einnahme.Lohn));
         g.Gefuehrt = 0;
         SpielerKosten(ich, g, jahr, monat);
+        _imMonat = false; Schulden(ich, g);
         // Der Monat in zwei Zahlen (P77). Gezählt wird, was seit dem letzten Monatsanfang gebucht wurde
         var seit = K.Heute.AddMonths(-1); int ein = 0, aus = 0, stand = Kontostand(g);
         foreach (var b in _buchungen) if (b.Tag > seit) { if (b.Betrag > 0) ein += b.Betrag; else aus -= b.Betrag; }
@@ -131,18 +135,20 @@ public sealed partial class Geldthema
 
     protected override void Schreibe(JsonObject teil)
     {
+        if (_spieltSeit != Karriereangaben.Beginn) teil["spielt_seit"] = _spieltSeit.DayNumber;
         if (_buchungen.Count > 0) teil["buchungen"] = new JsonArray(_buchungen.SelectMany(b => new JsonNode?[] { b.Tag.DayNumber, b.Was, b.Betrag }).ToArray());
         if (_kassen.Count > 0) teil["kassen"] = new JsonArray(_kassen.Values.Select(k => (JsonNode?)k.Schreibe()).ToArray());
-        SchreibeGeber(teil); SchreibeEreignisse(teil);
+        SchreibeGeber(teil); SchreibeEreignisse(teil); SchreibeErbe(teil);
     }
 
     protected override void Lies(JsonObject teil)
     {
+        _spieltSeit = teil["spielt_seit"] is { } sp ? DateOnly.FromDayNumber(sp.GetValue<int>()) : Karriereangaben.Beginn;
         _buchungen.Clear();
         if (teil["buchungen"] is JsonArray a) for (int i = 0; i < a.Count; i += 3) _buchungen.Add(new Buchung(DateOnly.FromDayNumber(a[i]!.GetValue<int>()), a[i + 1]!.GetValue<string>(), a[i + 2]!.GetValue<int>()));
         _kassen.Clear();
         foreach (var n in teil["kassen"]?.AsArray() ?? new JsonArray()) { var k = Fahrtkasse.Lies(n!); _kassen.Add(k.Nr, k); }
-        LiesGeber(teil); LiesEreignisse(teil);
+        LiesGeber(teil); LiesEreignisse(teil); LiesErbe(teil);
     }
     partial void SchreibeEreignisse(JsonObject teil); partial void LiesEreignisse(JsonObject teil);
     partial void SchreibeGeber(JsonObject teil);

@@ -31,7 +31,7 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)"),
         new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier"),
         new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)"),
-        new Angabe("einteilen", Typ.Text, "Aufschrift des Knopfs, mit dem der Leiter umstellt, wer die Leute einteilt, leer, wenn es ihn nicht gibt"),
+        new Angabe("einteilen", Typ.Liste, "die zwei Möglichkeiten, wer die Leute einteilt, die Figur oder der Spieler, je name und an. Leer, wenn man es nicht umstellen kann"),
         new Angabe("andere", Typ.Liste, "die selbst angelegten weiteren Teams, je name und wert"),
         new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, wort und achtung"),
@@ -106,6 +106,7 @@ public sealed class FrageSeite : WerteSeite
         new Angabe("gesicht", Typ.Objekt, "sein Kopf, sonst leer"),
         new Angabe("titel", Typ.Text, "die Frage"),
         new Angabe("gedanke", Typ.Text, "was die eigene Figur dazu weiß, sonst leer"),
+        new Angabe("gruende", Typ.Liste, "fertige Sätze unter der Frage, je Grund einer, meist leer"),
         new Angabe("antworten", Typ.Liste, "Texte der Antworten"))
     {
         Entscheidung("antwort", "Eine Antwort (Antwort zeige)", d => W.Antworte(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer der Antwort"));
@@ -164,7 +165,7 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("karte", Typ.Wahrheit, "ja, wenn die fertige Linie in 3D zu sehen ist"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja nach einem Abenteuer ohne Klettern"),
         new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
-        new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit, dann geht es danach in der Geschichte weiter"),
+        new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit und im World Mode, dann geht es danach mit Weiter zurück in die Geschichte"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"),
         new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"),
         new Angabe("danach", Typ.Objekt, "was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert"))

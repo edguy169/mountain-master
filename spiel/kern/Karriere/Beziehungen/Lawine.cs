@@ -45,11 +45,13 @@ public sealed partial class Beziehungsthema
     /// <summary>Er ging vor, obwohl jemand gewarnt hatte. Was sie ihm am Berg dafür schon übel genommen haben, zählt nicht noch einmal.</summary>
     private void GingVor(LawineAmBerg l, int[] da)
     {
-        int vorn = l.Vorn; if (!Lebt(vorn)) return; var art = Folgen(l); var (v, s, _) = D.Berg.Werte(art); bool tot = art == Folgeart.SchlechtGefuehrtTot; string ziel = K.Regeln.Berge[l.Fahrt.Ziel].Name; int warner = l.Gewarnt.Where(w => w != vorn).OrderByDescending(Lebt).ThenBy(w => w).First();
+        int vorn = l.Vorn; if (!Lebt(vorn)) return; var art = Folgen(l); var (v, s, _) = D.Berg.Werte(art); if (art == Folgeart.SchlechtGefuehrt && vorn != l.Fahrt.Leiter) (v, s) = D.AlleInGefahr; bool tot = art == Folgeart.SchlechtGefuehrtTot; string ziel = K.Regeln.Berge[l.Fahrt.Ziel].Name; int warner = l.Gewarnt.Where(w => w != vorn).OrderByDescending(Lebt).ThenBy(w => w).First();
         foreach (int w in da)
         {
             if (w == vorn) continue; double mal = l.Erfasst.Contains(w) || l.Gewarnt.Contains(w) ? 1 : D.Berg.DabeiMal; var schon = _folgen.Where(x => x.Fahrt == l.Fahrt.Nr && x.Wer == w && x.Zu == vorn).ToArray(); double dv = Math.Min(0, v * mal - Math.Min(0, schon.Sum(x => x.V))), ds = Math.Min(0, s * mal - Math.Min(0, schon.Sum(x => x.S))); if (dv < 0 || ds < 0) Wirkt(w, vorn, dv, ds, tot ? D.Berg.NachTodBleibt : 0);
         }
+        // Der Warner hat recht behalten
+        if (Lebt(warner)) foreach (int w in da) if (w != warner && w != vorn && !l.Gewarnt.Contains(w)) Aendere(w, warner, D.RechtBehalten.V, D.RechtBehalten.S);
         var ruf = RufVon(vorn); if (!ruf.Ruecksichtslos.Contains(Tag)) ruf.Ruecksichtslos.Add(Tag);
         if (IstSpieler(vorn)) { Schreibe(warner, TextRef.Von("karriere_beziehungen.lawine_du_gingst_vor", ("wer", Name(warner)), ("ziel", ziel), ("tote", Tote(l).Length), ("gang", l.Gang))); return; }      // was er zuhause erzählt, entscheidet er selbst
         if (K.SpielerLebt && da.Contains(K.Spieler)) Schreibe(vorn, TextRef.Von(l.Gewarnt.Contains(K.Spieler) ? "karriere_beziehungen.lawine_du_hast_gewarnt" : "karriere_beziehungen.lawine_er_ging_vor", ("wer", Name(vorn)), ("warner", Name(warner)), ("ziel", ziel), ("tote", Tote(l).Length)));

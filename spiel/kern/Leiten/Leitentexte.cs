@@ -18,7 +18,7 @@ public static class Leitentexte
 
     private static readonly string[] Lagergrunds =
     {
-        "expedition.grund_geht", "expedition.grund_nicht_unten", "expedition.grund_zu_hoch", "expedition.grund_keine_kraft", "expedition.grund_krank", "expedition.grund_nichts_angeschlagen", "expedition.grund_niemand_krank", "expedition.grund_schlechte_sicht", "expedition.grund_schon_geredet", "expedition.grund_kein_streit", "expedition.grund_niemand_da", "expedition.grund_sturm", "expedition.grund_unterwegs", "expedition.grund_nichts_neues",
+        "expedition.grund_geht", "expedition.grund_nicht_unten", "expedition.grund_zu_hoch", "expedition.grund_keine_kraft", "expedition.grund_krank", "expedition.grund_nichts_angeschlagen", "expedition.grund_niemand_krank", "expedition.grund_schlechte_sicht", "expedition.grund_schon_geredet", "expedition.grund_kein_streit", "expedition.grund_niemand_da", "expedition.grund_sturm", "expedition.grund_unterwegs", "expedition.grund_nichts_neues", "expedition.grund_kein_buch",
     };
     private static readonly string[] Haltegrunds =
     {

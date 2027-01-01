@@ -12,9 +12,9 @@ public sealed class StartSeite : WerteSeite
         new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei fehlte oder kaputt war, ohne die man nicht spielen kann"),
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
-        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit || !kern.NeuesSpiel()) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
         Auswahl("karriere", "New career (Antwort zeige)", _ => kern.Werte.Bereit ? Seitennamen.Karriere : null);
-        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
+        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
     }
@@ -24,7 +24,7 @@ public sealed class StartSeite : WerteSeite
         var meldungen = new JsonArray();
         foreach (var m in Kern.Bericht.Meldungen.Where(m => m.Schwere != Schwere.Hinweis))
             meldungen.Add(Kern.Texte.Hole("meldung.fehler", ("datei", m.Datei), ("text", Kern.Texte.Hole(m.Text))));
-        if (Kern.SpielstandProblem is TextRef p) meldungen.Add(Kern.Texte.Hole(p));
+        if (Kern.SpielstandProblem is not null) meldungen.Add(Kern.SpielstandMeldung);
         return new JsonObject { ["kann_laden"] = Kern.KannLaden, ["karriere"] = Environment.GetEnvironmentVariable("MM_KARRIERE") == "1", ["daten_ok"] = Kern.Bericht.Ok, ["meldungen"] = meldungen };
     }
 }
@@ -127,7 +127,7 @@ public abstract class NeuSeite : WerteSeite
     {
         MitMenue();
         Auswahl("wuerfeln", "Der Knopf mit dem Würfel (Antwort werte)", _ => { wuerfeln(W); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck == Seitennamen.Team && W.InKindheit ? Seitennamen.Karriere : zurueck);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck == Seitennamen.Team ? W.NeuAbbrechen() : zurueck);
         Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) return W.NachNeu(); return weiter; });
     }
 
@@ -191,8 +191,9 @@ public sealed class CharakterSeite : NeuSeite
 public sealed class PacklisteSeite : WerteSeite
 {
     public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
-        new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"),
+        new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"), new Angabe("berg", Typ.Text, "im World Mode der Berg als Überschrift, sonst leer"),
         new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)"),
+        new Angabe("grund", Typ.Text, "warum man noch nicht losgehen kann, dann ist der Knopf grau, sonst leer"),
         new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
         new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),
         new Angabe("lager", Typ.Liste, "was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer"),
@@ -206,7 +207,7 @@ public sealed class PacklisteSeite : WerteSeite
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Packt ? W.PackenAbbrechen() : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Packt ? W.PackenAbbrechen() : W.TourLaeuft ? W.TourSeite : W.KarriereSeite(Seitennamen.Packliste, false) ?? W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
         Entscheidung("los", "Start climb (Antwort zeige)", _ => W.Packt ? W.FertigGepackt() : W.TourLaeuft ? W.TourSeite : kern.GeheLos());
     }
     protected override JsonObject Werte() => W.Packliste();

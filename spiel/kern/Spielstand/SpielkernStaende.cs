@@ -18,7 +18,7 @@ public sealed partial class Spielkern
     public string? Standpfad => _einstellungenOrdner is null ? null : SpielstandDatei.Pfad(_einstellungenOrdner, Standkennung);
 
     /// <summary>Alle Spielstände für die Liste, der zuletzt gespeicherte zuerst, jeder mit seiner Art.</summary>
-    public IReadOnlyList<Standkopf> Spielstaende => _einstellungenOrdner is null ? Array.Empty<Standkopf>() : SpielstandDatei.Liste(_einstellungenOrdner);
+    public IReadOnlyList<Standkopf> Spielstaende => _einstellungenOrdner is null ? Array.Empty<Standkopf>() : SpielstandDatei.Liste(_einstellungenOrdner).Where(k => k.Angaben is not { Leer: true }).ToArray();
 
     /// <summary>
     /// Eine neue Tour oder eine neue Karriere im Menü. Was gerade läuft, wird gespeichert und aus dem Speicher genommen, danach ist das Spiel leer und hat eine neue Kennung.
@@ -36,6 +36,16 @@ public sealed partial class Spielkern
     }
 
     /// <summary>
+    /// Single climb oder New career im Menü: Was noch läuft, wird gespeichert, und das Neue bekommt seinen eigenen Spielstand, sobald unter der alten Kennung schon etwas liegt. So überschreibt nie etwas Neues etwas Altes.
+    /// Nach einer beendeten Tour bleibt im Speicher, was <see cref="ISeitenwerte.NeueTour"/> übernimmt, deshalb räumt nur eine Karriere ganz.
+    /// </summary>
+    internal bool NeuesSpiel()
+    {
+        if (Karrierewelt is not null) return NeuerSpielstand(); SpielstandProblem = null; if (Standpfad is null) return true;
+        if ((Werte.TourLaeuft || Kindheit is not null) && !SpeichereStand()) return false; Gewechselt(Spielstaende.Any(k => k.Kennung == Standkennung) ? SpielstandDatei.NeueKennung(_einstellungenOrdner) : Standkennung); return true;
+    }
+
+    /// <summary>
     /// Lädt einen Spielstand aus der Liste und öffnet damit den passenden Modus. Ist es ein anderer als der laufende, wird der laufende vorher gespeichert.
     /// Den laufenden noch einmal zu laden ist das freie Laden, das gibt es mit endgültigem Tod nicht (P22).
     /// </summary>
@@ -43,24 +53,18 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.All(k => k.Kennung != kennung)) return false;
-        if (kennung == Standkennung ? SpeichertVonSelbst : !SichereVorDemWechsel()) return false;
-        try { Uebernehme(SpielstandDatei.Laden(SpielstandDatei.Pfad(_einstellungenOrdner, kennung)).Spielstand); }
+        if (kennung == Standkennung ? LaeuftVonSelbst : !SichereVorDemWechsel()) return false;
+        try { Uebernehme(Lies(SpielstandDatei.Pfad(_einstellungenOrdner, kennung))); }
         catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
         Gewechselt(kennung);
         return true;
     }
 
+    /// <summary>Er spielt gerade mit endgültigem Tod. Vom Hauptmenü aus darf er wieder hinein, dort steht ja genau der letzte Stand.</summary>
+    internal bool LaeuftVonSelbst => SpeichertVonSelbst && Ablauf.Seite != Seiten.Seitennamen.Start;
+
     /// <summary>Speichert den laufenden Spielstand unter seiner eigenen Kennung.</summary>
-    public bool SpeichereStand()
-    {
-        if (Standpfad is null) return false;
-        if (Standkennung == SpielstandDatei.Erste) return Speichere(mitKoepfen: false);
-        SpielstandProblem = null;
-        try { var s = Speicherstand(); SpielstandDatei.Speichern(_einstellungenOrdner!, Standkennung, Standtitel(s), s); }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return false; }
-        _ungespeichert = _gemeldet = false;
-        return true;
-    }
+    public bool SpeichereStand() => Speichere(mitKoepfen: false);
 
     /// <summary>Name, Berg und Tag, so heißt die Datei im Ordner (SPIELTEST-2, Punkt 37).</summary>
     private string Standtitel(Spielstand s)
@@ -76,7 +80,7 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.FirstOrDefault(k => k.Kennung == kennung) is not { Lesbar: true } kopf || Endgueltig(kopf)) return null;
-        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner);
+        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner); _beimLaden = false;
         try { SpielstandDatei.Kopiere(_einstellungenOrdner, kennung, neu); return neu; }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return null; }
     }
@@ -105,12 +109,13 @@ public sealed partial class Spielkern
 
     private Standangaben Angaben(JsonObject stand)
     {
-        if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true };
+        if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true, Endgueltig = KarriereEndgueltig };
+        if (Kindheit is { } kind) return new() { Name = Kartei.Finde(kind.Spieler)?.Name ?? "", Laeuft = true };      // ohne Gegend, daran erkennt man die Kindheit
         var w = Wahl(stand); int ich = stand["werte"]?["tour"]?["Ich"]?.GetValue<int>() ?? 0;
         return new()
         {
-            Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? "", Laeuft = Werte.TourLaeuft, Endgueltig = Werte.EndgueltigerTod,
-            Tag = Bergtag is { } t ? Tagwort(t) : w is null ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
+            Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? Werte.Standtitel.Name, Laeuft = Werte.TourLaeuft, Leer = !Werte.TourLaeuft && stand["seite"]?.GetValue<string>() == Seiten.Seitennamen.Start, Endgueltig = Werte.EndgueltigerTod,
+            Tag = Bergtag is { } t ? Tagwort(t) : w is null || Werte.InKindheit ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
         };
     }
     private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
@@ -125,7 +130,7 @@ public sealed partial class Spielkern
     /// <summary>Nach dem Laden steht der passende Modus offen: in der Karriere eine ihrer Seiten, sonst nie eine davon.</summary>
     private void OeffneModus()
     {
-        if (Karrierewelt is not null && !Werte.TourLaeuft && !Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Karriereseitennamen.Zuhause);
-        else if (Karrierewelt is null && Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
+        if (Karrierewelt is not null && !Werte.TourLaeuft && (!Karriereseitennamen.Gehoert(Ablauf.Seite) || !Karrierewelt.SpielerLebt && Ablauf.Seite == Karriereseitennamen.Zuhause)) Ablauf.Geladen(Karrierewelt.SpielerLebt ? Karriereseitennamen.Zuhause : Karriereseitennamen.Ende);
+        else if (Karrierewelt is null && Karriereseitennamen.Gehoert(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
     }
 }

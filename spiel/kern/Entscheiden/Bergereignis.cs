@@ -24,11 +24,27 @@ public sealed record Bergereignis(Ereignisart Art, DateOnly Tag, double Uhr, int
 {
     public string Kennung => Art.Kennung;
 
+    /// <summary>Werte, die über die festen Lücken hinausgehen und die nicht jedes Mal da sind: warum, wie viele Meter, welche Verletzung, wer hielt. Welche es gibt, steht in <see cref="Bergangaben"/>. Nur zum Erzählen, gerechnet wird damit nichts (TEXTWERTE Punkt 1).</summary>
+    public IReadOnlyDictionary<string, object>? Angaben => _angaben; private Dictionary<string, object>? _angaben;
+    /// <summary>Gibt dem Ereignis Werte mit. Was null ist, fehlt einfach. Was schon da ist, bleibt.</summary>
+    public Bergereignis Mit(params (string Name, object? Wert)[] werte)
+    {
+        Trage(ref _angaben, werte); return this;
+    }
+    internal static void Trage(ref Dictionary<string, object>? angaben, (string Name, object? Wert)[] werte)
+    {
+        foreach (var (name, wert) in werte) if (wert is not null) (angaben ??= new(StringComparer.Ordinal)).TryAdd(name, wert switch { Enum e => Bergangaben.Wort(e), bool b => b ? "ja" : "nein", string or int => wert, byte b => (int)b, _ => Convert.ToDouble(wert, System.Globalization.CultureInfo.InvariantCulture) });
+    }
+    /// <summary>Dieselben Werte wie ein anderes Ereignis, aus dem dieses entstand.</summary>
+    internal Bergereignis Wie(Bergereignis e) { if (e._angaben is { } a) foreach (var (k, v) in a) (_angaben ??= new(StringComparer.Ordinal)).TryAdd(k, v); return this; }
+    internal static JsonObject? Speichern(IReadOnlyDictionary<string, object>? a) => a is not { Count: > 0 } ? null : new(a.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)(x.Value switch { string s => JsonValue.Create(s), int i => JsonValue.Create(i), _ => new JsonArray(Convert.ToDouble(x.Value, System.Globalization.CultureInfo.InvariantCulture)) }))));
+    internal static Dictionary<string, object>? LadenAngaben(JsonNode? n) => (n as JsonObject)?.ToDictionary(x => x.Key, x => x.Value is JsonArray k ? k[0]!.GetValue<double>() : x.Value!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)x.Value.GetValue<string>() : x.Value.GetValue<int>(), StringComparer.Ordinal);
+
     private static JsonArray? Liste(IReadOnlyList<int>? x) => x is null ? null : new(x.Select(n => (JsonNode?)n).ToArray());
     private static int[]? Nummern(JsonNode? x) => x?.AsArray().Select(n => n!.GetValue<int>()).ToArray();
     /// <summary>Für den Spielstand, solange es noch keiner erzählt hat. Ganze Zahlen und Kommazahlen bleiben, was sie sind, eine Kommazahl steht dafür in einer eigenen Klammer.</summary>
-    public JsonArray Speichern() => new(Kennung, Tag.DayNumber, Uhr, Feld, Liste(Beteiligte), new JsonArray(Werte.Select(w => (JsonNode?)(w switch { string s => JsonValue.Create(s), int i => JsonValue.Create(i), _ => new JsonArray(Convert.ToDouble(w, System.Globalization.CultureInfo.InvariantCulture)) })).ToArray()), Liste(Dazu), Liste(Bemerkt));
-    internal static Bergereignis Laden(JsonNode n) => Neu(n[0]!.GetValue<string>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), n[2]!.GetValue<double>(), n[3]!.GetValue<int>(), Nummern(n[4]), n[5]!.AsArray().Select(w => w is JsonArray k ? k[0]!.GetValue<double>() : w!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)w.GetValue<string>() : w.GetValue<int>()).ToArray(), Nummern(n[6]), Nummern(n[7]));
+    public JsonArray Speichern() => new(Kennung, Tag.DayNumber, Uhr, Feld, Liste(Beteiligte), new JsonArray(Werte.Select(w => (JsonNode?)(w switch { string s => JsonValue.Create(s), int i => JsonValue.Create(i), _ => new JsonArray(Convert.ToDouble(w, System.Globalization.CultureInfo.InvariantCulture)) })).ToArray()), Liste(Dazu), Liste(Bemerkt), Speichern(Angaben));
+    internal static Bergereignis Laden(JsonNode n) { var e = Neu(n[0]!.GetValue<string>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), n[2]!.GetValue<double>(), n[3]!.GetValue<int>(), Nummern(n[4]), n[5]!.AsArray().Select(w => w is JsonArray k ? k[0]!.GetValue<double>() : w!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)w.GetValue<string>() : w.GetValue<int>()).ToArray(), Nummern(n[6]), Nummern(n[7])); e._angaben = n.AsArray().Count > 8 ? LadenAngaben(n[8]) : null; return e; }
 
     /// <summary>Legt ein Ereignis an und prüft, dass Beteiligte und Werte zur Liste passen.</summary>
     public static Bergereignis Neu(string kennung, DateOnly tag, double uhr, int feld, IReadOnlyList<int>? beteiligte = null, IReadOnlyList<object>? werte = null, IReadOnlyList<int>? dazu = null, IReadOnlyList<int>? bemerkt = null)
@@ -44,6 +60,11 @@ public sealed record Bergereignis(Ereignisart Art, DateOnly Tag, double Uhr, int
 public static class Bergereignisse
 {
     private static readonly string[] Keine = Array.Empty<string>();
+
+    /// <summary>Gibt es für ein neues Ereignis noch keinen Text, gilt so lange das alte (TEXTWERTE Punkt 10). null heißt, es bleibt bis dahin still.</summary>
+    public static Bergereignis? Solange(Bergereignis e) => e.Kennung == "berg.kommt_wieder_allein" ? Bergereignis.Neu("berg.lager_erreicht", e.Tag, e.Uhr, e.Feld, null, e.Werte, e.Dazu, e.Bemerkt).Wie(e) : null;
+    /// <summary>Ereignisse, zu denen TEXTE den Text noch schreibt. Sie melden schon alles, erzählt wird davon nichts.</summary>
+    public static readonly IReadOnlySet<string> NochOhneText = new HashSet<string>(StringComparer.Ordinal) { "berg.arbeit_am_weg", "berg.zelt_versetzt", "berg.flaschen_abgelegt", "berg.neuer_leiter", "berg.gipfelgang_abgesagt", "berg.wartet_auf_wetter", "berg.kommt_wieder_allein", "berg.schmelze_beginnt", "berg.warnung_uebergangen", "berg.umkehr_war_richtig" };
 
     /// <summary>Alle Lücken für Werte und was darin steht.</summary>
     public static readonly IReadOnlyDictionary<string, string> Lueckenwerte = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -411,6 +432,19 @@ public static class Bergereignisse
         new("berg.noch_jemand_da", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Man kommt nach langem Fehlen zurück, und die anderen sind noch da"),
         new("berg.todgeglaubter_zurueck", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand, den alle für tot hielten, kommt zurück"),
         new("berg.unfall_gehoert", Ereignisgruppe.Not, false, Keine, Keine, "Man erfährt über Funk oder von anderen, dass am Berg etwas passiert ist"),
+
+        // Was die Regeln rechnen und bisher niemand erzählte (TEXTLISTE Teil C). Die Texte dazu schreibt TEXTE, bis dahin bleiben sie still
+        new("berg.arbeit_am_weg", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Ein Tag Arbeit am Weg zum nächsten Lager, fertig ist er noch nicht"),
+        new("berg.zelt_versetzt", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Sie nehmen ihr Zelt mit in ein anderes Lager"),
+        new("berg.flaschen_abgelegt", Ereignisgruppe.Lager, false, new[] { "wer" }, new[] { "ort" }, "Er lässt volle Flaschen im Lager"),
+        new("berg.neuer_leiter", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Leiter ist ausgefallen, ab jetzt führt ein anderer"),
+        new("berg.gipfelgang_abgesagt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Gang zum Gipfel fällt aus, bevor jemand oben umkehren musste"),
+        new("berg.wartet_auf_wetter", Ereignisgruppe.Lager, false, new[] { "wer" }, Keine, "Er hat heute nichts zu tun, und der Plan weiß warum"),
+        new("berg.kommt_wieder_allein", Ereignisgruppe.Not, false, new[] { "wer" }, new[] { "ort", "uhr" }, "Ein Vermisster schafft es selbst zurück"),
+        new("berg.schmelze_beginnt", Ereignisgruppe.Gefahr, false, Keine, Keine, "Die Sonne kommt in die Wand, die ersten Steine und das Wasser kommen"),
+        new("berg.recht_behalten", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand wollte nicht weiter, man ging doch, und später kehren sie um"),
+        new("berg.warnung_uebergangen", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Man ging trotz Bedenken weiter, und es ging gut oder nicht"),
+        new("berg.umkehr_war_richtig", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Nach dem Umkehren kommt das schlechte Wetter"),
 
         // Gipfel
         new("berg.gipfel_nah", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es fehlt nicht mehr viel"),

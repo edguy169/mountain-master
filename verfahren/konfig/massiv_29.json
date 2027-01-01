@@ -512,5 +512,32 @@
    },
    "grund": "Der steile Eishang beginnt erst unter der Porta, davor liegt der flache Gletscher"
   }
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3670 m, Route Querung der Bellavista Terrasse",
+   "linie": [
+    [
+     46.37791,
+     9.93411
+    ],
+    [
+     46.37756,
+     9.93399
+    ],
+    [
+     46.37738,
+     9.93372
+    ],
+    [
+     46.37633,
+     9.93402
+    ]
+   ],
+   "breite_m": 50,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Leicht steigend unter den Bellavista Gipfeln über die grosse Terrasse, Spalten und Eisschlag“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

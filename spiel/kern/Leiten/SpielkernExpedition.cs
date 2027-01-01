@@ -92,10 +92,10 @@ public sealed partial class Spielkern
     public void BeendeMarsch() => Marsch = null;
 
     /// <summary>Sie sind da und fangen an. Wer zurückgeblieben ist, kommt nach, verlorene Lasten fehlen.</summary>
-    public Expedition BeginneNachAnmarsch(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> hochtraeger, int tage, double gehtage, bool nurDieExpedition = false)
+    public Expedition BeginneNachAnmarsch(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> hochtraeger, int tage, double gehtage, bool nurDieExpedition = false, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? gaeste = null, IReadOnlySet<int>? versprochen = null)
     {
         var m = Marsch is { Angekommen: true } a ? a : throw new InvalidOperationException("Sie sind noch nicht da"); var da = m.Leute.Where(l => l.M.Lebt && !l.Aufgegeben).ToArray(); int leiter = da.Any(l => l.Nummer == m.Leiter) ? m.Leiter : da.MaxBy(l => l.M.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer;
-        var x = BeginneExpedition(vorhaben, da.Select(l => l.M).Concat(hochtraeger).ToArray(), hochtraeger.Select(h => h.Nummer).ToHashSet(), leiter, m.Heute, tage, gehtage, nurDieExpedition); foreach (var l in da) if (m.FehltNoch(l) is > 0 and var n) x.Von(l.Nummer).KommtAm = m.Heute.AddDays(n);
+        var x = BeginneExpedition(vorhaben, da.Select(l => l.M).Concat(hochtraeger).ToArray(), hochtraeger.Select(h => h.Nummer).ToHashSet(), leiter, m.Heute, tage, gehtage, nurDieExpedition, gehoert, gaeste, versprochen); foreach (var l in da) if (m.FehltNoch(l) is > 0 and var n) x.Von(l.Nummer).KommtAm = m.Heute.AddDays(n);
         x.Verliere(m.Verloren); Marsch = null; return x.MitRollen();
     }
 
@@ -119,7 +119,7 @@ public sealed partial class Spielkern
         if (Bergtour is not { } t) return; if (t.Verlauf.Expedition) { Expedition?.SchwererTagUnterwegs(lage, Dabei(g).Select(l => l.Nummer)); return; }
         // Wer abgebrüht ist und nach einem Todesfall einfach weitermacht, verliert bei den Mitfühlenden (P297)
         if (lage == Tourlage.VerletztOderTot) foreach (var tot in g.Leute.Where(l => !l.Lebt)) if (t.Zusammenhalt.NeuerToter(tot.Nummer)) foreach (var a in Dabei(g).Where(l => l.Wesen.Hat(Wesen.Abgebrueht))) foreach (var m in Dabei(g).Where(l => l != a && l.Wesen.Hat(Wesen.Mitfuehlend))) Trage(t, m.Nummer, a.Nummer, Folgeart.MachtEinfachWeiter, 1);
-        t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer) => t.Melde(g, k, wer));
+        t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer, mit) => t.Melde(g, k, wer).Mit(mit));
     }
     /// <summary>Auf einer Expedition zählt das schon die Einteilung in Trupps.</summary>
     private void TagZusammen(Berggruppe g) { if (Bergtour is { Verlauf.Expedition: false } t) t.Zusammenhalt.ImTrupp(g.TagFertig, Dabei(g).Select(l => l.Nummer).ToArray(), (a, b, art, mal) => Trage(t, a, b, art, mal)); }

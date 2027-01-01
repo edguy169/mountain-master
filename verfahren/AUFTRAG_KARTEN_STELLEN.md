@@ -124,3 +124,69 @@ Entscheidung des Auftraggebers, `spiel/MERKLISTE_NAECHSTE_VERSION.md` Punkt 54. 
 6. `BERUEHMTE_STELLEN.md` um die Spalte „heißt so seit“ ergänzen, die Prüfung über alle Karten erweitern: Jede Stelle mit Menschennamen hat `name_ab`, und ab 1963 auch Namen nach der Lage.
 
 Am Aussehen und an den Regeln ändert sich nichts, das Programm dazu baut ein anderer Chat.
+
+# KARTEN-S 8, die richtige Breite der Lawinen, dann alle Karten (freigegeben, Auftraggeber, 01.01.2027, Chat G1)
+
+Reihenfolge vom Auftraggeber: erst die richtige Breite herausfinden, dann alle Karten umbauen, dann wird geeicht. **Die Breite kommt aus echten Lawinen, nie aus der Zahl der Toten im Spiel.**
+
+**Heute** (`verfahren/programm/gefahren.py`, `BREITE`, ANNAHME): rund 25, 75, 125 und 225 m je Stufe, Eisschlag mindestens 75 m. Nur Annapurna, K2 und Yosemite haben das schon.
+
+**Echte Werte, vom Betreuer nachgeschlagen (01.01.2027):**
+
+| Was | Länge | Breite | Quelle |
+|---|---|---|---|
+| Von Menschen ausgelöst, Mitte aller | 150 m | 50 m | Schweizer und Lütschg 2001, zitiert in The Cryosphere, tc-2019-218 |
+| Tödliche Lawinen, Mitte aller | 310 m | 80 m | dieselbe |
+| Mittlere Lawine, Schneebrett | 50 bis 200 m | rund 50 bis 80 m | SLF, Lawinengrößen |
+| Große, sehr große, extrem große | mehrere hundert m, 1 bis 2 km, über 2 km | nicht genannt | SLF, Lawinengrößen |
+| Manaslu, 23.09.2012, 11 Tote, von einem Serac ausgelöst | 1 bis 2 km | Angaben zwischen 300 und 700 m | Alan Arnette, Alpine Journal 2013 |
+| Versuchslawine Vallée de la Sionne, Februar 1999 | | Anriss über 1.000 m | Cambridge, Annals of Glaciology |
+
+Im Konzept (P101) ist ein Hang rund 280 mal 280 m groß und geht als Ganzes ab.
+
+1. **Breite festlegen.** Je Stufe eine Breite des Anrisses und der Bahn, im engen und im offenen Gelände, aus der Tabelle und dem Gelände begründet. Beachte: Die Breite des Anrisses ist nicht die Breite, in der es jemanden trifft, in einer Rinne wird sie schmaler, auf offenem Hang breiter. Eine sehr große Lawine darf mehrere Hänge mitnehmen. Für Eisschlag dasselbe, Breite nach der Gletscherfläche dahinter. Was keine Quelle hat, bleibt als ANNAHME markiert.
+2. **Nachprüfen an bekannten Fällen,** ohne zu drehen: Manaslu 2012 (Lager 3 auf 6.800 m, Abbruch um 7.400 m, Lager 2 nur vom Luftdruck), Broad Peak 2026 (Abschnitt in `spiel/AUFTRAG_EICHEN.md`), Everest Eisbruch 2014. Liegt das echte Lager in der Bahn?
+3. **Werkzeug für Weg B:** nur Gefahren neu rechnen, Felder, Nummern, Routen und Lager bleiben. Das Spiel sucht die Bahn genauso breit (`spiel/kern/Gefahren/Lawinenhaenge.cs`).
+4. **Alle Karten** mit Lawinen oder Eis, auch Annapurna, K2 und Yosemite mit der endgültigen Breite und die 18 Landschaftskarten mit eigenem Programm. Danach die Etappenblätter neu.
+5. **Bekannte Eisabbrüche** eintragen, wo die Rechnung sie nicht findet und die Recherche sie nennt.
+6. **Everest Lager 1, 2 und 4:** Namen nach dem Ort (Anfrage von S4e in `BRUECKE.md`).
+7. **Tabelle** vorher und nachher je wichtiger Route: wie viele Hänge und Abbrüche ein Feld treffen.
+
+Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. Karten in Portionen hochladen.
+
+# KARTEN-S 9, kleine und große Eisabbrüche (Betreuer, 01.01.2027, Chat G1)
+
+KARTEN-S 8 ist angenommen, die Lawinen bleiben, wie sie sind. Nachgemessen hat der Betreuer mit den neuen Karten, je 40 Expeditionen (wenige, aber der Sprung ist deutlich):
+
+| | Anteil Eis an den Toten vorher (EICHEN-M) | jetzt | echt |
+|---|---|---|---|
+| Everest Südsattel | 13 % (nur Mitglieder) | 74 % (17 von 23, alle) | Im ganzen Eisbruch zusammen 25 % der Toten der Nepalseite 1953 bis 2016 (44 von 176), darin auch Spalten und Lawinen (Himalayan Database, ausgewertet von Alan Arnette) |
+| Annapurna | 24 % (nur Mitglieder) | 64 % (28 von 44, alle) | |
+
+**Vermutete Ursache, zuerst nachprüfen:** Jeder Abbruch gilt als groß. Bei viel Gletscher bricht es oft (100 Hektar alle 2 Tage, P102) und jeder dieser Abbrüche trifft zugleich auf voller Breite und läuft gleich weit. In echt sind die häufigen klein. Am Vaughan Lewis Icefall in Alaska nimmt die Häufigkeit mit der Größe zur Potenz minus 1,5 ab (Journal of Glaciology). Stimmt die Vermutung nicht, die echte Ursache suchen und in den Bericht schreiben, bevor gerechnet wird.
+
+1. **Größe je Abbruch.** Die Häufigkeit aus P102 bleibt und meint alle Abbrüche zusammen. Jeder bekommt eine Größe, viele kleine, wenige große, nach der Verteilung oben. Die Obergrenze kommt aus der Gletscherfläche dahinter.
+2. **Breite und Reichweite nach der Größe.** Kleine Abbrüche sind schmal und bleiben bald liegen, große sind breit und laufen weit. Die Breite aus KARTEN-S 8 gilt für die größten. Was keine Quelle hat, ist ANNAHME.
+3. **Nie am Ergebnis drehen.** Die Zahl der Toten ist nur die Gegenprobe, sie legt keinen Wert fest.
+4. **Gegenprobe an der Karte:** Annapurna 4.800 m (jetzt 50 % je Tag), Dhaulagiri 5.150 m (25 %), Kangchendzönga (18 %), Everest Eisbruch (10 %), Broad Peak 5.600 m (2,8 %), K2 Flaschenhals. Manaslu, Broad Peak und Everest 2014 müssen weiter in der Bahn einer großen Lawine liegen.
+5. **Die 44 eingetragenen Abbrüche** mit derselben Regel. Wo die Recherche sagt, dass die Route neben dem Eis verläuft (zum Beispiel „Links am Eisabbruch vorbei“, „Pfeiler rechts der Eisabbrüche“), nachsehen, ob der Abbruch im Gelände wirklich darüber liegt, sonst herausnehmen.
+6. **Alle Karten mit Eis neu,** auf den Lawinen von KARTEN-S 8. Werte dürfen hier auch sinken. Etappenblätter neu. Alte Spielstände laden weiter.
+7. **Gegenprobe im Spiel:** Everest und Annapurna je 200 Expeditionen, Anteil von Eis an den Toten vorher und nachher, nur berichten.
+
+Die zwei roten Prüfungen am Eiger bleiben für S4e. Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 9. Karten in Portionen hochladen.
+
+# KARTEN-S 10, warum am Manaslu so viele durch Lawinen sterben (Betreuer, 01.01.2027, 23:08, Chat G1)
+
+KARTEN-S 9 ist angenommen. Messung danach, je 150 Expeditionen (`berge --nur <Berg> --zahl 1 --expeditionen 150 --gemischt --wem Auftraggeber`), tote Mitglieder von 100 und häufigste Ursache: Annapurna 4,8 (echt 4, Lawine 93 %), **Manaslu 9,4 (echt 2,9, Lawine 87 %)**, oben nur 8 von 100 Leuten (echt 24). Mit denselben Regeln passt der eine Berg fast, der andere nicht.
+
+**Nur Ursache suchen und berichten. Nicht an der Häufigkeit drehen, nicht nach der Zahl der Toten einstellen.**
+
+1. **Wo und wann** sterben sie? Je Feld und Etappe, Tag, Schneelage, beim Lastentragen, im Lager oder am Gipfeltag, wie viele je Abgang.
+2. **Stimmt die Route?** Verlauf des Normalwegs (Japaner 1956) und der Lager gegen `recherche/`: Geht der echte Weg diesen Hängen aus dem Weg, stehen die Lager in echt woanders?
+3. **Stimmen die Hänge?** Größe, Steilheit, Breite und wie viele ein Feld treffen, Vergleich mit Annapurna, Cho Oyu und Dhaulagiri. Zählt ein Hang doppelt, oder kommt eine Lawine aus einer Richtung, aus der sie nicht kann?
+4. **Stimmt der Schnee?** Menge und Tage seit dem Schneefall für Monat und Gegend (`spiel/wetter/`, `WETTERWERTE_v2.md`).
+5. **Warten die Leute?** Sieht der Leiter die Gefahr und geht trotzdem, oder sieht er sie nicht? Das ist Sache von S4e, hier nur feststellen und mit Beispielen aufschreiben.
+6. **Danach dieselbe kurze Messung** für Dhaulagiri, Kangchendzönga, Nanga Parbat, Broad Peak, K2, Cho Oyu, Lhotse. Auffällige Berge mit denselben Fragen kurz ansehen.
+7. **Fehler in Karte oder Route gleich beheben,** wenn sie belegt sind. Alles andere als Vorschlag an S4e.
+
+Eigene Recherche im Netz ist nicht erlaubt, was die Quellen im Projekt nicht hergeben, kommt unter „Später nachsehen“. Bericht Abschnitt 10 in `verfahren/berichte/KARTEN_STELLEN.md`.

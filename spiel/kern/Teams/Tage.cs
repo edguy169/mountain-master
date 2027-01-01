@@ -29,7 +29,7 @@ public sealed partial class Gemeinschaft
                 int seile = _u.Fixseile.Anzahl, vor = x.Gipfel.Count; while (x.Heute <= heute && x.Stand == Expeditionsstand.Laeuft) x.Tag(); if (_u.Fixseile.Anzahl != seile) MerkeSeile(t); x.Ereignisse.Clear(); x.Meldungen.Clear();
                 // Wo heute jemand ging, liegt eine Spur
                 foreach (var l in x.Leute.Where(l => l.M.Lebt && l.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei) && l.Wo > 0).Select(l => l.Wo).Distinct()) if (t.Karte is { } k) Spur(k.Felder(0, Math.Min(l, k.Lager.Length - 1)), heute);
-                if (x.Gipfel.Count > vor) foreach (var o in Teams) if (o != t && SindKonkurrenten(t, o) && o.Tour is { } tour) foreach (var b in tour.Gruppen) if (b.Stand == Gruppenstand.Unterwegs && !b.WarOben) { foreach (var m in b.Lebende) m.Ziel = Leiterregeln.ErsteVerloren(m.Ziel, m.Ziel, false, true).Gipfel; tour.Melde(b, "berg.andere_waren_zuerst"); Bergtour.RedetNeu(b, Lagenart.NeueStelle); }
+                if (x.Gipfel.Count > vor) foreach (var o in Teams) if (o != t && SindKonkurrenten(t, o) && o.Tour is { } tour) foreach (var b in tour.Gruppen) if (b.Stand == Gruppenstand.Unterwegs && !b.WarOben) { foreach (var m in b.Lebende) m.Ziel = Leiterregeln.ErsteVerloren(m.Ziel, m.Ziel, false, true).Gipfel; tour.Melde(b, "berg.andere_waren_zuerst").Mit(("anderer", x.Leiter), ("leute", x.Gipfel[^1].Leute.Length), ("art", t.Art), ("was", "gipfel")); Bergtour.RedetNeu(b, Lagenart.NeueStelle); }
             }
         foreach (var f in Firmen)
         {

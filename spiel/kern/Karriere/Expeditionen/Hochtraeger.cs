@@ -14,7 +14,7 @@ public sealed partial class Expeditionsthema
         Faellig("expeditionen/hochtraeger", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) Aufgefallen(f, Wuerfle(f, v.Angabe == "legende")); });
         K.Fragen.BeiAntwort("expeditionen/hochtraeger", (q, wahl) => { if (!_entdeckt.Remove((int)q.Zahl, out int nr) || K.Kern.Kartei.Finde(nr) is not { } wer) return; if (wahl == 0) SteigtAuf(wer, q.Angabe.Split(' ').Select(s => int.Parse(s, System.Globalization.CultureInfo.InvariantCulture)).ToArray()); else K.Kern.Kartei.Entferne(wer); });
     }
-    private bool SpieltAmBerg(Fahrt f) => K.Seiten.SpieltAmBerg && K.SpielerLebt && f.Leute.Contains(K.Spieler) && !Firmenfahrt(f.Nr);
+    private bool SpieltAmBerg(Fahrt f) => K.Seiten.SpieltAmBerg && K.SpielerLebt && f.Leute.Contains(K.Spieler) && !FirmaVonSelbst(f);
 
     /// <summary>Infrage kommen nur Legenden mit 100 Punkten und außergewöhnliche Talente mit mindestens 50, beides einer von hundert. Ob der Leiter es merkt, hängt an seiner Führung. ANNAHME: Es passiert nach der halben Zeit am Berg.</summary>
     private void FaelltEinerAuf(Fahrt f, Expedition x)
@@ -43,7 +43,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Leitet der Spieler, wird er gefragt. Andere Leiter nehmen ihn immer auf.</summary>
     private void Aufgefallen(Fahrt f, Kletterer? wer)
     {
-        if (wer is null) return; wer.Hochtraeger = null; var team = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (!SelbstDran(f.Leiter)) { SteigtAuf(wer, team); return; }
+        if (wer is null) return; wer.Hochtraeger = null; var team = f.Leute.Where(K.Bestand.Lebt).OrderBy(w => w == f.Leiter ? 0 : 1).ToArray(); if (!SelbstDran(f.Leiter)) { SteigtAuf(wer, team); return; }
         _entdeckt[f.Nr] = wer.Nummer; K.Fragen.Stelle("expeditionen/hochtraeger", Text("frage_hochtraeger", ("wer", wer.Name), ("ziel", Berg(f.Ziel)), ("eis", wer[Faehigkeit.Eis]), ("hoehe", wer[Faehigkeit.Hoehe]), ("ausdauer", wer[Faehigkeit.Ausdauer])), new[] { Text("hochtraeger_ja"), Text("hochtraeger_nein") }, 0, 1, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', team), Anhaltegrund.Einladung);
     }
     /// <summary>
@@ -52,7 +52,7 @@ public sealed partial class Expeditionsthema
     private void SteigtAuf(Kletterer wer, int[] team)
     {
         K.Bestand.Nimm(wer, Personenart.Hochtraeger); K.Geld.BeginneMit(wer.Nummer, Geld.Berufe.Bergfuehrer, Math.Max(0, K.Geld.Konto(wer.Nummer))); foreach (int w in team) if (K.Bestand.Lebt(w)) { K.Beziehungen.LerntKennen(wer.Nummer, w, Kennenlernort.Tour); foreach (var (a, b) in new[] { (wer.Nummer, w), (w, wer.Nummer) }) K.Beziehungen.Aendere(a, b, R.TruppeV - K.Beziehungen.Vertrauen(a, b), R.TruppeS - K.Beziehungen.Sympathie(a, b)); }
-        Melde(new HochtraegerAufgestiegen(wer.Nummer)); if (team.Contains(K.Spieler) && K.SpielerLebt && !SelbstDran(team[0])) Sage(Text("hochtraeger_dabei", ("wer", wer.Name)), wer.Nummer);
+        if (team.Length > 0) K.Beziehungen.HatEntdeckt(team[0], wer.Nummer); Melde(new HochtraegerAufgestiegen(wer.Nummer)); if (team.Contains(K.Spieler) && K.SpielerLebt && !SelbstDran(team[0])) Sage(Text("hochtraeger_dabei", ("wer", wer.Name)), wer.Nummer);
     }
     /// <summary>Wer am Ende der Fahrt noch auf eine Antwort wartet, geht wieder nach Hause.</summary>
     private void SchreibeHochtraeger(System.Text.Json.Nodes.JsonObject teil) { if (_entdeckt.Count > 0) teil["entdeckt"] = new System.Text.Json.Nodes.JsonArray(_entdeckt.SelectMany(e => new System.Text.Json.Nodes.JsonNode?[] { e.Key, e.Value }).ToArray()); }

@@ -7,10 +7,10 @@ public static class Seitennamen
 {
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
-        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
-        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre";
+        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage", Staende = "staende",
+        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre", KarriereFrage = "karriere_frage", KarriereKredit = "karriere_kredit", KarriereBuecher = "karriere_buecher";
 
-    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend };
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Staende, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend, KarriereFrage, KarriereKredit, KarriereBuecher };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
     public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg, Abenteuer };
 }
@@ -109,7 +109,7 @@ public abstract class WerteSeite : Seite
 
     private void Fuehre(string art, JsonObject daten, Bruecke bruecke)
     {
-        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null; bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
+        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null, dazu = art == "start_fragen" ? null : Kern.InEinemZug(W.KarriereSchritt); bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
         if (weiter is null)
         {
             if (art == "start_fragen")
@@ -127,6 +127,8 @@ public abstract class WerteSeite : Seite
             Zeige(weiter);
             if (offen is not null) Zeige(offen);
         }
+        // In der Karriere kann die Welt etwas wollen, während man am Berg ist (WM-SEITEN)
+        if (dazu is not null && dazu != weiter && !(dazu == Kern.Ablauf.Offen)) Zeige(dazu);
         if (speichern) Kern.NachEntscheidung();
 
         void Zeige(string seite)
@@ -159,7 +161,7 @@ public sealed class Ablauf
     public void Gezeigt(string seite)
     {
         if (seite == Seitennamen.Rueckfrage) return;                         // danach geht es genau da weiter, wo man war
-        Offen = Seitennamen.Ueber.Contains(seite) && seite != Seitennamen.Menue ? seite : null;
+        Offen = Seitennamen.Ueber.Contains(seite) && seite is not (Seitennamen.Menue or Seitennamen.Staende) ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
         Seite = seite;

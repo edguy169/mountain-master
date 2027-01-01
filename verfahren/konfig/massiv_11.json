@@ -1829,5 +1829,58 @@
   "**Machapuchare, Hiunchuli, Annapurna Süd.** Die NASA misst dort nicht, die Gipfel sind auf ihre echte Höhe gezogen, die Wände darunter sind zu weich.",
   "**Fang.** Der Versuch der Italiener von 1979 steht in der Recherche bei der Annapurna II, liegt aber richtig an der Fang neben der Annapurna I.",
   "**Alte Basislager.** Die Gletscher sind eingesunken. Wo es die alte Höhe am richtigen Platz nicht mehr gibt, gilt der Platz (Basislager 1950 im Modell 4.077 statt 4.500 m, Machapuchare 1957 3.360 statt 3.960 m)."
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 7120 m, Route Südseite zum Sattel zur Annapurna III und Ostgrat, Erstbesteigung (Deutsche 1965)",
+   "linie": [
+    [
+     28.5897,
+     83.98258
+    ],
+    [
+     28.58952,
+     83.98278
+    ]
+   ],
+   "breite_m": 30,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 5650 m, Route Nordseite über den Dom und den Nordwestgrat, Erstbesteigung (Deutsche 1955)",
+   "linie": [
+    [
+     28.57155,
+     84.06076
+    ],
+    [
+     28.57119,
+     84.06097
+    ]
+   ],
+   "breite_m": 25,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 6410 m, Route Ostsattel und Ostgrat von Süden, Erstbesteigung (Briten aus Hongkong 1974)",
+   "linie": [
+    [
+     28.48753,
+     84.1996
+    ],
+    [
+     28.48681,
+     84.19958
+    ]
+   ],
+   "breite_m": 25,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Rund 1000 Fuß schmaler, morscher, beidseitig steiler Schneegrat mit Wechten zur großen Serac-Wand, Gelände nach Isherwood Schnee und Eis, kein Fels“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

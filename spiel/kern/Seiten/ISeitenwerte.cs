@@ -8,6 +8,8 @@ namespace MountainMaster.Kern.Seiten;
 /// </summary>
 public interface ISeitenwerte
 {
+    /// <summary>Läuft gerade eine geführte Übungstour der Kindheit, und wohin geht sie?</summary>
+    bool Uebungstour => false; string Uebungsziel => "";
     /// <summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
     void Bereite();
     /// <summary>Nein, wenn beim Start Dateien fehlten. Dann lässt sich keine Tour anfangen.</summary>
@@ -146,6 +148,12 @@ public interface ISeitenwerte
     /// <summary>Ja, solange man die Kindheit spielt oder den Jungen dafür baut.</summary>
     bool InKindheit { get; }
     string KindheitBeginnen(bool ganz);
+    /// <summary>Die Karriere ohne Kindheit, oder in derselben Welt mit jemand Neuem weiter (P22, P186). Danach baut man die eigene Figur.</summary>
+    string KarriereBeginnen(bool weiter);
+    /// <summary>Back auf der ersten Seite von New climber.</summary>
+    string NeuAbbrechen();
+    /// <summary>Ist der Tod in der Karriere endgültig (P22)? Gewählt wird es auf der Seite New career.</summary>
+    bool KarriereEndgueltig { get; set; }
     JsonObject Kindheitsseite();
     string KindheitAntwort(int nr);
     /// <summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>
@@ -161,6 +169,12 @@ public interface ISeitenwerte
     string KinderNachLaden(string gespeichert);
     /// <summary>Wohin Back und Next auf den Seiten vor der Tour führen, null wie sonst.</summary>
     string? KinderSeite(string von, bool weiter);
+    /// <summary>Dasselbe in der Karriere, null, wenn die Seite zu keiner Karriere gehört.</summary>
+    string? KarriereSeite(string von, bool weiter) => null;
+    /// <summary>Nach jedem Klick am Berg: Die Welt zieht nach. Gibt die Seite, die jetzt kommen muss, sonst nichts.</summary>
+    string? KarriereSchritt() => null;
+    /// <summary>Wo es nach dem Laden einer Karriere weitergeht, wenn keine Tour läuft.</summary>
+    string KarriereNachLaden(string gespeichert) => Seitennamen.Start;
     /// <summary>Was der Mentor auf dieser Seite zeigt, null ohne feste Tour.</summary>
     JsonObject? Lehrblatt(string seite);
     void KarteGedreht();
@@ -172,6 +186,8 @@ public interface ISeitenwerte
     JsonObject Zeituhr { get; }
     /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
     (string Name, string Ort) Standtitel { get; }
+    /// <summary>Der Name eines Bergs für die Liste der Spielstände, leer, wenn es ihn nicht mehr gibt.</summary>
+    string Bergname(string gebiet, string berg);
     /// <summary>„What happened after“, auf und wieder zu.</summary>
     void ZeigeDanach();
     string NachBericht();
@@ -215,8 +231,8 @@ public interface ISeitenwerte
     string RouteSuchen();
     string PackenAbbrechen();
     string FertigGepackt();
-    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
-    string? Routenname(string id);
+    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat. Steht sie auf mehreren Karten, gilt die genannte, sonst die gewählte.</summary>
+    string? Routenname(string id, string karte = "");
     /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>
     JsonObject Leiste(string seite);
     JsonObject EigenerKopf();

@@ -12,7 +12,7 @@
     }
     return [
       B.kopf(t('seite.karriere_titel'), null, 0, s('karriere', 'menue')),
-      h('main', '.haupt-ganz.karriere', null, [h('div', '.anfaenge', null, [wahl('kindheit', 'baum'), wahl('achtzehn', 'ende')]), B.fuss([], B.gross(t('allgemein.zurueck'), s('karriere', 'zurueck')))])
+      h('main', '.haupt-ganz.karriere', null, [h('div', '.anfaenge', null, [wahl('kindheit', 'baum'), wahl('erwachsen', 'beruf')]), h('div', '.todwahl', null, [h('span', '', null, t('seite.karriere_tod')), h('div', '.reiter.hell', null, [false, true].map(function (x) { return h('button', '', { an: d.endgueltig === x, bei: s('karriere', 'tod', { endgueltig: x }), merk: x ? 'tod_ja' : 'tod_nein' }, t(x ? 'seite.karriere_tod_endgueltig' : 'seite.karriere_tod_laden')); }))]), B.fuss([], B.gross(t('allgemein.zurueck'), s('karriere', 'zurueck')))])
     ];
   };
 
@@ -33,6 +33,7 @@
             d.zeilen.map(function (z) { return h('div', '.ergebniszeile', null, [h('span', '.name', null, z.name), h('span', z.art ? '.wert.' + z.art : '.wert', null, z.wert)]); })
           ]),
           d.eigene ? h('button', '.gross.haupt.lang.eigene', { bei: s(k, 'eigene'), merk: 'eigene' }, d.eigene) : null,
+          d.grund ? h('p', '.grund', { role: 'status' }, d.grund) : null,
           h('div', '.wege', null, d.antworten.map(function (a, i) {
             return i && d.tour ? h('button', '.klein.auslassen', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a) : h('button', d.antworten.length > 1 && !d.tour ? '.gross.lang' : '.gross.haupt.lang', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i, aus: !d.geht }, a);
           }).concat(d.zum_plan ? [h('button', '.klein.auslassen', { bei: s(k, 'plan'), merk: 'zum_plan' }, d.zum_plan)] : []))

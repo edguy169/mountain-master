@@ -31,7 +31,7 @@ public sealed partial class Spielwerte
             if (!_t.Laeuft || Ex is not { } x || _t.OhneRoute) return Array.Empty<Lagerplatz>(); var lage = x.Lage(_t.Ich); var aus = new List<Lagerplatz>();
             for (int i = 0; i < x.Lager.Count; i++)
             {
-                var l = x.Lager[i]; var b = lage.Lager[i]; var leute = x.Da.Where(p => p.Wo == i && !p.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == p.Nummer) == true)).Select(p => K(p.Nummer).Vorname).ToArray(); string wer = leute.Length > 3 ? string.Join(", ", leute.Take(3)) + " +" + (leute.Length - 3) : string.Join(", ", leute);
+                var l = x.Lager[i]; var b = lage.Lager[i]; var leute = x.Da.Where(p => p.Wo == i && !p.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == p.Nummer) == true)).Select(p => Rufname(p.Nummer)).ToArray(); string wer = leute.Length > 3 ? string.Join(", ", leute.Take(3)) + " +" + (leute.Length - 3) : string.Join(", ", leute);
                 if (i == 0) { if (wer.Length > 0) aus.Add(new(l.Feld, "", "", wer)); continue; }
                 string kg = l.MaterialKg >= 1 ? T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(l.MaterialKg)))) : "", essen = b.EssenTage >= 1 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "";
                 string art = b.Steht ? "lager" : kg.Length + essen.Length > 0 ? "depot" : "geplant"; aus.Add(new(l.Feld, art, string.Join(", ", new[] { Lagername(i), art == "geplant" ? T("seite.wand_geplant") : "", essen, kg }.Where(s => s.Length > 0)), wer));

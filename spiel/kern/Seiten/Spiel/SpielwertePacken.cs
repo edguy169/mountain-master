@@ -26,7 +26,7 @@ public sealed partial class Spielwerte
     {
         if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; if (_z.Packliste is not null && !_t.Laeuft) { _z.Gepackt.Remove(_z.GepacktFuer); while (_z.Gepackt.Count >= Packstaende) _z.Gepackt.Remove(_z.Gepackt.Keys.First()); _z.Gepackt[_z.GepacktFuer] = Packstand(); } if (!_t.Laeuft && _z.Gepackt.Remove(Packschluessel, out var schon)) { Hole(schon); return; } var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var (p, hoch) = Bedarf(); var liste = _kern.Lagerplaner.Packliste; double ration = _kern.Lagerregeln.RationKg;
         var packs = leute.Select(_ => new List<Packstueck>()).ToList(); var bleibt = new List<Packstueck>(); var gemeinsam = new List<Packstueck>();
-        foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
+        _z.Gepackte = _z.Teams[0].Leute.ToList(); if (InKarriere) PackeEigenes(p, packs, gemeinsam, bleibt); else foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
         {
             double je = z.Kg / z.Menge; bool eigen = z.Modell is not null && liste.Markt.Teil(z.Teil).FuerJeden && z.Menge == n && z.Teil != Teil.Seil;
             if (z.Modell is null) { var x = new Packstueck { Teil = z.Teil, Menge = z.Menge, Kg = z.Kg }; if (MitLagern && z.Teil != Kern.Packliste.Abseilhaken) bleibt.Add(x); else gemeinsam.Add(x); continue; }              // Fixseil und Haken zum Abseilen. Die Haken braucht man für den Rückweg, sie bleiben nie unten (Punkt 32)
@@ -70,16 +70,16 @@ public sealed partial class Spielwerte
         bool karte = AufTour || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
         var aus = new JsonObject
         {
-            ["auf_tour"] = AufTour,
+            ["auf_tour"] = AufTour, ["berg"] = InKarriere ? Bergname(Berg) : "",
             ["spalten"] = Liste(packs.Select((teile, i) =>
             {
-                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };
+                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : (Startort is var start && start == T("seite.spiel_ausgangspunkt") ? T("seite.spiel_bleibt_start") : T("seite.spiel_bleibt", ("ort", start))), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
         bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", _z.BergOffen ? Gebietsname(Gebiet) : Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
         aus["zeilen"] = AufTour || MitLagern || !_z.Flaschen || hoch <= _kern.Basislagerregeln.FlascheAb ? new JsonArray() : new JsonArray(Zeile("flaschenplan", "seite.packliste_flaschenplan", Flaschenwort(_z.Flaschenplan), Flaschenplaene.Select(Flaschenwort), Array.IndexOf(Flaschenplaene, _z.Flaschenplan)));
-        aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); return aus;
+        aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); aus["grund"] = AufTour ? "" : !Freigabe(Seitennamen.Packliste, "los") ? T("seite.pack_erst_verschieben") : Eigen && ZuLang ? T(Ferien ? "seite.pack_zu_lang_ferien" : "seite.pack_zu_lang") : ""; return aus;
     }
 
     private static readonly Entscheiden.Flaschenplan[] Flaschenplaene = { Entscheiden.Flaschenplan.AmGipfeltag, Entscheiden.Flaschenplan.AbHoehe, Entscheiden.Flaschenplan.NurImNotfall };
@@ -91,7 +91,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Weg ins Basislager und wer dort hinträgt. null, wenn sie kein Basislager haben, es dort keine Tiere gibt oder sie schon oben sind.</summary>
     private (Kern.Karriere.Anmarschauskunft Weg, Kolonne Kolonne)? AufDemAnmarsch()
     {
-        if (_t.Laeuft || !MitLagern || _kern.Karrierewelt is null || _kern.Karriereregeln is not { } r || !r.Berge.Alle.Any(b => b.Id == _z.Berg)) return null; var m = _kern.Marschregeln; var weg = Zielregeln.Von(r).Anmarsch(_z.Berg, _z.Jahr, false, m).Weg;
+        if (_t.Laeuft || !MitLagern || InKarriere || _kern.Karrierewelt is null || _kern.Karriereregeln is not { } r || !r.Berge.Alle.Any(b => b.Id == _z.Berg)) return null; var m = _kern.Marschregeln; var weg = Zielregeln.Von(r).Anmarsch(_z.Berg, _z.Jahr, false, m).Weg;
         return weg.Tier == Tragtier.Keins || weg.Gehtage <= 0 ? null : (weg, m.Kolonne(m.KgJeKopf * _z.Teams[0].Leute.Count, weg.Tier, _z.Tragtiere));
     }
     private JsonObject? Kolonnenseite()
@@ -114,10 +114,10 @@ public sealed partial class Spielwerte
     /// <summary>Aus der Packliste wird, was jeder wirklich dabeihat. Gegessen wird gemeinsam, egal wer das Essen trägt.</summary>
     private List<Spielkern.Rucksack> Gepackt()
     {
-        Packe(); var leute = _z.Teams[0].Leute; var p = _z.Packliste!; double essen = p.SkipLast(1).Sum(x => x.Where(y => y.Teil == Essen).Sum(y => y.Menge)) / leute.Count; var markt = _kern.Lagerplaner.Packliste.Markt;
+        Packe(); var leute = _z.Teams[0].Leute; var p = _z.Packliste!; var besitz = InKarriere ? Besitz() : new(); double essen = p.SkipLast(1).Sum(x => x.Where(y => y.Teil == Essen).Sum(y => y.Menge)) / leute.Count; var markt = _kern.Lagerplaner.Packliste.Markt;
         return leute.Select((nr, i) =>
         {
-            var a = new Ausstattung(); foreach (var x in p[i].Where(x => x.Modell.Length > 0)) a[x.Teil] = new Geraet(markt.Teil(x.Teil).Modelle.First(m => m.Id == x.Modell)) { Gekauft = _z.Jahr };
+            var a = new Ausstattung(); foreach (var x in p[i].Where(x => x.Modell.Length > 0)) a[x.Teil] = EigenesTeil(x, besitz, markt.Teil(x.Teil).Modelle.First(m => m.Id == x.Modell));
             return new Spielkern.Rucksack(nr, a, p[i].Sum(x => x.Kg), essen);
         }).ToList();
     }

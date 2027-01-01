@@ -30,7 +30,7 @@ internal static class Beziehungsprobe
     }
 
     /// <summary>Die Seite fragt den Spieler wirklich, sonst gilt sofort der Vorschlag.</summary>
-    internal sealed class Fragend : SeitenPlatzhalter { public override bool FragtSpieler => true; }
+    internal sealed class Fragend : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; }
 
     public const string Eiger = "OBJ_ALPS_BERNESE_ALPS_EIGER", Everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
 

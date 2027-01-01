@@ -23,8 +23,8 @@ public sealed class GanzeKindheit : IDisposable
     private void Pruefe()
     {
         string t = Werte.ToJsonString() + Lehre?.ToJsonString(); foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "karriere_", "entscheiden.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {x} {t[Math.Max(0, t.IndexOf("\"" + x, StringComparison.Ordinal))..][..Math.Min(80, t.Length - Math.Max(0, t.IndexOf("\"" + x, StringComparison.Ordinal)))]}");
-        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
-        if (_aus is not null && Hier is Seitennamen.AmBerg or Seitennamen.Kindheit) _aus?.WriteLine($"  [{Hier}] {Werte["titel"]} | {(Hier == Seitennamen.AmBerg ? Werte["leiste"]!["datum"] + " " + Werte["leiste"]!["uhr"] + " " + Werte["leiste"]!["ort"] + " " + Werte["leiste"]!["wetter"] + " | " + Werte["text"] + " " + string.Join(" ", Werte["zitate"]!.AsArray().Select(z => z!["text"])) + " {" + string.Join(", ", Werte["leute"]!.AsArray().Select(l => l!["name"] + " " + l["text"])) + "}" : string.Join(" / ", Werte["text"]!.AsArray().Select(z => z!.GetValue<string>())))}");
+        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben, " + System.Text.RegularExpressions.Regex.Match(t, ".{0,120}\\{[a-z_]+\\}.{0,40}").Value);
+        Gesehen?.Invoke(this); if (_aus is not null && Hier is Seitennamen.AmBerg or Seitennamen.Kindheit) _aus?.WriteLine($"  [{Hier}] {Werte["titel"]} | {(Hier == Seitennamen.AmBerg ? Werte["leiste"]!["datum"] + " " + Werte["leiste"]!["uhr"] + " " + Werte["leiste"]!["ort"] + " " + Werte["leiste"]!["wetter"] + " | " + Werte["text"] + " " + string.Join(" ", Werte["zitate"]!.AsArray().Select(z => z!["text"])) + " {" + string.Join(", ", Werte["leute"]!.AsArray().Select(l => l!["name"] + " " + l["text"])) + "}" : string.Join(" / ", Werte["text"]!.AsArray().Select(z => z!.GetValue<string>())))}");
     }
     public void Klick(string art, params (string, JsonNode)[] daten) => Klick(Hier, art, daten);
     public void Klick(string von, string art, params (string, JsonNode)[] daten)
@@ -73,7 +73,7 @@ public sealed class GanzeKindheit : IDisposable
             case Seitennamen.Linie: Zeichne(); break;
             case Seitennamen.Planung: Klick("zurueck"); break;
             case Seitennamen.Frage: Klick("antwort", ("nr", 0)); break;
-            case Seitennamen.Bericht: _wartet = 0; if (_brav && Kern.Kindheit?.Lehrtour is { Plan: { Id: not ("11" or "16"), Frei: false } } fest) Ist.Wahr(!Werte.ToJsonString().Contains(Kern.Texte.Hole("szene.ausgang_umgekehrt").Trim('.'), StringComparison.Ordinal), $"Tour {fest.Plan.Id}: oben und wieder unten, im Bericht steht {Werte["zeilen"]!.ToJsonString()}"); if (Kern.Kindheit?.Lehrtour is null && L("zeilen").Any(z => z!["art"]!.GetValue<string>() == "ok")) EigeneOben++; Klick("neue_tour"); break;
+            case Seitennamen.Bericht: _wartet = 0; if (_brav && Will.Count == 0 && Kern.Kindheit?.Lehrtour is { Plan: { Id: not ("11" or "16"), Frei: false } } fest) Ist.Wahr(!Werte.ToJsonString().Contains(Kern.Texte.Hole("szene.ausgang_umgekehrt").Trim('.'), StringComparison.Ordinal), $"Tour {fest.Plan.Id}: oben und wieder unten, im Bericht steht {Werte["zeilen"]!.ToJsonString()}"); if (Kern.Kindheit?.Lehrtour is null && L("zeilen").Any(z => z!["art"]!.GetValue<string>() == "ok")) EigeneOben++; Klick("neue_tour"); break;
             case Seitennamen.Blatt or Seitennamen.Profil or Seitennamen.Menue: Klick("schliessen"); break;
             case Seitennamen.Packliste when Kern.Werte.TourLaeuft: Klick("zurueck"); break;
             case Seitennamen.Packliste: Packe(); break;
@@ -131,6 +131,10 @@ public sealed class GanzeKindheit : IDisposable
             default: Klick("zurueck"); break;
         }
     }
+    /// <summary>Diese Knöpfe nimmt er, wenn sie dastehen, als Tour_Lektion_Knopf.</summary>
+    public HashSet<string> Will { get; } = new();
+    /// <summary>Sieht jede Seite, die gezeigt wird.</summary>
+    public Action<GanzeKindheit>? Gesehen { get; set; } public string Gezeigt => Hier;
     private void Merk(string was) => Gemacht.Add($"{Hier}/{was}");
     private void Berg()
     {
@@ -138,7 +142,7 @@ public sealed class GanzeKindheit : IDisposable
         if (Kern.Kindheit?.Lehrtour is { Jetzt: { }  lj, Plan.Frei: false } lt && Kern.Bergtour is { } bt) { var g = bt.Gruppen[0]; Ist.Wahr(bt.Gruppen.Count == 1 && g.Lebende.Count() == g.Leute.Count, "alle sind zusammen und leben"); foreach (var mensch in g.Leute) Ist.Wahr(Koerperregeln.Schlimmste(mensch.Koerper) <= Stufe.Leicht, $"Tour {lt.Plan.Id}: höchstens leicht verletzt"); if (lj.Wo == Lektionsort.Oben) Ist.Wahr(g.WarOben, $"Tour {lt.Plan.Id}: oben, aber nicht am Ziel"); if (lt.Plan.Alter < 14) Ist.Gleich(g.Beginn.Date, g.Jetzt.Date, $"Tour {lt.Plan.Id}, {lj.Id}: am selben Tag"); }
         if (Lehre is { } l && l["wartet"]!.GetValue<bool>()) { Ist.Wahr(L("wahl").All(w => !w!["geht"]!.GetValue<bool>()), "erst drehen"); Merk("gedreht"); Klick(Seitennamen.Lehre, "gedreht"); return; }
         if (!_brav) { if (Zufall(60) == 0 && Lehre is not null) { Klick(Seitennamen.Lehre, "ueberspringen"); return; } if (Zufall(12) == 0) { Klick(new[] { "ich", "ganze_tour", "rucksaecke", "menue", "umplanen", "seite" }[Zufall(5)]); return; } }
-        var wahl = L("wahl").Where(w => w!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(wahl.Count > 0, "kein Knopf auf der Seite, Sackgasse"); var x = _brav ? wahl.FirstOrDefault(w => w!["art"]!.GetValue<string>().Length == 0) ?? wahl[0]! : wahl[Zufall(wahl.Count)]!; Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[x["nr"]!.GetValue<int>()].Id}" : x["name"]!.GetValue<string>()); Klick("wahl", ("nr", x["nr"]!.GetValue<int>()));
+        var wahl = L("wahl").Where(w => w!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(wahl.Count > 0, "kein Knopf auf der Seite, Sackgasse"); var x = Will.Count > 0 && Kern.Kindheit?.Lehrtour is { Jetzt: { } sw } tw && wahl.FirstOrDefault(w => Will.Contains($"{tw.Plan.Id}_{sw.Id}_{tw.Knoepfe[w!["nr"]!.GetValue<int>()].Id}")) is { } gewollt ? gewollt : _brav ? wahl.FirstOrDefault(w => w!["art"]!.GetValue<string>().Length == 0) ?? wahl[0]! : wahl[Zufall(wahl.Count)]!; Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[x["nr"]!.GetValue<int>()].Id}" : x["name"]!.GetValue<string>()); Klick("wahl", ("nr", x["nr"]!.GetValue<int>()));
     }
     public void Dispose() { _s.Dispose(); try { Directory.Delete(_ordner, true); } catch (IOException) { } }
 
