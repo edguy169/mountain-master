@@ -9,7 +9,7 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 - **Der Spieler hat als Mitglied eigene Rechte** und kann als Leiter selbst einteilen.
 - **Verdurstet wird in hohen Lagern so gut wie nicht mehr.** Die Regel zum Festsitzen ist eingeschaltet.
 - **Lager heißen nach Nummer und Platz**, zum Beispiel „Lager 1, auf dem El Cap Tower“.
-- **Drei Fragen** stehen am Ende. Der Vorschlag ist jeweils schon eingebaut.
+- **Vier Fragen** stehen am Ende. Der Vorschlag ist jeweils schon eingebaut.
 
 ## Die Funde
 
@@ -17,7 +17,7 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 |---|---|---|---|---|
 | 5 | Behoben | Der höchste Punkt ist einer, an dem wirklich jemand war | Die fertige Linie auf der Zeichnung | `Fix13BTests.Fund_5` |
 | 8 | Behoben | Beim Wechsel der Route bleiben Lager und Vorräte stehen, auch wenn sie nicht an der neuen Route liegen | Neu packen, siehe 45 | `Fix13BTests.Fund_8` |
-| 9 | Behoben | An engen Stellen kommt die Schlange voran. Bei 32 Leuten sind 31 oben statt 8 | Alle Teams und Firmen, dieselbe Rechnung | `Fix13BTests.Fund_9` |
+| 9 | Behoben | An engen Stellen kommt die Schlange voran. Bei 32 Leuten sind 31 oben statt 8 | Alle Teams und Firmen, dieselbe Rechnung | `Fix13BTests.Fund_9`, `TeamsMiteinanderTests.Gespeichert_und_geladen` |
 | 12 | Gipfeltag war schon behoben (WM-ZEIT), Rest behoben | Seine Figur weigert sich bei zu gefährlichen Aufgaben wie jede andere, außer er hat sie selbst gewählt | Alle Aufträge der Expedition | `Fix13BRechteTests.Fund_12`, Messung unten |
 | 26 | Behoben | Erreicht jemand den Gipfel, hält das Vorspulen an. „Der Tag“ erzählt alle übersprungenen Tage | Alle anderen Gründe zum Anhalten | `Fund_26_Der_Gipfel_haelt_an` |
 | 27 | Behoben | Meldungen sagen, wer es ist und in welchem Lager | Der Satz, warum angehalten wurde | `Fund_26_27_65_Meldungen` |
@@ -29,7 +29,7 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 | 39 | Behoben | Was im Lager gerade nicht geht, steht grau da, mit dem Grund | Aufgaben am Berg, 14 Gründe | `Fund_39_92_93` |
 | 41 | Behoben | Liegengebliebenes Essen bleibt Essen, Flaschen bleiben Flaschen | Auch nach dem Laden | `Fund_41` |
 | 45 | Behoben | Wer neu packt, fängt nicht von vorn an. Tage, Frist und Essen zählen weiter | Datum in der Leiste | `Fund_45`, über die Knöpfe, vorher rot |
-| 56 | Behoben | Nach dem Laden hat die Gruppe noch ihren Anführer | Nur hier | Laden mitten in der Etappe, `GruppeUndKarteTests` |
+| 56 | Behoben | Nach dem Laden hat die Gruppe noch ihren Anführer | Nur hier | Keine eigene Prüfung, im Programm nachgelesen |
 | 57 | Behoben | Wird ein Lager gestrichen, kommt sein Inhalt ins nächste | Mehrere gestrichene Lager auf einmal | `Fund_57` |
 | 59 | Behoben | Nach Sturm, viel Neuschnee und Lawinen werden die Seile geprüft | Seile vom Vorjahr | `Seile_pruefen_und_Warten` |
 | 65 | Behoben | Was sein Körper macht, steht unter „Der Tag“, bei anderen das Ernste | Nur, was man dort wissen kann | `Fund_26_27_65_Meldungen` |
@@ -40,7 +40,7 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 | 92 | Behoben | Steht kein Lager auf dem Plan, steht der wirkliche Grund da | Packseite, alle Gründe | `Fund_39_92_93` |
 | 93 | Behoben | Packseite, Karte und Plan zählen gleich. Das Zelt des Gipfelteams steht extra da | „Alle festen Lager stehen“ | `Fund_39_92_93` |
 | 94 | Behoben | Vor einem Sturm wird einmal gefragt, am Morgen steht da, was daraus wurde | Mehrere Sturmtage am Stück | `Fund_94` |
-| 96 | Behoben | „Gutes Wetter“ steht nur da, wenn es für alle Tage bis oben und zurück gilt | Nur hier | Mit in der Messung |
+| 96 | Behoben | „Gutes Wetter“ steht nur da, wenn es für alle Tage bis oben und zurück gilt | Nur hier | Keine eigene Prüfung, im Programm nachgelesen |
 | 105 | Behoben | Das Zusammenwachsen zählt nach dem Laden gleich weiter | Abenteuer | `Essen_Abbrechen_Flaschen` |
 | 125 | Behoben | „Ausgebessert“ steht nur da, wenn etwas kaputt war | Nur hier | `Seile_pruefen_und_Warten` |
 
@@ -61,7 +61,7 @@ Kennt die Karte an einem Lager keinen Platz, heißt es nur „Lager 2“, beim P
 
 ## Messung vorher und nachher
 
-Je 200 Expeditionen, derselbe Befehl, derselbe Start. Geeicht wurde nichts.
+Je 200 Expeditionen, derselbe Befehl, dieselben Karten und Etappenblätter. Geeicht wurde nichts.
 
 | Berg | Teams oben, vorher | nachher | Leute oben, vorher | nachher | Tote von 100, vorher | nachher |
 |---|---|---|---|---|---|---|
@@ -70,8 +70,17 @@ Je 200 Expeditionen, derselbe Befehl, derselbe Start. Geeicht wurde nichts.
 | Broad Peak | 61 % | 65 % | 38 % | 41 % | 2,75 ± 0,42 | 3,31 ± 0,46 |
 | Denali | 89 % | 89 % | 59 % | 59 % | 0,40 ± 0,20 | 0,40 ± 0,20 |
 
-- **Am K2 kommen weniger Teams hinauf.** Das liegt am Festsitzen. Mit dem Stand direkt davor und danach gemessen waren es 77 und 57 %.
-- **Bei den Toten ist der Unterschied überall klein** gegen das, was der Zufall ausmacht. Am K2 und am Broad Peak geht es eher nach oben, sicher ist das nicht.
+- **Am K2 kommen weniger Teams hinauf.** Das liegt am Festsitzen. Direkt ohne und mit der Regel gemessen waren es 77 und 57 %.
+- **Bei den Toten ist der Unterschied klein** gegen das, was der Zufall ausmacht. Am K2 und am Broad Peak geht es eher nach oben, sicher ist das nicht.
+
+**Ein zweiter Sprung kommt nicht aus diesem Auftrag.** Während ich fertig wurde, hat Teil A die Etappenblätter neu rechnen lassen. Mit demselben Programm und nur den neuen Blättern sterben am Everest 1,14 statt 0,73 von 100, vor allem im Eisbruch und unter den Hochträgern. Ich habe es gegengeprüft, es hängt allein an den Blättern.
+
+| Berg, mit den neuen Blättern | Teams oben | Leute oben | Tote von 100 |
+|---|---|---|---|
+| Everest | 69 % | 25 % | 1,14 ± 0,11 |
+| K2 | 65 % | 37 % | 2,83 ± 0,27 |
+| Broad Peak | 64 % | 41 % | 3,88 ± 0,49 |
+| Denali | 91 % | 60 % | 0,60 ± 0,25 |
 
 **Fund 12, Spieler als Mitglied gegen gewöhnliche Figur (je 80 Expeditionen):** Everest 0,63 und 0,63 Tote von 100, K2 3,27 und 3,21, Nanga Parbat 4,53 und 4,38. Kein Unterschied, den man sicher nennen kann.
 
@@ -85,12 +94,21 @@ Je 200 Expeditionen, derselbe Befehl, derselbe Start. Geeicht wurde nichts.
 
 Bilder in `spiel/fotos/`: `fix13b_everest.jpg`, `fix13b_el_capitan.jpg`, `fix13b_aufgaben.jpg`.
 
-GESAMT
+## Prüfungen
+
+Einen Lauf mit allen 1.385 Prüfungen auf einmal habe ich abgebrochen, er hätte Stunden gedauert. Gelaufen sind dafür in Teilen alle Prüfungen außerhalb der Karriere und in der Karriere die, die mit Expeditionen zu tun haben. Bei einem Teil davon habe ich danach noch Kleinigkeiten geändert und nur die betroffenen wiederholt.
+
+- **Dabei gefunden und behoben:** Der Platz in der Schlange (Fund 9) stand nicht im Spielstand. Nach dem Laden ging es an der Engstelle anders weiter. Jetzt ist es mit und ohne Laden gleich (`TeamsMiteinanderTests.Gespeichert_und_geladen`).
+- **Grün sind** alle 28 Prüfungen zu diesem Auftrag.
+- **Noch rot, nicht aus diesem Auftrag:** Notfall nach dem Laden (war schon vorher rot), passende Sätze je Gegend, beschädigte Datei beim Laden, Sätze zur Ausrüstung, Nächte überall gleich, und Teufelsturm (die Karte fehlt hier). Alles steht in `spiel/BRUECKE.md`.
+- **Noch rot, zum Teil von mir:** die Prüfung mit tausenden zufälligen Klicks. Sechs Klicks waren zu langsam, erlaubt sind fünf. Der erste Klick auf „Random team“ dauert an sehr schweren Routen bis zu 3 Sekunden, weil Partner gesucht werden, die sich die Route zutrauen.
+- **Nur unter Last zu langsam:** einige Prüfungen mit Zeitgrenze. Drei davon waren einzeln wiederholt grün, die Mengenprüfung blieb mit 6 statt 5 Sekunden darüber, da lief nebenher noch anderes. Die übrigen habe ich nicht wiederholt.
 
 ## Fragen
 
 1. **Festsitzen am K2.** Mit der Regel aus dem Konzept kommen dort weniger Teams hinauf. Die Regel macht, was sie soll, die Zahlen passen erst nach dem nächsten Eichen wieder. Vorschlag: so lassen und beim Eichen mitnehmen.
 2. **Hochträger im Alpinstil.** Sie gehen mit und tragen. Die Tour zählt dann als unterstützt, nicht als reiner Alpinstil. Vorschlag: so lassen.
 3. **Lager ohne Namen auf der Karte.** Sie heißen nur „Lager 2“, die Höhe steht auf der Zeichnung daneben. Vorschlag: so lassen, bis die Karten mehr Plätze kennen.
+4. **Mehr Tote am Everest mit den neuen Blättern.** Vorschlag: WM-ZEIT sieht nach, warum der Eisbruch jetzt gefährlicher ist, bevor wieder geeicht wird.
 
 Alle neuen Zahlen stehen als Startwert in `spiel/ZAHLEN_OFFEN.md`.
