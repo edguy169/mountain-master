@@ -10,5 +10,5 @@
 4. **Wo das Spiel still für den Spieler entscheidet,** obwohl es eine echte Wahl wäre, ist es ein Fund, auch wenn das Konzept es nicht ausdrücklich sagt. Dann als Vorschlag.
 5. **Lücken der Liste:** Stichprobe, ob Regeln der World Mode Kapitel im Konzept in der Liste fehlen, und nachtragen.
 
-**Aufteilung:** Prüfer 1 nimmt K1 bis K331 (RED3-K), Prüfer 2 K332 bis K669 (RED4-K). Zweig `redwm`, vorher den neuesten Stand von main hineinholen und die Stelle im Bericht nennen.
+**Aufteilung:** Prüfer 1 nimmt K1 bis K331 (RED3-K), Prüfer 2 K332 bis K669 (RED4-K). Zweig `redwm`, fester Stand, Commit 307b44a2 (main vom 01.01.2027, 22:52). main nicht hineinholen.
 **Bericht:** `spiel/BERICHT_REDWM_K1.md` und `_K2.md`, Schwere A, B, C, Regel, was fehlt, was der Spieler merkt, Nachweis, Vorschlag.
