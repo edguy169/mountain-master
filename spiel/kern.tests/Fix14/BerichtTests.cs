@@ -48,6 +48,23 @@ public static class Fix14BerichtTests
         foreach (var (uhr, d, h) in new[] { (23.4, 0, 23), (23.5, 1, 0), (0.2, 0, 0), (24.0, 1, 0), (12.5, 0, 13) }) Ist.Gleich((tag.AddDays(d), h), Formate.Gerundet(tag, uhr), "gerundet " + uhr);
     }
 
+    /// <summary>Punkt 9: Der höchste Punkt liegt nie unter dem, was unterwegs zu sehen war. Geprüft nach jeder Entscheidung, nicht erst am Ende.</summary>
+    [Pruefung]
+    public static void Der_hoechste_Punkt_liegt_nie_unter_dem_was_man_sah()
+    {
+        int mal = 0; for (int saat = 1; saat <= 16; saat++)
+        {
+            using var s = new Spieler(null, saat); SpielstandSeitenTests.GeheLos(s, 0); var wuerfel = new Random(saat); var g = s.Kern.Gelaende!; int ich = s.Kern.Bergtour!.Gruppen[0].Leute.First(l => l.Spieler).Nummer; double gesehen = 0;
+            for (int i = 0; i < 60 && s.Kern.Werte.TourLaeuft && s.Kern.Ablauf.Seite == "berg"; i++)
+            {
+                gesehen = Math.Max(gesehen, g.Z[s.Kern.Bergtour!.Gruppen.First(x => x.Leute.Any(l => l.Nummer == ich)).Feld]); if (s.Kern.Szenen!.Bericht().FirstOrDefault(z => z.Art == "hoechster") is { } h) { string wert = s.Kern.Texte.Hole(h.Wert); double m = double.Parse(new string(wert.TakeWhile(c => char.IsDigit(c) || c == ',').Where(char.IsDigit).ToArray()), System.Globalization.CultureInfo.InvariantCulture); mal++; Ist.Wahr(m >= gesehen - 1, $"Saat {saat}, Schritt {i}: im Bericht {wert}, gesehen {gesehen:0} m"); }
+                if (s.Kern.Ablauf.Offen is { } o) { if (o == "frage") s.Sende("frage", "antwort", O("nr", 0)); else break; continue; }
+                var w = s.Werte("berg")["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToArray(); s.Sende("berg", "wahl", O("nr", w[wuerfel.Next(4) > 0 ? 0 : wuerfel.Next(w.Length)]!["nr"]!.DeepClone()));
+            }
+        }
+        Console.WriteLine($"       {mal} mal verglichen"); Ist.Wahr(mal > 25, "oft genug verglichen");
+    }
+
     /// <summary>Fund 61: Auch in einem Lagernamen steht die Höhe in den gewählten Einheiten.</summary>
     [Pruefung]
     public static void Hoehen_in_Lagernamen_folgen_den_Einheiten()

@@ -454,6 +454,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .berg3d .zeituhr { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: baseline; gap: 16px; padding: 6px 18px; border-radius: 4px; background: rgba(24, 29, 33, 0.88); border: 1px solid var(--rand); font-size: 16px; white-space: nowrap; } .berg3d .zeituhr[hidden] { display: none; } .berg3d .zeituhr strong { font-size: 26px; font-variant-numeric: tabular-nums; } .berg3d .zeituhr .art-ok { color: #9CC58A; } .berg3d .zeituhr .art-achtung { color: var(--achtung); }
 .berg3d .legende { position: static; flex: none; }
 .berg3d .legende > span { flex: none; }
+[data-steht="bericht"] .legende { padding: 0 12px; gap: 6px; font-size: 14px; letter-spacing: -0.1px; }
 .seilmuster { width: 26px; height: 3px; border-radius: 2px; background: #F4D133; align-self: center; }
 .berg3d .ort.art-zone { background: rgba(24, 29, 33, 0.6); font-size: 14px; font-style: italic; }
 .papier.zone { flex: none; }

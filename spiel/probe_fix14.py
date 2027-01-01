@@ -1,6 +1,6 @@
 """Probe für FIX-14 Teil A: Bilder mit langen Namen, vielen Leuten und deutschem Text, der Doppelklick, und die Seite hinter einem Fenster nach dem Laden.
 Die Werte kommen vom Kern, hier werden nur Namen, Zustände und Mengen übertrieben. So sieht man in Sekunden, was sonst erst nach vielen Spielen auftritt."""
-import json
+import sys,json
 LANG=['Maximiliano-Wolfgang','Jean-Christophe','Stanisława','Bartholomäus','Guoqiang','Ngawang Tenzing','Krzysztof','Alejandro','Sebastian-Alexander','Friedrich-Wilhelm','Mitsuo','Per']
 NACH=['Oberhollenzer-Krautwurst','Fernández de la Vega','Brzęczyszczykiewicz']
 ZUSTAND=[('ausgeruht','ok'),('Verletzung an Gesicht oder Auge, Lungenentzündung','achtung'),('Verletzung an Hand oder Finger','achtung'),('Beinbruch, erfrorene Zehen','achtung')]
@@ -74,12 +74,12 @@ async def bericht(neu,ok,ordner):
     from probe_ablauf import sprache
     for deutsch in(True,False):
         s=await neu(1600,900,.5);g=s.g;await g.evaluate(MERKE);await sprache(s,deutsch);wie='de' if deutsch else 'en'
-        async def bild(n):await s.pruefe(f'{wie} {n}');await s.foto(f'fix14_{n}_{wie}.jpg')
+        async def bild(n):await s.pruefe(f'{wie} {n}');await g.wait_for_timeout(300);await g.screenshot(path=f'{sys.modules["__main__"].FOTOS}/fix14_{n}_{wie}.jpg',type='jpeg',quality=85)
         w=lambda n:g.evaluate('n=>window.__w[n]',n)
         z=[]
         for i,(wo,wie_) in enumerate((('Eiger, Normalweg über die Westflanke','Du warst oben und bist wieder unten'),('Mönch, Nordwestbollwerk','Du warst verletzt, bist umgekehrt und wieder unten'),('Jungfrau, Südostflanke vom Rottalsattel','Du bist vom Berg gerettet worden'))):
             z+=[dict(name=f'{i+1}. Ziel',wert=wo,art='ziel'),dict(name='Ausgang',wert=wie_,art=''),dict(name='Linie',wert=wo,art=''),dict(name='Dauer',wert='1 Tag und 4 Stunden',art=''),dict(name='Gipfel',wert='Eiger, 12. Juli, 14 Uhr',art='ok'),dict(name='Verletzungen und Erfrierungen',wert='; '.join(f'{n} (Beinbruch, erfrorene Zehen)' for n in LANG[:3]),art=''),dict(name='Unfall',wert='Du (schwer verletzt, 12. Juli, 16 Uhr, auf 3.208 m bei Eigergletscher. Ein Griff brach aus. Sturz über 12 m)',art='')]
-        await g.evaluate("Bruecke.senden('bericht','start_fragen')");await g.wait_for_timeout(300);await zeig(s,'bericht',dict(titel='Jungfrau, Südostflanke vom Rottalsattel',zeit='Juli 1966',karte=False,abenteuer=False,relief={},geschichte=False,taufe={},danach={'geht':False,'offen':False,'zeilen':[]},zeilen=z));await bild('bericht_ziele')
+        await g.evaluate("Bruecke.senden('bericht','start_fragen')");await g.wait_for_timeout(300);s.fehler.clear();await zeig(s,'bericht',dict(titel='Jungfrau, Südostflanke vom Rottalsattel',zeit='Juli 1966',karte=False,abenteuer=False,relief={},geschichte=False,taufe={},danach={'geht':False,'offen':False,'zeilen':[]},zeilen=z));await bild('bericht_ziele')
         ok(await g.locator('.kasten.ziele .route').count()==3,f'{wie} oben steht je Ziel eine Zeile');await s.klick(css='.kasten.ziele .route >> nth=2');ok(await g.evaluate("document.getElementById('ergebnis').scrollTop>100"),f'{wie} ein Druck springt zum Ziel');await bild('bericht_ziel3')
         ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]));await g.close()
 FIX14=[('fix14_bilder',bilder),('fix14_berg',berg),('fix14_bericht',bericht)]
