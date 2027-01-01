@@ -87,7 +87,7 @@ class Seite:
         await s.berg();await s.g.evaluate(RUHE)      # das Betreten einer Gegend hat seine eigene Grenze
         ms=await s.g.evaluate("""([c,n])=>new Promise((f,r)=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();setTimeout(()=>r(new Error('nach '+c+' kommt nicht '+n+', sondern '+document.body.getAttribute('data-steht'))),40000);document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
         zeiten.append((ms/1000,nach,css))
-    async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
+    async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht:not(.wartet)")].every(e=>e.querySelector("img"))',timeout=120000)
     async def text(s,css):return (await s.g.locator(css).first.inner_text()).strip()
     async def pruefe(s,was):
         a=await s.g.evaluate(PRUEF);ok(not a,f'{was}, nichts abgeschnitten oder übereinander'+(''.join('\n       '+x for x in a[:12]) if a else ''))
@@ -114,7 +114,7 @@ async def main():
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
             kern.seiten=[g];await g.goto(ADRESSE+'spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
-            if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
+            if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_','wm_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
             try:await f(functools.partial(neu,kern),ok,ordner)
             except Exception as e:

@@ -345,7 +345,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | New career, wie man anfängt | `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
+| `werte` | New career, wie man anfängt | `endgueltig` (wahrheit, ja, wenn der Tod endgültig ist und das Spiel von selbst speichert (P22)), `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
 
 Die Seite schickt als Auswahl
 
@@ -355,6 +355,8 @@ Die Seite schickt als Auswahl
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `kindheit` | Mit vier Jahren anfangen (Antwort zeige) | keine |
 | `achtzehn` | Gleich mit 18 anfangen (Antwort zeige) | keine |
+| `erwachsen` | Ohne Kindheit mit 18 bis 23 anfangen, aus jedem Land (Antwort zeige) | keine |
+| `tod` | Ist der Tod endgültig? (Antwort werte) | `endgueltig` (wahrheit, ja oder nein) |
 | `zurueck` | Back (Antwort zeige) | keine |
 
 ### Seite `kindheit`

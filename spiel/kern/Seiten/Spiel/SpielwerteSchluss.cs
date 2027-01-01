@@ -52,7 +52,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["art"] = tot ? "tot" : frage ? "szene" : "rueckblick", ["titel"] = T("karriere_kindheit.alter", ("alter", k.Alter)), ["zeit"] = frage ? Fmt.MonatJahr(4, Weltjahr.Erstes) : "", ["bild"] = frage ? "treffen" : "ende", ["text"] = Texteliste(text),
-            ["antworten"] = Texteliste(frage ? new[] { T("karriere_kindheit.t18_ansehen"), T("karriere_kindheit.t18_nein") } : new[] { T("karriere_kindheit.zum_start") }), ["tour"] = frage, ["zeilen"] = frage ? new JsonArray() : Rueckblick(k), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true,
+            ["antworten"] = Texteliste(frage ? new[] { T("karriere_kindheit.t18_ansehen"), T("karriere_kindheit.t18_nein") } : new[] { T(tot ? "karriere_kindheit.zum_start" : "karriere_kindheit.in_die_welt") }), ["tour"] = frage, ["zeilen"] = frage ? new JsonArray() : Rueckblick(k), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true,
         };
     }
     /// <summary>Was aus dem Jungen geworden ist.</summary>
