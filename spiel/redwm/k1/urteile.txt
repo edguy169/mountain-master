@@ -65,3 +65,31 @@
 225|ja|—|Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs).
 327|ja|teils|F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen.
 300|ja|teils|F17: Wert, Rekorde, Preise, Anteile, Ansehen, Ruhm und Zeitung werden gerechnet. Beim Planen steht nicht, was die Tour wert ist, und kein Hinweis auf eine fehlende Direttissima.
+33|ja|ja|Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen.
+230|ja|—|Startgeld jetzt mit Alter und Land (Karriere/Geld/Geldthema.cs:53).
+244|ja|—|Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs).
+7|ja|—|Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden.
+23|ja|—|Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs).
+306|ja|—|Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied.
+46|ja|ja|Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund.
+231|ja|—|Alter und Land wirken auf das Startgeld (Geldthema.cs:53).
+63|ja|ja|Lehre, Abitur, Studium mit Studienjahren und Sommerferien; gesperrte Berufe stehen mit Grund auf der Arbeitsseite.
+65|ja|teils|F19: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis.
+67|ja|teils|F19: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis.
+66|ja|ja|Zelt, Einziehen des Partners und Miete unterwegs sind drin.
+71|ja|ja|Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler.
+78|ja|ja|Auto weg, dann Wohnung, mit Satz an den Spieler.
+100|teils|—|F18: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht.
+198|ja|nein|F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten.
+263|ja|—|Alle 20 Startexpeditionen gelten als bezahlt, auch Baltoro Kangri (Karriere/Geld/GeldFahrt.cs:154).
+279|ja|ja|Antrag ohne Route wird jetzt abgelehnt; Stiftungen stehen auf der Seite Clubs and foundations.
+84|teils|—|F20: Hausberge bis 250 km sind da. Dass man zu Hause die Wege zu 90 % kennt, fehlt.
+93|teils|teils|F20: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt.
+115|teils|nein|F22: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan.
+116|teils|nein|F22: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers.
+117|ja|—|Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen.
+118|ja|—|Sommerlager mit Touren und Höchstschwierigkeit (Staat.cs). Nur im Programm nachgewiesen.
+119|ja|—|China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen.
+121|ja|—|Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen.
+122|ja|teils|Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen.
+19|ja|—|Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs).

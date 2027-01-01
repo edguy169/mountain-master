@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 67 von 331 Zeilen, 264 sind noch offen. Funde bisher: 1 A, 7 B, 9 C.
+**Zwischenstand.** Wirklich geprüft: 95 von 331 Zeilen, 236 sind noch offen. Funde bisher: 2 A, 10 B, 10 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -109,6 +109,36 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: Spiel p1, Plan Großglockner, Stüdlgrat: nur Monat, Dauer, Stil, Genehmigung, Reise, Ausrüstung, Kosten, Urlaub. Kein Text dazu in `texte/karriere_tour.de.json` oder `karriere_planung.de.json`.
 - Vorschlag: eine Zeile "Wert etwa ... (Ansehen, Ruhm)" mit dem, was man über den Berg weiß, plus die Direttissima als Satz.
 
+### F18 (B) K100, P90. Geführte Gipfel bringen kein Ansehen
+- Fehlt: "Jeder Gipfel zählt ganz normal, aber jede Route nur beim ersten Mal" (Bergführer kommt so auf rund 190).
+- Der Spieler merkt: Als Bergführer wird man durch die Arbeit nie bekannter.
+- Nachweis: `Karriere/Geld/GeldFuehren.cs:76` meldet `Gefuehrt`; kein Teil des Spiels nimmt diese Meldung an (keine Stelle mit `Auf<Gefuehrt>`), in `Karriere/Ruhm` kommt Führen nicht vor.
+- Vorschlag: am Ende jeder Führung den Gipfel als Leistung eintragen, je Route einmal.
+
+### F19 (C) K65, K67, P137. Wohnen und Essen: der Spieler erfährt nicht, was sie bewirken
+- Fehlt: ein Wort auf der Seite, was Zelt, Wohnung, Haus und sparsam, normal, gut mit Erholung und Verfassung machen.
+- Der Spieler merkt: Er sieht nur Preise und kann nicht wissen, wofür er mehr zahlt.
+- Nachweis: Spiel h2, Seite "Flat and moving"; gerechnet wird in `Karriere/Leute/LeuteAlltag.cs:78`.
+- Vorschlag: je Zeile kurz dazuschreiben, zum Beispiel "erholt sich 10 % langsamer".
+
+### F20 (B) K84, K93, P82, P205. Zu Hause kennt man die Wege nicht
+- Fehlt: "Zuhause kennt man 90 % der Felder bekannter Routen", am neuen Ort nach 12 Monaten.
+- Der Spieler merkt: Auf dem eigenen Hausberg tappt sein Kletterer wie in der Fremde.
+- Nachweis: `daten/umziehen.json` "hausberge_bekannt_nach_monaten" liest keine Stelle; `IstHausberg` (`Karriere/Zeit/ZeitthemaReisen.cs:120`) wird nur für Reisen, Ziele und Nachrichten genutzt.
+- Vorschlag: beim Anlegen des Blattwissens die Routen der Hausberge zu 90 % eintragen, nach Umzug nach 12 Monaten.
+
+### F21 (B) K198, P28. Dem Alpenverein kann man nicht beitreten
+- Fehlt: die Wahl "Alpenverein, 50 M im Jahr" (eine Rettung im Jahr in den Alpen, Hütten halb).
+- Der Spieler merkt: Es gibt dafür nirgends einen Knopf und keine Frage. Die anderen Kletterer treten von selbst bei.
+- Nachweis: `SetzeAlpenverein` (`Karriere/Geld/GeldKredit.cs:117`) wird von keiner Stelle aufgerufen; automatisch tritt nur `GeldHaushalt.cs:365` für die anderen bei.
+- Vorschlag: Zeile auf der Geld- oder Ausrüstungsseite, dazu eine Frage vor der ersten Alpentour.
+
+### F22 (A) K115, K116, P83, P187. Der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan
+- Fehlt: Für Staatskletterer plant der Staat, eigene große Touren gibt es nicht; ins Ausland nur mit Pass.
+- Der Spieler merkt: Er wählt 1963 als Russe den Nanga Parbat, sagt Art und Leute und schickt das Material aufs Schiff. Seine Landsleute sagen "I am not allowed to go there", er selbst darf.
+- Nachweis: Spiel s1 (Startzahl 51, Land Russia): Planning, Suche "Nanga", "Plan this trip", Antwort "Carry it ourselves"; danach "Nanga Parbat 2 July to 23 August 1963" unter "Planned", im April die Frage nach dem letzten Schiff. `PassKlappt` rufen nur `Karriere/Planung/PlanungSaison.cs` (für die anderen) und `PlanungMitkommen.cs`, nicht die Planungsseite.
+- Vorschlag: auf der Planungsseite für Staatskletterer nur Ziele im Land und Einladungen zulassen, sonst grau mit Grund.
+
 
 ## Alle geprüften Zeilen
 
@@ -117,7 +147,28 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | Regel | Rechnet | Auf der Seite wählbar und gesagt | Befund |
 |---|---|---|---|
 | K5 | ja | ja | Talent und Schwerpunkt auf Seite 3 beim neuen Kletterer, mit 18 und ab Kindheit. |
+| K7 | ja | — | Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden. |
+| K19 | ja | — | Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs). |
+| K23 | ja | — | Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs). |
+| K33 | ja | ja | Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen. |
+| K46 | ja | ja | Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund. |
+| K63 | ja | ja | Lehre, Abitur, Studium mit Studienjahren und Sommerferien; gesperrte Berufe stehen mit Grund auf der Arbeitsseite. |
+| K65 | ja | teils | F19: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis. |
+| K66 | ja | ja | Zelt, Einziehen des Partners und Miete unterwegs sind drin. |
+| K67 | ja | teils | F19: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis. |
+| K71 | ja | ja | Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler. |
 | K77 | teils | nein | F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren. |
+| K78 | ja | ja | Auto weg, dann Wohnung, mit Satz an den Spieler. |
+| K84 | teils | — | F20: Hausberge bis 250 km sind da. Dass man zu Hause die Wege zu 90 % kennt, fehlt. |
+| K93 | teils | teils | F20: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt. |
+| K100 | teils | — | F18: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht. |
+| K115 | teils | nein | F22: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan. |
+| K116 | teils | nein | F22: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers. |
+| K117 | ja | — | Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen. |
+| K118 | ja | — | Sommerlager mit Touren und Höchstschwierigkeit (Staat.cs). Nur im Programm nachgewiesen. |
+| K119 | ja | — | China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen. |
+| K121 | ja | — | Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen. |
+| K122 | ja | teils | Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen. |
 | K151 | ja | ja | Über die Heimat: Kalifornien bringt die Big-Wall-Touren, alle anderen Regionen die alpinen (daten/kindheit.json, leute.json). |
 | K160 | teils | nein | F3: Höhengewöhnung beim Fliegen ja (Koerperregeln.NachAnmarsch). Reiseszene je Reise gibt es nicht (ReiseSeite Block "unterwegs": nur Ankunft und Foto). |
 | K161 | nein | nein | F4: Verspätung wird gewürfelt, verschiebt nichts und erscheint nirgends. Flugwetter fehlt ganz. |
@@ -129,6 +180,7 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K172 | teils | nein | F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug. |
 | K173 | ja | ja | Sperrjahre je Land, Gebirge und Berg (genehmigungen.json, expeditionen.json gebiete_zu, Bhutan über 6.000 m); Planungsseite und Genehmigungsseite zeigen gesperrt. |
 | K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
+| K198 | ja | nein | F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten. |
 | K216 | ja | — | Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen. |
 | K217 | ja | — | Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen). |
 | K218 | ja | — | Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen. |
@@ -138,10 +190,13 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K225 | ja | — | Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs). |
 | K227 | ja | — | Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen. |
 | K228 | ja | — | Etappen an Lager, Biwak und Wechsel der Schwere (Karriere/Fern). Code gelesen, nicht nachgemessen. |
+| K230 | ja | — | Startgeld jetzt mit Alter und Land (Karriere/Geld/Geldthema.cs:53). |
+| K231 | ja | — | Alter und Land wirken auf das Startgeld (Geldthema.cs:53). |
 | K232 | ja | — | Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen. |
 | K234 | ja | ja | Unfälle bei Hobbygruppen, Helfen als Frage (Helfen.cs). |
 | K235 | ja | — | wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs. |
 | K239 | ja | ja | Einschätzung mit Spannen (3, 1, genau), Taten, Gegend, Startwerte 1963 (Kennen.cs, zum_start_1963); Personenseite zeigt "geschätzt" mit Spanne. |
+| K244 | ja | — | Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs). |
 | K248 | ja | ja | Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene. |
 | K249 | ja | teils | Partner, Heirat, Kinder, Trennung, Kletterpaare, Weiterspielen mit dem Kind sind da (Fragen, Personenseite, Familie). Siehe F7 und F8. |
 | K250 | ja | ja | Anteil ins Leben je Partnertyp gerechnet (GeldHaushalt.FehltAmLeben), Beschwerde kommt als Frage mit Antworten. |
@@ -151,8 +206,10 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K260 | teils | teils | F10: Everest und Cho Oyu ab 1995 mit Teams, Führerstelle und Seilen; alle späteren Firmenberge (2010, 2015) fehlen. |
 | K261 | ja | ja | Testspiel 1963, Everest: Belagerung 12 Kletterer je 9.458 M (rund 113.000, Konzept 127.000), drei weitere Formen mit Preis zur Wahl. Spätere Jahre nicht nachgemessen. |
 | K262 | ja | teils | Organisator, Ziel, Kosten, Geldgeber, Teilen, Gäste, Einladen sind da (Planen, Seite Leiten, Fragen). F11: bei fehlendem Geld kein Verschieben. |
+| K263 | ja | — | Alle 20 Startexpeditionen gelten als bezahlt, auch Baltoro Kangri (Karriere/Geld/GeldFahrt.cs:154). |
 | K275 | ja | ja | Januarziel in Vereinsziele.cs (Wert mal Rekord, unter den besten gewürfelt); leitet der Spieler, wählt er das Ziel selbst (Frage "auftrag"). |
 | K276 | ja | ja | Vertrag, Stiftung, Teilen, Buch vorab, höchstens zwei Gäste (Frage), Rest teilen, Kredit (Frage Bank). Zum Verschieben siehe F11. |
+| K279 | ja | ja | Antrag ohne Route wird jetzt abgelehnt; Stiftungen stehen auf der Seite Clubs and foundations. |
 | K284 | ja | teils | Einladung zur Expedition nennt Leiter, Ziel, Zeit, Art, Rolle, Geld, Rechte, Begleiter, Nein geht immer. F9: als Leiter legt der Spieler die Rechte nicht fest. |
 | K285 | ja | ja | Organisatoren je Verein, Januar Ziel und Geld, Nachfolge nach Passung, Führung, Bilanz, Ansehen; Spieler bekommt die Stelle als Frage, Stellvertreter wählt er am Berg (Rollen). |
 | K286 | ja | ja | Nachwuchsexpedition eines Talente-Förderers (Vereinsziele.cs Nachwuchs, 3 bis 5 unter 25, 6.000 bis 8.000 m). |
@@ -169,6 +226,7 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K303 | ja | — | Anlässe, Grundwert, Alterspunkte und Eigenschaften wie im Konzept (ruhiger_werden.json). Nur für die anderen. |
 | K304 | ja | — | Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen. |
 | K305 | ja | — | Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen. |
+| K306 | ja | — | Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied. |
 | K309 | ja | — | Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs). |
 | K310 | ja | — | Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen. |
 | K312 | ja | — | Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen. |
