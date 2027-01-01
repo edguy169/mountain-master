@@ -175,7 +175,8 @@ PlanungSaison.cs|grenze23|38 40 63 72 77 85
 PlanungSaison.cs|grenze24|98 99 120 148 161 194 210 235 245 253 254 269 308 322 346 348
 PlanungSaison.cs|grenze25|122 283 284
 PlanungMitkommen.cs|grenze26|47 101 103 137 144 153 154 165 172
-PlanungMitkommen.cs|grenze27|27 107 111 112 115 142'''.splitlines():
+PlanungMitkommen.cs|grenze27|27 107 111 112 115 142
+PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
 # Zeilen mit Fund
