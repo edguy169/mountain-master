@@ -19,7 +19,7 @@ internal static class Karrierestart
     public static (Karrierewelt K, int Ich, int[] Freunde) Welt(Spielkern kern, string beruf = "", int geld = 9000, int koennen = 8, long saat = 3, int leute = 120)
     {
         kern.SelbstSpielen = true; var x = kern.NeuerKletterer().Fertig(kern.Kartei, kern.Wuerfel); (x.Land, x.Heimat, x.Frau, x.Vorname, x.Nachname) = ("GERMAN", "München", false, "Anton", "Huber"); var k = kern.BeginneKarriere(new Karriereangaben(leute, x.Nummer, saat));
-        int ich = k.Spieler; for (int i = 0; i < 10; i++) x.Koennen[i] = (byte)koennen; ((Geldthema)k.Geld).BeginneMit(ich, beruf.Length > 0 ? beruf : Berufe.Buero, geld); k.Allein(ich); var fr = Enumerable.Range(0, 3).Select(i => Expeditionsprobe.Mensch(k, koennen)).ToArray(); foreach (int w in fr) Expeditionsprobe.Freunde(k, ich, w); foreach (int a in fr) foreach (int b in fr) if (a < b) Expeditionsprobe.Freunde(k, a, b);
+        int ich = k.Spieler; for (int i = 0; i < 10; i++) x.Koennen[i] = (byte)koennen; x.Eigenschaften.Clear(); foreach (string z in new[] { "Mag Himalaya", "Mag berühmte Ziele", "Ehrgeizig" }) x.Eigenschaften.Add(kern.Anlage.Eigenschaften.Alle.First(e => e.NameInDaten.Equals(z, StringComparison.OrdinalIgnoreCase)).Nr); ((Geldthema)k.Geld).BeginneMit(ich, beruf.Length > 0 ? beruf : Berufe.Buero, geld); k.Allein(ich); var fr = Enumerable.Range(0, 3).Select(i => Expeditionsprobe.Mensch(k, koennen)).ToArray(); foreach (int w in fr) Expeditionsprobe.Freunde(k, ich, w); foreach (int a in fr) foreach (int b in fr) if (a < b) Expeditionsprobe.Freunde(k, a, b);
         k.Verteiler.Schritt(() => k.Geld.KaufeFehlendes(ich, kern.Lagerplaner.Packliste.Markt.Teile.Select(t => t.Id).ToArray())); return (k, ich, fr);
     }
 

@@ -52,7 +52,7 @@ public sealed class PlanenSeite : Blattseite
     {
         int ich = K.Spieler; var vor = K.Planung.Vorschlaege(ich, 3).Select((v, i) => new Blattzeile(T("karriere_tour.berg_route", ("berg", Bergname(v.Ziel)), ("route", Routenname(v.Ziel, v.Route))), T("karriere_tour.vorschlag", ("wann", F.MonatJahr(v.Ab.Month, v.Ab.Year)), ("tage", Tage(v.Tage)), ("m", M(v.Kosten))), "", new Knopf("vorschlag" + i, T("karriere_tour.ansehen"), () => { P.Nimm(v); return null; }, "", i == 0))).ToArray();
         yield return new Block("vorschlaege", T("karriere_tour.vorschlaege", ("name", K.Bestand[ich].Kletterer.Vorname)), "links", true, vor.Length > 0 ? vor : new[] { new Blattzeile(T("karriere_tour.keine_vorschlaege"), "") });
-        var nah = K.Planung.Wochenendziele(ich).Take(Hoechstens).Select((w, i) => Berg("woche" + i, w.Ziel, T(w.Klettertage == 1 ? "karriere_tour.klettertag" : "karriere_tour.klettertage", ("zahl", w.Klettertage)))).ToArray(); if (nah.Length > 0) yield return new Block("nah", T("karriere_tour.wochenende"), "rechts", false, nah);
+        var nah = K.Planung.Wochenendziele(ich).OrderByDescending(w => K.Zeit.IstHausberg(ich, w.Ziel)).ThenByDescending(w => w.Klettertage).Take(Hoechstens).Select((w, i) => Berg("woche" + i, w.Ziel, T(w.Klettertage == 1 ? "karriere_tour.klettertag" : "karriere_tour.klettertage", ("zahl", w.Klettertage)))).ToArray(); if (nah.Length > 0) yield return new Block("nah", T("karriere_tour.wochenende"), "rechts", false, nah);
         string s = P.Suche; var gefunden = s.Length < 2 ? Array.Empty<Blattzeile>() : K.Regeln.Berge.Alle.Where(b => b.Name.Contains(s, StringComparison.OrdinalIgnoreCase) || Bergname(b.Id).Contains(s, StringComparison.OrdinalIgnoreCase)).OrderByDescending(b => b.Routen).Take(Hoechstens).Select((b, i) => Berg("berg" + i, b.Id, T("karriere_tour.hoehe_land", ("hoehe", F.Meter(b.Hoehe)), ("gegend", b.Gebietsname)))).ToArray();
         yield return new Block("suche", T("karriere_tour.suche"), "links", false, gefunden.Length > 0 || s.Length < 2 ? gefunden : new[] { new Blattzeile(T("karriere_tour.nichts_gefunden"), "") }) { Suche = s };
     }
@@ -67,8 +67,9 @@ public sealed class PlanenSeite : Blattseite
         var z = new List<Blattzeile>
         {
             new(T("karriere_tour.route"), P.Linie is { } l ? Linienname(l) : Routenname(P.Ziel, P.Route), Art(Fehlt.Koennen) + "", In3D()) { Id = "route", Pfeile = routen.Length < 2 && P.Linie is null ? null : r => { P.Linie = null; P.Route = routen[Schritt(Math.Max(0, jetzt), r, routen.Length)]; P.Tage = K.Planung.Bergtage(P.Ziel, P.Route); }, Liste = routen.Length > 2 ? routen.Select(r => Routenname(P.Ziel, r)).ToArray() : null, Stelle = jetzt },
+            new(T("karriere_tour.monat"), F.MonatJahr(P.Ab.Month, P.Ab.Year)) { Id = "monat", Pfeile = r => { var t = P.Ab.AddMonths(Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
             new(T("karriere_tour.abreise"), F.Tag(P.Ab), Art(Fehlt.Jahreszeit)) { Id = "ab", Pfeile = r => { var t = P.Ab.AddDays(7 * Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
-            new(T("karriere_tour.gute_zeit"), Monate()) { Id = "monat", Pfeile = r => { var t = P.Ab.AddMonths(Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
+            new(T("karriere_tour.gute_zeit"), Monate()),
             new(T("karriere_tour.bergtage"), Tage(P.Tage)) { Id = "tage", Pfeile = r => P.Tage = Math.Clamp(P.Tage + Math.Sign(r), 1, Abenteuertage) },
             new(T("karriere_tour.zurueck_am"), F.Tag(bis)),
             new(T("karriere_tour.wie"), T("karriere_tour.stil_" + P.Stil.ToString().ToLowerInvariant())) { Id = "stil", Pfeile = r => { var s = P.Mit.Count == 0 ? new[] { Kletterstil.Ueblich, Kletterstil.Frei, Kletterstil.OhneSeil } : new[] { Kletterstil.Ueblich, Kletterstil.Frei }; P.Stil = s[Schritt(Math.Max(0, Array.IndexOf(s, P.Stil)), r, s.Length)]; } },

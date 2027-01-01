@@ -79,14 +79,15 @@ public abstract class Blattseite : Karriereseite
     protected static int Schritt(int jetzt, int richtung, int zahl) => zahl == 0 ? 0 : richtung >= SeitenHilfe.Stelle ? Math.Min(richtung - SeitenHilfe.Stelle, zahl - 1) : ((jetzt + Math.Sign(richtung)) % zahl + zahl) % zahl;
     protected string M(int betrag) => T("karriere_zuhause.geld", ("m", F.Zahl(betrag)));
     protected string Tage(int n) => T(n == 1 ? "karriere_reise.ein_tag" : "karriere_reise.tage", ("zahl", F.Zahl(n)));
-    protected string Von(DateOnly a, DateOnly b) => T("karriere_reise.von_bis", ("von", F.TagMonat(a)), ("bis", F.Tag(b)));
+    protected string Von(DateOnly a, DateOnly b) => T("karriere_reise.von_bis", ("zeit", F.VonBis(a, b)), ("jahr", b.Year));
     protected string Namen(IEnumerable<int> leute) => string.Join(", ", leute.Select(NameVon).Where(n => n.Length > 0));
 
     /// <summary>Wie eine Route heißt. Eine Linie, die noch keiner geklettert ist, hat keinen Namen, dann steht da, in welcher Seite des Bergs sie liegt.</summary>
     protected string Routenname(string ziel, string route)
     {
-        if (route.Length == 0) return T("karriere_tour.route_offen"); if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen; if (Kern.Werte.Routenname(route) is { Length: > 0 } buch) return buch;
-        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
+        if (route.Length == 0) return T("karriere_tour.route_offen"); if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen; 
+        // Auf der Karte heißt sie so wie später am Berg, erst danach gilt der Name aus dem Buch
+        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Name; if (Kern.Werte.Routenname(route) is { Length: > 0 } buch) return buch; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
     }
 
     /// <summary>Was das aufgeklebte Foto zeigen soll (Merkliste 55): die Karte, den Berg und die Linie. Ohne Karte bleibt der Umriss der Route, und gibt es auch den nicht, steht nichts da.</summary>

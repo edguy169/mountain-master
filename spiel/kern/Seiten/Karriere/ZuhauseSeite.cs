@@ -41,10 +41,10 @@ public sealed class ZuhauseSeite : Blattseite
         yield return new Block("arbeit", T("karriere_zuhause.arbeit"), "links", false, new[]
         {
             new Blattzeile(T("karriere_zuhause.beruf"), Kern.Texte.Hole(Geldtexte.Beruf(K.Geld.Beruf(ich)))), new Blattzeile(T("karriere_zuhause.lohn"), M(K.Geld.Lohn(ich))),
-            new Blattzeile(T("karriere_zuhause.uebrig"), M(K.Geld.Ueberschuss(ich)), K.Geld.Ueberschuss(ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.konto"), M(K.Geld.Konto(ich)), K.Geld.Konto(ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.urlaub"), Tage(K.Geld.Urlaubsrest(ich, K.Heute.Year))),
+            new Blattzeile(T("karriere_zuhause.uebrig"), M(K.Geld.Ueberschuss(ich)), K.Geld.Ueberschuss(ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.urlaub"), Tage(K.Geld.Urlaubsrest(ich, K.Heute.Year))),
         });
         yield return Gesund(ich);
-        var familie = new List<Blattzeile> { new(T("karriere_zuhause.partner"), K.Beziehungen.HatPartner(ich) ? T("karriere_zuhause.ja") : T("karriere_zuhause.allein")) }; if (K.Beziehungen.Kinder(ich) is > 0 and var kinder) familie.Add(new(T("karriere_zuhause.kinder"), F.Zahl(kinder))); yield return new Block("familie", T("karriere_zuhause.familie"), "rechts", false, familie);
+        var familie = new List<Blattzeile> { new(T("karriere_zuhause.partner"), Partner(ich)) }; if (K.Beziehungen.Kinder(ich) is > 0 and var kinder) familie.Add(new(T("karriere_zuhause.kinder"), F.Zahl(kinder))); yield return new Block("familie", T("karriere_zuhause.familie"), "rechts", false, familie);
     }
 
     private Knopf Oeffne(int nr, string id) => new(id + nr, T("karriere_zuhause.ansehen"), () => { A.Fahrt = nr; return Karriereseitennamen.Fahrt; });
@@ -73,14 +73,16 @@ public sealed class ZuhauseSeite : Blattseite
         return new Block("fuehrung", T("karriere_zuhause.fuehrung"), "links", false, z, knoepfe);
     }
 
+    private string Partner(int ich) => !K.Beziehungen.HatPartner(ich) ? T("karriere_zuhause.allein") : K.Beziehungen.PartnerNummer(ich) is > 0 and var p ? NameVon(p) : T(K.Beziehungen.Partner?.Verheiratet is null ? "karriere_zuhause.zusammen" : "karriere_zuhause.verheiratet");
+
     private Block Gesund(int ich)
     {
         var z = new List<Blattzeile> { K.Leute.KrankBis(ich) is { } bis ? new(T("karriere_zuhause.gesundheit"), T("karriere_zuhause.krank", ("tag", F.TagMonat(bis))), "achtung") : new(T("karriere_zuhause.gesundheit"), T("karriere_zuhause.gesund"), "ok") };
-        foreach (var f in Rostet) z.Add(new(T(Bezeichnungen.Schluessel(f)), K.Leute.FehltForm(ich, f) is >= .05 and var weg ? T("karriere_zuhause.form_weg", ("punkte", F.Zahl(weg, 1))) : T("karriere_zuhause.form_gut"), K.Leute.FehltForm(ich, f) >= 1 ? "achtung" : ""));
+        int gut = z.Count; foreach (var f in Rostet) if (K.Leute.FehltForm(ich, f) is >= .05 and var weg) z.Add(new(T(Bezeichnungen.Schluessel(f)), T("karriere_zuhause.form_weg", ("punkte", F.Zahl(weg, 1))), weg >= 1 ? "achtung" : "")); if (z.Count == gut) z.Add(new(T("karriere_zuhause.kletterform"), T("karriere_zuhause.form_gut")));
         return new Block("form", T("karriere_zuhause.form"), "rechts", false, z);
     }
 
-    private Block? Rueckblick() => K.Rueckblick.Zeilen.Count == 0 ? null : new Block("rueckblick", T("karriere_zuhause.rueckblick"), "links", true, K.Rueckblick.Zeilen.TakeLast(6).Select(z => new Blattzeile(F.TagMonat(z.Tag), Kern.Texte.Hole(z.Text))).ToArray(), new Knopf("gelesen", T("karriere_zuhause.gelesen"), () => { K.Rueckblick.Gelesen(); return null; }));
+    private Block? Rueckblick() => K.Rueckblick.Zeilen.Count == 0 ? null : new Block("rueckblick", T("karriere_zuhause.rueckblick"), "links", true, K.Rueckblick.Zeilen.TakeLast(6).Select(z => new Blattzeile(Kern.Texte.Hole(z.Text), F.TagMonat(z.Tag))).ToArray(), new Knopf("gelesen", T("karriere_zuhause.gelesen"), () => { K.Rueckblick.Gelesen(); return null; }));
 
     protected override void Mehr(JsonObject o)
     {
@@ -108,7 +110,7 @@ public sealed class ZuhauseSeite : Blattseite
 public sealed class FragenSeite : Karriereseite
 {
     internal FragenSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Frage, "Eine Frage an den Spieler, sie liegt über der Seite darunter",
-        new Angabe("name", Typ.Text, "wer fragt, leer wenn niemand"), new Angabe("gesicht", Typ.Objekt, "sein Kopf, sonst leer"), new Angabe("text", Typ.Text, "die Frage"), new Angabe("bis", Typ.Text, "bis wann man antworten kann, leer ohne Frist"), new Angabe("gedanke", Typ.Text, "was die eigene Figur tun würde, leer ohne"),
+        new Angabe("name", Typ.Text, "wer fragt, leer wenn niemand"), new Angabe("gesicht", Typ.Objekt, "sein Kopf, sonst leer"), new Angabe("text", Typ.Text, "die Frage"), new Angabe("bis", Typ.Text, "bis wann man antworten kann, leer ohne Frist"), new Angabe("vorschlag", Typ.Zahl, "Stelle der Antwort, die die eigene Figur nähme, sonst -1"), new Angabe("gedanke", Typ.Text, "die Worte dazu, leer ohne"),
         new Angabe("antworten", Typ.Liste, "fertige Texte"), new Angabe("spaeter", Typ.Text, "Beschriftung zum Liegenlassen, leer, wenn man jetzt antworten muss"), new Angabe("mehr", Typ.Text, "wie viele Fragen danach noch kommen, leer ohne"))
     {
         Entscheidung("antwort", "Eine Antwort (Antwort zeige)", d => Antworte(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Stelle der Antwort ab 0"));
@@ -122,11 +124,11 @@ public sealed class FragenSeite : Karriereseite
     {
         if (Th?.Vorfall is { } v)
         {
-            var f = K.Fahrten.Finde(v.Fahrt); string art = v.Erwischt ? "erwischt" : v.Art.ToString().ToLowerInvariant(); (o["name"], o["gesicht"], o["bis"], o["gedanke"], o["spaeter"], o["mehr"]) = ("", new JsonObject(), "", "", "", "");
+            o["vorschlag"] = -1; var f = K.Fahrten.Finde(v.Fahrt); string art = v.Erwischt ? "erwischt" : v.Art.ToString().ToLowerInvariant(); (o["name"], o["gesicht"], o["bis"], o["gedanke"], o["spaeter"], o["mehr"]) = ("", new JsonObject(), "", "", "", "");
             o["text"] = T("karriere_frage.vorfall_" + art, ("berg", f is null ? "" : Bergname(f.Ziel))) + (v.Tote > 0 ? " " + T(v.Tote == 1 ? "karriere_frage.vorfall_tot" : "karriere_frage.vorfall_tote", ("zahl", v.Tote)) : ""); o["antworten"] = Texte(new[] { T(v.Art == Zwischenfallart.Raub ? "karriere_frage.weiter" : "karriere_frage.heim") }); return;
         }
         var q = Jetzt; o["name"] = q is null ? "" : NameVon(q.Von); o["gesicht"] = q is not null && K.Bestand.Finde(q.Von) is not null ? Gesicht(q.Von) : new JsonObject(); o["text"] = q is null ? T("karriere_frage.nichts") : Kern.Texte.Hole(q.Text); o["bis"] = q is null ? "" : T("karriere_zuhause.antworte_bis", ("tag", F.TagMonat(q.Bis)));
-        o["gedanke"] = q is null ? "" : T("karriere_frage.gedanke", ("name", K.Bestand.Finde(K.Spieler)?.Kletterer.Vorname ?? ""), ("antwort", Kern.Texte.Hole(q.Antworten[q.Vorschlag]))); o["antworten"] = Texte(q?.Antworten.Select(Kern.Texte.Hole) ?? Array.Empty<string>()); o["spaeter"] = q is null ? T("karriere_frage.schliessen") : q.Bis <= K.Heute ? "" : T("karriere_frage.spaeter");
+        o["gedanke"] = q is null ? "" : T("karriere_frage.gedanke", ("name", K.Bestand.Finde(K.Spieler)?.Kletterer.Vorname ?? "")); o["vorschlag"] = q?.Vorschlag ?? -1; o["antworten"] = Texte(q?.Antworten.Select(Kern.Texte.Hole) ?? Array.Empty<string>()); o["spaeter"] = q is null ? T("karriere_frage.schliessen") : q.Bis <= K.Heute ? "" : T("karriere_frage.spaeter");
         int mehr = q is null ? 0 : Neue(q.Nr).Count(); o["mehr"] = mehr == 0 ? "" : T(mehr == 1 ? "karriere_frage.noch_eine" : "karriere_frage.noch", ("zahl", mehr));
     }
 

@@ -70,7 +70,7 @@ public sealed partial class Spielwerte
         bool karte = AufTour || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
         var aus = new JsonObject
         {
-            ["auf_tour"] = AufTour,
+            ["auf_tour"] = AufTour, ["berg"] = InKarriere ? Bergname(Berg) : "",
             ["spalten"] = Liste(packs.Select((teile, i) =>
             {
                 double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };

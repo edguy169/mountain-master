@@ -35,7 +35,7 @@ public abstract class Karriereseite : WerteSeite
     }
 
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
-        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text)");
+        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
     protected sealed override JsonObject Werte()
     {
@@ -57,7 +57,7 @@ public abstract class Karriereseite : WerteSeite
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.Menue.Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Name })), ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
-            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Kern.Texte.Hole(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
+            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung)).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Kern.Texte.Hole(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
         };
     }
 

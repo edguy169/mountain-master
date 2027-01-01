@@ -232,7 +232,7 @@
       return k;
     }
     return [
-      d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
+      d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : d.berg ? B.kopf(d.berg, null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
         satz,
         d.fehlt.length ? h('section', '.packfehlt', { role: 'status' }, [h('h3', '', null, [B.zeichen('warn', 20, 2), t('seite.packliste_fehlt')]), d.fehlt.map(function (f) { return h('p', '', null, [h('strong', '', null, f.name), ' ' + f.grund]); })]) : null,

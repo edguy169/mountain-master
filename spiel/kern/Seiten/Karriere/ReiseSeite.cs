@@ -50,6 +50,6 @@ public sealed class ReiseSeite : Blattseite
 
     protected override void Mehr(JsonObject o)
     {
-        o["weg"] = Die is { } f && S?.Karrieremarsch is { } m ? new JsonObject { ["von"] = m.Heimwaerts ? m.Weg.Basislager : m.Weg.Start, ["bis"] = m.Heimwaerts ? m.Weg.Start : m.Weg.Basislager, ["anteil"] = m.Gehtage <= 0 ? 1 : Math.Clamp(m.Fort / m.Gehtage, 0, 1), ["hoehe"] = F.Meter(Math.Round(m.Hoehe(m.Fort) / 10) * 10) } : new JsonObject();
+        o["weg"] = Die is { } f && S?.Karrieremarsch is { } m ? new JsonObject { ["von"] = m.Heimwaerts ? T("karriere_reise.basislager") : m.Weg.Start, ["bis"] = m.Heimwaerts ? m.Weg.Start : T("karriere_reise.basislager"), ["anteil"] = m.Gehtage <= 0 ? 1 : Math.Clamp(m.Fort / m.Gehtage, 0, 1), ["hoehe"] = F.Meter(Math.Round(m.Hoehe(m.Fort) / 10) * 10) } : new JsonObject();
     }
 }
