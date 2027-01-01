@@ -32,7 +32,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Vorschlag des Leiters für heute, geändert um das, was der Spieler von Hand eingeteilt hat.</summary>
     private IReadOnlyList<Tagesauftrag> Auftraege()
     {
-        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null } x && x.Wo == h.Von) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
+        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null } x && x.Wo == h.Von && Ex.GiltNoch(h.Auftrag)) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
     }
     private Tagesauftrag? MeinAuftrag => Ex is { } x && x.Leute.Any(l => l.Nummer == _t.Ich && l.Da) && Auftraege().FirstOrDefault(a => a.Wer == _t.Ich) is { Wer: > 0 } a && a.Nach != a.Von ? a : null;
 
@@ -98,7 +98,7 @@ public sealed partial class Spielwerte
         }
         if (x.Sturmnacht is { } sn) z.Insert(0, T(sn.Wer == 0 ? "seite.sturm_keiner" : sn.Wer == _t.Ich ? "seite.sturm_du" : "seite.sturm_anderer", ("name", sn.Wer == 0 ? "" : Rufname(sn.Wer))) + " " + (sn.Angeschlagen + sn.Kaputt == 0 ? T("seite.sturm_heil") : T("seite.sturm_schaden", ("angeschlagen", sn.Angeschlagen), ("kaputt", sn.Kaputt))));
         Koerperliches(x, z); z.RemoveAll(s => s.Length == 0); if (z.Count == 0) z.Add(T("seite.abend_nichts"));
-        int fehlt = Enumerable.Range(1, x.Fest).Count(i => !x.Lager[i].Steht); z.Add(fehlt == 0 ? T(x.Lager.Skip(x.Fest + 1).Any(l => !l.Steht) ? "seite.abend_feste_lager" : "seite.abend_alle_lager") : T("seite.abend_fehlt", ("lager", Satzlager(Enumerable.Range(1, x.Fest).First(i => !x.Lager[i].Steht))), ("zahl", Fmt.Zahl(fehlt))));
+        int fehlt = Enumerable.Range(1, x.Fest).Count(i => !x.Lager[i].Steht); if (!x.ZiehtAb) z.Add(fehlt == 0 ? T(x.Lager.Skip(x.Fest + 1).Any(l => !l.Steht) ? "seite.abend_feste_lager" : "seite.abend_alle_lager") : T("seite.abend_fehlt", ("lager", Satzlager(Enumerable.Range(1, x.Fest).First(i => !x.Lager[i].Steht))), ("zahl", Fmt.Zahl(fehlt))));
         if (MeinAuftrag is { } a) z.Add(T("seite.abend_morgen", ("was", Aufgabentext(a.Was, a.Nach)))); return z;
     }
 

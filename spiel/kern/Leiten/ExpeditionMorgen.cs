@@ -51,6 +51,8 @@ public sealed partial class Expedition
         if (Da.Any(x => x.Wo > 0 || x.Erkundet is not null) || Leute.Any(x => x.Vermisst is { Aufgegeben: false })) return; Stand = s; MerkeAusgang();
     }
     /// <summary>Beim Abzug geht jeder hinunter, so weit das Wetter es zulässt. Ohne Essen warten sie auch den Sturm nicht ab.</summary>
+    /// <summary>Ob eine Aufgabe noch zählt. Ist Schluss, gilt nichts mehr, was hinaufführt, auch keine feste Einteilung von früher (RED Prototyp 26). Anzeige und Rechnung fragen hier.</summary>
+    public bool GiltNoch(Tagesauftrag a) => !ZiehtAb || a.Nach <= a.Von && a.Was is not (Tagwerk.Gipfelgang or Tagwerk.WegVorbereiten);
     private IReadOnlyList<Tagesauftrag> Abzug()
     {
         bool sturm = Berg.Wetter(Heute) == Phase.Sturm; return Da.Select(x => x.Erkundet is not null ? new Tagesauftrag(x.Nummer, Tagwerk.Erkunden, x.Wo, 0) : x.Wo == 0 || sturm && !MussHinunter(x) && Lager[x.Wo].Rationen >= Da.Count(o => o.Wo == x.Wo) ? new(x.Nummer, Tagwerk.Ruhen, x.Wo, x.Wo) : new(x.Nummer, Tagwerk.Hinunter, x.Wo, 0, x.Wo)).ToArray();

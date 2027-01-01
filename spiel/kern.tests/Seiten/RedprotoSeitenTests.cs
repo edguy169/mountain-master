@@ -88,4 +88,23 @@ public static class RedprotoSeitenTests
         using var t = Everest(6); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); t.Kern.Koerperregeln.Verletze(er.M.Koerper, Zustandsart.Schulter, Stufe.Schwer); Ist.Wahr(x.FaehrtUntenHeim(er.Nummer), "mit so einer Verletzung ist Schluss"); t.Klick("vorspulen", ("wie", "tag")); if ((t.Drueber ?? t.Seite) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
         string abend = t.Werte["abend"]!.ToJsonString(); Ist.Wahr(er.Heim && abend.Contains("back", StringComparison.Ordinal) && abend.Contains("home", StringComparison.Ordinal), $"heim {er.Heim}, Ereignisse {string.Join(" ", x.Ereignisse.Select(e => e.Kennung))}, am Abend: {abend}");
     }
+
+    /// <summary>26: Ist Schluss, bietet keine Seite mehr an hinaufzugehen, auch wenn es vorher fest so eingeteilt war.</summary>
+    [Pruefung]
+    public static void Beim_Abzug_wird_nichts_nach_oben_angeboten()
+    {
+        bool geprueft = false;
+        for (int saat = 1; saat <= 8; saat++)
+        {
+            using var t = Everest(saat); Los(t); var x = t.Kern.Expedition!; for (int i = 0; i < 20 && x.Stand == Expeditionsstand.Laeuft && x.Da.Count(o => o.Wo > 0) < 2; i++) { t.Klick("vorspulen", ("wie", "tag")); for (int k = 0; k < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; k++) t.Klick("antwort", ("nr", 0)); } t.Zeig(Seitennamen.Expedition); var gruppen = t.Werte["gruppen"]!.AsArray(); bool eingeteilt = false;
+            for (int g = 0; g < gruppen.Count && !eingeteilt; g++)
+            {
+                t.Klick("aendern", ("gruppe", g)); var hinauf = t.Werte["am_berg"]!.AsArray().FirstOrDefault(a => S(a!["id"]) is var id && !id.EndsWith("_0", StringComparison.Ordinal)); if (hinauf is null) { t.Klick("zurueck"); continue; }
+                t.Klick("aufgabe", ("id", S(hinauf["id"]))); t.Klick("ruhig"); t.Klick("fertig"); if ((t.Drueber ?? t.Seite) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); eingeteilt = true;
+            }
+            if (!eingeteilt) continue; x.BrichAb(); if (!x.ZiehtAb) continue; geprueft = true; t.Zeig(Seitennamen.Expedition);
+            string alles = t.Werte["jetzt"]!.ToJsonString() + t.Werte["gruppen"]!.ToJsonString(); Ist.Wahr(!alles.Contains("Move up", StringComparison.Ordinal) && !alles.Contains("Carry loads", StringComparison.Ordinal) && !alles.Contains("Prepare", StringComparison.Ordinal), $"Lauf {saat}: {alles}");
+        }
+        Ist.Wahr(geprueft, "ein Abzug mit fester Einteilung");
+    }
 }
