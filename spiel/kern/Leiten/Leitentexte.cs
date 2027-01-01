@@ -62,7 +62,7 @@ public static class Leitentexte
     };
     private static readonly string[] Haltegrunds =
     {
-        "expedition.halt_gutes_wetter", "expedition.halt_gruppe_zurueck", "expedition.halt_auftrag", "expedition.halt_jemand_krank", "expedition.halt_notruf", "expedition.halt_essen_knapp", "expedition.halt_frage", "expedition.halt_todesfall", "expedition.halt_lager_weg", "expedition.halt_ende", "expedition.halt_zeit_reicht_nicht",
+        "expedition.halt_gutes_wetter", "expedition.halt_gruppe_zurueck", "expedition.halt_auftrag", "expedition.halt_jemand_krank", "expedition.halt_notruf", "expedition.halt_essen_knapp", "expedition.halt_frage", "expedition.halt_todesfall", "expedition.halt_lager_weg", "expedition.halt_ende", "expedition.halt_zeit_reicht_nicht", "expedition.halt_gipfel",
     };
     private static readonly string[] Marschtags =
     {
