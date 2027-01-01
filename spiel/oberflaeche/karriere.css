@@ -74,3 +74,4 @@
 .zuhause .woche { display: flex; flex-direction: column; } .zuhause .woche > .unten { margin-top: auto; padding-top: 12px; flex-wrap: wrap; }
 .leutefuss { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
 .wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }
+.zuhause { gap: 12px; padding-bottom: 18px; } .wm .zuhause .woche > .unten { padding-top: 8px; } .wm .zuhause .woche > .unten .klein { height: 34px; }
