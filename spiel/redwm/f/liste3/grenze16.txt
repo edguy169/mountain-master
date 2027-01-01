@@ -1,0 +1,35 @@
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Tour, Frist -1 Tage nach heute	soll False	ist False
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Tour, Frist +0 Tage nach heute	soll False	ist False
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Tour, Frist +1 Tage nach heute	soll True	ist True
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Expedition, Frist -1 Tage nach heute	soll False	ist False
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Expedition, Frist +0 Tage nach heute	soll False	ist False
+stimmt	PlanungSaison 30 Erinnerung vor der Frist	Expedition, Frist +1 Tage nach heute	soll True	ist True
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_HIMALAYA, Fahrt 7, Frist -1	soll 0	ist 0
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_HIMALAYA, Fahrt 7, Frist +0	soll 500	ist 500
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_HIMALAYA, Fahrt 7, Frist +1	soll 500	ist 500
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_HIMALAYA, Fahrt 0, Frist -1	soll 500	ist 500
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_EAST_AFR, Fahrt 7, Frist -1	soll 0	ist 0
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_EAST_AFR, Fahrt 7, Frist +0	soll 500	ist 500
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_EAST_AFR, Fahrt 7, Frist +1	soll 500	ist 500
+stimmt	PlanungSaison 67 Rücklage bis zur Zahlfrist	OBJ_EAST_AFR, Fahrt 0, Frist -1	soll 500	ist 500
+stimmt	PlanungSaison 291 nur ein Großes und nur einmal verschieben	Projekt, schon verschoben 0	soll True	ist True
+stimmt	PlanungSaison 291 nur ein Großes und nur einmal verschieben	Projekt, schon verschoben 1	soll False	ist False
+stimmt	PlanungSaison 291 nur ein Großes und nur einmal verschieben	Traum, schon verschoben 0	soll True	ist True
+stimmt	PlanungSaison 291 nur ein Großes und nur einmal verschieben	Wochenende, schon verschoben 0	soll False	ist False
+stimmt	PlanungSaison 75 was er vom Ersparten nimmt	Konto -1, erlaubt Stufe 2	soll -1	ist -1
+stimmt	PlanungSaison 75 für eine Tour das ganze Konto	Konto -1	soll -1	ist -1
+stimmt	PlanungSaison 75 was er vom Ersparten nimmt	Konto 0, erlaubt Stufe 2	soll 0	ist 0
+stimmt	PlanungSaison 75 für eine Tour das ganze Konto	Konto 0	soll 0	ist 0
+stimmt	PlanungSaison 75 was er vom Ersparten nimmt	Konto 1, erlaubt Stufe 2	soll 1	ist 1
+stimmt	PlanungSaison 75 für eine Tour das ganze Konto	Konto 1	soll 1	ist 1
+stimmt	PlanungSaison 75 was er vom Ersparten nimmt	Konto 10000, erlaubt Stufe 2	soll 10000	ist 10000
+stimmt	PlanungSaison 75 für eine Tour das ganze Konto	Konto 10000	soll 10000	ist 10000
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag -30	soll 02/05/1964	ist 02/05/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag -1	soll 02/05/1964	ist 02/05/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +0	soll 02/05/1964	ist 02/05/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +1	soll 02/06/1964	ist 02/06/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +13	soll 02/18/1964	ist 02/18/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +14	soll 02/19/1964	ist 02/19/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +15	soll 02/19/1964	ist 02/19/1964
+stimmt	Genehmigungen 116 Frage läuft nicht in der Vergangenheit ab	letzter Tag +60	soll 02/19/1964	ist 02/19/1964
+info	stimmt 34, Abweichung 0

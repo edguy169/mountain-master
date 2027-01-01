@@ -135,8 +135,12 @@ Familie.cs|GemeinsamMoeglich||grenze14
 Familie.cs|NurNochSchwanger||grenze14
 Privatleben.cs|LiestZeitung|x.Tag < Tag - 120|grenze14
 Privatleben.cs|WiederZuhause|Tag - 365|grenze14
-Vereinsziele.cs|Vereinsplan|m <= geld|grenze15
-Vereinsziele.cs|Vormerken|los > K.Heute|grenze15'''
+Vereinsziele.cs|Vormerken|los > K.Heute|grenze15
+PlanungSaison.cs|Notiere|frist > HeuteNr|grenze16
+PlanungSaison.cs|Zurueckgelegt||grenze16
+PlanungSaison.cs|Spaeter|p.Verschoben == 0|grenze16
+PlanungSaison.cs|Eigenes||grenze16
+Genehmigungen.cs|Spaetestens||grenze16'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []
