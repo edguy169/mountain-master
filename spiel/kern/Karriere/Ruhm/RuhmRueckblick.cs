@@ -71,14 +71,16 @@ public static class Weiterspielen
         if (wer == 0)
         {
             var e = k.Bestand[alt].Kletterer; var geboren = ((Ruhmthema)k.Ruhm).Geboren(nummer)!.Value; var a = kern.Anlage; var r = kern.Wuerfel;
-            var n = NeuerKletterer.Gewuerfelt(a, kern.Kartei, r, Math.Clamp(k.Heute.Year, Welt_Jahr0, Welt_Jahr1), true); n.Frau = kind.Tochter; if (a.Namen.GibtOrt(e.Land, e.Heimat)) n.SetzeHeimat(e.Land, e.Heimat); n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - kind.Alter)).First();
+            // China nimmt von 1966 an ein paar Jahre niemanden in den Kader auf. Das eigene Kind klettert trotzdem, gewürfelt wird es wie im letzten Jahr davor
+            int jahr = Math.Clamp(k.Heute.Year, Welt_Jahr0, Welt_Jahr1); while (jahr > Welt_Jahr0 && !Startregeln.Aufnahme(e.Land, jahr)) jahr--;
+            var n = NeuerKletterer.Gewuerfelt(a, kern.Kartei, r, jahr, true); n.Frau = kind.Tochter; if (a.Namen.GibtOrt(e.Land, e.Heimat)) n.SetzeHeimat(e.Land, e.Heimat); n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - kind.Alter)).First();
             // Talent wird normal gewürfelt, der Schwerpunkt ist in drei von vier Fällen wie beim Elternteil (P197)
             string region = Startregeln.TalentRegion(e.Land, e.Namensliste); var talent = r.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0]; n.Talent = talent;
             if (!n.PunkteWahl.Contains(n.Punkte)) n.Punkte = n.PunkteWahl.OrderBy(x => Math.Abs(x - n.Punkte)).First();      // gewürfelt waren sie für ein anderes Alter
             if (n.Pruefe().Count > 0) n.Talent = Talentstufe.Gut;      // im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn
             n.Schwerpunkt = r.Random() < k.Regeln.Daten["familie_npc"].GetProperty("kind_klettert").GetProperty("schwerpunkt_wie_eltern").GetDouble() ? e.Schwerpunkt : a.Eigenschaften.WuerfleSchwerpunkt(r, region);
             n.WuerfleName(r); if (e.Nachname.Length > 0) n.Nachname = e.Nachname; n.WuerfleAussehen(r); n.VerteilePunkte(r); n.WuerfleCharakter(r); var neu = n.Fertig(kern.Kartei, r);
-            (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); wer = neu.Nummer; freunde = Freunde(k, alt);
+            (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); if (k.Leute.Kind(alt, nummer) is { Name.Length: > 0 } heisst) neu.Vorname = heisst.Name; wer = neu.Nummer; freunde = Freunde(k, alt);
         }
         // Den Elternteil kennt es natürlich, er kann ihm als Mentor helfen
         bool neuDa = kind.Wer == 0; k = Uebergib(kern, wer); if (neuDa) { k.Leute.IstKindVon(wer, alt); k.Beziehungen.SindVerwandt(wer, alt); k.Verteiler.Schritt(() => k.Geld.NimmErbe(wer, alt, k.Bestand[wer].Kletterer.Geburtstag)); }

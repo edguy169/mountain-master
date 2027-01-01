@@ -85,7 +85,7 @@ public abstract class Karriereseite : WerteSeite
     protected string T(string schluessel, params (string, object)[] werte) => Kern.Texte.Hole(schluessel, werte);
     protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
     /// <summary>Wo er gerade steckt: zuhause, unterwegs, am Berg oder dort geblieben.</summary>
-    private string Wo(Mensch ich) => K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
+    private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 
     /// <summary>Ein fertiger Satz. Werte, die selbst ein Text sind, und Tage wie 1963-02-10 kommen in der Sprache und Schreibweise des Spielers.</summary>
     protected string Satz(TextRef t) => MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Satz(Kern.Texte, t.Werte.Values.Any(IstTag) ? new TextRef(t.Schluessel, t.Werte.ToDictionary(w => w.Key, w => IstTag(w.Value) ? F.TagMonatJahr(DateOnly.ParseExact(w.Value, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)) : w.Value)) : t);
