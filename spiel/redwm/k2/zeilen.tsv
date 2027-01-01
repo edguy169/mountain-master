@@ -226,26 +226,26 @@ K	rechnet	spieler	nachweis	notiz
 556	halb	halb	GeldHaushalt.cs:277 verkauft die eigene Wohnung bei jeder Trennung, behalten und auszahlen gibt es nicht und es wird nicht gefragt	Fund B24
 557	halb	Kind wählbar, aber wenn es nicht will oder unter 7 ist passiert still nichts; Zwingen unmöglich	Seiten/Karriere/WocheSeite.cs:59; Leute/LeuteKinder.cs:84-92; Beziehungen/Privatleben.cs:457-461; Versuch redwm/k2/K2Probe_Kind.cs.txt	Fund N-KIND
 558	halb	Das Kind entscheidet selbst; Zwang kann beim Spieler nie vorkommen	Leute/LeuteKinder.cs:98-106; KindMitnehmen nie mit gezwungen gerufen (Privatleben.cs:461)	Fund N-KIND
-559	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-560	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-561	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-562	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-563	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-564	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-565	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
-566	ja	Familien-Seite, Aussprache- und Umzugskarte	Beziehungen/Zuhause.cs:268-275; Seiten/Karriere/FamilieSeite.cs:37-39	-
+559	ja	entfällt (nur andere)	familie_npc.json Jahre 1963 und 2020	einzeln in Runde 2
+560	ja	entfällt (nur andere)	partner_klettert_wenn_enger_freund_frei, Sympathie 80	einzeln in Runde 2
+561	ja	entfällt (nur andere)	Familie.cs Trenne, danach_neu, Kinder bei der Mutter, Unterhalt	einzeln in Runde 2
+562	ja	ja	lohn_partner in familie_npc.json wie Konzept, benutzt in GeldHaushalt.cs:35	einzeln in Runde 2
+563	ja	ja	kletterpaar Regeln, keine Tricks gegen Kletterpartner (Tricks.cs:66)	einzeln in Runde 2
+564	ja	entfällt (nur andere)	familie_npc.json kletterinnen	einzeln in Runde 2
+565	ja	ja	Glaube.cs Schritte und Visionäre, Spieler zählt als visionär; gehört haben gilt ab dem Folgejahr für alle	einzeln in Runde 2
+566	ja	ja	Glaube.cs HaeltFuerMoeglich Vertrauen ab 60	einzeln in Runde 2
 567	ja	Ende-Seite Weiterspielen	kern.tests Weiterspielen 7 in Ordnung 0 rot (dotnet run ... tests --filter Weiterspielen)	
 568	ja	Knopf mit Kind weiterspielen	Seiten/Karriere/EndeSeite.cs:27; Prüfung wie K567	
-569	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
-570	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+569	halb	halb	Mentor.cs JahrMentor und FragtMentor; Spieler kann selbst nie anbieten (PersonReden.cs nur Knopf mentor), NachTourMentor überspringt den Spieler als Mentor, und als gefragter Mentor gibt es keine Probetour	Fund B25
+570	ja	ja	muss_passen 1 Punkt, 8 Jahre, Spieler 2	einzeln in Runde 2
 571	ja	Mentorfrage auf der Personenseite	Beziehungen/Mentor.cs:23-66, daten/mentor.json	Anteile sind Sache fürs Eichen
-572	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
-573	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
-574	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
-575	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
-576	ja	Personen-Seite: Mentor, Wort einlegen; Angebote als Karte	Seiten/Karriere/PersonReden.cs:41-43	-
+572	ja	ja	Beiträge Eingeladen, LerntKennen, erzählt alles ehrlich (Tricks.cs:127), kein Lernbonus	einzeln in Runde 2
+573	ja	ja	FreutSich halb, Chronik (SeitenthemaLeben.cs:70)	einzeln in Runde 2
+574	ja	ja	fuersprache 60 und 75, Knopf wort_einlegen, halbe Änderung trifft Mentor	einzeln in Runde 2
+575	ja	ja	bezahlt_fuer_ihn höchstens halbes Erspartes, Frage mentor_zahlt	einzeln in Runde 2
+576	halb	halb	Ende bei weniger als 0,5 da, aber MentorZuEnde setzt keine Rivalität bei Stolzen oder Wetteifernden	Fund C22
 577	ja	entfällt	Beziehungen/Mentor.cs:23-66	Anzahl der Paare nicht nachgemessen
-578	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+578	ja	ja	Chronik je Tour, Rekorde daraus; Seiten Halle und Person	einzeln in Runde 2
 579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
 580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
 581	ja	entfällt	Wert/Wertregeln.cs:186-189	
