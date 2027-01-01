@@ -11,6 +11,17 @@ public static partial class Befehle
     static bool Mehr(string[] a)
     {
         if (a[0] == "rettfund") { Rettfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "gezielt2") { Gezielt2(int.Parse(a[1])); return true; }
+        if (a[0] == "exbasis") { Exbasis(int.Parse(a[1])); return true; }
+        if (a[0] == "gezielt") { Gezielt(int.Parse(a[1])); return true; }
+        if (a[0] == "exfamilie") { Exfamilie(int.Parse(a[1])); return true; }
+        if (a[0] == "listen") { Listen(int.Parse(a[1])); return true; }
+        if (a[0] == "inventar") { Inventar(); return true; }
+        if (a[0] == "rentner2") { Rentner2(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "rentner") { Rentner(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "wernoch3") { Wernoch3(int.Parse(a[1]), int.Parse(a[2]), int.Parse(a[3])); return true; }
+        if (a[0] == "wernoch2") { Wernoch2(int.Parse(a[1]), int.Parse(a[2]), int.Parse(a[3])); return true; }
+        if (a[0] == "wernoch") { Wernoch(int.Parse(a[1]), int.Parse(a[2])); return true; }
         if (a[0] == "grenze5") { Grenze5(int.Parse(a[1])); return true; }
         if (a[0] == "grenze4") { Grenze4(int.Parse(a[1])); return true; }
         if (a[0] == "grenze3") { Grenze3(int.Parse(a[1])); return true; }

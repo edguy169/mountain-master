@@ -1,0 +1,33 @@
+info	Heute 1964-12-01, lebt True, Lebende 417, alle 444
+info	von Hand gestorben 43, tot insgesamt 70, in Rente gesetzt 54
+liste	Beziehungen.Angehoerige	Aufrufe 374	Einträge 14	tot 0	Rente 3	selbst 0	doppelt 0	Fehler 0	
+liste	Beziehungen.Bekannte	Aufrufe 374	Einträge 6163	tot 0	Rente 905	selbst 0	doppelt 0	Fehler 0	
+liste	Beziehungen.Freunde	Aufrufe 374	Einträge 1038	tot 0	Rente 158	selbst 0	doppelt 0	Fehler 0	
+nicht	Beziehungen.GemeinsamMoeglich(IEnumerable`1 kinder,Int32 a,Int32 b)
+liste	Beziehungen.InDerGegend	Aufrufe 374	Einträge 9944	tot 0	Rente 1525	selbst 374	doppelt 0	Fehler 0	
+liste	Beziehungen.KamVor	Aufrufe 374	Einträge 1122	tot 748	Rente 0	selbst 0	doppelt 0	Fehler 0	1->2
+liste	Beziehungen.Mentoren	Aufrufe 374	Einträge 24	tot 0	Rente 7	selbst 0	doppelt 0	Fehler 0	
+liste	Beziehungen.Rivalen	Aufrufe 374	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Beziehungen.Schuetzlinge	Aufrufe 374	Einträge 24	tot 0	Rente 4	selbst 0	doppelt 0	Fehler 0	
+nicht	Beziehungen.Tote(LawineAmBerg l)
+nicht	Beziehungen.ZuHause(LawineAmBerg l)
+liste	Leute.Eltern	Aufrufe 374	Einträge 1	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Leute.MentorenAmAnfang	Aufrufe 374	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Leute.Nachbarn	Aufrufe 22	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Leute.get_Stufen	Aufrufe 1	Einträge 5	tot 2	Rente 0	selbst 0	doppelt 0	Fehler 0	0->7
+liste	Planung.Fragbare	Aufrufe 374	Einträge 10618	tot 0	Rente 1567	selbst 0	doppelt 0	Fehler 0	
+nicht	Planung.GutGenugFuer(IEnumerable`1 leute,String ziel,String route,DateOnly von,DateOnly bis,Int32 fehltHoechstens)
+liste	Planung.Landsleute	Aufrufe 28	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Planung.Rivalen	Aufrufe 374	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+nicht	Planung.WenFragen(Int32 leiter,String ziel,String route,DateOnly von,DateOnly bis,Int32 hoechstens)
+liste	Expeditionen.<Gebiete>b__274_0	Aufrufe 0	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 22	The given key was not present in the dictionary.
+nicht	Expeditionen.Bekommt(String ziel,Int32[] wunsch,DateOnly ab,Int32 ausser)
+liste	Expeditionen.Beste	Aufrufe 28	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+nicht	Expeditionen.Gebiete(String[] namen)
+nicht	Expeditionen.Kandidaten(Geldgeber g,Int32 ausser)
+liste	Expeditionen.Leute	Aufrufe 28	Einträge 0	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+nicht	Expeditionen.Trifft(Fahrt f,DateOnly tag,Boolean stark)
+liste	Ruhm.TourenIndex	Aufrufe 374	Einträge 2481	tot 135	Rente 109	selbst 2	doppelt 0	Fehler 0	5->200
+liste	Zeit.Bei	Aufrufe 22	Einträge 8	tot 0	Rente 0	selbst 0	doppelt 0	Fehler 0	
+liste	Zeit.GuteMonate	Aufrufe 22	Einträge 106	tot 42	Rente 5	selbst 0	doppelt 0	Fehler 0	0->2
+liste	Zeit.Monatswerte	Aufrufe 22	Einträge 264	tot 57	Rente 41	selbst 0	doppelt 10	Fehler 0	0->58

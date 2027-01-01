@@ -1,0 +1,1040 @@
+Karriere	Altprofil	Eigenschaft	Koennen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Altprofil	Eigenschaft	Eigenschaften	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Altprofil	Eigenschaft	Geschichte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Altprofil	Eigenschaft	Groesste	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	AmBergGelernt	Eigenschaft	Was	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Angaben`1	Speicher	_werte	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:10[_werte.Key=320,_werte.Key=77,_werte.Key=355] | rente:11[_werte.Key=413,_werte.Key=40,_werte.Key=58] | rente:12[_werte.Key=47,_werte.Key=72,_werte.Key=110] | rente:12[_werte.Key=47,_werte.Key=
+Karriere	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	AnlaesseAmBerg	Eigenschaft	Alle	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Aufstellung	Eigenschaft	Hochtraeger	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Hochtraeger=4]
+Karriere	BebenInDerGegend	Eigenschaft	Tote	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	BebenInDerGegend	Eigenschaft	Vermisste	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Bergergebnis	Eigenschaft	Oben	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Berginfo	Eigenschaft	Laender	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Bergverzeichnis	Speicher	_nachId	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Bergverzeichnis	Speicher	_nachLand	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Bergverzeichnis	Eigenschaft	Alle	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Bergverzeichnis	Methode	In(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Bestand	Speicher	_nachNummer	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:40[_nachNummer.Key=14,Mensch=14,_nachNummer.Key=26]; rente:36[_nachNummer.Key=16,Mensch=16,_nachNummer.Key=28] | tot:40[_nachNummer.Key=2,Mensch=2,_nachNummer.Key=4]; rente:38[_nachNummer.Key=38,M
+Karriere	Bestand	Speicher	_lebende	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[Mensch=16,Mensch=28,Mensch=40] | rente:19[Mensch=38,Mensch=50,Mensch=77]
+Karriere	Bestand	Eigenschaft	Lebende	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[Mensch=16,Mensch=28,Mensch=40] | rente:19[Mensch=38,Mensch=50,Mensch=77]
+Karriere	Bestand	Eigenschaft	Alle	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:25[Mensch=14,Mensch=26,Mensch=35]; rente:18[Mensch=16,Mensch=28,Mensch=40] | tot:25[Mensch=2,Mensch=4,Mensch=15]; rente:19[Mensch=38,Mensch=50,Mensch=77]
+Karriere	Bestand	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Chronikeintrag	Eigenschaft	Wer	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:6[Wer=14,Wer=94,Wer=45]; rente:5[Wer=16,Wer=72,Wer=128] | tot:6[Wer=4,Wer=308,Wer=2]; rente:3[Wer=38,Wer=103,Wer=287]
+Karriere	Fahrt	Eigenschaft	LeuteListe	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:2[LeuteListe=68,LeuteListe=450]
+Karriere	Fahrt	Eigenschaft	Leute	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:2[Leute=68,Leute=450]
+Karriere	Fahrt	Eigenschaft	Geblieben	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:1[Geblieben=68]
+Karriere	Fahrten	Speicher	_alle	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:2[Fahrt.Leute:Rueckreise=68,Fahrt.Leute:Rueckreise=450]
+Karriere	Fahrten	Speicher	_je	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:3[_je.Key=450,Fahrt.Leute:Rueckreise=450,Fahrt.Leute:Rueckreise=68]
+Karriere	Fahrten	Eigenschaft	Alle	stimmt	Tote nur auf Fahrten, die schon auf der Rückreise sind; geplante Fahrten ohne Tote (wernoch2)	tot:2[Fahrt.Leute:Rueckreise=68,Fahrt.Leute:Rueckreise=450]
+Karriere	Fahrten	Methode	Von(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Getrennte bleiben Bekannte	getrennt:2[Fahrt.Leute:Geplant=78@18,Fahrt.Leute:Geplant=18@78] | getrennt:4[Fahrt.Leute:Geplant=78@18,Fahrt.Leute:Geplant=18@78,Fahrt.Leute:Geplant=487@249] | getrennt:4[Fahrt.Leute:Hinreise=78@18,Fa
+Karriere	Fahrten	Methode	Verschiebe(Fahrt,DateOnly,Nullable<Int32>)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Karriere	Fahrten	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Fahrtkosten	Eigenschaft	Posten	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Fahrtplan	Eigenschaft	Leute	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Fragen	Speicher	_offen	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Fragen	Speicher	_tun	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Fragen	Eigenschaft	Offen	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Fragen	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Freigekommen	Eigenschaft	Wer	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Fuehrung	Eigenschaft	Kunden	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Gipfel	Eigenschaft	Oben	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Jahreszeiten	Speicher	_monate	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Jahreszeiten	Speicher	_winter	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:1[_winter.Value.Item2=320]
+Karriere	Kalender	Speicher	_taten	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Kalender	Speicher	_woche	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Kalender	Speicher	_tage	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Kalender	Speicher	_termine	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Kalender	Speicher	_aus	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Kalender	Eigenschaft	Angebot	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Kalender	Eigenschaft	Woche	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Kalender	Eigenschaft	Termine	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Kalender	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Kalender	Methode	Schreibe(Tagesplan)	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Karrierefrage	Eigenschaft	Antworten	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereregeln	Speicher	_laender	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriereregeln	Speicher	_berufe	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriereregeln	Eigenschaft	Wochenplan	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriereregeln	Eigenschaft	Figuren	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriereregeln	Eigenschaft	Berufe	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriereregeln	Methode	Expeditionsberge(JsonElement,JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Karriererueckblick	Eigenschaft	Groesste	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	Rekorde	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	Partner	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	Rivalen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	Routennamen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	NachIhm	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriererueckblick	Eigenschaft	Mentoren	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karrierewelt	Speicher	_halte	stimmt	Haltegründe der Uhr, der Tod ist selbst ein Grund	tot:22[Halt.Wer=4,Halt.Wer=35,Halt.Wer=48] | tot:4[Halt.Wer=74,Halt.Wer=356,Halt.Wer=450]
+Karriere	Karrierewelt	Eigenschaft	Themen	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:2[Beziehungsthema.Er=408,Partnerlage.Nummer=408]
+Karriere	Karrierewelt	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	LawineAmBerg	Eigenschaft	Erfasst	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	LawineAmBerg	Eigenschaft	Darueber	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	LawineAmBerg	Eigenschaft	Gewarnt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Messung	Speicher	_zeit	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Messung	Eigenschaft	Zeiten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Karriere	Partnerlage	Eigenschaft	Kinder	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Partnerlage	Eigenschaft	Wuensche	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Planergebnis	Eigenschaft	Verhindert	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	RettungAmBerg	Eigenschaft	Gerettet	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	RettungAmBerg	Eigenschaft	Retter	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	RouteEroeffnet	Eigenschaft	Leute	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Rueckblick	Speicher	_zeilen	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Rueckblick	Eigenschaft	Zeilen	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Rueckblick	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Sammelstand	Eigenschaft	Fehlt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Satz	Eigenschaft	Alle	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Textstand	Methode	Schreibe(TextRef)	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Thema	Speicher	_fest	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Thema	Speicher	_angaben	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Thema	Methode	Hebe(JsonObject,Int32)	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Thema	Methode	NeueAngaben(String,Func<T,JsonNode>,Func<JsonNode,T>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Thema	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Themenwahl	Speicher	_dazu	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Themenwahl	Speicher	_statt	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Themenwahl	Eigenschaft	Kennungen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Toureintrag	Eigenschaft	Oben	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:5[Oben=16,Oben=47,Oben=72]; tot:2[Oben=45,Oben=26] | tot:3[Oben=2,Oben=4,Oben=308]
+Karriere	Toureintrag	Eigenschaft	Dabei	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:1[Dabei=103]; tot:6[Dabei=2,Dabei=74,Dabei=366] | rente:3[Dabei=47,Dabei=72,Dabei=16]; tot:4[Dabei=14,Dabei=94,Dabei=106]
+Karriere	Toureintrag	Eigenschaft	Tote	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Toureintrag	Eigenschaft	Gipfelteam	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:1[Gipfelteam=103]; tot:8[Gipfelteam=2,Gipfelteam=74,Gipfelteam=4] | rente:5[Gipfelteam=47,Gipfelteam=72,Gipfelteam=16]; tot:6[Gipfelteam=14,Gipfelteam=94,Gipfelteam=45]
+Karriere	Toureintrag	Eigenschaft	Hochtraeger	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Toureintrag	Eigenschaft	Weitere	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Toureintrag	Eigenschaft	Gerettet	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Toureintrag	Eigenschaft	Retter	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Toureintrag	Methode	Rollen(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Tourstil	Eigenschaft	Weitere	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Tourvorschlag	Eigenschaft	Mit	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Verteiler	Speicher	_hoerer	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Verteiler	Speicher	_offen	nicht geprüft	blieb in beiden Läufen leer	
+Karriere	Vorlauf	Eigenschaft	Halte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Vormerkliste	Speicher	_tage	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Karriere	Vormerkliste	Speicher	_nachNr	stimmt	Vormerkungen für Tote werden beim Ausführen übersprungen (Vormerkliste.cs 89 gelesen, Läufe ohne Nachrichten an Tote)	rente:18[Vormerkung.Wer=72,Vormerkung.Wer=16,Vormerkung.Wer=28]; tot:24[Vormerkung.Wer=14,Vormerkung.Wer=26,Vormerkung.Wer=35] | rente:18[Vormerkung.Wer=72,Vormerkung.Wer=16,Vormerkung.Wer=28]; tot:25
+Karriere	Vormerkliste	Speicher	_tun	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Karriere	Vormerkliste	Methode	Fuer(Int32)	stimmt	Vormerkungen für Tote werden beim Ausführen übersprungen (Vormerkliste.cs 89 gelesen, Läufe ohne Nachrichten an Tote)	tot:6[Vormerkung.Wer=4@4,Vormerkung.Wer=35@35,Vormerkung.Wer=48@48]; rente:6[Vormerkung.Wer=38@38,Vormerkung.Wer=50@50,Vormerkung.Wer=77@77] | tot:6[Vormerkung.Wer=74@74,Vormerkung.Wer=356@356,Vormerk
+Karriere	Vormerkliste	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Karriere	Zeitungsausgabe	Eigenschaft	Meldungen	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:8[Zeitungsmeldung.Wer=38,Zeitungsmeldung.Wer=340,Zeitungsmeldung.Wer=77]; tot:15[Zeitungsmeldung.Wer=256,Zeitungsmeldung.Wer=366,Zeitungsmeldung.Wer=2] | tot:12[Zeitungsmeldung.Wer=356,Zeitungsm
+Karriere	Zeitungsmeldung	Eigenschaft	Wer	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Zwischenfall	Eigenschaft	Tote	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Beispiel	Postkarten	Speicher	_karten	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Beispiel	Postkarten	Methode	Hebe(JsonObject,Int32)	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Beziehungen	Adressbuch	Speicher	Leute	stimmt	Freunde und Familie behalten Tote mit Absicht (Beziehungsthema.cs 141); Bekannte(wer) liefert keine Toten	rente:12[Kontakt.Wer=47,Kontakt.Wer=58,Kontakt.Wer=72] | rente:18[Kontakt.Wer=38,Kontakt.Wer=50,Kontakt.Wer=77] | tot:18[Kontakt.Wer=14,Kontakt.Wer=68,Kontakt.Wer=94]; rente:12[Kontakt.Wer=47,Kontakt.
+Beziehungen	Beziehungsdaten	Speicher	_nachName	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_wesen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_passt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_gegen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_jePunkt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_jePunkt=2]
+Beziehungen	Beziehungsdaten	Speicher	_grenze	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_heiratMann	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_heiratFrau	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_nie	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_nieAberFest	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_vorher	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_kinder	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_trennt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_wohnt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_wiederArbeit	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_kinderzahl	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_kinderzahl=2,_kinderzahl=4]
+Beziehungen	Beziehungsdaten	Speicher	_kinderanteil	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_trenntMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_spaet	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_sonst	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufF63	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufF20	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufM63	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufM20	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufF	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_berufM	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_unternehmung	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_unsportlich	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_schliessen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_wegMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_gefahr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_geld	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_hinhalten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_latte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_willNach	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_latteFrau	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_eheTiefer	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_heiratMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_hinhaltenMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_spaeterDran	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_schwanger	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_weg	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_weg.Item1=14] | tot:1[_weg.Item1=2]
+Beziehungen	Beziehungsdaten	Speicher	_sprachen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_tote	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100] | tot:4[_tote.Value=35,_tote.Value=4,_tote.Value=15]; rente:1[_tote.Value=50]
+Beziehungen	Beziehungsdaten	Speicher	_bergwert	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_ohneFlasche	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_alpinstil	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_frei	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_trickSchwere	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_anstandMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_versuchungMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Speicher	_erkennt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	Stufen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	Schlechte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	Spanne	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	HoechsteSchwere	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	Unternehmungen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Eigenschaft	ZielGewinn	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Methode	JahrTabelle(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Methode	JeJahr(JsonElement,String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Methode	Mal(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Methode	Zahlen(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsdaten	Methode	Charakter(Zufall,String,Schwerpunkt,Boolean)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Beziehungen	Beziehungsthema	Speicher	_lagen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Speicher	_wieder	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_wieder=413] | tot:3[_wieder=48,_wieder=102,_wieder=115]; rente:1[_wieder=340]
+Beziehungen	Beziehungsthema	Speicher	_kennt	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_verlor	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_ruf	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_paare	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:25[_paare.Key.Item1=28,_paare.Key.Item1=47,_paare.Key.Item2=72] | rente:35[_paare.Key.Item1=77,_paare.Key.Item1=103,_paare.Key.Item1=116]; tot:1[_paare.Key.Item1=15] | tot:40[_paare.Key.Item1=2,
+Beziehungen	Beziehungsthema	Speicher	_start	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_start.Item1=205] | rente:2[_start.Item1=420,_start.Item1=355]
+Beziehungen	Beziehungsthema	Speicher	_leben	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_ehepaare	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_begleiter	Fund	F12 Begleitung bleibt nach der Trennung	
+Beziehungen	Beziehungsthema	Speicher	_geschafft	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Beziehungen	Beziehungsthema	Speicher	_taten	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_lawinen	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_hinterblieben	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_falsch	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_mentor	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_schueler	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_schueler.Key=50] | rente:1[_schueler.Key=50]; tot:3[_schueler.Key=26,_schueler.Value=366,_schueler.Key=15] | rente:3[_schueler.Key=72,_schueler.Key=128,_schueler.Key=16] | rente:3[_schueler.K
+Beziehungen	Beziehungsthema	Speicher	_fuersprache	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Beziehungen	Beziehungsthema	Speicher	_folgen	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_gelernt	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_liessZurueck	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_camper	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_camper=193] | rente:1[_camper=28]
+Beziehungen	Beziehungsthema	Speicher	_amOrt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[_amOrt.Value=413,_amOrt.Value=452,_amOrt.Value=128] | rente:19[_amOrt.Value=408,_amOrt.Value=77,_amOrt.Value=420]
+Beziehungen	Beziehungsthema	Speicher	_dort	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_dort.Key=47]
+Beziehungen	Beziehungsthema	Speicher	_abgelehnt	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Beziehungsthema	Speicher	_tagebuch	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:12[Tagebuchzeile.Wer=238,Tagebuchzeile.Wer=115,Tagebuchzeile.Wer=416]; rente:13[Tagebuchzeile.Wer=442,Tagebuchzeile.Wer=481,Tagebuchzeile.Wer=355] | tot:13[Tagebuchzeile.Wer=284,Tagebuchzeile.Wer=
+Beziehungen	Beziehungsthema	Speicher	_geheim	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	fahrtab:1[Geheimnis.Fahrt=5541]
+Beziehungen	Beziehungsthema	Speicher	_kenntPlan	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:20[_kenntPlan.Item1=40,_kenntPlan.Item2=72,_kenntPlan.Item2=205] | rente:21[_kenntPlan.Item2=340,_kenntPlan.Item1=38,_kenntPlan.Item2=492] | rente:21[_kenntPlan.Item2=77,_kenntPlan.Item2=38,_ken
+Beziehungen	Beziehungsthema	Speicher	_streitAm	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Eigenschaft	Lagen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Eigenschaft	Tagebuch	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:12[Tagebuchzeile.Wer=238,Tagebuchzeile.Wer=115,Tagebuchzeile.Wer=416]; rente:13[Tagebuchzeile.Wer=442,Tagebuchzeile.Wer=481,Tagebuchzeile.Wer=355] | tot:13[Tagebuchzeile.Wer=284,Tagebuchzeile.Wer=
+Beziehungen	Beziehungsthema	Methode	Bekannte(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben; Getrennte bleiben Bekannte	rente:33[Bekannte(Int32)=413@1,Bekannte(Int32)=452@1,Bekannte(Int32)=47@16]; getrennt:4[Bekannte(Int32)=78@18,Bekannte(Int32)=18@78,Bekannte(Int32)=542@230] | rente:40[Bekannte(Int32)=38@1,Bekannte(In
+Beziehungen	Beziehungsthema	Methode	Freunde(Int32,Freundschaft)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben; Getrennte bleiben Bekannte	rente:33[Freunde(Int32,Freundschaft)=413@1,Freunde(Int32,Freundschaft)=452@1,Freunde(Int32,Freundschaft)=47@16]; getrennt:4[Freunde(Int32,Freundschaft)=78@18,Freunde(Int32,Freundschaft)=18@78,Freunde(
+Beziehungen	Beziehungsthema	Methode	GemeinsamMoeglich(IEnumerable<Int32>,Int32,Int32)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Beziehungen	Beziehungsthema	Methode	KinderVon(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Methode	KenntZuege(Int32,Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Methode	Angehoerige(Int32)	Fund	F18 Ex-Ehepartner bleibt Angehöriger	getrennt:2[Angehoerige(Int32)=78@18,Angehoerige(Int32)=18@78] | rente:1[Angehoerige(Int32)=408@1]; getrennt:2[Angehoerige(Int32)=78@18,Angehoerige(Int32)=18@78]
+Beziehungen	Beziehungsthema	Methode	Tote(LawineAmBerg)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Beziehungen	Beziehungsthema	Methode	ZuHause(LawineAmBerg)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Beziehungen	Beziehungsthema	Methode	Mentoren(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Beziehungsthema	Methode	Schuetzlinge(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Beziehungsthema	Methode	KamVor(Int32)	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:34[KamVor(Int32)=2@1,KamVor(Int32)=2@4,KamVor(Int32)=2@35]
+Beziehungen	Beziehungsthema	Methode	InDerGegend(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben; Getrennte bleiben Bekannte	rente:40[InDerGegend(Int32)=340@1,InDerGegend(Int32)=408@1,InDerGegend(Int32)=420@4]; getrennt:8[InDerGegend(Int32)=78@18,InDerGegend(Int32)=18@78,InDerGegend(Int32)=505@202] | rente:40[InDerGegend(In
+Beziehungen	Beziehungsthema	Methode	Zugnamen(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Beziehungsthema	Methode	Rivalen(Int32)	stimmt	gezielt: tote Rivalen 0 von 10, Aufgehörte bleiben Rivalen (Vergangenheit)	
+Beziehungen	Beziehungsthema	Methode	InWorten(Int32,Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Beziehungen	Geheimnis	Eigenschaft	Mitwisser	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Geheimnis	Eigenschaft	Glaeubige	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Leben	Speicher	Fort	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Leben	Speicher	Kinder	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Leben	Speicher	WirdKind	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Leben	Speicher	Weg	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	rente:3[Weg=16,Weg=47,Weg=100]; tot:1[Weg=14] | rente:4[Weg=16,Weg=100,Weg=47]; tot:3[Weg=68,Weg=14,Weg=26] | tot:5[Weg=2,Weg=35,Weg=4]; rente:1[Weg=38] | tot:6[Weg=2,Weg=35,Weg=4]; rente:1[Weg=38]
+Beziehungen	Leben	Methode	Liste(List<Int32>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Beziehungen	Lebenslauf	Eigenschaft	Kinder	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Beziehungen	Lehrer	Speicher	Mentoren	stimmt	gespeichert bleiben Tote, ausgegeben wird nur, wer lebt (Mentor.cs 69)	rente:1[Mentoren=50] | rente:1[Mentoren=50]; tot:2[Mentoren=26,Mentoren=15] | rente:3[Mentoren=72,Mentoren=128,Mentoren=16] | rente:3[Mentoren=72,Mentoren=128,Mentoren=16]; tot:5[Mentoren=137,Mentoren
+Beziehungen	Niederlagen	Speicher	Liste	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:6[Liste.Item1=103,Liste.Item1=116,Liste.Item1=77]; tot:7[Liste.Item1=115,Liste.Item1=102,Liste.Item1=74] | rente:6[Liste.Item1=103,Liste.Item1=116,Liste.Item1=77]; tot:8[Liste.Item1=115,Liste.It
+Beziehungen	Rufstand	Speicher	Ruecksichtslos	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Rufstand	Speicher	Egoistisch	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	
+Beziehungen	Zweisam	Speicher	Nein	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Speicher	Letzter	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Zweisam	Speicher	Touren	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:3[Touren.Item3=2,Touren.Item2=2,Touren.Item3=4]
+Beziehungen	Zweisam	Speicher	Gesagt	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Gesagt.Value.Item1=2]
+Beziehungen	Zweisam	Speicher	Bezahlt	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Speicher	Unklar	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Speicher	WegAerger	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Speicher	Geld	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Beziehungen	Zweisam	Speicher	Reisen	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Speicher	Nur	nicht geprüft	blieb in beiden Läufen leer	
+Beziehungen	Zweisam	Methode	Liste(IEnumerable<Int32>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ereignisse	Ereignisverzeichnis	Speicher	_nachText	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ereignisse	Ereignisverzeichnis	Eigenschaft	Alle	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ereignisse	Hausereignis	Eigenschaft	Wege	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ereignisse	Hausereignis	Eigenschaft	Texte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ereignisse	Hausereignis	Eigenschaft	Antworten	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ereignisse	Hausereignis	Eigenschaft	Werte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ereignisse	Hausereignis	Eigenschaft	Bedingungen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Expeditionen	Expedition	Speicher	Abgemacht	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Expeditionen	Expedition	Speicher	Unten	stimmt	gezielt wie ImBasislager	
+Expeditionen	Expedition	Speicher	Verletzt	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expedition	Speicher	Gefragt	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expedition	Speicher	Marken	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Marken.Value=2]
+Expeditionen	Expeditionsregeln	Speicher	_spalten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[_spalten=40] | tot:2[_spalten=2,_spalten=4]
+Expeditionen	Expeditionsregeln	Speicher	_ab8000	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_ab8000.Value=45]; rente:1[_ab8000.Value=40] | tot:2[_ab8000.Key=4,_ab8000.Value=48]; rente:1[_ab8000.Value=38]
+Expeditionen	Expeditionsregeln	Speicher	_darunter	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_darunter.Key=2,_darunter.Key=4]
+Expeditionen	Expeditionsregeln	Speicher	_grenzen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[_grenzen.Value.Item4=40] | tot:3[_grenzen.Value.Item1=2,_grenzen.Value.Item2=4,_grenzen.Value.Item4=2]
+Expeditionen	Expeditionsregeln	Speicher	_flaschenJahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_flaschenM	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_stand	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_zeilen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_einzelne	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:2[_einzelne.Item5=100,_einzelne.Item6=100] | tot:1[_einzelne.Item4=2]; rente:1[_einzelne.Item5=50]
+Expeditionen	Expeditionsregeln	Speicher	_gesperrt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_zu	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_zu.Item1=4]; rente:1[_zu.Item2=217]
+Expeditionen	Expeditionsregeln	Speicher	_nurSeite	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_ostblock	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_ddr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_vorsicht	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_versuchung	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_versuchung.Value=4]
+Expeditionen	Expeditionsregeln	Speicher	_schwere	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_schwere=14]
+Expeditionen	Expeditionsregeln	Speicher	_erwischt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_amt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Speicher	_erkennt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	TypPlus2	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	TypPlus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	TypMinus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	TypNie	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	Vorgefertigt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	Laender	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	ErzaehltSofort	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	SchweigtLieber	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Eigenschaft	Entdeckung	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Methode	Ganze(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Methode	Zeilen(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsregeln	Methode	Tafel(Double)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Expeditionen	Expeditionsthema	Speicher	_zuletzt	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Speicher	_lagen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Speicher	_halbe	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_abgebrochen	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_dach	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_angebot	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_lager	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:3[_lager.Key=193,_lager.Key=420,_lager.Key=481] | rente:3[_lager.Key=72,_lager.Key=100,_lager.Key=123]
+Expeditionen	Expeditionsthema	Speicher	_exp	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Expeditionen	Expeditionsthema	Speicher	_antrag	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Expeditionen	Expeditionsthema	Speicher	_sperre	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_heimlich	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_still	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Expeditionen	Expeditionsthema	Speicher	_entdeckt	nicht geprüft	blieb in beiden Läufen leer	
+Expeditionen	Expeditionsthema	Speicher	_pass	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:1[_pass=26]
+Expeditionen	Expeditionsthema	Speicher	_vereine	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Expeditionen	Expeditionsthema	Speicher	_bilanz	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:6[_bilanz.Key=63,_bilanz.Key=72,_bilanz.Key=118] | tot:1[_bilanz.Value=2]; rente:3[_bilanz.Key=193,_bilanz.Key=420,_bilanz.Key=481]
+Expeditionen	Expeditionsthema	Speicher	_orgas	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_orgas=47]
+Expeditionen	Expeditionsthema	Speicher	_gaeste	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Expeditionen	Expeditionsthema	Speicher	_geber	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Eigenschaft	Lagen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Eigenschaft	Vereine	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Expeditionen	Expeditionsthema	Methode	ImBasislager(Int32)	stimmt	gezielt: 16 laufende Expeditionen, je einer unten gestorben, Tote unten 0	
+Expeditionen	Expeditionsthema	Methode	Arten(Int32,String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Methode	Bekommt(String,Int32[],DateOnly,Int32)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Expeditionen	Expeditionsthema	Methode	Trifft(Fahrt,DateOnly,Boolean)	stimmt	gezielt2: 2776 Aufrufe mit je einem Toten im Team, der Tote nie betroffen	
+Expeditionen	Expeditionsthema	Methode	Eingelagertes(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Expeditionsthema	Methode	Fristen(Int32)	stimmt	wernoch3: keine offenen Fristen zu abgesagten Fahrten	
+Expeditionen	Expeditionsthema	Methode	Beste(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Expeditionen	Expeditionsthema	Methode	Leute(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:4[Leute(String)=63,Leute(String)=28,Leute(String)=110] | rente:5[Leute(String)=340,Leute(String)=408,Leute(String)=420]
+Expeditionen	Expeditionsthema	Methode	Gebiete(String[])	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Expeditionen	Expeditionsthema	Methode	Kandidaten(Geldgeber,Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:1[Kandidaten(Geldgeber,Int32)=340] | rente:2[Kandidaten(Geldgeber,Int32)=58,Kandidaten(Geldgeber,Int32)=205]
+Expeditionen	Expeditionsthema	Methode	BesteZiele(Vereinsstand,Geldgeber,Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Landzeile	Eigenschaft	Saison	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Expeditionen	Verschwiegen	Eigenschaft	Leute	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Leute=14]
+Expeditionen	Verschwiegen	Eigenschaft	Oben	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Oben=14]
+Fern	Berg	Eigenschaft	Starts	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Berg	Eigenschaft	Waende	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Bergseiten	Speicher	_routen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Bergseiten	Eigenschaft	Sicht	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Bergzustand	Speicher	Haken	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Speicher	Seile	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Speicher	Lager	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Speicher	Spur	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Speicher	Staende	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Eigenschaft	Begangen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Eigenschaft	Stuecke	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	Speichern()	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	Zahlen(IEnumerable<Int32>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	Paare(JsonArray)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	HakenUm(JsonObject,Func<Int32,Int32>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	SeileUm(JsonObject,Func<Int32,Int32>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	HakenDazu(JsonObject,JsonObject)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	HakenPlus(JsonObject,JsonObject)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	Haken2(JsonObject,JsonObject,Func<Double,Double,Double>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	LagerUm(JsonNode,Func<Int32,Int32>,Nullable<Int32>,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	LagerPlus(JsonArray,JsonArray,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	SeileAb(JsonObject,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Bergzustand	Methode	SeilePlus(JsonObject,JsonObject,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattbauer	Methode	Nimm(T[],Int32[])	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattbauer	Methode	Haenge(Gelaende,HashSet<UInt32>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Schreibe(Etappenblatt)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Gepackt(Action<BinaryWriter>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Blicke(BinaryReader)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Abschnitte(BinaryReader)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Texte(BinaryReader)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Steigend(BinaryReader)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Kette(BinaryReader)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Genau(BinaryReader,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattdatei	Methode	Spalte(BinaryReader,Int32,String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattlinie	Eigenschaft	Felder	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Speicher	_roh	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Speicher	_kopf	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Speicher	_karteVon	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Speicher	_offen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Eigenschaft	Kaputt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Blattregal	Eigenschaft	Karten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Drohlage	Speicher	Werte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Drohlage	Speicher	Da	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Erstbegehung	Eigenschaft	Leute	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:6[Leute=128,Leute=72,Leute=47]; tot:7[Leute=74,Leute=94,Leute=35] | tot:5[Leute=74,Leute=2,Leute=15]; rente:2[Leute=116,Leute=77]
+Fern	Etappenblaetter	Methode	Umwege(Spielkern,Action<String>)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Speicher	_einblicke	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Speicher	_nachId	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Speicher	_blicke	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	AufKarte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:15[AufKarte=115,AufKarte=334,AufKarte=352]; rente:4[AufKarte=391,AufKarte=240,AufKarte=481] | tot:8[AufKarte=52,AufKarte=137,AufKarte=26]; rente:3[AufKarte=123,AufKarte=138,AufKarte=128]
+Fern	Etappenblatt	Eigenschaft	Spalten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Schutz	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	WandEnden	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Verzeichnis	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Nachbarn	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Routen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Orte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Eigenschaft	Linien	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:6[Blattlinie.Von=16,Blattlinie.Von=28,Blattlinie.Von=40]; tot:6[Blattlinie.Von=14,Blattlinie.Von=26,Blattlinie.Von=35] | tot:6[Blattlinie.Von=15,Blattlinie.Von=2,Blattlinie.Von=4]; rente:2[Blatt
+Fern	Etappenblatt	Eigenschaft	Einblicke	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Etappenblatt	Methode	Blicke(Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Expeditionslernen	Speicher	_zettel	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Expeditionslernen	Speicher	_not	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Expeditionslernen	Speicher	_durch	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Expeditionslernen	Speicher	_vorher	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Expeditionslernen	Methode	Fertig()	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Expeditionslernen	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Fern	Fernausgang	Speicher	Oben	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernausgang	Speicher	Durch	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernausgang	Speicher	SahAlles	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernausgang	Speicher	Haken	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernausgang	Speicher	Seile	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernausgang	Speicher	Lager	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernausgang	Eigenschaft	Ereignisse	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernausgang	Eigenschaft	Gelernt	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernausgang	Eigenschaft	Folgen	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernausgang	Eigenschaft	Rettung	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernausgang	Eigenschaft	Anlaesse	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernausgang	Eigenschaft	Lawinen	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernausgang	Methode	Z(IEnumerable<Int32>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernausgang	Methode	Z(JsonNode)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernausgang	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Fern	Fernblick	Speicher	_kraft	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_duenn	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_droht	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_serac	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_wechteMittel	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_wechteGross	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_spalte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_spaltePartner	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_benutzt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_vorraetig	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_koepfe	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_seile	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_vorrat	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_wie	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_faellt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_plaetze	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_hoehen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_stufe	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_richtung	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_steil	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_firn	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_eis	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_grund	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_hang	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_fuerSchnee	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Speicher	_feldAuf	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Methode	Steckt(Form,Boolean)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Methode	Bleiben(IReadOnlyList<Mitglied>,Int32,DateTime,Double)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernblick	Methode	Lage(Form,DateOnly,Double)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernfahrt	Eigenschaft	Leute	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernfahrt	Eigenschaft	Koerper	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernfahrt	Eigenschaft	Geuebt	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Fern	Fernfahrt	Eigenschaft	Gewicht	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernfahrt	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Fern	Fernfahrt	Methode	KoerperAus(JsonNode)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Ferngegend	Eigenschaft	Liste	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernlauf	Speicher	_leute	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernlauf	Speicher	_zueinander	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernlauf	Speicher	_gelernt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernlauf	Speicher	_jetzt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernlauf	Methode	Hilfe(Tourverlauf)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Fernregeln	Speicher	_tag	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Fernregeln	Speicher	_last	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Fernregeln	Speicher	_hoehe	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_hoehe.Item4=4]
+Fern	Fernregeln	Speicher	_nacht	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Fernregeln	Speicher	_flascheErst	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Fernregeln	Methode	Gelernt(Tourverlauf,Gelaende,IReadOnlyList<Mitglied>,Int32,Func<Int32,Boolean>,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Fernthema	Speicher	_wetterDa	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernthema	Speicher	_fahrten	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Fern	Fernthema	Speicher	_gegenden	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernthema	Speicher	_bestzeit	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:35[_bestzeit.Key=2,_bestzeit.Key=4,_bestzeit.Key=15]; rente:22[_bestzeit.Key=38,_bestzeit.Key=50,_bestzeit.Value=193] | tot:35[_bestzeit.Value=142,_bestzeit.Key=14,_bestzeit.Value=89]; rente:25[_b
+Fern	Fernthema	Speicher	_packt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:4[_packt.Key.Item5=4,_packt.Key.Item4=4,_packt.Key.Item5=2] | tot:6[_packt.Key.Item5=4,_packt.Key.Item4=4,_packt.Key.Item5=2]
+Fern	Fernthema	Speicher	_koepfe	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernthema	Speicher	_namen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernthema	Speicher	_nummer	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40] | tot:25[_nummer.Value=2,_nummer.Value=4,_nummer.Value=15]; rente:19[_nummer.Va
+Fern	Fernthema	Methode	Routen(String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernthema	Methode	Koerper(IEnumerable<Int32>)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Fern	Fernthema	Methode	AufDieKarte()	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Fernthema	Methode	Eroeffnet(Gelaende)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Fern	Fernthema	Methode	SeitenNachSicht(String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Fernthema	Methode	Packt(String,String,Int32,Int32,DateOnly)	nicht geprüft	blieb in beiden Läufen leer	
+Fern	Form	Speicher	Merk	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Feld	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Laenge	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Hoch	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Lagen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Drohungen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	SteckEigen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	SteckFremd	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Form	Speicher	Schlaegt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Fern	Hoehenlage	Speicher	Schnee	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Hoehenlage	Speicher	Weich	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Hoehenlage	Speicher	Bald	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Hoehenlage	Speicher	Stufe	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Hoehenlage	Speicher	Sonne	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Klettern	Speicher	Sturz	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Klettern	Speicher	Tot	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Kopf	Eigenschaft	Ziele	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Fern	Kopf	Speicher	Fels	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Kopf	Speicher	Kraft	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Kopf	Speicher	Eis	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Kopf	Speicher	Koennen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Kopf	Speicher	EisGeraet	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Liniensucher	Methode	Suche(Spielkern,Action<String>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Liniensucher	Methode	Starts(Gelaende,IEnumerable<Route>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Liniensucher	Methode	Einblicke(Spielkern,IReadOnlyList<Rohlinie>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Rohlinie	Eigenschaft	Felder	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Stundenlage	Speicher	Feld	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Zettel	Speicher	_p	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Fern	Zettel	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Fern	Zettel	Methode	Fertig()	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Geld	Fahrtkasse	Speicher	Beitrag	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Beitrag.Key=26]; rente:1[Beitrag.Key=118] | tot:3[Beitrag.Key=2,Beitrag.Value.Item2=15,Beitrag.Key=26] | tot:4[Beitrag.Value.Item2=4,Beitrag.Key=2,Beitrag.Value.Item2=15]
+Geld	Fahrtkasse	Speicher	Genauer	nicht geprüft	blieb in beiden Läufen leer	
+Geld	Fahrtkasse	Speicher	Gezahlt	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:2[Gezahlt.Value.Item1=40,Gezahlt.Value.Item1=16] | tot:1[Gezahlt.Value.Item1=48] | tot:2[Gezahlt.Key=68,Gezahlt.Key=450]; rente:2[Gezahlt.Value.Item1=40,Gezahlt.Value.Item1=58]
+Geld	Fahrtkasse	Speicher	AusVertrag	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	
+Geld	Fahrtkasse	Speicher	Topf	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:2[Zuschuss.Wer=2,Zuschuss.Wer=4]
+Geld	Fahrtkasse	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Geld	Freizeit	Speicher	Urlaub	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Urlaub.Item2=2] | tot:2[Urlaub.Item2=2,Urlaub.Item2=4]
+Geld	Freizeit	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Geld	Geberangabe	Eigenschaft	Laender	nicht geprüft	blieb in beiden Läufen leer	
+Geld	Geldregeln	Speicher	_ortLand	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_ortLage	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_ddr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_lohnjahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_stufen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_stufe	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_jahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_urlaub	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_urlaubAnteil	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_saison	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_saison.Value=2,_saison.Value=4]
+Geld	Geldregeln	Speicher	_saisonOrt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_fuehrerstufen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[_fuehrerstufen.Item2=100] | rente:1[_fuehrerstufen.Item2=50]
+Geld	Geldregeln	Speicher	_fuehrertage	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_fuehrerKann	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_fuehrerKann.Value=4]
+Geld	Geldregeln	Speicher	_zug	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	Plus267	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	Minus267	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_nah	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_marktjahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_markt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_marktregion	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_gebrauchtNur	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_bilderAlpenUsa	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_bilderHimalaya	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_geber	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_bergwert	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[_bergwert.Value=100] | rente:1[_bergwert.Value=50]
+Geld	Geldregeln	Speicher	_miete	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_halten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_erholung	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_food	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:3[_food.Item4=2,_food.Item3=2,_food.Item4=4]
+Geld	Geldregeln	Speicher	_campingNur	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_lebtLieber	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_wohnPlus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_wohnMinus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Speicher	_ortsfaktor	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:11[_ortsfaktor.Key=14,_ortsfaktor.Key=26,_ortsfaktor.Key=35]; rente:7[_ortsfaktor.Key=16,_ortsfaktor.Key=28,_ortsfaktor.Key=40] | tot:9[_ortsfaktor.Key=2,_ortsfaktor.Key=4,_ortsfaktor.Key=15]; ren
+Geld	Geldregeln	Eigenschaft	FuehrerKann	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[FuehrerKann.Value=4]
+Geld	Geldregeln	Eigenschaft	Geber	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Eigenschaft	MagKeineAuftritte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Eigenschaft	Laufzeiten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Methode	Menge(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Methode	Reihe(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Methode	Angebote(String,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Methode	Bestellbar(Int32,Boolean)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldregeln	Methode	Braucht(Double,Int32,Int32,Double,Boolean,Double,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Geld	Geldstand	Speicher	Gelernt	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Speicher	Frei	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Geld	Geldstand	Speicher	UrlaubWeg	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[UrlaubWeg.Value=15] | tot:2[UrlaubWeg.Value=15,UrlaubWeg.Value=4]
+Geld	Geldstand	Speicher	Fehlt	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Geld	Geldstand	Speicher	Sachen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Speicher	Bilder	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Speicher	Kredite	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Speicher	Versichert	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Geld	Geldstand	Speicher	Rettungen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Speicher	Unterwegs	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldstand	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Geld	Geldthema	Speicher	_ratNein	nicht geprüft	blieb in beiden Läufen leer	
+Geld	Geldthema	Speicher	_kassen	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Geld	Geldthema	Speicher	_fuehrziele	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Speicher	_vertraege	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:4[_vertraege.Key=14,_vertraege.Key=127,_vertraege.Key=137]; rente:6[_vertraege.Key=16,_vertraege.Key=138,Vertrag.Wer=72] | tot:4[_vertraege.Key=26,_vertraege.Key=184,_vertraege.Key=352]; rente:4[V
+Geld	Geldthema	Speicher	_vertragVon	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:3[_vertragVon.Key=138,_vertragVon.Key=72,_vertragVon.Key=100] | rente:3[_vertragVon.Key=77,_vertragVon.Key=103,_vertragVon.Key=391]
+Geld	Geldthema	Speicher	_geberkasse	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Geld	Geldthema	Speicher	_buchungen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Speicher	_medien	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[Medienvertrag.Wer=110] | rente:2[Medienvertrag.Wer=110,Medienvertrag.Wer=28] | rente:2[Medienvertrag.Wer=481,Medienvertrag.Wer=103]; tot:1[_medien.Key=416] | rente:3[Medienvertrag.Wer=481,Medi
+Geld	Geldthema	Speicher	_rechte	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:5[_rechte.Key=28,Tourrechte.Leiter=100,Tourrechte.Leiter=123] | tot:2[_rechte.Key=35,_rechte.Key=469]; rente:2[Tourrechte.Leiter=481,Tourrechte.Leiter=77]
+Geld	Geldthema	Speicher	_geld	nicht geprüft	blieb in beiden Läufen leer	
+Geld	Geldthema	Methode	Ausruestung(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Markt(Int32,String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Bestellbar(Int32,Boolean)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	KaufeFehlendes(Int32,IReadOnlyList<String>)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Geld	Geldthema	Methode	Braucht(Int32,String,String,Fahrtart)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	JobsHier(Boolean)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Teile(Fahrt,Fahrtkasse)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Geld	Geldthema	Methode	Fuehrziele(String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	AlleGeber(Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Geld	Geldthema	Methode	VertraegeVon(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:2[Vertrag.Wer=77@77,Vertrag.Wer=103@103]
+Geld	Geldthema	Methode	Vertraege(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Buchungen(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Kreditrahmen(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Geld	Geldthema	Methode	Medienvertraege(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Geld	Kredit	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Geld	Medienvertrag	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Geld	Vertrag	Methode	Schreibe()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Leute	Gesundheit	Speicher	Leiden	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Gesundheit	Speicher	Dauer	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Jugend	Speicher	_satz	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Speicher	_teile	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Methode	Touren(Double,Int32,Double)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Methode	Aufgeteilt(Double)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Methode	Ganz(String,Talentstufe,Func<Faehigkeit,Double,Double>,Int32)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Methode	Anfang()	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Jugend	Methode	Beispiel(String,Talentstufe,Schwerpunkt)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindertouren	Methode	Felder(Gelaende,Kindertour)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindertouren	Methode	Suche(Gelaende,Kindertour)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindertouren	Methode	Felsen(Gelaende,Int32)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_gelernt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_touren	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_koennen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_freundKoennen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_training	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Speicher	_was	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Eigenschaft	Gelernt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Eigenschaft	Touren	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Eigenschaft	Training	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Eigenschaft	NeueWaende	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Eigenschaft	ZurAuswahl	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Methode	Regionen(Spielkern)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Methode	Ganze(Double[],Talentstufe,Schwerpunkt)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Leute	Kindheit	Methode	Zahlen(IEnumerable<Double>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheit	Methode	Texte(IEnumerable<String>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheitsangaben	Eigenschaft	Eigenschaften	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheitsszene	Eigenschaft	Text	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindheitsszene	Eigenschaft	Antworten	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Kindstand	Speicher	Eigenschaften	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrplan	Eigenschaft	Touren	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrplan	Methode	L(String[])	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrplantour	Eigenschaft	Mit	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrplantour	Eigenschaft	Lektionen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Speicher	_marken	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Speicher	_weg	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Speicher	_gesperrt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Eigenschaft	Gesperrt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Eigenschaft	Erlebt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Eigenschaft	Gaeste	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Eigenschaft	Knoepfe	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lehrtour	Methode	Speichern()	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Leute	Lektion	Eigenschaft	Knoepfe	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lektion	Eigenschaft	Lernt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Lernstand	Speicher	Rest	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Lernstand	Speicher	Form	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Leuteregeln	Speicher	_noetig	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_talent	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_passung	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_daheim	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_eisMonate	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_eisMonate=2]
+Leute	Leuteregeln	Speicher	_rostet	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_hoechstensWeg	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_trainingImJahr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_bergtageImJahr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_schwerer	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_teile	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_jeBergtag	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_hoechstensSchwer	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_arbeit	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_start	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_punkte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_punktzahlen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[_punktzahlen=50] | tot:1[_punktzahlen=14]; rente:2[_punktzahlen=40,_punktzahlen=100]
+Leute	Leuteregeln	Speicher	_gruppen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_gruppen.Item2=26]
+Leute	Leuteregeln	Speicher	_alterStart	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_alterNeu	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_passt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_gegen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_ost	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Speicher	_ostOrte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Eigenschaft	Laender	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Eigenschaft	Fest	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[Fest.Item2=2]
+Leute	Leuteregeln	Eigenschaft	ImWechsel	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Eigenschaft	Herkunft	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Methode	Arbeit(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leuteregeln	Methode	PasstZu(Byte)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Leutethema	Speicher	_startfahrten	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:2[_startfahrten.Key=14,Startexpedition.Nummer=14]; rente:2[_startfahrten.Key=16,Startexpedition.Nummer=16] | tot:6[_startfahrten.Key=2,Startexpedition.Nummer=2,_startfahrten.Key=4]
+Leute	Leutethema	Speicher	_kinder	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_fruehereTouren	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_geuebt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:15[_geuebt.Key=16,_geuebt.Key=28,_geuebt.Key=40] | rente:18[_geuebt.Key=38,_geuebt.Key=50,_geuebt.Key=77]
+Leute	Leutethema	Speicher	_ersetzt	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_verwandt	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_person	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_lern	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_krank	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Speicher	_anOrt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[_anOrt.Value=413,_anOrt.Value=452,_anOrt.Value=128] | rente:19[_anOrt.Value=408,_anOrt.Value=77,_anOrt.Value=420]
+Leute	Leutethema	Speicher	_alle	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[_alle=16,_alle=28,_alle=40] | rente:19[_alle=38,_alle=50,_alle=77]
+Leute	Leutethema	Eigenschaft	Stufen	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Stufen=15]
+Leute	Leutethema	Eigenschaft	Wohnorte	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Leutethema	Methode	Arbeitstage(Int32,Int32)	keine Personenliste	die Zahlen sind Tage	tot:4[Arbeitstage(Int32,Int32).Value=14@1,Arbeitstage(Int32,Int32).Value=14@413,Arbeitstage(Int32,Int32).Value=14@452] | tot:5[Arbeitstage(Int32,Int32).Value=48@38,Arbeitstage(Int32,Int32).Value=35@38
+Leute	Leutethema	Methode	Nachbarn(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:10[Nachbarn(String)=413,Nachbarn(String)=452,Nachbarn(String)=128] | rente:9[Nachbarn(String)=340,Nachbarn(String)=408,Nachbarn(String)=38]
+Leute	Leutethema	Methode	Dauerschaeden(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Leutethema	Methode	Kindernamen(Int32,Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Methode	MentorenAmAnfang(Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Leutethema	Methode	Codes(JsonElement,String)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Leutethema	Methode	OffeneStellen()	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Leutethema	Methode	Vorgeschichte(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Leute	Leutethema	Methode	Eltern(Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Leute	Orte	Speicher	_nr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:12[_nr.Value=2,_nr.Value=4,_nr.Value=15]; rente:8[_nr.Value=38,_nr.Value=50,_nr.Value=77] | tot:22[_nr.Value=14,_nr.Value=26,_nr.Value=35]; rente:16[_nr.Value=16,_nr.Value=28,_nr.Value=40]
+Leute	Orte	Speicher	_orte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Speicher	_laender	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Speicher	_km	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Speicher	_nah	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Eigenschaft	Alle	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Methode	Nahe(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Orte	Methode	LaenderVon(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Leute	Szene	Eigenschaft	Uebt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Szene	Eigenschaft	Gelernt	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Vorgabe	Eigenschaft	Werte	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Leute	Wuerfler	Methode	Verteile(Zufall,String,NeuerKletterer,Int32,Int32,Talentstufe,Schwerpunkt,Vorgabe)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Blick	Speicher	Grenzen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Planung	Denkstand	Speicher	Kleine	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Denkstand	Speicher	Plaene	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Planung	Denkstand	Speicher	Merkliste	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:2[Merkliste.Item3=4,Merkliste.Item3=2]
+Planung	Denkstand	Speicher	Oben	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Denkstand	Methode	Schreibe(Func<String,Int32>)	keine Personenliste	Speicherfunktion, siehe Liste 1	
+Planung	Planungsregeln	Speicher	_ziel	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:22[_ziel.Key=14,_ziel.Key=26,_ziel.Key=35]; rente:14[_ziel.Key=16,_ziel.Key=28,_ziel.Key=40] | tot:9[_ziel.Key=2,_ziel.Key=4,_ziel.Key=15]; rente:5[_ziel.Key=38,_ziel.Key=50,_ziel.Key=77]
+Planung	Planungsregeln	Speicher	_berg	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_nachNr	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_wort	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_famWeniger	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_wochenenden	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_wochenenden=2]
+Planung	Planungsregeln	Speicher	_touren	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_touren=2]
+Planung	Planungsregeln	Speicher	_hoeheFrueher	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_passt	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_hoeheBraucht	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_hoeheDazu	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_zielGrenze	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_ohnePlanB	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_lebenJahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_lebenMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_lebenLand	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_lohnMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Speicher	_gefahrPunkte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Eigenschaft	Ziele	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Eigenschaft	Berge	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsregeln	Methode	Paare(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungstexte	Methode	Von(Fehlt)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Planung	Planungsthema	Speicher	_landsleute	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[_landsleute.Value=53,_landsleute.Value=413,_landsleute.Value=452] | rente:19[_landsleute.Value=340,_landsleute.Value=408,_landsleute.Value=420]
+Planung	Planungsthema	Speicher	_routen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_mitBlatt	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_bekannte	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_tourtage	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:2[_tourtage.Value=2,_tourtage.Value=4]
+Planung	Planungsthema	Speicher	_weit	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_wochenende	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Planung	Planungsthema	Speicher	_bericht	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:2[_bericht.Key.Item2=4,_bericht.Key.Item3=4] | tot:3[_bericht.Key.Item3=4,_bericht.Key.Item2=4,_bericht.Key.Item2=2]
+Planung	Planungsthema	Speicher	_orte	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_kopf	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:18[_kopf.Key=16,_kopf.Key=28,_kopf.Key=40] | rente:19[_kopf.Key=38,_kopf.Key=50,_kopf.Key=77]
+Planung	Planungsthema	Speicher	_alsErster	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_gemerkt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:14[_gemerkt.Value=16,_gemerkt.Value=40,_gemerkt.Value=58] | rente:18[_gemerkt.Value=371,_gemerkt.Value=217,_gemerkt.Value=320]
+Planung	Planungsthema	Speicher	_sucht	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_sucht.Value=217]
+Planung	Planungsthema	Speicher	_fahrten	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Planung	Planungsthema	Speicher	_kandidaten	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:5[_kandidaten.Key=116,_kandidaten.Key=77,_kandidaten.Key=38]; tot:8[_kandidaten.Key=115,_kandidaten.Key=4,_kandidaten.Key=15] | tot:17[_kandidaten.Key=14,_kandidaten.Key=26,_kandidaten.Key=35]; 
+Planung	Planungsthema	Speicher	_traum1963	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_startansehen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_namens	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_kontinent	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Speicher	_stil	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Planung	Planungsthema	Speicher	_letzte	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:3[_letzte.Key=74,_letzte.Key=117,_letzte.Key=99]; rente:5[_letzte.Key=128,_letzte.Key=16,_letzte.Key=118] | tot:6[_letzte.Key=334,_letzte.Key=15,_letzte.Key=74]; rente:3[_letzte.Key=103,_letzte.Ke
+Planung	Planungsthema	Eigenschaft	MitBlatt	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	WenFragen(Int32,String,String,DateOnly,DateOnly,Int32)	stimmt	gezielt: 63 Aufrufe, 923 Namen, Tote 0, Aufgehörte 0	
+Planung	Planungsthema	Methode	ImWeg(Int32,DateOnly,DateOnly)	nicht geprüft	blieb in beiden Läufen leer	
+Planung	Planungsthema	Methode	Fragbare(Int32,String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben; Getrennte bleiben Bekannte	rente:40[Fragbare(Int32,String)=408@1,Fragbare(Int32,String)=240@1,Fragbare(Int32,String)=391@1]; getrennt:3[Fragbare(Int32,String)=78@18,Fragbare(Int32,String)=18@78,Fragbare(Int32,String)=505@202] |
+Planung	Planungsthema	Methode	ZieleDort(Int32,Denkstand,Planstand)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	WerKaemeMit(Int32,String,String,DateOnly,DateOnly)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:19[Mitkommer.Wer=408@1,Mitkommer.Wer=240@1,Mitkommer.Wer=391@1] | rente:19[Mitkommer.Wer=408@1,Mitkommer.Wer=240@1,Mitkommer.Wer=492@1] | rente:2[Mitkommer.Wer=452@1,Mitkommer.Wer=413@1]
+Planung	Planungsthema	Methode	Routen(String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Machbar(Denkstand,String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Routen(Int32,String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Merkliste(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Jahresplan(Int32)	Fund	F17 wer aufhören will, bekommt weiter neue Vorhaben	
+Planung	Planungsthema	Methode	WillFreund(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Traumrouten(Int32,Denkstand,Vorsatzstand,Zielangabe,UInt128)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Projekte(Int32,Denkstand,UInt128)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Tourziele(Int32,Denkstand,UInt128,Kraft&)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Wochenendziele(Int32)	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:25[Wochenendziele(Int32).Item2=2@1,Wochenendziele(Int32).Item2=2@38,Wochenendziele(Int32).Item2=2@77]
+Planung	Planungsthema	Methode	RundUm(String,Kletterart)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Ungefaehrliche(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Vorschlaege(Int32,Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Planung	Planungsthema	Methode	Ziele(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Zielstaende(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:4[Zielstand.Von=100@19,Zielstand.Von=100@18,Zielstand.Von=100@9]
+Planung	Planungsthema	Methode	Kandidaten(Zielangabe)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Rivalen(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Planung	Planungsthema	Methode	Gescheiterte(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Erreichbar(Int32,Zielangabe,Nullable<DateOnly>)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Traeume(Int32,Denkstand,UInt128,Int32,Int32,Boolean)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Traumvorschlaege(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Planungsthema	Methode	Landsleute(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:4[Landsleute(String)=63,Landsleute(String)=28,Landsleute(String)=110] | rente:5[Landsleute(String)=340,Landsleute(String)=408,Landsleute(String)=420]
+Planung	Planungsthema	Methode	GutGenugFuer(IEnumerable<Int32>,String,String,DateOnly,DateOnly,Int32)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Planung	Planungsthema	Methode	Traumberge(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Tat	Eigenschaft	Leute	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Planung	Vorsatzstand	Speicher	Geschafft	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Planung	Zielsuche	Eigenschaft	Berge	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Zielsuche	Eigenschaft	Wand	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Planung	Zielsuche	Eigenschaft	Abenteuer	nicht geprüft	blieb in beiden Läufen leer	
+Planung	Zielsuche	Eigenschaft	Kleiner	stimmt	gelesen: keine Toten, keine abgesagten Fahrten; Aufgehörte dürfen als Bekannte bleiben	rente:1[Kleiner=50]
+Platzhalter	BeziehungenPlatzhalter	Speicher	_kennt	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	BeziehungenPlatzhalter	Methode	Bekannte(Int32)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ExpeditionenPlatzhalter	Speicher	_regeln	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	FernPlatzhalter	Methode	Routen(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	FernPlatzhalter	Methode	AufDieKarte()	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	FernPlatzhalter	Methode	Eroeffnet(Gelaende)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	FernPlatzhalter	Methode	SeitenNachSicht(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	FernPlatzhalter	Methode	Packt(String,String,Int32,Int32,DateOnly)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	GeldPlatzhalter	Speicher	_geld	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	GeldPlatzhalter	Speicher	_jahre	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	Geldstand	Speicher	Frei	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Platzhalter	Lernstand	Speicher	Tage	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Platzhalter	LeutePlatzhalter	Speicher	_krank	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	LeutePlatzhalter	Speicher	_gelernt	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	LeutePlatzhalter	Speicher	_sterben	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	LeutePlatzhalter	Methode	Codes(JsonElement,String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	PlanungPlatzhalter	Speicher	_plan	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	PlanungPlatzhalter	Speicher	_jeLand	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	PlanungPlatzhalter	Speicher	_traeume	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	PlanungPlatzhalter	Speicher	_hohe	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	PlanungPlatzhalter	Methode	Ziele(Int32)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Speicher	_name	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Speicher	_chronik	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Speicher	_oben	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Speicher	_frei1962	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Speicher	_start	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Methode	ChronikAm(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	RuhmPlatzhalter	Methode	ChronikVon(Int32)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	GuteMonate(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	WerIstAm(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	Reisearten(Int32,String,DateOnly,Fahrzeug,Int32)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	Weiterreise(String,String,DateOnly)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	Hausberge(Int32)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	Monatswerte(String)	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Platzhalter	ZeitPlatzhalter	Methode	InDerNaehe()	keine Personenliste	Platzhalter, liefert im Spiel nichts	
+Ruhm	Alteintrag	Eigenschaft	Wer	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Altroute	Eigenschaft	Wer	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ereignis	Eigenschaft	Wer	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:1[Wer=28] | tot:15[Wer=45,Wer=122,Wer=74] | tot:8[Wer=2,Wer=4,Wer=35]
+Ruhm	Hochpunkt	Speicher	Wer	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Kennungen	Speicher	_namen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Kennungen	Speicher	_nummer	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40] | tot:25[_nummer.Value=2,_nummer.Value=4,_nummer.Value=15]; rente:19[_nummer.Va
+Ruhm	Kennungen	Methode	Speichern()	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Lustregeln	Speicher	_alter	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_alter.Item1=35] | tot:2[_alter.Item1=35,_alter.Item1=45]; rente:1[_alter.Item1=40]
+Ruhm	Lustregeln	Speicher	_zuege	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Lustregeln	Speicher	_ziele	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_ziele.Item4=4,_ziele.Item1=102] | tot:3[_ziele.Item1=106,_ziele.Item1=122,_ziele.Item1=142]; rente:1[_ziele.Item1=128]
+Ruhm	Marktregeln	Speicher	_ankommen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Marktregeln	Speicher	_lesungen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_lesungen.Item2=2,_lesungen.Item2=4]
+Ruhm	Marktregeln	Eigenschaft	MagNicht	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Marktregeln	Eigenschaft	Plus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Marktregeln	Eigenschaft	Minus	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Name	Eigenschaft	Taten	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	
+Ruhm	Name	Eigenschaft	Alt	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:2[Alt.Item2=2,Alt.Item2=4]
+Ruhm	Name	Eigenschaft	Sammelt	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Sammelt.Key=26]; rente:3[Sammelt.Key=38,Sammelt.Key=50,Sammelt.Key=77] | tot:4[Sammelt.Key=14,Sammelt.Key=26,Sammelt.Key=62]; rente:5[Sammelt.Key=58,Sammelt.Key=63,Sammelt.Key=40]
+Ruhm	Name	Eigenschaft	Voll	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	
+Ruhm	Name	Eigenschaft	Karriere	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:2[Karriere=2,Karriere=4]
+Ruhm	Ruhmregeln	Speicher	_erfolge	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_altrouten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_erst	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_tote	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100] | tot:4[_tote.Value=35,_tote.Value=4,_tote.Value=15]; rente:1[_tote.Value=50]
+Ruhm	Ruhmregeln	Speicher	_uebliche	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_zielVon	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_versuch	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Speicher	_abenteuer	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	Bekanntheiten	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[Bekanntheiten=100]
+Ruhm	Ruhmregeln	Eigenschaft	Listen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	ListenMit	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	SammelFaktor	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	SammelStil	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	Start	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	ErfolgeAm	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Eigenschaft	Achttausender	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	Neuerungen(Datenbestand)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	Suche(JsonElement,String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	L(JsonElement,String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	Altrouten(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	Erfolge(String,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmregeln	Methode	ErfolgeVon(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Ruhm	Ruhmthema	Speicher	_bergNamen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_touren	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:40[Toureintrag.Dabei=103,Toureintrag.Gipfelteam=103,Toureintrag.Leiter=217]; tot:40[Toureintrag.Dabei=2,Toureintrag.Gipfelteam=2,Toureintrag.Leiter=2] | rente:40[Toureintrag.Leiter=72,Toureintra
+Ruhm	Ruhmthema	Speicher	_chronik	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:17[Chronikeintrag.Wer=14,Chronikeintrag.Wer=94,Chronikeintrag.Wer=45]; rente:11[Chronikeintrag.Wer=16,Chronikeintrag.Wer=72,Chronikeintrag.Wer=128] | tot:18[Chronikeintrag.Wer=4,Chronikeintrag.Wer
+Ruhm	Ruhmthema	Speicher	_tourenAm	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:25[_tourenAm.Value=117,_tourenAm.Value=147,_tourenAm.Value=14]; rente:18[_tourenAm.Value=118,_tourenAm.Value=194,_tourenAm.Value=16] | tot:25[_tourenAm.Value=2,_tourenAm.Value=4,_tourenAm.Value=15
+Ruhm	Ruhmthema	Speicher	_chronikAm	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:24[_chronikAm.Value=2,_chronikAm.Value=4,_chronikAm.Value=15]; rente:18[_chronikAm.Value=103,_chronikAm.Value=371,_chronikAm.Value=217] | tot:24[_chronikAm.Value=57,_chronikAm.Value=137,_chronikAm
+Ruhm	Ruhmthema	Speicher	_tourenVon	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:33[_tourenVon.Key=47,_tourenVon.Value=128,_tourenVon.Key=72]; tot:40[_tourenVon.Value=62,_tourenVon.Key=14,_tourenVon.Key=94] | rente:37[_tourenVon.Value=481,_tourenVon.Key=103,_tourenVon.Value=
+Ruhm	Ruhmthema	Speicher	_chronikVon	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:40[_chronikVon.Key=4,_chronikVon.Value=469,_chronikVon.Value=433]; rente:31[_chronikVon.Value=420,_chronikVon.Value=38,_chronikVon.Key=38] | tot:40[_chronikVon.Key=4,_chronikVon.Value=469,_chronik
+Ruhm	Ruhmthema	Speicher	_alter	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_nebenbei	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:3[_nebenbei.Item5=4,_nebenbei.Item6=2,_nebenbei.Item6=4]
+Ruhm	Ruhmthema	Speicher	_kandidaten	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:10[_kandidaten=14,_kandidaten=26,_kandidaten=35]; rente:8[_kandidaten=16,_kandidaten=40,_kandidaten=47] | tot:10[_kandidaten=2,_kandidaten=4,_kandidaten=15]; rente:4[_kandidaten=38,_kandidaten=103
+Ruhm	Ruhmthema	Speicher	_benannt	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_warum	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_geteilt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:1[_geteilt.Value=127]
+Ruhm	Ruhmthema	Speicher	_gegenRechte	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_geschichte	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_vonDamals	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:22[_vonDamals.Value=14,_vonDamals.Value=26,_vonDamals.Value=35]; rente:14[_vonDamals.Value=16,_vonDamals.Value=28,_vonDamals.Value=40] | tot:9[_vonDamals.Value=2,_vonDamals.Value=4,_vonDamals.Valu
+Ruhm	Ruhmthema	Speicher	_kuerzel	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_routennamen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_vermisst	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_totAmBerg	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_zuege	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:23[_zuege.Key=142,_zuege.Key=147,_zuege.Key=152]; rente:2[_zuege.Key=138,_zuege.Key=63] | tot:24[_zuege.Key=142,_zuege.Key=147,_zuege.Key=152]; rente:10[_zuege.Key=138,_zuege.Key=63,_zuege.Key=47]
+Ruhm	Ruhmthema	Speicher	_halbrente	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_ereignisse	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[Ereignis.Wer=28] | tot:25[Ereignis.Wer=2,Ereignis.Wer=4,Ereignis.Wer=35]; rente:19[Ereignis.Wer=38,Ereignis.Wer=50,Ereignis.Wer=77] | tot:25[Ereignis.Wer=45,Ereignis.Wer=122,Ereignis.Wer=74]; 
+Ruhm	Ruhmthema	Speicher	_zeitung	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_liegt	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_huerdeTour	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_huerdePerson	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_schnell	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_neuerungen	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_post	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:4[Nachricht.VonWem=408,Nachricht.VonWem=240,Nachricht.VonWem=193]; tot:3[Nachricht.VonWem=256,Nachricht.VonWem=267,Nachricht.VonWem=4] | tot:1[Nachricht.VonWem=74]
+Ruhm	Ruhmthema	Speicher	_unterwegs	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_imKasten	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_freundeVon	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:17[_freundeVon.Key=4,_freundeVon.Value=74,_freundeVon.Value=256]; rente:7[_freundeVon.Value=371,_freundeVon.Value=442,_freundeVon.Value=391] | tot:1[_freundeVon.Key=450] | tot:8[_freundeVon.Key=11
+Ruhm	Ruhmthema	Speicher	_hinterlaesst	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_kinder	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_rivalen	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_mentoren	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_name	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_neu	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_neuAm	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_fern	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_fertig	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_drama	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_rettung	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_listenNeu	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_listenVoll	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:2[_listenVoll.Value=4,_listenVoll.Value=2]
+Ruhm	Ruhmthema	Speicher	_listenZeit	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_arbeit	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[Arbeit.Wer=110] | rente:2[Arbeit.Wer=110,Arbeit.Wer=28] | rente:2[Arbeit.Wer=481,Arbeit.Wer=103]
+Ruhm	Ruhmthema	Speicher	_buecher	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:5[Buchangabe.Wer=72,Buchangabe.Wer=28,Buchangabe.Wer=100]; tot:9[Buchangabe.Wer=35,Buchangabe.Wer=14,Buchangabe.Wer=94] | tot:4[Buchangabe.Wer=2,Buchangabe.Wer=4,Buchangabe.Wer=35]; rente:4[Buch
+Ruhm	Ruhmthema	Speicher	_lesungen	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_stoff	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:3[_stoff.Value=99,_stoff.Key=26,_stoff.Key=137]; rente:2[_stoff.Key=28,_stoff.Key=118] | tot:8[_stoff.Key=4,_stoff.Key=35,_stoff.Value=74]; rente:5[_stoff.Key=38,_stoff.Value=320,_stoff.Key=481]
+Ruhm	Ruhmthema	Speicher	_vorab	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_abende	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:4[_abende.Key=77,_abende.Key=103,_abende.Key=240]; tot:2[_abende.Value.Item2=35,_abende.Value.Item4=35] | rente:7[_abende.Value.Item2=40,_abende.Value.Item4=40,_abende.Key=28]
+Ruhm	Ruhmthema	Speicher	_imLager	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Speicher	_berg	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_route	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_preisWeg	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_grenze	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Ruhm	Ruhmthema	Speicher	_frauOben	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_everestLaender	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Speicher	_verbindung	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	tot:1[_verbindung.Value=4]; rente:1[_verbindung.Value=38]
+Ruhm	Ruhmthema	Speicher	_gerade	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Eigenschaft	_bergNachName	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Eigenschaft	HallOfFame	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:1[Ehrenplatz.Nummer=77]; tot:1[Ehrenplatz.Nummer=102] | tot:7[Ehrenplatz.Nummer=137,Ehrenplatz.Nummer=142,Ehrenplatz.Nummer=147]; rente:3[Ehrenplatz.Nummer=138,Ehrenplatz.Nummer=63,Ehrenplatz.Nu
+Ruhm	Ruhmthema	Eigenschaft	Zeitung	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Eigenschaft	Post	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:4[Nachricht.VonWem=408,Nachricht.VonWem=240,Nachricht.VonWem=193]; tot:3[Nachricht.VonWem=256,Nachricht.VonWem=267,Nachricht.VonWem=4] | tot:1[Nachricht.VonWem=74]
+Ruhm	Ruhmthema	Eigenschaft	Nachfolger	stimmt	gezielt: totes Kind und Zehnjähriges fehlen, lebendes und genau 18 stehen drin	
+Ruhm	Ruhmthema	Methode	Leistungen(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Ruhm	Ruhmthema	Methode	TourenIndex(Int32)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:8[TourenIndex(Int32)=240@1,TourenIndex(Int32)=50@35,TourenIndex(Int32)=340@83]; tot:6[TourenIndex(Int32)=433@35,TourenIndex(Int32)=334@74,TourenIndex(Int32)=416@202] | tot:9[TourenIndex(Int32)=3
+Ruhm	Ruhmthema	Methode	TourenVon(Int32)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:40[Toureintrag.Dabei=450@1,Toureintrag.Gipfelteam=450@1,Toureintrag.Leiter=450@1]; rente:40[Toureintrag.Oben=110@74,Toureintrag.Gipfelteam=110@74,Toureintrag.Oben=58@356]; getrennt:10[Toureintrag.
+Ruhm	Ruhmthema	Methode	TourenAm(String)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:10[Toureintrag.Dabei=4,Toureintrag.Gipfelteam=4,Toureintrag.Dabei=102]; rente:11[Toureintrag.Dabei=320,Toureintrag.Gipfelteam=320,Toureintrag.Dabei=240] | tot:11[Toureintrag.Dabei=4,Toureintrag.Gi
+Ruhm	Ruhmthema	Methode	ChronikAm(String)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Chronikeintrag.Wer=4]; rente:3[Chronikeintrag.Wer=116,Chronikeintrag.Wer=320,Chronikeintrag.Wer=481] | tot:3[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127,Chronikeintrag.Wer=99]; rente:1[Chronik
+Ruhm	Ruhmthema	Methode	ChronikVon(Int32)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:19[Chronikeintrag.Wer=68@74,Chronikeintrag.Wer=74@74,Chronikeintrag.Wer=450@450]; rente:16[Chronikeintrag.Wer=110@74,Chronikeintrag.Wer=16@14,Chronikeintrag.Wer=16@16]; getrennt:2[Chronikeintrag.W
+Ruhm	Ruhmthema	Methode	NochOffen(String,String)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Methode	Zahlen(IEnumerable<Int32>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	Zahlen(JsonNode)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	AlteRouten(String)	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Methode	NachIhmBenannt(Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Methode	VonDamals()	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:22[VonDamals().Value=14,VonDamals().Value=26,VonDamals().Value=35]; rente:14[VonDamals().Value=16,VonDamals().Value=28,VonDamals().Value=40] | tot:9[VonDamals().Value=2,VonDamals().Value=4,VonDama
+Ruhm	Ruhmthema	Methode	Geschichte(String)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	rente:1[Chronikeintrag.Wer=116] | tot:2[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127] | tot:2[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127]; rente:1[Chronikeintrag.Wer=63]
+Ruhm	Ruhmthema	Methode	GeschichteVon(Int32)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:5[Chronikeintrag.Wer=14@14,Chronikeintrag.Wer=45@28,Chronikeintrag.Wer=99@4]; rente:7[Chronikeintrag.Wer=16@16,Chronikeintrag.Wer=28@28,Chronikeintrag.Wer=40@40] | tot:9[Chronikeintrag.Wer=4@4,Chr
+Ruhm	Ruhmthema	Methode	AlteErfolge(String)	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Methode	Zuege(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Methode	NewsUeber(String)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Zeitungsmeldung.Wer=122] | tot:1[Zeitungsmeldung.Wer=122]; rente:1[Zeitungsmeldung.Wer=100] | tot:1[Zeitungsmeldung.Wer=35]; rente:2[Zeitungsmeldung.Wer=481,Zeitungsmeldung.Wer=320]
+Ruhm	Ruhmthema	Methode	Ausgaben(IEnumerable<Zeitungsausgabe>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	Ausgaben(JsonNode)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	Briefe(IEnumerable<Nachricht>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	Briefe(JsonNode)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Ruhm	Ruhmthema	Methode	Sammle(Name,String,String,Double,Int32,DateOnly)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Ruhm	Ruhmthema	Methode	Sammlungen(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Ruhmthema	Methode	Davon(Int32,Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Ruhm	Ruhmthema	Methode	Vermarktungswege(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Ruhm	Ruhmthema	Methode	Vermarktungsarbeiten(Int32)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Ruhm	Ruhmthema	Methode	Buecher(Int32)	stimmt	Rückblick, Tote und Aufgehörte dürfen drin stehen	tot:1[Buchangabe.Wer=14@14]; rente:2[Buchangabe.Wer=28@28,Buchangabe.Wer=47@47] | tot:2[Buchangabe.Wer=4@4,Buchangabe.Wer=35@35]; rente:2[Buchangabe.Wer=77@77,Buchangabe.Wer=103@103]
+Ruhm	Ruhmthema	Methode	Lesungen(Int32)	nicht geprüft	blieb in beiden Läufen leer	
+Ruhm	Ruhmthema	Methode	Rekorde(Bergangabe,String,String,Boolean,Boolean,Boolean,Int32,Boolean,Boolean,Int32,Double,Int32)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Ruhm	Ruhmthema	Methode	Preise(Leistung,Boolean,Boolean)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Ruhm	Ruhmthema	Methode	Kette(Leistung)	nicht geprüft	nicht aufgerufen (braucht besondere Eingaben oder ändert den Stand)	
+Ruhm	Sammelliste	Eigenschaft	Ziele	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Sammelliste	Eigenschaft	Preise	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Ruhm	Weiterspielen	Methode	Freunde(Karrierewelt,Int32)	stimmt	gezielt2: Nachfolger bekommt keine toten Freunde, Spieler lebend und tot	
+Zeit	Bergflugregeln	Speicher	_jahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Bergflugregeln	Speicher	_klein	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Bergflugregeln	Speicher	_hub	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Bergflugregeln	Speicher	_antarktis	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Gefahrenregeln	Eigenschaft	JeWoche	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Gefahrenregeln	Eigenschaft	Davon	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Kartenlager	Speicher	_da	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Zeit	Kartenlager	Eigenschaft	Geladen	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Zeit	Kartenstueck	Eigenschaft	Ziele	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Kartenstueck	Eigenschaft	Nachbarn	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Nah	Speicher	Koerper	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Zeit	Reiseregeln	Speicher	_jahre	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_orte	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_haefen	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_land	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_faehren	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_arm	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_suedasien	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_europa	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_tempo	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Speicher	_flugMal	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Eigenschaft	Fahrzeuge	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:1[Fahrzeuge.Value.Item2=40] | tot:2[Fahrzeuge.Value.Item3=2,Fahrzeuge.Value.Item3=4]
+Zeit	Reiseregeln	Methode	Texte(JsonElement)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Reiseregeln	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zeitthema	Speicher	_nahe	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_amBerg	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Zeit	Zeitthema	Speicher	_nachgeholt	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_neu	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_trifft	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_trifftAm	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_entfuehrt	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Speicher	_vergeben	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Speicher	_aufAchttausendern	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_aufAchttausendern.Value=50]
+Zeit	Zeitthema	Speicher	_angebote	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	
+Zeit	Zeitthema	Speicher	_nah	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Speicher	_hoehenmeter	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Speicher	_bleibt	Speicher je Person	Tote oder Rentner dürfen als Schlüssel bleiben	rente:1[_bleibt.Key=47]
+Zeit	Zeitthema	Methode	Bei(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Zeit	Zeitthema	Methode	WerIstAm(String)	stimmt	gelesen: keine Toten, keine abgesagten Fahrten	
+Zeit	Zeitthema	Methode	VomKern(Fahrt)	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Methode	Lawinen(Fahrt,List<Tourlawine>,IReadOnlyList<Tourlawine>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Zeit	Zeitthema	Methode	InDerNaehe()	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Methode	FuehrerInDerNaehe()	nicht geprüft	blieb in beiden Läufen leer	
+Zeit	Zeitthema	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Methode	Reisearten(Int32,String,DateOnly,Fahrzeug,Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Methode	Weiterreise(String,String,DateOnly)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Methode	ImUmkreis(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Methode	Hausberge(Int32)	keine Personenliste	Inhalt ohne Personen oder Fahrten	
+Zeit	Zeitthema	Methode	GuteMonate(String)	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[GuteMonate(String)=4] | tot:2[GuteMonate(String)=4,GuteMonate(String)=2]
+Zeit	Zeitthema	Methode	Monatswerte(String)	keine Personenliste	nachgesehen: die Zahlen sind Tage, Stufen, Anzahlen oder Fähigkeiten	tot:1[Monatswerte(String)=74]; rente:2[Monatswerte(String)=77,Monatswerte(String)=50] | tot:2[Monatswerte(String)=74,Monatswerte(String)=15]; rente:2[Monatswerte(String)=50,Monatswerte(String)=38] | t
+Zeit	Zielregeln	Speicher	_prozent	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	rente:8[_prozent.Value=100,_prozent.Value=58,_prozent.Value=16]; tot:13[_prozent.Value=14,_prozent.Value=57,_prozent.Value=89] | tot:5[_prozent.Value=15,_prozent.Value=35,_prozent.Value=74]; rente:3[_
+Zeit	Zielregeln	Speicher	_vonHand	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:2[_vonHand.Value=4,_vonHand.Value=2]
+Zeit	Zielregeln	Speicher	_jeGebirge	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:12[_jeGebirge.Key=2,_jeGebirge.Key=4,_jeGebirge.Key=15]; rente:8[_jeGebirge.Key=38,_jeGebirge.Key=50,_jeGebirge.Key=77] | tot:22[_jeGebirge.Key=14,_jeGebirge.Key=26,_jeGebirge.Key=35]; rente:16[_j
+Zeit	Zielregeln	Speicher	_lager	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:6[_lager.Key=14,_lager.Key=74,_lager.Key=89]; rente:2[_lager.Key=194,_lager.Key=123] | tot:6[_lager.Key=2,_lager.Key=4,_lager.Key=15]; rente:3[_lager.Key=193,_lager.Key=217,_lager.Key=240]
+Zeit	Zielregeln	Speicher	_stueck	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_stueckAn	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_unsicher	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_zone	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_monate	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_basis	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Speicher	_reserve	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	tot:1[_reserve.Value=14] | tot:3[_reserve.Value=4,_reserve.Key.Item2=2,_reserve.Value=2]
+Zeit	Zielregeln	Eigenschaft	Stuecke	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielregeln	Methode	AusWetter(String)	keine Personenliste	Regeltabelle, Karte oder Nummernverzeichnis	
+Zeit	Zielwert	Methode	Fuer(Karrierewelt,IReadOnlyList<Int32>,String,String)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	Werte()	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	Kopf()	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	Liste(IEnumerable<JsonNode>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	Texte(IEnumerable<String>)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	Gesicht(Int32)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseite	Methode	FahrtWerte(Fahrt)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	Karriereseiten	Methode	Alle(Spielkern)	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
+Karriere	WeltSeite	Speicher	_nachGebiet	nicht geprüft	im Lauf nicht erreichbar (kein lebendes Objekt dieser Art)	
