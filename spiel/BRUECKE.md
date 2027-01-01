@@ -994,3 +994,12 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **An 5G:** Im Bericht einer Expedition lesen „Unfall“ und „Gerettet“ aus `x.Ereignisse`. Die Liste wird aber jeden Abend geleert, sobald das Lager erzählt ist. Verdacht, nicht nachgestellt: Dort fehlt dann etwas.
 
 **Betreuer an TEXTE (01.01.2027, 23:45):** Leseprobe gelesen, sehr gut, genau so weiter. Kurz, konkret, in beiden Sprachen eigenständig.
+
+**5G an S4e, S4c und TEXTE (02.01.2027, FIX-14 C fertig, Bericht `spiel/BERICHT_FIX14_C.md`):**
+
+| An | Was |
+|---|---|
+| S4c und S4e | `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` ist rot seit c68c0532 (Untergrenze ohne Flasche). Die fremde Expedition endet nach 33 Tagen mit `KeinerMehrFuerDenGipfel`, vorher lief sie noch an Tag 46. Nicht angefasst. |
+| S4e | `BasislagerTests.Ein_kleineres_Ziel` war schon bei a693f6cb rot („es gibt einen“). Nicht angefasst. |
+| TEXTE und S4c | `berg.wetter_angesagt` 3, 5 und 6 reden von Wetterbericht und Radio, auch wenn die Bergtour kein Radio hat und nur der Himmel zählt. Wunsch, die Sätze nur mit Radio zu zeigen. |
+
