@@ -25,6 +25,7 @@ public static class Lagewerte
     {
         var G = k.Gelaende!; var weg = g.Weg; int stelle = Wo(weg, g.Stelle, e.Feld), ziel = (g.Abwaerts ? weg : g.Auf).Stellen[^1].FeldBis; double hoch = (double)G.Z[ziel] - G.Z[e.Feld];
         e.Mit(("leute", g.Lebende.Count()), ("unterwegs", Math.Max(1, (int)Math.Round((e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr) - g.LosAb).TotalHours))), ("tag", Math.Max(1, e.Tag.DayNumber - DateOnly.FromDateTime(g.LosAb).DayNumber + 1)), ("hoehe", (double)G.Z[e.Feld]), (g.Abwaerts ? "meter_hinunter" : "meter_weiter", Math.Abs(hoch)), ("boden", t.Boden(e.Feld)), ("essen_tage", (int)Math.Floor(g.Lebende.Select(l => Math.Max(0, l.Rationen)).DefaultIfEmpty(0).Min())), ("funk", g.Funk), ("zelt", g.Zelt));
+        if (g.Leute.FirstOrDefault(l => l.Spieler) is { Geher.LastKg: >= 1 } ich) e.Mit(("deine_last", ich.Geher.LastKg));
         if (g.Umkehrzeit is { } u && !g.Abwaerts && u > g.Jetzt) e.Mit(("bis_umkehrzeit", (int)Math.Floor((u - g.Jetzt).TotalHours))); if (e.Kennung == "berg.sturm_vorbei" && sturmSeit is { } seit) e.Mit(("stunden", Math.Max(1, (int)Math.Round((g.Jetzt - seit).TotalHours))));
         if (e.Beteiligte.Count > 0 && g.Leute.FirstOrDefault(l => l.Nummer == e.Beteiligte[0]) is { } wer) Mensch(e, wer); Orte(e, k, weg, stelle, ziel); int oben = g.Auf.Stellen[^1].FeldBis; foreach (int o in G.OrteAmFeld(oben)) if (k.Welt!.Jahr.Steht(o)) { e.Mit(("ziel_ort", o)); break; }
         // Ist einer weiter unten oder oben als die anderen, weil sie sich geteilt haben, weiß man, wie weit

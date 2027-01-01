@@ -41,7 +41,8 @@
     "nebel": "Nebel",
     "gewitter": "Gewitter",
     "frost": "Unter null Grad",
-    "kalt": "Gefühlt unter minus 20 Grad"
+    "kalt": "Gefühlt unter minus 20 Grad",
+    "windstill": "Kein Wind"
    },
    "zeit": {
     "nacht": "Dunkel (P303)",
@@ -81,7 +82,7 @@
     "bote"
    ],
    "wenn": "Ein Wert, der stimmen muss. {\"grund\": \"wetter\"} verlangt ein Wort, eine Liste davon eins aus mehreren, {\"meter_ab\": 10} und {\"meter_bis\": 30} eine Zahl, {\"helfer\": true} nur, dass es den Wert gibt, false, dass es ihn nicht gibt. Ja und nein sind Wörter. Die Namen stehen in spiel/TEXTWERTE.md",
-   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste",
+   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste. Zwei Wörter merkt sich jede Tour von selbst: verlust (jemand ist tot, zurückgelassen oder verschollen) und unglueck (schwere Verletzung oder Notlage)",
    "einmal": "true: diese Fassung kommt höchstens einmal je Tour. Ein Wort statt true: von allen Fassungen mit diesem Wort kommt höchstens eine",
    "merkt": "Ein Wort, das sich die Tour merkt, wenn dieser Satz gelesen wurde. Eine andere Fassung fragt danach mit vorher",
    "verlust": "Das nimmt das Spiel wirklich weg, wenn dieser Satz gelesen wird: hammer, handschuh, brille, pickel oder essen. Hat er es nicht mehr, passt die Fassung nicht"

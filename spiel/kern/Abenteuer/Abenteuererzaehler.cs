@@ -46,15 +46,17 @@ public sealed class Abenteuererzaehler
     {
         string roh = k.Texte.Hole(s.Schluessel); bool englisch = k.Texte.Sprache == Texte.Grundsprache || roh == (s.Schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? k.Texte.Berg : k.Texte.Abenteuer).Englisch(s.Schluessel);
         if (k.Einstellungen.Einheiten == Einstellungen.EinheitenFuss && s.Werte.TryGetValue("km", out var strecke) && double.TryParse(strecke, System.Globalization.CultureInfo.InvariantCulture, out double km)) roh = Kilometer.Replace(roh, _ => k.Formate.Strecke(km)).Replace("{km}", k.Formate.Zahl(k.Formate.Km(km)));        // Meilen, wenn man sie eingestellt hat (FIX-13, Fund 64)
-        return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => k.Kartei.Finde(int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture))?.Vorname ?? "?", var x => Wert(k, s, x, englisch) });
+        return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => Ruf(k, int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture)), var x => Wert(k, s, x, englisch) });
     }
 
+    /// <summary>Der Vorname, und wenn auf diesem Abenteuer noch jemand so heißt, der ganze (FIX-14, Fund 50).</summary>
+    private static string Ruf(Spielkern k, int nr) => k.Kartei.Finde(nr) is not { } wer ? "?" : k.Abenteuer?.Gruppen.SelectMany(g => g.Leute).Any(l => l.Nummer != nr && k.Kartei.Finde(l.Nummer)?.Vorname == wer.Vorname) == true ? wer.Name : wer.Vorname;
     private static string Wert(Spielkern k, Abenteuersatz s, string luecke, bool en)
     {
         string n = Bergtexte.Klein(luecke), t; int Nr(string w) => int.Parse(s.Werte[w], System.Globalization.CultureInfo.InvariantCulture);
         if (Szenen.Fuerwort.Ist(n)) t = Szenen.Fuerwort.Von(n) is var von && s.Werte.ContainsKey(von) ? Szenen.Fuerwort.Hole(n, k.Kartei.Finde(Nr(von))?.Frau == true, en) : "";
         else if ((s.Kennung.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? Entscheiden.Bergereignisse.Hole(s.Kennung).Werte : Abenteuerereignisse.Finde(s.Kennung)?.Werte)?.Contains(n) == true || !Entscheiden.Bergangaben.Namen.TryGetValue(n, out var was)) t = s.Werte[n];
-        else if (was.Art == Entscheiden.Angabeart.Person) t = k.Kartei.Finde(Nr(n))?.Vorname ?? "?";
+        else if (was.Art == Entscheiden.Angabeart.Person) t = Ruf(k, Nr(n));
         else t = Szenen.Erzaehler.Zahlwort(k, k.Formate, n, double.TryParse(s.Werte[n], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double z) ? z : s.Werte[n], en) ?? "";
         return luecke.Length > 0 && char.IsUpper(luecke[0]) && t.Length > 0 ? char.ToUpperInvariant(t[0]) + t[1..] : t;
     }

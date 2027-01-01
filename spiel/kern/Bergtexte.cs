@@ -103,7 +103,7 @@ public sealed class Bergfassung
             if (!ja) return false;
         }
         foreach (var w in Wenn) if (!w.Gilt(l.Angaben)) return false; foreach (string n in Luecken) if (l.Angaben?.ContainsKey(n) != true) return false;
-        foreach (var v in Vorher) if (l.Gedaechtnis is null || !l.Gedaechtnis.Gilt(v, l.Um, l.Wann)) return false; if (Einmal is not null && l.Gedaechtnis?.Schon(Einmal) == true) return false;
+        foreach (var v in Vorher) if (!(l.Gedaechtnis?.Gilt(v, l.Um, l.Wann) ?? v.Nicht)) return false; if (Einmal is not null && l.Gedaechtnis?.Schon(Einmal) == true) return false;
         return Verlust is null || l.Kann?.Invoke(Verlust) == true;
     }
 
