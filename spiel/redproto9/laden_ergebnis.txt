@@ -1,14 +1,14 @@
 LADEN Expedition davor expedition False danach expedition False gleich
-LADEN Frage Absagen offen davor frage True danach expedition False VERSCHIEDEN
-LADEN Vorräte offen davor blatt True danach expedition False VERSCHIEDEN
-LADEN Profil offen davor profil True danach expedition False VERSCHIEDEN
-LADEN Morgen offen davor morgen True danach expedition False VERSCHIEDEN
-LADEN Rollen offen davor rollen True danach expedition False VERSCHIEDEN
-LADEN Planung davor planung False danach expedition False VERSCHIEDEN
-LADEN Lagerwahl davor expedition False danach expedition False VERSCHIEDEN
-LADEN Route davor route False danach expedition False VERSCHIEDEN
+LADEN Frage Absagen offen davor frage True danach frage True gleich
+LADEN Vorräte offen davor blatt True danach blatt True gleich
+LADEN Profil offen davor profil True danach profil True gleich
+LADEN Morgen offen davor morgen True danach morgen True gleich
+LADEN Rollen offen davor rollen True danach rollen True gleich
+LADEN Planung davor planung False danach planung False gleich
+LADEN Lagerwahl davor expedition False danach expedition False gleich
+LADEN Route davor route False danach route False VERSCHIEDEN
 LADEN Berg davor berg False danach berg False gleich
 LADEN Berg nach Wahl davor berg False danach berg False VERSCHIEDEN
-LADEN Ganze Tour offen davor blatt True danach berg False VERSCHIEDEN
-LADEN Rucksäcke am Berg davor packliste False danach berg False VERSCHIEDEN
+LADEN Ganze Tour offen davor blatt True danach berg True VERSCHIEDEN
+LADEN Rucksäcke am Berg davor packliste False danach packliste False VERSCHIEDEN
 LADEN Menü offen davor menue True danach expedition False VERSCHIEDEN

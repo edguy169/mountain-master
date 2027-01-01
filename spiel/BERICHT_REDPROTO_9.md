@@ -426,12 +426,14 @@ Erwartet war ein Satz, dass der Spielstand beschädigt ist, wie bei den anderen 
 
 ![](redproto9/bilder/F56_laden_still.jpg)
 
-### 57. Laden zeigt nicht dieselbe Seite (C)
-Ist beim Beenden die Planung, die Route, das Profil, „Vorräte“, „Wer macht was“, die Rollen, „Ganze Tour“, die Rucksäcke am Berg oder das Menü offen, landet man nach „Load“ auf der Hauptseite der Tour (Expedition oder Berg). Auch die Rückfrage zum Abbrechen ist weg. Eine Frage, die das Spiel selbst stellt (zum Beispiel im Sturm), bleibt.
-Das Protokoll (Abschnitt 12, Liste Wege) erwartet dieselbe Seite. Der Spielstand selbst war richtig, es geht nichts verloren.
-Nachgestellt mit `redproto9/lang_laden.py`, 14 Fälle, 2 gleich (Expedition und Berg).
-
-![](redproto9/bilder/F57_laden_seite.jpg)
+### 57. Nach dem Laden fehlen hinter „Whole trip“ die Beschriftungen (C)
+Am Berg ist „Whole trip“ offen, man beendet das Spiel und drückt „Load“. Das Fenster ist wieder da, aber dahinter sind die drei Knöpfe oben leer, und „Backpacks“, „Rope team“, „Today“ und „Whole trip“ fehlen. Nach dem Schließen des Fensters ist alles wieder da.
+Erwartet war dieselbe Seite wie vorher, mit Text.
+Vermutete Ursache in `oberflaeche/seite.js` und `bausteine.js`. Es gibt nur einen Vorrat an Wörtern, und die des Fensters ersetzen die der Seite darunter.
+Dazu gehört eine Kleinigkeit auf der Routenseite. Nach dem Laden ist keine Route mehr gewählt, Linie, Angaben und Knopf zum Planen sind weg.
+Alle anderen offenen Fenster und Fragen kommen nach dem Laden richtig wieder. Nur das Menü bleibt zu, das ist so gewollt. In meiner ersten Fassung stand hier mehr, das war ein Fehler in meinem Test (ich hatte vor dem Laden nicht richtig beendet).
+![](redproto9/bilder/F57_leer.jpg)
+![](redproto9/bilder/F57_route.jpg)
 
 ### 58. Lange Namen liegen im Rollenfenster übereinander (B)
 Das Spiel lässt 30 Zeichen für Vor- und Nachnamen zu. Mit langen Namen stehen im Fenster „Who is in charge of what?“ sechs Namen ineinander, keiner ist lesbar.
@@ -441,8 +443,15 @@ Die langen Namen sind hier in den Spielstand geschrieben. Selbst eintippen kann 
 
 ### 59. Langer Name läuft aus dem Knopf (C)
 Auf der Routenseite läuft „Let Maximiliano-Wolfgang suggest“ rechts aus dem Knopf und aus dem Bild, „suggest“ fehlt ganz.
+Auch auf der Karte ist die Reihe der Namen links abgeschnitten.
 
 ![](redproto9/bilder/F59_name_zu_lang.jpg)
+
+### 60. Grüner Haken beim höchsten Punkt, obwohl die Tour gescheitert ist (C)
+El Capitan, allein losgegangen, noch am Start vom Steinschlag getroffen. Im Bericht steht „You did not come back“, darunter „Highest point“ mit grünem Haken. Der Haken sieht aus wie „geschafft“, er steht aber bei der Höhe des Startplatzes.
+Erwartet war der Haken nur beim erreichten Gipfel.
+Ursache in `kern/Szenen/Tourende.cs`, die Zeile „höchster Punkt“ bekommt dieselbe Art wie die Zeile „Gipfel“.
+![](redproto9/bilder/F60_haken.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 

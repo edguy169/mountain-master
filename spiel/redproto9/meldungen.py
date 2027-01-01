@@ -11,6 +11,12 @@ def gesehen():
         d=json.load(open(f))
         s+=str(d.get('text','')).split('\n')
         for z in d.get('knoepfe',[]):s+=(z.get('neu') or [])+str(z.get('nach_text','')).split('\n')+[z.get('text','')]
+    for f in glob.glob(R9+'/zust/*.json'):
+        for e in json.load(open(f)):s+=str(e.get('text','')).split('\n')
+    for f in (R9+'/luecken.json',R9+'/einzel.json',R9+'/kaputt.json'):
+        if not os.path.exists(f):continue
+        d=json.load(open(f))
+        for e in (d.values() if isinstance(d,dict) else d):s+=str(e.get('text','')).split('\n')
     norm=lambda x:re.sub(r'\s+',' ',x).strip()
     return '\n'.join(sorted({norm(x) for x in s if x.strip()}))
 def texte(spr):

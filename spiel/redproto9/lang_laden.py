@@ -1,7 +1,7 @@
 """Prüfer 9: (a) sehr lange Namen tippen und damit durch die Seiten, je Seite Überlauf messen und Bild.
 (b) Tour mit Selbstspeichern, Fenster oder Frage offen, neu starten, Laden: dieselbe Ansicht?
 Aufruf aus spiel/: python3 -u redproto9/lang_laden.py"""
-import sys,os,asyncio,subprocess,tempfile,shutil,re,json
+import json,sys,os,asyncio,subprocess,tempfile,shutil,re,json
 HIER=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HIER);sys.path.insert(0,os.path.dirname(HIER))
 sys.argv=[sys.argv[0]]
 import knoepfe as K,probe_oberflaeche as P,probe_ablauf as A
@@ -55,12 +55,20 @@ async def main():
             try:
                 for q in sels:await klick(q)
             except Exception as e:print('LADEN',name,'nicht erreicht',str(e)[:150],flush=True);return
-            await fe.g.wait_for_timeout(800);a=await fe.sehen();f=A.stand(fe.ordner);await fe.g.screenshot(path=f'{AUS}/davor_{name}.jpg',type='jpeg',quality=75)
+            await fe.g.wait_for_timeout(800);a=await fe.sehen()
+            # beenden wie beim Schließen des Fensters: dann speichert das Spiel den Stand, wie er gerade dasteht
+            await fe.g.evaluate("Bruecke.senden('menue','beenden')");await fe.g.wait_for_timeout(1500);f=A.stand(fe.ordner)
+            if os.path.exists(f):
+                J=json.load(open(f));print('    im Stand: seite',J['stand'].get('seite'),'ueber',J['stand'].get('ueber'),flush=True)
+            await fe.g.screenshot(path=f'{AUS}/davor_{name}.jpg',type='jpeg',quality=75)
             if not os.path.exists(f):print('LADEN',name,'kein Spielstand',flush=True);return
             d=tempfile.mkdtemp(prefix='r9l_');shutil.copy(f,d);s=await fe.neu('1',ordner=d)
             k=fe.g.locator('[data-merk=laden]:not([disabled])')
             if not await k.count():print('LADEN',name,'Laden grau',flush=True);return
-            await k.click();await fe.ruhe();await fe.g.wait_for_timeout(500);z=await fe.sehen()
+            await k.click();await fe.ruhe();await fe.g.wait_for_timeout(3000);z=await fe.sehen()
+            if name=='Ganze Tour offen':
+                print('    Beschriftungen hinter dem Fenster:',await fe.g.evaluate("[...document.querySelectorAll('#seite button, #seite h2, #seite h3')].map(e=>e.textContent.trim()+'|'+getComputedStyle(e).color+'|'+Math.round(e.getBoundingClientRect().width)).slice(0,20)"),flush=True)
+                await klick('#ueber .kreuz');await fe.g.wait_for_timeout(1500);await fe.g.screenshot(path=f'{AUS}/laden_zu.jpg',type='jpeg',quality=80)
             gl=(a['seite'],a['ueber'],a['text'])==(z['seite'],z['ueber'],z['text'])
             print('LADEN',name,'davor',a['seite'],a['ueber'],'danach',z['seite'],z['ueber'],'gleich' if gl else 'VERSCHIEDEN',flush=True)
             if not gl:
