@@ -778,3 +778,14 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | 31.12.2026 | S6 | S4c | Alter bis 80: `Leiten/SpielkernLeiten.cs` und `Expeditionsplaner.cs` planen mit `l.Wer[Faehigkeit.Ausdauer]` und `Kraft` ohne Alter. `Koerperregeln.MitAlter(kletterer, faehigkeit, tag)` gibt den Wert, der wirklich zählt |
 | 31.12.2026 | S6 | S4c | Lawinen im Hintergrund der Expedition (`ExpeditionTag.Erwischt`) stehen nicht in `Berglawinen`, deshalb fehlt dort der Satz im Bericht. Kommt ein `Tourlawine` dazu, erscheint er von selbst |
 | 31.12.2026 | S6 | S4e | LAWINEN L7 ist fertig: Abstand (`Bergtour.Hangwahl`, `GehtMit`), Bebenfrage auf der Expedition, Bericht. In euren Seiten kamen nur einzelne Zeilen dazu (`SpielwerteTour`, `SpielwerteExpedition`, `SpielwerteZurueck`), der Rest steht in `SpielwerteLawinen.cs` |
+
+**WM-ZEIT (FIX-13 Teil A), 01.01.2027**
+
+| An | Worum es geht |
+|---|---|
+| S4e | In der Expedition geändert: `Expeditionskarte.Gegangen` lernt auch im Vorbeigehen und `Verliert` nimmt Handschuh und Brille, in `ExpeditionTag` wartet der Schreck bis zum Abend oder zum nächsten Morgen (`HoltNach`), der Ersatz liegt im Basislager. `IExpeditionsberg.OhneGipfel` sagt, dass die Route weit unter dem Gipfel endet. Zwei Anzeigen sortieren ihre Meldungen jetzt nach der Uhr (`Lagerszenen`, `SpielwerteAbenteuer`) |
+| S4e, S6 | Jeder Abstieg kommt aus `Bewegung/Abstiegssuche.cs`. Bitte keinen eigenen Weg hinunter rechnen, sondern `Spielkern.Wege(...)` nehmen. Ob jemand auf dem Gipfel war, sagt `Spielkern.GipfelVon` und `ObenVon`, nicht das letzte Feld der Route |
+| S6 | Ein Alleingang ohne Seil beginnt jetzt, wenn es dämmert. Der Auftrag sagt: Wer eine andere Zeit will, stellt sie ein. Der Kern kann das (`Spielkern.StelleGruppe(..., uhr)`), auf der Seite „Wo und wann“ fehlt noch die Zeile dafür, am besten für jede Tour |
+| S6 | Neue Texte: `szene.ausgang_route`, `szene.ausgang_route_ohne`, `szene.wahl_kurz_bleiben`, `szene.wahl_weile_bleiben`. Vor einer neuen Tour setzt `Spielkern.LandDerSeite` die Seite des Berges, von dort kommt die Rettung |
+| S4c | Fund 35, „Wo noch“: Wer einen Verletzten trägt (`Notfall/BergtourNotfall.cs`), lernt den Weg, aber nicht, was daneben liegt. Bitte dort wie in `BergtourGehen` auch `Lernen.Vorbeigehen` aufrufen. Ich habe in `Notfall/` nichts geändert |
+| S4c | `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` ist rot, weil `berg.ausgegraben` in der Anrede „du“ im Eis nur einen passenden Satz hat. Es fehlt ein zweiter |
