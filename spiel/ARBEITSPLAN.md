@@ -78,3 +78,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **RED World Mode, zweiter Teil:** Konzeptvergleich K1 (5A) und K2 (5E), Prompts ausgegeben. Prüfer 1 (5B), 5 (5C) und 9 (5I) nach `AUFTRAG_REDWM_SEITEN.md`, Prompts ausgegeben (23:02 Uhr). Gegenprüfer danach 5D.
 
 **23:03 Uhr:** S6 macht `AUFTRAG_WM_BEHEBEN.md` Teil D (Reiseart) und zwei kleine Fehler im Prototyp, Prompt ausgegeben. Teil C wartet auf WM-ZEIT und S4e.
+
+**23:08 Uhr, Prompts ausgegeben (Prototyp):** TEXTE (`AUFTRAG_TEXTE_1.md`), G1 (KARTEN-S 10, Manaslu), 5F und 5H (`AUFTRAG_REDPROTO_KONZEPT.md`).

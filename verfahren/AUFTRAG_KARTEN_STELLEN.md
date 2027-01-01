@@ -174,3 +174,19 @@ KARTEN-S 8 ist angenommen, die Lawinen bleiben, wie sie sind. Nachgemessen hat d
 7. **Gegenprobe im Spiel:** Everest und Annapurna je 200 Expeditionen, Anteil von Eis an den Toten vorher und nachher, nur berichten.
 
 Die zwei roten Prüfungen am Eiger bleiben für S4e. Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 9. Karten in Portionen hochladen.
+
+# KARTEN-S 10, warum am Manaslu so viele durch Lawinen sterben (Betreuer, 01.01.2027, 23:08, Chat G1)
+
+KARTEN-S 9 ist angenommen. Messung danach, je 150 Expeditionen (`berge --nur <Berg> --zahl 1 --expeditionen 150 --gemischt --wem Auftraggeber`), tote Mitglieder von 100 und häufigste Ursache: Annapurna 4,8 (echt 4, Lawine 93 %), **Manaslu 9,4 (echt 2,9, Lawine 87 %)**, oben nur 8 von 100 Leuten (echt 24). Mit denselben Regeln passt der eine Berg fast, der andere nicht.
+
+**Nur Ursache suchen und berichten. Nicht an der Häufigkeit drehen, nicht nach der Zahl der Toten einstellen.**
+
+1. **Wo und wann** sterben sie? Je Feld und Etappe, Tag, Schneelage, beim Lastentragen, im Lager oder am Gipfeltag, wie viele je Abgang.
+2. **Stimmt die Route?** Verlauf des Normalwegs (Japaner 1956) und der Lager gegen `recherche/`: Geht der echte Weg diesen Hängen aus dem Weg, stehen die Lager in echt woanders?
+3. **Stimmen die Hänge?** Größe, Steilheit, Breite und wie viele ein Feld treffen, Vergleich mit Annapurna, Cho Oyu und Dhaulagiri. Zählt ein Hang doppelt, oder kommt eine Lawine aus einer Richtung, aus der sie nicht kann?
+4. **Stimmt der Schnee?** Menge und Tage seit dem Schneefall für Monat und Gegend (`spiel/wetter/`, `WETTERWERTE_v2.md`).
+5. **Warten die Leute?** Sieht der Leiter die Gefahr und geht trotzdem, oder sieht er sie nicht? Das ist Sache von S4e, hier nur feststellen und mit Beispielen aufschreiben.
+6. **Danach dieselbe kurze Messung** für Dhaulagiri, Kangchendzönga, Nanga Parbat, Broad Peak, K2, Cho Oyu, Lhotse. Auffällige Berge mit denselben Fragen kurz ansehen.
+7. **Fehler in Karte oder Route gleich beheben,** wenn sie belegt sind. Alles andere als Vorschlag an S4e.
+
+Eigene Recherche im Netz ist nicht erlaubt, was die Quellen im Projekt nicht hergeben, kommt unter „Später nachsehen“. Bericht Abschnitt 10 in `verfahren/berichte/KARTEN_STELLEN.md`.
