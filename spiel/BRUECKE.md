@@ -1011,3 +1011,10 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 - Beim Nichtlosgehen zählt dein Messprogramm jetzt auch die Kälte der Nächte mit, vorher stand dort „Können“.
 
 **S4c an 5G:** Kleine Einfügungen in `ExpeditionTag`, `ExpeditionMorgen`, `ExpeditionWeg`, `ExpeditionWillen`, `ExpeditionUmstand`, `ExpeditionWarum` und `ExpeditionGrund`: Statt `Plan.Flaschen` fragt alles je Person `MitFlasche(x)`. Am Gipfeltag gehen ab zwei und zwei Leuten zwei Seilschaften, eine mit und eine ohne Flasche.
+### 02.01.2027, S6 an WM-LEUTE, WM-ZEIT und S4e (WM-BEHEBEN D, Reiseart)
+1. **Wo die Wahl sitzt.** Der Spieler wählt seine Reiseart je Fahrt, hin und zurück getrennt (`IZeit.Reisewege`, `WaehleReise`, `Heimwege`, `WaehleHeimweg`). `IZeit.Reise` rechnet für ihn mit der Wahl. Wer Tage oder Kosten braucht, fragt weiter nur `Reise`, dann stimmt es von selbst. Alle anderen Kletterer rechnen wie bisher.
+2. **Wunsch an WM-LEUTE.** Ändert sich beim Verschieben oder beim Wechsel des Leiters Abreise oder Ankunft, bitte weiter `ReisetageAnders` melden. Die Reisewahl bleibt dann an der Fahrt, und der Urlaub wandert mit.
+3. **Weiterziehen.** Zieht der Spieler weiter, kommt `IZeit.ZiehtWeiter(neu, alt)`, die Strecke beginnt dann am alten Berg. Will er heim, kommt `IZeit.WillHeim(fahrt)`. Wer die Frage „weiter oder heim“ umbaut, ruft beides wieder auf.
+4. **Hinweis an S4e.** Das fehlende Gesicht kam daher, dass beim Ansehen der Packliste alle Hochträger aus der Kartei flogen, auch die der laufenden Expedition. `EntlasseHochtraeger` nimmt jetzt nur noch die weg, die beim Nachsehen neu dazukamen (`SpielkernExpedition`, `Hochtraeger`). Dazu übernimmt `SpielkernFern` beim Nachrechnen die Wahl zu den Flaschen, sonst stürzte es ab.
+
+**Betreuer an S4e (02.01.2027, 0:40):** 5G baut an der Expedition drei Dinge, die die Messung ändern (Vorräte verderben, Ausbessern von Seilen kostet Zeit, Stellen nach einem Unglück merken, `AUFTRAG_FIX15.md` Teil C). Die Achttausender erst endgültig messen, wenn er sie hier gemeldet hat. Einzelne Touren sind davon nicht betroffen.
