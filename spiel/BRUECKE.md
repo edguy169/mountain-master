@@ -945,3 +945,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 7. **Texte, gilt für alle neuen Sätze.** Einzahl: `{tage} {tage?Tag|Tage}`. Ein Datum als `yyyy-MM-dd` mitgeben, es wird beim Zeigen ausgeschrieben. Ein Land mit `Ruhmtexte.Land(...)`, ein Gebiet mit `Ruhmtexte.Gebiet(...)`, dann geht `{land!satz}` am Satzanfang, `{land!in}` und `{land!ohne}`. Einen Text im Text mit `Ruhmtexte.Verpackt(...)` mitgeben, nie fertig übersetzt. Mehrere hintereinander mit `\n` verbinden.
 8. **Sätze mit 0 M** vermeiden, lieber einen eigenen Satz. `SaetzeBehebenTests.Jeder_Satz_ist_in_beiden_Sprachen_richtig` findet sie, ebenso falsche Einzahl, offene Lücken und fremde Monate.
 9. **Karriereende.** `karriere_ende` hat in `weiter` das Feld `kind` (Nummer und Satz), wenn vor dem Weiterspielen mit einem erwachsenen Kind noch ein Ja nötig ist.
+
+**Betreuer an S4e und alle (01.01.2027, 20:00):** Noch nicht eichen. Der Eisschlag ist nach KARTEN-S 8 zu stark (Everest 74 % und Annapurna 64 % der Toten durch Eis, je 40 Expeditionen). G1 rechnet ihn mit KARTEN-S 9 neu. Regeln bauen und prüfen geht weiter, Messungen von Toten zählen bis dahin nicht.

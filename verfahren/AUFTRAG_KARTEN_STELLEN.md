@@ -153,3 +153,24 @@ Im Konzept (P101) ist ein Hang rund 280 mal 280 m groß und geht als Ganzes ab.
 7. **Tabelle** vorher und nachher je wichtiger Route: wie viele Hänge und Abbrüche ein Feld treffen.
 
 Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. Karten in Portionen hochladen.
+
+# KARTEN-S 9, kleine und große Eisabbrüche (Betreuer, 01.01.2027, Chat G1)
+
+KARTEN-S 8 ist angenommen, die Lawinen bleiben, wie sie sind. Nachgemessen hat der Betreuer mit den neuen Karten, je 40 Expeditionen (wenige, aber der Sprung ist deutlich):
+
+| | Anteil Eis an den Toten vorher (EICHEN-M) | jetzt | echt |
+|---|---|---|---|
+| Everest Südsattel | 13 % (nur Mitglieder) | 74 % (17 von 23, alle) | Im ganzen Eisbruch zusammen 25 % der Toten der Nepalseite 1953 bis 2016 (44 von 176), darin auch Spalten und Lawinen (Himalayan Database, ausgewertet von Alan Arnette) |
+| Annapurna | 24 % (nur Mitglieder) | 64 % (28 von 44, alle) | |
+
+**Vermutete Ursache, zuerst nachprüfen:** Jeder Abbruch gilt als groß. Bei viel Gletscher bricht es oft (100 Hektar alle 2 Tage, P102) und jeder dieser Abbrüche trifft zugleich auf voller Breite und läuft gleich weit. In echt sind die häufigen klein. Am Vaughan Lewis Icefall in Alaska nimmt die Häufigkeit mit der Größe zur Potenz minus 1,5 ab (Journal of Glaciology). Stimmt die Vermutung nicht, die echte Ursache suchen und in den Bericht schreiben, bevor gerechnet wird.
+
+1. **Größe je Abbruch.** Die Häufigkeit aus P102 bleibt und meint alle Abbrüche zusammen. Jeder bekommt eine Größe, viele kleine, wenige große, nach der Verteilung oben. Die Obergrenze kommt aus der Gletscherfläche dahinter.
+2. **Breite und Reichweite nach der Größe.** Kleine Abbrüche sind schmal und bleiben bald liegen, große sind breit und laufen weit. Die Breite aus KARTEN-S 8 gilt für die größten. Was keine Quelle hat, ist ANNAHME.
+3. **Nie am Ergebnis drehen.** Die Zahl der Toten ist nur die Gegenprobe, sie legt keinen Wert fest.
+4. **Gegenprobe an der Karte:** Annapurna 4.800 m (jetzt 50 % je Tag), Dhaulagiri 5.150 m (25 %), Kangchendzönga (18 %), Everest Eisbruch (10 %), Broad Peak 5.600 m (2,8 %), K2 Flaschenhals. Manaslu, Broad Peak und Everest 2014 müssen weiter in der Bahn einer großen Lawine liegen.
+5. **Die 44 eingetragenen Abbrüche** mit derselben Regel. Wo die Recherche sagt, dass die Route neben dem Eis verläuft (zum Beispiel „Links am Eisabbruch vorbei“, „Pfeiler rechts der Eisabbrüche“), nachsehen, ob der Abbruch im Gelände wirklich darüber liegt, sonst herausnehmen.
+6. **Alle Karten mit Eis neu,** auf den Lawinen von KARTEN-S 8. Werte dürfen hier auch sinken. Etappenblätter neu. Alte Spielstände laden weiter.
+7. **Gegenprobe im Spiel:** Everest und Annapurna je 200 Expeditionen, Anteil von Eis an den Toten vorher und nachher, nur berichten.
+
+Die zwei roten Prüfungen am Eiger bleiben für S4e. Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 9. Karten in Portionen hochladen.
