@@ -21,3 +21,9 @@ F9 und B1 Rechte, B2 kleineres Ziel, B4 Bedingungen beim Einladen, B5, B6, B8, B
 F31 Abenteuer im World Mode (gehört laut Konzept P46 hinein, wird jetzt angeschlossen) und F10 Firmen an weiteren Bergen.
 
 Berichte `spiel/BERICHT_WM_LUECKEN_<Teil>.md`.
+
+**Teil B freigegeben (02.01.2027, 0:50, Chat S6).** Dazu Frage 5 aus `BERICHT_WM_BEHEBEN_D.md`: Beim Weiterziehen gilt derselbe Vorschlag wie von zuhause. Und die zwei Kleinigkeiten dort: große Zahlen auf Deutsch mit Punkt, Häfen und Flugziele in beiden Sprachen.
+
+**Geändert (Auftraggeber, 02.01.2027, 0:50), Frage 3 aus `BERICHT_WM_BEHEBEN_D.md`:** Kein Sonderweg für den Spieler. **Wer zahlt, entscheidet, womit gefahren wird.** Bezahlt die Expedition oder jemand anders die Reise (eingeladen, Pro, Firma, Geldgeber), fährt der Spieler als Teilnehmer so, wie der Leiter es gebucht hat, wie alle anderen auch. Die Seite zeigt, womit, wann und wer es zahlt, aber ohne Wahl und ohne Aufpreis. Zahlt er seine Reise selbst (geteilt, Selbstkosten, Gast, eigene Tour) oder leitet er, wählt er. Dasselbe für die Heimfahrt, außer er bleibt dort oder zieht weiter, dann zahlt und wählt er selbst. S6 baut das mit Teil B.
+
+**Gilt für alle gleich (Auftraggeber, 02.01.2027, 0:55):** Die Regel „Wer zahlt, entscheidet“ gilt für jeden Kletterer, nicht nur für den Spieler. Auch dortbleiben oder zum nächsten Berg weiterziehen kann jeder, auch wer eingeladen oder bezahlt mitkam, und zahlt ab da selbst (Konzept P226, „Alle anderen machen es genauso“). Der Spieler sieht dafür die Seite, die anderen entscheiden nach Kosten, Zeit und Charakter.

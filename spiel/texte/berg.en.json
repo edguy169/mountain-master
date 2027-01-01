@@ -2426,7 +2426,17 @@
   "5": "You dig in the wrong place first. Then you find it.",
   "6": "The depot's where it ought to be."
  },
- "berg.depot_weg": {
+ "berg.vorrat_verweht": {
+  "1": "The wind has been through the stores at {ort}. Part of them is gone.",
+  "2": "At {ort} things are missing from the dump. The storm has taken them.",
+  "3": "You count what's left at {ort}. The wind has had some of it."
+},
+"berg.essen_verdorben": {
+  "1": "The food at {ort} has gone bad.",
+  "2": "You open the bags at {ort}. Nobody will eat that.",
+  "3": "The food stored at {ort} has been lying too long. It goes in the snow."
+},
+"berg.depot_weg": {
   "1": {"wenn": {"schnee_cm_ab": 30}, "text": "There are {schnee_cm} of new snow on everything. You can't find the depot."},
   "2": {"wenn": {"grund": "wind"}, "text": "The stick's lying on the ground, and the depot has blown away."},
   "3": "The depot isn't there. You dig in four places and then you give up.",
@@ -3470,10 +3480,10 @@
  "berg.wetter_angesagt": {
   "1": {"person": "du", "wenn": {"tage": true, "tage_weg": true}, "text": "Bad weather's due in {tage} days, and you need {tage_weg} to get down."},
   "2": {"person": "du", "text": "The bad weather will be here before you're down."},
-  "3": {"person": "du", "text": "You compare the forecast with your plan. They don't fit."},
+  "3": {"person": "du", "wenn": {"bericht": true}, "text": "You compare the forecast with your plan. They don't fit."},
   "4": {"person": "er", "wenn": {"tage": true, "tage_weg": true}, "text": "\"It's going to turn in {tage} days,\" says {wer}. You'd need {tage_weg}."},
-  "5": {"person": "er", "text": "{wer} has heard the forecast. It won't hold until you're down."},
-  "6": {"person": "er", "text": "{wer} switches the radio off. Bad weather's coming, and too soon."}
+  "5": {"person": "er", "wenn": {"bericht": true}, "text": "{wer} has heard the forecast. It won't hold until you're down."},
+  "6": {"person": "er", "wenn": {"radio": true}, "text": "{wer} switches the radio off. Bad weather's coming, and too soon."}
  },
  "berg.winterraum": {
   "1": "The hut's shut. Only the winter room's open, with four beds and a stove that smokes.",

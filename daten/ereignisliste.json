@@ -9063,6 +9063,42 @@
    "person": []
   },
   {
+   "nr": 566,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Wind hat aus einem Lager Vorräte geholt",
+   "auswahl": [],
+   "beispiel": "Die Hälfte der Riegel ist weg",
+   "kennung": "berg.vorrat_verweht",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 567,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Essen in einem Lager ist verdorben",
+   "auswahl": [],
+   "beispiel": "Das Essen hier isst keiner mehr",
+   "kennung": "berg.essen_verdorben",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
    "nr": 357,
    "regel": [
     "P78",

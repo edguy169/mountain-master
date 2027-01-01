@@ -90,3 +90,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **02.01.2027, 0:05 Uhr:** 5E (K2 World Mode, 15 mittel, 8 klein) und 5F (K1 Prototyp, 8 mittel, 13 klein) haben abgegeben, Funde angenommen, beide gehen in eine zweite Runde, weil viele Zeilen nur gruppenweise beurteilt sind. 5D behebt die Funde von 5F (`AUFTRAG_FIX15.md`), danach Gegenprüfer World Mode.
 
 **0:40 Uhr:** 5A (K1 World Mode, 32 Funde, 2 schwer), 5G (FIX-14 C) und 5H (K2 Prototyp, 31 Funde, keiner schwer) angenommen. Neu: 5G FIX-15 C, 5H FIX-15 B, 5A WM-LÜCKEN A. Teil B geht an S6 nach der Reiseart, Teil C und D noch offen.
+
+**2.1., 0:50 Uhr:** S6 (Reiseart) und G1 (KARTEN-S 10, Weg am Manaslu berichtigt) angenommen. Neu: G1 `AUFTRAG_WETTER.md`, S6 WM-LÜCKEN B. S4c bekommt nach EICHEN-P EICHEN-R.

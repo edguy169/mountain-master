@@ -188,6 +188,12 @@ public sealed class Berggruppe
     internal int GesehenVerletzt; internal bool GesehenOedem;
     /// <summary>Der Spieler hat um Hilfe gerufen und kommt jetzt doch wieder auf die Beine. Ob er weitergeht oder wartet, entscheidet er selbst (FIX-14, Punkt 21).</summary>
     internal bool NachRuf;
+    /// <summary>Wer gerade in Panik losgerannt ist, sonst 0 (P129).</summary>
+    internal int Rennt;
+    /// <summary>Hat man schon gelesen, dass er rennt? Erst wenn er es wirklich tut, steht es da.</summary>
+    internal bool RenntSchon;
+    /// <summary>Was die letzte Panik ausgelöst hat, und um wen es ging.</summary>
+    internal Erlebnis PanikWarum; internal int? PanikUm;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>

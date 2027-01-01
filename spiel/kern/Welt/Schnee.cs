@@ -208,7 +208,9 @@ public sealed class Schnee
         public readonly Dictionary<int, bool> ErsterSonnentag = new();
     }
 
-    private Hoehe Hole(int nr) => _stufen.TryGetValue(nr, out var s) ? s : _stufen[nr] = new Hoehe(nr);
+    private int _fassung;
+    private Hoehe Hole(int nr) { if (_fassung != _wetter.Fassung) { _fassung = _wetter.Fassung; _stufen.Clear(); } return Gemerkt(nr); }
+    private Hoehe Gemerkt(int nr) => _stufen.TryGetValue(nr, out var s) ? s : _stufen[nr] = new Hoehe(nr);
 
     private static int Teile(int a, int b) => a >= 0 ? a / b : -((-a + b - 1) / b);
     private static void Begrenze<T>(Dictionary<int, T> d, int nahe, int hoechstens)

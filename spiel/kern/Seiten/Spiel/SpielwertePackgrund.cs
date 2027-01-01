@@ -58,14 +58,20 @@ public sealed partial class Spielwerte
     /// </summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {
+        foreach (int n in _z.Teams[0].Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);        // wie beim Losgehen, der Leiter plant mit dem, was er auf den Bildern gesehen hat (P223)
         var packs = Gepackt(); var linie = _kern.Ansicht.LinieAus(Planlinie); return _kern.NurGerechnet("packprobe|" + Packschluessel, () =>
         {
-            _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
+            if (_kern.Marsch is not { Angekommen: true, Heimwaerts: false }) KommtAn(packs, linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
             int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : leute.Any(l => l.Nummer == Ichnummer) ? Ichnummer : leute[0].Nummer; var wem = MeineFahrt is { } f ? Kw!.Expeditionen.GehoertWem(f.Nr) : Leiten.Traegerschaft.Freunde;
             _wollenOhne = WerOhne(leitet, leute, nummern, linie, Anfang, true).Ohne; var (flaschen, ohne) = WerOhne(leitet, leute, nummern, linie, Anfang); _gehenOhne = ohne;
             if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber, ohne: ohne) is not { } v) return null;
-            return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Math.Clamp((int)Math.Ceiling(v.Plan.Tage * 1.5), 14, 90), wem) };
-        });
+            return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Expeditionstage(v.Plan.Tage, Anfang), wem) };
+        }, _z.Teams[0].Leute);
+    }
+    /// <summary>So viele Tage bleiben sie: der Plan des Leiters und die Hälfte dazu, im World Mode mindestens so lange, wie sie für den Berg geplant haben. Beim Packen und beim Losgehen dieselbe Rechnung (EICHEN-P).</summary>
+    private int Expeditionstage(double plan, DateOnly tag)
+    {
+        var marsch = _kern.Marsch is { Angekommen: true, Heimwaerts: false } m ? m : null; int geplant = MeineFahrt is { } f ? f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)) : 0; return Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan * 1.5)), 14, 90);
     }
     /// <summary>Woran der Plan hängt: an allem wie die Rucksäcke und dazu an den Flaschen und am Leiter. Wer nur die Flaschen umstellt, soll nicht neu packen müssen.</summary>
     private string Planschluessel => string.Join('|', Packschluessel, _z.Flaschen, _z.Leitet, string.Join(',', _z.Flaschenpflicht));
@@ -98,6 +104,8 @@ public sealed partial class Spielwerte
         if (wer == Ichnummer) { _z.Flaschen = !_z.Flaschen; return; } if (!_z.Teams[0].Leute.Contains(wer) || _z.Teams[0].Leute.Contains(_z.Leitet) && _z.Leitet != Ichnummer) return; if (!_z.Flaschenpflicht.Remove(wer) && _gehenOhne.Contains(wer)) _z.Flaschenpflicht.Add(wer);
     }
     private int Ichnummer => _t.Laeuft && _t.Ich > 0 ? _t.Ich : _z.Teams[0].Leute[0];
+    /// <summary>Alle sind am Fuß des Bergs. Wie gut sie sich bis dahin angepasst haben, ist beim Packen und beim Losgehen dasselbe, sonst stünde danach ein Lager mehr oder weniger da (EICHEN-P).</summary>
+    private void KommtAn(IReadOnlyList<Spielkern.Rucksack> packs, int start, DateOnly tag) => _kern.MitWurf($"ankunft|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{string.Join(',', _z.Teams[0].Leute)}", () => { _kern.BeginneTour(packs.Select(p => p.Wer), start, tag); return true; });
     /// <summary>Die Hochträger, die mitkommen. Es sind beim Packen und beim Losgehen dieselben, sonst stünden die Lager danach woanders.</summary>
     private List<Entscheiden.Mitglied> Heuere(int start, DateOnly tag, string? seite)
     {

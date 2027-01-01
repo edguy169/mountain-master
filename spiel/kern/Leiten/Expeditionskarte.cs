@@ -257,15 +257,29 @@ public sealed class Expeditionskarte : IExpeditionsberg
         var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
     }
     public bool FlickeZelt(int feld, double ueberleben) { if (Buch is null) return false; foreach (var l in Buch().Alle) if (l.Feld == feld && l.Besitzer == Besitzer && l.TourLaeuft) for (int i = 0; i < l.Zelte.Count; i++) if (l.Zelte[i] == Geraetezustand.Angeschlagen) return Buch().Flicke(l, i, ueberleben); return false; }
-    public (int Schaeden, bool Fort) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag)
+    public (int Schaeden, bool Fort, double Stunden, bool Offen) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag, double hoechstens = double.MaxValue)
     {
-        var fix = _v.U.Fixseile; int schaeden = 0; bool fort = false, sicht = _welt.WetterAn(Feld(lager), tag, 12).SchlechteSicht; for (int i = Lager[lager - 1]; i < Lager[lager]; i++)
+        var fix = _v.U.Fixseile; var r = _v.U.Rechnung.R; int schaeden = 0; bool fort = false, rest = false, sicht = _welt.WetterAn(Feld(lager), tag, 12).SchlechteSicht; double stunden = 0;
+        // Was nicht mehr in den Tag passt, bleibt für morgen. Eine Arbeit wird aber immer fertig
+        bool Passt(double h) { if (stunden > 0 && stunden + h > hoechstens) { rest = true; return false; } stunden += h; return true; }
+        for (int i = Lager[lager - 1]; i < Lager[lager]; i++)
         {
-            var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; if (!fix.Liegt(st)) { fix.Lege(st, tag); fort = true; continue; }
-            foreach (var s in fix.An(st, tag)) { if (fix.Begraben(s, tag, 9)) { fix.GrabeAus(s, tag, 9); fort = true; } if (s.Zustand != Geraetezustand.Gut && leute.Any(l => fix.Bemerkt(s, l.Geher, tag, true, sicht))) { fix.BessereAus(s, tag); schaeden++; } }
+            var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; double legen = Zeit(_wer, st, tag.ToDateTime(new TimeOnly(9, 0)), false, false, out _) * r.Fixseil.LegenMal; if (!fix.Liegt(st)) { if (Passt(legen)) { fix.Lege(st, tag); fort = true; } continue; }
+            var stuecke = fix.An(st, tag).ToArray(); foreach (var s in stuecke) { if (fix.Begraben(s, tag, 9)) { fix.GrabeAus(s, tag, 9); fort = true; } if (s.Zustand != Geraetezustand.Gut && leute.Any(l => fix.Bemerkt(s, l.Geher, tag, true, sicht)) && Passt(legen * r.Fixseil.AusbessernMal / Math.Max(1, stuecke.Length))) { fix.BessereAus(s, tag); schaeden++; } }
         }
-        if (schaeden > 0 || fort) { _v.Vergiss(); _ketten.Clear(); _heute.Clear(); } return (schaeden, fort);
+        if (schaeden > 0 || fort) { _v.Vergiss(); _ketten.Clear(); _heute.Clear(); } return (schaeden, fort, stunden, rest);
     }
+    public double EssenHaelt(double hoehe) => _v.L.EssenHaelt(hoehe);
+    public double Verweht(int feld, DateOnly tag)
+    {
+        if ((Windstufe)Math.Max((int)_welt.WetterAn(feld, tag, 6).Wind, Math.Max((int)_welt.WetterAn(feld, tag, 14).Wind, (int)_welt.WetterAn(feld, tag, 22).Wind)) < Windstufe.Sturm) return 0;
+        if (Eigenes(feld, tag) is { } l && l.SchneeCm >= _v.L.SchneeStufe) return 0;
+        return _v.L.Weht[(int)_v.L.Schutz(_g, feld)];
+    }
+    public IReadOnlyList<int>? Bahn(int von, DateOnly tag, Unfallursache art, Func<double> wurf) => art is Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Lawine or Unfallursache.Spalte ? Bahn(von, tag, art, wurf()) : null;
+    private static Abgang Als(Unfallursache art) => art switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac };
+    public int Merktage(Unfallursache art) => _welt.Regeln.NachAbgang(Als(art)).Tage;
+    public void Erfahren(Mitglied wer, IReadOnlyList<int> stellen, DateOnly tag, Unfallursache art) { if (wer.Karte is { } k) k.Passiert(stellen.SelectMany(i => Hinauf.Stellen[i].Glieder).Select(x => x.Feld).ToArray(), Kern.Welt.Wetter.TagNr(tag), Als(art), _welt.Regeln); }
     public bool SiehtSchaden(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag)
     {
         var fix = _v.U.Fixseile; bool? sicht = null; for (int i = Lager[lager - 1]; i < Lager[lager]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st) { if (!fix.Liegt(st)) return true; foreach (var s in fix.An(st, tag)) if (s.Zustand != Geraetezustand.Gut && s.SchadenSichtbar && leute.Any(l => fix.Bemerkt(s, l.Geher, tag, false, sicht ??= _welt.WetterAn(Feld(lager), tag, 12).SchlechteSicht))) return true; } return false;

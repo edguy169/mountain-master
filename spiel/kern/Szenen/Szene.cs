@@ -43,9 +43,9 @@ public sealed class Szene
     public IReadOnlyList<Satz> Jetzt { get; init; } = Array.Empty<Satz>();
     /// <summary>Was die anderen dazu sagen, je mit Bild über der Auswahl.</summary>
     public IReadOnlyList<Satz> Gesagt { get; init; } = Array.Empty<Satz>();
-    public IReadOnlyList<Szenenwahl> Wahlen { get; init; } = Array.Empty<Szenenwahl>();
+    public IReadOnlyList<Szenenwahl> Wahlen { get; internal set; } = Array.Empty<Szenenwahl>();
     /// <summary>Wie lange es bis zum Ziel noch dauert, mit den Nächten. Steht einmal über den Möglichkeiten.</summary>
-    public TextRef? BisZiel { get; init; }
+    public TextRef? BisZiel { get; internal set; }
     /// <summary>Hat der Kletterer sie allein erledigt, weil der Spieler überspringt?</summary>
     public bool Uebersprungen { get; init; }
     /// <summary>Nummer in <see cref="Wahlen"/>, was der Spieler genommen hat.</summary>

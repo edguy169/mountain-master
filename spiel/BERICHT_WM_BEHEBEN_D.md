@@ -33,8 +33,8 @@ Auftrag `AUFTRAG_WM_BEHEBEN.md` Teil D. Feste Prüfungen `ReisewahlTests` (11), 
 - Auf der Seite zum Planen gibt es keine Wahl, ob man danach heimfährt oder am Berg bleibt (P226). Das fragt das Spiel erst am Ende.
 - Häfen und Flugziele stehen nur auf Deutsch in den Daten, deshalb nennt die Seite sie nicht.
 - Auf Deutsch stehen große Zahlen im World Mode mit Komma (8,410 M) statt mit Punkt.
-- `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` war rot, weil drei neue Sätze beim Eis noch fehlen. Das gehört zu TEXTE.
+- Zwei Prüfungen zu den Sätzen sind rot, beide hängen nicht an der Reiseart und gehören zu TEXTE: `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` (drei Sätze beim Eis haben nur eine Fassung) und `Fix14TexteTests.F34_F35_F45` (findet seit dem neuesten Stand zu wenige Beispiele, vorher grün).
 
 ## Geprüft
 
-PRUEF
+Mit dem neuesten Stand aller Chats vom 02.01.2027: alle betroffenen Prüfungen grün, dazu ReisewahlTests, die Expedition am Pumori und der King Swing. Kein Gesamtlauf. Die neue Seite ist über die echten Knöpfe in beiden Sprachen und zwei Größen durchgeklickt, nichts ist abgeschnitten.

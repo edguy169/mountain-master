@@ -435,3 +435,14 @@ Bericht `spiel/BERICHT_EICHEN_Q.md`.
 **Übergabe (23:18 Uhr):** S4e hatte EICHEN-O schon angefangen und lädt seinen Stand hoch. S4c und 5G beginnen sofort mit Lesen und Nachstellen und ändern Programmstellen erst, wenn in `BRUECKE.md` steht, was S4e erledigt hat. Steht dort nach einer Stunde noch nichts, fangen sie mit dem an, was auf main sichtbar offen ist.
 
 S4c: Bericht `spiel/BERICHT_EICHEN_P.md`. 5G: Bericht `spiel/BERICHT_FIX14_C.md`.
+
+# EICHEN-R, Verhalten bei Lawinengefahr (Betreuer, 02.01.2027, 0:50, Chat S4c nach EICHEN-P, S4e baut es nicht)
+
+Aus KARTEN-S 10 (Abschnitt 5 und 6 in `KARTEN_STELLEN.md`): Die Leute schätzen die Gefahr richtig und gehen trotzdem. Vor den Achttausendern fertig.
+
+1. **Auf Anweisung des Leiters** lehnt erst ab, wer rund 20 Punkte über der eigenen Grenze liegt. Im Konzept nachsehen, was gilt (P170, P178), und danach bauen. Ein Vorsichtiger darf nicht wegen eines Auftrags in 5 % Gefahr gehen.
+2. **Der Leiter prüft den Weg auch bei schlechtem Wetter und frischem Schnee** (`ZuGefaehrlich`, `WegZuGefaehrlich` heute nur bei gutem Wetter).
+3. **Beim Abstieg** wird gefragt: warten oder gehen. Wer oben nichts mehr zu essen hat, geht trotzdem.
+4. **Im Lager:** Bei viel Neuschnee prüft der Leiter, ob das Lager in der Bahn liegt, und räumt es, bevor es zu gefährlich wird. Der Spieler als Leiter wird gefragt, als Mitglied darf er selbst gehen.
+5. **Anpassen** nicht, wenn die Runde durch einen gefährlichen Hang führt.
+6. Dieselben Grenzen wie überall, kein neuer Wert, keine Regel nur für einen Berg. Bericht `spiel/BERICHT_EICHEN_R.md`, Messung Manaslu, Annapurna, Dhaulagiri vorher und nachher.

@@ -169,7 +169,7 @@ public sealed partial class Spielwerte
     private bool StarteKarriereexpedition(Karrierewelt k, Fahrt f)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var g = _kern.Gelaende!; var tag = k.Heute; var packs = Gepackt(); var aufstellung = k.Expeditionen.Von(f.Nr); var marsch = _kern.Marsch is { Angekommen: true, Heimwaerts: false } m ? m : null; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel);
-        List<Entscheiden.Mitglied> leute; if (marsch is null) { _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, tag); leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToList(); }
+        List<Entscheiden.Mitglied> leute; if (marsch is null) { KommtAn(packs, linie.Start, tag); leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToList(); }
         else
         {
             // Sie sind vom Anmarsch schon an die Höhe gewöhnt und behalten ihren Körper, im Rucksack ist, was gepackt ist
@@ -178,7 +178,7 @@ public sealed partial class Spielwerte
         var ht = Heuere(linie.Start, tag, _kern.LandDerSeite);
         var alle = leute.Concat(ht).ToArray(); var nummern = ht.Select(h => h.Nummer).ToHashSet(); int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : _t.Ich; var (flaschen, ohne) = WerOhne(leitet, alle, nummern, linie, tag); if (_kern.PlaneExpedition(leitet, alle, nummern, linie, tag, flaschen, nurDieExpedition: k.Expeditionen.GehoertWem(f.Nr) == Leiten.Traegerschaft.Auftraggeber, ohne: ohne) is not { } plan) { _kern.EntlasseHochtraeger(nummern); return false; }
         // So lange, wie sie für den Berg geplant haben, mindestens aber wie bei der einzelnen Tour der Plan des Leiters und die Hälfte dazu. Danach richtet sich auch das Essen
-        int geplant = f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)), tage = Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan.Plan.Tage * 1.5)), 14, 90);
+        int tage = Expeditionstage(plan.Plan.Tage, tag);
         var wem = k.Expeditionen.GehoertWem(f.Nr); var platz = k.Expeditionen.MitGipfelplatz(f); var gaeste = _z.Gaeste.ToHashSet();
         if (marsch is null) _kern.BeginneExpedition(plan, alle, nummern, leitet, tag, tage, gehoert: wem, gaeste: gaeste, versprochen: platz); else _kern.BeginneNachAnmarsch(plan, ht, tage, marsch.Gehtage, gehoert: wem, gaeste: gaeste, versprochen: platz);
         _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;

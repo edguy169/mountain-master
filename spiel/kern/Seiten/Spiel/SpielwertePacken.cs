@@ -12,6 +12,8 @@ public sealed partial class Spielwerte
 {
     private const string Essen = "essen", Flaschen = "flaschen", Funkgeraet = "funk";
     private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Gewaehlte is { Eigene: true } l ? string.Join(',', l.Felder) : Gewaehlte.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute)) + (AufZeit ? "|zeit" : "");
+    /// <summary>Fixseile legt nur eine Expedition mit Lagern. Ohne Lager kommen sie nicht in den Rucksack, auch wenn der Stil sie sonst vorsieht (FIX-14 E, alter Fund 58).</summary>
+    private Stil Packstil => (Stil)(5 - (int)_z.Stil) is var s && s > Stil.Alpinstil && (!MitLagern || _z.ErstAnsehen) ? Stil.Alpinstil : s;
     /// <summary>Die Linie, die man vorhat.</summary>
     private Planlinie Gewaehlte => _t.Packt && _t.NeueLinie is { } neu ? neu : _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
     /// <summary>Die Linie, die man vorhat. Wer frei klettern will, geht an Pendeln außen herum, wenn es geht.</summary>
@@ -54,7 +56,7 @@ public sealed partial class Spielwerte
     private (Packergebnis Liste, double Hoch) Bedarf()
     {
         if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
-        Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => (_kern.MitAlter(k, Faehigkeit.Fels, Anfang), _kern.MitAlter(k, Faehigkeit.Eis, Anfang))).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: MitLagern ? _z.Hochtraeger : 0, naechteMindestens: Kindernaechte, leitern: leitern);
+        Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => (_kern.MitAlter(k, Faehigkeit.Fels, Anfang), _kern.MitAlter(k, Faehigkeit.Eis, Anfang))).ToArray(), _z.Jahr, Packstil, _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: MitLagern ? _z.Hochtraeger : 0, naechteMindestens: Kindernaechte, leitern: leitern);
         var p = Liste(false); _leicht = false; if (AufZeit && Leicht(p, auf, ab) is { } leicht) (p, _leicht) = (leicht, true); else if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
         // Wird es in den Nächten auf der Route mit Schlafsack und Biwaksack zu kalt, gehört ein Zelt dazu (EICHEN-O Punkt 4)
         if (!MitLagern && !_leicht && _kern.ZeltNoetig(leute, auf, ab, Anfang, _z.Frei)) p = p with { Zeilen = p.Zeilen.Append(_kern.Lagerplaner.Packliste.Schlafzelt(leute.Length, _z.Jahr)).ToArray() };

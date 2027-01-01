@@ -88,7 +88,9 @@ public sealed partial class Bergtour
         var r = Rettung!; var wann = s.Naechste; var (hell, dunkel) = V.Hell(wann); var lage = V.Lage(g.Feld, wann); double lang = r.Regeln.SuchrundeStunden; DateTime Frueh() => V.Hell(wann.Date.AddDays(1).AddHours(1)).Von;
         if (wann < hell) { s.Naechste = hell; return; } if (wann.AddHours(lang / 2) > dunkel) { s.Naechste = Frueh(); return; }
         // Wie lange sie noch durchhalten, schätzt man nach der Tabelle und danach, was sie dabeihaben
-        var schutz = g.Zelt ? Schutz.Zelt : g.Leute.All(l => l.Geher.Ausstattung.Hat("biwaksack")) ? Schutz.Biwak : Schutz.Nichts; double hoehe = _g.Z[g.Feld], tageVermisst = (wann - Verabredet(g)).TotalDays, hin = g.PlanAuf!.Stunden / r.Regeln.StundenAmTag, essen = g.Leute.Max(l => l.Rationen);
+        // Wie lange sie durchhalten, hängt an dem, was die Lebenden haben. Tote zählen nicht mit (FIX-14 E). Lebt keiner mehr, rechnen die Suchenden mit allen, sie wissen es ja nicht
+        var zaehlt = g.Lebende.Any() ? g.Lebende.ToArray() : g.Leute.ToArray();
+        var schutz = g.Zelt ? Schutz.Zelt : zaehlt.All(l => l.Geher.Ausstattung.Hat("biwaksack")) ? Schutz.Biwak : Schutz.Nichts; double hoehe = _g.Z[g.Feld], tageVermisst = (wann - Verabredet(g)).TotalDays, hin = g.PlanAuf!.Stunden / r.Regeln.StundenAmTag, essen = zaehlt.Max(l => l.Rationen);
         var aussicht = Leiten.Krise.Aussicht(hoehe, schutz, tageVermisst, hin, essen, 0, g.GesehenVerletzt, g.GesehenOedem); var suchen = new List<(double Orientierung, double Ueberleben, int Nummer)>(); var wetter = Vorausschau.Grob(lage); if (wetter is Bergwetter.Sturm or Bergwetter.Gewitter) { if (aussicht == HilfeAussicht.Keine) Aus(); else s.Naechste = wann.AddHours(lang); return; }
         if (r.Dienst.Stufe != Rettungsstufe.Niemand && aussicht != HilfeAussicht.Keine) suchen.Add((r.Regeln.LeiterPunkte[0] / 10.0, r.Regeln.LeiterPunkte[0] / 10.0, 0));
         // Wer von der eigenen Tour oder aus den Lagern geht (P178): nie einer allein, ohne Aussicht nur die Engsten

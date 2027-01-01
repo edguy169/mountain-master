@@ -121,6 +121,8 @@ public static partial class Bergangaben
         ["sucher"] = (Angabeart.Zahl, "So viele suchen"),
         ["tage"] = (Angabeart.Zahl, "So viele Tage"),
         ["tage_weg"] = (Angabeart.Zahl, "So viele Tage ist es noch bis ins Tal"),
+        ["bericht"] = (Angabeart.Wort, "Haben sie einen Wetterbericht gehört oder gelesen, sonst sehen sie es nur am Himmel"),
+        ["radio"] = (Angabeart.Wort, "Kam der Wetterbericht aus dem Radio"),
         ["tot_geglaubt"] = (Angabeart.Wort, "Hielt man ihn für tot"),
         ["um_wen"] = (Angabeart.Person, "Um wen es geht"),
         ["unfall"] = (Angabeart.Wort, "Was für ein Unfall"),

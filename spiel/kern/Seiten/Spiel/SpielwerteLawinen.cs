@@ -20,6 +20,16 @@ public sealed partial class Spielwerte
         HoleFrage(f); if (_kern.Bergtour.GehtMit((Abstand)nr)) f.Umgeplant(); return Weiter();
     }
 
+    /// <summary>Wer an der nächsten Stelle vorsteigen kann. Wer sich nicht traut, ist grau, und es steht dabei.</summary>
+    private JsonArray Vorsteigerwahl(Szene s) => Lehre is null && !s.Notfall && s.Wahlen.All(w => w.Ja is null && w.Hilfe is null) && _kern.Bergtour?.Vorsteigen is { Count: > 0 } l ? Liste(l.Select(w => new JsonObject { ["name"] = w.Nummer == _t.Ich ? T("seite.berg_vorn_du") : Rufname(w.Nummer), ["an"] = w.An, ["geht"] = w.Geht, ["nicht"] = w.Geht ? "" : T("seite.berg_vorn_nein", ("wer", Rufname(w.Nummer))) })) : new JsonArray();
+
+    /// <summary>Dieselbe Frage mit dem anderen vorn. Der Text der Karte bleibt stehen, Zeiten und Meinungen sind neu.</summary>
+    public string VorsteigenLassen(int nr)
+    {
+        if (!_t.Unterwegs || _kern.Szenen is not { Offen: { } da } f || Vorsteigerwahl(da).Count <= nr || nr < 0) return TourSeite; HoleFrage(f);
+        var l = _kern.Bergtour!.Vorsteigen; if (nr < l.Count && _kern.Bergtour.SteigeVor(l[nr].Nummer)) f.NeueWahlen(); return Seitennamen.AmBerg;
+    }
+
     /// <summary>In der Karriere nimmt die Welt die Lawinen am Ende der Fahrt mit, deshalb merkt sich der Bericht die eigenen.</summary>
     private void MerkeLawinen() => _t.Lawinen = _kern.Berglawinen.Where(l => l.Tag >= _t.Beginn && l.Was.Erfasst.Concat(l.Was.Daneben).Any(_t.Leute.Contains)).ToList();
 
