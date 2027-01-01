@@ -126,3 +126,5 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | S4e, FIX-13 B | Wer vorn geht, wenn eine Lawine die Gruppe trifft | Wer im Bericht als Vorderster steht | ANNAHME: Der Beste im Eis | So lassen |
 | 01.01.2027 | S4e, FIX-13 B | Hochträger im Alpinstil | Wie viele man mitnehmen kann | Startwert 0 bis 2, sie gehen mit und tragen, die Tour zählt dann als unterstützt | So lassen |
 | 01.01.2027 | S4e, FIX-13 B | Seile fraglich | Wann Seile geprüft werden sollen | Nach Sturm, nach 30 cm Neuschnee, nach einer Lawine und wenn einer im Vorbeigehen einen Schaden sieht | So lassen |
+| 01.01.2027 | S6, FIX-13 C | Eben erst aufgestanden | Bis wann nach dem Schlaf ein Satz übers Aufwachen passt | ANNAHME: Nach mindestens 4 Stunden Rast, bis 1,5 Stunden danach | So lassen |
+| 01.01.2027 | S6, FIX-13 C | Sätze über Dunkel und Hell | Wann sie nicht mehr gelten | ANNAHME: Nach 2 Stunden, wenn das Licht sich geändert hat | So lassen |

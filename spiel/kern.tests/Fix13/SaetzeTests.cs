@@ -154,4 +154,12 @@ public static class SaetzeTests
         }
         Console.WriteLine($"       {seiten} Seiten gelesen");
     }
+
+    /// <summary>Wer trotz der Warnung ohne Essen losfährt, liest am Ausgangspunkt, was fehlt.</summary>
+    [Pruefung] public static void F32_F124_Was_fehlt_steht_am_Start_und_Tragtiere_gibt_es_nicht()
+    {
+        using var t = new GanzeTour(5); Spieltest.StelleEin(t, Eiger); Ist.Wahr(!t.Werte.ToJsonString().Contains("yak", StringComparison.OrdinalIgnoreCase) && (t.Werte["tiere"] is not JsonArray { Count: > 0 }), "keine Tragtiere");
+        for (int wer = 0; wer < 2; wer++) { var teile = t.Werte["spalten"]!.AsArray()[wer]!["teile"]!.AsArray(); int n = teile.ToList().FindIndex(x => S(x!["name"]).StartsWith("Food", StringComparison.Ordinal)); Ist.Wahr(n >= 0, "Essen ist gepackt"); t.Klick("verschieben", ("von", wer), ("teil", n), ("nach", 2)); }
+        t.Klick("los"); for (int i = 0; i < 3 && Hier(t) == Seitennamen.Frage; i++) { var a = t.Werte["antworten"]!.AsArray(); t.Klick("antwort", ("nr", 0)); } if (t.Seite == Seitennamen.Packliste) t.Klick("los"); string da = t.Werte["jetzt"]!.ToJsonString(); Ist.Wahr(da.Contains("something is missing", StringComparison.Ordinal), "es steht da: " + da[..Math.Min(300, da.Length)]);
+    }
 }
