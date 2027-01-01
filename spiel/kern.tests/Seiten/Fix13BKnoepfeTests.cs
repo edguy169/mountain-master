@@ -45,4 +45,16 @@ public static class Fix13BKnoepfeTests
         using var t = Everest(5); Tage(t, 3); var x = Ex(t); Ist.Gleich("Your climber assigns", S(t.Werte["einteilen"]), "steht da"); t.Klick("einteilen"); Ist.Wahr(x.SelbstEinteilen, "umgestellt"); Ist.Gleich("You assign", S(t.Werte["einteilen"]), "und steht da"); Console.WriteLine("       " + Spieltest.Jetzt(t));
         var wo = x.Da.ToDictionary(p => p.Nummer, p => p.Wo); Tage(t, 2); Ist.Wahr(x.Da.All(p => p.Wo <= wo[p.Nummer]), "ohne Auftrag geht keiner hinauf"); t.Klick("aendern", ("gruppe", t.Werte["gruppen"]!.AsArray()[0]!["nr"]!.DeepClone())); Ist.Gleich(Seitennamen.Morgen, Hier(t), "einteilen kann er selbst"); Ist.Wahr(t.Werte["leute"]!.AsArray().Count > 0, "und sieht, wen er einteilt");
     }
+
+    /// <summary>Gewürfelte Partner trauen sich die gewählte Route zu (P334). Vorher sagten sie am El Capitan frei in 8 von 8 Spielen ab.</summary>
+    [Pruefung]
+    public static void Gewuerfelte_Partner_gehen_mit()
+    {
+        int spiele = 0, keiner = 0, sagtAb = 0, sorgt = 0; foreach (var p in new Spieltest.Plan[] { new("massiv_09_yosemite", Spieltest.ElCap, "Nose", 1968, 6, "Alpine style", true, 1), new("massiv_09_yosemite", Spieltest.ElCap, "Nose", 1985, 6, "Alpine style", false, 1), new("massiv_06_eiger_moench_jungfrau", "OBJ_ALPS_BERNESE_ALPS_EIGER", "1938", 1975, 7, "Alpine style", false, 1) })
+            for (int saat = 1; saat <= 4; saat++)
+            {
+                using var t = new GanzeTour(saat); Spieltest.StelleEin(t, p, false); while (t.Seite != Seitennamen.Team) t.Klick("zurueck"); t.Klick("team_wuerfeln"); t.Klick("weiter"); t.Klick("los"); spiele++; if (Hier(t) != Seitennamen.Frage) continue; var a = t.Werte["antworten"]!.AsArray().Select(S).ToArray(); if (a.Length == 1) keiner++; else if (a[0].Contains("without")) sagtAb++; else sorgt++;
+            }
+        Console.WriteLine($"       {spiele} Spiele, {keiner} mal kommt keiner mit, {sagtAb} mal sagt einer ab, {sorgt} mal hat einer nur Sorgen"); Ist.Gleich(0, keiner + sagtAb, "wer für die Route gewürfelt ist, sagt für sie nicht ab");
+    }
 }

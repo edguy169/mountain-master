@@ -49,7 +49,7 @@ public sealed class ZielSeite : WerteSeite
         Auswahl("gegend", "Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige)", _ => Seitennamen.Gegend);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, false) ?? Seitennamen.Start);
-        Auswahl("weiter", "Next (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, true) ?? Seitennamen.Team);
+        Auswahl("weiter", "Next (Antwort zeige)", _ => { if (W.KinderSeite(Seitennamen.Ziel, true) is { } k) return k; W.TeamZurRoute(); return Seitennamen.Team; });
     }
 
     protected override JsonObject Werte() { var o = W.Ziel(); o["hinweis"] ??= ""; return o; }
