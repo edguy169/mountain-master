@@ -16,6 +16,8 @@ class Kern(P.Kern):
         s.p=await asyncio.create_subprocess_exec('dotnet',P.DLL,'bruecke-stdio','--repo',P.REPO,'--einstellungen',ordner,'--saat',str(s.saat),stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,stderr=open(s.verz+'/kern.err','a'),limit=1<<26);s.seiten=[];s.lauf=asyncio.create_task(s.lies())
     async def lies(s):
         while z:=await s.p.stdout.readline():
+            if not z.startswith(b'{'):
+                open(s.verz+'/klicks.log','a').write('KERN '+z.decode()[:600]);print('KERN SAGT:',z.decode()[:300]);continue
             n=json.loads(z)
             if n.get('art') not in('texte','wissen','schnee','bild'):open(s.verz+'/kern.jsonl','a').write(z.decode())
             for g in s.seiten:

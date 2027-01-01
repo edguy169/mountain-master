@@ -28,3 +28,27 @@ F12 C Packen: Charles Ryan trägt zweimal "Piton set with hammer"; drei Aid ladd
 
 ## Alte Funde bisher
 18 behoben (Frage nach Laden bleibt offen). 37 behoben (selbst einteilen geht). 93 nicht behoben.
+
+## Spiele 4 bis 11 (1.1.2027)
+4. g04 Saat 204, El Capitan Nose 1985 allein, niemandem Bescheid, ohne Seil. Warnungen übergangen, Absturz, "What happened after". Kein Umkehren, kein Speichern am Berg.
+5. g05 Saat 205, ebenso, Notlage "fest". gespeichert/geladen zweimal gleich; umgekehrt (Warnung), tot, Bericht, "What happened after".
+6. g06 Saat 206, Eiger West 1995 allein, Bescheid gesagt, Notlage "ich" (Beinbruch). geladen gleich; Warnung übergangen; gerettet.
+7. g07 Saat 207, ebenso ohne Bescheid. geladen gleich; Warnung übergangen; gerettet (am Bahnhof). Kein Umkehren.
+8. g08 Saat 208, Eiger West März 1985 zu viert, Lawine über Probe "verschuettet". geladen gleich; "Watch the slope first"; umgekehrt. Keine Warnung übergangen.
+9. g09 Saat 209 / g10 (genau nachgespielt), Eiger West Aug 1985 zu dritt. Hoch in der Wand getrennt, umgekehrt, gerufen, beide tot. Ohne Probe. geladen gleich (g09).
+10. g11 Saat 211, Mönch 1966 zu dritt, dann Jungfrau (zwei Ziele). geladen gleich; Warnungen übergangen; beide Male umgekehrt; Bericht.
+
+## Weitere Funde
+F01 auch bei mir selbst als Opfer (g06: "You turned back and got down safely" mit Beinbruch und Rettung; g07: "turned back before you had really started"; g08: Lawine und Ausgraben fehlen).
+F13 B "Go along with the others" sagt nicht was: g11 = 20 Stunden warten (7 Uhr auf 3 Uhr), danach = Umkehr ohne Gipfel; g10 (Saat 209, 20 Uhr) = in den Tod. Ergänzt F10.
+    Code: Entscheiden/BergtourEntscheiden.cs 459 (Als(ihrer, Was.MitDenAnderen), das Eigentlich wird nicht gezeigt).
+F14 B g10: gerufen, "Victor and others have reached you. Victor goes down to get help", "Strangers, with sunburned noses" (es sind die eigenen), Frage mitgehen, danach nur noch "Go on" bis beide tot.
+    Bericht "There was no rope", Satz beim Sturz "the rope does what ropes do". Emil verschwindet bei der Trennung aus der Liste und ist später wieder da (vgl. F11).
+F15 B g09/g10 3.680 m, 6 bis 14 Uhr: immer wieder "Go on", Sätze "It goes easily", "You gain height", Höhe bleibt 3,677 m; erst nach der Trennung "still too far away".
+F16 B "eine alte Verletzung" bei ganz frischem Bruch: "You have met before. It is the old thing" (g06, berg.alte_verletzung, BergtourGehen.cs 322).
+F17 C Allein: "You look at each other and at the mountain" (g06, g07); am Bahnhof "let down on the rope like a piano" (g07).
+F18 C g07 direkt nach dem Beinbruch steht noch "You go around it"; g08 roter Balken "Emergency" bleibt nach dem Ausgraben; Verschütteter sofort "rested" (vgl. alt 62).
+F19 C g11: "a good one ... For a moment that is all you want" und im selben Absatz "still too far away".
+F20 C Tod: "A fall of 100 m" am Fuß der Route (g04), Höhe und Ort passen nicht zum Bildschirm (g04, g05).
+F21 C Allein: "we won't get back down", "Rope or rappel pitons are missing" obwohl Haken gepackt; Knopf "Add a climber" bei Solo (g04).
+Alt 43 nicht behoben (Stil vor und zurück macht aus Solo wieder "With partners", g04). Alt 46 behoben (Tod mit Datum, Uhr, Ort).
