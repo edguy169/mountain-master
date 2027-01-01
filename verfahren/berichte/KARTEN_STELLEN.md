@@ -1957,3 +1957,126 @@ Im Mittel über alle Stellen der Route, wie viele Hänge eine Stelle treffen kö
   - `BasislagerTests.Ein_kleineres_Ziel`: Wenn der Gipfel nicht mehr geht, soll der Leiter einen kleineren Berg vorschlagen. Er findet keinen mehr, weil ihm jetzt alle Wege vom Lager Guggi zum Mönch zu gefährlich sind. Dort müsste entschieden werden, ab wann ein Leiter einen Weg meidet (`gefahr_gross_ab`).
   - `LinienplanerTests.Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`: Eine vorsichtige Anfängerin und ein waghalsiger Könner wählen ähnlichere Wege als verlangt (0,27 statt über 0,30).
 - Nicht geprüft: die Messung der Todesfälle an den Bergen. Das ist das Eichen.
+
+## 9. KARTEN-S 9, kleine und große Eisabbrüche (01.01.2027)
+
+### Kurz gesagt
+Fallendes Eis war viel zu gefährlich, weil jeder Abbruch als riesig galt. Jetzt gibt es viele kleine und wenige große. Alle 267 Karten und alle 320 Etappenblätter sind neu, an den Lawinen hat sich nichts geändert.
+
+- **Die Vermutung stimmt.** An der schlimmsten Stelle der Annapurna hängt ein Abbruch mit 128 Hektar Gletscher nur 100 m über dem Weg. Er bricht fast jeden zweiten Tag, und jedes Mal traf er auf ganzer Breite. So viel Eis kommt dort gar nicht nach: Es wären rund 160 m Eis im Jahr gewesen, in echt ist es etwa 1 m.
+- **Jetzt** sind von 100 Abbrüchen an einem großen Gletscher rund 70 nur 10 bis 15 m breit. Der größte ist so breit wie bisher, 75 bis 225 m. Wie oft es bricht, steht weiter so im Konzept.
+- **Im Spiel (je 200 Expeditionen)** fällt der Anteil von Eis an den Toten am Everest von 53 auf 19 %, an der Annapurna von 51 auf 3 %. Daran habe ich nichts gedreht.
+- **Die drei Unglücke** (Manaslu 2012, Broad Peak 2026, Everest 2014) liegen weiter in der Bahn eines großen Abbruchs.
+- **Zehn der 44 eingetragenen Abbrüche sind wieder heraus**, 34 bleiben.
+- **Unsicher** bleibt das Ergebnis um etwa das Doppelte nach oben oder die Hälfte nach unten, weil mehrere Werte Annahmen sind.
+- **Zu entscheiden (S4e):** Im Spiel steht noch ein Abzug auf 40 %, der genau dafür gedacht war, dass die Bahnen zu breit sind. Das rechnet die Karte jetzt selbst. Mein Vorschlag ist, den Abzug zu streichen. Dann hat Eis am Everest 22 % und an der Annapurna 9 % der Toten.
+
+### 1. Die Ursache
+Nachgerechnet vor der Änderung, jeweils die schlimmste Stelle des Wegs. „Schmal“ ist die Rechnung vor KARTEN-S 8.
+
+| Stelle | Größter Abbruch darüber | Bricht je Tag | Trifft die Stelle je Abbruch, schmal | breit (KARTEN-S 8) |
+|---|---|---|---|---|
+| Annapurna, 4.778 m | 128 ha, 100 m darüber | 0,44 mal | 4 % | immer |
+| Everest, 6.311 m | 28 ha, 360 m darüber | 0,12 mal | 15 % | 91 % |
+| Broad Peak, 6.146 m | 10 ha, 300 m darüber | 0,05 mal | 24 % | 82 % |
+
+Es kommen nicht viele Abbrüche zusammen, an der Annapurna kommt fast alles von einem einzigen. Häufigkeit und Gletscherfläche sind in Ordnung, kein Gletscher zählt doppelt. Falsch war nur, dass jeder Abbruch der größte war.
+
+### 2. Größe, Breite und Reichweite
+| | 3 ha dahinter | 10 ha | 100 ha | 400 ha |
+|---|---|---|---|---|
+| Bricht ab (P102, unverändert) | alle 2 Monate | alle 3 Wochen | alle 2 Tage | etwa einmal am Tag |
+| Kleinster, Breite | rund 10 m | rund 10 m | rund 10 m | rund 10 m |
+| Größter, Rauminhalt | 30.000 m³ | 100.000 m³ | 1 Million m³ | 4 Millionen m³ |
+| Größter, Breite | 75 m | 100 m | 185 m | 225 m |
+| Kleine bleiben liegen ab | 41 Grad | 40 Grad | 40 Grad | 40 Grad |
+| Große bleiben liegen ab | 31 Grad | 29 Grad | 23 Grad | 20 Grad |
+| Eis, das so im Jahr abbricht | 0,4 m | 0,6 m | 1,3 m | 2,2 m |
+
+Gemeint ist der Winkel der geraden Linie von der Stelle zum Abbruch.
+
+- **Verteilung:** Die Zahl der Abbrüche nimmt mit dem Rauminhalt zur Potenz 1,5 ab (Vaughan Lewis Icefall, Journal of Glaciology, aus dem Auftrag).
+- **Größter Abbruch:** das Eis eines Jahres bei 1 m Zuwachs. ANNAHME.
+- **Kleinster Abbruch:** 100 m³. ANNAHME. Mit diesem Wert bricht ungefähr so viel Eis ab, wie im Jahr nachkommt. Das ist die Begründung, nicht die Zahl der Toten.
+- **Breite:** dritte Wurzel aus dem Rauminhalt. ANNAHME. Nur der größte hat die volle Breite aus KARTEN-S 8.
+- **Reichweite:** Formel für Eislawinen nach Huggel und anderen (2004). Ich habe sie aus dem Gedächtnis, nachschlagen durfte ich nicht. ANNAHME, bitte einmal nachsehen.
+
+Wie stark die Annahmen zählen (Mittel über den Weg, ohne die Mindestwerte aus der Recherche):
+
+| | Annapurna | Everest |
+|---|---|---|
+| So eingebaut | 0,17 % je Tag | 0,025 % |
+| Kleinster Abbruch 30 m³ | 0,11 % | 0,015 % |
+| Kleinster Abbruch 1.000 m³ | 0,40 % | 0,061 % |
+| Potenz 1,3 | 0,29 % | 0,039 % |
+| Potenz 1,8 | 0,11 % | 0,014 % |
+
+### 4. Gegenprobe an der Karte
+Eis je Tag an der Stelle, und im Mittel über den ganzen Weg. „(Recherche)“ heißt, die Rechnung ergibt weniger, aber die Recherche nennt dort Eisschlag und es gilt deren Mindestwert.
+
+| Stelle | Vor KARTEN-S 8 | KARTEN-S 8 | Jetzt | Mittel des Wegs, KARTEN-S 8 → jetzt |
+|---|---|---|---|---|
+| Annapurna, Franzosenweg, 4.778 m | 15,62 % | 49,55 % | 1,58 % | 3,40 % → 0,23 % |
+| Dhaulagiri, Nordostgrat, 5.156 m | 5,58 % | 25,34 % | 0,69 % | 3,31 % → 0,43 % |
+| Kangchendzönga, Südwestseite, schlimmste Stelle, 5.990 m | 3,48 % | 17,62 % | 1,97 % | 1,28 % → 0,52 % |
+| Everest, Südsattel, schlimmste Stelle, 6.311 m | 1,97 % | 10,26 % | 0,54 % | 0,45 % → 0,08 % |
+| Everest, Unglück 2014, 5.792 m | 0,35 % | 0,35 % | 0,35 % (Recherche) | 0,45 % → 0,08 % |
+| Broad Peak, 5.599 m | 0,99 % | 2,78 % | 0,68 % | 0,51 % → 0,09 % |
+| Broad Peak, Unglück 2026, 6.594 m | 0,07 % | 0,12 % | 0,05 % | 0,51 % → 0,09 % |
+| K2, Flaschenhals, 8.201 m | 1,75 % | 1,75 % | 1,75 % (Recherche) | 0,62 % → 0,18 % |
+| K2, unterer Teil, 5.461 m | 5,50 % | 5,50 % | 1,35 % | 0,62 % → 0,18 % |
+| Manaslu, Lager 3, Unglück 2012, 6.797 m | 0,00 % | 0,06 % | 0,01 % | 0,71 % → 0,08 % |
+| Manaslu, schlimmste Stelle, 5.968 m | 4,33 % | 8,70 % | 0,56 % | 0,71 % → 0,08 % |
+| Mont Blanc, Grands Mulets, 3.688 m | 0,57 % | 1,62 % | 0,35 % (Recherche) | 0,06 % → 0,01 % |
+| Cho Oyu, Normalweg, 5.729 m | 1,05 % | 3,32 % | 0,23 % | 0,30 % → 0,25 % |
+
+Bahn eines großen Abbruchs, ab einem Zehntel des größten, ohne die Mindestwerte: Manaslu Lager 3 rund einmal in 85 Jahren, Broad Peak auf 6.600 m einmal in 22 Jahren, Everest Eisbruch auf 5.800 m einmal in 70 Jahren. Alle drei liegen also darin.
+
+**Mindestwerte aus der Recherche.** Wo die Recherche Eisschlag nennt, gilt wie bisher mindestens 0,35 % je Tag, an markanten Stellen 1,75 %. Das betrifft 17.289 Felder auf 124 Karten, auch den Flaschenhals am K2. Ich habe das nicht geändert. Am Everest machen diese Werte jetzt den größeren Teil der Eisgefahr aus, am K2 fast die Hälfte. Fällt beim Eichen dort etwas auf, zuerst hier nachsehen.
+
+### 5. Die eingetragenen Abbrüche
+Jeden habe ich im Gelände nachgemessen. Heraus kommt, wo die Route laut Recherche neben dem Eis, darüber oder mitten darin verläuft und weniger als die Hälfte des Abschnitts unter der Kante liegt oder kaum ein Abbruch hinkommt.
+
+| Karte | Route | Warum heraus |
+|---|---|---|
+| Matterhorn und Monte Rosa | Indrengletscher | Serac steht links, 8 von 17 Stellen darunter |
+| Matterhorn und Monte Rosa | Cabane des Vignettes | Der Weg hält sich vom Serac weg |
+| Urner Alpen | Nordgrat vom Tiefengletscher | Geht am Eis vorbei, 4 von 9 darunter |
+| Fitz Roy und Cerro Torre | De Doná und Giongo | Links vom Serac, 1 von 31 darunter |
+| Mount Cook | Right Buttress | 3 von 15 darunter, kaum Treffer |
+| Mount Cook | For Whom the Bell Tolls | Klettert durch das Eis, kaum Treffer |
+| Mount Cook | Caroline Face, Clit Route | Klettert im Eis, 2 von 10 darunter |
+| Kokschaal-Tau West | Nordnordostgrat | Nichts darüber |
+| Daxue | Westgrat | Führt über das Eis, 7 von 16 darunter |
+| Rakaposhi und Haramosh | Nordsporn | Die Recherche nennt 7.010 m, eingetragen war eine Kante 400 m höher |
+
+Geblieben sind auch Routen neben dem Eis, wenn es im Gelände wirklich darüber liegt. „Links am Eisabbruch vorbei“ (White Dream) liegt ganz unter der Kante, „Pfeiler rechts der Eisabbrüche“ (Gates of Steel) mit allen 12 Stellen.
+
+### 6. Alle Karten
+267 Karten neu, Felder, Nummern, Routen, Lager und Lawinen Wert für Wert gleich (0 Fehler). Die Zahl der Felder mit spürbarem Eisschlag (öfter als einmal in 2.000 Tagen) sinkt von 1,97 auf 1,26 Millionen. Auf 0,5 % aller Felder ist der Wert etwas höher als vorher, weil die Bahnen neu ausgewürfelt sind. 320 Etappenblätter passen.
+
+### 7. Gegenprobe im Spiel
+Je 200 Expeditionen, gleiches Programm, nur andere Karten und Blätter. Nur berichtet, nichts danach eingestellt.
+
+| | Everest vorher | Everest jetzt | Annapurna vorher | Annapurna jetzt |
+|---|---|---|---|---|
+| Anteil Eis an allen Toten | 53 % | 19 % | 51 % | 3 % |
+| Anteil Eis, nur Mitglieder | 44 % | 16 % | 49 % | 3 % |
+| Tote von 100 Leuten | 1,05 | 0,84 | 11,3 | 6,4 |
+| Häufigste Ursache jetzt | | Absturz 45 % | | Lawine 83 % |
+| Mit gestrichenem Abzug, Anteil Eis | | 22 % | | 9 % |
+
+Die 74 und 64 % des Betreuers kamen aus je 40 Expeditionen. Zum Vergleich in echt: im ganzen Eisbruch zusammen 25 % der Toten der Nepalseite. An der Annapurna ist jetzt die Lawine die Hauptursache, und es sterben noch mehr als in echt (4 von 100). Das liegt nicht mehr am Eis.
+
+### So entschieden
+1. Lawinen nicht angefasst.
+2. Der kleinste Abbruch folgt aus der Menge Eis, die nachkommt.
+3. Mindestwerte aus der Recherche bleiben.
+4. Der Abzug auf 40 % im Spiel bleibt, bis S4e entscheidet. Vorschlag: streichen.
+
+### Prüfungen
+- Alle 267 Karten verglichen: geändert sind nur die zwei Werte für Eis. `gefahr_neu.py pruefe`: 320 Karten, 0 Fehler.
+- Nur die betroffenen Prüfungen im Spiel, kein Gesamtlauf: 388 grün (einige laufen doppelt mit), 5 Meldungen rot, das sind vier verschiedene. Alte Spielstände laden.
+- **Zwei am Eiger**, dieselben wie bei KARTEN-S 8, bleiben für S4e: `Ein_kleineres_Ziel` und `Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`.
+- **`Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter`** ist auch mit den alten Karten rot. Die Prüfung ruft eine Rechnung im Spiel auf, die jetzt andere Angaben braucht. Das gehört dem, der das Programm zuletzt geändert hat.
+- **`Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe`** ist mit den alten Karten grün und jetzt rot. Die Expedition (Pumori 1964) verläuft mit den neuen Karten anders und kommt an eine Stelle, an der auf der Seite für den nächsten Tag bei jemandem das Gesicht fehlt. Das ist ein Anzeigefehler im Spiel, den der alte Verlauf nicht gezeigt hat. Vorschlag: S6 sieht nach. Ich habe im Spielprogramm nichts geändert.
