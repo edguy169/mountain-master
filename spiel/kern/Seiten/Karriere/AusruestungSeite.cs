@@ -111,7 +111,7 @@ public sealed class AusruestungSeite : Lebensseite
 
     protected override void Mehr(JsonObject o)
     {
-        var l = new List<JsonObject>(); if (K.SpielerLebt && Wo == "lager") { string ort = K.Bestand[Ich].Kletterer.Heimat; if (K.Zeit.Ortslage(ort) is { } h) l.Add(Kartenpunkt(h.Breite, h.Laenge, Kern.Anlage.OrtsName(ort))); foreach (var g in K.Expeditionen.Eingelagertes(Ich)) { var b = K.Regeln.Berge[g.Bei]; l.Add(Kartenpunkt(b.Breite, b.Laenge, K.Expeditionen.Startort(g.Bei))); } }
+        var l = new List<JsonObject>(); if (K.SpielerLebt && Wo == "lager") { string ort = K.Bestand[Ich].Kletterer.Heimat; if (K.Zeit.Ortslage(ort) is { } h) l.Add(Kartenpunkt(h.Breite, h.Laenge, Ort(ort))); foreach (var g in K.Expeditionen.Eingelagertes(Ich)) { var b = K.Regeln.Berge[g.Bei]; l.Add(Kartenpunkt(b.Breite, b.Laenge, K.Expeditionen.Startort(g.Bei))); } }
         o["punkte"] = Liste(l);
     }
 }

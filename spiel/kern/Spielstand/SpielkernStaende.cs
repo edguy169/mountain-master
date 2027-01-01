@@ -53,12 +53,15 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.All(k => k.Kennung != kennung)) return false;
-        if (kennung == Standkennung ? SpeichertVonSelbst : !SichereVorDemWechsel()) return false;
+        if (kennung == Standkennung ? LaeuftVonSelbst : !SichereVorDemWechsel()) return false;
         try { Uebernehme(SpielstandDatei.Laden(SpielstandDatei.Pfad(_einstellungenOrdner, kennung)).Spielstand); }
         catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
         Gewechselt(kennung);
         return true;
     }
+
+    /// <summary>Er spielt gerade mit endgültigem Tod. Vom Hauptmenü aus darf er wieder hinein, dort steht ja genau der letzte Stand.</summary>
+    internal bool LaeuftVonSelbst => SpeichertVonSelbst && Ablauf.Seite != Seiten.Seitennamen.Start;
 
     /// <summary>Speichert den laufenden Spielstand unter seiner eigenen Kennung.</summary>
     public bool SpeichereStand() => Speichere(mitKoepfen: false);

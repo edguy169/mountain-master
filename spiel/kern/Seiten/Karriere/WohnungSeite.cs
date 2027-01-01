@@ -32,7 +32,7 @@ public sealed class WohnungSeite : Lebensseite
         z.Add(Zwischen(T("karriere_wohnung.kaufen")));
         if (h.Eigen) z.Add(new(T("karriere_wohnung.verkaufen_fuer"), M(K.Geld.VerkaufWohnung(Ich)), "", Sicher("verkaufen", T("karriere_wohnung.verkaufen"), () => K.Geld.VerkaufeWohnung(Ich))));
         else foreach (var w in K.Geld.Wohnungen(Ich).Where(w => w.Kaufpreis > 0)) { var art = w.Wohnung; int kredit = Math.Max(0, Math.Min(w.Kredit, w.Kaufpreis)); z.Add(new(Kern.Texte.Hole(Geldtexte.Von(art)), M(w.Kaufpreis), "", Sicher("kauf_" + art, T("karriere_wohnung.kauf"), () => K.Geld.KaufeWohnung(Ich, art, kredit), w.KannKaufen ? "" : T("karriere_wohnung.fehlt", ("m", M(Math.Max(0, w.Kaufpreis - kredit + w.Umzug - K.Geld.Konto(Ich)))))))); }
-        return new Block("haus", T("karriere_wohnung.haus"), "links", false, z) { Neben = Kern.Anlage.OrtsName(Hier), Text = Antworten };
+        return new Block("haus", T("karriere_wohnung.haus"), "links", false, z) { Neben = Ort(Hier), Text = Antworten };
     }
 
     private Block Leben()
@@ -45,16 +45,16 @@ public sealed class WohnungSeite : Lebensseite
     /// <summary>Wohin? Ohne Suche stehen die Orte, an die seine Figur selbst denkt, und die größten Bergorte im eigenen Land.</summary>
     private Block Orte()
     {
-        string wohnland = K.Leute.Wohnland(Ich); IEnumerable<string> l = K.Leute.Wohnorte.Where(o => o != Hier); if (_suche.Length > 0) l = l.Where(o => Kern.Anlage.OrtsName(o).Contains(_suche, StringComparison.OrdinalIgnoreCase));
+        string wohnland = K.Leute.Wohnland(Ich); IEnumerable<string> l = K.Leute.Wohnorte.Where(o => o != Hier); if (_suche.Length > 0) l = l.Where(o => Ort(o).Contains(_suche, StringComparison.OrdinalIgnoreCase));
         else { string? will = K.Planung.WillUmziehen(Ich); l = l.OrderBy(o => o == will ? 0 : 1).ThenBy(o => Weit(o)); }
-        var z = l.Take(Treffer).Select((o, i) => { var u = K.Leute.Umzug(Ich, o); return new Blattzeile(Kern.Anlage.OrtsName(o), u.Geht ? M(u.Zusammen) : "", "", u.Geht ? new[] { Zeigt("ort" + i, T("karriere_wohnung.ansehen"), () => { _ort = o; _waehlt = false; _suche = ""; }) } : Array.Empty<Knopf>()) { Unten = u.Geht ? "" : T(u.Grund) }; }).ToArray();
+        var z = l.Take(Treffer).Select((o, i) => { var u = K.Leute.Umzug(Ich, o); return new Blattzeile(Ort(o), u.Geht ? M(u.Zusammen) : "", "", u.Geht ? new[] { Zeigt("ort" + i, T("karriere_wohnung.ansehen"), () => { _ort = o; _waehlt = false; _suche = ""; }) } : Array.Empty<Knopf>()) { Unten = u.Geht ? "" : T(u.Grund) }; }).ToArray();
         return new Block("umzug", T("karriere_wohnung.wohin"), "rechts", true, z.Length > 0 ? z : new[] { new Blattzeile(T("karriere_wohnung.kein_ort"), "") }) { Suche = _suche, Suchwort = T("karriere_wohnung.suche") };
     }
     private double Weit(string o) => K.Zeit.Ortslage(Hier) is { } a && K.Zeit.Ortslage(o) is { } b ? Math.Pow(a.Breite - b.Breite, 2) + Math.Pow((a.Laenge - b.Laenge) * Math.Cos(a.Breite * Math.PI / 180), 2) : double.MaxValue;
 
     private Block Umzug()
     {
-        string name = Kern.Anlage.OrtsName(_ort); var h = K.Geld.Haushalt(Ich); bool partner = K.Beziehungen.HatPartner(Ich); int koepfe = 1 + (partner ? 1 : 0) + K.Beziehungen.Kinder(Ich); var u = K.Leute.Umzug(Ich, _ort, h.Wohnung.ToString().ToLowerInvariant(), koepfe); var anders = Zeigt("anderswo", T("karriere_wohnung.anderswo"), () => _waehlt = true);
+        string name = Ort(_ort); var h = K.Geld.Haushalt(Ich); bool partner = K.Beziehungen.HatPartner(Ich); int koepfe = 1 + (partner ? 1 : 0) + K.Beziehungen.Kinder(Ich); var u = K.Leute.Umzug(Ich, _ort, h.Wohnung.ToString().ToLowerInvariant(), koepfe); var anders = Zeigt("anderswo", T("karriere_wohnung.anderswo"), () => _waehlt = true);
         if (!u.Geht) return new Block("umzug", T("karriere_wohnung.nach", ("ort", name)), "rechts", true, new[] { new Blattzeile(T(u.Grund), "", "achtung") }, anders);
         var eigene = K.Planung.Ziele(Ich).Select(v => v.Berg).Append(K.Planung.Lebenstraum(Ich)?.Berg ?? "").Concat(K.Planung.Merkliste(Ich).Select(m => m.Ziel)).Where(b => b.Length > 0).Distinct().Take(JeSeite).ToArray(); var wege = K.Zeit.WegeNachUmzug(Ich, _ort, eigene, JeSeite); var z = new List<Blattzeile>();
         string Weg(Wegangabe w) => T("karriere_wohnung.weg", ("tage", w.Tage <= .5 ? T("karriere_wohnung.halber_tag") : Tage((int)Math.Ceiling(w.Tage - .25))), ("m", M(w.Preis)));
@@ -63,6 +63,6 @@ public sealed class WohnungSeite : Lebensseite
         if (u.MonateHilfsarbeit > 0) z.Add(new(T("karriere_wohnung.anerkennung", ("zahl", u.MonateHilfsarbeit)), "", "achtung")); if (K.Beziehungen.PartnerNummer(Ich) is > 0 and var er) z.Add(new(T(!partner ? "karriere_wohnung.wohnt_nicht_mit" : K.Beziehungen.ZiehtMit(Ich, _ort) ? "karriere_wohnung.kommt_mit" : "karriere_wohnung.kommt_nicht_mit", ("name", K.Bestand[er].Kletterer.Vorname)), "", K.Beziehungen.ZiehtMit(Ich, _ort) && partner ? "ok" : "achtung") { Gesicht = er });
         var geplant = K.Vormerkliste.Fuer(Ich).FirstOrDefault(v => v.Art == "leute/umzug"); string grund = K.Geld.Konto(Ich) < u.Zusammen ? T("karriere_wohnung.fehlt", ("m", M(u.Zusammen - K.Geld.Konto(Ich)))) : "";
         var knoepfe = geplant is { } g ? new[] { Tut("bleiben", T("karriere_wohnung.bleiben"), () => K.Leute.SageUmzugAb(Ich)), anders } : new[] { Sicher("ziehen", T("karriere_wohnung.ziehen", ("tag", F.TagMonat(u.FruehestensAm)), ("m", M(u.Zusammen))), () => Bitte(() => K.Leute.PlaneUmzug(Ich, _ort)), grund) with { Haupt = true }, anders };
-        return new Block("umzug", T("karriere_wohnung.nach", ("ort", name)), "rechts", true, z, knoepfe) { Text = geplant is { } x ? new[] { T("karriere_wohnung.beschlossen", ("ort", Kern.Anlage.OrtsName(x.Angabe)), ("tag", F.Tag(x.Tag))) } : Array.Empty<string>(), Zahlen = new[] { new Blattzeile(T("karriere_wohnung.moebel"), M(u.Umzug)), new Blattzeile(T("karriere_wohnung.fahrt"), M(u.Fahrt)), new Blattzeile(T("karriere_wohnung.packen"), Tage(u.Packtage)), new Blattzeile(T("karriere_wohnung.fruehestens"), F.TagMonatJahr(u.FruehestensAm)) } };
+        return new Block("umzug", T("karriere_wohnung.nach", ("ort", name)), "rechts", true, z, knoepfe) { Text = geplant is { } x ? new[] { T("karriere_wohnung.beschlossen", ("ort", Ort(x.Angabe)), ("tag", F.Tag(x.Tag))) } : Array.Empty<string>(), Zahlen = new[] { new Blattzeile(T("karriere_wohnung.moebel"), M(u.Umzug)), new Blattzeile(T("karriere_wohnung.fahrt"), M(u.Fahrt)), new Blattzeile(T("karriere_wohnung.packen"), Tage(u.Packtage)), new Blattzeile(T("karriere_wohnung.fruehestens"), F.TagMonatJahr(u.FruehestensAm)) } };
     }
 }

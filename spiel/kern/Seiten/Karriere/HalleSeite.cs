@@ -26,28 +26,20 @@ public sealed class HalleSeite : Lebensseite
     }
     private string Landwort(string land) => Bezeichnungen.Laender.TryGetValue(land, out var s) ? T(s) : "";
 
-    private IEnumerable<Blattzeile> Taten(IEnumerable<Leistungseintrag> l) => l.Where(x => x.Ziel.Length > 0).Take(5).Select(x => new Blattzeile(x.Art == Leistungsart.Frueher && K.Regeln.Berge.Finde(x.Ziel) is null ? x.Route : x.FahrtNr > 0 && x.Route.Length > 0 ? T("karriere_tour.berg_route", ("berg", Bergname(x.Ziel)), ("route", Routenname(x.Ziel, x.Route))) : x.Art == Leistungsart.Frueher && x.Route.Length > 0 ? x.Route : Bergname(x.Ziel), "") { Vorn = J(x.Jahr) });
+    private IEnumerable<Blattzeile> Taten(IEnumerable<Leistungseintrag> l, IReadOnlyList<Chronikeintrag> chronik) { var n = new Tournamen(K); return l.Select(x => new Blattzeile(n.Leistung(x, chronik), "") { Vorn = J(x.Jahr) }).DistinctBy(z => z.Name).Take(5); }
     private IEnumerable<Blattzeile> Balken(Func<int, int> wert) => Enumerable.Range(0, 10).Select(i => new Blattzeile(T(Bezeichnungen.Schluessel((Faehigkeit)i)), J(wert(i))) { Balken = wert(i) });
     private IEnumerable<Knopf> Berge(IEnumerable<string> ziele) => ziele.Where(z => K.Regeln.Berge.Finde(z) is not null).Distinct().Take(3).Select((z, i) => ZumBerg("berg" + i, z));
 
     private Block Heute(Ehrenplatz e)
     {
-        var p = K.Bestand[e.Nummer]; var z = new List<Blattzeile> { Zwischen(T("karriere_halle.bleibt")) }; var taten = K.Ruhm.Leistungen(e.Nummer); z.AddRange(Taten(taten)); var text = new List<string> { T("karriere_halle.wer", ("zeit", e.Gestorben is { } g ? T("karriere_halle.von_bis", ("von", J(e.Geboren)), ("bis", J(g))) : T("karriere_halle.geboren", ("jahr", J(e.Geboren)))), ("ort", Kern.Anlage.OrtsName(p.Kletterer.Heimat))), T("karriere_halle.art", ("talent", T(Bezeichnungen.Schluessel(p.Kletterer.Talent))), ("feld", T(Bezeichnungen.Schluessel(p.Kletterer.Schwerpunkt)))) };
+        var p = K.Bestand[e.Nummer]; var z = new List<Blattzeile> { Zwischen(T("karriere_halle.bleibt")) }; var taten = K.Ruhm.Leistungen(e.Nummer); z.AddRange(Taten(taten, K.Ruhm.ChronikVon(e.Nummer))); var text = new List<string> { T("karriere_halle.wer", ("zeit", e.Gestorben is { } g ? T("karriere_halle.von_bis", ("von", J(e.Geboren)), ("bis", J(g))) : T("karriere_halle.geboren", ("jahr", J(e.Geboren)))), ("ort", Ort(p.Kletterer.Heimat))), T("karriere_halle.art", ("talent", T(Bezeichnungen.Schluessel(p.Kletterer.Talent))), ("feld", T(Bezeichnungen.Schluessel(p.Kletterer.Schwerpunkt)))) };
         // Von jemandem, der lebt, weiß man nur, was man selbst einschätzen kann, und nie in Zahlen
         int nr = e.Nummer; return new Block("person", e.Name, "rechts", true, z, new[] { Zu("geschichte", T("karriere_halle.geschichte"), Karriereseitennamen.Leute, () => A.Zeige(Nr(nr))) }.Concat(Berge(taten.Select(t => t.Ziel))).ToArray()) { Gesicht = nr, Text = text, Neben = T("karriere_halle.seit", ("jahr", J(e.Seit))) };
     }
     private Block Frueher(Ehrenplatz e)
     {
-        var a = K.Ruhm.Altprofil(e.Name)!; var z = new List<Blattzeile> { Zwischen(T("karriere_halle.bleibt")) }; z.AddRange(Taten(a.Groesste)); z.Add(Zwischen(T("karriere_halle.beste_zeit"))); z.AddRange(Balken(i => a.Koennen[i]));
-        return new Block("person", a.Name, "rechts", true, z, Berge(a.Geschichte.Select(c => c.Ziel).Concat(a.Groesste.Select(g => g.Ziel))).ToArray()) { Bild = Altgesicht(a), Text = new[] { T("karriere_halle.wer", ("zeit", T("karriere_halle.von_bis", ("von", J(a.Geboren)), ("bis", J(a.Gestorben)))), ("ort", a.Heimat)), T("karriere_halle.art", ("talent", T(Bezeichnungen.Schluessel(a.Talent))), ("feld", T(Bezeichnungen.Schluessel(a.Schwerpunkt)))), Satz(a.Tod) }, Schilder = a.Eigenschaften.Select(c => K.Kern.Eigenschaften.Alle.FirstOrDefault(x => x.Code == c)).OfType<Eigenschaft>().Select(x => T(Bezeichnungen.Schluessel(x))).ToArray() };
-    }
-
-    /// <summary>Von den Toten früherer Zeiten gibt es keinen Kletterer, aber ein Bild: gewürfelt aus dem Namen, also immer dasselbe.</summary>
-    private System.Text.Json.Nodes.JsonObject Altgesicht(Altprofil a)
-    {
-        long zahl = a.Name.Aggregate(7L, (h, c) => (h * 131 + c) % 1_000_003); string vor = a.Name.Split(' ')[0]; var namen = Kern.Anlage.Namen; var k = new Kletterer { Vorname = vor, Frau = namen.NurFrauen(vor), Geburtstag = new DateOnly(a.Geboren, 7, 1), Land = a.Land, Heimat = a.Heimat, Zahl = zahl, Entstanden = 1, Namensliste = namen.Laender.Contains(a.Land) ? namen.Kultur(zahl, a.Land, namen.Orte(a.Land).First(), a.Geboren) : namen.Listen.First() };
-        // Bilder gibt es ab 1960, so alt wie bei seinem Tod
-        int heute = Startregeln.ErstesJahr; k.Geburtstag = new DateOnly(heute - Math.Max(18, a.Gestorben - a.Geboren), 7, 1); k.Entstanden = heute; return A.Koepfe(Kern).Kopf(Kern.Bild(k, new DateOnly(heute, 12, 31)), Zustandsfarbe.Grau);
+        var a = K.Ruhm.Altprofil(e.Name)!; var z = new List<Blattzeile> { Zwischen(T("karriere_halle.bleibt")) }; z.AddRange(Taten(a.Groesste, a.Geschichte)); z.Add(Zwischen(T("karriere_halle.beste_zeit"))); z.AddRange(Balken(i => a.Koennen[i]));
+        return new Block("person", a.Name, "rechts", true, z, new[] { Zu("geschichte", T("karriere_halle.geschichte"), Karriereseitennamen.Leute, () => A.Zeige(a.Name)) }.Concat(Berge(a.Geschichte.Select(c => c.Ziel).Concat(a.Groesste.Select(g => g.Ziel)))).ToArray()) { Bild = Altgesicht(a), Text = new[] { T("karriere_halle.wer", ("zeit", T("karriere_halle.von_bis", ("von", J(a.Geboren)), ("bis", J(a.Gestorben)))), ("ort", a.Heimat)), T("karriere_halle.art", ("talent", T(Bezeichnungen.Schluessel(a.Talent))), ("feld", T(Bezeichnungen.Schluessel(a.Schwerpunkt)))), Satz(a.Tod) }, Schilder = a.Eigenschaften.Select(c => K.Kern.Eigenschaften.Alle.FirstOrDefault(x => x.Code == c)).OfType<Eigenschaft>().Select(x => T(Bezeichnungen.Schluessel(x))).ToArray() };
     }
 }
 
@@ -81,7 +73,7 @@ public sealed class MentorSeite : Lebensseite
         k.Add(new Knopf("wort_" + w, fuer is null ? T(mentor ? "karriere_mentor.wort_mich" : "karriere_mentor.wort_ihn") : T("karriere_mentor.wort_fuer", ("berg", Bergname(fuer.Ziel))), () => { bool ja = false; Bitte(() => ja = K.Beziehungen.LegtWortEin(mentor ? w : Ich, mentor ? Ich : w, fuer!.Nr)); _wort[w] = T(ja ? "karriere_mentor.wort_ja" : "karriere_mentor.wort_nein"); return null; }, fuer is null ? T("karriere_mentor.keine_fahrt") : _wort.GetValueOrDefault(w, "")));
         if (!mentor && K.Fahrten.Von(Ich).FirstOrDefault(f => f.Stand == Fahrtstand.Geplant && f.Leiter == Ich && !f.Leute.Contains(w)) is { } meine) k.Add(Tut("lade_" + w, T("karriere_mentor.einladen", ("berg", Bergname(meine.Ziel))), () => { A.Eingeladen.Add((meine.Nr, w)); K.Expeditionen.LadeEin(meine.Nr, w); }, A.Eingeladen.Contains((meine.Nr, w)) ? T("karriere_fahrt.gefragt") : ""));
         k.Add(Sicher("ende_" + w, T("karriere_mentor.trennen"), () => K.Beziehungen.BeendeMentor(mentor ? w : Ich, mentor ? Ich : w)));
-        var text = new List<string> { T("karriere_mentor.wer", ("alter", K.Bestand.Alter(w)), ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(K.Geld.Beruf(w)))), ("ort", Kern.Anlage.OrtsName(p.Kletterer.Heimat))) }; if (K.Beziehungen.MentorSeit(mentor ? w : Ich, mentor ? Ich : w) is { } seit) text.Add(T(mentor ? "karriere_mentor.seit_er" : "karriere_mentor.seit_du", ("monat", F.MonatJahr(seit.Month, seit.Year)))); if (_fragt == w || Antwort.Length > 0) text.AddRange(Antworten);
+        var text = new List<string> { T("karriere_mentor.wer", ("alter", K.Bestand.Alter(w)), ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(K.Geld.Beruf(w)))), ("ort", Ort(p.Kletterer.Heimat))) }; if (K.Beziehungen.MentorSeit(mentor ? w : Ich, mentor ? Ich : w) is { } seit) text.Add(T(mentor ? "karriere_mentor.seit_er" : "karriere_mentor.seit_du", ("monat", F.MonatJahr(seit.Month, seit.Year)))); if (_fragt == w || Antwort.Length > 0) text.AddRange(Antworten);
         return new Block(ab + w, p.Name, mentor ? "mentor" : "schueler", false, z, k.ToArray()) { Gesicht = w, Text = text, Neben = T(mentor ? "karriere_mentor.dein" : "karriere_mentor.lernt_von_dir") };
     }
     private readonly Dictionary<int, string> _wort = new();
@@ -91,6 +83,6 @@ public sealed class MentorSeite : Lebensseite
     private Block Suche()
     {
         var l = K.Beziehungen.Bekannte(Ich).Where(w => K.Beziehungen.WuerdeMentor(w, Ich)).OrderByDescending(w => K.Ruhm.Ansehen(w)).Take(8).ToArray();
-        return new Block("suche", T("karriere_mentor.suche"), "mentor", false, l.Length > 0 ? l.Select(w => new Blattzeile(NameVon(w), "", "", Bittet("mentor" + w, T("karriere_mentor.frag_ihn"), () => K.Beziehungen.FragtMentor(w))) { Gesicht = w, Unten = T("karriere_mentor.wer", ("alter", K.Bestand.Alter(w)), ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(K.Geld.Beruf(w)))), ("ort", Kern.Anlage.OrtsName(K.Bestand[w].Kletterer.Heimat))) }).ToArray() : new[] { new Blattzeile(T("karriere_mentor.niemand"), "") }) { Text = Antworten };
+        return new Block("suche", T("karriere_mentor.suche"), "mentor", false, l.Length > 0 ? l.Select(w => new Blattzeile(NameVon(w), "", "", Bittet("mentor" + w, T("karriere_mentor.frag_ihn"), () => K.Beziehungen.FragtMentor(w))) { Gesicht = w, Unten = T("karriere_mentor.wer", ("alter", K.Bestand.Alter(w)), ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(K.Geld.Beruf(w)))), ("ort", Ort(K.Bestand[w].Kletterer.Heimat))) }).ToArray() : new[] { new Blattzeile(T("karriere_mentor.niemand"), "") }) { Text = Antworten };
     }
 }

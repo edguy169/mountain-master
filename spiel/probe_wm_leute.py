@@ -6,6 +6,11 @@ if any("wm_" in a for a in sys.argv):os.environ["MM_KARRIERE"]="1"
 STAND=os.environ.get('WM_STAND','/tmp/wm')
 GROESSEN=((False,1920,1080),(False,1280,720),(True,1920,1080),(True,1280,720))
 
+async def laden(s,nach):
+    """Load auf der ersten Seite. Läuft im selben Programm noch etwas Ungespeichertes, fragt das Spiel vorher."""
+    await s.klick(merk='laden');await s.g.wait_for_function('n=>document.body.getAttribute("data-steht")===n||!!document.querySelector(".rueckfrage")',arg=nach,timeout=180000)
+    if await s.g.locator('.rueckfrage').count():await s.klick(merk='antwort0')
+    await s.steht(nach)
 async def jede(neu,ok,ordner,stand,tun):
     """In beiden Sprachen und Größen: Spielstand hinlegen, laden, alles durchklicken. Ein Bild je Seite auf Englisch in groß, der Rest liegt in pruefung/."""
     from probe_ablauf import sprache
@@ -23,7 +28,7 @@ async def jede(neu,ok,ordner,stand,tun):
 
 async def leben(neu,ok,ordner):
     async def tun(s,g,ok,bild,wie):
-        await s.klick(merk='laden',nach='karriere_zuhause');await s.klick(merk='navkarriere_person',nach='karriere_person');await bild('climbers_you')
+        await laden(s,'karriere_zuhause');await s.klick(merk='navkarriere_person',nach='karriere_person');await bild('climbers_you')
         ok(await g.locator('.balken .voll').count()>0,f'{wie}: eigenes Können mit Balken')
         await s.klick(merk='zahlen');await bild('climbers_numbers');await s.klick(merk='zahlen')
         await s.klick(merk='reiter_geschichte');await bild('your_history');await s.klick(merk='nur_tagebuch');await bild('diary');await s.klick(merk='nur_leben');await bild('your_life');await s.klick(merk='nur_alles');await s.klick(merk='umdrehen')
@@ -49,7 +54,7 @@ async def leben(neu,ok,ordner):
 
 async def ende(neu,ok,ordner):
     async def tun(s,g,ok,bild,wie):
-        await s.klick(merk='laden',nach='karriere_ende');await bild('career_end');ok(await g.locator('[data-merk=danach]').count()==0,f'{wie}: What happened after steht noch nicht da');ok(await g.locator('[data-merk^=kind]').count()==1,f'{wie}: das Kind kann weiterspielen')
+        await laden(s,'karriere_ende');await bild('career_end');ok(await g.locator('[data-merk=danach]').count()==0,f'{wie}: What happened after steht noch nicht da');ok(await g.locator('[data-merk^=kind]').count()==1,f'{wie}: das Kind kann weiterspielen')
         await g.evaluate('(e=>{if(e)e.scrollTop=9999})(document.getElementById("rueckblick"))');await s.foto('pruefung/wm_career_end_unten_'+wie+'.jpg')
         await s.klick(merk='ich',nach='karriere_person');await bild('climber_dead_you');await s.klick(merk='rueckblick',nach='karriere_ende')
         await s.klick(merk='beenden');await bild('end_asks');await s.klick(merk='nein')
@@ -67,7 +72,7 @@ async def ende(neu,ok,ordner):
 async def kind(neu,ok,ordner):
     async def tun(s,g,ok,bild,wie):
         if not wie.endswith('1280'):return
-        await s.klick(merk='laden',nach='karriere_ende');await g.evaluate('document.body.removeAttribute("data-steht")');await g.locator('[data-merk^=kind]').first.click();await s.steht('karriere_zuhause');await s.klick(merk='ich',nach='karriere_person');await bild('as_your_child')
+        await laden(s,'karriere_ende');await g.evaluate('document.body.removeAttribute("data-steht")');await g.locator('[data-merk^=kind]').first.click();await s.steht('karriere_zuhause');await s.klick(merk='ich',nach='karriere_person');await bild('as_your_child')
     await jede(neu,ok,ordner,'tot',tun)
 
 async def anfang(neu,ok,ordner):

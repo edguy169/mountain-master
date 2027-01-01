@@ -13,7 +13,7 @@ public sealed class WeltSeite : Lebensseite
     protected override void VonVorn() { base.VonVorn(); (_gebiet, _suche, _nur) = (0, "", "alle"); }
     internal WeltSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Welt, "World, die Karte mit allen Gegenden (P304)",
         new Angabe("gegenden", Typ.Liste, "die Nadeln der Karte, je nr (der ersten Gegend darin), x und y von 0 bis 1, name, zahl (so viele Berge), gute_zeit (ja, wenn der Monat gerade passt), leute (ja, wenn dort jemand ist, den man kennt) und an. Was auf der Karte zu dicht beieinander liegt, teilt sich eine Nadel"),
-        new Angabe("gegend", Typ.Objekt, "die gewählte, nr, name und berge (je id, name, hoehe, routen und geschafft)"), new Angabe("gefunden", Typ.Liste, "Berge zur Suche, je id, name und gegend, höchstens 20"), new Angabe("zeitung", Typ.Objekt, "die neueste Ausgabe, name, monat und saetze (die vier wichtigsten), leer ohne"), new Angabe("legende", Typ.Liste, "drei Wörter: gerade gut, nicht die Zeit, jemand dort"))
+        new Angabe("gegend", Typ.Objekt, "die gewählte, nr, name und berge (je id, name, hoehe, routen und geschafft)"), new Angabe("gefunden", Typ.Liste, "Berge zur Suche, je id, name und gegend, höchstens 20"), new Angabe("zeitung", Typ.Objekt, "die neueste Ausgabe, name, monat und saetze (die drei wichtigsten), leer ohne"), new Angabe("legende", Typ.Liste, "drei Wörter: gerade gut, nicht die Zeit, jemand dort"))
         => Auswahl("gegend", "Eine Nadel auf der Karte oder eine Gegend (Antwort werte)", d => { (_gebiet, _suche) = (Zahl(d, "nr"), ""); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Gegend"));
     protected override string Menuepunkt => Name;
     protected override string? Zurueck => null;
@@ -29,7 +29,7 @@ public sealed class WeltSeite : Lebensseite
         get
         {
             if (_nadeln is not null) return _nadeln; var l = new List<(double X, double Y, List<Gebiet> G)>();
-            foreach (var g in Alle.OrderByDescending(g => g.Berge.Length)) { var p = Kartenpunkt(g.Breite, g.Laenge, ""); double x = p["x"]!.GetValue<double>(), y = p["y"]!.GetValue<double>(); int i = l.FindIndex(n => Math.Abs(n.X - x) < Abstand && Math.Abs(n.Y - y) * 484 / 1332 < Abstand); if (i < 0) l.Add((x, y, new() { g })); else l[i].G.Add(g); }
+            foreach (var g in Alle.OrderByDescending(g => g.Berge.Length)) { var p = Kartenpunkt(g.Breite, g.Laenge, ""); double x = p["x"]!.GetValue<double>(), y = Math.Min(p["y"]!.GetValue<double>(), .95); int i = l.FindIndex(n => Math.Abs(n.X - x) < Abstand && Math.Abs(n.Y - y) * 484 / 1332 < Abstand); if (i < 0) l.Add((x, y, new() { g })); else l[i].G.Add(g); }
             return _nadeln = l.Select(n => n.G.ToArray()).ToList();
         }
     }
@@ -70,7 +70,7 @@ public sealed class WeltSeite : Lebensseite
         }));
         o["gegend"] = new JsonObject { ["nr"] = jetzt.Nr, ["name"] = jetzt.Name, ["berge"] = Liste(jetzt.Berge.Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["hoehe"] = F.Meter(b.Hoehe), ["routen"] = b.Routen, ["geschafft"] = K.Ruhm.SchonGeschafft(b.Id) })) };
         o["gefunden"] = Liste(Gefunden().Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["gegend"] = b.Gebiet })); o["legende"] = Texte(new[] { T("karriere_welt.zeit_gut"), T("karriere_welt.zeit_schlecht"), T("karriere_welt.jemand") });
-        o["zeitung"] = K.Ruhm.Zeitung.LastOrDefault() is not { } a ? new JsonObject() : new JsonObject { ["name"] = T("karriere_zeitung.name"), ["monat"] = F.MonatJahr(a.Monat, a.Jahr), ["saetze"] = Texte(a.Meldungen.Take(4).Select(m => Satz(m.Text))) };
+        o["zeitung"] = K.Ruhm.Zeitung.LastOrDefault() is not { } a ? new JsonObject() : new JsonObject { ["name"] = T("karriere_zeitung.name"), ["monat"] = F.MonatJahr(a.Monat, a.Jahr), ["saetze"] = Texte(a.Meldungen.Take(3).Select(m => Satz(m.Text))) };
     }
 }
 
@@ -91,7 +91,7 @@ public sealed class BergSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (K.Regeln.Berge.Finde(Ziel) is not { } b) { yield return Ende; yield break; }
-        if (_von != Ziel) (_von, _route) = (Ziel, ""); var routen = K.Fern.Routen(Ziel).Where(r => r.Bekannt).OrderBy(r => r.Jahr).ToArray(); var chronik = K.Ruhm.ChronikAm(Ziel); string route = _route.Length > 0 ? _route : routen.FirstOrDefault()?.Id ?? "";
+        if (_von != Ziel) (_von, _route) = (Ziel, ""); var routen = K.Fern.Routen(Ziel).Where(r => r.Bekannt).OrderBy(r => r.Jahr == 0 ? 9999 : r.Jahr).ToArray(); var chronik = K.Ruhm.ChronikAm(Ziel); string route = _route.Length > 0 ? _route : chronik.FirstOrDefault(c => c.Art == Chronikart.Erstbesteigung)?.Route is { } erste && routen.Any(r => r.Id == erste) ? erste : routen.FirstOrDefault()?.Id ?? "";
         yield return Erste(b, chronik, route); yield return Geschichte(chronik); yield return Routen(b, routen, route); if (K.Ruhm.NochOffen(Ziel, route) is { Count: > 0 } offen) yield return Offen(route, offen);
     }
 
