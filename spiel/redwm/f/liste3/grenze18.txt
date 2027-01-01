@@ -1,0 +1,33 @@
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag -1 nach dem Beben (28)	soll False	ist False
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag 0 nach dem Beben (28)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag 1 nach dem Beben (28)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag 27 nach dem Beben (28)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag 28 nach dem Beben (28)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	niemand Neues: Tag 29 nach dem Beben (28)	soll False	ist False
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag -1 nach dem Beben (56)	soll False	ist False
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag 0 nach dem Beben (56)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag 1 nach dem Beben (56)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag 55 nach dem Beben (56)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag 56 nach dem Beben (56)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Anmarsch doppelt: Tag 57 nach dem Beben (56)	soll False	ist False
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag -1 nach dem Beben (10)	soll False	ist False
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag 0 nach dem Beben (10)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag 1 nach dem Beben (10)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag 9 nach dem Beben (10)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag 10 nach dem Beben (10)	soll True	ist True
+stimmt	Beben 28 Folgen eines Bebens	Hubschrauber: Tag 11 nach dem Beben (10)	soll False	ist False
+stimmt	Mentor 105 sucht von 16 bis unter 30	16 Jahre-1 Tage	soll False	ist False
+stimmt	Mentor 105 sucht von 16 bis unter 30	16 Jahre+0 Tage	soll True	ist True
+stimmt	Mentor 105 sucht von 16 bis unter 30	30 Jahre-1 Tage	soll True	ist True
+stimmt	Mentor 105 sucht von 16 bis unter 30	30 Jahre+0 Tage	soll False	ist False
+stimmt	Zuhause 285 Erinnerung 30 Tage vorher	Reise bis in 29 Tagen	soll 1	ist 1
+stimmt	Zuhause 285 Erinnerung 30 Tage vorher	Reise bis in 30 Tagen	soll 1	ist 1
+stimmt	Zuhause 285 Erinnerung 30 Tage vorher	Reise bis in 31 Tagen	soll 2	ist 2
+stimmt	LeuteKinder 31 Kind nur wenn 18 nicht vorbei	18. Geburtstag heute-1	soll 0	ist 0
+stimmt	LeuteKinder 31 Kind nur wenn 18 nicht vorbei	18. Geburtstag heute+0	soll 1	ist 1
+stimmt	LeuteKinder 31 Kind nur wenn 18 nicht vorbei	18. Geburtstag heute+1	soll 1	ist 1
+info	Auspacken ab 60 Jahren
+stimmt	Tricks 293 Alte packen aus	59 Jahre	soll False	ist False
+stimmt	Tricks 293 Alte packen aus	60 Jahre	soll True	ist True
+stimmt	Tricks 293 Alte packen aus	61 Jahre	soll True	ist True
+info	stimmt 31, Abweichung 0

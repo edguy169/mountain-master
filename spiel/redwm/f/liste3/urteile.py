@@ -147,7 +147,12 @@ LeuteGesundheit.cs|KoerperFuerTour|> 32|grenze17
 GeldJahresfrage.cs|Rat|< 18 or > 65|grenze17
 GeldGeber.cs|NeuesJahr|talente_schluss|grenze17
 GeldEreignisse.cs|MerkeKnapp||grenze17
-GeldEreignisse.cs|BuchWirdKnapp|AddMonths(7)|grenze17'''
+GeldEreignisse.cs|BuchWirdKnapp|AddMonths(7)|grenze17
+Beben.cs|LetztesStarkes||grenze18
+Mentor.cs|Sucht|Alter(wer) is|grenze18
+Zuhause.cs|VersprichtReise||grenze18
+LeuteKinder.cs|MerkeKind|tag < K.Heute|grenze18
+Tricks.cs|Redet||grenze18'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []
