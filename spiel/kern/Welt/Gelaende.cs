@@ -255,6 +255,8 @@ public sealed class Gelaende
     /// <summary>Der Abschnitt, zu dem ein Glied der Route gehört, null wenn keiner.</summary>
     public Abschnitt? AbschnittAn(int route, int glied) => AbschnitteIn(route)[glied] is int a and >= 0 ? Routen[route].Abschnitte[a] : null;
 
+    /// <summary>Die Höhe, die man dem Spieler nennt. Auf einem Gipfel ist es seine wirkliche, das Feld darunter ist im Modell ein paar Meter niedriger. Sonst hätte derselbe Gipfel zwei Höhen (FIX-13, Fund 97).</summary>
+    public double Hoehenangabe(int feld) { foreach (int i in OrteAmFeld(feld)) if (Orte[i] is { Art: "gipfel", Z: > 0 and var z }) return z; return Z[feld]; }
     /// <summary>Nummern der Orte (Gipfel, Hütten, Lager ...) auf diesem Feld.</summary>
     public IReadOnlyList<int> OrteAmFeld(int feld) => _orteAmFeld.GetValueOrDefault(feld) ?? Keine;
     /// <summary>Nummern der Orte höchstens so viele Meter entfernt (Luftlinie auf der Karte), der nächste zuerst.</summary>

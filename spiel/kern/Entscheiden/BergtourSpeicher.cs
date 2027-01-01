@@ -16,7 +16,7 @@ public sealed partial class Bergtour
 
     public JsonObject Speichern() => new()
     {
-        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["vermisste"] = Vermisste.Count == 0 ? null : Feld(Vermisste), ["gefunden"] = GefundenVonUns.Count == 0 ? null : Feld(GefundenVonUns), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
+        ["ereignisse"] = Ereignisse.Count == 0 ? null : new JsonArray(Ereignisse.Select(e => (JsonNode?)e.Speichern()).ToArray()), ["meldungen"] = Meldungen.Count == 0 ? null : new JsonArray(Meldungen.Select(m => (JsonNode?)m.Speichern()).ToArray()), ["zusammenhalt"] = Zusammenhalt.Speichern(), ["vermisste"] = Vermisste.Count == 0 ? null : Feld(Vermisste), ["gefunden"] = GefundenVonUns.Count == 0 ? null : Feld(GefundenVonUns), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
     };
 
     internal static JsonObject Speichern(Mitglied l)
@@ -86,6 +86,7 @@ public sealed partial class Bergtour
         foreach (var s in t.Verlauf.Stuecke) t.MerkeStaende(s);
         if (o["vermisste"] is { } vm) t.Vermisste.AddRange(Nummern(vm)); if (o["gefunden"] is { } gf) t.GefundenVonUns.AddRange(Nummern(gf));
         foreach (var x in o["gruppen"]!.AsArray()) t.Gruppen.Add(t.LadeGruppe(x!.AsObject(), geher, alle));
+        if (o["ereignisse"] is JsonArray er) t.Ereignisse.AddRange(er.Select(x => Bergereignis.Laden(x!))); if (o["meldungen"] is JsonArray me) t.Meldungen.AddRange(me.Select(x => Koerpermeldung.Laden(x!)));
         t.Zusammenhalt.Laden(o["zusammenhalt"] as JsonObject); return t;
     }
 

@@ -223,7 +223,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Was gerade eingestellt ist | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner)) |
+| `werte` | Was gerade eingestellt ist | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner)), `meldung` (text, Satz, wenn sich die Einstellungen nicht speichern ließen, sonst leer) |
 
 Die Seite schickt als Auswahl
 
@@ -477,7 +477,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)), `gepackt` (text, wer für welche Route gepackt hat, unterwegs leer), `fehlt` (liste, was nötig ist und in keinem Rucksack steckt, je name und grund), `lager` (liste, was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
+| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)), `gepackt` (text, wer für welche Route gepackt hat, unterwegs leer), `fehlt` (liste, was nötig ist und in keinem Rucksack steckt, je name und grund), `lager` (liste, was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer), `zeilen` (liste, wann die Sauerstoffflaschen aufgesetzt werden, leer, wenn keiner selbst welche trägt), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
 
 Die Seite schickt als Auswahl
 
@@ -486,6 +486,8 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `tragtiere_aendern` | Ein Tragtier mehr oder weniger (Antwort werte) | `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `zeile_waehlen` | Ein Eintrag aus der aufgeklappten Liste (Antwort werte) | `zeile` (text, id der Zeile), `nr` (zahl, Stelle in der Liste, ab 0) |
 | `verschieben` | Ein Teil in eine andere Spalte gezogen (Antwort werte) | `von` (zahl, Nummer der Spalte), `teil` (zahl, Nummer des Teils darin), `nach` (zahl, Nummer der neuen Spalte) |
 | `neu_packen` | Pack again, die Figur packt noch einmal selbst (Antwort werte) | keine |
 | `zurueck` | Back (Antwort zeige) | keine |
@@ -637,7 +639,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Was auf der Startseite steht | `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `karriere` (wahrheit, ja, wenn New career im Menü steht. Bis der World Mode fertig ist, nur mit MM_KARRIERE=1 (vom Auftraggeber am 26.12.2026)), `daten_ok` (wahrheit, nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war), `meldungen` (liste, fertige Texte zu Problemen beim Start oder beim Laden, sonst leer) |
+| `werte` | Was auf der Startseite steht | `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `karriere` (wahrheit, ja, wenn New career im Menü steht. Bis der World Mode fertig ist, nur mit MM_KARRIERE=1 (vom Auftraggeber am 26.12.2026)), `daten_ok` (wahrheit, nein, wenn beim Start eine Datei fehlte oder kaputt war, ohne die man nicht spielen kann), `meldungen` (liste, fertige Texte zu Problemen beim Start oder beim Laden, sonst leer) |
 
 Die Seite schickt als Auswahl
 
@@ -735,7 +737,8 @@ Der Kern liefert
 
 | Art | Was es ist | Angaben |
 |---|---|---|
-| `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
+| `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein), `text` (text, fertiger Satz für den Spieler) |
+
 
 ## Absprachen zwischen den Chats
 
@@ -792,4 +795,6 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | S6 | Ein Alleingang ohne Seil beginnt jetzt, wenn es dämmert. Der Auftrag sagt: Wer eine andere Zeit will, stellt sie ein. Der Kern kann das (`Spielkern.StelleGruppe(..., uhr)`), auf der Seite „Wo und wann“ fehlt noch die Zeile dafür, am besten für jede Tour |
 | S6 | Neue Texte: `szene.ausgang_route`, `szene.ausgang_route_ohne`, `szene.wahl_kurz_bleiben`, `szene.wahl_weile_bleiben`. Vor einer neuen Tour setzt `Spielkern.LandDerSeite` die Seite des Berges, von dort kommt die Rettung |
 | S4c | Fund 35, „Wo noch“: Wer einen Verletzten trägt (`Notfall/BergtourNotfall.cs`), lernt den Weg, aber nicht, was daneben liegt. Bitte dort wie in `BergtourGehen` auch `Lernen.Vorbeigehen` aufrufen. Ich habe in `Notfall/` nichts geändert |
+| S4e | `Fix6Tests.Mit_und_ohne_Laden_dasselbe` ist rot, weil das neue Feld `hoch` (höchster Punkt) nach dem Laden anders im Spielstand steht als vorher: vorher `[0,-1]`, nach dem Laden `[2787,...]`. Ursache: `ExpeditionMorgen.cs`, Ende von `Laden`, setzt den Wert für alte Spielstände auch dann, wenn er im Spielstand steht und noch 0 ist. `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist aus demselben Grund rot.. Nicht von mir geändert |
+| S4c | **Nach dem Laden stürzt es ab, wenn gerade der Verunglückte selbst gefragt ist** („Rufen“ oder „Schutz suchen“). `BergtourNotfall.NotfallSchritt` ruft bei `NotfrageOffen` immer `EntscheideNot`, das ohne Helfer sofort zurückkommt, und die Frage ist weg. Dort gehört `FrageOpfer(g, da, wem)` hin, wenn `Gefragt(g, da)` gilt. Zu sehen mit `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` („Die Tour hat keine Frage mehr“). Der Fehler war schon vorher da, die Prüfung trifft ihn erst jetzt. Nicht von mir geändert |
 | S4c | `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` ist rot, weil `berg.ausgegraben` in der Anrede „du“ im Eis nur einen passenden Satz hat. Es fehlt ein zweiter |

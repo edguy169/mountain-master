@@ -91,11 +91,13 @@ public static class SpielstandSeitenTests
     private static Spielstand AusDatei(Spielkern k) => System.Text.Json.JsonSerializer.Deserialize<Spielstand>(Bild(k))!;
 
     /// <summary>Alles, was den Spielstand ausmacht, dazu die Dinge, die beim Laden ausgetauscht werden.</summary>
-    private static string Bild(Spielkern k) => System.Text.Json.JsonSerializer.Serialize(k.Speicherstand());
+    private static string Bild(Spielkern k) => SpielstandDatei.AlsText(k.Speicherstand());
 
     /// <summary>Beide Bilder gleich? Sonst steht in der Meldung nur die Stelle, an der sie auseinandergehen.</summary>
     private static void GleichesBild(string erwartet, string ist, string text)
     {
+        // Die Prüfsumme steht vorn und ist immer mit anders, gesucht wird, was dahintersteckt
+        if (erwartet != ist) { static string Ohne(string t) => System.Text.RegularExpressions.Regex.Replace(t, "\"summe\":\"[0-9A-F]+\"", "\"summe\":\"\""); var (a, b) = (Ohne(erwartet), Ohne(ist)); if (a != b) (erwartet, ist) = (a, b); }
         int i = 0;
         while (i < erwartet.Length && i < ist.Length && erwartet[i] == ist[i]) i++;
         if (erwartet != ist) throw new PruefungFehlt($"{text}, ab Stelle {i} erwartet '{erwartet[Math.Max(0, i - 60)..Math.Min(erwartet.Length, i + 60)]}', gefunden '{ist[Math.Max(0, i - 60)..Math.Min(ist.Length, i + 60)]}'");

@@ -27,6 +27,8 @@ public abstract class Seite
     public abstract IReadOnlyList<NachrichtenArt> Auswahlen { get; }
     /// <summary>Eine Auswahl ist angekommen und geprüft. Antworten gehen über <paramref name="bruecke"/>.</summary>
     public abstract void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke);
+    /// <summary>Eine Auswahl ging schief. Die Seite zeigt noch einmal, was gilt.</summary>
+    internal virtual void NachFehler(Bruecke bruecke) { }
 }
 
 /// <summary>
@@ -106,15 +108,19 @@ public sealed class Bruecke
         }
         catch (Exception e) when (e is not OutOfMemoryException)
         {
-            Fehler("Im Kern ist etwas schiefgegangen: " + e.Message, seite, art);
+            Fehler("Im Kern ist etwas schiefgegangen: " + e.Message + " " + e.GetType().Name + (e.StackTrace is { } st ? " " + string.Join(" < ", st.Split('\n').Take(4).Select(z => z.Trim())) : ""), seite, art);
+            // Auf der Seite steht wieder, was wirklich gilt, nicht die Wahl, die nicht ging
+            if (_seiten.TryGetValue(seite, out var s) && art != "start_fragen") try { s.NachFehler(this); } catch (Exception x) when (x is not OutOfMemoryException) { }
         }
     }
 
     private static string? TextVon(JsonNode? n) => n is JsonValue v && v.GetValueKind() == JsonValueKind.String ? v.GetValue<string>() : null;
 
+    /// <summary>Was der Spieler liest, wenn innen etwas schiefgeht. Der Grund steht nur im Protokoll (FIX-13, Fund 73).</summary>
+    internal Func<string>? Satz { get; set; }
     private void Fehler(string grund, string seite, string art)
     {
-        var daten = new JsonObject { ["grund"] = grund, ["seite"] = seite, ["art"] = art };
+        var daten = new JsonObject { ["grund"] = grund, ["seite"] = seite, ["art"] = art, ["text"] = Satz?.Invoke() ?? "" };
         AnOberflaeche?.Invoke(Nachricht(FehlerSeite, "fehler", daten));
     }
 
@@ -184,7 +190,7 @@ public sealed class Bruecke
         public override IReadOnlyList<NachrichtenArt> Liefert { get; } = new[]
         {
             new NachrichtenArt("fehler", "Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt",
-                new Angabe("grund", Typ.Text, "was nicht stimmt"), new Angabe("seite", Typ.Text, "Seite der Nachricht, kann leer sein"), new Angabe("art", Typ.Text, "Art der Nachricht, kann leer sein")),
+                new Angabe("grund", Typ.Text, "was nicht stimmt"), new Angabe("seite", Typ.Text, "Seite der Nachricht, kann leer sein"), new Angabe("art", Typ.Text, "Art der Nachricht, kann leer sein"), new Angabe("text", Typ.Text, "fertiger Satz für den Spieler")),
         };
         public override IReadOnlyList<NachrichtenArt> Auswahlen { get; } = Array.Empty<NachrichtenArt>();
         public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { }

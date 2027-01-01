@@ -38,10 +38,7 @@ namespace MountainMaster.Kern.Leiten
         /// <summary>Ein einzelner Tag wie in <see cref="Weiter"/>, nur dass ihn der Aufrufer rechnet, mit eigenen Aufträgen und Notfällen. Gibt, warum man danach anhalten sollte.</summary>
         internal IReadOnlyList<Haltegrund> TagMitGruenden(Action rechne)
         {
-            var v = Merke(); rechne(); var r = new List<Haltegrund>(); if (Stand != Expeditionsstand.Laeuft || !Da.Any()) return new[] { Haltegrund.Ende }; var n = Merke();
-            if (n.Tote > v.Tote) r.Add(Haltegrund.Todesfall); if (n.LagerDa < v.LagerDa) r.Add(Haltegrund.LagerWeg); if (n.Not.Any(x => !v.Not.Contains(x)) || Notruf?.Invoke(Heute) == true) r.Add(Haltegrund.Notruf); if (n.Krank.Any(x => !v.Krank.Contains(x))) r.Add(Haltegrund.JemandKrank);
-            if (n.GutesWetter && !v.GutesWetter) r.Add(Haltegrund.GutesWetter); if (Da.Any(x => x.Wo == 0 && v.Wo[x.Nummer] > 0 && x != Hier) && Hier.Wo == 0) r.Add(Haltegrund.GruppeZurueck); if (n.EssenKnapp && !v.EssenKnapp) r.Add(Haltegrund.EssenKnapp);
-            if (Nachgerechnet is { Reicht: false } nr && nr.Tag == TagNr && Hier.Nummer == Leiter) r.Add(Haltegrund.ZeitReichtNicht); return r;
+            var v = Merke(); rechne(); _angaben.Clear(); return Stand != Expeditionsstand.Laeuft || !Da.Any() ? new[] { Haltegrund.Ende } : Gruende(v);
         }
     }
 }

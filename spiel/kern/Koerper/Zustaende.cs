@@ -60,6 +60,8 @@ public readonly record struct Koerpermeldung(int Kletterer, Koerperereignis Was,
 {
     /// <summary>Schlüssel in den Sprachdateien.</summary>
     public string Text => Koerpertexte.Schluessel(Was);
+    internal System.Text.Json.Nodes.JsonArray Speichern() => new(Kletterer, (int)Was, Zustand is { } z ? (int)z : null, (int)Stufe);
+    internal static Koerpermeldung Laden(System.Text.Json.Nodes.JsonNode n) => new(n[0]!.GetValue<int>(), (Koerperereignis)n[1]!.GetValue<int>(), n[2] is { } z ? (Zustandsart)z.GetValue<int>() : null, (Stufe)n[3]!.GetValue<int>());
 }
 
 /// <summary>Schlüssel der Texte zu Zuständen, Stufen und Meldungen, jeweils in der Reihenfolge der Aufzählung.</summary>

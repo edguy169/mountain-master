@@ -22,11 +22,12 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Alle Dateien sind da, und es gibt mindestens ein Gebiet.</summary>
     public bool Bereit => _ziele is { Gebiete.Count: > 0 };
 
+    public void NichtBereit() => _ziele = null;
     public void Bereite()
     {
         _kopf.Bereite(); _ziele = null; _kern.Formate.JahreFrueher = () => JahreFrueher;
         if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
-        _ziele = new Reiseziele(_kern.Wurzel, d); LiesAbenteuerziele();
+        _ziele = new Reiseziele(_kern.Wurzel, d, _kern.Bericht); LiesAbenteuerziele();
         // Einmal mit eigenem Würfel und eigener Kartei durchgespielt, dann steht die erste Tour nach dem Klick sofort da
         if (Bereit) _ = Teams.Gewuerfelt(_kern.Anlage, new Kartei(), new Zufall(1), Anspruch.Aus(6, 4, 3000), 1, 1975);
     }
@@ -97,6 +98,9 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Erst wer wirklich eine Tour anfängt, bekommt Leute. Beim Start soll nichts gewürfelt werden.</summary>
     private void Sicher() { if (_z.Teams.Count == 0) NeueTour(); }
 
+    public object Gewaehltes() => JsonSerializer.Serialize(_z);
+    public void Zurueck(object vorher) { if (!_t.Laeuft && JsonSerializer.Deserialize<Zustand>((string)vorher) is { } z && z.Teams.SelectMany(t => t.Leute.Concat(t.Geparkt)).All(n => _kern.Kartei.Finde(n) is not null)) _z = z; }
+
     public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t) }; }
 
     /// <summary>Kommt ganz zuletzt, Leute, Welt und Tour hat der Kern dann schon geladen.</summary>
@@ -133,11 +137,11 @@ public sealed partial class Spielwerte : ISeitenwerte
     public void NeueTour()
     {
         if (!Bereit) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
-        _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
+        _kern.RaeumeTourAb(); _kern.NeueWelt(bleiben); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
         if (danach && bleiben.Contains(ich))
         {
             foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
-            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, AufZeit = alt.AufZeit, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, AufZeit = alt.AufZeit, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, Flaschenplan = alt.Flaschenplan, Losgehzeit = alt.Losgehzeit, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
             return;
         }
         _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand() } };

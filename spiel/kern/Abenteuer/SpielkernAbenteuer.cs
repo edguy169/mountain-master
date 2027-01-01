@@ -27,7 +27,7 @@ public sealed partial class Spielkern
     public Abenteuerbuch Abenteuerbuch { get { LadeAbenteuerregeln(); return _abenteuerbuch ??= new(_abenteuerregeln!); } }
 
     /// <summary>Alle Abenteuer, deren Karte da ist. Beim ersten Mal wird dafür nachgesehen, was in den Kartenordnern liegt.</summary>
-    public IReadOnlyList<(string Ziel, string Name, string Pfad)> Abenteuerliste { get { LadeAbenteuerregeln(); return _abenteuerliste ??= Kern.Abenteuer.Abenteuerkarte.Liste(Karten.Ordner(Wurzel), _abenteuerregeln!); } }
+    public IReadOnlyList<(string Ziel, string Name, string Pfad)> Abenteuerliste { get { LadeAbenteuerregeln(); return _abenteuerliste ??= Kern.Abenteuer.Abenteuerkarte.Liste(Karten.Ordner(Wurzel), _abenteuerregeln!, Bericht); } }
     /// <summary>Liest die Karte eines Abenteuers. Die zuletzt gelesene bleibt da.</summary>
     public Abenteuerkarte Abenteuerkarte(string ziel)
     {

@@ -9,7 +9,7 @@ public sealed class StartSeite : WerteSeite
     public StartSeite(Spielkern kern) : base(kern, Seitennamen.Start, "Was auf der Startseite steht",
         new Angabe("kann_laden", Typ.Wahrheit, "ja, wenn es einen Spielstand gibt"),
         new Angabe("karriere", Typ.Wahrheit, "ja, wenn New career im Menü steht. Bis der World Mode fertig ist, nur mit MM_KARRIERE=1 (vom Auftraggeber am 26.12.2026)"),
-        new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war"),
+        new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei fehlte oder kaputt war, ohne die man nicht spielen kann"),
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
         Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
@@ -22,7 +22,7 @@ public sealed class StartSeite : WerteSeite
     protected override JsonObject Werte()
     {
         var meldungen = new JsonArray();
-        foreach (var m in Kern.Bericht.Meldungen.Where(m => m.Schwere == Schwere.Fehler))
+        foreach (var m in Kern.Bericht.Meldungen.Where(m => m.Schwere != Schwere.Hinweis))
             meldungen.Add(Kern.Texte.Hole("meldung.fehler", ("datei", m.Datei), ("text", Kern.Texte.Hole(m.Text))));
         if (Kern.SpielstandProblem is TextRef p) meldungen.Add(Kern.Texte.Hole(p));
         return new JsonObject { ["kann_laden"] = Kern.KannLaden, ["karriere"] = Environment.GetEnvironmentVariable("MM_KARRIERE") == "1", ["daten_ok"] = Kern.Bericht.Ok, ["meldungen"] = meldungen };
@@ -196,10 +196,13 @@ public sealed class PacklisteSeite : WerteSeite
         new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
         new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),
         new Angabe("lager", Typ.Liste, "was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer"),
+        new Angabe("zeilen", Typ.Liste, "wann die Sauerstoffflaschen aufgesetzt werden, leer, wenn keiner selbst welche trägt"),
         new Angabe("tragtiere", Typ.Liste, "leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten"))
     {
         MitMenue();
         Auswahl("tragtiere_aendern", "Ein Tragtier mehr oder weniger (Antwort werte)", d => { W.TragtiereAendern(Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern[1]);
+        Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.PackenAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) W.PackenAendern(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });

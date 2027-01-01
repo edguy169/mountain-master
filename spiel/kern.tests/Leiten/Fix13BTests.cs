@@ -88,4 +88,20 @@ public static class Fix13BTests
         }
         Console.WriteLine($"       {wartende} mal gewartet, am längsten {laengste:0.0} h an einer Stelle, oben {oben} von {teams}"); Ist.Wahr(oben >= teams * .7, "die meisten kommen hinauf");
     }
+
+    /// <summary>26 und 27: „Bis etwas passiert“ hält an, wenn jemand oben war, und weiß bei jedem Halt, um wen und um welches Lager es geht.</summary>
+    [Pruefung]
+    public static void Fund_26_Der_Gipfel_haelt_an()
+    {
+        int oben = 0, halte = 0, tote = 0, lager = 0; for (int nr = 1; nr <= 30; nr++)
+        {
+            var (e, _, _) = ExpeditionTests.Baue(nr, 12, 20, spieler: 2, gefahr: 2); var gesagt = new HashSet<int>(); while (e.Stand == Expeditionsstand.Laeuft)
+            {
+                var (g, tage) = e.Weiter(true); if (e.MitmachFrage is not null) e.AntworteMitmachen(Mitmachen.MachtMit); else if (tage == 0 && e.LagerFrage is null) { e.Tag(); foreach (var x in e.Leute.Where(x => x.WarOben)) gesagt.Add(x.Nummer); } if (e.LagerFrage is { } f) e.Waehle(f.Lager, f.Wege[0]); foreach (var w in g.Where(w => w is Haltegrund.Gipfel or Haltegrund.Todesfall or Haltegrund.JemandKrank or Haltegrund.GruppeZurueck)) Ist.Wahr(e.Haltangaben.TryGetValue(w, out var a) && a.Wer.Length > 0, $"{w} nennt, wen es betrifft"); if (g.Contains(Haltegrund.LagerWeg)) { lager++; Ist.Wahr(e.Haltangaben[Haltegrund.LagerWeg].Lager > 0, "und welches Lager"); }
+                if (g.Contains(Haltegrund.Todesfall)) tote++; if (g.Contains(Haltegrund.Gipfel)) { halte++; gesagt.UnionWith(e.Haltangaben[Haltegrund.Gipfel].Wer); } if (e.Stand == Expeditionsstand.Laeuft && e.Funk) Ist.Wahr(e.Leute.Where(x => x.WarOben && !x.M.Spieler).All(x => gesagt.Contains(x.Nummer)), $"Lauf {nr}: über einen Gipfel wird nicht hinweggespult");
+            }
+            oben += e.Leute.Count(x => x.WarOben);
+        }
+        Console.WriteLine($"       {oben} oben, {halte} mal angehalten, {tote} Todesfälle, {lager} Lager weg"); Ist.Wahr(halte > 5 && tote > 0 && lager > 0, "alles kommt vor");
+    }
 }

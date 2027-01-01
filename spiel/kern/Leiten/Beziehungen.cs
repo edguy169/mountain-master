@@ -84,6 +84,8 @@ public sealed class Beziehungen
     {
         if (wer == zu) return; var s = S(wer, zu); double neu = Math.Clamp(s.Sympathie + sympathie, 0, 100); _s[(wer, zu)] = new(R.Gedeckelt(s.Vertrauen + vertrauen, neu), neu, s.FuerImmer + Math.Max(0, s.Sympathie - neu) * bleibt);
     }
+    /// <summary>Nur diese Leute gibt es noch.</summary>
+    internal void Behalte(IReadOnlyCollection<int> wer) { foreach (var k in _s.Keys.Where(k => !wer.Contains(k.Wer) || !wer.Contains(k.Zu)).ToArray()) _s.Remove(k); foreach (int n in _wesen.Keys.Where(n => !wer.Contains(n)).ToArray()) _wesen.Remove(n); }
     /// <summary>Trägt einen Anlass ein, so wie es in der Tabelle steht.</summary>
     /// <param name="mal">Wer nur dabei war, reagiert schwächer, wer es nur hört, noch schwächer.</param>
     public void Trage(in Beziehungsfolge f, double mal = 1)

@@ -265,7 +265,7 @@ public sealed partial class Massiv : IDisposable
     /// <summary>Nur die Routen einer Karte, ohne Gelände, für die Auswahl vor der Tour (S6.4). Leer, wenn die Karte fehlt.</summary>
     public static Route[] LiesNurRouten(string ordner, LadeBericht b)
     {
-        string kurz = "massive/" + Path.GetFileName(ordner.TrimEnd('/', '\\')); using var routen = LeseJson(ordner, kurz, "routen.json", b); return routen is null || routen.RootElement.ValueKind != JsonValueKind.Array ? Array.Empty<Route>() : LiesRouten(routen.RootElement, kurz, b);
+        string kurz = "massive/" + Path.GetFileName(ordner.TrimEnd('/', '\\')); using var routen = LeseJson(ordner, kurz, "routen.json", b); if (routen is not null && routen.RootElement.ValueKind != JsonValueKind.Array) b.Fehler(kurz + "/routen.json", "laden.falsche_form_liste"); return routen is null || routen.RootElement.ValueKind != JsonValueKind.Array ? Array.Empty<Route>() : LiesRouten(routen.RootElement, kurz, b);
     }
 
     /// <summary>Die Felder einer Route, null wenn es keine Liste gibt. Was keine ganze Zahl ist, wird zu -1 und später gemeldet.</summary>

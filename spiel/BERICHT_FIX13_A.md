@@ -50,15 +50,102 @@ Stand 01.01.2027. Auftrag `spiel/AUFTRAG_FIX13.md`, Funde aus `spiel/RED5_FUNDE.
 
 ## Alle Abstiege
 
-(Zahlen folgen, Zwischenstand)
+**Alle Routen aller Karten.** 8.463 Routen auf 320 Karten gerechnet, bei keiner ein Fehler. Jede endet dort, wo man losging (6.809), oder unten in einem anderen Tal (1.654).
+
+Nach Punkt 50 der Merkliste habe ich aufgelistet, was mehr als 100 m wieder hinaufführt oder länger dauert als nötig, zusammen 386 Routen. Die Liste habe ich durchgesehen und die auffälligsten einzeln nachgerechnet.
+
+- **305 Routen** führen mehr als 100 m höher hinauf als der eigene Weg zurück. Bei 280 davon ist man so trotzdem schneller unten. Bei den übrigen 25 dauert es etwas länger, dafür geht es nicht durch eine schwere Wand zurück.
+- **86 Routen** dauern mehr als ein Viertel länger als der eigene Weg zurück, weil der schwerer oder gefährlicher ist. Bei der Hälfte geht es um höchstens eine halbe Stunde, die größten zwei sind Wände mit Wert 7 und 8 im Hindukusch (rund 7 Stunden mehr).
+- **10 Routen** dauern hinunter länger als hinauf, fast alle sind kurze Felsen, an denen man außen herum geht.
+
+Die größten Gegenanstiege, je Karte und Umweg einmal:
+
+| Karte | Route | Hinauf | Hinunter | davon wieder hinauf | Eigener Weg zurück |
+|---|---|---|---|---|---|
+| dhaulagiri | Südwestgrat, neue Route, vierte Besteigung nach der Zählung der Datenbank | 42,4 h | 17,4 h | 1608 m | 33,4 h |
+| everest | Südwand | 69,6 h | 22,9 h | 981 m | 74,8 h |
+| shishapangma | Südwestwand, Slowenische Route | 38,5 h | 14,8 h | 803 m | 24,0 h |
+| central hindu kush koh e bandaka | Nordwestwand | 22,1 h | 10,2 h | 971 m | 14,9 h |
+| kangchenjunga | Von Sikkim über den Kabrugletscher und den Nordgrat | 69,8 h | 13,4 h | 1221 m | 72,4 h |
+| rolwaling cho oyu | Südwand Peine Prolongée | 54,3 h | 20,1 h | 822 m | 37,0 h |
+| kangchenjunga | Südgrat von Sikkim | 71,5 h | 14,1 h | 1255 m | 77,4 h |
+| high hindu kush noshaq | Nordpfeiler 1969 | 40,2 h | 18,4 h | 851 m | 35,5 h |
+| shishapangma | Südwand, Mittelrinne | 39,5 h | 18,1 h | 721 m | 25,7 h |
+| nanga parbat | Mazeno-Grat und Südwestgrat, Erstbesteigung | 103,6 h | 31,3 h | 1374 m | 107,5 h |
+| eiger moench jungfrau | Nordwand, Kato-Route | 28,3 h | 11,8 h | 640 m | 17,3 h |
+| everest | Nordostwand | 47,8 h | 18,6 h | 855 m | 29,2 h |
+
+Länger hinunter als hinauf:
+
+| Karte | Route | Hinauf | Hinunter | davon wieder hinauf | Eigener Weg zurück |
+|---|---|---|---|---|---|
+| fontainebleau | Le Toit du Cul de Chien | 0,0 h | 0,1 h | 0 m | 0,1 h |
+| nideggen in der eifel | Weg der Jugend | 0,3 h | 0,4 h | 0 m | 0,1 h |
+| allgaeuer und lechtaler alpen | Nordwestgrat des Ostgipfels | 1,7 h | 2,1 h | 0 m | 1,2 h |
+| tuolumne | Eichorn Pinnacle, North Face | 0,7 h | 0,9 h | 0 m | 0,7 h |
+| fraenkische schweiz | Devil's Crack | 0,4 h | 0,5 h | 0 m | 0,1 h |
+| tanigawa gebirge | Sechste Rinne rechter Ast | 3,2 h | 3,7 h | 262 m | 2,8 h |
+| neuseelaendische alpen mount earnslaw | Wright Robertson Route | 3,9 h | 4,3 h | 32 m | 3,4 h |
+| lake district | Deep Ghyll | 0,5 h | 0,6 h | 0 m | 0,6 h |
+| lake district | Mickledore Grooves | 0,7 h | 0,9 h | 0 m | 0,4 h |
+| white mountains und maine mount washington | Abstieg über den Lion Head Trail | 1,1 h | 1,7 h | 596 m | 1,7 h |
+
+**Neue Linien.** 418 Linien an 30 Bergen, verlangt waren 300: vom Spiel vorgeschlagen, auf Gipfel, Grat und in die Wand gemalt, gekürzt. Keine endet falsch. 37 führen mehr als 100 m wieder hinauf oder dauern länger als der eigene Weg, die habe ich durchgesehen. Auch dort geht es auf dem leichteren Weg hinunter statt durch die Wand.
 
 ## Gipfel oder Route, einmal durchgezählt
 
-(Zahlen folgen, Zwischenstand)
+8.634 Routen auf allen Karten. Bei der Prüfung waren es 386, die weit darunter enden, und 1.344 knapp daneben. Seitdem sind Routen dazugekommen, und gezählt wird jetzt auch, wie man dort weiterkäme.
+
+| Ende der Route | mehr als 250 m unter dem Gipfel | näher am Gipfel | Was zählt |
+|---|---|---|---|
+| Genau auf einem Gipfel | 12 (ein Nebengipfel) | 5.238 | Gipfel und Route |
+| Knapp daneben, das letzte Stück geht man hinauf | 0 | 1.759 | Gipfel und Route |
+| Steht schon oben, die Karte ist nur ungenau | 6 | 694 | Gipfel und Route |
+| Hört unter dem Gipfel auf | 328 | 518 | nur die Route |
+| Hört mitten in der Wand auf | 56 | 23 | nur die Route |
+
+Jeder Gipfel, auf den eine Route führt, hat jetzt einen Wert. Vorher bekam man an manchen Felsen nichts, zum Beispiel am Teufelsturm.
 
 ## Messungen
 
-(Zahlen folgen, Zwischenstand)
+**Vorher und nachher.** Je 6.000 Seilschaften, vorher ist der heutige Stand ohne diesen Auftrag. Nichts wurde nachgedreht.
+
+| | Oben vorher | Oben nachher | Tote von 100 vorher | Tote von 100 nachher |
+|---|---|---|---|---|
+| Eiger-Nordwand | 66 % | 67 % | 4,09 ± 0,19 | 4,05 ± 0,19 |
+| El Capitan, The Nose | 61 % | 61 % | 0,20 ± 0,04 | 0,21 ± 0,04 |
+| Matterhorn, Hörnligrat | 56 % | 60 % | 0,12 ± 0,03 | 0,16 ± 0,04 |
+| Matterhorn-Nordwand | 95 % | 91 % | 0,81 ± 0,09 | 0,74 ± 0,08 |
+| Mont Blanc | 52 % | 51 % | 0,16 ± 0,03 | 0,15 ± 0,03 |
+| Eiger-Westflanke | 47 % | 60 % | 0,50 ± 0,07 | 0,58 ± 0,07 |
+
+Die Toten liegen überall im Rahmen des Zufalls. An der Westflanke kommen mehr hinauf. Dort drehten fast alle um, weil die Zeit nicht reichte, und der Abstieg ist jetzt kürzer, weil er an der Bahn endet. Am Hörnligrat ist es vermutlich dasselbe, einzeln nachgerechnet habe ich es nicht.
+
+**Abenteuer (Fund 13).** Je 200 Gruppen auf allen Abenteuern, fast gleich. Nur am Amazonas zu Fuß kommen weniger ans Ziel, 77 statt 83 von 100 bei mittlerem und 88 statt 93 bei hohem Können.
+
+**Fund 49, waghalsig oder vorsichtig.** Je 5.000 Seilschaften mit demselben Können.
+
+| | Oben | Tote von 100 |
+|---|---|---|
+| Nordwand, waghalsig | 87 % | 3,5 |
+| Nordwand, gewöhnlich | 68 % | 4,0 |
+| Nordwand, vorsichtig | 42 %, und nur die Hälfte geht überhaupt los | 3,4 |
+| The Nose, waghalsig | 95 % | 0,22 |
+| The Nose, gewöhnlich | 94 % | 0,21 |
+| The Nose, vorsichtig | 97 % | 0,11 |
+
+Waghalsig ist also nicht sicherer. Dass Vorsicht an der Nordwand so wenig bringt, liegt am Rückzug: Wer im letzten Viertel umkehrt, ist meist schon am Ende seiner Kraft und dann noch lange unter den Steinen, von 100 sterben etwa 4. Die Figuren verglichen bisher nur das nächste Stück. Jetzt vergleichen sie den ganzen Weg. Das ändert wenig, weil in den meisten Fällen beide Wege etwa gleich gefährlich sind.
+
+**Fund 50, Denali.** Je 2.400 Expeditionen, gerechnet vor der letzten Änderung.
+
+| Können | Leute oben | Tote von 100 | Tote auf 100, die oben waren |
+|---|---|---|---|
+| 4 | 27 % | 0,37 | 1,4 |
+| 6 | 73 % | 0,43 | 0,6 |
+| 8 | 82 % | 0,61 | 0,7 |
+| 10 | 100 % | 0,55 | 0,6 |
+
+Es stimmt, dass Bessere mit weniger Lagern gehen und einen längeren Gipfeltag haben. Es sterben aber vor allem deshalb mehr, weil viel mehr von ihnen hinaufgehen. Auf 100 Leute am Gipfel gerechnet sterben sie nicht öfter. Deshalb habe ich an der Lagerwahl nichts geändert.
 
 ## Alle Stellen, die nach dem Spieler fragen
 
@@ -70,14 +157,21 @@ Ich habe jede Stelle im Kern angesehen, die wissen will, ob der Spieler dabei is
 
 ## Über die echten Knöpfe gespielt
 
-(Zahlen folgen, Zwischenstand)
+Von „Single climb“ bis zum Bericht, mit denselben Klicks wie im Fenster.
+
+- **Eiger-Nordwand, umkehren:** Auf 3.610 m „Turn back“ gedrückt, sie gehen hinunter. Im Bericht steht „umgekehrt und heil unten“, höchster Punkt 3.572 m, kein Gipfel.
+- **Eiger-Nordwand bis oben:** Gipfel gegen 13 Uhr, hinunter über die Westflanke, Ende an der Kleinen Scheidegg gegen 18 Uhr.
+- **The Nose:** Der Bericht nennt das Ende der Route, nicht den Gipfel. Hinunter über die East Ledges, Ende unten im Tal. Vorher seilte man die Nose ab.
+- **Allein ohne Seil am El Capitan:** Losgehen um 4 Uhr, wenn es dämmert.
+
+Zwei davon laufen jetzt als Prüfung mit (`Fix13KnoepfeTests`).
 
 ## Offen und weitergegeben
 
 Alles steht in `spiel/BRUECKE.md`.
 
 - **S6:** Der Auftrag sagt, wer beim Alleingang eine andere Zeit will, stellt sie ein. Der Kern kann das, auf der Seite fehlt noch die Zeile dafür.
-- **S4c:** Wer einen Verletzten trägt, lernt nur den Weg, nicht was daneben liegt. Und dem Ereignis „ausgegraben“ fehlt ein Satz, deshalb ist eine Textprüfung rot.
+- **S4c:** Wer einen Verletzten trägt, lernt nur den Weg, nicht was daneben liegt. Dem Ereignis „ausgegraben“ fehlt ein Satz. Und lädt man genau dann, wenn der Verunglückte selbst gefragt ist, stürzt das Spiel ab. Ursache und Lösung habe ich aufgeschrieben, geändert habe ich im Ordner der Bergrettung nichts.
 - **P323 im Konzept** muss noch angepasst werden. Vorschlag für den Inhalt: Eine Tour endet unten im Tal, an Straße, Bahn oder Ort, auf dem sinnvollen Weg, oder dort, wo man losging, wenn das kaum länger ist. Die Heimfahrt ist ein Satz. Ich habe das Konzept nicht selbst geändert.
 
 ## Fragen

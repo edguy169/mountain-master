@@ -44,6 +44,7 @@ public static class Fix13RestTests
     {
         using var k = Jungfrau(5, 4, out var x, false); var m = x.Leute.First(l => !l.Hochtraeger).M; var route = k.Gelaende!.Route(Guggi)!.Felder.ToHashSet(); int Neben() => Enumerable.Range(0, k.Gelaende!.N).Count(f => !route.Contains(f) && !m.Karte!.Grau(f));
         int vorher = Neben(); for (int t = 0; t < 12 && x.Stand == Expeditionsstand.Laeuft; t++) x.Berg.Gegangen(m, 0, 1, x.Heute.AddDays(t)); Ist.Wahr(Neben() > vorher, $"vorher {vorher}, nachher {Neben()} Felder neben der Route");
+        int[] Schon(Spielkern q) => (int[])Karriere.Fix11.Innen.Feld<object>(Karriere.Fix11.Innen.Feld<Expeditionskarte>(q, "_expeditionskarte"), "SchonGegangen"); using var b = KletterHilfe.Neu(1); b.Uebernehme(System.Text.Json.JsonSerializer.Deserialize<Spielstand>(System.Text.Json.JsonSerializer.Serialize(k.Speicherstand()))!); Ist.Wahr(Schon(k).Length > 0 && Schon(k).SequenceEqual(Schon(b)), "nach dem Laden weiß er, was er schon gelernt hat");
     }
 
     /// <summary>Fund 52: Wer vormittags schon am Schlafplatz ist, geht weiter, wenn es sich bei Tag ausgeht. Am Nachmittag bleibt er.</summary>
