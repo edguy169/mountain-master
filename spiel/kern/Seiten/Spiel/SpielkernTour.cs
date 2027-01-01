@@ -50,6 +50,12 @@ public sealed partial class Spielkern
         var m = Mitglied(r.Wer, r.Ausstattung, r.Kg); if (spieler) m = new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = true, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht }; m.Ziel = Karrierewelt is { SpielerAmBerg: { } f } kw && f.Leute.Contains(r.Wer) && Karriere.Zeit.Zielwert.Von(kw, r.Wer, f.Ziel, f.Route) == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Rationen = r.Rationen; return m;
     }
 
+    /// <summary>Für eine andere Route ist neu gepackt: Wer im Basislager ist, hat ab jetzt diese Ausrüstung.</summary>
+    internal void PackeUm(Leiten.Expedition x, IReadOnlyList<Rucksack> packs)
+    {
+        foreach (var r in packs) if (x.Da.FirstOrDefault(l => l.Nummer == r.Wer && l.Wo == 0) is { } l) { var hat = l.M.Geher.Ausstattung; foreach (var (teil, _) in hat.Alle.ToArray()) hat[teil] = null; foreach (var (teil, geraet) in r.Ausstattung.Alle) hat[teil] = geraet; }
+    }
+
     private const int Flaschen_je_Kopf = 2;
 
     /// <summary>Die eigene Seilschaft am Ausgangspunkt, fertig zum Losgehen. Wann sie aufbricht, rechnet wie bei allen der, der am besten plant (P177).</summary>

@@ -64,6 +64,8 @@ public sealed class Expeditionsteilnehmer
     public int Runden { get; internal set; }
     public Tagwerk Heute { get; internal set; }
     public bool WarOben { get; internal set; }
+    /// <summary>Die höchste Stelle, die er wirklich betreten hat, und ihr Feld, -1 ohne Karte (FIX-13, Fund 5).</summary>
+    public (double Hoehe, int Feld) Hoechstes { get; internal set; } = (0, -1);
     /// <summary>Nach Hause gegangen oder im Basislager fertig mit dieser Expedition.</summary>
     public bool Heim { get; internal set; }
     /// <summary>Er macht oben nicht mehr mit, bleibt aber da.</summary>
@@ -106,7 +108,7 @@ public sealed class Expeditionsteilnehmer
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
         ["m"] = mitglied(M), ["tod"] = Tod is { } td ? new JsonArray(td.Feld, td.Tag.DayNumber, td.Uhr, (int)td.Grund, (int)td.Halt, td.TiefeM) : null, ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen, ObenHintereinander), ["krank"] = KrankGestern, ["trauert"] = TrauertBis, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung, TotBekannt, BehaeltEs),
-        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
+        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["hoch"] = new JsonArray(Hoechstes.Hoehe, Hoechstes.Feld), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
     };
     internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
     {
@@ -114,7 +116,7 @@ public sealed class Expeditionsteilnehmer
         var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], TotBekannt = j.Length > 9 && j[9], BehaeltEs = j.Length > 10 && j[10], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], ObenHintereinander = z.Length > 12 ? z[12] : 0, KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5], TrauertBis = o["trauert"]?.GetValue<int>() ?? 0 };
         if (o["tod"] is JsonArray td) x.Tod = new(x.Nummer, Vorfallart.Tot, td[0]!.GetValue<int>(), DateOnly.FromDayNumber(td[1]!.GetValue<int>()), td[2]!.GetValue<double>(), x.M.Koerper.Ursache, (Bewegung.Sturzgrund)td[3]!.GetValue<int>(), (Bewegung.Sturzhalt)td[4]!.GetValue<int>(), td[5]!.GetValue<double>());
         if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
-        if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
+        if (o["hoch"] is JsonArray ho) x.Hoechstes = (ho[0]!.GetValue<double>(), ho[1]!.GetValue<int>()); if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
     }
 }
 
@@ -130,8 +132,17 @@ public sealed class Expeditionslager
     public double MaterialKg { get; internal set; }
     public double Rationen { get; internal set; }
     public double Flaschen { get; internal set; }
-    /// <summary>Lasten, die unterwegs hierher liegen geblieben sind.</summary>
-    public double DepotKg { get; internal set; }
+    /// <summary>Lasten, die unterwegs hierher liegen geblieben sind, jede Sorte für sich (FIX-13, Fund 41).</summary>
+    public (double MaterialKg, double Rationen, double Flaschen) Depot { get; internal set; }
+    /// <summary>So weit war der Weg hierher schon vorbereitet, bevor ein neuer Abschnitt dazwischenkam. Das Zelt steht noch. 0 heißt, das gilt hier nicht.</summary>
+    internal double WegVorher { get; set; }
+    /// <summary>Steht oder liegt hier etwas, oder ist am Weg hierher schon gearbeitet worden?</summary>
+    public bool Belegt => Steht || Weg > 0 || WegVorher > 0 || MaterialKg + Rationen + Flaschen > 1e-9 || Depot != default;
+    /// <summary>Alles, was hier und auf dem Weg hierher liegt, gehört ab jetzt zu diesem Lager.</summary>
+    internal void GibAn(Expeditionslager an)
+    {
+        an.MaterialKg += MaterialKg + Depot.MaterialKg; an.Rationen += Rationen + Depot.Rationen; an.Flaschen += Flaschen + Depot.Flaschen; MaterialKg = Rationen = Flaschen = 0; Depot = default;
+    }
     /// <summary>Tage, seit jemand die Seile auf dem Weg hierher geprüft hat.</summary>
     public int SeileSeit { get; internal set; }
     /// <summary>Einheiten Medizin (P326).</summary>
@@ -139,8 +150,8 @@ public sealed class Expeditionslager
     /// <summary>Was unten zuletzt über dieses Lager bekannt war: an welchem Tag, wie viele Rationen, wie viele Leute, ob es stand.</summary>
     public (int Tag, double Rationen, int Leute, bool Stand) Gemeldet { get; internal set; }
 
-    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, DepotKg), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
-    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], DepotKg = w[4], SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
+    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, Depot.MaterialKg, Depot.Rationen, Depot.Flaschen, WegVorher), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
+    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], Depot = (w[4], w.Length > 5 ? w[5] : 0, w.Length > 6 ? w[6] : 0), WegVorher = w.Length > 7 ? w[7] : 0, SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
 }
 
 /// <summary>Wie eine Etappe an einem Tag aussieht, so wie es die Leute erwarten.</summary>
