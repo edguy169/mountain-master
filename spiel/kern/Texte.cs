@@ -192,12 +192,11 @@ public sealed class Texte
     private static string Fuelle(string text, IReadOnlyDictionary<string, string> werte) => MitKomma(Luecke.Replace(text, m =>
     {
         if (!werte.TryGetValue(m.Groups[1].Value, out var w)) return m.Value; if (m.Groups[3].Success) return Luecke.Replace(w == "1" ? m.Groups[3].Value : m.Groups[4].Value, x => werte.GetValueOrDefault(x.Groups[1].Value, x.Value)); if (!m.Groups[2].Success || w.Length == 0) return w;
-        string s = m.Groups[2].Value switch { "satz" => w, "in" => InLand(w), "ohne" => OhneArtikel.Replace(w, ""), var wie => Bergartikel.Mit(w, wie) };
+        string s = m.Groups[2].Value switch { "satz" => w, "in" => Bergartikel.InLand(w), "ohne" => OhneArtikel.Replace(w, ""), var wie => Bergartikel.Mit(w, wie) };
         bool anfang = text[..m.Index].TrimEnd() is var davor && (davor.Length == 0 || davor[^1] is '.' or '!' or '?' or ':'); return anfang ? char.ToUpperInvariant(s[0]) + s[1..] : s;
     }));
 
     private static readonly Regex OhneArtikel = new("^(the|die) ", RegexOptions.CultureInvariant);
-    private static string InLand(string w) => w.StartsWith("die ", StringComparison.Ordinal) ? (w.EndsWith("USA", StringComparison.Ordinal) ? "in den " : "in der ") + w[4..] : "in " + w;
 
     /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
     public const char Beisatz = '\u2063';

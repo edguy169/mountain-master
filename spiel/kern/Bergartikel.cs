@@ -29,4 +29,7 @@ public static class Bergartikel
         string artikel = viele ? fall == 'd' ? "den" : "die" : frau ? fall == 'd' ? "der" : "die" : ding ? fall == 'd' ? "dem" : "das" : fall == 'n' ? "der" : fall == 'a' ? "den" : "dem";
         string zusammen = (davor, artikel) switch { ("", _) => artikel, ("zu", "dem") => "zum", ("zu", "der") => "zur", ("bei", "dem") => "beim", ("an", "dem") => "am", ("von", "dem") => "vom", _ => davor + " " + artikel }; return zusammen + " " + name;
     }
+
+    /// <summary>„in der Schweiz“, „in den USA“, „in Frankreich“. Das Land kommt mit seinem Artikel an.</summary>
+    public static string InLand(string land) => land.StartsWith("die ", StringComparison.Ordinal) ? (land.EndsWith("USA", StringComparison.Ordinal) ? "in den " : "in der ") + land[4..] : "in " + land;
 }
