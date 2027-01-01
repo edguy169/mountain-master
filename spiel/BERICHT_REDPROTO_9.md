@@ -195,13 +195,57 @@ Lässt sich nicht speichern, steht im Fenster „The file '/tmp/…/spielstand' 
 Ursache in `kern/Seiten/SpielkernSeiten.cs` und `kern/Spielstand/SpielkernStaende.cs`, die Meldung des Rechners wird eingesetzt.
 Vorschlag: ein eigener Satz, zum Beispiel ob der Ordner schreibgeschützt oder voll ist.
 
-![](redproto9/bilder/F31_speichern_meldung.jpg)
+![](redproto9/bilder/F30_speichern_meldung.jpg)
 
 ### 31. „Fehlt in den Rucksäcken“ sagt nicht, bei wem (C)
 Legt man die Steigklemmen eines Partners ins Basislager, steht nur „Steigklemmen. Damit steigt ihr an den Fixseilen hinauf.“ Man selbst hat welche, also muss man die Karten durchsehen.
 Vorschlag: den Namen mit nennen.
 
-![](redproto9/bilder/F32_fehlt_wem.jpg)
+![](redproto9/bilder/F31_fehlt_wem.jpg)
+
+### 32. Wer selbst einteilt, sieht den Knopf zum Einteilen nicht (B)
+Expedition zum Everest mit zehn Leuten, Startzahl 1. Man stellt oben im Teamkasten auf selbst einteilen. Danach stehen alle in einer einzigen Gruppe, und „Change“ darunter ist abgeschnitten. Nur der obere Rand des Knopfs ist noch zu sehen. Oben steht nur, dass ohne Anweisung jeder frei hat, aber nicht, wo man die Anweisung gibt.
+Erwartet war, dass man nach dem Umstellen sofort einteilen kann.
+Ursache offen. Man kommt an den Knopf, indem man im Kasten schiebt, darauf weist nichts hin (wie Fund 13).
+Vorschlag ist, den Knopf oben neben den Umschalter zu setzen.
+Dazu gehört, dass der Umschalter selbst nur den Zustand nennt („Your climber assigns“, danach „You assign“). Dass man ihn drücken kann, um zu wechseln, sagt er nicht (C).
+
+![](redproto9/bilder/F32_einteilen_change_weg.jpg)
+
+### 33. Es ist weniger Essen gepackt, als der Plan Nächte ansagt (B)
+Kindheit mit 15 Jahren am Hochkalter. Im Plan stehen 7 Nächte unterwegs, auf der Karte am Berg 6 Nächte bis oben, gepackt ist Essen für 6 Tage.
+Auch bei der einzelnen Tour, zum Beispiel am Makalu (31 Nächte, Essen für 19 Tage) oder am Taboche (32 Nächte, 10 Tage). Gesehen an allen 16 hohen Bergen, für die beides angezeigt wurde. An den 3 niedrigen Bergen mit Nächten passte es. Gezählt mit `gezielt.py essen_naechte`.
+Erwartet war Essen für alle Nächte und einen Tag mehr, so steht es als Regel im Programm. Wenn ein Teil der Nächte unten am Lager verbracht wird, sagt das Spiel das nirgends.
+Ursache für niedrige Berge in `kern/Teams/SpielkernTeams.cs`. Unterhalb der Höhe, ab der man sich anpassen muss, wird das Essen nur aus der Gehzeit geschätzt, die Nächte aber anders gerechnet. Ursache bei den hohen Bergen offen.
+Vorschlag ist, beide Zahlen aus derselben Rechnung zu nehmen oder dazuzuschreiben, wo die übrigen Nächte gegessen wird.
+
+![](redproto9/bilder/F33_a_essen_plan.jpg)
+![](redproto9/bilder/F33_b_naechte_karte.jpg)
+![](redproto9/bilder/F33_c_makalu.jpg)
+
+### 34. „Start climb“ sieht drückbar aus und tut nichts (C)
+Kindheit mit 15 Jahren. Die gewählte Tour dauert länger als die Ferien. Beim ersten Blick auf die Rucksäcke steht das nirgends. Drückt man „Start climb“, bleibt die Seite stehen. Der Hinweis, dass die Tour zu lang ist, steht erst nach einem weiteren Handgriff unten in einem Kasten, und der Knopf bleibt hell.
+Erwartet war, dass die zu lange Tour schon bei „Wo und wann“ auffällt oder der Knopf grau ist und den Grund nennt.
+Ursache in `kern/Seiten/Spiel/SpielwerteEigene.cs` und `SpielwerteTour.cs` (nur gelesen, Verdacht, dass der Hinweis erst nach dem Packen berechnet wird).
+
+![](redproto9/bilder/F34_a_ohne_hinweis.jpg)
+![](redproto9/bilder/F34_b_nach_druck.jpg)
+
+### 35. Zweimal auf eine Route gedrückt, und nichts ist mehr gewählt (C)
+Liste der bekannten Routen, El Capitan. Ein Druck wählt die Route, ein zweiter nimmt die Wahl zurück. Dann fehlen die Angaben zur Route und der Knopf zum Planen. Wer aus Gewohnheit doppelt klickt, steht vor einer Seite ohne Weg nach vorn außer einer neuen Wahl, und nichts sagt das.
+Das Abwählen ist vermutlich Absicht.
+
+![](redproto9/bilder/F35_route_doppelt.jpg)
+
+### 36. Dieselbe Höhe steht zweimal verschieden da (C)
+Makalu, Planung. Im Höhenbild steht „the Base Camp in the Barun Valley at 4,850 m 4,848 m“, der Name beginnt außerdem klein. Am Hochkalter steht oben 1,658 m und in der Karte darunter „A spot at 1,660 m“, obwohl der Platz die Blaueishütte ist.
+Wo das noch vorkommt, sind alle Lager, deren Name schon eine Höhe enthält, und jeder Startplatz ohne eigene Geschichte.
+Vorschlag ist, die Höhe nur einmal zu zeigen und am Start den Namen des Orts zu nehmen.
+Bild siehe Fund 33.
+
+### 37. Nur Ansehen schreibt etwas in den Spielstand (C)
+Profil öffnen, ganzes Tagebuch öffnen oder „Change the route“ öffnen und zurückgehen. Auf dem Schirm ist alles wie vorher, im gespeicherten Stand ist danach etwas anders (welches Profil zuletzt offen war, welches Blatt, ein Entwurf der Linie).
+Man merkt davon nichts, und es wird auch nicht nach Ungespeichertem gefragt. Aufgeführt, weil die Regel für diese Prüfung Wort für Wort denselben Stand verlangt.
 
 ## Nur mit künstlichem Fall gesehen, nicht gewertet
 
@@ -211,7 +255,7 @@ In meinen Bildern sind die Gesichter einfarbige Flächen, weil ich das Zeichnen 
 
 ## Noch offen
 
-Die acht Listen, Umplanen, Laden mit Rückfrage, Ansehen ändert nichts, Doppelklick, andere Bildschirmgrößen, Gesichter, Abgleich mit den alten Funden.
+Die acht Listen, andere Bildschirmgrößen, Gesichter, Abgleich mit den alten Funden.
 
 ## Nur unter Windows zu sehen
 

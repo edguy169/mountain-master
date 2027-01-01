@@ -133,14 +133,15 @@ async def _abenteuer(s):
     await zu_ziel(s,1);await s.klick(merk='tod1');await weiter(s,'team','proviant');await s.klick(css=F);await s.g.wait_for_function('["abenteuer","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
     for _ in range(3):
         if await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':await s.irgendwohin(merk='antwort0')
-TOUR={'expedition':_expedition,'expedition_gross':_expedition_gross,'planung':_planung,'berg':_berg,'frage':_frage,'abenteuer':_abenteuer}
+TOUR={'expedition':_expedition,'expedition_gross':_expedition_gross,'planung':_planung,'berg':_berg,'abenteuer':_abenteuer}
 
 # Seiten, zu denen man etwas spielen muss
 async def _route(s):await zu_ziel(s);await s.klick(merk='in_3d',nach='route');await s.berg(60)
 async def _linie(s):await _route(s);await s.klick(merk='vorschlagen',nach='linie')
 async def _einsatz(s):
-    await _expedition_gross(s);await s.klick(merk='einteilen',nach='morgen')
-async def _berg3d(s):await A.losgehen(s,frei=True);await s.klick(merk='in_3d',nach='berg3d')
+    await A.losgehen(s,2,5,9,frei=True);await s.klick(merk='gruppe0',nach='morgen')
+async def _selbst(s):await A.losgehen(s,2,5,9,frei=True);await s.klick(merk='einteilen',nach='expedition')
+async def _berg3d(s):await A.losgehen(s,frei=True);await s.klick(merk='in_3d',nach='route');await s.berg(60)
 async def _blatt(s):await _berg(s);await s.klick(css='.heute .weiter',nach='blatt')
 async def _bericht(s):
     await A.losgehen(s,frei=True)
@@ -151,8 +152,11 @@ async def _bericht(s):
         await s.irgendwohin(css=c)
 async def _frage_beenden(s):await A.losgehen(s,frei=True);await s.klick(merk='menue',nach='menue');await s.klick('Quit',nach='rueckfrage')
 async def _karriere(s):await s.klick(merk='karriere',nach='karriere')
-async def _kindheit(s):await _karriere(s);await s.klick(merk='kindheit',nach='kindheit')
-VOR.update({'route':_route,'linie':_linie,'morgen':_einsatz,'berg3d':_berg3d,'blatt':_blatt,'bericht':_bericht,'rueckfrage':_frage_beenden,'karriere':_karriere,'kindheit':_kindheit})
+async def _kindheit(s):
+    await _karriere(s);await s.klick(merk='kindheit',nach='heimat')
+    for _ in range(4):await s.irgendwohin(css='.fuss .haupt')
+    await s.g.wait_for_function('document.body.getAttribute("data-steht")=="kindheit"',timeout=60000)
+VOR.update({'frage':_frage,'selbst':_selbst,'route':_route,'linie':_linie,'morgen':_einsatz,'berg3d':_berg3d,'blatt':_blatt,'bericht':_bericht,'rueckfrage':_frage_beenden,'karriere':_karriere,'kindheit':_kindheit})
 async def herstellen(fe,lage,stand,saat):
     if lage in VOR:
         s=await fe.neu(saat);await VOR[lage](s)
@@ -233,4 +237,4 @@ async def main():
             except Exception as e:
                 import traceback;print(name,'ABBRUCH',type(e).__name__,str(e)[:300]);traceback.print_exc(limit=-4)
             await fe.zu();await b.close()
-asyncio.run(main())
+if __name__=="__main__":asyncio.run(main())
