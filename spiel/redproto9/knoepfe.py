@@ -150,13 +150,24 @@ async def _bericht(s):
         if w=='bericht':return
         c={'expedition':'[data-merk=jetzt0_0], [data-merk=ereignis]','berg':'[data-merk=spiel2], [data-merk^=wahl]:not([disabled])','frage':'[data-merk=antwort0]'}.get(w)
         await s.irgendwohin(css=c)
+async def _heim(s):
+    # losgehen, umkehren, heimfahren: der kurze Weg zum Bericht
+    await A.losgehen(s,frei=True);await s.klick(merk='jetzt0_0',nach='berg')
+    for _ in range(60):
+        w=await s.g.evaluate('document.body.getAttribute("data-steht")')
+        if w=='bericht':return
+        k=s.g.locator('[data-merk^=wahl]:not([disabled])',has_text=re.compile('Turn back|Umkehren|Climb down|Abseil|Go down'))
+        if w=='berg' and await k.count():await k.first.click();await s.g.wait_for_timeout(300);continue
+        h=s.g.locator('#seite button',has_text=re.compile('^(Go home|Heimfahren)$'))
+        if w=='expedition' and await h.count():await h.first.click();await s.g.wait_for_timeout(500);continue
+        await s.irgendwohin(css={'berg':'[data-merk=spiel2], [data-merk^=wahl]:not([disabled])','frage':'[data-merk=antwort0]'}.get(w,'[data-merk=ereignis], [data-merk=jetzt0_0]'))
 async def _frage_beenden(s):await A.losgehen(s,frei=True);await s.klick(merk='menue',nach='menue');await s.klick('Quit',nach='rueckfrage')
 async def _karriere(s):await s.klick(merk='karriere',nach='karriere')
 async def _kindheit(s):
     await _karriere(s);await s.klick(merk='kindheit',nach='heimat')
     for _ in range(4):await s.irgendwohin(css='.fuss .haupt')
     await s.g.wait_for_function('document.body.getAttribute("data-steht")=="kindheit"',timeout=60000)
-VOR.update({'frage':_frage,'selbst':_selbst,'route':_route,'linie':_linie,'morgen':_einsatz,'berg3d':_berg3d,'blatt':_blatt,'bericht':_bericht,'rueckfrage':_frage_beenden,'karriere':_karriere,'kindheit':_kindheit})
+VOR.update({'heim':_heim,'frage':_frage,'selbst':_selbst,'route':_route,'linie':_linie,'morgen':_einsatz,'berg3d':_berg3d,'blatt':_blatt,'bericht':_bericht,'rueckfrage':_frage_beenden,'karriere':_karriere,'kindheit':_kindheit})
 async def herstellen(fe,lage,stand,saat):
     if lage in VOR:
         s=await fe.neu(saat);await VOR[lage](s)

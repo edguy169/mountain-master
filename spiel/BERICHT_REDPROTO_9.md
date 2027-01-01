@@ -259,6 +259,7 @@ Vorschlag ist, den Knopf nur anzubieten, wenn er wirklich Zeit spart.
 Hat eine Wahl zwei Warnungen („Mir wird das zu heiß, aber es könnte gehen. So lange reicht unser Essen nicht.“), läuft die Zeile rechts über den Kasten und den Bildschirmrand hinaus. Das Wichtigste, dass das Essen nicht reicht, ist nicht zu Ende zu lesen.
 Nachstellen mit einer Tour am Mont Blanc mit zwölf Leuten auf Deutsch und Fuß (Lauf `tour_zwoelf_de`).
 Erwartet war ein Umbruch in die nächste Zeile.
+Ursache in `oberflaeche/stil.css`, Zeile 257. Die Warnzeile darf nicht umbrechen (`white-space: nowrap`).
 Wo noch, überall, wo unter einem Knopf zwei Sätze stehen.
 
 ![](redproto9/bilder/F39_text_abgeschnitten.jpg)
@@ -268,6 +269,12 @@ Wo noch, überall, wo unter einem Knopf zwei Sätze stehen.
 Gesehen nach einem tödlichen Absturz am Eiger. Vielleicht ist der Tag absichtlich unbekannt, dann sollte das dastehen.
 
 ![](redproto9/bilder/F40_ohne_datum.jpg)
+
+### 41. „Ganze Tour“ öffnet am Anfang ein leeres Fenster (C)
+Direkt nach dem Losgehen steht am Berg der Kasten „Heute“ mit dem Knopf „Ganze Tour“. Drückt man ihn, kommt ein Fenster mit der Überschrift und sonst nichts. Man weiß nicht, ob etwas nicht geladen hat.
+Erwartet war ein Satz wie „Noch nichts passiert“.
+
+![](redproto9/bilder/F41_leeres_tagebuch.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 
