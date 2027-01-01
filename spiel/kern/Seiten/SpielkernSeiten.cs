@@ -127,7 +127,9 @@ public sealed partial class Spielkern
     // ---- Zwei Modi (P22, P325) -------------------------------------------------------------------------------------------------
 
     /// <summary>Ja, solange eine Tour mit endgültigem Tod läuft. Dann speichert das Spiel selbst, und von Hand geht weder Speichern noch Laden.</summary>
-    public bool SpeichertVonSelbst => Werte.EndgueltigerTod && Werte.TourLaeuft;
+    public bool SpeichertVonSelbst => Werte.TourLaeuft && Karrierewelt is null ? Werte.EndgueltigerTod : KarriereEndgueltig;
+    /// <summary>Ist in der laufenden Karriere der Tod endgültig? Das gilt auch am Berg.</summary>
+    private bool KarriereEndgueltig => Karrierewelt?.Seiten is Seiten.Karriere.Seitenthema { Endgueltig: true };
 
     private string _tour = "";                  // Kennung der laufenden Tour, damit man sie von einer anderen gespeicherten unterscheiden kann
     private string? _gespeicherteTour;          // Kennung der Tour in der Datei, nichts, wenn dort keine läuft
@@ -144,11 +146,11 @@ public sealed partial class Spielkern
     public bool NachEntscheidung()
     {
         if (_imKlick) { _nachDemKlick = true; return true; }
-        bool laeuft = Werte.TourLaeuft, geendet = _tourLief && !laeuft;
+        bool laeuft = Werte.TourLaeuft || Karrierewelt is not null, geendet = _tourLief && !laeuft;
         _tourLief = laeuft;
         if (_beendet || !laeuft && !geendet) return true;
         _ungespeichert = true;
-        if (!Werte.EndgueltigerTod || !KannSpeichern) return true;
+        if (!(Karrierewelt is null ? Werte.EndgueltigerTod : KarriereEndgueltig) || !KannSpeichern) return true;
         if (Speichere(mitKoepfen: false)) return true;
         if (!_gemeldet) ZeigeRueckfrage(new Rueckfrage(Rueckfragenart.NichtGespeichert));
         _gemeldet = true;
@@ -192,10 +194,10 @@ public sealed partial class Spielkern
     public bool Beende(bool sofort = false)
     {
         if (_beendet) return true;
-        if (Werte.TourLaeuft && KannSpeichern && !sofort)
+        if ((Werte.TourLaeuft || Karrierewelt is not null) && KannSpeichern && !sofort)
         {
-            if (Werte.EndgueltigerTod && !Speichere()) { Frage(new Rueckfrage(Rueckfragenart.BeendenOhneSpeichern)); return false; }
-            if (!Werte.EndgueltigerTod && _ungespeichert) { Frage(new Rueckfrage(Rueckfragenart.Beenden)); return false; }
+            if (SpeichertVonSelbst && !Speichere()) { Frage(new Rueckfrage(Rueckfragenart.BeendenOhneSpeichern)); return false; }
+            if (!SpeichertVonSelbst && _ungespeichert) { Frage(new Rueckfrage(Rueckfragenart.Beenden)); return false; }
         }
         else if (SpeichertVonSelbst) Speichere();
         Schliesse();

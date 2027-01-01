@@ -7,22 +7,22 @@
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
 
   // ---- Rahmen: links das Menü, oben Datum, Ort, Geld und die Zeit ----
-  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_archiv: 'leute', karriere_vorhaben: 'plan', karriere_reise: 'zelt' };
+  var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_person: 'leute', karriere_vorhaben: 'plan', karriere_reise: 'zelt' };
   function rahmen(seite, d, inhalt) {
     var k = d.kopf, z = k.zeit;
     return h('div', '.tour.wm', null, [
       h('nav', '.nav', { 'aria-label': t('seite.alle_nav') }, [
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
         k.seiten.map(function (p) { return h('button', p.an ? '.navknopf.an' : '.navknopf', { bei: s(seite, 'seite', { id: p.id }), merk: 'nav' + p.id, 'aria-current': p.an ? 'page' : null }, [B.zeichen(NAVZEICHEN[p.id], 22, 1.7), p.name]); }),
-        h('div', '.ich', null, [k.gesicht.farbe ? B.gesicht(k.gesicht, '.rundbild.g52') : null, h('span', '', null, k.name)])
+        h('button', '.ich', { bei: s(seite, 'ich'), merk: 'ich' }, [k.gesicht.farbe ? B.gesicht(k.gesicht, '.rundbild.g52') : null, h('span', '', null, k.name)])
       ]),
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
           h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
           h('div', '.rechtsoben', null, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
-            h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
-            h('button', '.zeitknopf', { bei: s(seite, 'bis_etwas_passiert'), aus: !z.frei, merk: 'bis' }, [z.bis, B.zeichen('vor', 18, 1.8)]),
+            k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
+            h('button', '.zeitknopf', { bei: s(seite, 'bis_etwas_passiert'), aus: !z.frei, merk: 'bis' }, [z.bis, B.zeichen('vor', 18, 1.8)])],
             h('button', '.menuezeichen', { bei: s(seite, 'menue'), beschriftung: t('seite.alle_menue'), merk: 'menue' }, B.zeichen('menue', 22, 1.7))
           ])
         ]),
@@ -31,6 +31,9 @@
       ])
     ]);
   }
+
+  /** Für die Seiten in den anderen Dateien. */
+  B.karriere = rahmen;
 
   // ---- Das aufgeklebte Foto ----
   function umriss(f) {
@@ -48,34 +51,50 @@
   }
 
   // ---- Kästen ----
-  function knopf(seite, k, papier) {
-    var e = h('button', papier ? k.haupt ? '.tinte.haupt' : '.tinte' : k.haupt ? '.klein.wichtig' : '.klein', { bei: s(seite, 'knopf', { id: k.id }), aus: !!k.grund, merk: 'k' + k.id, title: k.grund || null }, k.text);
-    return k.grund ? h('span', '.gesperrt', null, [e, h('span', '.grund', null, k.grund)]) : e;
+  function knopf(seite, k, papier, still) {
+    var e = h('button', (papier ? k.haupt ? '.tinte.haupt' : '.tinte' : k.haupt ? '.klein.wichtig' : '.klein') + (k.an ? '.gilt' : '') + (k.ton ? '.ton-' + k.ton : ''), { 'aria-pressed': k.an ? 'true' : null, bei: s(seite, 'knopf', { id: k.id }), aus: !!k.grund, merk: 'k' + k.id, title: k.grund || null }, k.text);
+    return k.grund && k.grund.trim() && !still ? h('span', '.gesperrt', null, [e, h('span', '.grund', null, k.grund)]) : e;
   }
   function wert(z) { return z.wert ? h('span', '.wert' + (z.art ? '.art-' + z.art : ''), null, [z.art === 'achtung' ? B.zeichen('warn', 16, 2) : z.art === 'ok' ? B.zeichen('ok', 16, 2) : null, z.wert]) : null; }
   function zeile(seite, z, papier) {
     if (z.pfeile) return h('div', '.reihe.waehlen', null, [B.zeile({ id: z.id, name: z.name, wert: z.wert, frei: true, liste: z.liste, stelle: z.stelle }, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(seite, 'zeile_waehlen', { zeile: id, nr: nr }); }), z.art === 'achtung' ? B.zeichen('warn', 18, 2, 'achtung') : null, z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
-    return h('div', '.reihe' + (z.wert ? '' : '.satz') + (z.art && !z.wert ? '.art-' + z.art : ''), null, [z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40') : null, h('span', '.name', null, z.name), wert(z), z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
+    if (z.kopf) return h('h3', '.zwischen', null, [z.name, z.wert ? h('small', '', null, z.wert) : null]);
+    if (z.balken !== undefined) { for (var b = [], i = 0; i < 10; i++) b.push(h('i', i < z.balken ? '.voll' : '')); return h('div', '.reihe.balken', null, [h('span', '.name', null, z.name), h('span', '.stab', { 'aria-hidden': 'true' }, b), h('span', '.wert', null, z.wert)]); }
+    if (z.vorn !== undefined || z.unten !== undefined || z.klick) {
+      var innen = [z.vorn !== undefined ? h('span', '.vorn', null, z.vorn) : null, z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40', true) : null, h('span', '.was', null, [h('span', '.name', null, z.name), z.unten ? h('span', '.klein2', null, z.unten) : null]), wert(z)];
+      var hin = z.klick ? h('button', '.hin' + (z.klick.an ? '.gilt' : ''), { bei: s(seite, 'knopf', { id: z.klick.id }), merk: 'k' + z.klick.id, 'aria-pressed': z.klick.an ? 'true' : null }, innen) : null;
+      return h('div', (hin ? '.reihe.mitklick' : '.reihe.dick') + (z.art && !z.wert ? '.art-' + z.art : ''), null, (hin ? [hin] : innen).concat(z.knoepfe.map(function (k) { return knopf(seite, k, papier); })));
+    }
+    return h('div', '.reihe' + (z.wert ? '' : '.satz') + (z.art && !z.wert ? '.art-' + z.art : ''), null, [z.gesicht ? B.gesicht(z.gesicht, '.rundbild.g40', true) : null, h('span', '.name', null, z.name), wert(z), z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
   }
   function suchfeld(seite, b) {
-    var e = h('input', '.suche', { type: 'text', value: b.suche, maxlength: 60, spellcheck: 'false', placeholder: b.titel, 'aria-label': b.titel, merk: 'suche' }), warte = 0;
+    var e = h('input', '.suche', { type: 'text', value: b.suche, maxlength: 60, spellcheck: 'false', placeholder: b.suchwort || b.titel, 'aria-label': b.suchwort || b.titel, merk: 'suche' }), warte = 0;
     e.addEventListener('input', function () { clearTimeout(warte); warte = setTimeout(function () { Bruecke.senden(seite, 'suchen', { text: e.value }); }, 300); }); return e;
   }
   /** Ein Kasten oder ein Blatt Papier. */
+  /** Eine Überschrift, die auf die Seite mit mehr dazu führt. */
+  function kopfweg(seite, name, k) { return h('button', '.kopfweg', { bei: s(seite, 'knopf', { id: k.id }), merk: 'k' + k.id }, [name, B.zeichen('rechts', 17, 2)]); }
   function kasten(seite, b, mehr) {
     if (!b) return null;
     var innen = [
-      b.titel ? b.papier ? h('h2', '', null, b.titel) : h('div', '.kastenkopf', null, h('h2', '', null, b.titel)) : null,
+      b.gesicht && b.gesicht.farbe ? h('div', '.mitkopf', null, [B.gesicht(b.gesicht, '.rundbild.g104'), h('div', '', null, [h('h2', '', null, b.titel), b.text.map(function (x) { return h('p', '', null, x); })]), b.neben ? h('span', '.neben', null, b.neben) : null]) :
+      b.titel ? b.papier ? h('div', '.papierkopf', null, [h('h2', '', null, b.titel), b.neben ? h('span', '.neben', null, b.neben) : null]) : h('div', '.kastenkopf', null, [b.hin ? kopfweg(seite, b.titel, b.hin) : h('h2', '', null, b.titel), b.neben ? h('span', '.neben', null, b.neben) : null]) : null,
       b.foto && b.papier ? foto(b.foto) : null,
-      b.text.length ? h('div', '.saetze', null, b.text.map(function (x) { return h('p', '', null, x); })) : null,
-      b.suche !== undefined ? suchfeld(seite, b) : null, mehr || null,
+      b.text.length && !(b.gesicht && b.gesicht.farbe) ? h('div', '.saetze', null, b.text.map(function (x) { return h('p', '', null, x); })) : null,
+      b.suche !== undefined ? suchfeld(seite, b) : null, b.zahlen ? h('div', '.zahlen', null, b.zahlen.map(function (z) { return h('div', '', null, [h('span', '', null, z.name), h('strong', z.art ? '.art-' + z.art : '', null, z.wert)]); })) : null,
+      b.wahl ? h('div', '.wahlreihen', null, b.wahl.map(function (w) { return h('div', '.wahlreihe', null, [w.name ? h('span', '.name', null, w.name) : null, h('div', '.dinger', null, w.knoepfe.map(function (k) { return knopf(seite, k, b.papier); }))]); })) : null, mehr || null, !b.titel && b.neben ? h('div', '.spaltenkopf', null, b.neben) : null,
       b.zeilen.length ? h('div', '.reihen', { id: 'reihen_' + b.id }, b.zeilen.map(function (z) { return zeile(seite, z, b.papier); })) : null,
-      b.knoepfe.length ? h('div', '.unten', null, b.knoepfe.map(function (k) { return knopf(seite, k, b.papier); })) : null
+      b.schilder ? h('div', '.schilder', null, b.schilder.map(function (x) { return h('span', '', null, x); })) : null,
+      b.knoepfe.length ? h('div', '.unten', null, b.knoepfe.map(function (k, i) { var n = b.knoepfe[i + 1]; return knopf(seite, k, b.papier, n && n.grund === k.grund); })) : null
     ];
     return b.papier ? h('section', '.papier.block.b-' + b.id, null, h('div', '.blatt', null, innen)) : h('section', '.kasten.block.b-' + b.id, null, innen);
   }
   function hol(d, id) { return d.bloecke.filter(function (b) { return b.id === id; })[0]; }
   function titel(seite, d) { return d.titel || d.zurueck ? h('div', '.titel', null, [d.zurueck ? h('button', '.weiter', { bei: s(seite, 'zurueck'), merk: 'zurueck' }, [B.zeichen('zurueck', 17, 1.7), d.zurueck]) : null, h('h1', '', null, d.titel)]) : null; }
+  /** Die Überschrift mit den Knöpfen daneben (Reiter) und ganz rechts. */
+  function titelzeile(seite, d, mitte) { var e = titel(seite, d); if (e && d.reiter.length) e.appendChild(h('div', '.reiterreihe', null, d.reiter.map(function (k) { return knopf(seite, k); }))); if (e && mitte) e.appendChild(mitte); if (e && d.oben.length) e.appendChild(h('div', '.ganzrechts', null, d.oben.map(function (k) { return knopf(seite, k); }))); return e; }
+  B.kaesten = { rahmen: rahmen, foto: foto, knopf: knopf, zeile: zeile, kasten: kasten, hol: hol, titel: titelzeile, sende: s };
+
   /** Links und rechts je eine Spalte, was breit ist, steht darüber. */
   function spalten(seite, d, dazwischen) {
     function seiteVon(ort) { return d.bloecke.filter(function (b) { return b.ort === ort; }).map(function (b) { return kasten(seite, b); }); }
@@ -94,7 +113,7 @@
     return h('section', '.kasten.woche', null, [h('div', '.kastenkopf', null, h('h2', '', null, t('karriere_zuhause.woche'))), h('div', '.tage', null, d.woche.map(function (w) {
       function feld(x, arbeit) { return x && x.was ? h('span', '.tat.t-' + (arbeit ? 'arbeit' : x.was), null, x.name) : null; }
       return h('div', w.abstand === 0 ? '.tag.heute' : '.tag', null, [h('span', '.welcher', null, [w.tag, h('small', '', null, w.datum)]), w.arbeit && w.erste.was !== 'fahrt' ? feld({ was: 'arbeit', name: t('karriere_zuhause.tat_arbeit') }, true) : null, feld(w.erste), feld(w.zweite)]);
-    }))]);
+    })), h('div', '.unten', null, hol(d, 'wege').knoepfe.map(function (k) { return knopf('karriere_zuhause', k); }))]);
   }
   B.seiten.karriere_zuhause = function (d) {
     var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));

@@ -84,3 +84,16 @@ Noch zu ändern (Betreuer): beim Einlagern auch einzelne eigene Teile zeigen (Me
 6. **Kredit** schrumpft auf eine Zeile mit Knopf, der ein Blatt über der Seite öffnet. Dadurch ist Platz für den Kasten Bücher und Filme.
 
 **Freigegeben zum Bauen (Auftraggeber, 01.01.2027, 11:36 Uhr): Teil D samt allen Seiten aus Teil A, Chat S6.** Reihenfolge: Porträtfarben, dann die Seiten aus Teil A, dann Welt und Berg, dann Spielstände.
+
+## Teil C geprüft und angenommen (Betreuer, 01.01.2027, 13:30 Uhr), Nacharbeit für WM-LEUTE
+
+Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nachlesen. (2) Farbe hinter dem Gesicht nur bei Leuten, die man kennt, nach dem letzten bekannten Stand, sonst normale Farbe (Merkliste 56). (4) Startgeld wie vorgeschlagen.
+
+1. **Keine Erklärung neben einem Knopf** (Konzept: höchstens eine Zahl, eine Frist oder eine Warnung). „You get the answer right away“, „It can take a while“, „Her pay comes in again“, „You hear what they know about it“ und Ähnliches weg. Der Grund, warum etwas nicht geht, bleibt.
+2. **Einladen aus dem Profil** öffnet die Planung, der Gefragte ist schon im Team. Kein Vormerken.
+3. **Nur zeigen, was gerade geht:** „The mother works again“ und „The father stays home“ nicht beide zugleich, Namen statt Mutter und Vater.
+4. „wrote to you“ nur, solange der Brief ungelesen ist, sonst steht es bei fast jedem.
+5. „You died on Eiger“: Artikel, wo der Berg einen hat.
+6. Freunde im Wochenplan und die Warnung der Familie beim Planen (Anfrage 56, Punkte 4 und 7), zusammen mit S6 und WM-ZEIT.
+7. Ein echter Tod am Berg im Fenster durchgespielt, bis zu What happened after.
+8. `KindheitSeitenTests.Dasselbe_Gesicht` an die Porträtfarben anpassen (falls S6 es noch nicht getan hat).

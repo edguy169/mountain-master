@@ -34,6 +34,9 @@ public enum Offen : byte { Niemand, Frauen, Maenner, Beide }
 /// <summary>Was man mit seinem Partner klären kann (P201, P260, P261, P263, P265).</summary>
 public enum Privatfrage : byte { Zusammenziehen, Heiraten, WirWollenEinKind, DochKeinKind, MutterArbeitetWieder, VaterBleibtZuhause, MutterBleibtZuhause, Trennen }
 
+/// <summary>Was der Spieler von jemandem will, für die Frage, ob es gerade geht.</summary>
+public enum Bitte : byte { Reden, Mentor, Treffen, Entschuldigen }
+
 /// <summary>Was dabei herauskam. Nein heißt, der andere will nicht, GehtNicht, dass es gerade gar nicht in Frage kommt.</summary>
 public enum Privatantwort : byte { Ja, Nein, GehtNicht }
 
@@ -63,6 +66,11 @@ public readonly record struct Einschaetzung(int Von, int Bis) { public double Mi
 
 /// <summary>Eine Zeile aus dem Leben des Spielers mit anderen: wen er kennengelernt hat, wer sauer ist, wer heiratet.</summary>
 public sealed record Tagebuchzeile(DateOnly Tag, int Wer, TextRef Text);
+
+/// <summary>Warum man nicht zusammen wegfahren kann.</summary>
+public enum Wegfahrtnein : byte { Keins, Allein, SchonVerplant, DuHastTour, PartnerHatTour, KeinUrlaub, ZuTeuer }
+/// <param name="Urlaubstage">So viele Arbeitstage fallen hinein.</param>
+public sealed record Wegfahrt(Wegfahrtnein Nein, int Kosten, int Urlaubstage);
 
 /// <summary>Anschluss von Thema 3, Beziehungen (WM2.1, WM2.2, WM5.5, WM5.6, WM4.5): wer wen kennt und mag, Familie und Mentor.</summary>
 public interface IBeziehungen
@@ -143,6 +151,23 @@ public interface IBeziehungen
     void NimmtEsUebel(int wer, int wem) { }
     /// <summary>Zöge der Partner mit in ein Zelt (P264)? Beim Spieler steht die Antwort danach im Tagebuch.</summary>
     bool KommtInsZelt(int wer) => true;
+
+    /// <summary>Warum der Spieler ihn darum gerade nicht bitten kann, sonst nichts. Ob er Ja sagt, steht hier nicht (WM-SEITEN Teil C).</summary>
+    TextRef? Hindernis(Bitte was, int wen) => null;
+    /// <summary>Dasselbe für das, was er mit seinem Partner klärt.</summary>
+    TextRef? Hindernis(Privatfrage was) => null;
+    /// <summary>Warum er mit dem Partner in dieser Zeit nicht wegfahren kann, sonst nichts.</summary>
+    TextRef? HindernisUrlaub(DateOnly von, int tage, bool mitKindern) => null;
+    /// <summary>So viel M kostet das Wegfahren ohne Berg.</summary>
+    int Urlaubskosten(int tage, bool mitKindern) => 0;
+    // Nur für die Seiten
+    /// <summary>Mit wem der Spieler sich gerade trifft, 0 ohne, und was man dabei machen kann.</summary>
+    int Schwarm => 0;
+    IReadOnlyCollection<string> Unternehmungen => Array.Empty<string>();
+    /// <summary>Was es kostet, mit dem Partner wegzufahren, und warum es nicht geht (Anfrage 104). Danach <see cref="FahrtZusammenWeg"/>.</summary>
+    Wegfahrt Wegfahren(DateOnly von, int tage, bool mitKindern, string ziel) => new(Wegfahrtnein.Allein, 0, 0);
+    /// <summary>Seit wann einer der Mentor des anderen ist, nichts, wenn es niemand mehr genau weiß (Anfrage 105).</summary>
+    DateOnly? MentorSeit(int mentor, int schueler) => null;
 
     // ---- Bitten ----
     /// <summary>Etwas, das der Spieler wissen soll und das nicht in der Zeitung oder Post steht, kommt ins Tagebuch. Ohne Person ist <paramref name="wer"/> 0.</summary>

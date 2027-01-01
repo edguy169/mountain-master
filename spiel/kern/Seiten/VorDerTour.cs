@@ -127,7 +127,7 @@ public abstract class NeuSeite : WerteSeite
     {
         MitMenue();
         Auswahl("wuerfeln", "Der Knopf mit dem Würfel (Antwort werte)", _ => { wuerfeln(W); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck == Seitennamen.Team && W.InKindheit ? Seitennamen.Karriere : zurueck);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck == Seitennamen.Team ? W.NeuAbbrechen() : zurueck);
         Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) return W.NachNeu(); return weiter; });
     }
 

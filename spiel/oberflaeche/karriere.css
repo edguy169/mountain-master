@@ -42,7 +42,7 @@
 .zuhause, .vorhaben { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
 .wm .papier.streifen { flex: none; } .wm .papier.streifen .blatt { flex: 1; min-width: 0; height: auto; flex-direction: row; gap: 30px; padding: 20px 30px; }
 .wm .jetzt .blatt { min-height: 186px; padding-top: 15px; padding-bottom: 15px; } .jetzt h2 { font-size: 34px; line-height: 1.06; width: 104px; flex: none; }
-.jetzt .dinge { flex: 1; min-width: 0; display: flex; } .jetzt .ding { flex: 1; min-width: 0; padding: 0 22px; display: flex; flex-direction: column; gap: 8px; } .jetzt .ding + .ding { border-left: 1px solid #B9AE97; }
+.jetzt .dinge { flex: 1; min-width: 0; display: flex; flex-direction: row; gap: 0; } .jetzt .dinge > .ding { gap: 8px; flex-direction: column; } .jetzt .ding { flex: 1; min-width: 0; padding: 0 22px; display: flex; flex-direction: column; gap: 8px; } .jetzt .ding + .ding { border-left: 1px solid #B9AE97; }
 .jetzt .ding .was { display: flex; gap: 10px; align-items: flex-start; } .jetzt .ding strong { font-family: var(--schmal); font-size: 21px; line-height: 1.2; font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; } .jetzt .ding .unten { margin-top: auto; }
 .wm .wann, .karrierefrage .wann { color: #96490F; font-size: 15px; font-weight: 600; }
 .jetzt .foto { margin-left: auto; } .jetzt .foto .abzug { width: 264px; height: 138px; } .jetzt .foto { margin: -4px 0; } .jetzt .foto figcaption { overflow: hidden; max-width: 264px; font-size: 15px; line-height: 1.35; }
@@ -68,3 +68,9 @@
 .wm .dreier .waehlen .zeile .name { width: auto; flex: 1; } .wm .dreier .waehlen .zeile .wert { flex: none; width: 126px; font-size: 16px; } .wm .dreier .b-fuehrung { flex: 1.25; } .wm .dreier .waehlen .pfeil { width: 40px; }
 .karrierefrage .moeglich .hand { flex: none; font-size: 18px; color: #47653A; }
 .wm .dreier .reihe { min-height: 29px; } .wm .dreier .reihen { gap: 1px; } .wm .dreier .block { gap: 8px; } .wm .dreier .kasten.block { padding: 14px 22px; }
+
+/* Eine Überschrift, die auf eine andere Seite führt */
+.wm .kopfweg { display: flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--sand); font-family: var(--schmal); font-size: 20px; font-weight: 600; letter-spacing: 0.03em; } .wm .kopfweg:hover { color: var(--weiss); }
+.zuhause .woche { display: flex; flex-direction: column; } .zuhause .woche > .unten { margin-top: auto; padding-top: 12px; flex-wrap: wrap; }
+.leutefuss { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
+.wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }

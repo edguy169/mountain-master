@@ -13,11 +13,7 @@ public sealed partial class Spielwerte
     {
         if (!KannDanach) return; if (_t.Danach is null)
         {
-            _t.Danach = new(); foreach (var z in _kern.Danach(_t.Ich))
-            {
-                string ort = z.Feld >= 0 && _kern.Gelaende is not null && _kern.Szenen is { } s ? s.Erzaehler.Ortsname(-1 - z.Feld) : "", schluessel = z.Schluessel == "danach.vermisst_bleibt" && ort.Length > 0 && z.Damals is not null ? "danach.vermisst_zuletzt" : z.Schluessel;
-                _t.Danach.Add(new[] { z.Tag is { } t ? Fmt.TagMonat(t) : "", T(schluessel, ("wer", z.Wer != 0 ? K(z.Wer).Name : ""), ("zahl", z.Zahl), ("ort", ort), ("tag", z.Damals is { } d ? Fmt.TagMonat(d) : "")) });
-            }
+            _t.Danach = new(); foreach (var (tag, text) in _kern.Nachspieltexte(_t.Ich)) _t.Danach.Add(new[] { tag is { } t ? Fmt.TagMonat(t) : "", _kern.Texte.Hole(text) });
         }
         _t.ZeigtDanach = !_t.ZeigtDanach;
     }

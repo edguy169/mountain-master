@@ -72,7 +72,9 @@ public sealed partial class Spielwerte : ISeitenwerte
         ["Bozen"] = "seite.ort_bozen", ["Krakau"] = "seite.ort_krakau", ["Warschau"] = "seite.ort_warschau", ["Prag"] = "seite.ort_prag", ["Brünn"] = "seite.ort_bruenn", ["Moskau"] = "seite.ort_moskau", ["Peking"] = "seite.ort_peking",
         ["Tiflis"] = "seite.ort_tiflis", ["Kapstadt"] = "seite.ort_kapstadt", ["Tokio"] = "seite.ort_tokio", ["Frunse"] = "seite.ort_frunse",
     };
-    private string Ortsname(string ort) => Staedte.TryGetValue(ort, out var s) ? T(s) : _kern.Anlage.OrtsName(ort);
+    private string Ortsname(string ort) => Ortsname(_kern, ort);
+    /// <summary>Ein Wohnort in der Sprache des Spielers.</summary>
+    internal static string Ortsname(Spielkern kern, string ort) => Staedte.TryGetValue(ort, out var s) ? kern.Texte.Hole(s) : kern.Anlage.OrtsName(ort);
 
     private const int LetztesGeteiltesJahr = 1990;
     /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>
@@ -101,7 +103,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     public object Gewaehltes() => JsonSerializer.Serialize(_z);
     public void Zurueck(object vorher) { if (!_t.Laeuft && JsonSerializer.Deserialize<Zustand>((string)vorher) is { } z && z.Teams.SelectMany(t => t.Leute.Concat(t.Geparkt)).All(n => _kern.Kartei.Finde(n) is not null)) _z = z; }
 
-    public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t) }; }
+    public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t), ["karriere_endgueltig"] = KarriereEndgueltig }; }
 
     /// <summary>Kommt ganz zuletzt, Leute, Welt und Tour hat der Kern dann schon geladen.</summary>
     public void Uebernehme(JsonObject stand)
@@ -109,7 +111,7 @@ public sealed partial class Spielwerte : ISeitenwerte
         var (z, t, n) = (_z, _t, _neu);
         try
         {
-            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge();
+            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge(); KarriereEndgueltig = stand["karriere_endgueltig"]?.GetValue<bool>() ?? false; if (FuerKarriere) { if (_z.Neu is { } f) _neu = Entwurf(f); return; }
             if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
             if (_z.Gebiet.Length == 0 && InKindheit) { _kern.Ansicht.Vergiss(); if (_z.Neu is { } j) _neu = Entwurf(j); Kindheitsseite(); return; }

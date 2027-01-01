@@ -28,7 +28,7 @@ public sealed partial class Spielwerte
     private NeuerKletterer Entwurf(Entwurfstand s)
     {
         // Mit einer eigenen Startzahl, denn beim Laden darf der Würfel des Spiels nicht weiterlaufen
-        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0; n.Verschleisswurf = s.Verschleiss;
+        var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0 && !FuerKarriere; n.Verschleisswurf = s.Verschleiss;
         n.SetzeHeimat(s.Land, s.Heimat); (n.Alter, n.SherpaGewaehlt, n.Frau, n.Vorname, n.Nachname, n.Aussehen, n.Talent, n.Schwerpunkt, n.Punkte, n.Werte) = (s.Alter, s.Sherpa, s.Frau, s.Vorname, s.Nachname, s.Aussehen, s.Talent, s.Schwerpunkt, s.Punkte, s.Werte.ToArray());
         n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); if (s.Liste.Length > 0) n.Namensliste = s.Liste; (_vorher, _geburtstag, _eigenesGesicht) = (s.Vorher, s.Geburtstag, s.EigenesGesicht); return n;
     }
@@ -55,7 +55,7 @@ public sealed partial class Spielwerte
         if (_z.Profil == _neuNummer) _z.Profil = k.Nummer; _neu = null; _neuNummer = _neuStufe = 0;
     }
 
-    public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); NeuFertig(); return Seitennamen.Team; }
+    public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); if (FuerKarriere) return Einwaende().Count > 0 ? Seitennamen.Charakter : LebensbeginnFertig(); NeuFertig(); return Seitennamen.Team; }
 
     private JsonObject NeuWerte(NeuerSchritt schritt, IEnumerable<JsonNode?>? zeilen = null, bool mitName = false)
     {
@@ -76,11 +76,11 @@ public sealed partial class Spielwerte
     {
         if (_z.Kindheit.Length > 0) return Kinderheimat();
         var n = Neu; var orte = _kern.Anlage.Namen.Orte(n.Land).ToArray(); var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Select(l => l == n.Land ? Landname(l, n.Heimat) : Landname(l, _kern.Anlage.Namen.Orte(l).First())), Stelle(Laender, n.Land)), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), orte.Select(Ortsname), Stelle(orte, n.Heimat)), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Select(a => a.ToString()), Stelle(n.AlterWahl, n.Alter)) };
-        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z, true);
+        if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); if (FuerKarriere) z.AddRange(Karrierezeilen(n)); var o = NeuWerte(NeuerSchritt.Heimat, z, true); if (FuerKarriere && ImKader(n) && (bool)o["kann_weiter"]!) o["grund"] = T("karriere_start.kader"); return o;
     }
     public void HeimatAendern(string zeile, int richtung)
     {
-        if (_z.Kindheit.Length > 0) { KinderheimatAendern(zeile, richtung); return; } var n = Neu; string liste = n.Namensliste;
+        if (_z.Kindheit.Length > 0) { KinderheimatAendern(zeile, richtung); return; } if (KarrierezeileAendern(zeile, richtung)) return; var n = Neu; string liste = n.Namensliste;
         switch (zeile)
         {
             case "land": string land = Naechstes(Laender, n.Land, richtung); n.SetzeHeimat(land, _kern.Anlage.Namen.Orte(land).First()); n.SherpaGewaehlt = false; break;

@@ -146,6 +146,12 @@ public interface ISeitenwerte
     /// <summary>Ja, solange man die Kindheit spielt oder den Jungen dafür baut.</summary>
     bool InKindheit { get; }
     string KindheitBeginnen(bool ganz);
+    /// <summary>Die Karriere ohne Kindheit, oder in derselben Welt mit jemand Neuem weiter (P22, P186). Danach baut man die eigene Figur.</summary>
+    string KarriereBeginnen(bool weiter);
+    /// <summary>Back auf der ersten Seite von New climber.</summary>
+    string NeuAbbrechen();
+    /// <summary>Ist der Tod in der Karriere endgültig (P22)? Gewählt wird es auf der Seite New career.</summary>
+    bool KarriereEndgueltig { get; set; }
     JsonObject Kindheitsseite();
     string KindheitAntwort(int nr);
     /// <summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>

@@ -52,7 +52,32 @@ public sealed record Frist(Fristart Art, DateOnly Bis, bool Erledigt);
 /// <summary>Material, das jemand irgendwo liegen hat (P245).</summary>
 /// <param name="Bei">Der Berg, in dessen Startort es liegt.</param>
 /// <param name="ImMonat">Miete in M.</param>
-public sealed record Lagergut(string Bei, double Kg, double ImMonat, DateOnly BezahltBis);
+public sealed record Lagergut(string Bei, double Kg, double ImMonat, DateOnly BezahltBis)
+{
+    /// <summary>Einzelne eigene Teile, die dort liegen, Kennungen der Modelle (Merkliste 58). Die Regel dazu fehlt noch, bis dahin ist die Liste leer.</summary>
+    public IReadOnlyList<string> Teile { get; init; } = Array.Empty<string>();
+}
+/// <summary>Was es kostet, Eingelagertes ein Jahr länger liegen zu lassen oder heimzuschicken, in M.</summary>
+public sealed record Lagerpreis(int EinJahr, int Heim);
+/// <summary>Zelte, Seile und Kocher einer Expedition in kg: was sie braucht, was dort liegt und was zuhause steht.</summary>
+public sealed record Materialstand(double Braucht, double Dort, double Daheim) { public double Fehlt => Math.Max(0, Braucht - Dort - Daheim); }
+/// <summary>Wie viele Teams zur selben Zeit dürfen.</summary>
+public enum Platzregel : byte { Frei, EinTeamJeSaison, EinTeamJeGruppe, EinTeamZugleich, Abstand }
+/// <summary>Eine Zeit, für die man an einem Berg eine Genehmigung bekommen könnte (Anfrage 109).</summary>
+/// <param name="Saison">fruehjahr, sommer, herbst oder winter.</param>
+/// <param name="AntragBis">Der letzte Tag für den Antrag.</param>
+/// <param name="WerHat">Der Leiter, der den Platz schon hat, sonst 0.</param>
+public sealed record Genehmigungszeit(string Saison, int Jahr, DateOnly Ab, Genehmigungsstand Stand, DateOnly AntragBis, bool ZuSpaet, int WerHat, int SeineFahrt);
+/// <summary>Was es bedeutet, ohne Genehmigung zu gehen (P281 bis P284).</summary>
+/// <param name="Prozent">So wahrscheinlich wird man erwischt.</param>
+/// <param name="AmtProzent">Erzählt man danach davon, greift so oft das Amt durch.</param>
+/// <param name="Nicht">Wer aus dem Team da nicht mitmacht.</param>
+/// <param name="FuerVerein">Im Auftrag eines Vereins macht es niemand.</param>
+public sealed record Heimlichauskunft(int Prozent, int Strafe, int SperreJahre, int AmtProzent, IReadOnlyList<int> Nicht, bool FuerVerein);
+/// <param name="Offen">Was er noch zahlen muss, bevor er wieder darf.</param>
+public sealed record Landsperre(string Land, DateOnly Bis, int Offen);
+/// <summary>Was ein Verein von seinem Leiter hält (P275).</summary>
+public enum Vereinsmeinung : byte { NochNichts, Zufrieden, Unzufrieden, WillNeuen }
 
 /// <summary>Anschluss von Thema 5, Expeditionen (WM4.1 bis WM4.4): Einladungen, große Teams, Genehmigungen, Vereine, Staaten, Firmen und Hochträger.</summary>
 public interface IExpeditionen
@@ -141,6 +166,23 @@ public interface IExpeditionen
     void BebenBeendet(Fahrt f) { }
     /// <summary>Setzt der Staat seine großen Touren an (P83, P187)?</summary>
     bool StaatPlant(int wer) => false;
+
+    // Nur für die Seiten
+    /// <summary>Der Ort, an dem der Anmarsch zu diesem Berg beginnt. Dort wird eingelagert.</summary>
+    string Startort(string ziel) => "";
+    Lagerpreis Lagerpreise(int wer, string bei) => new(0, 0);
+    /// <summary>So viel kg Material steht bei ihm zuhause.</summary>
+    double Zuhause(int wer) => 0;
+    Materialstand Material(int fahrtNr) => new(0, 0, 0);
+    /// <summary>Die nächsten Zeiten, in denen man dort hinaufgeht. Leer, wenn man keine Genehmigung braucht.</summary>
+    IReadOnlyList<Genehmigungszeit> Genehmigungszeiten(int wer, string ziel, int leute, int hoechstens) => Array.Empty<Genehmigungszeit>();
+    Platzregel Platz(string ziel, DateOnly tag) => Platzregel.Frei;
+    Heimlichauskunft OhneGenehmigung(int wer, string ziel, DateOnly tag, IReadOnlyList<int> leute, int fahrtNr) => new(0, 0, 0, 0, Array.Empty<int>(), false);
+    /// <summary>Wo er gerade keine Genehmigung bekommt, weil man ihn erwischt hat.</summary>
+    IReadOnlyList<Landsperre> Sperren(int wer) => Array.Empty<Landsperre>();
+    /// <summary>Länder, die im Augenblick niemanden von dort hereinlassen, deutsche Namen.</summary>
+    IReadOnlyList<string> GeschlosseneLaender(int wer) => Array.Empty<string>();
+    Vereinsmeinung WieZufrieden(int wer) => Vereinsmeinung.NochNichts;
 
     // ---- Bitten ----
     /// <summary>Dieser Expedition fehlt so viel Geld. Vielleicht findet der Leiter Gäste, die mitzahlen (P149, P251).</summary>

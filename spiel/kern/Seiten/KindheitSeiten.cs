@@ -7,14 +7,16 @@ namespace MountainMaster.Kern.Seiten;
 /// <summary>New career: mit der Kindheit anfangen oder gleich mit 18.</summary>
 public sealed class KarriereSeite : WerteSeite
 {
-    public KarriereSeite(Spielkern kern) : base(kern, Seitennamen.Karriere, "New career, wie man anfängt", new Angabe("bereit", Typ.Wahrheit, "nein, wenn beim Start Dateien fehlten"))
+    public KarriereSeite(Spielkern kern) : base(kern, Seitennamen.Karriere, "New career, wie man anfängt", new Angabe("endgueltig", Typ.Wahrheit, "ja, wenn der Tod endgültig ist und das Spiel von selbst speichert (P22)"), new Angabe("bereit", Typ.Wahrheit, "nein, wenn beim Start Dateien fehlten"))
     {
         MitMenue();
         Auswahl("kindheit", "Mit vier Jahren anfangen (Antwort zeige)", _ => W.KindheitBeginnen(true));
         Auswahl("achtzehn", "Gleich mit 18 anfangen (Antwort zeige)", _ => W.KindheitBeginnen(false));
+        Auswahl("erwachsen", "Ohne Kindheit mit 18 bis 23 anfangen, aus jedem Land (Antwort zeige)", _ => W.KarriereBeginnen(false));
+        Auswahl("tod", "Ist der Tod endgültig? (Antwort werte)", d => { W.KarriereEndgueltig = d["endgueltig"]!.GetValue<bool>(); return null; }, new Angabe("endgueltig", Typ.Wahrheit, "ja oder nein"));
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Start);
     }
-    protected override JsonObject Werte() => new() { ["bereit"] = W.Bereit };
+    protected override JsonObject Werte() => new() { ["bereit"] = W.Bereit, ["endgueltig"] = W.KarriereEndgueltig };
 }
 
 /// <summary>Eine Szene der Geschichte mit Bild und höchstens einer Frage, am Ende der Rückblick.</summary>

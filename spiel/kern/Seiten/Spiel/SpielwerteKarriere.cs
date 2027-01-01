@@ -86,7 +86,9 @@ public sealed partial class Spielwerte
     /// <summary>Der Spieler sieht sich die Fahrt nicht an, das Spiel rechnet sie zu Ende.</summary>
     public string KarriereLaufenLassen() { _kern.KarriereBergFern(); return NachDerFahrt(); }
     /// <summary>Wo man nach der Fahrt landet: unterwegs oder schon zuhause.</summary>
-    private string NachDerFahrt() => _kern.Karrierewelt is { Lage: not Lebenslage.Zuhause } ? Karriereseitennamen.Reise : Karriereseitennamen.Zuhause;
+    private string NachDerFahrt() => Karriereende ?? (_kern.Karrierewelt is { Lage: not Lebenslage.Zuhause } ? Karriereseitennamen.Reise : Karriereseitennamen.Zuhause);
+    /// <summary>Wer tot ist oder aufgehört hat, sieht den Rückblick.</summary>
+    private string? Karriereende => _kern.Karrierewelt is { Spieler: not 0 } k && (!k.SpielerLebt || k.Ruhm.Stand(k.Spieler) == Karrierestand.Rente) ? Karriereseitennamen.Ende : null;
 
     /// <summary>Aus der Fahrt wird, was sonst auf den Seiten Wo und wann und Team gewählt wird.</summary>
     private void NimmFahrt(Karrierewelt k, Fahrt f)
@@ -218,7 +220,7 @@ public sealed partial class Spielwerte
     /// </summary>
     public string? KarriereSchritt()
     {
-        if (_z.Fahrt == 0 && !_t.Laeuft && _kern.Karrierewelt is { SpielerLebt: true } zuhause) return Th is { } da && (da.Vorfall is not null || zuhause.Fragen.Offen.Any(f => !da.Gezeigt.Contains(f.Nr))) ? Karriereseitennamen.Frage : null;
+        if (_z.Fahrt == 0 && !_t.Laeuft && _kern.Karrierewelt is { SpielerLebt: true } zuhause) return Karriereseitennamen.Gehoert(_kern.Ablauf.Seite) && Th is { } da && (da.Vorfall is not null || zuhause.Fragen.Offen.Any(f => !da.Gezeigt.Contains(f.Nr))) ? Karriereseitennamen.Frage : null;
         // Die Kunden haben nur so lange Zeit, wie die Führung dauert. Wer dann noch unten wartet, geht heim
         if (_z.Fahrt == Fuehrt) return _t.Laeuft && !_t.Unterwegs && Tourtag >= _t.Beginn.AddDays(_z.Fuehrungstage) ? NachHause() : null;
         if (Kw is not { } k || _z.Fahrt <= 0) return null; if (_t.Laeuft || _kern.Marsch is not null) _kern.KarriereFolgtDemBerg(); if (_t.Unterwegs || _t.Bericht is not null) return null; if (k.SpielerAmBerg?.Nr != _z.Fahrt) return KarriereAbgebrochen();
@@ -248,7 +250,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Bericht ist gelesen. Eine Expedition geht zu Fuß zurück zur Straße, von einer Tour geht man die Tage einfach hinaus.</summary>
     private string NachKarrieretour()
     {
-        if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
+        if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
         bool lebt = !_kern.Koerper(_t.Ich).Tot; if (lebt && f.Art == Fahrtart.Expedition && !Firma && _t.Expedition && _kern.Expedition is not null && _kern.KarriereRueckmarsch() is { } m) { _z.Ergebnis = new Zwischenergebnis { Oben = e.Oben.ToList(), Gipfeltag = e.Gipfeltag, Route = e.Route, NeueRoute = e.NeueRoute, Flaschen = e.Flaschen }; _t = new Tourstand(); return m.Angekommen ? KarriereZurueck() : Karriereseitennamen.Reise; }
         if (Rueckweg() is > 0 and var tage && lebt) Kw!.FolgeDemBerg(Kw.Heute.AddDays(tage)); return KarriereFertig(e);
     }
@@ -320,7 +322,7 @@ public sealed partial class Spielwerte
     /// <summary>Wo es nach dem Laden einer Karriere weitergeht, wenn gerade keine Tour läuft.</summary>
     public string KarriereNachLaden(string gespeichert)
     {
-        if (_t.Bericht is not null) return Seitennamen.Bericht; if (InKarriere && _z.Fahrt > 0 && gespeichert is Seitennamen.Packliste) return gespeichert; var k = _kern.Karrierewelt!; return k.Lage == Lebenslage.Zuhause ? Karriereseitennamen.Menue.Contains(gespeichert) ? gespeichert : Karriereseitennamen.Zuhause : Karriereseitennamen.Reise;
+        if (_t.Bericht is not null) return Seitennamen.Bericht; if (InKarriere && _z.Fahrt > 0 && gespeichert is Seitennamen.Packliste) return gespeichert; if (FuerKarriere && gespeichert is Seitennamen.Heimat or Seitennamen.Aussehen or Seitennamen.Talent or Seitennamen.Charakter) return gespeichert; if (Karriereende is { } ende) return ende; var k = _kern.Karrierewelt!; return k.Lage == Lebenslage.Zuhause ? gespeichert == Karriereseitennamen.Alle || Karriereseitennamen.Menue.Contains(gespeichert) ? gespeichert : Karriereseitennamen.Zuhause : Karriereseitennamen.Reise;
     }
 }
 

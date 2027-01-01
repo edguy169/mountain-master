@@ -133,3 +133,5 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | WM-SEITEN B | Firmenteam an anderen Bergen | Wie viele Kunden und Führer ein Team außerhalb des Everest hat | ANNAHME: Dieselbe Tabelle wie am Everest für dasselbe Jahr | So lassen |
 | 01.01.2027 | WM-SEITEN B | Andere Führer einer Firma | Wie gut sie sind | ANNAHME: Überall so gut, wie die Firma es in der Höhe verlangt (7). Führer aus Nepal sind sehr gute Hochträger | So lassen |
 | 01.01.2027 | WM-SEITEN B | Dauer einer eigenen Expedition | Wie lange sie am Berg bleibt und für wie viele Tage Essen da ist | ANNAHME: Die geplanten Tage, mindestens der Plan des Leiters und die Hälfte dazu, 14 bis 90 Tage, wie bei der einzelnen Tour | So lassen |
+| 01.01.2027 | WM-LEUTE, WM-SEITEN C | Startgeld | Welche Beträge man beim Anfang als Erwachsener wählen kann (P186 nennt keine) | ANNAHME: wie es kommt, 0, 500, 1.000, 2.000, 5.000, 10.000 oder 20.000 M | So lassen |
+| 01.01.2027 | WM-LEUTE, WM-SEITEN C | Zusammen wegfahren | Wie lange und wie weit im Voraus man es planen kann | ANNAHME: 1 bis 30 Tage, bis 26 Wochen voraus | So lassen |

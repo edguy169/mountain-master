@@ -105,7 +105,7 @@ public sealed partial class Spielkern
 
     private Standangaben Angaben(JsonObject stand)
     {
-        if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true };
+        if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true, Endgueltig = KarriereEndgueltig };
         var w = Wahl(stand); int ich = stand["werte"]?["tour"]?["Ich"]?.GetValue<int>() ?? 0;
         return new()
         {
@@ -125,7 +125,7 @@ public sealed partial class Spielkern
     /// <summary>Nach dem Laden steht der passende Modus offen: in der Karriere eine ihrer Seiten, sonst nie eine davon.</summary>
     private void OeffneModus()
     {
-        if (Karrierewelt is not null && !Werte.TourLaeuft && !Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Karriereseitennamen.Zuhause);
-        else if (Karrierewelt is null && Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
+        if (Karrierewelt is not null && !Werte.TourLaeuft && (!Karriereseitennamen.Gehoert(Ablauf.Seite) || !Karrierewelt.SpielerLebt && Ablauf.Seite == Karriereseitennamen.Zuhause)) Ablauf.Geladen(Karrierewelt.SpielerLebt ? Karriereseitennamen.Zuhause : Karriereseitennamen.Ende);
+        else if (Karrierewelt is null && Karriereseitennamen.Gehoert(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
     }
 }

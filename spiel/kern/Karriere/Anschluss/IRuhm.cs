@@ -184,6 +184,8 @@ public interface IRuhm
     int ChronikAnzahl { get; }
     /// <summary>Alle Touren seit 1963, die jemand gemacht hat, das Älteste zuerst (P32).</summary>
     IReadOnlyList<Toureintrag> TourenVon(int wer) => Array.Empty<Toureintrag>();
+    /// <summary>Hat der Spieler von dieser Tour in der Zeitung gelesen (P194)? Danach richtet sich, was in der Geschichte eines anderen steht.</summary>
+    bool KamInDieNews(Toureintrag t) => true;
     /// <summary>Alle Touren seit 1963 an diesem Berg, das Älteste zuerst.</summary>
     IReadOnlyList<Toureintrag> TourenAm(string ziel) => Array.Empty<Toureintrag>();
     /// <summary>Wie viele Seilschaften seit 1963 auf dieser Route waren. Danach richtet sich, was dort steckt (P337).</summary>
