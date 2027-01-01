@@ -433,6 +433,17 @@ Nachgestellt mit `redproto9/lang_laden.py`, 14 Fälle, 2 gleich (Expedition und 
 
 ![](redproto9/bilder/F57_laden_seite.jpg)
 
+### 58. Lange Namen liegen im Rollenfenster übereinander (B)
+Das Spiel lässt 30 Zeichen für Vor- und Nachnamen zu. Mit langen Namen stehen im Fenster „Who is in charge of what?“ sechs Namen ineinander, keiner ist lesbar.
+Die langen Namen sind hier in den Spielstand geschrieben. Selbst eintippen kann man sie auch.
+
+![](redproto9/bilder/F58_rollen_lange_namen.jpg)
+
+### 59. Langer Name läuft aus dem Knopf (C)
+Auf der Routenseite läuft „Let Maximiliano-Wolfgang suggest“ rechts aus dem Knopf und aus dem Bild, „suggest“ fehlt ganz.
+
+![](redproto9/bilder/F59_name_zu_lang.jpg)
+
 ## Verdacht, nicht sicher nachgestellt
 
 Am Everest kam die Frage „You are too ill or too badly hurt to stay at base camp“ (zu krank fürs Basislager), während dahinter noch stand, dass der Kranke in Lager 1 ist. Darunter wird „I carry on“ angeboten, also weitermachen, was zu „zu krank zum Bleiben“ nicht passt. Einmal gesehen.
