@@ -117,3 +117,7 @@ Fragen 1, 2, 3, 4, 6 wie vorgeschlagen, 5 (Amt im Verein abgeben) kommt in den A
 4. Berg: Die Heckmair Route am Eiger steht bei der Beispielfigur auf „easy for you“. Nachsehen, ob die Auskunft stimmt.
 5. Der Monat in einer Einladung wechselt mit der Sprache.
 Keine Einladung in 90 Tagen trotz fünf Freunden: gehört zu Nr 15 in `BERICHT_REDWM.md`.
+
+## Nacharbeit WM-LEUTE geprüft und angenommen (Betreuer, 01.01.2027, 16:45 Uhr)
+
+Entschieden zum Erbe: (1) Der Kredit auf dem Haus geht mit dem Haus an den Erben, nur die anderen Schulden werden vorher bezahlt. (2) Ein Haus und mehrere Kinder: verkaufen und teilen, wie gebaut. (3) Partner ist nur, wer verheiratet ist oder zusammen wohnt. (4) Auto, Bücher und Bilder wie gebaut. Punkt 1 und 3 baut WM-LEUTE mit dem nächsten Auftrag um.
