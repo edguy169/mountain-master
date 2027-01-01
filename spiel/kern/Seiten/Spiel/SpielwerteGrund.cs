@@ -8,7 +8,7 @@ public sealed partial class Spielwerte
 {
     private static readonly string[] Grundtexte = Enum.GetValues<Tagesgrund>().Select(g => "seite.grund_" + Klein(g.ToString())).ToArray();
     private static string Klein(string name) => string.Concat(name.Select((c, i) => char.IsUpper(c) ? (i > 0 ? "_" : "") + char.ToLowerInvariant(c) : c.ToString()));
-    private string Ortsziel(int lager) => lager > Ex!.Letztes ? T("seite.grund_ort_gipfel") : Lagername(lager);
+    private string Ortsziel(int lager) => lager > Ex!.Letztes ? T("seite.grund_ort_gipfel") : Satzlager(lager);
 
     /// <summary>Ein oder zwei Sätze, warum das heute dran ist oder warum heute nichts dran ist.</summary>
     private string Grundtext(Heuteblick b)

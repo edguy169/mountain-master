@@ -34,7 +34,7 @@ public sealed partial class Szenenfolge
 
     public Szenenfolge(Spielkern kern, Bergtour tour, Szenenregeln regeln, Bergnamen namen, int spieler)
     {
-        (_k, _t, _r) = (kern, tour, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, tour.Verlauf.Teilnehmer.Select(t => t.Kletterer)) { Mit = Dabei }; _b = new Beobachter(kern, tour, regeln, spieler);
+        (_k, _t, _r) = (kern, tour, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, tour.Verlauf.Teilnehmer.Select(t => t.Kletterer)) { Mit = Dabei, Lager = feld => tour.Verlauf.Expedition && kern.Expedition is { } x && x.Lager.FindIndex(l => l.Feld == feld) is >= 0 and var nr ? nr : null }; _b = new Beobachter(kern, tour, regeln, spieler);
     }
 
     /// <summary>Wie der Spieler die Tour spielen will (P36). Umschalten geht jederzeit, auch mitten in der Tour.</summary>

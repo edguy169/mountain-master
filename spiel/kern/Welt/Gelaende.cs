@@ -258,6 +258,13 @@ public sealed class Gelaende
 
     /// <summary>Die Höhe, die man dem Spieler nennt. Auf einem Gipfel ist es seine wirkliche, das Feld darunter ist im Modell ein paar Meter niedriger. Sonst hätte derselbe Gipfel zwei Höhen (FIX-13, Fund 97).</summary>
     public double Hoehenangabe(int feld) { foreach (int i in OrteAmFeld(feld)) if (Orte[i] is { Art: "gipfel", Z: > 0 and var z }) return z; return Z[feld]; }
+    private const double LagerlageBis = 120, LagerlageHoehe = 60;
+    /// <summary>Wo ein Lager auf diesem Feld steht, in Worten, die hinter „Lager 2“ passen. Steht das Zelt gleich neben dem Platz der Karte, gilt dessen Name. null, wenn die Karte dort keinen Platz kennt.</summary>
+    /// <remarks>ANNAHME: Bis 120 m daneben und 60 m höher oder tiefer ist es noch derselbe Platz.</remarks>
+    public string? Lagerlage(int feld, bool englisch)
+    {
+if (feld < 0) return null; return OrteInDerNaehe(X[feld], Y[feld], LagerlageBis).Select(n => Orte[n]).Where(o => o.Art == "lager" && o.Lage is not null && Math.Abs(o.Z - Z[feld]) <= LagerlageHoehe).Select(o => englisch ? o.LageEnglisch : o.Lage).FirstOrDefault(l => l is not null);
+    }
     /// <summary>Nummern der Orte (Gipfel, Hütten, Lager ...) auf diesem Feld.</summary>
     public IReadOnlyList<int> OrteAmFeld(int feld) => _orteAmFeld.GetValueOrDefault(feld) ?? Keine;
     /// <summary>Nummern der Orte höchstens so viele Meter entfernt (Luftlinie auf der Karte), der nächste zuerst.</summary>

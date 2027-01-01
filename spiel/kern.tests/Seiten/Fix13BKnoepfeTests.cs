@@ -101,4 +101,18 @@ public static class Fix13BKnoepfeTests
         }
         using (var t = new GanzeTour(3)) { t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_09_yosemite"), ("berg", Spieltest.ElCap)); Ist.Wahr(t.Werte["zeilen"]!.AsArray().All(z => S(z!["id"]) != "traeger"), "wo es keine gibt, fehlt die Zeile"); }
     }
+
+    /// <summary>Merkliste 53: Lager heißen nach ihrer Nummer in der Expedition und dem, was dort ist, auf der Seite, auf der Karte, auf der Packseite und in den Sätzen.</summary>
+    [Pruefung]
+    public static void Merkliste_53_Namen_der_Lager()
+    {
+        foreach (bool everest in new[] { true, false })
+        {
+            using var t = new GanzeTour(3); Spieltest.Stufe = "Elite"; string pack; try { Spieltest.StelleEin(t, everest ? Spieltest.Plaene["everest"] with { Leute = 8 } : Spieltest.Plaene["nose2"]); } finally { Spieltest.Stufe = null; } pack = string.Join(" / ", t.Werte["lager"]!.AsArray().Select(l => S(l!["name"]))); t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+            var saetze = new HashSet<string>(); for (int i = 0; i < (everest ? 14 : 1); i++) { Tage(t, 1); if (t.Kern.Expedition is null || Hier(t) != Seitennamen.Expedition) break; foreach (var z in t.Werte["abend"]!.AsArray()) saetze.Add(S(z)); }
+            if (Hier(t) != Seitennamen.Expedition) { Console.WriteLine("       " + Hier(t)); Ist.Wahr(!everest, "auf der Expeditionsseite"); continue; } string seite = string.Join(" / ", (t.Werte["berg"]!["lager"] as JsonArray ?? new JsonArray()).Select(l => S(l!["name"]))), wand = t.Werte["berg"]!["wand"] is JsonObject w && w["plaetze"] is JsonArray pl ? string.Join(" / ", pl.Select(x => S(x!["name"]))) : ""; Console.WriteLine($"       {pack}\n       {seite}\n       {wand}"); foreach (string s in saetze.Take(8)) Console.WriteLine("       . " + s);
+            Ist.Wahr(System.Text.RegularExpressions.Regex.IsMatch(seite + wand, "Camp \\d, (on|at|in|below|above|under)"), "Lager sagen, wo sie sind"); Ist.Wahr(seite.Length == 0 || seite.Contains("Camp 1", StringComparison.Ordinal), "von unten nach oben gezählt"); string alles = pack + seite + wand + string.Concat(saetze); Ist.Wahr(!alles.Contains(Texte.Beisatz) && !alles.Contains(",,", StringComparison.Ordinal) && !alles.Contains(", .", StringComparison.Ordinal), "ohne Reste"); foreach (string s in saetze.Where(s => s.EndsWith(" is up now.", StringComparison.Ordinal) && s.Count(c => c == ',') > 0)) Ist.Wahr(s.Contains(", is up", StringComparison.Ordinal), "mit Komma: " + s);
+        }
+        Ist.Gleich("Camp 2, below the chimney, is gone.", Texte.MitKomma("Camp 2, below the chimney" + Texte.Beisatz + " is gone."), "mitten im Satz"); Ist.Gleich("to Camp 2, below the chimney.", Texte.MitKomma("to Camp 2, below the chimney" + Texte.Beisatz + "."), "am Ende");
+    }
 }

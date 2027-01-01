@@ -29,11 +29,6 @@ public sealed partial class Spielwerte
     {
         var g = _kern.Gelaende!; int n = -1; double best = double.MaxValue; for (int i = 0; i < f.Count; i++) { double d = f[i] == feld ? 0 : Math.Pow(g.X[f[i]] - g.X[feld], 2) + Math.Pow(g.Y[f[i]] - g.Y[feld], 2) + Math.Pow(g.Z[f[i]] - g.Z[feld], 2); if (d < best) (best, n) = (d, i); } weit = Math.Sqrt(best); return n;
     }
-    /// <summary>In einer Wand heißt ein Lager wie das Band, auf dem es steht, wenn das einen Namen hat.</summary>
-    private string? Bandname(int feld)
-    {
-        if (!MitLagern || _kern.Gelaende is not { } g || !Wand().Wand) return null; var w = Wand(); foreach (var (glied, ort) in w.Baender) if (w.Felder[glied] == feld || g.Orte[ort].Feld == feld) return _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[ort].Name, Englisch); return null;
-    }
 
     /// <param name="ohneLinie">Es ist noch keine Route gewählt, dann sieht man nur den Berg.</param>
     private JsonObject Wandzeichnung(Wandblick w, bool ohneLinie = false)

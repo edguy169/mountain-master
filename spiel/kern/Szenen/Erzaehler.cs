@@ -185,7 +185,7 @@ public sealed class Erzaehler
     public string Text(Satz s)
     {
         string roh = _k.Texte.Hole(s.Schluessel); bool englisch = _k.Texte.IstEnglisch(s.Schluessel);
-        return Luecke.Replace(roh, m =>
+        return Texte.MitKomma(Luecke.Replace(roh, m =>
         {
             string wert = m.Groups[1].Value switch
             {
@@ -193,19 +193,22 @@ public sealed class Erzaehler
             };
             // Am Anfang eines Satzes steht ein großer Buchstabe
             int i = m.Index - 1; while (i >= 0 && (roh[i] == ' ' || roh[i] == '"' || roh[i] == '“')) i--; return (i < 0 || roh[i] is '.' or '!' or '?' or ':') && wert.Length > 0 ? char.ToUpper(wert[0], CultureInfo.InvariantCulture) + wert[1..] : wert;
-        });
+        }));
     }
 
     /// <summary>Der Vorname, bei zwei Leuten mit demselben Vornamen der ganze.</summary>
     public string Name(int wer) { if (_k.Kartei.Finde(wer) is not { } k) return "?"; foreach (int l in _leute) if (l != wer && _k.Kartei.Finde(l)?.Vorname == k.Vorname) return k.Name; return k.Vorname; }
 
     /// <summary>In einer Expedition: Welches Lager steht an diesem Feld? 0 ist das Basislager.</summary>
-    internal Func<int, int?>? Lager { get; init; }
+    internal Func<int, int?>? Lager { get; set; }
     /// <summary>Name des Orts. Ohne Namen nennt er die Höhe.</summary>
     public string Ortsname(int ort, bool? englisch = null)
     {
-        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - g.Orte[ort].Feld;
-        if (Lager?.Invoke(-1 - ort) is { } lager) return lager > 0 && g.Wand[-1 - ort] > 0 && g.OrteAmFeld(-1 - ort).Where(o => g.Orte[o].Art == "lager").Select(o => _namen.OrtImSatz(g.Ordner, g.Orte[o].Name, en)).FirstOrDefault(n => n is not null) is { } band ? band : lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
+        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
+        // Ein Lager heißt nach seiner Nummer in dieser Expedition, dahinter steht, wo es ist (Merkliste 53). Der Platz selbst hat keine Nummer
+        if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + wo + Texte.Beisatz : "");
+        if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", lage));
+        if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - feld;
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
     public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Werte.Tourort?.Linie is { Eigene: true } l && (l.Umgeht.Length > 0 ? l.Umgeht : l.GleichWie) is { Length: > 0 } wie && _k.Gelaende.Route(wie) is { } fast ? _namen.RouteImSatz(_k.Gelaende.Ordner, fast, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Texte.HoleIn(en, "szene.eigene_linie"); }

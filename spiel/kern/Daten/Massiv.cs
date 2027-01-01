@@ -235,7 +235,7 @@ public sealed partial class Massiv : IDisposable
         else
             Orte = o.EnumerateArray().Select((e, i) => new Bergort(i, Text(e, "art") ?? "ort", Text(e, "name") ?? "", Komma(e, "x") ?? 0, Komma(e, "y") ?? 0, Komma(e, "z") ?? 0,
                 Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"),
-                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false, (Text(e, "geschichte") ?? Text(e, "name")) is { } alt && alt.Split(" | ").All(n => Jahreszahl.IsMatch(Klammern.Replace(n, ""))))).ToArray();
+                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false, (Text(e, "geschichte") ?? Text(e, "name")) is { } alt && alt.Split(" | ").All(n => Jahreszahl.IsMatch(Klammern.Replace(n, ""))), Text(e, "lage"), Text(e, "lage_en"))).ToArray();
         return true;
     }
 
