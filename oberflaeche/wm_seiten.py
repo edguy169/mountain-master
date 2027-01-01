@@ -2,8 +2,9 @@
 Schreibt entwurf_html/W_NAME.dc.html und NAME.png (1600 mal 900), alles ohne Netz. Meldet, was überläuft.
 Beispiele aus einer Karriere: Toni Berger, München, 1963 bis 1974. Die Angaben kommen aus einem Lauf des Kerns oder aus dem Konzept."""
 import sys,os,re,math
+HIER=os.path.dirname(os.path.abspath(__file__));os.chdir(HIER)
 from bau import *
-HIER=os.path.dirname(os.path.abspath(__file__));G='#A9B4BB';HELL='#F3F1EA';ROT='#E08A78';SERIF="'Noto Serif CJK SC','Old Standard TT',serif"
+G='#A9B4BB';HELL='#F3F1EA';ROT='#E08A78';SERIF="'Noto Serif CJK SC','Old Standard TT',serif"
 INK='#23221E';INK2='#45423A';WARNP='#8A4B12';OKP='#3F6B35'
 I.update(zu='<path d="M19 12H7M11 7l-5 5 5 5"/>',kreuz='<path d="M6 6l12 12M18 6 6 18"/>',brief_='<rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m4 7 8 6 8-6"/>',uhr='<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>')
 BILD={'Toni':'z_toni','Hans':'z_hans','Werner':'z_werner','Anna':'z_anna','Sepp':'z_sepp','Lisl':'z_lisl','Mairhofer':'p_mairhofer','Schober':'p_schober','Dürnberger':'p_duernberger','Schelker':'p_schelker','Lüscher':'p_luescher','Lehner':'p_lehner','Moreschi':'p_moreschi','Huber':'p_huber','Pivetti':'p_pivetti','Hilliard':'p_hilliard','Norbu':'p_norbu','Hertaud':'p_hertaud','Compagni':'p_compagni','Caselli':'p_caselli','Dyer':'p_dyer','Bandon':'p_bandon','Lercher':'p_lercher'}
