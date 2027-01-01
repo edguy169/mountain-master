@@ -854,3 +854,13 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 - `IZeit`: `ZeigeBerg`, `HatKarte`, `KarteVon`, `NachVersuch`. `IFern`: `Felder`, `Hoehen`. `ISeiten`: `BringtHeim`. `IExpeditionen`: `FirmaVonSelbst`.
 - `window.Berg3D.foto({ordner, nebenan, ziel, route, felder})` gibt das aufgeklebte Foto als Bildadresse, ohne Schilder und Farben. Jedes Bild wird nur einmal gezeichnet.
 - Für Proben: `!karriere heim`, `tour`, `expedition`, `fuehrer` oder `firma` an den Kern stellt die Welt dorthin (`kern.tests/Seiten/Karrierestart.cs`), Probe im Browser mit `probe_oberflaeche.py --nur karriere_`.
+
+## World Mode, wer welche Seite baut (01.01.2027)
+
+| Was | Wo | Wer |
+|---|---|---|
+| **Porträtfarben (fertig).** Der Grund hinter jedem Kopf und das Wort daneben kommen aus einer Stelle, `kern/Koerper/Zustandsbild.cs`. In einer Karriereseite `Gesicht(wer)` für den Kopf und `Zustand(wer)` für das Wort (text und art) nehmen, nie selbst eine Farbe wählen. Auch in `kopf.zustand` steht es für die eigene Figur | `Karriereseiten.cs`, `Zustandstext.cs` | S6 |
+| **Gemeinsamer Rahmen** (Leiste oben, Menü links) | `seiten_karriere.js`, `karriere.css` | WM-ZEIT, S6 und WM-LEUTE bauen darin nur den Inhalt |
+| Ausrüstung, Woche, Arbeit und Geld, Wohnung, Familie, Post, Kalender, Zeitung, Genehmigungen, Expedition leiten, Verein, Hall of Fame, Mentoren, Welt, Berg mit Geschichte | `kern/Seiten/Karriere/` | S6 |
+| Zuhause, Fragen, Planung, Reise, zum Berg | | WM-ZEIT |
+| Kletterer, Geschichte, Tagebuch, Karriereende | | WM-LEUTE |

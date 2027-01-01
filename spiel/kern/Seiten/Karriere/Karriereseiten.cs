@@ -37,7 +37,7 @@ public abstract class Karriereseite : WerteSeite
     }
 
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
-        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
+        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
     protected sealed override JsonObject Werte()
     {
@@ -56,7 +56,7 @@ public abstract class Karriereseite : WerteSeite
         {
             ["datum"] = F.Tag(K.Heute), ["ort"] = ich is null ? "" : Wo(ich), ["geld"] = ich is { Lebt: true } ? T("karriere_zuhause.geld", ("m", F.Zahl(K.Geld.Konto(ich.Nummer)))) : "",
             ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["frei"] = ich is { Lebt: true } && K.SpielerAmBerg is null },
-            ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["lage"] = K.Lage.ToString().ToLowerInvariant(),
+            ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Name })), ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
             ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung)).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Kern.Texte.Hole(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
@@ -73,7 +73,14 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Der Name einer Person, leer bei 0.</summary>
     protected string NameVon(int wer) => K.Bestand.Finde(wer)?.Name ?? "";
     protected string Land(Mensch p) => Kern.Texte.Hole(Bezeichnungen.Laender[p.Kletterer.Land]);
-    protected JsonObject Gesicht(int wer) { var p = K.Bestand[wer]; return _ablauf.Koepfe(Kern).Kopf(Kern.Bild(p.Kletterer, p.Todestag ?? K.Heute), wer); }
+    /// <summary>Der Kopf einer Person. Der Grund dahinter zeigt, wie es ihr geht (Merkliste 56).</summary>
+    protected JsonObject Gesicht(int wer)
+    {
+        var p = K.Bestand[wer]; var k = p.Lebt ? K.Leute.KoerperAmBerg(wer) : null;
+        return _ablauf.Koepfe(Kern).Kopf(Kern.Bild(p.Kletterer, p.Todestag ?? K.Heute, k is null ? null : new Befinden(0, (int)k.Energie, (int)(k.Verfassung / 25) * 25, Koerperregeln.Schlimmste(k) >= Stufe.Schwer)), Zustandsbild.Farbe(k, !p.Lebt));
+    }
+    /// <summary>Das Wort neben dem Kopf, text und art (ok oder achtung).</summary>
+    protected JsonObject Zustand(int wer) => K.Bestand[wer].Lebt ? Zustandstext.Von(Kern.Texte, K.Leute.KoerperAmBerg(wer)) : Zustandstext.Tot(Kern.Texte);
 
     /// <summary>Eine Fahrt, wie sie auf mehreren Seiten steht.</summary>
     protected JsonObject FahrtWerte(Fahrt f) => new()

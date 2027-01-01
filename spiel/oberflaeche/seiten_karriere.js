@@ -18,7 +18,7 @@
       ]),
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
-          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld),
+          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
           h('div', '.rechtsoben', null, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
             h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),

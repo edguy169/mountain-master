@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     {
         var a = _kern.Anlage; if (!a.GibtGesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht)) return new JsonObject(); var codes = n.Eigenschaften.Select(a.Eigenschaften.Finde).Where(e => e is not null).ToList(); long zahl = a.Gesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht).Zahl;
         var k = new Kletterer { Vorname = n.Vorname, Nachname = n.Nachname, Frau = n.Frau, Geburtstag = new DateOnly(_z.Jahr - n.Alter, 1, 1), Land = n.Land, Heimat = n.Heimat, Namensliste = n.Namensliste, Eigenschaften = codes.Select(e => e!.Nr).ToList(), Zahl = zahl, Wahl = n.Aussehen, Entstanden = _z.Jahr }; if (BehaeltGesicht(n)) { var g = K(_neuNummer); zahl = k.Zahl = g.Zahl; k.Wahl = null; } k.Miene = a.Gesichter.Miene(zahl, codes.Select(e => e!.Code).ToList(), Gesichter.Jahrzehnt(_z.Jahr));
-        return _kopf.Kopf(_kern.Bild(k, Anfang), _neuNummer);
+        return _kopf.Kopf(_kern.Bild(k, Anfang), Zustandsfarbe.Gruen);
     }
 
     // ---- Heimat ---------------------------------------------------------------------------------------------------------------------

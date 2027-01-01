@@ -78,11 +78,11 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>
     private string Landname(string land, string ort) => land != "GERMAN" || _z.Jahr > LetztesGeteiltesJahr ? T(Bezeichnungen.Laender[land]) : T(ort == "Dresden" || ort.Contains("SAXON_SWITZERLAND", StringComparison.Ordinal) ? "seite.land_ddr" : "seite.land_brd");
 
-    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute.AddYears(-JahreFrueher), koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), k.Nummer);
+    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute.AddYears(-JahreFrueher), koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), Zustandsbild.Farbe(koerper, koerper is not null && _kern.Verschollene.Verschwunden.Any(v => v.Nummer == k.Nummer)));
     private static readonly int[] Tagestufen = { 0, 2, 5, 10, 18, 30, 45, 60, 80 };
     /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
     private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
-    private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft ? _kern.Koerper(nummer) : null) : new JsonObject();
+    private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft || _t.Bericht is not null ? _kern.Koerper(nummer) : null) : new JsonObject();
     /// <summary>Ein Wert, wie er am Berg zählt. Senkt ihn das Alter, steht gleich der niedrigere da, bei Fels und Eis nur für steile Wände, und nur wenn er so etwas überhaupt klettert.</summary>
     private string Koennenswert(Faehigkeit f, int wert, int alter, IReadOnlyList<Dauerschaden> verschleiss)
     {
