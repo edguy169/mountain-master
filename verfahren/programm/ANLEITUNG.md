@@ -60,6 +60,9 @@ Am Ende des Baus steht „ZU STEIL“, wo eine Linie mindestens 25 Grad steiler 
 
 **Stellen, die nach Menschen heißen (KARTEN-S 7).** Danach läuft `../menschenstellen.py`. Neue Stelle: eine Zeile in `../stellen/menschen.txt`, dann `python3 ../menschenstellen.py richte ORDNER` und `python3 ../menschenstellen.py pruefe`. Auch nach `routen_nachtragen.py` noch einmal laufen lassen. Meldet die Prüfung einen Namen, der kein Mensch ist, kommt er in `../stellen/keine_menschen.txt`. Haben sich auf einer Karte nur Namen geändert, genügt für das Etappenblatt `etappen KARTE --stand`.
 
+## Nur Lawinen und Eisschlag neu rechnen (seit 01.01.2027)
+`python3 verfahren/gefahr_neu.py rechne ORDNER` rechnet auf einer fertigen Karte nur die Gefahr von oben neu, ohne Höhen zu laden. Felder, Nummern, Routen und Lager bleiben. `--probe` schreibt nichts. Fertige Karten (`gefahr_stand` in `massiv.json`) überspringt es. Kommt ein Eisabbruch in die Konfig (`eisbrueche`), vorher `felder.mmf` und `massiv.json` aus dem Stand vor KARTEN-S 8 holen (Kartenprojekt, `git checkout 0f60ef34 -- ORDNER/felder.mmf ORDNER/massiv.json`), dann rechnen. `pruefe` prüft alle Karten. Große Karten einzeln, sonst reicht der Speicher nicht. Danach die Etappenblätter.
+
 ## Neu bauen ohne Schlüssel und ohne Höhenquellen (seit 31.12.2026)
 Eine fertige Karte trägt ihre Höhen im vollen Raster bei sich. `MM_AUS_KARTE=1 python3 karte.py KARTE` baut sie daraus neu, mit demselben Gitter und derselben Grenze (`aus_karte.py`). Bei Karten mit NASA-Höhen geschieht das von selbst, wenn der Schlüssel fehlt. Nach einem Neubau noch einmal `routen_nachtragen.py`, `pendel_frei.py` und `karten_eichen.py richte`, wenn die Karte dort Einträge hat, danach `stellen.py`.
 
