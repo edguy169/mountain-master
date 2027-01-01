@@ -70,6 +70,31 @@ public static class DatenTests
         }
         Console.WriteLine($"       {karten} Karten, {lager} Lagerplätze"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
     }
+    /// <summary>KARTEN-S 7: Eine Stelle, die erst ab 1963 nach jemandem heißt, hat einen Namen nach der Lage in beiden Sprachen und ein Muster für einen neuen Namen, und wer eine Stelle im Namen trägt, zeigt auf sie. Die genaue Prüfung mit der Liste ist verfahren/menschenstellen.py pruefe.</summary>
+    [Pruefung]
+    public static void Stellen_mit_Menschennamen_haben_ihr_Jahr_und_einen_Namen_davor()
+    {
+        var falsch = new List<string>(); int stellen = 0, davor = 0, verweise = 0, muster = 0;
+        foreach (string verzeichnis in Karten())
+        {
+            string karte = Path.GetFileName(verzeichnis); using var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "orte.json"))); var orte = d.RootElement.EnumerateArray().ToArray();
+            string? T(System.Text.Json.JsonElement e, string f) => e.TryGetProperty(f, out var t) ? t.GetString() : null;
+            void Eigen(System.Text.Json.JsonElement e, string name, bool mitMuster)
+            {
+                if (!e.TryGetProperty("name_ab", out var ab)) return; stellen++; if (ab.GetInt32() is < 1780 or > 2030) falsch.Add($"{karte}: {name} seit {ab}"); if (ab.GetInt32() < 1963) return; davor++;
+                if (string.IsNullOrEmpty(T(e, "name_lage")) || string.IsNullOrEmpty(T(e, "name_lage_en"))) falsch.Add($"{karte}: {name} ohne Namen nach der Lage"); if (mitMuster && !e.TryGetProperty("name_art", out _)) falsch.Add($"{karte}: {name} ohne Muster");
+            }
+            void Muster(System.Text.Json.JsonElement e, string name) { if (!e.TryGetProperty("name_art", out var a)) return; muster++; foreach (string s in new[] { "de", "en" }) if (T(a, s)?.Contains("{Name}") != true) falsch.Add($"{karte}: {name}, Muster {s} ohne Platz für den Namen"); }
+            void Verweis(System.Text.Json.JsonElement e, string name)
+            {
+                if (!e.TryGetProperty("an_stelle", out var s)) return; verweise++; if (T(s, "text")?.Contains("{Stelle}") != true) falsch.Add($"{karte}: {name} ohne Wendung"); else if (!name.Contains(T(s, "text")!.Split('{')[0])) falsch.Add($"{karte}: {name} passt nicht zur Wendung");
+                if (s.GetProperty("ort") is { ValueKind: System.Text.Json.JsonValueKind.Number } n) { if (n.GetInt32() >= orte.Length || !orte[n.GetInt32()].TryGetProperty("name_ab", out _)) falsch.Add($"{karte}: {name} zeigt auf keine Stelle"); } else { Eigen(s, name, true); Muster(s, name); if (!s.TryGetProperty("name_ab", out _)) falsch.Add($"{karte}: {name} ohne Jahr"); }
+            }
+            foreach (var o in orte) { string name = T(o, "name")!; Eigen(o, name, false); Muster(o, name); Verweis(o, name); }
+            using var r = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "routen.json"))); foreach (var route in r.RootElement.EnumerateArray()) foreach (string liste in new[] { "abschnitte", "wegpunkte" }) if (route.TryGetProperty(liste, out var l) && l.ValueKind == System.Text.Json.JsonValueKind.Array) foreach (var a in l.EnumerateArray()) if (T(a, "name") is { } name) { Muster(a, name); Verweis(a, name); }
+        }
+        Console.WriteLine($"       {stellen} Angaben mit Jahr, davon {davor} ab 1963, {verweise} Verweise, {muster} Muster"); Ist.Wahr(stellen == 0 || davor > 0, "auch Stellen ab 1963"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
+    }
     /// <summary>Keine Route ist älter als die Erstbesteigung ihres Gipfels (FIX-13 E, Fund 111), und jede Kennung gibt es einmal (Fund 106). Nennt die Recherche doch ein früheres Jahr, steht der Grund im Eintrag.</summary>
     [Pruefung]
     public static void Erstbesteigung_ist_nie_juenger_als_eine_Route_und_jede_Kennung_gibt_es_einmal()

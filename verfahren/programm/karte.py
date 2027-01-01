@@ -48,6 +48,7 @@ class Karte:
         s.lauf('angaben',['../karten_angaben.py',s.K['ordner'],'--projekt',MASSIVE],900,False)      # unbekannter Verlauf, Baujahre jüngerer Hütten (KARTEN-S 5)
         s.lauf('wanderwege',['../wanderwege.py','richte',s.K['ordner'],'--projekt',MASSIVE],1800,False)      # auf einem Weg geht man, man klettert nicht (FIX-13 E)
         for w in('gipfelnamen','doppelte_orte','lagernamen','ortsnamen_pruefen'):s.lauf(w,['../%s.py'%w,s.K['ordner'],'--projekt',MASSIVE],900,False)      # jeder Ort einmal, Lagerplätze heißen nach dem Ort (KARTEN-S 6)
+        s.lauf('menschenstellen',['../menschenstellen.py','richte',s.K['ordner']],900,False)      # Stellen, die nach Menschen heißen, mit Jahr und Namen nach der Lage (KARTEN-S 7)
         t=open(s.A+'ortsnamen_pruefen.log',errors='replace').read().strip().split('\n');s.sag('Ortsnamen:',' / '.join(t[-6:])[:600]);return True
     def pruefen(s):
         r={}

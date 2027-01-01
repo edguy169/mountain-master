@@ -3,7 +3,7 @@ using System.Text.Json.Nodes;
 namespace MountainMaster.Kern.Seiten;
 
 /// <summary>Was das Spiel selbst fragt. Es geht dabei immer um den einen Spielstand.</summary>
-public enum Rueckfragenart { Beenden, BeendenOhneSpeichern, NichtGespeichert, LosgehenErsetzt, SpeichernErsetzt }
+public enum Rueckfragenart { Beenden, BeendenOhneSpeichern, NichtGespeichert, LosgehenErsetzt, SpeichernErsetzt, LadenVerwirft }
 
 public enum Rueckfragenantwort { SpeichernUndBeenden, OhneSpeichernBeenden, NochEinmal, Ersetzen, Weiterspielen, Zurueck }
 
@@ -54,6 +54,7 @@ public sealed class RueckfrageSeite : WerteSeite
         string text = f.Art switch
         {
             Rueckfragenart.LosgehenErsetzt or Rueckfragenart.SpeichernErsetzt => T("seite.rueckfrage_ersetzt"),
+            Rueckfragenart.LadenVerwirft => T("seite.rueckfrage_laden_text"),
             Rueckfragenart.Beenden => Kern.AndereTourGespeichert ? T("seite.rueckfrage_ersetzt") : "",
             _ => Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
         };
@@ -63,6 +64,7 @@ public sealed class RueckfrageSeite : WerteSeite
             {
                 Rueckfragenart.Beenden => T("seite.rueckfrage_beenden"),
                 Rueckfragenart.BeendenOhneSpeichern or Rueckfragenart.NichtGespeichert => T("seite.rueckfrage_nicht_gespeichert"),
+                Rueckfragenart.LadenVerwirft => T("seite.rueckfrage_laden"),
                 _ => T("seite.rueckfrage_andere_tour"),
             },
             ["text"] = text,
@@ -71,7 +73,7 @@ public sealed class RueckfrageSeite : WerteSeite
                 Rueckfragenantwort.SpeichernUndBeenden => T(f.Art == Rueckfragenart.Beenden ? "seite.rueckfrage_speichern_beenden" : "seite.rueckfrage_noch_einmal"),
                 Rueckfragenantwort.OhneSpeichernBeenden => T("seite.rueckfrage_ohne_speichern"),
                 Rueckfragenantwort.NochEinmal => T("seite.rueckfrage_noch_einmal"),
-                Rueckfragenantwort.Ersetzen => T(f.Art == Rueckfragenart.LosgehenErsetzt ? "seite.packliste_los" : "seite.rueckfrage_trotzdem"),
+                Rueckfragenantwort.Ersetzen => T(f.Art == Rueckfragenart.LadenVerwirft ? "seite.menue_laden" : f.Art == Rueckfragenart.LosgehenErsetzt ? "seite.packliste_los" : "seite.rueckfrage_trotzdem"),
                 Rueckfragenantwort.Weiterspielen => T("seite.rueckfrage_weiterspielen"),
                 _ => T("allgemein.zurueck"),
             })).ToArray()),

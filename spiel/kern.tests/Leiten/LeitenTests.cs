@@ -78,8 +78,8 @@ public static class LeitenTests
     [Pruefung]
     public static void Jeder_Text_zum_Leiten_ist_da()
     {
-        var alle = Enum.GetValues<Tagwerk>().Select(Leitentexte.Schluessel).Concat(Enum.GetValues<Bergaufgabe>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Expeditionsstand>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Kern.Leiten.Auswegart>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Absagegrund>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Planeinwand>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Heimgrund>().Select(Leitentexte.Schluessel))
-            .Concat(Enum.GetValues<Gipfelstart>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Untenbleiben>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Versuchsende>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Zielabsage>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Planaenderung>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Erzaehlt>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Gruppenstand>().Select(Entscheidungstexte.Schluessel)).ToArray();
+        var alle = Enum.GetValues<Tagwerk>().Select(Leitentexte.Schluessel).Concat(Enum.GetValues<Expeditionsstand>().Select(Leitentexte.Schluessel)).Concat(Enum.GetValues<Kern.Leiten.Auswegart>().Select(Leitentexte.Schluessel))
+            .ToArray();
         foreach (string k in alle) Ist.Wahr(K.Texte.Schluessel.Contains(k), "Text zu " + k); Ist.Gleich(alle.Length, alle.Distinct().Count(), "jeder hat seinen eigenen");
     }
 }

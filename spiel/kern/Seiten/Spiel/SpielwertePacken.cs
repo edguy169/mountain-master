@@ -36,10 +36,17 @@ public sealed partial class Spielwerte
         int tage = MitLagern ? 0 : Esstage(leute, p); if (!MitLagern) foreach (var x in packs) x.Add(new Packstueck { Teil = Essen, Menge = tage, Kg = tage * ration });
         var kann = Kann(leute, hoch); foreach (var x in gemeinsam.OrderByDescending(x => x.Kg)) packs[Enumerable.Range(0, n).MinBy(i => (packs[i].Sum(y => y.Kg) + x.Kg) / kann[i])].Add(x);
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
-        packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
+        packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = MitLagern ? p.Naechte : Naechte(Planlinie); _z.GepacktFuer = Packschluessel;
     }
     private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); _esstageFuer = Packschluessel; return _esstage; }
     private int _esstage; private string? _esstageFuer;
+    private readonly Dictionary<string, int> _naechte = new(StringComparer.Ordinal);
+    private int Naechte(Planlinie l)
+    {
+        string s = Packschluessel + "|" + Anfang.DayNumber + "|" + _t.Laeuft + "|" + (l.Eigene ? string.Join(',', l.Felder) : l.Route); if (_naechte.TryGetValue(s, out int n)) return n; if (_naechte.Count > 60) _naechte.Clear();
+        var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(l)); return _naechte[s] = Math.Max(Kindernaechte, _kern.NaechteFuerSpieler(_z.Teams[0].Leute.Select(K).ToArray(), auf, ab, Anfang, _z.Frei));
+    }
+    public int? Naechteplan(string route) => MitLagern || !Betritt() || _z.Teams[0].Leute.Count == 0 ? null : Naechte(_z.Frei && FreieLinie(route) is { } frei ? frei : new Planlinie { Route = route, Gegend = _z.Gebiet, Ziel = _z.Berg });
     /// <summary>Was die eigene Figur für diese Linie, dieses Team und diese Zeit für nötig hält, und wie hoch es hinaufgeht.</summary>
     private (Packergebnis Liste, double Hoch) Bedarf()
     {

@@ -239,10 +239,18 @@ public sealed partial class Spielwerte
 
     private Phase[] Abenteueraussichten(Kern.Abenteuer.Abenteuer t, int tage) => _kern.AbenteuerVorhersage.Fuer(t.Wetter.Zone, t.Heute, tage, Wetterquelle.NurHimmel, _kern.Koerper(_t.Ich).Koennen(Faehigkeit.Risiko)).ToArray();
 
+    /// <summary>Höchstens so viele Sätze wie am Berg, das Wichtigste zuerst ausgesucht und nichts doppelt (FIX-13, Fund 126). Alles steht weiter im Tagebuch.</summary>
+    private Abenteuersatz[] Tagessaetze(Abenteuerkarte k)
+    {
+        var r = _kern.Szenenregeln; var alle = As.Tagebuch.Skip(As.Szene).ToList(); var da = new HashSet<string>(StringComparer.Ordinal);
+        int Wichtig(Abenteuersatz s) => r.IstNotfall(s.Kennung) ? 0 : r.IstSzene(s.Kennung) ? 1 : Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung) ? 3 : 2;
+        var nimmt = alle.Select((s, i) => (s, i)).OrderBy(x => Wichtig(x.s)).ThenByDescending(x => x.i).Where(x => da.Add(Abenteuererzaehler.Lies(_kern, k, x.s))).Take(r.Saetze).OrderBy(x => x.i).Select(x => x.s).ToArray(); return nimmt;
+    }
+
     public JsonObject Abenteuerseite()
     {
         if (Ab is not { } t) return new JsonObject { ["leiste"] = new JsonObject(), ["relief"] = new JsonObject(), ["titel"] = "", ["notfall"] = false, ["text"] = new JsonArray(), ["zitate"] = new JsonArray(), ["frage"] = "", ["wahl"] = new JsonArray(), ["sonst"] = new JsonArray(), ["kann_weiter"] = false, ["ende"] = false, ["leute"] = new JsonArray(), ["vorraete"] = new JsonArray(), ["wetter"] = new JsonArray(), ["zeilen"] = new JsonArray() };
-        var g = Meine(t); var k = t.Karte; bool ende = Vorbei(t); var f = t.Frage; var still = As.Tagebuch.Count > As.Szene || f is not null ? Array.Empty<string>() : new[] { T(g.Heute switch { Abenteuertat.Aussitzen => "seite.abenteuer_still_sturm", Abenteuertat.Warten => "seite.abenteuer_still_warten", _ => "seite.abenteuer_still" }) }; var saetze = As.Tagebuch.Skip(As.Szene).ToArray(); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - g.Km) < .5); double hoehe = k.Hoehe(g.Km); bool wueste = t.Angabe.Art == Abenteuerart.Wueste;
+        var g = Meine(t); var k = t.Karte; bool ende = Vorbei(t); var f = t.Frage; var still = As.Tagebuch.Count > As.Szene || f is not null ? Array.Empty<string>() : new[] { T(g.Heute switch { Abenteuertat.Aussitzen => "seite.abenteuer_still_sturm", Abenteuertat.Warten => "seite.abenteuer_still_warten", _ => "seite.abenteuer_still" }) }; var saetze = Tagessaetze(k); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - g.Km) < .5); double hoehe = k.Hoehe(g.Km); bool wueste = t.Angabe.Art == Abenteuerart.Wueste;
         var vor = new List<JsonNode?> { Paar(T("seite.berg_essen"), Tage((int)Math.Floor(t.EssenTage(g))), t.EssenTage(g) < 2 ? "achtung" : "") }; if (wueste) vor.Add(Paar(T("seite.proviant_wasser"), Tage((int)Math.Floor(t.WasserTage(g))), t.WasserTage(g) < 1 ? "achtung" : "")); if (g.Kamele > 0) vor.Add(Paar(T("seite.proviant_kamele"), g.Kamele.ToString(Fest))); vor.Add(Paar(T("seite.spiel_vor_medizin"), g.Medizin.ToString(Fest)));
         if (!ende) { double bis = t.EssenBeiKm(g); if (t.Angabe.Doerfer != Doerfer.JedeWoche && Math.Abs(bis - g.Km) > .5) vor.Add(Paar(T("seite.proviant_naechstes"), T("seite.abenteuer_noch", ("strecke", Fmt.Strecke(Math.Abs(bis - g.Km)))))); double an = t.Anteil(g, k.AbschnittBei(g.Km), hoehe), kg = t.LastKg(g) / Math.Max(1, g.Lebende.Count()); if (kg >= .5) vor.Add(Paar(T("seite.proviant_jeder"), Fmt.Gewicht(kg), an > 1 ? "achtung" : "")); }
         var zeilen = new List<JsonNode?> { Zeile("rationen", "seite.abenteuer_rationen", T(g.Einteilung switch { Einteilung.Voll => "seite.abenteuer_rationen_voll", Einteilung.Halb => "seite.abenteuer_rationen_halb", _ => "seite.abenteuer_rationen_selbst" })) }; if (HatWasser(k, _kern.Abenteuerregeln.Gefahr)) zeilen.Add(Zeile("wasser", "seite.abenteuer_wasser", Wasserwort(t.Wasserwahl)));

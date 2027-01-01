@@ -130,6 +130,12 @@ public sealed class Wertregeln
     /// <summary>Zuschlag für die Art der Expedition, für Rang 2 bis 4 erst an hohen Bergen.</summary>
     public double RangMal(int rang, double hoehe) => rang <= 4 && hoehe < RangAbM ? 1 : Rang[rang - 1];
 
+    /// <summary>Von wann bis wann ein Gipfeltag als Winter zählt, im nächsten Winter ab diesem Tag. Nichts in den Tropen.</summary>
+    public (DateOnly Von, DateOnly Bis)? Winterzeit(DateOnly ab, double breite)
+    {
+        if (Math.Abs(breite) <= _tropen) return null; var bis = ab; while (!IstWinter(bis, breite)) bis = bis.AddDays(1); var von = bis; while (IstWinter(von.AddDays(-1), breite)) von = von.AddDays(-1); while (IstWinter(bis.AddDays(1), breite)) bis = bis.AddDays(1); return (von, bis);
+    }
+
     /// <summary>Zählt dieser Gipfeltag als Winterbegehung (P246)? In den Tropen nie.</summary>
     public bool IstWinter(DateOnly tag, double breite)
     {

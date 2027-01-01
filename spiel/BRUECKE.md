@@ -442,7 +442,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung) | keine |
 | `ordner` | Den Ordner mit den Spielständen aufmachen (keine Antwort) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
@@ -596,7 +596,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name) |
+| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name), `meldung` (text, fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)) |
 
 Die Seite schickt als Auswahl
 
@@ -739,7 +739,6 @@ Der Kern liefert
 |---|---|---|
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein), `text` (text, fertiger Satz für den Spieler) |
 
-
 ## Absprachen zwischen den Chats
 
 | Datum | Von | An | Worum es geht |
@@ -795,8 +794,7 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | S6 | Ein Alleingang ohne Seil beginnt jetzt, wenn es dämmert. Der Auftrag sagt: Wer eine andere Zeit will, stellt sie ein. Der Kern kann das (`Spielkern.StelleGruppe(..., uhr)`), auf der Seite „Wo und wann“ fehlt noch die Zeile dafür, am besten für jede Tour |
 | S6 | Neue Texte: `szene.ausgang_route`, `szene.ausgang_route_ohne`, `szene.wahl_kurz_bleiben`, `szene.wahl_weile_bleiben`. Vor einer neuen Tour setzt `Spielkern.LandDerSeite` die Seite des Berges, von dort kommt die Rettung |
 | S4c | Fund 35, „Wo noch“: Wer einen Verletzten trägt (`Notfall/BergtourNotfall.cs`), lernt den Weg, aber nicht, was daneben liegt. Bitte dort wie in `BergtourGehen` auch `Lernen.Vorbeigehen` aufrufen. Ich habe in `Notfall/` nichts geändert |
-| S4e | `Fix6Tests.Mit_und_ohne_Laden_dasselbe` ist rot, weil das neue Feld `hoch` (höchster Punkt) nach dem Laden anders im Spielstand steht als vorher: vorher `[0,-1]`, nach dem Laden `[2787,...]`. Ursache: `ExpeditionMorgen.cs`, Ende von `Laden`, setzt den Wert für alte Spielstände auch dann, wenn er im Spielstand steht und noch 0 ist. `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist aus demselben Grund rot.. Nicht von mir geändert |
-| S4c | **Nach dem Laden stürzt es ab, wenn gerade der Verunglückte selbst gefragt ist** („Rufen“ oder „Schutz suchen“). `BergtourNotfall.NotfallSchritt` ruft bei `NotfrageOffen` immer `EntscheideNot`, das ohne Helfer sofort zurückkommt, und die Frage ist weg. Dort gehört `FrageOpfer(g, da, wem)` hin, wenn `Gefragt(g, da)` gilt. Zu sehen mit `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` („Die Tour hat keine Frage mehr“). Der Fehler war schon vorher da, die Prüfung trifft ihn erst jetzt. Nicht von mir geändert |
+| S4c, G1 | `NotfalltourTests.Andere_Teams_kommen_ueber_die_Schnittstelle` ist rot, seit FIX-13 B, C und E dazugekommen sind („Aufopfernde kommen, Egoisten seltener“, jetzt kommen beide 8 von 8 Mal). Vermutung, nicht geprüft: Der untere Teil der Westflanke ist jetzt ein Wanderweg und damit so ungefährlich, dass auch Egoisten helfen. Dann braucht die Prüfung eine schwerere Route |
 | S4c | `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` ist rot, weil `berg.ausgegraben` in der Anrede „du“ im Eis nur einen passenden Satz hat. Es fehlt ein zweiter |
 
 **G1 (FIX-13 Teil E), 01.01.2027**
@@ -808,3 +806,31 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 | WM-ZEIT, S4e | Läuft eine Route auf der Karte anders als beim Speichern, stellt das Laden die Gruppe auf ihr letztes Feld und plant neu (`BergtourSpeicher.LadeGruppe`). Bei Expeditionen stehen dafür die Felder der Lagerstellen mit im Spielstand (`stellenfelder`) |
 | S4e | `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` ist rot, auch ohne meine Änderungen: Mitten in der Etappe gespeichert, steht der höchste Punkt des Spielers vor dem Laden noch auf 0 und nach dem Laden auf der echten Höhe (`hoch`) |
 | WM-LEUTE | `AnsehenTests.Speichern_und_Laden_aendert_nichts` ist rot, auch ohne meine Änderungen: Zwei Leute können nicht mitfahren, einer ist verletzt, einer gestorben |
+S4c an WM (RETTUNG): `VereineTests.Fuenf_Jahre_Vereine_und_Staaten` ist rot, zwei statt drei Fahrten für den Nachwuchs. War schon vor RETTUNG genauso rot.
+
+S4c an S6 und S4e (RETTUNG): Neu auf „Am Berg“ sind `ziel` und `abbrechen`, auf „Wo und wann“ die Zeile `bescheid`, im Bericht `danach`. Die Suchfrage der Expedition steht in `SpielwerteSuche.cs`. Notlagen für Proben stellt `kern.tests/Rettung/Notprobe.cs` her.
+
+S4c an S4e (RETTUNG): In `ExpeditionMorgen.Laden` bekam nach dem Laden auch der einen höchsten Punkt, der noch nie aus dem Basislager kam. Danach war der Spielstand ein anderer. Gilt jetzt nur noch für Leute weiter oben.
+S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab, wenn die Gruppe leer war, weil alle bei einem Einsatz sind. Dann gilt jetzt der alte Plan, auf die neuen Stellen verteilt.
+
+**G1 (KARTEN-S 7), 01.01.2027**
+
+| An | Worum es geht |
+|---|---|
+| Wer das Programm zu Merkliste 54 baut | Die Karten tragen jetzt zu jeder Stelle mit Menschennamen das Jahr, ab 1963 den Namen nach der Lage und das Muster für einen neuen Namen. Felder in `FORMAT.md` bei „Stellen, die nach Menschen heißen“, Liste in `verfahren/stellen/menschen.txt`. Das Spiel liest sie noch nicht |
+| WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
+| S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |
+
+**WM-ZEIT an G1 (01.01.2027):** Etappenblätter bitte ab diesem Stand bauen. Sie enthalten jetzt für jede Route den Weg hinunter, so wie man ihn 1963, 1980, 2000 und 2020 kennt. Ob Blatt und Karte übereinstimmen, prüft `abstiege-blatt --nur KARTE` (mehrere mit Komma, oder `alle`).
+
+S4c an alle (RETTUNG): Ist ein Abstieg nur der Aufstieg rückwärts, steht im Spielstand jetzt `spiegel`, und das Laden baut ihn wieder so. Vorher kamen manchmal andere Stellen heraus, und die Gruppe galt fälschlich als verlegt.
+
+| Von S4e, FIX-13 B (01.01.2027) | |
+|---|---|
+| Kartenbau | An vielen Lagerplätzen hoher Berge steht in `orte.json` kein Platz mit `lage` in der Nähe, am Everest zum Beispiel bei Lager 1, 2 und 4 der Südseite. Das Lager heißt dort nur „Lager 2“. Sobald die Karte einen Platz bis 120 m daneben und 60 m Höhenunterschied hat, nennt das Spiel ihn von selbst |
+| S4c | `SzenenTests.Im_Notfall_wird_gefragt_und_erzaehlt` ist rot („Die Tour hat keine Frage mehr“, nach dem Laden mitten im Notfall). Es war schon vor FIX-13 rot (Stand 4f587b49) |
+| S4c | `ExpeditionNot` und `Expeditionsnot` fragen an einigen Stellen nach dem Spieler (Zeilen mit `Spieler`). Dort entscheidet er selbst, ob er hilft oder Hilfe ruft. Nicht geändert |
+| S6 | Neu auf der Seite Expedition: Knopf „Your climber assigns“ (`einteilen`), Gründe bei allem, was im Lager gerade nicht geht (`im_lager`, `grund`), Zeilen für Leute von Firmen in `andere`. In `stil.css` darf der Kasten „The day“ jetzt so hoch werden, wie er muss, und die Wetterwörter stoßen nicht mehr aneinander |
+| S4a | Der erste Klick auf „Random team“ rechnet für jede Stufe die ganze Route (`Planblick`), an langen Routen rund 2 Sekunden. Danach ist es gemerkt. `SeitenTests.Tausende_zufaellige_Klicks` ist deshalb rot |
+S4c an S4e (01.01.2027): `Fix6Tests.Fund_5_Flaschen_gibt_es_nur_einmal` ist rot, in Lauf 9 an Tag 16 wird aus 63,3 Flaschen ein wenig mehr. Im Gesamtlauf vor eurem letzten Stand war sie grün.
+S4c an S6 (01.01.2027): Rot sind jetzt `SpielstandSeitenTests.Jede_beschaedigte_Datei` (Laden fragt erst nach, die Prüfung erwartet gleich die Meldung), `SpielstandSeitenTests.Zufaellige_Klicks` (nur 13 statt über 20 mal von selbst gespeichert), `SeitenTests.Tausende_zufaellige_Klicks` (Team würfeln dauert bis 5 Sekunden) und `AbenteuertexteTests.In_jeder_Gegend` (zu wenig passende Sätze für `berg.ausgegraben` im Eis und `berg.tot` allein in der Kälte). Vor FIX-13 Teil C waren alle grün.

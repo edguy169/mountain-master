@@ -116,6 +116,13 @@ public sealed partial class Bergtour
     /// <summary>Rechnet bis zum Ende oder bis der Spieler gefragt ist.</summary>
     public void Laufe(int hoechstens = 100000) { while (hoechstens-- > 0 && Schritt()) { } }
 
+    /// <summary>Ist niemand mehr unterwegs, steht das Ende im Verlauf. Das kann auch eine Antwort des Spielers auslösen, nicht nur ein Schritt (FIX-13).</summary>
+    private void Abschluss()
+    {
+        if (Rettung is not null) RaeumeEinsaetzeAuf(); if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
+        if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); MerkeAusgang(); ZuEnde?.Invoke(this); }
+    }
+
     /// <summary>Ein Schritt der Gruppe, deren Uhr am weitesten zurück ist. Falsch, wenn die Tour zu Ende ist oder auf den Spieler wartet.</summary>
     public bool Schritt()
     {
@@ -123,8 +130,7 @@ public sealed partial class Bergtour
         Berggruppe? g = null; foreach (var x in Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x;
         if (g is null) return false;
         var tag = g.Jetzt.Date; _u.GrabenOffen = Rettung is not null && Fern is null && Regie is null; try { Mach(g); if (g.Unglueck is not null && Notfrage is null && Frage is null) Loese(g); } finally { _u.GrabenOffen = false; } Regie?.Danach(g);
-        if (Rettung is not null) RaeumeEinsaetzeAuf(); if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
-        if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); MerkeAusgang(); ZuEnde?.Invoke(this); }
+        Abschluss();
         if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
         return Frage is null && Notfrage is null && !Fertig;
     }

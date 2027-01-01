@@ -164,9 +164,13 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Luecke.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) ? w : m.Value);
+        return MitKomma(Luecke.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) ? w : m.Value));
     }
 
+    /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
+    public const char Beisatz = '\u2063';
+    private static readonly Regex NachBeisatz = new("\u2063+(?=\\s+[\\p{L}\\p{N}(])", RegexOptions.CultureInvariant);
+    public static string MitKomma(string text) => text.Contains(Beisatz) ? NachBeisatz.Replace(text, ",").Replace(Beisatz.ToString(), "", StringComparison.Ordinal) : text;
     public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
 
     /// <summary>Steht dieser Satz gerade auf Englisch da? Im deutschen Spiel ist das so, solange es am Berg noch keinen deutschen gibt. Dann passen auch Namen und Uhrzeit darin.</summary>
@@ -181,7 +185,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        var w = Werte(werte); return Luecke.Replace(text, m => w.TryGetValue(m.Groups[1].Value, out var x) ? x : m.Value);
+        var w = Werte(werte); return MitKomma(Luecke.Replace(text, m => w.TryGetValue(m.Groups[1].Value, out var x) ? x : m.Value));
     }
 
     /// <summary>

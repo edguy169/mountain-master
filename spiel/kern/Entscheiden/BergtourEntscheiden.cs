@@ -338,7 +338,7 @@ public sealed partial class Bergtour
     {
         if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
         if (nr < 0 || nr >= Frage.Moeglich.Count) throw new ArgumentOutOfRangeException(nameof(nr));
-        Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); Speichert?.Invoke();
+        Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); if (Fertig) Abschluss(); Speichert?.Invoke();
     }
 
     /// <summary>

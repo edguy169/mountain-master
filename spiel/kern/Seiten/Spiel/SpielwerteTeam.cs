@@ -67,9 +67,9 @@ public sealed partial class Spielwerte
     {
         if (!_z.TeamGesehen || MitLagern || _t.Laeuft || _z.ErstAnsehen || t.Leute.Count == 0 || !Betritt() || _kern.Gelaende?.Ordner != _z.Gebiet || Planlinie is not { } plan) return null;
         // Gewürfelte Partner trauen sich die gewählte Route zu (P334). Wird sie danach geändert, dürfen sie immer noch absagen (P182)
-        var linie = _kern.Ansicht.LinieAus(plan); var wann = Anfang.ToDateTime(new TimeOnly(9, 0)); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "biwaksack", "schlafsack", "schlafplatz" }; var gp = _kern.Gruppenplan;
-        Mitglied Als(int nr, bool ich) => _kern.MitgliedMit(new Spielkern.Rucksack(nr, Ausstattung.Neueste(_kern.Welt!.Jahr, teile), 7.5, 0), ich); var ideeVon = Als(t.Leute[0], true);
-        return k => gp.Traut(ideeVon, Als(k.Nummer, false), linie, wann, !_z.Frei);
+        var linie = _kern.Ansicht.LinieAus(plan); var wann = Anfang.ToDateTime(new TimeOnly(9, 0)); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "biwaksack", "schlafsack", "schlafplatz" }; var gp = _kern.Gruppenplan; var packt = Ausstattung.Neueste(_kern.Welt!.Jahr, teile);
+        Mitglied Als(int nr, bool ich) => _kern.MitgliedMit(new Spielkern.Rucksack(nr, packt, 7.5, 0), ich); var ideeVon = Als(t.Leute[0], true);
+        var traut = gp.Zutrauen(ideeVon, linie, wann, !_z.Frei); return k => traut(Als(k.Nummer, false));
     }
     private Kletterer BisSichEinerTraut(TeamStand t, Kletterer k, Func<Kletterer, bool> traut)
     {
@@ -82,7 +82,7 @@ public sealed partial class Spielwerte
         for (int i = 1; i < t.Leute.Count; i++) if (_z.Woher.GetValueOrDefault(t.Leute[i]) < 0 && _kern.Kartei.Finde(t.Leute[i]) is { } k && !traut(k)) { Weg(t, k.Nummer); var neu = BisSichEinerTraut(t, Passende(t, 1, null)[0], traut); t.Leute.Insert(i, neu.Nummer); _z.Woher[neu.Nummer] = -VorlageVon(neu); }
     }
     /// <summary>ANNAHME: So oft wird höchstens neu gewürfelt, und traut es sich nach so vielen auf dieser Stufe keiner zu, kommt die nächste.</summary>
-    private const int Partnerversuche = 400, HoehereStufeNach = 100;
+    private const int Partnerversuche = 150, HoehereStufeNach = 30;
     private List<Kletterer> Passende(TeamStand t, int zahl, Vorlagenstufe? stufe)
     {
         var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : Zielberg(t).Routen.FirstOrDefault(r => r.Id == t.Route);

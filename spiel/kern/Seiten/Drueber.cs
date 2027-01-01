@@ -22,7 +22,7 @@ public sealed class MenueSeite : WerteSeite
             _gespeichert = frage is null && !kern.SpeichertVonSelbst && kern.SpielstandProblem is null && kern.KannSpeichern;
             return frage;
         });
-        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
+        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
         Auswahl("ordner", "Den Ordner mit den Spielständen aufmachen (keine Antwort)", _ => { kern.ZeigeOrdner(); return Nichts; });
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit (keine Antwort, oder zeige mit einer Frage)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);

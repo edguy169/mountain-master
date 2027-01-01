@@ -294,7 +294,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .wandkante { fill: none; stroke: #6B6353; stroke-width: 1.2; opacity: .5; }
 .wandseil { fill: none; stroke: #F4EFE2; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
 .wandseilneu { fill: none; stroke: #F2B632; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
-.seitlich { flex: 1; display: flex; flex-direction: column; gap: 8px; } .abend h3 { margin: 0 0 2px; } .abend p { margin: 2px 0; }
+.seitlich { flex: 1; min-width: 0; padding-left: 28px; display: flex; flex-direction: column; gap: 8px; } .seitlich .hand { flex: none; max-height: none; } .abend h3 { margin: 0 0 2px; } .abend p { margin: 2px 0; }
 .wandband { stroke: #45423A; stroke-width: 3; stroke-linecap: round; } .wandband.lager { stroke: #A32E22; stroke-width: 6; } .wandband.geplant { stroke: #A32E22; stroke-dasharray: 5 4; } .wandband.unten { stroke: #A32E22; stroke-width: 6; }
 .wandstrich { fill: none; stroke: #45423A; stroke-width: .8; opacity: .55; }
 .wandschild { position: absolute; transform: translateY(-50%); display: flex; align-items: center; gap: 8px; padding: 1px 7px; border-radius: 3px; background: rgba(228, 220, 200, .82); font-size: 15px; line-height: 1.25; color: #45423A; white-space: nowrap; }
@@ -329,7 +329,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .expedition .unten { flex: none; display: flex; gap: 18px; }
 .wetter { flex: 1.25 1 0; padding: 16px 20px; gap: 12px; }
 .tage { display: flex; }
-.tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 15px; color: var(--hell); }
+.tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; color: var(--hell); }
 .tag strong { font-size: 16px; font-weight: 600; color: var(--weiss); }
 .tag .zeichnung { color: var(--weiss); } .tag .sonne { color: #E6C87A; } .tag.achtung .zeichnung { color: var(--achtung); } .tag.achtung span { color: var(--achtung); } .tag.achtung span:first-child { color: var(--hell); }
 .vorrat { flex: 1 1 0; padding: 16px 20px; gap: 5px; }

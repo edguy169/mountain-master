@@ -58,6 +58,8 @@ Am Ende des Baus steht „ZU STEIL“, wo eine Linie mindestens 25 Grad steiler 
 
 **Gipfelnamen (FIX-13 E).** `../gipfelnamen.py` sorgt dafür, dass auf einer Karte kein Gipfelname und keine Kennung zweimal vorkommt (Himmelsrichtung dazu). Der erste behält Namen und Kennung, sonst finden alte Spielstände ihn nicht.
 
+**Stellen, die nach Menschen heißen (KARTEN-S 7).** Danach läuft `../menschenstellen.py`. Neue Stelle: eine Zeile in `../stellen/menschen.txt`, dann `python3 ../menschenstellen.py richte ORDNER` und `python3 ../menschenstellen.py pruefe`. Auch nach `routen_nachtragen.py` noch einmal laufen lassen. Meldet die Prüfung einen Namen, der kein Mensch ist, kommt er in `../stellen/keine_menschen.txt`. Haben sich auf einer Karte nur Namen geändert, genügt für das Etappenblatt `etappen KARTE --stand`.
+
 ## Neu bauen ohne Schlüssel und ohne Höhenquellen (seit 31.12.2026)
 Eine fertige Karte trägt ihre Höhen im vollen Raster bei sich. `MM_AUS_KARTE=1 python3 karte.py KARTE` baut sie daraus neu, mit demselben Gitter und derselben Grenze (`aus_karte.py`). Bei Karten mit NASA-Höhen geschieht das von selbst, wenn der Schlüssel fehlt. Nach einem Neubau noch einmal `routen_nachtragen.py`, `pendel_frei.py` und `karten_eichen.py richte`, wenn die Karte dort Einträge hat, danach `stellen.py`.
 

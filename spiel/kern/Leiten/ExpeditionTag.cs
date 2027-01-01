@@ -157,6 +157,8 @@ public sealed partial class Expedition
                 if (Trifft(x, b, i, uhr + h / 2, oben, teil, zurueck ? Richtung.HinUndHer : Richtung.Hinauf, 1 + .34 * last)) { Erreicht(x, i, .5 * teil); oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
                 else if (teil >= 1) Erreicht(x, i, 1); if (oben.Contains(x) && x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }); }
             }
+            // Ein Schaden, den man sehen kann, fällt auf, wenn einer daran hinaufgeht, auch wenn er nicht danach sucht. Dann werden diese Seile geprüft (FIX-13, Fund 69)
+            if (teil >= 1 && oben.Count > 0 && i + 1 <= Letztes && Lager[i + 1] is { Steht: true, SeileFraglich: false } && Berg.SiehtSchaden(oben.Select(x => x.M).ToArray(), i + 1, Heute)) Lager[i + 1].SeileFraglich = true;
             uhr += h; rest -= h;
         }
         _angekommen = uhr; return oben;
