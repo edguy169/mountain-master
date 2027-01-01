@@ -286,25 +286,25 @@ K	rechnet	spieler	nachweis	notiz
 616	ja	ja	Winterstufen gelten für alle	einzeln in Runde 2
 617	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85 (Tour und Überschreitung gemerkt); laut BERICHT_FIX11 F10 ergänzt	
 618	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85,99-100 (Altersrekorde); laut BERICHT_FIX11 F21 ergänzt	
-619	ja	erfährt News und Profil	früher gelesen und bestätigt	Spielerseite nur gelesen
-620	ja	entfällt	früher gelesen	
-621	ja	News	früher gelesen	
-622	ja	Profilseite	früher gelesen	
-623	ja	Seiten Berg und Hall of Fame	früher gerechnet	
-624	ja	Schalter und Namensfeld	früher gelesen	
-625	ja	entfällt	früher gelesen	
-626	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+619	halb	halb	Verschwunden und ferne Regel da (Fernlauf.cs:84), Seite zeigt nur Berg und Jahr, nicht wo zuletzt gesehen (PersonSeite.cs:140)	Fund C23
+620	ja	ja	verschollen.json 0,5/0,2, Nacht 0,2, Route 0,5/0,005, Gletscher 40 bis 90	einzeln in Runde 2
+621	ja	ja	RuhmGeschichte.cs Suchen und Berichtige, News Gefunden	einzeln in Runde 2
+622	ja	ja	Bergseite Erste mit Jahr, Profil tot mit Werten, Geschichte und Tod	einzeln in Runde 2
+623	ja	ja	33 Tote und 22 Lebende in den Dateien	einzeln in Runde 2
+624	nein	nein	Neue Routen benennt der Erste; Schalter für echte Routennamen fehlt (Einstellungen.cs nur Sprache, Einheiten, Anzeige)	Fund C24
+625	ja	ja	altes Ergebnis Anschluss, Haken aus der Chronik	einzeln in Runde 2
+626	ja	ja	Zeitung am Monatsende, Briefe sofort (RuhmNews.cs, RuhmPost.cs)	einzeln in Runde 2
 627	ja	News	BERICHT_FIX11 K F23	behoben, nicht nachgemessen
-628	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-629	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-630	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-631	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-632	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-633	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-634	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-635	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-636	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-637	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+628	ja	ja	eigene Ziele und Bekannte immer, Wiederholung nur bei großer Expedition (RuhmNews.cs:111)	einzeln in Runde 2
+629	ja	ja	Weltneuerungen immer rein	einzeln in Runde 2
+630	ja	ja	news Schwellen 25/100/500 und 100/300/3000	einzeln in Runde 2
+631	ja	ja	Reihenfolge eigen, bekannt, Wert; je Berg nur eine gewöhnliche Tour im Monat	einzeln in Runde 2
+632	ja	ja	schnelle Gebirge, sonst ein Monat später bis 1989, am Berg erst nach Rückkehr	einzeln in Runde 2
+633	ja	ja	Zeitung zurückblättern, Bergseite	einzeln in Runde 2
+634	ja	ja	Totgeglaubt Nachruf und Korrektur im nächsten Monat	einzeln in Runde 2
+635	halb	halb	Nachrichten da; Gerücht ohne Antwort, mitmachen nur bei Expeditionen über die Frage anschreiben (Einladen.cs:177), bei Bergtouren nicht	Fund C25
+636	ja	ja	post Tage nach Nähe, Telegramm bis 1979	einzeln in Runde 2
+637	ja	ja	Abschied als eine Szene (RuhmPost.cs)	einzeln in Runde 2
 638	halb	als Eingeladener sichtbar, als Leiter nicht wählbar	Expeditionen/Einladen.cs:86; kein Aufruf von SetzeRechte außer in Prüfungen	Fund N-RECHTE
 639	halb	nein, Stufe setzt das Spiel	Geld/GeldRechte.cs:14-27, Geld/GeldregelnGeber.cs:88-93	Fund N-RECHTE
 640	halb	nein, Nachverhandeln wird nie aufgerufen	Geld/GeldRechte.cs:47 VerhandeltRechte ohne Aufrufer (nur kern.tests)	Fund N-RECHTE
