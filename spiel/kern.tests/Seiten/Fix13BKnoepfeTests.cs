@@ -1,0 +1,48 @@
+using System.Reflection;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Seiten;
+
+namespace MountainMaster.Tests;
+
+/// <summary>FIX-13 Teil B über die echten Knöpfe: was der Spieler auf der Expeditionsseite sieht und drückt.</summary>
+public static class Fix13BKnoepfeTests
+{
+    private const BindingFlags Alles = BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public;
+    private static string S(JsonNode? n) => n!.GetValue<string>();
+    private static string Hier(GanzeTour t) => t.Drueber ?? t.Seite;
+    internal static void Setze(object o, string was, object? wert) => o.GetType().GetProperty(was, Alles)!.SetValue(o, wert);
+    /// <summary>Drückt bei „Was jetzt?“ den ersten Knopf, auf dem eines der Worte steht.</summary>
+    internal static bool Druecke(GanzeTour t, params string[] text) { foreach (var j in t.Werte["jetzt"]!.AsArray()) { int n = j!["knoepfe"]!.AsArray().Select(S).ToList().FindIndex(x => text.Any(w => x.Contains(w, StringComparison.OrdinalIgnoreCase))); if (n >= 0) { t.Klick("jetzt", ("nr", j["nr"]!.DeepClone()), ("knopf", n)); return true; } } return false; }
+    internal static GanzeTour Everest(int saat, string stil = "Siege", int leute = 6) { var t = new GanzeTour(saat); Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Stil = stil, Leute = leute }); } finally { Spieltest.Stufe = null; } t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); return t; }
+    internal static Expedition Ex(GanzeTour t) => t.Kern.Expedition!;
+    /// <summary>Lässt Tage vergehen und antwortet auf Fragen mit dem ersten Knopf.</summary>
+    internal static void Tage(GanzeTour t, int n) { var bis = Ex(t).Heute.AddDays(n); for (int i = 0; i < 20 * n && t.Kern.Expedition is { } x && x.Heute < bis; i++) { if (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); else if (Hier(t) == Seitennamen.Expedition) t.Klick("vorspulen", ("wie", "tag")); else return; } while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); }
+
+    /// <summary>45: Wer nach einer Woche im Basislager die Route wechselt und neu packt, fängt nicht von vorn an.</summary>
+    [Pruefung]
+    public static void Fund_45_Neu_packen_faengt_nicht_von_vorn_an()
+    {
+        using var t = Everest(3); Tage(t, 4); for (int i = 0; i < 20 && Ex(t).Da.First(p => p.M.Spieler).Wo > 0; i++) Tage(t, 1); var x = Ex(t); var beginn = x.Beginn; var heute = x.Heute; var da = x.Leute.Count; double essen = x.Lager.Sum(l => l.Rationen); string datum = S(t.Werte["leiste"]!["datum"]);
+        int tagNr = x.TagNr; var wo = x.Lager.Where(l => l.Steht).Select(l => l.Feld).ToArray(); t.Klick("plan"); t.Klick("aendern", ("id", "route")); var r = t.Werte["routen"]!.AsArray(); string neu = S(r.First(q => !q!["an"]!.GetValue<bool>())!["id"]); Console.WriteLine("       " + string.Join(" / ", r.Select(q => S(q!["name"])))); t.Klick("waehlen", ("id", neu)); t.Klick("planen"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "mit der neuen Route wird gepackt"); t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        x = Ex(t); Ist.Gleich(beginn, x.Beginn, "die Expedition hat nicht neu begonnen"); Ist.Gleich(heute, x.Heute, "derselbe Tag"); Ist.Gleich(tagNr, x.TagNr, "die Tage zählen weiter"); Ist.Gleich(da, x.Leute.Count, "dieselben Leute"); Ist.Gleich(datum, S(t.Werte["leiste"]!["datum"]), "und oben steht dasselbe Datum"); Ist.Wahr(x.Lager.Concat(x.Abseits).Sum(l => l.Rationen) <= essen + .01, $"das Gegessene ist nicht wieder da: {essen:0} und {x.Lager.Sum(l => l.Rationen):0}"); Ist.Wahr(wo.All(f => x.Lager.Concat(x.Abseits).Any(l => l.Steht && l.Feld == f)), "aufgebaute Lager stehen noch"); Console.WriteLine($"       Tag {tagNr}, Essen {essen:0} und danach {x.Lager.Concat(x.Abseits).Sum(l => l.Rationen):0}");
+    }
+
+    /// <summary>36: Die Frage steht auf der Seite, jede Antwort sagt, was geschieht, und was er drückt, gilt.</summary>
+    [Pruefung]
+    public static void Fund_36_Frage_und_Antwort()
+    {
+        using var t = Everest(4); Tage(t, 2); var x = Ex(t); Setze(x, "MitmachFrage", new Mitmachfrage(Mitmachgrund.Todesfall, Mitmachen.MachtMit)); t.Klick("einteilen"); t.Klick("einteilen"); Console.WriteLine("       " + Hier(t)); Ist.Wahr(Druecke(t, "Decide"), "es steht oben"); Ist.Gleich(Seitennamen.Frage, Hier(t), "die Frage"); var a = t.Werte["antworten"]!.AsArray().Select(S).ToArray(); Console.WriteLine($"       {S(t.Werte["titel"])} {string.Join(" / ", a)}"); Ist.Gleich(2, a.Length, "der Leiter macht weiter oder beendet sie");
+        t.Klick("antwort", ("nr", 1)); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); Ist.Wahr(t.Kern.Expedition is not { ZiehtAb: false, Stand: Expeditionsstand.Laeuft }, "sie ist zu Ende");
+    }
+
+    /// <summary>37: Ein Knopf beim Team stellt um, wer einteilt.</summary>
+    [Pruefung]
+    public static void Fund_37_Der_Knopf_zum_Einteilen()
+    {
+        using var t = Everest(5); Tage(t, 3); var x = Ex(t); Ist.Gleich("Your climber assigns", S(t.Werte["einteilen"]), "steht da"); t.Klick("einteilen"); Ist.Wahr(x.SelbstEinteilen, "umgestellt"); Ist.Gleich("You assign", S(t.Werte["einteilen"]), "und steht da"); Console.WriteLine("       " + Spieltest.Jetzt(t));
+        var wo = x.Da.ToDictionary(p => p.Nummer, p => p.Wo); Tage(t, 2); Ist.Wahr(x.Da.All(p => p.Wo <= wo[p.Nummer]), "ohne Auftrag geht keiner hinauf"); t.Klick("aendern", ("gruppe", t.Werte["gruppen"]!.AsArray()[0]!["nr"]!.DeepClone())); Ist.Gleich(Seitennamen.Morgen, Hier(t), "einteilen kann er selbst"); Ist.Wahr(t.Werte["leute"]!.AsArray().Count > 0, "und sieht, wen er einteilt");
+    }
+}

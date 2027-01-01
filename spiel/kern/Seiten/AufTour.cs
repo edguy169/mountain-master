@@ -31,6 +31,7 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)"),
         new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier"),
         new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)"),
+        new Angabe("einteilen", Typ.Text, "Aufschrift des Knopfs, mit dem der Leiter umstellt, wer die Leute einteilt, leer, wenn es ihn nicht gibt"),
         new Angabe("andere", Typ.Liste, "die selbst angelegten weiteren Teams, je name und wert"),
         new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, wort und achtung"),
@@ -42,6 +43,7 @@ public sealed class ExpeditionSeite : TourSeite
         Auswahl("lagerplatz", "Ein Lager in der Bergzeichnung setzen oder wegnehmen (Antwort werte)", d => { W.LagerplatzTu(Zahl(d, "feld")); return null; }, new Angabe("feld", Typ.Zahl, "feld des Platzes"));
         Entscheidung("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
         Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => W.MorgenOeffnen(Zahl(d, "gruppe")) ? Seitennamen.Morgen : Seitennamen.Expedition, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
+        Auswahl("einteilen", "Umstellen, wer einteilt, der Spieler oder seine Figur (Antwort werte)", _ => { W.SelbstEinteilen(); return null; });
         Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });
         Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => Kern.Ansicht.Beginne(W.GeplanteRoute));
         Auswahl("plan", "Change beim Plan (Antwort zeige)", _ => Seitennamen.Planung);

@@ -45,7 +45,7 @@ public sealed partial class Expedition
                 if (antwort == Traegerantwort.BleibenUnten) { Melde("berg.hochtraeger_weigern_sich", 7, a.Von); foreach (var x in ht) { t.Remove(x); x.Heute = Tagwerk.Ruhen; } }
                 else foreach (var (x, p) in ht.Zip(leute)) if (!L.TraegerGeht(L.TraegerRechnung(p, chef, m, antwort == Traegerantwort.DoppelterLohn ? Krise.MehrLohn : 0))) { Melde("berg.ein_hochtraeger_bleibt", 7, a.Von, new[] { x.Nummer }); t.Remove(x); x.Heute = Tagwerk.Ruhen; }
             }
-            foreach (var x in t.Where(x => !x.Hochtraeger && !x.M.Spieler).ToArray()) { var p = Jetzt(x); if (E.Mitgehen(p, Sicht(b, p, 2, seile), E.Grenze(p, Umstand(x, bis - 1)), t.Select(Jetzt).ToArray(), new[] { chef }, chef, true) == Haltung.WeigertSich) { Melde("berg.auftrag_abgelehnt", 7, a.Von, new[] { x.Nummer, Leiter }); t.Remove(x); x.Heute = Tagwerk.Ruhen; if (a.Was == Tagwerk.WegVorbereiten && t.Count == 1) Melde("berg.partner_faellt_aus", 7, a.Von, new[] { x.Nummer, t[0].Nummer }); } }
+            foreach (var x in t.Where(x => !x.Hochtraeger && !(x.M.Spieler && SelbstGewaehlt)).ToArray()) { if (Weigert(x, bis, seile, t)) { Melde("berg.auftrag_abgelehnt", 7, a.Von, new[] { x.Nummer, Leiter }); t.Remove(x); x.Heute = Tagwerk.Ruhen; if (a.Was == Tagwerk.WegVorbereiten && t.Count == 1) Melde("berg.partner_faellt_aus", 7, a.Von, new[] { x.Nummer, t[0].Nummer }); } }
             if (t.Count == 0) return;
         }
         var los = t.ToArray(); if (_bez is not null && a.Nach != a.Von) Zusammenhalt.ImTrupp(Heute, t.Select(x => x.Nummer).ToArray(), Folge); try { switch (a.Was)
