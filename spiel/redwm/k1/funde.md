@@ -46,7 +46,7 @@
 - Nachweis: `Seiten/Karriere/FamilieSeite.cs` Kind (Knopf "kindtag"), `WocheSeite.cs` ein Knopf je Kind.
 - Vorschlag: Auswahl "alle, die so weit sind" und auf der Familienseite den Tag blättern lassen.
 
-### F9 (B) K284, P149/P53. Wer die Geschichte erzählen darf, legt als Leiter nicht der Spieler fest
+### F9 (B) K284, K331, P149/P53. Wer die Geschichte erzählen darf, legt als Leiter nicht der Spieler fest
 - Fehlt: "Auch die Rechte an der Geschichte stehen in der Einladung, der Leiter legt sie fest." Es gibt `SetzeRechte`, aber niemand ruft es auf. Leitet der Spieler, setzt das Spiel die Rechte nach dem Charakter seiner Figur.
 - Der Spieler merkt: Er verliert Begleiter an "Wir werden uns nicht einig, wer davon erzählen darf", ohne dass er das je eingestellt hat.
 - Nachweis: Suche nach `SetzeRechte(` in `spiel/kern` findet nur die Definition (`Karriere/Geld/GeldRechte.cs`); `LeitenSeite` hat keine Zeile dazu.
@@ -88,105 +88,117 @@
 - Nachweis: Spiel h2 (Startzahl 31, 1975): vorher 28,736 M, Small flat 14,400 M gekauft, nachher 14,150 M, unter "Loan" stehen "14 M left, 1 M a month". `Seiten/Karriere/WohnungSeite.cs:34` gibt immer `min(w.Kredit, Preis)` mit, `w.Kredit` ist `Kaufkredit`, also alles, was die Bank gibt (bis 80 %).
 - Vorschlag: vor dem Kauf eine Frage "ohne Kredit oder mit Kredit (Betrag wählbar)", mit Rate, Rest im Monat und Rücklage.
 
-### F16 (C) K327, P92, P217. Keine Fristenliste für große Projekte
-- Fehlt: die Liste rückwärts vom Start über mehrere Jahre, mit Vorbereitungstouren und Geld.
-- Der Spieler merkt: Er sieht im Plan nur Genehmigung, Reise und Geld. Die letzte Schiffsfahrt oder eine Bewerbungsfrist kommt erst als Frage.
-- Nachweis: Spiel p1 (Startzahl 5), Seite "Where to?" und Plan Großglockner; "Planned" auf der Planning-Seite hat keinen Fristenblock. `Seiten/Karriere/VorhabenSeite.cs` hat keine Texte für Fristen.
-- Vorschlag: im Plan und unter "Planned" je Vorhaben die Fristen mit Datum auflisten.
-
-### F17 (B) K300, P316, P193. Beim Planen sieht man nicht, was die Tour wert ist
+### F16 (B) K300, P316, P193. Beim Planen sieht man nicht, was die Tour wert ist
 - Fehlt: "Beim Planen steht dabei, was die Tour ungefähr wert ist" (auch wenn man einen Gipfel dazunimmt), und der Hinweis, dass durch eine Wand noch keine Direttissima führt.
 - Der Spieler merkt: Er wählt Berg und Route ohne zu wissen, womit er sich einen Namen macht.
 - Nachweis: Spiel p1, Plan Großglockner, Stüdlgrat: nur Monat, Dauer, Stil, Genehmigung, Reise, Ausrüstung, Kosten, Urlaub. Kein Text dazu in `texte/karriere_tour.de.json` oder `karriere_planung.de.json`.
 - Vorschlag: eine Zeile "Wert etwa ... (Ansehen, Ruhm)" mit dem, was man über den Berg weiß, plus die Direttissima als Satz.
 
-### F18 (B) K100, P90. Geführte Gipfel bringen kein Ansehen
+### F17 (B) K100, P90. Geführte Gipfel bringen kein Ansehen
 - Fehlt: "Jeder Gipfel zählt ganz normal, aber jede Route nur beim ersten Mal" (Bergführer kommt so auf rund 190).
 - Der Spieler merkt: Als Bergführer wird man durch die Arbeit nie bekannter.
 - Nachweis: `Karriere/Geld/GeldFuehren.cs:76` meldet `Gefuehrt`; kein Teil des Spiels nimmt diese Meldung an (keine Stelle mit `Auf<Gefuehrt>`), in `Karriere/Ruhm` kommt Führen nicht vor.
 - Vorschlag: am Ende jeder Führung den Gipfel als Leistung eintragen, je Route einmal.
 
-### F19 (C) K65, K67, P137. Wohnen und Essen: der Spieler erfährt nicht, was sie bewirken
+### F18 (C) K65, K67, P137. Wohnen und Essen: der Spieler erfährt nicht, was sie bewirken
 - Fehlt: ein Wort auf der Seite, was Zelt, Wohnung, Haus und sparsam, normal, gut mit Erholung und Verfassung machen.
 - Der Spieler merkt: Er sieht nur Preise und kann nicht wissen, wofür er mehr zahlt.
 - Nachweis: Spiel h2, Seite "Flat and moving"; gerechnet wird in `Karriere/Leute/LeuteAlltag.cs:78`.
 - Vorschlag: je Zeile kurz dazuschreiben, zum Beispiel "erholt sich 10 % langsamer".
 
-### F20 (B) K84, K93, P82, P205. Zu Hause kennt man die Wege nicht
+### F19 (B) K84, K93, P82, P205. Zu Hause kennt man die Wege nicht
 - Fehlt: "Zuhause kennt man 90 % der Felder bekannter Routen", am neuen Ort nach 12 Monaten.
 - Der Spieler merkt: Auf dem eigenen Hausberg tappt sein Kletterer wie in der Fremde.
 - Nachweis: `daten/umziehen.json` "hausberge_bekannt_nach_monaten" liest keine Stelle; `IstHausberg` (`Karriere/Zeit/ZeitthemaReisen.cs:120`) wird nur für Reisen, Ziele und Nachrichten genutzt.
 - Vorschlag: beim Anlegen des Blattwissens die Routen der Hausberge zu 90 % eintragen, nach Umzug nach 12 Monaten.
 
-### F21 (B) K198, P28. Dem Alpenverein kann man nicht beitreten
+### F20 (B) K198, P28. Dem Alpenverein kann man nicht beitreten
 - Fehlt: die Wahl "Alpenverein, 50 M im Jahr" (eine Rettung im Jahr in den Alpen, Hütten halb).
 - Der Spieler merkt: Es gibt dafür nirgends einen Knopf und keine Frage. Die anderen Kletterer treten von selbst bei.
 - Nachweis: `SetzeAlpenverein` (`Karriere/Geld/GeldKredit.cs:117`) wird von keiner Stelle aufgerufen; automatisch tritt nur `GeldHaushalt.cs:365` für die anderen bei.
 - Vorschlag: Zeile auf der Geld- oder Ausrüstungsseite, dazu eine Frage vor der ersten Alpentour.
 
-### F22 (A) K115, K116, P83, P187. Der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan
+### F21 (A) K115, K116, P83, P187. Der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan
 - Fehlt: Für Staatskletterer plant der Staat, eigene große Touren gibt es nicht; ins Ausland nur mit Pass.
 - Der Spieler merkt: Er wählt 1963 als Russe den Nanga Parbat, sagt Art und Leute und schickt das Material aufs Schiff. Seine Landsleute sagen "I am not allowed to go there", er selbst darf.
 - Nachweis: Spiel s1 (Startzahl 51, Land Russia): Planning, Suche "Nanga", "Plan this trip", Antwort "Carry it ourselves"; danach "Nanga Parbat 2 July to 23 August 1963" unter "Planned", im April die Frage nach dem letzten Schiff. `PassKlappt` rufen nur `Karriere/Planung/PlanungSaison.cs` (für die anderen) und `PlanungMitkommen.cs`, nicht die Planungsseite.
 - Vorschlag: auf der Planungsseite für Staatskletterer nur Ziele im Land und Einladungen zulassen, sonst grau mit Grund.
 
-### F23 (C) K60, P85. Der feste Partner sagt nie Ja und fehlt ohne Wort
+### F22 (C) K60, P85. Der feste Partner sagt nie Ja und fehlt ohne Wort
 - Fehlt: "Dazu muss er einmal Ja gesagt haben" und die Nachricht, wenn er absagt.
 - Der Spieler merkt: Er trägt jeden Freund in der Nähe ein. Kommt der nicht (schlechte Stimmung, verletzt, unterwegs), passiert an dem Tag einfach nichts.
 - Nachweis: `Seiten/Karriere/WocheSeite.cs:56` bietet die Freunde an; `Karriere/Planung/PlanungSpieler.cs:24` kehrt still zurück.
 - Vorschlag: beim Eintragen fragen (Ja oder Nein mit Grund), und einen Satz im Tagebuch, wenn er nicht kommt.
 
 
-### F24 (B) K27, K28, P77. Vorspulen: Monat und Datum fehlen, Anhalten lässt sich nicht einstellen
+### F23 (B) K27, K28, P77. Vorspulen: Monat und Datum fehlen, Anhalten lässt sich nicht einstellen
 - Fehlt: Vorspulen um einen Monat oder bis zu einem Datum. Ein Ort, an dem man das Anhalten bei Einladung, Unfall bei Freunden, Geld aus oder verheilter Verletzung abschaltet.
 - Der Spieler merkt: Oben stehen nur "1 day", "1 week", "Until something happens". Was stört, hält immer wieder.
 - Nachweis: Seite Home (Spiel s1), Knöpfe tag, woche, bis und sonst keiner. Karriereseiten.cs:77 liefert nur drei Texte. ZuhauseSeite.cs:21 hat die Aktion halt_setzen und Zeile 100 die Liste "halte", in spiel/oberflaeche benutzt sie niemand.
 - Vorschlag: Zwei Knöpfe "1 month" und "To a date" und ein Kasten auf Home "Stop for" mit Häkchen.
 
-### F25 (C) K175, P76. Schutzgeld in Nepal wird still abgebucht
+### F24 (C) K175, P76. Schutzgeld in Nepal wird still abgebucht
 - Fehlt: Ansage beim Planen, dass je Person rund 30 M Schutzgeld fällig werden, und eine Meldung, wenn gezahlt wird.
 - Der Spieler merkt: Nichts, außer dass Geld fehlt.
 - Nachweis: PlanenSeite.cs:95 warnt nur bei Unsicherheit ab "Unsicher", Schutzgeld liegt darunter (IZeit.cs:32). ZeitthemaGefahr.cs:24 zahlt ohne Text.
 - Vorschlag: Zeile "Protection money, 30 M a head" in den Kosten und ein Satz bei Ankunft.
 
-### F26 (C) K177, P131. Nach einer Entführung erfährt man die Freilassung nie
-- Fehlt: Meldung, wann man freikommt und wie lange man weg war.
-- Der Spieler merkt: "Armed men take you away ... Nobody knows for how long." Danach kommt dazu nichts mehr.
-- Nachweis: ZeitthemaGefahr.cs:23 meldet Freigekommen, keine Stelle im Programm hört darauf.
-- Vorschlag: Beim Freikommen ein Brief oder Blatt mit der Zahl der Wochen.
-
-### F27 (B) K313, P80. Eigener Wetterdienst fehlt, Wetterbericht kostet nichts
+### F25 (B) K313, P80. Eigener Wetterdienst fehlt, Wetterbericht kostet nichts
 - Fehlt: Die Wahl, für die Expedition einen eigenen Wetterdienst zu bezahlen. Die Kosten je Tag für Bericht und Dienst.
 - Der Spieler merkt: Nur Ja oder Nein beim Bericht (kleine Touren), bei großen Fahrten gar nichts. Es wird nie Geld dafür abgezogen.
 - Nachweis: Wetterquelle.EigenerDienst wird außerhalb Welt/Vorhersage.cs nirgends benutzt. Vorhersage.Kosten (Zeile 120) ruft niemand auf. SpielwerteZiel.cs:138 zeigt "radio" nur ohne Lager.
 - Vorschlag: Zeile "Forecast: none, radio, own service" mit Preis je Tag beim Planen, Kosten in die Rechnung.
 
-### F28 (B) K57, P79. Einzelne Urlaubstage kann man nicht nehmen
+### F26 (B) K57, P79. Einzelne Urlaubstage kann man nicht nehmen
 - Fehlt: Im Kalender einzelne Tage anklicken und freinehmen, auch kurzfristig.
 - Der Spieler merkt: An Arbeitstagen bleibt immer nur der Abend. Urlaub gibt es nur zusammen mit einer Tour.
 - Nachweis: Seite Your week (Spiel s1): Wahl sind Training, Klettern, Leute, Ruhe, Schreiben, Vortrag, kein Freinehmen. WocheSeite.cs: am Arbeitstag wird nur das Abendfeld gesetzt. KalenderSeite.cs hat als einzige Aktion den Jahreswechsel.
 - Vorschlag: Im Kalender und bei "Change a single day" eine Wahl "Take the day off", mit Rest an Urlaubstagen.
 
-### F29 (C) K64, P218. Lehrer erfährt beim Planen nicht, dass er bis nach den Sommerferien fort ist
+### F27 (C) K64, P218. Lehrer erfährt beim Planen nicht, dass er bis nach den Sommerferien fort ist
 - Fehlt: Der Satz, dass ein Lehrer, der im Schuljahr freinimmt, erst nach den nächsten Sommerferien zurückkommt.
 - Der Spieler merkt: Nur "You lose ... of pay".
 - Nachweis: karriere_tour.en.json kennt für "Time off" nur vier Sätze (You can go, You lose, no time off, cost your job). GeldUrlaub.cs:107-109 setzt die lange Abwesenheit.
 - Vorschlag: Eigener Satz "You are back at school after the summer holiday".
 
-### F30 (C) K36, P121, P192. Krankenhaus oder nicht entscheidet das Spiel
+### F28 (C) K36, P121, P192. Krankenhaus oder nicht entscheidet das Spiel
 - Fehlt: Die Wahl, das nötige Krankenhaus auszulassen (mit dem höheren Risiko für einen Dauerschaden).
 - Der Spieler merkt: Nichts, er liegt immer so lange drin, wie nötig.
 - Nachweis: LeuteGesundheit.cs:105, dort steht als eigene Annahme, dass zu Hause jeder so lange ins Krankenhaus geht, wie es nötig ist. Keine Frage dazu in den Texten.
 - Vorschlag: Bei schwer und sehr schwer ein Blatt "Go to hospital" oder "Heal at home", mit Risiko und Preis.
 
-### F31 (C) K186, P141. Beim Kauf mit einem Knopf gibt es keine Wahl "billiger"
+### F29 (C) K186, P141. Beim Kauf mit einem Knopf gibt es keine Wahl "billiger"
 - Fehlt: Umstellen, ob "Buy what is missing" das neueste oder das billigste Modell nimmt.
 - Der Spieler merkt: Es wird immer das neueste gekauft, solange das Geld reicht.
 - Nachweis: AusruestungSeite.cs:36 hat nur den einen Knopf. GeldAusruestung.cs:115-126 kennt "billig", auf der Seite gibt es dafür nichts.
 - Vorschlag: Häkchen "cheapest that is safe" neben dem Knopf.
 
-### F32 (B) K330, P223. Bilder einer Bergseite kann der Spieler nicht selbst bestellen
+### F30 (B) K330, P223. Bilder einer Bergseite kann der Spieler nicht selbst bestellen
 - Fehlt: Knopf "Order a picture" mit einer Woche Post, beim Planen einer Route oder Linie.
 - Der Spieler merkt: Wenn das Bild grau ist, kann er nur Leute um ein Foto bitten.
 - Nachweis: BestelleBild (GeldAusruestung.cs:282) wird nur von PlanungRoute.cs:130 für die anderen gerufen, keine Seite ruft es. PersonReden.cs:51 bietet nur "Ask for a photo".
 - Vorschlag: Knopf bei der Route mit Preis und Ankunftstag.
+
+### F31 (B) P46, keine Zeile in der Liste. Abenteuer gibt es im World Mode nicht
+- Fehlt: Alle Abenteuer (Südpol, Nordpol, Grönland, Wüsten, Dschungel, Eisfelder) als Ziel, das man planen kann.
+- Der Spieler merkt: Er findet sie nirgends. Lebensziele, die ein Abenteuer verlangen, kann niemand erreichen.
+- Nachweis: Spiel Polo (Startzahl 77, 1975), Planning, "Find a mountain": "Greenland" und "Sahara" ergeben "Nothing found.", "Pole" findet nur den Fels "Totem Pole". Alle 25 Abenteuer in `daten/massivliste.json` haben keine Lage (lat, lon), und `Karriere/Geruest/Bergverzeichnis.cs` nimmt nur Ziele mit Lage. Deshalb planen auch die anderen Kletterer keine (nur im Programm nachgewiesen). In `daten/planung.json` verlangen sieben Ziele ein Abenteuer. Die Abenteuerregeln im Teil von 5E (etwa K655, K663) können so nicht wirken.
+- Zu entscheiden: jetzt anschließen oder später. Vorschlag: Abenteuern eine Lage geben, als Ziel zulassen und beim Start ins Abenteuerspiel der einzelnen Tour führen. Wird es verschoben, die sieben Ziele bis dahin ausblenden.
+
+### F32 (B) P349, keine Zeile in der Liste. Tragtiere kann man im World Mode nicht wählen
+- Fehlt: die Zahl der Tragtiere auf dem Weg ins Basislager. In der einzelnen Tour gibt es sie auf der Packseite.
+- Der Spieler merkt: Er sieht nicht, ob Yaks, Maultiere oder Kamele mitgehen und was das spart. Den Preisvorteil verrechnet das Spiel still bei den Trägern.
+- Nachweis: `Seiten/Spiel/SpielwertePacken.cs:92-96`, `AufDemAnmarsch` liefert in der Karriere nichts. `Karriere/Geld/GeldFahrt.cs:79-81` rechnet "jeder Leiter mietet welche". Nur im Programm nachgewiesen. Ob die Tiere auf dem Marsch mitlaufen und Verletzte tragen, habe ich nicht geprüft.
+- Vorschlag: dieselbe Zeile "Tragtiere mehr oder weniger" auf der Packseite der Karriere.
+
+## Regeln, die in der Liste ganz fehlen (Stichprobe)
+
+Gesucht habe ich nach Regelnummern im Konzept, zu denen es keine Zeile gibt.
+
+| Regel | Worum es geht | Stand |
+|---|---|---|
+| P46, P331, P344 | Abenteuer | Nicht wählbar, F31 |
+| P349 | Tragtiere | Nicht wählbar, F32 |
+| P92 | Liste zum Vorbereiten vom Start rückwärts | Gebaut, steht auf der Reiseseite unter "Still to do" (`FahrtSeite.cs:34`, nur im Programm nachgelesen) |
+| P245 | Ausrüstung vor Ort einlagern | Gebaut, der Spieler wird gefragt (`Einlagern.cs`, nur im Programm nachgelesen) |
+| P21, P26, P172, P214, P346 bis P348 | Route planen, Schnee, grober Plan, Gipfelziele, Regeln am Berg | Nicht als eigene Zeilen geprüft. Vorschlag, sie in die Liste aufzunehmen |

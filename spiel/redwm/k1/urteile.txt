@@ -7,14 +7,14 @@
 169|ja|ja|Ereignisse mit Wahl, wenn der Spieler leitet (ReiseSeite Block "marschfrage"; Leiten/Marsch.cs). Werte aus anmarsch.json.
 172|teils|nein|F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug.
 173|ja|ja|Sperrjahre je Land, Gebirge und Berg (genehmigungen.json, expeditionen.json gebiete_zu, Bhutan über 6.000 m); Planungsseite und Genehmigungsseite zeigen gesperrt.
-227|ja|—|Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen.
-232|ja|—|Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen.
+227|ja|entfällt|Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen.
+232|ja|entfällt|Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen.
 248|ja|ja|Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene.
 249|ja|teils|Partner, Heirat, Kinder, Trennung, Kletterpaare, Weiterspielen mit dem Kind sind da (Fragen, Personenseite, Familie). Siehe F7 und F8.
 250|ja|ja|Anteil ins Leben je Partnertyp gerechnet (GeldHaushalt.FehltAmLeben), Beschwerde kommt als Frage mit Antworten.
-251|ja|—|Partnerlohn je nach Kinderalter (Beziehungen/Familie.cs). Nichts zu wählen.
+251|ja|entfällt|Partnerlohn je nach Kinderalter (Beziehungen/Familie.cs). Nichts zu wählen.
 252|ja|nein|F7: Konto und Schulden halbiert, Unterhalt gezahlt. Haus oder Wohnung wird immer von selbst verkauft.
-312|ja|—|Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen.
+312|ja|entfällt|Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen.
 314|ja|ja|Block im Kopf in Leiten/Glaube.cs; Mitkletterer sagen ab, die Absage steht auf der Planungsseite.
 260|teils|teils|F10: Everest und Cho Oyu ab 1995 mit Teams, Führerstelle und Seilen; alle späteren Firmenberge (2010, 2015) fehlen.
 261|ja|ja|Testspiel 1963, Everest: Belagerung 12 Kletterer je 9.458 M (rund 113.000, Konzept 127.000), drei weitere Formen mit Preis zur Wahl. Spätere Jahre nicht nachgemessen.
@@ -26,257 +26,257 @@
 258|ja|ja|Jahresrechnung der anderen (PlanungSaison.WillUmziehen, GeldHaushalt Wohnen/Zelt, Kind/Partner raus aus dem Zelt); der Spieler wählt auf der Seite Wohnung selbst.
 285|ja|ja|Organisatoren je Verein, Januar Ziel und Geld, Nachfolge nach Passung, Führung, Bilanz, Ansehen; Spieler bekommt die Stelle als Frage, Stellvertreter wählt er am Berg (Rollen).
 286|ja|ja|Nachwuchsexpedition eines Talente-Förderers (Vereinsziele.cs Nachwuchs, 3 bis 5 unter 25, 6.000 bis 8.000 m).
-287|ja|—|Punkte wie in der Tabelle (Vereine.cs BilanzNachTour und Platz). Nichts zu wählen.
+287|ja|entfällt|Punkte wie in der Tabelle (Vereine.cs BilanzNachTour und Platz). Nichts zu wählen.
 288|ja|ja|Tausch, große Leiter, Staat (Vereine.cs, Staat.cs, PlanungZiele). Spieler als Organisator bekommt Fragen "stelle" und "auftrag".
 294|ja|ja|Chronik auf der Bergseite (Geschichte, Touren, Zeitung, offene Rekorde), Verschwundene samt Finden, Hall of Fame mit Seite.
-295|ja|—|33 Tote und 22 Lebende in den Daten (hall_of_fame_*.json), Seite Hall of Fame. Nichts zu wählen.
-296|ja|—|Ehrung ab 2.000, Preis ab 1.000, Alter 45, Januar (RuhmEhrung.cs, ruhm.json ehrungen). Nichts zu wählen.
+295|ja|entfällt|33 Tote und 22 Lebende in den Daten (hall_of_fame_*.json), Seite Hall of Fame. Nichts zu wählen.
+296|ja|entfällt|Ehrung ab 2.000, Preis ab 1.000, Alter 45, Januar (RuhmEhrung.cs, ruhm.json ehrungen). Nichts zu wählen.
 297|ja|ja|Verfassung, Ruhm und Gehör nach der Tabelle (ruhm.json, RuhmEhrung.cs); Meldung in der Zeitung.
-298|ja|—|startansehen_1963.json mit 194 Leuten. Nichts zu wählen.
+298|ja|entfällt|startansehen_1963.json mit 194 Leuten. Nichts zu wählen.
 299|teils|nein|F13: erfundene Namen da, der Schalter auf echte Namen fehlt.
 302|ja|ja|Aktiv, Halbrente, Rente (PlanungZiele, Einstellung), Grenze in Halbrente 25; der Spieler hat "Für immer mit dem Klettern aufhören" auf seiner Seite.
-303|ja|—|Anlässe, Grundwert, Alterspunkte und Eigenschaften wie im Konzept (ruhiger_werden.json). Nur für die anderen.
-304|ja|—|Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen.
-305|ja|—|Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen.
-309|ja|—|Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs).
-310|ja|—|Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen.
-216|ja|—|Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen.
-217|ja|—|Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen).
-218|ja|—|Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen.
+303|ja|entfällt|Anlässe, Grundwert, Alterspunkte und Eigenschaften wie im Konzept (ruhiger_werden.json). Nur für die anderen.
+304|ja|entfällt|Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen.
+305|ja|entfällt|Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen.
+309|ja|entfällt|Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs).
+310|ja|entfällt|Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen.
+216|ja|entfällt|Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen.
+217|ja|entfällt|Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen).
+218|ja|entfällt|Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen.
 222|ja|ja|Gemeinsame Uhr und Hilfe für andere Teams (Gemeinschaft.cs, Helfen.cs); der Spieler wird gefragt.
 223|ja|ja|Spur und Seile nutzbar, Steine von oben, Warten an Engstellen, Helfen, Zusammengehen mit Frage (Teams/). Nur Code gelesen.
-224|ja|—|Ferne bekommen Punkte für Biwak, Notlage und bei Einzeltouren fürs Helfen (Fernregeln.cs Zeile 78-81, Expeditionslernen.cs). Auf fernen Expeditionen gibt es keine Hilfe für fremde Teams.
-228|ja|—|Etappen an Lager, Biwak und Wechsel der Schwere (Karriere/Fern). Code gelesen, nicht nachgemessen.
+224|ja|entfällt|Ferne bekommen Punkte für Biwak, Notlage und bei Einzeltouren fürs Helfen (Fernregeln.cs Zeile 78-81, Expeditionslernen.cs). Auf fernen Expeditionen gibt es keine Hilfe für fremde Teams.
+228|ja|entfällt|Etappen an Lager, Biwak und Wechsel der Schwere (Karriere/Fern). Code gelesen, nicht nachgemessen.
 234|ja|ja|Unfälle bei Hobbygruppen, Helfen als Frage (Helfen.cs).
-235|ja|—|wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs.
-315|ja|—|Gebiete bis 30 km und Stücke bis 40x40 km aus daten/karten.json, Rettung über das Gebiet. Nur Daten und Code gesehen.
-316|ja|—|303 Gebiete in daten/karten.json.
-317|ja|—|Schnee je Gegend, Höhe, Richtung, Steilheit, erst auf Nachfrage (Welt/Schnee.cs).
-318|ja|—|Halbwertszeit, Tauen 3 cm, Regen 6 cm, steile Hänge, Aufweichen, Südhalbkugel (Welt/Schnee.cs).
-319|ja|—|Wetter aus Welt und Datum, drei Schritte am Tag (Welt/Wetter.cs, Tageslicht.cs). Nichts zu wählen.
+235|ja|entfällt|wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs.
+315|ja|entfällt|Gebiete bis 30 km und Stücke bis 40x40 km aus daten/karten.json, Rettung über das Gebiet. Nur Daten und Code gesehen.
+316|ja|entfällt|303 Gebiete in daten/karten.json.
+317|ja|entfällt|Schnee je Gegend, Höhe, Richtung, Steilheit, erst auf Nachfrage (Welt/Schnee.cs).
+318|ja|entfällt|Halbwertszeit, Tauen 3 cm, Regen 6 cm, steile Hänge, Aufweichen, Südhalbkugel (Welt/Schnee.cs).
+319|ja|entfällt|Wetter aus Welt und Datum, drei Schritte am Tag (Welt/Wetter.cs, Tageslicht.cs). Nichts zu wählen.
 320|ja|teils|Zustand, Sturm, Vorräte, Gletscher (Lager/Lager.cs, Abnutzung.cs); Meldung "verlassenes Lager", Zelt mitbenutzen geht. Dass man sich dort Vorräte nehmen kann, habe ich nicht nachgewiesen.
 322|ja|ja|Alte Spur, Seile, Lager und Neuschnee wirken (Karriere/Fern/Bergzustand.cs, Welt/Spuren.cs).
-323|—|—|Nicht im Spiel prüfbar: Größe der Auslieferung und Kartenpaket sind eine Frage der Verpackung.
-324|nein|—|F14: keine Stelle, an der sich der Spielstand die Größe der Welt beim Start merkt.
+323|entfällt|entfällt|Nicht im Spiel prüfbar: Größe der Auslieferung und Kartenpaket sind eine Frage der Verpackung.
+324|nein|entfällt|F14: keine Stelle, an der sich der Spielstand die Größe der Welt beim Start merkt.
 77|teils|nein|F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren.
 5|ja|ja|Talent und Schwerpunkt auf Seite 3 beim neuen Kletterer, mit 18 und ab Kindheit.
 151|ja|ja|Über die Heimat: Kalifornien bringt die Big-Wall-Touren, alle anderen Regionen die alpinen (daten/kindheit.json, leute.json).
-195|ja|—|9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg).
-225|ja|—|Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs).
-327|ja|teils|F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen.
-300|ja|teils|F17: Wert, Rekorde, Preise, Anteile, Ansehen, Ruhm und Zeitung werden gerechnet. Beim Planen steht nicht, was die Tour wert ist, und kein Hinweis auf eine fehlende Direttissima.
+195|ja|entfällt|9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg).
+225|ja|entfällt|Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs).
+327|ja|ja|Pläne über Jahre mit Begründung; Fristenliste steht auf der Reiseseite unter "Still to do" (FahrtSeite.cs:34, nur im Programm nachgelesen)
+300|ja|teils|F16: Wert, Rekorde, Preise, Anteile, Ansehen, Ruhm und Zeitung werden gerechnet. Beim Planen steht nicht, was die Tour wert ist, und kein Hinweis auf eine fehlende Direttissima.
 33|ja|ja|Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen.
-230|ja|—|Startgeld jetzt mit Alter und Land (Karriere/Geld/Geldthema.cs:53).
-244|ja|—|Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs).
-7|ja|—|Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden.
-23|ja|—|Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs).
-306|ja|—|Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied.
+230|ja|entfällt|Startgeld jetzt mit Alter und Land (Karriere/Geld/Geldthema.cs:53).
+244|ja|entfällt|Der Partner wird nur noch abgezogen, wenn es einen gibt (Karriere/Leute/LeuteBekannte.cs).
+7|ja|entfällt|Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden.
+23|ja|entfällt|Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs).
+306|ja|entfällt|Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied.
 46|ja|ja|Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund.
-231|ja|—|Alter und Land wirken auf das Startgeld (Geldthema.cs:53).
+231|ja|entfällt|Alter und Land wirken auf das Startgeld (Geldthema.cs:53).
 63|ja|ja|Lehre, Abitur, Studium mit Studienjahren und Sommerferien; gesperrte Berufe stehen mit Grund auf der Arbeitsseite.
-65|ja|teils|F19: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis.
-67|ja|teils|F19: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis.
+65|ja|teils|F18: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis.
+67|ja|teils|F18: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis.
 66|ja|ja|Zelt, Einziehen des Partners und Miete unterwegs sind drin.
 71|ja|ja|Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler.
 78|ja|ja|Auto weg, dann Wohnung, mit Satz an den Spieler.
-100|teils|—|F18: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht.
-198|ja|nein|F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten.
-263|ja|—|Alle 20 Startexpeditionen gelten als bezahlt, auch Baltoro Kangri (Karriere/Geld/GeldFahrt.cs:154).
+100|teils|entfällt|F17: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht.
+198|ja|nein|F20: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten.
+263|ja|entfällt|Alle 20 Startexpeditionen gelten als bezahlt, auch Baltoro Kangri (Karriere/Geld/GeldFahrt.cs:154).
 279|ja|ja|Antrag ohne Route wird jetzt abgelehnt; Stiftungen stehen auf der Seite Clubs and foundations.
-84|teils|—|F20: Hausberge bis 250 km sind da. Dass man zu Hause die Wege zu 90 % kennt, fehlt.
-93|teils|teils|F20: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt.
-115|teils|nein|F22: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan.
-116|teils|nein|F22: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers.
-117|ja|—|Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen.
-118|ja|—|Sommerlager mit Touren und Höchstschwierigkeit (Staat.cs). Nur im Programm nachgewiesen.
-119|ja|—|China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen.
-121|ja|—|Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen.
+84|teils|entfällt|F19: Hausberge bis 250 km sind da. Dass man zu Hause die Wege zu 90 % kennt, fehlt.
+93|teils|teils|F19: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt.
+115|teils|nein|F21: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan.
+116|teils|nein|F21: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers.
+117|ja|entfällt|Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen.
+118|ja|entfällt|Sommerlager mit Touren und Höchstschwierigkeit (Staat.cs). Nur im Programm nachgewiesen.
+119|ja|entfällt|China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen.
+121|ja|entfällt|Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen.
 122|ja|teils|Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen.
-19|ja|—|Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs).
+19|ja|entfällt|Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs).
 59|ja|ja|Trampen, Motorrad und Auto mit den Kilometern je Tag wie in der Tabelle (daten/reisen.json); Fahrzeug kauft man auf der Wohnungsseite.
-60|ja|teils|F23: Partner im Wochenplan wählbar. Er wird nicht gefragt, und wenn er nicht kommt, steht nichts da.
+60|ja|teils|F22: Partner im Wochenplan wählbar. Er wird nicht gefragt, und wenn er nicht kommt, steht nichts da.
 301|ja|ja|Neuer Kletterer, weiter mit dem Kind, Hauptmenü; aufhören auf der eigenen Seite.
-308|ja|—|Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert.
+308|ja|entfällt|Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert.
 325|ja|ja|Yosemite jetzt richtig; die guten Monate stehen im Plan.
-10|ja|—|Mit Flasche ab 7.000 m halbe Punkte und leichtere Stufe (Karriere/Fern/Fernregeln.cs:46).
-16|ja|—|Gescheiterte Stellen zählen anteilig (Fernregeln.cs, "zaehlt").
+10|ja|entfällt|Mit Flasche ab 7.000 m halbe Punkte und leichtere Stufe (Karriere/Fern/Fernregeln.cs:46).
+16|ja|entfällt|Gescheiterte Stellen zählen anteilig (Fernregeln.cs, "zaehlt").
 20|ja|ja|Klettergarten im Wochenplan lehrt über die Heimgrenze hinaus.
-148|ja|—|Schule führt jetzt zum Studenten mit Abitur (Leute/LeuteKindheit.cs:25).
-68|ja|—|Neue Lebensart gilt ab dem nächsten Monat (Geld/GeldHaushalt.cs:204).
+148|ja|entfällt|Schule führt jetzt zum Studenten mit Abitur (Leute/LeuteKindheit.cs:25).
+68|ja|entfällt|Neue Lebensart gilt ab dem nächsten Monat (Geld/GeldHaushalt.cs:204).
 26|ja|ja|Wochenplan und "Change a single day" auf der Seite Your week
-27|ja|teils|Nur 1 Tag, 1 Woche, bis etwas passiert; Monat und Datum fehlen (F24)
-28|ja|nein|Halten lässt sich nirgends abschalten, Aktion halt_setzen hat keinen Knopf (F24)
-29|ja|—|Nichts zu wählen
-30|ja|—|Nur Rechnung
+27|ja|teils|Nur 1 Tag, 1 Woche, bis etwas passiert; Monat und Datum fehlen (F23)
+28|ja|nein|Halten lässt sich nirgends abschalten, Aktion halt_setzen hat keinen Knopf (F23); Folge beim Abschalten siehe Nr 23
+29|ja|entfällt|Nichts zu wählen
+30|ja|entfällt|Nur Rechnung
 31|ja|ja|Your week sagt, wie viel der Abend zählt
-32|ja|—|Nichts zu wählen
-219|ja|—|Nur Rechnung
-220|ja|—|Nur Rechnung
-221|ja|—|Nur Rechnung
-226|ja|—|Prüfung im Programm
-229|ja|—|Nur Rechnung
-233|ja|—|Nur Rechnung
-236|ja|—|Nur Rechnung
-152|ja|—|Nur Rechnung
+32|ja|entfällt|Nichts zu wählen
+219|ja|entfällt|Nur Rechnung
+220|ja|entfällt|Nur Rechnung
+221|ja|entfällt|Nur Rechnung
+226|ja|entfällt|Prüfung im Programm
+229|ja|entfällt|Nur Rechnung
+233|ja|entfällt|Nur Rechnung
+236|ja|entfällt|Nur Rechnung
+152|ja|entfällt|Nur Rechnung
 153|ja|nein|Reiseart wählt das Programm, bekannt (AUFTRAG_WM_BEHEBEN Teil D)
 154|ja|nein|Flug als Wahl fehlt, bekannt (Teil D); Tage und Preis stehen auf der Planungsseite
-155|ja|—|Nur Rechnung
-156|ja|—|Nur Rechnung
-157|ja|—|Beispiele, nichts zu wählen
+155|ja|entfällt|Nur Rechnung
+156|ja|entfällt|Nur Rechnung
+157|ja|entfällt|Beispiele, nichts zu wählen
 158|ja|ja|Fahrzeug kaufen und verkaufen unter Flat and moving
 159|ja|teils|Fahrzeug verkaufen geht; Flug ans Basislager als Wahl fehlt, bekannt (Teil D)
 165|ja|ja|Planungsseite nennt Gehtage
-166|ja|—|Nichts zu wählen
-167|ja|—|Daten
-170|ja|ja|Frage Schiff oder Flugzeug für das Material
+166|ja|entfällt|Nichts zu wählen
+167|ja|entfällt|Daten
+170|ja|ja|Frage Schiff oder Flugzeug für das Material; angezeigter Preis weicht ab (bekannt, Nr 61)
 171|ja|teils|Freigepäck hängt an der Reiseart, die man nicht wählt, bekannt (Teil D)
 174|ja|ja|Planungsseite warnt: There is a war there / The area is not safe
-175|ja|teils|Warnung für unsicher und Krieg ja, Schutzgeld wird still abgebucht (F25)
+175|ja|teils|Warnung für unsicher und Krieg ja, Schutzgeld wird still abgebucht (F24)
 176|ja|ja|Vorfall wird als Frage-Blatt erzählt (karriere_frage.vorfall_*)
-177|ja|teils|Entführung wird erzählt, Freilassung nie (F26)
-178|ja|—|Nichts zu wählen
-326|ja|—|Nichts zu wählen
-311|ja|—|Stützwerte
-313|teils|teils|Eigener Wetterdienst nicht wählbar, Kosten des Berichts werden nie bezahlt (F27)
-321|ja|—|Nur Rechnung
+177|teils|teils|Freilassung ohne Satz (bekannt, BERICHT_REDWM Nr 27), Familie stört ein Kriegsgebiet nicht (Nr 52)
+178|ja|entfällt|Nichts zu wählen
+326|ja|entfällt|Nichts zu wählen
+311|ja|entfällt|Stützwerte
+313|teils|teils|Eigener Wetterdienst nicht wählbar, Kosten des Berichts werden nie bezahlt (F25)
+321|ja|entfällt|Nur Rechnung
 103|ja|ja|Beim Erstellen wählbar (Schritt Character)
 104|ja|ja|Vorlieben, Gegenden, Never does beim Erstellen wählbar
-105|ja|—|Würfelreihenfolge
-106|ja|—|Daten
-107|ja|—|Daten
-108|ja|—|Nur Rechnung
-109|ja|—|Nur Rechnung
-110|ja|—|Nur Rechnung
-111|ja|—|Nur Rechnung
-112|ja|—|Nur Rechnung
+105|ja|entfällt|Würfelreihenfolge
+106|ja|entfällt|Daten
+107|ja|entfällt|Daten
+108|ja|entfällt|Nur Rechnung
+109|ja|entfällt|Nur Rechnung
+110|ja|entfällt|Nur Rechnung
+111|ja|entfällt|Nur Rechnung
+112|ja|entfällt|Nur Rechnung
 113|ja|ja|Unpassendes ist beim Erstellen grau, mit Hinweis
-202|ja|—|Erzeugung
-203|ja|—|Erzeugung
-204|ja|—|Erzeugung
-205|ja|—|Daten
-206|ja|—|Daten
-207|ja|—|Erzeugung
-208|ja|—|Erzeugung
-209|ja|—|Erzeugung
+202|ja|entfällt|Erzeugung
+203|ja|entfällt|Erzeugung
+204|ja|entfällt|Erzeugung
+205|ja|entfällt|Daten
+206|ja|entfällt|Daten
+207|ja|entfällt|Erzeugung
+208|ja|entfällt|Erzeugung
+209|ja|entfällt|Erzeugung
 210|ja|ja|Talent beim Erstellen wählbar
 211|ja|ja|Punkte beim Erstellen verteilbar
-212|ja|—|Erzeugung
+212|ja|entfällt|Erzeugung
 213|ja|ja|Seite Talent: Punkte selbst verteilen
-214|ja|—|Nur Rechnung
+214|ja|entfällt|Nur Rechnung
 215|ja|ja|Name beim Erstellen wählbar oder gewürfelt
-237|ja|—|Regel für die anderen, man kann als Frau spielen
-238|ja|—|Regel für die anderen
-245|ja|—|Erzeugung
-246|ja|—|Erzeugung
-247|ja|—|Erzeugung
-85|ja|—|Daten
-86|ja|—|Daten
-87|ja|—|Nichts zu wählen
-88|ja|—|Nichts zu wählen
+237|ja|entfällt|Regel für die anderen, man kann als Frau spielen
+238|ja|entfällt|Regel für die anderen
+245|ja|entfällt|Erzeugung
+246|ja|entfällt|Erzeugung
+247|ja|entfällt|Erzeugung
+85|ja|entfällt|Daten
+86|ja|entfällt|Daten
+87|ja|entfällt|Nichts zu wählen
+88|ja|entfällt|Nichts zu wählen
 89|ja|ja|Umzugsseite zeigt Kosten und Packtage
 90|ja|teils|Überfahrt fürs Auto steckt still in der Summe, verkaufen geht auf derselben Seite
-91|ja|—|Beispiele
+91|ja|entfällt|Beispiele
 92|ja|ja|Umzugsseite nennt Datum, Stelle und Hilfsarbeit
 94|ja|ja|Gesperrte Orte mit Grund (border is closed, state decides)
 80|ja|ja|Direktstart: Land, Ort, Alter, Punkte
 81|ja|ja|Staatsstart sagt, dass der Staat Stelle und Klettern zahlt
 82|ja|ja|Erst Land, dann Ort
-83|ja|—|Daten
-240|ja|—|Erzeugung
-241|ja|—|Erzeugung
-242|ja|—|Daten
-243|ja|—|Daten
+83|ja|entfällt|Daten
+240|ja|entfällt|Erzeugung
+241|ja|entfällt|Erzeugung
+242|ja|entfällt|Daten
+243|ja|entfällt|Daten
 79|ja|ja|Kindheit: Region und Ort wählbar
 123|ja|ja|Kindheit gespielt bis zur ersten Tour
-124|ja|—|Nichts zu wählen
-125|ja|—|Nichts zu wählen
-126|ja|—|Kindheit nur als Junge, so gewollt
+124|ja|entfällt|Nichts zu wählen
+125|ja|entfällt|Nichts zu wählen
+126|ja|entfällt|Kindheit nur als Junge, so gewollt
 127|ja|ja|Ablauf mit Antworten, Trainingsplan ab 13 (Make a plan)
 128|ja|ja|Change training plan
-129|ja|—|Ergebnis der Kindheit
-130|ja|—|Nur Rechnung
-131|ja|—|Nur Rechnung
-132|ja|—|Nichts zu wählen
-133|ja|—|Nichts zu wählen
-134|ja|—|Nichts zu wählen
-135|ja|—|Nichts zu wählen
-136|ja|—|Nichts zu wählen
+129|ja|entfällt|Ergebnis der Kindheit
+130|ja|entfällt|Nur Rechnung
+131|ja|entfällt|Nur Rechnung
+132|ja|entfällt|Nichts zu wählen
+133|ja|entfällt|Nichts zu wählen
+134|ja|entfällt|Nichts zu wählen
+135|ja|entfällt|Nichts zu wählen
+136|ja|entfällt|Nichts zu wählen
 137|ja|ja|Prüfung als gespielte Tour mit Antworten
-138|ja|—|Folge der Prüfung
+138|ja|entfällt|Folge der Prüfung
 139|ja|ja|Knopf für eigene Touren (d.eigene)
 140|ja|ja|Mentor verbietet oder rät ab, Text auf der Seite
-141|ja|—|Feste Touren
-142|ja|—|Daten
+141|ja|entfällt|Feste Touren
+142|ja|entfällt|Daten
 143|ja|ja|Frei oder Haken als Antwort mit 12
-144|ja|—|Lerninhalt
+144|ja|entfällt|Lerninhalt
 145|ja|ja|Route neu zeichnen mit 14, mit 18 ansehen oder No, thank you
-146|ja|—|Nichts zu wählen
+146|ja|entfällt|Nichts zu wählen
 147|ja|ja|Talent, Aussehen, Charakter, Körper wählbar
-149|ja|—|Nichts zu wählen
-150|ja|—|Nichts zu wählen
-45|ja|—|Nur Rechnung
+149|ja|entfällt|Nichts zu wählen
+150|ja|entfällt|Nichts zu wählen
+45|ja|entfällt|Nur Rechnung
 47|ja|ja|Work and money: Switch und Quit
 48|ja|ja|Work and money zeigt Stellen mit Grund
-49|ja|—|Daten
-50|ja|—|Erzeugung
+49|ja|entfällt|Daten
+50|ja|entfällt|Erzeugung
 51|ja|ja|Staat als Stelle gezeigt
-52|ja|—|Erzeugung
-53|ja|—|Erzeugung
+52|ja|entfällt|Erzeugung
+53|ja|entfällt|Erzeugung
 54|ja|ja|Holiday left this year auf Home und Work
-55|ja|—|Nur Rechnung
+55|ja|entfällt|Nur Rechnung
 56|ja|ja|Planungsseite Time off zeigt Folge
-57|ja|nein|Einzelne Urlaubstage kann man nirgends nehmen (F28)
+57|ja|nein|Einzelne Urlaubstage kann man nirgends nehmen (F26)
 58|ja|ja|Time off: You lose ... of pay
 61|ja|ja|Time off und Meldung vom Chef
 62|ja|ja|Spruch, Verwarnung, Kündigung als Meldung
-64|ja|teils|Beim Planen nur Lohnverlust, nicht dass man erst nach den Sommerferien zurück ist (F29)
+64|ja|teils|Beim Planen nur Lohnverlust, nicht dass man erst nach den Sommerferien zurück ist (F27)
 95|ja|ja|Work and money zeigt Lohn
 96|ja|ja|Stellenliste nennt Hindernis
 97|ja|ja|Home: Führtouren mit Play oder Skip, Anzahl wählbar
 98|ja|ja|Play this trip oder Skip this one
-99|ja|—|Nur Rechnung
-101|ja|—|Nur Rechnung
-102|ja|—|Nur Rechnung
-253|ja|—|Regel für die anderen
-329|ja|—|Siehe K253
+99|ja|entfällt|Nur Rechnung
+101|ja|entfällt|Nur Rechnung
+102|ja|entfällt|Nur Rechnung
+253|ja|entfällt|Regel für die anderen
+329|ja|entfällt|Siehe K253
 254|ja|ja|Work and money nennt Ausbildungsdauer, Switch
 255|ja|ja|Frage University, Learn a trade, Work right away
-256|ja|—|Nur Rechnung
-257|ja|—|Regel für die anderen, Profi ist wählbar
-259|ja|—|Regel für die anderen
-328|ja|teils|Lohnverlust gezeigt, Rückkehr nach den Ferien nicht (F29)
-69|ja|—|Regel für die anderen
+256|ja|entfällt|Nur Rechnung
+257|ja|entfällt|Regel für die anderen, Profi ist wählbar
+259|ja|entfällt|Regel für die anderen
+328|ja|teils|Lohnverlust gezeigt, Rückkehr nach den Ferien nicht (F27)
+69|ja|entfällt|Regel für die anderen
 70|ja|ja|Kaufen und verkaufen unter Flat and moving (Kredit dazu siehe F15)
 72|ja|ja|Laufzeit auf der Bankseite wählbar
-73|ja|ja|Bank nennt Höchstbetrag und Rate
-74|ja|—|Nur Rechnung
-75|ja|—|Nur Rechnung
-76|ja|—|Nur Rechnung
-196|ja|—|Daten
-197|ja|—|Nur Rechnung
+73|ja|ja|Bank nennt Höchstbetrag und Rate; Höhe anfangs falsch (bekannt, Nr 13 und 14)
+74|ja|entfällt|Nur Rechnung
+75|ja|entfällt|Nur Rechnung
+76|ja|entfällt|Nur Rechnung
+196|teils|entfällt|Im Kriegsgebiet kommt trotzdem Hilfe (bekannt, Nr 51)
+197|ja|entfällt|Nur Rechnung
 199|ja|ja|Frage mit Preis: versichern, nicht, schwindeln
-200|ja|—|Beispiele
-201|ja|ja|Absage mit Grund, Schwindeln als Antwort
-2|ja|—|Nur Rechnung
-3|ja|—|Nur Rechnung
-4|ja|—|Nur Rechnung
-8|ja|—|Nur Rechnung
-9|ja|—|Nur Rechnung
-11|ja|—|Nur Rechnung
-12|ja|—|Nur Rechnung
-13|ja|—|Nur Rechnung
-14|ja|—|Nur Rechnung
-15|ja|—|Nur Rechnung
-17|ja|—|Nur Rechnung
-18|ja|—|Nur Rechnung
-24|ja|—|Nur Rechnung
-37|ja|—|Nur Rechnung
-39|ja|—|Nur Rechnung
-40|ja|—|Nur Rechnung
-42|ja|—|Nur Rechnung
-43|ja|—|Nur Rechnung
-44|ja|—|Nur Rechnung
-307|ja|—|Nur Rechnung
+200|ja|entfällt|Beispiele
+201|teils|ja|Absage mit Grund; Schwindeln wählbar, hat aber keine Folgen (bekannt, Nr 54)
+2|ja|entfällt|Nur Rechnung
+3|ja|entfällt|Nur Rechnung
+4|ja|entfällt|Nur Rechnung
+8|ja|entfällt|Nur Rechnung
+9|ja|entfällt|Nur Rechnung
+11|ja|entfällt|Nur Rechnung
+12|ja|entfällt|Nur Rechnung
+13|ja|entfällt|Nur Rechnung
+14|ja|entfällt|Nur Rechnung
+15|ja|entfällt|Nur Rechnung
+17|ja|entfällt|Nur Rechnung
+18|ja|entfällt|Nur Rechnung
+24|ja|entfällt|Nur Rechnung
+37|ja|entfällt|Nur Rechnung
+39|ja|entfällt|Nur Rechnung
+40|ja|entfällt|Nur Rechnung
+42|ja|teils|Nur Rechnung; Meldung fehlt (bekannt, Nr 24)
+43|ja|entfällt|Nur Rechnung
+44|ja|entfällt|Nur Rechnung
+307|ja|entfällt|Nur Rechnung
 1|ja|ja|Beim Erstellen und im Profil gezeigt
 6|ja|ja|Meldung, wenn ein Wert steigt
 21|ja|ja|Training auf Your week
@@ -284,25 +284,48 @@
 25|ja|ja|Freier Tag hat zwei Felder
 34|ja|ja|Meldung nennt Datum
 35|ja|ja|Losgehen bleibt erlaubt, Zustand auf Home
-36|ja|teils|Krankenhaus auslassen kann man nicht wählen (F30)
+36|ja|teils|Krankenhaus auslassen kann man nicht wählen (F28)
 38|ja|ja|Verletzung als Meldung
 41|ja|ja|Krankheit als Meldung
 179|ja|ja|Gear: Buy what is missing
 180|ja|ja|Modelle im Shop wählbar
 181|ja|ja|Gear-Seite listet die Teile
 182|ja|ja|Gear-Seite
-183|ja|—|Nur Rechnung
+183|ja|entfällt|Nur Rechnung
 184|ja|ja|Zustand steht am Teil
-185|ja|—|Regel für Modelle
-186|ja|teils|Kein Umstellen auf billiger beim Ein-Knopf-Kauf (F31)
-187|ja|—|Nur Rechnung
+185|ja|entfällt|Regel für Modelle
+186|ja|teils|Kein Umstellen auf billiger beim Ein-Knopf-Kauf (F29)
+187|ja|entfällt|Nur Rechnung; Verlust ohne Satz (bekannt, Nr 28)
 188|ja|ja|Verkaufen und Flicken als Knöpfe
-189|ja|—|Nichts zu wählen
+189|ja|entfällt|Nichts zu wählen
 190|ja|ja|Packliste
 191|ja|ja|Used wird angeboten, mit Hinweis
-192|ja|—|Beispielpreise
-193|ja|—|Daten
+192|ja|entfällt|Beispielpreise
+193|ja|entfällt|Daten
 194|ja|ja|Bestellen aus dem Ausland im Shop
-330|ja|nein|Bild selbst bestellen geht nicht, nur andere um ein Foto bitten (F32)
-114|ja|—|Nur Rechnung
-120|ja|—|Nichts zu wählen
+330|ja|nein|Bild selbst bestellen geht nicht, nur andere um ein Foto bitten (F30)
+114|ja|entfällt|Nur Rechnung
+120|ja|entfällt|Nichts zu wählen
+264|ja|ja|Kosten- und Kontoanzeige, Expeditionstopf in der Rechnung
+265|ja|entfällt|Nur Rechnung
+266|ja|ja|Gast als Frage beim Fehlbetrag
+267|ja|entfällt|Nur Rechnung
+268|ja|ja|Angebot als Frage mit Sign oder Don't sign
+269|ja|entfällt|Nur Rechnung
+270|ja|entfällt|Nur Rechnung
+271|teils|teils|Lesungen werden selbst verplant (F12)
+272|ja|entfällt|Nur Rechnung
+273|ja|ja|Filmangebot als Frage
+274|ja|ja|Seite Clubs and foundations, von Planning aus
+277|ja|ja|Termine als Frage Go oder Skip
+278|ja|entfällt|Daten
+280|ja|entfällt|Daten
+281|ja|entfällt|Keine Bewerbung so gewollt
+282|ja|entfällt|Nur Rechnung
+283|ja|entfällt|Angebot kommt von selbst
+289|ja|entfällt|Daten
+290|ja|entfällt|Daten
+291|ja|entfällt|Daten
+292|ja|entfällt|Daten
+293|ja|entfällt|Nichts zu wählen
+331|ja|nein|Rechte kann der Spieler als Leiter nicht festlegen (F9)

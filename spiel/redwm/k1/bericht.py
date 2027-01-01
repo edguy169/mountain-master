@@ -16,5 +16,5 @@ kopf=open(os.path.join(W,'kopf.md'),encoding='utf-8').read().replace('{gepr}',st
 kopf=kopf.replace('{A}',str(len(re.findall(r'^### F\d+ \(A\)',funde,re.M)))).replace('{B}',str(len(re.findall(r'^### F\d+ \(B\)',funde,re.M)))).replace('{C}',str(len(re.findall(r'^### F\d+ \(C\)',funde,re.M))))
 zeilen=['| Regel | Rechnet | Auf der Seite wählbar und gesagt | Befund |','|---|---|---|---|']
 zeilen+=[f'| K{k} | {u[k][0]} | {u[k][1]} | {u[k][2]} |' for k in sorted(u)]
-open(os.path.join(S,'BERICHT_REDWM_K1.md'),'w',encoding='utf-8').write(kopf+'\n## Funde\n\n'+funde+'\n## Alle geprüften Zeilen\n\n"—" heißt: hier gibt es nichts zu wählen oder zu zeigen.\n\n'+'\n'.join(zeilen)+'\n')
+open(os.path.join(S,'BERICHT_REDWM_K1.md'),'w',encoding='utf-8').write(kopf+'\n## Funde\n\n'+funde+'\n## Alle geprüften Zeilen\n\n"entfällt" heißt: hier gibt es nichts zu wählen oder zu zeigen.\n\n'+'\n'.join(zeilen)+'\n')
 print('geprüft',len(u),'offen',len(offen))
