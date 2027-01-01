@@ -37,6 +37,8 @@ internal static class Karrierestart
                 var (k, ich, _) = Welt(kern, Berufe.Bergfuehrer, 20000, 9); foreach (var x in k.Fahrten.Alle.ToArray()) if (x.Stand == Fahrtstand.Geplant) k.Verteiler.Schritt(() => k.Fahrten.SageAb(x, Platzgrund.Wetter)); k.Fragen.Offen.ToList().ForEach(q => k.Fragen.Beantworte(q.Nr, q.OhneAntwort));
                 Springe(k, new DateOnly(1996, 3, 1)); var weg = kern.Teamregeln.Firmen.Wege.First(w => w.Seite is not null && w.Ziel is not null && w.Route is not null); Karriere.Fix11.Innen.Tue(k, k.Expeditionen, "FuehrtFirma", ich, weg.Ziel!, weg.Route!, new DateOnly(1996, 4, 1)); Fahre(k, k.Fahrten.Von(ich).First(x => k.Expeditionen.Firmenfahrt(x.Nr))); return k;
             }
+            case "klein": return Karriereleben.Klein(kern);
+            case "leben": return Karriereleben.Bis(kern, int.Parse(t[1], System.Globalization.CultureInfo.InvariantCulture));
             default: { var (k, _, _) = Welt(kern); k.Weiter(20); return k; }
         }
     }
@@ -59,6 +61,7 @@ internal static class Karrierestart
     /// <summary>Für die Proben im Browser: danach zeigt die Oberfläche die Seite, auf der man jetzt ist.</summary>
     public static void Zeige(Spielkern kern, string was)
     {
+        if (was.StartsWith("seite ", StringComparison.Ordinal)) { kern.Bruecke.Senden("start", "zeige", new JsonObject { ["seite"] = was[6..], ["ueber"] = false }); return; }
         var k = Bringe(kern, was); string seite = k.Lage == Lebenslage.Zuhause ? Karriereseitennamen.Zuhause : Karriereseitennamen.Reise; kern.Bruecke.Senden("start", "zeige", new JsonObject { ["seite"] = seite, ["ueber"] = false });
     }
 }

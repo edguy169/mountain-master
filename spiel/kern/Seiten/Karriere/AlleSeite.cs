@@ -39,7 +39,7 @@ public sealed class AlleSeite : Karriereseite
     private sealed record Einer(string Id, int Wer, string Name, int Geboren, int? Gestorben, string Land, double Werk, bool Halle, Mensch? P);
     private IEnumerable<Einer> Leute() => K.Bestand.Alle.Where(p => p.Art != Personenart.Angehoeriger).Select(p => new Einer(Nr(p.Nummer), p.Nummer, p.Name, p.Kletterer.Geburtstag.Year, p.Todestag?.Year, p.Kletterer.Land, K.Ruhm.Lebenswerk(p.Nummer), K.Ruhm.Ehrung(p.Nummer) == Ehrenart.HallOfFame, p))
         .Concat(K.Ruhm.HallOfFame.Where(e => e.Nummer == 0).Select(e => new Einer(e.Name, 0, e.Name, e.Geboren, e.Gestorben, e.Land, e.Lebenswerk, true, null)));
-    private string Landname(string land) => Bezeichnungen.Laender.TryGetValue(land, out var t) ? T(t) : "";
+    private new string Landname(string land) => Bezeichnungen.Laender.TryGetValue(land, out var t) ? T(t) : "";
     private (string Id, string Name)[] Laender() => K.Bestand.Alle.Select(p => p.Kletterer.Land).Distinct().Select(l => (l, Landname(l))).OrderBy(x => x.Item2, StringComparer.Create(CultureInfo.InvariantCulture, true)).ToArray();
 
     private bool Zeigen(Einer e) => (_suche.Length == 0 || PersonSeite.Passt(e.Name, _suche)) && (_land.Length == 0 || e.Land == _land) && _nur switch

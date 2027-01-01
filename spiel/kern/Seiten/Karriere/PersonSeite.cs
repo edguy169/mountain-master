@@ -37,6 +37,7 @@ public sealed partial class PersonSeite : Karriereseite
         Auswahl("umdrehen", "Die Geschichte andersherum (Antwort werte)", _ => { _aeltesteZuerst = !_aeltesteZuerst; return null; });
         Auswahl("lesen", "Eine Tour aufschlagen oder wieder zu (Antwort werte)", d => { _tour = Zahl(d, "nr"); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Zeile, minus 1 schlägt sie zu"));
         Auswahl("alle", "All climbers (Antwort zeige)", _ => Karriereseitennamen.Alle);
+        Auswahl("halle", "Hall of Fame (Antwort zeige)", _ => Karriereseitennamen.Halle); Auswahl("mentor", "Mentors (Antwort zeige)", _ => Karriereseitennamen.Mentor);
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { RedenZeile(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) RedenZeile(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Entscheidung("tun", "Ein Knopf im dritten Reiter (Antwort werte, nach dem Aufhören zeige mit dem Rückblick)", d => Tu(Text(d, "id")), new Angabe("id", Typ.Text, "id des Dings"));

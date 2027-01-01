@@ -8,6 +8,9 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 public static class Karriereseitennamen
 {
     public const string Zuhause = "karriere_zuhause", Vorhaben = "karriere_vorhaben", Welt = "karriere_welt", Leute = "karriere_person", Alle = "karriere_alle", Ende = "karriere_ende", Reise = "karriere_reise", Frage = "karriere_frage", Tour = "karriere_tour", Fahrt = "karriere_fahrt";
+    /// <summary>Die Seiten aus WM-SEITEN Teil D. Man kommt von einer der vier oder von einer Fahrt dorthin.</summary>
+    public const string Ausruestung = "karriere_ausruestung", Woche = "karriere_woche", Arbeit = "karriere_arbeit", Kredit = "karriere_kredit", Buecher = "karriere_buecher", Wohnung = "karriere_wohnung", Familie = "karriere_familie", Tagebuch = "karriere_tagebuch", Post = "karriere_post",
+        Kalender = "karriere_kalender", Zeitung = "karriere_zeitung", Genehmigung = "karriere_genehmigung", Leiten = "karriere_leiten", Verein = "karriere_verein", Halle = "karriere_halle", Mentor = "karriere_mentor", Berg = "karriere_berg";
     /// <summary>Die vier Punkte im Menü links, in dieser Reihenfolge.</summary>
     public static readonly IReadOnlyList<string> Menue = new[] { Zuhause, Welt, Leute, Vorhaben };
     /// <summary>Gehört die Seite zu einer laufenden Karriere?</summary>
@@ -64,6 +67,7 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Alles unter der Leiste.</summary>
     protected abstract void Fuelle(JsonObject o);
 
+
     private JsonObject Kopf()
     {
         var ich = K.Bestand.Finde(K.Spieler);
@@ -95,6 +99,12 @@ public abstract class Karriereseite : WerteSeite
     protected static JsonArray Texte(IEnumerable<string> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     /// <summary>Der Name einer Person, leer bei 0.</summary>
     protected string NameVon(int wer) => K.Bestand.Finde(wer)?.Name ?? "";
+    /// <summary>Das Land zu einem deutschen Namen, wie ihn Genehmigungen und Geldgeber führen.</summary>
+    protected string Landname(string deutsch)
+    {
+        if (deutsch.Length == 0) return ""; if (Bezeichnungen.Laender.Keys.FirstOrDefault(k => K.Regeln.LandDeutsch(k) == deutsch) is { } code) return T(Bezeichnungen.Laender[code]);
+        string s = MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Land(deutsch)[1..]; return Kern.Texte.Gibt(s) ? T(s) : deutsch;
+    }
     protected string Land(Mensch p) => Kern.Texte.Hole(Bezeichnungen.Laender[p.Kletterer.Land]);
     /// <summary>Der Kopf einer Person. Der Grund dahinter zeigt, wie es ihr geht (Merkliste 56).</summary>
     protected JsonObject Gesicht(int wer)
@@ -124,65 +134,23 @@ internal sealed class Karriereablauf
     public void Zeige(string wer) => (Wer, Reiter) = (wer, "profil");
     private Karrierewelt? _welt;
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler, dann ist nichts mehr aufgeschlagen.</summary>
-    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); Eingeladen.Clear(); Zeige(""); } _welt = k; }
+    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); (Berg, BergVon) = ("", ""); Eingeladen.Clear(); Zeige(""); } _welt = k; }
     /// <summary>Die Tour, die gerade geplant wird, und die geplante Fahrt, die gerade zu sehen ist.</summary>
     public Tourplan Plan = new(); public int Fahrt; public long Frage;
     /// <summary>Was gerade passiert ist, zum Beispiel wer abgesagt hat, welche Fahrt man gerade absagen will und wen man schon eingeladen hat.</summary>
     public string Meldung = ""; public int Absagen; public bool NeuerTraum; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
     /// <summary>Die Führung, die heute beginnt und übersprungen ist, nach ihrem ersten Tag.</summary>
     public DateOnly Uebersprungen;
+    /// <summary>Welcher Berg auf den Seiten Berg und Genehmigung aufgeschlagen ist und von welcher Seite man kam.</summary>
+    public string Berg = "", BergVon = "";
     private Kopfangaben? _koepfe;
     public Kopfangaben Koepfe(Spielkern kern) => _koepfe ??= new Kopfangaben();
-}
-
-/// <summary>World: die Karte, die gewählte Gegend, wer wo ist und die News (oberflaeche/world.png).</summary>
-public sealed class WeltSeite : Karriereseite
-{
-    private int _gebiet;
-    private string _suche = "", _berg = "";
-
-    internal WeltSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Welt, "World, die Karte mit allen Gegenden (P304)",
-        new Angabe("gegenden", Typ.Liste, "die Punkte der Karte, je nr, name, breite, laenge, ziele (Zahl der Berge), gute_zeit (ja, wenn der Monat gerade passt) und leute (so viele Teams sind dort, die man kennt)"),
-        new Angabe("gegend", Typ.Objekt, "die gewählte, nr, name, monate (die guten, 1 bis 12) und berge (je id, name, hoehe, routen und geschafft), leer ohne Wahl"),
-        new Angabe("suche", Typ.Text, "wonach gerade gesucht wird"),
-        new Angabe("gefunden", Typ.Liste, "Berge zur Suche, je id, name und gegend, höchstens 20"),
-        new Angabe("wer_ist_wo", Typ.Liste, "Who is where, Fahrten von Leuten, die man kennt, " + FahrtText),
-        new Angabe("berg", Typ.Objekt, "die Geschichte eines Bergs, id, name, hoehe und geschichte (je datum, art, route, wer), leer ohne Wahl"),
-        new Angabe("news", Typ.Liste, "Mountain News, je text und datum (Thema 7)"))
-    {
-        Auswahl("berg", "Die Geschichte eines Bergs (Antwort werte)", d => { _berg = Text(d, "id"); return null; }, new Angabe("id", Typ.Text, "Kennung des Bergs, leer für keinen"));
-        Auswahl("gegend", "Eine Gegend auf der Karte (Antwort werte)", d => { _gebiet = Zahl(d, "nr"); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Gegend, 0 für keine"));
-        Auswahl("suchen", "Find a mountain or route (Antwort werte)", d => { _suche = Text(d, "text").Trim(); return null; }, new Angabe("text", Typ.Text, "was geschrieben steht"));
-    }
-
-    private ILookup<int, Berginfo>? _nachGebiet;
-    protected override void Fuelle(JsonObject o)
-    {
-        _nachGebiet ??= K.Regeln.Berge.Alle.ToLookup(b => b.Gebiet);
-        var bekannt = K.SpielerLebt ? K.Beziehungen.Bekannte(K.Spieler) : Array.Empty<int>();
-        var fahrten = bekannt.SelectMany(K.Fahrten.Von).Where(f => f.Laeuft).DistinctBy(f => f.Nr).OrderBy(f => f.Nr).ToList();
-        o["gegenden"] = Liste(_nachGebiet.Select(g => new JsonObject
-        {
-            ["nr"] = g.Key, ["name"] = g.First().Gebietsname, ["breite"] = Math.Round(g.Average(b => b.Breite), 2), ["laenge"] = Math.Round(g.Average(b => b.Laenge), 2), ["ziele"] = g.Count(),
-            ["gute_zeit"] = K.Zeit.GuteMonate(g.First().Id).Contains(K.Heute.Month), ["leute"] = fahrten.Count(f => K.Regeln.Berge[f.Ziel].Gebiet == g.Key),
-        }));
-        o["gegend"] = !_nachGebiet.Contains(_gebiet) ? new JsonObject() : new JsonObject
-        {
-            ["nr"] = _gebiet, ["name"] = _nachGebiet[_gebiet].First().Gebietsname, ["monate"] = new JsonArray(K.Zeit.GuteMonate(_nachGebiet[_gebiet].First().Id).Select(m => (JsonNode?)m).ToArray()),
-            ["berge"] = Liste(_nachGebiet[_gebiet].OrderByDescending(b => b.Routen).ThenBy(b => b.Name, StringComparer.Ordinal).Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["hoehe"] = F.Meter(b.Hoehe), ["routen"] = b.Routen, ["geschafft"] = K.Ruhm.SchonGeschafft(b.Id) })),
-        };
-        o["suche"] = _suche;
-        o["gefunden"] = Liste(_suche.Length < 2 ? Array.Empty<JsonObject>() : K.Regeln.Berge.Alle.Where(b => b.Name.Contains(_suche, StringComparison.OrdinalIgnoreCase)).Take(20).Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["gegend"] = b.Gebiet }));
-        o["wer_ist_wo"] = Liste(fahrten.Select(FahrtWerte));
-        o["berg"] = K.Regeln.Berge.Finde(_berg) is not { } b ? new JsonObject() : new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["hoehe"] = F.Meter(b.Hoehe), ["geschichte"] = Liste(K.Ruhm.ChronikAm(b.Id).Select(e => new JsonObject { ["datum"] = F.Tag(e.Tag), ["art"] = e.Art.ToString().ToLowerInvariant(), ["route"] = e.Route, ["wer"] = Texte(e.Wer.Count == 0 ? new[] { e.Name } : e.Wer.Select(NameVon)) })) };
-        o["news"] = new JsonArray();
-    }
 }
 
 /// <summary>Alle Seiten im World Mode. Eine neue kommt nur hier dazu.</summary>
 public static class Karriereseiten
 {
-    public static IEnumerable<Seite> Alle(Spielkern k) { var a = new Karriereablauf(); return new Seite[] { new ZuhauseSeite(k, a), new VorhabenSeite(k, a), new WeltSeite(k, a), new PersonSeite(k, a), new AlleSeite(k, a), new EndeSeite(k, a), new FragenSeite(k, a), new PlanenSeite(k, a), new FahrtSeite(k, a), new ReiseSeite(k, a) }; }
+    public static IEnumerable<Seite> Alle(Spielkern k) { var a = new Karriereablauf(); return new Seite[] { new ZuhauseSeite(k, a), new VorhabenSeite(k, a), new WeltSeite(k, a), new PersonSeite(k, a), new AlleSeite(k, a), new EndeSeite(k, a), new FragenSeite(k, a), new PlanenSeite(k, a), new FahrtSeite(k, a), new ReiseSeite(k, a), new AusruestungSeite(k, a), new WocheSeite(k, a), new ArbeitSeite(k, a), new KreditBlatt(k, a), new BuecherBlatt(k, a), new WohnungSeite(k, a), new FamilieSeite(k, a), new TagebuchSeite(k, a), new PostSeite(k, a), new KalenderSeite(k, a), new ZeitungSeite(k, a), new GenehmigungSeite(k, a), new LeitenSeite(k, a), new VereinSeite(k, a), new HalleSeite(k, a), new MentorSeite(k, a), new BergSeite(k, a) }; }
 
     /// <summary>Meldet die Seiten an, sobald zum ersten Mal eine Karriere läuft. Der Prototyp merkt davon nichts.</summary>
     internal static void MeldeAn(Spielkern k)

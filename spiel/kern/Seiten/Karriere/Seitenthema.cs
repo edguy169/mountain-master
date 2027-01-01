@@ -25,6 +25,11 @@ public sealed partial class Seitenthema : SeitenPlatzhalter
     internal int Heim { get; set; }
     /// <summary>Fragen, die schon einmal von selbst aufgegangen sind. Danach stehen sie nur noch auf Home.</summary>
     internal HashSet<long> Gezeigt { get; } = new();
+    /// <summary>Was jemand auf eine Bitte geantwortet hat (WM-SEITEN D, Anfrage 107). Die Expeditionen sagen es nur beim Anhalten, hier bleibt es für die Post liegen.</summary>
+    internal List<Tagebuchzeile> Antworten { get; } = new();
+    /// <summary>So viele Antworten hebt der Spielstand auf, die ältesten fallen heraus.</summary>
+    private const int AntwortenHoechstens = 60;
+    internal void Hebt(DateOnly tag, IEnumerable<Halt> halte) { foreach (var h in halte) if (h.Text is { } t && Briefe.IstAntwort(t)) Antworten.Add(new Tagebuchzeile(tag, h.Wer, t)); if (Antworten.Count > AntwortenHoechstens) Antworten.RemoveRange(0, Antworten.Count - AntwortenHoechstens); }
     private bool AufDerKarte(Fahrt f) => Spielt && K.Spieler != 0 && f.Leute.Contains(K.Spieler) && (K.Kern.Werte as Spiel.Spielwerte)?.Karrierefahrt == f.Nr;
     public override bool BringtHeim(Fahrt f) { if (!AufDerKarte(f)) return false; Heim = f.Nr; return true; }
 
@@ -46,6 +51,7 @@ public sealed partial class Seitenthema : SeitenPlatzhalter
         SchreibeLeben(teil);
         teil["spielt"] = Spielt; if (FuehrtSelbst) teil["fuehrt"] = true; if (GefuehrtAm != default) teil["gefuehrt"] = GefuehrtAm.DayNumber;
         if (Heim != 0) teil["heim"] = Heim; if (Vorfall is { } v) teil["vorfall"] = new JsonArray((int)v.Art, v.Fahrt, v.Tote, v.Erwischt); if (Gezeigt.Count > 0) teil["gezeigt"] = new JsonArray(Gezeigt.Where(n => K.Fragen.Finde(n) is not null).Order().Select(n => (JsonNode?)n).ToArray());
+        if (Antworten.Count > 0) teil["antworten"] = new JsonArray(Antworten.Select(z => (JsonNode?)new JsonArray(z.Tag.DayNumber, z.Wer, Textstand.Schreibe(z.Text))).ToArray());
         if (Linien.Count > 0) teil["linien"] = new JsonObject(Linien.Select(x => KeyValuePair.Create(x.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), System.Text.Json.JsonSerializer.SerializeToNode(x.Value))));
     }
     protected override void Lies(JsonObject teil)
@@ -53,6 +59,7 @@ public sealed partial class Seitenthema : SeitenPlatzhalter
         LiesLeben(teil);
         _spielt = teil["spielt"]?.GetValue<bool>() ?? false; FuehrtSelbst = teil["fuehrt"]?.GetValue<bool>() ?? false; GefuehrtAm = DateOnly.FromDayNumber(teil["gefuehrt"]?.GetValue<int>() ?? 0); Linien.Clear(); Heim = teil["heim"]?.GetValue<int>() ?? 0; Vorfall = teil["vorfall"] is JsonArray a ? new Ereignis((Zwischenfallart)a[0]!.GetValue<int>(), a[1]!.GetValue<int>(), a[2]!.GetValue<int>(), a[3]!.GetValue<bool>()) : null;
         Gezeigt.Clear(); foreach (var n in teil["gezeigt"]?.AsArray() ?? new JsonArray()) Gezeigt.Add(n!.GetValue<long>());
+        Antworten.Clear(); foreach (var n in teil["antworten"]?.AsArray() ?? new JsonArray()) Antworten.Add(new Tagebuchzeile(DateOnly.FromDayNumber(n![0]!.GetValue<int>()), n[1]!.GetValue<int>(), Textstand.Lies(n[2]!.AsArray())));
         foreach (var (nr, l) in teil["linien"]?.AsObject() ?? new JsonObject()) if (System.Text.Json.JsonSerializer.Deserialize<Planlinie>(l) is { } p) Linien[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = p;
     }
 }

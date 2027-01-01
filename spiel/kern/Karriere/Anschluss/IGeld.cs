@@ -91,6 +91,20 @@ public sealed record Fahrtkosten(IReadOnlyList<Kostenposten> Posten, int Selbstk
 /// <param name="JeGast">Das zahlt ein Gast über seine Selbstkosten hinaus.</param>
 public sealed record Aufteilung(int JeZahler, int Gaeste, int JeGast);
 
+/// <summary>Warum er so nicht wohnen kann.</summary>
+public enum Wohnhindernis : byte { Keins, MitDerStelle, MitKindern, ZuTeuer }
+/// <param name="Umzug">Was der Umzug am selben Ort kostet.</param>
+/// <param name="Kredit">So viel gäbe die Bank höchstens dafür.</param>
+/// <param name="KannKaufen">Reicht, was er hat, zusammen mit dem Kredit?</param>
+public sealed record Wohnangebot(Wohnung Wohnung, int ImMonat, Wohnhindernis Nein, int Umzug, int Kaufpreis, int Kredit, bool KannKaufen);
+/// <param name="Name">Leer, wenn der Geber keinen Namen hat.</param>
+public sealed record Geldquelle(string Name, int Betrag);
+/// <summary>Das Geld für eine Fahrt auf einen Blick.</summary>
+/// <param name="Teile">Was jeder in die Kasse zahlt, ohne seine eigene Reise.</param>
+/// <param name="Fehlt">So viel kann das Team gerade nicht aufbringen.</param>
+/// <param name="Antrag">Bei dieser Stiftung liegt ein Antrag, leer ohne.</param>
+public sealed record Fahrtgeld(IReadOnlyList<Kostenposten> Posten, int Summe, IReadOnlyList<Geldquelle> Geber, IReadOnlyDictionary<int, int> Teile, int Fehlt, string Antrag);
+
 /// <summary>Was ein Geldgeber fördert (P146). Mehrere zugleich gehen.</summary>
 [Flags]
 public enum Foerderziel : byte { Keins = 0, Talente = 1, Alpen = 2, Hoehe = 4, GrosseWaende = 8, Neues = 16, SaubererStil = 32, Frauen = 64 }
@@ -265,6 +279,27 @@ public interface IGeld
     bool VeroeffentlichtTrotzdem(int wer, int leiter, bool lebenstraum, bool warObenOderDrama) => false;
     /// <summary>Was bei den Rechten herauskommt, wenn der Eingeladene nachverhandelt: die Stufe, auf die sie sich einigen, oder nichts, dann sagt er ab.</summary>
     Rechtestufe? VerhandeltRechte(int fahrtNr, int eingeladen, bool brauchtIhn, bool lebenstraum) => Rechtestufe.JederAlles;
+
+    // Nur für die Seiten
+    /// <summary>Was er in einem anderen Beruf im Monat bekäme, aufs Jahr verteilt (Anfrage 102).</summary>
+    int LohnAls(int wer, string beruf) => 0;
+    /// <summary>Alle vier Arten zu wohnen mit Preis und warum es nicht geht.</summary>
+    IReadOnlyList<Wohnangebot> Wohnungen(int wer) => Array.Empty<Wohnangebot>();
+    /// <summary>Was er für seine eigene Wohnung bekäme, ohne den Kredit abzuziehen, 0 ohne eigene.</summary>
+    int VerkaufWohnung(int wer) => 0;
+    /// <summary>Food and Lifestyle im Monat für ihn und wer mit ihm wohnt.</summary>
+    int LebenKostet(int wer, Lebensart a) => 0;
+    (int Preis, int ImMonat, int Verkauf) FahrzeugKostet(Fahrzeug f) => (0, 0, 0);
+    /// <summary>So viele Jahre müsste er dafür erst lernen oder studieren.</summary>
+    int Lernjahre(int wer, string beruf) => 0;
+    /// <summary>Bis dahin kann er von einer Teilzeitstelle nicht in eine andere wechseln (P79).</summary>
+    DateOnly? GebundenBis(int wer) => null;
+    /// <summary>Die Rate im Monat für diesen Kredit.</summary>
+    int Kreditrate(int betrag, int jahre) => 0;
+    /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
+    int Preis(int wer, IReadOnlyList<string> teile) => 0;
+    /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
+    Fahrtgeld? GeldFuer(int fahrtNr) => null;
 
     // ---- Bitten ----
     /// <summary>Stellt für eine geplante Fahrt einen Antrag bei einer Stiftung. Entschieden wird am 31. Januar oder 30. September mit <see cref="StiftungEntschieden"/>.</summary>

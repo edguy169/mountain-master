@@ -60,7 +60,7 @@ public sealed class FahrtSeite : Blattseite
         };
         if (p.HochtraegerZahl > 0) z.Add(new(T("karriere_fahrt.hochtraeger"), F.Zahl(p.HochtraegerZahl))); if (p.Flaschen > 0) z.Add(new(T("karriere_fahrt.flaschen"), F.Zahl(p.Flaschen))); if (weg.Gehtage >= 1) z.Add(new(T("karriere_fahrt.anmarsch"), T("karriere_fahrt.anmarsch_wert", ("ort", weg.Basislager), ("tage", Tage((int)Math.Ceiling(weg.Gehtage) + weg.Ruhetage)))));
         foreach (var g in K.Expeditionen.Eingelagertes(K.Spieler)) z.Add(new(T("karriere_fahrt.eingelagert"), T("karriere_fahrt.eingelagert_wert", ("kg", F.Zahl(g.Kg)), ("berg", Bergname(g.Bei)))));
-        return new Block("aufstellung", T("karriere_fahrt.aufstellung"), "links", false, z);
+        return new Block("aufstellung", T("karriere_fahrt.aufstellung"), "links", false, z, f.Leiter == K.Spieler ? new[] { Zu("leiten", T("karriere_leiten.titel"), Karriereseitennamen.Leiten) } : Array.Empty<Knopf>());
     }
 
     private Block Wer(Fahrt f, string nurLeiter)
