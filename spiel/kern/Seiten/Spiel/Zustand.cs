@@ -142,6 +142,8 @@ public sealed class Zustand
     public List<int> Gepackte { get; set; } = new();
     /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
     public bool Kinderplan { get; set; }
+    /// <summary>Der Mentor hat gewarnt und wartet auf die Antwort (FIX-15, F05).</summary>
+    public bool Kinderwarnung { get; set; }
 }
 
 /// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>
