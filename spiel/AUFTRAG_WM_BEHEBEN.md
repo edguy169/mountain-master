@@ -58,3 +58,14 @@ Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit 
 3. **Andere tun es auch:** untereinander, und sie fragen den Spieler, wenn er die Genehmigung hat. Auch weit weg vom Spieler benutzen sie dann Lager und Seile der großen Expedition (heute benutzen ferne Teams fremde Lager nie, `Fern/Bergzustand.cs`).
 4. **Höchstzahl, erlaubte Berge und Routen** der Genehmigung gelten für beide zusammen. Prüfen, ob das schon so ist.
 5. Der Spieler kann von sich aus fragen, nicht nur, wenn die Frage aufgeht. Prüfen.
+
+# Teil D, Reiseart selbst wählen (Auftraggeber, 01.01.2027, 22:50, zusammen mit Teil C)
+
+Fehler: Das Konzept (P73) kennt acht Reisearten mit Preis und Tempo, im Spiel nimmt aber immer das Programm die günstigste (`ZeitthemaReisen.cs`, `Plan`), auch für den Spieler.
+
+1. **Beim Planen einer Fahrt wählt der Spieler,** womit er fährt: alle Arten, die es von dort zu dieser Zeit gibt, je mit Preis, Dauer und wie viel Gepäck frei ist. Auch Trampen, wenn er genug Geld hat. Vorgeschlagen ist, was das Spiel heute nimmt. Was nicht geht, ist grau mit Grund (übers Meer, zu wenig Geld, kein eigenes Auto).
+2. **Hin und zurück getrennt.** Dieselbe Wahl bei der Heimfahrt und beim Weiterziehen. Auch der Flug zum Berg statt zu Fuß ist seine Wahl, wo es ihn gibt.
+3. **Alles rechnet damit:** Kosten, Urlaub, Ankunft, Abreise, Gepäck und Fracht, Heimkehr. Kommt er zu spät für das Team, sagt das Spiel es vorher. Bis zur Abreise kann er umentscheiden.
+4. **Mitfahren im Auto** bei einem Partner, oder selbst jemanden mitnehmen, ist eine eigene Zeile, das rechnet das Spiel schon.
+5. **Alle anderen** entscheiden weiter selbst wie bisher.
+6. **Wo noch:** Absuchen, wo der World Mode sonst etwas still für den Spieler entscheidet, das eine echte Wahl wäre (Geld, Zeit, Leute, Risiko). Liste in den Bericht, mit Vorschlag je Zeile. Klares gleich bauen.
