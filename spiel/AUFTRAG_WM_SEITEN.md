@@ -98,3 +98,11 @@ Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nach
 7. Ein echter Tod am Berg im Fenster durchgespielt, bis zu What happened after.
 8. `KindheitSeitenTests.Dasselbe_Gesicht` an die Porträtfarben anpassen (falls S6 es noch nicht getan hat).
 9. **„Start at 18“ raus** (Auftraggeber, 13:55 Uhr). Nach P186 gibt es nur zwei Anfänge: als Kind oder als Erwachsener von 18 bis 23. Die schnell durchgerechnete Kindheit kam mit WM-KIND dazu und stand nie im Konzept. Der Weg darf für die Prüfungen im Programm bleiben, der Spieler sieht ihn nicht. Die Seite zeigt zwei Karten statt drei.
+10. **Erbe** (Auftraggeber, 13:56 Uhr, neu, steht noch nicht im Konzept). Stirbt ein Kletterer, gilt für alle gleich:
+    - Vom Geld werden zuerst die Schulden bezahlt. Reicht es nicht, erbt niemand etwas, auch keine Schulden.
+    - Den Rest bekommt zur Hälfte der Partner, zur Hälfte zu gleichen Teilen die Kinder. Gibt es nur das eine oder das andere, bekommt der alles. Gibt es niemanden, verfällt es wie heute.
+    - Ein eigenes Haus oder eine eigene Wohnung geht an den Partner, sonst an die Kinder.
+    - Die Ausrüstung von zuhause bekommt das Kind, das klettert, mit ihrem Verschleiß. Was am Berg war, ist weg.
+    - Kinder unter 18 bekommen ihr Geld am 18. Geburtstag.
+    - Wer als eigenes Kind weiterspielt, hat sein Erspartes nach Beruf und Alter und dazu das Erbe. Lebt der Elternteil noch, kommt es erst, wenn er stirbt.
+    - Erbt der Spieler, sagt es ihm das Spiel (Tagebuch und Meldung).
