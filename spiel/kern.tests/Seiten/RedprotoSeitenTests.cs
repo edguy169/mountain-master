@@ -107,4 +107,17 @@ public static class RedprotoSeitenTests
         }
         Ist.Wahr(geprueft, "ein Abzug mit fester Einteilung");
     }
+
+    /// <summary>Unfall und Rettung, die im Lager gemeldet wurden, stehen am Ende im Bericht, auch wenn der Abend sie längst erzählt hat (EICHEN-O, Verdacht).</summary>
+    [Pruefung]
+    public static void Unfall_und_Rettung_im_Lager_stehen_im_Bericht()
+    {
+        using var t = Everest(6); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); var tag = x.Heute;
+        x.Ereignisse.Add(MountainMaster.Kern.Entscheiden.Bergereignis.Neu("berg.verletzt_schwer", tag, 9, x.Lager[0].Feld, new[] { er.Nummer }, new object[] { "x" }));
+        x.Ereignisse.Add(MountainMaster.Kern.Entscheiden.Bergereignis.Neu("berg.gerettet", tag, 11, x.Lager[0].Feld, new[] { er.Nummer }));
+        void Tag() { t.Klick("vorspulen", ("wie", "tag")); for (int k = 0; k < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; k++) t.Klick("antwort", ("nr", 0)); }
+        Tag(); Ist.Wahr(x.Ereignisse.All(e => e.Kennung != "berg.gerettet"), "der Abend hat die Liste geleert"); x.BrichAb(); for (int i = 0; i < 10 && t.Seite != Seitennamen.Bericht; i++) Tag();
+        Ist.Gleich(Seitennamen.Bericht, t.Seite, "Bericht"); var namen = t.Werte["zeilen"]!.AsArray().Select(z => S(z!["name"]) + "|" + S(z["wert"])).ToArray(); string alles = string.Join("\n", namen);
+        Ist.Wahr(namen.Count(z => z.StartsWith("Accident|", StringComparison.Ordinal)) == 1, "der Unfall einmal: " + alles); Ist.Wahr(namen.Count(z => z.StartsWith("Rescue|", StringComparison.Ordinal)) == 1, "die Rettung einmal: " + alles);
+    }
 }
