@@ -24,6 +24,7 @@ public static class Start
             case "tote": Tote.Lauf(); break;
             case "naht": Naht.Lauf(); break;
             case "umzug": Umzug.Lauf(); break;
+            case "ohr": Ohr.Lauf(); break;
             case "nachfolge": Nachfolge.Lauf(); break;
             default: Console.WriteLine("welt"); return 2;
         }
