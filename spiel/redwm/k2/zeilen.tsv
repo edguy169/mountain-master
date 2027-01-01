@@ -52,3 +52,27 @@ K	rechnet	spieler	nachweis	notiz
 549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
 551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
+579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
+580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
+581	ja	entfällt	Wert/Wertregeln.cs:186-189	
+583	ja	entfällt	Wert/Leistung.cs Stufenrechnung.FremdesFixseil	
+586	ja	entfällt	Wert/Leistung.cs InDerWand, Wiederholung, Verbunden	
+588	ja	entfällt	Wert/Leistung.cs Rekordart FreiRoute, RangRoute, Zeit	
+594	ja	entfällt	Wert/Leistung.cs Gipfelleistung.Frei, Stufenrechnung.Stelle	
+595	ja	entfällt	Wert/Wertregeln.cs:69 FreiJeBegehung, FreiBergMehr	
+613	ja	entfällt	kern.tests/Karriere/Ruhm/VermarktungTests.cs:28	Grundwerte in der Prüfung vorgegeben, Herzog nicht nachgerechnet
+617	halb	kein Wahlbedarf	bekannt aus früherem Bericht (F10)	nur Anzeige
+618	halb	entfällt	bekannt aus früherem Bericht (F21)	
+619	ja	erfährt News und Profil	früher gelesen und bestätigt	Spielerseite nur gelesen
+620	ja	entfällt	früher gelesen	
+621	ja	News	früher gelesen	
+622	ja	Profilseite	früher gelesen	
+623	ja	Seiten Berg und Hall of Fame	früher gerechnet	
+624	ja	Schalter und Namensfeld	früher gelesen	
+625	ja	entfällt	früher gelesen	
+655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
+656	ja	Frage zum Comeback nur für Spieler siehe K668	früher gelesen	
+657	ja	Spieler wird nie in Halbrente gesetzt	Planung/PlanungSpieler.cs:49	
+661	halb	entfällt	bekannt (EICHEN)	
+663	ja	entfällt	Ruhm/RuhmKarriere.cs:169 HalbrenteZiel Gewichte	Anteile der Tabelle nicht nachgemessen
+667	ja	Mentorfrage über Personenseite	Leute/LeuteStart.cs:92-106, daten/hall_of_fame_lebende.json 20 Halbrente 2 Rente	
