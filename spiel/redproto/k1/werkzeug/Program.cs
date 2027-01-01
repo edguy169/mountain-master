@@ -24,6 +24,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "allein": Allein(); break;
     case "erste": Erste(); break;
     case "merkmale": Merkmale(); break;
+    case "koerper": KoerperLauf(); break;
     case "wuerfeln": Wuerfeln(); break;
 }
 
@@ -286,4 +287,55 @@ static void Wuerfeln()
         Console.WriteLine($"{land}: gewürfelt {orte.Values.Sum(x => x.Alle)}, Sherpa {sh}; Orte " + string.Join(", ", orte.OrderByDescending(x => x.Value.Alle).Take(5).Select(x => $"{x.Key} {x.Value.Alle}/{x.Value.Sherpa}")));
         Console.WriteLine($"{land}: Talentstufen Sherpa {string.Join(" ", talentS.Select(x => x.Key + ":" + x.Value))} | andere {string.Join(" ", talentA.Select(x => x.Key + ":" + x.Value))}; Punkte im Schnitt Sherpa {(nS > 0 ? punkteS / nS : 0):0.0}, andere {(nA > 0 ? punkteA / nA : 0):0.0}");
     }
+}
+
+// K041 bis K070: Verletzungen, Heilen, Krankheiten, Durst, Heimat
+static void KoerperLauf()
+{
+    var k = new MountainMaster.Kern.Spielkern(MountainMaster.Tests.Ort.Wurzel(), 5); k.Starte();
+    var r = new MountainMaster.Kern.Zufall(21); var R = k.Koerperregeln;
+    var kl = MountainMaster.Kern.NeuerKletterer.Gewuerfelt(k.Anlage, k.Kartei, r, 1980).Fertig(k.Kartei, r); kl.Eigenschaften.Clear();
+    MountainMaster.Kern.Koerper Neu() => new(kl, R);
+    // K046 bis K050: welche Verletzung, wie viele, welche Stufe
+    foreach (var u in new[] { MountainMaster.Kern.Bewegung.Unfallursache.Sturz, MountainMaster.Kern.Bewegung.Unfallursache.Lawine })
+        foreach (var folge in new[] { MountainMaster.Kern.Bewegung.Unfallfolge.Leicht, MountainMaster.Kern.Bewegung.Unfallfolge.Schwer })
+        {
+            var stufen = new SortedDictionary<int, int>(); var zahl = new SortedDictionary<int, int>(); var art = new Dictionary<string, int>(); const int N = 60000; int all = 0, doppelt = 0;
+            for (int i = 0; i < N; i++)
+            {
+                var st = R.ZieheStufe(folge, r); stufen[(int)st] = stufen.GetValueOrDefault((int)st) + 1;
+                var l = R.ZieheVerletzungen(u, st, r, false, false); zahl[(int)st * 10 + l.Count] = zahl.GetValueOrDefault((int)st * 10 + l.Count) + 1; if (l.Select(x => x.Item1).Distinct().Count() != l.Count) doppelt++;
+                art[l[0].Item1.ToString()] = art.GetValueOrDefault(l[0].Item1.ToString()) + 1; all++;
+            }
+            Console.WriteLine($"{u} {folge}: Stufen {string.Join(" ", stufen.Select(x => $"{x.Key}:{100.0 * x.Value / N:0}"))}; Stufe*10+Zahl {string.Join(" ", zahl.Select(x => $"{x.Key}:{100.0 * x.Value / N:0}"))}; doppelt {doppelt}");
+            Console.WriteLine("   erste: " + string.Join(", ", art.OrderByDescending(x => x.Value).Select(x => $"{x.Key} {100.0 * x.Value / all:0.0}")));
+        }
+    // K041: Heilzeiten
+    foreach (var a in new[] { "Rippen", "Knie", "Beinbruch" }) Console.WriteLine($"Heildauer {a}: " + string.Join(" ", Enumerable.Range(1, 4).Select(st => { var z = Enum.Parse<MountainMaster.Kern.Zustandsart>(a); var x = Neu(); try { R.Verletze(x, z, (MountainMaster.Kern.Stufe)st); } catch { return "-"; } return R.Heildauer(z, (MountainMaster.Kern.Stufe)st).ToString(); })));
+    // K042, K043: Abzug sinkt gleichmäßig, Rückfall
+    { var x = Neu(); R.Verletze(x, MountainMaster.Kern.Zustandsart.Knie, MountainMaster.Kern.Stufe.Schwer); var t = new DateOnly(1980, 5, 1); var zeile = "";
+      for (int d = 0; d <= 90; d += 15) { zeile += $" Tag {d}: Ausdauer -{R.GetType().Name.Length * 0 + x.Abzug(MountainMaster.Kern.Faehigkeit.Ausdauer):0.00}"; for (int j = 0; j < 15; j++) R.Tagesende(x, new MountainMaster.Kern.Tageslage(t = t.AddDays(1), 1000), r); } Console.WriteLine("Knie schwer:" + zeile); }
+    { int rueck = 0; const int N = 40000; for (int i = 0; i < N; i++) { var x = Neu(); R.Verletze(x, MountainMaster.Kern.Zustandsart.Knie, MountainMaster.Kern.Stufe.Mittel); var m = new List<MountainMaster.Kern.Koerpermeldung>(); R.Tagesende(x, new MountainMaster.Kern.Tageslage(new DateOnly(1980, 5, 1), 1000, Bergtag: true), r, m); if (m.Any(z => z.Was == MountainMaster.Kern.Koerperereignis.Schlimmer)) rueck++; } Console.WriteLine($"Rückfall am ersten Bergtag {100.0 * rueck / N:0.0} % (soll 10)"); }
+    // K051 bis K055: je Woche
+    double Woche(Func<MountainMaster.Kern.Koerper> neu, Func<int, MountainMaster.Kern.Tageslage> tag, string was, int tage, int N, int vor = 0)
+    {
+        int n = 0; for (int i = 0; i < N; i++) { var x = neu(); var m = new List<MountainMaster.Kern.Koerpermeldung>(); for (int d = 0; d < vor + tage; d++) { m.Clear(); R.Tagesende(x, tag(d), r, m); if (d >= vor && m.Any(z => z.Zustand?.ToString() == was)) { n++; break; } if (d < vor && m.Any(z => z.Zustand?.ToString() == was)) { i--; n += 0; break; } } } return 100.0 * n / N;
+    }
+    var start = new DateOnly(1980, 5, 1);
+    Console.WriteLine($"Durchfall je Woche: Anmarsch {Woche(Neu, d => new(start.AddDays(d), 2000, MountainMaster.Kern.Aufenthalt.Anmarsch), "Durchfall", 7, 20000):0.0} (soll 8), Basislager {Woche(Neu, d => new(start.AddDays(d), 2000, MountainMaster.Kern.Aufenthalt.Basislager), "Durchfall", 7, 20000):0.0} (soll 2)");
+    // Durst: Tage ohne Wasser
+    foreach (var grad in new[] { 10.0, 38.0 })
+    {
+        var x = Neu(); var aus = ""; for (int d = 1; d <= 6 && !x.Tot; d++) { R.Tagesende(x, new MountainMaster.Kern.Tageslage(start.AddDays(d), 1000, Wasser: false, GradMax: grad), r); aus += $" Tag{d}:{(x.Tot ? "tot" : x.Durst.ToString())}"; }
+        Console.WriteLine($"Ohne Wasser bei {grad} Grad:{aus}");
+    }
+    // K055
+    foreach (var alter in new[] { 30, 45, 55, 65 }) { var t = kl.Geburtstag.AddYears(alter).AddDays(2); var x = Neu(); Console.WriteLine($"Herzinfarkt je Jahr mit {alter}: {R.InfarktJeTag(x, t) * 365 * 100:0.000} %, Schlaganfall {R.SchlaganfallJeTag(x, t, 0) * 365 * 100:0.000} %"); }
+    // K070: Wohnort
+    foreach (var land in new[] { "GERMAN", "NEPALESE", "PAKISTANI", "JAPANESE" }.Where(k.Anlage.Laender.Contains))
+    {
+        var z = new Dictionary<string, int>(); const int N = 30000; for (int i = 0; i < N; i++) { var (ort, _) = k.Anlage.WuerfleHeimat(r, land); z[ort] = z.GetValueOrDefault(ort) + 1; }
+        Console.WriteLine($"{land}: Städte {100.0 * z.Where(x => !x.Key.Contains("__")).Sum(x => x.Value) / N:0} %, " + string.Join(", ", z.OrderByDescending(x => x.Value).Take(4).Select(x => $"{x.Key} {100.0 * x.Value / N:0}")));
+    }
+    Console.WriteLine(string.Join(",", k.Anlage.Laender));
 }
