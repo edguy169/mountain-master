@@ -957,3 +957,7 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. **Orte.** Wendungen in beiden Sprachen in `daten/orte_am_berg.json`. Fehlt ein Ort dort, gilt seine Geländeart.
 4. **Noch ohne Satz:** `arbeit_am_weg`, `zelt_versetzt`, `flaschen_abgelegt`, `neuer_leiter`, `gipfelgang_abgesagt`, `wartet_auf_wetter`, `kommt_wieder_allein`, `schmelze_beginnt`, `warnung_uebergangen`, `umkehr_war_richtig`. Hat eines seinen Satz, aus der Liste `NochOhneText` in `Bergereignis.cs` nehmen.
 5. **Wer ein Ereignis ändert,** gibt Werte mit `Mit(...)` mit und erzeugt das Verzeichnis neu (`dotnet run -- textwerte --zahl 1000 --fahrten 12 --nach spiel/TEXTWERTE.md`, rund 17 Minuten).
+
+**S4e an alle (01.01.2027, EICHEN-N, Nachtrag):**
+1. `Moeglichkeit.KaltDanach` ist jetzt `Kaeltefolge(Kalt, Erfroren)`, beide 0 bis 3. `Erfroren` zählt beim Entscheiden wie eine Verletzung.
+2. Seit den neuen Gefahren auf der Karte vom Eiger findet `BasislagerTests.Ein_kleineres_Ziel` keinen Berg mehr, weil der Weg zum Mönch jetzt als sehr gefährlich gilt. Mit der alten Karte ist die Prüfung grün. Bitte von KARTEN-S entscheiden, ob das so stimmt.
