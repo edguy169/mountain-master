@@ -221,6 +221,15 @@ Denkstand.cs|grenze37|61
 Angaben.cs|grenze37|36
 LeuteGesundheit.cs|grenze37|97
 LeuteFrauen.cs|grenze37|24 44
+Zuhause.cs|grenze38|133 167 197 279 297
+Mentor.cs|grenze38|130 131 237
+NachDerTour.cs|grenze38|124 126
+Bekannte.cs|grenze38|29
+Beben.cs|grenze38|63
+Familie.cs|grenze38|83
+Tricks.cs|grenze38|217
+ZeitthemaReisen.cs|grenze38|85 102 105
+ZeitthemaGefahr.cs|grenze38|24 62
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
