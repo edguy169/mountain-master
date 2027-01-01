@@ -16,3 +16,31 @@ Nicht hier: F02 (TEXTE schreibt die Sätze), F16 für die Expedition (nach dem E
 Tempo und Zeiten: Vorgeschlagen ist, was das Spiel heute nimmt. Wer nichts ändert, spielt genau wie vorher. Andere Kletterer entscheiden weiter selbst.
 
 Bericht `spiel/BERICHT_FIX15_A.md`.
+
+# Zweite Liste, `spiel/BERICHT_REDPROTO_K2.md` (Betreuer, 02.01.2027, 0:40)
+
+Dieselben Regeln wie in Teil A: Vorgeschlagen ist, was das Spiel heute nimmt. Wer nichts ändert, spielt wie vorher.
+
+## Teil B, Touren (Chat 5H)
+
+| Gruppe | Nummern |
+|---|---|
+| Der Spieler wird gefragt | F26 wer vorsteigt, auch nach einem Fehlversuch. F27 Engstellen, vorbeilassen oder überholen |
+| Planen in der Gruppe | F2 Gegenvorschlag der Begleiter. F5 nach einer gescheiterten Tour die Vorschläge in der Reihenfolge des Konzepts |
+| Anzeige | F10 Dauer beim Umkehren, höchstens vier Sätze je Szene (lange Texte kürzt TEXTE, hier nur die Zahl der Sätze). F29 Gefahr und sicherster Weg bei der Wahl des Abstiegs |
+| Andere Teams und Welt | F28 kurze Routen mit Abseilen. F12 andere finden Verschollene. F8 bewölkte Nacht und Firn. F31 Ehrgeizige, Abenteuerlustige und Sture beim Sichern. F7 Stufe beim Würfeln |
+
+Nicht hier: F1, F3, F4 und F11 macht 5D (Teil A, F16, F18, F12 seiner Liste). F6 bleibt.
+
+## Teil C, Expedition (Chat 5G)
+
+| Gruppe | Nummern |
+|---|---|
+| Wer darf was | F13 ein Mitglied meldet sich oder lehnt ab, statt sich selbst einzuteilen. F17 ohne Funk nur der letzte bekannte Stand, Befehle erst beim Wiedersehen. F18, F20 Gespräche nur mit der eigenen Figur und nur, wenn der Spieler will. F14 Lasten planen dürfen, wenn der Leiter vertraut |
+| Der Leiter wird gefragt | F21 Gipfelgruppe will nach der Umkehrzeit weiter. F22 Uhrzeit am Gipfeltag. F24 fremde Seile, Spur und Lager. F32 Schaden am festen Seil |
+| Bedienung | F19 Dauerliste für ruhige Tage. F15 Anpassen immer anbieten, wenn das nächste Lager steht. F25 Nachbarberg zum Anpassen, wenn einer da ist |
+| Rechnung | F9 Vorräte verderben und verwehen. F16 Ausbessern kostet die halbe Legezeit. F30 Stelle nach einem Unglück merken wie auf der Tour |
+
+Dazu die rote Prüfung `Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht`, wenn S4c sie nicht schon hat. F9, F16 und F30 ändern die Messung, deshalb **zuerst** bauen und in `BRUECKE.md` an S4e melden.
+
+Berichte `spiel/BERICHT_FIX15_B.md` (5H) und `_C.md` (5G).

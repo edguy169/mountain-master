@@ -88,3 +88,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **23:45 Uhr, Stand für die Nacht:** WM-ZEIT (FIX-14 B) angenommen, neuer Auftrag FIX-14 E und World Mode Teil C. S4e hat vor der Übergabe die ganze Fehlerliste der Expedition behoben, 5G prüft nach. Leseprobe von TEXTE angenommen. Es laufen S4e, S4c, 5G, WM-ZEIT, WM-LEUTE, S6, G1, TEXTE, 5A, 5B, 5C, 5E, 5F, 5H, 5I. 5D wartet auf die Prüfer.
 
 **02.01.2027, 0:05 Uhr:** 5E (K2 World Mode, 15 mittel, 8 klein) und 5F (K1 Prototyp, 8 mittel, 13 klein) haben abgegeben, Funde angenommen, beide gehen in eine zweite Runde, weil viele Zeilen nur gruppenweise beurteilt sind. 5D behebt die Funde von 5F (`AUFTRAG_FIX15.md`), danach Gegenprüfer World Mode.
+
+**0:40 Uhr:** 5A (K1 World Mode, 32 Funde, 2 schwer), 5G (FIX-14 C) und 5H (K2 Prototyp, 31 Funde, keiner schwer) angenommen. Neu: 5G FIX-15 C, 5H FIX-15 B, 5A WM-LÜCKEN A. Teil B geht an S6 nach der Reiseart, Teil C und D noch offen.
