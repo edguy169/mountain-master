@@ -11,6 +11,7 @@ public static partial class Befehle
     static bool Mehr(string[] a)
     {
         if (a[0] == "rettfund") { Rettfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "grenze32") { Grenze32(int.Parse(a[1])); return true; }
         if (a[0] == "grenze31") { Grenze31(int.Parse(a[1])); return true; }
         if (a[0] == "grenze30") { Grenze30(int.Parse(a[1])); return true; }
         if (a[0] == "grenze29") { Grenze29(int.Parse(a[1])); return true; }

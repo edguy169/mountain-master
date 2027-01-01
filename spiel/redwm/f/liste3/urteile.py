@@ -180,6 +180,8 @@ PlanungRoute.cs|grenze29|122 134 143 191 194 202 207 210 211 219 225 232 233
 PlanungSpieler.cs|grenze30|14 18 22 66 91 92 121 125 142
 Vereinsziele.cs|grenze31|61 62 78 109 121
 Genehmigungen.cs|grenze31|71 121 142 149 170 181
+Einladen.cs|grenze32|54 58 101 147 155
+Staat.cs|grenze32|15 29 128 129
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
