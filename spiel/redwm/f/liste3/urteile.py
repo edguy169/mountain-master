@@ -190,6 +190,8 @@ Heimlich.cs|grenze33|23 31 87
 Genehmigungsregeln.cs|grenze33|103
 Vereine.cs|grenze33|84 90
 Firmen.cs|grenze33|45
+GeldJahresfrage.cs|grenze34|65 73 133 137 140 142
+GeldAusruestung.cs|grenze34|84 88 176 262 263 289
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
