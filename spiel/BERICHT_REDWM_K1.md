@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 36 von 331 Zeilen, 295 sind noch offen. Funde bisher: 0 A, 6 B, 7 C.
+**Zwischenstand.** Wirklich geprüft: 67 von 331 Zeilen, 264 sind noch offen. Funde bisher: 1 A, 7 B, 9 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -85,6 +85,30 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: `kern/Daten/Massiv.cs` und `Ruhmregeln.cs` nehmen immer `name_spiel`, wenn es einen gibt; kein Schalter in den Einstellungen.
 - Vorschlag: Schalter in den Einstellungen. Nebenbei: "North Face – Bonatti Direct" und "Bonatti-Vaucher" haben noch keinen erfundenen Namen.
 
+### F14 (C) K324, P312. Die Größe der Welt wird beim Start nicht festgehalten
+- Fehlt: "Die Größe der Welt steht beim Spielstart fest." Welche Berge es gibt, richtet sich danach, welche Karten gerade da sind.
+- Der Spieler merkt: Vorerst nichts, erst wenn es ein Kartenpaket zum Nachladen gibt, tauchen mitten im Spiel neue Berge auf.
+- Nachweis: `Karriere/Fern/Fernthema.cs` HatBlatt fragt nur die vorhandenen Karten; im Spielstand keine Stelle dafür gefunden.
+- Vorschlag: zusammen mit dem Kartenpaket bauen, bis dahin offen führen.
+
+### F15 (A) K77, P138. Beim Kauf einer Wohnung nimmt das Spiel ohne ein Wort einen Kredit über 25 Jahre auf
+- Fehlt: Wahl, ob und wie viel man leiht; Rate und "was im Monat bleibt" vor der Unterschrift; Hinweis auf die Rücklage bei langer Tour.
+- Der Spieler merkt: Er drückt "Buy" und "Really?", liest nur den Kaufpreis und hat danach Schulden, auch wenn das Geld gereicht hätte.
+- Nachweis: Spiel h2 (Startzahl 31, 1975): vorher 28,736 M, Small flat 14,400 M gekauft, nachher 14,150 M, unter "Loan" stehen "14 M left, 1 M a month". `Seiten/Karriere/WohnungSeite.cs:34` gibt immer `min(w.Kredit, Preis)` mit, `w.Kredit` ist `Kaufkredit`, also alles, was die Bank gibt (bis 80 %).
+- Vorschlag: vor dem Kauf eine Frage "ohne Kredit oder mit Kredit (Betrag wählbar)", mit Rate, Rest im Monat und Rücklage.
+
+### F16 (C) K327, P92, P217. Keine Fristenliste für große Projekte
+- Fehlt: die Liste rückwärts vom Start über mehrere Jahre, mit Vorbereitungstouren und Geld.
+- Der Spieler merkt: Er sieht im Plan nur Genehmigung, Reise und Geld. Die letzte Schiffsfahrt oder eine Bewerbungsfrist kommt erst als Frage.
+- Nachweis: Spiel p1 (Startzahl 5), Seite "Where to?" und Plan Großglockner; "Planned" auf der Planning-Seite hat keinen Fristenblock. `Seiten/Karriere/VorhabenSeite.cs` hat keine Texte für Fristen.
+- Vorschlag: im Plan und unter "Planned" je Vorhaben die Fristen mit Datum auflisten.
+
+### F17 (B) K300, P316, P193. Beim Planen sieht man nicht, was die Tour wert ist
+- Fehlt: "Beim Planen steht dabei, was die Tour ungefähr wert ist" (auch wenn man einen Gipfel dazunimmt), und der Hinweis, dass durch eine Wand noch keine Direttissima führt.
+- Der Spieler merkt: Er wählt Berg und Route ohne zu wissen, womit er sich einen Namen macht.
+- Nachweis: Spiel p1, Plan Großglockner, Stüdlgrat: nur Monat, Dauer, Stil, Genehmigung, Reise, Ausrüstung, Kosten, Urlaub. Kein Text dazu in `texte/karriere_tour.de.json` oder `karriere_planung.de.json`.
+- Vorschlag: eine Zeile "Wert etwa ... (Ansehen, Ruhm)" mit dem, was man über den Berg weiß, plus die Direttissima als Satz.
+
 
 ## Alle geprüften Zeilen
 
@@ -92,6 +116,9 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 
 | Regel | Rechnet | Auf der Seite wählbar und gesagt | Befund |
 |---|---|---|---|
+| K5 | ja | ja | Talent und Schwerpunkt auf Seite 3 beim neuen Kletterer, mit 18 und ab Kindheit. |
+| K77 | teils | nein | F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren. |
+| K151 | ja | ja | Über die Heimat: Kalifornien bringt die Big-Wall-Touren, alle anderen Regionen die alpinen (daten/kindheit.json, leute.json). |
 | K160 | teils | nein | F3: Höhengewöhnung beim Fliegen ja (Koerperregeln.NachAnmarsch). Reiseszene je Reise gibt es nicht (ReiseSeite Block "unterwegs": nur Ankunft und Foto). |
 | K161 | nein | nein | F4: Verspätung wird gewürfelt, verschiebt nichts und erscheint nirgends. Flugwetter fehlt ganz. |
 | K162 | ja | ja | Genehmigung läuft getrennt vom Reisen, die Zeile "Genehmigung" steht auf der Planungsseite (Bild 07_planung_mb). |
@@ -101,8 +128,19 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K169 | ja | ja | Ereignisse mit Wahl, wenn der Spieler leitet (ReiseSeite Block "marschfrage"; Leiten/Marsch.cs). Werte aus anmarsch.json. |
 | K172 | teils | nein | F6: Preise je Jahr gerechnet; "nicht in jeder Region" und der Kauf vor Ort fehlen, beim Material gibt es nur Schiff oder Flugzeug. |
 | K173 | ja | ja | Sperrjahre je Land, Gebirge und Berg (genehmigungen.json, expeditionen.json gebiete_zu, Bhutan über 6.000 m); Planungsseite und Genehmigungsseite zeigen gesperrt. |
+| K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
+| K216 | ja | — | Hobbygruppen nur für die eine Tour, nur bekannte Routen (Teams/Hobbyleute.cs, SpielkernTeams.Fort). Nichts zu wählen. |
+| K217 | ja | — | Werte wie im Konzept (andere_teams.json hobbyleute, Hobbyleute.Koennen). |
+| K218 | ja | — | Genau nur beim Spieler, sonst je Etappe (Teams/Gemeinschaft.cs, Karriere/Fern). Code gelesen, nicht gemessen. |
+| K222 | ja | ja | Gemeinsame Uhr und Hilfe für andere Teams (Gemeinschaft.cs, Helfen.cs); der Spieler wird gefragt. |
+| K223 | ja | ja | Spur und Seile nutzbar, Steine von oben, Warten an Engstellen, Helfen, Zusammengehen mit Frage (Teams/). Nur Code gelesen. |
+| K224 | ja | — | Ferne bekommen Punkte für Biwak, Notlage und bei Einzeltouren fürs Helfen (Fernregeln.cs Zeile 78-81, Expeditionslernen.cs). Auf fernen Expeditionen gibt es keine Hilfe für fremde Teams. |
+| K225 | ja | — | Fremde Touren laufen auf der Karte mit denselben Regeln (Karriere/Fern/Fernlauf.cs, KoerperregelnFern.cs). |
 | K227 | ja | — | Im Testspiel dauert eine Woche etwa 0,3 s (1963, Seite Zuhause, 8 Mal). Nur die Dauer gemessen, nicht mit 2.000 Leuten verglichen. |
+| K228 | ja | — | Etappen an Lager, Biwak und Wechsel der Schwere (Karriere/Fern). Code gelesen, nicht nachgemessen. |
 | K232 | ja | — | Anlässe zählen je Paar und Tour einmal (Leiten/Beziehungen.cs, beziehungen.json). Nichts zu wählen. |
+| K234 | ja | ja | Unfälle bei Hobbygruppen, Helfen als Frage (Helfen.cs). |
+| K235 | ja | — | wie_viel_los.json, andere_teams.json andrang (Wetter, Zustieg, bis 6.000 m), Teams/Andrang.cs. |
 | K239 | ja | ja | Einschätzung mit Spannen (3, 1, genau), Taten, Gegend, Startwerte 1963 (Kennen.cs, zum_start_1963); Personenseite zeigt "geschätzt" mit Spanne. |
 | K248 | ja | ja | Schalter für wen offen (Familie), Begegnung mit Frage "wiedersehen", Treffen mit Auswahl der Unternehmung (Seite Woche), Fragen aus der Szene. |
 | K249 | ja | teils | Partner, Heirat, Kinder, Trennung, Kletterpaare, Weiterspielen mit dem Kind sind da (Fragen, Personenseite, Familie). Siehe F7 und F8. |
@@ -126,5 +164,22 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K297 | ja | ja | Verfassung, Ruhm und Gehör nach der Tabelle (ruhm.json, RuhmEhrung.cs); Meldung in der Zeitung. |
 | K298 | ja | — | startansehen_1963.json mit 194 Leuten. Nichts zu wählen. |
 | K299 | teils | nein | F13: erfundene Namen da, der Schalter auf echte Namen fehlt. |
+| K300 | ja | teils | F17: Wert, Rekorde, Preise, Anteile, Ansehen, Ruhm und Zeitung werden gerechnet. Beim Planen steht nicht, was die Tour wert ist, und kein Hinweis auf eine fehlende Direttissima. |
+| K302 | ja | ja | Aktiv, Halbrente, Rente (PlanungZiele, Einstellung), Grenze in Halbrente 25; der Spieler hat "Für immer mit dem Klettern aufhören" auf seiner Seite. |
+| K303 | ja | — | Anlässe, Grundwert, Alterspunkte und Eigenschaften wie im Konzept (ruhiger_werden.json). Nur für die anderen. |
+| K304 | ja | — | Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen. |
+| K305 | ja | — | Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen. |
+| K309 | ja | — | Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs). |
+| K310 | ja | — | Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen. |
 | K312 | ja | — | Stufenwerte liegen in reisen.json, geld.json, expeditionen.json, werte_nach_jahr.json und werden gelesen. |
 | K314 | ja | ja | Block im Kopf in Leiten/Glaube.cs; Mitkletterer sagen ab, die Absage steht auf der Planungsseite. |
+| K315 | ja | — | Gebiete bis 30 km und Stücke bis 40x40 km aus daten/karten.json, Rettung über das Gebiet. Nur Daten und Code gesehen. |
+| K316 | ja | — | 303 Gebiete in daten/karten.json. |
+| K317 | ja | — | Schnee je Gegend, Höhe, Richtung, Steilheit, erst auf Nachfrage (Welt/Schnee.cs). |
+| K318 | ja | — | Halbwertszeit, Tauen 3 cm, Regen 6 cm, steile Hänge, Aufweichen, Südhalbkugel (Welt/Schnee.cs). |
+| K319 | ja | — | Wetter aus Welt und Datum, drei Schritte am Tag (Welt/Wetter.cs, Tageslicht.cs). Nichts zu wählen. |
+| K320 | ja | teils | Zustand, Sturm, Vorräte, Gletscher (Lager/Lager.cs, Abnutzung.cs); Meldung "verlassenes Lager", Zelt mitbenutzen geht. Dass man sich dort Vorräte nehmen kann, habe ich nicht nachgewiesen. |
+| K322 | ja | ja | Alte Spur, Seile, Lager und Neuschnee wirken (Karriere/Fern/Bergzustand.cs, Welt/Spuren.cs). |
+| K323 | — | — | Nicht im Spiel prüfbar: Größe der Auslieferung und Kartenpaket sind eine Frage der Verpackung. |
+| K324 | nein | — | F14: keine Stelle, an der sich der Spielstand die Größe der Welt beim Start merkt. |
+| K327 | ja | teils | F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen. |

@@ -76,3 +76,27 @@
 - Nachweis: `kern/Daten/Massiv.cs` und `Ruhmregeln.cs` nehmen immer `name_spiel`, wenn es einen gibt; kein Schalter in den Einstellungen.
 - Vorschlag: Schalter in den Einstellungen. Nebenbei: "North Face – Bonatti Direct" und "Bonatti-Vaucher" haben noch keinen erfundenen Namen.
 
+### F14 (C) K324, P312. Die Größe der Welt wird beim Start nicht festgehalten
+- Fehlt: "Die Größe der Welt steht beim Spielstart fest." Welche Berge es gibt, richtet sich danach, welche Karten gerade da sind.
+- Der Spieler merkt: Vorerst nichts, erst wenn es ein Kartenpaket zum Nachladen gibt, tauchen mitten im Spiel neue Berge auf.
+- Nachweis: `Karriere/Fern/Fernthema.cs` HatBlatt fragt nur die vorhandenen Karten; im Spielstand keine Stelle dafür gefunden.
+- Vorschlag: zusammen mit dem Kartenpaket bauen, bis dahin offen führen.
+
+### F15 (A) K77, P138. Beim Kauf einer Wohnung nimmt das Spiel ohne ein Wort einen Kredit über 25 Jahre auf
+- Fehlt: Wahl, ob und wie viel man leiht; Rate und "was im Monat bleibt" vor der Unterschrift; Hinweis auf die Rücklage bei langer Tour.
+- Der Spieler merkt: Er drückt "Buy" und "Really?", liest nur den Kaufpreis und hat danach Schulden, auch wenn das Geld gereicht hätte.
+- Nachweis: Spiel h2 (Startzahl 31, 1975): vorher 28,736 M, Small flat 14,400 M gekauft, nachher 14,150 M, unter "Loan" stehen "14 M left, 1 M a month". `Seiten/Karriere/WohnungSeite.cs:34` gibt immer `min(w.Kredit, Preis)` mit, `w.Kredit` ist `Kaufkredit`, also alles, was die Bank gibt (bis 80 %).
+- Vorschlag: vor dem Kauf eine Frage "ohne Kredit oder mit Kredit (Betrag wählbar)", mit Rate, Rest im Monat und Rücklage.
+
+### F16 (C) K327, P92, P217. Keine Fristenliste für große Projekte
+- Fehlt: die Liste rückwärts vom Start über mehrere Jahre, mit Vorbereitungstouren und Geld.
+- Der Spieler merkt: Er sieht im Plan nur Genehmigung, Reise und Geld. Die letzte Schiffsfahrt oder eine Bewerbungsfrist kommt erst als Frage.
+- Nachweis: Spiel p1 (Startzahl 5), Seite "Where to?" und Plan Großglockner; "Planned" auf der Planning-Seite hat keinen Fristenblock. `Seiten/Karriere/VorhabenSeite.cs` hat keine Texte für Fristen.
+- Vorschlag: im Plan und unter "Planned" je Vorhaben die Fristen mit Datum auflisten.
+
+### F17 (B) K300, P316, P193. Beim Planen sieht man nicht, was die Tour wert ist
+- Fehlt: "Beim Planen steht dabei, was die Tour ungefähr wert ist" (auch wenn man einen Gipfel dazunimmt), und der Hinweis, dass durch eine Wand noch keine Direttissima führt.
+- Der Spieler merkt: Er wählt Berg und Route ohne zu wissen, womit er sich einen Namen macht.
+- Nachweis: Spiel p1, Plan Großglockner, Stüdlgrat: nur Monat, Dauer, Stil, Genehmigung, Reise, Ausrüstung, Kosten, Urlaub. Kein Text dazu in `texte/karriere_tour.de.json` oder `karriere_planung.de.json`.
+- Vorschlag: eine Zeile "Wert etwa ... (Ansehen, Ruhm)" mit dem, was man über den Berg weiß, plus die Direttissima als Satz.
+
