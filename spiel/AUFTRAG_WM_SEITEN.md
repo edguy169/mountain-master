@@ -97,3 +97,4 @@ Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nach
 6. Freunde im Wochenplan und die Warnung der Familie beim Planen (Anfrage 56, Punkte 4 und 7), zusammen mit S6 und WM-ZEIT.
 7. Ein echter Tod am Berg im Fenster durchgespielt, bis zu What happened after.
 8. `KindheitSeitenTests.Dasselbe_Gesicht` an die Porträtfarben anpassen (falls S6 es noch nicht getan hat).
+9. **„Start at 18“ raus** (Auftraggeber, 13:55 Uhr). Nach P186 gibt es nur zwei Anfänge: als Kind oder als Erwachsener von 18 bis 23. Die schnell durchgerechnete Kindheit kam mit WM-KIND dazu und stand nie im Konzept. Der Weg darf für die Prüfungen im Programm bleiben, der Spieler sieht ihn nicht. Die Seite zeigt zwei Karten statt drei.
