@@ -400,6 +400,7 @@ public sealed partial class Spielwerte
     }
     public string AbsagenFragen() { if (!_t.Laeuft || _t.Unterwegs) return TourSeite; if (Ex is { } nicht && nicht.Leiter != _t.Ich) return nicht.DarfHeim(_t.Ich) ? Frage(HeimFrage) : TourSeite; return Frage(Ex is null ? Absagen : Abbrechen); }
 
+    public bool FrageOffen => _t.Frage.Length > 0;
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });

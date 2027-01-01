@@ -101,7 +101,7 @@ public static class TexteTests
 
             File.WriteAllText(de, "{kaputt");
             var (k2, _) = Neu(wurzel);
-            Ist.Wahr(k2.Bericht.Meldungen.Any(m => m.Datei == "texte/de.json" && m.Schluessel == "laden.kaputt_stelle" && m.Schwere == Schwere.Hinweis), "kaputtes Deutsch ist ein Hinweis: " + k2.Bericht);
+            Ist.Wahr(k2.Bericht.Meldungen.Any(m => m.Datei == "texte/de.json" && m.Schluessel == "laden.kaputt_stelle" && m.Schwere == Schwere.Warnung), "kaputtes Deutsch ist eine Warnung: " + k2.Bericht);
 
             File.Delete(Path.Combine(TexteOrdner(wurzel), "en.json"));
             var (k3, _) = Neu(wurzel);

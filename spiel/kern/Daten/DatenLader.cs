@@ -96,7 +96,7 @@ public static class DatenLader
             doc.Dispose();
             return;
         }
-        bericht.DateienGelesen++;
+        bericht.DateienGelesen++; Datenform.Pruefe(name, roh, doc.RootElement, bericht);
         bestand.Fuege(name, doc);
     }
 

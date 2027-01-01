@@ -1,3 +1,4 @@
+using System.Text.Json;
 using System.Text.Json.Nodes;
 
 namespace MountainMaster.Kern.Seiten.Spiel;
@@ -8,7 +9,7 @@ public sealed partial class Spielwerte
     private NeuerKletterer? _neu; private int _neuNummer, _neuStufe; private bool _nameSelbst;      // selbst geschrieben: Eine andere Heimat würfelt ihn nicht weg
     private NeuerKletterer Neu { get { if (_neu is null) NeuBeginnen(); return _neu!; } }
 
-    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); _neu.Einzeltour = true; (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); }
+    public void NeuBeginnen() { Sicher(); _neu = _kern.NeuerKletterer(_z.Jahr); _neu.Einzeltour = true; (_neuNummer, _neuStufe, _nameSelbst) = (0, 0, false); (_vorher, _geburtstag, _eigenesGesicht) = ("", null, false); }
 
     /// <summary>Denselben Menschen ändern. Kam er aus einer Vorlage, zählen auch jetzt keine Punkte.</summary>
     public void NeuBearbeiten()
@@ -19,8 +20,9 @@ public sealed partial class Spielwerte
             Land = k.Land, Heimat = k.Heimat, Alter = k.Alter(new DateOnly(_z.Jahr, 1, 1)), Sherpa = k.Namensliste == Namen.Sherpa, Frau = k.Frau, Vorname = k.Vorname, Nachname = k.Nachname, Aussehen = k.Wahl ?? new AussehenWahl(), Talent = k.Talent, Schwerpunkt = k.Schwerpunkt,
             Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher, NameSelbst = woher == 0, Verschleiss = k.Verschleisswurf,
         });
-        if (k.Wahl is null) _neu.WuerfleAussehen(W);           // gewürfelte Leute haben ein eigenes Gesicht, zur Auswahl stehen nur die fertigen
+        _neu.Namensliste = k.Namensliste; _geburtstag = k.Geburtstag; _eigenesGesicht = k.Wahl is null; if (_eigenesGesicht) _neu.WuerfleAussehen(new Zufall(k.Nummer));           // gewürfelte Leute haben ein eigenes Gesicht, zur Auswahl stehen nur die fertigen. Ansehen würfelt nichts am Spiel
         if (_neu.AlterWahl is { Count: > 0 } wahl && !wahl.Contains(_neu.Alter)) _neu.Alter = _neu.AlterWahl.MinBy(a => Math.Abs(a - _neu.Alter));
+        _vorher = Fassung(_neu);
     }
 
     private NeuerKletterer Entwurf(Entwurfstand s)
@@ -28,9 +30,14 @@ public sealed partial class Spielwerte
         // Mit einer eigenen Startzahl, denn beim Laden darf der Würfel des Spiels nicht weiterlaufen
         var n = s.Stufe > 0 ? NeuerKletterer.AusVorlage(_kern.Anlage, _kern.Kartei, new Zufall(1), new Vorlage(s.Schwerpunkt, (Vorlagenstufe)s.Stufe), _z.Jahr) : new NeuerKletterer(_kern.Anlage, _kern.Kartei, _z.Jahr); (_neuNummer, _neuStufe, _nameSelbst) = (s.Nummer, s.Stufe, s.NameSelbst); n.Einzeltour = _z.Kindheit.Length == 0; n.Verschleisswurf = s.Verschleiss;
         n.SetzeHeimat(s.Land, s.Heimat); (n.Alter, n.SherpaGewaehlt, n.Frau, n.Vorname, n.Nachname, n.Aussehen, n.Talent, n.Schwerpunkt, n.Punkte, n.Werte) = (s.Alter, s.Sherpa, s.Frau, s.Vorname, s.Nachname, s.Aussehen, s.Talent, s.Schwerpunkt, s.Punkte, s.Werte.ToArray());
-        n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); return n;
+        n.Eigenschaften.Clear(); n.Eigenschaften.AddRange(s.Eigenschaften); if (s.Liste.Length > 0) n.Namensliste = s.Liste; (_vorher, _geburtstag, _eigenesGesicht) = (s.Vorher, s.Geburtstag, s.EigenesGesicht); return n;
     }
-    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe, NameSelbst = _nameSelbst, Verschleiss = n.Verschleisswurf };
+    /// <summary>Wer gerade geändert wird, wie er vorher war, wann er Geburtstag hat, und ob er noch sein gewürfeltes Gesicht trägt.</summary>
+    private string _vorher = ""; private DateOnly? _geburtstag; private bool _eigenesGesicht;
+    private static string Gesichtsteil(NeuerKletterer n) => JsonSerializer.Serialize(new { n.Aussehen, n.Frau });
+    private static string Fassung(NeuerKletterer n) => Gesichtsteil(n) + JsonSerializer.Serialize(new { n.Land, n.Heimat, n.Alter, n.SherpaGewaehlt, n.Vorname, n.Nachname, n.Talent, n.Schwerpunkt, n.Werte, n.Eigenschaften });
+    private bool BehaeltGesicht(NeuerKletterer n) => _eigenesGesicht && _neuNummer > 0 && _vorher.StartsWith(Gesichtsteil(n), StringComparison.Ordinal) && _kern.Kartei.Finde(_neuNummer) is not null;
+    private void MerkeEntwurf() => _z.Neu = _neu is not { } n ? null : new Entwurfstand { Land = n.Land, Heimat = n.Heimat, Alter = n.Alter, Sherpa = n.SherpaGewaehlt, Frau = n.Frau, Vorname = n.Vorname, Nachname = n.Nachname, Aussehen = n.Aussehen, Talent = n.Talent, Schwerpunkt = n.Schwerpunkt, Punkte = n.Punkte, Werte = n.Werte.ToArray(), Eigenschaften = n.Eigenschaften.ToList(), Nummer = _neuNummer, Stufe = _neuStufe, NameSelbst = _nameSelbst, Verschleiss = n.Verschleisswurf, Liste = n.Namensliste, Vorher = _vorher, Geburtstag = _geburtstag, EigenesGesicht = _eigenesGesicht };
 
     /// <summary>Was noch nicht passt. Der eigene Name darf bleiben, wenn man jemanden ändert.</summary>
     private List<Einwand> Einwaende(NeuerSchritt? schritt = null)
@@ -41,8 +48,10 @@ public sealed partial class Spielwerte
     public void NeuFertig()
     {
         if (_neu is not { } n || Einwaende().Count > 0) return; var t = _z.Teams.FirstOrDefault(x => _neuNummer > 0 && x.Leute.Contains(_neuNummer)) ?? Gezeigt; int stelle = _neuNummer > 0 ? t.Leute.IndexOf(_neuNummer) : -1; int woher = _neuNummer > 0 ? _z.Woher.GetValueOrDefault(_neuNummer) : 0;
+        if (_neuNummer > 0 && _vorher == Fassung(n) && _kern.Kartei.Finde(_neuNummer) is not null) { _neu = null; _neuNummer = _neuStufe = 0; return; }          // nur angesehen, er bleibt genau derselbe (FIX-13, Fund 90)
+        var altesGesicht = BehaeltGesicht(n) ? K(_neuNummer) : null; if (_neuNummer > 0) n.Geburtstag = _geburtstag;
         if (_neuNummer > 0 && _kern.Kartei.Finde(_neuNummer) is { } alt) { _kern.Kartei.Entferne(alt); _z.Woher.Remove(_neuNummer); }
-        var k = n.Fertig(_kern.Kartei, W); if (stelle >= 0) { t.Leute[stelle] = k.Nummer; _z.Woher[k.Nummer] = woher; } else if (t.Leute.Count < HoechstensLeute) Nimm(t, k, 0); else _kern.Kartei.Entferne(k);
+        var k = n.Fertig(_kern.Kartei, W); if (altesGesicht is { } ag) (k.Zahl, k.Wahl, k.Miene) = (ag.Zahl, null, ag.Miene); if (stelle >= 0) { t.Leute[stelle] = k.Nummer; _z.Woher[k.Nummer] = woher; } else if (t.Leute.Count < HoechstensLeute) Nimm(t, k, 0); else _kern.Kartei.Entferne(k);
         if (_z.Profil == _neuNummer) _z.Profil = k.Nummer; _neu = null; _neuNummer = _neuStufe = 0;
     }
 
@@ -56,7 +65,7 @@ public sealed partial class Spielwerte
     private JsonObject NeuesGesicht(NeuerKletterer n)
     {
         var a = _kern.Anlage; if (!a.GibtGesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht)) return new JsonObject(); var codes = n.Eigenschaften.Select(a.Eigenschaften.Finde).Where(e => e is not null).ToList(); long zahl = a.Gesicht(n.Aussehen.Typ, n.Frau, n.Aussehen.Gesicht).Zahl;
-        var k = new Kletterer { Vorname = n.Vorname, Nachname = n.Nachname, Frau = n.Frau, Geburtstag = new DateOnly(_z.Jahr - n.Alter, 1, 1), Land = n.Land, Heimat = n.Heimat, Namensliste = n.Namensliste, Eigenschaften = codes.Select(e => e!.Nr).ToList(), Zahl = zahl, Wahl = n.Aussehen, Entstanden = _z.Jahr }; k.Miene = a.Gesichter.Miene(zahl, codes.Select(e => e!.Code).ToList(), Gesichter.Jahrzehnt(_z.Jahr));
+        var k = new Kletterer { Vorname = n.Vorname, Nachname = n.Nachname, Frau = n.Frau, Geburtstag = new DateOnly(_z.Jahr - n.Alter, 1, 1), Land = n.Land, Heimat = n.Heimat, Namensliste = n.Namensliste, Eigenschaften = codes.Select(e => e!.Nr).ToList(), Zahl = zahl, Wahl = n.Aussehen, Entstanden = _z.Jahr }; if (BehaeltGesicht(n)) { var g = K(_neuNummer); zahl = k.Zahl = g.Zahl; k.Wahl = null; } k.Miene = a.Gesichter.Miene(zahl, codes.Select(e => e!.Code).ToList(), Gesichter.Jahrzehnt(_z.Jahr));
         return _kopf.Kopf(_kern.Bild(k, Anfang), _neuNummer);
     }
 

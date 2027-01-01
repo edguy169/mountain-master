@@ -42,9 +42,15 @@ public static class SpielstandDatei
         Schreibe(pfad, s);
     }
 
+    /// <summary>So steht er in der Datei. Der Inhalt steht zuletzt und wird nur einmal geschrieben, die Prüfsumme davor gilt für genau diesen Text.</summary>
+    public static string AlsText(Spielstand s)
+    {
+        string inhalt = s.Stand.ToJsonString(Optionen), kopf = JsonSerializer.Serialize(new Spielstand { Version = s.Version, ArtImStand = s.ArtImStand, Angaben = s.Angaben, Wuerfel = s.Wuerfel, Summe = Summe(inhalt) }, Optionen); return kopf[..^LeererInhalt.Length] + inhalt + "}";
+    }
+
     private static void Schreibe(string pfad, Spielstand s)
     {
-        string json = JsonSerializer.Serialize(s, Optionen);
+        string json = AlsText(s);
         string? ordner = Path.GetDirectoryName(Path.GetFullPath(pfad));
         if (!string.IsNullOrEmpty(ordner)) Directory.CreateDirectory(ordner);
         string tmp = pfad + ".neu";
@@ -56,6 +62,9 @@ public static class SpielstandDatei
         }
         File.Move(tmp, pfad, overwrite: true);   // erst wenn alles geschrieben ist, ersetzt es den alten Stand
     }
+
+    private const string LeererInhalt = "{}}";
+    private static string Summe(string inhalt) => Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(inhalt)))[..16];
 
     public static LadeErgebnis Laden(string pfad, IReadOnlyDictionary<int, Func<JsonObject, JsonObject>>? schritte = null, int? aktuelleVersion = null, bool nurLesen = false)
     {
@@ -80,6 +89,7 @@ public static class SpielstandDatei
         if (version < 0) throw new SpielstandException("spielstand.ohne_version");
         if (version > ziel) throw new SpielstandException("spielstand.zu_neu", ("version", version), ("ziel", ziel));
 
+        bool heil = wurzel["summe"] is not JsonValue sv || !sv.TryGetValue(out string? summe) || wurzel["stand"] is not JsonObject inhalt || Summe(inhalt.ToJsonString(Optionen)) == summe;
         string? sicherung = null;
         var getan = new List<int>();
         if (version < ziel)
@@ -100,7 +110,7 @@ public static class SpielstandDatei
         Spielstand s;
         try { s = wurzel.Deserialize<Spielstand>(Optionen) ?? throw new SpielstandException("spielstand.leer"); }
         catch (Exception e) when (e is JsonException or ArgumentException or InvalidOperationException or NotSupportedException) { throw new SpielstandException(e, "spielstand.format", ("grund", e.Message)); }
-        s.Version = ziel;
+        s.Version = ziel; s.Heil = heil;
         if (s.Stand is null) throw new SpielstandException("spielstand.leer");
         if (s.Wuerfel is null || s.Wuerfel.Z is null || s.Wuerfel.Z.Length != 624) throw new SpielstandException("spielstand.ohne_wuerfel");
         if (sicherung is not null) Schreibe(pfad, s);   // der alte Stand ist gesichert, jetzt liegt der neue an seiner Stelle

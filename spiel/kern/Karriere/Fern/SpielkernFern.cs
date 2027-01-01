@@ -46,8 +46,13 @@ public sealed partial class Spielkern
     /// </summary>
     internal void Frisch()
     {
-        foreach (var k in Kartei.Alle) Welt!.Vergiss(k.Nummer); Kartei.LeereGaeste(1_000_000); _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
-        var leer = new System.Text.Json.Nodes.JsonArray(); Unterwegs.Gefahren.Wechten.Laden(leer); Unterwegs.Gefahren.Kletternde.Laden(leer); Welt!.Schnee.VergissAbgegangene(); Unterwegs.Rechnung.Stecken!.VergissEigene();
+        foreach (var k in Kartei.Alle) Welt!.Vergiss(k.Nummer); Kartei.LeereGaeste(1_000_000); VergissAlles(); Welt!.Schnee.VergissAbgegangene();
+    }
+    /// <summary>Alles, was an Nummern von Leuten oder an der Karte von eben hängt.</summary>
+    private void VergissAlles()
+    {
+        _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
+        if (Welt is null) return; var leer = new System.Text.Json.Nodes.JsonArray(); Unterwegs.Gefahren.Wechten.Laden(leer); Unterwegs.Gefahren.Kletternde.Laden(leer); Unterwegs.Rechnung.Stecken?.VergissEigene();
     }
 
     /// <summary>

@@ -26,7 +26,8 @@ public sealed partial class Spielkern
 
     private void StarteSeiten()
     {
-        Werte.Bereite();
+        // Was hier noch fehlt, hat kein Leser gemeldet. Das Spiel geht trotzdem auf und sagt es (FIX-13, Funde 20 und 131)
+        try { Werte.Bereite(); } catch (Exception e) when (e is not OutOfMemoryException) { Bericht.Fehler("daten", "laden.start_fehler", ("grund", e.Message)); Werte.NichtBereit(); }
         Koepfe = Kopfspeicher.Lade(_einstellungenOrdner);
         KannLaden = SpielstandPfad is not null && File.Exists(SpielstandPfad);
         _gespeicherteTour = KannLaden ? TourInDerDatei() : null;
@@ -74,14 +75,21 @@ public sealed partial class Spielkern
         _tour = Werte.TourLaeuft ? stand[TourImStand]?.GetValue<string>() ?? "alt" : "";
         // Eine offene Frage steht nach dem Laden wieder da, sonst käme man um die Antwort herum
         string seite = SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""); if (seite == Seitennamen.Bericht && Werte.InKindheit) seite = Werte.NachBericht();
-        Ablauf.Geladen(seite, Werte.TourLaeuft && stand["ueber"]?.GetValue<string>() == Seitennamen.Frage ? Seitennamen.Frage : null);
+        Ablauf.Geladen(seite, stand["ueber"]?.GetValue<string>() is { } ueber && FensterPasst(ueber, seite) ? ueber : null);
     }
+
+    /// <summary>Geht dieses Fenster nach dem Laden wieder auf? Auch vor der Tour kann eine Frage offen sein (FIX-13, Fund 114).</summary>
+    private bool FensterPasst(string ueber, string seite) => Seitennamen.Ueber.Contains(ueber) && ueber switch
+    {
+        Seitennamen.Frage => Werte.TourLaeuft || Werte.FrageOffen, Seitennamen.Gegend => seite == Seitennamen.Ziel, Seitennamen.Profil => Werte.TourLaeuft || seite == Seitennamen.Team,
+        Seitennamen.Morgen or Seitennamen.Rollen or Seitennamen.Blatt => Werte.TourLaeuft, _ => false,
+    } && Bruecke.Seiten.OfType<WerteSeite>().FirstOrDefault(x => x.Name == ueber)?.Zeigbar() == true;
 
     /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
     private string SeiteNachDemLaden(string gespeichert)
     {
         if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Werte.KinderNachLaden(gespeichert);
-        if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste ? gespeichert : Werte.TourSeite;
+        if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste || gespeichert == Seitennamen.Route && Werte.KannWechseln && Werte.Berg3D is not null ? gespeichert : Werte.TourSeite;
         bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);
         return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;
     }

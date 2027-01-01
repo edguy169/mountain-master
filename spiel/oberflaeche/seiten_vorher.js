@@ -298,6 +298,7 @@
       B.kopf(t('einstellungen.titel'), null, 0, s('einstellungen', 'menue')),
       h('main', '.haupt-ganz.einstellungen', null, [
         h('div', '.kasten', null, zeilen('einstellungen', d.zeilen)),
+        d.meldung ? h('p', '.warnung', null, d.meldung) : null,
         h('div', '.luft'),
         B.fuss(null, B.gross(t('allgemein.zurueck'), s('einstellungen', 'zurueck'), 'haupt'))
       ])

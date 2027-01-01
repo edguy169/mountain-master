@@ -35,6 +35,7 @@ public sealed partial class Spielkern : IDisposable
         _einstellungenOrdner = einstellungenOrdner;
         Wuerfel = new Zufall(startzahl ?? NeueStartzahl());
         BaueSeiten();
+        Bruecke.Satz = () => Texte.Gibt("meldung.innen") ? Texte.Hole("meldung.innen") : "";
     }
 
     private readonly string _texteOrdner;
@@ -128,7 +129,7 @@ public sealed partial class Spielkern : IDisposable
         {
             var wuerfel = s.WuerfelWiederherstellen();
             PruefeTeile(s.Stand);
-            PruefeArt(s);
+            PruefeArt(s); if (!s.Heil) throw new SpielstandException("spielstand.unvollstaendig");
             // Fehlen darf sonst ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
             foreach (string teil in TeileImStand)
                 if (s.Stand[teil] is not (null or System.Text.Json.Nodes.JsonObject)) throw new FormatException(teil);

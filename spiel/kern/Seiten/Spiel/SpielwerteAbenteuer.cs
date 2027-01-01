@@ -32,7 +32,7 @@ public sealed class Abenteuerstandseite
     public List<Abenteuersatz> Tagebuch { get; set; } = new();
     /// <summary>Ab hier gehören die Sätze zur gezeigten Szene.</summary>
     public int Szene { get; set; }
-    /// <summary>Es ist etwas zu entscheiden. Der Kern speichert die Frage nicht, nach dem Laden stellt er sie noch einmal, mit demselben Wunsch.</summary>
+    /// <summary>Es ist etwas zu entscheiden.</summary>
     public bool Gefragt { get; set; }
     public Abenteuertat? Wunsch { get; set; }
     /// <summary>So weit waren sie schon, für die Linie auf der Karte.</summary>
@@ -73,7 +73,7 @@ public sealed partial class Spielwerte
     /// <summary>Beim Start, wie die Listen der Routen. Danach liest nur noch, wer ein Abenteuer wählt, dessen Karte (P324).</summary>
     private void LiesAbenteuerziele()
     {
-        var liste = _kern.Abenteuerliste; var l = new Abenteuerziel?[liste.Count]; Parallel.For(0, l.Length, i => { var (ziel, name, pfad) = liste[i]; try { var a = _kern.Abenteuerregeln.Angabe(ziel); var k = Abenteuerkarte.LiesKopf(pfad); l[i] = new(ziel, k.Ordner, name, a.EndeKm ?? k.LaengeKm, Math.Max(Weltjahr.Erstes, k.AnreiseAb ?? 0), a.Art); } catch (Exception e) when (e is IOException or System.Text.Json.JsonException or KeyNotFoundException or InvalidOperationException) { } });      // eine kaputte Karte fehlt in der Auswahl
+        var liste = _kern.Abenteuerliste; var l = new Abenteuerziel?[liste.Count]; Parallel.For(0, l.Length, i => { var (ziel, name, pfad) = liste[i]; try { var a = _kern.Abenteuerregeln.Angabe(ziel); var k = Abenteuerkarte.LiesKopf(pfad); l[i] = new(ziel, k.Ordner, name, a.EndeKm ?? k.LaengeKm, Math.Max(Weltjahr.Erstes, k.AnreiseAb ?? 0), a.Art); } catch (Exception e) when (Abenteuerkarte.Lesefehler(e)) { lock (l) Abenteuerkarte.Warne(_kern.Bericht, Path.GetFileName(pfad), e); } });      // eine kaputte Karte fehlt in der Auswahl
         Abenteuerziele = l.OfType<Abenteuerziel>().OrderBy(x => x.Art).ThenBy(x => x.Name, StringComparer.Ordinal).ToArray();
     }
     private Abenteuerziel Ziel1 => Abenteuerziele.First(x => x.Ziel == Wahl.Ziel);
@@ -332,7 +332,7 @@ public sealed partial class Spielwerte
     }
     private JsonObject Abenteuertagebuch() { var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["art"] = "tagebuch", ["teile"] = Liste(As.Tagebuch.GroupBy(s => s.Tag).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.Select(s => new JsonObject { ["links"] = Fmt.Uhr((int)s.Uhr % 24), ["rechts"] = Abenteuererzaehler.Lies(_kern, k, s) })) })) }; }
 
-    /// <summary>Nach dem Laden stellt der Kern die offene Frage noch einmal. Gewürfelt wird davor nichts, also ist es dieselbe.</summary>
+    /// <summary>Die offene Frage steht im Spielstand. Nur in Ständen von früher fehlt sie, dann stellt der Kern sie noch einmal.</summary>
     private void StelleFrageWieder() { if (Ab is { Frage: null } t && As.Gefragt) { var wie = t.Wasserwahl; t.Wasserwahl = Wasserwahl.Fragen; t.Tag(As.Wunsch); t.Wasserwahl = wie;      // die Frage stand schon da, auch wenn er danach umgestellt hat
             t.Ereignisse.Clear(); As.Gefragt = t.Frage is not null; } }
 }

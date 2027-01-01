@@ -15,6 +15,9 @@ public sealed partial class Spielkern
         Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissAbenteuer(); AlleinHeim.Clear(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
     }
 
+    /// <summary>Jede einzelne Tour ist eine neue Welt (FIX-13, Fund 44): Tote, Verschollene, Einsätze, Linien und Lager der alten gibt es nicht mehr. Nur wer überlebt hat und mitkommt, kennt die anderen noch, die mitkommen.</summary>
+    internal void NeueWelt(IReadOnlyCollection<int> bleiben) { if (Karrierewelt is not null) return; var alt = _beziehungen; VergissAlles(); if (alt is not null && bleiben.Count > 1) { alt.Behalte(bleiben); _beziehungen = alt; } }
+
     /// <summary>Die Expedition ist vorbei. Wer noch draußen liegt, kommt jetzt allein heim oder nicht, das gehört in den Bericht (P191).</summary>
     internal void SchliesseExpedition() { if (Expedition is { } x) WerNochDraussenIst(x, x.Lager[0].Rationen); }
 

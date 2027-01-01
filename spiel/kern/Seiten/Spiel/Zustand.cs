@@ -6,6 +6,8 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed class TeamStand
 {
     public List<int> Leute { get; set; } = new();
+    /// <summary>Wer gerade nicht mitkäme, weil man Solo eingestellt hat. Blättert man zurück, sind sie wieder da, erst mit dem Losgehen sind sie weg (FIX-13, Fund 43).</summary>
+    public List<int> Geparkt { get; set; } = new();
     /// <summary>Wohin ein weiteres Team geht (P328). Beim eigenen leer, dort gilt die Auswahl der Tour.</summary>
     public string Berg { get; set; } = "";
     public string Route { get; set; } = "";
@@ -36,7 +38,12 @@ public sealed class Entwurfstand
     public int Stufe { get; set; }
     /// <summary>Womit sein Verschleiß gewürfelt ist, 0 ohne, leer noch gar nicht.</summary>
     public long? Verschleiss { get; set; }
+    /// <summary>Wer geändert wird, wie er vorher war. Ohne Änderung bleibt er genau derselbe (FIX-13, Fund 90).</summary>
+    public string Vorher { get; set; } = ""; public DateOnly? Geburtstag { get; set; } public string Liste { get; set; } = ""; public bool EigenesGesicht { get; set; }
 }
+
+/// <summary>Was man bei einem Berg eingestellt hatte. Blättert man weg und wieder hin, steht es noch da.</summary>
+public sealed class Bergwahlstand { public string Route { get; set; } = ""; public Planlinie? Linie { get; set; } public bool ErstAnsehen { get; set; } public string Abstieg { get; set; } = ""; }
 
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
 public sealed class Zustand
@@ -60,6 +67,11 @@ public sealed class Zustand
     public int Anweg { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
+    /// <summary>Die gewählte Zahl je Stil, was bei „frei“ stand, bevor man ohne Seil einstellte, und der Stil, den es an einem Berg ohne Hochträger nicht gab. So geht beim Blättern nichts verloren.</summary>
+    public Dictionary<Expeditionsart, int> HochtraegerJe { get; set; } = new(); public bool FreiVorher { get; set; } public Expeditionsart? Stilwunsch { get; set; }
+    public Dictionary<string, Bergwahlstand> JeBerg { get; set; } = new();
+    /// <summary>Berg und Route, die es in dem Jahr nicht gibt, durch das man gerade blättert. Leer, wenn alles gilt, was dasteht.</summary>
+    public string Bergwunsch { get; set; } = ""; public string Routenwunsch { get; set; } = "";
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
     public int? Tragtiere { get; set; }
     public bool Flaschen { get; set; }
@@ -167,6 +179,7 @@ public sealed class Tourstand
     // Was gerade über der Seite liegt
     public string Frage { get; set; } = "";
     public string Blatt { get; set; } = "";
+    public string Taufhinweis { get; set; } = "";
     public int ProfilVon { get; set; }
     public int MorgenGruppe { get; set; }
     public List<int> MorgenLeute { get; set; } = new();

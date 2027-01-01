@@ -21,13 +21,20 @@ public interface ISeitenwerte
     /// <summary>Eine neue Tour beginnt, die alte Auswahl ist weg.</summary>
     void NeueTour();
     /// <summary>Ja vom Losgehen bis zum Bericht. Dann speichert das Spiel beim Beenden.</summary>
+    /// <summary>Beim Start ging etwas schief, es gibt nichts zu spielen.</summary>
+    void NichtBereit();
     bool TourLaeuft { get; }
     /// <summary>Vor der Tour gewählt (P22). Ja heißt, das Spiel speichert von selbst, und freies Laden gibt es nicht. Nein heißt, man speichert und lädt, wann man will.</summary>
     bool EndgueltigerTod { get; }
 
     // Wo und wann
     JsonObject Ziel();
+    /// <summary>Alles, was vor der Tour gewählt ist, und dasselbe wieder einsetzen, wenn ein Klick schiefging.</summary>
+    object Gewaehltes();
+    void Zurueck(object vorher);
     void ZielAendern(string zeile, int richtung);
+    /// <summary>Es ist etwas gefragt, auch wenn noch keine Tour läuft.</summary>
+    bool FrageOffen { get; }
     void ZielWuerfeln();
     JsonObject Gegend();
     void GegendNehmen(string karte, string berg);

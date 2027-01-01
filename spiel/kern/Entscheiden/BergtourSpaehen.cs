@@ -25,6 +25,8 @@ public sealed partial class Bergtour
         if (leute.All(l => l.Karte is null) || art == Spaehart.Zuschauen && NochTage(g) <= 0) return Spaehgrund.NichtsNeues; if (Unten(g)) return Spaehgrund.Geht;
         return leute.Min(l => l.Rationen) < 2 ? Spaehgrund.KeinEssen : V.SichererPlatz(leute, g.Feld, g.Zelt, g.Jetzt) ? Spaehgrund.Geht : Spaehgrund.KeinPlatz;
     }
+    /// <summary>Noch am Ausgangspunkt einer Tour, nicht in einem Hochlager, von dem aus eine Gruppe der Expedition losgeht.</summary>
+    private static bool Zuhause(Berggruppe g) => Unten(g) && !g.Gipfeltag && !g.NurHin;
     private static bool Unten(Berggruppe g) => g.Stelle == 0 && !g.Abwaerts;
     /// <summary>So lange bringt das Zuschauen von hier aus noch etwas, höchstens 14 Tage je Platz.</summary>
     private int NochTage(Berggruppe g) => _welt.Regeln.ZuschauenBis - g.Lebende.Select(l => l.Karte?.Zugeschaut(g.Feld) ?? 0).DefaultIfEmpty(0).Max();

@@ -91,7 +91,7 @@ public static class SpielstandSeitenTests
     private static Spielstand AusDatei(Spielkern k) => System.Text.Json.JsonSerializer.Deserialize<Spielstand>(Bild(k))!;
 
     /// <summary>Alles, was den Spielstand ausmacht, dazu die Dinge, die beim Laden ausgetauscht werden.</summary>
-    private static string Bild(Spielkern k) => System.Text.Json.JsonSerializer.Serialize(k.Speicherstand());
+    private static string Bild(Spielkern k) => SpielstandDatei.AlsText(k.Speicherstand());
 
     /// <summary>Beide Bilder gleich? Sonst steht in der Meldung nur die Stelle, an der sie auseinandergehen.</summary>
     private static void GleichesBild(string erwartet, string ist, string text)

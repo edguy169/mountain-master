@@ -70,7 +70,7 @@ public sealed class ProfilSeite : WerteSeite
 public sealed class EinstellungenSeite : WerteSeite
 {
     public EinstellungenSeite(Spielkern kern) : base(kern, Seitennamen.Einstellungen, "Was gerade eingestellt ist",
-        new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText))
+        new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText), new Angabe("meldung", Typ.Text, "Satz, wenn sich die Einstellungen nicht speichern ließen, sonst leer"))
     {
         MitMenue();
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte)", _ => null, SeitenHilfe.ZeileAendern);   // Arbeit in BeiAuswahl
@@ -93,8 +93,11 @@ public sealed class EinstellungenSeite : WerteSeite
             case "anzeige": e.Anzeige = Naechster(Einstellungen.AlleAnzeigen, e.Anzeige, richtung); Kern.AnzeigeGewechselt(); break;
             default: return;
         }
-        e.Speichere();
+        _gespeichert = e.Speichere();
     }
+
+    /// <summary>Ging das Speichern zuletzt? Sonst gelten sie nur, bis das Spiel zugeht, und das steht da (FIX-13, Fund 132).</summary>
+    private bool _gespeichert = true;
 
     private static string Naechster(IReadOnlyList<string> alle, string jetzt, int richtung)
     {
@@ -112,6 +115,7 @@ public sealed class EinstellungenSeite : WerteSeite
                 Zeile("sprache", "einstellungen.sprache", e.Sprache == "de" ? "einstellungen.name_de" : "einstellungen.name_en"),
                 Zeile("einheiten", "einstellungen.einheiten", e.Einheiten == Einstellungen.EinheitenFuss ? "einstellungen.fuss" : "einstellungen.meter"),
                 Zeile("anzeige", "einstellungen.anzeige", e.Anzeige == Einstellungen.AnzeigeFenster ? "einstellungen.fenster" : "einstellungen.vollbild")),
+            ["meldung"] = _gespeichert ? "" : Kern.Texte.Hole("einstellungen.nicht_gespeichert"),
         };
     }
 }
