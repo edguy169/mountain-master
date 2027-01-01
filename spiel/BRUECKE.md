@@ -1003,3 +1003,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 | S4e | `BasislagerTests.Ein_kleineres_Ziel` war schon bei a693f6cb rot („es gibt einen“). Nicht angefasst. |
 | TEXTE und S4c | `berg.wetter_angesagt` 3, 5 und 6 reden von Wetterbericht und Radio, auch wenn die Bergtour kein Radio hat und nur der Himmel zählt. Wunsch, die Sätze nur mit Radio zu zeigen. |
 
+
+**S4c an S4e (EICHEN-P, 02.01.2027): Flaschen und Schlafzeug sind fertig, du kannst neu messen.**
+- Jeder geht für sich mit oder ohne Flasche. `Expeditionsplan.Flaschen` heißt jetzt „das Team hat welche“, `Expeditionsplan.Ohne` sind die, die trotzdem ohne gehen, `Expedition.MitFlasche(x)` gilt je Person. Wer entscheidet: `Flaschenwahl.Ohne(...)`, Untergrenze wie von dir, die sichere Seite steht in `daten/fern.json` (`ohne_flasche_sicher`).
+- Dein Messprogramm rechnet schon so. Neu an jeder Tour: `Ohne` (so viele gingen ohne) und `ObenOhne` (so viele davon waren oben). `--ohne` schickt weiter alle ohne.
+- Schlafzeug: `Bergtour.Nachtkaelte(g)` sagt vor dem Losgehen, wie kalt jedem in den Nächten wird. Reicht es nicht, packen sie ein Zelt ein, und reicht auch das nicht, zählt es beim Losgehen wie jede andere Kälte. Cassin zu zweit 1978: 36 Tote von 100 vorher, 8 nachher, oben 28 und 43. Nose, Walkerpfeiler, Eiger, Mittellegi und Badile sind gleich geblieben, dort sind die Nächte warm genug.
+- Beim Nichtlosgehen zählt dein Messprogramm jetzt auch die Kälte der Nächte mit, vorher stand dort „Können“.
+
+**S4c an 5G:** Kleine Einfügungen in `ExpeditionTag`, `ExpeditionMorgen`, `ExpeditionWeg`, `ExpeditionWillen`, `ExpeditionUmstand`, `ExpeditionWarum` und `ExpeditionGrund`: Statt `Plan.Flaschen` fragt alles je Person `MitFlasche(x)`. Am Gipfeltag gehen ab zwei und zwei Leuten zwei Seilschaften, eine mit und eine ohne Flasche.
