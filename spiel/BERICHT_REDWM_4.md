@@ -48,12 +48,6 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Wo noch: `WM_ANFRAGEN.md` Nr. 80 steht auf erledigt („von der Karte und aus der Ferne“). Seile und Lager, die eine Lawine fern holt, fehlen laut Nr. 24 ebenfalls, das ist dort bekannt.
 - Vorschlag: In `KommHeim` melden wie in `ZeitthemaBerg.Folgen` und in der Fernrechnung bei jedem Treffer einen Eintrag anlegen.
 
-## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
-150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
-Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
-
-## Arten
-
 ## 4.7 (B, Art 1) Beim Mitbringen auf kleine Touren wird die eigene Figur immer übergangen
 
 - **Was der Spieler erlebt:** Ein Mitkletterer fragt den Leiter, ob ein Freund noch mitdarf. Ist dieser Freund die eigene Figur, passiert nichts. Er wird weder mitgenommen noch gefragt.
@@ -64,9 +58,31 @@ Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 
 - **Wo noch:** Dieselbe Zeile überspringt auch die Figur als Mitkletterer (`IstSpieler(w)`). Das ist richtig, denn die Figur soll selbst entscheiden, aber eine Frage „willst du jemanden mitbringen“ gibt es dafür nicht (nur gelesen, nicht nachgestellt).
 - **Vorschlag:** Die eigene Figur nicht überspringen, sondern ihr die Einladung als Frage stellen.
 
+## 4.8 (B, Art 1) Ist der Platz vergeben, bekommt die Figur vier Auswege, alle anderen nur „ein Jahr später“
+
+- **Was der Spieler erlebt:** Will seine Expedition an einen vergebenen Platz, darf er den nächsten freien Termin nehmen, beim anderen Leiter anfragen, ohne Genehmigung gehen oder absagen. Ein anderer Leiter wird nur um ein Jahr verschoben, auch wenn im selben Herbst frei wäre. Fällt das neue Jahr in eine Sperre, platzt seine Expedition ganz.
+- **Nachstellen:** `Wm.dll leer 150 <Saat> <Jahr>`. Eine Expedition holt sich Everest Süd im April, dann will eine zweite dasselbe, einmal mit der Figur als Leiter, einmal mit einem anderen.
+- **Erwartet:** Konzept P288: Wer leer ausgeht, nimmt den nächsten freien Termin, fragt beim anderen an, sucht sich ein anderes Ziel oder geht heimlich. Ohne Unterschied.
+- **Bekommen:**
+
+| Lauf | Figur als Leiter | Anderer als Leiter |
+|---|---|---|
+| April 1964, Saaten 1, 2, 3 | Frage mit vier Wegen, freier Termin September 1964 | 3 von 3 auf April 1965 geschoben (Nepal ab 1965 gesperrt), Expedition geplatzt |
+| April 1971, Saat 3 (Saaten 1 und 2: die Probe bekam keine freien Leute) | Frage mit vier Wegen, freier Termin September 1971 | auf April 1972 geschoben |
+
+- **Ursache:** `Expeditionen/Genehmigungen.cs`, Zeile 21 und `Abgelehnt`: für andere nur `VerschiebeUmEinJahr`, sonst `SageAb`. `FrageLeer` gibt es nur für die Figur.
+- **Wo noch:** „Mit eigenem Team unter fremder Genehmigung“ kommt in allen Zählläufen nie vor, weil nur die Figur fragen kann. Fahrten anderer mit Herkunft `planung` haben in Zeile 21 gar keine Antwort auf eine Ablehnung (gelesen, nicht nachgestellt).
+- **Vorschlag:** Andere wählen aus denselben vier Wegen.
+
+## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
+150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
+Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
+
+## Arten
+
 | Art | Stand |
 |---|---|
-| 1 Sonderweg Spieler | in Arbeit, 5 Funde |
+| 1 Sonderweg Spieler | in Arbeit, 7 Funde |
 | 2 nur an einer Stelle behoben | offen |
 | 9 angezeigt gegen gerechnet | in Arbeit, 2 Funde |
 | 17 Reihenfolge | offen |
