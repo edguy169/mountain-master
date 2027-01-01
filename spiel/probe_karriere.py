@@ -110,7 +110,7 @@ def fahrt(was,name):
             s=await unterwegs(w,name+'_hin','packliste');ok(s=='packliste','nach dem Anmarsch wird gepackt, es steht '+str(s))
         s=await oben(w)
         if s=='bericht':await w.bild(name+'_bericht');await w.g.locator('.fuss .haupt').first.click();await w.warte()
-        s=await unterwegs(w,name+'_zurueck','karriere_zuhause');await w.fragen();await w.bild(name+'_daheim');ok(await w.seite()=='karriere_zuhause','wieder zuhause, es steht '+str(await w.seite()));await w.g.close()
+        s=await unterwegs(w,name+'_zurueck','karriere_zuhause');await w.fragen();await w.bild(name+'_daheim');ok(await w.seite() in('karriere_zuhause','karriere_ende'),'wieder zuhause, oder die Karriere ist zu Ende, weil er am Berg starb, es steht '+str(await w.seite()));await w.g.close()
     return lauf
 
 KARRIERE=[('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]

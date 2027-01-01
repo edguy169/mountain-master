@@ -63,7 +63,7 @@ async def kindheit(neu,ok,ordner):
             await bild(f'{alter}_ziel_anders');await s.irgendwohin(css='.ziel .fuss .haupt')
         elif x=='packliste' and await g.locator('.lehrblatt .sagt').count() and not await g.locator('.leuchtet').count():await bild(f'{alter}_zu_lang');await s.irgendwohin(css='.packen .fuss .gross >> nth=1')
         elif x=='packliste':
-            await bild(f'{alter}_packen');await s.klick(css='#pack0 .teil >> nth=0');await s.klick(css='.kasten.pack >> nth=1');await bild(f'{alter}_gepackt');await s.irgendwohin(css='.packen .fuss .haupt')
+            await bild(f'{alter}_packen');await s.klick(css='#pack0 .teil >> nth=0');await s.klick(css='.kasten.pack >> nth=1');await bild(f'{alter}_gepackt');await s.irgendwohin(css='.packen .fuss .haupt' if await g.locator('.packen .fuss .haupt').count() else '.packen .fuss .gross >> nth=1')      # zu lang für die Ferien: zurück und etwas Kürzeres
         elif x=='linie' and await g.locator('#vorschlaege').count():
             await s.berg();await bild(f'{alter}_neue_route');await s.irgendwohin(merk='planen')
         elif x=='linie':

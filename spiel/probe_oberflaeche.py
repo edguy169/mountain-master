@@ -63,7 +63,10 @@ class Seite:
         e=s.g.locator(css) if css else s.g.locator(f'[data-merk="{merk}"]') if merk else s.g.locator('button',has_text=text)
         e=e.last;await s.einzeln()
         if nach:await s.g.evaluate('document.body.removeAttribute("data-steht")')
-        await e.click(timeout=60000)
+        await e.click(timeout=60000);s.zuletzt=time.time()
+        if nach=='expedition':      # Kann niemand vorsteigen, fragt das Spiel vorher. Hier bleibt man trotzdem (FIX-14, Punkt 4)
+            await s.g.wait_for_function('["expedition","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
+            if await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':print('     Frage: '+(await s.text('#ueber')).replace('\n',' | '));await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator('[data-merk="antwort0"]').click(timeout=60000)
         if nach:await s.steht(nach)
         else:await s.g.evaluate(RUHE);await s.g.wait_for_timeout(40)
     async def einzeln(s):
