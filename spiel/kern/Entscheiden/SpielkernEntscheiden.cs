@@ -129,7 +129,7 @@ public sealed partial class Spielkern
 
     // ---- Welches Team zur Route passt (P334) ------------------------------------------------------------------------------------------------------
 
-    private readonly Dictionary<(string, Schwerpunkt, Vorlagenstufe, int, bool), Planblick> _planblicke = new();
+    private readonly Dictionary<(string, Schwerpunkt, Vorlagenstufe, int, bool), (Planblick B, bool Zuviel, double Bis)> _planblicke = new();
     private (Gelaende G, int Jahr, Vorausschau V)? _planwelt;
 
     /// <summary>
@@ -138,12 +138,13 @@ public sealed partial class Spielkern
     /// </summary>
     public bool Passt(string route, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frei = false)
     {
-        var e = Entscheidung; var b = Planblick(route, vorlage, jahr, frei); var neutral = new Person();
-        return b.Geht && b.Gefahr <= e.Grenze(neutral, new Zielumstand(Zielgewicht.Gross)) - e.Abstand(neutral);
+        // Ist ein Stück zu gefährlich, muss der Rest der Route nicht mehr gerechnet werden. An langen Routen dauerte der erste Klick auf „würfeln“ sonst Sekunden
+        var e = Entscheidung; var neutral = new Person(); double grenze = e.Grenze(neutral, new Zielumstand(Zielgewicht.Gross)) - e.Abstand(neutral); var b = Planblick(route, vorlage, jahr, frei, grenze);
+        return b.Geht && b.Gefahr <= grenze;
     }
 
     /// <summary>Das gefährlichste Stück der Route für zwei Leute nach dieser Vorlage.</summary>
-    public Planblick Planblick(string route, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frei = false)
+    public Planblick Planblick(string route, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frei = false, double hoechstens = double.PositiveInfinity)
     {
         var g = Gelaende ?? throw new InvalidOperationException("Keine Gegend betreten"); var r = g.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route);
         if (_planwelt is not { } w || !ReferenceEquals(w.G, g) || w.Jahr != jahr)
@@ -151,9 +152,9 @@ public sealed partial class Spielkern
             // Zum Planen reicht eine eigene kleine Welt mit gutem Wetter, die der laufenden Tour bleibt unberührt
             var u = Bewegung.Unterwegs.Baue(Daten!, new WeltAmBerg(Daten!, g, jahr, 1)); w = (g, jahr, new Vorausschau(u, Koerperregeln, Lagerregeln, Entscheidung.R)); _planwelt = w; _planblicke.Clear();
         }
-        var schluessel = (route, vorlage.Schwerpunkt, vorlage.Stufe, jahr, frei); if (_planblicke.TryGetValue(schluessel, out var schon)) return schon;
+        var schluessel = (route, vorlage.Schwerpunkt, vorlage.Stufe, jahr, frei); if (_planblicke.TryGetValue(schluessel, out var schon) && (!schon.Zuviel || hoechstens <= schon.Bis)) return schon.B;
         var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "biwaksack", "schlafsack", "schlafplatz" };
         var leute = Enumerable.Range(1, 2).Select(i => { var k = new Kletterer { Nummer = -i, Geburtstag = new DateOnly(jahr - 28, 1, 1), Koennen = vorlage.Werte() }; return new Mitglied(new Geher(k, new Koerper(k, Koerperregeln), Ausstattung.Neueste(w.V.U.Welt.Jahr, teile)) { KenntWeg = true, LastKg = 7.5 }, Wesen.Keines) { Ziel = Zielgewicht.Gross }; }).ToArray();
-        return _planblicke[schluessel] = new Routenpruefung(w.V, Entscheidung).Schwerstes(leute, Weg.Auf(g, r, w.V.U.Regeln), null, new DateTime(jahr, 7, 15), !frei, true);
+        var blick = new Routenpruefung(w.V, Entscheidung).Schwerstes(leute, Weg.Auf(g, r, w.V.U.Regeln), null, new DateTime(jahr, 7, 15), !frei, true, hoechstens: hoechstens); _planblicke[schluessel] = (blick, blick.Gefahr > hoechstens, hoechstens); return blick;
     }
 }

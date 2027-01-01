@@ -82,7 +82,7 @@ public sealed partial class Spielwerte
         for (int i = 1; i < t.Leute.Count; i++) if (_z.Woher.GetValueOrDefault(t.Leute[i]) < 0 && _kern.Kartei.Finde(t.Leute[i]) is { } k && !traut(k)) { Weg(t, k.Nummer); var neu = BisSichEinerTraut(t, Passende(t, 1, null)[0], traut); t.Leute.Insert(i, neu.Nummer); _z.Woher[neu.Nummer] = -VorlageVon(neu); }
     }
     /// <summary>ANNAHME: So oft wird höchstens neu gewürfelt, und traut es sich nach so vielen auf dieser Stufe keiner zu, kommt die nächste.</summary>
-    private const int Partnerversuche = 150, HoehereStufeNach = 30;
+    private const int Partnerversuche = 75, HoehereStufeNach = 12;
     private List<Kletterer> Passende(TeamStand t, int zahl, Vorlagenstufe? stufe)
     {
         var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : Zielberg(t).Routen.FirstOrDefault(r => r.Id == t.Route);

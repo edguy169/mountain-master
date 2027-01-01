@@ -65,7 +65,7 @@ public sealed partial class Gemeinschaft
         // Immer in derselben Reihenfolge, damit derselbe Stand auch dieselbe Datei ergibt
         int Rang(Berggruppe? g) { if (g is null) return int.MaxValue; for (int i = 0; i < Teams.Count; i++) if (Teams[i].Tour is { } t && t.Gruppen.IndexOf(g) is >= 0 and var n) return i * 1000 + n; return int.MaxValue - 1; }
         JsonArray Wo(Berggruppe g) { for (int i = 0; i < Teams.Count; i++) if (Teams[i].Tour is { } t && t.Gruppen.IndexOf(g) is >= 0 and var n) return new JsonArray(i, n); return new JsonArray(-1, -1); }
-        JsonNode B(Belegung b) => new JsonObject { ["g"] = b.Gruppe is null ? null : Wo(b.Gruppe), ["von"] = b.Von, ["bis"] = b.Bis, ["f"] = J(b.Felder), ["k"] = b.Klettert, ["ab"] = b.Abwaerts, ["je"] = b.StundenJe100 };
+        JsonNode B(Belegung b) => new JsonObject { ["g"] = b.Gruppe is null ? null : Wo(b.Gruppe), ["von"] = b.Von, ["bis"] = b.Bis, ["f"] = J(b.Felder), ["k"] = b.Klettert, ["ab"] = b.Abwaerts, ["je"] = b.StundenJe100, ["seit"] = b.Seit };
         return new()
         {
             ["heute"] = Heute.DayNumber, ["zahl"] = new JsonArray(_naechstes, Getroffen, Gewartet, Vorgelassen, VonAnderenGetroffen),
@@ -105,7 +105,7 @@ public sealed partial class Gemeinschaft
         }
         for (int i = 0; i < Teams.Count; i++) if (o["teams"]![i]!["spricht"]!.GetValue<int>() is not 0 and var spricht) Teams[i].Vertreter = Finde(spricht);
         foreach (var x in o["firmen"]!.AsArray()) Firmen.Add(Firmenteam.Laden(x!.AsObject()));
-        foreach (var x in o["belegt"]!.AsArray()) { var g = G(x!["g"]); if (g is null && x["g"] is not null) continue; var b = new Belegung(g, x["von"]!.GetValue<DateTime>(), x["bis"]!.GetValue<DateTime>(), Z(x["f"]), x["k"]!.GetValue<bool>(), x["ab"]!.GetValue<bool>(), x["je"]!.GetValue<double>()); if (g is null) _firmen.Add(b); else _wo[g] = b; if (b.Klettert) Belege(b); }
+        foreach (var x in o["belegt"]!.AsArray()) { var g = G(x!["g"]); if (g is null && x["g"] is not null) continue; var b = new Belegung(g, x["von"]!.GetValue<DateTime>(), x["bis"]!.GetValue<DateTime>(), Z(x["f"]), x["k"]!.GetValue<bool>(), x["ab"]!.GetValue<bool>(), x["je"]!.GetValue<double>()) { Seit = x["seit"]?.GetValue<DateTime>() }; if (g is null) _firmen.Add(b); else _wo[g] = b; if (b.Klettert) Belege(b); }
         foreach (var x in o["vor"]!.AsArray()) if (G(x![0]) is { } g) _laesstVor[g] = x[1]!.GetValue<double>(); foreach (var x in o["seile"]!.AsArray()) { var z = Z(x); _seile[z[0]] = z[1]; } foreach (var x in o["erlaubt"]!.AsArray()) { var z = Z(x); _erlaubt[(z[0], z[1])] = z[2] != 0; }
         foreach (var x in o["getroffen"]!.AsArray()) { var z = Z(x); _getroffen[(z[0], z[1], z[2] != 0)] = DateOnly.FromDayNumber(z[3]); } foreach (var x in o["gesehen"]!.AsArray()) { var z = Z(x); _gesehen.Add((z[0], z[1])); } foreach (var x in o["gefragt"]!.AsArray()) { var z = Z(x); _gefragt.Add((z[0], z[1])); }
         foreach (var x in o["umwege"]!.AsArray()) if (G(x!["g"]) is { } g) _umwege[g] = (g.Weg, x["an"]!.GetValue<int>(), x["tag"]!.GetValue<int>(), x["weg"] is { } w ? (T(x["g"]).Tour!.LadeWeg(w, false), x["stelle"]!.GetValue<int>()) : null);

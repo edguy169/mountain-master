@@ -72,16 +72,17 @@ public sealed class Bergbild
     public int Eingelesen { get; private set; }
 
     /// <summary>Liest seine Karte ein. Danach beziehen sich alle Fragen auf ihn und diesen Tag. Ist sie eben erst gelesen und weiß er seitdem nichts Neues, bleibt alles, wie es ist, denn das Einlesen kostet am meisten.</summary>
-    public Bergbild Lies(EigeneKarte karte, in Plankopf wer, int tag = 0)
+    /// <param name="nur">Nur diese Felder lesen, zum Beispiel die einer Linie. Alle anderen stimmen danach nicht, und das nächste Lesen fängt von vorn an.</param>
+    public Bergbild Lies(EigeneKarte karte, in Plankopf wer, int tag = 0, IReadOnlyList<int>? nur = null)
     {
         if (!ReferenceEquals(karte.Berg, _b)) throw new ArgumentException("Die Karte gehört zu einem anderen Berg", nameof(karte));
         if (_gelesen == (karte.Fassung, tag) && ReferenceEquals(Karte, karte) && Wer == wer) return this;
         _gelesen = null; Wer = wer; Karte = karte; Eingelesen++;
-        karte.Schaetze(wer.Blick, _w, tag, _schwer, _gefahr, _feld);
+        karte.Schaetze(wer.Blick, _w, tag, _schwer, _gefahr, _feld, Nur(nur));
         double gew = _w.GewichtGefahr(wer.Blick);
-        for (int f = 0; f < _g.N; f++)
+        for (int i = 0, alle = nur?.Count ?? _g.N; i < alle; i++)
         {
-            _grau[f] = karte.Grau(f);
+            int f = nur is null ? i : nur[i]; _grau[f] = karte.Grau(f);
             double drueber = _schwer[f] - Koennen(f), m = 1 + .25 * Math.Max(0, _schwer[f] - 1);
             bool zu = drueber >= _w.ZuSchwerAb, haken = false;
             if (wer.Haken && drueber > -1 && _g.Fels[f] >= 3 && _nurEis[f] == 0 && !_grau[f] && _g.Art[f] == Gelaende.Klettern && _r.Klappt(-drueber) <= _r.Haken.ErlaubtBis)
@@ -96,9 +97,12 @@ public sealed class Bergbild
             }
             _zu[f] = zu; _mitHaken[f] = haken; _mal[f] = m + gew * _gefahr[f]; ref var k = ref _k[f]; k.Mal = _mal[f] * _aufschlag[f]; k.Grau = _grau[f]; k.Zu = zu;
         }
-        _gelesen = (karte.Fassung, tag);
+        if (nur is null) _gelesen = (karte.Fassung, tag);
         return this;
     }
+
+    private IReadOnlyList<int>? _nurListe; private bool[]? _nurFeld;
+    private bool[]? Nur(IReadOnlyList<int>? felder) { if (felder is null) return null; if (!ReferenceEquals(felder, _nurListe)) { _nurFeld = new bool[_g.N]; foreach (int f in felder) _nurFeld[f] = true; _nurListe = felder; } return _nurFeld; }
 
     public static int Ganz(double wert) => (int)Math.Round(wert, MidpointRounding.AwayFromZero);
 

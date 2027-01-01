@@ -66,7 +66,7 @@ public sealed class Gruppenplan
     public bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken) => Traut(ideeVon, er, linie, wann, haken, new());
     /// <summary>Dasselbe für viele nacheinander. Die Stelle, an der der Letzte nicht mehr wollte, kommt beim Nächsten zuerst, und wem ein Stück zu gefährlich ist, für den ist der Rest egal.</summary>
     public Func<Mitglied, bool> Zutrauen(Mitglied ideeVon, Linie linie, DateTime wann, bool haken) { var gemerkt = new Zuerst(); return er => Traut(ideeVon, er, linie, wann, haken, gemerkt); }
-    private sealed class Zuerst { public bool? Unmoeglich; public Weg? Weg; public int Stelle = -1; public double Hoechstens = double.PositiveInfinity; }
+    private sealed class Zuerst { public bool? Unmoeglich; public DateTime? Zeit; public Weg? Weg; public int Stelle = -1; public double Hoechstens = double.PositiveInfinity; }
     private bool Traut(Mitglied ideeVon, Mitglied er, Linie linie, DateTime wann, bool haken, Zuerst z)
     {
         bool Selbst(Mitglied m) => m.Spieler || m.Wesen.Hat(Wesen.Visionaer); var p = er.Jetzt(wann); var q = ideeVon.Jetzt(wann);
@@ -101,17 +101,19 @@ public sealed class Gruppenplan
     {
         var m = gruppe[i]; var weg = z?.Weg ?? linie.Weg(_v.U.Rechnung.G, _v.U.Regeln, false, _v.U.Welt.Jahr.Steht); if (z is not null) z.Weg = weg; var seil = new List<Mitglied> { m };
         if (gruppe.Where((_, j) => j != i).MaxBy(x => x.Koerper.MitAlter(Faehigkeit.Fels) + x.Koerper.MitAlter(Faehigkeit.Eis)) is { } p) seil.Add(new Mitglied(p.Geher, p.Wesen) { Karte = m.Karte, Blick = m.Blick });
-        double hoch = weg.Stellen.Max(s => _v.U.Rechnung.G.Z[s.FeldBis]), stunden = 0, chance = 0; double? summe = null; double schlimmste = -1; var t = _v.GuteZeit(wann, hoch).Date.AddHours(6); var ich = m.Jetzt(t);
+        double hoch = weg.Stellen.Max(s => _v.U.Rechnung.G.Z[s.FeldBis]), stunden = 0, chance = 0; double? summe = null; double schlimmste = -1; var t = z?.Zeit ?? _v.GuteZeit(wann, hoch).Date.AddHours(6); if (z is not null) z.Zeit = t; var ich = m.Jetzt(t);
         double Gef(Stueckblick? q) => q is null ? double.PositiveInfinity : _l.E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Chance = q.Schlimm[0], Summe = q.Summe[0] });
         (Stueckblick?, double) Besser(int k) { Stueckblick? a = _v.Stueck(seil, weg, k, Technik.Ueblich, t, false, false), h = haken ? _v.Stueck(seil, weg, k, Technik.Haken, t, false, false) : null; double ga = Gef(a), gh = Gef(h); return gh < ga ? (h, gh) : (a, ga); }
+        // Wie schwer es ist, weiß er nur von seiner Karte, und da irrt sich jeder anders
+        double? VonDerKarte(EigeneKarte eigene) { var bild = _p.Bild.Lies(eigene, Kopf(m, haken), Wetter.TagNr(DateOnly.FromDateTime(wann)), linie.Felder); double drueber = double.NegativeInfinity; foreach (int f in linie.Felder) if (!bild.Grau[f] && _v.U.Rechnung.G.Art[f] == Gelaende.Klettern) drueber = Math.Max(drueber, bild.Drueber(f)); return double.IsInfinity(drueber) ? null : -drueber; }
+        double? karte1 = z is not null && m.Karte is { } k1 ? VonDerKarte(k1) : null; if (z is not null && m.Karte is not null && _l.E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Summe = karte1 }) > z.Hoechstens) return null;
         if (z is { Stelle: >= 0 } && Besser(z.Stelle).Item2 > z.Hoechstens) return null;
         for (int k = 0; k < weg.Stellen.Count;)
         {
             var (b, g) = Besser(k); if (z is not null && g > z.Hoechstens) { z.Stelle = k; return null; } if (b is null) { stunden += weg.Stellen[k].Minuten / 60; schlimmste = double.PositiveInfinity; chance = .5; summe = -9; k++; continue; }          // darüber kommen sie nach seiner Meinung nicht
             if (g > schlimmste) { schlimmste = g; chance = b.Schlimm[0]; summe = b.Summe[0]; } stunden += b.Stunden; k = Math.Max(k + 1, b.Bis);
         }
-        // Wie schwer es ist, weiß er nur von seiner Karte, und da irrt sich jeder anders
-        if (m.Karte is { } eigene) { var bild = _p.Bild.Lies(eigene, Kopf(m, haken), Wetter.TagNr(DateOnly.FromDateTime(wann))); double drueber = double.NegativeInfinity; foreach (int f in linie.Felder) if (!bild.Grau[f] && _v.U.Rechnung.G.Art[f] == Gelaende.Klettern) drueber = Math.Max(drueber, bild.Drueber(f)); summe = double.IsInfinity(drueber) ? null : -drueber; }
+        if (m.Karte is { } eigene) summe = z is null ? VonDerKarte(eigene) : karte1;
         return new Moeglichkeit(Was.Weiter) { Stunden = stunden, Chance = chance, Summe = summe, WegWeit = m.Karte is { } ka && linie.AnteilUnbekannt(ka) > _v.U.Welt.Regeln.GrauHoechstens(m.Blick) };
     }
 }
