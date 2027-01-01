@@ -30,8 +30,10 @@ public static class Leben
         void Ev(int n, string s) { if (n > 0) Von(n).E.Add((k.Heute, s)); }
         int Alter(int n) => k.Bestand.Alter(n);
         int spieler = k.Spieler; var jahr = 0;
+        var gesehen = new HashSet<Buchung>();
         void Stand(int y)
         {
+            var neu = k.Geld.Buchungen(spieler).Where(b => gesehen.Add(b)).ToArray(); if (neu.Length > 0) Von(spieler).Jahre.Add($"   Geld bis Anfang {y}: " + string.Join(", ", neu.GroupBy(b => b.Was).Select(g => $"{g.Key} {g.Sum(b => b.Betrag)} ({g.Count()}x)")));
             foreach (var m in k.Bestand.Lebende.ToArray())
             {
                 int n = m.Nummer; var p = Von(n); int konto = k.Geld.Konto(n); p.MinKonto = Math.Min(p.MinKonto, konto); p.MaxKonto = Math.Max(p.MaxKonto, konto);
@@ -40,6 +42,7 @@ public static class Leben
             }
         }
         Stand(1963);
+        var spur = Start.A.SkipWhile(x => x != "--spur").Skip(1).Take(1).SelectMany(x => x.Split(',')).Select(int.Parse).ToArray(); var letzt = new Dictionary<int, (int K, string B, string S)>();
         try
         {
             while (k.Heute < ende && uhr.Elapsed.TotalMinutes < max && k.SpielerLebt)
@@ -93,6 +96,14 @@ public static class Leben
                                 break;
                         }
                     }
+                    foreach (var sp in spur) if (k.Bestand.Finde(sp) is { } sm)
+                    {
+                        var jetzt = (K: k.Geld.Konto(sp), B: k.Geld.Beruf(sp), S: $"{k.Beziehungen.Stand(sp)}/{k.Beziehungen.Kinder(sp)}");
+                        var ev = neu.Where(m => m.GetType().GetProperty("Wer")?.GetValue(m) is int w && w == sp).Select(m => m.ToString()).ToArray();
+                        if (!letzt.TryGetValue(sp, out var alt)) Console.WriteLine($"SPUR {sp} {k.Heute} neu da: {sm.Name} geb {sm.Kletterer.Geburtstag} {sm.Art} konto {jetzt.K} beruf {jetzt.B} {jetzt.S} wohnt {sm.Kletterer.Heimat} lohn {k.Geld.Lohn(sp)}");
+                        else if (Math.Abs(jetzt.K - alt.K) > 900 || jetzt.B != alt.B || jetzt.S != alt.S) Console.WriteLine($"SPUR {sp} {k.Heute} konto {alt.K}->{jetzt.K} beruf {alt.B}->{jetzt.B} {jetzt.S} lohn {k.Geld.Lohn(sp)} ueber {k.Geld.Ueberschuss(sp)} | {string.Join("; ", ev)}");
+                        letzt[sp] = jetzt;
+                    }
                     if (k.Heute.Month == 1 && k.Heute.Day == 1 && k.Heute.Year != jahr) { jahr = k.Heute.Year; Stand(jahr); }
                     if (!k.SpielerLebt) break;
                 }
@@ -144,7 +155,7 @@ public static class Leben
                 var touren = k.Ruhm.TourenVon(n);
                 foreach (var z in p.Jahre)
                 {
-                    int y = int.Parse(z[..4]); w.WriteLine(z);
+                    if (z.StartsWith(" ")) { w.WriteLine(z); continue; } int y = int.Parse(z[..4]); w.WriteLine(z);
                     var zeilen = p.E.Where(e => e.T.Year == y && !(e.S.StartsWith("wieder zuhause"))).Select(e => (e.T, e.S))
                         .Concat(touren.Where(x => x.Tag.Year == y).Select(x => (x.Tag, $"TOUR {B(x.Ziel)} | {k.Ruhm.Routenname(x.Ziel, x.Route)} | {x.Ausgang}{(x.Oben.Contains(n) ? " ich oben" : "")}{(x.Tote.Contains(n) ? " ich tot" : "")} | {x.Oben.Count + x.Dabei.Count} Leute{(x.Expedition ? " Exp" : "")}{(x.Winter ? " Winter" : "")}{(x.Flaschen ? " Flaschen" : "")} art {x.Art} wert {x.Wert:0} h {x.Stunden:0} hoch {x.Hoechster:0}"))).OrderBy(e => e.Item1);
                     foreach (var (tag, s) in zeilen) w.WriteLine($"      {tag:MM-dd} {s}");
