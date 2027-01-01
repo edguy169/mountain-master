@@ -37,7 +37,7 @@ public sealed partial class Ruhmthema
     public bool HoereAuf()
     {
         if (!K.SpielerLebt || Stand(K.Spieler) == Karrierestand.Rente || K.Fahrten.Laufende(K.Spieler) is not null) return false;
-        foreach (var f in K.Fahrten.Von(K.Spieler).ToArray()) K.Fahrten.Heraus(f, K.Spieler, Ausfallgrund.Abgesagt); K.Verteiler.Schritt(() => { Wechsle(K.Spieler, Karrierestand.Rente); Melde(new KarriereVorbei(K.Spieler)); }); return true;
+        foreach (var f in K.Fahrten.Von(K.Spieler).ToArray()) K.Fahrten.Heraus(f, K.Spieler, Ausfallgrund.Abgesagt); K.Verteiler.Schritt(() => { Wechsle(K.Spieler, Karrierestand.Rente); Melde(new KarriereVorbei(K.Spieler)); }); K.Fragen.KlettertNichtMehr(); return true;
     }
 
     public IReadOnlyList<Nachfolger> Nachfolger => K.Spieler == 0 || K.SpielerLebt && Stand(K.Spieler) != Karrierestand.Rente ? Array.Empty<Nachfolger>()

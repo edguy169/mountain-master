@@ -33,7 +33,7 @@ public sealed class PostSeite : Lebensseite
     /// <summary>Eine Person, sonst die Firma oder der Verein aus dem Text, sonst wer so etwas schreibt.</summary>
     private string Absender(int wer, TextRef t, string art)
     {
-        if (NameVon(wer) is { Length: > 0 } n) return n; foreach (string k in new[] { "name", "verein" }) if (t.Werte.TryGetValue(k, out var w) && w.Length > 0) return w.StartsWith('@') ? Satz(new TextRef(w[1..], new Dictionary<string, string>())) : w; if (t.Werte.TryGetValue("land", out var land) && land.Length > 0) return T("karriere_post.amt", ("land", land.StartsWith('@') ? Satz(new TextRef(land[1..], new Dictionary<string, string>())) : Landname(land)));
+        if (NameVon(wer) is { Length: > 0 } n) return n; foreach (string k in new[] { "name", "verein" }) if (t.Werte.TryGetValue(k, out var w) && w.Length > 0) return w.StartsWith('@') ? Satz(new TextRef(w[1..], new Dictionary<string, string>())) : w; if (t.Werte.TryGetValue("land", out var land) && land.Length > 0) return T("karriere_post.amt", ("land", land.StartsWith('@') ? land : Landname(land)));
         string s = "karriere_post.von_" + art.Replace('/', '_'); return Kern.Texte.Gibt(s) ? T(s) : T("karriere_post.von_unbekannt");
     }
 

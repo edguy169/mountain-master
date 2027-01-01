@@ -80,6 +80,8 @@ public interface IBeziehungen
     double Vertrauen(int wer, int zu);
     double Sympathie(int wer, int zu);
     bool Kennt(int wer, int zu);
+    /// <summary>Hat er Partner oder Kinder, die nur als Name da sind? Spielt man mit ihm weiter, fallen sie weg, und das erfährt man vorher.</summary>
+    bool FaengtPrivatNeuAn(int wer) => false;
     /// <summary>Alle Lebenden, die er kennt, nach Nummer.</summary>
     IReadOnlyList<int> Bekannte(int wer);
     /// <summary>Lebt er mit jemandem zusammen oder ist er verheiratet? Der Partner muss nicht klettern.</summary>
@@ -137,6 +139,10 @@ public interface IBeziehungen
     IReadOnlyList<string> KenntZuege(int wer, int wen) => Array.Empty<string>();
     /// <summary>Was der Spieler von jemandem hält und umgekehrt, in Worten statt Zahlen (P48).</summary>
     IReadOnlyList<TextRef> InWorten(int wer, int zu) => Array.Empty<TextRef>();
+    /// <summary>Sie sind ohne Gipfel zurück. War es das Wetter, schweißt das ein wenig zusammen. War zu spät oder zu knapp geplant, nehmen sie es dem Leiter übel (P94).</summary>
+    void Gescheitert(Fahrt f, Leiten.Umkehrgrund grund) { }
+    /// <summary>Der Leiter hat einen Hochträger entdeckt, und der ist ihm dankbar.</summary>
+    void HatEntdeckt(int leiter, int wer) { }
     /// <summary>Was sich beim Spieler mit anderen Leuten getan hat, das Neueste zuletzt.</summary>
     IReadOnlyList<Tagebuchzeile> Tagebuch => Array.Empty<Tagebuchzeile>();
     /// <summary>Wie nah einer dem Spieler steht, in einem Wort für die Bedingungen der Texte: partner, rivale, mentor, schuetzling, familie, bester, eng, freund, bekannt oder fremd. Leer ohne Spieler.</summary>
@@ -235,6 +241,11 @@ public sealed record Geheiratet(int Wer, int Partner) : Meldung;
 /// <param name="Zweiter">Beide Eltern klettern, und das hier ist die Meldung für den anderen. Es ist dasselbe Kind.</param>
 public sealed record KindGeboren(int Elternteil, int Nummer, bool Zweiter = false, int Anderer = 0) : Meldung;
 public sealed record Getrennt(int Wer, int Partner) : Meldung;
+/// <summary>Er ist wieder allein, egal wie: getrennt, geschieden oder verwitwet. Kommt für jeden der beiden, der in der Welt steht. Alles, was nur wegen des Partners da war, endet hier.</summary>
+/// <param name="Partner">0, wenn der Partner nur ein Name war.</param>
+/// <param name="Tot">Der Partner ist gestorben.</param>
+/// <param name="Fahrten">Geplante Fahrten, auf die der Partner nur als Begleitung mitgekommen wäre.</param>
+public sealed record PartnerWeg(int Wer, int Partner, bool Tot, IReadOnlyList<int> Fahrten) : Meldung;
 /// <summary>Er weiß jetzt, dass der andere dort etwas vorhat (P238).</summary>
 public sealed record PlanVerraten(int Wer, int An, string Ziel) : Meldung;
 /// <summary>Ein Trick ist herausgekommen (P239).</summary>

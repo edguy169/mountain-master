@@ -69,12 +69,16 @@ public sealed partial class Ruhmthema
         name = name.Trim(); if (name.Length is 0 or > 60 || !DarfBenennen(ziel, route)) return false; _routennamen[ziel + "|" + route] = name; return true;
     }
 
+    private string Ersatzname(string name, Func<string, bool> weg) { for (int i = 2; ; i++) if (K.Kern.Texte.HoleIn(true, "karriere_fern.route_nummer", ("name", name), ("nummer", i)) is var n && !weg(n)) return n; }
+
     /// <summary>Der Spieler war als Erster auf einer Route. Er darf ihr jederzeit selbst einen Namen geben, hier stehen schon einmal ein paar zur Wahl.</summary>
     private void FrageNachName(Chronikeintrag e, int wurf = 0)
     {
         string Nach(int w) => K.Bestand[w].Kletterer.Nachname is { Length: > 0 } n ? n : K.Bestand[w].Kletterer.Vorname; var ich = K.Bestand[K.Spieler].Kletterer; var r = K.Fern.Routen(e.Ziel).FirstOrDefault(x => x.Id == e.Route); var da = K.Fern.Routen(e.Ziel).Where(x => x.Id != e.Route).Select(x => x.Name).Concat(R.Altrouten(e.Ziel).Select(x => x.Name)).Concat(_routennamen.Where(x => x.Key.StartsWith(e.Ziel + "|", StringComparison.Ordinal)).Select(x => x.Value)).ToHashSet(StringComparer.OrdinalIgnoreCase);
         var lage = new Linien.Namenslage(ich.Land, e.Tag.Year, K.Fern.SeiteVon(e.Ziel, e.Route), r is { InDerWand: true } ? "wand" : "route", r is { InDerWand: true }, Nach(K.Spieler), e.Wer.Where(w => w != K.Spieler).Select(Nach).ToArray(), Array.Empty<string>(), "", Eigenschaften: ich.Eigenschaften.Select(x => K.Kern.Eigenschaften[x].Code).ToHashSet());
-        var namen = Linien.Routennamen.Vorschlaege(lage, (long)(Fest("routenname/" + e.Route, wurf, e.Tag) * 1e9), 3, da.Contains).Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).Append(TextRef.Von("karriere_ruhm.routenname_andere")).ToArray();
+        var namen = Linien.Routennamen.Vorschlaege(lage, (long)(Fest("routenname/" + e.Route, wurf, e.Tag) * 1e9), 3, da.Contains).Select(n => TextRef.Von("karriere_ruhm.routenname", ("name", n))).ToArray();
+        // Sind alle Vorschläge vergeben, bekommt sie denselben Ersatznamen wie bei jedem anderen, und es gibt nichts weiter zur Wahl (REDWM 12)
+        namen = namen.Length == 0 ? new[] { TextRef.Von("karriere_ruhm.routenname", ("name", Ersatzname(Nach(K.Spieler), da.Contains))) } : namen.Append(TextRef.Von("karriere_ruhm.routenname_andere")).ToArray();
         K.Fragen.Stelle("ruhm/routenname", TextRef.Von("karriere_ruhm.frage_routenname", ("ziel", K.Regeln.Berge[e.Ziel].Name)), namen, 0, 0, K.Heute.AddDays(30), angabe: e.Ziel + "\n" + e.Route + "\n" + wurf, grund: Anhaltegrund.Einladung);
     }
 

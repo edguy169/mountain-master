@@ -88,8 +88,7 @@ public abstract class Karriereseite : WerteSeite
     private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 
     /// <summary>Ein fertiger Satz. Werte, die selbst ein Text sind, und Tage wie 1963-02-10 kommen in der Sprache und Schreibweise des Spielers.</summary>
-    protected string Satz(TextRef t) => MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Satz(Kern.Texte, t.Werte.Values.Any(IstTag) ? new TextRef(t.Schluessel, t.Werte.ToDictionary(w => w.Key, w => IstTag(w.Value) ? F.TagMonatJahr(DateOnly.ParseExact(w.Value, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)) : w.Value)) : t);
-    private static bool IstTag(string w) => w.Length == 10 && w[4] == '-' && w[7] == '-' && DateOnly.TryParseExact(w, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out _);
+    protected string Satz(TextRef t) => MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Satz(Kern.Texte, t);
     protected string Ort(string ort) => Spielwerte.Ortsname(Kern, ort);
     protected static string Nr(int wer) => wer.ToString(System.Globalization.CultureInfo.InvariantCulture);
     /// <summary>Was die Seiten über den Lebenslauf und das Beenden wissen. In Prüfungen mit Platzhaltern gibt es das nicht.</summary>
@@ -103,7 +102,7 @@ public abstract class Karriereseite : WerteSeite
     protected string Landname(string deutsch)
     {
         if (deutsch.Length == 0) return ""; if (Bezeichnungen.Laender.Keys.FirstOrDefault(k => K.Regeln.LandDeutsch(k) == deutsch) is { } code) return T(Bezeichnungen.Laender[code]);
-        string s = MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Land(deutsch)[1..]; return Kern.Texte.Gibt(s) ? T(s) : deutsch;
+        string s = MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Land(deutsch)[1..]; return Kern.Texte.Gibt(s) ? T("karriere_genehmigung.landname", ("land", "@" + s)) : deutsch;
     }
     protected string Land(Mensch p) => Kern.Texte.Hole(Bezeichnungen.Laender[p.Kletterer.Land]);
     /// <summary>Der Kopf einer Person. Der Grund dahinter zeigt, wie es ihr geht (Merkliste 56).</summary>

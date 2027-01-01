@@ -180,12 +180,16 @@ public sealed class Fahrten
         ReiseWieDerLeiter(f);
     }
 
+    /// <summary>Er wohnt jetzt woanders. Wo er der Leiter ist, zählen die Reisetage ab heute von dort, wenn dann noch alle Zeit haben (REDWM 29).</summary>
+    public void NachUmzug(int wer) { foreach (var f in Von(wer).ToArray()) if (f.Stand == Fahrtstand.Geplant && f.Leiter == wer) ReiseWieDerLeiter(f); }
+
     /// <summary>Die Reisetage zählen vom Wohnort des Leiters. Hat einer danach schon etwas anderes vor, bleibt es bei den alten Tagen.</summary>
     private void ReiseWieDerLeiter(Fahrt f)
     {
         var (ab, bis, zurueck, tage) = Zeiten(f.Leiter, f.Ziel, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1);
         if (ab == f.BergAb && zurueck == f.Rueckkehr || f.Leute.Any(w => !Frei(w, f.Rueckkehr, zurueck, f))) return;
         (f.BergAb, f.BergBis, f.Rueckkehr, f.TageZurueck) = (ab, bis, zurueck, tage);
+        _k.Verteiler.Melde(new ReisetageAnders(f));
     }
 
     public void SageAb(Fahrt f, Platzgrund grund) { NurGeplant(f); Platze(f, grund); }

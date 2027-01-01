@@ -1,6 +1,6 @@
 {
   "karriere_reise.ein_tag": "1 Tag",
-  "karriere_reise.tage": "{zahl} Tage",
+  "karriere_reise.tage": "{zahl} {zahl?Tag|Tage}",
   "karriere_reise.basislager": "Basislager",
   "karriere_reise.von_bis": "{zeit} {jahr}",
   "karriere_reise.ort_hinreise": "Unterwegs {berg!zu}",

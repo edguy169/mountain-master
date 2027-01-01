@@ -299,8 +299,8 @@
  "karriere_kindheit.plan_kraft": "Kraft",
  "karriere_kindheit.plan_erholung": "Erholung",
  "karriere_kindheit.plan_ein_tag": "1 Tag",
- "karriere_kindheit.plan_tage": "{zahl} Tage",
- "karriere_kindheit.plan_hilfe": "Du hast im Monat {tage} Tage frei. Verteil mit den Pfeilen, was du trainierst. Was übrig bleibt, ist Erholung, und davon brauchst du auch etwas. Der Plan läuft von selbst weiter, bis du ihn änderst.",
+ "karriere_kindheit.plan_tage": "{zahl} {zahl?Tag|Tage}",
+ "karriere_kindheit.plan_hilfe": "Du hast im Monat {tage} {tage?Tag|Tage} frei. Verteil mit den Pfeilen, was du trainierst. Was übrig bleibt, ist Erholung, und davon brauchst du auch etwas. Der Plan läuft von selbst weiter, bis du ihn änderst.",
  "karriere_kindheit.plan_fertig": "Das ist mein Plan",
  "karriere_kindheit.plan_aendern": "Wochenplan ändern",
  "karriere_kindheit.kopfweh": "Kopfweh",
@@ -549,5 +549,6 @@
  "karriere_kindheit.rueck_freund": "Dein bester Freund",
  "karriere_kindheit.rueck_freund_tot": "Er lebt nicht mehr",
  "karriere_kindheit.rat_weit": "So viele Nächte am Berg? Das ist eine Nummer zu groß. Such dir erst etwas Kürzeres.",
- "karriere_kindheit.in_die_welt": "Hinaus in die Welt"
+ "karriere_kindheit.in_die_welt": "Hinaus in die Welt",
+ "karriere_kindheit.eigene_unfall": "Du bist von deiner eigenen Tour zurück. Bis oben hat es nicht gereicht, unterwegs ist etwas passiert."
 }

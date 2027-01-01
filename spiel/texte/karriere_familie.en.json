@@ -56,7 +56,7 @@
   "karriere_familie.offen_maenner": "Men",
   "karriere_familie.offen_beide": "Both",
   "karriere_familie.fragen": "Ask someone out",
-  "karriere_familie.alter": "{zahl} years old",
+  "karriere_familie.alter": "{zahl} {zahl?year|years} old",
   "karriere_familie.frag": "Ask",
   "karriere_familie.antwort_ja": "said yes",
   "karriere_familie.antwort_nein": "said no",

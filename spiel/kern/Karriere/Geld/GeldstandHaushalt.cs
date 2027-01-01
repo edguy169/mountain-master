@@ -39,7 +39,7 @@ internal sealed partial class Geldstand
     /// <summary>Für dieses Jahr hat der Spieler seinen Beitrag schon beim Eintritt bezahlt.</summary>
     public int VereinBezahlt;
     /// <summary>Fahrt, für die er versichert ist, und Tage bezahlter Rettungen.</summary>
-    public List<int> Versichert = new();
+    public List<Geldthema.Police> Versichert = new();
     public List<DateOnly> Rettungen = new();
     /// <summary>Nur beim Spieler: wann er unterwegs war, solange es für Food and Lifestyle noch zählt.</summary>
     public List<(DateOnly Von, DateOnly? Bis)> Unterwegs = new();
@@ -55,7 +55,7 @@ internal sealed partial class Geldstand
         if (RatenSeit is { } r) o["raten"] = new JsonArray(RatenOffen, r.DayNumber);
         if (UnterhaltKinder > 0) o["unterhalt"] = new JsonArray(UnterhaltKinder, UnterhaltBis.DayNumber);
         if (Alpenverein) o["verein"] = AlpenvereinJahr;
-        if (Versichert.Count > 0) o["versichert"] = new JsonArray(Versichert.Select(v => (JsonNode?)v).ToArray());
+        if (Versichert.Count > 0) o["policen"] = new JsonArray(Versichert.Select(v => (JsonNode?)v.Schreibe()).ToArray());
         if (Rettungen.Count > 0) o["rettungen"] = new JsonArray(Rettungen.Select(v => (JsonNode?)v.DayNumber).ToArray());
         if (Unterwegs.Count > 0) o["weg"] = new JsonArray(Unterwegs.SelectMany(u => new JsonNode?[] { u.Von.DayNumber, u.Bis?.DayNumber ?? 0 }).ToArray());
     }
@@ -71,7 +71,8 @@ internal sealed partial class Geldstand
         if (o["raten"] is { } r) (RatenOffen, RatenSeit) = (r[0]!.GetValue<int>(), DateOnly.FromDayNumber(r[1]!.GetValue<int>()));
         if (o["unterhalt"] is { } u) (UnterhaltKinder, UnterhaltBis) = (u[0]!.GetValue<int>(), DateOnly.FromDayNumber(u[1]!.GetValue<int>()));
         if (o["verein"] is { } v) (Alpenverein, AlpenvereinJahr) = (true, v.GetValue<int>());
-        foreach (var x in o["versichert"]?.AsArray() ?? new JsonArray()) Versichert.Add(x!.GetValue<int>());
+        foreach (var n in o["policen"]?.AsArray() ?? new JsonArray()) Versichert.Add(Geldthema.Police.Lies(n!));
+        foreach (var n in o["versichert"]?.AsArray() ?? new JsonArray()) Versichert.Add(new Geldthema.Police(n!.GetValue<int>(), 99, true, true, 0));      // ältere Spielstände wissen nicht, was angegeben war
         foreach (var x in o["rettungen"]?.AsArray() ?? new JsonArray()) Rettungen.Add(DateOnly.FromDayNumber(x!.GetValue<int>()));
         if (o["weg"] is JsonArray a) for (int i = 0; i < a.Count; i += 2) Unterwegs.Add((DateOnly.FromDayNumber(a[i]!.GetValue<int>()), a[i + 1]!.GetValue<int>() is > 0 and var b ? DateOnly.FromDayNumber(b) : null));
     }

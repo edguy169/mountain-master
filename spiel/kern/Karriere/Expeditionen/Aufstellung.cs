@@ -12,6 +12,8 @@ public sealed partial class Expeditionsthema
         Auf<FahrtGeplatzt>(m => { VereinsfahrtVorbei(m.Fahrt, m.Grund); _exp.Remove(m.Fahrt.Nr); });
         Auf<AmBergVerletzt>(m => { if (K.Fahrten.Laufende(m.Wer) is { } f && _exp.TryGetValue(f.Nr, out var x)) x.Verletzt[m.Wer] = Math.Max(x.Verletzt.GetValueOrDefault(m.Wer), (int)m.Stufe); });
         Auf<Gestorben>(m => { foreach (var x in _exp.Values) x.Unten.RemoveAll(u => u.Wer == m.Wer); });
+        // Wer nur als Partner mitgekommen wäre, bleibt nach der Trennung zuhause (REDWM 31)
+        Auf<PartnerWeg>(m => { foreach (int nr in m.Fahrten) if (_exp.TryGetValue(nr, out var x) && x.Organisator != m.Partner) x.Unten.RemoveAll(u => u.Wer == m.Partner); });
         Auf<VomBergZurueck>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x)) NachDemBerg(m.Fahrt, x, m.Ergebnis); });
         Auf<FahrtVorbei>(m => _exp.Remove(m.Fahrt.Nr));
     }

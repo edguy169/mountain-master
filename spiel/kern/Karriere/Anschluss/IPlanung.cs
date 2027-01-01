@@ -10,7 +10,7 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 public sealed record Vorsatz(int Nr, string Berg, string Route = "");
 
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
-public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau }
+public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau, Aufgehoert, Babypause }
 /// <summary>Warum jemand mitkommt (P298). Zählt mehreres, steht hier, wofür er am meisten in Kauf nimmt.</summary>
 public enum Jagrund : byte { Keiner, Training, Freund, Mag, Ziel }
 

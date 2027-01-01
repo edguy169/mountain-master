@@ -6,7 +6,7 @@
   "karriere_berg.zuerst": "Zuerst bestiegen {wann}",
   "karriere_berg.noch_niemand": "Noch war niemand oben.",
   "karriere_berg.ein_toter": "Ein Mensch ist hier gestorben.",
-  "karriere_berg.tote": "{zahl} Menschen sind hier gestorben.",
+  "karriere_berg.tote": "{zahl} {zahl?Mensch ist|Menschen sind} hier gestorben.",
   "karriere_berg.ausgang": "{ausgang}",
   "karriere_berg.einer_starb": "{ausgang}, einer starb",
   "karriere_berg.starben": "{ausgang}, {zahl} starben",

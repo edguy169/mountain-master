@@ -88,7 +88,7 @@ public sealed partial class Beziehungsthema
     private void HatAngst(Fahrt f)
     {
         if (!HabPartner || f.Art != Fahrtart.Expedition || IstDabei(f, Er)) return; bool bang = (Wesen(Er) & Entscheiden.Wesen.Aengstlich) != 0;
-        int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count); var (_, was) = Z.Gesagt.GetValueOrDefault(f.Nr, (stufe, Gesagt.Wahrheit)); if (!bang && (stufe <= RuhigBis(Ich) || was != Gesagt.Wahrheit)) return;
+        int stufe = Klingt(f); var (_, was) = Z.Gesagt.GetValueOrDefault(f.Nr, (stufe, Gesagt.Wahrheit)); if (!bang && (stufe <= RuhigBis(Ich) || was != Gesagt.Wahrheit)) return;
         var antworten = f.Leiter == K.Spieler ? new[] { "beruhigen", "keine_antwort", "umkehren" } : new[] { "beruhigen", "keine_antwort" };
         FrageMit("angst", TextRef.Von("karriere_beziehungen.frage_angst", Wer2, ("ziel", K.Regeln.Berge[f.Ziel].Name), ("stufe", stufe), ("grund", bang ? "aengstlich" : "gefaehrlich"), ("weg", K.Heute.Year < 1990 ? "brief" : "anruf")), antworten, "beruhigen", "keine_antwort", 14, Er, f.Nr);
     }
@@ -132,7 +132,7 @@ public sealed partial class Beziehungsthema
         int ich = K.Spieler; if (!HabPartner || !Ich.HatPartner || K.Fahrten.Finde(fahrtNr) is not { } f) return; int ueber = (int)stufe - GeldGrenze(ich, lebenstraum); if (ueber <= 0) return; for (int s = (int)stufe; s <= 5; s++) if (Z.Geld[s] > Tag - 365) return;
         int erlaubt = GeldGrenze(ich, lebenstraum) switch { <= 0 => 0, 1 => Math.Max(0, K.Geld.Konto(ich)) / 2, _ => Math.Max(0, K.Geld.Konto(ich)) };
         FrageMit("geld_berg", TextRef.Von("karriere_beziehungen.frage_geld_berg", Wer2, ("ziel", K.Regeln.Berge[f.Ziel].Name), ("geld", kosten), ("erlaubt", erlaubt), ("stufe", (int)stufe), ("traum", lebenstraum ? 1 : 0)),
-            new[] { "ueberreden", "weniger_nehmen", "heimlich_nehmen", "geld_lassen" }, WuerdeVerheimlichen(Er) && stufe is not (Geldstufe.GeldFuersHaus or Geldstufe.KreditAufsHaus) ? "heimlich_nehmen" : "ueberreden", "ueberreden", Math.Min(14, f.Abreise.DayNumber - Tag - 1), Er, fahrtNr, (int)stufe + ";" + erlaubt + ";" + (lebenstraum ? 1 : 0));
+            erlaubt > 0 ? new[] { "ueberreden", "weniger_nehmen", "heimlich_nehmen", "geld_lassen" } : new[] { "ueberreden", "heimlich_nehmen", "geld_lassen" }, WuerdeVerheimlichen(Er) && stufe is not (Geldstufe.GeldFuersHaus or Geldstufe.KreditAufsHaus) ? "heimlich_nehmen" : "ueberreden", "ueberreden", Math.Min(14, f.Abreise.DayNumber - Tag - 1), Er, fahrtNr, (int)stufe + ";" + erlaubt + ";" + (lebenstraum ? 1 : 0));
     }
     private void GeldFuerDenBerg(string wahl, int fahrtNr, string extra)
     {

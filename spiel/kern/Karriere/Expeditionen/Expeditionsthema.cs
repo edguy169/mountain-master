@@ -37,9 +37,10 @@ public sealed partial class Expeditionsthema : Thema, IExpeditionen
 
     private Kletterer Wer(int wer) => K.Bestand[wer].Kletterer; private string Name(int wer) => K.Bestand[wer].Name; private string Berg(string ziel) => K.Regeln.Berge[ziel].Name;
     private UInt128 Wesen(int wer) => Planungsregeln.Wesen(Wer(wer)); private bool Ist(int wer, string zug) => P.Hat(Wesen(wer), zug);
-    private bool SelbstDran(int wer) => wer == K.Spieler && wer != 0 && K.SpielerLebt && K.Seiten.FragtSpieler; private string T(TextRef t) => K.Kern.Texte.Hole(t);
+    private bool SelbstDran(int wer) => wer == K.Spieler && wer != 0 && K.SpielerLebt && K.Seiten.FragtSpieler; /// <summary>Ein Text in einem Text. Er geht als Schlüssel mit und wird erst beim Zeigen zu Worten (REDWM 77).</summary>
+    private static string T(TextRef t) => Ruhm.Ruhmtexte.Verpackt(t);
     private static TextRef Text(string kennung, params (string, object)[] werte) => TextRef.Von("karriere_expeditionen." + kennung, werte);
-    private string Monat(DateOnly tag) => T(Planungstexte.Monat(tag.Month)); private int Bergtage(Fahrt f) => f.BergBis.DayNumber - f.BergAb.DayNumber + 1;
+    private static string Monat(DateOnly tag) => T(Planungstexte.Monat(tag.Month)); private int Bergtage(Fahrt f) => f.BergBis.DayNumber - f.BergAb.DayNumber + 1;
     private Fahrt? Geplant(int nr) => K.Fahrten.Finde(nr) is { Stand: Fahrtstand.Geplant } f ? f : null;
 
     protected override void Verbinde()

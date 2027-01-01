@@ -47,6 +47,8 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
 
     protected override void Kommt(Mensch p) { ZumOrt(p.Nummer); KommtPrivat(p); }
 
+    public bool FaengtPrivatNeuAn(int wer) => _leben.Finde(wer) is { Partner: 0 } l && (l.Stand is Familienstand.Zusammen or Familienstand.Verheiratet || l.Kinder.Count > 0);
+
     /// <summary>Beim Spieler steht nichts fest (P198). Was der alte mit seinem Partner erlebt hat und in seinem Tagebuch steht, geht den neuen nichts an.</summary>
     protected override void SpielerWechselt(int alt, bool kannteWelt)
     {
@@ -61,6 +63,8 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         teil["paare"] = new JsonArray(_paare.OrderBy(p => p.Key.A).ThenBy(p => p.Key.B).Select(p => (JsonNode?)p.Value.Schreibe(p.Key.A, p.Key.B)).ToArray());
         if (_start.Count > 0 && _startTag == Tag) teil["von_frueher"] = new JsonArray(_start.Order().SelectMany(x => new JsonNode?[] { x.A, x.B }).ToArray());
         if (_folgen.Count > 0) teil["folgen"] = new JsonArray(_folgen.SelectMany(x => new JsonNode?[] { x.Fahrt, x.Wer, x.Zu, x.V, x.S }).ToArray());
+        if (_liessZurueck.Count > 0) teil["liess_zurueck"] = new JsonArray(_liessZurueck.SelectMany(x => new JsonNode?[] { x.Fahrt, x.Von }).ToArray());
+        if (_gelerntAm == Tag && _gelernt.Count > 0) teil["gelernt"] = new JsonArray(_gelernt.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Value.Select(l => (JsonNode?)(int)l.Faehigkeit).Prepend(x.Key).ToArray())).ToArray());
         if (_camper.Count > 0) teil["camper"] = new JsonArray(_camper.Select(x => (JsonNode?)x).ToArray());
         SchreibeTagebuch(teil); SchreibeLawine(teil);
         SchreibePrivat(teil); if (_wieder.Count > 0) teil["wieder"] = new JsonArray(_wieder.Prepend(_wiederAb).Select(x => (JsonNode?)x).ToArray());
@@ -71,6 +75,8 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         foreach (var n in teil["paare"]?.AsArray() ?? new JsonArray()) { var (a, b, p) = Paar.Lies(n!); _paare[(a, b)] = p; }
         if (teil["von_frueher"] is JsonArray vf) { _startTag = Tag; foreach (var x in vf.Chunk(2)) _start.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>())); }
         foreach (var x in (teil["folgen"]?.AsArray() ?? new JsonArray()).Chunk(5)) _folgen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<double>(), x[4]!.GetValue<double>()));
+        foreach (var x in (teil["liess_zurueck"]?.AsArray() ?? new JsonArray()).Chunk(2)) _liessZurueck.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>()));
+        foreach (var x in teil["gelernt"]?.AsArray() ?? new JsonArray()) { _gelerntAm = Tag; var z = x!.AsArray().Select(y => y!.GetValue<int>()).ToArray(); _gelernt[z[0]] = z.Skip(1).Select(f => new Fern.Lernstoff((Faehigkeit)f, 0, 0)).ToArray(); }
         foreach (var x in teil["camper"]?.AsArray() ?? new JsonArray()) _camper.Add(x!.GetValue<int>());
         foreach (var p in K.Bestand.Lebende) ZumOrt(p.Nummer);
         LiesLawine(teil); LiesTagebuch(teil);

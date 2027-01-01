@@ -30,7 +30,7 @@
   "karriere_genehmigung.kostet": "Gebühr",
   "karriere_genehmigung.vorlauf": "Antrag",
   "karriere_genehmigung.vor_ort": "vor Ort",
-  "karriere_genehmigung.monate": "{zahl} Monate vorher",
+  "karriere_genehmigung.monate": "{zahl} {zahl?Monat|Monate} vorher",
   "karriere_genehmigung.plaetze": "Plätze",
   "karriere_genehmigung.platz_frei": "so viele wie wollen",
   "karriere_genehmigung.platz_einteamjesaison": "1 Team je Saison",
@@ -53,5 +53,6 @@
   "karriere_genehmigung.gefahr": "Gefahr, erwischt zu werden",
   "karriere_genehmigung.strafe": "Strafe",
   "karriere_genehmigung.sperre_land": "Sperre, {land}",
-  "karriere_genehmigung.anderer": "Anderen Berg suchen"
+  "karriere_genehmigung.anderer": "Anderen Berg suchen",
+  "karriere_genehmigung.landname": "{land!ohne}"
 }

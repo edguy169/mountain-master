@@ -12,30 +12,31 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 public sealed class EndeSeite : Karriereseite
 {
     private const string P = "karriere_ende.";
-    private bool _danach, _sicher;
+    private bool _danach, _sicher; private int _kind;
 
     internal EndeSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Ende, "Das Karriereende mit Rückblick und Weiterspielen (P22, P199)",
         new Angabe("wer", Typ.Objekt, "id, name, gesicht, unter (fertiger Text), schluss (wie es zu Ende ging, ein Satz) und stern (Hall of Fame)"),
         new Angabe("zahlen", Typ.Liste, "je name und wert"),
         new Angabe("kaesten", Typ.Liste, "je titel und zeilen mit links, text, rechts und id (wer sich anklicken lässt, sonst leer)"),
-        new Angabe("weiter", Typ.Objekt, "beendet (ja oder nein), fragt (ja, wenn das Beenden noch ein Ja braucht) und kinder (je nr und name, mit denen man weiterspielen kann)"),
+        new Angabe("weiter", Typ.Objekt, "beendet (ja oder nein), fragt (ja, wenn das Beenden noch ein Ja braucht), kind (nr und satz, wenn vor dem Weiterspielen mit ihm noch ein Ja nötig ist, sonst leer) und kinder (je nr und name, mit denen man weiterspielen kann)"),
         new Angabe("danach", Typ.Objekt, "What happened after: geht (nein, solange nicht beendet ist oder es nichts zu erzählen gibt), offen und zeilen (je tag und text)"))
     {
         Auswahl("neu", "Mit einem neuen Kletterer in derselben Welt weiter (Antwort zeige)", _ => Darf ? Kern.Werte.KarriereBeginnen(true) : null);
-        Entscheidung("kind", "Mit dem Sohn oder der Tochter weiter (Antwort zeige)", d =>
+        Entscheidung("kind", "Mit dem Sohn oder der Tochter weiter. Beginnt dessen Privatleben dabei neu, sagt die Seite das vorher und fragt (Antwort zeige oder werte)", d =>
         {
-            int nr = Zahl(d, "nr"); if (!Darf || K.Ruhm.Nachfolger.All(n => n.Nummer != nr)) return null; Weiterspielen.MitKind(Kern, nr); return Karriereseitennamen.Zuhause;
+            int nr = Zahl(d, "nr"); if (!Darf || K.Ruhm.Nachfolger.All(n => n.Nummer != nr)) return null; if (_kind != nr && BeginntNeu(nr)) { _kind = nr; return null; } _kind = 0; Weiterspielen.MitKind(Kern, nr); return Karriereseitennamen.Zuhause;
         }, new Angabe("nr", Typ.Zahl, "das wievielte Kind"));
         Entscheidung("beenden", "Hier ist Schluss. Beim ersten Mal fragt die Seite nach (Antwort werte)", _ => { if (!Darf) return null; if (!_sicher) { _sicher = true; return null; } _sicher = false; Lebenslauf?.Beende(); return null; });
-        Auswahl("doch_nicht", "Auf die Nachfrage Nein sagen (Antwort werte)", _ => { _sicher = false; return null; });
+        Auswahl("doch_nicht", "Auf die Nachfrage Nein sagen (Antwort werte)", _ => { (_sicher, _kind) = (false, 0); return null; });
         Auswahl("danach", "What happened after auf und zu (Antwort werte)", _ => { _danach = !_danach && Erzaehlt; return null; });
         Auswahl("start", "Zurück zum Hauptmenü (Antwort zeige)", _ => Seitennamen.Start);
     }
 
+    private bool BeginntNeu(int nr) => K.Ruhm.Nachfolger.FirstOrDefault(n => n.Nummer == nr) is { Wer: > 0 } n && K.Beziehungen.FaengtPrivatNeuAn(n.Wer);
     private bool Beendet => Lebenslauf is { Beendet: true };
     private bool Darf => Vorbei && !Beendet && Weiterspielen.Geht(Kern);
     private bool Erzaehlt => Beendet && Lebenslauf!.Nachspiel.Count > 0;
-    protected override void VonVorn() => (_danach, _sicher) = (false, false);
+    protected override void VonVorn() => (_danach, _sicher, _kind) = (false, false, 0);
     protected override string Menuepunkt => "";
     
     private static JsonObject Zeile(string links, string text, string rechts = "", string id = "") => new() { ["links"] = links, ["text"] = text, ["rechts"] = rechts, ["id"] = id };
@@ -43,7 +44,7 @@ public sealed class EndeSeite : Karriereseite
 
     protected override void Fuelle(JsonObject o)
     {
-        int ich = K.Spieler; var p = K.Bestand[ich]; var namen = new Tournamen(K); var r = K.Ruhm.Rueckblick(ich); var leben = Lebenslauf?.Leben(ich) ?? Array.Empty<Lebensereignis>(); var chronik = K.Ruhm.ChronikVon(ich); if (!Darf) _sicher = false; if (!Erzaehlt) _danach = false;
+        int ich = K.Spieler; var p = K.Bestand[ich]; var namen = new Tournamen(K); var r = K.Ruhm.Rueckblick(ich); var leben = Lebenslauf?.Leben(ich) ?? Array.Empty<Lebensereignis>(); var chronik = K.Ruhm.ChronikVon(ich); if (!Darf) (_sicher, _kind) = (false, 0); if (!Erzaehlt) _danach = false;
         var todestext = K.Beziehungen.Tagebuch.LastOrDefault(z => z.Text.Schluessel.StartsWith("karriere_ruhm.eigener_tod_", StringComparison.Ordinal)); int alter = K.Bestand.Alter(ich);
         o["wer"] = new JsonObject
         {
@@ -63,7 +64,7 @@ public sealed class EndeSeite : Karriereseite
             if (r.Ehrung != Ehrenart.Keine) rest.Add(Zeile("", T(Ruhmtexte.Name(r.Ehrung).Schluessel))); rest.AddRange(r.Routennamen.Select(n => Zeile("", T(P + "route", ("name", n))))); rest.AddRange(r.NachIhm.Select(b => Zeile("", T(P + "benannt_" + b.ToString().ToLowerInvariant(), ("wer", p.Kletterer.Nachname.Length > 0 ? p.Kletterer.Nachname : p.Name))))); Kasten("bleibt", rest);
         }
         o["zahlen"] = Liste(zahlen); o["kaesten"] = Liste(kaesten);
-        o["weiter"] = new JsonObject { ["beendet"] = Beendet, ["fragt"] = _sicher, ["kinder"] = Liste((Darf ? K.Ruhm.Nachfolger : Array.Empty<Nachfolger>()).Select(n => new JsonObject { ["nr"] = n.Nummer, ["name"] = T(P + (n.Tochter ? "tochter" : "sohn"), ("name", n.Wer > 0 ? NameVon(n.Wer) : K.Leute.Kind(ich, n.Nummer)?.Name ?? ""), ("alter", n.Alter)) })) };
+        o["weiter"] = new JsonObject { ["beendet"] = Beendet, ["fragt"] = _sicher, ["kind"] = _kind == 0 ? null : new JsonObject { ["nr"] = _kind, ["satz"] = T(P + "kind_neu", ("name", NameVon(K.Ruhm.Nachfolger.First(n => n.Nummer == _kind).Wer))) }, ["kinder"] = Liste((Darf ? K.Ruhm.Nachfolger : Array.Empty<Nachfolger>()).Select(n => new JsonObject { ["nr"] = n.Nummer, ["name"] = T(P + (n.Tochter ? "tochter" : "sohn"), ("name", n.Wer > 0 ? NameVon(n.Wer) : K.Leute.Kind(ich, n.Nummer)?.Name ?? ""), ("alter", n.Alter)) })) };
         o["danach"] = new JsonObject { ["geht"] = Erzaehlt, ["offen"] = _danach, ["zeilen"] = Liste(_danach ? Lebenslauf!.Nachspiel.Select(z => new JsonObject { ["tag"] = z.Tag is { } t ? F.TagMonat(t) : "", ["text"] = Satz(z.Text) }) : Array.Empty<JsonObject>()) };
     }
 }

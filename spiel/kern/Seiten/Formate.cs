@@ -55,6 +55,7 @@ public sealed class Formate
 
     public string Gewicht(double kg) => T("seite.fmt_kg", ("zahl", Zahl(kg, 1)));
 
+    public static string Monatsname(int monat) => Monate[monat - 1];
     public string Monat(int monat) => T(Monate[monat - 1]);
     public string MonatJahr(int monat, int jahr) => T("seite.fmt_monat_jahr", ("monat", Monat(monat)), ("jahr", jahr));
 

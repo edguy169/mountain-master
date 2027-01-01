@@ -17,7 +17,8 @@ public sealed partial class Ruhmthema
         Auf<SchadenGeblieben>(m => FragtSich(m.Wer, "schaden")); Auf<KindGeboren>(m => { if (K.Bestand.Lebt(m.Elternteil)) FragtSich(m.Elternteil, "kind"); if (m.Elternteil == K.Spieler) _kinder.Add(new(m.Nummer, m.Tag.DayNumber, 0)); });
         Auf<Geburtstag>(m => { if (m.Alter >= 40 && m.Alter % 5 == 0) FragtSich(m.Wer, "alter"); else if (m.Alter >= 60) KoerperReichtNicht(m.Wer); });
         Auf<Gestorben>(TrifftDieFreunde); Auf<BerufGewechselt>(m => NachDemBeruf(m.Wer)); Auf<Geburtstag>(m => NachDemBeruf(m.Wer));
-        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_name.Finde(w) is { GehtBald: true } && K.Bestand.Lebt(w) && K.Fahrten.Von(w).Count == 0) Wechsle(w, Karrierestand.Rente); });
+        // Die letzte geplante Fahrt ist vorbei, oder sie fällt aus: Jetzt hört er wirklich auf (REDWM 33)
+        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) HoertJetztAuf(w); }); Auf<FahrtGeplatzt>(m => { foreach (int w in m.Fahrt.Leute) HoertJetztAuf(w); }); Auf<NichtDabei>(m => HoertJetztAuf(m.Wer));
         // Drei Anlässe für ein Comeback (P296): eine Einladung vom engen Freund, der alte Traumberg wird frei, ein Rivale greift den Rekord an
         Auf<Eingeladen>(m => { if (Stand(m.Wer) == Karrierestand.Halbrente && K.Beziehungen.Sympathie(m.Wer, m.VonWem) >= _eng && K.Fahrten.Finde(m.FahrtNr) is { Art: Fahrtart.Expedition } f) KommtZurueck(m.Wer, f.Ziel); });
         Auf<RekordGeschafft>(m =>
@@ -64,7 +65,9 @@ public sealed partial class Ruhmthema
     private void NachDemBeruf(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is { WillHalb: true, Stand: Karrierestand.Aktiv } && !K.Geld.FamilieLebtVomKlettern(wer)) Wechsle(wer, Karrierestand.Halbrente); }
 
     /// <summary>Was er angefangen hat, bringt er vorher noch zu Ende (P291).</summary>
-    private void GehtInRente(int wer) { if (K.Fahrten.Von(wer).Count > 0) _name[wer].GehtBald = true; else Wechsle(wer, Karrierestand.Rente); }
+    private void GehtInRente(int wer) { if (K.Fahrten.Von(wer).Count == 0) { Wechsle(wer, Karrierestand.Rente); return; } if (_name[wer].GehtBald) return; _name[wer].GehtBald = true; Melde(new WillAufhoeren(wer)); }
+    private void HoertJetztAuf(int wer) { if (_name.Finde(wer) is { GehtBald: true } && K.Bestand.Lebt(wer) && K.Fahrten.Von(wer).Count == 0) Wechsle(wer, Karrierestand.Rente); }
+    public bool PlantNochNeues(int wer) => _name.Finde(wer) is not { } n || n.Stand != Karrierestand.Rente && !n.GehtBald;
 
     /// <summary>In Halbrente schafft der Körper irgendwann auch die kleineren Ziele nicht mehr (P291). ANNAHME: wenn Ausdauer und Kraft beide unter 2 liegen.</summary>
     private void KoerperReichtNicht(int wer) { if (wer != K.Spieler && Stand(wer) == Karrierestand.Halbrente && !K.Leute.HoertNichtAuf(wer) && K.Leute.Koennen(wer, Faehigkeit.Ausdauer) < L.KoerperAb && K.Leute.Koennen(wer, Faehigkeit.Kraft) < L.KoerperAb) GehtInRente(wer); }

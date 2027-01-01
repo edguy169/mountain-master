@@ -14,13 +14,13 @@ public static class Ruhmtexte
     public static TextRef Liste(string id) => Von("karriere_ruhm.liste_" + id);
     public static string Schluessel(string schluessel) => "@" + schluessel;
     /// <summary>Ein Land mit seinem deutschen Namen aus daten/genehmigungen.json.</summary>
-    public static string Land(string deutsch) => Schluessel("karriere_ruhm.land_" + deutsch.ToLowerInvariant().Replace("ö", "oe").Replace("ä", "ae").Replace("ü", "ue"));
+    public static string Land(string deutsch) => Schluessel("karriere_ruhm.land_" + deutsch.ToLowerInvariant().Replace("ö", "oe").Replace("ä", "ae").Replace("ü", "ue").Replace("ß", "ss"));
+    /// <summary>Der Name einer Gegend. In den Daten steht er deutsch, für die, die auf Englisch anders heißen, gibt es einen Text.</summary>
+    public static string Gebiet(Texte t, Berginfo b) { string s = "karriere_ruhm.gebiet_" + b.Gebiet.ToString(System.Globalization.CultureInfo.InvariantCulture); return t.Gibt(s) ? Schluessel(s) : b.Gebietsname; }
     /// <summary>Ein ganzer Satz mit eigenen Werten, der in einem anderen steht.</summary>
     public static string Verpackt(TextRef t) => "@" + t.Schluessel + string.Concat(t.Werte.Select(w => $"|{w.Key}={w.Value}"));
     public static string Satz(Texte t, TextRef r)
     {
-        if (r.Werte.Values.All(w => !w.StartsWith('@'))) return t.Hole(r).TrimEnd();
-        return t.Hole(new TextRef(r.Schluessel, r.Werte.ToDictionary(w => w.Key, w => w.Value.StartsWith('@') ? Innen(w.Value[1..].Split('|')) : w.Value))).TrimEnd();
-        string Innen(string[] teile) => t.Hole(new TextRef(teile[0], teile.Skip(1).Select(x => x.Split('=', 2)).ToDictionary(x => x[0], x => x[1])));
+        return t.Hole(r).TrimEnd();
     }
 }

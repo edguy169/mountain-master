@@ -35,7 +35,7 @@ public sealed partial class Planungsthema
 
     private void Nachdenken(int wer)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || K.Ruhm.Stand(wer) == Karrierestand.Rente || K.Bestand.Alter(wer) < 18) return;
+        if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || !K.Ruhm.PlantNochNeues(wer) || K.Bestand.Alter(wer) < 18) return;
         // Verletzt oder krank: auskurieren, danach wird neu geplant
         if (K.Leute.KrankBis(wer) is { } krank) { DenktNach(wer, Math.Clamp(Tag(krank) - HeuteNr + 1, 1, R.NeuNachdenken)); return; } if (K.Fahrten.Laufende(wer) is not null) return; if (K.Beziehungen.Babypause(wer) is { } pause && pause > K.Heute) { DenktNach(wer, Math.Clamp(Tag(pause) - HeuteNr, 1, R.NeuNachdenken)); return; }
         var w = Wesen(wer); var kraft = Kraefte(wer); if (k.Traum is null && !k.Aufgegeben) NeuerTraum(wer, k); ErneuereKleine(wer, k, w); SucheLinien(wer, k, w, kraft);

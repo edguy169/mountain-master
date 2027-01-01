@@ -540,7 +540,9 @@
     "frage"
    ],
    "texte": [
-    "karriere_geld.angebot_foerderer"
+    "karriere_geld.angebot_foerderer",
+    "karriere_geld.angebot_foerderer_leben",
+    "karriere_geld.angebot_foerderer_berge"
    ],
    "antworten": [
     "ja",
@@ -766,6 +768,7 @@
     "karriere_geld.frage_bank",
     "karriere_geld.er_bank_nein_jung",
     "karriere_geld.er_bank_nein_lohn",
+    "karriere_geld.er_bank_nein_garnichts",
     "karriere_geld.er_bank_nein_raten"
    ],
    "antworten": [
@@ -866,11 +869,19 @@
    ],
    "texte": [
     "karriere_geld.frage_buch_knapp",
-    "karriere_geld.er_aufschub_ja",
+    "karriere_geld.er_aufschub_ja_buch",
+    "karriere_geld.er_aufschub_ja_exklusivrechte",
+    "karriere_geld.er_aufschub_ja_film",
     "karriere_geld.er_schreibt_mehr",
-    "karriere_geld.er_buch_nicht_geliefert"
+    "karriere_geld.er_nicht_geliefert_buch",
+    "karriere_geld.er_nicht_geliefert_exklusivrechte",
+    "karriere_geld.er_nicht_geliefert_film",
+    "karriere_geld.frage_buch_knapp_exklusivrechte",
+    "karriere_geld.frage_buch_knapp_film",
+    "karriere_geld.er_erzaehlen_passt_nicht"
    ],
    "antworten": [
+    "erzaehlen",
     "aufschub",
     "mehr_schreiben",
     "nicht_schreiben"
@@ -879,6 +890,7 @@
     "bis",
     "fertig",
     "geld",
+    "tage",
     "vorschuss"
    ],
    "bedingungen": {}
@@ -1159,6 +1171,7 @@
    ],
    "texte": [
     "karriere_beziehungen.frage_gefahr",
+    "karriere_beziehungen.krieg_bleib_hier",
     "karriere_beziehungen.aerger_zu_gefaehrlich",
     "karriere_beziehungen.doch_gefahren"
    ],
@@ -2525,7 +2538,9 @@
     "tagebuch"
    ],
    "texte": [
-    "karriere_beziehungen.bekannte_profi"
+    "karriere_beziehungen.bekannte_profi",
+    "karriere_beziehungen.bekannte_profi_ohne",
+    "karriere_beziehungen.bekannte_profi_studium"
    ],
    "antworten": [],
    "werte": [
@@ -12076,7 +12091,11 @@
     "tagebuch"
    ],
    "texte": [
-    "karriere_beziehungen.frage_zur_rede",
+    "karriere_beziehungen.frage_zur_rede_planverheimlichen",
+    "karriere_beziehungen.frage_zur_rede_falscheserzaehlen",
+    "karriere_beziehungen.frage_zur_rede_gegendieabsprache",
+    "karriere_beziehungen.frage_zur_rede_opferbeschuldigen",
+    "karriere_beziehungen.glaubt_dir",
     "karriere_beziehungen.frage_opfer_absprache",
     "karriere_beziehungen.frage_opfer_belogen",
     "karriere_beziehungen.frage_opfer_beschuldigt",
@@ -13555,6 +13574,231 @@
    "person": [
     "er"
    ]
+  },
+  {
+   "nr": 548,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Freund fragt, ob man auf eine kleine Tour mitkommt",
+   "auswahl": [],
+   "beispiel": "Der Max geht mit dem Hans an den Eiger und fragt, ob du mitkommst.",
+   "kennung": "zuhause.freund_laedt_ein",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mitgenommen",
+    "karriere_beziehungen.frage_mitgenommen_mit",
+    "karriere_beziehungen.kein_platz_mehr"
+   ],
+   "antworten": [
+    "komme_mit",
+    "diesmal_nicht"
+   ],
+   "werte": [
+    "ab",
+    "bis",
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 549,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auf einer Tour mit Platz darf man selbst jemanden vorschlagen",
+   "auswahl": [],
+   "beispiel": "Willst du Hans fragen, ob noch jemand mitdarf?",
+   "kennung": "zuhause.jemanden_mitbringen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_wen_mitbringen",
+    "karriere_beziehungen.bringst_mit",
+    "karriere_beziehungen.darf_nicht_mit"
+   ],
+   "antworten": [
+    "person",
+    "niemanden"
+   ],
+   "werte": [
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 550,
+   "regel": [
+    "P151"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Expedition ist bezahlt, und man kann sich versichern",
+   "auswahl": [],
+   "beispiel": "Die Versicherung zahlt eine Rettung.",
+   "kennung": "zuhause.versicherung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.frage_versicherung_ja",
+    "karriere_geld.frage_versicherung_nein_zugefaehrlich",
+    "karriere_geld.frage_versicherung_nein_ohneseil",
+    "karriere_geld.er_versicherung_kein_geld",
+    "karriere_geld.er_versicherung_zahlt",
+    "karriere_geld.er_versicherung_geschwindelt",
+    "karriere_geld.er_versicherung_krieg"
+   ],
+   "antworten": [
+    "versichern",
+    "schwindeln",
+    "nicht_versichern"
+   ],
+   "werte": [
+    "betrag",
+    "naehe",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 551,
+   "regel": [
+    "P140"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einer Tour fehlt etwas von der Ausrüstung",
+   "auswahl": [],
+   "beispiel": "Das Seil ist hin.",
+   "kennung": "zuhause.sachen_weg",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_sachen_weg"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "was"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 552,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man ist krank oder verletzt zuhause",
+   "auswahl": [],
+   "beispiel": "Herzinfarkt. Ein halbes Jahr Pause.",
+   "kennung": "zuhause.krank",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_leute.krank",
+    "karriere_leute.krank_herz",
+    "karriere_leute.krank_schlag",
+    "karriere_leute.bleibt_zurueck"
+   ],
+   "antworten": [],
+   "werte": [
+    "bis",
+    "naehe",
+    "was"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 553,
+   "regel": [
+    "P205"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einem Umzug dauert die Anreise einer geplanten Fahrt anders",
+   "auswahl": [],
+   "beispiel": "Von Wien ist es näher.",
+   "kennung": "zuhause.reise_anders",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_leute.reise_anders",
+    "karriere_leute.reise_anders_leiter"
+   ],
+   "antworten": [],
+   "werte": [
+    "ab",
+    "bis",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 554,
+   "regel": [
+    "P161"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Organisator einer Expedition ist tot oder hört auf",
+   "auswahl": [],
+   "beispiel": "Das machst jetzt du.",
+   "kennung": "zuhause.organisator_weg",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.organisator_weg"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 555,
+   "regel": [
+    "P138"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auf einem geerbten Haus liegt noch ein Kredit",
+   "auswahl": [],
+   "beispiel": "Das Haus gehört dir, der Kredit auch.",
+   "kennung": "zuhause.erbe_kredit",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_erbe_kredit"
+   ],
+   "antworten": [],
+   "werte": [
+    "betrag",
+    "naehe",
+    "rate"
+   ],
+   "bedingungen": {}
   }
  ]
 }

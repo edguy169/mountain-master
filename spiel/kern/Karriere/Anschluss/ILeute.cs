@@ -182,7 +182,8 @@ public sealed record Gestorben(int Wer, Todesart Art, string Ziel, Todesursache 
 /// <param name="Schwere">1 leicht, 2 mittel, 3 schwer, 4 lebensgefährlich, wie die Stufen im Körper des Kletterers.</param>
 public sealed record Verletzt(int Wer, DateOnly Bis, int Schwere) : Meldung;
 public sealed record Genesen(int Wer) : Meldung;
-public sealed record Umgezogen(int Wer, string Von, string Nach) : Meldung;
+/// <param name="NichtsDabei">Er ist von einer Reise einfach nicht heimgefahren.</param>
+public sealed record Umgezogen(int Wer, string Von, string Nach, bool NichtsDabei = false) : Meldung;
 public sealed record KoennenGestiegen(int Wer, Faehigkeit Faehigkeit, int Wert) : Meldung;
 /// <summary>Von einer Verletzung oder Krankheit bleibt für immer etwas (P121). Ein Anlass, über das Klettern nachzudenken (P289).</summary>
 public sealed record SchadenGeblieben(int Wer, Zustandsart Art, Stufe Stufe) : Meldung;

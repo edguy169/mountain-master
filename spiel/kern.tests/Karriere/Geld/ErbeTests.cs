@@ -84,7 +84,10 @@ public static class ErbeTests
     [Pruefung]
     public static void Ueber_Jahrzehnte_geht_nichts_verloren()
     {
-        var (k, o) = Welt(11, false, 150); k.BisZu(new DateOnly(1976, 1, 1)); var alle = o.Was.OfType<Nachlass>().ToArray(); foreach (var n in alle) Ist.Gleich(n.Da, n.Schulden + n.Leute + n.Wartet + n.Draussen + n.Verfallen, "Nachlass von " + n.Wer);
+        var (k, o) = Welt(11, false, 150);
+        // Erben gibt es unter Kletterern nur, wo zwei verheiratet sind oder zusammen wohnen (WM-BEHEBEN A). Damit das in zwölf Jahren oft genug vorkommt, sind es am Anfang mehr Paare
+        var frei = k.Bestand.Alle.Where(p => p.Art == Personenart.Kletterer && p.Lebt && p.Kletterer.Land != "USSR" && k.Fahrten.Laufende(p.Nummer) is null && k.Beziehungen.PartnerNummer(p.Nummer) == 0).ToArray(); foreach (var (m, f) in frei.Where(p => !p.Kletterer.Frau).Zip(frei.Where(p => p.Kletterer.Frau)).Take(25)) { k.Allein(m.Nummer, f.Nummer); k.Paar(m.Nummer, f.Nummer); }
+        k.BisZu(new DateOnly(1976, 1, 1)); var alle = o.Was.OfType<Nachlass>().ToArray(); foreach (var n in alle) Ist.Gleich(n.Da, n.Schulden + n.Leute + n.Wartet + n.Draussen + n.Verfallen, "Nachlass von " + n.Wer);
         var erbt = o.Was.OfType<Geerbt>().ToArray(); Console.WriteLine($"  {alle.Length} Tote mit Nachlass, {erbt.Length} Erben, {alle.Count(n => n.Wartet > 0)} mal für Kinder aufgehoben, {alle.Count(n => n.Schulden > n.Da - 1 && n.Schulden > 0)} mal nur Schulden, mit Ausrüstung {erbt.Count(e => e.Sachen > 0)}"); Ist.Wahr(alle.Length > 0 && erbt.Length > 0, "es wird geerbt");
     }
 }

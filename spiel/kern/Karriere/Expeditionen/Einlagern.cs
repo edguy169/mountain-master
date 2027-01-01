@@ -17,6 +17,8 @@ public sealed partial class Expeditionsthema
         K.Fragen.BeiAntwort("expeditionen/einlagern", (q, wahl) => { if (K.Regeln.Berge.Finde(q.Angabe) is null || !K.SpielerLebt) return; double kg = q.Zahl / 10.0; if (wahl == 0) LagereEin(K.Spieler, q.Angabe, kg); else if (wahl == 1) SchickHeim(K.Spieler, kg); });
     }
 
+    /// <summary>Der Ort in einem Satz. Hat der Anmarsch keinen, steht dort die Gegend, und die heißt auf Englisch manchmal anders.</summary>
+    private string Startwort(string ziel, string start) => K.Regeln.Berge[ziel] is var b && start == b.Gebietsname ? Ruhm.Ruhmtexte.Gebiet(K.Kern.Texte, b) : start;
     private string Startort(string ziel) => K.Zeit.Anmarsch(ziel, K.Heute.Year).Start is { Length: > 0 } s ? s : K.Regeln.Berge[ziel].Gebietsname;
     private double Bedarfkg(Aufstellung plan, int kletterer) => kletterer * (plan.Art == Expeditionsart.Belagerung ? R.KgBelagerung : R.KgKlein);
     /// <summary>Miete im Monat: Gezahlt wird nur der Anteil am Zimmer, mal den Lebenskosten des Landes.</summary>
@@ -43,7 +45,7 @@ public sealed partial class Expeditionsthema
     {
         int wer = f.Leiter; if (!K.Bestand.Lebt(wer) || Verschlossen(wer)) return; double kg = Bedarfkg(x.Plan, Math.Max(1, f.Leute.Count(K.Bestand.Lebt))); int miete = (int)Math.Ceiling(Miete(f.Ziel, kg) * 12), schiff = (int)Math.Round(kg * R.SchiffM); double? jahre = KommtWieder(wer, f.Ziel);
         bool lagern = jahre is { } j && j <= R.LagernJahre && miete * Math.Max(1, Math.Ceiling(j)) < 2 * schiff;
-        if (SelbstDran(wer)) { K.Fragen.Stelle("expeditionen/einlagern", Text("frage_einlagern", ("kg", (int)kg), ("ort", Startort(f.Ziel))), new[] { Text("lagern", ("m", miete)), Text("heimschicken", ("m", schiff)), Text("verschenken") }, lagern ? 0 : 1, 1, K.Heute.AddDays(7), 0, (long)Math.Round(kg * 10), f.Ziel); return; }
+        if (SelbstDran(wer)) { K.Fragen.Stelle("expeditionen/einlagern", Text("frage_einlagern", ("kg", (int)kg), ("ort", Startwort(f.Ziel, Startort(f.Ziel)))), new[] { Text("lagern", ("m", miete)), Text("heimschicken", ("m", schiff)), Text("verschenken") }, lagern ? 0 : 1, 1, K.Heute.AddDays(7), 0, (long)Math.Round(kg * 10), f.Ziel); return; }
         if (lagern) LagereEin(wer, f.Ziel, kg); else SchickHeim(wer, kg);
     }
     /// <summary>In wie vielen Jahren er dort wieder etwas vorhat, nichts, wenn gar nicht. ANNAHME: Ein Ziel ohne Termin zählt als eines im nächsten Jahr.</summary>
@@ -63,8 +65,8 @@ public sealed partial class Expeditionsthema
     private void MieteFaellig(int wer, string start)
     {
         if (!_lager.TryGetValue(wer, out var l) || l.FirstOrDefault(g => g.Start == start) is not { } gut) return; if (!SelbstDran(wer) && KommtWieder(wer, gut.Ziel) is null) { l.Remove(gut); SchickHeim(wer, gut.Kg); return; }
-        int m = (int)Math.Ceiling(Miete(gut.Ziel, gut.Kg) * 12); if (K.Geld.Konto(wer) >= m && K.Geld.Zahle(wer, m, Zahlgrund.Sonstiges)) { gut.Bis = K.Heute.AddYears(1).DayNumber; Merke(K.Heute.AddYears(1), "expeditionen/miete", wer, 0, start); if (wer == K.Spieler) Sage(Text("miete_bezahlt", ("kg", (int)gut.Kg), ("ort", start), ("m", m)), 0); return; }
-        l.Remove(gut); if (l.Count == 0) _lager.Remove(wer); if (wer == K.Spieler) Sage(Text("lager_verloren", ("kg", (int)gut.Kg), ("ort", start)), 0);
+        int m = (int)Math.Ceiling(Miete(gut.Ziel, gut.Kg) * 12); if (K.Geld.Konto(wer) >= m && K.Geld.Zahle(wer, m, Zahlgrund.Sonstiges)) { gut.Bis = K.Heute.AddYears(1).DayNumber; Merke(K.Heute.AddYears(1), "expeditionen/miete", wer, 0, start); if (wer == K.Spieler) Sage(Text("miete_bezahlt", ("kg", (int)gut.Kg), ("ort", Startwort(gut.Ziel, start)), ("m", m)), 0); return; }
+        l.Remove(gut); if (l.Count == 0) _lager.Remove(wer); if (wer == K.Spieler) Sage(Text("lager_verloren", ("kg", (int)gut.Kg), ("ort", Startwort(gut.Ziel, start))), 0);
     }
 
     private void SchreibeLager(JsonObject teil) { if (_lager.Count > 0) teil["lager"] = new JsonArray(_lager.Select(x => (JsonNode?)new JsonArray(x.Key, new JsonArray(x.Value.Select(g => (JsonNode?)new JsonArray(g.Start, g.Ziel, g.Kg, g.Bis)).ToArray()))).ToArray()); }

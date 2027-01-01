@@ -290,7 +290,7 @@ public sealed partial class Planungsthema
     {
         if (R.Finde(ziel) is not { } b) return Array.Empty<int>(); var r = Route(ziel, route) ?? LeichtesteRoute(ziel); var l = new List<(double Gut, int Wer)>(); foreach (int w in leute)
         {
-            if (!Klettert(w) || !K.Leute.KannKlettern(w) || K.Ruhm.Stand(w) == Karrierestand.Rente || !K.Fahrten.Frei(w, von, bis)) continue; var k = Kraefte(w); double luft = r is null ? 0 : Luft(k, r.Route), hoch = k.Hoehe - R.HoeheBraucht(b.Hoehe); if (luft < -fehltHoechstens || b.Hoehe >= 6000 && hoch < -1) continue; l.Add((Math.Min(luft, 2) + (b.Hoehe >= 6000 ? Math.Min(hoch, 3) : 0) + K.Leute.Koennen(w, Faehigkeit.Ausdauer) * .4, w));
+            if (!Klettert(w) || !K.Leute.KannKlettern(w) || !K.Ruhm.PlantNochNeues(w) || !K.Fahrten.Frei(w, von, bis)) continue; var k = Kraefte(w); double luft = r is null ? 0 : Luft(k, r.Route), hoch = k.Hoehe - R.HoeheBraucht(b.Hoehe); if (luft < -fehltHoechstens || b.Hoehe >= 6000 && hoch < -1) continue; l.Add((Math.Min(luft, 2) + (b.Hoehe >= 6000 ? Math.Min(hoch, 3) : 0) + K.Leute.Koennen(w, Faehigkeit.Ausdauer) * .4, w));
         }
         return l.OrderByDescending(x => x.Gut).ThenBy(x => x.Wer).Select(x => x.Wer).ToArray();
     }

@@ -20,12 +20,12 @@
   "karriere_leiten.kleiner": "Go smaller",
   "karriere_leiten.nicht_kleiner": "there is no smaller way",
   "karriere_leiten.leute": "People",
-  "karriere_leiten.von": "{zahl} of {alle} climbers",
-  "karriere_leiten.hochtraeger": "{zahl} high-altitude porters",
+  "karriere_leiten.von": "{zahl} of {alle} {alle?climber|climbers}",
+  "karriere_leiten.hochtraeger": "{zahl} high-altitude {zahl?porter|porters}",
   "karriere_leiten.geld": "Money",
   "karriere_leiten.zahlt": "{name} pays",
   "karriere_leiten.geber": "Others pay",
-  "karriere_leiten.je": "{zahl} climbers, {m} each",
+  "karriere_leiten.je": "{zahl} {zahl?climber|climbers}, {m} each",
   "karriere_leiten.einer": "One pays {m}",
   "karriere_leiten.fehlt": "Still missing",
   "karriere_leiten.reicht": "Everyone can pay",
@@ -43,5 +43,5 @@
   "karriere_leiten.material": "Gear and travel",
   "karriere_leiten.ausruestung": "Your gear",
   "karriere_leiten.worum": "{berg}, {hoehe}. {art}, {zeit}",
-  "karriere_leiten.zu": "{zahl} climbers"
+  "karriere_leiten.zu": "{zahl} {zahl?climber|climbers}"
 }

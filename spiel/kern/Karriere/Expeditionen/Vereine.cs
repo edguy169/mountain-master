@@ -23,7 +23,7 @@ public sealed partial class Expeditionsthema
     private void VerbindeVereine()
     {
         Faellig("expeditionen/anfang", _ => Anfang()); Faellig("expeditionen/januar", _ => Januar()); Faellig("expeditionen/stelle_frei", v => { if (_vereine.TryGetValue(v.Angabe, out var x) && x.Chef == 0) SucheChef(x); }); Faellig("expeditionen/verein", v => EsGehtLos(v.Angabe, (int)v.Zahl)); Auf<JahrBeginnt>(_ => Merke(K.Heute.AddDays(1), "expeditionen/januar"));
-        Auf<Gestorben>(m => { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); _bilanz.Remove(m.Wer); GibtAb(m.Wer); }); Auf<KarriereGeaendert>(m => { if (m.Neu == Karrierestand.Rente) { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); GibtAb(m.Wer); } });
+        Auf<Gestorben>(m => { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); _bilanz.Remove(m.Wer); GibtAb(m.Wer); OhneOrganisator(m.Wer, true); }); Auf<KarriereGeaendert>(m => { if (m.Neu == Karrierestand.Rente) { _orgas.Remove(m.Wer); _gaeste.Remove(m.Wer); GibtAb(m.Wer); OhneOrganisator(m.Wer, false); } }); Auf<WillAufhoeren>(m => GibtAb(m.Wer));
         Auf<FahrtVorbei>(m => { foreach (var v in _vereine.Values) if (v.Fahrt == m.Fahrt.Nr) v.Fahrt = 0; });
         K.Fragen.BeiAntwort("expeditionen/stelle", (q, wahl) => { if (_vereine.TryGetValue(q.Angabe, out var v)) { if (wahl == 0) SetzeChef(v, K.Spieler, false); else { v.Wartet = false; SucheChef(v, K.Spieler); } } });
     }
@@ -77,6 +77,8 @@ public sealed partial class Expeditionsthema
 
     // ---- Eine Stelle wird frei (P147, P276, P277) ------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wer eine Expedition organisiert hat und tot ist oder aufhört, gibt die Aufgabe an ihren Leiter weiter (REDWM 36). Ist die Expedition schon unterwegs, bringt er sie noch zu Ende, solange er lebt.</summary>
+    private void OhneOrganisator(int wer, bool tot) { foreach (var x in _exp.Values) if (x.Organisator == wer && (tot || Geplant(x.Nr) is not null)) { x.Organisator = 0; if (Geplant(x.Nr) is { } f) { x.Unten.RemoveAll(u => u.Wer == wer); if (K.SpielerLebt && f.Leiter == K.Spieler) Sage(Text("organisator_weg", ("wer", Name(wer)), ("ziel", Berg(f.Ziel))), wer); } } }
     private void GibtAb(int wer) { foreach (var v in _vereine.Values) { if (v.Zweiter == wer) v.Zweiter = 0; if (v.Chef != wer) continue; v.Chef = 0; if (Geber(v.Id)?.Art == Geberart.Verein) Merke(K.Heute.AddDays(30), "expeditionen/stelle_frei", 0, 0, v.Id); } }
 
     /// <summary>Punkte dafür, ob ein Kletterer der Typ für einen Organisator ist (P277). Wer zu Panik neigt, wird es nie.</summary>
