@@ -40,7 +40,7 @@ public static class Fix14TexteTests
     {
         var regeln = new (string Wort, Func<List<string>, string, bool> Stimmt)[]
         {
-            (@"^It rains\.|It is raining|^Rain\.", (w, _) => w.Contains("regen")), (@"begins to snow|^Snow is falling|It snows as if", (w, _) => w.Contains("schneefall")), (@"The wind has gone|The wind drops|Not a breath of wind", (w, _) => !w.Contains("wind") && !w.Contains("sturm")),
+            (@"^It rains\.|^It(?: is|'s) raining|^It starts to rain|^Rain\.", (w, _) => w.Contains("regen")), (@"begins to snow|^Snow is falling|^It's snowing|It snows as if", (w, _) => w.Contains("schneefall")), (@"The wind has gone|The wind drops|Not a breath of wind", (w, _) => !w.Contains("wind") && !w.Contains("sturm")),
             (@"Blue from one end|Good weather at last|The sky opens", (w, _) => w.Contains("klar")), (@"good morning", (_, z) => z is "nacht" or "frueh" or "morgen"), (@"Everything is frozen in place|frozen like concrete", (w, _) => w.Contains("frost") && !w.Contains("regen")), (@"The storm is over|The storm has", (w, _) => !w.Contains("sturm")),
         };
         var falsch = new List<string>(); int n = 0; foreach (var x in _saetze.Value.Concat(_not.Value)) foreach (var (wort, stimmt) in regeln) if (Regex.IsMatch(x.Text, wort, RegexOptions.IgnoreCase)) { n++; if (!stimmt(x.Wetter, x.Zeit)) falsch.Add($"{x.Tour}, {string.Join("+", x.Wetter)}, {x.Zeit}: {x.Text}"); }
