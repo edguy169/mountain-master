@@ -1,0 +1,64 @@
+    0 Error(s)
+info	Wert nur_freund 0.612 gegen 0.5, Sympathie ab 58, Abstand 10
+stimmt	Privatleben 229 Spieler erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	Privatleben 229 der andere erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	Privatleben 229 Spieler erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	Privatleben 229 der andere erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	Privatleben 229 Spieler erst ab 18	18 Jahre+1 Tage	soll True	ist True
+stimmt	Privatleben 229 der andere erst ab 18	18 Jahre+1 Tage	soll True	ist True
+stimmt	Privatleben 230 Altersabstand	0 Tage bei höchstens 10 Jahren	soll True	ist True
+stimmt	Privatleben 230 Altersabstand	3652 Tage bei höchstens 10 Jahren	soll True	ist True
+stimmt	Privatleben 230 Altersabstand	3653 Tage bei höchstens 10 Jahren	soll False	ist False
+stimmt	Privatleben 230 Sympathie reicht	57.99 bei Schwelle 58	soll False	ist False
+stimmt	Privatleben 230 Sympathie reicht	58 bei Schwelle 58	soll True	ist True
+stimmt	Privatleben 230 Sympathie reicht	58.01 bei Schwelle 58	soll True	ist True
+stimmt	Privatleben 230 wer nur Freund bleibt, fragt nicht	Wert 0.612, Schwelle 0.5	soll True	ist True
+stimmt	Privatleben 306 Kopf gegen Latte	Person 196, Sympathie 79.99: 1+0 gegen 2	soll False	ist False
+stimmt	Privatleben 306 Kopf gegen Latte	Person 196, Sympathie 80: 1+1 gegen 2	soll True	ist True
+stimmt	Privatleben 306 Kopf gegen Latte	Person 196, Sympathie 80.01: 1+1 gegen 2	soll True	ist True
+stimmt	Privatleben 306 Kopf gegen Latte	Person 283, Sympathie 79.99: 0+0 gegen 2	soll False	ist False
+stimmt	Privatleben 306 Kopf gegen Latte	Person 283, Sympathie 80: 0+1 gegen 2	soll False	ist False
+stimmt	Privatleben 306 Kopf gegen Latte	Person 283, Sympathie 80.01: 0+1 gegen 2	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder False, Punkt 50, Sympathie 50.01	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder False, Punkt 50, Sympathie 50	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder False, Punkt 50, Sympathie 49.99	soll True	ist True
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder False, Punkt 35, Sympathie 35.01	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder False, Punkt 35, Sympathie 35	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder False, Punkt 35, Sympathie 34.99	soll True	ist True
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder True, Punkt 45, Sympathie 45.01	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder True, Punkt 45, Sympathie 45	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet False, Kinder True, Punkt 45, Sympathie 44.99	soll True	ist True
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder True, Punkt 30, Sympathie 30.01	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder True, Punkt 30, Sympathie 30	soll False	ist False
+stimmt	Privatleben 325 Punkt mit Ehe und Kindern	verheiratet True, Kinder True, Punkt 30, Sympathie 29.99	soll True	ist True
+info	495 Partner 196, Grenze 2, Wohnung eigen False
+stimmt	Privatleben 495 nur die letzten zwölf Monate	Ausgabe -1 Tage neben der Grenze	soll False	ist False
+stimmt	Privatleben 495 nur die letzten zwölf Monate	Ausgabe +0 Tage neben der Grenze	soll False	ist False
+stimmt	Privatleben 495 nur die letzten zwölf Monate	Ausgabe +1 Tage neben der Grenze	soll True	ist True
+stimmt	Privatleben 495 nur die letzten zwölf Monate	Ausgabe +2 Tage neben der Grenze	soll True	ist True
+stimmt	Privatleben 511 bis 50 km immer	SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS nach Salzburg, 40.6 km	soll True	ist True
+stimmt	Privatleben 511 bis 50 km immer	SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS nach SUB_EUROPE__ALPS__KARWENDEL, 42.4 km	soll True	ist True
+stimmt	Privatleben 511 bis 50 km immer	SUB_EUROPE__ALPS__OETZTAL_ALPS nach SUB_EUROPE__ALPS__STUBAI_ALPS, 46.6 km	soll True	ist True
+stimmt	Privatleben 511 bis 50 km immer	SUB_EUROPE__ALPS__ZILLERTAL_ALPS nach SUB_EUROPE__ALPS__STUBAI_ALPS, 45.8 km	soll True	ist True
+stimmt	Privatleben 511 bis 50 km immer	SUB_EUROPE__ALPS__STUBAI_ALPS nach SUB_EUROPE__ALPS__OETZTAL_ALPS, 46.6 km	soll True	ist True
+stimmt	Privatleben 548 Zeltplatz erst ab zwei Tagen	0 Tage, ging False	soll 0	ist 0
+stimmt	Privatleben 548 Zeltplatz erst ab zwei Tagen	1 Tage, ging True	soll 1	ist 1
+stimmt	Privatleben 548 Zeltplatz erst ab zwei Tagen	2 Tage, ging True	soll 2	ist 2
+stimmt	Privatleben 548 Zeltplatz erst ab zwei Tagen	3 Tage, ging True	soll 2	ist 2
+stimmt	Privatleben 614 fragt erst bei mehr Wochen	42 Tage bei Grenze 28	soll True	ist True
+stimmt	Privatleben 614 fragt erst bei mehr Wochen	54 Tage bei Grenze 28	soll True	ist True
+stimmt	Privatleben 614 fragt erst bei mehr Wochen	70 Tage bei Grenze 28	soll True	ist True
+stimmt	Privatleben 614 fragt erst bei mehr Wochen	90 Tage bei Grenze 28	soll True	ist True
+stimmt	Privatleben 622 mit Kind daheim keine Frage	0 Kinder	soll True	ist True
+stimmt	Privatleben 622 mit Kind daheim keine Frage	1 Kinder	soll False	ist False
+stimmt	Privatleben 678 schwer verletzt ab 28 Tagen	noch 0 Tage krank	soll False	ist False
+stimmt	Privatleben 678 schwer verletzt ab 28 Tagen	noch 27 Tage krank	soll False	ist False
+stimmt	Privatleben 678 schwer verletzt ab 28 Tagen	noch 28 Tage krank	soll True	ist True
+stimmt	Privatleben 678 schwer verletzt ab 28 Tagen	noch 29 Tage krank	soll True	ist True
+stimmt	Privatleben 707 Meldung höchstens 60 Tage davor	Meldung 61 Tage vor der Tour	soll False	ist False
+stimmt	Privatleben 707 Meldung höchstens 60 Tage davor	Meldung 60 Tage vor der Tour	soll True	ist True
+stimmt	Privatleben 707 Meldung höchstens 60 Tage davor	Meldung 59 Tage vor der Tour	soll True	ist True
+stimmt	Privatleben 706 nach 120 Tagen vergessen	Tour vor 119 Tagen	soll False	ist False
+stimmt	Privatleben 706 nach 120 Tagen vergessen	Tour vor 120 Tagen	soll False	ist False
+stimmt	Privatleben 706 nach 120 Tagen vergessen	Tour vor 121 Tagen	soll True	ist True
+info	stimmt 60, Abweichung 0

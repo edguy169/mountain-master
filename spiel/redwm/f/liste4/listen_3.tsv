@@ -1,0 +1,1775 @@
+info	Saat 3, Stand 1970-01-14: 25 tot, 18 Rente, 20 umgezogen, 2 Paare getrennt, 13 Fahrten abgesagt
+zeile	Adressbuch	Speicher	Leute	sofort	gelesen	40	960	0 	tot:18[Kontakt.Wer=14,Kontakt.Wer=68,Kontakt.Wer=94]; rente:12[Kontakt.Wer=47,Kontakt.Wer=58,Kontakt.Wer=72]
+zeile	Alteintrag	Speicher	<Wer>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Alteintrag	Eigenschaft	Wer	sofort	keine Person drin	40	0	0 	
+zeile	Altroute	Speicher	<Wer>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Altroute	Eigenschaft	Wer	sofort	keine Person drin	40	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	344	0 	rente:14[_werte.Key=16,_werte.Key=47,_werte.Key=72]
+zeile	Angaben`1	Methode	Finde(Int32)	sofort	gelesen	28	716	0 	tot:14[Finde(Int32).Item1=26@413,Finde(Int32).Item1=117@28,Finde(Int32).Item1=26@28]; rente:9[Finde(Int32).Item1=194@28,Finde(Int32).Item1=138@40,Finde(Int32).Item1=63@47]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	890	0 	rente:23[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	445	0 	rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	222	0 	rente:11[_werte.Key=413,_werte.Key=40,_werte.Key=58]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	468	0 	rente:18[_werte.Key=47,_werte.Key=72,_werte.Key=16]; tot:25[_werte.Key=68,_werte.Key=94,_werte.Key=99]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	228	0 	rente:12[_werte.Key=47,_werte.Key=72,_werte.Key=110]; tot:16[_werte.Key=122,_werte.Key=35,_werte.Key=14]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	385	0 	rente:15[_werte.Key=47,_werte.Key=72,_werte.Key=16]; tot:19[_werte.Key=127,_werte.Key=14,_werte.Key=94]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	940	0 	tot:25[_werte.Key=14,_werte.Key=26,_werte.Key=35]; rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	355	0 	rente:13[_werte.Key=16,_werte.Key=47,_werte.Key=72]; tot:18[_werte.Key=45,_werte.Key=26,_werte.Key=94]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	36	0 	
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	445	0 	rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	sofort	gelesen	1	558	0 	tot:25[_werte.Key=14,_werte.Key=26,_werte.Key=35]; rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	sofort	keine Person drin	1	0	0 	
+zeile	Aufstellung	Speicher	<Hochtraeger>k__BackingField	sofort	gelesen	20	80	0 	
+zeile	Aufstellung	Eigenschaft	Hochtraeger	sofort	gelesen	20	80	0 	
+zeile	Bergflugregeln	Speicher	_jahre	sofort	gelesen	1	7	0 	
+zeile	Bergflugregeln	Speicher	_klein	sofort	keine Person drin	1	0	0 	
+zeile	Bergflugregeln	Speicher	_hub	sofort	keine Person drin	1	0	0 	
+zeile	Bergflugregeln	Speicher	_antarktis	sofort	keine Person drin	1	0	0 	
+zeile	Berginfo	Speicher	<Laender>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Berginfo	Eigenschaft	Laender	sofort	keine Person drin	40	0	0 	
+zeile	Bergverzeichnis	Speicher	_nachId	sofort	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Speicher	_nachLand	sofort	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Speicher	<Alle>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Eigenschaft	Alle	sofort	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Methode	In(String)	sofort	keine Person drin	14	0	0 	
+zeile	Bergzustand	Speicher	<Begangen>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	<Stuecke>k__BackingField	sofort	leer	40	0	0 	
+zeile	Bergzustand	Speicher	Haken	sofort	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Seile	sofort	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Lager	sofort	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Spur	sofort	gelesen	40	2788	0 	
+zeile	Bergzustand	Speicher	Staende	sofort	gelesen	40	14	0 	
+zeile	Bergzustand	Eigenschaft	Begangen	sofort	keine Person drin	40	0	0 	
+zeile	Bergzustand	Eigenschaft	Stuecke	sofort	leer	40	0	0 	
+zeile	Bergzustand	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Bestand	Speicher	_nachNummer	sofort	gelesen	1	1116	0 	tot:40[_nachNummer.Key=14,Mensch=14,_nachNummer.Key=26]; rente:36[_nachNummer.Key=16,Mensch=16,_nachNummer.Key=28]
+zeile	Bestand	Speicher	_lebende	sofort	gelesen	1	445	0 	rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Eigenschaft	Lebende	sofort	gelesen	1	445	0 	rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Eigenschaft	Alle	sofort	gelesen	1	558	0 	tot:25[Mensch=14,Mensch=26,Mensch=35]; rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Beziehungsdaten	Speicher	_nachName	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_wesen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Stufen>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Schlechte>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Spanne>k__BackingField	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	<HoechsteSchwere>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_passt	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_gegen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_jePunkt	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_grenze	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_heiratMann	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_heiratFrau	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_nie	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_nieAberFest	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_vorher	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_kinder	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_trennt	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_wohnt	sofort	gelesen	1	5	0 	
+zeile	Beziehungsdaten	Speicher	_wiederArbeit	sofort	gelesen	1	2	0 	
+zeile	Beziehungsdaten	Speicher	_kinderzahl	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_kinderanteil	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_trenntMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_spaet	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_sonst	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF63	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF20	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM63	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM20	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_unternehmung	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_unsportlich	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_schliessen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_wegMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_gefahr	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_geld	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_hinhalten	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_latte	sofort	gelesen	1	5	0 	
+zeile	Beziehungsdaten	Speicher	_willNach	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_latteFrau	sofort	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_eheTiefer	sofort	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_heiratMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_hinhaltenMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_spaeterDran	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_schwanger	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_weg	sofort	gelesen	1	3	0 	tot:1[_weg.Item1=14]
+zeile	Beziehungsdaten	Speicher	_sprachen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_tote	sofort	gelesen	1	179	0 	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100]
+zeile	Beziehungsdaten	Speicher	_bergwert	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<ZielGewinn>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_ohneFlasche	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_alpinstil	sofort	gelesen	1	2	0 	
+zeile	Beziehungsdaten	Speicher	_frei	sofort	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_trickSchwere	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_anstandMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_versuchungMal	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_erkennt	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Stufen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Schlechte	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Spanne	sofort	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Eigenschaft	HoechsteSchwere	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Unternehmungen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	ZielGewinn	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Methode	Mal(JsonElement)	sofort	nicht aufgerufen
+zeile	Beziehungsdaten	Methode	Charakter(Zufall,String,Schwerpunkt,Boolean)	sofort	nicht aufgerufen
+zeile	Beziehungsthema	Speicher	_lagen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Speicher	_wieder	sofort	gelesen	1	2	0 	rente:1[_wieder=413]
+zeile	Beziehungsthema	Speicher	_kennt	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_verlor	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_ruf	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_paare	sofort	gelesen	1	4338	0 	tot:40[_paare.Key.Item1=68,_paare.Key.Item2=68,_paare.Key.Item1=26]; rente:27[_paare.Key.Item1=28,_paare.Key.Item1=47,_paare.Key.Item2=72]
+zeile	Beziehungsthema	Speicher	_start	sofort	gelesen	1	8	0 	
+zeile	Beziehungsthema	Speicher	_leben	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_ehepaare	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_begleiter	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_geschafft	sofort	gelesen	1	4	0 	
+zeile	Beziehungsthema	Speicher	_taten	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_lawinen	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_hinterblieben	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_falsch	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_mentor	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_schueler	sofort	gelesen	1	70	0 	rente:3[_schueler.Key=72,_schueler.Key=128,_schueler.Key=16]; tot:5[_schueler.Key=137,_schueler.Key=26,_schueler.Key=132]
+zeile	Beziehungsthema	Speicher	_fuersprache	sofort	gelesen	1	36	0 	
+zeile	Beziehungsthema	Speicher	_folgen	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_gelernt	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_liessZurueck	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_camper	sofort	gelesen	1	7	0 	rente:1[_camper=28]
+zeile	Beziehungsthema	Speicher	_amOrt	sofort	gelesen	1	445	0 	rente:18[_amOrt.Value=413,_amOrt.Value=452,_amOrt.Value=128]
+zeile	Beziehungsthema	Speicher	_dort	sofort	gelesen	1	4	0 	rente:1[_dort.Key=47]
+zeile	Beziehungsthema	Speicher	_abgelehnt	sofort	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_tagebuch	sofort	gelesen	1	63	0 	tot:3[Tagebuchzeile.Wer=356,Tagebuchzeile.Wer=74,Tagebuchzeile.Wer=450]; rente:2[Tagebuchzeile.Wer=452,Tagebuchzeile.Wer=413]
+zeile	Beziehungsthema	Speicher	_geheim	sofort	gelesen	1	2	0 	fahrtab:1[Geheimnis.Fahrt=5541]
+zeile	Beziehungsthema	Speicher	_kenntPlan	sofort	gelesen	1	1176	0 	tot:24[_kenntPlan.Item1=94,_kenntPlan.Item2=74,_kenntPlan.Item2=122]; rente:19[_kenntPlan.Item1=413,_kenntPlan.Item1=40,_kenntPlan.Item2=72]
+zeile	Beziehungsthema	Speicher	_streitAm	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Eigenschaft	Lagen	sofort	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Eigenschaft	Tagebuch	sofort	gelesen	1	63	0 	tot:3[Tagebuchzeile.Wer=356,Tagebuchzeile.Wer=74,Tagebuchzeile.Wer=450]; rente:2[Tagebuchzeile.Wer=452,Tagebuchzeile.Wer=413]
+zeile	Beziehungsthema	Methode	Bekannte(Int32)	sofort	gelesen	28	536	0 	rente:40[Bekannte(Int32)=413@1,Bekannte(Int32)=452@1,Bekannte(Int32)=110@74]; getrennt:4[Bekannte(Int32)=78@18,Bekannte(Int32)=18@78,Bekannte(Int32)=542@230]
+zeile	Beziehungsthema	Methode	Freunde(Int32,Freundschaft)	sofort	gelesen	140	1246	0 	rente:40[Freunde(Int32,Freundschaft)=413@1,Freunde(Int32,Freundschaft)=452@1,Freunde(Int32,Freundschaft)=110@74]; getrennt:4[Freunde(Int32,Freundschaft)=78@18,Freunde(Int32,Freundschaft)=18@78,Freunde(Int32,Freundschaft)=542@230]
+zeile	Beziehungsthema	Methode	GemeinsamMoeglich(IEnumerable<Int32>,Int32,Int32)	sofort	nicht aufgerufen
+zeile	Beziehungsthema	Methode	KinderVon(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Beziehungsthema	Methode	KenntZuege(Int32,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Beziehungsthema	Methode	Angehoerige(Int32)	sofort	gelesen	28	3	0 	getrennt:2[Angehoerige(Int32)=78@18,Angehoerige(Int32)=18@78]
+zeile	Beziehungsthema	Methode	Tote(LawineAmBerg)	sofort	nicht aufgerufen
+zeile	Beziehungsthema	Methode	ZuHause(LawineAmBerg)	sofort	nicht aufgerufen
+zeile	Beziehungsthema	Methode	Mentoren(Int32)	sofort	gelesen	28	1	0 	
+zeile	Beziehungsthema	Methode	Schuetzlinge(Int32)	sofort	gelesen	28	5	0 	
+zeile	Beziehungsthema	Methode	KamVor(Int32)	sofort	gelesen	28	84	0 	
+zeile	Beziehungsthema	Methode	InDerGegend(Int32)	sofort	gelesen	28	1009	0 	rente:40[InDerGegend(Int32)=413@1,InDerGegend(Int32)=452@1,InDerGegend(Int32)=63@74]; getrennt:4[InDerGegend(Int32)=78@18,InDerGegend(Int32)=18@78,InDerGegend(Int32)=542@230]
+zeile	Beziehungsthema	Methode	Zugnamen(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Beziehungsthema	Methode	Rivalen(Int32)	sofort	gelesen	28	1	0 	
+zeile	Beziehungsthema	Methode	InWorten(Int32,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Blattregal	Speicher	_roh	sofort	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_kopf	sofort	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_karteVon	sofort	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_offen	sofort	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	<Kaputt>k__BackingField	sofort	leer	1	0	0 	
+zeile	Blattregal	Eigenschaft	Kaputt	sofort	leer	1	0	0 	
+zeile	Blattregal	Eigenschaft	Karten	sofort	keine Person drin	1	0	0 	
+zeile	Chronikeintrag	Speicher	<Wer>k__BackingField	sofort	gelesen	40	115	0 	tot:6[<Wer>k__BackingField=14,<Wer>k__BackingField=94,<Wer>k__BackingField=45]; rente:5[<Wer>k__BackingField=16,<Wer>k__BackingField=72,<Wer>k__BackingField=128]
+zeile	Chronikeintrag	Eigenschaft	Wer	sofort	gelesen	40	115	0 	tot:6[Wer=14,Wer=94,Wer=45]; rente:5[Wer=16,Wer=72,Wer=128]
+zeile	Denkstand	Speicher	Kleine	sofort	keine Person drin	40	0	0 	
+zeile	Denkstand	Speicher	Plaene	sofort	gelesen	40	114	0 	
+zeile	Denkstand	Speicher	Merkliste	sofort	gelesen	40	282	0 	
+zeile	Denkstand	Speicher	Oben	sofort	keine Person drin	40	0	0 	
+zeile	Denkstand	Methode	Schreibe(Func<String,Int32>)	sofort	nicht aufgerufen
+zeile	Ereignis	Speicher	<Wer>k__BackingField	sofort	gelesen	40	48	0 	tot:15[<Wer>k__BackingField=45,<Wer>k__BackingField=122,<Wer>k__BackingField=74]
+zeile	Ereignis	Eigenschaft	Wer	sofort	gelesen	40	48	0 	tot:15[Wer=45,Wer=122,Wer=74]
+zeile	Erstbegehung	Speicher	<Leute>k__BackingField	sofort	gelesen	40	90	0 	rente:6[<Leute>k__BackingField=128,<Leute>k__BackingField=72,<Leute>k__BackingField=47]; tot:7[<Leute>k__BackingField=74,<Leute>k__BackingField=94,<Leute>k__BackingField=35]
+zeile	Erstbegehung	Eigenschaft	Leute	sofort	gelesen	40	90	0 	rente:6[Leute=128,Leute=72,Leute=47]; tot:7[Leute=74,Leute=94,Leute=35]
+zeile	Etappenblatt	Speicher	<AufKarte>k__BackingField	sofort	gelesen	40	88192	0 	tot:8[<AufKarte>k__BackingField=52,<AufKarte>k__BackingField=137,<AufKarte>k__BackingField=26]; rente:3[<AufKarte>k__BackingField=123,<AufKarte>k__BackingField=138,<AufKarte>k__BackingField=128]
+zeile	Etappenblatt	Speicher	<Spalten>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Schutz>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<WandEnden>k__BackingField	sofort	gelesen	40	2001	0 	
+zeile	Etappenblatt	Speicher	<Verzeichnis>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Nachbarn>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Routen>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Orte>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Linien>k__BackingField	sofort	gelesen	40	12993	0 	rente:6[Blattlinie.Von=16,Blattlinie.Von=28,Blattlinie.Von=40]; tot:6[Blattlinie.Von=14,Blattlinie.Von=26,Blattlinie.Von=35]
+zeile	Etappenblatt	Speicher	_einblicke	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	_nachId	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	_blicke	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	AufKarte	sofort	gelesen	40	88192	0 	tot:8[AufKarte=52,AufKarte=137,AufKarte=26]; rente:3[AufKarte=123,AufKarte=138,AufKarte=128]
+zeile	Etappenblatt	Eigenschaft	Spalten	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Schutz	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	WandEnden	sofort	gelesen	40	2001	0 	
+zeile	Etappenblatt	Eigenschaft	Verzeichnis	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Nachbarn	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Routen	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Orte	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Linien	sofort	gelesen	40	12993	0 	rente:6[Blattlinie.Von=16,Blattlinie.Von=28,Blattlinie.Von=40]; tot:6[Blattlinie.Von=14,Blattlinie.Von=26,Blattlinie.Von=35]
+zeile	Etappenblatt	Eigenschaft	Einblicke	sofort	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Methode	Blicke(Int32)	sofort	keine Person drin	1120	0	0 	
+zeile	Expedition	Speicher	Abgemacht	sofort	gelesen	20	89	0 	
+zeile	Expedition	Speicher	Unten	sofort	gelesen	20	5	0 	
+zeile	Expedition	Speicher	Verletzt	sofort	leer	20	0	0 	
+zeile	Expedition	Speicher	Gefragt	sofort	leer	20	0	0 	
+zeile	Expedition	Speicher	Marken	sofort	gelesen	20	23	0 	
+zeile	Expeditionsregeln	Speicher	_spalten	sofort	gelesen	1	8	0 	rente:1[_spalten=40]
+zeile	Expeditionsregeln	Speicher	_ab8000	sofort	gelesen	1	54	0 	tot:1[_ab8000.Value=45]; rente:1[_ab8000.Value=40]
+zeile	Expeditionsregeln	Speicher	_darunter	sofort	gelesen	1	36	0 	
+zeile	Expeditionsregeln	Speicher	_grenzen	sofort	gelesen	1	24	0 	rente:1[_grenzen.Value.Item4=40]
+zeile	Expeditionsregeln	Speicher	_flaschenJahre	sofort	gelesen	1	7	0 	
+zeile	Expeditionsregeln	Speicher	_flaschenM	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_stand	sofort	gelesen	1	25	0 	
+zeile	Expeditionsregeln	Speicher	<TypPlus2>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypPlus>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypMinus>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypNie>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Vorgefertigt>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Laender>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_zeilen	sofort	gelesen	1	56	0 	
+zeile	Expeditionsregeln	Speicher	_einzelne	sofort	gelesen	1	30	0 	rente:2[_einzelne.Item5=100,_einzelne.Item6=100]
+zeile	Expeditionsregeln	Speicher	_gesperrt	sofort	gelesen	1	40	0 	
+zeile	Expeditionsregeln	Speicher	_zu	sofort	gelesen	1	27	0 	
+zeile	Expeditionsregeln	Speicher	_nurSeite	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_ostblock	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_ddr	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_vorsicht	sofort	gelesen	1	6	0 	
+zeile	Expeditionsregeln	Speicher	_versuchung	sofort	gelesen	1	5	0 	
+zeile	Expeditionsregeln	Speicher	_schwere	sofort	gelesen	1	3	0 	tot:1[_schwere=14]
+zeile	Expeditionsregeln	Speicher	_erwischt	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_amt	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<ErzaehltSofort>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<SchweigtLieber>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Entdeckung>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_erkennt	sofort	gelesen	1	6	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypPlus2	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypPlus	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypMinus	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypNie	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Vorgefertigt	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Laender	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	ErzaehltSofort	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	SchweigtLieber	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Entdeckung	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Methode	Tafel(Double)	sofort	nicht aufgerufen
+zeile	Expeditionsthema	Speicher	_zuletzt	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Speicher	_lagen	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Speicher	_halbe	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_abgebrochen	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_dach	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_angebot	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_lager	sofort	gelesen	1	58	0 	rente:3[_lager.Key=72,_lager.Key=100,_lager.Key=123]
+zeile	Expeditionsthema	Speicher	_exp	sofort	gelesen	1	20	0 	
+zeile	Expeditionsthema	Speicher	_antrag	sofort	gelesen	1	21	0 	
+zeile	Expeditionsthema	Speicher	_sperre	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_heimlich	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_still	sofort	gelesen	1	3	0 	
+zeile	Expeditionsthema	Speicher	_entdeckt	sofort	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_pass	sofort	gelesen	1	20	0 	tot:1[_pass=26]
+zeile	Expeditionsthema	Speicher	_vereine	sofort	gelesen	1	78	0 	
+zeile	Expeditionsthema	Speicher	_bilanz	sofort	gelesen	1	210	0 	rente:6[_bilanz.Key=63,_bilanz.Key=72,_bilanz.Key=118]
+zeile	Expeditionsthema	Speicher	_orgas	sofort	gelesen	1	28	0 	
+zeile	Expeditionsthema	Speicher	_gaeste	sofort	gelesen	1	14	0 	
+zeile	Expeditionsthema	Speicher	_geber	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Eigenschaft	Lagen	sofort	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Eigenschaft	Vereine	sofort	gelesen	1	26	0 	
+zeile	Expeditionsthema	Methode	ImBasislager(Int32)	sofort	leer	28	0	0 	
+zeile	Expeditionsthema	Methode	Arten(Int32,String)	sofort	keine Person drin	300	0	168 KeyNotFoundException	
+zeile	Expeditionsthema	Methode	Bekommt(String,Int32[],DateOnly,Int32)	sofort	nicht aufgerufen
+zeile	Expeditionsthema	Methode	Trifft(Fahrt,DateOnly,Boolean)	sofort	leer	12	0	0 	
+zeile	Expeditionsthema	Methode	Eingelagertes(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Expeditionsthema	Methode	Fristen(Int32)	sofort	leer	28	0	0 	
+zeile	Expeditionsthema	Methode	Beste(String)	sofort	gelesen	14	59	0 	
+zeile	Expeditionsthema	Methode	Leute(String)	sofort	gelesen	14	85	0 	rente:4[Leute(String)=63,Leute(String)=28,Leute(String)=110]
+zeile	Expeditionsthema	Methode	Gebiete(String[])	sofort	nicht aufgerufen
+zeile	Expeditionsthema	Methode	Kandidaten(Geldgeber,Int32)	sofort	gelesen	224	448	0 	rente:2[Kandidaten(Geldgeber,Int32)=58,Kandidaten(Geldgeber,Int32)=205]
+zeile	Expeditionsthema	Methode	BesteZiele(Vereinsstand,Geldgeber,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Fahrt	Speicher	<LeuteListe>k__BackingField	sofort	gelesen	40	140	0 	tot:2[<LeuteListe>k__BackingField=68,<LeuteListe>k__BackingField=450]
+zeile	Fahrt	Speicher	<Geblieben>k__BackingField	sofort	gelesen	40	2	0 	tot:1[<Geblieben>k__BackingField=68]
+zeile	Fahrt	Eigenschaft	LeuteListe	sofort	gelesen	40	140	0 	tot:2[LeuteListe=68,LeuteListe=450]
+zeile	Fahrt	Eigenschaft	Leute	sofort	gelesen	40	140	0 	tot:2[Leute=68,Leute=450]
+zeile	Fahrt	Eigenschaft	Geblieben	sofort	gelesen	40	2	0 	tot:1[Geblieben=68]
+zeile	Fahrten	Speicher	_alle	sofort	gelesen	1	224	0 	tot:2[Fahrt.Leute:Rueckreise=68,Fahrt.Leute:Rueckreise=450]
+zeile	Fahrten	Speicher	_je	sofort	gelesen	1	825	0 	tot:3[_je.Key=450,Fahrt.Leute:Rueckreise=450,Fahrt.Leute:Rueckreise=68]
+zeile	Fahrten	Eigenschaft	Alle	sofort	gelesen	1	183	0 	tot:2[Fahrt.Leute:Rueckreise=68,Fahrt.Leute:Rueckreise=450]
+zeile	Fahrten	Methode	Von(Int32)	sofort	gelesen	28	59	0 	tot:1[Fahrt.Leute:Rueckreise=450@450]
+zeile	Fahrten	Methode	Verschiebe(Fahrt,DateOnly,Nullable<Int32>)	sofort	nicht aufgerufen
+zeile	Fahrten	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Fahrtkasse	Speicher	Beitrag	sofort	gelesen	40	30	0 	tot:1[Beitrag.Key=26]; rente:1[Beitrag.Key=118]
+zeile	Fahrtkasse	Speicher	Genauer	sofort	leer	40	0	0 	
+zeile	Fahrtkasse	Speicher	Gezahlt	sofort	gelesen	40	129	0 	tot:2[Gezahlt.Key=68,Gezahlt.Key=450]; rente:2[Gezahlt.Value.Item1=40,Gezahlt.Value.Item1=58]
+zeile	Fahrtkasse	Speicher	AusVertrag	sofort	gelesen	40	6	0 	
+zeile	Fahrtkasse	Speicher	Topf	sofort	gelesen	40	23	0 	
+zeile	Fahrtkasse	Methode	Schreibe()	sofort	keine Person drin	40	0	0 	
+zeile	Fernausgang	Speicher	<Ereignisse>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Oben	sofort	gelesen	6	2	0 	
+zeile	Fernausgang	Speicher	Durch	sofort	gelesen	6	2	0 	
+zeile	Fernausgang	Speicher	<Gelernt>k__BackingField	sofort	gelesen	6	7	0 	
+zeile	Fernausgang	Speicher	<Folgen>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	SahAlles	sofort	gelesen	6	4	0 	
+zeile	Fernausgang	Speicher	<Rettung>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Haken	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Seile	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Lager	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	<Anlaesse>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernausgang	Speicher	<Lawinen>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Ereignisse	sofort	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Gelernt	sofort	gelesen	6	7	0 	
+zeile	Fernausgang	Eigenschaft	Folgen	sofort	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Rettung	sofort	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Anlaesse	sofort	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Lawinen	sofort	leer	6	0	0 	
+zeile	Fernausgang	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Fernfahrt	Speicher	<Leute>k__BackingField	sofort	gelesen	6	14	0 	
+zeile	Fernfahrt	Speicher	<Koerper>k__BackingField	sofort	gelesen	6	9	0 	
+zeile	Fernfahrt	Speicher	<Geuebt>k__BackingField	sofort	leer	6	0	0 	
+zeile	Fernfahrt	Speicher	<Gewicht>k__BackingField	sofort	keine Person drin	6	0	0 	
+zeile	Fernfahrt	Eigenschaft	Leute	sofort	gelesen	6	14	0 	
+zeile	Fernfahrt	Eigenschaft	Koerper	sofort	gelesen	6	9	0 	
+zeile	Fernfahrt	Eigenschaft	Geuebt	sofort	leer	6	0	0 	
+zeile	Fernfahrt	Eigenschaft	Gewicht	sofort	keine Person drin	6	0	0 	
+zeile	Fernfahrt	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Ferngegend	Speicher	<Liste>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Ferngegend	Eigenschaft	Liste	sofort	keine Person drin	40	0	0 	
+zeile	Fernregeln	Speicher	_tag	sofort	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_last	sofort	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_hoehe	sofort	gelesen	4	24	0 	
+zeile	Fernregeln	Speicher	_nacht	sofort	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_flascheErst	sofort	keine Person drin	4	0	0 	
+zeile	Fernregeln	Methode	Gelernt(Tourverlauf,Gelaende,IReadOnlyList<Mitglied>,Int32,Func<Int32,Boolean>,Int32)	sofort	nicht aufgerufen
+zeile	Fernthema	Speicher	_wetterDa	sofort	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_fahrten	sofort	gelesen	1	12	0 	
+zeile	Fernthema	Speicher	_gegenden	sofort	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_bestzeit	sofort	gelesen	1	1434	0 	tot:35[_bestzeit.Value=142,_bestzeit.Key=14,_bestzeit.Value=89]; rente:25[_bestzeit.Key=16,_bestzeit.Key=28,_bestzeit.Key=40]
+zeile	Fernthema	Speicher	_packt	sofort	gelesen	1	5348	0 	
+zeile	Fernthema	Speicher	_koepfe	sofort	leer	1	0	0 	
+zeile	Fernthema	Speicher	_namen	sofort	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_nummer	sofort	gelesen	1	817	0 	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40]
+zeile	Fernthema	Methode	Routen(String)	sofort	keine Person drin	14	0	0 	
+zeile	Fernthema	Methode	Koerper(IEnumerable<Int32>)	sofort	nicht aufgerufen
+zeile	Fernthema	Methode	AufDieKarte()	sofort	leer	1	0	0 	
+zeile	Fernthema	Methode	Eroeffnet(Gelaende)	sofort	nicht aufgerufen
+zeile	Fernthema	Methode	SeitenNachSicht(String)	sofort	keine Person drin	14	0	0 	
+zeile	Fernthema	Methode	Packt(String,String,Int32,Int32,DateOnly)	sofort	leer	300	0	0 	
+zeile	Fragen	Speicher	_offen	sofort	leer	1	0	0 	
+zeile	Fragen	Speicher	_tun	sofort	keine Person drin	1	0	0 	
+zeile	Fragen	Eigenschaft	Offen	sofort	leer	1	0	0 	
+zeile	Fragen	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Freizeit	Speicher	Urlaub	sofort	gelesen	40	14	0 	
+zeile	Freizeit	Methode	Schreibe()	sofort	keine Person drin	40	0	0 	
+zeile	Geberangabe	Speicher	<Laender>k__BackingField	sofort	leer	40	0	0 	
+zeile	Geberangabe	Eigenschaft	Laender	sofort	leer	40	0	0 	
+zeile	Gefahrenregeln	Speicher	<JeWoche>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Speicher	<Davon>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Eigenschaft	JeWoche	sofort	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Eigenschaft	Davon	sofort	keine Person drin	1	0	0 	
+zeile	Geheimnis	Speicher	<Mitwisser>k__BackingField	sofort	leer	2	0	0 	
+zeile	Geheimnis	Speicher	<Glaeubige>k__BackingField	sofort	leer	2	0	0 	
+zeile	Geheimnis	Eigenschaft	Mitwisser	sofort	leer	2	0	0 	
+zeile	Geheimnis	Eigenschaft	Glaeubige	sofort	leer	2	0	0 	
+zeile	Geldregeln	Speicher	_ortLand	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ortLage	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ddr	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_lohnjahre	sofort	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_stufen	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_stufe	sofort	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_jahre	sofort	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_urlaub	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_urlaubAnteil	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_saison	sofort	gelesen	1	16	0 	
+zeile	Geldregeln	Speicher	_saisonOrt	sofort	gelesen	1	77	0 	
+zeile	Geldregeln	Speicher	_fuehrerstufen	sofort	gelesen	1	12	0 	rente:1[_fuehrerstufen.Item2=100]
+zeile	Geldregeln	Speicher	_fuehrertage	sofort	gelesen	1	13	0 	
+zeile	Geldregeln	Speicher	_fuehrerKann	sofort	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_zug	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	Plus267	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	Minus267	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_nah	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_marktjahre	sofort	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_markt	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_marktregion	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_gebrauchtNur	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bilderAlpenUsa	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bilderHimalaya	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	<Geber>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_geber	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bergwert	sofort	gelesen	1	3001	0 	rente:1[_bergwert.Value=100]
+zeile	Geldregeln	Speicher	<MagKeineAuftritte>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_miete	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_halten	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_erholung	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_food	sofort	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_campingNur	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_lebtLieber	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_wohnPlus	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_wohnMinus	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ortsfaktor	sofort	gelesen	1	141	0 	tot:11[_ortsfaktor.Key=14,_ortsfaktor.Key=26,_ortsfaktor.Key=35]; rente:7[_ortsfaktor.Key=16,_ortsfaktor.Key=28,_ortsfaktor.Key=40]
+zeile	Geldregeln	Eigenschaft	FuehrerKann	sofort	gelesen	1	7	0 	
+zeile	Geldregeln	Eigenschaft	Geber	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Eigenschaft	MagKeineAuftritte	sofort	keine Person drin	1	0	0 	
+zeile	Geldregeln	Eigenschaft	Laufzeiten	sofort	gelesen	1	4	0 	
+zeile	Geldregeln	Methode	Angebote(String,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Geldregeln	Methode	Bestellbar(Int32,Boolean)	sofort	leer	56	0	0 	
+zeile	Geldregeln	Methode	Braucht(Double,Int32,Int32,Double,Boolean,Double,Int32)	sofort	nicht aufgerufen
+zeile	Geldstand	Speicher	Gelernt	sofort	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Frei	sofort	gelesen	40	78	0 	
+zeile	Geldstand	Speicher	UrlaubWeg	sofort	gelesen	40	26	0 	
+zeile	Geldstand	Speicher	Fehlt	sofort	gelesen	40	12	0 	
+zeile	Geldstand	Speicher	Sachen	sofort	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Bilder	sofort	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Kredite	sofort	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Versichert	sofort	gelesen	40	9	0 	
+zeile	Geldstand	Speicher	Rettungen	sofort	leer	40	0	0 	
+zeile	Geldstand	Speicher	Unterwegs	sofort	leer	40	0	0 	
+zeile	Geldstand	Methode	Schreibe()	sofort	keine Person drin	40	0	0 	
+zeile	Geldthema	Speicher	_ratNein	sofort	leer	1	0	0 	
+zeile	Geldthema	Speicher	_kassen	sofort	gelesen	1	41	0 	
+zeile	Geldthema	Speicher	_fuehrziele	sofort	keine Person drin	1	0	0 	
+zeile	Geldthema	Speicher	_vertraege	sofort	gelesen	1	94	0 	tot:4[_vertraege.Key=14,_vertraege.Key=127,_vertraege.Key=137]; rente:6[_vertraege.Key=16,_vertraege.Key=138,Vertrag.Wer=72]
+zeile	Geldthema	Speicher	_vertragVon	sofort	gelesen	1	38	0 	rente:3[_vertragVon.Key=138,_vertragVon.Key=72,_vertragVon.Key=100]
+zeile	Geldthema	Speicher	_geberkasse	sofort	gelesen	1	39	0 	
+zeile	Geldthema	Speicher	_buchungen	sofort	keine Person drin	1	0	0 	
+zeile	Geldthema	Speicher	_medien	sofort	gelesen	1	81	0 	rente:2[Medienvertrag.Wer=110,Medienvertrag.Wer=28]
+zeile	Geldthema	Speicher	_rechte	sofort	gelesen	1	291	0 	rente:5[_rechte.Key=28,Tourrechte.Leiter=100,Tourrechte.Leiter=123]
+zeile	Geldthema	Speicher	_geld	sofort	leer	1	0	0 	
+zeile	Geldthema	Methode	Ausruestung(Int32)	sofort	keine Person drin	22	0	6 KeyNotFoundException	
+zeile	Geldthema	Methode	Markt(Int32,String)	sofort	keine Person drin	300	0	0 	
+zeile	Geldthema	Methode	Bestellbar(Int32,Boolean)	sofort	keine Person drin	56	0	0 	
+zeile	Geldthema	Methode	KaufeFehlendes(Int32,IReadOnlyList<String>)	sofort	nicht aufgerufen
+zeile	Geldthema	Methode	Braucht(Int32,String,String,Fahrtart)	sofort	keine Person drin	300	0	0 	
+zeile	Geldthema	Methode	JobsHier(Boolean)	sofort	keine Person drin	2	0	0 	
+zeile	Geldthema	Methode	Teile(Fahrt,Fahrtkasse)	sofort	gelesen	48	400	0 	
+zeile	Geldthema	Methode	Fuehrziele(String)	sofort	keine Person drin	14	0	0 	
+zeile	Geldthema	Methode	AlleGeber(Int32)	sofort	leer	28	0	0 	
+zeile	Geldthema	Methode	VertraegeVon(Int32)	sofort	gelesen	28	7	0 	
+zeile	Geldthema	Methode	Vertraege(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Geldthema	Methode	Buchungen(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Geldthema	Methode	Kreditrahmen(Int32)	sofort	keine Person drin	22	0	6 KeyNotFoundException	
+zeile	Geldthema	Methode	Medienvertraege(Int32)	sofort	gelesen	28	4	0 	
+zeile	Gesundheit	Speicher	Leiden	sofort	leer	40	0	0 	
+zeile	Gesundheit	Speicher	Dauer	sofort	keine Person drin	40	0	0 	
+zeile	Hochpunkt	Speicher	Wer	sofort	leer	40	0	0 	
+zeile	Jahreszeiten	Speicher	_monate	sofort	keine Person drin	1	0	0 	
+zeile	Jahreszeiten	Speicher	_winter	sofort	gelesen	1	4	0 	
+zeile	Kalender	Speicher	_taten	sofort	keine Person drin	1	0	0 	
+zeile	Kalender	Speicher	_woche	sofort	keine Person drin	1	0	0 	
+zeile	Kalender	Speicher	_tage	sofort	leer	1	0	0 	
+zeile	Kalender	Speicher	_termine	sofort	leer	1	0	0 	
+zeile	Kalender	Speicher	_aus	sofort	leer	1	0	0 	
+zeile	Kalender	Eigenschaft	Angebot	sofort	keine Person drin	1	0	0 	
+zeile	Kalender	Eigenschaft	Woche	sofort	keine Person drin	1	0	0 	
+zeile	Kalender	Eigenschaft	Termine	sofort	leer	1	0	0 	
+zeile	Kalender	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Karriereregeln	Speicher	_laender	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	_berufe	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	<Wochenplan>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	<Figuren>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Wochenplan	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Figuren	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Berufe	sofort	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Methode	Expeditionsberge(JsonElement,JsonElement)	sofort	nicht aufgerufen
+zeile	Karrierewelt	Speicher	<Themen>k__BackingField	sofort	gelesen	1	2	0 	
+zeile	Karrierewelt	Speicher	_halte	sofort	gelesen	1	4	0 	tot:4[Halt.Wer=74,Halt.Wer=356,Halt.Wer=450]
+zeile	Karrierewelt	Eigenschaft	Themen	sofort	gelesen	1	2	0 	
+zeile	Karrierewelt	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Kartenstueck	Speicher	<Ziele>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Speicher	<Nachbarn>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Eigenschaft	Ziele	sofort	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Eigenschaft	Nachbarn	sofort	keine Person drin	40	0	0 	
+zeile	Kennungen	Speicher	_namen	sofort	keine Person drin	1	0	0 	
+zeile	Kennungen	Speicher	_nummer	sofort	gelesen	1	2167	0 	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40]
+zeile	Kennungen	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Kopf	Speicher	<Ziele>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Kopf	Eigenschaft	Ziele	sofort	keine Person drin	40	0	0 	
+zeile	Kredit	Methode	Schreibe()	sofort	keine Person drin	40	0	0 	
+zeile	Landzeile	Speicher	<Saison>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Landzeile	Eigenschaft	Saison	sofort	keine Person drin	40	0	0 	
+zeile	Leben	Speicher	Fort	sofort	gelesen	40	5	0 	
+zeile	Leben	Speicher	Kinder	sofort	gelesen	40	27	0 	
+zeile	Leben	Speicher	WirdKind	sofort	gelesen	40	32	0 	
+zeile	Leben	Speicher	Weg	sofort	gelesen	40	370	0 	rente:3[Weg=16,Weg=47,Weg=100]; tot:1[Weg=14]
+zeile	Lehrer	Speicher	Mentoren	sofort	gelesen	36	36	0 	rente:3[Mentoren=72,Mentoren=128,Mentoren=16]; tot:5[Mentoren=137,Mentoren=26,Mentoren=132]
+zeile	Lernstand	Speicher	Rest	sofort	keine Person drin	40	0	0 	
+zeile	Lernstand	Speicher	Form	sofort	keine Person drin	40	0	0 	
+zeile	Leuteregeln	Speicher	_noetig	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_talent	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_passung	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_daheim	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_eisMonate	sofort	gelesen	1	5	0 	
+zeile	Leuteregeln	Speicher	_rostet	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_hoechstensWeg	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_trainingImJahr	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_bergtageImJahr	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_schwerer	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_teile	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_jeBergtag	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_hoechstensSchwer	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_arbeit	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Laender>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_start	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_punkte	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_punktzahlen	sofort	gelesen	1	8	0 	tot:1[_punktzahlen=14]; rente:2[_punktzahlen=40,_punktzahlen=100]
+zeile	Leuteregeln	Speicher	_gruppen	sofort	gelesen	1	8	0 	tot:1[_gruppen.Item2=26]
+zeile	Leuteregeln	Speicher	_alterStart	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_alterNeu	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Fest>k__BackingField	sofort	gelesen	1	8	0 	
+zeile	Leuteregeln	Speicher	<ImWechsel>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Herkunft>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_passt	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_gegen	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_ost	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_ostOrte	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Laender	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Fest	sofort	gelesen	1	8	0 	
+zeile	Leuteregeln	Eigenschaft	ImWechsel	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Herkunft	sofort	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Methode	Arbeit(String)	sofort	leer	14	0	0 	
+zeile	Leuteregeln	Methode	PasstZu(Byte)	sofort	nicht aufgerufen
+zeile	Leutethema	Speicher	_startfahrten	sofort	gelesen	1	57	0 	tot:2[_startfahrten.Key=14,Startexpedition.Nummer=14]; rente:2[_startfahrten.Key=16,Startexpedition.Nummer=16]
+zeile	Leutethema	Speicher	_kinder	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_fruehereTouren	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_geuebt	sofort	gelesen	1	350	0 	rente:15[_geuebt.Key=16,_geuebt.Key=28,_geuebt.Key=40]
+zeile	Leutethema	Speicher	_ersetzt	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_verwandt	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_person	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_lern	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_krank	sofort	leer	1	0	0 	
+zeile	Leutethema	Speicher	_anOrt	sofort	gelesen	1	445	0 	rente:18[_anOrt.Value=413,_anOrt.Value=452,_anOrt.Value=128]
+zeile	Leutethema	Speicher	_alle	sofort	gelesen	1	445	0 	rente:18[_alle=16,_alle=28,_alle=40]
+zeile	Leutethema	Eigenschaft	Stufen	sofort	gelesen	1	5	0 	
+zeile	Leutethema	Eigenschaft	Wohnorte	sofort	keine Person drin	1	0	0 	
+zeile	Leutethema	Methode	Arbeitstage(Int32,Int32)	sofort	gelesen	160	112	140 KeyNotFoundException	tot:5[Arbeitstage(Int32,Int32).Value=52@1,Arbeitstage(Int32,Int32).Value=52@413,Arbeitstage(Int32,Int32).Value=137@413]; rente:5[Arbeitstage(Int32,Int32).Value=28@1,Arbeitstage(Int32,Int32).Value=205@413,Arbeitstage(Int32,Int32).Value=28@413]
+zeile	Leutethema	Methode	Nachbarn(String)	sofort	gelesen	14	168	0 	rente:10[Nachbarn(String)=413,Nachbarn(String)=452,Nachbarn(String)=128]
+zeile	Leutethema	Methode	Dauerschaeden(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Leutethema	Methode	Kindernamen(Int32,Int32)	sofort	leer	300	0	0 	
+zeile	Leutethema	Methode	MentorenAmAnfang(Int32)	sofort	leer	28	0	0 	
+zeile	Leutethema	Methode	OffeneStellen()	sofort	keine Person drin	1	0	0 	
+zeile	Leutethema	Methode	Vorgeschichte(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Leutethema	Methode	Eltern(Int32)	sofort	leer	28	0	0 	
+zeile	Lustregeln	Speicher	_alter	sofort	gelesen	1	14	0 	tot:2[_alter.Item1=35,_alter.Item1=45]; rente:1[_alter.Item1=40]
+zeile	Lustregeln	Speicher	_zuege	sofort	gelesen	1	11	0 	
+zeile	Lustregeln	Speicher	_ziele	sofort	gelesen	1	54	0 	tot:3[_ziele.Item1=106,_ziele.Item1=122,_ziele.Item1=142]; rente:1[_ziele.Item1=128]
+zeile	Marktregeln	Speicher	<MagNicht>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	<Plus>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	<Minus>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	_ankommen	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	_lesungen	sofort	gelesen	1	8	0 	
+zeile	Marktregeln	Eigenschaft	MagNicht	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Eigenschaft	Plus	sofort	keine Person drin	1	0	0 	
+zeile	Marktregeln	Eigenschaft	Minus	sofort	keine Person drin	1	0	0 	
+zeile	Medienvertrag	Methode	Schreibe()	sofort	keine Person drin	27	0	0 	
+zeile	Messung	Speicher	_zeit	sofort	leer	1	0	0 	
+zeile	Messung	Eigenschaft	Zeiten	sofort	leer	1	0	0 	
+zeile	Name	Speicher	<Taten>k__BackingField	sofort	gelesen	40	1022	0 	
+zeile	Name	Speicher	<Alt>k__BackingField	sofort	gelesen	40	191	0 	
+zeile	Name	Speicher	<Sammelt>k__BackingField	sofort	gelesen	40	205	0 	tot:4[<Sammelt>k__BackingField.Key=14,<Sammelt>k__BackingField.Key=26,<Sammelt>k__BackingField.Key=62]; rente:5[<Sammelt>k__BackingField.Key=58,<Sammelt>k__BackingField.Key=63,<Sammelt>k__BackingField.Key=40]
+zeile	Name	Speicher	<Voll>k__BackingField	sofort	gelesen	40	8	0 	
+zeile	Name	Eigenschaft	Taten	sofort	gelesen	40	1022	0 	
+zeile	Name	Eigenschaft	Alt	sofort	gelesen	40	191	0 	
+zeile	Name	Eigenschaft	Sammelt	sofort	gelesen	40	205	0 	tot:4[Sammelt.Key=14,Sammelt.Key=26,Sammelt.Key=62]; rente:5[Sammelt.Key=58,Sammelt.Key=63,Sammelt.Key=40]
+zeile	Name	Eigenschaft	Voll	sofort	gelesen	40	8	0 	
+zeile	Name	Eigenschaft	Karriere	sofort	gelesen	40	400	0 	
+zeile	Niederlagen	Speicher	Liste	sofort	gelesen	40	456	0 	rente:6[Liste.Item1=110,Liste.Item1=16,Liste.Item1=72]; tot:13[Liste.Item1=14,Liste.Item1=94,Liste.Item1=106]
+zeile	Orte	Speicher	_nr	sofort	gelesen	1	249	0 	tot:22[_nr.Value=14,_nr.Value=26,_nr.Value=35]; rente:16[_nr.Value=16,_nr.Value=28,_nr.Value=40]
+zeile	Orte	Speicher	_orte	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_laender	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_km	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_nah	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	<Alle>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Eigenschaft	Alle	sofort	keine Person drin	1	0	0 	
+zeile	Orte	Methode	Nahe(String)	sofort	keine Person drin	14	0	0 	
+zeile	Orte	Methode	LaenderVon(String)	sofort	keine Person drin	14	0	0 	
+zeile	Planungsregeln	Speicher	<Ziele>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_ziel	sofort	gelesen	1	173	0 	tot:22[_ziel.Key=14,_ziel.Key=26,_ziel.Key=35]; rente:14[_ziel.Key=16,_ziel.Key=28,_ziel.Key=40]
+zeile	Planungsregeln	Speicher	_berg	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_nachNr	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_wort	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_famWeniger	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_wochenenden	sofort	gelesen	1	3	0 	
+zeile	Planungsregeln	Speicher	_touren	sofort	gelesen	1	3	0 	
+zeile	Planungsregeln	Speicher	_hoeheFrueher	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_passt	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_hoeheBraucht	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_hoeheDazu	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_zielGrenze	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_ohnePlanB	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lebenJahre	sofort	gelesen	1	6	0 	
+zeile	Planungsregeln	Speicher	_lebenMal	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lebenLand	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lohnMal	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_gefahrPunkte	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Eigenschaft	Ziele	sofort	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Eigenschaft	Berge	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_landsleute	sofort	gelesen	1	445	0 	rente:18[_landsleute.Value=53,_landsleute.Value=413,_landsleute.Value=452]
+zeile	Planungsthema	Speicher	_routen	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_mitBlatt	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_bekannte	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_tourtage	sofort	gelesen	1	2515	0 	
+zeile	Planungsthema	Speicher	_weit	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_wochenende	sofort	gelesen	1	1312	0 	
+zeile	Planungsthema	Speicher	_bericht	sofort	gelesen	1	4	0 	
+zeile	Planungsthema	Speicher	_orte	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_kopf	sofort	gelesen	1	445	0 	rente:18[_kopf.Key=16,_kopf.Key=28,_kopf.Key=40]
+zeile	Planungsthema	Speicher	_alsErster	sofort	leer	1	0	0 	
+zeile	Planungsthema	Speicher	_gemerkt	sofort	gelesen	1	2367	0 	rente:14[_gemerkt.Value=16,_gemerkt.Value=40,_gemerkt.Value=58]
+zeile	Planungsthema	Speicher	_sucht	sofort	gelesen	1	52	0 	
+zeile	Planungsthema	Speicher	_fahrten	sofort	gelesen	1	29	0 	
+zeile	Planungsthema	Speicher	_kandidaten	sofort	gelesen	1	138	0 	tot:17[_kandidaten.Key=14,_kandidaten.Key=26,_kandidaten.Key=35]; rente:12[_kandidaten.Key=16,_kandidaten.Key=28,_kandidaten.Key=40]
+zeile	Planungsthema	Speicher	_traum1963	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_startansehen	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_namens	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_kontinent	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_stil	sofort	gelesen	1	7	0 	
+zeile	Planungsthema	Speicher	_letzte	sofort	gelesen	1	176	0 	tot:3[_letzte.Key=74,_letzte.Key=117,_letzte.Key=99]; rente:5[_letzte.Key=128,_letzte.Key=16,_letzte.Key=118]
+zeile	Planungsthema	Eigenschaft	MitBlatt	sofort	keine Person drin	1	0	0 	
+zeile	Planungsthema	Methode	WenFragen(Int32,String,String,DateOnly,DateOnly,Int32)	sofort	leer	300	0	0 	
+zeile	Planungsthema	Methode	ImWeg(Int32,DateOnly,DateOnly)	sofort	leer	28	0	0 	
+zeile	Planungsthema	Methode	Fragbare(Int32,String)	sofort	gelesen	300	9523	0 	rente:40[Fragbare(Int32,String)=413@1,Fragbare(Int32,String)=452@1,Fragbare(Int32,String)=110@74]; getrennt:3[Fragbare(Int32,String)=78@18,Fragbare(Int32,String)=18@78,Fragbare(Int32,String)=542@230]
+zeile	Planungsthema	Methode	ZieleDort(Int32,Denkstand,Planstand)	sofort	keine Person drin	300	0	0 	
+zeile	Planungsthema	Methode	WerKaemeMit(Int32,String,String,DateOnly,DateOnly)	sofort	gelesen	300	1008	0 	rente:2[Mitkommer.Wer=452@1,Mitkommer.Wer=413@1]
+zeile	Planungsthema	Methode	Routen(String)	sofort	keine Person drin	6	0	8 KeyNotFoundException	
+zeile	Planungsthema	Methode	Machbar(Denkstand,String)	sofort	keine Person drin	48	0	64 KeyNotFoundException	
+zeile	Planungsthema	Methode	Routen(Int32,String)	sofort	keine Person drin	300	0	0 	
+zeile	Planungsthema	Methode	Merkliste(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Jahresplan(Int32)	sofort	gelesen	28	59	0 	
+zeile	Planungsthema	Methode	WillFreund(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Traumrouten(Int32,Denkstand,Vorsatzstand,Zielangabe,UInt128)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Projekte(Int32,Denkstand,UInt128)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Tourziele(Int32,Denkstand,UInt128,Kraft&)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Wochenendziele(Int32)	sofort	gelesen	22	2853	6 KeyNotFoundException	
+zeile	Planungsthema	Methode	RundUm(String,Kletterart)	sofort	keine Person drin	56	0	0 	
+zeile	Planungsthema	Methode	Ungefaehrliche(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Vorschlaege(Int32,Int32)	sofort	leer	300	0	0 	
+zeile	Planungsthema	Methode	Ziele(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Zielstaende(Int32)	sofort	gelesen	28	47	0 	rente:4[Zielstand.Von=100@19,Zielstand.Von=100@18,Zielstand.Von=100@9]
+zeile	Planungsthema	Methode	Kandidaten(Zielangabe)	sofort	keine Person drin	8	0	0 	
+zeile	Planungsthema	Methode	Rivalen(Int32)	sofort	gelesen	28	1	0 	
+zeile	Planungsthema	Methode	Gescheiterte(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Erreichbar(Int32,Zielangabe,Nullable<DateOnly>)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Traeume(Int32,Denkstand,UInt128,Int32,Int32,Boolean)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Traumvorschlaege(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Landsleute(String)	sofort	gelesen	14	90	0 	rente:4[Landsleute(String)=63,Landsleute(String)=28,Landsleute(String)=110]
+zeile	Planungsthema	Methode	GutGenugFuer(IEnumerable<Int32>,String,String,DateOnly,DateOnly,Int32)	sofort	nicht aufgerufen
+zeile	Planungsthema	Methode	Traumberge(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Reiseregeln	Speicher	_jahre	sofort	gelesen	1	7	0 	
+zeile	Reiseregeln	Speicher	_orte	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_haefen	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_land	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_faehren	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_arm	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_suedasien	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_europa	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	<Fahrzeuge>k__BackingField	sofort	gelesen	1	9	0 	rente:1[<Fahrzeuge>k__BackingField.Value.Item2=40]
+zeile	Reiseregeln	Speicher	_tempo	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_flugMal	sofort	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Eigenschaft	Fahrzeuge	sofort	gelesen	1	9	0 	rente:1[Fahrzeuge.Value.Item2=40]
+zeile	Reiseregeln	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Rueckblick	Speicher	_zeilen	sofort	leer	1	0	0 	
+zeile	Rueckblick	Eigenschaft	Zeilen	sofort	leer	1	0	0 	
+zeile	Rueckblick	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Rufstand	Speicher	Ruecksichtslos	sofort	leer	40	0	0 	
+zeile	Rufstand	Speicher	Egoistisch	sofort	gelesen	40	16	0 	
+zeile	Ruhmregeln	Speicher	<Bekanntheiten>k__BackingField	sofort	gelesen	1	4	0 	rente:1[<Bekanntheiten>k__BackingField=100]
+zeile	Ruhmregeln	Speicher	<Listen>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<ListenMit>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<SammelFaktor>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<SammelStil>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<Start>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<ErfolgeAm>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_erfolge	sofort	gelesen	1	260	0 	
+zeile	Ruhmregeln	Speicher	_altrouten	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_erst	sofort	gelesen	1	846	0 	
+zeile	Ruhmregeln	Speicher	_tote	sofort	gelesen	1	179	0 	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100]
+zeile	Ruhmregeln	Speicher	_uebliche	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_zielVon	sofort	leer	1	0	0 	
+zeile	Ruhmregeln	Speicher	_versuch	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_abenteuer	sofort	gelesen	1	20	0 	
+zeile	Ruhmregeln	Speicher	<Achttausender>k__BackingField	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Bekanntheiten	sofort	gelesen	1	4	0 	rente:1[Bekanntheiten=100]
+zeile	Ruhmregeln	Eigenschaft	Listen	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	ListenMit	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	SammelFaktor	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	SammelStil	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Start	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	ErfolgeAm	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Achttausender	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Methode	Altrouten(String)	sofort	keine Person drin	14	0	0 	
+zeile	Ruhmregeln	Methode	Erfolge(String,Int32)	sofort	leer	300	0	0 	
+zeile	Ruhmregeln	Methode	ErfolgeVon(String)	sofort	leer	14	0	0 	
+zeile	Ruhmthema	Speicher	_bergNamen	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_touren	sofort	gelesen	1	16769	0 	rente:40[Toureintrag.Leiter=72,Toureintrag.Dabei=47,Toureintrag.Dabei=72]; tot:40[Toureintrag.Dabei=14,Toureintrag.Dabei=94,Toureintrag.Gipfelteam=14]
+zeile	Ruhmthema	Speicher	_chronik	sofort	gelesen	1	1226	0 	tot:17[Chronikeintrag.Wer=14,Chronikeintrag.Wer=94,Chronikeintrag.Wer=45]; rente:11[Chronikeintrag.Wer=16,Chronikeintrag.Wer=72,Chronikeintrag.Wer=128]
+zeile	Ruhmthema	Speicher	_tourenAm	sofort	gelesen	1	5147	0 	tot:25[_tourenAm.Value=117,_tourenAm.Value=147,_tourenAm.Value=14]; rente:18[_tourenAm.Value=118,_tourenAm.Value=194,_tourenAm.Value=16]
+zeile	Ruhmthema	Speicher	_chronikAm	sofort	gelesen	1	528	0 	tot:24[_chronikAm.Value=57,_chronikAm.Value=137,_chronikAm.Value=14]; rente:18[_chronikAm.Value=47,_chronikAm.Value=16,_chronikAm.Value=138]
+zeile	Ruhmthema	Speicher	_tourenVon	sofort	gelesen	1	12304	0 	rente:33[_tourenVon.Key=47,_tourenVon.Value=128,_tourenVon.Key=72]; tot:40[_tourenVon.Value=62,_tourenVon.Key=14,_tourenVon.Key=94]
+zeile	Ruhmthema	Speicher	_chronikVon	sofort	gelesen	1	1527	0 	tot:40[_chronikVon.Value=26,_chronikVon.Value=45,_chronikVon.Value=89]; rente:29[_chronikVon.Value=47,_chronikVon.Value=413,_chronikVon.Value=72]
+zeile	Ruhmthema	Speicher	_alter	sofort	gelesen	1	10	0 	
+zeile	Ruhmthema	Speicher	_nebenbei	sofort	gelesen	1	334	0 	
+zeile	Ruhmthema	Speicher	_kandidaten	sofort	gelesen	1	87	0 	tot:10[_kandidaten=14,_kandidaten=26,_kandidaten=35]; rente:8[_kandidaten=16,_kandidaten=40,_kandidaten=47]
+zeile	Ruhmthema	Speicher	_benannt	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_warum	sofort	gelesen	1	45	0 	
+zeile	Ruhmthema	Speicher	_geteilt	sofort	gelesen	1	2	0 	tot:1[_geteilt.Value=127]
+zeile	Ruhmthema	Speicher	_gegenRechte	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_geschichte	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_vonDamals	sofort	gelesen	1	161	0 	tot:22[_vonDamals.Value=14,_vonDamals.Value=26,_vonDamals.Value=35]; rente:14[_vonDamals.Value=16,_vonDamals.Value=28,_vonDamals.Value=40]
+zeile	Ruhmthema	Speicher	_kuerzel	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_routennamen	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_vermisst	sofort	gelesen	1	10	0 	
+zeile	Ruhmthema	Speicher	_totAmBerg	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_zuege	sofort	gelesen	1	433	0 	tot:23[_zuege.Key=142,_zuege.Key=147,_zuege.Key=152]; rente:2[_zuege.Key=138,_zuege.Key=63]
+zeile	Ruhmthema	Speicher	_halbrente	sofort	gelesen	1	59	0 	
+zeile	Ruhmthema	Speicher	_ereignisse	sofort	gelesen	1	77	0 	tot:25[Ereignis.Wer=45,Ereignis.Wer=122,Ereignis.Wer=74]; rente:18[Ereignis.Wer=413,Ereignis.Wer=452,Ereignis.Wer=16]
+zeile	Ruhmthema	Speicher	_zeitung	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_liegt	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_huerdeTour	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_huerdePerson	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_schnell	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_neuerungen	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_post	sofort	gelesen	1	12	0 	tot:1[Nachricht.VonWem=74]
+zeile	Ruhmthema	Speicher	_unterwegs	sofort	gelesen	1	1	0 	
+zeile	Ruhmthema	Speicher	_imKasten	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_freundeVon	sofort	gelesen	1	2	0 	tot:1[_freundeVon.Key=450]
+zeile	Ruhmthema	Speicher	_hinterlaesst	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_kinder	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_rivalen	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_mentoren	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_name	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_neu	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_neuAm	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_fern	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_fertig	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_drama	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_rettung	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_listenNeu	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_listenVoll	sofort	gelesen	1	3	0 	
+zeile	Ruhmthema	Speicher	_listenZeit	sofort	gelesen	1	1	0 	
+zeile	Ruhmthema	Speicher	_arbeit	sofort	gelesen	1	66	0 	rente:2[Arbeit.Wer=110,Arbeit.Wer=28]
+zeile	Ruhmthema	Speicher	_buecher	sofort	gelesen	1	400	0 	rente:5[Buchangabe.Wer=72,Buchangabe.Wer=28,Buchangabe.Wer=100]; tot:9[Buchangabe.Wer=35,Buchangabe.Wer=14,Buchangabe.Wer=94]
+zeile	Ruhmthema	Speicher	_lesungen	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_stoff	sofort	gelesen	1	1810	0 	tot:3[_stoff.Value=99,_stoff.Key=26,_stoff.Key=137]; rente:2[_stoff.Key=28,_stoff.Key=118]
+zeile	Ruhmthema	Speicher	_vorab	sofort	gelesen	1	8	0 	
+zeile	Ruhmthema	Speicher	_abende	sofort	gelesen	1	340	0 	rente:7[_abende.Value.Item2=40,_abende.Value.Item4=40,_abende.Key=28]
+zeile	Ruhmthema	Speicher	_imLager	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_berg	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_route	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_preisWeg	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_grenze	sofort	gelesen	1	2	0 	
+zeile	Ruhmthema	Speicher	_frauOben	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_everestLaender	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_verbindung	sofort	gelesen	1	33	0 	
+zeile	Ruhmthema	Speicher	_gerade	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	_bergNachName	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	HallOfFame	sofort	gelesen	1	91	0 	tot:7[Ehrenplatz.Nummer=137,Ehrenplatz.Nummer=142,Ehrenplatz.Nummer=147]; rente:3[Ehrenplatz.Nummer=138,Ehrenplatz.Nummer=63,Ehrenplatz.Nummer=28]
+zeile	Ruhmthema	Eigenschaft	Zeitung	sofort	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	Post	sofort	gelesen	1	12	0 	tot:1[Nachricht.VonWem=74]
+zeile	Ruhmthema	Eigenschaft	Nachfolger	sofort	leer	1	0	0 	
+zeile	Ruhmthema	Methode	Leistungen(Int32)	sofort	gelesen	28	596	0 	
+zeile	Ruhmthema	Methode	TourenIndex(Int32)	sofort	gelesen	28	1084	0 	tot:9[TourenIndex(Int32)=35@74,TourenIndex(Int32)=26@26,TourenIndex(Int32)=142@28]; rente:1[TourenIndex(Int32)=128@47]
+zeile	Ruhmthema	Methode	TourenVon(Int32)	sofort	gelesen	28	6680	0 	tot:40[Toureintrag.Dabei=450@1,Toureintrag.Gipfelteam=450@1,Toureintrag.Leiter=450@1]; rente:40[Toureintrag.Oben=110@74,Toureintrag.Gipfelteam=110@74,Toureintrag.Oben=58@356]; getrennt:10[Toureintrag.Leiter=78@18,Toureintrag.Oben=78@18,Toureintrag.Gipfelteam=78@18]
+zeile	Ruhmthema	Methode	TourenAm(String)	sofort	gelesen	14	558	0 	tot:21[Toureintrag.Leiter=62,Toureintrag.Dabei=62,Toureintrag.Dabei=57]; rente:11[Toureintrag.Dabei=58,Toureintrag.Gipfelteam=58,Toureintrag.Leiter=72]
+zeile	Ruhmthema	Methode	ChronikAm(String)	sofort	gelesen	14	52	0 	tot:4[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127,Chronikeintrag.Wer=14]; rente:2[Chronikeintrag.Wer=63,Chronikeintrag.Wer=16]
+zeile	Ruhmthema	Methode	ChronikVon(Int32)	sofort	gelesen	28	564	0 	tot:19[Chronikeintrag.Wer=68@74,Chronikeintrag.Wer=74@74,Chronikeintrag.Wer=450@450]; rente:16[Chronikeintrag.Wer=110@74,Chronikeintrag.Wer=16@14,Chronikeintrag.Wer=16@16]; getrennt:2[Chronikeintrag.Wer=78@18,Chronikeintrag.Wer=18@78]
+zeile	Ruhmthema	Methode	NochOffen(String,String)	sofort	keine Person drin	196	0	0 	
+zeile	Ruhmthema	Methode	AlteRouten(String)	sofort	leer	14	0	0 	
+zeile	Ruhmthema	Methode	NachIhmBenannt(Int32)	sofort	leer	28	0	0 	
+zeile	Ruhmthema	Methode	VonDamals()	sofort	gelesen	1	161	0 	tot:22[VonDamals().Value=14,VonDamals().Value=26,VonDamals().Value=35]; rente:14[VonDamals().Value=16,VonDamals().Value=28,VonDamals().Value=40]
+zeile	Ruhmthema	Methode	Geschichte(String)	sofort	gelesen	14	17	0 	tot:2[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127]; rente:1[Chronikeintrag.Wer=63]
+zeile	Ruhmthema	Methode	GeschichteVon(Int32)	sofort	gelesen	28	78	0 	tot:5[Chronikeintrag.Wer=14@14,Chronikeintrag.Wer=45@28,Chronikeintrag.Wer=99@4]; rente:7[Chronikeintrag.Wer=16@16,Chronikeintrag.Wer=28@28,Chronikeintrag.Wer=40@40]
+zeile	Ruhmthema	Methode	AlteErfolge(String)	sofort	leer	14	0	0 	
+zeile	Ruhmthema	Methode	Zuege(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Ruhmthema	Methode	NewsUeber(String)	sofort	gelesen	14	11	0 	tot:1[Zeitungsmeldung.Wer=122]
+zeile	Ruhmthema	Methode	Sammle(Name,String,String,Double,Int32,DateOnly)	sofort	nicht aufgerufen
+zeile	Ruhmthema	Methode	Sammlungen(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Ruhmthema	Methode	Davon(Int32,Int32)	sofort	gelesen	300	3	0 	
+zeile	Ruhmthema	Methode	Vermarktungswege(Int32)	sofort	gelesen	28	508	0 	
+zeile	Ruhmthema	Methode	Vermarktungsarbeiten(Int32)	sofort	gelesen	28	9	0 	
+zeile	Ruhmthema	Methode	Buecher(Int32)	sofort	gelesen	28	62	0 	tot:1[Buchangabe.Wer=14@14]; rente:2[Buchangabe.Wer=28@28,Buchangabe.Wer=47@47]
+zeile	Ruhmthema	Methode	Lesungen(Int32)	sofort	leer	28	0	0 	
+zeile	Ruhmthema	Methode	Rekorde(Bergangabe,String,String,Boolean,Boolean,Boolean,Int32,Boolean,Boolean,Int32,Double,Int32)	sofort	nicht aufgerufen
+zeile	Ruhmthema	Methode	Preise(Leistung,Boolean,Boolean)	sofort	nicht aufgerufen
+zeile	Ruhmthema	Methode	Kette(Leistung)	sofort	nicht aufgerufen
+zeile	Sammelliste	Speicher	<Ziele>k__BackingField	sofort	keine Person drin	6	0	0 	
+zeile	Sammelliste	Speicher	<Preise>k__BackingField	sofort	keine Person drin	6	0	0 	
+zeile	Sammelliste	Eigenschaft	Ziele	sofort	keine Person drin	6	0	0 	
+zeile	Sammelliste	Eigenschaft	Preise	sofort	keine Person drin	6	0	0 	
+zeile	Themenwahl	Speicher	_dazu	sofort	leer	1	0	0 	
+zeile	Themenwahl	Speicher	_statt	sofort	keine Person drin	1	0	0 	
+zeile	Toureintrag	Speicher	<Oben>k__BackingField	sofort	gelesen	40	48	0 	rente:5[<Oben>k__BackingField=16,<Oben>k__BackingField=47,<Oben>k__BackingField=72]; tot:2[<Oben>k__BackingField=45,<Oben>k__BackingField=26]
+zeile	Toureintrag	Speicher	<Dabei>k__BackingField	sofort	gelesen	40	56	0 	rente:3[<Dabei>k__BackingField=47,<Dabei>k__BackingField=72,<Dabei>k__BackingField=16]; tot:4[<Dabei>k__BackingField=14,<Dabei>k__BackingField=94,<Dabei>k__BackingField=106]
+zeile	Toureintrag	Speicher	<Tote>k__BackingField	sofort	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Gipfelteam>k__BackingField	sofort	gelesen	40	104	0 	rente:5[<Gipfelteam>k__BackingField=47,<Gipfelteam>k__BackingField=72,<Gipfelteam>k__BackingField=16]; tot:6[<Gipfelteam>k__BackingField=14,<Gipfelteam>k__BackingField=94,<Gipfelteam>k__BackingField=45]
+zeile	Toureintrag	Speicher	<Hochtraeger>k__BackingField	sofort	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Weitere>k__BackingField	sofort	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Gerettet>k__BackingField	sofort	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Retter>k__BackingField	sofort	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Oben	sofort	gelesen	40	48	0 	rente:5[Oben=16,Oben=47,Oben=72]; tot:2[Oben=45,Oben=26]
+zeile	Toureintrag	Eigenschaft	Dabei	sofort	gelesen	40	56	0 	rente:3[Dabei=47,Dabei=72,Dabei=16]; tot:4[Dabei=14,Dabei=94,Dabei=106]
+zeile	Toureintrag	Eigenschaft	Tote	sofort	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Gipfelteam	sofort	gelesen	40	104	0 	rente:5[Gipfelteam=47,Gipfelteam=72,Gipfelteam=16]; tot:6[Gipfelteam=14,Gipfelteam=94,Gipfelteam=45]
+zeile	Toureintrag	Eigenschaft	Hochtraeger	sofort	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Weitere	sofort	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Gerettet	sofort	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Retter	sofort	leer	40	0	0 	
+zeile	Toureintrag	Methode	Rollen(Int32)	sofort	keine Person drin	1120	0	0 	
+zeile	Tourstil	Speicher	<Weitere>k__BackingField	sofort	leer	4	0	0 	
+zeile	Tourstil	Eigenschaft	Weitere	sofort	leer	4	0	0 	
+zeile	Verschwiegen	Speicher	<Leute>k__BackingField	sofort	gelesen	1	6	0 	tot:1[<Leute>k__BackingField=14]
+zeile	Verschwiegen	Speicher	<Oben>k__BackingField	sofort	gelesen	1	4	0 	tot:1[<Oben>k__BackingField=14]
+zeile	Verschwiegen	Eigenschaft	Leute	sofort	gelesen	1	6	0 	tot:1[Leute=14]
+zeile	Verschwiegen	Eigenschaft	Oben	sofort	gelesen	1	4	0 	tot:1[Oben=14]
+zeile	Verteiler	Speicher	_hoerer	sofort	keine Person drin	1	0	0 	
+zeile	Verteiler	Speicher	_offen	sofort	leer	1	0	0 	
+zeile	Vertrag	Methode	Schreibe()	sofort	keine Person drin	40	0	0 	
+zeile	Vormerkliste	Speicher	_tage	sofort	gelesen	1	1066	0 	
+zeile	Vormerkliste	Speicher	_nachNr	sofort	gelesen	1	3001	0 	rente:18[Vormerkung.Wer=72,Vormerkung.Wer=16,Vormerkung.Wer=28]; tot:25[Vormerkung.Wer=14,Vormerkung.Wer=26,Vormerkung.Wer=35]
+zeile	Vormerkliste	Speicher	_tun	sofort	keine Person drin	1	0	0 	
+zeile	Vormerkliste	Methode	Fuer(Int32)	sofort	gelesen	28	217	0 	tot:6[Vormerkung.Wer=74@74,Vormerkung.Wer=356@356,Vormerkung.Wer=450@450]; rente:6[Vormerkung.Wer=413@413,Vormerkung.Wer=452@452,Vormerkung.Wer=16@16]
+zeile	Vormerkliste	Methode	Speichern()	sofort	nicht aufgerufen
+zeile	Vorsatzstand	Speicher	Geschafft	sofort	gelesen	40	127	0 	
+zeile	Wuerfler	Methode	Verteile(Zufall,String,NeuerKletterer,Int32,Int32,Talentstufe,Schwerpunkt,Vorgabe)	sofort	nicht aufgerufen
+zeile	Zeitthema	Speicher	_nahe	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_amBerg	sofort	gelesen	1	6	0 	
+zeile	Zeitthema	Speicher	_nachgeholt	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_neu	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_trifft	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_trifftAm	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_entfuehrt	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_vergeben	sofort	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_aufAchttausendern	sofort	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_angebote	sofort	gelesen	1	4462	0 	
+zeile	Zeitthema	Speicher	_nah	sofort	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_hoehenmeter	sofort	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_bleibt	sofort	gelesen	1	2	0 	rente:1[_bleibt.Key=47]
+zeile	Zeitthema	Methode	Bei(String)	sofort	gelesen	14	1	0 	
+zeile	Zeitthema	Methode	WerIstAm(String)	sofort	gelesen	14	3	0 	
+zeile	Zeitthema	Methode	VomKern(Fahrt)	sofort	leer	6	0	0 	
+zeile	Zeitthema	Methode	InDerNaehe()	sofort	leer	1	0	0 	
+zeile	Zeitthema	Methode	FuehrerInDerNaehe()	sofort	leer	1	0	0 	
+zeile	Zeitthema	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Zeitthema	Methode	Reisearten(Int32,String,DateOnly,Fahrzeug,Int32)	sofort	keine Person drin	300	0	0 	
+zeile	Zeitthema	Methode	Weiterreise(String,String,DateOnly)	sofort	keine Person drin	36	0	160 KeyNotFoundException	
+zeile	Zeitthema	Methode	ImUmkreis(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Zeitthema	Methode	Hausberge(Int32)	sofort	keine Person drin	28	0	0 	
+zeile	Zeitthema	Methode	GuteMonate(String)	sofort	gelesen	6	34	8 KeyNotFoundException	
+zeile	Zeitthema	Methode	Monatswerte(String)	sofort	gelesen	6	72	8 KeyNotFoundException	tot:4[Monatswerte(String)=74,Monatswerte(String)=81,Monatswerte(String)=94]; rente:5[Monatswerte(String)=58,Monatswerte(String)=100,Monatswerte(String)=53]
+zeile	Zeitungsausgabe	Speicher	<Meldungen>k__BackingField	sofort	gelesen	40	196	0 	tot:12[Zeitungsmeldung.Wer=356,Zeitungsmeldung.Wer=35,Zeitungsmeldung.Wer=74]; rente:9[Zeitungsmeldung.Wer=194,Zeitungsmeldung.Wer=100,Zeitungsmeldung.Wer=72]
+zeile	Zeitungsausgabe	Eigenschaft	Meldungen	sofort	gelesen	40	196	0 	tot:12[Zeitungsmeldung.Wer=356,Zeitungsmeldung.Wer=35,Zeitungsmeldung.Wer=74]; rente:9[Zeitungsmeldung.Wer=194,Zeitungsmeldung.Wer=100,Zeitungsmeldung.Wer=72]
+zeile	Zielregeln	Speicher	_prozent	sofort	gelesen	1	2220	0 	rente:8[_prozent.Value=100,_prozent.Value=58,_prozent.Value=16]; tot:13[_prozent.Value=14,_prozent.Value=57,_prozent.Value=89]
+zeile	Zielregeln	Speicher	_vonHand	sofort	gelesen	1	68	0 	
+zeile	Zielregeln	Speicher	_jeGebirge	sofort	gelesen	1	251	0 	tot:22[_jeGebirge.Key=14,_jeGebirge.Key=26,_jeGebirge.Key=35]; rente:16[_jeGebirge.Key=16,_jeGebirge.Key=28,_jeGebirge.Key=40]
+zeile	Zielregeln	Speicher	_lager	sofort	gelesen	1	96	0 	tot:6[_lager.Key=14,_lager.Key=74,_lager.Key=89]; rente:2[_lager.Key=194,_lager.Key=123]
+zeile	Zielregeln	Speicher	_stueck	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_stueckAn	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_unsicher	sofort	gelesen	1	32	0 	
+zeile	Zielregeln	Speicher	_zone	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_monate	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_basis	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_reserve	sofort	gelesen	1	354	0 	tot:1[_reserve.Value=14]
+zeile	Zielregeln	Eigenschaft	Stuecke	sofort	keine Person drin	1	0	0 	
+zeile	Zielregeln	Methode	AusWetter(String)	sofort	leer	0	0	14 KeyNotFoundException	
+zeile	Zielsuche	Speicher	<Berge>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Zielsuche	Speicher	<Wand>k__BackingField	sofort	keine Person drin	40	0	0 	
+zeile	Zielsuche	Speicher	<Abenteuer>k__BackingField	sofort	leer	40	0	0 	
+zeile	Zielsuche	Speicher	<Kleiner>k__BackingField	sofort	gelesen	40	2	0 	
+zeile	Zielsuche	Eigenschaft	Berge	sofort	keine Person drin	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Wand	sofort	keine Person drin	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Abenteuer	sofort	leer	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Kleiner	sofort	gelesen	40	2	0 	
+zeile	Zweisam	Speicher	Nein	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	Letzter	sofort	gelesen	1	5	0 	
+zeile	Zweisam	Speicher	Touren	sofort	gelesen	1	9	0 	
+zeile	Zweisam	Speicher	Gesagt	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	Bezahlt	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	Unklar	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	WegAerger	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	Geld	sofort	gelesen	1	6	0 	
+zeile	Zweisam	Speicher	Reisen	sofort	leer	1	0	0 	
+zeile	Zweisam	Speicher	Nur	sofort	leer	1	0	0 	
+zeile	Adressbuch	Speicher	Leute	nach 90 Tagen	gelesen	40	864	0 	rente:12[Kontakt.Wer=47,Kontakt.Wer=58,Kontakt.Wer=72]
+zeile	Alteintrag	Speicher	<Wer>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Alteintrag	Eigenschaft	Wer	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Altroute	Speicher	<Wer>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Altroute	Eigenschaft	Wer	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	345	0 	rente:14[_werte.Key=16,_werte.Key=47,_werte.Key=72]
+zeile	Angaben`1	Methode	Finde(Int32)	nach 90 Tagen	gelesen	28	716	0 	tot:14[Finde(Int32).Item1=26@413,Finde(Int32).Item1=117@28,Finde(Int32).Item1=26@28]; rente:9[Finde(Int32).Item1=194@28,Finde(Int32).Item1=138@40,Finde(Int32).Item1=63@47]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	902	0 	rente:23[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	451	0 	rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	224	0 	rente:11[_werte.Key=413,_werte.Key=40,_werte.Key=58]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	447	0 	rente:18[_werte.Key=47,_werte.Key=72,_werte.Key=16]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	217	0 	rente:12[_werte.Key=47,_werte.Key=72,_werte.Key=110]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	367	0 	rente:15[_werte.Key=47,_werte.Key=72,_werte.Key=16]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	902	0 	rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	338	0 	rente:13[_werte.Key=16,_werte.Key=47,_werte.Key=72]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	31	0 	
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	451	0 	rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Angaben`1	Speicher	_werte	nach 90 Tagen	gelesen	1	565	0 	tot:25[_werte.Key=14,_werte.Key=26,_werte.Key=35]; rente:18[_werte.Key=16,_werte.Key=28,_werte.Key=40]
+zeile	Angaben`1	Methode	MountainMaster.Kern.Karriere.IAngaben.Speichern()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Aufstellung	Speicher	<Hochtraeger>k__BackingField	nach 90 Tagen	gelesen	19	76	0 	
+zeile	Aufstellung	Eigenschaft	Hochtraeger	nach 90 Tagen	gelesen	19	76	0 	
+zeile	Bergflugregeln	Speicher	_jahre	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Bergflugregeln	Speicher	_klein	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergflugregeln	Speicher	_hub	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergflugregeln	Speicher	_antarktis	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Berginfo	Speicher	<Laender>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Berginfo	Eigenschaft	Laender	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergverzeichnis	Speicher	_nachId	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Speicher	_nachLand	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Speicher	<Alle>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Eigenschaft	Alle	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Bergverzeichnis	Methode	In(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Bergzustand	Speicher	<Begangen>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	<Stuecke>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Bergzustand	Speicher	Haken	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Seile	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Lager	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergzustand	Speicher	Spur	nach 90 Tagen	gelesen	40	2662	0 	
+zeile	Bergzustand	Speicher	Staende	nach 90 Tagen	gelesen	40	14	0 	
+zeile	Bergzustand	Eigenschaft	Begangen	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Bergzustand	Eigenschaft	Stuecke	nach 90 Tagen	leer	40	0	0 	
+zeile	Bergzustand	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Bestand	Speicher	_nachNummer	nach 90 Tagen	gelesen	1	1130	0 	tot:40[_nachNummer.Key=14,Mensch=14,_nachNummer.Key=26]; rente:36[_nachNummer.Key=16,Mensch=16,_nachNummer.Key=28]
+zeile	Bestand	Speicher	_lebende	nach 90 Tagen	gelesen	1	451	0 	rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Eigenschaft	Lebende	nach 90 Tagen	gelesen	1	451	0 	rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Eigenschaft	Alle	nach 90 Tagen	gelesen	1	565	0 	tot:25[Mensch=14,Mensch=26,Mensch=35]; rente:18[Mensch=16,Mensch=28,Mensch=40]
+zeile	Bestand	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsdaten	Speicher	_nachName	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_wesen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Stufen>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Schlechte>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<Spanne>k__BackingField	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	<HoechsteSchwere>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_passt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_gegen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_jePunkt	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_grenze	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_heiratMann	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_heiratFrau	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_nie	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_nieAberFest	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_vorher	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_kinder	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_trennt	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_wohnt	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Beziehungsdaten	Speicher	_wiederArbeit	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Beziehungsdaten	Speicher	_kinderzahl	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_kinderanteil	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_trenntMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_spaet	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_sonst	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF63	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF20	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM63	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM20	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufF	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_berufM	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_unternehmung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_unsportlich	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_schliessen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_wegMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_gefahr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_geld	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_hinhalten	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_latte	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Beziehungsdaten	Speicher	_willNach	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_latteFrau	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_eheTiefer	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_heiratMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_hinhaltenMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_spaeterDran	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_schwanger	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_weg	nach 90 Tagen	gelesen	1	3	0 	tot:1[_weg.Item1=14]
+zeile	Beziehungsdaten	Speicher	_sprachen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_tote	nach 90 Tagen	gelesen	1	179	0 	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100]
+zeile	Beziehungsdaten	Speicher	_bergwert	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	<ZielGewinn>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_ohneFlasche	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Speicher	_alpinstil	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Beziehungsdaten	Speicher	_frei	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Beziehungsdaten	Speicher	_trickSchwere	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_anstandMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_versuchungMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Speicher	_erkennt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Stufen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Schlechte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Spanne	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsdaten	Eigenschaft	HoechsteSchwere	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	Unternehmungen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Eigenschaft	ZielGewinn	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsdaten	Methode	Mal(JsonElement)	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsdaten	Methode	Charakter(Zufall,String,Schwerpunkt,Boolean)	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsthema	Speicher	_lagen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Speicher	_wieder	nach 90 Tagen	gelesen	1	3	0 	rente:1[_wieder=413]
+zeile	Beziehungsthema	Speicher	_kennt	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_verlor	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_ruf	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_paare	nach 90 Tagen	gelesen	1	3780	0 	rente:25[_paare.Key.Item1=28,_paare.Key.Item1=47,_paare.Key.Item2=72]
+zeile	Beziehungsthema	Speicher	_start	nach 90 Tagen	gelesen	1	10	0 	rente:1[_start.Item1=205]
+zeile	Beziehungsthema	Speicher	_leben	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_ehepaare	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_begleiter	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_geschafft	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Beziehungsthema	Speicher	_taten	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_lawinen	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_hinterblieben	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_falsch	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_mentor	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_schueler	nach 90 Tagen	gelesen	1	61	0 	rente:3[_schueler.Key=72,_schueler.Key=128,_schueler.Key=16]
+zeile	Beziehungsthema	Speicher	_fuersprache	nach 90 Tagen	gelesen	1	36	0 	
+zeile	Beziehungsthema	Speicher	_folgen	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_gelernt	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_liessZurueck	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_camper	nach 90 Tagen	gelesen	1	8	0 	rente:1[_camper=28]
+zeile	Beziehungsthema	Speicher	_amOrt	nach 90 Tagen	gelesen	1	451	0 	rente:18[_amOrt.Value=413,_amOrt.Value=452,_amOrt.Value=128]
+zeile	Beziehungsthema	Speicher	_dort	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_abgelehnt	nach 90 Tagen	leer	1	0	0 	
+zeile	Beziehungsthema	Speicher	_tagebuch	nach 90 Tagen	gelesen	1	67	0 	tot:3[Tagebuchzeile.Wer=356,Tagebuchzeile.Wer=74,Tagebuchzeile.Wer=450]; rente:2[Tagebuchzeile.Wer=452,Tagebuchzeile.Wer=413]
+zeile	Beziehungsthema	Speicher	_geheim	nach 90 Tagen	gelesen	1	3	0 	fahrtab:1[Geheimnis.Fahrt=5541]
+zeile	Beziehungsthema	Speicher	_kenntPlan	nach 90 Tagen	gelesen	1	1131	0 	rente:20[_kenntPlan.Item1=40,_kenntPlan.Item2=72,_kenntPlan.Item2=205]
+zeile	Beziehungsthema	Speicher	_streitAm	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Eigenschaft	Lagen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Beziehungsthema	Eigenschaft	Tagebuch	nach 90 Tagen	gelesen	1	67	0 	tot:3[Tagebuchzeile.Wer=356,Tagebuchzeile.Wer=74,Tagebuchzeile.Wer=450]; rente:2[Tagebuchzeile.Wer=452,Tagebuchzeile.Wer=413]
+zeile	Beziehungsthema	Methode	Bekannte(Int32)	nach 90 Tagen	gelesen	28	427	0 	rente:33[Bekannte(Int32)=413@1,Bekannte(Int32)=452@1,Bekannte(Int32)=47@16]; getrennt:4[Bekannte(Int32)=78@18,Bekannte(Int32)=18@78,Bekannte(Int32)=542@230]
+zeile	Beziehungsthema	Methode	Freunde(Int32,Freundschaft)	nach 90 Tagen	gelesen	140	1000	0 	rente:33[Freunde(Int32,Freundschaft)=413@1,Freunde(Int32,Freundschaft)=452@1,Freunde(Int32,Freundschaft)=47@16]; getrennt:4[Freunde(Int32,Freundschaft)=78@18,Freunde(Int32,Freundschaft)=18@78,Freunde(Int32,Freundschaft)=542@230]
+zeile	Beziehungsthema	Methode	GemeinsamMoeglich(IEnumerable<Int32>,Int32,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsthema	Methode	KinderVon(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Beziehungsthema	Methode	KenntZuege(Int32,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Beziehungsthema	Methode	Angehoerige(Int32)	nach 90 Tagen	gelesen	28	3	0 	getrennt:2[Angehoerige(Int32)=78@18,Angehoerige(Int32)=18@78]
+zeile	Beziehungsthema	Methode	Tote(LawineAmBerg)	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsthema	Methode	ZuHause(LawineAmBerg)	nach 90 Tagen	nicht aufgerufen
+zeile	Beziehungsthema	Methode	Mentoren(Int32)	nach 90 Tagen	gelesen	28	1	0 	
+zeile	Beziehungsthema	Methode	Schuetzlinge(Int32)	nach 90 Tagen	gelesen	28	4	0 	
+zeile	Beziehungsthema	Methode	KamVor(Int32)	nach 90 Tagen	gelesen	28	84	0 	
+zeile	Beziehungsthema	Methode	InDerGegend(Int32)	nach 90 Tagen	gelesen	28	1030	0 	rente:40[InDerGegend(Int32)=413@1,InDerGegend(Int32)=452@1,InDerGegend(Int32)=63@74]; getrennt:4[InDerGegend(Int32)=78@18,InDerGegend(Int32)=18@78,InDerGegend(Int32)=542@230]
+zeile	Beziehungsthema	Methode	Zugnamen(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Beziehungsthema	Methode	Rivalen(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Beziehungsthema	Methode	InWorten(Int32,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Blattregal	Speicher	_roh	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_kopf	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_karteVon	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	_offen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Blattregal	Speicher	<Kaputt>k__BackingField	nach 90 Tagen	leer	1	0	0 	
+zeile	Blattregal	Eigenschaft	Kaputt	nach 90 Tagen	leer	1	0	0 	
+zeile	Blattregal	Eigenschaft	Karten	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Chronikeintrag	Speicher	<Wer>k__BackingField	nach 90 Tagen	gelesen	40	115	0 	tot:6[<Wer>k__BackingField=14,<Wer>k__BackingField=94,<Wer>k__BackingField=45]; rente:5[<Wer>k__BackingField=16,<Wer>k__BackingField=72,<Wer>k__BackingField=128]
+zeile	Chronikeintrag	Eigenschaft	Wer	nach 90 Tagen	gelesen	40	115	0 	tot:6[Wer=14,Wer=94,Wer=45]; rente:5[Wer=16,Wer=72,Wer=128]
+zeile	Denkstand	Speicher	Kleine	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Denkstand	Speicher	Plaene	nach 90 Tagen	gelesen	40	133	0 	
+zeile	Denkstand	Speicher	Merkliste	nach 90 Tagen	gelesen	40	281	0 	
+zeile	Denkstand	Speicher	Oben	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Denkstand	Methode	Schreibe(Func<String,Int32>)	nach 90 Tagen	nicht aufgerufen
+zeile	Ereignis	Speicher	<Wer>k__BackingField	nach 90 Tagen	gelesen	25	50	0 	rente:1[<Wer>k__BackingField=28]
+zeile	Ereignis	Eigenschaft	Wer	nach 90 Tagen	gelesen	25	50	0 	rente:1[Wer=28]
+zeile	Erstbegehung	Speicher	<Leute>k__BackingField	nach 90 Tagen	gelesen	40	90	0 	rente:6[<Leute>k__BackingField=128,<Leute>k__BackingField=72,<Leute>k__BackingField=47]; tot:7[<Leute>k__BackingField=74,<Leute>k__BackingField=94,<Leute>k__BackingField=35]
+zeile	Erstbegehung	Eigenschaft	Leute	nach 90 Tagen	gelesen	40	90	0 	rente:6[Leute=128,Leute=72,Leute=47]; tot:7[Leute=74,Leute=94,Leute=35]
+zeile	Etappenblatt	Speicher	<AufKarte>k__BackingField	nach 90 Tagen	gelesen	40	88192	0 	tot:8[<AufKarte>k__BackingField=52,<AufKarte>k__BackingField=137,<AufKarte>k__BackingField=26]; rente:3[<AufKarte>k__BackingField=123,<AufKarte>k__BackingField=138,<AufKarte>k__BackingField=128]
+zeile	Etappenblatt	Speicher	<Spalten>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Schutz>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<WandEnden>k__BackingField	nach 90 Tagen	gelesen	40	2001	0 	
+zeile	Etappenblatt	Speicher	<Verzeichnis>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Nachbarn>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Routen>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Orte>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	<Linien>k__BackingField	nach 90 Tagen	gelesen	40	12993	0 	rente:6[Blattlinie.Von=16,Blattlinie.Von=28,Blattlinie.Von=40]; tot:6[Blattlinie.Von=14,Blattlinie.Von=26,Blattlinie.Von=35]
+zeile	Etappenblatt	Speicher	_einblicke	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	_nachId	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Speicher	_blicke	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	AufKarte	nach 90 Tagen	gelesen	40	88192	0 	tot:8[AufKarte=52,AufKarte=137,AufKarte=26]; rente:3[AufKarte=123,AufKarte=138,AufKarte=128]
+zeile	Etappenblatt	Eigenschaft	Spalten	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Schutz	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	WandEnden	nach 90 Tagen	gelesen	40	2001	0 	
+zeile	Etappenblatt	Eigenschaft	Verzeichnis	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Nachbarn	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Routen	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Orte	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Eigenschaft	Linien	nach 90 Tagen	gelesen	40	12993	0 	rente:6[Blattlinie.Von=16,Blattlinie.Von=28,Blattlinie.Von=40]; tot:6[Blattlinie.Von=14,Blattlinie.Von=26,Blattlinie.Von=35]
+zeile	Etappenblatt	Eigenschaft	Einblicke	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Etappenblatt	Methode	Blicke(Int32)	nach 90 Tagen	keine Person drin	1120	0	0 	
+zeile	Expedition	Speicher	Abgemacht	nach 90 Tagen	gelesen	19	84	0 	
+zeile	Expedition	Speicher	Unten	nach 90 Tagen	gelesen	19	4	0 	
+zeile	Expedition	Speicher	Verletzt	nach 90 Tagen	leer	19	0	0 	
+zeile	Expedition	Speicher	Gefragt	nach 90 Tagen	leer	19	0	0 	
+zeile	Expedition	Speicher	Marken	nach 90 Tagen	gelesen	19	28	0 	
+zeile	Expeditionsregeln	Speicher	_spalten	nach 90 Tagen	gelesen	1	8	0 	rente:1[_spalten=40]
+zeile	Expeditionsregeln	Speicher	_ab8000	nach 90 Tagen	gelesen	1	54	0 	tot:1[_ab8000.Value=45]; rente:1[_ab8000.Value=40]
+zeile	Expeditionsregeln	Speicher	_darunter	nach 90 Tagen	gelesen	1	36	0 	
+zeile	Expeditionsregeln	Speicher	_grenzen	nach 90 Tagen	gelesen	1	24	0 	rente:1[_grenzen.Value.Item4=40]
+zeile	Expeditionsregeln	Speicher	_flaschenJahre	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Expeditionsregeln	Speicher	_flaschenM	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_stand	nach 90 Tagen	gelesen	1	25	0 	
+zeile	Expeditionsregeln	Speicher	<TypPlus2>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypPlus>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypMinus>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<TypNie>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Vorgefertigt>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Laender>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_zeilen	nach 90 Tagen	gelesen	1	56	0 	
+zeile	Expeditionsregeln	Speicher	_einzelne	nach 90 Tagen	gelesen	1	30	0 	rente:2[_einzelne.Item5=100,_einzelne.Item6=100]
+zeile	Expeditionsregeln	Speicher	_gesperrt	nach 90 Tagen	gelesen	1	40	0 	
+zeile	Expeditionsregeln	Speicher	_zu	nach 90 Tagen	gelesen	1	27	0 	
+zeile	Expeditionsregeln	Speicher	_nurSeite	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_ostblock	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_ddr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_vorsicht	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Expeditionsregeln	Speicher	_versuchung	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Expeditionsregeln	Speicher	_schwere	nach 90 Tagen	gelesen	1	3	0 	tot:1[_schwere=14]
+zeile	Expeditionsregeln	Speicher	_erwischt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_amt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<ErzaehltSofort>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<SchweigtLieber>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	<Entdeckung>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Speicher	_erkennt	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypPlus2	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypPlus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypMinus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	TypNie	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Vorgefertigt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Laender	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	ErzaehltSofort	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	SchweigtLieber	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Eigenschaft	Entdeckung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsregeln	Methode	Tafel(Double)	nach 90 Tagen	nicht aufgerufen
+zeile	Expeditionsthema	Speicher	_zuletzt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Speicher	_lagen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Speicher	_halbe	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_abgebrochen	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_dach	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_angebot	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_lager	nach 90 Tagen	gelesen	1	56	0 	rente:3[_lager.Key=72,_lager.Key=100,_lager.Key=123]
+zeile	Expeditionsthema	Speicher	_exp	nach 90 Tagen	gelesen	1	19	0 	
+zeile	Expeditionsthema	Speicher	_antrag	nach 90 Tagen	gelesen	1	39	0 	
+zeile	Expeditionsthema	Speicher	_sperre	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_heimlich	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_still	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Expeditionsthema	Speicher	_entdeckt	nach 90 Tagen	leer	1	0	0 	
+zeile	Expeditionsthema	Speicher	_pass	nach 90 Tagen	gelesen	1	20	0 	tot:1[_pass=26]
+zeile	Expeditionsthema	Speicher	_vereine	nach 90 Tagen	gelesen	1	78	0 	
+zeile	Expeditionsthema	Speicher	_bilanz	nach 90 Tagen	gelesen	1	210	0 	rente:6[_bilanz.Key=63,_bilanz.Key=72,_bilanz.Key=118]
+zeile	Expeditionsthema	Speicher	_orgas	nach 90 Tagen	gelesen	1	31	0 	rente:1[_orgas=47]
+zeile	Expeditionsthema	Speicher	_gaeste	nach 90 Tagen	gelesen	1	14	0 	
+zeile	Expeditionsthema	Speicher	_geber	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Eigenschaft	Lagen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Expeditionsthema	Eigenschaft	Vereine	nach 90 Tagen	gelesen	1	26	0 	
+zeile	Expeditionsthema	Methode	ImBasislager(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Expeditionsthema	Methode	Arten(Int32,String)	nach 90 Tagen	keine Person drin	300	0	168 KeyNotFoundException	
+zeile	Expeditionsthema	Methode	Bekommt(String,Int32[],DateOnly,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Expeditionsthema	Methode	Trifft(Fahrt,DateOnly,Boolean)	nach 90 Tagen	leer	12	0	0 	
+zeile	Expeditionsthema	Methode	Eingelagertes(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Expeditionsthema	Methode	Fristen(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Expeditionsthema	Methode	Beste(String)	nach 90 Tagen	gelesen	14	58	0 	
+zeile	Expeditionsthema	Methode	Leute(String)	nach 90 Tagen	gelesen	14	85	0 	rente:4[Leute(String)=63,Leute(String)=28,Leute(String)=110]
+zeile	Expeditionsthema	Methode	Gebiete(String[])	nach 90 Tagen	nicht aufgerufen
+zeile	Expeditionsthema	Methode	Kandidaten(Geldgeber,Int32)	nach 90 Tagen	gelesen	224	224	0 	rente:2[Kandidaten(Geldgeber,Int32)=58,Kandidaten(Geldgeber,Int32)=205]
+zeile	Expeditionsthema	Methode	BesteZiele(Vereinsstand,Geldgeber,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Fahrt	Speicher	<LeuteListe>k__BackingField	nach 90 Tagen	gelesen	40	135	0 	
+zeile	Fahrt	Speicher	<Geblieben>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Fahrt	Eigenschaft	LeuteListe	nach 90 Tagen	gelesen	40	135	0 	
+zeile	Fahrt	Eigenschaft	Leute	nach 90 Tagen	gelesen	40	135	0 	
+zeile	Fahrt	Eigenschaft	Geblieben	nach 90 Tagen	leer	40	0	0 	
+zeile	Fahrten	Speicher	_alle	nach 90 Tagen	gelesen	1	746	0 	
+zeile	Fahrten	Speicher	_je	nach 90 Tagen	gelesen	1	1829	0 	
+zeile	Fahrten	Eigenschaft	Alle	nach 90 Tagen	gelesen	1	579	0 	
+zeile	Fahrten	Methode	Von(Int32)	nach 90 Tagen	gelesen	28	109	0 	getrennt:4[Fahrt.Leute:Hinreise=78@18,Fahrt.Leute:Geplant=78@18,Fahrt.Leute:Hinreise=18@78]
+zeile	Fahrten	Methode	Verschiebe(Fahrt,DateOnly,Nullable<Int32>)	nach 90 Tagen	nicht aufgerufen
+zeile	Fahrten	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Fahrtkasse	Speicher	Beitrag	nach 90 Tagen	gelesen	40	30	0 	tot:1[Beitrag.Key=26]; rente:1[Beitrag.Key=118]
+zeile	Fahrtkasse	Speicher	Genauer	nach 90 Tagen	leer	40	0	0 	
+zeile	Fahrtkasse	Speicher	Gezahlt	nach 90 Tagen	gelesen	40	192	0 	rente:2[Gezahlt.Value.Item1=40,Gezahlt.Value.Item1=16]
+zeile	Fahrtkasse	Speicher	AusVertrag	nach 90 Tagen	leer	40	0	0 	
+zeile	Fahrtkasse	Speicher	Topf	nach 90 Tagen	gelesen	40	19	0 	
+zeile	Fahrtkasse	Methode	Schreibe()	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Fernausgang	Speicher	<Ereignisse>k__BackingField	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Oben	nach 90 Tagen	gelesen	6	6	0 	
+zeile	Fernausgang	Speicher	Durch	nach 90 Tagen	gelesen	6	6	0 	
+zeile	Fernausgang	Speicher	<Gelernt>k__BackingField	nach 90 Tagen	gelesen	6	11	0 	
+zeile	Fernausgang	Speicher	<Folgen>k__BackingField	nach 90 Tagen	gelesen	6	36	0 	
+zeile	Fernausgang	Speicher	SahAlles	nach 90 Tagen	gelesen	6	6	0 	
+zeile	Fernausgang	Speicher	<Rettung>k__BackingField	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Haken	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Speicher	Seile	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Fernausgang	Speicher	Lager	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Fernausgang	Speicher	<Anlaesse>k__BackingField	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Speicher	<Lawinen>k__BackingField	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Ereignisse	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Gelernt	nach 90 Tagen	gelesen	6	11	0 	
+zeile	Fernausgang	Eigenschaft	Folgen	nach 90 Tagen	gelesen	6	36	0 	
+zeile	Fernausgang	Eigenschaft	Rettung	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Anlaesse	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Eigenschaft	Lawinen	nach 90 Tagen	leer	6	0	0 	
+zeile	Fernausgang	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Fernfahrt	Speicher	<Leute>k__BackingField	nach 90 Tagen	gelesen	6	18	0 	
+zeile	Fernfahrt	Speicher	<Koerper>k__BackingField	nach 90 Tagen	gelesen	6	11	0 	
+zeile	Fernfahrt	Speicher	<Geuebt>k__BackingField	nach 90 Tagen	gelesen	6	1	0 	
+zeile	Fernfahrt	Speicher	<Gewicht>k__BackingField	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Fernfahrt	Eigenschaft	Leute	nach 90 Tagen	gelesen	6	18	0 	
+zeile	Fernfahrt	Eigenschaft	Koerper	nach 90 Tagen	gelesen	6	11	0 	
+zeile	Fernfahrt	Eigenschaft	Geuebt	nach 90 Tagen	gelesen	6	1	0 	
+zeile	Fernfahrt	Eigenschaft	Gewicht	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Fernfahrt	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Ferngegend	Speicher	<Liste>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Ferngegend	Eigenschaft	Liste	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Fernregeln	Speicher	_tag	nach 90 Tagen	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_last	nach 90 Tagen	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_hoehe	nach 90 Tagen	gelesen	4	24	0 	
+zeile	Fernregeln	Speicher	_nacht	nach 90 Tagen	keine Person drin	4	0	0 	
+zeile	Fernregeln	Speicher	_flascheErst	nach 90 Tagen	keine Person drin	4	0	0 	
+zeile	Fernregeln	Methode	Gelernt(Tourverlauf,Gelaende,IReadOnlyList<Mitglied>,Int32,Func<Int32,Boolean>,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Fernthema	Speicher	_wetterDa	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_fahrten	nach 90 Tagen	gelesen	1	12	0 	
+zeile	Fernthema	Speicher	_gegenden	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_bestzeit	nach 90 Tagen	gelesen	1	1438	0 	tot:35[_bestzeit.Value=142,_bestzeit.Key=14,_bestzeit.Value=89]; rente:25[_bestzeit.Key=16,_bestzeit.Key=28,_bestzeit.Key=40]
+zeile	Fernthema	Speicher	_packt	nach 90 Tagen	gelesen	1	6212	0 	
+zeile	Fernthema	Speicher	_koepfe	nach 90 Tagen	leer	1	0	0 	
+zeile	Fernthema	Speicher	_namen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Fernthema	Speicher	_nummer	nach 90 Tagen	gelesen	1	819	0 	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40]
+zeile	Fernthema	Methode	Routen(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Fernthema	Methode	Koerper(IEnumerable<Int32>)	nach 90 Tagen	nicht aufgerufen
+zeile	Fernthema	Methode	AufDieKarte()	nach 90 Tagen	leer	1	0	0 	
+zeile	Fernthema	Methode	Eroeffnet(Gelaende)	nach 90 Tagen	nicht aufgerufen
+zeile	Fernthema	Methode	SeitenNachSicht(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Fernthema	Methode	Packt(String,String,Int32,Int32,DateOnly)	nach 90 Tagen	leer	300	0	0 	
+zeile	Fragen	Speicher	_offen	nach 90 Tagen	leer	1	0	0 	
+zeile	Fragen	Speicher	_tun	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Fragen	Eigenschaft	Offen	nach 90 Tagen	leer	1	0	0 	
+zeile	Fragen	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Freizeit	Speicher	Urlaub	nach 90 Tagen	gelesen	40	8	0 	
+zeile	Freizeit	Methode	Schreibe()	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geberangabe	Speicher	<Laender>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Geberangabe	Eigenschaft	Laender	nach 90 Tagen	leer	40	0	0 	
+zeile	Gefahrenregeln	Speicher	<JeWoche>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Speicher	<Davon>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Eigenschaft	JeWoche	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Gefahrenregeln	Eigenschaft	Davon	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geheimnis	Speicher	<Mitwisser>k__BackingField	nach 90 Tagen	leer	3	0	0 	
+zeile	Geheimnis	Speicher	<Glaeubige>k__BackingField	nach 90 Tagen	leer	3	0	0 	
+zeile	Geheimnis	Eigenschaft	Mitwisser	nach 90 Tagen	leer	3	0	0 	
+zeile	Geheimnis	Eigenschaft	Glaeubige	nach 90 Tagen	leer	3	0	0 	
+zeile	Geldregeln	Speicher	_ortLand	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ortLage	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ddr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_lohnjahre	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_stufen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_stufe	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_jahre	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_urlaub	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_urlaubAnteil	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_saison	nach 90 Tagen	gelesen	1	16	0 	
+zeile	Geldregeln	Speicher	_saisonOrt	nach 90 Tagen	gelesen	1	77	0 	
+zeile	Geldregeln	Speicher	_fuehrerstufen	nach 90 Tagen	gelesen	1	12	0 	rente:1[_fuehrerstufen.Item2=100]
+zeile	Geldregeln	Speicher	_fuehrertage	nach 90 Tagen	gelesen	1	13	0 	
+zeile	Geldregeln	Speicher	_fuehrerKann	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_zug	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	Plus267	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	Minus267	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_nah	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_marktjahre	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Geldregeln	Speicher	_markt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_marktregion	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_gebrauchtNur	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bilderAlpenUsa	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bilderHimalaya	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	<Geber>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_geber	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_bergwert	nach 90 Tagen	gelesen	1	3001	0 	rente:1[_bergwert.Value=100]
+zeile	Geldregeln	Speicher	<MagKeineAuftritte>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_miete	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_halten	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_erholung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_food	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Geldregeln	Speicher	_campingNur	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_lebtLieber	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_wohnPlus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_wohnMinus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Speicher	_ortsfaktor	nach 90 Tagen	gelesen	1	141	0 	tot:11[_ortsfaktor.Key=14,_ortsfaktor.Key=26,_ortsfaktor.Key=35]; rente:7[_ortsfaktor.Key=16,_ortsfaktor.Key=28,_ortsfaktor.Key=40]
+zeile	Geldregeln	Eigenschaft	FuehrerKann	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Geldregeln	Eigenschaft	Geber	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Eigenschaft	MagKeineAuftritte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldregeln	Eigenschaft	Laufzeiten	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Geldregeln	Methode	Angebote(String,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Geldregeln	Methode	Bestellbar(Int32,Boolean)	nach 90 Tagen	leer	56	0	0 	
+zeile	Geldregeln	Methode	Braucht(Double,Int32,Int32,Double,Boolean,Double,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Geldstand	Speicher	Gelernt	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Frei	nach 90 Tagen	gelesen	40	99	0 	
+zeile	Geldstand	Speicher	UrlaubWeg	nach 90 Tagen	gelesen	40	26	0 	
+zeile	Geldstand	Speicher	Fehlt	nach 90 Tagen	gelesen	40	12	0 	
+zeile	Geldstand	Speicher	Sachen	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Bilder	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Kredite	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geldstand	Speicher	Versichert	nach 90 Tagen	gelesen	40	10	0 	
+zeile	Geldstand	Speicher	Rettungen	nach 90 Tagen	leer	40	0	0 	
+zeile	Geldstand	Speicher	Unterwegs	nach 90 Tagen	leer	40	0	0 	
+zeile	Geldstand	Methode	Schreibe()	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Geldthema	Speicher	_ratNein	nach 90 Tagen	leer	1	0	0 	
+zeile	Geldthema	Speicher	_kassen	nach 90 Tagen	gelesen	1	167	0 	
+zeile	Geldthema	Speicher	_fuehrziele	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldthema	Speicher	_vertraege	nach 90 Tagen	gelesen	1	94	0 	tot:4[_vertraege.Key=14,_vertraege.Key=127,_vertraege.Key=137]; rente:6[_vertraege.Key=16,_vertraege.Key=138,Vertrag.Wer=72]
+zeile	Geldthema	Speicher	_vertragVon	nach 90 Tagen	gelesen	1	38	0 	rente:3[_vertragVon.Key=138,_vertragVon.Key=72,_vertragVon.Key=100]
+zeile	Geldthema	Speicher	_geberkasse	nach 90 Tagen	gelesen	1	39	0 	
+zeile	Geldthema	Speicher	_buchungen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Geldthema	Speicher	_medien	nach 90 Tagen	gelesen	1	66	0 	rente:1[Medienvertrag.Wer=110]
+zeile	Geldthema	Speicher	_rechte	nach 90 Tagen	gelesen	1	270	0 	rente:5[_rechte.Key=28,Tourrechte.Leiter=100,Tourrechte.Leiter=123]
+zeile	Geldthema	Speicher	_geld	nach 90 Tagen	leer	1	0	0 	
+zeile	Geldthema	Methode	Ausruestung(Int32)	nach 90 Tagen	keine Person drin	22	0	6 KeyNotFoundException	
+zeile	Geldthema	Methode	Markt(Int32,String)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Geldthema	Methode	Bestellbar(Int32,Boolean)	nach 90 Tagen	keine Person drin	56	0	0 	
+zeile	Geldthema	Methode	KaufeFehlendes(Int32,IReadOnlyList<String>)	nach 90 Tagen	nicht aufgerufen
+zeile	Geldthema	Methode	Braucht(Int32,String,String,Fahrtart)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Geldthema	Methode	JobsHier(Boolean)	nach 90 Tagen	keine Person drin	2	0	0 	
+zeile	Geldthema	Methode	Teile(Fahrt,Fahrtkasse)	nach 90 Tagen	gelesen	48	368	0 	
+zeile	Geldthema	Methode	Fuehrziele(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Geldthema	Methode	AlleGeber(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Geldthema	Methode	VertraegeVon(Int32)	nach 90 Tagen	gelesen	28	7	0 	
+zeile	Geldthema	Methode	Vertraege(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Geldthema	Methode	Buchungen(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Geldthema	Methode	Kreditrahmen(Int32)	nach 90 Tagen	keine Person drin	22	0	6 KeyNotFoundException	
+zeile	Geldthema	Methode	Medienvertraege(Int32)	nach 90 Tagen	gelesen	28	1	0 	
+zeile	Gesundheit	Speicher	Leiden	nach 90 Tagen	leer	40	0	0 	
+zeile	Gesundheit	Speicher	Dauer	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Hochpunkt	Speicher	Wer	nach 90 Tagen	leer	40	0	0 	
+zeile	Jahreszeiten	Speicher	_monate	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Jahreszeiten	Speicher	_winter	nach 90 Tagen	gelesen	1	4	0 	
+zeile	Kalender	Speicher	_taten	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Kalender	Speicher	_woche	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Kalender	Speicher	_tage	nach 90 Tagen	leer	1	0	0 	
+zeile	Kalender	Speicher	_termine	nach 90 Tagen	leer	1	0	0 	
+zeile	Kalender	Speicher	_aus	nach 90 Tagen	leer	1	0	0 	
+zeile	Kalender	Eigenschaft	Angebot	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Kalender	Eigenschaft	Woche	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Kalender	Eigenschaft	Termine	nach 90 Tagen	leer	1	0	0 	
+zeile	Kalender	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Karriereregeln	Speicher	_laender	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	_berufe	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	<Wochenplan>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Speicher	<Figuren>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Wochenplan	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Figuren	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Eigenschaft	Berufe	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Karriereregeln	Methode	Expeditionsberge(JsonElement,JsonElement)	nach 90 Tagen	nicht aufgerufen
+zeile	Karrierewelt	Speicher	<Themen>k__BackingField	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Karrierewelt	Speicher	_halte	nach 90 Tagen	leer	1	0	0 	
+zeile	Karrierewelt	Eigenschaft	Themen	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Karrierewelt	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Kartenstueck	Speicher	<Ziele>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Speicher	<Nachbarn>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Eigenschaft	Ziele	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kartenstueck	Eigenschaft	Nachbarn	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kennungen	Speicher	_namen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Kennungen	Speicher	_nummer	nach 90 Tagen	gelesen	1	2172	0 	tot:25[_nummer.Value=14,_nummer.Value=26,_nummer.Value=35]; rente:18[_nummer.Value=16,_nummer.Value=28,_nummer.Value=40]
+zeile	Kennungen	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Kopf	Speicher	<Ziele>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kopf	Eigenschaft	Ziele	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Kredit	Methode	Schreibe()	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Landzeile	Speicher	<Saison>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Landzeile	Eigenschaft	Saison	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Leben	Speicher	Fort	nach 90 Tagen	gelesen	40	7	0 	
+zeile	Leben	Speicher	Kinder	nach 90 Tagen	gelesen	40	29	0 	
+zeile	Leben	Speicher	WirdKind	nach 90 Tagen	gelesen	40	32	0 	
+zeile	Leben	Speicher	Weg	nach 90 Tagen	gelesen	40	386	0 	rente:4[Weg=16,Weg=100,Weg=47]; tot:3[Weg=68,Weg=14,Weg=26]
+zeile	Lehrer	Speicher	Mentoren	nach 90 Tagen	gelesen	31	31	0 	rente:3[Mentoren=72,Mentoren=128,Mentoren=16]
+zeile	Lernstand	Speicher	Rest	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Lernstand	Speicher	Form	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Leuteregeln	Speicher	_noetig	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_talent	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_passung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_daheim	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_eisMonate	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Leuteregeln	Speicher	_rostet	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_hoechstensWeg	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_trainingImJahr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_bergtageImJahr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_schwerer	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_teile	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_jeBergtag	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_hoechstensSchwer	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_arbeit	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Laender>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_start	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_punkte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_punktzahlen	nach 90 Tagen	gelesen	1	8	0 	tot:1[_punktzahlen=14]; rente:2[_punktzahlen=40,_punktzahlen=100]
+zeile	Leuteregeln	Speicher	_gruppen	nach 90 Tagen	gelesen	1	8	0 	tot:1[_gruppen.Item2=26]
+zeile	Leuteregeln	Speicher	_alterStart	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_alterNeu	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Fest>k__BackingField	nach 90 Tagen	gelesen	1	8	0 	
+zeile	Leuteregeln	Speicher	<ImWechsel>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	<Herkunft>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_passt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_gegen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_ost	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Speicher	_ostOrte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Laender	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Fest	nach 90 Tagen	gelesen	1	8	0 	
+zeile	Leuteregeln	Eigenschaft	ImWechsel	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Eigenschaft	Herkunft	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leuteregeln	Methode	Arbeit(String)	nach 90 Tagen	leer	14	0	0 	
+zeile	Leuteregeln	Methode	PasstZu(Byte)	nach 90 Tagen	nicht aufgerufen
+zeile	Leutethema	Speicher	_startfahrten	nach 90 Tagen	gelesen	1	57	0 	tot:2[_startfahrten.Key=14,Startexpedition.Nummer=14]; rente:2[_startfahrten.Key=16,Startexpedition.Nummer=16]
+zeile	Leutethema	Speicher	_kinder	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_fruehereTouren	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_geuebt	nach 90 Tagen	gelesen	1	351	0 	rente:15[_geuebt.Key=16,_geuebt.Key=28,_geuebt.Key=40]
+zeile	Leutethema	Speicher	_ersetzt	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_verwandt	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_person	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_lern	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_krank	nach 90 Tagen	leer	1	0	0 	
+zeile	Leutethema	Speicher	_anOrt	nach 90 Tagen	gelesen	1	451	0 	rente:18[_anOrt.Value=413,_anOrt.Value=452,_anOrt.Value=128]
+zeile	Leutethema	Speicher	_alle	nach 90 Tagen	gelesen	1	451	0 	rente:18[_alle=16,_alle=28,_alle=40]
+zeile	Leutethema	Eigenschaft	Stufen	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Leutethema	Eigenschaft	Wohnorte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leutethema	Methode	Arbeitstage(Int32,Int32)	nach 90 Tagen	gelesen	160	112	140 KeyNotFoundException	tot:4[Arbeitstage(Int32,Int32).Value=14@1,Arbeitstage(Int32,Int32).Value=14@413,Arbeitstage(Int32,Int32).Value=14@452]
+zeile	Leutethema	Methode	Nachbarn(String)	nach 90 Tagen	gelesen	14	171	0 	rente:10[Nachbarn(String)=413,Nachbarn(String)=452,Nachbarn(String)=128]
+zeile	Leutethema	Methode	Dauerschaeden(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Leutethema	Methode	Kindernamen(Int32,Int32)	nach 90 Tagen	leer	300	0	0 	
+zeile	Leutethema	Methode	MentorenAmAnfang(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Leutethema	Methode	OffeneStellen()	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Leutethema	Methode	Vorgeschichte(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Leutethema	Methode	Eltern(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Lustregeln	Speicher	_alter	nach 90 Tagen	gelesen	1	14	0 	tot:2[_alter.Item1=35,_alter.Item1=45]; rente:1[_alter.Item1=40]
+zeile	Lustregeln	Speicher	_zuege	nach 90 Tagen	gelesen	1	11	0 	
+zeile	Lustregeln	Speicher	_ziele	nach 90 Tagen	gelesen	1	54	0 	tot:3[_ziele.Item1=106,_ziele.Item1=122,_ziele.Item1=142]; rente:1[_ziele.Item1=128]
+zeile	Marktregeln	Speicher	<MagNicht>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	<Plus>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	<Minus>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	_ankommen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Speicher	_lesungen	nach 90 Tagen	gelesen	1	8	0 	
+zeile	Marktregeln	Eigenschaft	MagNicht	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Eigenschaft	Plus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Marktregeln	Eigenschaft	Minus	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Medienvertrag	Methode	Schreibe()	nach 90 Tagen	keine Person drin	22	0	0 	
+zeile	Messung	Speicher	_zeit	nach 90 Tagen	leer	1	0	0 	
+zeile	Messung	Eigenschaft	Zeiten	nach 90 Tagen	leer	1	0	0 	
+zeile	Name	Speicher	<Taten>k__BackingField	nach 90 Tagen	gelesen	40	1022	0 	
+zeile	Name	Speicher	<Alt>k__BackingField	nach 90 Tagen	gelesen	40	191	0 	
+zeile	Name	Speicher	<Sammelt>k__BackingField	nach 90 Tagen	gelesen	40	205	0 	tot:4[<Sammelt>k__BackingField.Key=14,<Sammelt>k__BackingField.Key=26,<Sammelt>k__BackingField.Key=62]; rente:5[<Sammelt>k__BackingField.Key=58,<Sammelt>k__BackingField.Key=63,<Sammelt>k__BackingField.Key=40]
+zeile	Name	Speicher	<Voll>k__BackingField	nach 90 Tagen	gelesen	40	8	0 	
+zeile	Name	Eigenschaft	Taten	nach 90 Tagen	gelesen	40	1022	0 	
+zeile	Name	Eigenschaft	Alt	nach 90 Tagen	gelesen	40	191	0 	
+zeile	Name	Eigenschaft	Sammelt	nach 90 Tagen	gelesen	40	205	0 	tot:4[Sammelt.Key=14,Sammelt.Key=26,Sammelt.Key=62]; rente:5[Sammelt.Key=58,Sammelt.Key=63,Sammelt.Key=40]
+zeile	Name	Eigenschaft	Voll	nach 90 Tagen	gelesen	40	8	0 	
+zeile	Name	Eigenschaft	Karriere	nach 90 Tagen	gelesen	40	400	0 	
+zeile	Niederlagen	Speicher	Liste	nach 90 Tagen	gelesen	40	470	0 	rente:6[Liste.Item1=110,Liste.Item1=16,Liste.Item1=72]; tot:13[Liste.Item1=14,Liste.Item1=94,Liste.Item1=106]
+zeile	Orte	Speicher	_nr	nach 90 Tagen	gelesen	1	249	0 	tot:22[_nr.Value=14,_nr.Value=26,_nr.Value=35]; rente:16[_nr.Value=16,_nr.Value=28,_nr.Value=40]
+zeile	Orte	Speicher	_orte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_laender	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_km	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	_nah	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Speicher	<Alle>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Eigenschaft	Alle	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Orte	Methode	Nahe(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Orte	Methode	LaenderVon(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Planungsregeln	Speicher	<Ziele>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_ziel	nach 90 Tagen	gelesen	1	173	0 	tot:22[_ziel.Key=14,_ziel.Key=26,_ziel.Key=35]; rente:14[_ziel.Key=16,_ziel.Key=28,_ziel.Key=40]
+zeile	Planungsregeln	Speicher	_berg	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_nachNr	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_wort	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_famWeniger	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_wochenenden	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Planungsregeln	Speicher	_touren	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Planungsregeln	Speicher	_hoeheFrueher	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_passt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_hoeheBraucht	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_hoeheDazu	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_zielGrenze	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_ohnePlanB	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lebenJahre	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Planungsregeln	Speicher	_lebenMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lebenLand	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_lohnMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Speicher	_gefahrPunkte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Eigenschaft	Ziele	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsregeln	Eigenschaft	Berge	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_landsleute	nach 90 Tagen	gelesen	1	451	0 	rente:18[_landsleute.Value=53,_landsleute.Value=413,_landsleute.Value=452]
+zeile	Planungsthema	Speicher	_routen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_mitBlatt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_bekannte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_tourtage	nach 90 Tagen	gelesen	1	2515	0 	
+zeile	Planungsthema	Speicher	_weit	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_wochenende	nach 90 Tagen	gelesen	1	1431	0 	
+zeile	Planungsthema	Speicher	_bericht	nach 90 Tagen	gelesen	1	98	0 	
+zeile	Planungsthema	Speicher	_orte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_kopf	nach 90 Tagen	gelesen	1	451	0 	rente:18[_kopf.Key=16,_kopf.Key=28,_kopf.Key=40]
+zeile	Planungsthema	Speicher	_alsErster	nach 90 Tagen	leer	1	0	0 	
+zeile	Planungsthema	Speicher	_gemerkt	nach 90 Tagen	gelesen	1	2381	0 	rente:14[_gemerkt.Value=16,_gemerkt.Value=40,_gemerkt.Value=58]
+zeile	Planungsthema	Speicher	_sucht	nach 90 Tagen	gelesen	1	51	0 	
+zeile	Planungsthema	Speicher	_fahrten	nach 90 Tagen	gelesen	1	155	0 	
+zeile	Planungsthema	Speicher	_kandidaten	nach 90 Tagen	gelesen	1	139	0 	tot:17[_kandidaten.Key=14,_kandidaten.Key=26,_kandidaten.Key=35]; rente:12[_kandidaten.Key=16,_kandidaten.Key=28,_kandidaten.Key=40]
+zeile	Planungsthema	Speicher	_traum1963	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_startansehen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_namens	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_kontinent	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Speicher	_stil	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Planungsthema	Speicher	_letzte	nach 90 Tagen	gelesen	1	185	0 	tot:3[_letzte.Key=74,_letzte.Key=117,_letzte.Key=99]; rente:5[_letzte.Key=128,_letzte.Key=16,_letzte.Key=118]
+zeile	Planungsthema	Eigenschaft	MitBlatt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Planungsthema	Methode	WenFragen(Int32,String,String,DateOnly,DateOnly,Int32)	nach 90 Tagen	leer	300	0	0 	
+zeile	Planungsthema	Methode	ImWeg(Int32,DateOnly,DateOnly)	nach 90 Tagen	leer	28	0	0 	
+zeile	Planungsthema	Methode	Fragbare(Int32,String)	nach 90 Tagen	gelesen	300	7242	0 	rente:40[Fragbare(Int32,String)=413@1,Fragbare(Int32,String)=452@1,Fragbare(Int32,String)=47@74]; getrennt:3[Fragbare(Int32,String)=78@18,Fragbare(Int32,String)=18@78,Fragbare(Int32,String)=542@230]
+zeile	Planungsthema	Methode	ZieleDort(Int32,Denkstand,Planstand)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Planungsthema	Methode	WerKaemeMit(Int32,String,String,DateOnly,DateOnly)	nach 90 Tagen	gelesen	300	1344	0 	rente:2[Mitkommer.Wer=452@1,Mitkommer.Wer=413@1]
+zeile	Planungsthema	Methode	Routen(String)	nach 90 Tagen	keine Person drin	6	0	8 KeyNotFoundException	
+zeile	Planungsthema	Methode	Machbar(Denkstand,String)	nach 90 Tagen	keine Person drin	48	0	64 KeyNotFoundException	
+zeile	Planungsthema	Methode	Routen(Int32,String)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Planungsthema	Methode	Merkliste(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Jahresplan(Int32)	nach 90 Tagen	gelesen	28	68	0 	
+zeile	Planungsthema	Methode	WillFreund(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Traumrouten(Int32,Denkstand,Vorsatzstand,Zielangabe,UInt128)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Projekte(Int32,Denkstand,UInt128)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Tourziele(Int32,Denkstand,UInt128,Kraft&)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Wochenendziele(Int32)	nach 90 Tagen	gelesen	22	3142	6 KeyNotFoundException	
+zeile	Planungsthema	Methode	RundUm(String,Kletterart)	nach 90 Tagen	keine Person drin	56	0	0 	
+zeile	Planungsthema	Methode	Ungefaehrliche(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Vorschlaege(Int32,Int32)	nach 90 Tagen	gelesen	300	28	0 	
+zeile	Planungsthema	Methode	Ziele(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Zielstaende(Int32)	nach 90 Tagen	gelesen	28	44	0 	rente:4[Zielstand.Von=100@19,Zielstand.Von=100@18,Zielstand.Von=100@9]
+zeile	Planungsthema	Methode	Kandidaten(Zielangabe)	nach 90 Tagen	keine Person drin	8	0	0 	
+zeile	Planungsthema	Methode	Rivalen(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Planungsthema	Methode	Gescheiterte(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Planungsthema	Methode	Erreichbar(Int32,Zielangabe,Nullable<DateOnly>)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Traeume(Int32,Denkstand,UInt128,Int32,Int32,Boolean)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Traumvorschlaege(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Planungsthema	Methode	Landsleute(String)	nach 90 Tagen	gelesen	14	90	0 	rente:4[Landsleute(String)=63,Landsleute(String)=28,Landsleute(String)=110]
+zeile	Planungsthema	Methode	GutGenugFuer(IEnumerable<Int32>,String,String,DateOnly,DateOnly,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Planungsthema	Methode	Traumberge(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Reiseregeln	Speicher	_jahre	nach 90 Tagen	gelesen	1	7	0 	
+zeile	Reiseregeln	Speicher	_orte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_haefen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_land	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_faehren	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_arm	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_suedasien	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_europa	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	<Fahrzeuge>k__BackingField	nach 90 Tagen	gelesen	1	9	0 	rente:1[<Fahrzeuge>k__BackingField.Value.Item2=40]
+zeile	Reiseregeln	Speicher	_tempo	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Speicher	_flugMal	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Reiseregeln	Eigenschaft	Fahrzeuge	nach 90 Tagen	gelesen	1	9	0 	rente:1[Fahrzeuge.Value.Item2=40]
+zeile	Reiseregeln	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Rueckblick	Speicher	_zeilen	nach 90 Tagen	leer	1	0	0 	
+zeile	Rueckblick	Eigenschaft	Zeilen	nach 90 Tagen	leer	1	0	0 	
+zeile	Rueckblick	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Rufstand	Speicher	Ruecksichtslos	nach 90 Tagen	leer	40	0	0 	
+zeile	Rufstand	Speicher	Egoistisch	nach 90 Tagen	gelesen	40	16	0 	
+zeile	Ruhmregeln	Speicher	<Bekanntheiten>k__BackingField	nach 90 Tagen	gelesen	1	4	0 	rente:1[<Bekanntheiten>k__BackingField=100]
+zeile	Ruhmregeln	Speicher	<Listen>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<ListenMit>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<SammelFaktor>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<SammelStil>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<Start>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	<ErfolgeAm>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_erfolge	nach 90 Tagen	gelesen	1	260	0 	
+zeile	Ruhmregeln	Speicher	_altrouten	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_erst	nach 90 Tagen	gelesen	1	846	0 	
+zeile	Ruhmregeln	Speicher	_tote	nach 90 Tagen	gelesen	1	179	0 	tot:1[_tote.Value=35]; rente:3[_tote.Value=16,_tote.Value=40,_tote.Value=100]
+zeile	Ruhmregeln	Speicher	_uebliche	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_zielVon	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmregeln	Speicher	_versuch	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Speicher	_abenteuer	nach 90 Tagen	gelesen	1	20	0 	
+zeile	Ruhmregeln	Speicher	<Achttausender>k__BackingField	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Bekanntheiten	nach 90 Tagen	gelesen	1	4	0 	rente:1[Bekanntheiten=100]
+zeile	Ruhmregeln	Eigenschaft	Listen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	ListenMit	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	SammelFaktor	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	SammelStil	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Start	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	ErfolgeAm	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Eigenschaft	Achttausender	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmregeln	Methode	Altrouten(String)	nach 90 Tagen	keine Person drin	14	0	0 	
+zeile	Ruhmregeln	Methode	Erfolge(String,Int32)	nach 90 Tagen	leer	300	0	0 	
+zeile	Ruhmregeln	Methode	ErfolgeVon(String)	nach 90 Tagen	leer	14	0	0 	
+zeile	Ruhmthema	Speicher	_bergNamen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_touren	nach 90 Tagen	gelesen	1	16769	0 	rente:40[Toureintrag.Leiter=72,Toureintrag.Dabei=47,Toureintrag.Dabei=72]; tot:40[Toureintrag.Dabei=14,Toureintrag.Dabei=94,Toureintrag.Gipfelteam=14]
+zeile	Ruhmthema	Speicher	_chronik	nach 90 Tagen	gelesen	1	1236	0 	tot:17[Chronikeintrag.Wer=14,Chronikeintrag.Wer=94,Chronikeintrag.Wer=45]; rente:11[Chronikeintrag.Wer=16,Chronikeintrag.Wer=72,Chronikeintrag.Wer=128]
+zeile	Ruhmthema	Speicher	_tourenAm	nach 90 Tagen	gelesen	1	5218	0 	tot:25[_tourenAm.Value=117,_tourenAm.Value=147,_tourenAm.Value=14]; rente:18[_tourenAm.Value=118,_tourenAm.Value=194,_tourenAm.Value=16]
+zeile	Ruhmthema	Speicher	_chronikAm	nach 90 Tagen	gelesen	1	533	0 	tot:24[_chronikAm.Value=57,_chronikAm.Value=137,_chronikAm.Value=14]; rente:18[_chronikAm.Value=47,_chronikAm.Value=16,_chronikAm.Value=138]
+zeile	Ruhmthema	Speicher	_tourenVon	nach 90 Tagen	gelesen	1	12471	0 	rente:33[_tourenVon.Key=47,_tourenVon.Value=128,_tourenVon.Key=72]; tot:40[_tourenVon.Value=62,_tourenVon.Key=14,_tourenVon.Key=94]
+zeile	Ruhmthema	Speicher	_chronikVon	nach 90 Tagen	gelesen	1	1538	0 	tot:40[_chronikVon.Value=26,_chronikVon.Value=45,_chronikVon.Value=89]; rente:29[_chronikVon.Value=47,_chronikVon.Value=413,_chronikVon.Value=72]
+zeile	Ruhmthema	Speicher	_alter	nach 90 Tagen	gelesen	1	10	0 	
+zeile	Ruhmthema	Speicher	_nebenbei	nach 90 Tagen	gelesen	1	334	0 	
+zeile	Ruhmthema	Speicher	_kandidaten	nach 90 Tagen	gelesen	1	89	0 	tot:10[_kandidaten=14,_kandidaten=26,_kandidaten=35]; rente:8[_kandidaten=16,_kandidaten=40,_kandidaten=47]
+zeile	Ruhmthema	Speicher	_benannt	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_warum	nach 90 Tagen	gelesen	1	45	0 	
+zeile	Ruhmthema	Speicher	_geteilt	nach 90 Tagen	gelesen	1	2	0 	tot:1[_geteilt.Value=127]
+zeile	Ruhmthema	Speicher	_gegenRechte	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_geschichte	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_vonDamals	nach 90 Tagen	gelesen	1	161	0 	tot:22[_vonDamals.Value=14,_vonDamals.Value=26,_vonDamals.Value=35]; rente:14[_vonDamals.Value=16,_vonDamals.Value=28,_vonDamals.Value=40]
+zeile	Ruhmthema	Speicher	_kuerzel	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_routennamen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_vermisst	nach 90 Tagen	gelesen	1	10	0 	
+zeile	Ruhmthema	Speicher	_totAmBerg	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_zuege	nach 90 Tagen	gelesen	1	452	0 	tot:24[_zuege.Key=142,_zuege.Key=147,_zuege.Key=152]; rente:10[_zuege.Key=138,_zuege.Key=63,_zuege.Key=47]
+zeile	Ruhmthema	Speicher	_halbrente	nach 90 Tagen	gelesen	1	61	0 	
+zeile	Ruhmthema	Speicher	_ereignisse	nach 90 Tagen	gelesen	1	50	0 	rente:1[Ereignis.Wer=28]
+zeile	Ruhmthema	Speicher	_zeitung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_liegt	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_huerdeTour	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_huerdePerson	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_schnell	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_neuerungen	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_post	nach 90 Tagen	gelesen	1	12	0 	tot:1[Nachricht.VonWem=74]
+zeile	Ruhmthema	Speicher	_unterwegs	nach 90 Tagen	gelesen	1	1	0 	
+zeile	Ruhmthema	Speicher	_imKasten	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_freundeVon	nach 90 Tagen	gelesen	1	2	0 	tot:1[_freundeVon.Key=450]
+zeile	Ruhmthema	Speicher	_hinterlaesst	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_kinder	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_rivalen	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_mentoren	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_name	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_neu	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_neuAm	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_fern	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_fertig	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_drama	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_rettung	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_listenNeu	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_listenVoll	nach 90 Tagen	gelesen	1	3	0 	
+zeile	Ruhmthema	Speicher	_listenZeit	nach 90 Tagen	gelesen	1	1	0 	
+zeile	Ruhmthema	Speicher	_arbeit	nach 90 Tagen	gelesen	1	56	0 	rente:1[Arbeit.Wer=110]
+zeile	Ruhmthema	Speicher	_buecher	nach 90 Tagen	gelesen	1	416	0 	rente:5[Buchangabe.Wer=72,Buchangabe.Wer=28,Buchangabe.Wer=100]; tot:9[Buchangabe.Wer=35,Buchangabe.Wer=14,Buchangabe.Wer=94]
+zeile	Ruhmthema	Speicher	_lesungen	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_stoff	nach 90 Tagen	gelesen	1	1826	0 	tot:3[_stoff.Value=99,_stoff.Key=26,_stoff.Key=137]; rente:2[_stoff.Key=28,_stoff.Key=118]
+zeile	Ruhmthema	Speicher	_vorab	nach 90 Tagen	gelesen	1	10	0 	
+zeile	Ruhmthema	Speicher	_abende	nach 90 Tagen	gelesen	1	340	0 	rente:7[_abende.Value.Item2=40,_abende.Value.Item4=40,_abende.Key=28]
+zeile	Ruhmthema	Speicher	_imLager	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_berg	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_route	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_preisWeg	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_grenze	nach 90 Tagen	gelesen	1	2	0 	
+zeile	Ruhmthema	Speicher	_frauOben	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Speicher	_everestLaender	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Speicher	_verbindung	nach 90 Tagen	gelesen	1	33	0 	
+zeile	Ruhmthema	Speicher	_gerade	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	_bergNachName	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	HallOfFame	nach 90 Tagen	gelesen	1	91	0 	tot:7[Ehrenplatz.Nummer=137,Ehrenplatz.Nummer=142,Ehrenplatz.Nummer=147]; rente:3[Ehrenplatz.Nummer=138,Ehrenplatz.Nummer=63,Ehrenplatz.Nummer=28]
+zeile	Ruhmthema	Eigenschaft	Zeitung	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Ruhmthema	Eigenschaft	Post	nach 90 Tagen	gelesen	1	12	0 	tot:1[Nachricht.VonWem=74]
+zeile	Ruhmthema	Eigenschaft	Nachfolger	nach 90 Tagen	leer	1	0	0 	
+zeile	Ruhmthema	Methode	Leistungen(Int32)	nach 90 Tagen	gelesen	28	597	0 	
+zeile	Ruhmthema	Methode	TourenIndex(Int32)	nach 90 Tagen	gelesen	28	1090	0 	tot:9[TourenIndex(Int32)=35@74,TourenIndex(Int32)=26@26,TourenIndex(Int32)=142@28]; rente:1[TourenIndex(Int32)=128@47]
+zeile	Ruhmthema	Methode	TourenVon(Int32)	nach 90 Tagen	gelesen	28	6724	0 	tot:40[Toureintrag.Dabei=450@1,Toureintrag.Gipfelteam=450@1,Toureintrag.Leiter=450@1]; rente:40[Toureintrag.Oben=110@74,Toureintrag.Gipfelteam=110@74,Toureintrag.Oben=58@356]; getrennt:10[Toureintrag.Leiter=78@18,Toureintrag.Oben=78@18,Toureintrag.Gipfelteam=78@18]
+zeile	Ruhmthema	Methode	TourenAm(String)	nach 90 Tagen	gelesen	14	353	0 	tot:20[Toureintrag.Leiter=62,Toureintrag.Dabei=62,Toureintrag.Dabei=57]; rente:8[Toureintrag.Dabei=58,Toureintrag.Gipfelteam=58,Toureintrag.Leiter=100]
+zeile	Ruhmthema	Methode	ChronikAm(String)	nach 90 Tagen	gelesen	14	35	0 	tot:3[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127,Chronikeintrag.Wer=99]; rente:1[Chronikeintrag.Wer=100]
+zeile	Ruhmthema	Methode	ChronikVon(Int32)	nach 90 Tagen	gelesen	28	564	0 	tot:19[Chronikeintrag.Wer=68@74,Chronikeintrag.Wer=74@74,Chronikeintrag.Wer=450@450]; rente:16[Chronikeintrag.Wer=110@74,Chronikeintrag.Wer=16@14,Chronikeintrag.Wer=16@16]; getrennt:2[Chronikeintrag.Wer=78@18,Chronikeintrag.Wer=18@78]
+zeile	Ruhmthema	Methode	NochOffen(String,String)	nach 90 Tagen	keine Person drin	196	0	0 	
+zeile	Ruhmthema	Methode	AlteRouten(String)	nach 90 Tagen	leer	14	0	0 	
+zeile	Ruhmthema	Methode	NachIhmBenannt(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Ruhmthema	Methode	VonDamals()	nach 90 Tagen	gelesen	1	161	0 	tot:22[VonDamals().Value=14,VonDamals().Value=26,VonDamals().Value=35]; rente:14[VonDamals().Value=16,VonDamals().Value=28,VonDamals().Value=40]
+zeile	Ruhmthema	Methode	Geschichte(String)	nach 90 Tagen	gelesen	14	20	0 	tot:2[Chronikeintrag.Wer=137,Chronikeintrag.Wer=127]
+zeile	Ruhmthema	Methode	GeschichteVon(Int32)	nach 90 Tagen	gelesen	28	78	0 	tot:5[Chronikeintrag.Wer=14@14,Chronikeintrag.Wer=45@28,Chronikeintrag.Wer=99@4]; rente:7[Chronikeintrag.Wer=16@16,Chronikeintrag.Wer=28@28,Chronikeintrag.Wer=40@40]
+zeile	Ruhmthema	Methode	AlteErfolge(String)	nach 90 Tagen	leer	14	0	0 	
+zeile	Ruhmthema	Methode	Zuege(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Ruhmthema	Methode	NewsUeber(String)	nach 90 Tagen	gelesen	14	8	0 	tot:1[Zeitungsmeldung.Wer=122]; rente:1[Zeitungsmeldung.Wer=100]
+zeile	Ruhmthema	Methode	Sammle(Name,String,String,Double,Int32,DateOnly)	nach 90 Tagen	nicht aufgerufen
+zeile	Ruhmthema	Methode	Sammlungen(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Ruhmthema	Methode	Davon(Int32,Int32)	nach 90 Tagen	gelesen	300	3	0 	
+zeile	Ruhmthema	Methode	Vermarktungswege(Int32)	nach 90 Tagen	gelesen	28	508	0 	
+zeile	Ruhmthema	Methode	Vermarktungsarbeiten(Int32)	nach 90 Tagen	gelesen	28	2	0 	
+zeile	Ruhmthema	Methode	Buecher(Int32)	nach 90 Tagen	gelesen	28	68	0 	tot:1[Buchangabe.Wer=14@14]; rente:2[Buchangabe.Wer=28@28,Buchangabe.Wer=47@47]
+zeile	Ruhmthema	Methode	Lesungen(Int32)	nach 90 Tagen	leer	28	0	0 	
+zeile	Ruhmthema	Methode	Rekorde(Bergangabe,String,String,Boolean,Boolean,Boolean,Int32,Boolean,Boolean,Int32,Double,Int32)	nach 90 Tagen	nicht aufgerufen
+zeile	Ruhmthema	Methode	Preise(Leistung,Boolean,Boolean)	nach 90 Tagen	nicht aufgerufen
+zeile	Ruhmthema	Methode	Kette(Leistung)	nach 90 Tagen	nicht aufgerufen
+zeile	Sammelliste	Speicher	<Ziele>k__BackingField	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Sammelliste	Speicher	<Preise>k__BackingField	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Sammelliste	Eigenschaft	Ziele	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Sammelliste	Eigenschaft	Preise	nach 90 Tagen	keine Person drin	6	0	0 	
+zeile	Themenwahl	Speicher	_dazu	nach 90 Tagen	leer	1	0	0 	
+zeile	Themenwahl	Speicher	_statt	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Toureintrag	Speicher	<Oben>k__BackingField	nach 90 Tagen	gelesen	40	48	0 	rente:5[<Oben>k__BackingField=16,<Oben>k__BackingField=47,<Oben>k__BackingField=72]; tot:2[<Oben>k__BackingField=45,<Oben>k__BackingField=26]
+zeile	Toureintrag	Speicher	<Dabei>k__BackingField	nach 90 Tagen	gelesen	40	56	0 	rente:3[<Dabei>k__BackingField=47,<Dabei>k__BackingField=72,<Dabei>k__BackingField=16]; tot:4[<Dabei>k__BackingField=14,<Dabei>k__BackingField=94,<Dabei>k__BackingField=106]
+zeile	Toureintrag	Speicher	<Tote>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Gipfelteam>k__BackingField	nach 90 Tagen	gelesen	40	104	0 	rente:5[<Gipfelteam>k__BackingField=47,<Gipfelteam>k__BackingField=72,<Gipfelteam>k__BackingField=16]; tot:6[<Gipfelteam>k__BackingField=14,<Gipfelteam>k__BackingField=94,<Gipfelteam>k__BackingField=45]
+zeile	Toureintrag	Speicher	<Hochtraeger>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Weitere>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Gerettet>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Speicher	<Retter>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Oben	nach 90 Tagen	gelesen	40	48	0 	rente:5[Oben=16,Oben=47,Oben=72]; tot:2[Oben=45,Oben=26]
+zeile	Toureintrag	Eigenschaft	Dabei	nach 90 Tagen	gelesen	40	56	0 	rente:3[Dabei=47,Dabei=72,Dabei=16]; tot:4[Dabei=14,Dabei=94,Dabei=106]
+zeile	Toureintrag	Eigenschaft	Tote	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Gipfelteam	nach 90 Tagen	gelesen	40	104	0 	rente:5[Gipfelteam=47,Gipfelteam=72,Gipfelteam=16]; tot:6[Gipfelteam=14,Gipfelteam=94,Gipfelteam=45]
+zeile	Toureintrag	Eigenschaft	Hochtraeger	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Weitere	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Gerettet	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Eigenschaft	Retter	nach 90 Tagen	leer	40	0	0 	
+zeile	Toureintrag	Methode	Rollen(Int32)	nach 90 Tagen	keine Person drin	1120	0	0 	
+zeile	Tourstil	Speicher	<Weitere>k__BackingField	nach 90 Tagen	leer	2	0	0 	
+zeile	Tourstil	Eigenschaft	Weitere	nach 90 Tagen	leer	2	0	0 	
+zeile	Verschwiegen	Speicher	<Leute>k__BackingField	nach 90 Tagen	gelesen	1	6	0 	tot:1[<Leute>k__BackingField=14]
+zeile	Verschwiegen	Speicher	<Oben>k__BackingField	nach 90 Tagen	gelesen	1	4	0 	tot:1[<Oben>k__BackingField=14]
+zeile	Verschwiegen	Eigenschaft	Leute	nach 90 Tagen	gelesen	1	6	0 	tot:1[Leute=14]
+zeile	Verschwiegen	Eigenschaft	Oben	nach 90 Tagen	gelesen	1	4	0 	tot:1[Oben=14]
+zeile	Verteiler	Speicher	_hoerer	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Verteiler	Speicher	_offen	nach 90 Tagen	leer	1	0	0 	
+zeile	Vertrag	Methode	Schreibe()	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Vormerkliste	Speicher	_tage	nach 90 Tagen	gelesen	1	1067	0 	
+zeile	Vormerkliste	Speicher	_nachNr	nach 90 Tagen	gelesen	1	3001	0 	rente:18[Vormerkung.Wer=72,Vormerkung.Wer=16,Vormerkung.Wer=28]; tot:24[Vormerkung.Wer=14,Vormerkung.Wer=26,Vormerkung.Wer=35]
+zeile	Vormerkliste	Speicher	_tun	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Vormerkliste	Methode	Fuer(Int32)	nach 90 Tagen	gelesen	28	185	0 	tot:6[Vormerkung.Wer=74@74,Vormerkung.Wer=356@356,Vormerkung.Wer=450@450]; rente:6[Vormerkung.Wer=413@413,Vormerkung.Wer=452@452,Vormerkung.Wer=16@16]
+zeile	Vormerkliste	Methode	Speichern()	nach 90 Tagen	nicht aufgerufen
+zeile	Vorsatzstand	Speicher	Geschafft	nach 90 Tagen	gelesen	40	117	0 	
+zeile	Wuerfler	Methode	Verteile(Zufall,String,NeuerKletterer,Int32,Int32,Talentstufe,Schwerpunkt,Vorgabe)	nach 90 Tagen	nicht aufgerufen
+zeile	Zeitthema	Speicher	_nahe	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_amBerg	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Zeitthema	Speicher	_nachgeholt	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_neu	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_trifft	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_trifftAm	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_entfuehrt	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_vergeben	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_aufAchttausendern	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Speicher	_angebote	nach 90 Tagen	gelesen	1	5530	0 	
+zeile	Zeitthema	Speicher	_nah	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_hoehenmeter	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zeitthema	Speicher	_bleibt	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Methode	Bei(String)	nach 90 Tagen	gelesen	14	2	0 	
+zeile	Zeitthema	Methode	WerIstAm(String)	nach 90 Tagen	gelesen	14	11	0 	
+zeile	Zeitthema	Methode	VomKern(Fahrt)	nach 90 Tagen	leer	6	0	0 	
+zeile	Zeitthema	Methode	InDerNaehe()	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Methode	FuehrerInDerNaehe()	nach 90 Tagen	leer	1	0	0 	
+zeile	Zeitthema	Methode	Angebote(Reisepunkt,Reisepunkt,DateOnly,Fahrzeug,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Zeitthema	Methode	Reisearten(Int32,String,DateOnly,Fahrzeug,Int32)	nach 90 Tagen	keine Person drin	300	0	0 	
+zeile	Zeitthema	Methode	Weiterreise(String,String,DateOnly)	nach 90 Tagen	keine Person drin	36	0	160 KeyNotFoundException	
+zeile	Zeitthema	Methode	ImUmkreis(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Zeitthema	Methode	Hausberge(Int32)	nach 90 Tagen	keine Person drin	28	0	0 	
+zeile	Zeitthema	Methode	GuteMonate(String)	nach 90 Tagen	gelesen	6	31	8 KeyNotFoundException	
+zeile	Zeitthema	Methode	Monatswerte(String)	nach 90 Tagen	gelesen	6	72	8 KeyNotFoundException	tot:5[Monatswerte(String)=74,Monatswerte(String)=81,Monatswerte(String)=94]; rente:5[Monatswerte(String)=58,Monatswerte(String)=100,Monatswerte(String)=53]
+zeile	Zeitungsausgabe	Speicher	<Meldungen>k__BackingField	nach 90 Tagen	gelesen	40	196	0 	tot:12[Zeitungsmeldung.Wer=356,Zeitungsmeldung.Wer=35,Zeitungsmeldung.Wer=74]; rente:9[Zeitungsmeldung.Wer=194,Zeitungsmeldung.Wer=100,Zeitungsmeldung.Wer=72]
+zeile	Zeitungsausgabe	Eigenschaft	Meldungen	nach 90 Tagen	gelesen	40	196	0 	tot:12[Zeitungsmeldung.Wer=356,Zeitungsmeldung.Wer=35,Zeitungsmeldung.Wer=74]; rente:9[Zeitungsmeldung.Wer=194,Zeitungsmeldung.Wer=100,Zeitungsmeldung.Wer=72]
+zeile	Zielregeln	Speicher	_prozent	nach 90 Tagen	gelesen	1	2220	0 	rente:8[_prozent.Value=100,_prozent.Value=58,_prozent.Value=16]; tot:13[_prozent.Value=14,_prozent.Value=57,_prozent.Value=89]
+zeile	Zielregeln	Speicher	_vonHand	nach 90 Tagen	gelesen	1	68	0 	
+zeile	Zielregeln	Speicher	_jeGebirge	nach 90 Tagen	gelesen	1	251	0 	tot:22[_jeGebirge.Key=14,_jeGebirge.Key=26,_jeGebirge.Key=35]; rente:16[_jeGebirge.Key=16,_jeGebirge.Key=28,_jeGebirge.Key=40]
+zeile	Zielregeln	Speicher	_lager	nach 90 Tagen	gelesen	1	96	0 	tot:6[_lager.Key=14,_lager.Key=74,_lager.Key=89]; rente:2[_lager.Key=194,_lager.Key=123]
+zeile	Zielregeln	Speicher	_stueck	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_stueckAn	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_unsicher	nach 90 Tagen	gelesen	1	32	0 	
+zeile	Zielregeln	Speicher	_zone	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_monate	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_basis	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Speicher	_reserve	nach 90 Tagen	gelesen	1	354	0 	tot:1[_reserve.Value=14]
+zeile	Zielregeln	Eigenschaft	Stuecke	nach 90 Tagen	keine Person drin	1	0	0 	
+zeile	Zielregeln	Methode	AusWetter(String)	nach 90 Tagen	leer	0	0	14 KeyNotFoundException	
+zeile	Zielsuche	Speicher	<Berge>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Zielsuche	Speicher	<Wand>k__BackingField	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Zielsuche	Speicher	<Abenteuer>k__BackingField	nach 90 Tagen	leer	40	0	0 	
+zeile	Zielsuche	Speicher	<Kleiner>k__BackingField	nach 90 Tagen	gelesen	40	2	0 	
+zeile	Zielsuche	Eigenschaft	Berge	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Wand	nach 90 Tagen	keine Person drin	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Abenteuer	nach 90 Tagen	leer	40	0	0 	
+zeile	Zielsuche	Eigenschaft	Kleiner	nach 90 Tagen	gelesen	40	2	0 	
+zeile	Zweisam	Speicher	Nein	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	Letzter	nach 90 Tagen	gelesen	1	5	0 	
+zeile	Zweisam	Speicher	Touren	nach 90 Tagen	gelesen	1	9	0 	
+zeile	Zweisam	Speicher	Gesagt	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	Bezahlt	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	Unklar	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	WegAerger	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	Geld	nach 90 Tagen	gelesen	1	6	0 	
+zeile	Zweisam	Speicher	Reisen	nach 90 Tagen	leer	1	0	0 	
+zeile	Zweisam	Speicher	Nur	nach 90 Tagen	leer	1	0	0 	

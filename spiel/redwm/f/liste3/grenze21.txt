@@ -1,0 +1,93 @@
+    0 Error(s)
+info	Partner 196, hält ruhig aus bis Stufe 2
+stimmt	Privatleben 137 erst ab dem Alter gefragt	18 Jahre-1 Tage	soll False	ist False
+stimmt	Privatleben 137 erst ab dem Alter gefragt	18 Jahre+0 Tage	soll True	ist True
+stimmt	Privatleben 137 erst ab dem Alter gefragt	18 Jahre+1 Tage	soll True	ist True
+stimmt	Privatleben 170 erzählen muss nur, wen man nicht kennt	kein Kletterer, knapp unter dem Ruhm	soll True	ist True
+stimmt	Privatleben 170 erzählen muss nur, wen man nicht kennt	kein Kletterer, genau der Ruhm	soll False	ist False
+stimmt	Privatleben 170 erzählen muss nur, wen man nicht kennt	kein Kletterer, knapp darüber	soll False	ist False
+stimmt	Privatleben 170 erzählen muss nur, wen man nicht kennt	kein Kletterer, Ruhm 0	soll True	ist True
+stimmt	Privatleben 170 erzählen muss nur, wen man nicht kennt	Kletterer, Ruhm 0	soll False	ist False
+stimmt	Privatleben 212 Kinderwunsch nach der Jahreszahl	Wurf 0.134, Anteil 0.87	soll True	ist True
+stimmt	Privatleben 212 Kinderwunsch nach der Jahreszahl	Wurf 0.956, Anteil 0.87	soll False	ist False
+stimmt	Privatleben 212 Kinderwunsch nach der Jahreszahl	Wurf 0.012, Anteil 0.87	soll True	ist True
+stimmt	Privatleben 212 Kinderwunsch nach der Jahreszahl	Wurf 0.993, Anteil 0.87	soll False	ist False
+stimmt	Privatleben 223 wer darunter liegt, bleibt Freund	Schwelle knapp unter dem Wert, Wert 0.612	soll Ja	ist Ja
+stimmt	Privatleben 223 wer darunter liegt, bleibt Freund	Schwelle genau der Wert, Wert 0.612	soll Ja	ist Ja
+stimmt	Privatleben 223 wer darunter liegt, bleibt Freund	Schwelle knapp darüber, Wert 0.612	soll Nein	ist Nein
+stimmt	Privatleben 400 Schwanger nur im Anteil des Monats	Wurf 0.134, Anteil 0.150	soll True	ist True
+stimmt	Privatleben 400 Schwanger nur im Anteil des Monats	Wurf 0.181, Anteil 0.150	soll False	ist False
+info	Punkt 50, wieder gut ab 10 darüber
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 100	soll 4	ist 4
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 80.01	soll 4	ist 4
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 80	soll 4	ist 4
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 79.99	soll 3	ist 3
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 65.01	soll 3	ist 3
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 65	soll 3	ist 3
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 64.99	soll 2	ist 2
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 60.01	soll 2	ist 2
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 60	soll 2	ist 2
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 59.99	soll 1	ist 1
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 50	soll 1	ist 1
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 49.99	soll 0	ist 0
+stimmt	Privatleben 412 Stimmung des Partners	Sympathie 0	soll 0	ist 0
+stimmt	Privatleben 414 Kind angekündigt	Geburt in 0 Tagen	soll False	ist False
+stimmt	Privatleben 414 Kind angekündigt	Geburt in 1 Tagen	soll True	ist True
+stimmt	Privatleben 414 Kind angekündigt	Geburt in 244 Tagen	soll True	ist True
+stimmt	Privatleben 414 Kind angekündigt	Geburt in 245 Tagen	soll False	ist False
+stimmt	Privatleben 414 Kind angekündigt	Geburt in 246 Tagen	soll False	ist False
+stimmt	Privatleben 414 wohnt zusammen	WohntMit True, getrennt wohnend seit 0	soll True	ist True
+stimmt	Privatleben 414 wohnt zusammen	WohntMit True, getrennt wohnend seit 1	soll False	ist False
+stimmt	Privatleben 414 wohnt zusammen	WohntMit False, getrennt wohnend seit 0	soll False	ist False
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 20, Anteil 0.200	soll True	ist True
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 30, Anteil 0.200	soll True	ist True
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 40, Anteil 0.030	soll True	ist True
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 44, Anteil 0.000	soll False	ist False
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 45, Anteil 0.000	soll False	ist False
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 46, Anteil 0.000	soll False	ist False
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 50, Anteil 0.000	soll False	ist False
+stimmt	Privatleben 434 Kinderwunsch nur, wenn noch möglich	Mutter 60, Anteil 0.000	soll False	ist False
+stimmt	Privatleben 439 Arbeit wieder nur mit Kind	kein Kind	soll False	ist False
+stimmt	Privatleben 439 nicht in der Babypause	Pause bis heute+1 Tage	soll False	ist False
+stimmt	Privatleben 439 nicht in der Babypause	Pause bis heute+0 Tage	soll True	ist True
+stimmt	Privatleben 439 nicht in der Babypause	Pause bis heute-1 Tage	soll True	ist True
+info	511 1190.4 km ergibt False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 79.99, Kind -1: 0 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 79.99, Kind 5: 0 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 79.99, Kind 6: -1 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 79.99, Kind 17: -1 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 79.99, Kind 18: 0 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 80, Kind -1: 1 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 80, Kind 5: 1 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 80, Kind 6: 0 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 80, Kind 17: 0 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach China, Sympathie 80, Kind 18: 1 von -1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 79.99, Kind -1: 0 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 79.99, Kind 5: 0 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 79.99, Kind 6: -1 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 79.99, Kind 17: -1 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 79.99, Kind 18: 0 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 80, Kind -1: 1 von 1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 80, Kind 5: 1 von 1	soll True	ist True
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 80, Kind 6: 0 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 80, Kind 17: 0 von 1	soll False	ist False
+stimmt	Privatleben 518 und 519 Punkte gegen Schwelle	China nach USA, Sympathie 80, Kind 18: 1 von 1	soll True	ist True
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	0 Tage, 1 Leute	soll 3	ist 3
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	0 Tage, 2 Leute	soll 2	ist 2
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	1 Tage, 1 Leute	soll 3	ist 3
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	1 Tage, 2 Leute	soll 2	ist 2
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	27 Tage, 1 Leute	soll 3	ist 3
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	27 Tage, 2 Leute	soll 2	ist 2
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	28 Tage, 1 Leute	soll 3	ist 3
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	28 Tage, 2 Leute	soll 2	ist 2
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	29 Tage, 1 Leute	soll 3	ist 3
+stimmt	Privatleben 574 Dauer und Alleingang gehen ein	29 Tage, 2 Leute	soll 2	ist 2
+stimmt	Privatleben 584 Grenze zwischen Ja, ungern und Streit	Sympathie 40, 0 bis 500 Tage, Wechsel bei 0 Einverstanden, 74 Ungern, 119 Streit	soll 0	ist 0
+stimmt	Privatleben 584 Grenze zwischen Ja, ungern und Streit	Sympathie 100, 0 bis 500 Tage, Wechsel bei 0 Einverstanden, 92 Ungern, 137 Streit	soll 0	ist 0
+stimmt	Privatleben 595 fragt nur, wer es nicht ohnehin weiß	knapp unter dem Ruhm	soll True	ist True
+stimmt	Privatleben 595 fragt nur, wer es nicht ohnehin weiß	genau der Ruhm	soll False	ist False
+stimmt	Privatleben 595 fragt nur, wer es nicht ohnehin weiß	knapp darüber	soll False	ist False
+stimmt	Privatleben 595 fragt nur, wer es nicht ohnehin weiß	Ruhm 0	soll True	ist True
+stimmt	Privatleben 595 fragt nur, wer es nicht ohnehin weiß	Kletterer	soll False	ist False
+info	Mitkommen ab mehr als 4 Wochen, Wesen Ungeduldig, Undiszipliniert, Verantwortungslos, LeichtEntmutigt
+info	stimmt 87, Abweichung 0

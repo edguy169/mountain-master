@@ -167,6 +167,12 @@ LeuteFrauen.cs|NimmtFrauMit|punkte >= braucht|grenze19
 GeldGeber.cs|GibtDazu|betrag <= 0|grenze20
 ZeitthemaReisen.cs|public|a.Preis <= konto|grenze20'''
 nach = [z.split('|') for z in N.splitlines()]
+# Ab grenze21 je Zeile eingetragen: Datei, Zeilennummer, Probe
+Z = {}
+for teil in '''Privatleben.cs|grenze21|137 170 212 223 400 412 414 434 439 518 519 574 584 595
+Privatleben.cs|grenze22|229 230 306 325 495 511 548 614 622 678 707'''.splitlines():
+    d, probe, nr = teil.split('|')
+    for n in nr.split(): Z[(d, n)] = probe
 benutzt = collections.Counter()
 out = []
 for r in rows:
@@ -174,7 +180,9 @@ for r in rows:
     if klasse != 'Tor': urteil, grund = 'kein Tor', klasse[10:]
     else:
         treffer = [n for n in nach if datei.endswith('/' + n[0]) and methode == n[1] and n[2] in code]
-        if treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
+        z = next((v for (d, n), v in Z.items() if datei.endswith('/' + d) and n == zeile), None)
+        if z: urteil, grund = 'stimmt', 'Probe ' + z
+        elif treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
         else: urteil, grund = 'nicht geprüft', 'vom Skript eingetragen, nicht nachgerechnet, keine Einzeldurchsicht festgehalten'
     out.append((urteil, art, datei, zeile, methode, grund, code))
 pathlib.Path('spiel/redwm/f/liste3/ergebnis.tsv').write_text(''.join('\t'.join(o) + '\n' for o in out))
