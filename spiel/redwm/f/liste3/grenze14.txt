@@ -1,0 +1,26 @@
+info	Sympathie ab 68, Abstand höchstens 10 Jahre, Jahr 365.25
+stimmt	Familie 140 Sympathie für ein Paar	er zu ihr 67.99	soll False	ist False
+stimmt	Familie 140 Sympathie für ein Paar	sie zu ihm 67.99	soll False	ist False
+stimmt	Familie 140 Sympathie für ein Paar	er zu ihr 68	soll True	ist True
+stimmt	Familie 140 Sympathie für ein Paar	sie zu ihm 68	soll True	ist True
+stimmt	Familie 141 Altersabstand	3652 Tage	soll True	ist True
+stimmt	Familie 141 Altersabstand	3653 Tage	soll False	ist False
+stimmt	Familie 140 Partner erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	Familie 140 Partner erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	Familie 175 Kind erst ab 18 beider	Geburt -1 Tage	soll 0	ist 0
+stimmt	Familie 175 Kind erst ab 18 beider	Geburt +0 Tage	soll 1	ist 1
+stimmt	Familie 175 Kind erst ab 18 beider	Geburt +1 Tage	soll 1	ist 1
+stimmt	Familie 251 Kind zählt bis zum Geburtstag	18. Geburtstag -1 Tage nach heute	soll False	ist False
+stimmt	Familie 251 Kind zählt bis zum Geburtstag	18. Geburtstag +0 Tage nach heute	soll False	ist False
+stimmt	Familie 251 Kind zählt bis zum Geburtstag	18. Geburtstag +1 Tage nach heute	soll True	ist True
+stimmt	Familie 222 schon unterwegs	-1 Tage zu 9 Monaten	soll 1	ist 1
+stimmt	Familie 222 schon unterwegs	+0 Tage zu 9 Monaten	soll 1	ist 1
+stimmt	Familie 222 schon unterwegs	+1 Tage zu 9 Monaten	soll 0	ist 0
+info	Partner 81, HabPartner True
+stimmt	Privatleben 706 Unklares verjährt nach 120 Tagen	119 Tage alt	soll 1	ist 1
+stimmt	Privatleben 706 Unklares verjährt nach 120 Tagen	120 Tage alt	soll 1	ist 1
+stimmt	Privatleben 706 Unklares verjährt nach 120 Tagen	121 Tage alt	soll 0	ist 0
+stimmt	Privatleben 666 Wegzeit zählt 365 Tage	364 Tage alt	soll True	ist True
+stimmt	Privatleben 666 Wegzeit zählt 365 Tage	365 Tage alt	soll False	ist False
+stimmt	Privatleben 666 Wegzeit zählt 365 Tage	366 Tage alt	soll False	ist False
+info	stimmt 23, Abweichung 0

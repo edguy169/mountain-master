@@ -124,7 +124,19 @@ Streit.cs|Gilt|D.Rivale.Ab|grenze12
 Streit.cs|BereutStreit|D.Entschuldigung.Streit|grenze12
 Genehmigungen.cs|Gesperrt|s.Bis > tag.DayNumber|grenze12
 Genehmigungen.cs|DarfErLos|AddDays(1)|grenze12
-GeldGeber.cs|Frei|jahr <= K.Heute.Year|grenze12'''
+GeldGeber.cs|Frei|jahr <= K.Heute.Year|grenze12
+PlanungSpieler.cs|Vorschlaege|Alter(wer) < 15|grenze13
+PlanungSpieler.cs|Plane|t.Ab < K.Heute|grenze13
+PlanungSpieler.cs|Antwortfrist||grenze13
+Einladen.cs|LeiterHat|>= m|grenze13
+Staat.cs|Beste|Alter(w) >= 18|grenze13
+Familie.cs|Passt||grenze14
+Familie.cs|GemeinsamMoeglich||grenze14
+Familie.cs|NurNochSchwanger||grenze14
+Privatleben.cs|LiestZeitung|x.Tag < Tag - 120|grenze14
+Privatleben.cs|WiederZuhause|Tag - 365|grenze14
+Vereinsziele.cs|Vereinsplan|m <= geld|grenze15
+Vereinsziele.cs|Vormerken|los > K.Heute|grenze15'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

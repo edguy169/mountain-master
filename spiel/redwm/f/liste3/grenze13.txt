@@ -1,0 +1,20 @@
+info	Person mit Vorschlägen 2, Anzahl 3
+stimmt	PlanungSpieler 65 ab 15 Jahren	15 Jahre-1 Tage	soll True	ist True
+stimmt	PlanungSpieler 65 ab 15 Jahren	15 Jahre+0 Tage	soll False	ist False
+stimmt	PlanungSpieler 65 ab 15 Jahren	15 Jahre+1 Tage	soll False	ist False
+stimmt	PlanungSpieler 81 nicht in die Vergangenheit	gestern	soll True	ist True
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 0 Tagen, Dauer 2	soll 0	ist 0
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 1 Tagen, Dauer 2	soll 0	ist 0
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 2 Tagen, Dauer 2	soll 1	ist 1
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 1 Tagen, Dauer 2	soll 0	ist 0
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 100 Tagen, Dauer 3	soll 1	ist 1
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 100 Tagen, Dauer 4	soll 3	ist 3
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 3 Tagen, Dauer 10	soll 2	ist 2
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 4 Tagen, Dauer 10	soll 3	ist 3
+stimmt	PlanungSpieler 130 Frist zum Überlegen	Abreise in 100 Tagen, Dauer 10	soll 3	ist 3
+stimmt	Einladen 109 Leiter kann zahlen	99999 bei frei 100000	soll True	ist True
+stimmt	Einladen 109 Leiter kann zahlen	100000 bei frei 100000	soll True	ist True
+stimmt	Einladen 109 Leiter kann zahlen	100001 bei frei 100000	soll False	ist False
+stimmt	Staat 56 Beste erst ab 18	18 Jahre-1 Tage (Polen)	soll False	ist False
+stimmt	Staat 56 Beste erst ab 18	18 Jahre+0 Tage (Polen)	soll True	ist True
+info	stimmt 18, Abweichung 0

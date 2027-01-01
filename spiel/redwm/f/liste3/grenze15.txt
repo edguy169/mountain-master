@@ -1,0 +1,30 @@
+info	Verein verein_01, Ziel OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA, Expedition True, Leute 12, Kosten 175277
+stimmt	Vereinsziele 61 Geld reicht genau	verein_01: 175277	soll 12	ist 12
+stimmt	Vereinsziele 61 Geld reicht genau	verein_01: 175278	soll 12	ist 12
+stimmt	Vereinsziele 61 ein Mark zu wenig	verein_01: 175276	soll True	ist True
+stimmt	Vereinsziele 61 ohne Geld kein Plan	verein_01: 0	soll True	ist True
+info	Verein verein_02, Ziel OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS, Expedition False, Leute 4, Kosten 7984
+stimmt	Vereinsziele 61 Geld reicht genau	verein_02: 7984	soll 4	ist 4
+stimmt	Vereinsziele 61 Geld reicht genau	verein_02: 7985	soll 4	ist 4
+stimmt	Vereinsziele 61 ein Mark zu wenig	verein_02: 7983	soll True	ist True
+stimmt	Vereinsziele 61 ohne Geld kein Plan	verein_02: 0	soll True	ist True
+stimmt	Vereinsziele 61 mindestens zwei	verein_02: 3992	soll 2	ist 2
+stimmt	Vereinsziele 61 mindestens zwei	verein_02: 3991	soll True	ist True
+info	Verein verein_04, Ziel OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO, Expedition False, Leute 3, Kosten 6774
+stimmt	Vereinsziele 61 Geld reicht genau	verein_04: 6774	soll 3	ist 3
+stimmt	Vereinsziele 61 Geld reicht genau	verein_04: 6775	soll 3	ist 3
+stimmt	Vereinsziele 61 ein Mark zu wenig	verein_04: 6773	soll True	ist True
+stimmt	Vereinsziele 61 ohne Geld kein Plan	verein_04: 0	soll True	ist True
+stimmt	Vereinsziele 61 mindestens zwei	verein_04: 4516	soll 2	ist 2
+stimmt	Vereinsziele 61 mindestens zwei	verein_04: 4515	soll True	ist True
+info	Verein verein_06, Ziel OBJ_HIMALAYA_GARHWAL_HIMALAYA_KAMET, Expedition True, Leute 6, Kosten 19258
+stimmt	Vereinsziele 61 Geld reicht genau	verein_06: 19258	soll 6	ist 6
+stimmt	Vereinsziele 61 Geld reicht genau	verein_06: 19259	soll 6	ist 6
+stimmt	Vereinsziele 61 ein Mark zu wenig	verein_06: 19257	soll True	ist True
+stimmt	Vereinsziele 61 ohne Geld kein Plan	verein_06: 0	soll True	ist True
+info	Vereine 39, geprüft alpin 2, Expedition 2
+stimmt	Vereinsziele 72 Vormerkung nie in der Vergangenheit	Vorlaufbeginn -1 Tage	soll 06/20/1965	ist 06/20/1965
+stimmt	Vereinsziele 72 Vormerkung nie in der Vergangenheit	Vorlaufbeginn +0 Tage	soll 06/20/1965	ist 06/20/1965
+stimmt	Vereinsziele 72 Vormerkung nie in der Vergangenheit	Vorlaufbeginn +1 Tage	soll 06/20/1965	ist 06/20/1965
+stimmt	Vereinsziele 72 Vormerkung nie in der Vergangenheit	Vorlaufbeginn +39 Tage	soll 07/28/1965	ist 07/28/1965
+info	stimmt 24, Abweichung 0
