@@ -382,3 +382,56 @@ Reihenfolge: erst Bedingungen und Entscheidungen bauen, dann warten, bis G1 die 
 11. **Verdursten und Verhungern im Lager** (Prüfer 1, F54, Anfrage 116): Wer noch gehen kann, steigt von selbst ab, das Vorspulen hält vorher an und fragt.
 12. **Alte Flicken:** Tabelle aller Stellen mit „EICHEN“ im Programm und in den Daten: was, warum, Konzept oder echte Quelle, oder nur damit die Zahl passte. Noch nichts zurücknehmen außer Punkt 5, erst Vorschlag.
 13. Danach eine Vergleichsmessung wie in EICHEN-M, mit und ohne Flaschen in der Mischung aus Punkt 9.
+
+# EICHEN-O, aufräumen vor dem Eichen (Betreuer, 01.01.2027, 22:00, Chat S4e)
+
+EICHEN-N ist angenommen. Gedreht wird weiter nichts, und gemessen wird erst, wenn G1 mit KARTEN-S 9 (Eisabbrüche) fertig ist.
+
+1. **Fehlerliste Prototyp, Expedition.** In `BERICHT_REDPROTO.md` alle offenen Punkte mit „(S4e)“, dazu 64 und 85: 15 bis 20, 26, 41 bis 43, 64 bis 68, 85, 88, 89, 92. Punkt 74 macht WM-ZEIT. Was EICHEN-N schon erledigt hat (15, 17, 89), nur nachprüfen und eintragen. 65: Gründe nennen und vor dem Aufbruch warnen.
+2. **Ohne Flasche, ab wann,** überall dieselbe Regel, in der Expedition und beim Planen: ab 8.400 m Höhe 8 und Ausdauer 8 (Konzept, Probe am Everest: 8 und 8 ist das Minimum, mit 9 eine sehr gute Chance), darunter Höhe 6 (ANNAHME). Die 9 war nach der Zahl gewählt.
+3. **Flaschen nur für alle oder keinen** bleibt vorerst. **Vorsichtige ganz oder gar nicht** bleibt.
+4. **Schlafzeug prüfen.** Beim Packen und vor dem Losgehen fragt sich jeder, ob das Schlafzeug für die Nächte auf der Route reicht (Cassin zu zweit). Gilt für alle Touren.
+5. **Messen wie in echt.** Die Messung in EICHEN-N lief ganz als „Freunde“. Gegenprobe des Betreuers mit den Karten von 21:00 Uhr, je 150 Expeditionen, Flaschen gemischt, Leute oben und Tote (alle) von 100, Freunde gegen Auftraggeber: Annapurna 30 und 17 oben, 13,1 und 9,2 tot. Cho Oyu 59 und 24 oben, 2,2 und 0,6 tot. Manaslu 14 und 9 oben, 9,5 und 9,1 tot. Wem die Expedition gehört, ist also ein großer Hebel. Baue eine Mischung für die Messung, die aus der Zusammenstellung des World Mode kommt (wie viele Fahrten an Achttausendern gehören dort in welchem Jahrzehnt wem), nicht von Hand gewählt, und lege daneben, zu welchen Jahren die echten Zahlen gehören.
+6. **Flicken 1 bis 5, 9 bis 12 und 14** so vorbereiten, dass jeder einzeln an und aus geht, nur zum Messen (`--setze` reicht, wenn es das schon kann). Noch nichts herausnehmen.
+7. **Rote Prüfungen:** `Zufällige Klicks mit Spielstand` (alter Ort der Datei) und die Zeitgrenze beim Lesen der Blätter in Ordnung bringen. Die zwei am Eiger erst nach KARTEN-S 9 ansehen.
+
+Danach der nächste Schritt, eigener Auftrag: neue Karten messen, Flicken herausnehmen, messen, drehen.
+Bericht `spiel/BERICHT_EICHEN_O.md`.
+
+# EICHEN-P, Flaschen für jeden einzeln (Auftraggeber, 01.01.2027, 22:20, Chat S4e, nach EICHEN-O, vor der großen Messung)
+
+Ersetzt in EICHEN-O die Punkte 2 und 3 zu den Flaschen.
+
+1. **Gemischte Teams gehen.** Jeder entscheidet für sich, auch der Spieler. Der Leiter plant Flaschen und Lasten für die, die welche nehmen. Er kann es jemandem ausreden oder verbieten, nach seinem Charakter und dem Vertrauen.
+2. **Wer ohne geht,** geht möglichst mit anderen ohne in einer Seilschaft, weil das Tempo sonst nicht passt. Ob er im Notfall eine Flasche bekommt, hängt daran, ob oben eine übrig ist.
+3. **Ab wann jemand ohne geht.** Untergrenze ab 8.400 m ist Höhe 8 und Ausdauer 8 (Konzept), darunter Höhe 6 (ANNAHME). Die Untergrenze ist nicht die sichere Seite: Mit 8 kommen laut Probe im Konzept 74 von 100 heil zurück, mit 9 sind es 93. Jeder vergleicht dieses Risiko mit der eigenen Grenze aus seinem Charakter. Waghalsige gehen schon mit 8, die meisten erst mit 9, Vorsichtige nehmen auch dann eher die Flasche. Kein eigener neuer Wert dafür, es gelten die vorhandenen Grenzen. In der Expedition und beim Planen dieselbe Regel.
+
+# Neu aufgeteilt (Auftraggeber, 01.01.2027, 23:15): S4e macht nur noch das Eichen
+
+EICHEN-O und EICHEN-P lagen ganz bei S4e, deshalb wartete alles auf ihn. Jetzt drei Chats nebeneinander:
+
+| Chat | Was | Stellen |
+|---|---|---|
+| **S4e** | EICHEN-O Punkt 5, 6 und 7, dann EICHEN-Q | Messung, Zahlen in `daten/`, Gefahren |
+| **S4c** | EICHEN-P (Flaschen für jeden einzeln), dazu Punkt 4 (Schlafzeug) und aus der Fehlerliste 64, 66 und 85 (Packen, Flaschen, Zahl der Lager) | `Flaschenwahl`, `Lager/`, Plan, Packen |
+| **5G** | EICHEN-O Punkt 1 ohne 64, 66 und 85: 15 bis 20, 26, 41 bis 43, 65, 67, 68, 88, 89, 92 | `Leiten/ExpeditionLager`, `ExpeditionNot`, `ExpeditionTag`, `ExpeditionMorgen`, Seiten der Expedition |
+
+Hat S4e von Punkt 1, 2 oder 4 schon etwas gebaut, lädt er es zuerst hoch und schreibt in `BRUECKE.md`, was erledigt ist. Das machen die anderen dann nicht noch einmal.
+
+# EICHEN-Q, eichen (Chat S4e)
+
+Die Karten sind fertig bis auf den Manaslu (G1, KARTEN-S 10). Gleich anfangen mit allem, was nicht an Flaschen hängt.
+
+1. **Einzelne Touren zuerst:** Nose, Eiger (Nordwand, Westflanke, Mittellegi), Mont Blanc, Rainier, Mount Cook, Matterhorn, Kilimandscharo, Cassin, Denali. Neue Karten messen, dann die Flicken 1 bis 5, 9 bis 12 und 14 **einzeln** herausnehmen und nach jedem messen. Was ohne Flicken stimmt, bleibt draußen. Was danebenliegt: erst die Ursache suchen, dann erst eine Zahl drehen, und nur eine, die als Annahme geführt ist, mit echtem Vergleichswert und Quelle.
+2. **Flicken 1 (Eis nur 0,4 mal)** fällt weg, seit KARTEN-S 9 rechnet das die Karte selbst.
+3. **Dann die Achttausender** mit der echten Mischung aus Punkt 5, zuerst ohne den Teil mit gemischten Teams. Sobald S4c fertig ist, noch einmal messen.
+4. **Jahrzehnte:** dieselben Expeditionen 1970, 1985 und 2015. Die Toten müssen spürbar sinken, ohne dass es dafür einen eigenen Wert gibt.
+5. **Ziele** je Berg mit Jahren, aus denen die echte Zahl stammt. Am Everest sterben zurzeit eher zu wenige (0,8 statt 2,2 Mitglieder von 100), am Manaslu zu viele (9,4 statt 2,9).
+6. **Nie** den Zielwert durch eine Regel nur für einen Berg treffen.
+7. Nach jeder Runde Tabelle hochladen: was geändert, warum, vorher, nachher.
+
+Bericht `spiel/BERICHT_EICHEN_Q.md`.
+
+**Übergabe (23:18 Uhr):** S4e hatte EICHEN-O schon angefangen und lädt seinen Stand hoch. S4c und 5G beginnen sofort mit Lesen und Nachstellen und ändern Programmstellen erst, wenn in `BRUECKE.md` steht, was S4e erledigt hat. Steht dort nach einer Stunde noch nichts, fangen sie mit dem an, was auf main sichtbar offen ist.
+
+S4c: Bericht `spiel/BERICHT_EICHEN_P.md`. 5G: Bericht `spiel/BERICHT_FIX14_C.md`.

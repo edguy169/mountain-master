@@ -64,7 +64,7 @@ public static class Bergereignisse
     /// <summary>Gibt es für ein neues Ereignis noch keinen Text, gilt so lange das alte (TEXTWERTE Punkt 10). null heißt, es bleibt bis dahin still.</summary>
     public static Bergereignis? Solange(Bergereignis e) => e.Kennung == "berg.kommt_wieder_allein" ? Bergereignis.Neu("berg.lager_erreicht", e.Tag, e.Uhr, e.Feld, null, e.Werte, e.Dazu, e.Bemerkt).Wie(e) : null;
     /// <summary>Ereignisse, zu denen TEXTE den Text noch schreibt. Sie melden schon alles, erzählt wird davon nichts.</summary>
-    public static readonly IReadOnlySet<string> NochOhneText = new HashSet<string>(StringComparer.Ordinal) { "berg.arbeit_am_weg", "berg.zelt_versetzt", "berg.flaschen_abgelegt", "berg.neuer_leiter", "berg.gipfelgang_abgesagt", "berg.wartet_auf_wetter", "berg.kommt_wieder_allein", "berg.schmelze_beginnt", "berg.warnung_uebergangen", "berg.umkehr_war_richtig" };
+    public static readonly IReadOnlySet<string> NochOhneText = new HashSet<string>(StringComparer.Ordinal) { "berg.arbeit_am_weg", "berg.zelt_versetzt", "berg.flaschen_abgelegt", "berg.neuer_leiter", "berg.gipfelgang_abgesagt", "berg.wartet_auf_wetter", "berg.schmelze_beginnt", "berg.warnung_uebergangen", "berg.umkehr_war_richtig" };
 
     /// <summary>Alle Lücken für Werte und was darin steht.</summary>
     public static readonly IReadOnlyDictionary<string, string> Lueckenwerte = new Dictionary<string, string>(StringComparer.Ordinal)

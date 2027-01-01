@@ -106,7 +106,7 @@ public sealed partial class Spielwerte
         var seiten = new List<(string Id, string Name)>(); if (_t.Unterwegs) seiten.Add((Seitennamen.AmBerg, "seite.alle_nav_berg")); seiten.Add((Seitennamen.Expedition, "seite.alle_nav_expedition")); seiten.Add((Seitennamen.Planung, "seite.alle_nav_planung"));
         return new JsonObject
         {
-            ["datum"] = Fmt.Tag(Formate.Gerundet(Tourtag, uhr).Tag), ["uhr"] = s is null && Lektion is null ? "" : T("seite.spiel_etwa_uhr", ("uhr", Fmt.Uhr((int)Math.Round(uhr) % 24))), ["ort"] = ZiehtAb ? T("seite.spiel_abstieg") : T("seite.spiel_ort_hoehe", ("ort", Bergname(Berg)), ("hoehe", Fmt.Meter(Meer(feld)))), ["wetter"] = wetter, ["zeichen"] = zeichen,
+            ["datum"] = Fmt.Tag(Formate.Gerundet(Tourtag, uhr).Tag), ["uhr"] = s is null && Lektion is null ? "" : T("seite.spiel_etwa_uhr", ("uhr", Fmt.Uhr((int)Math.Round(uhr) % 24))), ["ort"] = ZiehtAb ? T("seite.spiel_abstieg") : T("seite.spiel_ort_hoehe", ("ort", Bergname(Berg)), ("hoehe", s is null && Ex is not null && feld >= 0 ? Lagermeter(feld) : Fmt.Meter(Meer(feld)))), ["wetter"] = wetter, ["zeichen"] = zeichen,
             ["zustand"] = s is null ? Zustand(_kern.Koerper(_t.Ich)) : new JsonObject(), ["seiten"] = Liste(seiten.Select(p => new JsonObject { ["id"] = p.Id, ["name"] = T(p.Name), ["an"] = p.Id == seite })), ["name"] = K(_t.Ich).Name, ["gesicht"] = Gesicht(_t.Ich),
         };
     }

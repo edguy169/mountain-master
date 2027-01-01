@@ -112,6 +112,8 @@ async def ein_abenteuer(s,r,nr,kern,ordner,zeiten,log):
                 vorher=await g.evaluate('window.__text()')
                 if not frei:kern.an('{"seite":"menue","art":"beenden","daten":{}}')
                 await kern.ende();await kern.start(ordner);kern.seiten=[g];await g.reload();await s.steht('start');await g.evaluate(SPIELER);await g.evaluate(OHNE_MALEN);await klick(M('laden'))
+                if await da('.staende'):      # die Liste aller Spielstände, der zuletzt gespeicherte steht oben
+                    await klick('.staende .spielstand:first-child .wichtig')
                 while (await sieh())['ueber']:await klick('.kreuz, button')
                 jetzt=await g.evaluate('window.__text()');geladen+=1;weg.append('NEU GELADEN')
                 if jetzt!=vorher:raise Exception(f'nach dem Laden steht etwas anderes da: {vorher[:300]!r} statt {jetzt[:300]!r}')

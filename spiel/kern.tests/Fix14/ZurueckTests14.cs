@@ -68,7 +68,7 @@ public static class Zurueck14Tests
     {
         string? U(string n) => Environment.GetEnvironmentVariable(n); if (U("N14W") is null && U("N14P") is null && U("N14L") is null) { using var t = new GanzeTour(nr); BisZurueck(t, not, abbrechen, sag); sag($"ENDE {Hier(t)}: {Lage(t)}\n  DAVOR {Lage(Davor)}"); return; }
         using var x = new GanzeTour(nr); var plan = U("N14P") is { } pl ? Spieltest.Plaene[pl] : West(int.Parse(U("N14L") ?? "4"), "Strong", int.Parse(U("N14J") ?? "1985")); Spieltest.StelleEin(x, plan); x.Klick("los"); int n = 0, wann = int.Parse(U("N14T") ?? "4"), karten = int.Parse(U("N14K") ?? "40");
-        string h = Spiele(x, (U("N14W") ?? "Go on").Split(','), y => { if (Hier(y) == "expedition") return n > wann; if (Hier(y) != "berg") return false; if (n++ == wann && not != "nichts") sag("NOT " + Notprobe.Tu(y.Kern, not)); return n > karten; }, sag); sag($"ENDE {h}: {Lage(x)}");
+        string h = Spiele(x, (U("N14W") ?? "Go on,Keep going down").Split(','), y => { if (Hier(y) == "expedition") return n > wann; if (Hier(y) != "berg") return false; if (n++ == wann && not != "nichts") sag("NOT " + Notprobe.Tu(y.Kern, not)); return n > karten; }, sag); sag($"ENDE {h}: {Lage(x)}");
     }
     /// <summary>Zum Nachstellen von Hand: N14 die Notlagen, N14N wie viele Startzahlen, N14A=1 bricht jede Rettung ab. Ohne N14 tut sie nichts.</summary>
     [Pruefung] public static void Probe_nachstellen() { foreach (string not in (Environment.GetEnvironmentVariable("N14") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries)) for (int i = 1; i <= int.Parse(Environment.GetEnvironmentVariable("N14N") ?? "1"); i++) { Console.WriteLine($"=== {not} {i}"); Lauf(i, not, Console.WriteLine, Environment.GetEnvironmentVariable("N14A") == "1"); } }

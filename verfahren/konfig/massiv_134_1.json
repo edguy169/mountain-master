@@ -651,32 +651,5 @@
   "**Lageprüfung.** Drei Routen meldet sie als falsch, einzeln nachgesehen sind sie richtig. Der Nordwestgrat (zwei Linien) beginnt am Biro-Gletscher im Südwesten und endet über den Südwestgrat, der Südwestsporn am Spantik kommt von Westen über das Plateau."
  ],
  "leichteste_frei_grund": {},
- "leichteste_frei_netz": {},
- "eisbrueche": [
-  {
-   "name": "Serac auf rund 7460 m, Route Nordsporn (Japanerpfeiler)",
-   "linie": [
-    [
-     36.14454,
-     74.49052
-    ],
-    [
-     36.14471,
-     74.49158
-    ],
-    [
-     36.1448,
-     74.49216
-    ],
-    [
-     36.14503,
-     74.49277
-    ]
-   ],
-   "breite_m": 95,
-   "ha": 3,
-   "geschaetzt": true,
-   "grund": "Die Recherche nennt ihn („Eisabbruch bei 7010 m, Hochlager rund 7400 m“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
-  }
- ]
+ "leichteste_frei_netz": {}
 }

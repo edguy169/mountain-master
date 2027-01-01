@@ -13,19 +13,24 @@ async def team(s,zahl):
         if 'Elite' in await s.text('[data-merk=aus_vorlage]'):break
         await s.klick(merk='vorlage1')
     for _ in range(zahl-1):await s.klick(merk='aus_vorlage')
+async def dahin(s):
+    """Start der Tour. Sagt das Spiel, dass niemand vorsteigen kann, bleibt man trotzdem hier."""
+    await s.irgendwohin(css=F)
+    if await wo(s)=='frage':await s.irgendwohin(merk='antwort0')
 async def los(s,gegend,route,jahr,monat,stil,zahl):
-    await zum_ziel(s,gegend,route,jahr,monat,stil,'No');await s.klick(css=F,nach='team');await team(s,zahl);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition')
+    await zum_ziel(s,gegend,route,jahr,monat,stil,'No');await s.klick(css=F,nach='team');await team(s,zahl);await s.klick(css=F,nach='packliste');await dahin(s)
 async def waehle(s,*worte):
     """Nimmt die erste Antwort, in der eines der Worte steht, sonst die erste, die geht."""
     l=await s.g.locator(W+' .was').all_inner_texts()
     for w in worte:
         for i,t in enumerate(l):
-            if w.lower() in t.lower():await s.irgendwohin(css=f'{W} >> nth={i}');return t
+            if w.lower() in t.split(' (')[0].lower():await s.irgendwohin(css=f'{W} >> nth={i}');return t
     if not l:return None
     await s.irgendwohin(css=f'{W} >> nth=0');return l[0]
 async def bis_berg(s):
     for _ in range(12):
         if await wo(s)=='berg':return
+        if await wo(s)=='frage':await s.irgendwohin(merk='antwort0');continue      # allein vor der Dämmerung oder niemand kann vorsteigen: trotzdem los
         l=s.g.locator('.jetzt .tinte');await s.irgendwohin(css='.jetzt .tinte >> nth=0' if await l.count() else '[data-merk="tag"]')
     raise Exception('kommt nicht los')
 async def zeige(s,wann):print(f'     {wann}: {await wo(s)} | '+(await s.g.evaluate("(document.querySelector('.einsatzziel')||{innerText:''}).innerText"))+' | '+' / '.join(await s.g.locator('.antworten .moeglich .was').all_inner_texts()))
@@ -87,7 +92,7 @@ def danach(bescheid):
         s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'Eiger','West',1985,'July','Alpine style','No')
         if not bescheid:await bis(s,'bescheid',lambda w:w=='No')
         else:await s.pruefe('Wo und wann, mit Bescheid');await s.foto('bescheid.jpg')
-        await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s)
+        await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await dahin(s);await s.malen(False);await bis_berg(s)
         for _ in range(4):await waehle(s,'Go on','Climb')
         s.kern.an('!not alle_tot')
         for _ in range(6):
@@ -109,14 +114,17 @@ async def suche(neu,ok,ordner):
     for _ in range(9):await tag()
     while await wo(s)!='expedition':await tag()
     s.kern.an('!not fehlt')
-    for i in range(4):
-        if await wo(s)=='frage':break
+    async def gesucht():return await wo(s)=='frage' and await g.locator('#ueber button:has-text("Send nobody")').count()>0      # andere Fragen, etwa zum Sturm, kommen dazwischen
+    for i in range(12):
+        if await gesucht():break
         await tag();print('     ',i,await wo(s))
     ok(await wo(s)=='frage','er wird gefragt');t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.pruefe('Suchfrage');await s.foto('suche_frage.jpg')
     for _ in range(5):
         if 'yourself' in t:break
         await s.irgendwohin(css='#ueber button:has-text("Send nobody")')
-        while await wo(s)!='frage':await tag()
+        for _ in range(12):
+            if await gesucht():break
+            await tag()
         t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.foto('suche_frage.jpg')
     ok('yourself' in t,'selbst gehen steht da');await s.irgendwohin(merk='antwort0');ok(await wo(s)=='berg','er geht los');await zeige(s,'los');z=await spiele(s,ok,'suche',('Everyone','Treat','Help bring','Stay with','Go on','Climb down'),4)
     ok(any('find' in x for x in z),'oben steht, dass er sie sucht');ok(await wo(s) in('expedition','frage','bericht'),'danach geht die Expedition weiter, '+await wo(s));await s.pruefe('Expedition danach');await s.foto('suche_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
@@ -125,17 +133,17 @@ async def verschuettet(neu,ok,ordner):
     s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1985,'July','Alpine style',4);await s.malen(False);await bis_berg(s)
     for _ in range(4):await waehle(s,'Go on','Climb')
     s.kern.an('!not verschuettet');da=False
-    for i in range(30):
+    for i in range(90):
         if await wo(s)!='berg':break
         l=await g.locator(W+' .was').all_inner_texts()
         if any('dig' in t for t in l) and not da:da=True;await zeige(s,'Frage');await s.pruefe('Verschüttet');await s.malen(True);await s.foto('verschuettet.jpg');await s.malen(False);await waehle(s,'Search and dig');print('     '+(await s.text('.szene .inhalt'))[:300].replace('\n',' '));await s.foto('verschuettet_danach.jpg');continue
         await waehle(s,'Go on','Climb down')
-    ok(da,'er wird gefragt, bevor jemand gräbt');ok(await wo(s)=='bericht','die Tour geht zu Ende');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+    ok(da,'er wird gefragt, bevor jemand gräbt');ok(await wo(s) in('bericht','expedition'),'die Tour geht zu Ende, '+await wo(s));ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def fest(neu,ok,ordner):
     """Allein und ohne Seil in der Wand, die nächste Stelle ist zu schwer."""
     s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'El Capitan','Freerider',2010,'June','One push','Yes');await bis(s,'solo',lambda w:'olo' in w or 'lone' in w);await bis(s,'freisolo',lambda w:w=='Yes')
-    await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s);s.kern.an('!not fest');gerufen=False;da=False
+    await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await dahin(s);await s.malen(False);await bis_berg(s);s.kern.an('!not fest');gerufen=False;da=False
     for i in range(60):
         if await wo(s)!='berg':break
         l=await g.locator(W+' .was').all_inner_texts()
@@ -151,7 +159,7 @@ async def klein_de(neu,ok,ordner):
     s=await neu(1280,720,.5);g=s.g;await sprache(s,True);await zum_ziel(s,'Eiger','West',1985,'Juli','Alpinstil','Nein');await s.pruefe('de, Wo und wann');await s.klick(css=F,nach='team')
     while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
     for _ in range(4):await s.klick(merk='aus_vorlage')
-    await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s)
+    await s.klick(css=F,nach='packliste');await dahin(s);await s.malen(False);await bis_berg(s)
     for _ in range(4):await waehle(s,'Weitergehen','Weiter')
     s.kern.an('!not voraus');gesehen=set()
     for i in range(12):

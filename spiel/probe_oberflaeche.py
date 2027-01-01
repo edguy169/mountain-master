@@ -28,7 +28,7 @@ class Kern:
             for g in s.seiten:
                 try:await g.evaluate('n=>window.__vomKern(n)',json.loads(z))
                 except Exception as e:
-                    if 'closed' not in str(e):print('!!',e)
+                    if 'closed' not in str(e):print('!!',e,z[:600])
     def an(s,n):
         s.p.stdin.write((n+'\n').encode())
     async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
@@ -63,7 +63,10 @@ class Seite:
         e=s.g.locator(css) if css else s.g.locator(f'[data-merk="{merk}"]') if merk else s.g.locator('button',has_text=text)
         e=e.last;await s.einzeln()
         if nach:await s.g.evaluate('document.body.removeAttribute("data-steht")')
-        await e.click(timeout=60000)
+        await e.click(timeout=60000);s.zuletzt=time.time()
+        if nach=='expedition':      # Kann niemand vorsteigen, fragt das Spiel vorher. Hier bleibt man trotzdem (FIX-14, Punkt 4)
+            await s.g.wait_for_function('["expedition","frage"].includes(document.body.getAttribute("data-steht"))',timeout=180000)
+            if await s.g.evaluate('document.body.getAttribute("data-steht")')=='frage':print('     Frage: '+(await s.text('#ueber')).replace('\n',' | '));await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator('[data-merk="antwort0"]').click(timeout=60000)
         if nach:await s.steht(nach)
         else:await s.g.evaluate(RUHE);await s.g.wait_for_timeout(40)
     async def einzeln(s):
@@ -73,7 +76,7 @@ class Seite:
         s.zuletzt=time.time()
     async def irgendwohin(s,css=None,merk=None):
         """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
-        await s.einzeln();await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
+        await s.einzeln();await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);s.zuletzt=time.time();await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
     async def waehle(s,karte):
         """Auf der Seite Ort und Zeit eine Gegend nehmen, über das Blatt mit allen Gegenden."""
         await s.klick(merk='gebiet_liste',nach='gegend')

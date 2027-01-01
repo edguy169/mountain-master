@@ -117,5 +117,5 @@ public sealed partial class Expedition
         foreach (var x in Leute.Where(x => x.Vermisst is not null)) if (gefunden.Contains(x.Nummer)) { x.Wo = x.Vermisst!.Von; x.Vermisst = null; if (!x.M.Lebt) { x.TotBekannt = true; _stumm.Add(x.Nummer); Bekannt(x, 12); } else if (heim.Contains(x.Nummer)) x.Heim = true; } else x.Vermisst = x.Vermisst! with { Runden = x.Vermisst.Runden + 1 };
     }
     /// <summary>Gilt für heute. Geht er selbst, beginnt danach <c>Spielkern.BeginneSuche</c> die Etappe.</summary>
-    public void AntworteSuche(Suchantwort a) { if (Suchfrage is not { } s) return; if (!s.Antworten.Contains(a)) throw new ArgumentOutOfRangeException(nameof(a)); _suchGefragt = TagNr; _suchantwort = a; if (a == Suchantwort.Aufhoeren) { var weg = Leute.Where(x => s.Wer.Contains(x.Nummer)).ToArray(); Melde("berg.suche_aufgegeben", 8, s.Von, new[] { weg[0].Nummer }).Mit(("tage", weg[0].Vermisst is { } wv ? Math.Max(1, TagNr - wv.Seit) : null)); SuchtNichtMehr(weg); } }
+    public void AntworteSuche(Suchantwort a) { if (Suchfrage is not { } s) return; if (!s.Antworten.Contains(a)) throw new ArgumentOutOfRangeException(nameof(a)); _suchGefragt = TagNr; _suchantwort = a; if (a == Suchantwort.Aufhoeren) { var weg = Leute.Where(x => s.Wer.Contains(x.Nummer)).ToArray(); SuchtNichtMehr(weg); } }
 }
