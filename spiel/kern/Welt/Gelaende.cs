@@ -217,9 +217,10 @@ public sealed class Gelaende
             ziel[b] = (int)p.A; hoch[b] = (short)-p.Dz; std[b] = jeMeter[p.L] + Hoehe(-p.Dz); lang[b] = Math.Max((ushort)1, p.L);
         }
         var schwer = new byte[N]; var gefahr = new float[N]; var platz = new bool[N];
+        var steg = new bool[N]; foreach (var r in Routen) foreach (int f in r.Felder) steg[f] = true;        // führt ein Weg über einen Bach, gibt es dort eine Brücke oder Furt, und man geht (FIX-13 E, Funde 22 und 76)
         for (int i = 0; i < N; i++)
         {
-            schwer[i] = Art[i] == Wasser ? (byte)10 : Math.Max((byte)1, Math.Max(Fels[i], Eis[i]));
+            schwer[i] = Art[i] == Wasser ? steg[i] ? (byte)1 : (byte)10 : Math.Max((byte)1, Math.Max(Fels[i], Eis[i]));
             gefahr[i] = Math.Min(8f, 2f * StufeLawine[i] + 1.5f * StufeStein[i] + 2.5f * StufeSerac[i]);
             platz[i] = Lager[i] >= 2;
         }

@@ -76,6 +76,7 @@
   "bewuchs": "boden Dschungel",
   "krankheit": "koerper, Durchfall wie beim Anmarsch",
   "fluesse": "gefahr_regeln.wasser",
+  "sturzflut": "gefahr_regeln.wasser, nur an Regentagen und kurz danach",
   "wildwasser": "gefahr_regeln.wasser",
   "offenes_wasser": "gefahr_regeln.wasser",
   "drift": "gefahr_regeln.drift",
@@ -96,6 +97,8 @@
   "wasser": {
    "_": "Wie oft es auf 100 km im Weg ist, wie lange der Umweg dauert, wie oft es einen von denen erwischt, die hindurchgehen",
    "fluesse": {"je_100_km": [0.5, 1.5, 3], "umweg_stunden": 8, "erwischt": [0.001, 0.004, 0.015], "nass": true, "folge": [0.1, 0.1, 0.4]},
+   "sturzflut": {"je_100_km": [0.5, 1.5, 3], "umweg_stunden": 8, "erwischt": [0.001, 0.004, 0.015], "nass": true, "folge": [0.1, 0.1, 0.4], "regen_tage": 2},
+   "_sturzflut": "FIX-13 E, Fund 53. Ein trockenes Tal, das nur nach Regen Wasser führt. Zahlen wie fluesse. regen_tage 2 heißt am Regentag und am Tag danach, VORSCHLAG",
    "wildwasser": {"je_100_km": [5, 15, 30], "umweg_stunden": 8, "erwischt": [0.003, 0.01, 0.03], "nass": true, "folge": [0.15, 0.15, 0.4]},
    "offenes_wasser": {"je_100_km": [1, 3, 6], "umweg_stunden": 4, "erwischt": [0.001, 0.004, 0.015], "nass": false, "folge": [0.1, 0.05, 0.15]},
    "regen_mal": 2,

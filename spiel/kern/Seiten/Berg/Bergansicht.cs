@@ -211,7 +211,7 @@ public sealed partial class Bergansicht
                     z.Add(Zeile(T("seite.feld_haken"), T("seite.feld_haken_wert", ("zahl", Fmt.Zahl(_kern.Unterwegs.Regeln.Haken.Wert(riss))), ("risse", T(Risse[riss])))));
                 }
             }
-            else z.Add(Zeile(T("seite.feld_frei"), T(G.Art[f] == Gelaende.Wasser ? "seite.feld_geht_nicht" : "seite.feld_gehen")));
+            else z.Add(Zeile(T("seite.feld_frei"), T(G.Art[f] == Gelaende.Wasser && G.Berg.Schwer[f] >= 10 ? "seite.feld_geht_nicht" : "seite.feld_gehen")));
         }
         if (g > 0)
         {

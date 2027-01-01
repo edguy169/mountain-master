@@ -219,7 +219,8 @@ public sealed class EigeneKarte
             if (s > 0)
             {
                 double mitte = gelaende is null || Wissen.Griffe(w) || s == 3 ? Berg.Schwer[f] : gelaende.Mitte(f, s == 1 ? Sehweise.Bild : Sehweise.Fernglas);
-                schwer[f] = Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
+                bool geht = Wissen.Griffe(w) && Berg.Schwer[f] < 3;             // ob man irgendwo geht oder klettert, darin irrt sich keiner, der es von jemandem weiß, der dort war (FIX-13 E, Funde 22 und 76)
+                schwer[f] = geht ? Berg.Schwer[f] : Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
             }
             if (g > 0)
             {
