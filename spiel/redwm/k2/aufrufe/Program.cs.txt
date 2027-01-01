@@ -1,0 +1,72 @@
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+using Microsoft.CodeAnalysis.CSharp.Syntax;
+
+// Findet alle Methoden und Eigenschaften des Kerns, die ohne die Prüfungen niemand erreicht.
+var wurzel = args[0];
+string Art(string p) => p.Contains("/kern.tests/") ? "test" : p.Contains("/fenster/") ? "fenster" : "kern";
+var dateien = new[] { "kern", "kern.tests" }.SelectMany(d => Directory.GetFiles(Path.Combine(wurzel, d), "*.cs", SearchOption.AllDirectories)).Where(p => !p.Contains("/bin/") && !p.Contains("/obj/") && !p.Contains("K2Probe")).ToList();
+dateien.Add(Path.Combine(wurzel, "fenster", "Protokoll.cs"));
+var opt = new CSharpParseOptions(LanguageVersion.Preview);
+var baeume = dateien.Select(p => CSharpSyntaxTree.ParseText(File.ReadAllText(p), opt, p)).ToList();
+baeume.Add(CSharpSyntaxTree.ParseText("global using System; global using System.Collections.Generic; global using System.IO; global using System.Linq; global using System.Net.Http; global using System.Threading; global using System.Threading.Tasks;", opt, "/kern/_global.cs"));
+var refs = Directory.GetFiles(Path.GetDirectoryName(typeof(object).Assembly.Location)!, "*.dll").Where(p => { try { System.Reflection.AssemblyName.GetAssemblyName(p); return true; } catch { return false; } }).Select(p => (MetadataReference)MetadataReference.CreateFromFile(p));
+var comp = CSharpCompilation.Create("alles", baeume, refs, new CSharpCompilationOptions(OutputKind.ConsoleApplication));
+var fehler = comp.GetDiagnostics().Where(d => d.Severity == DiagnosticSeverity.Error).ToList();
+Console.Error.WriteLine($"Dateien {dateien.Count}, Uebersetzungsfehler {fehler.Count}");
+foreach (var f in fehler.Take(8)) Console.Error.WriteLine(f.ToString());
+
+ISymbol Urform(ISymbol s) { if (s is IMethodSymbol m) { if (m.ReducedFrom is not null) m = m.ReducedFrom; if (m.AssociatedSymbol is IPropertySymbol or IEventSymbol) return m.AssociatedSymbol.OriginalDefinition; if (m.PartialDefinitionPart is not null) m = m.PartialDefinitionPart; return m.OriginalDefinition; } return s.OriginalDefinition; }
+
+// alle Glieder des Kerns
+var glieder = new List<ISymbol>();
+void Sammle(INamespaceOrTypeSymbol n) { foreach (var x in n.GetMembers()) { if (x is INamespaceSymbol ns) Sammle(ns); else if (x is INamedTypeSymbol t) { Sammle(t); } else if (x.Locations.Any(l => l.IsInSource && Art(l.SourceTree!.FilePath) == "kern") && !x.IsImplicitlyDeclared && (x is IMethodSymbol { MethodKind: MethodKind.Ordinary } || x is IPropertySymbol { IsIndexer: false })) glieder.Add(Urform(x)); } }
+Sammle(comp.Assembly.GlobalNamespace);
+var menge = new HashSet<ISymbol>(glieder, SymbolEqualityComparer.Default);
+
+// Wer ruft wen. Herkunft = das Glied, in dem der Aufruf steht, oder null (Feldanfang, Konstruktor und so weiter)
+var rufer = new Dictionary<ISymbol, List<(string Art, ISymbol Aus)>>(SymbolEqualityComparer.Default);
+foreach (var g in menge) rufer[g] = new();
+foreach (var b in baeume)
+{
+    var art = Art(b.FilePath); var modell = comp.GetSemanticModel(b);
+    foreach (var k in b.GetRoot().DescendantNodes().OfType<SimpleNameSyntax>())
+    {
+        var info = modell.GetSymbolInfo(k); var syms = info.Symbol is not null ? new[] { info.Symbol } : info.CandidateSymbols.ToArray();
+        foreach (var s0 in syms)
+        {
+            var s = Urform(s0); if (!rufer.TryGetValue(s, out var l)) continue;
+            ISymbol aus = null; var e = modell.GetEnclosingSymbol(k.SpanStart);
+            while (e is IMethodSymbol { MethodKind: MethodKind.LambdaMethod or MethodKind.LocalFunction or MethodKind.AnonymousFunction }) e = e.ContainingSymbol;
+            if (e is IMethodSymbol { MethodKind: MethodKind.Ordinary or MethodKind.PropertyGet or MethodKind.PropertySet or MethodKind.ExplicitInterfaceImplementation } or IPropertySymbol) aus = Urform(e);
+            l.Add((art, aus));
+        }
+    }
+}
+// Schnittstelle und Umsetzung gehören zusammen
+var partner = new Dictionary<ISymbol, List<ISymbol>>(SymbolEqualityComparer.Default);
+void Paar(ISymbol a, ISymbol b) { if (!partner.TryGetValue(a, out var l)) partner[a] = l = new(); l.Add(b); }
+var typen = new List<INamedTypeSymbol>(); void Typen(INamespaceOrTypeSymbol n) { foreach (var x in n.GetMembers()) { if (x is INamespaceSymbol ns) Typen(ns); else if (x is INamedTypeSymbol t) { typen.Add(t); Typen(t); } } } Typen(comp.Assembly.GlobalNamespace);
+var aussen = new HashSet<ISymbol>(SymbolEqualityComparer.Default);
+foreach (var t in typen)
+{
+    foreach (var i in t.AllInterfaces) foreach (var m in i.GetMembers()) { var u = t.FindImplementationForInterfaceMember(m); if (u is null) continue; var a = Urform(m); var c = Urform(u); if (menge.Contains(a) && menge.Contains(c) && !SymbolEqualityComparer.Default.Equals(a, c)) { Paar(a, c); Paar(c, a); } else if (!menge.Contains(a)) aussen.Add(c); }
+    foreach (var m in t.GetMembers()) { ISymbol o = m is IMethodSymbol mm ? mm.OverriddenMethod : m is IPropertySymbol pp ? pp.OverriddenProperty : null; if (o is null) continue; var a = Urform(o); var c = Urform(m); if (menge.Contains(a)) { Paar(a, c); Paar(c, a); } else aussen.Add(c); }
+}
+var tot = new HashSet<ISymbol>(SymbolEqualityComparer.Default);
+List<ISymbol> Familie(ISymbol g) { var da = new HashSet<ISymbol>(SymbolEqualityComparer.Default) { g }; var q = new Queue<ISymbol>(da); while (q.Count > 0) if (partner.TryGetValue(q.Dequeue(), out var l)) foreach (var x in l) if (da.Add(x)) q.Enqueue(x); return da.ToList(); }
+bool Erreicht(ISymbol g)
+{
+    var f = Familie(g);
+    if (f.Any(x => aussen.Contains(x) || x.Name == "Main")) return true;
+    return f.Any(x => rufer.TryGetValue(x, out var l) && l.Any(r => r.Art != "test" && (r.Aus is null || !tot.Contains(r.Aus) && !f.Contains(r.Aus, SymbolEqualityComparer.Default))));
+}
+for (bool neu = true; neu;) { neu = false; foreach (var g in menge) if (!tot.Contains(g) && !Erreicht(g)) { tot.Add(g); neu = true; } }
+foreach (var g in tot.Where(g => menge.Contains(g)).OrderBy(g => g.Locations[0].SourceTree!.FilePath).ThenBy(g => g.Locations[0].SourceSpan.Start))
+{
+    var ort = g.Locations[0]; var f = Familie(g);
+    bool prueft = f.Any(x => rufer.TryGetValue(x, out var l) && l.Any(r => r.Art == "test"));
+    bool ausTotem = f.Any(x => rufer.TryGetValue(x, out var l) && l.Any(r => r.Art != "test" && r.Aus is not null && tot.Contains(r.Aus)));
+    if (g.ContainingType.TypeKind == TypeKind.Interface && partner.ContainsKey(g)) continue; // die Umsetzung steht selbst in der Liste
+    Console.WriteLine($"{ort.SourceTree!.FilePath.Replace(wurzel + "/kern/", "")}\t{ort.GetLineSpan().StartLinePosition.Line + 1}\t{(g is IMethodSymbol ? "M" : "P")}\t{g.ContainingType.Name}.{g.Name}\t{(prueft ? "pruefung" : "niemand")}{(ausTotem ? ",kette" : "")}\t{g.DeclaredAccessibility}");
+}
