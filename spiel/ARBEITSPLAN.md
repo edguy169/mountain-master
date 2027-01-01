@@ -31,5 +31,6 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 |---|---|
 | 5A, 5G, 5H, 5I | Prototyp, Prüfer 1, 8, 7 und 9, Zweig redproto |
 | 5F | World Mode, Rest von Liste 3, Zweig redwm |
+| 5D | World Mode, Gegenprüfer, Zweig redwm (seit etwa 10:37 Uhr) |
 
-Prompt ausgegeben, Start nicht bestätigt: S4e (EICHEN-M, messen), 5D (Gegenprüfer World Mode), S6, WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`).
+Prompt ausgegeben, Start nicht bestätigt: S4e (EICHEN-M, messen), S6, WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`).
