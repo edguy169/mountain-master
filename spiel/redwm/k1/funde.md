@@ -172,3 +172,9 @@
 - Der Spieler merkt: Nur "You lose ... of pay".
 - Nachweis: karriere_tour.en.json kennt für "Time off" nur vier Sätze (You can go, You lose, no time off, cost your job). GeldUrlaub.cs:107-109 setzt die lange Abwesenheit.
 - Vorschlag: Eigener Satz "You are back at school after the summer holiday".
+
+### F30 (C) K36, P121, P192. Krankenhaus oder nicht entscheidet das Spiel
+- Fehlt: Die Wahl, das nötige Krankenhaus auszulassen (mit dem höheren Risiko für einen Dauerschaden).
+- Der Spieler merkt: Nichts, er liegt immer so lange drin, wie nötig.
+- Nachweis: LeuteGesundheit.cs:105, dort steht als eigene Annahme, dass zu Hause jeder so lange ins Krankenhaus geht, wie es nötig ist. Keine Frage dazu in den Texten.
+- Vorschlag: Bei schwer und sehr schwer ein Blatt "Go to hospital" oder "Heal at home", mit Risiko und Preis.

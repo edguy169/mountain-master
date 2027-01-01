@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 259 von 331 Zeilen, 72 sind noch offen. Funde bisher: 2 A, 13 B, 14 C.
+**Zwischenstand.** Wirklich geprüft: 289 von 331 Zeilen, 42 sind noch offen. Funde bisher: 2 A, 13 B, 15 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -182,19 +182,43 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: karriere_tour.en.json kennt für "Time off" nur vier Sätze (You can go, You lose, no time off, cost your job). GeldUrlaub.cs:107-109 setzt die lange Abwesenheit.
 - Vorschlag: Eigener Satz "You are back at school after the summer holiday".
 
+### F30 (C) K36, P121, P192. Krankenhaus oder nicht entscheidet das Spiel
+- Fehlt: Die Wahl, das nötige Krankenhaus auszulassen (mit dem höheren Risiko für einen Dauerschaden).
+- Der Spieler merkt: Nichts, er liegt immer so lange drin, wie nötig.
+- Nachweis: LeuteGesundheit.cs:105, dort steht als eigene Annahme, dass zu Hause jeder so lange ins Krankenhaus geht, wie es nötig ist. Keine Frage dazu in den Texten.
+- Vorschlag: Bei schwer und sehr schwer ein Blatt "Go to hospital" oder "Heal at home", mit Risiko und Preis.
+
 ## Alle geprüften Zeilen
 
 "—" heißt: hier gibt es nichts zu wählen oder zu zeigen.
 
 | Regel | Rechnet | Auf der Seite wählbar und gesagt | Befund |
 |---|---|---|---|
+| K1 | ja | ja | Beim Erstellen und im Profil gezeigt |
+| K2 | ja | — | Nur Rechnung |
+| K3 | ja | — | Nur Rechnung |
+| K4 | ja | — | Nur Rechnung |
 | K5 | ja | ja | Talent und Schwerpunkt auf Seite 3 beim neuen Kletterer, mit 18 und ab Kindheit. |
+| K6 | ja | ja | Meldung, wenn ein Wert steigt |
 | K7 | ja | — | Bei genau 6 und 10 Stunden gilt jetzt die leichtere Stufe; Notlage und Biwak zählen auch bei Fremden. |
+| K8 | ja | — | Nur Rechnung |
+| K9 | ja | — | Nur Rechnung |
 | K10 | ja | — | Mit Flasche ab 7.000 m halbe Punkte und leichtere Stufe (Karriere/Fern/Fernregeln.cs:46). |
+| K11 | ja | — | Nur Rechnung |
+| K12 | ja | — | Nur Rechnung |
+| K13 | ja | — | Nur Rechnung |
+| K14 | ja | — | Nur Rechnung |
+| K15 | ja | — | Nur Rechnung |
 | K16 | ja | — | Gescheiterte Stellen zählen anteilig (Fernregeln.cs, "zaehlt"). |
+| K17 | ja | — | Nur Rechnung |
+| K18 | ja | — | Nur Rechnung |
 | K19 | ja | — | Lernen je Arbeitswoche aus dem Beruf (daten/leute.json beruf_lernen, LeuteAlltag.cs). |
 | K20 | ja | ja | Klettergarten im Wochenplan lehrt über die Heimgrenze hinaus. |
+| K21 | ja | ja | Training auf Your week |
+| K22 | ja | ja | Your week: Your shape, in shape |
 | K23 | ja | — | Arbeit bringt jetzt Punkte und hält die Form (Karriere/Leute/LeuteAlltag.cs). |
+| K24 | ja | — | Nur Rechnung |
+| K25 | ja | ja | Freier Tag hat zwei Felder |
 | K26 | ja | ja | Wochenplan und "Change a single day" auf der Seite Your week |
 | K27 | ja | teils | Nur 1 Tag, 1 Woche, bis etwas passiert; Monat und Datum fehlen (F24) |
 | K28 | ja | nein | Halten lässt sich nirgends abschalten, Aktion halt_setzen hat keinen Knopf (F24) |
@@ -203,6 +227,17 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K31 | ja | ja | Your week sagt, wie viel der Abend zählt |
 | K32 | ja | — | Nichts zu wählen |
 | K33 | ja | ja | Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen. |
+| K34 | ja | ja | Meldung nennt Datum |
+| K35 | ja | ja | Losgehen bleibt erlaubt, Zustand auf Home |
+| K36 | ja | teils | Krankenhaus auslassen kann man nicht wählen (F30) |
+| K37 | ja | — | Nur Rechnung |
+| K38 | ja | ja | Verletzung als Meldung |
+| K39 | ja | — | Nur Rechnung |
+| K40 | ja | — | Nur Rechnung |
+| K41 | ja | ja | Krankheit als Meldung |
+| K42 | ja | — | Nur Rechnung |
+| K43 | ja | — | Nur Rechnung |
+| K44 | ja | — | Nur Rechnung |
 | K45 | ja | — | Nur Rechnung |
 | K46 | ja | ja | Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund. |
 | K47 | ja | ja | Work and money: Switch und Quit |
@@ -425,6 +460,7 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K304 | ja | — | Ziele in Halbrente mit Gewichten (ruhiger_werden.json halbrente_ziele). Nur für die anderen. |
 | K305 | ja | — | Rente nach Punkten und Körper, Angefangenes zu Ende, kein Weg zurück ausser neuer Traum (PlanungZiele). Nichts zu wählen. |
 | K306 | ja | — | Gewürfelt am Geburtstag statt am 1. Januar (begründet mit P343). Für den Spieler kein Unterschied. |
+| K307 | ja | — | Nur Rechnung |
 | K308 | ja | — | Comeback für die anderen mit Feuer, Anlass und Körper (Ruhm/RuhmKarriere.cs). Der Spieler entscheidet selbst, ob er klettert. |
 | K309 | ja | — | Nur Fels, Felskletterer, Vertrauen, treu, Streit, verschlossen, unsicher, abgebrüht, stolz, bescheiden, Versuchung sind im Programm (Beziehungen.cs, Entscheidung.cs, ExpeditionMorgen.cs, GeldregelnGeber.cs). |
 | K310 | ja | — | Nach schlimmem Erlebnis fragen sich nur Ängstliche, Vorsichtige, leicht Entmutigte (ruhiger_werden.json, P248). Nichts zu wählen. |
