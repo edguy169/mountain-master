@@ -81,8 +81,8 @@ public sealed partial class Bergtour
         // ANNAHME: Wer allein geht und waghalsig oder furchtlos ist, sagt keinem etwas. Alle anderen tun es, und auf einer Expedition weiß es immer jemand (RETTUNG Punkt 1)
         g.Bescheid ??= Verlauf.Expedition || g.Auftrag || g.Leute.Count != 1 || g.Leute[0].Spieler || !g.Leute[0].Wesen.Hat(Wesen.Waghalsig) && !g.Leute[0].Wesen.Hat(Wesen.Furchtlos);
         g.Nr = Gruppen.Count; g.Weg = g.Auf; g.GesehenUm = g.Beginn; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(-1); Gruppen.Add(g);          // der Tag vor der Tour zählt nicht, auch wenn sie nachts losgehen
-        // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
-        if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
+        // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei. Wer mitten in der Tour zum Helfen geht, hat nur, was noch da ist (FIX-14, Punkt 86)
+        if (!Verlauf.Expedition && g.Medizin == 0 && g.Hilfsgang is null) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } PlaneTempo(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : !Verlauf.Expedition && l.Wer.Hochtraeger is not null ? Tourrolle.Hochtraeger : Tourrolle.Teilnehmer));
@@ -96,7 +96,9 @@ public sealed partial class Bergtour
         g.PlanAuf ??= PlanHinauf(g, g.Auf, gut); g.PlanAb ??= PlanHinunter(g, g.Ab, gut); if (Fern is not null) PlaneSpaeter(g, gut); else g.PlanZurueck ??= PlanHinunter(g, g.Umgekehrt ? g.Weg : g.Auf.Zurueck(g.Stelle, _u.Fixseile.Liegt), gut);
         g.Gut = gut;
     }
-    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).ToList();
+    /// <summary>Gerechnet wird nur mit denen, die leben (FIX-14, Punkt 87).</summary>
+    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) { var l = g.Lebende.Any() ? g.Lebende.ToList() : g.Leute; return l.Count <= 3 ? l : Langsamste(l); }
+    private static IReadOnlyList<Mitglied> Langsamste(IReadOnlyList<Mitglied> wer) => wer.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).ToList();
     private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, g.Nachziehen, g.Neuland));
     private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true));
 

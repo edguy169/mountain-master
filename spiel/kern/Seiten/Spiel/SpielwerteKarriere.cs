@@ -161,7 +161,7 @@ public sealed partial class Spielwerte
         bool lager = MitLagern && !_z.ErstAnsehen; _t = new Tourstand { Laeuft = true, Ich = k.Spieler, Leute = _z.Teams[0].Leute.ToList(), Beginn = k.Heute, Expedition = lager, OhneRoute = _z.ErstAnsehen }; foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);
         if (lager) { if (f is null || !StarteKarriereexpedition(k, f)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } }
         else { bool marsch = _kern.Marsch is not null; if (marsch) _kern.BeendeMarsch(); StelleTour(k.Heute, !marsch); }
-        _kern.BeginneMitAnderen(k.Heute); if (f is not null) _kern.KarriereBetrittBerg(); return Seitennamen.Expedition;
+        _kern.BeginneMitAnderen(k.Heute); if (f is not null) _kern.KarriereBetrittBerg(); return KannWerVor();
     }
     private bool StarteKarriereexpedition(Karrierewelt k, Fahrt f)
     {

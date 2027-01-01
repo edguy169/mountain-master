@@ -160,6 +160,8 @@ public sealed class Tourstand
     public string Gruppenfrage { get; set; } = "";
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
+    /// <summary>Wer vom Team nicht mehr dabei ist und warum (FIX-14, Punkte 1 bis 3).</summary>
+    public List<Fehlender> Fehlen { get; set; } = new();
     /// <summary>Die Lawinen, die jemanden von ihnen erfasst haben, für den Bericht.</summary>
     public List<Leiten.Tourlawine> Lawinen { get; set; } = new();
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
@@ -251,3 +253,6 @@ public sealed class Tourbericht
     /// <summary>Auf Zeit: Stunden vom Losgehen bis oben, und die beste, die man vorher kannte. 0 heißt keine.</summary>
     public double Zeit { get; set; } public double BesteVorher { get; set; }
 }
+
+/// <summary>Einer vom Team, der nicht mehr mitgeht.</summary>
+public sealed class Fehlender { public int Wer { get; set; } public Kern.Notfall.Verbleib Was { get; set; } public Zustandsart? Leiden { get; set; } }

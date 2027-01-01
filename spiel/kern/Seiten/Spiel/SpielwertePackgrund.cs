@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>
     private string Bereitsatz(Entscheiden.Berggruppe g)
     {
-        string uhr = Fmt.Uhr(g.Jetzt.Hour); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
+        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
     }
     private JsonArray Fehlendes()
     {

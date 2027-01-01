@@ -15,14 +15,38 @@ public sealed partial class Spielwerte
     /// <summary>Eine Tour ohne Lager ist zu Ende. Sind sie heil unten, fragt das Spiel, was noch kommt, sonst ist Schluss.</summary>
     private string ZurueckOderSchluss()
     {
-        if (!DarfBleiben || InKarriere && Gruppe is { WarOben: true } || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
-        if (MeineFahrt is not null) Kw!.Zeit.NachVersuch(); StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
+        _kern.RechneTourZuEnde(); if (!DarfBleiben || InKarriere && Gruppe is { WarOben: true } || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
+        if (MeineFahrt is not null) Kw!.Zeit.NachVersuch(); StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = AlleUnten().AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
         var vorher = _kern.Bergtour!.Verlauf.Unten(ende); _t.Unterwegs = false; (_t.TageGewartet, _t.TageErkundet) = vorher;
-        foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) Streiche(n);
+        WerFehlt();
         StelleTour(ende, false); BisHeute(ende); _t.Zurueck = true; return Seitennamen.Expedition;
     }
-    /// <summary>Wer tot ist, steht nicht mehr im Team.</summary>
-    private void Streiche(int n) { int i = _z.Teams[0].Leute.IndexOf(n); if (i < 0) return; _z.Teams[0].Leute.Remove(n); if (i < _z.Packliste!.Count) _z.Packliste.RemoveAt(i); _z.GepacktFuer = Packschluessel; _t.Leute.Remove(n); }
+    /// <summary>Der Tag, an dem der Letzte vom Team wieder unten ist.</summary>
+    private DateOnly AlleUnten() => _kern.Bergtour!.Gruppen.Where(g => g.Stand == Gruppenstand.Unten && g.Lebende.Any(l => _t.Leute.Contains(l.Nummer))).Select(g => DateOnly.FromDateTime(g.Jetzt)).Append(Tourtag).Max();
+    /// <summary>
+    /// Nur wer wirklich unten ist und gehen kann, bleibt im Team (FIX-14, Punkte 1 bis 3). Was aus den anderen wurde, steht danach in einem Satz da. Wahr, wenn jemand fehlt.
+    /// </summary>
+    private bool WerFehlt()
+    {
+        bool fehlt = false; foreach (int n in _t.Leute.Where(n => n != _t.Ich).ToArray()) if (_kern.WoIst(n) is not Kern.Notfall.Verbleib.Bereit and var was)
+        {
+            fehlt = true; _t.Fehlen.RemoveAll(f => f.Wer == n); var f = new Fehlender { Wer = n, Was = was, Leiden = was == Kern.Notfall.Verbleib.Verletzt ? Kern.Notfall.Rueckkehr.Leidet(_kern.Koerper(n)) : null }; _t.Fehlen.Add(f); _t.Tagebuch.Add(new(Tourtag, 20, Fehltsatz(f)));
+            Streiche(n, was == Kern.Notfall.Verbleib.Verletzt);
+        }
+        return fehlt;
+    }
+    private string Fehltsatz(Fehlender f) => T("seite.fehlt_" + Klein(f.Was.ToString()) + (f is { Was: Kern.Notfall.Verbleib.Verletzt, Leiden: null } ? "_so" : ""), ("name", _kern.Kartei.Finde(f.Wer)?.Name ?? ""), ("was", f.Leiden is { } l ? T(Koerpertexte.Schluessel(l)) : ""));
+    /// <summary>Wer nicht mehr da ist, steht nicht mehr im Team. Kam er mit herunter, übernehmen die anderen, was allen gehört.</summary>
+    private void Streiche(int n, bool erbt = false)
+    {
+        _t.Leute.Remove(n); _t.TeamVorher.Remove(n); int i = _z.Teams[0].Leute.IndexOf(n); if (i < 0) return; _z.Teams[0].Leute.Remove(n);
+        if (_z.Packliste is { } p && i < p.Count)
+        {
+            var hatte = p[i]; p.RemoveAt(i); int leute = Math.Min(_z.Teams[0].Leute.Count, p.Count);
+            if (erbt && leute > 0) foreach (var x in hatte.Where(x => x.Teil != Essen && (x.Modell.Length == 0 || x.Teil == Bewegung.Teil.Seil || !_kern.Lagerplaner.Packliste.Markt.Teil(x.Teil).FuerJeden))) p.Take(leute).MinBy(r => r.Sum(y => y.Kg))!.Add(x);
+        }
+        if (i < _z.Gepackte.Count && _z.Gepackte[i] == n) _z.Gepackte.RemoveAt(i); _z.GepacktFuer = Packschluessel;
+    }
 
     /// <summary>Hält fest, was beim Ziel eben herausgekommen ist, so wie es später im Bericht steht.</summary>
     private void Merke(string titel)
@@ -55,7 +79,7 @@ public sealed partial class Spielwerte
         return l;
     }
     private IReadOnlyList<Reiseberg> AndereBerge() => Berge(Gebiet).Where(b => b.Id != _z.Berg).ToList();
-    private void NeuesZielBeginnen() { if (!_t.NeuesZiel) { _t.BergVorher = _z.Berg; _t.RouteVorher = _z.Route; _t.LinieVorher = _z.Linien.Gewaehlt; _t.TeamVorher = _z.Teams[0].Leute.ToList(); _t.NeuesZiel = true; } }
+    private void NeuesZielBeginnen() { if (!_t.NeuesZiel) { WerFehlt(); _t.BergVorher = _z.Berg; _t.RouteVorher = _z.Route; _t.LinieVorher = _z.Linien.Gewaehlt; _t.TeamVorher = _z.Teams[0].Leute.ToList(); _t.NeuesZiel = true; } }
     private string AndererBerg(Reiseberg b)
     {
         NeuesZielBeginnen(); _z.Berg = b.Id; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; PackeFuer(Planlinie); return Seitennamen.Packliste;
@@ -69,6 +93,17 @@ public sealed partial class Spielwerte
         if (!_t.NeuesZiel) return; _t.NeuesZiel = false; _z.Berg = _t.BergVorher; _z.Route = _t.RouteVorher; _z.Linien.Gewaehlt = _t.LinieVorher;
         if (!_z.Teams[0].Leute.SequenceEqual(_t.TeamVorher)) { _z.Teams[0].Leute.Clear(); _z.Teams[0].Leute.AddRange(_t.TeamVorher); Packe(); }
     }
+
+    // ---- Kommt überhaupt jemand hinauf? (FIX-14, Punkt 4) ---------------------------------------------------------------------------------------------------------
+
+    private const string NiemandVor = "niemand_vor";
+    /// <summary>Der Satz, wenn es auf der Route eine Stelle gibt, über die keiner vom Team vorsteigen kann, sonst null. Wer erst schauen will oder schon eine Route hat, die geht, wird nicht gefragt.</summary>
+    private string? Niemandsatz()
+    {
+        if (_t.OhneRoute) return null; if (Ex is { } x) return x.NiemandKannVor() is { } b ? Grundtext(b) : null; if (Gruppe is not { } g) return null;
+        var q = new Entscheiden.Routenpruefung(_kern.Vorausschau, _kern.Entscheidung).Schwerstes(g.Lebende.ToList(), g.Auf, null, g.Jetzt, !_z.Frei); return q.Geht ? null : T(g.Lebende.Count() == 1 ? "seite.niemand_vor_allein" : "seite.niemand_vor");
+    }
+    private string KannWerVor() => Niemandsatz() is null ? Seitennamen.Expedition : Frage(NiemandVor);
 
     // ---- Am Gipfel den Weg hinunter ändern (SPIELTEST-2, Punkt 7 und Merkliste 8) ---------------------------------------------------------------------------------
 
@@ -130,6 +165,6 @@ public sealed partial class Spielwerte
         Gilt(linie); int nach = _kern.Ansicht.LinieAus(Planlinie).Start; tag = tag.AddDays(Umzugstage(von, nach));
         var neue = _z.Teams[0].Leute.Where(n => !da.Contains(n)).ToList(); if (neue.Count > 0) _kern.BeginneTour(neue, nach, tag); _t.Leute = _z.Teams[0].Leute.ToList(); _t.NeuesZiel = _t.Zurueck = false; _t.LinieVon = null;
         if (MitLagern) { _t.Expedition = true; if (!StarteExpedition(tag, null, true)) { _t.Expedition = false; StelleTour(tag, false); return Frage(KeineLagerHier); } } else StelleTour(tag, false);
-        BisHeute(tag); return Seitennamen.Expedition;
+        BisHeute(tag); return KannWerVor();
     }
 }

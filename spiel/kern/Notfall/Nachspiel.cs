@@ -30,21 +30,23 @@ namespace MountainMaster.Kern
             if (tour is not null) tour.WasDraussenGeschah(wer, l); var toter = Verschollene.Alle.LastOrDefault(v => v.Nummer == wer); bool bekannt = toter?.Bekannt ?? false, da = toter is not null;
             if (x is not null)
             {
-                var ich = x.Von(wer); int nichts = 0; DateOnly letzter = default; void Nichts() { if (nichts > 0) l.Add(new(nichts == 1 ? "danach.nichts_1" : "danach.nichts", letzter, 0, nichts)); nichts = 0; }
+                int Wer(Bergereignis y) => y.Beteiligte.FirstOrDefault(nr => nr > 0 && nr != wer); var ich = x.Von(wer); int nichts = 0; DateOnly letzter = default; void Nichts() { if (nichts > 0) l.Add(new(nichts == 1 ? "danach.nichts_1" : "danach.nichts", letzter, 0, nichts)); nichts = 0; }
                 foreach (var y in x.Ereignisse) if (y.Beteiligte.Contains(wer)) switch (y.Kennung)
                 {
                     case "berg.vermisst": l.Add(new("danach.vermisst_lager", y.Tag)); break;
-                    case "berg.suche": if (nichts == 0) l.Add(new("danach.suche_leute", y.Tag, y.Beteiligte[0])); break;
+                    case "berg.suche": if (nichts == 0) l.Add(new("danach.suche_leute", y.Tag, Wer(y))); break;
                     case "berg.suche_nichts": nichts++; letzter = y.Tag; break;
                     case "berg.suche_aufgegeben": Nichts(); l.Add(new("danach.aufgegeben", y.Tag)); break;
-                    case "berg.gefunden_tot": Nichts(); bekannt = true; l.Add(new("danach.gefunden_tot", y.Tag, y.Beteiligte[0])); break;
-                    case "berg.gefunden_lebend": Nichts(); bekannt = true; l.Add(new("danach.gefunden_lebend", y.Tag, y.Beteiligte[0])); break;
+                    case "berg.gefunden_tot": Nichts(); bekannt = true; l.Add(new("danach.gefunden_tot", y.Tag, Wer(y))); break;
+                    case "berg.gefunden_lebend": Nichts(); bekannt = true; l.Add(new("danach.gefunden_lebend", y.Tag, Wer(y))); break;
                 }
                 Nichts(); if (!da) bekannt |= ich.TotBekannt && ich.Vermisst is null;
             }
             var am = toter?.Tag ?? damals ?? tour?.Verlauf.Beginn;
             if (l.Count == 0) l.Add(bekannt ? new("danach.dabei", am) : new("danach.niemand", null));
-            l.Add(toter is { Geborgen: true } ? new("danach.geborgen", null) : bekannt ? new("danach.liegt", null) : l[0].Schluessel == "danach.niemand" ? new("danach.vermisst_bleibt", null) : new("danach.vermisst_bleibt", null, 0, 0, toter?.ZuletztFeld ?? -1, toter?.ZuletztTag)); if (!bekannt && toter is { WieWeitGeklaert: false }) l.Add(new("danach.wie_weit", null));
+            // Alles der Reihe nach, auch wenn ein Zeuge erst später davon erzählt hat. Geholt wurde er, als man ihn fand oder als die Seinen mit ihm unten ankamen
+            var reihe = l.OrderBy(z => z.Tag ?? DateOnly.MinValue).ToList(); l.Clear(); l.AddRange(reihe); DateOnly? geholt = toter is { Geborgen: true } ? new[] { l[^1].Tag, toter.GefundenAm, toter.Tag, tour?.Gruppen.FirstOrDefault(g => g.Geborgen.Contains(wer)) is { } traegt ? DateOnly.FromDateTime(traegt.Jetzt) : null }.Max() : null;
+            l.Add(geholt is not null ? new("danach.geborgen", geholt) : bekannt ? new("danach.liegt", null) : l[0].Schluessel == "danach.niemand" ? new("danach.vermisst_bleibt", null) : new("danach.vermisst_bleibt", null, 0, 0, toter?.ZuletztFeld ?? -1, toter?.ZuletztTag)); if (!bekannt && toter is { WieWeitGeklaert: false }) l.Add(new("danach.wie_weit", null));
             if (x is not null)
             {
                 int mehr = x.Oben.Count - oben, starben = x.Leute.Count(m => !m.M.Lebt) - tote; if (mehr > 0) l.Add(new(mehr == 1 ? "danach.exp_oben_1" : "danach.exp_oben", null, 0, mehr)); if (starben > 0) l.Add(new(starben == 1 ? "danach.exp_tot_1" : "danach.exp_tot", null, 0, starben)); if (x.Leute.Any(m => m.M.Lebt)) l.Add(new("danach.exp_heim", x.Heute));
@@ -66,7 +68,7 @@ namespace MountainMaster.Kern.Entscheiden
             var zeuge = g.Lebende.FirstOrDefault() ?? Gruppen.Where(x => g.Not is { } n && n.Boten.Contains(x.Nr)).SelectMany(x => x.Lebende).FirstOrDefault(); int nichts = 0, letztes = 0; DateOnly tag = default; var schon = new HashSet<string>(StringComparer.Ordinal); void Nichts() { if (nichts > 0) l.Add(new(nichts == 1 ? "danach.nichts_1" : "danach.nichts", tag, 0, nichts)); nichts = 0; }
             foreach (var d in Verlauf.Draussen.Where(Meine).OrderBy(Um))
             {
-                int fremd = d.Wer.FirstOrDefault(nr => nr > 0 && g.Leute.All(m => m.Nummer != nr)); string? was = d.Kennung switch
+                int fremd = d.Wer.Length > 1 && d.Wer[0] > 0 && d.Wer[0] != wer ? d.Wer[0] : d.Wer.FirstOrDefault(nr => nr > 0 && g.Leute.All(m => m.Nummer != nr)); string? was = d.Kennung switch
                 {
                     "berg.vermisst" => null, "berg.suche" => "danach.suche_leute", "notfall.rettung_sucht" => "danach.suche_retter", "berg.suche_nichts" => null, "berg.suche_aufgegeben" => "danach.aufgegeben", "notfall.fuer_tot_gehalten" => "danach.fuer_tot", "berg.gefunden_tot" => "danach.gefunden_tot", "notfall.rettung_findet_tot" => "danach.retter_tot", "berg.gefunden_lebend" => "danach.gefunden_lebend", "notfall.rettung_findet_lebend" => "danach.retter_lebend",
                     "wo:gesehen_heute" => "danach.wo_gesehen", "wo:plan_bekannt" => "danach.wo_plan", "wo:nur_richtung" => "danach.wo_richtung",

@@ -41,7 +41,7 @@ public sealed partial class Spielwerte
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
         if (Eigen) return Seitennamen.Expedition;
-        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
+        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 
@@ -64,7 +64,7 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Sie gehen los, ab hier läuft die Tour in Szenen.</summary>
-    private string GehLos() { _t.Unterwegs = true; StarteUhr(); if (Gruppe is { } los && _kern.Bergtour is { } lt) lt.Verlauf.Aufbruch ??= Entscheiden.Vorausschau.Zeit(los.Jetzt); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
+    private string GehLos() { _t.Unterwegs = true; _t.Fehlen.Clear(); StarteUhr(); if (Gruppe is { } los && _kern.Bergtour is { } lt) lt.Verlauf.Aufbruch ??= Entscheiden.Vorausschau.Zeit(los.Jetzt); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
 
     /// <summary>Die nächste Szene, oder was nach der letzten kommt.</summary>
     private string Weiter()

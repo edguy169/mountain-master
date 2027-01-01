@@ -188,7 +188,7 @@ public sealed partial class Bergtour
         if (!m.Lebt)
         {
             if (Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot)) return;
-            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); if (g.Unglueck?.TotErst != m.Nummer) Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
+            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); if (g.Unglueck?.TotErst != m.Nummer) Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null; if (g.PlanAuf is not null && g.Lebende.Any()) { g.PlanAuf = g.PlanAb = g.PlanZurueck = null; Plane(g, g.Gut); }
             Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
         else if (jetzt > vorher)

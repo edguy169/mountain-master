@@ -109,7 +109,7 @@ public sealed partial class Spielwerte
     /// <summary>Was man am Ausgangspunkt tun kann. Was nichts bringt, steht nicht da.</summary>
     private List<int> Unten()
     {
-        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (Anpassungsrunde() is not null) l.Add(Anpassen); if (Wandziel && GeuebtHier < 30) l.Add(Einueben); if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
+        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return new() { Warten }; if (Anpassungsrunde() is not null) l.Add(Anpassen); if (Wandziel && GeuebtHier < 30) l.Add(Einueben); if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
     }
     private static readonly string[] Untentexte = { "seite.spiel_los", "seite.spiel_warten", "seite.spiel_fernglas", "seite.spiel_zuschauen", "seite.spiel_erkunden", "seite.spiel_einueben", "seite.spiel_anpassen" };
     private string Uebungsroute => Planlinie.Route ?? string.Join(',', Planlinie.Felder);
@@ -140,7 +140,8 @@ public sealed partial class Spielwerte
         if (Gruppe is not { } g || _kern.Bergtour is not { } t) return Seitennamen.Expedition; var tag = Tourtag;
         switch (was)
         {
-            case Los: return GehLos();
+            // Wer seit gestern krank ist oder verletzt zurückkam, bleibt da. Man sieht es, bevor man losgeht
+            case Los: if (WerFehlt()) { StelleTour(tag, false); return Seitennamen.Expedition; } return GehLos();
             case Warten: t.WarteUnten(g, 1); break;
             case Anpassen: PasseAn(); break;
             case Glas: case Zuschauen: var (_, klar) = t.Spaehe(g, was == Glas ? Spaehart.Fernglas : Spaehart.Zuschauen); _t.Tagebuch.Add(new(tag, 12, T(klar > 0 ? was == Glas ? "seite.spiel_tag_fernglas" : "seite.spiel_tag_zugeschaut" : "seite.spiel_tag_nichts_gesehen"))); break;
@@ -159,7 +160,7 @@ public sealed partial class Spielwerte
     private string NachErkundung()
     {
         _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); _t.TageErkundet += ende.DayNumber - _kern.Bergtour!.Verlauf.Beginn.DayNumber; bool lebe = !_kern.Koerper(_t.Ich).Tot, heil = Gruppe is { Stand: Gruppenstand.Unten }; if (!lebe || !heil) { _t.Erkundet = false; return Beende(); }
-        _t.Erkundet = _t.Unterwegs = false; foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) { int i = _z.Teams[0].Leute.IndexOf(n); if (i < 0) continue; _z.Teams[0].Leute.RemoveAt(i); if (_z.Packliste is { } pl && i < pl.Count) pl.RemoveAt(i); _z.GepacktFuer = Packschluessel; } StelleTour(ende, false); BisHeute(ende); return Seitennamen.Expedition;
+        _t.Erkundet = _t.Unterwegs = false; WerFehlt(); StelleTour(ende, false); BisHeute(ende); return Seitennamen.Expedition;
     }
 
     // ---- Expedition -------------------------------------------------------------------------------------------------------------------------------------------
@@ -217,8 +218,8 @@ public sealed partial class Spielwerte
         if (Lehrdinge() is { } lehre) return lehre; if (Eigendinge() is { } eigene) return eigene;
         if (RueckwegFehlt()) l.Add(new(T("seite.warnung_rueckweg"), (T("seite.warnung_rueckweg_packen"), () => Seitennamen.Packliste)));
         if (_t.OhneRoute) { if (Gruppe is not null) l.Add(ErstAnsehen()); return l; }
-        if (Ex is null && _t.Zurueck) l.Add(new(T("seite.zurueck_titel"), Weitermachen(true).ToArray()));
-        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(Bereitsatz(g), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) + (_kern.Bergtour is { } bt && bt.KannSpaehen(g) == Spaehgrund.NichtsNeues ? " " + T(Leitentexte.Schluessel(Lagergrund.NichtsNeues)) : "") }); return l; }
+        if (Ex is null && _t.Zurueck) l.Add(new(T("seite.zurueck_titel"), Weitermachen(true).ToArray()) { Grund = string.Join(" ", _t.Fehlen.Select(Fehltsatz)) });
+        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(Bereitsatz(g), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = (_t.Zurueck || _t.Fehlen.Count == 0 ? "" : string.Join(" ", _t.Fehlen.Select(Fehltsatz)) + " ") + Startgrund(g) + (_kern.Bergtour is { } bt && bt.KannSpaehen(g) == Spaehgrund.NichtsNeues ? " " + T(Leitentexte.Schluessel(Lagergrund.NichtsNeues)) : "") }); return l; }
         if (x.Fragt is { } stand)
         {
             var wahl = new List<(string, Func<string>)>();
@@ -444,6 +445,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T(_kern.KeinPlan switch { Planhindernis.ZuGefaehrlich => "seite.spiel_keine_lager_gefahr", Planhindernis.ZuWeit => "seite.spiel_keine_lager_weit", _ => "seite.spiel_keine_lager" }), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage == NiemandVor) return Bau(Niemandsatz() ?? T("seite.niemand_vor"), new[] { T("seite.niemand_trotzdem"), T(KannWechseln ? "seite.grund_andere_route" : "allgemein.zurueck") });
         if (_t.Frage == Bergwahl) return Bau(T("seite.los_frage"), Bergantworten());
         if (_t.Frage == Routenwahl) return Bau(T("seite.los_welche_route"), Routenantworten());
         if (_t.Frage == Mitreden) return Bau(_t.Gruppenfrage, Mitredeantworten());
@@ -469,6 +471,7 @@ public sealed partial class Spielwerte
             case KeineLagerHier: if (nr != 0) return Seitennamen.Packliste; if (Ex is { } laeuft && !NichtsAmBerg(laeuft)) return PackenAbbrechen(); SetzeStil(Expeditionsart.Alpinstil); Packe(); return FertigGepackt();
             case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
+            case NiemandVor: return nr == 0 || !KannWechseln ? Seitennamen.Expedition : RouteSuchen();
             case Bergwahl: _t = new Tourstand(); return BergNehmen(nr);
             case Routenwahl: _t = new Tourstand(); return RouteNehmen(nr);
             case Mitreden: return Mitgeredet(nr);
