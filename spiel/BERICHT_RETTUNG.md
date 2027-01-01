@@ -57,6 +57,7 @@ Alle Unterschiede bei den Toten liegen im Zufall. An der Nose sind es aber 20 st
 
 - Nach einem Absturz durch eine kleine Lawine oder ein Beben wäre das Spiel am Bericht abgestürzt, weil die Texte fehlten.
 - Lag jemand unter dem Schnee, stand auf der Seite „ausgeruht“ und ein Satz, der nicht passte. Jetzt steht dort, wo er liegt.
+- Lud man einen Spielstand, während alle bei einem Verletzten waren und sich die Karte inzwischen geändert hatte, ließ er sich nicht öffnen.
 - Bei der Hilfe stand als Dauer „bis unten“, obwohl es zum Verletzten ging.
 
 ## Fragen, mein Vorschlag ist jeweils eingebaut

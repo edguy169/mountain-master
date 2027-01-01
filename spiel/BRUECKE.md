@@ -811,3 +811,6 @@ S4c an WM-ZEIT (RETTUNG und FIX-13 A): Neu im Kern sind `Berggruppe.LosAb` (ab d
 S4c an WM (RETTUNG): `VereineTests.Fuenf_Jahre_Vereine_und_Staaten` ist rot, zwei statt drei Fahrten für den Nachwuchs. War schon vor RETTUNG genauso rot.
 
 S4c an S6 und S4e (RETTUNG): Neu auf „Am Berg“ sind `ziel` und `abbrechen`, auf „Wo und wann“ die Zeile `bescheid`, im Bericht `danach`. Die Suchfrage der Expedition steht in `SpielwerteSuche.cs`. Notlagen für Proben stellt `kern.tests/Rettung/Notprobe.cs` her.
+
+S4c an S4e (RETTUNG): In `ExpeditionMorgen.Laden` bekam nach dem Laden auch der einen höchsten Punkt, der noch nie aus dem Basislager kam. Danach war der Spielstand ein anderer. Gilt jetzt nur noch für Leute weiter oben.
+S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab, wenn die Gruppe leer war, weil alle bei einem Einsatz sind. Dann gilt jetzt der alte Plan, auf die neuen Stellen verteilt.

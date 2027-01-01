@@ -61,6 +61,13 @@ public sealed partial class Bergtour
     private static JsonObject Speichern(Streckenplan p) => new() { ["wer"] = Feld(p.Wer), ["h"] = Feld(p.StundenAb), ["e"] = new JsonArray(p.EnergieAb.Select(e => (JsonNode?)Feld(e)).ToArray()) };
     private static Streckenplan LadePlan(JsonNode? n, Weg w) => new() { Weg = w, Wer = Nummern(n!["wer"]), StundenAb = Zahlen(n["h"]), EnergieAb = n["e"]!.AsArray().Select(Zahlen).ToArray() };
 
+    /// <summary>Sind alle bei einem Einsatz, ist die Gruppe leer und kann nicht neu planen. Dann gilt der alte Plan, auf die Stellen der neuen Linie verteilt.</summary>
+    private static Streckenplan Passend(Streckenplan p)
+    {
+        int n = p.Weg.Stellen.Count; double[] Neu(double[] a) => a.Length is 0 || a.Length == n || a.Length == n + 1 ? a : Enumerable.Range(0, n).Select(i => a[Math.Min(a.Length - 1, i * a.Length / n)]).ToArray();
+        return new() { Weg = p.Weg, Wer = p.Wer, StundenAb = Neu(p.StundenAb), EnergieAb = p.EnergieAb.Length is 0 || p.EnergieAb.Length == n || p.EnergieAb.Length == n + 1 ? p.EnergieAb : Enumerable.Range(0, n).Select(i => p.EnergieAb[Math.Min(p.EnergieAb.Length - 1, i * p.EnergieAb.Length / n)]).ToArray() };
+    }
+
     /// <param name="offen">Worüber diese Gruppe gerade redet, während der Spieler überlegt.</param>
     private static JsonObject Speichern(Berggruppe g, Lagenart? offen, bool notOffen)
     {
@@ -106,7 +113,7 @@ public sealed partial class Bergtour
         g.Haken = x["haken"]!.GetValue<double>(); g.DunkelGefragt = x["dunkel_gefragt"]!.GetValue<DateTime>(); g.Gut = x["gut"]!.GetValue<DateTime>(); g.NachtBringt = Zahlen(x["nacht"]); g.NachtWeg = g.Weg; if (verlegt)
         {
             int feld = Verlauf.Stuecke.LastOrDefault(y => y.Felder.Length > 0 && g.Leute.Any(l => Array.IndexOf(y.Leute, l.Nummer) >= 0))?.Felder[^1] ?? -1; g.Stelle = feld < 0 ? 0 : g.Weg.StelleBei(_g, feld); g.Nachtplan.Clear(); g.NachtFuer = g.GedachtAn = g.SackgasseAn = -1; g.NachtBringt = Array.Empty<double>();
-            g.PlanZurueck = PlanHinunter(g, wege[2], g.Gut); Plane(g, g.Gut); if (x["fuehrer"] is { } fu) g.Fuehrer = Wer(fu.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fo) (g.FrageOffen, g.NotfrageOffen) = (fo == 1, fo == 2); LadeNot(x, g); return g;
+            if (g.Leute.Count > 0) { g.PlanZurueck = PlanHinunter(g, wege[2], g.Gut); Plane(g, g.Gut); } else { var q = x["plan"]!; g.PlanAuf = Passend(LadePlan(q[0], g.Auf)); g.PlanAb = Passend(LadePlan(q[1], g.Ab)); g.PlanZurueck = Passend(LadePlan(q[2], wege[2])); } if (x["fuehrer"] is { } fu) g.Fuehrer = Wer(fu.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fo) (g.FrageOffen, g.NotfrageOffen) = (fo == 1, fo == 2); LadeNot(x, g); return g;
         }
         var p = x["plan"]!; g.PlanAuf = LadePlan(p[0], g.Auf); g.PlanAb = LadePlan(p[1], g.Ab); g.PlanZurueck = LadePlan(p[2], wege[2]);
         for (int w = 0; w < 3; w++) { string s = schlaf[w]; for (int i = 0; i < s.Length; i++) if (s[i] != '-') g.Schlafplatz[(wege[w], i)] = s[i] == '1'; }
