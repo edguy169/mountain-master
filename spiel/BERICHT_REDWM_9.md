@@ -1,10 +1,10 @@
 # RED World Mode mit Seiten, Prüfer 9 (Oberfläche)
 
-Zwischenbericht vom 1. Januar 2027, 23:55 Uhr. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
+Zwischenbericht vom 2. Januar 2027, 00:05 Uhr. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind fünf Fehler. Am schwersten wiegt der erste: Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch bis zum 1. Mai, also 27 Tage.
+Bisher gefunden und nachgestellt sind sieben Fehler. Am schwersten wiegt der erste: Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch bis zum 1. Mai, also 27 Tage.
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -49,6 +49,21 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** `Seiten/Karriere/PersonGeschichte.cs:55-70`: "Everything" enthält das Tagebuch nicht.
 - **Wo noch:** nur das eigene Profil (nur dort gibt es "Diary").
 - **Vorschlag:** "Everything" zeigt auch das Tagebuch.
+
+### F6, Art 7 (Anzeige), Schwere C: Die Wochenseite zeigt Änderungen, die nicht gelten
+- **Was der Spieler erlebt:** Er stellt Freitag bis Sonntag auf "Rest", geht zurück und spielt drei Wochen. "Your week" zeigt weiter "Rest", die Startseite zeigt "Work", er wird bezahlt.
+- **Nachstellen:** `!karriere fuehrer`, Home, Your week, Fr, Sa, So auf Rest, nicht "Keep this week" drücken, Home, dreimal "1 week", Your week. Bilder `redwm9/bilder/F06_woche_entwurf.jpg`, `F06_zuhause_arbeit.jpg`.
+- **Erwartet:** Beim Weggehen wird gefragt, oder der Entwurf verfällt, oder er ist klar als "gilt noch nicht" zu sehen.
+- **Bekommen:** Nur die beiden Knöpfe oben verraten es.
+- **Ursache:** `Seiten/Karriere/WocheSeite.cs`: `_entwurf` bleibt über das Verlassen der Seite hinaus bestehen.
+- **Vorschlag:** Über der Woche "Noch nicht übernommen" schreiben, oder jede Änderung sofort gelten lassen.
+
+### F7, Art 9, Schwere C: Bergführer ohne Führungstage: "750 M Lohn, 410 M übrig", es kommt nichts
+- **Was der Spieler erlebt:** Kein Tag der Woche ist "Guiding". Im Februar steht "Earned 0 M, spent 340 M". Die Seite Arbeit sagt weiter "Wage 750 M a month" und "Left over each month 410 M".
+- **Nachstellen:** `!karriere fuehrer`, Woche Fr bis So auf Rest, "Keep this week", zehnmal "1 week", Work and money. In der Lage `leben 1973` steht 1.200 M Lohn, seit 12 Monaten kam nichts, und die Bank leiht höchstens 18 M.
+- **Erwartet:** Lohn und Rest nach den geplanten Führungstagen, oder der Satz, dass nur geführte Tage bezahlt werden.
+- **Ursache:** Die Anzeige nimmt den vollen Monatssatz, bezahlt wird nur der geführte Tag (`Geld/GeldFuehren.cs`).
+- **Vorschlag:** "bis zu 750 M, je nach geführten Tagen" und den Rest aus dem Wochenplan rechnen.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
