@@ -41,7 +41,7 @@ public sealed partial class Spielwerte
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
         if (Eigen) return Seitennamen.Expedition;
-        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
+        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 
@@ -64,7 +64,7 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Sie gehen los, ab hier läuft die Tour in Szenen.</summary>
-    private string GehLos() { _t.Unterwegs = true; StarteUhr(); if (Gruppe is { } los && _kern.Bergtour is { } lt) lt.Verlauf.Aufbruch ??= Entscheiden.Vorausschau.Zeit(los.Jetzt); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
+    private string GehLos() { _t.Unterwegs = true; _t.Fehlen.Clear(); StarteUhr(); if (Gruppe is { } los && _kern.Bergtour is { } lt) lt.Verlauf.Aufbruch ??= Entscheiden.Vorausschau.Zeit(los.Jetzt); _kern.BeginneSzenen(_t.Ich); return Weiter(); }
 
     /// <summary>Die nächste Szene, oder was nach der letzten kommt.</summary>
     private string Weiter()
@@ -86,7 +86,9 @@ public sealed partial class Spielwerte
     private static readonly string[] Wetterzeichen = { "klar", "wolken", "schnee" };
     private (string Zeichen, string Text) Himmel(int feld, DateOnly tag, double uhr)
     {
-        var w = _kern.Welt!; var x = feld >= 0 ? w.WetterAn(feld, tag, uhr) : w.Wetter.Um(w.Zone, Meer(feld), tag, uhr); return Himmelwort(x);
+        var w = _kern.Welt!; Wetterschritt Um(DateOnly d, double u) => feld >= 0 ? w.WetterAn(feld, d, u) : w.Wetter.Um(w.Zone, Meer(feld), d, u); var x = Um(tag, uhr);
+        // Gerechnet wird in drei Teilen des Tages. Angezeigt wird der Verlauf dazwischen, sonst spränge es um 8 Uhr um zehn Grad (FIX-14, Punkt 69)
+        double mitte = 4 + 8 * Math.Floor(uhr / 8), dort = uhr < mitte ? mitte - 8 : mitte + 8; var neben = Um(tag.AddDays(dort < 0 ? -1 : dort >= 24 ? 1 : 0), (dort + 24) % 24); return Himmelwort(x with { Grad = x.Grad + (neben.Grad - x.Grad) * Math.Abs(uhr - mitte) / 8 });
     }
     /// <summary>Dasselbe Wort im Kopf der Seite und in den Sätzen (FIX-13, Fund 83).</summary>
     private static bool IstSturm(Wetterschritt x) => x.Phase == Phase.Sturm || x.Wind >= Windstufe.Sturm;
@@ -111,7 +113,9 @@ public sealed partial class Spielwerte
 
     /// <summary>Wie es jemandem geht, in Worten: zuerst was ihm fehlt, sonst wie müde er ist.</summary>
     private JsonObject Zustand(Koerper k) => Zustandstext.Von(_kern.Texte, k);
-    private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); return z; }
+    private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : Rufname(k.Nummer); z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); if (Notwort(k.Nummer) is { } not && z["art"]!.GetValue<string>() == "ok") (z["text"], z["art"]) = (T(not), "achtung"); return z; }
+    /// <summary>Kommt jemand nicht mehr allein hinunter und fehlt ihm sonst nichts, steht neben ihm, warum (FIX-14, Fund 29).</summary>
+    private string? Notwort(int nr) => Gruppe?.Not is not { Wer: var wer } n || wer != nr ? null : n.Art switch { Notfall.Notart.Haengt => "seite.spiel_z_haengt", Notfall.Notart.SitzenFest => "seite.spiel_z_sitzt_fest", Notfall.Notart.InDerSpalte => "seite.spiel_z_in_der_spalte", Notfall.Notart.Liegt => "seite.spiel_z_kann_nicht_gehen", _ => null };
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------
 
@@ -125,14 +129,14 @@ public sealed partial class Spielwerte
             ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
-            ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", schwach.Wer.Vorname)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
+            ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = f.Knopfname(w), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", Rufname(schwach.Nummer))), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
             ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }
     /// <summary>Hilft er jemandem oder braucht er selbst Hilfe, steht oben, worum es gerade geht (RETTUNG Punkt 4).</summary>
-    private string Einsatzziel => _kern.Gemeinschaft?.Frage is { Art: MountainMaster.Kern.AndereTeams.Teamfragenart.Helfen } hf && _t.Unterwegs && Gruppe == hf.Gruppe && hf.Ihre.Leute.FirstOrDefault(l => l.Nummer == hf.Opfer) is { } in_not ? T("seite.berg_wem_helfen", ("wer", in_not.Wer.Vorname)) : _kern.Bergtour is { Einsatz: null, Notfrage: { } nf } && nf.Opfer.Nummer != _t.Ich ? T("seite.berg_in_not", ("wer", nf.Opfer.Wer.Vorname)) : _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", e.Opfer.Wer.Vorname)) : "";
+    private string Einsatzziel => _kern.Gemeinschaft?.Frage is { Art: MountainMaster.Kern.AndereTeams.Teamfragenart.Helfen } hf && _t.Unterwegs && Gruppe == hf.Gruppe && hf.Ihre.Leute.FirstOrDefault(l => l.Nummer == hf.Opfer) is { } in_not ? T("seite.berg_wem_helfen", ("wer", Rufname(in_not.Nummer))) : _kern.Bergtour is { Einsatz: null, Notfrage: { } nf } && nf.Opfer.Nummer != _t.Ich ? T("seite.berg_in_not", ("wer", Rufname(nf.Opfer.Nummer))) : _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", Rufname(e.Opfer.Nummer))) : "";
     public string EinsatzAbbrechen() { if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; return f.BrichEinsatzAb() ? Weiter() : Seitennamen.AmBerg; }
     /// <summary>Was heute dran ist, für welches Lager und wie weit es noch ist (SPIELTEST-2, Punkt 14).</summary>
     private string Heuteauftrag(Entscheiden.Berggruppe g)

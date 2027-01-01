@@ -64,9 +64,12 @@ public sealed partial class Expedition
         return new(g, lager, f.MaterialKg, (int)Math.Ceiling(f.Rationen / Math.Max(1, Da.Count())), Math.Max(1, (int)Math.Ceiling(kg / Math.Max(1, je))));
     }
     /// <summary>Kommt niemand über das nächste Stück? Das Wetter und eine Pause helfen dann nicht.</summary>
-    private Heuteblick? KeinerKannVorn()
+    private Heuteblick? KeinerKannVorn() => KeinerKann(NaechstesLager);
+    /// <summary>Das erste Stück der ganzen Route, über das niemand vom Team kommt, null, wenn es überall einen gibt (FIX-14, Punkt 4). Gefragt wird vor dem ersten Tag.</summary>
+    public Heuteblick? NiemandKannVor() { for (int s = 1; s <= Letztes + 1; s++) if (KeinerKann(s) is { } b) return b; return null; }
+    private Heuteblick? KeinerKann(int s)
     {
-        int s = NaechstesLager; if (!Da.Any()) return null; var b = Berg.Etappe(Math.Min(s, Letztes + 1) - 1, Heute, false); if (s > Letztes ? b.Schwerste < 3 || Da.Any(t => t.WarOben || Als(t, b).ZuSchwer <= P.Gipfel.HoechstensZuSchwer) : Da.Any(t => LegtSeile(t, s))) return null; if (s > Letztes) { s = Letztes + 1; return new(Tagesgrund.KeinerKann, s, Braucht: Math.Ceiling(b.Schwerste - P.Gipfel.HoechstensZuSchwer), Kann: Da.Max(t => t.M.Koerper.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels)), Eis: b.Eis, Haken: Frei != false && !b.Eis && Hakenregeln is not null && Da.Any(t => b.Haken - MitHaken(t) <= P.Gipfel.HoechstensZuSchwer)); }
+        if (!Da.Any()) return null; var b = Berg.Etappe(Math.Min(s, Letztes + 1) - 1, Heute, false); if (s > Letztes ? b.Schwerste < 3 || Da.Any(t => t.WarOben || Als(t, b).ZuSchwer <= P.Gipfel.HoechstensZuSchwer) : Da.Any(t => LegtSeile(t, s))) return null; if (s > Letztes) { s = Letztes + 1; return new(Tagesgrund.KeinerKann, s, Braucht: Math.Ceiling(b.Schwerste - P.Gipfel.HoechstensZuSchwer), Kann: Da.Max(t => t.M.Koerper.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels)), Eis: b.Eis, Haken: Frei != false && !b.Eis && Hakenregeln is not null && Da.Any(t => b.Haken - MitHaken(t) <= P.Gipfel.HoechstensZuSchwer)); }
         return new(Tagesgrund.KeinerKann, s, Braucht: b.Schwerste + 1, Kann: Da.Max(t => t.M.Koerper.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels)), Eis: b.Eis, Haken: Frei != false && Da.Any(t => LegtMitHaken(t, b)));
     }
     private Heuteblick Wartegrund(Expeditionsteilnehmer x)

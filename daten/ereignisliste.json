@@ -41,7 +41,8 @@
     "nebel": "Nebel",
     "gewitter": "Gewitter",
     "frost": "Unter null Grad",
-    "kalt": "Gefühlt unter minus 20 Grad"
+    "kalt": "Gefühlt unter minus 20 Grad",
+    "windstill": "Kein Wind"
    },
    "zeit": {
     "nacht": "Dunkel (P303)",
@@ -81,7 +82,7 @@
     "bote"
    ],
    "wenn": "Ein Wert, der stimmen muss. {\"grund\": \"wetter\"} verlangt ein Wort, eine Liste davon eins aus mehreren, {\"meter_ab\": 10} und {\"meter_bis\": 30} eine Zahl, {\"helfer\": true} nur, dass es den Wert gibt, false, dass es ihn nicht gibt. Ja und nein sind Wörter. Die Namen stehen in spiel/TEXTWERTE.md",
-   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste",
+   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste. Zwei Wörter merkt sich jede Tour von selbst: verlust (jemand ist tot, zurückgelassen oder verschollen) und unglueck (schwere Verletzung oder Notlage)",
    "einmal": "true: diese Fassung kommt höchstens einmal je Tour. Ein Wort statt true: von allen Fassungen mit diesem Wort kommt höchstens eine",
    "merkt": "Ein Wort, das sich die Tour merkt, wenn dieser Satz gelesen wurde. Eine andere Fassung fragt danach mit vorher",
    "verlust": "Das nimmt das Spiel wirklich weg, wenn dieser Satz gelesen wird: hammer, handschuh, brille, pickel oder essen. Hat er es nicht mehr, passt die Fassung nicht"
@@ -350,27 +351,6 @@
    "person": [
     "er"
    ]
-  },
-  {
-   "nr": 16,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Überall",
-   "wann": "Man merkt, dass man angelogen wurde",
-   "auswahl": [
-    "Zur Rede stellen",
-    "schweigen",
-    "weitererzählen"
-   ],
-   "beispiel": "Den Riss, von dem er sprach, gibt es nicht",
-   "kennung": "berg.luege_gemerkt",
-   "gruppe": "Lager und Nacht",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
   },
   {
    "nr": 17,
@@ -9989,27 +9969,6 @@
    "person": []
   },
   {
-   "nr": 400,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Am Berg",
-   "wann": "Etwas ist anders, als es ausgemacht war, etwa steht das Lager woanders",
-   "auswahl": [
-    "rufen",
-    "suchen",
-    "umkehren"
-   ],
-   "beispiel": "Hier sollte ein Zelt stehen",
-   "kennung": "berg.anders_als_abgemacht",
-   "gruppe": "Andere",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 401,
    "regel": [
     "P170",
@@ -13956,6 +13915,54 @@
     "rate"
    ],
    "bedingungen": {}
+  },
+  {
+   "nr": 563,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Sonne kommt in die Wand, die ersten Steine und das Wasser kommen",
+   "auswahl": [],
+   "beispiel": "The sun reaches the face, and the first small stones begin to move.",
+   "kennung": "berg.schmelze_beginnt",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 564,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man ging trotz Bedenken weiter, und es ging gut oder nicht",
+   "auswahl": [],
+   "beispiel": "You went on all the same.",
+   "kennung": "berg.warnung_uebergangen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 565,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach dem Umkehren kommt das schlechte Wetter",
+   "auswahl": [],
+   "beispiel": "Up there you would be in the middle of it now.",
+   "kennung": "berg.umkehr_war_richtig",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

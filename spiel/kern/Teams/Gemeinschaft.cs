@@ -152,7 +152,7 @@ public sealed partial class Gemeinschaft
     private void UeberIhnen(Team t, Berggruppe g)
     {
         if (g.Stelle >= g.Weg.Stellen.Count || _ueber == (g, g.Weg, g.Stelle)) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var wer = g.Leute.Select(l => l.Nummer).ToArray();
-        foreach (var x in g.Naechste.Glieder) if (_g.Stein[x.Feld] > 0 && _u.Gefahren.Kletternde.Ueber(x.Feld, tag, uhr, wer)) { _ueber = (g, g.Weg, g.Stelle); t.Tour!.Melde(g, "berg.andere_ueber_ihnen"); return; }
+        foreach (var x in g.Naechste.Glieder) if (_g.Stein[x.Feld] > 0 && _u.Gefahren.Kletternde.WerUeber(x.Feld, tag, uhr, wer) is { } oben) { _ueber = (g, g.Weg, g.Stelle); t.Tour!.Melde(g, "berg.andere_ueber_ihnen").Mit(("anderer", oben.Count > 0 ? oben[0] : null), ("zahl", oben.Count)); return; }
     }
     private (Berggruppe, Weg, int)? _ueber;
 

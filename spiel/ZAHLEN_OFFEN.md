@@ -163,3 +163,9 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Kriegsgebiet und Familie | Wie gefährlich ein Kriegsgebiet für Partner und Familie klingt | ANNAHME: So gefährlich wie ein Berg mit vielen Toten, keine neue Zahl | So lassen |
 | 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Geerbtes Haus mit Kredit | Was mit dem Kredit geschieht, solange ein Kind unter 18 auf das Haus wartet | ANNAHME: Er ruht, bis das Kind 18 ist | So lassen |
 | 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Frage nach der Versicherung | Vor welchen Fahrten gefragt wird | ANNAHME: Nur vor Expeditionen, höchstens 14 Tage Zeit zum Antworten | So lassen |
+| 01.01.2027 | WM-ZEIT, FIX-14 B | Kraft beim Hilferuf | Ab wann auf dem Knopf Minuten, eine halbe Stunde, eine Stunde oder Stunden steht | ANNAHME: Unter 15, unter 45, unter 90 Minuten, darüber Stunden. Nur Anzeige, die Kraft selbst rechnet das Spiel | So lassen |
+| 01.01.2027 | WM-ZEIT, FIX-14 B | Sie kommen nicht voran | Ab wann der Grund dabeisteht | ANNAHME: Zwei Stunden mit weniger als 10 m Höhenunterschied | So lassen |
+| 01.01.2027 | S4c, TEXTWERTE | Essen, das ein Text verschüttet | Wie viel weg ist, wenn im Satz ein Topf Suppe oder der Tee umfällt | ANNAHME: Ein Viertel der Tagesration. Brennstoff ist im Spiel ein Teil der Ration | So lassen |
+| 01.01.2027 | S4c, TEXTWERTE | Ort in der Nähe | Bis zu wie vielen Höhenmetern es noch „unter dem Sattel“ heißt | ANNAHME: 60 m, nur für die Texte | So lassen |
+| 01.01.2027 | S4c, TEXTWERTE | Wer recht hatte | Wie lange eine Warnung zählt und wie lange nach dem Umkehren das Wetter noch recht gibt | ANNAHME: 12 Stunden und 24 Stunden, nur für die Texte | So lassen |
+| 01.01.2027 | S4c, FIX-14 D | Kurz warten | Ab wann ein Knopf „auf besseres Wetter warten“ heißt | ANNAHME: Ab 8 Stunden, darunter „kurz abwarten“. Ändert nur die Beschriftung | So lassen |

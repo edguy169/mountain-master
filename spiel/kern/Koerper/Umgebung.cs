@@ -62,3 +62,8 @@ public enum Aufenthalt : byte { Anmarsch, Basislager, Berg }
 /// <param name="Bergtag">War er am Berg unterwegs? Dann droht mit einer alten Verletzung ein Rückfall (P121).</param>
 /// <param name="Pflege">Überleben dessen, der ihn pflegt, 0 wenn niemand (P120).</param>
 public readonly record struct Tageslage(DateOnly Tag, double Schlafhoehe, Aufenthalt Wo = Aufenthalt.Berg, double? HoechsterPunkt = null, double Rationen = 1, bool Wasser = true, double GradMax = 0, bool Bergtag = false, double Pflege = 0);
+
+/// <summary>Wie schlimm die Kälte ihm nach einer Strecke oder einer Wartezeit zusetzt, vorausgerechnet (EICHEN-N Punkt 7).</summary>
+/// <param name="Kalt">0 bis 3, wie beim Entscheiden.</param>
+/// <param name="Erfroren">Wie schwer die Erfrierungen dann sind, 0 bis 3, wie bei Verletzungen.</param>
+public readonly record struct Kaeltefolge(int Kalt, int Erfroren);

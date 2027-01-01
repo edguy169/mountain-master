@@ -39,6 +39,8 @@ public sealed partial class Expedition
         int von = Math.Clamp(losgegangen.Min(x => x.Wo), 0, Letztes); foreach (var x in losgegangen) if (!x.M.Spieler && (x.M.Lebt || _stumm.Contains(x.Nummer))) x.Vermisst = Fehlt(x, von);
     }
     /// <summary>Mitgegeben wird nur, was am Morgen im Lager zu sehen war oder über Funk kam. Was ihm danach passiert ist, weiß niemand.</summary>
+    /// <summary>Er sitzt noch am Berg fest und ist nicht im Lager. Ab jetzt wird er gesucht wie jeder, der nicht zurückkam (FIX-14, Punkt 1).</summary>
+    internal void BliebOben(int nummer) { var x = Von(nummer); if (x.M.Lebt && !x.Heim && !x.M.Spieler && x.Vermisst is null) x.Vermisst = Fehlt(x, Math.Clamp(x.Wo, 0, Letztes)); }
     private Vermisst Fehlt(Expeditionsteilnehmer x, int von) { var (verletzt, oedem) = _gesehen.GetValueOrDefault(x.Nummer); return new(von, TagNr, false, verletzt, oedem); }
     private readonly Dictionary<int, (int Verletzt, bool Oedem)> _gesehen = new();
     /// <summary>Jeden Morgen, bevor sie losgehen: So stand es zuletzt um jeden, den andere sehen oder über Funk hören. Eine Verletzung sieht man, ein Ödem nur, wenn er schon als krank gilt.</summary>

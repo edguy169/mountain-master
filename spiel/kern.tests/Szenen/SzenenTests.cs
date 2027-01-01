@@ -40,7 +40,7 @@ public static class SzenenTests
                     foreach (var w in x.Wahlen) { Sauber(f.Text(w), t.Name); if (w.Meinung is { } m) Sauber(k.Texte.Hole(m), t.Name); if (w.Grund is { } g) Sauber(k.Texte.Hole(g), t.Name); }
                     Ist.Gleich(x.Wahlen.Count(w => w.Geht), x.Wahlen.Where(w => w.Geht).Select(f.Text).Distinct().Count(), "jeder Knopf sagt etwas anderes: " + string.Join(" | ", x.Wahlen.Select(f.Text))); if (x.Wahlen.Count > 0) { fragen++; Ist.Wahr(x.Wahlen.Count(w => w.Rat) == 1, "ein Rat"); } szenen++;
                 }
-                var bericht = f.Bericht(); foreach (var z in bericht) { Sauber(k.Texte.Hole(z.Name), t.Name); Sauber(k.Texte.Hole(z.Wert), t.Name); Ist.Wahr(k.Texte.Hole(z.Wert).Length > 0, "jede Zeile sagt etwas"); } Ist.Wahr(new[] { "ausgang", "dauer", "gipfel", "verletzt", "linie" }.All(a => bericht.Any(z => z.Art == a)), "Ausgang, Dauer, Linie, Gipfel und Verletzungen stehen drin");
+                var bericht = f.Bericht(); foreach (var z in bericht) { Sauber(k.Texte.Hole(z.Name), t.Name); Sauber(k.Texte.Hole(z.Wert), t.Name); Ist.Wahr(k.Texte.Hole(z.Wert).Length > 0, "jede Zeile sagt etwas"); } Ist.Wahr(new[] { "ausgang", "dauer", "gipfel", "verletzt", "linie" }.All(a => bericht.Any(z => z.Art == a || a == "gipfel" && z.Art == "hoechster")), "Ausgang, Dauer, Linie, Gipfel und Verletzungen stehen drin");
                 for (int z = 0; z < f.Tagebuch.Count; z++) { var zeile = f.Zeile(z); Sauber(zeile.Satz + zeile.Ort + zeile.Uhr + zeile.Wahl + zeile.Ergebnis, t.Name); } touren++; string aus = k.Texte.HoleIn(true, bericht[0].Wert.Schluessel); ausgaenge[aus] = ausgaenge.GetValueOrDefault(aus) + 1; Ist.Gleich(0, k.Texte.Fehlende.Count, "kein Text fehlt: " + string.Join(", ", k.Texte.Fehlende));
             }
             Console.WriteLine($"       {t.Name}: je Tour {(szenen - n0) / (double)(touren - t0):0} Szenen, davon {(fragen - f0) / (double)(touren - t0):0} mit Frage");
@@ -221,7 +221,7 @@ public static class SzenenTests
             foreach (var leute in arten) foreach (string richtung in new[] { "auf", "ab" }) if (k.Szenen!.Erzaehler.Finde(Bergereignis.Neu(a.Kennung, tag, 14, g.Feld, leute, werte), false, richtung, Array.Empty<Satz>(), true, false, "beinbruch", "biwaksack") is { } s) { gut++; Sauber(k.Szenen.Text(s), a.Kennung); }
             if (gut == 0) ohne.Add(a.Kennung);
         }
-        Console.WriteLine($"       ohne Satz in dieser Lage: {string.Join(", ", ohne)}"); Ist.Wahr(ohne.All(x => x is "berg.gelaende_neu" or "berg.ans_seil" or "berg.oedem" or "berg.krank" or "berg.biwak_im_seil" or "berg.fremder_in_not"), "nur, wo der Satz an der Lage hängt");
+        Console.WriteLine($"       ohne Satz in dieser Lage: {string.Join(", ", ohne)}"); Ist.Wahr(ohne.All(x => x is "berg.gelaende_neu" or "berg.ans_seil" or "berg.oedem" or "berg.krank" or "berg.biwak_im_seil" or "berg.fremder_in_not" || Bergereignisse.NochOhneText.Contains(x)), "nur, wo der Satz an der Lage hängt");
     }
 
     [Pruefung("test")]

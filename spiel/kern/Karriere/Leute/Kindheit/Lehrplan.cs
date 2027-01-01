@@ -35,7 +35,7 @@ public static class Lehrplan
     }, Abseilen: true, Bericht: false);
 
     /// <summary>Etwas schwerer, mit Opa, Mentor und Freund: Wetterbericht, früh los, Gewitter, umkehren.</summary>
-    private static readonly Lehrplantour Elf = new("11", "karriere_kindheit.t11_", 11, 8, 11, L(Mentor, Freund), new Lektion[]
+    private static readonly Lehrplantour Elf = new("11", "karriere_kindheit.t11_", 11, 8, 11, L(Mentor, Freund, Opa), new Lektion[]
     {
         new("wetter", Lektionsort.Unten, 0, Opa, new[] { K("um5"), K("um7"), K("um9") }, Zeigt: "wetter", Seite: "expedition", Lernt: L("wetter", "frueh_los")),
         new("rast", Lektionsort.Hinauf, .38, Freund, new[] { K("pause", "rast:0.4 kraft:15"), K("weiter") }, Vorher: "muede"),

@@ -62,7 +62,7 @@ public sealed partial class Spielkern
     private void SchicktBoten(Expedition x, int nummer, DateOnly imDorf, double dorf)
     {
         double gegangen = imDorf.DayNumber - x.Heute.DayNumber - Notfallregeln.PackenTage; if (gegangen >= x.Gehtage || Notfallregeln.Heimweg.BoteErreicht(gegangen - dorf, x.Gehtage - gegangen) is not { } t) return;
-        var da = x.Da.Where(l => l.Nummer != nummer).ToArray(); if (da.Length == 0) return; x.Ereignisse.Add(Bergereignis.Neu("berg.todgeglaubter_zurueck", imDorf.AddDays((int)Math.Ceiling(t)), 12, x.Lager[0].Feld, new[] { nummer }, null, da.Select(l => l.Nummer).ToArray()));
+        int fort = imDorf.AddDays((int)Math.Ceiling(t)).DayNumber - x.Heute.DayNumber; var da = x.Da.Where(l => l.Nummer != nummer).ToArray(); if (da.Length == 0) return; x.Ereignisse.Add(Bergereignis.Neu("berg.todgeglaubter_zurueck", imDorf.AddDays((int)Math.Ceiling(t)), 12, x.Lager[0].Feld, new[] { nummer }, null, da.Select(l => l.Nummer).ToArray()).Mit(("tage", fort > 0 ? fort : null), ("womit", "bote")));
         if (x.Leute.All(l => l.M.Lebt)) foreach (var l in da) l.M.Gemuet.Trauer = 0;
     }
 

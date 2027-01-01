@@ -23,7 +23,7 @@ Liste mit Ursache, „Wo noch“ und Vorschlag: `spiel/BERICHT_REDWM.md`. Wie ma
 
 Dazu: Erbe, Kredit auf dem Haus geht mit dem Haus an den Erben, und Partner ist nur, wer verheiratet ist oder zusammen wohnt (`AUFTRAG_WM_SEITEN.md`, letzter Abschnitt). Beim Übernehmen einer vorhandenen Figur sagen, dass das Privatleben neu beginnt (Frage 1). Wer beim Systemwechsel im Westen bleibt, zahlt keine Umzugskosten (Frage 2).
 
-## Teil B, Fahrten und Expeditionen (WM-ZEIT, nach den Seiten)
+## Teil B, Fahrten und Expeditionen (WM-LEUTE, geändert 01.01.2027, 20:55, früher WM-ZEIT)
 
 | Gruppe | Nummern |
 |---|---|

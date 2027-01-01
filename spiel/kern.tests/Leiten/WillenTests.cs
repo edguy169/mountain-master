@@ -108,9 +108,9 @@ public static class VorausblickTests
     public static void Kaelte_wird_vorausgerechnet()
     {
         var r = KoerperHilfe.Regeln; var k = new Koerper(KoerperHilfe.Mensch(6), r); Umgebung U(double grad, double gefuehlt) => new(new DateOnly(1980, 5, 1), 8000, grad, gefuehlt); double vorher = k.Unterkuehlung + k.FrostFuesse + k.FrostHaende;
-        int mild = r.KaltNach(k, 10, Kaelteort.Unterwegs, _ => U(-5, -8), 2, false), kurz = r.KaltNach(k, 1, Kaelteort.ImFreien, _ => U(-35, -60), 2, false), lang = r.KaltNach(k, 20, Kaelteort.ImFreien, _ => U(-35, -60), 2, false), umschwung = r.KaltNach(k, 20, Kaelteort.ImFreien, h => h < 3 ? U(-5, -8) : U(-5, -50), 2, false);
+        int mild = r.KaltNach(k, 10, Kaelteort.Unterwegs, _ => U(-5, -8), 2, false).Kalt, kurz = r.KaltNach(k, 1, Kaelteort.ImFreien, _ => U(-35, -60), 2, false).Kalt, lang = r.KaltNach(k, 20, Kaelteort.ImFreien, _ => U(-35, -60), 2, false).Kalt, umschwung = r.KaltNach(k, 20, Kaelteort.ImFreien, h => h < 3 ? U(-5, -8) : U(-5, -50), 2, false).Kalt;
         Console.WriteLine($"       mild {mild}, eine Stunde Sturm {kurz}, zwanzig Stunden Sturm {lang}, Umschwung nach drei Stunden {umschwung}"); Ist.Gleich(0, mild, "bei milder Luft droht nichts"); Ist.Wahr(lang == 3 && kurz < lang, "je länger, desto schlimmer"); Ist.Gleich(0, umschwung, "was er noch nicht merkt, rechnet er nicht"); Ist.Gleich(vorher, k.Unterkuehlung + k.FrostFuesse + k.FrostHaende, "es ändert nichts");
-        var p = new Person(Enumerable.Repeat(6.0, 10).ToArray()); var e = KletterHilfe.Kern.Entscheidung; Ist.Wahr(e.Gefahr(p, new Moeglichkeit(Was.Weiter) { KaltDanach = 2 }) > e.Gefahr(p, new Moeglichkeit(Was.Weiter)), "und es zählt beim Entscheiden");
+        var p = new Person(Enumerable.Repeat(6.0, 10).ToArray()); var e = KletterHilfe.Kern.Entscheidung; Ist.Wahr(e.Gefahr(p, new Moeglichkeit(Was.Weiter) { KaltDanach = new(2, 0) }) > e.Gefahr(p, new Moeglichkeit(Was.Weiter)), "und es zählt beim Entscheiden");
     }
 }
 

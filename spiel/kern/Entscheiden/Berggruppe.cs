@@ -184,6 +184,8 @@ public sealed class Berggruppe
     internal (int Gruppen, DateTime Ab) VermisstStand;           // nur auf fernen Touren gemerkt
     /// <summary>Wie schlimm es beim letzten Mal um sie stand, soweit es jemand sah oder hörte: die schwerste Verletzung (1 bis 4) und ob einer ein Ödem hatte (RED5, Fund 61).</summary>
     internal int GesehenVerletzt; internal bool GesehenOedem;
+    /// <summary>Der Spieler hat um Hilfe gerufen und kommt jetzt doch wieder auf die Beine. Ob er weitergeht oder wartet, entscheidet er selbst (FIX-14, Punkt 21).</summary>
+    internal bool NachRuf;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>

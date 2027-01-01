@@ -242,7 +242,7 @@ public sealed partial class Expedition
     /// <summary>Das nächste Lager darunter, in dem es noch für zwei Tage reicht, auch wenn er dazukommt.</summary>
     private int WoEssenIst(Expeditionsteilnehmer t) { for (int i = t.Wo - 1; i > 0; i--) if (Lager[i].Steht && Lager[i].Rationen >= 2 * (Da.Count(x => x.Wo == i) + Da.Count(x => x.Wo == t.Wo))) return i; return 0; }
     /// <summary>Mittel verletzt, ernsthaft krank, etwa eine Lungenentzündung, oder deutlich unterkühlt: Der gehört hinunter. Im Zelt hoch oben kühlt man über Wochen langsam aus, warm wird man erst im Basislager (P63).</summary>
-    private static bool Schwer(Expeditionsteilnehmer t) => t.M.Koerper.Wie(Zustandsart.Unterkuehlung) >= Stufe.Mittel || t.M.Koerper.Leiden.Any(l => l.Stufe >= Stufe.Mittel && l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst));
+    private static bool Schwer(Expeditionsteilnehmer t) => Kern.Notfall.Rueckkehr.Schont(t.M.Koerper);
     /// <summary>Geht hier das Essen aus? Kommt morgen Sturm, muss es für zwei Tage reichen.</summary>
     private bool KnappHier(int wo) => wo > 0 && Lager[wo].Rationen < Da.Count(x => x.Wo == wo) * (Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] == Phase.Sturm ? 2 : 1);
     private bool WetterReicht(int bis) { var p = Berg.Wetter(Heute); return p == Phase.Gut || p == Phase.Schlecht && (!Hoch(bis) || Berg.Hindert(bis, Heute) == Wetterhindernis.Nichts); }          // P98: bei Wind nur unter 6.800 m, bei Sturm gar nicht

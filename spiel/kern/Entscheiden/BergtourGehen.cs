@@ -188,7 +188,7 @@ public sealed partial class Bergtour
         if (!m.Lebt)
         {
             if (Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot)) return;
-            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); if (g.Unglueck?.TotErst != m.Nummer) Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }).Mit(Sterben(g, m, sturz)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
+            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache, sturz?.Grund ?? Sturzgrund.Keiner, sturz?.Halt ?? Sturzhalt.Keiner, sturz?.HoeheM ?? 0)); if (g.Unglueck?.TotErst != m.Nummer) Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }).Mit(Sterben(g, m, sturz)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null; if (g.PlanAuf is not null && g.Lebende.Any()) { g.PlanAuf = g.PlanAb = g.PlanZurueck = null; Plane(g, g.Gut); }
             Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
         else if (jetzt > vorher)
@@ -219,7 +219,7 @@ public sealed partial class Bergtour
         var w = Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, was, g.Jetzt, _w, stufe, wer is null ? Entscheiden.Naehe.Fremder : m.Naehe(wer.Nummer), fuehrung, wer is not null && Seilpartner?.Invoke(m.Nummer, wer.Nummer) == true, dringend: Dringend(g, was));
         if (w.Reaktion != Reaktion.Nichts && m.Gemuet.Wartend == Reaktion.Nichts) Melde(g, w.Reaktion == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { m.Nummer }).Mit(("grund", was), ("um_wen", wer?.Nummer));
         if (w.Panik == Stufe.Keine) return;
-        Melde(g, w.Panik >= Stufe.Schwer ? "berg.panik_rennt" : "berg.panik", new[] { m.Nummer }).Mit(("grund", was), ("um_wen", wer?.Nummer), ("boden", Boden(g.Feld)), ("klettern", g.Stelle < g.Weg.Stellen.Count && g.Naechste.Klettern)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper;
+        Melde(g, "berg.panik", new[] { m.Nummer }).Mit(("grund", was), ("um_wen", wer?.Nummer), ("boden", Boden(g.Feld)), ("klettern", g.Stelle < g.Weg.Stellen.Count && g.Naechste.Klettern)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper;
         // Wer selbst ruhig ist, kümmert sich um ihn (P129)
         Mitglied? hilft = null; foreach (var l in g.Lebende) if (!ReferenceEquals(l, m) && l.Gemuet.InPanik(g.Jetzt) == Stufe.Keine && (hilft is null || l.Koerper.Koennen(Faehigkeit.Fuehrung) > hilft.Koerper.Koennen(Faehigkeit.Fuehrung))) hilft = l;
         if (hilft is not null) { Gemuet.Beruhigt(m.Koerper, m.Gemuet, hilft.Koerper.Koennen(Faehigkeit.Fuehrung), g.Jetzt); Melde(g, "berg.beruhigt", new[] { hilft.Nummer, m.Nummer }).Mit(("grund", was)); }
@@ -319,7 +319,8 @@ public sealed partial class Bergtour
                 if (l.Koerper.Flasche) Atemgeraet(g, l); int schon = Meldungen.Count;
                 _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < Math.Max(2500, _g.Schneegrenze)          /* unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen (EICHEN-C) */, Bergtag: true), _w, Meldungen);
                 // Eine alte Verletzung bricht wieder auf (P121). Bei offenen Wunden ist es die Entzündung, die steht schon in der Meldung
-                for (int i = schon; i < Meldungen.Count; i++) if (Meldungen[i] is { Was: Koerperereignis.Schlimmer, Zustand: { } z } && z != Zustandsart.OffeneWunde && Koerperregeln.IstVerletzung(z)) { Melde(g, "berg.alte_verletzung", new[] { l.Nummer }).Mit(("verletzung", Bergangaben.Zustand(z)), ("stufe", Meldungen[i].Stufe)); break; }
+                // Alt ist sie nur, wenn sie von vor dieser Tour ist. Ein Bruch von heute wird schlimmer, das steht schon in der Meldung (FIX-14, Fund 38)
+                if (!Verlauf.Vorfaelle.Any(v => v.Kletterer == l.Nummer && v.Art <= Vorfallart.SehrSchwer)) for (int i = schon; i < Meldungen.Count; i++) if (Meldungen[i] is { Was: Koerperereignis.Schlimmer, Zustand: { } z } && z != Zustandsart.OffeneWunde && Koerperregeln.IstVerletzung(z)) { Melde(g, "berg.alte_verletzung", new[] { l.Nummer }).Mit(("verletzung", Bergangaben.Zustand(z)), ("stufe", Meldungen[i].Stufe)); break; }
                 Gemuet.Tag(l.Koerper, l.Gemuet, l.Wesen, allein, sturm && g.OhneFortschritt > 0); Pruefe(g, l, vorher, null);
             }
             // P94: drei Sturmtage am Stück oder zu wenig Essen, und wer den Tag zusammen unterwegs war

@@ -28,7 +28,7 @@ class Kern:
             for g in s.seiten:
                 try:await g.evaluate('n=>window.__vomKern(n)',json.loads(z))
                 except Exception as e:
-                    if 'closed' not in str(e):print('!!',e)
+                    if 'closed' not in str(e):print('!!',e,z[:600])
     def an(s,n):
         s.p.stdin.write((n+'\n').encode())
     async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
@@ -73,7 +73,7 @@ class Seite:
         s.zuletzt=time.time()
     async def irgendwohin(s,css=None,merk=None):
         """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
-        await s.einzeln();await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
+        await s.einzeln();await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);s.zuletzt=time.time();await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
     async def waehle(s,karte):
         """Auf der Seite Ort und Zeit eine Gegend nehmen, über das Blatt mit allen Gegenden."""
         await s.klick(merk='gebiet_liste',nach='gegend')

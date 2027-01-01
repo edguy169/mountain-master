@@ -41,7 +41,7 @@ public sealed partial class Expedition
     private void FolgeAlle(IReadOnlyList<Expeditionsteilnehmer> t, Folgeart art) { for (int i = 0; i < t.Count; i++) for (int j = i + 1; j < t.Count; j++) if (t[i].M.Lebt && t[j].M.Lebt) Folge(t[i].Nummer, t[j].Nummer, art); }
 
     /// <summary>Ein schwerer Tag: Jedes Paar, das ihn zum ersten Mal erlebt, wächst zusammen, zerstreitet sich, oder es bleibt, wie es ist (P94).</summary>
-    private void SchwererTag(Tourlage lage, IEnumerable<Expeditionsteilnehmer> wer) { var t = wer.ToArray(); if (_bez is not null && t.Length > 1) Zusammenhalt.Schwer(lage, t.Select(x => x.M), _bez.R, _w, Folge, (k, w) => Melde(k, k == "berg.streit" ? 18 : 17, Von(w[0]).Wo, w)); }
+    private void SchwererTag(Tourlage lage, IEnumerable<Expeditionsteilnehmer> wer) { var t = wer.ToArray(); if (_bez is not null && t.Length > 1) Zusammenhalt.Schwer(lage, t.Select(x => x.M), _bez.R, _w, Folge, (k, w, mit) => Melde(k, k == "berg.streit" ? 18 : 17, Von(w[0]).Wo, w).Mit(mit)); }
     /// <summary>Auf der Etappe des Spielers war ein schwerer Tag.</summary>
     internal void SchwererTagUnterwegs(Tourlage lage, IEnumerable<int> wer) => SchwererTag(lage, Leute.Where(x => wer.Contains(x.Nummer)));
     /// <summary>Was zwischen den Leuten auf dieser Expedition schon war (P94, P130).</summary>
@@ -213,7 +213,7 @@ public sealed partial class Expedition
             case Tagwerk.KleineTour: { var (h, hoch, last, _) = Basislager.KleineTour; double u = Lager[0].Hoehe; var s = new Stueck { Kletterer = t.Nummer, Tag = Heute, Uhr = 9, Stunden = h / 2, FeldVon = Lager[0].Feld, FeldBis = Lager[0].Feld, HoeheVon = u, HoeheBis = u + hoch, Art = Stueckart.Gehen, LastAnteil = last }; K.Bewege(t.M.Koerper, s, Berg.Luft(u + hoch / 2, Heute, 11), _w, Meldungen); if (t.M.Lebt) K.Bewege(t.M.Koerper, s with { HoeheVon = u + hoch, HoeheBis = u, Uhr = 9 + h / 2 }, Berg.Luft(u + hoch / 2, Heute, 13), _w, Meldungen); return true; }
             case Tagwerk.Reden: case Tagwerk.MutMachen: case Tagwerk.StreitKlaeren:
                 if (a.Mit <= 0 || KannHeute(t.Nummer, a.Was, a.Mit) != Lagergrund.Geht) return true; var o = Von(a.Mit); _geredet[Gespraechspaar(a.Was, t.Nummer, o.Nummer)] = TagNr;
-                if (a.Was == Tagwerk.Reden) { Folge(t.Nummer, o.Nummer, Folgeart.Geredet); if (t.M.Spieler && WeissMehr(o, t) || o.M.Spieler && WeissMehr(t, o)) Melde("berg.erzaehlt_vom_berg", 18, t.Wo, new[] { (t.M.Spieler ? o : t).Nummer }); Erzaehlt_(t, o); Erzaehlt_(o, t); } else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }); } else Vertrage(t, o); return true;
+                if (a.Was == Tagwerk.Reden) { Folge(t.Nummer, o.Nummer, Folgeart.Geredet); if (t.M.Spieler && WeissMehr(o, t) || o.M.Spieler && WeissMehr(t, o)) Melde("berg.erzaehlt_vom_berg", 18, t.Wo, new[] { (t.M.Spieler ? o : t).Nummer }); Erzaehlt_(t, o); Erzaehlt_(o, t); } else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }).Mit(("grund", Traurig(o))); } else Vertrage(t, o); return true;
         }
         return false;
     }
@@ -221,7 +221,7 @@ public sealed partial class Expedition
     private void Vertrage(Expeditionsteilnehmer a, Expeditionsteilnehmer b)
     {
         bool Will(Expeditionsteilnehmer x, Expeditionsteilnehmer y) => Beziehungsregeln.EntschuldigtSich(x.M.Wesen, Jetzt(x).Sympathie(Jetzt(y))); if (!a.M.Spieler && (!Will(a, b) || b.M.Wesen.Hat(Wesen.Bescheiden) && !a.M.Wesen.Hat(Wesen.Bescheiden))) { if (b.M.Spieler || !Will(b, a)) { if (!Will(a, b)) return; } else (a, b) = (b, a); }
-        if (Jetzt(b).Vertrauen(Jetzt(a)) < Basislager.StreitVertrauenAb) { Melde("berg.entschuldigung_abgelehnt", 19, a.Wo, new[] { a.Nummer, b.Nummer }); return; } Zusammenhalt.Vertragen(a.Nummer, b.Nummer); Folge(a.Nummer, b.Nummer, Folgeart.StreitGeklaert); Melde("berg.vertragen", 19, a.Wo, new[] { a.Nummer, b.Nummer });
+        string worum = Zusammenhalt.Worum(a.Nummer, b.Nummer) is { } w ? Bergangaben.Wort(w) : "alter_streit"; if (Jetzt(b).Vertrauen(Jetzt(a)) < Basislager.StreitVertrauenAb) { Melde("berg.entschuldigung_abgelehnt", 19, a.Wo, new[] { a.Nummer, b.Nummer }).Mit(("grund", worum)); return; } Zusammenhalt.Vertragen(a.Nummer, b.Nummer); Folge(a.Nummer, b.Nummer, Folgeart.StreitGeklaert); Melde("berg.vertragen", 19, a.Wo, new[] { a.Nummer, b.Nummer }).Mit(("grund", worum));
     }
 
     /// <summary>Wer nur Mitglied ist, darf heimgehen, wenn der Weg nicht zu weit ist (P78, P181). Ohne guten Grund zählt es wie egoistisch gehandelt.</summary>

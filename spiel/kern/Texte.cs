@@ -46,6 +46,8 @@ public sealed class Texte
     public IReadOnlyCollection<string> Schluessel => _en.Keys;
 
     /// <summary>Gibt es den Schlüssel auf Englisch? Zählt auch die Ereignisse am Berg, mit und ohne Nummer der Fassung.</summary>
+    /// <summary>Wer allein ist, wird mit du angesprochen und nicht mit ihr (FIX-14, Fund 13). Gibt es den Satz dafür nicht, gilt der für alle.</summary>
+    public string Fuer(string schluessel, bool allein) { if (!allein) return schluessel; string k = "szene.allein_" + schluessel[(schluessel.IndexOf('.') + 1)..]; return _en.ContainsKey(k) ? k : schluessel; }
     public bool Gibt(string schluessel) => _en.ContainsKey(schluessel) || Berg.Gibt(schluessel) || Abenteuer.Gibt(schluessel);
 
     public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>
@@ -164,7 +166,7 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Fuelle(text, InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache));
+        return Fuelle(Laengen(text, ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache));
     }
     /// <summary>
     /// Ein Wert wird erst hier zu Worten, in der Sprache, die gerade gilt (REDWM 77 bis 80). Mit @ vorn ist er selbst ein Text, mit Zeilenumbruch mehrere (ganze Sätze hintereinander, alles andere mit Komma), und mit |name=wert hat er eigene Werte.
@@ -202,6 +204,14 @@ public sealed class Texte
     public const char Beisatz = '\u2063';
     private static readonly Regex NachBeisatz = new("\u2063+(?=\\s+[\\p{L}\\p{N}(])", RegexOptions.CultureInvariant);
     public static string MitKomma(string text) => text.Contains(Beisatz) ? NachBeisatz.Replace(text, ",").Replace(Beisatz.ToString(), "", StringComparison.Ordinal) : text;
+    /// <summary>Hat der Spieler Fuß eingestellt?</summary>
+    public Func<bool>? InFuss { get; set; }
+    private static readonly System.Text.RegularExpressions.Regex Laenge = new(@"\{([Ll])aenge_(\d+)\}", System.Text.RegularExpressions.RegexOptions.Compiled);
+    /// <summary>Kleine Längen mitten im Satz, {laenge_10} wird „zehn Meter“ oder „dreißig Fuß“, mit großem L am Satzanfang (FIX-14, Punkt 57).</summary>
+    private string Laengen(string text, bool englisch = false) => !text.Contains("aenge_", StringComparison.Ordinal) ? text : Laenge.Replace(text, m =>
+    {
+        string k = (InFuss?.Invoke() == true ? "allgemein.fuss_" : "allgemein.meter_") + m.Groups[2].Value, w = (englisch || Sprache == Grundsprache ? null : _de.GetValueOrDefault(k)) ?? _en[k]; return m.Groups[1].Value == "L" ? char.ToUpper(w[0]) + w[1..] : w;
+    });
     public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
 
     /// <summary>Steht dieser Satz gerade auf Englisch da? Im deutschen Spiel ist das so, solange es am Berg noch keinen deutschen gibt. Dann passen auch Namen und Uhrzeit darin.</summary>
@@ -216,7 +226,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        return Fuelle(text, InWorte(Werte(werte), true));
+        return Fuelle(Laengen(text, true), InWorte(Werte(werte), true));
     }
 
     /// <summary>

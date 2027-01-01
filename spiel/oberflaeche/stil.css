@@ -331,7 +331,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gruppe .morgen .leise { margin-right: 8px; color: var(--hell); }
 .gruppe strong { font-weight: 600; }
 .expedition .unten { flex: none; display: flex; gap: 18px; }
-.wetter { flex: 1.25 1 0; padding: 16px 20px; gap: 12px; }
+.wetter { flex: 1.42 1 0; padding: 16px 20px; gap: 12px; }
 .tage { display: flex; }
 .tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; color: var(--hell); }
 .tag strong { font-size: 16px; font-weight: 600; color: var(--weiss); }
@@ -685,3 +685,4 @@ button.lagerschild.frei, button.wandschild.frei { border-style: dashed; opacity:
 .leiste .stand { min-width: 0; white-space: normal; line-height: 1.15; } .leiste > * { flex-shrink: 0; } .leiste > .stand { flex-shrink: 1; }
 .pack h2 { min-width: 0; overflow-wrap: anywhere; } .pack .oben { flex-wrap: wrap; } .pack .oben h2 { flex: 1 1 130px; }
 [data-steht="packliste"][data-lehre="sagt"] .packen .spalten { margin-bottom: 74px; }
+.ding .knoepfe button { max-width: 100%; height: auto; min-height: 44px; white-space: normal; text-align: left; line-height: 1.15; }      /* auch der längste Satz passt in seine Spalte */

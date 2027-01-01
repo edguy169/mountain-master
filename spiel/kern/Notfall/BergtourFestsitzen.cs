@@ -33,8 +33,10 @@ public sealed partial class Bergtour
         if (n.StehtBis is not { } bis) return false; if (n.Retter > 0 || Stehzeit(g) is null) { n.StehtBis = null; return false; }
         if (g.Jetzt >= bis) { Faellt(g, n); return true; }
         if (!n.Schwach && g.Jetzt >= n.StandAb!.Value.AddHours((bis - n.StandAb.Value).TotalHours * .6)) { n.Schwach = true; Melde(g, "berg.haelt_kaum_noch", new[] { (g.Lebende.FirstOrDefault(l => l.Spieler) ?? g.Lebende.First()).Nummer }).Mit(("minuten", n.StehtBis is { } steht ? Math.Max(1, (int)(steht - g.Jetzt).TotalMinutes) : null), ("boden", Boden(g.Feld))); }
-        if (n.Wagt is null && !Gefragt(g, n) && (HilfeKommtUm(g, n) is { } da ? da >= bis : g.Jetzt >= n.StandAb!.Value.AddHours((bis - n.StandAb.Value).TotalHours / 4))) Wage(g, n, null); return false;
+        if (n.Wagt is null && !Gefragt(g, n) && Entscheidet(g) && (HilfeKommtUm(g, n) is { } da ? da >= bis : g.Jetzt >= n.StandAb!.Value.AddHours((bis - n.StandAb.Value).TotalHours / 4))) Wage(g, n, null); return false;
     }
+    /// <summary>Kann dort noch jemand etwas entscheiden? Wer kaum mehr ansprechbar ist, wagt von selbst keinen Abstieg (FIX-14, Punkt 21).</summary>
+    private static bool Entscheidet(Berggruppe g) => g.Lebende.Any(l => l.Koerper.EntscheidetMit);
     private void Wage(Berggruppe g, Notlage n, bool? hinauf) { n.Wagt = hinauf is null ? 2 : hinauf.Value ? 1 : 0; n.Probiert = true; n.Stelle = g.Stelle; n.Entschieden = false; g.OhneFortschritt = 0; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; foreach (var s in g.Seile) s.Fehlversuche = 0; }
 
     /// <summary>Die Kraft ist zu Ende. Was dann geschieht, rechnet dieselbe Regel wie bei jedem Sturz ohne Seil. Wer sich noch einmal fängt, steht danach nur noch kurz.</summary>

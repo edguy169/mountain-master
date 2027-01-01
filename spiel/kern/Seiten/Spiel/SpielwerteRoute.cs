@@ -29,7 +29,7 @@ public sealed partial class Spielwerte
         // Läuft die Expedition schon, wird immer umgebaut. Die Zeit läuft weiter, und im Basislager liegt, was noch da ist (FIX-13, Fund 45). Nur vor dem ersten Tag wird ganz neu geplant
         if (alt is not null && (!NichtsAmBerg(alt) || MitLagern && alt.Heute > alt.Beginn)) { if (!BaueUm(alt)) return Frage(KeineLagerHier); _kern.PackeUm(alt, Gepackt()); Gilt(linie); return Seitennamen.Expedition; }
         if (MitLagern) { HefteEin(Lagertagebuch); bool lief = _t.Expedition; _t.Expedition = true; if (!StarteExpedition(tag, alt)) { _t.Expedition = lief; return Frage(KeineLagerHier); } }
-        else { if (alt is not null) { HefteEin(Lagertagebuch); _kern.BeendeExpedition(); } _t.Expedition = false; (_t.TageGewartet, _t.TageErkundet) = vorher; }
+        else { if (alt is not null) { WerFehlt(); HefteEin(Lagertagebuch); _kern.BeendeExpedition(); } _t.Expedition = false; (_t.TageGewartet, _t.TageErkundet) = vorher; }
         Gilt(linie); if (!_t.Expedition) StelleTour(tag, false); return Seitennamen.Expedition;
     }
     private void Gilt(Planlinie linie)

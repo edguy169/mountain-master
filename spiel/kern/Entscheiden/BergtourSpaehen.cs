@@ -49,6 +49,8 @@ public sealed partial class Bergtour
     }
     /// <summary>Sie warten am Ausgangspunkt, etwa bis zwei von ihnen von einer Erkundung zurück sind.</summary>
     public void WarteUnten(Berggruppe g, int tage) { if (!Unten(g)) return; for (int i = 0; i < tage && g.Lebende.Any(); i++) BisMorgen(g); if (g.Lebende.Any()) SetzeUmkehrzeit(g); }
+    /// <summary>Am Ausgangspunkt bis zu dieser Stunde desselben Tages weiterschlafen. Dann gilt das als Aufbruch.</summary>
+    public void WarteBis(Berggruppe g, int stunde) { if (!Unten(g) || g.Jetzt.Hour >= stunde) return; var um = g.Jetzt.Date.AddHours(stunde); Ruhe(g, (um - g.Jetzt).TotalHours, true, true); g.Jetzt = um; SetzeUmkehrzeit(g); }
     /// <summary>Am Berg schlafen sie, bis es hell wird. Unten stehen sie auf, wenn es Zeit zum Aufbrechen ist (P176): vor langen Touren in der Nacht, sonst um 7 Uhr, Undisziplinierte eine halbe Stunde später.</summary>
     private DateTime Morgen(Berggruppe g, DateTime tag) => Unten(g) ? tag.Date.AddHours(Math.Min(7.5, g.Beginn.TimeOfDay.TotalHours)) : V.Hell(tag.Date.AddHours(12)).Von;
     private void BisMorgen(Berggruppe g)
