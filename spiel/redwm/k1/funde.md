@@ -178,3 +178,15 @@
 - Der Spieler merkt: Nichts, er liegt immer so lange drin, wie nötig.
 - Nachweis: LeuteGesundheit.cs:105, dort steht als eigene Annahme, dass zu Hause jeder so lange ins Krankenhaus geht, wie es nötig ist. Keine Frage dazu in den Texten.
 - Vorschlag: Bei schwer und sehr schwer ein Blatt "Go to hospital" oder "Heal at home", mit Risiko und Preis.
+
+### F31 (C) K186, P141. Beim Kauf mit einem Knopf gibt es keine Wahl "billiger"
+- Fehlt: Umstellen, ob "Buy what is missing" das neueste oder das billigste Modell nimmt.
+- Der Spieler merkt: Es wird immer das neueste gekauft, solange das Geld reicht.
+- Nachweis: AusruestungSeite.cs:36 hat nur den einen Knopf. GeldAusruestung.cs:115-126 kennt "billig", auf der Seite gibt es dafür nichts.
+- Vorschlag: Häkchen "cheapest that is safe" neben dem Knopf.
+
+### F32 (B) K330, P223. Bilder einer Bergseite kann der Spieler nicht selbst bestellen
+- Fehlt: Knopf "Order a picture" mit einer Woche Post, beim Planen einer Route oder Linie.
+- Der Spieler merkt: Wenn das Bild grau ist, kann er nur Leute um ein Foto bitten.
+- Nachweis: BestelleBild (GeldAusruestung.cs:282) wird nur von PlanungRoute.cs:130 für die anderen gerufen, keine Seite ruft es. PersonReden.cs:51 bietet nur "Ask for a photo".
+- Vorschlag: Knopf bei der Route mit Preis und Ankunftstag.

@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 289 von 331 Zeilen, 42 sind noch offen. Funde bisher: 2 A, 13 B, 15 C.
+**Zwischenstand.** Wirklich geprüft: 308 von 331 Zeilen, 23 sind noch offen. Funde bisher: 2 A, 14 B, 16 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -188,6 +188,18 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: LeuteGesundheit.cs:105, dort steht als eigene Annahme, dass zu Hause jeder so lange ins Krankenhaus geht, wie es nötig ist. Keine Frage dazu in den Texten.
 - Vorschlag: Bei schwer und sehr schwer ein Blatt "Go to hospital" oder "Heal at home", mit Risiko und Preis.
 
+### F31 (C) K186, P141. Beim Kauf mit einem Knopf gibt es keine Wahl "billiger"
+- Fehlt: Umstellen, ob "Buy what is missing" das neueste oder das billigste Modell nimmt.
+- Der Spieler merkt: Es wird immer das neueste gekauft, solange das Geld reicht.
+- Nachweis: AusruestungSeite.cs:36 hat nur den einen Knopf. GeldAusruestung.cs:115-126 kennt "billig", auf der Seite gibt es dafür nichts.
+- Vorschlag: Häkchen "cheapest that is safe" neben dem Knopf.
+
+### F32 (B) K330, P223. Bilder einer Bergseite kann der Spieler nicht selbst bestellen
+- Fehlt: Knopf "Order a picture" mit einer Woche Post, beim Planen einer Route oder Linie.
+- Der Spieler merkt: Wenn das Bild grau ist, kann er nur Leute um ein Foto bitten.
+- Nachweis: BestelleBild (GeldAusruestung.cs:282) wird nur von PlanungRoute.cs:130 für die anderen gerufen, keine Seite ruft es. PersonReden.cs:51 bietet nur "Ask for a photo".
+- Vorschlag: Knopf bei der Route mit Preis und Ankunftstag.
+
 ## Alle geprüften Zeilen
 
 "—" heißt: hier gibt es nichts zu wählen oder zu zeigen.
@@ -307,11 +319,13 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K111 | ja | — | Nur Rechnung |
 | K112 | ja | — | Nur Rechnung |
 | K113 | ja | ja | Unpassendes ist beim Erstellen grau, mit Hinweis |
+| K114 | ja | — | Nur Rechnung |
 | K115 | teils | nein | F22: Für die anderen gilt der Staat, der Spieler aus der Sowjetunion plant selbst eine Expedition nach Pakistan. |
 | K116 | teils | nein | F22: Die Passprüfung gilt für die anderen und für Mitkommende, nicht für die eigene Planung des Spielers. |
 | K117 | ja | — | Gäste und Gegenbesuch in der Sowjetunion (Karriere/Expeditionen/Staat.cs). Nur im Programm nachgewiesen. |
 | K118 | ja | — | Sommerlager mit Touren und Höchstschwierigkeit (Staat.cs). Nur im Programm nachgewiesen. |
 | K119 | ja | — | China: höchster unbestiegener Berg, dann Everest Nord (Staat.cs). Nur im Programm nachgewiesen. |
+| K120 | ja | — | Nichts zu wählen |
 | K121 | ja | — | Expeditionen je Land und Jahrzehnt (Staat.cs). Nur im Programm nachgewiesen. |
 | K122 | ja | teils | Hierbleiben wird gefragt (Staat.cs). Nur im Programm nachgewiesen. |
 | K123 | ja | ja | Kindheit gespielt bis zur ersten Tour |
@@ -370,6 +384,22 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K176 | ja | ja | Vorfall wird als Frage-Blatt erzählt (karriere_frage.vorfall_*) |
 | K177 | ja | teils | Entführung wird erzählt, Freilassung nie (F26) |
 | K178 | ja | — | Nichts zu wählen |
+| K179 | ja | ja | Gear: Buy what is missing |
+| K180 | ja | ja | Modelle im Shop wählbar |
+| K181 | ja | ja | Gear-Seite listet die Teile |
+| K182 | ja | ja | Gear-Seite |
+| K183 | ja | — | Nur Rechnung |
+| K184 | ja | ja | Zustand steht am Teil |
+| K185 | ja | — | Regel für Modelle |
+| K186 | ja | teils | Kein Umstellen auf billiger beim Ein-Knopf-Kauf (F31) |
+| K187 | ja | — | Nur Rechnung |
+| K188 | ja | ja | Verkaufen und Flicken als Knöpfe |
+| K189 | ja | — | Nichts zu wählen |
+| K190 | ja | ja | Packliste |
+| K191 | ja | ja | Used wird angeboten, mit Hinweis |
+| K192 | ja | — | Beispielpreise |
+| K193 | ja | — | Daten |
+| K194 | ja | ja | Bestellen aus dem Ausland im Shop |
 | K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
 | K196 | ja | — | Daten |
 | K197 | ja | — | Nur Rechnung |
@@ -483,3 +513,4 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K327 | ja | teils | F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen. |
 | K328 | ja | teils | Lohnverlust gezeigt, Rückkehr nach den Ferien nicht (F29) |
 | K329 | ja | — | Siehe K253 |
+| K330 | ja | nein | Bild selbst bestellen geht nicht, nur andere um ein Foto bitten (F32) |
