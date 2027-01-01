@@ -89,7 +89,7 @@ public static class HungerTests
 /// <summary>EICHEN-N Punkt 9: Wer Flaschen nimmt, hängt an Berg, Jahr und Ansicht.</summary>
 public static class FlaschenwahlTests
 {
-    private static Person P(int hoehe, Wesen w, int nr = 1) => new(Enumerable.Range(0, 10).Select(i => i == (int)Faehigkeit.Hoehe ? (double)hoehe : 6).ToArray()) { Nummer = nr, Wesen = w, Vertraut = _ => 50 };
+    private static Person P(int hoehe, Wesen w, int nr = 1, int ausdauer = 8) => new(Enumerable.Range(0, 10).Select(i => i == (int)Faehigkeit.Hoehe ? (double)hoehe : i == (int)Faehigkeit.Ausdauer ? ausdauer : 6).ToArray()) { Nummer = nr, Wesen = w, Vertraut = _ => 50 };
     [Pruefung]
     public static void Berg_Jahr_und_Ansicht()
     {
@@ -97,7 +97,15 @@ public static class FlaschenwahlTests
         foreach (var (berg, m) in new[] { ("Annapurna", 8091.0), ("Dhaulagiri", 8167), ("Makalu", 8485), ("Everest", 8849) }) foreach (var w in new[] { Wesen.Keines, Wesen.Vorsichtig, Wesen.Ehrgeizig, Wesen.Waghalsig }) Console.WriteLine($"       {berg} {w}: " + string.Join(", ", new[] { 5, 6, 7, 8, 9, 10 }.Select(h => $"Höhe {h} {(f.WillOhne(P(h, w), m) ? "ohne" : "mit")}")));
         Ist.Wahr(!Denkbar(1977, 8849) && Denkbar(1979, 8849), "am Everest war es bis 1978 undenkbar (P195)"); Ist.Wahr(Denkbar(1965, 8091) && Denkbar(1965, 8485), "an Annapurna und Makalu war es 1965 denkbar");
         Ist.Wahr(!f.Nimmt(P(9, Wesen.Keines), new[] { P(9, Wesen.Keines) }, 7900, _ => true), "unter 8.000 m nimmt niemand Flaschen"); Ist.Wahr(f.Nimmt(P(10, Wesen.Waghalsig), new[] { P(10, Wesen.Waghalsig) }, 8849, _ => false), "wer es für unmöglich hält, nimmt welche");
-        Ist.Wahr(f.WillOhne(P(7, Wesen.Ehrgeizig), 8485) && !f.WillOhne(P(7, Wesen.Vorsichtig), 8485), "Ehrgeizige wollen es eher als Vorsichtige"); Ist.Wahr(f.Nimmt(P(8, Wesen.Ehrgeizig), new[] { P(8, Wesen.Ehrgeizig), P(3, Wesen.Vorsichtig, 2), P(3, Wesen.Vorsichtig, 3), P(3, Wesen.Vorsichtig, 4) }, 8167, _ => true), "gegen die meisten setzt der Leiter es nicht durch");
+        Ist.Wahr(f.WillOhne(P(8, Wesen.Ehrgeizig), 8485) && !f.WillOhne(P(8, Wesen.Vorsichtig), 8485), "Ehrgeizige wollen es eher als Vorsichtige"); Ist.Wahr(f.Nimmt(P(8, Wesen.Ehrgeizig), new[] { P(8, Wesen.Ehrgeizig), P(3, Wesen.Vorsichtig, 2), P(3, Wesen.Vorsichtig, 3), P(3, Wesen.Vorsichtig, 4) }, 8167, _ => true), "gegen die meisten setzt der Leiter es nicht durch");
+    }
+
+    /// <summary>EICHEN-O Punkt 2: eine Untergrenze für alle, ab 8.400 m Höhe 8 und Ausdauer 8, darunter Höhe 6. Planung und Expedition sagen dasselbe.</summary>
+    [Pruefung]
+    public static void Eine_Untergrenze_fuer_alle()
+    {
+        var f = KletterHilfe.Kern.Flaschenwahl; foreach (var (h, a, m, geht) in new[] { (8, 8, 8849.0, true), (8, 7, 8849, false), (10, 7, 8848, false), (7, 9, 8516, false), (6, 3, 8399, true), (5, 9, 8091, false), (3, 3, 7900, true) }) Ist.Gleich(geht, f.KannOhne(h, a, m), $"Höhe {h}, Ausdauer {a} auf {m} m");
+        foreach (var w in Enum.GetValues<Wesen>()) { Ist.Wahr(!f.WillOhne(P(10, w, 1, 7), 8849, Zielgewicht.Traum), $"{w}: unter der Grenze geht niemand ohne"); Ist.Wahr(!f.WillOhne(P(5, w), 8091, Zielgewicht.Traum), $"{w}: auch am kleinen Achttausender"); } Ist.Wahr(f.WillOhne(P(8, Wesen.Waghalsig), 8849), "Waghalsige gehen schon mit 8 und 8");
     }
 }
 

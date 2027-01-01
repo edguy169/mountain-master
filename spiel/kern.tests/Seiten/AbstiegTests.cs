@@ -24,7 +24,7 @@ public static class AbstiegTests
                         t.Klick("antwort", ("nr", 0)); System.Console.WriteLine($"  dann {t.Drueber ?? t.Seite}: {t.Werte["titel"]}"); t.Lade();
                         continue;
                     }
-                    var w = t.Werte["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToList(); var go = w.FirstOrDefault(x => x!["name"]!.GetValue<string>() == "Go on") ?? w.First(); t.Klick("wahl", ("nr", go!["nr"]!.DeepClone()));
+                    var w = t.Werte["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToList(); var go = w.FirstOrDefault(x => x!["name"]!.GetValue<string>() is "Go on" or "Keep going down") ?? w.First(); t.Klick("wahl", ("nr", go!["nr"]!.DeepClone()));
                 }
                 else ende = hier;
             }

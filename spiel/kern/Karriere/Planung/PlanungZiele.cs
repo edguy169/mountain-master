@@ -347,7 +347,7 @@ public sealed partial class Planungsthema
     {
         var was = block switch { Kopfblock.OhneFlasche => Wagnis.OhneFlasche, Kopfblock.Alpinstil => Wagnis.Alpinstil, _ => Wagnis.AchttausenderImWinter }; if (!K.Beziehungen.HaeltFuerMoeglich(wer, wer, was, hoehe) && (leiter == 0 || leiter == wer || !K.Bestand.Lebt(leiter) || !K.Beziehungen.HaeltFuerMoeglich(wer, leiter, was, hoehe))) return Ansicht.GehtNicht;
         // Es zu glauben heißt noch nicht, es zu wollen. Dafür muss er gut genug sein, und es muss ihm die Gefahr wert sein
-        var w = Wesen(wer); double h = K.Leute.Koennen(wer, Faehigkeit.Hoehe), braucht = hoehe >= 8500 ? 9 : hoehe >= 8000 ? 8 : 7; double gefahr = R.Gefahr(h - braucht, hoehe, h, false, 0, block == Kopfblock.AchttausenderImWinter, false, false) + 8; return gefahr <= Grenze(wer, w, Zielgewicht.Gross) ? Ansicht.WillEs : Ansicht.ZuRiskant;
+        var w = Wesen(wer); double h = K.Leute.Koennen(wer, Faehigkeit.Hoehe), luft = h - (hoehe >= 8500 ? 9 : hoehe >= 8000 ? 8 : 7); if (block == Kopfblock.OhneFlasche && K.Kern.Flaschenwahl is { } fw && fw.Fraglich(hoehe)) { luft = fw.Luft(h, K.Leute.Koennen(wer, Faehigkeit.Ausdauer), hoehe); if (luft < 0) return Ansicht.ZuRiskant; /* dieselbe Regel wie in der Expedition (EICHEN-O) */ } double gefahr = R.Gefahr(luft, hoehe, h, false, 0, block == Kopfblock.AchttausenderImWinter, false, false) + 8; return gefahr <= Grenze(wer, w, Zielgewicht.Gross) ? Ansicht.WillEs : Ansicht.ZuRiskant;
     }
 
 

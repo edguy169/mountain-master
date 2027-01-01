@@ -249,9 +249,10 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public bool Verschuettet(int feld, DateOnly tag) { if (Buch is null) return false; bool weg = false; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && l.Weg) { weg = true; Buch().Vergiss(l); } return weg; }
     private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
     public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
-    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true)
+    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true, int zelte = int.MaxValue)
     {
-        if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, (bewohner.Count + 1) / 2); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
+        // Mehr Zelte, als Material da ist, stehen nirgends. Reicht es nicht, rücken sie zusammen (RED Prototyp 88)
+        if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, Math.Min(zelte, (bewohner.Count + 1) / 2)); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
         if (bewohner.Count > 0) { if (l.BrauchbareZelte < braucht) b.StelleZeltAuf(l, tag, braucht - l.BrauchbareZelte); b.ZiehEin(l, tag, bewohner); } else if (l.Bewohner > 0 || flach) b.ZiehAus(l, tag, flach);
         var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
     }

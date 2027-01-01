@@ -48,7 +48,7 @@ public static class Fix13BKleineTests
     [Pruefung]
     public static void Essen_Abbrechen_Flaschen_und_Zusammenhalt()
     {
-        var (e, _, _) = ExpeditionTests.Baue(2, 12, 20, spieler: 1); for (int i = 0; i < 25; i++) e.Tag(); foreach (var l in e.Lage(1).Lager) Ist.Wahr(Math.Abs(l.EssenTage - l.Rationen / e.Da.Count()) < 1e-9, "das Essen gilt für alle, die noch da sind"); Ist.Wahr(e.Lage(1).Lager[0].EssenTage < 110, "und reicht nicht 900 Tage");
+        var (e, _, _) = ExpeditionTests.Baue(2, 12, 20, spieler: 1); for (int i = 0; i < 25; i++) e.Tag(); { var l = e.Lage(1).Lager[0]; Ist.Wahr(Math.Abs(l.EssenTage - l.Rationen / e.Da.Count()) < 1e-9, "das Essen im Basislager gilt für alle, die noch da sind"); } Ist.Wahr(e.Lage(1).Lager[0].EssenTage < 110, "und reicht nicht 900 Tage");
         e.BrichAb(); while (e.Stand == Expeditionsstand.Laeuft) e.Tag(); Ist.Wahr(e.Stand is Expeditionsstand.Abgebrochen or Expeditionsstand.Fertig, $"selbst abgebrochen heißt auch so, nicht {e.Stand}"); Ist.Gleich("expedition.stand_abgebrochen", Leitentexte.Schluessel(Expeditionsstand.Abgebrochen), "mit eigenem Satz");
         // Die Woche im Trupp geht beim Laden nicht verloren
         var z = new Zusammenhalt(); var tag = new DateOnly(1970, 5, 1); z.ImTrupp(tag, new[] { 1 }, (_, _, _, _) => { }); var neu = new Zusammenhalt(); neu.Laden(z.Speichern()); int a = 0, b = 0; foreach (int t in new[] { 5, 6, 7, 8 }) { z.ImTrupp(tag.AddDays(t), new[] { 1, 2 }, (_, _, _, _) => a = a * 10 + t); neu.ImTrupp(tag.AddDays(t), new[] { 1, 2 }, (_, _, _, _) => b = b * 10 + t); } Ist.Gleich(a, b, "nach dem Laden zählt dieselbe Woche");

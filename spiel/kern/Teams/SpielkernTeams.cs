@@ -108,9 +108,10 @@ public sealed partial class Spielkern
     /// <summary>
     /// So viele Tage Essen braucht der Spieler: dasselbe wie jede andere Gruppe auf dieser Route, auch mit den Nächten, in denen sie sich anpassen. Gerechnet wird an einer Gruppe, die nie losgeht, mit eigenem Würfel.
     /// </summary>
-    internal int EssenFuerSpieler(Kletterer[] leute, Packergebnis p, Weg auf, Weg ab, DateOnly tag, bool frei)
+    internal int EssenFuerSpieler(Kletterer[] leute, Packergebnis p, Weg auf, Weg ab, DateOnly tag, bool frei, int naechte)
     {
-        int gepackt = Essen(leute, p, auf, ab, tag); if (auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]) < Bergtour.AnpassenAb) return gepackt;
+        // Die Nächte, die vor der Tour dastehen, und das Essen sind eine Rechnung (RED Prototyp 64). Wo die Kraft gar nicht reicht, zählt sie nur bis 30 und sagt nichts mehr über das Essen
+        int gepackt = Math.Max(Essen(leute, p, auf, ab, tag), naechte < Bergtour.NaechteZaehltBis ? naechte + 1 : 0); if (auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]) < Bergtour.AnpassenAb) return gepackt;
         return Math.Max(gepackt, (int)Math.Ceiling(Probe(leute, auf, ab, tag, frei, (t, g) => t.Esstage(g))));
     }
     /// <summary>So viele Nächte rechnet diese Gruppe auf diesem Weg, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
