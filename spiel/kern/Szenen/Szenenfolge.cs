@@ -293,7 +293,7 @@ public sealed partial class Szenenfolge
     private string? StehtSeit(Berggruppe g, DateTime jetzt)
     {
         if (g.Abwaerts || g.Stelle == 0 || Tagebuch.Count < 2) return null; var z = _k.Gelaende!.Z; var davor = Tagebuch[^2]; if (davor.Feld < 0 || Tagebuch[^1].Feld < 0 || Math.Abs(z[davor.Feld] - z[g.Feld]) >= 10 || Math.Abs(z[Tagebuch[^1].Feld] - z[g.Feld]) >= 10) return null;
-        if ((jetzt - davor.Tag.ToDateTime(TimeOnly.MinValue).AddHours(davor.Uhr)).TotalHours < 2) return null; var l = _t.V.Lage(g.Feld, jetzt); return l.Sturm ? "szene.steht_sturm" : l.Dunkel ? "szene.steht_dunkel" : g.Lebende.Count() == 1 ? "szene.steht_allein" : "szene.steht";
+        if ((jetzt - davor.Tag.ToDateTime(TimeOnly.MinValue).AddHours(davor.Uhr)).TotalHours < 2) return null; var l = _t.V.Lage(g.Feld, jetzt); bool allein = g.Lebende.Count() == 1; return l.Sturm ? allein ? "szene.steht_sturm_allein" : "szene.steht_sturm" : l.Dunkel ? allein ? "szene.steht_dunkel_allein" : "szene.steht_dunkel" : allein ? "szene.steht_allein" : "szene.steht";
     }
     /// <summary>Woran man gerade ist, wenn sonst nichts zu sagen ist.</summary>
     private (string Text, int Wer)? Rettungssatz(Berggruppe g)
