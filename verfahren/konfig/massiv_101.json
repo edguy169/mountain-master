@@ -282,9 +282,24 @@
    28.5949,
    84.60202,
    4798
+  ],
+  "Lager 4 unter dem Nordcol": [
+   28.574416,
+   84.553037,
+   6550
+  ],
+  "Lager 5": [
+   28.563939,
+   84.550962,
+   7160
+  ],
+  "Lager 6 auf dem Gipfelplateau": [
+   28.554182,
+   84.554385,
+   7800
   ]
  },
- "orte_zusatz": [],
+ "orte_zusatz": [{"ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU", "art": "lager", "name": "Lager 2 auf dem Naike-Col", "lat": 28.589, "lon": 84.5698, "z": 5501, "lager": 3, "genau": "geschätzt", "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"}],
  "lager_ohne_wert": 2,
  "schnee_ab": 4200,
  "waende_auto": {
@@ -389,6 +404,168 @@
      4640
     ]
    ]
+  },
+  {
+   "von": "Lager 1 am Manaslugletscher",
+   "nach": "Naike-Col (Lager 2)",
+   "punkte": [
+    [
+     "Weg der Landkarte zum Gipfel, 1",
+     28.59347,
+     84.59758,
+     4893
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 2",
+     28.59326,
+     84.59404,
+     4973
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 3",
+     28.59277,
+     84.59076,
+     5049
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 4",
+     28.59145,
+     84.58575,
+     5165
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 5",
+     28.59074,
+     84.58229,
+     5272
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 6",
+     28.59009,
+     84.57913,
+     5324
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 7",
+     28.58845,
+     84.57539,
+     5393
+    ]
+   ]
+  },
+  {
+   "von": "Naike-Col (Lager 2)",
+   "nach": "Lager 4 unter dem Nordcol",
+   "punkte": [
+    [
+     "Weg der Landkarte zum Gipfel, 8",
+     28.58756,
+     84.565,
+     5653
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 9",
+     28.58631,
+     84.56321,
+     5735
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 10",
+     28.5839,
+     84.56142,
+     5842
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 11",
+     28.58138,
+     84.56002,
+     5956
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 12",
+     28.57938,
+     84.56049,
+     6073
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 13",
+     28.57859,
+     84.55824,
+     6224
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 14",
+     28.57573,
+     84.55613,
+     6388
+    ]
+   ]
+  },
+  {
+   "von": "Lager 4 unter dem Nordcol",
+   "nach": "Lager 5",
+   "punkte": [
+    [
+     "Weg der Landkarte zum Gipfel, 15",
+     28.5719,
+     84.55295,
+     6624
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 16",
+     28.5686,
+     84.5516,
+     6825
+    ]
+   ]
+  },
+  {
+   "von": "Lager 5",
+   "nach": "Lager 6 auf dem Gipfelplateau",
+   "punkte": [
+    [
+     "Weg der Landkarte zum Gipfel, 17",
+     28.56245,
+     84.55092,
+     7268
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 18",
+     28.56142,
+     84.54889,
+     7429
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 19",
+     28.55938,
+     84.54912,
+     7506
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 20",
+     28.55781,
+     84.55131,
+     7617
+    ],
+    [
+     "Weg der Landkarte zum Gipfel, 21",
+     28.55572,
+     84.55224,
+     7695
+    ]
+   ]
+  },
+  {
+   "von": "Lager 6 auf dem Gipfelplateau",
+   "nach": "Gipfel Manaslu",
+   "punkte": [
+    [
+     "Weg der Landkarte zum Gipfel, 22",
+     28.55178,
+     84.55753,
+     7976
+    ]
+   ]
   }
  ],
  "lawine_faktor": 0.5,
@@ -462,26 +639,30 @@
    "name": "Serac über Lager 3",
    "linie": [
     [
-     28.5593,
-     84.55475
+     28.56244,
+     84.54793
     ],
     [
-     28.55893,
-     84.5554
+     28.56242,
+     84.54824
     ],
     [
-     28.55878,
-     84.55591
+     28.56231,
+     84.5489
     ],
     [
-     28.55798,
-     84.55666
+     28.56229,
+     84.54969
+    ],
+    [
+     28.56223,
+     84.55013
     ]
    ],
-   "breite_m": 55,
+   "breite_m": 105,
    "ha": 9,
    "geschaetzt": true,
-   "grund": "Lawine vom 23.09.2012, Eis brach um 7.400 m über Lager 3 ab (Alan Arnette, Alpine Journal 2013). Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+   "grund": "Lawine vom 23.09.2012, Eis brach um 7.400 m über Lager 3 ab (Alan Arnette, Alpine Journal 2013). Lage nach dem Gelände: die steile Eiskante am Rand des Plateaus über dem Lager, geschätzt, KARTEN-S 10"
   }
  ]
 }
