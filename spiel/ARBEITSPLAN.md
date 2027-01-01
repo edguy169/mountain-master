@@ -60,3 +60,7 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **18:50 Uhr:** 5I (Prüfer 9, 61 Funde) und 5D (Gegenprüfer Prototyp, 106 offene Punkte: 4 schwer, 59 mittel, 43 klein) angenommen. 5H fehlt noch, letzter Upload 17:13. Auftrag zum Beheben steht, `AUFTRAG_FIX14.md`, Prompts noch nicht ausgegeben. WM-ZEIT, Seiten Teil B, seit 16:55 fertig und angenommen, Fragen wie vorgeschlagen. Von S4c (TEXTWERTE) ist seit dem Start um 11:33 nichts auf GitHub.
 
 **20:00 Uhr:** G1, KARTEN-S 8 angenommen (Lawinen auf 267 Karten). Eisschlag ist danach zu stark, Folgeauftrag KARTEN-S 9. S4c lädt wieder hoch (19:25). Eichen wartet auf KARTEN-S 9.
+
+**20:55 Uhr:** Angenommen: S6 (FIX-14 A), WM-LEUTE (WM-BEHEBEN A), 5H (Prüfer 7, 6 Funde, Listen nicht vollständig, Rest wird nicht einzeln geprüft). WM-BEHEBEN B geht an WM-LEUTE statt WM-ZEIT, damit niemand wartet. WM-ZEIT: FIX-14 B gebaut, Endprüfung läuft, danach Teil E. S4c: Werte und Teil D hochgeladen, Bericht fehlt noch. S4e: letzter Upload 18:54.
+
+Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker ist nur, was nicht schwerer ist als die schwerste eigene Tour. So rechnet auch `Planungsregeln.cs`. Nichts zu ändern. Alle anderen Fragen aus beiden Berichten wie vorgeschlagen.

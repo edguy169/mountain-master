@@ -24,4 +24,12 @@ Alle Punkte mit Teil „Texte“. Was an einer Bedingung liegt (Wetter, Uhrzeit,
 
 Feste Seile verbrauchen kein Lagermaterial, wie gebaut. Alleingang mitten in der Nacht: fragen. Anmarschsätze zeigen.
 
-Funde von RED5-H, die noch kommen, trägt der Betreuer hier nach.
+## Teil E, Rest von Prüfer 7 (WM-ZEIT, nach Teil B)
+
+Bericht `BERICHT_REDPROTO_7.md` auf `redproto`. Seine Funde 1, 2, 4 und 5 sind mit den Teilen A und B erledigt (86, 73, 76, 87), Fund 3 ist Punkt 88 (S4e). Übrig:
+
+1. **Fund 6 (Punkt 74).** In der Kindheit wirken erzählter Nebel und erzähltes Gewitter erst nach dem Laden (`Lehrtour.cs`, das gemerkte Wetter bleibt stehen). Sie gelten sofort. Die feste Tour mit 14 bleibt trotzdem für den Mentor höchstens leicht verletzt, das über die Lage der Tour lösen, nicht über eine Ausnahme für ihn.
+2. **Alter Fund 58.** Fixseil und Steigklemmen nicht einpacken, wo man sie auf der Tour nicht benutzen kann.
+3. **Verdachtsfälle nachstellen und beheben:** Kindheit, in der der Mentor die gezeichnete Linie endlos ablehnt (`ganze-kindheit --ab 53 --zahl 1`). Die Lektion zum Neuzeichnen fällt ohne Hinweis weg. Vorräte und Biwaksack eines Toten zählen bei der Suche mit. Tote zählen bei Funk und Wetterbericht mit.
+
+Die offenen Zeilen seiner Listen werden nicht einzeln nachgestellt (Betreuer). Wer noch da ist, entscheidet seit Teil B eine einzige Stelle, und die Abschlussprüfung nach dem Eichen schaut noch einmal hin.
