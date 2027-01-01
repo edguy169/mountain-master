@@ -39,6 +39,14 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Wo noch: dieselbe Frage heißt beim Aufbruch ohne Genehmigung überall so. Ob die eigene Figur ohne Seiten (`MachtHeimlich`) mit derselben Zahl abwägt, ist nicht geprüft.
 - Vorschlag: die anderen, die zur selben Zeit dort angemeldet sind, mitrechnen, oder „mindestens … %“ sagen.
 
+### 4.6 (B) Lawinen auf den Touren der anderen haben keine Folgen unter den Leuten
+- Art 1. `Karriere/Beziehungen/Lawine.cs` sagt in Zeile 6: „Für den Spieler und alle anderen gleich“ (P94, P239, P248). Gemeint sind Schuld, Vorwürfe, Gerede, Selbstvorwürfe, Ruf „rücksichtslos“.
+- Nachstellen: `WM_LAND=GERMAN dotnet Wm.dll lawine 250 2 1980` und `... lawine 250 3 1980` (dazu `lawine 200 1 1967`).
+- Erwartet: Wo eine Lawine jemanden erfasst, kommt die Meldung `LawineAmBerg`. Bekommen: rund 15.000 ferne Touren, 4 Tote durch Lawinen, 0 Meldungen, 0 Fahrten mit eingetragener Lawine. In allen Zählläufen wurde `GingVor` und `NurPech` kein einziges Mal erreicht.
+- Ursache, zwei Stellen: `Karriere/Fern/Fernthema.cs` (`KommHeim`) gibt `a.Lawinen` nicht weiter, gemeldet wird nur aus `Zeit/ZeitthemaBerg.cs` (Karte des Spielers und Teams bei ihm). Die gewöhnliche Fernrechnung (`FernblickKlettern.cs`) kennt die Lawine nur als Gefahr und legt gar keinen Eintrag an. Das zweite ist gelesen, nicht einzeln gemessen.
+- Wo noch: `WM_ANFRAGEN.md` Nr. 80 steht auf erledigt („von der Karte und aus der Ferne“). Seile und Lager, die eine Lawine fern holt, fehlen laut Nr. 24 ebenfalls, das ist dort bekannt.
+- Vorschlag: In `KommHeim` melden wie in `ZeitthemaBerg.Folgen` und in der Fernrechnung bei jedem Treffer einen Eintrag anlegen.
+
 ## Messung: dieselbe Figur, dieselbe Saat, zehn Jahre
 150 Leute, je Saat einmal als Spieler und einmal als anderer (`Wm.dll viele 150 1 4 10` und `150 5 8 10`, Rohwerte in `redwm/b/erg`).
 Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
@@ -46,7 +54,7 @@ Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 
 ## Arten
 | Art | Stand |
 |---|---|
-| 1 Sonderweg Spieler | in Arbeit, 4 Funde |
+| 1 Sonderweg Spieler | in Arbeit, 5 Funde |
 | 2 nur an einer Stelle behoben | offen |
 | 9 angezeigt gegen gerechnet | in Arbeit, 2 Funde |
 | 17 Reihenfolge | offen |
