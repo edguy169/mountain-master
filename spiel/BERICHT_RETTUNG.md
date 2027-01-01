@@ -84,7 +84,7 @@ Alle neuen Zahlen stehen in `ZAHLEN_OFFEN.md`.
 
 ## Prüfungen
 
-Ein Gesamtlauf, 1.280 Prüfungen grün. Was rot war:
+Ein Gesamtlauf, 1.280 Prüfungen grün. Die roten habe ich danach einzeln wiederholt:
 
 | Prüfung | Was es war |
 |---|---|
@@ -93,4 +93,4 @@ Ein Gesamtlauf, 1.280 Prüfungen grün. Was rot war:
 | Vier Prüfungen mit Zeitgrenze | Der Rechner war ausgelastet, allein laufen sie in der Zeit |
 | Vereine und Staaten | War schon vor meinen Änderungen genauso rot, steht für den World Mode in `BRUECKE.md` |
 | Zufällige Klicks in der Kindheit | Auf diesem Rechner fehlen Karten einiger Heimatregionen, deshalb wird zu selten geladen |
-| Welt nach fünfzig Jahren | WELT50 |
+| Welt nach fünfzig Jahren | **Noch rot, zweimal.** Verglichen werden zwei Wochen 2013 mit zwei Wochen 1963. 2013 dauern sie jetzt 1,0 Sekunden, vor RETTUNG 0,95. Der Anfang schwankt von Lauf zu Lauf zwischen 0,3 und 0,9 Sekunden, und wenn er schnell ist, wird die Prüfung rot. Mit dem Stand vor RETTUNG war sie einmal grün. Der ganze Lauf dauert 8 % länger. Ich halte es für die schwankende Messung, sicher ist es nicht |
