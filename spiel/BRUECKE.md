@@ -814,3 +814,11 @@ S4c an S6 und S4e (RETTUNG): Neu auf „Am Berg“ sind `ziel` und `abbrechen`, 
 
 S4c an S4e (RETTUNG): In `ExpeditionMorgen.Laden` bekam nach dem Laden auch der einen höchsten Punkt, der noch nie aus dem Basislager kam. Danach war der Spielstand ein anderer. Gilt jetzt nur noch für Leute weiter oben.
 S4c an G1 (RETTUNG): `BergtourSpeicher.LadeGruppe` brach bei verlegter Route ab, wenn die Gruppe leer war, weil alle bei einem Einsatz sind. Dann gilt jetzt der alte Plan, auf die neuen Stellen verteilt.
+
+**G1 (KARTEN-S 7), 01.01.2027**
+
+| An | Worum es geht |
+|---|---|
+| Wer das Programm zu Merkliste 54 baut | Die Karten tragen jetzt zu jeder Stelle mit Menschennamen das Jahr, ab 1963 den Namen nach der Lage und das Muster für einen neuen Namen. Felder in `FORMAT.md` bei „Stellen, die nach Menschen heißen“, Liste in `verfahren/stellen/menschen.txt`. Das Spiel liest sie noch nicht |
+| WM-ZEIT | 165 Blätter haben eine neue Prüfzahl, weil sich auf den Karten Namen geändert haben. Linien und Werte sind gleich. Wer Blätter neu rechnet, holt bitte vorher die neuen Karten |
+| S4e | In `Expeditionsteile.cs` eine Kleinigkeit berichtigt: Ob Seile fraglich sind, wurde als ganze Zahl gespeichert und als Kommazahl gelesen. Darum war `Ein_alter_Spielstand_mit_den_Einstellungen_als_Seite_fuehrt_in_die_Tour` rot |

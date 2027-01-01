@@ -61,9 +61,9 @@ Aufgefallen, nicht von hier: Am Kilimandscharo kommt nur jedes fünfte Team hina
 
 - Hütten ohne Baujahr, zu denen die Recherche nichts sagt, stehen weiter von Anfang an da, etwa die Bergstation am Klein Matterhorn.
 
-## Zwei rote Prüfungen, die nicht von hier kommen
+## Zwei rote Prüfungen, die nicht von hier kamen
 
-Beide sind auch ohne diese Änderungen rot und stehen als Bitte in `spiel/BRUECKE.md`: `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` (S4e) und `AnsehenTests.Speichern_und_Laden_aendert_nichts` (WM-LEUTE).
+`GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld` und `AnsehenTests.Speichern_und_Laden_aendert_nichts` waren auch ohne diese Änderungen rot. Mit dem neuesten Stand der anderen Chats sind beide grün.
 
 ## Entscheidung
 
