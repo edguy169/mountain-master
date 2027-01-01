@@ -21,7 +21,7 @@ Tote verschwinden sauber. In allen Versuchen stand kein Toter auf einer geplante
 
 **Was noch fehlt**
 
-Bei den Grenzen ist erst ein kleiner Teil wirklich nachgerechnet (53 von rund 2.100 Stellen). Alle 53 stimmen. Der Rest ist bisher nur gelesen, das zählt nicht als geprüft.
+Bei den Grenzen ist erst ein Teil wirklich nachgerechnet (124 von rund 2.100 Stellen). Alle 124 stimmen. Der Rest ist bisher nur gelesen, das zählt nicht als geprüft.
 
 **Zwei Entscheidungen für dich, jeweils mit Vorschlag**
 
@@ -144,7 +144,7 @@ Siehe oben auf der ersten Seite (Übernehmen einer Figur, `Beziehungsthema` Spie
 | 6 Entscheidung ohne Spieler | keiner | nur nebenbei |
 | 7 Keine Rückmeldung | 16 | Liste 2 |
 | 9 Anzeige passt nicht | 17 | Liste 2 |
-| 10 Falscher Ersatzwert | keiner | Liste 3, nur 53 nachgerechnet |
+| 10 Falscher Ersatzwert | keiner | Liste 3, nur 124 nachgerechnet |
 | 11 Falscher Zeitraum | 3, 7, 8 | Liste 2 |
 | 14 Abgeschaltetes kommt zurück | keiner | Liste 4 |
 | 18 Harte Sperre | 1 | Liste 3 und Läufe |
@@ -158,17 +158,17 @@ Siehe oben auf der ersten Seite (Übernehmen einer Figur, `Beziehungsthema` Spie
 | 1 Speichern | 3.079 | 881 stimmt, 4 Fund, 2.194 ohne eigenen Stand |
 | 2 Bilanz | 253 | 174 stimmt, 41 nur mitgezählt, 14 Fund, 3 Verdacht, 21 keine Stelle |
 | 2 davon wichtig (Geld, Schulden, Leute, Plätze) | 165 | 115 stimmt, 41 nur mitgezählt, 8 Fund, 1 Verdacht |
-| 3 Grenzwerte | 2.488 | 53 stimmt, 395 keine Grenze, 2.040 nur gelesen (**offen**) |
-| 3 davon Geld | 198 | 14 stimmt, 23 keine Grenze, 161 offen |
-| 3 davon Fristen | 283 | 2 stimmt, 18 keine Grenze, 263 offen |
-| 3 davon Tore | 119 | 36 stimmt, 3 keine Grenze, 80 offen |
-| 3 davon Leute | 309 | 125 keine Grenze, 184 offen |
+| 3 Grenzwerte | 2.488 | 124 stimmt, 395 keine Grenze, 1.969 nur gelesen (**offen**) |
+| 3 davon Geld | 198 | 42 stimmt, 23 keine Grenze, 133 offen |
+| 3 davon Fristen | 283 | 29 stimmt, 18 keine Grenze, 236 offen |
+| 3 davon Tore | 119 | 46 stimmt, 3 keine Grenze, 70 offen |
+| 3 davon Leute | 309 | 1 stimmt, 125 keine Grenze, 183 offen |
 | 4 Wer noch da ist | 1.040 | 102 stimmt, 83 Speicher je Person, 544 ohne Personen, 3 Fund, 308 nicht erreicht |
 
 „Nur mitgezählt“ heißt, die Summe ging nach jedem Schritt auf, die einzelne Stelle wurde nicht für sich gerechnet.
 
 ## Was nicht geprüft werden konnte
 
-- Liste 3 bis auf 53 Stellen (wird fortgesetzt).
+- Liste 3 bis auf 124 Stellen (wird fortgesetzt). Die Proben sind `grenze`, `grenze2` bis `grenze12`, die Urteile stehen in `liste3/urteile.py`.
 - 308 Listen in Liste 4, meist Ergebnisobjekte einzelner Bergereignisse, Kindheit und Arbeitsspeicher von Rechnungen.
 - Nicht gebaute Teile laut Abschnitt 11.
