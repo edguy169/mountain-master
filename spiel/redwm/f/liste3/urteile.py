@@ -182,14 +182,14 @@ Vereinsziele.cs|grenze31|61 62 78 109 121
 Genehmigungen.cs|grenze31|71 121 142 149 170 181
 Einladen.cs|grenze32|54 58 101 147 155
 Staat.cs|grenze32|15 29 128 129
-Expeditionen/Einladen.cs|grenze33|121
+Einladen.cs|grenze33|121
 Aufstellung.cs|grenze33|55
 Fristen.cs|grenze33|18 19 24
-Expeditionen/Beben.cs|grenze33|79 95
-Expeditionen/Heimlich.cs|grenze33|23 31 87
+Beben.cs|grenze33|79 95
+Heimlich.cs|grenze33|23 31 87
 Genehmigungsregeln.cs|grenze33|103
-Expeditionen/Vereine.cs|grenze33|84 90
-Expeditionen/Firmen.cs|grenze33|45
+Vereine.cs|grenze33|84 90
+Firmen.cs|grenze33|45
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
