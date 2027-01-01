@@ -129,6 +129,7 @@ public sealed class BergSeite : TourSeite
         new Angabe("text", Typ.Text, "höchstens vier Sätze"),
         new Angabe("zitate", Typ.Liste, "was die anderen sagen, je text und gesicht"),
         new Angabe("abstand", Typ.Liste, "wie weit sie im Lawinenhang vor ihnen auseinander gehen, je name und an (ja beim gewählten), leer ohne Hang"),
+        new Angabe("vorn", Typ.Liste, "wer an der nächsten Stelle vorsteigen kann, je name, an (ja beim gewählten), geht und nicht (warum nicht), leer ohne Wahl"),
         new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (wie lange dieser Schritt dauert, oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht"),
         new Angabe("leute", Typ.Liste, "die Seilschaft, je name, text, art und gesicht"),
         new Angabe("bis_ziel", Typ.Text, "wie lange es bis oben oder unten noch dauert, steht einmal über den Möglichkeiten, leer ohne Auswahl"),
@@ -137,6 +138,7 @@ public sealed class BergSeite : TourSeite
     {
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
+        Entscheidung("vorn", "Wer an der nächsten Stelle vorsteigt (Antwort zeige)", d => W.VorsteigenLassen(Zahl(d, "nr")), nr);
         Entscheidung("abstand", "Zusammen, mit Abstand oder einzeln durch den Lawinenhang (Antwort zeige)", d => W.AbstandWaehlen(Zahl(d, "nr")), nr);
         Entscheidung("einsatz_abbrechen", "Break off the rescue (Antwort zeige)", _ => W.EinsatzAbbrechen());
         Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);

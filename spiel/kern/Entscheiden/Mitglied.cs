@@ -35,6 +35,9 @@ public sealed class Mitglied
     internal (int Wer, double Kg)? Abgegeben;
     /// <summary>So geht er durch einen bestimmten Hang, weil der Spieler es so wollte. Überall sonst gehen sie, wie es vernünftig ist.</summary>
     internal (HashSet<(int Von, int Bis)> Wo, Bewegung.Abstand Wie)? Gang;
+    /// <summary>An diesen Stellen steigt er vor, weil der Spieler es so wollte (FIX-15 B).</summary>
+    internal HashSet<(int Von, int Bis)>? Voraus;
+    internal bool SteigtVoraus(Bewegung.Stelle st) => Voraus?.Contains((st.FeldVon, st.FeldBis)) == true;
     internal Bewegung.Abstand? Wunschgang(Bewegung.Stelle st) => Gang is { } g && g.Wo.Contains((st.FeldVon, st.FeldBis)) ? g.Wie : null;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
     public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;
