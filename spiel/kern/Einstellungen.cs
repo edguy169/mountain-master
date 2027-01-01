@@ -33,7 +33,7 @@ public sealed class Einstellungen
         try
         {
             var o = JsonNode.Parse(File.ReadAllBytes(e._pfad)) as JsonObject;
-            if (o is null) { bericht.Hinweis("einstellungen.json", "laden.falsche_form_objekt"); return e; }
+            if (o is null) { bericht.Warnung("einstellungen.json", "laden.falsche_form_objekt"); return e; }
             string Wert(string name, IReadOnlyList<string> erlaubt, string sonst) => o[name] is JsonValue v && v.TryGetValue<string>(out var s) && erlaubt.Contains(s) ? s : sonst;
             e.Sprache = Wert("sprache", Texte.Sprachen, e.Sprache);
             e.Einheiten = Wert("einheiten", AlleEinheiten, e.Einheiten);
@@ -42,11 +42,11 @@ public sealed class Einstellungen
         catch (JsonException j)
         {
             var (schluessel, werte) = Texte.KaputtArt("laden.kaputt", "laden.kaputt_stelle", j);
-            bericht.Hinweis("einstellungen.json", schluessel, werte);
+            bericht.Warnung("einstellungen.json", schluessel, werte);
         }
         catch (Exception x) when (x is IOException or UnauthorizedAccessException)
         {
-            bericht.Hinweis("einstellungen.json", "laden.nicht_lesbar", ("grund", x.Message));
+            bericht.Warnung("einstellungen.json", "laden.nicht_lesbar", ("grund", x.Message));
         }
         return e;
     }

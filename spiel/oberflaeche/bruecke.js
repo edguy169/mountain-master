@@ -32,8 +32,14 @@
 
   if (webview) webview.addEventListener('message', function (e) { ankunft(e.data); });
 
-  // Fehler, die die Brücke des Kerns meldet, gehören in die Konsole der Entwickler und nie auf die Seite.
-  auf('bruecke', 'fehler', function (d) { console.error('Brücke', d); });
+  // Geht innen etwas schief, liest der Spieler einen kurzen Satz, den der Kern mitschickt. Der Grund steht nur in der Konsole und im Protokoll (FIX-13, Fund 73).
+  auf('bruecke', 'fehler', function (d) {
+    console.error('Brücke', d);
+    if (!d.text) return;
+    var alt = document.getElementById('innen'), p = alt || document.createElement('p'); p.id = 'innen'; p.setAttribute('role', 'alert'); p.textContent = d.text;
+    if (!alt) (document.getElementById('buehne') || document.body).appendChild(p);
+    clearTimeout(p._weg); p._weg = setTimeout(function () { p.remove(); }, 9000); p.onclick = function () { p.remove(); };
+  });
 
   window.Bruecke = {
     auf: auf,

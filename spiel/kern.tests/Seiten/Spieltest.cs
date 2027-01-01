@@ -49,7 +49,8 @@ public static class Spieltest
     /// <summary>FIX-12, Punkt 8, über die Knöpfe: Ohne Seil den Freerider hinauf steht der Preis für die Wand im Bericht, über die East Ledges nicht.</summary>
     [Pruefung] public static void Wand_ohne_Seil_im_Bericht()
     {
-        foreach (string plan in new[] { "ostleiste_solo", "freerider_solo" }) for (int nr = 0; ; nr++) { Ist.Wahr(nr < 6, plan + ": sechsmal nicht hinaufgekommen"); string b = OhneSeil(plan, nr); if (!b.Contains("You were on top and came back", StringComparison.Ordinal)) continue; Ist.Gleich(plan == "freerider_solo", b.Contains(Preiszeile, StringComparison.Ordinal), plan + ": " + b); break; }
+        foreach (string plan in new[] { "ostleiste_solo", "freerider_solo" }) for (int nr = 0; ; nr++) { Ist.Wahr(nr < 6, plan + ": sechsmal nicht hinaufgekommen"); string b = OhneSeil(plan, nr); if (!b.Contains("You were on top and came back", StringComparison.Ordinal) && !b.Contains("You climbed the route and are back down", StringComparison.Ordinal)) continue;          // diese Routen enden unter dem Gipfel, es zählt die Route (FIX-13, Fund 14)
+            Ist.Gleich(plan == "freerider_solo", b.Contains(Preiszeile, StringComparison.Ordinal), plan + ": " + b); break; }
     }
     private const string Preiszeile = "One of the great firsts in climbing";
     /// <summary>Mit Können 10, bei trockenem Fels und ohne umzukehren.</summary>

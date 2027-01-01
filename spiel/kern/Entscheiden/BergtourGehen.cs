@@ -76,8 +76,7 @@ public sealed partial class Bergtour
         if (Rettung?.Vorbei is not null) Findet(g, st);
         if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
-        // Der Platz, an dem sie gerade losgingen, zählt nicht als erreicht (FIX-13, Fund 113)
-        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count && (g.Abwaerts || _g.Orte[st.Ort].Feld != Verlauf.Ausgangspunkt)) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
+        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { if (g.Abwaerts || _g.Orte[st.Ort].Feld != Verlauf.Ausgangspunkt) Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); /* der Platz, an dem sie gerade losgingen, zählt nicht als erreicht (FIX-13, Fund 113), überlegen können sie dort trotzdem */ UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
     }
 
     /// <summary>Nach jedem Abschnitt der Tour, also an jedem Platz, bekommen sie nebenbei mit, was man von dort sieht (P221). Auf fernen Touren gibt es keine Aussicht, das Blatt kennt nur die Route.</summary>
@@ -257,7 +256,7 @@ public sealed partial class Bergtour
         if (lager) HoleNach(g); _amAusgangspunkt = basis; bool imWinter = false; int kalt = Auskuehlung(g); var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g); bool krank = g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb);
         while (stunden > .01)
         {
-            var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
+            var leute = g.Lebende.ToList(); if (leute.Count == 0) break; int feld = g.Feld;
             var (was, plaetze, bauen, nass) = V.Nachtlager(leute, feld, g.Zelt, g.Jetzt); if (was == Unterkunft.Huette && lager && !imWinter) { imWinter = true; Winterraum(g, feld); }
             if (lager && !basis && GrabenHoehle(g, leute, feld, was, stunden) is > 0 and var dauert) { stunden -= dauert; continue; }
             if (g.Hoehle == feld && was is not (Unterkunft.Huette or Unterkunft.Zelt)) { was = Unterkunft.Schneehoehle; bauen = 0; nass = false; for (int i = 0; i < plaetze.Length; i++) plaetze[i] = V.L.Nacht(was, leute[i].Geher.Ausstattung.Hat("biwaksack"), plaetze[i].Schlafsack, false, false, kunstfaser: plaetze[i].Kunstfaser).Platz; }
@@ -284,7 +283,7 @@ public sealed partial class Bergtour
             if (lager && !basis && stunden > 6 && Auskuehlung(g) > kalt) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
             if (g.Unglueck is not null || danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
         }
-        g.Gebaut = false; g.NachtFuer = -1;
+        g.Gebaut = false; g.NachtFuer = -1; _amAusgangspunkt = false;          // sonst äßen sie beim Gehen weiter, was unten liegt (FIX-13 C)
     }
     /// <summary>
     /// Wie viele der nächsten Stunden hier oben als Festsitzen zählen (P61): jeder volle Tag samt Nacht vom ersten Morgen an, ab 7.000 m. Die Nacht, in der sie ankamen, ist noch eine gewöhnliche, und wer am Vormittag weitergeht, saß nicht fest.

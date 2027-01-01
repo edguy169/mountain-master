@@ -18,9 +18,9 @@ public sealed partial class Spielwerte
     /// <summary>Die Seite mit den bekannten Routen, von dort kann man auch eine Linie malen oder sich eine vorschlagen lassen.</summary>
     public string RouteSuchen() => _kern.Ansicht.Beginne(OhneRoute ? "" : GeplanteRoute) ?? Seitennamen.Planung;
     /// <summary>Die neue Linie steht fest. Bevor sie gilt, wird dafür gepackt.</summary>
-    private void PackeFuer(Planlinie linie) { _t.LinieVon ??= Tourlinie; _t.NeueLinie = linie; _t.Packt = true; Packe(); }
+    private void PackeFuer(Planlinie linie) { if (_t.PackVorher is null) { _t.PackVorher = Packstand(); _t.PackVorher.OhneLinieVon = _t.LinieVon is null; } _t.LinieVon ??= Tourlinie; _t.NeueLinie = linie; _t.Packt = true; Packe(); }
     public string NachRoute => _t.Packt ? Seitennamen.Packliste : TourSeite;
-    public string PackenAbbrechen() { _t.Packt = false; _t.NeueLinie = null; _t.Umbesetzen = false; Verwerfen(); return Seitennamen.Expedition; }
+    public string PackenAbbrechen() { _t.Packt = false; _t.NeueLinie = null; _t.Umbesetzen = false; Verwerfen(); if (_t.PackVorher is { } p) { Hole(p); if (p.OhneLinieVon) _t.LinieVon = null; } _t.PackVorher = null; return Seitennamen.Expedition; }
 
     /// <summary>Gepackt ist, ab jetzt gilt die neue Linie. Was man vorher gesehen hat und wie es jedem geht, bleibt.</summary>
     public string FertigGepackt()
@@ -35,7 +35,7 @@ public sealed partial class Spielwerte
     private void Gilt(Planlinie linie)
     {
         if (Planlinie is { Umgeht.Length: > 0 } frei) linie = frei;
-        _t.Packt = _t.OhneRoute = _z.ErstAnsehen = false; _t.NeueLinie = null; _t.Gruende.Clear(); _t.VonHand.Clear(); NimmLinie(linie);
+        _t.Packt = _t.OhneRoute = _z.ErstAnsehen = false; _t.NeueLinie = null; _t.PackVorher = null; _t.Gruende.Clear(); _t.VonHand.Clear(); NimmLinie(linie);
     }
     /// <summary>Steht schon etwas am Berg, wird umgebaut (P171): Lager, die auch auf der neuen Linie liegen, bleiben.</summary>
     private bool BaueUm(Expedition x) => _kern.BaueUm(x, _kern.Ansicht.LinieAus(Planlinie));

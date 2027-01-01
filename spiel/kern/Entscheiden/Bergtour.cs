@@ -169,9 +169,9 @@ public sealed partial class Bergtour
         {
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
-        foreach (var l in leute) if (!l.Koerper.Flasche && l.Flaschenplan == Flaschenplan.AbHoehe && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM) Flasche(g, l);
-        if (Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
-        if (!g.NaechteGeplant && !FragtSpieler(leute)) { g.NaechteGeplant = true; if (!g.Abwaerts) { PlaneNaechte(g); if (g.Nachtplan.Count > 0) SetzeUmkehrzeit(g); } }
+        foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM && (l.Flaschenplan == Flaschenplan.AbHoehe || l.Flaschenplan == Flaschenplan.AmGipfeltag && HeuteHinauf(g))) Flasche(g, l);
+        if (Regie is null && Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
+        if (!g.NaechteGeplant && Regie is null && !FragtSpieler(leute)) { g.NaechteGeplant = true; if (!g.Abwaerts) { PlaneNaechte(g); if (g.Nachtplan.Count > 0) SetzeUmkehrzeit(g); } }
         if (SchlaeftHoch(g, leute) || SchlaeftImFels(g, leute)) return;
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }
         Gehe(g, leute);
@@ -216,6 +216,8 @@ public sealed partial class Bergtour
 
     private void Hilfe(Berggruppe g, Mitglied wer, Kern.Notfall.Notart art = Kern.Notfall.Notart.Liegt) { if (Rettung is not null) { BeginneNot(g, wer, art); return; } Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); g.Hilflos = wer.Nummer; g.Stand = Gruppenstand.BrauchtHilfe; }
 
+    /// <summary>Ist heute der Gipfeltag? Es geht hinauf, kein Lager ist mehr geplant, und bis oben ist es nicht weiter als ein langer Tag. Auf einer Expedition sagt es der Auftrag (FIX-13, Fund 40).</summary>
+    private bool HeuteHinauf(Berggruppe g) => g.Gipfeltag || !Verlauf.Expedition && !g.Abwaerts && !g.NurHin && !g.Nachtplan.Any(n => n.Key > g.Stelle && n.Value > 0) && g.PlanAuf is { } p && p.StundenAb[Math.Min(g.Stelle, p.StundenAb.Length - 1)] <= E.R.Tempo.BergtagStunden;
     private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }); Atemgeraet(g, l); }
 
     private void Angekommen(Berggruppe g, List<Mitglied> leute)

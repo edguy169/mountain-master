@@ -200,6 +200,7 @@ public sealed class Erzaehler
     }
 
     internal void WieBisher(Erzaehler alt) { _zahl = alt._zahl; foreach (var (k, v) in alt._dran) _dran[k] = v; }
+    internal void WieBisher(JsonObject alt) { _zahl = alt["zahl"]!.GetValue<int>(); foreach (var (k, v) in alt["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
     internal JsonObject Speichern() => new() { ["zahl"] = _zahl, ["leute"] = new JsonArray(_leute.Select(x => (JsonNode?)x).ToArray()), ["dran"] = new JsonObject(_dran.Where(x => _zahl - x.Value < 4000).OrderBy(x => x.Value).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
     internal void Laden(JsonObject o) { _zahl = o["zahl"]!.GetValue<int>(); _leute.Clear(); _leute.AddRange(o["leute"]!.AsArray().Select(x => x!.GetValue<int>())); _dran.Clear(); foreach (var (k, v) in o["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
 }

@@ -174,6 +174,8 @@ public sealed partial class Abenteuer
     /// <summary>Packt Essen für so viele Tage ein.</summary>
     public void TeileEssenEin(Abenteuergruppe g, double tage) => g.Rationen = tage * g.Lebende.Count() / U.Lager.ReichtMal(Ueberleben(g));
     /// <summary>So viele Tage sind es bis zum nächsten Essen, am Start also, wie weit das Eingepackte reichen muss.</summary>
+    /// <summary>Reicht, was eingepackt ist, bis zum nächsten Essen und Wasser? 0 ja, 1 nur mit halben Rationen, 2 nein. Dieselbe Rechnung wie jeden Morgen unterwegs (FIX-13, Fund 99).</summary>
+    public int ReichtNicht(Abenteuergruppe g) => Knapp(g);
     public double BisZumEssen(Abenteuergruppe g) => TageBisEssen(g);
     /// <summary>Der nächste Ort mit Essen auf ihrem Weg, sonst das Ende.</summary>
     public double EssenBeiKm(Abenteuergruppe g) => NaechstesEssen(g);

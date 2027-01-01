@@ -194,7 +194,7 @@ public sealed class Bergtexte
 
     private static JsonDocument? Lies(string pfad, string anzeige, LadeBericht b, bool fehlendIstFehler)
     {
-        void Melde(string schluessel, params (string, object)[] w) { if (fehlendIstFehler) b.Fehler(anzeige, schluessel, w); else b.Hinweis(anzeige, schluessel, w); }
+        void Melde(string schluessel, params (string, object)[] w) { if (fehlendIstFehler) b.Fehler(anzeige, schluessel, w); else b.Warnung(anzeige, schluessel, w); }
         if (!File.Exists(pfad)) { Melde("laden.fehlt"); return null; }
         byte[] roh;
         try { roh = Dateizugriff.LiesAlles(pfad); }

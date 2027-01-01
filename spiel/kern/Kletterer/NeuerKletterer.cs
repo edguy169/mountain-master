@@ -168,6 +168,7 @@ public sealed class NeuerKletterer
             return _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18))
                 .Where(x => x.Key != Namen.Sherpa).OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.Ordinal).First().Key;
         }
+        internal set => _liste = value;          // aus dem Spielstand oder von dem, den man ändert (FIX-13, Fund 116)
     }
 
     /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei einer einzelnen Tour bis 80, bei Vorlagen 20 bis 80, Elite ab 25.</summary>
@@ -366,6 +367,8 @@ public sealed class NeuerKletterer
 
     // ---- Anlegen -------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wer geändert wird, behält seinen Tag. Ein anderes Alter verschiebt nur das Jahr.</summary>
+    internal DateOnly? Geburtstag { get; set; }
     /// <summary>Legt den Kletterer an. Passt etwas nicht, kommt <see cref="UngueltigeAngaben"/> und nichts ändert sich.</summary>
     public Kletterer Fertig(Kartei kartei, Zufall r)
     {
@@ -379,7 +382,7 @@ public sealed class NeuerKletterer
         var k = new Kletterer
         {
             Vorname = Vorname.Trim(), Nachname = Nachname.Trim(), Frau = Frau,
-            Geburtstag = DateOnly.FromDayNumber((int)r.RandInt(frueh.DayNumber, spaet.DayNumber)),
+            Geburtstag = Geburtstag is { } g ? g.AddYears(spaet.Year - g.Year + (g.DayOfYear == 1 ? 0 : -1)) : DateOnly.FromDayNumber((int)r.RandInt(frueh.DayNumber, spaet.DayNumber)),
             Land = Land, Heimat = Heimat, Namensliste = Namensliste,
             Talent = Talent, Schwerpunkt = Schwerpunkt, Koennen = (byte[])Werte.Clone(),
             Eigenschaften = Eigenschaften.Select(c => _a.Eigenschaften.Finde(c)!.Nr).ToList(),

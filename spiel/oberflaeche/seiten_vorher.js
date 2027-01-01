@@ -237,6 +237,7 @@
         satz,
         d.fehlt.length ? h('section', '.packfehlt', { role: 'status' }, [h('h3', '', null, [B.zeichen('warn', 20, 2), t('seite.packliste_fehlt')]), d.fehlt.map(function (f) { return h('p', '', null, [h('strong', '', null, f.name), ' ' + f.grund]); })]) : null,
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
+        d.zeilen.length ? h('div', '.kasten.packzeilen', null, zeilen('packliste', d.zeilen)) : null,
         (d.tragtiere || []).map(function (x) { return h('section', '.kasten.tragtiere', { id: 'tragtiere' }, [
           B.zeichen(x.art, 46, 1.5),
           h('h2', '', null, t('seite.packliste_anmarsch')),
@@ -298,6 +299,7 @@
       B.kopf(t('einstellungen.titel'), null, 0, s('einstellungen', 'menue')),
       h('main', '.haupt-ganz.einstellungen', null, [
         h('div', '.kasten', null, zeilen('einstellungen', d.zeilen)),
+        d.meldung ? h('p', '.warnung', null, d.meldung) : null,
         h('div', '.luft'),
         B.fuss(null, B.gross(t('allgemein.zurueck'), s('einstellungen', 'zurueck'), 'haupt'))
       ])
