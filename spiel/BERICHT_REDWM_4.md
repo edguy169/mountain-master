@@ -44,6 +44,7 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 - Nachstellen: `WM_LAND=GERMAN dotnet Wm.dll lawine 250 2 1980` und `... lawine 250 3 1980` (dazu `lawine 200 1 1967`).
 - Erwartet: Wo eine Lawine jemanden erfasst, kommt die Meldung `LawineAmBerg`. Bekommen: rund 15.000 ferne Touren, 4 Tote durch Lawinen, 0 Meldungen, 0 Fahrten mit eingetragener Lawine. In allen Zählläufen wurde `GingVor` und `NurPech` kein einziges Mal erreicht.
 - Ursache, zwei Stellen: `Karriere/Fern/Fernthema.cs` (`KommHeim`) gibt `a.Lawinen` nicht weiter, gemeldet wird nur aus `Zeit/ZeitthemaBerg.cs` (Karte des Spielers und Teams bei ihm). Die gewöhnliche Fernrechnung (`FernblickKlettern.cs`) kennt die Lawine nur als Gefahr und legt gar keinen Eintrag an. Das zweite ist gelesen, nicht einzeln gemessen.
+- Dazu Art 2: Bis Stand 7dfdb03 legte `Lawine.Angenommen` nach jedem Lawinentod selbst eine Meldung an, auch fern. Dieser Ersatz wurde entfernt, weil „der Berg es jetzt meldet“. Das stimmt nur für die Karte. Seitdem hat auch ein ferner Lawinentod keine Folgen.
 - Wo noch: `WM_ANFRAGEN.md` Nr. 80 steht auf erledigt („von der Karte und aus der Ferne“). Seile und Lager, die eine Lawine fern holt, fehlen laut Nr. 24 ebenfalls, das ist dort bekannt.
 - Vorschlag: In `KommHeim` melden wie in `ZeitthemaBerg.Folgen` und in der Fernrechnung bei jedem Treffer einen Eintrag anlegen.
 
