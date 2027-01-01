@@ -46,7 +46,7 @@ Vorschlag: oben eine Zeile je Ziel mit Ausgang, und das Bild passend zum gewähl
 ### 4. Todestag im Bericht einen Tag zu früh (B)
 Startzahl 5 (tour_eiger_de). Am 8. März gegen 23 Uhr lebt die Figur noch. Am 9. März ist sie tot. Im Bericht steht „8. März, 0 Uhr“.
 Ursache in `kern/Seiten/Formate.cs` (Todeshergang). Die Uhrzeit wird auf volle Stunden gerundet. Aus kurz vor Mitternacht wird 0 Uhr, der Tag bleibt der alte.
-Wo noch: jede Stelle, die so rundet, zum Beispiel `SpielwerteAbenteuer.cs` (nur gelesen, Verdacht).
+Wo noch: im Tagebuch. Im Lauf ret_voraus steht „12 am, César goes down to get help for you“ ganz unten unter dem 1. Juli, hinter „8 pm“, gehört also an den Anfang des 2. Juli. Dazu jede Stelle, die so rundet, zum Beispiel `SpielwerteAbenteuer.cs` (nur gelesen, Verdacht).
 
 ![](redproto9/bilder/F04_a_tot_am_9.jpg)
 ![](redproto9/bilder/F04_b_bericht.jpg)
@@ -59,6 +59,7 @@ Vorschlag: den Satz über das Alleinsein nur zeigen, wenn wirklich niemand da is
 
 ### 6. „Ihr seid noch da“, obwohl man allein ist (C)
 Startzahl 12 (exp_everest_de). Der Satz steht in `texte/de.json` nur in der Mehrzahl.
+Wo noch: „Der Sturm geht weiter. Ihr bleibt im Zelt.“ bei einem, der allein durch Neuseeland läuft (Lauf abt_3). Beim Alleingang durch die Antarktis steht „Jemandem geht es nicht gut.“, gemeint ist man selbst (abt_5).
 
 ![](redproto9/bilder/F06_ihr_allein.jpg)
 
@@ -94,7 +95,7 @@ Geschichten, Sätze der Partner, Tagebuch und „Heute“ sind englisch, teils m
 Bild siehe Fund 5.
 
 ### 13. Abgeschnittene Kästen ohne Zeichen zum Schieben (C)
-Zum Beispiel „Wo und wann“. „Bescheid gesagt“ ist halb weg, darunter liegen weitere Zeilen. Dasselbe bei Routenliste, Rucksäcken, Bericht, Tagebuch und Team.
+Zum Beispiel „Wo und wann“. „Bescheid gesagt“ ist halb weg, darunter liegen weitere Zeilen. Dasselbe bei Routenliste, Rucksäcken, Bericht, Tagebuch und Team. In der Routenliste kann auch die gerade gewählte Route außerhalb des Sichtbaren liegen, man sieht nur ihren Rand (El Capitan, Lauf nosede).
 
 ![](redproto9/bilder/F13_rollkasten.jpg)
 
@@ -128,7 +129,10 @@ Steht ein langer Zustand daneben, wird der Name gekürzt, manchmal bis auf zwei 
 Auch ein einzelner Mensch mit viel Platz daneben wird zu „Al...“, oder der Name fehlt ganz (Startzahl 25, abt_5). Deshalb Schwere B.
 
 ![](redproto9/bilder/F19_name_gekuerzt.jpg)
+Auf der Seite am Berg bleibt von „Saburo“ nur „S“ (Durchlauf Startzahl 202).
+
 ![](redproto9/bilder/F19_b_name_weg.jpg)
+![](redproto9/bilder/F19_name_nur_S.jpg)
 
 ### 20. „Damit fühle ich mich wohl.“ unter fast jeder Antwort (C)
 Auch unter „Rufen und Zeichen geben“ im Notfall. Bild siehe Fund 5.
@@ -166,6 +170,7 @@ Kindheit, Startzahl 31 (kind_1_de). In der Seilschaft stehen nur das Kind, Herma
 
 ### 26. Grauer Knopf „Das ist mein Plan“ ohne Grund (C)
 Kindheit, Wochenplan. Nirgends steht, dass man erst einen Tag verteilen muss.
+Wo noch: Auf der Seite Charakter werden Eigenschaften grau, sobald das Gegenteil gewählt ist (zum Beispiel „Furchtlos“, wenn „Neigt zu Panik“ oder „Ängstlich“ an ist). Warum, steht auch dort nicht.
 
 ![](redproto9/bilder/F26_plan_grau.jpg)
 
@@ -286,6 +291,34 @@ Vorschlag ist, neue Knöpfe erst nach einem kurzen Augenblick annehmen zu lassen
 ![](redproto9/bilder/F42_a_ein_klick.jpg)
 ![](redproto9/bilder/F42_b_doppelklick.jpg)
 
+### 43. Die Gipfelbeschriftung steht mitten in der Überschrift (C)
+Im Lager zeigt die Zeichnung vom Berg oben links den Namen von Berg und Route und am Gipfel noch einmal Name und Höhe. Reicht die Überschrift weit nach rechts und liegt der Gipfel hoch im Bild, steht beides übereinander (Gunnbjørn Fjeld, South Side and Southeast Ridge, erste Besteigung).
+Erwartet war, dass beides lesbar ist. Vorschlag ist, der Zeichnung oben so viel Platz zu lassen, wie die Überschrift braucht.
+Dasselbe bei El Capitan mit eigener Linie und bei Mount Bursik auf Deutsch („Ende der Route“ steht auf dem Wort „Besteigung“).
+
+![](redproto9/bilder/F43_gipfel_in_ueberschrift.jpg)
+![](redproto9/bilder/F43_berg_name_und_ende_der_route.jpg)
+
+### 44. Planung zeigt acht Gesichter für neun Leute und bei den Rollen ein Gesicht ohne Wort (C)
+Startzahl 1, Mount Everest mit neun Leuten, Seite Planung. Bei „Who“ stehen neun Namen und acht Gesichter. Bei „Roles“ steht nur ein Gesicht, ohne Namen und ohne Rolle. Wer was ist, sieht man erst nach „Change“.
+Vorschlag ist, bei den Rollen „Name, Rolle“ zu schreiben und bei mehr als acht Leuten „und weitere“ hinter die Gesichter zu setzen.
+(Die Gesichter sind im Bild leer, weil das Zeichnen beim Prüfen ausgeschaltet war.)
+
+![](redproto9/bilder/F44_planung_gesichter.jpg)
+
+### 45. Der Partner kommt nicht allein hinunter und steht als „ausgeruht“ da (C)
+Lauf tour_nose (El Capitan, The Nose). „Isao will not get down alone.“ Rechts steht bei Isao ein grüner Haken mit „rested“. Warum er nicht allein hinunterkommt, steht nirgends.
+Erwartet war, dass die Meldung oder die Zeile bei seinem Namen den Grund nennt (Regel 21, wer, was, warum).
+Ursache offen.
+
+![](redproto9/bilder/F45_kann_nicht_allein_ausgeruht.jpg)
+
+### 46. Ein langer Routenname ragt aus seinem Kasten (C)
+Seite Team, Auswahl der Route für ein zweites Team (Piz Bernina). Der Name läuft über drei Zeilen und steht oben und unten über den Rand des Kastens hinaus.
+Erwartet war, dass der Kasten mitwächst oder der Name kleiner wird.
+
+![](redproto9/bilder/F46_routenname_aus_kasten.jpg)
+
 ## Verdacht, nicht sicher nachgestellt
 
 Am Everest kam die Frage „You are too ill or too badly hurt to stay at base camp“ (zu krank fürs Basislager), während dahinter noch stand, dass der Kranke in Lager 1 ist. Darunter wird „I carry on“ angeboten, also weitermachen, was zu „zu krank zum Bleiben“ nicht passt. Einmal gesehen.
@@ -294,7 +327,7 @@ Am Everest kam die Frage „You are too ill or too badly hurt to stay at base ca
 
 ## Nur mit künstlichem Fall gesehen, nicht gewertet
 
-Lässt die Prüfhilfe alle auf einmal sterben, fragt das Spiel den Toten „Wie ist der Plan?“ und der Bericht nennt keinen Tod. Das kann an der Prüfhilfe liegen.
+Lässt die Prüfhilfe alle auf einmal oder nur die eigene Figur sterben, fragt das Spiel den Toten „Wie ist der Plan?“, und der Bericht nennt keinen Tod, sondern „umgekehrt“ oder „heil unten“. Darunter erzählt „Was danach geschah“ vom eigenen Tod. Nachgelesen liegt das an der Prüfhilfe, weil sie den Tod am Spielablauf vorbei setzt. Bei echten Toden in den Läufen stimmte der Bericht.
 
 In meinen Bildern sind die Gesichter einfarbige Flächen, weil ich das Zeichnen der Gesichter für die langen Läufe ausgeschaltet hatte. Das ist kein Fund.
 
