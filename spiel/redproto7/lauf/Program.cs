@@ -28,6 +28,9 @@ switch (args.Length > 0 ? args[0] : "")
     case "totplan2": TotPlan2.Lauf(int.Parse(args[1]), args[2]); return 0;
     case "such": Such.Lauf(int.Parse(args[1])); return 0;
     case "medizin": Medizin.Lauf(int.Parse(args[1])); return 0;
+    case "anmarsch": for (int i = 0; i < int.Parse(args[1]); i++) { try { Laeufe.Anmarsch(i, (k, w) => { }); } catch (Exception e) { var x = e; while (x.InnerException is not null) x = x.InnerException; Console.WriteLine($"{i}: {x.GetType().Name} {x.Message} {string.Join(" < ", new System.Diagnostics.StackTrace(x, true).GetFrames().Take(6).Select(f => f.GetMethod()?.Name + ":" + f.GetFileLineNumber()))}"); } } return 0;
+    case "konstrukt": return Konstrukt.Lauf();
+    case "toeten": return Toete.Lauf(args[1], int.Parse(args[2]), int.Parse(args[3]));
     case "notlade": Notlade.Lauf(int.Parse(args[1])); return 0;
     case "trennen": Nachpruefen.Trennen(int.Parse(args[1])); return 0;
     case "laden": Nachpruefen.Laden(int.Parse(args[1]), int.Parse(args[2])); return 0;

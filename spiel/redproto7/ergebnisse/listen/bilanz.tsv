@@ -1,395 +1,395 @@
 Sorte	Feld	Stelle	Ergebnis	Grund
-Essen	Mitglied.Rationen	Entscheiden/BergtourGehen.cs:317 Bergtour.Vor	stimmt	60367 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	stimmt	2514 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:41 Bergtour.Esstage	stimmt	104 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Mitglied.Rationen	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]	offen	in keinem Testspiel ausgeführt
-Essen	Mitglied.Rationen	Karriere/Leute/Kindheit/Kinderregie.cs:41 Kinderregie.Danach	offen	in keinem Testspiel ausgeführt
-Essen	Mitglied.Rationen	Leiten/ExpeditionNot.cs:71 Expedition.EineNacht	stimmt	42 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:220 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:282 Spielkern.BeginneSuche	offen	in keinem Testspiel ausgeführt
-Essen	Mitglied.Rationen	Seiten/Spiel/SpielkernTour.cs:53 Spielkern.MitgliedMit	stimmt	7452 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Mitglied.Rationen	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Mitglied.Rationen	Teams/SpielkernTeams.cs:98 Spielkern.Gruppe	stimmt	2185 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:159 Abenteuer.Brauche	stimmt	11032 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:162 Abenteuer.Packe	stimmt	10185 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:162 Abenteuer.Packe	stimmt	10185 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	1453 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:180 Abenteuer.TeileEssenEin	stimmt	441 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	59108 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:135 Abenteuer.Erleichtere	stimmt	33803 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:135 Abenteuer.Erleichtere	stimmt	33803 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerTag.cs:222 Abenteuer.Teile	stimmt	40958 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:69 Expedition.SetzeReserve	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:105 Expedition.Verliere	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:229 Expedition.GehHeim	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionMorgen.cs:123 Expedition.WillHeim	stimmt	4 mal ausgeführt; Änderungen dieser Funktion: Essen
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Material_kg
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:97 Expedition.Proviant	stimmt	1559 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:97 Expedition.Proviant	stimmt	1559 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:508 Expedition.Abend	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Rationen	Leiten/SpielkernLeiten.cs:220 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Essen	Marsch.Rationen	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	offen	in keinem Testspiel ausgeführt
-Essen	Marsch.Rationen	Leiten/Marsch.cs:212 Marsch.Laufe	offen	in keinem Testspiel ausgeführt
-Essen	Vorraete.Rationen	Lager/Lager.cs:279 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Vorraete.Rationen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Vorraete.Rationen	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	offen	in keinem Testspiel ausgeführt
-Essen	Vorraete.Rationen	Lager/Vorraete.cs:31 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Essen	Vorraete.Rationen	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Essen	Vorraete.Rationen	Lager/Vorraete.cs:60 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Essen	Expeditionslager.Depot	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Depot	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Depot	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Essen	Expeditionslager.Depot	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	offen	in keinem Testspiel ausgeführt
-Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	offen	in keinem Testspiel ausgeführt
-Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:146 Expedition.Gipfelhoehe	offen	in keinem Testspiel ausgeführt
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Material_kg
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:150 Expedition.Gang	stimmt	3241 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:318 Expedition.Gipfelgang	stimmt	171 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:513 Expedition.Abend	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb	stimmt	33358 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche	stimmt	2232 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	offen	in keinem Testspiel ausgeführt
-Flaschen	Vorraete.Flaschen	Lager/Lager.cs:288 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:61 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:19 Sauerstoff.Lade	stimmt	1266 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:23 Sauerstoff.Ablegen	stimmt	370 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:35 Sauerstoff.Atme	stimmt	625 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:40 Sauerstoff.LeereWeg	offen	in keinem Testspiel ausgeführt
-Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	offen	in keinem Testspiel ausgeführt
-Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:111 Expedition.Nachfuellen	offen	in keinem Testspiel ausgeführt
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionLager.cs:105 Expedition.Verliere	offen	in keinem Testspiel ausgeführt
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Material_kg
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:95 Expedition.Zelte	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Material_kg
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:56 Expedition.Mach	stimmt	12029 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:56 Expedition.Mach	stimmt	12029 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	2411 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	4278 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	33 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Material	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Vorraete.Material	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Material	Lager/Vorraete.cs:31 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Material	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Material	Lager/Vorraete.cs:60 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Fixseile	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Vorraete.Fixseile	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Fixseile	Lager/Vorraete.cs:31 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Fixseile	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.Fixseile	Lager/Vorraete.cs:60 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:287 Lagerbuch.RechneVorraete	stimmt	6387 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:30 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:31 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:60 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Material	Fixseile._stuecke	Bewegung/Fixseile.cs:74 Fixseile.Lege	stimmt	4381 mal ausgeführt; Änderungen dieser Funktion: Fixseile
-Material	Fixseile._stuecke	Bewegung/Fixseile.cs:153 Fixseile.Entferne	stimmt	92 mal ausgeführt; Änderungen dieser Funktion: Fixseile
-Material	Fixseile._stuecke	Bewegung/Fixseile.cs:167 Fixseile.Laden	offen	in keinem Testspiel ausgeführt
-Material	Fixseile._stuecke	Bewegung/Fixseile.cs:172 Fixseile.Laden	offen	in keinem Testspiel ausgeführt
-Material	Geher.LastKg	Bewegung/SpielkernBewegung.cs:29 Spielkern.Geher [init]	stimmt	16030 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	stimmt	128553 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	stimmt	128553 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	24 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	24 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	53001 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	53001 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	stimmt	2514 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/BergtourSpeicher.cs:37 Bergtour.LadeMitglied	offen	in keinem Testspiel ausgeführt
-Material	Geher.LastKg	Entscheiden/Schnellgang.cs:31 Schnellgang.Schaetze	stimmt	231 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/Schnellgang.cs:52 Schnellgang.Schaetze	stimmt	231 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Entscheiden/SpielkernEntscheiden.cs:157 Spielkern.Planblick [init]	stimmt	1429 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:84 Bergtour.Leichter	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:84 Bergtour.Leichter	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:139 Spielwerte.GibWeiter	offen	in keinem Testspiel ausgeführt
-Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:139 Spielwerte.GibWeiter	offen	in keinem Testspiel ausgeführt
-Material	Geher.LastKg	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	24 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	53001 mal ausgeführt; je Sorte vorher gleich nachher
-Material	Mitglied.Abgegeben	Entscheiden/BergtourSpeicher.cs:41 Bergtour.LadeMitglied [init]	offen	in keinem Testspiel ausgeführt
-Medizin	Expeditionslager.Medizin	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	offen	in keinem Testspiel ausgeführt
-Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:79 Expedition.Visite	stimmt	4266 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:80 Expedition.Visite	stimmt	4266 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:91 Expedition.NimmTablette	stimmt	12 mal ausgeführt; Änderungen dieser Funktion: Medizin
-Medizin	Expeditionslager.Medizin	Leiten/ExpeditionSuche.cs:79 Expedition.Versorgt	offen	in keinem Testspiel ausgeführt
-Medizin	Expeditionslager.Medizin	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	offen	in keinem Testspiel ausgeführt
-Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:267 Spielkern.RechneTag	stimmt	4031 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Medizin	Berggruppe.Medizin	Entscheiden/Bergtour.cs:85 Bergtour.Beginne	stimmt	2754 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:534 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:534 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Berggruppe.Medizin	Entscheiden/BergtourEreignisse.cs:165 Bergtour.Hoehenmedizin	stimmt	2860 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Berggruppe.Medizin	Entscheiden/BergtourHelfen.cs:35 Bergtour.Nimmt	stimmt	16 mal ausgeführt; Änderungen dieser Funktion: Medizin
-Medizin	Berggruppe.Medizin	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Essen	Mitglied.Rationen	Entscheiden/BergtourGehen.cs:317 Bergtour.Vor	stimmt	192537 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	stimmt	6194 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Entscheiden/BergtourSchlafen.cs:41 Bergtour.Esstage	stimmt	244 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Entscheiden/BergtourSpeicher.cs:40 Bergtour.LadeMitglied [init]	stimmt	1137 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Karriere/Leute/Kindheit/Kinderregie.cs:41 Kinderregie.Danach	stimmt	18817 mal ausgeführt; Änderungen dieser Funktion: Essen; Mentor füllt in der Kindheit auf mindestens eine Ration auf, Absicht
+Essen	Mitglied.Rationen	Leiten/ExpeditionNot.cs:71 Expedition.EineNacht	stimmt	162 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:220 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Essen	Mitglied.Rationen	Leiten/SpielkernLeiten.cs:282 Spielkern.BeginneSuche	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Seiten/Spiel/SpielkernTour.cs:53 Spielkern.MitgliedMit	stimmt	15187 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	313 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Mitglied.Rationen	Teams/SpielkernTeams.cs:98 Spielkern.Gruppe	stimmt	5444 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:159 Abenteuer.Brauche	stimmt	92738 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:162 Abenteuer.Packe	stimmt	91642 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:162 Abenteuer.Packe	stimmt	91642 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	2269 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:180 Abenteuer.TeileEssenEin	stimmt	1209 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	579252 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:135 Abenteuer.Erleichtere	stimmt	305742 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerGefahren.cs:135 Abenteuer.Erleichtere	stimmt	305742 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Abenteuergruppe.Rationen	Abenteuer/AbenteuerTag.cs:222 Abenteuer.Teile	stimmt	356091 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:69 Expedition.SetzeReserve	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Essen	Expeditionslager.Rationen	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:105 Expedition.Verliere	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionLager.cs:229 Expedition.GehHeim	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionMorgen.cs:123 Expedition.WillHeim	stimmt	60 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	19660 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg, Zelte
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:97 Expedition.Proviant	stimmt	21191 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:97 Expedition.Proviant	stimmt	21191 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:508 Expedition.Abend	stimmt	19661 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	19661 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	stimmt	331 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Rationen	Leiten/SpielkernLeiten.cs:220 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Essen	Marsch.Rationen	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Essen	Marsch.Rationen	Leiten/Marsch.cs:212 Marsch.Laufe	stimmt	2069 mal ausgeführt; Änderungen dieser Funktion: Essen
+Essen	Vorraete.Rationen	Lager/Lager.cs:279 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Essen	Vorraete.Rationen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:31 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Essen	Vorraete.Rationen	Lager/Vorraete.cs:60 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Depot	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Depot	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Depot	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Essen	Expeditionslager.Depot	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	stimmt	331 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Flaschen	Expeditionslager.Flaschen	Leiten/Expedition.cs:146 Expedition.Gipfelhoehe	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	19660 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg, Zelte
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:150 Expedition.Gang	stimmt	40097 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:318 Expedition.Gipfelgang	stimmt	565 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:513 Expedition.Abend	stimmt	19661 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	19661 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:96 Expedition.LegtFlaschenAb	stimmt	448388 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionWeg.cs:100 Expedition.NimmtFlasche	stimmt	38903 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Expeditionslager.Flaschen	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	stimmt	331 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Vorraete.Flaschen	Lager/Lager.cs:288 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:36 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Flaschen	Vorraete.Flaschen	Lager/Vorraete.cs:61 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:19 Sauerstoff.Lade	stimmt	44117 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:23 Sauerstoff.Ablegen	stimmt	13725 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:35 Sauerstoff.Atme	stimmt	188312 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Flaschen	Sauerstoff._teile	Koerper/Sauerstoff.cs:40 Sauerstoff.LeereWeg	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Expeditionslager.MaterialKg	Leiten/Expedition.cs:111 Expedition.Nachfuellen	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionBeben.cs:38 Expedition.Bebt	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionLager.cs:105 Expedition.Verliere	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:85 Expedition.Zelte	stimmt	19660 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg, Zelte
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionNot.cs:95 Expedition.Zelte	stimmt	19660 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg, Zelte
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:56 Expedition.Mach	stimmt	103497 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:56 Expedition.Mach	stimmt	103497 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:116 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:120 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:121 Expedition.Bringe	stimmt	36083 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionTag.cs:521 Expedition.Abend	stimmt	19661 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/ExpeditionZelt.cs:43 Expedition.Trage	stimmt	50 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:144 Expeditionslager.GibAn	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Expeditionslager.MaterialKg	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	stimmt	331 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Material	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Material	Vorraete.Material	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Material	Lager/Vorraete.cs:31 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Material	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Material	Vorraete.Material	Lager/Vorraete.cs:60 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Fixseile	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Material	Vorraete.Fixseile	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Fixseile	Lager/Vorraete.cs:31 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.Fixseile	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Material	Vorraete.Fixseile	Lager/Vorraete.cs:60 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:284 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Material	Vorraete.FixseileAngeschlagen	Lager/Lager.cs:287 Lagerbuch.RechneVorraete	stimmt	51207 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen
+Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:30 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:31 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Material	Vorraete.FixseileAngeschlagen	Lager/Vorraete.cs:60 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Fixseile._stuecke	Bewegung/Fixseile.cs:74 Fixseile.Lege	stimmt	13118 mal ausgeführt; Änderungen dieser Funktion: Fixseile
+Material	Fixseile._stuecke	Bewegung/Fixseile.cs:153 Fixseile.Entferne	stimmt	851 mal ausgeführt; Änderungen dieser Funktion: Fixseile
+Material	Fixseile._stuecke	Bewegung/Fixseile.cs:167 Fixseile.Laden	stimmt	136 mal ausgeführt; Änderungen dieser Funktion: Fixseile
+Material	Fixseile._stuecke	Bewegung/Fixseile.cs:172 Fixseile.Laden	stimmt	136 mal ausgeführt; Änderungen dieser Funktion: Fixseile
+Material	Geher.LastKg	Bewegung/SpielkernBewegung.cs:29 Spielkern.Geher [init]	stimmt	41850 mal ausgeführt; Änderungen dieser Funktion: Fixseile
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	stimmt	398615 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:60 Bergtour.LastZuViel	stimmt	398615 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	96 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	96 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	175769 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	175769 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourSchlafen.cs:35 Bergtour.PlaneNaechte	stimmt	6194 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/BergtourSpeicher.cs:37 Bergtour.LadeMitglied	stimmt	1137 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/Schnellgang.cs:31 Schnellgang.Schaetze	stimmt	626 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/Schnellgang.cs:52 Schnellgang.Schaetze	stimmt	626 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Entscheiden/SpielkernEntscheiden.cs:157 Spielkern.Planblick [init]	stimmt	2638 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:84 Bergtour.Leichter	stimmt	16 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:84 Bergtour.Leichter	stimmt	16 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Geher.LastKg	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:139 Spielwerte.GibWeiter	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Geher.LastKg	Seiten/Spiel/SpielwertePacken.cs:139 Spielwerte.GibWeiter	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Material	Geher.LastKg	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	313 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:65 Bergtour.Uebernimmt	stimmt	96 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Mitglied.Abgegeben	Entscheiden/BergtourHelfen.cs:71 Bergtour.GibtLastZurueck	stimmt	175769 mal ausgeführt; je Sorte vorher gleich nachher
+Material	Mitglied.Abgegeben	Entscheiden/BergtourSpeicher.cs:41 Bergtour.LadeMitglied [init]	stimmt	1137 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Expeditionslager.Medizin	Leiten/Expedition.cs:88 Expedition.ctor [ctor] [init]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:79 Expedition.Visite	stimmt	19637 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:80 Expedition.Visite	stimmt	19637 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionLager.cs:91 Expedition.NimmTablette	stimmt	151 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Expeditionslager.Medizin	Leiten/ExpeditionSuche.cs:79 Expedition.Versorgt	stimmt	39 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Expeditionslager.Medizin	Leiten/Expeditionsteile.cs:156 Expeditionslager.Laden [init]	stimmt	331 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Medizin	Expeditionslager.Medizin	Leiten/SpielkernLeiten.cs:267 Spielkern.RechneTag	stimmt	13064 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Medizin	Berggruppe.Medizin	Entscheiden/Bergtour.cs:85 Bergtour.Beginne	stimmt	6740 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin, Zelte
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:534 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEntscheiden.cs:534 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourEreignisse.cs:165 Bergtour.Hoehenmedizin	stimmt	5940 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Entscheiden/BergtourHelfen.cs:35 Bergtour.Nimmt	stimmt	50 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Berggruppe.Medizin	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
 Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:98 Bergtour.GehHin [init]	Fund	Fund 1
 Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	Fund	Fund 1
 Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:100 Bergtour.GehHin	Fund	Fund 1
-Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck [init]	offen	in keinem Testspiel ausgeführt
-Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	offen	in keinem Testspiel ausgeführt
-Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:152 Bergtour.Versorge	stimmt	79 mal ausgeführt; Änderungen dieser Funktion: Medizin
-Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:539 Bergtour.LadeNot	offen	in keinem Testspiel ausgeführt
-Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag [init]	stimmt	1453 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne [init]	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	59108 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:110 Abenteuer.Versorge	stimmt	40958 mal ausgeführt; Änderungen dieser Funktion: Medizin
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:111 Abenteuer.Versorge	stimmt	40958 mal ausgeführt; Änderungen dieser Funktion: Medizin
-Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Medizin	Vorraete.Medizin	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	offen	in keinem Testspiel ausgeführt
-Medizin	Vorraete.Medizin	Lager/Vorraete.cs:31 Vorraete.Nimm	offen	in keinem Testspiel ausgeführt
-Medizin	Vorraete.Medizin	Lager/Vorraete.cs:43 Vorraete.Lege	offen	in keinem Testspiel ausgeführt
-Medizin	Vorraete.Medizin	Lager/Vorraete.cs:60 Vorraete.Laden	offen	in keinem Testspiel ausgeführt
-Zelte	Abenteuergruppe.Zelte	Abenteuer/Abenteuer.cs:209 Abenteuer.Beginne	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:230 Abenteuer.ZeltPruefen	stimmt	40958 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:231 Abenteuer.ZeltPruefen	stimmt	40958 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Lager._zelte	Lager/Lager.cs:78 Lager.Laden	offen	in keinem Testspiel ausgeführt
-Zelte	Lager._zelte	Lager/Lager.cs:134 Lagerbuch.Baue	stimmt	278 mal ausgeführt; Änderungen dieser Funktion: Zelte
-Zelte	Lager._zelte	Lager/Lager.cs:148 Lagerbuch.StelleZeltAuf	stimmt	284 mal ausgeführt; Änderungen dieser Funktion: Zelte
-Zelte	Lager._zelte	Lager/Lager.cs:194 Lagerbuch.Flicke	stimmt	66 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Lager._zelte	Lager/Lager.cs:203 Lagerbuch.BaueAb	offen	in keinem Testspiel ausgeführt
-Zelte	Lager._zelte	Lager/Lager.cs:220 Lagerbuch.Verliere	offen	in keinem Testspiel ausgeführt
-Zelte	Lager._zelte	Lager/Lager.cs:267 Lagerbuch.HoleNach	stimmt	28180 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Lager._zelte	Lager/Lager.cs:268 Lagerbuch.HoleNach	stimmt	28180 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:359 Expeditionskarte.Platzgefahr	offen	in keinem Testspiel ausgeführt
-Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:364 Expeditionskarte.Platzgefahr	offen	in keinem Testspiel ausgeführt
-Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:375 Expeditionskarte.Zeltfelder	offen	in keinem Testspiel ausgeführt
-Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:375 Expeditionskarte.Zeltfelder	offen	in keinem Testspiel ausgeführt
-Zelte	Berggruppe.ZeltDabei	Entscheiden/Berggruppe.cs:94 Berggruppe.Zelt	offen	in keinem Testspiel ausgeführt
-Zelte	Berggruppe.ZeltDabei	Entscheiden/BergtourEntscheiden.cs:529 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Zelte	Berggruppe.ZeltDabei	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	offen	in keinem Testspiel ausgeführt
-Zelte	Berggruppe.ZeltDabei	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Entscheiden/BergtourEntscheiden.cs:530 Bergtour.Spalte [init]	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Entscheiden/BergtourSpeicher.cs:104 Bergtour.LadeGruppe [init]	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:98 Bergtour.GehHin [init]	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck [init]	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Seiten/Spiel/SpielkernTour.cs:72 Spielkern.StelleGruppe [init]	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag [init]	stimmt	1453 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne [init]	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:168 Abenteuer.KameleFuer	stimmt	500 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	1453 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	59108 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerGefahren.cs:129 Abenteuer.KameleDursten	stimmt	40922 mal ausgeführt; Änderungen dieser Funktion: Kamele
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:164 Abenteuer.FuelleWasser	stimmt	6024 mal ausgeführt; Änderungen dieser Funktion: Wasser
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:164 Abenteuer.FuelleWasser	stimmt	6024 mal ausgeführt; Änderungen dieser Funktion: Wasser
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	59108 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerTag.cs:199 Abenteuer.Abend	stimmt	40958 mal ausgeführt; Änderungen dieser Funktion: Wasser
-Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:202 Marsch.Lass	offen	in keinem Testspiel ausgeführt
-Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:237 Marsch.Nach	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	1453 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:60 Bergtour.NimmMit	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:66 Bergtour.Entlasse	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:72 Bergtour.GehtMit	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:535 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:535 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Entscheiden/BergtourSpeicher.cs:105 Bergtour.LadeGruppe	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	2860 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
-Leute	Berggruppe.Leute	Leiten/SpielkernSpaehen.cs:24 Spielkern.BeginneErkundung	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:271 Bergtour.KommenHelfer	stimmt	2195 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
-Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	2195 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
-Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	2195 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
-Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	34 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Seiten/Spiel/SpielkernTour.cs:72 Spielkern.StelleGruppe	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Teams/Begegnung.cs:185 Gemeinschaft.Trenne	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Leute	Teams/SpielkernTeams.cs:100 Spielkern.Gruppe	stimmt	2185 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Seilschaft.Leute	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe	stimmt	48514 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Seilschaft.Leute	Entscheiden/BergtourSpeicher.cs:126 Bergtour.LadeGruppe	offen	in keinem Testspiel ausgeführt
-Leute	Expedition.Leute	Leiten/Expedition.cs:83 Expedition.ctor [ctor]	offen	in keinem Testspiel ausgeführt
-Leute	Expedition.Leute	Leiten/ExpeditionMorgen.cs:341 Expedition.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Marsch.Leute	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	offen	in keinem Testspiel ausgeführt
-Leute	Expedition._tote	Leiten/ExpeditionMorgen.cs:75 Expedition.Beraten	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expedition._tote	Leiten/ExpeditionMorgen.cs:130 Expedition.NachUnglueck	stimmt	121 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expedition._tote	Leiten/ExpeditionNot.cs:52 Expedition.Bekannt	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expedition._tote	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Expedition._tote	Leiten/ExpeditionTag.cs:273 Expedition.StarbAufDerEtappe	stimmt	4031 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expedition._tote	Leiten/ExpeditionTag.cs:281 Expedition.Tot	stimmt	121 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerEntscheiden.cs:148 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	74 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerSpeicher.cs:53 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.Vermisste	Entscheiden/BergtourSpeicher.cs:94 Bergtour.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.Vermisste	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	offen	in keinem Testspiel ausgeführt
-Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	stimmt	108 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	stimmt	108 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Verschollene._alle	Notfall/Verschollene.cs:119 Verschollene.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Zusammenhalt._tote	Leiten/Zusammenhalt.cs:21 Zusammenhalt.NeuerToter	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Zusammenhalt._tote	Leiten/Zusammenhalt.cs:49 Zusammenhalt.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.Gruppen	Entscheiden/Bergtour.cs:83 Bergtour.Beginne	stimmt	2754 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Leute	Bergtour.Gruppen	Entscheiden/BergtourAndere.cs:52 Bergtour.Weiter	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.Gruppen	Entscheiden/BergtourEntscheiden.cs:538 Bergtour.Spalte	stimmt	253 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Bergtour.Gruppen	Entscheiden/BergtourSpeicher.cs:95 Bergtour.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.Gruppen	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuer.Gruppen	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	476 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuer.Gruppen	Abenteuer/AbenteuerEntscheiden.cs:153 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuer.Gruppen	Abenteuer/AbenteuerSpeicher.cs:54 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	258 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:35 Abenteuer.Not	stimmt	41885 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:35 Abenteuer.Not	stimmt	41885 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:53 Abenteuer.Not	stimmt	41885 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:61 Abenteuer.Not	stimmt	41885 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	74 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerSpeicher.cs:53 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Geborgen	Notfall/BergtourNotfall.cs:51 Bergtour.NotfallSchritt	stimmt	55870 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Geborgen	Notfall/BergtourNotfall.cs:539 Bergtour.LadeNot	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.GefundenVonUns	Entscheiden/BergtourSpeicher.cs:94 Bergtour.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Bergtour.GefundenVonUns	Notfall/BergtourEinsatz.cs:165 Bergtour.SuchtUnterwegs	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:72 Abenteuer.InDieSpalte	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:89 Abenteuer.Berge	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:97 Abenteuer.Berge	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	74 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerSpeicher.cs:54 Abenteuer.Laden	offen	in keinem Testspiel ausgeführt
-Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerTag.cs:60 Abenteuer.Frueh	stimmt	40854 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:148 Bergtour.Mach	stimmt	55903 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:153 Bergtour.Mach	stimmt	55903 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:223 Bergtour.Hilfe	stimmt	85 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:233 Bergtour.Angekommen	stimmt	1849 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:236 Bergtour.Angekommen	stimmt	1849 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:237 Bergtour.Angekommen	stimmt	1849 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:52 Bergtour.Weiter	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:66 Bergtour.Entlasse	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:72 Bergtour.GehtMit	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Entscheiden/BergtourEntscheiden.cs:288 Bergtour.Entscheide	stimmt	10036 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/BergtourEntscheiden.cs:582 Bergtour.Fuehre	stimmt	10099 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Entscheiden/BergtourSpeicher.cs:112 Bergtour.LadeGruppe	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:100 Bergtour.GehHin	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:100 Bergtour.GehHin	stimmt	1 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:110 Bergtour.KommtAn	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:120 Bergtour.GehZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:130 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:133 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:133 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:135 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:135 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:136 Bergtour.RaeumeEinsaetzeAuf	stimmt	111815 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:151 Bergtour.VerstecktDort	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	offen	in keinem Testspiel ausgeführt
-Leute	Berggruppe.Stand	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	2195 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
-Leute	Berggruppe.Stand	Notfall/BergtourNotfall.cs:326 Bergtour.InSicherheit	stimmt	13 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Teams/Begegnung.cs:177 Gemeinschaft.Trenne	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Teams/Begegnung.cs:187 Gemeinschaft.Trenne	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Berggruppe.Stand	Teams/Helfen.cs:93 Gemeinschaft.Aufbruch	stimmt	491 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/Expedition.cs:123 Expedition.Umstellen	stimmt	2 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionMorgen.cs:172 Expedition.Waehle	stimmt	11 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionNot.cs:68 Expedition.SchlepptSich	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:51 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:87 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:88 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:63 Expedition.Mach	stimmt	12029 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:74 Expedition.Bleibe	stimmt	1415 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:157 Expedition.Gang	stimmt	3241 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:158 Expedition.Gang	stimmt	3241 mal ausgeführt; Änderungen dieser Funktion: Flaschen
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:286 Expedition.Hinunter	stimmt	1225 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:294 Expedition.Hinunter	stimmt	1225 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:469 Expedition.AufEigeneFaust	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:497 Expedition.Raeume	stimmt	15 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionZelt.cs:37 Expedition.MitDemZelt	stimmt	25 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Wo	Leiten/Expeditionsteile.cs:116 Expeditionsteilnehmer.Laden [init]	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Wo	Leiten/SpielkernLeiten.cs:280 Spielkern.BeginneSuche	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/Expedition.cs:123 Expedition.Umstellen	stimmt	2 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionMorgen.cs:50 Expedition.Abschluss	stimmt	4482 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionMorgen.cs:172 Expedition.Waehle	stimmt	11 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:37 Expedition.FehltEiner	stimmt	4725 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:39 Expedition.FehltEiner	stimmt	4725 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:54 Expedition.SuchtNichtMehr	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:63 Expedition.HaeltFuerTot	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:68 Expedition.SchlepptSich	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:153 Expedition.LadeNot	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:51 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:62 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:87 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:88 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	offen	in keinem Testspiel ausgeführt
-Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionTag.cs:264 Expedition.OhneMeldung	stimmt	4278 mal ausgeführt; je Sorte vorher gleich nachher
-Flaschen	Aufruf.Ablegen	Seiten/Spiel/SpielkernTour.cs:70 Aufruf	offen	in keinem Testspiel ausgeführt
-Essen	Aufruf.Lege	Lager/Lager.cs:171 Aufruf	offen	in keinem Testspiel ausgeführt
-Essen	Aufruf.Nimm	Lager/Lager.cs:185 Aufruf	offen	in keinem Testspiel ausgeführt
-Essen	Aufruf.Nimm	Lager/Lager.cs:220 Aufruf	offen	in keinem Testspiel ausgeführt
-Flaschen	Aufruf.Ablegen	Leiten/ExpeditionWeg.cs:97 Aufruf	offen	in keinem Testspiel ausgeführt
-Essen	Aufruf.GibAn	Leiten/ExpeditionMorgen.cs:172 Aufruf	offen	in keinem Testspiel ausgeführt
-Flaschen	Aufruf.Lade	Leiten/ExpeditionTag.cs:153 Aufruf	offen	in keinem Testspiel ausgeführt
-Flaschen	Aufruf.Atme	Koerper/Koerperregeln.cs:251 Aufruf	offen	in keinem Testspiel ausgeführt
+Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck [init]	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Berggruppe.Medizin	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	stimmt	3 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:152 Bergtour.Versorge	stimmt	231 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Medizin	Berggruppe.Medizin	Notfall/BergtourNotfall.cs:539 Bergtour.LadeNot	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag [init]	stimmt	2269 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Abenteuergruppe.Medizin	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne [init]	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	579252 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:110 Abenteuer.Versorge	stimmt	356091 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerNot.cs:111 Abenteuer.Versorge	stimmt	356091 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Medizin	Abenteuergruppe.Medizin	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:28 Vorraete.Nimm [init]	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:31 Vorraete.Nimm	stimmt	307 mal ausgeführt; je Sorte vorher gleich nachher
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:43 Vorraete.Lege	stimmt	529 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Medizin
+Medizin	Vorraete.Medizin	Lager/Vorraete.cs:60 Vorraete.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/Abenteuer.cs:209 Abenteuer.Beginne	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerEntscheiden.cs:150 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:230 Abenteuer.ZeltPruefen	stimmt	356091 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Abenteuergruppe.Zelte	Abenteuer/AbenteuerTag.cs:231 Abenteuer.ZeltPruefen	stimmt	356091 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Lager._zelte	Lager/Lager.cs:78 Lager.Laden	stimmt	112 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Lager._zelte	Lager/Lager.cs:134 Lagerbuch.Baue	stimmt	1883 mal ausgeführt; Änderungen dieser Funktion: Zelte
+Zelte	Lager._zelte	Lager/Lager.cs:148 Lagerbuch.StelleZeltAuf	stimmt	1636 mal ausgeführt; Änderungen dieser Funktion: Zelte
+Zelte	Lager._zelte	Lager/Lager.cs:194 Lagerbuch.Flicke	stimmt	607 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Lager._zelte	Lager/Lager.cs:203 Lagerbuch.BaueAb	stimmt	3 mal ausgeführt; Änderungen dieser Funktion: Zelte
+Zelte	Lager._zelte	Lager/Lager.cs:220 Lagerbuch.Verliere	stimmt	108 mal ausgeführt; Änderungen dieser Funktion: Zelte
+Zelte	Lager._zelte	Lager/Lager.cs:267 Lagerbuch.HoleNach	stimmt	130916 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Lager._zelte	Lager/Lager.cs:268 Lagerbuch.HoleNach	stimmt	130916 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:359 Expeditionskarte.Platzgefahr	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:364 Expeditionskarte.Platzgefahr	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:375 Expeditionskarte.Zeltfelder	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Zelte	Expeditionskarte._zelte	Leiten/Expeditionskarte.cs:375 Expeditionskarte.Zeltfelder	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Zelte	Berggruppe.ZeltDabei	Entscheiden/Berggruppe.cs:94 Berggruppe.Zelt	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Zelte	Berggruppe.ZeltDabei	Entscheiden/BergtourEntscheiden.cs:529 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Zelte	Berggruppe.ZeltDabei	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	stimmt	3 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Zelte	Berggruppe.ZeltDabei	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Entscheiden/BergtourEntscheiden.cs:530 Bergtour.Spalte [init]	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Entscheiden/BergtourSpeicher.cs:104 Bergtour.LadeGruppe [init]	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:98 Bergtour.GehHin [init]	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck [init]	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	stimmt	3 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Funk_Kamele_Wasser_Traeger	Berggruppe.Funk	Seiten/Spiel/SpielkernTour.cs:72 Spielkern.StelleGruppe [init]	stimmt	789 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag [init]	stimmt	2269 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne [init]	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Funk	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:168 Abenteuer.KameleFuer	stimmt	1026 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	2269 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	579252 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerGefahren.cs:129 Abenteuer.KameleDursten	stimmt	356018 mal ausgeführt; Änderungen dieser Funktion: Kamele
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Kamele	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:164 Abenteuer.FuelleWasser	stimmt	18089 mal ausgeführt; Änderungen dieser Funktion: Wasser
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/Abenteuer.cs:164 Abenteuer.FuelleWasser	stimmt	18089 mal ausgeführt; Änderungen dieser Funktion: Wasser
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerEntscheiden.cs:149 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerGefahren.cs:95 Abenteuer.Begegnung	stimmt	579252 mal ausgeführt; Änderungen dieser Funktion: Essen, Kamele, Medizin, Wasser
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerSpeicher.cs:51 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Funk_Kamele_Wasser_Traeger	Abenteuergruppe.Wasser	Abenteuer/AbenteuerTag.cs:199 Abenteuer.Abend	stimmt	356091 mal ausgeführt; Änderungen dieser Funktion: Wasser
+Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:202 Marsch.Lass	stimmt	4 mal ausgeführt; Änderungen dieser Funktion: Traeger_Tiere
+Funk_Kamele_Wasser_Traeger	Marsch.Traeger	Leiten/Marsch.cs:237 Marsch.Nach	stimmt	4 mal ausgeführt; Änderungen dieser Funktion: Traeger_Tiere
+Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:177 Abenteuer.Packvorschlag	stimmt	2269 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Leute	Abenteuer/Abenteuer.cs:208 Abenteuer.Beginne	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Leute	Abenteuer/AbenteuerSpeicher.cs:52 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:60 Bergtour.NimmMit	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:66 Bergtour.Entlasse	stimmt	13 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Entscheiden/BergtourAndere.cs:72 Bergtour.GehtMit	stimmt	10 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:535 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Entscheiden/BergtourEntscheiden.cs:535 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Entscheiden/BergtourSpeicher.cs:105 Bergtour.LadeGruppe	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Leiten/SpielkernLeiten.cs:218 Spielkern.BeginneEtappe	stimmt	5742 mal ausgeführt; Änderungen dieser Funktion: Funk, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Leiten/SpielkernSpaehen.cs:24 Spielkern.BeginneErkundung	stimmt	1 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:99 Bergtour.GehHin	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	stimmt	6 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	stimmt	41 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	stimmt	41 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Notfall/BergtourEinsatz.cs:214 Bergtour.Uebernimm	stimmt	3 mal ausgeführt; Änderungen dieser Funktion: Medizin
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:271 Bergtour.KommenHelfer	stimmt	4323 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	4323 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	4323 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Leute	Berggruppe.Leute	Notfall/BergtourNotfall.cs:291 Bergtour.AusDerTour	stimmt	100 mal ausgeführt; Änderungen dieser Funktion: Funk
+Leute	Berggruppe.Leute	Seiten/Spiel/SpielkernTour.cs:72 Spielkern.StelleGruppe	stimmt	789 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Seiten/Spiel/SpielwerteTour.cs:63 Spielwerte.TraegerMit	stimmt	313 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Teams/Begegnung.cs:185 Gemeinschaft.Trenne	stimmt	19 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Leute	Teams/SpielkernTeams.cs:100 Spielkern.Gruppe	stimmt	5444 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Seilschaft.Leute	Entscheiden/BergtourGehen.cs:41 Bergtour.Gehe	stimmt	164178 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Seilschaft.Leute	Entscheiden/BergtourSpeicher.cs:126 Bergtour.LadeGruppe	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition.Leute	Leiten/Expedition.cs:83 Expedition.ctor [ctor]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Leute	Expedition.Leute	Leiten/ExpeditionMorgen.cs:341 Expedition.Laden	stimmt	74 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Marsch.Leute	Leiten/Marsch.cs:96 Marsch.ctor [ctor]	stimmt	von Hand nachgestellt und nachgezählt (spiel/redproto7/ergebnisse/konstrukt.txt)
+Leute	Expedition._tote	Leiten/ExpeditionMorgen.cs:75 Expedition.Beraten	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition._tote	Leiten/ExpeditionMorgen.cs:130 Expedition.NachUnglueck	stimmt	320 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition._tote	Leiten/ExpeditionNot.cs:52 Expedition.Bekannt	stimmt	35 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition._tote	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	stimmt	3 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition._tote	Leiten/ExpeditionTag.cs:273 Expedition.StarbAufDerEtappe	stimmt	13064 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expedition._tote	Leiten/ExpeditionTag.cs:281 Expedition.Tot	stimmt	324 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerEntscheiden.cs:148 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	164 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Tote	Abenteuer/AbenteuerSpeicher.cs:53 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.Vermisste	Entscheiden/BergtourSpeicher.cs:94 Bergtour.Laden	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.Vermisste	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	stimmt	6 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	stimmt	188 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Verschollene._alle	Notfall/Verschollene.cs:91 Verschollene.Dazu	stimmt	188 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Verschollene._alle	Notfall/Verschollene.cs:119 Verschollene.Laden	stimmt	578 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Zusammenhalt._tote	Leiten/Zusammenhalt.cs:21 Zusammenhalt.NeuerToter	stimmt	14 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Zusammenhalt._tote	Leiten/Zusammenhalt.cs:49 Zusammenhalt.Laden	stimmt	288 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.Gruppen	Entscheiden/Bergtour.cs:83 Bergtour.Beginne	stimmt	6740 mal ausgeführt; Änderungen dieser Funktion: Essen, Flaschen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin, Zelte
+Leute	Bergtour.Gruppen	Entscheiden/BergtourAndere.cs:52 Bergtour.Weiter	stimmt	16 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Bergtour.Gruppen	Entscheiden/BergtourEntscheiden.cs:538 Bergtour.Spalte	stimmt	531 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.Gruppen	Entscheiden/BergtourSpeicher.cs:95 Bergtour.Laden	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.Gruppen	Notfall/BergtourEinsatz.cs:149 Bergtour.VerstecktDort	stimmt	6 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Abenteuer.Gruppen	Abenteuer/Abenteuer.cs:210 Abenteuer.Beginne	stimmt	10729 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuer.Gruppen	Abenteuer/AbenteuerEntscheiden.cs:153 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuer.Gruppen	Abenteuer/AbenteuerSpeicher.cs:54 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerEntscheiden.cs:151 Abenteuer.Trenne	stimmt	262 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:35 Abenteuer.Not	stimmt	367552 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:35 Abenteuer.Not	stimmt	367552 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:53 Abenteuer.Not	stimmt	367552 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:61 Abenteuer.Not	stimmt	367552 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	164 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.Mitgenommen	Abenteuer/AbenteuerSpeicher.cs:53 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Geborgen	Notfall/BergtourNotfall.cs:51 Bergtour.NotfallSchritt	stimmt	182792 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Geborgen	Notfall/BergtourNotfall.cs:539 Bergtour.LadeNot	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.GefundenVonUns	Entscheiden/BergtourSpeicher.cs:94 Bergtour.Laden	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Bergtour.GefundenVonUns	Notfall/BergtourEinsatz.cs:165 Bergtour.SuchtUnterwegs	stimmt	41 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:72 Abenteuer.InDieSpalte	stimmt	64 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:89 Abenteuer.Berge	stimmt	154 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:97 Abenteuer.Berge	stimmt	154 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerNot.cs:117 Abenteuer.Gestorben	stimmt	164 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerSpeicher.cs:54 Abenteuer.Laden	stimmt	60 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Abenteuergruppe.InSpalte	Abenteuer/AbenteuerTag.cs:60 Abenteuer.Frueh	stimmt	355903 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:148 Bergtour.Mach	stimmt	182907 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:153 Bergtour.Mach	stimmt	182907 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:223 Bergtour.Hilfe	stimmt	224 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:233 Bergtour.Angekommen	stimmt	6372 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:236 Bergtour.Angekommen	stimmt	6372 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/Bergtour.cs:237 Bergtour.Angekommen	stimmt	6372 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:52 Bergtour.Weiter	stimmt	16 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:66 Bergtour.Entlasse	stimmt	13 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Stand	Entscheiden/BergtourAndere.cs:72 Bergtour.GehtMit	stimmt	10 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/BergtourEntscheiden.cs:288 Bergtour.Entscheide	stimmt	30433 mal ausgeführt; Änderungen dieser Funktion: Essen, Fixseile, Flaschen, Material_kg, Medizin, Zelte
+Leute	Berggruppe.Stand	Entscheiden/BergtourEntscheiden.cs:582 Bergtour.Fuehre	stimmt	29644 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Entscheiden/BergtourSpeicher.cs:112 Bergtour.LadeGruppe	stimmt	175 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:100 Bergtour.GehHin	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:100 Bergtour.GehHin	stimmt	15 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden, Medizin
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:110 Bergtour.KommtAn	stimmt	15 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:115 Bergtour.WiederZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:120 Bergtour.GehZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:123 Bergtour.GehZurueck	stimmt	2 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:130 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:133 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:133 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:135 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:135 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:136 Bergtour.RaeumeEinsaetzeAuf	stimmt	365819 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:151 Bergtour.VerstecktDort	stimmt	6 mal ausgeführt; Änderungen dieser Funktion: Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	stimmt	41 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourEinsatz.cs:171 Bergtour.SuchtUnterwegs	stimmt	41 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Notfall/BergtourNotfall.cs:283 Bergtour.KommenHelfer	stimmt	4323 mal ausgeführt; Änderungen dieser Funktion: Essen, Last_kg, Leute_Tour, Leute_Tour_verschieden
+Leute	Berggruppe.Stand	Notfall/BergtourNotfall.cs:326 Bergtour.InSicherheit	stimmt	29 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Teams/Begegnung.cs:177 Gemeinschaft.Trenne	stimmt	19 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Teams/Begegnung.cs:187 Gemeinschaft.Trenne	stimmt	19 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Berggruppe.Stand	Teams/Helfen.cs:93 Gemeinschaft.Aufbruch	stimmt	1151 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/Expedition.cs:123 Expedition.Umstellen	stimmt	4 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionMorgen.cs:172 Expedition.Waehle	stimmt	141 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	stimmt	3 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionNot.cs:68 Expedition.SchlepptSich	stimmt	8 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:51 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:87 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:88 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:63 Expedition.Mach	stimmt	103497 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:74 Expedition.Bleibe	stimmt	17145 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:157 Expedition.Gang	stimmt	40097 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:158 Expedition.Gang	stimmt	40097 mal ausgeführt; Änderungen dieser Funktion: Flaschen
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:286 Expedition.Hinunter	stimmt	14035 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:294 Expedition.Hinunter	stimmt	14035 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:469 Expedition.AufEigeneFaust	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionTag.cs:497 Expedition.Raeume	stimmt	153 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/ExpeditionZelt.cs:37 Expedition.MitDemZelt	stimmt	66 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/Expeditionsteile.cs:116 Expeditionsteilnehmer.Laden [init]	stimmt	500 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Wo	Leiten/SpielkernLeiten.cs:280 Spielkern.BeginneSuche	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/Expedition.cs:123 Expedition.Umstellen	stimmt	4 mal ausgeführt; Änderungen dieser Funktion: Essen, Material_kg
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionMorgen.cs:50 Expedition.Abschluss	stimmt	20236 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionMorgen.cs:172 Expedition.Waehle	stimmt	141 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:37 Expedition.FehltEiner	stimmt	54868 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:39 Expedition.FehltEiner	stimmt	54868 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:54 Expedition.SuchtNichtMehr	stimmt	5 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:59 Expedition.IstZurueck	stimmt	3 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:63 Expedition.HaeltFuerTot	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:68 Expedition.SchlepptSich	stimmt	8 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionNot.cs:153 Expedition.LadeNot	stimmt	74 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:51 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:62 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:66 Expedition.SucheVermisste	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:87 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:88 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:93 Expedition.BringtHinunter	stimmt	28 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionSuche.cs:117 Expedition.NachDerSuche	stimmt	6 mal ausgeführt; je Sorte vorher gleich nachher
+Leute	Expeditionsteilnehmer.Vermisst	Leiten/ExpeditionTag.cs:264 Expedition.OhneMeldung	stimmt	19660 mal ausgeführt; je Sorte vorher gleich nachher
+Flaschen	Aufruf.Ablegen	Seiten/Spiel/SpielkernTour.cs:70 Aufruf	stimmt	Aufruf in Spielkern.StelleGruppe, 789 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Essen	Aufruf.Lege	Lager/Lager.cs:171 Aufruf	stimmt	Aufruf in Lagerbuch.LegeAb, 528 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Essen	Aufruf.Nimm	Lager/Lager.cs:185 Aufruf	stimmt	Aufruf in Lagerbuch.Iss, 366 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Essen	Aufruf.Nimm	Lager/Lager.cs:220 Aufruf	stimmt	Aufruf in Lagerbuch.Verliere, 108 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Flaschen	Aufruf.Ablegen	Leiten/ExpeditionWeg.cs:97 Aufruf	stimmt	Aufruf in Expedition.Leere, 408655 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Essen	Aufruf.GibAn	Leiten/ExpeditionMorgen.cs:172 Aufruf	stimmt	Aufruf in Expedition.Waehle, 141 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Flaschen	Aufruf.Lade	Leiten/ExpeditionTag.cs:153 Aufruf	stimmt	Aufruf in Expedition.Gang, 40097 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch
+Flaschen	Aufruf.Atme	Koerper/Koerperregeln.cs:251 Aufruf	stimmt	Aufruf in Koerperregeln.Atme, 188312 mal gelaufen; Verschieben zwischen Körper und Lager bzw. Verbrauch

@@ -1,0 +1,18 @@
+stimmt	Expedition.ctor	Spiel 0: Material 512.85 = 1,5 x Bedarf 512.85, Essen 2600 für 25 Leute, Medizin 25, niemand doppelt
+stimmt	Expedition.Gipfelhoehe (Flaschen beim Anlegen)	Spiel 0: Bedarf 63.2 Flaschen, gekauft 74
+stimmt	Expedition.SetzeReserve	Spiel 0: Knapp 2200, MitSpielraum 3000, Normal 2600, Knapp 2200; hin und zurück bleibt 2200
+stimmt	Expedition.Nachfuellen	Spiel 0: 0 wird 512.85, zweimal bleibt 512.85
+stimmt	Expedition.Verliere	Spiel 0: 0 kg ändert nichts; 30 kg: Essen 2200 auf 2175.67, Material 512.85 auf 507.18 (gleicher Anteil); alles weg: 0 und 0
+stimmt	Expedition.GehHeim	Spiel 0: Essen 100, Weg 18 Tage: geht, danach 82
+stimmt	Expedition.GehHeim	Spiel 0: Essen 18, Weg 18 Tage: geht, danach 0
+stimmt	Expedition.GehHeim	Spiel 0: Essen 1, Weg 18 Tage: geht nicht (ZuWenigEssen), danach 1
+stimmt	Expedition.GehHeim	Spiel 0: Essen 0, Weg 18 Tage: geht nicht (ZuWenigEssen), danach 0
+stimmt	Sauerstoff.LeereWeg	0, 1,5, fast 0, 4, 1 wird 1.5, 4, 1
+stimmt	Spielwerte.GibWeiter	1056 Versuche, 63 mal ging etwas weiter, Gewicht und Stückzahl aller zusammen gleich
+stimmt	Marsch.ctor	8 Leute, 150 Träger, 360 Essen, 0 Tiere gewünscht: 8 Leute, 150 Träger, 360 Essen, 0 Tiere
+stimmt	Marsch.ctor	8 Leute, 1 Träger, 1 Essen, 0 Tiere gewünscht: 8 Leute, 1 Träger, 1 Essen, 0 Tiere
+stimmt	Marsch.ctor	8 Leute, 0 Träger, 0 Essen, 0 Tiere gewünscht: 8 Leute, 0 Träger, 0 Essen, 0 Tiere
+stimmt	Marsch.ctor	8 Leute, 20 Träger, 40 Essen, 50 Tiere gewünscht: 8 Leute, 20 Träger, 40 Essen, 20 Tiere
+stimmt	Expeditionskarte.Platzgefahr und Zeltfelder	5 Karten, 5 stimmen: je Stelle höchstens ein Zelt, leeren, wieder einsetzen, ohne Gefahrenwert keine. Zuletzt Spiel 7: 52 Zelte neben der Linie
+stimmt	Bergtour.NimmMit	20 Lagen, 20 mal dieselben Leute. Spiel 101: 3 vorher, 3 nachher
+stimmt	Berggruppe.Zelt	Zelt beim Anlegen ja und nein kommt so an

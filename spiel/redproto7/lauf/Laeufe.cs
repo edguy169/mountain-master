@@ -133,4 +133,15 @@ public static class Laeufe
         }
         halt(k, "szenen:ende");
     }
+
+    /// <summary>Der Anmarsch zu Fuß mit seinen Fragen (nach MarschTests).</summary>
+    public static void Anmarsch(int nr, Action<Spielkern, string> halt)
+    {
+        using var k = Neu(nr + 1); k.Betrete(MountainMaster.Tests.Ort.Eiger); k.BaueWelt(1963, nr + 1);
+        var l = MarschTests.Leute(k, 2 + nr % 7, spieler: nr % 2 == 0 ? 0 : -1, koennen: 3 + nr % 4); var weg = k.Marschregeln.Weg(nr % 2 == 0 ? "K2" : "Everest Süd", 1963, unruhig: true)!;
+        var m = k.BeginneAnmarsch(weg, l, l[0].Nummer, new DateOnly(1963, 5, 1), nr % 5 == 0 ? 1 : 20 + nr % 3 * 100, nr % 7 == 0 ? 30 : 6 * 60, tiere: weg.Tier == MountainMaster.Kern.Leiten.Tragtier.Keins ? 0 : nr % 9);
+        halt(k, "marsch:start"); int n = 0;
+        while (!m.Angekommen && n++ < 200) { if (m.Frage is { } f) { halt(k, "marsch:frage"); k.BeantworteMarschfrage(f.Wahlen[(n + nr) % f.Wahlen.Count]); } else k.MarschBisEtwasPassiert(); halt(k, "marsch"); }
+        halt(k, "marsch:ende");
+    }
 }

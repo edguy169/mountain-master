@@ -35,8 +35,8 @@ public static class Verstelle
         if (t == typeof(float)) { float a = (float)v; yield return float.IsFinite(a) ? a * 1.37f + 0.125f : 1.5f; yield break; }
         if (t == typeof(string)) { if (v is string s && s.Length > 0) { yield return s + "_x"; yield return ""; } else yield return "x"; yield break; }
         if (t.IsEnum) { var alle = Enum.GetValues(t); foreach (var x in alle) if (!Equals(x, v)) yield return x; yield break; }
-        if (t == typeof(DateOnly)) { var a = (DateOnly)v; yield return a == default ? new DateOnly(1975, 5, 5) : a.AddDays(3); yield break; }
-        if (t == typeof(DateTime)) { var a = (DateTime)v; yield return a == default ? new DateTime(1975, 5, 5, 13, 17, 0) : a.AddHours(3.5); yield break; }
+        if (t == typeof(DateOnly)) { var a = (DateOnly)v; yield return a == default || a.Year > 9000 ? new DateOnly(1975, 5, 5) : a.AddDays(3); yield break; }
+        if (t == typeof(DateTime)) { var a = (DateTime)v; yield return a == default || a.Year > 9000 ? new DateTime(1975, 5, 5, 13, 17, 0) : a.AddHours(3.5); yield break; }
         if (t == typeof(TimeSpan)) { yield return ((TimeSpan)v).Add(TimeSpan.FromHours(1.5)); yield break; }
         if (Struktur(t) && v != null && tiefe < 3)
         {
@@ -186,10 +186,11 @@ public static class Verstelle
                     case "expedition": Laeufe.Expedition(i, Halt); break;
                     case "szenen": Laeufe.Szenen(i, Halt); break;
                     case "kindheit": Kindheit.Lauf(i, Halt); break;
+                    case "marsch": Laeufe.Anmarsch(i, Halt); break;
                 }
             }
             catch (OperationCanceledException) { }
-            catch (Exception ex) { Console.WriteLine($"Spiel {art} {i} abgebrochen: {ex.GetType().Name}: {Graph.Kurz(ex.Message, 300)} {Graph.Kurz(ex.StackTrace, 500)}"); }
+            catch (Exception ex) { Console.WriteLine($"Spiel {art} {i} abgebrochen: {ex.GetType().Name}: {Graph.Kurz(ex.Message, 300)} {string.Join(" < ", new System.Diagnostics.StackTrace(ex, true).GetFrames().Take(10).Select(f => f.GetMethod()?.DeclaringType?.Name + "." + f.GetMethod()?.Name + ":" + f.GetFileLineNumber()))}"); }
             Schreibe();
         }
         void Schreibe()
