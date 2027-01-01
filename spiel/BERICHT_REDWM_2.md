@@ -31,11 +31,21 @@ Bauen: `cd spiel/redwm/b && ./bauen.sh`, ausführen aus dem Wurzelordner mit `MM
 ### 2.4 (B) Lawinenfolgen sind gebaut und bei fernen Touren nie angeschlossen
 - Art 26. Beschrieben und nachgestellt als 4.6 im Bericht von Prüfer 4.
 
+### 2.5 (B) Viele selbst getroffene Annahmen sind eingeschaltet und stehen in keiner Liste offener Punkte
+- Art 19. In `spiel/kern/Karriere` stehen 161 Stellen „ANNAHME“. Alle sind fest eingebaut, also an. Die vollständige Liste liegt in `spiel/redwm/b/annahmen.txt`.
+- Nachstellen: `grep -rn ANNAHME spiel/kern/Karriere` und `spiel/ZAHLEN_OFFEN.md` ansehen.
+- Erwartet (Protokoll 19): jede mit Stand und Entscheidung. Bekommen: `ZAHLEN_OFFEN.md` führt aus dem World Mode nur Punkte aus Expeditionen und Ereignissen. Aus Geld (45 Annahmen), Planung, Ruhm, Leute, Fern und Zeit steht dort keine. Ob sie in den Berichten der Programmierer als Frage liegen, habe ich nicht geprüft.
+- Drei davon behandeln die eigene Figur anders oder widersprechen dem Konzept:
+  - Firmentage zählen nur beim Spieler, alle anderen „machen sie“, ohne Tage im Kalender (`Geld/GeldGeber.cs:341`). Das Konzept sagt: Die Tage legt man in den Kalender, wer sie nicht macht, verliert den Vertrag. (Gelesen, nicht nachgestellt.)
+  - Wer im Hintergrund auf eine große Expedition in der Nähe des Spielers geht, lernt nichts (`Zeit/ZeitthemaBerg.cs:152`).
+  - Flicken kostet nichts, ein Bild 10 M (`Geld/GeldAusruestung.cs:105` und `:269`), Preise ohne Entscheidung.
+- Vorschlag (Entscheidung nötig): eine gemeinsame Liste aller Annahmen mit Ja oder Nein je Zeile.
+
 ## Arten
 | Art | Stand |
 |---|---|
 | 5 stilles Ausweichen | in Arbeit, Zählläufe laufen |
 | 18 harte Sperre | offen |
-| 19 Annahmen und Schalter | in Arbeit, 161 Stellen „ANNAHME“ in Karriere |
+| 19 Annahmen und Schalter | 161 Stellen gelistet, 1 Fund |
 | 26 nie angeschlossen | in Arbeit, 4 Funde |
 | 32 zwei Regeln widersprechen sich | offen |
