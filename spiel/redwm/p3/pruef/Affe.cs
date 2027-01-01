@@ -43,7 +43,7 @@ public static class Affe
             int w = r.Next(100);
             if (w < 3) Tu("absagen", () => k.Fahrten.SageAb(f, Platzgrund.Abgesagt));
             else if (w < 6) Tu("aussteigen", () => k.Fahrten.Heraus(f, ich, Ausfallgrund.Abgesagt));
-            else if (w < 9) Tu("verschieben", () => k.Fahrten.Verschiebe(f, k.Heute.AddDays(r.Next(1, 200))));
+            else if (w < 9) Tu("verschieben", () => k.Fahrten.Verschiebe(f, (Start.Opt("--nur-spaeter") != null ? f.Abreise : k.Heute).AddDays(r.Next(1, 200))));
             else if (w < 11) Tu("einjahr", () => k.Planung.VerschiebeUmEinJahr(f.Nr));
             else if (w < 14 && bekannte.Length > 0) Tu("dazu", () => k.Fahrten.Dazu(f, Aus(r, bekannte)));
             else if (w < 17 && f.Leute.Count > 1) Tu("heraus", () => k.Fahrten.Heraus(f, Aus(r, f.Leute.Where(x => x != ich).ToArray()), Ausfallgrund.Abgesagt));

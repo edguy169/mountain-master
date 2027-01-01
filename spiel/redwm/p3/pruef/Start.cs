@@ -16,6 +16,14 @@ public static class Start
             case "welt": Lauf.Welt(); break;
             case "frist": Frist.Lauf(); break;
             case "orga": Orga.Lauf(); break;
+            case "urlaub": Urlaub.Lauf(); break;
+            case "ende": Ende.Lauf(); break;
+            case "erbe": Erbe.Lauf(); break;
+            case "kind": Kind.Lauf(); break;
+            case "laden": Laden.Lauf(); break;
+            case "tote": Tote.Lauf(); break;
+            case "naht": Naht.Lauf(); break;
+            case "umzug": Umzug.Lauf(); break;
             case "nachfolge": Nachfolge.Lauf(); break;
             default: Console.WriteLine("welt"); return 2;
         }

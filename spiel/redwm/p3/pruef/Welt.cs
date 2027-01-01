@@ -16,7 +16,7 @@ public sealed class FragSeiten : SeitenPlatzhalter
 
 public static class Bau
 {
-    public static readonly Themenwahl Wahl = Themenwahl.Echt.Statt("seiten", () => new FragSeiten());
+    public static Themenwahl Wahl = Themenwahl.Echt.Statt("seiten", () => new FragSeiten());
     public static readonly string[] Leben = { "jung", "profi", "alt", "frau", "familie", "leiter", "zufall", "reich" };
     public static Karrierewelt Neu(long saat, int leute, string leben, bool fragt = true)
     {
