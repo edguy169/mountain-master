@@ -135,6 +135,10 @@ Auf der Seite am Berg bleibt von „Saburo“ nur „S“ (Durchlauf Startzahl 2
 ![](redproto9/bilder/F19_name_nur_S.jpg)
 ![](redproto9/bilder/F19_allein_nur_R.jpg)
 
+Auch auf der Seite eines Abenteuers wird aus „Donald“ ein „Do...“, weil „frostbitten toes“ daneben steht.
+
+![](redproto9/bilder/F19_name_nur_Do.jpg)
+
 ### 20. „Damit fühle ich mich wohl.“ unter fast jeder Antwort (C)
 Auch unter „Rufen und Zeichen geben“ im Notfall. Bild siehe Fund 5.
 
@@ -302,6 +306,10 @@ Dasselbe bei El Capitan mit eigener Linie und bei Mount Bursik auf Deutsch („E
 ![](redproto9/bilder/F43_gipfel_in_ueberschrift.jpg)
 ![](redproto9/bilder/F43_berg_name_und_ende_der_route.jpg)
 
+Auf der Seite Expedition läuft bei einem langen Routennamen die Höhenlinie der Zeichnung durch die Überschrift (Cerro Kishtwar, Northwest Face).
+
+![](redproto9/bilder/F43_routenname_ueber_hoehenbild.jpg)
+
 ### 44. Planung zeigt acht Gesichter für neun Leute und bei den Rollen ein Gesicht ohne Wort (C)
 Startzahl 1, Mount Everest mit neun Leuten, Seite Planung. Bei „Who“ stehen neun Namen und acht Gesichter. Bei „Roles“ steht nur ein Gesicht, ohne Namen und ohne Rolle. Wer was ist, sieht man erst nach „Change“.
 Vorschlag ist, bei den Rollen „Name, Rolle“ zu schreiben und bei mehr als acht Leuten „und weitere“ hinter die Gesichter zu setzen.
@@ -318,7 +326,7 @@ Ursache offen.
 
 ### 46. Ein langer Routenname ragt aus seinem Kasten (C)
 Seite Team, Auswahl der Route für ein zweites Team (Piz Bernina). Der Name läuft über drei Zeilen und steht oben und unten über den Rand des Kastens hinaus.
-Erwartet war, dass der Kasten mitwächst oder der Name kleiner wird.
+Erwartet war, dass der Kasten mitwächst oder der Name kleiner wird. Dasselbe bei „Route of the First Ascent: North Flank and West Ridge“ (Puncak Trikora).
 
 ![](redproto9/bilder/F46_routenname_aus_kasten.jpg)
 
