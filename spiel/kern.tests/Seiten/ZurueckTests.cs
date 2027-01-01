@@ -19,7 +19,7 @@ public static class ZurueckTests
             if (hier == "bericht" || hier == "expedition" && Knoepfe(t).Contains("Go home")) return hier;
             if (hier == "frage") t.Klick("antwort", ("nr", 0));
             else if (hier == "expedition") { if (!Druecke(t, Knoepfe(t).FirstOrDefault(k => k != "Open the plan" && k != "Change the route") ?? "") && t.Werte["kann_vorspulen"]?.GetValue<bool>() == true) t.Klick("vorspulen", ("wie", "tag")); }
-            else if (hier == "berg") { var w = t.Werte["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToList(); var go = w.FirstOrDefault(x => x!["name"]!.GetValue<string>() == "Go on") ?? w.First(); t.Klick("wahl", ("nr", go!["nr"]!.DeepClone())); }
+            else if (hier == "berg") { var w = t.Werte["wahl"]!.AsArray().Where(x => x!["geht"]!.GetValue<bool>()).ToList(); var go = w.FirstOrDefault(x => x!["name"]!.GetValue<string>() is "Go on" or "Keep going down") ?? w.First(); t.Klick("wahl", ("nr", go!["nr"]!.DeepClone())); }
             else return hier;
         }
         return "kein Ende";

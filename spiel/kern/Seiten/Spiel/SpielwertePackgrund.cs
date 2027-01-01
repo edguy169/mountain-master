@@ -44,19 +44,29 @@ public sealed partial class Spielwerte
     /// <summary>Was für jedes Lager im Basislager bereitliegt, nach dem Plan des Leiters. Leer ohne Lager.</summary>
     private JsonArray Lagerbedarf()
     {
-        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _lager = v?.Plan.Bedarf.Select((b, i) => (v.Karte.Feld(i + 1), v.Plan.Hoehen[i], b)).ToArray() ?? Array.Empty<(int, double, Lagerbedarf)>(); }
-        int leute = _z.Teams[0].Leute.Count; return Liste(_lager.Select((q, i) =>
+        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _plan = v?.Plan; _lager = v?.Plan.Bedarf.Select((b, i) => (v.Karte.Feld(i + 1), v.Plan.Hoehen[i], b)).ToArray() ?? Array.Empty<(int, double, Lagerbedarf)>(); }
+        return Liste(_lager.Select((q, i) =>
         {
-            var b = q.Bedarf; var was = new List<string>(); if (b.MaterialKg >= .5) was.Add(T("seite.pack_material", ("kg", Fmt.Zahl(Math.Round(b.MaterialKg))))); if (b.Rationen >= 1) was.Add(T("seite.pack_essen", ("tage", Tage((int)Math.Ceiling(b.Rationen / leute))))); if (b.Flaschen >= 1) was.Add(T("seite.pack_flaschen", ("zahl", Fmt.Zahl(Math.Round(b.Flaschen)))));
+            var b = q.Bedarf; var was = new List<string>(); if (b.MaterialKg >= .5) was.Add(T("seite.pack_material", ("kg", Fmt.Zahl(Math.Round(b.MaterialKg))))); if (b.Rationen >= 1) was.Add(T("seite.abend_essen", ("zahl", Fmt.Zahl(Math.Ceiling(b.Rationen))))); if (b.Flaschen >= 1) was.Add(T(_plan is { Flaschen: false } ? "seite.pack_notflaschen" : "seite.pack_flaschen", ("zahl", Fmt.Zahl(Math.Round(b.Flaschen)))));
             return (JsonNode?)new JsonObject { ["name"] = T("seite.spiel_lager", ("nr", i + 1)) + ", " + Lagerwo(q.Feld, q.Hoehe), ["was"] = was.Count == 0 ? T("seite.pack_zelt_mit") : string.Join(", ", was) };
         }));
     }
     /// <summary>Nur die Plätze, keine fertigen Namen, sonst blieben sie nach dem Umstellen in den alten Einheiten stehen (FIX-14, Fund 61).</summary>
-    private IReadOnlyList<(int Feld, double Hoehe, Lagerbedarf Bedarf)> _lager = Array.Empty<(int, double, Lagerbedarf)>(); private string? _lagerFuer;
-    /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Für die Hochträger, die erst mit dem Losgehen angeheuert werden, stehen so lange andere da, sonst käme ein anderer Plan heraus als auf der Karte (FIX-13, Fund 93).</summary>
+    private IReadOnlyList<(int Feld, double Hoehe, Lagerbedarf Bedarf)> _lager = Array.Empty<(int, double, Lagerbedarf)>(); private string? _lagerFuer; private Leiten.Expeditionsplan? _plan;
+    /// <summary>
+    /// Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Gerechnet wird wie beim Losgehen, mit denselben Hochträgern, demselben Leiter und dem, was der Spieler zu den Flaschen gewählt hat (RED Prototyp 66 und 85).
+    /// </summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {
-        var leute = Gepackt().Select(p => _kern.MitgliedMit(p, false)).ToList(); var linie = _kern.Ansicht.LinieAus(Planlinie); if (_z.Hochtraeger <= 0 || !MitTraegern) return _kern.PlaneExpedition(leute[0].Nummer, leute, new HashSet<int>(), linie, Anfang, _z.Flaschen);
-        var wurf = _kern.Wuerfel.Zustand; try { var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), _kern.Gelaende!.Z[linie.Start], Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel) ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)); leute.AddRange(ht); return _kern.PlaneExpedition(leute[0].Nummer, leute, ht.Select(h => h.Nummer).ToHashSet(), linie, Anfang, _z.Flaschen); } finally { _kern.EntlasseHochtraeger(); _kern.Wuerfel.SetzeZustand(wurf); }
+        var packs = Gepackt(); var linie = _kern.Ansicht.LinieAus(Planlinie); return _kern.NurGerechnet("packprobe|" + Packschluessel, () =>
+        {
+            _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
+            int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : leute.Any(l => l.Nummer == Ichnummer) ? Ichnummer : leute[0].Nummer; var wem = MeineFahrt is { } f ? Kw!.Expeditionen.GehoertWem(f.Nr) : Leiten.Traegerschaft.Freunde;
+            if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, _z.Flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber) is not { } v) return null;
+            return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Math.Clamp((int)Math.Ceiling(v.Plan.Tage * 1.5), 14, 90), wem) };
+        });
     }
+    private int Ichnummer => _t.Laeuft && _t.Ich > 0 ? _t.Ich : _z.Teams[0].Leute[0];
+    /// <summary>Die Hochträger, die mitkommen. Es sind beim Packen und beim Losgehen dieselben, sonst stünden die Lager danach woanders.</summary>
+    private List<Entscheiden.Mitglied> Heuere(int start, DateOnly tag, string? seite) => _z.Hochtraeger <= 0 || !MitTraegern ? new() : _kern.MitWurf($"hochtraeger|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{_z.Hochtraeger}|{string.Join(',', _z.Teams[0].Leute)}", () => _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), _kern.Gelaende!.Z[start], tag, seite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)));
 }

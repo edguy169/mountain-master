@@ -25,7 +25,7 @@ public sealed partial class Spielwerte
             Tagesgrund.Sturm when !Stuermt(Ex!.Lager[Math.Clamp(Mich2(Ex).Wo, 0, Ex.Letztes)].Feld, Tourtag) => T("seite.grund_schlechtes_wetter", ("lager", Ortsziel(Math.Min(Ex.Letztes + 1, Mich2(Ex).Wo + 1))), ("was", T("seite.wetter_ursache_oben"))),
             _ => T(schluessel, ("lager", wo)),
         };
-        if (b.Grund is Tagesgrund.Sturm or Tagesgrund.SchlechtesWetter or Tagesgrund.Pause or Tagesgrund.ZuGefaehrlich or Tagesgrund.Muede) text += " " + (b.Bis is { } bis ? T("seite.grund_bis", ("tag", Fmt.TagMonat(bis))) : T("seite.grund_bis_offen")); if (b.Grund == Tagesgrund.Gipfelwetter) text += " " + (b.Bis is { } tag ? T("seite.grund_fenster", ("tag", Fmt.TagMonat(tag))) : T("seite.grund_kein_fenster")); return text;
+        if (b.Grund is Tagesgrund.Sturm or Tagesgrund.SchlechtesWetter or Tagesgrund.Pause or Tagesgrund.ZuGefaehrlich or Tagesgrund.Muede) text += " " + (b.Bis is { } bis ? T("seite.grund_bis", ("tag", Fmt.TagMonat(bis))) : T("seite.grund_bis_offen")); if (b.Grund == Tagesgrund.ZuGefaehrlich && Ex is { Chef.M.Spieler: false, NochBisSchluss: { } noch }) text += " " + T("seite.grund_gefahr_noch", ("name", Rufname(Ex.Leiter)), ("tage", Tage(noch))); if (b.Grund == Tagesgrund.Gipfelwetter) text += " " + (b.Bis is { } tag ? T("seite.grund_fenster", ("tag", Fmt.TagMonat(tag))) : T("seite.grund_kein_fenster")); return text;
     }
 
     /// <summary>Vor dem Losgehen ohne Lager: wie das Wetter heute und morgen wird.</summary>
@@ -53,8 +53,23 @@ public sealed partial class Spielwerte
         var b = x.Warum(_t.Ich, null); var k = new List<(string, Func<string>)>();
         if (b.Grund == Tagesgrund.KeinerKann) { if (b.Haken) k.Add((T("seite.grund_haken_nehmen"), () => { NimmHaken(x); return Seitennamen.Expedition; })); if (KannWechseln) k.Add((T("seite.grund_andere_route"), RouteSuchen)); k.Add((T("seite.spiel_abbrechen"), () => Frage(Aufgeben))); }
         // Als Leiter kann er auch ohne gutes Wetter losgehen
-        if (b.Grund == Tagesgrund.Gipfelwetter && x.Leiter == _t.Ich && x.Angriff is null) k.Add((T("seite.grund_trotzdem_los"), () => { x.SchickeZumGipfel(x.Da.Where(l => !l.Hochtraeger && !l.BleibtUnten && !l.WarOben).OrderBy(l => l.Nummer == _t.Ich ? 0 : 1).Take(Math.Max(1, x.Plan.Gipfelgruppe)).Select(l => l.Nummer).ToArray()); return Seitennamen.Expedition; }));
+        if (b.Grund == Tagesgrund.Gipfelwetter && x.Leiter == _t.Ich && x.Angriff is null) k.Add((T("seite.grund_trotzdem_los"), () => { Schicke(x, x.Da.Where(l => !l.Hochtraeger && !l.BleibtUnten && !l.WarOben && !x.ZuKrankFuerOben(l.Nummer)).OrderBy(l => l.Nummer == _t.Ich ? 0 : 1).Take(Math.Max(1, x.Plan.Gipfelgruppe)).Select(l => l.Nummer).ToArray()); return Seitennamen.Expedition; }));
         return new(T(b.Grund == Tagesgrund.KeinerKann ? "seite.grund_titel_fest" : "seite.grund_titel_nichts"), k.ToArray()) { Grund = Grundtext(b) };
+    }
+
+    /// <summary>Der Spieler schickt sie los. Geht keiner oder bleibt einer zurück, steht am Abend, warum (RED Prototyp 17).</summary>
+    private void Schicke(Expedition x, int[] leute)
+    {
+        var warum = Warumsatz(x, leute); bool los = x.SchickeZumGipfel(leute); if (los && leute.All(n => x.Angriff?.Leute.Contains(n) == true)) return; if (warum.Length > 0 || leute.Length == 0) _t.Abend.Insert(0, Fmt.Fest(() => T(los ? "seite.keiner_bleibt" : "seite.keiner_geht", ("gruende", los ? Warumsatz(x, leute.Where(n => x.Angriff?.Leute.Contains(n) != true).ToArray()) : Warumsatz(x, leute.Length > 0 ? leute : null)))));
+    }
+    /// <summary>Wer warum nicht geht, in einem Satzteil. Leer, wenn es keinen Grund gibt. Ohne Namen sind alle außer dem Leiter gemeint.</summary>
+    private string Warumsatz(Expedition x, IEnumerable<int>? wer = null) => string.Join("; ", x.WarumKeiner(wer).Select(g => T("szene.wer_was", ("wer", Aufgezaehlt(g.Wer.Select(x.Von).ToArray())), ("was", T(g.Warum == Keinergrund.OhneFlasche && x.Plan.Flaschen ? "seite.keiner_unmoeglich" : "seite.keiner_" + Klein(g.Warum.ToString()))))));
+    /// <summary>Vor dem Aufbruch: Ist es dafür die falsche Zeit im Jahr? Gemessen wird mit dem, womit der Plan selbst rechnet, in den Monaten, in denen sie zum Gipfel wollen (RED Prototyp 65). Leer, wenn die Zeit passt.</summary>
+    private string Jahreszeitsatz(Expeditionsplan p, DateOnly beginn)
+    {
+        if (_kern.Welt is not { } w || _kern.Gelaende is not { } g || p.Hoehen.Length == 0) return ""; double oben = g.Z[_kern.Ansicht.LinieAus(Planlinie).Ziel]; int von = (int)Math.Min(p.Aufbau.Mitte, p.Tage), bis = (int)Math.Ceiling(p.Tage);
+        var monate = Enumerable.Range(von, Math.Max(1, bis - von + 1)).Select(t => beginn.AddDays(Math.Min(t, 365)).Month).Distinct().Select(m => w.Wetter.Jahreszeit(w.Zone, oben, m)).ToArray();
+        return monate.All(m => m.SturmAuchBeiGut) ? T("seite.jahreszeit_sturm") : monate.All(m => m.Gut < _kern.Expeditionsplaner.Aufbau.GutOben || m.SturmAuchBeiGut) ? T("seite.jahreszeit_nass") : "";
     }
 
     /// <summary>Ab jetzt darf mit Haken geklettert werden. ANNAHME: Trittleitern und Haken liegen im Basislager, auch wenn sie für das freie Klettern keine eingepackt hatten.</summary>

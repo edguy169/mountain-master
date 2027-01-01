@@ -33,7 +33,7 @@ public sealed class Gefahrenregeln
     public double Voll { get; }
     public double VollTot { get; }
     private readonly Bewegung.Stufen _rand;
-    public double SteinKarte { get; } public double SeracKarte { get; }
+    public double SteinKarte { get; } public double SeracKarte { get; } public double FruehGehenAb { get; }
     public double SonneGrad { get; } public double SonneNachlauf { get; } public double NachmittagAnteil { get; } public double SchmelzeVoll { get; } public double BewoelktMal { get; } public double EisFest { get; } public double EisDazu { get; } public double SchneeFest { get; } public double SchneeDazu { get; }
     public double SteinGefroren { get; }
     public double SteinNachmittag { get; }
@@ -96,7 +96,7 @@ public sealed class Gefahrenregeln
         var au = l.GetProperty("aufstellung"); AbstandLose = Z(au, "zusammen_m"); AbstandSeil = Z(au, "am_seil_m"); AbstandWeit = Z(au, "mit_abstand_m"); ErsterLoest = Z(au, "erster_loest"); _oben = L(au, "bruch_oben_m"); _seite = L(au, "bruch_seite_m"); _begleiter = L(au, "begleiter");
         var kl = d.GetProperty("klein"); Klein = (Z(kl, "je_hang_und_tag"), Z(kl, "viel"), Z(kl, "viel_ab_neuschnee_cm"), Z(kl, "ab_grad"), Z(kl, "schnee_ab_cm"), Math.Tan(Z(kl, "auslauf_grad") * Math.PI / 180), Z(kl, "reisst_ab_grad"), Z(kl, "reisst_mit"), Z(kl, "leicht"), Z(kl, "hoert_bis_m"), (int)Z(kl, "meldungen_am_tag"));
         var sm = d.GetProperty("schmelze"); SonneGrad = Z(sm, "sonne_grad"); SonneNachlauf = Z(sm, "sonne_nachlauf_stunden"); NachmittagAnteil = Z(sm, "nachmittag_anteil"); SchmelzeVoll = Z(sm, "voll_ab_grad"); BewoelktMal = Z(sm, "bewoelkt_mal"); EisFest = Z(sm, "eis_fest"); EisDazu = Z(sm, "eis_dazu"); SchneeFest = Z(sm, "schnee_fest"); SchneeDazu = Z(sm, "schnee_dazu");
-        var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); SeracKarte = Z(s, "karte_mal"); _rand = new(s.GetProperty("rand_tot"));
+        var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); SeracKarte = Z(s, "karte_mal"); FruehGehenAb = Z(s, "frueh_gehen_ab"); _rand = new(s.GetProperty("rand_tot"));
         s = d.GetProperty("stein"); SteinKarte = Z(s, "karte_mal"); SteinGefroren = Z(s, "gefroren_mal"); SteinNachmittag = Z(s, "nachmittag_mal"); (NachmittagVon, NachmittagBis) = (L(s, "nachmittag")[0], L(s, "nachmittag")[1]); SteinTot = Z(s, "tot"); SteinLeichtFaellt = Z(s, "ohne_seil_leicht_faellt");
         var o = s.GetProperty("von_oben"); ObenMal = Z(o, "mal"); ObenM = Z(o, "hoechstens_m"); ObenSeitlichM = Z(o, "seitlich_m"); ObenSeitlichJeM = Z(o, "seitlich_je_m");
         UeberlebtSchwer = Z(d, "ueberlebt_schwer");

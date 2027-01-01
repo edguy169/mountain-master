@@ -44,6 +44,13 @@ public sealed partial class Spielkern
     {
         var l = new List<Mitglied>(); foreach (var k in HeureHochtraeger(ziel, wunsch, landDerSeite)) { Koerperregeln.BeginneTour(Koerper(k.Nummer), Wuerfel, tag, basisHoehe); l.Add(Mitglied(k.Nummer, Ausstattung.Neueste(Welt!.Jahr, MountainMaster.Kern.Hochtraegerregeln.Ausruestung.ToArray()))); } return l;
     }
+    /// <summary>Mit einem eigenen Würfel, danach gilt wieder der alte. So kommt beim Packen und beim Losgehen dasselbe heraus (RED Prototyp 66).</summary>
+    internal T MitWurf<T>(string saat, Func<T> was) { var wurf = Wuerfel; Wuerfel = new Zufall(saat); try { return was(); } finally { Wuerfel = wurf; } }
+    /// <summary>Nur gerechnet: Danach haben alle wieder den Körper von vorher, und die Hochträger, die dafür kamen, sind weg. Die auf der Expedition bleiben.</summary>
+    internal T NurGerechnet<T>(string saat, Func<T> was)
+    {
+        var koerper = _koerper.ToArray(); var schon = Kartei.Alle.Where(k => k.Hochtraeger is not null).Select(k => k.Nummer).ToHashSet(); try { _koerper.Clear(); return MitWurf(saat, was); } finally { EntlasseHochtraeger(Kartei.Alle.Where(k => k.Hochtraeger is not null && !schon.Contains(k.Nummer)).Select(k => k.Nummer).ToHashSet()); _koerper.Clear(); foreach (var (n, k) in koerper) _koerper[n] = k; Vorausschau.Vergiss(); }
+    }
     /// <summary>Was die Familien der gestorbenen Hochträger bekommen, je Hochträger seine Stufe entsprechend. Das zu zahlen ist Pflicht (§ 61.5.5d).</summary>
     public double FuerDieFamilien(Expedition x) => x.Leute.Where(l => !l.M.Lebt && l.M.Wer.Hochtraeger is not null).Sum(l => Hochtraegerregeln.FuerDieFamilie(l.M.Wer.Hochtraeger!.Value));
 

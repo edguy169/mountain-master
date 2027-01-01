@@ -143,6 +143,11 @@ public sealed class Wetter
     public string? ZoneVon(Gelaende g) =>
         g.Routen.Select(r => ZoneAmBerg(r.Ziel)).Where(z => z is not null).GroupBy(z => z, StringComparer.Ordinal).OrderByDescending(x => x.Count()).ThenBy(x => x.Key, StringComparer.Ordinal).FirstOrDefault()?.Key;
 
+    /// <summary>Was man über einen Monat (1 bis 12) vorher weiß: wie viel der Zeit gutes Wetter ist, und ob es in dieser Höhe auch an einem gewöhnlichen guten Tag stürmt.</summary>
+    public (double Gut, bool SturmAuchBeiGut) Jahreszeit(string zone, double hoehe, int monat)
+    {
+        var z = _zonen[zone]; var (lo, hi) = _windMal[(int)Phase.Gut]; return (_lagen[z.Lage].Gut(monat - 1), Stufe((8 + 8 * hoehe / 1000) * (.15 + 1.5 * Math.Pow(z.Wind[monat - 1], 1.5)) * (lo + hi) / 2) >= Windstufe.Sturm);
+    }
     public static int TagNr(DateOnly tag) => tag.DayNumber - Weltbeginn.DayNumber;
 
     // ---- Phasen je Großwetterlage --------------------------------------------------------------------------------------------------
@@ -182,6 +187,8 @@ public sealed class Wetter
             return (s + c) / Zonen.Count;
         }
 
+        /// <summary>So viel der Zeit ist in diesem Monat (0 bis 11) gutes Wetter, im Schnitt.</summary>
+        public double Gut(int m) => 1 - _schlecht[m];
         /// <summary>Die Phase, die zu diesem Zeitpunkt läuft (Tage seit Weltbeginn).</summary>
         public Wetterphase An(double zeit)
         {

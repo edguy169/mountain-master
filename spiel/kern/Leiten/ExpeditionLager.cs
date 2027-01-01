@@ -154,7 +154,7 @@ public sealed partial class Expedition
             case Tagwerk.Flicken: return Da.Any(o => o.Wo == x.Wo && Angeschlagenes(o) is not null) ? Lagergrund.Geht : Lagergrund.NichtsAngeschlagen;
             case Tagwerk.Fernglas: return Berg.Wetter(Heute) == Phase.Gut ? Lagergrund.Geht : Lagergrund.SchlechteSicht;       // von jedem Lager sieht man mehr (P171)
             case Tagwerk.Zuschauen: return Berg.Zugeschaut(x.M, x.Wo) >= ZuschauenBis ? Lagergrund.NichtsNeues : Berg.Wetter(Heute) == Phase.Gut ? Lagergrund.Geht : Lagergrund.SchlechteSicht;
-            case Tagwerk.KrankeVersorgen: return Da.Any(o => o != x && o.Wo == x.Wo && IstKrank(o)) ? Lagergrund.Geht : Lagergrund.NiemandKrank;
+            case Tagwerk.KrankeVersorgen: return Da.Any(o => o != x && o.Wo == x.Wo && BrauchtPflege(o)) ? Lagergrund.Geht : Lagergrund.NiemandKrank;
         }
         if (x.Wo > 0) return Lagergrund.NichtUnten;
         switch (was)
@@ -169,6 +169,10 @@ public sealed partial class Expedition
         Lagergrund Mit(Expeditionsteilnehmer o) => !o.Da || o.Wo != x.Wo ? Lagergrund.NiemandDa : was == Tagwerk.StreitKlaeren && Streit(wer, o.Nummer) == 0 && Math.Min(Jetzt(x).Sympathie(Jetzt(o)), Jetzt(o).Sympathie(Jetzt(x))) >= 50 ? Lagergrund.KeinStreit : TagNr - _geredet.GetValueOrDefault(Gespraechspaar(was, wer, o.Nummer), -99) < Basislager.AlleTage ? Lagergrund.SchonGeredet : Lagergrund.Geht;
     }
     private static (int, int) Gespraechspaar(Tagwerk was, int a, int b) => was == Tagwerk.MutMachen ? (-Math.Max(a, 1), b) : Paar(a, b);       // Mut macht einer dem anderen, reden tun beide
+    /// <summary>Krank oder verletzt ist auch, wer es nur leicht ist. Um ihn kümmern kann man sich schon dann (RED Prototyp 42).</summary>
+    private bool BrauchtPflege(Expeditionsteilnehmer o) => IstKrank(o) || o.M.Koerper.Leiden.Any(l => l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst));
+    /// <summary>So krank oder verletzt, dass niemand ihn von sich aus höher schicken würde (RED Prototyp 18 und 92).</summary>
+    public bool ZuKrankFuerOben(int wer) { var x = Von(wer); return Schwer(x) || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh && (x.Bekannt || x.Wo == 0); }   // im Basislager sagt es schon das graue „Trainieren“, dann warnt auch der Weg nach oben (RED Prototyp 92)
     private bool IstKrank(Expeditionsteilnehmer o) => o.Bekannt || Koerperregeln.Schlimmste(o.M.Koerper) >= Stufe.Mittel;
 
     /// <summary>Was er tut, wenn er keinen Auftrag hat (P119): der Spieler nach seiner Dauerliste, alle anderen flicken, solange etwas angeschlagen ist, Gesellige reden oder besuchen jemanden, sonst ruhen sie.</summary>
@@ -206,7 +210,7 @@ public sealed partial class Expedition
             case Tagwerk.Fernglas: bool sieht = Berg.Fernglas(t.M, t.Wo, Heute) > 0; if (sieht) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }).Mit(("sieht", sieht)); if (sieht) Warnt(t); return true;
             case Tagwerk.Zuschauen: Berg.Zuschauen(t.M, t.Wo, Heute); Erzaehle(t); return true;
             case Tagwerk.Erkunden: Erkunde(t); return true;
-            case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && IstKrank(x)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }).Mit(("was", "gepflegt"), ("verletzung", Schlimmstes(kr)), ("kann", kr.M.Koerper.Gehen.Kann)); Hilft(t, kr); } return true;
+            case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && BrauchtPflege(x)).OrderByDescending(x => Koerperregeln.Schlimmste(x.M.Koerper)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }).Mit(("was", "gepflegt"), ("verletzung", Schlimmstes(kr)), ("kann", kr.M.Koerper.Gehen.Kann)); Hilft(t, kr); } return true;
             case Tagwerk.Trainieren: t.Trainingstage += Basislager.TrainierenAnteil; return true;
             case Tagwerk.Schreiben: t.Schreibtage += Basislager.SchreibtagAnteil; return true;
             case Tagwerk.Besuchen: BesucheAndere?.Invoke(this, t); return true;
@@ -255,7 +259,7 @@ public sealed partial class Expedition
     {
         void Lagerstand(int i) { var l = Lager[i]; l.Gemeldet = (TagNr, l.Rationen, Da.Count(x => x.Wo == i), l.Steht); } Lagerstand(0); double p = 1 - Math.Pow(1 - FunkKommtDurch, L.Funkversuche);
         if (Funk && Da.Any() && Da.All(x => x.Wo > 0) && morgens.Values.Any(w => w == 0)) Melde("berg.posten_frei", 19, 0).Mit(("posten", "funker"), ("grund", "alle_oben"));          // am Funk im Basislager sitzt keiner mehr (P243)
-        bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0).Mit(("von_lager", i), ("tage", 2)); if (sagt && jemand && !gemeldet) { gemeldet = true; Melde("berg.funk_meldung", 19, i).Mit(("was", Da.Any(x => x.Wo == i && IstKrank(x)) ? "krank" : morgens.Values.All(w => w != i) ? "ankunft" : Berg.Wetter(Heute) != Phase.Gut ? "wetter" : "alles_gut"), ("leute", Da.Count(x => x.Wo == i))); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
+        bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0).Mit(("von_lager", i), ("tage", 2)); if (sagt && Funk && jemand && !gemeldet) { /* ohne Gerät meldet sich keiner (RED Prototyp 43) */ gemeldet = true; Melde("berg.funk_meldung", 19, i).Mit(("was", Da.Any(x => x.Wo == i && IstKrank(x)) ? "krank" : morgens.Values.All(w => w != i) ? "ankunft" : Berg.Wetter(Heute) != Phase.Gut ? "wetter" : "alles_gut"), ("leute", Da.Count(x => x.Wo == i))); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
         foreach (var x in Leute) if (x.Wo == 0) (x.GemeldetWo, x.GemeldetAm) = (0, TagNr);
     }
     /// <summary>Was man heute im Basislager weiß.</summary>
@@ -263,7 +267,7 @@ public sealed partial class Expedition
     public Lagebild Lage(int fuer)
     {
         var x = Von(fuer); var auf = Vorschlag().ToDictionary(a => a.Wer); DateOnly T(int n) => Beginn.AddDays(n);
-        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, Da.Count()), g.Leute, T(g.Tag)); }).ToArray(),
+        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, /* im Basislager essen alle, weiter oben nur, wer dort ist. Ist dort niemand, zählt, wie viele dort Platz haben (RED Prototyp 68) */ g.Rationen / Math.Max(1, i == 0 ? Da.Count() : g.Leute > 0 ? g.Leute : Math.Min(Da.Count(), Schlafplaetze(i))), g.Leute, T(g.Tag)); }).ToArray(),
             Berg.Vorhersage(Heute, 5, x.M.Koerper.Koennen(Faehigkeit.Risiko)), Leute.Where(o => !o.Heim).Select(o => { bool da = o.Wo == x.Wo; return new Leuteblick(o.Nummer, da ? o.Wo : o.GemeldetWo, da ? Heute : T(o.GemeldetAm), auf.TryGetValue(o.Nummer, out var a) ? a : null, o.Bekannt || o == x ? o.M.Koerper.Hoehenkrankheit : 0, Koerperregeln.Schlimmste(o.M.Koerper), o.M.Lebt); }).ToArray(), TageUebrig, Lager[0].Medizin);
     }
 

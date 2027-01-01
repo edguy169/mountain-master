@@ -119,7 +119,7 @@ public sealed partial class Bergansicht
             if (r.Jahr is int j) angaben.Add(Zeile(T("seite.route_zuerst"), j.ToString(System.Globalization.CultureInfo.InvariantCulture)));
             angaben.Add(Zeile(T("seite.route_laenge"), Fmt.Meter(r.LaengeM)));
             angaben.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l)));
-            if (_kern.Werte.Naechteplan(r.Id) is { } nachts) angaben.Add(Zeile(T("seite.route_naechte"), nachts == 0 ? T("seite.route_naechte_keine") : Fmt.Zahl(nachts)));
+            if (_kern.Werte.Naechteplan(r.Id) is { } nachts) angaben.Add(Zeile(T("seite.route_naechte"), nachts == 0 ? T("seite.route_naechte_keine") : nachts >= Entscheiden.Bergtour.NaechteZaehltBis ? T("seite.route_naechte_viele", ("zahl", Fmt.Zahl(nachts))) : Fmt.Zahl(nachts)));
             foreach (var z in Wert(q, l)) angaben.Add(z);
             if (_kern.Werte.Freihinweis(r.Id) is { Length: > 0 }) angaben.Add(Zeile(T("seite.frei_zeile"), T(_kern.Werte.GehtFrei(r.Id) ? "seite.frei_zeile_aussen" : "seite.frei_zeile_nein")));
             plan = _kern.Werte.TourLaeuft && !_kern.Werte.KannWechseln ? "" : T("seite.route_planen", ("route", Routenname(r.Id, r.Name)));

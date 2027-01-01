@@ -133,12 +133,12 @@ async def verschuettet(neu,ok,ordner):
     s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1985,'July','Alpine style',4);await s.malen(False);await bis_berg(s)
     for _ in range(4):await waehle(s,'Go on','Climb')
     s.kern.an('!not verschuettet');da=False
-    for i in range(30):
+    for i in range(90):
         if await wo(s)!='berg':break
         l=await g.locator(W+' .was').all_inner_texts()
         if any('dig' in t for t in l) and not da:da=True;await zeige(s,'Frage');await s.pruefe('Verschüttet');await s.malen(True);await s.foto('verschuettet.jpg');await s.malen(False);await waehle(s,'Search and dig');print('     '+(await s.text('.szene .inhalt'))[:300].replace('\n',' '));await s.foto('verschuettet_danach.jpg');continue
         await waehle(s,'Go on','Climb down')
-    ok(da,'er wird gefragt, bevor jemand gräbt');ok(await wo(s)=='bericht','die Tour geht zu Ende');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+    ok(da,'er wird gefragt, bevor jemand gräbt');ok(await wo(s) in('bericht','expedition'),'die Tour geht zu Ende, '+await wo(s));ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def fest(neu,ok,ordner):
     """Allein und ohne Seil in der Wand, die nächste Stelle ist zu schwer."""

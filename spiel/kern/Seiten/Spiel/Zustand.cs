@@ -168,6 +168,8 @@ public sealed class Tourstand
     public List<Leiten.Tourlawine> Lawinen { get; set; } = new();
     /// <summary>Was auf den eigenen Etappen einer Expedition geschah, für den Bericht. Den Tod hält die Expedition selbst fest.</summary>
     public List<Leiten.Tourvorfall> Vorfaelle { get; set; } = new();
+    /// <summary>Unfälle und Rettungen, die im Lager gemeldet wurden. Der Abend leert die Meldungen, der Bericht kommt erst am Ende.</summary>
+    public List<Lagervorfall> ImLager { get; set; } = new();
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();
     public Tourbericht? Letzter { get; set; }
@@ -236,6 +238,8 @@ public sealed class Tourstand
     public List<Tagebucheintrag> Tagebuch { get; set; } = new();
 }
 /// <param name="Ruhig">Gilt an jedem ruhigen Tag, bis man es ändert.</param>
+/// <param name="Gerettet">Gerettet, sonst ein schwerer Unfall.</param>
+public sealed record Lagervorfall(int Wer, DateOnly Tag, bool Gerettet);
 public sealed record HandAuftrag(int Wer, Tagwerk Was, int Von, int Nach, int Gruppe, bool Leicht = false, int Mit = 0, bool Frei = false, bool Ruhig = false)
 {
     public Tagesauftrag Auftrag => new(Wer, Was, Von, Nach, Gruppe, Leicht, Mit, Frei);

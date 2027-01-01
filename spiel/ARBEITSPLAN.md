@@ -80,3 +80,7 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **23:03 Uhr:** S6 macht `AUFTRAG_WM_BEHEBEN.md` Teil D (Reiseart) und zwei kleine Fehler im Prototyp, Prompt ausgegeben. Teil C wartet auf WM-ZEIT und S4e.
 
 **23:08 Uhr, Prompts ausgegeben (Prototyp):** TEXTE (`AUFTRAG_TEXTE_1.md`), G1 (KARTEN-S 10, Manaslu), 5F und 5H (`AUFTRAG_REDPROTO_KONZEPT.md`).
+
+**23:12 Uhr:** TEXTE schreibt alle Texte am Berg in einem Zug statt in Paketen (Auftraggeber). Der Betreuer liest die Leseprobe nebenher.
+
+**23:15 Uhr:** Arbeit von S4e aufgeteilt (S4e Eichen, S4c Flaschen und Packen, 5G Fehlerliste Expedition), siehe Ende von `AUFTRAG_EICHEN.md`. TEXTE gilt auf dem Weg zur Alpha nicht als etwas, worauf gewartet wird.
