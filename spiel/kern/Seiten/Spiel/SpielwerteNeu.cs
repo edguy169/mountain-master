@@ -105,7 +105,7 @@ public sealed partial class Spielwerte
     {
         var n = Neu; var a = n.Aussehen; var frisuren = _kern.Anlage.Frisuren(n.Frau, _z.Jahr); string Name(IReadOnlyDictionary<string, string> d, string k) => d.TryGetValue(k, out var s) ? T(s) : "";
         var z = new List<JsonNode?> { Zeile("typ", "seite.aussehen_typ", Name(Bezeichnungen.Typen, a.Typ), Typen.Count), Zeile("gesicht", "seite.aussehen_gesicht", T("seite.spiel_nr_von", ("nr", a.Gesicht + 1), ("zahl", AussehenWahl.Gesichter))), Zeile("haar", "seite.aussehen_haar", Name(Bezeichnungen.Frisuren, a.Frisur), frisuren.Count), Zeile("haarfarbe", "seite.aussehen_haarfarbe", Name(Bezeichnungen.Haarfarben, a.Haarfarbe)) };
-        if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, a.Kopf)));
+        if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, n.Frau && a.Kopf == "hut" ? "muetze" : a.Kopf)));
         return NeuWerte(NeuerSchritt.Aussehen, z);
     }
     private IReadOnlyList<string> Typen => _kern.Anlage.GesichtsTypen.ToArray();
@@ -114,7 +114,7 @@ public sealed partial class Spielwerte
         var n = Neu; var a = n.Aussehen; n.Aussehen = zeile switch
         {
             "typ" => a with { Typ = Naechstes(Typen, a.Typ, richtung) }, "gesicht" => a with { Gesicht = Kreis(a.Gesicht, richtung, AussehenWahl.Gesichter) }, "haar" => a with { Frisur = Naechstes(_kern.Anlage.Frisuren(n.Frau, _z.Jahr), a.Frisur, richtung) }, "haarfarbe" => a with { Haarfarbe = Naechstes(_kern.Anlage.Haarfarben.ToArray(), a.Haarfarbe, richtung) },
-            "bart" when !n.Frau => a with { Bart = Naechstes(AussehenWahl.Baerte, a.Bart, richtung) }, "brille" => a with { Brille = !a.Brille }, "kopf" => a with { Kopf = Naechstes(AussehenWahl.Koepfe, a.Kopf, richtung) }, _ => a,
+            "bart" when !n.Frau => a with { Bart = Naechstes(AussehenWahl.Baerte, a.Bart, richtung) }, "brille" => a with { Brille = !a.Brille }, "kopf" => a with { Kopf = Naechstes(n.Frau ? AussehenWahl.Koepfe.Where(x => x != "hut").ToArray() : AussehenWahl.Koepfe, n.Frau && a.Kopf == "hut" ? "muetze" : a.Kopf, richtung) }, _ => a,
         };
     }
     public void AussehenWuerfeln() => Neu.WuerfleAussehen(W);
@@ -169,12 +169,17 @@ public sealed partial class Spielwerte
         var alle = _kern.Eigenschaften; var hat = Neu.Eigenschaften.Select(alle.Finde).Where(x => x is not null).ToList(); if (hat.Contains(e)) return true;
         return hat.Count(x => x!.Art == e.Art) < Eigenschaftsgruppen.First(g => g.Art == e.Art).Bis && !hat.Any(x => alle.Gegensatz(x!, e)) && (Neu.Schwerpunkt == Schwerpunkt.FelsBigWall || !alle.NurMitFelstalent(e));
     }
+    /// <summary>Warum eine Eigenschaft grau ist (FIX-14, Punkt 102).</summary>
+    private string Nichtgrund(Eigenschaft e, bool voll)
+    {
+        var alle = _kern.Eigenschaften; if (Neu.Eigenschaften.Select(alle.Finde).FirstOrDefault(x => x is not null && alle.Gegensatz(x, e)) is { } gegen) return T("seite.charakter_passt_nicht", ("was", T(Bezeichnungen.Schluessel(gegen)))); return T(voll ? "seite.charakter_voll" : "seite.charakter_nur_fels");
+    }
     public JsonObject Charakter()
     {
         var n = Neu; var alle = _kern.Eigenschaften; var o = NeuWerte(NeuerSchritt.Charakter); o["gruppen"] = Liste(Eigenschaftsgruppen.Select(g =>
         {
             var da = alle.Alle.Where(e => e.Art == g.Art && e.Code != KlettertNicht).ToArray(); int zahl = da.Count(e => n.Eigenschaften.Contains(e.Code));
-            return new JsonObject { ["name"] = T(g.Name), ["stand"] = g.Von > 0 ? T("seite.spiel_von_bis", ("zahl", zahl), ("von", g.Von), ("bis", g.Bis)) : T("seite.spiel_hoechstens", ("zahl", zahl), ("bis", g.Bis)), ["eigenschaften"] = Liste(da.Select(e => new JsonObject { ["id"] = e.Code, ["name"] = T(Bezeichnungen.Schluessel(e)), ["an"] = n.Eigenschaften.Contains(e.Code), ["frei"] = Frei(e) })) };
+            return new JsonObject { ["name"] = T(g.Name), ["stand"] = g.Von > 0 ? T("seite.spiel_von_bis", ("zahl", zahl), ("von", g.Von), ("bis", g.Bis)) : T("seite.spiel_hoechstens", ("zahl", zahl), ("bis", g.Bis)), ["eigenschaften"] = Liste(da.Select(e => new JsonObject { ["id"] = e.Code, ["name"] = T(Bezeichnungen.Schluessel(e)), ["an"] = n.Eigenschaften.Contains(e.Code), ["frei"] = Frei(e), ["grund"] = Frei(e) ? "" : Nichtgrund(e, zahl >= g.Bis) })) };
         })); return o;
     }
     public void EigenschaftUmschalten(string id) { if (Neu.Eigenschaften.Remove(id)) return; if (id != KlettertNicht && _kern.Eigenschaften.Finde(id) is { } e && Frei(e)) Neu.Eigenschaften.Add(id); }

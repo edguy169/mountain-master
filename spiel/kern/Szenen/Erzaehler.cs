@@ -45,9 +45,9 @@ public sealed class Bergnamen
     /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
     public string Ort(string karte, string name, bool englisch) => Masse(!englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name)));
     /// <summary>Steht in einem Namen eine Höhe, kommt sie in der eingestellten Einheit (FIX-13, Fund 119).</summary>
-    internal Func<double, string>? Hoehe { get; set; } internal bool Fuss { get; set; }
+    internal Func<double, string>? Hoehe { get; set; } internal Func<bool>? InFuss { get; set; } private bool Fuss => InFuss?.Invoke() == true;
     private static readonly Regex Meter = new(@"\b(\d{1,2}[.,]?\d{3}) ?m\b", RegexOptions.Compiled), Fuesse = new(@"\b(\d{1,2}[.,]?\d{3}) ?(Fuß|Fuss|ft|feet)\b", RegexOptions.Compiled);
-    private string Masse(string name)
+    internal string Masse(string name)
     {
         if (Hoehe is null) return name; static double Zahl(Match m) => double.Parse(m.Groups[1].Value.Replace(".", "").Replace(",", ""), CultureInfo.InvariantCulture);
         return Fuss ? Meter.Replace(name, m => Hoehe(Zahl(m))) : Fuesse.Replace(name, m => Hoehe(Math.Round(Zahl(m) * .3048 / 10) * 10));
@@ -65,9 +65,9 @@ public sealed class Bergnamen
     public string? RouteImSatz(string karte, Route r, bool englisch) => r.NurHier || !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
     private string? Uebersetzt(string kurz, bool ort)
     {
-        if (_schon.TryGetValue((kurz, ort), out var da)) return da; string? wird = null; bool passt = false;
+        if (_schon.TryGetValue((kurz, ort), out var da)) return da is null ? null : Masse(da); string? wird = null; bool passt = false;
         foreach (var (muster, x) in ort ? _orte : _routen) if (muster.IsMatch(kurz)) { (wird, passt) = (muster.Replace(kurz, x, 1), true); break; }
-        return _schon[(kurz, ort)] = passt ? wird : (ort ? _deutscherOrt : _deutscheRoute).IsMatch(kurz) ? null : ort ? kurz : Seiten.Spiel.Titel.Englisch(kurz);
+        return Mit(_schon[(kurz, ort)] = passt ? wird : (ort ? _deutscherOrt : _deutscheRoute).IsMatch(kurz) ? null : ort ? kurz : Seiten.Spiel.Titel.Englisch(kurz)); string? Mit(string? n) => n is null ? null : Masse(n);
     }
 }
 
@@ -255,8 +255,8 @@ public sealed class Erzaehler
     {
         bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
         // Ein Lager heißt nach seiner Nummer in dieser Expedition, dahinter steht, wo es ist (Merkliste 53). Der Platz selbst hat keine Nummer
-        if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + wo + Texte.Beisatz : "");
-        if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && platz.Name.Contains("lager", StringComparison.OrdinalIgnoreCase) && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", lage));
+        if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + _k.Bergnamen.Masse(wo) + Texte.Beisatz : "");
+        if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && platz.Name.Contains("lager", StringComparison.OrdinalIgnoreCase) && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", _k.Bergnamen.Masse(lage)));
         if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - feld;
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }

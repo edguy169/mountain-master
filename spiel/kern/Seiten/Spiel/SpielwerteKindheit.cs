@@ -68,12 +68,12 @@ public sealed partial class Spielwerte
 
     public JsonObject Kindheitsseite()
     {
-        if (Kind is not { } k) return new JsonObject { ["art"] = "leer", ["titel"] = "", ["zeit"] = "", ["bild"] = "", ["text"] = new JsonArray(), ["antworten"] = new JsonArray(), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true };
+        if (Kind is not { } k) return new JsonObject { ["art"] = "leer", ["titel"] = "", ["zeit"] = "", ["bild"] = "", ["text"] = new JsonArray(), ["antworten"] = new JsonArray(), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = true, ["grund"] = "" };
         if (PlanOffen(k)) return Wochenplanseite(k); if (k.Jetzt is null) return Schlussseite(k);
         var s = k.Jetzt; bool tour = s?.Tour.Length > 0; var text = s?.Text.Select(t => _kern.Texte.Hole(t)).ToList() ?? new(); if (tour) text[^1] = Kindertext(Lehrplan.Hole(k.Plan(s!.Tour, 0))!.Texte + "vor"); var o = new JsonObject
         {
             ["art"] = s is null ? k.Stand == Kindheitsstand.Gestorben ? "tot" : "rueckblick" : "szene", ["titel"] = T("karriere_kindheit.alter", ("alter", k.Alter)), ["zeit"] = s is null ? "" : Fmt.MonatJahr(tour ? Lehrplan.Hole(k.Plan(s.Tour, 0))!.Monat : s.Tag.Month, s.Tag.Year), ["bild"] = s is null ? "ende" : tour ? "tour" : Bildname(s.Kennung), ["text"] = Texteliste(text),
-            ["antworten"] = tour ? Texteliste(new[] { T("karriere_kindheit.losgehen"), T("karriere_kindheit.ueberspringen") }) : Texteliste(s?.Antworten.Select(t => _kern.Texte.Hole(t)) ?? new[] { T("karriere_kindheit.zum_start") }), ["tour"] = tour, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = s is not null && k.Alter < 18 && k.Gelernt.Contains("wochenplan") ? T("karriere_kindheit.plan_aendern") : "", ["eigene"] = KannEigene(k) ? T("karriere_kindheit.eigene_planen") : "", ["geht"] = true,
+            ["antworten"] = tour ? Texteliste(new[] { T("karriere_kindheit.losgehen"), T("karriere_kindheit.ueberspringen") }) : Texteliste(s?.Antworten.Select(t => _kern.Texte.Hole(t)) ?? new[] { T("karriere_kindheit.zum_start") }), ["tour"] = tour, ["zeilen"] = new JsonArray(), ["plan"] = new JsonArray(), ["zum_plan"] = s is not null && k.Alter < 18 && k.Gelernt.Contains("wochenplan") ? T("karriere_kindheit.plan_aendern") : "", ["eigene"] = KannEigene(k) ? T("karriere_kindheit.eigene_planen") : "", ["geht"] = true, ["grund"] = "",
         };
         return o;
     }
@@ -90,7 +90,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["art"] = "szene", ["titel"] = T("karriere_kindheit.alter", ("alter", k.Alter)), ["zeit"] = Fmt.MonatJahr(k.Jetzt.Tag.Month, k.Jetzt.Tag.Year), ["bild"] = "wochenplan", ["text"] = Texteliste(erste ? k.Jetzt.Text.Select(t => _kern.Texte.Hole(t)).Append(T("karriere_kindheit.plan_hilfe", ("tage", k.FreieTageImMonat))) : new[] { T("karriere_kindheit.plan_hilfe", ("tage", k.FreieTageImMonat)) }),
-            ["antworten"] = Texteliste(new[] { T("karriere_kindheit.plan_fertig") }), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = Liste(zeilen), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = !erste || rest < k.FreieTageImMonat,
+            ["antworten"] = Texteliste(new[] { T("karriere_kindheit.plan_fertig") }), ["tour"] = false, ["zeilen"] = new JsonArray(), ["plan"] = Liste(zeilen), ["zum_plan"] = "", ["eigene"] = "", ["geht"] = !erste || rest < k.FreieTageImMonat, ["grund"] = !erste || rest < k.FreieTageImMonat ? "" : T("karriere_kindheit.plan_erst"),
         };
     }
     private int Planrest(Kindheit k) => k.FreieTageImMonat - (int)k.Training.Sum();

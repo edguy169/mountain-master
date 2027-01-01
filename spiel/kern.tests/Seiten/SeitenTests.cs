@@ -23,6 +23,7 @@ public static class SeitenTests
             Antworten.Clear();
             Kern.Bruecke.VonOberflaeche(Bruecke.Nachricht(seite, art, daten ?? new JsonObject()));
             var f = Antworten.FirstOrDefault(a => a["seite"]!.GetValue<string>() == Bruecke.FehlerSeite);
+            Ist.Wahr(!Antworten.Any(a => a.ToJsonString().Contains("\\u0001", StringComparison.Ordinal)), $"{seite}/{art}: ein festgehaltener Satz wurde nicht gelesen");
             Ist.Wahr(f is null, $"{seite}/{art} {daten?.ToJsonString()} geht nicht: {f?["daten"]?["grund"]}");
             return (Antworten.LastOrDefault(a => a["seite"]!.GetValue<string>() == seite && seite != Seitennamen.Berg3D) ?? Antworten.LastOrDefault())?["daten"]!.AsObject() ?? new JsonObject();
         }

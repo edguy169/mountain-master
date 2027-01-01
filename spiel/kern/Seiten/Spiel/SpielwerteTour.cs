@@ -76,7 +76,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         StelleRekordbuch(); if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -106,7 +106,7 @@ public sealed partial class Spielwerte
         var seiten = new List<(string Id, string Name)>(); if (_t.Unterwegs) seiten.Add((Seitennamen.AmBerg, "seite.alle_nav_berg")); seiten.Add((Seitennamen.Expedition, "seite.alle_nav_expedition")); seiten.Add((Seitennamen.Planung, "seite.alle_nav_planung"));
         return new JsonObject
         {
-            ["datum"] = Fmt.Tag(Tourtag), ["uhr"] = s is null && Lektion is null ? "" : T("seite.spiel_etwa_uhr", ("uhr", Fmt.Uhr((int)Math.Round(uhr) % 24))), ["ort"] = ZiehtAb ? T("seite.spiel_abstieg") : T("seite.spiel_ort_hoehe", ("ort", Bergname(Berg)), ("hoehe", Fmt.Meter(Meer(feld)))), ["wetter"] = wetter, ["zeichen"] = zeichen,
+            ["datum"] = Fmt.Tag(Formate.Gerundet(Tourtag, uhr).Tag), ["uhr"] = s is null && Lektion is null ? "" : T("seite.spiel_etwa_uhr", ("uhr", Fmt.Uhr((int)Math.Round(uhr) % 24))), ["ort"] = ZiehtAb ? T("seite.spiel_abstieg") : T("seite.spiel_ort_hoehe", ("ort", Bergname(Berg)), ("hoehe", Fmt.Meter(Meer(feld)))), ["wetter"] = wetter, ["zeichen"] = zeichen,
             ["zustand"] = s is null ? Zustand(_kern.Koerper(_t.Ich)) : new JsonObject(), ["seiten"] = Liste(seiten.Select(p => new JsonObject { ["id"] = p.Id, ["name"] = T(p.Name), ["an"] = p.Id == seite })), ["name"] = K(_t.Ich).Name, ["gesicht"] = Gesicht(_t.Ich),
         };
     }
@@ -176,7 +176,7 @@ public sealed partial class Spielwerte
         get
         {
             if (_t.Bericht is { } b) return b.Linie; if (_t.Expedition && !_t.Unterwegs) return Planlinie; if (Gruppe is not { } g) return Planlinie; var weg = g.Weg ?? g.Auf; bool hinauf = ReferenceEquals(weg, g.Auf); if (weg.Route is { } r && hinauf) return new Planlinie { Route = r.Id, Gegend = _z.Gebiet, Ziel = _z.Berg };
-            var eigen = hinauf ? _z.Linien.Gewaehlt : null; return new Planlinie { Name = eigen?.Name ?? "", GleichWie = eigen?.GleichWie ?? "", Umgeht = eigen?.Umgeht ?? "", Felder = weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(), Gegend = _z.Gebiet, Ziel = _z.Berg };
+            var eigen = hinauf ? _z.Linien.Gewaehlt : null; return new Planlinie { Name = eigen?.Name ?? "", GleichWie = eigen?.GleichWie ?? "", Umgeht = eigen?.Umgeht ?? "", Davor = eigen?.Davor ?? 0, Felder = weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(), Gegend = _z.Gebiet, Ziel = _z.Berg };
         }
     }
 
@@ -214,7 +214,13 @@ public sealed partial class Spielwerte
     private IEnumerable<Tagebucheintrag> Lagertagebuch() => _kern.Lagerszenen is not { } l ? Array.Empty<Tagebucheintrag>() : l.Tagebuch.Select(s => new Tagebucheintrag(s.Tag, (int)Math.Round(s.Uhr), string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text))));
 
     /// <summary>Alles, was auf dieser Tour geschah, nach Tagen.</summary>
-    private IEnumerable<JsonObject> Tourtagebuch() => _t.Tagebuch.Concat(_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch()).GroupBy(z => z.Tag).OrderBy(g => g.Key).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.OrderBy(z => z.Uhr).Where(z => z.Text.Length > 0).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr % 24), ["rechts"] = z.Text })) });
+    private IEnumerable<Tagebucheintrag> Offenes() => _t.Zeilen is not null ? Array.Empty<Tagebucheintrag>() : (_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch());
+    /// <summary>Hält fest, was bis hierher im Tagebuch steht, weil das, woraus es kommt, gleich nicht mehr da ist.</summary>
+    private void HefteEin(Func<IEnumerable<Tagebucheintrag>> was) => _t.Tagebuch.AddRange(was().ToArray().Zip(Fmt.Fest(() => was().Select(e => new[] { e.Text })), (e, f) => e with { Text = f[0] }));
+    private void HefteEin(DateOnly tag, int uhr, Func<string> satz) => _t.Tagebuch.Add(new(tag, uhr, Fmt.Fest(satz)));
+    /// <summary>Die Einträge nach Tagen. Was auf Mitternacht gerundet ist, gehört schon zum nächsten (FIX-14, Punkt 8).</summary>
+    private static IEnumerable<IGrouping<DateOnly, Tagebucheintrag>> NachTagen(IEnumerable<Tagebucheintrag> l) => l.Where(z => z.Text.Length > 0).Select(z => z with { Tag = z.Tag.AddDays(z.Uhr / 24), Uhr = z.Uhr % 24 }).GroupBy(z => z.Tag).OrderBy(g => g.Key);
+    private IEnumerable<JsonObject> Tourtagebuch() => NachTagen(_t.Tagebuch.Concat(Offenes())).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.OrderBy(z => z.Uhr).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr), ["rechts"] = Fmt.Lies(z.Text) })) });
 
     public JsonObject Blatt()
     {
@@ -228,12 +234,21 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(zeilen.Concat(Lawinenzeilen())) };
+        return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
+    }
+    private IEnumerable<JsonObject> Berichtszeilen() => MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()).Concat(Lawinenzeilen());
+    /// <summary>So ist die Zeile mit dem Namen einer eigenen Route markiert. Gibt man ihr später einen anderen, ändert sich nur diese.</summary>
+    private const string Eigenart = "eigen";
+    private static string[] Dreier(JsonObject z) => new[] { z["name"]!.GetValue<string>(), z["wert"]!.GetValue<string>(), z["art"]!.GetValue<string>() };
+    /// <summary>Die Tour ist zu Ende: Bericht und Tagebuch werden einmal festgeschrieben. Alles, was danach gerechnet wird, lässt sie in Ruhe.</summary>
+    private void SchreibeFest()
+    {
+        if (_t.Zeilen is not null) return; HefteEin(Offenes); string linie = T("szene.bericht_linie"); var z = Fmt.Fest(() => Berichtszeilen().Select(Dreier)); int nr = _t.Bericht?.Linie is { } l && WirklichEigen(l) ? Berichtszeilen().ToList().FindLastIndex(x => x["name"]!.GetValue<string>() == linie) : -1; if (nr >= 0) z[nr][2] = Eigenart; _t.Zeilen = z;
     }
     /// <summary>Was zu dem Ziel gehört, das gerade zu Ende ist, die Zeit auf der Uhr gleich nach den ersten drei Zeilen.</summary>
     private IEnumerable<JsonObject> Zielzeilen() { var z = (_t.Expedition ? Expeditionsbericht() : Tourzeilen()).ToList(); return z.Take(3).Concat(Zeitzeilen()).Concat(z.Skip(3)); }
     private IEnumerable<JsonObject> Tourzeilen() => (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), z.Name.Schluessel == "szene.bericht_linie" && _t.Bericht?.Linie is { Name.Length: > 0 } eigen && WirklichEigen(eigen) ? eigen.Name : Zahlen(z), Berichtart(z)));
     /// <summary>Große Zahlen bekommen die Trennzeichen der Sprache.</summary>
     private string Zahlen(Berichtszeile z) => z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);
-    private static string Berichtart(Berichtszeile z) => z.Art == "tot" || z.Art == "ausgang" && z.Wert.Schluessel.Contains("tot", StringComparison.Ordinal) ? "achtung" : z.Art is "neu" or "gipfel" ? "ok" : "";
+    private static string Berichtart(Berichtszeile z) => z.Art == "tot" || z.Art == "ausgang" && z.Wert.Schluessel.Contains("tot", StringComparison.Ordinal) ? "achtung" : z.Art is "neu" or "gipfel" or "gerettet" or "geholfen" ? "ok" : "";
 }

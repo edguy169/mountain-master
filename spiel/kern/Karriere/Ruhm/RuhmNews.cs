@@ -111,6 +111,9 @@ public sealed partial class Ruhmthema
             bool eigen = e.Ziel.Length > 0 && ziele.Contains(e.Ziel), bekannt = e.Wer.Any(w => w != K.Spieler && K.Beziehungen.Kennt(K.Spieler, w)); double huerde = (e.Person ? _huerdePerson : _huerdeTour)[Wo(e)];
             if (e.Immer || eigen || bekannt || e.Neu && e.Wert >= huerde) seite.Add((e, eigen, bekannt));
         }
+        // Von einem Berg steht höchstens eine gewöhnliche Tour und eine Rekordzeit im Monat darin, die wichtigste. Sonst füllt ein Klettergarten, an dem jeden Tag jemand unterwegs ist, die ganze Seite
+        static string Gewoehnlich(Ereignis e) => e.Ziel.Length == 0 ? "" : e.Text.Schluessel is "karriere_ruhm.news_tour" or "karriere_ruhm.news_schnellste" ? e.Text.Schluessel + e.Ziel : "";
+        var schon = new HashSet<string>(StringComparer.Ordinal); foreach (var x in seite.OrderByDescending(x => x.E.Wer.Contains(K.Spieler)).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).ToArray()) if (Gewoehnlich(x.E) is { Length: > 0 } s && !schon.Add(s)) seite.Remove(x);
         if (seite.Count == 0) return; int n = 0;
         var reihe = seite.OrderByDescending(x => x.Eigen).ThenByDescending(x => x.Bekannt).ThenByDescending(x => x.E.Immer).ThenByDescending(x => x.E.Wert).ThenBy(x => x.E.Tag).Select(x => x.E).ToList();
         // Neue Bücher und Filme eines Monats stehen in einer Zeile, dort, wo der wichtigste davon stünde. Nur Bestseller bekommen eine eigene

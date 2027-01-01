@@ -113,6 +113,8 @@ public sealed partial class Spielwerte : ISeitenwerte
         {
             _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge(); KarriereEndgueltig = stand["karriere_endgueltig"]?.GetValue<bool>() ?? false; if (FuerKarriere) { if (_z.Neu is { } f) _neu = Entwurf(f); return; }
             if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
+            // Solange man die Figur einer Kindheit erst anlegt, ist noch niemand im Team (FIX-14, Punkt 70)
+            if (_z.Kindheit.Length > 0 && Kind is null && _z.Neu is { } wird && _z.Teams.All(x => x.Leute.Count == 0)) { _kern.Ansicht.Vergiss(); _neu = Entwurf(wird); Heimat(); Aussehen(); Talent(); Charakter(); return; }
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
             if (_z.Gebiet.Length == 0 && InKindheit) { _kern.Ansicht.Vergiss(); if (_z.Neu is { } j) _neu = Entwurf(j); Kindheitsseite(); return; }
             _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();

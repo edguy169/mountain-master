@@ -180,7 +180,8 @@
 
   window.Bau = {
     h: h, t: t, glatt: glatt, namensfeld: namensfeld, zuklappen: zuklappen, aufklappen: aufklappen, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
-    setzeTexte: function (neu) { texte = neu || {}; },
+    /** Ein Fenster bringt nur seine eigenen Wörter mit. Die der Seite darunter bleiben, sonst stünden ihre Knöpfe nach dem Neubauen leer da (FIX-14, Prüfer 9 Fund 57). */
+    setzeTexte: function (neu, andereSprache) { if (andereSprache) texte = {}; for (var k in neu) texte[k] = neu[k]; },
     blaettert: function () { return blaettert; },
     seiten: {},
     vergissPortraet: function () { portraet = null; }

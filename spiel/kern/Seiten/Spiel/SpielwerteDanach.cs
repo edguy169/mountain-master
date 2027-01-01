@@ -13,9 +13,9 @@ public sealed partial class Spielwerte
     {
         if (!KannDanach) return; if (_t.Danach is null)
         {
-            _t.Danach = new(); foreach (var (tag, text) in _kern.Nachspieltexte(_t.Ich)) _t.Danach.Add(new[] { tag is { } t ? Fmt.TagMonat(t) : "", _kern.Texte.Hole(text) });
+            SchreibeFest(); var l = _kern.Nachspieltexte(_t.Ich); _t.Danach = Fmt.Fest(() => l.Select(z => new[] { z.Tag is { } t ? Fmt.TagMonat(t) : "", _kern.Texte.Hole(z.Text) }));
         }
         _t.ZeigtDanach = !_t.ZeigtDanach;
     }
-    private JsonObject Danachblatt() => new() { ["geht"] = KannDanach, ["offen"] = KannDanach && _t.ZeigtDanach, ["zeilen"] = Liste(KannDanach && _t.ZeigtDanach && _t.Danach is { } l ? l.Select(z => Paar(z[0], z[1])) : Enumerable.Empty<JsonObject>()) };
+    private JsonObject Danachblatt() => new() { ["geht"] = KannDanach, ["offen"] = KannDanach && _t.ZeigtDanach, ["zeilen"] = Liste(KannDanach && _t.ZeigtDanach && _t.Danach is { } l ? l.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]))) : Enumerable.Empty<JsonObject>()) };
 }

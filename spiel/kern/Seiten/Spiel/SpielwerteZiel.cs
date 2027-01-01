@@ -185,7 +185,10 @@ public sealed partial class Spielwerte
             case "jahr": SetzeJahr(Gebiet.Ab + Kreis(_z.Jahr - Gebiet.Ab, richtung, Weltjahr.Letztes - Gebiet.Ab + 1)); break;
             case "monat": _z.Monat = 1 + Kreis(_z.Monat - 1, richtung, 12); break;
             case "route": if (!_z.BergOffen) NaechsteRoute(richtung); break;
-            case "stil": SetzeStil(Naechstes(MoeglicheStile, Weise(_z.Stil), richtung)); break;
+            case "stil":
+                // Wer allein gehen wollte und sich nur die anderen Stile ansieht, geht danach wieder allein (FIX-14, Punkt 94)
+                var (stil, vorher) = (Naechstes(MoeglicheStile, Weise(_z.Stil), richtung), _z.Stil); if (Weise(vorher) == Expeditionsart.Alpinstil && stil != Expeditionsart.Alpinstil) _z.AlpinWar = vorher;
+                SetzeStil(stil == Expeditionsart.Alpinstil && Weise(vorher) != Expeditionsart.Alpinstil ? _z.AlpinWar : stil == Expeditionsart.Alpinstil ? vorher : stil); break;
             case "solo": if (Weise(_z.Stil) == Expeditionsart.Alpinstil) SetzeStil(Allein ? Expeditionsart.Alpinstil : Expeditionsart.Allein); break;
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); _z.HochtraegerJe[_z.Stil] = _z.Hochtraeger; } break;
@@ -196,7 +199,7 @@ public sealed partial class Spielwerte
             case "radio": _z.Radio = !_z.Radio; break;
             case "bescheid": _z.Bescheid = !_z.Bescheid; break;
             case "abstieg": var ids = Abstiegsrouten(Berg).Select(r => r.Id).Prepend("").ToList(); _z.Abstieg = ids[Kreis(Math.Max(0, ids.IndexOf(_z.Abstieg)), richtung, ids.Count)]; break;
-            case "worum": _z.Worum = (_z.Worum + 1) % Worumnamen.Length; break;
+            case "worum": _z.Worum = Kreis(_z.Worum, richtung, Worumnamen.Length); break;
             case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
             case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }

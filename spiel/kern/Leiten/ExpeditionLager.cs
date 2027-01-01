@@ -5,7 +5,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Warum etwas heute nicht geht (P78, P119).</summary>
-public enum Lagergrund : byte { Geht, NichtUnten, ZuHoch, KeineKraft, Krank, NichtsAngeschlagen, NiemandKrank, SchlechteSicht, SchonGeredet, KeinStreit, NiemandDa, Sturm, Unterwegs, NichtsNeues }
+public enum Lagergrund : byte { Geht, NichtUnten, ZuHoch, KeineKraft, Krank, NichtsAngeschlagen, NiemandKrank, SchlechteSicht, SchonGeredet, KeinStreit, NiemandDa, Sturm, Unterwegs, NichtsNeues, KeinBuch }
 
 /// <summary>Warum „Weiter, bis etwas passiert“ anhält (P78).</summary>
 public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank, Notruf, EssenKnapp, Frage, Todesfall, LagerWeg, Ende, ZeitReichtNicht, Gipfel }
@@ -143,6 +143,8 @@ public sealed partial class Expedition
 
     /// <summary>Geht das heute, und wenn nicht, warum? Gewürfelt wird dabei nichts.</summary>
     /// <param name="mit">Mit wem, beim Reden, Mut machen und Vertragen. 0 heißt, ob es überhaupt mit jemandem geht.</param>
+    /// <summary>Hat er einen Vertrag für ein Buch, das noch nicht fertig ist? Ohne gibt es nichts zu schreiben, bei einer einzelnen Tour also nie (Merkliste 59).</summary>
+    public Func<int, bool>? SchreibtAnBuch { get; set; }
     public Lagergrund KannHeute(int wer, Tagwerk was, int mit = 0)
     {
         var x = Von(wer); if (!x.Da || x.Erkundet is not null) return Lagergrund.Unterwegs; if (was is Tagwerk.Ruhen or Tagwerk.Frei) return Lagergrund.Geht; var k = x.M.Koerper; bool krank = k.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(k) >= Stufe.Mittel;
@@ -157,7 +159,7 @@ public sealed partial class Expedition
         if (x.Wo > 0) return Lagergrund.NichtUnten;
         switch (was)
         {
-            case Tagwerk.Schreiben: return Lagergrund.Geht;
+            case Tagwerk.Schreiben: return SchreibtAnBuch?.Invoke(wer) == true ? Lagergrund.Geht : Lagergrund.KeinBuch;
             case Tagwerk.Besuchen: return AndereDa?.Invoke(Heute) == true && BesucheAndere is not null ? Lagergrund.Geht : Lagergrund.NiemandDa;
             case Tagwerk.Erkunden: return krank ? Lagergrund.Krank : k.Energie < Basislager.KleineTour.EnergieAb ? Lagergrund.KeineKraft : Berg.Wetter(Heute) == Phase.Sturm ? Lagergrund.Sturm : (mit > 0 ? !KannMit(Von(mit)) : !Da.Any(o => o != x && KannMit(o))) ? Lagergrund.NiemandDa : Berg.Aussicht(x.M, Heute).Count == 0 ? Lagergrund.NichtsNeues : Lagergrund.Geht;
             case Tagwerk.Trainieren: return Lager[0].Hoehe > L.TrainierenBis ? Lagergrund.ZuHoch : krank ? Lagergrund.Krank : L.DarfTrainieren(Jetzt(x), Lager[0].Hoehe, k.Hoehenkrankheit) ? Lagergrund.Geht : Lagergrund.KeineKraft;

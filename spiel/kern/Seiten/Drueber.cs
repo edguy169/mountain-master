@@ -37,7 +37,7 @@ public sealed class MenueSeite : WerteSeite
             ["kann_speichern"] = Kern.KannSpeichern && !Kern.SpeichertVonSelbst,
             ["kann_laden"] = Kern.KannLaden && (!Kern.SpeichertVonSelbst || Kern.Spielstaende.Any(x => x.Kennung != Kern.Standkennung)),
             ["gespeichert"] = _gespeichert,
-            ["meldung"] = Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
+            ["meldung"] = Kern.SpielstandMeldung,
         };
         _gespeichert = false;
         return w;
@@ -72,7 +72,7 @@ public sealed class StaendeSeite : WerteSeite
                     ["jetzt"] = jetzt, ["geht"] = k.Lesbar && !selbst, ["grund"] = !k.Lesbar ? T("seite.staende_unlesbar") : selbst ? T("seite.staende_laeuft") : "", ["kopie"] = k.Lesbar && a is { Endgueltig: false },
                 };
             }).ToArray()),
-            ["meldung"] = Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
+            ["meldung"] = Kern.SpielstandMeldung,
         };
     }
 }
@@ -121,7 +121,7 @@ public sealed class EinstellungenSeite : WerteSeite
         var e = Kern.Einstellungen;
         switch (zeile)
         {
-            case "sprache": e.Sprache = Naechster(Texte.Sprachen, e.Sprache, richtung); Kern.Texte.WaehleSprache(e.Sprache); break;
+            case "sprache": e.Sprache = Naechster(Einstellungen.Waehlbar, e.Sprache, richtung); Kern.Texte.WaehleSprache(e.Sprache); break;
             case "einheiten": e.Einheiten = Naechster(Einstellungen.AlleEinheiten, e.Einheiten, richtung); break;
             case "anzeige": e.Anzeige = Naechster(Einstellungen.AlleAnzeigen, e.Anzeige, richtung); Kern.AnzeigeGewechselt(); break;
             default: return;
@@ -144,10 +144,10 @@ public sealed class EinstellungenSeite : WerteSeite
         JsonObject Zeile(string id, string name, string wert) => new() { ["id"] = id, ["name"] = Kern.Texte.Hole(name), ["wert"] = Kern.Texte.Hole(wert), ["frei"] = true };
         return new JsonObject
         {
-            ["zeilen"] = new JsonArray(
-                Zeile("sprache", "einstellungen.sprache", e.Sprache == "de" ? "einstellungen.name_de" : "einstellungen.name_en"),
+            // Solange es nur eine Sprache gibt, ist da nichts zu wählen, und die Zeile fehlt
+            ["zeilen"] = new JsonArray((Einstellungen.Waehlbar.Count > 1 ? new[] { Zeile("sprache", "einstellungen.sprache", e.Sprache == "de" ? "einstellungen.name_de" : "einstellungen.name_en") } : Array.Empty<JsonObject>()).Concat(new[] {
                 Zeile("einheiten", "einstellungen.einheiten", e.Einheiten == Einstellungen.EinheitenFuss ? "einstellungen.fuss" : "einstellungen.meter"),
-                Zeile("anzeige", "einstellungen.anzeige", e.Anzeige == Einstellungen.AnzeigeFenster ? "einstellungen.fenster" : "einstellungen.vollbild")),
+                Zeile("anzeige", "einstellungen.anzeige", e.Anzeige == Einstellungen.AnzeigeFenster ? "einstellungen.fenster" : "einstellungen.vollbild") }).ToArray<JsonNode?>()),
             ["meldung"] = _gespeichert ? "" : Kern.Texte.Hole("einstellungen.nicht_gespeichert"),
         };
     }

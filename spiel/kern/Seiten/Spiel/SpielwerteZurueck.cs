@@ -16,7 +16,7 @@ public sealed partial class Spielwerte
     private string ZurueckOderSchluss()
     {
         _kern.RechneTourZuEnde(); if (!DarfBleiben || InKarriere && Gruppe is { WarOben: true } || _t.Erkundet || _kern.Koerper(_t.Ich).Tot || Gruppe is not { Stand: Gruppenstand.Unten } || _kern.Bergtour!.Verlauf.Stuecke.Count == 0 || Drueben) return Beende();
-        if (MeineFahrt is not null) Kw!.Zeit.NachVersuch(); StelleRekordbuch(); _t.Tagebuch.AddRange(Szenentagebuch()); var ende = AlleUnten().AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(Titel);
+        if (MeineFahrt is not null) Kw!.Zeit.NachVersuch(); StelleRekordbuch(); HefteEin(Szenentagebuch); var ende = AlleUnten().AddDays(1); var (linie, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); Merke(() => Titel);
         var vorher = _kern.Bergtour!.Verlauf.Unten(ende); _t.Unterwegs = false; (_t.TageGewartet, _t.TageErkundet) = vorher;
         WerFehlt();
         StelleTour(ende, false); BisHeute(ende); _t.Zurueck = true; return Seitennamen.Expedition;
@@ -30,7 +30,7 @@ public sealed partial class Spielwerte
     {
         bool fehlt = false; foreach (int n in _t.Leute.Where(n => n != _t.Ich).ToArray()) if (_kern.WoIst(n) is not Kern.Notfall.Verbleib.Bereit and var was)
         {
-            fehlt = true; _t.Fehlen.RemoveAll(f => f.Wer == n); var f = new Fehlender { Wer = n, Was = was, Leiden = was == Kern.Notfall.Verbleib.Verletzt ? Kern.Notfall.Rueckkehr.Leidet(_kern.Koerper(n)) : null }; _t.Fehlen.Add(f); _t.Tagebuch.Add(new(Tourtag, 20, Fehltsatz(f)));
+            fehlt = true; _t.Fehlen.RemoveAll(f => f.Wer == n); var f = new Fehlender { Wer = n, Was = was, Leiden = was == Kern.Notfall.Verbleib.Verletzt ? Kern.Notfall.Rueckkehr.Leidet(_kern.Koerper(n)) : null }; _t.Fehlen.Add(f); HefteEin(Tourtag, 20, () => Fehltsatz(f));
             Streiche(n, was == Kern.Notfall.Verbleib.Verletzt);
         }
         return fehlt;
@@ -49,15 +49,15 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Hält fest, was beim Ziel eben herausgekommen ist, so wie es später im Bericht steht.</summary>
-    private void Merke(string titel)
+    private void Merke(Func<string> titel)
     {
-        var bisher = _t.Bericht; _t.Bericht = _t.Letzter; _t.Ziele.Add(Zielzeilen().Select(z => new[] { z["name"]!.GetValue<string>(), z["wert"]!.GetValue<string>(), z["art"]!.GetValue<string>() }).Prepend(new[] { T("seite.ziel_nr", ("nr", _t.Ziele.Count + 1)), titel, "" }).ToList()); _t.Bericht = bisher;
+        var bisher = _t.Bericht; _t.Bericht = _t.Letzter; _t.Ziele.Add(Fmt.Fest(() => Zielzeilen().Select(Dreier).Prepend(new[] { T("seite.ziel_nr", ("nr", _t.Ziele.Count + 1)), titel(), "ziel" }))); _t.Bericht = bisher;
     }
     /// <summary>Alle gemerkten Ziele, dann das letzte, wenn seit dem letzten Merken noch etwas geschah.</summary>
     private IEnumerable<JsonObject> MitFrueherenZielen(IEnumerable<JsonObject> jetzt)
     {
-        foreach (var z in _t.Ziele.SelectMany(z => z)) yield return Paar(z[0], z[1], z[2]); if (_t.NurGemerkt) yield break;
-        if (_t.Ziele.Count > 0) yield return Paar(T("seite.ziel_nr", ("nr", _t.Ziele.Count + 1)), Titel); foreach (var z in jetzt) yield return z;
+        foreach (var z in _t.Ziele.SelectMany(z => z)) yield return Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2]); if (_t.NurGemerkt) yield break;
+        if (_t.Ziele.Count > 0) yield return Paar(T("seite.ziel_nr", ("nr", _t.Ziele.Count + 1)), Titel, "ziel"); foreach (var z in jetzt) yield return z;
     }
 
     /// <summary>Nach Hause. Ist seit der Rückkehr nichts mehr geschehen, zeigt der Bericht nur die gemerkten Ziele und die letzte Linie.</summary>
@@ -65,7 +65,7 @@ public sealed partial class Spielwerte
     {
         _t.Zurueck = false; if (_t.Expedition) { Ex!.FahrHeim(); return NachTag(); }
         if (_t.Letzter is null || _kern.Bergtour!.Verlauf.Stuecke.Count > 0) return Beende();
-        _t.NurGemerkt = true; MerkeLawinen(); _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        _t.NurGemerkt = true; MerkeLawinen(); _t.Bericht = _t.Letzter; NachEigenerLinie(_t.Bericht); _t.Ergebnis = null; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
     }
 
     /// <summary>Die Knöpfe dazu: noch ein Ziel, eine andere Route, mit anderen Leuten, nach Hause.</summary>
@@ -168,9 +168,9 @@ public sealed partial class Spielwerte
     private string BeginneNeuesZiel(Planlinie linie)
     {
         if (Ex is not null) { StelleRekordbuch(); var (l, bis, ab) = Geklettert(); _t.Letzter = new Tourbericht { Tag = Tourtag, Linie = l, Glied = bis, Ab = ab }; NachDerUhr(_t.Letzter); // Gemerkt wird das alte Ziel: Berg und Route stehen dafür kurz wieder wie vorher
-            var neu = (_z.Berg, _z.Route, _z.Linien.Gewaehlt); (_z.Berg, _z.Route, _z.Linien.Gewaehlt) = (_t.BergVorher, _t.RouteVorher, _t.LinieVorher); Merke(Titel); (_z.Berg, _z.Route, _z.Linien.Gewaehlt) = neu; }
+            var neu = (_z.Berg, _z.Route, _z.Linien.Gewaehlt); (_z.Berg, _z.Route, _z.Linien.Gewaehlt) = (_t.BergVorher, _t.RouteVorher, _t.LinieVorher); Merke(() => Titel); (_z.Berg, _z.Route, _z.Linien.Gewaehlt) = neu; }
         var tag = Tourtag; int von = _kern.Ansicht.LinieAus(_t.LinieVon ?? Planlinie).Start; var da = _t.Leute.ToHashSet();
-        if (Ex is not null) { _t.Tagebuch.AddRange(Lagertagebuch()); _kern.BeendeExpedition(); _t.Expedition = false; }
+        if (Ex is not null) { HefteEin(Lagertagebuch); _kern.BeendeExpedition(); _t.Expedition = false; }
         Gilt(linie); int nach = _kern.Ansicht.LinieAus(Planlinie).Start; tag = tag.AddDays(Umzugstage(von, nach));
         var neue = _z.Teams[0].Leute.Where(n => !da.Contains(n)).ToList(); if (neue.Count > 0) _kern.BeginneTour(neue, nach, tag); _t.Leute = _z.Teams[0].Leute.ToList(); _t.NeuesZiel = _t.Zurueck = false; _t.LinieVon = null;
         if (MitLagern) { _t.Expedition = true; if (!StarteExpedition(tag, null, true)) { _t.Expedition = false; StelleTour(tag, false); return Frage(KeineLagerHier); } } else StelleTour(tag, false);

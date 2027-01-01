@@ -76,3 +76,6 @@
 .wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }
 .zuhause { gap: 12px; padding-bottom: 18px; } .wm .zuhause .woche > .unten { padding-top: 8px; } .wm .zuhause .woche > .unten .klein { height: 34px; }
 .vorhaben .dreier .b-ideen { flex: 1.6; } .vorhaben .dreier .b-geplant { flex: 1.3; }
+/* Die untere Reihe zeigt alle ihre Zeilen ganz (Nacharbeit zu WM-SEITEN Teil D) */
+.zuhause .jetzt .blatt { padding-top: 12px; padding-bottom: 12px; } .zuhause .jetzt .ding strong { font-size: 18px; line-height: 1.17; }
+.wm .zuhause .dreier .reihe { min-height: 27px; } .wm .zuhause .dreier .kasten.block { padding-top: 11px; padding-bottom: 11px; gap: 6px; }

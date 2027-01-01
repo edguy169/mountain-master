@@ -17,6 +17,8 @@ public static class MitredenTests
             var uhr = System.Diagnostics.Stopwatch.StartNew(); t.Klick("los"); Console.WriteLine($"       {name}: {uhr.Elapsed.TotalSeconds:0.0} s, {t.Drueber ?? t.Seite}");
             if (schwach) Ist.Gleich("frage", t.Drueber ?? t.Seite, name + ": schwache Partner sagen etwas");
             if ((t.Drueber ?? t.Seite) != "frage") continue;
+            string titel = t.Werte["titel"]!.GetValue<string>(); var gruende = t.Werte["gruende"]!.AsArray().Select(x => x!.GetValue<string>()).ToArray(); foreach (string z in gruende) Console.WriteLine("         " + z);
+            Ist.Wahr(titel.Length is > 0 and <= 60 && gruende.Length > 0 && gruende.Distinct().Count() == gruende.Length, "kurze Überschrift, die Gründe einzeln darunter (FIX-14, Punkt 99)");
             Console.WriteLine($"       {t.Werte["titel"]} -> {t.Werte["antworten"]!.ToJsonString()}");
             t.Klick("antwort", ("nr", 0)); Console.WriteLine($"       danach {t.Drueber ?? t.Seite}");
         }

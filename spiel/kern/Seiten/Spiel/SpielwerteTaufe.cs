@@ -36,8 +36,8 @@ public sealed partial class Spielwerte
     }
     public void TaufeRoute(string name)
     {
-        if (_t.Bericht is not { Erste: true, Linie: { } l }) return; name = SaubererName(name); _t.Taufhinweis = ""; if (name.Length == 0) return; if (NameVergeben(name, l)) { _t.Taufhinweis = T("seite.bericht_name_vergeben"); return; }
-        l.Name = name; foreach (var x in _z.Linien.Gemerkt.Append(_z.Linien.Gewaehlt).OfType<Planlinie>().Where(x => SelbeLinie(x, l))) x.Name = name;
+        if (_t.Bericht is not { Erste: true, Linie: { } l }) return; name = SaubererName(name); _t.Taufhinweis = ""; if (name.Length == 0) return; if (NameVergeben(name, l)) { _t.Taufhinweis = Fmt.Fest(() => T("seite.bericht_name_vergeben")); return; }
+        l.Name = name; foreach (var x in _z.Linien.Gemerkt.Append(_z.Linien.Gewaehlt).OfType<Planlinie>().Where(x => SelbeLinie(x, l))) x.Name = name; foreach (var z in _t.Zeilen ?? new()) if (z[2] == Eigenart) z[1] = name;
     }
     public string Bergname(string gebiet, string berg) => _ziele?.Gebiete.FirstOrDefault(g => g.Karte == gebiet)?.Berge.FirstOrDefault(b => b.Id == berg) is { } b ? _kern.Bergnamen.Ort(gebiet, b.Name, Englisch) : "";
     public (string Name, string Ort) Standtitel
@@ -48,5 +48,5 @@ public sealed partial class Spielwerte
             return (name, IstAbenteuer ? Abenteuertitel : _ziele.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet)?.Berge.FirstOrDefault(b => b.Id == _z.Berg) is { } b ? Bergname(b) : "");
         }
     }
-    private JsonObject Taufe() => _t.Bericht is not { Erste: true, Linie: { } l } b ? new JsonObject() : new JsonObject { ["frage"] = T("seite.bericht_name_frage"), ["name"] = l.Name, ["hinweis"] = _t.Taufhinweis, ["vorschlaege"] = Texteliste(b.Vorschlaege) };
+    private JsonObject Taufe() => _t.Bericht is not { Erste: true, Linie: { } l } b ? new JsonObject() : new JsonObject { ["frage"] = T("seite.bericht_name_frage"), ["name"] = l.Name, ["hinweis"] = Fmt.Lies(_t.Taufhinweis), ["vorschlaege"] = Texteliste(b.Vorschlaege) };
 }

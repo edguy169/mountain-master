@@ -77,7 +77,7 @@
 
   // ---- Genehmigungen, Expedition, Vereine ----
   seite(D + 'genehmigung', [[[360, 'fahrten'], ['berg', 'ohne']]]);
-  seite(D + 'leiten', ['+weg', [['leute'], [440, 'geld', 'material']]], function (d) {
+  seite(D + 'leiten', ['+weg', [['leute', 'material'], [440, 'geld']]], function (d) {
     return d.weg.length ? { '+weg': h('section', '.papier.block.expeditionsweg', null, h('div', '.blatt', null, [h('div', '.worum', null, d.worum), h('div', '.stationen', null, d.weg.map(function (w) { return h('div', '.station' + (w.art ? '.' + w.art : ''), null, [h('span', '', null, w.tag), h('i', '', null, w.art === 'fertig' ? B.zeichen('ok', 16, 2.6) : null), h('strong', '', null, w.name)]); }))])) } : {};
   });
   seite(D + 'verein', ['verein', [['andere'], ['letzte', 'stiftungen']]]);
