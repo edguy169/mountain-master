@@ -77,7 +77,9 @@ public sealed class Lehrtour
         if (_nr >= Plan.Lektionen.Length) { if (s.ZuEnde) return Lehrstand.Fertig; s.Halt = null; return s.Weiter() is not null ? Lehrstand.Szene : Lehrstand.Fertig; }
         Oeffne(); return Lehrstand.Lektion;
     }
-    private void Oeffne() { _offen = true; _weg.Clear(); if (Plan.Lektionen[_nr].Vorher is { Length: > 0 } v) Tu(v); }
+    /// <summary>Auf einer festen Tour wird niemand ernst verletzt. Dazu gehört auch, dass eine kleine Wunde in der zweiten Nacht nicht schlimmer wird, der Mentor passt darauf auf (FIX-14 E).</summary>
+    private void PasstAuf() { if (!Plan.Frei && Gruppe is { } g) foreach (var l in g.Leute) foreach (var x in l.Koerper.Leiden) if (x.Art == Zustandsart.OffeneWunde && x.Stufe > Stufe.Leicht) x.Stufe = Stufe.Leicht; }
+    private void Oeffne() { PasstAuf(); _offen = true; _weg.Clear(); if (Plan.Lektionen[_nr].Vorher is { Length: > 0 } v) Tu(v); }
 
     /// <summary>Man drückt einen Knopf der Lektion. Ja, wenn es damit weitergeht.</summary>
     internal bool Waehle(int nr)
@@ -91,7 +93,7 @@ public sealed class Lehrtour
     private bool Versuche(Lektion l)
     {
         _versuche++; Tu("kraft:-6 zeit:0.3 marke:probiert"); bool? wie = _kind.EinVersuch(_versuche); Folge = Text(l.Id + (wie is null ? "_daneben_folge" : wie == true ? "_drueber_folge" : _versuche >= _kind.Hoechstversuche ? "_genug_folge" : "_verletzt_folge")); if (wie is null) return false;
-        _marken.Add("geprueft"); if (wie == true) { _marken.Add("geschafft"); _marken.Add("gestiegen"); } else if (_versuche < _kind.Hoechstversuche && Gruppe is { } g) _k.Koerperregeln.Verletze(g.Leute.First(x => x.Nummer == _kind.Spieler).Koerper, Zustandsart.OffeneWunde, Stufe.Leicht); return true;
+        _marken.Add("geprueft"); if (wie == true) { _marken.Add("geschafft"); _marken.Add("gestiegen"); } else if (_versuche < _kind.Hoechstversuche && Gruppe is { } g) { var ko = g.Leute.First(x => x.Nummer == _kind.Spieler).Koerper; _k.Koerperregeln.Verletze(ko, Zustandsart.OffeneWunde, Stufe.Leicht); ko.Leiden.First(x => x.Art == Zustandsart.OffeneWunde).Verbunden = true; /* der Mentor verbindet sie gleich, sonst entzündet sie sich auf einer langen Tour (FIX-14 E) */ } return true;
     }
     /// <summary>Dasselbe auf einer anderen Seite als der am Berg.</summary>
     internal void Nimm(Lehrknopf k) { if (Jetzt is null) return; int nr = Knoepfe.ToList().IndexOf(k); if (nr >= 0) Waehle(nr); }
