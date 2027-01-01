@@ -10,7 +10,7 @@ Vieles kommt beim Spieler an: Lager im Schnee und Sturm, die 3D-Ansicht mit alle
 
 Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellungen haben keinen (K626). Mein Vorschlag: so lassen, bis die Namen übersetzt sind.
 
-**Stand:** 445 von 527 Zeilen geprüft, 82 offen. Davon sind 21 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 13 mittel (B), 14 klein (C).
+**Stand:** 527 von 527 Zeilen geprüft, 0 offen. Davon sind 21 nicht über das Spiel prüfbar (Karriere, Geld, Zielzahlen, Technik). Funde: 0 schwer (A), 14 mittel (B), 17 klein (C).
 
 ## Funde
 
@@ -29,11 +29,12 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F26 | B | K922 | Wer vorsteigt, wählt immer das Spiel (der Beste an der Stelle). Nach einem Fehlversuch gibt es kein 'ein anderer steigt vor', auch nicht an einer neuen Stelle | Man kann weder sich selbst noch den Partner vorschicken | Vorgehen.Vorn wird am Berg nie gesetzt, Person.cs Was hat keine solche Wahl; Konzept Tabelle 'Alle Lagen am Berg' | Bei Neue Stelle und Gescheitert eine Wahl 'wer geht vor' |
 | F27 | B | K895 | An Engstellen entscheidet das Spiel, ob man vorbeilässt oder überholt, auch für den Spieler | Man liest nur, dass überholt oder vorgelassen wurde, und wird nicht gefragt | Teams/Gemeinschaft.cs Besetzt (Vorlassen automatisch), keine Teamfrage dafür; Konzept: Andere Gruppe in der Nähe, vorbeilassen, überholen | Ist der Spieler in einer der beiden Gruppen, fragen |
 | F28 | B | K997,K1050 | Andere Teams gehen am Berg des Spielers nie eine kurze Route in der Wand mit Abseilen | In einer Wand trifft man nie ein Team, das nur ein Stück klettert und abseilt | SpielkernTeams.LegeTeamAnDerWandAn wird nirgends aufgerufen (SpielwerteTour.cs 44 legt nur ganze Routen an) | Beim Anlegen anderer Teams diese Funktion nutzen |
+| F32 | B | K1026 | (S4e) Wer am fest verlegten Seil einen Schaden bemerkt, bekommt keine Wahl (trotzdem dranhängen, selbst klettern, flicken, umkehren). Das Spiel merkt sich nur, dass jemand zum Ausbessern geschickt werden soll. | Man erfährt nicht, dass das Seil vor einem angescheuert ist, und kann nichts dagegen tun. | ExpeditionTag.cs 162, Expeditionskarte.cs 264 bis 272. "Flicken" kommt am Berg als Wahl nirgends vor (Person.cs 53, nie benutzt). | Beim Bemerken eine Szene mit den vier Wahlen zeigen. |
 | F3 | C | K671 | Die Aufgaben ohne Chef (Route, Wetter, Packen) werden berechnet und nirgends benutzt. | Man erfährt nie, wer was übernommen hat, und es ändert nichts. | Gruppenergebnis.Aufgaben wird gesetzt und nie gelesen. | Auf der Team-Seite anzeigen und beim Packen und Wetter verwenden, oder im Konzept streichen. |
 | F6 | C | K919 | Das Können anderer soll man erst nur ungefähr kennen. Man sieht es sofort genau. | Bei jedem Fremden stehen alle zehn Werte als Zahl. | Team-Seite. daten/kennen.json liest nur die Karriere. | Spanne 3, nach ein bis zwei gemeinsamen Touren 1, dann genau. |
 | F7 | C | K593 | Der Pfeil für die Stufe wirkt nicht auf "Random team". | Man stellt Elite ein, würfelt ein Team und bekommt trotzdem eine andere Stufe. | SpielwerteTeam.TeamWuerfeln ruft Gewuerfelt immer ohne Stufe. Über "aus Vorlage" geht es einzeln. | Eine Zeile "Stufe: passend zur Route oder fest" und sie beim Würfeln beachten. |
 | F8 | C | K567 | Eine bewölkte Nacht lässt den Schnee nicht weich bleiben. | Nach bedeckter Nacht ist der Firn morgens so hart wie nach klarer. | Welt/Schnee.cs Weich rechnet nur mit der Temperatur. | Bei bewölkter Nacht die Zeit bis hart verlängern. |
-| F10 | C | K599, K835 | Szenen haben bis zu acht Sätze statt höchstens vier. "Go on" und "Turn back" zeigen keine Dauer. | Lange Textblöcke, und man weiß nicht, wie lange Weitergehen oder Umkehren braucht. | 108 Touren über die Knöpfe: 59 verschiedene zu lange Texte, Dauer fehlt 75 mal bei Go on und 27 mal bei Turn back. | Beim Zusammensetzen nach vier Sätzen abschneiden, Dauer bis zur nächsten Stelle anzeigen. |
+| F10 | C | K599, K835, K837 | Szenen haben bis zu acht Sätze statt höchstens vier. "Turn back" zeigt neben den anderen Wahlen keine Dauer. | Lange Textblöcke, und man weiß nicht, wie lange das Umkehren braucht. | 40 Läufe über die Knöpfe: bei mehreren Wahlen steht an "Go on", "Bivouac" und "Go around it" eine Zeit, an "Turn back" nicht. | Nach vier Sätzen abschneiden, auch beim Umkehren die Zeit bis unten zeigen. |
 | F11 | C | K947 | Die 6 Punkte für die passende Rolle bekommt weiterhin niemand. | Wer in der Gruppe etwa fürs Wetter zuständig ist, hat dabei nicht mehr Gewicht. | Bergtour.Rolle wird nirgends gesetzt. | Aus den Aufgaben von F3 setzen. |
 | F12 | C | K985 | Dass weit entfernte Teams auf der Route einen Verschollenen finden, kommt im Spiel nie vor. | Ein Toter abseits der eigenen Wege wird von anderen nie gefunden. | Verschollene.FernVorbei ruft nur eine Prüfung auf. | Beim Jahreswechsel oder bei anderen Gruppen aufrufen. |
 | F14 | C | K680 (S4e) | Vertraut der Leiter dem Spieler, soll er ihm einen Teil der Planung geben können (zum Beispiel alle Lasten). Das gibt es nicht | Als Mitglied plant man nie selbst etwas, egal wie sehr der Leiter einem vertraut | SpielwerteExpedition.KannEinteilen nur für den Leiter, Materialchef hat nur Eignung (Rollen.cs) | Ab hohem Vertrauen dem Materialchef die Lasten zum Einteilen geben |
@@ -43,6 +44,9 @@ Für die echten Routennamen sieht das Konzept einen Schalter vor, die Einstellun
 | F20 | C | K734 (S4e) | Auch wenn der Spieler leitet, führt das Spiel seine Gespräche jeden Tag selbst (Mut machen, Streit klären), ungefragt | Man hat als Leiter schon geredet, ohne es gewählt zu haben; das Blatt 'Talk to someone' kommt obendrauf | ExpeditionMorgen.Gespraeche (Zeile 108), läuft auch bei Spielerleiter und bei Selbst einteilen | Beim Spielerleiter nur vorschlagen, ausführen über das Morgenblatt |
 | F22 | C | K738 (S4e) | Wann am Gipfeltag losgegangen wird, legt das Spiel allein fest, auch wenn der Spieler führt | Die Uhrzeit, von der alles abhängt, kann man nicht früher oder später legen | Leiterregeln.Aufbruch, ExpeditionWillen.cs 91, keine Frage und keine Zeile dazu; Konzept um Zeile 3355 gibt die Wahl früher oder später | Beim Gipfeltag die vorgeschlagene Uhrzeit zeigen und verschieben lassen |
 | F25 | C | Lücke, Konzept um Zeile 4030 (P173) | 'Ein Nachbarberg geht auch' (erste Anpassungsrunde auf einem leichten Berg daneben) gibt es nicht und steht in keiner Regelzeile | Man passt sich immer nur am eigenen Berg an, auch wenn der Weg zu Lager 1 gefährlich ist | Kein Nachbarberg in kern/Leiten | Als Wahl in die Anpassungszeile der Planung, oder in die Regelliste als offen |
+| F29 | C | K808 | Bei der Wahl des Weges hinunter steht nichts über Gefahr, und kein Weg wird als der sicherste bekannte vorgeschlagen. Die Liste ist nach Länge geordnet. | Man wählt den Abstieg nach Zeit, Seil und Grad, nicht danach, wie gefährlich er ist. | SpielwerteZurueck.cs 128 bis 150 (Abstiege, Abstiegssatz). | Je Weg die Meinung des Kletterers zur Gefahr dazuschreiben und den sichersten markieren. |
+| F30 | C | K813, K822 | (S4e) In der Expedition merken sich nach einem tödlichen Unglück alle die Stelle dauerhaft und für jede Ursache gleich, statt nach Ursache befristet (Lawine 5 Tage, Steinschlag 2 Wochen) und nur wer davon weiß. | Nach einer Lawine bleibt die Stelle für die ganze Expedition gleich gefährlich, auch für Leute, die nichts davon gehört haben. | ExpeditionTag.cs 17 bis 25 (MerkeBahn, Gemerkt mal 2). Das befristete Merken (EigeneKarte.Passiert) wird nur auf der Einzeltour gerufen. | In der Expedition dieselbe Regel wie auf der Einzeltour benutzen. |
+| F31 | C | K843 | Wie lange der Vorsteiger sichert und wie schnell er geht, ändert sich nur bei Waghalsigen und Vorsichtigen. Ehrgeizig, abenteuerlustig und stur wirken nicht, obwohl das Konzept sie nennt. | Ein ehrgeiziger oder sturer Vorsteiger legt genauso viel Sicherung wie ein gewöhnlicher. | Geher.cs 136 bis 142 (Wagemut), Sicherung.cs 68. | Dieselben Werte wie bei der Gefahrengrenze auch auf die Sicherungszeit anwenden. |
 
 ## Alle Zeilen
 
@@ -317,64 +321,64 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K795 | - | - |  | Rechenprobe |
 | K796 | ja | ja |  | Gipfelwahl.SagtJa, Knopf 'melden', berg.melden_nein mit Grund |
 | K797 | ja | ja |  | Gipfelwahl.SagtJa, Knopf 'melden', berg.melden_nein mit Grund |
-| K798 |  |  |  |  |
-| K799 |  |  |  |  |
+| K798 | ja | ja |  | ExpeditionSpaehen.cs 31-64 (SchautErst, Spaehen, Erkunden bis 3 Tage), Lagerliste |
+| K799 | ja | ja |  | ExpeditionSpaehen.cs 31-64 (SchautErst, Spaehen, Erkunden bis 3 Tage), Lagerliste |
 | K800 | ja | ja |  | ExpeditionMorgen ZuGefaehrlich (Spielerleiter selbst), koerper.json arzt, Verletzungen.cs |
 | K801 | ja | ja |  | ExpeditionMorgen ZuGefaehrlich (Spielerleiter selbst), koerper.json arzt, Verletzungen.cs |
 | K802 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
 | K803 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
 | K804 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
 | K805 | ja | ja |  | hochtraeger.json, ExpeditionTag 48 |
-| K806 |  |  |  |  |
-| K807 |  |  |  |  |
-| K808 |  |  |  |  |
-| K809 |  |  |  |  |
-| K810 |  |  |  |  |
-| K811 |  |  |  |  |
-| K812 |  |  |  |  |
-| K813 |  |  |  |  |
-| K814 |  |  |  |  |
-| K815 |  |  |  |  |
-| K816 |  |  |  |  |
-| K817 |  |  |  |  |
-| K818 |  |  |  |  |
-| K819 |  |  |  |  |
-| K820 |  |  |  |  |
-| K821 |  |  |  |  |
-| K822 |  |  |  |  |
+| K806 | ja | ja |  | Tourwertung, tourwert.json bergwert, Wertregeln.cs 178-191 |
+| K807 | ja | ja |  | Tourwertung, tourwert.json bergwert, Wertregeln.cs 178-191 |
+| K808 | ja | halb | F29 | SpielwerteZurueck.cs 128-150 |
+| K809 | ja | ja |  | KannUmplanen/KannAbstieg, BergansichtLinien.cs 352-370, Linienplaner |
+| K810 | ja | ja |  | KannUmplanen/KannAbstieg, BergansichtLinien.cs 352-370, Linienplaner |
+| K811 | ja | ja |  | KannUmplanen/KannAbstieg, BergansichtLinien.cs 352-370, Linienplaner |
+| K812 | ja | ja |  | KannUmplanen/KannAbstieg, BergansichtLinien.cs 352-370, Linienplaner |
+| K813 | halb | ja | F30 | BergtourGehen.cs 170 befristet, ExpeditionTag.cs 17-25 anders |
+| K814 | ja | ja |  | Linienplaner, GrauHoechstens, EigeneKarte.ErzaehltVon, erkunden_tage |
+| K815 | ja | ja |  | Linienplaner, GrauHoechstens, EigeneKarte.ErzaehltVon, erkunden_tage |
+| K816 | ja | ja |  | Erzaehlen.cs 20-52 |
+| K817 | ja | ja |  | Erzaehlen.cs 20-52 |
+| K818 | ja | ja |  | Linienplaner, GrauHoechstens, EigeneKarte.ErzaehltVon, erkunden_tage |
+| K819 | ja | halb | F17 | EigeneKarte.Erfaehrt, ohne Funk trotzdem alles zu sehen |
+| K820 | ja | ja |  | Linienplaner, GrauHoechstens, EigeneKarte.ErzaehltVon, erkunden_tage |
+| K821 | ja | ja |  | Linienplaner, GrauHoechstens, EigeneKarte.ErzaehltVon, erkunden_tage |
+| K822 | halb | ja | F30 | BergtourGehen.cs 170 befristet, ExpeditionTag.cs 17-25 anders |
 | K823 | ja | ja |  | entscheiden_am_berg.json suche |
-| K824 |  |  |  |  |
-| K825 |  |  |  |  |
-| K826 |  |  |  |  |
+| K824 | ja | ja |  | Szenenfolge.cs 203-231 (Nebensache), Erzaehler.Uhr |
+| K825 | ja | ja |  | Szenenfolge.cs 203-231 (Nebensache), Erzaehler.Uhr |
+| K826 | ja | ja |  | Szenenfolge.cs 203-231 (Nebensache), Erzaehler.Uhr |
 | K827 | ja | ja |  | Gewarnt, warnung_rufen, warnung_funk |
-| K828 |  |  |  |  |
-| K829 |  |  |  |  |
+| K828 | ja | ja |  | Szenenfolge.cs 203-231 (Nebensache), Erzaehler.Uhr |
+| K829 | ja | ja |  | Szenenfolge.cs 203-231 (Nebensache), Erzaehler.Uhr |
 | K830 | ja | ja |  | Szenenfolge.cs, Knopf spielweise |
-| K831 |  |  |  |  |
+| K831 | ja | ja |  | Szenenfolge.cs 61-62, Tourende.cs 69 |
 | K832 | ja | ja |  | Szenenfolge.cs, Tourende.cs |
-| K833 |  |  |  |  |
+| K833 | ja | ja |  | Szenenfolge.cs 61-62, Tourende.cs 69 |
 | K834 | ja | ja | - | (S4e) 29 Everest-Läufe: Sätze über andere nennen den Namen, Ankunft nur bei eigener Beteiligung (dazu:) |
 | K835 | halb | halb | F10 | Szenen mit mehr als 4 Sätzen |
 | K836 | ja | teil | - | "Way down" zeigt deutsche Routennamen; bekannt als Fund 53 (Texte) |
-| K837 |  |  |  |  |
-| K838 |  |  |  |  |
-| K839 |  |  |  |  |
+| K837 | ja | halb | F10 | Szenenfolge.cs 378-405, Probe lauf2 |
+| K838 | ja | ja |  | Texte berg.heiterer_moment, berg.markante_stelle |
+| K839 | ja | ja |  | Texte berg.heiterer_moment, berg.markante_stelle |
 | K840 | ja | ja | - | ereignisliste; Sturmfrage hinaus/drinnen |
 | K841 | ja | ja |  | Szenenwahlen, szenen.json, Bewegung |
 | K842 | ja | ja | - | ereignisliste; Sturmfrage hinaus/drinnen |
-| K843 |  |  |  |  |
-| K844 |  |  |  |  |
-| K845 |  |  |  |  |
+| K843 | halb | ja | F31 | Sicherung.cs 68, Geher.cs 140 |
+| K844 | ja | ja |  | Sicherung.cs Bohrhaken, berg.kaum_sicherung Beobachter.cs 152 |
+| K845 | ja | ja |  | Sicherung.cs Bohrhaken, berg.kaum_sicherung Beobachter.cs 152 |
 | K846 | ja | ja |  | Szenenwahlen, szenen.json, Bewegung |
-| K847 |  |  |  |  |
-| K848 |  |  |  |  |
+| K847 | ja | ja |  | Unterwegs.cs 115-118 und 287 |
+| K848 | ja | ja |  | Unterwegs.cs 115-118 und 287 |
 | K849 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
-| K850 |  |  |  |  |
-| K851 |  |  |  |  |
-| K852 |  |  |  |  |
+| K850 | ja | ja |  | Steckend.cs 180-200, haken.json |
+| K851 | ja | ja |  | Steckend.cs 180-200, haken.json |
+| K852 | ja | ja |  | Steckend.cs 180-200, haken.json |
 | K853 | ja | ja |  | haken.json, Hakenbuch |
 | K854 | ja | ja |  | haken.json, Hakenbuch |
-| K855 |  |  |  |  |
+| K855 | ja | ja |  | Steckend.cs 180-200, haken.json |
 | K856 | - | - | - | Proben mit Zielzahlen, laut Auftrag kein Fund |
 | K857 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
 | K858 | ja | ja |  | bewegung.json, koerper.json naesse, lager.json schneehoehle |
@@ -410,9 +414,9 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K888 | ja | ja |  | Nothandlung, notfall.json, rettung_regionen.json, werte_nach_jahr.json, Notfallregeln.Fliegt |
 | K889 | ja | ja |  | andere_teams.json, wie_viel_los.json, firmen_am_berg.json, Teams/Gemeinschaft |
 | K890 | - | - |  | Rechenbeispiel oder Statistik |
-| K891 |  |  |  |  |
-| K892 |  |  |  |  |
-| K893 |  |  |  |  |
+| K891 | ja | - |  | andere_teams.json, Hobbyleute.cs, Gemeinschaft.cs |
+| K892 | ja | - |  | andere_teams.json, Hobbyleute.cs, Gemeinschaft.cs |
+| K893 | ja | - |  | andere_teams.json, Hobbyleute.cs, Gemeinschaft.cs |
 | K894 | ja | ja |  | Teamfrage Helfen, Hilft |
 | K895 | ja | halb | F27 | Gemeinschaft.Besetzt |
 | K896 | - | - |  | Rechenbeispiel oder Statistik |
@@ -431,12 +435,12 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K909 | ja | ja |  | beziehungen.json, Beziehungen.cs |
 | K910 | - | - | - | Karriere bzw. Geld, nicht im Prototyp |
 | K911 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
-| K912 |  |  |  |  |
+| K912 | ja | ja |  | Beziehungen.cs 44, ExpeditionMorgen.cs 247-258 |
 | K913 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K914 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K915 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K916 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
-| K917 |  |  |  |  |
+| K917 | ja | ja |  | Beziehungen.cs 44, ExpeditionMorgen.cs 247-258 |
 | K918 | ja | ja |  | eigenschaften_wirkung.json, Entscheidung.cs 53-54, Beziehungen.cs 46, Glaube.cs |
 | K919 | nein | nein | F6 | Team-Seite zeigt fremde Fähigkeiten auf den Punkt; daten/kennen.json liest nur die Karriere |
 | K920 | ja | ja | F26 | Entscheidungsregeln.cs Lagenart, Szenen mit Wahlen |
@@ -465,23 +469,23 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K943 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
 | K944 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
 | K945 | ja | ja |  | entscheiden_am_berg.json, Entscheidung.cs |
-| K946 |  |  |  |  |
+| K946 | ja | ja |  | BergtourGehen.cs 170-172, Entscheidung.cs 172 |
 | K947 | ja | teil | F11 | Bergtour.Rolle wird nirgends gesetzt, 6 Punkte bekommt niemand |
 | K948 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K949 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
-| K950 |  |  |  |  |
+| K950 | ja | ja |  | BergtourGehen.cs 170-172, Entscheidung.cs 172 |
 | K951 | - | - |  | Rechenbeispiele |
 | K952 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K953 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K954 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K955 | ja | ja |  | entscheiden_am_berg.json, BergtourEntscheiden.cs |
 | K956 | - | - |  | Rechenbeispiele |
-| K957 |  |  |  |  |
-| K958 |  |  |  |  |
-| K959 |  |  |  |  |
-| K960 |  |  |  |  |
+| K957 | ja | ja |  | Entscheidung.cs 227-262, BergtourEntscheiden.cs 425, ExpeditionSpaehen.cs 118 |
+| K958 | ja | ja |  | Entscheidung.cs 227-262, BergtourEntscheiden.cs 425, ExpeditionSpaehen.cs 118 |
+| K959 | ja | ja |  | Entscheidung.cs 227-262, BergtourEntscheiden.cs 425, ExpeditionSpaehen.cs 118 |
+| K960 | ja | ja |  | Entscheidung.cs 227-262, BergtourEntscheiden.cs 425, ExpeditionSpaehen.cs 118 |
 | K961 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
-| K962 |  |  |  |  |
+| K962 | ja | ja |  | Entscheidung.cs 227-262, BergtourEntscheiden.cs 425, ExpeditionSpaehen.cs 118 |
 | K963 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
 | K964 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
 | K965 | ja | ja |  | Was.Allein, Teams/Begegnung.cs, Teamfrage |
@@ -509,60 +513,60 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K987 | ja | ja |  | verschollen.json, Verschollene.cs, ZeitthemaBerg.cs 255 |
 | K988 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K989 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K990 |  |  |  |  |
+| K990 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K991 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K992 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K993 |  |  |  |  |
-| K994 |  |  |  |  |
-| K995 |  |  |  |  |
-| K996 |  |  |  |  |
+| K993 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K994 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K995 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K996 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K997 | halb | nein | F28 | LegeTeamAnDerWandAn ohne Aufrufer |
 | K998 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K999 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K1000 |  |  |  |  |
-| K1001 |  |  |  |  |
-| K1002 |  |  |  |  |
-| K1003 |  |  |  |  |
-| K1004 |  |  |  |  |
-| K1005 |  |  |  |  |
+| K1000 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1001 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1002 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1003 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1004 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1005 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K1006 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K1007 |  |  |  |  |
-| K1008 |  |  |  |  |
-| K1009 |  |  |  |  |
+| K1007 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1008 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
+| K1009 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K1010 | - | - |  | Beispieltabelle |
 | K1011 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1012 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1013 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1014 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K1015 |  |  |  |  |
+| K1015 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K1016 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
 | K1017 | ja | ja |  | Tourwertung.cs, Wertregeln.cs, Leistung.cs, Linienplanung |
 | K1018 | ja | ja |  | tourwert.json, Tourwertung.cs, Bericht/Welt |
-| K1019 |  |  |  |  |
+| K1019 | ja | ja |  | Tourwertung.cs, Rekordbuch.cs 195-213, Leistung.cs, tourwert.json |
 | K1020 | ja | - | - | Kartenbau waende_sperren und Linienvorschlag; Blindprobe kein Knopf |
 | K1021 | ja | - | - | Kartenbau waende_sperren und Linienvorschlag; Blindprobe kein Knopf |
-| K1022 |  |  |  |  |
-| K1023 |  |  |  |  |
+| K1022 | ja | ja |  | Lagerplaner.cs 100-170 |
+| K1023 | ja | ja |  | Lagerplaner.cs 100-170 |
 | K1024 | - | - | - | Proben mit Zielzahlen, laut Auftrag kein Fund |
-| K1025 |  |  |  |  |
-| K1026 |  |  |  |  |
-| K1027 |  |  |  |  |
-| K1028 |  |  |  |  |
+| K1025 | ja | ja |  | Lagerplaner.cs 100-170 |
+| K1026 | halb | nein | F32 | ExpeditionTag.cs 162 |
+| K1027 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1028 | ja | halb | F7 | Gruppenwahl |
 | K1029 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
 | K1030 | ja | ja | F7 | SpielwerteTour.cs 44, Teamwahl |
 | K1031 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
 | K1032 | ja | ja |  | Bergtour, Tourende.cs, Tagebuch |
-| K1033 |  |  |  |  |
-| K1034 |  |  |  |  |
-| K1035 |  |  |  |  |
-| K1036 |  |  |  |  |
-| K1037 |  |  |  |  |
-| K1038 |  |  |  |  |
+| K1033 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1034 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1035 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1036 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1037 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1038 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
 | K1039 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
 | K1040 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1041 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
-| K1042 |  |  |  |  |
-| K1043 |  |  |  |  |
+| K1042 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
+| K1043 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
 | K1044 | ja | - |  | Speichert, ExpeditionSuche.cs |
 | K1045 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
 | K1046 | ja | ja |  | koerper.json merkt_gefahr_mal, BergtourSuche.cs 103, SpielkernSteine, BergtourHelfen.cs |
@@ -572,8 +576,8 @@ Rechnet und Spieler: ja, teil, nein, Strich heißt nicht prüfbar, leer heißt n
 | K1050 | halb | nein | F28 | LegeTeamAnDerWandAn ohne Aufrufer |
 | K1051 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1052 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
-| K1053 |  |  |  |  |
+| K1053 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
 | K1054 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1055 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
 | K1056 | ja | ja |  | bewegung.json, Kleinkram, Expeditionskarte.Zerstoert, Kletternde.cs |
-| K1057 |  |  |  |  |
+| K1057 | ja | ja |  | Tourwertung.cs, Massiv.cs 444, SpielkernSeiten.cs 125-150, Zusammenhalt.cs, Kletternde.cs, Vorausschau.cs 268 |
