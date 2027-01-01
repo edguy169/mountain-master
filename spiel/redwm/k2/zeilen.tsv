@@ -1,15 +1,15 @@
 K	rechnet	spieler	nachweis	notiz
-332	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-333	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+332	ja	ja	Beziehungsthema.cs:216-222 WieStehen gibt alle Arten; PersonSeite.cs:94-99 (Seilpartner, Wort) und :180 InWorten (Paar, Familie, Stufe, Seilpartner, Teamkollege, Rivale, Mentor)	einzeln in Runde 2
+333	ja	ja	Streit.cs:116-126 Punkte nach fair/umstritten/unfair, Sympathie sinkt nur bei unfair; Tricks.cs:362 gezeigter Plan = unfair; Charakter wirkt über die Erholung (beziehungen.json gelassen_mal, stolz_streitlustig_mal); Brief bei neuem Rivalen Streit.cs:124	einzeln in Runde 2
 334	ja	Frage nach dem Gipfelteam am Berg	Leiten/Zusammenhalt.cs:33-36, Folgeart.UnfaireAuswahl	
-335	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-336	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-337	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-338	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-339	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-340	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-341	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
-342	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+335	ja	ja	daten/beziehungen.json stufen (3/1/57/58/42/38) gleich Konzept; Beziehungsthema.cs:196-214 Pruefe; Brief SchreibeFreundschaft; Personenseite	einzeln in Runde 2, Zahlen verglichen
+336	ja	ja	stufen 8/2/67/68/50/45, 3 gute Anlässe; wie K335	einzeln in Runde 2, Zahlen verglichen
+337	ja	ja	stufen 16/3/77/78/58/55, 2 Jahre, 7 gute; wie K335	einzeln in Runde 2, Zahlen verglichen
+338	ja	ja	seilpartner 3 Touren/2 Vorhaben, teamkollege 3/2 Jahre; Beziehungsthema.cs:219-220; PersonSeite Gruppe Seilpartner und InWorten	einzeln in Runde 2, Zahlen verglichen
+339	ja	ja	beziehungen.json rivale 3/0,9/1,3/1,7/0,7; Platz NachDerTour.cs:41-42, Gipfel und Rekord Streit.cs:100-112 (nur wenn er es wollte); Brief und InWorten	einzeln in Runde 2
+340	ja	ja	Gedeckelt (Vertrauen höchstens Sympathie+30) Beziehungsthema.cs:175; Werte je Richtung; Startvertrauen nach Charakter AmAnfang :124-129; nur Worte auf der Personenseite	einzeln in Runde 2
+341	ja	ja	Heute() Beziehungsthema.cs:103-108, Werte in beziehungen.json; Ergebnis in den Worten der Personenseite	einzeln in Runde 2
+342	halb	ja	Beziehungsthema.cs:177-182 und Lawine.cs:51,68 behalten die Hälfte; Bedingung ist aber irgendein Toter der Gruppe, nicht Freund oder Angehöriger	C13
 343	ja	entfällt	Planung/PlanungMitkommen.cs, Entscheiden/Entscheidungsregeln.cs:129 (Stimme)	
 344	ja	Personenseite	Leiten/ExpeditionTag.cs:545; daten/beziehungen_karriere.json	
 345	ja	Personenseite	Leiten/Zusammenhalt.cs:33; Beziehungen/NachDerTour.cs	
@@ -17,10 +17,10 @@ K	rechnet	spieler	nachweis	notiz
 347	ja	Personenseite	Beziehungen/NachDerTour.cs:52-53	
 348	halb	Personenseite	alle_in_gefahr wird geladen, nie angewandt	schon gemeldet (BERICHT_REDWM 56), nicht neu
 349	halb	Personenseite	aufgabe_verpatzt wird nie angewandt	schon gemeldet (BERICHT_REDWM 56), nicht neu
-350	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+350	ja	ja	ExpeditionMorgen.cs:217,246,260 (Leiter -2/-1 und Platzbekommer 0/-2), auch wenn der Spieler selbst zum Gipfel schickt	einzeln in Runde 2
 351	ja	ja (Meldungen berg.dank, berg.auftrag_abgelehnt)	Leiten/ExpeditionLager.cs:202, Hilft, GehHeim; Leiten/ExpeditionMorgen.cs:341	
 352	ja	halb (Streit klären ist wählbar, Steine zugeben oder herausreden nicht)	Teams/SpielkernSteine.cs:14,33; ExpeditionLager Vertrage	Fund N-STEIN
-353	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+353	ja	ja	Dabei 55 %: ExpeditionLager.cs:56, Lawine.cs:51; Hörensagen 30 % nur enge Freunde und Familie: NachDerTour.cs:138-153 (ErzaehltFreunden, Nahe); Spieler bekommt Brief SchreibeGehoert	einzeln in Runde 2
 354	ja	entfällt	Leiten/ExpeditionLager.cs:53-57	
 355	halb	entfällt	Leiten/Zusammenhalt.cs:33, ExpeditionTag.cs:536, BergtourGehen.cs:327	Dauer im Zelt zählt nicht stärker, nur einmal ab 3 Sturmtagen
 356	ja	ja (berg.streit, berg.zelt_freunde)	Leiten/Zusammenhalt.cs Schwer, daten schwere_tage	
@@ -28,66 +28,66 @@ K	rechnet	spieler	nachweis	notiz
 358	ja	Beerdigung und Trauer über Fragen und Tagebuch	BERICHT_FIX11 (Trauer); Anschluss/ILeute.cs:94-105	Behoben laut Bericht, Programmstelle gelesen
 359	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	Fehler zugeben siehe Fund N-STEIN
 360	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	
-361	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+361	ja	ja	NachDerTour.cs:138-153 und :176 ff., nur Betroffene, Dabeigewesene, Nahe; wer nicht dabei war glaubt nur, wenn er dem Erzähler mehr vertraut	einzeln in Runde 2
 362	ja	entfällt	Karriere/Beziehungen/Tricks.cs:17,22,255 Tabelle	behoben (F20)
-363	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+363	ja	ja	UnschuldigAb 50 in ExpeditionLager.cs:56 und Tricks.cs:245,334; Erkennen nach Risikoeinschätzung 3/5/8/10 ExpeditionLager.cs:59 und Tricks.cs:250	einzeln in Runde 2
 364	halb	entfällt	Beziehungen/NachDerTour.cs ErzaehltFreunden, Tricks.cs:351	zweite Fassung nimmt das erste Urteil nie zurück
-365	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-366	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-367	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-368	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-369	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-370	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
-371	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+365	ja	ja	wer nicht erkennt und vertraut, bekommt nichts (ExpeditionLager.cs:56)	einzeln in Runde 2
+366	ja	ja	beziehungen.json ruf (10 Touren, 5 Jahre, 5 geleitete, 60); NachDerTour.cs:98-133; Personenseite zeigt den Ruf in Worten	einzeln in Runde 2, Zahlen verglichen
+367	ja	ja	ruf 3x 40, 2x 35, 1x 25; Wortbruch zählt mit (Streit.cs:84); Gefahr für alle auch ohne Leiter (Lawine.cs:48-55)	einzeln in Runde 2
+368	halb	ja	Reihenfolge schlechtester gilt und Hälfte der Lebenden NachDerTour.cs:103; Zurücklassen zählt aber sofort, auch wenn niemand davon weiß oder ihn für unschuldig hält (NachDerTour.cs:105, _liessZurueck)	C14
+369	ja	ja	Vergesse NachDerTour.cs:134, Zurückgelassen bleibt	einzeln in Runde 2
+370	ja	ja	KenntRuf NachDerTour.cs:128-136 (Bekannte eines Dabeigewesenen, ab Ansehen 300); PersonSeite zeigt Ruf oder unbekannt	einzeln in Runde 2
+371	ja	ja	Vertrauen Fremder 60/40 Leiten/Beziehungen.cs:28; Treu doppelt :44, bricht Freund nie (PlanungRoute.cs:246, Umplanen.cs:113); Nur Fels und Felskletterer PlanungArt.cs:12-18. Hinweis: das Viertel aus eigenschaften_wirkung.json wird nicht gelesen, es gilt mal_fremd 0,5 (Startwert)	einzeln in Runde 2
 372	ja	entfällt	Leiten/Zusammenhalt.cs StreitMal, SpielkernExpedition.cs:121, ExpeditionMorgen.cs:136	
 373	ja	ja (Knopf Entschuldigen)	Seiten/Karriere/PersonReden.cs	
 374	ja	entfällt	Beziehungen/NachDerTour.cs:191 Verschlossen; Entscheiden/Entscheidung.cs:54 NachScheitern, Bergtour.cs:145	behoben (F13)
-375	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-376	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-377	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-378	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-379	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-380	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-381	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-382	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-383	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-384	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-385	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-386	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-387	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-388	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-389	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
-390	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-391	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-392	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-393	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-394	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-395	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-396	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
-397	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+375	halb	ja	Kennen.cs Schaetzt (Spanne 3/1/1/0) und KenntZuege (je Tour zwei, ab 3 alle); PersonSeite.cs:155,178. Welche zwei ist aber fest gewürfelt, nicht was man unterwegs gemerkt hat	C16
+376	ja	ja	Kennen.cs BekannteTat und Weiss, nur die gekletterte Fähigkeit, ohne Seil +1 bei Nerven; Personenseite zeigt geschätzt oder kennst gut	einzeln in Runde 2
+377	ja	ja	Kennen.cs BekannteTat (ab 7 überall, sonst nur wenn man nah wohnt)	einzeln in Runde 2
+378	halb	ja	KenntZuege: Vorlieben aus Arten, zwei auffällige ab 300; Arten werden in BekannteTat nur bei Touren ab Stufe 7 gezählt (Zeile mit continue), leichtere Alleingänge zählen nie	C17
+379	ja	ja	Schaetzt: je Fähigkeit, Würfel fest an beiden, enge Spanne in der weiten	einzeln in Runde 2
+380	ja	ja	Schaetzt: Stolz +1, Bescheiden -1 nur ohne Tour und Tat	einzeln in Runde 2
+381	ja	ja	Schaetzt (ab 5 Jahren wieder 1) und NachDerTour.cs:78 Veraltet	einzeln in Runde 2
+382	ja	ja	Beziehungsthema.cs:250-254 ZumStart (Partner wie 3 Touren, Truppe wie 1), Mentor in Weiss	einzeln in Runde 2
+383	ja	ja	PlanungMitkommen.cs:89 rechnet mit der Mitte; Spieler sieht die Spanne auf der Personenseite; am Berg zählt der echte Wert	einzeln in Runde 2
+384	ja	ja	Tour NachDerTour.cs WarenZusammen; Basislager und Hütte Nachbarn (gleiches Ziel zur selben Zeit); Zeltplatz :171-177; Briefe SchreibeKennenlernen	einzeln in Runde 2
+385	ja	ja	ImKlettergarten: 5 %, 250 km, Abstand 2, ein Abend; Spieler über Wochenplan Klettergarten (TagDesSpielers)	einzeln in Runde 2
+386	ja	ja	Beziehungsdaten Passen; Punkte in leute_kennenlernen.json gleich Konzept	einzeln in Runde 2, Zahlen verglichen
+387	ja	ja	abende_je_punkt 1/2/3/3, Grenzen 70/70/55/40 gleich Konzept; Abends() summiert über Jahre	einzeln in Runde 2, Zahlen verglichen
+388	ja	ja	Vertrauen bleibt, höhere Werte bleiben (NachAbenden), eigene Gruppe ausgenommen (g.Nr == f.Nr)	einzeln in Runde 2
+389	ja	ja	Kennen.cs BringtJemandMit und WillstDuJemandenMitbringen; Spieler wird gefragt (wen_mitbringen, mitbringen, mitgenommen)	einzeln in Runde 2
+390	ja	ja	PlanungZiele.cs Traum und KleineZiele; VorhabenSeite zeigt Traum und weitere Ziele	einzeln in Runde 2
+391	ja	ja	Planungsregeln.cs:131-132 (Stufe, volle 1000 m, erste Male); VorhabenSeite zeigt was fehlt	einzeln in Runde 2
+392	ja	ja	Planungsregeln.cs:132 unmöglich 3 statt niemand 1	einzeln in Runde 2
+393	ja	ja	Planungsregeln.cs:134-135 Groesse, Werte wie ziele.json	einzeln in Runde 2
+394	ja	ja	folgt aus Planungsregeln.cs:131-135, alte Nachrechnung	einzeln in Runde 2, Beispiele nicht neu gerechnet
+395	ja	ja	AlsTraum 3-5, ehrgeizig 6, ohne 3 (Planungsregeln.cs:137); der Mindestwert 50 oder 6000 m wird gelesen aber nie geprüft, wirkt nicht weil die Ziele selbst begrenzt sind (Messung: 0 Fälle von 119 Träumen)	einzeln in Runde 2
+396	ja	ja	PlanungZiele.cs TraeumtDavon, Darf, Fremd (halb)	einzeln in Runde 2
+397	ja	halb	Vorliebe doppelt, Eigenschaft 1,4, unter 5 gewürfelt (PlanungZiele.cs:197-205); der Spieler kann aber nur aus den fünf Vorschlägen wählen, nicht aus der ganzen Liste (VorhabenSeite.cs:42)	B22
 398	ja	Vorhaben-Seite, fünf Träume zur Wahl	Seiten/Karriere/VorhabenSeite.cs:38-43	
-399	ja	Vorhaben-Seite zeigt Traum, Schritte und Zwischenziele	Seiten/Karriere/VorhabenSeite.cs:28-48; früher nachgelesen (Stimmt)	Regel rechnet von selbst
+399	halb	ja	Berg offen bleibt offen, Zwischenziele über Zaehlt; 100 neue Routen wird 25 oder 50 nach der schwersten Tour, nicht danach wie viele er hat (PlanungZiele.cs Fasse, planung.json kleiner)	C18
 400	ja	ja (Ziele auf der Vorhabenseite)	Planung/PlanungZiele.cs:228 Fasse Sammlungen; PlanungSaison.cs:164 Projekte	
 401	ja	Frage ob noch	Planung/PlanungSpieler.cs:50-53	
-402	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+402	ja	ja	PlanungSpieler.cs SetzeTraum (-10 außer größer), GibtAuf; Fragen noch und schneller; nach Erfolg neue Frage PlanungZiele.cs Geschafft	einzeln in Runde 2
 403	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327, FrageSchneller	
 404	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
 405	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
 406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
 407	ja	Auswahl der Träume	BERICHT_FIX11 K F5	behoben, nicht nachgemessen
-408	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-409	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-410	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+408	ja	ja	lebenstraum_1963 in TraumAmAnfang, sonst NeuerTraum; Spieler wird gefragt	einzeln in Runde 2
+409	ja	ja	bedeutung_des_kletterns.json plus und minus gleich Konzept, Elite +1, außergewöhnlich +2 (Planungsregeln.cs:156)	einzeln in Runde 2, Zahlen verglichen
+410	ja	ja	Grenzen 0 und 2, Elite mindestens 0 (Planungsregeln.cs:158-160); Anteile nicht neu gemessen	einzeln in Runde 2
 411	halb	entfällt (beim Spieler wählt er selbst)	daten/bedeutung_des_kletterns.json; PlanungSaison.cs:52 DarfFehlen; GeldBeruf BerufVerbautTour	Lebensinhalt wechselt nicht schon bei jeder verbauten Tour, nur beim Traum
 412	ja	ja (Beruf auf der Seite Arbeit)	Geld/Geldregeln.cs Berufswuerfel	
-413	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+413	ja	ja	PlanungZiele.cs:384 MussVerdienen (Profi, kein Jahr gedeckt), Familie zählt halb Planungsregeln.cs:162	einzeln in Runde 2
 414	ja	entfällt (Spieler hat keine Halbrente)	BERICHT_FIX11 K F22, Ruhm/RuhmKarriere.cs	behoben
-415	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-416	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-417	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-418	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-419	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
-420	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
+415	ja	ja	NPC planen selbst (PlanungSaison), Spieler wählt selbst; Einladung gleiche Gründe (KaemeMit)	einzeln in Runde 2
+416	ja	ja	Gefahrgrenze und Vorliebengewicht getrennt vom Können	einzeln in Runde 2
+417	ja	ja	PlanungSaison.cs:38 (nach Anlass und spätestens nach 183 Tagen)	einzeln in Runde 2
+418	ja	ja	Jährliches an der Person am Geburtstag; an Neujahr nur Kalendersachen (Auf JahrBeginnt: Vereine, Ausrüstung, Nachwuchs, Beben, dazu Ehrung und Werbung)	einzeln in Runde 2
+419	ja	ja	PlanungSaison.cs PlaneGrosses (Projekt, Beruf, Suche nach Leuten) und auskurieren; VorhabenSeite zeigt was fehlt	einzeln in Runde 2
+420	ja	ja	planung.json traut_sich 2/1/3, feste Schritte höchstens 2	einzeln in Runde 2, Zahlen verglichen
 421	ja	Planen zeigt Termine	Planung/PlanungSaison.cs:93-103	behoben (F7)
 422	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
 423	ja	Traum und Planung auf Vorhaben-, Planen- und Wochen-Seite	Seiten/Karriere/VorhabenSeite.cs, PlanenSeite.cs, WocheSeite.cs; früher nachgelesen (Stimmt)	-
