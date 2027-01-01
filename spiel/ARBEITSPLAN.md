@@ -24,3 +24,12 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 | 5 Seiten prüfen und beheben | 5A, 5E, 5I, danach die Erbauer | 4 |
 | 6 Eichen | S4e | 3, 5 und das Eichen am Berg |
 | 7 Texte, Installer | Textchat, S6 | 6 |
+
+## Läuft gerade (Auftraggeber, 01.01.2027, 10:53 Uhr)
+
+| Chat | Woran | Danach |
+|---|---|---|
+| 5F | World Mode, Rest von Liste 3 | abgeben |
+| 5G | arbeitet laut Auftraggeber, auf GitHub noch nichts Neues | erst abgeben, dann Prüfer 8 am Prototyp, falls er nicht schon daran sitzt |
+
+Noch nicht abgeschickt: 5A, 5H, 5I und S4e.
