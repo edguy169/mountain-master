@@ -1,0 +1,33 @@
+K	rechnet	spieler	nachweis	notiz
+343	ja	entfällt	Planung/PlanungMitkommen.cs, Entscheiden/Entscheidungsregeln.cs:129 (Stimme)	
+351	ja	ja (Meldungen berg.dank, berg.auftrag_abgelehnt)	Leiten/ExpeditionLager.cs:202, Hilft, GehHeim; Leiten/ExpeditionMorgen.cs:341	
+352	ja	halb (Streit klären ist wählbar, Steine zugeben oder herausreden nicht)	Teams/SpielkernSteine.cs:14,33; ExpeditionLager Vertrage	Fund N-STEIN
+354	ja	entfällt	Leiten/ExpeditionLager.cs:53-57	
+355	halb	entfällt	Leiten/Zusammenhalt.cs:33, ExpeditionTag.cs:536, BergtourGehen.cs:327	Dauer im Zelt zählt nicht stärker, nur einmal ab 3 Sturmtagen
+356	ja	ja (berg.streit, berg.zelt_freunde)	Leiten/Zusammenhalt.cs Schwer, daten schwere_tage	
+359	halb	ja	Leiten/Expeditionsteile.cs:21 Folgeart	bekannt: BERICHT_REDWM 56
+360	halb	ja	wie K359	bekannt: BERICHT_REDWM 56
+364	halb	entfällt	Beziehungen/NachDerTour.cs ErzaehltFreunden, Tricks.cs:351	zweite Fassung nimmt das erste Urteil nie zurück
+372	ja	entfällt	Leiten/Zusammenhalt.cs StreitMal, SpielkernExpedition.cs:121, ExpeditionMorgen.cs:136	
+400	ja	ja (Ziele auf der Vorhabenseite)	Planung/PlanungZiele.cs:228 Fasse Sammlungen; PlanungSaison.cs:164 Projekte	
+406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
+411	halb	entfällt (beim Spieler wählt er selbst)	daten/bedeutung_des_kletterns.json; PlanungSaison.cs:52 DarfFehlen; GeldBeruf BerufVerbautTour	Lebensinhalt wechselt nicht schon bei jeder verbauten Tour, nur beim Traum
+412	ja	ja (Beruf auf der Seite Arbeit)	Geld/Geldregeln.cs Berufswuerfel	
+428	ja	halb (Seite sagt nichts von der Verschiebung)	Geld/GeldUrlaub.cs:102-125, PlanenSeite.cs:99	Fund N-STUDIUM
+429	ja	ja	Planung/PlanungSaison.cs:256 Wochenendziele	
+430	ja	ja (Seite Arbeit mit Gründen)	Geld/GeldBeruf.cs:134 DarfBeruf; Seiten/Karriere/ArbeitSeite.cs	
+431	halb	entfällt	PlanungSaison.cs:120; GeldJahresfrage.cs:128	nur beim Traum, für beide Stufen gleich
+432	ja	entfällt	Geld/GeldJahresfrage.cs BerufVerbautTour	
+433	ja	halb (Jahr verloren wird nicht angesagt)	Geld/GeldBeruf.cs:107,187; GeldUrlaub.cs:125	Fund N-STUDIUM
+434	ja	entfällt (Spieler ist Profi wann er will)	Geld/GeldJahresfrage.cs JahreBisProfi	
+435	ja	entfällt	GeldJahresfrage.cs JahreBisProfi	
+436	ja	entfällt	GeldJahresfrage.cs KlettergeldImMonat, KletterNeu	
+437	halb	entfällt	GeldJahresfrage.cs Rat	unter 1 Jahr erst große Tour noch zu prüfen
+439	ja	entfällt (Spieler wählt auf der Seite Wohnung)	Geld/GeldHaushalt.cs:340-356; Planung/PlanungSaison.cs:352 WillUmziehen	
+440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
+441	ja	ja (Seite Arbeit)	Geld/GeldJahresfrage.cs Rat	
+450	ja	entfällt (geschieht von selbst, sichtbar auf der Karte)	Welt/Lernen.cs:58 Vorbeigehen	
+451	ja	fehlt: kein Knopf zum Bild- oder Buchkauf	Geld/GeldAusruestung.cs:282 BestelleBild nur von PlanungRoute.cs:130 aufgerufen	Fund N-BILDKAUF
+454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
+456	ja	halb (Figur sagt den Satz zu den Griffen nicht)	Welt/Wissensregeln.cs:119	Fund N-GRIFFSATZ
+457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
