@@ -1,0 +1,30 @@
+info	Verträge 54, Schluss nach 2 Jahren ohne Passendes
+stimmt	GeldGeber 342/345 Schluss nach Jahren ohne	vorher 0 Jahre ohne	soll True	ist True
+stimmt	GeldGeber 342/345 Schluss nach Jahren ohne	vorher 1 Jahre ohne	soll False	ist False
+stimmt	GeldGeber 338 Jahr zählt erst bei Beginn vor Juli	Beginn 30.06. Vorjahr	soll 1	ist 1
+stimmt	GeldGeber 338 Jahr zählt erst bei Beginn vor Juli	Beginn 01.07. Vorjahr	soll 0	ist 0
+info	Firmenverträge 9
+stimmt	GeldGeber 354 Vertrag läuft aus	endet heute-1	soll True	ist True
+stimmt	GeldGeber 354 Vertrag läuft aus	endet heute+0	soll False	ist False
+stimmt	GeldGeber 354 Vertrag läuft aus	endet heute+1	soll False	ist False
+stimmt	GeldGeber 402 Dazulegen	-1 bei Konto 100	soll False	ist False
+stimmt	GeldGeber 402 Dazulegen	0 bei Konto 100	soll False	ist False
+stimmt	GeldGeber 402 Dazulegen	1 bei Konto 100	soll True	ist True
+stimmt	GeldGeber 402 Dazulegen	100 bei Konto 99	soll False	ist False
+stimmt	GeldGeber 402 Dazulegen	99 bei Konto 99	soll True	ist True
+stimmt	GeldBeruf 16 Sperre endet	bis heute-1	soll True	ist True
+stimmt	GeldBeruf 16 Sperre endet	bis heute+0	soll True	ist True
+stimmt	GeldBeruf 16 Sperre endet	bis heute+1	soll False	ist False
+stimmt	GeldBeruf 21 ausgelernt	lernt bis heute+0	soll True	ist True
+stimmt	GeldBeruf 21 ausgelernt	lernt bis heute+1	soll False	ist False
+stimmt	GeldBeruf 139 Anerkennung	anerkannt ab heute-1	soll Keins	ist Keins
+stimmt	GeldBeruf 139 Anerkennung	anerkannt ab heute+0	soll Keins	ist Keins
+stimmt	GeldBeruf 139 Anerkennung	anerkannt ab heute+1	soll NochNichtAnerkannt	ist NochNichtAnerkannt
+stimmt	GeldBeruf Bergführer ab 21	21 Jahre-1 Tage	soll True	ist True
+stimmt	GeldBeruf Bergführer ab 21	21 Jahre+0 Tage	soll False	ist False
+info	Rahmen 61714
+stimmt	GeldEreignisse 96 Bank sagt Ja bis zum Rahmen	61715	soll False	ist False
+stimmt	GeldEreignisse 96 Bank sagt Ja bis zum Rahmen	61714	soll True	ist True
+stimmt	GeldEreignisse 96 Bank sagt Ja bis zum Rahmen	0	soll False	ist False
+info	Spieler hat Familie: False
+info	stimmt 25, Abweichung 0

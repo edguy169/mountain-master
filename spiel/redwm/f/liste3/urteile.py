@@ -112,7 +112,13 @@ Privatleben.cs|SchonDurch|EinmalInMo|grenze10
 Familie.cs|Klein|geboren > K.Heute|grenze10
 Familie.cs|KinderDaheim|t > ab|grenze10
 Familie.cs|Babypause|l.Pause > Tag|grenze10
-Familie.cs|Babypause|t > Tag && t - Tag|grenze10'''
+Familie.cs|Babypause|t > Tag && t - Tag|grenze10
+GeldGeber.cs|NeuesJahr|v.Bis is { } bis && bis < K.Heute|grenze11
+GeldGeber.cs|GibtDazu|betrag <= 0|grenze11
+GeldBeruf.cs|VerbindeBeruf|g.GesperrtBis <= K.Heute|grenze11
+GeldBeruf.cs|VerbindeBeruf|g.LerntBis > K.Heute|grenze11
+GeldBeruf.cs|DarfBeruf|g.AnerkanntAb > K.Heute|grenze11
+GeldEreignisse.cs|FragtBank|a.Hoechstens < betrag|grenze11'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []
