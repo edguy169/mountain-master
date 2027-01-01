@@ -42,3 +42,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **Grenzwerte gekürzt (Auftraggeber, 01.01.2027, 11:41 Uhr).** 5F: nur noch Geld und Verbote, dann abgeben. 5H: nur Leben, Essen und Sauerstoff, Zeiten, Verbote. Der Rest wird nicht einzeln geprüft, das brachte 1 Fund auf 259 Stellen.
 
 **5G abgegeben und angenommen (01.01.2027, 12:28 Uhr):** Prüfer 8 am Prototyp, 20 Funde, keiner schwer. Seine Entscheidungen: Unterzeile nur, wenn sich die Antworten unterscheiden. Anmarschtexte nicht streichen, WM-ZEIT braucht sie für den Anmarsch (Anfrage 76). Konzept erst nach dem Eichen nachziehen. 5G ist frei.
+
+**WM-LEUTE abgegeben und angenommen (13:30 Uhr),** Seiten der Kletterer. Nacharbeit mit acht kleinen Punkten steht in `AUFTRAG_WM_SEITEN.md`, Prompt noch nicht ausgegeben.
