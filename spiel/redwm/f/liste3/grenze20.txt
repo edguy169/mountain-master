@@ -1,0 +1,36 @@
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto -5, offen 100	soll -5/100	ist -5/100
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto -5, offen 100	soll False	ist False
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 0, offen 100	soll 0/100	ist 0/100
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 0, offen 100	soll False	ist False
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 1, offen 100	soll 0/99	ist 0/99
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 1, offen 100	soll False	ist False
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 99, offen 100	soll 0/1	ist 0/1
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 99, offen 100	soll False	ist False
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 100, offen 100	soll 0/0	ist 0/0
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 100, offen 100	soll True	ist True
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 101, offen 100	soll 1/0	ist 1/0
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 101, offen 100	soll True	ist True
+stimmt	GeldKredit 71 Nachzahlen nur, was da ist	Konto 500, offen 0	soll 500/0	ist 500/0
+stimmt	GeldKredit 71 Merker weg, wenn alles bezahlt	Konto 500, offen 0	soll True	ist True
+stimmt	GeldKredit 75 Rate nur bei genug Geld, sonst offen	Konto 199, Rate 200	soll 199/200	ist 199/200
+stimmt	GeldKredit 78 Kredit endet nach der letzten Rate	1 von 24 Raten	soll True	ist True
+stimmt	GeldKredit 75 Rate nur bei genug Geld, sonst offen	Konto 200, Rate 200	soll 0/0	ist 0/0
+stimmt	GeldKredit 78 Kredit endet nach der letzten Rate	1 von 24 Raten	soll True	ist True
+stimmt	GeldKredit 75 Rate nur bei genug Geld, sonst offen	Konto 201, Rate 200	soll 1/0	ist 1/0
+stimmt	GeldKredit 78 Kredit endet nach der letzten Rate	23 von 24 Raten	soll True	ist True
+stimmt	GeldKredit 75 Rate nur bei genug Geld, sonst offen	Konto 201, Rate 200	soll 1/0	ist 1/0
+stimmt	GeldKredit 78 Kredit endet nach der letzten Rate	24 von 24 Raten	soll False	ist False
+stimmt	GeldKredit 79 Pfändung erst nach der Frist	offen seit 12 Monaten-1 Tagen	soll False	ist False
+stimmt	GeldKredit 79 Pfändung erst nach der Frist	offen seit 12 Monaten+0 Tagen	soll True	ist True
+stimmt	GeldKredit 79 Pfändung erst nach der Frist	offen seit 12 Monaten+1 Tagen	soll True	ist True
+stimmt	GeldGeber 402 nur ein echter Betrag	-1 bei Konto 500	soll False	ist False
+stimmt	GeldGeber 402 nur ein echter Betrag	0 bei Konto 500	soll False	ist False
+stimmt	GeldGeber 402 nur ein echter Betrag	1 bei Konto 500	soll True	ist True
+stimmt	GeldGeber 402 nur ein echter Betrag	499 bei Konto 500	soll True	ist True
+stimmt	GeldGeber 402 nicht mehr als da ist	500 bei Konto 500	soll True	ist True
+stimmt	GeldGeber 402 nicht mehr als da ist	501 bei Konto 500	soll False	ist False
+stimmt	ZeitthemaReisen 33 mit genau dem Fahrpreis dieselbe Reise	Konto 680	soll (19, 680)	ist (19, 680)
+stimmt	ZeitthemaReisen 33 ein Mark zu wenig, dann anders	Konto 679: (46, 0)	soll True	ist True
+stimmt	ZeitthemaReisen 33 mit genau dem Fahrpreis dieselbe Reise	Konto 679	soll (19, 679)	ist (19, 679)
+stimmt	ZeitthemaReisen 33 ein Mark zu wenig, dann anders	Konto 678: (44, 0)	soll True	ist True
+info	stimmt 35, Abweichung 0

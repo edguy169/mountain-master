@@ -163,7 +163,9 @@ Angaben.cs|Leer||grenze19
 PlanungMitkommen.cs|NimmtEigenesTeam|< 180|grenze19
 PlanungsregelnZahlen.cs|FaehrtHin||grenze19
 Bekannte.cs|HoertAufDenSpieler||grenze19
-LeuteFrauen.cs|NimmtFrauMit|punkte >= braucht|grenze19'''
+LeuteFrauen.cs|NimmtFrauMit|punkte >= braucht|grenze19
+GeldGeber.cs|GibtDazu|betrag <= 0|grenze20
+ZeitthemaReisen.cs|public|a.Preis <= konto|grenze20'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []
