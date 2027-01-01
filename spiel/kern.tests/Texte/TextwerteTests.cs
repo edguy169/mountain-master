@@ -45,7 +45,7 @@ public static class TextwerteTests
     {
         var code = Textwertliste.ImProgramm(); var alle = Bergangaben.Allgemein.ToHashSet(); var falsch = new List<string>(); int mit = 0;
         foreach (string k in K.Value.Texte.Berg.Kennungen) foreach (var f in K.Value.Texte.Berg.Fassungen(k)) foreach (string n in f.Luecken.Concat(f.Wenn.Select(w => w.Name))) { mit++; if (!alle.Contains(n) && !(code.TryGetValue(k, out var c) && c.Contains(n)) && !(Bergereignisse.Hole(k).Werte.Contains(n))) falsch.Add($"{f.Schluessel} {n}"); }
-        Console.WriteLine($"       {mit} Werte in den Texten, {code.Count} Ereignisse haben eigene"); Ist.Wahr(falsch.Count == 0, "gibt es dort nicht: " + string.Join(", ", falsch.Take(12))); Ist.Wahr(code.Count > 120, "das Lesen des Quelltexts geht noch");
+        Console.WriteLine($"       {mit} Werte in den Texten, {code.Count} Ereignisse haben eigene"); Ist.Wahr(falsch.Count == 0, "gibt es dort nicht: " + string.Join(", ", falsch.Take(60))); Ist.Wahr(code.Count > 120, "das Lesen des Quelltexts geht noch");
         foreach (var (k, n) in new[] { ("berg.sturz", "meter"), ("berg.umkehr", "grund"), ("berg.haken_stecken", "jahr"), ("berg.zurueck_ohne", "fehlen"), ("berg.streit", "grund"), ("berg.kalt", "stelle_am_koerper") }) Ist.Wahr(code.GetValueOrDefault(k)?.Contains(n) == true, k + " hat " + n);
     }
 
