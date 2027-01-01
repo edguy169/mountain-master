@@ -42,6 +42,10 @@ for p in I:
             elif re.match(r'(Abenteuer\._zelt|Abenteuerumfeld|Abenteuerwetter|Aufstellung|Steckend|Verhaeltnisse|Weg\.|Vorausschau|Gefahrenlage|KleineLawinen|Lawinenhaenge|Wechten|Lagerbuch|Expeditionskarte|Lernen|Wetter|Vorhersage|Schnee|Bergbild|Bergansicht|Spielwerte|Zufall|Rekordbuch|Bergangabe|Lazy|Geraetewerte|Route|Linie|Kopfangaben|Unterwegs|Tourwertung|Spuren|EigeneKarte|Gipfelstueck|Spielkern\\._(?!ungespeichert|tourLief)|Spielkern\\.(Gelaende|KannLaden|Massiv)|Expedition\\.(WegGeschafft|_abgaenge|_gaenge|_gesehen|_angaben|_angekommen|_eisroute)|Expeditionsteilnehmer\\.Unterwegs|Gemeinschaft\.(_umwege|Umwegsuchen))',name): erg,gr='stimmt (Zwischenrechnung)',f'wird nach dem Laden neu gerechnet ({nat} mal anders); Spiele mit und ohne Laden laufen gleich'
             else: erg,gr='Verdacht',f'auch in echten Spielen {nat} mal anders nach dem Laden; bei Spielen mit und ohne Laden keine Folge gesehen'
     C[erg]+=1; rows.append((name,p[1],p[3],erg,gr,' | '.join(s)[:200]))
+rows=[list(r) for r in rows]
+for r in rows:
+    if r[0]=='Verhaeltnisse._roh': r[3],r[4]='Fund','Fund 6: gemerktes Wetter wird bei erzähltem Nebel oder Gewitter nicht verworfen, erst das Laden räumt es weg'
+    if r[0]=='Verhaeltnisse._wetter': r[3],r[4]='Verdacht','wird aus dem gemerkten Wetter gerechnet, siehe Fund 6'
 open('/tmp/erg/speichern.tsv','w').write('Feld\tArt\tStelle\tErgebnis\tGrund\tGeschrieben in\n'+''.join('\t'.join(r)+'\n' for r in rows))
 print(C)
 print([r[0] for r in rows if r[3]=='Verdacht'][:80])
