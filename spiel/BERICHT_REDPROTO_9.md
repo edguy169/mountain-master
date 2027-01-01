@@ -133,6 +133,7 @@ Auf der Seite am Berg bleibt von „Saburo“ nur „S“ (Durchlauf Startzahl 2
 
 ![](redproto9/bilder/F19_b_name_weg.jpg)
 ![](redproto9/bilder/F19_name_nur_S.jpg)
+![](redproto9/bilder/F19_allein_nur_R.jpg)
 
 ### 20. „Damit fühle ich mich wohl.“ unter fast jeder Antwort (C)
 Auch unter „Rufen und Zeichen geben“ im Notfall. Bild siehe Fund 5.
@@ -318,6 +319,26 @@ Seite Team, Auswahl der Route für ein zweites Team (Piz Bernina). Der Name läu
 Erwartet war, dass der Kasten mitwächst oder der Name kleiner wird.
 
 ![](redproto9/bilder/F46_routenname_aus_kasten.jpg)
+
+### 47. Ein langer Zustand läuft aus dem Bild (B)
+Am Berg mit vier Leuten. Bei Nicolás steht „Verletzung an Hand oder Finger“. Der Text läuft rechts über den Kasten und aus dem Bild, sein Name ist ganz weg. Man sieht weder, wen es getroffen hat, noch den ganzen Zustand.
+Erwartet war, dass Name und Zustand untereinander stehen, wenn sie nicht nebeneinander passen.
+
+![](redproto9/bilder/F47_zustand_aus_dem_bild.jpg)
+
+### 48. „Am Berg“ steht leer in „Wer macht heute was?“ (C)
+Die linke Spalte hat nur die Überschrift, darunter nichts und kein Satz, warum.
+Erwartet war ein kurzer Grund (etwa, dass es an diesem Berg oben noch nichts zu tun gibt) oder gar keine Spalte.
+
+![](redproto9/bilder/F48_am_berg_leer.jpg)
+
+### 49. Auf dem Abstieg schickt das Spiel weiter nach oben (B)
+Everest, die Expedition ist auf dem Rückweg. Oben steht „The way down“ und „Keep going down“. Gleichzeitig steht unter „What now?“: „Your job today: Move up to camp, Camp 2“, daneben „Next up: Camp 4. Camps still missing: 5.“ und „Tomorrow: Move up to camp“. Drückt man „Go“, steigt die Figur wirklich auf.
+Erwartet war, dass auf dem Rückweg keine Aufstiegsarbeit mehr angeboten wird, oder dass dasteht, dass nicht alle umkehren und warum.
+Diesen Stand hat das Spiel selbst erspielt (Probe mit dem Programm, ohne Nachhelfen). Ob im Spiel selbst etwas falsch rechnet oder nur die Anzeige, habe ich nicht geprüft.
+
+![](redproto9/bilder/F49_abstieg_und_aufsteigen.jpg)
+![](redproto9/bilder/F49_nach_go.jpg)
 
 ## Verdacht, nicht sicher nachgestellt
 
