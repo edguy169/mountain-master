@@ -192,7 +192,7 @@ public sealed partial class Spielwerte
     /// <param name="ab">Ab diesem Eintrag im Tagebuch beginnt die Szene. Sind es mehrere Tage, zählt nur der letzte, an dem etwas war.</param>
     private void Erzaehle(int ab)
     {
-        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse) if (x.Gruppe == meine && e.Waehle(x) is { } s) As.Tagebuch.Add(s); t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
+        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse.OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) As.Tagebuch.Add(s); t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
         As.Szene = ab; if (As.Tagebuch.Count <= ab) return; var letzter = (As.Tagebuch.Skip(ab).LastOrDefault(s => !Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung)) ?? As.Tagebuch[^1]).Tag; As.Szene = As.Tagebuch.FindIndex(ab, s => s.Tag == letzter);
     }
 

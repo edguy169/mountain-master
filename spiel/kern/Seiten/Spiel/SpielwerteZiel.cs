@@ -202,7 +202,7 @@ public sealed partial class Spielwerte
 
     /// <summary>Geht es an Haken? Vor dem Packen gilt, was gewählt ist, danach, was wirklich im Rucksack steckt. Was am Ausgangspunkt bleibt, zählt nicht mit.</summary>
     private bool MitHaken => !_z.Frei && (_z.Packliste is not { } p || _z.GepacktFuer != Packschluessel || p.SkipLast(1).Any(s => s.Any(t => t.Teil == Bewegung.Teil.Trittleitern)));
-    private Plankopf Plankopf(Kletterer k) => MountainMaster.Kern.Linien.Plankopf.Von(k, _kern.Eigenschaften, MitHaken);
+    private Plankopf Plankopf(Kletterer k) => MountainMaster.Kern.Linien.Plankopf.Von(k, _kern.Eigenschaften, _kern.Koerperregeln, Anfang, MitHaken);
 
     public Bergfrage? Berg3D
     {

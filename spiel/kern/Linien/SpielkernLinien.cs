@@ -46,7 +46,7 @@ public sealed partial class Spielkern
     public IReadOnlyList<Vorschlag> KurzeRoutenFuer(Entscheiden.Mitglied wer, int wand, bool nurEinTag = false, int start = -1, bool haken = true, int wieviele = 3, int tag = 0)
     {
         if (wer.Karte is not { } karte) throw new ArgumentException("Er braucht eine eigene Karte", nameof(wer));
-        var kopf = Plankopf.Von(wer.Wer, Eigenschaften, haken && wer.Geher.Ausstattung.Hat(Bewegung.Teil.Trittleitern));
+        var kopf = Plankopf.Von(wer, haken && wer.Geher.Ausstattung.Hat(Bewegung.Teil.Trittleitern));
         return Linienplaner.KurzeFuerAndere(karte, kopf, wand, start >= 0 ? new[] { start } : Linienplaner.Rand(wand).Unten, wer.Nummer, wieviele, tag, nurEinTag);
     }
 

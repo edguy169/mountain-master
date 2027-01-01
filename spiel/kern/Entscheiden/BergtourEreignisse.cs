@@ -170,7 +170,7 @@ public sealed partial class Bergtour
     /// <summary>Im Biwak wärmt einer dem anderen die tauben Füße am Bauch (P63). ANNAHME: Jeder kann einem helfen, und es macht, wer Überleben am besten kann und selbst nichts Taubes hat.</summary>
     private void WaermenFuesse(Berggruppe g, List<Mitglied> leute, double stunden, HashSet<int> gemeldet)
     {
-        HashSet<Mitglied>? helfen = null; foreach (var m in leute) { if (!m.Lebt || !m.Koerper.TaubeFuesse) continue; Mitglied? h = null; foreach (var l in leute) if (l != m && l.Lebt && !l.Koerper.TaubeFuesse && l.Koerper.EntscheidetMit && l.Naehe(m.Nummer) >= Entscheiden.Naehe.Team && helfen?.Contains(l) != true && (h is null || l.Koerper.Koennen(Faehigkeit.Ueberleben) > h.Koerper.Koennen(Faehigkeit.Ueberleben))) h = l; if (h is null) continue; (helfen ??= new()).Add(h); _k.WaermeFuesse(m.Koerper, stunden); if (gemeldet.Add(m.Nummer)) Melde(g, "berg.fuesse_waermen", new[] { h.Nummer, m.Nummer }); }
+        foreach (var (h, m) in Kleinkram.WaermenFuesse(_k, leute, stunden)) if (gemeldet.Add(m.Nummer)) Melde(g, "berg.fuesse_waermen", new[] { h.Nummer, m.Nummer });
     }
 
     /// <summary>
@@ -193,24 +193,26 @@ public sealed partial class Bergtour
 
     // ---- Zurück zum Ausgangspunkt (P323) ---------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Stunden vom Fuß des Abstiegs zurück dorthin, wo sie losgingen, so wie sie es planen.</summary>
+    /// <summary>Kommt man hier unten an, an Straße, Bahn oder Ort (<see cref="Abstiegssuche.Talorte"/>)? Dann ist die Tour zu Ende, auch wenn sie woanders begann (FIX-13, Fund 54).</summary>
+    public Func<int, bool>? ImTal { get; set; }
+    /// <summary>Stunden vom Fuß des Abstiegs dorthin, wo die Tour zu Ende ist, so wie sie es planen.</summary>
     private double RueckwegStunden(Weg ab) => Rueckweg(ab.Stellen[^1].FeldBis) is { } w ? w.Stellen.Sum(s => s.Minuten) / 60 : 0;
     private Weg? Rueckweg(int von)
     {
-        int start = Verlauf.Ausgangspunkt; if (start < 0 || start >= _g.N || von == start) return null; if (_rueckwege.TryGetValue(von, out var w)) return w;
-        return _rueckwege[von] = Fussweg.Suche(_g, von, start) is { Length: > 1 } f ? Weg.Ueber(_g, f, _u.Regeln, _welt.Jahr.Steht) : null;
+        int start = Verlauf.Ausgangspunkt; if (start < 0 || start >= _g.N || von == start || ImTal?.Invoke(von) == true) return null; if (_rueckwege.TryGetValue(von, out var w)) return w;
+        return _rueckwege[von] = Abstiegssuche.Suche(_g, new[] { start, von }, _ => false, _u.Regeln) is { Length: > 1 } f ? Weg.Ueber(_g, f, _u.Regeln, _welt.Jahr.Steht) : null;
     }
     private readonly Dictionary<int, Weg?> _rueckwege = new();
 
     /// <summary>
-    /// Die Tour endet erst, wenn alle wieder dort sind, wo sie losgingen. Der Weg unten herum kostet Zeit und Kraft und ist ein einziges Ereignis.
+    /// Endet der Abstieg weder im Tal noch dort, wo sie losgingen, gehen sie noch bis dahin, was näher ist. Der Weg unten herum kostet Zeit und Kraft und ist ein einziges Ereignis.
     /// ANNAHMEN: Unten droht nichts mehr. Wer nicht mehr selbst gehen kann, wird abgeholt. Wer keine Kraft mehr hat, schläft erst.
     /// </summary>
     private bool _untenHerum;
     private void GehenZurueck(Berggruppe g, List<Mitglied> leute)
     {
         if (g.Daheim >= 0 || Rueckweg(g.Weg.Stellen[^1].FeldBis) is not { } weg) return; var gehen = leute.Where(l => l.Lebt && l.Koerper.Gehen.Kann == Kann.Selbst).ToList(); if (gehen.Count == 0) return;
-        Melde(g, "berg.rueckweg", null, new object[] { OrtAn(Verlauf.Ausgangspunkt) }); int nacht = 0;
+        Melde(g, "berg.rueckweg", null, new object[] { OrtAn(weg.Stellen[^1].FeldBis) }); int nacht = 0;
         foreach (var st in weg.Stellen)
         {
             if (nacht < 10 && gehen.Any(l => l.Lebt && l.Koerper.Energie <= 10)) { nacht++; _untenHerum = true; Ruhe(g, 9, true, basis: true); _untenHerum = _amAusgangspunkt = false; }

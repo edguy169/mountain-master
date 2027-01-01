@@ -88,7 +88,7 @@ public static class AnfragenTests
     /// <summary>Zwei Leute auf einem Weg weit weg vom Spieler, noch nicht losgegangen.</summary>
     private static (Kern.Entscheiden.Bergtour T, Kern.Entscheiden.Berggruppe G) Tour()
     {
-        var k = Weltprobe.Neu(20, 1, Themenwahl.Nur("fern")); var regal = Innen.Feld<object>(k.Fern, "_regal"); var gegend = Innen.Rufe(k.Fern, "Gegend", Innen.Rufe(regal, "KarteVon", Beziehungsprobe.Eiger))!; var kern = (Spielkern)Innen.Rufe(gegend, "Eigener", k, regal)!; var leute = k.Bestand.Lebende.Where(m => k.Leute.KannKlettern(m.Nummer)).Take(2).Select(m => m.Kletterer).ToArray(); var r = kern.Gelaende!.Routen.First(x => x.Ziel == Beziehungsprobe.Eiger && kern.Welt!.Jahr.Routen[x.Nr] == Kern.Welt.Routenstand.Bekannt && x.Felder.Length > 1);
+        var k = Weltprobe.Neu(20, 1, Themenwahl.Nur("fern")); var regal = Innen.Feld<object>(k.Fern, "_regal"); var gegend = Innen.Rufe(k.Fern, "Gegend", Innen.Rufe(regal, "KarteVon", Beziehungsprobe.Eiger))!; var kern = (Spielkern)Innen.Rufe(gegend, "Eigener", k, regal, null)!; var leute = k.Bestand.Lebende.Where(m => k.Leute.KannKlettern(m.Nummer)).Take(2).Select(m => m.Kletterer).ToArray(); var r = kern.Gelaende!.Routen.First(x => x.Ziel == Beziehungsprobe.Eiger && kern.Welt!.Jahr.Routen[x.Nr] == Kern.Welt.Routenstand.Bekannt && x.Felder.Length > 1);
         var t = (Kern.Entscheiden.Bergtour)Innen.Rufe(kern, "BeginneFern", leute, r, new DateOnly(1970, 7, 10), Kern.Entscheiden.Zielgewicht.Normal, new Zufall("probe"))!; return (t, t.Gruppen[0]);
     }
 }

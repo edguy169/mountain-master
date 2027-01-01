@@ -172,7 +172,7 @@ public sealed partial class Bergansicht
     {
         if (l.Unbekannte(Karte(q)) == l.Anzahl) yield break;
         var regeln = _kern.Wertregeln;
-        var w = _kern.Tourwertung.Schaetze(l, Planer.Bild.Lies(Karte(q), q.Kopf), q.Art, q.Frei, false, q.Tag, Gipfelort(q));
+        var w = _kern.Tourwertung.Schaetze(l, Planer.Bild.Lies(Karte(q), q.Kopf), q.Art, q.Frei, false, q.Tag, Gipfelort(q), _kern.ObenVon(l));
         if (w is null) yield break;
         yield return Zeile(T("wert.stufe"), Fmt.Zahl(w.Stufe));
         if (w.Gipfel.SelectMany(g => g.Rekorde.Select(r => Tourbericht.Neues(r, g.Berg))).FirstOrDefault(t => t is not null) is { } neu) yield return Zeile(T("wert.neues"), T(neu.Schluessel, neu.Werte.Select(p => (p.Key, (object)p.Value)).ToArray()), "ok");
@@ -181,7 +181,7 @@ public sealed partial class Bergansicht
 
     private int Gipfelort(Bergfrage q)
     {
-        string name = _kern.Wertregeln.AngabeZu(q.Ziel)?.Name ?? q.Berg;
+        if (_kern.Tourwertung.Buch.GipfelZu(q.Ziel) is { Count: > 0 } da) return da[0]; string name = _kern.Wertregeln.AngabeZu(q.Ziel)?.Name ?? q.Berg;
         return G.Gipfel.FirstOrDefault(o => G.Orte[o].Name == name, -1);
     }
 
@@ -369,7 +369,7 @@ public sealed partial class Bergansicht
     /// <param name="sicher">Nur, was sie nach eigener Meinung schaffen.</param>
     internal bool SucheNeueLinie(Bergfrage q, string route, bool sicher)
     {
-        if (G.Route(route) is not { Felder.Length: > 1 } r) return false; _route = route; var ich = _kern.Kartei[q.Wer]; Welt.Lernen.Fernglas(Karte(q), Kern.Welt.Blick.Von(ich, _kern.Eigenschaften), r.Felder[0], Kern.Welt.Wetter.TagNr(q.Tag), true); SchlageVor(q);
+        if (G.Route(route) is not { Felder.Length: > 1 } r) return false; _route = route; var ich = _kern.Kartei[q.Wer]; Welt.Lernen.Fernglas(Karte(q), Kern.Welt.Blick.Von(ich, _kern.Eigenschaften).MitAlter(ich, _kern.Koerperregeln, q.Tag), r.Felder[0], Kern.Welt.Wetter.TagNr(q.Tag), true); SchlageVor(q);
         // Angeboten wird nur, was wirklich noch keiner gegangen ist. Am liebsten etwas, das sie schaffen können
         bool Neu(Vorschlag v) => v.Linie.Felder.Count(f => G.RoutenAmFeld(f).Any(Welt.Jahr.Kennt)) < v.Linie.Anzahl * SchonBegangen; _vorschlaege = _vorschlaege.Where(Neu).OrderBy(v => (int)v.Meinung.Zutrauen).ToArray(); if (_vorschlaege.Count == 0 || sicher && (int)_vorschlaege[0].Meinung.Zutrauen > 0) return false; NimmVorschlag(q, 0); return true;
     }

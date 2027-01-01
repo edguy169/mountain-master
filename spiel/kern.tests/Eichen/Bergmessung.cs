@@ -88,6 +88,21 @@ public static class Bergmessung
         }
     }
 
+    // ---- Umkehren oder weiter (FIX-13, Fund 49) ----------------------------------------------------------------------------------------------------------
+
+    /// <summary>Je Viertel des Wegs hinauf: Kehren sie dort um oder gehen sie weiter, und wie viele sterben danach.</summary>
+    private static List<(string Art, int Viertel, bool Um, int Lebten, int Tot)>? Rueckzuege;
+    public static void Rueckzug(string nur, int zahl, TextWriter aus)
+    {
+        using var haupt = Haupt();
+        foreach (string name in nur.Split(',')) foreach (string art in new[] { "waghalsig", "gewoehnlich", "vorsichtig" })
+        {
+            Rueckzuege = new(); Miss(haupt, Messberge.Alle(name).First() with { Teams = new[] { new Mischteam(1, new[] { 7, 7 }) }, Art = art }, zahl);
+            foreach (var v in Rueckzuege.GroupBy(r => r.Viertel).OrderBy(v => v.Key)) { string Teil(bool um) { var l = v.Where(r => r.Um == um).ToArray(); int n = l.Sum(r => r.Lebten), t = l.Sum(r => r.Tot); return $"{n,6} Leute, tot {100.0 * t / Math.Max(1, n):0.00} +/- {100 * Math.Sqrt(Math.Max(1, t)) / Math.Max(1, n):0.00}"; } aus.WriteLine($"RUECKZUG {name} {art,-12} Viertel {v.Key + 1}: kehrt um {Teil(true)} | weiter {Teil(false)}"); }
+            aus.Flush(); Rueckzuege = null; GC.Collect();
+        }
+    }
+
     // ---- Tafeln nach Können und Charakter (EICHEN-D, Punkt 18) ----------------------------------------------------------------------------------------
 
     private static readonly string[] TafelBerge = { "nanga", "annapurna", "manaslu", "lhotse", "k2", "everest", "nordwand7", "westflanke", "nose" };
@@ -131,6 +146,7 @@ public static class Bergmessung
         var (auf, ab) = Ruf<ValueTuple<Weg, Weg>>(k, "Wege", r); double plan = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60; double risiko = leute.Max(l => l[Faehigkeit.Risiko]); var quelle = welt.Vorhersage.Ausruestung(leute.Length, leute.Any(l => MountainMaster.Kern.Entscheiden.Wesenszuege.Von(l, k.Eigenschaften).Hat(Wesen.Vorsichtig)), plan); int tage = Math.Min(Math.Max(1, (int)Math.Ceiling(plan / 9)), Math.Max(1, welt.Vorhersage.Reichweite(welt.Zone, tag.Year, quelle, risiko)));
         for (int t = 0; t < 60 && welt.Vorhersage.Fuer(welt.Zone, tag, tage, quelle, risiko).Any(p => p != Phase.Gut); t++) { tag = tag.AddDays(1); if (tag.DayNumber - von.DayNumber >= saison) tag = von; }          // nach der Saison geht keiner mehr
         typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); var tour = Vergleich.BeginneFern(k, leute, r, tag, b.Gewicht, w); var a = new Tour { Leute = leute.Length, Koennen = stufen }; var alle = tour.Gruppen[0].Leute.ToArray(); var g = k.Gelaende!;
+        double wand = 0; int viertel = 0; bool um0 = false; var lebten = new int[5];
         int gemeldet = 0; void Melde() { if (spur is null) return; for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; spur.WriteLine($"  * {e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung} {string.Join(" ", e.Werte)}"); } }
         spur?.WriteLine($"{b.Name} Nr {nr}, Können {string.Join("/", stufen)}, los {tag:dd.MM.yyyy}, Plan hinauf {auf.Stellen.Sum(s => s.Minuten) / 60:0.0} h, hinunter {ab.Stellen.Sum(s => s.Minuten) / 60:0.0} h, Rationen {alle[0].Rationen}");
         if (spur is not null) FelderZeigen(g, route, spur);
@@ -142,10 +158,12 @@ public static class Bergmessung
         while (true)
         {
             bool weiter = tour.Schritt(); Melde();
+            if (Rueckzuege is not null && tour.Gruppen[0] is { } r0 && !r0.WarOben) { double an = r0.Abwaerts ? wand : r0.Stelle / (double)r0.Weg.Stellen.Count; if (!r0.Abwaerts) wand = Math.Max(wand, an); while (viertel < 4 && wand >= viertel / 4.0) { lebten[viertel++] = alle.Count(l => l.Lebt); } if (r0.Abwaerts && !um0) { um0 = true; lebten[4] = alle.Count(l => l.Lebt); } }
             if (spur is not null && Environment.GetEnvironmentVariable("KRAFT") is not null && !tour.Gruppen[0].Abwaerts) { var q = tour.Gruppen[0]; var pl = q.GetType().GetProperty("PlanAuf", (BindingFlags)(-1))?.GetValue(q) ?? q.GetType().GetField("PlanAuf", (BindingFlags)(-1))!.GetValue(q)!; spur.WriteLine($"    {q.Jetzt:dd. HH:mm} Stelle {q.Stelle}, Energie {string.Join("/", alle.Select(l => $"{l.Koerper.Energie:0}"))}, Plan noch {string.Join("/", alle.Select(l => $"{Ruf<double>(pl, "Energie", l.Nummer, q.Stelle, q.Weg.Stellen.Count):0}"))}, {((double[])pl.GetType().GetProperty("StundenAb")!.GetValue(pl)!)[q.Stelle]:0.0} h"); }
             foreach (var l in alle) if (!l.Lebt && tot.Add(l.Nummer)) { var gr = tour.Gruppen.First(q => q.Leute.Contains(l)); int f = Math.Min(gr.Feld, g.N - 1); a.Tote.Add(new(Woran(l.Koerper.Ursache), gr.Abwaerts, $"{g.Z[f] / 100:0}00 m {g.Bausteine[g.Baustein[f]]}", false)); Ort(a, Woran(l.Koerper.Ursache), g.Z[f], 1); Wer(a, l, a.Koennen.Max(), gr.WarOben, gr.Abwaerts); }
             if (!weiter) break;
         }
+        if (Rueckzuege is { } rz) { int leben = alle.Count(l => l.Lebt); lock (rz) for (int v = 0; v < viertel; v++) rz.Add((b.Art ?? "", v, um0 && v == viertel - 1, um0 && v == viertel - 1 ? lebten[4] : lebten[v], (um0 && v == viertel - 1 ? lebten[4] : lebten[v]) - leben)); }
         Rettung(a, tour.Ereignisse, k); a.LeuteOben = tour.Gruppen.Where(q => q.WarOben).Sum(q => q.Leute.Count); a.Oben = a.LeuteOben > 0; a.Ganz = (tour.Gruppen.Max(q => q.Jetzt) - tour.Gruppen[0].Beginn).TotalHours; a.Los = a.Ganz > .01; a.Schwer = tour.Verlauf.Vorfaelle.Count(v => v.Art is Vorfallart.Schwer or Vorfallart.SehrSchwer); if (tour.Gruppen.Min(q => q.ObenUm) is { } ob) a.Auf = (ob - tour.Gruppen[0].Beginn).TotalHours;
         if (tour.Gruppen.Min(q => q.ObenUm) is { } obenUm) foreach (var (wann, h, nn) in a.Geschaetzt.Where(q => q.Wann < obenUm)) a.Naechte.Add((h, (obenUm - wann).TotalHours, nn, tour.Verlauf.Rasten.Where(q => q.Biwak).Select(q => (Von: q.Von.ToDateTime(TimeOnly.MinValue).AddHours(q.VonUhr), Bis: q.Bis.ToDateTime(TimeOnly.MinValue).AddHours(q.BisUhr))).Where(q => q.Bis > q.Von.AddHours(1) && q.Bis > wann.AddHours(2) && q.Von < obenUm).Select(q => q.Von.AddHours(-12).Date).Distinct().Count()));
         if (!a.Oben) (a.Ursache, a.Genau) = !a.Los ? ("nicht los", um?.Item1 + ": " + um?.Item2) : um ?? (a.Tote.Count > 0 ? a.Tote[0].Woran : a.Schwer > 0 ? "Unfall" : g.Z[r.Felder[^1]] < 4000 ? "Zeit" : "Höhe", tour.Gruppen.Max(q => q.Stand).ToString()); Vergleich.BeendeFern(k, leute); foreach (var l in alle) if (l.Lebt) Wer(a, l, a.Koennen.Max(), tour.Gruppen.First(q => q.Leute.Contains(l)).WarOben, false); return a;

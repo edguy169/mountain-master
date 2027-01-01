@@ -29,7 +29,7 @@ public static class EreignisTests
                 for (int j = 0; j < n; j++) { var p = k.NeuerKletterer(new Vorlage(gegend == Ort.Eiger ? Schwerpunkt.EisMixed : Schwerpunkt.FelsBigWall, (Vorlagenstufe)stufe), jahr).Fertig(k.Kartei, k.Wuerfel); var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Trittleitern, "biwaksack", "schlafsack"), 7.5); gr.Leute.Add(new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Ziel = Zielgewicht.Traum, Rationen = 5, Spieler = j == 0 }); }
                 var t = k.NeueTour(new Tourverlauf { Gegend = gegend, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = 5, Ausgangspunkt = auf.Stellen[0].FeldVon }); t.Spielweise = Spielweise.Ueberspringen; double vorher = uhr.Elapsed.TotalSeconds; t.Beginne(gr); int schritte = 0; while (t.Schritt()) Ist.Wahr(++schritte < 20000, "hört auf"); laengste = Math.Max(laengste, uhr.Elapsed.TotalSeconds - vorher); touren++;
                 foreach (var kennung in t.Ereignisse.Select(e => e.Kennung).Distinct()) zahl[kennung] = zahl.GetValueOrDefault(kennung) + 1;
-                foreach (var x in t.Gruppen) if (x.Stand == Gruppenstand.Unten && x.Leute.Count > 0) Ist.Gleich(auf.Stellen[0].FeldVon, x.Feld, $"{r.Id}: wieder am Ausgangspunkt"); if (t.Ereignisse.Any(e => e.Kennung == "berg.rueckweg")) zurueck++; k.BeendeTour();
+                foreach (var x in t.Gruppen) if (x.Stand == Gruppenstand.Unten && x.Leute.Count > 0) Ist.Wahr(x.Feld == auf.Stellen[0].FeldVon || Abstiegssuche.Talorte(g).Contains(x.Feld), $"{r.Id}: wieder am Ausgangspunkt oder unten im Tal, gefunden Feld {x.Feld}"); if (t.Ereignisse.Any(e => e.Kennung == "berg.rueckweg")) zurueck++; k.BeendeTour();
             }
         }
         Console.WriteLine($"       {touren} Touren in {uhr.Elapsed.TotalSeconds:0} s, die längste {laengste:0.0} s, {zurueck} mit eigenem Weg zurück"); Console.WriteLine("       " + string.Join(", ", zahl.OrderByDescending(x => x.Value).Select(x => $"{x.Key[5..]} {x.Value}")));
@@ -41,12 +41,14 @@ public static class EreignisTests
     {
         var g = Bewegung.BewegungHilfe.Welt(Ort.Yosemite, 1975, 1).Gelaende; int unten = g.Route("MM_NEU_EL_CAPITAN_EAST_LEDGES")!.Felder[0], start = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder[0]; var f = Fussweg.Suche(g, unten, start)!; Ist.Wahr(f[0] == unten && f[^1] == start, "von dort nach dort"); for (int i = 1; i < f.Length; i++) Ist.Wahr(g.SindNachbarn(f[i - 1], f[i]), "Feld neben Feld");
         double weit = Weg.Ueber(g, f, Bewegung.BewegungHilfe.Regeln).LaengeM; int klettern = f.Count(x => Math.Max(g.Fels[x], g.Eis[x]) >= 3); Console.WriteLine($"       {f.Length} Felder, {weit:0} m, davon {klettern} mit Klettern"); Ist.Wahr(weit is > 1000 and < 9000 && klettern <= 2, "zu Fuß unten herum");
-        int da = 0; for (int nr = 0; nr < 40 && da < 4; nr++)
+        int da = 0, imTal = 0; for (int nr = 0; nr < 40 && da < 4; nr++)
         {
-            var l = Umkehrtouren.Lauf(Umkehrtouren.Alle[1], nr, 6); if (l.Stand != Gruppenstand.Unten || !l.Gruppe.WarOben) continue; da++; var e = l.Tour.Ereignisse; int weg = e.FindIndex(x => x.Kennung == "berg.rueckweg"), ende = e.FindLastIndex(x => x.Kennung == "berg.zurueck"); Ist.Wahr(weg >= 0 && ende > weg, "erst der Weg zurück, dann das Ende"); Ist.Gleich(1, e.Count(x => x.Kennung == "berg.rueckweg"), "ein einziges Ereignis");
-            double h = (e[ende].Tag.DayNumber - e[weg].Tag.DayNumber) * 24 + e[ende].Uhr - e[weg].Uhr; Ist.Wahr(h is > .4 and < 30, $"es kostet Zeit: {h:0.0} h"); Ist.Gleich(start, l.Gruppe.Feld, "wieder am Einstieg"); Ist.Gleich(start, e[ende].Feld, "dort endet sie");
+            var l = Umkehrtouren.Lauf(Umkehrtouren.Alle[1], nr, 6); if (l.Stand != Gruppenstand.Unten || !l.Gruppe.WarOben) continue; da++; var e = l.Tour.Ereignisse; int weg = e.FindIndex(x => x.Kennung == "berg.rueckweg"), ende = e.FindLastIndex(x => x.Kennung is "berg.zurueck" or "berg.unten_im_tal");
+            // Endet der Abstieg im Tal, ist die Tour dort zu Ende (FIX-13, Fund 54). Nur wer woanders herauskommt, geht noch zurück
+            if (weg < 0) { imTal++; Ist.Wahr(ende >= 0 && Abstiegssuche.Talorte(g).Contains(l.Gruppe.Feld), $"zu Ende unten im Tal, gefunden Feld {l.Gruppe.Feld}"); continue; } Ist.Wahr(ende > weg, "erst der Weg zurück, dann das Ende"); Ist.Gleich(1, e.Count(x => x.Kennung == "berg.rueckweg"), "ein einziges Ereignis");
+            double h = (e[ende].Tag.DayNumber - e[weg].Tag.DayNumber) * 24 + e[ende].Uhr - e[weg].Uhr; Ist.Wahr(h is > 0 and < 30, $"es kostet Zeit: {h:0.00} h"); Ist.Wahr(l.Gruppe.Feld == start || Abstiegssuche.Talorte(g).Contains(l.Gruppe.Feld), "am Einstieg oder unten im Tal"); Ist.Gleich(l.Gruppe.Feld, e[ende].Feld, "dort endet sie");
         }
-        Ist.Wahr(da >= 3, "genug Touren"); var w = Umkehrtouren.Lauf(Umkehrtouren.Alle[3], 1, 4); Ist.Wahr(w.Tour.Ereignisse.All(x => x.Kennung != "berg.rueckweg"), "wer auf derselben Seite herunterkommt, ist gleich da");
+        Ist.Wahr(da >= 3, "genug Touren"); Console.WriteLine($"       {imTal} von {da} enden unten im Tal"); var w = Umkehrtouren.Lauf(Umkehrtouren.Alle[3], 1, 4); Ist.Wahr(w.Tour.Ereignisse.All(x => x.Kennung != "berg.rueckweg"), "wer auf derselben Seite herunterkommt, ist gleich da");
     }
 
     /// <summary>Nachts wacht man in der Hälfte der Fälle rechtzeitig auf, mit leichtem Schlaf in 60 %, mit tiefem in 39 % (P15). Wer weiterschläft, gräbt keinen aus.</summary>

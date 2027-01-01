@@ -9,6 +9,10 @@ namespace MountainMaster.Kern.Linien;
 /// <param name="HakenZeit">Wie viel schneller neueres Material ist, 1 heißt wie 1963.</param>
 public readonly record struct Plankopf(Blick Blick, double Ausdauer = 5, bool Haken = false, bool Bohrzeug = false, double HakenZeit = 1)
 {
+    /// <summary>Er plant mit dem, was Alter und Verschleiß übrig lassen (Auftrag ALTER).</summary>
+    public static Plankopf Von(Entscheiden.Mitglied m, bool haken = false, bool bohrzeug = false, double hakenZeit = 1) => new(m.Blick, m.Koerper.MitAlter(Faehigkeit.Ausdauer), haken, bohrzeug, hakenZeit);
+    /// <summary>Dasselbe vor der Tour, wenn es noch keinen Körper gibt.</summary>
+    public static Plankopf Von(Kletterer k, Eigenschaften alle, Koerperregeln regeln, DateOnly tag, bool haken = false) => new(Blick.Von(k, alle).MitAlter(k, regeln, tag), regeln.MitAlter(k, Faehigkeit.Ausdauer, tag), haken);
     public static Plankopf Von(Kletterer k, Eigenschaften alle, bool haken = false, bool bohrzeug = false, double hakenZeit = 1) => new(Blick.Von(k, alle), k[Faehigkeit.Ausdauer], haken, bohrzeug, hakenZeit);
 }
 
@@ -99,7 +103,7 @@ public sealed class Bergbild
     public static int Ganz(double wert) => (int)Math.Round(wert, MidpointRounding.AwayFromZero);
 
     /// <summary>Das Können, das an diesem Feld zählt: Eis, wo das Eis schwerer ist, sonst Fels.</summary>
-    public double Koennen(int f) => _nurEis[f] == 1 ? Wer.Blick.Eis : Wer.Blick.Fels;
+    public double Koennen(int f) => Wer.Blick.Fuer(_nurEis[f] == 1, _schwer[f]);
     private double HakenKoennen => _r.Haken.Fels * Wer.Blick.Fels + _r.Haken.Risiko * Wer.Blick.Risiko + _r.Haken.Ausdauer * Wer.Ausdauer;
     private double HakenStunden(int riss) => _r.Haken.Stunden(riss, Wer.HakenZeit);
 

@@ -10,7 +10,10 @@ public sealed partial class Koerper
     public double Abzug(Faehigkeit f, double feldwert = 10) => Regeln.Abzug(this, f, feldwert);
 
     /// <summary>Was von der Fähigkeit gerade übrig ist, nie unter 0. Damit wird gerechnet, für Chance und Tempo.</summary>
-    public double Koennen(Faehigkeit f, double feldwert = 10) => Math.Max(0, Wer[f] - Abzug(f, feldwert));
+    public double Koennen(Faehigkeit f, double feldwert) => Math.Max(0, Wer[f] - Abzug(f, feldwert));
+
+    /// <summary>Dasselbe ohne bestimmte Stelle. Bei Fels und Eis gilt dann, was er dort kann, wo er gerade noch klettert.</summary>
+    public double Koennen(Faehigkeit f) => Koennen(f, f is Faehigkeit.Fels or Faehigkeit.Eis ? Wer[f] : 10);
 
     /// <summary>
     /// So viele Punkte gehen beim Klettern zusätzlich von der Summe ab, aus Energie, Höhe, fehlender Anpassung und Verfassung.

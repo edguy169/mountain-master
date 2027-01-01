@@ -10,7 +10,7 @@ namespace MountainMaster.Kern.Karriere;
 /// <param name="Stunden">So lange braucht ein gewöhnliches Team hinauf, nur bei möglichen Linien, sonst 0.</param>
 /// <param name="InDerWand">Sie endet mitten in der Wand, danach wird abgeseilt (P340).</param>
 /// <param name="Gefahr">Schlimmste Gefahr auf ihr in Stufen, nur bei möglichen Linien, sonst 0.</param>
-public sealed record Fernroute(string Id, string Name, bool Bekannt, int Jahr, int Fels = 0, int Eis = 0, double Hoehenmeter = 0, double Stunden = 0, bool InDerWand = false, int Gefahr = 0);
+public sealed record Fernroute(string Id, string Name, bool Bekannt, int Jahr, int Fels = 0, int Eis = 0, double Hoehenmeter = 0, double Stunden = 0, bool InDerWand = false, int Gefahr = 0, bool OhneGipfel = false);
 
 /// <summary>
 /// Anschluss für ferne Touren (WM-E, P345): rechnet eine Fahrt ohne Karte, ein Wurf je Etappe, und hält, was sich an den Routen der Welt geändert hat. Fragt und benutzt es vor allem Thema 1.

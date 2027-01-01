@@ -40,7 +40,7 @@ public static class Vergleich
     private static readonly System.Reflection.MethodInfo Leihe = typeof(Kartei).GetMethod("Leihe", (System.Reflection.BindingFlags)(-1))!, SetzeWuerfel = typeof(Spielkern).GetMethod("SetzeWuerfel", (System.Reflection.BindingFlags)(-1))!, Fuer = typeof(Spielkern).GetMethod("FuerBlatt", (System.Reflection.BindingFlags)(-1))!;
     private static void Setze(Spielkern k, Kletterer x) => Leihe.Invoke(k.Kartei, new object[] { x });
     private static void Wuerfel(Spielkern k, Zufall w) => SetzeWuerfel.Invoke(k, new object[] { w });
-    public static Spielkern FuerBlatt(Spielkern haupt, Etappenblatt b, int jahr, long saat) => (Spielkern)Fuer.Invoke(haupt, new object[] { b, jahr, saat })!;
+    public static Spielkern FuerBlatt(Spielkern haupt, Etappenblatt b, int jahr, long saat) => (Spielkern)Fuer.Invoke(haupt, new object?[] { b, jahr, saat, null })!;
 
     public static Ausgang Werte(Bergtour t)
     {

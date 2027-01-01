@@ -193,8 +193,8 @@ public sealed partial class Beziehungsthema
     {
         int mal = 0; for (int i = 0; i < tage; i++) if (Wuerfel.Random() < D.Klettergarten.Chance) mal++;
         if (mal == 0) return;
-        int beste = Wer(wer).Koennen.Max();
-        var nah = InDerGegend(wer).Where(w => w != wer && Math.Abs(Wer(w).Koennen.Max() - beste) <= D.Klettergarten.Koennen && K.Leute.KannKlettern(w)).ToArray();
+        double Beste(int w) => Enum.GetValues<Faehigkeit>().Max(f => K.Leute.MitAlter(w, f)); double beste = Beste(wer);
+        var nah = InDerGegend(wer).Where(w => w != wer && Math.Abs(Beste(w) - beste) <= D.Klettergarten.Koennen && K.Leute.KannKlettern(w)).ToArray();
         for (int i = 0; i < mal && nah.Length > 0; i++) Abends(wer, Wuerfel.Choice(nah), 1 / D.Abende.NahMal, Kennenlernort.Klettergarten);     // die 5 % gelten schon für Leute aus der Gegend
     }
 

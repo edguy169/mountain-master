@@ -48,7 +48,7 @@ public sealed partial class Ruhmthema
         bool zuSpaet = gipfel && unbestiegen && _neu.Values.Any(x => x.Ziel == f.Ziel && x.Am < tag && !x.Leute.Any(f.Leute.Contains) && !EndetInDerWand(x.Ziel, x.Route));
         // Beide Teams hielten sich für die Ersten, das bleibt umstritten (P51, P130)
         if (zuSpaet) foreach (int w in durch) foreach (int x in _neu.Values.Where(x => x.Ziel == f.Ziel && x.Am < tag).SelectMany(x => x.Leute).Where(K.Bestand.Lebt).Distinct().Order().ToArray()) if (K.Bestand.Lebt(w) && w != x && K.Beziehungen.Kennt(w, x)) K.Beziehungen.VerliertGegen(w, x, Verlorenart.Umstritten);
-        int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Bestand[w].Kletterer[Faehigkeit.Fels]) >= stelle;
+        int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Leute.Koennen(w, Faehigkeit.Fels, stelle)) >= stelle;
         var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, e.Flaschen, rang, frei, fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
         if (geheim.Length > 0) hoechster = Math.Min(hoechster, berg.Hoehe * .9);       // gesehen hat sie nur jemand weiter unten
 
@@ -72,7 +72,7 @@ public sealed partial class Ruhmthema
         if (route.Length > 0) Suchen(f, route);
     }
 
-    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true };
+    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true } or { OhneGipfel: true };
 
     /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. Bei fernen Touren sagt die Aufstellung, wie viele Hochträger dabei waren. ANNAHME: Ein kleines Team geht in einem Zug.</summary>
     private int Rang(Fahrt f, Bergergebnis e, FerneTourVorbei? fern)

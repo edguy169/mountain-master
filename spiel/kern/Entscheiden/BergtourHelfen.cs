@@ -86,6 +86,6 @@ public sealed partial class Bergtour
     {
         if (!m.Koerper.BrilleWeg || !m.Lebt) return; var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2); if (!_u.Rechnung.AufSchnee(s.FeldVon, tag, s.Schnee) && !_u.Rechnung.AufSchnee(s.FeldBis, tag, s.Schnee)) return;
         if (_welt.Wetter.Um(_welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr).Phase != Phase.Gut || _welt.Wetter.Hell(_welt.Zone, tag) is var (von, bis) && (uhr < von || uhr >= bis)) return;
-        if (m.Spieler && m.GeblendetAm != tag.DayNumber) { m.GeblendetAm = tag.DayNumber; Melde(g, "berg.sonne_auf_schnee"); } _k.OhneBrille(m.Koerper, s.Stunden, _w, Meldungen);
+        if (m.Spieler && m.GeblendetAm != tag.DayNumber) { m.GeblendetAm = tag.DayNumber; Melde(g, "berg.sonne_auf_schnee"); } Kleinkram.Blendet(_k, m.Koerper, true, true, s.Stunden, _w, Meldungen);
     }
 }

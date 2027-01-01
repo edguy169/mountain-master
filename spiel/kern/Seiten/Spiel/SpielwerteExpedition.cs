@@ -11,15 +11,15 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed partial class Spielwerte
 {
     private Expeditionsteilnehmer Mich => Ex!.Leute.First(l => l.Nummer == _t.Ich);
-    private const string Nepal = "Nepal", China = "China";
 
     /// <summary>Plant und beginnt die Expedition, der Spieler leitet sie. Nein, wenn es auf dieser Linie keine Plätze für Lager gibt.</summary>
     /// <param name="alt">Die Expedition, die im selben Basislager auf eine andere Linie umzieht. Ihre Leute sind schon da und behalten, wie es ihnen geht.</param>
     private bool StarteExpedition(DateOnly tag, Expedition? alt = null, bool schonDa = false)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var g = _kern.Gelaende!; var packs = Gepackt(); if (alt is null && !schonDa && !_t.OhneRoute) _kern.BeginneTour(packs.Select(p => p.Wer), linie.Start, tag); if (alt is not null) packs.RemoveAll(p => alt.Leute.FirstOrDefault(l => l.Nummer == p.Wer) is { Da: false }); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToList(); var traeger = new HashSet<int>();
+        _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel);
         // Am Everest entscheidet die Seite, von der man kommt (P165): Von Norden sind es Leute aus Tibet
-        if (alt is not null) { var ht = alt.Da.Where(l => l.Hochtraeger).Select(l => l.M).ToArray(); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); } else if (_z.Hochtraeger > 0) { string land = _kern.Hochtraegerregeln.LandAm(_z.Berg); if (land == Nepal && g.Y[linie.Start] > g.Y[linie.Ziel]) land = China; var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), g.Z[linie.Start], tag, land); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); }
+        if (alt is not null) { var ht = alt.Da.Where(l => l.Hochtraeger).Select(l => l.M).ToArray(); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); } else if (_z.Hochtraeger > 0) { string land = _kern.LandDerSeite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg); var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), g.Z[linie.Start], tag, land); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); }
         // Wer leitet, plant auch. Beim Umziehen auf eine andere Route bleibt es derselbe, solange er da ist
         int leitet = alt is not null ? (leute.Any(l => l.Nummer == alt.Leiter) ? alt.Leiter : _t.Ich) : leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : _t.Ich;
         if (_kern.PlaneExpedition(leitet, leute, traeger, linie, tag, _z.Flaschen) is not { } plan) { if (alt is null) _kern.EntlasseHochtraeger(); return false; }
@@ -262,7 +262,7 @@ public sealed partial class Spielwerte
         const double Links = 262, Rechts = 640, Oben = 74, Tief = 338; var g = _kern.Gelaende!; var f = _kern.Ansicht.LinieAus(Planlinie).Felder; var w = new double[f.Count]; for (int i = 1; i < w.Length; i++) w[i] = w[i - 1] + Math.Sqrt(Math.Pow(g.X[f[i]] - g.X[f[i - 1]], 2) + Math.Pow(g.Y[f[i]] - g.Y[f[i - 1]], 2)) + .01;
         double unten = f.Min(i => (double)g.Z[i]), hoch = Math.Max(unten + 1, f.Max(i => (double)g.Z[i])); (int X, int Y) P(int i) => ((int)(Links + w[i] / w[^1] * (Rechts - Links)), (int)(Tief - (g.Z[f[i]] - unten) / (hoch - unten) * (Tief - Oben))); JsonNode N(int i) { var (x, y) = P(i); return new JsonArray(x, y); }
         int Glied(int feld) { int n = -1; double best = double.MaxValue; for (int i = 0; i < f.Count; i++) { double d = f[i] == feld ? -1 : Math.Pow(g.X[f[i]] - g.X[feld], 2) + Math.Pow(g.Y[f[i]] - g.Y[feld], 2) + Math.Pow(g.Z[f[i]] - g.Z[feld], 2); if (d < best) (best, n) = (d, i); } return n; }
-        int schritt = Math.Max(1, f.Count / 70); var punkte = Enumerable.Range(0, f.Count).Where(i => i % schritt == 0 || i == f.Count - 1).ToList(); var x = Ex; int hier = _t.Unterwegs && Gruppe is { } gr ? Glied(gr.Feld) : -1, weit = Math.Max(hier, x is null ? 0 : Glied(x.Lager[Math.Min(x.NaechstesLager - 1, x.Letztes)].Feld));
+        int schritt = Math.Max(1, f.Count / 70); var punkte = Enumerable.Range(0, f.Count).Where(i => i % schritt == 0 || i == f.Count - 1).ToList(); var x = Ex; int hier = _t.Unterwegs && Gruppe is { } gr ? Glied(gr.Feld) : -1, weit = Math.Max(hier, x is null ? 0 : Weitestes(x, f));
         var lage = x?.Lage(_t.Ich); var lager = new List<JsonNode?>();
         void Lager(string name, int glied, bool steht, string vorrat, IEnumerable<int> leute, int feld = -1) { var (px, py) = P(glied); lager.Add(new JsonObject { ["feld"] = _t.Lagerwahl ? feld : -1, ["name"] = name, ["hoehe"] = Fmt.Meter(g.Z[f[glied]]), ["x"] = px, ["y"] = py, ["schild"] = py - 12, ["steht"] = steht, ["vorrat"] = vorrat, ["leute"] = Liste(leute.Take(3).Select(n => (JsonNode?)Gesicht(n))) }); }
         if (x is null) Lager(Startort, 0, true, "", _t.Unterwegs ? Array.Empty<int>() : _t.Leute); else for (int i = 0; i < x.Lager.Count; i++) { var b = lage!.Lager[i]; bool da = i == 0 || b.Steht; Lager(Lagername(i), Glied(x.Lager[i].Feld), da, da && i > 0 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "", x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer), i > 0 ? x.Lager[i].Feld : -1); }
@@ -278,6 +278,12 @@ public sealed partial class Spielwerte
             ["hier"] = hier < 0 ? new JsonObject() : new JsonObject { ["hoehe"] = Fmt.Meter(g.Z[f[hier]]), ["x"] = P(hier).X, ["y"] = P(hier).Y, ["leute"] = Liste(Gruppe!.Leute.Take(5).Select(l => (JsonNode?)Gesicht(l.Nummer))) },
             ["gipfel"] = new JsonObject { ["name"] = gipfel >= 0 ? _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[gipfel].Name, Englisch) : T("seite.spiel_routenende"), ["hoehe"] = Fmt.Meter(g.Z[f[^1]]), ["x"] = gx, ["y"] = gy, ["schild"] = ys[^1], ["rand"] = Rand(gx, ys[^1]) },
         };
+    }
+
+    /// <summary>So weit war auf dieser Linie wirklich schon jemand, als Stelle in der Linie (FIX-13, Fund 5). Nach einem Wechsel der Route zählt, was davon auf der neuen liegt.</summary>
+    private static int Weitestes(Expedition x, IReadOnlyList<int> f)
+    {
+        var dort = x.Leute.Select(l => l.Hoechstes.Feld).Append(x.Lager[0].Feld).Concat(x.Lager.Skip(1).Where(l => l.Steht).Select(l => l.Feld)).ToHashSet(); int w = 0; for (int i = 0; i < f.Count; i++) if (dort.Contains(f[i])) w = i; return x.Gipfel.Count > 0 ? f.Count - 1 : w;
     }
 
     /// <summary>Die selbst angelegten Teams, so weit man von ihnen weiß: Unten sieht man, ob sie zurück sind, am Berg nicht.</summary>
@@ -451,7 +457,7 @@ public sealed partial class Spielwerte
     {
         if (_kern.Expedition is not { } x) yield break; string Wer(IEnumerable<int> l) => string.Join(", ", l.Select(n => n == _t.Ich ? T("szene.du") : K(n).Name)); bool tot = !Mich2(x).M.Lebt;
         yield return Paar(T("szene.bericht_ausgang"), Gross(T(tot ? "szene.ausgang_tot" : x.Stand != Expeditionsstand.Laeuft ? Leitentexte.Schluessel(x.Stand) : x.Gipfel.Count > 0 ? Leitentexte.Schluessel(Expeditionsstand.Fertig) : x.Fragt is { } offen ? Leitentexte.Schluessel(offen) : "leiten.stand_ohne_ausweg")), tot ? "achtung" : ""); yield return Paar(T("szene.bericht_linie"), Zielname); yield return Paar(T("szene.bericht_dauer"), Tage(Math.Max(1, x.TagNr)));
-        foreach (var g in x.Gipfel) yield return Paar(T("szene.bericht_gipfel"), T("seite.spiel_gipfel_wer", ("tag", Fmt.TagMonat(g.Tag)), ("wer", Wer(g.Leute))), "ok"); if (x.Gipfel.Count == 0) yield return Paar(T("szene.bericht_hoechster"), Fmt.Meter(x.Lager[Math.Clamp(x.NaechstesLager - 1, 0, x.Letztes)].Hoehe));
+        foreach (var g in x.Gipfel) yield return Paar(T("szene.bericht_gipfel"), T("seite.spiel_gipfel_wer", ("tag", Fmt.TagMonat(g.Tag)), ("wer", Wer(g.Leute))), "ok"); if (x.Gipfel.Count == 0) yield return Paar(T("szene.bericht_hoechster"), Fmt.Meter(x.Hoechstes.Hoehe));
         var verletzt = x.Leute.Where(l => l.M.Lebt && l.M.Koerper.Leiden.Any(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen)).Select(l => T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", string.Join(", ", l.M.Koerper.Leiden.Where(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen).Select(y => T(Koerpertexte.Schluessel(y.Art))))))).ToArray(); yield return Paar(T("szene.bericht_verletzt"), verletzt.Length == 0 ? T("szene.niemand") : string.Join("; ", verletzt));
         foreach (var h in _kern.AlleinHeim.DistinctBy(h => h.Nummer)) yield return Paar(T("seite.spiel_allein_heim"), h.Tage is { } t ? T("seite.spiel_allein_heim_da", ("wer", Wer(new[] { h.Nummer })), ("tage", Tage(t))) : T("seite.spiel_allein_heim_nicht", ("wer", Wer(new[] { h.Nummer }))), h.Tage is null ? "achtung" : "");
         foreach (var l in x.Leute.Where(l => !l.M.Lebt)) yield return Paar(T("szene.bericht_tot"), T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", l.Tod is { } td ? Fmt.Todeshergang(td) : T(Koerpertexte.Schluessel(l.M.Koerper.Ursache)))), "achtung");

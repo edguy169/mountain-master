@@ -50,7 +50,7 @@ public sealed partial class Fernthema
     public override IReadOnlyList<string>? Packt(string ziel, string route, int fels, int eis, DateOnly tag)
     {
         if (route.Length == 0 || !HatBlatt(ziel)) return null; var wann = (route, Math.Clamp(tag.Year, Startregeln.ErstesJahr, 2020), tag.Month, fels, eis); if (_packt.TryGetValue(wann, out var da)) return da;
-        string karte = _regal.KarteVon(ziel)!; if (Blatt(karte).Route(route) is not { Felder.Length: > 1 }) return null; var k = Gegend(karte).Kern(K, _regal); var (auf, ab) = k.Wege(k.Gelaende!.Route(route)!); var rechnung = k.Unterwegs.Rechnung; var am = new DateOnly(wann.Item2, tag.Month, 15);
+        string karte = _regal.KarteVon(ziel)!; if (Blatt(karte).Route(route) is not { Felder.Length: > 1 }) return null; var k = Gegend(karte).Kern(K, _regal, ziel); var (auf, ab) = k.Wege(k.Gelaende!.Route(route)!); var rechnung = k.Unterwegs.Rechnung; var am = new DateOnly(wann.Item2, tag.Month, 15);
         var p = k.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, am), Kern.Packliste.Felder(ab, rechnung, am), new[] { ((double)fels, (double)eis), (fels, eis) }, am.Year); Raeume(); if (_packt.Count > 4000) _packt.Clear();
         return _packt[wann] = p.Zeilen.Where(z => z.Modell is not null && z.Menge > 0).Select(z => z.Teil).Distinct().ToArray();
     }

@@ -39,6 +39,8 @@ public static class Abenteuerereignisse
         new("abenteuer.tag_wueste", true, Keine, new[] { "km" }, "Ein ruhiger Tag in der Wüste"),
         new("abenteuer.tag_dschungel", true, Keine, new[] { "km" }, "Ein ruhiger Tag im Dschungel"),
         new("abenteuer.tag_land", true, Keine, new[] { "km" }, "Ein ruhiger Tag über Geröll, Fels oder auf einem Weg"),
+        new("abenteuer.handschuh_weg", false, new[] { "wer" }, Array.Empty<string>(), "Der Wind nimmt ihm einen Handschuh"),
+        new("abenteuer.brille_weg", false, new[] { "wer" }, Array.Empty<string>(), "Seine Schneebrille ist weg"),
         new("abenteuer.kurzer_tag", true, new[] { "wer" }, new[] { "km" }, "Sie hören früher auf, weil einer nicht mehr kann"),
         new("abenteuer.abschnitt", false, Keine, new[] { "km" }, "Der Boden ändert sich, ein neuer Abschnitt beginnt"),
         new("abenteuer.ort", false, Keine, new[] { "ort" }, "Sie kommen an einem Punkt mit Namen vorbei"),

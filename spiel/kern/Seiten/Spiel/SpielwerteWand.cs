@@ -62,6 +62,7 @@ public sealed partial class Spielwerte
         var x = Ex; int hier = _t.Unterwegs && Gruppe is { } gr ? Naechstes(f, gr.Feld, out _) : -1; int fertig = x is null ? Math.Max(0, hier) : Naechstes(f, x.Lager[Math.Min(x.NaechstesLager - 1, x.Letztes)].Feld, out _), weitest = Math.Max(fertig, hier);
         // Der angefangene Weg zum nächsten Lager: So weit hängen schon Seile
         if (x is not null && x.NaechstesLager <= x.Letztes) { int bis = Naechstes(f, x.Lager[x.NaechstesLager].Feld, out _); double teil = x.Lager[x.NaechstesLager].Weg / Math.Max(1e-9, x.P.Aufbau.Wegtage(x.Berg.Etappe(x.NaechstesLager - 1, x.Heute, false))); fertig += (int)Math.Floor((bis - fertig) * Math.Clamp(teil, 0, 1)); weitest = Math.Max(fertig, weitest); }
+        if (x is not null) weitest = Math.Max(weitest, Weitestes(x, f));
         var plaetze = new List<JsonObject>(); var lage = x?.Lage(_t.Ich);
         void Platz(string art, string name, int glied, string stand, IEnumerable<int> leute) { var (px, py) = P(f[glied]); plaetze.Add(new JsonObject { ["art"] = art, ["name"] = name, ["hoehe"] = Fmt.Meter(g.Z[f[glied]]), ["x"] = px, ["y"] = py, ["stand"] = stand, ["leute"] = Liste(leute.Take(5).Select(n => (JsonNode?)Gesicht(n))) }); }
         var belegt = new HashSet<int>();

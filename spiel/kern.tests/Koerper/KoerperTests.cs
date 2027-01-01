@@ -241,7 +241,7 @@ public static class KoerperTests
         }
         // Jeder Dauerschaden macht 0,3 Jahre älter, höchstens 3 Jahre. Mit 62 und zehn davon ist der Körper 65
         Nah(8.9, Werte(62, 10).Item1, 1e-9, "zehn Dauerschäden machen drei Jahre"); Nah(8.9, Werte(62, 25).Item1, 1e-9, "mehr werden es nicht"); Nah(8.9 + .18, Werte(62).Item1, 1e-9, "ohne Dauerschäden"); Nah(8.9, Werte(62, 10).Item3, 1e-9, "auch in steilen Wänden");
-        var alt = Neu(Mensch(10, alter: 70)); Regeln.BeginneTour(alt, new Zufall(1), Mai1963); Nah(10, alt.Koennen(Faehigkeit.Fels, 4), 1e-9, "in leichtem Fels zählt es nicht"); Nah(10, alt.Koennen(Faehigkeit.Orientierung), 1e-9, "Orientierung altert nicht"); Nah(6, Werte(70, 0, 6).Item3, 1e-9, "wer darunter liegt, merkt nichts");
+        var alt = Neu(Mensch(10, alter: 70)); Regeln.BeginneTour(alt, new Zufall(1), Mai1963); Nah(10, alt.Koennen(Faehigkeit.Fels, 4), 1e-9, "in leichtem Fels zählt es nicht"); Nah(10, alt.Koennen(Faehigkeit.Orientierung), 1e-9, "Orientierung altert nicht"); Nah(6 * .82, Werte(70, 0, 6).Item3, 1e-9, "auch wer 6 hat, verliert seinen Anteil"); Nah(6 * .76, Werte(80, 0, 6).Item1, 1e-9, "Kraft 6 ist mit 80 noch 4,6");
     }
 
     [Pruefung]

@@ -12,7 +12,9 @@ public sealed class Mitglied
     public Geher Geher { get; }
     public Wesen Wesen { get; }
     public Gemuet Gemuet { get; init; } = new();
-    public Blick Blick { get; init; } = new();
+    /// <summary>Wie er auf Berg und Karte schaut. Was Alter und Verschleiß kosten, ist schon abgezogen.</summary>
+    public Blick Blick { get => Koerper.Alt > 0 || Wer.Verschleiss.Count > 0 ? _blick.MitAlter(Koerper) : _blick; init => _blick = value with { Fels = value.FelsLeicht, Eis = value.EisLeicht, SteilAb = 0 }; }
+    private readonly Blick _blick = new();
     /// <summary>Seine eigene Karte. Ohne Angabe weiß er alles, wie es wirklich ist.</summary>
     public EigeneKarte? Karte { get; init; }
     /// <summary>Wie wichtig ihm dieses Ziel ist. Von Gipfel und Route zählt das höhere (P183).</summary>

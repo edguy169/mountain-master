@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
+        public int?[]? Vorab; public bool ObenHinaus; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -137,7 +137,7 @@ public sealed partial class Bergtour
         bool sucht = g.WeissVerirrt; bool abseilbar = true; var ueblich = Blick(b, Technik.Ueblich, jetzt, weg, ab, g.Abwaerts); if (ueblich is not null && sucht) Weiter(Was.Suchen, Technik.Ueblich, ueblich, new Wahl(Was.Suchen, Technik.Ueblich, 1), 1); else if (ueblich is not null) Weiter(g.Abwaerts ? Was.Abstieg : Was.Weiter, Technik.Ueblich, ueblich, new Wahl(g.Abwaerts ? Was.Abstieg : Was.Weiter)); else abseilbar = false;
         if (ueblich is not null && !sucht && ueblich.Max(x => x.Draussen) >= E.R.KleinsteChance && Blick(b, Technik.Schnell, jetzt, weg, ab, g.Abwaerts) is { } sch) Weiter(Was.Schnell, Technik.Schnell, sch, new Wahl(Was.Schnell, Technik.Schnell));
         Stueckblick[]? haken = null;
-        if (g.Frei && !g.Abwaerts && !sucht && !OhneHaken(ueblich) && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
+        if (g.Frei && !g.Abwaerts && !sucht && !OhneHaken(ueblich) && HakenErlaubt(leute, weg, ab, jetzt) && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
         // 3 stehen bleiben: rasten, biwakieren oder auf besseres Wetter warten. Danach geht es so weiter, wie es dann aussieht
         double min = energie.Min(), ankunft = ueblich is null ? 0 : ueblich.Max(x => x.Stunden); var schlimm = V.Erwartet(g.Feld, jetzt, jetzt.AddHours(4), V.MerktStunden(leute)); bool schlecht = schlimm != Bergwetter.Gut && schlimm != Bergwetter.Wind;
         bool dunkelt = nacht || jetzt.AddHours(ankunft) > dunkel; double essen = leute.Min(l => l.Rationen);
@@ -152,6 +152,8 @@ public sealed partial class Bergtour
             finally { for (int i = 0; i < n; i++) leute[i].Koerper.Energie = energie[i]; }
             if (beste is null)
             {
+                // Liegt es am Können, hilft Schlafen nicht. Dann kehren sie um, statt sich mittags hinzulegen (FIX-13, Fund 51)
+                if (!g.Abwaerts && !nacht && !schlecht) return;
                 // So kommen sie hier nicht weiter. Bleiben können sie trotzdem, wenn es gar nicht anders geht
                 Dazu(wahl, i => new Moeglichkeit(was) { Stunden = stunden + plan.StundenAb[ab], Schritt = stunden, Naechte = was == Was.Biwak ? 1 : 0, Nachtstunden = was == Was.Biwak ? stunden : 0, Chance = warten[i], Wetter = schlimm, Nacht = false, Rueckweg = 1, HoeheDanach = Oben(i, stunden), VorratKnapp = leute[i].Rationen - stunden / 24 < 1, Summe = -E.R.ZuSchwerAb }); return;
             }
@@ -165,7 +167,8 @@ public sealed partial class Bergtour
             double fest = FestStunden(g, stunden); var plaetze = fest > 0 ? V.Nachtlager(leute, g.Feld, g.Zelt, g.Jetzt).Plaetze : null;          // wer hier oben festsitzt, wird schwächer statt ausgeruht (P61)
             return leute.Select((l, i) => Math.Max(0, Math.Min(l.Koerper.Obergrenze, energie[i] + NachtBringt(g, leute, i) * Math.Min(1, (stunden - fest) / 8)) - (plaetze is null ? 0 : _k.FestsitzenKostet(l.Koerper, plaetze[i], _g.Z[g.Feld], l.Koerper.Flasche) * fest / 24))).ToArray();
         }
-        if (!b.OhneBiwak && (dunkelt || min < 45 || ueblich is null || lage == Lagenart.Koerper || schlecht && jetzt.Hour >= 15)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
+        // Bis zum nächsten Morgen legt sich vormittags niemand hin, außer er kann nicht mehr (FIX-13, Fund 79). ANNAHME: gegen Abend heißt ab 15 Uhr, nicht mehr können heißt unter 25 Energie
+        bool abends = jetzt.Hour >= 15; if (!b.OhneBiwak && (dunkelt || min < 25 || ueblich is null || abends && (min < 45 || lage == Lagenart.Koerper || schlecht))) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
         if (!b.OhnePause && !nacht && min < 45 && ueblich is not null)
         {
             var (d, h) = Vorausschau.Zeit(jetzt); var u = _welt.Luft(g.Feld, d, h); Bleiben(Was.Pause, 1, leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + _k.PauseBringt(l.Koerper, 1, u, l.Koerper.Flasche))).ToArray(), false, new Wahl(Was.Pause, Technik.Ueblich, 1));
@@ -245,6 +248,13 @@ public sealed partial class Bergtour
         return b;
     }
 
+    /// <summary>Sich am Haken hochzuziehen ist nur dort eine Wahl, wo es frei wirklich schwer ist (P47): Auf dem nächsten Stück klappt es auch beim Besten höchstens so oft, wie es die Regel erlaubt (FIX-13, Fund 68).</summary>
+    private bool HakenErlaubt(IReadOnlyList<Mitglied> leute, Weg weg, int ab, DateTime wann)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(wann); for (int i = ab; i < weg.Stellen.Count && i < ab + 3; i++) { var st = weg.Stellen[i]; if (!st.Klettern || st.Pendel is not null) continue; var best = leute.Select(l => _u.Rechnung.Summe(l.Geher, st, tag, uhr)).MaxBy(p => p.Summe); if (_u.Rechnung.HakenErlaubt(best)) return true; if (st.Ort >= 0) break; }
+        return false;
+    }
+
     /// <summary>ANNAHME: Länger als drei Tage wartet niemand darauf, dass sich der Schnee setzt. In der Sonne ist er dann auf ein Achtel zusammengesunken.</summary>
     private const int WartenAufSchnee = 3;
     /// <summary>Wie sehr ihnen auf den nächsten Stellen Lawinen drohen, so weit sie die Hänge erkennen: selbst losgetreten und von oben.</summary>
@@ -302,28 +312,53 @@ public sealed partial class Bergtour
             return;
         }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
+        else if (lage == Lagenart.Koerper && g.AusGefragt && Aus(g, leute) && b.Wahlen.FindIndex(w => w.Was == Was.Umkehren) is >= 0 and var heim) b.Vorab = leute.Select(_ => (int?)heim).ToArray();          // alle anderen kehrten jetzt um, das ist auch sein Rat (FIX-13, Fund 38)
+        ObenHinaus(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);
         if (sp >= 0 && (_wieder || Spielweise != Spielweise.Ueberspringen) && b.Wahlen.Count > 1)
         {
-            var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
+            var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = b.Vorab?[i] is int schon ? new(schon, Wunschart.Gern, E.Gefahr(b.Personen[i], ms[i][schon], b.Personen)) : E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
             if (_wieder || Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
             {
-                _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray()); return;
+                _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray());
+                // Geladen wurde mitten in der Rückfrage, ob er mit den anderen geht oder sich trennt
+                if (_nochmal is int schonGewaehlt) { _nochmal = null; if (schonGewaehlt < ms[sp].Count) { (Frage, _offen) = (null, null); Beschliesse(b, schonGewaehlt); } } return;
             }
         }
         Beschliesse(b, null);
     }
     /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
-    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
+    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.ObenHinaus || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
+    private int? _nochmal;
 
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Spielerfrage.Moeglich"/>. Danach einigt sich die Gruppe. Führt er sie nicht, kann es anders kommen, als er will.</summary>
     public void Antworte(int nr)
     {
         if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
-        if (nr < 0 || nr >= b.Wahlen.Count) throw new ArgumentOutOfRangeException(nameof(nr));
-        Frage = null; _offen = null; if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); Speichert?.Invoke();
+        if (nr < 0 || nr >= Frage.Moeglich.Count) throw new ArgumentOutOfRangeException(nameof(nr));
+        Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); Speichert?.Invoke();
+    }
+
+    /// <summary>
+    /// Wer heim will, nimmt den Weg, der ihn sicherer heimbringt (FIX-13, Fund 49). Weiter und umkehren werden sonst nur bis zum nächsten Platz verglichen. Hoch in einer Wand ist der Weg zurück aber viel länger unter Steinen als oben drüber und den üblichen Abstieg hinunter.
+    /// Deshalb rechnet, wer umkehren will, beides ganz durch, und geht oben hinaus, wenn das weniger gefährlich ist. Wer als Spieler umkehren wählt, kehrt trotzdem um.
+    /// </summary>
+    private void ObenHinaus(Lagebild b)
+    {
+        var g = b.G; int um = b.Wahlen.FindIndex(w => w.Was == Was.Umkehren); if (g.Abwaerts || g.Auftrag || um < 0 || g.Stelle == 0 || !b.Wahlen.Any(w => w.Was is Was.Weiter or Was.Schnell or Was.Haken)) return; var ms = b.JePerson(); double[]? zurueck = null, drueber = null;
+        for (int i = 0; i < b.Leute.Count; i++)
+        {
+            if (b.Vorab?[i] is not null || b.Personen[i].Panik || E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, false).Nr != um) continue;
+            if (zurueck is null || drueber is null)
+            {
+                zurueck = V.Ganz(b.Leute, Rueckzug(g), g.Auf.Stellen.Count - g.Stelle, g.Jetzt, true, g.Nachziehen, g.Neuland).Schlimm; var (rauf, an) = V.Ganz(b.Leute, g.Auf, g.Stelle, g.Jetzt, false, g.Nachziehen, g.Neuland); var (runter, _) = V.Ganz(b.Leute, g.Ab, 0, an, true, g.Nachziehen, g.Neuland); drueber = rauf.Zip(runter, (x, y) => 1 - (1 - x) * (1 - y)).ToArray();
+            }
+            int hin = -1; double beste = E.Gefahr(b.Personen[i], ms[i][um] with { Chance = zurueck[i] }, b.Personen);
+            for (int k = 0; k < b.Wahlen.Count; k++) if (b.Wahlen[k].Was is Was.Weiter or Was.Schnell or Was.Haken && E.Gefahr(b.Personen[i], ms[i][k] with { Chance = Math.Max(drueber[i], ms[i][k].Chance) }, b.Personen) is var x && x < beste) (hin, beste) = (k, x);
+            if (hin >= 0) { (b.Vorab ??= new int?[b.Leute.Count])[i] = hin; b.ObenHinaus = true; }
+        }
     }
 
     /// <summary>Die Umkehrzeit ist da (P177): Zuerst rechnet der Gruppenführer, ohne Führer jeder für sich. Wer sich daran hält, will jetzt umkehren.</summary>
@@ -333,9 +368,9 @@ public sealed partial class Bergtour
         var g = b.G; double bis = g.PlanAuf!.StundenAb[g.Stelle]; b.Vorab = new int?[b.Leute.Count];
         for (int i = 0; i < b.Leute.Count; i++)
         {
-            var l = b.Leute[i]; if (l.Spieler && Spielweise != Spielweise.Ueberspringen || g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, l)) continue;
-            if (Leiten.HaeltAbsprache(b.Personen[i], g.Leiter, l.Ziel, bis, RivaleDa(g), g.Leiter is { } le && b.Personen[i].Sympathie(le) >= 58)) b.Vorab[i] = um;
-            else Melde(g, "berg.umkehrzeit_gebrochen", new[] { l.Nummer }, new[] { Uhr(g) });
+            var l = b.Leute[i]; bool selbst = l.Spieler && FragtSpieler(b.Leute); if (g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, l)) continue;
+            if (Leiten.HaeltAbsprache(b.Personen[i], g.Leiter, l.Ziel, bis, RivaleDa(g), g.Leiter is { } le && b.Personen[i].Sympathie(le) >= 58)) b.Vorab[i] = um;          // der Spieler bekommt es als Rat (FIX-13, Fund 48)
+            else if (!selbst) Melde(g, "berg.umkehrzeit_gebrochen", new[] { l.Nummer }, new object[] { (g.Umkehrzeit ?? g.Jetzt).TimeOfDay.TotalHours });
         }
     }
 
@@ -357,6 +392,7 @@ public sealed partial class Bergtour
             for (int k = 0; k < mit.Length; k++) ms[k] = ms[k].Append(Allein(g, b.Leute[mit[k]])).ToArray();
             e = Einige();
         }
+        if (sp is { } selbst && FragtNach(g, b, e, mit, ps, ms, gr, selbst, fuehrer, wissen)) return;
         for (int k = 0; k < mit.Length; k++)
         {
             int wer = ps[k].Nummer; if (e.Wuensche[k].Art == Wunschart.MitBedenken) Melde(g, "berg.wird_zu_heiss", new[] { wer });
@@ -390,6 +426,50 @@ public sealed partial class Bergtour
             default: Fuehre(g, b, spieler is null ? Eilig(b, plan, ps, ms, gr) : plan); break;
         }
     }
+    // ---- Uneinig (FIX-13, Fund 1) ----------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Der Spieler will etwas anderes als die anderen, oder jemand weigert sich. Bis er antwortet, ist nichts beschlossen.</summary>
+    /// <param name="Mit">Wer bei ihm bliebe, er selbst eingeschlossen.</param>
+    /// <param name="Ihrer">Was die anderen tun, gemeinsam mit ihm oder ohne ihn.</param>
+    /// <param name="Sicher">Kommen beide Teile heil weg? Sonst hat er jemanden zurückgelassen (P170).</param>
+    private sealed record Uneinigkeit(Berggruppe G, Lagebild B, int Seine, int Ihrer, Mitglied Ich, IReadOnlyList<Mitglied> Mit, IReadOnlyList<Mitglied> Andere, bool Sicher);
+    private Uneinigkeit? _uneins;
+
+    /// <summary>
+    /// Was der Spieler wählt, gilt für seine Figur immer. Wollen die anderen etwas anderes, oder weigert sich jemand, wird er gefragt, bevor sie sich trennen oder zusammen weitergehen. „Nur der Spieler darf trotzdem allein weiter“ (P170).
+    /// </summary>
+    private bool FragtNach(Berggruppe g, Lagebild b, Beschluss e, int[] mit, Person[] ps, IReadOnlyList<Moeglichkeit>[] ms, double[] gr, (Person Wer, int Nr) selbst, Person? fuehrer, double[] wissen)
+    {
+        int ich = Array.IndexOf(ps, selbst.Wer), seine = selbst.Nr; if (ps.Length < 2 || b.Wahlen[seine].Was == Was.Rufen) return false; var dagegen = new List<int>(); Moeglichkeit M(int k, int nr) => ms[k][nr];
+        for (int k = 0; k < ps.Length; k++)
+        {
+            if (k == ich) continue; int will = e.Wuensche[k].Nr; if (will == seine) continue;
+            // Ist seine Wahl der Plan, zählt nur, wer sich weigert. Setzen sich die anderen durch, bleibt bei ihm, wer trotzdem mitginge und nicht für ihren Plan war. Will er umkehren, kommt mit, wer sich nicht weigert, außer der Führer hat einen Auftrag
+            if (e.Plan == seine ? e.Haltungen[k] == Haltung.WeigertSich : will == e.Plan && (b.Wahlen[seine].Was != Was.Umkehren || g.Auftrag && ReferenceEquals(ps[k], fuehrer)) || E.Mitgehen(ps[k], M(k, seine), gr[k], ps, new[] { selbst.Wer }, fuehrer, g.Auftrag) == Haltung.WeigertSich) dagegen.Add(k);
+        }
+        if (dagegen.Count == 0) { if (e.Plan == seine) return false; Fuehre(g, b, seine); return true; } int um = b.Wahlen.FindIndex(w => w.Was == Was.Umkehren);
+        int ihrer = e.Plan != seine && e.Plan < b.Wahlen.Count ? e.Plan : FuerAlle(ps, ms, gr, e, fuehrer, g.Auftrag) is int alle && alle != seine ? alle : um >= 0 && um != seine ? um : e.Wuensche[dagegen[0]].Nr is var w0 && w0 < b.Wahlen.Count && w0 != seine ? w0 : -1; if (ihrer < 0) return false;
+        // Wer benommen ist oder nicht mitredet, bleibt bei den anderen
+        var weg = b.Leute.Where((_, i) => !mit.Contains(i)).Concat(dagegen.Select(k => b.Leute[mit[k]])).ToArray(); var dabei = b.Leute.Except(weg).ToArray(); double Beste(IEnumerable<int> wer, int nr) => wer.Select(k => M(k, nr).Summe ?? 9).DefaultIfEmpty(9).Max();
+        var bei = Enumerable.Range(0, ps.Length).Except(dagegen).ToArray(); double Ihre() => dagegen.Count == 1 && weg.Length == 1 ? AlleinZurueck(g, weg[0]) is { } z ? E.Gefahr(ps[dagegen[0]], z) : 100 : 0;
+        var (ja, _) = E.DarfTeilen(new[] { new Entscheidung.Gruppenteil(weg.Select(l => l.Jetzt(g.Jetzt)).ToArray(), Beste(dagegen, ihrer), Ihre(), gr[dagegen[0]]) }); double Allein_() => (b.Wahlen[seine].Was == Was.Umkehren || g.Abwaerts ? AlleinZurueck(g, b.Leute[mit[ich]]) : Geht(b.Wahlen[seine].Was) ? Allein(g, b.Leute[mit[ich]]) : null) is { } a ? E.Gefahr(ps[ich], a) : E.Gefahr(ps[ich], M(ich, seine));
+        static bool Geht(Was w) => w is not (Was.Biwak or Was.Pause or Was.Warten or Was.Bleiben); double allein = dabei.Length == 1 ? Allein_() : E.Gefahr(ps[ich], M(ich, seine)), zusammen = E.Gefahr(ps[ich], M(ich, ihrer), ps);
+        _uneins = new(g, b, seine, ihrer, b.Leute[mit[ich]], dabei, weg, ja); _offen = b; bool trenntSich = ja && allein <= gr[ich] - (dabei.Length == 1 ? E.R.AbstandNormal : 0);
+        Moeglichkeit Als(int nr, Was art) => M(ich, nr) with { Art = art, Eigentlich = b.Wahlen[nr].Was, Allein = false };
+        Frage = new Spielerfrage(g, Lagenart.Uneinig, b.Leute[mit[ich]], new[] { Als(ihrer, Was.MitDenAnderen), Als(seine, Was.Trennen) }, new[] { zusammen, allein }, gr[ich], new Wunsch(trenntSich ? 1 : 0, Wunschart.Gern, trenntSich ? allein : zusammen), Enumerable.Range(0, ps.Length).Where(k => k != ich).Select(k => (b.Leute[mit[k]], new Wunsch(dagegen.Contains(k) ? 0 : 1, Wunschart.Gern, 0))).ToArray());
+        return true;
+    }
+
+    private void Trenne(Uneinigkeit u, bool trennen)
+    {
+        var (g, b) = (u.G, u.B); LetzterBeschluss = null;
+        if (!trennen) { WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[u.Ihrer].Was == Was.Umkehren; Fuehre(g, b, u.Ihrer); return; }
+        Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer }); Melde(g, "berg.treffpunkt");
+        var sie = Spalte(g, u.Andere.ToArray());
+        if (!u.Sicher) foreach (var l in u.Andere.Where(l => l.Lebt)) { Melde(g, "berg.zurueckgelassen", new[] { u.Ich.Nummer, l.Nummer }); if (Rettung is { } r) { var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(l.Nummer, u.Ich.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(l.Nummer, u.Ich.Nummer, Kern.Notfall.Berganlassart.Zurueckgelassen)); } Erlebe(g, u.Ich, Erlebnis.Zurueckgelassen, 0, l); }
+        Fuehre(sie, b, u.Ihrer); Fuehre(g, b, u.Seine);
+    }
+
     /// <summary>Gegen die Uhr: Wollten sie von sich aus normal weiter oder rasten, gehen sie stattdessen schnell weiter, solange es keinem zu gefährlich ist. Was der Spieler selbst wählt, gilt.</summary>
     private int Eilig(Lagebild b, int plan, Person[] ps, IReadOnlyList<Moeglichkeit>[] ms, double[] grenzen)
     {
@@ -447,7 +527,10 @@ public sealed partial class Bergtour
         // Ein Zelt ist für zwei (P69), dabei haben sie so viele, wie alle zusammen brauchen. Reicht das nach dem Trennen nicht für beide, bleibt es bei dem, der Hilfe braucht, sonst beim größeren Teil
         int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; static int Zelte(int wieViele) => (wieViele + 1) / 2;
         bool fuerBeide = Zelte(gehen) + Zelte(bleiben) <= Zelte(lebend), nimmtZelt = g.Zelt && (fuerBeide || g.Not is null && gehen > bleiben); if (g.Zelt && nimmtZelt && !fuerBeide) g.ZeltDabei = false;
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, NurHin = g.NurHin, NurHinunter = g.NurHinunter, Gipfeltag = g.Gipfeltag, SchautOben = g.SchautOben, KannBleiben = g.KannBleiben };
+        // Was ausgemacht war und was sie zusammen erlebt haben, gilt für beide weiter (FIX-13, Fund 7). Der Funk und das Radio bleiben, wo sie sind
+        (n.Umkehrzeit, n.UmkehrGefragt, n.HalbeRationen, n.AufZeit, n.MehrStunden, n.Mehrarbeit, n.PlanMal, n.ZuLangsam, n.WetterGewarnt, n.NaechteGeplant, n.AusGefragt) = (g.Umkehrzeit, g.UmkehrGefragt, g.HalbeRationen, g.AufZeit, g.MehrStunden, g.Mehrarbeit, g.PlanMal, g.ZuLangsam, g.WetterGewarnt, g.NaechteGeplant, g.AusGefragt);
+        (n.DunkelGefragt, n.Zusammengebrochen, n.Warten, n.Hoehle, n.HoehleMisslang, n.Kletterten, n.Gebaut, n.KleineTag, n.KleineZahl, n.GewartetAn, n.KeinZurueck, n.SpurWeg, n.ToteBesprochen) = (g.DunkelGefragt, g.Zusammengebrochen, g.Warten, g.Hoehle, g.HoehleMisslang, g.Kletterten, g.Gebaut, g.KleineTag, g.KleineZahl, g.GewartetAn, g.KeinZurueck, g.SpurWeg, g.ToteBesprochen); if (g.Hochgezogen) n.Hochgezogen = true;
         if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         foreach (var p in g.Nachtplan) n.Nachtplan[p.Key] = p.Value; n.Hinuntergegangen = g.Hinuntergegangen;

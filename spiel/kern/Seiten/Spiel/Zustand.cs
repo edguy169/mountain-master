@@ -34,6 +34,8 @@ public sealed class Entwurfstand
     public bool NameSelbst { get; set; }
     /// <summary>Kommt er aus einer Vorlage, zählen keine Punkte. 0 ohne Vorlage.</summary>
     public int Stufe { get; set; }
+    /// <summary>Womit sein Verschleiß gewürfelt ist, 0 ohne, leer noch gar nicht.</summary>
+    public long? Verschleiss { get; set; }
 }
 
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>

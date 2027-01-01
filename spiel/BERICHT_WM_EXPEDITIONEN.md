@@ -252,15 +252,15 @@ Nebenbei behoben:
 
 Wo dasselbe noch passiert: Vereine und der Staat prüfen gar nicht, wie gut sie den Weg kennen, obwohl P231 auch für sie gilt. Das ist offen und macht wenig aus (30 von 350 Fahrten an unbestiegene Berge). Siehe Frage 2.
 
-Die 1990er vor und nach dem Beheben, Welt mit Saat 5:
+Die 1990er vor und nach dem Beheben:
 
-| | Vorher | Nachher |
-|---|---|---|
-| Fahrten | 845 | 752 |
-| Davon hinauf | 13 von 100 | 19 von 100 |
-| Bekannte Route | 27 von 100 | 32 von 100 |
-| Fahrten auf unbestiegene Berge | 350 | 222 |
-| Nameless Tower | 206 | 87 |
+| | Saat 5 vorher | Saat 5 nachher | Saat 1 vorher | Saat 1 nachher |
+|---|---|---|---|---|
+| Fahrten | 845 | 752 | 822 | 749 |
+| Davon hinauf, von 100 | 13 | 19 | 12 | 14 |
+| Bekannte Route, von 100 | 27 | 32 | 25 | 23 |
+| Fahrten auf unbestiegene Berge | 350 | 222 | 450 | 338 |
+| Nameless Tower | 206 | 87 | 269 | 149 |
 
 Eine Welt läuft nach einer Änderung ganz anders weiter, ein paar Punkte sind deshalb Zufall.
 

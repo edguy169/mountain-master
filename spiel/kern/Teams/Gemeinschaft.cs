@@ -171,7 +171,11 @@ public sealed partial class Gemeinschaft
     // ---- Wo gerade jemand ist (P116) ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Eine Gruppe ist in dieser Zeit an diesen Feldern. Wartet sie davor, gehört ihr der nächste Platz in der Schlange.</summary>
-    private sealed record Belegung(Berggruppe? Gruppe, DateTime Von, DateTime Bis, int[] Felder, bool Klettert, bool Abwaerts, double StundenJe100);
+    private sealed record Belegung(Berggruppe? Gruppe, DateTime Von, DateTime Bis, int[] Felder, bool Klettert, bool Abwaerts, double StundenJe100)
+    {
+        /// <summary>Seit wann sie hier warten, null, wenn sie selbst schon klettern.</summary>
+        public DateTime? Seit { get; init; }
+    }
     private readonly Dictionary<Berggruppe, Belegung> _wo = new(); private readonly Dictionary<int, List<Belegung>> _amFeld = new(); private readonly Dictionary<Berggruppe, double> _laesstVor = new(); private Belegung? _reserviert;
 
     private void Belege(Belegung b) { foreach (int f in b.Felder) { if (!_amFeld.TryGetValue(f, out var l)) _amFeld[f] = l = new(2); l.Add(b); } }
@@ -202,13 +206,16 @@ public sealed partial class Gemeinschaft
     private double Besetzt(Team t, Berggruppe g)
     {
         if (_laesstVor.Remove(g, out double vor)) return vor; if (t.Fern || _amFeld.Count == 0) return 0;
-        var st = g.Naechste; var bis = g.Jetzt; double meine = g.Plan.StundenAb[g.Stelle] - g.Plan.StundenAb[g.Stelle + 1], je = meine / Math.Max(20, st.LaengeM) * 100; HashSet<Belegung>? gesehen = null;
+        var st = g.Naechste; var bis = g.Jetzt; double meine = g.Plan.StundenAb[g.Stelle] - g.Plan.StundenAb[g.Stelle + 1], je = meine / Math.Max(20, st.LaengeM) * 100; HashSet<Belegung>? gesehen = null; var felder = st.Glieder.Select(x => x.Feld).ToArray();
+        // Wer schon wartet, behält seinen Platz in der Schlange (FIX-13, Fund 9). Vorher zählte jeder Wartende, und ab zweien warteten sie aufeinander
+        var da = _wo.TryGetValue(g, out var mein) && mein.Seit is { } schon && mein.Felder.SequenceEqual(felder) ? schon : g.Jetzt; bool Vor(Belegung b) => b.Seit is not { } s || s < da || s == da && Platz(b.Gruppe!).CompareTo((t.Nr, g.Leute[0].Nummer)) < 0;
+        (int, int) Platz(Berggruppe o) => (_teamVon.GetValueOrDefault(o.Leute[0].Nummer)?.Nr ?? int.MaxValue, o.Leute[0].Nummer);
         foreach (var x in st.Glieder)
         {
             if (!_amFeld.TryGetValue(x.Feld, out var l)) continue;
             foreach (var b in l)
             {
-                if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
+                if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || !Vor(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
                 if (b.Gruppe is { } vorn && b.Abwaerts == g.Abwaerts && !g.Abwaerts && je < R.VorlassenUnter * b.StundenJe100 && _teamVon.GetValueOrDefault(vorn.Leute[0].Nummer) is { } tv && !SindKonkurrenten(t, tv))
                 {
                     _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt"); tv.Tour!.Melde(vorn, "berg.vorbeigelassen"); Vorgelassen++; continue;
@@ -217,7 +224,7 @@ public sealed partial class Gemeinschaft
             }
         }
         double h = (bis - g.Jetzt).TotalHours; if (h <= .02) return 0; Gewartet++;
-        _reserviert = new(g, g.Jetzt, bis.AddHours(meine), st.Glieder.Select(x => x.Feld).ToArray(), true, g.Abwaerts, je); return h;
+        _reserviert = new(g, g.Jetzt, bis.AddHours(meine), felder, true, g.Abwaerts, je) { Seit = da }; return h;
     }
     /// <summary>Wie oft jemand an einer Engstelle wartete und wie oft jemand vorgelassen wurde.</summary>
     public int Gewartet { get; private set; } public int Vorgelassen { get; private set; }

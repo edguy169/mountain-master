@@ -57,9 +57,11 @@ public sealed class NeuerKletterer
 
     /// <summary>Für eine einzelne Tour (P323) darf die eigene Figur auch älter sein, mit den Punkten, die Ältere in der Welt haben. In der Karriere bleibt es bei 18 bis 23 (P186).</summary>
     public bool Einzeltour { get; set; }
-    /// <summary>Was das Alter von Kraft und Ausdauer übrig lässt, aus <see cref="Koerperregeln"/>. Punkte darüber hinaus wären verschenkt, deshalb geht es nur bis zur nächsten ganzen Zahl.</summary>
-    public Func<Faehigkeit, int, double?>? Altersgrenze { get; set; }
-    private int NachAlter(Faehigkeit f) => f is Faehigkeit.Kraft or Faehigkeit.Ausdauer && Altersgrenze?.Invoke(f, Alter) is { } h ? (int)Math.Ceiling(h) : int.MaxValue;
+    /// <summary>Womit der Verschleiß gewürfelt ist, der über 50 dazugehört. 0 heißt ohne, null, dass erst beim Anlegen gewürfelt wird. Derselbe Wurf gibt in jedem Alter dasselbe Leben, nur weiter.</summary>
+    public long? Verschleisswurf { get; set; }
+    public bool KenntVerschleiss => Alter > _a.Verschleiss.Ab;
+    public IReadOnlyList<Dauerschaden> Verschleiss => _a.Verschleiss.FuerNeue(Verschleisswurf ?? 0, Alter);
+    public void WuerfleVerschleiss(Zufall r) => Verschleisswurf = r.RandRange(1L << 31) + 1;
 
     /// <summary>Gewürfelte Mitkletterer kommen nach den Länderanteilen (P82), der Spieler würfelt jedes Land gleich oft.</summary>
     private bool _wieAndere;
@@ -175,13 +177,13 @@ public sealed class NeuerKletterer
     /// <summary>So viele Punkte lassen sich mit diesem Talent überhaupt ausgeben.</summary>
     private int Hoechstpunkte(int punkte)
     {
-        var w = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Math.Min(NachAlter((Faehigkeit)i), Startregeln.Hoechstwert(punkte, Talent, Schwerpunkt, (Faehigkeit)i))).ToArray(); while (!Hoechstwerte.Passt(Talent, Schwerpunkt, w.Select(x => (byte)x).ToArray()) && w.Max() >= 9) w[Array.IndexOf(w, w.Max())] = 8;
+        var w = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Startregeln.Hoechstwert(punkte, Talent, Schwerpunkt, (Faehigkeit)i)).ToArray(); while (!Hoechstwerte.Passt(Talent, Schwerpunkt, w.Select(x => (byte)x).ToArray()) && w.Max() >= 9) w[Array.IndexOf(w, w.Max())] = 8;
         return w.Sum(Startregeln.Kosten);
     }
     public int Hoechstwert(Faehigkeit f) =>
-        Math.Min(NachAlter(f), Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f));
-    /// <summary>Die Werte der Vorlage, soweit das Alter sie zulässt.</summary>
-    public byte[] Vorlagenwerte() => Vorlage!.Werte().Select((w, i) => (byte)Math.Min((int)w, NachAlter((Faehigkeit)i))).ToArray();
+        Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f);
+    /// <summary>Die Werte der Vorlage. Das Alter zieht erst beim Benutzen davon ab.</summary>
+    public byte[] Vorlagenwerte() => Vorlage!.Werte().Select(w => (byte)w).ToArray();
     public int PunkteVerbraucht => Startregeln.Kosten(Werte);
 
     /// <summary>Was das Spiel vor dem Start deutlich sagt (P186).</summary>
@@ -386,6 +388,8 @@ public sealed class NeuerKletterer
             Entstanden = Jahr,
         };
         k.Miene = _a.Gesichter.Miene(k.Zahl, Eigenschaften, Gesichter.Jahrzehnt(Jahr));
+        // Wer über 50 ist, hat schon ein Leben hinter sich
+        if (KenntVerschleiss) { if (Verschleisswurf is null) WuerfleVerschleiss(r); (k.Verschleisswurf, k.Verschleiss) = (Verschleisswurf, Verschleiss); }
         return kartei.Nimm(k);
     }
 }

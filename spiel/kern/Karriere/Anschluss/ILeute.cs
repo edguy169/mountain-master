@@ -46,6 +46,10 @@ public interface ILeute
     // ---- Fragen ----
     /// <summary>Was jemand heute wirklich kann, mit Form und Alter (P62, P121). Kann eine Kommazahl sein.</summary>
     double Koennen(int wer, Faehigkeit f);
+    /// <summary>Dasselbe an einer Stelle, die so schwer ist. Unter 5 zählen Alter und bleibende Schäden bei Fels und Eis nicht (§ 10.6).</summary>
+    double Koennen(int wer, Faehigkeit f, double schwer) => Koennen(wer, f);
+    /// <summary>Was jemand gelernt hat, mit dem, was Alter und Verschleiß übrig lassen, ohne Verletzung und Form. Danach schätzen ihn die anderen ein.</summary>
+    double MitAlter(int wer, Faehigkeit f) => Koennen(wer, f);
     /// <summary>Wie viele Punkte ihm durch fehlende Form gerade fehlen, 0 bei voller Form (P62).</summary>
     double FehltForm(int wer, Faehigkeit f);
     /// <summary>Bis zu diesem Tag kann er wegen einer Verletzung oder Krankheit nicht klettern, sonst nichts.</summary>

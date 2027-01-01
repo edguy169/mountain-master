@@ -12,10 +12,10 @@ namespace MountainMaster.Tests.Entscheiden;
 /// <summary>S4.1: Eine Gruppe geht los, entscheidet, kehrt um, teilt sich und kommt wieder herunter.</summary>
 public static class BergtourTests
 {
-    private const string Nordwand = "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Westflanke = "MM_NEU_EIGER_ABSTIEG";
+    internal const string Nordwand = "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Westflanke = "MM_NEU_EIGER_ABSTIEG";
 
     /// <summary>Ein ganzer Kern mit einer Tour am Eiger, so wie sie das Spiel startet.</summary>
-    private static Spielkern Kern(long saat, int leute, int stufe, string auf, Spielweise weise = Spielweise.Ueberspringen, Gruppenart art = Gruppenart.Freunde, params string[] charakter)
+    internal static Spielkern Kern(long saat, int leute, int stufe, string auf, Spielweise weise = Spielweise.Ueberspringen, Gruppenart art = Gruppenart.Freunde, params string[] charakter)
     {
         var k = KletterHilfe.Neu(saat); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(1966, saat); var g = k.Gelaende!; var tag = new DateTime(1966, 7, 20);
         while (!Wetter.GuterTag(k.Welt!.Wetter.Tag(k.Welt.Zone, 3900, DateOnly.FromDateTime(tag)))) tag = tag.AddDays(1);

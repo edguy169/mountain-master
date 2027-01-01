@@ -20,7 +20,7 @@ public static class AlterTests
             foreach (string land in k.Anlage.Laender.Where(l => Startregeln.Aufnahme(l, jahr)))
                 foreach (int alter in new[] { 41, 60, 80 })
                 {
-                    var n = k.NeuerKletterer(jahr); n.Einzeltour = true; n.Altersgrenze = k.Koerperregeln.Altersgrenze; n.SetzeHeimat(land, k.Anlage.Namen.Orte(land).First()); n.Alter = alter; Ist.Wahr(n.AlterWahl.Contains(alter), "zur Wahl"); Ist.Wahr(n.WuerfleName(k.Wuerfel), land + ": ein Name"); n.WuerfleAussehen(k.Wuerfel); n.WuerfleTalent(k.Wuerfel); n.WuerfleCharakter(k.Wuerfel);
+                    var n = k.NeuerKletterer(jahr); n.Einzeltour = true; n.SetzeHeimat(land, k.Anlage.Namen.Orte(land).First()); n.Alter = alter; Ist.Wahr(n.AlterWahl.Contains(alter), "zur Wahl"); Ist.Wahr(n.WuerfleName(k.Wuerfel), land + ": ein Name"); n.WuerfleAussehen(k.Wuerfel); n.WuerfleTalent(k.Wuerfel); n.WuerfleCharakter(k.Wuerfel);
                     Ist.Gleich(0, n.Pruefe().Count, $"{land} {alter} {jahr}: {n.Pruefe().FirstOrDefault()?.Text.Schluessel}"); Ist.Gleich(alter, n.Fertig(k.Kartei, k.Wuerfel).Alter(new DateOnly(jahr, 1, 1)), "so alt wie gewählt");
                 }
             for (int i = 0; i < 600; i++)
@@ -48,7 +48,7 @@ public static class AlterTests
                 team[0].Geburtstag = new DateOnly(1966 - alter, 1, 1); k.BeginneTour(team.Select(p => p.Nummer), auf.Stellen[0].FeldVon, DateOnly.FromDateTime(tag));
                 var t = k.NeueTour(new Tourverlauf { Gegend = Ort.Eiger, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = 4, Ausgangspunkt = auf.Stellen[0].FeldVon });
                 foreach (var p in team) { var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"), 7.5); m.Ziel = Zielgewicht.Gross; m.Rationen = 4; gr.Leute.Add(m); }
-                if (i == 0) { var b = k.Koerper(team[0].Nummer); kraft.Add(b.Koennen(Faehigkeit.Kraft)); Ist.Gleich(Math.Round(Math.Min(9, k.Koerperregeln.Altersgrenze(Faehigkeit.Kraft, alter) ?? 9), 6), Math.Round(b.Koennen(Faehigkeit.Kraft), 6), "vom ersten Schritt an"); }
+                if (i == 0) { var b = k.Koerper(team[0].Nummer); kraft.Add(b.Koennen(Faehigkeit.Kraft)); Ist.Gleich(Math.Round(9 * (k.Koerperregeln.Altersanteil(Faehigkeit.Kraft, alter) ?? 1), 6), Math.Round(b.Koennen(Faehigkeit.Kraft), 6), "vom ersten Schritt an"); }
                 t.Beginne(gr); t.Laufe(); if (t.Gruppen.Any(x => x.WarOben)) { gipfel++; h += t.Verlauf.Stuecke.Sum(x => x.Stunden); } if (t.Verlauf.Tote.Contains(team[0].Nummer)) tot++;
             }
             oben.Add(gipfel); tote.Add(tot); stunden.Add(gipfel > 0 ? h / gipfel : 0); Console.WriteLine($"       mit {alter}: Kraft {kraft[^1]:0.0}, oben {gipfel} von {Touren}, im Mittel {stunden[^1]:0.0} Stunden unterwegs, tot {tot}");

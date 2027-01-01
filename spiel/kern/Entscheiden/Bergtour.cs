@@ -84,7 +84,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
         if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); PlaneTempo(g); SetzeUmkehrzeit(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } PlaneTempo(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
@@ -96,7 +96,7 @@ public sealed partial class Bergtour
         g.PlanAuf ??= PlanHinauf(g, g.Auf, gut); g.PlanAb ??= PlanHinunter(g, g.Ab, gut); if (Fern is not null) PlaneSpaeter(g, gut); else g.PlanZurueck ??= PlanHinunter(g, g.Umgekehrt ? g.Weg : g.Auf.Zurueck(g.Stelle, _u.Fixseile.Liegt), gut);
         g.Gut = gut;
     }
-    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).ToList();
+    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Koerper.MitAlter(Faehigkeit.Ausdauer)).ToList();
     private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, g.Nachziehen, g.Neuland));
     private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true));
 
@@ -151,7 +151,10 @@ public sealed partial class Bergtour
         if (g.Stelle >= g.Weg.Stellen.Count) { Angekommen(g, leute); return; }
         VergleicheMitGedacht(g); foreach (var l in leute) Gemuet.Wirkt(l.Koerper, l.Gemuet, g.Jetzt);
         // Wer gar keine Kraft mehr hat, sinkt zusammen, und alle bleiben bei ihm
-        if (leute.Any(l => l.Koerper.Energie <= 1)) { if (++g.Zusammengebrochen > 6) { Hilfe(g, leute.First(l => l.Koerper.Energie <= 1)); return; } Ruhe(g, 8, true); return; }
+        if (leute.Any(l => l.Koerper.Energie <= 1)) { if (++g.Zusammengebrochen > 6) { Hilfe(g, leute.First(l => l.Koerper.Energie <= 1)); return; }
+            // Der Spieler wird vor jeder dieser langen Pausen gefragt, statt dass ein Klick zwei Tage kostet
+            if (FragtSpieler(leute) && !g.KollapsGefragt) { g.Zusammengebrochen--; g.KollapsGefragt = true; g.NeuEntscheiden = false; Entscheide(g, leute, Lagenart.Koerper); return; } g.KollapsGefragt = false; Ruhe(g, 8, true); return; }
+        g.KollapsGefragt = false;
         if (leute.FirstOrDefault(l => l.Hilflos) is { } liegt) { Hilfe(g, liegt); return; }
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
         // Schreck und Schock: Erst sammeln, dann geht es weiter
@@ -167,7 +170,8 @@ public sealed partial class Bergtour
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
         foreach (var l in leute) if (!l.Koerper.Flasche && l.Flaschenplan == Flaschenplan.AbHoehe && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM) Flasche(g, l);
-        if (Aus(g, leute)) KehreUm(g);
+        if (Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
+        if (!g.NaechteGeplant && !FragtSpieler(leute)) { g.NaechteGeplant = true; if (!g.Abwaerts) { PlaneNaechte(g); if (g.Nachtplan.Count > 0) SetzeUmkehrzeit(g); } }
         if (SchlaeftHoch(g, leute) || SchlaeftImFels(g, leute)) return;
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }
         Gehe(g, leute);
@@ -180,7 +184,7 @@ public sealed partial class Bergtour
         bool anders = wetter != g.LetztesWetter, schlechter = koerper > g.LetzterKoerper; if (anders) MeldeWetter(g, wetter);
         g.LetztesWetter = wetter; g.LetzterKoerper = koerper;
         if (g.NeuEntscheiden) return g.Anlass;
-        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u.AddHours(-FruehereUmkehr(g)) && !DarfDraussenBleiben(g, leute) && !ObenDrueberKuerzer(g)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { Uhr(g) }); return Lagenart.Umkehrzeit; }
+        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u.AddHours(-FruehereUmkehr(g)) && !DarfDraussenBleiben(g, leute) && !ObenDrueberKuerzer(g)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { u.TimeOfDay.TotalHours }); return Lagenart.Umkehrzeit; }
         if (schlechter) return Lagenart.Koerper;
         // Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie (EICHEN-L)
         bool knapp = leute.Any(l => ReichtNicht(g, l)); if (knapp && !g.ZuLangsam) { g.ZuLangsam = true; Melde(g, "berg.zu_langsam", new[] { (g.Fuehrer ?? leute[0]).Nummer }); return Lagenart.Koerper; }
@@ -221,7 +225,7 @@ public sealed partial class Bergtour
         if (g.NurHin && !g.Abwaerts || g.NurHinunter) { g.Stand = Gruppenstand.AmZiel; if (!g.Abwaerts) g.ObenUm = g.Jetzt; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); return; }
         if (g.Abwaerts)
         {
-            GehenZurueck(g, leute); leute = g.Lebende.ToList(); if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; } if (Rueckweg(feld) is not null) feld = g.Daheim = Verlauf.Ausgangspunkt;
+            GehenZurueck(g, leute); leute = g.Lebende.ToList(); if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; } if (Rueckweg(feld) is { } heim) feld = g.Daheim = heim.Stellen[^1].FeldBis;
             g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) }); if (g.GlaubtenSeit is { } seit) KommtWieder(g, seit);
             foreach (var l in leute)
             {
@@ -231,9 +235,9 @@ public sealed partial class Bergtour
             }
             return;
         }
-        g.ObenUm = g.Jetzt; int ort = -1; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "gipfel") ort = o;
+        g.ObenUm = g.Jetzt; int ort = Gipfelstueck.Hier(_g, feld); if (ort < 0 && !g.SeiltAb && Verlauf.Zielgipfel is int zg && Gipfelstueck.Gleich(_g, feld, zg)) ort = zg;
         if (ort >= 0) Verlauf.Gipfel.Add(new Gipfelgang(ort, feld, tag, uhr, leute.Select(l => l.Nummer).ToArray(), g.Fuehrer?.Nummer));
-        bool wand = g.SeiltAb; if (g.Werktag) Melde(g, "berg.arbeit_getan"); else Melde(g, wand ? "berg.route_zu_ende" : "berg.gipfel", null, new object[] { OrtAn(feld), Uhr(g) });
+        bool wand = g.SeiltAb; if (g.Werktag) Melde(g, "berg.arbeit_getan"); else Melde(g, wand ? "berg.route_zu_ende" : ort < 0 ? "berg.route_fertig" : "berg.gipfel", null, new object[] { ort >= 0 ? ort : OrtAn(feld), Uhr(g) });
         foreach (var l in leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.ZielGeschafft, g.Jetzt, _w, (int)l.Ziel);
         // Bleiben kostet nur Zeit, sie gehen gleich hinunter (P170)
         g.Abwaerts = true; g.Weg = g.Ab; g.Stelle = 0; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel; g.GefragtAn = -1;

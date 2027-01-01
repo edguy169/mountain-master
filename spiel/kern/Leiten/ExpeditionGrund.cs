@@ -60,7 +60,7 @@ public sealed partial class Expedition
     private Heuteblick Am(Tagesgrund g, int lager)
     {
         if (g == Tagesgrund.WegFehlt) { double tage = P.Aufbau.Wegtage(Berg.Etappe(lager - 1, Heute, false)) - Lager[lager].Weg; return new(g, lager, Mal: Math.Max(1, (int)Math.Ceiling(tage - .05))); }
-        var f = Fehlt(lager); double je = Da.Where(t => t.Wo < lager).Select(t => P.Aufbau.Traegt(t.M.Koerper.Koennen(Faehigkeit.Kraft), (HoeheVon(lager) + HoeheVon(lager - 1)) / 2)).DefaultIfEmpty(10).Average(); double kg = Kg(f) + Lager[lager].DepotKg;
+        var f = Fehlt(lager); double je = Da.Where(t => t.Wo < lager).Select(t => P.Aufbau.Traegt(t.M.Koerper.Koennen(Faehigkeit.Kraft), (HoeheVon(lager) + HoeheVon(lager - 1)) / 2)).DefaultIfEmpty(10).Average(); double kg = Kg(f) + Kg(Lager[lager].Depot);
         return new(g, lager, f.MaterialKg, (int)Math.Ceiling(f.Rationen / Math.Max(1, Da.Count())), Math.Max(1, (int)Math.Ceiling(kg / Math.Max(1, je))));
     }
     /// <summary>Kommt niemand über das nächste Stück? Das Wetter und eine Pause helfen dann nicht.</summary>

@@ -9,7 +9,13 @@ namespace MountainMaster.Kern.Karriere.Planung;
 internal sealed record Routenblick(Fernroute Route, int Stufe, bool Leichtester, bool Bigwall, UInt128 Mag, UInt128 Reiz);
 
 /// <summary>Was jemand kann, einmal nachgesehen für die Dauer einer Entscheidung.</summary>
-internal readonly record struct Kraft(double Fels, double Eis, double Hoehe);
+internal readonly record struct Kraft(double Fels, double Eis, double Hoehe, double FelsLeicht, double EisLeicht)
+{
+    /// <summary>Alter und bleibende Schäden zählen erst ab Wert 5 (§ 10.6).</summary>
+    private const int Steil = 5; public const double Leicht = Steil - 1;
+    public double FelsFuer(int schwer) => schwer < Steil ? FelsLeicht : Fels;
+    public double EisFuer(int schwer) => schwer < Steil ? EisLeicht : Eis;
+}
 
 /// <summary>Eine Route, die für ihn infrage kommt.</summary>
 internal sealed record Routenwahl(Bergblick Berg, Routenblick Blick, double Luft, double Gefahr, double Gefallen, double Unbekannt, int Schritte, Zielgroesse Groesse, bool Winter, bool Allein) { public string Route => Blick.Route.Id; }
@@ -49,8 +55,8 @@ public sealed partial class Planungsthema
     private Routenblick? Route(string ziel, string route) => route.Length == 0 ? null : Routen(ziel).FirstOrDefault(r => r.Route.Id == route);
     private Routenblick? LeichtesteRoute(string ziel) => Routen(ziel).FirstOrDefault(r => r.Leichtester);
 
-    private Kraft Kraefte(int wer) => new(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis), K.Leute.Koennen(wer, Faehigkeit.Hoehe));
-    private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.Fels - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.Eis - r.Eis); return l; }
+    private Kraft Kraefte(int wer) => new(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis), K.Leute.Koennen(wer, Faehigkeit.Hoehe), K.Leute.Koennen(wer, Faehigkeit.Fels, Kraft.Leicht), K.Leute.Koennen(wer, Faehigkeit.Eis, Kraft.Leicht));
+    private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.FelsFuer(r.Fels) - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.EisFuer(r.Eis) - r.Eis); return l; }
     private double Luft(int wer, Fernroute r) => Luft(Kraefte(wer), r);
     /// <summary>Auf hohen Bergen zählt auch, ob er die Höhe verträgt.</summary>
     private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), k.Hoehe - R.HoeheBraucht(b.Hoehe)) : Luft(k, r);

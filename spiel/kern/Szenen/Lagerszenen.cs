@@ -25,7 +25,7 @@ public sealed class Lagerszenen
     /// <summary>Holt ab, was seit dem letzten Mal gemeldet wurde. null heißt, es war nichts, was man erzählen müsste.</summary>
     public Szene? Tag()
     {
-        var alle = _x.Ereignisse.ToArray(); _x.Ereignisse.Clear(); var mit = new Miterlebt(_x, alle, _morgens); var da = alle.Where(e => mit.War(Erzaehler.Spieler, e)).ToArray(); var nachricht = Neuigkeit(alle, mit); MerkeLager();
+        var alle = _x.Ereignisse.OrderBy(e => e.Tag).ThenBy(e => e.Uhr).ToArray(); _x.Ereignisse.Clear(); var mit = new Miterlebt(_x, alle, _morgens); var da = alle.Where(e => mit.War(Erzaehler.Spieler, e)).ToArray(); var nachricht = Neuigkeit(alle, mit); MerkeLager();
         if (da.Length == 0 && nachricht is null) return null; var nimmt = new List<Satz>(); int heute = alle.Length > 0 ? alle.Max(e => e.Tag.DayNumber) : nachricht!.Tag.DayNumber, platz = _r.Saetze - (nachricht is null ? 0 : 1);
         foreach (var e in da.Select((e, i) => (e, i)).OrderBy(x => _r.Rang(x.e.Kennung)).ThenBy(x => x.i).Select(x => x.e))
         {
