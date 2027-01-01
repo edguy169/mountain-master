@@ -165,6 +165,7 @@ public sealed partial class Bergtour
         g.KollapsGefragt = false;
         if (leute.FirstOrDefault(l => l.Hilflos) is { } liegt) { Hilfe(g, liegt); return; }
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
+        if (Rennt(g, leute)) return;
         // Schreck und Schock: Erst sammeln, dann geht es weiter
         if (!NochInGefahr(g)) HoleNach(g);
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }

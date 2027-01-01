@@ -11,7 +11,7 @@ public enum Stil : byte { AlleinOhneSeil, Allein, Alpinstil, Selbststaendig, Unt
 /// <summary>Was die Packliste von einem Feld der Linie wissen muss, so wie man es kennt oder glaubt. Wer sich bei der Route irrt, packt falsch.</summary>
 /// <param name="Hoehe">Höhenmeter in diesem Feld.</param>
 /// <param name="Risse">Wie gut Haken halten, 0 unbekannt, 1 gut bis 4 nur Bohrhaken.</param>
-public readonly record struct Packfeld(int Steil, double Hoehe, int Fels = 0, int Eis = 0, int Risse = 0, int Lager = 0, int Spalten = 0, double Stein = 0, bool Lawine = false, bool Schnee = false);
+public readonly record struct Packfeld(int Steil, double Hoehe, int Fels = 0, int Eis = 0, int Risse = 0, int Lager = 0, int Spalten = 0, double Stein = 0, bool Lawine = false, bool Schnee = false, bool Klettern = true);
 
 /// <summary>Eine Zeile der Packliste.</summary>
 /// <param name="Teil">Kennung wie in <see cref="Ausruestung"/>, dazu fixseil und abseilhaken.</param>
@@ -102,7 +102,7 @@ public sealed class Packliste
         foreach (var f in ab) if (f.Fels >= _abFels || (f.Fels > 0 && f.Steil >= _abGrad)) abseil += f.Hoehe;
         bool abseilen = abseil > 0;
         double fixMeter = 0;
-        foreach (var f in auf) if ((f.Steil >= _fixFels && f.Fels >= _fixWert) || (f.Steil >= _fixEis && f.Eis >= _fixWert)) fixMeter += f.Hoehe / Math.Sin(Math.Max(40, Math.Min(89, f.Steil)) * (Math.PI / 180));
+        foreach (var f in auf) if (!f.Klettern) continue; else if ((f.Steil >= _fixFels && f.Fels >= _fixWert) || (f.Steil >= _fixEis && f.Eis >= _fixWert)) fixMeter += f.Hoehe / Math.Sin(Math.Max(40, Math.Min(89, f.Steil)) * (Math.PI / 180));
         int fix = stil >= Stil.Selbststaendig ? (int)Math.Ceiling(fixMeter / _fixM) : 0, staende = hakenStecken ? 0 : (int)Math.Ceiling(abseil / _abMeter);
         // Bei der Belagerung geht nur eine Gruppe voraus
         int paare = Math.Max(1, (n + 1) / 2), seile = Math.Max(1, (n + hochtraeger + 1) / 2), vorsteiger = stil == Stil.Belagerung ? Math.Min(paare, 3) : paare;
@@ -121,7 +121,8 @@ public sealed class Packliste
         if (auf.Any(f => f.Eis >= _eisgeraete)) Nimm(Teil.Eisgeraete, n, "lager.grund_eisgeraete");
         if (sichernFels && !ohneSeil) Nimm(Teil.Felssicherung, vorsteiger, "lager.grund_felssicherung");
         if (!frei && !ohneSeil && (haken > 0 || leitern || auf.Any(f => f.Fels >= 3))) Nimm(Teil.Trittleitern, vorsteiger, "lager.grund_trittleitern");
-        if (fix > 0 || haken > 0) Nimm(Teil.Steigklemmen, n, fix > 0 ? "lager.grund_steigklemmen_fixseil" : "lager.grund_steigklemmen");
+        // Ohne Fixseile steigt nur der Zweite am Seil damit nach. Wer allein ist, kann sie nicht brauchen (FIX-14 E, alter Fund 58)
+        if (fix > 0 || haken > 0 && n > 1) Nimm(Teil.Steigklemmen, n, fix > 0 ? "lager.grund_steigklemmen_fixseil" : "lager.grund_steigklemmen");
         if (naechte > 0 && !lagerAusMaterial)
         {
             if (auf.Count(f => f.Steil >= _wandGrad) > auf.Count / 2.0 && !ohneSeil)
@@ -148,10 +149,10 @@ public sealed class Packliste
     public static Packfeld[] Felder(Weg weg, Stellenrechnung s, DateOnly tag)
     {
         var g = weg.Gelaende;
-        return weg.Stellen.SelectMany(x => x.Glieder).Select(x =>
+        return weg.Stellen.SelectMany(st => st.Glieder.Select(x => (Glied: x, st.Klettern))).Select(y =>
         {
-            int f = x.Feld;
-            return new Packfeld(g.Steil[f], Math.Max(8, Math.Abs(x.Hoehenmeter)), g.Fels[f], g.Eis[f], g.Haken[f], g.Lager[f], g.Spalten[f], g.Stein[f], g.LawinenHang[f] != 0, s.AufSchnee(f, tag, Schneestufe.Keiner));
+            var x = y.Glied; int f = x.Feld;      // Fixseile hängen nur, wo geklettert wird
+            return new Packfeld(g.Steil[f], Math.Max(8, Math.Abs(x.Hoehenmeter)), g.Fels[f], g.Eis[f], g.Haken[f], g.Lager[f], g.Spalten[f], g.Stein[f], g.LawinenHang[f] != 0, s.AufSchnee(f, tag, Schneestufe.Keiner), y.Klettern);
         }).ToArray();
     }
 

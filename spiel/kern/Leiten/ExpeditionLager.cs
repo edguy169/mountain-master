@@ -249,7 +249,7 @@ public sealed partial class Expedition
     /// </summary>
     internal Expedition Geruestet()
     {
-        bool vorsichtig = Chef.M.Wesen.Hat(Wesen.Vorsichtig); int n = Leute.Count(x => !x.Hochtraeger); Funk = n >= Basislager.FunkAbLeuten || vorsichtig; Wetterbericht = Welt.Vorhersage.Ausruestung(n, vorsichtig) == Welt.Wetterquelle.Radio; return this;
+        bool vorsichtig = Chef.M.Wesen.Hat(Wesen.Vorsichtig); int n = Leute.Count(x => !x.Hochtraeger && x.M.Lebt && !x.Heim && x.Vermisst is null); Funk = n >= Basislager.FunkAbLeuten || vorsichtig; Wetterbericht = Welt.Vorhersage.Ausruestung(n, vorsichtig) == Welt.Wetterquelle.Radio; return this;
     }
     /// <summary>So oft kommt ein Funkspruch durch, je nach Jahr.</summary>
     public double FunkKommtDurch { get; init; } = .62;
