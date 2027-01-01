@@ -12,9 +12,9 @@ public sealed class StartSeite : WerteSeite
         new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei fehlte oder kaputt war, ohne die man nicht spielen kann"),
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
-        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit || !kern.NeuesSpiel()) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
         Auswahl("karriere", "New career (Antwort zeige)", _ => kern.Werte.Bereit ? Seitennamen.Karriere : null);
-        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
+        Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
     }

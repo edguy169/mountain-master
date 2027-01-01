@@ -10,9 +10,11 @@ public sealed class KarriereSeite : WerteSeite
     public KarriereSeite(Spielkern kern) : base(kern, Seitennamen.Karriere, "New career, wie man anfängt", new Angabe("endgueltig", Typ.Wahrheit, "ja, wenn der Tod endgültig ist und das Spiel von selbst speichert (P22)"), new Angabe("bereit", Typ.Wahrheit, "nein, wenn beim Start Dateien fehlten"))
     {
         MitMenue();
-        Auswahl("kindheit", "Mit vier Jahren anfangen (Antwort zeige)", _ => W.KindheitBeginnen(true));
-        Auswahl("achtzehn", "Gleich mit 18 anfangen (Antwort zeige)", _ => W.KindheitBeginnen(false));
-        Auswahl("erwachsen", "Ohne Kindheit mit 18 bis 23 anfangen, aus jedem Land (Antwort zeige)", _ => W.KarriereBeginnen(false));
+        // Jede Karriere bekommt ihren eigenen Spielstand
+        string? Neu(Func<string> beginne) => kern.NeuesSpiel() ? beginne() : null;
+        Auswahl("kindheit", "Mit vier Jahren anfangen (Antwort zeige)", _ => Neu(() => W.KindheitBeginnen(true)));
+        Auswahl("achtzehn", "Gleich mit 18 anfangen (Antwort zeige)", _ => Neu(() => W.KindheitBeginnen(false)));
+        Auswahl("erwachsen", "Ohne Kindheit mit 18 bis 23 anfangen, aus jedem Land (Antwort zeige)", _ => Neu(() => W.KarriereBeginnen(false)));
         Auswahl("tod", "Ist der Tod endgültig? (Antwort werte)", d => { W.KarriereEndgueltig = d["endgueltig"]!.GetValue<bool>(); return null; }, new Angabe("endgueltig", Typ.Wahrheit, "ja oder nein"));
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Start);
     }

@@ -443,8 +443,8 @@ Die Seite schickt als Auswahl
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
-| `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, mit einer Frage, oder werte mit einer Meldung) | keine |
+| `speichern` | Save (Antwort werte) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, der Liste oder einer Frage, oder werte mit einer Meldung) | keine |
 | `ordner` | Den Ordner mit den Spielständen aufmachen (keine Antwort) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
@@ -623,7 +623,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
+| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn beim Laden etwas verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
 
 Die Seite schickt als Auswahl
 
@@ -632,6 +632,25 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `antwort` | Eine Antwort (Antwort zeige, beim Beenden keine) | `nr` (zahl, Nummer der Antwort) |
 | `schliessen` | Das Kreuz, zählt wie Zurück (Antwort zeige) | keine |
+
+### Seite `staende`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Alle Spielstände | `staende` (liste, je id, art (fertiger Text, Tour oder Karriere), name, wo (Berg und Tag im Spiel), wann (wann gespeichert), jetzt (ja, wenn er gerade läuft), geht (ja, wenn man ihn laden kann), grund (warum nicht, sonst leer) und kopie (ja, wenn man ihn kopieren kann)), `meldung` (text, fertiger Text, wenn das Laden nicht ging, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `laden` | Einen Spielstand laden (Antwort zeige, auch mit einer Frage, oder werte mit einer Meldung) | `id` (text, Kennung) |
+| `kopieren` | Einen Spielstand kopieren, nicht bei endgültigem Tod (Antwort werte) | `id` (text, Kennung) |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
 ### Seite `start`
 
@@ -650,7 +669,7 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `neue_tour` | Single climb (Antwort zeige) | keine |
 | `karriere` | New career (Antwort zeige) | keine |
-| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit, das Fenster schließt sich (keine Antwort) | keine |
 

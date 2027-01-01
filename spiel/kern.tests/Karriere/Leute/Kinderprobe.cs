@@ -15,7 +15,7 @@ public static class Kinderprobe
         for (int i = 0; i < zahl; i++)
         {
             bool frau = i % 3 == 2; var k = new Kletterer { Vorname = "K", Nachname = "K", Frau = frau, Geburtstag = new DateOnly(1945, 1, 1), Namensliste = "DEUTSCH", Zahl = kern.Anlage.Gesicht("europa", frau, i).Zahl, Wahl = new AussehenWahl { Gesicht = i, Frisur = kern.Anlage.Frisuren(frau, 1963)[i % 3], Bart = i == 1 ? "vollbart" : "", Haarfarbe = kern.Anlage.WuerfleAussehen(new Zufall(i), "DEUTSCH", frau, 1963).Haarfarbe } };
-            foreach (int a in alter) alle.Add(((System.Text.Json.Nodes.JsonObject)kopf.Invoke(zeichner, new object[] { kern.Bild(k, new DateOnly(1945 + a, 7, 1)), i })!).DeepClone());
+            foreach (int a in alter) alle.Add(((System.Text.Json.Nodes.JsonObject)kopf.Invoke(zeichner, new object[] { kern.Bild(k, new DateOnly(1945 + a, 7, 1)), Zustandsfarbe.Gruen })!).DeepClone());
         }
         return alle;
     }

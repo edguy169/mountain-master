@@ -7,10 +7,10 @@ public static class Seitennamen
 {
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
-        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
+        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage", Staende = "staende",
         Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre", KarriereFrage = "karriere_frage", KarriereKredit = "karriere_kredit", KarriereBuecher = "karriere_buecher";
 
-    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend, KarriereFrage, KarriereKredit, KarriereBuecher };
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Staende, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend, KarriereFrage, KarriereKredit, KarriereBuecher };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
     public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg, Abenteuer };
 }
@@ -161,7 +161,7 @@ public sealed class Ablauf
     public void Gezeigt(string seite)
     {
         if (seite == Seitennamen.Rueckfrage) return;                         // danach geht es genau da weiter, wo man war
-        Offen = Seitennamen.Ueber.Contains(seite) && seite != Seitennamen.Menue ? seite : null;
+        Offen = Seitennamen.Ueber.Contains(seite) && seite is not (Seitennamen.Menue or Seitennamen.Staende) ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
         Seite = seite;

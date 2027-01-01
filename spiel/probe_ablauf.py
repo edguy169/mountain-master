@@ -51,9 +51,11 @@ async def fotos_vorher(neu,ok,ordner):
             await vor_der_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
 
+def staende(ordner):
+    import glob;o=glob.escape(ordner);return [f for f in glob.glob(o+'/* (1).json')+[ordner+'/spielstand.json']+glob.glob(o+'/spielstaende/*.json') if os.path.exists(f)]
 def stand(ordner):
-    """Die Datei des Spielstands. Sie heißt nach Kletterer, Berg und Tag, am Ende steht (1)."""
-    import glob;l=[f for f in glob.glob(glob.escape(ordner)+'/* (1).json')+[ordner+'/spielstand.json'] if os.path.exists(f)];return max(l,key=os.path.getmtime) if l else ordner+'/spielstand.json'
+    """Die Datei des zuletzt gespeicherten Spielstands. Sie heißt nach Kletterer, Berg und Tag, am Ende steht ihre Nummer."""
+    l=staende(ordner);return max(l,key=os.path.getmtime) if l else ordner+'/spielstand.json'
 
 async def durchklicken(neu,ok,ordner):
     """Alles, was auf den Seiten vor der Tour einen Knopf hat, und ob es wirkt."""
@@ -183,7 +185,7 @@ async def spielstand(neu,ok,ordner):
             async def seite(n,wo='rueckfrage'):
                 await s.pruefe(f'{wie} {n}');await s.foto(f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             async def los(frei,nach):await losgehen(s,frei=frei,nach=nach,vorher=lambda:s.pruefe(f'{wie} ziel, {"frei speichern" if frei else "endgültig"}'))
-            if os.path.exists(stand(ordner)):os.remove(stand(ordner))
+            for f in staende(ordner):os.remove(f)
             # Endgültiger Tod, das Spiel speichert von selbst
             await los(False,'expedition');await s.g.wait_for_timeout(300);ok(os.path.exists(stand(ordner)),f'{wie}, nach dem Losgehen steht der Spielstand da');vorher=open(stand(ordner)).read()
             await s.klick(merk='menue',nach='menue');await seite('menue_von_selbst');ok(await s.g.locator('.menue .gross:not(:disabled)').count()==3,'nur Ordner, Einstellungen und Beenden gehen');await s.klick(css='.kreuz',nach='expedition')
@@ -195,8 +197,9 @@ async def spielstand(neu,ok,ordner):
             # Freies Speichern, Beenden fragt
             await zum_start(s);await los(True,'expedition');await s.klick(merk='menue',nach='menue');await s.klick(css='.menue .gross >> nth=4',nach='rueckfrage');await seite('rueckfrage_beenden')
             await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.keyboard.press('Escape');await s.steht('expedition');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='expedition')
-            # Eine andere Tour ginge verloren
-            await zum_start(s);await los(False,'rueckfrage');await seite('rueckfrage_andere_tour');await s.klick(merk='antwort1',nach='packliste');await s.klick(css=F,nach='rueckfrage');await s.klick(merk='antwort0',nach='expedition')
+            # Jede Tour hat ihren eigenen Spielstand, und Laden zeigt dann die Liste
+            await zum_start(s);await los(True,'expedition');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='expedition');await s.g.reload();await s.steht('start');await los(False,'expedition');ok(len(staende(ordner))>1,f'{wie}, die neue Tour hat ihren eigenen Spielstand');await s.g.reload();await s.steht('start');await s.klick(css='[data-merk=laden]',nach='staende');await seite('saved_games')
+            await s.klick(css='.spielstand:not(.jetzt) .wichtig >> nth=0',nach='expedition');ok(True,'ein anderer Spielstand geht auf')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
             await zum_start(s);await s.g.close()
 

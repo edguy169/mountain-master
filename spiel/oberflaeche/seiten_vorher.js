@@ -267,6 +267,21 @@
     ]);
   };
 
+  /** Alle Spielstände, Touren und Karrieren nebeneinander. */
+  B.seiten.staende = function (d) {
+    return h('section', '.kasten.menue.staende', { role: 'dialog' }, [
+      h('div', '.oben', null, [h('h2', '', null, t('seite.staende_titel')), kreuz('staende')]),
+      d.meldung ? h('p', '', null, d.meldung) : null,
+      h('div', '.standliste', { id: 'standliste' }, d.staende.map(function (x) {
+        return h('div', x.jetzt ? '.spielstand.jetzt' : '.spielstand', null, [
+          h('div', '.wer', null, [h('strong', '', null, x.name), h('span', '', null, x.art)]), h('div', '.wo', null, [h('span', '', null, x.wo), h('span', '.leise', null, x.wann), x.grund ? h('span', '.grund', null, x.grund) : null]),
+          x.kopie ? h('button', '.klein', { bei: s('staende', 'kopieren', { id: x.id }), merk: 'kopieren' + x.id }, t('seite.staende_kopieren')) : null,
+          h('button', '.klein.wichtig', { bei: s('staende', 'laden', { id: x.id }), aus: !x.geht, merk: 'stand' + x.id }, t('seite.staende_laden'))
+        ]);
+      }))
+    ]);
+  };
+
   /** Das Spiel fragt selbst, zum Beispiel vor dem Beenden. */
   B.seiten.rueckfrage = function (d) {
     return h('section', '.kasten.menue.rueckfrage', { role: 'dialog' }, [

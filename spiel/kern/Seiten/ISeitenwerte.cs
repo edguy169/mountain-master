@@ -184,6 +184,8 @@ public interface ISeitenwerte
     JsonObject Zeituhr { get; }
     /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
     (string Name, string Ort) Standtitel { get; }
+    /// <summary>Der Name eines Bergs für die Liste der Spielstände, leer, wenn es ihn nicht mehr gibt.</summary>
+    string Bergname(string gebiet, string berg);
     /// <summary>„What happened after“, auf und wieder zu.</summary>
     void ZeigeDanach();
     string NachBericht();
