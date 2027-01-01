@@ -118,7 +118,13 @@ GeldGeber.cs|GibtDazu|betrag <= 0|grenze11
 GeldBeruf.cs|VerbindeBeruf|g.GesperrtBis <= K.Heute|grenze11
 GeldBeruf.cs|VerbindeBeruf|g.LerntBis > K.Heute|grenze11
 GeldBeruf.cs|DarfBeruf|g.AnerkanntAb > K.Heute|grenze11
-GeldEreignisse.cs|FragtBank|a.Hoechstens < betrag|grenze11'''
+GeldEreignisse.cs|FragtBank|a.Hoechstens < betrag|grenze11
+Mentor.cs|KoennteZahlen|D.MentorAnteil|grenze12
+Streit.cs|Gilt|D.Rivale.Ab|grenze12
+Streit.cs|BereutStreit|D.Entschuldigung.Streit|grenze12
+Genehmigungen.cs|Gesperrt|s.Bis > tag.DayNumber|grenze12
+Genehmigungen.cs|DarfErLos|AddDays(1)|grenze12
+GeldGeber.cs|Frei|jahr <= K.Heute.Year|grenze12'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

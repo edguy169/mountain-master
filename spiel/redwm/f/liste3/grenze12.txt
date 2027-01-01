@@ -1,0 +1,24 @@
+stimmt	Mentor 251 Mentor zahlt bis zum Anteil	5000 bei Konto 10000, Anteil 0.5	soll True	ist True
+stimmt	Mentor 251 Mentor zahlt bis zum Anteil	5001 bei Konto 10000, Anteil 0.5	soll False	ist False
+stimmt	Mentor 251 Mentor zahlt bis zum Anteil	1 bei Schulden	soll False	ist False
+info	Rivale Item1=3, Item2=0.9, Item3=1.3, Item4=1.7, Item5=0.7, Item6=10, Item7=12
+stimmt	Streit 138 Rivale gilt	Punkte 2.99 (ab 3), Tag +3652 zur Grenze	soll False	ist False
+stimmt	Streit 138 Rivale gilt	Punkte 3 (ab 3), Tag +3652 zur Grenze	soll True	ist True
+stimmt	Streit 138 Rivale gilt	Punkte 3 (ab 3), Tag -1 zur Grenze	soll False	ist False
+stimmt	Streit 138 Rivale gilt	Punkte 3 (ab 3), Tag +0 zur Grenze	soll True	ist True
+stimmt	Streit 138 Rivale gilt	Punkte 3 (ab 3), Tag +1 zur Grenze	soll True	ist True
+stimmt	Streit 33 bereut den Streit	Sympathie -10.01 (bis -10)	soll 1	ist 1
+stimmt	Streit 33 bereut den Streit	Sympathie -10 (bis -10)	soll 1	ist 1
+stimmt	Streit 33 bereut den Streit	Sympathie -9.99 (bis -10)	soll 0	ist 0
+stimmt	Genehmigungen 43 Land gesperrt	Sperre bis Reisetag-1, offene Strafe 0	soll False	ist False
+stimmt	Genehmigungen 43 Land gesperrt	Sperre bis Reisetag+0, offene Strafe 0	soll False	ist False
+stimmt	Genehmigungen 43 Land gesperrt	Sperre bis Reisetag+1, offene Strafe 0	soll True	ist True
+stimmt	Genehmigungen 43 Land gesperrt	Sperre bis Reisetag-1, offene Strafe 5	soll True	ist True
+stimmt	Genehmigungen 144 ohne Genehmigung keine Abreise	Abreise in 2 Tagen	soll Geplant	ist Geplant
+stimmt	Genehmigungen 144 ohne Genehmigung keine Abreise	Abreise in 1 Tagen	soll Geplatzt	ist Geplatzt
+stimmt	GeldGeber 119 Rest je Jahr	Jahr +0, Vertrag bis offen	soll 111	ist 111
+stimmt	GeldGeber 119 Rest je Jahr	Jahr -1, Vertrag bis offen	soll 111	ist 111
+stimmt	GeldGeber 119 Rest je Jahr	Jahr +1, Vertrag bis offen	soll 700	ist 700
+stimmt	GeldGeber 119 Rest je Jahr	Jahr +1, Vertrag bis 0	soll 0	ist 0
+stimmt	GeldGeber 119 Rest je Jahr	Jahr +1, Vertrag bis 1	soll 700	ist 700
+info	stimmt 22, Abweichung 0
