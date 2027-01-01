@@ -86,3 +86,20 @@ F33 B "Save for later" vor dem Aufbruch wird nicht gespeichert, Menü sagt "Save
 F34 C "Nights on the way 13" bei 7 Tagen Essen und "Everything is packed"; kurz davor "About 35 hours, 9 nights". Zu alt 75 und alt 32. (g24)
 F35 C "a storm is coming ... It turns bad from 3 July on": 3 July ist nur wechselhaft, Wetterfeld "from the sky" zeigt So, Mo gut. SpielwerteGrund.cs 37. (g24)
 Zu F09: "The sky opens ..." bei laufendem Sturm (g21); "You are finished. You only go on because stopping would need a decision" nach der Ankunft an der Hütte (g24).
+
+## Spiele 25 und 26: Kindheit (Start nur mit MM_KARRIERE=1, Saat 301, Bayern)
+25. h3_kind: Kindheit von 4 bis 18 mit allen festen Touren und der eigenen Tour mit 14. Gespeichert/geladen gleich (Watzmann, Hochkalter 1959), umgekehrt, Warnungen übergangen.
+F36 B "Quit" zwischen zwei Touren schließt ohne Nachfrage, nichts ist gespeichert (auf Tour wird gefragt). SpielkernSeiten.cs Beende 194-199. (h2_kind nach Schneibstein)
+F37 C Name des Spielstands und Datum darin zeigen 1963 statt des Tourjahrs (1952, 1957). (h3_kind)
+F38 weg (war F36).
+F39 C Watzmann: "leave in the heat" bei 4 °C. (h3_kind, 11.8.1956)
+F40 C Bericht "Highest point 2,434 m", am Bildschirm stand 2,491 m (auch 3,071 statt 3,101, 2,246 statt 2,267). (h3_kind)
+F41 C Fleischbank: 7 °C um 7 Uhr, 18 °C um 8 Uhr. (h3_kind)
+F42 B Geführte Übungstour Blaueis: Bericht "your own line", "You were first on this route", der 13 Jährige tauft eine Route. Bild F42.
+F43 C Speichern derselben Kindheit: "Another climb is saved and not finished. It will be gone." (h3_kind, zweimal)
+F44 C Packübung mit 14: "Start climb" sieht bedienbar aus und tut nichts, bis ein Teil gezogen ist. Bild F44.
+F45 B Glockner mit 15: "Go down together" gewählt, trotzdem Notfall "Toni cannot go on" mit "At the bottom Toni is telling jokes again. Toni is staggering" und Knopf "It is not far now". Lehrplan.cs 99: "schlimmer" prüft nur "!gewartet", nicht "!umgekehrt".
+F46 C Glockner-Bericht: "Time 2 hours", "waited 1 day before setting out", obwohl eine Nacht am Berg. (h3_kind)
+F47 C Mit 16 und 17 wörtlich dieselbe Szene (Kirchmair nimmt einen anderen). (h3_kind)
+26. h4_kind Saat 302, Schweiz (Grindelwald): ganze Kindheit mit den jeweils anderen Antworten, gespeichert/geladen gleich (Säntis 1959), umgekehrt, Warnungen übergangen. F45 ein zweites Mal (Mönch). F40 (2,757 statt 2,799), F42 (your own line am Schilthorn).
+F48 C Mit 16 an der Jungfrau: Gipfel "around 11 pm", von 2 pm bis 11 pm kein Satz, die Nacht wird nicht erwähnt. (h4_kind, 9.7.1961)
