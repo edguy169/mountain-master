@@ -123,7 +123,7 @@ public sealed partial class Spielwerte
     }
     /// <summary>Hilft er jemandem oder braucht er selbst Hilfe, steht oben, worum es gerade geht (RETTUNG Punkt 4).</summary>
     private string Einsatzziel => _kern.Bergtour?.Einsatz is { } e ? T(Notfall.Notfalltexte.Schluessel(e.Schritt), ("wer", e.Opfer.Wer.Vorname)) : "";
-    public string EinsatzAbbrechen() { if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; f.BrichEinsatzAb(); return Weiter(); }
+    public string EinsatzAbbrechen() { if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; return f.BrichEinsatzAb() ? Weiter() : Seitennamen.AmBerg; }
     /// <summary>Was heute dran ist, für welches Lager und wie weit es noch ist (SPIELTEST-2, Punkt 14).</summary>
     private string Heuteauftrag(Entscheiden.Berggruppe g)
     {
