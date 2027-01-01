@@ -75,6 +75,10 @@ Vorschlag: bei Gleichheit den Nachnamen mit nennen.
 
 ![](redproto9/bilder/F08_zwei_krzysztof.jpg)
 
+Am schlimmsten ist es bei einem Toten. Es gibt Guoqiang Feng und Guoqiang Jia. Die Meldung heißt „Guoqiang has died. Last place: Camp 3.“, und in der Seilschaft steht „Guoqiang rested“. Man kann nicht wissen, wer gestorben ist (Jia ist es, Feng lebt).
+
+![](redproto9/bilder/F08_guoqiang_tot.jpg)
+
 Auch unter den Hochträgern am Makalu stehen zwei „Gang“ und zwei „Guangming“ nebeneinander im Fenster „Who does what today?“.
 
 ![](redproto9/bilder/F08_zwei_gang.jpg)
@@ -108,6 +112,7 @@ Das Höhenbild wird winzig und unlesbar. Bei 12 Leuten ist der Teamkasten nach d
 
 ![](redproto9/bilder/F14_profil_klein.jpg)
 ![](redproto9/bilder/F14_b_team_leer.jpg)
+![](redproto9/bilder/F14_c_karte_platt.jpg)
 
 ### 15. Wetterwörter kleben aneinander (C)
 „wechselhaftwechselhaft“. Außerdem läuft der Routenname über die Gipfelbeschriftung.
@@ -134,6 +139,9 @@ Auch ein einzelner Mensch mit viel Platz daneben wird zu „Al...“, oder der N
 
 ![](redproto9/bilder/F19_name_gekuerzt.jpg)
 Auf der Seite am Berg bleibt von „Saburo“ nur „S“ (Durchlauf Startzahl 202).
+In der Rettung bleibt von „Ernst“ nur „Er...“, obwohl rechts daneben alles frei ist.
+
+![](redproto9/bilder/F19_name_Er.jpg)
 
 ![](redproto9/bilder/F19_b_name_weg.jpg)
 ![](redproto9/bilder/F19_name_nur_S.jpg)
