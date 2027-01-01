@@ -67,14 +67,14 @@ public sealed partial class Expedition
     {
         double soll = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen)); if (!plan.Flaschen) return soll; double bisLager = 0, zumGipfel = 0; int naechte = 0; int n = plan.Hoehen.Length;
         for (int i = 0; i <= n; i++) { double hoch = i < n ? plan.Hoehen[i] : Gipfelhoehe; if (hoch <= Basislager.FlascheAb) continue; double h = Berg.Etappe(i, Heute, true).Stunden; if (i < n) { bisLager += h; naechte++; } else zumGipfel = h; }
-        int gipfel = Leute.Count >= Expeditionsplaner.FlaschenFuerAlle ? Leute.Count(x => !x.Hochtraeger) : plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen), helfer = Leute.Count >= 8 ? 2 * Math.Max(1, plan.Gipfelgruppen) : 0; var leute = Enumerable.Repeat((bisLager + zumGipfel, (double)naechte), gipfel).Concat(Enumerable.Repeat((bisLager, (double)naechte), helfer));
+        int gipfel = Leute.Count >= Expeditionsplaner.FlaschenFuerAlle ? Leute.Count(x => !x.Hochtraeger) : plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen), helfer = Da.Count() >= 8 ? 2 * Math.Max(1, plan.Gipfelgruppen) : 0; var leute = Enumerable.Repeat((bisLager + zumGipfel, (double)naechte), gipfel).Concat(Enumerable.Repeat((bisLager, (double)naechte), helfer));
         return Math.Max(soll, L.Flaschen(Reserve, leute) + Math.Ceiling(weg * (1 + Reserve)));
     }
 
     /// <summary>Wer ohne gehen will, bekommt eine für den Notfall (P176). ANNAHME: Das gilt für jeden, der zum Gipfel soll, wenn der über 7.500 m liegt, und sie liegt im letzten Lager.</summary>
     private Expeditionsplan MitNotflaschen(Expeditionsplan plan)
     {
-        if (plan.Flaschen || Gipfelhoehe <= Basislager.FlascheAb || plan.Bedarf.Length == 0) return plan; const double kg = 6; int n = plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen); var be = plan.Bedarf.ToArray(); int f = FestIn(plan) - 1; be[f] = be[f] with { Flaschen = be[f].Flaschen + n, Kg = be[f].Kg + n * kg }; return plan with { Bedarf = be };
+        if (plan.Flaschen || Gipfelhoehe <= Basislager.FlascheAb || plan.Bedarf.Length == 0) return plan; double kg = plan.FlascheKg; int n = plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen); var be = plan.Bedarf.ToArray(); int f = FestIn(plan) - 1; be[f] = be[f] with { Flaschen = be[f].Flaschen + n, Kg = be[f].Kg + n * kg }; return plan with { Bedarf = be };
     }
 
     /// <summary>Krank oder verletzt genug, dass ihm eine Flasche zusteht, bevor andere eine bekommen.</summary>
@@ -93,7 +93,7 @@ public sealed partial class Expedition
         Gib(x => vorne || Angriff?.Helfer.Contains(x.Nummer) == true, fuerOben); return wer;
     }
     /// <summary>Wer in einem Lager ankommt, legt seine Flaschen dort ab, angebrochene bleiben angebrochen. Jede Flasche gibt es also nur einmal, im Lager oder am Körper.</summary>
-    private void LegtFlaschenAb(Expeditionsteilnehmer x) { var k = x.M.Koerper; if (k.Sauerstoff.Teile.Count == 0) { k.Flasche = false; return; } if (k.Tot) return; Lager[Math.Clamp(x.Wo, 0, Letztes)].Flaschen += k.Sauerstoff.Summe / Sauerstoff.Voll; Leere(k); k.Flasche = false; }
+    private void LegtFlaschenAb(Expeditionsteilnehmer x) { var k = x.M.Koerper; if (k.Sauerstoff.Teile.Count == 0) { k.Flasche = false; return; } if (k.Tot) return; if (x.Wo > 0 && (int)(k.Sauerstoff.Summe / Sauerstoff.Voll + 1e-6) is > 0 and var volle) Melde("berg.flaschen_abgelegt", 17, Math.Clamp(x.Wo, 0, Letztes), new[] { x.Nummer }, new[] { Ort(x.Wo) }).Mit(("flaschen", volle)); Lager[Math.Clamp(x.Wo, 0, Letztes)].Flaschen += k.Sauerstoff.Summe / Sauerstoff.Voll; Leere(k); k.Flasche = false; }
     private static void Leere(Koerper k) { while (k.Sauerstoff.Teile.Count > 0) k.Sauerstoff.Ablegen(0); }
     private const double JeNacht = Sauerstoff.JeStundeSchlaf * 8.0 / Sauerstoff.Voll;
     /// <summary>Muss einer krank oder verletzt hinunter, nimmt er hoch oben eine Flasche mit, wenn eine da ist.</summary>

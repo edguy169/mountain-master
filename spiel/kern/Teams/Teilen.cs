@@ -69,7 +69,7 @@ public sealed partial class Gemeinschaft
     {
         var chef = von.Sprecher(); var fragt = wer.Sprecher(); var wann = Uhr(wer); bool ja = L.DarfMitbenutzen(chef.Jetzt(wann), chef.Mag?.Invoke(fragt.Nummer) ?? 50, bietet, SindKonkurrenten(von, wer)); bool neu = !_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool alt) || alt != ja; _erlaubt[(von.Nr, wer.Nr)] = ja;
         if (ja && bietet.HasFlag(Angebot.Wissen) && fragt.Karte is { } k && chef.Karte is { } c) Erzaehle(c, k, Felder(von), Leiten.Erzaehlt.Alles);
-        if (neu) { if (wer.Tour is { } t && Naechste(t) is { } g && (ja || bietet != Angebot.Nichts)) t.Melde(g, ja ? "berg.teilen_erlaubt" : "berg.teilen_abgelehnt"); }
+        if (neu) { if (wer.Tour is { } t && Naechste(t) is { } g && (ja || bietet != Angebot.Nichts)) t.Melde(g, ja ? "berg.teilen_erlaubt" : "berg.teilen_abgelehnt").Mit(("anderer", chef.Nummer), ("gegen", bietet == Angebot.Nichts ? "nichts" : "wissen"), ("konkurrenten", SindKonkurrenten(von, wer))); }
         return ja;
     }
     private DateTime Uhr(Team t) => t.Tour?.Uhrzeit ?? t.Expedition?.Heute.ToDateTime(new TimeOnly(7, 0)) ?? Heute.ToDateTime(new TimeOnly(7, 0));

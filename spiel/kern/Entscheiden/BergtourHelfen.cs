@@ -33,7 +33,7 @@ public sealed partial class Bergtour
     private bool Nimmt(Berggruppe g, Mitglied l, Tablette was)
     {
         if (g.Medizin <= 0) return false; g.Medizin--; var k = l.Koerper; if (was == Tablette.Schmerz) { l.SchmerzTag = DateOnly.FromDateTime(g.Jetzt).DayNumber; _k.NimmSchmerztablette(k, Meldungen); } else _k.NimmAufputschmittel(k, Meldungen);
-        Melde(g, (was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", new[] { l.Nummer }); return true;
+        Melde(g, (was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", new[] { l.Nummer }).Mit(("was", was), ("noch", g.Medizin), ("stufe", k.Wie(Zustandsart.Vergiftung) is > Stufe.Keine and var gift ? gift : null)); return true;
     }
 
     private (Berggruppe G, Mitglied Ich)? Spieler() { foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs) foreach (var l in g.Leute) if (l.Spieler && l.Lebt) return (g, l); return null; }
@@ -62,7 +62,7 @@ public sealed partial class Bergtour
 
     private void Uebernimmt(Berggruppe g, Mitglied h, Mitglied m)
     {
-        double kg = m.Geher.LastKg * E.R.Last.Teil; m.Geher.LastKg -= kg; h.Geher.LastKg += kg; m.Abgegeben = (h.Nummer, kg); Melde(g, "berg.last_abgenommen", new[] { h.Nummer, m.Nummer }); HatGeholfen?.Invoke(h, m);
+        double kg = m.Geher.LastKg * E.R.Last.Teil; m.Geher.LastKg -= kg; h.Geher.LastKg += kg; m.Abgegeben = (h.Nummer, kg); Melde(g, "berg.last_abgenommen", new[] { h.Nummer, m.Nummer }).Mit(("kilo", kg)); HatGeholfen?.Invoke(h, m);
     }
 
     /// <summary>Hat er sich erholt, trägt er wieder selbst, spätestens am Ende der Tour. Ist der andere tot oder in einer anderen Gruppe, bleibt es dort.</summary>
@@ -86,6 +86,6 @@ public sealed partial class Bergtour
     {
         if (!m.Koerper.BrilleWeg || !m.Lebt) return; var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2); if (!_u.Rechnung.AufSchnee(s.FeldVon, tag, s.Schnee) && !_u.Rechnung.AufSchnee(s.FeldBis, tag, s.Schnee)) return;
         if (_welt.Wetter.Um(_welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr).Phase != Phase.Gut || _welt.Wetter.Hell(_welt.Zone, tag) is var (von, bis) && (uhr < von || uhr >= bis)) return;
-        if (m.Spieler && m.GeblendetAm != tag.DayNumber) { m.GeblendetAm = tag.DayNumber; Melde(g, "berg.sonne_auf_schnee"); } _k.OhneBrille(m.Koerper, s.Stunden, _w, Meldungen);
+        if (m.Spieler && m.GeblendetAm != tag.DayNumber) { m.GeblendetAm = tag.DayNumber; Melde(g, "berg.sonne_auf_schnee").Mit(("grund", "brille_verloren")); } Kleinkram.Blendet(_k, m.Koerper, true, true, s.Stunden, _w, Meldungen);
     }
 }

@@ -24,7 +24,7 @@ public sealed partial class Abenteuer
         {
             if (Gr.Treffer(x.Art) is { } t) { if (!EinTreffer(g, a, x, t, km, w, ref uhr)) return false; }
             else if (x.Art is "tiere" or "menschen") { if (!Begegnung(g, x, km, w, uhr)) return false; }
-            else if (g.AmWasser is null && Gr.Wasser(x.Art) is { } n && Wuerfelt(Gefahrregeln.Je(n.Je100Km, x.Stufe) / 100, km))
+            else if (g.AmWasser is null && Gr.Wasser(x.Art) is { } n && FuehrtWasser(g, n) && Wuerfelt(Gefahrregeln.Je(n.Je100Km, x.Stufe) / 100, km))
             {
                 // Wer sich zurechtfindet, sucht eine Furt, eine Brücke oder eine feste Stelle
                 if (_w.Random() < Gr.GuteStelle / Gr.Vermieden * Merkt(g, Faehigkeit.Orientierung, w.SchlechteSicht)) { double h = Math.Min(uebrig, 1); Koste(g, a, g.Km, g.Km, h, uhr, w); uhr += h; uebrig -= h; g.HeuteStunden += h; if (Neu(g, "abenteuer.furt/" + x.Art)) Melde(g, x.Art == "offenes_wasser" ? "abenteuer.feste_stelle" : "abenteuer.furt", null, null, uhr % 24); }
@@ -33,7 +33,9 @@ public sealed partial class Abenteuer
         }
         return g.Lebende.Any();
     }
-    private static string Wasserwort(string art) => art switch { "fluesse" => "abenteuer.fluss", "wildwasser" => "abenteuer.wildwasser", _ => "abenteuer.rinne" };
+    /// <summary>Ein Fluss führt immer Wasser, eine Sturzflut nur an Regentagen und kurz danach (Fund 53).</summary>
+    private bool FuehrtWasser(Abenteuergruppe g, Wasserregel n) { for (int i = 0; i < n.RegenTage; i++) if (WetterAn(g, Heute.AddDays(-i)).Schritte.Any(s => s.RegenMm > 0)) return true; return n.RegenTage == 0; }
+    private static string Wasserwort(string art) => art switch { "fluesse" or "sturzflut" => "abenteuer.fluss", "wildwasser" => "abenteuer.wildwasser", _ => "abenteuer.rinne" };
 
     // ---- Was trifft oder rutscht -----------------------------------------------------------------------------------------------------------------------------
 
@@ -65,7 +67,7 @@ public sealed partial class Abenteuer
 
     private void Trifft(Abenteuergruppe g, Mitglied m, Unfallursache ursache, Unfallfolge folge, double uhr, string ereignis, object[]? werte = null)
     {
-        Melde(g, ereignis, new[] { m.Nummer }, werte, uhr % 24); if (folge == Unfallfolge.Heil) return; U.K.Verunglueckt(m.Koerper, new Unfall(ursache, folge, 0, false, uhr % 24), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); return; } Verletzt(g, m, folge >= Unfallfolge.Schwer ? 3 : 1, uhr);
+        Melde(g, ereignis, new[] { m.Nummer }, werte, uhr % 24).Mit(("folge", folge)); if (folge == Unfallfolge.Heil) return; U.K.Verunglueckt(m.Koerper, new Unfall(ursache, folge, 0, false, uhr % 24), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); return; } Verletzt(g, m, folge >= Unfallfolge.Schwer ? 3 : 1, uhr);
     }
 
     /// <summary>Eine Lawine erfasst einige von ihnen. Verschüttet, ausgraben und überleben wie am Berg (P72, P101). Gibt, wie viele Stunden das Graben dauert.</summary>
@@ -74,10 +76,10 @@ public sealed partial class Abenteuer
         var wen = da.Where(_ => _w.Random() < Gr.LawineJeden).ToList(); if (wen.Count == 0) wen.Add(da[(int)(_w.Random() * da.Length)]); var folge = wen.Select(m => (M: m, L: U.Treffer.WirfLawine(false, _w))).ToArray(); var helfer = da.Where(m => folge.All(x => x.M != m || x.L.Lage <= Verschuettung.Teilweise && x.L.Folge < Unfallfolge.Schwer)).ToList(); double minuten = 0;
         foreach (var (m, l) in folge.OrderBy(x => x.L.Lage))
         {
-            var f = l.Folge; Mitglied? retter = null; bool begraben = l.Lage >= Verschuettung.Flach && f != Unfallfolge.Tot; Melde(g, "berg.lawine_trifft", new[] { m.Nummer }, null, uhr % 24);
-            if (begraben) { Melde(g, "berg.verschuettet", new[] { m.Nummer }, null, uhr % 24); if (_w.Random() >= U.Treffer.Ueberlebt(l.Lage, helfer.Count, null, minuten)) f = Unfallfolge.Tot; if (helfer.Count > 0) { minuten += U.Gefahr.Graben(null, helfer.Count, l.Lage == Verschuettung.Tief); retter = helfer.MaxBy(h => h.Koerper.Koennen(Faehigkeit.Ueberleben)); } }
+            var f = l.Folge; Mitglied? retter = null; bool begraben = l.Lage >= Verschuettung.Flach && f != Unfallfolge.Tot; Melde(g, "berg.lawine_trifft", new[] { m.Nummer }, null, uhr % 24).Mit(("lage", l.Lage), ("folge", l.Folge), ("verschuettete", folge.Count(x => x.L.Lage >= Verschuettung.Flach)));
+            if (begraben) { Melde(g, "berg.verschuettet", new[] { m.Nummer }, null, uhr % 24).Mit(("lage", l.Lage)); if (_w.Random() >= U.Treffer.Ueberlebt(l.Lage, helfer.Count, null, minuten)) f = Unfallfolge.Tot; if (helfer.Count > 0) { minuten += U.Gefahr.Graben(null, helfer.Count, l.Lage == Verschuettung.Tief); retter = helfer.MaxBy(h => h.Koerper.Koennen(Faehigkeit.Ueberleben)); } }
             if (f > Unfallfolge.Heil) U.K.Verunglueckt(m.Koerper, new Unfall(Unfallursache.Lawine, f, 0, false, uhr % 24, Lage: l.Lage, Retter: retter?.Nummer), _w, Meldungen); if (!m.Lebt) { Gestorben(g, m, uhr); continue; }
-            if (begraben && retter is not null) { Melde(g, "berg.ausgegraben", new[] { retter.Nummer, m.Nummer }, null, uhr % 24); Trage(retter.Nummer, m.Nummer, Folgeart.Geholfen, 1); } Verletzt(g, m, f >= Unfallfolge.Schwer ? 3 : f == Unfallfolge.Leicht ? 1 : 0, uhr);
+            if (begraben && retter is not null) { Melde(g, "berg.ausgegraben", new[] { retter.Nummer, m.Nummer }, null, uhr % 24).Mit(("minuten", Math.Max(1, (int)Math.Round(minuten))), ("folge", f), ("verletzung", Bergtour.Schlimmstes(m)), ("kann", m.Koerper.Gehen.Kann)); Trage(retter.Nummer, m.Nummer, Folgeart.Geholfen, 1); } Verletzt(g, m, f >= Unfallfolge.Schwer ? 3 : f == Unfallfolge.Leicht ? 1 : 0, uhr);
         }
         return minuten / 60;
     }
@@ -87,7 +89,7 @@ public sealed partial class Abenteuer
     private bool Begegnung(Abenteuergruppe g, Abschnittsgefahr x, double km, Tageswetter w, double uhr)
     {
         bool tier = x.Art == "tiere"; var r = tier ? Gr.Tiere : Gr.Menschen; if (!Wuerfelt(Gefahrregeln.Je(r.Je100Km, x.Stufe) / 100, km)) return true; string wer = Gr.Wer(x.Text); var da = Geher(g).ToArray(); if (da.Length == 0) return true;
-        if (Gr.Harmlos(wer) || _w.Random() >= r.Ernst * (1 - Merkt(g, Faehigkeit.Ueberleben, w.SchlechteSicht))) { if (Neu(g, x.Art)) Melde(g, tier ? "abenteuer.tier" : "abenteuer.menschen", null, new object[] { wer }, uhr % 24); return true; }
+        if (Gr.Harmlos(wer) || _w.Random() >= r.Ernst * (1 - Merkt(g, Faehigkeit.Ueberleben, w.SchlechteSicht))) { if (wer == Raeuber) g.Zuletzt[Raeuber] = Heute.DayNumber; if (Neu(g, x.Art)) Melde(g, tier ? "abenteuer.tier" : "abenteuer.menschen", null, new object[] { wer }, uhr % 24); return true; }
         var m = da[(int)(_w.Random() * da.Length)]; var folge = Kern.Gefahren.Treffer.Wirf(r.Folge[0], r.Folge[1], r.Folge[2], _w); if (tier) { Trifft(g, m, Unfallursache.Angriff, folge, uhr, "abenteuer.tier_greift_an", new object[] { wer }); return g.Lebende.Any() && g.Lebende.All(KannGehen); }
         // Sie nehmen einen Teil von allem, was etwas wert ist
         Melde(g, "abenteuer.ueberfall", null, new object[] { wer }, uhr % 24); g.Rationen *= 1 - r.Nehmen; g.Wasser *= 1 - r.Nehmen; g.Medizin = (int)Math.Round(g.Medizin * (1 - r.Nehmen)); g.Kamele -= (int)Math.Round(g.Kamele * r.Nehmen); (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Ausruestung); if (_w.Random() < r.Verletzt) Trifft(g, m, Unfallursache.Angriff, folge, uhr, "abenteuer.angegriffen"); return g.Lebende.Any() && g.Lebende.All(KannGehen);
@@ -160,7 +162,7 @@ public sealed partial class Abenteuer
             double l = Math.Min(bis, a.Bis) - Math.Max(von, a.Von); if (l <= 0) continue; foreach (var x in a.Gefahren)
             {
                 double c = 0; if (Gr.Treffer(x.Art) is { } t) { var (tot, schwer, _) = t.Folge is { } f ? (f[0], f[1], 0.0) : x.Art == "steinschlag" ? U.Treffer.Stein() : x.Art == "eisbruch" ? U.Treffer.Serac(0) : (U.Treffer.LawineTot(false, n - 1, null), U.Gefahr.Mitgerissen.Schwer, 0.0); c = JeKm(g, a, x, t, w) * l * (1 - merkt) * (tot + schwer) * (x.Art == "lawinen" ? Gr.LawineJeden : 1.0 / n); }
-                else if (Gr.Wasser(x.Art) is { } r) c = Gefahrregeln.Je(r.Je100Km, x.Stufe) / 100 * l * Gefahrregeln.Je(r.Erwischt, x.Stufe) * (1 - ueber) * (r.Folge[0] + r.Folge[1]); else if (x.Art is "tiere" or "menschen") { var b = x.Art == "tiere" ? Gr.Tiere : Gr.Menschen; if (!Gr.Harmlos(Gr.Wer(x.Text))) c = Gefahrregeln.Je(b.Je100Km, x.Stufe) / 100 * l * b.Ernst * (1 - ueber) * b.Verletzt * (b.Folge[0] + b.Folge[1]) / n; } heil *= 1 - Math.Clamp(c, 0, 1);
+                else if (Gr.Wasser(x.Art) is { } r) c = !FuehrtWasser(g, r) ? 0 : Gefahrregeln.Je(r.Je100Km, x.Stufe) / 100 * l * Gefahrregeln.Je(r.Erwischt, x.Stufe) * (1 - ueber) * (r.Folge[0] + r.Folge[1]); else if (x.Art is "tiere" or "menschen") { var b = x.Art == "tiere" ? Gr.Tiere : Gr.Menschen; if (!Gr.Harmlos(Gr.Wer(x.Text))) c = Gefahrregeln.Je(b.Je100Km, x.Stufe) / 100 * l * b.Ernst * (1 - ueber) * b.Verletzt * (b.Folge[0] + b.Folge[1]) / n; } heil *= 1 - Math.Clamp(c, 0, 1);
             }
         }
         return 1 - heil;

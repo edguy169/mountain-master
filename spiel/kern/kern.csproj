@@ -15,7 +15,14 @@
   <ItemGroup>
     <EmbeddedResource Include="Daten\daten_pflicht.json" />
     <EmbeddedResource Include="Seiten\Spiel\*.json" />
+    <EmbeddedResource Include="Seiten\Karriere\*.json" />
     <EmbeddedResource Include="Linien\routennamen.json" />
+    <!-- Wie daten/ aussah, als das Spiel gebaut wurde. Fehlt später darin ein Eintrag, nennt der Start Datei und Eintrag (FIX-13, Fund 131). Die großen Listen prüfen ihre Leser selbst -->
+    <EmbeddedResource Include="..\..\daten\*.json" Exclude="..\..\daten\routen.json;..\..\daten\massivliste.json;..\..\daten\erstbesteigungen.json;..\..\daten\bergwerte.json;..\..\daten\lager_und_huetten.json" LogicalName="form/%(Filename)" />
+    <Sprachdatei Include="..\texte\*.json" />
   </ItemGroup>
+  <Target Name="NenneSprachdateien" BeforeTargets="GetAssemblyAttributes">
+    <ItemGroup><AssemblyMetadata Include="Sprachdateien" Value="@(Sprachdatei->'%(Filename)', ',')" /></ItemGroup>
+  </Target>
 
 </Project>

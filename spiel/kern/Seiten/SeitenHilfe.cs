@@ -7,10 +7,10 @@ public static class Seitennamen
 {
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
-        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
-        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre";
+        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage", Staende = "staende",
+        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre", KarriereFrage = "karriere_frage", KarriereKredit = "karriere_kredit", KarriereBuecher = "karriere_buecher";
 
-    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend };
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Staende, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend, KarriereFrage, KarriereKredit, KarriereBuecher };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
     public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg, Abenteuer };
 }
@@ -78,6 +78,8 @@ public abstract class WerteSeite : Seite
 
     /// <summary>Die fertigen Werte, genau mit den Angaben der Liste.</summary>
     protected abstract JsonObject Werte();
+    /// <summary>Steht auf der Seite gerade etwas? Ein Fenster, zu dem es nichts mehr gibt, geht nach dem Laden nicht wieder auf.</summary>
+    internal bool Zeigbar() { try { Werte(); return true; } catch (Exception e) when (e is not OutOfMemoryException) { return false; } }
 
     /// <summary>Meldet eine Auswahl an. <paramref name="tun"/> gibt die Seite zurück, die danach gezeigt wird, oder nichts, dann kommen die Werte dieser Seite neu.</summary>
     protected void Auswahl(string art, string text, Func<JsonObject, string?> tun, params Angabe[] angaben)
@@ -97,9 +99,17 @@ public abstract class WerteSeite : Seite
     /// <summary>Zeichen oben rechts, gibt es auf allen Seiten außer dem Start (P325).</summary>
     protected void MitMenue() => Auswahl("menue", "Das Zeichen oben rechts (Antwort zeige mit dem Menü)", _ => Seitennamen.Menue);
 
+    internal override void NachFehler(Bruecke bruecke) => bruecke.Senden(Name, "werte", Werte());
+
     public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
     {
-        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null; bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
+        // Vor der Tour steht alles Gewählte an einer Stelle. Geht ein Klick schief, gilt die alte Wahl weiter
+        if (!W.TourLaeuft && art != "start_fragen") { var vorher = W.Gewaehltes(); try { Fuehre(art, daten, bruecke); } catch (Exception e) when (e is not OutOfMemoryException) { W.Zurueck(vorher); throw; } } else Fuehre(art, daten, bruecke);
+    }
+
+    private void Fuehre(string art, JsonObject daten, Bruecke bruecke)
+    {
+        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null, dazu = art == "start_fragen" ? null : Kern.InEinemZug(W.KarriereSchritt); bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
         if (weiter is null)
         {
             if (art == "start_fragen")
@@ -117,6 +127,8 @@ public abstract class WerteSeite : Seite
             Zeige(weiter);
             if (offen is not null) Zeige(offen);
         }
+        // In der Karriere kann die Welt etwas wollen, während man am Berg ist (WM-SEITEN)
+        if (dazu is not null && dazu != weiter && !(dazu == Kern.Ablauf.Offen)) Zeige(dazu);
         if (speichern) Kern.NachEntscheidung();
 
         void Zeige(string seite)
@@ -149,7 +161,7 @@ public sealed class Ablauf
     public void Gezeigt(string seite)
     {
         if (seite == Seitennamen.Rueckfrage) return;                         // danach geht es genau da weiter, wo man war
-        Offen = seite == Seitennamen.Frage ? seite : null;
+        Offen = Seitennamen.Ueber.Contains(seite) && seite is not (Seitennamen.Menue or Seitennamen.Staende) ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
         Seite = seite;
@@ -165,6 +177,6 @@ public sealed class Ablauf
         Offen = offen;
     }
 
-    /// <summary>Eine Frage, die auf eine Antwort wartet. Sie kommt mit in den Spielstand.</summary>
+    /// <summary>Das Fenster, das gerade über der Seite liegt, etwa eine Frage, die auf eine Antwort wartet. Es kommt mit in den Spielstand.</summary>
     public string? Offen { get; private set; }
 }

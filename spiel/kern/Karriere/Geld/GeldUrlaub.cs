@@ -7,6 +7,8 @@ public sealed partial class Geldthema
     {
         // ANNAHME: Wer auf eine geplante Fahrt gesetzt wird, hat dafür freigenommen. Bezahlt wird es erst, wenn er wirklich fährt
         Auf<FahrtGeplant>(m => { foreach (int w in m.Fahrt.Leute.ToArray()) if (_geld.Finde(w) is { } g) FreiFuer(w, g, m.Fahrt); });
+        // Verschieben sich die Tage, verschiebt sich der Urlaub mit
+        Auf<ReisetageAnders>(m => { if (m.Fahrt.Stand == Fahrtstand.Geplant) foreach (int w in m.Fahrt.Leute.ToArray()) if (_geld.Finde(w) is { } g) { FreiFuer(w, g, m.Fahrt); if (!IstSpieler(w)) Rechne(w, g); } });
         Auf<FahrtGeplatzt>(m => { foreach (int w in m.Fahrt.Leute) NichtMehrFrei(w, m.Fahrt.Nr); });
         Auf<NichtDabei>(m => NichtMehrFrei(m.Wer, m.Fahrt.Nr));
         Auf<FahrtBeginnt>(m =>

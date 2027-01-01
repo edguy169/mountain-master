@@ -245,5 +245,57 @@
    "grund": "Wienerroute in der Nordwand, lag am Nordostgrat",
    "route": "Wiener"
   }
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3560 m, Route Nordwand, Wienerroute",
+   "linie": [
+    [
+     46.17266,
+     8.00193
+    ],
+    [
+     46.17189,
+     8.00101
+    ],
+    [
+     46.17159,
+     8.0008
+    ],
+    [
+     46.17088,
+     8.00004
+    ]
+   ],
+   "breite_m": 65,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Untere Wand, 40 bis 45 Grad bis zur Felsinsel, links davon oder rechts wegen Eisschlag“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3860 m, Route Nordwand, Wienerroute",
+   "linie": [
+    [
+     46.17002,
+     8.00189
+    ],
+    [
+     46.16966,
+     8.0028
+    ],
+    [
+     46.16927,
+     8.00322
+    ],
+    [
+     46.16864,
+     8.00411
+    ]
+   ],
+   "breite_m": 85,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Ab der Felsinsel steiler, 45 bis 50 Grad, durch die Seracs unter dem Nordwestgrat, meist rechts“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

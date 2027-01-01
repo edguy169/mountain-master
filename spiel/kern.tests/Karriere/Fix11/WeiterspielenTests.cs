@@ -9,7 +9,7 @@ namespace MountainMaster.Tests.Karriere.Fix11;
 public static class WeiterspielenTests
 {
     /// <summary>Seiten, die dem Spieler Fragen stellen, die Antwort gibt die Prüfung.</summary>
-    internal sealed class Fragt : SeitenPlatzhalter { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
+    internal sealed class Fragt : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
     internal static readonly Themenwahl MitFragen = Themenwahl.Echt.Statt("seiten", () => new Fragt());
     private static Kletterer Neu(Karrierewelt k) => NeuerKletterer.Gewuerfelt(k.Kern.Anlage, k.Kern.Kartei, k.Kern.Wuerfel, k.Heute.Year).Fertig(k.Kern.Kartei, k.Kern.Wuerfel);
     private static int Vorgemerkt(Karrierewelt k, string art) => k.Vormerkliste.Fuer(k.Spieler).Count(v => v.Art == art);
@@ -47,5 +47,17 @@ public static class WeiterspielenTests
         var k = Weltprobe.Neu(40, 3, MitFragen, true); int alt = k.Spieler; Laufe(k, 5); k.Verteiler.Melde(new KindGeboren(alt, 1)); for (; k.Heute < new DateOnly(1981, 1, 20);) { Laufe(k, 30); if (!k.SpielerLebt) break; }
         if (k.SpielerLebt) k.Leute.Stirbt(alt, Todesart.Unfall); while (k.Heute < new DateOnly(1981, 1, 20)) k.Weiter(1);
         var w = Weiterspielen.MitKind(k.Kern, k.Ruhm.Nachfolger.Single().Nummer); int ich = w.Spieler; Ist.Gleich(alt, w.Leute.Elternteil(ich), "sie ist das Kind"); Ist.Wahr(w.Beziehungen.KinderVon(ich).Count == 0 && !w.Beziehungen.HatPartner(ich), "ohne eigenes Leben bisher"); Hier(w, true);
+    }
+
+    /// <summary>China nimmt in diesen Jahren niemanden in den Kader auf, mit dem eigenen Kind spielt man trotzdem weiter.</summary>
+    [Pruefung]
+    public static void Mit_dem_Kind_geht_es_auch_in_China_weiter()
+    {
+        foreach (int jahr in new[] { 1966, 1970 })
+        {
+            var k = Weltprobe.Neu(40, 3, null, true); int alt = k.Spieler; (k.Bestand[alt].Kletterer.Land, k.Bestand[alt].Kletterer.Heimat) = ("CHINESE", "Peking"); k.Verteiler.Melde(new KindGeboren(alt, 1)); Ist.Wahr(!Startregeln.Aufnahme("CHINESE", jahr), $"{jahr} ist zu");
+            k.Leute.Stirbt(alt, Todesart.Unfall); while (k.Heute.Year < jahr) k.Weiter(60); var kinder = Innen.Feld<System.Collections.IList>(k.Ruhm, "_kinder"); var x = kinder[0]!; kinder[0] = Activator.CreateInstance(x.GetType(), Innen.Feld<int>(x, "Nummer"), k.Heute.AddYears(-20).DayNumber, 0);
+            var w = Weiterspielen.MitKind(k.Kern, k.Ruhm.Nachfolger.Single().Nummer); Ist.Wahr(w.SpielerLebt && w.Bestand.Alter(w.Spieler) == 20, "zwanzig und am Leben"); for (int i = 0; i < 10; i++) w.Weiter(7);
+        }
     }
 }

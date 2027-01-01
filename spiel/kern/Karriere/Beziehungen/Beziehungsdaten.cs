@@ -78,6 +78,8 @@ internal sealed partial class Beziehungsdaten
     public (double Schlecht, double Gut) Weitererzaehlt { get; private set; }
     public (double Ab, int WiederNach, double Streit, int Erste) Entschuldigung { get; private set; }
     public (double V, double S) WortGehalten { get; private set; }
+    /// <summary>Anlässe aus der Tabelle im Konzept, die nicht der Berg meldet, sondern die man erst danach sieht (REDWM 56).</summary>
+    public (double V, double S) DurchIhnGescheitert { get; private set; } public (double V, double S) AmWetterGescheitert { get; private set; } public (double V, double S) AlleInGefahr { get; private set; } public (double V, double S) RechtBehalten { get; private set; } public (double V, double S) Entdeckt { get; private set; }
     public (int Andere, int Spieler) Hoechstens { get; private set; }
     public double ZerstrittenUnter { get; private set; }
     internal sealed record Rufregel(double Vertrauen, int Mal);
@@ -98,7 +100,7 @@ internal sealed partial class Beziehungsdaten
         t = d.GetProperty("rivale"); Rivale = (Z(t, "ab_punkten"), Z(t, "fair"), Z(t, "umstritten"), Z(t, "unfair"), Z(t, "weniger_wichtig_mal"), G(t, "vergisst_nach_jahren"), G(t, "hoechstens_je_person"));
         t = d.GetProperty("freunde_des_betroffenen"); Weitererzaehlt = (Z(t, "schlecht_ab"), Z(t, "gut_ab"));
         t = d.GetProperty("entschuldigung"); Entschuldigung = (Z(t, "vertrauen_ab"), G(t, "wieder_nach_tagen"), Z(t, "nach_streit_ab"), G(t, "erste_nach_tagen"));
-        WortGehalten = Zwei(d.GetProperty("wort_gehalten"));
+        WortGehalten = Zwei(d.GetProperty("wort_gehalten")); DurchIhnGescheitert = Zwei(d.GetProperty("gescheitert_durch_ihn")); AmWetterGescheitert = Zwei(d.GetProperty("am_wetter_gescheitert")); AlleInGefahr = Zwei(d.GetProperty("alle_in_gefahr")); RechtBehalten = Zwei(d.GetProperty("recht_behalten")); Entdeckt = Zwei(d.GetProperty("hochtraeger_entdeckt"));
         t = d.GetProperty("bekannte_hoechstens"); Hoechstens = (G(t, "andere"), G(t, "spieler"));
         ZerstrittenUnter = Z(d, "zerstritten_unter");
         t = d.GetProperty("ruf");

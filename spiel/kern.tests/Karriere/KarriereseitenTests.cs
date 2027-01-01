@@ -30,7 +30,7 @@ public static class KarriereseitenTests
         var kern = KletterHilfe.Neu(1);
         Ist.Wahr(!kern.Bruecke.Seiten.Any(s => s.Name.StartsWith("karriere_")), "im Prototyp gibt es sie nicht");
         kern.BeginneKarriere(new Karriereangaben(160)); kern.BeginneKarriere(new Karriereangaben(160));
-        Ist.Folge(new[] { "karriere_archiv", "karriere_vorhaben", "karriere_welt", "karriere_zuhause" }, kern.Bruecke.Seiten.Select(s => s.Name).Where(n => n.StartsWith("karriere_")).Order().ToList(), "einmal angemeldet");
+        Ist.Folge(Karriereseiten.Alle(kern).Select(s => s.Name).Order().ToArray(), kern.Bruecke.Seiten.Select(s => s.Name).Where(n => n.StartsWith("karriere_")).Order().ToList(), "einmal angemeldet");
     }
 
     [Pruefung]
@@ -61,13 +61,13 @@ public static class KarriereseitenTests
         w = Werte(klick(Karriereseitennamen.Welt, "gegend", new() { ["nr"] = gegend }));
         Ist.Wahr(w["gegend"]!["berge"]!.AsArray().Any(b => b!["name"]!.GetValue<string>() == "Matterhorn"), "in der Gegend steht das Matterhorn");
 
-        w = Werte(klick(Karriereseitennamen.Archiv, "start_fragen", new()));
+        klick(Karriereseitennamen.Welt, "suchen", new() { ["text"] = "eiger" }); Ist.Gleich(Karriereseitennamen.Berg, klick(Karriereseitennamen.Welt, "knopf", new() { ["id"] = "berg_OBJ_ALPS_BERNESE_ALPS_EIGER" }).Single(x => x["art"]!.GetValue<string>() == "zeige")["daten"]!["seite"]!.GetValue<string>(), "ein Klick auf einen Berg zeigt seine Geschichte");
+
+        const string alle = Karriereseitennamen.Alle; w = Werte(klick(alle, "start_fragen", new()));
         Ist.Gleich("Tsering Norbu", w["leute"]![0]!["name"]!.GetValue<string>(), "der mit dem größten Lebenswerk steht oben, wie im Entwurf");
-        w = Werte(klick(Karriereseitennamen.Archiv, "person", new() { ["nr"] = w["leute"]![0]!["nr"]!.GetValue<int>() }));
-        Ist.Gleich("Tsering Norbu", w["person"]!["name"]!.GetValue<string>(), "sein Profil");
-        w = Werte(klick(Karriereseitennamen.Archiv, "filtern", new() { ["nur"] = "tot" }));
-        Ist.Gleich(0, w["leute"]!.AsArray().Count, "am Anfang ist aus dem Bestand noch niemand tot");
-        klick(Karriereseitennamen.Archiv, "berg", new() { ["id"] = "OBJ_ALPS_BERNESE_ALPS_EIGER" });
+        string id = w["leute"]![0]!["id"]!.GetValue<string>(); Ist.Gleich(Karriereseitennamen.Leute, klick(alle, "person", new() { ["id"] = id }).Single()["daten"]!["seite"]!.GetValue<string>(), "ein Klick führt zu ihm");
+        w = Werte(klick(Karriereseitennamen.Leute, "start_fragen", new())); Ist.Gleich("Tsering Norbu", w["person"]!["name"]!.GetValue<string>(), "sein Profil");
+        w = Werte(klick(alle, "filtern", new() { ["nur"] = "tot" })); Ist.Wahr(w["leute"]!.AsArray().All(x => x!["stern"]!.GetValue<bool>()), "am Anfang sind nur die Toten der Hall of Fame tot");
 
         // Eine eigene Fahrt absagen
         var f = k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, "OBJ_ALPS_BERNESE_ALPS_EIGER", "", k.Spieler, new[] { k.Spieler }, k.Heute.AddDays(30), 3)).Fahrt;
@@ -83,7 +83,7 @@ public static class KarriereseitenTests
     public static void Eine_Seite_mit_tausend_Leuten_ist_in_einem_Klick_da()
     {
         var k = Weltprobe.Neu(1000, 1, Themenwahl.NurPlatzhalter, mitSpieler: true);
-        foreach (string s in Karriereseitennamen.Menue)
+        foreach (string s in Karriereseitennamen.Menue.Append(Karriereseitennamen.Alle))
         {
             var uhr = System.Diagnostics.Stopwatch.StartNew();
             k.Kern.Bruecke.VonOberflaeche(Bruecke.Nachricht(s, "start_fragen", new()));

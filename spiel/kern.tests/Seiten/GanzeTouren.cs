@@ -18,7 +18,7 @@ public sealed class GanzeTour : IDisposable
     public string Weg { get; private set; } = "";
 
     public GanzeTour(int nr, TextWriter? aus = null) { _ordner = SeitenTests.NeuerOrdner(); _r = new Random(nr); _s = new SeitenTests.Spieler(_ordner, 1000 + nr); _aus = aus; Hole(); }
-    public Spielkern Kern => _s.Kern;
+    public Spielkern Kern => _s.Kern; internal string Ordner => _ordner;
 
     private string Hier => Drueber ?? Seite;
     private void Hole() { Werte = _s.Werte(Hier); Pruefe(); }
@@ -26,11 +26,13 @@ public sealed class GanzeTour : IDisposable
     {
         string t = Werte.ToJsonString(); if (Halt is { } was && t.Contains(was, StringComparison.Ordinal)) { Kern.Speichere(); throw new Gefunden(); } foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
         Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
-        Ist.Wahr(Hier == Seitennamen.Frage || !t.Contains("\"gesicht\":{}", StringComparison.Ordinal), $"{Hier}: ein Gesicht fehlt");
+        Ist.Wahr(Hier is Seitennamen.Frage or Seitennamen.KarriereFrage || !t.Contains("\"gesicht\":{}", StringComparison.Ordinal), $"{Hier}: ein Gesicht fehlt");
         // Wer den Tag im Lager verbringt, liest nur, was dort geschah, nicht den Weg der anderen mit „du“
         if (_einTag >= 0 && Hier == Seitennamen.Expedition && Werte["heute"]!.GetValue<string>().Length > 0 && Kern is { Lagerszenen: { } l, Expedition: { } ex } && ex.Leute.First(m => m.Nummer == l.Erzaehler.Spieler) is { Heute: MountainMaster.Kern.Leiten.Tagwerk.Ruhen or MountainMaster.Kern.Leiten.Tagwerk.Frei } ich && l.Tagebuch[^1].Tag == ex.Heute.AddDays(-1))
         { Ruhetage++; foreach (var satz in l.Tagebuch[^1].Jetzt) Ist.Wahr(satz.Feld == ex.Lager[ich.Wo].Feld || satz.Feld == ex.Lager[_einTag].Feld || satz.Wer == ich.Nummer || satz.Wen == ich.Nummer || ex.Lager.Any(o => o.Feld == satz.Feld && !o.Steht), $"„{l.Erzaehler.Text(satz)}“ geschah woanders"); }
     }
+    /// <summary>Schlägt eine Seite auf, ohne den Weg dorthin zu gehen.</summary>
+    internal void Zeig(string seite) { Kern.Bruecke.Senden("start", "zeige", new JsonObject { ["seite"] = seite, ["ueber"] = false }); (Seite, Drueber) = (seite, null); Hole(); }
     public void Klick(string art, params (string, JsonNode)[] daten)
     {
         var d = new JsonObject(); foreach (var (k, v) in daten) d[k] = v; string von = Hier; Klicks++; Weg = Weg.Length > 4000 ? Weg[^3000..] : Weg; Weg += $" {von}/{art}{(d.Count > 0 ? d.ToJsonString() : "")}"; _einTag = art == "vorspulen" && d["wie"]!.GetValue<string>() == "tag" && Kern is { Lagerszenen: { } sz, Expedition: { } ex } ? ex.Leute.First(m => m.Nummer == sz.Erzaehler.Spieler).Wo : -1; var uhr = Stopwatch.StartNew(); var a = _s.Sende(von, art, d); double t = uhr.Elapsed.TotalSeconds;
@@ -43,7 +45,7 @@ public sealed class GanzeTour : IDisposable
     internal void Lade()
     {
         string vorher = Werte.ToJsonString(), seite = Hier, wurf = string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (Kern.Werte.IstAbenteuer) Ist.Gleich(wurf, string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos, "das Laden würfelt nicht");
-        if (seite is Seitennamen.Route or Seitennamen.Linie) { Ist.Wahr(Hier == Kern.Werte.TourSeite, "vom Plan geht es nach dem Laden zur Tour"); return; }        // die 3D-Karte lädt erst, wenn man sie wieder aufmacht
+        if (seite is Seitennamen.Route or Seitennamen.Linie) { Ist.Wahr(Hier == Kern.Werte.TourSeite || Hier == seite, "vom Plan geht es nach dem Laden zur Tour oder wieder dorthin"); return; }        // die 3D-Karte lädt erst, wenn man sie wieder aufmacht
         Ist.Gleich(seite, Hier, "Laden zeigt die Seite von eben" + (seite == Hier ? "" : ", " + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())))[..Math.Min(1500, seite == Hier ? 0 : ", ".Length + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())).Length)]); string nachher = Werte.ToJsonString(); if (vorher != nachher) { int i = 0; while (i < Math.Min(vorher.Length, nachher.Length) && vorher[i] == nachher[i]) i++; throw new PruefungFehlt($"nach dem Laden steht auf {seite} etwas anderes: {vorher[Math.Max(0, i - 80)..Math.Min(vorher.Length, i + 80)]} statt {nachher[Math.Max(0, i - 80)..Math.Min(nachher.Length, i + 80)]}"); }
     }
 
@@ -59,7 +61,14 @@ public sealed class GanzeTour : IDisposable
         Klick("weiter"); if (Zufall(3) > 0) Klick("team_wuerfeln"); else if (Zufall(2) == 0) Klick("aus_vorlage"); if (Zufall(3) == 0) { Klick("neu"); while (Seite != Seitennamen.Team) { if (Zufall(2) == 0) Klick("wuerfeln"); if (!Werte["kann_weiter"]!.GetValue<bool>()) Klick("wuerfeln"); Klick("weiter"); } }
         if (Zufall(4) == 0) { Klick("team_dazu"); Klick("team_wuerfeln"); if (Zufall(2) == 0) Klick("zeile_aendern", ("zeile", "route"), ("richtung", 1)); }
         Klick("weiter"); bool gleichHin = Seite == Seitennamen.Expedition && Kern.Werte.OhneRoute; if (!gleichHin) Ist.Gleich(Seitennamen.Packliste, Seite, "Packliste"); if (!gleichHin && Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); _aus?.WriteLine($"  {Kern.Werte.Ziel()["titel"]}, {Kern.Werte.Ziel()["zeit"]}, {string.Join(", ", Kern.Werte.Ziel()["zeilen"]!.AsArray().Skip(5).Select(z => z!["wert"]))}, {(gleichHin ? "ohne Route" : L("spalten").Count - 1)} Leute");
-        if (!gleichHin) Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
+        if (!gleichHin) Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt");
+        if (!BisZumBericht()) return;
+        Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); _aus?.WriteLine("    " + string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}"))); if (Zufall(3) == 0) Lade(); if (Zufall(2) == 0) { Klick("nachlesen"); Klick("schliessen"); } Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los");
+    }
+    /// <summary>Von der ersten Seite am Berg bis zum Bericht, mit zufälligen Klicks. Nein, wenn die Tour vorher zu Ende ist.</summary>
+    internal bool BisZumBericht()
+    {
+        int ruhig = 0; bool ende = Zufall(6) == 0;
         while (Hier != Seitennamen.Bericht)
         {
             Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(LadeJe) == 0) Lade();
@@ -73,12 +82,20 @@ public sealed class GanzeTour : IDisposable
                 case Seitennamen.Frage: Klick("antwort", ("nr", Zufall(Math.Max(1, L("antworten").Count)))); break;
                 case Seitennamen.Route or Seitennamen.Linie: AmPlan(); break;
                 case Seitennamen.Packliste: Klick(Zufall(5) == 0 ? "zurueck" : "los"); break;     // unten für eine andere Linie gepackt
-                case Seitennamen.Ziel: return;                              // abgesagt, bevor es losging
+                case Seitennamen.Team when !Kern.Werte.TourLaeuft: return false;      // zurück zum Team, um neu zu planen
+                case Seitennamen.Team: Klick("weiter"); break;                 // am Ausgangspunkt das Team für das nächste Ziel ändern
+                case Seitennamen.Planung: Klick("seite", ("id", Seitennamen.Expedition)); break;      // ein Knopf im Lager führt zum Plan
+                case Seitennamen.Ziel: return false;                              // abgesagt, bevor es losging
+                case MountainMaster.Kern.Seiten.Karriere.Karriereseitennamen.Frage: Klick("antwort", ("nr", L("antworten").Count - 1)); if (Hier == MountainMaster.Kern.Seiten.Karriere.Karriereseitennamen.Frage && L("antworten").Count == 0) Klick("schliessen"); break;      // in der Karriere kommt Post ins Lager
+                case var s when s.StartsWith("karriere_", StringComparison.Ordinal): return false;
                 default: throw new PruefungFehlt("Unerwartete Seite " + Hier);
             }
         }
-        Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); _aus?.WriteLine("    " + string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}"))); if (Zufall(3) == 0) Lade(); if (Zufall(2) == 0) { Klick("nachlesen"); Klick("schliessen"); } Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los");
+        return true;
     }
+    /// <summary>Eine Karriere, die schon läuft, in derselben Art zu klicken. Sie beginnt auf Home.</summary>
+    internal GanzeTour(int nr, Action<Spielkern> beginne, TextWriter? aus = null) { _ordner = SeitenTests.NeuerOrdner(); _r = new Random(nr); _s = new SeitenTests.Spieler(_ordner, 1000 + nr); _aus = aus; beginne(Kern); Seite = MountainMaster.Kern.Seiten.Karriere.Karriereseitennamen.Zuhause; Hole(); }
+
     /// <summary>Ein ganzes Abenteuer ohne Klettern (S8.2). Jedes zweite wird mittendrin zugemacht und neu geladen, am liebsten, wenn gerade eine Frage offen ist.</summary>
     /// <param name="ziel">Kennung, ohne Angabe wird gewürfelt.</param>
     /// <param name="bisZumEnde">Gibt nie von selbst auf, damit jedes Abenteuer einmal ganz drankommt.</param>
@@ -145,7 +162,7 @@ public sealed class GanzeTour : IDisposable
         if (Hier == Seitennamen.Linie) Klick("zurueck");
     }
     /// <summary>Ein Klick in die 3D-Ansicht. Die Antwort ist die neu gerechnete Seite.</summary>
-    private void Berg(string art, params (string, JsonNode)[] daten)
+    internal void Berg(string art, params (string, JsonNode)[] daten)
     {
         var d = new JsonObject { ["seite"] = Hier }; foreach (var (k, v) in daten) d[k] = v; Klicks++; Weg += $" berg3d/{art}{d.ToJsonString()}"; _s.Sende(Seitennamen.Berg3D, art, d); Hole();
     }

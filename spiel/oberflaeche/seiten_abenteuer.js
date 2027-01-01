@@ -32,7 +32,7 @@
     });
     var e = svg('svg', { viewBox: '0 0 ' + r.breite + ' ' + r.hoehe, 'aria-hidden': 'true', class: 'reliefwege' });
     function dazu(name, eigen) { e.appendChild(svg(name, eigen)); }
-    if (r.linie.length) { dazu('path', { d: pfad(r.linie), class: 'saum' }); dazu('path', { d: pfad(r.linie), class: r.gegangen.length || r.hier.length ? 'offen' : 'gegangen' }); }
+    if (r.linie.length) { dazu('path', { d: pfad(r.linie), class: 'saum' }); dazu('path', { d: pfad(r.linie), class: 'offen' }); }
     if (r.gegangen.length) dazu('path', { d: pfad(r.gegangen), class: 'gegangen' });
     r.orte.forEach(function (o) {
       if (o.art === 'depot') dazu('path', { d: 'M' + (o.x - 7) + ',' + (o.y + 5) + 'L' + o.x + ',' + (o.y - 8) + 'L' + (o.x + 7) + ',' + (o.y + 5) + 'Z', class: 'depot' });
@@ -103,7 +103,7 @@
         ])),
         h('section', '.kasten.seil', null, [
           kastenkopf(t('seite.abenteuer_gruppe'), h('button', '.weiter', { bei: s(a, 'ganze_tour'), merk: 'ganze_tour' }, [t('seite.abenteuer_tagebuch'), B.zeichen('vor', 16, 1.7)])),
-          h('div', '.menschen', null, d.leute.map(function (m) { return h('div', '.mensch', null, [B.gesicht(m.gesicht, '.rundbild.g36'), h('span', '.name', null, m.name), h('span', '.stand.art-' + (m.art || 'ohne'), null, [B.zeichen(m.art === 'ok' ? 'ok' : 'warn', 16, 2), m.text])]); }))
+          h('div', '.menschen', null, d.leute.map(function (m) { return B.mensch(m); }))
         ]),
         d.wetter.length ? h('section', '.kasten.wetter.unterwegs', null, [h('div', '.tage', null, d.wetter.map(function (w) { return h('div', w.achtung ? '.tag.achtung' : '.tag', null, [h('span', '', null, w.tag), B.zeichen(w.zeichen, 30, 1.6, w.zeichen === 'klar' ? 'sonne' : ''), h('span', '', null, w.wort)]); }))]) : null,
         h('section', '.kasten.vorrat.unterwegs', null, [kastenkopf(t('seite.abenteuer_vorraete')), h('div', '.zweier', null, d.vorraete.map(paar)), d.zeilen.length ? h('div', '.einteilen', null, zeilen(a, d.zeilen)) : null])

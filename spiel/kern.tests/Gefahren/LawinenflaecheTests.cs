@@ -96,32 +96,48 @@ public static class LawinenflaecheTests
     [Pruefung]
     public static void Fuenf_steigen_und_der_dritte_loest_aus()
     {
-        // Damit der dritte oft genug an der Reihe ist, löst hier der Erste nie aus
-        var u = Oft(Hoch(out var karte), dazu: o => o["lawine"]!["aufstellung"]!["erster_loest"] = 0); var g = u.Rechnung.G; var w = new Zufall("fuenf"); var haenge = Haenge(u, Lawinenstufe.Gross, .5, f => karte ? Math.Abs(g.Z[f] - 7900) < 900 : g.Z[f] > 2600, 2).Take(8).ToArray(); if (haenge.Length == 0) throw new PruefungFehlt("kein Hang der Stufe groß in dieser Höhe");
+        // Damit der dritte oft genug an der Reihe ist, löst hier der Erste nie aus. Gemessen an jedem Hang dieser Stufe an mehreren Bergen, jeder gleich oft, denn an einem einzelnen hängt es daran, wie die Route ihn quert
+        var berge = new[] { "massiv_11_annapurna", "massiv_03_k2", "massiv_12_dhaulagiri", "massiv_101_manaslu", "massiv_01_everest" }.Where(k => Ort.Karte(k) is not null).ToArray(); bool karte = berge.Length > 0; if (!karte) berge = new[] { Ort.Eiger }; var alle = new List<(Unterwegs U, (Stelle St, int Glied, DateOnly Tag) H)>();
+        foreach (string b in berge) { var u = Oft(BewegungHilfe.Welt(b, karte ? 1995 : 1966, 5), dazu: o => o["lawine"]!["aufstellung"]!["erster_loest"] = 0); var g = u.Rechnung.G; alle.AddRange(Haenge(u, Lawinenstufe.Gross, .5, f => karte ? Math.Abs(g.Z[f] - 7900) < 900 : g.Z[f] > 2600, 2).DistinctBy(h => h.St.Glieder[h.Glied].Feld).Take(30).Select(h => (u, h))); }
+        if (alle.Count == 0) throw new PruefungFehlt("kein Hang der Stufe groß in dieser Höhe"); var w = new Zufall("fuenf"); int je = (int)Math.Ceiling(2000.0 / alle.Count);
         (int Zahl, double Stehen, int EinerOderZwei, int Alle) Lauf(Abstand wie, bool seil)
         {
-            var leute = Leute(u, 5, 7, seil); int zahl = 0, stehen = 0, einzwei = 0, alle = 0;
-            for (int k = 0; k < 60000 && zahl < 2000; k++)
+            int zahl = 0, stehen = 0, einzwei = 0, ganz = 0;
+            foreach (var (u, h) in alle)
             {
-                var h = haenge[k % haenge.Length];
-                Voll(u); foreach (var l in leute) { BewegungHilfe.Heile(new[] { l }, u.Welt.Jahr); if (!seil) l.Ausstattung[Teil.Seil] = null; } var e = u.Versuche(leute, h.St, new Vorgehen { Abstand = wie, Seil = seil ? Seilart.Gesichert : Seilart.OhneSeil }, h.Tag, 7, w);
-                if (e.Lawine is not { } la || la.Ausgeloest != leute[2].Wer.Nummer || la.Stufe != Lawinenstufe.Gross) continue; zahl++; int s = 5 - la.Erfasst.Length; stehen += s; if (s is 1 or 2) einzwei++; if (s == 0) alle++;
+                var leute = Leute(u, 5, 7, seil); int hier = 0; for (int k = 0; k < 3000 && hier < je; k++)
+                {
+                    Voll(u); foreach (var l in leute) { BewegungHilfe.Heile(new[] { l }, u.Welt.Jahr); if (!seil) l.Ausstattung[Teil.Seil] = null; } var e = u.Versuche(leute, h.St, new Vorgehen { Abstand = wie, Seil = seil ? Seilart.Gesichert : Seilart.OhneSeil }, h.Tag, 7, w);
+                    if (e.Lawine is not { } la || la.Ausgeloest != leute[2].Wer.Nummer || la.Stufe != Lawinenstufe.Gross) continue; hier++; int s = 5 - la.Erfasst.Length; stehen += s; if (s is 1 or 2) einzwei++; if (s == 0) ganz++;
+                }
+                zahl += hier;
             }
-            Console.WriteLine($"       {haenge.Length} Hänge von {haenge.Min(h => g.Z[h.St.FeldVon]):0} bis {haenge.Max(h => g.Z[h.St.FeldVon]):0} m, {wie}{(seil ? " am Seil" : "")}: {zahl} Lawinen, im Mittel bleiben {(double)stehen / Math.Max(1, zahl):0.0} stehen, einer oder zwei in {100.0 * einzwei / Math.Max(1, zahl):0} %, keiner in {100.0 * alle / Math.Max(1, zahl):0} %"); return (zahl, (double)stehen / Math.Max(1, zahl), einzwei, alle);
+            Console.WriteLine($"       {alle.Count} Hänge an {berge.Length} Bergen von {alle.Min(x => x.U.Rechnung.G.Z[x.H.St.FeldVon]):0} bis {alle.Max(x => x.U.Rechnung.G.Z[x.H.St.FeldVon]):0} m, {wie}{(seil ? " am Seil" : "")}: {zahl} Lawinen, im Mittel bleiben {(double)stehen / Math.Max(1, zahl):0.0} stehen, einer oder zwei in {100.0 * einzwei / Math.Max(1, zahl):0} %, keiner in {100.0 * ganz / Math.Max(1, zahl):0} %"); return (zahl, (double)stehen / Math.Max(1, zahl), einzwei, ganz);
         }
-        var weit = Lauf(Abstand.MitAbstand, false); var eng = Lauf(Abstand.Zusammen, false); var seil = Lauf(Abstand.Zusammen, true); Ist.Wahr(weit.Zahl >= 2000 && eng.Zahl >= 2000 && seil.Zahl >= 2000, "genug Lawinen");
+        var weit = Lauf(Abstand.MitAbstand, false); var eng = Lauf(Abstand.Zusammen, false); var seil = Lauf(Abstand.Zusammen, true); Ist.Wahr(weit.Zahl >= 1800 && eng.Zahl >= 1800 && seil.Zahl >= 1800, "genug Lawinen");
         Ist.Wahr(weit.EinerOderZwei > weit.Zahl / 2, "mit Abstand bleiben meist einer oder zwei stehen"); Ist.Wahr(weit.Alle < weit.Zahl * .05, "mit Abstand trifft es fast nie alle"); Ist.Wahr(eng.Alle > eng.Zahl / 2, "zusammen trifft ein breiter Bruch alle fünf"); Ist.Wahr(seil.Stehen >= eng.Stehen, "am Seil stehen sie weiter auseinander als ohne");
     }
     /// <summary>Ein Achttausender, wenn die Karten da sind, sonst der Eiger.</summary>
     private static WeltAmBerg Hoch(out bool karte) { karte = Ort.Karte("massiv_11_annapurna") is not null; return BewegungHilfe.Welt(karte ? "massiv_11_annapurna" : Ort.Eiger, karte ? 1995 : 1966, 5); }
 
-    /// <summary>Zwölf unter einem Hang der Stufe sehr groß auf 6.600 m, dicht hintereinander: Meist trifft es fast alle.</summary>
+    /// <summary>Zwölf unter einem Hang der Stufe sehr groß um 6.600 m, dicht hintereinander: Meist trifft es fast alle, wenn die Bahn so breit ist, dass alle zwölf darin stehen. An einer schmalen bleiben welche daneben.</summary>
     [Pruefung]
     public static void Viele_unter_einem_sehr_grossen_Hang()
     {
-        var u = Oft(Hoch(out var karte), 0, 200); var g = u.Rechnung.G; var w = new Zufall("viele"); if (Hang(u, Lawinenstufe.SehrGross, .1, f => (karte ? Math.Abs(g.Z[f] - 6600) < 300 : g.Z[f] > 2500) && g.LawinenRichtung[f] != 0, 1) is not { } h) throw new PruefungFehlt("kein Hang der Stufe sehr groß in dieser Höhe");
-        var leute = Leute(u, 12, 6); int zahl = 0, fast = 0; double drin = 0; for (int k = 0; k < 20000 && zahl < 2000; k++) { Voll(u); if (u.Versuche(leute, h.St, new Vorgehen { Seil = Seilart.OhneSeil }, h.Tag, 10, w).Lawine is not { Ausgeloest: < 0, Stufe: Lawinenstufe.SehrGross } la) continue; zahl++; drin += la.Erfasst.Length; if (la.Erfasst.Length >= 10) fast++; }
-        Console.WriteLine($"       auf {g.Z[h.St.FeldVon]:0} m: {zahl} Lawinen, im Mittel {drin / Math.Max(1, zahl):0.0} von 12, zehn und mehr in {100.0 * fast / Math.Max(1, zahl):0} %"); Ist.Wahr(zahl >= 1000, "genug Lawinen"); Ist.Wahr(fast > zahl * .6, "meist fast alle");
+        var u = Oft(Hoch(out var karte), 0, 200); var g = u.Rechnung.G; var w = new Zufall("viele"); var leute = Leute(u, 12, 6); int breite = 0, zahl = 0, fast = 0; double drin = 0; var schmal = (Zahl: 0, Drin: 0.0);
+        foreach (var h in Haenge(u, Lawinenstufe.SehrGross, .1, f => (karte ? Math.Abs(g.Z[f] - 6600) < 600 : g.Z[f] > 2500) && g.LawinenRichtung[f] != 0, 1).Take(40))
+        {
+            // Der Trupp ist 55 m lang. Breit genug ist die Bahn, wenn auf dem ganzen Stück davor und dahinter dieselben Hänge herunterkommen
+            var weg = Um(h.St, h.Glied, 55); var von = u.Gefahren.Haenge.Ueber(h.St.Glieder[h.Glied].Feld).Where(x => u.Gefahren.Haenge.Erfasst(x, h.St.Glieder[h.Glied].Feld, Lawinenstufe.SehrGross)).ToArray(); bool breit = von.Length > 0 && von.All(x => weg.All(f => u.Gefahren.Haenge.Erfasst(x, f, Lawinenstufe.SehrGross)));
+            var st = Nur(h.St, h.Glied); int n = 0; double d = 0; int f10 = 0; for (int k = 0; k < 4000 && n < 250; k++) { Voll(u); if (u.Versuche(leute, st, new Vorgehen { Seil = Seilart.OhneSeil }, h.Tag, 10, w).Lawine is not { Ausgeloest: < 0, Stufe: Lawinenstufe.SehrGross } la) continue; n++; d += la.Erfasst.Length; if (la.Erfasst.Length >= 10) f10++; }
+            if (breit) { breite++; zahl += n; drin += d; fast += f10; } else schmal = (schmal.Zahl + n, schmal.Drin + d);
+        }
+        Console.WriteLine($"       {breite} breite Bahnen: {zahl} Lawinen, im Mittel {drin / Math.Max(1, zahl):0.0} von 12, zehn und mehr in {100.0 * fast / Math.Max(1, zahl):0} %; an schmalen im Mittel {schmal.Drin / Math.Max(1, schmal.Zahl):0.0}"); Ist.Wahr(breite >= 3 && zahl >= 500, "genug Lawinen"); Ist.Wahr(fast > zahl * .6, "meist fast alle");
+    }
+    /// <summary>Alle Felder, die auf dem Weg höchstens so weit davor oder dahinter liegen.</summary>
+    private static HashSet<int> Um(Stelle st, int glied, double meter)
+    {
+        var aus = new HashSet<int> { st.Glieder[glied].Feld }; foreach (int hin in new[] { -1, 1 }) { double m = 0; var s = st; int i = glied; while (m < meter) { i += hin; if (i < 0) { if (s.Davor is not { } d) break; s = d; i = d.Glieder.Length - 1; } else if (i >= s.Glieder.Length) { if (s.Danach is not { } d) break; s = d; i = 0; } aus.Add(s.Glieder[i].Feld); m += s.Glieder[i].LaengeM; } } return aus;
     }
 
     /// <summary>Von oben erfasst sie die in ihrer Bahn, bei wenig Schnee und viel Abstand nur wenige. Wer den Hang noch nicht betreten oder schon verlassen hat, bleibt stehen.</summary>
@@ -135,10 +151,10 @@ public static class LawinenflaecheTests
             Ist.Wahr(Summe(Abstand.Zusammen, Lawinenstufe.Ruhig, selbst) <= Summe(Abstand.Zusammen, Lawinenstufe.Maessig, selbst) + 1e-9, "ruhig höchstens wie mäßig"); BewegungHilfe.Nahe(selbst ? 5 : 1, Summe(Abstand.Einzeln, Lawinenstufe.Gross, selbst), 1e-9, "einzeln ist immer nur einer drin, jeder auf seiner eigenen Querung");
         }
         Ist.Wahr(Summe(Abstand.Zusammen, Lawinenstufe.Ruhig, true, true) > Summe(Abstand.Zusammen, Lawinenstufe.Ruhig, true) - 2, "am Seil"); var alle = u.WennEineKommt(leute, BewegungHilfe.An(g, h.St.Glieder[h.Glied].Feld, .5, 0), 0, new Vorgehen(), Lawinenstufe.Ruhig, false).Erfasst; Ist.Wahr(alle.All(x => x == 1), "auf einem Fleck trifft es alle");
-        // Am Rand des Hangs: Wer davor steht, ist nie drin
+        // Am Rand des Hangs: Wer davor steht und nicht darunter in seiner Bahn, ist nie drin
         foreach (var weg in g.Routen.Where(r => r.Felder.Length > 1 && !r.OhneLinie).Select(r => Weg.Auf(g, r, u.Regeln))) for (int nr = 0, i = 0, seit = 0; nr < weg.Stellen.Count; (nr, i) = i + 1 < weg.Stellen[nr].Glieder.Length ? (nr, i + 1) : (nr + 1, 0))
         {
-            var st = weg.Stellen[nr]; if (g.LawinenHang[st.Glieder[i].Feld] == 0) { seit += (int)st.Glieder[i].LaengeM; continue; } int frei = seit; seit = 0; if (frei < 210 || st.Klettern || st.Glieder[i].LaengeM > 45) continue;
+            var st = weg.Stellen[nr]; if (g.LawinenHang[st.Glieder[i].Feld] == 0) { seit += (int)st.Glieder[i].LaengeM; continue; } int frei = seit; seit = 0; uint hier = g.LawinenHang[st.Glieder[i].Feld]; if (frei < 210 || Um(st, i, 210).Any(f => g.LawinenHang[f] != hier && u.Gefahren.Haenge.Erfasst(hier, f, Lawinenstufe.SehrGross)) || st.Klettern || st.Glieder[i].LaengeM > 45) continue;
             var x5 = u.WennEineKommt(leute, st, i, new Vorgehen { Abstand = Abstand.MitAbstand, Seil = Seilart.OhneSeil }, Lawinenstufe.SehrGross, true).Erfasst; BewegungHilfe.Nahe(.1, x5[4], 1e-9, "der Letzte steht noch vor dem Hang, ihn trifft es nur, wenn er sie selbst auslöst"); return;
         }
         throw new PruefungFehlt("kein Rand gefunden");

@@ -142,7 +142,11 @@ public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gesto
 /// <param name="Text">Für den fertigen Satz <c>Ruhmtexte.Satz</c> nehmen, denn ein Name darin kann selbst ein Text sein.</param>
 /// <param name="Wer">Zum Anklicken.</param>
 /// <param name="Gross">Steht oben als Meldung, sonst darunter als Schlagzeile.</param>
-public sealed record Zeitungsmeldung(DateOnly Tag, Newsart Art, TextRef Text, string Ziel, IReadOnlyList<int> Wer, bool Gross);
+public sealed record Zeitungsmeldung(DateOnly Tag, Newsart Art, TextRef Text, string Ziel, IReadOnlyList<int> Wer, bool Gross)
+{
+    /// <summary>Geht es in einer Zeile um mehrere Berge, stehen sie hier, sonst ist die Liste leer.</summary>
+    public IReadOnlyList<string> Ziele { get; init; } = Array.Empty<string>();
+}
 /// <summary>Die Zeitungsseite eines Monats, das Wichtigste zuerst.</summary>
 public sealed record Zeitungsausgabe(int Jahr, int Monat, IReadOnlyList<Zeitungsmeldung> Meldungen);
 
@@ -180,6 +184,8 @@ public interface IRuhm
     int ChronikAnzahl { get; }
     /// <summary>Alle Touren seit 1963, die jemand gemacht hat, das Älteste zuerst (P32).</summary>
     IReadOnlyList<Toureintrag> TourenVon(int wer) => Array.Empty<Toureintrag>();
+    /// <summary>Hat der Spieler von dieser Tour in der Zeitung gelesen (P194)? Danach richtet sich, was in der Geschichte eines anderen steht.</summary>
+    bool KamInDieNews(Toureintrag t) => true;
     /// <summary>Alle Touren seit 1963 an diesem Berg, das Älteste zuerst.</summary>
     IReadOnlyList<Toureintrag> TourenAm(string ziel) => Array.Empty<Toureintrag>();
     /// <summary>Wie viele Seilschaften seit 1963 auf dieser Route waren. Danach richtet sich, was dort steckt (P337).</summary>
@@ -203,6 +209,8 @@ public interface IRuhm
     IReadOnlyList<Chronikart> NochOffen(string ziel, string route = "") => Array.Empty<Chronikart>();
 
     // Karriereende (P22, P199, P289 bis P296)
+    /// <summary>Nimmt er sich noch Neues vor? Nein, wenn er aufgehört hat oder es beschlossen hat und nur noch zu Ende bringt, was schon geplant ist (P291).</summary>
+    bool PlantNochNeues(int wer) => Stand(wer) != Karrierestand.Rente;
     Einstellung Einstellung(int wer) => Stand(wer) switch { Karrierestand.Rente => Karriere.Einstellung.Rente, Karrierestand.Halbrente => Karriere.Einstellung.Halbrente, _ => Karriere.Einstellung.VollDabei };
     /// <summary>Vom Amateur bis zur Weltspitze.</summary>
     Szenestufe InDerSzene(int wer) => Szenestufe.Unbekannt;
@@ -262,6 +270,8 @@ public sealed record BekannterGeworden(int Wer, Bekanntheit Stufe) : Meldung;
 /// <summary>Der Spieler hat aufgehört oder ist tot, der Rückblick auf seine Karriere liegt bereit (P22).</summary>
 public sealed record KarriereVorbei(int Wer) : Meldung;
 public sealed record KarriereGeaendert(int Wer, Karrierestand Alt, Karrierestand Neu) : Meldung;
+/// <summary>Er hat beschlossen aufzuhören. Was schon geplant ist, macht er noch mit, seine Ämter gibt er gleich ab (P291).</summary>
+public sealed record WillAufhoeren(int Wer) : Meldung;
 /// <summary>Eine Arbeit ist fertig, so viele Tage oder Abende hat sie gekostet.</summary>
 public sealed record VermarktungFertig(int Wer, Vermarktung Was, double Tage) : Meldung;
 /// <param name="Kennung">buch oder film, dahinter die Nummer der Fahrt.</param>

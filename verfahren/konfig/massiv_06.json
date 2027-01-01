@@ -299,5 +299,32 @@
   "e10a081": 4,
   "e14a082": 4,
   "e14a235": 4
- }
+ },
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3600 m, Route Südliche Ostwandrippe vom Oberen Studerjoch",
+   "linie": [
+    [
+     46.53228,
+     8.13477
+    ],
+    [
+     46.532,
+     8.13466
+    ],
+    [
+     46.53222,
+     8.13433
+    ],
+    [
+     46.5318,
+     8.13241
+    ]
+   ],
+   "breite_m": 25,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Felsrippe südlich des Hängegletschers, Serac und Steinschlag“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }

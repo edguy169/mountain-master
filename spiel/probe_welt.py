@@ -1,0 +1,58 @@
+"""Die Seiten des World Mode aus WM-SEITEN Teil D. Der Startweg ist nur für Prüfungen, im Menü bleibt der World Mode gesperrt."""
+import os
+async def auf(s,was,nach):
+    await s.g.evaluate('document.body.removeAttribute("data-steht")');s.kern.an('!karriere '+was);await s.g.wait_for_function('document.body.getAttribute("data-steht")!==null',timeout=900000)
+    for _ in range(20):
+        if await s.g.evaluate('document.body.getAttribute("data-steht")')!='karriere_frage':break
+        await s.klick(merk='schliessen')
+    if nach:await s.steht(nach)
+async def spaeter(s):
+    for _ in range(9):
+        if not await s.g.evaluate('!!document.querySelector(".karrierefrage")'):return
+        await s.klick(merk='schliessen')
+async def zeig(s,seite):
+    await s.g.evaluate('document.body.removeAttribute("data-steht")');s.kern.an('!karriere seite '+seite);await s.steht(seite);await spaeter(s)
+async def wm_entwurf(neu,ok,ordner):
+    """Schnell nur ansehen: MM_SEITEN=karriere_x,karriere_y und MM_LAGE=leben 1973"""
+    s=await neu(1600,900);await auf(s,os.environ.get('MM_LAGE','leben 1973'),None)
+    for n in os.environ.get('MM_SEITEN','karriere_ausruestung').split(','):
+        n,*k=n.split('+');await zeig(s,n)
+        for m in k:await s.klick(merk=m);await spaeter(s)
+        await s.pruefe(n)
+        if await s.g.evaluate('!!document.querySelector(".foto")'):
+            try:await s.g.wait_for_function('!!document.querySelector(".foto img")',timeout=90000)
+            except Exception:print('     kein Foto')
+        await s.foto('_'.join([n]+k)+'.jpg')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:5]))
+async def wm_welt(neu,ok,ordner):
+    """Alle Seiten aus Teil D über die echten Knöpfe, in beiden Sprachen und Größen. Ein Bild je Seite in groß auf Englisch, der Rest in pruefung/."""
+    from probe_ablauf import sprache
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS+'/pruefung',exist_ok=True)
+    for deutsch,w,h in((False,1920,1080),(True,1280,720),(True,1920,1080),(False,1280,720)):
+        s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}';H='karriere_'
+        async def bild(name):
+            if await g.evaluate('!!document.querySelector(".foto")'):
+                try:await g.wait_for_function('[...document.querySelectorAll(".foto")].every(f=>f.querySelector("img"))',timeout=90000)
+                except Exception:print('     kein Foto auf '+name)
+            await g.wait_for_timeout(120);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch and w==1920 else f'pruefung/wm_{name}_{wie}.jpg')
+        async def k(merk,nach=None):await s.klick(merk=merk,nach=nach and H+nach);await g.wait_for_timeout(60);await spaeter(s)
+        async def erster(css):await g.locator(css).first.click();await g.wait_for_timeout(250)
+        async def zurueck(nach):await k('zurueck',nach)
+        await auf(s,'leben 1973',H+'zuhause');await bild('home')
+        await k('kzu_woche','woche');await k('kfeld3_0');await k('kw1');await bild('week');await k('kteilen');await k('kbehalten');await k('keinzeln');await bild('week_one_day');await zurueck('zuhause')
+        await k('kzu_kalender','kalender');await bild('calendar');await zurueck('zuhause')
+        await k('kzu_post','post');brief='.b-liste .hin';await erster(brief);await bild('mail');await k('knur_angebot');await erster(brief);await bild('mail_offer');await k('knur_antwort');await erster(brief);await bild('mail_answer');await k('knur_einladung');await erster(brief);await k('kantwort1');ok(await g.locator('.b-brief').count()==0,f'{wie}: die Einladung ist beantwortet');await zurueck('zuhause')
+        await k('kzu_tagebuch','tagebuch');await bild('diary_book');await zurueck('zuhause')
+        await k('kzu_ausruestung','ausruestung');await k('kteil_helm');await bild('gear');await k('kwo_lager');await bild('gear_stored');await k('kwo_dabei');await bild('gear_with_you');await zurueck('zuhause')
+        await k('kzu_wohnung','wohnung');await bild('flat');await k('kort0');await bild('moving');await zurueck('zuhause')
+        await k('kzu_arbeit','arbeit');await bild('work');await k('kkredit','kredit');await bild('loan');await k('schliessen');await k('kbuecher','buecher');await bild('books')
+        await g.locator('.weltblatt .b-moeglich .tinte:not([disabled]) >> nth=1').click();await g.wait_for_timeout(250);await bild('books_deal');await k('schliessen');await bild('work_deal');await zurueck('zuhause')
+        await k('kzu_familie','familie');await bild('family');await zurueck('zuhause')
+        await k('nav'+H+'welt','welt');await bild('world');await k('knur_freunde');await bild('world_friends');await k('knur_alle');await g.fill('.suche','Eiger');await g.wait_for_timeout(700);await bild('world_search');await erster('.b-gegend .hin');await s.steht(H+'berg');await bild('mountain');await k('kblatt_touren');await bild('mountain_climbs');await k('kblatt_zeitung');await bild('mountain_news');await zurueck('welt')
+        await g.fill('.suche','');await g.wait_for_timeout(700);await k('kzur_zeitung','zeitung');await bild('news');await g.locator('.wort').first.click();await g.wait_for_timeout(400);ok(await g.evaluate('document.body.getAttribute("data-steht")') in(H+'berg',H+'person'),f'{wie}: ein Name in der Zeitung führt weiter')
+        await k('nav'+H+'person','person');await k('halle','halle');await bild('hall_of_fame');await erster('.b-liste .reihe:nth-child(6) .hin');await bild('hall_of_fame_early');await zurueck('person');await k('mentor','mentor');await bild('mentors');await zurueck('person')
+        await k('nav'+H+'vorhaben','vorhaben');await bild('planning');await k('kgenehmigung','genehmigung');await bild('permits');await zurueck('vorhaben');await k('kverein','verein');await bild('clubs');await zurueck('vorhaben')
+        await erster('.b-geplant .reihe .klein');await s.steht(H+'fahrt');await k('kleiten','leiten');await bild('lead');await k('kfragen');await bild('lead_ask');await zurueck('fahrt');await zurueck('vorhaben')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
+WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt)]

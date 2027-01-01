@@ -31,8 +31,9 @@ try { A = baueBerg({
   bewegt: steuere, grob: PROBE > 0, anteil: a => { teil = a; melde(); }, routen: r => { umriss = r; melde(); }
 }); } catch (e) {
   // Ohne WebGL geht die Ansicht gar nicht. Die Seiten gehen trotzdem, dort steht, woran es liegt
-  window.Berg3D = { stelle: () => h('div', '.kartelaedt', null, [h('strong', '', null, t('seite.alle_3d_kaputt')), h('p', '', null, t('seite.alle_3d_grund_grafik'))]), verlassen() { }, ansicht: null };
+  window.Berg3D = { foto: () => Promise.resolve(null), stelle: () => h('div', '.kartelaedt', null, [h('strong', '', null, t('seite.alle_3d_kaputt')), h('p', '', null, t('seite.alle_3d_grund_grafik'))]), verlassen() { }, ansicht: null };
   if (document.querySelector('.berg3d-wartet')) Bruecke.senden(document.body.getAttribute('data-steht'), 'start_fragen');
+window.dispatchEvent(new Event('berg3d-da'));
   throw e;
 }
 
@@ -69,8 +70,8 @@ function melde() {
 }
 
 /** Solange der Kern noch rechnet, zeigt die Ansicht schon den nackten Berg und lädt sein Gelände. Farben und Linien kommen mit dem Wissen. */
-function vorschau(ziel, route) {
-  const r = A.S.routen, l = r.filter(x => x.id === route), alle = l.length ? l : r.filter(x => x.ziel === ziel && x.wand);
+function vorschau(ziel, route, felder) {
+  const r = A.S.routen, l = r.filter(x => x.id === route), alle = l.length ? l : r.filter(x => x.ziel === ziel && x.wand), eigen = !l.length && felder && felder.length > 1;
   A.S.still = true;
   A.stift(false);
   A.zustand(0);
@@ -78,9 +79,9 @@ function vorschau(ziel, route) {
   A.hell(true);
   A.sonne(50, 200, 6);
   A.schilder([]);
-  A.zeig(l.length ? { linien: [{ art: 'weg', route: l[0] }] } : {});      // die Linie ist schon da, bevor alles fein geladen ist
+  A.zeig(l.length ? { linien: [{ art: 'weg', route: l[0] }] } : eigen ? { linien: [{ art: 'weg', felder }] } : {});      // die Linie ist schon da, bevor alles fein geladen ist
   A.ich(null);
-  A.blickAuf((alle.length ? alle : r.filter(x => x.ziel === ziel)).flatMap(x => x.felder), 0);
+  A.blickAuf(eigen ? felder : (alle.length ? alle : r.filter(x => x.ziel === ziel)).flatMap(x => x.felder), 0);
   A.an(true);
 }
 
@@ -207,7 +208,29 @@ Bruecke.auf(KANAL, 'feld', d => {
   karte.append(h('div', '.kopfzeile', null, [h('strong', '', null, t('seite.alle_3d_feld')), h('span', '', null, d.quelle)]), ...d.zeilen.map(z => h('div', '.paar', null, [h('span', '.name', null, z.name), h('span', z.art ? '.wert.art-' + z.art : '.wert', null, z.wert)])));
 });
 
+/* Das aufgeklebte Foto (Merkliste 55): dieselbe Ansicht, einmal still für sich gezeichnet, nur der Berg und die Linie. Jedes Bild gibt es einmal, solange das Spiel offen ist. */
+const fotos = new Map(), kammer = h('div', '.fotokammer', { 'aria-hidden': 'true' });
+let reihe = Promise.resolve();
+async function knipse(f) {
+  if (seite) return null;                       // gerade sieht sich jemand den Berg an, dann beim nächsten Mal
+  document.body.append(kammer); kammer.append(kasten);
+  if (ordner !== f.ordner || !geladen) await lade(f.ordner, f.ziel, f.route, f.nebenan); else vorschau(f.ziel, f.route, f.felder);
+  if (!geladen || seite || ordner !== f.ordner) return null;
+  vorschau(f.ziel, f.route, f.felder); await A.fertig(200);
+  if (seite || ordner !== f.ordner) return null;
+  const c = document.createElement('canvas'); c.width = gl.width; c.height = gl.height; const x = c.getContext('2d'); x.drawImage(gl, 0, 0); x.drawImage(ebene, 0, 0, c.width, c.height);
+  A.an(false); return c.toDataURL('image/jpeg', .88);
+}
+/** Verspricht das Foto zu dieser Route als Bildadresse, null, wenn es keins gibt. */
+function foto(f) {
+  if (!f.ordner) return Promise.resolve(null);
+  const k = [f.ordner, f.ziel, f.route, f.felder.join()].join('|');
+  if (!fotos.has(k)) fotos.set(k, reihe = reihe.then(() => knipse(f)).catch(e => { console.error(e); return null; }).then(u => { if (!u) fotos.delete(k); return u; }));
+  return fotos.get(k);
+}
+
 window.Berg3D = {
+  foto,
   /** Stellt die Ansicht auf diese Seite. ecke ist, was rechts in der Legende steht. */
   stelle(name, ecke) {
     rechts = ecke;
@@ -230,3 +253,4 @@ window.Berg3D = {
   ansicht: A
 };
 if (document.querySelector('.berg3d-wartet')) Bruecke.senden(document.body.getAttribute('data-steht'), 'start_fragen');
+window.dispatchEvent(new Event('berg3d-da'));

@@ -34,12 +34,12 @@ public sealed partial class Spielkern
     private double Hoechstes(Func<Wert.Bisher, bool> schon) { var g = Gelaende!; var buch = Tourwertung.Buch; double h = 0; for (int o = 0; o < g.Orte.Count; o++) if (g.Orte[o].Art == "gipfel" && buch.Gipfel(o) is { Hoehe: >= 7000 } b && b.Hoehe > h && schon(buch.AmBerg(o))) h = b.Hoehe; return h; }
 
     /// <summary>Der Gipfel, an dem die Linie endet, -1, wenn sie in der Wand aufhört.</summary>
-    private int GipfelAuf(Linie linie) => Gelaende!.OrteAmFeld(linie.Ziel).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
+    private int GipfelAuf(Linie linie) => ObenVon(linie);
 
     /// <summary>Rivalen, Zuschauer und der Block im Kopf, für die Expedition des Spielers und für jedes andere Team mit Lagern.</summary>
     private Expedition MitUmstaenden(Expedition x)
     {
-        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; return x;
+        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; x.Umplanen = Umplanen; return x;
     }
     private Linie? LinieVon(Expedition x) => TeamVon(x) is { Linie: { } l } && !ReferenceEquals(x, Expedition) ? l : _expeditionslinie;
     private Expeditionskarte? KarteVon(Expedition x) => TeamVon(x) is { Karte: { } k } && !ReferenceEquals(x, Expedition) ? k : _expeditionskarte;

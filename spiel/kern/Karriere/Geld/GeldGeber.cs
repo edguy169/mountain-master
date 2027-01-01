@@ -161,7 +161,7 @@ public sealed partial class Geldthema
             }
             foreach (var v in _vertraege.Values.ToArray()) if (!v.Angebot) NeuesJahr(v, jahr);
         }
-        var kandidaten = new List<(int Wer, double Ansehen, double Ruhm)>();
+        var kandidaten = new List<(int Wer, double Ansehen, double Ruhm)>(); var nahm = new Dictionary<string, int>(StringComparer.Ordinal);
         int abAnsehen = R.D.GetProperty("foerderer").GetProperty("talente_ab").GetInt32(), abRuhm = R.D.GetProperty("firma").GetProperty("extern").GetProperty("ab_ruhm").GetInt32();
         foreach (var p in K.Bestand.Lebende)
         {
@@ -169,11 +169,26 @@ public sealed partial class Geldthema
             if ((a >= abAnsehen || r >= abRuhm) && K.Ruhm.Stand(p.Nummer) != Karrierestand.Rente && !ImKader(p.Nummer)) kandidaten.Add((p.Nummer, a, r));
         }
         var frei = R.Geber.Where(g => g.FuerLeute && g.Gibt(jahr)).ToDictionary(g => g.Id, g => Plaetze(g));
-        foreach (var v in _vertraege.Values) frei[v.Geber]--;
+        foreach (var v in _vertraege.Values) if (!_laeuftAus.ContainsKey(v.Nr)) frei[v.Geber]--;
         // Der mit dem höchsten Ansehen sucht zuerst aus, denn jeder will ihn (P146). Erst die Firmen, dann weiß der Förderer, ob schon zwei ein Fixum zahlen
-        foreach (var (wer, _, ruhm) in kandidaten.OrderByDescending(x => x.Ruhm).ThenBy(x => x.Wer)) if (ruhm >= abRuhm) SuchtFirma(wer, frei, true);
-        foreach (var (wer, ansehen, _) in kandidaten.OrderByDescending(x => x.Ansehen).ThenBy(x => x.Wer)) { if (R.Szenestufe(ansehen) is not null) SuchtFirma(wer, frei, false); SuchtFoerderer(wer, ansehen, frei); }
+        foreach (var (wer, _, ruhm) in kandidaten.OrderByDescending(x => x.Ruhm).ThenBy(x => x.Wer)) if (ruhm >= abRuhm) Dran(wer, true);
+        foreach (var (wer, ansehen, _) in kandidaten.OrderByDescending(x => x.Ansehen).ThenBy(x => x.Wer)) { if (R.Szenestufe(ansehen) is not null) Dran(wer, false); SuchtFoerderer(wer, ansehen, frei); }
+        foreach (int nr in _laeuftAus.Keys.ToArray()) if (_vertraege.TryGetValue(nr, out var v)) Verhandelt(v); _laeuftAus.Clear();
+
+        // Wer schon bei einer Firma ist, bleibt dort, solange noch ein Platz frei ist. Haben ihn andere mit mehr Ansehen genommen, sieht er sich nach einer anderen Firma um
+        void Dran(int wer, bool ext)
+        {
+            if (VertraegeVon(wer).FirstOrDefault(v => _laeuftAus.ContainsKey(v.Nr) && (ext ? Extern(R.Gib(v.Geber)) : Szene(R.Gib(v.Geber)))) is { } alt && Verhandelt(alt)) return;
+            int vorher = _naechsterVertrag; SuchtFirma(wer, frei, ext); if (_naechsterVertrag > vorher) nahm[_vertraege[vorher].Geber] = wer;
+        }
+        bool Verhandelt(Vertrag v)
+        {
+            _laeuftAus.Remove(v.Nr, out int schon); var g = R.Gib(v.Geber); if (frei.GetValueOrDefault(g.Id) <= 0) { Beende(v, "platz_vergeben", nahm.GetValueOrDefault(g.Id)); return false; }
+            frei[g.Id]--; nahm[g.Id] = v.Wer; var alt = (v.Fixum, v.Beitrag); Firmensumme(v, g); v.Rest = Math.Max(0, v.Rest - schon); Biete(v, Laufzeit(v.Wer, g)!.Value, alt); return true;
+        }
     }
+    /// <summary>Verträge mit Firmen, die gerade auslaufen, und wie viel vom neuen Beitrag schon verplant ist. Nur während der Januar gerechnet wird.</summary>
+    private readonly SortedDictionary<int, int> _laeuftAus = new();
 
     private int Plaetze(Geberangabe g) => g.Art != "firma" ? R.D.GetProperty("foerderer").GetProperty(g.Groesse).GetProperty("leute").GetInt32()
         : g.Groesse == "extern" ? R.D.GetProperty("firma").GetProperty("extern").GetProperty("leute").GetInt32() : R.D.GetProperty("firma").GetProperty("szene_leute").GetInt32();
@@ -311,9 +326,9 @@ public sealed partial class Geldthema
         if (_vertragVon.TryGetValue(v.Wer, out var l)) { l.Remove(v); if (l.Count == 0) _vertragVon.Remove(v.Wer); }
     }
 
-    private void Beende(Vertrag v, string grund)
+    private void Beende(Vertrag v, string grund, int wer = 0)
     {
-        var g = R.Gib(v.Geber); if (IstSpieler(v.Wer) && K.SpielerLebt) VertragVorbei(g, grund);
+        var g = R.Gib(v.Geber); if (IstSpieler(v.Wer) && K.SpielerLebt) VertragVorbei(g, grund, wer);
         Weg(v);
         Melde(new VertragBeendet(v.Wer, g.Geberart, g.Name));
         if (_geld.Finde(v.Wer) is { } s) Rechne(v.Wer, s);
@@ -354,11 +369,8 @@ public sealed partial class Geldthema
         else if (v.Bis is { } bis && bis < K.Heute)
         {
             // Danach wird neu verhandelt, mit dem Ansehen oder Ruhm von heute, oder es ist Schluss
-            if (lange || Laufzeit(v.Wer, g) is not { } neu || !IstSpieler(v.Wer) && !Unterschreibt(v.Wer, Geberart.Firma)) { Beende(v, lange ? "nichts_passendes" : "zu_unbekannt"); return; }
-            var alt = (v.Fixum, v.Beitrag); Firmensumme(v, g);
-            v.Rest = Math.Max(0, v.Rest - schon);
-            Biete(v, neu, alt);
-            return;
+            if (lange || Laufzeit(v.Wer, g) is null || !IstSpieler(v.Wer) && !Unterschreibt(v.Wer, Geberart.Firma)) { Beende(v, lange ? "nichts_passendes" : "zu_unbekannt"); return; }
+            _laeuftAus[v.Nr] = schon; return;      // den Platz bekommt, wer jetzt am meisten Ansehen hat, siehe GeberJahr
         }
         Stellt(v);
         Rechne(v.Wer, _geld[v.Wer]);
@@ -381,7 +393,7 @@ public sealed partial class Geldthema
                 t ??= Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false);
                 if (!ZaehltFuer(v, t.Value)) continue;
                 k.Topf.Add(new Zuschuss { Geber = id, Betrag = da, Rest = da, Wer = w });
-                if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = 0;
+                if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = Math.Max(0, v.Rest - da);
             }
         }
     }

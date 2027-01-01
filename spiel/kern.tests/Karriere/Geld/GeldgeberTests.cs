@@ -74,6 +74,43 @@ public static class GeldgeberTests
         Ist.Wahr(p.G.Vertraege(jung).Count == 0, "mit 26 ist bei Talenten Schluss");
     }
 
+    /// <summary>Läuft ein Vertrag mit einer Firma aus, wird der Platz neu vergeben. Wer drin war, behält ihn nur, wenn ihn niemand mit mehr Ansehen nimmt. Bei Firmen von außerhalb zählt der Ruhm (P157).</summary>
+    [Pruefung]
+    public static void Laeuft_ein_Vertrag_aus_bekommt_den_Platz_wer_am_meisten_Ansehen_hat()
+    {
+        var p = Neu(spieler: true, leute: 10); p.Bis(1970, 6, 1); p.G.BeginneMit(p.Ich, "TEACHER", 5000); var leute = Enumerable.Range(0, 60).Select(_ => p.Dazu("TEACHER", alter: 28, zuege: "Mag Himalaya")).ToList(); int behalten = 0, verloren = 0, anderswo = 0;
+        var firma = p.G.R.Geber.Where(g => g.Art == "firma").ToDictionary(g => g.Id); Dictionary<int, Vertragsangabe[]> Alle() => leute.Append(p.Ich).ToDictionary(w => w, w => p.G.Vertraege(w).Where(v => v.Art == Geberart.Firma).ToArray());
+        for (int jahr = 1971; jahr < 1982; jahr++)
+        {
+            for (int i = 0; i < leute.Count; i++) { p.Ansehen[leute[i]] = 1500 + i * 50 + (i * 37 + jahr * 23) % 61 * 15; p.Ruhm[leute[i]] = 1000 + i * 60 + (i * 29 + jahr * 17) % 61 * 18; }
+            foreach (object v in Fix11.Innen.Feld<System.Collections.IDictionary>(p.G, "_vertraege").Values) { Fix11.Innen.Setze(v, "Passte", true); Fix11.Innen.Setze(v, "Tage", 60.0); }
+            var vorher = Alle(); p.Bis(jahr, 1, 3); var jetzt = Alle();
+            foreach (int wer in leute) foreach (var alt in vorher[wer].Where(v => v.Bis is { } b && b.Year < jahr))
+            {
+                double Wert(int w) => firma[alt.Geber].Groesse == "extern" ? p.Ruhm[w] : p.Ansehen[w]; if (jetzt[wer].Any(v => v.Nr == alt.Nr)) { behalten++; continue; } if (firma[alt.Geber].Groesse == "extern" && p.Ruhm[wer] < 2000) continue;       // dafür ist er nicht mehr bekannt genug
+                verloren++; if (jetzt[wer].Any(v => v.Von.Year == jahr && v.Geber != alt.Geber)) anderswo++; var drin = leute.Where(w => jetzt[w].Any(v => v.Geber == alt.Geber && (v.Von.Year == jahr || vorher[w].Any(x => x.Nr == v.Nr && x.Bis is { } b && b.Year < jahr)))).ToArray(); Ist.Wahr(drin.Length > 0 && drin.All(w => Wert(w) >= Wert(wer)), $"{jahr} {alt.Name}: nur wer mehr zählt, nimmt ihm den Platz, {Wert(wer)} gegen {string.Join(" ", drin.Select(Wert))}");
+            }
+            foreach (var g in jetzt.Values.SelectMany(v => v).GroupBy(v => v.Geber)) Ist.Wahr(g.Count() <= (int)Fix11.Innen.Rufe(p.G, "Plaetze", firma[g.Key])!, g.Key + " hat nicht mehr Leute als Plätze"); p.Bis(jahr, 12, 20);
+        }
+        Console.WriteLine($"  {behalten} behalten ihren Platz, {verloren} verlieren ihn, {anderswo} davon finden gleich eine andere Firma"); Ist.Wahr(behalten > 5 && verloren > 5 && anderswo > 0, "alles kommt vor");
+    }
+
+    /// <summary>Für den Spieler gilt dasselbe, und er erfährt, wer den Platz jetzt hat.</summary>
+    [Pruefung]
+    public static void Verliert_der_Spieler_seinen_Platz_bei_einer_Firma_erfaehrt_er_an_wen()
+    {
+        foreach (bool bester in new[] { true, false })
+        {
+            var p = Neu(spieler: true, leute: 10, alter: 25); p.Bis(1970, 6, 1); p.G.BeginneMit(p.Ich, "TEACHER", 5000); var leute = Enumerable.Range(0, 60).Select(_ => p.Dazu("TEACHER", alter: 28, zuege: "Mag Himalaya")).ToList(); foreach (int w in leute) p.Ansehen[w] = 2000 + w % 40; p.Bis(1971, 1, 5);
+            // Er steht bei einer Firma, die sonst voll ist, und sein Vertrag läuft dieses Jahr aus
+            var alle = Fix11.Innen.Feld<System.Collections.IDictionary>(p.G, "_vertraege"); object v = alle.Values.Cast<object>().First(x => p.G.R.Geber.Single(g => g.Id == Fix11.Innen.Feld<string>(x, "Geber")) is { Art: "firma", Groesse: not ("extern" or "bigwall") }); int nr = Fix11.Innen.Feld<int>(v, "Nr"), war = Fix11.Innen.Feld<int>(v, "Wer"); string geber = Fix11.Innen.Feld<string>(v, "Geber");
+            var von = Fix11.Innen.Feld<System.Collections.IDictionary>(p.G, "_vertragVon"); var liste = (System.Collections.IList)von[war]!; liste.Remove(v); var meine = (System.Collections.IList)Activator.CreateInstance(liste.GetType())!; meine.Add(v); von[p.Ich] = meine; Fix11.Innen.Setze(v, "Wer", p.Ich); Fix11.Innen.Setze(v, "Bis", new DateOnly(1971, 12, 31)); p.Ansehen[p.Ich] = bester ? 4000 : 1200; p.Bis(1971, 12, 20); Fix11.Innen.Setze(v, "Passte", true); Fix11.Innen.Setze(v, "Tage", 60.0);
+            var n = Karrierewelt.Laden(p.K.Kern, System.Text.Json.Nodes.JsonNode.Parse(Weltprobe.Stand(p.K))!.AsObject(), p.Wahl()); p.Tagebuch.Clear(); p.Bis(1972, 1, 5); var weg = p.Tagebuch.Where(t => t.Schluessel == "karriere_geld.er_vertrag_platz_vergeben").ToArray(); foreach (var w in new[] { p.K, n }) { Weltprobe.Laufe(w, p.K.Heute); foreach (var q in w.Fragen.Offen.Where(q => q.Art == "geld/verlaengern").ToArray()) w.Fragen.Beantworte(q.Nr, 0); } Ist.Gleich(bester, p.G.Vertraege(p.Ich).Any(x => x.Nr == nr), bester ? "der mit dem höchsten Ansehen behält ihn: " + string.Join(", ", p.Tagebuch.Select(t => t.Schluessel).Concat(p.K.Fragen.Offen.Select(q => q.Art))) : "zweitausend zählen mehr als zwölfhundert"); Ist.Gleich(bester ? 0 : 1, weg.Length, "er erfährt es einmal");
+            if (!bester) { string wer = weg[0].Werte["wer"]; Ist.Wahr(leute.Any(w => p.K.Bestand[w].Name == wer && p.G.Vertraege(w).Any(x => x.Geber == geber)), $"den Platz hat jetzt {wer}"); }
+            Ist.Gleich(Weltprobe.Stand(p.K), Weltprobe.Stand(n), "nach dem Laden geht es genauso aus");
+        }
+    }
+
     [Pruefung]
     public static void Kein_Geldgeber_hat_zu_viele_Leute()
     {
@@ -195,7 +232,7 @@ public static class GeldgeberTests
         Ist.Wahr(nr > 0, "verkauft");
         p.K.Verteiler.Hoere("test", (VertragGeschlossen m) => vor = m.Betrag);
         p.Bis(1966, 9, 1);
-        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach drei Jahren zahlt er alles zurück");
+        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag is < 0 and > -5000), "nach drei Jahren zahlt er zurück, was der Verlag nach der Tour noch nicht wiederhatte");
         p.G.BeginneMit(p.Ich, "DOCTOR", 80000);
         var g = Fahrt(p, T(1967, 6, 1), p.Ich);
         Ist.Wahr(p.G.Bietet(p.Ich, g.Nr, Medium.Buch) is { Erwartet: 10000 }, "danach zählt nur noch der Name");
@@ -255,8 +292,8 @@ public static class GeldgeberTests
         for (int i = 1; i < 20 && nr == 0; i++) if (p.G.BitteUmAufschub(i)) nr = i;
         Ist.Wahr(nr > 0 && !p.G.BitteUmAufschub(nr), "Aufschub gibt es einmal");
         p.Bis(1967, 12, 1);
-        Ist.Wahr(!p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach drei Jahren muss er noch nichts zurückzahlen");
+        Ist.Wahr(!p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag < 0), "nach drei Jahren muss er noch nichts zurückzahlen");
         p.Bis(1968, 9, 1);
-        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag <= -5000), "nach vier schon");
+        Ist.Wahr(p.G.Buchungen(p.Ich).Any(b => b.Was == "Sonstiges" && b.Betrag is < 0 and > -5000), "nach vier schon");
     }
 }

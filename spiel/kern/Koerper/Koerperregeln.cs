@@ -382,7 +382,7 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>So viele Jahre älter machen Dauerschäden den Körper, je 0,3 und höchstens 3 (§ 10.6).</summary>
-    private double DauerJahre(Koerper k) => Math.Min(_dauerJahreBis, _dauerJahre * k._dauer.Count);
+    private double DauerJahre(Koerper k) => Math.Min(_dauerJahreBis, _dauerJahre * k.DauerZahl);
 
     /// <summary>Merkt sich das Alter, wenn es zählt. Geschieht von selbst an jedem Tagesende und zu Beginn einer Tour.</summary>
     private static void Altert(Koerper k, DateOnly tag) => k.Alt = k.Wer.Alter(tag) is var a and > AltAb ? a : 0;

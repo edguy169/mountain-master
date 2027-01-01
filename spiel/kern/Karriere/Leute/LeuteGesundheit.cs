@@ -1,4 +1,5 @@
 using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Karriere.Leute;
 
@@ -13,18 +14,28 @@ public sealed partial class Leutethema
         Faellig("leute/gesund", v => { if (_krank.Finde(v.Wer) is { } g && g.KrankBis == Tag) WiederGesund(v.Wer, g); });
         Faellig("leute/heilt", v => Geheilt(v.Wer, (Zustandsart)v.Zahl));
         Faellig("leute/herz", v => HerzOderSchlaganfall(v.Wer, (Zustandsart)v.Zahl));
+        Faellig("leute/verschleiss", v => VerschleissKommt(v.Wer, (int)v.Zahl));
         Faellig("leute/tod", v => StirbtImAlter(v.Wer));
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
-        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); });
+        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); if (m.Fahrt.Leute.Contains(K.Spieler)) SagtWasIhmFehlt(); });
+        Auf<Verletzt>(m => { if (m.Wer == K.Spieler && K.Fahrten.Laufende(m.Wer) is null) SagtWasIhmFehlt(); });
+    }
+
+    /// <summary>Zuhause erfährt der Spieler, was ihm fehlt und wie lange er nicht klettern kann (REDWM 24). Am Berg sagt es ihm sein Körper.</summary>
+    private void SagtWasIhmFehlt()
+    {
+        if (!K.SpielerLebt || KrankBis(K.Spieler) is not { } bis || _krank.Finde(K.Spieler) is not { Leiden.Count: > 0 } g) return; var l = g.Leiden.OrderByDescending(x => x.Bis).ThenByDescending(x => x.Stufe).First(); string tag = bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
+        var text = l.Art switch { Zustandsart.Herzinfarkt => TextRef.Von("karriere_leute.krank_herz", ("bis", tag)), Zustandsart.Schlaganfall => TextRef.Von("karriere_leute.krank_schlag", ("bis", tag)), _ => TextRef.Von("karriere_leute.krank", ("was", "@" + Koerpertexte.Schluessel(l.Art)), ("bis", tag)) };
+        K.Beziehungen.Notiere(0, text); if (l.Stufe >= Stufe.Schwer) K.Halte(Anhaltegrund.UnfallBeiFreunden, 0, text);
     }
 
     private Gesundheit Krank(int wer) { if (_krank.Finde(wer) is { } g) return g; return _krank[wer] = new Gesundheit(); }
     private void Raeume(int wer) { if (_krank.Finde(wer) is { } g && g.Trauer > 0 && Trauer(wer) <= 0) g.Trauer = 0; if (_krank.Finde(wer) is { } h && h.Leer(Tag)) _krank.Entferne(wer); }
 
     public DateOnly? KrankBis(int wer) => _krank.Finde(wer) is { } g && g.KrankBis > Tag ? DateOnly.FromDayNumber(g.KrankBis) : null;
-    public IReadOnlyList<Dauerschaden> Dauerschaeden(int wer) => _krank.Finde(wer)?.Dauer.ToArray() ?? Array.Empty<Dauerschaden>();
+    public IReadOnlyList<Dauerschaden> Dauerschaeden(int wer) => (_krank.Finde(wer)?.Dauer ?? Enumerable.Empty<Dauerschaden>()).Concat(Wer(wer).Verschleiss).ToArray();
     public bool HatteSchlaganfall(int wer) => _krank.Finde(wer)?.Schlaganfall ?? false;
 
     /// <summary>Losgehen darf man jederzeit, wenn man es riskieren will (P121). Nur aus dem Krankenhaus kommt man nicht heraus. Das gilt für den Spieler, die anderen warten.</summary>
@@ -65,7 +76,7 @@ public sealed partial class Leutethema
     private void VomBergVerletzt(int wer, Zustandsart art, Stufe stufe, int tage)
     {
         if (!K.Bestand.Lebt(wer) || tage <= 0 || stufe == Stufe.Keine) return;
-        var g = Krank(wer);
+        var g = Krank(wer); K.Kern.Anlage.Verschleiss.MerkeVerletzung(Wer(wer), art, stufe);
         int i = g.Leiden.FindIndex(l => l.Art == art);
         if (i >= 0 && g.Leiden[i].Stufe >= stufe && g.Leiden[i].Bis >= Tag + tage) return;
         if (i >= 0) g.Leiden.RemoveAt(i);
@@ -86,7 +97,7 @@ public sealed partial class Leutethema
         {
             var bleibt = art switch { Zustandsart.Herzinfarkt => new Dauerschaden(art, l.Stufe), Zustandsart.Schlaganfall => new(Zustandsart.Gehirnerschuetterung, Stufe.Mittel), _ => new(art, Koerperlich.WasBleibt(art, l.Stufe)) };
             if (art == Zustandsart.Herzinfarkt) g.Herzschaden = true; else g.Dauer.Add(bleibt);
-            Melde(new SchadenGeblieben(wer, bleibt.Art, bleibt.Stufe));
+            Melde(new SchadenGeblieben(wer, bleibt.Art, bleibt.Stufe)); if (wer == K.Spieler && K.SpielerLebt) K.Beziehungen.Notiere(0, TextRef.Von("karriere_leute.bleibt_zurueck", ("was", "@" + Koerpertexte.Schluessel(bleibt.Art))));
         }
         Raeume(wer);
     }
@@ -126,6 +137,11 @@ public sealed partial class Leutethema
         if (_krank.Finde(wer) is null && k.Alter(K.Heute) <= 32) return Math.Max(0, k[f] - FehltForm(wer, f));
         return KoerperFuerTour(wer).Koennen(f);
     }
+    public double Koennen(int wer, Faehigkeit f, double schwer)
+    {
+        var k = Wer(wer); if (_krank.Finde(wer) is null && k.Alter(K.Heute) <= 32) return Math.Max(0, k[f] - FehltForm(wer, f)); return KoerperFuerTour(wer).Koennen(f, schwer);
+    }
+    public double MitAlter(int wer, Faehigkeit f) => Koerperlich.MitAlter(Wer(wer), f, K.Heute);
 
     public void VomBerg(int wer, Koerper koerper, string ziel = "", double trauer = 0)
     {
@@ -162,7 +178,20 @@ public sealed partial class Leutethema
         double infarkt = Koerperlich.InfarktJeTag(k, K.Heute) * 365, schlag = Koerperlich.SchlaganfallJeTag(k, K.Heute, 0) * 365;
         if (Wuerfel.Random() < infarkt) Merke(ImJahr(), "leute/herz", wer, (int)Zustandsart.Herzinfarkt);
         if (Wuerfel.Random() < schlag) Merke(ImJahr(), "leute/herz", wer, (int)Zustandsart.Schlaganfall);
-        if (Wuerfel.Random() < R.Sterbechance(alter, k.Wer.Frau, g?.Infarkt ?? false, g?.Schlaganfall ?? false, (g?.Dauer.Count ?? 0) + (g?.Herzschaden == true ? 1 : 0))) Merke(ImJahr(), "leute/tod", wer);
+        if (Wuerfel.Random() < R.Sterbechance(alter, k.Wer.Frau, g?.Infarkt ?? false, g?.Schlaganfall ?? false, (g?.Dauer.Count ?? 0) + k.Wer.Verschleiss.Count + (g?.Herzschaden == true ? 1 : 0))) Merke(ImJahr(), "leute/tod", wer);
+    }
+    // ---- Verschleiß (Auftrag ALTER) --------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Sein Leben lang derselbe Wurf, je Lebensjahr eine Stelle. So steht nichts davon im Spielstand, und nach dem Laden kommt dasselbe.</summary>
+    private FesterWurf Verschleisswurf(int wer) => new($"{K.Saat}|verschleiss|{wer}");
+    /// <summary>Wer mit über 50 in die Welt kommt, hat schon ein Leben hinter sich.</summary>
+    private void VerschleissVonFrueher(Kletterer k) { if (k.Alter(K.Heute) is var a && a > K.Kern.Anlage.Verschleiss.Ab && k.Verschleisswurf is null && k.Verschleiss.Count == 0) K.Kern.Anlage.Verschleiss.BisHeute(k, a, Verschleisswurf(k.Nummer)); }
+    /// <summary>Einmal im Jahr am Geburtstag. Trifft es ihn, kommt es an irgendeinem Tag in diesem Lebensjahr.</summary>
+    private void Verschleisst(int wer, int alter) { var v = K.Kern.Anlage.Verschleiss; if (alter < v.Ab || Verschleisswurf(wer) is var w && !v.Trifft(Wer(wer), alter, w[alter])) return; Merke(K.Heute.AddDays((int)(w[alter + 1000] * 364)), "leute/verschleiss", wer, alter); }
+    private void VerschleissKommt(int wer, int alter)
+    {
+        if (!K.Bestand.Lebt(wer) || K.Kern.Anlage.Verschleiss.EinJahr(Wer(wer), alter, Verschleisswurf(wer)[alter]) is not { } d) return;
+        Melde(new SchadenGeblieben(wer, d.Art, d.Stufe)); if (wer != K.Spieler) return; string wo = "karriere_leute.verschleiss_" + d.Art.ToString().ToLowerInvariant(); K.Beziehungen.Notiere(0, TextRef.Von(d.Stufe == Stufe.Leicht ? wo : wo + "_mehr"));
     }
     private DateOnly ImJahr() => K.Heute.AddDays((int)Wuerfel.RandRange(364));
 

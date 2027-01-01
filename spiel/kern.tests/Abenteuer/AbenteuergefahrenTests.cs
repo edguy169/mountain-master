@@ -16,7 +16,7 @@ public static class AbenteuergefahrenTests
     [Pruefung] public static void Jede_Gefahr_der_Karten_hat_eine_Regel()
     {
         using var k = Neu(); var g = k.Abenteuerregeln.Gefahr; int n = 0; foreach (var a in k.Abenteuerregeln.Alle) foreach (var ab in k.Abenteuerkarte(a.Ziel).Abschnitte) foreach (var x in ab.Gefahren.Where(x => x.Art is "tiere" or "menschen")) { Ist.Wahr(g.AlleWer.Contains(g.Wer(x.Text)), x.Text); n++; }
-        Ist.Wahr(n > 10, "Tiere und Menschen gibt es auf vielen Karten"); foreach (string w in new[] { "fluesse", "wildwasser", "offenes_wasser" }) Ist.Wahr(g.Wasser(w) is not null, w); foreach (string t in new[] { "lawinen", "steinschlag", "eisbruch", "steil", "eis_am_weg" }) Ist.Wahr(g.Treffer(t) is not null, t); Ist.Wahr(g.Drift(2).Von < 0 && g.Drift(2).Bis > 0, "die Drift geht vor und zurück");
+        Ist.Wahr(n > 10, "Tiere und Menschen gibt es auf vielen Karten"); foreach (string w in new[] { "fluesse", "sturzflut", "wildwasser", "offenes_wasser" }) Ist.Wahr(g.Wasser(w) is not null, w); foreach (string t in new[] { "lawinen", "steinschlag", "eisbruch", "steil", "eis_am_weg" }) Ist.Wahr(g.Treffer(t) is not null, t); Ist.Wahr(g.Drift(2).Von < 0 && g.Drift(2).Bis > 0, "die Drift geht vor und zurück");
         Ist.Gleich(2, g.SchlittenHelfer, "zwei ziehen den Schlitten"); Ist.Gleich(10, g.KamelOhneWasser, "zehn Tage ohne Wasser");
     }
 
@@ -38,6 +38,29 @@ public static class AbenteuergefahrenTests
         using var x = Neu(11); var ax = x.Abenteuerregeln.Angabe(ziel); var tx = x.BeginneAbenteuer(ziel, Abenteuerregeln.Los(ax, 2008), Abenteuerlauf.Team(x, 4, 3, 2008, true), saat: 9); while (tx.Frage?.Worum is null) { if (tx.Frage is { } f) x.BeantworteAbenteuer(f.Rat); else x.AbenteuerTag(); if (tx.Fertig) throw new PruefungFehlt("kein Fluss"); }
         using var y = Neu(99); y.Uebernehme(System.Text.Json.JsonSerializer.Deserialize<Spielstand>(System.Text.Json.JsonSerializer.Serialize(x.Speicherstand()))!); foreach (var z in new[] { x, y }) { while (z.Abenteuer!.Frage is null) z.AbenteuerTag(); Ist.Gleich("abenteuer.fluss", z.Abenteuer.Frage!.Worum, "dieselbe Frage"); z.BeantworteAbenteuer(0); for (int i = 0; i < 20 && !z.Abenteuer.Fertig; i++) if (z.Abenteuer.Frage is { } f) z.BeantworteAbenteuer(f.Rat); else z.AbenteuerTag(); }
         Ist.Gleich(x.Abenteuer!.Speichern().ToJsonString(), y.Abenteuer!.Speichern().ToJsonString(), "danach läuft es gleich weiter");
+    }
+
+    /// <summary>In der Wüste steht nur am Regentag und am Tag danach ein Fluss im Weg (Fund 53). Auf den nassen Karten bleibt er, wie er war.</summary>
+    [Pruefung] public static void Eine_Sturzflut_gibt_es_nur_nach_Regen()
+    {
+        using var k = Neu(); int n = 0, trocken = 0; var je = new List<string>();
+        foreach (string kurz in new[] { "sahara_nord_sued", "gobi", "grand_canyon" })
+        {
+            string ziel = Ziel(k, kurz); Ist.Wahr(!k.Abenteuerkarte(ziel).Abschnitte.Any(a => a.Gefahren.Any(g => g.Art == "fluesse")), kurz + ": kein Fluss, der immer fließt"); Ist.Wahr(k.Abenteuerkarte(ziel).Abschnitte.Any(a => a.Gefahren.Any(g => g.Art == "sturzflut")), kurz + ": eine Sturzflut");
+            int hier = 0; for (int i = 0; i < 60; i++)
+            {
+                var t = Abenteuerlauf.Starte(k, ziel, 6, i); int davor = n;
+                while (!t.Fertig)
+                {
+                    var tag = t.Heute; double km = t.Gruppen[0].Km; t.Tag(); bool Regen(DateOnly d) => new[] { km, t.Gruppen[0].Km }.Any(x => t.Wetter.Am(d, t.Karte.Hoehe(x)).Schritte.Any(s => s.RegenMm > 0));
+                    if (t.Ereignisse.Any(e => e.Kennung is "abenteuer.fluss" or "abenteuer.furt")) { n++; if (!Regen(tag) && !Regen(tag.AddDays(-1))) trocken++; } t.Ereignisse.Clear();
+                }
+                if (n > davor) hier++;
+            }
+            je.Add($"{kurz} {hier} von 60");
+        }
+        Console.WriteLine($"       Abenteuer mit Sturzflut: {string.Join(", ", je)}"); Ist.Gleich(0, trocken, "Wasser ohne Regen"); Ist.Wahr(n > 0, "nach Regen kommt manchmal eine");
+        Ist.Gleich(0, k.Abenteuerregeln.Gefahr.Wasser("fluesse")!.RegenTage, "ein Fluss führt immer Wasser");
     }
 
     [Pruefung] public static void Das_Packeis_treibt_vor_und_zurueck()

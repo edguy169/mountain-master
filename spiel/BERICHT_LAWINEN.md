@@ -2,7 +2,9 @@
 
 Stand 31.12.2026, Chat S4c. L1 bis L6 sind eingebaut und hochgeladen. Die Anzeige (L7) übernimmt S6 (SPIELTEST-2, Teil D), was dafür schon da ist, steht in `BRUECKE.md`. Geeicht wurde nichts.
 
-**An keinem Berg ändern sich die Toten um mehr als die Hälfte.** Am Everest sah es mit 400 Expeditionen kurz so aus (0,63 zu 0,95 von 100). Dort sterben oft mehrere auf einmal, deshalb habe ich mit 1.600 nachgemessen, dann sind es 0,74 zu 0,81. Am meisten ändert sich der Mont Blanc (plus 22 %, 0,13 zu 0,16) und die Annapurna (plus 22 %).
+**Berichtigt am 31.12.2026, abends.** Annapurna und K2 waren am selben Tag neu gebaut worden, gemessen hatte ich auf den alten Karten. Die Zahlen für beide Berge und die ersten zwei Vergleichsfälle unten sind neu. Dabei kam auch ein Fehler heraus: Wer unter dem Bruch in der Bahn stand, wurde manchmal nicht erfasst. Der ist behoben.
+
+**An keinem Berg ändern sich die Toten um mehr als die Hälfte.** Am Everest sah es mit 400 Expeditionen kurz so aus (0,63 zu 0,95 von 100). Dort sterben oft mehrere auf einmal, deshalb habe ich mit 1.600 nachgemessen, dann sind es 0,74 zu 0,81. Am meisten ändert sich der Mont Blanc (plus 22 %, 0,13 zu 0,16). An der Annapurna bleibt es gleich.
 
 ## Was jetzt anders ist
 
@@ -26,9 +28,9 @@ Dieselben Karten für beide Messungen. Everest 1.600 Expeditionen, K2, Broad Pea
 | Berg | Leute oben vorher | nachher | Tote von 100 vorher | nachher | davon durch Lawinen vorher | nachher | Wartetage wegen Wetter vorher | nachher |
 |---|---|---|---|---|---|---|---|---|
 | Everest Süd | 22 % | 22 % | 0,74 | 0,81 | rund 1 % | rund 1 % | 26 | 26 |
-| K2 Abruzzi | 41 % | 40 % | 4,5 | 4,1 | unter 3 % | 4 % | 16 | 17 |
+| K2 Abruzzi | 40 % | 40 % | 3,2 | 2,8 | unter 1 % | 1 % | 16 | 17 |
 | Broad Peak | 40 % | 42 % | 3,6 | 3,3 | 3 % | 5 % | 18 | 18 |
-| Annapurna Nord | 68 % | 64 % | 6,9 | 8,3 | 54 % | 58 % | 16 | 15 |
+| Annapurna Nord | 68 % | 64 % | 7,4 | 7,5 | 49 % | 56 % | 16 | 15 |
 | Eiger-Nordwand, Können 7 | 66 % | 67 % | 3,7 | 3,6 | keine | keine | | |
 | Mont Blanc | 55 % | 53 % | 0,13 | 0,16 | 3 % | 4 % | | |
 
@@ -61,8 +63,8 @@ So viele Lawinen kommen je 100 Tage von selbst über die Hänge auf der Route (r
 
 | Lage | Soll | Im Spiel |
 |---|---|---|
-| Fünf steigen durch einen Hang der Stufe groß auf rund 7.600 m, der Dritte löst aus | Meist bleiben ein bis zwei stehen | Mit Abstand bleiben im Mittel 2,6 stehen, einer oder zwei in 59 von 100 Fällen, alle fünf trifft es nie. Zusammen gehend trifft es alle fünf in 91, am Seil in 86 von 100 |
-| Zwölf Leute unter einem sehr großen Hang auf 6.600 m | Meist fast alle | Im Mittel 11,7 von 12 |
+| Fünf steigen durch einen Hang der Stufe groß auf rund 7.600 m, der Dritte löst aus | Meist bleiben ein bis zwei stehen | Gemessen an 34 Hängen an fünf Bergen. Mit Abstand bleiben im Mittel 2,5 stehen, einer oder zwei in 56 von 100 Fällen, alle fünf trifft es nie. Zusammen gehend trifft es alle fünf in 95, am Seil in 92 von 100 |
+| Zwölf Leute unter einem sehr großen Hang | Meist fast alle | Gemessen an 16 Hängen, die breit genug für alle zwölf sind: im Mittel 11,2 von 12, zehn oder mehr in 89 von 100 Fällen. Ist der Hang schmaler, stehen einige daneben, dann sind es 9,5 |
 | Lager mit 45 Leuten unter einem Eisabbruch, mittleres Beben | Selten, dann fast das ganze Lager | 33 von 2.000 Beben, dann alle 45 |
 | Starkes Beben, Lager bis 1 km neben den Bahnen | Manchmal, ohne Beben nie | 1,3 von 100, bei mittleren und ohne Beben nie |
 | Westflanke mit 2.400 Hängen, Juni bis August | 1 bis 6 kleine am Tag, eine große höchstens alle paar Wochen | 2,3 kleine am Tag, an 76 von 100 Tagen eine bis sechs, eine richtige alle 91 Tage |

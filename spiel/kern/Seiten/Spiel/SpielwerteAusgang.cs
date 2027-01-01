@@ -18,7 +18,7 @@ public sealed partial class Spielwerte
     private (Planlinie? Linie, int Glied, int[] Ab) Geklettert()
     {
         if (_t.OhneRoute || _kern.Gelaende is not { } g) return (Tourlinie, 0, Array.Empty<int>()); var plan = Planlinie; var felder = _kern.Ansicht.LinieAus(plan).Felder;
-        var meine = _kern.Bergtour is { } t ? t.Verlauf.Stuecke.Where(s => s.Leute.Contains(_t.Ich)).ToArray() : Array.Empty<Leiten.Tourstueck>(); var dort = meine.SelectMany(s => s.Felder).ToHashSet(); if (Ex is { } x) foreach (var l in x.Lager.Where(l => l.Steht)) dort.Add(l.Feld);
+        var meine = _kern.Bergtour is { } t ? t.Verlauf.Stuecke.Where(s => s.Leute.Contains(_t.Ich)).ToArray() : Array.Empty<Leiten.Tourstueck>(); var dort = meine.SelectMany(s => s.Felder).ToHashSet(); if (Ex is { } x) { foreach (var l in x.Lager.Where(l => l.Steht)) dort.Add(l.Feld); dort.Add(x.Hoechstes.Feld); }
         int bis = 0; for (int i = 0; i < felder.Count; i++) if (dort.Contains(felder[i])) bis = i; var ab = new List<int>(); foreach (int f in meine.Where(s => s.Abwaerts).SelectMany(s => s.Felder)) if (ab.Count == 0 || ab[^1] != f) ab.Add(f); return (plan, bis, ab.ToArray());
     }
 
@@ -31,7 +31,7 @@ public sealed partial class Spielwerte
             if (!_t.Laeuft || Ex is not { } x || _t.OhneRoute) return Array.Empty<Lagerplatz>(); var lage = x.Lage(_t.Ich); var aus = new List<Lagerplatz>();
             for (int i = 0; i < x.Lager.Count; i++)
             {
-                var l = x.Lager[i]; var b = lage.Lager[i]; var leute = x.Da.Where(p => p.Wo == i && !p.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == p.Nummer) == true)).Select(p => K(p.Nummer).Vorname).ToArray(); string wer = leute.Length > 3 ? string.Join(", ", leute.Take(3)) + " +" + (leute.Length - 3) : string.Join(", ", leute);
+                var l = x.Lager[i]; var b = lage.Lager[i]; var leute = x.Da.Where(p => p.Wo == i && !p.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == p.Nummer) == true)).Select(p => Rufname(p.Nummer)).ToArray(); string wer = leute.Length > 3 ? string.Join(", ", leute.Take(3)) + " +" + (leute.Length - 3) : string.Join(", ", leute);
                 if (i == 0) { if (wer.Length > 0) aus.Add(new(l.Feld, "", "", wer)); continue; }
                 string kg = l.MaterialKg >= 1 ? T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(l.MaterialKg)))) : "", essen = b.EssenTage >= 1 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "";
                 string art = b.Steht ? "lager" : kg.Length + essen.Length > 0 ? "depot" : "geplant"; aus.Add(new(l.Feld, art, string.Join(", ", new[] { Lagername(i), art == "geplant" ? T("seite.wand_geplant") : "", essen, kg }.Where(s => s.Length > 0)), wer));

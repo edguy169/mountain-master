@@ -12,9 +12,9 @@ public static class SeitenTests
     {
         public readonly Spielkern Kern;
         public readonly List<JsonObject> Antworten = new();
-        public Spieler(string? ordner = null, long start = 1)
+        public Spieler(string? ordner = null, long start = 1, string? wurzel = null)
         {
-            Kern = new Spielkern(Ort.Wurzel(), start, null, ordner);
+            Kern = new Spielkern(wurzel ?? Ort.Wurzel(), start, null, ordner);
             Kern.Starte();
             Kern.Bruecke.AnOberflaeche += t => Antworten.Add(JsonNode.Parse(t)!.AsObject());
         }
@@ -23,6 +23,7 @@ public static class SeitenTests
             Antworten.Clear();
             Kern.Bruecke.VonOberflaeche(Bruecke.Nachricht(seite, art, daten ?? new JsonObject()));
             var f = Antworten.FirstOrDefault(a => a["seite"]!.GetValue<string>() == Bruecke.FehlerSeite);
+            Ist.Wahr(!Antworten.Any(a => a.ToJsonString().Contains("\\u0001", StringComparison.Ordinal)), $"{seite}/{art}: ein festgehaltener Satz wurde nicht gelesen");
             Ist.Wahr(f is null, $"{seite}/{art} {daten?.ToJsonString()} geht nicht: {f?["daten"]?["grund"]}");
             return (Antworten.LastOrDefault(a => a["seite"]!.GetValue<string>() == seite && seite != Seitennamen.Berg3D) ?? Antworten.LastOrDefault())?["daten"]!.AsObject() ?? new JsonObject();
         }
@@ -37,6 +38,7 @@ public static class SeitenTests
     {
         "richtung" => r.Next(2) == 0 ? -1 : 1,
         "zeile" => werte["zeilen"] is JsonArray z && z.Count > 0 && r.Next(20) > 0 ? z[r.Next(z.Count)]!["id"]!.GetValue<string>() : new[] { "berg", "route", "gibt_es_nicht" }[r.Next(3)],
+        "id" when werte["staende"] is JsonArray { Count: > 0 } s && r.Next(5) > 0 => s[r.Next(s.Count)]!["id"]!.GetValue<string>(),
         "id" when werte["faehigkeiten"] is JsonArray f => f[r.Next(f.Count)]!["id"]!.GetValue<string>(),
         "id" when werte["gruppen"] is JsonArray g && g[r.Next(g.Count)]!["eigenschaften"] is JsonArray e && e.Count > 0 && e[0] is JsonObject => e[r.Next(e.Count)]!["id"]!.GetValue<string>(),
         "id" when werte["termine"] is not null && werte["zeilen"] is JsonArray z && z.Count > 0 && r.Next(5) > 0 => z[r.Next(z.Count)]!["id"]!.GetValue<string>(),

@@ -55,13 +55,12 @@ public static class TragtiereTests
 
     /// <summary>Hier merkt es der Spieler: auf der Packseite.</summary>
     [Pruefung]
-    public static void Auf_der_Packseite_stehen_sie_mit_Bild_und_Namen()
+    public static void Auf_der_Packseite_der_einzelnen_Tour_gibt_es_sie_nicht()
     {
-        if (Ort.Karte("massiv_01_everest") is null) throw new PruefungFaelltAus("die Karte vom Everest ist hier nicht da"); using var s = new SeitenTests.Spieler(); s.Sende("start", "neue_tour"); s.Sende("gegend", "nehmen", new() { ["gegend"] = "massiv_01_everest", ["berg"] = "" }); JsonArray Tiere() => s.Werte("packliste")["tragtiere"]!.AsArray(); int mit = 0;
-        for (int i = 0; i < 6; i++) { if (Tiere() is { Count: 1 }) mit++; s.Sende("ziel", "zeile_aendern", new() { ["zeile"] = "stil", ["richtung"] = 1 }); } Ist.Wahr(mit > 0, "mit Basislager gibt es sie"); Ist.Wahr(mit < 6, "ohne Basislager nicht"); while (Tiere().Count == 0) s.Sende("ziel", "zeile_aendern", new() { ["zeile"] = "stil", ["richtung"] = 1 });
-        var x = Tiere()[0]!; Gleich("yak", x["art"]!.GetValue<string>()); Ist.Wahr(x["kosten"] is null, "bei einer einzelnen Tour kostet nichts"); string html = File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel", "oberflaeche", "index.html")); foreach (var a in Enum.GetValues<Tragtier>()) if (a != Tragtier.Keins) Ist.Wahr(html.Contains($"id=\"z-{Marschregeln.Kennung(a)}\"", StringComparison.Ordinal), "ein Bild für " + a);
-        string vorher = x["name"]!.GetValue<string>(), traeger = x["traeger"]!.GetValue<string>(); Console.WriteLine($"       {vorher}, {traeger}"); var y = s.Sende("packliste", "tragtiere_aendern", new() { ["richtung"] = -1 })["tragtiere"]![0]!; Ist.Wahr(y["name"]!.GetValue<string>() != vorher && y["traeger"]!.GetValue<string>() != traeger, "ein Tier weniger, mehr Träger");
-        var z = s.Sende("packliste", "neu_packen")["tragtiere"]![0]!; Gleich(vorher, z["name"]!.GetValue<string>(), "neu gepackt gilt wieder der Vorschlag");
+        // Bei der einzelnen Tour beginnt man am Berg, einen Anmarsch mit Tragtieren gibt es nur in der Karriere (FIX-13, Fund 124)
+        if (Ort.Karte("massiv_01_everest") is null) throw new PruefungFaelltAus("die Karte vom Everest ist hier nicht da"); using var s = new SeitenTests.Spieler(); s.Sende("start", "neue_tour"); s.Sende("gegend", "nehmen", new() { ["gegend"] = "massiv_01_everest", ["berg"] = "" });
+        for (int i = 0; i < 6; i++) { Gleich(0, s.Werte("packliste")["tragtiere"]!.AsArray().Count, "bei der einzelnen Tour steht kein Tragtier da"); s.Sende("ziel", "zeile_aendern", new() { ["zeile"] = "stil", ["richtung"] = 1 }); }
+        string html = File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel", "oberflaeche", "index.html")); foreach (var a in Enum.GetValues<Tragtier>()) if (a != Tragtier.Keins) Ist.Wahr(html.Contains($"id=\"z-{Marschregeln.Kennung(a)}\"", StringComparison.Ordinal), "ein Bild für " + a);
     }
 
     [Pruefung]

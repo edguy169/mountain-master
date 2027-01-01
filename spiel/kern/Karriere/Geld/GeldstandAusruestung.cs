@@ -25,6 +25,9 @@ internal sealed partial class Geldstand
     /// <summary>Für diese Fahrt hat jemand schon gesagt, wie die Sachen zurückkamen.</summary>
     public int ZurueckVon;
 
+    internal void SchreibeSachen(JsonObject o) => SchreibeAusruestung(o);
+    internal void LiesSachen(JsonObject o) => LiesAusruestung(o);
+
     partial void SchreibeAusruestung(JsonObject o)
     {
         if (Sachen.Count > 0) o["hat"] = new JsonArray(Sachen.SelectMany(s => new JsonNode?[] { s.Modell, (int)s.Zustand + (s.Geschenkt ? 4 : 0) + (s.Gebraucht ? 8 : 0) + (s.Halb ? 16 : 0), s.Gekauft, s.Bezahlt }).ToArray());

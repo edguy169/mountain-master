@@ -35,7 +35,7 @@ public sealed partial class Expedition
                 for (int i = 0; i < wer.Length; i++) foreach (var u in was[i]) if (wer[i].M.Lebt && u.Folge != Unfallfolge.Heil) { K.Verunglueckt(wer[i].M.Koerper, u, _w, Meldungen, true); if (!wer[i].M.Lebt) Stirbt(wer[i], Todesgrund.Route, b.Uhr, Da.ToArray()); }
             }
             // Ein Lager, über das etwas kam, gibt es nicht mehr. Das Basislager bauen sie wieder auf
-            for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht && Berg.LagerWegImBeben(b, Lager[i].Feld)) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); Melde("berg.lager_weg", b.Uhr, i, werte: new[] { Ort(i) }); Raeume(i); }
+            for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht && Berg.LagerWegImBeben(b, Lager[i].Feld)) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); Melde("berg.lager_weg", b.Uhr, i, werte: new[] { Ort(i) }).Mit(("grund", "beben")); Raeume(i); }
             if (Endet || !Da.Any()) continue; _pauseBis = Math.Max(_pauseBis, TagNr + 1 + Berg.PauseNachBeben(b)); if (!stark) continue; if (Angriff is { } an) { an.Zurueck = true; an.Grund = Umkehrgrund.Verhaeltnisse; }
             if (Chef.M.Spieler) Bebenfrage = b; else if (Berg.BrichtNachBebenAb(b, Chef.M.Wesen, Leiter)) { NachBebenHeim = true; Schluss(Expeditionsstand.NachUnglueckSchluss); }
         }

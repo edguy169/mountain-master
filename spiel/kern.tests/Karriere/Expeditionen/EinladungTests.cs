@@ -23,11 +23,11 @@ public static class EinladungTests
     public static void Verhandeln_geht_einmal_hin_und_her()
     {
         // Umsonst mit: Der enge Freund zahlt es, wenn er das Geld hat, und dann ist auch die Reise frei
-        var (k, ich, l, f) = Eingeladen(Pumori, Expeditionsart.Unterstuetzt); Antworte(k, Offen(k, "einladung"), "will_umsonst"); var q = Offen(k, "einladung"); Console.WriteLine("  " + Satz(k, q)); Ist.Wahr(q.Antworten.Count == 2 && q.Text.Werte["satz"].Contains("einverstanden", StringComparison.Ordinal) || q.Text.Werte["satz"].Contains("says yes", StringComparison.Ordinal), "er ist einverstanden, danach heißt es ja oder nein"); Antworte(k, q, "sagt_zu");
+        var (k, ich, l, f) = Eingeladen(Pumori, Expeditionsart.Unterstuetzt); Antworte(k, Offen(k, "einladung"), "will_umsonst"); var q = Offen(k, "einladung"); Console.WriteLine("  " + Satz(k, q)); Ist.Wahr(q.Antworten.Count == 2 && Satz(k, q).Contains("einverstanden", StringComparison.Ordinal) || Satz(k, q).Contains("says yes", StringComparison.Ordinal), "er ist einverstanden, danach heißt es ja oder nein"); Antworte(k, q, "sagt_zu");
         Ist.Gleich(Beitragsart.Eingeladen, k.Expeditionen.Abgemacht(f.Nr, ich)!.Geld, "eingeladen"); { var e = Innen.Feld<System.Collections.IDictionary>(k.Expeditionen, "_exp")[f.Nr]!; int Preis(Beitragsart b) => (int)Innen.Rufe(k.Expeditionen, "Zahlt", f, e, new Absprache(b))!; Ist.Wahr(Preis(Beitragsart.Geteilt) > 0 && Preis(Beitragsart.Eingeladen) == 0 && Preis(Beitragsart.Pro) == 0, "wer eingeladen ist oder bezahlt wird, zahlt nichts in die Kasse"); } Ist.Wahr(k.Geld.ReiseFrei(f.Nr, ich), "die Reise zahlt er nicht"); int vorher = k.Geld.Konto(ich), leiter = k.Geld.Konto(l); for (int i = 0; i < 400 && f.Stand == Fahrtstand.Geplant; i++) { k.Weiter(1); foreach (var x in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(x.Nr, x.OhneAntwort); }
         Ist.Wahr(k.Geld.Buchungen(ich).All(b => b.Was is not ("Reise" or "Traeger")), "nichts davon steht auf seinem Konto: " + string.Join(", ", k.Geld.Buchungen(ich).TakeLast(6).Select(b => b.Was + " " + b.Betrag)));
         // Ein Leiter ohne Geld sagt Nein, das erste Angebot gilt weiter
-        (k, ich, l, f) = Eingeladen(Pumori, Expeditionsart.Unterstuetzt); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(l, "WEALTHY", 0); Antworte(k, Offen(k, "einladung"), "will_umsonst"); q = Offen(k, "einladung"); Ist.Wahr(q.Text.Werte["satz"].Contains("no money", StringComparison.Ordinal) || q.Text.Werte["satz"].Contains("kein Geld", StringComparison.Ordinal), "dafür ist kein Geld da"); Antworte(k, q, "sagt_zu"); Ist.Gleich(Beitragsart.Geteilt, k.Expeditionen.Abgemacht(f.Nr, ich)!.Geld, "das alte Angebot");
+        (k, ich, l, f) = Eingeladen(Pumori, Expeditionsart.Unterstuetzt); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(l, "WEALTHY", 0); Antworte(k, Offen(k, "einladung"), "will_umsonst"); q = Offen(k, "einladung"); Ist.Wahr(Satz(k, q).Contains("no money", StringComparison.Ordinal) || Satz(k, q).Contains("kein Geld", StringComparison.Ordinal), "dafür ist kein Geld da"); Antworte(k, q, "sagt_zu"); Ist.Gleich(Beitragsart.Geteilt, k.Expeditionen.Abgemacht(f.Nr, ich)!.Geld, "das alte Angebot");
         // Lohn bekommt nur, wen der Leiter braucht. Mit zu wenigen Leuten braucht er ihn
         (k, ich, l, f) = Eingeladen(ChoOyu, Expeditionsart.Belagerung); Antworte(k, Offen(k, "einladung"), "will_lohn"); q = Offen(k, "einladung"); Antworte(k, q, "sagt_zu"); var a = k.Expeditionen.Abgemacht(f.Nr, ich)!; Console.WriteLine($"  Lohn {a.Geld} {a.Betrag} M"); Ist.Wahr(a.Geld == Beitragsart.Pro && a.Betrag is >= 1000 and <= 10000, "er bekommt Geld");
         // Ein fester Platz und nur bis ins Basislager
@@ -35,12 +35,25 @@ public static class EinladungTests
         (k, ich, l, f) = Eingeladen(ChoOyu, Expeditionsart.Belagerung); Antworte(k, Offen(k, "einladung"), "will_unten"); Antworte(k, Offen(k, "einladung"), "sagt_zu"); a = k.Expeditionen.Abgemacht(f.Nr, ich)!; Ist.Wahr(a.Hoehe == Hoehengrenze.NurBasislager && a.Aufgabe is Aufgabe.Funk or Aufgabe.Beobachter, "mit einem Posten unten");
     }
 
+    /// <summary>Jede Forderung, die dasteht, bringt etwas anderes. Was der Leiter ohnehin ablehnen müsste, steht nicht da.</summary>
+    [Pruefung]
+    public static void Jede_Forderung_die_dasteht_bringt_etwas_Eigenes()
+    {
+        string[] Wahl(Karrierefrage q) => q.Antworten.Select(a => a.Schluessel[(a.Schluessel.IndexOf('.') + 1)..]).ToArray(); var alle = new HashSet<string>(StringComparer.Ordinal);
+        foreach (int geld in new[] { 0, 60000 }) foreach (string wahl in new[] { "will_umsonst", "will_lohn", "will_gipfel", "will_unten" })
+        {
+            var (k, ich, l, fr) = Lage(60000, 4, 3); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(l, "WEALTHY", geld); var f = Plane(k, l, fr.Take(2).Prepend(l).ToArray(), ChoOyu, Expeditionsart.Belagerung); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); var q = Offen(k, "einladung"); var da = Wahl(q); Ist.Wahr(da.Contains("sagt_zu") && da.Contains("sagt_ab"), "ja und nein gehen immer"); if (geld == 0) Ist.Wahr(!da.Contains("will_umsonst") && !da.Contains("will_lohn"), "ein Leiter ohne Geld zahlt niemandem etwas: " + string.Join(", ", da)); if (!da.Contains(wahl)) continue;
+            alle.Add(wahl); Antworte(k, q, wahl); q = Offen(k, "einladung"); Ist.Gleich(2, Wahl(q).Length, "danach heißt es ja oder nein"); Antworte(k, q, "sagt_zu"); var a = k.Expeditionen.Abgemacht(f.Nr, ich)!; Ist.Wahr(wahl switch { "will_umsonst" => a.Geld == Beitragsart.Eingeladen, "will_lohn" => a.Geld == Beitragsart.Pro, "will_gipfel" => a.Hoehe == Hoehengrenze.Gipfelteam, _ => a.Hoehe == Hoehengrenze.NurBasislager }, wahl + " steht jetzt in der Abmachung: " + a);
+        }
+        Ist.Wahr(alle.Count >= 3, "die Forderungen kommen vor: " + string.Join(", ", alle));
+    }
+
     [Pruefung]
     public static void Mehr_Gipfelplaetze_als_geplant_versprechen_nur_Egoisten()
     {
         foreach (bool ego in new[] { false, true })
         {
-            var (k, ich, l, fr) = Lage(60000, 5, 3, ego ? new[] { "Egoistisch" } : null); var f = Plane(k, l, fr.Prepend(l).ToArray(), ChoOyu, Expeditionsart.Belagerung); var plan = k.Expeditionen.Von(f.Nr)!; k.Verteiler.Schritt(() => k.Expeditionen.Stelle(f.Nr, plan, fr.Take(4).ToDictionary(w => w, _ => new Absprache(Beitragsart.Geteilt, 0, Aufgabe.Klettern, Hoehengrenze.Gipfelteam)))); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Antworte(k, Offen(k, "einladung"), "will_gipfel"); Antworte(k, Offen(k, "einladung"), "sagt_zu"); Ist.Gleich(ego, k.Expeditionen.Abgemacht(f.Nr, ich)!.Hoehe == Hoehengrenze.Gipfelteam, ego ? "der Egoist verspricht den fünften Platz" : "vier Plätze, mehr gibt es nicht");
+            var (k, ich, l, fr) = Lage(60000, 5, 3, ego ? new[] { "Egoistisch" } : null); var f = Plane(k, l, fr.Prepend(l).ToArray(), ChoOyu, Expeditionsart.Belagerung); var plan = k.Expeditionen.Von(f.Nr)!; k.Verteiler.Schritt(() => k.Expeditionen.Stelle(f.Nr, plan, fr.Take(4).ToDictionary(w => w, _ => new Absprache(Beitragsart.Geteilt, 0, Aufgabe.Klettern, Hoehengrenze.Gipfelteam)))); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Ist.Gleich(ego, Offen(k, "einladung").Antworten.Any(a => a.Schluessel.EndsWith("will_gipfel", StringComparison.Ordinal)), "verlangen kann er nur, was der Leiter gibt"); if (ego) Antworte(k, Offen(k, "einladung"), "will_gipfel"); Antworte(k, Offen(k, "einladung"), "sagt_zu"); Ist.Gleich(ego, k.Expeditionen.Abgemacht(f.Nr, ich)!.Hoehe == Hoehengrenze.Gipfelteam, ego ? "der Egoist verspricht den fünften Platz" : "vier Plätze, mehr gibt es nicht");
         }
     }
 

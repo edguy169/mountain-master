@@ -87,7 +87,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gesicht { display: block; flex: none; overflow: hidden; background: #6F858E; }
 .gesicht img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gesicht.rundbild { border-radius: 50%; }
-.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; }
+.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; } .grund-grau { background: #7E807E; }
 .gesicht.portraet { width: 436px; height: 436px; }
 .g72 { width: 72px; height: 72px; } .g52 { width: 52px; height: 52px; }
 
@@ -134,7 +134,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .punkteraster { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; row-gap: 6px; }
 .punkt { display: flex; align-items: center; gap: 10px; }
 .punkt .name { flex: 1; color: var(--hell); }
-.punkt .zahl { width: 44px; text-align: center; font-size: 20px; font-weight: 600; }
+.punkt .zahl { min-width: 44px; white-space: nowrap; text-align: center; font-size: 20px; font-weight: 600; }
 .plus { width: 44px; height: 44px; flex: none; border-radius: 4px; border: 1px solid var(--rand); background: var(--flaeche); display: grid; place-items: center; padding: 0; }
 .faehigkeiten { padding: 18px 24px; gap: 10px; }
 
@@ -169,7 +169,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .dazu .reihe .gross { flex: 1; min-width: 0; height: 48px; }
 .wohin { gap: 14px; }
 .wohin .zeile { flex-wrap: wrap; } .wohin .zeile .name { width: 100%; }
-.wohin .zeile .wert { font-size: 17px; line-height: 1.15; }
+.wohin .zeile .wert { font-size: 17px; line-height: 1.15; height: auto; min-height: 48px; padding: 5px 10px; }
 
 /* ---- Packliste ---- */
 .packen { padding-top: 28px; gap: 20px; }
@@ -182,10 +182,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .packsatz { flex: none; font-size: 20px; line-height: 1.35; min-height: 27px; } .packsatz strong { font-weight: 600; margin-right: 6px; }
 .packfehlt { flex: none; max-height: 132px; overflow-y: auto; padding: 12px 18px; border: 1px solid var(--achtung); border-radius: 4px; font-size: 17px; line-height: 1.4; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
 .packfehlt h3 { display: flex; align-items: center; gap: 8px; font-size: 19px; font-weight: 600; color: var(--achtung); } .packfehlt strong { font-weight: 600; margin-right: 6px; }
-.packlager { flex: none; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
+.packlager { flex: 0 1 auto; min-height: 0; max-height: 55%; overflow-y: auto; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
 .packlager h3 { font-size: 19px; font-weight: 600; color: var(--sand); } .packlager .zeile2 { display: flex; justify-content: space-between; gap: 14px; } .packlager strong { font-weight: 600; } .packlager span { text-align: right; color: var(--hell); }
 .pack { gap: 8px; padding: 18px; }
-.pack .oben { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
+.pack .oben { display: flex; align-items: center; gap: 9px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
 .pack h2 { font-size: 24px; font-weight: 600; line-height: 1.1; }
 .pack .gewicht { margin-left: auto; font-size: 22px; font-weight: 600; white-space: nowrap; }
 .pack .gewicht.viel { color: var(--achtung); margin-left: 0; }
@@ -242,11 +242,13 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .kastenkopf .leise { font-size: 15px; }
 .weiter { display: flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: #B9CDD7; font-size: 15px; font-weight: 500; white-space: nowrap; }
 .mensch { display: flex; align-items: center; gap: 12px; min-height: 44px; min-width: 0; }
-.mensch .name { flex: 1; min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+/* Passen Name und Zustand nicht nebeneinander, steht der Zustand darunter, ganz zu lesen (FIX-14, Punkt 97) */
+.mensch .wort { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 10px; line-height: 1.2; }
+.mensch .name { min-width: 0; font-weight: 600; overflow-wrap: anywhere; } .mensch .stand { white-space: normal; align-items: baseline; } .stand .zeichnung { align-self: center; } .mensch .stand .zeichnung { align-self: flex-start; }
 .menschen { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; }
 .seil .menschen { column-gap: 22px; } .seil .mensch { gap: 8px; }
 .paar .wert { font-weight: 500; text-align: right; }
-.koepfe { display: flex; gap: 6px; }
+.koepfe { display: flex; gap: 6px; } .planzeile .koepfe { flex-wrap: wrap; max-width: 360px; }
 
 /* ---- Papier zum Klicken ---- */
 .tinte { height: 44px; padding: 0 18px; border-radius: 4px; font-size: 16px; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.28); border: 1.5px solid var(--strich); color: #2B2A25; }
@@ -254,7 +256,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .tinte.niedrig { height: 38px; font-size: 15px; }
 .tinte:disabled { background: #CFC7B5; border-color: #A59C88; color: #5C574B; }
 .spaeter { display: inline-flex; align-items: center; gap: 12px; font-size: 15px; }
-.dunkelwarnung { display: inline-flex; align-items: center; gap: 7px; color: #8A4B12; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.dunkelwarnung { display: inline-flex; align-items: center; gap: 7px; color: #8A4B12; font-weight: 600; font-size: 15px; }
 .hand { font-family: "Kalam", cursive; font-size: 20px; line-height: 1.35; }
 .moeglich, .aufgabe { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 52px; padding: 6px 18px; border-radius: 4px; text-align: left; font-size: 16px; background: rgba(255, 255, 255, 0.32); border: 1.5px solid var(--strich); color: var(--tinte); }
 .moeglich .was, .aufgabe .was { flex: 1; font-size: 17px; font-weight: 600; }
@@ -268,25 +270,27 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .expedition { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
 .streifen { clip-path: polygon(0.00% 1.37%, 3.85% 1.63%, 7.69% 1.75%, 11.54% 2.07%, 15.38% 1.63%, 19.23% 2.03%, 23.08% 0.06%, 26.92% 1.02%, 30.77% 2.08%, 34.62% 1.43%, 38.46% 1.98%, 42.31% 0.25%, 46.15% 1.03%, 50.00% 0.54%, 53.85% 1.20%, 57.69% 1.26%, 61.54% 0.03%, 65.38% 0.48%, 69.23% 0.61%, 73.08% 2.02%, 76.92% 1.68%, 80.77% 0.35%, 84.62% 1.75%, 88.46% 0.31%, 92.31% 1.36%, 96.15% 0.28%, 100.00% 0.00%, 99.76% 14.29%, 99.94% 28.57%, 99.94% 42.86%, 99.72% 57.14%, 99.76% 71.43%, 99.92% 85.71%, 100.00% 97.88%, 96.15% 98.81%, 92.31% 98.51%, 88.46% 99.55%, 84.62% 97.93%, 80.77% 98.48%, 76.92% 97.87%, 73.08% 98.03%, 69.23% 99.34%, 65.38% 99.21%, 61.54% 99.63%, 57.69% 99.68%, 53.85% 99.86%, 50.00% 99.34%, 46.15% 98.67%, 42.31% 99.99%, 38.46% 98.51%, 34.62% 99.26%, 30.77% 99.32%, 26.92% 98.20%, 23.08% 98.94%, 19.23% 99.31%, 15.38% 98.94%, 11.54% 98.45%, 7.69% 99.87%, 3.85% 97.85%, 0.00% 99.95%, 0.21% 85.71%, 0.24% 71.43%, 0.01% 57.14%, 0.22% 42.86%, 0.10% 28.57%, 0.16% 14.29%); background: #E0D7C3 url("bild/papier.jpg"); color: var(--tinte); min-height: 154px; padding: 24px 36px 26px; display: flex; }
 .streifen h2 { width: 128px; flex: none; font-size: 34px; line-height: 1.05; font-weight: 700; padding-right: 20px; }
-.ding { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.ding { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 12px; } .ding > * { flex-shrink: 0; }
 .ding + .ding { border-left: 1px solid #B9AE97; padding-left: 28px; }
 .ding h3 { font-size: 24px; line-height: 1.14; font-weight: 600; }
 .ding .grund { font-size: 17px; line-height: 1.35; color: #45423A; max-width: 62ch; }
-.ablauf { display: flex; align-items: center; gap: 9px; font-size: 16px; color: var(--hell); }
+.ablauf { display: flex; flex-wrap: wrap; align-items: center; gap: 0 9px; font-size: 16px; color: var(--hell); }
 .ablauf i { width: 11px; height: 11px; flex: none; border-radius: 50%; border: 1.5px solid var(--leise); }
-.ablauf span { flex: 1; } .ablauf strong { font-weight: 500; }
+.ablauf span { flex: 1 0 auto; } .ablauf strong { font-weight: 500; margin-left: auto; max-width: calc(100% - 20px); text-align: right; line-height: 1.2; }
 .ablauf.fertig i { background: var(--leise); }
 .ablauf.jetzt { color: var(--weiss); font-weight: 600; } .ablauf.jetzt strong { font-weight: 600; } .ablauf.jetzt i { background: var(--sand); border-color: var(--sand); }
 .streifen .hand { flex: 1 1 0; min-width: 0; max-height: 162px; overflow-y: auto; }
 .ding + .hand { padding-left: 28px; }
 .mitglied .unten .leitet { align-self: center; }
 .streifen .ding { min-width: 0; } .streifen .ding .knoepfe { flex-wrap: wrap; row-gap: 8px; }
-.expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
+.expedition .mitte { flex: 1 0 264px; min-height: 0; display: flex; gap: 18px; }
+/* „Was jetzt?“ nimmt den anderen nicht den Platz weg, was nicht passt, lässt sich darin schieben (FIX-14, Punkt 96) */
+.expedition > .jetzt { flex: 0 1 auto; min-height: 120px; } .expedition .streifen { height: 100%; } .streifen > .ding, .streifen > .seitlich { min-height: 0; overflow-y: auto; }
 .bergkarte { width: 760px; flex: none; }
 .bergkarte .blatt { position: relative; padding: 18px 22px; overflow: hidden; }
-.bergkarte .oben { display: flex; align-items: center; }
+.bergkarte .oben { display: flex; align-items: flex-start; gap: 16px; position: relative; z-index: 2; } .bergkarte .oben h2 { flex: 1; }
 .bergkarte h2 { font-size: 25px; line-height: 1; font-weight: 700; }
-.bergkarte .spaeter { position: absolute; z-index: 2; right: 40px; bottom: 18px; color: #45423A; }
+.bergkarte .spaeter { flex: none; color: #45423A; }
 .zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; transform-origin: 50% 100%; }
 .linien { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bergbild.ohne .linien { position: static; }
@@ -294,7 +298,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .wandkante { fill: none; stroke: #6B6353; stroke-width: 1.2; opacity: .5; }
 .wandseil { fill: none; stroke: #F4EFE2; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
 .wandseilneu { fill: none; stroke: #F2B632; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
-.seitlich { flex: 1; display: flex; flex-direction: column; gap: 8px; } .abend h3 { margin: 0 0 2px; } .abend p { margin: 2px 0; }
+.seitlich { flex: 1; min-width: 0; padding-left: 28px; display: flex; flex-direction: column; gap: 8px; } .seitlich .hand { flex: none; max-height: none; } .abend h3 { margin: 0 0 2px; } .abend p { margin: 2px 0; }
 .wandband { stroke: #45423A; stroke-width: 3; stroke-linecap: round; } .wandband.lager { stroke: #A32E22; stroke-width: 6; } .wandband.geplant { stroke: #A32E22; stroke-dasharray: 5 4; } .wandband.unten { stroke: #A32E22; stroke-width: 6; }
 .wandstrich { fill: none; stroke: #45423A; stroke-width: .8; opacity: .55; }
 .wandschild { position: absolute; transform: translateY(-50%); display: flex; align-items: center; gap: 8px; padding: 1px 7px; border-radius: 3px; background: rgba(228, 220, 200, .82); font-size: 15px; line-height: 1.25; color: #45423A; white-space: nowrap; }
@@ -327,9 +331,9 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gruppe .morgen .leise { margin-right: 8px; color: var(--hell); }
 .gruppe strong { font-weight: 600; }
 .expedition .unten { flex: none; display: flex; gap: 18px; }
-.wetter { flex: 1.25 1 0; padding: 16px 20px; gap: 12px; }
+.wetter { flex: 1.42 1 0; padding: 16px 20px; gap: 12px; }
 .tage { display: flex; }
-.tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 15px; color: var(--hell); }
+.tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; color: var(--hell); }
 .tag strong { font-size: 16px; font-weight: 600; color: var(--weiss); }
 .tag .zeichnung { color: var(--weiss); } .tag .sonne { color: #E6C87A; } .tag.achtung .zeichnung { color: var(--achtung); } .tag.achtung span { color: var(--achtung); } .tag.achtung span:first-child { color: var(--hell); }
 .vorrat { flex: 1 1 0; padding: 16px 20px; gap: 5px; }
@@ -403,6 +407,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .szene .hand { font-size: 20px; line-height: 1.35; }
 .meinung .ende-hier { font-size: 16px; line-height: 1.4; font-weight: 600; }
 .szene .bisziel { font-size: 17px; font-weight: 600; margin-bottom: -10px; }
+.abstandwahl { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; font-size: 16px; font-weight: 600; color: var(--tinte); }
+.papierwahl { border-color: var(--strich); }
+.papierwahl button { background: rgba(255, 255, 255, 0.32); color: var(--tinte); }
+.papierwahl button + button { border-left-color: var(--strich); }
+.papierwahl button[aria-pressed="true"] { background: var(--tinte); color: var(--sand); }
 .szene .antworten { padding-top: 4px; }
 .szene .moeglich { flex-wrap: wrap; gap: 2px 14px; padding: 8px 16px; }
 .szene .moeglich .was { white-space: nowrap; }
@@ -410,6 +419,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .szene .moeglich .zeit { margin-left: auto; text-align: right; }
 .szene .meint, .szene .dunkelwarnung { flex-basis: 100%; font-size: 15px; }
 .notfall { display: flex; align-items: center; gap: 9px; padding: 9px 28px; background: #8E2F24; color: #FBF3EA; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; }
+.einsatzziel { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 28px; background: #33403F; color: #FBF3EA; font-family: var(--schmal); font-size: 19px; font-weight: 600; line-height: 1.3; }
 .zitat { display: flex; align-items: center; gap: 13px; }
 .seil { flex: none; padding: 16px 20px; gap: 8px; }
 .heute { flex: 1 0 auto; padding: 16px 20px 12px; gap: 10px; }
@@ -426,6 +436,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ergebniszeile .name { color: var(--hell); white-space: nowrap; }
 .ergebniszeile .wert { font-weight: 600; text-align: right; }
 .ergebniszeile .stand { font-weight: 600; white-space: normal; }
+.danach h2 { margin: 0 0 8px; }
+.danachzeile { display: flex; gap: 18px; padding: 12px 0; border-bottom: 1px solid var(--kante); font-size: 17px; line-height: 1.4; }
+.danachzeile:last-child { border-bottom: 0; }
+.danachzeile .name { color: var(--hell); white-space: nowrap; flex: 0 0 88px; }
 
 /* ---- Der Berg in 3D (S6.3) ---- */
 .berg3d { position: absolute; inset: 0; display: flex; flex-direction: column; background: #181D21; color: var(--weiss); }
@@ -440,6 +454,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .berg3d .zeituhr { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: baseline; gap: 16px; padding: 6px 18px; border-radius: 4px; background: rgba(24, 29, 33, 0.88); border: 1px solid var(--rand); font-size: 16px; white-space: nowrap; } .berg3d .zeituhr[hidden] { display: none; } .berg3d .zeituhr strong { font-size: 26px; font-variant-numeric: tabular-nums; } .berg3d .zeituhr .art-ok { color: #9CC58A; } .berg3d .zeituhr .art-achtung { color: var(--achtung); }
 .berg3d .legende { position: static; flex: none; }
 .berg3d .legende > span { flex: none; }
+[data-steht="bericht"] .legende { padding: 0 12px; gap: 6px; font-size: 14px; letter-spacing: -0.1px; }
 .seilmuster { width: 26px; height: 3px; border-radius: 2px; background: #F4D133; align-self: center; }
 .berg3d .ort.art-zone { background: rgba(24, 29, 33, 0.6); font-size: 14px; font-style: italic; }
 .papier.zone { flex: none; }
@@ -491,7 +506,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .route .leise { margin-left: 8px; }
 .route .kann { font-size: 15px; font-weight: 500; white-space: nowrap; }
 .angaben { flex: none; display: flex; flex-direction: column; gap: 5px; padding-top: 10px; border-top: 1px solid var(--kastenrand); }
-.gross.blau { background: var(--gewaehlt); border-color: var(--blau); height: 48px; flex: none; }
+.gross.blau { background: var(--gewaehlt); border-color: var(--blau); height: auto; min-height: 48px; padding: 6px 16px; flex: none; white-space: normal; line-height: 1.15; }
 .kurz { overflow: hidden; text-overflow: ellipsis; }
 .neueroute, .meinung { flex: none; }
 .neueroute .blatt, .meinung .blatt { padding: 12px 20px 14px; gap: 9px; }
@@ -500,7 +515,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .meinung .fragekopf { align-items: flex-start; }
 .meinung .hand { font-size: 17px; line-height: 1.3; }
 .zweiknoepfe { display: flex; gap: 10px; }
-.zweiknoepfe > button { flex: 1; min-width: 0; padding: 0 8px; }
+.zweiknoepfe > button { flex: 1; min-width: 0; height: auto; min-height: 44px; padding: 4px 8px; white-space: normal; line-height: 1.15; overflow-wrap: anywhere; }
 .gemerkt { display: flex; flex-direction: column; gap: 6px; max-height: 96px; overflow-y: auto; border-top: 1px solid #A59C88; padding-top: 10px; scrollbar-width: thin; }
 .gemerkt > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .gemerkt .hand { font-size: 17px; line-height: 1.5; }
@@ -532,7 +547,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gegend.gewaehlt .ab { color: #FFFFFF; }
 .dialog.rollen .fragekopf h2 { flex: 1; }
 .dialog.rollen .zeile .name { width: 190px; color: var(--tinte); font-size: 18px; font-weight: 600; }
-.dialog.rollen .zeile .wert { display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; }
+.dialog.rollen .zeile .wert { height: auto; min-height: 48px; padding: 4px 10px; line-height: 1.15; overflow-wrap: anywhere; display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; }
 .dialog.rollen .pfeil { color: var(--tinte); background: none; border-color: var(--strich); }
 .dialog.rollen .pfeil:disabled { color: #A59C88; border-color: #B9AE97; }
 
@@ -575,7 +590,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bericht .relief { margin: 0; }
 
 /* ---- Kindheit und Jugend (WM-KIND) ---- */
-.karriere { display: flex; flex-direction: column; padding: 44px 56px 34px; min-height: 0; flex: 1; }
+.haupt-ganz.karriere { display: flex; flex-direction: column; padding: 44px 56px 34px; min-height: 0; flex: 1; }
 .anfaenge { flex: 1; display: flex; justify-content: center; align-items: center; gap: 56px; }
 .anfang { width: 560px; padding: 0; border: 0; background: none; text-align: left; }
 .anfang .blatt { gap: 14px; padding: 22px 22px 30px; }
@@ -619,3 +634,55 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 button.waehlbar { cursor: pointer; border: 1px solid #1E1B16; border-radius: 4px; font: inherit; color: inherit; pointer-events: auto; }
 button.lagerschild.frei, button.wandschild.frei { border-style: dashed; opacity: .85; }
 .wandband.frei { stroke-dasharray: 3 3; }
+
+/* Ein Klick ging nicht, der Satz steht ein paar Sekunden über allem */
+#innen { position: absolute; left: 50%; bottom: 84px; transform: translateX(-50%); z-index: 90; max-width: 620px; margin: 0; padding: 12px 20px; background: var(--tinte); color: var(--rot); border: 1px solid var(--rot); border-radius: 6px; font-size: 17px; cursor: pointer; }
+
+/* ---- World Mode: Rahmen und die Seiten zu den Leuten (WM-SEITEN Teil C) ---- */
+.g104 { width: 104px; height: 104px; } .buchstabe { display: grid; place-items: center; flex: none; background: #6F858E; color: var(--tinte); font-family: var(--schmal); font-weight: 700; border-radius: 50%; } .g36.buchstabe { font-size: 20px; } .g104.buchstabe { font-size: 52px; }
+.wmseite { flex: 1; min-height: 0; padding: 18px 28px 26px; display: flex; flex-direction: column; gap: 16px; overflow: hidden; } .wmseite p { line-height: 1.4; }
+.wmseite input { height: 42px; padding: 0 13px; border-radius: 4px; border: 1px solid var(--rand); background: #20262B; font-size: 16px; user-select: text; min-width: 0; } .wmseite input::placeholder { color: #8B979E; }
+.wmseite .kasten.eng { padding: 16px 20px; gap: 9px; }
+.reiter.hell { gap: 8px; } .reiter.hell button { height: 40px; padding: 0 14px; border-color: var(--rand); font-size: 15px; } .reiter.hell button[aria-pressed="true"] { background: var(--sand); border-color: var(--sand); color: var(--schiefer); font-weight: 600; }
+.reiterzeile { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.climbers { flex-direction: row; gap: 18px; } .leuteliste { width: 290px; flex: none; padding: 12px 10px 0; gap: 8px; } .leuteliste input { flex: none; margin: 0 2px; }
+.leute { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 3px; } .gruppentitel { flex: none; padding: 10px 10px 4px; font-size: 14px; color: var(--leise); } .leutefuss { flex: none; padding: 12px 10px 14px; border-top: 1px solid var(--kastenrand); }
+.einer { flex: none; display: flex; align-items: center; gap: 11px; min-height: 50px; padding: 5px 10px; border-radius: 4px; border: 1px solid transparent; background: none; text-align: left; font-size: 14px; line-height: 1.25; } .einer.an { background: var(--gewaehlt); border-color: var(--blau); } .einer strong { display: block; font-size: 16px; font-weight: 500; } .einer .was { color: var(--leise); } .einer.an .was { color: #C6D3D9; } .einer > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.werseite { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 16px; } .werkopf { flex: none; } .werkopf .blatt { flex-direction: row; align-items: center; gap: 24px; padding: 22px 28px; } .werkopf .rundbild { border: 3px solid var(--tinte); }
+.wertext { flex: 1; min-width: 0; } .wertext h1 { font-size: 34px; line-height: 1.1; display: flex; align-items: center; gap: 10px; } .wertext h1 .zeichnung { color: #96691F; } .wertext p { color: #4A463C; } .werwerte { display: flex; flex-wrap: wrap; column-gap: 34px; row-gap: 4px; margin-top: 7px; } .werwerte span { display: block; font-size: 14px; color: #57523F; } .werwerte strong { font-weight: 600; }
+.profilspalten { flex: 1; min-height: 0; display: grid; grid-template-columns: 492px 1fr; gap: 18px; } .profilspalten.einspaltig { grid-template-columns: 1fr; } .kaesten { min-height: 0; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; } .kaesten .kasten { flex: none; }
+.faehigkasten { min-height: 0; padding: 16px 20px; } .koennen { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-evenly; } .kann { display: flex; align-items: center; gap: 12px; min-height: 28px; } .kann .name { width: 142px; flex: none; color: var(--hell); } .balken { display: flex; gap: 3px; } .balken i { width: 22px; height: 15px; border-radius: 2px; background: #3A444A; } .balken .voll { background: #8FB4C4; } .kann .wert { margin-left: auto; text-align: right; font-weight: 600; } .koennen.erklaert .name { width: 30px; } .koennen.erklaert .wert { margin-left: 0; text-align: left; font-weight: 400; }
+.rostet { flex: none; display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 11px; border-top: 1px solid var(--kastenrand); } .rostet div { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+.marken.rund { gap: 7px; } .marken.rund span { border-radius: 16px; padding: 4px 12px; } .marken.rund .ungewiss { border-style: dashed; color: var(--leise); } .paar.nachlinks { justify-content: flex-start; } .paar.nachlinks .name { width: 72px; flex: none; } .paar.nachlinks .wert { text-align: left; }
+.tourzeile { display: flex; gap: 12px; } .tourzeile span:first-child { width: 42px; flex: none; } .tourzeile span:nth-child(2) { flex: 1; min-width: 0; } .tourzeile span:last-child { text-align: right; max-width: 48%; }
+.geschichte { flex: 1; min-height: 0; padding: 0 20px 10px; } .gzeilen { flex: 1; min-height: 0; overflow-y: auto; } .gzeilen > p { padding: 16px 0; } .gz { display: grid; grid-template-columns: 132px minmax(0, 1fr) 220px 190px 76px; gap: 12px; align-items: center; min-height: 41px; padding: 3px 0; border-bottom: 1px solid var(--kante); } .gz.breit { grid-template-columns: 132px minmax(0, 1fr) 76px; } .gz > :last-child { justify-self: end; } .gz .klein { height: 33px; }
+.gz.oben { position: sticky; top: 0; background: #2A3137; min-height: 46px; font-size: 15px; color: var(--hell); border-color: var(--rand); } .sortiert, .gz.oben button, .az.oben button { display: flex; align-items: center; gap: 5px; padding: 0; border: 0; background: none; font-size: 15px; text-align: left; } .sortiert { font-weight: 600; color: var(--weiss); } .gz.tour .was { font-weight: 600; } .gz.leben .was { color: #E2C37D; }
+.tourblatt { flex: 1; min-height: 0; } .tourkopf { flex: none; display: flex; align-items: baseline; gap: 18px; padding-bottom: 12px; border-bottom: 1.5px solid var(--strich); } .tourkopf h2 { font-size: 28px; } .tourkopf .tinte { margin-left: auto; } .tourinhalt { flex: 1; min-height: 0; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 46px; padding-top: 14px; align-items: start; } .tourinhalt > div { display: flex; flex-direction: column; gap: 9px; } .tourinhalt h3 { font-size: 20px; } .tintenname { font-size: 16px; padding: 0; border: 0; background: none; color: var(--tinteblau); font-weight: 600; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.reden { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; } .reden > * { flex: none; } .antwort .blatt { gap: 6px; padding: 16px 22px; font-size: 17px; } .reden .zeile { max-width: 640px; } .reden .zeile .name { width: 240px; } .reden .zeile .wert { height: 42px; font-size: 16px; } .reden .pfeil { height: 42px; } .bitte { display: flex; align-items: center; gap: 16px; min-height: 40px; } .bitte > .klein { min-width: 330px; } .nachfrage { display: flex; align-items: center; gap: 10px; }
+.allekletterer { gap: 14px; } .alletitel { flex: none; display: flex; align-items: center; gap: 18px; } .alletitel h1 { font-size: 34px; } .alletitel input { width: 250px; margin-left: auto; } .alletitel .weiter { font-size: 16px; } .landwahl { min-width: 210px; height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-color: var(--rand); }
+.alletabelle { flex: 1; min-height: 0; padding: 0 0 8px; } .azeilen { flex: 1; min-height: 0; overflow-y: scroll; } .azeilen::-webkit-scrollbar { width: 10px; } .azeilen::-webkit-scrollbar-thumb { background: var(--rand); border-radius: 5px; } .azunten::-webkit-scrollbar { width: 10px; background: none; } .azunten { flex: none; overflow-y: scroll; background: var(--gewaehlt); } .az { display: grid; grid-template-columns: 42px minmax(0, 280px) 86px 160px minmax(0, 1fr) 190px 110px; gap: 10px; align-items: center; width: 100%; min-height: 41px; padding: 5px 20px; border: 0; border-bottom: 1px solid var(--kante); background: none; text-align: left; font-size: 16px; line-height: 1.25; } .az .wer { font-weight: 600; display: flex; align-items: center; gap: 8px; } .az .wer .zeichnung { color: #E2C37D; } .az .zahl { text-align: right; font-weight: 600; } .az.ich { flex: none; background: var(--gewaehlt); } .az.oben { position: sticky; top: 0; z-index: 1; background: #2A3137; min-height: 46px; color: var(--hell); border-color: var(--rand); } .az.oben button:last-child { justify-content: flex-end; }
+.blaettern { flex: none; display: flex; align-items: center; gap: 12px; padding: 9px 20px 2px; } .blaettern .leise { margin-right: auto; }
+.karriereende .schluss { margin-top: 6px; font-size: 19px; font-weight: 600; color: var(--tinte); } .rueckblick { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; } .endzahlen { flex: none; flex-direction: row; justify-content: space-between; gap: 20px; padding: 14px 20px; } .endzahlen span { display: block; font-size: 15px; color: var(--hell); } .endzahlen strong { font-size: 20px; font-weight: 600; }
+.endkaesten { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; } .rueckzeile { display: flex; gap: 14px; align-items: baseline; } .rueckzeile > .leise:first-child { min-width: 44px; } .rueckzeile .was { flex: 1; min-width: 0; } .rueckzeile .weiter { font-size: 16px; } .rueckzeile .rechts { margin-left: auto; white-space: nowrap; } .danach { flex: 1; min-height: 0; padding: 16px 20px; } .danachzeilen { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; padding-top: 12px; } .danachzeilen .rueckzeile > .leise:first-child { min-width: 96px; } .endwahl { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px; }
+.todwahl { flex: none; display: flex; align-items: center; justify-content: center; gap: 18px; font-size: 17px; }
+
+/* Die Liste der Spielstände */
+.menue.staende { width: 980px; max-height: 720px; } .standliste { display: flex; flex-direction: column; gap: 8px; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
+.spielstand { display: flex; align-items: center; gap: 18px; min-height: 68px; padding: 8px 14px; border: 1px solid #3D4850; border-radius: 4px; flex: none; } .spielstand.jetzt { border-color: var(--blau); } .spielstand .wer, .spielstand .wo { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; } .spielstand .wer { width: 290px; flex: none; } .spielstand .wer strong { font-size: 18px; } .spielstand .wer span { color: var(--sand); } .spielstand .wo { flex: 1; } .spielstand .grund { color: var(--achtung); font-size: 15px; } .spielstand .klein { height: 42px; flex: none; } .spielstand .klein.wichtig { min-width: 96px; }
+/* Der aufgehobene Bericht einer eigenen Tour */
+.tourinhalt > .tourbuch { grid-column: 1 / -1; gap: 22px; } .tourbuch .lesezeile span:first-child { width: 80px; flex: none; color: #5C574B; }
+
+/* ---- Was weitergeht, zeigt es (FIX-14, Punkt 95) ---- */
+.rollt { scrollbar-width: thin; scrollbar-color: var(--hell) rgba(127, 160, 176, 0.18); } .blatt .rollt, .blatt.rollt { scrollbar-color: #5A5547 rgba(90, 85, 71, 0.18); }
+.mehr-unten { -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), rgba(0, 0, 0, 0.18)); mask-image: linear-gradient(#000 calc(100% - 46px), rgba(0, 0, 0, 0.18)); }
+.mehr-rechts { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 70px), rgba(0, 0, 0, 0.18)); mask-image: linear-gradient(90deg, #000 calc(100% - 70px), rgba(0, 0, 0, 0.18)); }
+.kasten.ziele { flex: none; padding: 8px 12px; gap: 2px; } .kasten.ziele .kann { white-space: normal; text-align: right; }
+.zieltitel { flex: none; display: flex; gap: 12px; padding: 14px 0 8px; font-size: 19px; color: var(--sand); } .zieltitel strong { flex: none; }
+.gruende { display: flex; flex-direction: column; gap: 10px; font-size: 18px; max-height: 420px; overflow-y: auto; } .gruende p { flex: none; }
+.umschalter.winzig button { height: 32px; padding: 0 10px; font-size: 14px; }
+.lagerschild.waehlbar, .lagerschild > span:last-child { white-space: normal; } .lagerschild { text-align: right; } .lagerschild.hier { text-align: left; }
+.tag { min-width: 0; } .tag span:last-child { font-size: 14px; letter-spacing: -0.2px; text-align: center; }
+.leiste .stand { min-width: 0; white-space: normal; line-height: 1.15; } .leiste > * { flex-shrink: 0; } .leiste > .stand { flex-shrink: 1; }
+.pack h2 { min-width: 0; overflow-wrap: anywhere; } .pack .oben { flex-wrap: wrap; } .pack .oben h2 { flex: 1 1 130px; }
+[data-steht="packliste"][data-lehre="sagt"] .packen .spalten { margin-bottom: 74px; }
+.ding .knoepfe button { max-width: 100%; height: auto; min-height: 44px; white-space: normal; text-align: left; line-height: 1.15; }      /* auch der längste Satz passt in seine Spalte */

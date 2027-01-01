@@ -30,6 +30,27 @@ public sealed class Formate
     private string T(string schluessel, params (string, object)[] werte) => _kern.Texte.Hole(schluessel, werte);
     private bool Fuss => _kern.Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
 
+    // ---- Sätze, die stehen bleiben ------------------------------------------------------------------------------------------------------------
+    // Ein Satz im Bericht oder im Tagebuch soll später genau so dastehen, auch wenn die Welt weiterläuft, und trotzdem in der Sprache und den Einheiten, die dann gelten (FIX-14, Punkte 5 und 52).
+    // Festgehalten werden deshalb gleich alle Fassungen, hintereinander mit einem Trennzeichen, das in keinem Text vorkommt
+
+    private const char Fassung = '\u0001';
+    /// <summary>Hält Zeilen in allen Sprachen und Einheiten fest. Gerechnet wird dafür mehrmals dasselbe, es darf also nichts würfeln und nichts ändern.</summary>
+    public List<string[]> Fest(Func<IEnumerable<string[]>> zeilen)
+    {
+        string sprache = _kern.Texte.Sprache, einheiten = _kern.Einstellungen.Einheiten; var alle = new List<List<string[]>>();
+        try { foreach (string s in Texte.Sprachen) foreach (string e in Einstellungen.AlleEinheiten) { _kern.Texte.WaehleSprache(s); _kern.Einstellungen.Einheiten = e; alle.Add(zeilen().ToList()); } }
+        finally { _kern.Texte.WaehleSprache(sprache); _kern.Einstellungen.Einheiten = einheiten; }
+        return alle[0].Select((z, i) => z.Select((_, j) => Zusammen(alle.Select(a => a[i][j]).ToArray())).ToArray()).ToList();
+    }
+    public string Fest(Func<string> satz) => Fest(() => new[] { new[] { satz() } })[0][0];
+    private static string Zusammen(string[] f) => f.All(x => x == f[0]) ? f[0] : Fassung + string.Join(Fassung, f);
+    /// <summary>Ein festgehaltener Satz in der Sprache und den Einheiten von jetzt. Ältere Spielstände haben nur eine Fassung, die bleibt, wie sie ist.</summary>
+    public string Lies(string fest)
+    {
+        if (fest.Length == 0 || fest[0] != Fassung) return fest; var f = fest[1..].Split(Fassung); int i = Texte.Sprachen.ToList().IndexOf(_kern.Texte.Sprache) * Einstellungen.AlleEinheiten.Count + (Fuss ? 1 : 0); return f[i < f.Length ? i : 0];
+    }
+
     /// <summary>Zahl mit den Zeichen der Sprache, 4,550 oder 4.550. Eine Null hinter dem Komma fällt weg.</summary>
     public string Zahl(double wert, int stellen = 0)
     {
@@ -53,8 +74,11 @@ public sealed class Formate
     /// <summary>Nur Zahl und Gradzeichen, für die schmale Vorhersage.</summary>
     public string Grad(double celsius) => Zahl(Fuss ? celsius * 1.8 + 32 : celsius) + "°";
 
+    /// <summary>Neuschnee und Ähnliches, in Zentimetern oder Zoll.</summary>
+    public string Zentimeter(double cm) => Fuss ? T("seite.fmt_zoll", ("zahl", Zahl(cm / 2.54))) : T("seite.fmt_zentimeter", ("zahl", Zahl(cm)));
     public string Gewicht(double kg) => T("seite.fmt_kg", ("zahl", Zahl(kg, 1)));
 
+    public static string Monatsname(int monat) => Monate[monat - 1];
     public string Monat(int monat) => T(Monate[monat - 1]);
     public string MonatJahr(int monat, int jahr) => T("seite.fmt_monat_jahr", ("monat", Monat(monat)), ("jahr", jahr));
 
@@ -69,21 +93,26 @@ public sealed class Formate
     /// <summary>Mon</summary>
     public string Wochentag(DateOnly t) => T(TageKurz[(int)Echt(t).DayOfWeek]);
 
-    private static readonly string[] Sturzgruende = { "", "szene.sturz_zu_schwer", "szene.sturz_griff", "szene.sturz_gerutscht", "szene.sturz_getroffen", "szene.sturz_wechte", "szene.sturz_fixseil", "szene.sturz_abseilen", "szene.sturz_pendel", "szene.sturz_steigklemme", "szene.sturz_mitgerissen" };
+    private static readonly string[] Sturzgruende = { "", "szene.sturz_zu_schwer", "szene.sturz_griff", "szene.sturz_gerutscht", "szene.sturz_getroffen", "szene.sturz_wechte", "szene.sturz_fixseil", "szene.sturz_abseilen", "szene.sturz_pendel", "szene.sturz_steigklemme", "szene.sturz_mitgerissen", "szene.sturz_kleine_lawine", "szene.sturz_beben", "szene.sturz_kraft" };
     private static readonly string[] Sturzhalte = { "", "", "szene.halt_ohne_seil", "szene.halt_haken", "szene.halt_seil_riss", "szene.halt_nichts_dazwischen", "szene.halt_anker", "szene.halt_abseilstand" };
     /// <summary>Woran einer gestorben ist. Beim Absturz steht dabei, wann, wie hoch und wo (SPIELTEST-2, Punkt 36). Womit es anfing und was versagt hat, liefert die Rechnung.</summary>
-    public string Todeshergang(Leiten.Tourvorfall x)
+    public string Todeshergang(Leiten.Tourvorfall x) => Hergang(T(Koerpertexte.Schluessel(x.Ursache)), x, x.Ursache == Todesursache.Sturz);
+    private static readonly string[] Unfallstufen = { "szene.unfall_leicht", "szene.unfall_mittel", "szene.unfall_schwer", "szene.unfall_sehr_schwer" };
+    /// <summary>Ein Unfall, den er überlebt hat, mit denselben Angaben wie bei einem Toten (FIX-14, Punkt 6).</summary>
+    public string Unfallhergang(Leiten.Tourvorfall x) => Hergang(T(Unfallstufen[Math.Min((int)x.Art, 3)]), x, x.Grund != Bewegung.Sturzgrund.Keiner);
+    /// <summary>Gezeigt werden volle Stunden. Kurz vor Mitternacht ist das schon der nächste Tag (FIX-14, Punkt 8).</summary>
+    public static (DateOnly Tag, int Stunde) Gerundet(DateOnly tag, double uhr) { int h = (int)Math.Round(uhr, MidpointRounding.AwayFromZero); return (tag.AddDays(h >= 0 ? h / 24 : 0), (h % 24 + 24) % 24); }
+    private string Hergang(string was, Leiten.Tourvorfall x, bool sturz)
     {
-        string was = T(Koerpertexte.Schluessel(x.Ursache)); if (x.Ursache != Todesursache.Sturz) return was;
-        string satz;
-        if (_kern.Gelaende is not { } g || x.Feld < 0 || x.Feld >= g.N) satz = T("szene.tod_absturz_zeit", ("was", was), ("tag", TagMonat(x.Tag)), ("uhr", Uhr((int)Math.Round(x.Uhr) % 24)));
+        string satz; var (am, um) = Gerundet(x.Tag, x.Uhr);
+        if (_kern.Gelaende is not { } g || x.Feld < 0 || x.Feld >= g.N) satz = T("szene.tod_absturz_zeit", ("was", was), ("tag", TagMonat(am)), ("uhr", Uhr(um)));
         else
         {
             var nah = g.OrteInDerNaehe(g.X[x.Feld], g.Y[x.Feld], 300).Where(i => g.Orte[i].Feld >= 0 && g.Orte[i].StehtIm(x.Tag.Year) && g.Orte[i].Name.Length > 0).OrderBy(i => Math.Pow(g.Orte[i].X - g.X[x.Feld], 2) + Math.Pow(g.Orte[i].Y - g.Y[x.Feld], 2)).Select(i => (int?)i).FirstOrDefault();
-            satz = T(nah is null ? "szene.tod_absturz" : "szene.tod_absturz_bei", ("was", was), ("tag", TagMonat(x.Tag)), ("uhr", Uhr((int)Math.Round(x.Uhr) % 24)), ("hoehe", Meter(g.Z[x.Feld])), ("ort", nah is { } n ? _kern.Bergnamen.Ort(g.Ordner, g.Orte[n].Name, _kern.Texte.Sprache == Texte.Grundsprache) : ""));
+            satz = T(nah is null ? "szene.tod_absturz" : "szene.tod_absturz_bei", ("was", was), ("tag", TagMonat(am)), ("uhr", Uhr(um)), ("hoehe", Meter(g.Hoehenangabe(x.Feld))), ("ort", nah is { } n ? _kern.Bergnamen.Ort(g.Ordner, g.Orte[n].Name, _kern.Texte.Sprache == Texte.Grundsprache) : ""));
         }
         // Womit es anfing und warum ihn nichts hielt (FIX-12)
-        foreach (var k in new[] { Sturzgruende[(int)x.Grund], Sturzhalte[(int)x.Halt] }) if (k.Length > 0) satz += ". " + T(k);
+        if (!sturz) return satz; foreach (var k in new[] { Sturzgruende[(int)x.Grund], Sturzhalte[(int)x.Halt] }) if (k.Length > 0) satz += ". " + T(k);
         return x.TiefeM >= 1 ? satz + ". " + T("szene.sturz_tiefe", ("tiefe", Meter(x.TiefeM))) : satz;
     }
 

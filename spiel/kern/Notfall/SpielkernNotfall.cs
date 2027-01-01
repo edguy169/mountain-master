@@ -23,18 +23,19 @@ public sealed partial class Spielkern
     public List<Berganlass> Berganlaesse { get; } = new();
     /// <summary>Lawinen, die jemanden am Berg erfasst haben, mit allem für Schuld und Geschichten (LAWINEN L5 Punkt 8). Wer es in die Welt einträgt, leert die Liste.</summary>
     public List<Leiten.Tourlawine> Berglawinen { get; } = new();
-    /// <summary>Andere Teams am Berg, die helfen können. Füllt S4d, bis dahin leer.</summary>
-    public List<INotfallhelfer> AndereTeams { get; } = new();
     /// <summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
     public string? LandDerSeite { get; set; }
+
+    /// <summary>Wer zuhause auf jemanden wartet und ihn irgendwann vermisst, auch wenn er nichts gesagt hat, null heißt niemand. Setzt die Welt, eine einzelne Tour hat kein Zuhause.</summary>
+    public Func<int, Zuhause?>? WerWartetZuhause { get; set; }
 
     /// <summary>Wer hier und in diesem Jahr von außen kommt.</summary>
     public Rettungsdienst Rettungsdienst => Notfallregeln.Dienst(Notfallregeln.Region(Notfallregeln.Kartennummer(Gelaende!.Ordner), LandDerSeite), Welt!.Jahr.Jahr);
 
     private Notfalldienst Notdienst()
     {
-        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Merkt = Berganlaesse.Add, Lawine = Berglawinen.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
-        n.Andere.AddRange(AndereTeams); if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
+        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, WerWartet = WerWartetZuhause, Merkt = Berganlaesse.Add, Lawine = Berglawinen.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
+        if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
     }
 
     private IReadOnlyList<ToterAmBerg> KommtVorbei(Berggruppe g, IReadOnlyList<int> felder)
@@ -61,7 +62,7 @@ public sealed partial class Spielkern
     private void SchicktBoten(Expedition x, int nummer, DateOnly imDorf, double dorf)
     {
         double gegangen = imDorf.DayNumber - x.Heute.DayNumber - Notfallregeln.PackenTage; if (gegangen >= x.Gehtage || Notfallregeln.Heimweg.BoteErreicht(gegangen - dorf, x.Gehtage - gegangen) is not { } t) return;
-        var da = x.Da.Where(l => l.Nummer != nummer).ToArray(); if (da.Length == 0) return; x.Ereignisse.Add(Bergereignis.Neu("berg.todgeglaubter_zurueck", imDorf.AddDays((int)Math.Ceiling(t)), 12, x.Lager[0].Feld, new[] { nummer }, null, da.Select(l => l.Nummer).ToArray()));
+        int fort = imDorf.AddDays((int)Math.Ceiling(t)).DayNumber - x.Heute.DayNumber; var da = x.Da.Where(l => l.Nummer != nummer).ToArray(); if (da.Length == 0) return; x.Ereignisse.Add(Bergereignis.Neu("berg.todgeglaubter_zurueck", imDorf.AddDays((int)Math.Ceiling(t)), 12, x.Lager[0].Feld, new[] { nummer }, null, da.Select(l => l.Nummer).ToArray()).Mit(("tage", fort > 0 ? fort : null), ("womit", "bote")));
         if (x.Leute.All(l => l.M.Lebt)) foreach (var l in da) l.M.Gemuet.Trauer = 0;
     }
 

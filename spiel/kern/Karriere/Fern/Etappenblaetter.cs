@@ -18,7 +18,7 @@ public static class Etappenblaetter
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
         var linien = mitLinien ? Liniensucher.Suche(k, sage) : new(); var einblicke = mitLinien ? Liniensucher.Einblicke(k, linien) : new();
-        return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, einblicke, Umwege(k, sage));
+        return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, einblicke, Umwege(k, sage), Wege(k, linien));
     }
 
     /// <summary>Dasselbe mit den Linien, die schon in einem Blatt dieser Karte stehen. Gesucht wird nicht noch einmal, das dauert am längsten.</summary>
@@ -26,7 +26,34 @@ public static class Etappenblaetter
     private static Etappenblatt SchreibeMitLinienAus(Spielkern k, Etappenblatt alt, Action<string>? sage)
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; if (alt.Ordner != g.Ordner || alt.KartenN != g.N) throw new InvalidDataException("Das Blatt gehört zu einer anderen Fassung der Karte"); var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
-        var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList(); k.BaueWelt(1963, 1); var blicke = Liniensucher.Einblicke(k, linien); return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, blicke, Umwege(k, sage));
+        var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList(); k.BaueWelt(1963, 1); var blicke = Liniensucher.Einblicke(k, linien); return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, blicke, Umwege(k, sage), Wege(k, linien));
+    }
+
+    /// <summary>Dasselbe Blatt, nur mit den Wegen hinunter und auf den Gipfel dazu (FIX-13). Linien, Umwege und Einblicke bleiben, wie sie sind.</summary>
+    public static Etappenblatt BaueMitWegen(Spielkern k, Etappenblatt alt) => OhneWetter(() =>
+    {
+        var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; if (alt.Ordner != g.Ordner || alt.KartenN != g.N || alt.Routen.Length != g.Routen.Count || alt.Routen.Where((r, i) => r.Id != g.Routen[i].Id).Any()) throw new InvalidDataException("Das Blatt gehört zu einer anderen Fassung der Karte");
+        var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen; var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList();
+        return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, alt.Einblicke, null, Wege(k, linien), alt.AufKarte.Take(alt.N - alt.Hangfelder).ToHashSet());
+    });
+
+    /// <summary>
+    /// Zu jeder Route und Linie, wie es auf den Gipfel geht und wo man hinunterkommt, gesucht auf der Karte. Einmal kennt man alle Routen, dann die, die man 1963, 1980, 2000 und 2020 kennt, und einmal ist kein Seil dabei.
+    /// </summary>
+    private static Blattbauer.Wegplan Wege(Spielkern k, IReadOnlyList<Blattbauer.Rohlinie> linien)
+    {
+        var bekannt = new[] { 2020, 2000, 1980, 1963 }.Select(j => { k.BaueWelt(j, 1); return k.Gelaende!.Routen.Where(r => k.Welt!.Jahr.Kennt(r.Nr)).Select(r => r.Nr).ToHashSet(); }).ToArray();          // dazwischen kommen Routen dazu, auf denen es kürzer hinuntergeht
+        k.BaueWelt(1963, 1); var g = k.Gelaende!; var regeln = k.Unterwegs.Regeln; var felder = new HashSet<int>(); var oben = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal); var schon = new HashSet<(int, int)>();
+        foreach (var r in g.Routen) if (r.Felder.Length > 1 && r.Felder.All(f => f >= 0)) Eine(r.Id, r.Felder, k.ZumGipfel(Bewegung.Weg.Auf(g, r, regeln)), true);
+        foreach (var l in linien) Eine(l.Id, l.Felder, k.ZumGipfelNach(l.Ziel, l.Felder), false);
+        return new(felder, oben);
+        void Eine(string id, int[] kette, Bewegung.Gipfelstueck? s, bool route)
+        {
+            oben[id] = s; if (s is not null) { felder.UnionWith(s.Felder); felder.Add(g.Orte[s.Ort].Feld); } if (k.EndetInDerWand(kette[^1])) return; var auf = s is { Felder.Length: > 1 } ? kette.Concat(s.Felder.Skip(1)).ToArray() : kette;
+            // Neue Linien mit demselben Anfang und Ende kommen auf demselben Weg hinunter oder auf ihrem eigenen, der ohnehin im Blatt steht
+            if (!route && !schon.Add((auf[0], auf[^1]))) return;
+            foreach (var (kennt, seil) in new (Func<Route, bool>, bool)[] { (_ => true, true), (r => bekannt[0].Contains(r.Nr), true), (r => bekannt[1].Contains(r.Nr), true), (r => bekannt[2].Contains(r.Nr), true), (r => bekannt[3].Contains(r.Nr), true), (_ => true, false) }.Take(route ? 6 : 1)) if (Bewegung.Abstiegssuche.Suche(g, auf, r => kennt(r) || r.Id == id, regeln, seil) is { } w) felder.UnionWith(w);
+        }
     }
 
     private const int Koepfe = 12;

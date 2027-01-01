@@ -46,6 +46,10 @@ public interface ILeute
     // ---- Fragen ----
     /// <summary>Was jemand heute wirklich kann, mit Form und Alter (P62, P121). Kann eine Kommazahl sein.</summary>
     double Koennen(int wer, Faehigkeit f);
+    /// <summary>Dasselbe an einer Stelle, die so schwer ist. Unter 5 zählen Alter und bleibende Schäden bei Fels und Eis nicht (§ 10.6).</summary>
+    double Koennen(int wer, Faehigkeit f, double schwer) => Koennen(wer, f);
+    /// <summary>Was jemand gelernt hat, mit dem, was Alter und Verschleiß übrig lassen, ohne Verletzung und Form. Danach schätzen ihn die anderen ein.</summary>
+    double MitAlter(int wer, Faehigkeit f) => Koennen(wer, f);
     /// <summary>Wie viele Punkte ihm durch fehlende Form gerade fehlen, 0 bei voller Form (P62).</summary>
     double FehltForm(int wer, Faehigkeit f);
     /// <summary>Bis zu diesem Tag kann er wegen einer Verletzung oder Krankheit nicht klettern, sonst nichts.</summary>
@@ -178,7 +182,8 @@ public sealed record Gestorben(int Wer, Todesart Art, string Ziel, Todesursache 
 /// <param name="Schwere">1 leicht, 2 mittel, 3 schwer, 4 lebensgefährlich, wie die Stufen im Körper des Kletterers.</param>
 public sealed record Verletzt(int Wer, DateOnly Bis, int Schwere) : Meldung;
 public sealed record Genesen(int Wer) : Meldung;
-public sealed record Umgezogen(int Wer, string Von, string Nach) : Meldung;
+/// <param name="NichtsDabei">Er ist von einer Reise einfach nicht heimgefahren.</param>
+public sealed record Umgezogen(int Wer, string Von, string Nach, bool NichtsDabei = false) : Meldung;
 public sealed record KoennenGestiegen(int Wer, Faehigkeit Faehigkeit, int Wert) : Meldung;
 /// <summary>Von einer Verletzung oder Krankheit bleibt für immer etwas (P121). Ein Anlass, über das Klettern nachzudenken (P289).</summary>
 public sealed record SchadenGeblieben(int Wer, Zustandsart Art, Stufe Stufe) : Meldung;

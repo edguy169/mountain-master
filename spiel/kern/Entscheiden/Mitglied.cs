@@ -12,7 +12,9 @@ public sealed class Mitglied
     public Geher Geher { get; }
     public Wesen Wesen { get; }
     public Gemuet Gemuet { get; init; } = new();
-    public Blick Blick { get; init; } = new();
+    /// <summary>Wie er auf Berg und Karte schaut. Was Alter und Verschleiß kosten, ist schon abgezogen.</summary>
+    public Blick Blick { get => Koerper.Alt > 0 || Wer.Verschleiss.Count > 0 ? _blick.MitAlter(Koerper) : _blick; init => _blick = value with { Fels = value.FelsLeicht, Eis = value.EisLeicht, SteilAb = 0 }; }
+    private readonly Blick _blick = new();
     /// <summary>Seine eigene Karte. Ohne Angabe weiß er alles, wie es wirklich ist.</summary>
     public EigeneKarte? Karte { get; init; }
     /// <summary>Wie wichtig ihm dieses Ziel ist. Von Gipfel und Route zählt das höhere (P183).</summary>
@@ -31,6 +33,9 @@ public sealed class Mitglied
     internal readonly HashSet<int> Zog = new();
     /// <summary>Wer ihm Last abgenommen hat und wie viel (P130).</summary>
     internal (int Wer, double Kg)? Abgegeben;
+    /// <summary>So geht er durch einen bestimmten Hang, weil der Spieler es so wollte. Überall sonst gehen sie, wie es vernünftig ist.</summary>
+    internal (HashSet<(int Von, int Bis)> Wo, Bewegung.Abstand Wie)? Gang;
+    internal Bewegung.Abstand? Wunschgang(Bewegung.Stelle st) => Gang is { } g && g.Wo.Contains((st.FeldVon, st.FeldBis)) ? g.Wie : null;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
     public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;
     /// <summary>Tagesrationen, die er noch hat.</summary>

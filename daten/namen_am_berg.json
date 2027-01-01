@@ -339,12 +339,6 @@
    "orte": {
     "Fuß der Nose": "the foot of the Nose",
     "Ausstieg der Nose": "the top of the Nose",
-    "Camp 4 (Zeltplatz der Kletterer)": "Camp 4",
-    "Camp 7 (Lower River)": "Camp 7",
-    "Camp 15 (Upper River)": "Camp 15",
-    "Camp 14 (Lower Pines)": "Camp 14",
-    "Camp 11 (Upper Pines)": "Camp 11",
-    "Camp 12 (North Pines)": "Camp 12",
     "Housekeeping Camp (Camp 16)": "Housekeeping Camp",
     "Village Store (Laden und Restaurant)": "Village Store",
     "Degnan's (Laden und Bäckerei)": "Degnan's",
@@ -361,7 +355,36 @@
     "Happy Isles, Beginn des John Muir Trail": "Happy Isles",
     "Snow Creek Trail, Beginn hinter dem Mirror Lake": "the start of the Snow Creek Trail",
     "Stahlseile am Half Dome": "the Half Dome cables",
-    "Punkt 2.735": "Point 2735"
+    "Punkt 2.735": "Point 2735",
+    "Sickle Ledge": "the Sickle Ledge",
+    "Dolt Tower": "the Dolt Tower",
+    "El Cap Tower": "the El Cap Tower",
+    "Camp IV": "Camp IV",
+    "Camp V": "Camp V",
+    "Camp VI": "Camp VI",
+    "Mammoth Terraces": "the Mammoth Terraces",
+    "Heart Ledges": "the Heart Ledges",
+    "Hollow Flake Ledge": "the Hollow Flake Ledge",
+    "The Alcove": "The Alcove",
+    "El Cap Spire": "the El Cap Spire",
+    "The Block": "The Block",
+    "Long Ledge": "the Long Ledge",
+    "Round Table Ledge": "the Round Table Ledge",
+    "Gray Ledges": "the Gray Ledges",
+    "Felsabsatz in der Südwestwand, 2.100 m": "the rock ledge on the southwest face at 2,100 m",
+    "Thanksgiving Ledge": "the Thanksgiving Ledge",
+    "Felsabsatz in der Südwestwand, 1.700 m": "the rock ledge on the southwest face at 1,700 m",
+    "Felsabsatz in der Südwestwand, 1.900 m": "the rock ledge on the southwest face at 1,900 m",
+    "Felsabsatz in der Südostwand, 1.950 m": "the rock ledge on the southeast face at 1,950 m",
+    "Felsabsatz in der Südostwand, 1.750 m": "the rock ledge on the southeast face at 1,750 m",
+    "Felsabsatz in der Südostwand, 2.000 m": "the rock ledge on the southeast face at 2,000 m",
+    "Felsabsatz in der Südostwand, 1.900 m": "the rock ledge on the southeast face at 1,900 m",
+    "Camp 4": "Camp 4",
+    "Camp 7": "Camp 7",
+    "Camp 15": "Camp 15",
+    "Camp 14": "Camp 14",
+    "Camp 11": "Camp 11",
+    "Camp 12": "Camp 12"
    },
    "routen": {
     "ROUTE_EL_CAPITAN_WEST_FACE": "the West Face",
@@ -394,7 +417,6 @@
     "Rottalhütte (SAC)": "the Rottal Hut",
     "Sattel zwischen Gletscherhorn und Ebnefluh": "the saddle between Gletscherhorn and Ebnefluh",
     "Sattel zwischen P. 3946 und dem Hauptgipfel": "the saddle between Point 3946 and the Main Summit",
-    "Konkordiahütte (SAC Grindelwald)": "the Konkordia Hut",
     "Kleine Scheidegg (Pass und Bahnhof)": "Kleine Scheidegg",
     "Station Eigergletscher": "Eigergletscher Station",
     "Station Rotstock (in der Westflanke)": "Rotstock Station",
@@ -409,7 +431,6 @@
     "Eigerjoch (Einstieg Südgrat)": "Eigerjoch",
     "Schwieriger Riss": "the Difficult Crack",
     "Hinterstoisser-Quergang": "the Hinterstoisser Traverse",
-    "Schwalbennest (Biwakplatz)": "the Swallow's Nest",
     "Erstes Eisfeld": "the First Icefield",
     "Zweites Eisfeld": "the Second Icefield",
     "Todesbiwak": "Death Bivouac",
@@ -419,18 +440,12 @@
     "Ausstiegsrisse": "the Exit Cracks",
     "Rote Fluh (helle, überhängende Wand)": "the Rote Fluh",
     "Grosser Turm (Gendarm im Mittellegigrat)": "the Great Tower",
-    "Sattel zwischen Ebnefluh und Gletscherhorn": "the saddle between Ebnefluh and Gletscherhorn",
-    "Mönchsjochhütte (SAC)": "the Mönchsjoch Hut",
     "Vorgipfel des Grünegghorns (Punkt 3787)": "the fore-summit of the Grünegghorn",
     "Lücke zwischen Grünegghorn und Gross Grünhorn": "the gap below the Gross Grünhorn",
-    "Ewigschneefeld (Lagerplatz am Fuß der Südwestflanke)": "Ewigschneefeld",
-    "Rottalhütte SAC": "the Rottal Hut",
     "Silberhornhütte SAC": "the Silberhorn Hut",
     "Schmadrihütte SAC": "the Schmadri Hut",
     "Guggihütte SAC": "the Guggi Hut",
     "Rotbrätt (Gratturm im Nordwestgrat)": "Rotbrätt",
-    "Schmadrihütte (AACB)": "the Schmadri Hut",
-    "Gletscherbecken unter der Lauper-Rippe (SummitPost: etwa 3100 m)": "the glacier below the Lauper Rib",
     "Einmündung der Lauper-Route in den Nordostgrat (SummitPost: etwa 4030 m)": "the top of the Lauper Route",
     "Nollen (Eiswall am Nordwestbollwerk)": "the Nollen",
     "Mönchsplateau (Ende des Felsbollwerks)": "the Mönch Plateau",
@@ -451,7 +466,6 @@
     "Scharte beim Punkt 3468": "the notch at Point 3468",
     "Punkt 3404 m (Nordnordwestgrat)": "Point 3404",
     "Oberaarjochhütte (SAC)": "the Oberaarjoch Hut",
-    "Oberaletschhütte (SAC Chasseral)": "the Oberaletsch Hut",
     "Mittelaletschbiwak (SAC, 2019 zerstört)": "Mittelaletschbiwak",
     "Kopf der Haslerrippe (Punkt 3718)": "the top of the Hasler Rib",
     "Punkt 3947 am Südostgrat": "the Point 3947 on the Southeast Ridge",
@@ -459,7 +473,6 @@
     "Punkt 3396 am Fuß des Südwestsporns": "Point 3396",
     "Oberaletschhütte (SAC)": "the Oberaletsch Hut",
     "Finsteraarhornhütte (SAC)": "the Finsteraarhorn Hut",
-    "Finsteraarhornhütte (SAC Oberhasli)": "the Finsteraarhorn Hut",
     "Frühstücksplatz (Punkt 3616)": "the Breakfast Place",
     "Vorgipfel Punkt 4167": "the fore-summit Point 4167",
     "Punkt 3883 (Meyers Spitze)": "Point 3883",
@@ -504,7 +517,10 @@
     "Lonzahörner (3543 m)": "Lonzahörner",
     "Wannenzwillinge (3426 m)": "Wannenzwillinge",
     "Sattelhorn (3721 m)": "Sattelhorn",
-    "Strahlhorn (3192 m)": "Strahlhorn"
+    "Strahlhorn (3192 m)": "Strahlhorn",
+    "Schwalbennest": "the Swallow's Nest",
+    "Ewigschneefeld": "the Ewigschneefeld",
+    "Unter der Lauper-Rippe": "the campsite below the Lauper Rib"
    },
    "routen": {
     "ROUTE_BENI_FLUE_EBNEFLUH_FROM_KONKORDIAH_TTE_SOUTH_SIDE": "the Northeast Flank",
@@ -743,48 +759,377 @@
     "Fuß der Zweiten Stufe": "the foot of the Second Step",
     "Oberkante der Zweiten Stufe": "the top of the Second Step",
     "Dritte Stufe": "the Third Step",
-    "Basislager Süd im Khumbu": "the Khumbu Base Camp",
-    "Lager 1 über dem Eisbruch": "Camp 1 above the Icefall",
-    "Lager 2 im Westlichen Cwm": "Camp 2 in the Western Cwm",
-    "Lager 3 an der Lhotse-Flanke": "Camp 3 on the Lhotse Face",
-    "Lager 4 an der Schildkröte (Turtle)": "Camp 4 at the Turtle",
     "Engstelle des Lhotse-Couloirs": "the narrows of the Lhotse Couloir",
-    "Vorgeschobenes Basislager Nord": "the northern Advanced Base Camp",
-    "Basislager Kangshung (5240)": "the Kangshung Base Camp",
     "Einstieg Hornbein-Couloir (8000)": "the foot of the Hornbein Couloir",
     "Hornbein-Couloir, Ausstieg (8500)": "the top of the Hornbein Couloir",
     "Westschulter 1963 (7450)": "the West Shoulder",
     "Fuß des Felsbands der Südwestwand (8200)": "the foot of the Rock Band",
-    "Lager 6 der Briten 1975 über dem Felsband (8320)": "the old camp above the Rock Band",
     "Fuß des Französischen Couloirs": "the foot of the French Couloir",
     "Nordostgrat über dem Französischen Couloir": "the Northeast Ridge above the French Couloir",
     "Steigeisenpunkt am Fuß der Kopfwand": "the foot of the headwall",
     "Ende der Kopfwand am Südwestgrat": "the top of the headwall",
-    "Gipfel Lhotse Shar": "Lhotse Shar",
-    "Hauptgipfel des Lhotse (Beginn des Grats zum Lhotse Middle)": "Lhotse",
     "Makalu Südostgipfel": "the Southeast Summit of Makalu",
     "Südostgipfel": "the Southeast Summit",
-    "Lager 2 auf dem Gelben Turm": "Camp 2 on the Yellow Tower",
-    "Lager 3 unter der Dablam": "Camp 3 below the Dablam",
-    "Lager 1 am Südwestgrat": "Camp 1 on the Southwest Ridge",
     "Lobuche (Dorf)": "Lobuche",
-    "Mera Hochlager": "the Mera High Camp",
-    "Basislager bei Gorak Shep (Pumori)": "the camp at Gorak Shep",
     "West Col und Lager 1": "the West Col",
     "Makalu La, Lager 5 der Franzosen 1954": "the Makalu La",
-    "Schneekuppe am Ende der Fixseile 1998": "the snow dome",
     "Schneekuppe vor dem Gipfelaufbau": "the snow dome",
     "Querung unter der dreieckigen Felswand": "the traverse",
     "Erster Felszacken am Nordostgrat": "the First Pinnacle",
     "Kiesige Scharte am Beginn des Nordwestgrats": "the gravel notch",
     "Gipfelplateau, höchster Punkt 2015, nicht der wahre Gipfel": "the summit plateau",
     "Hochfläche unter dem Gipfel (Biwak 1982)": "the summit plateau",
-    "Seen von Na Wagla, vorgeschobenes Basislager der Briten 1989": "the lakes of Na Wagla",
-    "Pumori-Hospiz (Lager 5, 1962) auf der Schulter unter dem Gipfelaufbau": "the shoulder",
     "Thugla, Unterkunft der Amerikaner 2015": "Thugla",
     "Pfeilerkopf am Südostgrat mit rotem Granitabbruch": "the top of the red pillar",
     "Séraczone der Nordostwand": "the seracs",
-    "Lhotse Shar Gletscher am Fuß des Sattels": "the Lhotse Shar Glacier"
+    "Lhotse Shar Gletscher am Fuß des Sattels": "the Lhotse Shar Glacier",
+    "Lhotse": "Lhotse",
+    "Lhotse Shar": "Lhotse Shar",
+    "Basislager auf der Imja-Seite": "the Base Camp on the Imja side",
+    "Basislager auf der Imja-Moräne": "the Base Camp on the Imja moraine",
+    "Vorgeschobenes Basislager am Ostende der Moräne": "the Advanced Base Camp at the east end of the moraine",
+    "Basislager unter der Nordwestwand": "the Base Camp below the northwest face",
+    "Geröllabsatz unter der Nordwestwand, 5.250 m": "the scree shelf below the northwest face at 5,250 m",
+    "Vorgeschobenes Basislager am Fuß des Nordgrats": "the Advanced Base Camp at the foot of the north ridge",
+    "Pareshaya Gyab": "Pareshaya Gyab",
+    "An der Südseite": "the campsite on the south side",
+    "Geröllabsatz am Südwestgrat": "the scree shelf on the southwest ridge",
+    "Am oberen Rand der Wiesen": "the campsite at the upper edge of the meadows",
+    "Basislager im Khumbu": "the Khumbu Base Camp",
+    "Über dem Eisbruch, 6.050 m": "the campsite above the icefall at 6,050 m",
+    "Im Westlichen Cwm": "the campsite in the Western Cwm",
+    "An der Lhotse-Flanke, 7.150 m": "the campsite on the Lhotse Face at 7,150 m",
+    "An der Schildkröte": "the campsite at the Turtle",
+    "Basislager am Rand des Lhotse-Gletschers, 5.100 m": "the Base Camp at the edge of the Lhotse Glacier at 5,100 m",
+    "An den unteren Felsbändern": "the campsite at the lower rock bands",
+    "Rechts des Zentralcouloirs": "the campsite right of the central couloir",
+    "Firnabsatz in der Südwand, 6.800 m": "the snow ledge on the south face at 6,800 m",
+    "Hinter einem Felsvorsprung": "the campsite behind a rock outcrop",
+    "Auf dem Pfeiler, 7.350 m": "the campsite on the pillar at 7,350 m",
+    "Felsabsatz in der Südwand, 7.800 m": "the rock ledge on the south face at 7,800 m",
+    "Felsabsatz in der Südwand, 8.250 m": "the rock ledge on the south face at 8,250 m",
+    "Unter dem überhängenden Felssporn": "the campsite below the overhanging rock spur",
+    "Am Fuß des Felspfeilers": "the campsite at the foot of the rock pillar",
+    "Am Nordgrat des Lhotse": "the campsite on the north ridge of Lhotse",
+    "Basislager am Lhotse-Shar-Gletscher, 5.200 m": "the Base Camp on the Lhotse-Shar Glacier at 5,200 m",
+    "Auf dem Südostgrat des Lhotse Shar": "the campsite on the southeast ridge of Lhotse Shar",
+    "Auf einem Eisturm": "the campsite on an ice tower",
+    "In der Südostflanke unter einer Randkluft": "the campsite on the southeast flank below a bergschrund",
+    "Unter einer Randkluft": "the campsite below a bergschrund",
+    "Basislager unter der Südwand, 5.100 m": "the Base Camp below the south face at 5,100 m",
+    "Vorgeschobenes Basislager unter der Südwand": "the Advanced Base Camp below the south face",
+    "Geröllabsatz unter der Südwand, 5.800 m": "the scree shelf below the south face at 5,800 m",
+    "Firnabsatz in der Südwand, 6.250 m": "the snow ledge on the south face at 6,250 m",
+    "Basislager am Lhotse-Shar-Gletscher, 5.220 m": "the Base Camp on the Lhotse-Shar Glacier at 5,220 m",
+    "Über dem Sattel, 5.900 m": "the campsite above the col at 5,900 m",
+    "Auf gegrabener Terrasse": "the campsite on a dug terrace",
+    "Auf dem obersten Hängegletscher": "the campsite on the uppermost hanging glacier",
+    "Links am Südostgrat": "the campsite to the left on the southeast ridge",
+    "Basislager am Rand des Lhotse-Gletschers, 5.350 m": "the Base Camp at the edge of the Lhotse Glacier at 5,350 m",
+    "Über dem Sattel, 5.850 m": "the campsite above the col at 5,850 m",
+    "Felsabsatz am Südgrat, 6.350 m": "the rock ledge on the south ridge at 6,350 m",
+    "Firnabsatz am Südgrat, 6.650 m": "the snow ledge on the south ridge at 6,650 m",
+    "Firnabsatz am Südgrat, 7.050 m": "the snow ledge on the south ridge at 7,050 m",
+    "Firnabsatz am Südgrat, 7.300 m": "the snow ledge on the south ridge at 7,300 m",
+    "Vorgeschobenes Basislager am Fuß des Nordsattels": "the Advanced Base Camp at the foot of the North Col",
+    "Firnabsatz am Nordgrat, 7.400 m": "the snow ledge on the north ridge at 7,400 m",
+    "Felsabsatz am Nordostgrat, 8.100 m": "the rock ledge on the northeast ridge at 8,100 m",
+    "Firnabsatz am Nordostgrat, 8.500 m": "the snow ledge on the northeast ridge at 8,500 m",
+    "Firnabsatz am Nordgrat, 7.800 m": "the snow ledge on the north ridge at 7,800 m",
+    "Unter dem Nordostgrat": "the campsite below the northeast ridge",
+    "Am Eingang des Großen Couloirs": "the campsite at the entrance of the Great Couloir",
+    "Im Großen Couloir": "the campsite in the Great Couloir",
+    "Firnabsatz in der Nordwand, 6.900 m": "the snow ledge on the north face at 6,900 m",
+    "Firnabsatz in der Nordwand, 6.905 m": "the snow ledge on the north face at 6,905 m",
+    "Firnabsatz in der Nordwand, 7.700 m": "the snow ledge on the north face at 7,700 m",
+    "Im Japanischen Couloir": "the campsite in the Japanese Couloir",
+    "Westschulter": "the West Shoulder",
+    "Felsabsatz am Westgrat, 7.650 m": "the rock ledge on the west ridge at 7,650 m",
+    "Im Hornbein-Couloir": "the campsite in the Hornbein Couloir",
+    "Firnabsatz am Westgrat, 6.750 m": "the snow ledge on the west ridge at 6,750 m",
+    "Firnabsatz am Westgrat, 7.150 m": "the snow ledge on the west ridge at 7,150 m",
+    "Felsabsatz am Westgrat, 8.100 m": "the rock ledge on the west ridge at 8,100 m",
+    "Firnabsatz in der Südwestwand, 7.000 m": "the snow ledge on the southwest face at 7,000 m",
+    "Firnabsatz in der Südwestwand, 7.200 m": "the snow ledge on the southwest face at 7,200 m",
+    "Firnabsatz in der Südwestwand, 7.750 m": "the snow ledge on the southwest face at 7,750 m",
+    "Über dem Felsband, 8.320 m": "the campsite above the rock band at 8,320 m",
+    "Firnabsatz am Südpfeiler": "the snow ledge on the south pillar",
+    "Felsabsatz am Südpfeiler": "the rock ledge on the south pillar",
+    "Über dem Felsband, 8.300 m": "the campsite above the rock band at 8,300 m",
+    "Firnabsatz am Südwestpfeiler, 7.350 m": "the snow ledge on the southwest pillar at 7,350 m",
+    "Felsabsatz am Südwestpfeiler, 7.850 m": "the rock ledge on the southwest pillar at 7,850 m",
+    "Felsabsatz am Südwestpfeiler, 8.250 m": "the rock ledge on the southwest pillar at 8,250 m",
+    "Felsabsatz am Westgrat, 8.500 m": "the rock ledge on the west ridge at 8,500 m",
+    "Basislager am Kangshung-Gletscher": "the Base Camp on the Kangshung Glacier",
+    "Auf dem Pfeiler, 6.250 m": "the campsite on the pillar at 6,250 m",
+    "Felsabsatz in der Kangshung-Wand": "the rock ledge on the Kangshung Face",
+    "Firnabsatz in der Kangshung-Wand": "the snow ledge on the Kangshung Face",
+    "Firnabsatz unter dem Südostgrat": "the snow ledge below the southeast ridge",
+    "Firnabsatz am Nordsporn": "the snow ledge on the north spur",
+    "Am Fuß des Hornbein-Couloirs": "the campsite at the foot of the Hornbein Couloir",
+    "Vorgeschobenes Basislager am Fuß des Nordostgrats": "the Advanced Base Camp at the foot of the northeast ridge",
+    "Firnabsatz am Nordostgrat, 7.850 m": "the snow ledge on the northeast ridge at 7,850 m",
+    "Am Ostrongbuk-Gletscher": "the campsite on the East Rongbuk Glacier",
+    "Felsabsatz am Nordgrat, 7.600 m": "the rock ledge on the north ridge at 7,600 m",
+    "Im Eisbruch, 5.900 m": "the campsite in the icefall at 5,900 m",
+    "Am oberen Ende des Eisbruchs, 6.150 m": "the campsite at the upper end of the icefall at 6,150 m",
+    "Am Fuß der Lhotse-Flanke": "the campsite at the foot of the Lhotse Face",
+    "An der Lhotse-Flanke, 7.000 m": "the campsite on the Lhotse Face at 7,000 m",
+    "An der Lhotse-Flanke, 7.300 m": "the campsite on the Lhotse Face at 7,300 m",
+    "Auf dem Südsattel": "the campsite on the South Col",
+    "Firnabsatz am Südostgrat, 8.500 m": "the snow ledge on the southeast ridge at 8,500 m",
+    "Basislager am Westufer des Nuptse-Gletschers": "the Base Camp on the west bank of the Nuptse Glacier",
+    "Felsabsatz unter dem Mittelgrat": "the rock ledge below the central ridge",
+    "Felsabsatz am Mittelgrat": "the rock ledge on the central ridge",
+    "Auf winziger Plattform oben auf einem Felspfeiler": "the campsite on a tiny platform high on a rock pillar",
+    "Auf dem Schneesattel zwischen Grat und Wand": "the campsite at the snow col between the ridge and the face",
+    "Am oberen Ende des Eishangs": "the campsite at the upper end of the ice slope",
+    "An der unteren Ecke des unteren Schneefelds": "the campsite at the lower corner of the lower snowfield",
+    "Auf sehr kleiner Plattform unter der Gipfelrinne": "the campsite on a very small platform below the summit gully",
+    "Auf kleiner Felsleiste in der Gipfelrinne": "the campsite on a small rock shelf in the summit gully",
+    "Vorgeschobenes Basislager auf dem Gletscher unter der Südwand": "the Advanced Base Camp on the glacier below the south face",
+    "Firnabsatz in der Südwand, 6.500 m": "the snow ledge on the south face at 6,500 m",
+    "Firnabsatz in der Südwand des Nuptse": "the snow ledge on the south face of Nuptse",
+    "Vorgeschobenes Basislager auf dem Gletscher unter der Westwand": "the Advanced Base Camp on the glacier below the west face",
+    "Unter hartem Eis der Westwand": "the campsite below hard ice of the west face",
+    "Felsabsatz in der Westwand, 6.300 m": "the rock ledge on the west face at 6,300 m",
+    "Zwischen dünnen Eisblöcken und Fels": "the campsite between thin ice blocks and the rock",
+    "Unter einem großen Serac": "the campsite below a large serac",
+    "Vorgeschobenes Basislager am Fuß des Westgrats": "the Advanced Base Camp at the foot of the west ridge",
+    "Firnabsatz am Westgrat, 6.100 m": "the snow ledge on the west ridge at 6,100 m",
+    "Basislager im Khumbu am Fuß des Eisbruchs": "the Base Camp in the Khumbu at the foot of the icefall",
+    "Am Fuß des Nordpfeilers": "the campsite at the foot of the north pillar",
+    "Am Bergschrund": "the campsite at the bergschrund",
+    "Firnabsatz am Nordpfeiler": "the snow ledge on the north pillar",
+    "Firnabsatz am Nordgrat, 7.550 m": "the snow ledge on the north ridge at 7,550 m",
+    "Basislager am Ende des Barun-Gletschers": "the Base Camp at the end of the Barun Glacier",
+    "Basislager im Barun-Tal, 4.700 m": "the Base Camp in the Barun Valley at 4,700 m",
+    "Firnabsatz in der Südwand, 5.300 m": "the snow ledge on the south face at 5,300 m",
+    "Firnabsatz in der Südwand, 5.800 m": "the snow ledge on the south face at 5,800 m",
+    "Auf dem Chago-Gletscher": "the campsite on the Chago Glacier",
+    "Auf dem hängenden Balkon": "the campsite on the hanging balcony",
+    "Basislager im Barun-Khola-Tal am Fuß des Makalu": "the Base Camp in the Barun-Khola Valley at the foot of Makalu",
+    "Am zweiten Eisriegel": "the campsite at the second ice barrier",
+    "Nach der Mischwand": "the campsite after the mixed wall",
+    "Basislager am oberen Barun-Gletscher": "the Base Camp on the upper Barun Glacier",
+    "Firnabsatz am Nordwestgrat, 5.400 m": "the snow ledge on the northwest ridge at 5,400 m",
+    "Firnabsatz am Nordwestgrat, 5.900 m": "the snow ledge on the northwest ridge at 5,900 m",
+    "Firnfläche am Nordwestgrat": "the snowfield on the northwest ridge",
+    "Felsabsatz am Nordwestgrat, 7.200 m": "the rock ledge on the northwest ridge at 7,200 m",
+    "Basislager im Barun-Tal, 4.850 m": "the Base Camp in the Barun Valley at 4,850 m",
+    "Wiese am Fuß des Nordwestgrats": "the meadow at the foot of the northwest ridge",
+    "Felsabsatz am Nordwestgrat, 5.800 m": "the rock ledge on the northwest ridge at 5,800 m",
+    "Am Chago-Gletscher": "the campsite on the Chago Glacier",
+    "Unter der Eiswand": "the campsite below the ice wall",
+    "Im Eisbruch, 5.300 m": "the campsite in the icefall at 5,300 m",
+    "Über dem Eisbruch, 5.900 m": "the campsite above the icefall at 5,900 m",
+    "Unter dem Südsattel": "the campsite below the south col",
+    "Auf dem Dom des Südostgrats": "the campsite on the dome of the southeast ridge",
+    "In der Felsnische jenseits des Gendarmen": "the campsite in the rock niche beyond the gendarme",
+    "Firnabsatz am Südostgrat, 7.850 m": "the snow ledge on the southeast ridge at 7,850 m",
+    "Basislager unter der Südwand, 4.950 m": "the Base Camp below the south face at 4,950 m",
+    "Firnabsatz in der Südwand, 5.850 m": "the snow ledge on the south face at 5,850 m",
+    "Am Fuß der Südwand": "the campsite at the foot of the south face",
+    "Firnabsatz in der unteren Südwand": "the snow ledge on the lower south face",
+    "Felsabsatz in der Südwand, 7.000 m": "the rock ledge on the south face at 7,000 m",
+    "Firnabsatz in der Südwand, 8.050 m": "the snow ledge on the south face at 8,050 m",
+    "Firnabsatz am Südwestpfeiler, 5.800 m": "the snow ledge on the southwest pillar at 5,800 m",
+    "Firnabsatz am Südwestpfeiler, 6.200 m": "the snow ledge on the southwest pillar at 6,200 m",
+    "Firnabsatz am Südwestpfeiler, 6.700 m": "the snow ledge on the southwest pillar at 6,700 m",
+    "Firnabsatz am Südwestpfeiler, 7.300 m": "the snow ledge on the southwest pillar at 7,300 m",
+    "Auf dem Sattel": "the campsite at the col",
+    "Felsabsatz am Westpfeiler, 5.300 m": "the rock ledge on the west pillar at 5,300 m",
+    "Firnabsatz am Westpfeiler, 5.900 m": "the snow ledge on the west pillar at 5,900 m",
+    "Felsabsatz am Westpfeiler, 6.550 m": "the rock ledge on the west pillar at 6,550 m",
+    "Felsabsatz am Westpfeiler, 7.400 m": "the rock ledge on the west pillar at 7,400 m",
+    "In einer Scharte": "the campsite in a notch",
+    "Felsabsatz am Westpfeiler, 7.700 m": "the rock ledge on the west pillar at 7,700 m",
+    "Felsabsatz am Nordostgrat, 4.650 m": "the rock ledge on the northeast ridge at 4,650 m",
+    "Firnabsatz am Nordostgrat, 5.200 m": "the snow ledge on the northeast ridge at 5,200 m",
+    "Unter der Eiswand am Nordostgrat": "the campsite below the ice wall on the northeast ridge",
+    "Firnabsatz am Nordwestgrat, 7.650 m": "the snow ledge on the northwest ridge at 7,650 m",
+    "Geröllabsatz unter der Südwand, 5.200 m": "the scree shelf below the south face at 5,200 m",
+    "Firnabsatz unter der Westwand": "the snow ledge below the west face",
+    "Firnabsatz unter dem Makalu La": "the snow ledge below Makalu La",
+    "Firnabsatz am Makalu La": "the snow ledge at Makalu La",
+    "Felsabsatz in der Nordwand, 5.950 m": "the rock ledge on the north face at 5,950 m",
+    "Firnabsatz in der Nordwand, 6.500 m": "the snow ledge on the north face at 6,500 m",
+    "Auf dem Eisbuckel": "the campsite on the ice hump",
+    "Auf der Tibetseite": "the campsite on the Tibetan side",
+    "Firnabsatz in der Nordwand, 8.250 m": "the snow ledge on the north face at 8,250 m",
+    "Basislager unter der Südwand, 4.700 m": "the Base Camp below the south face at 4,700 m",
+    "Felsabsatz in der Südwand, 5.050 m": "the rock ledge on the south face at 5,050 m",
+    "Eisabsatz in der Südwand": "the ice ledge on the south face",
+    "Firnabsatz in der Südwand, 6.550 m": "the snow ledge on the south face at 6,550 m",
+    "Firnabsatz in der Südwand, 7.000 m": "the snow ledge on the south face at 7,000 m",
+    "Firnabsatz in der Westwand, 6.700 m": "the snow ledge on the west face at 6,700 m",
+    "Felsabsatz in der Westwand, 7.200 m": "the rock ledge on the west face at 7,200 m",
+    "Felsabsatz in der Westwand, 7.600 m": "the rock ledge on the west face at 7,600 m",
+    "Felsabsatz in der Westwand, 7.800 m": "the rock ledge on the west face at 7,800 m",
+    "Basislager am Südwestgrat": "the Base Camp on the southwest ridge",
+    "Vorgeschobenes Basislager am Südwestgrat": "the Advanced Base Camp on the southwest ridge",
+    "Felsabsatz am Südwestgrat": "the rock ledge on the southwest ridge",
+    "Auf dem Gelben Turm": "the campsite on the Yellow Tower",
+    "Unter der Dablam": "the campsite below the Dablam",
+    "Firnabsatz am Südwestgrat": "the snow ledge on the southwest ridge",
+    "Basislager am Ama-Dablam-Gletscher": "the Base Camp by the Ama-Dablam Glacier",
+    "Am Sattel der Nordschulter": "the campsite at the col of the north shoulder",
+    "Felsabsatz am Nordgrat, 6.000 m": "the rock ledge on the north ridge at 6,000 m",
+    "Felsabsatz am Nordgrat, 6.400 m": "the rock ledge on the north ridge at 6,400 m",
+    "Felsabsatz am Nordostsporn": "the rock ledge on the northeast spur",
+    "An der Nordschulter": "the campsite on the north shoulder",
+    "Firnabsatz am Nordgrat, 6.100 m": "the snow ledge on the north ridge at 6,100 m",
+    "Firnabsatz am oberen Nordgrat": "the snow ledge on the upper north ridge",
+    "Basislager am Fuß des Nordostsporns": "the Base Camp at the foot of the northeast spur",
+    "Am zweiten Einschnitt des Nordostsporns": "the campsite at the second notch of the northeast spur",
+    "Am Fuß des 45-Grad-Stücks": "the campsite at the foot of the 45-degree section",
+    "Unter dem Ende des 45-Grad-Stücks": "the campsite below the end of the 45-degree section",
+    "Vorgeschobenes Basislager am Fuß der Nordostwand": "the Advanced Base Camp at the foot of the northeast face",
+    "Unter dem Gipfel": "the campsite below the summit",
+    "Am Fuß der Westwand": "the campsite at the foot of the west face",
+    "Felsabsatz in der Westwand, 6.250 m": "the rock ledge on the west face at 6,250 m",
+    "Auf der Westwand über dem Hängegletscher": "the campsite on the west face above the hanging glacier",
+    "Felsabsatz über der Randkluft": "the rock ledge above the bergschrund",
+    "Unter Tsuro Ri am Nordwestgrat": "the campsite below Tsuro Ri on the northwest ridge",
+    "Auf dem kleinen Sattel unter dem Baruntse": "the campsite at the small col below Baruntse",
+    "Basislager auf der Hunku-Seite westlich des West Col": "the Base Camp on the Hunku side west of West Col",
+    "In der Mulde am Fuß des Südostgrats": "the campsite in the hollow at the foot of the southeast ridge",
+    "Basislager am Barun-Gletscher": "the Base Camp on the Barun Glacier",
+    "Auf dem Gletscher nordwestlich des Punkts 6220": "the campsite on the glacier northwest of the Point 6220",
+    "Felsabsatz am Ostgrat, 6.050 m": "the rock ledge on the east ridge at 6,050 m",
+    "Felsabsatz am Ostgrat, 6.600 m": "the rock ledge on the east ridge at 6,600 m",
+    "Vorgeschobenes Basislager unter der Nordwestwand": "the Advanced Base Camp below the northwest face",
+    "Firnabsatz in der Westwand, 5.970 m": "the snow ledge on the west face at 5,970 m",
+    "Firnabsatz in der Westwand, 6.200 m": "the snow ledge on the west face at 6,200 m",
+    "Felsabsatz in der Westwand, 6.400 m": "the rock ledge on the west face at 6,400 m",
+    "Am Fuß des Nordgrats": "the campsite at the foot of the north ridge",
+    "Am Pfeiler der Nordwestwand": "the campsite on the pillar of the northwest face",
+    "Auf dem Pfeiler, 6.200 m": "the campsite on the pillar at 6,200 m",
+    "Firnabsatz am Nordgrat, 6.700 m": "the snow ledge on the north ridge at 6,700 m",
+    "Geröllabsatz unter der Nordwestwand, 5.500 m": "the scree shelf below the northwest face at 5,500 m",
+    "Felsabsatz in der Nordwestwand, 6.200 m": "the rock ledge on the northwest face at 6,200 m",
+    "Felsabsatz in der Nordwestwand, 6.600 m": "the rock ledge on the northwest face at 6,600 m",
+    "Am oberen Ende des Eisbruchs, 5.950 m": "the campsite at the upper end of the icefall at 5,950 m",
+    "Am Beginn des Westpfeilers": "the campsite at the start of the west pillar",
+    "Felsabsatz am Westpfeiler, 6.350 m": "the rock ledge on the west pillar at 6,350 m",
+    "Firnabsatz am Westpfeiler, 6.500 m": "the snow ledge on the west pillar at 6,500 m",
+    "Felsabsatz am Westpfeiler, 6.700 m": "the rock ledge on the west pillar at 6,700 m",
+    "Unter dem Südgipfel am Südostgrat": "the campsite below the south summit on the southeast ridge",
+    "Basislager unter der Westwand, 5.600 m": "the Base Camp below the west face at 5,600 m",
+    "Unter einem überhängenden Serac": "the campsite below an overhanging serac",
+    "Felsabsatz in der Westwand, 6.200 m": "the rock ledge on the west face at 6,200 m",
+    "Felsabsatz in der Westwand, 6.500 m": "the rock ledge on the west face at 6,500 m",
+    "Unter dem Gipfelgrat": "the campsite below the summit ridge",
+    "Vorgeschobenes Basislager bei einem kleinen See": "the Advanced Base Camp near a small lake",
+    "Am See am Kopf des Imja-Gletschers": "the campsite by the lake at the head of the Imja Glacier",
+    "Basislager am Zusammenfluss von Chago- und Barun-Gletscher": "the Base Camp at the confluence of the Chago and Barun Glaciers",
+    "Basislager oberhalb von Chhukung": "the Base Camp above Chhukung",
+    "Basislager unter der Westwand, 5.400 m": "the Base Camp below the west face at 5,400 m",
+    "Basislager im Hongu-Tal unter der Nordseite": "the Base Camp in the Hongu Valley below the north side",
+    "Basislager im Hongu Khola": "the Base Camp in the Hongu Khola",
+    "Basislager unter dem Nordsporn": "the Base Camp below the north spur",
+    "Auf dem Gletscher zwischen Westgrat und Südgrat": "the campsite on the glacier between the west ridge and the south ridge",
+    "Im Eisbruch, 5.700 m": "the campsite in the icefall at 5,700 m",
+    "Felsabsatz am Südgrat, 6.300 m": "the rock ledge on the south ridge at 6,300 m",
+    "Felsabsatz am Südgrat, 6.650 m": "the rock ledge on the south ridge at 6,650 m",
+    "Knapp über dem Gendarm": "the campsite just above the gendarme",
+    "Vorgeschobenes Basislager unter dem Südgrat": "the Advanced Base Camp below the south ridge",
+    "Am Beginn des Südgrats": "the campsite at the start of the south ridge",
+    "Auf einem dünnen Schneegrat": "the campsite on a thin snow ridge",
+    "Über dem Felsriegel": "the campsite above the rock barrier",
+    "Knapp unter dem Südgrat": "the campsite just below the south ridge",
+    "Firnabsatz am Südgrat, 7.000 m": "the snow ledge on the south ridge at 7,000 m",
+    "Felsabsatz am unteren Westgrat": "the rock ledge on the lower west ridge",
+    "Felsabsatz am Westgrat, 6.600 m": "the rock ledge on the west ridge at 6,600 m",
+    "Felsabsatz unter der Südseite": "the rock ledge below the south side",
+    "Unter der Nordwand": "the campsite below the north face",
+    "Am Fuß der Schlüsselstelle": "the campsite at the foot of the crux",
+    "Über der Schlüsselstelle": "the campsite above the crux",
+    "Mera-Hochlager": "the Mera High Camp",
+    "Basislager unter der Westwand, 4.400 m": "the Base Camp below the west face at 4,400 m",
+    "Vorgeschobenes Basislager unter der Westwand": "the Advanced Base Camp below the west face",
+    "Basislager im Sanu-Tal": "the Base Camp in the Sanu Valley",
+    "Im Felsgrat": "the campsite on the rock ridge",
+    "In der Gletscherspalte": "the campsite in the crevasse",
+    "Unter dem Nordsattel": "the campsite below the North Col",
+    "Felsterrasse am Zentralen Rongbuk-Gletscher": "the rock terrace on the Central Rongbuk Glacier",
+    "Auf dem Zentralen Rongbuk-Gletscher": "the campsite on the Central Rongbuk Glacier",
+    "Vorgeschobenes Basislager unter der Nordwand": "the Advanced Base Camp below the north face",
+    "Am Fuß des Sporns": "the campsite at the foot of the spur",
+    "Basislager bei Gorak Shep": "the Base Camp near Gorak Shep",
+    "Am Fuß der Südostwand": "the campsite at the foot of the southeast face",
+    "Auf einer Eiskanzel in der Südostwand": "the campsite on an ice pulpit on the southeast face",
+    "Am Sattel zwischen Nordostgrat und Lingtren": "the campsite at the col between the northeast ridge and Lingtren",
+    "Auf einer waagrechten Wechte mitten im Nordostgrat": "the campsite on a horizontal cornice in the middle on the northeast ridge",
+    "Auf der Schulter unter dem Gipfelaufbau": "the campsite on the shoulder below the summit block",
+    "Am Fuß der Südostrippe": "the campsite at the foot of the southeast rib",
+    "Oben auf der Südostrippe": "the campsite high on the southeast rib",
+    "Knapp unter dem Ostsattel": "the campsite just below the east col",
+    "Basislager am Seeufer bei Gorak Shep": "the Base Camp on the lake shore near Gorak Shep",
+    "Auf der Moräne unter dem Kala Patthar": "the campsite on the moraine below Kala Patthar",
+    "Auf der Sporneskante unter dem zweiten Felsvorsprung": "the campsite on the crest of the spur below the second rock outcrop",
+    "Unter dem dritten Felsvorsprung": "the campsite below the third rock outcrop",
+    "Auf dem Gletscher am Fuß der Westwand": "the campsite on the glacier at the foot of the west face",
+    "Firnabsatz in der Westwand, 5.940 m": "the snow ledge on the west face at 5,940 m",
+    "Felsabsatz in der oberen Westwand": "the rock ledge on the upper west face",
+    "Am Wandfuß": "the campsite at the foot of the face",
+    "Unter einem großen Felsblock": "the campsite below a large boulder",
+    "Firnabsatz in der Südwand, 6.600 m": "the snow ledge on the south face at 6,600 m",
+    "Basislager beim See": "the Base Camp near the lake",
+    "Felsabsatz in der Südostwand, 5.850 m": "the rock ledge on the southeast face at 5,850 m",
+    "Firnabsatz am Nordostgrat, 6.300 m": "the snow ledge on the northeast ridge at 6,300 m",
+    "Am Südwestende des Grats": "the campsite at the southwest end of the ridge",
+    "Auf dem Plateau östlich des Makalu La": "the campsite on the plateau east of Makalu La",
+    "Basislager auf der Yakweide unter der Westwand": "the Base Camp on the yak pasture below the west face",
+    "Am Südwestgrat auf einem Absatz": "the campsite on the southwest ridge on a ledge",
+    "Unter der Eiswand der Westrippe": "the campsite below the ice wall of the west rib",
+    "Felsabsatz an der Westrippe": "the rock ledge on the west rib",
+    "Absatz auf halber Höhe der Westrippe": "the ledge at half height of the west rib",
+    "Unter den Schneepilzen der Westrippe": "the campsite below the snow mushrooms of the west rib",
+    "Firnabsatz oben an der Westrippe": "the snow ledge high on the west rib",
+    "Unter der Westwand": "the campsite below the west face",
+    "Felsabsatz in der Nordwand, 5.900 m": "the rock ledge on the north face at 5,900 m",
+    "Firnabsatz in der Nordwand, 6.150 m": "the snow ledge on the north face at 6,150 m",
+    "Am Ende des Grats unter dem Gipfel": "the campsite at the end of the ridge below the summit",
+    "Flache Stelle auf dem Gratrücken": "the level spot on the crest of the ridge",
+    "Am Fuß des Südostgrats": "the campsite at the foot of the southeast ridge",
+    "Auf dem ebenen Teil des Südostgrats": "the campsite on the level part of the southeast ridge",
+    "Am versteckten See": "the campsite by the hidden lake",
+    "Basislager unter dem Südostgrat": "the Base Camp below the southeast ridge",
+    "Felsabsatz am Westpfeiler, 5.700 m": "the rock ledge on the west pillar at 5,700 m",
+    "Auf dem unteren Pfeiler": "the campsite on the lower pillar",
+    "Felsabsatz am Südwestpfeiler, 5.700 m": "the rock ledge on the southwest pillar at 5,700 m",
+    "Auf dem großen freistehenden Turm": "the campsite on the large free-standing tower",
+    "Felsabsatz in der Ostwand": "the rock ledge on the east face",
+    "Unter dem Ostgrat": "the campsite below the east ridge",
+    "Vorgeschobenes Basislager unter der Nordostwand": "the Advanced Base Camp below the northeast face",
+    "Basislager unter der Südostwand": "the Base Camp below the southeast face",
+    "Felsabsatz in der Südostwand, 5.500 m": "the rock ledge on the southeast face at 5,500 m",
+    "Firnabsatz in der Südostwand": "the snow ledge on the southeast face",
+    "Basislager unter der Ostwand, 4.300 m": "the Base Camp below the east face at 4,300 m",
+    "Vorgeschobenes Basislager unter der Ostwand": "the Advanced Base Camp below the east face",
+    "Basislager östlich der Nordostschulter am Tawoche-Gletscher": "the Base Camp east of the northeast shoulder by the Tawoche Glacier",
+    "Felsabsatz am Nordostpfeiler": "the rock ledge on the northeast pillar",
+    "Am Nordostpfeiler unter dem Gipfel": "the campsite on the northeast pillar below the summit",
+    "Seen von Na Wagla": "the Na Wagla Lakes",
+    "Felsabsatz am Ostgrat, 5.800 m": "the rock ledge on the east ridge at 5,800 m",
+    "Am Oberrand der Südostwand": "the campsite at the upper edge of the southeast face",
+    "Am Fuß der Nordwand": "the campsite at the foot of the north face",
+    "Auf der Nordwand, 5.600 m": "the campsite on the north face at 5,600 m",
+    "Auf der Nordwand, 6.100 m": "the campsite on the north face at 6,100 m",
+    "Zeltplatz am Fuß des Nordpfeilers": "the campsite at the foot of the north pillar",
+    "Auf dem Grat des Nordpfeilers": "the campsite on the ridge of the north pillar",
+    "Basislager unter der Ostwand, 5.200 m": "the Base Camp below the east face at 5,200 m",
+    "Basislager auf einer Yakweide": "the Base Camp on a yak pasture",
+    "Felsabsatz unter der Nordostwand": "the rock ledge below the northeast face",
+    "Auf einem schmalen Schneeabsatz": "the campsite on a narrow snow ledge",
+    "Unter dem Gipfel am Südpfeiler": "the campsite below the summit on the south pillar",
+    "Basislager unter der Nordwand": "the Base Camp below the north face",
+    "Basislager am Tsholo": "the Base Camp at Tsholo",
+    "Am See unter dem Südwestpfeiler": "the campsite by the lake below the southwest pillar",
+    "Basislager zwischen den Seen": "the Base Camp between the lakes",
+    "Unter der Ostwand": "the campsite below the east face",
+    "Basislager am Fuß des Nordostgrats": "the Base Camp at the foot of the northeast ridge"
    },
    "routen": {
     "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL": "the South Col Route",
@@ -813,6 +1158,2062 @@
     "ROUTE_LHOTSE_SOUTH_FACE_SOVIET_DIRETTISSIMA": "the Soviet line up the South Face",
     "ROUTE_LHOTSE_SOUTH_FACE_CESEN_ROUTE": "the left side of the South Face"
    }
+  },
+  "massiv_02_rolwaling_cho_oyu": {
+   "orte": {
+    "Basislager unter der Westwand, 4.900 m": "the Base Camp below the west face at 4,900 m",
+    "Firnabsatz in der Westwand": "the snow ledge on the west face",
+    "Felsabsatz in der Westwand, 5.900 m": "the rock ledge on the west face at 5,900 m",
+    "Felsabsatz in der Westwand, 6.550 m": "the rock ledge on the west face at 6,550 m",
+    "Basislager am Fuß des Westgrats": "the Base Camp at the foot of the west ridge",
+    "Am Fuß des Westgrats": "the campsite at the foot of the west ridge",
+    "Eisabsatz am Westgrat": "the ice ledge on the west ridge",
+    "Hinter dem Felsturm": "the campsite behind the rock tower",
+    "Basislager Palbugthang": "the Palbugthang Base Camp",
+    "Basislager unter der Südostwand": "the Base Camp below the southeast face",
+    "Vorgeschobenes Basislager unter der großen Rampe": "the Advanced Base Camp below the large ramp",
+    "Auf dem Grat, 5.300 m": "the campsite on the ridge at 5,300 m",
+    "In der Südrinne": "the campsite in the south gully",
+    "In der Rinne": "the campsite in the gully",
+    "Felsabsatz in der Südostwand": "the rock ledge on the southeast face",
+    "Vorgeschobenes Basislager am Fuß des Nordwestgrats": "the Advanced Base Camp at the foot of the northwest ridge",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Über der Eiswand": "the campsite above the ice wall",
+    "Firnabsatz auf dem Plateau": "the snow ledge on the plateau",
+    "Firnabsatz unter dem Felsband": "the snow ledge below the rock band",
+    "Am Lungsampa-Gletscher": "the campsite by the Lungsampa Glacier",
+    "Firnabsatz in der Westflanke": "the snow ledge on the west flank",
+    "Basislager an der westlichen Seitenmoräne des Ngozumpa-Gletschers": "the Base Camp on the western lateral moraine of the Ngozumpa Glacier",
+    "Basislager nahe dem Ripimu-Gletscher": "the Base Camp near the Ripimu Glacier",
+    "Basislager am Zusammenfluss von Trakarding und Ripimo Shar": "the Base Camp at the confluence of Trakarding and Ripimo Shar",
+    "Basislager unter der Westwand, 5.300 m": "the Base Camp below the west face at 5,300 m",
+    "Unter der Südwand": "the campsite below the south face",
+    "Firnabsatz am Westgrat": "the snow ledge on the west ridge",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Felsabsatz in der Südwand": "the rock ledge on the south face",
+    "Eisabsatz in der Südwestwand": "the ice ledge on the southwest face",
+    "Basislager unterhalb von Kang Nachugo": "the Base Camp below Kang Nachugo",
+    "Basislager am Rand des Ngozumpa-Gletschers": "the Base Camp at the edge of the Ngozumpa Glacier",
+    "Am Fuß des Eiscouloirs zum Nordwestgrat": "the campsite at the foot of the ice couloir to the northwest ridge",
+    "Auf dem Grat, 7.650 m": "the campsite on the ridge at 7,650 m",
+    "Vorgeschobenes Basislager am Fuß der Nordwand": "the Advanced Base Camp at the foot of the north face",
+    "Unter der Südostwand": "the campsite below the southeast face",
+    "Auf dem Kamm des Westgrats": "the campsite on the crest of the west ridge",
+    "An der Randkluft unter der Gipfelwand": "the campsite at the bergschrund below the summit face"
+   },
+   "routen": {}
+  },
+  "massiv_03_broad_peak": {
+   "orte": {
+    "Basislager am Fuß des Golden Throne": "the Base Camp at the foot of Golden Throne",
+    "Auf dem Plateau über dem Eisbruch": "the campsite on the plateau above the icefall",
+    "Am Ende der Japanerrinne auf einem kleinen Plateau": "the campsite at the end of the Japanese gully on a small plateau",
+    "Firnabsatz unter dem Gipfelgrat": "the snow ledge below the summit ridge",
+    "Basislager auf dem Baltoro-Gletscher unter der Südwand": "the Base Camp on the Baltoro Glacier below the south face",
+    "Basislager am Fuß des südlichen Gasherbrum-Gletschers": "the Base Camp at the foot of the southern Gasherbrum Glacier",
+    "Am oberen Abruzzi-Gletscher": "the campsite on the upper Abruzzi Glacier",
+    "Unter dem Conway-Sattel": "the campsite below the Conway Col",
+    "Über dem Conway-Sattel": "the campsite above the Conway Col",
+    "Unter dem Hauptgrat zwischen Baltoro Kangri IV und V": "the campsite below the main ridge between Baltoro Kangri IV and V",
+    "Basislager am Fuß der Nordwestwand des Baltoro Kangri": "the Base Camp at the foot of the northwest face of Baltoro Kangri",
+    "Auf dem Plateau hinter dem Eisbruch": "the campsite on the plateau behind the icefall",
+    "Basislager auf dem Godwin-Austen-Gletscher": "the Base Camp on the Godwin-Austen Glacier",
+    "Am Felszahn des Westsporns": "the campsite at the rock tooth of the west spur",
+    "Firnabsatz unter der Wächte": "the snow ledge below the cornice",
+    "Firnabsatz am Westsporn, 7.200 m": "the snow ledge on the west spur at 7,200 m",
+    "Firnabsatz am Westsporn, 5.500 m": "the snow ledge on the west spur at 5,500 m",
+    "Firnabsatz am Westsporn, 6.100 m": "the snow ledge on the west spur at 6,100 m",
+    "Firnabsatz in der Westflanke": "the snow ledge on the west flank",
+    "Auf dem Plateau unter der Wächte": "the campsite on the plateau below the cornice",
+    "Auf kleinem Absatz in der Westwand": "the campsite on a small ledge on the west face",
+    "Basislager auf dem Südgasherbrum-Gletscher, 5.100 m": "the Base Camp on the South Gasherbrum Glacier at 5,100 m",
+    "Auf dem Gletscher am Fuß von Gasherbrum I und II": "the campsite on the glacier at the foot of Gasherbrum I and II",
+    "Knapp über dem Gasherbrum La": "the campsite just above Gasherbrum La",
+    "Basislager auf dem Südgasherbrum-Gletscher, 5.300 m": "the Base Camp on the South Gasherbrum Glacier at 5,300 m",
+    "Vorgeschobenes Basislager auf dem Südgasherbrum-Gletscher": "the Advanced Base Camp on the South Gasherbrum Glacier",
+    "Auf dem Südgasherbrum-Gletscher": "the campsite on the South Gasherbrum Glacier",
+    "Über dem Eissporn, 6.700 m": "the campsite above the ice spur at 6,700 m",
+    "Auf einem flachen Firnrücken": "the campsite on a level snow rise",
+    "Am Fuß der Gipfelpyramide": "the campsite at the foot of the summit pyramid",
+    "Über dem Eissporn, 6.500 m": "the campsite above the ice spur at 6,500 m",
+    "Basislager auf dem Abruzzi-Gletscher": "the Base Camp on the Abruzzi Glacier",
+    "Auf dem Plateau am Kopf des Südgasherbrum-Gletschers": "the campsite on the plateau at the head of the South Gasherbrum Glacier",
+    "Firnabsatz am Nordostgrat, 7.200 m": "the snow ledge on the northeast ridge at 7,200 m",
+    "Firnabsatz am Nordostgrat, 7.550 m": "the snow ledge on the northeast ridge at 7,550 m",
+    "Basislager auf dem West-Gasherbrum-Gletscher": "the Base Camp on the West Gasherbrum Glacier",
+    "Felsabsatz am Zentralsporn": "the rock ledge on the central spur",
+    "Am Nordwestgrat auf dem Sattel": "the campsite on the northwest ridge at the col",
+    "Felsabsatz am Rand des Schneefelds": "the rock ledge at the edge of the snowfield",
+    "Basislager am Fuß des Südostgrats": "the Base Camp at the foot of the southeast ridge",
+    "Firnfläche am Südostgrat, 5.500 m": "the snowfield on the southeast ridge at 5,500 m",
+    "Firnfläche am Südostgrat, 5.800 m": "the snowfield on the southeast ridge at 5,800 m",
+    "Firnabsatz am Südostgrat, 6.400 m": "the snow ledge on the southeast ridge at 6,400 m",
+    "Im Tal südwestlich des Berges": "the campsite in the valley southwest of the mountain",
+    "Nahe dem Sporngipfel": "the campsite near the top of the spur",
+    "Am Kaberi-Gletscher": "the campsite on the Kaberi Glacier",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Firnabsatz am Südostgrat, 6.350 m": "the snow ledge on the southeast ridge at 6,350 m",
+    "Im Sattel am Südostgrat": "the campsite at the col on the southeast ridge",
+    "Nahe dem Kondus-Sattel": "the campsite near the Kondus Col",
+    "Am Fuß des Grats zum Eisdom": "the campsite at the foot of the ridge to the Ice Dome",
+    "Auf dem Plateau an der Schulter des Eisdoms": "the campsite on the plateau on the shoulder of the Ice Dome",
+    "Firnabsatz am Südostgrat, 7.000 m": "the snow ledge on the southeast ridge at 7,000 m",
+    "Basislager auf dem Baltoro-Gletscher südwestlich des Berges": "the Base Camp on the Baltoro Glacier southwest of the mountain",
+    "Basislager auf der Moräne am Chogolisa-Eisbruch": "the Base Camp on the moraine in the Chogolisa Icefall"
+   },
+   "routen": {}
+  },
+  "massiv_03_k2": {
+   "orte": {
+    "Felsabsatz am Fuß des Sporns": "the rock ledge at the foot of the spur",
+    "Am Sattel links der Rippe": "the campsite at the col left of the rib",
+    "Firnabsatz am Sattel": "the snow ledge at the col",
+    "Unter dem House-Kamin": "the campsite below House's Chimney",
+    "Über dem House-Kamin": "the campsite above House's Chimney",
+    "Am Fuß der Black Pyramid": "the campsite at the foot of the Black Pyramid",
+    "Über der Black Pyramid": "the campsite above the Black Pyramid",
+    "Unter der Eisstufe der Schulter": "the campsite below the ice step of the shoulder",
+    "In den Felsen links des Couloirs": "the campsite in the rocks left of the couloir",
+    "Basislager am Savoia-Gletscher": "the Base Camp on the Savoia Glacier",
+    "Basislager auf dem Gondokhoro-Gletscher": "the Base Camp on the Gondokhoro Glacier",
+    "Am Rand des Eisbruchs": "the campsite at the edge of the icefall",
+    "Firnabsatz in der Südostwand": "the snow ledge on the southeast face",
+    "In der Randkluft unter der Schlussrinne": "the campsite in the bergschrund below the final gully",
+    "Basislager am Fuß des Ostgrats": "the Base Camp at the foot of the east ridge",
+    "Basislager im Yermanendu-Tal": "the Base Camp in the Yermanendu Valley",
+    "Auf der Westscharte": "the campsite on the west notch",
+    "Firnabsatz am Westgrat": "the snow ledge on the west ridge",
+    "Auf der Rippe": "the campsite on the rib",
+    "Felsabsatz am Südostgrat": "the rock ledge on the southeast ridge",
+    "Basislager auf dem Godwin-Austen-Gletscher": "the Base Camp on the Godwin-Austen Glacier",
+    "Am Fuß des Berges auf dem Baltoro-Gletscher": "the campsite at the foot of the mountain by the Baltoro Glacier",
+    "Basislager am K2-Gletscher": "the Base Camp on the K2 Glacier",
+    "Basislager unterhalb des Muztagh Tower": "the Base Camp below Muztagh Tower",
+    "Basislager auf dem Trango-Gletscher, 4.100 m": "the Base Camp on the Trango Glacier at 4,100 m",
+    "Basislager am Rand des Trango-Gletschers": "the Base Camp at the edge of the Trango Glacier",
+    "Am Fuß der Route": "the campsite at the foot of the route",
+    "Felsabsatz in der Ostwand": "the rock ledge on the east face",
+    "Basislager auf dem Muztagh-Gletscher": "the Base Camp on the Muztagh Glacier",
+    "Auf dem Chagaran-Gletscher": "the campsite on the Chagaran Glacier",
+    "Basislager auf dem Trango-Gletscher, 4.400 m": "the Base Camp on the Trango Glacier at 4,400 m",
+    "Vorgeschobenes Basislager unter dem Shipton Spire": "the Advanced Base Camp below Shipton Spire",
+    "Basislager im Mandu-Tal": "the Base Camp in the Mandu Valley",
+    "Basislager am Trango-Gletscher, 4.150 m": "the Base Camp by the Trango Glacier at 4,150 m",
+    "Unter einem Block am Fuß des Couloirs": "the campsite below a boulder at the foot of the couloir",
+    "Basislager am Trango-Gletscher, 4.300 m": "the Base Camp by the Trango Glacier at 4,300 m",
+    "Basislager am Serac-Gletscher": "the Base Camp on the Serac Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_05_mont_blanc": {
+   "orte": {
+    "Salle à Manger": "Salle à Manger"
+   },
+   "routen": {}
+  },
+  "massiv_08_dolomiten_marmolada": {
+   "orte": {
+    "Am zweiten Band der Südwand": "the campsite on the second ledge of the south face"
+   },
+   "routen": {}
+  },
+  "massiv_100_southern_washington_cascades_mount_adams": {
+   "orte": {
+    "Lunch Counter": "Lunch Counter",
+    "High Camp": "High Camp",
+    "Cold Springs Campground": "Cold Springs Campground"
+   },
+   "routen": {}
+  },
+  "massiv_100_southern_washington_cascades_mount_rainier": {
+   "orte": {
+    "Camp Muir": "Camp Muir",
+    "Ingraham Flats": "Ingraham Flats",
+    "Camp Schurman": "Camp Schurman",
+    "Camp Curtis": "Camp Curtis"
+   },
+   "routen": {}
+  },
+  "massiv_101_manaslu": {
+   "orte": {
+    "Unter dem Nordcol": "the campsite below the north col",
+    "Firnabsatz unter dem Plateau": "the snow ledge below the plateau",
+    "Auf dem Gipfelplateau": "the campsite on the summit plateau",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Felsabsatz über dem Eisbruch": "the rock ledge above the icefall",
+    "Auf der mittleren Stufe des Westgrats": "the campsite on the middle step of the west ridge",
+    "Über dem Schirmfelsen": "the campsite above the umbrella rock",
+    "Auf dem Plateau, 7.350 m": "the campsite on the plateau at 7,350 m",
+    "Basislager unter der Westwand": "the Base Camp below the west face",
+    "Unter dem Felsturm": "the campsite below the rock tower",
+    "Auf der Nebenrippe": "the campsite on the side rib",
+    "Auf dem Plateau, 7.500 m": "the campsite on the plateau at 7,500 m",
+    "Basislager am Thulagigletscher": "the Base Camp on the Thulagi Glacier",
+    "Am Fuß des Pfeilers": "the campsite at the foot of the pillar",
+    "Oben auf dem Pfeiler": "the campsite high on the pillar",
+    "Firnfläche unter der Südwestwand": "the snowfield below the southwest face",
+    "Am Fuß der Südwestwand": "the campsite at the foot of the southwest face",
+    "Am Rand des Plateaus": "the campsite at the edge of the plateau",
+    "Unter dem letzten Serac": "the campsite below the last serac",
+    "In der Wand, 6.300 m": "the campsite on the face at 6,300 m",
+    "In der Wand, 6.900 m": "the campsite on the face at 6,900 m",
+    "Firnabsatz am Südgrat": "the snow ledge on the south ridge",
+    "Firnabsatz am Südostsporn, 5.500 m": "the snow ledge on the southeast spur at 5,500 m",
+    "Felsabsatz am Südostsporn": "the rock ledge on the southeast spur",
+    "In Schneehöhlen am Ostgrat": "the campsite in snow caves on the east ridge",
+    "Firnabsatz am Ostgrat, 6.800 m": "the snow ledge on the east ridge at 6,800 m",
+    "Firnabsatz am Südostsporn, 7.250 m": "the snow ledge on the southeast spur at 7,250 m",
+    "Auf dem Plateau nördlich des Ostgipfels": "the campsite on the plateau north of the east summit",
+    "Firnabsatz in der Nordostwand, 6.300 m": "the snow ledge on the northeast face at 6,300 m",
+    "Firnabsatz in der Nordostwand, 7.300 m": "the snow ledge on the northeast face at 7,300 m",
+    "Firnabsatz in der Nordostwand, 8.000 m": "the snow ledge on the northeast face at 8,000 m",
+    "Am Fuß des Felspfeilers": "the campsite at the foot of the rock pillar",
+    "Basislager am Südwestgrat": "the Base Camp on the southwest ridge",
+    "Eisabsatz am Südwestgrat": "the ice ledge on the southwest ridge",
+    "Firnabsatz am Südwestgrat, 5.750 m": "the snow ledge on the southwest ridge at 5,750 m",
+    "Firnabsatz am Südwestgrat, 6.300 m": "the snow ledge on the southwest ridge at 6,300 m",
+    "Firnabsatz am Südwestgrat, 6.600 m": "the snow ledge on the southwest ridge at 6,600 m",
+    "Westlich am Westgipfel": "the campsite west at the west summit",
+    "Basislager unter der Südwand": "the Base Camp below the south face",
+    "Eisabsatz in der Südwand": "the ice ledge on the south face",
+    "Felsabsatz in der Südwand": "the rock ledge on the south face",
+    "Firnabsatz in der Südwand": "the snow ledge on the south face",
+    "Auf dem Gletscherplateau": "the campsite on the glacier plateau",
+    "Firnabsatz in der Nordostwand, 6.800 m": "the snow ledge on the northeast face at 6,800 m",
+    "Basislager auf der Nordostseite": "the Base Camp on the northeast side",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Basislager am Ende des Manaslugletschers": "the Base Camp at the end of the Manaslu Glacier",
+    "Am Manaslugletscher": "the campsite on the Manaslu Glacier",
+    "Basislager am Punggyengletscher": "the Base Camp on the Punggyen Glacier",
+    "Am Punggyengletscher": "the campsite on the Punggyen Glacier",
+    "Am Fuß der Rinne": "the campsite at the foot of the gully",
+    "Firnabsatz am Westgrat, 5.600 m": "the snow ledge on the west ridge at 5,600 m",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Firnabsatz am Westgrat, 7.100 m": "the snow ledge on the west ridge at 7,100 m",
+    "Firnabsatz am Ostgrat, 5.500 m": "the snow ledge on the east ridge at 5,500 m",
+    "Am Fuß der Eiswand": "the campsite at the foot of the ice wall",
+    "Am Bergschrund": "the campsite at the bergschrund",
+    "Basislager unter der Südwestflanke": "the Base Camp below the southwest flank",
+    "Eisabsatz in der Ostwand": "the ice ledge on the east face",
+    "Firnabsatz in der Südwestwand": "the snow ledge on the southwest face",
+    "Firnabsatz in der Ostwand": "the snow ledge on the east face",
+    "Basislager unter dem Südostgrat": "the Base Camp below the southeast ridge",
+    "Unter der Westwand": "the campsite below the west face",
+    "Basislager auf der Südostseite": "the Base Camp on the southeast side"
+   },
+   "routen": {}
+  },
+  "massiv_102_colombian_andes_nevado_del_huila": {
+   "orte": {
+    "Campamento Marte": "Campamento Marte",
+    "Nordwestlager": "Northwest Camp"
+   },
+   "routen": {}
+  },
+  "massiv_102_colombian_andes_nevado_del_ruiz": {
+   "orte": {
+    "Las Latas": "Las Latas",
+    "Campamento Arenales": "Campamento Arenales",
+    "La Cueva": "La Cueva"
+   },
+   "routen": {}
+  },
+  "massiv_102_colombian_andes_pico_simon_bolivar": {
+   "orte": {
+    "Basislager unter dem Pass": "the Base Camp below the pass",
+    "Am Colón-Gletscher": "the campsite on the Colón Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_102_colombian_andes_ritacuba_blanco": {
+   "orte": {
+    "Cueva Larga": "Cueva Larga"
+   },
+   "routen": {}
+  },
+  "massiv_103_central_washington_cascades_mount_stuart": {
+   "orte": {
+    "Wiese am Ingalls Creek": "the meadow at Ingalls Creek",
+    "Unter den Gletschern": "the campsite below the glacier"
+   },
+   "routen": {}
+  },
+  "massiv_104_rakaposhi_haramosh": {
+   "orte": {
+    "Basislager am Gunti-Gletscher": "the Base Camp by the Gunti Glacier",
+    "Auf der Schulter des Nonnenkopfs": "the campsite on the shoulder of the Monk's Head",
+    "Basislager am Minapin-Gletscher": "the Base Camp on the Minapin Glacier",
+    "In der Wand": "the campsite on the face",
+    "Firnabsatz am Westgrat": "the snow ledge on the west ridge",
+    "Firnabsatz am Nordgrat, 5.300 m": "the snow ledge on the north ridge at 5,300 m",
+    "Firnabsatz am Nordgrat, 6.100 m": "the snow ledge on the north ridge at 6,100 m",
+    "Am Grat des Nordgipfels": "the campsite on the ridge of the north summit",
+    "Auf dem oberen Plateau": "the campsite on the upper plateau",
+    "Basislager am Fuß des Hangs zum Haramosh La": "the Base Camp at the foot of the slope to Haramosh La",
+    "In der Scharte zwischen den Mani-Gipfeln": "the campsite in the notch between the Mani Peaks",
+    "Felsabsatz in der Südwestwand": "the rock ledge on the southwest face",
+    "Firnabsatz in der Südwestwand": "the snow ledge on the southwest face",
+    "Unter dem Hängegletscher": "the campsite below the hanging glacier",
+    "Basislager am Chogo-Lungma-Gletscher, 4.200 m": "the Base Camp on the Chogo-Lungma Glacier at 4,200 m",
+    "Basislager am Chogo-Lungma-Gletscher, 4.350 m": "the Base Camp on the Chogo-Lungma Glacier at 4,350 m",
+    "Firnabsatz am Südostgrat": "the snow ledge on the southeast ridge",
+    "Am Rand des großen Plateaus": "the campsite at the edge of the large plateau",
+    "Firnabsatz am Ostgrat": "the snow ledge on the east ridge",
+    "Basislager in einem Seitenkessel am Biro-Gletscher": "the Base Camp in a side cirque on the Biro Glacier",
+    "Basislager an der Gletscherzunge im Süden": "the Base Camp at the glacier tongue in the south"
+   },
+   "routen": {}
+  },
+  "massiv_105_daxue_mountains": {
+   "orte": {
+    "Basislager im Westtal, 4.300 m": "the Base Camp in the west valley at 4,300 m",
+    "Vor der Westwand": "the campsite in front of the west face",
+    "Felsabsatz am Südwestgrat": "the rock ledge on the southwest ridge",
+    "Auf der Schulter": "the campsite on the shoulder",
+    "Zeltplatz unter der Ostwand": "the campsite below the east face",
+    "Firnabsatz am Ostgrat": "the snow ledge on the east ridge",
+    "Basislager am Eissee": "the Base Camp by the ice lake",
+    "Basislager im Riuche-Tal": "the Base Camp in the Riuche Valley",
+    "Unter der Nordwand": "the campsite below the north face",
+    "Im Schnee unter dem Westgrat": "the campsite in the snow below the west ridge",
+    "Firnabsatz am Westgrat, 5.750 m": "the snow ledge on the west ridge at 5,750 m",
+    "Basislager im Haizi-Tal": "the Base Camp in the Haizi Valley",
+    "Vorgeschobenes Basislager am Fuß des Nordwestgrats": "the Advanced Base Camp at the foot of the northwest ridge",
+    "Auf dem linken Pfeiler": "the campsite on the left pillar",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Auf dem Gratkamm": "the campsite on the crest of the ridge",
+    "Auf dem oberen Hailuogou-Plateau": "the campsite on the upper Hailuogou Plateau",
+    "Unter dem Nordsporn": "the campsite below the north spur",
+    "Basislager am See Hunhaizi": "the Base Camp by the lake Hunhaizi",
+    "Vor dem Gletscher": "the campsite in front of the glacier",
+    "Am Sattel": "the campsite at the col",
+    "Basislager im Tal auf der Nordseite": "the Base Camp in the valley on the north side",
+    "Basislager im östlichen Tal": "the Base Camp in the eastern valley",
+    "Unter der Ostwand": "the campsite below the east face",
+    "Basislager im Nanmenguan-Tal": "the Base Camp in the Nanmenguan Valley",
+    "Unter der Nordseite": "the campsite below the north side",
+    "Auf dem Plateau unter der Westwand": "the campsite on the plateau below the west face",
+    "Firnabsatz am Westsporn": "the snow ledge on the west spur",
+    "Auf der Ostseite": "the campsite on the east side",
+    "Am Fuß der ersten Eisrampe": "the campsite at the foot of the first ice ramp",
+    "Basislager im Westtal, 3.850 m": "the Base Camp in the west valley at 3,850 m",
+    "Auf dem Longemain-Gletscher": "the campsite on the Longemain Glacier",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Firnabsatz am Westgrat, 5.850 m": "the snow ledge on the west ridge at 5,850 m",
+    "Firnabsatz in der Ostwand": "the snow ledge on the east face",
+    "Felsabsatz in der Ostwand": "the rock ledge on the east face",
+    "Eisfläche in der Nordwestwand": "the level ice on the northwest face",
+    "Geröllabsatz am Westgrat": "the scree shelf on the west ridge",
+    "Über dem Nebengipfel": "the campsite above the subsidiary summit"
+   },
+   "routen": {}
+  },
+  "massiv_106_qionglai_mountains": {
+   "orte": {
+    "Basislager Da Feng": "the Da Feng Base Camp",
+    "Basislager Er Feng": "the Er Feng Base Camp",
+    "Basislager San Feng": "the San Feng Base Camp",
+    "Basislager unter der Südwand, 4.800 m": "the Base Camp below the south face at 4,800 m",
+    "Am Gletscher unter der Südwand": "the campsite on the glacier below the south face",
+    "Basislager auf den Wiesen unter der Nordwestwand": "the Base Camp on the meadows below the northwest face",
+    "Basislager auf der Nordseite": "the Base Camp on the north side",
+    "Basislager im Changping-Tal": "the Base Camp in the Changping Valley",
+    "Basislager unter der Südwand, 4.450 m": "the Base Camp below the south face at 4,450 m",
+    "Am linken Wandrand": "the campsite at the left edge of the face",
+    "Basislager unter der Ostwand": "the Base Camp below the east face",
+    "Basislager im Hängetal auf der Nordseite": "the Base Camp in the hanging valley on the north side",
+    "Unter der Westwand": "the campsite below the west face",
+    "Unter der Ostwand, 4.700 m": "the campsite below the east face at 4,700 m",
+    "Unter der Ostwand, 4.900 m": "the campsite below the east face at 4,900 m",
+    "Basislager im Shuangqiao-Tal": "the Base Camp in the Shuangqiao Valley",
+    "Am Ende der Rinne": "the campsite at the end of the gully",
+    "Felsabsatz in der Westwand": "the rock ledge on the west face"
+   },
+   "routen": {}
+  },
+  "massiv_107_shishapangma": {
+   "orte": {
+    "Am Nordgletscher": "the campsite on the north glacier",
+    "Im Norden, 6.300 m": "the campsite in the north at 6,300 m",
+    "Im Norden, 7.000 m": "the campsite in the north at 7,000 m",
+    "Im Norden, 7.400 m": "the campsite in the north at 7,400 m",
+    "Firnabsatz am Nordgrat": "the snow ledge on the north ridge",
+    "Basislager unter dem Nyanang Ri": "the Base Camp below Nyanang Ri",
+    "Geröllabsatz unter der Südwestwand": "the scree shelf below the southwest face",
+    "In der Schneerinne": "the campsite in the snow gully",
+    "Felsterrasse in der Südwestwand": "the rock terrace on the southwest face",
+    "Firnabsatz in der Südwestwand": "the snow ledge on the southwest face",
+    "Felsabsatz in der Südwestwand": "the rock ledge on the southwest face",
+    "In der Rinne": "the campsite in the gully",
+    "Basislager auf der Südwestseite": "the Base Camp on the southwest side",
+    "Felsabsatz am Südwestgrat, 5.100 m": "the rock ledge on the southwest ridge at 5,100 m",
+    "Basislager am See auf der Südseite": "the Base Camp by the lake on the south side",
+    "Basislager Yala Kharka": "the Yala Kharka Base Camp",
+    "Am Yala": "the campsite at Yala",
+    "Basislager am Lirunggletscher": "the Base Camp on the Lirung Glacier",
+    "Firnabsatz am Ostgrat, 5.700 m": "the snow ledge on the east ridge at 5,700 m",
+    "Firnabsatz am Ostgrat, 6.300 m": "the snow ledge on the east ridge at 6,300 m",
+    "Im südöstlichen Gletscherbecken": "the campsite in the southeastern glacier basin",
+    "Felsabsatz am Südostgrat, 4.500 m": "the rock ledge on the southeast ridge at 4,500 m",
+    "Felsabsatz am Südostgrat, 5.300 m": "the rock ledge on the southeast ridge at 5,300 m",
+    "Firnabsatz am Südostgrat": "the snow ledge on the southeast ridge",
+    "Felsabsatz am Südostgrat, 6.700 m": "the rock ledge on the southeast ridge at 6,700 m",
+    "Basislager unter der Ostwand": "the Base Camp below the east face",
+    "Felsabsatz in der Ostwand": "the rock ledge on the east face",
+    "Unter dem Gipfelgrat": "the campsite below the summit ridge",
+    "Felsabsatz am Südwestgrat, 5.500 m": "the rock ledge on the southwest ridge at 5,500 m",
+    "Felsabsatz am Südwestgrat, 6.000 m": "the rock ledge on the southwest ridge at 6,000 m",
+    "Firnabsatz am Südwestgrat": "the snow ledge on the southwest ridge",
+    "Basislager unter der Südwand": "the Base Camp below the south face",
+    "Unter der Südwand": "the campsite below the south face",
+    "An der Südwandrippe": "the campsite on the south face rib",
+    "Basislager auf der Nordseite": "the Base Camp on the north side",
+    "Am Fuß des Nordostpfeilers": "the campsite at the foot of the northeast pillar",
+    "Basislager am Langshisa-Gletscher": "the Base Camp on the Langshisa Glacier",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Basislager auf der Südseite": "the Base Camp on the south side",
+    "Auf der Südseite": "the campsite on the south side",
+    "Am Fuß der Südwand": "the campsite at the foot of the south face",
+    "Firnabsatz in der Südwand": "the snow ledge on the south face",
+    "Auf der Ostseite": "the campsite on the east side",
+    "Unter der Nordwestwand": "the campsite below the northwest face",
+    "Basislager im Norden": "the Base Camp in the north"
+   },
+   "routen": {}
+  },
+  "massiv_108_batura_muztagh": {
+   "orte": {
+    "Basislager am östlichen Baltar-Gletscher": "the Base Camp on the eastern Baltar Glacier",
+    "Basislager Oyarmin am Muchuhar-Gletscher": "the Oyarmin on the Muchuhar Glacier Base Camp",
+    "Basislager Bathbakor über Karimabad": "the Bathbakor above Karimabad Base Camp",
+    "Basislager am Passu-Gletscher, 4.200 m": "the Base Camp on the Passu Glacier at 4,200 m",
+    "Basislager am Passu-Gletscher, 4.350 m": "the Base Camp on the Passu Glacier at 4,350 m"
+   },
+   "routen": {}
+  },
+  "massiv_109_himachal_himalaya_hanuman_tibba": {
+   "orte": {
+    "Basislager Beas Kund": "the Beas Kund Base Camp"
+   },
+   "routen": {}
+  },
+  "massiv_109_himachal_himalaya_indrasan": {
+   "orte": {
+    "Basislager am Malana-Gletscher": "the Base Camp by the Malana Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_10_fitz_roy_cerro_torre": {
+   "orte": {
+    "Polacos": "Polacos",
+    "Piedra Negra": "Piedra Negra",
+    "Paso Superior": "Paso Superior",
+    "Felsabsatz in der Ostwand": "the rock ledge on the east face",
+    "Campamento Poincenot": "Campamento Poincenot",
+    "Campamento De Agostini": "Campamento De Agostini",
+    "Campamento Laguna Capri": "Campamento Laguna Capri",
+    "Piedra del Fraile": "Piedra del Fraile",
+    "Laguna Toro": "Laguna Toro",
+    "Niponino": "Niponino",
+    "Noruegos": "Noruegos",
+    "La Playita": "La Playita"
+   },
+   "routen": {}
+  },
+  "massiv_111_oregon_cascades_mount_hood": {
+   "orte": {
+    "Cloud Cap Campground": "Cloud Cap Campground",
+    "Tilly Jane Campground": "Tilly Jane Campground"
+   },
+   "routen": {}
+  },
+  "massiv_111_oregon_cascades_mount_jefferson": {
+   "orte": {
+    "Shale Lake": "Shale Lake",
+    "Jefferson Park": "Jefferson Park",
+    "Scout Lake": "Scout Lake",
+    "Biwakplätze an der Moräne unter dem Jefferson Park Glacier": "the bivouac sites on the moraine below Jefferson Park Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_112_kashmir_himalaya_nun": {
+   "orte": {
+    "Basislager im Shafat-Tal": "the Base Camp in the Shafat Valley",
+    "Basislager im oberen Sentik-Tal": "the Base Camp in the upper Sentik Valley",
+    "Auf dem westlichen Kangriz-Gletscher": "the campsite on the western Kangriz Glacier",
+    "Firnabsatz am Westgrat": "the snow ledge on the west ridge",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Basislager am Shafat-Gletscher": "the Base Camp on the Shafat Glacier",
+    "Hinter dem Hasenfelsen": "the campsite behind Rabbit Rock",
+    "Unter der White Needle": "the campsite below White Needle",
+    "Unter der Eisrinne": "the campsite below the ice gully",
+    "Auf dem Schneeplateau": "the campsite on the snow plateau",
+    "Am Ende des Plateaus": "the campsite at the end of the plateau"
+   },
+   "routen": {}
+  },
+  "massiv_112_kishtwar": {
+   "orte": {
+    "Moränenabsatz am Fuß des Mittelpfeilers": "the moraine shelf at the foot of the central pillar",
+    "Unter der Westwand": "the campsite below the west face",
+    "Basislager westlich am Gletscher": "the Base Camp west on the glacier",
+    "Basislager auf dem Brammah-Gletscher": "the Base Camp on the Brammah Glacier",
+    "Am Wandfuß": "the campsite at the foot of the face",
+    "Im Eisbruch": "the campsite in the icefall",
+    "Plateau unter dem Gipfel": "the plateau below the summit",
+    "Basislager auf der Alm am Ende des Kibar-Gletschers": "the Base Camp on the alp at the end of the Kibar Glacier",
+    "Unter der Schneegrenze": "the campsite below the snow line",
+    "Am Fuß des Südostgrats": "the campsite at the foot of the southeast ridge",
+    "Basislager im Kibar Nullah": "the Base Camp in the Kibar Nullah",
+    "Felsabsatz in der Südwand": "the rock ledge on the south face",
+    "Basislager an der Nordseite des Haptal-Gletschers": "the Base Camp on the north side of the Haptal Glacier",
+    "Basislager auf der Ostseite": "the Base Camp on the east side",
+    "Auf dem Gletscher unter der Nordwestwand": "the campsite on the glacier below the northwest face",
+    "Unter der Nordwestwand": "the campsite below the northwest face",
+    "Felsabsatz unter dem Granitpfeiler": "the rock ledge below the granite pillar",
+    "Firnabsatz in der Nordwestwand": "the snow ledge on the northwest face",
+    "Auf der Gletscherterrasse": "the campsite on the glacier terrace",
+    "Basislager auf der Westmoräne des Hagshu-Gletschers": "the Base Camp on the west moraine of the Hagshu Glacier",
+    "Unter dem Berg": "the campsite below the mountain",
+    "Plateau unter dem Südostgrat": "the plateau below the southeast ridge",
+    "Firnabsatz am Südostgrat": "the snow ledge on the southeast ridge",
+    "Auf schmaler Rippe": "the campsite on a narrow rib",
+    "Basislager im Kijai Nala": "the Base Camp in the Kijai Nala",
+    "Basislager in der Darlang Nala": "the Base Camp in the Darlang Nala",
+    "Felsnase in der Südwestwand": "the rock nose on the southwest face",
+    "Firnabsatz in der Südwestwand": "the snow ledge on the southwest face",
+    "Basislager nahe der Zunge des Shivling-Gletschers": "the Base Camp near the tongue of the Shivling Glacier",
+    "Am Sattel auf dem Sporn": "the campsite at the col on the spur",
+    "Auf Granitband": "the campsite on a granite band",
+    "Moränenabsatz am Fuß des Ostpfeilers": "the moraine shelf at the foot of the east pillar"
+   },
+   "routen": {}
+  },
+  "massiv_119_sierra_nevada": {
+   "orte": {
+    "Laguna Hondera": "Laguna Hondera"
+   },
+   "routen": {}
+  },
+  "massiv_11_annapurna": {
+   "orte": {
+    "Basislager am Ende des Nord-Annapurna-Gletschers": "the Base Camp at the end of the North Annapurna Glacier",
+    "Am Fuß der Nordflanke": "the campsite at the foot of the north flank",
+    "Firnabsatz über der Felsrippe": "the snow ledge above the rock rib",
+    "Basislager im Annapurna-Heiligtum, 4.400 m": "the Base Camp in the Annapurna Sanctuary at 4,400 m",
+    "Am Eisgrat unter der Felsbarriere": "the campsite on the ice ridge below the rock barrier",
+    "Basislager an der Nordseite": "the Base Camp on the north side",
+    "Hinter dem Roc Noir": "the campsite behind Roc Noir",
+    "Felsabsatz am Fuß der Nordseite": "the rock ledge at the foot of the north side",
+    "Basislager im Annapurna-Heiligtum, 4.000 m": "the Base Camp in the Annapurna Sanctuary at 4,000 m",
+    "Basislager am Fuß der Annapurna IV": "the Base Camp at the foot of Annapurna IV",
+    "Auf dem Dom": "the campsite on the dome",
+    "Hinter der Schulter der Annapurna IV am Beginn des Grats": "the campsite behind the shoulder of Annapurna IV at the start of the ridge",
+    "Am Fuß der Gipfelpyramide": "the campsite at the foot of the summit pyramid",
+    "Auf dem Grat zwischen Annapurna IV und II": "the campsite on the ridge between Annapurna IV and II",
+    "Felsabsatz in der Südwand": "the rock ledge on the south face",
+    "Vorgeschobenes Basislager am Fuß des Ostgrats": "the Advanced Base Camp at the foot of the east ridge",
+    "Auf der ersten Stufe des Grats": "the campsite on the first step of the ridge",
+    "Felsabsatz am Nordwestgrat": "the rock ledge on the northwest ridge",
+    "Am Fuß des Gipfelgrats": "the campsite at the foot of the summit ridge",
+    "Basislager oberhalb von Hoga": "the Base Camp above Hoga",
+    "Basislager unter der Südwestwand": "the Base Camp below the southwest face",
+    "Basislager bei Hinko": "the Base Camp near Hinko",
+    "Auf der Seitenmoräne des Südgletschers": "the campsite on the lateral moraine of the south glacier",
+    "Am Rand des Nordgletschers": "the campsite at the edge of the north glacier",
+    "Am Fuß des Hängegletschers": "the campsite at the foot of the hanging glacier",
+    "Vor der großen Spalte": "the campsite in front of the large crevasse",
+    "Basislager südlich der Lawinenrinne": "the Base Camp south of the avalanche gully",
+    "Basislager am Westufer des Modi Khola": "the Base Camp on the west bank of the Modi Khola",
+    "Felsabsatz unter dem Schneefeld": "the rock ledge below the snowfield",
+    "Im Schneefeld unter dem Felspfeiler": "the campsite on the snowfield below the rock pillar",
+    "Unter dem Sattel im Nordgrat": "the campsite below the col on the north ridge",
+    "Basislager an der Sabche-Mündung": "the Base Camp at the Sabche Mouth",
+    "Basislager bei Manangbhot am Fuß des Eisbruchs": "the Base Camp near Manangbhot at the foot of the icefall",
+    "Firnabsatz unter dem Ostsattel, 5.750 m": "the snow ledge below the east col at 5,750 m",
+    "Firnabsatz unter dem Ostsattel, 6.800 m": "the snow ledge below the east col at 6,800 m",
+    "Basislager am Fuß des Nordwestgrats": "the Base Camp at the foot of the northwest ridge",
+    "Auf dem Grat zwischen Gangapurna und Annapurna III": "the campsite on the ridge between Gangapurna and Annapurna III",
+    "Basislager am Fuß des Südostgrats, 4.600 m": "the Base Camp at the foot of the southeast ridge at 4,600 m",
+    "Basislager im Sabzi Chu": "the Base Camp in the Sabzi Chu",
+    "Basislager im Annapurna-Heiligtum, 3.750 m": "the Base Camp in the Annapurna Sanctuary at 3,750 m",
+    "Am Rand des Eisbruchs": "the campsite at the edge of the icefall",
+    "Firnabsatz an der Felsrippe": "the snow ledge on the rock rib",
+    "Unter dem Eisabbruch": "the campsite below the ice cliff",
+    "Basislager auf der Südostseite der Fang": "the Base Camp on the southeast side of the Fang",
+    "Basislager am Fuß des Ostgrats": "the Base Camp at the foot of the east ridge",
+    "In einer Spalte": "the campsite in a crevasse",
+    "Auf dem Sattel über dem Schneedom": "the campsite at the col above the snow dome",
+    "Basislager oberhalb von Bhratang": "the Base Camp above Bhratang",
+    "Basislager am Fuß des Südostgrats, 3.800 m": "the Base Camp at the foot of the southeast ridge at 3,800 m",
+    "Basislager nördlich des Bergs": "the Base Camp north of the mountain"
+   },
+   "routen": {}
+  },
+  "massiv_123_eastern_arthur_range": {
+   "orte": {
+    "Bechervaise Plateau": "Bechervaise plateau"
+   },
+   "routen": {}
+  },
+  "massiv_12_dhaulagiri": {
+   "orte": {
+    "Hinter der Eisbarriere": "the campsite behind the ice barrier",
+    "Über dem Eisbruch auf dem Grat zwischen Dhaulagiri II und III": "the campsite above the icefall on the ridge between Dhaulagiri II and III",
+    "Basislager an der Südseite": "the Base Camp on the south side",
+    "Auf der Südseite des Ostgrats": "the campsite on the south side of the east ridge",
+    "Basislager nahe dem Dorf Mukut": "the Base Camp near the village Mukut",
+    "Südlich des Chorten-Grats": "the campsite south of the Chorten Ridge",
+    "Am Fuß des Westgrats": "the campsite at the foot of the west ridge",
+    "Basislager auf dem Tsaurabong-Gletscher": "the Base Camp on the Tsaurabong Glacier",
+    "Firnabsatz unterhalb des Dhaulagiri V, 6.400 m": "the snow ledge below Dhaulagiri V at 6,400 m",
+    "Firnabsatz unterhalb des Dhaulagiri V, 7.150 m": "the snow ledge below Dhaulagiri V at 7,150 m",
+    "Am Nord-Süd-Grat": "the campsite on the north-south ridge",
+    "Auf dem Seitengletscher des oberen Kaphe-Gletschers": "the campsite on the side glacier of the upper Kaphe Glacier",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Über der Eiswand": "the campsite above the ice wall",
+    "Nach der Felsstufe": "the campsite after the rock step",
+    "Unter dem Zusammentreffen von Nordostgrat und Südostgrat": "the campsite below the junction of the northeast ridge and the southeast ridge",
+    "Am Zusammentreffen von Südostgrat und Nordostgrat": "the campsite at the junction of the southeast ridge and the northeast ridge",
+    "Höhle am Südwestgrat": "the cave on the southwest ridge",
+    "Firnabsatz am Westgrat, 7.100 m": "the snow ledge on the west ridge at 7,100 m",
+    "Hinter dem Gratgipfel": "the campsite behind the ridge summit",
+    "Firnabsatz am Westgrat, 6.800 m": "the snow ledge on the west ridge at 6,800 m",
+    "Auf dem Plateau über der Felsklippe": "the campsite on the plateau above the rock cliff",
+    "Auf dem Plateau am Südgrat": "the campsite on the plateau on the south ridge",
+    "Basislager am Ende des Kaphe-Gletschers": "the Base Camp at the end of the Kaphe Glacier",
+    "Basislager am Zungenende des Kaphe-Gletschers": "the Base Camp at the snout of the Kaphe Glacier",
+    "Im Eisbecken des oberen Kaphe-Gletschers": "the campsite in the ice basin of the upper Kaphe Glacier",
+    "Auf dem Grat der Ghustung North": "the campsite on the ridge of Ghustung North",
+    "Basislager im Mayangdi-Tal": "the Base Camp in the Mayangdi Valley"
+   },
+   "routen": {}
+  },
+  "massiv_130_damaraland_spitzkoppe": {
+   "orte": {
+    "Biwakplatz über dem großen Kamin": "the bivouac site above the large chimney"
+   },
+   "routen": {}
+  },
+  "massiv_13_nanga_parbat": {
+   "orte": {
+    "Basislager am Rakhiot-Gletscher": "the Base Camp on the Rakhiot Glacier",
+    "Auf dem Grat hinter dem Mohrenkopf": "the campsite on the ridge behind the Moor's Head",
+    "An der Diamirflanke, 6.000 m": "the campsite on the Diamir Face at 6,000 m",
+    "An der Diamirflanke, 6.600 m": "the campsite on the Diamir Face at 6,600 m",
+    "Basislager an der Rupalwand": "the Base Camp on the Rupal Face"
+   },
+   "routen": {}
+  },
+  "massiv_14_deborah": {
+   "orte": {
+    "Basislager am Hayes-Gletscher": "the Base Camp on the Hayes Glacier",
+    "Auf dem Trident-Gletscher": "the campsite on the Trident Glacier",
+    "Zwischen Seracs": "the campsite between seracs",
+    "Basislager am Fuß des Blitz-Grats": "the Base Camp at the foot of the Blitz Ridge",
+    "Firnabsatz am Westpfeiler": "the snow ledge on the west pillar",
+    "In der geschützten Mulde": "the campsite in the sheltered hollow",
+    "Basislager auf dem Yanert-Gletscher": "the Base Camp on the Yanert Glacier",
+    "Über dem Eisbruch": "the campsite above the icefall"
+   },
+   "routen": {}
+  },
+  "massiv_14_denali": {
+   "orte": {
+    "Firnfläche unter der Westflanke": "the snowfield below the west flank",
+    "Firnabsatz in der Westflanke": "the snow ledge on the west flank",
+    "Firnabsatz an der Westrippe": "the snow ledge on the west rib",
+    "Firnabsatz unterhalb des Nordgipfels": "the snow ledge below the north summit",
+    "Über dem Felsband": "the campsite above the rock band",
+    "Am Horn": "the campsite at the Horn",
+    "Firnabsatz am Westgrat, 3.500 m": "the snow ledge on the west ridge at 3,500 m",
+    "Basislager auf dem Kahiltna-Gletscher unter der Ostwand": "the Base Camp on the Kahiltna Glacier below the east face",
+    "Schneekuppe am Südostgrat": "the snow dome on the southeast ridge",
+    "Firnabsatz am Südostgrat": "the snow ledge on the southeast ridge",
+    "Basislager auf dem Kahiltna-Gletscher": "the Base Camp on the Kahiltna Glacier",
+    "Auf dem Col": "the campsite at the col",
+    "Vorgeschobenes Basislager am Fuß des Mount Crosson": "the Advanced Base Camp at the foot of Mount Crosson",
+    "Basislager auf dem Lacuna-Gletscher": "the Base Camp on the Lacuna Glacier",
+    "Am Fuß des Westsporns": "the campsite at the foot of the west spur",
+    "Am Nordarm des Ruth-Gletschers": "the campsite on the north arm of the Ruth Glacier",
+    "Kahiltna-Basislager": "the Kahiltna Base Camp",
+    "Auf dem oberen Kahiltna-Gletscher am Fuß des Westgrats": "the campsite on the upper Kahiltna Glacier at the foot of the west ridge",
+    "Firnabsatz am Westgrat, 3.250 m": "the snow ledge on the west ridge at 3,250 m",
+    "Am Fuß des Nordpfeilers": "the campsite at the foot of the north pillar",
+    "Am oberen Ende des Nordpfeilers": "the campsite at the upper end of the north pillar",
+    "Im Kar des Tokositna-Gletschers unter der Südwand": "the campsite in the cirque of the Tokositna Glacier below the south face",
+    "Auf dem Ruth-Gletscher": "the campsite on the Ruth Glacier",
+    "Eisabsatz am Fuß der Rinne": "the ice ledge at the foot of the gully",
+    "Am Fuß der Südostwand": "the campsite at the foot of the southeast face",
+    "Basislager auf dem Ruth-Gletscher unter der Nordseite": "the Base Camp on the Ruth Glacier below the north side",
+    "Geröllabsatz am Westgrat": "the scree shelf on the west ridge",
+    "Basislager im Gletscherbecken am Fuß der Südhänge": "the Base Camp in the glacier basin at the foot of Südhänge",
+    "Auf der Moose's Back": "the campsite on the Moose's Back",
+    "Auf dem Gletscher unter dem Couloir": "the campsite on the glacier below the couloir",
+    "Am Fuß der Ostwand auf dem Buckskin-Gletscher": "the campsite at the foot of the east face on the Buckskin Glacier",
+    "Auf dem Gletscher in der Ruth Gorge": "the campsite on the glacier in the Ruth Gorge",
+    "Basislager auf dem Tokositna-Gletscher unter der Westwand": "the Base Camp on the Tokositna Glacier below the west face",
+    "Firnabsatz in der Westwand, 3.000 m": "the snow ledge on the west face at 3,000 m",
+    "Firnabsatz in der Westwand, 3.500 m": "the snow ledge on the west face at 3,500 m",
+    "Auf der Wächte des Ostgrats": "the campsite on the cornice of the east ridge"
+   },
+   "routen": {}
+  },
+  "massiv_14_russell": {
+   "orte": {
+    "Auf dem oberen Yentna-Gletscher": "the campsite on the upper Yentna Glacier",
+    "An der Nordwestseite": "the campsite on the northwest side"
+   },
+   "routen": {}
+  },
+  "massiv_15_torres_del_paine": {
+   "orte": {
+    "Am oberen Ende der Rinne": "the campsite at the upper end of the gully",
+    "Campamento Japonés": "Campamento Japonés",
+    "Campamento Chileno": "Campamento Chileno",
+    "Camping Las Torres": "Camping Las Torres",
+    "Camp Torres": "Camp Torres",
+    "Ufer des Lago Nordenskjöld": "the shore of Lago Nordenskjöld",
+    "Campamento Italiano": "Campamento Italiano",
+    "Campamento Francés": "Campamento Francés",
+    "Campamento Los Cuernos": "Campamento Los Cuernos",
+    "Am Rand des Waldes über dem Lago Grey": "the campsite at the edge of the forest above Lago Grey",
+    "Felsabsatz in der Südwestwand": "the rock ledge on the southwest face",
+    "Rand des Hochplateaus": "the edge of the high plateau",
+    "Campamento Grey": "Campamento Grey",
+    "Campamento Paso": "Campamento Paso",
+    "Campamento Los Perros": "Campamento Los Perros"
+   },
+   "routen": {}
+  },
+  "massiv_163_cordillera_huayhuash": {
+   "orte": {
+    "Auf dem Westplateau": "the campsite at Westplateau",
+    "Unter der Ostwand": "the campsite below the east face",
+    "Basislager über dem Carhuacocha": "the Base Camp above Carhuacocha"
+   },
+   "routen": {}
+  },
+  "massiv_166_saint_elias_mountains_mount_fairweather": {
+   "orte": {
+    "Basislager auf dem Fairweather-Gletscher unter dem Carpé-Grat": "the Base Camp on the Fairweather Glacier below the Carpé Ridge",
+    "Auf dem Grand-Plateau-Gletscher": "the campsite on the Grand Plateau Glacier",
+    "Am Carpé-Grat": "the campsite on the Carpé Ridge",
+    "Am Fuß des Südgrats": "the campsite at the foot of the south ridge",
+    "Firnabsatz am Südgrat": "the snow ledge on the south ridge"
+   },
+   "routen": {}
+  },
+  "massiv_166_saint_elias_mountains_mount_logan": {
+   "orte": {
+    "Am King Col": "the campsite at King Col"
+   },
+   "routen": {}
+  },
+  "massiv_166_saint_elias_mountains_mount_saint_elias": {
+   "orte": {
+    "Auf dem Russell-Sattel": "the campsite at the Russell Col",
+    "Basislager auf dem Columbus-Gletscher unter dem Nordwestgrat": "the Base Camp on the Columbus Glacier below the northwest ridge"
+   },
+   "routen": {}
+  },
+  "massiv_166_saint_elias_mountains_mount_vancouver": {
+   "orte": {
+    "Firnabsatz unterhalb des Institute Peak": "the snow ledge below Institute Peak",
+    "Basislager am Hubbard-Gletscher": "the Base Camp on the Hubbard Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_168_panmah_muztagh": {
+   "orte": {
+    "Basislager auf der Uzun-Brakk-Seite": "the Base Camp on the Uzun Brakk side",
+    "Unter der Südwand": "the campsite below the south face",
+    "Felsabsatz am Südwestsporn": "the rock ledge on the southwest spur",
+    "Basislager am Choktoi-Gletscher, 4.550 m": "the Base Camp on the Choktoi Glacier at 4,550 m",
+    "Basislager am Baintha-Lukpar-Gletscher, 4.600 m": "the Base Camp on the Baintha-Lukpar Glacier at 4,600 m",
+    "Basislager am Choktoi-Gletscher, 4.700 m": "the Base Camp on the Choktoi Glacier at 4,700 m",
+    "Am Pfeiler": "the campsite on the pillar",
+    "Basislager am Baintha-Lukpar-Gletscher, 4.550 m": "the Base Camp on the Baintha-Lukpar Glacier at 4,550 m",
+    "Basislager am Uzun-Brakk-Gletscher": "the Base Camp on the Uzun-Brakk Glacier",
+    "Felsabsatz am Südgrat": "the rock ledge on the south ridge",
+    "Felsabsatz am Südwestgrat": "the rock ledge on the southwest ridge"
+   },
+   "routen": {}
+  },
+  "massiv_169_sentinel_range": {
+   "orte": {
+    "Firnfläche am Fuß der Rippe": "the snowfield at the foot of the rib",
+    "Firnfläche in der Westwand": "the snowfield on the west face",
+    "Basislager am Branscomb-Gletscher": "the Base Camp on the Branscomb Glacier",
+    "Basislager unter Mount Gardner": "the Base Camp below Mount Gardner",
+    "Unter dem Gipfel des Mount Gardner": "the campsite below the summit of Mount Gardner",
+    "Im Sattel zwischen Vinson und Shinn": "the campsite at the col between Vinson and Shinn"
+   },
+   "routen": {}
+  },
+  "massiv_16_wetterstein_und_karwendel": {
+   "orte": {
+    "Birkkarhütte": "the Birkkar Hut"
+   },
+   "routen": {}
+  },
+  "massiv_170_baffin_island_auyuittuq": {
+   "orte": {
+    "Im Weaseltal": "the campsite in the Weasel Valley",
+    "Talboden unter der Westwand": "the valley floor below the west face"
+   },
+   "routen": {}
+  },
+  "massiv_171_kilimanjaro": {
+   "orte": {
+    "Barranco-Lager": "the Barranco Camp",
+    "Barafu-Lager": "the Barafu Camp",
+    "Arrow-Glacier-Lager": "the Arrow Glacier Camp"
+   },
+   "routen": {}
+  },
+  "massiv_172_cordillera_darwin_monte_italia": {
+   "orte": {
+    "Eisabsatz unterhalb des Cerro Belvedere": "the ice ledge below Cerro Belvedere"
+   },
+   "routen": {}
+  },
+  "massiv_172_cordillera_darwin_monte_sarmiento": {
+   "orte": {
+    "Strand an der Nordseite": "the beach on the north side"
+   },
+   "routen": {}
+  },
+  "massiv_173_guiana_highlands": {
+   "orte": {
+    "Basislager unter der Rampe": "the Base Camp below the ramp"
+   },
+   "routen": {}
+  },
+  "massiv_175_selkirk_mountains": {
+   "orte": {
+    "Unter der Uto-Südwand": "the campsite below the south face of Uto"
+   },
+   "routen": {}
+  },
+  "massiv_176_sudirman_range": {
+   "orte": {
+    "Basislager unter der Nordwand, 4.250 m": "the Base Camp below the north face at 4,250 m",
+    "Basislager unter der Nordwand, 4.300 m": "the Base Camp below the north face at 4,300 m"
+   },
+   "routen": {}
+  },
+  "massiv_177_lord_howe_island": {
+   "orte": {
+    "Lagerplatz in den Felsen am Meer": "the campsite in the rocks by the sea"
+   },
+   "routen": {}
+  },
+  "massiv_178_mackenzie_mountains": {
+   "orte": {
+    "Fairy Meadows": "Fairy Meadows"
+   },
+   "routen": {}
+  },
+  "massiv_179_high_hindu_kush_baba_tangi": {
+   "orte": {
+    "Basislager im Kezget-Tal": "the Base Camp in the Kezget Valley",
+    "Geröllabsatz am Fuß des Westgrats": "the scree shelf at the foot of the west ridge",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Felsabsatz am Nordwestgrat": "the rock ledge on the northwest ridge"
+   },
+   "routen": {}
+  },
+  "massiv_179_high_hindu_kush_noshaq": {
+   "orte": {
+    "Basislager am Ende des South-Barum-Gletschers": "the Base Camp at the end of the South Barum Glacier",
+    "Oben am South-Barum-Gletscher": "the campsite high on the South Barum Glacier",
+    "Unter dem South-Gletscher": "the campsite below the South Glacier",
+    "An der Spitze eines Hängegletschers": "the campsite at the tip of a hanging glacier",
+    "Am Beginn des Südgrats": "the campsite at the start of the south ridge",
+    "Firnabsatz am Südwestgrat, 7.300 m": "the snow ledge on the southwest ridge at 7,300 m",
+    "Basislager am Upper-Tirich-Gletscher": "the Base Camp on the Upper Tirich Glacier",
+    "An der Gletscherbiegung": "the campsite at the bend of the glacier",
+    "Unter dem Ghul Lasht Zom": "the campsite below Ghul Lasht Zom",
+    "Unter dem Agha Zom": "the campsite below Agha Zom",
+    "Auf dem Sattel am Dirgol Zom": "the campsite at the col at Dirgol Zom",
+    "Basislager auf dem Upper-Tirich-Gletscher": "the Base Camp on the Upper Tirich Glacier",
+    "Auf der höchsten Moräne": "the campsite on the highest moraine",
+    "Am Fuß der Nordwand auf dem Lower-Tirich-Gletscher": "the campsite at the foot of the north face on the Lower Tirich Glacier",
+    "Bei den Seracs": "the campsite near the seracs",
+    "Unter der Seracsperre": "the campsite below the serac barrier",
+    "Basislager im Dir Gol": "the Base Camp in the Dir Gol",
+    "Im Becken unter dem Südsattel": "the campsite in the basin below the south col",
+    "Auf dem nördlichen Sporn": "the campsite on the northern spur",
+    "Schulter am Südgrat": "the shoulder on the south ridge",
+    "Basislager Shokor Shal": "the Shokor Shal Base Camp",
+    "Unter dem Südostgrat": "the campsite below the southeast ridge",
+    "Unter einem Überhang": "the campsite below an overhang",
+    "Felsabsatz unter dem Schneeband": "the rock ledge below the snow band",
+    "Felsabsatz über dem Schneeband": "the rock ledge above the snow band",
+    "Basislager am Darban-Gletscher": "the Base Camp on the Darban Glacier",
+    "Über der Gletschergabel": "the campsite above the fork of the glacier",
+    "Im Eisbruch unter der Noshaq-Nordflanke": "the campsite in the icefall below the north flank of Noshaq",
+    "Unter der Nordwand": "the campsite below the north face",
+    "Am Qazi-Deh-Gletscher": "the campsite on the Qazi-Deh Glacier",
+    "Am oberen Ende des Felssporns": "the campsite at the upper end of the rock spur",
+    "Auf dem Gletscher unter der Nordwestwand": "the campsite on the glacier below the northwest face",
+    "Basislager unter der Westwand, 4.700 m": "the Base Camp below the west face at 4,700 m",
+    "Basislager im Keshni-Khan-Tal": "the Base Camp in the Keshni-Khan Valley",
+    "Basislager im Warg-Tal": "the Base Camp in the Warg Valley",
+    "Auf dem Warg-Gletscher": "the campsite on the Warg Glacier",
+    "Firnabsatz am Westgrat, 5.750 m": "the snow ledge on the west ridge at 5,750 m",
+    "Basislager im Qadzi-Deh-Tal": "the Base Camp in the Qadzi-Deh Valley",
+    "Geröllabsatz am Westsporn": "the scree shelf on the west spur",
+    "Firnabsatz am Westsporn, 6.300 m": "the snow ledge on the west spur at 6,300 m",
+    "Über dem Felsriegel": "the campsite above the rock barrier",
+    "Basislager am Zufluss Mandalaz": "the Base Camp at the tributary Mandalaz",
+    "Felsabsatz am Südgrat": "the rock ledge on the south ridge",
+    "Auf der Moräne": "the campsite on the moraine",
+    "Am Gletscher unter dem Sattel": "the campsite on the glacier below the col",
+    "Firnabsatz auf der Südseite": "the snow ledge on the south side",
+    "Firnabsatz oben am Grat": "the snow ledge high on the ridge",
+    "Felsabsatz in der Nordwand": "the rock ledge on the north face",
+    "Basislager unter der Nordwand": "the Base Camp below the north face",
+    "Im Eis am Darban-Plateau": "the campsite on the ice on the Darban Plateau",
+    "Basislager am linken Rand des Ischmurg-Gletschers": "the Base Camp at the left edge of the Ischmurg Glacier",
+    "Unter dem Eisbruch am Ischmurg-Gletscher": "the campsite below the icefall on the Ischmurg Glacier",
+    "Firnabsatz über dem Ischmurg-Gletscher": "the snow ledge above the Ischmurg Glacier",
+    "Basislager im Khandud-Tal": "the Base Camp in the Khandud Valley",
+    "Auf dem Gletscher": "the campsite on the glacier",
+    "Basislager im Khandud-Tal auf der Moräne": "the Base Camp in the Khandud Valley on the moraine",
+    "Basislager im Yamit-Tal": "the Base Camp in the Yamit Valley",
+    "Basislager am Chhutidum-Gletscher": "the Base Camp by the Chhutidum Glacier",
+    "Unter dem Westgipfel": "the campsite below the west summit",
+    "Basislager auf der Südseite": "the Base Camp on the south side",
+    "Basislager unter der Ishmurgh-Gletscherzunge": "the Base Camp below the Ishmurgh Glacier Tongue",
+    "Im Ishmurgh-Tal": "the campsite in the Ishmurgh Valley",
+    "Im Nordkar hinter dem Eisbruch": "the campsite in the north cirque behind the icefall",
+    "Basislager am Ishmurgh-Gletscher": "the Base Camp by the Ishmurgh Glacier",
+    "Basislager im Roshgol": "the Base Camp in the Rosh Gol",
+    "Basislager im Langar-Tal": "the Base Camp in the Langar Valley",
+    "Firnabsatz auf halber Höhe des Westsporns": "the snow ledge at half height of the west spur",
+    "Nordöstlich des Nebengipfels": "the campsite northeast of the subsidiary summit",
+    "Basislager am Niroghi-Gletscher": "the Base Camp on the Niroghi Glacier",
+    "Auf dem ersten Eisgrat": "the campsite on the first ice ridge",
+    "Firnabsatz am Südwestgrat, 6.600 m": "the snow ledge on the southwest ridge at 6,600 m",
+    "Firnabsatz am Nordgrat": "the snow ledge on the north ridge",
+    "Auf der Moräne des Südtals": "the campsite on the moraine of the south valley",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Auf der Felsterrasse am Mittelgrat": "the campsite on the rock terrace on the central ridge",
+    "Firnabsatz am Mittelgrat": "the snow ledge on the central ridge",
+    "Basislager Totiraz Noku": "the Totiraz Noku Base Camp",
+    "Am Pfeiler": "the campsite on the pillar",
+    "Auf kleiner Plattform": "the campsite on a small platform",
+    "In einer Scharte": "the campsite in a notch",
+    "Basislager im Rosh Gol, 4.200 m": "the Base Camp in the Rosh Gol at 4,200 m",
+    "In der großen Rinne": "the campsite in the large gully",
+    "Auf einem schmalen Band im Granit": "the campsite on a narrow ledge in the granite",
+    "Auf scharfem Grat": "the campsite on a sharp ridge",
+    "Basislager im Rosh Gol, 3.950 m": "the Base Camp in the Rosh Gol at 3,950 m",
+    "Auf dem Seitengrat": "the campsite on the side ridge",
+    "Felsabsatz in der Südwand, 6.150 m": "the rock ledge on the south face at 6,150 m",
+    "Südlich des Südgipfels": "the campsite south of the south summit",
+    "Basislager unter der Westwand, 4.300 m": "the Base Camp below the west face at 4,300 m",
+    "Basislager unter dem Nordkar": "the Base Camp below the north cirque",
+    "Im Nordkar, 4.900 m": "the campsite in the north cirque at 4,900 m",
+    "Firnfläche im Nordkar": "the snowfield in the north cirque",
+    "Im Nordkar, 5.650 m": "the campsite in the north cirque at 5,650 m",
+    "Firnabsatz am Pfeiler": "the snow ledge on the pillar",
+    "Basislager im Rosh Gol, 4.300 m": "the Base Camp in the Rosh Gol at 4,300 m",
+    "Am Felsturm": "the campsite at the rock tower",
+    "Auf dem Messergrat": "the campsite on the knife-edge ridge",
+    "Unter dem Gipfelgrat": "the campsite below the summit ridge",
+    "Basislager am Kotgaz-Gletscher": "the Base Camp by the Kotgaz Glacier",
+    "Unter dem Kotgaz Zom": "the campsite below Kotgaz Zom",
+    "Basislager im Urgend-e-Bala-Tal": "the Base Camp in the Urgend-e-Bala Valley",
+    "Im oberen Becken": "the campsite in the upper basin",
+    "Unter dem Gipfel": "the campsite below the summit",
+    "Basislager im Urgend-i-Bala-Tal, 4.650 m": "the Base Camp in the Urgend-i-Bala Valley at 4,650 m",
+    "Unter dem Sattel": "the campsite below the col",
+    "Firnabsatz am Westgrat, 6.900 m": "the snow ledge on the west ridge at 6,900 m",
+    "Basislager im Urgend-i-Bala-Tal, 4.700 m": "the Base Camp in the Urgend-i-Bala Valley at 4,700 m",
+    "Basislager unter dem Udren An": "the Base Camp below Udren An",
+    "Firnabsatz am Nordsporn": "the snow ledge on the north spur",
+    "Über dem großen Eisbruch": "the campsite above the large icefall",
+    "Unter der Firnkuppel": "the campsite below the snow dome",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Basislager im Shachaur-Tal": "the Base Camp in the Shachaur Valley",
+    "Am Hali-Kotal-Pass": "the campsite at the Hali-Kotal Pass",
+    "Plateau am Nordostgrat": "the plateau on the northeast ridge",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Basislager im Mandaras-Gebiet": "the Base Camp in the Mandaras Area",
+    "Basislager im Mandaras-Tal": "the Base Camp in the Mandaras Valley",
+    "Basislager auf der Wakhanseite": "the Base Camp on the Wakhan side",
+    "Am Gipfelgrat": "the campsite on the summit ridge",
+    "Basislager im Udren-Tal": "the Base Camp in the Udren Valley",
+    "Am Fuß des Südwestgrats": "the campsite at the foot of the southwest ridge",
+    "Firnabsatz am Südwestgrat, 6.300 m": "the snow ledge on the southwest ridge at 6,300 m",
+    "Firnabsatz am Südwestgrat, 6.610 m": "the snow ledge on the southwest ridge at 6,610 m",
+    "Felsabsatz am Südwestgrat": "the rock ledge on the southwest ridge",
+    "Am Fuß der Westwand": "the campsite at the foot of the west face",
+    "Firnabsatz am Westsporn, 6.450 m": "the snow ledge on the west spur at 6,450 m",
+    "Basislager auf dem Oberen Tirich-Gletscher": "the Base Camp on the upper Tirich Glacier",
+    "Einstieg der Südwand": "the start of the climb of the south face",
+    "Felsabsatz in der Südwand, 5.800 m": "the rock ledge on the south face at 5,800 m",
+    "Felsabsatz in der Südwand, 6.600 m": "the rock ledge on the south face at 6,600 m",
+    "Basislager unter dem großen Couloir": "the Base Camp below the large couloir",
+    "Auf der Rippe neben dem Couloir": "the campsite on the rib beside the couloir",
+    "Im großen Schneefeld": "the campsite on the large snowfield",
+    "Im Sattel über dem Couloir": "the campsite at the col above the couloir",
+    "Am Grat": "the campsite on the ridge",
+    "Basislager am Ende des Gletschers": "the Base Camp at the end of the glacier",
+    "Unter der Schneerinne": "the campsite below the snow gully",
+    "Basislager am oberen Tirich-Gletscher": "the Base Camp on the upper Tirich Glacier",
+    "Basislager im Rosh Gol, 4.250 m": "the Base Camp in the Rosh Gol at 4,250 m",
+    "In der Gletschermulde": "the campsite in the glacier hollow",
+    "Basislager am Westfuß des Nordpfeilers": "the Base Camp at the west foot of the north pillar",
+    "Felsabsatz am Nordpfeiler": "the rock ledge on the north pillar",
+    "Firnabsatz am Nordpfeiler, 5.850 m": "the snow ledge on the north pillar at 5,850 m",
+    "Firnabsatz am Nordpfeiler, 6.400 m": "the snow ledge on the north pillar at 6,400 m",
+    "Basislager am Shakhaur-Gletscher": "the Base Camp by the Shakhaur Glacier",
+    "Unter dem Kotgaz An": "the campsite below Kotgaz An",
+    "Firnabsatz am Ostgrat": "the snow ledge on the east ridge",
+    "Über dem Gletscher": "the campsite above the glacier",
+    "Basislager im Urgend-i-Payan-Tal": "the Base Camp in the Urgend-i-Payan Valley",
+    "Firnabsatz in der Westflanke, 5.450 m": "the snow ledge on the west flank at 5,450 m",
+    "Firnabsatz in der Westflanke, 5.900 m": "the snow ledge on the west flank at 5,900 m"
+   },
+   "routen": {}
+  },
+  "massiv_180_central_hindu_kush_koh_e_bandaka": {
+   "orte": {
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Basislager im Sakhi-Tal": "the Base Camp in the Sakhi Valley"
+   },
+   "routen": {}
+  },
+  "massiv_180_central_hindu_kush_koh_i_marchech": {
+   "orte": {
+    "Felsterrasse unterhalb des Koh-i-Askival": "the rock terrace below Koh-i-Askival",
+    "Im Darrah-i-Chauir": "the campsite in the Darrah-i-Chauir",
+    "Am Chauirgletscher": "the campsite on the Chauir Glacier",
+    "Basislager an der Parshui-Gabelung": "the Base Camp at the Parshui Fork",
+    "Basislager im Suingal-Tal": "the Base Camp in the Suingal Valley",
+    "Eisabsatz unterhalb des Koh-i-Tundy Shagai Shah": "the ice ledge below Koh-i-Tundy Shagai Shah",
+    "Am Shosh-Gletscher": "the campsite by the Shosh Glacier",
+    "Auf dem Nord-Sui-Gletscher": "the campsite on the North Sui Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_180_central_hindu_kush_mir_samir": {
+   "orte": {
+    "Basislager am Fuß der Südseite": "the Base Camp at the foot of the south side",
+    "Moränenabsatz unter der Südwestscharte": "the moraine shelf below the southwest notch"
+   },
+   "routen": {}
+  },
+  "massiv_181_central_volcanic_zone_llullaillaco": {
+   "orte": {
+    "Im Bachbett": "the campsite in the stream bed",
+    "Geröllabsatz unter dem Inka-Sattel": "the scree shelf below the Inka Col"
+   },
+   "routen": {}
+  },
+  "massiv_181_central_volcanic_zone_monte_pissis": {
+   "orte": {
+    "Hochlager auf der Nordseite": "the north side",
+    "Hochlager in der Westflanke": "the west flank",
+    "Basislager auf der Nordseite": "the Base Camp on the north side",
+    "Am kleinen Gletscher auf der Südwestseite": "the campsite by the small glacier on the southwest side"
+   },
+   "routen": {}
+  },
+  "massiv_181_central_volcanic_zone_ojos_del_salado": {
+   "orte": {
+    "Basislager Argentino": "the Argentino Base Camp",
+    "Basislager Chileno": "the Chileno Base Camp",
+    "Am Col": "the campsite at the col",
+    "Campamento Balcón": "Campamento Balcón",
+    "Geröllfläche am Westgrat": "the gravel flat on the west ridge",
+    "Im Sattel am See": "the campsite at the col by the lake",
+    "Geröllabsatz unter der Westflanke": "the scree shelf below the west flank",
+    "Basislager im Südwesten": "the Base Camp in the southwest",
+    "Windgeschützter Platz unter dem Westgrat": "the sheltered spot below the west ridge"
+   },
+   "routen": {}
+  },
+  "massiv_182_hispar_muztagh_kunyang_chhish": {
+   "orte": {
+    "Basislager am Yazghil-Gletscher": "the Base Camp on the Yazghil Glacier",
+    "Basislager am Kunyang-Gletscher, 4.550 m": "the Base Camp on the Kunyang Glacier at 4,550 m",
+    "Basislager am Pumari-Gletscher": "the Base Camp on the Pumari Glacier",
+    "Basislager am Fuß des Südgrats": "the Base Camp at the foot of the south ridge",
+    "Basislager am Kunyang-Gletscher, 4.250 m": "the Base Camp on the Kunyang Glacier at 4,250 m",
+    "Trivor-Basislager": "the Trivor Base Camp"
+   },
+   "routen": {}
+  },
+  "massiv_183_waddington_range": {
+   "orte": {
+    "Sunny Knob": "Sunny Knob"
+   },
+   "routen": {}
+  },
+  "massiv_185_central_mexican_volcanoes_la_malinche": {
+   "orte": {
+    "Zeltplätze an der Waldgrenze": "the campsites at the treeline"
+   },
+   "routen": {}
+  },
+  "massiv_185_central_mexican_volcanoes_pico_de_orizaba": {
+   "orte": {
+    "Lagerplatz beim Labyrinth": "the campsite near the labyrinth",
+    "Cueva del Muerto": "Cueva del Muerto"
+   },
+   "routen": {}
+  },
+  "massiv_187_southern_patagonian_icefield_cerro_murallon": {
+   "orte": {
+    "Felsabsatz am Südostpfeiler": "the rock ledge on the southeast pillar",
+    "Firnfläche unter der Eiswand": "the snowfield below the ice wall",
+    "Basislager am Fiordo Falcón": "the Base Camp at Fiordo Falcón",
+    "Felsabsatz in der Südwestwand": "the rock ledge on the southwest face",
+    "Eisfläche am Ostgrat": "the level ice on the east ridge"
+   },
+   "routen": {}
+  },
+  "massiv_187_southern_patagonian_icefield_lautaro": {
+   "orte": {
+    "Am Vulkanfuß": "the campsite at the foot of the volcano"
+   },
+   "routen": {}
+  },
+  "massiv_191_rwenzori": {
+   "orte": {
+    "Am Roccati-Pass": "the campsite at the Roccati Pass"
+   },
+   "routen": {}
+  },
+  "massiv_192_ganesh_und_sringi": {
+   "orte": {
+    "Basislager im Süden": "the Base Camp in the south",
+    "Basislager am Südsüdwestgrat": "the Base Camp on the south-southwest ridge",
+    "Basislager am Sangjung-Gletscher": "the Base Camp on the Sangjung Glacier",
+    "Basislager auf der Südseite": "the Base Camp on the south side",
+    "Basislager auf der Moräne": "the Base Camp on the moraine",
+    "Firnabsatz unterhalb des Yangra": "the snow ledge below Yangra",
+    "Am Lachang Co": "the campsite at Lachang Co",
+    "Basislager auf der Nordseite": "the Base Camp on the north side",
+    "Basislager Yaru Khola": "the Yaru Khola Base Camp",
+    "Basislager am Fuß des Nordostgrats, 4.300 m": "the Base Camp at the foot of the northeast ridge at 4,300 m",
+    "Basislager Tora Gompa": "the Tora Gompa Base Camp",
+    "Basislager am Sarpu-Gletscher": "the Base Camp by the Sarpu Glacier",
+    "Moränenabsatz am Fuß des Nordostgrats": "the moraine shelf at the foot of the northeast ridge",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Basislager am Fuß des Nordostgrats, 4.150 m": "the Base Camp at the foot of the northeast ridge at 4,150 m",
+    "Paldor Basislager": "the Paldor Base Camp",
+    "Paldor Hochlager": "the Paldor High Camp"
+   },
+   "routen": {}
+  },
+  "massiv_193_western_kokshaal_too": {
+   "orte": {
+    "Basislager über der Endmoräne des Grigorjew-Gletschers": "the Base Camp above the terminal moraine of the Grigoriev Glacier",
+    "Auf dem Grigorjew-Gletscher": "the campsite on the Grigoriev Glacier",
+    "Auf dem Hängegletscher": "the campsite on the hanging glacier",
+    "Basislager nahe der Zunge des Kyzyl-Asker-Gletschers": "the Base Camp near the tongue of the Kyzyl Asker Glacier",
+    "Basislager am Fuß des östlichen Kyzyl-Asker-Gletschers": "the Base Camp at the foot of the eastern Kyzyl Asker Glacier",
+    "Auf dem östlichen Kyzyl-Asker-Gletscher": "the campsite on the eastern Kyzyl Asker Glacier",
+    "Basislager im Tal unter dem Kyzyl-Asker-Gletscher": "the Base Camp in the valley below the Kyzyl Asker Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_194_baffin_island_scott_island_towers": {
+   "orte": {
+    "Auf dem Meereis": "the campsite on the sea ice"
+   },
+   "routen": {}
+  },
+  "massiv_194_baffin_island_walker_citadel": {
+   "orte": {
+    "Auf dem Meereis unterhalb des Polar Sun Spire": "the campsite on the sea ice below Polar Sun Spire",
+    "Auf dem Meereis unterhalb der Walker Citadel": "the campsite on the sea ice below Walker Citadel"
+   },
+   "routen": {}
+  },
+  "massiv_195_bhutan_himalaya_gangkhar_puensum": {
+   "orte": {
+    "Basislager am Fuß des Südgrats": "the Base Camp at the foot of the south ridge",
+    "Firnabsatz am Südgrat": "the snow ledge on the south ridge",
+    "Basislager auf der Wiese im Norden": "the Base Camp on the meadow in the north",
+    "Vorgeschobenes Basislager am Fuß des Westgrats": "the Advanced Base Camp at the foot of the west ridge",
+    "Firnfläche unter der Nordflanke": "the snowfield below the north flank",
+    "Felsterrasse am Westgrat": "the rock terrace on the west ridge",
+    "Firnabsatz in der Nordflanke, 6.800 m": "the snow ledge on the north flank at 6,800 m",
+    "Firnabsatz in der Nordflanke, 7.100 m": "the snow ledge on the north flank at 7,100 m"
+   },
+   "routen": {}
+  },
+  "massiv_195_bhutan_himalaya_jomolhari": {
+   "orte": {
+    "Basislager am See unter der Nordwand": "the Base Camp by the lake below the north face",
+    "Basislager am See": "the Base Camp by the lake",
+    "Basislager am Gletschersee im Osten": "the Base Camp by the glacier lake in the east"
+   },
+   "routen": {}
+  },
+  "massiv_196_suedgroenland_tasermiut": {
+   "orte": {
+    "Am Wandfuß, 1.100 m": "the campsite at the foot of the face at 1,100 m",
+    "Am Wandfuß, 900 m": "the campsite at the foot of the face at 900 m",
+    "Am Wandfuß, 600 m": "the campsite at the foot of the face at 600 m",
+    "Am Wandfuß, 550 m": "the campsite at the foot of the face at 550 m"
+   },
+   "routen": {}
+  },
+  "massiv_197_academy_of_sciences_range": {
+   "orte": {
+    "Am Beljajew-Gletscher": "the campsite on the Belyaev Glacier",
+    "Am Biwatschny-Gletscher": "the campsite on the Bivachny Glacier",
+    "Am Ordschonikidse-Gletscher": "the campsite on the Ordzhonikidze Glacier",
+    "Fortambek-Gletscher": "the Fortambek Glacier",
+    "Firnabsatz am Ostgrat, 6.700 m": "the snow ledge on the east ridge at 6,700 m",
+    "Firnabsatz in der Nordostwand, 5.800 m": "the snow ledge on the northeast face at 5,800 m",
+    "Firnabsatz in der Nordostwand, 6.500 m": "the snow ledge on the northeast face at 6,500 m",
+    "Firnabsatz in der Nordostwand, 6.900 m": "the snow ledge on the northeast face at 6,900 m",
+    "Firngrat am Rand der Nordostwand": "the snow ridge at the edge of the northeast face",
+    "Unter der Wand": "the campsite below the face",
+    "Felsabsatz in der Südwand, 6.650 m": "the rock ledge on the south face at 6,650 m",
+    "Felsabsatz in der Südwand, 7.200 m": "the rock ledge on the south face at 7,200 m",
+    "Firnabsatz unter der Südwestwand": "the snow ledge below the southwest face",
+    "Am Garmo-Gletscher, 4.050 m": "the campsite by the Garmo Glacier at 4,050 m",
+    "Oberer Arm des Fortambek-Gletschers": "the upper arm of the Fortambek Glacier",
+    "Westlicher Fortambek-Gletscher": "the western Fortambek Glacier",
+    "Moskwin-Wiese": "the Moskvin meadow",
+    "Felsterrasse am Rand der Moräne": "the rock terrace at the edge of the moraine",
+    "Firnabsatz am Südgrat, 5.300 m": "the snow ledge on the south ridge at 5,300 m",
+    "Bei den Felsen": "the campsite near the rocks",
+    "Firnabsatz am Südgrat, 6.300 m": "the snow ledge on the south ridge at 6,300 m",
+    "Auf dem Fortambek-Gletscher unter dem Nordwestgrat": "the campsite on the Fortambek Glacier below the northwest ridge",
+    "Am Muschketow-Gletscher": "the campsite on the Mushketov Glacier",
+    "Firnabsatz am Ostgrat, 4.900 m": "the snow ledge on the east ridge at 4,900 m",
+    "Felsabsatz am Ostgrat, 6.050 m": "the rock ledge on the east ridge at 6,050 m",
+    "Felsabsatz am Ostgrat, 6.300 m": "the rock ledge on the east ridge at 6,300 m",
+    "Im Westkessel über dem Eisbruch": "the campsite in the west cirque above the icefall",
+    "Firnabsatz in der Westwand, 5.500 m": "the snow ledge on the west face at 5,500 m",
+    "Felsabsatz in der Westwand": "the rock ledge on the west face",
+    "Firnabsatz in der Westwand, 6.650 m": "the snow ledge on the west face at 6,650 m",
+    "Am Wandfuß": "the campsite at the foot of the face",
+    "Firnabsatz im Dreieck der Westwand, 5.800 m": "the snow ledge on the triangle of the west face at 5,800 m",
+    "Firnabsatz im Dreieck der Westwand, 6.250 m": "the snow ledge on the triangle of the west face at 6,250 m",
+    "Mulde am Südgrat": "the hollow on the south ridge",
+    "Firnabsatz in der Westwand, 5.600 m": "the snow ledge on the west face at 5,600 m",
+    "Dreieck in der Südostwand": "the triangle on the southeast face",
+    "Auf dem oberen Plateau": "the campsite on the upper plateau",
+    "Im Eisbruch": "the campsite in the icefall",
+    "Felsabsatz im Südosthang": "the rock ledge on the southeast slope",
+    "Firnabsatz in der Südwand, 5.000 m": "the snow ledge on the south face at 5,000 m",
+    "Firnabsatz in der Südwand, 6.450 m": "the snow ledge on the south face at 6,450 m",
+    "Im Aju-Dschilga-Tal": "the campsite in the Ayu Dzhilga valley",
+    "Am Garmo-Gletscher, 4.400 m": "the campsite on the Garmo Glacier at 4,400 m",
+    "Am Wawilow-Gletscher": "the campsite on the Vavilov Glacier",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Im Westast des RGO-Gletschers": "the campsite on the west arm of the RGO Glacier",
+    "Firnabsatz an der Ostrippe": "the snow ledge on the east rib",
+    "Firnabsatz an der Ostrippe an der Randkluft": "the snow ledge on the east rib at the bergschrund"
+   },
+   "routen": {}
+  },
+  "massiv_198_cordillera_occidental": {
+   "orte": {
+    "Felsabsatz am Nordwestgrat": "the rock ledge on the northwest ridge",
+    "Unter der Westwand": "the campsite below the west face",
+    "Am Sattel": "the campsite at the col",
+    "Bei der Hütte am Sattel": "the campsite near the hut at the col",
+    "Am Westfuß": "the campsite at the west foot",
+    "Basislager Aychuta": "the Aychuta Base Camp"
+   },
+   "routen": {}
+  },
+  "massiv_201_kongur_shan_muztagh_ata": {
+   "orte": {
+    "Basislager unter der Westflanke": "the Base Camp below the west flank",
+    "Eisabsatz in der Westflanke": "the ice ledge on the west flank",
+    "Firnabsatz in der Westflanke, 5.500 m": "the snow ledge on the west flank at 5,500 m",
+    "Firnabsatz in der Westflanke, 6.200 m": "the snow ledge on the west flank at 6,200 m",
+    "Firnfläche in der Westflanke": "the snowfield on the west flank",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Firnabsatz in der Westflanke, 6.800 m": "the snow ledge on the west flank at 6,800 m",
+    "Weidegrund Yambulak": "the pasture Yambulak",
+    "Am Felsende": "the campsite at the end of the rocks",
+    "Über dem Eisfall": "the campsite above the icefall",
+    "Firnabsatz am Südgrat, 6.350 m": "the snow ledge on the south ridge at 6,350 m",
+    "Firnabsatz am Südgrat, 6.850 m": "the snow ledge on the south ridge at 6,850 m",
+    "Basislager Subashi": "the Subashi Base Camp",
+    "Am Nordhang": "the campsite on the north slope",
+    "Unter dem Nordgrat": "the campsite below the north ridge",
+    "Basislager am Kuksay-Gletscher": "the Base Camp on the Kuksay Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_201_kongur_tagh": {
+   "orte": {
+    "Schulter des Junction Peak": "the shoulder of Junction Peak",
+    "Am Fuß der Gipfelpyramide": "the campsite at the foot of the summit pyramid",
+    "Basislager am Kalaidark-Gletscher": "the Base Camp on the Kalaidark Glacier",
+    "Eisabsatz an der Nordwandrippe": "the ice ledge on the north face rib",
+    "Firnabsatz an der Nordwandrippe, 5.300 m": "the snow ledge on the north face rib at 5,300 m",
+    "Firnabsatz an der Nordwandrippe, 6.250 m": "the snow ledge on the north face rib at 6,250 m",
+    "Firnabsatz an der Nordwandrippe, 6.700 m": "the snow ledge on the north face rib at 6,700 m",
+    "Firnabsatz unter dem Gipfel": "the snow ledge below the summit",
+    "Basislager am Fuß des Nordwestpfeilers": "the Base Camp at the foot of the northwest pillar",
+    "Eisabsatz am Nordwestpfeiler": "the ice ledge on the northwest pillar",
+    "Firnabsatz am Nordwestpfeiler, 5.300 m": "the snow ledge on the northwest pillar at 5,300 m",
+    "Firnabsatz am Nordwestpfeiler, 6.050 m": "the snow ledge on the northwest pillar at 6,050 m",
+    "Firnabsatz am Nordwestpfeiler, 6.950 m": "the snow ledge on the northwest pillar at 6,950 m",
+    "Firnabsatz am Nordwestpfeiler, 7.250 m": "the snow ledge on the northwest pillar at 7,250 m",
+    "Kessel südlich des Junction Peak": "the cirque south of Junction Peak",
+    "Basislager unter der Nordostrippe": "the Base Camp below the northeast rib",
+    "Firnabsatz am Ostgrat, 4.600 m": "the snow ledge on the east ridge at 4,600 m",
+    "Firnabsatz am Ostgrat, 5.600 m": "the snow ledge on the east ridge at 5,600 m",
+    "Firnabsatz am Ostgrat, 5.800 m": "the snow ledge on the east ridge at 5,800 m",
+    "Am Koksel-Gletscher": "the campsite on the Koksel Glacier",
+    "Firnabsatz an der Südwestrippe": "the snow ledge on the southwest rib",
+    "Basislager am Rand des Karayalak-Gletschers": "the Base Camp at the edge of the Karayalak Glacier",
+    "Basislager auf der Pamirseite": "the Base Camp on the Pamir side",
+    "Basislager unter der Südwestwand": "the Base Camp below the southwest face",
+    "An der Rippe": "the campsite on the rib"
+   },
+   "routen": {}
+  },
+  "massiv_202_northern_patagonian_icefield_monte_san_lorenzo": {
+   "orte": {
+    "Am Fuß des Ostgrats": "the campsite at the foot of the east ridge"
+   },
+   "routen": {}
+  },
+  "massiv_202_northern_patagonian_icefield_monte_san_valentin": {
+   "orte": {
+    "Firnfläche unter dem Südgipfel": "the snowfield below the south summit"
+   },
+   "routen": {}
+  },
+  "massiv_203_altai_belukha": {
+   "orte": {
+    "Berel-Lager": "the Berel Camp"
+   },
+   "routen": {}
+  },
+  "massiv_203_altai_khueiten_peak": {
+   "orte": {
+    "Basislager am Potanin-Gletscher": "the Base Camp on the Potanin Glacier",
+    "Potanin-Gletscher": "the Potanin Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_205_ndoto_mountains": {
+   "orte": {
+    "Biwakplatz unter der Südwand": "the bivouac site below the south face"
+   },
+   "routen": {}
+  },
+  "massiv_207_shakhdara_range": {
+   "orte": {
+    "Im Schaboi-Tal": "the campsite in the Shaboi valley",
+    "Plateau unter der Ostwand": "the plateau below the east face",
+    "Unter der Südwand": "the campsite below the south face",
+    "Im Westen am Gletscher": "the campsite in the west on the glacier",
+    "Basislager am Chazak-Gletscher": "the Base Camp on the Khazak Glacier",
+    "Basislager am Nordgletscher": "the Base Camp on the north glacier",
+    "Basislager am Ost-Nischgar-Gletscher": "the Base Camp by the East Nishgar Glacier",
+    "Marx-Plateau": "the Marx Plateau",
+    "Felsabsatz am Westgrat": "the rock ledge on the west ridge",
+    "Unter der Engels-Nordwand": "the campsite below the Engels North Face",
+    "Basislager am Kischty-Dscharob-Gletscher": "the Base Camp on the Kishty Dzharob Glacier",
+    "Unter dem Nespar-Pass": "the campsite below the Nespar Pass",
+    "Basislager im Norden": "the Base Camp in the north",
+    "Basislager am Zentral-Nischgar-Gletscher": "the Base Camp by the Central Nishgar Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_208_california_cascades": {
+   "orte": {
+    "Lake Helen": "Lake Helen"
+   },
+   "routen": {}
+  },
+  "massiv_209_gurans_himal_saipal": {
+   "orte": {
+    "Basislager auf der Südseite": "the Base Camp on the south side"
+   },
+   "routen": {}
+  },
+  "massiv_211_meili_snow_mountains": {
+   "orte": {
+    "Basislager am Mingyong-Gletscher": "the Base Camp by the Mingyong Glacier",
+    "Firnfläche am Nordostgrat": "the snowfield on the northeast ridge"
+   },
+   "routen": {}
+  },
+  "massiv_215_trans_alay_range": {
+   "orte": {
+    "Auf dem Lenin-Gletscher": "the campsite on the Lenin Glacier",
+    "Geröllabsatz am Fuß des Nordwestgrats": "the scree shelf at the foot of the northwest ridge",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Firnfläche am Nordwestgrat": "the snowfield on the northwest ridge",
+    "Östlicher Lenin-Gletscher": "the eastern Lenin Glacier",
+    "Großer Saukdara-Gletscher": "the Great Saukdara Glacier",
+    "Kleiner Saukdara-Gletscher": "the Little Saukdara Glacier",
+    "Firnabsatz über den Lipkin-Felsen": "the snow ledge above the Lipkin Rocks",
+    "Firnabsatz unter dem Gipfelgrat, 7.000 m": "the snow ledge below the summit ridge at 7,000 m",
+    "Am Fuß der Lipkin-Felsen": "the campsite at the foot of the Lipkin Rocks",
+    "Am Fuß des Sporns": "the campsite at the foot of the spur",
+    "Schulter des Sporns": "the shoulder of the spur",
+    "Mulde über dem Sporn": "the hollow above the spur",
+    "Firnabsatz in der Nordwand, 5.350 m": "the snow ledge on the north face at 5,350 m",
+    "Firnabsatz in der Nordwand, 6.050 m": "the snow ledge on the north face at 6,050 m",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Östlicher Gletscherarm": "the eastern arm of the glacier",
+    "Am Grat": "the campsite on the ridge",
+    "Firnabsatz an der Westrippe, 5.700 m": "the snow ledge on the west rib at 5,700 m",
+    "Am Sattel der Westrippe": "the campsite at the col of the west rib",
+    "Firnabsatz an der Westrippe, 6.500 m": "the snow ledge on the west rib at 6,500 m",
+    "Taschkungei": "Taschkungei",
+    "Firnfläche am Südwestgrat": "the snowfield on the southwest ridge",
+    "Firnabsatz am Südwestgrat, 5.600 m": "the snow ledge on the southwest ridge at 5,600 m",
+    "Firnabsatz am Südwestgrat, 6.200 m": "the snow ledge on the southwest ridge at 6,200 m",
+    "Firnabsatz am Südwestgrat, 6.800 m": "the snow ledge on the southwest ridge at 6,800 m",
+    "Basislager unter der Südostwand": "the Base Camp below the southeast face",
+    "Firngrat in der Südostwand": "the snow ridge on the southeast face",
+    "Eisstufen in der Südostwand": "the ice steps on the southeast face",
+    "Südschulter": "the south shoulder",
+    "Firnfläche an der Südwestrippe": "the snowfield on the southwest rib",
+    "Felsabsatz an der Südwestrippe": "the rock ledge on the southwest rib",
+    "Korschenewski-Gletscher": "the Korzhenevsky Glacier",
+    "Firnabsatz unter dem Gipfelgrat, 7.100 m": "the snow ledge below the summit ridge at 7,100 m",
+    "Südlich des Oktjabrski": "the campsite south of Oktyabrsky",
+    "Dserschinski-Gletscher": "the Dzerzhinsky Glacier",
+    "Lukowaja-Wiese": "the Lukovaya meadow"
+   },
+   "routen": {}
+  },
+  "massiv_216_wrangell_mountains": {
+   "orte": {
+    "Basislager auf dem Sheep-Gletscher": "the Base Camp on the Sheep Glacier",
+    "Firnabsatz unterhalb des Mount Sanford": "the snow ledge below Mount Sanford",
+    "Auf einem Rücken": "the campsite on a broad ridge",
+    "Basislager auf dem oberen Nabesna-Gletscher": "the Base Camp on the upper Nabesna Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_217_yazgulem_range": {
+   "orte": {
+    "Am unteren Gletscher": "the campsite on the lower glacier",
+    "Firnfläche am Grum-Gletscher": "the snowfield on the Grum Glacier",
+    "Firnabsatz über dem Grum-Gletscher": "the snow ledge above the Grum Glacier",
+    "Unter dem Gipfelpfeiler": "the campsite below the summit pillar",
+    "Am oberen Grum-Gletscher": "the campsite on the upper Grum Glacier",
+    "Am Fedtschenko-Gletscher": "the campsite on the Fedchenko Glacier",
+    "Unter der Nordwand": "the campsite below the north face",
+    "Am Abdukagor-Gletscher": "the campsite on the Abdukagor Glacier",
+    "Unter der Nordwestwand": "the campsite below the northwest face",
+    "Firnfläche unter der Nordwestwand": "the snowfield below the northwest face",
+    "Firnmulde am Fedtschenko-Gletscher": "the snow hollow on the Fedchenko Glacier",
+    "Felsabsatz im Nordosthang": "the rock ledge on the northeast slope",
+    "Firnfläche unterhalb des Pik Chimik": "the snowfield below Pik Chimik",
+    "Basislager an der Jasgulemdara": "the Base Camp on the Yazgulemdara",
+    "Felsabsatz am Südgrat, 6.500 m": "the rock ledge on the south ridge at 6,500 m",
+    "Am Ende der Mittelmoräne": "the campsite at the end of the medial moraine",
+    "Felsabsatz in der Südwestwand": "the rock ledge on the southwest face",
+    "Oberes Chabarwiw-Plateau": "the upper Khabarviv Plateau",
+    "Felsabsatz am Südgrat, 6.400 m": "the rock ledge on the south ridge at 6,400 m",
+    "Am Chabarwiw-Gletscher": "the campsite on the Khabarviv Glacier",
+    "Eisfläche am Südgrat": "the level ice on the south ridge",
+    "Eisfläche unter der Südwestwand, 4.705 m": "the level ice below the southwest face at 4,705 m",
+    "Eisfläche unter der Südwestwand, 4.714 m": "the level ice below the southwest face at 4,714 m"
+   },
+   "routen": {}
+  },
+  "massiv_219_ellesmere_island_barbeau_peak": {
+   "orte": {
+    "Mulde östlich des Gipfels": "the hollow east of the summit"
+   },
+   "routen": {}
+  },
+  "massiv_222_olympic_mountains": {
+   "orte": {
+    "Glacier Meadows": "Glacier Meadows",
+    "Auf dem Snow Dome": "the campsite on Snow Dome",
+    "Camp Pan": "Camp Pan"
+   },
+   "routen": {}
+  },
+  "massiv_224_sawatch_range": {
+   "orte": {
+    "Zeltplätze am East Cross Creek": "the campsites at East Cross Creek"
+   },
+   "routen": {}
+  },
+  "massiv_225_vatnajoekull_oerfi": {
+   "orte": {
+    "Am Wandfuß": "the campsite at the foot of the face"
+   },
+   "routen": {}
+  },
+  "massiv_226_zion_canyon": {
+   "orte": {
+    "Grotto": "the Grotto"
+   },
+   "routen": {}
+  },
+  "massiv_229_ethiopian_highlands_ras_dashen": {
+   "orte": {
+    "Ambiko": "Ambiko"
+   },
+   "routen": {}
+  },
+  "massiv_230_guatemalan_highlands": {
+   "orte": {
+    "Lagerplätze am Sattel": "the campsites at the col"
+   },
+   "routen": {}
+  },
+  "massiv_233_jayawijaya_mountains_puncak_mandala": {
+   "orte": {
+    "Basislager auf der Wiese im Süden": "the Base Camp on the meadow in the south"
+   },
+   "routen": {}
+  },
+  "massiv_233_jayawijaya_mountains_puncak_trikora": {
+   "orte": {
+    "Basislager unter der Nordflanke": "the Base Camp below the north flank"
+   },
+   "routen": {}
+  },
+  "massiv_234_labuche_lapche_kang_group": {
+   "orte": {
+    "Vorgeschobenes Basislager unter der Nordwestflanke": "the Advanced Base Camp below the northwest flank",
+    "Firnabsatz unterhalb des Lapche Kang": "the snow ledge below Lapche Kang",
+    "Basislager auf der Südseite": "the Base Camp on the south side"
+   },
+   "routen": {}
+  },
+  "massiv_236_mount_cameroon": {
+   "orte": {
+    "Mann's Spring": "Mann's Spring"
+   },
+   "routen": {}
+  },
+  "massiv_238_namcha_barwa_himal": {
+   "orte": {
+    "Basislager am Fuß des Südsüdwestgrats": "the Base Camp at the foot of the south-southwest ridge",
+    "Am Nai Peng": "the campsite at Nai Peng"
+   },
+   "routen": {}
+  },
+  "massiv_241_tibesti_emi_koussi": {
+   "orte": {
+    "Weideplatz Yono": "the pasture Yono"
+   },
+   "routen": {}
+  },
+  "massiv_242_yulong_snow_mountains": {
+   "orte": {
+    "Eisabsatz in der Ostflanke": "the ice ledge on the east flank"
+   },
+   "routen": {}
+  },
+  "massiv_244_hoggar_ahaggar": {
+   "orte": {
+    "Am Fuß des Tahat": "the campsite at the foot of Tahat"
+   },
+   "routen": {}
+  },
+  "massiv_247_schweizerland": {
+   "orte": {
+    "Firnfläche unter dem Südgrat": "the snowfield below the south ridge"
+   },
+   "routen": {}
+  },
+  "massiv_250_virunga": {
+   "orte": {
+    "Am Fuß des Kegels": "the campsite at the foot of the cone"
+   },
+   "routen": {}
+  },
+  "massiv_251_watkins_range": {
+   "orte": {
+    "Firnfläche unter dem Südwestgrat": "the snowfield below the southwest ridge"
+   },
+   "routen": {}
+  },
+  "massiv_31_urner_alpen_wendenstoecke": {
+   "orte": {
+    "Grassenbiwak": "the Grassen Bivouac",
+    "Salbitbiwak": "the Salbit Bivouac"
+   },
+   "routen": {}
+  },
+  "massiv_36_cottische_alpen": {
+   "orte": {
+    "Bivacco Andreotti": "Bivacco Andreotti",
+    "Bivacco Villata": "Bivacco Villata"
+   },
+   "routen": {}
+  },
+  "massiv_38_mount_whitney": {
+   "orte": {
+    "Iceberg Lake": "Iceberg Lake",
+    "Trail Camp": "Trail Camp",
+    "Williamson Bowl": "Williamson Bowl"
+   },
+   "routen": {}
+  },
+  "massiv_38_temple_crag": {
+   "orte": {
+    "Sam Mack Meadow": "Sam Mack Meadow",
+    "Third Lake": "Third Lake"
+   },
+   "routen": {}
+  },
+  "massiv_39_tuolumne": {
+   "orte": {
+    "Ediza Lake": "Ediza Lake",
+    "Thousand Island Lake": "Thousand Island Lake",
+    "Young Lakes": "Young Lakes",
+    "Matthes Lake": "Matthes Lake",
+    "Sawmill Campingplatz": "Sawmill campground",
+    "Westlich der Wand über dem Maltby Lake": "the campsite west of the face above Maltby Lake"
+   },
+   "routen": {}
+  },
+  "massiv_49_hida_gebirge_hotaka_dake": {
+   "orte": {
+    "Terrasse T4": "the terrace T4"
+   },
+   "routen": {}
+  },
+  "massiv_52_akaishi_gebirge_aka_dake": {
+   "orte": {
+    "Felsbiwak an der Achten Station": "the rock bivouac at Achten Station"
+   },
+   "routen": {}
+  },
+  "massiv_69_julische_alpen": {
+   "orte": {
+    "Bivak IV na Rušju": "Bivak IV na Rušju",
+    "Bivak I v Veliki Dnini": "Bivak I v Veliki Dnini"
+   },
+   "routen": {}
+  },
+  "massiv_70_steiner_alpen": {
+   "orte": {
+    "Bivak Pavla Kemperla": "Bivak Pavla Kemperla",
+    "Bivak pod Skuto": "Bivak pod Skuto"
+   },
+   "routen": {}
+  },
+  "massiv_71_pyrenaeen_pic_du_midi_d_ossau": {
+   "orte": {
+    "Grottes Bellevue": "the Grottes Bellevue",
+    "Abri Michaud": "Abri Michaud"
+   },
+   "routen": {}
+  },
+  "massiv_74_kaukasus_mount_bazarduezue": {
+   "orte": {
+    "Unter dem Jatuch-Pass": "the campsite below the Jatuch Pass",
+    "Unter dem Nordsporn": "the campsite below the north spur"
+   },
+   "routen": {}
+  },
+  "massiv_75_north_cascades_early_winters_spires": {
+   "orte": {
+    "Boston Basin High Camp": "Boston Basin High Camp",
+    "Sahale Glacier Camp": "Sahale Glacier Camp"
+   },
+   "routen": {}
+  },
+  "massiv_75_north_cascades_mount_baker": {
+   "orte": {
+    "Lake Ann": "Lake Ann",
+    "Sulphide Camp": "Sulphide Camp",
+    "Hogsback Camp": "Hogsback Camp",
+    "Sandy Camp": "Sandy Camp",
+    "Auf dem Boulder Ridge": "the campsite on Boulder Ridge",
+    "Großes Biwakband am Nordostpfeiler": "the large bivouac ledge on the northeast pillar"
+   },
+   "routen": {}
+  },
+  "massiv_76_front_range": {
+   "orte": {
+    "Andrews Creek": "Andrews Creek",
+    "Boulder Field": "Boulder Field",
+    "Goblins Forest": "Goblins Forest",
+    "Glacier Gorge": "Glacier Gorge"
+   },
+   "routen": {}
+  },
+  "massiv_78_kanadische_rockies_mount_robson": {
+   "orte": {
+    "Berg Lake": "Berg Lake",
+    "Am Dome": "the campsite on the Dome"
+   },
+   "routen": {}
+  },
+  "massiv_78_kanadische_rockies_mount_temple": {
+   "orte": {
+    "Biwakplatz bei den Türmen": "the bivouac site near the towers",
+    "Über dem Teehaus": "the campsite above the teahouse",
+    "Biwakplatz am Huber-Nordgletscher": "the bivouac site on the Huber North Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_81_ala_archa_kyrgyz_ala_too": {
+   "orte": {
+    "Beim Ratsek am Ak-Sai": "the campsite near Ratsek at Ak-Sai",
+    "Auf dem Utschitel-Gletscher": "the campsite on the Uchitel Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_82_transili_alatau": {
+   "orte": {
+    "Auf dem Korschenewski-Gletscher": "the campsite on the Korzhenevsky Glacier",
+    "Auf der Moräne des Bogdanowitsch-Gletschers": "the campsite on the moraine of the Bogdanovich Glacier"
+   },
+   "routen": {}
+  },
+  "massiv_86_cordon_del_plata": {
+   "orte": {
+    "Las Veguitas": "Las Veguitas",
+    "Piedra Grande": "Piedra Grande",
+    "El Salto": "El Salto",
+    "La Hoyada": "La Hoyada"
+   },
+   "routen": {}
+  },
+  "massiv_87_cajon_del_maipo": {
+   "orte": {
+    "Basislager Estero Marmolejo": "the Estero Marmolejo Base Camp",
+    "Geröllabsatz am Weg über die Südrinnen": "the scree shelf on the route above the south gully",
+    "Geröllabsatz unter dem Gipfelhang": "the scree shelf below the summit slope"
+   },
+   "routen": {}
+  },
+  "massiv_88_cordillera_blanca_huascaran_sur": {
+   "orte": {
+    "Basislager Demanda": "the Demanda Base Camp",
+    "Campo Morrena": "Campo Morrena",
+    "Am Sattel, 5.300 m": "the campsite at the col at 5,300 m",
+    "Basislager auf der Musho-Seite": "the Base Camp on the Musho side",
+    "Moränenlager, 4.750 m": "the Moraine Camp at 4,750 m",
+    "Firnabsatz in der Nordwestflanke": "the snow ledge on the northwest flank",
+    "Unter der Garganta": "the campsite below the Garganta",
+    "Felsabsatz über der Spalte": "the rock ledge above the crevasse",
+    "Auf der Santa-Cruz-Seite": "the campsite on the Santa Cruz Side",
+    "Felsabsatz auf der Südseite": "the rock ledge on the south side",
+    "Basislager unter dem Chopicalqui": "the Base Camp below Chopicalqui",
+    "Moränenlager, 4.900 m": "the Moraine Camp at 4,900 m",
+    "Auf dem Plateau": "the campsite on the plateau",
+    "Unter der Nordwand": "the campsite below the north face",
+    "Moränenlager im Parón-Tal": "the moraine camp in the Parón Valley",
+    "Taullipampa": "Taullipampa",
+    "Basislager an der Laguna Arhuaycocha": "the Base Camp at Laguna Arhuaycocha",
+    "Moränenlager, 5.000 m": "the Moraine Camp at 5,000 m",
+    "Im Sattel": "the campsite at the col",
+    "Basislager auf der Nordseite": "the Base Camp on the north side",
+    "Moränenlager am Alpamayo": "the moraine camp on Alpamayo",
+    "Am Sattel, 5.400 m": "the campsite at the col at 5,400 m"
+   },
+   "routen": {}
+  },
+  "massiv_88_cordillera_blanca_ranrapalca": {
+   "orte": {
+    "Basislager Ishinca": "the Ishinca Base Camp",
+    "Am Ishinca-Sattel": "the campsite at the Ishinca Col",
+    "Moränenlager am Vallunaraju": "the moraine camp on Vallunaraju",
+    "Moränenlager": "the Moraine Camp",
+    "Unter der Westwand": "the campsite below the west face"
+   },
+   "routen": {}
+  },
+  "massiv_89_mount_kenya": {
+   "orte": {
+    "Mackinder's Camp": "Mackinder's Camp",
+    "Shipton's Camp": "Shipton's Camp"
+   },
+   "routen": {}
+  },
+  "massiv_90_drakensberg_champagne_castle": {
+   "orte": {
+    "Keith-Bush-Lager": "the Keith Bush Camp"
+   },
+   "routen": {}
+  },
+  "massiv_92_cederberg": {
+   "orte": {
+    "Welbedacht-Höhle": "the Welbedacht Cave",
+    "Spout-Höhle": "the Spout Cave"
+   },
+   "routen": {}
+  },
+  "massiv_94_garhwal_himalaya_meru_peak": {
+   "orte": {
+    "Felsabsatz am Südsüdostgrat": "the rock ledge on the south-southeast ridge",
+    "Kedar-Tal": "the Kedar Valley",
+    "Firnabsatz am Nordwestpfeiler": "the snow ledge on the northwest pillar",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Meades Col, 7.100 m": "Meade's Col at 7,100 m",
+    "Firnabsatz in der Südwestwand": "the snow ledge on the southwest face",
+    "Firnabsatz in der Südostwand": "the snow ledge on the southeast face",
+    "Basislager im Vasudhara-Tal": "the Base Camp in the Vasudhara Valley",
+    "Panpatia Basislager": "the Panpatia Base Camp",
+    "Basislager Bhagirath Kharak": "the Bhagirath Kharak Base Camp",
+    "Vorgeschobenes Basislager unter der Nordwestflanke": "the Advanced Base Camp below the northwest flank",
+    "Nandanvan": "Nandanvan",
+    "Ostkar": "the east cirque"
+   },
+   "routen": {}
+  },
+  "massiv_94_garhwal_himalaya_panchachuli_ii": {
+   "orte": {
+    "Basislager Uttari Balati": "the Uttari Balati Base Camp",
+    "Vorgeschobenes Basislager am Fuß des Südwestgrats": "the Advanced Base Camp at the foot of the southwest ridge",
+    "Balati-Plateau": "the Balati Plateau",
+    "Firnabsatz am Südwestgrat": "the snow ledge on the southwest ridge"
+   },
+   "routen": {}
+  },
+  "massiv_94_nanda_devi_und_kumaon": {
+   "orte": {
+    "Basislager am Bagini-Gletscher": "the Base Camp on the Bagini Glacier",
+    "Basislager am Rhamani-Gletscher": "the Base Camp on the Rhamani Glacier",
+    "Am Kopf des Changabang-Gletschers": "the campsite at the head of the Changabang Glacier",
+    "Firnabsatz am Südwestgrat": "the snow ledge on the southwest ridge",
+    "Auf der Nordseite": "the campsite on the north side",
+    "Basislager Sarson Patal": "the Sarson Patal Base Camp",
+    "Basislager unter dem Südgrat": "the Base Camp below the south ridge",
+    "Auf der Nordwestseite": "the campsite on the northwest side",
+    "Schneeschulter am Südostgrat des Ostgipfels": "the snow shoulder on the southeast ridge of the east summit",
+    "Felsabsatz unterhalb des Nanda Kot, 5.450 m": "the rock ledge below Nanda Kot at 5,450 m",
+    "Felsabsatz unterhalb des Nanda Kot, 5.750 m": "the rock ledge below Nanda Kot at 5,750 m",
+    "Basislager Tridang": "the Tridang Base Camp",
+    "Basislager auf der Westseite": "the Base Camp on the west side",
+    "Auf der Südseite": "the campsite on the south side",
+    "Firnabsatz in der Nordwand": "the snow ledge on the north face",
+    "Zwischen den Gipfeln": "the campsite between the summits"
+   },
+   "routen": {}
+  },
+  "massiv_95_kangchenjunga": {
+   "orte": {
+    "Über der Engstelle": "the campsite above the narrows",
+    "Auf dem Plateau über dem unteren Eisbruch": "the campsite on the plateau above the lower icefall",
+    "Unter dem oberen Eisbruch, 6.600 m": "the campsite below the upper icefall at 6,600 m",
+    "Unter der Großen Terrasse, 7.200 m": "the campsite below the Great Shelf at 7,200 m",
+    "Unter Sichel und Rampe": "the campsite below the Sickle and the ramp",
+    "In der Rampe": "the campsite on the ramp",
+    "Im oberen Kangchenjunga-Gletscher": "the campsite on the upper Kangchenjunga Glacier",
+    "Am Wandfuß": "the campsite at the foot of the face",
+    "Firnabsatz in der Nordwand, 7.300 m": "the snow ledge on the north face at 7,300 m",
+    "Firnabsatz in der Nordwand, 7.900 m": "the snow ledge on the north face at 7,900 m",
+    "Firnabsatz in der Nordwand, 8.000 m": "the snow ledge on the north face at 8,000 m",
+    "Am Fuß der Wand unter dem Nordsattel": "the campsite at the foot of the face below the north col",
+    "Auf dem Nordgrat unter der Burg": "the campsite on the north ridge below the Castle",
+    "Am Zusammenfluss von Zemu- und Zwillingsgletscher": "the campsite at the confluence of the Zemu and Twins Glaciers",
+    "Auf dem Plateau über dem Eisbruch": "the campsite on the plateau above the icefall",
+    "Felsabsatz am Nordostsporn": "the rock ledge on the northeast spur",
+    "Auf dem Sporn, 6.300 m": "the campsite on the spur at 6,300 m",
+    "Auf dem Sporn, 6.650 m": "the campsite on the spur at 6,650 m",
+    "Unter dem dritten Höcker": "the campsite below the third hump",
+    "Auf dem Rücken vor dem Sattel": "the campsite on the broad ridge in front of the col",
+    "Firnabsatz am Nordgrat": "the snow ledge on the north ridge",
+    "Auf der Großen Terrasse, 7.650 m": "the campsite on the Great Shelf at 7,650 m",
+    "Unter dem Westgipfel": "the campsite below the west summit",
+    "Auf dem Hump": "the campsite on the Hump",
+    "Unter der Großen Terrasse, 7.150 m": "the campsite below the Great Shelf at 7,150 m",
+    "Am Fuß der Rinne zur Scharte": "the campsite at the foot of the gully to the notch",
+    "Im Couloir unter der Südwand": "the campsite in the couloir below the south face",
+    "Am Beginn der Rinne am Großen Pfeiler": "the campsite at the start of the gully on the great pillar",
+    "Über der Rinne": "the campsite above the gully",
+    "Am Grat, 7.600 m": "the campsite on the ridge at 7,600 m",
+    "Unter dem Grat": "the campsite below the ridge",
+    "Am Ende der Querung": "the campsite at the end of the traverse",
+    "Auf dem Schneegrat": "the campsite on the snow ridge",
+    "In der Südseite": "the campsite on the south side",
+    "Auf der Großen Terrasse, 7.800 m": "the campsite on the Great Shelf at 7,800 m",
+    "Basislager am Yamatari-Gletscher": "the Base Camp by the Yamatari Glacier",
+    "Am Yamatari-Gletscher unter dem Pfeiler": "the campsite on the Yamatari Glacier below the pillar",
+    "Am Providence-Gletscher": "the campsite on the Providence Glacier",
+    "Über dem Eisbruch": "the campsite above the icefall",
+    "Auf dem Throne-Gletscher": "the campsite on the Throne Glacier",
+    "Am Kumbhakarna-Gletscher": "the campsite on the Kumbhakarna Glacier",
+    "Am Fuß der Nordwand": "the campsite at the foot of the north face",
+    "Links in der Nordwand": "the campsite to the left on the north face",
+    "Felsabsatz in der Nordwand, 6.500 m": "the rock ledge on the north face at 6,500 m",
+    "Unter dem Nordostgrat": "the campsite below the northeast ridge",
+    "Firnabsatz am Nordostgrat": "the snow ledge on the northeast ridge",
+    "Über der Wall of Shadows": "the campsite above the Wall of Shadows",
+    "In der Spalte unter den großen Schneehängen": "the campsite in the crevasse below the large snow slopes",
+    "Am Grat, 7.300 m": "the campsite on the ridge at 7,300 m",
+    "Auf dem Gletscherplateau": "the campsite on the glacier plateau",
+    "In der Wand": "the campsite on the face",
+    "Am Fuß der Headwall": "the campsite at the foot of the headwall",
+    "In der Headwall, 7.400 m": "the campsite on the headwall at 7,400 m",
+    "Unter dem Serac": "the campsite below the serac",
+    "In der Headwall, 7.300 m": "the campsite on the headwall at 7,300 m",
+    "Felsabsatz in der Nordwand, 7.500 m": "the rock ledge on the north face at 7,500 m",
+    "Am Plateaueingang": "the campsite at the entrance to the plateau",
+    "In der Rinne": "the campsite in the gully",
+    "Unter einem Serac am Westpfeiler": "the campsite below a serac on the west pillar",
+    "Felsabsatz am Westpfeiler": "the rock ledge on the west pillar",
+    "Unter der Westschulter": "the campsite below the west shoulder",
+    "Am Westgrat unter dem höchsten Punkt": "the campsite on the west ridge below the highest point",
+    "Im Seitenkessel links des Sporns": "the campsite in the side cirque left of the spur",
+    "Über dem Kamin": "the campsite above the chimney",
+    "Felsabsatz über dem Kamin": "the rock ledge above the chimney",
+    "Auf dem Südost-Gletscherplateau": "the campsite on the southeast Glacier Plateau",
+    "Im Eisbruch der Ostwand": "the campsite in the icefall of the east face",
+    "Unter der Felsstufe": "the campsite below the rock step",
+    "Felsabsatz in der Ostwand, 6.850 m": "the rock ledge on the east face at 6,850 m",
+    "Felsabsatz in der Ostwand, 7.000 m": "the rock ledge on the east face at 7,000 m",
+    "Basislager am Yalung-Gletscher": "the Base Camp by the Yalung Glacier",
+    "Am See Omine Chu": "the campsite by the lake Omine Chu",
+    "Unter dem Südgrat des Kabru Dome": "the campsite below the south ridge of Kabru Dome",
+    "Auf dem oberen Kabrugletscher": "the campsite on the upper Kabru Glacier",
+    "Auf dem Eisfeld unter der Eiswand": "the campsite on the icefield below the ice wall",
+    "Basislager unter der Nordwestseite": "the Base Camp below the northwest side",
+    "Im Eisbruch": "the campsite in the icefall",
+    "Am Zeltplatz unter dem Grat": "the campsite at the campsite below the ridge",
+    "Basislager Ramche": "the Ramche Base Camp",
+    "Felsabsatz in der Westwand": "the rock ledge on the west face",
+    "Über dem zweiten Serachang": "the campsite above the second serac slope",
+    "Firnabsatz in der Westwand": "the snow ledge on the west face",
+    "Basislager am Yalung-Gletscher bei Paches Grab": "the Base Camp on the Yalung Glacier near Pache's Grave",
+    "Basislager im Prek-Chu-Tal unter der Westwand": "the Base Camp in the Prek Chu valley below the west face",
+    "Bei Chemathang": "the campsite near Chemathang",
+    "Unter dem Guicha La": "the campsite below Guicha La",
+    "In der zweiten Rinne": "the campsite in the second gully",
+    "Unter dem Südgrat": "the campsite below the south ridge",
+    "Basislager am Zemugletscher": "the Base Camp on the Zemu Glacier",
+    "An der Moräne des Siniolchugletschers": "the campsite on the moraine of the Siniolchu Glacier",
+    "Unter dem oberen Eisbruch, 5.000 m": "the campsite below the upper icefall at 5,000 m",
+    "Auf der ersten Terrasse": "the campsite on the first terrace",
+    "Über dem ersten Eisbruch am Fuß der Felswand": "the campsite above the first icefall at the foot of the rock wall",
+    "Auf der zweiten Terrasse": "the campsite on the second terrace",
+    "In der Scharte hinter dem Vorgipfel": "the campsite in the notch behind the foresummit",
+    "Basislager am Kumbhakarna-Gletscher": "the Base Camp on the Kumbhakarna Glacier",
+    "Am Gletscher nordwestlich des Berges": "the campsite on the glacier northwest of the mountain",
+    "Firnabsatz am Nordwestgrat": "the snow ledge on the northwest ridge",
+    "Basislager am Jongsang-Gletscher": "the Base Camp on the Jongsang Glacier",
+    "Auf der Westseite des Gletschers": "the campsite on the west side of the glacier",
+    "Auf dem Plateau": "the campsite on the plateau",
+    "Basislager Pangpema": "the Pangpema Base Camp",
+    "Auf dem Kangchenjungagletscher": "the campsite on the Kangchenjunga Glacier",
+    "Am Zemugletscher": "the campsite by the Zemu Glacier",
+    "Unter der Ostseite": "the campsite below the east side",
+    "Basislager Green Lake": "the Green Lake Base Camp"
+   },
+   "routen": {}
+  },
+  "massiv_96_cotopaxi": {
+   "orte": {
+    "Geröllabsatz auf der Südseite": "the scree shelf on the south side",
+    "Felsabsatz an der Südseite": "the rock ledge on the south side"
+   },
+   "routen": {}
+  },
+  "massiv_96_ecuadorian_andes_antisana": {
+   "orte": {
+    "Auf der Westseite": "the campsite on the west side",
+    "Unter der Südwand": "the campsite below the south face"
+   },
+   "routen": {}
+  },
+  "massiv_96_ecuadorian_andes_chimborazo": {
+   "orte": {
+    "El Castillo": "El Castillo",
+    "Auf der Südwestseite": "the campsite on the southwest side"
+   },
+   "routen": {}
+  },
+  "massiv_96_ecuadorian_andes_el_altar_el_obispo": {
+   "orte": {
+    "Campamento Italiano": "Campamento Italiano"
+   },
+   "routen": {}
+  },
+  "massiv_96_ecuadorian_andes_illiniza_sur": {
+   "orte": {
+    "Auf der Südwestseite": "the campsite on the southwest side"
+   },
+   "routen": {}
+  },
+  "massiv_96_ecuadorian_andes_sangay": {
+   "orte": {
+    "La Playa": "La Playa"
+   },
+   "routen": {}
+  },
+  "massiv_97_cordillera_real_huayna_potosi": {
+   "orte": {
+    "Basislager Condoriri": "the Condoriri Base Camp",
+    "Campo Argentino": "Campo Argentino"
+   },
+   "routen": {}
+  },
+  "massiv_97_cordillera_real_illampu": {
+   "orte": {
+    "Aguas Calientes": "Aguas Calientes",
+    "An der Laguna Glaciar": "the campsite at Laguna Glaciar",
+    "An der Laguna Negra": "the campsite at Laguna Negra"
+   },
+   "routen": {}
+  },
+  "massiv_97_cordillera_real_illimani": {
+   "orte": {
+    "Puente Roto": "Puente Roto",
+    "Nido de Cóndores": "Nido de Cóndores",
+    "Mesa Khala": "Mesa Khala"
+   },
+   "routen": {}
+  },
+  "massiv_98_principal_cordillera_aconcagua": {
+   "orte": {
+    "Plaza de Mulas": "Plaza de Mulas",
+    "Plaza Canadá": "Plaza Canadá",
+    "Nido de Cóndores": "Nido de Cóndores",
+    "Cólera": "Cólera",
+    "Plaza Argentina": "Plaza Argentina",
+    "Plaza Francia": "Plaza Francia",
+    "Confluencia": "Confluencia"
+   },
+   "routen": {}
+  },
+  "massiv_98_principal_cordillera_cerro_juncal": {
+   "orte": {
+    "Campamento Monos de Agua": "Campamento Monos de Agua",
+    "Piedra Numerada": "Piedra Numerada",
+    "La Hoya": "La Hoya"
+   },
+   "routen": {}
+  },
+  "massiv_98_principal_cordillera_cerro_mercedario": {
+   "orte": {
+    "Guanaquitos": "Guanaquitos"
+   },
+   "routen": {}
+  },
+  "massiv_98_principal_cordillera_cerro_tupungato": {
+   "orte": {
+    "Lager Argentinos": "the Camp Argentinos",
+    "Passhöhe Portezuelo": "the Portezuelo pass"
+   },
+   "routen": {}
+  },
+  "massiv_99_central_tien_shan": {
+   "orte": {
+    "Basislager am südlichen Inyltschek-Gletscher": "the Base Camp on the southern Inylchek Glacier",
+    "Auf dem Gletscher im Bajankol": "the campsite on the glacier in Bayankol",
+    "Basislager am nördlichen Inyltschek-Gletscher": "the Base Camp on the northern Inylchek Glacier"
+   },
+   "routen": {}
   }
  },
  "regel_muster": "Für alle Karten, die oben nicht stehen: Das erste Muster, das auf den Namen ohne Klammern passt, gibt den englischen. Passt keins und hat der Name deutsche Wörter (deutsch_orte, deutsch_routen), steht im Text die Höhe des Orts oder nur the route. Eigennamen wie Mittellegi oder Refuge des Cosmiques bleiben",
@@ -828,6 +3229,14 @@
   ["^Zeltplatz\\b.*$", "the campsite"],
   ["^(?:Höchster Punkt|\\S* ?Umkehrpunkt)\\b.*$", "the old high point"],
   ["^(?:Randkluft|Bergschrund|Schrund)\\b.*$", "the bergschrund"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Nordost\\b.*$", "Point $1$2 Northeast"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Südost\\b.*$", "Point $1$2 Southeast"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Südwest\\b.*$", "Point $1$2 Southwest"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Nordwest\\b.*$", "Point $1$2 Northwest"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Nord\\b.*$", "Point $1$2 North"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Ost\\b.*$", "Point $1$2 East"],
+  ["^Punkt (\\d)\\.?(\\d{3}) Süd\\b.*$", "Point $1$2 South"],
+  ["^Punkt (\\d)\\.?(\\d{3}) West\\b.*$", "Point $1$2 West"],
   ["^Punkt (\\d)\\.?(\\d{3})\\b.*$", "Point $1$2"],
   ["^(?:Fuß|Tiefster Punkt) .*$", "the foot of the climb"],
   ["^(?:Einstieg|Beginn|Startband|Zugang) .*$", "the start of the climb"],

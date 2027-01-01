@@ -39,7 +39,7 @@ public sealed partial class Bergansicht
     /// <summary>Ja, wenn für diese Frage alles geladen ist und eine Antwort sofort geht.</summary>
     public bool Offen(Bergfrage q) => _welt is not null && ReferenceEquals(_welt, _kern.Welt) && Passt(q) && _figur == Figur(q);
 
-    private bool Passt(Bergfrage q) => _kern.Welt is { } w && w.Gelaende.Ordner == q.Gegend && w.Jahr.Jahr == q.Jahr;
+    private bool Passt(Bergfrage q) => _kern.Welt is { } w && w.Gelaende.Ordner == q.Gegend && w.Jahr.Jahr == q.Jahr && w.Zone == WeltAmBerg.ZoneFuer(w.Wetter, w.Gelaende, q.Ziel);
     private static string Figur(Bergfrage q) => $"{q.Wer}|{q.Kopf}|{q.Ziel}";
 
     /// <summary>Betritt die Gegend, wenn man noch nicht dort ist. Nur hier werden dafür Dateien gelesen.</summary>
@@ -54,7 +54,7 @@ public sealed partial class Bergansicht
             // Die alte Karte und die Zwischenstände des Ladens belegen sonst noch lange gut ein halbes Gigabyte. Aufgeräumt wird, wenn die Seite längst steht
             _ = Task.Delay(4000).ContinueWith(_ => GC.Collect(2, GCCollectionMode.Forced, blocking: false));
         }
-        if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat);
+        if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat, q.Ziel);
         if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); Planer.Bild.Bereite(); }
         _figur = Figur(q);
         ZeigeBilder(q);
@@ -211,7 +211,7 @@ public sealed partial class Bergansicht
                     z.Add(Zeile(T("seite.feld_haken"), T("seite.feld_haken_wert", ("zahl", Fmt.Zahl(_kern.Unterwegs.Regeln.Haken.Wert(riss))), ("risse", T(Risse[riss])))));
                 }
             }
-            else z.Add(Zeile(T("seite.feld_frei"), T(G.Art[f] == Gelaende.Wasser ? "seite.feld_geht_nicht" : "seite.feld_gehen")));
+            else z.Add(Zeile(T("seite.feld_frei"), T(G.Art[f] == Gelaende.Wasser && G.Berg.Schwer[f] >= 10 ? "seite.feld_geht_nicht" : "seite.feld_gehen")));
         }
         if (g > 0)
         {
@@ -247,8 +247,8 @@ public sealed partial class Bergansicht
             bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette" || berg && o.Art == "scharte";
             if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
-            // Lager einer bestimmten Expedition („Lager 5 der Briten 1953“) sind keine Wegpunkte, davon stehen am Everest Hunderte
-            if (berg && platz && System.Text.RegularExpressions.Regex.IsMatch(name, @"\b1[89]\d\d\b|\b20\d\d\b")) continue;
+            // Lagerplätze, die nur eine bestimmte Expedition benutzt hat, sind keine Wegpunkte, davon stehen am Everest Hunderte
+            if (berg && platz && o.Expedition) continue;
             if (berg && name != q.Berg && (o.Feld < 0 || !AnDerLinie(o.Feld, weg, platz ? NahAmWegM : GipfelNahM))) continue;
             if (malen && !berg && (gipfel ? name != q.Berg : o.Feld < 0 || !AnDerLinie(o.Feld, linie))) continue;
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe

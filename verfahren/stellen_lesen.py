@@ -40,10 +40,18 @@ def liste():
         n[stand]+=1;out.append(dict(s,berg_name=name,karte=karte,stand=stand))
     T=['# Berühmte Stellen','','Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/beruehmt_*.txt` (dort ändern, nicht hier). Höhen mit * sind geschätzt oder die genaue Lage ist unsicher.','',
        '**Stand:** *fertig* heißt, die Stelle ist auf der Karte mit Namen markiert und die Werte des Felds sind geprüft. *nur Name* heißt, sie kommt in den Routen als Punkt oder Abschnitt vor, ist aber nicht markiert. *fehlt* heißt, sie steht noch nirgends. *Berg fehlt* heißt, der Berg ist nicht im Spiel.','',
-       '| Stand | Stellen |','|---|---|']+['| %s | %d |'%(k,v) for k,v in n.items()]+['| zusammen | %d |'%len(S),'','| Berg | Route | Stelle | Höhe | Was sie ist | Was sie für die Route bedeutet | Stand |','|---|---|---|---|---|---|---|']
+       '| Stand | Stellen |','|---|---|']+['| %s | %d |'%(k,v) for k,v in n.items()]+['| zusammen | %d |'%len(S),'','| Berg | Route | Stelle | heißt so seit | Höhe | Was sie ist | Was sie für die Route bedeutet | Stand |','|---|---|---|---|---|---|---|---|']
     sauber=lambda t:re.sub(r'\.(?=[a-z])','ü',t) if False else t
     ROUTE=json.load(open(os.path.join(H,'stellen','routennamen.json'),encoding='utf8'))
-    for s in out:T.append('| %s | %s | %s | %d%s | %s. %s | %s | %s |'%(s['berg_name'],ROUTE.get(s['route'],s['route']),s['name'],s['z'],'' if s['sicher'] else '*',s['art'],s['was'],s['folge'],s['stand']))
+    from menschenstellen import lesen as menschen,karte_passt,rx
+    ME,EE,_=menschen()
+    def seit(s):
+        for m in ME:
+            if s['karte'] and karte_passt(m['karte'],s['karte']) and rx(m).search(s['name']):return '%d%s'%(m['ab'],'' if m['sicher'] else ' (unsicher)')+(', davor „%s“'%m['lage'] if m['lage'] else '')
+        for e in EE:
+            if e['ort']==s['name'] and s['karte'] and karte_passt(e['karte'],s['karte']):return str(e['ab'])
+        return ''
+    for s in out:T.append('| %s | %s | %s | %s | %d%s | %s. %s | %s | %s |'%(s['berg_name'],ROUTE.get(s['route'],s['route']),s['name'],seit(s),s['z'],'' if s['sicher'] else '*',s['art'],s['was'],s['folge'],s['stand']))
     open(os.path.join(H,'BERUEHMTE_STELLEN.md'),'w',encoding='utf8').write('\n'.join(T)+'\n');print(n);return out
 if __name__=='__main__':
     for s in liste():

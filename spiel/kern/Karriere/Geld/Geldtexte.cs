@@ -15,13 +15,13 @@ public static class Geldtexte
         "karriere_geld.fehlt_kuendigung", "karriere_geld.buchung_lohn", "karriere_geld.buchung_verein", "karriere_geld.buchung_firma", "karriere_geld.buchung_stiftung",
         "karriere_geld.buchung_foerderer", "karriere_geld.buchung_buch", "karriere_geld.buchung_vortrag", "karriere_geld.buchung_film", "karriere_geld.buchung_fuehren",
         "karriere_geld.buchung_verkauf", "karriere_geld.buchung_sonstiges", "karriere_geld.buchung_presse", "karriere_geld.buchung_werbung", "karriere_geld.buchung_kredit",
-        "karriere_geld.buchung_familie", "karriere_geld.buchung_zurueck", "karriere_geld.buchung_reise", "karriere_geld.buchung_ausruestung", "karriere_geld.buchung_genehmigung",
+        "karriere_geld.buchung_familie", "karriere_geld.buchung_zurueck", "karriere_geld.buchung_erbe", "karriere_geld.buchung_reise", "karriere_geld.buchung_ausruestung", "karriere_geld.buchung_genehmigung",
         "karriere_geld.buchung_traeger", "karriere_geld.buchung_essen", "karriere_geld.buchung_wohnen", "karriere_geld.buchung_rettung", "karriere_geld.buchung_umzug",
         "karriere_geld.buchung_lernen", "karriere_geld.buchung_fahrzeug", "karriere_geld.buchung_kreditrate", "karriere_geld.buchung_versicherung", "karriere_geld.wohnung_camping",
         "karriere_geld.wohnung_klein", "karriere_geld.wohnung_gross", "karriere_geld.wohnung_haus", "karriere_geld.lebensart_sparsam", "karriere_geld.lebensart_normal",
         "karriere_geld.lebensart_gut", "karriere_geld.fahrzeug_keins", "karriere_geld.fahrzeug_motorrad", "karriere_geld.fahrzeug_kleinesauto", "karriere_geld.fahrzeug_grossesauto",
         "karriere_geld.versicherung_zugefaehrlich", "karriere_geld.versicherung_ohneseil", "karriere_geld.versicherung_kriegsgebiet", "karriere_geld.versicherung_niemandkommt",
-        "karriere_geld.versicherung_zuvielerettungen", "karriere_geld.ja", "karriere_geld.nein", "karriere_geld.angebot_firma", "karriere_geld.angebot_foerderer", "karriere_geld.vertragsende",
+        "karriere_geld.versicherung_zuvielerettungen", "karriere_geld.ja", "karriere_geld.nein", "karriere_geld.angebot_firma", "karriere_geld.angebot_foerderer", "karriere_geld.angebot_foerderer_leben", "karriere_geld.angebot_foerderer_berge", "karriere_geld.vertragsende",
         "karriere_geld.stiftung_ja", "karriere_geld.stiftung_zuwenig", "karriere_geld.stiftung_niemandausdemland", "karriere_geld.stiftung_passtnicht", "karriere_geld.stiftung_schonbezahlt",
         "karriere_geld.stiftung_zuweitweg", "karriere_geld.stiftung_abgesagtohnegrund", "karriere_geld.stiftung_zuspaet", "karriere_geld.stiftung_schongefragt", "karriere_geld.rechte_jederalles",
         "karriere_geld.rechte_erstderleiter", "karriere_geld.rechte_allesdemleiter", "karriere_geld.medium_buch", "karriere_geld.medium_exklusivrechte", "karriere_geld.medium_film",
@@ -51,7 +51,7 @@ public static class Geldtexte
     public static TextRef Nein => TextRef.Von("karriere_geld.nein");
     internal static TextRef Angebot(Geberangabe g, Vertrag v, int tage) => g.Art == "firma"
         ? T("angebot", "firma", ("name", g.Name), ("jahr", v.Bis!.Value.Year.ToString(System.Globalization.CultureInfo.InvariantCulture)), ("fixum", v.Fixum), ("beitrag", v.Beitrag), ("tage", tage))
-        : T("angebot", "foerderer", ("name", g.Name), ("fixum", v.Fixum), ("beitrag", v.Beitrag));
+        : T("angebot", v.Beitrag <= 0 ? "foerderer_leben" : v.Fixum <= 0 ? "foerderer_berge" : "foerderer", ("name", g.Name), ("fixum", v.Fixum), ("beitrag", v.Beitrag));
     public static TextRef Von(VertragBeendet b) => TextRef.Von("karriere_geld.vertragsende", ("name", b.Name));
     public static TextRef Von(StiftungEntschieden s, string name) => s.Nein != Stiftungsnein.Keins ? Von(s.Nein) : T("stiftung", s.Betrag > 0 ? "ja" : "zuwenig", s.Betrag > 0 ? new (string, object)[] { ("name", name), ("betrag", s.Betrag) } : new (string, object)[] { ("name", name) });
     public static TextRef Von(Stiftungsnein n) => T("stiftung", n.ToString());

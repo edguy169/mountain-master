@@ -23,7 +23,7 @@ public sealed partial class Bergtour
     private bool MussWarten(Berggruppe g)
     {
         if (Besetzt is null || !g.Naechste.Klettern || g.Seile.Any(s => s.Drueber || s.Lauf.Fortschritt > 0) || Besetzt(g) is not (> .02 and var h)) return false;
-        if (g.GewartetAn != (g.Weg, g.Stelle)) { g.GewartetAn = (g.Weg, g.Stelle); Melde(g, "berg.engstelle"); }
+        if (g.GewartetAn != (g.Weg, g.Stelle)) { g.GewartetAn = (g.Weg, g.Stelle); Melde(g, "berg.engstelle").Mit(("minuten", (int)Math.Max(5, Math.Round(h * 60)))); }
         Ruhe(g, h, false); if (h >= LangesWarten && !g.NeuEntscheiden) { g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Wetter; }
         return true;
     }
@@ -34,7 +34,7 @@ public sealed partial class Bergtour
     internal void VonAnderenVerschuettet(Berggruppe g, int feld, DateTime wann, Losgetreten von, bool gehen)
     {
         var leute = g.Lebende.ToArray(); if (leute.Length == 0) return; var (tag, uhr) = Vorausschau.Zeit(wann); var koerper = leute.Select(l => l.Geher).ToArray(); Stelle? st = null; if (gehen) for (int i = Math.Max(0, g.Stelle - 1); i <= g.Stelle + 1 && i < g.Weg.Stellen.Count && st is null; i++) if (g.Weg.Stellen[i].Glieder.Any(x => x.Feld == feld)) st = g.Weg.Stellen[i];
-        var wie = st is null ? null : new Vorgehen { Seil = st.Klettern ? koerper[0].Zuletzt ?? Seilart.Gesichert : Seilart.Gesichert, AmFixseil = st.Klettern && _u.Fixseile.Liegt(st), Abwaerts = g.Abwaerts, Abstand = st.Klettern ? Abstand.Zusammen : _u.WieWeit(st, leute.Length, tag, uhr, leute.All(l => l.Karte is not null) ? leute.Select(l => l.Karte!).ToArray() : null) };
+        var wie = st is null ? null : new Vorgehen { Seil = st.Klettern ? koerper[0].Zuletzt ?? Seilart.Gesichert : Seilart.Gesichert, AmFixseil = st.Klettern && _u.Fixseile.Liegt(st), Abwaerts = g.Abwaerts, Abstand = st.Klettern ? Abstand.Zusammen : leute[0].Wunschgang(st) ?? _u.WieWeit(st, leute.Length, tag, uhr, leute.All(l => l.Karte is not null) ? leute.Select(l => l.Karte!).ToArray() : null) };
         var e = _u.VonLawineErfasst(koerper, feld, tag, uhr, _w, null, von, st, wie, g.Stelle); MerkeLawine(g, e); var danach = new List<Action>();
         for (int i = 0; i < leute.Length; i++) { int vorher = Verletzt(leute[i].Koerper); foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(leute[i].Koerper, x, _w, Meldungen, leute[i].Geher.Ausstattung.Hat(Bewegung.Teil.Helm)); Unfaelle(g, leute[i], e.Stuecke[i].Unfaelle, vorher, danach); }
         if (e.Stunden > 0) Vor(g, e.Stunden); foreach (var d in danach) d(); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not;
@@ -82,6 +82,6 @@ public sealed partial class Bergtour
     {
         if (g.Not is not { } n || Rettung is null || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } opfer || Hinauf(g, null) is not { } weg) return null; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, Math.Max(0, (da - g.Jetzt).TotalHours) * 1.5); if (aussicht == HilfeAussicht.Keine && !spielerWill) return null;
         var gehen = leute.Where(m => { if (spielerWill && m.Spieler) return true; var p = m.Jetzt(g.Jetzt); return E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), m.Ziel, aussicht); }).ToArray(); if (gehen.Length < 2 && !spielerWill && (gehen.Length == 0 || (da - g.Jetzt).TotalHours > .5)) return null;           // allein geht keiner weit
-        n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray())); return (da, gehen);
+        n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray(), HinGefahr(weg, (da - g.Jetzt).TotalHours))); return (da, gehen);
     }
 }

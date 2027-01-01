@@ -91,8 +91,8 @@ public sealed partial class Expeditionsthema
         // Wer dort gerade etwas geplant hat, bekommt keine Genehmigung mehr
         foreach (int w in leute) foreach (var f in K.Fahrten.Von(w).Where(f => f.Stand == Fahrtstand.Geplant).ToArray()) if (_antrag.TryGetValue(f.Nr, out var a) && a.Land == land) { if (f.Leiter == w) { _antrag.Remove(f.Nr); K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); } else K.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); }
     }
-    /// <summary>Wo die Genehmigung nichts kostet, gibt es auch keine Geldstrafe, nur die Sperre.</summary>
-    private void FrageStrafe(Sperre s) { if (s.Offen > 0) K.Fragen.Stelle("expeditionen/strafe", Text("frage_strafe", ("land", Landwort(s.Land)), ("m", s.Offen)), new[] { Text("strafe_zahlen", ("m", s.Offen)), Text("strafe_nicht") }, K.Geld.Konto(K.Spieler) >= s.Offen ? 0 : 1, 1, K.Heute.AddDays(30), 0, s.Offen, s.Land); }
+    /// <summary>Wo die Genehmigung nichts kostet, gibt es auch keine Geldstrafe, nur die Sperre. Reicht sein Geld nicht, erfährt er es nur, gefragt wird er im nächsten Januar, in dem er zahlen könnte.</summary>
+    private void FrageStrafe(Sperre s) { if (s.Offen <= 0) return; if (K.Geld.Konto(K.Spieler) < s.Offen) { K.Beziehungen.Notiere(0, Text("frage_strafe", ("land", Landwort(s.Land)), ("m", s.Offen))); return; } K.Fragen.Stelle("expeditionen/strafe", Text("frage_strafe", ("land", Landwort(s.Land)), ("m", s.Offen)), new[] { Text("strafe_zahlen", ("m", s.Offen)), Text("strafe_nicht") }, 0, 1, K.Heute.AddDays(30), 0, s.Offen, s.Land); }
     /// <summary>Wer noch nicht gezahlt hat, überlegt es sich jeden Januar neu, denn bis dahin bleibt das Land für ihn zu.</summary>
     private void ZahltStrafen()
     {

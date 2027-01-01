@@ -41,7 +41,7 @@ public sealed partial class Beziehungsthema
         BeiWahl("hingehalten", (f, w, _) => Hingehalten(w, (int)f.Zahl));
         BeiWahl("hochzeit", (f, w, _) => Feiert(w));
         BeiWahl("kindname", (f, w, x) => { int i = "abc".IndexOf(w[^1]); K.Leute.NenneKind(K.Spieler, (int)f.Zahl, x.Split(';')[i]); });
-        BeiWahl("pause_vorbei", (f, w, _) => { if (HabPartner) Frage(w == "mutter_bleibt" ? Privatfrage.MutterBleibtZuhause : w == "mutter_arbeitet" ? Privatfrage.MutterArbeitetWieder : Privatfrage.VaterBleibtZuhause); });
+        BeiWahl("pause_vorbei", (f, w, _) => { if (HabPartner) Frage(w.StartsWith("mutter_bleibt", StringComparison.Ordinal) ? Privatfrage.MutterBleibtZuhause : w.StartsWith("mutter_arbeitet", StringComparison.Ordinal) ? Privatfrage.MutterArbeitetWieder : Privatfrage.VaterBleibtZuhause); });
         BeiWahl("zu_wenig_leben", (f, w, _) => ZuWenigLeben(w, (int)f.Zahl));
         BeiWahl("mehr_verdient", (f, w, _) => { if (w == "besser_leben") LebtBesser(); });
         BeiWahl("kaufen", (f, w, _) => Kaufen(w));
@@ -88,7 +88,7 @@ public sealed partial class Beziehungsthema
     private void HatAngst(Fahrt f)
     {
         if (!HabPartner || f.Art != Fahrtart.Expedition || IstDabei(f, Er)) return; bool bang = (Wesen(Er) & Entscheiden.Wesen.Aengstlich) != 0;
-        int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count); var (_, was) = Z.Gesagt.GetValueOrDefault(f.Nr, (stufe, Gesagt.Wahrheit)); if (!bang && (stufe <= RuhigBis(Ich) || was != Gesagt.Wahrheit)) return;
+        int stufe = Klingt(f); var (_, was) = Z.Gesagt.GetValueOrDefault(f.Nr, (stufe, Gesagt.Wahrheit)); if (!bang && (stufe <= RuhigBis(Ich) || was != Gesagt.Wahrheit)) return;
         var antworten = f.Leiter == K.Spieler ? new[] { "beruhigen", "keine_antwort", "umkehren" } : new[] { "beruhigen", "keine_antwort" };
         FrageMit("angst", TextRef.Von("karriere_beziehungen.frage_angst", Wer2, ("ziel", K.Regeln.Berge[f.Ziel].Name), ("stufe", stufe), ("grund", bang ? "aengstlich" : "gefaehrlich"), ("weg", K.Heute.Year < 1990 ? "brief" : "anruf")), antworten, "beruhigen", "keine_antwort", 14, Er, f.Nr);
     }
@@ -100,7 +100,7 @@ public sealed partial class Beziehungsthema
         if (KehrtUm(nr)) { HaeltWort(K.Spieler, er, true); Schreibe(er, TextRef.Von("karriere_beziehungen.umgekehrt_fuer", Wer2)); }
     }
     /// <summary>Er bricht die eigene Expedition ab, bevor es am Berg richtig losgeht.</summary>
-    private bool KehrtUm(int nr) { if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f || f.Leiter != K.Spieler) return false; if (!K.Fern.BrichAb(f)) K.Zeit.BeendeBerg(f, Bergergebnis.Umgekehrt); return true; }
+    private bool KehrtUm(int nr) { if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f || f.Leiter != K.Spieler) return false; if (K.Seiten.BringtHeim(f)) return true; if (!K.Fern.BrichAb(f)) K.Zeit.BeendeBerg(f, Bergergebnis.Umgekehrt); return true; }
 
     // ---- Wenn etwas herauskommt (P257, P259), gerechnet wie jeder andere Vorwurf (P130, P240) ---------------------------------------------------------------------------------------
 
@@ -132,7 +132,7 @@ public sealed partial class Beziehungsthema
         int ich = K.Spieler; if (!HabPartner || !Ich.HatPartner || K.Fahrten.Finde(fahrtNr) is not { } f) return; int ueber = (int)stufe - GeldGrenze(ich, lebenstraum); if (ueber <= 0) return; for (int s = (int)stufe; s <= 5; s++) if (Z.Geld[s] > Tag - 365) return;
         int erlaubt = GeldGrenze(ich, lebenstraum) switch { <= 0 => 0, 1 => Math.Max(0, K.Geld.Konto(ich)) / 2, _ => Math.Max(0, K.Geld.Konto(ich)) };
         FrageMit("geld_berg", TextRef.Von("karriere_beziehungen.frage_geld_berg", Wer2, ("ziel", K.Regeln.Berge[f.Ziel].Name), ("geld", kosten), ("erlaubt", erlaubt), ("stufe", (int)stufe), ("traum", lebenstraum ? 1 : 0)),
-            new[] { "ueberreden", "weniger_nehmen", "heimlich_nehmen", "geld_lassen" }, WuerdeVerheimlichen(Er) && stufe is not (Geldstufe.GeldFuersHaus or Geldstufe.KreditAufsHaus) ? "heimlich_nehmen" : "ueberreden", "ueberreden", Math.Min(14, f.Abreise.DayNumber - Tag - 1), Er, fahrtNr, (int)stufe + ";" + erlaubt + ";" + (lebenstraum ? 1 : 0));
+            erlaubt > 0 ? new[] { "ueberreden", "weniger_nehmen", "heimlich_nehmen", "geld_lassen" } : new[] { "ueberreden", "heimlich_nehmen", "geld_lassen" }, WuerdeVerheimlichen(Er) && stufe is not (Geldstufe.GeldFuersHaus or Geldstufe.KreditAufsHaus) ? "heimlich_nehmen" : "ueberreden", "ueberreden", Math.Min(14, f.Abreise.DayNumber - Tag - 1), Er, fahrtNr, (int)stufe + ";" + erlaubt + ";" + (lebenstraum ? 1 : 0));
     }
     private void GeldFuerDenBerg(string wahl, int fahrtNr, string extra)
     {
@@ -185,10 +185,10 @@ public sealed partial class Beziehungsthema
     }
     private void PauseVorbei()
     {
-        if (!KannKinder || Kinder(K.Spieler) == 0 || _leben[Mutter].Pause > Tag) return; bool ich = Mutter == K.Spieler;
-        // Was seine Figur täte: Wer mehr verdient, arbeitet, wenn das Geld sonst nicht reicht
-        string vorschlag = K.Geld.Ueberschuss(K.Spieler) >= 0 ? "mutter_bleibt" : "mutter_arbeitet";
-        FrageMit("pause_vorbei", TextRef.Von(ich ? "karriere_beziehungen.frage_pause_vorbei_du" : "karriere_beziehungen.frage_pause_vorbei", Wer2, ("fehlt", Math.Max(0, -K.Geld.Ueberschuss(K.Spieler)))), new[] { "mutter_bleibt", "mutter_arbeitet", "vater_bleibt" }, vorschlag, "mutter_bleibt", 30, Er);
+        if (!KannKinder || Kinder(K.Spieler) == 0 || _leben[Mutter].Pause > Tag) return; bool ich = Mutter == K.Spieler; string du = ich ? "_du" : "", erDu = ich ? "" : "_du";
+        // Mit Namen statt Mutter und Vater. Was seine Figur täte: Wer mehr verdient, arbeitet, wenn das Geld sonst nicht reicht
+        string vorschlag = K.Geld.Ueberschuss(K.Spieler) >= 0 ? "mutter_bleibt" + du : "mutter_arbeitet" + du;
+        FrageMit("pause_vorbei", TextRef.Von(ich ? "karriere_beziehungen.frage_pause_vorbei_du" : "karriere_beziehungen.frage_pause_vorbei", Wer2, ("fehlt", Math.Max(0, -K.Geld.Ueberschuss(K.Spieler)))), new[] { "mutter_bleibt" + du, "mutter_arbeitet" + du, "vater_bleibt" + erDu }, vorschlag, "mutter_bleibt" + du, 30, Er);
     }
 
     // ---- Das gemeinsame Leben (P264) ----------------------------------------------------------------------------------------------------------------------------------------------------------

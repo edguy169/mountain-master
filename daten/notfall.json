@@ -7,9 +7,30 @@
  },
  "rettung": {
   "_": "P151. Hubschrauberhöhe steht in werte_nach_jahr.json, die Stufen in rettung_regionen.json",
-  "bergrettung_stunden": [1, 3], "selten_tage": [1, 3], "trupp_leute": 6, "trupp_punkte": [40, 50], "leiter_punkte": [50, 65],
+  "selten_tage": [1, 3], "trupp_leute": 6, "trupp_punkte": [40, 50], "leiter_punkte": [50, 65],
   "bergrettung_am_seil_ab": 1970, "telefon_ab": 1998, "einsatz_m": 10000,
   "jahre": [1963, 1970, 1980, 1990, 2000, 2010, 2020], "flug_m": [1000, 950, 850, 750, 650, 600, 550]
+ },
+ "loskommen": {
+  "_": "RETTUNG Punkt 3, Startwerte. So viele Stunden nach der Nachricht ist der Trupp auf dem Weg oder der Hubschrauber in der Luft. Freiwillige müssen sich erst zusammenfinden",
+  "jahre": [1963, 1970, 1980, 1990, 2000, 2010], "trupp": [2, 1.5, 1, 0.75, 0.5, 0.5], "freiwillige": [3, 3, 2.5, 2, 1.5, 1.5], "hubschrauber": [2, 1.5, 1, 0.5, 0.33, 0.25],
+  "fahrt_kmh": 40, "umweg_mal": 1.4, "zustieg_kmh": 4, "zustieg_m_je_stunde": 400, "flug_kmh": 180, "absetzen_stunden": 0.25
+ },
+ "stuetzpunkte": {
+  "_": "Von wo die Rettung losfährt, je Karte nach Nummer in der Massivliste: Kilometer Straße bis dahin, wo die Touren losgehen, und Kilometer Flug vom nächsten Hubschrauber. Alles geschätzt. Steht eine Karte nicht da, gelten die Werte unter sonst, dazu der Fußweg vom nächsten Ort auf der Karte. bis_jahr: davor mussten die Leute erst zusammengeholt werden, so viele Stunden mehr. aus_der_wand_ab: erst ab diesem Jahr holt der Hubschrauber jemanden direkt aus steiler Wand (ab 60 Grad), davor setzt er die Retter oben ab",
+  "sonst": {"fahrt_km": 15, "flug_km": 40},
+  "9": {"name": "Yosemite Valley", "fahrt_km": 4, "flug_km": 60, "bis_jahr": 1967, "vorher_stunden": 3, "aus_der_wand_ab": 2011},
+  "6": {"name": "Grindelwald", "fahrt_km": 5, "flug_km": 15}, "5": {"name": "Chamonix", "fahrt_km": 5, "flug_km": 5}, "7": {"name": "Zermatt", "fahrt_km": 3, "flug_km": 5},
+  "8": {"name": "Cortina", "fahrt_km": 15, "flug_km": 30}, "16": {"name": "Garmisch", "fahrt_km": 10, "flug_km": 30}, "24": {"name": "Kals und Heiligenblut", "fahrt_km": 10, "flug_km": 40}, "29": {"name": "Pontresina", "fahrt_km": 8, "flug_km": 10},
+  "14": {"name": "Kahiltna Basislager", "fahrt_km": 0, "flug_km": 90}, "100": {"name": "Paradise und Longmire", "fahrt_km": 10, "flug_km": 80}
+ },
+ "bemerken": {
+  "_": "RETTUNG Punkt 1, Startwerte. Von selbst erkennt die Not nur, wer so nah ist. Zeichen erkennt man mit bloßem Auge und mit dem Fernglas so weit. ohne_bescheid: wie lange nach der üblichen Rückkehr einen jemand vermisst, dem man nichts gesagt hat",
+  "nah_m": 50, "zeichen_m": 1500, "ohne_bescheid_tage": {"zusammen": 1, "freunde": 3, "allein": 14}
+ },
+ "festsitzen": {
+  "_": "RETTUNG Punkt 2, Startwerte. So lange steht einer mit Kraft 5 und Nerven 5 und voller Energie ohne Seil: auf einem Band Stunden, an kleinen Griffen Minuten. Je Punkt Kraft und Nerven so viel mehr, höchstens doppelt und mindestens halb so lang",
+  "band_stunden": 10, "griffe_minuten": 20, "je_punkt_mal": 1.1, "band_bis_grad": 50, "erst_warten_minuten": 5
  },
  "beziehung": {"_": "P130, Vertrauen und Sympathie dessen, um den es ging", "gerettet": [28, 27], "zurueckgelassen": [-20, -24]},
  "annahmen": {

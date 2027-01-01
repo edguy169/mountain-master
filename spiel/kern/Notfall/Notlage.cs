@@ -3,6 +3,9 @@ using MountainMaster.Kern.Entscheiden;
 
 namespace MountainMaster.Kern.Notfall;
 
+/// <summary>Wer zuhause wartet, wenn man niemandem gesagt hat, wohin man geht (RETTUNG Punkt 1).</summary>
+public enum Zuhause : byte { LebtZusammen, Freunde, Allein }
+
 public enum Notart : byte
 {
     /// <summary>Er kommt nicht mehr selbst von der Stelle.</summary>
@@ -30,6 +33,32 @@ public enum Nothandlung : byte
     Weggehen,
     /// <summary>Ihm eine eigene Flasche geben. Danach entscheidet er weiter, was er tut.</summary>
     SauerstoffGeben,
+    /// <summary>Der Hilfe braucht, bleibt, wo er ist, ruft und gibt Zeichen (RETTUNG Punkt 1).</summary>
+    Signale,
+    /// <summary>Er schützt sich, so gut es geht, und wartet.</summary>
+    Schutz,
+    /// <summary>Er sitzt fest und wagt es hinauf.</summary>
+    Riskieren,
+    /// <summary>Er geht oder schleppt sich selbst hinunter.</summary>
+    Zurueck,
+    /// <summary>Nach einer Lawine: sofort suchen und graben (RETTUNG Punkt 5).</summary>
+    Graben,
+    /// <summary>Erst nachsehen, ob noch etwas nachkommt, dann graben.</summary>
+    ErstSchauen,
+    /// <summary>Um Hilfe rufen und dabei anfangen.</summary>
+    HilfeRufen,
+    /// <summary>Sich selbst in Sicherheit bringen.</summary>
+    InSicherheit,
+    /// <summary>Ihn aus der Spalte ziehen.</summary>
+    Herausziehen,
+    /// <summary>Zu ihm hinuntersteigen und nachsehen.</summary>
+    ZuIhm,
+    /// <summary>Die Schritte, bevor sie aufbrechen (RETTUNG Punkt 4): hingehen oder nicht, die Nachricht weitergeben, wer geht und womit.</summary>
+    Hingehen, NichtHelfen, MeldeWeiter, AlleGehen, ZuZweit, MitAllem, Leicht,
+    /// <summary>Ihn zuerst verbinden, schienen und ihm Medizin geben, oder gleich weitermachen.</summary>
+    Versorgen, OhneVersorgen,
+    /// <summary>Den Einsatz abbrechen.</summary>
+    Abbrechen,
 }
 
 /// <summary>Eine Möglichkeit mit der Einschätzung des eigenen Kletterers.</summary>
@@ -41,11 +70,16 @@ public readonly record struct Notwahl(Nothandlung Was, double Gefahr, double Gre
 
 /// <summary>Der Spieler ist dabei, wenn jemand in Not ist, und entscheidet selbst, was er tut (P170).</summary>
 /// <param name="Rat">Nummer der Wahl, die sein Kletterer von sich aus träfe.</param>
-public sealed record Notfallfrage(Berggruppe Gruppe, Mitglied Wer, Mitglied Opfer, HilfeAussicht Aussicht, IReadOnlyList<Notwahl> Moeglich, int Rat);
+public sealed record Notfallfrage(Berggruppe Gruppe, Mitglied Wer, Mitglied Opfer, HilfeAussicht Aussicht, IReadOnlyList<Notwahl> Moeglich, int Rat)
+{
+    /// <summary>Um welchen Schritt des Einsatzes es geht, null bei allem anderen.</summary>
+    public Einsatzschritt? Schritt { get; init; }
+}
 
 /// <summary>Etwas aus dem Notfall, wofür es in der Liste der Ereignisse kein eigenes gibt. Der Text steht unter diesem Schlüssel in en.json und de.json.</summary>
 /// <param name="Wer">Nummern in der Kartei, in der Reihenfolge der Lücken wer und wen.</param>
-public sealed record Notfallmeldung(string Schluessel, DateOnly Tag, double Uhr, int Feld, IReadOnlyList<int> Wer);
+/// <param name="Draussen">Das wissen nur die anderen. Wer hier in Not ist, hat weder Funk noch Telefon und erfährt es nicht (Merkliste 43).</param>
+public sealed record Notfallmeldung(string Schluessel, DateOnly Tag, double Uhr, int Feld, IReadOnlyList<int> Wer, bool Draussen = false);
 
 /// <summary>Leute, die von sich aus helfen könnten: aus einem anderen Lager oder aus einem anderen Team. Sie kommen als echte Kletterer dazu.</summary>
 /// <param name="Da">Wann sie bei der Gruppe wären, wenn sie gleich losgehen.</param>
@@ -94,8 +128,12 @@ public sealed class Notfalldienst
     public Action<Leiten.Tourlawine>? Lawine { get; init; }
     /// <summary>Wen eine Gruppe auf diesen Feldern findet.</summary>
     public Func<Berggruppe, IReadOnlyList<int>, IReadOnlyList<ToterAmBerg>>? Vorbei { get; init; }
-    /// <summary>Weiß jemand, dass sie unterwegs sind, und ruft, wenn sie nicht zurückkommen? ANNAHME: Ja, überall wo es eine Rettung gibt.</summary>
-    public bool Vermisst { get; init; } = true;
+    /// <summary>Gruppen anderer Teams, die in der Nähe sein könnten. Wie weit sie weg sind, prüft die Tour.</summary>
+    public Func<Berggruppe, IEnumerable<Berggruppe>>? Nachbarn { get; set; }
+    /// <summary>Wer zuhause auf jemanden wartet, nach Nummer in der Kartei. Der World Mode liefert es. null heißt, es gibt kein Zuhause, wie bei einer einzelnen Tour (RETTUNG Punkt 1).</summary>
+    public Func<int, Zuhause?>? WerWartet { get; init; }
+    /// <summary>Nummer der Karte in der Massivliste, danach richtet sich, von wo die Rettung kommt.</summary>
+    public int Karte { get; init; }
     /// <summary>Ein Bote braucht vom Ende des Wegs so viele Gehtage bis zum nächsten Telefon. Auf einer normalen Tour ist es dort, wo sie losgingen.</summary>
     public double GehtageBisTelefon { get; init; }
     public Notfalldienst(Notfallregeln regeln, Rettungsdienst dienst) { Regeln = regeln; Dienst = dienst; }
@@ -130,7 +168,23 @@ public sealed class Notlage
     /// <summary>Wer außer ihm noch in der Spalte steckt und nicht helfen kann.</summary>
     internal List<int> AuchDrin { get; } = new();
     /// <summary>Wer aus anderen Lagern oder Teams unterwegs ist, um zu helfen.</summary>
-    internal List<(DateTime Da, int[] Wer)> Kommen { get; } = new();
+    internal List<(DateTime Da, int[] Wer, double Gefahr)> Kommen { get; } = new();
+    /// <summary>So lange können sie hier ohne Seil noch stehen, und seit wann sie stehen (RETTUNG Punkt 2). null heißt, sie hängen im Seil oder haben Platz.</summary>
+    public DateTime? StehtBis { get; internal set; }
+    internal DateTime? StandAb;
+    /// <summary>Was der Spieler gerade tut, der selbst Hilfe braucht.</summary>
+    public Nothandlung? Tat { get; internal set; }
+    /// <summary>Sie wagen es: 0 hinunter, 1 hinauf, 2 was weniger gefährlich ist.</summary>
+    internal int? Wagt;
+    /// <summary>Er schleppt sich allein hinunter.</summary>
+    internal bool Selbst;
+    internal bool Schwach;
+    /// <summary>Der Spieler in einer anderen Gruppe hat es schon gehört und sich entschieden.</summary>
+    internal bool SpielerWeiss;
+    /// <summary>Seit wann sie ihn ohne neue Frage tragen, und will der Spieler ihn zuerst versorgen?</summary>
+    internal DateTime TraegtSeit; internal bool? Versorgt1;
+    /// <summary>Ein Suchtrupp der Rettung hat sie gefunden und ist schon hier draußen.</summary>
+    internal bool TruppDraussen;
     internal bool Entschieden, Einsatz; internal DateTime Wieder; internal double Irrtum; internal int BisStelle = int.MaxValue, Stelle = -1; internal double TiefeM; internal bool Probiert; internal DateTime TruppWieder; internal Nothandlung? Wahl; internal bool Geholfen, TruppWartet, FlugWartet;
     internal int[] Trupp = Array.Empty<int>();
 
@@ -139,15 +193,15 @@ public sealed class Notlage
         static JsonNode? Z(DateTime? t) => t is { } x ? JsonValue.Create(x) : null;
         return new()
         {
-            ["wer"] = Wer, ["art"] = (int)Art, ["seit"] = Seit, ["ja"] = new JsonArray(Versorgt, Unterwegs, Entschieden, Einsatz, Probiert, Geholfen, TruppWartet, FlugWartet), ["zeiten"] = new JsonArray(Z(Gemeldet), Z(HubschrauberAb), Z(AmFussAb), Z(TruppOben), Wieder, TruppWieder, Z(Angerufen)), ["zahlen"] = new JsonArray(Retter, Fluege, RetterVerletzt, BisStelle, Stelle, Wahl is { } wa ? (int)wa : -1), ["irrtum"] = Irrtum, ["tiefe"] = TiefeM,
-            ["trupp"] = new JsonArray(Trupp.Select(x => (JsonNode?)x).ToArray()), ["drin"] = new JsonArray(AuchDrin.Select(x => (JsonNode?)x).ToArray()), ["boten"] = new JsonArray(Boten.Select(x => (JsonNode?)x).ToArray()), ["kommen"] = new JsonArray(Kommen.Select(k => (JsonNode?)new JsonObject { ["da"] = k.Da, ["wer"] = new JsonArray(k.Wer.Select(x => (JsonNode?)x).ToArray()) }).ToArray()),
+            ["wer"] = Wer, ["art"] = (int)Art, ["seit"] = Seit, ["ja"] = new JsonArray(Versorgt, Unterwegs, Entschieden, Einsatz, Probiert, Geholfen, TruppWartet, FlugWartet, TruppDraussen, Selbst, Schwach, SpielerWeiss), ["zeiten"] = new JsonArray(Z(Gemeldet), Z(HubschrauberAb), Z(AmFussAb), Z(TruppOben), Wieder, TruppWieder, Z(Angerufen), Z(StehtBis), Z(StandAb)), ["tat"] = Tat is { } ta ? (int)ta : null, ["wagt"] = Wagt, ["traegt"] = TraegtSeit, ["zahlen"] = new JsonArray(Retter, Fluege, RetterVerletzt, BisStelle, Stelle, Wahl is { } wa ? (int)wa : -1), ["irrtum"] = Irrtum, ["tiefe"] = TiefeM, ["versorgt1"] = Versorgt1,
+            ["trupp"] = new JsonArray(Trupp.Select(x => (JsonNode?)x).ToArray()), ["drin"] = new JsonArray(AuchDrin.Select(x => (JsonNode?)x).ToArray()), ["boten"] = new JsonArray(Boten.Select(x => (JsonNode?)x).ToArray()), ["kommen"] = new JsonArray(Kommen.Select(k => (JsonNode?)new JsonObject { ["da"] = k.Da, ["gefahr"] = k.Gefahr, ["wer"] = new JsonArray(k.Wer.Select(x => (JsonNode?)x).ToArray()) }).ToArray()),
         };
     }
     internal static Notlage Laden(JsonObject o)
     {
         var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray(); var t = o["zeiten"]!.AsArray().Select(x => x?.GetValue<DateTime>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); static int[] L(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
-        var r = new Notlage { Wer = o["wer"]!.GetValue<int>(), Art = (Notart)o["art"]!.GetValue<int>(), Seit = o["seit"]!.GetValue<DateTime>(), Versorgt = j[0], Unterwegs = j[1], Entschieden = j[2], Einsatz = j[3], Probiert = j[4], Geholfen = j[5], TruppWartet = j[6], FlugWartet = j.Length > 7 && j[7], Gemeldet = t[0], HubschrauberAb = t[1], AmFussAb = t[2], TruppOben = t[3], Wieder = t[4]!.Value, TruppWieder = t[5]!.Value, Angerufen = t.Length > 6 ? t[6] : null, Retter = z[0], Fluege = z[1], RetterVerletzt = z[2], BisStelle = z[3], Stelle = z[4], Wahl = z[5] < 0 ? null : (Nothandlung)z[5], Irrtum = o["irrtum"]!.GetValue<double>(), TiefeM = o["tiefe"]!.GetValue<double>(), Trupp = L(o["trupp"]) };
-        r.Boten.AddRange(L(o["boten"])); r.AuchDrin.AddRange(L(o["drin"])); foreach (var k in o["kommen"]!.AsArray()) r.Kommen.Add((k!["da"]!.GetValue<DateTime>(), L(k["wer"]))); return r;
+        var r = new Notlage { Wer = o["wer"]!.GetValue<int>(), Art = (Notart)o["art"]!.GetValue<int>(), Seit = o["seit"]!.GetValue<DateTime>(), Versorgt = j[0], Unterwegs = j[1], Entschieden = j[2], Einsatz = j[3], Probiert = j[4], Geholfen = j[5], TruppWartet = j[6], FlugWartet = j.Length > 7 && j[7], TruppDraussen = j.Length > 8 && j[8], Selbst = j.Length > 9 && j[9], Schwach = j.Length > 10 && j[10], SpielerWeiss = j.Length > 11 && j[11], StehtBis = t.Length > 7 ? t[7] : null, StandAb = t.Length > 8 ? t[8] : null, Tat = (Nothandlung?)o["tat"]?.GetValue<int>(), Wagt = o["wagt"]?.GetValue<int>(), TraegtSeit = o["traegt"]?.GetValue<DateTime>() ?? default, Versorgt1 = o["versorgt1"]?.GetValue<bool>(), Gemeldet = t[0], HubschrauberAb = t[1], AmFussAb = t[2], TruppOben = t[3], Wieder = t[4]!.Value, TruppWieder = t[5]!.Value, Angerufen = t.Length > 6 ? t[6] : null, Retter = z[0], Fluege = z[1], RetterVerletzt = z[2], BisStelle = z[3], Stelle = z[4], Wahl = z[5] < 0 ? null : (Nothandlung)z[5], Irrtum = o["irrtum"]!.GetValue<double>(), TiefeM = o["tiefe"]!.GetValue<double>(), Trupp = L(o["trupp"]) };
+        r.Boten.AddRange(L(o["boten"])); r.AuchDrin.AddRange(L(o["drin"])); foreach (var k in o["kommen"]!.AsArray()) r.Kommen.Add((k!["da"]!.GetValue<DateTime>(), L(k["wer"]), k["gefahr"]?.GetValue<double>() ?? 0)); return r;
     }
 }
 
@@ -162,7 +216,9 @@ public sealed class Suche
     /// <summary>Alle haben aufgegeben. Ab dann hält man sie für tot.</summary>
     public DateTime? Aufgegeben { get; internal set; }
     public bool Laeuft => !Gefunden && Aufgegeben is null;
+    /// <summary>Wer sie gefunden hat, wenn es jemand vom Berg war und nicht die Rettung.</summary>
+    internal int[] Finder = Array.Empty<int>();
 
-    internal JsonObject Speichern() { var o = new JsonObject { ["seit"] = Vermisst, ["naechste"] = Naechste, ["runden"] = Runden, ["gefunden"] = Gefunden }; if (Aufgegeben is { } a) o["aus"] = a; return o; }
-    internal static Suche Laden(JsonObject o) => new() { Vermisst = o["seit"]!.GetValue<DateTime>(), Naechste = o["naechste"]!.GetValue<DateTime>(), Runden = o["runden"]!.GetValue<int>(), Gefunden = o["gefunden"]!.GetValue<bool>(), Aufgegeben = o["aus"]?.GetValue<DateTime>() };
+    internal JsonObject Speichern() { var o = new JsonObject { ["seit"] = Vermisst, ["naechste"] = Naechste, ["runden"] = Runden, ["gefunden"] = Gefunden, ["finder"] = new JsonArray(Finder.Select(x => (JsonNode?)x).ToArray()) }; if (Aufgegeben is { } a) o["aus"] = a; return o; }
+    internal static Suche Laden(JsonObject o) => new() { Vermisst = o["seit"]!.GetValue<DateTime>(), Naechste = o["naechste"]!.GetValue<DateTime>(), Runden = o["runden"]!.GetValue<int>(), Gefunden = o["gefunden"]!.GetValue<bool>(), Aufgegeben = o["aus"]?.GetValue<DateTime>(), Finder = o["finder"]?.AsArray().Select(x => x!.GetValue<int>()).ToArray() ?? Array.Empty<int>() };
 }

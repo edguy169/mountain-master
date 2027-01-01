@@ -143,9 +143,14 @@
 
   function papier(klasse, kinder) { return h('section', '.papier' + klasse, null, h('div', '.blatt', null, kinder)); }
 
-  var portraet = null;
+  var portraet = null, sieht = new IntersectionObserver(function (l) { l.forEach(function (x) { if (x.isIntersecting) { sieht.unobserve(x.target); x.target.zeichne(); } }); });
   /** Der Kopf einer Person. Bis er gezeichnet ist, steht ein leerer Rahmen da. */
-  function gesicht(g, klasse) {
+  function gesicht(g, klasse, spaeter) {
+    if (spaeter) {      // in langen Listen wird ein Kopf erst gezeichnet, wenn er zu sehen ist
+      var leer = h('span', '.gesicht.wartet' + klasse + '.grund-' + g.farbe); sieht.observe(leer);
+      leer.zeichne = function () { leer.classList.remove('wartet'); window.Koepfe.hole(g, function (bild) { leer.textContent = ''; leer.appendChild(h('img', '', { src: bild, alt: '', draggable: 'false' })); }); };
+      return leer;
+    }
     var r = h('span', '.gesicht' + klasse + '.grund-' + g.farbe);
     function zeig(bild) {
       r.textContent = '';
@@ -160,6 +165,7 @@
   /** Ein Foto des Bergs, sonst der Umriss der Route von der Seite. */
   function bergbild(datei, titel, profil) {
     if (datei) return h('img', '.bergbild', { src: 'bild/' + datei, alt: titel, draggable: 'false' });
+    if (!profil.length) return h('div', '.bergbild.ohne');
     return h('div', '.bergbild.ohne', null, umriss(profil.map(function (p) { return [90 + p[0] * 820, 520 - p[1] * 430]; }), 1000, 600));
   }
   function svg(name, eigen) { var e = document.createElementNS('http://www.w3.org/2000/svg', name); for (var k in eigen) e.setAttribute(k, eigen[k]); return e; }
@@ -173,8 +179,9 @@
   }
 
   window.Bau = {
-    h: h, t: t, glatt: glatt, namensfeld: namensfeld, zuklappen: zuklappen, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
-    setzeTexte: function (neu) { texte = neu || {}; },
+    h: h, t: t, glatt: glatt, namensfeld: namensfeld, zuklappen: zuklappen, aufklappen: aufklappen, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
+    /** Ein Fenster bringt nur seine eigenen Wörter mit. Die der Seite darunter bleiben, sonst stünden ihre Knöpfe nach dem Neubauen leer da (FIX-14, Prüfer 9 Fund 57). */
+    setzeTexte: function (neu, andereSprache) { if (andereSprache) texte = {}; for (var k in neu) texte[k] = neu[k]; },
     blaettert: function () { return blaettert; },
     seiten: {},
     vergissPortraet: function () { portraet = null; }

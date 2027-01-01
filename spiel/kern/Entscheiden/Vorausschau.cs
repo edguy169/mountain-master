@@ -84,6 +84,8 @@ public sealed class Vorausschau
         for (var t = jetzt.Date.AddHours(Math.Floor(jetzt.TimeOfDay.TotalHours / 8) * 8 + 8); t <= weit; t = t.AddHours(8)) w = Schlimmeres(w, Grob(Lage(feld, t.AddMinutes(1))));
         return w;
     }
+    /// <summary>Wie schlimm ihm die Kälte zusetzt, wenn er so lange dort ist oder geht.</summary>
+    public Kaeltefolge KaltNach(Mitglied l, int feld, DateTime jetzt, double stunden, Kaelteort ort, double merkt, Rastplatz? platz = null) => K.KaltNach(l.Koerper, stunden, ort, h => { var (d, u) = Zeit(jetzt.AddHours(h)); return U.Welt.Luft(feld, d, u); }, merkt, l.Koerper.Flasche, platz);
     public double MerktStunden(IReadOnlyList<Mitglied> leute) => U.Welt.Vorhersage.MerktUmschwungStunden(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
 
     // ---- Schlafen ------------------------------------------------------------------------------------------------------------------------------
@@ -190,7 +192,7 @@ public sealed class Vorausschau
         IReadOnlyList<EigeneKarte>? karten = null; if (seil.All(l => l.Karte is not null)) { var k = new EigeneKarte[n]; for (int i = 0; i < n; i++) k[i] = seil[i].Karte!; karten = k; }
         Aussicht Frag(Vorgehen v) => karten is null ? U.Frage(leute, st, v, tag, uhr, lauf) : U.FrageGemeinsam(leute, st, v, tag, uhr, lauf, karten);
         var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
-        if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = U.WieWeit(st, n, tag, uhr, karten) }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
+        if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
             // Hinüberpendeln (P346) geht nur auf eine Art. Zurück kommt man nur, wenn noch ein Seil hängt
@@ -216,10 +218,10 @@ public sealed class Vorausschau
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
-                if (technik != Technik.Gesichert || n < 2) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st); if ((technik != Technik.Gesichert || n < 2) && !amSeil) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
-                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
@@ -261,6 +263,13 @@ public sealed class Vorausschau
         }
         return new Stellenblick(wie, seilen, b.Stunden, b.Fehlversuche, schlimm, sturz, draussen, energie, summe) { Droht = b.JeKletterer.MaxBy(x => x.Schlimm) };
     }
+
+    /// <summary>
+    /// Wer allein mit einem Seil unterwegs ist und nicht ohne Seil klettern will, sichert sich in steilem, schwerem Gelände immer selbst, auch wenn er sich sicher fühlt (FIX-13, Fund 4). Ohne Seil geht er dort nur, wo es anders gar nicht geht.
+    /// ANNAHME: Schwer ist es ab Wert 5, steil, wo auch abgeseilt würde.
+    /// </summary>
+    internal static bool BleibtAmSeil(Geher wer, Stelle st) => !wer.NurOhneSeil && st.Klettern && st.Wert >= AmSeilAb && st.ZumAbseilen && wer.Ausstattung.Hat(Teil.Seil);
+    private const int AmSeilAb = 5;
 
     /// <summary>Was ihnen droht, wenn sie so lange hierbleiben.</summary>
     public double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
@@ -322,6 +331,19 @@ public sealed class Vorausschau
             h[i] = h[i + 1] + (s?.Stunden ?? weg.Stellen[i].Minuten / 60); for (int k = 0; k < n; k++) e[i][k] = e[i + 1][k] + (s?.Energie[k] ?? weg.Stellen[i].Minuten / 60 * 5);
         }
         return new Streckenplan { Weg = weg, Wer = seil.Select(l => l.Nummer).ToArray(), StundenAb = h, EnergieAb = e };
+    }
+
+    /// <summary>Chance je Person, dass es sie auf dieser ganzen Strecke schwer erwischt, von jetzt an Stelle für Stelle gerechnet (FIX-13, Fund 49). Was gar nicht geht, zählt nur mit seiner Zeit.</summary>
+    /// <returns>Die Chancen, und wann sie am Ende sind.</returns>
+    internal (double[] Schlimm, DateTime An) Ganz(IReadOnlyList<Mitglied> leute, Weg weg, int von, DateTime jetzt, bool abwaerts, bool nachziehen, bool neuland)
+    {
+        var heil = new double[leute.Count]; Array.Fill(heil, 1); var seil = leute.Count <= 3 ? leute : leute.Take(2).ToArray();
+        for (int i = von; i < weg.Stellen.Count; i++)
+        {
+            var st = weg.Stellen[i]; if (Stelle(seil, st, Technik.Ueblich, jetzt, abwaerts, null, nachziehen, neuland) is not { } s) { jetzt = jetzt.AddHours(st.Minuten / 60); continue; }
+            for (int k = 0; k < heil.Length; k++) heil[k] *= 1 - s.Schlimm[Math.Min(k, s.Schlimm.Length - 1)]; jetzt = jetzt.AddHours(s.Stunden);
+        }
+        for (int k = 0; k < heil.Length; k++) heil[k] = 1 - heil[k]; return (heil, jetzt);
     }
 
     // ---- Umsehen -------------------------------------------------------------------------------------------------------------------------------------

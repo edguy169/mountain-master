@@ -101,7 +101,7 @@ public static class TexteTests
 
             File.WriteAllText(de, "{kaputt");
             var (k2, _) = Neu(wurzel);
-            Ist.Wahr(k2.Bericht.Meldungen.Any(m => m.Datei == "texte/de.json" && m.Schluessel == "laden.kaputt_stelle" && m.Schwere == Schwere.Hinweis), "kaputtes Deutsch ist ein Hinweis: " + k2.Bericht);
+            Ist.Wahr(k2.Bericht.Meldungen.Any(m => m.Datei == "texte/de.json" && m.Schluessel == "laden.kaputt_stelle" && m.Schwere == Schwere.Warnung), "kaputtes Deutsch ist eine Warnung: " + k2.Bericht);
 
             File.Delete(Path.Combine(TexteOrdner(wurzel), "en.json"));
             var (k3, _) = Neu(wurzel);
@@ -223,6 +223,7 @@ public static class TexteTests
         Quellen(Path.Combine(Spiel, "oberflaeche"), ".js").Where(f => Path.GetFileName(Path.GetDirectoryName(f)) is not ("fremd" or "gesicht"));
 
     private static readonly Lazy<HashSet<string>> Expeditionstexte = new(() => System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Path.Combine(Spiel, "texte", "karriere_expeditionen.en.json")))!.AsObject().Select(x => x.Key).ToHashSet());
+    private static readonly Lazy<HashSet<string>> Alletexte = new(() => new[] { "person", "alle", "ende" }.SelectMany(t => System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Path.Combine(Spiel, "texte", "karriere_" + t + ".en.json")))!.AsObject().Select(x => x.Key)).ToHashSet());
     private static HashSet<string> Verwendete()
     {
         var s = new HashSet<string>();
@@ -242,6 +243,12 @@ public static class TexteTests
             string c = OhneKommentare(File.ReadAllText(f)); foreach (Match m in Regex.Matches(c, @"\bText\(""([a-z][a-z_0-9]*)""")) s.Add("karriere_expeditionen." + m.Groups[1].Value);
             foreach (Match m in Regex.Matches(c, @"""([a-z][a-z_0-9]*)""")) if (Expeditionstexte.Value.Contains("karriere_expeditionen." + m.Groups[1].Value)) s.Add("karriere_expeditionen." + m.Groups[1].Value);
         }
+        // Ebenso die Seiten zu den Leuten, dort steht P + "..." (WM-SEITEN Teil C)
+        foreach (var (datei, vorn) in new[] { ("PersonSeite", "karriere_person."), ("PersonGeschichte", "karriere_person."), ("PersonReden", "karriere_person."), ("AlleSeite", "karriere_alle."), ("EndeSeite", "karriere_ende.") })
+        {
+            string c = OhneKommentare(File.ReadAllText(Path.Combine(Spiel, "kern", "Seiten", "Karriere", datei + ".cs"))); foreach (Match m in Regex.Matches(c, @"\bP \+ ""([a-z][a-z_0-9]*)""")) s.Add(vorn + m.Groups[1].Value);
+            foreach (Match m in Regex.Matches(c, @"""([a-z][a-z_0-9]*)""")) if (vorn + m.Groups[1].Value is var k && (Alletexte.Value.Contains(k) || k.EndsWith('_') && Alletexte.Value.Any(x => x.StartsWith(k, StringComparison.Ordinal)))) s.Add(vorn + m.Groups[1].Value);
+        }
         s.RemoveWhere(k => k.EndsWith(".mmf", StringComparison.Ordinal) || k.EndsWith(".mmn", StringComparison.Ordinal));        // Dateinamen der gepackten Karten
         return s;
     }
@@ -255,9 +262,9 @@ public static class TexteTests
         using var berg = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel", "texte", "berg.en.json")));
         // Endet ein Schlüssel im Code mit einem Unterstrich, ist er nur der Anfang, etwa szene.du_. Dann muss es mindestens einen Text geben, der so beginnt
         bool Anfang(string k) => k.EndsWith('_') && (kern.Texte.Schluessel.Any(s => s.StartsWith(k, StringComparison.Ordinal)) || berg.RootElement.EnumerateObject().Any(s => s.Name.StartsWith(k, StringComparison.Ordinal)) || kern.Texte.Abenteuer.Kennungen.Any(s => s.StartsWith(k, StringComparison.Ordinal)));
-        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !berg.RootElement.TryGetProperty(k, out _) && !Anfang(k)).OrderBy(k => k).ToList();
+        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !berg.RootElement.TryGetProperty(k, out _) && !Anfang(k) && !Kern.Entscheiden.Bergereignisse.NochOhneText.Contains(k)).OrderBy(k => k).ToList();
         Ist.Wahr(fehlt.Count == 0, "Schlüssel im Code ohne englischen Text: " + string.Join(", ", fehlt));
-        var anfaenge = verwendet.Where(k => k.EndsWith('_')).ToArray(); var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k) && !anfaenge.Any(a => k.StartsWith(a, StringComparison.Ordinal))).OrderBy(k => k).ToList();
+        var anfaenge = verwendet.Where(k => k.EndsWith('_')).ToArray(); var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k) && !(k.EndsWith(Texte.Einzahl, StringComparison.Ordinal) && verwendet.Contains(k[..^Texte.Einzahl.Length])) && !anfaenge.Any(a => k.StartsWith(a, StringComparison.Ordinal))).OrderBy(k => k).ToList();
         Ist.Wahr(unbenutzt.Count == 0, "Texte, die niemand braucht: " + string.Join(", ", unbenutzt));
         Ist.Wahr(kern.Texte.Fehlende.Count == 0, "kein Schlüssel fehlte beim Start: " + string.Join(", ", kern.Texte.Fehlende));
     }

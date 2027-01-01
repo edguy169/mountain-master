@@ -1235,5 +1235,228 @@
    "Petit Dru)"
   ],
   "grund": "Die Recherche hat 838 von 927 Abschnitten mit Steinschlag als markant eingetragen, damit wären auch die sonnigen Granitwände (Grand Capucin, Südwand der Aiguille du Midi) überall so gefährlich wie das Couloir du Goûter. Stufe 3 von Hand gilt nur an bekannten Stellen, Stufe 2 in Rinnen und Nordwänden, sonst zählt die Rechnung aus dem Gelände."
- }
+ },
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3910 m, Route Nordwand, Chabod und Grivel",
+   "linie": [
+    [
+     45.8254,
+     6.88374
+    ],
+    [
+     45.82444,
+     6.88353
+    ],
+    [
+     45.8241,
+     6.88328
+    ],
+    [
+     45.82349,
+     6.88286
+    ]
+   ],
+   "breite_m": 135,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Dünne Gratschneide unter dem Serac (Höhen geschätzt)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3900 m, Route Nordwand, Rinne rechts des Seracs, Bastien, Coutin, Gaudin und Julien",
+   "linie": [
+    [
+     45.82522,
+     6.88099
+    ],
+    [
+     45.82498,
+     6.88096
+    ],
+    [
+     45.82453,
+     6.88079
+    ]
+   ],
+   "breite_m": 50,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Rinne rechts des Seracs der Nordwand (Höhen und Werte geschätzt)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3490 m, Route Nordwand, Couloir Chéré (Aiguille du Midi)",
+   "linie": [
+    [
+     45.88053,
+     6.89124
+    ],
+    [
+     45.88119,
+     6.89222
+    ],
+    [
+     45.88157,
+     6.89238
+    ],
+    [
+     45.88215,
+     6.89343
+    ]
+   ],
+   "breite_m": 160,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Eiscouloir, Eis bis 70 Grad unter dem Hängegletscher“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3450 m, Route Nordwand direkt, Dilleman, Charlet und Simond",
+   "linie": [
+    [
+     45.89408,
+     6.90655
+    ],
+    [
+     45.89356,
+     6.90677
+    ],
+    [
+     45.89326,
+     6.90678
+    ],
+    [
+     45.8925,
+     6.90656
+    ]
+   ],
+   "breite_m": 45,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Hängegletscher Glacier du Plan unter dem Serac, der rechte Rand des oberen Sporns (Werte geschätzt)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 4050 m, Route Normalweg über die Nordwand vom Col du Midi",
+   "linie": [
+    [
+     45.86027,
+     6.88505
+    ],
+    [
+     45.85916,
+     6.88485
+    ],
+    [
+     45.85875,
+     6.88435
+    ],
+    [
+     45.85844,
+     6.88434
+    ]
+   ],
+   "breite_m": 55,
+   "ha": 4,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen gesc“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 4200 m, Route Trois-Monts-Weg: vom Col du Midi über die Schulter des Mont Blanc du Tacul, Col Maudit und Col du Mont Maudit, dann Nordwestgrat zum Gipfel",
+   "linie": [
+    [
+     45.84887,
+     6.87648
+    ],
+    [
+     45.85023,
+     6.87751
+    ],
+    [
+     45.85008,
+     6.87848
+    ],
+    [
+     45.85054,
+     6.87859
+    ]
+   ],
+   "breite_m": 45,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Steiler Firnhang unter dem Serac des Col Maudit zum Col du Mont Maudit, die letzten rund 50 m mit etwa 50 Grad und Randkluft, Helm empfohlen“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3490 m, Route Ostgrat, Forbes-Kante",
+   "linie": [
+    [
+     45.97088,
+     7.0046
+    ],
+    [
+     45.97111,
+     7.00553
+    ],
+    [
+     45.97121,
+     7.006
+    ],
+    [
+     45.97132,
+     7.00678
+    ]
+   ],
+   "breite_m": 130,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Rinne mit Nordwestlage zum Fuß der Bosse, links Spalten und Seracs (Höhen geschätzt)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3920 m, Route Nordwestflanke, Voie du Gardien (von der Cabane de Panossière)",
+   "linie": [
+    [
+     45.94424,
+     7.29287
+    ],
+    [
+     45.94347,
+     7.29209
+    ],
+    [
+     45.94323,
+     7.29124
+    ],
+    [
+     45.94274,
+     7.29083
+    ]
+   ],
+   "breite_m": 70,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 2980 m, Route Gallet-Grat (Ostnordostgrat) vom Bivouac du Dolent",
+   "linie": [
+    [
+     45.92464,
+     7.06116
+    ],
+    [
+     45.92432,
+     7.06005
+    ],
+    [
+     45.92408,
+     7.05963
+    ],
+    [
+     45.92388,
+     7.05896
+    ]
+   ],
+   "breite_m": 45,
+   "ha": 4,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Vom Biwak auf dem linken Ufer des Dolent-Gletschers nach Westen, Spaltenzone auf 2800 m, etwa 3000 m vor den großen Séracs, Neigung geschätzt“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }

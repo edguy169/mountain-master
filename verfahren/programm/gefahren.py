@@ -7,9 +7,20 @@ from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','werkzeug'))
 from laden import konfig,arbeit
 C=25.;SEITE=280;NP=160
-# Breite der Bahnen (EICHEN-J, entschieden 28.12.2026: so breit wie in echt). Meter, die je Lawinenstufe zu jeder Seite neben den Teilchenwegen noch getroffen werden.
-# ANNAHME: Wo das Gelände die Bahn eng führt, kommt so ungefähr 25, 75, 125 und 225 m ganze Breite heraus, auf offenen Hängen mehr. Eisschlag mindestens 75 m. Steine fallen einzeln und bleiben schmal.
-BREITE=np.array([0,25,50,100],'f4');BREITE_EIS=np.array([25],'f4')
+# Breite der Bahnen (KARTEN-S 8, 01.01.2027, Begründung in verfahren/berichte/KARTEN_STELLEN.md, Abschnitt 8). Meter, die je Lawinenstufe zu jeder Seite neben den Teilchenwegen noch getroffen werden.
+# Die Teilchen selbst streuen schon, am meisten auf offenem Hang. Nachgemessen an 1.000 Hängen (ganze Breite, Mitte): in der Rinne rund 50, 110, 170 und 290 m, auf offenem Hang 225, 335, 435 und 600 m.
+# Echt: von Menschen ausgelöst 50 m, tödliche 80 m (Schweizer und Lütschg 2001), Manaslu 2012 300 bis 700 m. Stufe 3 liegt dazwischen, ANNAHME. Auf offenem Hang geht nach P101 der ganze Hang von 280 m ab. Steine fallen einzeln und bleiben schmal.
+BREITE=np.array([0,25,50,100],'f4');BREIT_M=100;GEFAHR_STAND=9;SERAC_ANZEIGE=(1/2000.,1/300.,1/60.)
+EIS_VMIN=100.;EIS_JE_HA=10000.;EIS_GROESSEN=8;EIS_POTENZ=1.5;EIS_MU,EIS_MD=.30,700.
+def eis_groessen(ha,C):
+    """Kleine und große Abbrüche (KARTEN-S 9). Die Häufigkeit aus P102 meint alle Abbrüche zusammen, hier bekommt jeder eine Größe. Rückgabe je Zone und Größe: Anteil (mit Korrektur für die Zellbreite), Steigung der Linie vom Abbruch zum Ende, Zellen je Seite, Rauminhalt und Breite.
+    Verteilung: Zahl der Abbrüche je Rauminhalt fällt mit Potenz 1,5 (Vaughan Lewis Icefall, Journal of Glaciology). Kleinster 100 m³ (ANNAHME, rund 10 m breit), größter 10.000 m³ je Hektar dahinter, also was in einem Jahr bei 1 m Eis nachkommt (ANNAHME).
+    Breite: der größte so breit wie in KARTEN-S 8, sonst mit der dritten Wurzel (ANNAHME). Reichweite: tan = 1,111 minus 0,118 mal log10 Rauminhalt (Huggel und andere 2004 für Eislawinen, aus dem Gedächtnis, nicht nachgeschlagen, ANNAHME)"""
+    ha=np.atleast_1d(np.asarray(ha,'f8'));vm=np.maximum(ha,3)*EIS_JE_HA;g=EIS_VMIN*(vm/EIS_VMIN)[:,None]**(np.arange(EIS_GROESSEN+1)/EIS_GROESSEN);e=EIS_POTENZ-1;u=g**-e;ant=(u[:,:-1]-u[:,1:])/(u[:,:1]-u[:,-1:]);V=np.sqrt(g[:,1:]*g[:,:-1])
+    W=(2*breite_eis(ha)+25)[:,None]*np.cbrt(V/vm[:,None]);r=np.maximum(np.ceil((W/C-1)/2-1e-6),0).astype('i4');return (ant*W/((2*r+1)*C)).astype('f4'),(1.111-.118*np.log10(V)).astype('f4'),r,V,W
+def breite_eis(ha):
+    """Meter zu jeder Seite beim größten Abbruch, nach der Gletscherfläche dahinter: 3 ha ganze Breite rund 75 m, 10 ha 100 m, 100 ha 185 m, ab 190 ha 225 m. ANNAHME: wächst wie eine Länge mit dem Rauminhalt, also mit der dritten Wurzel, und nie breiter als die größte Lawine"""
+    return np.clip(25*np.cbrt(np.asarray(ha,'f8')/3),25,100).astype('f4')
 MU=np.array([.42,.36,.31,.26],'f4');MD=np.array([250.,400,650,1000],'f4')      # Reibung und Widerstand je Lawinenstufe (referenz/rechnung/gelaende.py)
 # Eichung Schritt 4c (A18): eine Lawine bleibt liegen, wenn die Linie von ihrem Anfang flacher fällt als ALPHA (referenz/rechnung/gelaende.py),
 # eine Zelle zählt als getroffen erst ab KMIN der NP Teilchen eines Hangs (die äußersten Zufallswege sind keine Lawine), Wald löst nicht aus
@@ -29,7 +40,7 @@ SERAC_MIN=3.      # Hektar Gletscher, die über eine Kante ab 48 Grad schieben
 def serac_je_tag(ha):return (1/60.)*(np.maximum(ha,1e-6)/3.)**.873      # 3 ha alle 2 Monate, 10 ha alle 3 Wochen, 100 ha alle 2 Tage (P102)
 def kern():
     L=ctypes.CDLL(os.path.join(H,'kern.so'));P=ctypes.c_void_p
-    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32,P,ctypes.c_int,P];return L
+    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32,P,ctypes.c_int,P,P];F_=ctypes.c_float;L.eisfall.argtypes=[ctypes.c_int,ctypes.c_int,P,F_,ctypes.c_int,P,P,ctypes.c_int,F_,F_,P,ctypes.c_int,P,P,P,ctypes.c_int,P,P,ctypes.c_uint32];return L
 def zeiger(a):return a.ctypes.data_as(ctypes.c_void_p) if a is not None else None
 def zonen(schluessel,mind):
     """Zellen mit gleichem Schlüssel sind eine Zone, ab mind Zellen. Rückgabe Startstellen, Zellen, Schlüssel je Zone"""
@@ -61,8 +72,36 @@ def bekannte(K,G,z,C):
         P=np.array([[(X-x0)/C-.5,(y1-Y)/C-.5] for X,Y in (T.transform(lo,la) for la,lo in e['linie'])]);m=np.zeros(z.shape,'u1')
         cv2.polylines(m,[np.round(P).astype(np.int32).reshape(-1,1,2)],False,1,max(1,int(round(e.get('breite_m',50)/C))));m=m>0
         if not m.any():print('Bekannter Eisabbruch',e['name'],'liegt außerhalb',flush=True);continue
-        o.append(dict(name=e['name'],maske=m,je_tag=float(e['je_tag']) if e.get('je_tag') else float(serac_je_tag(np.float64(e.get('ha',3))))))
+        o.append(dict(name=e['name'],maske=m,ha=float(e.get('ha',3)),je_tag=float(e['je_tag']) if e.get('je_tag') else float(serac_je_tag(np.float64(e.get('ha',3))))))
     return o
+def richtung_sehr_gross(L,z,C,zs,zc,zbit):
+    """Himmelsrichtungen der Hänge, deren sehr große Lawine eine Zelle trifft"""
+    h,w=z.shape;N=np.zeros((1,h,w),np.uint16);RI=np.zeros((h,w),'u1');f=lambda a:zeiger(np.ascontiguousarray(a[3:4]))
+    L.faelle(h,w,zeiger(z),C,len(zs)-1,zeiger(zs),zeiger(zc),NP,1,f(MU),f(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,None,None,2,7,f(TA),max(1,int(round(KMIN*C/25))),f(BREITE),None);return RI
+def eisschlag(L,K,G,z,s,eis,C):
+    """Treffer je Tag durch Eisschlag je Zelle (P102). Jeder Abbruch hat eine Größe, danach richten sich Breite und Reichweite (eis_groessen). Rückgabe Karte und Angaben (Kanten, bekannte Abbrüche, serac_gross: nur die Abbrüche ab einem Zehntel des größten)"""
+    h,w=z.shape;yy,xx=np.indices(z.shape);S=np.zeros((h,w),'f4');kn=np.zeros((h,w),'f4');o={};text=[];SG=np.zeros((h,w),'f4')
+    def lauf(zs,zc,ge,ha,NPn,saat):
+        a,ta,r,V,W=eis_groessen(ha,C);a,ta,r=(np.ascontiguousarray(x) for x in (a,ta,r));gr=EIS_GROESSEN-max(1,int(round(EIS_GROESSEN/np.log10(max(3,float(np.median(ha)))*EIS_JE_HA/EIS_VMIN))))
+        L.eisfall(h,w,zeiger(z),C,len(zs)-1,zeiger(zs),zeiger(zc),NPn,EIS_MU,EIS_MD,zeiger(ge),EIS_GROESSEN,zeiger(a),zeiger(ta),zeiger(r),gr,zeiger(S),zeiger(SG),saat)
+    if eis.any():
+        inn=nachschub(z,s,eis,48,K.get('schneegrenze',2900)-200);m=(s>=48)&eis;zs2,zc2,_=zonen(np.where(m,ndi.label(m,np.ones((3,3)))[0] if K.get('serac_kante') else (yy//int(200/C))*100000+xx//int(200/C),-1),1);ha=(np.add.reduceat(inn.ravel()[zc2],zs2[:-1]) if len(zc2) else np.zeros(0))*C*C/1e4;ok=ha>=SERAC_MIN
+        if ok.any():
+            teile=[zc2[a:b] for a,b,q in zip(zs2[:-1],zs2[1:],ok) if q];zs3=np.r_[0,np.cumsum([len(t) for t in teile])].astype(np.int64);zc3=np.concatenate(teile).astype(np.int32);gew=serac_je_tag(ha[ok]).astype('f4')
+            lauf(zs3,zc3,gew,ha[ok],NP,11);kn.ravel()[zc3]=np.repeat(gew,np.diff(zs3));o['serac_kante']=kn;text.append('Seracs %d, größter Nachschub %d ha'%(len(teile),ha.max()))
+    be=bekannte(K,G,z,C)
+    if be:      # bekannte Eisabbrüche. Was das Programm an derselben Kante schon selbst gefunden hat, zählt nicht doppelt
+        q=np.zeros((h,w),'u1');neu=[]
+        for b_ in be:
+            q[b_['maske']]=1;da=float((kn[b_['maske']]>0).mean())
+            if da>.3 and float(kn[b_['maske']].max())>=.7*b_['je_tag']:text.append('%s schon gefunden (%d %%)'%(b_['name'],da*100))
+            else:neu.append(b_)
+        o['serac_bekannt']=q
+        if neu:
+            zs5=np.r_[0,np.cumsum([int(b_['maske'].sum()) for b_ in neu])].astype(np.int64);zc5=np.concatenate([np.flatnonzero(b_['maske'].ravel()) for b_ in neu]).astype(np.int32);lauf(zs5,zc5,np.array([b_['je_tag'] for b_ in neu],'f4'),np.array([b_['ha'] for b_ in neu]),NP*4,17)
+            for b_ in neu:kn[b_['maske']]=np.maximum(kn[b_['maske']],b_['je_tag'])
+            o['serac_kante']=kn;text.append('eingetragen: '+', '.join(b_['name'] for b_ in neu))
+    return S,dict(karten=o,gross=SG,text='; '.join(text) or 'keine Seracs')
 def rechnen(nr):
     import daten as d,spalten as sp,wind
     from rasterio.transform import from_origin
@@ -75,30 +114,10 @@ def rechnen(nr):
     zs,zc,ks=zonen(np.where(m,((yy//n)*100000+(xx//n))*10+((asp+45)//90%4).astype(np.int64),-1),max(8,int(15000/C**2)))      # ab 1,5 ha, auch wenn die Zellen 20 statt 25 m groß sind
     nz=len(zs)-1;zid=np.zeros(z.size,np.uint32);zid[zc]=np.repeat(np.arange(1,nz+1),np.diff(zs)).astype(np.uint32);zri=(ks%10).astype(int);zbit=(1<<(zri*2)).astype('u1')      # Nord, Ost, Süd, West als Bit 0, 2, 4, 6
     N=np.zeros((4,h,w),np.uint16);RI=np.zeros((h,w),'u1');wand=((s>=60)&~eis).astype('u1');zwand=np.zeros(nz,'u1')
-    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7,zeiger(TA),max(1,int(round(KMIN*C/25))),zeiger(BREITE))      # schmalere Zellen treffen weniger Teilchen
+    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7,zeiger(TA),max(1,int(round(KMIN*C/25))),zeiger(BREITE),None)      # schmalere Zellen treffen weniger Teilchen
+    R4=richtung_sehr_gross(L,z,C,zs,zc,zbit);m=(RI==0)&(N[3]>0);RI[m]=R4[m]      # wohin nur die sehr große Lawine reicht, gilt deren Richtung (KARTEN-S 8)
     lw=np.zeros(z.size,'u1');lw[zc]=np.repeat(zwand,np.diff(zs));O.update(k25=np.array(k),law_hang=zid.reshape(h,w),law=N,law_richtung=RI,law_wand=lw.reshape(h,w));print('Lawinenhänge',nz,'über eine Felswand',int(zwand.sum()),'getroffene km² bei Stufe 1 bis 4',[round(float((N[i]>0).sum())*C*C/1e6) for i in range(4)],flush=True)
-    # Eisschlag
-    S=np.zeros((h,w),'f4');ns=0;be=bekannte(K,G,z,C)
-    if eis.any():
-        inn=nachschub(z,s,eis,48,K.get('schneegrenze',2900)-200);m=(s>=48)&eis;zs2,zc2,_=zonen(np.where(m,ndi.label(m,np.ones((3,3)))[0] if K.get('serac_kante') else (yy//int(200/C))*100000+xx//int(200/C),-1),1);fl=np.add.reduceat(inn.ravel()[zc2],zs2[:-1]) if len(zc2) else np.zeros(0);ha=fl*C*C/1e4;ok=ha>=SERAC_MIN
-        if ok.any():
-            teile=[zc2[a:b] for a,b,q in zip(zs2[:-1],zs2[1:],ok) if q];zs3=np.r_[0,np.cumsum([len(t) for t in teile])].astype(np.int64);zc3=np.concatenate(teile).astype(np.int32);gew=serac_je_tag(ha[ok]).astype('f4');ns=len(teile)
-            L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11,None,1,zeiger(BREITE_EIS))
-            S*=25./C      # so geeicht
-            kante=np.zeros(z.size,'f4');kante[zc3]=np.repeat(gew,np.diff(zs3));O['serac_kante']=kante.reshape(h,w);print('Seracs',ns,'größter Nachschub ha',round(float(ha.max())),'getroffen km²',round(float((S>0).sum())*C*C/1e6,1),flush=True)
-    if be:      # bekannte Eisabbrüche aus der Konfig. Was das Programm an derselben Kante schon selbst gefunden hat, zählt nicht doppelt
-        kn=O.get('serac_kante',np.zeros((h,w),'f4'));q=np.zeros((h,w),'u1');neu=[]
-        for b_ in be:
-            q[b_['maske']]=1;da=float((kn[b_['maske']]>0).mean())
-            if da>.3 and float(kn[b_['maske']].max())>=.7*b_['je_tag']:print('Bekannter Eisabbruch',b_['name'],'ist schon gefunden (%d %% der Kante)'%(da*100),flush=True)
-            else:neu.append(b_)
-        O['serac_bekannt']=q
-        if neu:
-            zs5=np.r_[0,np.cumsum([int(b_['maske'].sum()) for b_ in neu])].astype(np.int64);zc5=np.concatenate([np.flatnonzero(b_['maske'].ravel()) for b_ in neu]).astype(np.int32);S5=np.zeros((h,w),'f4')
-            L.faelle(h,w,zeiger(z),C,len(neu),zeiger(zs5),zeiger(zc5),NP*4,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(np.array([b_['je_tag'] for b_ in neu],'f4')),zeiger(S5),None,None,0,17,None,1,zeiger(BREITE_EIS))
-            S5*=25./C;S+=S5
-            for b_ in neu:kn[b_['maske']]=np.maximum(kn[b_['maske']],b_['je_tag'])
-            O['serac_kante']=kn;print('Bekannte Eisabbrüche aus der Konfig',[b_['name'] for b_ in neu],'getroffen ha',round(float((S5>0).sum())*C*C/1e4,1),'höchstens je Tag',round(float(S5.max()),4),flush=True)
+    S,ei_=eisschlag(L,K,G,z,s,eis,C);O.update(ei_['karten']);print(ei_['text'],flush=True)
     O['serac']=S
     # ---------- 10 m: Spalten und Wechten ---------- (8 m bei einem Gitter von 4 m) in Streifen mit Rand, das ganze Raster auf einmal braucht mehr als 3 GB
     k=max(1,int(round(10/res)));Z=float(k*res);z10=grob(z5,k).astype('f4') if k>1 else np.load(A+'z.npy').astype('f4');e10=((grob(e5,k)>.5) if k>1 else np.array(e5,bool)) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];B=G.get('B') or K['grenzen'];O['k10']=np.array(k);H10,W10=z10.shape;sg=K.get('schneegrenze',2900);RD=250;ST=int(K.get('gefahr_streifen',1000))
@@ -136,7 +155,7 @@ def rechnen(nr):
             i10,j10,i25,j25=i10[fertig],j10[fertig],i25[fertig],j25[fertig]
             if not len(i10):O[name]=np.zeros((h,w),'u1');continue
             gi,gj=(i10*Z/100).astype(np.int64),(j10*Z/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
-            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1,None)
+            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1,None,None)
         O[name]=np.minimum(cnt[0],255).astype('u1')
     np.savez_compressed(A+'gefahr.npz',**O);print('gespeichert',sorted(O),flush=True)
 if __name__=='__main__':rechnen(sys.argv[1])

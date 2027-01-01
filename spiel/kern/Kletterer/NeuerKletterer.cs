@@ -57,6 +57,11 @@ public sealed class NeuerKletterer
 
     /// <summary>Für eine einzelne Tour (P323) darf die eigene Figur auch älter sein, mit den Punkten, die Ältere in der Welt haben. In der Karriere bleibt es bei 18 bis 23 (P186).</summary>
     public bool Einzeltour { get; set; }
+    /// <summary>Womit der Verschleiß gewürfelt ist, der über 50 dazugehört. 0 heißt ohne, null, dass erst beim Anlegen gewürfelt wird. Derselbe Wurf gibt in jedem Alter dasselbe Leben, nur weiter.</summary>
+    public long? Verschleisswurf { get; set; }
+    public bool KenntVerschleiss => Alter > _a.Verschleiss.Ab;
+    public IReadOnlyList<Dauerschaden> Verschleiss => _a.Verschleiss.FuerNeue(Verschleisswurf ?? 0, Alter);
+    public void WuerfleVerschleiss(Zufall r) => Verschleisswurf = r.RandRange(1L << 31) + 1;
 
     /// <summary>Gewürfelte Mitkletterer kommen nach den Länderanteilen (P82), der Spieler würfelt jedes Land gleich oft.</summary>
     private bool _wieAndere;
@@ -163,9 +168,10 @@ public sealed class NeuerKletterer
             return _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18))
                 .Where(x => x.Key != Namen.Sherpa).OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.Ordinal).First().Key;
         }
+        internal set => _liste = value;          // aus dem Spielstand oder von dem, den man ändert (FIX-13, Fund 116)
     }
 
-    /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei Vorlagen 20 bis 40, Elite ab 25 (P334).</summary>
+    /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei einer einzelnen Tour bis 80, bei Vorlagen 20 bis 80, Elite ab 25.</summary>
     public IReadOnlyList<int> AlterWahl => Vorlage is null ? Einzeltour ? Startregeln.AlterEinzeltour(Land, Jahr) : Startregeln.Alter(Land, Jahr) : Startregeln.AlterNachVorlage(Land, Jahr, Vorlage.Stufe);
 
     public IReadOnlyList<int> PunkteWahl => Alter > Startregeln.AlterBis && Einzeltour ? Startregeln.PunkteAeltere(Alter).Where(p => p <= Hoechstpunkte(p)).ToArray() : Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
@@ -177,6 +183,8 @@ public sealed class NeuerKletterer
     }
     public int Hoechstwert(Faehigkeit f) =>
         Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f);
+    /// <summary>Die Werte der Vorlage. Das Alter zieht erst beim Benutzen davon ab.</summary>
+    public byte[] Vorlagenwerte() => Vorlage!.Werte().Select(w => (byte)w).ToArray();
     public int PunkteVerbraucht => Startregeln.Kosten(Werte);
 
     /// <summary>Was das Spiel vor dem Start deutlich sagt (P186).</summary>
@@ -193,7 +201,7 @@ public sealed class NeuerKletterer
         string land = _wieAndere ? _a.WuerfleLandNachAnteil(r, Jahr) : r.Choice(_a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList());
         var (ort, sherpa) = _a.WuerfleHeimat(r, land);
         SetzeHeimat(land, ort);
-        Alter = r.Choice(AlterWahl);
+        Alter = r.Choice(AlterWahl.Where(a => a <= Startregeln.VorlageAlterBis).ToList());      // wählen kann man alles, gewürfelt wird niemand über 40
         SherpaGewaehlt = sherpa ?? WuerfleSherpaAmOrt(r);
     }
 
@@ -231,7 +239,7 @@ public sealed class NeuerKletterer
     public void WuerfleTalent(Zufall r)
     {
         Talent = _a.WuerfleTalentstufe(r, Land, Sherpa, Alter, Jahr);
-        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
+        if (Vorlage is not null) { Werte = Vorlagenwerte(); return; }
         Schwerpunkt = _a.Eigenschaften.WuerfleSchwerpunkt(r, Startregeln.TalentRegion(Land, Namensliste));
         Punkte = Alter > Startregeln.AlterBis && Einzeltour ? r.Choices(PunkteWahl, PunkteWahl.Select(p => Startregeln.AnteilAeltere(p, Alter)).ToList())[0] : _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
         VerteilePunkte(r);
@@ -240,7 +248,7 @@ public sealed class NeuerKletterer
     /// <summary>Verteilt die gewählten Punkte nach einem Profil, das zu Region und Talent passt.</summary>
     public void VerteilePunkte(Zufall r)
     {
-        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
+        if (Vorlage is not null) { Werte = Vorlagenwerte(); return; }
         string profil = _a.Profile.Wuerfle(r, Startregeln.ProfilRegion(Land, Heimat), Schwerpunkt);
         var grenzen = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Hoechstwert((Faehigkeit)i)).ToArray();
         Werte = Profile.Verteile(r, Punkte, Profile.Gewichte(profil), grenzen);
@@ -359,6 +367,10 @@ public sealed class NeuerKletterer
 
     // ---- Anlegen -------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wer geändert wird, behält seinen Tag. Ein anderes Alter verschiebt nur das Jahr.</summary>
+    internal DateOnly? Geburtstag { get; set; }
+    /// <summary>An diesem Tag ist er so alt, wie es dasteht. Ohne Angabe am 1. Januar seines Jahrs.</summary>
+    internal DateOnly? Stichtag { get; set; }
     /// <summary>Legt den Kletterer an. Passt etwas nicht, kommt <see cref="UngueltigeAngaben"/> und nichts ändert sich.</summary>
     public Kletterer Fertig(Kartei kartei, Zufall r)
     {
@@ -367,12 +379,11 @@ public sealed class NeuerKletterer
         if (einwaende.Count > 0) throw new UngueltigeAngaben(einwaende);
 
         // Am 1. Januar ist man so alt wie gewählt. Der Tag ist gewürfelt.
-        var frueh = new DateOnly(Jahr - Alter - 1, 1, 2);
-        var spaet = new DateOnly(Jahr - Alter, 1, 1);
+        var tag = Stichtag ?? new DateOnly(Jahr, 1, 1); var spaet = tag.AddYears(-Alter); var frueh = spaet.AddYears(-1).AddDays(1);
         var k = new Kletterer
         {
             Vorname = Vorname.Trim(), Nachname = Nachname.Trim(), Frau = Frau,
-            Geburtstag = DateOnly.FromDayNumber((int)r.RandInt(frueh.DayNumber, spaet.DayNumber)),
+            Geburtstag = Geburtstag is { } g ? g.AddYears(spaet.Year - g.Year + (g.DayOfYear == 1 ? 0 : -1)) : DateOnly.FromDayNumber((int)r.RandInt(frueh.DayNumber, spaet.DayNumber)),
             Land = Land, Heimat = Heimat, Namensliste = Namensliste,
             Talent = Talent, Schwerpunkt = Schwerpunkt, Koennen = (byte[])Werte.Clone(),
             Eigenschaften = Eigenschaften.Select(c => _a.Eigenschaften.Finde(c)!.Nr).ToList(),
@@ -381,6 +392,8 @@ public sealed class NeuerKletterer
             Entstanden = Jahr,
         };
         k.Miene = _a.Gesichter.Miene(k.Zahl, Eigenschaften, Gesichter.Jahrzehnt(Jahr));
+        // Wer über 50 ist, hat schon ein Leben hinter sich
+        if (KenntVerschleiss) { if (Verschleisswurf is null) WuerfleVerschleiss(r); (k.Verschleisswurf, k.Verschleiss) = (Verschleisswurf, Verschleiss); }
         return kartei.Nimm(k);
     }
 }

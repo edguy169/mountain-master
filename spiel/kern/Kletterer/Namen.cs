@@ -55,6 +55,8 @@ public sealed class Namen
     private static string[] Texte(JsonElement a) => a.EnumerateArray().Select(x => x.GetString()!).ToArray();
     private static List<(string, double)> Anteilsliste(JsonElement o) => o.EnumerateObject().Select(p => (p.Name, p.Value.GetDouble())).ToList();
 
+    /// <summary>Ist das ein Vorname, den nur Frauen tragen? Für die Toten von früher, von denen nur der Name bekannt ist.</summary>
+    public bool NurFrauen(string vorname) => _listen.Values.Any(l => l.Frauen.Contains(vorname)) && !_listen.Values.Any(l => l.Maenner.Contains(vorname));
     public IEnumerable<string> Listen => _listen.Keys;
     public IEnumerable<string> Laender => _heimat.Keys;
     /// <summary>Alle Städte und Bergregionen eines Landes, in der Reihenfolge der Datei.</summary>

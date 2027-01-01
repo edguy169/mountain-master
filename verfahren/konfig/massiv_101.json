@@ -456,5 +456,32 @@
   "e07a029": 4,
   "e07a112": 3,
   "e08a011": 4
- }
+ },
+ "eisbrueche": [
+  {
+   "name": "Serac über Lager 3",
+   "linie": [
+    [
+     28.5593,
+     84.55475
+    ],
+    [
+     28.55893,
+     84.5554
+    ],
+    [
+     28.55878,
+     84.55591
+    ],
+    [
+     28.55798,
+     84.55666
+    ]
+   ],
+   "breite_m": 55,
+   "ha": 9,
+   "geschaetzt": true,
+   "grund": "Lawine vom 23.09.2012, Eis brach um 7.400 m über Lager 3 ab (Alan Arnette, Alpine Journal 2013). Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }

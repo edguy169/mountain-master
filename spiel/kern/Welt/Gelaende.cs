@@ -38,6 +38,8 @@ public sealed class Gelaende
     internal byte[]? Schutz { get; init; }
     /// <summary>Steht im Etappenblatt neben dem Windschutz, wenn das Feld tief im Tal liegt (<see cref="Talwind"/>).</summary>
     internal const byte TalImBlatt = 4;
+    /// <summary>Hier ist man im Tal, an Straße, Bahn oder Ort (<see cref="Bewegung.Abstiegssuche.Talorte"/>).</summary>
+    internal const byte TalortImBlatt = 8;
     /// <summary>Was <see cref="Talwind"/> schon nachgesehen hat, 0 noch nicht, 1 nein, 2 ja.</summary>
     internal byte[] ImTal => _imTal ?? Interlocked.CompareExchange(ref _imTal, new byte[N], null) ?? _imTal; private byte[]? _imTal;
     /// <summary>Auf einem Etappenblatt steht hier zu jedem Feld seine Nummer auf der Karte und wie viele Felder die Karte hat. Feste Würfe nehmen immer die Nummer der Karte, damit fern derselbe Stein zur selben Minute fällt wie nah (P116).</summary>
@@ -148,7 +150,7 @@ public sealed class Gelaende
         m.PaareFreigeben();
 
         Grund = this; Feldgrund = this; SchlageRoutenNach();
-        _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
+        _orteAmFeld = Orte.Where(o => o.Feld >= 0 && o.Art != "verweis").GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
         _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
         foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
         _felderNah = new Umkreis(X, Y, 100);
@@ -217,9 +219,10 @@ public sealed class Gelaende
             ziel[b] = (int)p.A; hoch[b] = (short)-p.Dz; std[b] = jeMeter[p.L] + Hoehe(-p.Dz); lang[b] = Math.Max((ushort)1, p.L);
         }
         var schwer = new byte[N]; var gefahr = new float[N]; var platz = new bool[N];
+        var steg = new bool[N]; foreach (var r in Routen) foreach (int f in r.Felder) steg[f] = true;        // führt ein Weg über einen Bach, gibt es dort eine Brücke oder Furt, und man geht (FIX-13 E, Funde 22 und 76)
         for (int i = 0; i < N; i++)
         {
-            schwer[i] = Art[i] == Wasser ? (byte)10 : Math.Max((byte)1, Math.Max(Fels[i], Eis[i]));
+            schwer[i] = Art[i] == Wasser ? steg[i] ? (byte)1 : (byte)10 : Math.Max((byte)1, Math.Max(Fels[i], Eis[i]));
             gefahr[i] = Math.Min(8f, 2f * StufeLawine[i] + 1.5f * StufeStein[i] + 2.5f * StufeSerac[i]);
             platz[i] = Lager[i] >= 2;
         }
@@ -253,6 +256,15 @@ public sealed class Gelaende
     /// <summary>Der Abschnitt, zu dem ein Glied der Route gehört, null wenn keiner.</summary>
     public Abschnitt? AbschnittAn(int route, int glied) => AbschnitteIn(route)[glied] is int a and >= 0 ? Routen[route].Abschnitte[a] : null;
 
+    /// <summary>Die Höhe, die man dem Spieler nennt. Auf einem Gipfel ist es seine wirkliche, das Feld darunter ist im Modell ein paar Meter niedriger. Sonst hätte derselbe Gipfel zwei Höhen (FIX-13, Fund 97).</summary>
+    public double Hoehenangabe(int feld) { foreach (int i in OrteAmFeld(feld)) if (Orte[i] is { Art: "gipfel", Z: > 0 and var z }) return z; return Z[feld]; }
+    private const double LagerlageBis = 120, LagerlageHoehe = 60;
+    /// <summary>Wo ein Lager auf diesem Feld steht, in Worten, die hinter „Lager 2“ passen. Steht das Zelt gleich neben dem Platz der Karte, gilt dessen Name. null, wenn die Karte dort keinen Platz kennt.</summary>
+    /// <remarks>ANNAHME: Bis 120 m daneben und 60 m höher oder tiefer ist es noch derselbe Platz.</remarks>
+    public string? Lagerlage(int feld, bool englisch)
+    {
+if (feld < 0) return null; return OrteInDerNaehe(X[feld], Y[feld], LagerlageBis).Select(n => Orte[n]).Where(o => o.Art == "lager" && o.Lage is not null && Math.Abs(o.Z - Z[feld]) <= LagerlageHoehe).Select(o => englisch ? o.LageEnglisch : o.Lage).FirstOrDefault(l => l is not null);
+    }
     /// <summary>Nummern der Orte (Gipfel, Hütten, Lager ...) auf diesem Feld.</summary>
     public IReadOnlyList<int> OrteAmFeld(int feld) => _orteAmFeld.GetValueOrDefault(feld) ?? Keine;
     /// <summary>Nummern der Orte höchstens so viele Meter entfernt (Luftlinie auf der Karte), der nächste zuerst.</summary>
@@ -260,7 +272,7 @@ public sealed class Gelaende
     {
         var l = _orteNah.Suche(x, y, meter);
         double Weit(int i) { double dx = Orte[i].X - x, dy = Orte[i].Y - y; return dx * dx + dy * dy; }
-        l.Sort((a, b) => Weit(a) is var u && Weit(b) is var v && u != v ? u.CompareTo(v) : a.CompareTo(b));
+        l.RemoveAll(i => Orte[i].Art == "verweis"); l.Sort((a, b) => Weit(a) is var u && Weit(b) is var v && u != v ? u.CompareTo(v) : a.CompareTo(b));
         return l;
     }
     /// <summary>Nummern aller Gipfel samt Nebengipfeln.</summary>

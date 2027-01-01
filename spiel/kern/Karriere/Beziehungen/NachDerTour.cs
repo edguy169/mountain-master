@@ -21,15 +21,15 @@ public sealed partial class Beziehungsthema
     {
         Auf<AmBergGelernt>(m => { Frisch(); _gelernt[m.Wer] = m.Was; });
         Auf<VomBergZurueck>(m => { Frisch(); Zurueck(m.Fahrt, m.Ergebnis); });
-        Auf<AnlaesseAmBerg>(m => VomBerg(m.Fahrt, m.Alle)); Auf<FahrtVorbei>(m => _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr));       // was danach noch auf der Heimreise geschah
+        Auf<AnlaesseAmBerg>(m => VomBerg(m.Fahrt, m.Alle)); Auf<FahrtVorbei>(m => { _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr); _liessZurueck.RemoveWhere(x => x.Fahrt == m.Fahrt.Nr); });       // was danach noch auf der Heimreise geschah
         Auf<Geburtstag>(m => { if (!IstSpieler(m.Wer) && Lebt(m.Wer)) { ImKlettergarten(m.Wer, GartentageImJahr(m.Wer)); JahrPrivat(m.Wer); } });
         Faellig("beziehungen/tag", _ => { MerkeSpielertag(); TagDesSpielers(); });
         Auf<WeltSteht>(_ => { if (K.SpielerLebt) MerkeSpielertag(); foreach (var p in K.Bestand.Lebende) if (K.Geld.Haushalt(p.Nummer).Wohnung == Wohnung.Camping) _camper.Add(p.Nummer); });
         Auf<WohnungGewechselt>(m => { if (m.Neu == Wohnung.Camping) _camper.Add(m.Wer); else _camper.Remove(m.Wer); });
     }
 
-    /// <summary>Wer heute vom Berg meldet, dass ihn jemand zurückgelassen hat. Kommt im selben Schritt wie die Heimkehr und wird deshalb nie gespeichert.</summary>
-    private readonly HashSet<(int Fahrt, int Von)> _liessZurueck = new();
+    /// <summary>Wer heute vom Berg meldet, dass ihn jemand zurückgelassen hat. Bis zur Heimkehr kann gespeichert werden (REDWM 9).</summary>
+    private readonly SortedSet<(int Fahrt, int Von)> _liessZurueck = new();
     /// <summary>Einzelne Anlässe, die mehr heißen als eine Zahl (Anfrage 57). Um den Platz im Gipfelteam gebracht zu werden ist eine unfaire Niederlage (P130), und ein gebrochenes Wort bleibt am Ruf hängen.</summary>
     private void VomBerg(Fahrt f, IReadOnlyList<Notfall.Berganlass> alle)
     {
@@ -45,6 +45,14 @@ public sealed partial class Beziehungsthema
             }
         }
     }
+
+    public void Gescheitert(Fahrt f, Umkehrgrund grund)
+    {
+        var da = f.Leute.Where(Lebt).ToArray();
+        if (grund is Umkehrgrund.Wetter or Umkehrgrund.Verhaeltnisse) { foreach (int a in da) foreach (int b in da) if (a != b) Aendere(a, b, D.AmWetterGescheitert.V, D.AmWetterGescheitert.S); }
+        else if (grund is Umkehrgrund.ZuSpaet or Umkehrgrund.Vorraete && da.Contains(f.Leiter)) foreach (int a in da) if (a != f.Leiter) Aendere(a, f.Leiter, D.DurchIhnGescheitert.V, D.DurchIhnGescheitert.S);
+    }
+    public void HatEntdeckt(int leiter, int wer) { if (leiter != wer && Lebt(leiter) && Lebt(wer)) Aendere(wer, leiter, D.Entdeckt.V, D.Entdeckt.S); }
 
     private void Zurueck(Fahrt f, Bergergebnis e)
     {
@@ -193,8 +201,8 @@ public sealed partial class Beziehungsthema
     {
         int mal = 0; for (int i = 0; i < tage; i++) if (Wuerfel.Random() < D.Klettergarten.Chance) mal++;
         if (mal == 0) return;
-        int beste = Wer(wer).Koennen.Max();
-        var nah = InDerGegend(wer).Where(w => w != wer && Math.Abs(Wer(w).Koennen.Max() - beste) <= D.Klettergarten.Koennen && K.Leute.KannKlettern(w)).ToArray();
+        double Beste(int w) => Enum.GetValues<Faehigkeit>().Max(f => K.Leute.MitAlter(w, f)); double beste = Beste(wer);
+        var nah = InDerGegend(wer).Where(w => w != wer && Math.Abs(Beste(w) - beste) <= D.Klettergarten.Koennen && K.Leute.KannKlettern(w)).ToArray();
         for (int i = 0; i < mal && nah.Length > 0; i++) Abends(wer, Wuerfel.Choice(nah), 1 / D.Abende.NahMal, Kennenlernort.Klettergarten);     // die 5 % gelten schon für Leute aus der Gegend
     }
 

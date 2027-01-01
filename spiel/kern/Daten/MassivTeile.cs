@@ -103,9 +103,11 @@ public sealed class Route
 /// <summary>
 /// Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json. Eine berühmte Stelle (KARTEN-S) hat dazu <c>Stelle</c> (was sie ist, zum Beispiel Band, Rinne, Eisabbruch),
 /// <c>Folge</c> (was sie für die Route bedeutet), bei Bändern die Breite und bei Engstellen <c>Engpass</c>. Ihre Werte stehen wie immer am Feld.
+/// <c>Lage</c> sagt bei Lagerplätzen, wo er ist, so dass es hinter „Lager 2“ passt, zum Beispiel „unter dem House-Kamin“ (Merkliste 53).
+/// <c>Expedition</c> heißt, dass den Lagerplatz nur bestimmte Expeditionen benutzt haben (jeder Name im Feld <c>geschichte</c> hat ein Jahr, KARTEN-S 6). Art <c>verweis</c> ist ein früher doppelter Eintrag mit dem Namen des richtigen, nur damit die Nummern bleiben. Am Feld und in der Nähe wird er nicht gefunden.
 /// </summary>
 public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon, int? Abriss = null,
-    string? Stelle = null, string? Folge = null, double? BreiteM = null, bool Engpass = false)
+    string? Stelle = null, string? Folge = null, double? BreiteM = null, bool Engpass = false, bool Expedition = false, string? Lage = null, string? LageEnglisch = null)
 {
     /// <summary>Eine Biwakschachtel ohne Wirt, erkannt am Namen.</summary>
     public bool Schachtel => Name.Contains("biwak", StringComparison.OrdinalIgnoreCase) || Name.Contains("bivacco", StringComparison.OrdinalIgnoreCase) || Name.Contains("bivouac", StringComparison.OrdinalIgnoreCase);

@@ -235,10 +235,11 @@ public sealed partial class Massiv : IDisposable
         else
             Orte = o.EnumerateArray().Select((e, i) => new Bergort(i, Text(e, "art") ?? "ort", Text(e, "name") ?? "", Komma(e, "x") ?? 0, Komma(e, "y") ?? 0, Komma(e, "z") ?? 0,
                 Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"),
-                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false)).ToArray();
+                Text(e, "stelle"), Text(e, "folge"), Komma(e, "breite_m"), JaNein(e, "engpass") ?? false, (Text(e, "geschichte") ?? Text(e, "name")) is { } alt && alt.Split(" | ").All(n => Jahreszahl.IsMatch(Klammern.Replace(n, ""))), Text(e, "lage"), Text(e, "lage_en"))).ToArray();
         return true;
     }
 
+    private static readonly System.Text.RegularExpressions.Regex Jahreszahl = new(@"\b1[89]\d\d\b|\b20\d\d\b", System.Text.RegularExpressions.RegexOptions.CultureInvariant), Klammern = new(@" \([^)]*\)", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
     private static Route[] LiesRouten(JsonElement r, string kurz, LadeBericht b)
     {
         var liste = new List<Route>();
@@ -264,7 +265,7 @@ public sealed partial class Massiv : IDisposable
     /// <summary>Nur die Routen einer Karte, ohne Gelände, für die Auswahl vor der Tour (S6.4). Leer, wenn die Karte fehlt.</summary>
     public static Route[] LiesNurRouten(string ordner, LadeBericht b)
     {
-        string kurz = "massive/" + Path.GetFileName(ordner.TrimEnd('/', '\\')); using var routen = LeseJson(ordner, kurz, "routen.json", b); return routen is null || routen.RootElement.ValueKind != JsonValueKind.Array ? Array.Empty<Route>() : LiesRouten(routen.RootElement, kurz, b);
+        string kurz = "massive/" + Path.GetFileName(ordner.TrimEnd('/', '\\')); using var routen = LeseJson(ordner, kurz, "routen.json", b); if (routen is not null && routen.RootElement.ValueKind != JsonValueKind.Array) b.Fehler(kurz + "/routen.json", "laden.falsche_form_liste"); return routen is null || routen.RootElement.ValueKind != JsonValueKind.Array ? Array.Empty<Route>() : LiesRouten(routen.RootElement, kurz, b);
     }
 
     /// <summary>Die Felder einer Route, null wenn es keine Liste gibt. Was keine ganze Zahl ist, wird zu -1 und später gemeldet.</summary>

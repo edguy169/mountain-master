@@ -120,7 +120,8 @@ public sealed partial class Geldthema
 
     private void MedienZurueck(int nr, Zuschuss z, bool geplatzt)
     {
-        if (geplatzt || !_medien.TryGetValue(nr, out var m) || m.Art == Medienvertragsart.NurFuerDieTour || z.Rest <= 0) return;
+        if (geplatzt || !_medien.TryGetValue(nr, out var m) || z.Rest <= 0) return;
+        if (m.Art == Medienvertragsart.NurFuerDieTour) { m.Zurueck = z.Rest; return; }      // der Verlag hat es wieder, das verlangt er nicht noch einmal
         m.Privat = z.Rest;
         Buche(m.Wer, z.Rest, Woher(m.Was).ToString());
     }
@@ -171,7 +172,7 @@ public sealed partial class Geldthema
         _medien.Remove(m.Nr);
         if (_geld.Finde(m.Wer) is not { } g) return;
         g.Verlag = Verlagsruf.Flop;
-        Muss(m.Wer, m.Vorschuss, Zahlgrund.Sonstiges);
-        if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("buch_nicht_geliefert", ("geld", m.Vorschuss));
+        int offen = Math.Max(0, m.Vorschuss - m.Zurueck); Muss(m.Wer, offen, Zahlgrund.Sonstiges);
+        if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("nicht_geliefert_" + m.Was.ToString().ToLowerInvariant(), ("geld", offen));
     }
 }

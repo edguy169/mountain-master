@@ -28,16 +28,18 @@ public static class KindheitSeitenTests
     [Pruefung]
     public static void Alle_sieben_Regionen_von_4_bis_18_mit_jeder_festen_Tour_und_jedem_Knopf()
     {
+        var ohne = new List<string>();
         for (int i = 0; i < Regionen.Length; i++) for (int versuch = 0; ; versuch++)
         {
             Ist.Wahr(versuch < 6, Regionen[i] + ": auf eigenen Touren immer gestorben");
             // Er übt viel und hat Talent, sonst gibt es mit 16 keine Prüfung und mit 17 keine große Tour
-            using var g = new GanzeKindheit(i + 7 * versuch, true, null, i % 2 == 0 ? "de" : "en") { Stark = true, EigeneHoechstens = 2 }; g.Spiele(Regionen[i]); var k = g.Kern.Kindheit!; if (k.Stand == Kindheitsstand.Gestorben) { Console.WriteLine("  " + Regionen[i] + ": auf einer eigenen Tour gestorben, noch einmal"); continue; }
+            using var g = new GanzeKindheit(i + 7 * versuch, true, null, i % 2 == 0 ? "de" : "en") { Stark = true, EigeneHoechstens = 2 }; try { g.Spiele(Regionen[i]); } catch (PruefungFaelltAus e) { ohne.Add(e.Message); break; } var k = g.Kern.Kindheit!; if (k.Stand == Kindheitsstand.Gestorben) { Console.WriteLine("  " + Regionen[i] + ": auf einer eigenen Tour gestorben, noch einmal"); continue; }
             foreach (var (was, knoepfe) in Einmal) foreach (string knopf in knoepfe) Ist.Wahr(g.Gemacht.Contains(knopf), $"{Regionen[i]}: {was} wurde nicht mit dem echten Knopf gemacht ({knopf})");
             foreach (string knopf in Regionen[i] == "Kalifornien" ? NurKalifornien : NurAlpen) Ist.Wahr(g.Gemacht.Contains(knopf), $"{Regionen[i]}: {knopf}"); Ist.Wahr(k.SeilGeschenkt, "das Seil vom Mentor"); Ist.Gleich(2, g.Eigene, "eigene Touren");
             Ist.Wahr(g.Gemacht.Contains("berg/16_stelle_versuchen"), Regionen[i] + ": die Prüfung mit 16"); if (k.PruefungGeschafft) Ist.Wahr(g.Gemacht.Contains("berg/17b_schwer_sichern") || !g.Gemacht.Any(x => x.Contains("17", StringComparison.Ordinal)), "die große Tour bis zum Ende"); Ist.Wahr(g.Gemacht.Contains("linie/erste neue Route"), Regionen[i] + ": mit 18 die neue Route"); Ist.Gleich(2, k.NeueRoute, "sie ist gegangen");
             Console.WriteLine($"  {Regionen[i]}: {g.Klicks} Klicks, {g.Touren} feste Touren, eigene oben {g.EigeneOben} von {g.Eigene}, zweiter Mentor {(k.PruefungGeschafft ? "ja" : "nein")}, neue Route {k.NeueRouteAusgang}"); break;
         }
+        if (ohne.Count > 0) throw new PruefungFaelltAus(string.Join(". ", ohne));
     }
 
     /// <summary>Zwei je Region. Fünfzig auf einmal gibt es in der Testkonsole, ganze-kindheit --wild --laden 12 --zahl 50, das dauert rund zehn Minuten.</summary>
@@ -46,7 +48,7 @@ public static class KindheitSeitenTests
     {
         int geladen = 0, tot = 0; for (int i = 0; i < 14; i++)
         {
-            using var g = new GanzeKindheit(1000 + i, false, null, i % 4 < 2 ? "de" : "en") { Stark = i % 3 == 0, EigeneHoechstens = i % 3 }; try { g.Spiele(Regionen[i % 7], i % 2 == 0 ? 12 : 0, true, "", i / 7 % 2); } catch (Exception e) { throw new PruefungFehlt($"Nummer {i}, {Regionen[i % 7]}: {e.Message} {e.StackTrace} nach {g.Weg[Math.Max(0, g.Weg.Length - 300)..]}"); } geladen += g.Geladen; if (g.Kern.Kindheit!.Stand == Kindheitsstand.Gestorben) tot++;
+            using var g = new GanzeKindheit(1000 + i, false, null, i % 4 < 2 ? "de" : "en") { Stark = i % 3 == 0, EigeneHoechstens = i % 3 }; try { g.Spiele(Regionen[i % 7], i % 2 == 0 ? 12 : 0, true, "", i / 7 % 2); } catch (PruefungFaelltAus) { continue; } catch (Exception e) { throw new PruefungFehlt($"Nummer {i}, {Regionen[i % 7]}: {e.Message} {e.StackTrace} nach {g.Weg[Math.Max(0, g.Weg.Length - 300)..]}"); } geladen += g.Geladen; if (g.Kern.Kindheit!.Stand == Kindheitsstand.Gestorben) tot++;
         }
         Console.WriteLine($"  {geladen} mal geladen, {tot} auf einer eigenen Tour gestorben"); Ist.Wahr(geladen > 30, "geladen wurde oft genug");
     }

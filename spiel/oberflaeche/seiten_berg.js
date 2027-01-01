@@ -23,23 +23,25 @@
       h('section', '.bergfeld', null, d.kaputt ? h('div', '.kartelaedt', null, t('seite.alle_3d_kaputt')) : B.platz3d(seite))
     ]), h('div', '.rechtespalte', null, spalte)]);
     if (d.leiste.seiten) return B.rahmen(seite, d.leiste, null, inhalt);
+    if (d.karriere) return [B.kopf(t('seite.alle_nav_planung'), null, 0, s(seite, 'menue')), inhalt];
     return [B.kopf(t('seite.alle_tour_titel'), [t('seite.alle_tour_1'), t('seite.alle_tour_2'), t('seite.alle_tour_3')], 0, s(seite, 'menue')), inhalt];
   }
 
   B.seiten.route = function (d) {
     var r = 'route', aufTour = !!d.leiste.seiten;
-    return rahmen(r, d, t(aufTour ? 'seite.alle_nav_expedition' : 'seite.alle_tour_1'), d.titel, '', [
+    return rahmen(r, d, t(aufTour ? 'seite.alle_nav_expedition' : d.karriere ? 'allgemein.zurueck' : 'seite.alle_tour_1'), d.titel, '', [
       h('section', '.kasten.routen', null, [
         kastenkopf(t('seite.route_bekannt'), d.routen.length || ''),
         h('div', '.liste', { id: 'routen' }, d.routen.length || d.laedt ? d.routen.map(function (x) {
           return h('button', '.route', { bei: s(r, 'waehlen', { id: x.id }), an: x.an, merk: x.id }, [h('span', '', null, [h('strong', '', null, x.name), x.jahr ? h('span', '.leise', null, x.jahr) : null]), h('span', '.kann.art-' + (x.art || 'ohne'), null, x.kann)]);
         }) : h('p', '.leise', null, t('seite.route_keine'))),
         d.angaben.length ? h('div', '.angaben', null, d.angaben.map(paar)) : null,
-        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, h('span', '.kurz', { 'data-frei': '' }, d.planen)) : null
+        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, d.planen) : null
       ]),
       h('section', '.papier.neueroute', null, h('div', '.blatt', null, [
         h('h2', '', null, t('seite.route_neu')),
         h('div', '.zweiknoepfe', null, [tinte(t('seite.route_zeichnen'), s(r, 'zeichnen'), '.haupt', false, 'zeichnen'), tinte(t('seite.route_vorschlagen', { name: d.name }), s(r, 'vorschlagen'), '', false, 'vorschlagen')]),
+        d.meldung ? h('p', '.hand', { id: 'linie-gemerkt', role: 'status' }, d.meldung) : null,
         d.gemerkt.length ? h('div', '.gemerkt', { id: 'gemerkt' }, d.gemerkt.map(function (g) {
           return h('div', '', null, [h('span', '.hand', null, g.name), tinte(t('seite.route_weiter'), s(r, 'weiter', { nr: g.nr }), '.niedrig', false, 'weiter' + g.nr)]);
         })) : null
@@ -66,8 +68,8 @@
       h('section', '.kasten.werte', null, [
         h('div', '.kastenkopf', null, [h('h2', '', null, t('seite.linie_deine')), h('span', '.leise', null, d.felder),
           h('button', '.klein', { bei: s(l, 'schritt_zurueck'), aus: !d.kann_zurueck, merk: 'undo' }, t('seite.linie_undo')),
-          h('button', '.klein', { bei: s(l, 'loeschen'), aus: !d.kann_zurueck, merk: 'loeschen' }, t('seite.linie_loeschen'))]),
-        d.felder && !d.umplanen ? h('div', '.linienname', null, B.namensfeld(t('seite.linie_name'), d.name, 'linienname', function (n) { Bruecke.senden(l, 'name_schreiben', { name: n }); })) : null,
+          h('button', '.klein', { bei: s(l, 'loeschen'), aus: !d.kann_loeschen, merk: 'loeschen' }, t('seite.linie_loeschen'))]),
+        d.felder && !d.umplanen ? h('div', '.linienname', null, B.namensfeld(t('seite.linie_name'), d.linienname, 'linienname', function (n) { Bruecke.senden(l, 'name_schreiben', { name: n }); })) : null,
         d.zeilen.length ? d.zeilen.map(paar) : h('p', '.leise', null, t('seite.linie_leer')),
         d.wert.length ? h('div', '.angaben', null, d.wert.map(paar)) : null
       ]),

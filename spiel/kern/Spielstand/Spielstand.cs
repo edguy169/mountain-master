@@ -19,6 +19,8 @@ public sealed class Standangaben
     [JsonPropertyName("name")] public string Name { get; set; } = "";
     /// <summary>Läuft die Tour, oder ist sie noch in der Planung oder schon vorbei? In der Karriere immer ja.</summary>
     [JsonPropertyName("laeuft")] public bool Laeuft { get; set; }
+    /// <summary>Die Tour ist vorbei und abgeräumt, es gibt darin nichts mehr zu spielen. So einer steht nicht in der Liste, und die nächste Tour nimmt seinen Platz.</summary>
+    [JsonPropertyName("leer")] public bool Leer { get; set; }
     /// <summary>Mit endgültigem Tod. So einen Stand kann man nicht kopieren, sonst gäbe es das freie Laden doch wieder (P22).</summary>
     [JsonPropertyName("endgueltig")] public bool Endgueltig { get; set; }
 }
@@ -37,6 +39,10 @@ public sealed class Spielstand
     [JsonPropertyName("art"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? ArtImStand { get; set; }
     [JsonPropertyName("angaben"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public Standangaben? Angaben { get; set; }
     [JsonPropertyName("wuerfel")] public Zufall.ZustandsDaten? Wuerfel { get; set; }
+    /// <summary>Prüfsumme über <see cref="Stand"/>. Fehlt darin später etwas, gilt die Datei als beschädigt, statt dass es still neu angelegt wird (FIX-13, Fund 129). Ältere Stände haben keine.</summary>
+    [JsonPropertyName("summe"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? Summe { get; set; }
+    /// <summary>Passt der Inhalt zur Prüfsumme?</summary>
+    [JsonIgnore] public bool Heil { get; set; } = true;
     [JsonPropertyName("stand")] public JsonObject Stand { get; set; } = new();
 
     [JsonIgnore] public Spielart Art { get => ArtAus(ArtImStand); set => ArtImStand = value == Spielart.Karriere ? "karriere" : "tour"; }

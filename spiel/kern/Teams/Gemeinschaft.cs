@@ -26,9 +26,11 @@ public sealed partial class Gemeinschaft
     {
         if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
-        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
+        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter").Mit(Andere(f.Andere, f.Ihre)).Mit(("grund", "wir_wollen_nicht")); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter").Mit(Andere(t, f.Gruppe)).Mit(("grund", "andere_wollen_nicht")); } return; }
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
-        f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da, true); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
+        // Ab jetzt hängt alles an der Tour des Spielers: Trupp, Ausrüstung, der Weg dorthin und was er dort tut (RETTUNG Punkt 4)
+        var h = t.Tour!.Verlauf; var gaeste = f.Ihre.Leute.ToList(); var v = new Verbund { TeamA = t, A = t.Tour.Uebernimm(f.Ihre), TeamB = f.Andere, B = f.Ihre, Fest = true, Hilft = true, Gaeste = gaeste }; (v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) = (h.Stuecke.Count, h.Gipfel.Count, h.Vorfaelle.Count, h.Rasten.Count);
+        f.Andere.Vertreter = f.Andere.Sprecher(v.A); if (_wo.Remove(f.Ihre, out var platz)) Raeume(platz); Bergtour.GehtMit(f.Ihre); Zusammen.Add(v); Geholfen++; t.Tour.BieteHilfeAn(f.Gruppe, v.A, true); V.Vergiss();
     }
     /// <summary>Der Spieler überspringt, und eine Frage steht noch offen: Sein Kletterer wägt ab wie jeder andere Leiter.</summary>
     public void AntworteSelbst()
@@ -56,7 +58,7 @@ public sealed partial class Gemeinschaft
     internal Team Nimm(Team t)
     {
         Teams.Add(t); _naechstes = Math.Max(_naechstes, t.Nr + 1); if (t.Art == Teamart.Spieler) Spieler = t; foreach (var l in t.Leute) { _teamVon[l.Nummer] = t; l.Steht = nr => Naehe(l.Nummer, nr); }
-        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) r.Andere.Add(new Teamhelfer(this, t)); x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
+        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) { r.Andere.Add(new Teamhelfer(this, t)); r.Nachbarn = g => Teams.Where(o => o.Tour is not null && o != t).SelectMany(o => o.Tour!.Gruppen).Where(o => o.Stand == Gruppenstand.Unterwegs && o.Leute.All(l => !l.Spieler)); } x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
         return t;
     }
     /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>
@@ -150,7 +152,7 @@ public sealed partial class Gemeinschaft
     private void UeberIhnen(Team t, Berggruppe g)
     {
         if (g.Stelle >= g.Weg.Stellen.Count || _ueber == (g, g.Weg, g.Stelle)) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var wer = g.Leute.Select(l => l.Nummer).ToArray();
-        foreach (var x in g.Naechste.Glieder) if (_g.Stein[x.Feld] > 0 && _u.Gefahren.Kletternde.Ueber(x.Feld, tag, uhr, wer)) { _ueber = (g, g.Weg, g.Stelle); t.Tour!.Melde(g, "berg.andere_ueber_ihnen"); return; }
+        foreach (var x in g.Naechste.Glieder) if (_g.Stein[x.Feld] > 0 && _u.Gefahren.Kletternde.WerUeber(x.Feld, tag, uhr, wer) is { } oben) { _ueber = (g, g.Weg, g.Stelle); t.Tour!.Melde(g, "berg.andere_ueber_ihnen").Mit(("anderer", oben.Count > 0 ? oben[0] : null), ("zahl", oben.Count)); return; }
     }
     private (Berggruppe, Weg, int)? _ueber;
 
@@ -169,7 +171,11 @@ public sealed partial class Gemeinschaft
     // ---- Wo gerade jemand ist (P116) ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Eine Gruppe ist in dieser Zeit an diesen Feldern. Wartet sie davor, gehört ihr der nächste Platz in der Schlange.</summary>
-    private sealed record Belegung(Berggruppe? Gruppe, DateTime Von, DateTime Bis, int[] Felder, bool Klettert, bool Abwaerts, double StundenJe100);
+    private sealed record Belegung(Berggruppe? Gruppe, DateTime Von, DateTime Bis, int[] Felder, bool Klettert, bool Abwaerts, double StundenJe100)
+    {
+        /// <summary>Seit wann sie hier warten, null, wenn sie selbst schon klettern.</summary>
+        public DateTime? Seit { get; init; }
+    }
     private readonly Dictionary<Berggruppe, Belegung> _wo = new(); private readonly Dictionary<int, List<Belegung>> _amFeld = new(); private readonly Dictionary<Berggruppe, double> _laesstVor = new(); private Belegung? _reserviert;
 
     private void Belege(Belegung b) { foreach (int f in b.Felder) { if (!_amFeld.TryGetValue(f, out var l)) _amFeld[f] = l = new(2); l.Add(b); } }
@@ -200,22 +206,25 @@ public sealed partial class Gemeinschaft
     private double Besetzt(Team t, Berggruppe g)
     {
         if (_laesstVor.Remove(g, out double vor)) return vor; if (t.Fern || _amFeld.Count == 0) return 0;
-        var st = g.Naechste; var bis = g.Jetzt; double meine = g.Plan.StundenAb[g.Stelle] - g.Plan.StundenAb[g.Stelle + 1], je = meine / Math.Max(20, st.LaengeM) * 100; HashSet<Belegung>? gesehen = null;
+        var st = g.Naechste; var bis = g.Jetzt; double meine = g.Plan.StundenAb[g.Stelle] - g.Plan.StundenAb[g.Stelle + 1], je = meine / Math.Max(20, st.LaengeM) * 100; HashSet<Belegung>? gesehen = null; var felder = st.Glieder.Select(x => x.Feld).ToArray();
+        // Wer schon wartet, behält seinen Platz in der Schlange (FIX-13, Fund 9). Vorher zählte jeder Wartende, und ab zweien warteten sie aufeinander
+        var da = _wo.TryGetValue(g, out var mein) && mein.Seit is { } schon && mein.Felder.SequenceEqual(felder) ? schon : g.Jetzt; bool Vor(Belegung b) => b.Seit is not { } s || s < da || s == da && Platz(b.Gruppe!).CompareTo((t.Nr, g.Leute[0].Nummer)) < 0;
+        (int, int) Platz(Berggruppe o) => (_teamVon.GetValueOrDefault(o.Leute[0].Nummer)?.Nr ?? int.MaxValue, o.Leute[0].Nummer);
         foreach (var x in st.Glieder)
         {
             if (!_amFeld.TryGetValue(x.Feld, out var l)) continue;
             foreach (var b in l)
             {
-                if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
+                if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || !Vor(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
                 if (b.Gruppe is { } vorn && b.Abwaerts == g.Abwaerts && !g.Abwaerts && je < R.VorlassenUnter * b.StundenJe100 && _teamVon.GetValueOrDefault(vorn.Leute[0].Nummer) is { } tv && !SindKonkurrenten(t, tv))
                 {
-                    _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt"); tv.Tour!.Melde(vorn, "berg.vorbeigelassen"); Vorgelassen++; continue;
+                    _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt").Mit(Andere(tv, vorn)); tv.Tour!.Melde(vorn, "berg.vorbeigelassen").Mit(Andere(t, g)); Vorgelassen++; continue;
                 }
                 if (b.Bis > bis) bis = b.Bis;
             }
         }
         double h = (bis - g.Jetzt).TotalHours; if (h <= .02) return 0; Gewartet++;
-        _reserviert = new(g, g.Jetzt, bis.AddHours(meine), st.Glieder.Select(x => x.Feld).ToArray(), true, g.Abwaerts, je); return h;
+        _reserviert = new(g, g.Jetzt, bis.AddHours(meine), felder, true, g.Abwaerts, je) { Seit = da }; return h;
     }
     /// <summary>Wie oft jemand an einer Engstelle wartete und wie oft jemand vorgelassen wurde.</summary>
     public int Gewartet { get; private set; } public int Vorgelassen { get; private set; }

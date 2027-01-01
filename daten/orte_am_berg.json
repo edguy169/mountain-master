@@ -1,0 +1,61 @@
+{
+ "_hinweis": "Wie Orte in den Sätzen am Berg stehen, in beiden Sprachen (TEXTWERTE Punkt 3). Je Ort reichen der Name mit Artikel und das Wort für wo (an, auf, in), die anderen Formen setzt das Programm zusammen. Klingt eine davon falsch, steht sie ausgeschrieben dabei: den, wo_ganz, wohin, von_wo, darueber, darunter. Der Ort heißt wie in orte.json der Karte, ohne das, was in Klammern steht. Orte, die hier fehlen, heißen nach ihrer Geländeart. Den Rest füllt TEXTE.",
+ "nah_m": 60,
+ "gelaende": {
+  "Weg und Geröll": {"de": {"name": "das Geröll", "wo": "in"}, "en": {"name": "the scree", "wo": "on"}},
+  "Flacher Gletscher": {"de": {"name": "der Gletscher", "wo": "auf"}, "en": {"name": "the glacier", "wo": "on"}},
+  "Gletscherbruch": {"de": {"name": "der Eisbruch", "wo": "in"}, "en": {"name": "the icefall", "wo": "in"}},
+  "Randkluft": {"de": {"name": "die Randkluft", "wo": "an"}, "en": {"name": "the bergschrund", "wo": "at"}},
+  "Firnhang": {"de": {"name": "der Firnhang", "wo": "in"}, "en": {"name": "the snow slope", "wo": "on"}},
+  "Firngrat": {"de": {"name": "der Firngrat", "wo": "auf"}, "en": {"name": "the snow ridge", "wo": "on"}},
+  "Eiswand": {"de": {"name": "die Eiswand", "wo": "in"}, "en": {"name": "the ice face", "wo": "on"}},
+  "Rinne": {"de": {"name": "die Rinne", "wo": "in"}, "en": {"name": "the gully", "wo": "in"}},
+  "Steiles und dünnes Eis": {"de": {"name": "das steile Eis", "wo": "in"}, "en": {"name": "the steep ice", "wo": "on"}},
+  "Raueis und Eispilz": {"de": {"name": "das Raueis", "wo": "in"}, "en": {"name": "the rime ice", "wo": "on"}},
+  "Leichter Fels": {"de": {"name": "der leichte Fels", "wo": "in"}, "en": {"name": "the easy rock", "wo": "on"}},
+  "Felsgrat": {"de": {"name": "der Grat", "wo": "auf"}, "en": {"name": "the ridge", "wo": "on"}},
+  "Platte": {"de": {"name": "die Platte", "wo": "auf"}, "en": {"name": "the slab", "wo": "on"}},
+  "Riss": {"de": {"name": "der Riss", "wo": "in"}, "en": {"name": "the crack", "wo": "in"}},
+  "Kamin": {"de": {"name": "der Kamin", "wo": "in"}, "en": {"name": "the chimney", "wo": "in"}},
+  "Verschneidung": {"de": {"name": "die Verschneidung", "wo": "in"}, "en": {"name": "the corner", "wo": "in"}},
+  "Steile Wand": {"de": {"name": "die Wand", "wo": "in"}, "en": {"name": "the face", "wo": "on"}},
+  "Dach und Überhang": {"de": {"name": "der Überhang", "wo": "an"}, "en": {"name": "the overhang", "wo": "at"}},
+  "Quergang": {"de": {"name": "der Quergang", "wo": "in"}, "en": {"name": "the traverse", "wo": "on"}},
+  "Fels mit Schnee und Eis": {"de": {"name": "der verschneite Fels", "wo": "in"}, "en": {"name": "the snowy rock", "wo": "on"}}
+ },
+ "gemessen": {
+  "basislager": {"de": "das Basislager", "en": "Base Camp"},
+  "hoehe": {"de": "auf {wert}", "en": "at {wert}"},
+  "darueber": {"de": "{wert} über dir", "en": "{wert} above you"},
+  "darunter": {"de": "{wert} unter dir", "en": "{wert} below you"},
+  "weiter_oben": {"de": "noch {wert} weiter oben", "en": "another {wert} up"},
+  "weiter_unten": {"de": "noch {wert} weiter unten", "en": "another {wert} down"},
+  "links": {"de": "links", "en": "left"},
+  "rechts": {"de": "rechts", "en": "right"},
+  "nord": {"de": "im Norden", "en": "to the north"},
+  "nordost": {"de": "im Nordosten", "en": "to the northeast"},
+  "ost": {"de": "im Osten", "en": "to the east"},
+  "suedost": {"de": "im Südosten", "en": "to the southeast"},
+  "sued": {"de": "im Süden", "en": "to the south"},
+  "suedwest": {"de": "im Südwesten", "en": "to the southwest"},
+  "west": {"de": "im Westen", "en": "to the west"},
+  "nordwest": {"de": "im Nordwesten", "en": "to the northwest"}
+ },
+ "orte": {
+  "massiv_09_yosemite": {
+   "Great Roof": {"de": {"name": "das Great Roof", "wo": "an"}, "en": {"name": "the Great Roof", "wo": "at"}},
+   "Stoveleg-Risse": {"de": {"name": "die Stovelegs", "wo": "in", "mehrzahl": true}, "en": {"name": "the Stovelegs", "wo": "in"}},
+   "Dolt Tower": {"de": {"name": "der Dolt Tower", "wo": "auf"}, "en": {"name": "Dolt Tower", "wo": "on"}}
+  },
+  "massiv_06_eiger_moench_jungfrau": {
+   "Wettersattel": {"de": {"name": "der Wettersattel", "wo": "an"}, "en": {"name": "the Wettersattel", "wo": "at"}},
+   "Rottalsattel": {"de": {"name": "der Rottalsattel", "wo": "an"}, "en": {"name": "the Rottalsattel", "wo": "at"}},
+   "Dossensattel": {"de": {"name": "der Dossensattel", "wo": "an"}, "en": {"name": "the Dossensattel", "wo": "at"}},
+   "Jungfraujoch": {"de": {"name": "das Jungfraujoch", "wo": "an"}, "en": {"name": "the Jungfraujoch", "wo": "at"}},
+   "Glecksteinhütte": {"de": {"name": "die Glecksteinhütte", "wo": "in"}, "en": {"name": "the Gleckstein Hut", "wo": "at"}},
+   "Station Eigergletscher": {"de": {"name": "die Station Eigergletscher", "wo": "an"}, "en": {"name": "Eigergletscher Station", "wo": "at"}},
+   "Zweites Eisfeld": {"de": {"name": "das Zweite Eisfeld", "wo": "in"}, "en": {"name": "the Second Icefield", "wo": "on"}},
+   "Hinterstoisser-Quergang": {"de": {"name": "der Hinterstoisser-Quergang", "wo": "an"}, "en": {"name": "the Hinterstoisser Traverse", "wo": "on"}}
+  }
+ }
+}

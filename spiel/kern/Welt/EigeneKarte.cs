@@ -203,7 +203,7 @@ public sealed class EigeneKarte
 
     /// <summary>Schwierigkeit und Gefahr jedes Felds, wie er sie sich vorstellt. Graues bekommt die Annahme.</summary>
     /// <param name="gelaende">Mit Gelände schätzt er Schweres ohne sichtbaren Riss nach Steilheit und Form (P224) und lässt übersehene Gefahren weg (P221).</param>
-    public void Schaetze(Blick wer, Wissensregeln regeln, int tag, double[] schwer, double[] gefahr, Feldschaetzung? gelaende = null)
+    public void Schaetze(Blick wer, Wissensregeln regeln, int tag, double[] schwer, double[] gefahr, Feldschaetzung? gelaende = null, bool[]? nur = null)
     {
         Auffrischen();
         Array.Fill(schwer, regeln.AnnahmeSchwer, 0, Berg.N);
@@ -213,13 +213,14 @@ public sealed class EigeneKarte
         var fg = Enumerable.Range(0, 4).Select(i => regeln.SpanneHaeufigkeit(i, wer.Risiko)).ToArray();
         for (int i = 0; i < _bekannt.Length; i++)
         {
-            int f = _bekannt[i];
+            int f = _bekannt[i]; if (nur is not null && !nur[f]) continue;
             byte w = Roh(f);
             int s = Wissen.Schwer(w), g = Wissen.Gefahr(w);
             if (s > 0)
             {
                 double mitte = gelaende is null || Wissen.Griffe(w) || s == 3 ? Berg.Schwer[f] : gelaende.Mitte(f, s == 1 ? Sehweise.Bild : Sehweise.Fernglas);
-                schwer[f] = Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
+                bool geht = Wissen.Griffe(w) && Berg.Schwer[f] < 3;             // ob man irgendwo geht oder klettert, darin irrt sich keiner, der es von jemandem weiß, der dort war (FIX-13 E, Funde 22 und 76)
+                schwer[f] = geht ? Berg.Schwer[f] : Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
             }
             if (g > 0)
             {

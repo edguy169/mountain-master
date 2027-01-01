@@ -10,6 +10,9 @@ public sealed partial class Spielkern
     private Karriereregeln? _karriereregeln;
     private Datenbestand? _karriereregelnAus;
 
+    /// <summary>Vor <see cref="BeginneKarriere"/> einschalten, wenn jemand vor dem Bildschirm sitzt: Er wird gefragt und klettert seine Touren selbst. Danach steht es im Spielstand (WM-SEITEN).</summary>
+    public bool SelbstSpielen { get; set; }
+
     /// <summary>Die laufende Karriere oder nichts.</summary>
     public Karrierewelt? Karrierewelt { get; private set; }
 
@@ -63,9 +66,20 @@ public sealed partial class Spielkern
     public void KarriereVomBerg(Bergergebnis ergebnis)
     {
         if (Karrierewelt is not { SpielerAmBerg: { } fahrt } k) return;
-        KarriereFolgtDemBerg();
+        KarriereNachspiel(); KarriereFolgtDemBerg();
         k.Verteiler.Schritt(() => k.Zeit.BeendeBerg(fahrt, ergebnis));
     }
+
+    /// <summary>
+    /// Der Spieler ist am Berg gestorben: Die anderen bringen die Tour oder Expedition ohne ihn zu Ende, und was sie dabei erfahren, hebt die Karriere auf. Gezeigt wird es erst, wenn er das Beenden wählt (Anfrage 98).
+    /// Wer das <see cref="Bergergebnis"/> zusammenstellt, ruft es vorher, damit auch zählt, was nach seinem Tod geschah. Sonst ruft es <see cref="KarriereVomBerg"/>.
+    /// </summary>
+    public void KarriereNachspiel()
+    {
+        if (Karrierewelt is not { SpielerAmBerg: not null, Seiten: Seiten.Karriere.Seitenthema s } k || s.Nachspiel.Count > 0 || Bergtour is null && Expedition is null || !Koerper(k.Spieler).Tot) return;
+        s.MerkeNachspiel(Nachspieltexte(k.Spieler));
+    }
+    internal void VergissKarriere() { Karrierewelt = null; Kartei.Bleibt = null; }
 
     /// <summary>Beim Weiterspielen mit einer neuen Figur dieselbe Wahl der Themen wie vorher, sonst alle echten.</summary>
     private Themenwahl? _naechsteWahl;

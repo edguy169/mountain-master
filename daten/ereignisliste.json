@@ -12,7 +12,10 @@
    "wen": "Name des anderen",
    "ort": "Name eines Orts, Lagers oder Gipfels auf Englisch, ohne Vorwort und ohne Artikel",
    "linie": "Name der Route oder der eigenen Linie",
-   "uhr": "Uhrzeit als kurzer Text auf Englisch, zum Beispiel 2 pm"
+   "uhr": "Uhrzeit als kurzer Text auf Englisch, zum Beispiel 2 pm",
+   "wert": "Jeder Wert aus spiel/TEXTWERTE.md, der kein reines Wort ist, zum Beispiel {meter}, {stunden}, {helfer}. Hat das Ereignis ihn nicht, passt die Fassung nicht. Auf Englisch und Deutsch dieselben",
+   "orte": "Wo es ist: {wo}, {wohin}, {von_wo}, {darueber}, {darunter}. Dasselbe für einen anderen Ort: {naechster_wo}, {letzter_von_wo}, {ziel_name}, {gegenueber_name}, {wohin_ort_wohin}, {von_ort_von_wo}. Groß geschrieben am Satzanfang {Wo}. Die Wendungen stehen in daten/orte_am_berg.json",
+   "fuerwoerter": "{er}, {ihn}, {ihm}, {sich}, {sein}, {seine}, {seinen}, {seinem}, {seiner} für wer, mit _wen für den anderen und mit dem Namen eines Werts für den, der dort steht, zum Beispiel {er_helfer}"
   },
   "bedingungen": {
    "person": [
@@ -21,6 +24,7 @@
     "er"
    ],
    "spricht": "Der Satz ist wörtlich gesprochen, von wer. Er steht mit Bild über der Auswahl (Konzept Oberfläche)",
+   "mit": "Was sie dabeihaben oder was gerade war, alles davon muss stimmen: seil, zelt, schlitten, handschuhe, kocher, geschlafen (sie sind eben erst aufgestanden), raeuber_gestern (am Tag davor getroffen)",
    "gelaende": "Einer der 20 Geländebausteine, wie er im Verzeichnis der Karte steht",
    "boden": {
     "schnee": "Es liegt Schnee, Firn oder Eis",
@@ -37,7 +41,8 @@
     "nebel": "Nebel",
     "gewitter": "Gewitter",
     "frost": "Unter null Grad",
-    "kalt": "Gefühlt unter minus 20 Grad"
+    "kalt": "Gefühlt unter minus 20 Grad",
+    "windstill": "Kein Wind"
    },
    "zeit": {
     "nacht": "Dunkel (P303)",
@@ -75,7 +80,12 @@
    "hilfe": [
     "funk",
     "bote"
-   ]
+   ],
+   "wenn": "Ein Wert, der stimmen muss. {\"grund\": \"wetter\"} verlangt ein Wort, eine Liste davon eins aus mehreren, {\"meter_ab\": 10} und {\"meter_bis\": 30} eine Zahl, {\"helfer\": true} nur, dass es den Wert gibt, false, dass es ihn nicht gibt. Ja und nein sind Wörter. Die Namen stehen in spiel/TEXTWERTE.md",
+   "vorher": "Das muss auf dieser Tour schon geschehen sein: eine Kennung (berg.sturz), eine Kennung mit Verletzung, Teil oder Ursache (berg.verletzt_leicht:knie) oder ein Wort aus merkt. Genauer als Objekt mit war, derselbe (dieselbe Person), stunden_ab, stunden_bis und nicht. Mehrere stehen in einer Liste. Zwei Wörter merkt sich jede Tour von selbst: verlust (jemand ist tot, zurückgelassen oder verschollen) und unglueck (schwere Verletzung oder Notlage)",
+   "einmal": "true: diese Fassung kommt höchstens einmal je Tour. Ein Wort statt true: von allen Fassungen mit diesem Wort kommt höchstens eine",
+   "merkt": "Ein Wort, das sich die Tour merkt, wenn dieser Satz gelesen wurde. Eine andere Fassung fragt danach mit vorher",
+   "verlust": "Das nimmt das Spiel wirklich weg, wenn dieser Satz gelesen wird: hammer, handschuh, brille, pickel oder essen. Hat er es nicht mehr, passt die Fassung nicht"
   }
  },
  "zuhause": {
@@ -343,27 +353,6 @@
    ]
   },
   {
-   "nr": 16,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Überall",
-   "wann": "Man merkt, dass man angelogen wurde",
-   "auswahl": [
-    "Zur Rede stellen",
-    "schweigen",
-    "weitererzählen"
-   ],
-   "beispiel": "Den Riss, von dem er sprach, gibt es nicht",
-   "kennung": "berg.luege_gemerkt",
-   "gruppe": "Lager und Nacht",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 17,
    "regel": [
     "P240"
@@ -539,7 +528,9 @@
     "frage"
    ],
    "texte": [
-    "karriere_geld.angebot_foerderer"
+    "karriere_geld.angebot_foerderer",
+    "karriere_geld.angebot_foerderer_leben",
+    "karriere_geld.angebot_foerderer_berge"
    ],
    "antworten": [
     "ja",
@@ -639,6 +630,7 @@
     "karriere_geld.er_vertrag_geber_weg",
     "karriere_geld.er_vertrag_kader",
     "karriere_geld.er_vertrag_nichts_passendes",
+    "karriere_geld.er_vertrag_platz_vergeben",
     "karriere_geld.er_vertrag_selbst",
     "karriere_geld.er_vertrag_tage_fehlen",
     "karriere_geld.er_vertrag_zu_alt",
@@ -659,7 +651,8 @@
     "grund",
     "jahr",
     "name",
-    "tage"
+    "tage",
+    "wer"
    ],
    "bedingungen": {
     "grund": [
@@ -670,7 +663,8 @@
      "geber_weg",
      "kader",
      "aufgehoert",
-     "selbst"
+     "selbst",
+     "platz_vergeben"
     ]
    }
   },
@@ -762,6 +756,7 @@
     "karriere_geld.frage_bank",
     "karriere_geld.er_bank_nein_jung",
     "karriere_geld.er_bank_nein_lohn",
+    "karriere_geld.er_bank_nein_garnichts",
     "karriere_geld.er_bank_nein_raten"
    ],
    "antworten": [
@@ -829,11 +824,16 @@
    ],
    "texte": [
     "karriere_ruhm.news_buch",
-    "karriere_ruhm.news_film"
+    "karriere_ruhm.news_film",
+    "karriere_ruhm.news_neue_buecher",
+    "karriere_ruhm.news_neue_buecher_filme",
+    "karriere_ruhm.news_neue_filme"
    ],
    "antworten": [],
    "werte": [
+    "liste",
     "wer",
+    "zahl",
     "ziel"
    ],
    "bedingungen": {}
@@ -857,11 +857,19 @@
    ],
    "texte": [
     "karriere_geld.frage_buch_knapp",
-    "karriere_geld.er_aufschub_ja",
+    "karriere_geld.er_aufschub_ja_buch",
+    "karriere_geld.er_aufschub_ja_exklusivrechte",
+    "karriere_geld.er_aufschub_ja_film",
     "karriere_geld.er_schreibt_mehr",
-    "karriere_geld.er_buch_nicht_geliefert"
+    "karriere_geld.er_nicht_geliefert_buch",
+    "karriere_geld.er_nicht_geliefert_exklusivrechte",
+    "karriere_geld.er_nicht_geliefert_film",
+    "karriere_geld.frage_buch_knapp_exklusivrechte",
+    "karriere_geld.frage_buch_knapp_film",
+    "karriere_geld.er_erzaehlen_passt_nicht"
    ],
    "antworten": [
+    "erzaehlen",
     "aufschub",
     "mehr_schreiben",
     "nicht_schreiben"
@@ -870,6 +878,7 @@
     "bis",
     "fertig",
     "geld",
+    "tage",
     "vorschuss"
    ],
    "bedingungen": {}
@@ -1150,6 +1159,7 @@
    ],
    "texte": [
     "karriere_beziehungen.frage_gefahr",
+    "karriere_beziehungen.krieg_bleib_hier",
     "karriere_beziehungen.aerger_zu_gefaehrlich",
     "karriere_beziehungen.doch_gefahren"
    ],
@@ -2516,7 +2526,9 @@
     "tagebuch"
    ],
    "texte": [
-    "karriere_beziehungen.bekannte_profi"
+    "karriere_beziehungen.bekannte_profi",
+    "karriere_beziehungen.bekannte_profi_ohne",
+    "karriere_beziehungen.bekannte_profi_studium"
    ],
    "antworten": [],
    "werte": [
@@ -9957,27 +9969,6 @@
    "person": []
   },
   {
-   "nr": 400,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Am Berg",
-   "wann": "Etwas ist anders, als es ausgemacht war, etwa steht das Lager woanders",
-   "auswahl": [
-    "rufen",
-    "suchen",
-    "umkehren"
-   ],
-   "beispiel": "Hier sollte ein Zelt stehen",
-   "kennung": "berg.anders_als_abgemacht",
-   "gruppe": "Andere",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 401,
    "regel": [
     "P170",
@@ -10709,6 +10700,26 @@
    "person": []
   },
   {
+   "nr": 546,
+   "regel": [
+    "P340",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Route ist weit unter dem Gipfel zu Ende, von dort gehen sie zu Fuß hinunter",
+   "auswahl": [],
+   "beispiel": "Die Route ist geklettert. Bis zum Gipfel wäre es noch weit, dorthin wolltet ihr nicht",
+   "kennung": "berg.route_fertig",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
    "nr": 432,
    "regel": [
     "P39",
@@ -10893,6 +10904,22 @@
    "werte": [
     "ort"
    ],
+   "person": []
+  },
+  {
+   "nr": 547,
+   "regel": [
+    "P323"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Abstieg endet in einem anderen Tal, an Straße oder Bahn, die Heimfahrt ist ein Satz",
+   "auswahl": [],
+   "beispiel": "Drüben seid ihr losgegangen, hier kommt ihr an. Irgendwer nimmt euch mit",
+   "kennung": "berg.unten_im_tal",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
    "person": []
   },
   {
@@ -12031,7 +12058,11 @@
     "tagebuch"
    ],
    "texte": [
-    "karriere_beziehungen.frage_zur_rede",
+    "karriere_beziehungen.frage_zur_rede_planverheimlichen",
+    "karriere_beziehungen.frage_zur_rede_falscheserzaehlen",
+    "karriere_beziehungen.frage_zur_rede_gegendieabsprache",
+    "karriere_beziehungen.frage_zur_rede_opferbeschuldigen",
+    "karriere_beziehungen.glaubt_dir",
     "karriere_beziehungen.frage_opfer_absprache",
     "karriere_beziehungen.frage_opfer_belogen",
     "karriere_beziehungen.frage_opfer_beschuldigt",
@@ -12162,6 +12193,8 @@
    ],
    "texte": [
     "karriere_planung.frage_mitkommen",
+    "karriere_planung.frage_mitkommen_umsonst",
+    "karriere_planung.frage_mitkommen_team_umsonst",
     "karriere_planung.frage_mitkommen_team"
    ],
    "antworten": [
@@ -12172,6 +12205,7 @@
    ],
    "werte": [
     "kosten",
+    "leute",
     "mit",
     "monat",
     "tage",
@@ -13093,6 +13127,31 @@
    }
   },
   {
+   "nr": 546,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Zuhause",
+   "wann": "Knie, Rücken oder Finger sind ab 50 abgenutzt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.verschleiss",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_leute.verschleiss_hand",
+    "karriere_leute.verschleiss_hand_mehr",
+    "karriere_leute.verschleiss_knie",
+    "karriere_leute.verschleiss_knie_mehr",
+    "karriere_leute.verschleiss_ruecken",
+    "karriere_leute.verschleiss_ruecken_mehr"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
    "nr": 532,
    "regel": [
     "P98"
@@ -13240,6 +13299,666 @@
    "beispiel": "Ringsum donnern Lawinen ins Tal",
    "kennung": "berg.beben_ringsum",
    "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 534,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er kann noch auf die Beine, und niemand kommt. Er schleppt sich allein hinunter.",
+   "auswahl": [],
+   "beispiel": "{wer} gets up and starts down alone.",
+   "kennung": "berg.schleppt_sich",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 535,
+   "regel": [
+    "P71",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es geht weder hinauf noch zurück, ohne dass sie fast sicher stürzen",
+   "auswahl": [],
+   "beispiel": "You can't climb the next move, and you can't reverse the last one.",
+   "kennung": "berg.sitzt_fest",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 536,
+   "regel": [
+    "P71"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ohne Seil in der Wand geht die Kraft zu Ende",
+   "auswahl": [],
+   "beispiel": "Your calves are shaking. You can't stand here much longer.",
+   "kennung": "berg.haelt_kaum_noch",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 537,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Auf ihr Rufen kommen andere Seilschaften aus der Nähe",
+   "auswahl": [],
+   "beispiel": "A voice answers your shout. The other rope is already moving.",
+   "kennung": "berg.rufen_gehoert",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 538,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie rufen um Hilfe, und niemand ist in Rufweite",
+   "auswahl": [],
+   "beispiel": "You shout for help. Nobody answers.",
+   "kennung": "berg.rufen_ohne_antwort",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 539,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "wer bringt sich in Sicherheit und hilft wen nicht",
+   "auswahl": [],
+   "beispiel": "{wer} steps back to safe ground.",
+   "kennung": "berg.laesst_ihn",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 540,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "wer ist zu dem Abgestürzten hinuntergestiegen",
+   "auswahl": [],
+   "beispiel": "{wer} climbs down to {wen}.",
+   "kennung": "berg.bei_ihm",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 541,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie lassen ihren Plan sein und gehen zu wen",
+   "auswahl": [],
+   "beispiel": "You leave your own climb and set out towards {wen}.",
+   "kennung": "berg.einsatz_beginnt",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 542,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie werden dort nicht mehr gebraucht",
+   "auswahl": [],
+   "beispiel": "There is nothing left for you to do there. It is over, one way or the other.",
+   "kennung": "berg.einsatz_vorbei",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 543,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "wer hilft wen nicht weiter",
+   "auswahl": [],
+   "beispiel": "You stop here. You can't do more for {wen}.",
+   "kennung": "berg.einsatz_abgebrochen",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 544,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Von hier kommen sie nicht zu ihnen",
+   "auswahl": [],
+   "beispiel": "You look for a way across and find none you could climb.",
+   "kennung": "berg.kein_weg_hin",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 545,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "wen aus der eigenen Tour braucht Hilfe",
+   "auswahl": [],
+   "beispiel": "You hear {wen} calling for help.",
+   "kennung": "berg.hoert_not",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 548,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Tag Arbeit am Weg zum nächsten Lager, fertig ist er noch nicht",
+   "auswahl": [],
+   "beispiel": "Half the way is fixed. The other half is still above you.",
+   "kennung": "berg.arbeit_am_weg",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 549,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie nehmen ihr Zelt mit in ein anderes Lager",
+   "auswahl": [],
+   "beispiel": "The tent goes on your back and up you go.",
+   "kennung": "berg.zelt_versetzt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 550,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er lässt volle Flaschen im Lager",
+   "auswahl": [],
+   "beispiel": "{wer} lays the full bottles in the snow and marks the spot.",
+   "kennung": "berg.flaschen_abgelegt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "ort"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 551,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Leiter ist ausgefallen, ab jetzt führt ein anderer",
+   "auswahl": [],
+   "beispiel": "From today {wer} decides.",
+   "kennung": "berg.neuer_leiter",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 552,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Gang zum Gipfel fällt aus, bevor jemand oben umkehren musste",
+   "auswahl": [],
+   "beispiel": "{wer} unpacks the rucksack again.",
+   "kennung": "berg.gipfelgang_abgesagt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 553,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er hat heute nichts zu tun, und der Plan weiß warum",
+   "auswahl": [],
+   "beispiel": "{wer} waits and looks at the sky.",
+   "kennung": "berg.wartet_auf_wetter",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 554,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Vermisster schafft es selbst zurück",
+   "auswahl": [],
+   "beispiel": "{wer} walks into camp as if nothing had happened.",
+   "kennung": "berg.kommt_wieder_allein",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 555,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Freund fragt, ob man auf eine kleine Tour mitkommt",
+   "auswahl": [],
+   "beispiel": "Der Max geht mit dem Hans an den Eiger und fragt, ob du mitkommst.",
+   "kennung": "zuhause.freund_laedt_ein",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_mitgenommen",
+    "karriere_beziehungen.frage_mitgenommen_mit",
+    "karriere_beziehungen.kein_platz_mehr"
+   ],
+   "antworten": [
+    "komme_mit",
+    "diesmal_nicht"
+   ],
+   "werte": [
+    "ab",
+    "bis",
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 556,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auf einer Tour mit Platz darf man selbst jemanden vorschlagen",
+   "auswahl": [],
+   "beispiel": "Willst du Hans fragen, ob noch jemand mitdarf?",
+   "kennung": "zuhause.jemanden_mitbringen",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_wen_mitbringen",
+    "karriere_beziehungen.bringst_mit",
+    "karriere_beziehungen.darf_nicht_mit"
+   ],
+   "antworten": [
+    "person",
+    "niemanden"
+   ],
+   "werte": [
+    "leiter",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 557,
+   "regel": [
+    "P151"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Expedition ist bezahlt, und man kann sich versichern",
+   "auswahl": [],
+   "beispiel": "Die Versicherung zahlt eine Rettung.",
+   "kennung": "zuhause.versicherung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.frage_versicherung_ja",
+    "karriere_geld.frage_versicherung_nein_zugefaehrlich",
+    "karriere_geld.frage_versicherung_nein_ohneseil",
+    "karriere_geld.er_versicherung_kein_geld",
+    "karriere_geld.er_versicherung_zahlt",
+    "karriere_geld.er_versicherung_geschwindelt",
+    "karriere_geld.er_versicherung_krieg"
+   ],
+   "antworten": [
+    "versichern",
+    "schwindeln",
+    "nicht_versichern"
+   ],
+   "werte": [
+    "betrag",
+    "naehe",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 558,
+   "regel": [
+    "P140"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einer Tour fehlt etwas von der Ausrüstung",
+   "auswahl": [],
+   "beispiel": "Das Seil ist hin.",
+   "kennung": "zuhause.sachen_weg",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_sachen_weg"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "was"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 559,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Zuhause",
+   "wann": "Man ist krank oder verletzt zuhause",
+   "auswahl": [],
+   "beispiel": "Herzinfarkt. Ein halbes Jahr Pause.",
+   "kennung": "zuhause.krank",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_leute.krank",
+    "karriere_leute.krank_herz",
+    "karriere_leute.krank_schlag",
+    "karriere_leute.bleibt_zurueck"
+   ],
+   "antworten": [],
+   "werte": [
+    "bis",
+    "naehe",
+    "was"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 560,
+   "regel": [
+    "P205"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einem Umzug dauert die Anreise einer geplanten Fahrt anders",
+   "auswahl": [],
+   "beispiel": "Von Wien ist es näher.",
+   "kennung": "zuhause.reise_anders",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_leute.reise_anders",
+    "karriere_leute.reise_anders_leiter"
+   ],
+   "antworten": [],
+   "werte": [
+    "ab",
+    "bis",
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 561,
+   "regel": [
+    "P161"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Organisator einer Expedition ist tot oder hört auf",
+   "auswahl": [],
+   "beispiel": "Das machst jetzt du.",
+   "kennung": "zuhause.organisator_weg",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.organisator_weg"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 562,
+   "regel": [
+    "P138"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auf einem geerbten Haus liegt noch ein Kredit",
+   "auswahl": [],
+   "beispiel": "Das Haus gehört dir, der Kredit auch.",
+   "kennung": "zuhause.erbe_kredit",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_geld.er_erbe_kredit"
+   ],
+   "antworten": [],
+   "werte": [
+    "betrag",
+    "naehe",
+    "rate"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 563,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Sonne kommt in die Wand, die ersten Steine und das Wasser kommen",
+   "auswahl": [],
+   "beispiel": "The sun reaches the face, and the first small stones begin to move.",
+   "kennung": "berg.schmelze_beginnt",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 564,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man ging trotz Bedenken weiter, und es ging gut oder nicht",
+   "auswahl": [],
+   "beispiel": "You went on all the same.",
+   "kennung": "berg.warnung_uebergangen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 565,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach dem Umkehren kommt das schlechte Wetter",
+   "auswahl": [],
+   "beispiel": "Up there you would be in the middle of it now.",
+   "kennung": "berg.umkehr_war_richtig",
+   "gruppe": "Entscheidung",
    "haeufig": false,
    "leute": [],
    "werte": [],

@@ -13,6 +13,7 @@ public static class Titel
     private static readonly Lazy<Liste> L = new(Lies);
     private static readonly Dictionary<(string, bool), string> Schon = new();
     private static readonly Regex Wort = new(@"(-?)(\p{L}+)", RegexOptions.Compiled | RegexOptions.CultureInvariant), Leer = new(@"\s+", RegexOptions.Compiled);
+    private static readonly Regex Doppelt = new(@"^(.+?): \1(?=$|\b)", RegexOptions.Compiled | RegexOptions.CultureInvariant);
     private static readonly string[] Endungen = { "", "s", "es", "n", "en" };
     private static readonly HashSet<string> Himmel = new(StringComparer.Ordinal) { "Nord", "Süd", "Ost", "Nordwest", "Nordost", "Südwest", "Südost" };
 
@@ -29,6 +30,7 @@ public static class Titel
         lock (Schon) if (Schon.TryGetValue((name, ort), out var da)) return da;
         string t = name; if (!ort) foreach (var (was, wird) in L.Value.Wendungen) t = was.Replace(t, wird);
         t = Wort.Replace(t, m => Eins(m.Groups[2].Value, ort) is { } x ? (m.Groups[1].Length > 0 && char.IsUpper(x[0]) ? " " : m.Groups[1].Value) + x : m.Value); t = Leer.Replace(t, " ").Trim(' ', ','); if (t.Length > 0) t = char.ToUpperInvariant(t[0]) + t[1..];
+        t = Doppelt.Replace(t, "$1");         // „Leichtester Weg: Normalweg“ wird nicht zu „Normal Route: Normal Route“ (FIX-14, Fund 59)
         lock (Schon) Schon[(name, ort)] = t; return t;
     }
 

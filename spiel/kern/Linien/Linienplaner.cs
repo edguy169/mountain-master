@@ -333,7 +333,8 @@ public sealed class Linienplaner
             int f = x.Feld;
             lang += x.LaengeM; auf += Math.Max(0, x.Hoehenmeter);
             if (_bild.Grau[f]) { grau++; continue; }                                 // über das, was er nie sah, sagt er nur, dass er es nicht kennt
-            schwerste = Math.Max(schwerste, _bild.Wert(f)); drueber = Math.Max(drueber, _bild.Drueber(f)); gefahr = Math.Max(gefahr, _bild.Gefahr[f]);
+            schwerste = Math.Max(schwerste, _bild.Wert(f)); gefahr = Math.Max(gefahr, _bild.Gefahr[f]);
+            if (Bergbild.Ganz(_bild.Wert(f)) >= _bewegung.KletternAb) drueber = Math.Max(drueber, _bild.Drueber(f));        // wo man geht, braucht es kein Können (Funde 22 und 76)
             haken |= _bild.MitHaken[f];
             if (_g.Art[f] == Gelaende.Klettern && _g.Fels[f] >= 3 && _bild.Riss(f) == 4 && Bergbild.Ganz(_bild.Schwer[f]) >= 8) bohr += x.LaengeM / _bewegung.Haken.MeterJeTeil;
         }

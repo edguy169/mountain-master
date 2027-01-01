@@ -47,7 +47,7 @@ public sealed class Berggruppe
     /// <summary>Sind sie im Auftrag einer Expedition unterwegs?</summary>
     public bool Auftrag { get; init; }
     /// <summary>Leitet jemand, der nicht dabei ist? Nach ihm richtet sich, wer sich an Absprachen hält (P177).</summary>
-    public Person? Leiter { get; init; }
+    public Person? Leiter { get; internal set; }
 
     public required Weg Auf { get; set; }
     /// <summary>Der geplante Abstieg vom Ziel. Hört der Aufstieg mitten in der Wand auf, setzt ihn die Tour beim Losgehen selbst: Dann wird auf derselben Linie abgeseilt (P340).</summary>
@@ -71,6 +71,12 @@ public sealed class Berggruppe
 
     public DateTime Jetzt { get; internal set; }
     public DateTime Beginn { get; init; }
+    /// <summary>Wann sie wirklich losgegangen sind. Warten sie vorher auf Wetter, zählt das nicht mit, wenn man sie vermisst (RETTUNG Punkt 7).</summary>
+    public DateTime? LosUm { get; internal set; }
+    /// <summary>Ab da zählt alles, was mit der Dauer der Tour zu tun hat.</summary>
+    public DateTime LosAb => LosUm ?? Beginn;
+    /// <summary>Haben sie jemandem gesagt, wohin sie gehen (RETTUNG Punkt 1)? Der Spieler entscheidet das vor dem Losgehen. Bleibt es leer, entscheiden sie nach ihrer Art.</summary>
+    public bool? Bescheid { get; set; }
     /// <summary>Eine Etappe von Lager zu Lager: Oben ist Schluss, sie gehen nicht gleich wieder hinunter.</summary>
     public bool NurHin { get; init; }
     /// <summary>Eine Etappe hinunter: Sie beginnt oben, und <see cref="Ab"/> ist der ganze Weg.</summary>
@@ -123,6 +129,7 @@ public sealed class Berggruppe
     public int[] Gewarnt { get; internal set; } = Array.Empty<int>();
     /// <summary>Wievielmal so lang wie das reine Klettern sie beim Losgehen bis oben gerechnet haben, mit Rasten und Nächten. 0 heißt, es gibt keinen Plan.</summary>
     internal double PlanMal; internal bool ZuLangsam, WetterGewarnt;
+    internal bool KollapsGefragt;               // ist er schon gefragt worden, bevor sie acht Stunden liegen bleiben (FIX-13, Fund 23)
     internal int Zusammengebrochen;              // so oft hintereinander ging gar nichts mehr
     internal int OhneFortschritt;                // Entscheidungen, seit es das letzte Mal weiterging
     /// <summary>Wer Hilfe braucht, wenn die Gruppe nicht mehr weiterkommt.</summary>
@@ -146,7 +153,9 @@ public sealed class Berggruppe
     /// <summary>Ist das der Gipfelgang einer Expedition? Dann nehmen die ihre Flasche, die es so geplant haben.</summary>
     public bool Gipfeltag { get; init; }
     /// <summary>Sie sind nicht mehr auf der Linie. Ob sie es schon gemerkt haben, steht daneben (P170, Den Weg wiederfinden).</summary>
-    internal bool Verirrt, VerirrtGemerkt, HalbeRationen;
+    internal bool Verirrt, VerirrtGemerkt, HalbeRationen; internal DateTime? VerirrtSeit;          // nur zum Erzählen, wie viel Zeit es gekostet hat
+    /// <summary>Sind die Nächte geplant? Entscheidet der Spieler selbst, erst wenn er sie seiner Figur überlässt (FIX-13, Fund 10). Über die Gründe aus <see cref="Bergtour"/>.Aus wird er einmal gefragt (Fund 38).</summary>
+    internal bool NaechteGeplant, AusGefragt;
     /// <summary>Beim Speichern war eine Frage offen. Nach dem Laden kommt genau sie wieder, ohne dass vorher noch einmal gewürfelt wird.</summary>
     internal bool FrageOffen, NotfrageOffen;
     /// <summary>Wissen sie, dass sie sich verirrt haben?</summary>
@@ -161,10 +170,22 @@ public sealed class Berggruppe
     public int Medizin { get; set; }
     /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
     public Kern.Notfall.Notlage? Not { get; internal set; }
+    /// <summary>Sie sind auf dem Weg zu jemandem in Not oder überlegen es gerade (RETTUNG Punkt 4).</summary>
+    public Hilfsgang? Hilfsgang { get; internal set; }
+    /// <summary>Sie werden vermisst, und niemand weiß, wo sie sind, bis jemand sie findet.</summary>
+    internal bool Versteckt;
+    /// <summary>Sie sind bei denen, denen sie helfen, und gehören gleich zu ihnen.</summary>
+    public bool Dort { get; internal set; }
+    /// <summary>Einem von ihnen ist gerade etwas passiert, und noch hat keiner etwas getan (RETTUNG Punkt 5).</summary>
+    public Unglueck? Unglueck { get; internal set; }
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>
     public Kern.Notfall.Suche? Suche { get; internal set; }
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
     internal (int Gruppen, DateTime Ab) VermisstStand;           // nur auf fernen Touren gemerkt
+    /// <summary>Wie schlimm es beim letzten Mal um sie stand, soweit es jemand sah oder hörte: die schwerste Verletzung (1 bis 4) und ob einer ein Ödem hatte (RED5, Fund 61).</summary>
+    internal int GesehenVerletzt; internal bool GesehenOedem;
+    /// <summary>Der Spieler hat um Hilfe gerufen und kommt jetzt doch wieder auf die Beine. Ob er weitergeht oder wartet, entscheidet er selbst (FIX-14, Punkt 21).</summary>
+    internal bool NachRuf;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>

@@ -49,4 +49,6 @@ def finden(z,res,gebiet,namen,haupt):
     for r in R:namen_zahl[r['name']]=namen_zahl.get(r['name'],0)+1
     for r in R:      # derselbe Name zweimal im Stueck: die Hoehe dazu
         if namen_zahl[r['name']]>1:r['name']='%s (%d m)'%(r['name'],round(r['z']))
+    import importlib.util;_s=importlib.util.spec_from_file_location('gipfelnamen',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','gipfelnamen.py'));G=importlib.util.module_from_spec(_s);_s.loader.exec_module(G)
+    for i,n in G.neue_namen([(r['name'],r['z'],r['x'],-r['y']) for r in R]).items():R[i]['name']=n      # auch dann noch gleich: die Himmelsrichtung dazu (FIX-13 E)
     return R

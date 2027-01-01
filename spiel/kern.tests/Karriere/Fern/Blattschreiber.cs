@@ -8,7 +8,7 @@ namespace MountainMaster.Tests.Karriere.Fern;
 public static class Blattschreiber
 {
     /// <param name="karte">Ordner der Karte, "alle" oder ein Teil des Namens.</param>
-    public static int Lauf(string karte, string? ziel, bool ohneLinien, TextWriter aus, bool nurNeue = false, bool nurBlicke = false)
+    public static int Lauf(string karte, string? ziel, bool ohneLinien, TextWriter aus, bool nurNeue = false, bool nurBlicke = false, bool nurWege = false, bool nurStand = false)
     {
         string wurzel = Ort.Wurzel(); ziel ??= Path.Combine(wurzel, "daten", "etappen"); Directory.CreateDirectory(ziel); var orte = new[] { Path.Combine(wurzel, "massive"), Environment.GetEnvironmentVariable("MM_KARTEN") ?? "", Path.Combine(wurzel, "..", "mountain-master-maps"), Path.Combine(wurzel, "..", "edguy169", "mountain-master-maps") };
         var alle = File.Exists(Path.Combine(karte, "massiv.json")) ? new[] { Path.GetFullPath(karte) } : orte.Where(Directory.Exists).SelectMany(o => Directory.GetDirectories(o)).Where(d => File.Exists(Path.Combine(d, "massiv.json")) && File.Exists(Path.Combine(d, "routen.json")) && (karte == "alle" || Path.GetFileName(d).Contains(karte))).GroupBy(d => Path.GetFileName(d)).Select(g => Path.GetFullPath(g.First())).OrderBy(d => d, StringComparer.Ordinal).ToArray();
@@ -17,8 +17,10 @@ public static class Blattschreiber
         {
             // Schon da und aus dieser Fassung der Karte? Dann muss es nicht noch einmal sein
             string datei = Path.Combine(ziel, Path.GetFileName(d) + Blattdatei.Endung); string stand = Etappenblaetter.Kartenstand(d); if (nurNeue && File.Exists(datei) && Blattdatei.LiesKopf(File.ReadAllBytes(datei)).Kartenstand == stand) { summe += new FileInfo(datei).Length; continue; }
+            // Auf der Karte haben sich nur Namen geändert: dasselbe Blatt mit der neuen Prüfzahl. Wer das nimmt, hat vorher verglichen, dass sonst alles gleich ist (KARTEN-S 7)
+            if (nurStand) { byte[] neu = Blattdatei.Schreibe(Blattdatei.Lies(File.ReadAllBytes(datei)).MitStand(stand)); File.WriteAllBytes(datei, neu); summe += neu.Length; aus.WriteLine($"{Path.GetFileName(d)}: nur die Prüfzahl"); continue; }
             var uhr = Stopwatch.StartNew(); var b = k.Betrete(d); double laden = uhr.Elapsed.TotalSeconds; if (k.Gelaende is null) { aus.WriteLine($"{Path.GetFileName(d)}: lädt nicht, {string.Join("; ", b.Meldungen.Take(3).Select(m => m.Schluessel))}"); schlecht++; continue; }
-            Etappenblatt blatt; try { blatt = (nurBlicke ? Etappenblaetter.BaueMitLinienAus(k, Blattdatei.Lies(File.ReadAllBytes(datei)), t => aus.WriteLine("   " + t)) : Etappenblaetter.Baue(k, !ohneLinien, t => aus.WriteLine("   " + t))).MitStand(stand); } catch (InvalidDataException e) { aus.WriteLine($"{Path.GetFileName(d)}: KEIN BLATT, {e.Message}"); schlecht++; continue; } byte[] roh = Blattdatei.Schreibe(blatt); File.WriteAllBytes(datei, roh); summe += roh.Length;
+            Etappenblatt blatt; try { blatt = (nurWege ? Etappenblaetter.BaueMitWegen(k, Blattdatei.Lies(File.ReadAllBytes(datei))) : nurBlicke ? Etappenblaetter.BaueMitLinienAus(k, Blattdatei.Lies(File.ReadAllBytes(datei)), t => aus.WriteLine("   " + t)) : Etappenblaetter.Baue(k, !ohneLinien, t => aus.WriteLine("   " + t))).MitStand(stand); } catch (InvalidDataException e) { aus.WriteLine($"{Path.GetFileName(d)}: KEIN BLATT, {e.Message}"); schlecht++; continue; } byte[] roh = Blattdatei.Schreibe(blatt); File.WriteAllBytes(datei, roh); summe += roh.Length;
             var hk = (byte[])blatt.Spalten["haken"]; if (hk.Any(x => x > 4)) aus.WriteLine($"   Haken über 4: {string.Join(", ", hk.Where(x => x > 4).GroupBy(x => x).Select(g => $"{g.Count()} mal {g.Key}"))}");
             aus.WriteLine($"{Path.GetFileName(d)}: {blatt.Routen.Count(r => r.Felder.Length > 1)} Routen, {blatt.Linien.Length} Linien, {blatt.N} von {blatt.KartenN} Feldern, {roh.Length / 1024.0:0} KB, {uhr.Elapsed.TotalSeconds:0.0} s (davon Karte laden {laden:0.0})");
         }

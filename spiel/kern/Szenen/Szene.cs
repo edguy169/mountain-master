@@ -8,18 +8,19 @@ namespace MountainMaster.Kern.Szenen;
 /// <param name="Nr">Nummer in der Frage der Tour, -1 wenn es heute nicht geht. Dann ist der Knopf grau, und <paramref name="Grund"/> sagt warum.</param>
 /// <param name="Was">Was man tut, Schlüssel entscheiden.was_.</param>
 /// <param name="Dauer">So lange dauert dieser Schritt selbst, in Worten. Wie lange es bis oben dauert, steht einmal in <see cref="Szene.BisZiel"/>.</param>
+/// <param name="Eigentlich">Was die anderen oder er selbst dabei wirklich tun, wenn es um „mit den anderen“ oder „ohne sie“ geht (FIX-14, Punkt 25).</param>
 /// <param name="EssenFehlt">Das Essen reicht nicht bis oben, davor warnt die eigene Figur.</param>
 /// <param name="Meinung">Was der eigene Kletterer davon hält.</param>
 /// <param name="Rat">Das täte er von sich aus.</param>
 /// <param name="Ja">Antwort an ein anderes Team, das etwas will (S4.6).</param>
 /// <param name="Hilfe">Geht es um jemanden in Not, was man für ihn tut. <paramref name="Art"/> zählt dann nicht.</param>
-public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null, Nothandlung? Hilfe = null, bool? Ja = null, bool EssenFehlt = false)
+public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null, Nothandlung? Hilfe = null, bool? Ja = null, bool EssenFehlt = false, string? Eigentlich = null)
 {
     public bool Geht => Nr >= 0;
     internal static JsonNode? Lueck(TextRef? t) => t is null || t.Werte.Count == 0 ? null : t.Werte.Count == 1 && t.Werte.TryGetValue("zahl", out string? z) ? z : new JsonObject(t.Werte.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
     internal static TextRef? LiesText(JsonNode? schluessel, JsonNode? werte) => schluessel?.GetValue<string>() is { } d ? werte is JsonObject o ? new TextRef(d, o.ToDictionary(x => x.Key, x => x.Value!.GetValue<string>(), StringComparer.Ordinal)) : werte?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null;
-    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Lueck(Dauer), Meinung, Rat, Grund, (int?)Hilfe, Ja, EssenFehlt);
-    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), LiesText(a[3], a[4]), a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>(), a.Count > 8 && a[8] is { } h ? (Nothandlung)h.GetValue<int>() : null, a.Count > 9 ? a[9]?.GetValue<bool>() : null, a.Count > 10 && a[10]!.GetValue<bool>()); }
+    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Lueck(Dauer), Meinung, Rat, Grund, (int?)Hilfe, Ja, EssenFehlt, Eigentlich);
+    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), LiesText(a[3], a[4]), a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>(), a.Count > 8 && a[8] is { } h ? (Nothandlung)h.GetValue<int>() : null, a.Count > 9 ? a[9]?.GetValue<bool>() : null, a.Count > 10 && a[10]!.GetValue<bool>(), a.Count > 11 ? a[11]?.GetValue<string>() : null); }
 }
 
 /// <summary>

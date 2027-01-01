@@ -96,6 +96,16 @@ public sealed class Vorhersage
         return aus;
     }
 
+    /// <summary>
+    /// Ob es am Gipfel an dem Tag stürmt, so wie es angesagt ist, mit derselben Trefferchance wie beim Wetter (EICHEN-N Punkt 6). Stelle 0 ist heute, das sieht man an der Schneefahne.
+    /// ANNAHME: Liegt die Ansage falsch, nennt sie, was dort in den letzten zwei Wochen an einem anderen Tag war. So ist ein seltener Sturm auch selten angesagt.
+    /// </summary>
+    public bool GipfelsturmAngesagt(string zone, DateOnly heute, int voraus, Wetterquelle quelle, double risikoeinschaetzung, Func<DateOnly, bool> stuermt)
+    {
+        if (voraus <= 0 || voraus > Tage) return stuermt(heute.AddDays(Math.Max(0, voraus))); var (wurf, seite) = Wurf(zone + "|gipfel", Wetter.TagNr(heute), voraus);
+        return stuermt(wurf < Trefferchance(zone, heute.Year, voraus, quelle, risikoeinschaetzung) ? heute.AddDays(voraus) : heute.AddDays(-Math.Min(Wetter.TagNr(heute), 1 + (int)(seite * Tage))));
+    }
+
     private (double, double) Wurf(string zone, int nr, int d)
     {
         if (_wuerfe.TryGetValue((zone, nr, d), out var da)) return da; if (_wuerfe.Count > 5000) _wuerfe.Clear();

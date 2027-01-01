@@ -26,7 +26,13 @@ public sealed partial class Beziehungsthema
     private void VerbindeKennen()
     {
         _taten = NeueAngaben("taten", (Taten t) => t.Schreibe(), Taten.Lies);
-        Auf<FahrtGeplant>(m => BringtJemandMit(m.Fahrt));
+        Auf<FahrtGeplant>(m => { BringtJemandMit(m.Fahrt); WillstDuJemandenMitbringen(m.Fahrt); }); Auf<KommtDazu>(m => { if (IstSpieler(m.Wer)) WillstDuJemandenMitbringen(m.Fahrt); });
+        K.Fragen.BeiAntwort("beziehungen/mitgenommen", (f, wahl) => { if (wahl != 0 || !Lebt(f.Von)) return; if (K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Geplant } t || t.Leute.Count >= D.Seilpartner.Team || !K.Fahrten.Dazu(t, K.Spieler)) { Schreibe(f.Von, TextRef.Von("karriere_beziehungen.kein_platz_mehr", ("wer", Name(f.Von)))); return; } if (t.Leiter != f.Von) LerntKennen(K.Spieler, t.Leiter, Kennenlernort.UeberFreunde); });
+        K.Fragen.BeiAntwort("beziehungen/wen_mitbringen", (f, wahl) =>
+        {
+            var wen = f.Angabe.Split(',').Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray(); if (wahl >= wen.Length || K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Geplant } t || !t.Leute.Contains(K.Spieler)) return; int wer = wen[wahl];
+            if (Lebt(wer) && t.Leute.Count < D.Seilpartner.Team && DarfMit(t, K.Spieler, wer) && Kaeme(wer, K.Spieler, t) && K.Fahrten.Dazu(t, wer)) Schreibe(wer, TextRef.Von("karriere_beziehungen.bringst_mit", ("wer", Name(wer)))); else Schreibe(t.Leiter, TextRef.Von("karriere_beziehungen.darf_nicht_mit", ("leiter", Name(t.Leiter)), ("wer", Name(wer))));
+        });
         K.Fragen.BeiAntwort("beziehungen/mitbringen", (f, wahl) =>
         {
             int freund = int.Parse(f.Angabe, System.Globalization.CultureInfo.InvariantCulture);
@@ -78,7 +84,7 @@ public sealed partial class Beziehungsthema
 
     public Einschaetzung Schaetzt(int wer, int wen, Faehigkeit f)
     {
-        int wert = Wer(wen)[f];
+        int wert = Math.Max(1, (int)Math.Round(K.Leute.MitAlter(wen, f)));      // was er heute noch kann, nicht was er einmal gelernt hat
         if (wer == wen) return new(wert, wert);
         var (mal, zuletzt) = Weiss(wer, wen, (int)f);
         int breit = D.Spanne[mal];
@@ -121,16 +127,43 @@ public sealed partial class Beziehungsthema
             if ((x & Entscheiden.Wesen.Verschlossen) != 0) continue;
             foreach (int freund in Freunde(w, (x & Entscheiden.Wesen.Gesellig) != 0 ? Freundschaft.Freund : Freundschaft.EngerFreund))
             {
-                if (f.Leute.Contains(freund) || IstSpieler(freund) || !K.Leute.KannKlettern(freund) || !K.Fahrten.Frei(freund, f.Abreise, f.Rueckkehr) || !K.Planung.KaemeMit(freund, w, f.Ziel, f.Abreise, f.Rueckkehr).Ja) continue;
+                if (f.Leute.Contains(freund) || !K.Leute.KannKlettern(freund) || !K.Fahrten.Frei(freund, f.Abreise, f.Rueckkehr) || !Kaeme(freund, w, f)) continue;
                 if (IstSpieler(f.Leiter))
                     Fragt("mitbringen", TextRef.Von("karriere_beziehungen.frage_mitbringen", ("wer", Name(w)), ("freund", Name(freund))), new[] { TextRef.Von("karriere_beziehungen.antwort_kann_mit"), TextRef.Von("karriere_beziehungen.antwort_diesmal_nicht") },
                         0, 1, Frist(f.Abreise, 7), w, f.Nr, freund.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
-                // Einen Fremden nimmt er mit, wenn er dem traut, der fragt. Wen er nicht leiden kann, den nicht. ANNAHME
-                else if (Kennt(f.Leiter, freund) ? Sympathie(f.Leiter, freund) >= D.Berg.Grundwert - 10 : Vertrauen(f.Leiter, w) >= D.Berg.Grundwert) K.Fahrten.Dazu(f, freund);
+                else if (DarfMit(f, w, freund))
+                {
+                    // Ist der Freund der Spieler, kommt er nicht einfach mit, er wird gefragt (REDWM 15)
+                    if (IstSpieler(freund)) LaedtEin(f, w); else K.Fahrten.Dazu(f, freund);
+                }
                 return;
             }
         }
     }
+
+    /// <summary>Einen Fremden nimmt der Leiter mit, wenn er dem traut, der fragt. Wen er nicht leiden kann, den nicht. ANNAHME</summary>
+    private bool DarfMit(Fahrt f, int fragt, int freund) => Kennt(f.Leiter, freund) ? Sympathie(f.Leiter, freund) >= D.Berg.Grundwert - 10 : Vertrauen(f.Leiter, fragt) >= D.Berg.Grundwert;
+
+    /// <summary>Käme er mit? Den Spieler fragt man auch, wenn er sonst lieber etwas anderes täte. Nur wer gar nicht kann, wird nicht gefragt.</summary>
+    private bool Kaeme(int wer, int fragt, Fahrt f) => K.Planung.KaemeMit(wer, fragt, f.Ziel, f.Abreise, f.Rueckkehr) is var z && (z.Ja || IstSpieler(wer) && z.Grund is Neingrund.KeineLust or Neingrund.ZuLeicht or Neingrund.KeinGeld or Neingrund.Familie);
+
+    /// <summary>Kommt der Spieler auf eine kleine Tour mit, auf der noch Platz ist, darf auch er fragen, ob jemand mitdarf. Wer die Tour plant, entscheidet. Seine Figur fragt so wie alle anderen.</summary>
+    private void WillstDuJemandenMitbringen(Fahrt f)
+    {
+        int ich = K.Spieler; if (!K.SpielerLebt || f.Leiter == ich || !f.Leute.Contains(ich) || f.Stand != Fahrtstand.Geplant || f.Abreise <= K.Heute || f.Art is not (Fahrtart.Tour or Fahrtart.Klettergarten) || f.Leute.Count < 2 || f.Leute.Count >= D.Seilpartner.Team || K.Fragen.Offen.Any(q => q.Art == "beziehungen/wen_mitbringen" && q.Zahl == f.Nr)) return;
+        var wen = Freunde(ich, Freundschaft.Freund).Where(w => !f.Leute.Contains(w) && K.Leute.KannKlettern(w) && K.Fahrten.Frei(w, f.Abreise, f.Rueckkehr) && Kaeme(w, ich, f)).OrderByDescending(w => Sympathie(ich, w)).ThenBy(w => w).Take(3).ToArray(); if (wen.Length == 0) return;
+        var x = Wesen(ich); bool fragt = (x & Entscheiden.Wesen.Verschlossen) == 0 && ((x & Entscheiden.Wesen.Gesellig) != 0 || Freunde(ich, Freundschaft.EngerFreund).Contains(wen[0]));
+        Fragt("wen_mitbringen", TextRef.Von("karriere_beziehungen.frage_wen_mitbringen", ("leiter", Name(f.Leiter)), ("ziel", K.Regeln.Berge[f.Ziel].Name)), wen.Select(w => TextRef.Von("karriere_beziehungen.antwort_person", ("wer", Name(w)))).Append(TextRef.Von("karriere_beziehungen.antwort_niemanden")).ToArray(), fragt ? 0 : wen.Length, wen.Length, Frist(f.Abreise, 7), 0, f.Nr, string.Join(',', wen), Anhaltegrund.Einladung);
+    }
+
+    /// <summary>Ein Freund fragt den Spieler, ob er auf eine kleine Tour mitkommt, auf der noch Platz ist.</summary>
+    private void LaedtEin(Fahrt f, int wer)
+    {
+        if (f.Abreise <= K.Heute || K.Fragen.Offen.Any(q => q.Art == "beziehungen/mitgenommen" && q.Zahl == f.Nr)) return; bool will = K.Planung.KaemeMit(K.Spieler, wer, f.Ziel, f.Abreise, f.Rueckkehr).Ja;
+        Fragt("mitgenommen", TextRef.Von(f.Leiter == wer ? "karriere_beziehungen.frage_mitgenommen" : "karriere_beziehungen.frage_mitgenommen_mit", ("wer", Name(wer)), ("leiter", Name(f.Leiter)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("ab", Tagwort(f.Abreise)), ("bis", Tagwort(f.Rueckkehr))), new[] { TextRef.Von("karriere_beziehungen.antwort_komme_mit"), TextRef.Von("karriere_beziehungen.antwort_diesmal_nicht") },
+            will ? 0 : 1, 1, Frist(f.Abreise, 7), wer, f.Nr, "", Anhaltegrund.Einladung);
+    }
+    private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
 
     /// <summary>So viele Tage hat er Zeit zum Antworten, aber nie länger als bis zum Tag davor.</summary>
     private DateOnly Frist(DateOnly vor, int tage) { var b = K.Heute.AddDays(tage); if (b >= vor) b = vor.AddDays(-1); return b < K.Heute ? K.Heute : b; }

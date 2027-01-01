@@ -14,14 +14,14 @@ public sealed partial class Ruhmthema
     /// <summary>Fahrten, auf denen jemand schwer verletzt wurde.</summary>
     private readonly SortedSet<int> _drama = new();
     private int _dramaAb;
-    /// <summary>Wer auf einer Fahrt gerettet wurde, die noch nicht in der Chronik steht. Kommt im selben Schritt wie ihr Ende.</summary>
-    private readonly Dictionary<int, RettungAmBerg> _rettung = new();
+    /// <summary>Wer auf einer Fahrt gerettet wurde, die noch nicht in der Chronik steht. Am eigenen Berg kann dazwischen gespeichert werden, und es kann mehrere Rettungen geben (REDWM 8).</summary>
+    private readonly SortedDictionary<int, (int[] Gerettet, int[] Retter)> _rettung = new();
 
     private void VerbindeTouren()
     {
         _dramaAb = R.D.GetProperty("fern").GetProperty("drama_schwere").GetInt32();
         Auf<RouteEroeffnet>(m => { if (!RouteBekannt(m.Ziel, m.Route)) { _neu.TryAdd(m.Route, m); _neuAm.TryAdd(m.Route, m.Tag); } });
-        Auf<FerneTourVorbei>(m => _fern[m.Fahrt.Nr] = m); Auf<RettungAmBerg>(m => _rettung[m.Fahrt.Nr] = m); Auf<FahrtVorbei>(m => _rettung.Remove(m.Fahrt.Nr));
+        Auf<FerneTourVorbei>(m => _fern[m.Fahrt.Nr] = m); Auf<RettungAmBerg>(m => { var (g, r) = _rettung.GetValueOrDefault(m.Fahrt.Nr, (Array.Empty<int>(), Array.Empty<int>())); _rettung[m.Fahrt.Nr] = (g.Union(m.Gerettet).Order().ToArray(), r.Union(m.Retter).Order().ToArray()); }); Auf<FahrtVorbei>(m => _rettung.Remove(m.Fahrt.Nr));
         Auf<Verletzt>(m => { if (m.Schwere >= _dramaAb && K.Fahrten.Laufende(m.Wer) is { Stand: Fahrtstand.AmBerg } f) _drama.Add(f.Nr); });
         // Mit Gipfel kommt zuerst Gipfel, dann VomBergZurueck. Beides ist dieselbe Tour
         Auf<Gipfel>(m => { if (_fertig.Add(m.Fahrt.Nr)) Bekannt(m.Fahrt, m.Ergebnis); });
@@ -37,7 +37,7 @@ public sealed partial class Ruhmthema
     {
         _fern.Remove(f.Nr, out var fern); bool drama = _drama.Remove(f.Nr); if (f.Art == Fahrtart.Klettergarten || W.AngabeZu(f.Ziel) is not { } berg) return;
         string route = e.Route.Length > 0 ? e.Route : f.Route; var tote = f.Leute.Where(w => !K.Bestand.Lebt(w)).ToArray(); bool wertung = e.Wertung is { Leute.Count: > 0 };
-        drama |= tote.Length > 0 || fern?.HochtraegerTot > 0; _rettung.Remove(f.Nr, out var hilfe);
+        drama |= tote.Length > 0 || fern?.HochtraegerTot > 0; (int[] Gerettet, int[] Retter)? hilfe = _rettung.Remove(f.Nr, out var wen) ? wen : null;
         // Wer eine Route geklettert ist, die in der Wand endet, war auf keinem Gipfel, hat sie aber geschafft
         _neu.TryGetValue(route, out var eroeffnet); var durch = e.Oben.Count > 0 ? e.Oben.Order().ToArray() : e.Gipfeltag is null ? Array.Empty<int>() : (eroeffnet is not null && eroeffnet.Leute.Any(f.Leute.Contains) ? eroeffnet.Leute.Where(f.Leute.Contains) : f.Leute.Where(K.Bestand.Lebt)).Order().ToArray();
         bool gipfel = e.Oben.Count > 0; var tag = e.Gipfeltag ?? K.Heute; var bergstand = AmBerg(f.Ziel);
@@ -48,7 +48,7 @@ public sealed partial class Ruhmthema
         bool zuSpaet = gipfel && unbestiegen && _neu.Values.Any(x => x.Ziel == f.Ziel && x.Am < tag && !x.Leute.Any(f.Leute.Contains) && !EndetInDerWand(x.Ziel, x.Route));
         // Beide Teams hielten sich für die Ersten, das bleibt umstritten (P51, P130)
         if (zuSpaet) foreach (int w in durch) foreach (int x in _neu.Values.Where(x => x.Ziel == f.Ziel && x.Am < tag).SelectMany(x => x.Leute).Where(K.Bestand.Lebt).Distinct().Order().ToArray()) if (K.Bestand.Lebt(w) && w != x && K.Beziehungen.Kennt(w, x)) K.Beziehungen.VerliertGegen(w, x, Verlorenart.Umstritten);
-        int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Bestand[w].Kletterer[Faehigkeit.Fels]) >= stelle;
+        int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Leute.Koennen(w, Faehigkeit.Fels, stelle)) >= stelle;
         var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, e.Flaschen, rang, frei, fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
         if (geheim.Length > 0) hoechster = Math.Min(hoechster, berg.Hoehe * .9);       // gesehen hat sie nur jemand weiter unten
 
@@ -72,7 +72,7 @@ public sealed partial class Ruhmthema
         if (route.Length > 0) Suchen(f, route);
     }
 
-    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true };
+    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true } or { OhneGipfel: true };
 
     /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. Bei fernen Touren sagt die Aufstellung, wie viele Hochträger dabei waren. ANNAHME: Ein kleines Team geht in einem Zug.</summary>
     private int Rang(Fahrt f, Bergergebnis e, FerneTourVorbei? fern)

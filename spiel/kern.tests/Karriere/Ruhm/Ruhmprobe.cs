@@ -38,7 +38,7 @@ internal sealed class Ruhmprobe
         public override Reiseweg Reise(int wer, string ziel, DateOnly tag) => new(1, 1, 50, .5);
         public override void RechneBerg(Fahrt f) => Merke(f.BergBis, "zeit/probe", 0, f.Nr);
     }
-    private sealed class Seiten : SeitenPlatzhalter { public override bool FragtSpieler => true; }
+    private sealed class Seiten : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; }
     public sealed class Ohr : Thema { public override string Kennung => "ohr"; public readonly List<Meldung> Alle = new(); protected override void Verbinde() => Auf<Meldung>(Alle.Add); }
 
     public readonly Dictionary<int, Vorsatz?> Traum = new(); public readonly Dictionary<int, Bedeutung> Wichtig = new(); public readonly Dictionary<(int, int), double> Mag = new(); public readonly Dictionary<int, int> Lehrer = new(), Partner = new(); public readonly Dictionary<int, DateOnly[]> Kinder = new(); public readonly Dictionary<int, int[]> Gegner = new();

@@ -27,7 +27,7 @@ public sealed partial class Bergansicht
     private Planlinie MitFussweg(Bergfrage q, Linie l)
     {
         var p = Plan(q, l); var w = Fussweg(q, l); if (w.Length == 0) return p;
-        int zu = Array.FindIndex(w, Klettert); p.Zustieg = zu < 0 ? w.Length : zu; p.Ergaenzt = Enumerable.Range(0, w.Length).Concat(p.Ergaenzt.Select(i => i + w.Length)).ToArray(); p.Felder = w.Concat(p.Felder).ToArray();
+        int zu = Array.FindIndex(w, Klettert); p.Zustieg = zu < 0 ? w.Length : zu; p.Davor = w.Length; p.Ergaenzt = Enumerable.Range(0, w.Length).Concat(p.Ergaenzt.Select(i => i + w.Length)).ToArray(); p.Felder = w.Concat(p.Felder).ToArray();
         return p;
     }
 
@@ -41,7 +41,7 @@ public sealed partial class Bergansicht
     /// <summary>Beim Umplanen am Berg ist der Fußweg schon in der Linie. Er zählt nicht zur Route.</summary>
     private Linie NurRoute(Linie l)
     {
-        int ein = _fest > 0 ? Wandende.Einstieg(G, l.Felder, G.Gipfel.Any(o => G.Orte[o].Feld == l.Ziel)) : 0; if (ein <= 0 || ein >= l.Anzahl - 1) return l;
+        int ein = _fest > 0 ? _kern.Werte.Tourort is { Linie: { Davor: > 0 and var davor } da } && l.Felder.Take(davor).SequenceEqual(da.Felder.Take(davor)) ? davor : Wandende.Einstieg(G, l.Felder, G.Gipfel.Any(o => G.Orte[o].Feld == l.Ziel)) : 0; if (ein <= 0 || ein >= l.Anzahl - 1) return l;
         return Linie.Neu(G, "", Linienart.Gezeichnet, l.Ab(ein), Enumerable.Range(ein, l.Anzahl - ein).Select(l.Ergaenzt).ToArray(), l.Von, auchZurueck: true);
     }
 

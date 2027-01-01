@@ -66,6 +66,14 @@ public sealed class Fragen
     internal void FristVorbei(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) Beantworte(f.Nr, f.OhneAntwort); }
     internal void SpielerIstTot() => _offen.Clear();
 
+    /// <summary>Worum es bei einer Fahrt oder beim Klettern geht, nach der Art der Frage.</summary>
+    private static bool UeberFahrten(string art) => art.StartsWith("planung/", StringComparison.Ordinal) || art.StartsWith("expeditionen/", StringComparison.Ordinal) && art is not ("expeditionen/strafe" or "expeditionen/einlagern")
+        || art is "beziehungen/mitbringen" or "beziehungen/mitgenommen" or "beziehungen/wen_mitbringen" or "beziehungen/mitkommen" or "beziehungen/geld_berg" or "beziehungen/vorschlagen" or "geld/geld_fehlt" or "geld/versicherung" or "geld/verlag" or "leute/neue_route";
+    /// <summary>Er ist tot oder klettert nicht mehr. Was er gefragt hat, hat sich erledigt (REDWM 35).</summary>
+    internal void FragtNichtMehr(int wer, bool nurFahrten = false) { if (wer != 0 && wer != _k.Spieler) foreach (var f in _offen.Values.Where(f => f.Von == wer && (!nurFahrten || UeberFahrten(f.Art))).ToArray()) _offen.Remove(f.Nr); }
+    /// <summary>Der Spieler hört auf. Alles, was noch zu Fahrten offen war, gilt als nicht beantwortet, so wie nach Ablauf der Frist (REDWM 34).</summary>
+    internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art)).ToArray()) Beantworte(f.Nr, f.OhneAntwort); }
+
     internal JsonObject Speichern() => new()
     {
         ["naechste"] = _naechste,

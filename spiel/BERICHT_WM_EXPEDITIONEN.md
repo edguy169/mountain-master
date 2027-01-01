@@ -170,6 +170,121 @@ Was auffällt, alles für das Eichen:
 5. **Ab 1990 scheitert niemand mehr an der Genehmigung.** Auch das habe ich nur gezählt.
 6. **Am Geld scheitert fast nichts**, weil jeder vorher prüft, ob es reicht.
 
+## Warum ab 1990 weniger hinaufkommen
+
+**Ergebnis:** Es liegt an der Auswahl, nicht am Berg. Dieselben Teams kommen 1995 genauso oft hinauf wie 1985, aber ab 1990 fahren sehr viele an wenige Ziele, an denen noch nie jemand oben war und auch keiner hinaufkommt, und die Berge im Pamir und im Tien Shan, an denen vorher viele Erfolg hatten, fallen fast ganz weg.
+
+Gemessen in zwei Welten ohne Spieler (1.000 Leute, Saat 5 und Saat 1), alle Expeditionen auf Berge ab 6.000 m.
+
+### 1. Dieselben Teams 1985 und 1995
+
+Je 500 Mal, gleicher Berg, gleiche Route, Art und Jahreszeit. Von 100 kommen hinauf:
+
+| Berg | 1985 | 1995 |
+|---|---|---|
+| Aconcagua | 35 | 41 |
+| Denali | 32 | 33 |
+| Ama Dablam | 14 | 17 |
+| Mount Everest | 2 | 2 |
+| Nanga Parbat | 0 | 0 |
+| Karl Marx | 46 | 54 |
+| Marble Wall | 70 | 60 |
+| Lenin | 23 | 27 |
+| Gorky | 22 | 21 |
+
+Bei 500 Versuchen sind bis zu 6 Punkte Unterschied Zufall. Everest und Nanga Parbat sagen wenig, weil dort fast keiner hinaufkommt, deshalb kamen vier Berge dazu. Der Marble Wall ist der einzige, an dem es 1995 deutlich weniger sind.
+
+Gegenprobe mit allen Teams der Probe, jedes in beiden Jahren je zweimal gerechnet:
+
+| | im Jahr 1985 | im Jahr 1995 |
+|---|---|---|
+| Die Teams der 1980er | 23 | 24 |
+| Die Teams der 1990er | 11 | 13 |
+
+### 2. Was sich geändert hat
+
+| Von 100 Expeditionen kommen hinauf | 1980er, Saat 5 | 1990er, Saat 5 | 1980er, Saat 1 | 1990er, Saat 1 |
+|---|---|---|---|---|
+| Alle | 18 von 771 Fahrten | 13 von 845 | 28 von 623 | 12 von 822 |
+| Bekannte Route | 23 | 27 | 35 | 25 |
+| Neue Linie an einem bestiegenen Berg | 8 | 4 | 13 | 5 |
+| Berg, auf dem noch niemand war | 7 | 1 | 10 | 1 |
+| Anteil dieser unbestiegenen Berge | 13 % | 41 % | 18 % | 55 % |
+
+In den Spalten steht der Erfolg je 100 Fahrten, in der ersten Zeile dahinter die Zahl der Fahrten.
+
+So viel macht jeder Unterschied für sich, in Punkten von 100. Die Zeilen überschneiden sich, man darf sie nicht zusammenzählen.
+
+| Unterschied | Saat 5, gesamt 5 weniger | Saat 1, gesamt 15 weniger |
+|---|---|---|
+| Welcher Berg | 7,5 weniger | 15,4 weniger |
+| Weg bekannt oder nicht, Berg schon bestiegen oder nicht | 5,5 weniger | 10,1 weniger |
+| Wie schwer die Route ist | 2,8 weniger | 8,2 weniger |
+| Wie viele im Team sind | 1,8 weniger | 3,2 weniger |
+| Jahreszeit | 0,5 weniger | 1,0 weniger |
+| Höhe des Bergs | 0,4 weniger | 1,1 mehr |
+| Allein oder nicht | 0,2 weniger | 0,4 mehr |
+| Art der Expedition | 0,1 mehr | 0,7 mehr |
+| Alter | 0,5 mehr | 0,2 mehr |
+| Können | 1,0 mehr | 0,4 mehr |
+| Wer bezahlt (Firmen kommen dazu) | 1,5 mehr | 1,4 mehr |
+
+- **Allein der Nameless Tower** zieht in den 1990ern 206 von 845 Fahrten an (Saat 1: 269 von 822), vorher 28 und 33. Hinauf kommt nie jemand.
+- **Pamir und Tien Shan:** Am Karl Marx gehen die Fahrten von 107 auf 0 zurück, am Gorky von 59 auf 0, am Marble Wall von 27 auf 8 (Saat 5). Das ist gewollt: Tadschikistan ist nach dem Konzept von 1990 bis 1999 zu, und Kirgistan verlangt ab 1990 eine Genehmigung.
+- **Die Leute sind gleich gut.** Der Beste im Team hat im Schnitt 6,6 und 6,7 im Fels, 6,2 und 6,3 im Eis und in der Höhe. Im Schnitt sind sie 39 und 40 Jahre alt.
+- **Die Teams sind etwas kleiner**, im Schnitt 4,3 und 3,8 Leute. Zu fünft gehen 37 % und dann 16 %.
+- **Woran sie scheitern (Saat 5):** Der Leiter sieht, dass die Zeit nicht reicht (45 %, dann 31 %), die Tage sind um (20 %, dann 33 %), es gibt keinen Plan mit Lagern, sie sehen sich den Berg nur an (5 %, dann 7 %), zu gefährlich (5 %, dann 7 %).
+
+### 3. Der Fehler in der Planung, behoben
+
+**Wer an einem unbestiegenen Berg umgekehrt war, fuhr immer wieder hin, als kenne er den Weg genau.** Und mit ihm alle, die dabei waren. So wurden es von Jahr zu Jahr mehr. Einer war in den 1990ern 46 Mal am selben Berg.
+
+Nach dem Konzept (P222, P225) fährt nur los, wer höchstens 5, 15 oder 30 % des Wegs nicht kennt. Sonst zählen Charakter und Erspartes, Vorsichtige fahren gar nicht extra hin. Drei Stellen fragten danach nicht:
+
+- **Große Projekte.** Jede Linie, an der jemand gescheitert war, galt als bekannt. Behoben.
+- **Der Lebenstraum an einem Berg, auf dem noch niemand war.** Der Weg galt als bekannt. Behoben.
+- **Vorschläge für den Spieler und der Plan B.** Dieselbe unbekannte Linie galt als bekannter Ausweg. Behoben.
+
+Nebenbei behoben:
+
+- Wer sich nicht an sein Traumziel traute, plante gar nichts Großes mehr. Jetzt kommt das nächste Ziel dran, wie in P217.
+- Als höchster Punkt einer Expedition galt das oberste geplante Lager, auch wenn es nie stand. Bei Expeditionen mit dem Spieler stimmt es jetzt. Bei fernen liegt es in einem fremden Teil, das ist Anfrage 96. Es betrifft auch Rekorde.
+
+Wo dasselbe noch passiert: Vereine und der Staat prüfen gar nicht, wie gut sie den Weg kennen, obwohl P231 auch für sie gilt. Das ist offen und macht wenig aus (30 von 350 Fahrten an unbestiegene Berge). Siehe Frage 2.
+
+Die 1990er vor und nach dem Beheben:
+
+| | Saat 5 vorher | Saat 5 nachher | Saat 1 vorher | Saat 1 nachher |
+|---|---|---|---|---|
+| Fahrten | 845 | 752 | 822 | 749 |
+| Davon hinauf, von 100 | 13 | 19 | 12 | 14 |
+| Bekannte Route, von 100 | 27 | 32 | 25 | 23 |
+| Fahrten auf unbestiegene Berge | 350 | 222 | 450 | 338 |
+| Nameless Tower | 206 | 87 | 269 | 149 |
+
+Eine Welt läuft nach einer Änderung ganz anders weiter, ein paar Punkte sind deshalb Zufall.
+
+### 4. Was übrig bleibt
+
+**Die Tage reichen oft nicht.** Wie lange eine Expedition bleibt, geht heute nur nach der Höhe des Bergs. Nach dem Konzept (P98, P172) plant der Leiter die Dauer zuhause mit seinem Team und der Route. In der Tabelle zu P243 braucht ein Team zu viert an einem 7.000er 23 Tage, zu sechst 18. An einem 6.500er bekommen heute auch vier Leute nur rund 14, ohne den Anmarsch. Dieselben Teams mit mehr Tagen:
+
+| Von 100 kommen hinauf | 1980er | 1990er |
+|---|---|---|
+| Tage wie heute | 23 | 13 |
+| Tage nach der Tabelle im Konzept | 33 | 15 |
+| Doppelt so viele Tage | 46 | 25 |
+
+Das erklärt nicht den Rückgang, denn es trifft beide Jahrzehnte. Es drückt aber überall den Erfolg. Ich habe nichts geändert, weil dann in allen Jahrzehnten mehr hinaufkommen. Siehe Frage 3.
+
+**An manchen Wegen kommt nie jemand hinauf, auch nicht mit doppelt so viel Zeit.** Das liegt an den Regeln am Berg oder an der Karte, deshalb Anfrage 95.
+
+| Weg | Versuche mit heutigen Tagen | Oben | Was passiert |
+|---|---|---|---|
+| Nameless Tower, British Route | 928 | 0 | Nach 14 Tagen steht noch kein Lager. Mit 28 Tagen zu gefährlich |
+| Namcha Barwa, Südsüdwestgrat | 336 | 0 | Nach zwei Wochen steht eines von sechs Lagern |
+| Nanga Parbat, Rakhiotflanke | 112 | 0 | 55 Tote |
+| Ama Dablam, mögliche Linie 1 | 208 | 4 | 183 Mal kein Plan mit Lagern |
+
 ## Prüfungen am Ende
 
 Der eine Gesamtlauf ist nicht ganz durchgelaufen, der Rechner hatte zu wenig Speicher. Was danach noch fehlte, lief einzeln nach. Was dabei rot war:
@@ -192,3 +307,6 @@ Zwei Wochen mit 1.000 Leuten dauern 1,0 Sekunden. Nach 50 Jahren sind es mit 400
 ## Fragen
 
 1. **Gehen zu wenige große Expeditionen los?** Heute nimmt fast jeder die selbstständige Art, weil sie billiger ist und er sie sich eher leisten kann. Vorschlag: beim Eichen der Welt mehr Geld in die Vereine geben, dann werden Belagerungen und Hochträger häufiger. Bis dahin so lassen.
+2. **Sollen auch Vereine und der Staat erst erkunden, wenn sie den Weg nicht kennen?** Im Konzept steht es so (P231), gebaut ist es nicht. Vorschlag: ja, aber erst beim Eichen der Welt, weil es wenige Fahrten sind.
+3. **Sollen Expeditionen so lange bleiben, wie der Leiter zuhause ausrechnet?** Heute geht es nur nach der Höhe des Bergs, viele fahren heim, obwohl sie noch gar nicht oben sein konnten. Vorschlag: ja, wie im Konzept (P98, P172), zusammen mit dem Eichen der Welt. Findet der Leiter zuhause schon keinen möglichen Plan, fährt er nicht hin. Dann kommen in allen Jahrzehnten mehr hinauf.
+4. **Soll ein Team nach einer gescheiterten Expedition sofort noch einmal losgehen?** Heute darf es das, wenn Geld, Kalender und Verfassung reichen. Einer war in einem Sommer sieben Mal hintereinander am selben Berg. Vorschlag: War die Zeit um, fahren sie heim und versuchen es frühestens im nächsten Jahr wieder.

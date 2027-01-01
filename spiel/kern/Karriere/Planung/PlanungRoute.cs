@@ -9,7 +9,13 @@ namespace MountainMaster.Kern.Karriere.Planung;
 internal sealed record Routenblick(Fernroute Route, int Stufe, bool Leichtester, bool Bigwall, UInt128 Mag, UInt128 Reiz);
 
 /// <summary>Was jemand kann, einmal nachgesehen für die Dauer einer Entscheidung.</summary>
-internal readonly record struct Kraft(double Fels, double Eis, double Hoehe);
+internal readonly record struct Kraft(double Fels, double Eis, double Hoehe, double FelsLeicht, double EisLeicht)
+{
+    /// <summary>Alter und bleibende Schäden zählen erst ab Wert 5 (§ 10.6).</summary>
+    private const int Steil = 5; public const double Leicht = Steil - 1;
+    public double FelsFuer(int schwer) => schwer < Steil ? FelsLeicht : Fels;
+    public double EisFuer(int schwer) => schwer < Steil ? EisLeicht : Eis;
+}
 
 /// <summary>Eine Route, die für ihn infrage kommt.</summary>
 internal sealed record Routenwahl(Bergblick Berg, Routenblick Blick, double Luft, double Gefahr, double Gefallen, double Unbekannt, int Schritte, Zielgroesse Groesse, bool Winter, bool Allein) { public string Route => Blick.Route.Id; }
@@ -49,8 +55,8 @@ public sealed partial class Planungsthema
     private Routenblick? Route(string ziel, string route) => route.Length == 0 ? null : Routen(ziel).FirstOrDefault(r => r.Route.Id == route);
     private Routenblick? LeichtesteRoute(string ziel) => Routen(ziel).FirstOrDefault(r => r.Leichtester);
 
-    private Kraft Kraefte(int wer) => new(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis), K.Leute.Koennen(wer, Faehigkeit.Hoehe));
-    private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.Fels - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.Eis - r.Eis); return l; }
+    private Kraft Kraefte(int wer) => new(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis), K.Leute.Koennen(wer, Faehigkeit.Hoehe), K.Leute.Koennen(wer, Faehigkeit.Fels, Kraft.Leicht), K.Leute.Koennen(wer, Faehigkeit.Eis, Kraft.Leicht));
+    private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.FelsFuer(r.Fels) - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.EisFuer(r.Eis) - r.Eis); return l; }
     private double Luft(int wer, Fernroute r) => Luft(Kraefte(wer), r);
     /// <summary>Auf hohen Bergen zählt auch, ob er die Höhe verträgt.</summary>
     private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), k.Hoehe - R.HoeheBraucht(b.Hoehe)) : Luft(k, r);
@@ -85,9 +91,11 @@ public sealed partial class Planungsthema
             if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is not { } x || best is not null && x.Gefallen <= best.Gefallen) continue; double offen = r.Route.Bekannt ? 0 : Unbekannt(wer, w, b, r.Route); if (offen > R.Grau(w) && !auchUnbekannt) continue; best = x with { Unbekannt = offen };
         }
         // An einem Berg, auf dem noch niemand war, gibt es keine bekannte Route. Dann nimmt er die leichteste Linie, die man von unten sieht
-        if (best is null && !neu && !K.Ruhm.SchonGeschafft(berg) && Routen(berg).All(r => !r.Route.Bekannt)) foreach (var r in Routen(berg).OrderBy(r => r.Stufe).Take(5)) if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is { } x && (best is null || x.Gefallen > best.Gefallen)) best = x;
+        if (best is null && !neu && !K.Ruhm.SchonGeschafft(berg) && Routen(berg).All(r => !r.Route.Bekannt)) foreach (var r in Routen(berg).OrderBy(r => r.Stufe).Take(5)) if (Bewerte(sinn, b, r, gewicht, winter, allein, ab) is { } x && (best is null || x.Gefallen > best.Gefallen)) best = x with { Unbekannt = Unbekannt(wer, w, b, r.Route) };
         return best;
     }
+    /// <summary>Einen Plan B hat, wer am selben Berg eine Route gut genug kennt (P225). Wo noch niemand oben war, ist das nur eine Linie, über die er genug weiß.</summary>
+    private Routenwahl? PlanB(int wer, string berg, UInt128 w) => BesteRoute(wer, berg, Zielgewicht.Normal) is { } x && x.Unbekannt <= R.Grau(w) ? x : null;
 
     public IReadOnlyList<string> Routen(int wer, string ziel)
     {
@@ -188,7 +196,7 @@ public sealed partial class Planungsthema
     private void WerBleibtDort(Fahrt f) { foreach (int w in f.Leute) if (w != K.Spieler && !f.Geblieben.Contains(w) && _kopf.TryGetValue(w, out var k) && BleibtGern(w, k, f.Ziel)) Bleibe(f, w); }
     private bool BleibtGern(int wer, Denkstand k, string ziel)
     {
-        if (!K.Bestand.Lebt(wer) || R.HeimMitVerfassung(K.Leute.Verfassung(wer)) || !K.Leute.KannKlettern(wer) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv || ImKader(wer) || K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0 || !Karriere.Geld.Berufe.OhneDienst(K.Geld.Beruf(wer)) || Bedeutung(wer) == Karriere.Bedeutung.Hobby) return false;
+        if (!K.Bestand.Lebt(wer) || R.HeimMitVerfassung(K.Leute.Verfassung(wer)) || !K.Leute.KannKlettern(wer) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv || !K.Ruhm.PlantNochNeues(wer) || ImKader(wer) || K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0 || !Karriere.Geld.Berufe.OhneDienst(K.Geld.Beruf(wer)) || Bedeutung(wer) == Karriere.Bedeutung.Hobby) return false;
         var hier = R.Berg(ziel).Info; if (hier.Laender.Contains(Landname(wer))) return false;
         // Ohne ein Ziel in der Gegend gibt es dort nichts zu tun, und das Geld muss für einen Monat und die Heimreise reichen
         double leben = R.UnterwegsImMonat(hier.Laender[0], K.Heute.Year); if (K.Geld.Konto(wer) - Zurueckgelegt(wer) < leben + K.Zeit.Reise(wer, ziel, K.Heute).Kosten / 2.0) return false;
@@ -199,7 +207,7 @@ public sealed partial class Planungsthema
 
     private (Routenwahl Wahl, DateOnly Ab, int Tage, int Kosten)? NaechstesDort(int wer, Denkstand k, Fahrt f, bool gescheitert)
     {
-        double v = K.Leute.Verfassung(wer); if (R.HeimMitVerfassung(v) || !K.Leute.KannKlettern(wer) || K.Beziehungen.Kinder(wer) > 0 && Bedeutung(wer) != Karriere.Bedeutung.Lebensinhalt) return null; var w = Wesen(wer); var kraft = Kraefte(wer); var sinn = Sieht(wer, k, w, kraft); var hier = R.Berg(f.Ziel); var ab = f.Rueckkehr; Routenwahl? best = null;
+        double v = K.Leute.Verfassung(wer); if (R.HeimMitVerfassung(v) || !K.Leute.KannKlettern(wer) || !K.Ruhm.PlantNochNeues(wer) || K.Beziehungen.Kinder(wer) > 0 && Bedeutung(wer) != Karriere.Bedeutung.Lebensinhalt) return null; var w = Wesen(wer); var kraft = Kraefte(wer); var sinn = Sieht(wer, k, w, kraft); var hier = R.Berg(f.Ziel); var ab = f.Rueckkehr; Routenwahl? best = null;
         // Hat es nicht geklappt, überlegt er zuerst, ob er es an derselben Linie noch einmal versucht (P225). Ob die Tage reichen, sagt unten der Kalender
         bool nochmal = gescheitert && Route(f.Ziel, f.Route) is { } alt && NochEinVersuch(wer, f.Ziel, f.Route, 99, Tourtage(f.Ziel, alt.Route), 1) == Versuchsantwort.Ja; var gewicht = v >= 60 ? Zielgewicht.Normal : Zielgewicht.Gross;
         foreach (var b in MitBlatt)
@@ -218,11 +226,11 @@ public sealed partial class Planungsthema
         if (wer == 0) wer = f.Leiter; string ziel = x.Berg.Id; var reise = K.Zeit.Reise(wer, ziel, ab); var team = f.Leute.Where(l => l == wer || K.Bestand.Lebt(l) && !SelbstDran(l) && K.Fahrten.Frei(l, ab, ab.AddDays(tage + 2 * reise.TageHin + 2)) && !R.HeimMitVerfassung(K.Leute.Verfassung(l)) && WasSagtEr(l, wer, ziel, x.Route, ab, ab.AddDays(tage + reise.TageZurueck), Art(x.Berg), f.Leute.Count, false).Ja).ToList();
         if (team.Count < 2 && !x.Allein) return null; if (K.Fahrten.Plane(new Fahrtplan(Kennung, Art(x.Berg), ziel, x.Route, wer, team, ab, tage), schonDort: true).Fahrt is not { } neu) return null; if (K.Expeditionen.VonHierAus(f.Nr, wer, ziel, ab) is var wie && wie != Weiterweg.Nein) K.Expeditionen.GehtWeiter(f.Nr, neu.Nr, wie); if (neu.Stand != Fahrtstand.Geplant) return null; Notiere(neu, 0, x.Groesse >= Zielgroesse.Gross ? Vorhabenart.Projekt : Vorhabenart.Tour);
         // Jeder hat die Rückfahrt schon bezahlt und zahlt beim nächsten Aufbruch wieder hin und zurück. Beides fällt weg, dafür kommt die kurze Strecke dazu
-        foreach (int l in team) SpartDieHeimreise(l, f, ziel, ab); Melde(new ZiehtWeiter(f, neu)); return neu;
+        foreach (int l in team) SpartDieHeimreise(l, f, neu.Nr, ziel, ab); Melde(new ZiehtWeiter(f, neu)); return neu;
     }
-    private void SpartDieHeimreise(int wer, Fahrt von, string ziel, DateOnly ab)
+    private void SpartDieHeimreise(int wer, Fahrt von, int neu, string ziel, DateOnly ab)
     {
-        var weiter = K.Zeit.Weiterreise(von.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0, gespart = (K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten + K.Zeit.Reise(wer, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.Bekomme(wer, gespart, Einnahme.Zurueck); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
+        var weiter = K.Zeit.Weiterreise(von.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0, gespart = (K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten + K.Zeit.Reise(wer, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.SpartHeimreise(neu, wer, gespart); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
     }
 
     // ---- Besseres Angebot (P227) ------------------------------------------------------------------------------------------------------------------

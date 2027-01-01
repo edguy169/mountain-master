@@ -111,7 +111,7 @@ public static class LeuteFundeTests
         foreach (var teil in Enum.GetValues<Rueckblickteil>()) Ist.Wahr(z.Any(x => x.Teil == teil), "es fehlt " + teil);
         k.Rueckblick.Gelesen(); Weltprobe.Laufe(k, T(1963, 2, 20)); var neu = Weltprobe.NachDemLaden(k); Ist.Wahr(neu.Rueckblick.Zeilen.Count == k.Rueckblick.Zeilen.Count, "auch nach dem Laden");
     }
-    private sealed class Fragt : SeitenPlatzhalter { public override bool FragtSpieler => true; }
+    private sealed class Fragt : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; }
 
     // ---- Stellen, die bisher keine Prüfung bemerkt hat (Punkt 5) ---------------------------------------------------------------------------------------
 

@@ -22,11 +22,12 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Alle Dateien sind da, und es gibt mindestens ein Gebiet.</summary>
     public bool Bereit => _ziele is { Gebiete.Count: > 0 };
 
+    public void NichtBereit() => _ziele = null;
     public void Bereite()
     {
         _kopf.Bereite(); _ziele = null; _kern.Formate.JahreFrueher = () => JahreFrueher;
         if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
-        _ziele = new Reiseziele(_kern.Wurzel, d); LiesAbenteuerziele();
+        _ziele = new Reiseziele(_kern.Wurzel, d, _kern.Bericht); LiesAbenteuerziele();
         // Einmal mit eigenem Würfel und eigener Kartei durchgespielt, dann steht die erste Tour nach dem Klick sofort da
         if (Bereit) _ = Teams.Gewuerfelt(_kern.Anlage, new Kartei(), new Zufall(1), Anspruch.Aus(6, 4, 3000), 1, 1975);
     }
@@ -61,7 +62,13 @@ public sealed partial class Spielwerte : ISeitenwerte
     // ---- Leute ------------------------------------------------------------------------------------------------------------
 
     private Kletterer K(int nummer) => _kern.Kartei[nummer];
-    private DateOnly Anfang => IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new(_z.Jahr, _z.Monat, 1);
+    /// <summary>Überall derselbe Weg für Namen: der Vorname, und wenn auf dieser Tour noch jemand so heißt, der ganze (FIX-14, Fund 50).</summary>
+    private string Rufname(int nummer)
+    {
+        if (_kern.Kartei.Finde(nummer) is not { } k) return ""; IEnumerable<int> kreis = _t.Leute; if (_kern.Expedition is { } x) kreis = kreis.Concat(x.Leute.Select(l => l.Nummer)); if (_kern.Bergtour is { } t) kreis = kreis.Concat(t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer)).Concat(t.Verlauf.Teilnehmer.Select(l => l.Kletterer)); if (_kern.Abenteuer is { } a) kreis = kreis.Concat(a.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer));
+        foreach (int n in kreis) if (n != nummer && _kern.Kartei.Finde(n)?.Vorname == k.Vorname) return k.Name; return k.Vorname;
+    }
+    private DateOnly Anfang => Kw is { } kw ? kw.Heute : IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new DateOnly(_z.Jahr, _z.Monat, 1).AddDays(_z.Anweg);
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 
     /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>
@@ -71,25 +78,38 @@ public sealed partial class Spielwerte : ISeitenwerte
         ["Bozen"] = "seite.ort_bozen", ["Krakau"] = "seite.ort_krakau", ["Warschau"] = "seite.ort_warschau", ["Prag"] = "seite.ort_prag", ["Brünn"] = "seite.ort_bruenn", ["Moskau"] = "seite.ort_moskau", ["Peking"] = "seite.ort_peking",
         ["Tiflis"] = "seite.ort_tiflis", ["Kapstadt"] = "seite.ort_kapstadt", ["Tokio"] = "seite.ort_tokio", ["Frunse"] = "seite.ort_frunse",
     };
-    private string Ortsname(string ort) => Staedte.TryGetValue(ort, out var s) ? T(s) : _kern.Anlage.OrtsName(ort);
+    private string Ortsname(string ort) => Ortsname(_kern, ort);
+    /// <summary>Ein Wohnort in der Sprache des Spielers.</summary>
+    internal static string Ortsname(Spielkern kern, string ort) => Staedte.TryGetValue(ort, out var s) ? kern.Texte.Hole(s) : kern.Anlage.OrtsName(ort);
 
     private const int LetztesGeteiltesJahr = 1990;
     /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>
     private string Landname(string land, string ort) => land != "GERMAN" || _z.Jahr > LetztesGeteiltesJahr ? T(Bezeichnungen.Laender[land]) : T(ort == "Dresden" || ort.Contains("SAXON_SWITZERLAND", StringComparison.Ordinal) ? "seite.land_ddr" : "seite.land_brd");
 
-    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute.AddYears(-JahreFrueher), koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), k.Nummer);
+    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute.AddYears(-JahreFrueher), koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), Zustandsbild.Farbe(koerper, koerper is not null && _kern.Verschollene.Verschwunden.Any(v => v.Nummer == k.Nummer)));
     private static readonly int[] Tagestufen = { 0, 2, 5, 10, 18, 30, 45, 60, 80 };
     /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
     private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
-    private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft ? _kern.Koerper(nummer) : null) : new JsonObject();
-    private JsonArray Faehigkeitsliste(Kletterer k) => Liste(Enum.GetValues<Faehigkeit>().Select(f => new JsonObject { ["name"] = T(Bezeichnungen.Schluessel(f)), ["wert"] = k[f].ToString() }));
+    private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft || _t.Bericht is not null ? _kern.Koerper(nummer) : null) : new JsonObject();
+    /// <summary>Ein Wert, wie er am Berg zählt. Senkt ihn das Alter, steht gleich der niedrigere da, bei Fels und Eis nur für steile Wände, und nur wenn er so etwas überhaupt klettert.</summary>
+    private string Koennenswert(Faehigkeit f, int wert, int alter, IReadOnlyList<Dauerschaden> verschleiss)
+    {
+        bool steil = f is Faehigkeit.Fels or Faehigkeit.Eis; double noch = Math.Round(_kern.Koerperregeln.MitAlter(wert, f, alter, verschleiss), 1); if (noch >= wert) return wert.ToString(); string kleiner = Fmt.Zahl(noch, 1);
+        return steil ? T("seite.talent_wert_steil", ("wert", wert), ("steil", kleiner)) : kleiner;
+    }
+    /// <summary>Knie und Rücken, leicht oder mittel, in einer Zeile.</summary>
+    private string Verschleisstext(IReadOnlyList<Dauerschaden> l) => l.Count == 0 ? T("seite.talent_verschleiss_nichts") : string.Join(", ", l.Select(d => T("seite.verschleiss_" + d.Art.ToString().ToLowerInvariant() + (d.Stufe == Stufe.Leicht ? "_leicht" : "_mittel"))));
+    private JsonArray Faehigkeitsliste(Kletterer k) => Liste(Enum.GetValues<Faehigkeit>().Select(f => new JsonObject { ["name"] = T(Bezeichnungen.Schluessel(f)), ["wert"] = Koennenswert(f, k[f], k.Alter(Heute), k.Verschleiss) }));
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------
 
     /// <summary>Erst wer wirklich eine Tour anfängt, bekommt Leute. Beim Start soll nichts gewürfelt werden.</summary>
     private void Sicher() { if (_z.Teams.Count == 0) NeueTour(); }
 
-    public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t) }; }
+    public object Gewaehltes() => JsonSerializer.Serialize(_z);
+    public void Zurueck(object vorher) { if (!_t.Laeuft && JsonSerializer.Deserialize<Zustand>((string)vorher) is { } z && z.Teams.SelectMany(t => t.Leute.Concat(t.Geparkt)).All(n => _kern.Kartei.Finde(n) is not null)) _z = z; }
+
+    public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t), ["karriere_endgueltig"] = KarriereEndgueltig }; }
 
     /// <summary>Kommt ganz zuletzt, Leute, Welt und Tour hat der Kern dann schon geladen.</summary>
     public void Uebernehme(JsonObject stand)
@@ -97,8 +117,10 @@ public sealed partial class Spielwerte : ISeitenwerte
         var (z, t, n) = (_z, _t, _neu);
         try
         {
-            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge();
+            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge(); KarriereEndgueltig = stand["karriere_endgueltig"]?.GetValue<bool>() ?? false; if (FuerKarriere) { if (_z.Neu is { } f) _neu = Entwurf(f); return; }
             if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
+            // Solange man die Figur einer Kindheit erst anlegt, ist noch niemand im Team (FIX-14, Punkt 70)
+            if (_z.Kindheit.Length > 0 && Kind is null && _z.Neu is { } wird && _z.Teams.All(x => x.Leute.Count == 0)) { _kern.Ansicht.Vergiss(); _neu = Entwurf(wird); Heimat(); Aussehen(); Talent(); Charakter(); return; }
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
             if (_z.Gebiet.Length == 0 && InKindheit) { _kern.Ansicht.Vergiss(); if (_z.Neu is { } j) _neu = Entwurf(j); Kindheitsseite(); return; }
             _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
@@ -124,12 +146,12 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Alles auf Anfang. Wer von der letzten Tour noch lebt, bleibt im Team, ausgeruht und gesund (Annahme, im Bericht S6).</summary>
     public void NeueTour()
     {
-        if (!Bereit) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
-        _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
+        if (!Bereit || InKarriere) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
+        _kern.RaeumeTourAb(); _kern.NeueWelt(bleiben); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
         if (danach && bleiben.Contains(ich))
         {
             foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
-            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, AufZeit = alt.AufZeit, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, AufZeit = alt.AufZeit, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, Flaschenplan = alt.Flaschenplan, Losgehzeit = alt.Losgehzeit, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
             return;
         }
         _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand() } };

@@ -52,13 +52,22 @@ public static class Ereignisprobe
         while (k.Heute < ende) try { Tag(); } catch (Exception e) when (e is not PruefungFehlt) { aus.WriteLine($"{k.Heute}: " + e); throw; }
         void Tag()
         {
+            if (Star > 0 && k.SpielerLebt) { var n = Innen.Rufe(k.Ruhm, "Aktuell", k.Spieler)!; foreach (string f in new[] { "Ruhm", "Ruhmeswerk" }) Innen.Setze(n, f, Star / 5.0); foreach (string f in new[] { "Ansehen", "Lebenswerk" }) Innen.Setze(n, f, (double)Star); }
             var v = k.Weiter(1); m.Schau(v.Halte);
             if (!k.SpielerLebt) { if (k.Heute < ende) { k = Weiterspielen.MitNeuem(k.Kern, NeuerKletterer.Gewuerfelt(k.Kern.Anlage, k.Kern.Kartei, k.Kern.Wuerfel, k.Heute.Year).Fertig(k.Kern.Kartei, k.Kern.Wuerfel)); Richte(k, z); m.Horche(k); figuren++; } return; }
-            foreach (var f in k.Fragen.Offen.ToArray()) if (k.SpielerLebt && k.Fragen.Finde(f.Nr) is not null) { Pruefe(k, f); m.Beantworte(f, z); }
+            foreach (var f in k.Fragen.Offen.ToArray()) if (k.SpielerLebt && k.Fragen.Finde(f.Nr) is not null) { Pruefe(k, f); if (Star > 0 && f.Art is "geld/vertrag" or "geld/verlaengern" or "geld/auftritt") { k.Fragen.Beantworte(f.Nr, 0); continue; } m.Beantworte(f, z); }
             if (k.SpielerLebt && k.Lage == Lebenslage.Zuhause && z.Next(10) == 0) Druecke(k, z); m.Schau();
-            if (k.Heute.Year != jahr) { jahr = k.Heute.Year; Speichere(); aus.WriteLine($"{jahr}: {uhr.Elapsed.TotalSeconds:0} s, Figur {figuren}, {k.Bestand.Alter(k.Spieler)} Jahre, Konto {k.Geld.Konto(k.Spieler)}, {m.Alles.Count} Texte"); aus.Flush(); }
+            if (k.Heute.Year != jahr) { jahr = k.Heute.Year; Speichere(); aus.WriteLine($"{jahr}: {uhr.Elapsed.TotalSeconds:0} s, Figur {figuren}, {k.Bestand.Alter(k.Spieler)} Jahre, Konto {k.Geld.Konto(k.Spieler)}, {m.Alles.Count} Texte, {Firmenstand(k)}"); aus.Flush(); }
         }
         Speichere(); return; void Speichere() { if (nach.Length > 0) File.WriteAllText(nach, m.Als().ToJsonString(new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping })); }
+    }
+    /// <summary>So viel Ansehen hat der Spieler immer, 0 heißt, so viel er sich verdient. Damit lässt sich ein ganzes Leben als Star ansehen. Verträge mit Firmen nimmt er an und hält er ein.</summary>
+    internal static int Star = int.TryParse(Environment.GetEnvironmentVariable("MM_STAR"), out int star) ? star : 0;
+    /// <summary>Wie bekannt der Spieler ist, bei welcher Firma er steht und was die zählen, die gerade eine haben.</summary>
+    private static string Firmenstand(Karrierewelt k)
+    {
+        if (!k.SpielerLebt) return "tot"; int ich = k.Spieler; string Hat(int w) => string.Join("+", k.Geld.Vertraege(w).Where(v => v.Art == Geberart.Firma).Select(v => $"{v.Geber} bis {v.Bis?.Year}")); bool Passt(string id) => (bool)Innen.Rufe(k.Geld, "PasstZurFirma", ich, ((Kern.Karriere.Geld.Geldthema)k.Geld).R.Geber.Single(g => g.Id == id))!; var drin = k.Bestand.Lebende.Where(p => p.Nummer != ich && Hat(p.Nummer).Length > 0).Select(p => $"{k.Ruhm.Ansehen(p.Nummer):0}/{k.Ruhm.Ruhm(p.Nummer):0} {Hat(p.Nummer)}");
+        return $"Ansehen {k.Ruhm.Ansehen(ich):0}, Ruhm {k.Ruhm.Ruhm(ich):0}, Platz {1 + k.Bestand.Lebende.Count(p => k.Ruhm.Ansehen(p.Nummer) > k.Ruhm.Ansehen(ich))}, Firma [{Hat(ich)}]{(Passt("firma_04") ? "" : " war nie in Schnee und Eis")}, andere [{string.Join("; ", drin)}]";
     }
     /// <summary>Zehn verschiedene Leben: ein gewöhnliches, gerade 18 mit Abitur, 17 in der Lehre, ein Profi im Zelt, verheiratet und häuslich, eine Frau mit Mann, ein Star, ein Leiter mit Schützling, ein Paar von Kletterern, jemand mit 45.</summary>
     internal static Karrierewelt Anfang(int saat, int leute)

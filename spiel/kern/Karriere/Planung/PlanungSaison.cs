@@ -35,7 +35,7 @@ public sealed partial class Planungsthema
 
     private void Nachdenken(int wer)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || K.Ruhm.Stand(wer) == Karrierestand.Rente || K.Bestand.Alter(wer) < 18) return;
+        if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || !K.Ruhm.PlantNochNeues(wer) || K.Bestand.Alter(wer) < 18) return;
         // Verletzt oder krank: auskurieren, danach wird neu geplant
         if (K.Leute.KrankBis(wer) is { } krank) { DenktNach(wer, Math.Clamp(Tag(krank) - HeuteNr + 1, 1, R.NeuNachdenken)); return; } if (K.Fahrten.Laufende(wer) is not null) return; if (K.Beziehungen.Babypause(wer) is { } pause && pause > K.Heute) { DenktNach(wer, Math.Clamp(Tag(pause) - HeuteNr, 1, R.NeuNachdenken)); return; }
         var w = Wesen(wer); var kraft = Kraefte(wer); if (k.Traum is null && !k.Aufgegeben) NeuerTraum(wer, k); ErneuereKleine(wer, k, w); SucheLinien(wer, k, w, kraft);
@@ -114,13 +114,21 @@ public sealed partial class Planungsthema
         {
             foreach (var x in Traumrouten(wer, k, t, z, w).Take(4))
             {
-                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum)) return; if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
+                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum, out bool erkundet)) { if (erkundet) return; continue; } if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
             }
             // Das Können passt, das Geld oder die Zeit nicht: Wem es wichtig genug ist, der sucht sich einen anderen Beruf (P228)
             if ((fehlt & (Fehlt.Geld | Fehlt.Zeit)) != 0 && HeuteNr - k.GefragtAm > 365) { k.GefragtAm = HeuteNr; K.Geld.BerufVerbautTour(wer, (fehlt & Fehlt.Geld) == 0); }
         }
-        if (K.Ruhm.Stand(wer) != Karrierestand.Aktiv) return; int mal = 0; foreach (var x in Projekte(wer, k, w)) { if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { if (k.Sucht.Length == 0) Suche(wer, k, x.Berg.Id); continue; } if (Nimm(wer, k, x, Vorhabenart.Projekt, out _) || ++mal >= 6) return; }
+        if (K.Ruhm.Stand(wer) != Karrierestand.Aktiv) return; int mal = 0; foreach (var x in Projekte(wer, k, w))
+        {
+            if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { if (k.Sucht.Length == 0) Suche(wer, k, x.Berg.Id); continue; }
+            if (!TrautSichHin(wer, k, w, x, out bool erkundet)) { if (erkundet || ++mal >= 6) return; continue; }
+            if (Nimm(wer, k, x, Vorhabenart.Projekt, out _) || ++mal >= 6) return;
+        }
     }
+
+    /// <summary>Eine Linie, an der er schon einmal umgekehrt ist, steht auf seiner Merkliste, auch wenn er kaum etwas davon gesehen hat. Deshalb gilt P222 auch bei Projekten. ANNAHME: Wie weit er kam, zählt noch nicht, denn der höchste Punkt ferner Expeditionen stimmt noch nicht (Anfrage 96).</summary>
+    private bool TrautSichHin(int wer, Denkstand k, UInt128 w, Routenwahl x, out bool erkundet) => Vorbereitet(wer, k, w, x.Blick.Route.Bekannt ? x : x with { Unbekannt = Unbekannt(wer, w, x.Berg, x.Blick.Route) }, Zielgewicht.Gross, out erkundet);
 
     /// <summary>Wer etwas Großes will und es nicht leiten kann, schreibt die an, die dorthin fahren (P235, P241). Dafür muss er sie nicht kennen.</summary>
     private void Suche(int wer, Denkstand k, string ziel) { if (k.Sucht == ziel) return; if (k.Sucht.Length > 0) Streiche(_sucht, k.Sucht, wer); k.Sucht = ziel; if (ziel.Length > 0) Trage(_sucht, ziel, wer); }
@@ -141,12 +149,12 @@ public sealed partial class Planungsthema
     }
 
     /// <summary>
-    /// Weiß er genug über die Linie (P225, P231)? Wenn nicht, fährt er erst zum Erkunden hin, falls sich das lohnt. Sonst entscheidet, wie viel er riskiert, ob er es trotzdem gleich versucht. Eine Erkundung ist eine gewöhnliche Tour am selben Berg, von der man die Wand sieht.
+    /// Weiß er genug über die Linie (P225, P231)? Wenn nicht, fährt er erst zum Erkunden hin, falls sich das lohnt. Sonst entscheidet, wie viel er riskiert, ob er es trotzdem gleich versucht. Traut er sich nicht, kommt das nächste Ziel dran. Eine Erkundung ist eine gewöhnliche Tour am selben Berg, von der man die Wand sieht.
     /// </summary>
-    private bool Vorbereitet(int wer, Denkstand k, UInt128 w, Routenwahl x, Zielgewicht gewicht)
+    private bool Vorbereitet(int wer, Denkstand k, UInt128 w, Routenwahl x, Zielgewicht gewicht, out bool erkundet)
     {
-        if (x.Unbekannt <= R.Grau(w)) return true; var bekannt = BesteRoute(wer, x.Berg.Id, Zielgewicht.Normal); int leute = Soll(x.Berg), tage = Bergtage(x.Berg.Id, x.Route); var ab = K.Heute.AddMonths(6); double kosten = Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, tage);
-        if (bekannt is not null && R.Budget(kosten, Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, Bergtage(x.Berg.Id, bekannt.Route)), false).Erkunden && Nimm(wer, k, bekannt, Vorhabenart.Erkundung, out _)) return false; return R.FaehrtHin(kosten, Math.Max(0, K.Geld.Konto(wer)), gewicht, w, bekannt is not null, K.Zeit.IstHausberg(wer, x.Berg.Id));
+        erkundet = false; if (x.Unbekannt <= R.Grau(w)) return true; var bekannt = PlanB(wer, x.Berg.Id, w); int leute = Soll(x.Berg), tage = Bergtage(x.Berg.Id, x.Route); var ab = K.Heute.AddMonths(6); double kosten = Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, tage);
+        if (bekannt is not null && R.Budget(kosten, Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, Bergtage(x.Berg.Id, bekannt.Route)), false).Erkunden && Nimm(wer, k, bekannt, Vorhabenart.Erkundung, out _)) { erkundet = true; return false; } return R.FaehrtHin(kosten, Math.Max(0, K.Geld.Konto(wer)), gewicht, w, bekannt is not null, K.Zeit.IstHausberg(wer, x.Berg.Id));
     }
     private int Soll(Bergblick b) => b.Expedition ? R.ExpeditionLeute : R.TourLeute;
 

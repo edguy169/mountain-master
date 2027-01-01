@@ -13,6 +13,7 @@ public abstract class BergplanSeite : WerteSeite
             new("leiste", Typ.Objekt, "wie auf den Seiten der Tour, leer vor der Tour"),
             new("laedt", Typ.Wahrheit, "ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer"),
             new("kaputt", Typ.Wahrheit, "ja, wenn sich die Karte nicht laden ließ"),
+            new("karriere", Typ.Wahrheit, "ja im World Mode, dann gehört die Seite zur Planung und nicht zur einzelnen Tour"),
             new("titel", Typ.Text, "Name des Bergs"),
             new("name", Typ.Text, "Vorname der eigenen Figur"),
             new("gesicht", Typ.Objekt, "ihr Kopf"),
@@ -32,6 +33,7 @@ public abstract class BergplanSeite : WerteSeite
         o["leiste"] = W.TourLaeuft ? W.Leiste(Name) : new JsonObject();
         o["laedt"] = q is not null && !offen && !A.Kaputt;
         o["kaputt"] = q is null || A.Kaputt;
+        o["karriere"] = Kern.Karrierewelt is not null;
         o["titel"] = q?.Berg ?? "";
         o["name"] = q?.Name ?? "";
         o["gesicht"] = W.EigenerKopf();
@@ -51,24 +53,25 @@ public sealed class RouteSeite : BergplanSeite
         new Angabe("routen", Typ.Liste, "je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an"),
         new Angabe("angaben", Typ.Liste, "zur gewählten Route, je name, wert und art"),
         new Angabe("planen", Typ.Text, "Beschriftung des Knopfs, leer wenn man hier nichts wählen kann"),
-        new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"))
+        new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"),
+        new Angabe("meldung", Typ.Text, "fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)"))
     {
         Auswahl("waehlen", "Eine Route in der Liste, noch einmal hebt es auf (Antwort werte)", Tu((_, d) => A.WaehleRoute(Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
-        Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? W.TourLaeuft ? W.NachRoute : Seitennamen.Ziel : null);
+        Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? W.TourLaeuft ? W.NachRoute : W.KarriereSeite(Seitennamen.Route, true) ?? Seitennamen.Ziel : null);
         Auswahl("zeichnen", "Draw a line (Antwort zeige)", _ => { A.Dann(q => { if (W.TourLaeuft && !W.KannWechseln) A.BeginneUmplanen(q); else A.BeginneNeu(q, true); }); return Seitennamen.Linie; });
         Auswahl("vorschlagen", "Die Figur schlägt Linien vor (Antwort zeige)", _ => { A.Dann(A.SchlageVor); return Seitennamen.Linie; });
         Auswahl("weiter", "An einer gemerkten Linie weitermachen (Antwort zeige)", d => { int nr = Zahl(d, "nr"); A.Dann(q => A.MacheWeiter(q, nr)); return Seitennamen.Linie; }, new Angabe("nr", Typ.Zahl, "Nummer der Linie"));
-        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? Seitennamen.Expedition : Seitennamen.Ziel);
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? Seitennamen.Expedition : W.KarriereSeite(Seitennamen.Route, false) ?? Seitennamen.Ziel);
     }
     protected override JsonObject Inhalt(Bergfrage q) => A.Routenseite(q);
-    protected override JsonObject Leer() => new() { ["routen"] = new JsonArray(), ["angaben"] = new JsonArray(), ["planen"] = "", ["gemerkt"] = new JsonArray() };
+    protected override JsonObject Leer() => new() { ["routen"] = new JsonArray(), ["angaben"] = new JsonArray(), ["planen"] = "", ["gemerkt"] = new JsonArray(), ["meldung"] = "" };
 }
 
 public sealed class LinieSeite : BergplanSeite
 {
     public LinieSeite(Spielkern kern) : base(kern, Seitennamen.Linie, "Eine eigene Linie ziehen oder den Weg am Berg ändern (P333)",
         new Angabe("felder", Typ.Text, "wie viele Felder die Linie hat, leer ohne Linie"),
-        new Angabe("name", Typ.Text, "der Arbeitsname, den man ihr gegeben hat, sonst leer"),
+        new Angabe("linienname", Typ.Text, "der Arbeitsname, den man ihr gegeben hat, sonst leer. Nicht name, so heißt auf diesen Seiten die Figur (FIX-14, Punkt 60)"),
         new Angabe("zeilen", Typ.Liste, "zur Linie, je name, wert (kann leer sein) und art"),
         new Angabe("wert", Typ.Liste, "was die Tour ungefähr wert ist, ebenso"),
         new Angabe("meinung", Typ.Text, "was die Figur dazu sagt"),
@@ -76,6 +79,7 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("stelle", Typ.Objekt, "die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer"),
         new Angabe("vorschlaege", Typ.Liste, "je nr, text (schwerste Stelle), art und an"),
         new Angabe("kann_zurueck", Typ.Wahrheit, "ja, wenn es etwas zurückzunehmen gibt"),
+        new Angabe("kann_loeschen", Typ.Wahrheit, "ja, wenn es etwas Gezeichnetes zum Löschen gibt"),
         new Angabe("kann_fertig", Typ.Wahrheit, "ja, wenn die Figur die Linie zu Ende suchen kann"),
         new Angabe("oben", Typ.Wahrheit, "ja, wenn die Linie oben ankommt"),
         new Angabe("grund", Typ.Text, "warum man noch nicht planen kann, sonst leer"),
@@ -96,15 +100,15 @@ public sealed class LinieSeite : BergplanSeite
         Auswahl("seitenweg", "Links oder rechts um die Zone herum (Antwort werte)", Tu((q, d) => A.NimmSeitenweg(q, Zahl(d, "nr"))), nr);
         Auswahl("mitten_durch", "Doch durch die Zone (Antwort werte)", Tu((q, _) => A.MittenDurch(q)));
         Auswahl("zone_zu", "Die Zone wieder schließen (Antwort werte)", Tu((q, _) => A.WaehleZone(q, -1, -1)));
-        Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
-        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.NachRoute : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
+        Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) { A.Merke(q); kern.NachDemMerken(); } return W.TourLaeuft && !W.KannWechseln ? W.TourSeite : Seitennamen.Route; });
+        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.NachRoute : W.KarriereSeite(Seitennamen.Linie, true) ?? W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.KannWechseln ? Seitennamen.Route : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
     }
     protected override JsonObject Inhalt(Bergfrage q) => A.Linienseite(q);
     protected override JsonObject Leer() => new()
     {
-        ["felder"] = "", ["name"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
-        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["genau"] = true, ["zone"] = new JsonObject(), ["bekannte"] = new JsonArray(),
+        ["felder"] = "", ["linienname"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
+        ["kann_zurueck"] = false, ["kann_loeschen"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["genau"] = true, ["zone"] = new JsonObject(), ["bekannte"] = new JsonArray(),
     };
 }
 

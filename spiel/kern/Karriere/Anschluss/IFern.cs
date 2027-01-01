@@ -10,7 +10,7 @@ namespace MountainMaster.Kern.Karriere;
 /// <param name="Stunden">So lange braucht ein gewöhnliches Team hinauf, nur bei möglichen Linien, sonst 0.</param>
 /// <param name="InDerWand">Sie endet mitten in der Wand, danach wird abgeseilt (P340).</param>
 /// <param name="Gefahr">Schlimmste Gefahr auf ihr in Stufen, nur bei möglichen Linien, sonst 0.</param>
-public sealed record Fernroute(string Id, string Name, bool Bekannt, int Jahr, int Fels = 0, int Eis = 0, double Hoehenmeter = 0, double Stunden = 0, bool InDerWand = false, int Gefahr = 0);
+public sealed record Fernroute(string Id, string Name, bool Bekannt, int Jahr, int Fels = 0, int Eis = 0, double Hoehenmeter = 0, double Stunden = 0, bool InDerWand = false, int Gefahr = 0, bool OhneGipfel = false);
 
 /// <summary>
 /// Anschluss für ferne Touren (WM-E, P345): rechnet eine Fahrt ohne Karte, ein Wurf je Etappe, und hält, was sich an den Routen der Welt geändert hat. Fragt und benutzt es vor allem Thema 1.
@@ -42,6 +42,12 @@ public interface IFern
     double Bestzeit(string route);
     /// <summary>Bis zu welchem Tag schon nachgeholt ist, was Lawinen und Steine auf dieser Karte von den Fixseilen weggerissen haben, damit derselbe Stein nicht zweimal fällt.</summary>
     DateOnly SeileBis(string karte);
+
+    /// <summary>Die Felder einer Route oder möglichen Linie auf der Karte, von unten nach oben, leer, wenn sie niemand kennt (WM-SEITEN).</summary>
+    IReadOnlyList<int> Felder(string ziel, string route) => Array.Empty<int>();
+
+    /// <summary>Wie hoch diese Route Feld für Feld ist, von unten nach oben, für ihren Umriss ohne Karte. Leer, wenn sie niemand kennt (WM-SEITEN).</summary>
+    IReadOnlyList<double> Hoehen(string ziel, string route) => Array.Empty<double>();
 
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>

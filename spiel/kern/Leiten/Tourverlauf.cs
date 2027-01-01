@@ -129,6 +129,8 @@ public sealed class Tourverlauf
     public SortedSet<int> Geholfen { get; } = new();
     /// <summary>Jede Lawine, die sie erfasst hat, mit allem, was man danach darüber erzählen kann.</summary>
     public List<Tourlawine> Lawinen { get; } = new();
+    /// <summary>Was die anderen draußen erfuhren, taten und glaubten: wer vermisst wurde, wo man suchte, was man fand. Am Berg weiß davon nur, wer Funk oder ein Telefon hat (RETTUNG Punkt 6).</summary>
+    public List<Draussen> Draussen { get; } = new();
     /// <summary>Sind sie wegen eines Bebens umgekehrt?</summary>
     public bool NachBebenHeim { get; set; }
 
@@ -139,7 +141,9 @@ public sealed class Tourverlauf
     // ---- Nachsehen --------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Wann sie wirklich losgingen. Wer unten wartet, ist noch nicht unterwegs. null, solange sie noch dort sind.</summary>
-    public (DateOnly Tag, double Uhr)? Los => Stuecke.Count == 0 ? null : (Stuecke[0].Tag, Stuecke[0].Uhr);
+    public (DateOnly Tag, double Uhr)? Los => Aufbruch ?? (Stuecke.Count == 0 ? null : (Stuecke[0].Tag, Stuecke[0].Uhr));
+    /// <summary>Wann der Spieler losgehen wollte. Ab da zählt die Tour, auch wenn sie danach noch tagelang am Ausgangspunkt bleiben (FIX-13, Fund 33).</summary>
+    public (DateOnly Tag, double Uhr)? Aufbruch { get; set; }
     /// <summary>So viele Tage waren sie unten, bevor es losging: gewartet und erkundet, getrennt.</summary>
     public (int Gewartet, int Erkundet) Unten(DateOnly heute) => (Vorher.Gewartet + Math.Max(0, (Los?.Tag ?? heute).DayNumber - Beginn.DayNumber - Geschaut), Vorher.Erkundet + Geschaut);
     /// <summary>Stunden seit dem Beginn, an dem sie unten bereit waren.</summary>
@@ -165,6 +169,8 @@ public sealed class Tourverlauf
     {
         var o = Abgebildet();
         if (Lawinen.Count > 0) o["Lawinen"] = JsonSerializer.SerializeToNode(Lawinen);
+        if (Draussen.Count > 0) o["Draussen"] = JsonSerializer.SerializeToNode(Draussen);
+        if (Aufbruch is { } ab) o["Aufbruch"] = new JsonArray(ab.Tag.DayNumber, ab.Uhr);
         if (NachBebenHeim) o["NachBebenHeim"] = true;
         if (Geholfen.Count > 0) o["Geholfen"] = new JsonArray(Geholfen.Select(x => (JsonNode?)x).ToArray());
         return o;
@@ -177,9 +183,15 @@ public sealed class Tourverlauf
         var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie, Geschaut = a.Geschaut, Vorher = (a.VorherGewartet, a.VorherErkundet) };
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
         if (o["Lawinen"] is { } la) t.Lawinen.AddRange(la.Deserialize<List<Tourlawine>>()!);
+        if (o["Draussen"] is { } dr) t.Draussen.AddRange(dr.Deserialize<List<Draussen>>()!);
+        if (o["Aufbruch"] is JsonArray ab) t.Aufbruch = (DateOnly.FromDayNumber(ab[0]!.GetValue<int>()), ab[1]!.GetValue<double>());
         t.NachBebenHeim = o["NachBebenHeim"]?.GetValue<bool>() ?? false;
         foreach (var x in o["Geholfen"]?.AsArray() ?? new JsonArray()) t.Geholfen.Add(x!.GetValue<int>());
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
         return t;
     }
 }
+
+/// <summary>Etwas, das die anderen draußen wissen, mit Kennung des Ereignisses oder Schlüssel der Meldung.</summary>
+/// <param name="Wer">Nummern in der Kartei, in der Reihenfolge der Lücken im Text.</param>
+public sealed record Draussen(string Kennung, DateOnly Tag, double Uhr, int Feld, int[] Wer);

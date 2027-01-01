@@ -177,7 +177,7 @@ public sealed partial class Beziehungsthema
     private void Heirate(int wer, Leben l)
     {
         if (l.Allein || l.Stand == Familienstand.Verheiratet) return;
-        (l.Stand, l.Heirat, l.WohntMit) = (Familienstand.Verheiratet, Tag, true);
+        (l.Stand, l.Heirat, l.WohntMit) = (Familienstand.Verheiratet, Tag, true); if (l.Partner != 0) NimmPaar(wer, l.Partner).Familie = true;
         Melde(new Geheiratet(wer, l.Partner));
         SchreibePaar(wer, l.Partner, "hochzeit");
         if (l.Partner == 0 || _leben.Finde(l.Partner) is not { } p) return;
@@ -220,8 +220,10 @@ public sealed partial class Beziehungsthema
     private static readonly int[] Keins = Array.Empty<int>();
     /// <summary>Ist schon ein Kind unterwegs, kommt es trotzdem.</summary>
     private void NurNochSchwanger(Leben l, int seit, int vater) { l.WirdKind.RemoveAll(t => t > DateOnly.FromDayNumber(seit).AddMonths(D.Geburt.Monate).DayNumber); l.KindVon = l.WirdKind.Count > 0 ? l.KindVon != 0 ? l.KindVon : vater : 0; }
-    private void Ende(int wer, Leben l, int[] kinderFort, int partner)
+    private void Ende(int wer, Leben l, int[] kinderFort, int partner, bool tot = false)
     {
+        int ex = l.Partner; IReadOnlyList<int> nicht = Keins; if (ex != 0) { nicht = KommtNichtMehrMit(wer, ex); if (!tot && FindePaar(wer, ex) is { Familie: true } p && !K.Leute.Eltern(wer).Contains(ex) && !K.Leute.Eltern(ex).Contains(wer)) p.Familie = false; }
+        Melde(new PartnerWeg(wer, ex, tot, nicht));
         (l.Stand, l.Partner, l.WohntMit, l.Beruf, l.Seit, l.Heirat) = (Familienstand.Getrennt, 0, false, "", Tag, 0);
         l.Fort.UnionWith(kinderFort.Where(Klein));
         (l.WirdHeiraten, l.WirdGetrennt, l.WirdZusammen) = (0, 0, 0); NurNochSchwanger(l, Tag, partner);
@@ -258,7 +260,7 @@ public sealed partial class Beziehungsthema
     private void PartnerGestorben(int wer)
     {
         if (_leben.Finde(wer) is not { Partner: > 0 and var x } || _leben.Finde(x) is not { } l || l.Partner != wer) return;
-        Ende(x, l, Keins, -1); l.Stand = Familienstand.Allein;
+        Ende(x, l, Keins, -1, true); l.Stand = Familienstand.Allein;
         if (IstSpieler(x)) SpielerIstWitwer(wer);
     }
 
@@ -287,6 +289,16 @@ public sealed partial class Beziehungsthema
     // ---- Der Leiter bringt seinen Partner mit (P256) ---------------------------------------------------------------------------------------------------------------------
 
     private readonly Dictionary<int, int> _begleiter = new();
+    /// <summary>Sie sind nicht mehr zusammen, oder der Partner ist tot. Er kommt auf keine Fahrt mehr mit, die noch nicht begonnen hat, und was der Spieler dafür bezahlt hat, kommt zurück (REDWM 31).</summary>
+    private IReadOnlyList<int> KommtNichtMehrMit(int wer, int ex)
+    {
+        var weg = new List<int>();
+        foreach (int nr in _begleiter.Where(x => x.Value == ex || x.Value == wer).Select(x => x.Key).Order().ToArray())
+        {
+            if (K.Fahrten.Finde(nr) is { Stand: not Fahrtstand.Geplant }) continue; _begleiter.Remove(nr); weg.Add(nr); if (IstSpieler(wer) && K.SpielerLebt && Z.Bezahlt.Remove(nr, out int geld)) K.Geld.Bekomme(wer, geld, Einnahme.Zurueck);
+        }
+        return weg;
+    }
 
     /// <summary>
     /// Bei 2 % der Expeditionen kommt der Partner des Leiters mit ins Basislager. Dann wird aus dem Namen ein richtiger Mensch, der danach in der Welt bleibt. Ein Kind unter 6 Jahren hält ihn zuhause.

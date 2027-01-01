@@ -44,6 +44,9 @@ public sealed partial class Kartei
         o["miene"] = k.Miene;
         o["seit"] = k.Entstanden;
         if (k.Hochtraeger is { } h) o["hochtraeger"] = (int)h;
+        if (k.Verschleiss.Count > 0) o["verschleiss"] = new System.Text.Json.Nodes.JsonArray(k.Verschleiss.Select(d => (System.Text.Json.Nodes.JsonNode?)new System.Text.Json.Nodes.JsonArray(d.Art.ToString(), (int)d.Stufe)).ToArray());
+        if (k.WarSchwer != 0) o["war_schwer"] = (int)k.WarSchwer;
+        if (k.Verschleisswurf is { } vw) o["verschleisswurf"] = vw;
         if (k.Wahl is { } w)
             o["wahl"] = new System.Text.Json.Nodes.JsonObject
             {
@@ -58,6 +61,8 @@ public sealed partial class Kartei
         k.Miene = o["miene"]!.GetValue<string>();
         k.Entstanden = o["seit"]!.GetValue<int>();
         if (o["hochtraeger"] is { } h) k.Hochtraeger = h.GetValue<int>() is var s && s >= 0 && s <= (int)Hochtraegerstufe.Spitze ? (Hochtraegerstufe)s : throw new FormatException("hochtraeger");
+        if (o["verschleiss"] is System.Text.Json.Nodes.JsonArray v) k.Verschleiss = v.Select(d => new Dauerschaden(Enum.Parse<Zustandsart>(d![0]!.GetValue<string>()), d[1]!.GetValue<int>() is var s and (1 or 2) ? (Stufe)s : throw new FormatException("verschleiss"))).ToArray();
+        k.WarSchwer = (byte)(o["war_schwer"]?.GetValue<int>() ?? 0); k.Verschleisswurf = o["verschleisswurf"]?.GetValue<long>();
         if (o["wahl"] is System.Text.Json.Nodes.JsonObject w)
             k.Wahl = new AussehenWahl
             {

@@ -181,9 +181,9 @@ public static class Luecken2Tests
     [Pruefung("test")]
     public static void L42_Der_Bericht_nennt_die_Toten()
     {
-        using var k = Szenentouren.Kern(Szenentouren.Alle[2], 4, Spielweise.Selbst, 3); var f = k.Szenen!; Szenentouren.Lauf(k); var v = k.Bergtour!.Verlauf; int tote = v.Tote.Count(); Berichtszeile[] Tot() => f.Bericht().Where(z => z.Art == "tot").ToArray(); Ist.Gleich(tote, Tot().Length, "vorher");
+        using var k = Szenentouren.Kern(Szenentouren.Alle[2], 4, Spielweise.Selbst, 3); var f = k.Szenen!; Szenentouren.Lauf(k); var v = k.Bergtour!.Verlauf; int tote = v.Tote.Count(); Berichtszeile[] Tot() => f.Bericht().Where(z => z.Art == "tot").ToArray(); Ist.Gleich(tote > 0 ? 1 : 0, Tot().Length, "vorher");
         var zwei = v.Teilnehmer.Select(t => t.Kletterer).Where(n => n != f.Erzaehler.Spieler && !v.Tote.Contains(n)).ToArray(); var (tag, uhr) = (v.Stuecke[^1].Tag, v.Stuecke[^1].Uhr); foreach (int n in zwei) v.Vorfaelle.Add(new Tourvorfall(n, Vorfallart.Tot, v.Ausgangspunkt, tag, uhr, Todesursache.Steinschlag));
-        var z = Tot(); Ist.Gleich(tote + zwei.Length, z.Length, "jeder Tote steht da"); foreach (int n in zwei) Ist.Wahr(z.Any(q => k.Texte.Hole(q.Wert).Contains(f.Erzaehler.Name(n), StringComparison.Ordinal) && k.Texte.Hole(q.Wert).Contains(k.Texte.Hole(Koerpertexte.Schluessel(Todesursache.Steinschlag)), StringComparison.Ordinal)), "mit Namen und Ursache"); Ist.Wahr(f.Bericht().First(q => q.Art == "ausgang").Wert.Schluessel.EndsWith("_ohne", StringComparison.Ordinal), "der Ausgang sagt, dass nicht alle zurück sind");
+        var z = Tot(); Ist.Gleich(1, z.Length, "alle Toten in einer Zeile (FIX-14, Fund 47)"); Ist.Gleich(tote + zwei.Length, k.Texte.Hole(z[0].Wert).Split("; ").Length, "jeder Tote steht da"); foreach (int n in zwei) Ist.Wahr(z.Any(q => k.Texte.Hole(q.Wert).Contains(f.Erzaehler.Name(n), StringComparison.Ordinal) && k.Texte.Hole(q.Wert).Contains(k.Texte.Hole(Koerpertexte.Schluessel(Todesursache.Steinschlag)), StringComparison.Ordinal)), "mit Namen und Ursache"); Ist.Wahr(f.Bericht().First(q => q.Art == "ausgang").Wert.Schluessel.EndsWith("_ohne", StringComparison.Ordinal), "der Ausgang sagt, dass nicht alle zurück sind");
     }
 
     /// <summary>43: Was im Lager jeden Tag gleich ist, steht nicht jeden Tag da, erst nach drei Tagen wieder.</summary>
@@ -220,7 +220,7 @@ public static class Luecken2Tests
             {
                 if (Not(k, i, out var x, out var a, out var g, wer) && k.Bergtour is { } t)
                 {
-                    var ich = t.Gruppen[0]; if (ich.Stand == Gruppenstand.Unterwegs && t.Frage is null && t.Notfrage is null) { Rufe(x, "PruefeNot", a, g); if (x.Frage is { Art: Teamfragenart.Helfen } f) { var leute = ich.Lebende.ToArray(); bool wie = Rufe(a.Tour!, "RuftAndere", g, leute, f.Da, false) is not null; ((List<(DateTime, int[])>)Hole(g.Not!, "Kommen")!).Clear(); int vor = x.Geholfen; k.BeginneSzenen(); k.Szenen!.Spielweise = Spielweise.Ueberspringen; while (k.Szenen.Weiter() is not null) { } Ist.Gleich(wie, x.Geholfen > vor, "er entscheidet wie jeder andere"); Ist.Wahr(x.Frage is null, "die Frage ist weg"); if (wie) ja++; else nein++; } }
+                    var ich = t.Gruppen[0]; if (ich.Stand == Gruppenstand.Unterwegs && t.Frage is null && t.Notfrage is null) { Rufe(x, "PruefeNot", a, g); if (x.Frage is { Art: Teamfragenart.Helfen } f) { var leute = ich.Lebende.ToArray(); bool wie = Rufe(a.Tour!, "RuftAndere", g, leute, f.Da, false) is not null; ((List<(DateTime, int[], double)>)Hole(g.Not!, "Kommen")!).Clear(); int vor = x.Geholfen; k.BeginneSzenen(); k.Szenen!.Spielweise = Spielweise.Ueberspringen; while (k.Szenen.Weiter() is not null) { } Ist.Gleich(wie, x.Geholfen > vor, "er entscheidet wie jeder andere"); Ist.Wahr(x.Frage is null, "die Frage ist weg"); if (wie) ja++; else nein++; } }
                 }
                 k.BeendeTour(); k.BeendeMitAnderen();
             }

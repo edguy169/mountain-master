@@ -1,3 +1,4 @@
+using System.Text.Json;
 using System.Text;
 using MountainMaster.Kern;
 
@@ -51,6 +52,72 @@ public static class DatenTests
             Ist.Wahr(massiv.Band().Count(b => b == 1) > 100, "schmale Bänder in den Wänden");
         }
     }
+
+    /// <summary>KARTEN-S 6: Auf keiner Karte steht ein Ort mit zwei Höhen, und kein Lagerplatz heißt nach Nummer, Jahr oder Nation. Die genaue Prüfung ist verfahren/ortsnamen_pruefen.py.</summary>
+    [Pruefung]
+    public static void Orte_stehen_nur_einmal_und_Lager_heissen_nach_dem_Ort()
+    {
+        var falsch = new List<string>(); int lager = 0, karten = 0; var nummer = new System.Text.RegularExpressions.Regex(@"^(Lager|Biwak|Hochlager) ?(\d|[IVX]+\b)|\b(1[89]\d\d|20[0-4]\d)\b(?! m)|\((?!\d)|\b(der|den) (Briten|Amerikaner|Franzosen|Japaner|Italiener|Sowjets|Russen|Polen|Deutschen)\b");
+        foreach (string verzeichnis in Karten())
+        {
+            using var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "orte.json"))); karten++; string karte = Path.GetFileName(verzeichnis); var hoehen = new Dictionary<string, double>(StringComparer.Ordinal);
+            foreach (var o in d.RootElement.EnumerateArray())
+            {
+                string art = o.GetProperty("art").GetString()!, name = o.GetProperty("name").GetString()!; double z = o.GetProperty("z").GetDouble(); if (art == "verweis" || name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;
+                if (hoehen.TryGetValue(name, out double da) && Math.Abs(da - z) > 30) falsch.Add($"{karte}: {name} auf {da} und {z} m"); else hoehen[name] = z;
+                if (art != "lager") continue; lager++; if (nummer.IsMatch(name)) falsch.Add($"{karte}: {name}"); foreach (string feld in new[] { "name_en", "lage", "lage_en" }) if (!o.TryGetProperty(feld, out var t) || string.IsNullOrEmpty(t.GetString())) falsch.Add($"{karte}: {name} ohne {feld}");
+            }
+        }
+        Console.WriteLine($"       {karten} Karten, {lager} Lagerplätze"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
+    }
+    /// <summary>KARTEN-S 7: Eine Stelle, die erst ab 1963 nach jemandem heißt, hat einen Namen nach der Lage in beiden Sprachen und ein Muster für einen neuen Namen, und wer eine Stelle im Namen trägt, zeigt auf sie. Die genaue Prüfung mit der Liste ist verfahren/menschenstellen.py pruefe.</summary>
+    [Pruefung]
+    public static void Stellen_mit_Menschennamen_haben_ihr_Jahr_und_einen_Namen_davor()
+    {
+        var falsch = new List<string>(); int stellen = 0, davor = 0, verweise = 0, muster = 0;
+        foreach (string verzeichnis in Karten())
+        {
+            string karte = Path.GetFileName(verzeichnis); using var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "orte.json"))); var orte = d.RootElement.EnumerateArray().ToArray();
+            string? T(System.Text.Json.JsonElement e, string f) => e.TryGetProperty(f, out var t) ? t.GetString() : null;
+            void Eigen(System.Text.Json.JsonElement e, string name, bool mitMuster)
+            {
+                if (!e.TryGetProperty("name_ab", out var ab)) return; stellen++; if (ab.GetInt32() is < 1780 or > 2030) falsch.Add($"{karte}: {name} seit {ab}"); if (ab.GetInt32() < 1963) return; davor++;
+                if (string.IsNullOrEmpty(T(e, "name_lage")) || string.IsNullOrEmpty(T(e, "name_lage_en"))) falsch.Add($"{karte}: {name} ohne Namen nach der Lage"); if (mitMuster && !e.TryGetProperty("name_art", out _)) falsch.Add($"{karte}: {name} ohne Muster");
+            }
+            void Muster(System.Text.Json.JsonElement e, string name) { if (!e.TryGetProperty("name_art", out var a)) return; muster++; foreach (string s in new[] { "de", "en" }) if (T(a, s)?.Contains("{Name}") != true) falsch.Add($"{karte}: {name}, Muster {s} ohne Platz für den Namen"); }
+            void Verweis(System.Text.Json.JsonElement e, string name)
+            {
+                if (!e.TryGetProperty("an_stelle", out var s)) return; verweise++; if (T(s, "text")?.Contains("{Stelle}") != true) falsch.Add($"{karte}: {name} ohne Wendung"); else if (!name.Contains(T(s, "text")!.Split('{')[0])) falsch.Add($"{karte}: {name} passt nicht zur Wendung");
+                if (s.GetProperty("ort") is { ValueKind: System.Text.Json.JsonValueKind.Number } n) { if (n.GetInt32() >= orte.Length || !orte[n.GetInt32()].TryGetProperty("name_ab", out _)) falsch.Add($"{karte}: {name} zeigt auf keine Stelle"); } else { Eigen(s, name, true); Muster(s, name); if (!s.TryGetProperty("name_ab", out _)) falsch.Add($"{karte}: {name} ohne Jahr"); }
+            }
+            foreach (var o in orte) { string name = T(o, "name")!; Eigen(o, name, false); Muster(o, name); Verweis(o, name); }
+            using var r = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(verzeichnis, "routen.json"))); foreach (var route in r.RootElement.EnumerateArray()) foreach (string liste in new[] { "abschnitte", "wegpunkte" }) if (route.TryGetProperty(liste, out var l) && l.ValueKind == System.Text.Json.JsonValueKind.Array) foreach (var a in l.EnumerateArray()) if (T(a, "name") is { } name) { Muster(a, name); Verweis(a, name); }
+        }
+        Console.WriteLine($"       {stellen} Angaben mit Jahr, davon {davor} ab 1963, {verweise} Verweise, {muster} Muster"); Ist.Wahr(stellen == 0 || davor > 0, "auch Stellen ab 1963"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
+    }
+    /// <summary>Keine Route ist älter als die Erstbesteigung ihres Gipfels (FIX-13 E, Fund 111), und jede Kennung gibt es einmal (Fund 106). Nennt die Recherche doch ein früheres Jahr, steht der Grund im Eintrag.</summary>
+    [Pruefung]
+    public static void Erstbesteigung_ist_nie_juenger_als_eine_Route_und_jede_Kennung_gibt_es_einmal()
+    {
+        string daten = Path.Combine(Ort.Wurzel(), "daten"); using var liste = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(daten, "massivliste.json"))); using var erst = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(daten, "erstbesteigungen.json")));
+        var doppelt = liste.RootElement.EnumerateArray().SelectMany(m => m.GetProperty("ziele").EnumerateArray()).Select(z => z.GetProperty("id").GetString()!).GroupBy(x => x).Where(g => g.Count() > 1).Select(g => g.Key).ToArray(); Ist.Wahr(doppelt.Length == 0, "doppelte Kennungen: " + string.Join(", ", doppelt.Take(5)));
+        var jahr = new Dictionary<string, int>(); foreach (var z in erst.RootElement.GetProperty("ziele").EnumerateArray()) if (z.GetProperty("jahr").ValueKind == JsonValueKind.Number && !(z.TryGetProperty("hinweis", out var h) && h.GetString()!.StartsWith("Recherche nennt"))) jahr[z.GetProperty("ziel").GetString()!] = z.GetProperty("jahr").GetInt32();
+        var falsch = new List<string>(); int gipfel = 0;
+        foreach (string d in Karten())
+        {
+            using var routen = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(d, "routen.json")));
+            foreach (var r in routen.RootElement.EnumerateArray())
+            {
+                if (r.TryGetProperty("art", out var art) && art.GetString() == "ATTEMPT" || r.TryGetProperty("endet_unter_gipfel", out var u) && u.ValueKind == JsonValueKind.True || !r.TryGetProperty("jahr", out var j) || j.ValueKind != JsonValueKind.Number) continue;
+                if (jahr.TryGetValue(r.GetProperty("ziel").GetString()!, out int e) && j.GetInt32() < e) falsch.Add($"{r.GetProperty("name").GetString()} {j.GetInt32()}, Gipfel erst {e}");
+            }
+            using var orte = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(d, "orte.json"))); var g = orte.RootElement.EnumerateArray().Where(o => o.GetProperty("art").GetString() == "gipfel").Select(o => (Name: o.GetProperty("name").GetString()!, Z: o.GetProperty("z").GetDouble())).ToArray(); gipfel += g.Length;
+            foreach (var p in g.GroupBy(x => x.Name)) { var z = p.Select(x => x.Z).Order().ToArray(); for (int i = 1; i < z.Length; i++) if (z[i] - z[i - 1] < 40) falsch.Add($"{Path.GetFileName(d)}: zwei Gipfel {p.Key}"); }
+        }
+        Console.WriteLine($"       {gipfel} Gipfel"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} Fehler: " + string.Join(" / ", falsch.Take(10)));
+    }
+
+    private static IEnumerable<string> Karten() => new[] { Path.Combine(Ort.Wurzel(), "massive"), Path.Combine(Ort.Wurzel(), "..", "mountain-master-maps") }.Where(Directory.Exists).SelectMany(d => Directory.GetDirectories(d, "massiv_*")).Where(d => File.Exists(Path.Combine(d, "orte.json")));
 
     [Pruefung]
     public static void Alte_Karten_ohne_Baender_laden_weiter()      // KARTEN-S

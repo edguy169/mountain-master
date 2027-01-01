@@ -162,4 +162,70 @@ async def uhr(neu,ok,ordner):
         await s.klick(css=F,nach='ziel')
     ok(gelungen>0,'im Bericht steht die Zeit');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
-KLEINES=[('kleines_uhr',uhr),('kleines_firmen',firmen),('kleines_hobby',hobby),('kleines_listen',listen),('kleines_name',route_name)]
+async def zahlen(s):return dict(zip(await s.g.locator('.punkt .name').all_inner_texts(),await s.g.locator('.punkt .zahl').all_inner_texts()))
+async def alter(neu,ok,ordner):
+    """Teil D: die eigene Figur, eine selbst erstellte und eine aus einer Vorlage bis 80. Der Wert zeigt, was das Alter übrig lässt."""
+    from probe_ablauf import sprache
+    s=await neu(1600,900);g=s.g;await sprache(s,True);await s.klick(merk='neue_tour',nach='ziel');await s.klick(css=F,nach='team')
+    await s.klick(merk='profil0',nach='profil');await s.klick(css='.profil .fuss button',nach='heimat')
+    for a in('45','60','80'):
+        await nimm(s,'alter',a);await s.pruefe('Heimat mit '+a);await g.wait_for_timeout(400);await s.foto(f'spieltest2_alter_{a}.jpg')
+    await nimm(s,'alter','30');await s.klick(css=F,nach='aussehen');await s.klick(css=F,nach='talent')
+    for _ in range(9):
+        if await wert(s,'talent') in('Elite','Außergewöhnlich'):break
+        await s.klick(merk='talent1')
+    for _ in range(90):
+        if not await g.locator('.punkt .plus:nth-child(4):not([disabled])').count():break
+        await s.klick(css='.punkt .plus:nth-child(4):not([disabled]) >> nth=0')
+    jung=await zahlen(s);await s.klick('Zurück',nach='aussehen')
+    await s.klick('Zurück',nach='heimat');await nimm(s,'alter','80');await s.klick(css=F,nach='aussehen');await s.klick(css=F,nach='talent')
+    alt=await zahlen(s);print('mit 30',jung);print('mit 80',alt);await s.pruefe('Talent mit 80');await s.foto('spieltest2_alter_werte.jpg')
+    ok(jung!=alt and any(',' in x for x in alt.values()),'mit 80 stehen am Wert die kleineren Zahlen')
+    await s.klick(css=F,nach='charakter');await s.klick(css=F,nach='team');await s.klick(merk='profil0',nach='profil');await s.pruefe('Profil mit 80');await s.foto('spieltest2_alter_profil.jpg');await s.klick(css='.kreuz',nach='team')
+    # Aus einer Vorlage und selbst erstellt, beide 80
+    while await g.locator('.mitglied').count()>1:
+        n=await g.locator('.mitglied').count();await s.klick(css='.mitglied >> nth=1 >> button >> nth=-1');await g.wait_for_function('n=>document.querySelectorAll(".mitglied").length<n',arg=n)
+    await s.klick(merk='aus_vorlage');await g.wait_for_function('document.querySelectorAll(".mitglied").length==2');await s.klick(merk='profil1',nach='profil');await s.klick(css='.profil .fuss button',nach='heimat');await nimm(s,'alter','80')
+    for n in('aussehen','talent','charakter','team'):await s.klick(css=F,nach=n)
+    await s.klick(css='.dazu .gross >> nth=0',nach='heimat');await nimm(s,'alter','80')
+    for n in('aussehen','talent','charakter','team'):await s.klick(css=F,nach=n)
+    alle=await g.locator('.mitglied .wer').all_inner_texts();ok(len(alle)==3 and all('80' in x or '81' in x for x in alle),f'alle drei sind 80 (am 1. Januar): {alle}');await s.pruefe('Team mit 80');await s.foto('spieltest2_alter_team.jpg');await s.klick(css=F,nach='packliste');await s.klick(css=F);await g.wait_for_timeout(4000);print('danach',await g.evaluate('document.body.getAttribute("data-steht")'),await s.text('.fragekopf h2') if await g.locator('.fragekopf h2').count() else '');await s.foto('spieltest2_alter_los.jpg')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+async def bis_bericht_heim(s):
+    """Ist die Tour vorbei, steht man wieder unten. Der letzte Knopf bringt einen nach Hause."""
+    for _ in range(80):
+        await s.g.wait_for_timeout(2500);w=await s.g.evaluate('document.body.getAttribute("data-steht")')
+        if w=='bericht':return True
+        if w=='start' or not w:await s.g.wait_for_timeout(500);continue
+        if w not in('expedition','frage','berg'):print('steht',w);return False
+        await s.klick(css={'expedition':'[data-merk^=jetzt0_] >> nth=-1','frage':'[data-merk=antwort0]'}.get(w,'.moeglich:not([disabled]) >> nth=0'));await s.g.wait_for_timeout(500)
+    return False
+async def lawinen(neu,ok,ordner,breiten=((1600,900),),teile=('hang','beben')):
+    """Teil D: Abstand im Lawinenhang, kleine Lawine, Beben am Berg und auf der Expedition, Bericht. Die Spielstände legt kern.tests an (LawinenSeitenTests mit MM_STAENDE)."""
+    import os,glob,shutil
+    from probe_ablauf import sprache,zum_start,losgehen,stand
+    woher=os.environ.get('MM_STAENDE','/tmp/staende')
+    async def lade(s,name,nach):
+        await zum_start(s);shutil.copy(f'{woher}/{name}.json',stand(ordner));await s.klick(css='[data-merk=laden]',nach=nach);await s.g.wait_for_timeout(1500)
+    for w,h in breiten:
+        s=await neu(w,h);g=s.g;await sprache(s,True);gross=w==1600;await losgehen(s,frei=False,nach='expedition')
+        async def bild(n):
+            await s.pruefe(f'{n} {w}')
+            if gross:await s.foto(f'spieltest2_{n}.jpg')
+        if 'hang' in teile:
+            await lade(s,'lawinenhang','berg');ok(await g.locator('.abstandwahl button').count()==3,'drei Möglichkeiten im Hang');an=lambda:g.locator('.abstandwahl button[aria-pressed=true]').inner_text();zeit=lambda:g.locator('.moeglich .zeit').first.inner_text();vor=(await an(),await zeit());await bild('abstand')
+            await s.klick(merk='abstand1' if vor[0]!='Mit Abstand' else 'abstand2');await g.wait_for_timeout(2000);nun=(await an(),await zeit());ok(nun[0]!=vor[0],f'gewählt {vor} dann {nun}');await bild('abstand_gewaehlt')
+            await s.klick(css='.moeglich >> nth=0');await g.wait_for_timeout(1500);ok(await g.evaluate('document.body.getAttribute("data-steht")')in('berg','expedition','bericht'),'es geht weiter')
+            await lade(s,'kleine_lawine_gehoert','berg');await bild('kleine_lawine');print('klein:',await g.locator('.szene .inhalt p').first.inner_text())
+        if 'beben' in teile:
+            await lade(s,'beben_tour','berg');await bild('beben_berg');print('Beben:',await g.locator('.szene .inhalt p').first.inner_text(),await g.locator('.moeglich .was').all_inner_texts());await s.klick(css='.moeglich >> nth=2');await g.wait_for_timeout(1500);ok(True,'nach dem Beben gewartet')
+            await lade(s,'beben_expedition','frage')
+            await bild('beben_expedition');ok(await g.locator('[data-merk^=antwort]').count()==3,'drei Antworten');await s.klick(merk='antwort1',nach='expedition');await bild('beben_danach')
+        if 'bericht' in teile:
+            await lade(s,'vor_bericht','berg');await s.klick(merk='spiel2');ok(await bis_bericht_heim(s),'Bericht');await g.evaluate('document.getElementById("ergebnis").scrollTop=1e5');await bild('lawine_bericht');print('Bericht:',await g.locator('.ergebniszeile').all_inner_texts())
+        ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]));await zum_start(s);await s.g.close()
+
+async def lawinen_klein(neu,ok,ordner):await lawinen(neu,ok,ordner,((1280,720),))
+async def lawinen_bericht(neu,ok,ordner):await lawinen(neu,ok,ordner,((1600,900),),('bericht',))
+KLEINES=[('kleines_lawinen',lawinen),('kleines_schmal',lawinen_klein),('kleines_bericht',lawinen_bericht),('kleines_alter',alter),('kleines_uhr',uhr),('kleines_firmen',firmen),('kleines_hobby',hobby),('kleines_listen',listen),('kleines_name',route_name)]

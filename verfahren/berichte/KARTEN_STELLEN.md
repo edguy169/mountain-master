@@ -875,3 +875,1208 @@ In `verfahren/DIRETTISSIMA.md` stehen jetzt 131 Routen an 88 Wänden, vorher 166
 - Zwei neue Prüfungen: Grate und unbekannte Verläufe, und die Hind Hut, die 1970 noch nicht steht und 1971 schon.
 - Grün: Linienplaner, Daten, Jahr, Fern, Ruhm, Wert, Lager, Pendeln, Etappen. Kein Gesamtlauf.
 - Etappenblätter der vier Karten mit neuen Baujahren sind neu, bei den übrigen ändert sich darin nichts.
+
+## KARTEN-S 6 (31.12.2026, Chat G1): Namen der Lagerplätze und doppelte Orte
+
+**Kurz.** Jeder Ort steht auf seiner Karte nur noch einmal, und kein Lagerplatz heißt mehr nach Nummer, Nation oder Jahr. Keine Karte ist neu gebaut, die Nummern der Orte sind gleich geblieben. Eine Prüfung über alle 320 Karten meldet null Fehler und läuft beim Bau neuer Karten mit.
+
+| | Vorher | Nachher |
+|---|---|---|
+| Lagerplätze | 1.711 | 1.680, dazu 31 Verweise |
+| Doppelte Einträge, jetzt Verweise | 0 | 163 auf 43 Karten |
+| Namen mit zwei Höhen auf einer Karte | 46 auf 25 Karten | 0 |
+
+**Kein Lagerplatz ist verloren.** 31 Einträge meinten denselben Platz wie ein anderer (bis auf wenige Ausnahmen dasselbe Feld, höchstens 60 m Unterschied), meist zwei Expeditionen am selben Ort. Sie sind jetzt ein Platz, der behält alles, was an den anderen stand (Güte, berühmte Stelle, Unterkunft).
+
+### 1. Doppelte Orte
+
+- **Derselbe Ort:** Ein Eintrag bleibt. Aus dem anderen wird ein Verweis mit demselben Namen und derselben Höhe. So findet auch ein alter Spielstand seinen Ort noch.
+- **Welche Höhe gilt:** Zuerst das Feld auf der Route, dann die Höhe aus Recherche oder Liste der berühmten Stellen, die dort im Gelände passt. Am Eiger lagen die Höhen aus der Liste durchweg daneben, die Rampe zum Beispiel stand auf 3.400 m an einer Stelle, die 3.572 m hoch ist.
+- **Zwei verschiedene Orte:** Beide bleiben und heißen jetzt nach ihrem Berg, zum Beispiel „Mittelgipfel des Noshaq“ und „Mittelgipfel des Udren Zom“.
+- **Die drei verdächtigen Gipfel sind keine Fehler.** Breithorn (3.175 m), Wetterhorn (3.233 m) und Gletscherhorn (3.220 m) sind kleinere Berge gleichen Namens, 20 bis 27 km von den bekannten entfernt. So stehen sie auch in OpenStreetMap. Sie heißen jetzt „Breithorn beim Färichhorn“, „Wetterhorn beim Tschingelhorn“ und „Gletscherhorn beim Wilerhorn“.
+- Gipfel mit der Höhe in Klammern, etwa Rothorn (2275 m) und Rothorn (3103 m), waren schon getrennt und bleiben so.
+- 215 Wegpunkte in den Routen sind angeglichen.
+
+Alle Entscheidungen stehen einzeln in `verfahren/lagernamen/doppelte.txt`.
+
+### 2. Lagerplätze
+
+- 385 Namen sind von Hand gesetzt, die übrigen hat ein Programm aus dem alten Namen, dem Gelände und der Route gebaut. Ich habe alle durchgesehen.
+- Zu jedem Platz gibt es den deutschen und den englischen Namen und in beiden Sprachen die Wendung hinter „Lager 2“. Der alte Name steht im Feld `geschichte`.
+- **Das Gelände gilt.** An rund 40 Stellen sagte der alte Name Schnee, Spalte, Moräne oder Fels, und die Karte hat dort etwas anderes. Am K2 heißt der „Schneesattel links der Rippe“ deshalb „Am Sattel links der Rippe“. „Auf dem Gletscher“ steht nur noch, wo auch Eis ist, sonst „am Gletscher“.
+- **Namen nach 1963:** Sieben Bänder am El Capitan kommen nur an Routen ab 1964 vor (Peanut Ledge, Big Sur Ledge, Cyclops Eye, Chickenhead Ledge, Wino Tower, Kahuna Ledge, Timbuktu). Sie heißen jetzt nach dem Gelände, ebenso Grand Hotel Patagonicus, Castle Camp, The Beach und Yellow Submarine. Die alten Namen stehen in `geschichte`. Echte Zeltplätze behalten ihren Namen.
+- **Richtige Namen mit Nummer** bleiben: die Zeltplätze Camp 4, 7, 11, 12, 14 und 15 im Yosemite, die Bänder Camp IV, V und VI am El Capitan, die Terrasse T4 und die slowenischen Biwakschachteln.
+- Die Wegpunkte in den Routen heißen weiter „Lager 3“. Sie erzählen den Weg einer Expedition und werden im Spiel nirgends gezeigt.
+
+### 3. Was sonst mitgezogen ist
+
+- `daten/namen_am_berg.json`: alle Lagerplätze mit englischem Namen für die Texte am Berg.
+- Texte: ein Satz zum Schwalbennest hing am alten Namen.
+- Das Spiel: Schilder am Berg ließen Plätze mit einem Jahr im Namen weg, von solchen Plätzen gibt es 532. Das Jahr steht jetzt in `geschichte`, dort sieht das Spiel nach. Am Bild ändert sich nichts.
+- Etappenblätter aller geänderten Karten.
+- Für Merkliste 53: Die Wendung hinter „Lager 2“ steht in `orte.json` in `lage` und `lage_en`. Das Spiel liest diese beiden Felder noch nicht, das macht der Programmierchat.
+- Der Kartenbau, `FORMAT.md` und die Anleitung. `stellen.py` erkennt berühmte Stellen jetzt auch bei größerem Unterschied in der Höhe wieder, daher kamen die meisten Doppelten.
+
+### 4. Unklare Lagen, beste Annahme eingebaut
+
+Diese Plätze hatten nur Nummer und Jahr, und keine Route nennt dort Grat oder Wand. Der Name kommt aus dem Gelände und dem nächsten Berg.
+
+| Karte | Neuer Name | Unsicher ist |
+|---|---|---|
+| Everest | Am oberen Rand der Wiesen (5.486 m) | die Karte hat dort Wald, auf dieser Höhe kaum möglich |
+| Everest | Firnabsatz unter der Westwand, unter und am Makalu La | drei Plätze am Makalu, nur nach Höhe eingeordnet |
+| Rolwaling | Basislager unterhalb von Kang Nachugo | nächster Berg, 3 km entfernt |
+| Annapurna | Firnabsatz unter dem Ostsattel (zweimal) | der Sattel liegt über beiden |
+| Dhaulagiri | Firnabsatz unterhalb des Dhaulagiri V (zweimal) | nächster Berg |
+| Nanda Devi | Felsabsatz unterhalb des Nanda Kot (zweimal) | nächster großer Berg, 1,6 bis 1,9 km |
+| Mir Samir, Koh-i-Marchech | drei Plätze | nächster Berg |
+| Mount Sanford | Firnabsatz unterhalb des Mount Sanford | 9 km vom Gipfel |
+| Shishapangma | Yala Peak stand zweimal, 5.500 und 5.718 m | zwei Kuppen, 1,3 km auseinander, die höhere heißt jetzt Nordgipfel |
+| Siachen | Apsarasas Kangri, Ostgipfel | OpenStreetMap nennt zwei Kuppen Apsarasas Kangri I |
+
+Bei Fitz Roy liegt die Laguna Sucia auf der Karte an einer Stelle, die 1.330 m hoch ist, der See liegt auf 950 m. Ich habe die Höhe des Sees gelassen und nur die zwei Einträge zusammengelegt.
+
+### 5. Alt und neu
+
+Bei „zusammengelegt“ ist der Eintrag jetzt ein Verweis auf den neuen Namen. Am Matterhorn gibt es keinen Lagerplatz, nur Hütten und Stellen.
+
+**Everest** (369 Zeilen)
+
+| Alt | Höhe alt | Neu | Höhe neu | Englisch | |
+|---|---|---|---|---|---|
+| Basislager der Tschechen 1994 auf der Imja-Seite | 4970 | Basislager auf der Imja-Seite | 4970 | Base Camp on the Imja side |  |
+| Basislager der Italiener 2004 auf der Imja-Moräne | 5100 | Basislager auf der Imja-Moräne | 5100 | Base Camp on the Imja moraine |  |
+| Vorgeschobenes Basislager der Italiener 2004 am Ostende der Moräne | 5250 | Vorgeschobenes Basislager am Ostende der Moräne | 5250 | Advanced Base Camp at the east end of the moraine |  |
+| Basislager der Niederländer 1983 | 5000 | Basislager unter der Nordwestwand | 5000 | Base Camp below the northwest face |  |
+| Lager 1 der Niederländer 1983 | 5250 | Geröllabsatz unter der Nordwestwand, 5.250 m | 5250 | Scree shelf below the northwest face, 5,250 m |  |
+| Basislager der Amerikaner 1980 auf dem Imja-Gletscher | 5120 | Basislager auf der Imja-Moräne | 5100 | Base Camp on the Imja moraine | zusammengelegt |
+| Vorgeschobenes Basislager der Amerikaner 1980 | 5280 | Vorgeschobenes Basislager am Fuß des Nordgrats | 5280 | Advanced Base Camp at the foot of the north ridge |  |
+| Basislager Pareshaya Gyab | 5087 | Pareshaya Gyab | 5087 | Pareshaya Gyab |  |
+| Hochlager an der Südseite | 5600 | An der Südseite | 5600 | On the south side |  |
+| Sattel am Nordgrat | 5700 | Sattel zwischen Island Peak und Lhotse Shar | 5700 |  | zusammengelegt |
+| Biwak der Briten 1992 am Südwestgrat | 5400 | Geröllabsatz am Südwestgrat | 5400 | Scree shelf on the southwest ridge |  |
+| Lager der Briten 1953 auf etwa 18.000 Fuß | 5486 | Am oberen Rand der Wiesen | 5486 | At the upper edge of the meadows |  |
+| Basislager Süd im Khumbu | 5364 | Basislager im Khumbu | 5364 | Khumbu Base Camp |  |
+| Lager 1 über dem Eisbruch | 6065 | Über dem Eisbruch, 6.050 m | 6065 | Above the icefall, 6,050 m |  |
+| Lager 2 im Westlichen Cwm | 6400 | Im Westlichen Cwm | 6400 | In the Western Cwm |  |
+| Lager 3 an der Lhotse-Flanke | 7162 | An der Lhotse-Flanke, 7.150 m | 7162 | On the Lhotse Face, 7,150 m |  |
+| Gelbes Band | 7467 | Gelbes Band | 7600 |  | berichtigt |
+| Lager 4 an der Schildkröte (Turtle) | 7900 | An der Schildkröte | 7900 | At the Turtle |  |
+| Basislager der Sowjets 1990 am Rand des Lhotse-Gletschers | 5090 | Basislager am Rand des Lhotse-Gletschers, 5.100 m | 5090 | Base Camp at the edge of the Lhotse Glacier, 5,100 m |  |
+| Lager 1 der Sowjets 1990 an den unteren Felsbändern | 6000 | An den unteren Felsbändern | 6000 | At the lower rock bands |  |
+| Lager 2 der Sowjets 1990 rechts des Zentralcouloirs | 6550 | Rechts des Zentralcouloirs | 6550 | Right of the central couloir |  |
+| Lager 3 der Sowjets 1990 | 6800 | Firnabsatz in der Südwand, 6.800 m | 6800 | Snow ledge on the south face, 6,800 m |  |
+| Lager 4 der Sowjets 1990 hinter einem Felsvorsprung | 7100 | Hinter einem Felsvorsprung | 7100 | Behind a rock outcrop |  |
+| Lager 5 der Sowjets 1990 auf dem Pfeiler | 7350 | Auf dem Pfeiler, 7.350 m | 7350 | On the pillar, 7,350 m |  |
+| Lager 6 der Sowjets 1990 | 7800 | Felsabsatz in der Südwand, 7.800 m | 7800 | Rock ledge on the south face, 7,800 m |  |
+| Schneehöhle der Sowjets 1990 (Lager 7) | 8250 | Felsabsatz in der Südwand, 8.250 m | 8250 | Rock ledge on the south face, 8,250 m |  |
+| Biwak 1 Česens unter dem überhängenden Felssporn | 7500 | Unter dem überhängenden Felssporn | 7500 | Below the overhanging rock spur |  |
+| Biwak 2 Česens am Fuß des Felspfeilers | 8200 | Am Fuß des Felspfeilers | 8200 | At the foot of the rock pillar |  |
+| Hauptgipfel des Lhotse (Beginn des Grats zum Lhotse Middle) | 8516 | Lhotse | 8516 |  | zusammengelegt |
+| Lager 5 der Russen 2001 am Nordgrat des Lhotse | 8120 | Am Nordgrat des Lhotse | 8120 | On the north ridge of Lhotse |  |
+| Basislager der Russen 1998 am Lhotse-Shar-Gletscher | 5200 | Basislager am Lhotse-Shar-Gletscher, 5.200 m | 5200 | Base Camp on the Lhotse-Shar Glacier, 5,200 m |  |
+| Lager 1 der Russen 1998 auf dem Südostgrat des Lhotse Shar | 5700 | Auf dem Südostgrat des Lhotse Shar | 5700 | On the southeast ridge of Lhotse Shar |  |
+| Lager 2 der Russen 1998 auf einem Eisturm | 6500 | Auf einem Eisturm | 6500 | On an ice tower |  |
+| Lager 3 der Russen 1998 in der Südostflanke unter einer Randkluft | 7300 | In der Südostflanke unter einer Randkluft | 7300 | On the southeast flank below a bergschrund |  |
+| Lager 4 der Russen 1998 unter einer Randkluft | 7800 | Unter einer Randkluft | 7800 | Below a bergschrund |  |
+| Schneekuppe am Ende der Fixseile 1998 | 8019 | Schneekuppe vor dem Gipfelaufbau | 8019 |  | berichtigt |
+| Gipfel Lhotse Shar | 8383 | Lhotse Shar | 8383 |  | zusammengelegt |
+| Basislager der Russen 2000 unter der Südwand | 5100 | Basislager unter der Südwand, 5.100 m | 5100 | Base Camp below the south face, 5,100 m |  |
+| Vorgeschobenes Basislager der Russen 2000 | 5250 | Vorgeschobenes Basislager unter der Südwand | 5250 | Advanced Base Camp below the south face |  |
+| Lager 1 der Russen 2000 | 5800 | Geröllabsatz unter der Südwand, 5.800 m | 5800 | Scree shelf below the south face, 5,800 m |  |
+| Lager 2 der Russen 2000 | 6250 | Firnabsatz in der Südwand, 6.250 m | 6250 | Snow ledge on the south face, 6,250 m |  |
+| Basislager am Lhotse-Shar-Gletscher (Österreicher 1970) | 5220 | Basislager am Lhotse-Shar-Gletscher, 5.220 m | 5220 | Base Camp on the Lhotse-Shar Glacier, 5,220 m |  |
+| Lager 1 der Österreicher 1970 über dem Sattel | 5900 | Über dem Sattel, 5.900 m | 5900 | Above the col, 5,900 m |  |
+| Lager 2 der Österreicher 1970 auf gegrabener Terrasse | 6700 | Auf gegrabener Terrasse | 6700 | On a dug terrace |  |
+| Lager 3 der Österreicher 1970 auf dem obersten Hängegletscher | 7200 | Auf dem obersten Hängegletscher | 7200 | On the uppermost hanging glacier |  |
+| Lager 4 der Österreicher 1970 links am Südostgrat | 7600 | Links am Südostgrat | 7600 | To the left on the southeast ridge |  |
+| Schneekuppe vor dem Gipfelaufbau | 8000 | Schneekuppe vor dem Gipfelaufbau | 8019 |  | zusammengelegt |
+| Basislager der Japaner 1965 am Rand des Lhotse-Gletschers | 5350 | Basislager am Rand des Lhotse-Gletschers, 5.350 m | 5350 | Base Camp at the edge of the Lhotse Glacier, 5,350 m |  |
+| Lager 1 der Japaner 1965 über dem Sattel | 5850 | Über dem Sattel, 5.850 m | 5850 | Above the col, 5,850 m |  |
+| Lager 2 der Japaner 1965 | 6350 | Felsabsatz am Südgrat, 6.350 m | 6350 | Rock ledge on the south ridge, 6,350 m |  |
+| Lager 3 der Japaner 1965 | 6650 | Firnabsatz am Südgrat, 6.650 m | 6650 | Snow ledge on the south ridge, 6,650 m |  |
+| Lager 4 der Japaner 1965 | 7050 | Firnabsatz am Südgrat, 7.050 m | 7050 | Snow ledge on the south ridge, 7,050 m |  |
+| Lager 5 der Japaner 1965 | 7300 | Firnabsatz am Südgrat, 7.300 m | 7300 | Snow ledge on the south ridge, 7,300 m |  |
+| Vorgeschobenes Basislager Nord | 6500 | Vorgeschobenes Basislager am Fuß des Nordsattels | 6500 | Advanced Base Camp at the foot of the North Col |  |
+| Nordgrat 7400 (Lager der Chinesen 1960) | 7400 | Firnabsatz am Nordgrat, 7.400 m | 7400 | Snow ledge on the north ridge, 7,400 m |  |
+| Lager 6 der Chinesen 1960 (8100) | 8100 | Felsabsatz am Nordostgrat, 8.100 m | 8100 | Rock ledge on the northeast ridge, 8,100 m |  |
+| Lager 7 der Chinesen 1960 am Nordostgrat (8500) | 8500 | Firnabsatz am Nordostgrat, 8.500 m | 8500 | Snow ledge on the northeast ridge, 8,500 m |  |
+| Biwak 1 Messner 1980 auf dem Nordgrat (7800) | 7800 | Firnabsatz am Nordgrat, 7.800 m | 7800 | Snow ledge on the north ridge, 7,800 m |  |
+| Biwak 2 Messner 1980 unter dem Nordostgrat (8200) | 8200 | Unter dem Nordostgrat | 8200 | Below the northeast ridge |  |
+| Lager 3 der Australier 1984 am Eingang des Großen Couloirs (7500) | 7500 | Am Eingang des Großen Couloirs | 7500 | At the entrance of the Great Couloir |  |
+| Lager 4 der Australier 1984 im Großen Couloir (8150) | 8150 | Im Großen Couloir | 8150 | In the Great Couloir |  |
+| Lager 2 der Australier 1984 (6900) | 6900 | Firnabsatz in der Nordwand, 6.900 m | 6900 | Snow ledge on the north face, 6,900 m |  |
+| Lager 3 der Japaner 1980 (6905) | 6905 | Firnabsatz in der Nordwand, 6.905 m | 6905 | Snow ledge on the north face, 6,905 m |  |
+| Lager 4 der Japaner 1980 (7700) | 7700 | Firnabsatz in der Nordwand, 7.700 m | 7700 | Snow ledge on the north face, 7,700 m |  |
+| Lager 5 der Japaner 1980 im Japanischen Couloir (8230) | 8230 | Im Japanischen Couloir | 8230 | In the Japanese Couloir |  |
+| Lager 3 West der Amerikaner 1963 (7250) | 7250 | Westschulter | 7250 | West Shoulder |  |
+| Lager 4 West auf dem Westgrat (7650) | 7650 | Felsabsatz am Westgrat, 7.650 m | 7650 | Rock ledge on the west ridge, 7,650 m |  |
+| Lager 5 der Amerikaner 1963 im Hornbein-Couloir (8290) | 8290 | Im Hornbein-Couloir | 8290 | In the Hornbein Couloir |  |
+| Lager 2 der Jugoslawen 1979 auf dem Westgrat (6770) | 6770 | Firnabsatz am Westgrat, 6.750 m | 6770 | Snow ledge on the west ridge, 6,750 m |  |
+| Lager 3 der Jugoslawen 1979 (7170) | 7170 | Firnabsatz am Westgrat, 7.150 m | 7170 | Snow ledge on the west ridge, 7,150 m |  |
+| Lager 5 der Jugoslawen 1979 auf dem Westgrat (8100) | 8100 | Felsabsatz am Westgrat, 8.100 m | 8100 | Rock ledge on the west ridge, 8,100 m |  |
+| Lager 3 der Briten 1975 (7000) | 7000 | Firnabsatz in der Südwestwand, 7.000 m | 7000 | Snow ledge on the southwest face, 7,000 m |  |
+| Lager 4 der Briten 1975 (7220) | 7220 | Firnabsatz in der Südwestwand, 7.200 m | 7220 | Snow ledge on the southwest face, 7,200 m |  |
+| Lager 5 der Briten 1975 (7770) | 7770 | Firnabsatz in der Südwestwand, 7.750 m | 7770 | Snow ledge on the southwest face, 7,750 m |  |
+| Lager 6 der Briten 1975 über dem Felsband (8320) | 8320 | Über dem Felsband, 8.320 m | 8320 | Above the rock band, 8,320 m |  |
+| Lager 3 der Polen 1980 (7200) | 7200 | Firnabsatz am Südpfeiler | 7200 | Snow ledge on the south pillar |  |
+| Lager 4 der Polen 1980 (8050) | 8050 | Felsabsatz am Südpfeiler | 8050 | Rock ledge on the south pillar |  |
+| Lager 5 der Polen 1980 über dem Felsband (8300) | 8300 | Über dem Felsband, 8.300 m | 8300 | Above the rock band, 8,300 m |  |
+| Lager 2 der Sowjets 1982 (7350) | 7350 | Firnabsatz am Südwestpfeiler, 7.350 m | 7350 | Snow ledge on the southwest pillar, 7,350 m |  |
+| Lager 3 der Sowjets 1982 (7850) | 7850 | Felsabsatz am Südwestpfeiler, 7.850 m | 7850 | Rock ledge on the southwest pillar, 7,850 m |  |
+| Lager 4 der Sowjets 1982 (8250) | 8250 | Felsabsatz am Südwestpfeiler, 8.250 m | 8250 | Rock ledge on the southwest pillar, 8,250 m |  |
+| Lager 5 der Sowjets 1982 auf dem Westgrat (8500) | 8500 | Felsabsatz am Westgrat, 8.500 m | 8500 | Rock ledge on the west ridge, 8,500 m |  |
+| Basislager Kangshung (5240) | 5240 | Basislager am Kangshung-Gletscher | 5240 | Base Camp on the Kangshung Glacier |  |
+| Lager 2 der Amerikaner 1983 auf dem Pfeiler (6250) | 6250 | Auf dem Pfeiler, 6.250 m | 6250 | On the pillar, 6,250 m |  |
+| Lager 3 der Amerikaner 1983 (6700) | 6700 | Felsabsatz in der Kangshung-Wand | 6700 | Rock ledge on the Kangshung Face |  |
+| Lager 4 der Amerikaner 1983 (7160) | 7160 | Firnabsatz in der Kangshung-Wand | 7160 | Snow ledge on the Kangshung Face |  |
+| Hochlager der Amerikaner 1983 (8000) | 8000 | Firnabsatz unter dem Südostgrat | 8000 | Snow ledge below the southeast ridge |  |
+| Lager 4 der Kanadier 1986 auf dem Sporn (7300) | 7250 | Westschulter | 7250 | West Shoulder | zusammengelegt |
+| Lager 5 der Kanadier 1986 (7620) | 7620 | Firnabsatz am Nordsporn | 7620 | Snow ledge on the north spur |  |
+| Lager 6 der Kanadier 1986 am Fuß des Hornbein-Couloirs (8170) | 8170 | Am Fuß des Hornbein-Couloirs | 8170 | At the foot of the Hornbein Couloir |  |
+| Vorgeschobenes Basislager der Japaner 1995 (6350) | 6350 | Vorgeschobenes Basislager am Fuß des Nordostgrats | 6350 | Advanced Base Camp at the foot of the northeast ridge |  |
+| Lager 5 der Japaner 1995 auf dem Nordostgrat (7850) | 7850 | Firnabsatz am Nordostgrat, 7.850 m | 7850 | Snow ledge on the northeast ridge, 7,850 m |  |
+| Lager III der Briten 1922 am Ostrongbuk-Gletscher (21,000 ft) | 6400 | Am Ostrongbuk-Gletscher | 6400 | On the East Rongbuk Glacier |  |
+| Lager V der Briten 1922 am Nordgrat (25,000 ft) | 7620 | Felsabsatz am Nordgrat, 7.600 m | 7620 | Rock ledge on the north ridge, 7,600 m |  |
+| Lager 2 der Briten 1953 im Eisbruch (5900) | 5900 | Im Eisbruch, 5.900 m | 5900 | In the icefall, 5,900 m |  |
+| Lager 3 der Briten 1953 am oberen Ende des Eisbruchs (6200) | 6170 | Am oberen Ende des Eisbruchs, 6.150 m | 6170 | At the upper end of the icefall, 6,150 m |  |
+| Lager 4 der Briten 1953, vorgeschobenes Basislager im Westlichen Cwm (6400) | 6400 | Im Westlichen Cwm | 6400 | In the Western Cwm | zusammengelegt |
+| Lager 5 der Briten 1953 am Fuß der Lhotse-Flanke (6700) | 6700 | Am Fuß der Lhotse-Flanke | 6700 | At the foot of the Lhotse Face |  |
+| Lager 6 der Briten 1953 an der Lhotse-Flanke (7000) | 7000 | An der Lhotse-Flanke, 7.000 m | 7000 | On the Lhotse Face, 7,000 m |  |
+| Lager 7 der Briten 1953 an der Lhotse-Flanke (7300) | 7300 | An der Lhotse-Flanke, 7.300 m | 7300 | On the Lhotse Face, 7,300 m |  |
+| Lager 8 der Briten 1953 auf dem Südsattel (7900) | 7900 | Auf dem Südsattel | 7900 | On the South Col |  |
+| Lager 9 der Briten 1953 am Südostgrat (8500) | 8500 | Firnabsatz am Südostgrat, 8.500 m | 8500 | Snow ledge on the southeast ridge, 8,500 m |  |
+| Basislager am Nuptse-Gletscher, Westufer | 5180 | Basislager am Westufer des Nuptse-Gletschers | 5180 | Base Camp on the west bank of the Nuptse Glacier |  |
+| Lager I (1961) auf Schneehängen unter dem Mittelgrat | 5485 | Felsabsatz unter dem Mittelgrat | 5485 | Rock ledge below the central ridge |  |
+| Lager II (1961) auf dem Mittelgrat | 5800 | Felsabsatz am Mittelgrat | 5800 | Rock ledge on the central ridge |  |
+| Lager III (1961) auf winziger Plattform oben auf einem Felspfeiler | 6035 | Auf winziger Plattform oben auf einem Felspfeiler | 6035 | On a tiny platform high on a rock pillar |  |
+| Lager IV (1961) auf dem Schneesattel, wo der Grat auf die Wand trifft | 6300 | Auf dem Schneesattel zwischen Grat und Wand | 6300 | At the snow col between ridge and face |  |
+| Lager V (1961) oben am steilen Eishang über Lager IV | 6580 | Am oberen Ende des Eishangs | 6580 | At the upper end of the ice slope |  |
+| Lager VI (1961) an der unteren Ecke des unteren Schneefelds | 6860 | An der unteren Ecke des unteren Schneefelds | 6860 | At the lower corner of the lower snowfield |  |
+| Lager VII (1961) auf sehr kleiner Plattform am Rand des oberen Schneefelds | 7160 | Auf sehr kleiner Plattform unter der Gipfelrinne | 7160 | On a very small platform below the summit gully |  |
+| Lager VIII (1961) auf kleiner Felsleiste in der Gipfelrinne | 7250 | Auf kleiner Felsleiste in der Gipfelrinne | 7250 | On a small rock shelf in the summit gully |  |
+| Vorgeschobenes Basislager auf dem Gletscher unter der Südwand (2008) | 5500 | Vorgeschobenes Basislager auf dem Gletscher unter der Südwand | 5500 | Advanced Base Camp on the glacier below the south face |  |
+| Biwak auf 6500 m an der Südwand (2006 Glairon-Rappaz, 2008) | 6500 | Firnabsatz in der Südwand, 6.500 m | 6500 | Snow ledge on the south face, 6,500 m |  |
+| Biwak auf 6800 m an der Südwand (2008) | 6800 | Firnabsatz in der Südwand des Nuptse | 6800 | Snow ledge on the south face of Nuptse |  |
+| Vorgeschobenes Basislager auf dem Gletscher unter der Westwand (1997) | 5200 | Vorgeschobenes Basislager auf dem Gletscher unter der Westwand | 5200 | Advanced Base Camp on the glacier below the west face |  |
+| Biwak auf 5900 m unter hartem Eis der Westwand (1997) | 5900 | Unter hartem Eis der Westwand | 5900 | Below hard ice of the west face |  |
+| Biwak auf 6300 m in einer überhängenden Spalte (1997) | 6300 | Felsabsatz in der Westwand, 6.300 m | 6300 | Rock ledge on the west face, 6,300 m |  |
+| Biwak auf 6700 m zwischen dünnen Eisblöcken und Fels (1997) | 6700 | Zwischen dünnen Eisblöcken und Fels | 6700 | Between thin ice blocks and the rock |  |
+| Höhle unter einem großen ruhenden Serac (Biwak 2014) | 6300 | Unter einem großen Serac | 6300 | Below a large serac |  |
+| Vorgeschobenes Basislager der Kanadier 1981 | 5500 | Vorgeschobenes Basislager am Fuß des Westgrats | 5500 | Advanced Base Camp at the foot of the west ridge |  |
+| Lager 1 der Kanadier 1981 | 6100 | Firnabsatz am Westgrat, 6.100 m | 6100 | Snow ledge on the west ridge, 6,100 m |  |
+| Basislager im Khumbu am Fuß des Eisbruchs (Nuptse 1979) | 5500 | Basislager im Khumbu am Fuß des Eisbruchs | 5500 | Base Camp in the Khumbu at the foot of the icefall |  |
+| Lager und Biwak am Fuß des Nordpfeilers (1996 Lager 3, 2012) | 6850 | Am Fuß des Nordpfeilers | 6850 | At the foot of the north pillar |  |
+| Schneehöhle am Bergschrund (1979) | 7160 | Am Bergschrund | 7160 | At the bergschrund |  |
+| Biwak auf dem Nordpfeiler (2012) | 7250 | Firnabsatz am Nordpfeiler | 7250 | Snow ledge on the north pillar |  |
+| Zweite Schneehöhle (1979) | 7550 | Firnabsatz am Nordgrat, 7.550 m | 7550 | Snow ledge on the north ridge, 7,550 m |  |
+| Basislager der Neuseeländer 1954 am Ende des Barun-Gletschers | 4880 | Basislager am Ende des Barun-Gletschers | 4880 | Base Camp at the end of the Barun Glacier |  |
+| Basislager der Franzosen 1954 im Barun-Tal | 4700 | Basislager im Barun-Tal, 4.700 m | 4700 | Base Camp in the Barun Valley, 4,700 m |  |
+| Lager 1 der Franzosen 1954 | 5300 | Firnabsatz in der Südwand, 5.300 m | 5300 | Snow ledge on the south face, 5,300 m |  |
+| Lager 2 der Franzosen 1954 | 5800 | Firnabsatz in der Südwand, 5.800 m | 5800 | Snow ledge on the south face, 5,800 m |  |
+| Lager 3 der Franzosen 1954 auf dem Chago-Gletscher | 6400 | Auf dem Chago-Gletscher | 6400 | On the Chago Glacier |  |
+| Lager 4 der Franzosen 1954 auf dem hängenden Balkon | 7000 | Auf dem hängenden Balkon | 7000 | On the hanging balcony |  |
+| Basislager der Spanier 1982 im Barun-Khola-Tal am Fuß des Makalu | 4800 | Basislager im Barun-Khola-Tal am Fuß des Makalu | 4800 | Base Camp in the Barun-Khola Valley at the foot of Makalu |  |
+| Lager 1 der Spanier 1982 | 5300 | Firnabsatz in der Südwand, 5.300 m | 5300 | Snow ledge on the south face, 5,300 m | zusammengelegt |
+| Lager 2 der Spanier 1982 am zweiten Eisriegel | 6200 | Am zweiten Eisriegel | 6200 | At the second ice barrier |  |
+| Lager 3 (Biwak) der Spanier 1982 nach der Mischwand | 6600 | Nach der Mischwand | 6600 | After the mixed wall |  |
+| Biwak der Spanier 1982 auf 7000 m | 7000 | Auf dem hängenden Balkon | 7000 | On the hanging balcony | zusammengelegt |
+| Basislager der Japaner 1976 am oberen Barun Gletscher | 5040 | Basislager am oberen Barun-Gletscher | 5040 | Base Camp on the upper Barun Glacier |  |
+| Lager 1 der Japaner 1976 | 5400 | Firnabsatz am Nordwestgrat, 5.400 m | 5400 | Snow ledge on the northwest ridge, 5,400 m |  |
+| Lager 2 der Japaner 1976 | 5920 | Firnabsatz am Nordwestgrat, 5.900 m | 5920 | Snow ledge on the northwest ridge, 5,900 m |  |
+| Lager 3 der Japaner 1976 | 6500 | Firnfläche am Nordwestgrat | 6500 | Snowfield on the northwest ridge |  |
+| Lager 4 der Japaner 1976 | 7200 | Felsabsatz am Nordwestgrat, 7.200 m | 7200 | Rock ledge on the northwest ridge, 7,200 m |  |
+| Basislager im Barun-Tal | 4850 | Basislager im Barun-Tal, 4.850 m | 4850 | Base Camp in the Barun Valley, 4,850 m |  |
+| Lager 1 der Franzosen 1955 | 5300 | Wiese am Fuß des Nordwestgrats | 5300 | Meadow at the foot of the northwest ridge |  |
+| Lager 2 der Franzosen 1955 (vorgeschobenes Basislager) | 5800 | Felsabsatz am Nordwestgrat, 5.800 m | 5800 | Rock ledge on the northwest ridge, 5,800 m |  |
+| Lager 3 der Franzosen 1955 am Chago-Gletscher | 6400 | Am Chago-Gletscher | 6400 | On the Chago Glacier |  |
+| Lager 4 der Franzosen 1955 | 7000 | Auf dem hängenden Balkon | 7000 | On the hanging balcony | zusammengelegt |
+| Lager 6 der Franzosen 1955 unter der Eiswand | 7800 | Unter der Eiswand | 7800 | Below the ice wall |  |
+| Lager 1 der Japaner 1970 im Eisbruch | 5300 | Im Eisbruch, 5.300 m | 5300 | In the icefall, 5,300 m |  |
+| Lager 2 der Japaner 1970 über dem Eisbruch | 5900 | Über dem Eisbruch, 5.900 m | 5900 | Above the icefall, 5,900 m |  |
+| Lager 3 der Japaner 1970 (vorgeschobenes Basislager) unter dem Südsattel | 6500 | Unter dem Südsattel | 6500 | Below the south col |  |
+| Lager 4 der Japaner 1970 auf dem Dom des Südostgrats | 7100 | Auf dem Dom des Südostgrats | 7100 | On the dome of the southeast ridge |  |
+| Lager 5 der Japaner 1970 in der Felsnische jenseits des Gendarmen | 7500 | In der Felsnische jenseits des Gendarmen | 7500 | In the rock niche beyond the gendarme |  |
+| Lager 6 der Japaner 1970 | 7850 | Firnabsatz am Südostgrat, 7.850 m | 7850 | Snow ledge on the southeast ridge, 7,850 m |  |
+| Basislager der Jugoslawen 1975 | 4950 | Basislager unter der Südwand, 4.950 m | 4950 | Base Camp below the south face, 4,950 m |  |
+| Lager 1 der Jugoslawen 1975 | 5850 | Firnabsatz in der Südwand, 5.850 m | 5850 | Snow ledge on the south face, 5,850 m |  |
+| Lager 2 der Jugoslawen 1975 am Fuß der Südwand | 6300 | Am Fuß der Südwand | 6300 | At the foot of the south face |  |
+| Biwak der Jugoslawen 1975 in der unteren Südwand | 6600 | Firnabsatz in der unteren Südwand | 6600 | Snow ledge on the lower south face |  |
+| Lager 3 der Jugoslawen 1975 | 7000 | Felsabsatz in der Südwand, 7.000 m | 7000 | Rock ledge on the south face, 7,000 m |  |
+| Lager 4 der Jugoslawen 1975 | 7500 | In der Felsnische jenseits des Gendarmen | 7500 | In the rock niche beyond the gendarme | zusammengelegt |
+| Lager 5 der Jugoslawen 1975 | 8050 | Firnabsatz in der Südwand, 8.050 m | 8050 | Snow ledge on the south face, 8,050 m |  |
+| Lager 1 der Tschechoslowaken 1976 | 5800 | Firnabsatz am Südwestpfeiler, 5.800 m | 5800 | Snow ledge on the southwest pillar, 5,800 m |  |
+| Lager 2 der Tschechoslowaken 1976 | 6200 | Firnabsatz am Südwestpfeiler, 6.200 m | 6200 | Snow ledge on the southwest pillar, 6,200 m |  |
+| Lager 3 der Tschechoslowaken 1976 | 6700 | Firnabsatz am Südwestpfeiler, 6.700 m | 6700 | Snow ledge on the southwest pillar, 6,700 m |  |
+| Lager 4 der Tschechoslowaken 1976 | 7300 | Firnabsatz am Südwestpfeiler, 7.300 m | 7300 | Snow ledge on the southwest pillar, 7,300 m |  |
+| Lager 5 der Tschechoslowaken 1976 auf dem Pfeilerkopf | 7850 | Firnabsatz am Südostgrat, 7.850 m | 7850 | Snow ledge on the southeast ridge, 7,850 m | zusammengelegt |
+| Lager 6 der Tschechoslowaken 1976 auf dem Sattel | 7950 | Auf dem Sattel | 7950 | At the col |  |
+| Lager 1 der Franzosen 1971 | 5300 | Felsabsatz am Westpfeiler, 5.300 m | 5300 | Rock ledge on the west pillar, 5,300 m |  |
+| Lager 2 der Franzosen 1971 (vorgeschobenes Basislager) | 5900 | Firnabsatz am Westpfeiler, 5.900 m | 5900 | Snow ledge on the west pillar, 5,900 m |  |
+| Lager 3 der Franzosen 1971 | 6550 | Felsabsatz am Westpfeiler, 6.550 m | 6550 | Rock ledge on the west pillar, 6,550 m |  |
+| Lager 4 der Franzosen 1971 (aus dem Hang geschnitten) | 7380 | Felsabsatz am Westpfeiler, 7.400 m | 7380 | Rock ledge on the west pillar, 7,400 m |  |
+| Lager 5 der Franzosen 1971 in einer Scharte | 7650 | In einer Scharte | 7650 | In a notch |  |
+| Lager 6 der Franzosen 1971 | 7700 | Felsabsatz am Westpfeiler, 7.700 m | 7700 | Rock ledge on the west pillar, 7,700 m |  |
+| Lager 1 der Japaner 1995 | 4670 | Felsabsatz am Nordostgrat, 4.650 m | 4670 | Rock ledge on the northeast ridge, 4,650 m |  |
+| Lager 2 der Japaner 1995 | 5180 | Firnabsatz am Nordostgrat, 5.200 m | 5180 | Snow ledge on the northeast ridge, 5,200 m |  |
+| Lager 3 der Japaner 1995 (vorgeschobenes Basislager) | 5650 | Unter der Eiswand am Nordostgrat | 5650 | Below the ice wall on the northeast ridge |  |
+| Lager 7 der Japaner 1995 am Nordwestgrat | 7650 | Firnabsatz am Nordwestgrat, 7.650 m | 7650 | Snow ledge on the northwest ridge, 7,650 m |  |
+| Lager 1 der Neuseeländer 1954 | 5180 | Geröllabsatz unter der Südwand, 5.200 m | 5180 | Scree shelf below the south face, 5,200 m |  |
+| Lager 2 der Neuseeländer 1954 | 5790 | Firnabsatz unter der Westwand | 5790 | Snow ledge below the west face |  |
+| Lager 3 der Neuseeländer 1954 | 6340 | Firnabsatz unter dem Makalu La | 6340 | Snow ledge below the Makalu La |  |
+| Lager 4 der Neuseeländer 1954 | 6700 | Firnabsatz am Makalu La | 6700 | Snow ledge at the Makalu La |  |
+| Lager 1 der Neuseeländer 1961 | 5180 | Geröllabsatz unter der Südwand, 5.200 m | 5180 | Scree shelf below the south face, 5,200 m | zusammengelegt |
+| Lager 2 der Neuseeländer 1961 | 5940 | Felsabsatz in der Nordwand, 5.950 m | 5940 | Rock ledge on the north face, 5,950 m |  |
+| Lager 3 der Neuseeländer 1961 | 6475 | Firnabsatz in der Nordwand, 6.500 m | 6475 | Snow ledge on the north face, 6,500 m |  |
+| Lager 4 der Neuseeländer 1961 auf dem Eisbuckel | 7010 | Auf dem Eisbuckel | 7010 | On the ice hump |  |
+| Lager 6 der Neuseeländer 1961 auf der Tibetseite | 7860 | Auf der Tibetseite | 7860 | On the Tibetan side |  |
+| Lager 7 der Neuseeländer 1961 | 8230 | Firnabsatz in der Nordwand, 8.250 m | 8230 | Snow ledge on the north face, 8,250 m |  |
+| Basislager der Amerikaner 1954 | 4725 | Basislager unter der Südwand, 4.700 m | 4725 | Base Camp below the south face, 4,700 m |  |
+| Lager 1 der Amerikaner 1954 | 5030 | Felsabsatz in der Südwand, 5.050 m | 5030 | Rock ledge on the south face, 5,050 m |  |
+| Lager 2 der Amerikaner 1954 | 5485 | Eisabsatz in der Südwand | 5485 | Ice ledge on the south face |  |
+| Lager 3 der Amerikaner 1954 | 6550 | Firnabsatz in der Südwand, 6.550 m | 6550 | Snow ledge on the south face, 6,550 m |  |
+| Lager 4 der Amerikaner 1954 | 6700 | Firnabsatz am Südwestpfeiler, 6.700 m | 6700 | Snow ledge on the southwest pillar, 6,700 m | zusammengelegt |
+| Lager 5 der Amerikaner 1954 | 7000 | Firnabsatz in der Südwand, 7.000 m | 7000 | Snow ledge on the south face, 7,000 m |  |
+| Biwak 1 an der Westwand 1981 | 6700 | Firnabsatz in der Westwand, 6.700 m | 6700 | Snow ledge on the west face, 6,700 m |  |
+| Biwak 2 an der Westwand 1981 | 7200 | Felsabsatz in der Westwand, 7.200 m | 7200 | Rock ledge on the west face, 7,200 m |  |
+| Biwak 3 an der Westwand 1981 über dem dritten Eisfeld | 7600 | Felsabsatz in der Westwand, 7.600 m | 7600 | Rock ledge on the west face, 7,600 m |  |
+| Biwak 4 an der Westwand 1981 | 7800 | Felsabsatz in der Westwand, 7.800 m | 7800 | Rock ledge on the west face, 7,800 m |  |
+| Basislager am Südwestgrat | 4575 | Basislager am Südwestgrat | 4575 | Base Camp on the southwest ridge |  |
+| Vorgeschobenes Basislager (Yak Camp) am Südwestgrat | 5100 | Vorgeschobenes Basislager am Südwestgrat | 5100 | Advanced Base Camp on the southwest ridge |  |
+| Lager 1 am Südwestgrat | 5700 | Felsabsatz am Südwestgrat | 5700 | Rock ledge on the southwest ridge |  |
+| Lager 2 auf dem Gelben Turm | 6080 | Auf dem Gelben Turm | 6080 | On the Yellow Tower |  |
+| Lager 3 unter der Dablam | 6277 | Unter der Dablam | 6277 | Below the Dablam |  |
+| Lager 1 der Amerikaner 1979 am Südwestgrat | 5813 | Firnabsatz am Südwestgrat | 5813 | Snow ledge on the southwest ridge |  |
+| Basislager auf dem Ama-Dablam-Gletscher (Franzosen 1979, Australier 1981) | 5100 | Basislager am Ama-Dablam-Gletscher | 5100 | Base Camp by the Ama-Dablam Glacier |  |
+| Lager 1 der Franzosen 1979 am Sattel der Nordschulter | 5850 | Am Sattel der Nordschulter | 5850 | At the col of the north shoulder |  |
+| Lager 2 der Franzosen 1979 am Nordgrat | 6000 | Felsabsatz am Nordgrat, 6.000 m | 6000 | Rock ledge on the north ridge, 6,000 m |  |
+| Lager 3 der Franzosen 1979 am Nordgrat | 6400 | Felsabsatz am Nordgrat, 6.400 m | 6400 | Rock ledge on the north ridge, 6,400 m |  |
+| Lager 1 der Australier 1981 auf dem Nordostsporn | 5500 | Felsabsatz am Nordostsporn | 5500 | Rock ledge on the northeast spur |  |
+| Lager 2 der Australier 1981 an der Nordschulter | 5800 | An der Nordschulter | 5800 | On the north shoulder |  |
+| Lager 3 der Australier 1981 am Nordgrat | 6100 | Firnabsatz am Nordgrat, 6.100 m | 6100 | Snow ledge on the north ridge, 6,100 m |  |
+| Lager 4 der Australier 1981 am oberen Nordgrat | 6500 | Firnabsatz am oberen Nordgrat | 6500 | Snow ledge on the upper north ridge |  |
+| Basislager der Briten 1959 am Fuß des Nordostsporns | 5030 | Basislager am Fuß des Nordostsporns | 5030 | Base Camp at the foot of the northeast spur |  |
+| Lager 1 der Briten 1959 am zweiten Einschnitt des Nordostsporns | 5440 | Am zweiten Einschnitt des Nordostsporns | 5440 | At the second notch of the northeast spur |  |
+| Lager 2 der Briten 1959 auf der Schulter | 5850 | Am Sattel der Nordschulter | 5850 | At the col of the north shoulder | zusammengelegt |
+| Lager 3 der Briten 1959 am Fuß des 45-Grad-Stücks | 6050 | Am Fuß des 45-Grad-Stücks | 6050 | At the foot of the 45-degree section |  |
+| Lager 4 der Briten 1959 unter dem Ende des 45-Grad-Stücks | 6350 | Unter dem Ende des 45-Grad-Stücks | 6350 | Below the end of the 45-degree section |  |
+| Lager 5 der Briten 1959 jenseits des Eisgrats | 6400 | Felsabsatz am Nordgrat, 6.400 m | 6400 | Rock ledge on the north ridge, 6,400 m | zusammengelegt |
+| Vorgeschobenes Basislager der Amerikaner 1985 am Fuß der Nordostwand | 5030 | Vorgeschobenes Basislager am Fuß der Nordostwand | 5030 | Advanced Base Camp at the foot of the northeast face |  |
+| Biwak 1 und Depot der Amerikaner 1985 am Beginn der schweren Kletterei | 5500 | Felsabsatz am Nordostsporn | 5500 | Rock ledge on the northeast spur | zusammengelegt |
+| Biwak 7 der Amerikaner 1985 unter dem Gipfel | 6700 | Unter dem Gipfel | 6700 | Below the summit |  |
+| Biwak 1 der Japaner 1985 am Fuß der Westwand | 5100 | Am Fuß der Westwand | 5100 | At the foot of the west face |  |
+| Biwak 2 der Japaner 1985 an der Westwand | 6250 | Felsabsatz in der Westwand, 6.250 m | 6250 | Rock ledge on the west face, 6,250 m |  |
+| Biwak 3 der Japaner 1985 auf der Westwand über dem Hängegletscher | 6550 | Auf der Westwand über dem Hängegletscher | 6550 | On the west face above the hanging glacier |  |
+| Biwak 1 der Slowenen 1996 auf dem Serac über der Randkluft | 5630 | Felsabsatz über der Randkluft | 5630 | Rock ledge above the bergschrund |  |
+| Lager der Briten 2001 unter Tsuro Ri am Nordwestgrat | 6100 | Unter Tsuro Ri am Nordwestgrat | 6100 | Below Tsuro Ri on the northwest ridge |  |
+| Lager der Briten 2001 am Nordgrat 100 m unter dem Gipfel | 6700 | Unter dem Gipfel | 6700 | Below the summit | zusammengelegt |
+| Hochlager der Neuseeländer 1954 auf dem kleinen Sattel unter dem Baruntse | 6700 | Auf dem kleinen Sattel unter dem Baruntse | 6700 | At the small col below Baruntse |  |
+| Basislager auf der Hunku-Seite westlich des West Col | 5440 | Basislager auf der Hunku-Seite westlich des West Col | 5440 | Base Camp on the Hunku side west of West Col |  |
+| Lager 2 in der Mulde am Fuß des Südostgrats | 6400 | In der Mulde am Fuß des Südostgrats | 6400 | In the hollow at the foot of the southeast ridge |  |
+| Basislager der Spanier 1980 am Barun-Gletscher | 5350 | Basislager am Barun-Gletscher | 5350 | Base Camp on the Barun Glacier |  |
+| Lager 1 der Spanier 1980 auf dem Gletscher nordwestlich des Punkts 6220 | 5650 | Auf dem Gletscher nordwestlich des Punkts 6220 | 5650 | On the glacier northwest of the Point 6220 |  |
+| Lager 2 der Spanier 1980 am Ostgrat | 6050 | Felsabsatz am Ostgrat, 6.050 m | 6050 | Rock ledge on the east ridge, 6,050 m |  |
+| Lager 3 der Spanier 1980 in einer kleinen Gletscherspalte | 6600 | Felsabsatz am Ostgrat, 6.600 m | 6600 | Rock ledge on the east ridge, 6,600 m |  |
+| Vorgeschobenes Basislager der Tschechen 1994 unter der Nordwestwand | 5600 | Vorgeschobenes Basislager unter der Nordwestwand | 5600 | Advanced Base Camp below the northwest face |  |
+| Biwak 1 der Tschechen 1994 | 5970 | Firnabsatz in der Westwand, 5.970 m | 5970 | Snow ledge on the west face, 5,970 m |  |
+| Biwak 2 der Tschechen 1994 | 6210 | Firnabsatz in der Westwand, 6.200 m | 6210 | Snow ledge on the west face, 6,200 m |  |
+| Biwak 3 der Tschechen 1994 | 6400 | Felsabsatz in der Westwand, 6.400 m | 6400 | Rock ledge on the west face, 6,400 m |  |
+| Biwak 4 der Tschechen 1994 am Fuß des Nordgrats | 6580 | Am Fuß des Nordgrats | 6580 | At the foot of the north ridge |  |
+| Lager 1 der Italiener 2004 am Pfeiler der Nordwestwand | 5900 | Am Pfeiler der Nordwestwand | 5900 | On the pillar of the northwest face |  |
+| Lager 2 der Italiener 2004 auf dem Pfeiler | 6200 | Auf dem Pfeiler, 6.200 m | 6200 | On the pillar, 6,200 m |  |
+| Lager 3 der Italiener 2004 am Nordgrat | 6700 | Firnabsatz am Nordgrat, 6.700 m | 6700 | Snow ledge on the north ridge, 6,700 m |  |
+| Lager 2 der Niederländer 1983 | 5500 | Geröllabsatz unter der Nordwestwand, 5.500 m | 5500 | Scree shelf below the northwest face, 5,500 m |  |
+| Lager 3 der Niederländer 1983 | 6220 | Felsabsatz in der Nordwestwand, 6.200 m | 6220 | Rock ledge on the northwest face, 6,200 m |  |
+| Biwak der Niederländer 1983 | 6600 | Felsabsatz in der Nordwestwand, 6.600 m | 6600 | Rock ledge on the northwest face, 6,600 m |  |
+| Lager 1 der Amerikaner 1980 | 5600 | Vorgeschobenes Basislager unter der Nordwestwand | 5600 | Advanced Base Camp below the northwest face | zusammengelegt |
+| Biwak 1 der Russen 1995 am oberen Ende des Eisbruchs | 5950 | Am oberen Ende des Eisbruchs, 5.950 m | 5950 | At the upper end of the icefall, 5,950 m |  |
+| Biwak 2 der Russen 1995 am Beginn des Westpfeilers | 6100 | Am Beginn des Westpfeilers | 6100 | At the start of the west pillar |  |
+| Biwak 3 der Russen 1995 am Westpfeiler | 6350 | Felsabsatz am Westpfeiler, 6.350 m | 6350 | Rock ledge on the west pillar, 6,350 m |  |
+| Biwak 4 der Russen 1995 am Westpfeiler | 6510 | Firnabsatz am Westpfeiler, 6.500 m | 6510 | Snow ledge on the west pillar, 6,500 m |  |
+| Biwak 5 der Russen 1995 am Westpfeiler | 6710 | Felsabsatz am Westpfeiler, 6.700 m | 6710 | Rock ledge on the west pillar, 6,700 m |  |
+| Biwak 6 der Russen 1995 unter dem Südgipfel am Südostgrat | 6950 | Unter dem Südgipfel am Südostgrat | 6950 | Below the south summit on the southeast ridge |  |
+| Basislager der Tschechen 2021 | 5600 | Basislager unter der Westwand, 5.600 m | 5600 | Base Camp below the west face, 5,600 m |  |
+| Biwak 1 der Tschechen 2021 unter einem überhängenden Serac | 5800 | Unter einem überhängenden Serac | 5800 | Below an overhanging serac |  |
+| Biwak 2 der Tschechen 2021 | 6200 | Felsabsatz in der Westwand, 6.200 m | 6200 | Rock ledge on the west face, 6,200 m |  |
+| Biwak 3 der Tschechen 2021 | 6500 | Felsabsatz in der Westwand, 6.500 m | 6500 | Rock ledge on the west face, 6,500 m |  |
+| Biwak 4 der Tschechen 2021 unter dem Gipfelgrat | 6900 | Unter dem Gipfelgrat | 6900 | Below the summit ridge |  |
+| Vorgeschobenes Basislager der Briten 2016 bei einem kleinen See | 5300 | Vorgeschobenes Basislager bei einem kleinen See | 5300 | Advanced Base Camp near a small lake |  |
+| Lager der Briten 1953 am See am Kopf des Imja Gletschers | 5100 | Am See am Kopf des Imja-Gletschers | 5100 | By the lake at the head of the Imja Glacier |  |
+| Hochbasislager am Zusammenfluss von Chago- und Barun-Gletscher | 5400 | Basislager am Zusammenfluss von Chago- und Barun-Gletscher | 5400 | Base Camp at the confluence of the Chago and Barun Glaciers |  |
+| Basislager der Jugoslawen 1990 oberhalb von Chhukung | 4850 | Basislager oberhalb von Chhukung | 4850 | Base Camp above Chhukung |  |
+| Basislager der Polen 1981 unter der Westwand | 5400 | Basislager unter der Westwand, 5.400 m | 5400 | Base Camp below the west face, 5,400 m |  |
+| Basislager im Hongu-Tal unter der Nordseite | 4970 | Basislager im Hongu-Tal unter der Nordseite | 4970 | Base Camp in the Hongu Valley below the north side |  |
+| Basislager der Japaner 1962 im Hongu Khola | 4800 | Basislager im Hongu Khola | 4800 | Base Camp in the Hongu Khola |  |
+| Basislager der Briten 2016 (Hubschrauber) | 5000 | Basislager unter dem Nordsporn | 5000 | Base Camp below the north spur |  |
+| Lager 1 (1962) auf dem Gletscher zwischen Westgrat und Südgrat | 5200 | Auf dem Gletscher zwischen Westgrat und Südgrat | 5200 | On the glacier between the west ridge and the south ridge |  |
+| Lager 2 (1962) im Eisbruch | 5700 | Im Eisbruch, 5.700 m | 5700 | In the icefall, 5,700 m |  |
+| Lager 3 (1962) auf dem Südgrat | 6300 | Felsabsatz am Südgrat, 6.300 m | 6300 | Rock ledge on the south ridge, 6,300 m |  |
+| Lager 4 (1962) auf dem Südgrat | 6650 | Felsabsatz am Südgrat, 6.650 m | 6650 | Rock ledge on the south ridge, 6,650 m |  |
+| Schneehöhle (1962) knapp über dem Gendarm | 6850 | Knapp über dem Gendarm | 6850 | Just above the gendarme |  |
+| Vorgeschobenes Basislager der Briten 1991 | 5170 | Vorgeschobenes Basislager unter dem Südgrat | 5170 | Advanced Base Camp below the south ridge |  |
+| Lager 1 der Briten 1991 am Beginn des Südgrats | 5740 | Am Beginn des Südgrats | 5740 | At the start of the south ridge |  |
+| Lager 2 der Briten 1991 auf einem dünnen Schneegrat | 6280 | Auf einem dünnen Schneegrat | 6280 | On a thin snow ridge |  |
+| Biwak der Briten 1991 in einer Spalte über dem Felsriegel | 6800 | Über dem Felsriegel | 6800 | Above the rock barrier |  |
+| Lager 3 der Koreaner 1986 knapp unter dem Südgrat | 6430 | Knapp unter dem Südgrat | 6430 | Just below the south ridge |  |
+| Biwak der Koreaner 1986 auf dem Südgrat | 6980 | Firnabsatz am Südgrat, 7.000 m | 6980 | Snow ledge on the south ridge, 7,000 m |  |
+| Lager 1 auf dem unteren Westgrat | 6100 | Felsabsatz am unteren Westgrat | 6100 | Rock ledge on the lower west ridge |  |
+| Lager und Biwak auf dem Westgrat | 6600 | Felsabsatz am Westgrat, 6.600 m | 6600 | Rock ledge on the west ridge, 6,600 m |  |
+| Lager 1 der Japaner 1986 auf der Moräne | 5600 | Felsabsatz unter der Südseite | 5600 | Rock ledge below the south side |  |
+| Lager unter der Nordwand (2021) | 5450 | Unter der Nordwand | 5450 | Below the north face |  |
+| Biwak 1 (2021) am Fuß der Schlüsselstelle | 6400 | Am Fuß der Schlüsselstelle | 6400 | At the foot of the crux |  |
+| Biwak 2 (2021) über der Schlüsselstelle | 6700 | Über der Schlüsselstelle | 6700 | Above the crux |  |
+| Mera Hochlager | 5800 | Mera-Hochlager | 5800 | Mera High Camp |  |
+| Basislager der Westwand 1985 | 4400 | Basislager unter der Westwand, 4.400 m | 4400 | Base Camp below the west face, 4,400 m |  |
+| Vorgeschobenes Basislager der Westwand 1985 | 4600 | Vorgeschobenes Basislager unter der Westwand | 4600 | Advanced Base Camp below the west face |  |
+| Basislager im Sanu Tal 2009 | 4700 | Basislager im Sanu-Tal | 4700 | Base Camp in the Sanu Valley |  |
+| Erstes Biwak von Simpson 2009 im Felsgrat | 5900 | Im Felsgrat | 5900 | On the rock ridge |  |
+| Zweites Biwak von Simpson 2009 in der Gletscherspalte | 6250 | In der Gletscherspalte | 6250 | In the crevasse |  |
+| Lager 3 der Chinesen 1960 unter dem Nordsattel (6400) | 6400 | Unter dem Nordsattel | 6400 | Below the North Col |  |
+| Lager 1 der Australier 1984 (5800) | 5800 | Felsterrasse am Zentralen Rongbuk-Gletscher | 5800 | Rock terrace on the Central Rongbuk Glacier |  |
+| Lager 1 der Japaner 1980 auf dem Zentralen Rongbuk-Gletscher (5640) | 5640 | Auf dem Zentralen Rongbuk-Gletscher | 5640 | On the Central Rongbuk Glacier |  |
+| Vorgeschobenes Basislager der Japaner 1980 (6150) | 6150 | Vorgeschobenes Basislager unter der Nordwand | 6150 | Advanced Base Camp below the north face |  |
+| Lager 2 der Kanadier 1986 am Fuß des Sporns (5900) | 5900 | Am Fuß des Sporns | 5900 | At the foot of the spur |  |
+| Basislager bei Gorak Shep (Pumori) | 5300 | Basislager bei Gorak Shep | 5300 | Base Camp near Gorak Shep |  |
+| Lager 1 (1962) am Fuß der Südostwand | 5500 | Am Fuß der Südostwand | 5500 | At the foot of the southeast face |  |
+| Lager 2 (1962) auf einer Eiskanzel in der Südostwand | 6050 | Auf einer Eiskanzel in der Südostwand | 6050 | On an ice pulpit on the southeast face |  |
+| Lager 3 (1962) am Sattel Pass der Enttäuschten zwischen Nordostgrat und Lingtren | 6220 | Am Sattel zwischen Nordostgrat und Lingtren | 6220 | At the col between the northeast ridge and Lingtren |  |
+| Lager 4 (1962) auf einer waagrechten Wechte mitten im Nordostgrat | 6425 | Auf einer waagrechten Wechte mitten im Nordostgrat | 6425 | On a horizontal cornice in the middle on the northeast ridge |  |
+| Pumori-Hospiz (Lager 5, 1962) auf der Schulter unter dem Gipfelaufbau | 6650 | Auf der Schulter unter dem Gipfelaufbau | 6650 | On the shoulder below the summit block |  |
+| Depotlager am Fuß der Südostrippe | 5700 | Am Fuß der Südostrippe | 5700 | At the foot of the southeast rib |  |
+| Lager 1 oben auf der Südostrippe | 6200 | Oben auf der Südostrippe | 6200 | High on the southeast rib |  |
+| Lager 2 knapp unter dem Ostsattel | 6455 | Knapp unter dem Ostsattel | 6455 | Just below the east col |  |
+| Basislager der Franzosen 1972 am Seeufer bei Gorak Shep | 5200 | Basislager am Seeufer bei Gorak Shep | 5200 | Base Camp on the lake shore near Gorak Shep |  |
+| Lager 1 (1972) auf der Moräne unter dem Kala Patthar | 5450 | Auf der Moräne unter dem Kala Patthar | 5450 | On the moraine below Kala Patthar |  |
+| Lager 2 (1972) auf der Sporneskante unter dem zweiten Felsvorsprung | 6100 | Auf der Sporneskante unter dem zweiten Felsvorsprung | 6100 | On the crest of the spur below the second rock outcrop |  |
+| Lager 3 (1972) unter dem dritten Felsvorsprung | 6550 | Unter dem dritten Felsvorsprung | 6550 | Below the third rock outcrop |  |
+| Lager 1 (1974) auf dem Gletscher am Fuß der Westwand | 5620 | Auf dem Gletscher am Fuß der Westwand | 5620 | On the glacier at the foot of the west face |  |
+| Lager 2 (1974) in der Westwand | 5940 | Firnabsatz in der Westwand, 5.940 m | 5940 | Snow ledge on the west face, 5,940 m |  |
+| Lager 3 (1974) in der oberen Westwand | 6650 | Felsabsatz in der oberen Westwand | 6650 | Rock ledge on the upper west face |  |
+| Biwak 1 (2017) am Wandfuß | 6000 | Am Wandfuß | 6000 | At the foot of the face |  |
+| Biwak 2 (2017) unter einem großen Felsblock | 6400 | Unter einem großen Felsblock | 6400 | Below a large boulder |  |
+| Biwak 3 und Zeltplatz (2017), von einer Lawine zerstört | 6580 | Firnabsatz in der Südwand, 6.600 m | 6580 | Snow ledge on the south face, 6,600 m |  |
+| Basislager der Slowenen 1997 beim See | 5400 | Basislager beim See | 5400 | Base Camp near the lake |  |
+| Lager 1 der Slowenen 1997 | 5860 | Felsabsatz in der Südostwand, 5.850 m | 5860 | Rock ledge on the southeast face, 5,850 m |  |
+| Lager 4 der Japaner 1995 | 6300 | Firnabsatz am Nordostgrat, 6.300 m | 6300 | Snow ledge on the northeast ridge, 6,300 m |  |
+| Lager 5 der Japaner 1995 am Südwestende des Grats | 6820 | Am Südwestende des Grats | 6820 | At the southwest end of the ridge |  |
+| Lager 6 der Japaner 1995 auf dem Plateau östlich des Makalu La | 7350 | Auf dem Plateau östlich des Makalu La | 7350 | On the plateau east of Makalu La |  |
+| Basislager auf der Yakweide unter der Westwand | 4725 | Basislager auf der Yakweide unter der Westwand | 4725 | Base Camp on the yak pasture below the west face |  |
+| Lager am Südwestgrat auf einem Absatz (Lager 2 1982) | 5800 | Am Südwestgrat auf einem Absatz | 5800 | On the southwest ridge on a ledge |  |
+| Biwak 1988 unter der Eiswand der Westrippe | 5395 | Unter der Eiswand der Westrippe | 5395 | Below the ice wall of the west rib |  |
+| Lager 1 der Neuseeländer 1992 an der Westrippe | 5600 | Felsabsatz an der Westrippe | 5600 | Rock ledge on the west rib |  |
+| Absatz und Biwakplatz auf halber Höhe der Westrippe | 5800 | Absatz auf halber Höhe der Westrippe | 5800 | Ledge halfway up the west rib |  |
+| Biwak 1988 unter den Schneepilzen der Westrippe | 5944 | Unter den Schneepilzen der Westrippe | 5944 | Below the snow mushrooms of the west rib |  |
+| Lager 2 der Neuseeländer 1992 oben an der Westrippe | 6200 | Firnabsatz oben an der Westrippe | 6200 | Snow ledge high on the west rib |  |
+| Biwak 200 m über dem üblichen Basislager (Hák und Groh 2023) | 4900 | Unter der Westwand | 4900 | Below the west face |  |
+| Mulde unter dem Nordwestgrat, Plattform für zwei Zelte (Biwak 1) | 5900 | Felsabsatz in der Nordwand, 5.900 m | 5900 | Rock ledge on the north face, 5,900 m |  |
+| Eisfahne unter den senkrechten Felsplatten (Biwak 2) | 6150 | Firnabsatz in der Nordwand, 6.150 m | 6150 | Snow ledge on the north face, 6,150 m |  |
+| Biwak am Ende des Grats auf der Gipfelhochfläche (gerechnet) | 6400 | Am Ende des Grats unter dem Gipfel | 6400 | At the end of the ridge below the summit |  |
+| Flache Stelle auf dem Gratrücken (Lager 2 der Franzosen 1984) | 6000 | Flache Stelle auf dem Gratrücken | 6000 | Level spot on the crest of the ridge |  |
+| Gratansatz des Südostgrats (Lager 1 der Franzosen 1984) | 5670 | Am Fuß des Südostgrats | 5670 | At the foot of the southeast ridge |  |
+| Hochlager auf dem ebenen Teil des Südostgrats | 5400 | Auf dem ebenen Teil des Südostgrats | 5400 | On the level part of the southeast ridge |  |
+| Lager am versteckten See | 5030 | Am versteckten See | 5030 | By the hidden lake |  |
+| Basislager unter dem Südostgrat | 4800 | Basislager unter dem Südostgrat | 4800 | Base Camp below the southeast ridge |  |
+| Biwak der Amerikaner 1991 auf unsicherer Moräne | 5700 | Felsabsatz am Westpfeiler, 5.700 m | 5700 | Rock ledge on the west pillar, 5,700 m |  |
+| Lager 2 der Amerikaner 1991 auf dem unteren Pfeiler | 5950 | Auf dem unteren Pfeiler | 5950 | On the lower pillar |  |
+| Biwak 2017 auf dem Südwestpfeiler | 5700 | Felsabsatz am Südwestpfeiler, 5.700 m | 5700 | Rock ledge on the southwest pillar, 5,700 m |  |
+| Biwak 2018 auf dem großen freistehenden Turm | 5650 | Auf dem großen freistehenden Turm | 5650 | On the large free-standing tower |  |
+| Biwak 1 der Ukrainer 2014 in der Ostwand | 5570 | Felsabsatz in der Ostwand | 5570 | Rock ledge on the east face |  |
+| Biwak 2 der Ukrainer 2014 unter dem Ostgrat | 5950 | Unter dem Ostgrat | 5950 | Below the east ridge |  |
+| Vorgeschobenes Basislager der Slowenen 1997 | 4930 | Vorgeschobenes Basislager unter der Nordostwand | 4930 | Advanced Base Camp below the northeast face |  |
+| Basislager der Franzosen 1974 | 5150 | Basislager unter der Südostwand | 5150 | Base Camp below the southeast face |  |
+| Lager 1 der Franzosen 1974 an der Südostwand | 5500 | Felsabsatz in der Südostwand, 5.500 m | 5500 | Rock ledge on the southeast face, 5,500 m |  |
+| Lager 2 der Franzosen 1974 an der Südostwand | 6050 | Firnabsatz in der Südostwand | 6050 | Snow ledge on the southeast face |  |
+| Basislager der Ostwand 1989 | 4300 | Basislager unter der Ostwand, 4.300 m | 4300 | Base Camp below the east face, 4,300 m |  |
+| Vorgeschobenes Basislager der Ostwand 1989 | 5500 | Vorgeschobenes Basislager unter der Ostwand | 5500 | Advanced Base Camp below the east face |  |
+| Basislager 1995 östlich der Nordostschulter am Tawoche-Gletscher | 5060 | Basislager östlich der Nordostschulter am Tawoche-Gletscher | 5060 | Base Camp east of the northeast shoulder by the Tawoche Glacier |  |
+| Biwak 4 am Nordostpfeiler 1995 | 6050 | Felsabsatz am Nordostpfeiler | 6050 | Rock ledge on the northeast pillar |  |
+| Biwak 6 am Nordostpfeiler 1995 unter dem Gipfel | 6450 | Am Nordostpfeiler unter dem Gipfel | 6450 | On the northeast pillar below the summit |  |
+| Seen von Na Wagla, vorgeschobenes Basislager der Briten 1989 | 5060 | Seen von Na Wagla | 5060 | Na Wagla Lakes |  |
+| Biwak am Ostgrat vom 9. Dezember 1989 | 5800 | Felsabsatz am Ostgrat, 5.800 m | 5800 | Rock ledge on the east ridge, 5,800 m |  |
+| Biwak am Oberrand der Südostwand vom 10. Dezember 1989 | 6140 | Am Oberrand der Südostwand | 6140 | At the upper edge of the southeast face |  |
+| Biwak am Fuß der Nordwand 2009 | 4930 | Am Fuß der Nordwand | 4930 | At the foot of the north face |  |
+| Biwak auf der Nordwand 2009 (zweite Nacht) | 5600 | Auf der Nordwand, 5.600 m | 5600 | On the north face, 5,600 m |  |
+| Biwak auf der Nordwand 2009 (dritte Nacht) | 6100 | Auf der Nordwand, 6.100 m | 6100 | On the north face, 6,100 m |  |
+| Zeltplatz am Fuß des Nordpfeilers 2015 | 5000 | Zeltplatz am Fuß des Nordpfeilers | 5000 | Campsite at the foot of the north pillar |  |
+| Biwak auf dem Grat des Nordpfeilers 2015 | 5725 | Auf dem Grat des Nordpfeilers | 5725 | On the ridge of the north pillar |  |
+| Basislager von Steck 2005 | 5200 | Basislager unter der Ostwand, 5.200 m | 5200 | Base Camp below the east face, 5,200 m |  |
+| Basislager der Neuseeländer 1963 auf einer Yakweide | 4875 | Basislager auf einer Yakweide | 4875 | Base Camp on a yak pasture |  |
+| Lager 1 der Neuseeländer 1963 auf einem Schneefeld | 5500 | Felsabsatz unter der Nordostwand | 5500 | Rock ledge below the northeast face |  |
+| Lager 2 der Neuseeländer 1963 auf einem schmalen Schneeabsatz | 6100 | Auf einem schmalen Schneeabsatz | 6100 | On a narrow snow ledge |  |
+| Zweites Biwak am Südpfeiler 2010, erster Schnee unter dem Gipfel | 6100 | Unter dem Gipfel am Südpfeiler | 6100 | Below the summit on the south pillar |  |
+| Basislager unter der Nordwand (100 m unter der Dzongla-Lodge) | 4750 | Basislager unter der Nordwand | 4750 | Base Camp below the north face |  |
+| Basislager am Tsholo | 4665 | Basislager am Tsholo | 4665 | Base Camp at Tsholo |  |
+| Lager am See unter dem Südwestpfeiler | 5000 | Am See unter dem Südwestpfeiler | 5000 | By the lake below the southwest pillar |  |
+| Basislager der Amerikaner 1991 zwischen zwei Seen | 5200 | Basislager zwischen den Seen | 5200 | Base Camp between the lakes |  |
+| Vorgeschobenes Lager der Ukrainer unter der Ostwand | 5100 | Unter der Ostwand | 5100 | Below the east face |  |
+| Basislager der Japaner 1995 (Tibet) | 3920 | Basislager am Fuß des Nordostgrats | 3920 | Base Camp at the foot of the northeast ridge |  |
+| Gelbes Band | 7600 | Gelbes Band | 7600 |  | zusammengelegt |
+| Hillary-Stufe | 8790 | Hillary Step | 8790 |  | zusammengelegt |
+| Lager 2 auf dem Turm | 5950 | Auf dem Gelben Turm | 6080 |  | zusammengelegt |
+
+**K2** (41 Zeilen)
+
+| Alt | Höhe alt | Neu | Höhe neu | Englisch | |
+|---|---|---|---|---|---|
+| Lager 1 auf dem Schuttkegel am Fuß des Sporns (5400 m) | 5400 | Felsabsatz am Fuß des Sporns | 5400 | Rock ledge at the foot of the spur |  |
+| Lager 2 auf dem Schneesattel links der Rippe (5880 m) | 5880 | Am Sattel links der Rippe | 5880 | At the col left of the rib |  |
+| Lager 3 auf dem Felssattel (6310 m) | 6310 | Firnabsatz am Sattel | 6310 | Snow ledge at the col |  |
+| Lager 4 unter dem House-Kamin (6550 m) | 6550 | Unter dem House-Kamin | 6550 | Below House's Chimney |  |
+| Lager 5 über dem House-Kamin (6700 m) | 6700 | Über dem House-Kamin | 6700 | Above House's Chimney |  |
+| Lager 6 am Fuß der Black Pyramid (7000 m, 1954) | 7000 | Am Fuß der Black Pyramid | 7000 | At the foot of the Black Pyramid |  |
+| Lager 7 über der Black Pyramid (7350 m, 1954) | 7350 | Über der Black Pyramid | 7350 | Above the Black Pyramid |  |
+| Lager 8 unter der Eisstufe der Schulter (7740 m, 1954) | 7740 | Unter der Eisstufe der Schulter | 7740 | Below the ice step of the shoulder |  |
+| Lager 9 in den Felsen links des Couloirs (8050 m, 1954) | 8050 | In den Felsen links des Couloirs | 8050 | In the rocks left of the couloir |  |
+| Black Pyramid (höchster Punkt 7350 m) | 7350 | Black Pyramid | 7200 |  | berichtigt |
+| Negrotto-Sattel (6300 m) | 6208 | Negrotto-Sattel | 6300 |  | berichtigt |
+| Basislager am Savoia-Gletscher | 5529 | Basislager am Savoia-Gletscher | 5529 | Base Camp on the Savoia Glacier |  |
+| Basislager Dalsampa 2018 auf dem Gondokhoro-Gletscher (ca. 4200 m) | 4200 | Basislager auf dem Gondokhoro-Gletscher | 4200 | Base Camp on the Gondokhoro Glacier |  |
+| Lager I 1960 am Rand des Eisbruchs (4724 m) | 4724 | Am Rand des Eisbruchs | 4724 | At the edge of the icefall |  |
+| Lager III 1960, vorgeschobenes Basislager (6401 m) | 6401 | Firnabsatz in der Südostwand | 6401 | Snow ledge on the southeast face |  |
+| Lager VII 1960 in der Randkluft unter der Schlussrinne (7620 m) | 7620 | In der Randkluft unter der Schlussrinne | 7620 | In the bergschrund below the final gully |  |
+| Basislager Briten 1989 (4110 m) | 4110 | Basislager am Fuß des Ostgrats | 4110 | Base Camp at the foot of the east ridge |  |
+| Basislager Japaner 1985 im Yermanendu-Tal (4600 m) | 4600 | Basislager im Yermanendu-Tal | 4600 | Base Camp in the Yermanendu Valley |  |
+| Lager III Briten 1956 auf der Westscharte (6180 m) | 6180 | Auf der Westscharte | 6180 | On the west notch |  |
+| Lager IV Briten 1956 auf dem Westgrat (6439 m) | 6439 | Firnabsatz am Westgrat | 6439 | Snow ledge on the west ridge |  |
+| Lager III Franzosen 1956 auf der Rippe (5944 m) | 5944 | Auf der Rippe | 5944 | On the rib |  |
+| Lager IV Franzosen 1956 (6248 m) | 6248 | Felsabsatz am Südostgrat | 6248 | Rock ledge on the southeast ridge |  |
+| Basislager 1976 nahe dem traditionellen K2-Basislager (ca. 5000 m) | 5000 | Basislager auf dem Godwin-Austen-Gletscher | 5000 | Base Camp on the Godwin-Austen Glacier |  |
+| Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m) | 4600 | Am Fuß des Berges auf dem Baltoro-Gletscher | 4600 | At the foot of the mountain by the Baltoro Glacier |  |
+| Basislager am K2-Gletscher (4900 m) | 4900 | Basislager am K2-Gletscher | 4900 | Base Camp on the K2 Glacier |  |
+| Basislager Russen 2012 (4600 m) | 4600 | Basislager unterhalb des Muztagh Tower | 4600 | Base Camp below Muztagh Tower |  |
+| Basislager 1977 auf dem Trango-Gletscher (13 500 Fuß, 4115 m) | 4115 | Basislager auf dem Trango-Gletscher, 4.100 m | 4115 | Base Camp on the Trango Glacier, 4,100 m |  |
+| Lager I „the Beach“ der Grand Voyage (13 500 Fuß, 4115 m) | 4115 | Basislager am Rand des Trango-Gletschers | 4115 | Base Camp at the edge of the Trango Glacier |  |
+| Lager II der Grand Voyage am Fuß der Route (16 000 Fuß, 4877 m) | 4877 | Am Fuß der Route | 4877 | At the foot of the route |  |
+| Portaledge-Lager „Yellow Submarine“ der Grand Voyage (19 500 Fuß, 5944 m) | 5944 | Felsabsatz in der Ostwand | 5944 | Rock ledge on the east face |  |
+| Basislager Briten 1956 auf dem Muztagh-Gletscher (4285 m) | 4285 | Basislager auf dem Muztagh-Gletscher | 4285 | Base Camp on the Muztagh Glacier |  |
+| Lager I Briten 1956 auf dem Chagaran-Gletscher (4835 m) | 4835 | Auf dem Chagaran-Gletscher | 4835 | On the Chagaran Glacier |  |
+| Basislager auf dem Trango-Gletscher (4400 m) | 4400 | Basislager auf dem Trango-Gletscher, 4.400 m | 4400 | Base Camp on the Trango Glacier, 4,400 m |  |
+| Vorgeschobenes Basislager unter dem Shipton Spire (4450 m) | 4450 | Vorgeschobenes Basislager unter dem Shipton Spire | 4450 | Advanced Base Camp below Shipton Spire |  |
+| Basislager Österreicher 1985 im Mandu-Tal (4300 m) | 4300 | Basislager im Mandu-Tal | 4300 | Base Camp in the Mandu Valley |  |
+| Basislager auf dem Trango-Gletscher (4150 m) | 4150 | Basislager am Trango-Gletscher, 4.150 m | 4150 | Base Camp by the Trango Glacier, 4,150 m |  |
+| Boulder Camp unter einem Block am Fuß des Couloirs (4750 m) | 4750 | Unter einem Block am Fuß des Couloirs | 4750 | Below a boulder at the foot of the couloir |  |
+| Basislager 1988 auf dem Trango-Gletscher (4300 m) | 4300 | Basislager am Trango-Gletscher, 4.300 m | 4300 | Base Camp by the Trango Glacier, 4,300 m |  |
+| Basislager 1960 am Serac-Gletscher (13 500 Fuß, 4115 m) | 4115 | Basislager am Serac-Gletscher | 4115 | Base Camp on the Serac Glacier |  |
+| Black Pyramid | 7200 | Black Pyramid | 7200 |  | zusammengelegt |
+| Negrotto-Sattel | 6300 | Negrotto-Sattel | 6300 |  | zusammengelegt |
+
+**Annapurna** (52 Zeilen)
+
+| Alt | Höhe alt | Neu | Höhe neu | Englisch | |
+|---|---|---|---|---|---|
+| Basislager 1950 am Ende des Nord-Annapurna-Gletschers | 4077 | Basislager am Ende des Nord-Annapurna-Gletschers | 4077 | Base Camp at the end of the North Annapurna Glacier |  |
+| Lager 1 1950 am Fuß der Nordflanke | 5100 | Am Fuß der Nordflanke | 5100 | At the foot of the north flank |  |
+| Lager 5 1950 auf der Felsrippe | 7400 | Firnabsatz über der Felsrippe | 7400 | Snow ledge above the rock rib |  |
+| Basislager 1970 der Britischen Südwandexpedition im Sanctuary | 4420 | Basislager im Annapurna-Heiligtum, 4.400 m | 4420 | Base Camp in the Annapurna Sanctuary, 4,400 m |  |
+| Lager 5 1970 am Eisgrat unter der Felsbarriere | 6930 | Am Eisgrat unter der Felsbarriere | 6930 | On the ice ridge below the rock barrier |  |
+| Basislager 1977 der Holländer an der Nordseite | 4048 | Basislager an der Nordseite | 4048 | Base Camp on the north side |  |
+| Lager 4 1984 der Schweizer, Schneehöhle hinter dem Roc Noir | 7409 | Hinter dem Roc Noir | 7409 | Behind Roc Noir |  |
+| Lager 1 1965 auf der linken Seitenmoräne | 4300 | Felsabsatz am Fuß der Nordseite | 4300 | Rock ledge at the foot of the north side |  |
+| Basislager 1981 der Kanadier im Annapurna-Heiligtum | 4000 | Basislager im Annapurna-Heiligtum, 4.000 m | 4000 | Base Camp in the Annapurna Sanctuary, 4,000 m |  |
+| Hauptbasislager 1960 am Fuß der Annapurna IV | 4724 | Basislager am Fuß der Annapurna IV | 4724 | Base Camp at the foot of Annapurna IV |  |
+| Lager 3 1960 auf dem Dom (Schneeschulter am Nordwestgrat der Annapurna IV) | 6401 | Auf dem Dom | 6401 | On the dome |  |
+| Lager 5 1960 hinter der Schulter der Annapurna IV am Beginn des Grats | 7270 | Hinter der Schulter der Annapurna IV am Beginn des Grats | 7270 | Behind the shoulder of Annapurna IV at the start of the ridge |  |
+| Lager 6 1960 am Fuß der Gipfelpyramide (Höhenmesser 23.650 Fuß) | 7209 | Am Fuß der Gipfelpyramide | 7209 | At the foot of the summit pyramid |  |
+| Lager 5 1973 der Japaner auf dem Grat zwischen Annapurna IV und II | 7300 | Auf dem Grat zwischen Annapurna IV und II | 7300 | On the ridge between Annapurna IV and II |  |
+| Hochbiwak 1983 der Australier auf 7600 m | 7600 | Felsabsatz in der Südwand | 7600 | Rock ledge on the south face |  |
+| Vorgeschobenes Basislager 1988 der Briten | 4600 | Vorgeschobenes Basislager am Fuß des Ostgrats | 4600 | Advanced Base Camp at the foot of the east ridge |  |
+| Lager 1 1955 auf der ersten Stufe des Grats | 5441 | Auf der ersten Stufe des Grats | 5441 | On the first step of the ridge |  |
+| Lager 2 1955 | 6096 | Felsabsatz am Nordwestgrat | 6096 | Rock ledge on the northwest ridge |  |
+| Dom, Schneeschulter am Nordwestgrat | 6401 | Dom, Schneeschulter am Nordwestgrat der Annapurna IV | 6401 |  | zusammengelegt |
+| Lager 3 1955 am Fuß des Gipfelgrats | 6462 | Am Fuß des Gipfelgrats | 6462 | At the foot of the summit ridge |  |
+| Basislager 1976 der Deutschen oberhalb von Hoga | 3600 | Basislager oberhalb von Hoga | 3600 | Base Camp above Hoga |  |
+| Basislager 2003 der Tschechen | 4500 | Basislager unter der Südwestwand | 4500 | Base Camp below the southwest face |  |
+| Basislager 1971 bei Hinko | 3960 | Basislager bei Hinko | 3960 | Base Camp near Hinko |  |
+| Lager 1 1971 auf der Seitenmoräne des Südgletschers | 4575 | Auf der Seitenmoräne des Südgletschers | 4575 | On the lateral moraine of the south glacier |  |
+| Lager 2 1971 am Rand des Nordgletschers | 5180 | Am Rand des Nordgletschers | 5180 | At the edge of the north glacier |  |
+| Lager 3 1971 am Fuß des Hängegletschers | 5500 | Am Fuß des Hängegletschers | 5500 | At the foot of the hanging glacier |  |
+| Lager 4 1971 vor der großen Spalte | 6100 | Vor der großen Spalte | 6100 | In front of the large crevasse |  |
+| Basislager 1981 der Amerikaner südlich der Lawinenrinne | 4025 | Basislager südlich der Lawinenrinne | 4025 | Base Camp south of the avalanche gully |  |
+| Basislager 1957 am Westufer des Modi Khola | 3360 | Basislager am Westufer des Modi Khola | 3360 | Base Camp on the west bank of the Modi Khola |  |
+| Lager 3 1957 auf Eisbuckeln | 6100 | Felsabsatz unter dem Schneefeld | 6100 | Rock ledge below the snowfield |  |
+| Lager 4 1957 im Schneefeld unter dem Felspfeiler | 6220 | Im Schneefeld unter dem Felspfeiler | 6220 | On the snowfield below the rock pillar |  |
+| Hochlager 1957 unter dem Sattel im Nordgrat | 6400 | Unter dem Sattel im Nordgrat | 6400 | Below the col on the north ridge |  |
+| Basislager 1960 an der Sabche-Mündung (Akklimatisationslager) | 3622 | Basislager an der Sabche-Mündung | 3622 | Base Camp at the Sabche Mouth |  |
+| Basislager 1961 bei Manangbhot am Fuß des Eisbruchs | 3600 | Basislager bei Manangbhot am Fuß des Eisbruchs | 3600 | Base Camp near Manangbhot at the foot of the icefall |  |
+| Lager 3 1961 (vorgeschobenes Basislager) | 5730 | Firnabsatz unter dem Ostsattel, 5.750 m | 5730 | Snow ledge below the east col, 5,750 m |  |
+| Lager 5 1961 | 6797 | Firnabsatz unter dem Ostsattel, 6.800 m | 6797 | Snow ledge below the east col, 6,800 m |  |
+| Basislager 1970 der Japanerinnen | 3750 | Basislager am Fuß des Nordwestgrats | 3750 | Base Camp at the foot of the northwest ridge |  |
+| Lager 5 1970 auf dem Grat zwischen Gangapurna und Annapurna III | 6800 | Auf dem Grat zwischen Gangapurna und Annapurna III | 6800 | On the ridge between Gangapurna and Annapurna III |  |
+| Basislager 2021 der Ukrainer | 4600 | Basislager am Fuß des Südostgrats, 4.600 m | 4600 | Base Camp at the foot of the southeast ridge, 4,600 m |  |
+| Basislager 1955 im Sabzi Chu (Sabje Khola) | 4000 | Basislager im Sabzi Chu | 4000 | Base Camp in the Sabzi Chu |  |
+| Basislager 1965 der Deutschen im Annapurna-Heiligtum | 3750 | Basislager im Annapurna-Heiligtum, 3.750 m | 3750 | Base Camp in the Annapurna Sanctuary, 3,750 m |  |
+| Lager 2 1965 am Rand des Eisbruchs | 5000 | Am Rand des Eisbruchs | 5000 | At the edge of the icefall |  |
+| Lager 3 1965 auf der Felsrippe (Balkon) | 5700 | Firnabsatz an der Felsrippe | 5700 | Snow ledge on the rock rib |  |
+| Lager 4 1965 unter dem Eisabbruch | 6200 | Unter dem Eisabbruch | 6200 | Below the ice cliff |  |
+| Basislager 1979 der Italiener an der Südostseite der Fang | 4300 | Basislager auf der Südostseite der Fang | 4300 | Base Camp on the southeast side of the Fang |  |
+| Basislager 1974 der Briten auf Schnee | 4115 | Basislager am Fuß des Ostgrats | 4115 | Base Camp at the foot of the east ridge |  |
+| Lager 2 1974 in einer Spalte auf 19.800 Fuß | 6035 | In einer Spalte | 6035 | In a crevasse |  |
+| Hochlager 1974 auf dem Sattel über dem Schneedom | 6523 | Auf dem Sattel über dem Schneedom | 6523 | At the col above the snow dome |  |
+| Basislager 1980 der Japaner oberhalb von Bhratang | 3795 | Basislager oberhalb von Bhratang | 3795 | Base Camp above Bhratang |  |
+| Basislager 1982 der Koreanerinnen | 3800 | Basislager am Fuß des Südostgrats, 3.800 m | 3800 | Base Camp at the foot of the southeast ridge, 3,800 m |  |
+| Basislager 1983 der Jugoslawen nördlich des Bergs | 4900 | Basislager nördlich des Bergs | 4900 | Base Camp north of the mountain |  |
+| Roc Noir | 7485 | Khangsar Kang (Roc Noir) | 7485 |  | zusammengelegt |
+
+**Eiger** (32 Zeilen)
+
+| Alt | Höhe alt | Neu | Höhe neu | Englisch | |
+|---|---|---|---|---|---|
+| Konkordiahütte (SAC Grindelwald) | 2850 | Konkordiahütte (SAC) | 2850 |  | zusammengelegt |
+| Schwalbennest (Biwakplatz) | 2900 | Schwalbennest | 2900 | The Swallow's Nest |  |
+| Todesbiwak | 3500 | Todesbiwak | 3500 | Death Bivouac |  |
+| Ausstiegsrisse | 3880 | Ausstiegsrisse | 3840 |  | berichtigt |
+| Sattel zwischen Ebnefluh und Gletscherhorn | 3760 | Sattel zwischen Gletscherhorn und Ebnefluh | 3760 |  | zusammengelegt |
+| Ebnefluh | 3961 | Äbeni Flue / Ebnefluh | 3961 |  | zusammengelegt |
+| Mönchsjochhütte (SAC) | 3657 | Mönchsjochhütte | 3657 |  | zusammengelegt |
+| Ewigschneefeld (Lagerplatz am Fuß der Südwestflanke) | 3175 | Ewigschneefeld | 3175 | Ewigschneefeld |  |
+| Rottalhütte SAC | 2755 | Rottalhütte (SAC) | 2755 |  | zusammengelegt |
+| Schmadrihütte (AACB) | 2262 | Schmadrihütte SAC | 2262 |  | zusammengelegt |
+| Gletscherbecken unter der Lauper-Rippe (SummitPost: etwa 3100 m) | 3100 | Unter der Lauper-Rippe | 3100 | Below the Lauper Rib |  |
+| Petersgrat (Gletscherkamm) | 3190 | Petersgrat bei der Wetterlücke | 3190 |  | berichtigt |
+| Oberaletschhütte (SAC Chasseral) | 2640 | Oberaletschhütte (SAC) | 2640 |  | zusammengelegt |
+| Sattelhorn | 3744 | Sattelhorn (3743 m) | 3743 |  | zusammengelegt |
+| Finsteraarhornhütte (SAC Oberhasli) | 3048 | Finsteraarhornhütte (SAC) | 3048 |  | zusammengelegt |
+| Oberaarjoch | 3216 | Oberaarjoch | 3205 |  | zusammengelegt |
+| Oberaarjochhütte (SAC) | 3258 | Oberaarjochhütte (SAC) | 3258 |  | zusammengelegt |
+| Obers Studerjoch | 3398 | Oberes Studerjoch | 3398 |  | zusammengelegt |
+| Biwakplatz am Fuß der Nordwand | 3500 | Biwakplatz am Fuß der Nordwand | 3500 | Bivouac site at the foot of the north face |  |
+| Gletscherhorn | 3220 | Gletscherhorn beim Wilerhorn | 3220 |  | berichtigt |
+| Wetterhorn | 3233 | Wetterhorn beim Tschingelhorn | 3233 |  | berichtigt |
+| Schwieriger Riss | 2900 | Schwieriger Riss | 2720 |  | zusammengelegt |
+| Hinterstoisser-Quergang | 2950 | Hinterstoisser-Quergang | 2800 |  | zusammengelegt |
+| Schwalbennest | 2980 | Schwalbennest | 2900 |  | zusammengelegt |
+| Todesbiwak | 3340 | Todesbiwak | 3500 |  | zusammengelegt |
+| Drittes Eisfeld | 3350 | Drittes Eisfeld | 3420 |  | berichtigt |
+| Rampe | 3400 | Rampe | 3620 |  | zusammengelegt |
+| Brüchiges Band | 3580 | Brüchiges Band | 3700 |  | berichtigt |
+| Spinne | 3650 | Spinne (Weisse Spinne, Eisfeld) | 3780 |  | zusammengelegt |
+| Ausstiegsrisse | 3750 | Ausstiegsrisse | 3840 |  | zusammengelegt |
+| Corti-Biwak | 3750 | Corti-Biwak | 3900 |  | berichtigt |
+| Großer Turm | 3700 | Grosser Turm (Gendarm im Mittellegigrat) | 3692 |  | zusammengelegt |
+
+**Matterhorn** (10 Zeilen)
+
+| Alt | Höhe alt | Neu | Höhe neu | Englisch | |
+|---|---|---|---|---|---|
+| Capanna Giovanni Gnifetti | 3647 | Capanna Gnifetti | 3647 |  | zusammengelegt |
+| Gendarm (Breithornzwilling Ost) | 4106 | Breithorn, Gendarm | 4106 |  | zusammengelegt |
+| Roccia Nera | 4075 | Breithorn, Roccia Nera | 4075 |  | zusammengelegt |
+| Grand Gendarme | 4098 | Grand Gendarme der Dent Blanche | 4098 |  | berichtigt |
+| Schönbielhütte SAC | 2694 | Schönbielhütte | 2694 |  | zusammengelegt |
+| Cabane de Tracuit CAS | 3256 | Cabane de Tracuit | 3256 |  | zusammengelegt |
+| Grand Gendarme | 4329 | Grand Gendarme am Weisshorn | 4327 |  | zusammengelegt |
+| Grand Gendarme | 4327 | Grand Gendarme am Weisshorn | 4327 |  | berichtigt |
+| Breithorn | 3175 | Breithorn beim Färichhorn | 3175 |  | berichtigt |
+| Solvayhütte | 4003 | Solvayhütte (Notbiwak) | 4003 |  | zusammengelegt |
+
+### 6. Prüfungen
+
+- Neu: `verfahren/ortsnamen_pruefen.py` über alle Karten und im Spiel `Orte_stehen_nur_einmal_und_Lager_heissen_nach_dem_Ort`. Beide grün.
+- **Nummern:** Auf jeder Karte steht jeder Ort an derselben Stelle der Liste wie vorher. Die 175 neuen Etappenblätter haben dieselben Felder, Orte und Linien wie die alten.
+- **Alter Spielstand:** Eine Everest-Expedition, am 30. Tag mit der alten Karte gespeichert, lädt mit der neuen und läuft bis zum Ende weiter.
+- Kartenprüfung auf den 47 Karten mit geänderten Orten: alle in Ordnung.
+- Grün: Daten, Szenen, Linienplaner, Fern, Jahr, Lager, Pendeln, Karte, Gelände, Malen, Tourwertung, Fix 5. Kein Gesamtlauf.
+- `Am_Berg_nur_die_eigene_Linie_und_der_Weg_des_Punkts` war zwischendurch rot, auch ohne meine Änderungen. Mit dem neuesten Stand der anderen Chats ist sie grün.
+
+## 7. KARTEN-S 7, Stellen, die nach Menschen heißen (01.01.2027)
+
+### Kurz gesagt
+
+- **239 Stellen** auf den Karten heißen nach einem Menschen, **48 davon erst ab 1963.** Diese haben jetzt einen Namen nach der Lage für die Zeit davor, in beiden Sprachen, und ein Muster für einen neuen Namen.
+- **Verbunden:** 639 Lagerplätze, Orte, Abschnitte und Wegpunkte, in denen so eine Stelle vorkommt („Im Hornbein-Couloir“), zeigen auf sie und können den Namen mitwechseln.
+- **Andere markante Stellen:** 469 Orte und Abschnitte, die nur beschrieben sind („Enge Eisrinne“), haben ein Muster für einen Namen bekommen.
+- **Am Spiel ändert sich noch nichts.** Die heutigen Namen bleiben, alles ist dazugeschrieben. Nummern, Lagen und Werte sind auf allen Karten gleich geblieben, alte Spielstände laden.
+- **Wer damit weiterbaut:** Die Felder stehen in `FORMAT.md`, die Liste zum Ändern ist `verfahren/stellen/menschen.txt`.
+
+### Ab 1963 benannt
+
+Ein Stern heißt, das Jahr ist unsicher.
+
+| Karte | Stelle | heißt so seit | davor | englisch | Muster | Woher |
+|---|---|---|---|---|---|---|
+| Everest-Gegend, Khumbu | Hornbein-Couloir | 1963 | Steiles Couloir in der Nordwand | Steep couloir in the north face | {Name}-Couloir | Westgrat und Hornbein-Couloir, Mai 1963 |
+| Everest-Gegend, Khumbu | Bill's Buttress | 1982 * | Felspfeiler im unteren Nordostgrat | Rock buttress on the lower northeast ridge | {Name}-Pfeiler | Nordostgrat, erster Versuch 1982, ganzer Grat 1995 |
+| Mont Blanc | Messner-Rampe | 1969 | Steile Rampe in der Nordwand | Steep ramp in the north face | {Name}-Rampe | Les Droites, Nordwand 1969 |
+| Mont Blanc | Messner-Couloir | 1969 | Steile Rinne über der Randkluft | Steep gully above the bergschrund | {Name}-Couloir | Les Droites, Nordwand 1969 |
+| Mont Blanc | Gousseault-Variante | 1973 | Linke Rampe am Wandfuß | Left ramp at the foot of the face | {Name}-Variante | Grandes Jorasses, Nordwand 1973 |
+| Mont Blanc | Boivin-Rinne | 1975 | Steile Eisrinne links des Seracs | Steep ice gully left of the serac | {Name}-Rinne | Grand Pilier d'Angle, Nordwand 1975 |
+| Mont Blanc | Chéré-Couloir | 1976 * | Enge Eisrinne in der Nordwand | Narrow ice gully in the north face | {Name}-Couloir | Aiguille du Midi 1976, die Rinne am Mont Blanc du Tacul ohne Jahr |
+| Mont Blanc | Cordier-Pfeiler | 1970 | Pfeiler in der Westwand | Pillar in the west face | {Name}-Pfeiler | Grands Charmoz, Westwand 1970 |
+| Mont Blanc | Tournier-Sporn | 1971 * | Nordostsporn | Northeast spur | {Name}-Sporn | Aiguille du Midi, ganzer Sporn 1971, ein älteres Jahr ist nicht belegt |
+| Matterhorn und Walliser Alpen | Barmasse-Rinne | 2010 | Steile Rinne in der Südwand | Steep gully in the south face | {Name}-Rinne | Matterhorn, Südwand 2010 |
+| Dolomiten, Marmolada | Messner-Ausstieg | 1969 | Direkter Ausstieg über graue Platten | Direct finish up grey slabs | {Name}-Ausstieg | Marmolada, Südwand 1969 |
+| Yosemite-Tal | Jardine Traverse | 1981 * | Plattenquergang neben der Nose | Slab traverse beside the Nose | {Name}-Quergang | The Nose, freie Begehung 1993, der Quergang ist älter, Jahr unsicher |
+| Yosemite-Tal | Muir-Dach | 1965 * | Großes Dach in der Südwestwand | Great roof in the southwest face | {Name}-Dach | Muir Wall 1965 |
+| Fitz Roy und Cerro Torre | Goretta-Pfeiler | 1979 | Nordpfeiler | North pillar | {Name}-Pfeiler | Fitz Roy, Nordpfeiler 1979 |
+| Fitz Roy und Cerro Torre | Casarotto-Schulter | 1979 | Schulter auf dem Nordpfeiler | Shoulder on the north pillar | {Name}-Schulter | Fitz Roy, Nordpfeiler 1979 |
+| Fitz Roy und Cerro Torre | Couloir Fowler | 1999 | Eisrinne in der Ostwand | Ice gully in the east face | {Name}-Couloir | Ostwand 1999 |
+| Alaska Range, Denali | Messner-Rinne | 1976 | Breite Rinne in der Südwestflanke | Broad couloir in the southwest flank | {Name}-Rinne | Denali 1976 |
+| Alaska Range, Denali | Tamara's Traverse | 1981 * | Eisquergang im Nordpfeiler | Ice traverse on the north buttress | {Name}-Quergang | Mount Hunter, Nordpfeiler, Versuch 1981, Route 1983 |
+| Alaska Range, Mount Deborah | Levi's Bump | 1972 | Schneebuckel im Ostgrat | Snow bump on the east ridge | {Name}-Buckel | Mount Hayes, Ostgrat 1972 |
+| Kaisergebirge | Huber-Rath-Verschneidung | 1968 | Große Verschneidung in der Ostwand | Great corner in the east face | {Name}-Verschneidung | Fleischbank 1968 |
+| Bernina und Bergell | Comino Wand | 1978 | Steile Nordostwand | Steep northeast face | {Name}-Wand | Piz Spinas 1978 |
+| Gran Paradiso | Truc Sporn | 1976 | Sporn in der Ostwand | Spur in the east face | {Name}-Sporn | Gran Paradiso, Ostwand 1976 |
+| Tuolumne und Incredible Hulk | Secor Rinne | 1992 * | Rinne am Rand des Südostgletschers | Gully at the edge of the southeast glacier | {Name}-Rinne | Mount Ritter, die Rinne ist seit 1931 begangen, der Name kommt aus einem Führer, Jahr unsicher |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Bowie Couloir | 1983 | Steiles Couloir in der Südwand | Steep couloir in the south face | {Name}-Couloir | 1983 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Harris Jones Rib | 1969 | Rippe in der Ostwand | Rib in the east face | {Name}-Rippe | 1969 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Mortimer Sissons Gully | 1979 | Rinne neben dem Pfeiler | Gully beside the buttress | {Name}-Rinne | Mount Tasman 1979 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Sissons Buttress | 1975 | Pfeiler in der versteckten Wand | Buttress in the hidden face | {Name}-Pfeiler | Mount Tasman 1975 |
+| Steiner Alpen | Tomažs Pfeiler | 1971 | Pfeiler in der Nordwand | Pillar in the north face | {Name}-Pfeiler | Nordwand 1971 |
+| Banff und Bow Valley | Kahl Wand | 1971 | Steile Wand mit Kamin | Steep wall with a chimney | {Name}-Wand | Yamnuska 1971 |
+| Kanadische Rockies, Mount Edith Cavell | McKeith Spur | 1978 | Sporn in der Nordwand | Spur in the north face | {Name}-Sporn | Nordwand 1978 |
+| Cordillera Blanca, Huascarán Sur | Ferrari-Rinne | 1975 | Steile Rinne in der Südwestwand | Steep gully in the southwest face | {Name}-Rinne | Alpamayo 1975 |
+| Mount Kenya | Baillie's Biwak | 1963 * | Biwakplatz in der Südostwand | Bivouac site in the southeast face | {Name}-Biwak | Mount Kenya, Nelion, Jahr nicht belegt |
+| Garhwal Himalaya, Panchachuli II | Harish's Horror | 1973 | Geröllrinnen rechts des Eisbruchs | Scree gullies right of the icefall | {Name}-Rinne | Panchchuli II, Südwestgrat 1973 |
+| Garhwal Himalaya, Panchachuli II | Victor's Terror | 1992 * | Spaltenzone links des Eisbruchs | Crevassed ground left of the icefall | {Name}-Durchgang | Panchchuli II, nach Victor Saunders, 1992 |
+| Principal Cordillera, Aconcagua | Messner Rinne | 1974 | Rinne am linken Ausstieg | Gully by the left-hand finish | {Name}-Rinne | Aconcagua, Südwand 1974 |
+| Principal Cordillera, Aconcagua | Messner-Ausstieg | 1974 | Ausstieg links durch das Eisfeld | Left-hand finish up the ice field | {Name}-Ausstieg | Aconcagua, Südwand 1974 |
+| Central Tien Shan | Studenin-Rippe | 1968 | Rippe in der Nordwand | Rib in the north face | {Name}-Rippe | Nordwand 1968 |
+| Central Tien Shan | Kusmin-Rippe | 1964 | Nordrippe | North rib | {Name}-Rippe | Khan Tengri 1964 |
+| Pamir-Alai | Kostenko-Pfeiler | 1988 | Rechter Pfeiler | Right-hand pillar | {Name}-Pfeiler | Ak-Su 1988 |
+| Saint Elias Mountains, Mount Saint Elias | Mira Face | 1993 * | Steile Wand unter dem Nordwestpfeiler | Steep face below the northwest buttress | {Name}-Wand | Mount Saint Elias 1993, benannt nach Miroslav Šmíd, das Jahr ist unsicher |
+| Sentinel Range | Hahn Headwall | 2001 | Steiler Wandaufschwung über dem Gletscher | Steep headwall above the glacier | {Name}-Kopfwand | Mount Vinson 2001 |
+| Sentinel Range | Loretan Couloir | 1994 | Dünnes Couloir in der Südwand | Thin couloir in the south face | {Name}-Couloir | Südwand 1994 |
+| Lord Howe Island | Winklestein's Steeple | 1964 | Felsnadel im Südostgrat | Rock needle on the southeast ridge | {Name}-Nadel | Ball's Pyramid, Versuch 1964 |
+| Mulanje Massif | Gordon's Gully | 1975 | Grasrinne in der Ostwand | Grassy gully in the east face | {Name}-Rinne | Chambe 1975 |
+| Academy of Sciences Range | Borodkin-Rippe | 1968 * | Rippe zum Firnplateau | Rib to the firn plateau | {Name}-Rippe | Pik Kommunismus, die tschechoslowakische Route von 1967 berührt sie schon |
+| Academy of Sciences Range | Bessubkin-Sporn | 1971 | Nordsporn | North spur | {Name}-Sporn | Pik Chochlow 1971 |
+| Alaska Range, Denali | Colton-Leach-Rinne | 1981 | Eisrinne in der Westwand | Ice gully in the west face | {Name}-Rinne | Mount Huntington, Westwand 1981 |
+| Mount Kenya | Brocherel Couloir | 1974 * | Eiscouloir in der Ostwand | Ice couloir in the east face | {Name}-Couloir | Mount Kenya 1974, heißt nach einem der Erstbesteiger von 1899 |
+
+### Vor 1963 benannt
+
+Nur das Jahr ist eingetragen.
+
+| Karte | Stelle | heißt so seit |
+|---|---|---|
+| Everest-Gegend, Khumbu | Hillary Step | 1953 |
+| Everest-Gegend, Khumbu | Norton-Couloir | 1924 |
+| Baltoro, K2 | House-Kamin | 1938 |
+| Mont Blanc | Mailly-Verschneidung | 1962 * |
+| Mont Blanc | Allain-Riss | 1935 * |
+| Mont Blanc | Aureille-Feutren-Rinne | 1942 |
+| Mont Blanc | Boccalatte-Pfeiler | 1936 |
+| Mont Blanc | Bonattipfeiler | 1955 |
+| Mont Blanc | Burgener-Platte | 1882 |
+| Mont Blanc | Burgener-Riss | 1881 * |
+| Mont Blanc | Cordier-Couloir | 1875 |
+| Mont Blanc | Couloir Armand Charlet | 1924 |
+| Mont Blanc | Couloir Eccles | 1877 * |
+| Mont Blanc | Eccles-Couloir | 1877 * |
+| Mont Blanc | Couloir Gervasutti | 1929 |
+| Mont Blanc | Couturier-Couloir | 1932 |
+| Mont Blanc | Crozpfeiler | 1935 |
+| Mont Blanc | Croz-Sporn | 1935 |
+| Mont Blanc | Escarra-Rinne | 1929 |
+| Mont Blanc | Fissure Brown | 1954 |
+| Mont Blanc | Fissure Lambert | 1940 * |
+| Mont Blanc | Fontaine-Bänder | 1901 |
+| Mont Blanc | Forbes-Kante | 1899 |
+| Mont Blanc | Frendo-Pfeiler | 1941 |
+| Mont Blanc | Gervasutti-Pfeiler | 1951 |
+| Mont Blanc | Knubel-Riss | 1911 |
+| Mont Blanc | Kuffner-Grat | 1887 |
+| Mont Blanc | Migot-Sporn | 1929 |
+| Mont Blanc | Mummery-Riss | 1881 * |
+| Mont Blanc | Mummery-Rippe | 1936 |
+| Mont Blanc | Rébuffat-Riss | 1945 * |
+| Mont Blanc | Spencer-Rinne | 1898 * |
+| Mont Blanc | Walker-Sporn | 1938 |
+| Mont Blanc | Whymper-Couloir | 1865 |
+| Mont Blanc | Whymper-Rippe | 1865 |
+| Eiger, Mönch und Jungfrau | Hinterstoisser-Quergang | 1936 |
+| Eiger, Mönch und Jungfrau | Corti-Biwak | 1957 |
+| Eiger, Mönch und Jungfrau | Haslerrippe | 1904 |
+| Eiger, Mönch und Jungfrau | Lauper-Rippe | 1921 * |
+| Matterhorn und Walliser Alpen | Biner-Platte | 1872 * |
+| Matterhorn und Walliser Alpen | Echelle Jordan | 1867 * |
+| Matterhorn und Walliser Alpen | Lochmatter-Turm | 1900 * |
+| Matterhorn und Walliser Alpen | Marinelli-Couloir | 1872 |
+| Matterhorn und Walliser Alpen | Moseleyplatte | 1879 * |
+| Matterhorn und Walliser Alpen | Welzenbach-Rinne | 1925 |
+| Dolomiten, Marmolada | Cengia Solleder | 1926 |
+| Dolomiten, Marmolada | Enzesperger-Kamin | 1895 |
+| Dolomiten, Marmolada | Fehrmann-Riss | 1908 |
+| Dolomiten, Marmolada | Winklerriss | 1887 |
+| Dolomiten, Tre Cime di Lavaredo | Carlesso-Kamin | 1934 * |
+| Dolomiten, Tre Cime di Lavaredo | Cengia di Ball | 1857 |
+| Dolomiten, Tre Cime di Lavaredo | Cozzi-Kamin | 1910 |
+| Dolomiten, Tre Cime di Lavaredo | Grohmann-Band | 1863 |
+| Dolomiten, Tre Cime di Lavaredo | Kasparek-Band | 1950 * |
+| Dolomiten, Tre Cime di Lavaredo | Lettenbauer-Riss | 1925 |
+| Dolomiten, Tre Cime di Lavaredo | Preuss-Riss | 1911 |
+| Yosemite-Tal | Salathé Headwall | 1961 |
+| Yosemite-Tal | Salathé Roof | 1961 |
+| Yosemite-Tal | Salathé Ledge | 1946 |
+| Yosemite-Tal | Robbins Traverse | 1957 |
+| Yosemite-Tal | Harding Slot | 1959 |
+| Yosemite-Tal | Dolt Tower | 1958 |
+| Fitz Roy und Cerro Torre | Whillans-Rampe | 1962 |
+| Nanga Parbat | Löw-Eisfeld | 1962 * |
+| Nanga Parbat | Mummery-Rippe | 1895 |
+| Nanga Parbat | Merkl-Rinne | 1938 * |
+| Nanga Parbat | Merkl-Eisfeld | 1938 * |
+| Nanga Parbat | Welzenbach-Eisfeld | 1938 * |
+| Alaska Range, Denali | Browne Tower | 1912 * |
+| Alaska Range, Denali | Cassin Ledge | 1961 |
+| Alaska Range, Denali | Cook-Schulter | 1906 * |
+| Alaska Range, Denali | Washburn's Thumb | 1951 |
+| Wetterstein und Karwendel | Dibona-Rampe | 1910 * |
+| Wetterstein und Karwendel | Rainer-Riss | 1939 |
+| Wetterstein und Karwendel | Schmid-Barth-Kamin | 1908 |
+| Wetterstein und Karwendel | Schmid-Krebs-Verschneidung | 1931 * |
+| Kaisergebirge | Botzong-Kamin | 1895 |
+| Kaisergebirge | Dülfer-Quergang | 1912 |
+| Kaisergebirge | Dülferkamin | 1911 |
+| Kaisergebirge | Lucke-Strobl-Riss | 1947 |
+| Kaisergebirge | Matejak-Quergang | 1908 |
+| Kaisergebirge | Oppelband | 1908 |
+| Kaisergebirge | Rossi-Überhang | 1925 |
+| Kaisergebirge | Schmuck-Kamin | 1949 |
+| Kaisergebirge | Schöllhornrinne | 1886 |
+| Kaisergebirge | Winklerschlucht | 1886 |
+| Berchtesgadener Alpen | Schöllhornplatte | 1890 |
+| Großglockner und Zillertaler Alpen | Pallavicinirinne | 1876 |
+| Ortler, Adamello und Brenta | Ampferer-Wand | 1899 |
+| Ortler, Adamello und Brenta | Canalone Neri | 1911 * |
+| Ortler, Adamello und Brenta | Ertl-Rinne | 1931 |
+| Ortler, Adamello und Brenta | Lombardi-Biwak | 1960 * |
+| Ortler, Adamello und Brenta | Pooli-Wand | 1897 |
+| Ortler, Adamello und Brenta | Scotoni-Kamin | 1937 * |
+| Bernina und Bergell | Canalone Schenatti | 1878 * |
+| Bernina und Bergell | Cassin-Biwak | 1937 |
+| Bernina und Bergell | Klucker-Rinne | 1890 |
+| Bernina und Bergell | Rébuffat-Verschneidung | 1948 * |
+| Écrins | Boell Band | 1937 * |
+| Écrins | Couloir Coolidge | 1881 * |
+| Écrins | Couloir Duhamel | 1877 |
+| Écrins | Couloir Gravelotte | 1898 |
+| Écrins | Couloir Whymper | 1864 |
+| Écrins | Madier Riss | 1937 |
+| Écrins | Stofer Rillen | 1937 * |
+| Grigna und Resegone | Canalone Porta | 1915 * |
+| Grigna und Resegone | Dones Riss | 1915 |
+| High Sierra, Temple Crag | Underhill Couloir | 1931 |
+| High Sierra, Mount Whitney | Whitney Keeler Rinne | 1941 * |
+| Tuolumne und Incredible Hulk | Owens Rinne | 1872 * |
+| Neuseeländische Alpen, Mount Earnslaw | Schutter Band | 1914 * |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Stevenson Dick Couloir | 1941 |
+| Ben Nevis und Glencoe | Abraham-Band | 1900 |
+| Lake District | Collie Step | 1892 |
+| Lake District | Oppenheimer's Chimney | 1906 * |
+| Lake District | Robinson's Cairn | 1907 * |
+| Snowdonia | Thompson's Chimney | 1894 |
+| Hohe Tatra | Kupczyk-Wand | 1930 |
+| Hohe Tatra | Puškáš Pfeiler | 1948 |
+| Hohe Tatra | Stanisławski Kamin | 1932 |
+| Julische Alpen | Wagner-Rinne | 1906 |
+| Julische Alpen | Zimmer-Jahn-Ausstieg | 1906 |
+| Julische Alpen | Zimmers Fenster | 1906 |
+| Pyrenäen, Aneto | Jean-Arlaud-Rinne | 1927 * |
+| Picos de Europa | Loch der Cepeda | 1955 |
+| Kaukasus, Ushba | Cockin Biwak | 1888 |
+| North Cascades, Mount Baker | Winnies Slide | 1950 * |
+| Front Range | Clark's Arrow | 1950 * |
+| Front Range | Keplinger Couloir | 1868 |
+| Front Range | Lamb's Slide | 1871 |
+| Teton Range | Koven Couloir | 1931 |
+| Teton Range | Koven Kamin | 1931 |
+| Teton Range | Owen Kamin | 1898 |
+| Teton Range | Sargent Kamin | 1898 * |
+| Teton Range | Stettner Rinne | 1941 * |
+| Banff und Bow Valley | Perren Risse | 1950 * |
+| Kanadische Rockies, Mount Robson | Schwartz Bänder | 1924 * |
+| White Mountains und Maine, Mount Washington | Odell's Gully | 1928 |
+| Jotunheimen | Andrews Rinne | 1899 |
+| Jotunheimen | Halls hammer | 1882 * |
+| Jotunheimen | Heftyes Rinne | 1880 |
+| Mount Kenya | Firmin's Tower | 1944 |
+| Mount Kenya | Mackinder's Chimney | 1899 |
+| Mount Kenya | Shipton's Notch | 1929 |
+| Principal Cordillera, Aconcagua | Grajales Rinne | 1953 |
+| Central Tien Shan | Abalakow-Rippe | 1956 |
+| Himachal Himalaya, Indrasan | De-Graaff-Rinne | 1952 |
+| Apennin | Canale Jannetta | 1922 |
+| Devils Tower | Durrance-Kamin | 1938 |
+| Devils Tower | Wiessner Riss | 1937 |
+| Franconia Notch | Wiessner's Dike | 1933 |
+| Bugaboos | Wiessner-Überhang | 1940 |
+| Kilimanjaro | Hans-Meyer-Höhle | 1889 |
+| Kilimanjaro | Oehler-Rinne | 1912 |
+| Kilimanjaro | Gillman's Point | 1921 |
+| Selkirk Mountains | Feuz-Kamin | 1908 |
+| Rwenzori | Kraepelin-Spitze | 1932 |
+| Academy of Sciences Range | Kusmin-Sporn | 1959 |
+| Olympus Massif | Louki-Rinne | 1913 |
+| Trans-Alay Range | Lipkin-Felsen | 1934 |
+| Zion Canyon | Walter's Wiggles | 1926 |
+| Mont Blanc | Forbes-Spur | 1899 * |
+| Ortler, Adamello und Brenta | Fehrmann-Verschneidung | 1908 |
+| Ortler, Adamello und Brenta | Fehrmann-Wand | 1908 |
+| Cottische Alpen | Coolidge-Couloir | 1881 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Bowie Pfeiler | 1962 * |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Beare Step | 1894 * |
+| North Cascades, Mount Baker | Fisher Chimneys | 1939 * |
+| North Cascades, Mount Baker | Fraser Turm | 1927 * |
+| Drakensberg, Champagne Castle | Gray's Rinne | 1861 * |
+| Lofoten | Rubenson-Quergang | 1910 |
+| Dolomiten, Tre Cime di Lavaredo | Philipp-Flamm-Verschneidung | 1957 |
+| Oregon Cascades, Mount Hood | Cooper Spur | 1891 * |
+| Dolomiten, Marmolada | Schmittkamin | 1890 |
+| Wetterstein und Karwendel | Adamplatte | 1903 |
+| Kaisergebirge | Angermannrinne | 1895 * |
+| Kaisergebirge | Leuchsrinne | 1902 * |
+| Berchtesgadener Alpen | Dabelsteinplatte | 1947 * |
+| Hohe Tauern, Hochalmspitze | Gussenbauerrinne | 1871 * |
+| Großglockner und Zillertaler Alpen | Berglerrinne | 1929 |
+| Großglockner und Zillertaler Alpen | Pillwaxrinne | 1891 |
+| Großglockner und Zillertaler Alpen | Stüdlgrat | 1864 |
+| Dachstein | Steinerkamin | 1909 |
+| Dachstein | Pichlschritt | 1901 |
+| Gesäuse und Hochschwab, Heukuppe (Rax) | Spannaglriss | 1896 * |
+| Gesäuse und Hochschwab, Planspitze | Pichlbänder | 1900 |
+| Bernina und Bergell | Kuffnergrat | 1899 * |
+| Bernina und Bergell | Gaiserpfeiler | 1950 * |
+| Écrins | Brèche Zsigmondy | 1885 |
+| Écrins | Brèche Lory | 1882 * |
+| Rätikon | Blodigrinne | 1888 |
+
+### Punkte mit dem Namen einer Route oder eines Ereignisses
+
+Auf den Karten im Pamir und Tien Shan heißen viele Punkte nach der Route („Myslowski: Wandfuß“), dazu 23 einzelne Punkte wie „Umkehrpunkt Maestri“. Sie haben ihr Jahr und einen Namen nach der Lage, aber kein Muster, weil der Name zur Route gehört.
+
+### So entschieden
+
+- **Mehrere Namen auf einer Linie:** Steckt in einem Abschnitt noch eine zweite Stelle, steht auch sie dabei.
+- **Stellen ohne eigenen Punkt auf der Karte** (etwa die Messner-Rampe an den Droites) haben keinen neuen Punkt bekommen, sonst sähe die Karte anders aus. Ihre Angaben stehen im Abschnitt der Route.
+- **Klettergärten** sind ganz draußen, auch bei den Jahren. Grate sind nur dabei, wo sie als Ort oder häufig im Abschnitt vorkommen, sie heißen meist wie ihre Route.
+- **Namen von Bergen, Pässen, Hütten und Gletschern** bleiben. Was danach heißt (Lhotse-Couloir, Gardner-Rinne), ist keine Stelle nach einem Menschen.
+- **Unsichere Jahre:** Wo die Recherche kein Jahr nennt, gilt die erste Route durch die Stelle. Vor 1963 macht das im Spiel keinen Unterschied, unsicher und wichtig sind nur die mit Stern in der ersten Tabelle.
+
+### Später nachsehen
+
+- **Baillie's Biwak** (Mount Kenya) und **Secor Rinne** (Mount Ritter): Die Jahre sind geschätzt.
+- **Punkte mit Nation und Jahr** („Höchster Punkt der Briten 1982“) nennen keinen Menschen und blieben unverändert. Im World Mode verraten sie trotzdem etwas, das dort noch nicht geschehen ist. Vorschlag: im Auftrag zum World Mode mit ausblenden.
+- **Sätze in Abschnitten**, die erzählen, was jemand dort getan hat („nach Reinhold Messner …“), sind keine Namen von Stellen und blieben stehen. Auch dafür passt das Ausblenden im World Mode.
+- **Abschnitte sind nur auf Deutsch da.** Ihr Name nach der Lage ist deshalb auch nur deutsch, die Stelle selbst hat beide Sprachen.
+
+### Prüfungen
+
+- Neu: `verfahren/menschenstellen.py pruefe` über alle 320 Karten, 0 Fehler. Sie meldet auch jede Stelle, die nach einem bekannten Bergsteiger klingt und nicht in der Liste steht.
+- Neu im Spiel: `DatenTests.Stellen_mit_Menschennamen_haben_ihr_Jahr_und_einen_Namen_davor`. Grün sind auch die übrigen Prüfungen der Daten, der fernen Berge, der Etappenblätter und der alten Spielstände.
+- Verglichen: Auf allen 165 geänderten Karten ist außer den neuen Feldern alles gleich. Die Etappenblätter haben deshalb nur ihre Prüfzahl neu bekommen, an drei Karten neu gerechnet und gleich.
+- `verfahren/BERUEHMTE_STELLEN.md` hat die Spalte „heißt so seit“.
+
+## 8. KARTEN-S 8, die richtige Breite der Lawinen (01.01.2027)
+
+### Kurz gesagt
+Lawinen und fallendes Eis waren auf fast allen Karten zu schmal. Jetzt zählt auf jeder Karte auch, was neben dem Weg niedergeht. Neu gerechnet sind alle 267 Karten, auf denen es Lawinenhänge oder Gletscher gibt. Die übrigen 53 haben beides nicht. Berge, Wege, Lager und Nummern sind gleich geblieben, alte Spielstände laden weiter.
+
+- **Die Breite stimmt mit echten Lawinen überein.** Die kleinste ist in einer Rinne rund 50 m breit, die zweite rund 110 m, die dritte rund 170 m, die größte rund 290 m. Auf offenem Hang sind es 225, 335, 435 und 600 m. Die Lawine am Manaslu 2012 war 300 bis 700 m breit. Die 225 m aus dem Auftrag waren nur ausgerechnet, nicht gemessen. Darum musste die größte Stufe nicht breiter werden.
+- **Fallendes Eis** trifft jetzt umso breiter, je größer der Gletscher dahinter ist, von 75 bis 225 m. Dafür gibt es keine Quelle, es ist eine Annahme.
+- **Drei echte Unglücke passen, ohne dass etwas gedreht wurde.** Manaslu, Broad Peak und der Eisbruch am Everest liegen in der Bahn. Am Manaslu fehlte der Eisabbruch über Lager 3, er ist jetzt eingetragen.
+- **Eingetragen sind 44 Eisabbrüche**, die in der Recherche stehen und die das Programm nicht gefunden hat. Ihre genaue Lage ist geschätzt.
+- **Ein Fehler, der nebenbei auffiel:** Wohin nur die allergrößte Lawine reicht, galt im Spiel bisher als sicher, weil auf der Karte nicht stand, woher sie kommt. Das ist behoben.
+- **Die Lager 1, 2 und 4 am Everest** heißen jetzt „im unteren Westlichen Cwm“, „im oberen Westlichen Cwm“ und „auf dem Südsattel am Fuß des Südostgrats“.
+- **Zwei Prüfungen im Spiel sind jetzt rot**, beide am Eiger, weil die Leute mehr Gefahr sehen. Das gehört zum Eichen, Einzelheiten unten.
+- **Für das Eichen wichtig:** Hohe Berge sind jetzt deutlich gefährlicher. Auf dem Normalweg am Everest treffen im Mittel dreimal so viele Hänge jede Stelle, wenn die größte Lawine kommt. An der Annapurna fällt an der schlimmsten Stelle auf 4.800 m rechnerisch an jedem zweiten Tag Eis auf den Weg. Das ist wohl zu oft. Ich habe es nicht gedreht, denn das gehört zur Häufigkeit und nicht zur Breite.
+
+### 1. Breite je Stufe
+Gemessen an 1.000 Hängen auf Manaslu, Matterhorn, Mont Blanc und Everest, ganze Breite quer zur Bahn. In Klammern der Bereich, in dem 70 von 100 liegen.
+
+| Stufe | In der Rinne | Auf offenem Hang | Echt | Herkunft |
+|---|---|---|---|---|
+| 1, klein | 50 m (25 bis 80) | 225 m (212 bis 256) | von Menschen ausgelöst 50 m | Schweizer und Lütschg 2001 |
+| 2, mittel | 112 m (75 bis 160) | 336 m (287 bis 400) | tödliche 80 m, mittlere 50 bis 80 m | Schweizer und Lütschg 2001, SLF |
+| 3, groß | 168 m (128 bis 262) | 437 m (350 bis 560) | keine Breite genannt | ANNAHME |
+| 4, sehr groß | 288 m (237 bis 464) | 600 m (475 bis 800) | Manaslu 2012 300 bis 700 m | Alan Arnette, Alpine Journal 2013 |
+
+Zu jeder Seite neben dem Weg des Schnees zählen dafür 0, 25, 50 und 100 m dazu. Ohne diesen Zuschlag waren alle Stufen nur 100 bis 125 m breit. Auf offenem Hang sind die kleinen Lawinen breiter als in Wirklichkeit, weil nach dem Konzept (P101) immer der ganze Hang von rund 280 m abgeht. Das habe ich nicht geändert.
+
+Eisschlag: 3 Hektar Gletscher dahinter rund 75 m, 10 Hektar 100 m, 100 Hektar 185 m, ab 190 Hektar 225 m. ANNAHME, die Breite wächst wie die Seitenlänge der Eismasse.
+
+### 2. Bekannte Unglücke
+Werte der Karten vorher und nachher. Zahl der Hänge, die die Stelle bei Stufe 1, 2, 3 und 4 treffen, und Eisschlag je Tag.
+
+| Unglück | Stelle | Hänge vorher | Hänge nachher | Eis je Tag |
+|---|---|---|---|---|
+| Manaslu, 23.09.2012 | Lager 3, 6.800 m | 2, 3, 3, 3 | 2, 5, 7, 10 | 0 → 0,06 % |
+| Manaslu, 23.09.2012 | Lager 2, 6.300 m | 1, 1, 2, 2 | 1, 2, 8, 13 | 0 → 0,24 % |
+| Broad Peak, 30.07.2026 | Normalweg, 6.600 m | 10, 10, 10, 10 | 10, 12, 15, 17 | 0,07 → 0,12 % |
+| Everest, Eisbruch 2014 | 5.800 m | 1, 1, 1, 2 | 1, 2, 7, 16 | 0,35 → 0,35 % |
+
+Alle drei Stellen liegen in der Bahn. Am Manaslu kommen die großen Lawinen von 7.580 bis 7.620 m, in Wirklichkeit brach das Eis um 7.400 m ab. Diesen Abbruch fand die Rechnung auch mit der richtigen Breite nicht, er ist eingetragen (Punkt 5). Lager 2 traf 2012 nur der Luftdruck, im Spiel reicht dort die große Lawine selbst hin. Auffällig hoch ist das Eis am Broad Peak auf 5.600 m, jetzt 2,8 % je Tag statt 1,0 %.
+
+### 3. Das Werkzeug
+`verfahren/gefahr_neu.py` rechnet auf einer fertigen Karte nur Lawinen und Eisschlag neu. Nachgerechnet mit der alten Breite kommt fast genau die alte Karte heraus (Übereinstimmung bei Lawinen 0,96 bis 0,98, bei Eis 0,89 bis 0,99). Auf die alte Karte kommt nur der Unterschied dazu, darum sinkt nirgends ein Wert. Das Spiel sucht schon 100 m zur Seite, an `Lawinenhaenge.cs` war nichts zu ändern.
+
+Die Richtung, aus der eine Lawine kommt, zählte bisher nur bis zur großen Stufe. Felder, die nur die sehr große erreicht, hatten keine, und das Spiel hielt sie für sicher. Am Manaslu waren das nach der Verbreiterung 24.035 von 343.147 Feldern, jetzt 110.
+
+### 4. Alle Karten
+267 Karten neu, auch Annapurna, K2, Yosemite und die Karten mit eigenem Programm. Auf diesen drei ändert sich bei den Lawinen nichts, sie hatten die Breite schon, nur das Eis und die Richtung. Verglichen Wert für Wert mit dem Stand davor: Geändert haben sich nur die Gefahren von oben. Danach sind alle Etappenblätter neu gerechnet, 320 Blätter, keines fehlt und keines passt nicht.
+
+### 5. Eingetragene Eisabbrüche
+Gesucht ist im Gelände über der genannten Stelle die steilste Gletscherkante, deren Bahn den Weg trifft. Die Lage ist geschätzt.
+
+| Karte | Abbruch | Was die Recherche sagt | Gletscher dahinter |
+|---|---|---|---|
+| 05 mont blanc | Serac auf rund 3910 m, Route Nordwand, Chabod und Grivel | Dünne Gratschneide unter dem Serac (Höhen geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3900 m, Route Nordwand, Rinne rechts des Seracs, Bastien, Coutin, Gaudin und Julien | Rinne rechts des Seracs der Nordwand (Höhen und Werte geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3490 m, Route Nordwand, Couloir Chéré (Aiguille du Midi) | Eiscouloir, Eis bis 70 Grad unter dem Hängegletscher | 3 ha |
+| 05 mont blanc | Serac auf rund 3450 m, Route Nordwand direkt, Dilleman, Charlet und Simond | Hängegletscher Glacier du Plan unter dem Serac, der rechte Rand des oberen Sporns (Werte geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 4050 m, Route Normalweg über die Nordwand vom Col du Midi | Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen gesc | 4 ha |
+| 05 mont blanc | Serac auf rund 4200 m, Route Trois-Monts-Weg: vom Col du Midi über die Schulter des Mont Blanc du Tacul, Col Maudit und Col du Mont Maudit, dann Nordwestgrat zum Gipfel | Steiler Firnhang unter dem Serac des Col Maudit zum Col du Mont Maudit, die letzten rund 50 m mit etwa 50 Grad und Randkluft, Helm empfohlen | 3 ha |
+| 05 mont blanc | Serac auf rund 3490 m, Route Ostgrat, Forbes-Kante | Rinne mit Nordwestlage zum Fuß der Bosse, links Spalten und Seracs (Höhen geschätzt) | 3 ha |
+| 05 mont blanc | Serac auf rund 3920 m, Route Nordwestflanke, Voie du Gardien (von der Cabane de Panossière) | Nordwestflanke bis unter die Seraczone, 35 bis 45 Grad | 3 ha |
+| 05 mont blanc | Serac auf rund 2980 m, Route Gallet-Grat (Ostnordostgrat) vom Bivouac du Dolent | Vom Biwak auf dem linken Ufer des Dolent-Gletschers nach Westen, Spaltenzone auf 2800 m, etwa 3000 m vor den großen Séracs, Neigung geschätzt | 4 ha |
+| 06 eiger moench jungfrau | Serac auf rund 3600 m, Route Südliche Ostwandrippe vom Oberen Studerjoch | Felsrippe südlich des Hängegletschers, Serac und Steinschlag | 3 ha |
+| 07 matterhorn | Serac auf rund 3760 m, Route Leichtester Weg: von Punta Indren über den Indrengletscher | Gletscher wird zunehmend steiler, großer Serac links | 6 ha |
+| 07 matterhorn | Serac auf rund 4450 m, Route Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti | Unter dem Seserjoch hindurch zum Colle Gnifetti, Lawinen und Eisschlag von der Liskamm-Nordwand möglich | 3 ha |
+| 07 matterhorn | Serac auf rund 3240 m, Route Normalweg von der Cabane des Vignettes über die ESE-Flanke | Rücken über ein Fels- und Schuttband (rechts, nordwestlich halten, der alte Weg direkt am Serac nur bei besten Verhältnissen) | 3 ha |
+| 10 fitz roy cerro torre | Serac auf rund 1920 m, Route De Doná-Giongo Linie (Ostwand, umstritten) | Verschneidungen links des großen Séracs bis zum Col de la Luz | 3 ha |
+| 101 manaslu | Serac über Lager 3 | Lawine vom 23.09.2012 | 9 ha |
+| 11 annapurna | Serac auf rund 7120 m, Route Südseite zum Sattel zur Annapurna III und Ostgrat, Erstbesteigung (Deutsche 1965) | Steile Hänge unter einem Eisabbruch, Lager 4 auf rund 20.350 Fuß, Schnee floss über den Abbruch und begrub die Zelte, Neigung geschätzt | 3 ha |
+| 11 annapurna | Serac auf rund 5650 m, Route Nordseite über den Dom und den Nordwestgrat, Erstbesteigung (Deutsche 1955) | Steile Rinnen, durch Schnee- und Eislawinen gefährdet, Eiskorridor und Wechte unter Lager 2, Lager 2 am Abend des 24. Mai auf 20.000 Fuß | 3 ha |
+| 11 annapurna | Serac auf rund 6410 m, Route Ostsattel und Ostgrat von Süden, Erstbesteigung (Briten aus Hongkong 1974) | Rund 1000 Fuß schmaler, morscher, beidseitig steiler Schneegrat mit Wechten zur großen Serac-Wand, Gelände nach Isherwood Schnee und Eis, kein Fels | 3 ha |
+| 104 rakaposhi haramosh | Serac auf rund 7460 m, Route Nordsporn (Japanerpfeiler) | Eisabbruch bei 7010 m, Hochlager rund 7400 m | 3 ha |
+| 105 daxue mountains | Serac auf rund 6050 m, Route Ostwand: Ame ni mo Makezu (2011) | Zum Unterschlupf unter dem Serac | 3 ha |
+| 105 daxue mountains | Serac auf rund 6490 m, Route Ostwand und Südgrat: The Rose of No-Man's Land (2010) | Durch eine Serackreihe auf den runden Südgrat und zum Gipfel | 3 ha |
+| 105 daxue mountains | Serac auf rund 6120 m, Route Westgrat (Erstbesteigung 2004) | Zerfurchte Eisabbrüche kurz unter dem breiten Gipfel | 3 ha |
+| 14 denali | Serac auf rund 3620 m, Route North Buttress, Moonflower Buttress (Bibler und Klewin, 1983) | Randkluft und Eis- und Firnhang zum ersten Eisband, Lawinen und Eisschlag | 3 ha |
+| 14 denali | Serac auf rund 3470 m, Route Southeast Spur (Südostsporn, 1978) | Hängender Gletscher und Schneefeld bis 11.000 Fuß, Eisklippe, Wächte zum Südgrat | 3 ha |
+| 168 panmah muztagh | Serac auf rund 6390 m, Route Nordwand, Versuch Normand und Pierson 2015 bis 6600 m | Eisbarriere in der großen Steinschlagrinne, dann links unter einen Serac | 3 ha |
+| 193 western kokshaal too | Serac auf rund 4970 m, Route Nordnordostgrat (1998) | Fels-Eis-Grat mit Stein- und Eisschlag, tiefer Schnee auf Gleiteis | 7 ha |
+| 27 ortler adamello brenta | Serac auf rund 3660 m, Route Serac (linker Teil der Nordwand) | Eisseillängen direkt neben den Seracs (WI4) | 3 ha |
+| 29 bernina bergell | Serac auf rund 3670 m, Route Querung der Bellavista Terrasse | Leicht steigend unter den Bellavista Gipfeln über die grosse Terrasse, Spalten und Eisschlag | 3 ha |
+| 07 weissmies | Serac auf rund 3560 m, Route Nordwand, Wienerroute | Untere Wand, 40 bis 45 Grad bis zur Felsinsel, links davon oder rechts wegen Eisschlag | 3 ha |
+| 07 weissmies | Serac auf rund 3860 m, Route Nordwand, Wienerroute | Ab der Felsinsel steiler, 45 bis 50 Grad, durch die Seracs unter dem Nordwestgrat, meist rechts | 3 ha |
+| 33 ecrins | Serac auf rund 3070 m, Route Nordwand der Pointe Fourastier, Voie Fourastier | Die Rinne links unter dem Hängegletscher, erste Länge über der Randkluft steil und dünn | 3 ha |
+| 35 gran paradiso | Serac auf rund 3380 m, Route Ostwand, Frassy und Jeantet | Gletscher unter den Séracs hinauf zur oberen Ebene | 20 ha |
+| 31 urner alpen wendenstoecke | Serac auf rund 3180 m, Route Nordgrat vom Tiefengletscher (Albert-Heim-Hütte) | An den Séracs vorbei nach links zum Fuss der Felswand | 4 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 2970 m, Route Caroline Face, Clit Route | Große Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3320 m, Route White Dream | Links am Eisabbruch vorbei | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3180 m, Route South Face, Direct | Gerade um die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3070 m, Route The Gates of Steel | Pfeiler rechts der Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3190 m, Route Romeo and Juliet | Neben dem Eisabbruch | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3280 m, Route Barcham-Waterhouse | Quergang nach links über die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3090 m, Route Right Buttress | Eisfelder und Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 2750 m, Route For Whom the Bell Tolls | Eisabbruch, um die 14. Seillänge | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3280 m, Route Balfour Face, Left Buttress | Steiler Fels rechts der großen Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3240 m, Route North Buttress | Links durch die Eisabbrüche | 3 ha |
+| 56 neuseelaendische alpen aoraki mount cook | Serac auf rund 3300 m, Route Abel Janszoon Face | Rinne links der auffälligen Eisabbrüche | 3 ha |
+
+**Später nachsehen.** An diesen Stellen nennt die Recherche Eis, aber im Gelände der Karte ist darüber keine passende Gletscherkante, oder das Eis liegt nur daneben. Dort ist nichts eingetragen.
+
+| Karte | Stelle | Höhe |
+|---|---|---|
+| annapurna | Hänge zu Lager 2, am 17. Oktober auf 6150 m (Novak nennt rund 5900 m), Steinschl | 5600 bis 6150 |
+| annapurna | Wand bis 6400 m, rund 850 m Fixseil zwischen Lager 2 und dem höchsten Punkt, unt | 5700 bis 6400 |
+| central hindu  | Hängegletscher unter der Bowling-Rinne | 4500 bis 4940 |
+| daxue mountain | Zurück nach links, Eiszunge zwischen senkrechtem Eisabbruch rechts und Nordwandb | 5500 bis 5700 |
+| dhaulagiri | Neue Linie über die Flanke des Nordgrats der Ghustung, links des Seitengletscher | 5300 bis 5750 |
+| dhaulagiri | Obere Hälfte der nördlicheren von zwei Rinnen, die vom Chorten-Grat absteigen, p | 4999 bis 5304 |
+| dhaulagiri | Südwand bis rund 6000 m, nach der Seite oft Lawinen, am 15. Mai 1985 Stein- oder | 4600 bis 6000 |
+| dhaulagiri | Zustieg dem Gletscher nach, Route der Tomari-Expedition vom Gurja Himal, Eisbruc | 4100 bis 4700 |
+| ecrins | Den Bach unter den Séracs queren, Geröll und Schneefelder unter den Rochers Roug | 2915 bis 3130 |
+| ecrins | Rechter Ast der Rinne über einige Mixedstufen zum Schneefeld links vom Hängeglet | 3177 bis 3323 |
+| eiger moench ju | Hängegletscher und Randkluft zur Scharte | 2825 bis 3205 |
+| eiger moench ju | Pfeiler neben der Eisrinne, Eis und Fels, Rinne mit Stein- und Eisschlag rechts | 3430 bis 3710 |
+| everest | Durch die Séracs, letzte schwere Seillänge | 6553 bis 6620 |
+| everest | Eiscouloir links der Serac Sperre, rund 200 m lang, 50 bis 55 Grad (AAJ) bzw. 55 | 6050 bis 6250 |
+| everest | Granitwand mit steilen Platten und Verschneidungen, zwei kurze Seillängen mit Ru | 5700 bis 5950 |
+| everest | Pfeiler mit Umgehung nach links wegen Stein- und Eisschlag (steiler, aber sicher | 7350 bis 7800 |
+| fitz roy cerro  | Ganze Route, Pfeiler durch Seracs, Rissystem, Kamin, 200 m Schneefeld, Ostgrat m | 1900 bis 2500 |
+| k2 | Von Basislager 1956 auf dem Muztagh-Gletscher (4285 m) bis Lager I zwischen Sera | 4285 bis 4835 |
+| kangchenjunga | Nordgrat bis unter den großen Serachang | 6900 bis 7400 |
+| kishtwar | Seracwand von 30 m, dann vier Schneetürme auf der Spornschneide, über ein Felsba | 4600 bis 5000 |
+| matterhorn | Von der Hütte zum Col des Vignettes, dann am Fuß des steilen Firnhangs unter ein | 3160 bis 3164 |
+| mont blanc | Eishänge links eines hängenden Seracs, dann nach rechts zum Grat | 4043 bis 4150 |
+| mont blanc | Grand Plateau bis zum Col du Dôme, Seraczone | 3900 bis 4240 |
+| mont blanc | Obere Wand mit Serac und Eisrinnen zur Sans Nom | 3500 bis 4007 |
+| mont blanc | Serac, Abfahrt mit rund 40 m Abseilstelle durch die Mitte (Höhenlage geschätzt) | 3900 bis 3940 |
+| mont blanc | Serac-Querung und steile Ausstiegswand zur Sans Nom | 3350 bis 4007 |
+| mont blanc | Zwillings-Séracs am oberen Ende, der Schlüssel zum Sporn | 3700 bis 3780 |
+| nanda devi und  | Flaches Geröll nordwärts, Lawinenbahn des Hängegletschers gequert | 5400 bis 5600 |
+| ortler adamello | Gletscher, stark spaltig und mäßig steil, unter den Seracs des Bärenlochs | 3180 bis 3290 |
+| ortler adamello | Randkluft, teils gerade unter dem Hängegletscher | 3045 bis 3075 |
+| qionglai mount | Eisabbrüche versperren den Weg, abseilen und nach rechts queren | 5800 bis 5950 |
+| qionglai mount | Rechts am Hängegletscher vorbei auf den Grat | 5500 bis 5900 |
+| qionglai mount | Seitengrat unter den Hängegletscher und links herum hinauf | 5700 bis 5900 |
+| qionglai mount | Zwei Längen M5 über den Eisabbrüchen und lange Querung | 5250 bis 5580 |
+| vulkane der nor | Ausgesetzter Grat mit Steinschlag und Eisschlag | 1750 bis 2250 |
+| weissmies | Gletscher nach Norden queren, auf der Westseite bleiben wegen Eisschlag vom Flet | 2700 bis 2900 |
+| weissmies | Obere Wand mit Serac, Eiswand zum Gipfel | 3800 bis 4017 |
+| western koksha | Fels-Eis-Grat mit Stein- und Eisschlag, tiefer Schnee auf Gleiteis | 4750 bis 5200 |
+
+Abschnitte, die nur über einen Hängegletscher führen und keine Gefahr nennen, sind nicht eingetragen.
+
+### 6. Lager am Everest
+| Lager | Höhe auf der Karte | Name |
+|---|---|---|
+| 1 | 6.240 m | Im unteren Westlichen Cwm |
+| 2 | 6.594 m | Im oberen Westlichen Cwm |
+| 4 | 7.904 m | Auf dem Südsattel, am Fuß des Südostgrats |
+
+Die Plätze liegen dort, wo das Spiel die Lager wirklich aufstellt. Alle drei sind flach genug für mehrere Zelte. Sie stehen am Ende der Liste, damit sich keine Nummer verschiebt. In der Probe (1966, 1985 und 2005, acht Leute) stehen die Lager genau dort. Lager 3 stellte das Spiel dabei auf 7.520 m auf, der nächste benannte Platz an der Lhotse-Flanke ist 320 m entfernt. Dort heißt es weiter nur „Lager 3“. Ich habe es nicht geändert, weil nur 1, 2 und 4 gefragt waren.
+
+### 7. Vorher und nachher
+Im Mittel über alle Stellen der Route, wie viele Hänge eine Stelle treffen können. Dazu die schlimmste Stelle, und an wie vielen Stellen Eis droht (öfter als einmal in 2.000 Tagen).
+
+| Route | Hänge je Feld, Stufe 1 | 2 | 3 | 4 | höchster Wert, 4 | Felder mit Eisschlag | Eis je Tag, höchster Wert |
+|---|---|---|---|---|---|---|---|
+| Everest, Südsattel | 1,8 → 1,8 | 2,1 → 3,1 | 2,7 → 5,8 | 3,9 → 11,6 | 22 → 57 | 42 → 47 von 143 | 1,97 % → 10,26 % |
+| Lhotse | 2,0 → 2,0 | 2,4 → 3,5 | 3,1 → 6,5 | 4,4 → 13,2 | 22 → 57 | 42 → 47 von 124 | 1,97 % → 10,26 % |
+| K2, Abruzzigrat | 1,9 → 1,9 | 3,4 → 3,4 | 6,0 → 6,0 | 11,0 → 11,0 | 40 → 40 | 57 → 64 von 140 | 5,50 % → 5,50 % |
+| Broad Peak, Normalweg | 2,6 → 2,6 | 2,8 → 3,7 | 2,8 → 5,1 | 2,8 → 7,7 | 12 → 25 | 40 → 62 von 139 | 1,51 % → 5,48 % |
+| Manaslu, Normalweg | 1,4 → 1,4 | 1,9 → 3,1 | 2,5 → 6,2 | 3,2 → 12,9 | 28 → 44 | 28 → 51 von 194 | 4,33 % → 8,70 % |
+| Annapurna, Franzosenweg | 1,7 → 1,7 | 3,0 → 3,0 | 6,5 → 6,5 | 19,9 → 19,9 | 61 → 61 | 67 → 70 von 122 | 15,62 % → 49,55 % |
+| Cho Oyu, Normalweg | 0,8 → 0,8 | 0,9 → 1,2 | 1,1 → 2,4 | 1,4 → 4,2 | 7 → 15 | 35 → 41 von 156 | 1,75 % → 3,32 % |
+| Kangchendzönga, Südwestseite | 2,3 → 2,3 | 3,3 → 4,7 | 4,6 → 8,8 | 5,3 → 14,0 | 34 → 65 | 91 → 94 von 207 | 3,48 % → 17,62 % |
+| Nanga Parbat, Kinshofer | 1,5 → 1,5 | 1,9 → 2,8 | 2,6 → 5,3 | 2,9 → 10,0 | 44 → 60 | 60 → 79 von 239 | 4,73 % → 10,17 % |
+| Dhaulagiri, Nordostgrat | 1,0 → 1,0 | 2,5 → 3,4 | 3,7 → 6,1 | 4,7 → 10,1 | 51 → 92 | 50 → 57 von 148 | 5,58 % → 25,34 % |
+| Mont Blanc, Goûter | 0,5 → 0,5 | 0,5 → 0,7 | 0,8 → 1,5 | 1,0 → 2,5 | 4 → 11 | 0 → 0 von 81 | 0,00 % → 0,00 % |
+| Mont Blanc, Trois Monts | 0,9 → 0,9 | 1,0 → 1,2 | 1,0 → 1,6 | 1,1 → 2,1 | 6 → 8 | 1 → 20 von 80 | 0,13 % → 1,62 % |
+| Mont Blanc, Grands Mulets | 0,5 → 0,5 | 0,5 → 0,7 | 0,6 → 1,4 | 1,1 → 7,1 | 13 → 56 | 9 → 20 von 162 | 0,57 % → 1,62 % |
+| Matterhorn, Hörnligrat | 0,2 → 0,2 | 0,2 → 0,2 | 0,2 → 0,3 | 0,2 → 0,7 | 1 → 2 | 0 → 0 von 63 | 0,00 % → 0,00 % |
+| Matterhorn, Nordwand | 0,1 → 0,1 | 0,1 → 0,3 | 0,1 → 0,6 | 0,1 → 1,0 | 1 → 4 | 0 → 0 von 54 | 0,00 % → 0,00 % |
+| Eiger, Westflanke | 0,9 → 0,9 | 1,0 → 1,5 | 1,0 → 2,5 | 1,1 → 4,5 | 4 → 16 | 0 → 0 von 53 | 0,00 % → 0,00 % |
+| Eiger, Nordwand | 0,3 → 0,3 | 0,3 → 0,5 | 0,4 → 0,5 | 0,4 → 0,9 | 2 → 5 | 0 → 0 von 73 | 0,00 % → 0,00 % |
+| Denali, West Buttress | 0,4 → 0,4 | 0,5 → 0,6 | 0,6 → 1,2 | 0,8 → 2,7 | 7 → 18 | 8 → 15 von 217 | 0,43 % → 1,46 % |
+| Huascarán, Normalweg | 0,5 → 0,5 | 0,7 → 1,1 | 1,1 → 2,3 | 2,5 → 8,0 | 25 → 46 | 37 → 45 von 120 | 1,75 % → 4,59 % |
+
+### So entschieden
+1. Die Breite der Lawinen bleibt bei 0, 25, 50 und 100 m Zuschlag je Seite, weil sie gemessen zu den echten passt.
+2. Eisschlag nach der Gletscherfläche dahinter, höchstens 225 m breit.
+3. Kleine Gletscherstücke hinter einem genannten Eisabbruch zählen mindestens als 3 Hektar.
+4. Die Häufigkeit ist nicht angefasst.
+
+### Prüfungen
+- Alle 267 Karten Wert für Wert mit dem Stand davor verglichen: 0 Fehler. `gefahr_neu.py pruefe`: 320 Karten, 0 Fehler. Lagernamen und Stellennamen: 0 Fehler.
+- Im Spiel nur die betroffenen Prüfungen: 309 grün, 2 rot. Alte Spielstände laden (43 Prüfungen zu Spielständen grün).
+- **Die zwei roten kommen von den neuen Karten und gehören zum Eichen (S4e).** Beide spielen am Eiger und sind mit der alten Karte grün.
+  - `BasislagerTests.Ein_kleineres_Ziel`: Wenn der Gipfel nicht mehr geht, soll der Leiter einen kleineren Berg vorschlagen. Er findet keinen mehr, weil ihm jetzt alle Wege vom Lager Guggi zum Mönch zu gefährlich sind. Dort müsste entschieden werden, ab wann ein Leiter einen Weg meidet (`gefahr_gross_ab`).
+  - `LinienplanerTests.Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`: Eine vorsichtige Anfängerin und ein waghalsiger Könner wählen ähnlichere Wege als verlangt (0,27 statt über 0,30).
+- Nicht geprüft: die Messung der Todesfälle an den Bergen. Das ist das Eichen.
+
+## 9. KARTEN-S 9, kleine und große Eisabbrüche (01.01.2027)
+
+### Kurz gesagt
+Fallendes Eis war viel zu gefährlich, weil jeder Abbruch als riesig galt. Jetzt gibt es viele kleine und wenige große. Alle 267 Karten und alle 320 Etappenblätter sind neu, an den Lawinen hat sich nichts geändert.
+
+- **Die Vermutung stimmt.** An der schlimmsten Stelle der Annapurna hängt ein Abbruch mit 128 Hektar Gletscher nur 100 m über dem Weg. Er bricht fast jeden zweiten Tag, und jedes Mal traf er auf ganzer Breite. So viel Eis kommt dort gar nicht nach: Es wären rund 160 m Eis im Jahr gewesen, in echt ist es etwa 1 m.
+- **Jetzt** sind von 100 Abbrüchen an einem großen Gletscher rund 70 nur 10 bis 15 m breit. Der größte ist so breit wie bisher, 75 bis 225 m. Wie oft es bricht, steht weiter so im Konzept.
+- **Im Spiel (je 200 Expeditionen)** fällt der Anteil von Eis an den Toten am Everest von 53 auf 19 %, an der Annapurna von 51 auf 3 %. Daran habe ich nichts gedreht.
+- **Die drei Unglücke** (Manaslu 2012, Broad Peak 2026, Everest 2014) liegen weiter in der Bahn eines großen Abbruchs.
+- **Zehn der 44 eingetragenen Abbrüche sind wieder heraus**, 34 bleiben.
+- **Unsicher** bleibt das Ergebnis um etwa das Doppelte nach oben oder die Hälfte nach unten, weil mehrere Werte Annahmen sind.
+- **Zu entscheiden (S4e):** Im Spiel steht noch ein Abzug auf 40 %, der genau dafür gedacht war, dass die Bahnen zu breit sind. Das rechnet die Karte jetzt selbst. Mein Vorschlag ist, den Abzug zu streichen. Dann hat Eis am Everest 22 % und an der Annapurna 9 % der Toten.
+
+### 1. Die Ursache
+Nachgerechnet vor der Änderung, jeweils die schlimmste Stelle des Wegs. „Schmal“ ist die Rechnung vor KARTEN-S 8.
+
+| Stelle | Größter Abbruch darüber | Bricht je Tag | Trifft die Stelle je Abbruch, schmal | breit (KARTEN-S 8) |
+|---|---|---|---|---|
+| Annapurna, 4.778 m | 128 ha, 100 m darüber | 0,44 mal | 4 % | immer |
+| Everest, 6.311 m | 28 ha, 360 m darüber | 0,12 mal | 15 % | 91 % |
+| Broad Peak, 6.146 m | 10 ha, 300 m darüber | 0,05 mal | 24 % | 82 % |
+
+Es kommen nicht viele Abbrüche zusammen, an der Annapurna kommt fast alles von einem einzigen. Häufigkeit und Gletscherfläche sind in Ordnung, kein Gletscher zählt doppelt. Falsch war nur, dass jeder Abbruch der größte war.
+
+### 2. Größe, Breite und Reichweite
+| | 3 ha dahinter | 10 ha | 100 ha | 400 ha |
+|---|---|---|---|---|
+| Bricht ab (P102, unverändert) | alle 2 Monate | alle 3 Wochen | alle 2 Tage | etwa einmal am Tag |
+| Kleinster, Breite | rund 10 m | rund 10 m | rund 10 m | rund 10 m |
+| Größter, Rauminhalt | 30.000 m³ | 100.000 m³ | 1 Million m³ | 4 Millionen m³ |
+| Größter, Breite | 75 m | 100 m | 185 m | 225 m |
+| Kleine bleiben liegen ab | 41 Grad | 40 Grad | 40 Grad | 40 Grad |
+| Große bleiben liegen ab | 31 Grad | 29 Grad | 23 Grad | 20 Grad |
+| Eis, das so im Jahr abbricht | 0,4 m | 0,6 m | 1,3 m | 2,2 m |
+
+Gemeint ist der Winkel der geraden Linie von der Stelle zum Abbruch.
+
+- **Verteilung:** Die Zahl der Abbrüche nimmt mit dem Rauminhalt zur Potenz 1,5 ab (Vaughan Lewis Icefall, Journal of Glaciology, aus dem Auftrag).
+- **Größter Abbruch:** das Eis eines Jahres bei 1 m Zuwachs. ANNAHME.
+- **Kleinster Abbruch:** 100 m³. ANNAHME. Mit diesem Wert bricht ungefähr so viel Eis ab, wie im Jahr nachkommt. Das ist die Begründung, nicht die Zahl der Toten.
+- **Breite:** dritte Wurzel aus dem Rauminhalt. ANNAHME. Nur der größte hat die volle Breite aus KARTEN-S 8.
+- **Reichweite:** Formel für Eislawinen nach Huggel und anderen (2004). Ich habe sie aus dem Gedächtnis, nachschlagen durfte ich nicht. ANNAHME, bitte einmal nachsehen.
+
+Wie stark die Annahmen zählen (Mittel über den Weg, ohne die Mindestwerte aus der Recherche):
+
+| | Annapurna | Everest |
+|---|---|---|
+| So eingebaut | 0,17 % je Tag | 0,025 % |
+| Kleinster Abbruch 30 m³ | 0,11 % | 0,015 % |
+| Kleinster Abbruch 1.000 m³ | 0,40 % | 0,061 % |
+| Potenz 1,3 | 0,29 % | 0,039 % |
+| Potenz 1,8 | 0,11 % | 0,014 % |
+
+### 4. Gegenprobe an der Karte
+Eis je Tag an der Stelle, und im Mittel über den ganzen Weg. „(Recherche)“ heißt, die Rechnung ergibt weniger, aber die Recherche nennt dort Eisschlag und es gilt deren Mindestwert.
+
+| Stelle | Vor KARTEN-S 8 | KARTEN-S 8 | Jetzt | Mittel des Wegs, KARTEN-S 8 → jetzt |
+|---|---|---|---|---|
+| Annapurna, Franzosenweg, 4.778 m | 15,62 % | 49,55 % | 1,58 % | 3,40 % → 0,23 % |
+| Dhaulagiri, Nordostgrat, 5.156 m | 5,58 % | 25,34 % | 0,69 % | 3,31 % → 0,43 % |
+| Kangchendzönga, Südwestseite, schlimmste Stelle, 5.990 m | 3,48 % | 17,62 % | 1,97 % | 1,28 % → 0,52 % |
+| Everest, Südsattel, schlimmste Stelle, 6.311 m | 1,97 % | 10,26 % | 0,54 % | 0,45 % → 0,08 % |
+| Everest, Unglück 2014, 5.792 m | 0,35 % | 0,35 % | 0,35 % (Recherche) | 0,45 % → 0,08 % |
+| Broad Peak, 5.599 m | 0,99 % | 2,78 % | 0,68 % | 0,51 % → 0,09 % |
+| Broad Peak, Unglück 2026, 6.594 m | 0,07 % | 0,12 % | 0,05 % | 0,51 % → 0,09 % |
+| K2, Flaschenhals, 8.201 m | 1,75 % | 1,75 % | 1,75 % (Recherche) | 0,62 % → 0,18 % |
+| K2, unterer Teil, 5.461 m | 5,50 % | 5,50 % | 1,35 % | 0,62 % → 0,18 % |
+| Manaslu, Lager 3, Unglück 2012, 6.797 m | 0,00 % | 0,06 % | 0,01 % | 0,71 % → 0,08 % |
+| Manaslu, schlimmste Stelle, 5.968 m | 4,33 % | 8,70 % | 0,56 % | 0,71 % → 0,08 % |
+| Mont Blanc, Grands Mulets, 3.688 m | 0,57 % | 1,62 % | 0,35 % (Recherche) | 0,06 % → 0,01 % |
+| Cho Oyu, Normalweg, 5.729 m | 1,05 % | 3,32 % | 0,23 % | 0,30 % → 0,25 % |
+
+Bahn eines großen Abbruchs, ab einem Zehntel des größten, ohne die Mindestwerte: Manaslu Lager 3 rund einmal in 85 Jahren, Broad Peak auf 6.600 m einmal in 22 Jahren, Everest Eisbruch auf 5.800 m einmal in 70 Jahren. Alle drei liegen also darin.
+
+**Mindestwerte aus der Recherche.** Wo die Recherche Eisschlag nennt, gilt wie bisher mindestens 0,35 % je Tag, an markanten Stellen 1,75 %. Das betrifft 17.289 Felder auf 124 Karten, auch den Flaschenhals am K2. Ich habe das nicht geändert. Am Everest machen diese Werte jetzt den größeren Teil der Eisgefahr aus, am K2 fast die Hälfte. Fällt beim Eichen dort etwas auf, zuerst hier nachsehen.
+
+### 5. Die eingetragenen Abbrüche
+Jeden habe ich im Gelände nachgemessen. Heraus kommt, wo die Route laut Recherche neben dem Eis, darüber oder mitten darin verläuft und weniger als die Hälfte des Abschnitts unter der Kante liegt oder kaum ein Abbruch hinkommt.
+
+| Karte | Route | Warum heraus |
+|---|---|---|
+| Matterhorn und Monte Rosa | Indrengletscher | Serac steht links, 8 von 17 Stellen darunter |
+| Matterhorn und Monte Rosa | Cabane des Vignettes | Der Weg hält sich vom Serac weg |
+| Urner Alpen | Nordgrat vom Tiefengletscher | Geht am Eis vorbei, 4 von 9 darunter |
+| Fitz Roy und Cerro Torre | De Doná und Giongo | Links vom Serac, 1 von 31 darunter |
+| Mount Cook | Right Buttress | 3 von 15 darunter, kaum Treffer |
+| Mount Cook | For Whom the Bell Tolls | Klettert durch das Eis, kaum Treffer |
+| Mount Cook | Caroline Face, Clit Route | Klettert im Eis, 2 von 10 darunter |
+| Kokschaal-Tau West | Nordnordostgrat | Nichts darüber |
+| Daxue | Westgrat | Führt über das Eis, 7 von 16 darunter |
+| Rakaposhi und Haramosh | Nordsporn | Die Recherche nennt 7.010 m, eingetragen war eine Kante 400 m höher |
+
+Geblieben sind auch Routen neben dem Eis, wenn es im Gelände wirklich darüber liegt. „Links am Eisabbruch vorbei“ (White Dream) liegt ganz unter der Kante, „Pfeiler rechts der Eisabbrüche“ (Gates of Steel) mit allen 12 Stellen.
+
+### 6. Alle Karten
+267 Karten neu, Felder, Nummern, Routen, Lager und Lawinen Wert für Wert gleich (0 Fehler). Die Zahl der Felder mit spürbarem Eisschlag (öfter als einmal in 2.000 Tagen) sinkt von 1,97 auf 1,26 Millionen. Auf 0,5 % aller Felder ist der Wert etwas höher als vorher, weil die Bahnen neu ausgewürfelt sind. 320 Etappenblätter passen.
+
+### 7. Gegenprobe im Spiel
+Je 200 Expeditionen, gleiches Programm, nur andere Karten und Blätter. Nur berichtet, nichts danach eingestellt.
+
+| | Everest vorher | Everest jetzt | Annapurna vorher | Annapurna jetzt |
+|---|---|---|---|---|
+| Anteil Eis an allen Toten | 53 % | 19 % | 51 % | 3 % |
+| Anteil Eis, nur Mitglieder | 44 % | 16 % | 49 % | 3 % |
+| Tote von 100 Leuten | 1,05 | 0,84 | 11,3 | 6,4 |
+| Häufigste Ursache jetzt | | Absturz 45 % | | Lawine 83 % |
+| Mit gestrichenem Abzug, Anteil Eis | | 22 % | | 9 % |
+
+Die 74 und 64 % des Betreuers kamen aus je 40 Expeditionen. Zum Vergleich in echt: im ganzen Eisbruch zusammen 25 % der Toten der Nepalseite. An der Annapurna ist jetzt die Lawine die Hauptursache, und es sterben noch mehr als in echt (4 von 100). Das liegt nicht mehr am Eis.
+
+### So entschieden
+1. Lawinen nicht angefasst.
+2. Der kleinste Abbruch folgt aus der Menge Eis, die nachkommt.
+3. Mindestwerte aus der Recherche bleiben.
+4. Der Abzug auf 40 % im Spiel bleibt, bis S4e entscheidet. Vorschlag: streichen.
+
+### Prüfungen
+- Alle 267 Karten verglichen: geändert sind nur die zwei Werte für Eis. `gefahr_neu.py pruefe`: 320 Karten, 0 Fehler.
+- Nur die betroffenen Prüfungen im Spiel, kein Gesamtlauf: 388 grün (einige laufen doppelt mit), 5 Meldungen rot, das sind vier verschiedene. Alte Spielstände laden.
+- **Zwei am Eiger**, dieselben wie bei KARTEN-S 8, bleiben für S4e: `Ein_kleineres_Ziel` und `Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`.
+- **`Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter`** ist auch mit den alten Karten rot. Die Prüfung ruft eine Rechnung im Spiel auf, die jetzt andere Angaben braucht. Das gehört dem, der das Programm zuletzt geändert hat.
+- **`Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe`** ist mit den alten Karten grün und jetzt rot. Die Expedition (Pumori 1964) verläuft mit den neuen Karten anders und kommt an eine Stelle, an der auf der Seite für den nächsten Tag bei jemandem das Gesicht fehlt. Das ist ein Anzeigefehler im Spiel, den der alte Verlauf nicht gezeigt hat. Vorschlag: S6 sieht nach. Ich habe im Spielprogramm nichts geändert.

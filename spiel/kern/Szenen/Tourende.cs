@@ -15,7 +15,9 @@ public sealed partial class Szenenfolge
     public string Weiterknopf => _k.Texte.Hole("szene.weiter");
     public string Text(Satz s) => Erzaehler.Text(s);
     /// <summary>Was auf einem Knopf steht: was man tut und wie lange es etwa dauert.</summary>
-    public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", _k.Texte.Hole(w.Was)), ("dauer", _k.Texte.Hole(d))) : _k.Texte.Hole(w.Was);
+    public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", Knopfname(w)), ("dauer", _k.Texte.Hole(d))) : Knopfname(w);
+    /// <summary>Was man tut. Bei „mit den anderen“ steht dabei, was sie wollen.</summary>
+    public string Knopfname(Szenenwahl w) => w.Eigentlich is { } tat ? _k.Texte.Hole("szene.wahl_tat", ("was", _k.Texte.Hole(w.Was)), ("tat", _k.Texte.Hole(tat))) : _k.Texte.Hole(w.Was);
 
     /// <summary>Die letzten Szenen von heute mit Uhrzeit, für die Spalte "Heute" (P325). Es ist je Szene der wichtigste Satz.</summary>
     public IReadOnlyList<(string Uhr, string Satz)> Heute(int wieviele = 3)
@@ -28,7 +30,7 @@ public sealed partial class Szenenfolge
     public Tagebuchzeile Zeile(int nr)
     {
         var s = Tagebuch[nr]; var danach = nr + 1 < Tagebuch.Count ? Tagebuch[nr + 1] : null; var ergebnis = s.Gewaehlt is null || danach is null ? null : danach.Ergebnis.Concat(danach.Jetzt).FirstOrDefault();
-        return new(s.Tag, Erzaehler.Uhr(s.Uhr), Erzaehler.Ortsname(s.Ort), Text(Wichtigster(s)), s.Gewaehlt is { } g ? _k.Texte.Hole(s.Wahlen[g].Was) : null, ergebnis is null ? null : Text(ergebnis), s.Uebersprungen);
+        return new(s.Tag, Erzaehler.Uhr(s.Uhr), Erzaehler.Ortsname(s.Ort), Text(Wichtigster(s)), s.Gewaehlt is { } g ? Knopfname(s.Wahlen[g]) : null, ergebnis is null ? null : Text(ergebnis), s.Uebersprungen);
     }
 
     /// <summary>Wer unterwegs einem Stück ausweicht, geht trotzdem die Route. Ein anderer Weg ist es erst ab 30 % neuen Feldern (P136), wie bei neuen Linien.</summary>
@@ -45,27 +47,43 @@ public sealed partial class Szenenfolge
     public IReadOnlyList<Berichtszeile> Bericht()
     {
         var z = new List<Berichtszeile>(); var v = _t.Verlauf; int ich = Erzaehler.Spieler; var f = new Formate(_k); var T = _k.Texte; void Neu(string art, string name, string wert, params (string, object)[] w) => z.Add(new(art, TextRef.Von(name), TextRef.Von(wert, w)));
-        string Wer(int nr) => nr == ich ? T.Hole("szene.du") : Erzaehler.Name(nr); var g = _b.Gruppe; bool gipfel = v.Gipfel.Any(x => x.Leute.Contains(ich)), oben = gipfel || g?.ObenUm is not null, tot = v.Tote.Contains(ich);
-        Neu("ausgang", "szene.bericht_ausgang", tot ? "szene.ausgang_tot" : v.Stuecke.Count == 0 ? "szene.ausgang_nicht_los" : g?.Stand switch { Gruppenstand.BrauchtHilfe => "szene.ausgang_hilfe", Gruppenstand.SitztFest => "szene.ausgang_fest", Gruppenstand.Gerettet => oben ? "szene.ausgang_oben_gerettet" : "szene.ausgang_gerettet", Gruppenstand.AmZiel => "szene.ausgang_am_ziel", _ => oben ? v.Tote.Any() ? "szene.ausgang_oben_ohne" : "szene.ausgang_oben" : v.Tote.Any() ? "szene.ausgang_umgekehrt_ohne" : "szene.ausgang_umgekehrt" });
+        string Wer(int nr) => nr == ich ? T.Hole("szene.du") : Erzaehler.Name(nr); var g = _b.Gruppe; bool gipfel = v.Gipfel.Any(x => x.Leute.Contains(ich)), oben = gipfel || g?.ObenUm is not null, tot = v.Tote.Contains(ich) || Koerper(ich) is { Tot: true }, einerTot = v.Tote.Any() || v.Teilnehmer.Any(t => Koerper(t.Kletterer) is { Tot: true }), gerettet = v.Vorfaelle.Any(x => x.Kletterer == ich && x.Art == Vorfallart.Gerettet), verunglueckt = v.Vorfaelle.Any(x => x.Kletterer == ich && x.Art is >= Vorfallart.Mittel and <= Vorfallart.SehrSchwer);
+        bool solo = g?.Lebende.Count() == 1; Neu("ausgang", "szene.bericht_ausgang", tot ? "szene.ausgang_tot" : v.Stuecke.Count == 0 && v.Vorfaelle.Count == 0 ? "szene.ausgang_nicht_los" : g?.Stand switch { Gruppenstand.BrauchtHilfe => T.Fuer("szene.ausgang_hilfe", solo), Gruppenstand.SitztFest => T.Fuer("szene.ausgang_fest", solo), Gruppenstand.Gerettet => gipfel ? "szene.ausgang_oben_gerettet" : "szene.ausgang_gerettet", Gruppenstand.AmZiel => "szene.ausgang_am_ziel", _ => oben && !gipfel ? einerTot ? "szene.ausgang_route_ohne" : "szene.ausgang_route" : oben ? einerTot ? "szene.ausgang_oben_ohne" : "szene.ausgang_oben" : einerTot ? "szene.ausgang_umgekehrt_ohne" : gerettet ? "szene.ausgang_gerettet" : verunglueckt ? "szene.ausgang_umgekehrt_verletzt" : "szene.ausgang_umgekehrt" });
         string linie = Erzaehler.Linienname(g?.Auf.Route?.Id ?? (!oben || BliebAuf(g?.Auf, v.Ziellinie) ? v.Ziellinie ?? "" : "")); if (oben && g?.Ab.Route is { } a) Neu("linie", "szene.bericht_linie", "szene.linie_auf_ab", ("auf", linie), ("ab", Erzaehler.Linienname(a.Id))); else Neu("linie", "szene.bericht_linie", "szene.linie_nur", ("auf", linie));
-        var ende = tot ? v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot && x.Kletterer == ich).Select(x => (x.Tag, x.Uhr)).First() : g is null ? v.Ende ?? (v.Beginn, v.BeginnUhr) : Vorausschau.Zeit(g.Jetzt);
+        var ende = tot ? v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot && x.Kletterer == ich).Select(x => (x.Tag, x.Uhr)).DefaultIfEmpty(g is null ? v.Ende ?? (v.Beginn, v.BeginnUhr) : Vorausschau.Zeit(g.Jetzt)).First() : g is null ? v.Ende ?? (v.Beginn, v.BeginnUhr) : Vorausschau.Zeit(g.Jetzt);
         // Gezählt wird ab dem Losgehen. Was sie vorher unten gewartet oder erkundet haben, steht für sich
         int stunden = v.Los is { } los ? Math.Max(0, (int)Math.Round(v.Seit(ende.Item1, ende.Item2) - v.Seit(los.Tag, los.Uhr))) : 0, tage = stunden / 24, rest = stunden % 24; string St(int n) => T.Hole(n == 1 ? "szene.stunde" : "szene.stunden", ("zahl", n)); string Ta(int n) => T.Hole(n == 1 ? "szene.tag" : "szene.tage", ("zahl", n));
         Neu("dauer", "szene.bericht_dauer", "szene.wert", ("wert", stunden == 0 ? T.Hole("szene.keine_stunde") : tage == 0 ? St(stunden) : rest == 0 ? Ta(tage) : T.Hole("szene.dauer_und", ("tage", Ta(tage)), ("stunden", St(rest)))));
         var (gewartet, erkundet) = v.Unten(ende.Item1); if (gewartet + erkundet > 0) Neu("unten", "szene.bericht_unten", "szene.wert", ("wert", string.Join(", ", new[] { gewartet > 0 ? T.Hole("szene.unten_gewartet", ("tage", Ta(gewartet))) : "", erkundet > 0 ? T.Hole("szene.unten_erkundet", ("tage", Ta(erkundet))) : "" }.Where(x => x.Length > 0))));
-        foreach (var x in v.Gipfel.Where(x => x.Leute.Contains(ich))) Neu("gipfel", "szene.bericht_gipfel", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(x.Ort)), ("tag", f.TagMonat(x.Tag)), ("uhr", Erzaehler.Uhr(x.Uhr))); if (!gipfel && g?.ObenUm is { } um) Neu("gipfel", "szene.bericht_linie_oben", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(OrtAn(g.Auf.Stellen[^1].FeldBis))), ("tag", f.TagMonat(DateOnly.FromDateTime(um))), ("uhr", Erzaehler.Uhr(um.TimeOfDay.TotalHours))); if (!oben) Neu("gipfel", "szene.bericht_hoechster", "szene.wert", ("wert", f.Meter(v.HoechsterPunkt(ich) ?? _k.Gelaende!.Z[v.Ausgangspunkt])));
-        var verletzt = new List<string>(); foreach (var t in v.Teilnehmer) if (!v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { } k) { var was = k.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => T.Hole(Koerpertexte.Schluessel(l.Art))).Distinct().ToArray(); if (was.Length > 0) verletzt.Add(T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", string.Join(", ", was)))); }
+        foreach (var x in v.Gipfel.Where(x => x.Leute.Contains(ich))) Neu("gipfel", "szene.bericht_gipfel", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(x.Ort)), ("tag", f.TagMonat(Formate.Gerundet(x.Tag, x.Uhr).Tag)), ("uhr", Erzaehler.Uhr(x.Uhr))); if (!gipfel && g?.ObenUm is { } um) Neu("gipfel", "szene.bericht_linie_oben", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(OrtAn(g.Auf.Stellen[^1].FeldBis))), ("tag", f.TagMonat(Formate.Gerundet(DateOnly.FromDateTime(um), um.TimeOfDay.TotalHours).Tag)), ("uhr", Erzaehler.Uhr(um.TimeOfDay.TotalHours))); if (!oben) Neu("hoechster", "szene.bericht_hoechster", "szene.wert", ("wert", f.Meter(Hoechstes(ich))));
+        var verletzt = new List<string>(); foreach (var t in v.Teilnehmer) if (Koerper(t.Kletterer) is { } k) { var was = k.Leiden.Where(l => StehtImBericht(l.Art)).Select(l => T.Hole(Koerpertexte.Schluessel(l.Art))).Distinct().ToArray(); if (was.Length > 0) verletzt.Add(T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", string.Join(", ", was)))); }
         Neu("verletzt", "szene.bericht_verletzt", verletzt.Count == 0 ? "szene.niemand" : "szene.wert", ("wert", string.Join("; ", verletzt)));
-        foreach (var x in v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot)) Neu("tot", "szene.bericht_tot", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)));
-        if (v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
+        // Was unterwegs geschah, je eine Zeile: Unfall, Rettung, Tod (FIX-14, Punkt 6). Lawinen stehen auf der Seite am Ende
+        foreach (var x in v.Vorfaelle.Where(x => x.Art is >= Vorfallart.Mittel and <= Vorfallart.SehrSchwer)) Neu("unfall", "szene.bericht_unfall", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Unfallhergang(x)));
+        foreach (var x in v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).DistinctBy(x => x.Kletterer)) Neu("gerettet", "szene.bericht_gerettet", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.TagMonat(Formate.Gerundet(x.Tag, x.Uhr).Tag)));
+        if (v.Geholfen.Contains(ich)) Neu("geholfen", "szene.bericht_gerettet", "szene.anderen_geholfen");
+        // Alle Toten in einer Zeile, sonst steht „Tote“ zweimal untereinander (FIX-14, Fund 47)
+        var tote = v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot).Select(x => T.Hole("szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)))).Concat(v.Teilnehmer.Where(t => !v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { Tot: true }).Select(t => T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", T.Hole(Koerpertexte.Schluessel(Koerper(t.Kletterer)!.Ursache)))))).ToArray();
+        if (tote.Length > 0) Neu("tot", "szene.bericht_tot", "szene.wert", ("wert", string.Join("; ", tote)));
+        if (!_k.Werte.Uebungstour && v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
         foreach (var x in WichtigeGruende()) Neu("warum", "szene.bericht_warum", "szene.warum_satz", ("uhr", Erzaehler.Uhr(x.Uhr)), ("was", T.Hole(Entscheidungstexte.Schluessel(x.Was))), ("grund", T.Hole(x.Grund))); return z;
     }
 
+    /// <summary>Was von den Leiden unter „Verletzungen und Erfrierungen“ steht, in jedem Bericht dasselbe. Auch bei den Toten, sonst stünde dort keine, obwohl einer verletzt war (FIX-14, Punkt 7).</summary>
+    public static bool StehtImBericht(Zustandsart a) => Koerperregeln.IstVerletzung(a) || a is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit;
+
+    /// <summary>Der höchste Punkt zählt mit, wo sie rasteten, schliefen und starben, nicht nur die fertig gegangenen Stücke (FIX-13, Fund 98).</summary>
+    private double Hoechstes(int wer)
+    {
+        var g = _k.Gelaende!; var v = _t.Verlauf; double h = v.HoechsterPunkt(wer) ?? g.Z[v.Ausgangspunkt];
+        foreach (var r in v.Rasten) if (!r.AmAusgangspunkt && Array.IndexOf(r.Leute, wer) >= 0) h = Math.Max(h, g.Z[r.Feld]); foreach (var x in v.Vorfaelle) if (x.Kletterer == wer && x.Feld >= 0) h = Math.Max(h, g.Z[x.Feld]);
+        foreach (var s in Tagebuch) if (s.Feld >= 0 && !v.NachBebenHeim) h = Math.Max(h, g.Z[s.Feld]); return h;
+    }
     private int OrtAn(int feld) { var o = _k.Gelaende!.OrteAmFeld(feld); return o.Count > 0 ? o[0] : -1 - feld; }
     private Koerper? Koerper(int wer) { foreach (var g in _t.Gruppen) foreach (var l in g.Leute) if (l.Nummer == wer) return l.Koerper; return null; }
 
     /// <summary>Das Umkehren zuerst, dann der Reihe nach, was sich unterscheidet.</summary>
-    private IEnumerable<Alleingang> WichtigeGruende() => Alleingaenge.GroupBy(a => (a.Was, a.Grund)).Select(x => x.First()).OrderBy(a => a.Was == Was.Umkehren ? 0 : a.Was == Was.Umweg ? 1 : 2).Take(_r.GruendeHoechstens).OrderBy(a => a.Tag).ThenBy(a => a.Uhr);
+    private IEnumerable<Alleingang> WichtigeGruende() => Alleingaenge.Where(a => a.Grund != "szene.grund_kein_weg").GroupBy(a => (a.Was, a.Grund)).Select(x => x.First()).OrderBy(a => a.Was == Was.Umkehren ? 0 : a.Was == Was.Umweg ? 1 : 2).Take(_r.GruendeHoechstens).OrderBy(a => a.Tag).ThenBy(a => a.Uhr);
 
     /// <summary>Was seit der letzten Szene ohne den Spieler war, für "Frag mich, wenn es gefährlich wird".</summary>
     public IReadOnlyList<Szene> SeitDerLetzten() { int i = Tagebuch.Count - (Offen is null ? 1 : 2); var l = new List<Szene>(); for (; i >= 0 && Tagebuch[i].Uebersprungen; i--) l.Insert(0, Tagebuch[i]); return l; }

@@ -72,3 +72,105 @@ KARTEN-S 4 ist geprüft und angenommen. Frage 1: ja, beides macht G1. Frage 2: n
 2. **Grate zählen nicht als Direttissima** (Merkliste 52, Konzept P193: „durch eine Wand“). Läuft die Route vor allem auf Gratfeldern, ist sie keine. Eine Regel in `Direttissima.Miss`, für bekannte und neue Routen gleich. Prüfen an Stüdlgrat, Ulvetanna Südgrat, Mittellegigrat (nein) und Hasse-Brandler, Japaner-Direttissima (ja).
 3. **Baujahre jüngerer Hütten** (Merkliste 51). Nur klar jüngere: Der Name nennt ein späteres Jahr, oder die Lagerliste sagt „nicht 1963“. Das Jahr aus Lagerliste oder Name, sonst 1964 als „nach 1963“ mit Vermerk im Bericht. Alte Hütten bleiben, wie sie sind.
 4. `DIRETTISSIMA.md` neu, betroffene Prüfungen.
+
+# KARTEN-S 6, Namen der Lagerplätze und doppelte Orte (31.12.2026, freigegeben, Chat G1)
+
+KARTEN-S 5 ist geprüft und angenommen, die Norwegian Route bleibt wie vorgeschlagen keine Wand.
+
+**Warum:** Die neuen Texte nennen Ort und Höhe aus der Karte. Steht ein Ort zweimal mit verschiedener Höhe da, widersprechen sie sich. Gezählt vom Betreuer in `orte.json` auf allen 320 Karten: 46 Namen auf 25 Karten mehrfach mit über 30 m Unterschied, 81 weitere fast gleich hoch. Am Eiger zum Beispiel Rampe (3400 und 3620 m), Schwieriger Riss (2720 und 2900 m), Todesbiwak (3340 und 3500 m), Ausstiegsrisse (3750 und 3880 m), am Everest das Gelbe Band.
+
+1. **Liste** aller mehrfachen Namen je Karte, auch wenn sie nur leicht verschieden geschrieben sind (Rampe und Ramp, mit und ohne Artikel). Je Eintrag: dasselbe, zwei verschiedene Orte mit gleichem Namen, oder ein Fehler.
+2. **Dasselbe:** ein Eintrag bleibt, am richtigen Feld auf der Linie der Route. Welche Höhe stimmt, sagen Recherche, `BERUEHMTE_STELLEN.md` und die Wegpunkte in `routen.json`. Widersprechen die sich, gilt, was im Gelände passt. Wegpunkte und Abschnitte angleichen.
+3. **Verschiedene Orte mit gleichem Namen:** beide bleiben, der Name wird eindeutig, bei Lagerplätzen nach Teil B, sonst mit der Route oder der Lage.
+4. **Fehler,** etwa ein Gipfel weit unter seiner Höhe (Breithorn 3175 m, Wetterhorn 3233 m, Gletscherhorn 3220 m): nachsehen, was es ist, und berichtigen.
+5. **Fast gleich hohe:** nur zusammenlegen, wenn es derselbe Ort ist. Hängt ein Lager am einen und die berühmte Stelle am anderen, müssen beide Eigenschaften am bleibenden Eintrag stehen.
+6. **Eine Prüfung,** die alle Karten durchgeht und einen Namen mit zwei Höhen auf einer Karte meldet, damit es bei neuen Karten nicht wiederkommt. Der Bau der Karte soll es gleich richtig machen.
+
+Kein Neubau, wo es ohne geht. Nummern der Orte dürfen sich für gespeicherte Spiele und Etappenblätter nicht verschieben, sonst Etappenblätter nachziehen und alte Spielstände prüfen. Lagerplätze dürfen nicht verloren gehen: vorher und nachher zählen.
+
+## Teil B, Namen der Lagerplätze (Entscheidung des Auftraggebers, 31.12.2026)
+
+**Nummern gehören zur Expedition, nicht auf die Karte.** Von 1.711 Lagerplätzen haben rund 700 eine Nummer oder ein Jahr im Namen, viele auch eine Nation. Das Spiel beginnt 1963, „Lager 1 der Russen 2000“ darf es dort nicht geben.
+
+Der Platz heißt nach dem, was dort ist. Die erste Stufe, die passt, gilt:
+
+| Stufe | Wann | Beispiel |
+|---|---|---|
+| 1 | Der Ort hat einen eigenen Namen | Südsattel, Todesbiwak |
+| 2 | Ein benannter Ort liegt daneben | Unter dem House-Kamin, Über dem Eisbruch |
+| 3 | Sonst Gelände und Route, Grat, Wand oder Gletscher | Terrasse am Südostgrat |
+
+- Keine Nummer, keine Nation, kein Jahr, keine Quelle, keine Höhe in Klammern. Wer wann dort war, kommt in ein eigenes Feld der Karte (`geschichte`) und wird nirgends gezeigt.
+- Heißen zwei auf einer Karte gleich, kommt die Höhe dazu, auf 50 m gerundet, und wenn das nicht reicht genau: „Terrasse am Südostgrat, 6.700 m“.
+- Basislager genauso: „Basislager am Savoia-Gletscher“ statt „Basislager der Russen 2012“. Hütten, Zeltplätze und Biwakschachteln behalten ihren richtigen Namen.
+- Der Name behauptet nur, was die Karte an der Stelle wirklich hat. Sagt der alte Name „Schneesattel“ und dort ist Fels, gilt das Gelände.
+- Namen, die es 1963 noch nicht gab, nicht für Stufe 1 und 2 verwenden, wenn die Karte das Jahr kennt.
+- **Zwei Sprachen.** Zu jedem Platz deutscher und englischer Name und dazu die Wendung hinter „Lager 2“, etwa „unter dem House-Kamin“ und „below House's Chimney“, „auf der Terrasse am Südostgrat“ und „on the terrace on the southeast ridge“.
+- Wo sich aus dem alten Namen etwas machen lässt, die Beschreibung daraus nehmen. Sonst baut ein Programm den Namen aus Gelände und Umgebung. Danach alle ansehen, nicht nur Stichproben.
+- `daten/namen_am_berg.json`, Etappenblätter, Prüfungen und Skripte, die alte Namen benutzen, mitziehen. Auch der Bau neuer Karten vergibt Namen so.
+- **Nicht hier:** Die Anzeige im Spiel („Lager 2, unter dem House-Kamin“, Nummer von der Expedition, von unten nach oben) macht danach ein Programmierchat, Merkliste 53.
+
+Die Prüfung aus Punkt 6 meldet auch Lagernamen mit Nummer, Jahr oder Nation.
+
+# KARTEN-S 7, Stellen, die nach Menschen heißen (01.01.2027, freigegeben, Chat G1, nach FIX-13 Teil E)
+
+Entscheidung des Auftraggebers, `spiel/MERKLISTE_NAECHSTE_VERSION.md` Punkt 54. Es geht um **Stellen am Berg** (Rinne, Riss, Quergang, Stufe, Pfeiler, Band, Ausstieg), nicht um Routen. Im World Mode gibt es vor der ersten Begehung keinen Messner-Ausstieg.
+
+1. **Liste** aller Stellen in `orte.json` auf allen Karten, die nach einem Menschen heißen, je mit: seit wann sie so heißt (Jahr der ersten Route durch die Stelle, aus der Recherche), auf welcher Route sie liegt. Hinterstoisser und Hillary Step sind vor 1963, Messner-Ausstieg und Casarotto-Schulter danach. Hornbein-Couloir: Mai 1963, also danach.
+2. **Felder je Stelle:** `name_ab` (Jahr), `name_lage` und `name_lage_en` (Name nach der Lage, wie bei den Lagerplätzen in KARTEN-S 6, für die Zeit davor) und `name_art` mit dem Muster für einen neuen Namen, Deutsch und Englisch: „{Name}-Couloir“, „{Name} Couloir“.
+3. **Benennbare Stellen ohne Menschennamen:** markante Stellen, die nur beschrieben sind („Schmale Rinne unter dem Gipfelfeld“) und nach ihrer Art gut einen Namen tragen könnten, bekommen ebenfalls `name_art`. Nicht dabei sind Gipfel, Pässe, Hütten, Gletscher, Lagerplätze und alles mit einem eigenen echten Namen (Götterquergang, Great Roof). Auch nicht auf Klettergärten.
+4. **Lagerplätze und Abschnitte, die so eine Stelle im Namen haben** („Im Hornbein-Couloir“), verweisen auf die Stelle (`an_stelle` mit ihrer Nummer und der Wendung), damit sie ihren Namen mitwechseln. Der feste Name bleibt für die einzelne Tour.
+5. **Vor 1963 benannt:** nur `name_ab` eintragen. Die Namen aus dem Spiel (Hilliard Step) kommen nicht von hier. **Keine Liste echter Name zu Spielname ins Projekt schreiben.**
+6. `BERUEHMTE_STELLEN.md` um die Spalte „heißt so seit“ ergänzen, die Prüfung über alle Karten erweitern: Jede Stelle mit Menschennamen hat `name_ab`, und ab 1963 auch Namen nach der Lage.
+
+Am Aussehen und an den Regeln ändert sich nichts, das Programm dazu baut ein anderer Chat.
+
+# KARTEN-S 8, die richtige Breite der Lawinen, dann alle Karten (freigegeben, Auftraggeber, 01.01.2027, Chat G1)
+
+Reihenfolge vom Auftraggeber: erst die richtige Breite herausfinden, dann alle Karten umbauen, dann wird geeicht. **Die Breite kommt aus echten Lawinen, nie aus der Zahl der Toten im Spiel.**
+
+**Heute** (`verfahren/programm/gefahren.py`, `BREITE`, ANNAHME): rund 25, 75, 125 und 225 m je Stufe, Eisschlag mindestens 75 m. Nur Annapurna, K2 und Yosemite haben das schon.
+
+**Echte Werte, vom Betreuer nachgeschlagen (01.01.2027):**
+
+| Was | Länge | Breite | Quelle |
+|---|---|---|---|
+| Von Menschen ausgelöst, Mitte aller | 150 m | 50 m | Schweizer und Lütschg 2001, zitiert in The Cryosphere, tc-2019-218 |
+| Tödliche Lawinen, Mitte aller | 310 m | 80 m | dieselbe |
+| Mittlere Lawine, Schneebrett | 50 bis 200 m | rund 50 bis 80 m | SLF, Lawinengrößen |
+| Große, sehr große, extrem große | mehrere hundert m, 1 bis 2 km, über 2 km | nicht genannt | SLF, Lawinengrößen |
+| Manaslu, 23.09.2012, 11 Tote, von einem Serac ausgelöst | 1 bis 2 km | Angaben zwischen 300 und 700 m | Alan Arnette, Alpine Journal 2013 |
+| Versuchslawine Vallée de la Sionne, Februar 1999 | | Anriss über 1.000 m | Cambridge, Annals of Glaciology |
+
+Im Konzept (P101) ist ein Hang rund 280 mal 280 m groß und geht als Ganzes ab.
+
+1. **Breite festlegen.** Je Stufe eine Breite des Anrisses und der Bahn, im engen und im offenen Gelände, aus der Tabelle und dem Gelände begründet. Beachte: Die Breite des Anrisses ist nicht die Breite, in der es jemanden trifft, in einer Rinne wird sie schmaler, auf offenem Hang breiter. Eine sehr große Lawine darf mehrere Hänge mitnehmen. Für Eisschlag dasselbe, Breite nach der Gletscherfläche dahinter. Was keine Quelle hat, bleibt als ANNAHME markiert.
+2. **Nachprüfen an bekannten Fällen,** ohne zu drehen: Manaslu 2012 (Lager 3 auf 6.800 m, Abbruch um 7.400 m, Lager 2 nur vom Luftdruck), Broad Peak 2026 (Abschnitt in `spiel/AUFTRAG_EICHEN.md`), Everest Eisbruch 2014. Liegt das echte Lager in der Bahn?
+3. **Werkzeug für Weg B:** nur Gefahren neu rechnen, Felder, Nummern, Routen und Lager bleiben. Das Spiel sucht die Bahn genauso breit (`spiel/kern/Gefahren/Lawinenhaenge.cs`).
+4. **Alle Karten** mit Lawinen oder Eis, auch Annapurna, K2 und Yosemite mit der endgültigen Breite und die 18 Landschaftskarten mit eigenem Programm. Danach die Etappenblätter neu.
+5. **Bekannte Eisabbrüche** eintragen, wo die Rechnung sie nicht findet und die Recherche sie nennt.
+6. **Everest Lager 1, 2 und 4:** Namen nach dem Ort (Anfrage von S4e in `BRUECKE.md`).
+7. **Tabelle** vorher und nachher je wichtiger Route: wie viele Hänge und Abbrüche ein Feld treffen.
+
+Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. Karten in Portionen hochladen.
+
+# KARTEN-S 9, kleine und große Eisabbrüche (Betreuer, 01.01.2027, Chat G1)
+
+KARTEN-S 8 ist angenommen, die Lawinen bleiben, wie sie sind. Nachgemessen hat der Betreuer mit den neuen Karten, je 40 Expeditionen (wenige, aber der Sprung ist deutlich):
+
+| | Anteil Eis an den Toten vorher (EICHEN-M) | jetzt | echt |
+|---|---|---|---|
+| Everest Südsattel | 13 % (nur Mitglieder) | 74 % (17 von 23, alle) | Im ganzen Eisbruch zusammen 25 % der Toten der Nepalseite 1953 bis 2016 (44 von 176), darin auch Spalten und Lawinen (Himalayan Database, ausgewertet von Alan Arnette) |
+| Annapurna | 24 % (nur Mitglieder) | 64 % (28 von 44, alle) | |
+
+**Vermutete Ursache, zuerst nachprüfen:** Jeder Abbruch gilt als groß. Bei viel Gletscher bricht es oft (100 Hektar alle 2 Tage, P102) und jeder dieser Abbrüche trifft zugleich auf voller Breite und läuft gleich weit. In echt sind die häufigen klein. Am Vaughan Lewis Icefall in Alaska nimmt die Häufigkeit mit der Größe zur Potenz minus 1,5 ab (Journal of Glaciology). Stimmt die Vermutung nicht, die echte Ursache suchen und in den Bericht schreiben, bevor gerechnet wird.
+
+1. **Größe je Abbruch.** Die Häufigkeit aus P102 bleibt und meint alle Abbrüche zusammen. Jeder bekommt eine Größe, viele kleine, wenige große, nach der Verteilung oben. Die Obergrenze kommt aus der Gletscherfläche dahinter.
+2. **Breite und Reichweite nach der Größe.** Kleine Abbrüche sind schmal und bleiben bald liegen, große sind breit und laufen weit. Die Breite aus KARTEN-S 8 gilt für die größten. Was keine Quelle hat, ist ANNAHME.
+3. **Nie am Ergebnis drehen.** Die Zahl der Toten ist nur die Gegenprobe, sie legt keinen Wert fest.
+4. **Gegenprobe an der Karte:** Annapurna 4.800 m (jetzt 50 % je Tag), Dhaulagiri 5.150 m (25 %), Kangchendzönga (18 %), Everest Eisbruch (10 %), Broad Peak 5.600 m (2,8 %), K2 Flaschenhals. Manaslu, Broad Peak und Everest 2014 müssen weiter in der Bahn einer großen Lawine liegen.
+5. **Die 44 eingetragenen Abbrüche** mit derselben Regel. Wo die Recherche sagt, dass die Route neben dem Eis verläuft (zum Beispiel „Links am Eisabbruch vorbei“, „Pfeiler rechts der Eisabbrüche“), nachsehen, ob der Abbruch im Gelände wirklich darüber liegt, sonst herausnehmen.
+6. **Alle Karten mit Eis neu,** auf den Lawinen von KARTEN-S 8. Werte dürfen hier auch sinken. Etappenblätter neu. Alte Spielstände laden weiter.
+7. **Gegenprobe im Spiel:** Everest und Annapurna je 200 Expeditionen, Anteil von Eis an den Toten vorher und nachher, nur berichten.
+
+Die zwei roten Prüfungen am Eiger bleiben für S4e. Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 9. Karten in Portionen hochladen.

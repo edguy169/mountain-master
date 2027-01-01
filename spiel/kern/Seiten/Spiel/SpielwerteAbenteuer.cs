@@ -32,7 +32,7 @@ public sealed class Abenteuerstandseite
     public List<Abenteuersatz> Tagebuch { get; set; } = new();
     /// <summary>Ab hier gehören die Sätze zur gezeigten Szene.</summary>
     public int Szene { get; set; }
-    /// <summary>Es ist etwas zu entscheiden. Der Kern speichert die Frage nicht, nach dem Laden stellt er sie noch einmal, mit demselben Wunsch.</summary>
+    /// <summary>Es ist etwas zu entscheiden.</summary>
     public bool Gefragt { get; set; }
     public Abenteuertat? Wunsch { get; set; }
     /// <summary>So weit waren sie schon, für die Linie auf der Karte.</summary>
@@ -49,7 +49,8 @@ public sealed class Abenteuerbericht
     public List<string> Neu { get; set; } = new();
     public double? Ansehen { get; set; } public double? Ruhm { get; set; }
 }
-public sealed record Leidender(int Wer, List<string> Was);
+/// <param name="Tag">Wann und bei welchem Kilometer jemand starb, sonst leer.</param>
+public sealed record Leidender(int Wer, List<string> Was, DateOnly? Tag = null, double Uhr = 0, double Km = 0);
 
 // Abenteuer ohne Klettern (S8.2): wählen, packen, unterwegs, Bericht. Gerechnet wird alles in kern/Abenteuer
 public sealed partial class Spielwerte
@@ -73,7 +74,7 @@ public sealed partial class Spielwerte
     /// <summary>Beim Start, wie die Listen der Routen. Danach liest nur noch, wer ein Abenteuer wählt, dessen Karte (P324).</summary>
     private void LiesAbenteuerziele()
     {
-        var liste = _kern.Abenteuerliste; var l = new Abenteuerziel?[liste.Count]; Parallel.For(0, l.Length, i => { var (ziel, name, pfad) = liste[i]; try { var a = _kern.Abenteuerregeln.Angabe(ziel); var k = Abenteuerkarte.LiesKopf(pfad); l[i] = new(ziel, k.Ordner, name, a.EndeKm ?? k.LaengeKm, Math.Max(Weltjahr.Erstes, k.AnreiseAb ?? 0), a.Art); } catch (Exception e) when (e is IOException or System.Text.Json.JsonException or KeyNotFoundException or InvalidOperationException) { } });      // eine kaputte Karte fehlt in der Auswahl
+        var liste = _kern.Abenteuerliste; var l = new Abenteuerziel?[liste.Count]; Parallel.For(0, l.Length, i => { var (ziel, name, pfad) = liste[i]; try { var a = _kern.Abenteuerregeln.Angabe(ziel); var k = Abenteuerkarte.LiesKopf(pfad); l[i] = new(ziel, k.Ordner, name, a.EndeKm ?? k.LaengeKm, Math.Max(Weltjahr.Erstes, k.AnreiseAb ?? 0), a.Art); } catch (Exception e) when (Abenteuerkarte.Lesefehler(e)) { lock (l) Abenteuerkarte.Warne(_kern.Bericht, Path.GetFileName(pfad), e); } });      // eine kaputte Karte fehlt in der Auswahl
         Abenteuerziele = l.OfType<Abenteuerziel>().OrderBy(x => x.Art).ThenBy(x => x.Name, StringComparer.Ordinal).ToArray();
     }
     private Abenteuerziel Ziel1 => Abenteuerziele.First(x => x.Ziel == Wahl.Ziel);
@@ -148,7 +149,7 @@ public sealed partial class Spielwerte
         if (_kern.Karrierewelt is not null && g.Kamele > 0) l.Add(Paar(T("seite.proviant_kamele_preis"), T("seite.tier_kosten", ("betrag", Fmt.Zahl(g.Kamele * _kern.Abenteuerregeln.KamelKauf)))));
         if (k.Abschnitte.Any(a => t.Boden(a).Eis)) l.Add(Zeile("schlitten", "seite.proviant_last", T(Wahl.Schlitten ? "seite.proviant_ziehen" : "seite.proviant_tragen"))); l.Add(Zeile("funk", "seite.proviant_funk", JaNein(Wahl.Funk))); if (HatWasser(k, _kern.Abenteuerregeln.Gefahr)) l.Add(Zeile("wasser", "seite.abenteuer_wasser", Wasserwort(Wahl.Wasser)));
         double bis = t.EssenBeiKm(g); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - bis) < 1e-6);
-        var a = new List<JsonNode?>(); string weg = Angabe.Doerfer == Doerfer.JedeWoche ? T("seite.proviant_dorf") : ort is null ? Fmt.Strecke(bis) : T("seite.proviant_bis", ("ort", Kartenname(k, ort.Name)), ("tage", Tage((int)Math.Ceiling(t.BisZumEssen(g))))); a.Add(Paar(T("seite.proviant_naechstes"), weg));
+        var a = new List<JsonNode?>(); string weg = Angabe.Doerfer == Doerfer.JedeWoche ? T("seite.proviant_dorf") : ort is null ? Fmt.Strecke(bis) : T("seite.proviant_bis", ("ort", Kartenname(k, ort.Name)), ("tage", Tage((int)Math.Ceiling(t.BisZumEssen(g))))); a.Add(Paar(T("seite.proviant_naechstes"), weg)); if (t.ReichtNicht(g) is > 0 and var knapp) a.Add(Paar(T("seite.proviant_reicht"), T(knapp == 1 ? "seite.proviant_reicht_halb" : "seite.proviant_reicht_nicht"), "achtung"));
         if (Angabe.Art == Abenteuerart.Wueste) a.Add(Paar(T("seite.proviant_wasser"), Fmt.Gewicht(g.Wasser))); a.Add(Paar(T("seite.spiel_vor_medizin"), g.Medizin.ToString(Fest))); if (kg >= .5) a.Add(Paar(T("seite.proviant_jeder"), last > 1 ? T("seite.proviant_zu_schwer", ("gewicht", Fmt.Gewicht(kg))) : Fmt.Gewicht(kg), last > 1 ? "achtung" : ""));
         return new JsonObject
         {
@@ -180,7 +181,7 @@ public sealed partial class Spielwerte
     /// <summary>Für die eigene Figur gibt es nichts mehr zu tun: angekommen, draußen oder tot.</summary>
     private bool Vorbei(Kern.Abenteuer.Abenteuer t) => t.Fertig || Meine(t) is var g && (!g.Aktiv || !g.Von(_t.Ich).Lebt);
     private Abenteuererzaehler? _erzaehler; private Kern.Abenteuer.Abenteuer? _erzaehltVon;
-    private Abenteuererzaehler Erzaehler(Kern.Abenteuer.Abenteuer t) { if (_erzaehler is null || !ReferenceEquals(_erzaehltVon, t)) { _erzaehler = new Abenteuererzaehler(_kern, t, _t.Ich); _erzaehler.Erinnere(As.Tagebuch.Select(s => s.Schluessel)); _erzaehltVon = t; } return _erzaehler; }
+    private Abenteuererzaehler Erzaehler(Kern.Abenteuer.Abenteuer t) { if (_erzaehler is null || !ReferenceEquals(_erzaehltVon, t)) { _erzaehler = new Abenteuererzaehler(_kern, t, _t.Ich); _erzaehler.Erinnere(As.Tagebuch); _erzaehltVon = t; } return _erzaehler; }
 
     private string StarteAbenteuer()
     {
@@ -192,7 +193,7 @@ public sealed partial class Spielwerte
     /// <param name="ab">Ab diesem Eintrag im Tagebuch beginnt die Szene. Sind es mehrere Tage, zählt nur der letzte, an dem etwas war.</param>
     private void Erzaehle(int ab)
     {
-        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse) if (x.Gruppe == meine && e.Waehle(x) is { } s) As.Tagebuch.Add(s); t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
+        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse.OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) { As.Tagebuch.Add(s); if (e.Verlust(s) is { } weg && x.Beteiligte.Count > 0) t.Verliert(x.Gruppe, x.Beteiligte[0], weg); } t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
         As.Szene = ab; if (As.Tagebuch.Count <= ab) return; var letzter = (As.Tagebuch.Skip(ab).LastOrDefault(s => !Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung)) ?? As.Tagebuch[^1]).Tag; As.Szene = As.Tagebuch.FindIndex(ab, s => s.Tag == letzter);
     }
 
@@ -238,17 +239,25 @@ public sealed partial class Spielwerte
 
     private Phase[] Abenteueraussichten(Kern.Abenteuer.Abenteuer t, int tage) => _kern.AbenteuerVorhersage.Fuer(t.Wetter.Zone, t.Heute, tage, Wetterquelle.NurHimmel, _kern.Koerper(_t.Ich).Koennen(Faehigkeit.Risiko)).ToArray();
 
+    /// <summary>Höchstens so viele Sätze wie am Berg, das Wichtigste zuerst ausgesucht und nichts doppelt (FIX-13, Fund 126). Alles steht weiter im Tagebuch.</summary>
+    private Abenteuersatz[] Tagessaetze(Abenteuerkarte k)
+    {
+        var r = _kern.Szenenregeln; var alle = As.Tagebuch.Skip(As.Szene).ToList(); var da = new HashSet<string>(StringComparer.Ordinal);
+        int Wichtig(Abenteuersatz s) => r.IstNotfall(s.Kennung) ? 0 : r.IstSzene(s.Kennung) ? 1 : Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung) ? 3 : 2;
+        var nimmt = alle.Select((s, i) => (s, i)).OrderBy(x => Wichtig(x.s)).ThenByDescending(x => x.i).Where(x => da.Add(Abenteuererzaehler.Lies(_kern, k, x.s))).Take(r.Saetze).OrderBy(x => x.i).Select(x => x.s).ToArray(); return nimmt;
+    }
+
     public JsonObject Abenteuerseite()
     {
         if (Ab is not { } t) return new JsonObject { ["leiste"] = new JsonObject(), ["relief"] = new JsonObject(), ["titel"] = "", ["notfall"] = false, ["text"] = new JsonArray(), ["zitate"] = new JsonArray(), ["frage"] = "", ["wahl"] = new JsonArray(), ["sonst"] = new JsonArray(), ["kann_weiter"] = false, ["ende"] = false, ["leute"] = new JsonArray(), ["vorraete"] = new JsonArray(), ["wetter"] = new JsonArray(), ["zeilen"] = new JsonArray() };
-        var g = Meine(t); var k = t.Karte; bool ende = Vorbei(t); var f = t.Frage; var still = As.Tagebuch.Count > As.Szene || f is not null ? Array.Empty<string>() : new[] { T(g.Heute switch { Abenteuertat.Aussitzen => "seite.abenteuer_still_sturm", Abenteuertat.Warten => "seite.abenteuer_still_warten", _ => "seite.abenteuer_still" }) }; var saetze = As.Tagebuch.Skip(As.Szene).ToArray(); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - g.Km) < .5); double hoehe = k.Hoehe(g.Km); bool wueste = t.Angabe.Art == Abenteuerart.Wueste;
+        var g = Meine(t); var k = t.Karte; bool ende = Vorbei(t); var f = t.Frage; var still = As.Tagebuch.Count > As.Szene || f is not null ? Array.Empty<string>() : new[] { T(_kern.Texte.Fuer(g.Heute switch { Abenteuertat.Aussitzen => "seite.abenteuer_still_sturm", Abenteuertat.Warten => "seite.abenteuer_still_warten", _ => "seite.abenteuer_still" }, g.Lebende.Count() == 1)) }; var saetze = Tagessaetze(k); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - g.Km) < .5); double hoehe = k.Hoehe(g.Km); bool wueste = t.Angabe.Art == Abenteuerart.Wueste;
         var vor = new List<JsonNode?> { Paar(T("seite.berg_essen"), Tage((int)Math.Floor(t.EssenTage(g))), t.EssenTage(g) < 2 ? "achtung" : "") }; if (wueste) vor.Add(Paar(T("seite.proviant_wasser"), Tage((int)Math.Floor(t.WasserTage(g))), t.WasserTage(g) < 1 ? "achtung" : "")); if (g.Kamele > 0) vor.Add(Paar(T("seite.proviant_kamele"), g.Kamele.ToString(Fest))); vor.Add(Paar(T("seite.spiel_vor_medizin"), g.Medizin.ToString(Fest)));
         if (!ende) { double bis = t.EssenBeiKm(g); if (t.Angabe.Doerfer != Doerfer.JedeWoche && Math.Abs(bis - g.Km) > .5) vor.Add(Paar(T("seite.proviant_naechstes"), T("seite.abenteuer_noch", ("strecke", Fmt.Strecke(Math.Abs(bis - g.Km)))))); double an = t.Anteil(g, k.AbschnittBei(g.Km), hoehe), kg = t.LastKg(g) / Math.Max(1, g.Lebende.Count()); if (kg >= .5) vor.Add(Paar(T("seite.proviant_jeder"), Fmt.Gewicht(kg), an > 1 ? "achtung" : "")); }
         var zeilen = new List<JsonNode?> { Zeile("rationen", "seite.abenteuer_rationen", T(g.Einteilung switch { Einteilung.Voll => "seite.abenteuer_rationen_voll", Einteilung.Halb => "seite.abenteuer_rationen_halb", _ => "seite.abenteuer_rationen_selbst" })) }; if (HatWasser(k, _kern.Abenteuerregeln.Gefahr)) zeilen.Add(Zeile("wasser", "seite.abenteuer_wasser", Wasserwort(t.Wasserwahl)));
         return new JsonObject
         {
             ["leiste"] = Abenteuerleiste(t, g), ["relief"] = Relief(k, 833, 816, t.Heute.Year, g.Km, As.Weitester, ende ? null : t.Tagesziel(g), As.Nah), ["titel"] = Kartenname(k, ort?.Name ?? k.AbschnittBei(g.Km).Name), ["notfall"] = !ende && g.Lebende.Any(l => l.Koerper.Gehen.Kann != Kern.Kann.Selbst || l.Koerper.KaumAnsprechbar),
-            ["text"] = Texteliste(saetze.Where(s => !s.Gesprochen).Select(s => Abenteuererzaehler.Lies(_kern, k, s)).Concat(still)), ["zitate"] = Liste(saetze.Where(s => s.Gesprochen).Select(s => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", Abenteuererzaehler.Lies(_kern, k, s))), ["gesicht"] = Gesicht(int.Parse(s.Werte.GetValueOrDefault("wer") ?? _t.Ich.ToString(Fest), Fest)) })), ["frage"] = f is null ? "" : f.Worum is not null ? T("entscheiden.lage_gefahr_voraus") : T(Lagewort(f.Anlass)), ["wahl"] = f is null ? new JsonArray() : Liste(f.Wahlen.Select((w, i) => Moeglich(f, w, i))),
+            ["text"] = Texteliste(saetze.Where(s => !s.Gesprochen).Select(s => Abenteuererzaehler.Lies(_kern, k, s)).Concat(still)), ["zitate"] = Liste(saetze.Where(s => s.Gesprochen).Select(s => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", Abenteuererzaehler.Lies(_kern, k, s))), ["gesicht"] = Gesicht(int.Parse(s.Werte.GetValueOrDefault("wer") ?? _t.Ich.ToString(Fest), Fest)) })), ["frage"] = f is null ? "" : f is { Anlass: Lagenart.Uneinig, Worum: { } warum } ? T(warum, ("name", K(f.Wer).Vorname)) : f.Worum is not null ? T(_kern.Texte.Fuer("entscheiden.lage_gefahr_voraus", g.Lebende.Count() == 1)) : T(_kern.Texte.Fuer(Lagewort(f.Anlass), g.Lebende.Count() == 1)), ["wahl"] = f is null ? new JsonArray() : Liste(f.Wahlen.Select((w, i) => Moeglich(f, w, i))),
             ["sonst"] = ende || f is not null ? new JsonArray() : Liste(Kannsonst(t).Select(x => new JsonObject { ["id"] = x.Id, ["name"] = T(x.Name) })), ["kann_weiter"] = !ende && f is null, ["ende"] = ende, ["leute"] = Liste(g.Leute.Select(l => Mensch(l.Wer, l.Koerper))), ["vorraete"] = Liste(vor),
             ["wetter"] = ende ? new JsonArray() : Liste(Abenteueraussichten(t, 6).Skip(1).Select((p, i) => Tagesblick(t.Heute.AddDays(i + 1), p))), ["zeilen"] = ende ? new JsonArray() : Liste(zeilen),
         };
@@ -295,7 +304,7 @@ public sealed partial class Spielwerte
         double platz = aus.MeterJePunkt * 150 / 1000 * Fmt.Km(1), mal = Math.Pow(10, Math.Floor(Math.Log10(platz))); double rund = platz / mal >= 5 ? 5 * mal : platz / mal >= 2 ? 2 * mal : mal;
         var r = new JsonObject
         {
-            ["bild"] = schluessel, ["breite"] = breite, ["hoehe"] = hoehe, ["linie"] = Weg(0, k.LaengeKm), ["gegangen"] = hier is null || weitester <= 0 ? new JsonArray() : Weg(0, weitester), ["orte"] = Liste(orte), ["hier"] = hier is { } hk && Drin(Im(hk)) ? P(Im(hk)) : new JsonArray(), ["tagesziel"] = tagesziel is { } tz && hier is { } hh && Math.Abs(tz - hh) > .01 && Drin(Im(tz), 8) ? P(Im(tz)) : new JsonArray(),
+            ["bild"] = schluessel, ["breite"] = breite, ["hoehe"] = hoehe, ["linie"] = Weg(0, k.LaengeKm), ["gegangen"] = weitester <= 0 ? new JsonArray() : Weg(0, Math.Min(weitester, k.LaengeKm)), ["orte"] = Liste(orte), ["hier"] = hier is { } hk && Drin(Im(hk)) ? P(Im(hk)) : new JsonArray(), ["tagesziel"] = tagesziel is { } tz && hier is { } hh && Math.Abs(tz - hh) > .01 && Drin(Im(tz), 8) ? P(Im(tz)) : new JsonArray(),
             ["massstab"] = new JsonObject { ["breite"] = Math.Round(rund / Fmt.Km(1) * 1000 / aus.MeterJePunkt, 1), ["text"] = Fmt.Strecke(rund / Fmt.Km(1)) }, ["nah"] = nah, ["kann_nah"] = kannNah,
         };
         return r;
@@ -311,8 +320,8 @@ public sealed partial class Spielwerte
         {
             Km = As.Weitester, Ganz = t.Karte.LaengeKm, Tage = t.AmZiel.TryGetValue(_t.Ich, out var an) ? an.DayNumber - t.Beginn.DayNumber + 1 : tage, Gerettet = t.Gruppen.Where(x => x.Stand == Abenteuerstand.Gerettet).SelectMany(x => x.Leute).Where(l => l.Lebt).Select(l => l.Nummer).ToList(),
             Ausgang = tot ? "szene.ausgang_tot" : g.Stand switch { Abenteuerstand.AmZiel => alle.Any(n => _kern.Koerper(n).Tot) ? "seite.bericht_am_ziel_ohne" : "seite.bericht_am_ziel", Abenteuerstand.Gerettet => "seite.bericht_geholt", _ => alle.Any(n => _kern.Koerper(n).Tot) ? "seite.bericht_aufgegeben_ohne" : "seite.bericht_aufgegeben" },
-            Tot = alle.Where(n => _kern.Koerper(n).Tot).Select(n => new Leidender(n, new() { Koerpertexte.Schluessel(_kern.Koerper(n).Ursache) })).ToList(),
-            Verletzt = alle.Where(n => !_kern.Koerper(n).Tot).Select(n => new Leidender(n, _kern.Koerper(n).Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => Koerpertexte.Schluessel(l.Art)).Distinct().ToList())).Where(x => x.Was.Count > 0).ToList(),
+            Tot = alle.Where(n => _kern.Koerper(n).Tot).Select(n => new Leidender(n, new() { Koerpertexte.Schluessel(_kern.Koerper(n).Ursache) }, t.Tode.TryGetValue(n, out var td) ? td.Tag : null, td.Uhr, td.Km)).ToList(),
+            Verletzt = alle.Select(n => new Leidender(n, _kern.Koerper(n).Leiden.Where(l => Szenen.Szenenfolge.StehtImBericht(l.Art)).Select(l => Koerpertexte.Schluessel(l.Art)).Distinct().ToList())).Where(x => x.Was.Count > 0).ToList(),
         };
         if (_kern.BeendeAbenteuer().FirstOrDefault(w => w.Kletterer == _t.Ich) is { } w)
         {
@@ -324,15 +333,15 @@ public sealed partial class Spielwerte
 
     private JsonObject Abenteuerberichtseite()
     {
-        var b = As.Bericht!; var k = Karte; string Wer(int n) => n == _t.Ich ? T("szene.du") : _kern.Kartei.Finde(n)?.Vorname ?? "?"; string Leid(Leidender l) => T("szene.wer_was", ("wer", Wer(l.Wer)), ("was", string.Join(", ", l.Was.Select(x => T(x)))));
+        var b = As.Bericht!; var k = Karte; string Wer(int n) => n == _t.Ich ? T("szene.du") : (Rufname(n) is { Length: > 0 } wie ? wie : "?"); string Leid(Leidender l) => T("szene.wer_was", ("wer", Wer(l.Wer)), ("was", string.Join(", ", l.Was.Select(x => T(x)))));
         var z = new List<JsonNode?> { Paar(T("szene.bericht_ausgang"), T(b.Ausgang), b.Ausgang == "szene.ausgang_tot" ? "achtung" : b.Ausgang.StartsWith("seite.bericht_am_ziel", StringComparison.Ordinal) ? "ok" : ""), Paar(T("seite.bericht_strecke"), T("seite.bericht_strecke_von", ("km", Fmt.Zahl(Fmt.Km(b.Km))), ("ganz", Fmt.Strecke(b.Ganz)))), Paar(T("szene.bericht_dauer"), Tage(b.Tage)) };
-        if (b.Gerettet.Count > 0) z.Add(Paar(T("seite.bericht_gerettet"), string.Join(", ", b.Gerettet.Select(Wer)))); z.Add(Paar(T("szene.bericht_verletzt"), b.Verletzt.Count == 0 ? T("szene.niemand") : string.Join("; ", b.Verletzt.Select(Leid)))); foreach (var x in b.Tot) z.Add(Paar(T("szene.bericht_tot"), Leid(x), "achtung")); foreach (string n in b.Neu) z.Add(Paar(T("wert.neues"), T(n), "ok"));
+        if (b.Gerettet.Count > 0) z.Add(Paar(T("seite.bericht_gerettet"), string.Join(", ", b.Gerettet.Select(Wer)))); z.Add(Paar(T("szene.bericht_verletzt"), b.Verletzt.Count == 0 ? T("szene.niemand") : string.Join("; ", b.Verletzt.Select(Leid)))); foreach (var x in b.Tot) z.Add(Paar(T("szene.bericht_tot"), x.Tag is { } am ? T("szene.wer_was", ("wer", Wer(x.Wer)), ("was", T("seite.bericht_tod_abenteuer", ("was", string.Join(", ", x.Was.Select(w => T(w)))), ("tag", Fmt.TagMonat(Formate.Gerundet(am, x.Uhr).Tag)), ("uhr", Fmt.Uhr(Formate.Gerundet(am, x.Uhr).Stunde)), ("strecke", Fmt.Strecke(x.Km))))) : Leid(x), "achtung")); foreach (string n in b.Neu) z.Add(Paar(T("wert.neues"), T(n), "ok"));
         if (b.Ansehen is { } a) z.Add(Paar(T("wert.ansehen"), Fmt.Zahl(a))); if (b.Ruhm is { } r) z.Add(Paar(T("wert.ruhm"), Fmt.Zahl(r)));
-        return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, b.Km, null, false), ["zeilen"] = Liste(z) };
+        return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, b.Km, null, false), ["zeilen"] = Liste(z) };
     }
     private JsonObject Abenteuertagebuch() { var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["art"] = "tagebuch", ["teile"] = Liste(As.Tagebuch.GroupBy(s => s.Tag).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.Select(s => new JsonObject { ["links"] = Fmt.Uhr((int)s.Uhr % 24), ["rechts"] = Abenteuererzaehler.Lies(_kern, k, s) })) })) }; }
 
-    /// <summary>Nach dem Laden stellt der Kern die offene Frage noch einmal. Gewürfelt wird davor nichts, also ist es dieselbe.</summary>
+    /// <summary>Die offene Frage steht im Spielstand. Nur in Ständen von früher fehlt sie, dann stellt der Kern sie noch einmal.</summary>
     private void StelleFrageWieder() { if (Ab is { Frage: null } t && As.Gefragt) { var wie = t.Wasserwahl; t.Wasserwahl = Wasserwahl.Fragen; t.Tag(As.Wunsch); t.Wasserwahl = wie;      // die Frage stand schon da, auch wenn er danach umgestellt hat
             t.Ereignisse.Clear(); As.Gefragt = t.Frage is not null; } }
 }

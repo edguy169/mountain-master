@@ -21,9 +21,10 @@ public sealed partial class Planungsthema
     /// <param name="kalender">Auch schauen, ob er in dieser Zeit frei ist. Beim Weiterziehen und beim besseren Angebot ist das schon geklärt.</param>
     private Mitkommer WasSagtEr(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, bool kalender, Aufstellung? plan = null, int zahlt = -1, bool heimlich = false)
     {
-        Mitkommer Nein(Neingrund g) => new(wer, false, g, Jagrund.Keiner); if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || !Klettert(wer)) return Nein(Neingrund.MachtErNie); var b = R.Berg(ziel); var w = Wesen(wer);
+        Mitkommer Nein(Neingrund g) => new(wer, false, g, Jagrund.Keiner); if (K.Bestand.Lebt(wer) && _kopf.ContainsKey(wer) && !K.Ruhm.PlantNochNeues(wer)) return Nein(Neingrund.Aufgehoert); if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || !Klettert(wer)) return Nein(Neingrund.MachtErNie); var b = R.Berg(ziel); var w = Wesen(wer);
         // 1. Geht es überhaupt?
-        if (!K.Leute.KannKlettern(wer) && !(K.Leute.KrankBis(wer) <= von)) return Nein(Neingrund.Verletzt); if (K.Ruhm.Stand(wer) == Karrierestand.Rente) return Nein(Neingrund.KeineLust); if (heimlich ? !K.Expeditionen.WuerdeHeimlich(wer, ziel, von) : !Darf(wer, b, von)) return Nein(heimlich ? Neingrund.MachtErNie : Neingrund.DarfNicht); if (!K.Expeditionen.PassKlappt(wer, fragt, ziel, von) || K.Expeditionen.StaatPlant(wer) && Wer(fragt).Land != Wer(wer).Land) return Nein(Neingrund.DarfNicht); if (kalender && !K.Fahrten.Frei(wer, von, bis)) return Nein(Neingrund.AnderePlaene);
+        // Wer gerade ein kleines Kind hat, klettert auch nicht, ist aber nicht krank (REDWM 37)
+        if (K.Beziehungen.Babypause(wer) is { } klein && klein > von) return Nein(Neingrund.Babypause); if (K.Leute.KrankBis(wer) is { } krank ? krank > von : !K.Leute.KannKlettern(wer) && K.Beziehungen.Babypause(wer) is null) return Nein(Neingrund.Verletzt); if (heimlich ? !K.Expeditionen.WuerdeHeimlich(wer, ziel, von) : !Darf(wer, b, von)) return Nein(heimlich ? Neingrund.MachtErNie : Neingrund.DarfNicht); if (!K.Expeditionen.PassKlappt(wer, fragt, ziel, von) || K.Expeditionen.StaatPlant(wer) && Wer(fragt).Land != Wer(wer).Land) return Nein(Neingrund.DarfNicht); if (kalender && !K.Fahrten.Frei(wer, von, bis)) return Nein(Neingrund.AnderePlaene);
         if (K.Zeit.Sicherheit(ziel, von) == Unsicherheit.Krieg && !Mutig(w)) return Nein(Neingrund.Kriegsgebiet); if (K.Beziehungen.Vertrauen(wer, fragt) < R.VertrauenAb) return Nein(Neingrund.MagIhnNicht); bool winter = Winter(b, von.AddDays(5)); if (winter && R.Hat(w, "nie winter")) return Nein(Neingrund.MachtErNie);
         // 2. Will er es, und traut er sich? Hier zählt, was ihm der Berg bedeutet, was er mag und wer fragt
         var r = Route(ziel, route) ?? LeichtesteRoute(ziel); if (r is { Bigwall: true } && R.Hat(w, "nie bigwall")) return Nein(Neingrund.MachtErNie); var kraft = Kraefte(wer); double luft = r is null ? 1 : Luft(kraft, b, r.Route); if (luft <= -R.ZuSchwerAb) return Nein(Neingrund.ZuSchwer); var gewicht = Gewicht(wer, ziel, route);
@@ -31,7 +32,6 @@ public sealed partial class Planungsthema
         double gefahr = R.Gefahr(Math.Max(luft, -1), b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, winter, false, false); bool fuerTraum = k.Traum is { } t && b.Expedition && R.Ziel(t.Nr).Hoehe >= 7000 && k.Hoch < b.Hoehe, mag = PasstZuIhm(wer, k, b, r) > 0 && Planungsregeln.Zahl(Mag(b, r) & w) > 0;      // eine fremde Art zählt als etwas, das er nicht mag (P350)
         var (nein, grund, dafuer) = R.Antwort(z => Grenze(wer, w, z, r is { Route.Bekannt: false }), mag, gefahr, 100, K.Beziehungen.Sympathie(wer, fragt), gewicht, luft, art == Fahrtart.Expedition, fuerTraum); if (nein != Neingrund.Keiner) return Nein(nein);
         // 3. Zeit, Familie und Geld
-        if (K.Beziehungen.Babypause(wer) is { } pause && pause > von) return Nein(Neingrund.Familie);
         if (!DarfFehlen(wer, von, bis.AddDays(-1), dafuer)) return Nein(K.Beziehungen.WasSagtDieFamilie(wer, ziel, von, bis) is Familienantwort.Streit or Familienantwort.Ungern ? Neingrund.Familie : Neingrund.KeineZeit); int tage = Math.Max(1, Tag(bis) - Tag(von) - 2 * K.Zeit.Reise(wer, ziel, von).TageHin); return Geld(wer, ziel, art, leute, von, tage, dafuer == Zielgewicht.Traum, 0, null, plan, zahlt).Ja ? new Mitkommer(wer, true, Neingrund.Keiner, grund) : Nein(Neingrund.KeinGeld);
     }
 
@@ -40,7 +40,7 @@ public sealed partial class Planungsthema
         var f = K.Fahrten.Finde((int)zahl); string route = f is not null && f.Ziel == ziel ? f.Route : ""; var art = f?.Art ?? K.Regeln.Fahrtart(ziel); int leute = Math.Max(2, f?.Leute.Count ?? 2); var m = WasSagtEr(wer, fragt, ziel, route, von, bis, art, leute, true);
         // Er hat schon etwas vor. Ist das Neue wirklich größer, überlegt er es sich noch einmal (P227)
         if (m.Nein == Neingrund.AnderePlaene) m = TrotzPlan(wer, fragt, ziel, route, von, bis, art, leute);
-        if (!SelbstDran(wer) || m.Nein is Neingrund.Verletzt or Neingrund.DarfNicht || m.Nein == Neingrund.AnderePlaene && ImWeg(wer, von, bis) is null) { Antworte(wer, fragt, ziel, antwort, zahl, new Zusage(m.Ja, m.Nein)); return; } FrageSpieler(wer, fragt, ziel, route, von, bis, art, leute, antwort, zahl, m);
+        if (!SelbstDran(wer) || m.Nein is Neingrund.Verletzt or Neingrund.Babypause or Neingrund.Aufgehoert or Neingrund.DarfNicht || m.Nein == Neingrund.AnderePlaene && ImWeg(wer, von, bis) is null) { Antworte(wer, fragt, ziel, antwort, zahl, new Zusage(m.Ja, m.Nein)); return; } FrageSpieler(wer, fragt, ziel, route, von, bis, art, leute, antwort, zahl, m);
     }
 
     /// <summary>Was er dafür absagen müsste. Nichts, wenn er da schon unterwegs ist, denn von dort springt keiner ab.</summary>
@@ -86,7 +86,7 @@ public sealed partial class Planungsthema
     private void Landsmann(int wer) { string land = Wer(wer).Land; if (!_landsleute.TryGetValue(land, out var l)) _landsleute[land] = l = new(); int i = l.BinarySearch(wer); if (i < 0) l.Insert(~i, wer); }
 
     /// <summary>Wie gut ein anderer ist, weiß man nur ungefähr, je besser man ihn kennt, desto genauer (P240). Mentor und Schützling kennen sich genau.</summary>
-    private Kraft Geschaetzt(int wer, int wen) => wer == wen || K.Beziehungen.Mentoren(wer).Contains(wen) || K.Beziehungen.Schuetzlinge(wer).Contains(wen) ? Kraefte(wen) : new(K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Fels).Mitte, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Eis).Mitte, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Hoehe).Mitte);
+    private Kraft Geschaetzt(int wer, int wen) => wer == wen || K.Beziehungen.Mentoren(wer).Contains(wen) || K.Beziehungen.Schuetzlinge(wer).Contains(wen) ? Kraefte(wen) : K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Fels).Mitte is var fels && K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Eis).Mitte is var eis ? new(fels, eis, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Hoehe).Mitte, fels, eis) : default;
     /// <summary>Ist er für diese Tour gut genug? Zu zweit muss er mithalten, auf einer Expedition reicht es, die Höhe zu vertragen.</summary>
     private bool GutGenug(int fragt, int wer, Bergblick b, Routenblick? r) { if (!Klettert(wer) || !K.Leute.KannKlettern(wer)) return false; var k = Geschaetzt(fragt, wer); return (r is null || Luft(k, r.Route) >= (b.Expedition ? -2 : -1)) && k.Hoehe - R.HoeheBraucht(b.Hoehe) >= -1; }
 

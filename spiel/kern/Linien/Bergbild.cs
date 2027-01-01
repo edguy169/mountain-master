@@ -9,6 +9,10 @@ namespace MountainMaster.Kern.Linien;
 /// <param name="HakenZeit">Wie viel schneller neueres Material ist, 1 heißt wie 1963.</param>
 public readonly record struct Plankopf(Blick Blick, double Ausdauer = 5, bool Haken = false, bool Bohrzeug = false, double HakenZeit = 1)
 {
+    /// <summary>Er plant mit dem, was Alter und Verschleiß übrig lassen (Auftrag ALTER).</summary>
+    public static Plankopf Von(Entscheiden.Mitglied m, bool haken = false, bool bohrzeug = false, double hakenZeit = 1) => new(m.Blick, m.Koerper.MitAlter(Faehigkeit.Ausdauer), haken, bohrzeug, hakenZeit);
+    /// <summary>Dasselbe vor der Tour, wenn es noch keinen Körper gibt.</summary>
+    public static Plankopf Von(Kletterer k, Eigenschaften alle, Koerperregeln regeln, DateOnly tag, bool haken = false) => new(Blick.Von(k, alle).MitAlter(k, regeln, tag), regeln.MitAlter(k, Faehigkeit.Ausdauer, tag), haken);
     public static Plankopf Von(Kletterer k, Eigenschaften alle, bool haken = false, bool bohrzeug = false, double hakenZeit = 1) => new(Blick.Von(k, alle), k[Faehigkeit.Ausdauer], haken, bohrzeug, hakenZeit);
 }
 
@@ -68,16 +72,17 @@ public sealed class Bergbild
     public int Eingelesen { get; private set; }
 
     /// <summary>Liest seine Karte ein. Danach beziehen sich alle Fragen auf ihn und diesen Tag. Ist sie eben erst gelesen und weiß er seitdem nichts Neues, bleibt alles, wie es ist, denn das Einlesen kostet am meisten.</summary>
-    public Bergbild Lies(EigeneKarte karte, in Plankopf wer, int tag = 0)
+    /// <param name="nur">Nur diese Felder lesen, zum Beispiel die einer Linie. Alle anderen stimmen danach nicht, und das nächste Lesen fängt von vorn an.</param>
+    public Bergbild Lies(EigeneKarte karte, in Plankopf wer, int tag = 0, IReadOnlyList<int>? nur = null)
     {
         if (!ReferenceEquals(karte.Berg, _b)) throw new ArgumentException("Die Karte gehört zu einem anderen Berg", nameof(karte));
         if (_gelesen == (karte.Fassung, tag) && ReferenceEquals(Karte, karte) && Wer == wer) return this;
         _gelesen = null; Wer = wer; Karte = karte; Eingelesen++;
-        karte.Schaetze(wer.Blick, _w, tag, _schwer, _gefahr, _feld);
+        karte.Schaetze(wer.Blick, _w, tag, _schwer, _gefahr, _feld, Nur(nur));
         double gew = _w.GewichtGefahr(wer.Blick);
-        for (int f = 0; f < _g.N; f++)
+        for (int i = 0, alle = nur?.Count ?? _g.N; i < alle; i++)
         {
-            _grau[f] = karte.Grau(f);
+            int f = nur is null ? i : nur[i]; _grau[f] = karte.Grau(f);
             double drueber = _schwer[f] - Koennen(f), m = 1 + .25 * Math.Max(0, _schwer[f] - 1);
             bool zu = drueber >= _w.ZuSchwerAb, haken = false;
             if (wer.Haken && drueber > -1 && _g.Fels[f] >= 3 && _nurEis[f] == 0 && !_grau[f] && _g.Art[f] == Gelaende.Klettern && _r.Klappt(-drueber) <= _r.Haken.ErlaubtBis)
@@ -92,14 +97,17 @@ public sealed class Bergbild
             }
             _zu[f] = zu; _mitHaken[f] = haken; _mal[f] = m + gew * _gefahr[f]; ref var k = ref _k[f]; k.Mal = _mal[f] * _aufschlag[f]; k.Grau = _grau[f]; k.Zu = zu;
         }
-        _gelesen = (karte.Fassung, tag);
+        if (nur is null) _gelesen = (karte.Fassung, tag);
         return this;
     }
+
+    private IReadOnlyList<int>? _nurListe; private bool[]? _nurFeld;
+    private bool[]? Nur(IReadOnlyList<int>? felder) { if (felder is null) return null; if (!ReferenceEquals(felder, _nurListe)) { _nurFeld = new bool[_g.N]; foreach (int f in felder) _nurFeld[f] = true; _nurListe = felder; } return _nurFeld; }
 
     public static int Ganz(double wert) => (int)Math.Round(wert, MidpointRounding.AwayFromZero);
 
     /// <summary>Das Können, das an diesem Feld zählt: Eis, wo das Eis schwerer ist, sonst Fels.</summary>
-    public double Koennen(int f) => _nurEis[f] == 1 ? Wer.Blick.Eis : Wer.Blick.Fels;
+    public double Koennen(int f) => Wer.Blick.Fuer(_nurEis[f] == 1, _schwer[f]);
     private double HakenKoennen => _r.Haken.Fels * Wer.Blick.Fels + _r.Haken.Risiko * Wer.Blick.Risiko + _r.Haken.Ausdauer * Wer.Ausdauer;
     private double HakenStunden(int riss) => _r.Haken.Stunden(riss, Wer.HakenZeit);
 

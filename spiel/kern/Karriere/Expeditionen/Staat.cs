@@ -53,7 +53,7 @@ public sealed partial class Expeditionsthema
         }
     }
     /// <summary>Die Leute aus diesem Land, die noch klettern, nach Können und dann nach Ansehen.</summary>
-    private int[] Beste(string land) => Leute(land).Where(w => K.Bestand.Alter(w) >= 18 && K.Leute.KannKlettern(w) && K.Leute.Rolle(w) == Leuterolle.Kletterer && K.Ruhm.Stand(w) != Karrierestand.Rente).OrderByDescending(w => Math.Round(Kann(w))).ThenByDescending(K.Ruhm.Ansehen).ThenBy(w => w).ToArray();
+    private int[] Beste(string land) => Leute(land).Where(w => K.Bestand.Alter(w) >= 18 && K.Leute.KannKlettern(w) && K.Leute.Rolle(w) == Leuterolle.Kletterer && K.Ruhm.PlantNochNeues(w)).OrderByDescending(w => Math.Round(Kann(w))).ThenByDescending(K.Ruhm.Ansehen).ThenBy(w => w).ToArray();
     private IEnumerable<int> Leute(string land) => land switch { "Tschechoslowakei" => K.Planung.Landsleute("Tschechien").Concat(K.Planung.Landsleute("Slowakei")), "DDR" => K.Planung.Landsleute("Deutschland").Where(w => Herkunft(w) == "DDR"), "Deutschland" => K.Planung.Landsleute(land).Where(w => Herkunft(w) != "DDR"), _ => K.Planung.Landsleute(land) };
     private double Kann(int w) => Math.Max(K.Leute.Koennen(w, Faehigkeit.Fels), K.Leute.Koennen(w, Faehigkeit.Eis)); private static DateOnly Am(int jahr, JsonElement e) => new(jahr, e[0].GetInt32(), e[1].GetInt32());
 
@@ -135,7 +135,7 @@ public sealed partial class Expeditionsthema
     private void BleibenSie(Fahrt f)
     {
         var d = R.Staat.GetProperty("im_westen_bleiben"); if (K.Heute.Year > I(d, "bis")) return; if (d.GetProperty("laender").EnumerateArray().Select(x => x.GetString()!).FirstOrDefault(l => K.Regeln.Berge[f.Ziel].Laender.Contains(l)) is not { } land) return;
-        foreach (int w in f.Leute) { if (!K.Bestand.Lebt(w) || Herkunft(w) is not ("Sowjetunion" or "Polen" or "Tschechoslowakei" or "DDR")) continue; if (w == K.Spieler && SelbstDran(w)) { K.Fragen.Stelle("expeditionen/westen", Text("frage_westen", ("land", land)), new[] { Text("westen_bleiben"), Text("westen_heim") }, 1, 1, K.Heute.AddDays(1), 0, f.Nr, land); continue; } if (K.Beziehungen.HatPartner(w) || K.Beziehungen.Kinder(w) > 0) continue; double mal = Ist(w, "waghalsig") || Ist(w, "abenteuerlustig") ? d.GetProperty("mutig_mal").GetDouble() : Ist(w, "vorsichtig") ? d.GetProperty("vorsichtig_mal").GetDouble() : 1; if (Fest("westen", w, K.Heute) < d.GetProperty("anteil").GetDouble() * mal) BleibtImWesten(w, land); }
+        foreach (int w in f.Leute) { if (!K.Bestand.Lebt(w) || Herkunft(w) is not ("Sowjetunion" or "Polen" or "Tschechoslowakei" or "DDR")) continue; if (w == K.Spieler && SelbstDran(w)) { K.Fragen.Stelle("expeditionen/westen", Text("frage_westen", ("land", Ruhm.Ruhmtexte.Land(land))), new[] { Text("westen_bleiben"), Text("westen_heim") }, 1, 1, K.Heute.AddDays(1), 0, f.Nr, land); continue; } if (K.Beziehungen.HatPartner(w) || K.Beziehungen.Kinder(w) > 0) continue; double mal = Ist(w, "waghalsig") || Ist(w, "abenteuerlustig") ? d.GetProperty("mutig_mal").GetDouble() : Ist(w, "vorsichtig") ? d.GetProperty("vorsichtig_mal").GetDouble() : 1; if (Fest("westen", w, K.Heute) < d.GetProperty("anteil").GetDouble() * mal) BleibtImWesten(w, land); }
     }
     /// <summary>Danach wohnt er dort, und es gelten die Regeln dieses Landes. Er fängt als Hilfsarbeiter an, und sein Geld zuhause ist weg.</summary>
     private void BleibtImWesten(int wer, string land) { if (!K.Leute.ZiehtInsLand(wer, Landeskennung(land))) return; K.Geld.BeginneMit(wer, Geld.Berufe.Hilfsarbeit, 0); Melde(new ImWestenGeblieben(wer, land)); }

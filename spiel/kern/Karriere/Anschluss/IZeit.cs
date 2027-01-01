@@ -33,6 +33,11 @@ public enum Unsicherheit : byte { Sicher, Schutzgeld, Unsicher, Krieg }
 /// <summary>Was in einer unsicheren Gegend passieren kann (P76).</summary>
 public enum Zwischenfallart : byte { Raub, Festgehalten, Entfuehrt, Ueberfall }
 
+/// <summary>Die einfache Fahrt zu einem Berg, in Tagen und M.</summary>
+public readonly record struct Wegangabe(double Tage, int Preis);
+/// <summary>Der Weg zu einem Berg vom jetzigen und von einem neuen Wohnort aus.</summary>
+public sealed record Umzugsweg(string Ziel, bool Naeher, Wegangabe Vorher, Wegangabe Nachher);
+
 /// <summary>Ein Team, das gerade im Gebiet des Spielers ist (P116, P312).</summary>
 /// <param name="AufDerKarte">Es klettert im selben Stück und wird mit derselben Uhr gerechnet wie er. Nein in einem Nachbarstück oder solange es noch unten wartet.</param>
 /// <param name="Hilfsweg">So viele Stunden braucht es über den Übergang bis in sein Stück, 0 im selben Stück.</param>
@@ -109,6 +114,20 @@ public interface IZeit
     bool BetrittBerg();
     /// <summary>Der Spieler ist fertig: Alle auf der Karte klettern zu Ende, und was dort hängt, steht und an Spur liegt, bleibt in der Welt.</summary>
     void VerlaesstBerg();
+    /// <summary>Der Spieler ist heil unten, hat es nicht geschafft und bleibt für einen neuen Versuch (WM-SEITEN). Was sie dabei gelernt haben, geht jetzt in die Welt.</summary>
+    void NachVersuch() { }
+    /// <summary>Zuhause einen Berg ansehen, um etwas zu planen (WM-SEITEN): lädt seine Karte mit den Routen dieser Welt, ohne dort zu sein. Nein, wenn es sie hier nicht gibt. Danach <see cref="Spielkern.VerlasseBerg"/>.</summary>
+    bool ZeigeBerg(string ziel) => false;
+    /// <summary>Liegt die Karte dieses Bergs auf diesem Rechner?</summary>
+    bool HatKarte(string ziel) => false;
+    /// <summary>Der Ordner seiner Karte, leer, wenn es keine gibt.</summary>
+    string KarteVon(string ziel) => "";
+
+    // ---- Nur für die Seiten ----
+    /// <summary>Wo ein Wohnort auf der Karte liegt, nichts, wenn ihn die Liste nicht kennt.</summary>
+    (double Breite, double Laenge)? Ortslage(string ort) => null;
+    /// <summary>Was näher und was ferner rückt, wenn er dorthin zieht (Anfrage 103): zuerst die eigenen Ziele, danach die Berge mit den meisten Routen, je Richtung höchstens so viele.</summary>
+    IReadOnlyList<Umzugsweg> WegeNachUmzug(int wer, string ort, IReadOnlyList<string> eigene, int hoechstens) => Array.Empty<Umzugsweg>();
 
     // ---- Bitten, nur vom Gerüst ----
     /// <summary>

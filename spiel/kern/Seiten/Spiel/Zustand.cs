@@ -6,6 +6,8 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed class TeamStand
 {
     public List<int> Leute { get; set; } = new();
+    /// <summary>Wer gerade nicht mitkäme, weil man Solo eingestellt hat. Blättert man zurück, sind sie wieder da, erst mit dem Losgehen sind sie weg (FIX-13, Fund 43).</summary>
+    public List<int> Geparkt { get; set; } = new();
     /// <summary>Wohin ein weiteres Team geht (P328). Beim eigenen leer, dort gilt die Auswahl der Tour.</summary>
     public string Berg { get; set; } = "";
     public string Route { get; set; } = "";
@@ -20,6 +22,8 @@ public sealed class Packstueck
     /// <summary>Beim Essen die Tagesrationen, sonst die Stückzahl.</summary>
     public double Menge { get; set; } = 1;
     public double Kg { get; set; }
+    /// <summary>In der Karriere: wem es gehört, 0 sonst.</summary>
+    public int Wessen { get; set; }
 }
 
 /// <summary>Was jemand beim Erstellen eines Kletterers gerade eingestellt hat.</summary>
@@ -34,13 +38,25 @@ public sealed class Entwurfstand
     public bool NameSelbst { get; set; }
     /// <summary>Kommt er aus einer Vorlage, zählen keine Punkte. 0 ohne Vorlage.</summary>
     public int Stufe { get; set; }
+    /// <summary>Womit sein Verschleiß gewürfelt ist, 0 ohne, leer noch gar nicht.</summary>
+    public long? Verschleiss { get; set; }
+    /// <summary>Wer geändert wird, wie er vorher war. Ohne Änderung bleibt er genau derselbe (FIX-13, Fund 90).</summary>
+    public string Vorher { get; set; } = ""; public DateOnly? Geburtstag { get; set; } public string Liste { get; set; } = ""; public bool EigenesGesicht { get; set; }
 }
+
+/// <summary>Was man bei einem Berg eingestellt hatte. Blättert man weg und wieder hin, steht es noch da.</summary>
+public sealed class Bergwahlstand { public string Route { get; set; } = ""; public Planlinie? Linie { get; set; } public bool ErstAnsehen { get; set; } public string Abstieg { get; set; } = ""; }
+
+/// <summary>Eine fertige Packliste und wofür sie gilt.</summary>
+public sealed class Packstand { public List<List<Packstueck>>? Liste { get; set; } public string Fuer { get; set; } = ""; public int Naechte { get; set; } public int? Tragtiere { get; set; } public bool OhneLinieVon { get; set; } }
 
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
 public sealed class Zustand
 {
     /// <summary>Es geht gegen die Uhr (SPIELTEST-2, Punkt 18). Dazu die besten eigenen Zeiten, sie bleiben über die Touren hinweg.</summary>
     public bool AufZeit { get; set; } public Dictionary<string, Eigenzeit> Bestzeiten { get; set; } = new();
+    /// <summary>neu oder weiter, solange man die eigene Figur für die Karriere baut, sonst leer. Dazu ihr Beruf, leer heißt, wie es kommt (P186).</summary>
+    public string Karriere { get; set; } = ""; public string Startberuf { get; set; } = "";
     /// <summary>klettern oder abenteuer (S8.2).</summary>
     public string Art { get; set; } = "klettern";
     public Abenteuerauswahl? Abenteuer { get; set; }
@@ -48,17 +64,32 @@ public sealed class Zustand
     public string Gebiet { get; set; } = ""; public string Berg { get; set; } = ""; public string Route { get; set; } = "";
     public int Jahr { get; set; } = 1963; public int Monat { get; set; } = 6;
     public Expeditionsart Stil { get; set; } = Expeditionsart.Alpinstil;
+    /// <summary>Wie er zuletzt im Alpinstil gehen wollte: mit Partnern, allein oder allein ohne Seil.</summary>
+    public Expeditionsart AlpinWar { get; set; } = Expeditionsart.Alpinstil;
     /// <summary>Niemand zieht sich an einem Haken hoch (P126).</summary>
     public bool Frei { get; set; }
     /// <summary>Statt einer Route: erst ansehen. Die Tour beginnt dann am Ausgangspunkt ohne Linie.</summary>
     public bool ErstAnsehen { get; set; }
+    /// <summary>Der Berg steht noch nicht fest, nur der Ausgangspunkt (Merkliste 10). <see cref="Anweg"/>: so viele Tage geht man von dort zum gewählten Berg.</summary>
+    public bool BergOffen { get; set; }
+    public int Ausgang { get; set; }
+    public int Anweg { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
+    /// <summary>Wer hier als zahlender Gast einer Firma mitgeht.</summary>
+    public List<int> Gaeste { get; set; } = new();
+    /// <summary>Die gewählte Zahl je Stil, was bei „frei“ stand, bevor man ohne Seil einstellte, und der Stil, den es an einem Berg ohne Hochträger nicht gab. So geht beim Blättern nichts verloren.</summary>
+    public Dictionary<Expeditionsart, int> HochtraegerJe { get; set; } = new(); public bool FreiVorher { get; set; } public Expeditionsart? Stilwunsch { get; set; }
+    public Dictionary<string, Bergwahlstand> JeBerg { get; set; } = new();
+    /// <summary>Berg und Route, die es in dem Jahr nicht gibt, durch das man gerade blättert. Leer, wenn alles gilt, was dasteht.</summary>
+    public string Bergwunsch { get; set; } = ""; public string Routenwunsch { get; set; } = "";
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
     public int? Tragtiere { get; set; }
     public bool Flaschen { get; set; }
     public bool Funk { get; set; }
     public bool Radio { get; set; }
+    /// <summary>Jemand weiß, wohin sie gehen und wann sie zurück sein wollen (RETTUNG Punkt 1).</summary>
+    public bool Bescheid { get; set; } = true;
     /// <summary>Worum es ihm geht (P183): 0 Gipfel, 1 Route, 2 beides, 3 egal.</summary>
     public int Worum { get; set; }
     /// <summary>Die Route für den Weg hinunter, leer, wenn die Figur selbst wählt (Punkt 8).</summary>
@@ -77,10 +108,18 @@ public sealed class Zustand
     public int Profil { get; set; }
     /// <summary>Die Leute haben schon eine Tour hinter sich und bleiben, auch wenn sie einmal gewürfelt waren.</summary>
     public bool Bewaehrt { get; set; }
+    /// <summary>War er schon auf der Seite Team?</summary>
+    public bool TeamGesehen { get; set; }
     /// <summary>Je Person ein Rucksack, zuletzt was am Ausgangspunkt bleibt. Null, solange noch keiner gepackt hat.</summary>
     public List<List<Packstueck>>? Packliste { get; set; }
     /// <summary>Wofür gepackt ist. Ändert sich etwas davon, packt die Figur neu.</summary>
     public string GepacktFuer { get; set; } = "";
+    /// <summary>Was für eine andere Route, Zeit oder Gruppe schon gepackt war. Blättert man zurück, liegt es wieder so da (FIX-13, Fund 24).</summary>
+    public Dictionary<string, Packstand> Gepackt { get; set; } = new();
+    /// <summary>Wann die Flaschen aufgesetzt werden, wenn jeder seine eigenen trägt (P176).</summary>
+    public Entscheiden.Flaschenplan Flaschenplan { get; set; } = Entscheiden.Flaschenplan.AmGipfeltag;
+    /// <summary>Um diese Stunde gehen sie los, null wann die Figur es für richtig hält.</summary>
+    public int? Losgehzeit { get; set; }
     /// <summary>So viele Nächte rechnet der Planer.</summary>
     public int Naechte { get; set; }
     /// <summary>Eigene Linien und die Route, wenn sie in der 3D-Ansicht gewählt ist.</summary>
@@ -93,6 +132,14 @@ public sealed class Zustand
     public bool Kindertour { get; set; } public string Kinderberg { get; set; } = "";
     /// <summary>Eine eigene Tour von 15 bis 17, und mit wem: freund, allein oder ohne_seil.</summary>
     public bool Eigene { get; set; } public string Mit { get; set; } = "";
+    /// <summary>In der Karriere die Nummer der Fahrt, zu der das alles gehört, minus 1, wenn man zuhause nur einen Berg ansieht, 0 bei einer einzelnen Tour (WM-SEITEN).</summary>
+    public int Fahrt { get; set; }
+    /// <summary>Der erste Tag der Führung, die man gerade selbst spielt.</summary>
+    public DateOnly Fuehrung { get; set; } public int Fuehrungstage { get; set; }
+    /// <summary>Der Name für die neue Route und was oben herauskam, solange man noch auf dem Rückmarsch ist.</summary>
+    public string Taufname { get; set; } = ""; public Zwischenergebnis? Ergebnis { get; set; }
+    /// <summary>Für wen die Rucksäcke gepackt sind, in derselben Reihenfolge.</summary>
+    public List<int> Gepackte { get; set; } = new();
     /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
     public bool Kinderplan { get; set; }
 }
@@ -112,9 +159,15 @@ public sealed class Tourstand
     public List<string> Abend { get; set; } = new();
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
-    public string Gruppenfrage { get; set; } = "";
+    public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
+    /// <summary>Wer vom Team nicht mehr dabei ist und warum (FIX-14, Punkte 1 bis 3).</summary>
+    public List<Fehlender> Fehlen { get; set; } = new();
+    /// <summary>Die Lawinen, die jemanden von ihnen erfasst haben, für den Bericht.</summary>
+    public List<Leiten.Tourlawine> Lawinen { get; set; } = new();
+    /// <summary>Was auf den eigenen Etappen einer Expedition geschah, für den Bericht. Den Tod hält die Expedition selbst fest.</summary>
+    public List<Leiten.Tourvorfall> Vorfaelle { get; set; } = new();
     /// <summary>Was bei den früheren Zielen dieser Tour herauskam, je Zeile Name, Wert und Art.</summary>
     public List<List<string[]>> Ziele { get; set; } = new();
     public Tourbericht? Letzter { get; set; }
@@ -140,6 +193,8 @@ public sealed class Tourstand
     /// <summary>Auf Zeit: So lange glaubt die Figur hinauf zu brauchen.</summary>
     public double ZeitErwartet { get; set; }
     public Planlinie? NeueLinie { get; set; }
+    /// <summary>Was gepackt war, bevor man sich eine neue Linie ansah. Mit Back gilt es wieder (FIX-13, Fund 24).</summary>
+    public Packstand? PackVorher { get; set; }
     /// <summary>So viele Tage vergingen vor der Erkundung unten und mit ihr, für den Bericht.</summary>
     public int TageGewartet { get; set; }
     public int TageErkundet { get; set; }
@@ -149,9 +204,15 @@ public sealed class Tourstand
     public DateOnly Beginn { get; set; }
     public Tourbericht? Bericht { get; set; }
     public Eigenergebnis? Ergebnis { get; set; }
+    /// <summary>Der Bericht, festgeschrieben, als die Tour zu Ende war: je Zeile Name, Wert und Art. Was danach noch geschieht, ändert ihn nicht mehr (FIX-14, Punkt 5). Null bei älteren Spielständen.</summary>
+    public List<string[]>? Zeilen { get; set; }
+    /// <summary>„What happened after“, je Zeile Tag und Satz, null, solange es niemand sehen wollte. Und ob es gerade zu sehen ist.</summary>
+    public List<string[]>? Danach { get; set; }
+    public bool ZeigtDanach { get; set; }
     // Was gerade über der Seite liegt
     public string Frage { get; set; } = "";
     public string Blatt { get; set; } = "";
+    public string Taufhinweis { get; set; } = "";
     public int ProfilVon { get; set; }
     public int MorgenGruppe { get; set; }
     public List<int> MorgenLeute { get; set; } = new();
@@ -165,8 +226,12 @@ public sealed class Tourstand
     public Entscheiden.Spielweise? Weise { get; set; }
     /// <summary>So viele Tagesmeldungen gab es vor dem letzten Tag. Nur was danach kam, ist neu.</summary>
     public int Gemeldet { get; set; }
+    /// <summary>Die Hochträger einer Tour im Alpinstil, höchstens zwei (P29).</summary>
+    public List<int> Traeger { get; set; } = new();
     /// <summary>Warum es zuletzt anhielt.</summary>
     public List<Haltegrund> Gruende { get; set; } = new();
+    /// <summary>Und um wen und welches Lager es dabei ging.</summary>
+    public Dictionary<Haltegrund, Haltangabe> Haltangaben { get; set; } = new();
     /// <summary>Was vom Ausgangspunkt aus und auf früheren Etappen passiert ist. Die Szenen der laufenden Tour stehen im Tagebuch des Kerns.</summary>
     public List<Tagebucheintrag> Tagebuch { get; set; } = new();
 }
@@ -194,3 +259,6 @@ public sealed class Tourbericht
     /// <summary>Auf Zeit: Stunden vom Losgehen bis oben, und die beste, die man vorher kannte. 0 heißt keine.</summary>
     public double Zeit { get; set; } public double BesteVorher { get; set; }
 }
+
+/// <summary>Einer vom Team, der nicht mehr mitgeht.</summary>
+public sealed class Fehlender { public int Wer { get; set; } public Kern.Notfall.Verbleib Was { get; set; } public Zustandsart? Leiden { get; set; } }

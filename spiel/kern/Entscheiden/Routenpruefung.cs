@@ -22,7 +22,8 @@ public sealed class Routenpruefung
     /// <summary>Das gefährlichste Stück hinauf und, wenn ein Abstieg angegeben ist, hinunter.</summary>
     /// <param name="haken">Dürfen sie sich an Haken hochziehen?</param>
     /// <param name="nurSelbst">Nur eigene Fehler zählen, nicht was von außen kommt.</param>
-    public Planblick Schwerstes(IReadOnlyList<Mitglied> leute, Weg auf, Weg? ab, DateTime wann, bool haken, bool nurSelbst = false, bool zelt = false)
+    /// <param name="hoechstens">Ist ein Stück gefährlicher, ist die Antwort klar, und der Rest wird nicht mehr gerechnet.</param>
+    public Planblick Schwerstes(IReadOnlyList<Mitglied> leute, Weg auf, Weg? ab, DateTime wann, bool haken, bool nurSelbst = false, bool zelt = false, double hoechstens = double.PositiveInfinity)
     {
         double hoch = 0; foreach (var s in auf.Stellen) hoch = Math.Max(hoch, auf.Gelaende.Z[s.FeldBis]);
         var t = _v.GuteZeit(wann, hoch).Date.AddHours(6); var b = new Planblick(0, 0, 0, null, 0, true); double stunden = 0; bool geht = true; var ps = leute.Select(l => l.Jetzt(t)).ToArray();
@@ -45,6 +46,7 @@ public sealed class Routenpruefung
                 var a = Werte(x); int bis = x?.Bis ?? i + 1;
                 if (Werte(h) is { } c && (a is null || c.Gefahr < a.Value.Gefahr)) (a, bis) = (c, h!.Bis);
                 if (a is { } y) { stunden += y.Stunden; if (y.Gefahr > b.Gefahr) b = y; } else { geht = false; stunden += w.Stellen[i].Minuten / 60; }
+                if (b.Gefahr > hoechstens || !geht && hoechstens < 100) return;
                 i = Math.Max(i + 1, bis);
             }
         }

@@ -12,10 +12,15 @@ public static partial class Blattbauer
     public sealed record Rohlinie(string Id, string Ziel, int[] Felder, bool InDerWand, int Von = -1, int Nach = -1);
 
     /// <param name="linien">Mögliche neue Linien, siehe <see cref="Liniensucher"/>.</param>
-    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IEnumerable<int>? umwege = null) => Baue(m, g, lager, regeln, linien, einblicke, null, g.Routen, umwege);
+    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IEnumerable<int>? umwege = null, Wegplan? wege = null, IReadOnlySet<int>? nur = null) => Baue(m, g, lager, regeln, linien, einblicke, nur, g.Routen, umwege, wege);
+
+    /// <summary>Die Wege hinunter und auf den Gipfel, die es auf der Karte gibt (FIX-13).</summary>
+    /// <param name="Felder">Alle Felder, über die sie führen.</param>
+    /// <param name="Obenauf">Zu jeder Route und Linie das Stück bis zum Gipfel, mit Nummern der Karte.</param>
+    public sealed record Wegplan(IReadOnlySet<int> Felder, IReadOnlyDictionary<string, Bewegung.Gipfelstueck?> Obenauf);
 
     /// <param name="nur">Nur diese Felder statt allem, was an den Routen hängt.</param>
-    private static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IReadOnlySet<int>? nur, IReadOnlyList<Route> alleRouten, IEnumerable<int>? umwege = null)
+    private static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IReadOnlySet<int>? nur, IReadOnlyList<Route> alleRouten, IEnumerable<int>? umwege = null, Wegplan? wege = null)
     {
         var drin = new bool[g.N]; void Dazu(IEnumerable<int> l) { foreach (int f in l) if (f >= 0) drin[f] = true; }
         if (nur is not null) Dazu(nur);
@@ -31,7 +36,7 @@ public static partial class Blattbauer
             // Der Gipfel und die Plätze gleich daneben gehören dazu, auch wenn eine Route kurz davor aufhört
             foreach (var o in g.Orte) if (o.Feld >= 0 && !drin[o.Feld] && g.Nachbarn(o.Feld).ToArray().Any(n => drin[n])) drin[o.Feld] = true;
         }
-        var karte = Enumerable.Range(0, g.N).Where(f => drin[f]).ToArray(); int n = karte.Length; var nr = new Dictionary<int, int>(n); for (int i = 0; i < n; i++) nr[karte[i]] = i;
+        if (wege is not null) Dazu(wege.Felder); var karte = Enumerable.Range(0, g.N).Where(f => drin[f]).ToArray(); int n = karte.Length; var nr = new Dictionary<int, int>(n); for (int i = 0; i < n; i++) nr[karte[i]] = i;
 
         var haenge = karte.Select(f => g.LawinenHang[f]).Where(h => h != 0).Distinct().OrderBy(h => h).ToArray(); var hang = Haenge(g, haenge.ToHashSet()); int ganz = n + haenge.Length;
         var alle = karte.Concat(Enumerable.Repeat(-1, haenge.Length)).ToArray();
@@ -55,12 +60,18 @@ public static partial class Blattbauer
         var routen = alleRouten.Select(r => r.ImBlatt(Ins(r.Felder))).ToArray();
         var orte = g.Orte.Where(o => o.Feld >= 0 && nr.ContainsKey(o.Feld)).Select((o, i) => o with { Nr = i, Feld = nr[o.Feld] }).ToArray();
         var enden = alleRouten.Where(r => r.Felder.Length > 1).Select(r => r.Felder[^1]).Concat(linien.Select(l => l.Felder[^1])).Distinct().Where(f => Wandende.Von(g, f, regeln) == Linienende.InDerWand).Select(f => nr[f]).OrderBy(f => f).ToArray();
-        var schutz = new byte[ganz]; for (int i = 0; i < n; i++) schutz[i] = (byte)((int)lager.Schutz(g, karte[i]) | (lager.Tal.ImTal(g, karte[i]) ? Gelaende.TalImBlatt : 0));
+        var talorte = Bewegung.Abstiegssuche.Talorte(g); var schutz = new byte[ganz]; for (int i = 0; i < n; i++) schutz[i] = (byte)((int)lager.Schutz(g, karte[i]) | (lager.Tal.ImTal(g, karte[i]) ? Gelaende.TalImBlatt : 0) | (talorte.Contains(karte[i]) ? Gelaende.TalortImBlatt : 0));
+        Dictionary<string, Bewegung.Gipfelstueck?> Hinauf()
+        {
+            var o = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal); if (wege is null) return o;
+            foreach (var (id, s) in wege.Obenauf) { if (s is null) { o[id] = null; continue; } var da = g.Orte[s.Ort]; int ort = Array.FindIndex(orte, x => x.Feld == nr[da.Feld] && x.Name == da.Name && x.Art == da.Art); if (ort >= 0) o[id] = new(ort, Ins(s.Felder)); }
+            return o;
+        }
         return new Etappenblatt
         {
             Ordner = g.Ordner, Name = g.Name, Stueck = g.Stueck, Nr = m.Nr, Kartenversion = g.Version, KartenN = g.N, Suedhalbkugel = g.Suedhalbkugel, HauptwindGrad = g.HauptwindGrad, Baumgrenze = g.Baumgrenze, Schneegrenze = g.Schneegrenze,
             N = ganz, Hangfelder = haenge.Length, AufKarte = alle, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = m.Verzeichnis.Where(p => p.Key is "baustein" or "boden" or "gestein").ToDictionary(p => p.Key, p => p.Value),
-            Nachbarn = paare.ToArray(), Routen = routen, Orte = orte, Linien = linien.Select(l => Mass(g, l, Ins(l.Felder))).ToArray(), Blickquelle = einblicke.ToArray,
+            Nachbarn = paare.ToArray(), Routen = routen, Orte = orte, Linien = linien.Select(l => Mass(g, l, Ins(l.Felder))).ToArray(), Obenauf = Hinauf(), Blickquelle = einblicke.ToArray,
         };
     }
 

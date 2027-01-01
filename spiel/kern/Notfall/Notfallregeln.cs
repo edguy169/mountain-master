@@ -21,6 +21,13 @@ public sealed record Rettungsdienst(string Region, Rettungsstufe Stufe, int Jahr
     public double Kosten(int fluege) => EinsatzM + fluege * FlugM;
 }
 
+/// <summary>Von wo die Rettung losfährt (RETTUNG Punkt 3).</summary>
+/// <param name="FahrtKm">Straße bis dorthin, wo die Touren losgehen.</param>
+/// <param name="FlugKm">So weit fliegt der nächste Hubschrauber bis zum Berg.</param>
+/// <param name="AusDerWandAb">Erst ab diesem Jahr holt der Hubschrauber jemanden direkt aus steiler Wand.</param>
+/// <param name="VorherStunden">Vor <paramref name="BisJahr"/> dauerte es so viel länger, bis die Leute beisammen waren.</param>
+public sealed record Stuetzpunkt(string Name, double FahrtKm, double FlugKm, int BisJahr = 0, double VorherStunden = 0, int AusDerWandAb = 0);
+
 /// <summary>Was es braucht, um jemanden über ein Stück hinunterzubringen.</summary>
 public readonly record struct Transport(int Helfer, double Stunden);
 
@@ -43,7 +50,6 @@ public sealed class Notfallregeln
     /// <summary>So lange packen die anderen, bevor sie das Lager verlassen (P192).</summary>
     public double PackenTage { get; }
     public double SteilMJeStunde => _steil;
-    public (double Von, double Bis) BergrettungStunden { get; }
     public (double Von, double Bis) SeltenTage { get; }
     /// <summary>ANNAHME: P151 sagt nur "am selben Tag".</summary>
     public (double Von, double Bis) SchnellStunden { get; }
@@ -72,8 +78,12 @@ public sealed class Notfallregeln
     {
         E = e; Krise = krise; static double Z(JsonElement x, string n) => x.GetProperty(n).GetDouble(); static (double, double) Spanne(JsonElement x, string n) => (x.GetProperty(n)[0].GetDouble(), x.GetProperty(n)[1].GetDouble());
         var d = daten("notfall"); var t = d.GetProperty("tragen"); _gehen = Z(t, "gehen_zeit_mal"); _flach = Z(t, "flach_zeit_mal"); _schnee = Z(t, "schnee_m_je_stunde"); _steil = Z(t, "steil_m_je_stunde"); _ueber7000 = Z(t, "ueber_7000_zeit_mal"); _ueber8000 = Z(t, "ueber_8000_m_je_stunde"); StundenAmTag = Z(t, "stunden_am_tag");
-        var r = d.GetProperty("rettung"); BergrettungStunden = Spanne(r, "bergrettung_stunden"); SeltenTage = Spanne(r, "selten_tage"); TruppLeute = (int)Z(r, "trupp_leute"); TelefonAb = (int)Z(r, "telefon_ab"); TruppPunkte = Jahreswerte.Ganze(r.GetProperty("trupp_punkte")); LeiterPunkte = Jahreswerte.Ganze(r.GetProperty("leiter_punkte")); _seilAb = (int)Z(r, "bergrettung_am_seil_ab"); _einsatz = Z(r, "einsatz_m"); _flugJahre = Jahreswerte.Ganze(r.GetProperty("jahre")); _flug = Jahreswerte.Zahlen(r.GetProperty("flug_m"));
+        var r = d.GetProperty("rettung"); SeltenTage = Spanne(r, "selten_tage"); TruppLeute = (int)Z(r, "trupp_leute"); TelefonAb = (int)Z(r, "telefon_ab"); TruppPunkte = Jahreswerte.Ganze(r.GetProperty("trupp_punkte")); LeiterPunkte = Jahreswerte.Ganze(r.GetProperty("leiter_punkte")); _seilAb = (int)Z(r, "bergrettung_am_seil_ab"); _einsatz = Z(r, "einsatz_m"); _flugJahre = Jahreswerte.Ganze(r.GetProperty("jahre")); _flug = Jahreswerte.Zahlen(r.GetProperty("flug_m"));
         var a = d.GetProperty("annahmen"); SchnellStunden = Spanne(a, "schnell_stunden"); LandenBisGrad = Z(a, "landen_bis_grad"); SchneehangAbGrad = Z(a, "schneehang_ab_grad"); RufweiteM = Z(a, "rufweite_m"); HelferEnergieAb = Z(a, "helfer_energie_ab"); SuchrundeStunden = Z(a, "suchrunde_stunden"); RundenAmTag = (int)Z(a, "runden_am_tag"); ToterHoechstensM = Z(a, "toter_hoechstens_m");
+        var lo = d.GetProperty("loskommen"); _losJahre = Jahreswerte.Ganze(lo.GetProperty("jahre")); _losTrupp = Jahreswerte.Zahlen(lo.GetProperty("trupp")); _losFrei = Jahreswerte.Zahlen(lo.GetProperty("freiwillige")); _losFlug = Jahreswerte.Zahlen(lo.GetProperty("hubschrauber")); _fahrt = Z(lo, "fahrt_kmh"); UmwegMal = Z(lo, "umweg_mal"); _zustieg = Z(lo, "zustieg_kmh"); _zustiegHoch = Z(lo, "zustieg_m_je_stunde"); _flugKmh = Z(lo, "flug_kmh"); AbsetzenStunden = Z(lo, "absetzen_stunden");
+        foreach (var p in d.GetProperty("stuetzpunkte").EnumerateObject()) if (p.Value.ValueKind == JsonValueKind.Object) { var s = new Stuetzpunkt(p.Value.TryGetProperty("name", out var na) ? na.GetString()! : "", Z(p.Value, "fahrt_km"), Z(p.Value, "flug_km"), p.Value.TryGetProperty("bis_jahr", out var bj) ? bj.GetInt32() : 0, p.Value.TryGetProperty("vorher_stunden", out var vs) ? vs.GetDouble() : 0, p.Value.TryGetProperty("aus_der_wand_ab", out var aw) ? aw.GetInt32() : 0); if (int.TryParse(p.Name, out int nr)) _stuetzpunkte[nr] = s; else _sonst = s; }
+        var be = d.GetProperty("bemerken"); NahM = Z(be, "nah_m"); ZeichenM = Z(be, "zeichen_m"); var ohne = be.GetProperty("ohne_bescheid_tage"); _ohneBescheid = new[] { Z(ohne, "zusammen"), Z(ohne, "freunde"), Z(ohne, "allein") };
+        var fe = d.GetProperty("festsitzen"); _bandStunden = Z(fe, "band_stunden"); _griffeMinuten = Z(fe, "griffe_minuten"); _stehtJePunkt = Z(fe, "je_punkt_mal"); BandBisGrad = Z(fe, "band_bis_grad"); ErstWartenStunden = Z(fe, "erst_warten_minuten") / 60;
         var b = d.GetProperty("beziehung"); HatGerettet = Spanne(b, "gerettet"); HatZurueckgelassen = Spanne(b, "zurueckgelassen");
         var g = d.GetProperty("gegenden"); static Dictionary<string, string> W(JsonElement x) => x.EnumerateObject().ToDictionary(p => p.Name, p => p.Value.GetString()!, StringComparer.Ordinal);
         _nachNummer = W(g.GetProperty("nach_nummer")).ToDictionary(p => int.Parse(p.Key, System.Globalization.CultureInfo.InvariantCulture), p => p.Value); _nachLand = W(g.GetProperty("nach_land")); _angenommen = W(g.GetProperty("angenommen"));
@@ -107,9 +117,47 @@ public sealed class Notfallregeln
     /// <summary>Hat jede Gruppe hier ein Telefon dabei?</summary>
     public bool Telefon(Rettungsdienst d) => d.Stufe == Rettungsstufe.Bergrettung && d.Jahr >= TelefonAb;
     /// <summary>Kann der Hubschrauber jemanden von hier holen, wenn das Wetter passt?</summary>
-    public bool KannHolen(Rettungsdienst d, double hoehe, double grad) => d.Hubschrauber && hoehe <= d.HubschrauberBisM && (d.AmSeil || grad <= LandenBisGrad);
+    public bool KannHolen(Rettungsdienst d, double hoehe, double grad, int karte = 0) => !(grad >= WandAbGrad && d.Jahr < Stuetzpunkt(karte).AusDerWandAb) && d.Hubschrauber && hoehe <= d.HubschrauberBisM && (d.AmSeil || grad <= LandenBisGrad);
     /// <summary>Er fliegt nur bei Tag und nie bei Sturm, Schneefall oder Nebel. ANNAHME: Regen und Gewitter zählen wie Schneefall.</summary>
     public static bool Fliegt(in Wetterlage w) => !w.Dunkel && !w.Sturm && !w.Niederschlag && !w.Nebel && !w.Gewitter;
+
+    // ---- Wie schnell jemand kommt (RETTUNG Punkt 3) --------------------------------------------------------------------------------------------------
+
+    private readonly int[] _losJahre; private readonly double[] _losTrupp, _losFrei, _losFlug, _ohneBescheid; private readonly double _fahrt, _zustieg, _zustiegHoch, _flugKmh, _bandStunden, _griffeMinuten, _stehtJePunkt; private readonly Dictionary<int, Stuetzpunkt> _stuetzpunkte = new(); private readonly Stuetzpunkt _sonst = new("", 15, 40);
+    /// <summary>Um so viel länger ist ein Weg als die Luftlinie.</summary>
+    public double UmwegMal { get; }
+    /// <summary>So lange braucht es, Leute oder eine Last vom Hubschrauber abzusetzen.</summary>
+    public double AbsetzenStunden { get; }
+    /// <summary>Bis so weit erkennt man von selbst, dass einer in Not ist, und so weit Zeichen mit bloßem Auge. Mit dem Fernglas reicht es bis zur Sichtgrenze der Karte.</summary>
+    public double NahM { get; } public double ZeichenM { get; }
+    /// <summary>Bis zu dieser Steilheit steht man wie auf einem Band, darüber an kleinen Griffen.</summary>
+    public double BandBisGrad { get; }
+    /// <summary>So lange wartet, wer nach einer Lawine erst nachsieht, ob noch etwas kommt.</summary>
+    public double ErstWartenStunden { get; }
+
+    public Stuetzpunkt Stuetzpunkt(int karte) => _stuetzpunkte.GetValueOrDefault(karte) ?? _sonst;
+    /// <summary>Steht in den Daten, von wo die Rettung hier kommt? Sonst zählt noch der Fußweg vom nächsten Ort.</summary>
+    public bool KenntStuetzpunkt(int karte) => _stuetzpunkte.ContainsKey(karte);
+    /// <summary>Stunden vom Anruf, bis die Leute dort sind, wo die Touren losgehen.</summary>
+    /// <param name="fussM">So weit und so hoch ist es zu Fuß vom nächsten Ort, wenn dort keine Straße hinführt.</param>
+    public double BisZumAusgangspunkt(Rettungsdienst d, int karte, double fussM = 0, double hochM = 0)
+    {
+        var s = Stuetzpunkt(karte); double los = Jahreswerte.InStufen(_losJahre, d.Stufe == Rettungsstufe.ZuFuss ? _losFrei : _losTrupp, d.Jahr) + (d.Jahr < s.BisJahr ? s.VorherStunden : 0); return los + s.FahrtKm / _fahrt + fussM / 1000 / _zustieg + Math.Max(0, hochM) / _zustiegHoch;
+    }
+    /// <summary>Stunden vom Anruf, bis ein Hubschrauber hier sein kann, wenn er gleich fliegen darf.</summary>
+    public double BisZumFlug(Rettungsdienst d, int karte) => (d.Stufe == Rettungsstufe.Schnell ? SchnellStunden.Von : 0) + Jahreswerte.InStufen(_losJahre, _losFlug, d.Jahr) + Stuetzpunkt(karte).FlugKm / _flugKmh;
+
+    private const double WandAbGrad = 60;
+
+    // ---- Vermisst werden, ohne dass jemand Bescheid weiß (RETTUNG Punkt 1) ---------------------------------------------------------------------------
+
+    /// <summary>So viele Tage nach der üblichen Rückkehr merkt es zuhause jemand, dem man nichts gesagt hat.</summary>
+    public double OhneBescheidTage(Zuhause wer) => _ohneBescheid[(int)wer];
+
+    // ---- Festsitzen (RETTUNG Punkt 2) ----------------------------------------------------------------------------------------------------------------
+
+    /// <summary>So viele Stunden kann einer hier noch stehen, ohne Seil, je nach Platz, Kraft und Nerven.</summary>
+    public double StehtStunden(bool band, double kraft, double nerven, double energie) => (band ? _bandStunden : _griffeMinuten / 60) * Math.Clamp(Math.Pow(_stehtJePunkt, kraft + nerven - 10), .5, 2) * Math.Clamp(energie / 100, .1, 1);
 
     // ---- Hinunterbringen (P72) -----------------------------------------------------------------------------------------------------------------------
 

@@ -10,10 +10,10 @@
  "abenteuer.tag_eis": {
   "1": "White in front, white behind, and in between your own two feet.",
   "2": "{km} km today. You could not say what any one of them looked like.",
-  "3": "The runners hiss, the poles squeak, and that is all the talk there is.",
+  "3": {"mit": ["schlitten"], "text": "The runners hiss, the poles squeak, and that is all the talk there is."},
   "4": "You pick out a lump of snow and walk to it. Then you pick out the next one.",
   "5": "You count your steps up to a thousand and begin again. It passes the time, and it passes nothing else.",
-  "6": "The sled is a dog that does not want to come along.",
+  "6": {"mit": ["schlitten"], "text": "The sled is a dog that does not want to come along."},
   "7": "All day the snow is like sand. It pulls at everything and gives nothing back.",
   "8": "The wind has cut the snow into furrows. You go up and over each of them, and there are a great many.",
   "9": "A good day. Hard snow, the wind behind you, {km} km. You do not trust it, but you take it.",
@@ -23,17 +23,17 @@
   "13": "{km} km. The white has not noticed."
  },
  "abenteuer.tag_packeis": {
-  "1": "Blocks as high as a house, piled up any old how. You push, you pull, you lift, and then you do it again for the next sled length.",
+  "1": {"mit": ["schlitten"], "text": "Blocks as high as a house, piled up any old how. You push, you pull, you lift, and then you do it again for the next sled length."},
   "2": "You go left, right, left, back, and in the end a little to the north.",
   "3": "{km} km on the map. Your legs have walked twice that.",
   "4": "The ice creaks under the tent floor all evening. It is only settling, you tell yourself.",
   "5": "A flat piece at last. You look at it with suspicion and then almost run.",
-  "6": "The sled tips over. You set it up. The sled tips over.",
+  "6": {"mit": ["schlitten"], "text": "The sled tips over. You set it up. The sled tips over."},
   "7": "There is an ocean under you, and nobody has mentioned it all day.",
   "8": "You carry the load over the ridge in three trips. On the other side there is a ridge.",
   "9": "Everything is grinding, somewhere, all the time. After a while you only notice it when it stops.",
   "10": "The compass swings about like a drunk. You wait until it has made up its mind.",
-  "11": "New ice, grey and smooth, and it bends a little. You keep well apart and do not talk.",
+  "11": {"leute": "gruppe", "text": "New ice, grey and smooth, and it bends a little. You keep well apart and do not talk."},
   "12": "{km} km, and every one of them had corners."
  },
  "abenteuer.tag_wueste": {
@@ -80,8 +80,32 @@
   "11": "You have the whole country to yourself, and it does not make any fuss about it.",
   "12": {"leute": "gruppe", "text": "In the evening you take off your boots and leave them outside. It is better for everybody."}
  },
+ "abenteuer.handschuh_weg": {
+  "1": {"person": "du", "text": "You take the glove off for one knot. The wind takes it for good."},
+  "2": {"person": "du", "text": "The glove is gone. You look after it for a while, and it does not look back."},
+  "3": {"person": "du", "text": "You put your hand inside your jacket and count your gloves. One."},
+  "4": {"person": "er", "text": "{wer} holds up a bare hand. The glove is already far away and still running."},
+  "5": {"person": "er", "text": "A glove rolls past you across the snow. {wer} runs after it for a few steps and gives up."},
+  "6": {"person": "er", "text": "{wer} has only one glove left and is not talking about it."},
+  "7": {"person": "du", "text": "You had two gloves this morning. You are fairly sure of that."},
+  "8": {"person": "du", "text": "The wind wants the glove more than you do. It is quicker, too."},
+  "9": {"person": "er", "text": "{wer} works with one hand in the jacket now. The other glove is somewhere on its way to the coast."},
+  "10": {"person": "er", "text": "{wer} looks at the snow, then at the hand, then at the snow again. The glove is in neither."}
+ },
+ "abenteuer.brille_weg": {
+  "1": {"person": "du", "text": "Your goggles are gone. You feel in every pocket twice, and then once more."},
+  "2": {"person": "du", "text": "You reach for your goggles and find only your forehead. It is going to be very bright."},
+  "3": {"person": "du", "text": "Somewhere behind you your goggles are lying in the snow, looking at the sky."},
+  "4": {"person": "er", "text": "{wer} has lost the goggles and pulls the hood down as far as it goes."},
+  "5": {"person": "er", "text": "{wer} asks if anyone has seen a pair of goggles. Everybody looks at the snow."},
+  "6": {"person": "er", "text": "{wer}'s goggles are gone. From now on {wer} walks with narrow eyes."},
+  "7": {"person": "du", "mit": ["schlitten"], "text": "The goggles were on the sledge. The sledge is here, and the goggles are not."},
+  "8": {"person": "du", "text": "You blink. There is nothing between you and all that white any more."},
+  "9": {"person": "er", "mit": ["schlitten"], "text": "{wer} searches the sledge, the tent and finally the sleeping bag. No goggles."},
+  "10": {"person": "er", "text": "{wer} ties a scarf across the eyes and leaves a slit. The goggles stay where they are, wherever that is."}
+ },
  "abenteuer.kurzer_tag": {
-  "1": {"person": "du", "text": "You cannot go on, so today is over. {km} km. Nobody says anything about it, and you hear that quite clearly."},
+  "1": {"person": "du", "leute": "gruppe", "text": "You cannot go on, so today is over. {km} km. Nobody says anything about it, and you hear that quite clearly."},
   "2": {"person": "du", "text": "Your legs have given notice. You pitch the tent much too early."},
   "3": {"person": "du", "text": "You sit down on the load and say that it is only for a minute. It is for the night."},
   "4": {"person": "du", "text": "You are the reason you stop early. You put up the tent twice as carefully because of it."},
@@ -101,7 +125,7 @@
   "18": {"person": "er", "text": "There would have been two good hours left. {wer} does not have them."},
   "19": {"person": "er", "text": "You take the load off {wer}, and even without it nothing goes any more."},
   "20": {"person": "er", "text": "{wer} falls asleep in the middle of a sentence. You finish the day without the sentence."},
-  "21": {"person": "er", "text": "{km} km. {wer} apologises, and you all say it is about time for tea anyway."},
+  "21": {"person": "er", "leute": "viele", "text": "{km} km. {wer} apologises, and you all say it is about time for tea anyway."},
   "22": {"person": "er", "text": "{wer} is grey in the face. You find a flat spot, and then you say that you needed one yourself."},
   "23": {"person": "er", "spricht": true, "text": "You go on, I'll just stay here. No? Then we'll all stay here."},
   "24": {"person": "er", "spricht": true, "text": "I've got nothing left. I looked."}
@@ -120,7 +144,10 @@
   "3": "{ort}. You stand there for a moment, because you ought to. Then you go on.",
   "4": "You put a cross on the map. {ort}.",
   "5": "{ort}. For weeks it was a word, and in five minutes it will be behind you.",
-  "6": "This has to be it. {ort}. There is nothing here to argue with."
+  "6": "This has to be it. {ort}. There is nothing here to argue with.",
+  "7": "Another cross on the map. The next one is already waiting.",
+  "8": "One more point of the route is done. Your feet have not noticed.",
+  "9": "You check the map, and for once it agrees with you."
  },
  "abenteuer.nachschub": {
   "1": "The supplies are here. {ort}. You had not quite believed it until you had your hands on them.",
@@ -142,7 +169,7 @@
   "9": "Food for {tage} days. You haggle a little, because it is expected of you.",
   "10": {"leute": "gruppe", "text": "Everybody here has a cousin further on who will help you. You write down all the cousins."},
   "11": "You sleep under a roof and wake up because it is so quiet without the tent.",
-  "12": "They think you are out of your minds, and they fill your bags to the top.",
+  "12": {"leute": "gruppe", "text": "They think you are out of your minds, and they fill your bags to the top."},
   "13": "The whole village walks along with you as far as the last house. Then you are on your own again."
  },
  "abenteuer.brunnen": {
@@ -178,7 +205,7 @@
   "2": "Sand from all sides. You breathe through a cloth, and then you breathe through sand.",
   "3": "You sit with your back to it and wait. It goes on for hours, and it is in no hurry.",
   "4": "You cannot see your own hand, and it would only be full of sand.",
-  "5": "The sun turns red, then brown, and then it is gone. It is noon.",
+  "5": {"zeit": ["mittag"], "text": "The sun turns red, then brown, and then it is gone. It is noon."},
   "6": "The storm sands down everything that sticks out. You make yourself round.",
   "7": "You lie under the blanket and it gets heavier. Now and then you shake off a dune.",
   "8": "It hisses, it stings, and it has found the hole in your sock.",
@@ -188,9 +215,9 @@
   "12": "The wind is moving the whole country a little further to the west, and it has begun with your tea."
  },
  "abenteuer.nachts_gehen": {
-  "1": "It is too hot. From now on you sleep by day and walk by night, like everything else around here with any sense.",
+  "1": {"gegend": ["wueste", "land"], "text": "It is too hot. From now on you sleep by day and walk by night, like everything else around here with any sense."},
   "2": "You turn the day round. At dusk you put on your boots and say good morning.",
-  "3": "The sun has won. You leave the days to it and take the nights.",
+  "3": {"gegend": ["wueste", "land"], "text": "The sun has won. You leave the days to it and take the nights."},
   "4": {"gegend": ["wueste"], "text": "You walk by the stars now. They are punctual, and they do not burn."},
   "5": "By noon nobody can think in this heat. You start walking when the light goes, and the bats come along."
  },
@@ -372,7 +399,7 @@
   "4": {"person": "du", "text": "Both feet at once, as in a silly film. It is less funny from the inside."},
   "5": {"person": "er", "text": "{wer} is there, and then {wer} is lying there. The ice does not even have a scratch on it."},
   "6": {"person": "er", "text": "There is a slap, as if somebody had dropped a sack. The sack is {wer}."},
-  "7": {"person": "er", "text": "{wer} skates for two lovely metres and then comes down hard."},
+  "7": {"person": "er", "text": "{wer} skates for one lovely moment and then comes down hard."},
   "8": {"person": "er", "text": "{wer} turns round to warn you about the ice, and that is how it happens."}
  },
  "abenteuer.tier": {
@@ -380,7 +407,7 @@
   "2": {"wer": ["baeren"], "text": "Bear tracks, right over yours from yesterday. The claws are as long as your fingers."},
   "3": {"wer": ["baeren"], "text": "You sing as you walk, so that the bear hears you coming. You are a bad singer, and it works."},
   "4": {"wer": ["baeren"], "text": "A bear sits in the berries and eats. You make a very large circle round its breakfast."},
-  "5": {"wer": ["baeren"], "text": "In the night something breathes on the other side of the cloth. In the morning there is a print in the mud beside your head."},
+  "5": {"wer": ["baeren"], "mit": ["zelt"], "text": "In the night something breathes on the other side of the cloth. In the morning there is a print in the mud beside your head."},
   "6": {"wer": ["baeren"], "text": "The bear stands up on its hind legs to see you better. Then it has seen enough."},
   "7": {"wer": ["baeren"], "text": "You hang the food in a tree. In the morning the bark is in ribbons, and the bag is still swinging."},
   "8": {"wer": ["baeren"], "text": "A bear with two cubs, far off. Far off is just right."},
@@ -390,7 +417,7 @@
   "12": {"wer": ["eisbaeren"], "leute": "gruppe", "text": "The bear follows you all afternoon at the same distance. In the evening it has lost interest. You have not."},
   "13": {"wer": ["eisbaeren"], "leute": "gruppe", "text": "You keep watch in turns. Out there it is white and dark, and every lump has ears."},
   "14": {"wer": ["eisbaeren"], "text": "It comes closer, quite without hurry, as if to a shop. You fire into the air, and it thinks again."},
-  "15": {"wer": ["eisbaeren"], "text": "In the morning the sled cover has been licked clean. You had slept so well."},
+  "15": {"wer": ["eisbaeren"], "mit": ["schlitten"], "text": "In the morning the sled cover has been licked clean. You had slept so well."},
   "16": {"wer": ["eisbaeren"], "text": "It lies flat on the ice with a paw over its nose. You would not have seen it if it had not yawned."},
   "17": {"wer": ["schlangen"], "text": "There is a snake lying on the way, and it is the same colour as the way. You see it with your foot already in the air."},
   "18": {"wer": ["schlangen"], "text": "You turn over your boot in the morning, as you do every morning. This time something falls out and leaves."},
@@ -434,7 +461,7 @@
   "56": {"wer": ["maultiere"], "text": "You wait at the bend until the last one has gone through. It turns its head and sneezes on you."},
   "57": {"wer": ["robben"], "text": "A big seal is lying across the beach. It rears up and roars, and its breath gets to you before the noise does."},
   "58": {"wer": ["robben"], "text": "The seals lie there like sacks. You weave your way through, and one of the sacks opens an eye."},
-  "59": {"wer": ["robben"], "text": "A bull seal charges for about three metres. Then it has to lie down."},
+  "59": {"wer": ["robben"], "text": "A bull seal charges for a few steps. Then it has to lie down."},
   "60": {"wer": ["robben"], "text": "You had thought it was a boulder. The boulder belches."},
   "61": {"wer": ["robben"], "text": "The whole bay is grunting and stinking. You hold your nose and your distance."},
   "62": {"wer": ["robben"], "text": "Two of them are fighting, chest against chest, and the ground shakes. You go round the outside."},
@@ -449,7 +476,7 @@
   "5": {"person": "er", "wer": ["baeren"], "text": "{wer} runs, and that is the one thing you should not do."},
   "6": {"person": "er", "wer": ["baeren"], "text": "There is a brown shape over {wer}, and you throw stones, pots, everything."},
   "7": {"person": "du", "wer": ["eisbaeren"], "text": "You hear the snow creak behind you, and it is not one of your own."},
-  "8": {"person": "du", "wer": ["eisbaeren"], "text": "The tent wall comes in, and behind the wall there is a bear."},
+  "8": {"person": "du", "wer": ["eisbaeren"], "mit": ["zelt"], "text": "The tent wall comes in, and behind the wall there is a bear."},
   "9": {"person": "du", "wer": ["eisbaeren"], "text": "It is white, it is huge, and it is already here. You had been watching the other side."},
   "10": {"person": "er", "wer": ["eisbaeren"], "text": "The bear came against the wind. {wer} was the last in the row."},
   "11": {"person": "er", "wer": ["eisbaeren"], "text": "{wer} only went out for a moment. Then you hear the scream."},
@@ -507,7 +534,7 @@
   "5": {"wer": ["bewaffnete"], "text": "This is a tax, they say. The tax is whatever they can carry."},
   "6": {"wer": ["bewaffnete"], "text": "The man with the rifle points at the bags and then at the pickup. You load it for them."},
   "7": {"wer": ["raeuber"], "text": "They come out of the ditch on both sides at once, with scarves in front of their faces."},
-  "8": {"wer": ["raeuber"], "text": "It was the three nice men from yesterday evening. They remembered exactly where everything was."},
+  "8": {"wer": ["raeuber"], "mit": ["raeuber_gestern"], "text": "It was the three nice men from yesterday evening. They remembered exactly where everything was."},
   "9": {"wer": ["soldaten"], "text": "The soldiers confiscate it, and you get a receipt. There is nothing written on it."},
   "10": {"wer": ["soldaten"], "text": "They have not been paid since spring, the sergeant explains, and takes the rice."}
  },
@@ -529,10 +556,13 @@
   "5": "You take off the saddle and close the eyes. Then you look at the load, and nobody wants to say it."
  },
  "abenteuer.essen_zurueck": {
-  "1": "It is too much to carry. You lay out the food in a neat row in the sand and leave it there.",
-  "2": "You leave behind what you cannot carry. Rations in the sand, {zahl}. Something will be very happy tonight.",
-  "3": "Water or rice. You look at both of them, and then you put the rice down.",
-  "4": "You eat as much as you can, and the rest stays here. It is the most miserable feast of your life."
+  "1": {"gegend": ["wueste"], "text": "It is too much to carry. You lay out the food in a neat row in the sand and leave it there."},
+  "2": {"gegend": ["wueste"], "text": "You leave behind what you cannot carry. Rations in the sand, {zahl}. Something will be very happy tonight."},
+  "3": {"gegend": ["wueste"], "text": "Water or rice. You look at both of them, and then you put the rice down."},
+  "4": "You eat as much as you can, and the rest stays here. It is the most miserable feast of your life.",
+  "5": "It is too much to carry. You lay out the food in a neat row and leave it there.",
+  "6": "You leave behind what you cannot carry. {zahl} rations stay here. Something will be very happy tonight.",
+  "7": {"gegend": ["eis", "packeis"], "text": "You bury in the snow what you cannot carry. It will keep for a hundred years, and nobody will come for it."}
  },
  "abenteuer.wartet_am_brunnen": {
   "1": "Twice you have set off from here, and twice you have come back. Now you stay by the water and wait for somebody.",
@@ -554,7 +584,7 @@
   "5": {"person": "er", "text": "You lift {wen} on to the camel and tie the knots twice. The camel grumbles, and so does {wen}."},
   "6": {"person": "er", "text": "{wen} is riding now, with a cloth over the face, and nods at every step."},
   "7": {"person": "er", "text": "One camel gets rid of its load and gets {wen} instead. It smells {wen} first."},
-  "8": {"person": "er", "text": "{wen} hangs up there like washing. But you are moving, all of you."}
+  "8": {"person": "er", "leute": "viele", "text": "{wen} hangs up there like washing. But you are moving, all of you."}
  },
  "abenteuer.berg_nebel": {
   "1": {"gegend": ["wueste"], "text": "Fog, in the desert. You lick it off the tin cans, and it is not even a joke."},
@@ -585,7 +615,7 @@
   "2": {"gegend": ["wueste"], "text": "A pole has snapped, and there is sand in every zip. The tent still stands if you talk to it nicely."},
   "3": {"gegend": ["wueste"], "text": "A seam has gone, and the sand comes in through it in a fine steady stream, like in an hourglass."},
   "4": {"gegend": ["wueste"], "text": "The wind has pulled out the pegs and torn a corner off with them. You put stones on what is left."},
-  "5": "You sew by lamplight. The needle is good, the thread is good, and the cloth has had enough."
+  "5": {"zeit": ["abend", "nacht"], "text": "You sew by lamplight. The needle is good, the thread is good, and the cloth has had enough."}
  },
  "abenteuer.berg_zelt_kaputt": {
   "1": {"gegend": ["wueste"], "text": "The tent has flown away. You see it once more, on top of a dune, waving."},
@@ -631,7 +661,7 @@
   "8": {"gegend": ["wueste"], "text": "Rain. You put out everything that has a rim."},
   "9": "It rains, and it looks as if it had taken the week off to do so.",
   "10": "It rains sideways. The front of you is wet, and the back of you is waiting its turn.",
-  "11": "A fine rain, hardly anything. By noon it has got through to your skin."
+  "11": {"zeit": ["nachmittag", "abend"], "text": "A fine rain, hardly anything. After an hour it has got through to your skin."}
  },
  "abenteuer.berg_sturm_vorbei": {
   "1": {"gegend": ["wueste"], "text": "It is over. You dig out your boots, then the pot, then the rest."},

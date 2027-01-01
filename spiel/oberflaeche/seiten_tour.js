@@ -38,7 +38,8 @@
   function kastenkopf(titel, rechts) { return h('div', '.kastenkopf', null, [h('h2', '', null, titel), rechts]); }
   function weiter(text, bei) { return h('button', '.weiter', { bei: bei, merk: text }, [text, B.zeichen('vor', 16, 1.7)]); }
   function paar(name, wert, art) { return h('div', '.paar', null, [h('span', '.name', null, name), h('span', art === 'ok' ? '.wert.gut' : '.wert', null, wert)]); }
-  function mensch(m) { return h('div', '.mensch', null, [B.gesicht(m.gesicht, '.rundbild.g36'), h('span', '.name', null, m.name), stand(m)]); }
+  function mensch(m) { return h('div', '.mensch', null, [B.gesicht(m.gesicht, '.rundbild.g36'), h('div', '.wort', null, [h('span', '.name', null, m.name), stand(m)])]); }
+  B.mensch = mensch;
   function tinte(text, bei, haupt, merk) { return h('button', haupt ? '.tinte.haupt' : '.tinte', { bei: bei, merk: merk || text }, text); }
 
   var svg = B.svg, pfad = B.pfad;
@@ -48,7 +49,10 @@
   /** Ist das Blatt niedriger als die Zeichnung, wird sie kleiner, statt oben abgeschnitten zu sein. */
   function passt(karte) {
     var blatt = karte.querySelector('.blatt'), z = karte.querySelector('.zeichnungsflaeche');
-    new ResizeObserver(function () { var m = Math.min(1, blatt.clientHeight / 372); z.style.transform = m < 1 ? 'scale(' + m + ')' : ''; }).observe(blatt);
+    var kopf = karte.querySelector('.oben');
+    // Über der Zeichnung bleibt Platz für die Überschrift, sonst stünde der Gipfel mitten darin (FIX-14, Punkt 104)
+    function messe() { var m = Math.min(1, (blatt.clientHeight - kopf.offsetHeight - 22) / 372); z.style.transform = m < 1 ? 'scale(' + Math.max(.1, m) + ')' : ''; }
+    var o = new ResizeObserver(messe); o.observe(blatt); o.observe(kopf);
     return karte;
   }
   /** Die Wand von vorn: Licht und Schatten aus der Karte, die Linie hinauf, Bänder und Schlafplätze mit Namen. */
@@ -88,7 +92,7 @@
     if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, class: 'hier' }));
     // Schilder stehen links über der Linie, dort ist Himmel
     function schild(o) {
-      return h(o.feld > 0 ? 'button' : 'div', '.lagerschild' + (o.feld > 0 ? '.waehlbar' : '') + (o.frei ? '.frei' : ''), { bei: o.feld > 0 ? s('expedition', 'lagerplatz', { feld: o.feld }) : null, stil: { right: (716 - o.rand) + 'px', top: (o.schild - 6) + 'px', transform: 'translateY(-50%)' } }, [
+      return h(o.feld > 0 ? 'button' : 'div', '.lagerschild' + (o.feld > 0 ? '.waehlbar' : '') + (o.frei ? '.frei' : ''), { bei: o.feld > 0 ? s('expedition', 'lagerplatz', { feld: o.feld }) : null, stil: { right: (716 - o.rand) + 'px', maxWidth: Math.max(150, o.rand + 20) + 'px', top: (o.schild - 6) + 'px', transform: 'translateY(-50%)' } }, [
         o.leute && o.leute.length ? h('span', '.koepfe', null, o.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })) : null,
         h('span', '', null, [h('strong', '', null, o.name), ' ' + o.hoehe, o.vorrat ? h('span', '.vorrat', null, o.vorrat) : null])
       ]);
@@ -103,7 +107,7 @@
   }
 
   B.seiten.expedition = function (d) {
-    var e = 'expedition';
+    var e = 'expedition', eine = d.gruppen.length === 1 && d.gruppen[0].morgen && d.gruppen[0].aendern !== false ? d.gruppen[0] : null;      // gibt es nur eine Gruppe, steht ihr Knopf oben, unten wäre er oft abgeschnitten (FIX-14, Punkt 101)
     function vor(wie) { return s(e, 'vorspulen', { wie: wie }); }
     var jetzt = d.jetzt.length ? d.jetzt.map(function (j, i) {
       return h('div', '.ding', null, [
@@ -117,13 +121,15 @@
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
       h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_ereignis'), B.zeichen('vor', 18, 1.7)])
     ], h('main', '.expedition', null, [
-      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, h('div', '.seitlich', null, [
+      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, !(d.abend && d.abend.length) && !d.heute ? null : h('div', '.seitlich', { id: 'seitlich' }, [
         d.abend && d.abend.length ? h('div', '.abend', null, [h('h3', '', null, t('seite.expedition_abend'))].concat(d.abend.map(function (z) { return h('p', '', null, z); }))) : null,
         d.heute ? h('p', '.hand', null, d.heute) : null])])),
       h('div', '.mitte', null, [
         bergzeichnung(d.berg),
         h('section', '.kasten.team', null, [
-          kastenkopf(t('seite.expedition_team')),
+          kastenkopf(t('seite.expedition_team'), h('span', '.knoepfe', null, [
+            d.einteilen.length ? h('div', '.umschalter.schmal.winzig', { role: 'group' }, d.einteilen.map(function (x, i) { return h('button', '', { bei: x.an ? null : s(e, 'einteilen'), an: x.an, merk: 'einteilen' + i }, x.name); })) : null,
+            eine ? B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: eine.nr }), 'gruppe' + eine.nr) : null])),
           h('div', '.gruppen' + (d.gruppen.length > 2 || d.gruppen.reduce(function (n, g) { return n + g.leute.length; }, 0) > 6 ? '.viele' : ''), { id: 'gruppen' }, d.gruppen.map(function (g) {
             return h('div', '.gruppe', null, [
               h('div', '.ort', null, g.ort),
@@ -131,7 +137,7 @@
               g.traeger ? h('div', '.leise', null, g.traeger) : null,
               !g.morgen ? null : h('div', '.morgen', null, [
                 h('span', '', null, [h('span', '.leise', null, t('seite.expedition_morgen')), h('strong', '', null, g.morgen)]),
-                g.aendern === false ? null : B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: g.nr }), 'gruppe' + g.nr)
+                g.aendern === false || eine ? null : B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: g.nr }), 'gruppe' + g.nr)
               ])
             ]);
           })),
@@ -156,10 +162,11 @@
     var m = 'morgen';
     function aufgaben(liste) {
       return liste.map(function (a) {
-        return h('button', '.aufgabe', { bei: s(m, 'aufgabe', { id: a.id }), an: a.an, merk: a.id }, [
+        return h('button', '.aufgabe', { bei: s(m, 'aufgabe', { id: a.id }), an: a.an, merk: a.id, aus: !!a.grund }, [
           h('span', '.was', null, a.name),
           a.warnung ? h('span', '.dunkelwarnung', null, [B.zeichen('warn', 16, 2), a.warnung]) : null,
-          a.zeit ? h('span', '', null, a.zeit) : null
+          a.zeit ? h('span', '', null, a.zeit) : null,
+          a.grund ? h('span', '', null, a.grund) : null
         ]);
       });
     }
@@ -169,7 +176,7 @@
         return h('button', '.person', { bei: s(m, 'person', { id: p.id }), an: p.an, merk: p.id }, [B.gesicht(p.gesicht, '.rundbild.g38'), p.name, p.zustand ? h('span', '', null, p.zustand) : null]);
       })),
       h('div', '.zwei', { id: 'morgenwas' }, [
-        h('div', '', null, [h('h3', '', null, t('seite.morgen_am_berg')), aufgaben(d.am_berg)]),
+        h('div', '', null, [h('h3', '', null, t('seite.morgen_am_berg')), d.am_berg.length ? aufgaben(d.am_berg) : h('p', '', null, t('seite.morgen_am_berg_leer'))]),
         h('div', '', null, [h('h3', '', null, d.lager), aufgaben(d.im_lager)])
       ]),
       h('div', '.ende', null, [
@@ -224,6 +231,7 @@
         h('button', '.kreuz.dunkel', { bei: s('frage', 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))
       ]),
       d.gedanke ? h('p', '.hand', null, d.gedanke) : null,
+      d.gruende.length ? h('div', '.gruende', { id: 'gruende' }, d.gruende.map(function (g) { return h('p', '', null, g); })) : null,
       h('div', '.antworten', null, d.antworten.map(function (a, i) { return h('button', '.moeglich', { bei: s('frage', 'antwort', { nr: i }), merk: 'antwort' + i }, h('span', '.was', null, a)); }))
     ]));
   };
@@ -239,12 +247,16 @@
       h('div', '.szenenspalte', { id: 'szene ' + d.leiste.datum + d.leiste.uhr + d.titel }, [
         h('section', '.papier.szene', null, h('div', '.blatt', null, [
           d.notfall ? h('div', '.notfall', null, [B.zeichen('warn', 19, 2), t('seite.berg_notfall')]) : null,
+          d.ziel ? h('div', '.einsatzziel', null, [h('span', '', null, d.ziel), d.abbrechen ? h('button', '.klein', { bei: s(b, 'einsatz_abbrechen'), merk: 'einsatz_abbrechen' }, t('seite.berg_abbrechen')) : null]) : null,
           h('div', '.inhalt', null, [
             h('h1', '', null, d.titel),
             h('p', '', null, d.text),
             d.zitate.map(function (z) { return h('div', '.zitat', null, [B.gesicht(z.gesicht, '.rundbild.g42'), h('p', '.hand', null, z.text)]); }),
             d.auftrag ? h('p', '.bisziel', null, d.auftrag) : null,
             d.bis_ziel ? h('p', '.bisziel', null, d.bis_ziel) : null,
+            d.abstand && d.abstand.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_abstand')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.abstand.map(function (a, i) {
+              return h('button', '', { bei: s(b, 'abstand', { nr: i }), an: a.an, merk: 'abstand' + i }, a.name);
+            }))]) : null,
             h('div', '.antworten', null, d.wahl.map(function (w) {
               return h('button', '.moeglich', { bei: s(b, 'wahl', { nr: w.nr }), aus: !w.geht, merk: 'wahl' + w.nr }, [
                 h('span', '.was', null, w.name),
@@ -271,7 +283,7 @@
   B.seiten.blatt = function (d) {
     return h('section', '.papier.dialog.lesen', { role: 'dialog' }, h('div', '.blatt', null, [
       h('div', '.fragekopf', null, [h('div', '', null, h('h2', '', null, d.titel)), h('button', '.kreuz.dunkel', { bei: s('blatt', 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))]),
-      h('div', '.teile.von-' + d.art, { id: 'blattteile' }, d.teile.map(function (x) {
+      h('div', '.teile.von-' + d.art, { id: 'blattteile' }, !d.teile.length ? h('p', '', null, t('seite.blatt_leer')) : d.teile.map(function (x) {
         return h('div', '.lesestueck', null, [h('h3', '', null, x.titel), x.zeilen.map(function (z) { return h('div', '.lesezeile', null, [h('span', '', null, z.links), h('span', '', null, z.rechts)]); })]);
       }))
     ]));
@@ -279,18 +291,24 @@
 
   // ---- Bericht ----
   B.seiten.bericht = function (d) {
+    // Mehrere Ziele: oben steht je Ziel eine Zeile, ein Druck darauf springt hin (FIX-14, Punkt 95)
+    var ziele = []; d.zeilen.forEach(function (z, i) { if (z.art === 'ziel') ziele.push({ nr: z.name, wo: z.wert, wie: (d.zeilen[i + 1] || {}).wert, merk: 'ziel' + i }); });
+    function springe(merk) { return function () { var l = document.getElementById('ergebnis'), e = l.querySelector('[data-merk="' + merk + '"]'); l.scrollTop = e.offsetTop - l.offsetTop - 12; }; }
     return [
       B.kopf(t('seite.bericht_titel'), null, 0, s('bericht', 'menue')),
       h('main', '.haupt-links.bericht', null, [
         B.papier('', [d.abenteuer ? B.relief(d.relief) : h('div', '.bergbild', null, B.platz3d('bericht')), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
         h('section', '.rechts-spalte', null, [
-          h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', { id: 'ergebnis' }, d.zeilen.map(function (z, i) {
+          d.danach && d.danach.offen ? h('div', '.kasten.danach', { id: 'danach' }, [h('h2', '', null, t('seite.bericht_danach'))].concat(d.danach.zeilen.map(function (z) { return h('div', '.danachzeile', null, [h('span', '.name', null, z.name), h('span', '.wert', null, z.wert)]); })))
+          : [ziele.length > 1 ? h('div', '.kasten.ziele', null, ziele.map(function (z) { return h('button', '.route', { bei: springe(z.merk), merk: 'zu_' + z.merk }, [h('span', '', null, [h('strong', '', null, z.nr), h('span', '.leise', null, z.wo)]), h('span', '.kann', null, z.wie)]); })) : null, h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', { id: 'ergebnis' }, d.zeilen.map(function (z, i) {
+            if (z.art === 'ziel') return h('div', '.zieltitel', { merk: 'ziel' + i }, [h('strong', '', null, z.name), h('span', '', null, z.wert)]);
             return h('div', '.ergebniszeile', null, [h('span', '.name', null, i && d.zeilen[i - 1].name === z.name ? '' : z.name), z.art ? h('span', '.wert', null, stand({ art: z.art, text: z.wert })) : h('span', '.wert', null, z.wert)]);
-          })),
+          }))],
           d.taufe && d.taufe.frage ? h('div', '.kasten.taufe', null, [h('h2', '', null, d.taufe.frage),
             h('div', '.taufnamen', null, [d.taufe.vorschlaege.map(function (n, i) { return h('button', '.klein', { bei: s('bericht', 'name_schreiben', { name: n }), an: n === d.taufe.name, merk: 'taufe' + i }, n); }), h('button', '.wuerfelknopf', { bei: s('bericht', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'taufwuerfel' }, B.zeichen('wuerfel', 26))]),
             B.namensfeld(t('seite.bericht_name'), d.taufe.name, 'taufname', function (n) { Bruecke.senden('bericht', 'name_schreiben', { name: n }); }),
             d.taufe.hinweis ? h('p', '.grund', null, d.taufe.hinweis) : null]) : null,
+          d.danach && d.danach.geht ? B.gross(t(d.danach.offen ? 'seite.bericht_ergebnis' : 'seite.bericht_danach'), s('bericht', 'danach'), 'breit') : null,
           B.fuss(B.gross(t('seite.bericht_nachlesen'), s('bericht', 'nachlesen')), B.gross(t(d.geschichte ? 'seite.alle_weiter' : d.abenteuer ? 'seite.bericht_neues_abenteuer' : 'seite.bericht_neue_tour'), s('bericht', 'neue_tour'), 'haupt'))
         ])
       ])

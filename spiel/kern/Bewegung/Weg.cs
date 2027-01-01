@@ -36,7 +36,8 @@ public sealed class Stelle
     public required double Minuten { get; init; }
     /// <summary>So viele Stunden kostet es hier, die Fixseile erst zu legen, wenn eine Expedition heute an diesem Stück arbeitet (P98). Sonst 0.</summary>
     public double Seilarbeit { get; internal set; }
-    internal Stelle Mit(int nr) => new() { Nr = nr, Glieder = Glieder, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, Wert = Wert, Gefahr = Gefahr, Ort = Ort, Linie = Linie, Abseilen = Abseilen, Minuten = Minuten, Pendel = Pendel, Seilarbeit = Seilarbeit };
+    /// <param name="ab">So viele Glieder fallen vorne weg.</param>
+    internal Stelle Mit(int nr, int ab = 0) => new() { Nr = nr, Glieder = ab == 0 ? Glieder : Glieder[ab..], LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, Wert = Wert, Gefahr = Gefahr, Ort = Ort, Linie = Linie, Abseilen = Abseilen, Minuten = Minuten, Pendel = Pendel, Seilarbeit = Seilarbeit };
     /// <summary>Hier wird hinübergependelt (P346), sonst null. Dann hat die Stelle nur ein Glied, das Feld, in dem man sich festhält.</summary>
     public Pendel? Pendel { get; init; }
     public bool Klettern => Wert >= 3;
@@ -114,6 +115,12 @@ public sealed class Weg
         return new Weg(g, Glieder(g, felder, 1, pendel), regeln, steht, null, linie, pendel);
     }
 
+    /// <summary>Die Stelle, die auf diesem Feld beginnt, sonst die nächste daneben. So viele Stellen, wie der Weg hat, heißt am Ende.</summary>
+    internal int StelleBei(Gelaende g, int feld)
+    {
+        double Weit(int f) { double x = g.X[f] - g.X[feld], y = g.Y[f] - g.Y[feld], z = g.Z[f] - g.Z[feld]; return x * x + y * y + z * z; }
+        int best = Stellen.Count; double b = Weit(Stellen[^1].FeldBis); for (int i = Stellen.Count - 1; i >= 0; i--) if (Weit(Stellen[i].FeldVon) is var w && w < b) (best, b) = (i, w); return best;
+    }
     /// <summary>Eine Route aus der Karte, hinauf oder hinunter. Hinunter kommt man über ein Pendel nicht zurück, dort wird gerade abgeseilt.</summary>
     public static Weg Auf(Gelaende g, Route route, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null, int[]? versetzt = null)
     {
@@ -184,10 +191,26 @@ public sealed class Weg
     }
     private Weg?[]? _hinunter;
 
-    private Weg(Weg w, IReadOnlyList<Stelle> stellen)
+    private Weg(Weg w, IReadOnlyList<Stelle> stellen, bool etappen = false)
     {
-        _regeln = w._regeln; _steht = w._steht; Gelaende = w.Gelaende; Route = w.Route; Stellen = stellen; Stelle.Verbinde(stellen); Etappen = Array.Empty<Etappe>(); HatPendel = stellen.Any(s => s.Pendel is not null);
+        _regeln = w._regeln; _steht = w._steht; Gelaende = w.Gelaende; Route = w.Route; Stellen = stellen; Stelle.Verbinde(stellen); Etappen = etappen ? InEtappen(stellen.Select(x => new Teil(x.Glieder.Length, x.LaengeM, x.Hoehenmeter, x.Wert, x.Gefahr, x.Ort, x.Minuten)).ToArray(), w._regeln.Etappen) : Array.Empty<Etappe>(); HatPendel = stellen.Any(s => s.Pendel is not null);
         foreach (var s in stellen) { LaengeM += s.LaengeM; foreach (var x in s.Glieder) if (x.Hoehenmeter > 0) Aufstieg += x.Hoehenmeter; else Abstieg -= x.Hoehenmeter; }
+    }
+
+    /// <summary>Was nach dem Ende der Route noch dazukommt, bis zum Gipfel. Beim Weg hinunter ist es das Stück davor. Leer, wenn nichts dazukommt.</summary>
+    public int[] Dazu { get; private init; } = Array.Empty<int>();
+    /// <summary>Kommt es vor der Route statt danach?</summary>
+    public bool DazuDavor { get; private init; }
+
+    /// <summary>Dieser Weg und danach oder davor noch ein Stück über diese Felder. Es beginnt dort, wo der Weg aufhört, oder endet dort, wo er beginnt. Eine Route bleibt dieselbe Route.</summary>
+    public Weg Und(int[] felder, bool davor = false)
+    {
+        if (felder.Length < 2) return this; var eigene = Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(); string? linie = Stellen[0].Linie;
+        if (Route is null) return Ueber(Gelaende, davor ? felder.Concat(eigene.SkipWhile(f => f == felder[^1])).ToArray() : eigene.Concat(felder.Skip(1)).ToArray(), _regeln, _steht, linie);
+        var stueck = Ueber(Gelaende, felder, _regeln, _steht, linie).Stellen; var s = new List<Stelle>(); var (vorn, hinten) = davor ? (stueck, Stellen) : (Stellen, stueck);
+        // Das Feld, an dem beide zusammenstoßen, zählt nur einmal. Sein zweites Glied ist 0 m lang
+        foreach (var x in vorn) s.Add(x.Mit(s.Count)); foreach (var x in hinten) if (x.Nr > 0) s.Add(x.Mit(s.Count)); else if (x.Glieder.Length > 1) s.Add(x.Mit(s.Count, 1));
+        return new Weg(this, s, true) { Dazu = felder, DazuDavor = davor };
     }
 
     private static double LaengeMal(Gelaende g, Route route)
@@ -265,6 +288,7 @@ public sealed class Weg
 
     // Für die Einteilung gilt für alle dieselbe Zeit: gesichert, ein Punkt besser, heute
     private static readonly double[] KletterMinuten = { 42, 55, 65, 80, 95, 180, 360, 360 };
+    internal static double KletterStunden(double meter, int wert) => meter / 100 * KletterMinuten[Math.Clamp(wert - 3, 0, KletterMinuten.Length - 1)] / 60;
     private static double Minuten(double l, double hm, int w, Etappenregeln r)
     {
         if (w >= 3) return l / 100 * KletterMinuten[w - 3];

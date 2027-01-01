@@ -48,7 +48,7 @@ public sealed class Rekordbuch
 
     private readonly Func<int, Bergangabe?>? _statt;
 
-    /// <param name="statt">Nur für Prüfungen: ein anderer Berg an dieser Stelle, solange es die Karte vom Everest noch nicht gibt.</param>
+    /// <param name="statt">Nur für Prüfungen: ein anderer Berg an dieser Stelle.</param>
     public Rekordbuch(WeltAmBerg welt, Wertregeln regeln, Steckregeln seilschaften, Linienregeln linien, Func<int, Bergangabe?>? statt = null)
     {
         _statt = statt;
@@ -61,9 +61,34 @@ public sealed class Rekordbuch
     /// <summary>Der Gipfel zu einer Nummer in den Orten der Gegend.</summary>
     public Bergangabe Gipfel(int ort)
     {
-        if (!_angabe.TryGetValue(ort, out var a)) { var o = _g.Orte[ort]; _angabe[ort] = a = _statt?.Invoke(ort) ?? _r.Angabe(o.Name, o.Z, o.NebengipfelVon); }
+        if (!_angabe.TryGetValue(ort, out var a)) { var o = _g.Orte[ort]; _angabe[ort] = a = _statt?.Invoke(ort) ?? (Zuordnung.TryGetValue(ort, out var ziel) ? _r.AngabeZu(ziel)! with { Hoehe = o.Z } : _r.Angabe(o.Name, o.Z, o.NebengipfelVon)); }
         return a;
     }
+
+    /// <summary>
+    /// Manches Ziel findet man über Name und Höhe nicht, weil in der Liste keine oder eine andere Höhe steht oder das Ziel ein Fels mit mehreren Köpfen ist (FIX-13, Fund 15). Dann sagt der Name allein, wer gemeint ist,
+    /// sonst der Gipfel gleich neben dem Ende seiner Routen. ANNAHME: Gleich daneben heißt höchstens 300 m.
+    /// </summary>
+    private Dictionary<int, string> Zuordnung => _zuordnung ??= Ordne();
+    private Dictionary<int, string>? _zuordnung;
+    private Dictionary<int, string> Ordne()
+    {
+        var aus = new Dictionary<int, string>(); var frei = new List<int>(); var da = new HashSet<string>(StringComparer.Ordinal); if (_statt is not null) return aus;
+        foreach (int o in _g.Gipfel) if (_r.Angabe(_g.Orte[o].Name, _g.Orte[o].Z, _g.Orte[o].NebengipfelVon).Id is { Length: > 0 } id) da.Add(id); else if (_g.Orte[o].Feld >= 0) frei.Add(o);
+        var offen = _g.Routen.Where(r => r.Felder.Length > 1 && !da.Contains(r.Ziel)).GroupBy(r => r.Ziel).Select(z => (Ziel: z.Key, Routen: z.ToArray(), Berg: _r.AngabeZu(z.Key))).Where(z => z.Berg is not null).OrderBy(z => z.Ziel, StringComparer.Ordinal).ToArray();
+        foreach (var z in offen) foreach (int o in frei) if (_g.Orte[o].Name == z.Berg!.Name) aus.TryAdd(o, z.Ziel);
+        foreach (var z in offen) if (!aus.ContainsValue(z.Ziel)) foreach (var r in z.Routen)
+        {
+            int best = -1; double weit = 300; foreach (int o in frei) { double x = (double)_g.X[r.Felder[^1]] - _g.X[_g.Orte[o].Feld], y = (double)_g.Y[r.Felder[^1]] - _g.Y[_g.Orte[o].Feld], w = Math.Sqrt(x * x + y * y); if (w < weit) (best, weit) = (o, w); }
+            if (best >= 0) aus.TryAdd(best, z.Ziel);
+        }
+        return aus;
+    }
+    private Dictionary<string, int[]>? _gipfelZu;
+    /// <summary>Die Gipfel der Karte, die zu diesem Ziel gehören. Meist einer, bei einem Felsgebiet mehrere, leer, wenn die Karte keinen kennt.</summary>
+    public IReadOnlyList<int> GipfelZu(string ziel) => (_gipfelZu ??= _g.Gipfel.Where(o => Gipfel(o).Id.Length > 0).GroupBy(o => Gipfel(o).Id, StringComparer.Ordinal).ToDictionary(x => x.Key, x => x.ToArray(), StringComparer.Ordinal)).TryGetValue(ziel, out var l) ? l : Array.Empty<int>();
+    /// <summary>Was ein Ziel zählt, so wie es auf dieser Karte steht. Kennt sie keinen Gipfel dazu, zählt die Liste.</summary>
+    public Bergangabe? Ziel(string ziel, double hoehe) => GipfelZu(ziel) is { Count: > 0 } l ? Gipfel(l[0]) : _r.AngabeZu(ziel) is { } a ? a.Hoehe > 0 ? a : a with { Hoehe = hoehe } : null;
     private static string Kennung(Bergangabe b) => b.Id.Length > 0 ? b.Id : b.Name;
 
     /// <summary>So viele Seilschaften waren bis Ende des Vorjahres auf einer Route.</summary>
@@ -140,7 +165,7 @@ public sealed class Rekordbuch
     public Bisher? AmZiel(string ziel) => _r.AngabeZu(ziel) is { } a ? AmBerg(a) : null;
     public Bisher AmBerg(int ort) => AmBerg(Gipfel(ort));
 
-    private Bisher AmBerg(Bergangabe a)
+    public Bisher AmBerg(Bergangabe a)
     {
         string id = Kennung(a);
         if (_berg.TryGetValue(id, out var b)) return b;
@@ -206,7 +231,7 @@ public sealed class Rekordbuch
             if (warNurHaken) FreieWeltweit++;
             if (g.NeueRoute && i == 0 && g.Felder.Count > 1 && _g.Route(g.Weg) is null && _eigene.All(x => x.Id != g.Weg)) { _eigene.Add((g.Weg, g.Felder.ToArray())); _eigeneFelder.UnionWith(g.Felder); }
             if (g.Ort < 0) continue;
-            _berg[Kennung(g.Berg)] = AmBerg(g.Ort).Dazu(g.Frei, winter, ohneFlasche, l.Rang, 0);
+            _berg[Kennung(g.Berg)] = AmBerg(g.Berg).Dazu(g.Frei, winter, ohneFlasche, l.Rang, 0);
             _menschen[Kennung(g.Berg)] = _menschen.GetValueOrDefault(Kennung(g.Berg)) + menschen;
             if (i > 0 && l.UeberschreitungStufe is not null) _kante[Kante(l.Gipfel[i - 1].Ort, g.Ort)] = Verbindung(l.Gipfel[i - 1].Ort, g.Ort, g.Rechnung.Stelle) + 1;
             if (l.Gipfel.Count == 1 && l.UeberschreitungStufe is not null) _kante[(Kennung(g.Berg), "")] = Ueberschritten(g.Ort) + 1;

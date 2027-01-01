@@ -7,7 +7,7 @@ public enum Teamrolle : byte { Stellvertreter, Kletterchef, Seilchef, Materialch
 
 /// <summary>Einer, der eine Rolle bekommen kann.</summary>
 /// <param name="Vertrauen">So sehr vertraut ihm der Leiter. Zählt nur bei Gleichstand.</param>
-public readonly record struct Rollenanwaerter(int Nummer, Kletterer Wer, double Vertrauen, bool ArztVonBeruf = false);
+public readonly record struct Rollenanwaerter(int Nummer, Kletterer Wer, double Vertrauen, bool ArztVonBeruf = false, Koerper? Koerper = null);
 
 /// <summary>Wer welche Rolle bekommt und wann sie bei einer Abstimmung passt (P171, P170).</summary>
 public static class Rollen
@@ -19,9 +19,9 @@ public static class Rollen
 
     /// <summary>Wie gut er dafür ist, 0 bis 10. Bei zwei Fähigkeiten zählt die erste 60 % und die zweite 40 %.</summary>
     /// <param name="eis">Ist die schwerste Stelle der Route Eis? Sonst zählt Fels.</param>
-    public static double Eignung(Teamrolle rolle, Kletterer wer, bool eis, bool arztVonBeruf = false)
+    public static double Eignung(Teamrolle rolle, Kletterer wer, bool eis, bool arztVonBeruf = false, Koerper? koerper = null)
     {
-        double K(Faehigkeit f) => wer[f]; double wand = K(eis ? Faehigkeit.Eis : Faehigkeit.Fels);
+        double K(Faehigkeit f) => koerper?.MitAlter(f) ?? wer[f]; double wand = K(eis ? Faehigkeit.Eis : Faehigkeit.Fels);
         return rolle switch
         {
             Teamrolle.Kletterchef => Erste * wand + Zweite * K(Faehigkeit.Risiko), Teamrolle.Seilchef => Erste * wand + Zweite * K(Faehigkeit.Ueberleben), Teamrolle.Materialchef => K(Faehigkeit.Ueberleben),
@@ -31,7 +31,7 @@ public static class Rollen
     /// <summary>Der Beste für diese Rolle, bei Gleichstand der, dem der Leiter mehr vertraut. null, wenn niemand da ist.</summary>
     public static int? Bester(Teamrolle rolle, IEnumerable<Rollenanwaerter> leute, bool eis)
     {
-        Rollenanwaerter? b = null; double wert = 0; foreach (var x in leute) { double w = Eignung(rolle, x.Wer, eis, x.ArztVonBeruf); if (b is not { } y || w > wert + 1e-9 || w > wert - 1e-9 && x.Vertrauen > y.Vertrauen) (b, wert) = (x, w); } return b?.Nummer;
+        Rollenanwaerter? b = null; double wert = 0; foreach (var x in leute) { double w = Eignung(rolle, x.Wer, eis, x.ArztVonBeruf, x.Koerper); if (b is not { } y || w > wert + 1e-9 || w > wert - 1e-9 && x.Vertrauen > y.Vertrauen) (b, wert) = (x, w); } return b?.Nummer;
     }
     /// <summary>
     /// Wessen Rolle zu dieser Lage passt, sein Wort zählt dann mehr (P170): Kletterchef bei neuer Stelle und Fehlversuch, Seilchef bei altem Seil, Materialchef bei der Ausrüstung, Arzt bei Körper und Not.
