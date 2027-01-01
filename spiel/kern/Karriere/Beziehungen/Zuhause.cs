@@ -100,7 +100,7 @@ public sealed partial class Beziehungsthema
         if (KehrtUm(nr)) { HaeltWort(K.Spieler, er, true); Schreibe(er, TextRef.Von("karriere_beziehungen.umgekehrt_fuer", Wer2)); }
     }
     /// <summary>Er bricht die eigene Expedition ab, bevor es am Berg richtig losgeht.</summary>
-    private bool KehrtUm(int nr) { if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f || f.Leiter != K.Spieler) return false; if (!K.Fern.BrichAb(f)) K.Zeit.BeendeBerg(f, Bergergebnis.Umgekehrt); return true; }
+    private bool KehrtUm(int nr) { if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f || f.Leiter != K.Spieler) return false; if (K.Seiten.BringtHeim(f)) return true; if (!K.Fern.BrichAb(f)) K.Zeit.BeendeBerg(f, Bergergebnis.Umgekehrt); return true; }
 
     // ---- Wenn etwas herauskommt (P257, P259), gerechnet wie jeder andere Vorwurf (P130, P240) ---------------------------------------------------------------------------------------
 

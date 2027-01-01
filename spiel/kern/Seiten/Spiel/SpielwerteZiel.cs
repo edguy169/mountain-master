@@ -8,9 +8,9 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 // Wo und wann (P323), dazu alles, was die 3D-Ansicht vor der Tour wissen muss
 public sealed partial class Spielwerte
 {
-    private Reisegebiet Gebiet => _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
+    private Reisegebiet Gebiet => InKarriere ? Karrieregebiet() : _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
     private Reiseberg Berg => Gebiet.Berge.FirstOrDefault(b => b.Id == _z.Berg) ?? throw new FormatException("berg");
-    private IReadOnlyList<Route> Routen(Reiseberg b) => Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Eigen ? Umkreis.ContainsKey(b.Id) ? Reiseziele.Bekannte(b, _z.Jahr).Where(GabEs).ToArray() : Array.Empty<Route>() : Reiseziele.Bekannte(b, _z.Jahr);
+    private IReadOnlyList<Route> Routen(Reiseberg b) => InKarriere ? Weltrouten(b) : Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Eigen ? Umkreis.ContainsKey(b.Id) ? Reiseziele.Bekannte(b, _z.Jahr).Where(GabEs).ToArray() : Array.Empty<Route>() : Reiseziele.Bekannte(b, _z.Jahr);
     /// <summary>Die gewählte Route der Karte, null wenn man eine eigene Linie geht.</summary>
     private Route? Zielroute => _z.Linien.Gewaehlt is { Eigene: true } ? null : Berg.Routen.FirstOrDefault(r => r.Id == (_z.Linien.Gewaehlt?.Route ?? _z.Route));
     public Linienvorrat Linien => _z.Linien;

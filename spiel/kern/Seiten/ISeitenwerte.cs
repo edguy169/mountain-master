@@ -161,6 +161,12 @@ public interface ISeitenwerte
     string KinderNachLaden(string gespeichert);
     /// <summary>Wohin Back und Next auf den Seiten vor der Tour führen, null wie sonst.</summary>
     string? KinderSeite(string von, bool weiter);
+    /// <summary>Dasselbe in der Karriere, null, wenn die Seite zu keiner Karriere gehört.</summary>
+    string? KarriereSeite(string von, bool weiter) => null;
+    /// <summary>Nach jedem Klick am Berg: Die Welt zieht nach. Gibt die Seite, die jetzt kommen muss, sonst nichts.</summary>
+    string? KarriereSchritt() => null;
+    /// <summary>Wo es nach dem Laden einer Karriere weitergeht, wenn keine Tour läuft.</summary>
+    string KarriereNachLaden(string gespeichert) => Seitennamen.Start;
     /// <summary>Was der Mentor auf dieser Seite zeigt, null ohne feste Tour.</summary>
     JsonObject? Lehrblatt(string seite);
     void KarteGedreht();

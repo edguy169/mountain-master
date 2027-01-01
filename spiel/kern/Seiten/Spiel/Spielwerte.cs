@@ -62,7 +62,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     // ---- Leute ------------------------------------------------------------------------------------------------------------
 
     private Kletterer K(int nummer) => _kern.Kartei[nummer];
-    private DateOnly Anfang => IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new DateOnly(_z.Jahr, _z.Monat, 1).AddDays(_z.Anweg);
+    private DateOnly Anfang => Kw is { } kw ? kw.Heute : IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new DateOnly(_z.Jahr, _z.Monat, 1).AddDays(_z.Anweg);
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 
     /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>
@@ -136,7 +136,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Alles auf Anfang. Wer von der letzten Tour noch lebt, bleibt im Team, ausgeruht und gesund (Annahme, im Bericht S6).</summary>
     public void NeueTour()
     {
-        if (!Bereit) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
+        if (!Bereit || InKarriere) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
         _kern.RaeumeTourAb(); _kern.NeueWelt(bleiben); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
         if (danach && bleiben.Contains(ich))
         {

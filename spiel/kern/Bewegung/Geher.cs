@@ -79,6 +79,8 @@ public sealed class Ausstattung
     public void Verliere(string teil) { if (_teile.Remove(teil)) _verloren.Add(teil); }
     /// <summary>Aus dem Spielstand: Das war schon verloren.</summary>
     internal void MerkeVerloren(string teil) => _verloren.Add(teil);
+    /// <summary>Es hat einem anderen gehört, dem fehlt es jetzt.</summary>
+    internal void Vergiss(string teil) => _verloren.Remove(teil);
     /// <summary>Ändert sich, sobald etwas dazukommt, fehlt oder schlechter wird.</summary>
     internal int Stempel { get { int h = _verloren.Count * 7919; foreach (var (t, g) in _teile) h += t.GetHashCode(StringComparison.Ordinal) * ((int)g.Zustand + 1 + (g.Halb ? 7 : 0)); return h; } }
     /// <summary>Was unterwegs verloren ging.</summary>

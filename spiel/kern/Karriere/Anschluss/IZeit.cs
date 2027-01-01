@@ -109,6 +109,14 @@ public interface IZeit
     bool BetrittBerg();
     /// <summary>Der Spieler ist fertig: Alle auf der Karte klettern zu Ende, und was dort hängt, steht und an Spur liegt, bleibt in der Welt.</summary>
     void VerlaesstBerg();
+    /// <summary>Der Spieler ist heil unten, hat es nicht geschafft und bleibt für einen neuen Versuch (WM-SEITEN). Was sie dabei gelernt haben, geht jetzt in die Welt.</summary>
+    void NachVersuch() { }
+    /// <summary>Zuhause einen Berg ansehen, um etwas zu planen (WM-SEITEN): lädt seine Karte mit den Routen dieser Welt, ohne dort zu sein. Nein, wenn es sie hier nicht gibt. Danach <see cref="Spielkern.VerlasseBerg"/>.</summary>
+    bool ZeigeBerg(string ziel) => false;
+    /// <summary>Liegt die Karte dieses Bergs auf diesem Rechner?</summary>
+    bool HatKarte(string ziel) => false;
+    /// <summary>Der Ordner seiner Karte, leer, wenn es keine gibt.</summary>
+    string KarteVon(string ziel) => "";
 
     // ---- Bitten, nur vom Gerüst ----
     /// <summary>

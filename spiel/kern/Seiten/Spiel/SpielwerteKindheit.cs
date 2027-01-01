@@ -201,7 +201,7 @@ public sealed partial class Spielwerte
         if (Lehre is { Plan.Id: "17" }) return StarteLehrtour("17", 1);                  // nach dem leichten Berg gleich zum großen Ziel
         if (!Lehre!.Plan.Bericht) return NachLehre(true); if (_t.Laeuft) Beende(); return Seitennamen.Bericht;
     }
-    public string NachBericht() { if (Lehre is not null) return NachLehre(true); if (Eigen) return EigeneFertig(); NeueTour(); return Seitennamen.Ziel; }
+    public string NachBericht() { if (InKarriere) return NachKarrieretour(); if (Lehre is not null) return NachLehre(true); if (Eigen) return EigeneFertig(); NeueTour(); return Seitennamen.Ziel; }
     /// <summary>Zurück in die Geschichte.</summary>
     private string NachLehre(bool gegangen) { var k = Kind!; if (Lehre is { Plan.Id: "18" } l18) { k.NeueRoute = 2; if (gegangen) k.NeueRouteAusgang = _t.Ergebnis is { Tot: true } ? "tot" : l18.Hat("oben") ? "oben" : "nicht"; } k.NachLehrtour(gegangen); _kern.RaeumeTourAb(); _t = new Tourstand(); _z = new Zustand { Weltsaat = Saat(), Jahr = Weltjahr.Erstes, EndgueltigerTod = false, Teams = { new TeamStand { Leute = new List<int> { k.Spieler } } } }; return Seitennamen.Kindheit; }
     private string Uebersprungen() => NachLehre(false);

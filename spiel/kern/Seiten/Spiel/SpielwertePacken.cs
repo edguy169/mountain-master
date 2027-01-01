@@ -26,7 +26,7 @@ public sealed partial class Spielwerte
     {
         if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; if (_z.Packliste is not null && !_t.Laeuft) { _z.Gepackt.Remove(_z.GepacktFuer); while (_z.Gepackt.Count >= Packstaende) _z.Gepackt.Remove(_z.Gepackt.Keys.First()); _z.Gepackt[_z.GepacktFuer] = Packstand(); } if (!_t.Laeuft && _z.Gepackt.Remove(Packschluessel, out var schon)) { Hole(schon); return; } var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var (p, hoch) = Bedarf(); var liste = _kern.Lagerplaner.Packliste; double ration = _kern.Lagerregeln.RationKg;
         var packs = leute.Select(_ => new List<Packstueck>()).ToList(); var bleibt = new List<Packstueck>(); var gemeinsam = new List<Packstueck>();
-        foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
+        _z.Gepackte = _z.Teams[0].Leute.ToList(); if (InKarriere) PackeEigenes(p, packs, gemeinsam, bleibt); else foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
         {
             double je = z.Kg / z.Menge; bool eigen = z.Modell is not null && liste.Markt.Teil(z.Teil).FuerJeden && z.Menge == n && z.Teil != Teil.Seil;
             if (z.Modell is null) { var x = new Packstueck { Teil = z.Teil, Menge = z.Menge, Kg = z.Kg }; if (MitLagern && z.Teil != Kern.Packliste.Abseilhaken) bleibt.Add(x); else gemeinsam.Add(x); continue; }              // Fixseil und Haken zum Abseilen. Die Haken braucht man für den Rückweg, sie bleiben nie unten (Punkt 32)
@@ -91,7 +91,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Weg ins Basislager und wer dort hinträgt. null, wenn sie kein Basislager haben, es dort keine Tiere gibt oder sie schon oben sind.</summary>
     private (Kern.Karriere.Anmarschauskunft Weg, Kolonne Kolonne)? AufDemAnmarsch()
     {
-        if (_t.Laeuft || !MitLagern || _kern.Karrierewelt is null || _kern.Karriereregeln is not { } r || !r.Berge.Alle.Any(b => b.Id == _z.Berg)) return null; var m = _kern.Marschregeln; var weg = Zielregeln.Von(r).Anmarsch(_z.Berg, _z.Jahr, false, m).Weg;
+        if (_t.Laeuft || !MitLagern || InKarriere || _kern.Karrierewelt is null || _kern.Karriereregeln is not { } r || !r.Berge.Alle.Any(b => b.Id == _z.Berg)) return null; var m = _kern.Marschregeln; var weg = Zielregeln.Von(r).Anmarsch(_z.Berg, _z.Jahr, false, m).Weg;
         return weg.Tier == Tragtier.Keins || weg.Gehtage <= 0 ? null : (weg, m.Kolonne(m.KgJeKopf * _z.Teams[0].Leute.Count, weg.Tier, _z.Tragtiere));
     }
     private JsonObject? Kolonnenseite()
@@ -114,10 +114,10 @@ public sealed partial class Spielwerte
     /// <summary>Aus der Packliste wird, was jeder wirklich dabeihat. Gegessen wird gemeinsam, egal wer das Essen trägt.</summary>
     private List<Spielkern.Rucksack> Gepackt()
     {
-        Packe(); var leute = _z.Teams[0].Leute; var p = _z.Packliste!; double essen = p.SkipLast(1).Sum(x => x.Where(y => y.Teil == Essen).Sum(y => y.Menge)) / leute.Count; var markt = _kern.Lagerplaner.Packliste.Markt;
+        Packe(); var leute = _z.Teams[0].Leute; var p = _z.Packliste!; var besitz = InKarriere ? Besitz() : new(); double essen = p.SkipLast(1).Sum(x => x.Where(y => y.Teil == Essen).Sum(y => y.Menge)) / leute.Count; var markt = _kern.Lagerplaner.Packliste.Markt;
         return leute.Select((nr, i) =>
         {
-            var a = new Ausstattung(); foreach (var x in p[i].Where(x => x.Modell.Length > 0)) a[x.Teil] = new Geraet(markt.Teil(x.Teil).Modelle.First(m => m.Id == x.Modell)) { Gekauft = _z.Jahr };
+            var a = new Ausstattung(); foreach (var x in p[i].Where(x => x.Modell.Length > 0)) a[x.Teil] = EigenesTeil(x, besitz, markt.Teil(x.Teil).Modelle.First(m => m.Id == x.Modell));
             return new Spielkern.Rucksack(nr, a, p[i].Sum(x => x.Kg), essen);
         }).ToList();
     }
