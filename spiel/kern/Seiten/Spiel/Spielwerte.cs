@@ -82,10 +82,10 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
     private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
     private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft ? _kern.Koerper(nummer) : null) : new JsonObject();
-    /// <summary>Ein Wert, wie er am Berg zählt. Senkt ihn das Alter, steht gleich der niedrigere da, bei Fels und Eis nur für steile Wände.</summary>
+    /// <summary>Ein Wert, wie er am Berg zählt. Senkt ihn das Alter, steht gleich der niedrigere da, bei Fels und Eis nur für steile Wände, und nur wenn er so etwas überhaupt klettert.</summary>
     private string Koennenswert(Faehigkeit f, int wert, int alter, IReadOnlyList<Dauerschaden> verschleiss)
     {
-        bool steil = f is Faehigkeit.Fels or Faehigkeit.Eis; double noch = Math.Round(_kern.Koerperregeln.MitAlter(wert, f, alter, verschleiss, 10), 1); if (noch >= wert) return wert.ToString(); string kleiner = Fmt.Zahl(noch, 1);
+        bool steil = f is Faehigkeit.Fels or Faehigkeit.Eis; double noch = Math.Round(_kern.Koerperregeln.MitAlter(wert, f, alter, verschleiss), 1); if (noch >= wert) return wert.ToString(); string kleiner = Fmt.Zahl(noch, 1);
         return steil ? T("seite.talent_wert_steil", ("wert", wert), ("steil", kleiner)) : kleiner;
     }
     /// <summary>Knie und Rücken, leicht oder mittel, in einer Zeile.</summary>

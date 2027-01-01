@@ -7,6 +7,7 @@ from probe_abenteuer import ABENTEUER
 from probe_kindheit import KINDHEIT
 from probe_spieltest import SPIELTEST
 from probe_rettung import RETTUNG
+from probe_alter import ALTER
 from probe_malen import MALEN
 from probe_kleines import KLEINES
 from probe_touren import TOUREN,VORAB,OHNE_MALEN
@@ -297,4 +298,4 @@ def fotos_tour(deutsch,w,h):
     return lauf
 FOTOS_TOUR=[(f'fotos_tour_{"de" if d else "en"}_{w}',fotos_tour(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+KINDHEIT+SPIELTEST+RETTUNG+MALEN+KLEINES+TOUREN
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+KINDHEIT+SPIELTEST+ALTER+RETTUNG+MALEN+KLEINES+TOUREN
