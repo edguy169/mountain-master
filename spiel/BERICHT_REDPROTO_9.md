@@ -37,7 +37,7 @@ Ursache in derselben Datei. Die erste Zeile wird immer oben eingefügt, egal von
 Bild siehe Fund 1.
 
 ### 3. Bericht mit mehreren Zielen zeigt nur das erste (B)
-Startzahl 3 (tour_nose_de) und 12 (exp_everest_de).
+Startzahl 3 (tour_nose_de) und 12 (exp_everest_de), auch mit drei Zielen in der Prüfung des Projekts.
 Zu sehen ist Ziel 1 und darunter nichts, was auf mehr hinweist. Der Kasten zeigt 600 von 1756 Bildpunkten. Bild und Unterschrift links gehören zum letzten Berg.
 Vorschlag: oben eine Zeile je Ziel mit Ausgang, und das Bild passend zum gewählten Ziel.
 
@@ -173,6 +173,35 @@ Kindheit, Wochenplan. Nirgends steht, dass man erst einen Tag verteilen muss.
 Kindheit, erstes Packen.
 
 ![](redproto9/bilder/F27_kasten_verdeckt.jpg)
+
+### 28. Die eigene Figur redet mit sich selbst (B)
+Startzahl 1, The Nose 1968 im Juni mit Lagern und Fixseilen, jeden Tag nur „1 day“ drücken. Am fünften Tag steht da „Not me, you say to Stanislav“. Stanislav ist man selbst. Schon am zweiten Tag heißt es, man lehne ab und sage danach selbst an, wie es weitergeht.
+Erwartet war, dass so ein Satz nur kommt, wenn ein anderer leitet. Gefragt wird man dabei auch nicht, es genügt, den Tag verstreichen zu lassen.
+Ursache in `kern/Leiten/ExpeditionTag.cs`. Das Ablehnen wird gemeldet, ohne zu prüfen, ob der Ablehnende selbst der Leiter ist.
+Wo noch: dieselbe Meldung an drei weiteren Stellen in `ExpeditionLager.cs` und `ExpeditionMorgen.cs` (nur gelesen, Verdacht).
+Nachstellen mit [nachstellen_notme.py](redproto9/nachstellen_notme.py).
+
+![](redproto9/bilder/F28_not_me.jpg)
+
+### 29. „Normal Route: Normal Route“ (C)
+Englisch, Liste der bekannten Routen, zum Beispiel am Cho Oyu. In den Karten heißen 107 von 9079 Routen „Leichtester Weg: Normalweg …“ oder ähnlich.
+Ursache in `kern/Seiten/Spiel/titel.json`. Beide deutschen Wörter werden zu „Normal Route“.
+Vorschlag: das doppelte Wort einmal weglassen.
+
+![](redproto9/bilder/F29_normal_route.jpg)
+
+### 30. Fehlermeldung beim Speichern zeigt Programmtext (C)
+Lässt sich nicht speichern, steht im Fenster „The file '/tmp/…/spielstand' already exists.“ Das ist der rohe Text des Rechners, auch im deutschen Spiel auf Englisch, und er sagt nicht, was man tun kann. Der Fall wurde von der Prüfung des Projekts künstlich hergestellt.
+Ursache in `kern/Seiten/SpielkernSeiten.cs` und `kern/Spielstand/SpielkernStaende.cs`, die Meldung des Rechners wird eingesetzt.
+Vorschlag: ein eigener Satz, zum Beispiel ob der Ordner schreibgeschützt oder voll ist.
+
+![](redproto9/bilder/F31_speichern_meldung.jpg)
+
+### 31. „Fehlt in den Rucksäcken“ sagt nicht, bei wem (C)
+Legt man die Steigklemmen eines Partners ins Basislager, steht nur „Steigklemmen. Damit steigt ihr an den Fixseilen hinauf.“ Man selbst hat welche, also muss man die Karten durchsehen.
+Vorschlag: den Namen mit nennen.
+
+![](redproto9/bilder/F32_fehlt_wem.jpg)
 
 ## Nur mit künstlichem Fall gesehen, nicht gewertet
 
