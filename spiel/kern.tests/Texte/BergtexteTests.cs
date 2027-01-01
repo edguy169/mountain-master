@@ -75,6 +75,9 @@ public static class BergtexteTests
         Leer(fehler, "Zu wenig Fassungen");
     }
 
+    /// <summary>Was jede Gruppe im Normalfall dabeihat. Sätze, die davon reden, fallen nur ohne dieses Teil weg (FIX-13, Fund 100).</summary>
+    private static readonly string[] Ueblich = { "seil", "zelt", "handschuhe", "kocher" };
+
     /// <summary>Egal wo, wann und bei welchem Wetter etwas passiert: Es gibt immer genug Fassungen, die dann stimmen.</summary>
     [Pruefung]
     public static void In_jeder_Lage_passen_genug_Fassungen()
@@ -90,7 +93,7 @@ public static class BergtexteTests
                             for (int i = 0; i < 6; i++)
                             {
                                 // Ohne Höhe, Eigenschaften und alles, was nicht jedes Ereignis mitbringt: das ist der ärmste Fall
-                                int zahl = i / 2 + 1; var lage = new Berglage(p, g, new[] { w }, z, Allein: zahl == 1, Richtung: (i & 1) == 0 ? "auf" : "ab") { Zahl = zahl };
+                                int zahl = i / 2 + 1; var lage = new Berglage(p, g, new[] { w }, z, Allein: zahl == 1, Richtung: (i & 1) == 0 ? "auf" : "ab") { Zahl = zahl, Mit = Ueblich };
                                 int n = Berg.Passende(e.Kennung, lage).Count, soll = e.Nach is not null ? 1 : e.Haeufig ? 4 : 2;
                                 if (n < soll) fehler.Add($"{e.Kennung} {p} {(zahl == 1 ? "allein" : zahl == 2 ? "zu zweit" : "zu dritt")}, {lage.Richtung}: {n}");
                             }
@@ -134,7 +137,7 @@ public static class BergtexteTests
         foreach (string[] w in new[] { new[] { "klar", "gut" }, new[] { "klar", "gut", "frost" }, new[] { "trueb", "gut" }, new[] { "trueb", "gut", "wind", "frost", "kalt" }, new[] { "trueb", "sturm", "kalt" }, new[] { "schneefall", "frost" }, new[] { "regen" }, new[] { "nebel" }, new[] { "gewitter", "regen" } })
             foreach (string z in new[] { "nacht" }.Concat(hell)) foreach (bool schnee in new[] { true, false }) foreach (string r in new[] { "auf", "ab" }) foreach (string k in kennungen) foreach (string? p in Personen(L.Value[k]))
             {
-                var lage = new Berglage(p, null, w, z, null, false, 1970, 3000, r, schnee) { Zahl = 2 }; int n = Berg.Passende(k, lage).Count; if (n < 2 && k != "berg.umkehrzeit") falsch.Add($"{k} {p} {string.Join(" und ", w)}, {z}: nur {n}");
+                var lage = new Berglage(p, null, w, z, null, false, 1970, 3000, r, schnee) { Zahl = 2, Mit = Ueblich }; int n = Berg.Passende(k, lage).Count; if (n < 2 && k != "berg.umkehrzeit") falsch.Add($"{k} {p} {string.Join(" und ", w)}, {z}: nur {n}");
                 foreach (var f in Berg.Passende(k, lage with { Eigenschaften = alle, Zahl = 3 })) foreach (var (wort, stimmt) in regeln) if (Regex.IsMatch(Satz(f), wort, RegexOptions.IgnoreCase)) { getroffen.Add(wort); if (!stimmt(lage)) falsch.Add($"{f.Schluessel} bei {string.Join(" und ", w)}, {z}, {(schnee ? "Schnee" : "kein Schnee")}: {Satz(f)}"); }
             }
         Leer(falsch, "Sätze passen nicht zur Lage"); Ist.Gleich(regeln.Length, getroffen.Count, "jede Regel trifft mindestens einen Satz");
@@ -149,7 +152,7 @@ public static class BergtexteTests
             foreach (string? p in Personen(L.Value[kennung]))
                 foreach (string w in werte)
                 {
-                    int n = Berg.Passende(kennung, lage(w) with { Person = p }).Count;
+                    int n = Berg.Passende(kennung, lage(w) with { Person = p, Mit = Ueblich, Zahl = 2, Allein = false, Zeit = "morgen" }).Count;
                     if (n < soll) fehler.Add($"{kennung} {p} {w}: {n}");
                 }
         }
@@ -202,7 +205,7 @@ public static class BergtexteTests
         {
             ["gelaende"] = Bausteine().ToHashSet(), ["boden"] = Worte("boden"), ["wetter"] = Worte("wetter"), ["zeit"] = Worte("zeit"), ["leute"] = Worte("leute"), ["richtung"] = Worte("richtung"),
             ["schnee"] = Worte("schnee"), ["hilfe"] = Worte("hilfe"), ["eigenschaft"] = Hinter("kletterer.eig_").ToHashSet(), ["zustand"] = Hinter("koerper.zustand_").Concat(new[] { "verbunden", "geschient" }).ToHashSet(),
-            ["ursache"] = Hinter("koerper.tod_").ToHashSet(), ["unterkunft"] = Hinter("lager.unterkunft_").ToHashSet(), ["teil"] = Teile().Concat(new[] { "hammer", "handschuh", "brille" }).ToHashSet(), ["stelle"] = Stellen(),
+            ["ursache"] = Hinter("koerper.tod_").ToHashSet(), ["unterkunft"] = Hinter("lager.unterkunft_").ToHashSet(), ["teil"] = Teile().Concat(new[] { "hammer", "handschuh", "brille" }).ToHashSet(), ["stelle"] = Stellen(), ["mit"] = new() { "seil", "zelt", "schlitten", "handschuhe", "kocher", "geschlafen", "raeuber_gestern" },
         };
         Leer(Bergtexte.Bedingungen.Where(w => !b.TryGetProperty(w, out _)), "Bedingungen, die in daten/ereignisliste.json nicht erklärt sind");
         var fehler = new List<string>();

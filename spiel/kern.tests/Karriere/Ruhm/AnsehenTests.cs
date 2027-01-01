@@ -117,7 +117,7 @@ public static class AnsehenTests
     [Pruefung]
     public static void Speichern_und_Laden_aendert_nichts()
     {
-        var p = Ruhmprobe.Neu(); var l = p.Leute(4); p.Tour(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, l[..2], Ruhmprobe.Oben()); p.Tour(Ruhmprobe.K2, "", l, Ruhmprobe.Oben(new DateOnly(1964, 7, 1), wer: l[1..3]), Fahrtart.Expedition, 60, new DateOnly(1964, 6, 1));
+        var p = Ruhmprobe.Neu(); var l = p.Leute(12)[8..]; p.Tour(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, l[..2], Ruhmprobe.Oben()); p.Tour(Ruhmprobe.K2, "", l, Ruhmprobe.Oben(new DateOnly(1964, 7, 1), wer: l[1..3]), Fahrtart.Expedition, 60, new DateOnly(1964, 6, 1));
         string vorher = Weltprobe.Stand(p.K); p.Lade(); Ist.Gleich(vorher, Weltprobe.Stand(p.K), "derselbe Stand"); var z = p.Leute(2); p.Tour(Ruhmprobe.K2, "", z, Ruhmprobe.Oben(), Fahrtart.Expedition, 60); string geladen = Weltprobe.Stand(p.K);
         var q = Ruhmprobe.Neu(); q.Tour(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, l[..2], Ruhmprobe.Oben()); q.Tour(Ruhmprobe.K2, "", l, Ruhmprobe.Oben(new DateOnly(1964, 7, 1), wer: l[1..3]), Fahrtart.Expedition, 60, new DateOnly(1964, 6, 1)); q.Tour(Ruhmprobe.K2, "", z, Ruhmprobe.Oben(), Fahrtart.Expedition, 60); Ist.Gleich(Weltprobe.Stand(q.K), geladen, "es geht genauso weiter");
     }

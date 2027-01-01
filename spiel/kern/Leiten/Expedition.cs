@@ -267,7 +267,7 @@ public sealed partial class Expedition
         if (Fragt is not null) return Da.Select(t => t.Wo > 0 ? new Tagesauftrag(t.Nummer, Tagwerk.Hinunter, t.Wo, 0, 1) : new Tagesauftrag(t.Nummer, Tagwerk.Ruhen, 0, 0)).ToList();
         if (SelbstEinteilen && Chef.M.Spieler) return NurAngeordnet();
         bool schlecht = Berg.Wetter(Heute) != Phase.Gut && Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] != Phase.Gut;
-        var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Leute.Count < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
+        var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Da.Count() < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
         bool Frei(Expeditionsteilnehmer t) => t.Da && !r.ContainsKey(t.Nummer);
         // 1. Kranke, Verletzte und wer nicht mehr mitmacht. Wer auf Erkundung ist, ist nicht da
         var unten = Unten(); bool schautErst = SchautErst(unten); foreach (var t in Da) if (t.Erkundet is not null) Gib(t, Tagwerk.Erkunden, 0);
@@ -341,7 +341,7 @@ public sealed partial class Expedition
         // Alle anderen haben frei
         foreach (var t in Da.Where(Frei).ToArray()) r[t.Nummer] = Freizeit(t, ref kaputt);
         // Niemand geht am Berg allein (P309), außer gesund bei gutem Wetter auf dem bekannten Weg mit seinen Seilen
-        if (Berg.Wetter(Heute) != Phase.Gut && Leute.Count > 1) foreach (var a in r.Values.Where(a => a.Von != a.Nach && Von(a.Wer).M.Koerper.Hoehenkrankheit < 46 && !Schwer(Von(a.Wer)) && Lager[a.Von].Rationen >= Da.Count(x => x.Wo == a.Von)).ToArray()) if (!r.Values.Any(o => o.Wer != a.Wer && o.Von != o.Nach && Math.Min(o.Von, o.Nach) <= Math.Min(a.Von, a.Nach) && Math.Max(o.Von, o.Nach) >= Math.Max(a.Von, a.Nach))) r[a.Wer] = a with { Was = Tagwerk.Ruhen, Nach = a.Von, Gruppe = 0 };
+        if (Berg.Wetter(Heute) != Phase.Gut && Da.Count() > 1) foreach (var a in r.Values.Where(a => a.Von != a.Nach && Von(a.Wer).M.Koerper.Hoehenkrankheit < 46 && !Schwer(Von(a.Wer)) && Lager[a.Von].Rationen >= Da.Count(x => x.Wo == a.Von)).ToArray()) if (!r.Values.Any(o => o.Wer != a.Wer && o.Von != o.Nach && Math.Min(o.Von, o.Nach) <= Math.Min(a.Von, a.Nach) && Math.Max(o.Von, o.Nach) >= Math.Max(a.Von, a.Nach))) r[a.Wer] = a with { Was = Tagwerk.Ruhen, Nach = a.Von, Gruppe = 0 };
         NichtFestsitzen(r); return r.Values.OrderBy(a => a.Gruppe).ThenBy(a => a.Wer).ToArray();
 
         // An einem Tag so weit hinauf, wie es Lager mit freien Betten gibt und sein Tag reicht
@@ -406,7 +406,7 @@ public sealed partial class Expedition
     /// <summary>Große Teams ruhen gemeinsam, nach zehn Arbeitstagen und bevor es in den steilen Teil geht.</summary>
     private bool GemeinsameRuhe()
     {
-        var (nach10, steil) = P.Aufbau.Gemeinsam(Jahr, Leute.Count); if (nach10 > 0 && _arbeitstage % (10 + nach10) >= 10) return true;
+        var (nach10, steil) = P.Aufbau.Gemeinsam(Jahr, Da.Count()); if (nach10 > 0 && _arbeitstage % (10 + nach10) >= 10) return true;
         return steil > 0 && !_ruhteVorDemSteilen && NaechstesLager > Plan.Gross + 1 && NaechstesLager <= Letztes && Kg(Fehlt(Plan.Gross + 1)) <= .1 * Plan.Bedarf.Skip(Plan.Gross).Sum(b => b.Kg);
     }
 
@@ -430,7 +430,7 @@ public sealed partial class Expedition
     /// <summary>Rechnet einen Tag und den Morgen danach. Ohne Aufträge gilt der Vorschlag.</summary>
     public void Tag(IReadOnlyList<Tagesauftrag>? auftraege = null)
     {
-        if (Stand != Expeditionsstand.Laeuft) return; if (Bebenfrage is not null) NachBeben(Bebenantwort.Weiter); if (MitmachFrage is { } mit) { AntworteMitmachen(mit.Rat); if (Stand != Expeditionsstand.Laeuft) return; } bool pause = TagNr < _pauseBis || GemeinsameRuhe(); if (GemeinsameRuhe() && P.Aufbau.Gemeinsam(Jahr, Leute.Count) is var (n10, st) && !(n10 > 0 && _arbeitstage % (10 + n10) >= 10)) { _ruhteVorDemSteilen = true; _pauseBis = TagNr + st; }
+        if (Stand != Expeditionsstand.Laeuft) return; if (Bebenfrage is not null) NachBeben(Bebenantwort.Weiter); if (MitmachFrage is { } mit) { AntworteMitmachen(mit.Rat); if (Stand != Expeditionsstand.Laeuft) return; } bool pause = TagNr < _pauseBis || GemeinsameRuhe(); if (GemeinsameRuhe() && P.Aufbau.Gemeinsam(Jahr, Da.Count()) is var (n10, st) && !(n10 > 0 && _arbeitstage % (10 + n10) >= 10)) { _ruhteVorDemSteilen = true; _pauseBis = TagNr + st; }
         HoltNach(6); Folgen.Clear(); var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); if (ZiehtAb) foreach (var a in Abzug()) if (!heute.TryGetValue(a.Wer, out var er) || er.Nach > er.Von || er.Was == Tagwerk.Gipfelgang) heute[a.Wer] = a;          // beim Abzug geht keiner mehr hinauf
         int null_ = 0; foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = SelbstEinteilen ? Freizeit(t, ref null_) : new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo); SagtAn(heute); MerkeRat(heute); var morgens = Da.ToDictionary(t => t.Nummer, t => t.Wo);
         foreach (var t in Da) { t.Heute = heute[t.Nummer].Was; t.Unterwegs = 0; if (t.Wo <= Plan.Gross) t.ObenHintereinander = 0; if (t.Pause > 0) t.Pause--; if (t.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei) && !heute[t.Nummer].Frei) t.Mitgearbeitet++; }
@@ -440,7 +440,7 @@ public sealed partial class Expedition
         // Erst wer hinuntergeht, damit oben Betten frei werden, dann von oben nach unten
         foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());
         Sturmnacht = null; AufEigeneFaust(heute); Abend(heute); Bebt(morgens); Zelte(morgens); NachtDraussen(); OhneMeldung(); Melden(morgens); if (Berg.Wetter(Heute.AddDays(1)) != Phase.Sturm) _sturmAntwort = null;
-        if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Leute.Count).Nach10 > 0) _arbeitstage++;
+        if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Da.Count()).Nach10 > 0) _arbeitstage++;
         Heute = Heute.AddDays(1); Morgen(); MerkeAusgang();
     }
 }

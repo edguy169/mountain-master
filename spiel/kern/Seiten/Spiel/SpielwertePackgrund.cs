@@ -12,6 +12,11 @@ public sealed partial class Spielwerte
         if (teil == Essen) return T("seite.pack_wofuer_essen"); string? grund = _z.GepacktFuer.Length == 0 && !_t.Laeuft ? null : Bedarf().Liste[teil]?.Grund; return grund is null || !grund.StartsWith(Grundanfang, StringComparison.Ordinal) ? T("seite.pack_wofuer_nichts") : T("seite.pack_wofuer_" + grund[Grundanfang.Length..]);
     }
     /// <summary>Was die eigene Figur für nötig hält und was jetzt in keinem Rucksack mehr ist. Was für alle Fälle dabei war, zählt nicht.</summary>
+    /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>
+    private string Bereitsatz(Entscheiden.Berggruppe g)
+    {
+        string uhr = Fmt.Uhr(g.Jetzt.Hour); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); return fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr));
+    }
     private JsonArray Fehlendes()
     {
         var (p, _) = Bedarf(); var packs = _z.Packliste!; var l = new List<JsonNode?>(); JsonObject Z(string name, string grund) => new() { ["name"] = name, ["grund"] = grund };
@@ -21,7 +26,7 @@ public sealed partial class Spielwerte
             string name = Teilname(new Packstueck { Teil = z.Teil, Modell = z.Modell?.Id ?? "", Menge = z.Menge - da }); bool heim = z.Teil == Kern.Packliste.Abseilhaken || z.Teil == Teil.Seil && (z.Grund == "lager.grund_seil_abseilen" || p.Zeilen.Any(y => y.Teil == Kern.Packliste.Abseilhaken));
             l.Add(Z(z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name, heim ? T("seite.warnung_rueckweg") : Wofuer(z.Teil)));
         }
-        if (!MitLagern) { double soll = (p.Naechte + 1) * _z.Teams[0].Leute.Count, da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (da < soll - .01) l.Add(Z(Teilname(new Packstueck { Teil = Essen, Menge = soll - da }), Wofuer(Essen))); }
+        if (!MitLagern) { double soll = Esstage(_z.Teams[0].Leute.Select(K).ToArray(), p) * _z.Teams[0].Leute.Count, da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (da < soll - .01) l.Add(Z(Teilname(new Packstueck { Teil = Essen, Menge = soll - da }), Wofuer(Essen))); }
         return Liste(l);
     }
 
@@ -45,9 +50,10 @@ public sealed partial class Spielwerte
         }));
     }
     private IReadOnlyList<(string? Name, Lagerbedarf Bedarf)> _lager = Array.Empty<(string?, Lagerbedarf)>(); private string? _lagerFuer;
-    /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Hochträger kommen erst mit dem Losgehen dazu, gerechnet wird ohne sie.</summary>
+    /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Für die Hochträger, die erst mit dem Losgehen angeheuert werden, stehen so lange andere da, sonst käme ein anderer Plan heraus als auf der Karte (FIX-13, Fund 93).</summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {
-        var leute = Gepackt().Select(p => _kern.MitgliedMit(p, false)).ToList(); return _kern.PlaneExpedition(leute[0].Nummer, leute, new HashSet<int>(), _kern.Ansicht.LinieAus(Planlinie), Anfang, _z.Flaschen);
+        var leute = Gepackt().Select(p => _kern.MitgliedMit(p, false)).ToList(); var linie = _kern.Ansicht.LinieAus(Planlinie); if (_z.Hochtraeger <= 0 || !MitTraegern) return _kern.PlaneExpedition(leute[0].Nummer, leute, new HashSet<int>(), linie, Anfang, _z.Flaschen);
+        var wurf = _kern.Wuerfel.Zustand; try { var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), _kern.Gelaende!.Z[linie.Start], Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel) ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)); leute.AddRange(ht); return _kern.PlaneExpedition(leute[0].Nummer, leute, ht.Select(h => h.Nummer).ToHashSet(), linie, Anfang, _z.Flaschen); } finally { _kern.EntlasseHochtraeger(); _kern.Wuerfel.SetzeZustand(wurf); }
     }
 }

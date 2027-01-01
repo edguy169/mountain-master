@@ -218,7 +218,7 @@ public sealed partial class Spielwerte
         if (RueckwegFehlt()) l.Add(new(T("seite.warnung_rueckweg"), (T("seite.warnung_rueckweg_packen"), () => Seitennamen.Packliste)));
         if (_t.OhneRoute) { if (Gruppe is not null) l.Add(ErstAnsehen()); return l; }
         if (Ex is null && _t.Zurueck) l.Add(new(T("seite.zurueck_titel"), Weitermachen(true).ToArray()));
-        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) }); return l; }
+        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(Bereitsatz(g), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) + (_kern.Bergtour is { } bt && bt.KannSpaehen(g) == Spaehgrund.NichtsNeues ? " " + T(Leitentexte.Schluessel(Lagergrund.NichtsNeues)) : "") }); return l; }
         if (x.Fragt is { } stand)
         {
             var wahl = new List<(string, Func<string>)>();
@@ -377,7 +377,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["leute"] = Liste(leute.Select(l => { var z = Zustand(l.M.Koerper); return new JsonObject { ["id"] = l.Nummer.ToString(), ["name"] = l.M.Wer.Vorname, ["zustand"] = (string)z["art"]! == "ok" ? "" : (string)z["text"]!, ["an"] = _t.MorgenLeute.Contains(l.Nummer), ["gesicht"] = Gesicht(l.Nummer) }; })),
-            ["am_berg"] = Liste(berg.Select(a => Z(a.Was, a.Nach, a.Stunden))), ["im_lager"] = Liste(lager.Select(t => Z(t, wer.Wo, 0))), ["lager"] = T("seite.spiel_im_lager", ("lager", wer.Wo == 0 ? ImSatz(Lagername(0)) : Lagername(wer.Wo))), ["ruhig"] = _t.MorgenRuhig,
+            ["am_berg"] = Liste(berg.Select(a => Z(a.Was, a.Nach, a.Stunden))), ["im_lager"] = Liste(Leiten.Expedition.Lagerliste.Select(t => { var z = Z(t, wer.Wo, 0); var g = Ex!.KannHeute(wer.Nummer, t); z["grund"] = g == Lagergrund.Geht ? "" : T(Leitentexte.Schluessel(g)); return z; }).OrderBy(z => ((string)z["grund"]!).Length == 0 ? 0 : 1)), ["lager"] = T("seite.spiel_im_lager", ("lager", wer.Wo == 0 ? ImSatz(Lagername(0)) : Lagername(wer.Wo))), ["ruhig"] = _t.MorgenRuhig,
         };
     }
     public void MorgenPerson(string id) { if (!int.TryParse(id, out int n) || Morgengruppe.All(l => l.Nummer != n) || Ex!.Leiter != _t.Ich && n != _t.Ich) return; if (!_t.MorgenLeute.Remove(n)) _t.MorgenLeute.Add(n); if (_t.MorgenLeute.Count == 0) _t.MorgenLeute.Add(n); }      // einer muss gewählt sein
@@ -410,7 +410,7 @@ public sealed partial class Spielwerte
     {
         JsonObject Z(string id, string name, string wert, bool aendern, IEnumerable<int>? leute = null) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["gesichter"] = leute is null ? new JsonArray() : Liste(leute.Take(8).Select(n => (JsonNode?)Gesicht(n))), ["aendern"] = aendern };
         var z = new List<JsonNode?> { Z("route", "seite.ziel_route", _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielname, KannUmplanen || KannWechseln), Z("stil", "seite.ziel_stil", Stilzeile, false), Z("wer", "seite.spiel_plan_wer", string.Join(", ", _t.Leute.Select(n => K(n).Vorname)), false, _t.Leute), Z("ausruestung", "seite.spiel_plan_ausruestung", T("seite.packliste_rucksaecke"), true) };
-        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes == 0 ? "0" : x.Letztes + ": " + string.Join(", ", Enumerable.Range(1, x.Letztes).Select(i => Fmt.Meter(Math.Round(x.Lager[i].Hoehe / 10) * 10))), LagerAenderbar));
+        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes == 0 ? "0" : x.Letztes + ": " + string.Join(", ", Enumerable.Range(1, x.Letztes).Select(i => Fmt.Meter(Math.Round(x.Lager[i].Hoehe / 10) * 10))) + Zeltsatz(x), LagerAenderbar));
             var runden = x.Anpassungshoehen.ToList(); string hoehen = runden.Count == 0 ? T("seite.plan_anpassung_keine") : string.Join(", ", runden.Select(h => Fmt.Meter(Math.Round(h / 10) * 10)));
             if (x.Rundenwunsch is { } rw) hoehen = rw == 0 || runden.Count == 0 ? T("seite.plan_anpassung_nur_noetig") : T("seite.plan_anpassung_runden", ("zahl", rw), ("hoehen", string.Join(", ", Enumerable.Range(0, rw).Select(i => Fmt.Meter(Math.Round(runden[Math.Min(i, runden.Count - 1)] / 10) * 10)))));
             z.Add(Z("anpassung", "seite.plan_anpassung", hoehen, x.Letztes > 0 && x.Leiter == _t.Ich && x.Chef.M.Spieler));
@@ -427,7 +427,7 @@ public sealed partial class Spielwerte
     public bool FrageOffen => _t.Frage.Length > 0;
     public JsonObject Frage()
     {
-        JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage is KeineLager or KeineLagerHier) return Bau(T(_kern.KeinPlan switch { Planhindernis.ZuGefaehrlich => "seite.spiel_keine_lager_gefahr", Planhindernis.ZuWeit => "seite.spiel_keine_lager_weit", _ => "seite.spiel_keine_lager" }), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
         if (_t.Frage == Bergwahl) return Bau(T("seite.los_frage"), Bergantworten());
         if (_t.Frage == Routenwahl) return Bau(T("seite.los_welche_route"), Routenantworten());
         if (_t.Frage == Mitreden) return Bau(_t.Gruppenfrage, Mitredeantworten());

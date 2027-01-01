@@ -56,7 +56,7 @@ public sealed class MorgenSeite : WerteSeite
     public MorgenSeite(Spielkern kern) : base(kern, Seitennamen.Morgen, "Wer macht heute was (P309)",
         new Angabe("leute", Typ.Liste, "alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht"),
         new Angabe("am_berg", Typ.Liste, "Aufgaben am Berg, je id, name, an, warnung und zeit"),
-        new Angabe("im_lager", Typ.Liste, "Aufgaben im Lager, ebenso"),
+        new Angabe("im_lager", Typ.Liste, "Aufgaben im Lager, ebenso, dazu grund (warum das heute nicht geht, leer, wenn es geht)"),
         new Angabe("lager", Typ.Text, "Überschrift der zweiten Spalte"),
         new Angabe("ruhig", Typ.Wahrheit, "gilt gleich für alle ruhigen Tage"))
     {

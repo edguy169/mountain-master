@@ -17,7 +17,7 @@ public static class ExpeditionssucheTests
         var k = EverestKarte.Kern() ?? throw new PruefungFaelltAus("die Karte massiv_01_everest liegt nicht daneben (mountain-master-maps)"); var (x, _, _) = EverestKarte.Beginne(k, nr, 12, 12, schlecht ? 5 : 8, spieler: true); if (leiter) Wand.Setze(x, "Leiter", x.Leute.First(l => l.M.Spieler).Nummer);
         for (int i = 0; i < 30 && x.Stand == Expeditionsstand.Laeuft && x.Da.Count(l => l.Wo is 1 or 2 && !l.M.Spieler) < 8; i++) k.RechneTag();
         for (int i = 0; i < 25 && x.Stand == Expeditionsstand.Laeuft && (schlecht ? x.Berg.Wetter(x.Heute) != Phase.Sturm : x.Berg.Wetter(x.Heute) != Phase.Gut); i++) k.RechneTag();
-        Wand.Setze(x.Leute.First(l => l.M.Spieler), "Wo", 1); var weg = x.Da.Where(l => l.Wo >= 1 && !l.M.Spieler && l.Nummer != x.Leiter).OrderByDescending(l => l.Wo).Take(2).ToArray(); if (weg.Length < 2) { k.Dispose(); return (k, x, weg); }
+        var sp = x.Leute.First(l => l.M.Spieler); Wand.Setze(sp, "Wo", 1); if (sp.Hoechstes.Hoehe < x.Lager[1].Hoehe) Wand.Setze(sp, "Hoechstes", (x.Lager[1].Hoehe, x.Lager[1].Feld)); var weg = x.Da.Where(l => l.Wo >= 1 && !l.M.Spieler && l.Nummer != x.Leiter).OrderByDescending(l => l.Wo).Take(2).ToArray(); if (weg.Length < 2) { k.Dispose(); return (k, x, weg); }
         foreach (var l in weg) { k.Koerperregeln.Verletze(l.M.Koerper, Zustandsart.Beinbruch, wie); if (alleTot) typeof(Koerperregeln).GetMethod("Stirbt", System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic)!.Invoke(null, new object?[] { l.M.Koerper, Todesursache.Kaelte, null }); Wand.Setze(l, "Vermisst", new Vermisst(1, x.TagNr - 1)); } return (k, x, weg);
     }
     private static string Text(Spielkern k) => JsonSerializer.Serialize(k.Speicherstand());

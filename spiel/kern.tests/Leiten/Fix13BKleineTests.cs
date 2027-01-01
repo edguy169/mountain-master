@@ -73,4 +73,17 @@ public static class Fix13BKleineTests
         }
         Console.WriteLine($"       {stuerme} Stürme, {fragen} Fragen, {naechte} Nächte mit Bericht"); Ist.Wahr(fragen > 0 && naechte > 0, "beides kommt vor");
     }
+
+    /// <summary>Nachtrag: Trifft eine Lawine Leute, die der Spieler nicht begleitet, merkt sich das Spiel, wen und wer vorn ging.</summary>
+    [Pruefung]
+    public static void Lawinen_ohne_den_Spieler()
+    {
+        if (Ort.Karte("massiv_11_annapurna") is not { } p) throw new PruefungFaelltAus("die Karte ist hier nicht da"); using var k = KletterHilfe.Neu(1); Ist.Wahr(k.Betrete(p).Ok, "Karte"); string route = k.Gelaende!.Routen.First(r => r.Id.Contains("1950", StringComparison.Ordinal)).Id; int lawinen = 0, tote = 0, gemerkt = 0; for (int nr = 0; nr < 40 && lawinen < 3; nr++)
+        {
+            var (e, _, _) = EverestKarte.Beginne(k, nr, 12, 20, 6, 1970, route: route); int ab = k.Berglawinen.Count; while (e.Stand == Expeditionsstand.Laeuft) k.RechneTag(); var neu = k.Berglawinen.Skip(ab).ToArray(); lawinen += neu.Length;
+            foreach (var l in neu) { Ist.Wahr(l.Was.Erfasst.Length > 0 && l.Was.Vorn > 0, "wen sie traf und wer vorn ging"); Ist.Wahr(l.Was.Erfasst.Intersect(l.Was.Daneben).Count() == 0, "keiner ist beides"); Ist.Wahr(l.Tag >= e.Beginn && l.Tag <= e.Heute, "an welchem Tag"); }
+            foreach (var x in e.Leute.Where(x => x.M.Koerper.Ursache == Todesursache.Lawine && x.Unfallort is not null)) { tote++; if (neu.Any(l => l.Was.Erfasst.Contains(x.Nummer))) gemerkt++; }
+        }
+        Console.WriteLine($"       {lawinen} Lawinen, {tote} Tote darin, {gemerkt} davon im Hergang"); Ist.Wahr(lawinen > 0, "es gab welche"); Ist.Wahr(gemerkt >= tote, "jeder Tote steht im Hergang");
+    }
 }

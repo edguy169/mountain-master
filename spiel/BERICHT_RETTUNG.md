@@ -57,6 +57,7 @@ Alle Unterschiede bei den Toten liegen im Zufall. An der Nose sind es aber 20 st
 
 - Nach einem Absturz durch eine kleine Lawine oder ein Beben wäre das Spiel am Bericht abgestürzt, weil die Texte fehlten.
 - Lag jemand unter dem Schnee, stand auf der Seite „ausgeruht“ und ein Satz, der nicht passte. Jetzt steht dort, wo er liegt.
+- Lud man einen Spielstand, während alle bei einem Verletzten waren und sich die Karte inzwischen geändert hatte, ließ er sich nicht öffnen.
 - Bei der Hilfe stand als Dauer „bis unten“, obwohl es zum Verletzten ging.
 
 ## Fragen, mein Vorschlag ist jeweils eingebaut
@@ -84,3 +85,13 @@ Alle neuen Zahlen stehen in `ZAHLEN_OFFEN.md`.
 
 ## Prüfungen
 
+Ein Gesamtlauf, 1.280 Prüfungen grün. Die roten habe ich danach einzeln wiederholt:
+
+| Prüfung | Was es war |
+|---|---|
+| Zufällige Klicks auf allen Seiten, zwei Prüfungen | Echter Fehler: „Einsatz abbrechen“ ohne laufenden Einsatz brachte eine Fehlermeldung. Behoben, beide grün |
+| Sauerstoff abgeben, Überspringen | Die Prüfungen kannten die neue Frage nach dem Versorgen und die Gefahr unterwegs noch nicht. Angepasst, grün |
+| Vier Prüfungen mit Zeitgrenze | Der Rechner war ausgelastet, allein laufen sie in der Zeit |
+| Vereine und Staaten | War schon vor meinen Änderungen genauso rot, steht für den World Mode in `BRUECKE.md` |
+| Zufällige Klicks in der Kindheit | Auf diesem Rechner fehlen Karten einiger Heimatregionen, deshalb wird zu selten geladen |
+| Welt nach fünfzig Jahren | **Noch rot, zweimal.** Verglichen werden zwei Wochen 2013 mit zwei Wochen 1963. 2013 dauern sie jetzt 1,0 Sekunden, vor RETTUNG 0,95. Der Anfang schwankt von Lauf zu Lauf zwischen 0,3 und 0,9 Sekunden, und wenn er schnell ist, wird die Prüfung rot. Mit dem Stand vor RETTUNG war sie einmal grün. Der ganze Lauf dauert 8 % länger. Ich halte es für die schwankende Messung, sicher ist es nicht |

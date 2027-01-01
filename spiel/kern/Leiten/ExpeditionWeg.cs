@@ -67,7 +67,7 @@ public sealed partial class Expedition
     {
         double soll = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen)); if (!plan.Flaschen) return soll; double bisLager = 0, zumGipfel = 0; int naechte = 0; int n = plan.Hoehen.Length;
         for (int i = 0; i <= n; i++) { double hoch = i < n ? plan.Hoehen[i] : Gipfelhoehe; if (hoch <= Basislager.FlascheAb) continue; double h = Berg.Etappe(i, Heute, true).Stunden; if (i < n) { bisLager += h; naechte++; } else zumGipfel = h; }
-        int gipfel = Leute.Count >= Expeditionsplaner.FlaschenFuerAlle ? Leute.Count(x => !x.Hochtraeger) : plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen), helfer = Leute.Count >= 8 ? 2 * Math.Max(1, plan.Gipfelgruppen) : 0; var leute = Enumerable.Repeat((bisLager + zumGipfel, (double)naechte), gipfel).Concat(Enumerable.Repeat((bisLager, (double)naechte), helfer));
+        int gipfel = Leute.Count >= Expeditionsplaner.FlaschenFuerAlle ? Leute.Count(x => !x.Hochtraeger) : plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen), helfer = Da.Count() >= 8 ? 2 * Math.Max(1, plan.Gipfelgruppen) : 0; var leute = Enumerable.Repeat((bisLager + zumGipfel, (double)naechte), gipfel).Concat(Enumerable.Repeat((bisLager, (double)naechte), helfer));
         return Math.Max(soll, L.Flaschen(Reserve, leute) + Math.Ceiling(weg * (1 + Reserve)));
     }
 

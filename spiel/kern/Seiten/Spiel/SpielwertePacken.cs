@@ -38,12 +38,13 @@ public sealed partial class Spielwerte
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
         packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
     }
-    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); return _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); }
+    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei); _esstageFuer = Packschluessel; return _esstage; }
+    private int _esstage; private string? _esstageFuer;
     /// <summary>Was die eigene Figur für diese Linie, dieses Team und diese Zeit für nötig hält, und wie hoch es hinaufgeht.</summary>
     private (Packergebnis Liste, double Hoch) Bedarf()
     {
         if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
-        Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => (_kern.MitAlter(k, Faehigkeit.Fels, Anfang), _kern.MitAlter(k, Faehigkeit.Eis, Anfang))).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte, leitern: leitern);
+        Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => (_kern.MitAlter(k, Faehigkeit.Fels, Anfang), _kern.MitAlter(k, Faehigkeit.Eis, Anfang))).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: MitLagern ? _z.Hochtraeger : 0, naechteMindestens: Kindernaechte, leitern: leitern);
         var p = Liste(false); _leicht = false; if (AufZeit && Leicht(p, auf, ab) is { } leicht) (p, _leicht) = (leicht, true); else if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
         _bedarfFuer = Packschluessel; return (_bedarf = (p, hoch)).Value;
     }

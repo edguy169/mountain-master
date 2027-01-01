@@ -112,7 +112,7 @@ public sealed partial class Spielwerte
     private List<Ding>? Eigendinge()
     {
         if (!Eigen || Gruppe is not { } g) return null; bool schule = !Ferien && Tourtag.DayNumber - _t.Beginn.DayNumber + _z.Naechte + 1 > Zeittage; string nein = schule ? "zeit" : Verbot(); (string, Func<string>) warten = (T(Untentexte[Warten]), () => TuUnten(Warten)), heim = (T("karriere_kindheit.eigene_heim"), () => { EigeneZu(); return Seitennamen.Kindheit; });
-        if (nein.Length > 0) return new() { new(T("karriere_kindheit.verbot_" + nein, ("mentor", K(Kind!.Mentor).Vorname)), schule ? new[] { heim } : new[] { warten, heim }) }; return new() { new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), (T(Untentexte[Los]), GehLos), warten, heim) };
+        if (nein.Length > 0) return new() { new(T("karriere_kindheit.verbot_" + nein, ("mentor", K(Kind!.Mentor).Vorname)), schule ? new[] { heim } : new[] { warten, heim }) }; return new() { new(Bereitsatz(g), (T(Untentexte[Los]), GehLos), warten, heim) };
     }
     private Eigenergebnis? Rechne()
     {
