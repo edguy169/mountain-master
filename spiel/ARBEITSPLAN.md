@@ -38,3 +38,5 @@ TEXTE: Proberunden fertig, wartet auf TEXTWERTE. Prompt ausgegeben (11:33 Uhr): 
 S6: Entwürfe angenommen, Prompt zum Bauen ausgegeben (11:37 Uhr, Teil D samt Seiten aus Teil A).
 
 Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
+
+**Grenzwerte gekürzt (Auftraggeber, 01.01.2027, 11:41 Uhr).** 5F: nur noch Geld und Verbote, dann abgeben. 5H: nur Leben, Essen und Sauerstoff, Zeiten, Verbote. Der Rest wird nicht einzeln geprüft, das brachte 1 Fund auf 259 Stellen.
