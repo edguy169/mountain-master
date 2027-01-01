@@ -38,10 +38,11 @@ public static class Etappenblaetter
     });
 
     /// <summary>
-    /// Zu jeder Route und Linie, wie es auf den Gipfel geht und wo man hinunterkommt, gesucht auf der Karte. Einmal kennt man alle Routen, einmal nur die von vor 1963, und einmal ist kein Seil dabei.
+    /// Zu jeder Route und Linie, wie es auf den Gipfel geht und wo man hinunterkommt, gesucht auf der Karte. Einmal kennt man alle Routen, dann die, die man 1963, 1980, 2000 und 2020 kennt, und einmal ist kein Seil dabei.
     /// </summary>
     private static Blattbauer.Wegplan Wege(Spielkern k, IReadOnlyList<Blattbauer.Rohlinie> linien)
     {
+        var bekannt = new[] { 2020, 2000, 1980, 1963 }.Select(j => { k.BaueWelt(j, 1); return k.Gelaende!.Routen.Where(r => k.Welt!.Jahr.Kennt(r.Nr)).Select(r => r.Nr).ToHashSet(); }).ToArray();          // dazwischen kommen Routen dazu, auf denen es kürzer hinuntergeht
         k.BaueWelt(1963, 1); var g = k.Gelaende!; var regeln = k.Unterwegs.Regeln; var felder = new HashSet<int>(); var oben = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal); var schon = new HashSet<(int, int)>();
         foreach (var r in g.Routen) if (r.Felder.Length > 1 && r.Felder.All(f => f >= 0)) Eine(r.Id, r.Felder, k.ZumGipfel(Bewegung.Weg.Auf(g, r, regeln)), true);
         foreach (var l in linien) Eine(l.Id, l.Felder, k.ZumGipfelNach(l.Ziel, l.Felder), false);
@@ -51,7 +52,7 @@ public static class Etappenblaetter
             oben[id] = s; if (s is not null) { felder.UnionWith(s.Felder); felder.Add(g.Orte[s.Ort].Feld); } if (k.EndetInDerWand(kette[^1])) return; var auf = s is { Felder.Length: > 1 } ? kette.Concat(s.Felder.Skip(1)).ToArray() : kette;
             // Neue Linien mit demselben Anfang und Ende kommen auf demselben Weg hinunter oder auf ihrem eigenen, der ohnehin im Blatt steht
             if (!route && !schon.Add((auf[0], auf[^1]))) return;
-            foreach (var (kennt, seil) in new (Func<Route, bool>, bool)[] { (_ => true, true), (r => r.Vor1963 == true || r.LeichtesterWeg, true), (_ => true, false) }.Take(route ? 3 : 1)) if (Bewegung.Abstiegssuche.Suche(g, auf, r => kennt(r) || r.Id == id, regeln, seil) is { } w) felder.UnionWith(w);
+            foreach (var (kennt, seil) in new (Func<Route, bool>, bool)[] { (_ => true, true), (r => bekannt[0].Contains(r.Nr), true), (r => bekannt[1].Contains(r.Nr), true), (r => bekannt[2].Contains(r.Nr), true), (r => bekannt[3].Contains(r.Nr), true), (_ => true, false) }.Take(route ? 6 : 1)) if (Bewegung.Abstiegssuche.Suche(g, auf, r => kennt(r) || r.Id == id, regeln, seil) is { } w) felder.UnionWith(w);
         }
     }
 

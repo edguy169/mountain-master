@@ -20,7 +20,7 @@ public static class Abstiegssuche
     /// </summary>
     public static IReadOnlySet<int> Talorte(Gelaende g) => Taeler.GetValue(g.Feldgrund, _ =>
     {
-        var l = new HashSet<int>(); if (g.Schutz is { } blatt) { for (int i = 0; i < blatt.Length; i++) if ((blatt[i] & Gelaende.TalortImBlatt) != 0) l.Add(i); if (l.Count > 0) return l; }
+        var l = new HashSet<int>(); if (g.Schutz is { } blatt) { for (int i = 0; i < blatt.Length; i++) if ((blatt[i] & Gelaende.TalortImBlatt) != 0) l.Add(i); return l; }
         var fuss = new List<int>(); foreach (var o in g.Orte) if (o.Feld >= 0 && g.Gletscher[o.Feld] == 0) { if (o.Art is "parkplatz" or "station") l.Add(o.Feld); else if (o.Art is "ort" or "startort" && Wert(g, o.Feld) < 3 && AmWeg(o.Feld)) fuss.Add(o.Feld); }
         // Benannt sind auch Bänder und Biwakplätze am Berg. Ein Ort zum Ankommen liegt an einem Weg
         bool AmWeg(int f) { if (g.Art[f] == Gelaende.Wanderweg) return true; foreach (int n in g.Nachbarn(f)) if (g.Art[n] == Gelaende.Wanderweg) return true; return false; }
