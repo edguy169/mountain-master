@@ -1,0 +1,24 @@
+stimmt	Beben verschieben nicht möglich: abgesagt	soll Geplatzt	ist Geplatzt
+stimmt	Beben anderes Ziel: alte Fahrt abgesagt, Spieler nicht mehr dabei	soll Geplatzt False	ist Geplatzt False
+stimmt	Beben absagen als Mitfahrer: nur der Spieler geht	soll Geplant 7,8	ist Geplant 7,8
+stimmt	Beben absagen: Spieler hat die Fahrt nicht mehr	soll False	ist False
+info	eigene und fremde Fahrt geplant: True True
+stimmt	Aufhören geht	soll True	ist True
+stimmt	Aufhören: Spieler in keiner geplanten Fahrt	soll 0	ist 0
+info	fremde Fahrt: Stand Geplatzt, Team 8, Leiter 8, anderer 8, Spieler 1, Art Tour, Ziel OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES
+stimmt	Aufhören: die Fahrt des anderen bleibt mit ihm	soll True	ist True
+stimmt	Aufhören: eigene Fahrt abgesagt oder ohne ihn	soll True	ist True
+stimmt	Aufhören zweimal: nichts	soll False	ist False
+TESTFEHLER	Geld lassen: Sequence contains no matching element at System.Linq.ThrowHelper.ThrowNoMatchException()
+info	Partner danach im Team: 0
+stimmt	Partner mitnehmen zweimal: höchstens einmal im Team, Team sauber	soll True	ist True
+info	Zusammenziehen: Antwort Nein, danach gleicher Ort: False
+stimmt	Zusammenziehen ohne Ja: er bleibt, wo er war	soll False	ist False
+info	Heiraten: Antwort Nein, danach gleicher Ort: False
+stimmt	Heiraten ohne Ja: er bleibt, wo er war	soll False	ist False
+stimmt	Zwei Figuren als Paar: zieht einer, ziehen beide	soll Berlin Berlin	ist Berlin Berlin
+info	Firmenfahrten zu Ende gerechnet: 12, davon Führer tot: 0
+stimmt	Firmenfahrt fertig: Fahrt zu, Führer hat sie nicht mehr offen	soll 12	ist 12
+stimmt	Neue Route: genau eine Fahrt mit Mentor und Spieler	soll True	ist True
+stimmt	Auftrag vom Verein: eine Fahrt, Spieler einmal, beim Verein vermerkt (5 Vereine)	soll True	ist True
+stimmt 16, Abweichung 0

@@ -1,0 +1,253 @@
+Geld	Anschluss/IGeld.cs	349	Muss	keine Stelle	nur Beschreibung einer Schnittstelle
+Geld	Anschluss/IGeld.cs	350	Muss	keine Stelle	nur Beschreibung einer Schnittstelle
+Leute	Anschluss/ILeute.cs	136	LebteTag	keine Stelle	nur Beschreibung einer Schnittstelle
+Geld	Beziehungen/Beben.cs	70	HilftImTal	stimmt	restgeld, restgeld4
+Geld	Beziehungen/Beben.cs	71	HilftImTal	stimmt	restgeld, restgeld4
+Plaetze	Beziehungen/Bekanntschaft.cs	50	Lies	stimmt	Laden, in Liste 1 geprüft
+Vertrag	Beziehungen/Beziehungsthema.cs	131	Trage	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Beziehungen/Familie.cs	325	Erfinde	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Beziehungen/Familie.cs	328	Erfinde	keine Stelle	Suchwort trifft etwas anderes
+Plaetze	Beziehungen/Kennen.cs	33	BeiAntwort("beziehungen/mitbringen"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Beziehungen/Kennen.cs	129	BringtJemandMit	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Beziehungen/Mentor.cs	265	Zahlt	stimmt	restgeld
+Geld	Beziehungen/Mentor.cs	266	Zahlt	stimmt	restgeld
+Plaetze	Beziehungen/Mentor.cs	163	TourZuZweit	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Beziehungen/Mentor.cs	244	Mitgenommen	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Ausruestung	Beziehungen/NachDerTour.cs	41	VomBerg	keine Stelle	Suchwort trifft etwas anderes
+Ausruestung	Beziehungen/NachDerTour.cs	42	VomBerg	keine Stelle	Suchwort trifft etwas anderes
+Geld	Beziehungen/Privatleben.cs	545	FahrtZusammenWeg	stimmt	restgeld2
+Geld	Beziehungen/Privatleben.cs	640	NimmtPartnerMit	stimmt	begleitung, restplaetze
+Geld	Beziehungen/Privatleben.cs	650	PartnerBleibtDoch	stimmt	restliste
+Plaetze	Beziehungen/Privatleben.cs	633	NimmtPartnerMit	stimmt	begleitung, restplaetze
+Leute	Beziehungen/Privatleben.cs	427	Frage	stimmt	restplaetze
+Leute	Beziehungen/Privatleben.cs	432	Frage	stimmt	restplaetze
+Leute	Beziehungen/Privatleben.cs	530	ZiehenUm	stimmt	restplaetze
+Ausruestung	Beziehungen/Streit.cs	114	VerliertGegen	keine Stelle	Suchwort trifft etwas anderes
+Geld	Beziehungen/Zuhause.cs	172	Feiert	stimmt	restgeld
+Geld	Beziehungen/Zuhause.cs	313	Polizei	stimmt	restgeld
+Plaetze	Beziehungen/Zuhause.cs	145	GeldFuerDenBerg	stimmt	restplaetze
+Ausruestung	Expeditionen/Aufstellung.cs	73	Stelle	stimmt	letzte2
+Ausruestung	Expeditionen/Aufstellung.cs	79	Stelle	stimmt	letzte2
+Ausruestung	Expeditionen/Aufstellung.cs	88	Uebliche	stimmt	letzte2
+Ausruestung	Expeditionen/Aufstellung.cs	90	Stelle	stimmt	letzte2
+Plaetze	Expeditionen/Beben.cs	79	SaisonNachBeben	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Beben.cs	86	NachBeben	stimmt	restplaetze
+Plaetze	Expeditionen/Beben.cs	87	NachBeben	stimmt	restplaetze
+Plaetze	Expeditionen/Beben.cs	88	NachBeben	stimmt	restplaetze
+Leute	Expeditionen/Beben.cs	66	BebenIst	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Einladen.cs	14	Faellig("expeditionen/antwort"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Einladen.cs	113	SagtZu	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Expeditionen/Einlagern.cs	56	LagereEin	Fund F11	Waren verschwinden bei 0 M (lagern 3)
+Geld	Expeditionen/Einlagern.cs	60	SchickHeim	Fund F11	Waren verschwinden bei 0 M (lagern 3)
+Geld	Expeditionen/Einlagern.cs	66	MieteFaellig	stimmt	restgeld
+Plaetze	Expeditionen/Firmen.cs	39	FuehrtFirma	stimmt	restplaetze
+Leute	Expeditionen/Firmen.cs	48	FirmaFertig	stimmt	restplaetze
+Geld	Expeditionen/Fristen.cs	49	Fliegt	stimmt	restgeld
+Plaetze	Expeditionen/Fristen.cs	10	BeiAntwort("expeditionen/fehlt"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Expeditionen/Genehmigungen.cs	147	ZahltGebuehr	stimmt	restgeld
+Plaetze	Expeditionen/Genehmigungen.cs	21	Auf<GenehmigungEntschieden>	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Genehmigungen.cs	23	BeiAntwort("expeditionen/leer"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Genehmigungen.cs	127	NachAntrag	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Genehmigungen.cs	144	DarfErLos	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Genehmigungen.cs	149	GebuehrWeg	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Expeditionen/Heimlich.cs	23	BeiAntwort("expeditionen/strafe"	stimmt	restgeld
+Geld	Expeditionen/Heimlich.cs	87	Bestraft	stimmt	restgeld
+Geld	Expeditionen/Heimlich.cs	99	ZahltStrafen	stimmt	restgeld
+Plaetze	Expeditionen/Heimlich.cs	43	GehtHeimlich	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Heimlich.cs	44	GehtHeimlich	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Heimlich.cs	92	Bestraft	stimmt	restgeld
+Vertrag	Expeditionen/Hochtraeger.cs	54	SteigtAuf	keine Stelle	Suchwort trifft etwas anderes
+Geld	Expeditionen/Leiter.cs	70	NimmtGast	stimmt	geldzwei
+Plaetze	Expeditionen/Leiter.cs	50	NimmtAuftrag	stimmt	restplaetze
+Geld	Expeditionen/Marschieren.cs	21	MarschVorbei	stimmt	restgeld4
+Geld	Expeditionen/Marschieren.cs	33	ZahltFamilien	stimmt	restgeld
+Plaetze	Expeditionen/Staat.cs	29	StartfahrtHatVerein	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Staat.cs	82	Staatstour	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Staat.cs	115	Gruppe	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Expeditionen/Vereinsziele.cs	105	StelleAuf	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Ausruestung	Fern/Bergzustand.cs	41	Laden	stimmt	Laden, in Liste 1 geprüft
+Leute	Fern/Fernthema.cs	129	Erfahre	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Ausruestung	Fern/FernthemaKarte.cs	64	NeueRoute	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Geld/Fahrtkasse.cs	41	Lege	stimmt	restliste, restgeld4
+Vertrag	Geld/Fahrtkasse.cs	52	Nimm	stimmt	restliste, restgeld4
+Vertrag	Geld/Fahrtkasse.cs	82	Z	stimmt	Laden, in Liste 1 geprüft
+Geld	Geld/GeldAusruestung.cs	89	Kaufe	stimmt	geldstellen
+Geld	Geld/GeldAusruestung.cs	101	Verkaufe	stimmt	geldstellen
+Geld	Geld/GeldAusruestung.cs	179	Ruestet	stimmt	restliste
+Geld	Geld/GeldAusruestung.cs	277	Bestelle	stimmt	ausstellen, restgeld
+Ausruestung	Geld/GeldAusruestung.cs	14	Faellig("geld/paket"	stimmt	ausstellen, restgeld
+Ausruestung	Geld/GeldAusruestung.cs	22	Auf<Zwischenfall>	stimmt	ausstellen, restgeld
+Ausruestung	Geld/GeldAusruestung.cs	65	KommtAusruestung	stimmt	letzte2
+Ausruestung	Geld/GeldAusruestung.cs	76	Bekommt	stimmt	restliste
+Ausruestung	Geld/GeldAusruestung.cs	77	Bekommt	stimmt	restliste
+Ausruestung	Geld/GeldAusruestung.cs	91	Kaufe	stimmt	geldstellen
+Ausruestung	Geld/GeldAusruestung.cs	100	Verkaufe	stimmt	geldstellen
+Ausruestung	Geld/GeldAusruestung.cs	172	Ruestet	stimmt	restliste
+Ausruestung	Geld/GeldAusruestung.cs	180	Ruestet	stimmt	restliste
+Ausruestung	Geld/GeldAusruestung.cs	181	Ruestet	stimmt	restliste
+Ausruestung	Geld/GeldAusruestung.cs	207	NachDerTour	Fund F10	Geliehenes Stück bleibt beim Verleiher (ausstellen)
+Ausruestung	Geld/GeldAusruestung.cs	211	NachDerTour	Fund F10	Geliehenes Stück bleibt beim Verleiher (ausstellen)
+Ausruestung	Geld/GeldAusruestung.cs	234	NutztAb	stimmt	restliste
+Urlaub	Geld/GeldBeruf.cs	213	SetzeBeruf	stimmt	urlaubstellen
+Urlaub	Geld/GeldBeruf.cs	214	SetzeBeruf	stimmt	urlaubstellen
+Urlaub	Geld/GeldBeruf.cs	218	SetzeBeruf	stimmt	urlaubstellen
+Urlaub	Geld/GeldBeruf.cs	261	Zieht	Fund F6	Fernumzug vergisst genommenen Urlaub (urlaub 3)
+Plaetze	Geld/GeldEreignisse.cs	19	VerbindeEreignisse	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Geld/GeldFahrt.cs	32	Auf<FahrtVorbei>	Fund F16	Lohn des Bezahlten verschwindet (restgeld2)
+Geld	Geld/GeldFahrt.cs	41	Filmtage	stimmt	restgeld5
+Geld	Geld/GeldFahrt.cs	221	Zahlt	Fund F16	Lohn des Bezahlten verschwindet (restgeld2)
+Geld	Geld/GeldFahrt.cs	222	Zahlt	Fund F16	Lohn des Bezahlten verschwindet (restgeld2)
+Geld	Geld/GeldFahrt.cs	236	Zurueck	stimmt	restliste
+Schulden	Geld/GeldFahrt.cs	168	SchonBezahlt	stimmt	restliste
+Schulden	Geld/GeldFahrt.cs	202	MussStehen	stimmt	restliste
+Vertrag	Geld/GeldFahrt.cs	24	Auf<FahrtGeplatzt>	stimmt	restgeld3, restliste
+Vertrag	Geld/GeldFahrt.cs	161	SchonBezahlt	stimmt	restliste
+Vertrag	Geld/GeldFahrt.cs	177	MussStehen	stimmt	restliste
+Vertrag	Geld/GeldFahrt.cs	215	Zahlt	Fund F16	Lohn des Bezahlten verschwindet (restgeld2)
+Vertrag	Geld/GeldFahrt.cs	228	Zahlt	Fund F16	Lohn des Bezahlten verschwindet (restgeld2)
+Vertrag	Geld/GeldFahrt.cs	238	Zurueck	stimmt	restliste
+Ausruestung	Geld/GeldFahrt.cs	166	SchonBezahlt	stimmt	restliste
+Plaetze	Geld/GeldFahrt.cs	199	MussStehen	mitgezählt	Platz nur im Bestand mitgezählt
+Geld	Geld/GeldFuehren.cs	75	SpielerFuehrt	stimmt	restgeld4
+Leute	Geld/GeldFuehren.cs	11	Faellig("geld/fuehrertod"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Geld/GeldGeber.cs	402	GibtDazu	stimmt	restliste
+Geld	Geld/GeldGeber.cs	414	TopfZurueck	Fund F5	Vertragsgeld geht bei verschobener Fahrt verloren (topf 3)
+Vertrag	Geld/GeldGeber.cs	222	Firmensumme	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	261	Teile	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	262	Teile	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	310	Weg	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	352	NeuesJahr	stimmt	vertragstellen
+Vertrag	Geld/GeldGeber.cs	359	NeuesJahr	stimmt	vertragstellen
+Vertrag	Geld/GeldGeber.cs	383	FuelleVertraege	Verdacht V2	gleiches Jahr und nächstes Jahr rechnen verschieden
+Vertrag	Geld/GeldGeber.cs	384	FuelleVertraege	Verdacht V2	gleiches Jahr und nächstes Jahr rechnen verschieden
+Vertrag	Geld/GeldGeber.cs	394	GeberZahlt	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	403	GibtDazu	stimmt	restliste
+Vertrag	Geld/GeldGeber.cs	411	TopfZurueck	Fund F5	Vertragsgeld geht bei verschobener Fahrt verloren (topf 3)
+Ausruestung	Geld/GeldGeber.cs	304	Stellt	stimmt	restliste
+Geld	Geld/GeldHaushalt.cs	87	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	88	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	92	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	94	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	95	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	96	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	97	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	98	SpielerKosten	stimmt	restgeld2, restgeld3, restgeld4, restgeld5, letzte2
+Geld	Geld/GeldHaushalt.cs	120	SpartUnterwegs	stimmt	restgeld4
+Geld	Geld/GeldHaushalt.cs	139	ZeltMitPartner	stimmt	restgeld3
+Geld	Geld/GeldHaushalt.cs	148	MieteWohnung	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	175	KaufeWohnung	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	176	KaufeWohnung	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	199	VerkaufeEigenes	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	210	KaufeFahrzeug	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	222	VerkaufeFahrzeug	stimmt	geldstellen
+Geld	Geld/GeldHaushalt.cs	253	ZiehtKosten	stimmt	restgeld3
+Geld	Geld/GeldHaushalt.cs	265	FamilieNeu	stimmt	restgeld3
+Geld	Geld/GeldHaushalt.cs	281	Trennen	stimmt	geldzwei
+Geld	Geld/GeldHaushalt.cs	282	Trennen	stimmt	geldzwei
+Geld	Geld/GeldHaushalt.cs	285	Trennen	stimmt	geldzwei
+Geld	Geld/GeldHaushalt.cs	357	JahresfrageHaushalt	stimmt	restliste
+Schulden	Geld/GeldHaushalt.cs	11	Faellig("geld/kredit"	stimmt	restliste
+Schulden	Geld/GeldHaushalt.cs	175	KaufeWohnung	stimmt	geldstellen
+Schulden	Geld/GeldHaushalt.cs	197	VerkaufeEigenes	stimmt	geldstellen
+Schulden	Geld/GeldHaushalt.cs	289	Trennen	stimmt	geldzwei
+Schulden	Geld/GeldHaushalt.cs	290	Trennen	stimmt	geldzwei
+Geld	Geld/GeldKonto.cs	96	Zahle	stimmt	restgeld4, restliste
+Geld	Geld/GeldKonto.cs	103	Muss	stimmt	restgeld4, restliste
+Geld	Geld/GeldKonto.cs	110	Bekomme	stimmt	restgeld4, restliste
+Geld	Geld/GeldKonto.cs	121	SpielerMonat	stimmt	restliste (Lohnhöhe), Läufe (Konto gleich Summe der Buchungen)
+Vertrag	Geld/GeldKonto.cs	95	Zahle	stimmt	restgeld4, restliste
+Geld	Geld/GeldKredit.cs	63	NimmKredit	stimmt	geldstellen
+Geld	Geld/GeldKredit.cs	71	ZahleRaten	stimmt	restliste
+Geld	Geld/GeldKredit.cs	75	ZahleRaten	stimmt	restliste
+Geld	Geld/GeldKredit.cs	83	ZahleRaten	stimmt	restliste
+Geld	Geld/GeldKredit.cs	116	SetzeAlpenverein	Verdacht V4	Alpenverein ein zweites Mal im selben Winter
+Geld	Geld/GeldKredit.cs	151	Versichere	stimmt	restgeld3
+Geld	Geld/GeldKredit.cs	173	BezahleRettung	stimmt	geldzwei
+Schulden	Geld/GeldKredit.cs	61	NimmKredit	stimmt	geldstellen
+Schulden	Geld/GeldKredit.cs	71	ZahleRaten	stimmt	restliste
+Schulden	Geld/GeldKredit.cs	74	ZahleRaten	stimmt	restliste
+Schulden	Geld/GeldKredit.cs	76	ZahleRaten	stimmt	restliste
+Schulden	Geld/GeldKredit.cs	78	ZahleRaten	stimmt	restliste
+Schulden	Geld/GeldKredit.cs	83	ZahleRaten	stimmt	restliste
+Geld	Geld/GeldMedien.cs	13	Faellig("geld/tantieme"	stimmt	restgeld5
+Geld	Geld/GeldMedien.cs	67	VerkaufeVorab	stimmt	restgeld3
+Geld	Geld/GeldMedien.cs	92	VerkaufeDanach	stimmt	restgeld3
+Geld	Geld/GeldMedien.cs	125	MedienZurueck	stimmt	restgeld3
+Geld	Geld/GeldMedien.cs	132	MedienGeplatzt	stimmt	restgeld3
+Geld	Geld/GeldMedien.cs	174	NichtGeliefert	Fund F13	Buchvorschuss doppelt zurück (buchrest 3)
+Vertrag	Geld/GeldMedien.cs	68	VerkaufeVorab	stimmt	restgeld3
+Geld	Geld/GeldRechte.cs	60	GegenDieRechte	stimmt	geldzwei, restgeld
+Vertrag	Geld/GeldStiftung.cs	122	Entscheiden	stimmt	restliste
+Geld	Geld/GeldUrlaub.cs	187	BucheVerlust	stimmt	urlaubstellen
+Geld	Geld/GeldUrlaub.cs	203	NurZurueck	stimmt	urlaubstellen
+Geld	Geld/GeldUrlaub.cs	219	HoleKrankNach	stimmt	restliste
+Geld	Geld/GeldUrlaub.cs	277	Verspaetet	stimmt	urlaubstellen
+Geld	Geld/GeldUrlaub.cs	305	LiegtKrank	stimmt	urlaubstellen
+Schulden	Geld/GeldUrlaub.cs	186	BucheVerlust	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	83	Urlaubsrest	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	161	NimmFrei	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	167	MeldeAn	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	168	MeldeAn	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	171	MeldeAn	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	172	MeldeAn	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	192	GibZurueck	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	193	GibZurueck	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	195	GibZurueck	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	201	NurZurueck	stimmt	urlaubstellen
+Urlaub	Geld/GeldUrlaub.cs	231	FreiFuer	stimmt	restliste
+Urlaub	Geld/GeldUrlaub.cs	233	FreiFuer	stimmt	restliste
+Urlaub	Geld/GeldUrlaub.cs	240	NichtMehrFrei	stimmt	restliste
+Urlaub	Geld/GeldUrlaub.cs	256	KommtZurueck	stimmt	restliste
+Urlaub	Geld/GeldUrlaub.cs	257	KommtZurueck	stimmt	restliste
+Urlaub	Geld/Geldstand.cs	77	Z	stimmt	Laden, in Liste 1 geprüft
+Urlaub	Geld/Geldstand.cs	98	Text	stimmt	Laden, in Liste 1 geprüft
+Urlaub	Geld/Geldstand.cs	121	Zahl	stimmt	Laden, in Liste 1 geprüft
+Urlaub	Geld/Geldstand.cs	122	Zahl	stimmt	Laden, in Liste 1 geprüft
+Ausruestung	Geld/GeldstandAusruestung.cs	41	LiesAusruestung	stimmt	Laden, in Liste 1 geprüft
+Schulden	Geld/GeldstandHaushalt.cs	70	LiesHaushalt	stimmt	Laden, in Liste 1 geprüft
+Vertrag	Geruest/Karrierewelt.cs	100	Neu	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Geruest/Karrierewelt.cs	120	SpielerWechselt	keine Stelle	Suchwort trifft etwas anderes
+Urlaub	Geruest/SpielkernKarriere.cs	34	BeginneKarriere	keine Stelle	Suchwort trifft etwas anderes
+Urlaub	Geruest/SpielkernKarriere.cs	88	LadeKarriere	keine Stelle	Suchwort trifft etwas anderes
+Plaetze	Leute/LeuteExpeditionen.cs	76	Trage	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Leute/LeuteKindheit.cs	107	GeheNeueRoute	stimmt	restplaetze
+Vertrag	Leute/LeuteStart.cs	42	Nimm	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Leute/LeuteStart.cs	75	Baue	keine Stelle	Suchwort trifft etwas anderes
+Leute	Leute/LeuteUmzug.cs	13	Faellig("leute/umzug"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Leute	Leute/LeuteUmzug.cs	82	ZiehtInsLand	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Vertrag	Leute/Wuerfler.cs	74	Lege	keine Stelle	Suchwort trifft etwas anderes
+Plaetze	Planung/PlanungMitkommen.cs	61	SpringtAb	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungMitkommen.cs	114	Trommle	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungMitkommen.cs	137	Beitraege	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungMitkommen.cs	142	Ersetze	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungMitkommen.cs	144	Ersetze	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Planung/PlanungRoute.cs	225	SpartDieHeimreise	Fund F9	Ersparnis der Heimreise bleibt nach Absage (weiter 7)
+Plaetze	Planung/PlanungRoute.cs	219	Weiter	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungSaison.cs	302	VorDerFrist	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungSaison.cs	326	LeerAusgegangen	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Planung/PlanungSpieler.cs	17	Auf<BleibtDort>	stimmt	restgeld, restgeld3
+Geld	Planung/PlanungSpieler.cs	121	WocheDort	stimmt	restgeld, restgeld3
+Geld	Planung/PlanungSpieler.cs	125	FahrHeim	stimmt	restgeld, restgeld3
+Plaetze	Planung/PlanungSpieler.cs	16	BeiAntwort("planung/weiter_mit"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungSpieler.cs	22	BeiAntwort("planung/zweiter"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/PlanungSpieler.cs	84	Plane	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Plaetze	Planung/Planungsthema.cs	33	Faellig("planung/dazu"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Geld	Ruhm/RuhmEreignisse.cs	97	InterviewZurEhrung	stimmt	restgeld4
+Geld	Ruhm/RuhmEreignisse.cs	110	GibGeldZurueck	stimmt	restgeld
+Plaetze	Ruhm/RuhmRueckblick.cs	40	HoereAuf	stimmt	restplaetze
+Ausruestung	Ruhm/RuhmTouren.cs	69	TourZuEnde	keine Stelle	Suchwort trifft etwas anderes
+Geld	Ruhm/RuhmVermarktung.cs	37	BeiAntwort("ruhm/werbung"	stimmt	restgeld3
+Geld	Ruhm/RuhmVermarktung.cs	154	Bezahlt	stimmt	letzte2
+Geld	Ruhm/RuhmVermarktung.cs	168	Erscheint	stimmt	letzte2
+Geld	Ruhm/RuhmVermarktung.cs	271	Vortrag	stimmt	restgeld3
+Geld	Ruhm/RuhmVermarktung.cs	281	Lesung	stimmt	restgeld4
+Vertrag	Zeit/SpielkernZeit.cs	37	StelleDazu	keine Stelle	Suchwort trifft etwas anderes
+Vertrag	Zeit/SpielkernZeit.cs	46	RaeumeExpedition	keine Stelle	Suchwort trifft etwas anderes
+Leute	Zeit/ZeitthemaBerg.cs	156	GrosseFertig	stimmt	nahgross
+Leute	Zeit/ZeitthemaBerg.cs	172	Folgen	stimmt	nahgross
+Leute	Zeit/ZeitthemaBerg.cs	251	SpielerFolgen	stimmt	nahgross
+Geld	Zeit/ZeitthemaGefahr.cs	24	Auf<AmBergAngekommen>	stimmt	restgeld5
+Geld	Zeit/ZeitthemaGefahr.cs	62	Trifft	stimmt	restgeld (Raub)
+Leute	Zeit/ZeitthemaGefahr.cs	22	Faellig("zeit/gefangen"	mitgezählt	Team und Leute nach jedem Schritt nachgezählt, Ergebnis dieser Stelle nicht einzeln
+Leute	Zeit/ZeitthemaGefahr.cs	63	Trifft	mitgezählt	Überfall, nur im Bestand mitgezählt
+Geld	Zeit/ZeitthemaReisen.cs	105	ReiseBeginnt	stimmt	restgeld3

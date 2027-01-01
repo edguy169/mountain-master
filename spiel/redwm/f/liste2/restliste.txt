@@ -1,0 +1,48 @@
+info	unbezahlte private Expeditionen: 4
+stimmt	Rate 21, kein Geld, zwei Monate: offen	soll 42	ist 42
+stimmt	Eine Rate da: eine nachgezahlt, die neue offen	soll 42	ist 42
+stimmt	Genug Geld: alles nachgezahlt und die laufende	soll 63	ist 63
+stimmt	Danach nichts offen	soll 0	ist 0
+stimmt	Geber zahlt 600 von 1000	soll True 400	ist True 400
+stimmt	Geber zahlt 500 von 400: nicht	soll False 400	ist False 400
+stimmt	Geber zahlt die letzten 400	soll True 0	ist True 0
+stimmt	Im Topf liegen genau 1000 mehr	soll 1000	ist 1000
+stimmt	Förderer: Fixum und Beitrag geben die Summe (29 Geber)	soll 29	ist 29
+stimmt	Firmen: Rest gleich Beitrag (13 Geber)	soll 13	ist 13
+stimmt	Vertrag weg: nirgends mehr	soll False False	ist False False
+stimmt	Absage: Vertrag bekommt Rest 200 und vom Ausgegebenen 800 den Anteil ohne Träger und Genehmigung (0.46)	soll 634	ist 634
+stimmt	Aussteigen: eigenes Geld ohne den verlorenen Teil	soll 200	ist 200
+stimmt	Aussteigen: Vertragsgeld zurück im selben Verhältnis (0.56)	soll 219	ist 219
+stimmt	Aussteigen zweimal: nichts	soll 0	ist 0
+stimmt	Krieg in 1979: Vereinsgeld zurück in die Vereinskasse	soll 60300	ist 60300
+stimmt	Krieg: Topf ohne den Verein	soll 0	ist 0
+stimmt	Startexpedition: Startgeld nur einmal im Topf	soll 1	ist 1
+stimmt	Startexpedition: niemand zahlt	soll 781,631,82,2641,70178,1071,5106	ist 781,631,82,2641,70178,1071,5106
+info	Stiftung stiftung_01: 19 Anträge, zusammen 5000 von 25000
+stimmt	Stiftung: nicht mehr als das Budget	soll True	ist True
+info	Rüstet: 5 Stücke, Wert 200, vom Konto 200
+stimmt	Rüstet: je Teil ein Stück	soll 5	ist 5
+stimmt	Rüstet: bezahlt genau die Kaufpreise	soll True	ist True
+stimmt	Rüstet zweimal: nichts gekauft	soll 0 5	ist 0 5
+info	firma_04 stellt 3 Stücke
+stimmt	Gestellte Ausrüstung: beim zweiten Mal nichts dazu	soll 3	ist 3
+info	Urlaub: Anspruch 17, nach der Anmeldung 6
+stimmt	Für dieselbe Fahrt zweimal frei: nur einmal gezählt	soll 6	ist 6
+stimmt	Fährt doch nicht: Urlaub voll zurück	soll 17	ist 17
+stimmt	Früher zurück: weniger Tage verbraucht als angemeldet (11 angemeldet, 1 verbraucht)	soll True	ist True
+stimmt	Lohn bei Anfang am 17.7.: 15 von 31 Tagen (14 Leute)	soll 14	ist 14
+stimmt	Lohn vor dem ersten Arbeitstag: nichts (14 Leute)	soll 14	ist 14
+stimmt	Dazugeben 1001 bei 1000: nichts	soll False 0	ist False 0
+stimmt	Dazugeben 400: einmal abgebucht	soll True 400 400	ist True 400 400
+stimmt	Dazugeben 0: nichts	soll False	ist False
+stimmt	Absage: wer dazugegeben hat, bekommt die 400 zurück	soll 0	ist 0
+stimmt	Partner bleibt doch: Bezahltes einmal zurück	soll 700	ist 700
+stimmt	Partner bleibt doch, zweimal: nichts mehr	soll 700	ist 700
+stimmt	Aus dem Zelt in die Wohnung: Umzug einmal bezahlt, ohne Geld keine Schulden (17 Leute)	soll 17	ist 17
+stimmt	Krank in freier Zeit: die Arbeitstage aus 5 Tagen ohne Lohn (mit oder ohne Samstag) (17 Leute)	soll 17	ist 17
+info	Abnutzung: Ziel OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT, Tage 50, braucht seil steigeisen pickel helm felssicherung steigklemmen biwaksack, Chance je Tag 0.01 0.0025 0.0025 0.005 0.0025 0.0025 0.005, Stücke steigeisen=Gut pickel=Gut helm=Gut steigklemmen=Gut biwaksack=Gut, Seite spielt False, Spieler False
+stimmt	Abnutzung beim Spieler: ohne Flicken geht nach 300 Touren alles kaputt (5 Stücke)	soll 0	ist 0
+stimmt	Abnutzung: nie ein neues oder wieder heiles Stück (5 Stücke, 5000 Touren, am Ende 5)	soll True	ist True
+stimmt	Abnutzung: schon am Berg gezählt, nichts zweimal	soll Gut,Gut,Gut,Gut,Gut	ist Gut,Gut,Gut,Gut,Gut
+stimmt	Kredit (1 Jahre) genommen und danach weg	soll True 0	ist True 0
+stimmt 41, Abweichung 0

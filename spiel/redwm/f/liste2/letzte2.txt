@@ -1,0 +1,17 @@
+stimmt	Motorrad: je Monat 10, nichts doppelt (2 Buchungen)	soll True	ist True
+stimmt	Anfangsausrüstung: kein Teil doppelt (210 Leute, 1814 Stücke)	soll 0	ist 0
+stimmt	Aufstellung: Flaschen übernommen, Träger nicht mehr als gewünscht, zweimal gleich (12 Expeditionen)	soll 12	ist 12
+stimmt	Vorschlag: Flaschen nach Teamgröße, ohne Träger keine (114 Vorschläge)	soll 114	ist 114
+stimmt	Übliche Aufstellung: Zahl wie Team, ohne Träger und Flaschen (12 Expeditionen)	soll 12	ist 12
+stimmt	Honorar einmal gutgeschrieben	soll 345	ist 345
+stimmt	Honorar 0: nichts	soll 345	ist 345
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 896	ist 896
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 1513	ist 1513
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 930	ist 930
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 500	ist 500
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 3407	ist 3407
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 6130	ist 6130
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 2230	ist 2230
+stimmt	Verkauf: der Vorschuss kommt sofort	soll 3607	ist 3607
+stimmt	Erscheinen: genau ein Buch, sofort nur die Lesungen (8 Bücher)	soll 8	ist 8
+stimmt 16, Abweichung 0

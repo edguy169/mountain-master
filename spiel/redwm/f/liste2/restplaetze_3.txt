@@ -1,0 +1,28 @@
+dotnet-coverage v18.12.0.0 [ubuntu.24.04-x64 - .NET 10.0.16]
+
+SessionId: e45d1c3e-5288-4534-900f-b2e1d3926a85
+stimmt	Beben verschieben nicht möglich: abgesagt	soll Geplatzt	ist Geplatzt
+stimmt	Beben anderes Ziel: alte Fahrt abgesagt, Spieler nicht mehr dabei	soll Geplatzt False	ist Geplatzt False
+stimmt	Beben absagen als Mitfahrer: nur der Spieler geht	soll Geplant 7,8	ist Geplant 7,8
+stimmt	Beben absagen: Spieler hat die Fahrt nicht mehr	soll False	ist False
+info	eigene und fremde Fahrt geplant: True False
+stimmt	Aufhören geht	soll True	ist True
+stimmt	Aufhören: Spieler in keiner geplanten Fahrt	soll 0	ist 0
+stimmt	Aufhören: eigene Fahrt abgesagt oder ohne ihn	soll True	ist True
+stimmt	Aufhören zweimal: nichts	soll False	ist False
+stimmt	Geld lassen: Spieler fährt nicht mit, der andere bleibt	soll 7	ist 7
+info	Partner danach im Team: 0
+stimmt	Partner mitnehmen zweimal: höchstens einmal im Team, Team sauber	soll True	ist True
+info	Zusammenziehen: Antwort Ja nach 6 Versuchen, danach gleicher Ort: True
+stimmt	Zusammenziehen mit Ja: beide am selben Ort	soll True	ist True
+stimmt	Zusammenziehen ein zweites Mal: geht nicht	soll GehtNicht	ist GehtNicht
+info	Heiraten: Antwort Ja nach 1 Versuchen, danach gleicher Ort: True
+stimmt	Heiraten mit Ja: beide am selben Ort	soll True	ist True
+stimmt	Heiraten ein zweites Mal: geht nicht	soll GehtNicht	ist GehtNicht
+stimmt	Zwei Figuren als Paar: zieht einer, ziehen beide	soll Delhi Delhi	ist Delhi Delhi
+info	Firmenfahrten zu Ende gerechnet: 12, davon Führer tot: 0
+stimmt	Firmenfahrt fertig: Fahrt zu, Führer hat sie nicht mehr offen	soll 12	ist 12
+stimmt	Neue Route: genau eine Fahrt mit Mentor und Spieler	soll True	ist True
+stimmt	Auftrag vom Verein: eine Fahrt, Spieler einmal, beim Verein vermerkt (5 Vereine)	soll True	ist True
+stimmt 18, Abweichung 0
+Code coverage results: /tmp/cov/e.xml.

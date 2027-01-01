@@ -1,0 +1,36 @@
+dotnet-coverage v18.12.0.0 [ubuntu.24.04-x64 - .NET 10.0.16]
+
+SessionId: 59eee0e1-a8bf-4ffd-acbb-eb7782db6f1e
+info	Saat 3: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 4: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 5: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 6: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 7: wartet unten, heute 1963-01-10, los ab 1963-02-01 bis 1963-06-11, Gross True, Route ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL
+info	Saat 7 OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST: große Expedition zu Ende, Leute 20, davon tot 1, Fahrt AmBerg
+stimmt	Große Expedition zu Ende: kein Team mehr am Berg	soll True	ist True
+stimmt	Große Expedition zu Ende: Fahrt abgeschlossen	soll False	ist False
+stimmt	Große Expedition zu Ende: kein Toter in einer geplanten Fahrt	soll 0	ist 0
+info	Saat 8: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 9: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 10: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 11: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 12: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 13: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 14: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 15: wartet unten, heute 1963-01-04, los ab 1963-01-26 bis 1963-06-03, Gross True, Route ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL
+info	Saat 15 OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST: große Expedition zu Ende, Leute 20, davon tot 0, Fahrt AmBerg
+stimmt	Große Expedition zu Ende: kein Team mehr am Berg	soll True	ist True
+stimmt	Große Expedition zu Ende: Fahrt abgeschlossen	soll False	ist False
+stimmt	Große Expedition zu Ende: kein Toter in einer geplanten Fahrt	soll 0	ist 0
+info	Saat 16: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 17: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+info	Saat 18: Spieler kommt nicht auf die Karte, Fahrt Geplatzt, ab 1963-01-02, heute 1963-01-02, am Berg False, Ziel OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST
+große Expeditionen zu Ende gerechnet: 2
+stimmt	Folgen: Toter und Verschollener leben nicht mehr	soll False False	ist False False
+stimmt	Folgen: die anderen leben	soll True	ist True
+stimmt	Folgen: Tote in keiner geplanten Fahrt mehr	soll 0	ist 0
+stimmt	Eigene Tour: wer am Berg starb, ist tot	soll False	ist False
+stimmt	Eigene Tour: die anderen leben	soll True	ist True
+stimmt	Eigene Tour: Toter in keiner geplanten Fahrt mehr	soll 0	ist 0
+stimmt 12, Abweichung 0
+Code coverage results: /tmp/cov/c.xml.
