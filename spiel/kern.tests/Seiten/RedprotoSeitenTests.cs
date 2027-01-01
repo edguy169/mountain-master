@@ -137,4 +137,19 @@ public static class RedprotoSeitenTests
         foreach (var (rein, raus) in new[] { ("the Base Camp in the Barun Valley at 4,850 m", "The Base Camp in the Barun Valley"), ("Base Camp in the Barun Valley, 4,700 m", "Base Camp in the Barun Valley"), ("Camp 2, on the glacier at 19,000 ft", "Camp 2, on the glacier"), ("Camp 1", "Camp 1") }) Ist.Gleich(raus, (string)m.Invoke(null, new object[] { rein })!, rein);
         using var t = Everest(3); Los(t); foreach (var l in t.Werte["berg"]!["lager"]!.AsArray()) Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(S(l!["name"]), @"\d (m|ft)$"), S(l["name"]));
     }
+
+    /// <summary>20: Wer zusammenbricht, von dem steht am Abend da, wo er ist und wer bei ihm ist.</summary>
+    [Pruefung]
+    public static void Wer_zusammenbricht_steht_am_Abend_mit_Ort_da()
+    {
+        int gesehen = 0;
+        for (int saat = 1; saat <= 10 && gesehen < 2; saat++)
+        {
+            using var t = Everest(saat); Los(t); var x = t.Kern.Expedition!; void Tag() { t.Klick("vorspulen", ("wie", "tag")); for (int k = 0; k < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; k++) t.Klick("antwort", ("nr", 0)); }
+            for (int i0 = 0; i0 < 12 && t.Seite == Seitennamen.Expedition && x.Da.Count(o => o.Wo > 0) < 2; i0++) Tag(); if (t.Seite != Seitennamen.Expedition) continue; foreach (var l in x.Leute.Where(l => !l.M.Spieler)) Setze(l.M.Koerper, "Energie", 0.5); Tag(); if (t.Seite != Seitennamen.Expedition) continue;
+            var abend = t.Werte["abend"]!.AsArray().Select(S).ToArray(); int i = Array.FindIndex(abend, z => z.Contains("cannot go on", StringComparison.Ordinal)); if (i < 0) continue; gesehen++;
+            Console.WriteLine("       " + string.Join(" | ", abend)); Ist.Wahr(i + 1 < abend.Length && (abend[i + 1].Contains("camp", StringComparison.OrdinalIgnoreCase) || abend[i + 1].Contains("disappeared", StringComparison.Ordinal)), "danach steht, wo er ist: " + string.Join(" | ", abend));
+        }
+        Ist.Wahr(gesehen > 0, "jemand ist zusammengebrochen");
+    }
 }
