@@ -53,7 +53,7 @@ public sealed partial class Spielwerte
     {
         // Beim Abstieg ist nur noch wichtig, wenn jemandem etwas passiert (FIX-6)
         var x = Ex!; if (_abendVor is not { } vorher || !_spult) _abendVor = vorher = x.Lager.Select(l => (l.Weg, l.Steht, l.MaterialKg, l.Rationen, l.Flaschen)).ToArray(); if (!_spult || _abendAb < 0) { _abendAb = x.Meldungen.Count; _weg.Clear(); } int ab = x.Ereignisse.Count; x.SelbstGewaehlt = _t.VonHand.Any(h => h.Wer == _t.Ich); _t.SeileVorher = !_t.OhneRoute && Seilfelder is { Count: > 0 } oben ? oben[^1] : -1; x.Notruf = HoertNotruf; _t.Ruf = ""; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage) && !(x.ZiehtAb && g is (Haltegrund.GutesWetter or Haltegrund.GruppeZurueck or Haltegrund.EssenKnapp or Haltegrund.ZeitReichtNicht))).Distinct().ToList(); _t.Haltangaben = new(x.Haltangaben);
-        _weg.AddRange(x.Ereignisse.Skip(Math.Min(ab, x.Ereignisse.Count)).Where(e => e.Kennung is "berg.heimgehen" or "berg.suche_aufgegeben" && e.Beteiligte.Count > 0)); _t.Gemeldet = _kern.Lagerszenen?.Tagebuch.Count ?? 0; _kern.Lagerszenen?.Tag();
+        _weg.AddRange(x.Ereignisse.Skip(Math.Min(ab, x.Ereignisse.Count)).Where(e => e.Kennung is "berg.heimgehen" or "berg.suche_aufgegeben" && e.Beteiligte.Count > 0)); _t.Gemeldet = _kern.Lagerszenen?.Tagebuch.Count ?? 0; _t.ImLager = Lagervorfaelle(x).ToList(); _kern.Lagerszenen?.Tag();
         _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); if (ReferenceEquals(Ex, x)) _t.Abend = Fmt.Fest(() => Abendsaetze(vorher).Select(s => new[] { s })).Select(s => s[0]).ToList(); BisHeute(x.Heute); MerkeRuf();
     }
     /// <summary>Auch von fremden Gruppen kann ein Hilferuf kommen. Dafür vergeht bei ihnen erst der Tag.</summary>
@@ -544,6 +544,8 @@ public sealed partial class Spielwerte
 
     // ---- Bericht einer Expedition --------------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Was bisher gemerkt ist, und was noch in den Meldungen von heute steht.</summary>
+    private IEnumerable<Lagervorfall> Lagervorfaelle(Expedition x) => _t.ImLager.Concat(x.Ereignisse.Where(e => e.Kennung is "berg.verletzt_schwer" or "berg.gerettet" && e.Beteiligte.Count > 0).Select(e => new Lagervorfall(e.Beteiligte[0], e.Tag, e.Kennung == "berg.gerettet"))).Distinct();
     private IEnumerable<JsonObject> Expeditionsbericht()
     {
         if (_kern.Expedition is not { } x) yield break; string Wer(IEnumerable<int> l) => string.Join(", ", l.Select(n => n == _t.Ich ? T("szene.du") : K(n).Name)); bool tot = !Mich2(x).M.Lebt;
@@ -552,9 +554,9 @@ public sealed partial class Spielwerte
         var verletzt = x.Leute.Where(l => l.M.Koerper.Leiden.Any(y => Szenen.Szenenfolge.StehtImBericht(y.Art))).Select(l => T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", string.Join(", ", l.M.Koerper.Leiden.Where(y => Szenen.Szenenfolge.StehtImBericht(y.Art)).Select(y => T(Koerpertexte.Schluessel(y.Art))).Distinct())))).ToArray(); yield return Paar(T("szene.bericht_verletzt"), verletzt.Length == 0 ? T("szene.niemand") : string.Join("; ", verletzt));
         foreach (var h in _kern.AlleinHeim.DistinctBy(h => h.Nummer)) yield return Paar(T("seite.spiel_allein_heim"), h.Tage is { } t ? T("seite.spiel_allein_heim_da", ("wer", Wer(new[] { h.Nummer })), ("tage", Tage(t))) : T("seite.spiel_allein_heim_nicht", ("wer", Wer(new[] { h.Nummer }))), h.Tage is null ? "achtung" : "");
         // Unfälle und Rettungen: was im Lager gemeldet wurde, und was auf den eigenen Etappen geschah (FIX-14, Punkt 6)
-        foreach (var e in x.Ereignisse.Where(e => e.Kennung == "berg.verletzt_schwer" && e.Beteiligte.Count > 0)) yield return Paar(T("szene.bericht_unfall"), T("szene.wer_was", ("wer", Wer(e.Beteiligte)), ("was", Fmt.TagMonat(e.Tag))), e.Beteiligte.Contains(_t.Ich) ? "achtung" : "");
+        var lager = Lagervorfaelle(x).ToArray(); foreach (var u in lager.Where(u => !u.Gerettet)) yield return Paar(T("szene.bericht_unfall"), T("szene.wer_was", ("wer", Wer(new[] { u.Wer })), ("was", Fmt.TagMonat(u.Tag))), u.Wer == _t.Ich ? "achtung" : "");
         foreach (var v in _t.Vorfaelle.Where(v => v.Art is >= Vorfallart.Mittel and <= Vorfallart.SehrSchwer)) yield return Paar(T("szene.bericht_unfall"), T("szene.wer_was", ("wer", Wer(new[] { v.Kletterer })), ("was", Fmt.Unfallhergang(v))), v.Kletterer == _t.Ich ? "achtung" : "");
-        foreach (var (wer, tag) in x.Ereignisse.Where(e => e.Kennung == "berg.gerettet" && e.Beteiligte.Count > 0).Select(e => (e.Beteiligte[0], e.Tag)).Concat(_t.Vorfaelle.Where(v => v.Art == Vorfallart.Gerettet).Select(v => (v.Kletterer, v.Tag))).Distinct()) yield return Paar(T("szene.bericht_gerettet"), T("szene.wer_was", ("wer", Wer(new[] { wer })), ("was", Fmt.TagMonat(tag))), "ok");
+        foreach (var (wer, tag) in lager.Where(u => u.Gerettet).Select(u => (u.Wer, u.Tag)).Concat(_t.Vorfaelle.Where(v => v.Art == Vorfallart.Gerettet).Select(v => (v.Kletterer, v.Tag))).Distinct()) yield return Paar(T("szene.bericht_gerettet"), T("szene.wer_was", ("wer", Wer(new[] { wer })), ("was", Fmt.TagMonat(tag))), "ok");
         foreach (var l in x.Leute.Where(l => !l.M.Lebt)) yield return Paar(T("szene.bericht_tot"), T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", l.Tod is { } td ? Fmt.Todeshergang(td) : T(Koerpertexte.Schluessel(l.M.Koerper.Ursache)))), "achtung");
     }
     private Expeditionsteilnehmer Mich2(Expedition x) => x.Leute.First(l => l.Nummer == _t.Ich);
