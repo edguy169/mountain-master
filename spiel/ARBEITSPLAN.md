@@ -44,3 +44,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **5G abgegeben und angenommen (01.01.2027, 12:28 Uhr):** Prüfer 8 am Prototyp, 20 Funde, keiner schwer. Seine Entscheidungen: Unterzeile nur, wenn sich die Antworten unterscheiden. Anmarschtexte nicht streichen, WM-ZEIT braucht sie für den Anmarsch (Anfrage 76). Konzept erst nach dem Eichen nachziehen. 5G ist frei.
 
 **WM-LEUTE abgegeben und angenommen (13:30 Uhr),** Seiten der Kletterer. Nacharbeit mit acht kleinen Punkten steht in `AUFTRAG_WM_SEITEN.md`, Prompt ausgegeben (13:58 Uhr), zehn Punkte.
+
+**14:50 Uhr, geprüft und angenommen:** 5A (Prüfer 1 am Prototyp, 61 Funde, 3 schwer), 5F (Prüfer 7 im World Mode, 19 Funde), S4e (EICHEN-M, beide Teile, nur gemessen). Am Prototyp fehlen noch 5H und 5I, dann 5D. Im World Mode fehlt nur noch 5D, von ihm kam seit dem Start nichts auf GitHub.

@@ -357,3 +357,10 @@ Nachgesehen: Die Ungenauigkeit der Vorhersage ist gebaut (P80). Mit Radio stimme
 Regel für die nächste Runde, **vor** jedem Drehen: Alle 148 Stellen mit „EICHEN“ im Programm und die in den Daten in eine Tabelle: was geändert, warum, steht es im Konzept oder gibt es eine echte Quelle, oder war es nur, damit die Zahl passt. Was nur die Zahl passend macht, wird zurückgenommen, sobald die Ursache behoben ist. Erst danach neu messen und drehen.
 
 **Noch ein Verdacht (Prüfer 8, 01.01.2027):** Über 6.800 m verlangt das Konzept zwei Ruhetage nach jeder Last, das Spiel gibt einen nach drei Lasten (offene Frage in `BERICHT_EICHEN_EVEREST.md`). Auch das macht die Höhe weniger anstrengend. Gehört in die Tabelle der alten Flicken.
+
+## Nach EICHEN-M (Betreuer, 01.01.2027)
+
+- **Flaschen, nachgesehen** (ExplorersWeb nach Himalayan Database, Leute auf dem Gipfel bis 1999, davon ohne Flaschen): Annapurna 96 von 107, Dhaulagiri 231 von 299, Makalu 96 von 156. Unsere Messung nahm immer Flaschen, an den kleineren Achttausendern war das die Ausnahme. Künftig in dieser Mischung messen, und die Expeditionen im Spiel sollen auch so wählen.
+- **Spuren:** Der Fehler ist echt, ändert aber fast nichts. Trotzdem beheben.
+- **Breite der Lawinen:** Vorschlag des Betreuers, wartet auf den Auftraggeber: G1 baut jetzt nur die Berge, an denen geeicht wird, mit der breiten Rechnung neu. Geeicht wird an diesen, danach alle übrigen Karten in einem Zug.
+- **Nach dem ersten Gipfel neu entscheiden:** wartet auf den Auftraggeber.
