@@ -33,4 +33,6 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 | 5F | World Mode, Rest von Liste 3, Zweig redwm |
 | 5D | World Mode, Gegenprüfer, Zweig redwm (seit etwa 10:37 Uhr) |
 
+Prompt ausgegeben (11:05 Uhr): TEXTE, dritte Runde der Textproben.
+
 Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), S6, WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
