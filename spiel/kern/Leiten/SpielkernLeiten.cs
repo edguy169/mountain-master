@@ -123,7 +123,8 @@ public sealed partial class Spielkern
     {
         double gipfel = Gelaende!.Z[linie.Ziel]; var chef = kletterer.First(l => l.Nummer == leiter); var p = kletterer.ToDictionary(l => l.Nummer, l => new Person(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(f => (double)l.Koerper.MitAlter((Faehigkeit)f)).ToArray()) { Nummer = l.Nummer, Wesen = l.Wesen, Vertraut = l.Vertraut });
         bool geht = !GiltAlsUnmoeglich(linie, tag, true, false, false), glaubt = chef.Spieler || chef.Wesen.Hat(Wesen.Visionaer), er = geht || glaubt; var ich = kletterer.FirstOrDefault(l => l.Spieler)?.Nummer; var sagt = zumSpieler = ich is not { } i || chef.Spieler ? Flaschenwort.Laesst : Flaschenwahl.Wort(p[leiter], p[i], gipfel, er);
-        return Flaschenwahl.Ohne(p[leiter], p.Values, gipfel, x => geht || Glaube.MachtMit(x.Wesen.Hat(Wesen.Visionaer) || x.Nummer == leiter && glaubt, glaubt && x.Nummer != leiter, x.Vertrauen(p[leiter])), x => x.Nummer == ich ? spieler : null,
+        bool Denkbar(Person x) => geht || Glaube.MachtMit(x.Wesen.Hat(Wesen.Visionaer) || x.Nummer == leiter && glaubt, glaubt && x.Nummer != leiter, x.Vertrauen(p[leiter]));
+        return Flaschenwahl.Ohne(p[leiter], p.Values, gipfel, Denkbar, x => x.Nummer == ich ? spieler : !Flaschenwahl.Fraglich(gipfel) || Denkbar(x) && Flaschenwahl.WillOhne(x, gipfel, familie: kletterer.First(l => l.Nummer == x.Nummer).Familie),
             x => muessen?.Contains(x.Nummer) == true ? Flaschenwort.RedetEsAus : chef.Spieler ? Flaschenwort.Laesst : x.Nummer != ich ? null : sagt == Flaschenwort.Verbietet ? sagt : Flaschenwort.Laesst);
     }
 

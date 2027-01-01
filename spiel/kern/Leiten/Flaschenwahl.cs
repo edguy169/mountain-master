@@ -28,9 +28,10 @@ public sealed class Flaschenwahl
     private static double Ueber((double Ab, double Hoehe, double Ausdauer)[] t, double hoehe, double ausdauer, double gipfel) { var b = t.LastOrDefault(x => gipfel >= x.Ab); return Math.Min(hoehe - b.Hoehe, b.Ausdauer > 0 ? ausdauer - b.Ausdauer : double.PositiveInfinity); }
     public bool KannOhne(double hoehe, double ausdauer, double gipfel) => !Fraglich(gipfel) || Luft(hoehe, ausdauer, gipfel) >= 0;
     /// <summary>Ist es ihm das wert? Gerechnet wird wie zuhause beim Planen (P59): was ihm an Höhe fehlt und wie hoch es ist, gegen das, was er mit seinem Charakter für ein großes Ziel in Kauf nimmt.</summary>
-    public bool WillOhne(Person p, double gipfel, Zielgewicht ziel = Zielgewicht.Gross)
+    /// <param name="familie">Mit Familie nimmt er weniger in Kauf (P269).</param>
+    public bool WillOhne(Person p, double gipfel, Zielgewicht ziel = Zielgewicht.Gross, double familie = 1)
     {
-        if (Luft(p[Faehigkeit.Hoehe], p[Faehigkeit.Ausdauer], gipfel) < 0) return false; return Gefahr(p, gipfel) <= _e.Grenze(p, new Zielumstand(ziel));
+        if (Luft(p[Faehigkeit.Hoehe], p[Faehigkeit.Ausdauer], gipfel) < 0) return false; return Gefahr(p, gipfel) <= _e.Grenze(p, new Zielumstand(ziel, Familie: familie));
     }
     /// <summary>So gefährlich ist es für ihn ohne Flasche, auf der Skala, mit der sie zuhause planen.</summary>
     private double Gefahr(Person p, double gipfel)
