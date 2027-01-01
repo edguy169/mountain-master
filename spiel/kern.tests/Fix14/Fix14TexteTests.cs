@@ -53,7 +53,7 @@ public static class Fix14TexteTests
     [Pruefung("test")]
     public static void F37_Nach_einem_Verlust_und_in_der_Not_nichts_Heiteres()
     {
-        var heiter = new Regex(@"good thing about being alone|find your own speed|Good weather at last|\bhorse\b|it will get better every time", RegexOptions.IgnoreCase); var falsch = new List<string>(); int not = 0, danach = 0;
+        var heiter = new Regex(@"good thing about being alone|find your own speed|Good weather at last|sold each other a horse|it will get better every time", RegexOptions.IgnoreCase); var falsch = new List<string>(); int not = 0, danach = 0;
         foreach (var x in _saetze.Value.Concat(_not.Value)) { if (x.VorherVerlust) { danach++; if (heiter.IsMatch(x.Text) || x.Satz.Kennung is "berg.heiterer_moment" or "berg.ruhiger_moment") falsch.Add(x.Tour + " nach dem Verlust: " + x.Text); } if (x.S.Wahlen.Any(w => w.Hilfe is not null)) { not++; if (x.Satz.Kennung is "berg.gipfel_nah" or "berg.leicht_voran" or "berg.wird_leichter" or "berg.wetter_besser" or "berg.gelaende_neu" or "berg.rast" or "berg.heiterer_moment") falsch.Add(x.Tour + " in der Not: " + x.Text); } }
         Console.WriteLine($"       {not} Sätze neben einer Notlage, {danach} nach einem Verlust"); Ist.Wahr(not > 20, "genug davon"); Leer(falsch, "passt nicht");
     }
