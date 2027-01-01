@@ -53,6 +53,17 @@ Noch nicht fertig. Die Seite in einfachen Worten kommt zum Schluss.
 Touren je gelebtem Monat: Spieler im Mittel 0,43, als anderer 0,54. Bei 6 von 8 Figuren hat der andere mehr. Acht Figuren sind wenig, nach dem ersten Unterschied laufen die Würfel auseinander.
 
 ## Arten
+
+## 4.7 (B, Art 1) Beim Mitbringen auf kleine Touren wird die eigene Figur immer übergangen
+
+- **Was der Spieler erlebt:** Ein Mitkletterer fragt den Leiter, ob ein Freund noch mitdarf. Ist dieser Freund die eigene Figur, passiert nichts. Er wird weder mitgenommen noch gefragt.
+- **Nachstellen:** `Wm.dll mitbringen 150 <Saat>`, Saaten 2, 4, 6, 7, 8. Zwei andere planen eine Tour im Sommer 1963, der Mitkletterer hat als einzigen engen Freund die Figur. Dieselbe Welt einmal mit der Figur als Spieler, einmal als anderer.
+- **Erwartet:** Konzept „Freunde von Freunden“: Wer die Tour plant, entscheidet. Ist die Figur gemeint, wird sie gefragt, ob sie mitwill.
+- **Bekommen:** Als anderer 43 von 43 Mal mitgenommen. Als Spieler 0 von 43, keine Frage. (Saaten 1, 3, 5: die Figur hätte in beiden Fällen keine Zeit, dort ohne Aussage.)
+- **Ursache:** `Beziehungen/Kennen.cs`, `BringtJemandMit`: `if (f.Leute.Contains(freund) || IstSpieler(freund) || ...) continue;`
+- **Wo noch:** Dieselbe Zeile überspringt auch die Figur als Mitkletterer (`IstSpieler(w)`). Das ist richtig, denn die Figur soll selbst entscheiden, aber eine Frage „willst du jemanden mitbringen“ gibt es dafür nicht (nur gelesen, nicht nachgestellt).
+- **Vorschlag:** Die eigene Figur nicht überspringen, sondern ihr die Einladung als Frage stellen.
+
 | Art | Stand |
 |---|---|
 | 1 Sonderweg Spieler | in Arbeit, 5 Funde |
