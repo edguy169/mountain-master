@@ -103,3 +103,13 @@ F46 C Glockner-Bericht: "Time 2 hours", "waited 1 day before setting out", obwoh
 F47 C Mit 16 und 17 wörtlich dieselbe Szene (Kirchmair nimmt einen anderen). (h3_kind)
 26. h4_kind Saat 302, Schweiz (Grindelwald): ganze Kindheit mit den jeweils anderen Antworten, gespeichert/geladen gleich (Säntis 1959), umgekehrt, Warnungen übergangen. F45 ein zweites Mal (Mönch). F40 (2,757 statt 2,799), F42 (your own line am Schilthorn).
 F48 C Mit 16 an der Jungfrau: Gipfel "around 11 pm", von 2 pm bis 11 pm kein Satz, die Nacht wird nicht erwähnt. (h4_kind, 9.7.1961)
+
+## Spiele 27 bis 31: Abenteuer
+27. h5 Saat 401, Grönland 1975, halbe Rationen (Warnung "Only on half rations" übergangen), geladen gleich, bis zum Ende (18 Tage). Kein Umkehren.
+28. h6 Saat 402, Taklamakan ohne Kamele mit 4 Tagen Essen: "Go on" gewählt, Spiel kehrt um. h6b genauso, vorher geladen gleich.
+29. h7 Saat 403, Grand Canyon mit 1 Tag Essen, geladen gleich, angekommen.
+30. h7b Saat 403, ebenso, "Turn back" mit Rückfrage, Bericht "gave up", geladen gleich.
+F49 B "Go on" (No way) gewählt: sofort Bericht "You gave up and got out safely", Begleiter "I'm not", keine Frage, obwohl der Knopf "Go on alone" da war. AbenteuerEntscheiden.cs Einigen (Leiter hat das letzte Wort). Bild F49. (h6, h6b Saat 402)
+F50 C Ankunftstag: "you will be there today" und "Day 3, and you have done it" im selben Absatz. (h5, h7)
+F51 C Grönland: 10 °C klar und "It snows. Your shoulders turn white". (h5, Tag 17)
+F52 C Grönland: "Half portions" an Tag 2, an Tag 8 "From now on there are half rations". (h5)
