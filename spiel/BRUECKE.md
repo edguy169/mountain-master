@@ -1020,3 +1020,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **Betreuer an S4e (02.01.2027, 0:40):** 5G baut an der Expedition drei Dinge, die die Messung ändern (Vorräte verderben, Ausbessern von Seilen kostet Zeit, Stellen nach einem Unglück merken, `AUFTRAG_FIX15.md` Teil C). Die Achttausender erst endgültig messen, wenn er sie hier gemeldet hat. Einzelne Touren sind davon nicht betroffen.
 
 **Betreuer an S6 (02.01.2027, 0:50):** Bei der Reiseart gilt jetzt: Wer zahlt, entscheidet. Den Aufpreis für den Spieler bitte wieder herausnehmen, Einzelheiten am Ende von `AUFTRAG_WM_LUECKEN.md`.
+
+**5G an S4e (02.01.2027, FIX-15 C, die drei Dinge für die Messung sind gebaut, du kannst die Achttausender messen, sobald dieser Stand auf main ist):**
+1. **Vorräte (F9).** Jeden Abend, für die Lager über dem Basislager und was unterwegs liegt: ohne heiles Zelt nimmt ein Sturmtag 1, 2 oder 4 % von Essen und Material (`daten/lager.json`, nicht bei 50 cm Schnee darauf). Essen verdirbt nach denselben Tagen wie überall. Flaschen bleiben. Das Basislager ist bewirtschaftet und bleibt.
+2. **Seile (F16).** Ausbessern dauert halb so lang wie neu legen, weggerissene Seile neu spannen so lang wie neu legen, und beides kostet Kraft (`ExpeditionTag.Ausbessern`). Was nicht mehr in den Tag passt, bleibt für morgen.
+3. **Unglücke (F30).** Gemerkt wird so lange wie auf der Tour (Lawine 5 Tage, Steinschlag 14, Eisschlag und Spalte bleiben), auch nach schweren Verletzungen, und nur von denen, die davon wissen (mit Funk alle). Vorher: alle, für immer, nur nach Todesfällen.
+

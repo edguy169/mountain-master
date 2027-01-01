@@ -70,6 +70,13 @@ public static class ExpeditionTests
         }
         /// <summary>Wird gerufen, während jemand unterwegs ist oder schläft. So sieht eine Prüfung, wer dabei Flaschen nimmt.</summary>
         public Action? Nachsehen;
+        /// <summary>FIX-15: was Wind, Alter, Seilarbeit und Unglücke auf diesem Berg tun. Ohne Angabe nichts.</summary>
+        public double Weht, Haelt = double.MaxValue, SeilStunden; public int Merkt = 3;
+        public double Verweht(int feld, DateOnly tag) => Weht;
+        public double EssenHaelt(double hoehe) => Haelt;
+        public (int Schaeden, bool Fort, double Stunden, bool Offen) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag, double hoechstens = double.MaxValue) => SeilStunden > 0 ? (1, false, Math.Min(SeilStunden, Math.Max(SeilStunden, hoechstens)), false) : (0, false, 0, false);
+        public IReadOnlyList<int>? Bahn(int von, DateOnly tag, MountainMaster.Kern.Bewegung.Unfallursache art, Func<double> wurf) => new[] { 2 };
+        public int Merktage(MountainMaster.Kern.Bewegung.Unfallursache art) => Merkt;
         public Umgebung Luft(double hoehe, DateOnly tag, double stunde) { Nachsehen?.Invoke(); double g = 22 - hoehe * .0062 - (stunde is < 7 or > 18 ? 6 : 0), w = Wetter(tag) == Phase.Gut ? 4 : 12; return new(tag, hoehe, g, g - w * (hoehe > 6500 ? 1 : .5), false, Wetter(tag) == Phase.Gut ? Himmel.Sonne : Himmel.Trueb); }
         public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w) { for (int i = 1; i < lager.Count; i++) if (tag.DayNumber - _von.DayNumber == Weg && i == Math.Min(3, lager.Count - 1) || Wetter(tag) == Phase.Sturm && lager[i].Hoehe > 6800 && w.Random() < .01) yield return i; }
     }

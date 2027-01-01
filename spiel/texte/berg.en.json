@@ -2426,7 +2426,17 @@
   "5": "You dig in the wrong place first. Then you find it.",
   "6": "The depot's where it ought to be."
  },
- "berg.depot_weg": {
+ "berg.vorrat_verweht": {
+  "1": "The wind has been through the stores at {ort}. Part of them is gone.",
+  "2": "At {ort} things are missing from the dump. The storm has taken them.",
+  "3": "You count what's left at {ort}. The wind has had some of it."
+},
+"berg.essen_verdorben": {
+  "1": "The food at {ort} has gone bad.",
+  "2": "You open the bags at {ort}. Nobody will eat that.",
+  "3": "The food stored at {ort} has been lying too long. It goes in the snow."
+},
+"berg.depot_weg": {
   "1": {"wenn": {"schnee_cm_ab": 30}, "text": "There are {schnee_cm} of new snow on everything. You can't find the depot."},
   "2": {"wenn": {"grund": "wind"}, "text": "The stick's lying on the ground, and the depot has blown away."},
   "3": "The depot isn't there. You dig in four places and then you give up.",

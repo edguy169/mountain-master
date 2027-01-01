@@ -3307,7 +3307,17 @@
   "5": "Du gräbst zuerst an der falschen Stelle. Dann findest du das Depot.",
   "6": "Das Depot ist dort, wo es sein soll."
  },
- "berg.depot_weg": {
+ "berg.vorrat_verweht": {
+  "1": "{ort}: Der Wind war an den Vorräten. Ein Teil ist weg.",
+  "2": "{ort}: Im Lager fehlt einiges. Das hat der Sturm geholt.",
+  "3": "{ort}: Beim Nachzählen fehlt etwas. Der Wind hat es mitgenommen."
+},
+"berg.essen_verdorben": {
+  "1": "{ort}: Das Essen ist verdorben.",
+  "2": "{ort}: Du machst die Säcke auf. Das isst keiner mehr.",
+  "3": "{ort}: Das Essen lag zu lange hier. Es bleibt im Schnee."
+},
+"berg.depot_weg": {
   "1": "Auf allem liegen {schnee_cm} Neuschnee. Das Depot findest du nicht.",
   "2": "Der Stock liegt am Boden, und das Depot hat der Wind geholt.",
   "3": "Das Depot ist nicht da. An vier Stellen gräbst du, dann gibst du auf.",
