@@ -81,3 +81,6 @@ Jede Seite über die echten Knöpfe bedient, in 1280 mal 720 und 1920 mal 1080, 
 5. **Bücher und Filme** sind keine eigene Seite. Auf „Arbeit und Geld“ steht ein Kasten mit dem laufenden Vertrag oder Angebot, ein Klick öffnet ein Blatt über der Seite (Anfrage 47). Geschrieben wird im Wochenplan.
 
 Noch zu ändern (Betreuer): beim Einlagern auch einzelne eigene Teile zeigen (Merkliste 58), Sperre ohne Genehmigung aus dem Kern nehmen statt fest 5 Jahre, frühere Tote in der Hall of Fame mit Gesicht.
+6. **Kredit** schrumpft auf eine Zeile mit Knopf, der ein Blatt über der Seite öffnet. Dadurch ist Platz für den Kasten Bücher und Filme.
+
+**Freigegeben zum Bauen (Auftraggeber, 01.01.2027, 11:36 Uhr): Teil D samt allen Seiten aus Teil A, Chat S6.** Reihenfolge: Porträtfarben, dann die Seiten aus Teil A, dann Welt und Berg, dann Spielstände.
