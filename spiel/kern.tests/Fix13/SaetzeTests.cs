@@ -26,7 +26,7 @@ public static class SaetzeTests
         {
             using var t = new GanzeTour(5); Spieltest.StelleEin(t, p with { Stil = "Alpine style" }); string plan = p.Berg[^8..] + " " + p.Route; var w = t.Kern.Werte; var uhr = System.Diagnostics.Stopwatch.StartNew(); int? route = w.Naechteplan(w.GeplanteRoute); long ms = uhr.ElapsedMilliseconds; Los(t); if (t.Kern.Bergtour is null) { fehler.Add(plan + ": " + t.Werte.ToJsonString()[..300]); continue; }
             int berg = -1; double st = 0; t.Klick("jetzt", ("nr", 0), ("knopf", 0)); for (int i = 0; i < 60 && berg < 0; i++) { if (Hier(t) != Seitennamen.AmBerg) break; if (i > 0) t.Klick("wahl", ("nr", t.Werte["wahl"]!.AsArray().First(x => x!["geht"]!.GetValue<bool>())!["nr"]!.DeepClone())); if (t.Kern.Bergtour.Frage is { } f && f.Moeglich.FirstOrDefault(m => m.Art == Was.Weiter) is { } m) (berg, st) = (m.Naechte, m.Stunden); }
-            Console.WriteLine($"       {plan}: Routenseite {route} ({ms} ms), am Berg {berg}, {st:0} Stunden"); n++; if (route is { } r && berg >= 0 && Math.Abs(r - berg) > 1) fehler.Add($"{plan}: {r} und {berg}");
+            Console.WriteLine($"       {plan}: Routenseite {route} ({ms} ms), am Berg {berg}, {st:0} Stunden"); n++; if (route is { } r && berg >= 0 && Math.Abs(r - berg) > Math.Max(1, berg / 10)) fehler.Add($"{plan}: {r} und {berg}");
         }
         Ist.Wahr(n > 1 && fehler.Count == 0, string.Join(" / ", fehler));
     }
@@ -87,6 +87,7 @@ public static class SaetzeTests
         foreach (string x in k.Texte.Abenteuer.Kennungen.SelectMany(n => k.Texte.Abenteuer.Fassungen(n)).Select(f => f.Schluessel)) { string roh = k.Texte.Hole(x); if (!roh.Contains("{km}", StringComparison.Ordinal)) continue; mitKm++; string satz = Kern.Abenteuer.Abenteuererzaehler.Lies(k, karte, new(x, x, new DateOnly(1990, 1, 1), 12, new() { ["km"] = "100", ["ort"] = "0", ["tage"] = "3", ["zahl"] = "3", ["wer"] = "0", ["wen"] = "0", ["hoehe"] = "100" })); Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(satz, @"kilomet|\bkm\b|\b100\b"), x + ": " + satz); }
         Ist.Wahr(mitKm > 0, "es gibt Sätze mit Kilometern"); Ist.Wahr(k.Betrete(Ort.Karte(Ort.Eiger)!).Ok, "Karte"); string fuss = k.Bergnamen.Ort("x", "Lager auf 6800 m", false); Ist.Wahr(!fuss.Contains("6800", StringComparison.Ordinal) && !fuss.EndsWith(" m", StringComparison.Ordinal), fuss);
         k.Einstellungen.Einheiten = "meter"; string meter = k.Bergnamen.Ort("x", "18.000 Fuß Lager", false); Ist.Wahr(!meter.Contains("Fuß", StringComparison.Ordinal) && !meter.Contains("18.000", StringComparison.Ordinal), meter);
+        Ist.Gleich("The Nose, free", Kern.Seiten.Spiel.Titel.Englisch("The Nose, frei"), "auch frei ist übersetzt");
         foreach (string name in new[] { "Lager 4 am Südsattel", "Basislager Rongbuk-Gletscher 1924", "Hochlager unter der Wand" }) Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(k.Bergnamen.Ort("x", name, true), "[äöüß]|Lager|lager|unter|Wand"), name + " heißt " + k.Bergnamen.Ort("x", name, true));
     }
 

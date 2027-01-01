@@ -128,18 +128,18 @@ public sealed partial class Spielwerte
             _z.BergOffen ? Ausgangszeile() : Routenzeile(true), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
         };
         if (!_z.BergOffen && !OhneRoute && Schwerste(b) is { Length: > 0 } schwer) l.Insert(6, Zeile("", "seite.route_schwerste", schwer, 0)); if (Winterwort(b) is { Length: > 0 } winter) l.Insert(5, Zeile("", "seite.ziel_winter", winter, 0));
-        l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
+        l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz, 0));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
         if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
         if (KannAufZeit && !OhneRoute && !_z.BergOffen) { l.Add(Zeile("zeit", "seite.zeit_zeile", JaNein(_z.AufZeit))); if (_z.AufZeit) l.Add(Zeile("", "seite.zeit_bestzeile", Bestwort, 0)); }
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
-        if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
+        if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"), 0)); }
         if (!MitLagern) l.Add(Zeile("los", "seite.ziel_los", Loswort(_z.Losgehzeit), Loszeiten.Select(Loswort), Array.IndexOf(Loszeiten, _z.Losgehzeit)));
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); l.Add(Zeile("bescheid", "seite.ziel_bescheid", JaNein(_z.Bescheid))); }
         if (!_z.BergOffen && Abstiegsrouten(b) is { Count: > 0 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Select(r => r.Name).Prepend(T("seite.abstieg_selbst")), wege.ToList().FindIndex(r => r.Id == _z.Abstieg) + 1));
         l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
         // ANNAHME: ab der Höhe, bis zu der man sich oben erholt, sagt die Figur, was ohne Lager fehlt
-        if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe")));
+        if (!MitLagern && b.Hoehe > _kern.Basislagerregeln.ErholungBis) l.Add(Zeile("", "seite.ziel_figur", T("seite.ziel_figur_hoehe"), 0));
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
         l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
         return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = _z.BergOffen ? Gebietsname(g) : Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = _z.BergOffen ? Berge(Gebiet).OrderByDescending(x => x.Hoehe).Select(x => Bilder.GetValueOrDefault(x.Id, "")).FirstOrDefault(x => x.Length > 0) ?? "" : Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = _z.BergOffen ? new JsonArray() : Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["hinweis"] = _z.BergOffen || OhneRoute || _z.Linien.Gewaehlt is not null || Zielroute is not { } zr ? "" : Freihinweis(zr.Id) };
