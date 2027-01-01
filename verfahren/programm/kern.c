@@ -165,6 +165,29 @@ void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,
 #undef TRIFF
 }
 
+/* Eisschlag je Abbruch (P102, KARTEN-S 9). Jede Zone bricht zgew mal am Tag, und jeder Abbruch hat eine von nk Groessen.
+   Je Zone zi und Groesse k: GE Anteil an allen Abbruechen mal Korrektur fuer die Breite, TA wie flach die Linie vom Abbruch hoechstens
+   sein darf, RA wie viele Zellen zu jeder Seite getroffen werden. Die Groessen stehen aufsteigend, die groesste laeuft am weitesten.
+   S: Treffer je Tag und Zelle. SG (darf 0 sein): dasselbe nur fuer Groessen ab gross. */
+void eisfall(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,float MU,float MD,const float*zgew,int nk,
+             const float*GE,const float*TA,const int*RA,int gross,float*S,float*SG,uint32_t saat){
+  const int di[8]={-1,-1,-1,0,0,1,1,1},dj[8]={-1,0,1,-1,1,-1,0,1}; const float ln[8]={1.414f,1,1.414f,1,1,1.414f,1,1.414f};
+  long n=(long)h*w; int32_t*se=(int32_t*)calloc((size_t)nk*n,sizeof(int32_t)); int32_t marke=0; uint32_t s=saat?saat:1;
+  for(int zi=0;zi<nz;zi++){ long a=zs[zi],b=zs[zi+1]; if(b<=a) continue; const float*ge=GE+(long)zi*nk,*ta=TA+(long)zi*nk; const int*ra=RA+(long)zi*nk;
+    for(int p=0;p<np_;p++){ marke++; long cur=zc[a+zufall(&s)%(uint32_t)(b-a)]; const long c0=cur; const float z0=z[c0]; float v2=25; int prev=-1,ab=0;      /* ab: kleinste Groesse, die noch laeuft */
+      for(int it=0;it<500&&ab<nk;it++){ int i=cur/w,j=cur%w; if(i<2||j<2||i>h-3||j>w-3) break;
+        float pr[8],sum=0; for(int d=0;d<8;d++){ long t=(long)(i+di[d])*w+(j+dj[d]); float g=(z[cur]-z[t])/(ln[d]*C),bon=0;
+          if(prev>=0){int e=abs(d-prev); if(e>2)e=2; bon=.18f*(1.f-e/2.f);} float q=g+bon; q=q>0?q*q*q:0; pr[d]=q+1e-12f; sum+=pr[d]; }
+        float u=(zufall(&s)>>8)*(1.f/16777216.f)*sum,acc=0; int d=0; for(;d<7;d++){acc+=pr[d]; if(acc>u) break;}
+        long t=(long)(i+di[d])*w+(j+dj[d]); float l=ln[d]*C; v2=(v2+2*9.81f*(z[cur]-z[t]-MU*l))*expf(-2*l/MD); if(!(v2>4.f)) break;
+        float hd=C*hypotf((float)(t/w-c0/w),(float)(t%w-c0%w)); if(hd>2*C) while(ab<nk&&z0-z[t]<ta[ab]*hd) ab++;
+        cur=t; prev=d; int ci=cur/w,cj=cur%w;
+        for(int k=ab;k<nk;k++){ int r=ra[k]; float g=zgew[zi]*ge[k]/np_; int32_t*sk=se+(long)k*n;
+          for(int y=-r;y<=r;y++) for(int x=-r;x<=r;x++){ int a_=ci+y,b_=cj+x; if(a_<0||b_<0||a_>=h||b_>=w||y*y+x*x>r*r) continue;
+            long o=(long)a_*w+b_; if(sk[o]!=marke){ sk[o]=marke; S[o]+=g; if(SG&&k>=gross) SG[o]+=g; } } } } } }
+  free(se);
+}
+
 /* Schartenhoehe aller Gipfel eines Rasters (P215). o: Zellen von oben nach unten sortiert. prom: Hoehe ueber der Scharte zum
    naechsten hoeheren Gipfel (0 fuer Zellen, die kein Gipfel sind), eltern: dessen Zelle (-1 beim hoechsten). */
 static int pfind(int*el,int a){while(el[a]!=a){el[a]=el[el[a]];a=el[a];}return a;}
