@@ -133,3 +133,9 @@ F60 C "There is Fabio ... You run" und zugleich "1,390 m to go. About 15 hours, 
 F61 A Bericht: nach "What happened after" und zurück auf "The climb" springen Zeit und höchster Punkt (21 Tage/5,829 m zu 63 Tage/7,294 m; g35 47 Tage/5,076 zu 57 Tage/5,901). 2 von 2.
 F62 C K2 mit 10 Lagern: Namen abgeschnitten ("Y...", "H.. gil"), "Camp 1" und "Base camp" übereinander. (g35)
 F63 C Wanderweg Zugspitze, Rettungsabstieg: "You and Stephen Kennedy do not agree", Stephen Kennedy kam vorher nicht vor, kein Anlass, keine Folge. berg.uneinig 3. (g36, 1,340 m, 3. Juni 9 pm)
+
+## Letzte Läufe (Alte Funde, Lawine 2, Spaltensuche)
+F64 C Mont Blanc Grands Mulets: auf 3,424 m nach Stunden Startsätze ("You stand at the start on your own ... You start climbing", "The foot of the climb"). s602, p612, p613, p616, p617, p618, j302. q618 = p618 nachgespielt.
+g43 Saat 308: zweite Lawine (Probe "!not verschuettet"), gespeichert/geladen gleich, Warnung übergangen (Aufbruch im Sturm), ausgegraben, Partner tot, umgekehrt. Danach "Alone you find your own speed, and it is a good one today" (gehört zu F03).
+s601 bis s608, p611 bis p619: Spaltensturz am Mont Blanc gesucht, 17 Touren, keiner.
+u500 bis u509: Umkehren 10 von 10 befolgt. w520 bis w525: 5 Tage warten, keine Retter. g37 bis g42: alte Funde (Profil, Route ansehen, Laden, Rucksäcke, Alleingang, Nanga Parbat).
