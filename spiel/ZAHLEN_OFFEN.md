@@ -107,3 +107,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | RETTUNG | Einer der Helfer verunglückt unterwegs | Mit derselben Chance, mit der er vorher gerechnet hat. Er bricht sich das Bein, und die anderen kehren mit ihm um | So lassen |
 | 31.12.2026 | RETTUNG | Suche in einer Expedition | Zwei Runden zu vier Stunden am Tag, höchstens vier Leute. Heruntergebracht wird an höchstens zehn Stunden am Tag | So lassen |
 | 31.12.2026 | RETTUNG | Frage beim Hinunterbringen | Der Spieler wird alle vier Stunden neu gefragt | Vier Stunden |
+| 01.01.2027 | Betreuer | Stellen nach Menschen benannt (Merkliste 54) | Wie oft eine markante Stelle ohne echten Namen nach dem benannt wird, der dort zuerst kletterte | Startwert bei einer von drei neuen Routen, höchstens eine Stelle je Route. Stellen, die in echt nach jemandem heißen, immer |
