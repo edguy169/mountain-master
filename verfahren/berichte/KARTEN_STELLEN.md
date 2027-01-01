@@ -2218,4 +2218,8 @@ Die echten Zahlen stehen in `EICHEN_ECHTE_ZAHLEN_v2.md`, für Pakistan gibt es k
 - Eis im unteren Eisbruch am Kangchendzönga: Gibt es Zahlen zu Unfällen?
 
 ### Prüfungen
-@@PRUEF@@
+- Karte: `gefahr_neu.py pruefe` 0 Fehler, Ortsnamen und Stellen nach Menschen 0 Fehler in 320 Karten, alle 320 Etappenblätter passen.
+- Nur die betroffenen Prüfungen im Spiel, kein Gesamtlauf. Alte Spielstände laden.
+- Rot und schon bekannt, für S4e: `Ein_kleineres_Ziel` und `Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`, beide am Eiger.
+- Rot und neu: `Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` (Everest). Sie ist mit der alten Karte vom Manaslu genauso rot, liegt also nicht an diesem Auftrag. Ein unbeliebtes Team darf dort an fremde Seile. Steht in der Brücke.
+- `Nach_fuenfzig_Jahren_ist_die_Welt_nicht_langsamer...` misst die Zeit und war rot, während daneben anderes lief. Allein laufend ist sie grün (11,5 Minuten).
