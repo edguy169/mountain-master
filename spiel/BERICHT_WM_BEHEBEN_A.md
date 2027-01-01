@@ -81,5 +81,5 @@ Alle 46 Nummern sind durch. 44 sind behoben, eine war im Spiel schon richtig (44
 - **Feste Prüfungen:** 41 neue in `spiel/kern.tests/Karriere/Beheben/`. Jede wurde auch auf dem alten Stand laufen gelassen und war dort rot, außer der zu Nr 44, weil es dort keinen Fehler gab. Die lange Karriere ist neu und wurde nur auf dem neuen Stand gespielt.
 - **Karriere von 1963 bis 2000:** ohne Absturz, mit drei Figuren nacheinander, 563 beantworteten Fragen und 74 Mal Speichern und Laden. Nach jedem Laden war alles genau wie vorher. Sieben Minuten.
 - **Betroffene Prüfungen:** Geld, Beziehungen, Familie, Planung, Expeditionen, Ruhm, Kindheit, ferne Touren und die Seiten der Karriere. Kein Gesamtlauf.
-- **Rot, aber nicht von hier:** zwei zu knappe Lagen bei den Sätzen am Berg (`In_jeder_Gegend_passen_mindestens_zwei`, schon vorher rot) und `Lawinen_holen_auch_fern_Seile_und_die_Karte_zeigt_dasselbe`. Die zweite ist auch ohne meine Änderungen rot, sie kam mit dem neuen Stand von Karten oder Berg.
+- **Rot, aber nicht von hier:** `Lawinen_holen_auch_fern_Seile_und_die_Karte_zeigt_dasselbe`. Sie ist auch ohne meine Änderungen rot und kam mit dem neuen Stand von Karten oder Berg.
 - **Angepasst:** Drei ältere Prüfungen kannten noch die alten Sätze oder die alte Regel zum Erbe.
