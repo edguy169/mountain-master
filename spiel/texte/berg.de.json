@@ -21,60 +21,61 @@
   "3": "Der Weg endet an der Straße. Deine Sachen sind drüben, und dieses eine Mal muss keiner mehr laufen."
  },
  "berg.pendel": {
-  "1": "Über euch ist der Fels blank. Drüben, ein Stück tiefer, ist ein Riss. Bleibt nur das Seil und ein Anlauf quer über die Wand.",
-  "2": "Keine Griffe, keine Risse, nichts. Aber dort drüben, weiter unten, geht es weiter. Mit dem Seil könnte man hinüberschwingen.",
-  "3": "Hier hört die Linie auf, und quer drüben fängt sie tiefer wieder an. Dazwischen sind nur glatter Fels und Luft.",
-  "4": "Kletternd kommt man da nicht hinüber. Ablassen und quer über die Wand laufen, das könnte gehen.",
-  "5": "Ablassen, laufen, den Riss packen. Das klingt einfach, solange keiner hinunterschaut."
+  "1": "Hier hört der Riss auf. Der nächste liegt seitlich und tiefer, und hinüber kommt man nur mit einem Pendel.",
+  "2": "Zum nächsten Riss hinüber gibt es keine Griffe. Jemand muss sich am Seil ablassen und über die Wand hinüberlaufen.",
+  "3": "Die Linie geht {seite} weiter, ein ganzes Stück entfernt, und dazwischen ist der Fels glatt. Da hilft nur pendeln.",
+  "4": "Der Stand ist über einem glatten Stück Wand. Wo es weitergeht, liegt auf der anderen Seite."
  },
  "berg.pendel_klappt": {
-  "1": "Du läufst quer über die Wand, das Seil summt, und deine Hand schließt sich um den Riss. Er hält.",
-  "2": "Ein letzter langer Schritt durch die Luft, dann sitzen deine Finger im Riss. Du atmest wieder.",
-  "3": "Zurück, hinüber, und du lässt die Füße laufen. Diesmal ist die Kante dort, wo deine Hand ist.",
-  "4": "Du hängst drüben an einer Hand und lachst laut. Gesehen hat es keiner, aber es war gut.",
-  "5": "{wer} rennt die Wand entlang, als führe gleich der letzte Zug, und erwischt die Kante.",
-  "6": "{wer} schwingt hinüber, greift zu und bleibt dort. Zwischen euch wird das Seil locker.",
-  "7": "Ein paar lange Schritte über den glatten Fels, ein Griff, und {wer} ist drüben.",
-  "8": "{wer} hängt auf der anderen Seite und winkt mit der freien Hand."
+  "1": "Du läufst über die Wand, streckst dich und bekommst die Risskante beim ersten Mal.",
+  "2": "Diesmal lässt du dich etwas tiefer ab und läufst schneller. Deine Hand erwischt den Riss.",
+  "3": "Du pendelst, erwischst die Kante und hältst sie fest, bis das Seil nicht mehr zurückzieht.",
+  "4": "Du bist drüben. Eine Hand klemmst du in den Riss, dann kommst du wieder zu Atem.",
+  "5": "{wer} läuft los, springt das letzte Stück und hängt auf der anderen Seite.",
+  "6": "{wer} weiß jetzt, wie tief {er} hängen muss. {Er} pendelt hinüber und hält sich fest.",
+  "7": "{wer} erwischt die Kante mit zwei Fingern, dann mit der ganzen Hand. {Er} ist drüben.",
+  "8": "{wer} pendelt um die Ecke und ist nicht mehr zu sehen, dann bleibt das Seil drüben. {Er} hat es."
  },
  "berg.king_swing": {
-  "1": "Der King Swing. Du rennst hin und her über dreihundert Metern Luft, jedes Mal ein Stück weiter, bis du drüben die Kante zu fassen bekommst. Einen größeren Schwung gibt es an dieser Wand nicht.",
-  "2": "Sie nennen ihn King Swing, und jetzt weißt du, warum. Unter deinen Füßen zieht die halbe Wand vorbei, bevor deine Hand die Kante findet.",
-  "3": "Du rennst, die Wand ist zu Ende, einen Augenblick lang fliegst du über den Bäumen. Dann hast du die Kante. Das war der King Swing.",
-  "4": "Der King Swing. {wer} rennt tief unter dem Stand quer über die Wand, wird kleiner, dreht um, rennt zurück und erwischt endlich die Kante.",
-  "5": "{wer} nimmt den King Swing in vollem Lauf, verschwindet um die Ecke und kommt nicht zurück. So soll es sein.",
-  "6": "Viermal rennt {wer} über die Wand, unter sich das ganze Tal. Beim vierten Mal bleibt die Hand an der Kante. Das war der King Swing."
+  "1": "Du läufst weit nach links über die Wand, und gleich beim ersten Mal hast du die Kante in der Hand. Das war der King Swing.",
+  "2": "Nach {versuch} Versuchen stimmt die Höhe. Du läufst, wirfst dich um die Ecke und hältst dich fest. Der King Swing liegt hinter dir.",
+  "3": "Der King Swing trägt dich um die Ecke, und da ist der Riss. Den lässt du nicht mehr los.",
+  "4": "Du bist den King Swing gelaufen. Vom Boot Flake bis hierher ist alles glatt, zurück geht es kaum noch.",
+  "5": "{wer} schafft den King Swing beim ersten Mal. Man sieht {ihn} laufen, dann ist {er} um die Ecke.",
+  "6": "{wer} braucht {versuch} Versuche für den King Swing. Dann bleibt das Seil drüben.",
+  "7": "{wer} verschwindet beim King Swing um die Kante und ruft, dass {er} den Riss hat.",
+  "8": "{wer} hat den King Swing geschafft. Mit der freien Hand winkt {er} herüber."
  },
  "berg.pendel_daneben": {
-  "1": "Du greifst nach dem Riss und hast nur Luft in der Hand. Dann holt dich das Seil den ganzen Weg zurück.",
-  "2": "Eine Armlänge zu kurz. Du schwingst zurück und hängst da wie die Wäsche.",
-  "3": "Zwei Finger hast du an der Kante. Zwei sind zu wenig.",
-  "4": "Zu langsam. Zurück über die Wand, und noch einmal.",
-  "5": "{wer} läuft, greift daneben und kommt wieder angeschwungen.",
-  "6": "{wer} berührt die Kante und bekommt sie nicht zu fassen. Wieder zurück.",
-  "7": "Bis zum letzten Schritt sieht es gut aus. Dann segelt {wer} in der anderen Richtung an euch vorbei."
+  "1": "Du läufst, streckst dich, und es fehlt eine Handbreit. Das Seil zieht dich ganz zurück.",
+  "2": "Wieder daneben. Am Ellbogen ist das Hemd zerrissen.",
+  "3": "Die Finger berühren die Kante und rutschen ab. Du pendelst über die Wand zurück.",
+  "4": "Der Schwung reicht nicht. Unter dem Stand pendelst du aus.",
+  "5": "{wer} hat es wieder verfehlt und steht schwer atmend unter dem Stand an der Wand.",
+  "6": "{wer} läuft hinüber, greift nach dem Riss und verfehlt ihn. Am Seil kommt {er} zurück und dreht sich einmal um sich selbst.",
+  "7": "{wer} pendelt zu tief und muss zurück. „Zieh mich etwas höher“, ruft {er}."
  },
  "berg.pendel_angeschlagen": {
-  "1": "Dir rutschen die Füße weg, das Seil dreht dich herum, und die Wand erwischt dich im Rücken.",
-  "2": "Du verfehlst den Riss und schwingst in die Ecke. Die Ecke gibt nicht nach.",
-  "3": "Mitten im Lauf stolperst du und schrammst am Fels entlang, bis das Seil genug hat.",
-  "4": "{wer} stolpert, dreht sich und schlägt an die Wand. Das Geräusch gefällt dir nicht.",
-  "5": "{wer} verfehlt den Griff und prallt auf dem Rückweg an den Fels.",
-  "6": "Das Seil holt {wer} schneller zurück, als einer laufen kann. Die Wand hält es auf."
+  "1": "Du verfehlst den Riss, drehst dich in der Luft und schlägst mit dem Rücken in die Ecke.",
+  "2": "Du greifst daneben, pendelst zurück und triffst mit dem Bein die Kante. Es ist verletzt.",
+  "3": "Du kommst zu schnell zurück, und wo du keinen erwartet hast, ist Fels. Du bist verletzt.",
+  "4": "{wer} greift daneben, dreht sich am Seil und schlägt an die Wand. {Er} hängt da und versucht es nicht noch einmal.",
+  "5": "{wer} pendelt mit dem Bein voran in die Ecke. {Er} schreit auf.",
+  "6": "Man hört den Schlag, als {wer} an die Wand prallt. {Er} ist verletzt."
  },
  "berg.pendel_hinueber": {
-  "1": "Jetzt ist das Seil quer gespannt. Diesmal rennt keiner, ihr lasst euch einfach hinüber.",
-  "2": "Was für den Ersten ein Wettlauf war, ist für den Zweiten Arbeit. Hand für Hand am Seil entlang, langsam.",
-  "3": "Das Seil geht von Stand zu Stand, und daran kommt alles andere hinüber, zuerst die Leute und dann die Säcke.",
-  "4": "Einer ist drüben, der Rest ist Seilarbeit. Es dauert eine Weile, und keiner macht viel Wesens darum."
+  "1": "Einer nach dem anderen lässt sich am Seil hinüber. Auf dieser Seite sind es jetzt {leute}.",
+  "2": "Der Letzte hängt das Seil aus und kommt herüber. Dann wird es abgezogen, und drüben bleibt nichts zurück.",
+  "3": "Am Seil hinüber geht es leichter als mit Schwung, aber der nächste Griff ist trotzdem weit weg.",
+  "4": "Die Rucksäcke kommen zuerst herüber. Einer dreht sich um, und ein Becher fällt heraus."
  },
  "berg.kleine_lawine_trifft": {
-  "1": "Eine kleine Lawine läuft über dich hinweg. Danach hast du Schnee im Nacken und Herzklopfen.",
-  "2": "Ein paar Sekunden lang schüttet es Schnee auf dich. Dann ist es vorbei, und du stehst noch da.",
-  "3": "Du duckst dich und lässt den Schnee über dich laufen. Nichts tut weh. Einen Moment brauchst du trotzdem.",
-  "4": "Eine kleine Lawine läuft über {wer} hinweg. {wer} steht noch da und schüttelt sich den Schnee ab.",
-  "5": "Vor lauter Schnee ist {wer} kurz nicht zu sehen. Dann hustet {wer} und winkt.",
-  "6": "{wer} bekommt von oben eine Ladung Schnee ab, wischt sie weg und sagt eine Weile nichts."
+  "1": "Eine kleine Lawine wirft dich um und schleift dich mit. Als sie dich loslässt, bist du verletzt.",
+  "2": "Lockerer Schnee rauscht über dich weg. Du ziehst den Kopf ein und hältst dich fest, bis er durch ist.",
+  "3": "Die Lawine ist nicht groß, aber sie drückt dich in die Knie und füllt dir die Kapuze.",
+  "4": "Eine kleine Lawine reißt {wer} von den Füßen. {Er} steht langsam auf und ist verletzt.",
+  "5": "{wer} verschwindet in einer Schneewolke. Dann ist sie durch, und {er} steht noch da, von oben bis unten weiß.",
+  "6": "Ein Stück vom Hang kommt auf {wer} herunter. Es schiebt {ihn} ein paar Schritte weit und läuft aus."
  },
  "berg.kleine_lawine_gesehen": {
   "1": "In Sichtweite rutscht eine kleine Lawine einen Hang hinunter.",
@@ -270,5 +271,1039 @@
   "14": "{wen} ist in Sicherheit.",
   "15": "{wen} ist lebend unten, und jetzt kümmern sich andere um {ihn_wen}.",
   "16": "{wen} ist in Sicherheit gebracht. Als jemand {ihn_wen} beim Namen ruft, hebt {er_wen} die Hand."
+ },
+ "berg.haken_reisst": {
+  "1": "Der Haken reißt mit dir aus. Der nächste fängt dich auf, {meter} weiter unten, und dir ist nichts passiert.",
+  "2": "Der oberste Haken reißt aus. Der darunter hält, aber da bist du schon aufgeschlagen.",
+  "3": "Du fällst, und mit einem hellen Ton reißt der Haken aus. Erst der nächste hält.",
+  "4": "Dem Haken hast du getraut, und er ist sofort ausgerissen. Gehalten hat dich der, der dir nicht gefallen hat.",
+  "5": "{wer} fällt, und der Haken reißt aus. Nach {meter} hält der nächste. Verletzt ist {er} nicht.",
+  "6": "{wer} reißt im Sturz einen Haken heraus und schlägt am Fels auf, bevor der nächste hält.",
+  "7": "{wer} fällt, und der Haken geht mit. Der darunter biegt sich und hält.",
+  "8": "{wer} fällt, hängt einen Augenblick und fällt weiter. Ein Haken ist weg. Der zweite hat gehalten."
+ },
+ "berg.absturz_seilschaft": {
+  "1": "Du rutschst ab, und das Seil reißt den anderen mit. Dazwischen war nichts, was es gehalten hätte.",
+  "2": "Du fällst. Die Haken reißen aus, dann der Stand, und alle stürzen ab.",
+  "3": "Du fällst, und das Seil reißt die ganze Seilschaft hinterher.",
+  "4": "Du spürst, wie sich das Seil spannt und dann nachgibt. Du hast die anderen mitgerissen.",
+  "5": "{wer} rutscht ab. Die Seilschaft ging gleichzeitig und ohne Sicherung dazwischen, und das Seil reißt alle mit.",
+  "6": "{wer} fällt, und der Stand hält nicht. Die ganze Seilschaft stürzt die Wand hinunter.",
+  "7": "{wer} fällt und reißt die anderen mit.",
+  "8": "Erst stürzt {wer}, dann reißt das Seil den Nächsten mit. Keiner kann es halten."
+ },
+ "berg.firn_gefangen": {
+  "1": "Du rutschst im Schnee aus und kommst erst nach {meter} zum Halten. Du hast Schnee in den Ärmeln und im Kragen.",
+  "2": "Dir rutschen die Füße weg. {helfer} wirft sich nach hinten und hält dich am Seil.",
+  "3": "Ein Fuß bricht aus dem Tritt. Du rutschst auf dem Bauch, trittst die Schuhe ein und bleibst liegen.",
+  "4": "Du rutschst ein Stück den Schnee hinunter und hältst dich dann selbst. Über dir sieht man im Harsch die Spuren deiner Finger.",
+  "5": "{wer} rutscht {meter} im Schnee ab und kommt zum Halten. {Er} winkt, dass nichts passiert ist.",
+  "6": "{wer} rutscht im Schnee aus, und {helfer} hält {ihn} am Seil.",
+  "7": "{wer} setzt sich hin, rutscht, dreht sich auf den Bauch und bremst. {Er} bleibt liegen.",
+  "8": "{wer} bricht im Schnee ein Tritt weg, und {er} rutscht ein paar Meter. {Er} steht auf und klopft sich ab."
+ },
+ "berg.griff_bricht": {
+  "1": "Rechts bricht dir ein Griff aus. Links hältst du dich, und den Stein wirfst du weit hinaus, am Seil vorbei.",
+  "2": "Ein Griff bricht aus, und du bist ohne Seil. Du drückst dich an den Fels, bis du wieder ruhig atmest.",
+  "3": "Um den Pickel bricht das Eis aus. Du stehst auf zwei Zacken und musst weiter oben neu schlagen.",
+  "4": "Unter dem linken Schuh zerbröselt die Leiste. Weiter unten findest du eine andere.",
+  "5": "Was du gerade noch gehalten hast, ist weg. Mit der anderen Hand hast du dich gefangen.",
+  "6": "Der Stein bewegt sich, als du daran ziehst. Du lässt rechtzeitig los, und er fliegt an deinem Knie vorbei.",
+  "7": "Unter den Steigeisen von {wer} bricht eine Eisplatte weg. {Er} hängt am Pickel, bis {er} wieder Tritt hat.",
+  "8": "{wer} bricht ein Griff aus, und {er} geht ohne Seil. {Er} bleibt in der Wand. Den Stein hört man noch eine Weile.",
+  "9": "{wer} bricht ein Griff aus, und {er} schreit. Da ist der Stein schon vorbei. {Er} steht noch.",
+  "10": "{wer} hat plötzlich ein Stück Fels in der Hand. {Er} sucht einen Platz, wo {er} es ablegen kann.",
+  "11": "{wer} bricht ein Tritt weg. {Er} hängt an den Armen und zieht die Füße wieder hoch."
+ },
+ "berg.ohne_seil": {
+  "1": "Ein Seil hast du dabei, aber es ist im Rucksack. Ab hier darf kein Fuß mehr abrutschen.",
+  "2": "Du hast kein Seil. Es ist jetzt so steil, dass man eines bräuchte.",
+  "3": "Hier ist niemand am Seil, und unter den Fersen geht es weit hinunter.",
+  "4": "Du kletterst ohne Seil und prüfst jeden Griff, bevor du ihn nimmst.",
+  "5": "Ohne Seil gibt es nichts einzuhängen. Du behältst immer drei Punkte am Fels."
+ },
+ "berg.fixseil_reisst": {
+  "1": "Über dir reißt das Fixseil. Du fällst bis zum nächsten Anker, und der hält.",
+  "2": "Das Fixseil reißt, und du fällst {meter}. Der Anker darunter hält dich.",
+  "3": "Du hängst am Fixseil, als es reißt. Der nächste Anker hält. Das Ende ist steif und grau.",
+  "4": "Das Fixseil reißt, als {wer} daran hängt. {Er} fällt bis zum nächsten Anker, und der hält.",
+  "5": "{wer} fällt {meter}, als das Fixseil reißt. Der Anker darunter hat {ihn} gehalten.",
+  "6": "Über {wer} hat sich das Fixseil an einer Kante durchgescheuert. Es reißt, und {er} pendelt am Anker darunter."
+ },
+ "berg.fixseil_liegt": {
+  "1": "Wieder hängen {meter} Fixseil.",
+  "2": "Das Seil ist fest und die Anker sind geprüft. Ab jetzt kommt man hier an der Steigklemme hinauf und hinunter.",
+  "3": "Der letzte Knoten sitzt. Du hängst dich mit dem ganzen Gewicht daran, und nichts rührt sich.",
+  "4": "Das Seil hängt von Anker zu Anker den Hang hinunter. Wenn es schneit, muss man es morgen ausgraben."
+ },
+ "berg.fixseil_ausgebessert": {
+  "1": "{Zahl} schlechte Stücke Fixseil sind ausgetauscht.",
+  "2": "Das durchgescheuerte Stück Fixseil ist herausgeschnitten, ein neues ist eingeknotet.",
+  "3": "Das alte Fixseil ist weg, an seiner Stelle hängt ein neues. Es hat eine andere Farbe, man sieht also, wo es gut ist.",
+  "4": "Zwei Anker waren locker. Sie sitzen jetzt neu, und das Seil dazwischen ist straff."
+ },
+ "berg.abklettern": {
+  "1": "Zum Abseilen fehlt das Seil, also muss man hinunterklettern. Die Füße sieht man dabei nicht.",
+  "2": "Für dieses Stück lohnt sich das Abseilen nicht. Du kletterst mit dem Gesicht zum Fels hinunter.",
+  "3": "Hinunter geht es langsamer als hinauf. Jeder Fuß muss den nächsten Tritt erst ertasten.",
+  "4": "Du kletterst das steile Stück rückwärts hinunter und suchst zwischen den Beinen den nächsten Tritt.",
+  "5": "Du steigst mit dem Gesicht zum Hang ab und trittst jede Stufe zweimal."
+ },
+ "berg.seil_klemmt": {
+  "1": "Das Seil lässt sich nicht abziehen. {helfer} steigt noch einmal hinauf, findet den Knoten in einem Riss und macht es frei.",
+  "2": "Das Seil hat sich irgendwo oben verklemmt und kommt nicht. Am Ende muss man abschneiden, was unten ist.",
+  "3": "Das Seil klemmt hinter einer Schuppe. Es dauert lange, bis es wieder frei ist.",
+  "4": "Du ziehst, und das Seil kommt ein paar Meter. Dann bleibt es stecken.",
+  "5": "Oben hat sich das Seilende verhängt. Mit mehr Kraft wird es nur schlimmer.",
+  "6": "Auch mit vollem Gewicht gibt das Seil nicht nach."
+ },
+ "berg.seil_kuerzer": {
+  "1": "Vom Seil sind noch {meter} übrig. Beim Abseilen sind die Stücke jetzt kürzer.",
+  "2": "Der Rest vom Seil hängt noch oben. Geblieben ist, was sich abschneiden ließ.",
+  "3": "In das abgeschnittene Ende kommt ein neuer Knoten. Das Seil ist jetzt ein gutes Stück kürzer.",
+  "4": "Vom Seil ist nur noch ein Teil da. Ab hier müssen die Haken enger beieinander stecken."
+ },
+ "berg.umgestellt_auf_haken": {
+  "1": "{Versuch} Mal hast du es mit Händen und Füßen versucht. Jetzt schlägst du einen Haken und ziehst dich daran hoch.",
+  "2": "Der Fels ist zu nass, um sich zu halten. Du hängst eine Schlinge in einen Haken und stellst dich hinein.",
+  "3": "Frei geht es nicht. Du hängst den Haken ein, ziehst dich daran hoch und greifst nach dem nächsten.",
+  "4": "Du packst die Schlingen aus. Ab hier geht es von Haken zu Haken.",
+  "5": "Alles, was {wer} anfasst, ist nass. {Er} gibt das freie Klettern auf und stellt sich in eine Schlinge.",
+  "6": "{wer} schlägt einen Haken, hängt sich daran und greift mit dem nächsten hinauf. Frei klettert {er} hier nicht mehr.",
+  "7": "„Ich nehme die Haken“, ruft {wer} herunter. Danach geht es langsam, aber es geht."
+ },
+ "berg.bohrhaken": {
+  "1": "Einen Riss gibt es hier nirgends. {Zahl_haken} Bohrhaken müssen hinein, und jeder kostet eine halbe Stunde Hämmern.",
+  "2": "Etwas anderes hält hier nicht, also kommt für den Stand ein Bohrhaken hinein.",
+  "3": "Auf den nächsten Metern ist die Wand glatt. Weiter geht es nur mit einem Bohrhaken.",
+  "4": "Bohrer drehen, schlagen, wieder drehen. Weißer Staub rinnt am Fels hinunter.",
+  "5": "Der Bohrhaken sitzt. Vom Hämmern sind die Unterarme hart."
+ },
+ "berg.alte_haken": {
+  "1": "Im Riss stecken alte Haken. Die Route wurde {jahr} zum ersten Mal begangen, und manche sehen auch so alt aus.",
+  "2": "Die Haken hier sind braun vom Rost. Einer bewegt sich, wenn man nur mit dem Finger daran drückt.",
+  "3": "Ein alter Haken steht aus dem Fels, daran hängt noch ein Stück morsche Schlinge. Daran will man nicht hängen.",
+  "4": "Diese Haken haben schon viele Winter hinter sich. Du klopfst auf einen, und er klingt hohl."
+ },
+ "berg.haken_stecken": {
+  "1": "Im Riss stecken schon Haken. Seit {jahr} kommen hier Seilschaften herauf.",
+  "2": "Genau dort, wo du einen gebraucht hättest, steckt ein Haken. Beim Draufschlagen klingt er gut.",
+  "3": "Andere haben hier ihre Haken stecken lassen. Das spart eine Stunde mit dem Hammer.",
+  "4": "An den Hakenreihen sieht man, wo es hinaufgeht. Der nächste steckt eine Armlänge über dem letzten.",
+  "5": "Zwei Haken und ein Ring. Das war schon für andere ein Stand."
+ },
+ "berg.ziehen": {
+  "1": "{wen} hat für das Stück keine Kraft mehr. Du ziehst am Seil, und {er_wen} kommt herauf.",
+  "2": "{wen} kann nur eine Seite benutzen. Meter für Meter ziehst du am Seil mit.",
+  "3": "Du stemmst die Füße ein und ziehst. {wen} kommt auf den Knien über die Kante.",
+  "4": "{wen} schafft den Zug nicht, also holst du {ihn_wen} mit straffem Seil herauf.",
+  "5": "In den Armen ist nichts mehr. {wer} zieht, und du hilfst mit den Füßen nach.",
+  "6": "{wer} zieht dich am Seil über die schwere Stelle. Der Gurt schneidet in die Rippen.",
+  "7": "„Einfach gehen“, ruft {wer}, und das Seil hebt dich an. Irgendwie kommst du hinauf.",
+  "8": "{wen} ist verletzt und kann hier nicht klettern. {wer} zieht {ihn_wen} hinauf.",
+  "9": "{wer} setzt sich hin, stemmt beide Füße gegen den Fels und zieht {wen} am Seil herauf.",
+  "10": "{wen} schafft es nicht allein. {wer} hält das Seil straff, und gemeinsam geht es."
+ },
+ "berg.andere_steigt_vor": {
+  "1": "{zuletzt} reicht es erst einmal. {wer} nimmt die Haken und geht voraus.",
+  "2": "{zuletzt} ist nicht hinaufgekommen, jetzt versucht es {wer}.",
+  "3": "{zuletzt} kann nicht mehr vorsteigen. {wer} bindet sich vorn ein.",
+  "4": "Am Stand wird gewechselt, die nächste Länge führt {wer}.",
+  "5": "Jetzt steigt {wer} vor.",
+  "6": "{wer} ordnet die Haken am Gurt und steigt los.",
+  "7": "Das Seil wird umgedreht, und {wer} geht vorn."
+ },
+ "berg.beinahe": {
+  "1": "Du fällst {meter}, und das Seil hält. Du schaust auf deine Hände und Knie. Es ist noch alles heil.",
+  "2": "Der Griff bricht aus, und du fällst, aber das Seil hat dich. Du hast nicht einmal einen Kratzer.",
+  "3": "Beide Füße rutschen auf einmal weg. Du landest auf der Seite, und es ist nichts passiert.",
+  "4": "Der Haken bewegt sich, während du daran hängst. Mit angehaltenem Atem kommst du hinunter.",
+  "5": "Beinahe wärst du abgestürzt. Es dauert, bis du deinen Füßen wieder traust.",
+  "6": "Das hätte schiefgehen können. Du setzt dich hin, bis die Knie wieder ruhig sind.",
+  "7": "Du rutschst weg, schlägst mit der Hüfte an und bleibst hängen. Verletzt bist du nicht.",
+  "8": "Einen Augenblick lang hattest du nichts in den Händen. Dann wieder etwas.",
+  "9": "{wer} fällt {meter}, und das Seil hält. {Er} ist unverletzt und sucht schon den nächsten Griff.",
+  "10": "{wer} fällt mit einem ausgebrochenen Griff in der Hand. Das Seil hält {ihn}, und erst dann lässt {er} den Stein los.",
+  "11": "{wer} rutschen die Füße weg. {Er} landet auf dem Hosenboden und schaut verdutzt.",
+  "12": "{wer} wäre fast abgestürzt. {Er} steht still und hält sich mit beiden Händen fest.",
+  "13": "{wer} rutscht ab und fängt sich wieder. Zum Schreien war keine Zeit.",
+  "14": "Etwas geht schief, und dann steht {wer} doch wieder da. Es sei nichts, sagt {er}.",
+  "15": "Das war knapp. {wer} ist weiß im Gesicht und lacht, dann hört {er} auf zu lachen.",
+  "16": "{wer} fällt, aber nicht weit, dann hat {ihn} das Seil. {Er} dreht sich um und versucht denselben Tritt noch einmal."
+ },
+ "berg.stein_trifft": {
+  "1": "Ein Stein trifft deine Hand auf dem Griff. Du lässt los, und die Finger lassen sich nicht mehr bewegen.",
+  "2": "Ein Stein trifft dich im Rücken. Einen Augenblick lang bekommst du keine Luft.",
+  "3": "Du siehst ihn kommen und drückst dich an den Fels. Er trifft dich trotzdem an der Schulter.",
+  "4": "Ein Stein trifft dich am Kopf, und du hast keinen Helm auf. Das Blut läuft dir in den Kragen.",
+  "5": "Der Stein trifft den Helm so hart, dass dir für eine Sekunde schwarz wird.",
+  "6": "Über dir hat {von} einen Stein losgetreten. Der Ruf kommt rechtzeitig, aber ausweichen kannst du nicht.",
+  "7": "Du hörst ein Surren, dann trifft dich ein Stein. Du bist verletzt.",
+  "8": "Steine fallen, und einer davon erwischt dich. Die anderen fliegen vorbei.",
+  "9": "Ein Stein trifft {wer} an der Hand. {Er} zieht den Handschuh mit den Zähnen aus und sieht nach.",
+  "10": "Ein Stein trifft {wer} in die Seite, und {er} krümmt sich zusammen.",
+  "11": "Ein Stein trifft {wer} am Kopf. {Er} trägt keinen Helm, und es blutet stark.",
+  "12": "{von} schreit, aber der Stein ist schneller. Er hat {wer} getroffen.",
+  "13": "Etwas trifft {wer}, dann hört man den Stein weiter unten aufschlagen. {Er} hält sich fest.",
+  "14": "{wer} ist von einem Stein getroffen worden. {Er} steht noch, antwortet aber nicht gleich.",
+  "15": "Die ersten Steine gehen vorbei. Dann trifft einer {wer}."
+ },
+ "berg.steinschlag": {
+  "1": "Steine kommen herunter und schlagen ein paar Schritte weiter ein. Getroffen ist niemand.",
+  "2": "Erst kracht es oben, dann kommen sie. Du ziehst den Kopf ein, bis es wieder still ist.",
+  "3": "Ein Block, groß wie ein Rucksack, fliegt vorbei und zerplatzt weiter unten. Es riecht nach Schwefel.",
+  "4": "Es pfeift. Den Stein siehst du nicht, nur den weißen Fleck, wo er aufgeschlagen ist.",
+  "5": "Eine gute Minute lang prasseln kleine Steine herunter. Nach dem letzten wartest du noch ein wenig.",
+  "6": "Die Steine kommen über die Kante, schlagen einmal auf und fliegen hinaus. Du warst weit genug drinnen.",
+  "7": "Die Sonne hat die ersten Steine gelöst. Sie kommen zu zweit und zu dritt herunter.",
+  "8": "Der Regen spült Steine los. Man hört sie kommen, aber nicht, von wo.",
+  "9": "Im Dunkeln fallen Steine. Wo sie aufschlagen, sprühen Funken.",
+  "10": "In der Rinne dröhnt es, und Steine gehen mitten hindurch.",
+  "11": "Steine springen über den Schnee und lassen schwarze Löcher zurück."
+ },
+ "berg.lawine": {
+  "1": "Eine Lawine geht genau dort nieder, wo es weitergeht. Als sich der Schneestaub gelegt hat, liegt alles voller Brocken.",
+  "2": "Auf dem Hang daneben geht eine Lawine ab. Den Wind davon spürst du im Gesicht.",
+  "3": "Ein dumpfer Schlag, dann kommt der Schnee in Bewegung. Er geht an dir vorbei.",
+  "4": "Eine Lawine ist abgegangen. Erwischt hat sie niemanden, aber es dauert Minuten, bis es still ist.",
+  "5": "Du hörst sie, bevor du sie siehst. Die Lawine kommt aus den Wolken und läuft weiter unten aus."
+ },
+ "berg.lawine_trifft": {
+  "1": "Unter deinen Füßen reißt der Hang auf. Dann ist alles in Bewegung, und du mit.",
+  "2": "Die Lawine kommt von weit oben. Für drei Schritte reicht die Zeit, dann ist sie da.",
+  "3": "Der Schnee reißt dir die Beine weg und überschlägt dich. Wo oben ist, weißt du nicht mehr.",
+  "4": "Du machst Schwimmbewegungen. In Mund und Nase ist Schnee.",
+  "5": "{Leute} Leute hat es erwischt. Neben dir siehst du noch einen Rucksack, dann nichts mehr.",
+  "6": "{vorn} ging voraus, als der Hang riss. Das Schneebrett hat auch {wer} erfasst.",
+  "7": "Die Lawine kommt von weit oben und reißt {wer} mit.",
+  "8": "Der Hang kommt ins Rutschen, und {wer} ist darauf. Man sieht einen Arm, dann einen Schuh, dann nur noch Schnee.",
+  "9": "Der Schnee hat {wer} erfasst. Er trägt {ihn} weit hinunter, bis er steht.",
+  "10": "{wer} will zur Seite hinauslaufen. Die Lawine ist schneller."
+ },
+ "berg.lawine_obenauf": {
+  "1": "Der Schnee steht und wird um die Beine hart. Die Arme sind frei, und du fängst an zu graben.",
+  "2": "Dann steht alles, und du liegst obenauf. Du spuckst Schnee aus und prüfst, ob Arme und Beine noch gehen.",
+  "3": "Die Lawine steht. Du siehst den Himmel.",
+  "4": "Du sitzt mit einem Schuh im Schnee. Der andere steckt ein Stück weiter oben.",
+  "5": "{wer} steckt bis zur Brust im Schnee und winkt.",
+  "6": "{wer} liegt oben auf dem Schnee. {Er} kommt auf die Knie und hustet.",
+  "7": "Die Lawine steht, und von {wer} ist noch etwas zu sehen. {Er} bewegt sich.",
+  "8": "{wer} ist oben geblieben. {Er} ruft, bevor jemand bei {ihm} ist."
+ },
+ "berg.verschuettet": {
+  "1": "Der Schnee steht und wird hart wie Gips. Du kannst keinen Finger bewegen.",
+  "2": "Es ist dunkel, und auf der Brust liegt ein Gewicht. Du hörst nur deinen eigenen Atem.",
+  "3": "Durch den Schnee kommt etwas Licht. Du rufst, aber weiter als bis zum Schnee kommt der Ruf nicht.",
+  "4": "Licht ist keines da. Eine Hand hast du vor dem Gesicht und dahinter etwas Luft.",
+  "5": "{wer} liegt unter dem Schnee. Oben ist nichts zu sehen.",
+  "6": "Die Lawine steht, und {wer} ist nicht da. Wo {er} zuletzt war, ist der Schnee glatt.",
+  "7": "Auf Rufe antwortet {wer} nicht. {Er} muss irgendwo darunter liegen.",
+  "8": "{wer} ist verschüttet. {helfer} steckt einen Pickel dorthin, wo {er} zuletzt zu sehen war."
+ },
+ "berg.graben": {
+  "1": "Ihr grabt mit den Händen und mit den Pickeln. Der Schnee ist so fest, dass er in Brocken herauskommt.",
+  "2": "Den Pickel mit dem Schaft voran hineinstoßen, einen Schritt weiter, wieder hineinstoßen.",
+  "3": "Ein Handschuh ist aufgetaucht. Jetzt wird an dieser Stelle gegraben.",
+  "4": "Gegraben wird ohne ein Wort. Ab und zu halten alle still, damit man einen Ruf hören könnte.",
+  "5": "{Verschuettete} liegen unter dem Schnee, und für alle Stellen auf einmal reichen die Hände nicht."
+ },
+ "berg.ausgegraben": {
+  "1": "Nach {minuten} Minuten hast du das Gesicht von {wen} frei. {Er_wen} atmet.",
+  "2": "Unter den Fingern spürst du Stoff, dann eine Schulter. {wen} lebt.",
+  "3": "Du kratzt {wen} den Schnee aus dem Mund. {Er_wen} hustet und packt dich am Ärmel.",
+  "4": "Es wird heller, und dann ist Luft da. {wer} hat dich ausgegraben. Es waren {minuten} Minuten.",
+  "5": "Eine Hand kommt bis zu deinem Gesicht und wischt den Schnee weg. Es ist {wer}.",
+  "6": "Über dir scharrt es. Dann siehst du {wer}, verkehrt herum, und dahinter den Himmel.",
+  "7": "{wer} holt {wen} nach {minuten} Minuten heraus. Die Lippen sind blau, aber {er_wen} atmet.",
+  "8": "{wer} hat {wen} gefunden und gräbt zuerst den Kopf frei. {Er_wen} macht die Augen auf.",
+  "9": "„Hier!“, ruft {wer}. Dann ist {wen} draußen, zittert und lebt."
+ },
+ "berg.eisschlag": {
+  "1": "Oben bricht Eis ab und stürzt quer über den Weg. Darunter war niemand.",
+  "2": "Ein Knall, dann kommen Eisblöcke herunter. Sie gehen vorbei.",
+  "3": "Das Eis kommt vor dir herunter. Danach liegen blaue Blöcke in der Spur.",
+  "4": "Armlange Eisstücke stecken ringsum im Schnee. Keines hat getroffen, und du gehst jetzt schneller."
+ },
+ "berg.eis_trifft": {
+  "1": "Oben bricht Eis ab, und ein Block trifft dich. Du liegst da und kommst nicht hoch.",
+  "2": "Ein Stück Eis trifft dich. Zuerst spürst du die Kälte, dann den Schmerz.",
+  "3": "Du hörst es splittern und wirfst dich zur Seite. Es erwischt dich trotzdem.",
+  "4": "Ein Eisblock trifft {wer} und wirft {ihn} um. {Er} ist schwer verletzt.",
+  "5": "Eis kommt herunter und trifft {wer}. Die ganze Jacke ist voller Splitter.",
+  "6": "{wer} schaut hinauf, als es kracht, und das Eis trifft {ihn}."
+ },
+ "berg.rinne_ruhig": {
+  "1": "Die Rinne ist gefroren, und nichts rührt sich darin. Das bleibt nur so, bis die Sonne kommt.",
+  "2": "Was hier sonst fällt, ist festgefroren. Du hörst deine eigenen Schritte.",
+  "3": "Überall liegen Steine im Schnee, aber von heute ist keiner.",
+  "4": "Es ist still hier. Der Frost hält die Steine fest."
+ },
+ "berg.andere_ueber_ihnen": {
+  "1": "Über dir klettert die Seilschaft von {anderer}, und ab und zu kommt von dort ein Stein.",
+  "2": "Über dir sind {zahl} Leute. Man hört sie reden, und dann hört man ihre Steine.",
+  "3": "Weiter oben tritt eine Seilschaft Steine los. Sie rufen jedes Mal, aber die Steine sind schneller da.",
+  "4": "Über dir ist jemand. Immer wieder rieselt Schotter herunter."
+ },
+ "berg.warnung_funk": {
+  "1": "„Geht nicht in den Hang“, sagt {wer} über Funk. „Da ist ein Riss quer durch. Ich sehe ihn von hier.“",
+  "2": "{wer} meldet sich über Funk. Über euch hängt ein großes Stück Eis heraus, und es bewegt sich.",
+  "3": "„Auf eurer Linie kommen Steine“, sagt {wer} über Funk. „Seit ungefähr einer Stunde, ständig.“",
+  "4": "{wer} hat euch im Fernglas und sagt über Funk, dass {ihm} nicht gefällt, was über euch ist.",
+  "5": "Im Funk knackt es. {wer} warnt vor dem nächsten Stück."
+ },
+ "berg.schneebruecke": {
+  "1": "Über die Spalte führt eine Schneebrücke. Ihr geht am straffen Seil hinüber, einer nach dem anderen.",
+  "2": "Du legst dich flach hin und kriechst über die Schneebrücke. Ein Seil, das dich hält, gibt es nicht.",
+  "3": "Am Rand ist die Brücke gut einen Meter dick, in der Mitte viel dünner. Sie hält.",
+  "4": "Du stößt den Pickel vor dir durch den Schnee und triffst auf nichts. Zwei lange Schritte, dann bist du drüben."
+ },
+ "berg.spalte_gehalten": {
+  "1": "Unter dir bricht der Schnee weg, und du fällst {meter} in eine Spalte. {helfer} hält dich am Seil.",
+  "2": "Du steckst bis unter die Achseln in der Spalte, und die Füße treten ins Leere. Das Seil ist straff.",
+  "3": "Ein Schritt, und du bist drin. Das Seil hält, und über dir ist ein Loch, durch das Licht kommt.",
+  "4": "{wer} bricht ein und fällt {meter} in eine Spalte. {helfer} liegt im Schnee und hält das Seil.",
+  "5": "{wer} ist bis zu den Schultern verschwunden. Beide Arme liegen auf dem Rand, und das Seil ist straff.",
+  "6": "Unter {wer} gibt der Schnee nach. Das Seil schneidet tief in den Rand, aber es hält."
+ },
+ "berg.in_der_spalte": {
+  "1": "Du stürzt {meter} tief in die Spalte. Hier unten ist es blau, und es tropft.",
+  "2": "Du steckst zwischen zwei Eiswänden fest. Etwas ist gebrochen, und umdrehen kannst du dich nicht.",
+  "3": "Du bist in eine Spalte gefallen. Weit oben ist ein Streifen Licht.",
+  "4": "Du liegst in der Spalte auf einem Absatz aus Schnee. Daneben geht es weiter hinunter.",
+  "5": "{wer} ist {meter} tief in eine Spalte gestürzt. Vom Rand aus ist {er} nicht zu sehen.",
+  "6": "Wo {wer} gegangen ist, ist ein Loch im Schnee. {Er} liegt in der Spalte.",
+  "7": "{wer} liegt in der Spalte. Es dauert, bis {sein} Rufen heraufkommt."
+ },
+ "berg.aus_der_spalte": {
+  "1": "Sie haben dich herausgezogen. Du liegst auf dem Bauch im Schnee und willst noch nicht aufstehen.",
+  "2": "{helfer} hat dich mit einem Flaschenzug heraufgeholt, immer eine Handbreit. Du kriechst über den Rand.",
+  "3": "Mit Schlingen bist du am Seil hinaufgestiegen. Am schlimmsten war der Rand.",
+  "4": "Am einen Ende wird die Spalte flacher. Dort gehst du einfach hinaus.",
+  "5": "Du bist zwischen den Wänden hinausgeklettert, den Rücken an der einen, die Füße an der anderen.",
+  "6": "Du bist aus der Spalte heraus. Das Licht tut in den Augen weh.",
+  "7": "Du stehst wieder oben auf dem Schnee. Die Handschuhe sind voller Eis.",
+  "8": "{wer} ist wieder draußen. {Er} war {stunden} Stunden dort unten.",
+  "9": "{wer} kommt über den Rand, und zwei Hände haben {ihn} am Kragen.",
+  "10": "{wer} ist aus der Spalte heraus. {Er} zittert und will etwas Heißes trinken.",
+  "11": "Am Rand erscheint ein Pickel, dann die Mütze von {wer}. {Er} ist heraus."
+ },
+ "berg.spalte_fest": {
+  "1": "Du hast es immer wieder versucht. Das Eis ist zu glatt, und zum Ziehen ist niemand da.",
+  "2": "Hinausklettern geht nicht, und ein Seil zum Hinunterlassen hat niemand.",
+  "3": "Oben wird gezogen, du kommst ein Stück hinauf und rutschst wieder zurück. Ihre Kraft reicht nicht.",
+  "4": "Du kommst bis zur Hälfte und rutschst wieder hinunter. Du steckst weiter in der Spalte.",
+  "5": "Es hat nicht geklappt. Die Hände sind taub, und vor dem nächsten Versuch musst du ausruhen.",
+  "6": "Für {wer} gibt es kein Seil zum Hinunterlassen. {Er} muss vorerst in der Spalte bleiben.",
+  "7": "Für die wenigen, die ziehen, ist {wer} zu schwer. {Er} rutscht wieder zurück.",
+  "8": "Das Seil hat sich in den Rand geschnitten und läuft nicht. {wer} ist immer noch unten.",
+  "9": "{wer} kommt nicht aus der Spalte. {Er} ruft herauf, dass {er} eine Pause braucht."
+ },
+ "berg.beide_in_der_spalte": {
+  "1": "Du brichst ein, und das Seil zieht {helfer} hinterher. Jetzt ist oben niemand mehr.",
+  "2": "Der Ruck kommt zu plötzlich, um ihn zu halten. Jetzt liegt auch der Partner in der Spalte.",
+  "3": "Du fällst, und dann fällt noch jemand auf dich. Das Seil liegt in Schlingen herum.",
+  "4": "{wer} bricht ein, und {helfer} kann das Seil nicht halten. Jetzt liegen sie zu zweit unten.",
+  "5": "{wer} stürzt in die Spalte und reißt den Nächsten am Seil mit hinein.",
+  "6": "Erst ist {wer} weg, dann läuft das Seil über den Schnee, und dann ist auch der Nächste weg."
+ },
+ "berg.randkluft": {
+  "1": "Zwischen Eis und Fels ist ein Spalt, zum Springen zu breit. An einer Stelle ist er mit Schnee gefüllt.",
+  "2": "Der Bergschrund ist offen. Mit einem langen Schritt und einem guten Schlag mit dem Pickel geht es hinüber.",
+  "3": "Du schaust in den Bergschrund hinunter. Er ist schwarz, und kalte Luft kommt heraus. Dann bist du drüben.",
+  "4": "Über den Bergschrund musst du hinunterspringen. Du landest bis zu den Knien im Schnee."
+ },
+ "berg.wechte_bricht": {
+  "1": "Hinter deiner Ferse bricht die Wechte ab, und du fällst {meter}, bis das Seil hält.",
+  "2": "Es kracht, und die Kante ist weg, und du mit. {helfer} hält dich von der anderen Seite des Grats.",
+  "3": "Unter dir bricht der Schnee weg, und du schaust senkrecht hinunter. Das Seil hat gehalten.",
+  "4": "Du bist zu nah an der Kante gegangen. Die Wechte ist weg, und du hängst dort, wo sie war.",
+  "5": "Unter {wer} bricht die Wechte. {helfer} wirft sich auf die andere Seite, und das Seil hält.",
+  "6": "Ein langes Stück vom Grat bricht mit {wer} hinunter. Das Seil hat {ihn} gehalten.",
+  "7": "Auf einmal ist {wer} nicht mehr auf dem Grat. Dann hört man {ihn} unter der Kante, am Seil."
+ },
+ "berg.blitz": {
+  "1": "Neben dir schlägt der Blitz ein. Als du wieder etwas siehst, liegst du auf dem Rücken und spürst die Beine nicht.",
+  "2": "Blitz und Knall kommen im selben Augenblick. Es hat dich umgeworfen, und die Hand ist verbrannt.",
+  "3": "Dir stehen die Haare auf, dann schlägt es ein. Auf einem Ohr hörst du nichts mehr.",
+  "4": "Der Blitz hat {wer} getroffen. {Er} liegt da und hat eine Brandwunde quer über den Rücken.",
+  "5": "Der Blitz schlägt ein, und {wer} fällt um. {Er} kann sprechen, aber noch nicht aufstehen.",
+  "6": "Es schlägt neben {wer} ein. Die Jacke riecht verbrannt."
+ },
+ "berg.toter_gefunden": {
+  "1": "Aus dem Eis steht ein Schuh, dann sieht man einen Ärmel. Es ist {um_wen}, seit {jahre} Jahren vermisst.",
+  "2": "Der Name steht auf einem Schild in der Jacke. Es ist {um_wen}.",
+  "3": "Hier liegt ein toter Bergsteiger. Die Kleider sind viele Jahre alt und von der Sonne ausgebleicht.",
+  "4": "Hier ist vor langer Zeit jemand geblieben. Der Rucksack ist noch auf dem Rücken, die Riemen sind durchgefault.",
+  "5": "Zwischen den Steinen liegen Knochen und ein Stück Seil. Diesen hat niemand geholt."
+ },
+ "berg.wird_begleitet": {
+  "1": "Du bringst {wen} hinunter. {Er_wen} geht voraus, damit du siehst, wie es {ihm_wen} geht.",
+  "2": "Du bringst {wen} ins Basislager hinunter.",
+  "3": "Du steigst mit {wen} ab und trägst beide Rucksäcke.",
+  "4": "{wen} soll nicht allein absteigen, also gehst du mit.",
+  "5": "{wer} bringt dich hinunter. Jede halbe Stunde will {er} wissen, was der Kopf macht.",
+  "6": "{wer} steigt mit dir ab und hält das Seil kurz.",
+  "7": "{wer} hat deine Last genommen und geht dicht hinter dir.",
+  "8": "{wer} bringt {wen} ins Basislager hinunter.",
+  "9": "{wen} ist verletzt, kann aber gehen. {wer} steigt mit {ihm_wen} ab.",
+  "10": "{wer} steigt mit {wen} ab. Sie gehen langsam und bleiben oft stehen.",
+  "11": "{wen} macht sich auf den Weg hinunter, und {wer} geht mit und passt auf."
+ },
+ "berg.ruft_an": {
+  "1": "Mit steifen Fingern wählst du und sagst, wo es ist. Ein Hubschrauber kommt, sobald es geht.",
+  "2": "Du hast die Bergrettung am Telefon. Sie fragen, wo, wie viele und wie schlimm. Dann gehen sie los.",
+  "3": "Du kommst in die Hütte und fragst nach dem Telefon, noch bevor du sitzt.",
+  "4": "Du hast den Unfall gemeldet. Jetzt wissen sie unten Bescheid.",
+  "5": "Du hast die Rettung erreicht. Den Ort sagst du zweimal, damit es keinen Irrtum gibt.",
+  "6": "{wer} hat es bis zur Hütte geschafft und von dort die Rettung angerufen. Sie wissen von {fuer}.",
+  "7": "{wer} telefoniert mit der Rettung und hält sich das andere Ohr zu.",
+  "8": "{wer} hat die Rettung angerufen.",
+  "9": "{wer} hat es gemeldet. Um Hilfe wird sich gekümmert."
+ },
+ "berg.hilfe_gerufen": {
+  "1": "Du meldest über Funk, was mit {fuer} passiert ist. Die andere Seite wiederholt es Wort für Wort.",
+  "2": "Der Funk geht. Jemand hat dich gehört, und Hilfe ist unterwegs.",
+  "3": "Du hast jemanden mit einem Zettel losgeschickt. Darauf steht, wo, wer und wie schlimm.",
+  "4": "Sie schicken einen Hubschrauber. Das kann {tage} Tage dauern.",
+  "5": "Du hast Hilfe gerufen. Jetzt heißt es warten.",
+  "6": "Deine Meldung ist angekommen.",
+  "7": "{wer} hat es über Funk gemeldet und gibt Höhe und Wetter durch.",
+  "8": "{wer} hat einen Boten hinuntergeschickt. Bis er ankommt, weiß unten niemand etwas.",
+  "9": "{wer} hat einen Hubschrauber angefordert. Bis zu {tage} Tage, heißt es.",
+  "10": "{wer} hat Hilfe gerufen.",
+  "11": "{wer} legt das Funkgerät weg. „Sie wissen es“, sagt {er}."
+ },
+ "berg.keine_hilfe": {
+  "1": "Ein Funkgerät ist nicht da. Niemand weiß, was hier passiert ist.",
+  "2": "In dieser Gegend gibt es keine Rettung. Wer hier ist, muss selbst zurechtkommen.",
+  "3": "Für einen Hubschrauber ist es hier zu hoch. Von diesem Platz kann niemand geholt werden.",
+  "4": "Aus einer Spalte kann der Hubschrauber niemanden holen.",
+  "5": "Von außen wird niemand kommen.",
+  "6": "Du gehst der Reihe nach durch, wer helfen könnte. Es gibt niemanden.",
+  "7": "Hilfe von außen käme zu spät, wenn sie überhaupt käme."
+ },
+ "berg.hubschrauber_wartet": {
+  "1": "Im Dunkeln kann der Hubschrauber nicht fliegen. Gegen {bis_uhr} wollen sie es versuchen.",
+  "2": "Vor dem Hellwerden kommt kein Hubschrauber.",
+  "3": "Bei diesem Wetter kann der Hubschrauber nicht fliegen.",
+  "4": "Der Pilot hat es versucht und ist umgekehrt. Zu sehen war nichts als Wolken.",
+  "5": "Der Hubschrauber steht bereit, kann aber noch nicht starten.",
+  "6": "Der Hubschrauber kommt vorerst nicht. Sie melden sich, wenn es geht."
+ },
+ "berg.hubschrauber_da": {
+  "1": "Nach {stunden} Stunden hört man den Hubschrauber. Er fliegt eine Runde, dann ist er da.",
+  "2": "Der Hubschrauber kommt. Alles, was lose herumliegt, muss festgehalten werden.",
+  "3": "Erst ist nur ein Geräusch im Tal, dann ist er da. Schnee und Staub fliegen dir ins Gesicht.",
+  "4": "Aus dem Hubschrauber kommt ein Mann am Stahlseil herunter. Er hängt sich aus und fragt, wer zuerst mitfliegt."
+ },
+ "berg.rettung_da": {
+  "1": "Nach {stunden} Stunden kommt die Rettung herauf, {leute} Leute mit Trage und Seilen.",
+  "2": "Es sind Freiwillige aus dem Tal. Einer ist noch im Arbeitszeug.",
+  "3": "Der Hubschrauber ist da.",
+  "4": "Die Rettung ist da. Sie stellen ihre Lasten ab und fangen gleich an.",
+  "5": "Von unten ruft jemand, und es ist keine bekannte Stimme. Hilfe ist da.",
+  "6": "Es sind {leute} Leute, und sie haben Tee mitgebracht."
+ },
+ "berg.rettung_gescheitert": {
+  "1": "{wen} ist auf dem Weg hinunter gestorben. Die Trage steht jetzt auf dem Boden.",
+  "2": "Es hat {stunden} Stunden gedauert, und das war für {wen} zu lang.",
+  "3": "{wen} war nicht mehr zu retten.",
+  "4": "Alles ist versucht worden. {wen} ist tot."
+ },
+ "berg.vermisst": {
+  "1": "{wen} sollte seit {tage} Tagen zurück sein.",
+  "2": "{wen} wurde gestern erwartet und ist nicht gekommen.",
+  "3": "{Zahl} Leute sind überfällig, auch {wen}.",
+  "4": "{wen} ist nicht zurück. Niemand hat {ihn_wen} gesehen.",
+  "5": "Im Topf ist noch das Essen für {wen}. {Er_wen} müsste längst da sein.",
+  "6": "Die Zeit, die mit {wen} ausgemacht war, ist vorbei. Zu sehen ist nichts von {ihm_wen}."
+ },
+ "berg.suche": {
+  "1": "{Sucher} Leute suchen nach {wen}, und du bist dabei. Ihr geht auseinander, aber nur so weit, dass man sich noch rufen hört.",
+  "2": "Du gehst los und suchst {wen}.",
+  "3": "Du rufst nach {wen}, bleibst stehen und horchst. Dann gehst du ein Stück weiter und rufst wieder.",
+  "4": "Seit {tage} Tagen suchst du {wen}. Du fängst wieder dort an, wo gestern Schluss war.",
+  "5": "{wer} bricht mit {sucher} Leuten auf, um {wen} zu suchen.",
+  "6": "{wer} geht los und sucht {wen}.",
+  "7": "{wer} schaut unterwegs in jede Mulde und ruft nach {wen}."
+ },
+ "berg.suche_nichts": {
+  "1": "{Tage} Tage Suche, und von {wen} gibt es keine Spur.",
+  "2": "Sie waren noch einmal draußen. Nichts von {wen}, nicht einmal ein Handschuh.",
+  "3": "Sie kommen ohne {wen} zurück.",
+  "4": "Die Suche nach {wen} hat nichts gebracht. Beim Tee redet kaum jemand.",
+  "5": "Ein Stück weit gab es Spuren, dann waren sie verweht. {wen} fehlt immer noch."
+ },
+ "berg.suche_aufgegeben": {
+  "1": "Nach {tage} Tagen wird die Suche nach {wen} eingestellt.",
+  "2": "Nach {wen} sucht niemand mehr. {Seine_wen} Sachen werden eingepackt.",
+  "3": "Die Suche nach {wen} ist zu Ende. Gefunden hat man {ihn_wen} nicht.",
+  "4": "Es gibt keinen Platz mehr, an dem man noch suchen könnte. {wen} gilt als verschollen."
+ },
+ "berg.gefunden_lebend": {
+  "1": "Im Fernglas bewegt sich etwas. Es ist {wen}.",
+  "2": "Du hast {wen} gefunden. {Er_wen} lebt, kann aber nicht gehen.",
+  "3": "Du hast {wen} gefunden. {Er_wen} lebt.",
+  "4": "{wen} sitzt hinter einem Block im Windschatten und hebt den Kopf, als du kommst.",
+  "5": "Jemand ruft deinen Namen. Es ist {wer}. Seit {tage} Tagen bist du hier draußen.",
+  "6": "{wer} hat dich gefunden. {Er} hält dir die Flasche, weil deine Hände nicht wollen.",
+  "7": "Ein Ruf, ganz nah. Dann steht {wer} vor dir.",
+  "8": "{wer} hat {wen} nach {tage} Tagen lebend gefunden.",
+  "9": "{wer} hat {wen} gefunden. {Er_wen} lebt und muss getragen werden.",
+  "10": "{wer} hat {wen} gefunden, und {er_wen} lebt.",
+  "11": "Von weiter oben winkt {wer} mit beiden Armen. {Er} hat {wen} gefunden, lebend."
+ },
+ "berg.gefunden_tot": {
+  "1": "Fast gehst du vorbei. Dann siehst du die Jacke und weißt, dass es {wen} ist. {Er_wen} ist tot.",
+  "2": "Du findest {wen} unter dem steilen Stück. {Er_wen} ist schon länger tot.",
+  "3": "Du findest {wen} im Schnee sitzend, die Hände in den Ärmeln. {Er_wen} ist erfroren.",
+  "4": "Du hast {wen} gefunden. {Er_wen} ist tot.",
+  "5": "Es ist {wen}, was dort liegt. Du kniest dich hin, aber zu machen ist nichts mehr.",
+  "6": "{wer} hat {wen} gefunden. {Er_wen} ist abgestürzt und tot.",
+  "7": "{wer} hat {wen} nach {tage} Tagen gefunden. {Er_wen} ist tot.",
+  "8": "{wer} hat {wen} tot gefunden.",
+  "9": "{wer} bleibt stehen, nimmt die Mütze ab und winkt die Suchenden heran. Es ist {wen}, tot."
+ },
+ "berg.zurueckgelassen": {
+  "1": "Du lässt {wen} dort liegen. {Er_wen} lebt noch.",
+  "2": "{wen} bleibt, wo {er_wen} ist. Mitnehmen geht nicht.",
+  "3": "Du gehst ohne {wen} weiter. Die Flasche hast du {ihm_wen} dagelassen.",
+  "4": "{wen} bleibt zurück. Einmal drehst du dich um.",
+  "5": "{wer} geht. Eine Weile hörst du noch die Schritte. Du lebst noch.",
+  "6": "{wer} lässt dich hier zurück und geht weiter.",
+  "7": "{wer} sagt, dass {er} jemanden schickt, und geht.",
+  "8": "{wer} lässt {wen} zurück, und {er_wen} lebt noch.",
+  "9": "{wer} muss {wen} dort lassen. {Er} legt {ihm_wen} die Jacke übers Gesicht.",
+  "10": "{wer} geht ohne {wen} weiter.",
+  "11": "{wen} bleibt, wo {er_wen} ist. {wer} kommt allein und sagt nicht viel."
+ },
+ "berg.haelt_durch": {
+  "1": "{wer} hält noch durch, seit {stunden} Stunden.",
+  "2": "{wer} hält durch. Wenn sich das Bein bewegt, beißt {er} auf den Handschuh.",
+  "3": "{wer} ist noch wach und antwortet, wenn man {ihn} anspricht.",
+  "4": "{wer} atmet ruhig und gleichmäßig. {Er} hält durch.",
+  "5": "{wer} fragt, wie spät es ist. Das hat {er} vorhin schon gefragt."
+ },
+ "berg.leeres_lager": {
+  "1": "Sie sind fort. Die Asche ist kalt, seit {tage} Tagen war niemand hier.",
+  "2": "Die Zelte sind weg. Man sieht noch die ebenen Stellen, wo sie gestanden haben.",
+  "3": "Du rufst, aber niemand kommt heraus. Sie sind ohne dich aufgebrochen.",
+  "4": "Hier ist niemand mehr, nur ein paar leere Dosen und viele Fußspuren."
+ },
+ "berg.noch_jemand_da": {
+  "1": "Sie sind noch da. {Tage} Tage lang haben sie auf dich gewartet.",
+  "2": "Du siehst Rauch, dann ruft jemand deinen Namen. Sie sind nicht abgereist.",
+  "3": "Die Zelte stehen noch. Jemandem fällt ein Topf aus der Hand, als du um die Ecke kommst.",
+  "4": "Sie hatten schon angefangen zu packen. Jetzt holen sie den Kocher wieder heraus."
+ },
+ "berg.todgeglaubter_zurueck": {
+  "1": "{wer} ist wieder da, nach {tage} Tagen. Man hatte {ihn} für tot gehalten.",
+  "2": "Ein Bote bringt die Nachricht aus dem Tal. {wer} lebt.",
+  "3": "{wer} kommt auf zwei Stöcken an. An die Familie war schon geschrieben.",
+  "4": "{wer} lebt. {Er} steht da, mager und von der Sonne verbrannt, und fragt nach Suppe.",
+  "5": "Da kommt jemand, ganz allein. Es ist {wer}, den alle für tot gehalten haben."
+ },
+ "berg.seilschaft_tot": {
+  "1": "Bei dem Sturz sind alle {zahl} umgekommen.",
+  "2": "Die Lawine hat die ganze Seilschaft getötet, {zahl} Leute.",
+  "3": "Die ganze Seilschaft ist erfroren.",
+  "4": "Von der Seilschaft lebt niemand mehr.",
+  "5": "Die ganze Seilschaft ist tot. Unten wird es erst auffallen, wenn sie nicht zurückkommt.",
+  "6": "Keiner von ihnen kommt zurück."
+ },
+ "berg.abschied": {
+  "1": "{wer} setzt sich neben {wen} und hält die Hand, bis es Zeit ist zu gehen.",
+  "2": "Hier will niemand lange bleiben. {wer} sagt noch einmal den Namen von {wen}, dann geht es weiter.",
+  "3": "{wer} stellt den Pickel von {wen} aufrecht hin. Dann geht es weiter.",
+  "4": "{wer} deckt {wen} mit einer Jacke zu und legt Steine auf den Rand.",
+  "5": "{wer} nimmt {wen} die Uhr ab und steckt sie ein, für die Familie."
+ },
+ "berg.bleibt_bei_ihm": {
+  "1": "Du legst dich neben {wen}, damit {ihm_wen} nicht kalt ist. Eine Zeit lang redet {er_wen} von zu Hause.",
+  "2": "Du bleibst bei {wen}. Mehr kannst du nicht tun.",
+  "3": "Du sitzt bei {wen} und hältst {ihm_wen} den Becher. Es kommt niemand, und das wisst ihr.",
+  "4": "{wer} bleibt bei dir. Dass alles gut wird, sagt {er} nicht.",
+  "5": "{wer} hat dir die eigene Jacke übergelegt und geht nicht weg.",
+  "6": "Du wachst auf, und {wer} ist immer noch da.",
+  "7": "{wer} geht nicht von {wen} weg. {Er} sitzt daneben und redet leise mit {ihm_wen}.",
+  "8": "{wer} bleibt bei {wen}, bis es zu Ende ist.",
+  "9": "{wer} will nicht mitkommen. {Er} bleibt bei {wen}."
+ },
+ "berg.kommt_wieder_allein": {
+  "1": "Um {uhr} kommst du ins Lager, und niemand sagt ein Wort. Sie haben dich für tot gehalten.",
+  "2": "Nach {tage} Tagen bist du zurück. Geholfen hat dir niemand.",
+  "3": "Du hast es allein zurück geschafft. Jemand nimmt dir den Rucksack ab, bevor du ihn absetzen kannst.",
+  "4": "Du siehst die Zelte und gehst das letzte Stück aufrecht. Du bist zurück.",
+  "5": "{wer} kommt um {uhr} ins Lager. Mit {ihm} hatte keiner mehr gerechnet.",
+  "6": "{wer} ist zurück, aus eigener Kraft. Hände und Füße sind schlimm zugerichtet, und jemand muss {ihm} aus den Kleidern helfen.",
+  "7": "{wer} ist zurück. {Er} ist ohne Hilfe heruntergekommen.",
+  "8": "Niemand hat {wer} kommen sehen. Auf einmal steht {er} vor dem Zelt und will Tee."
+ },
+ "berg.unfall_gehoert": {
+  "1": "Über Funk heißt es, {um_wen} ist verunglückt und lebt.",
+  "2": "Die Nachricht kommt über Funk. {um_wen} ist tot.",
+  "3": "Leute, die herunterkommen, erzählen davon. {um_wen} ist etwas zugestoßen.",
+  "4": "Weiter oben ist etwas passiert. Mehr weiß niemand.",
+  "5": "Du hörst, dass am Berg jemand verunglückt ist.",
+  "6": "Es wird von einem Unfall geredet. Jeder erzählt es ein wenig anders."
+ },
+ "berg.notruf_gehoert": {
+  "1": "Jemand ruft. Du bleibst stehen, dann kommt es noch einmal. Es ist ein Hilferuf.",
+  "2": "Dort drüben blinkt ein Licht, sechsmal, dann ist Pause. Das ist das Notsignal.",
+  "3": "Dort drüben schwenkt jemand eine Jacke, immer wieder. Da braucht jemand Hilfe.",
+  "4": "Im Funk kommt ein Notruf. Es geht um {um_wen}.",
+  "5": "Im Funk ruft jemand um Hilfe. Die Stimme wiederholt immer dasselbe.",
+  "6": "Da ruft jemand um Hilfe.",
+  "7": "Erst hältst du es für den Wind. Dann verstehst du die Worte. Jemand braucht Hilfe."
+ },
+ "berg.fremder_in_not": {
+  "1": "{um_wen} aus der anderen Gruppe ist verletzt. Sie fragen, ob jemand helfen kann.",
+  "2": "Es passiert direkt vor deinen Augen. Jemand aus der anderen Gruppe liegt am Boden.",
+  "3": "Die andere Gruppe ruft herüber. Einer von ihnen kann nicht weiter.",
+  "4": "Jemand aus einer anderen Gruppe braucht Hilfe.",
+  "5": "Es sind nicht deine Leute, aber bei ihnen liegt jemand, der nicht mehr hochkommt."
+ },
+ "berg.hilfe_angeboten": {
+  "1": "{wer} zieht als Erstes die Schuhe an. Am Ende sind {leute} Leute bereit.",
+  "2": "„Ich gehe“, sagt {wer}.",
+  "3": "{wer} packt schon Verbandszeug und die Thermosflasche ein. {Er} will helfen.",
+  "4": "{wer} bietet sich an. Geschlafen habe {er} wenigstens, sagt {er}."
+ },
+ "berg.hilfe_verweigert": {
+  "1": "{wer} traut sich nicht hinaus. Beim Reden schaut {er} auf den Boden.",
+  "2": "„Wenn ich gehe, liegen dort zwei“, sagt {wer}.",
+  "3": "{wer} schüttelt den Kopf. {Er} geht nicht.",
+  "4": "{wer} sagt, {er} schafft das nicht, heute nicht."
+ },
+ "berg.einsatz_beginnt": {
+  "1": "Dein eigener Plan ist vorbei. Du gehst zu {wen}.",
+  "2": "Du packst ein, was helfen könnte, Seil, Verbandszeug, etwas zu trinken, und machst dich auf zu {wen}.",
+  "3": "{wer} kommt zu dir.",
+  "4": "Du hörst einen Ruf, der nicht von dir ist. {wer} hat die Richtung geändert und kommt auf dich zu.",
+  "5": "{wer} hat die eigene Tour aufgegeben, um zu dir zu kommen.",
+  "6": "Ihr brecht auf, um zu {wen} zu kommen. Mit dir sind es {leute} Leute.",
+  "7": "{wer} bricht mit {leute} Leuten zu {wen} auf.",
+  "8": "{wer} geht zu {wen}. Alles andere muss warten.",
+  "9": "{wer} verlässt die Route und geht in die Richtung, wo {wen} ist."
+ },
+ "berg.bei_ihm": {
+  "1": "Du kommst bei {wen} an. {Er_wen} ist tot.",
+  "2": "Du bist bei {wen}. {Er_wen} lebt und hält sich an deinem Arm fest. Gehen kann {er_wen} nicht.",
+  "3": "{Minuten} Minuten, dann bist du bei {wen}.",
+  "4": "Du bist bei {wen}.",
+  "5": "Das letzte Stück zu {wen} steigst du schneller, als gut ist. Jetzt bist du da.",
+  "6": "{wer} ist bei dir. {Er} sagt deinen Namen und schaut dir in die Augen.",
+  "7": "Jemand kniet neben dir. Es ist {wer}.",
+  "8": "Du hörst Steine rollen, dann ist {wer} da.",
+  "9": "{wer} ist bei {wen} und schüttelt den Kopf. {Er_wen} ist tot.",
+  "10": "{wer} ist bei {wen}. „Lebt!“, ruft {er}.",
+  "11": "{wer} ist jetzt bei {wen}.",
+  "12": "{wer} ist zu {wen} hinuntergestiegen und kniet daneben."
+ },
+ "berg.wird_getragen": {
+  "1": "{Leute} Leute tragen dich. Alle paar Minuten wechseln sie.",
+  "2": "Du bist festgebunden, und es geht hinunter. Noch sind es {meter_hinunter}.",
+  "3": "Du wirst getragen. Du siehst Schuhe, Steine und ab und zu ein Stück Himmel.",
+  "4": "Jeder Schritt der Träger fährt dir durch den Körper. Sie gehen so gleichmäßig, wie sie können.",
+  "5": "Jemand hat dich auf dem Rücken. Du versuchst, dich leicht zu machen.",
+  "6": "{wen} wird getragen. Von hier sind es {meter_hinunter} hinunter.",
+  "7": "{Leute} Leute tragen {wen}, und trotzdem müssen sie {ihn_wen} immer wieder absetzen.",
+  "8": "{wen} liegt auf einer Trage aus Seilen. Unten schaut die Schiene heraus.",
+  "9": "{wen} muss getragen werden. Es geht sehr langsam.",
+  "10": "{wen} wird abwechselnd abgelassen und getragen. Klagen hört man {ihn_wen} nicht."
+ },
+ "berg.einsatz_abgebrochen": {
+  "1": "Du hilfst {wen} nicht weiter.",
+  "2": "Du kehrst um. {wen} ist noch dort draußen.",
+  "3": "Es geht nicht. Für {wen} kannst du nichts mehr tun.",
+  "4": "{wer} ist umgekehrt. Zu dir kommt {er} nicht mehr.",
+  "5": "{wer} sagt etwas, das du nicht verstehst. Dann geht {er}.",
+  "6": "Die Schritte werden leiser. {wer} hilft dir nicht weiter.",
+  "7": "{wer} gibt den Versuch auf, {wen} zu helfen.",
+  "8": "{wer} ist ohne {wen} zurückgekommen.",
+  "9": "„Ich schaffe es nicht“, sagt {wer}. {wen} muss ohne {ihn} auskommen."
+ },
+ "berg.einsatz_vorbei": {
+  "1": "Dort wirst du nicht mehr gebraucht.",
+  "2": "Dort gibt es nichts mehr zu tun. Du kannst wieder deinen eigenen Weg gehen.",
+  "3": "Sie winken ab. Es waren schon andere da."
+ },
+ "berg.sitzt_fest": {
+  "1": "Hinauf geht es nicht, hinunter auch nicht, und ein Seil ist nicht da. Für die Füße reicht der Platz gerade.",
+  "2": "Darüber und darunter ist alles nass oder vereist. Von hier kommt man nicht weg.",
+  "3": "Es ist zu dunkel, um den nächsten Griff zu sehen, oben wie unten.",
+  "4": "Du schaust hinauf, du schaust hinunter und traust dich weder das eine noch das andere. Du sitzt fest.",
+  "5": "Weiter geht es hier nicht. Der Weg zurück ist auch nicht besser."
+ },
+ "berg.haelt_kaum_noch": {
+  "1": "Seit {minuten} Minuten stehst du hier. Jetzt fangen die Beine an zu zittern.",
+  "2": "Du wechselst die Hand und wechselst wieder zurück. Jedes Mal hilft es kürzer.",
+  "3": "Die Fingerspitzen spürst du nicht mehr. Lange kannst du dich nicht mehr halten.",
+  "4": "{wer} hält sich seit {minuten} Minuten ohne Seil. Die Knie zittern.",
+  "5": "{wer} sagt, dass {er} sich nicht mehr lange halten kann.",
+  "6": "{wer} drückt das Gesicht an den Fels. In den Armen lässt die Kraft nach."
+ },
+ "berg.rufen_gehoert": {
+  "1": "Jemand antwortet. Nach {minuten} Minuten sind {leute} Leute da.",
+  "2": "Es kommt eine Antwort. Eine Seilschaft in der Nähe hat das Rufen gehört und kommt herüber.",
+  "3": "Drei Rufe kommen zurück. Jemand ist unterwegs.",
+  "4": "Du bist schon heiser, da ruft eine Stimme zurück. „Wir kommen!“"
+ },
+ "berg.rufen_ohne_antwort": {
+  "1": "Auch nach {minuten} Minuten Rufen kommt keine Antwort.",
+  "2": "Du rufst sechsmal in der Minute und wartest. Nichts.",
+  "3": "Dein Ruf kommt als Echo zurück. Sonst antwortet niemand.",
+  "4": "Niemand ist nah genug, um dich zu hören."
+ },
+ "berg.laesst_ihn": {
+  "1": "Du bringst dich in Sicherheit. {wen} bleibt dort.",
+  "2": "Du gehst nicht zu {wen}.",
+  "3": "Du hörst {wen} rufen und gehst weiter.",
+  "4": "{wer} bringt sich in Sicherheit und lässt dich dort.",
+  "5": "Du siehst {wer} weggehen. Umdrehen tut {er} sich nicht.",
+  "6": "{wer} hat dich gehört. {Er} kommt nicht.",
+  "7": "{wer} sieht zu, dass {er} wegkommt, und hilft {wen} nicht.",
+  "8": "{wer} überlässt {wen} sich selbst und läuft.",
+  "9": "{wen} ruft, aber {wer} geht weiter."
+ },
+ "berg.kein_weg_hin": {
+  "1": "Von hier kommt man nicht zu ihnen hinüber. Dazwischen ist es zu steil.",
+  "2": "An zwei Stellen versuchst du es, und beide Male geht es nicht weiter. Zu ihnen führt kein Weg.",
+  "3": "Du weißt, wo sie sind, aber hin kommst du nicht."
+ },
+ "berg.hoert_not": {
+  "1": "{wen} braucht Hilfe.",
+  "2": "Es geht um {wen}. Etwas ist passiert, und allein kommt {er_wen} nicht heraus.",
+  "3": "Die Nachricht betrifft {wen}. {Er_wen} kann nicht herunterkommen."
+ },
+ "berg.schleppt_sich": {
+  "1": "Es kommt niemand. Du stehst auf, stützt dich auf den Pickel und gehst los. Es sind {meter_hinunter} hinunter.",
+  "2": "Du rutschst auf dem Hosenboden hinunter und ziehst das Bein nach.",
+  "3": "Du gehst zehn Schritte, ruhst aus und gehst wieder zehn. Es kommt niemand, also machst du weiter.",
+  "4": "Du schleppst dich weiter. Auf die Uhr schaust du nicht mehr.",
+  "5": "{wer} rutscht im Sitzen hinunter, Stück für Stück, das kranke Bein in der Luft.",
+  "6": "{wer} schleppt sich hinunter. Gekommen ist niemand.",
+  "7": "{wer} steht auf, fällt hin und steht wieder auf. {Er} ist allein auf dem Weg hinunter."
+ },
+ "berg.erschoepft": {
+  "1": "Ein Schritt, aufs Knie stützen, noch ein Schritt. Viel Kraft ist nicht mehr da.",
+  "2": "Bei jedem Schritt hinunter geben die Beine etwas nach. Du hast fast alles verbraucht.",
+  "3": "Seit {stunden} Stunden bist du unterwegs, und das merkt man. Beim Öffnen einer Schnalle zittern dir die Hände.",
+  "4": "Zehn Schritte, dann musst du stehen bleiben und atmen. Du bist fast am Ende.",
+  "5": "Du sitzt, ohne dass du dich hinsetzen wolltest. Zum Aufstehen brauchst du zwei Anläufe.",
+  "6": "Du merkst, dass du schon eine Weile dieselbe Schnalle anschaust. Du bist völlig erschöpft.",
+  "7": "Du bist fast am Ende deiner Kraft.",
+  "8": "{wer} bleibt alle paar Meter stehen und stützt sich auf. {Er} ist fast am Ende.",
+  "9": "{wer} stolpert, wo es nichts zu stolpern gibt. {Er} ist völlig erschöpft.",
+  "10": "{wer} hat lange nichts mehr gesagt. Nach {stunden} Stunden ist kaum noch Kraft da.",
+  "11": "{wer} ist fast am Ende der Kraft.",
+  "12": "{wer} lässt den Rucksack fallen und setzt sich darauf. Das Gesicht ist grau.",
+  "13": "{wer} muss man alles zweimal sagen. {Er} ist erschöpft."
+ },
+ "berg.leer": {
+  "1": "Du hast dich hingesetzt und kommst nicht mehr hoch.",
+  "2": "Die Beine knicken dir weg. Du willst weitergehen, aber es passiert nichts.",
+  "3": "Du legst dich hin, wo du bist. Sogar die Kälte ist dir egal.",
+  "4": "Bis zum nächsten Schlafplatz sind es {platz_meter}, und du schaffst keine zehn mehr.",
+  "5": "{wer} kann nicht mehr weiter.",
+  "6": "{wer} liegt auf der Seite, den Rucksack noch auf dem Rücken. {Er} kann nicht mehr.",
+  "7": "{wer} steht auf, geht drei Schritte und sitzt wieder. Mehr war nicht da.",
+  "8": "{wer} ist im Sitzen eingeschlafen. Als man {ihn} weckt, kann {er} nicht stehen."
+ },
+ "berg.kalt": {
+  "1": "Die Zehen spürst du nicht mehr. Du bewegst sie in den Schuhen und weißt nicht, ob sie sich rühren.",
+  "2": "Handschuhe hast du keine, und die Finger sind weiß geworden.",
+  "3": "Die Schnalle bekommst du nicht zu. Die Finger sind taub.",
+  "4": "Lange hat es weh getan. Jetzt hat es aufgehört, und das ist schlechter.",
+  "5": "Du schlägst die Hände an die Beine und stampfst mit den Füßen. Nicht alles wird wieder wach.",
+  "6": "{wer} setzt die Füße ganz flach auf. Die Zehen spürt {er} nicht mehr.",
+  "7": "{wer} hat keine Handschuhe mehr und steckt die Hände unter die Achseln. Die Finger spürt {er} nicht.",
+  "8": "{wer} fällt zweimal der Karabiner aus der Hand. Die Finger sind taub.",
+  "9": "{wer} spürt vor Kälte nichts mehr und sagt es erst, als jemand fragt.",
+  "10": "{wer} stampft und schlägt mit den Armen. Es helfe nicht mehr, sagt {er}."
+ },
+ "berg.erfroren": {
+  "1": "Du ziehst die Socke aus. Die Zehen sind weiß und hart, zwei davon an der Spitze dunkel.",
+  "2": "Du ziehst den Handschuh aus. Die Fingerspitzen sind grau, und ein Druck bleibt als Delle stehen.",
+  "3": "Du hast Erfrierungen. Du schaust einmal hin und deckst sie wieder zu.",
+  "4": "Die Haut ist hart und hat keine Farbe. Das sind Erfrierungen.",
+  "5": "Der Schuh von {wer} geht erst gar nicht ab. Dann sieht man die Zehen. Sie sind erfroren.",
+  "6": "{wer} hält die Hand hoch. Drei Finger sind bis zum zweiten Glied weiß.",
+  "7": "{wer} hat Erfrierungen.",
+  "8": "{wer} schaut die weißen Stellen an und fragt, ob das wieder wird. Das weiß niemand."
+ },
+ "berg.fuesse_waermen": {
+  "1": "Du machst die Jacke auf und nimmst die Füße von {wen} an den Bauch. Nach einer halben Stunde tut es {ihm_wen} weh. Das ist gut.",
+  "2": "Du reibst und hauchst und nimmst sie unter die Achseln. {wen} spürt nichts davon.",
+  "3": "Mit deinen eigenen Händen wärmst du {wen}.",
+  "4": "{wen} lässt es geschehen und schaut weg. Du hältst fest, bis es wärmer wird.",
+  "5": "{wer} steckt deine Füße unter den eigenen Pullover. Nach einer Weile kribbelt es, dann brennt es.",
+  "6": "{wer} tut, was {er} kann, aber du spürst immer noch nichts.",
+  "7": "{wer} wärmt dich. Es dauert lange, und {er} lässt nicht los.",
+  "8": "„Sag, wenn es weh tut“, sagt {wer} und reibt.",
+  "9": "{wer} wärmt {wen} Füße und Hände, bis wieder Farbe darin ist.",
+  "10": "{wer} versucht, {wen} zu wärmen, aber es bleibt weiß.",
+  "11": "{wer} macht die Jacke auf und lässt {wen} sich darin wärmen.",
+  "12": "{wer} sitzt bei {wen} und reibt, ohne zu reden."
+ },
+ "berg.unterkuehlt": {
+  "1": "Du bist durchnässt, und das Zittern hört nicht auf. Der Kiefer tut schon weh davon.",
+  "2": "Du zitterst nicht mehr. Am liebsten würdest du dich hinlegen und deine Ruhe haben.",
+  "3": "Du zitterst so stark, dass du den Becher nicht halten kannst. Du bist völlig ausgekühlt.",
+  "4": "Du willst etwas sagen, und die Wörter kommen falsch heraus. Die Kälte sitzt tief in dir.",
+  "5": "{wer} ist durchnässt und zittert am ganzen Körper. So wird {er} nicht warm.",
+  "6": "{wer} zittert nicht mehr. {Er} murmelt und will sich die Jacke ausziehen.",
+  "7": "{wer} zittert und hat blaue Lippen.",
+  "8": "{wer} antwortet langsam, und {ihm} fällt alles aus der Hand. {Er} ist ausgekühlt."
+ },
+ "berg.kopfweh": {
+  "1": "Du wachst mit Kopfschmerzen auf. Beim Aufsetzen werden sie schlimmer.",
+  "2": "Frühstück willst du keines. Im Kopf klopft es im Takt mit dem Puls.",
+  "3": "Der Kopf tut weh, und essen magst du nicht. Das ist die Höhe.",
+  "4": "Um den Kopf liegt ein fester Ring. Du trinkst und hoffst, dass er nachlässt.",
+  "5": "{wer} hält sich den Kopf und sagt, das sei nur die Höhe.",
+  "6": "{wer} hat Kopfschmerzen und lässt das Essen stehen.",
+  "7": "{wer} hat nicht geschlafen und hätte gern eine Tablette gegen das Kopfweh."
+ },
+ "berg.hoehenkrank": {
+  "1": "Du hast wieder erbrochen. Beim Aufstehen musst du dich irgendwo festhalten.",
+  "2": "Du bist höhenkrank. Der Kopf tut weh, dir ist übel, und beim Schuhebinden bekommst du keine Luft.",
+  "3": "Du übergibst dich neben dem Zelt, und für fünf Minuten geht es besser.",
+  "4": "Du liegst da und zählst die Atemzüge. Ab und zu fehlt einer, dann schreckst du hoch.",
+  "5": "{wer} ist schwer höhenkrank. Nichts bleibt drin, nicht einmal Wasser.",
+  "6": "{wer} ist höhenkrank. {Er} sitzt da, den Kopf zwischen den Knien.",
+  "7": "{wer} hat sich übergeben. Um die Augen ist das Gesicht geschwollen.",
+  "8": "{wer} gibt nur kurze Antworten und will nicht aufstehen. Die Höhe bekommt {ihm} nicht."
+ },
+ "berg.oedem": {
+  "1": "Beim Ausatmen rasselt es. Es klingt nass, und im Taschentuch ist rosa Schaum. Du musst hinunter.",
+  "2": "Du bekommst zu wenig Luft, sogar im Sitzen. In der Lunge ist Wasser.",
+  "3": "Du musst ständig husten, und im Liegen ist es, als ob du ertrinkst. Die Lunge füllt sich.",
+  "4": "Du kannst nicht mehr gerade gehen und weißt nicht, was du draußen wolltest. Es ist das Gehirn. Du musst hinunter.",
+  "5": "Du greifst nach dem Becher und greifst daneben. Der Druck im Kopf ist kaum auszuhalten.",
+  "6": "Du siehst alles doppelt, und das Wort für Kocher fällt dir nicht ein. Kopfweh ist das nicht mehr.",
+  "7": "Den Atem von {wer} hört man von weitem. Es gurgelt darin. {Er} muss sofort hinunter.",
+  "8": "{wer} sitzt aufrecht, weil {er} im Liegen keine Luft bekommt. Die Lippen sind blau. In der Lunge ist Wasser.",
+  "9": "{wer} hustet rosa Schaum. Hier oben überlebt {er} das nicht.",
+  "10": "{wer} torkelt und weiß nicht, wo {er} ist. Es ist das Gehirn. {Er} muss sofort hinunter.",
+  "11": "{wer} trifft mit dem Finger die eigene Nase nicht. {Er} lacht darüber, sonst niemand.",
+  "12": "{wer} verwechselt die Namen und will ohne Schuhe hinaus. {Er} muss jetzt hinunter."
+ },
+ "berg.hitze_krank": {
+  "1": "Du schwitzt nicht mehr. Die Haut ist heiß und trocken, und du musst dich hinlegen.",
+  "2": "Dir ist schwindlig von der Hitze. Vor den Augen tanzen Punkte.",
+  "3": "Von der Hitze wird dir übel. Du suchst Schatten und findest kaum welchen.",
+  "4": "{wer} ist rot im Gesicht und redet wirr. Die Hitze hat {ihn} schwer erwischt.",
+  "5": "Für {wer} ist es zu heiß. {Er} setzt sich und will Wasser.",
+  "6": "{wer} gießt sich den letzten Schluck in den Nacken. Von der Hitze ist {ihm} schlecht."
+ },
+ "berg.rippe_vom_husten": {
+  "1": "Du hustest, und in der Seite knackt etwas. Jetzt tut auch das Atmen weh.",
+  "2": "Du hast so stark gehustet, dass eine Rippe gebrochen ist. Bei jedem Husten hältst du dir die Seite.",
+  "3": "Der Husten plagt dich schon lange. Jetzt hat er dir eine Rippe gebrochen.",
+  "4": "{wer} hustet und schreit auf. Eine Rippe ist gebrochen.",
+  "5": "{wer} hält sich die Seite und versucht, nicht zu husten. Eine Rippe ist durch.",
+  "6": "{wer} hat gehustet, bis eine Rippe brach. {Er} schläft nur noch im Sitzen, wenn überhaupt."
+ },
+ "berg.wunde_entzuendet": {
+  "1": "Du nimmst den Verband ab. Um die Wunde ist die Haut rot und heiß, und es riecht.",
+  "2": "Die Wunde pocht. Sie hat sich entzündet.",
+  "3": "Du hast Fieber, und das kommt von der Wunde.",
+  "4": "Die Wunde von {wer} hat sich entzündet. Die Ränder sind geschwollen und gelb.",
+  "5": "{wer} zuckt zusammen, als der Verband abgeht. Darunter ist alles rot.",
+  "6": "{wer} hat Temperatur. Die Wunde ist entzündet."
+ },
+ "berg.schneeblind": {
+  "1": "Du siehst nichts mehr. Sobald du die Augen aufmachst, brennt es wie Sand.",
+  "2": "Die Augen tränen, und alles ist rot und verschwommen. Du bist schneeblind.",
+  "3": "Deine Schuhe suchst du mit den Händen. Das Licht hat dir die Augen verbrannt.",
+  "4": "{wer} sieht gar nichts. {Er} sitzt da und hat sich ein Tuch um die Augen gebunden.",
+  "5": "{wer} ist schneeblind. {Er} hält die Hand vor die Augen und verträgt kein Licht.",
+  "6": "{wer} tastet mit beiden Händen nach dem Becher. {Er} sieht kaum noch etwas."
+ },
+ "berg.verletzt_leicht": {
+  "1": "Du hast dir das Bein vertreten. Es tut weh, trägt aber noch.",
+  "2": "Du hast dir die Hand aufgerissen. Ein Taschentuch darum muss reichen.",
+  "3": "Das gibt einen großen blauen Fleck. Gebrochen ist nichts.",
+  "4": "Du blutest ein wenig. Du drückst ein Tuch darauf, bis es aufhört.",
+  "5": "Die Stelle war schwerer als gedacht, und eine Schramme ist geblieben.",
+  "6": "Du hast dich verletzt, aber nicht schlimm. Gehen kannst du.",
+  "7": "Es ist nur eine Kleinigkeit. Ein paar Tage lang wirst du sie spüren.",
+  "8": "Du bewegst alles einmal durch. An einer Stelle tut es weh, aber es geht alles.",
+  "9": "{wer} humpelt ein paar Schritte, dann geht es besser.",
+  "10": "{wer} hat sich die Hand aufgeschnitten und lässt einen roten Abdruck am Fels.",
+  "11": "{wer} hat eine Beule an der Stirn und sagt, {er} sehe alles noch gerade.",
+  "12": "{wer} hat eine Schramme abbekommen. {Er} schaut sie an und dann wieder zu der Stelle hinauf.",
+  "13": "{wer} hat sich leicht verletzt. Weitergehen kann {er}.",
+  "14": "{wer} reibt sich die Stelle und sagt, es sei nichts.",
+  "15": "{wer} ist verletzt, aber nicht so, dass {er} stehen bleiben müsste."
+ },
+ "berg.verletzt_schwer": {
+  "1": "Du bist schwer verletzt.",
+  "2": "Es ist schlimm. Du kannst nicht aufstehen.",
+  "3": "{wer} ist schwer verletzt.",
+  "4": "{wer} ist so schwer verletzt, dass {er} nicht stehen kann.",
+  "5": "Der Knöchel ist dick wie eine Faust. Den Schuh bekommst du nicht mehr zu.",
+  "6": "Du trittst auf, und der Fuß knickt zur Seite weg. Im Knöchel ist etwas gerissen.",
+  "7": "{wer} hat sich den Knöchel schwer verletzt. Mehr als hüpfen kann {er} nicht.",
+  "8": "Der Fuß von {wer} steht schief. Es ist der Knöchel.",
+  "9": "Dein Bein ist gebrochen. Man sieht es durch die Hose.",
+  "10": "Du hast es knacken hören. Unter dem Knie ist das Bein nicht mehr gerade.",
+  "11": "{wer} hat sich das Bein gebrochen. {Er} hält es mit beiden Händen fest, damit niemand es bewegt.",
+  "12": "Das Bein von {wer} ist gebrochen. Gehen kann {er} damit nicht.",
+  "13": "Das Knie lässt sich nicht mehr strecken. Es schwillt an, während du hinschaust.",
+  "14": "Im Knie ist etwas gerissen. Es gibt nach allen Seiten nach.",
+  "15": "Das Knie von {wer} ist kaputt. {Er} versucht einen Schritt und greift nach dem Fels.",
+  "16": "{wer} kann das Knie nicht beugen. Es ist doppelt so dick wie das andere.",
+  "17": "Das Handgelenk ist gebrochen. Mit der Hand kannst du nicht mehr ziehen.",
+  "18": "Die Hand hängt am Gelenk herunter. Du schiebst sie in die Jacke.",
+  "19": "{wer} hat sich das Handgelenk gebrochen. Bei jeder Berührung wird {er} blass.",
+  "20": "Das Handgelenk von {wer} ist gebrochen. {Er} hat nur noch eine Hand.",
+  "21": "Zwei Finger stehen zur Seite weg. Eine Faust kannst du nicht machen.",
+  "22": "Die Hand ist zerquetscht und blutet durch den Handschuh.",
+  "23": "Die Hand von {wer} ist schwer verletzt. {Er} wickelt sie ein, bevor jemand nachsehen kann.",
+  "24": "{wer} hat sich zwei Finger gebrochen. Sie sind schon blau.",
+  "25": "Die Schulter ist ausgekugelt. Der Arm hängt herunter und tut nicht, was du willst.",
+  "26": "Dort, wo vorher nichts war, ist eine Beule. Die Schulter ist aus dem Gelenk.",
+  "27": "{wer} hat sich die Schulter ausgekugelt. {Er} steht gebückt da und hält den Arm.",
+  "28": "Bei {wer} ist die Schulter heraus, und den Arm kann {er} nicht heben.",
+  "29": "Ein paar Rippen sind gebrochen. Du kannst nur noch flach atmen.",
+  "30": "Bei jedem Atemzug sticht es in der Seite. Das sind die Rippen.",
+  "31": "{wer} hat sich Rippen gebrochen und redet nur noch in kurzen Sätzen.",
+  "32": "{wer} kann wegen der Rippen nicht liegen.",
+  "33": "Du hast dir den Rücken verletzt. Die Füße kannst du bewegen, aufsetzen kannst du dich nicht.",
+  "34": "Der Schmerz zieht vom Rücken in beide Beine. Du bleibst liegen, wie du liegst.",
+  "35": "{wer} hat sich den Rücken verletzt. {Er} liegt still und bewegt nur die Augen.",
+  "36": "Die Zehen spüre {er}, sagt {wer}. Aufstehen kann {er} nicht. Es ist der Rücken.",
+  "37": "Wie es passiert ist, weißt du nicht mehr. Der Kopf tut weh, und dir ist übel.",
+  "38": "Du fragst, wo du bist, und weißt, dass du schon einmal gefragt hast.",
+  "39": "{wer} war kurz bewusstlos. Jetzt ist {er} wach und muss sich übergeben.",
+  "40": "{wer} stellt zum dritten Mal dieselbe Frage. {Er} hat sich schwer den Kopf angeschlagen.",
+  "41": "Du siehst nur noch mit einem Auge. Die andere Gesichtshälfte ist voller Blut.",
+  "42": "Die Nase ist gebrochen, die Lippe aufgeplatzt. Du spuckst ein Stück Zahn aus.",
+  "43": "Das Gesicht von {wer} ist von der Braue bis zur Wange aufgerissen.",
+  "44": "{wer} drückt einen Handschuh aufs Auge. Das Blut kommt durch.",
+  "45": "Zu sehen ist nichts, aber im Bauch stimmt etwas nicht. Er wird hart.",
+  "46": "Dir ist kalt, und du schwitzt. Der Schmerz sitzt irgendwo tief drinnen.",
+  "47": "{wer} ist ganz weiß und drückt beide Hände auf den Bauch. {Er} blutet nach innen.",
+  "48": "{wer} blutet nirgends, aber der Puls geht schnell und schwach. Die Verletzung ist innen.",
+  "49": "Du bekommst das Bein unter dem Block heraus. An einer Stelle ist es platt, und dort spürst du nichts.",
+  "50": "Es hat dich eingequetscht. Die Haut ist ganz, aber darunter ist alles schwarz.",
+  "51": "{wer} war unter einem Block eingeklemmt. Jetzt ist {er} frei, aber die Stelle sieht schlimm aus.",
+  "52": "{wer} ist gequetscht worden. Die Seite kann {er} nicht bewegen.",
+  "53": "Der Schnitt ist tief und hört nicht auf zu bluten.",
+  "54": "Du drückst die Hand auf die Wunde, und zwischen den Fingern läuft das Blut heraus.",
+  "55": "{wer} blutet stark aus einer tiefen Wunde.",
+  "56": "Der Ärmel von {wer} ist voller Blut. Man sieht bis auf den Knochen.",
+  "57": "Auf einer Seite tut alles weh. Liegen kannst du darauf nicht, und gehen kaum.",
+  "58": "Aufstehen geht nur langsam. Bis zur Hüfte hinunter ist alles geprellt.",
+  "59": "{wer} ist auf einer Seite ganz blau und kann sich kaum drehen.",
+  "60": "{wer} bekommt das Bein über keinen Stein. Nur geprellt, sagt {er}, aber schlimm.",
+  "61": "Der Blitz hat dich verbrannt. Einen Arm spürst du nicht.",
+  "62": "In den Ohren pfeift es, und wo der Strom durch den Schuh hinausging, ist die Haut verbrannt.",
+  "63": "{wer} hat vom Blitz Verbrennungen am Rücken und an einem Fuß.",
+  "64": "{wer} ist vom Blitz getroffen worden. {Er} atmet, kann aber die Beine nicht bewegen."
+ },
+ "berg.versorgt": {
+  "1": "Du schienst {wen} das Bein mit zwei Pickeln und einer Schlinge. {Er_wen} hält sich dabei an deiner Jacke fest.",
+  "2": "Du legst {wen} eine Schiene an. Schön ist sie nicht, aber es wackelt nichts mehr.",
+  "3": "Du machst die Wunde sauber und verbindest {wen}. Der zweite Verband bleibt weiß.",
+  "4": "Du gibst {wen} das Mittel gegen die Höhe.",
+  "5": "Du kümmerst dich um {wen}, gibst {ihm_wen} zu trinken und hältst {ihn_wen} warm.",
+  "6": "Du tust für {wen}, was hier möglich ist.",
+  "7": "{wen} ist versorgt. Jetzt braucht {er_wen} Ruhe.",
+  "8": "{wer} zieht, und du schreist. Dann sitzt die Schiene, und es wird besser.",
+  "9": "{wer} verbindet dich und zieht den Knoten mit den Zähnen fest.",
+  "10": "{wer} sitzt bei dir, kocht Tee und weckt dich, wenn du trinken sollst.",
+  "11": "{wer} versorgt dich und redet dabei von etwas anderem.",
+  "12": "{wer} hat für dich getan, was {er} konnte.",
+  "13": "{wer} schient {wen}. Zum Festhalten braucht es noch jemanden.",
+  "14": "{wer} verbindet {wen} mit dem, was in der Tasche ist, und einem zerrissenen Hemd.",
+  "15": "{wer} kümmert sich um {wen} und bringt {ihn_wen} dazu, etwas zu trinken.",
+  "16": "{wer} braucht {minuten} Minuten, bis {wen} versorgt ist.",
+  "17": "{wer} hat {wen} versorgt.",
+  "18": "{wer} kniet neben {wen} und arbeitet schnell. {wen} hat die Augen zu."
+ },
+ "berg.medizin": {
+  "1": "{helfer} gibt dir etwas dagegen. Du schluckst es und hoffst, dass es drin bleibt.",
+  "2": "Du nimmst das Mittel. Es verschafft dir ein paar Stunden, mehr nicht.",
+  "3": "Die Medizin ist bitter. Du wartest, dass sie wirkt.",
+  "4": "{helfer} gibt {wer} die Medizin und stützt beim Trinken den Kopf.",
+  "5": "{wer} hat das Mittel bekommen. Den Abstieg ersetzt es nicht.",
+  "6": "{wer} bekommt ein Mittel gegen die Höhe. {Er} fragt nicht, was es ist."
+ },
+ "berg.tabletten": {
+  "1": "Du schluckst eine Schmerztablette ohne Wasser. In einer halben Stunde wird es leichter.",
+  "2": "Du nimmst eine von den Tabletten, die wach halten. Bald schlägt das Herz schneller, als es sollte.",
+  "3": "Du nimmst eine Tablette und steckst die Packung wieder ein.",
+  "4": "Du nimmst eine Tablette.",
+  "5": "{wer} nimmt etwas gegen die Schmerzen.",
+  "6": "{wer} nimmt etwas, um wach zu bleiben. Danach redet {er} viel.",
+  "7": "{wer} steckt sich eine Tablette in den Mund und zerbeißt sie.",
+  "8": "{wer} hat eine Tablette genommen."
+ },
+ "berg.tabletten_zu_viel": {
+  "1": "Das war eine zu viel. Das Herz rast, und die Hände zittern.",
+  "2": "Du hast zu viele Tabletten genommen. Dir ist schlecht, und alles dreht sich.",
+  "3": "Eine Tablette zu viel. Der Magen krampft.",
+  "4": "{wer} kann nicht stillsitzen und nicht aufhören zu reden. Das waren zu viele Tabletten.",
+  "5": "{wer} hat zu viele Tabletten genommen. {Er} muss sich übergeben.",
+  "6": "{wer} ist grau im Gesicht und schwitzt. Die letzte Tablette war zu viel."
+ },
+ "berg.besser": {
+  "1": "Du hast wieder Hunger. Die Kopfschmerzen sind weg.",
+  "2": "Das Fieber ist gesunken, und du kannst wieder tief Luft holen.",
+  "3": "Es geht dir besser.",
+  "4": "Du stehst auf, und diesmal dreht sich nichts.",
+  "5": "{wer} fragt, was es zu essen gibt. {Er} hat es überstanden.",
+  "6": "Das Fieber von {wer} ist weg. {Er} hat durchgeschlafen.",
+  "7": "{wer} ist wieder auf den Beinen.",
+  "8": "{wer} geht es besser.",
+  "9": "{wer} hat wieder Farbe im Gesicht."
+ },
+ "berg.tiefer_besser": {
+  "1": "Du bist {meter} tiefer und bekommst wieder Luft.",
+  "2": "Mit jeder Stunde, die es hinuntergeht, wird es besser.",
+  "3": "Weiter unten wird der Kopf klar. Du weißt wieder, welcher Tag ist.",
+  "4": "{wer} ist jetzt {meter} tiefer und redet wieder ganz normal.",
+  "5": "Je weiter {wer} hinunterkommt, desto besser geht es {ihm}.",
+  "6": "Beim Atmen rasselt es nicht mehr bei {wer}. Das Absteigen hat geholfen."
+ },
+ "berg.wird_schlimmer": {
+  "1": "Es ist schlimmer geworden. Das Bein tut auch weh, wenn du nicht darauf stehst.",
+  "2": "Du hast dich zu wenig geschont. Es tut mehr weh als vorher.",
+  "3": "Besser wird es nicht. Es wird schlimmer.",
+  "4": "Was vorher noch auszuhalten war, ist es jetzt nicht mehr.",
+  "5": "{wer} hinkt stärker als vorher. Alle paar Minuten muss {er} sich setzen.",
+  "6": "{wer} geht es schlechter.",
+  "7": "{wer} ist still geworden. Es tut mehr weh, als {er} zugibt."
+ },
+ "berg.alte_verletzung": {
+  "1": "Die alte Verletzung ist wieder da. Es tut genau an derselben Stelle weh wie damals.",
+  "2": "Du dachtest, das sei verheilt. Das war es nicht.",
+  "3": "Ein falscher Tritt, und die alte Sache fängt wieder an.",
+  "4": "Die alte Verletzung von {wer} ist wieder aufgebrochen.",
+  "5": "{wer} hält sich die Stelle, die schon einmal verletzt war. Es geht wieder los.",
+  "6": "„Nicht das schon wieder“, sagt {wer}. Es ist die alte Verletzung."
+ },
+ "berg.krank": {
+  "1": "Du hast Durchfall. Schon wieder musst du hinaus.",
+  "2": "Der Bauch krampft, und das Essen bleibt nicht drin. Du fühlst dich schwach.",
+  "3": "{wer} hat Durchfall und wird immer schwächer.",
+  "4": "{wer} verschwindet schon wieder. Mit dem Magen stimmt etwas nicht.",
+  "5": "Die trockene Luft sitzt dir im Hals. Du hustest, bis der Bauch weh tut.",
+  "6": "Du hustest nachts, du hustest beim Gehen und du hustest beim Lachen.",
+  "7": "{wer} hustet so laut, dass niemand schlafen kann.",
+  "8": "{wer} hat den Husten, den hier oben viele bekommen, nur schlimmer.",
+  "9": "Du hast Fieber, und beim Atmen sticht es in der Brust. Das ist eine Lungenentzündung.",
+  "10": "Erst ist dir heiß, dann frierst du. Was du aushustest, ist braun.",
+  "11": "{wer} hat eine Lungenentzündung. Die Stirn glüht.",
+  "12": "{wer} hat hohes Fieber und atmet in kurzen Stößen. Es ist die Lunge.",
+  "13": "Der Arm fällt herunter, und du kannst nicht sagen, was du sagen willst. Eine Körperseite gehorcht dir nicht mehr.",
+  "14": "Bei {wer} hängt eine Gesichtshälfte herunter. Den Arm auf der Seite kann {er} nicht heben. Es ist ein Schlaganfall.",
+  "15": "Auf der Brust liegt ein Gewicht, und der Schmerz zieht in den Arm. Es ist das Herz.",
+  "16": "{wer} sinkt in die Knie und greift sich an die Brust. Es ist das Herz.",
+  "17": "Du bist krank.",
+  "18": "{wer} ist krank."
  }
 }
