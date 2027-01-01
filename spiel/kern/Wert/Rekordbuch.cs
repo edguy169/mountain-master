@@ -48,7 +48,7 @@ public sealed class Rekordbuch
 
     private readonly Func<int, Bergangabe?>? _statt;
 
-    /// <param name="statt">Nur für Prüfungen: ein anderer Berg an dieser Stelle, solange es die Karte vom Everest noch nicht gibt.</param>
+    /// <param name="statt">Nur für Prüfungen: ein anderer Berg an dieser Stelle.</param>
     public Rekordbuch(WeltAmBerg welt, Wertregeln regeln, Steckregeln seilschaften, Linienregeln linien, Func<int, Bergangabe?>? statt = null)
     {
         _statt = statt;

@@ -69,7 +69,7 @@ public sealed partial class Spielwerte
         // Gewürfelte Partner trauen sich die gewählte Route zu (P334). Wird sie danach geändert, dürfen sie immer noch absagen (P182)
         var linie = _kern.Ansicht.LinieAus(plan); var wann = Anfang.ToDateTime(new TimeOnly(9, 0)); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "biwaksack", "schlafsack", "schlafplatz" }; var gp = _kern.Gruppenplan;
         Mitglied Als(int nr, bool ich) => _kern.MitgliedMit(new Spielkern.Rucksack(nr, Ausstattung.Neueste(_kern.Welt!.Jahr, teile), 7.5, 0), ich); var ideeVon = Als(t.Leute[0], true);
-        return k => gp.Traut(ideeVon, Als(k.Nummer, false), linie, wann, !_z.Frei);
+        var traut = gp.Zutrauen(ideeVon, linie, wann, !_z.Frei); return k => traut(Als(k.Nummer, false));
     }
     private Kletterer BisSichEinerTraut(TeamStand t, Kletterer k, Func<Kletterer, bool> traut)
     {

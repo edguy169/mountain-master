@@ -51,7 +51,8 @@ public sealed class RouteSeite : BergplanSeite
         new Angabe("routen", Typ.Liste, "je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an"),
         new Angabe("angaben", Typ.Liste, "zur gewählten Route, je name, wert und art"),
         new Angabe("planen", Typ.Text, "Beschriftung des Knopfs, leer wenn man hier nichts wählen kann"),
-        new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"))
+        new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"),
+        new Angabe("meldung", Typ.Text, "fertiger Text, direkt nachdem man eine Linie gemerkt hat, sonst leer (FIX-13, Fund 84)"))
     {
         Auswahl("waehlen", "Eine Route in der Liste, noch einmal hebt es auf (Antwort werte)", Tu((_, d) => A.WaehleRoute(Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
         Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? W.TourLaeuft ? W.NachRoute : Seitennamen.Ziel : null);
@@ -61,7 +62,7 @@ public sealed class RouteSeite : BergplanSeite
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? Seitennamen.Expedition : Seitennamen.Ziel);
     }
     protected override JsonObject Inhalt(Bergfrage q) => A.Routenseite(q);
-    protected override JsonObject Leer() => new() { ["routen"] = new JsonArray(), ["angaben"] = new JsonArray(), ["planen"] = "", ["gemerkt"] = new JsonArray() };
+    protected override JsonObject Leer() => new() { ["routen"] = new JsonArray(), ["angaben"] = new JsonArray(), ["planen"] = "", ["gemerkt"] = new JsonArray(), ["meldung"] = "" };
 }
 
 public sealed class LinieSeite : BergplanSeite
@@ -96,7 +97,7 @@ public sealed class LinieSeite : BergplanSeite
         Auswahl("seitenweg", "Links oder rechts um die Zone herum (Antwort werte)", Tu((q, d) => A.NimmSeitenweg(q, Zahl(d, "nr"))), nr);
         Auswahl("mitten_durch", "Doch durch die Zone (Antwort werte)", Tu((q, _) => A.MittenDurch(q)));
         Auswahl("zone_zu", "Die Zone wieder schließen (Antwort werte)", Tu((q, _) => A.WaehleZone(q, -1, -1)));
-        Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
+        Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft && !W.KannWechseln ? W.TourSeite : Seitennamen.Route; });
         Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.NachRoute : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.KannWechseln ? Seitennamen.Route : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
     }

@@ -40,6 +40,7 @@
       h('section', '.papier.neueroute', null, h('div', '.blatt', null, [
         h('h2', '', null, t('seite.route_neu')),
         h('div', '.zweiknoepfe', null, [tinte(t('seite.route_zeichnen'), s(r, 'zeichnen'), '.haupt', false, 'zeichnen'), tinte(t('seite.route_vorschlagen', { name: d.name }), s(r, 'vorschlagen'), '', false, 'vorschlagen')]),
+        d.meldung ? h('p', '.leise', { id: 'linie-gemerkt', role: 'status' }, d.meldung) : null,
         d.gemerkt.length ? h('div', '.gemerkt', { id: 'gemerkt' }, d.gemerkt.map(function (g) {
           return h('div', '', null, [h('span', '.hand', null, g.name), tinte(t('seite.route_weiter'), s(r, 'weiter', { nr: g.nr }), '.niedrig', false, 'weiter' + g.nr)]);
         })) : null

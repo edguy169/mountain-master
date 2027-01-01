@@ -42,11 +42,11 @@ public sealed partial class Spielwerte
     /// <summary>Was für jedes Lager im Basislager bereitliegt, nach dem Plan des Leiters. Leer ohne Lager.</summary>
     private JsonArray Lagerbedarf()
     {
-        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _lager = v?.Plan.Bedarf.Select((b, i) => (Bandname(v.Karte.Feld(i + 1)), b)).ToArray() ?? Array.Empty<(string?, Lagerbedarf)>(); }
+        if (!MitLagern) return new JsonArray(); if (_lagerFuer != Packschluessel) { _lagerFuer = Packschluessel; var v = Planprobe(); _lager = v?.Plan.Bedarf.Select((b, i) => ((string?)Lagerwo(v.Karte.Feld(i + 1), v.Plan.Hoehen[i]), b)).ToArray() ?? Array.Empty<(string?, Lagerbedarf)>(); }
         int leute = _z.Teams[0].Leute.Count; return Liste(_lager.Select((q, i) =>
         {
             var b = q.Bedarf; var was = new List<string>(); if (b.MaterialKg >= .5) was.Add(T("seite.pack_material", ("kg", Fmt.Zahl(Math.Round(b.MaterialKg))))); if (b.Rationen >= 1) was.Add(T("seite.pack_essen", ("tage", Tage((int)Math.Ceiling(b.Rationen / leute))))); if (b.Flaschen >= 1) was.Add(T("seite.pack_flaschen", ("zahl", Fmt.Zahl(Math.Round(b.Flaschen)))));
-            return (JsonNode?)new JsonObject { ["name"] = q.Name ?? T("seite.spiel_lager", ("nr", i + 1)), ["was"] = was.Count == 0 ? T("seite.pack_zelt_mit") : string.Join(", ", was) };
+            return (JsonNode?)new JsonObject { ["name"] = T("seite.spiel_lager", ("nr", i + 1)) + (q.Name is { } wo ? ", " + wo : ""), ["was"] = was.Count == 0 ? T("seite.pack_zelt_mit") : string.Join(", ", was) };
         }));
     }
     private IReadOnlyList<(string? Name, Lagerbedarf Bedarf)> _lager = Array.Empty<(string?, Lagerbedarf)>(); private string? _lagerFuer;

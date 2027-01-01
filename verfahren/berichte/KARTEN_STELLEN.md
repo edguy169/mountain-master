@@ -1477,3 +1477,292 @@ Bei „zusammengelegt“ ist der Eintrag jetzt ein Verweis auf den neuen Namen. 
 - Kartenprüfung auf den 47 Karten mit geänderten Orten: alle in Ordnung.
 - Grün: Daten, Szenen, Linienplaner, Fern, Jahr, Lager, Pendeln, Karte, Gelände, Malen, Tourwertung, Fix 5. Kein Gesamtlauf.
 - `Am_Berg_nur_die_eigene_Linie_und_der_Weg_des_Punkts` war zwischendurch rot, auch ohne meine Änderungen. Mit dem neuesten Stand der anderen Chats ist sie grün.
+
+## 7. KARTEN-S 7, Stellen, die nach Menschen heißen (01.01.2027)
+
+### Kurz gesagt
+
+- **239 Stellen** auf den Karten heißen nach einem Menschen, **48 davon erst ab 1963.** Diese haben jetzt einen Namen nach der Lage für die Zeit davor, in beiden Sprachen, und ein Muster für einen neuen Namen.
+- **Verbunden:** 639 Lagerplätze, Orte, Abschnitte und Wegpunkte, in denen so eine Stelle vorkommt („Im Hornbein-Couloir“), zeigen auf sie und können den Namen mitwechseln.
+- **Andere markante Stellen:** 469 Orte und Abschnitte, die nur beschrieben sind („Enge Eisrinne“), haben ein Muster für einen Namen bekommen.
+- **Am Spiel ändert sich noch nichts.** Die heutigen Namen bleiben, alles ist dazugeschrieben. Nummern, Lagen und Werte sind auf allen Karten gleich geblieben, alte Spielstände laden.
+- **Wer damit weiterbaut:** Die Felder stehen in `FORMAT.md`, die Liste zum Ändern ist `verfahren/stellen/menschen.txt`.
+
+### Ab 1963 benannt
+
+Ein Stern heißt, das Jahr ist unsicher.
+
+| Karte | Stelle | heißt so seit | davor | englisch | Muster | Woher |
+|---|---|---|---|---|---|---|
+| Everest-Gegend, Khumbu | Hornbein-Couloir | 1963 | Steiles Couloir in der Nordwand | Steep couloir in the north face | {Name}-Couloir | Westgrat und Hornbein-Couloir, Mai 1963 |
+| Everest-Gegend, Khumbu | Bill's Buttress | 1982 * | Felspfeiler im unteren Nordostgrat | Rock buttress on the lower northeast ridge | {Name}-Pfeiler | Nordostgrat, erster Versuch 1982, ganzer Grat 1995 |
+| Mont Blanc | Messner-Rampe | 1969 | Steile Rampe in der Nordwand | Steep ramp in the north face | {Name}-Rampe | Les Droites, Nordwand 1969 |
+| Mont Blanc | Messner-Couloir | 1969 | Steile Rinne über der Randkluft | Steep gully above the bergschrund | {Name}-Couloir | Les Droites, Nordwand 1969 |
+| Mont Blanc | Gousseault-Variante | 1973 | Linke Rampe am Wandfuß | Left ramp at the foot of the face | {Name}-Variante | Grandes Jorasses, Nordwand 1973 |
+| Mont Blanc | Boivin-Rinne | 1975 | Steile Eisrinne links des Seracs | Steep ice gully left of the serac | {Name}-Rinne | Grand Pilier d'Angle, Nordwand 1975 |
+| Mont Blanc | Chéré-Couloir | 1976 * | Enge Eisrinne in der Nordwand | Narrow ice gully in the north face | {Name}-Couloir | Aiguille du Midi 1976, die Rinne am Mont Blanc du Tacul ohne Jahr |
+| Mont Blanc | Cordier-Pfeiler | 1970 | Pfeiler in der Westwand | Pillar in the west face | {Name}-Pfeiler | Grands Charmoz, Westwand 1970 |
+| Mont Blanc | Tournier-Sporn | 1971 * | Nordostsporn | Northeast spur | {Name}-Sporn | Aiguille du Midi, ganzer Sporn 1971, ein älteres Jahr ist nicht belegt |
+| Matterhorn und Walliser Alpen | Barmasse-Rinne | 2010 | Steile Rinne in der Südwand | Steep gully in the south face | {Name}-Rinne | Matterhorn, Südwand 2010 |
+| Dolomiten, Marmolada | Messner-Ausstieg | 1969 | Direkter Ausstieg über graue Platten | Direct finish up grey slabs | {Name}-Ausstieg | Marmolada, Südwand 1969 |
+| Yosemite-Tal | Jardine Traverse | 1981 * | Plattenquergang neben der Nose | Slab traverse beside the Nose | {Name}-Quergang | The Nose, freie Begehung 1993, der Quergang ist älter, Jahr unsicher |
+| Yosemite-Tal | Muir-Dach | 1965 * | Großes Dach in der Südwestwand | Great roof in the southwest face | {Name}-Dach | Muir Wall 1965 |
+| Fitz Roy und Cerro Torre | Goretta-Pfeiler | 1979 | Nordpfeiler | North pillar | {Name}-Pfeiler | Fitz Roy, Nordpfeiler 1979 |
+| Fitz Roy und Cerro Torre | Casarotto-Schulter | 1979 | Schulter auf dem Nordpfeiler | Shoulder on the north pillar | {Name}-Schulter | Fitz Roy, Nordpfeiler 1979 |
+| Fitz Roy und Cerro Torre | Couloir Fowler | 1999 | Eisrinne in der Ostwand | Ice gully in the east face | {Name}-Couloir | Ostwand 1999 |
+| Alaska Range, Denali | Messner-Rinne | 1976 | Breite Rinne in der Südwestflanke | Broad couloir in the southwest flank | {Name}-Rinne | Denali 1976 |
+| Alaska Range, Denali | Tamara's Traverse | 1981 * | Eisquergang im Nordpfeiler | Ice traverse on the north buttress | {Name}-Quergang | Mount Hunter, Nordpfeiler, Versuch 1981, Route 1983 |
+| Alaska Range, Mount Deborah | Levi's Bump | 1972 | Schneebuckel im Ostgrat | Snow bump on the east ridge | {Name}-Buckel | Mount Hayes, Ostgrat 1972 |
+| Kaisergebirge | Huber-Rath-Verschneidung | 1968 | Große Verschneidung in der Ostwand | Great corner in the east face | {Name}-Verschneidung | Fleischbank 1968 |
+| Bernina und Bergell | Comino Wand | 1978 | Steile Nordostwand | Steep northeast face | {Name}-Wand | Piz Spinas 1978 |
+| Gran Paradiso | Truc Sporn | 1976 | Sporn in der Ostwand | Spur in the east face | {Name}-Sporn | Gran Paradiso, Ostwand 1976 |
+| Tuolumne und Incredible Hulk | Secor Rinne | 1992 * | Rinne am Rand des Südostgletschers | Gully at the edge of the southeast glacier | {Name}-Rinne | Mount Ritter, die Rinne ist seit 1931 begangen, der Name kommt aus einem Führer, Jahr unsicher |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Bowie Couloir | 1983 | Steiles Couloir in der Südwand | Steep couloir in the south face | {Name}-Couloir | 1983 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Harris Jones Rib | 1969 | Rippe in der Ostwand | Rib in the east face | {Name}-Rippe | 1969 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Mortimer Sissons Gully | 1979 | Rinne neben dem Pfeiler | Gully beside the buttress | {Name}-Rinne | Mount Tasman 1979 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Sissons Buttress | 1975 | Pfeiler in der versteckten Wand | Buttress in the hidden face | {Name}-Pfeiler | Mount Tasman 1975 |
+| Steiner Alpen | Tomažs Pfeiler | 1971 | Pfeiler in der Nordwand | Pillar in the north face | {Name}-Pfeiler | Nordwand 1971 |
+| Banff und Bow Valley | Kahl Wand | 1971 | Steile Wand mit Kamin | Steep wall with a chimney | {Name}-Wand | Yamnuska 1971 |
+| Kanadische Rockies, Mount Edith Cavell | McKeith Spur | 1978 | Sporn in der Nordwand | Spur in the north face | {Name}-Sporn | Nordwand 1978 |
+| Cordillera Blanca, Huascarán Sur | Ferrari-Rinne | 1975 | Steile Rinne in der Südwestwand | Steep gully in the southwest face | {Name}-Rinne | Alpamayo 1975 |
+| Mount Kenya | Baillie's Biwak | 1963 * | Biwakplatz in der Südostwand | Bivouac site in the southeast face | {Name}-Biwak | Mount Kenya, Nelion, Jahr nicht belegt |
+| Garhwal Himalaya, Panchachuli II | Harish's Horror | 1973 | Geröllrinnen rechts des Eisbruchs | Scree gullies right of the icefall | {Name}-Rinne | Panchchuli II, Südwestgrat 1973 |
+| Garhwal Himalaya, Panchachuli II | Victor's Terror | 1992 * | Spaltenzone links des Eisbruchs | Crevassed ground left of the icefall | {Name}-Durchgang | Panchchuli II, nach Victor Saunders, 1992 |
+| Principal Cordillera, Aconcagua | Messner Rinne | 1974 | Rinne am linken Ausstieg | Gully by the left-hand finish | {Name}-Rinne | Aconcagua, Südwand 1974 |
+| Principal Cordillera, Aconcagua | Messner-Ausstieg | 1974 | Ausstieg links durch das Eisfeld | Left-hand finish up the ice field | {Name}-Ausstieg | Aconcagua, Südwand 1974 |
+| Central Tien Shan | Studenin-Rippe | 1968 | Rippe in der Nordwand | Rib in the north face | {Name}-Rippe | Nordwand 1968 |
+| Central Tien Shan | Kusmin-Rippe | 1964 | Nordrippe | North rib | {Name}-Rippe | Khan Tengri 1964 |
+| Pamir-Alai | Kostenko-Pfeiler | 1988 | Rechter Pfeiler | Right-hand pillar | {Name}-Pfeiler | Ak-Su 1988 |
+| Saint Elias Mountains, Mount Saint Elias | Mira Face | 1993 * | Steile Wand unter dem Nordwestpfeiler | Steep face below the northwest buttress | {Name}-Wand | Mount Saint Elias 1993, benannt nach Miroslav Šmíd, das Jahr ist unsicher |
+| Sentinel Range | Hahn Headwall | 2001 | Steiler Wandaufschwung über dem Gletscher | Steep headwall above the glacier | {Name}-Kopfwand | Mount Vinson 2001 |
+| Sentinel Range | Loretan Couloir | 1994 | Dünnes Couloir in der Südwand | Thin couloir in the south face | {Name}-Couloir | Südwand 1994 |
+| Lord Howe Island | Winklestein's Steeple | 1964 | Felsnadel im Südostgrat | Rock needle on the southeast ridge | {Name}-Nadel | Ball's Pyramid, Versuch 1964 |
+| Mulanje Massif | Gordon's Gully | 1975 | Grasrinne in der Ostwand | Grassy gully in the east face | {Name}-Rinne | Chambe 1975 |
+| Academy of Sciences Range | Borodkin-Rippe | 1968 * | Rippe zum Firnplateau | Rib to the firn plateau | {Name}-Rippe | Pik Kommunismus, die tschechoslowakische Route von 1967 berührt sie schon |
+| Academy of Sciences Range | Bessubkin-Sporn | 1971 | Nordsporn | North spur | {Name}-Sporn | Pik Chochlow 1971 |
+| Alaska Range, Denali | Colton-Leach-Rinne | 1981 | Eisrinne in der Westwand | Ice gully in the west face | {Name}-Rinne | Mount Huntington, Westwand 1981 |
+| Mount Kenya | Brocherel Couloir | 1974 * | Eiscouloir in der Ostwand | Ice couloir in the east face | {Name}-Couloir | Mount Kenya 1974, heißt nach einem der Erstbesteiger von 1899 |
+
+### Vor 1963 benannt
+
+Nur das Jahr ist eingetragen.
+
+| Karte | Stelle | heißt so seit |
+|---|---|---|
+| Everest-Gegend, Khumbu | Hillary Step | 1953 |
+| Everest-Gegend, Khumbu | Norton-Couloir | 1924 |
+| Baltoro, K2 | House-Kamin | 1938 |
+| Mont Blanc | Mailly-Verschneidung | 1962 * |
+| Mont Blanc | Allain-Riss | 1935 * |
+| Mont Blanc | Aureille-Feutren-Rinne | 1942 |
+| Mont Blanc | Boccalatte-Pfeiler | 1936 |
+| Mont Blanc | Bonattipfeiler | 1955 |
+| Mont Blanc | Burgener-Platte | 1882 |
+| Mont Blanc | Burgener-Riss | 1881 * |
+| Mont Blanc | Cordier-Couloir | 1875 |
+| Mont Blanc | Couloir Armand Charlet | 1924 |
+| Mont Blanc | Couloir Eccles | 1877 * |
+| Mont Blanc | Eccles-Couloir | 1877 * |
+| Mont Blanc | Couloir Gervasutti | 1929 |
+| Mont Blanc | Couturier-Couloir | 1932 |
+| Mont Blanc | Crozpfeiler | 1935 |
+| Mont Blanc | Croz-Sporn | 1935 |
+| Mont Blanc | Escarra-Rinne | 1929 |
+| Mont Blanc | Fissure Brown | 1954 |
+| Mont Blanc | Fissure Lambert | 1940 * |
+| Mont Blanc | Fontaine-Bänder | 1901 |
+| Mont Blanc | Forbes-Kante | 1899 |
+| Mont Blanc | Frendo-Pfeiler | 1941 |
+| Mont Blanc | Gervasutti-Pfeiler | 1951 |
+| Mont Blanc | Knubel-Riss | 1911 |
+| Mont Blanc | Kuffner-Grat | 1887 |
+| Mont Blanc | Migot-Sporn | 1929 |
+| Mont Blanc | Mummery-Riss | 1881 * |
+| Mont Blanc | Mummery-Rippe | 1936 |
+| Mont Blanc | Rébuffat-Riss | 1945 * |
+| Mont Blanc | Spencer-Rinne | 1898 * |
+| Mont Blanc | Walker-Sporn | 1938 |
+| Mont Blanc | Whymper-Couloir | 1865 |
+| Mont Blanc | Whymper-Rippe | 1865 |
+| Eiger, Mönch und Jungfrau | Hinterstoisser-Quergang | 1936 |
+| Eiger, Mönch und Jungfrau | Corti-Biwak | 1957 |
+| Eiger, Mönch und Jungfrau | Haslerrippe | 1904 |
+| Eiger, Mönch und Jungfrau | Lauper-Rippe | 1921 * |
+| Matterhorn und Walliser Alpen | Biner-Platte | 1872 * |
+| Matterhorn und Walliser Alpen | Echelle Jordan | 1867 * |
+| Matterhorn und Walliser Alpen | Lochmatter-Turm | 1900 * |
+| Matterhorn und Walliser Alpen | Marinelli-Couloir | 1872 |
+| Matterhorn und Walliser Alpen | Moseleyplatte | 1879 * |
+| Matterhorn und Walliser Alpen | Welzenbach-Rinne | 1925 |
+| Dolomiten, Marmolada | Cengia Solleder | 1926 |
+| Dolomiten, Marmolada | Enzesperger-Kamin | 1895 |
+| Dolomiten, Marmolada | Fehrmann-Riss | 1908 |
+| Dolomiten, Marmolada | Winklerriss | 1887 |
+| Dolomiten, Tre Cime di Lavaredo | Carlesso-Kamin | 1934 * |
+| Dolomiten, Tre Cime di Lavaredo | Cengia di Ball | 1857 |
+| Dolomiten, Tre Cime di Lavaredo | Cozzi-Kamin | 1910 |
+| Dolomiten, Tre Cime di Lavaredo | Grohmann-Band | 1863 |
+| Dolomiten, Tre Cime di Lavaredo | Kasparek-Band | 1950 * |
+| Dolomiten, Tre Cime di Lavaredo | Lettenbauer-Riss | 1925 |
+| Dolomiten, Tre Cime di Lavaredo | Preuss-Riss | 1911 |
+| Yosemite-Tal | Salathé Headwall | 1961 |
+| Yosemite-Tal | Salathé Roof | 1961 |
+| Yosemite-Tal | Salathé Ledge | 1946 |
+| Yosemite-Tal | Robbins Traverse | 1957 |
+| Yosemite-Tal | Harding Slot | 1959 |
+| Yosemite-Tal | Dolt Tower | 1958 |
+| Fitz Roy und Cerro Torre | Whillans-Rampe | 1962 |
+| Nanga Parbat | Löw-Eisfeld | 1962 * |
+| Nanga Parbat | Mummery-Rippe | 1895 |
+| Nanga Parbat | Merkl-Rinne | 1938 * |
+| Nanga Parbat | Merkl-Eisfeld | 1938 * |
+| Nanga Parbat | Welzenbach-Eisfeld | 1938 * |
+| Alaska Range, Denali | Browne Tower | 1912 * |
+| Alaska Range, Denali | Cassin Ledge | 1961 |
+| Alaska Range, Denali | Cook-Schulter | 1906 * |
+| Alaska Range, Denali | Washburn's Thumb | 1951 |
+| Wetterstein und Karwendel | Dibona-Rampe | 1910 * |
+| Wetterstein und Karwendel | Rainer-Riss | 1939 |
+| Wetterstein und Karwendel | Schmid-Barth-Kamin | 1908 |
+| Wetterstein und Karwendel | Schmid-Krebs-Verschneidung | 1931 * |
+| Kaisergebirge | Botzong-Kamin | 1895 |
+| Kaisergebirge | Dülfer-Quergang | 1912 |
+| Kaisergebirge | Dülferkamin | 1911 |
+| Kaisergebirge | Lucke-Strobl-Riss | 1947 |
+| Kaisergebirge | Matejak-Quergang | 1908 |
+| Kaisergebirge | Oppelband | 1908 |
+| Kaisergebirge | Rossi-Überhang | 1925 |
+| Kaisergebirge | Schmuck-Kamin | 1949 |
+| Kaisergebirge | Schöllhornrinne | 1886 |
+| Kaisergebirge | Winklerschlucht | 1886 |
+| Berchtesgadener Alpen | Schöllhornplatte | 1890 |
+| Großglockner und Zillertaler Alpen | Pallavicinirinne | 1876 |
+| Ortler, Adamello und Brenta | Ampferer-Wand | 1899 |
+| Ortler, Adamello und Brenta | Canalone Neri | 1911 * |
+| Ortler, Adamello und Brenta | Ertl-Rinne | 1931 |
+| Ortler, Adamello und Brenta | Lombardi-Biwak | 1960 * |
+| Ortler, Adamello und Brenta | Pooli-Wand | 1897 |
+| Ortler, Adamello und Brenta | Scotoni-Kamin | 1937 * |
+| Bernina und Bergell | Canalone Schenatti | 1878 * |
+| Bernina und Bergell | Cassin-Biwak | 1937 |
+| Bernina und Bergell | Klucker-Rinne | 1890 |
+| Bernina und Bergell | Rébuffat-Verschneidung | 1948 * |
+| Écrins | Boell Band | 1937 * |
+| Écrins | Couloir Coolidge | 1881 * |
+| Écrins | Couloir Duhamel | 1877 |
+| Écrins | Couloir Gravelotte | 1898 |
+| Écrins | Couloir Whymper | 1864 |
+| Écrins | Madier Riss | 1937 |
+| Écrins | Stofer Rillen | 1937 * |
+| Grigna und Resegone | Canalone Porta | 1915 * |
+| Grigna und Resegone | Dones Riss | 1915 |
+| High Sierra, Temple Crag | Underhill Couloir | 1931 |
+| High Sierra, Mount Whitney | Whitney Keeler Rinne | 1941 * |
+| Tuolumne und Incredible Hulk | Owens Rinne | 1872 * |
+| Neuseeländische Alpen, Mount Earnslaw | Schutter Band | 1914 * |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Stevenson Dick Couloir | 1941 |
+| Ben Nevis und Glencoe | Abraham-Band | 1900 |
+| Lake District | Collie Step | 1892 |
+| Lake District | Oppenheimer's Chimney | 1906 * |
+| Lake District | Robinson's Cairn | 1907 * |
+| Snowdonia | Thompson's Chimney | 1894 |
+| Hohe Tatra | Kupczyk-Wand | 1930 |
+| Hohe Tatra | Puškáš Pfeiler | 1948 |
+| Hohe Tatra | Stanisławski Kamin | 1932 |
+| Julische Alpen | Wagner-Rinne | 1906 |
+| Julische Alpen | Zimmer-Jahn-Ausstieg | 1906 |
+| Julische Alpen | Zimmers Fenster | 1906 |
+| Pyrenäen, Aneto | Jean-Arlaud-Rinne | 1927 * |
+| Picos de Europa | Loch der Cepeda | 1955 |
+| Kaukasus, Ushba | Cockin Biwak | 1888 |
+| North Cascades, Mount Baker | Winnies Slide | 1950 * |
+| Front Range | Clark's Arrow | 1950 * |
+| Front Range | Keplinger Couloir | 1868 |
+| Front Range | Lamb's Slide | 1871 |
+| Teton Range | Koven Couloir | 1931 |
+| Teton Range | Koven Kamin | 1931 |
+| Teton Range | Owen Kamin | 1898 |
+| Teton Range | Sargent Kamin | 1898 * |
+| Teton Range | Stettner Rinne | 1941 * |
+| Banff und Bow Valley | Perren Risse | 1950 * |
+| Kanadische Rockies, Mount Robson | Schwartz Bänder | 1924 * |
+| White Mountains und Maine, Mount Washington | Odell's Gully | 1928 |
+| Jotunheimen | Andrews Rinne | 1899 |
+| Jotunheimen | Halls hammer | 1882 * |
+| Jotunheimen | Heftyes Rinne | 1880 |
+| Mount Kenya | Firmin's Tower | 1944 |
+| Mount Kenya | Mackinder's Chimney | 1899 |
+| Mount Kenya | Shipton's Notch | 1929 |
+| Principal Cordillera, Aconcagua | Grajales Rinne | 1953 |
+| Central Tien Shan | Abalakow-Rippe | 1956 |
+| Himachal Himalaya, Indrasan | De-Graaff-Rinne | 1952 |
+| Apennin | Canale Jannetta | 1922 |
+| Devils Tower | Durrance-Kamin | 1938 |
+| Devils Tower | Wiessner Riss | 1937 |
+| Franconia Notch | Wiessner's Dike | 1933 |
+| Bugaboos | Wiessner-Überhang | 1940 |
+| Kilimanjaro | Hans-Meyer-Höhle | 1889 |
+| Kilimanjaro | Oehler-Rinne | 1912 |
+| Kilimanjaro | Gillman's Point | 1921 |
+| Selkirk Mountains | Feuz-Kamin | 1908 |
+| Rwenzori | Kraepelin-Spitze | 1932 |
+| Academy of Sciences Range | Kusmin-Sporn | 1959 |
+| Olympus Massif | Louki-Rinne | 1913 |
+| Trans-Alay Range | Lipkin-Felsen | 1934 |
+| Zion Canyon | Walter's Wiggles | 1926 |
+| Mont Blanc | Forbes-Spur | 1899 * |
+| Ortler, Adamello und Brenta | Fehrmann-Verschneidung | 1908 |
+| Ortler, Adamello und Brenta | Fehrmann-Wand | 1908 |
+| Cottische Alpen | Coolidge-Couloir | 1881 |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Bowie Pfeiler | 1962 * |
+| Neuseeländische Alpen, Aoraki / Mount Cook | Beare Step | 1894 * |
+| North Cascades, Mount Baker | Fisher Chimneys | 1939 * |
+| North Cascades, Mount Baker | Fraser Turm | 1927 * |
+| Drakensberg, Champagne Castle | Gray's Rinne | 1861 * |
+| Lofoten | Rubenson-Quergang | 1910 |
+| Dolomiten, Tre Cime di Lavaredo | Philipp-Flamm-Verschneidung | 1957 |
+| Oregon Cascades, Mount Hood | Cooper Spur | 1891 * |
+| Dolomiten, Marmolada | Schmittkamin | 1890 |
+| Wetterstein und Karwendel | Adamplatte | 1903 |
+| Kaisergebirge | Angermannrinne | 1895 * |
+| Kaisergebirge | Leuchsrinne | 1902 * |
+| Berchtesgadener Alpen | Dabelsteinplatte | 1947 * |
+| Hohe Tauern, Hochalmspitze | Gussenbauerrinne | 1871 * |
+| Großglockner und Zillertaler Alpen | Berglerrinne | 1929 |
+| Großglockner und Zillertaler Alpen | Pillwaxrinne | 1891 |
+| Großglockner und Zillertaler Alpen | Stüdlgrat | 1864 |
+| Dachstein | Steinerkamin | 1909 |
+| Dachstein | Pichlschritt | 1901 |
+| Gesäuse und Hochschwab, Heukuppe (Rax) | Spannaglriss | 1896 * |
+| Gesäuse und Hochschwab, Planspitze | Pichlbänder | 1900 |
+| Bernina und Bergell | Kuffnergrat | 1899 * |
+| Bernina und Bergell | Gaiserpfeiler | 1950 * |
+| Écrins | Brèche Zsigmondy | 1885 |
+| Écrins | Brèche Lory | 1882 * |
+| Rätikon | Blodigrinne | 1888 |
+
+### Punkte mit dem Namen einer Route oder eines Ereignisses
+
+Auf den Karten im Pamir und Tien Shan heißen viele Punkte nach der Route („Myslowski: Wandfuß“), dazu 23 einzelne Punkte wie „Umkehrpunkt Maestri“. Sie haben ihr Jahr und einen Namen nach der Lage, aber kein Muster, weil der Name zur Route gehört.
+
+### So entschieden
+
+- **Mehrere Namen auf einer Linie:** Steckt in einem Abschnitt noch eine zweite Stelle, steht auch sie dabei.
+- **Stellen ohne eigenen Punkt auf der Karte** (etwa die Messner-Rampe an den Droites) haben keinen neuen Punkt bekommen, sonst sähe die Karte anders aus. Ihre Angaben stehen im Abschnitt der Route.
+- **Klettergärten** sind ganz draußen, auch bei den Jahren. Grate sind nur dabei, wo sie als Ort oder häufig im Abschnitt vorkommen, sie heißen meist wie ihre Route.
+- **Namen von Bergen, Pässen, Hütten und Gletschern** bleiben. Was danach heißt (Lhotse-Couloir, Gardner-Rinne), ist keine Stelle nach einem Menschen.
+- **Unsichere Jahre:** Wo die Recherche kein Jahr nennt, gilt die erste Route durch die Stelle. Vor 1963 macht das im Spiel keinen Unterschied, unsicher und wichtig sind nur die mit Stern in der ersten Tabelle.
+
+### Später nachsehen
+
+- **Baillie's Biwak** (Mount Kenya) und **Secor Rinne** (Mount Ritter): Die Jahre sind geschätzt.
+- **Punkte mit Nation und Jahr** („Höchster Punkt der Briten 1982“) nennen keinen Menschen und blieben unverändert. Im World Mode verraten sie trotzdem etwas, das dort noch nicht geschehen ist. Vorschlag: im Auftrag zum World Mode mit ausblenden.
+- **Sätze in Abschnitten**, die erzählen, was jemand dort getan hat („nach Reinhold Messner …“), sind keine Namen von Stellen und blieben stehen. Auch dafür passt das Ausblenden im World Mode.
+- **Abschnitte sind nur auf Deutsch da.** Ihr Name nach der Lage ist deshalb auch nur deutsch, die Stelle selbst hat beide Sprachen.
+
+### Prüfungen
+
+- Neu: `verfahren/menschenstellen.py pruefe` über alle 320 Karten, 0 Fehler. Sie meldet auch jede Stelle, die nach einem bekannten Bergsteiger klingt und nicht in der Liste steht.
+- Neu im Spiel: `DatenTests.Stellen_mit_Menschennamen_haben_ihr_Jahr_und_einen_Namen_davor`. Grün sind auch die übrigen Prüfungen der Daten, der fernen Berge, der Etappenblätter und der alten Spielstände.
+- Verglichen: Auf allen 165 geänderten Karten ist außer den neuen Feldern alles gleich. Die Etappenblätter haben deshalb nur ihre Prüfzahl neu bekommen, an drei Karten neu gerechnet und gleich.
+- `verfahren/BERUEHMTE_STELLEN.md` hat die Spalte „heißt so seit“.

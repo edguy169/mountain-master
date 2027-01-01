@@ -53,7 +53,7 @@ public sealed partial class Szenenfolge
         int stunden = v.Los is { } los ? Math.Max(0, (int)Math.Round(v.Seit(ende.Item1, ende.Item2) - v.Seit(los.Tag, los.Uhr))) : 0, tage = stunden / 24, rest = stunden % 24; string St(int n) => T.Hole(n == 1 ? "szene.stunde" : "szene.stunden", ("zahl", n)); string Ta(int n) => T.Hole(n == 1 ? "szene.tag" : "szene.tage", ("zahl", n));
         Neu("dauer", "szene.bericht_dauer", "szene.wert", ("wert", stunden == 0 ? T.Hole("szene.keine_stunde") : tage == 0 ? St(stunden) : rest == 0 ? Ta(tage) : T.Hole("szene.dauer_und", ("tage", Ta(tage)), ("stunden", St(rest)))));
         var (gewartet, erkundet) = v.Unten(ende.Item1); if (gewartet + erkundet > 0) Neu("unten", "szene.bericht_unten", "szene.wert", ("wert", string.Join(", ", new[] { gewartet > 0 ? T.Hole("szene.unten_gewartet", ("tage", Ta(gewartet))) : "", erkundet > 0 ? T.Hole("szene.unten_erkundet", ("tage", Ta(erkundet))) : "" }.Where(x => x.Length > 0))));
-        foreach (var x in v.Gipfel.Where(x => x.Leute.Contains(ich))) Neu("gipfel", "szene.bericht_gipfel", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(x.Ort)), ("tag", f.TagMonat(x.Tag)), ("uhr", Erzaehler.Uhr(x.Uhr))); if (!gipfel && g?.ObenUm is { } um) Neu("gipfel", "szene.bericht_linie_oben", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(OrtAn(g.Auf.Stellen[^1].FeldBis))), ("tag", f.TagMonat(DateOnly.FromDateTime(um))), ("uhr", Erzaehler.Uhr(um.TimeOfDay.TotalHours))); if (!oben) Neu("gipfel", "szene.bericht_hoechster", "szene.wert", ("wert", f.Meter(v.HoechsterPunkt(ich) ?? _k.Gelaende!.Z[v.Ausgangspunkt])));
+        foreach (var x in v.Gipfel.Where(x => x.Leute.Contains(ich))) Neu("gipfel", "szene.bericht_gipfel", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(x.Ort)), ("tag", f.TagMonat(x.Tag)), ("uhr", Erzaehler.Uhr(x.Uhr))); if (!gipfel && g?.ObenUm is { } um) Neu("gipfel", "szene.bericht_linie_oben", "szene.gipfel_um", ("ort", Erzaehler.Ortsname(OrtAn(g.Auf.Stellen[^1].FeldBis))), ("tag", f.TagMonat(DateOnly.FromDateTime(um))), ("uhr", Erzaehler.Uhr(um.TimeOfDay.TotalHours))); if (!oben) Neu("gipfel", "szene.bericht_hoechster", "szene.wert", ("wert", f.Meter(Hoechstes(ich))));
         var verletzt = new List<string>(); foreach (var t in v.Teilnehmer) if (!v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { } k) { var was = k.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art) || l.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen or Zustandsart.Unterkuehlung or Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Schneeblindheit).Select(l => T.Hole(Koerpertexte.Schluessel(l.Art))).Distinct().ToArray(); if (was.Length > 0) verletzt.Add(T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", string.Join(", ", was)))); }
         Neu("verletzt", "szene.bericht_verletzt", verletzt.Count == 0 ? "szene.niemand" : "szene.wert", ("wert", string.Join("; ", verletzt)));
         foreach (var x in v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot)) Neu("tot", "szene.bericht_tot", "szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)));
@@ -61,6 +61,13 @@ public sealed partial class Szenenfolge
         foreach (var x in WichtigeGruende()) Neu("warum", "szene.bericht_warum", "szene.warum_satz", ("uhr", Erzaehler.Uhr(x.Uhr)), ("was", T.Hole(Entscheidungstexte.Schluessel(x.Was))), ("grund", T.Hole(x.Grund))); return z;
     }
 
+    /// <summary>Der höchste Punkt zählt mit, wo sie rasteten, schliefen und starben, nicht nur die fertig gegangenen Stücke (FIX-13, Fund 98).</summary>
+    private double Hoechstes(int wer)
+    {
+        var g = _k.Gelaende!; var v = _t.Verlauf; double h = v.HoechsterPunkt(wer) ?? g.Z[v.Ausgangspunkt];
+        foreach (var r in v.Rasten) if (!r.AmAusgangspunkt && Array.IndexOf(r.Leute, wer) >= 0) h = Math.Max(h, g.Z[r.Feld]); foreach (var x in v.Vorfaelle) if (x.Kletterer == wer && x.Feld >= 0) h = Math.Max(h, g.Z[x.Feld]);
+        foreach (var s in Tagebuch) if (s.Feld >= 0 && !v.NachBebenHeim) h = Math.Max(h, g.Z[s.Feld]); return h;
+    }
     private int OrtAn(int feld) { var o = _k.Gelaende!.OrteAmFeld(feld); return o.Count > 0 ? o[0] : -1 - feld; }
     private Koerper? Koerper(int wer) { foreach (var g in _t.Gruppen) foreach (var l in g.Leute) if (l.Nummer == wer) return l.Koerper; return null; }
 

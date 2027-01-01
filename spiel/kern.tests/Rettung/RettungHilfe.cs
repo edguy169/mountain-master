@@ -24,7 +24,7 @@ internal sealed record Wand(Spielkern Kern, Bergtour Tour, Berggruppe Gruppe) : 
         var k = KletterHilfe.Neu(saat); Ist.Wahr(k.Betrete(gegend).Ok, "Gegend"); k.BaueWelt(jahr, saat); var g = k.Gelaende!; var r = g.Routen.First(x => x.Name == route || x.Id == route); var auf = Weg.Auf(g, r, k.Unterwegs.Regeln, false, k.Welt!.Jahr.Steht);
         var tag = new DateOnly(jahr, monat, 1).AddDays((int)(saat % 20)); while (!Enumerable.Range(0, schoen).All(i => Wetter.GuterTag(k.Welt.Wetter.Tag(k.Welt.Zone, g.Z[auf.Stellen[^1].FeldBis], tag.AddDays(i))))) tag = tag.AddDays(1);
         var t = k.NeueTour(new Tourverlauf { Gegend = gegend, Beginn = tag, BeginnUhr = 5, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = !seil, Geplant = seil ? Expeditionsart.Allein : Expeditionsart.AlleinOhneSeil }); t.Spielweise = weise;
-        var gr = new Berggruppe { Auf = auf, Ab = hinunter is null ? auf.Zurueck() : Ab(g, k, hinunter, auf), Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(5), Frei = !seil, Bescheid = bescheid };
+        var gr = new Berggruppe { Auf = auf, Ab = hinunter is null ? Weg.Auf(g, r, k.Unterwegs.Regeln, true, k.Welt.Jahr.Steht) : Ab(g, k, hinunter, auf), Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(5), Frei = !seil, Bescheid = bescheid };
         for (int i = 0; i < leute; i++)
         {
             var p = k.NeuerKletterer(new Vorlage(Schwerpunkt.FelsBigWall, (Vorlagenstufe)koennen), jahr).Fertig(k.Kartei, k.Wuerfel); p.Eigenschaften.Clear(); var teile = seil ? new[] { Teil.Seil, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack" } : new[] { Teil.Helm };

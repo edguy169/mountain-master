@@ -107,6 +107,19 @@ public sealed partial class Spielwerte
     }
     private void PasseZielAn(TeamStand t) { var b = Berge(Gebiet).FirstOrDefault(x => x.Id == t.Berg) ?? Berg; if (t.Berg != b.Id) (t.Berg, t.Route) = (b.Id, ""); if (Routen(b) is var r && r.All(x => x.Id != t.Route)) t.Route = r[0].Id; }
 
+    /// <summary>Wie schwer die gewählte Route an ihrer schwersten Stelle ist (FIX-13, Fund 77). Ohne Kletterstelle steht da, dass man geht.</summary>
+    private string Schwerste(Reiseberg b)
+    {
+        int s = Gewaehlte is { Eigene: false } && Zielroute is { } r ? Anspruch.Aus(r, b.Hoehe, _z.Frei).Schwerste : Gewaehlte is { Eigene: true, Felder.Length: > 0 } l && _kern.Gelaende is { } g && g.Ordner == _z.Gebiet ? l.Felder.Where(f => g.Art[f] == Gelaende.Klettern).Select(f => (int)Math.Max(g.Fels[f], g.Eis[f])).DefaultIfEmpty(0).Max() : -1;
+        return s < 0 ? "" : s == 0 ? T("seite.feld_gehen") : Fmt.Zahl(s);
+    }
+    /// <summary>Ob der Gipfeltag als Winter zählt (FIX-13, Fund 127). Im Sommer steht nichts da, außer bei Expeditionen, die lange dauern.</summary>
+    private string Winterwort(Reiseberg b)
+    {
+        if (_kern.Wertregeln.Winterzeit(Anfang, b.Breite) is not { } w || !MitLagern && w.Von > new DateOnly(Anfang.Year, Anfang.Month, 1).AddMonths(1).AddDays(-1)) return "";
+        return w.Von <= Anfang ? T("seite.ziel_winter_bis", ("tag", Fmt.TagMonat(w.Bis))) : T("seite.ziel_winter_ab", ("tag", Fmt.TagMonat(w.Von)));
+    }
+
     public JsonObject Ziel()
     {
         Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); var l = new List<JsonNode?>
@@ -114,6 +127,7 @@ public sealed partial class Spielwerte
             Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Bergauswahl(b, berge), Jahreszeile(g.Ab), Monatszeile(),
             _z.BergOffen ? Ausgangszeile() : Routenzeile(true), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
         };
+        if (!_z.BergOffen && !OhneRoute && Schwerste(b) is { Length: > 0 } schwer) l.Insert(6, Zeile("", "seite.route_schwerste", schwer, 0)); if (Winterwort(b) is { Length: > 0 } winter) l.Insert(5, Zeile("", "seite.ziel_winter", winter, 0));
         l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
         if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
