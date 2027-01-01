@@ -138,6 +138,10 @@ public interface IExpeditionen
     Leiten.Traegerschaft GehoertWem(int fahrtNr) => Firmenfahrt(fahrtNr) ? Leiten.Traegerschaft.Firma : GeberVon(fahrtNr).Length > 0 ? Leiten.Traegerschaft.Auftraggeber : Leiten.Traegerschaft.Freunde;
     /// <summary>Nähme dieses Team Flaschen (P59, P195)?</summary>
     bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel) => false;
+    /// <summary>Wer von ihnen ohne Flasche zum Gipfel geht. Jeder entscheidet für sich, der Leiter redet mit (EICHEN-P).</summary>
+    /// <param name="spieler">Was der Spieler gewählt hat: will er ohne? Ohne Angabe entscheidet seine Figur wie jede andere.</param>
+    /// <param name="muessen">Wem der Spieler als Leiter gesagt hat, dass er eine nehmen soll.</param>
+    IReadOnlyList<int> WerOhneGeht(int leiter, IReadOnlyCollection<int> leute, string ziel, bool? spieler = null, IReadOnlyCollection<int>? muessen = null) => leute.ToArray();
     /// <summary>Wem ein Platz im Gipfelteam versprochen ist (P234).</summary>
     IReadOnlySet<int> MitGipfelplatz(Fahrt f) => f.Leute.Where(w => Abgemacht(f.Nr, w)?.Hoehe == Hoehengrenze.Gipfelteam).ToHashSet();
     /// <summary>Die Bilanz eines Leiters aus seinen letzten drei Touren (P275), 0 ohne.</summary>

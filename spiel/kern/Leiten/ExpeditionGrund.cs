@@ -46,7 +46,7 @@ public sealed partial class Expedition
             case Tagwerk.WegVorbereiten: return Am(Tagesgrund.WegFehlt, a.Nach);
             case Tagwerk.LastenTragen: return Am(Tagesgrund.LagerFehlt, a.Nach);
             case Tagwerk.Runde: return new(Tagesgrund.Anpassen, a.Nach);
-            case Tagwerk.Gipfelgang: { var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); return new(Tagesgrund.Gipfeltag, a.Nach, Stunden: b.Auf(Tempo(x))); }
+            case Tagwerk.Gipfelgang: { var b = Berg.Etappe(Letztes, Heute, MitFlasche(x)); return new(Tagesgrund.Gipfeltag, a.Nach, Stunden: b.Auf(Tempo(x))); }
             case Tagwerk.ZumLager: return Angriff?.Leute.Contains(x.Nummer) == true ? new(Tagesgrund.ZumGipfel, a.Nach) : NaechstesLager <= Letztes && a.Nach == NaechstesLager - 1 ? Am(Tagesgrund.WegFehlt, NaechstesLager) with { Grund = Tagesgrund.WeiterHinauf } : Am(Tagesgrund.LagerFehlt, Math.Min(Letztes, a.Nach + 1));
             case Tagwerk.Hinunter:
                 if (ZiehtAb) return new(Tagesgrund.Abstieg); if (Angriff is { Zurueck: true } an && an.Leute.Contains(x.Nummer)) return new(an.Geschafft ? Tagesgrund.Geschafft : Tagesgrund.Zurueck);

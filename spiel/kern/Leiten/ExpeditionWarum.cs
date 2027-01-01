@@ -19,7 +19,7 @@ public sealed partial class Expedition
     public Keinergrund? WarumNicht(int wer)
     {
         var x = Von(wer); if (x.WarOben) return Keinergrund.WarOben; if (ZuKrankFuerOben(wer)) return Keinergrund.Krank; if (x.HatGenug || x.BleibtUnten) return Keinergrund.WillNichtMehr;
-        if (!DarfHinauf(x)) return Keinergrund.Auftrag; if (!HaeltFuerMoeglich(x)) return Keinergrund.OhneFlasche; var a = Als(x, Berg.Etappe(Letztes, Heute, Plan.Flaschen)); if (a.ZuSchwer > P.Gipfel.HoechstensZuSchwer) return Keinergrund.ZuSchwer;
+        if (!DarfHinauf(x)) return Keinergrund.Auftrag; if (!HaeltFuerMoeglich(x)) return Keinergrund.OhneFlasche; var a = Als(x, Berg.Etappe(Letztes, Heute, MitFlasche(x))); if (a.ZuSchwer > P.Gipfel.HoechstensZuSchwer) return Keinergrund.ZuSchwer;
         if (!KannSoHoch(x)) return Keinergrund.ZuSchwach; if (!P.Gipfel.KommtInFrage(a) || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh) return Keinergrund.NichtFit; if (x != Chef && L.MachtNochMit(Jetzt(x), Jetzt(Chef)) != Mitmachen.MachtMit) return Keinergrund.Vertrauen;
         if (x.TrauertBis > TagNr) return Keinergrund.Trauert; if (!x.M.Spieler && !TrautSich(x, 0, Letztes + 1)) return Keinergrund.ZuGefaehrlich; return BrauchtRunde(x) ? Keinergrund.NichtAngepasst : RuhtNachVersuch(x) || x.M.Koerper.Energie < 60 ? Keinergrund.Muede : null;
     }

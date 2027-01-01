@@ -100,7 +100,7 @@ internal sealed class Fernlauf
         var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
         if (bis.Length > 0) { a.Geschafft = true; a.Durch = bis.SelectMany(s => s.Leute).Distinct().Order().ToArray(); a.Gipfeltag = bis.Min(s => s.Tag); a.Stunden = v.Stuecke.Where(s => !s.Abwaerts && s.Leute.Contains(a.Durch[0])).Sum(s => s.Stunden); }
         // Hört eine Route knapp neben dem Gipfel auf, gehen sie das Stück noch hinauf. Endet sie weit darunter, zählt nur die Route (FIX-13)
-        a.Oben = v.Gipfel.SelectMany(x => x.Leute).Where(n => n < 1_000_000).Distinct().Order().ToArray(); if (a.Oben.Length > 0) a.Gipfeltag ??= v.Gipfel.Min(x => x.Tag); a.Flaschen |= v.Stuecke.Any(s => s.MitFlasche.Length > 0);
+        a.Oben = v.Gipfel.SelectMany(x => x.Leute).Where(n => n < 1_000_000).Distinct().Order().ToArray(); if (a.Oben.Length > 0) a.Gipfeltag ??= v.Gipfel.Min(x => x.Tag); a.Flaschen |= v.Stuecke.Any(s => s.MitFlasche.Length > 0); if (a.Flaschen) a.Ohne = _x.Leute.Where(n => !v.Stuecke.Any(s => s.MitFlasche.Contains(n))).ToArray();
         if (a.Geschafft) a.Stil = Stil(v, a, ziel);
         // Klar genug, um die Wände ringsum zu sehen: der Tag, an dem er am höchsten war, wenn er wenigstens die halbe Route geklettert ist
         double unten = g.Z[start], oben = g.Z[ziel]; var welt = _k.Welt!; var sah = new List<int>(a.SahAlles);
@@ -146,13 +146,13 @@ internal sealed class Fernlauf
         List<Mitglied> ht;
         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
         try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _x.Flaschen;
-        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen, nurDieExpedition: _x.Gehoert == Leiten.Traegerschaft.Auftraggeber) is not { } plan)
+        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen, nurDieExpedition: _x.Gehoert == Leiten.Traegerschaft.Auftraggeber, ohne: flaschen && _x.Ohne.Length > 0 ? _x.Ohne : null) is not { } plan)
         {
             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
             _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
         }
         var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage, gehoert: _x.Gehoert, versprochen: _x.Versprochen.ToHashSet());
-        var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan.Flaschen); var lebte = new HashSet<int>();
+        var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen, Ohne = plan.Plan.Ohne.ToArray() }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan); var lebte = new HashSet<int>();
         void Anlaesse() { foreach (var f in e.Folgen) if (f.Wer < 1_000_000 && f.Zu < 1_000_000 && f.Art is Folgeart.PlatzBekommen or Folgeart.AbspracheGebrochen) a.Anlaesse.Add(f.Art == Folgeart.PlatzBekommen ? new(f.Wer, f.Zu, Notfall.Berganlassart.PlatzUnfair) : new(f.Zu, f.Wer, Notfall.Berganlassart.AbspracheGebrochen)); }
         while (e.Stand == Expeditionsstand.Laeuft && !(_x.Schluss <= e.Heute))
         {

@@ -185,7 +185,8 @@ public sealed class Lagerplaner
     /// <param name="gross">Stelle des großen Lagers, siehe <see cref="GrossesLager"/>.</param>
     /// <param name="gipfelgruppe">Leute in einer Gipfelgruppe (P237).</param>
     /// <param name="gipfelleute">Alle, die zum Gipfel sollen, über alle Gruppen. Danach richten sich die Flaschen.</param>
-    public Lagerbedarf[] Bedarf(int lager, int gross, int team, int gipfelgruppe, int gipfelleute, bool flaschen, double reserve, double flascheKg, bool zusammen = false)
+    /// <param name="luft">Gehen von den Gipfelleuten nicht alle mit Flasche: wie viele mit und wie viele ohne. Wer ohne geht, bekommt eine für den Notfall (P176, EICHEN-P).</param>
+    public Lagerbedarf[] Bedarf(int lager, int gross, int team, int gipfelgruppe, int gipfelleute, bool flaschen, double reserve, double flascheKg, bool zusammen = false, (int Mit, int Ohne)? luft = null)
     {
         double mal = 1 + reserve;
         int helfer = team >= _letztes.AbTeam ? _letztes.Leute : 0;
@@ -195,7 +196,7 @@ public sealed class Lagerplaner
         {
             int leute; double tage, kg, fl;
             if (i == gross) { leute = Math.Min(team, Math.Max(gipfelleute + 2, (int)Math.Round(team * _gross.Anteil, MidpointRounding.ToEven))); tage = _gross.Tage; kg = _gross.Kg; fl = 0; }
-            else if (i == lager - 1) { leute = gipfelgruppe + helfer; tage = _letztes.Tage; kg = _letztes.Kg; fl = gipfelleute * _letztes.JeMann + (helfer > 0 ? _letztes.Helfer : 0); }
+            else if (i == lager - 1) { leute = gipfelgruppe + helfer; tage = _letztes.Tage; kg = _letztes.Kg; fl = luft is { } w ? w.Mit * _letztes.JeMann + w.Ohne + (helfer > 0 ? _letztes.Helfer : 0) : gipfelleute * _letztes.JeMann + (helfer > 0 ? _letztes.Helfer : 0); }
             else if (i < gross) { leute = Math.Min(team, _unter.Leute); tage = _unter.Tage; kg = 0; fl = 0; }
             else { leute = Math.Min(_darueber.Bis, Math.Max(_darueber.Von, (int)(team * _darueber.Anteil))); tage = _darueber.Tage; kg = _darueber.Kg; fl = _darueber.Flaschen; }
             if (zusammen) leute = Math.Max(leute, team);          // ein kleines Team schläft überall gemeinsam
