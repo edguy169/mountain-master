@@ -70,3 +70,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **22:20 Uhr:** Auftraggeber: gemischte Teams mit und ohne Flaschen (EICHEN-P, nach EICHEN-O). Eigenes Team auf fremder Genehmigung ist nur halb gebaut, Rest steht als Teil C in `AUFTRAG_WM_BEHEBEN.md`, Chat noch offen.
 
 **22:50 Uhr:** Reiseart wählen fehlt im World Mode, steht als Teil D in `AUFTRAG_WM_BEHEBEN.md`, geht zusammen mit Teil C an denselben Chat.
+
+**22:55 Uhr:** Lücke im Plan: Der Vergleich des World Mode mit dem Konzept wurde nach dem Bau der Seiten nie wiederholt. Auftrag `AUFTRAG_REDWM_KONZEPT.md` für zwei freie Prüfer, Prompts noch nicht ausgegeben.
