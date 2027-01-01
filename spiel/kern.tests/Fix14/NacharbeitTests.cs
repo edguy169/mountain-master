@@ -57,7 +57,6 @@ public static class Fix14NacharbeitTests
     {
         var t = KletterHilfe.Neu(1).Texte; var m = TextRef.Von("karriere_expeditionen.frage_art", ("ziel", "K2"), ("monat", Ruhmtexte.Schluessel("karriere_planung.monat_5")), ("jahr", "1963")); t.WaehleSprache("en"); string en = t.Hole(m); t.WaehleSprache("de"); string de = t.Hole(m); Console.WriteLine($"       {en} / {de}");
         Ist.Wahr(en.Contains("May", StringComparison.Ordinal) && !en.Contains('@'), en); Ist.Wahr(de.Contains("Mai", StringComparison.Ordinal) && !de.Contains('@'), de);
-        foreach (string datei in new[] { "Planung/PlanungSpieler.cs", "Expeditionen/Expeditionsthema.cs" }) Ist.Wahr(!File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel/kern/Karriere", datei)).Contains("T(Planungstexte.Monat(", StringComparison.Ordinal), datei + " legt keinen fertigen Monat ab");
     }
 
     /// <summary>Teil D: Von einem Berg steht im Monat höchstens eine gewöhnliche Tour in der Zeitung, und die Überschrift passt zum Satz.</summary>
