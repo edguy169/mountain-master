@@ -128,4 +128,13 @@ public static class RedprotoSeitenTests
     {
         using var t = Everest(4); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); Setze(er.M.Koerper, "Hoehenkrankheit", 45.0); Setze(er, "Bekannt", false); Ist.Gleich(Lagergrund.Krank, x.KannHeute(er.Nummer, Tagwerk.Erkunden), "Erkunden gesperrt"); Ist.Wahr(x.ZuKrankFuerOben(er.Nummer), "dann auch oben eine Warnung");
     }
+
+    /// <summary>67: Auf der Höhenzeichnung steht die Höhe nur einmal, nicht noch im Namen, auch in Fuß.</summary>
+    [Pruefung]
+    public static void Die_Hoehe_steht_auf_der_Zeichnung_nur_einmal()
+    {
+        var m = typeof(MountainMaster.Kern.Seiten.Spiel.Spielwerte).GetMethod("OhneHoehe", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static)!;
+        foreach (var (rein, raus) in new[] { ("the Base Camp in the Barun Valley at 4,850 m", "The Base Camp in the Barun Valley"), ("Base Camp in the Barun Valley, 4,700 m", "Base Camp in the Barun Valley"), ("Camp 2, on the glacier at 19,000 ft", "Camp 2, on the glacier"), ("Camp 1", "Camp 1") }) Ist.Gleich(raus, (string)m.Invoke(null, new object[] { rein })!, rein);
+        using var t = Everest(3); Los(t); foreach (var l in t.Werte["berg"]!["lager"]!.AsArray()) Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(S(l!["name"]), @"\d (m|ft)$"), S(l["name"]));
+    }
 }
