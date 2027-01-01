@@ -113,3 +113,23 @@ F49 B "Go on" (No way) gewählt: sofort Bericht "You gave up and got out safely"
 F50 C Ankunftstag: "you will be there today" und "Day 3, and you have done it" im selben Absatz. (h5, h7)
 F51 C Grönland: 10 °C klar und "It snows. Your shoulders turn white". (h5, Tag 17)
 F52 C Grönland: "Half portions" an Tag 2, an Tag 8 "From now on there are half rations". (h5)
+
+## Spiele 32 bis 36 (Rettung auf Expedition, Durst, Zugspitze)
+32. g32: Rettung auf Expedition, Probe "!not voraus" (nur für Touren gedacht, KERN FEHLER ist Folge der Probe, kein Spielfehler). Neu begonnen.
+33. g33: Expedition, Probe "!not fehlt" (Spieler nach Lager 1 gesetzt, bis zu zwei Bergsteiger vermisst), selbst gesucht.
+34. g34 Saat 263: Expedition mit Arthur (Lungenentzündung), Suche nach Fabio und Dennis (Probe "!not fehlt"), Bericht.
+35. g35 Saat 264: K2 Juni 1986 Belagerung, ohne Probe, Wochenknopf.
+36. g36 Saat 301: Zugspitze Reintal 1975, Spieler und Trevor Wilson.
+
+## Funde aus Spiel 33 bis 36
+F53 B Suche abgebrochen: nächste Seite "Nothing new up there today", Fabio und Dennis fehlen in der Teamliste, keine Todesmeldung; Bericht führt beide als tot am 12. Juni. ExpeditionSuche.cs NachDerSuche ~117, ExpeditionNot.cs Bekannt 52. (g34, Probe)
+F54 A Verdursten in Lager 1 beim "1 week"-Knopf: kein Halt, keine Frage, niemand geht hinunter, Basislager 100 m tiefer mit 80 Tagen Essen. g35 ohne Probe: drei Tote am 17. Juli auf 5,076 m. g34 (mit Probe) ebenso am 21. Juni. Ursache offen.
+F55 B "Nobody here is sick" im Lagerdialog trotz Lungenentzündung (Teamliste und "Arthur needs help" sagen krank). ExpeditionLager.cs 154 und 169 IstKrank. "Arthur needs help" hat keinen Knopf. (g34)
+F56 C Karte "Camp 1 Food for 0 days", Vorratsseite "25 daily rations". ExpeditionLager.cs ~263. (g34)
+F57 C Kranker ins Basislager geschickt reist für immer ab, nur Stimmungssatz, darüber "Nothing new up there today". ExpeditionMorgen.cs 63/72 (gewollt P65/P192, Satz unklar). (g34)
+F58 C "X sits down and cannot go on" ohne Folge und Erklärung (g33, g34 viermal). en.json koerper.zusammengebrochen.
+F59 B Lungenentzündeter wird höher geschickt, keine Warnung (nur "solo" wird gezeigt). (g34)
+F60 C "There is Fabio ... You run" und zugleich "1,390 m to go. About 15 hours, 3 nights to go". (g34)
+F61 A Bericht: nach "What happened after" und zurück auf "The climb" springen Zeit und höchster Punkt (21 Tage/5,829 m zu 63 Tage/7,294 m; g35 47 Tage/5,076 zu 57 Tage/5,901). 2 von 2.
+F62 C K2 mit 10 Lagern: Namen abgeschnitten ("Y...", "H.. gil"), "Camp 1" und "Base camp" übereinander. (g35)
+F63 C Wanderweg Zugspitze, Rettungsabstieg: "You and Stephen Kennedy do not agree", Stephen Kennedy kam vorher nicht vor, kein Anlass, keine Folge. berg.uneinig 3. (g36, 1,340 m, 3. Juni 9 pm)
