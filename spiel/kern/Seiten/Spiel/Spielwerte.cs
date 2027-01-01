@@ -62,6 +62,12 @@ public sealed partial class Spielwerte : ISeitenwerte
     // ---- Leute ------------------------------------------------------------------------------------------------------------
 
     private Kletterer K(int nummer) => _kern.Kartei[nummer];
+    /// <summary>Überall derselbe Weg für Namen: der Vorname, und wenn auf dieser Tour noch jemand so heißt, der ganze (FIX-14, Fund 50).</summary>
+    private string Rufname(int nummer)
+    {
+        if (_kern.Kartei.Finde(nummer) is not { } k) return ""; IEnumerable<int> kreis = _t.Leute; if (_kern.Expedition is { } x) kreis = kreis.Concat(x.Leute.Select(l => l.Nummer)); if (_kern.Bergtour is { } t) kreis = kreis.Concat(t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer)).Concat(t.Verlauf.Teilnehmer.Select(l => l.Kletterer)); if (_kern.Abenteuer is { } a) kreis = kreis.Concat(a.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer));
+        foreach (int n in kreis) if (n != nummer && _kern.Kartei.Finde(n)?.Vorname == k.Vorname) return k.Name; return k.Vorname;
+    }
     private DateOnly Anfang => Kw is { } kw ? kw.Heute : IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new DateOnly(_z.Jahr, _z.Monat, 1).AddDays(_z.Anweg);
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 

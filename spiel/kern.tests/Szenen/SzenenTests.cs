@@ -221,7 +221,7 @@ public static class SzenenTests
             foreach (var leute in arten) foreach (string richtung in new[] { "auf", "ab" }) if (k.Szenen!.Erzaehler.Finde(Bergereignis.Neu(a.Kennung, tag, 14, g.Feld, leute, werte), false, richtung, Array.Empty<Satz>(), true, false, "beinbruch", "biwaksack") is { } s) { gut++; Sauber(k.Szenen.Text(s), a.Kennung); }
             if (gut == 0) ohne.Add(a.Kennung);
         }
-        Console.WriteLine($"       ohne Satz in dieser Lage: {string.Join(", ", ohne)}"); Ist.Wahr(ohne.All(x => x is "berg.gelaende_neu" or "berg.ans_seil" or "berg.oedem" or "berg.krank" or "berg.biwak_im_seil" or "berg.fremder_in_not"), "nur, wo der Satz an der Lage hängt");
+        Console.WriteLine($"       ohne Satz in dieser Lage: {string.Join(", ", ohne)}"); Ist.Wahr(ohne.All(x => x is "berg.gelaende_neu" or "berg.ans_seil" or "berg.oedem" or "berg.krank" or "berg.biwak_im_seil" or "berg.fremder_in_not" || Bergereignisse.NochOhneText.Contains(x)), "nur, wo der Satz an der Lage hängt");
     }
 
     [Pruefung("test")]

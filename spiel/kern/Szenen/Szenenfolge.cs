@@ -149,7 +149,13 @@ public sealed partial class Szenenfolge
     {
         var e = x.E; string k = e.Kennung; var wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : (int?)null; string schluessel = e.Art.Gruppe is Ereignisgruppe.Koerper or Ereignisgruppe.Kopf or Ereignisgruppe.Entscheidung && wer is not null ? k + "|" + wer : k == "berg.gelaende_neu" ? k + "|" + _k.Gelaende!.Baustein[e.Feld] : k;
         Erzaehler.Gedaechtnis.Merke(e);
+        // Mit dem eigenen Tod endet das Tagebuch. Was die anderen danach tun, erfährt niemand mehr (FIX-14, Fund 40)
+        if (g.Leute.FirstOrDefault(l => l.Nummer == Erzaehler.Spieler) is { Lebt: false } && (!e.Beteiligte.Contains(Erzaehler.Spieler) || k is "berg.abschied" or "berg.trauert") && k is not ("berg.absturz_seilschaft" or "berg.seilschaft_tot")) return;
+        // Ist jemand tot, zurückgelassen oder verschollen, gibt es keine heiteren Augenblicke mehr (Fund 37)
+        if (_r.Heiter(k) && Erzaehler.Gedaechtnis.Verlust) return;
         double t = Stunden(e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr)); if (_zuletzt.TryGetValue(schluessel, out double vor) && !muss && (_r.Einmal(k) || t - vor < _r.Pause(k))) return;
+        // Wer noch nie vorkam, streitet nicht (FIX-14, Fund 45)
+        if (k is "berg.uneinig" or "berg.streit" or "berg.murrt" or "berg.widerspricht" && e.Beteiligte.Any(p => !Erzaehler.Leute.Contains(p))) return;
         foreach (int p in e.Beteiligte) Erzaehler.Kommt(p); int da = g.Lebende.Count(), zahl = e.Art.Gruppe == Ereignisgruppe.Not ? Math.Max(da, _warenDa) : da; bool allein = da == 1; string richtung = g.Abwaerts ? "ab" : "auf";
         var s = Erzaehler.Finde(e, allein, richtung, _wartet, muss, gesprochen, x.Zustand, x.Unterkunft, zahl); if (s is null && _r.IstSzene(k)) s = Erzaehler.Finde(e, allein, richtung, _wartet, true, gesprochen, x.Zustand, x.Unterkunft, zahl); if (s is null) return;
         _zuletzt[schluessel] = t; _wartet.Add(s);
@@ -203,7 +209,7 @@ public sealed partial class Szenenfolge
     {
         ("berg.neue_stelle", new[] { "berg.wird_steiler", "berg.gelaende_neu", "berg.leicht_voran" }), ("berg.einstieg", new[] { "berg.wird_steiler", "berg.gelaende_neu" }), ("berg.gipfel", new[] { "berg.gipfel_nah", "berg.leicht_voran", "berg.stelle_geschafft", "berg.wird_leichter", "berg.gelaende_neu", "berg.ruhiger_moment" }),
         ("berg.route_zu_ende", new[] { "berg.gipfel_nah", "berg.leicht_voran", "berg.stelle_geschafft", "berg.wird_leichter", "berg.gelaende_neu", "berg.ruhiger_moment", "berg.abseilen" }), ("berg.route_fertig", new[] { "berg.gipfel_nah", "berg.leicht_voran", "berg.stelle_geschafft", "berg.wird_leichter", "berg.gelaende_neu", "berg.ruhiger_moment", "berg.abstieg_beginnt" }), ("berg.umkehr", new[] { "berg.will_umkehren", "berg.einig" }), ("berg.morgen", new[] { "berg.wird_hell" }), ("berg.sturz_gehalten", new[] { "berg.gescheitert", "berg.beinahe" }), ("berg.beinahe", new[] { "berg.gescheitert" }), ("berg.gescheitert_wieder", new[] { "berg.gescheitert" }), ("berg.umkehrzeit_gebrochen", new[] { "berg.umkehrzeit" }),
-        ("berg.absturz_seilschaft", new[] { "berg.absturz" }), ("berg.stelle_geschafft", new[] { "berg.leicht_voran" }), ("berg.wird_dunkel", new[] { "berg.dunkel_weiter" }), ("berg.leer", new[] { "berg.erschoepft", "berg.muede" }), ("berg.erschoepft", new[] { "berg.muede" }), ("berg.zustieg", new[] { "berg.leicht_voran", "berg.gelaende_neu" }),
+        ("berg.absturz_seilschaft", new[] { "berg.absturz" }), ("berg.stelle_geschafft", new[] { "berg.leicht_voran", "berg.gescheitert", "berg.gescheitert_wieder" }), ("berg.wird_dunkel", new[] { "berg.dunkel_weiter" }), ("berg.leer", new[] { "berg.erschoepft", "berg.muede" }), ("berg.erschoepft", new[] { "berg.muede" }), ("berg.zustieg", new[] { "berg.leicht_voran", "berg.gelaende_neu" }),
         ("berg.zurueck", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.unten_im_tal", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.zurueck_ohne", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.abstieg_lang", new[] { "berg.leicht_voran" }), ("berg.markante_stelle", new[] { "berg.gelaende_neu", "berg.leicht_voran" }), ("berg.uneinig", new[] { "berg.einig" }),
         ("berg.sitzt_fest", new[] { "berg.braucht_hilfe" }), ("berg.king_swing", new[] { "berg.pendel_hinueber", "berg.pendel_daneben", "berg.stelle_geschafft", "berg.leicht_voran" }), ("berg.pendel_klappt", new[] { "berg.pendel_hinueber", "berg.pendel_daneben", "berg.stelle_geschafft", "berg.leicht_voran" }), ("berg.pendel_angeschlagen", new[] { "berg.pendel_daneben", "berg.beinahe" }),
     };
@@ -224,7 +230,11 @@ public sealed partial class Szenenfolge
             }
         }
         // Am Ende zählt nur noch, wie es ausging
-        if (ende) _wartet.RemoveAll(s => s.Kennung != "berg.rueckweg" && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
+        if (ende) _wartet.RemoveAll(s => s.Kennung != "berg.rueckweg" && (!_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil || s.Kennung is "berg.erschoepft" or "berg.muede"));
+        // In einer Notlage liest man nur, was dazugehört. Vom Gehen, vom schönen Wetter oder vom nahen Gipfel steht dort nichts (FIX-13, Fund 31, und FIX-14, Gemeinsam)
+        bool nurNot = not is not null || team is { Art: Teamfragenart.Helfen } || g.Stand is Gruppenstand.BrauchtHilfe or Gruppenstand.SitztFest || _wartet.Any(x => _r.IstNotfall(x.Kennung)); if (nurNot) _wartet.RemoveAll(x => !_r.IstNotfall(x.Kennung) && (Gruppe(x) == Ereignisgruppe.Andere || Gruppe(x) == Ereignisgruppe.Weg && !_r.IstSzene(x.Kennung) || _r.NichtInNot(x.Kennung)));
+        // Wetter und Tageszeit müssen noch stimmen, wenn der Satz dasteht
+        _wartet.RemoveAll(s => s.Zeit < jetztUm.AddMinutes(-20) && !_r.IstNotfall(s.Kennung) && !Erzaehler.StimmtNoch(s, hier, tag, uhr));
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0 && g.Unglueck is { } un && un.Wen.Contains(not.Opfer.Nummer)) { Erzaehler.Kommt(not.Opfer.Nummer); _wartet.Add(new Satz("berg.braucht_hilfe", Notfalltexte.Schluessel(un.Art), d, h, g.Feld, not.Opfer.Nummer)); } else if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
@@ -233,8 +243,6 @@ public sealed partial class Szenenfolge
         _wartet.RemoveAll(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Ort is { } dort && !AmOrt(dort, s.Feld, hier));
         if (_wartet.Count == 0 && not is null && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
         var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
-        // In einem Notfall liest man nichts von netten Begegnungen (FIX-13, Fund 31)
-        if (not is not null || team is { Art: Teamfragenart.Helfen } || _wartet.Any(x => _r.IstNotfall(x.Kennung))) _wartet.RemoveAll(x => !_r.IstNotfall(x.Kennung) && (Gruppe(x) == Ereignisgruppe.Andere || x.Kennung is "berg.heiterer_moment" or "berg.ruhiger_moment"));
         // Was vom Licht erzählt, gilt nur, solange es noch so ist (Fund 80)
         bool finster = Erzaehler.Zeitwort(tag, uhr) is "nacht" or "abend"; _wartet.RemoveAll(x => x.Kennung is "berg.wird_dunkel" or "berg.dunkel_weiter" && !finster && x.Zeit < jetztUm.AddHours(-2) || x.Kennung == "berg.wird_hell" && finster && x.Zeit < jetztUm.AddHours(-2));
         // Wo jemand stirbt, steht nichts anderes daneben
@@ -245,8 +253,9 @@ public sealed partial class Szenenfolge
         {
             if (nimmt.Count >= platz) break; if (nimmt.Any(x => x.Kennung == s.Kennung && (x.Wer == s.Wer || !_r.IstNotfall(s.Kennung)))) continue; bool normal = !_r.IstSzene(s.Kennung); if (normal && (s.Zeit < jetztUm.AddHours(-1) || nimmt.Count > 0) && ++vomWeg > _r.SaetzeVomWeg) continue; nimmt.Add(s);
         }
+        bool solo = g.Lebende.Count() == 1;
         // Nie nur ein Zitat: Dazu gehört ein Satz, worum es geht (Fund 82)
-        if (nimmt.Count > 0 && nimmt.Count >= platz && nimmt.All(s => s.Gesprochen)) nimmt.RemoveAt(nimmt.Count - 1); if (nimmt.All(s => s.Gesprochen)) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.First(x => x == "szene.weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
+        if (nimmt.Count > 0 && nimmt.Count >= platz && nimmt.All(s => s.Gesprochen)) nimmt.RemoveAt(nimmt.Count - 1); if (nimmt.All(s => s.Gesprochen)) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.Select(x => _k.Texte.Fuer(x, solo)).First(x => x is "szene.weiter_so" or "szene.allein_weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
         gesagt.AddRange(nimmt.Where(s => s.Gesprochen)); nimmt.RemoveAll(s => s.Gesprochen);
         // Erst, was bis hierher war, der Reihe nach. Dann das Neueste, das Wichtigste zuerst, und was dazu noch auffällt
         var wann = nimmt.Where(s => _r.IstSzene(s.Kennung)).Select(s => (DateTime?)s.Zeit).Max(); bool Davor(Satz s) => wann is { } w ? s.Zeit < w.AddMinutes(-6) || s.Zeit <= w && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Seil : s.Zeit < jetztUm.AddMinutes(-15);
@@ -265,6 +274,9 @@ public sealed partial class Szenenfolge
     private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
         : new[] { new Szenenwahl(0, Was.Weiter, "szene.helfen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.helfen_nein", null, null, Ja: false) };
 
+    /// <summary>Was der eigene Kletterer meint, steht nur dabei, wenn er etwas Bedenken macht. Unter jeder Antwort „Damit fühle ich mich wohl“ sagt nichts (FIX-14, Fund 31).</summary>
+    private static Szenenwahl[] NurWennEsEtwasSagt(Szenenwahl[] l) => l.Any(w => w.Meinung is not null and not "entscheiden.meinung_wohl") ? l : l.Select(w => w with { Meinung = null }).ToArray();
+
     /// <summary>Jemand ist in Not: ihn hinunterbringen, bei ihm bleiben, Hilfe holen oder gehen (P170, S4.4).</summary>
     private Szenenwahl[] Knoepfe(Notfallfrage n)
     {
@@ -272,7 +284,7 @@ public sealed partial class Szenenfolge
         {
             var dauer = m.Was is Nothandlung.Hinunterbringen or Nothandlung.HilfeHolen or Nothandlung.Weggehen or Nothandlung.Zurueck ? Dauer(m.Stunden, false) : m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.ZuZweit or Nothandlung.MitAllem or Nothandlung.Leicht or Nothandlung.ZuIhm ? Dauer(m.Stunden, true, true) : null;
             string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich"; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
-        }).ToArray();
+        }).ToArray() is var alle ? NurWennEsEtwasSagt(alle) : alle;
     }
 
     /// <summary>Hat sich nichts Auffälliges geändert, steht wenigstens da, worum es gerade geht.</summary>
@@ -283,9 +295,9 @@ public sealed partial class Szenenfolge
         {
             case Lagenart.Koerper when schwach.Koerper.Energie < 45: MerkeJetzt(g, schwach.Koerper.Energie < 10 ? "berg.erschoepft" : "berg.muede", schwach.Nummer, null, muss); break;
             case Lagenart.NeueStelle when g.Naechste.Klettern && !g.Abwaerts: MerkeJetzt(g, "berg.neue_stelle", g.Lebende.First().Nummer, null, muss); break;
-            case Lagenart.Gescheitert: MerkeJetzt(g, "berg.gescheitert", g.Lebende.First().Nummer, null, muss); break;
+            case Lagenart.Gescheitert: MerkeJetzt(g, "berg.gescheitert", g.Lebende.First().Nummer, null, muss, false, ("wert", g.Naechste.Wert), ("versuch", _b.Fehlversuche > 0 ? _b.Fehlversuche : null)); break;
             case Lagenart.Verirrt: MerkeJetzt(g, "berg.weg_nicht_gefunden", null, null, muss); break;
-            case Lagenart.Wetter when _t.V.Lage(g.Feld, g.Jetzt).Dunkel: MerkeJetzt(g, "berg.dunkel_weiter", null, null, muss); break;
+            case Lagenart.Wetter when _t.V.Lage(g.Feld, g.Jetzt).Dunkel: MerkeJetzt(g, "berg.dunkel_weiter", null, null, muss, false, ("klettern", g.Naechste.Klettern)); break;
             case Lagenart.Wetter when _t.V.Hell(g.Jetzt).Bis is var dunkel && (dunkel - g.Jetzt).TotalHours is >= 0 and < 4: MerkeJetzt(g, "berg.wird_dunkel", null, new object[] { dunkel.TimeOfDay.TotalHours }, muss); break;
             default: if (g.Abwaerts) MerkeJetzt(g, "berg.abstieg_lang", null, null, muss); else MerkeJetzt(g, "berg.leicht_voran", null, null, muss); break;
         }
@@ -319,19 +331,22 @@ public sealed partial class Szenenfolge
         return min < 55 ? TextRef.Von("szene.schritt_minuten", ("zahl", min)) : stunden < 1.25 ? TextRef.Von("szene.schritt_stunde") : stunden < 1.75 ? TextRef.Von("szene.schritt_anderthalb") : TextRef.Von("szene.schritt_stunden", ("zahl", h));
     }
 
+    /// <summary>Bis zu so vielen Stunden heißt es kurz abwarten, ob es vorbeizieht, darüber auf besseres Wetter warten (FIX-14, Fund 30). Nur für die Beschriftung.</summary>
+    private const double KurzWarten = 8;
+
     /// <summary>Angeboten wird, was in dieser Lage geht, mit geschätzter Dauer. Zweimal dasselbe gibt es nicht.</summary>
     private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
     {
         var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
-            var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : Entscheidungstexte.Schluessel(m.Art);
+            var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : m.Art == Was.Warten && m.Schritt <= KurzWarten ? "szene.wahl_warten_kurz" : m.Art == Was.Biwak && g.Jetzt.Hour is >= 4 and < 15 && !_t.V.Lage(g.Feld, g.Jetzt).Dunkel ? "szene.wahl_rasten_bis_morgen" : Entscheidungstexte.Schluessel(m.Art);
             var dauer = m.Art == Was.Umkehren ? Dauer(m.Schritt, false) : Schrittdauer(m.Schritt);
             int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && (dauer is null || dauer.Werte.All(w => x.Dauer!.Werte.GetValueOrDefault(w.Key) == w.Value))); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
             l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr, EssenFehlt: m.EssenFehlt && m.ZumZiel));
         }
         if (!g.Abwaerts && g.Naechste.Klettern && f.Moeglich[f.Rat.Nr].Summe is < 3 && l.All(x => x.Art != Was.Haken) && Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Trittleitern) is null) l.Add(new Szenenwahl(-1, Was.Haken, Entscheidungstexte.Schluessel(Was.Haken), null, null, false, "szene.grund_keine_trittleitern"));
-        return l;
+        return NurWennEsEtwasSagt(l.ToArray());
     }
 
     /// <summary>Womit jemand begründet, was er will. Wer umkehren oder warten will, dem macht am Weitergehen etwas Sorgen. Wer weiterwill, hat gutes Wetter, es nicht mehr weit oder findet den Rückweg schlimmer.</summary>

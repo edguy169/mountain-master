@@ -112,8 +112,8 @@ public sealed partial class Expedition
         foreach (var g in L.MitWemReden(chef, pers, paare, n => Von(n).ZuletztGeredet is > -99 and var t ? t : null, TagNr, _w))
         {
             var x = Von(g.Wer); x.ZuletztGeredet = TagNr;
-            if (g.Art == Gespraechsart.MutMachen) { x.M.Koerper.Verfassung += Basislager.MutMachen(chef[Faehigkeit.Fuehrung]); Melde("berg.mut_gemacht", 18, x.Wo, new[] { Leiter, x.Nummer }); }
-            else if (g.Mit is int mit) { if (Von(mit).ZuletztGeredet == TagNr) continue; Von(mit).ZuletztGeredet = TagNr; Melde("berg.streit", 18, x.Wo, new[] { x.Nummer, mit }).Mit(("grund", "alter_streit")); if (Jetzt(x).Vertrauen(Jetzt(Von(mit))) >= Basislager.StreitVertrauenAb) Vertrage(x, Von(mit)); }
+            if (g.Art == Gespraechsart.MutMachen) { x.M.Koerper.Verfassung += Basislager.MutMachen(chef[Faehigkeit.Fuehrung]); Melde("berg.mut_gemacht", 18, x.Wo, new[] { Leiter, x.Nummer }).Mit(("grund", Traurig(x))); }
+            else if (g.Mit is int mit) { if (Von(mit).ZuletztGeredet == TagNr) continue; Von(mit).ZuletztGeredet = TagNr; Melde("berg.streit", 18, x.Wo, new[] { x.Nummer, mit }).Mit(("grund", Zusammenhalt.Worum(x.Nummer, mit) is { } worum ? Bergangaben.Wort(worum) : "alter_streit"), ("wieder", true)); if (Jetzt(x).Vertrauen(Jetzt(Von(mit))) >= Basislager.StreitVertrauenAb) Vertrage(x, Von(mit)); }
             else Folge(x.Nummer, Leiter, Folgeart.Geredet);
         }
     }

@@ -29,7 +29,11 @@ public sealed record Bergereignis(Ereignisart Art, DateOnly Tag, double Uhr, int
     /// <summary>Gibt dem Ereignis Werte mit. Was null ist, fehlt einfach. Was schon da ist, bleibt.</summary>
     public Bergereignis Mit(params (string Name, object? Wert)[] werte)
     {
-        foreach (var (name, wert) in werte) if (wert is not null) (_angaben ??= new(StringComparer.Ordinal)).TryAdd(name, wert switch { Enum e => Bergangaben.Wort(e), bool b => b ? "ja" : "nein", string or int => wert, byte b => (int)b, _ => Convert.ToDouble(wert, System.Globalization.CultureInfo.InvariantCulture) }); return this;
+        Trage(ref _angaben, werte); return this;
+    }
+    internal static void Trage(ref Dictionary<string, object>? angaben, (string Name, object? Wert)[] werte)
+    {
+        foreach (var (name, wert) in werte) if (wert is not null) (angaben ??= new(StringComparer.Ordinal)).TryAdd(name, wert switch { Enum e => Bergangaben.Wort(e), bool b => b ? "ja" : "nein", string or int => wert, byte b => (int)b, _ => Convert.ToDouble(wert, System.Globalization.CultureInfo.InvariantCulture) });
     }
     /// <summary>Dieselben Werte wie ein anderes Ereignis, aus dem dieses entstand.</summary>
     internal Bergereignis Wie(Bergereignis e) { if (e._angaben is { } a) foreach (var (k, v) in a) (_angaben ??= new(StringComparer.Ordinal)).TryAdd(k, v); return this; }

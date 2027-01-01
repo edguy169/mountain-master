@@ -220,7 +220,7 @@ public static class BergtexteTests
         };
         Leer(Bergtexte.Bedingungen.Where(w => !b.TryGetProperty(w, out _)), "Bedingungen, die in daten/ereignisliste.json nicht erklärt sind");
         var fehler = new List<string>();
-        var gemerkt = Alle().Select(x => x.F.Merkt).OfType<string>().ToHashSet();
+        var gemerkt = Alle().Select(x => x.F.Merkt).OfType<string>().Concat(Kern.Szenen.Tourgedaechtnis.VonSelbst).ToHashSet();
         foreach (var (_, f, _) in Alle())
         {
             foreach (var (was, werte) in f.Worte) foreach (string w in werte) if (!erlaubt[was].Contains(w)) fehler.Add($"{f.Schluessel} {was} {w}");

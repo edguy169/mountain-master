@@ -37,6 +37,7 @@ public static class Zustandsbild
         return m == Ermuedung.Muede || l.Length > 0 ? Zustandsfarbe.Gelb : Zustandsfarbe.Gruen;
     }
 
-    private static IEnumerable<Leiden> Zaehlt(Koerper k) => k.Leiden.Where(l => l.Stufe > Stufe.Keine && l.Art is not (Zustandsart.Hunger or Zustandsart.Durst or Zustandsart.Panik) || l.Stufe >= Stufe.Mittel);
+    /// <summary>Die Höhenkrankheit führt der Körper als Punkte und nicht als Leiden, zu sehen ist sie genauso (FIX-14, Fund 61).</summary>
+    private static IEnumerable<Leiden> Zaehlt(Koerper k) => k.Leiden.Where(l => l.Stufe > Stufe.Keine && l.Art is not (Zustandsart.Hunger or Zustandsart.Durst or Zustandsart.Panik) || l.Stufe >= Stufe.Mittel).Concat(k.Wie(Zustandsart.Hoehenkrankheit) is >= Stufe.Mittel and var h && k.Leiden.All(l => l.Art != Zustandsart.Hoehenkrankheit) ? new[] { new Leiden { Art = Zustandsart.Hoehenkrankheit, Stufe = h } } : Array.Empty<Leiden>());
     private static bool Lebensgefahr(Zustandsart a) => a is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Herzinfarkt or Zustandsart.Schlaganfall;
 }

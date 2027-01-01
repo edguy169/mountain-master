@@ -73,7 +73,7 @@ public sealed partial class Spielwerte
             ["auf_tour"] = AufTour, ["berg"] = InKarriere ? Bergname(Berg) : "",
             ["spalten"] = Liste(packs.Select((teile, i) =>
             {
-                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };
+                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : (Startort is var start && start == T("seite.spiel_ausgangspunkt") ? T("seite.spiel_bleibt_start") : T("seite.spiel_bleibt", ("ort", start))), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };

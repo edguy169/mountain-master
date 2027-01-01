@@ -169,6 +169,7 @@
   "berg.sitzen_fest",
   "berg.morgen",
   "berg.lager_erreicht",
+  "berg.kommt_wieder_allein",
   "berg.zurueck_ohne",
   "berg.zurueck",
   "berg.unten_im_tal"
@@ -337,6 +338,12 @@
   "berg.lager_steht",
   "berg.lager_verschneit",
   "berg.lasten_oben",
+  "berg.arbeit_am_weg",
+  "berg.zelt_versetzt",
+  "berg.flaschen_abgelegt",
+  "berg.neuer_leiter",
+  "berg.gipfelgang_abgesagt",
+  "berg.wartet_auf_wetter",
   "berg.leiter_sagt_ja",
   "berg.leiter_sagt_nein",
   "berg.melden_ja",
@@ -396,6 +403,22 @@
   "berg.fremder_in_not",
   "berg.panik_rennt",
   "berg.notruf_gehoert"
+ ],
+ "heiter": [
+  "berg.heiterer_moment",
+  "berg.ruhiger_moment",
+  "berg.zelt_freunde"
+ ],
+ "nicht_in_not": [
+  "berg.heiterer_moment",
+  "berg.ruhiger_moment",
+  "berg.zelt_freunde",
+  "berg.gipfel_nah",
+  "berg.vorgipfel",
+  "berg.wetter_besser",
+  "berg.rast",
+  "berg.angepasst",
+  "berg.stelle_geschafft"
  ],
  "einmal": [
   "berg.zustieg",

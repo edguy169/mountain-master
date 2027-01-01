@@ -21,12 +21,13 @@ public static class Szenentouren
     };
 
     /// <summary>Ein Kern, in dem die Tour beginnt. Wer spielt, ist der Erste.</summary>
-    public static Spielkern Kern(Tour t, long saat, Spielweise weise, int leute = 2, int? stufe = null, bool szenen = true)
+    /// <param name="kippt">Sie gehen bei gutem Wetter los, und am Tag darauf ist es nicht mehr gut.</param>
+    public static Spielkern Kern(Tour t, long saat, Spielweise weise, int leute = 2, int? stufe = null, bool szenen = true, bool kippt = false)
     {
         var k = KletterHilfe.Neu(saat); Ist.Wahr(k.Betrete(Ort.Karte(t.Gegend) ?? throw new PruefungFaelltAus($"die Karte {t.Gegend} liegt nur in mountain-master-maps und ist hier nicht da")).Ok, "Gegend"); k.BaueWelt(t.Jahr, saat); var g = k.Gelaende!; var auf = g.Route(t.Auf)!;
-        var tag = new DateTime(t.Jahr, t.Monat, 5).AddDays(saat * 7 % 20); double hoch = auf.Felder.Max(f => g.Z[f]); while (!Wetter.GuterTag(k.Welt!.Wetter.Tag(k.Welt.Zone, hoch, DateOnly.FromDateTime(tag)))) tag = tag.AddDays(1);
+        var tag = new DateTime(t.Jahr, t.Monat, 5).AddDays(saat * 7 % 20); double hoch = auf.Felder.Max(f => g.Z[f]); bool Gut(DateTime d) => Wetter.GuterTag(k.Welt!.Wetter.Tag(k.Welt!.Zone, hoch, DateOnly.FromDateTime(d))); while (!Gut(tag) || kippt && Gut(tag.AddDays(1))) tag = tag.AddDays(1);
         var team = Enumerable.Range(0, leute).Select(_ => k.NeuerKletterer(new Vorlage(t.Wer, (Vorlagenstufe)(stufe ?? t.Stufe)), t.Jahr).Fertig(k.Kartei, k.Wuerfel)).ToArray();
-        var tour = k.NeueTour(new Tourverlauf { Gegend = t.Gegend, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = t.Start, Ausgangspunkt = auf.Felder[0], Ziellinie = t.Auf }); tour.Spielweise = weise; Func<int, bool> steht = k.Welt.Jahr.Steht;
+        var tour = k.NeueTour(new Tourverlauf { Gegend = t.Gegend, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = t.Start, Ausgangspunkt = auf.Felder[0], Ziellinie = t.Auf }); tour.Spielweise = weise; Func<int, bool> steht = k.Welt!.Jahr.Steht;
         var gr = new Berggruppe { Auf = Weg.Auf(g, auf, k.Unterwegs.Regeln, false, steht), Ab = Weg.Auf(g, g.Route(t.Ab)!, k.Unterwegs.Regeln, true, steht), Beginn = tag.AddHours(t.Start), Nachziehen = t.Wand };
         var teile = new List<string> { Teil.Seil, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack" }; if (t.Gegend == Ort.Eiger) teile.AddRange(new[] { Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete }); if (t.Wand) teile.AddRange(new[] { Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "schlafplatz" });
         for (int i = 0; i < leute; i++)
