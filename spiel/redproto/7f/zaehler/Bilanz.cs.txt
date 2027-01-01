@@ -1,0 +1,37 @@
+using System.Globalization;
+using MountainMaster.Kern;
+namespace Red5F;
+
+/// <summary>Läuft nur gegen die Messkopie: spielt Spiele und schreibt je Methode, was sich an den Beständen geändert hat.</summary>
+public static class Bilanz
+{
+    public static void Lauf(string art, int ab, int sekunden, string aus)
+    {
+        int nr = ab, klick = 0; Zaehl.Wo = () => $"{art} {nr} Schritt {klick}";
+        Zaehl.Bestand = () => Zaehl.Kern is Spielkern k ? k.RedBestand() : null;
+        var uhr = System.Diagnostics.Stopwatch.StartNew(); int spiele = 0;
+        for (; uhr.Elapsed.TotalSeconds < sekunden; nr++)
+        {
+            klick = 0; Zaehl.Leere();
+            Laeufe.Haken = t => klick++;
+            try
+            {
+                if (art == "knopf") Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (_, _) => { });
+                else if (art == "abenteuer") Laeufe.Abenteuer(nr, null, (_, _) => { });
+                else if (art == "expedition") Laeufe.Expedition(nr, (_, _) => klick++);
+                else Laeufe.Szenen(nr, (_, _) => klick++);
+                spiele++;
+            }
+            catch (Exception e) { Console.WriteLine($"{art} {nr}: {Graph.Kurz((e.InnerException ?? e).Message, 160)}"); }
+        }
+        using var o = new StreamWriter(aus); var c = CultureInfo.InvariantCulture;
+        o.WriteLine($"#spiele\t{spiele}");
+        foreach (var (n, m) in Zaehl.Methoden.OrderBy(x => x.Key, StringComparer.Ordinal))
+        {
+            o.WriteLine($"M\t{n}\t{m.Aufrufe}");
+            for (int i = 0; i < Zaehl.Sorten; i++) if (m.Anders[i] > 0) o.WriteLine(string.Join('\t', "S", n, Spielkern.RedSorten[i], m.Anders[i], m.Summe[i].ToString("F2", c), m.Kleinste[i].ToString("F3", c), m.Groesste[i].ToString("F3", c), m.Beispiel[i] ?? "", m.Beispiel[Zaehl.Sorten + i] ?? ""));
+        }
+        foreach (var (s, n) in Zaehl.Stellen.OrderBy(x => x.Key)) o.WriteLine($"Z\t{s}\t{n}");
+        Console.WriteLine($"FERTIG {art} ab {ab}: {spiele} Spiele bis {nr - 1}");
+    }
+}
