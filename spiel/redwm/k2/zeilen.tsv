@@ -1,17 +1,62 @@
 K	rechnet	spieler	nachweis	notiz
+332	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+333	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+334	ja	Frage nach dem Gipfelteam am Berg	Leiten/Zusammenhalt.cs:33-36, Folgeart.UnfaireAuswahl	
+335	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+336	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+337	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+338	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+339	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+340	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+341	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
+342	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
 343	ja	entfällt	Planung/PlanungMitkommen.cs, Entscheiden/Entscheidungsregeln.cs:129 (Stimme)	
+344	ja	Personenseite	Leiten/ExpeditionTag.cs:545; daten/beziehungen_karriere.json	
+345	ja	Personenseite	Leiten/Zusammenhalt.cs:33; Beziehungen/NachDerTour.cs	
+346	ja	Personenseite	Beziehungen/NachDerTour.cs:44,105	
+347	ja	Personenseite	Beziehungen/NachDerTour.cs:52-53	
+348	halb	Personenseite	alle_in_gefahr wird geladen, nie angewandt	schon gemeldet (BERICHT_REDWM 56), nicht neu
+349	halb	Personenseite	aufgabe_verpatzt wird nie angewandt	schon gemeldet (BERICHT_REDWM 56), nicht neu
+350	ja	Personenseite zeigt Art, Sympathie und Vertrauen in Worten	Seiten/Karriere/PersonSeite.cs:87-117; früher nachgelesen (Stimmt)	Regel rechnet von selbst, keine Wahl
 351	ja	ja (Meldungen berg.dank, berg.auftrag_abgelehnt)	Leiten/ExpeditionLager.cs:202, Hilft, GehHeim; Leiten/ExpeditionMorgen.cs:341	
 352	ja	halb (Streit klären ist wählbar, Steine zugeben oder herausreden nicht)	Teams/SpielkernSteine.cs:14,33; ExpeditionLager Vertrage	Fund N-STEIN
+353	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
 354	ja	entfällt	Leiten/ExpeditionLager.cs:53-57	
 355	halb	entfällt	Leiten/Zusammenhalt.cs:33, ExpeditionTag.cs:536, BergtourGehen.cs:327	Dauer im Zelt zählt nicht stärker, nur einmal ab 3 Sturmtagen
 356	ja	ja (berg.streit, berg.zelt_freunde)	Leiten/Zusammenhalt.cs Schwer, daten schwere_tage	
+357	ja	ja (Buchrechte nur als Eingeladener zu sehen)	Expeditionen/Einladen.cs:86	siehe Fund N-RECHTE für den Leiter
 358	ja	Beerdigung und Trauer über Fragen und Tagebuch	BERICHT_FIX11 (Trauer); Anschluss/ILeute.cs:94-105	Behoben laut Bericht, Programmstelle gelesen
-359	halb	ja	Leiten/Expeditionsteile.cs:21 Folgeart	bekannt: BERICHT_REDWM 56
-360	halb	ja	wie K359	bekannt: BERICHT_REDWM 56
+359	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	Fehler zugeben siehe Fund N-STEIN
+360	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	
+361	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
 362	ja	entfällt	Karriere/Beziehungen/Tricks.cs:17,22,255 Tabelle	behoben (F20)
+363	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
 364	halb	entfällt	Beziehungen/NachDerTour.cs ErzaehltFreunden, Tricks.cs:351	zweite Fassung nimmt das erste Urteil nie zurück
+365	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+366	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+367	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+368	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+369	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+370	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
+371	ja	entfällt, Wirkung auf der Personenseite und im Tagebuch	früher nachgelesen (Stimmt); PersonSeite.cs:87-117	keine eigene Wahl
 372	ja	entfällt	Leiten/Zusammenhalt.cs StreitMal, SpielkernExpedition.cs:121, ExpeditionMorgen.cs:136	
+373	ja	ja (Knopf Entschuldigen)	Seiten/Karriere/PersonReden.cs	
 374	ja	entfällt	Beziehungen/NachDerTour.cs:191 Verschlossen; Entscheiden/Entscheidung.cs:54 NachScheitern, Bergtour.cs:145	behoben (F13)
+375	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+376	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+377	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+378	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+379	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+380	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+381	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+382	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+383	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+384	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+385	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+386	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+387	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+388	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
+389	ja	Personenseite zeigt Können als Spanne, Charakter und Ruf; Abende über Treffen und Klettergarten	Seiten/Karriere/PersonSeite.cs:116-172, PersonReden.cs; früher nachgelesen	-
 400	ja	ja (Ziele auf der Vorhabenseite)	Planung/PlanungZiele.cs:228 Fasse Sammlungen; PlanungSaison.cs:164 Projekte	
 406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
 407	ja	Auswahl der Träume	BERICHT_FIX11 K F5	behoben, nicht nachgemessen
@@ -34,6 +79,7 @@ K	rechnet	spieler	nachweis	notiz
 440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
 441	ja	ja (Seite Arbeit)	Geld/GeldJahresfrage.cs Rat	
 443	ja	Frage ob Traum noch gilt	Planung/PlanungZiele.cs:251,284	behoben (F15)
+444	ja	Frage mit Auswahl, wenn der Platz weg ist	Karriere/Expeditionen/Genehmigungen.cs:90-140	
 450	ja	entfällt (geschieht von selbst, sichtbar auf der Karte)	Welt/Lernen.cs:58 Vorbeigehen	
 451	ja	fehlt: kein Knopf zum Bild- oder Buchkauf	Geld/GeldAusruestung.cs:282 BestelleBild nur von PlanungRoute.cs:130 aufgerufen	Fund N-BILDKAUF
 454	ja	fehlt beim Kauf (siehe 451)	Geld/GeldregelnAusruestung.cs:99	Fund N-BILDKAUF
@@ -41,6 +87,11 @@ K	rechnet	spieler	nachweis	notiz
 457	ja	entfällt (Spieler geht selbst)	Planung/PlanungSaison.cs:152 Vorbereitet	nur gelesen
 462	ja	Frage nach der Tour, Zimmer wird abgebucht	Planung/PlanungSpieler.cs:117-125; daten/weiterziehen.json 60+100 mal Landeskosten	
 463	ja	Frage bleiben, weiter, heim	Planung/PlanungSpieler.cs:101-112	behoben (F19)
+465	ja	Frage bei Abwerben	BERICHT_FIX11 K F8 (1.069 Mal in 18 Jahren)	behoben
+466	ja	Frage mit Wortbruch	Planung/PlanungMitkommen.cs:137ff; BERICHT_FIX11	
+468	halb	nein, wird für den Spieler entschieden	Zeit/ZeitthemaBerg.cs:276-285, Planung/PlanungRoute.cs:30, Ruhm/RuhmEreignisse.cs:35	Fund N-KONKURRENZ; nur Erster wird geprüft, allein und schneller nicht
+469	ja	entfällt (Antworten der anderen)	Planung/PlanungMitkommen.cs:33 Antwort	Anteile nicht nachgemessen
+470	halb	nur weiter versuchen oder abbrechen	Seiten/Spiel/SpielwerteExpedition.cs:249; SpielwerteZurueck.cs:75 (anderer Berg nur außerhalb der Karriere); Leiten/ExpeditionSpaehen.cs:111-129	Fund N-ZEIT
 471	ja	halb (als Leiter keine Wahl der Art beim Einladen)	Expeditionen/Einladen.cs:34 Ueblich, LadeEin; Seiten/Karriere/LeitenSeite.cs:37	Fund N-BEDINGUNG
 472	ja	ja (Gäste als Frage)	Geld/GeldFahrt.cs:98-126	
 473	ja	bekannt (AUFTRAG_WM_BEHEBEN Teil C)	Planung/PlanungMitkommen.cs:168	
@@ -72,6 +123,7 @@ K	rechnet	spieler	nachweis	notiz
 557	ja	Meldung welche Kinder mitkommen	Beziehungen/Privatleben.cs:461, Leute/LeuteKinder.cs:52	behoben (F17)
 567	ja	Ende-Seite Weiterspielen	kern.tests Weiterspielen 7 in Ordnung 0 rot (dotnet run ... tests --filter Weiterspielen)	
 568	ja	Knopf mit Kind weiterspielen	Seiten/Karriere/EndeSeite.cs:27; Prüfung wie K567	
+571	ja	Mentorfrage auf der Personenseite	Beziehungen/Mentor.cs:23-66, daten/mentor.json	Anteile sind Sache fürs Eichen
 577	ja	entfällt	Beziehungen/Mentor.cs:23-66	Anzahl der Paare nicht nachgemessen
 579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
 580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
@@ -95,6 +147,14 @@ K	rechnet	spieler	nachweis	notiz
 624	ja	Schalter und Namensfeld	früher gelesen	
 625	ja	entfällt	früher gelesen	
 627	ja	News	BERICHT_FIX11 K F23	behoben, nicht nachgemessen
+638	halb	als Eingeladener sichtbar, als Leiter nicht wählbar	Expeditionen/Einladen.cs:86; kein Aufruf von SetzeRechte außer in Prüfungen	Fund N-RECHTE
+639	halb	nein, Stufe setzt das Spiel	Geld/GeldRechte.cs:14-27, Geld/GeldregelnGeber.cs:88-93	Fund N-RECHTE
+640	halb	nein, Nachverhandeln wird nie aufgerufen	Geld/GeldRechte.cs:47 VerhandeltRechte ohne Aufrufer (nur kern.tests)	Fund N-RECHTE
+641	ja	Frage trotzdem veröffentlichen	Ruhm/RuhmVermarktung.cs:229; Prüfung Vermarktung 6 in Ordnung 0 rot	
+643	ja	Vertragsfrage, Arbeit-Seite	Geld/GeldGeber.cs:297; Prüfung GeldgeberTests 15 in Ordnung 0 rot	
+644	ja	entfällt	Geld/GeldregelnGeber.cs:70-72	
+645	ja	Beträge in den Angeboten	Geld/GeldregelnGeber.cs:73; Prüfung Vermarktung	
+646	ja	Vertragsfrage mit Vorschuss	Geld/GeldGeber.cs:26,297	
 649	ja	Ende-Seite mit Rückblick und Weiterspielen	Prüfung Weiterspielen 7 in Ordnung 0 rot; EndeSeite.cs	behoben (F1)
 650	ja	Knopf Aufhören	Prüfung Weiterspielen 7 in Ordnung 0 rot	behoben
 655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
