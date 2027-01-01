@@ -250,9 +250,15 @@ public sealed partial class Spielwerte
     /// <summary>Der Bericht ist gelesen. Eine Expedition geht zu Fuß zurück zur Straße, von einer Tour geht man die Tage einfach hinaus.</summary>
     private string NachKarrieretour()
     {
-        if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
+        HebeBerichtAuf(); if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
         bool lebt = !_kern.Koerper(_t.Ich).Tot; if (lebt && f.Art == Fahrtart.Expedition && !Firma && _t.Expedition && _kern.Expedition is not null && _kern.KarriereRueckmarsch() is { } m) { _z.Ergebnis = new Zwischenergebnis { Oben = e.Oben.ToList(), Gipfeltag = e.Gipfeltag, Route = e.Route, NeueRoute = e.NeueRoute, Flaschen = e.Flaschen }; _t = new Tourstand(); return m.Angekommen ? KarriereZurueck() : Karriereseitennamen.Reise; }
         if (Rueckweg() is > 0 and var tage && lebt) Kw!.FolgeDemBerg(Kw.Heute.AddDays(tage)); return KarriereFertig(e);
+    }
+    /// <summary>Der Bericht und das Tagebuch der Tour kommen in den Lebenslauf, dort liest man sie später nach.</summary>
+    private void HebeBerichtAuf()
+    {
+        if (_t.Bericht is not { } b || Kw is null || Th is not { } th || _t.Abenteuer is not null) return; static string S(JsonNode? n, string k) => n![k]?.GetValue<string>() ?? "";
+        th.HebeAuf(new(_t.Ich, _z.Berg, _t.Beginn.DayNumber, Math.Max(b.Tag.DayNumber, _t.Beginn.DayNumber), Bericht()["zeilen"]!.AsArray().Select(z => new[] { S(z, "name"), S(z, "wert") }).ToArray(), Tourtagebuch().Select(t => (S(t, "titel"), t["zeilen"]!.AsArray().Select(z => new[] { S(z, "links"), S(z, "rechts") }).ToArray())).ToArray()));
     }
     private string KarriereZurueck() { var e = _z.Ergebnis is { } x ? new Bergergebnis(x.Oben, x.Gipfeltag, x.Route, x.NeueRoute, x.Flaschen) : Bergergebnis.Umgekehrt; return KarriereFertig(e); }
 

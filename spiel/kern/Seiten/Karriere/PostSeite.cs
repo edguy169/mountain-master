@@ -67,5 +67,5 @@ public sealed class PostSeite : Lebensseite
     }
     private Fahrt? Fahrt(Karrierefrage q) => q.Art is "expeditionen/einladung" or "planung/mitkommen" or "planung/weiter_mit" or "beziehungen/platz_angebot" && K.Fahrten.Finde((int)q.Zahl) is { } f ? f : null;
 
-    protected override void Mehr(JsonObject o) { var alle = K.SpielerLebt ? Alle().Where(b => _nur == "alle" || b.Art == _nur).ToList() : new(); var b = alle.FirstOrDefault(b => b.Id == _offen) ?? alle.FirstOrDefault(); o["brief"] = new JsonObject { ["text"] = b is null ? "" : Ichform(b.Text), ["ohne"] = b is null || b.Von == 0 }; }
+    protected override void Mehr(JsonObject o) { var alle = K.SpielerLebt ? Alle().Where(b => _nur == "alle" || b.Art == _nur).ToList() : new(); var b = alle.FirstOrDefault(b => b.Id == _offen) ?? alle.FirstOrDefault(); if (K.SpielerLebt && K.Seiten is Seitenthema th) { th.PostBis = K.Heute.DayNumber; if (b?.Frage is { } q) th.Gezeigt.Add(q.Nr); } o["brief"] = new JsonObject { ["text"] = b is null ? "" : Ichform(b.Text), ["ohne"] = b is null || b.Von == 0 }; }
 }

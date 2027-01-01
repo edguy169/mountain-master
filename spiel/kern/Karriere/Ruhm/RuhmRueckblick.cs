@@ -81,7 +81,7 @@ public static class Weiterspielen
             (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); wer = neu.Nummer; freunde = Freunde(k, alt);
         }
         // Den Elternteil kennt es natürlich, er kann ihm als Mentor helfen
-        bool neuDa = kind.Wer == 0; k = Uebergib(kern, wer); if (neuDa) { k.Leute.IstKindVon(wer, alt); k.Beziehungen.SindVerwandt(wer, alt); }
+        bool neuDa = kind.Wer == 0; k = Uebergib(kern, wer); if (neuDa) { k.Leute.IstKindVon(wer, alt); k.Beziehungen.SindVerwandt(wer, alt); k.Verteiler.Schritt(() => k.Geld.NimmErbe(wer, alt, k.Bestand[wer].Kletterer.Geburtstag)); }
         foreach (int f in freunde) k.Beziehungen.LerntKennen(wer, f, Kennenlernort.VonFrueher); if (k.Bestand.Lebt(alt)) k.Beziehungen.LerntKennen(wer, alt, Kennenlernort.VonFrueher); return k;
     }
     private const int Welt_Jahr0 = Startregeln.ErstesJahr, Welt_Jahr1 = Kern.Welt.Weltjahr.Letztes;

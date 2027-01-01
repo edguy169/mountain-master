@@ -211,10 +211,13 @@ public sealed partial class Spielwerte
 
     private IEnumerable<Tagebucheintrag> Lagertagebuch() => _kern.Lagerszenen is not { } l ? Array.Empty<Tagebucheintrag>() : l.Tagebuch.Select(s => new Tagebucheintrag(s.Tag, (int)Math.Round(s.Uhr), string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text))));
 
+    /// <summary>Alles, was auf dieser Tour geschah, nach Tagen.</summary>
+    private IEnumerable<JsonObject> Tourtagebuch() => _t.Tagebuch.Concat(_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch()).GroupBy(z => z.Tag).OrderBy(g => g.Key).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.OrderBy(z => z.Uhr).Where(z => z.Text.Length > 0).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr % 24), ["rechts"] = z.Text })) });
+
     public JsonObject Blatt()
     {
         JsonObject Teil(string titel, IEnumerable<JsonObject> zeilen) => new() { ["titel"] = titel, ["zeilen"] = Liste(zeilen) }; if (_t.Blatt == "vorraete") return new JsonObject { ["titel"] = T("seite.blatt_vorraete"), ["art"] = "vorraete", ["teile"] = Liste(Vorratsteile().Select(x => Teil(x.Titel, x.Zeilen.Select(z => new JsonObject { ["links"] = z.Name, ["rechts"] = z.Wert })))) };
-        if (_t.Abenteuer is not null) return Abenteuertagebuch(); return new JsonObject { ["titel"] = Titel, ["art"] = "tagebuch", ["teile"] = Liste(_t.Tagebuch.Concat(_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch()).GroupBy(z => z.Tag).OrderBy(g => g.Key).Select(g => Teil(Fmt.Tag(g.Key), g.OrderBy(z => z.Uhr).Where(z => z.Text.Length > 0).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr % 24), ["rechts"] = z.Text })))) };
+        if (_t.Abenteuer is not null) return Abenteuertagebuch(); return new JsonObject { ["titel"] = Titel, ["art"] = "tagebuch", ["teile"] = Liste(Tourtagebuch()) };
     }
 
     // ---- Bericht ----------------------------------------------------------------------------------------------------------------------------------------------

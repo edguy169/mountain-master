@@ -10,9 +10,6 @@
   "karriere_familie.was_heiraten": "Heiratsantrag",
   "karriere_familie.was_doch_kein_kind": "Doch kein Kind",
   "karriere_familie.was_kind_wollen": "Über ein Kind reden",
-  "karriere_familie.was_mutter_arbeitet": "Mutter arbeitet wieder",
-  "karriere_familie.was_vater_bleibt": "Vater bleibt zuhause",
-  "karriere_familie.was_mutter_bleibt": "Mutter bleibt zuhause",
   "karriere_familie.was_trennen": "Trennen",
   "karriere_familie.fahrt": "{berg}, {monat}",
   "karriere_familie.sagt_keinpartner": "niemand zu fragen",
@@ -63,5 +60,9 @@
   "karriere_familie.frag": "Fragen",
   "karriere_familie.antwort_ja": "hat Ja gesagt",
   "karriere_familie.antwort_nein": "hat Nein gesagt",
-  "karriere_familie.antwort_gehtnicht": "geht gerade nicht"
+  "karriere_familie.antwort_gehtnicht": "geht gerade nicht",
+  "karriere_familie.arbeitet_wieder": "{name} geht wieder arbeiten",
+  "karriere_familie.arbeitet_wieder_du": "Du gehst wieder arbeiten",
+  "karriere_familie.bleibt_zuhause": "{name} bleibt zuhause",
+  "karriere_familie.bleibt_zuhause_du": "Du bleibst zuhause"
 }

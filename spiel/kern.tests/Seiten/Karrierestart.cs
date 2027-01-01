@@ -37,6 +37,12 @@ internal static class Karrierestart
                 var (k, ich, _) = Welt(kern, Berufe.Bergfuehrer, 20000, 9); foreach (var x in k.Fahrten.Alle.ToArray()) if (x.Stand == Fahrtstand.Geplant) k.Verteiler.Schritt(() => k.Fahrten.SageAb(x, Platzgrund.Wetter)); k.Fragen.Offen.ToList().ForEach(q => k.Fragen.Beantworte(q.Nr, q.OhneAntwort));
                 Springe(k, new DateOnly(1996, 3, 1)); var weg = kern.Teamregeln.Firmen.Wege.First(w => w.Seite is not null && w.Ziel is not null && w.Route is not null); Karriere.Fix11.Innen.Tue(k, k.Expeditionen, "FuehrtFirma", ich, weg.Ziel!, weg.Route!, new DateOnly(1996, 4, 1)); Fahre(k, k.Fahrten.Von(ich).First(x => k.Expeditionen.Firmenfahrt(x.Nr))); return k;
             }
+            // Allein und ohne Seil in eine Wand, für die er viel zu schlecht klettert, mit einem erwachsenen Kind zuhause: So stirbt er am Berg, und das Kind kann weiterspielen
+            case "tod":
+            {
+                var (k, ich, _) = Welt(kern, koennen: 2); k.Bestand[ich].Kletterer.Geburtstag = k.Heute.AddYears(-45); var geboren = k.Heute.AddYears(-20); k.Verteiler.Melde(new KindGeboren(ich, 1)); var kinder = Karriere.Fix11.Innen.Feld<System.Collections.IList>(k.Ruhm, "_kinder"); for (int n = 0; n < kinder.Count; n++) { var x = kinder[n]!; kinder[n] = Activator.CreateInstance(x.GetType(), Karriere.Fix11.Innen.Feld<int>(x, "Nummer"), geboren.DayNumber, Karriere.Fix11.Innen.Feld<int>(x, "Wer")); }
+                Karriere.Fix11.Innen.Feld<List<int>>(k.Leben(ich), "Kinder").Add(geboren.DayNumber); var f = Plane(k, ich, Eiger, Fahrtart.Tour, ich); Karriere.Fix11.Innen.Setze(f, "<Stil>k__BackingField", Kletterstil.OhneSeil); Fahre(k, f); return k;
+            }
             case "klein": return Karriereleben.Klein(kern);
             case "leben": return Karriereleben.Bis(kern, int.Parse(t[1], System.Globalization.CultureInfo.InvariantCulture));
             default: { var (k, _, _) = Welt(kern); k.Weiter(20); return k; }

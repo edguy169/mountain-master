@@ -42,7 +42,8 @@ public static class LeuteseitenTests
     [Pruefung]
     public static void Ansehen_aendert_nichts()
     {
-        var (k, ich, sie) = Leben(500); var s = new Klicker(k.Kern); string vorher = Weltprobe.Stand(k);
+        var (k, ich, sie) = Leben(500); var s = new Klicker(k.Kern); s.Oeffne(Karriereseitennamen.Post);      // wer die Post aufmacht, hat sie gelesen
+        string vorher = Weltprobe.Stand(k);
         void Gleich(string wo) => Ist.Wahr(vorher == Weltprobe.Stand(k), wo + " verändert den Spielstand");
         var bekannt = k.Beziehungen.Bekannte(ich).Take(8).Append(ich).Append(sie).Append(k.Bestand.Alle.First(p => p.Lebt && !k.Beziehungen.Kennt(ich, p.Nummer) && p.Nummer != ich).Nummer).Concat(k.Bestand.Alle.Where(p => !p.Lebt).Take(2).Select(p => p.Nummer)).Distinct().ToArray();
         foreach (int wer in bekannt)
@@ -92,11 +93,34 @@ public static class LeuteseitenTests
     public static void Die_Antwort_steht_gleich_auf_der_Seite()
     {
         var (k, ich, sie) = Leben(60); var s = new Klicker(k.Kern); s.Person(sie); s.Tu("reiter", new() { ["id"] = "reden" }); int vorher = k.Beziehungen.Tagebuch.Count;
-        foreach (var d in s.Werte["reden"]!.AsArray().SelectMany(g => g!["dinge"]!.AsArray()).Where(d => !d!["pfeile"]!.GetValue<bool>()).ToArray()) Ist.Wahr(d!["hilfe"]!.GetValue<string>().Length > 0 && d["name"]!.GetValue<string>().Length > 0, "jeder Knopf sagt, was er tut oder warum es nicht geht");
+        foreach (var d in s.Werte["reden"]!.AsArray().SelectMany(g => g!["dinge"]!.AsArray()).Where(d => !d!["pfeile"]!.GetValue<bool>()).ToArray()) { string hilfe = d!["hilfe"]!.GetValue<string>(), id = d["id"]!.GetValue<string>(); Ist.Wahr(d["name"]!.GetValue<string>().Length > 0 && (d["geht"]!.GetValue<bool>() ? hilfe.Length == 0 || hilfe.Any(char.IsDigit) || id is "gelogen" or "aufhoeren" : hilfe.Length > 0), "nur eine Zahl oder eine Warnung, und warum es nicht geht: " + id + " " + hilfe); }
         s.Tu("tun", new() { ["id"] = "frage_trennen" }); Ist.Wahr(s.Ding("frage_trennen")["fragt"]!.GetValue<bool>() && k.Beziehungen.HatPartner(ich), "erst die Nachfrage"); s.Tu("doch_nicht"); Ist.Wahr(k.Beziehungen.HatPartner(ich), "noch zusammen");
         s.Tu("tun", new() { ["id"] = "frage_trennen" }); s.Tu("tun", new() { ["id"] = "frage_trennen" }); Ist.Wahr(!k.Beziehungen.HatPartner(ich), "getrennt"); Ist.Wahr(s.Werte["antwort"]!.AsArray().Count > 0, "und es steht da");
         // Im Lebenslauf bleibt es, auch nach dem Laden
         foreach (var w in new[] { k, Weltprobe.NachDemLaden(k) }) { var l = ((Seitenthema)w.Seiten).Leben(ich); Ist.Wahr(l.Any(e => e.Art == Momentart.Zusammen && e.Wer == sie) && l.Any(e => e.Art == Momentart.Kind) && l.Any(e => e.Art == Momentart.Getrennt), "Paar, Kind und Trennung stehen im Lebenslauf"); }
+    }
+
+    [Pruefung]
+    public static void Wer_bei_den_Kindern_bleibt_steht_mit_Namen_da_und_nur_was_geht()
+    {
+        var (k, ich, sie) = Leben(60); var s = new Klicker(k.Kern); string[] Knoepfe() { s.Person(sie); s.Tu("reiter", new() { ["id"] = "reden" }); return s.Werte["reden"]!.AsArray().SelectMany(g => g!["dinge"]!.AsArray()).Where(d => d!["id"]!.GetValue<string>().Contains("zuhause") || d["id"]!.GetValue<string>().Contains("arbeitet")).Select(d => d!["name"]!.GetValue<string>()).ToArray(); }
+        Ist.Gleich(0, Knoepfe().Length, "das Baby braucht sie noch"); Lauf(k, 420); string wer = k.Bestand[sie].Kletterer.Vorname; var l = Knoepfe(); Console.WriteLine("  " + string.Join(" / ", l)); Ist.Gleich(1, l.Length, "nur einer ist zuhause, nur der kann wieder arbeiten"); k.Beziehungen.Frage(Privatfrage.MutterArbeitetWieder); l = Knoepfe(); Console.WriteLine("  " + string.Join(" / ", l)); Ist.Wahr(l.Length == 2 && l.Any(x => x.Contains(wer)) && l.Any(x => x.StartsWith("You", StringComparison.Ordinal)), "beide arbeiten, einer kann bleiben");
+        k.Beziehungen.Frage(Privatfrage.VaterBleibtZuhause); l = Knoepfe(); Ist.Gleich(1, l.Length, "der Vater ist zuhause"); foreach (string x in l) Ist.Wahr(!x.Contains("other") && !x.Contains("ather"), x);
+    }
+
+    [Pruefung]
+    public static void Einladen_oeffnet_die_Planung_und_der_Gefragte_ist_im_Team()
+    {
+        var (k, ich, _) = Leben(60); var s = new Klicker(k.Kern); int freund = 0; foreach (int w in k.Beziehungen.Bekannte(ich).Where(w => k.Leute.KannKlettern(w))) { s.Person(w); s.Tu("reiter", new() { ["id"] = "reden" }); if (s.Ding("einladen")["geht"]!.GetValue<bool>()) { freund = w; break; } }
+        Ist.Wahr(freund != 0, "jemand lässt sich fragen"); s.Tu("tun", new() { ["id"] = "einladen" }); Ist.Gleich(Karriereseitennamen.Tour, s.Seite, "die Planung geht auf"); Ist.Wahr(s.Werte.ToJsonString().Contains(k.Bestand[freund].Name), "für ihn");
+        s.Tu("suchen", new() { ["text"] = "Watzmann" }); s.Tu("knopf", new() { ["id"] = "berg0" }); var block = s.Werte["bloecke"]!.AsArray().First(b => b!["id"]!.GetValue<string>() == "wer")!; Ist.Gleich(k.Bestand[freund].Name, block["zeilen"]![0]!["name"]!.GetValue<string>(), "er steht oben im Team");
+    }
+
+    [Pruefung]
+    public static void Farbe_nur_bei_Leuten_die_man_kennt()
+    {
+        var (k, ich, _) = Leben(60); var s = new Klicker(k.Kern); string Farbe(int w) => s.Person(w)["person"]!["gesicht"]!["farbe"]!.GetValue<string>(); var kranke = k.Bestand.Alle.Where(p => p.Lebt && p.Art == Personenart.Kletterer && p.Nummer != ich && !k.Beziehungen.Kennt(ich, p.Nummer)).Take(40).Select(p => p.Nummer).ToArray();
+        foreach (int w in kranke) Ist.Gleich("moos", Farbe(w), "Fremde haben die normale Farbe"); int freund = k.Beziehungen.Freunde(ich).First(); k.Leute.Verletze(freund, k.Heute.AddDays(90), 3); Ist.Wahr(Farbe(freund) != "moos", "beim Freund sieht man es");
     }
 
     [Pruefung]
@@ -126,12 +150,13 @@ public static class LeuteseitenTests
     }
 
     [Pruefung]
-    public static void Als_Erwachsener_anfangen_mit_Beruf_Geld_und_endgueltigem_Tod()
+    public static void Als_Erwachsener_anfangen_mit_Beruf_und_endgueltigem_Tod()
     {
         var kern = KletterHilfe.Neu(5); var s = new Klicker(kern); s.Oeffne(Seitennamen.Karriere); s.Tu("tod", new() { ["endgueltig"] = true }); Ist.Wahr(s.Werte["endgueltig"]!.GetValue<bool>(), "gewählt"); s.Tu("erwachsen");
         s.Tu("zurueck"); Ist.Gleich(Seitennamen.Karriere, s.Seite, "zurück zur Wahl"); s.Tu("erwachsen"); JsonNode Zeile(string id) => s.Werte["zeilen"]!.AsArray().First(z => z!["id"]!.GetValue<string>() == id)!;
         var alter = new HashSet<string>(); for (int i = 0; i < 12; i++) { alter.Add(Zeile("alter")["wert"]!.GetValue<string>()); s.Tu("zeile_aendern", new() { ["zeile"] = "alter", ["richtung"] = 1 }); } Ist.Gleich("18,19,20,21,22,23", string.Join(",", alter.Order()), "18 bis 23"); Ist.Wahr(s.Werte["zeilen"]!.AsArray().Any(z => z!["id"]!.GetValue<string>() == "beruf"), "Beruf");
-        for (int i = 0; i < 4; i++) s.Tu("zeile_aendern", new() { ["zeile"] = "geld", ["richtung"] = 1 }); string geld = Zeile("geld")["wert"]!.GetValue<string>(); Ist.Wahr(geld.Contains('2'), geld); Baue(s); var k = kern.Karrierewelt!; Ist.Gleich(Karriereseitennamen.Zuhause, s.Seite, "zuhause"); Ist.Gleich(2000, k.Geld.Konto(k.Spieler), "Startgeld");
+        Ist.Wahr(s.Werte["zeilen"]!.AsArray().All(z => z!["id"]!.GetValue<string>() != "geld"), "Geld sucht man sich nicht aus"); while (!Zeile("beruf")["wert"]!.GetValue<string>().StartsWith("Carp", StringComparison.Ordinal) && !Zeile("beruf")["wert"]!.GetValue<string>().Contains("onstruction")) { s.Tu("zeile_aendern", new() { ["zeile"] = "beruf", ["richtung"] = 1 }); Ist.Wahr(alter.Add(Zeile("beruf")["wert"]!.GetValue<string>()), "den Beruf gibt es: " + string.Join(", ", alter)); }
+        Baue(s); var k = kern.Karrierewelt!; Ist.Gleich(Karriereseitennamen.Zuhause, s.Seite, "zuhause"); Ist.Wahr(k.Geld.Beruf(k.Spieler) is Kern.Karriere.Geld.Berufe.Handwerk or Kern.Karriere.Geld.Berufe.Bau, "der Beruf gilt"); var r = new Kern.Karriere.Geld.Geldregeln(k.Regeln, kern.Anlage); var ich = k.Bestand[k.Spieler].Kletterer; var (von, bis) = r.Erspartes(k.Geld.Beruf(k.Spieler)); double mal = r.SparfaktorAlter(ich.Alter(k.Heute)) * r.Lebenskosten(ich.Land, k.Heute.Year); int hat = k.Geld.Konto(k.Spieler); Console.WriteLine($"  {k.Geld.Beruf(k.Spieler)}, {hat} M, möglich {von * mal:0} bis {bis * mal:0}"); Ist.Wahr(hat >= Math.Floor(von * mal) && hat <= Math.Ceiling(bis * mal), "gespart wie jeder andere");
         s.Tu("weiter", new() { ["tage"] = 7 }); s.Oeffne(Seitennamen.Start); s.Tu("einstellungen"); Ist.Gleich(Seitennamen.Einstellungen, s.Seite, "die Einstellungen gehen auf");
         Ist.Wahr(kern.SpeichertVonSelbst && !kern.Lade(), "gespeichert wird von selbst, laden geht nicht"); Ist.Wahr(((Seitenthema)Weltprobe.NachDemLaden(k).Seiten).Endgueltig, "und das steht im Spielstand");
     }

@@ -26,7 +26,7 @@ public sealed class Texte
 
     /// <summary>So endet ein Text für genau eins.</summary>
     public const string Einzahl = "_eins";
-    private static readonly Regex Luecke = new(@"\{([a-z_0-9]+)\}", RegexOptions.Compiled);
+    private static readonly Regex Luecke = new(@"\{([a-z_0-9]+)(?:!([a-z]+))?\}", RegexOptions.Compiled);
 
     private Dictionary<string, string> _en = new(StringComparer.Ordinal);
     private Dictionary<string, string> _de = new(StringComparer.Ordinal);
@@ -164,8 +164,14 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return MitKomma(Luecke.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) ? w : m.Value));
+        return Fuelle(text, werte);
     }
+    /// <summary>Setzt die Werte in die Lücken. Steht hinter einer ein Wort wie in {ziel!the}, kommt der Artikel des Bergs dazu (<see cref="Bergartikel"/>), am Anfang eines Satzes groß.</summary>
+    private static string Fuelle(string text, IReadOnlyDictionary<string, string> werte) => MitKomma(Luecke.Replace(text, m =>
+    {
+        if (!werte.TryGetValue(m.Groups[1].Value, out var w)) return m.Value; if (!m.Groups[2].Success || w.Length == 0) return w; string s = Bergartikel.Mit(w, m.Groups[2].Value);
+        bool anfang = text[..m.Index].TrimEnd() is var davor && (davor.Length == 0 || davor[^1] is '.' or '!' or '?' or ':'); return anfang ? char.ToUpperInvariant(s[0]) + s[1..] : s;
+    }));
 
     /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
     public const char Beisatz = '\u2063';
@@ -185,7 +191,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        var w = Werte(werte); return MitKomma(Luecke.Replace(text, m => w.TryGetValue(m.Groups[1].Value, out var x) ? x : m.Value));
+        return Fuelle(text, Werte(werte));
     }
 
     /// <summary>

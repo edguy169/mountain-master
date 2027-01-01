@@ -133,7 +133,7 @@ public sealed partial class Geldthema
     {
         if (_buchungen.Count > 0) teil["buchungen"] = new JsonArray(_buchungen.SelectMany(b => new JsonNode?[] { b.Tag.DayNumber, b.Was, b.Betrag }).ToArray());
         if (_kassen.Count > 0) teil["kassen"] = new JsonArray(_kassen.Values.Select(k => (JsonNode?)k.Schreibe()).ToArray());
-        SchreibeGeber(teil); SchreibeEreignisse(teil);
+        SchreibeGeber(teil); SchreibeEreignisse(teil); SchreibeErbe(teil);
     }
 
     protected override void Lies(JsonObject teil)
@@ -142,7 +142,7 @@ public sealed partial class Geldthema
         if (teil["buchungen"] is JsonArray a) for (int i = 0; i < a.Count; i += 3) _buchungen.Add(new Buchung(DateOnly.FromDayNumber(a[i]!.GetValue<int>()), a[i + 1]!.GetValue<string>(), a[i + 2]!.GetValue<int>()));
         _kassen.Clear();
         foreach (var n in teil["kassen"]?.AsArray() ?? new JsonArray()) { var k = Fahrtkasse.Lies(n!); _kassen.Add(k.Nr, k); }
-        LiesGeber(teil); LiesEreignisse(teil);
+        LiesGeber(teil); LiesEreignisse(teil); LiesErbe(teil);
     }
     partial void SchreibeEreignisse(JsonObject teil); partial void LiesEreignisse(JsonObject teil);
     partial void SchreibeGeber(JsonObject teil);

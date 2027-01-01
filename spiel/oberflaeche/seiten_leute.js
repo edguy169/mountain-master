@@ -66,7 +66,8 @@
       h('div', '.tourkopf', null, [h('h2', '', null, x.titel), h('span', '', null, x.zeit), h('button', '.tinte', { bei: s(P, 'lesen', { nr: -1 }), merk: 'zu' }, t('karriere_person.zu'))]),
       h('div', '.tourinhalt', { id: 'tourblatt' }, [
         h('div', '', null, x.zeilen.map(function (z) { return h('div', '.paar', null, [h('span', '', null, z.name), h('strong', '', null, z.wert)]); })),
-        h('div', '', null, [h('h3', '', null, t('karriere_person.im_team')), x.leute.map(function (l) { return h('div', '.paar', null, [h('button', '.tintenname', { bei: s(P, 'person', { id: l.id }), merk: 'im_team' + l.id }, l.name), h('span', '', null, l.was)]); })])
+        h('div', '', null, [h('h3', '', null, t('karriere_person.im_team')), x.leute.map(function (l) { return h('div', '.paar', null, [h('button', '.tintenname', { bei: s(P, 'person', { id: l.id }), merk: 'im_team' + l.id }, l.name), h('span', '', null, l.was)]); })]),
+        x.teile.length ? h('div', '.tourbuch', null, x.teile.map(function (u) { return h('div', '.lesestueck', null, [h('h3', '', null, u.titel), u.zeilen.map(function (z) { return h('div', '.lesezeile', null, [h('span', '', null, z.links), h('span', '', null, z.rechts)]); })]); })) : null
       ])
     ]);
   }

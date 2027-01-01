@@ -15,7 +15,7 @@ public static class Geldtexte
         "karriere_geld.fehlt_kuendigung", "karriere_geld.buchung_lohn", "karriere_geld.buchung_verein", "karriere_geld.buchung_firma", "karriere_geld.buchung_stiftung",
         "karriere_geld.buchung_foerderer", "karriere_geld.buchung_buch", "karriere_geld.buchung_vortrag", "karriere_geld.buchung_film", "karriere_geld.buchung_fuehren",
         "karriere_geld.buchung_verkauf", "karriere_geld.buchung_sonstiges", "karriere_geld.buchung_presse", "karriere_geld.buchung_werbung", "karriere_geld.buchung_kredit",
-        "karriere_geld.buchung_familie", "karriere_geld.buchung_zurueck", "karriere_geld.buchung_reise", "karriere_geld.buchung_ausruestung", "karriere_geld.buchung_genehmigung",
+        "karriere_geld.buchung_familie", "karriere_geld.buchung_zurueck", "karriere_geld.buchung_erbe", "karriere_geld.buchung_reise", "karriere_geld.buchung_ausruestung", "karriere_geld.buchung_genehmigung",
         "karriere_geld.buchung_traeger", "karriere_geld.buchung_essen", "karriere_geld.buchung_wohnen", "karriere_geld.buchung_rettung", "karriere_geld.buchung_umzug",
         "karriere_geld.buchung_lernen", "karriere_geld.buchung_fahrzeug", "karriere_geld.buchung_kreditrate", "karriere_geld.buchung_versicherung", "karriere_geld.wohnung_camping",
         "karriere_geld.wohnung_klein", "karriere_geld.wohnung_gross", "karriere_geld.wohnung_haus", "karriere_geld.lebensart_sparsam", "karriere_geld.lebensart_normal",

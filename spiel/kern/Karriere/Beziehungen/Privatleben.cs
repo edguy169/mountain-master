@@ -436,9 +436,9 @@ public sealed partial class Beziehungsthema
                 Z.Kinderwunsch = true; return Privatantwort.Ja;
             case Privatfrage.DochKeinKind: Z.Kinderwunsch = false; return Privatantwort.Ja;
             case Privatfrage.MutterArbeitetWieder or Privatfrage.VaterBleibtZuhause:
-                if (Kinder(ich) == 0 || !KannKinder || _leben[Mutter].Pause > Tag) return Privatantwort.GehtNicht;
+                if (Kinder(ich) == 0 || !KannKinder || _leben[Mutter].Pause > Tag || Juengstes(l) >= D.Mutterlohn.VollAb) return Privatantwort.GehtNicht;
                 l.ArbeitetWieder = true; Z.VaterZuhause = was == Privatfrage.VaterBleibtZuhause; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
-            case Privatfrage.MutterBleibtZuhause: l.ArbeitetWieder = false; Z.VaterZuhause = false; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
+            case Privatfrage.MutterBleibtZuhause: if (Hindernis(was) is not null) return Privatantwort.GehtNicht; l.ArbeitetWieder = false; Z.VaterZuhause = false; Melde(new HaushaltGeaendert(ich)); return Privatantwort.Ja;
             default: Schreibe(er, TextRef.Von("karriere_beziehungen.du_trennst_dich", ("wer", Name(er)))); TrenneSpieler(); return Privatantwort.Ja;
         }
     }

@@ -35,26 +35,26 @@ public sealed partial class PersonSeite
     {
         int w = p.Nummer; var l = new List<JsonObject>(); if (Ich(w)) { l.AddRange(Liebe()); l.Add(Aufhoeren()); return Liste(l); } var v = K.Beziehungen.WieStehen(K.Spieler, w); var b = K.Beziehungen; string? fremd = Grund(b.Hindernis(Bitte.Reden, w));
         if (v.Paar) l.AddRange(Liebe());
-        if (p.Art == Personenart.Angehoeriger) { if (!v.Paar) l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), new[] { Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w)), T(P + "hilfe_entschuldigen")) })); return Liste(l); }
-        var ihr = new List<JsonObject> { Knopf("naechste_tour", fremd ?? (K.Leute.KannKlettern(w) ? null : T(P + "klettert_gerade_nicht", ("wer", p.Name))), T(P + "hilfe_naechste_tour")), Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w)), T(P + "hilfe_entschuldigen")) };
-        if (v.Mentor) ihr.Add(Knopf("mentor_ende", null, T(P + "hilfe_mentor_ende"), true)); else if (v.Schuetzling) ihr.Add(Knopf("schueler_ende", null, T(P + "hilfe_schueler_ende"), true)); else ihr.Add(Knopf("mentor", Grund(b.Hindernis(Bitte.Mentor, w)), T(P + "hilfe_mentor")));
-        if (v.Schuetzling) { var f = Plaetze(w); if (f.Length > 0) { if (f.All(x => Nr(x.Nr) != _wort)) _wort = Nr(f[0].Nr); ihr.Add(Pfeile("wort", Berg(f.First(x => Nr(x.Nr) == _wort).Ziel), f.Select(x => Berg(x.Ziel)).ToArray(), Array.FindIndex(f, x => Nr(x.Nr) == _wort))); } ihr.Add(Knopf("wort_einlegen", f.Length == 0 ? T(P + "kein_platz") : null, T(P + "hilfe_wort_einlegen"))); }
-        if (!v.Paar) ihr.Add(Knopf("treffen", Grund(b.Hindernis(Bitte.Treffen, w)), T(P + "hilfe_treffen"))); l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), ihr));
+        if (p.Art == Personenart.Angehoeriger) { if (!v.Paar) l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), new[] { Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w))) })); return Liste(l); }
+        var ihr = new List<JsonObject> { Knopf("einladen", fremd ?? (K.Leute.KannKlettern(w) ? null : T(P + "klettert_gerade_nicht", ("wer", p.Name)))), Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w))) };
+        if (v.Mentor) ihr.Add(Knopf("mentor_ende", null, fragt: true)); else if (v.Schuetzling) ihr.Add(Knopf("schueler_ende", null, fragt: true)); else ihr.Add(Knopf("mentor", Grund(b.Hindernis(Bitte.Mentor, w))));
+        if (v.Schuetzling) { var f = Plaetze(w); if (f.Length > 0) { if (f.All(x => Nr(x.Nr) != _wort)) _wort = Nr(f[0].Nr); ihr.Add(Pfeile("wort", Berg(f.First(x => Nr(x.Nr) == _wort).Ziel), f.Select(x => Berg(x.Ziel)).ToArray(), Array.FindIndex(f, x => Nr(x.Nr) == _wort))); } ihr.Add(Knopf("wort_einlegen", f.Length == 0 ? T(P + "kein_platz") : null)); }
+        if (!v.Paar) ihr.Add(Knopf("treffen", Grund(b.Hindernis(Bitte.Treffen, w)))); l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), ihr));
 
-        var berge = Berge(); var dinge = new List<JsonObject> { Knopf("plan", fremd, T(P + "hilfe_plan")) }; string? ohne = berge.Length == 0 ? T(P + "kein_berg") : null;
+        var berge = Berge(); var dinge = new List<JsonObject> { Knopf("plan", fremd) }; string? ohne = berge.Length == 0 ? T(P + "kein_berg") : null;
         if (ohne is null)
         {
             if (!berge.Contains(_berg)) (_berg, _linie) = (berge[0], ""); dinge.Add(Pfeile("berg", Berg(_berg), berge.Select(Berg).ToArray(), Array.IndexOf(berge, _berg))); var linien = Linien(_berg);
             if (linien.Length > 0) { if (linien.All(x => x.Id != _linie)) _linie = linien[0].Id; int i = Array.FindIndex(linien, x => x.Id == _linie); dinge.Add(Pfeile("linie", linien[i].Name, linien.Select(x => x.Name).ToArray(), i)); } else _linie = "";
         }
-        dinge.Add(Knopf("nach_berg", fremd ?? ohne, T(P + "hilfe_nach_berg"))); if (ohne is null) dinge.Add(Pfeile("seite", T(P + "seite_" + _seite), Bergseiten.Select(s => T(P + "seite_" + s)).ToArray(), Array.IndexOf(Bergseiten, _seite)));
-        dinge.Add(Knopf("nach_bild", fremd ?? ohne ?? (K.Geld.HatBild(K.Spieler, _berg, _seite) ? T(P + "hast_bild") : null), T(P + "hilfe_nach_bild"))); l.Add(Gruppe(T(P + "gruppe_berge"), Array.Empty<string>(), dinge));
+        dinge.Add(Knopf("nach_berg", fremd ?? ohne)); if (ohne is null) dinge.Add(Pfeile("seite", T(P + "seite_" + _seite), Bergseiten.Select(s => T(P + "seite_" + s)).ToArray(), Array.IndexOf(Bergseiten, _seite)));
+        dinge.Add(Knopf("nach_bild", fremd ?? ohne ?? (K.Geld.HatBild(K.Spieler, _berg, _seite) ? T(P + "hast_bild") : null))); l.Add(Gruppe(T(P + "gruppe_berge"), Array.Empty<string>(), dinge));
 
         var dritte = Dritte(w); if (dritte.Length > 0)
         {
             if (!dritte.Contains(_ueber)) _ueber = dritte[0]; l.Add(Gruppe(T(P + "gruppe_ueber"), Array.Empty<string>(), new[]
             {
-                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd, T(P + "hilfe_wahr")), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner") : null), T(P + "hilfe_gelogen"), true),
+                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner") : null), T(P + "hilfe_gelogen"), true),
             }));
         }
         return Liste(l);
@@ -64,9 +64,9 @@ public sealed partial class PersonSeite
     {
         var b = K.Beziehungen; if (b.Partner is not { } x) { var offen = Enum.GetValues<Offen>(); yield return Gruppe(T(P + "gruppe_liebe"), new[] { T(P + "kein_partner") }, new[] { Pfeile("offen", Offenwort(b.OffenFuer), offen.Select(Offenwort).ToArray(), Array.IndexOf(offen, b.OffenFuer)) }); yield break; }
         string name = NameVon(x.Nummer); var s = new List<string> { T(P + (x.Verheiratet is not null ? "verheiratet_seit" : x.WohntMit ? "zusammen_wohnen" : "zusammen_seit"), ("wer", name), ("tag", F.TagMonatJahr(x.Verheiratet ?? x.Seit))) }; s.AddRange(x.Wuensche.Select(Satz)); if (x.KindErwartet is { } k) s.Add(T(P + "kind_kommt", ("tag", F.MonatJahr(k.Month, k.Year)))); int kinder = b.Kinder(K.Spieler); if (kinder > 0) s.Add(T(P + "kinder_daheim", ("zahl", kinder)));
-        JsonObject Frage(Privatfrage q, bool fragt = false) => Knopf("frage_" + q.ToString().ToLowerInvariant(), Grund(b.Hindernis(q)), T(P + "hilfe_" + q.ToString().ToLowerInvariant()), fragt); var d = new List<JsonObject>();
+        JsonObject Frage(Privatfrage q, bool fragt = false) => Knopf("frage_" + q.ToString().ToLowerInvariant(), Grund(b.Hindernis(q)), "", fragt); var d = new List<JsonObject>();
         if (!x.WohntMit) d.Add(Frage(Privatfrage.Zusammenziehen)); if (x.Verheiratet is null) d.Add(Frage(Privatfrage.Heiraten)); d.Add(Frage(x.WillKind ? Privatfrage.DochKeinKind : Privatfrage.WirWollenEinKind));
-        if (kinder > 0) { bool daheim = b.BleibtZuhause(K.Spieler) || b.BleibtZuhause(x.Nummer); if (daheim) d.Add(Frage(Privatfrage.MutterArbeitetWieder)); else d.Add(Frage(Privatfrage.MutterBleibtZuhause)); d.Add(Frage(Privatfrage.VaterBleibtZuhause)); } d.Add(Frage(Privatfrage.Trennen, true)); yield return Gruppe(T(P + "gruppe_partner", ("wer", name)), s.ToArray(), d);
+        d.AddRange(WerBleibt().Select(z => new JsonObject { ["pfeile"] = false, ["id"] = "frage_" + z.Was.ToString().ToLowerInvariant(), ["name"] = z.Text, ["hilfe"] = "", ["geht"] = true, ["fragt"] = false })); d.Add(Frage(Privatfrage.Trennen, true)); yield return Gruppe(T(P + "gruppe_partner", ("wer", name)), s.ToArray(), d);
         var von = K.Heute.AddDays(_inWochen * 7); bool mit = _mitKindern && kinder > 0; var u = new List<JsonObject> { Pfeile("ab", F.TagMonat(von)), Pfeile("tage", T(P + "tage", ("zahl", _tage))) }; if (kinder > 0) u.Add(Pfeile("kinder", T(P + (_mitKindern ? "mit_kindern" : "ohne_kinder"))));
         var frei = K.Geld.Urlaub(K.Spieler, von, von.AddDays(_tage - 1)); string hilfe = T(P + "hilfe_wegfahren", ("betrag", F.Zahl(b.Urlaubskosten(_tage, mit)))); if (frei.Kuendigung) hilfe += " " + T(P + "kostet_stelle"); else if (frei.VerlorenerLohn > 0) hilfe += " " + T(P + "kostet_lohn", ("betrag", F.Zahl(frei.VerlorenerLohn)));
         u.Add(Knopf("wegfahren", Grund(b.HindernisUrlaub(von, _tage, mit)), hilfe)); yield return Gruppe(T(P + "gruppe_wegfahren"), Array.Empty<string>(), u);
@@ -96,13 +96,13 @@ public sealed partial class PersonSeite
         _antwort = Array.Empty<string>(); var (p, _) = Finde(_a.Wer); if (p is null || Vorbei) return null;
         // Nur was dasteht und geht, auch wenn die Nachricht von woanders kommt
         if (!Reden(p).SelectMany(g => g!["dinge"]!.AsArray()).Any(d => !d!["pfeile"]!.GetValue<bool>() && d["id"]!.GetValue<string>() == id && d["geht"]!.GetValue<bool>())) return null;
+        if (id == "einladen") { _a.Plan = new Tourplan { Gast = p.Nummer }; _a.Plan.Mit.Add(p.Nummer); return Karriereseitennamen.Tour; }
         if (Nachfragen.Contains(id) && _sicher != id) { _sicher = id; return null; } _sicher = "";
         int ich = K.Spieler, w = p.Nummer; string name = p.Name; var vorher = new HashSet<Tagebuchzeile>(K.Beziehungen.Tagebuch, ReferenceEqualityComparer.Instance); var sagt = new List<string>(); var b = K.Beziehungen; void Sagt(string was, params (string, object)[] mehr) => sagt.Add(T(P + was, mehr.Append(("wer", (object)name)).ToArray()));
         K.Verteiler.Schritt(() =>
         {
             switch (id)
             {
-                case "naechste_tour": K.Planung.FragtZuerst(ich, w); Sagt("dann_naechste_tour"); break;
                 case "entschuldigen": if (!b.Entschuldige(ich, w)) Sagt("will_nichts_hoeren"); break;
                 case "mentor": if (b.FragtMentor(w) == Privatantwort.GehtNicht) Sagt("keine_probetour"); break;
                 case "mentor_ende": b.BeendeMentor(w, ich); break; case "schueler_ende": b.BeendeMentor(ich, w); break;

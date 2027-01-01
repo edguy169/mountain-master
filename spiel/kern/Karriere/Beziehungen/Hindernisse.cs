@@ -31,7 +31,7 @@ public sealed partial class Beziehungsthema
             case Privatfrage.Zusammenziehen: return l.WohntMit ? Weil("wohnt_schon") : Tag - l.Seit < D.Heirat.MonateZusammen * 30.44 ? Weil("zu_frueh_zusammen", ("monate", (int)D.Heirat.MonateZusammen)) : Z.NeinZusammen > 1 && Tag - Z.NeinZusammen < 365 ? Weil("erst_in_einem_jahr", wer) : null;
             case Privatfrage.Heiraten: return l.Heirat > 0 ? Weil("verheiratet") : null;
             case Privatfrage.WirWollenEinKind: return !KannKinder || D.SchwangerImMonat(K.Bestand.Alter(Mutter)) <= 0 ? Weil("kein_kind") : !l.HatPartner ? Weil("erst_zusammenziehen") : null;
-            case Privatfrage.MutterArbeitetWieder or Privatfrage.VaterBleibtZuhause: return Kinder(ich) == 0 || !KannKinder ? Weil("ohne_kinder") : _leben[Mutter].Pause > Tag ? Weil("babypause", ("tag", Datum(_leben[Mutter].Pause))) : null;
+            case Privatfrage.MutterArbeitetWieder or Privatfrage.VaterBleibtZuhause or Privatfrage.MutterBleibtZuhause: return Kinder(ich) == 0 || !KannKinder ? Weil("ohne_kinder") : _leben[Mutter].Pause > Tag ? Weil("babypause", ("tag", Datum(_leben[Mutter].Pause))) : Juengstes(l) >= D.Mutterlohn.VollAb ? Weil("kind_gross") : null;
             default: return null;
         }
     }
