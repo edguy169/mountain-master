@@ -64,3 +64,17 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **20:55 Uhr:** Angenommen: S6 (FIX-14 A), WM-LEUTE (WM-BEHEBEN A), 5H (Prüfer 7, 6 Funde, Listen nicht vollständig, Rest wird nicht einzeln geprüft). WM-BEHEBEN B geht an WM-LEUTE statt WM-ZEIT, damit niemand wartet. WM-ZEIT: FIX-14 B gebaut, Endprüfung läuft, danach Teil E. S4c: Werte und Teil D hochgeladen, Bericht fehlt noch. S4e: letzter Upload 18:54.
 
 Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker ist nur, was nicht schwerer ist als die schwerste eigene Tour. So rechnet auch `Planungsregeln.cs`. Nichts zu ändern. Alle anderen Fragen aus beiden Berichten wie vorgeschlagen.
+
+**22:00 Uhr:** S4e (EICHEN-N) angenommen. Nächster Auftrag EICHEN-O (Fehlerliste Expedition, Messung mit echter Mischung der Auftraggeber). Mit den neuen Karten sterben an Annapurna und Manaslu noch zu viele (9 bis 13 von 100, echt 4 und 2,9), das ist Sache des Eichens nach KARTEN-S 9. Flicken 1 (Eis trifft nur 0,4 mal so oft) gehört mit der Abnahme von KARTEN-S 9 zusammen geprüft.
+
+**22:20 Uhr:** Auftraggeber: gemischte Teams mit und ohne Flaschen (EICHEN-P, nach EICHEN-O). Eigenes Team auf fremder Genehmigung ist nur halb gebaut, Rest steht als Teil C in `AUFTRAG_WM_BEHEBEN.md`, Chat noch offen.
+
+**22:50 Uhr:** Reiseart wählen fehlt im World Mode, steht als Teil D in `AUFTRAG_WM_BEHEBEN.md`, geht zusammen mit Teil C an denselben Chat.
+
+**22:55 Uhr:** Lücke im Plan: Der Vergleich des World Mode mit dem Konzept wurde nach dem Bau der Seiten nie wiederholt. Auftrag `AUFTRAG_REDWM_KONZEPT.md` für zwei freie Prüfer, Prompts noch nicht ausgegeben.
+
+**23:00 Uhr:** G1 (KARTEN-S 9) und S4c (TEXTWERTE, FIX-14 D) angenommen. Messung des Betreuers mit den fertigen Karten, je 150 Expeditionen als Auftraggeber, Flaschen gemischt, Leute oben und tote Mitglieder von 100: Everest 22 und 0,8 (echt 22 und 2,2), Annapurna 20 und 4,8 (echt 24 und 4), Manaslu 8 und 9,4 (echt 24 und 2,9, fast alles Lawinen). Der Abzug auf 40 % beim Eis (Flicken 1) fällt beim Eichen weg. Anzeigefehler aus dem Bericht von G1 (Gesicht fehlt auf der Seite für den nächsten Tag, Pumori 1964) und die rote Prüfung `Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` gehen an S6.
+
+**RED World Mode, zweiter Teil:** Konzeptvergleich K1 (5A) und K2 (5E), Prompts ausgegeben. Prüfer 1 (5B), 5 (5C) und 9 (5I) nach `AUFTRAG_REDWM_SEITEN.md`, Prompts ausgegeben (23:02 Uhr). Gegenprüfer danach 5D.
+
+**23:03 Uhr:** S6 macht `AUFTRAG_WM_BEHEBEN.md` Teil D (Reiseart) und zwei kleine Fehler im Prototyp, Prompt ausgegeben. Teil C wartet auf WM-ZEIT und S4e.

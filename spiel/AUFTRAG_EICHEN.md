@@ -382,3 +382,26 @@ Reihenfolge: erst Bedingungen und Entscheidungen bauen, dann warten, bis G1 die 
 11. **Verdursten und Verhungern im Lager** (Prüfer 1, F54, Anfrage 116): Wer noch gehen kann, steigt von selbst ab, das Vorspulen hält vorher an und fragt.
 12. **Alte Flicken:** Tabelle aller Stellen mit „EICHEN“ im Programm und in den Daten: was, warum, Konzept oder echte Quelle, oder nur damit die Zahl passte. Noch nichts zurücknehmen außer Punkt 5, erst Vorschlag.
 13. Danach eine Vergleichsmessung wie in EICHEN-M, mit und ohne Flaschen in der Mischung aus Punkt 9.
+
+# EICHEN-O, aufräumen vor dem Eichen (Betreuer, 01.01.2027, 22:00, Chat S4e)
+
+EICHEN-N ist angenommen. Gedreht wird weiter nichts, und gemessen wird erst, wenn G1 mit KARTEN-S 9 (Eisabbrüche) fertig ist.
+
+1. **Fehlerliste Prototyp, Expedition.** In `BERICHT_REDPROTO.md` alle offenen Punkte mit „(S4e)“, dazu 64 und 85: 15 bis 20, 26, 41 bis 43, 64 bis 68, 85, 88, 89, 92. Punkt 74 macht WM-ZEIT. Was EICHEN-N schon erledigt hat (15, 17, 89), nur nachprüfen und eintragen. 65: Gründe nennen und vor dem Aufbruch warnen.
+2. **Ohne Flasche, ab wann,** überall dieselbe Regel, in der Expedition und beim Planen: ab 8.400 m Höhe 8 und Ausdauer 8 (Konzept, Probe am Everest: 8 und 8 ist das Minimum, mit 9 eine sehr gute Chance), darunter Höhe 6 (ANNAHME). Die 9 war nach der Zahl gewählt.
+3. **Flaschen nur für alle oder keinen** bleibt vorerst. **Vorsichtige ganz oder gar nicht** bleibt.
+4. **Schlafzeug prüfen.** Beim Packen und vor dem Losgehen fragt sich jeder, ob das Schlafzeug für die Nächte auf der Route reicht (Cassin zu zweit). Gilt für alle Touren.
+5. **Messen wie in echt.** Die Messung in EICHEN-N lief ganz als „Freunde“. Gegenprobe des Betreuers mit den Karten von 21:00 Uhr, je 150 Expeditionen, Flaschen gemischt, Leute oben und Tote (alle) von 100, Freunde gegen Auftraggeber: Annapurna 30 und 17 oben, 13,1 und 9,2 tot. Cho Oyu 59 und 24 oben, 2,2 und 0,6 tot. Manaslu 14 und 9 oben, 9,5 und 9,1 tot. Wem die Expedition gehört, ist also ein großer Hebel. Baue eine Mischung für die Messung, die aus der Zusammenstellung des World Mode kommt (wie viele Fahrten an Achttausendern gehören dort in welchem Jahrzehnt wem), nicht von Hand gewählt, und lege daneben, zu welchen Jahren die echten Zahlen gehören.
+6. **Flicken 1 bis 5, 9 bis 12 und 14** so vorbereiten, dass jeder einzeln an und aus geht, nur zum Messen (`--setze` reicht, wenn es das schon kann). Noch nichts herausnehmen.
+7. **Rote Prüfungen:** `Zufällige Klicks mit Spielstand` (alter Ort der Datei) und die Zeitgrenze beim Lesen der Blätter in Ordnung bringen. Die zwei am Eiger erst nach KARTEN-S 9 ansehen.
+
+Danach der nächste Schritt, eigener Auftrag: neue Karten messen, Flicken herausnehmen, messen, drehen.
+Bericht `spiel/BERICHT_EICHEN_O.md`.
+
+# EICHEN-P, Flaschen für jeden einzeln (Auftraggeber, 01.01.2027, 22:20, Chat S4e, nach EICHEN-O, vor der großen Messung)
+
+Ersetzt in EICHEN-O die Punkte 2 und 3 zu den Flaschen.
+
+1. **Gemischte Teams gehen.** Jeder entscheidet für sich, auch der Spieler. Der Leiter plant Flaschen und Lasten für die, die welche nehmen. Er kann es jemandem ausreden oder verbieten, nach seinem Charakter und dem Vertrauen.
+2. **Wer ohne geht,** geht möglichst mit anderen ohne in einer Seilschaft, weil das Tempo sonst nicht passt. Ob er im Notfall eine Flasche bekommt, hängt daran, ob oben eine übrig ist.
+3. **Ab wann jemand ohne geht.** Untergrenze ab 8.400 m ist Höhe 8 und Ausdauer 8 (Konzept), darunter Höhe 6 (ANNAHME). Die Untergrenze ist nicht die sichere Seite: Mit 8 kommen laut Probe im Konzept 74 von 100 heil zurück, mit 9 sind es 93. Jeder vergleicht dieses Risiko mit der eigenen Grenze aus seinem Charakter. Waghalsige gehen schon mit 8, die meisten erst mit 9, Vorsichtige nehmen auch dann eher die Flasche. Kein eigener neuer Wert dafür, es gelten die vorhandenen Grenzen. In der Expedition und beim Planen dieselbe Regel.

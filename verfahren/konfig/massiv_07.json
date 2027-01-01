@@ -1319,31 +1319,6 @@
  ],
  "eisbrueche": [
   {
-   "name": "Serac auf rund 3760 m, Route Leichtester Weg: von Punta Indren über den Indrengletscher",
-   "linie": [
-    [
-     45.90202,
-     7.86184
-    ],
-    [
-     45.90208,
-     7.86249
-    ],
-    [
-     45.90209,
-     7.86281
-    ],
-    [
-     45.90221,
-     7.86346
-    ]
-   ],
-   "breite_m": 40,
-   "ha": 6,
-   "geschaetzt": true,
-   "grund": "Die Recherche nennt ihn („Gletscher wird zunehmend steiler, großer Serac links“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
-  },
-  {
    "name": "Serac auf rund 4450 m, Route Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti",
    "linie": [
     [
@@ -1367,31 +1342,6 @@
    "ha": 3,
    "geschaetzt": true,
    "grund": "Die Recherche nennt ihn („Unter dem Seserjoch hindurch zum Colle Gnifetti, Lawinen und Eisschlag von der Liskamm-Nordwand möglich“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
-  },
-  {
-   "name": "Serac auf rund 3240 m, Route Normalweg von der Cabane des Vignettes über die ESE-Flanke",
-   "linie": [
-    [
-     45.98998,
-     7.47108
-    ],
-    [
-     45.98929,
-     7.47057
-    ],
-    [
-     45.98902,
-     7.47051
-    ],
-    [
-     45.9885,
-     7.47022
-    ]
-   ],
-   "breite_m": 70,
-   "ha": 3,
-   "geschaetzt": true,
-   "grund": "Die Recherche nennt ihn („Rücken über ein Fels- und Schuttband (rechts, nordwestlich halten, der alte Weg direkt am Serac nur bei besten Verhältnissen)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
   }
  ]
 }

@@ -144,3 +144,12 @@ Bevor wir uns darauf verlassen, muss es zeigen, dass es findet.
 ## 9. Ergebnis
 
 Je Prüfer `spiel/BERICHT_RED5_<Nummer>.md`, der Gegenprüfer schreibt `spiel/BERICHT_RED5.md`: Funde nach Schwere, je Art eine Zeile (gefunden, versucht, Zahl der Fälle), was nicht geprüft werden konnte. Für den Auftraggeber eine Seite in einfachen Worten.
+
+## Nachtrag 01.01.2027: Was fehlt, findet nur, wer vom Konzept ausgeht
+
+Im World Mode blieben die Wahl der Reiseart und das halb gebaute eigene Team auf fremder Genehmigung liegen. Art 6 und Art 26 („Jede Wahl aus dem Konzept im Spiel suchen“) hätten beides finden müssen. Art 6 gehört Prüfer 1, und der lief im World Mode noch nicht. Prüfer 2 hat bei Art 26 gezählt, was nie läuft, aber nicht die Wahlen aus dem Konzept durchgesehen, und der Betreuer hat das so abgenommen.
+
+Ab jetzt:
+1. **Feste Liste „Konzept zum Spieler“** wie bei den Listenprüfern 7 bis 9. Eine Zeile je Regel und je Teil einer Regel: rechnet das Spiel sie, kann der Spieler wählen, erfährt er es. Nachweis ist der Weg über die Knöpfe. Auftrag `AUFTRAG_REDWM_KONZEPT.md`, für den Prototyp dieselbe Liste vor dem Paket.
+2. **Keine Abnahme ohne diese Liste.** Zeilen mit „kommt noch“ oder „nicht geprüft“ bleiben offen und stehen im Arbeitsplan, bis sie geprüft sind.
+3. **Der Betreuer prüft je Bericht,** ob jede zugeteilte Fehlerart wirklich so gesucht wurde, wie es im Protokoll steht.

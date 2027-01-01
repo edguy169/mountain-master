@@ -58,7 +58,21 @@ Das Spiel gibt den Texten jetzt mit, was es weiß. An den Regeln und Zahlen am B
 
 ## Prüfungen
 
-@@PRUEFUNGEN@@
+| Was | Ergebnis |
+|---|---|
+| Dieselben Touren enden gleich | 96 von 96 gleich, gegen den Stand vor TEXTWERTE. Nach dem Zusammenführen mit FIX-14 B noch einmal gegen den Stand der anderen ohne meine letzte Änderung, wieder 96 von 96 |
+| Neue Prüfungen | `TextwerteTests` 12 und `Fix14TexteTests` 8, alle grün. Die 8 zu FIX-14 waren auf dem alten Stand alle rot |
+| Betroffene Prüfungen | In Teilen gelaufen, je unter 20 Minuten. Zwei durch diesen Auftrag oder FIX-14 B rot gewordene sind behoben: der halb übersetzte Name „Basislager Rongbuk-Gletscher 1924“ und die Prüfung zum Ödem, die jemanden schon vor dem Aufbruch verletzte |
+| Nicht fertig geworden | `SeitenTests`, die letzte Klasse im letzten Teil, brach an der Zeitgrenze ab. Bis dahin war nichts Neues rot |
+
+**Rot geblieben, nicht von diesem Auftrag:**
+
+| Prüfung | Warum |
+|---|---|
+| `FixTests.K8_Ein_leerer_Hang_ist_ruhig` | Rot schon vor TEXTWERTE, findet auf den neuen Karten keinen leeren Hang am Eiger |
+| `BasislagerTests.Ein_kleineres_Ziel` | Rot schon vor TEXTWERTE, findet kein kleineres Ziel |
+| `KindheitSeitenTests.Zufaellige_Klicks_jede_zweite_mit_Laden_mittendrin` | Stand schon vorher auf der Liste, auf diesem Rechner fehlen Karten einiger Regionen |
+| `SpielstandSeitenTests.Zufaellige_Klicks_mit_Spielstand_verlieren_nie_etwas` | Stand schon vorher auf der Liste, an S6 gemeldet |
 
 ## Fragen mit Vorschlag, so eingebaut
 

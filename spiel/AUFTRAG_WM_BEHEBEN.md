@@ -45,3 +45,35 @@ Dazu: Versicherung zurückzahlen, solange noch niemand abgereist ist (Frage 3). 
 ## Fertig heißt
 
 Jeder Punkt behoben oder mit Grund offen, die Probe aus dem Bericht läuft jetzt richtig, dazu feste Prüfungen je Gruppe. Eine Karriere von 1963 bis 2000 ohne Absturz. Bericht `spiel/BERICHT_WM_BEHEBEN_A.md` oder `_B.md` mit einer Zeile je Nummer.
+
+# Teil C, eigenes Team auf fremder Genehmigung ganz bauen (Auftraggeber, 01.01.2027, 22:20, Chat noch offen)
+
+Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit eigenem Plan schließt sich einer großen Expedition an.
+
+**Gebaut (Betreuer, nachgesehen):** Den Leiter anschreiben und mit eigenem Team fragen (`Einladen.cs`), sein Ja oder Nein (`PlanungMitkommen.cs`, `NimmtEigenesTeam`), die Genehmigung mitbenutzen und die Gebühr teilen (`Genehmigungen.cs`, `UnterDach`). Das Team bleibt eine eigene Fahrt mit eigenem Plan.
+
+**Fehlt, soweit zu sehen:**
+1. **Was man ausmacht:** Geld oder Hilfe, Hilfe bis wohin, was man mitbenutzt (Basislager, Lager, Fixseile), wer zuerst zum Gipfel darf. Als Angebot und Gegenangebot, von beiden Seiten.
+2. **Am Berg gilt es:** zuerst die Hilfe, danach entscheidet das Team selbst. Wer vorher losgeht, bricht sein Wort. Lager und Seile sind ohne neue Frage frei, soweit ausgemacht. Eigener Entschluss zu Flaschen.
+3. **Andere tun es auch:** untereinander, und sie fragen den Spieler, wenn er die Genehmigung hat. Auch weit weg vom Spieler benutzen sie dann Lager und Seile der großen Expedition (heute benutzen ferne Teams fremde Lager nie, `Fern/Bergzustand.cs`).
+4. **Höchstzahl, erlaubte Berge und Routen** der Genehmigung gelten für beide zusammen. Prüfen, ob das schon so ist.
+5. Der Spieler kann von sich aus fragen, nicht nur, wenn die Frage aufgeht. Prüfen.
+
+# Teil D, Reiseart selbst wählen (Auftraggeber, 01.01.2027, 22:50, Chat S6, läuft neben Teil B)
+
+Fehler: Das Konzept (P73) kennt acht Reisearten mit Preis und Tempo, im Spiel nimmt aber immer das Programm die günstigste (`ZeitthemaReisen.cs`, `Plan`), auch für den Spieler.
+
+1. **Beim Planen einer Fahrt wählt der Spieler,** womit er fährt: alle Arten, die es von dort zu dieser Zeit gibt, je mit Preis, Dauer und wie viel Gepäck frei ist. Auch Trampen, wenn er genug Geld hat. Vorgeschlagen ist, was das Spiel heute nimmt. Was nicht geht, ist grau mit Grund (übers Meer, zu wenig Geld, kein eigenes Auto).
+2. **Hin und zurück getrennt.** Dieselbe Wahl bei der Heimfahrt und beim Weiterziehen. Auch der Flug zum Berg statt zu Fuß ist seine Wahl, wo es ihn gibt.
+3. **Alles rechnet damit:** Kosten, Urlaub, Ankunft, Abreise, Gepäck und Fracht, Heimkehr. Kommt er zu spät für das Team, sagt das Spiel es vorher. Bis zur Abreise kann er umentscheiden.
+4. **Mitfahren im Auto** bei einem Partner, oder selbst jemanden mitnehmen, ist eine eigene Zeile, das rechnet das Spiel schon.
+5. **Alle anderen** entscheiden weiter selbst wie bisher.
+6. **Wo noch:** Absuchen, wo der World Mode sonst etwas still für den Spieler entscheidet, das eine echte Wahl wäre (Geld, Zeit, Leute, Risiko). Das sucht seit 23:00 Uhr RED auf dem Zweig `redwm` (Prüfer K1, K2 und 1), hier also nur aufschreiben, was nebenbei auffällt.
+
+**Berührung mit Teil B (WM-LEUTE):** Verschieben, Absagen und Leiterwechsel in `Geruest/Fahrten.cs` gehören WM-LEUTE. S6 ändert dort nichts, sondern hört auf die Meldungen und trägt Wünsche in `BRUECKE.md` ein. Ändert sich durch die Reiseart Abreise oder Ankunft, gilt dieselbe Stelle wie nach einem Umzug (`Fahrten.NachUmzug`, Meldung `ReisetageAnders`).
+
+**Vorher, zwei kleine Fehler im Prototyp:**
+1. `Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe` (Pumori 1964) ist rot: Auf der Seite für den nächsten Tag fehlt bei jemandem das Gesicht.
+2. `Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` ist rot, auch mit den alten Karten. Die Prüfung ruft eine Rechnung auf, die jetzt andere Angaben braucht. Erst nachsehen, ob das Spiel oder die Prüfung falsch ist.
+
+Bericht `spiel/BERICHT_WM_BEHEBEN_D.md`.
