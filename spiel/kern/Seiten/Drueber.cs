@@ -64,7 +64,7 @@ public sealed class StaendeSeite : WerteSeite
         {
             ["staende"] = new JsonArray(Kern.Spielstaende.Select(k =>
             {
-                var a = k.Angaben; bool jetzt = laeuft && k.Kennung == Kern.Standkennung, kind = k.Art == Spielart.Tour && a is { Gebiet.Length: 0, Laeuft: true }, selbst = jetzt && Kern.SpeichertVonSelbst; string berg = a is { Berg.Length: > 0 } ? Kern.Werte.Bergname(a.Gebiet, a.Berg) : "";
+                var a = k.Angaben; bool jetzt = laeuft && k.Kennung == Kern.Standkennung, kind = k.Art == Spielart.Tour && a is { Gebiet.Length: 0, Laeuft: true }, selbst = jetzt && Kern.LaeuftVonSelbst; string berg = a is { Berg.Length: > 0 } ? Kern.Werte.Bergname(a.Gebiet, a.Berg) : "";
                 return (JsonNode?)new JsonObject
                 {
                     ["id"] = k.Kennung, ["art"] = T(k.Art == Spielart.Karriere ? "seite.staende_karriere" : kind ? "seite.staende_kindheit" : a is { Laeuft: false } ? "seite.staende_tour_vorbei" : "seite.staende_tour"), ["name"] = a is { Name.Length: > 0 } ? a.Name : k.Lesbar ? T("seite.staende_ohne_name") : k.Kennung,

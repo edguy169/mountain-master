@@ -23,7 +23,7 @@ public sealed class GanzeKindheit : IDisposable
     private void Pruefe()
     {
         string t = Werte.ToJsonString() + Lehre?.ToJsonString(); foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "karriere_", "entscheiden.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {x} {t[Math.Max(0, t.IndexOf("\"" + x, StringComparison.Ordinal))..][..Math.Min(80, t.Length - Math.Max(0, t.IndexOf("\"" + x, StringComparison.Ordinal)))]}");
-        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
+        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben, " + System.Text.RegularExpressions.Regex.Match(t, ".{0,120}\\{[a-z_]+\\}.{0,40}").Value);
         if (_aus is not null && Hier is Seitennamen.AmBerg or Seitennamen.Kindheit) _aus?.WriteLine($"  [{Hier}] {Werte["titel"]} | {(Hier == Seitennamen.AmBerg ? Werte["leiste"]!["datum"] + " " + Werte["leiste"]!["uhr"] + " " + Werte["leiste"]!["ort"] + " " + Werte["leiste"]!["wetter"] + " | " + Werte["text"] + " " + string.Join(" ", Werte["zitate"]!.AsArray().Select(z => z!["text"])) + " {" + string.Join(", ", Werte["leute"]!.AsArray().Select(l => l!["name"] + " " + l["text"])) + "}" : string.Join(" / ", Werte["text"]!.AsArray().Select(z => z!.GetValue<string>())))}");
     }
     public void Klick(string art, params (string, JsonNode)[] daten) => Klick(Hier, art, daten);

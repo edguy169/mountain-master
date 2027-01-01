@@ -127,7 +127,7 @@ public sealed partial class PersonSeite : Karriereseite
     private JsonObject Alt(Altprofil a, string offen) => new()
     {
         ["id"] = a.Name, ["ich"] = false, ["name"] = a.Name, ["stern"] = true, ["unter"] = T(P + "unter_tot", ("jahre", Lebensjahre(a.Geboren, a.Gestorben)), ("ort", Ort(a.Heimat)), ("land", a.Land.Length > 0 && Bezeichnungen.Laender.TryGetValue(a.Land, out var l) ? T(l) : "")),
-        ["werte"] = Liste(new[] { Paar(T(P + "lebenswerk"), F.Zahl(a.Lebenswerk)), Paar(T(P + "tod"), Satz(a.Tod)) }), ["gesicht"] = new JsonObject(), ["anfang"] = a.Name[..1], ["reiter"] = Reiterliste(new[] { "profil", "geschichte" }, offen, null),
+        ["werte"] = Liste(new[] { Paar(T(P + "lebenswerk"), F.Zahl(a.Lebenswerk)), Paar(T(P + "tod"), Satz(a.Tod)) }), ["gesicht"] = Altgesicht(a), ["anfang"] = a.Name[..1], ["reiter"] = Reiterliste(new[] { "profil", "geschichte" }, offen, null),
     };
     /// <summary>Woran, wo und wann er starb, so wie es die Leute wissen (P308).</summary>
     private string Tod(Mensch p)

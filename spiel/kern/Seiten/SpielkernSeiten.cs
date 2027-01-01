@@ -150,7 +150,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Load: Bei einem einzigen Spielstand lädt er gleich, sonst kommt die Liste. Gibt die Seite, die dann zu sehen ist, oder nichts, wenn es nicht ging (FIX-13, Fund 88).
     /// </summary>
-    internal string? LadeVonHand() => Spielstaende is { Count: 1 } l && !(l[0].Kennung == Standkennung && SpeichertVonSelbst) ? LadeVonHand(l[0].Kennung) : Spielstaende.Count > 0 ? Seitennamen.Staende : null;
+    internal string? LadeVonHand() => Spielstaende is { Count: 1 } l && !(l[0].Kennung == Standkennung && LaeuftVonSelbst) ? LadeVonHand(l[0].Kennung) : Spielstaende.Count > 0 ? Seitennamen.Staende : null;
     /// <summary>Einen bestimmten laden. Ist es der laufende und nicht alles gespeichert, fragt das Spiel vorher.</summary>
     internal string? LadeVonHand(string kennung, bool gefragt = false)
     {
