@@ -1,0 +1,141 @@
+# RED Prototyp, Prüfer 9, Oberfläche
+
+**Stand: Zwischenbericht vom 1. Januar 2027. Noch nicht abgegeben, die Listen fehlen noch.**
+
+## Das Wichtigste in einfachen Worten
+
+1. Nach einem Unglück fehlen in zwei Zeilen von „Was danach geschah“ die Namen. Da steht nur „ging mit anderen los, um dich zu suchen.“
+2. Bei mehreren Zielen sieht man im Bericht nur das erste. Dass man schieben kann, sieht man nicht. Der eigene Tod beim letzten Ziel steht so außer Sicht, und das Bild daneben zeigt einen anderen Berg.
+3. Der Todestag kann einen Tag zu früh im Bericht stehen.
+4. In der Not liest man „Nur du bist da“ und gleich dahinter, dass andere bei dir sind.
+5. Lehnen viele Leute ab, steht alles als riesige Überschrift in einem Fenster.
+6. Zwei Leute mit gleichem Vornamen kann man nicht unterscheiden.
+7. Kästen und Listen sind oft abgeschnitten, ohne Zeichen, dass es weitergeht.
+8. Das deutsche Spiel ist halb englisch. Das ist so geplant, sieht aber wie ein Fehler aus.
+
+Gespielt wurde unter Linux mit dem echten Spielkern und der echten Oberfläche, alles über die Knöpfe. Am Spiel wurde nichts geändert. Bauen ging mit 0 Warnungen und 0 Fehlern.
+
+## Fünf Aufgaben als Neuling
+
+Siehe [aufgaben.md](redproto9/aufgaben.md).
+
+## Funde
+
+Schwere A heißt Absturz, kaputter Spielstand oder klar falsches Ergebnis. B heißt etwas fehlt, geht nicht oder der Spieler wird übergangen. C heißt klein.
+„Startzahl“ ist die Zahl, mit der man dasselbe Spiel noch einmal bekommt. Der Name dahinter ist der Lauf in [spieler.py](redproto9/spieler.py).
+
+### 1. Namen fehlen in „Was danach geschah“ (B)
+Startzahl 12 (exp_everest_de), Expedition zum Everest, später Notfall am Nuptse.
+Erwartet war, wer gesucht und wer gefunden hat. Zu sehen ist „ging mit anderen los, um dich zu suchen.“ und „hat dich gefunden, als du noch gelebt hast.“
+Ursache in `kern/Notfall/Nachspiel.cs`. Der Name wird nur unter Leuten gesucht, die nicht zur eigenen Gruppe gehörten. Sucht ein eigener Partner, bleibt er leer.
+Wo noch: alle Sätze mit Namen an dieser Stelle (gefunden, tot gefunden).
+Vorschlag: den Namen auch für eigene Partner einsetzen.
+
+![](redproto9/bilder/F01_F02_danach.jpg)
+
+### 2. „Was danach geschah“ ist nicht der Reihe nach (C)
+Derselbe Lauf. Oben steht der 20. August, darunter der 26. und 27. Juli.
+Ursache in derselben Datei. Die erste Zeile wird immer oben eingefügt, egal von wann sie ist.
+Bild siehe Fund 1.
+
+### 3. Bericht mit mehreren Zielen zeigt nur das erste (B)
+Startzahl 3 (tour_nose_de) und 12 (exp_everest_de).
+Zu sehen ist Ziel 1 und darunter nichts, was auf mehr hinweist. Der Kasten zeigt 600 von 1756 Bildpunkten. Bild und Unterschrift links gehören zum letzten Berg.
+Vorschlag: oben eine Zeile je Ziel mit Ausgang, und das Bild passend zum gewählten Ziel.
+
+![](redproto9/bilder/F03_bericht_ziele.jpg)
+
+### 4. Todestag im Bericht einen Tag zu früh (B)
+Startzahl 5 (tour_eiger_de). Am 8. März gegen 23 Uhr lebt die Figur noch. Am 9. März ist sie tot. Im Bericht steht „8. März, 0 Uhr“.
+Ursache in `kern/Seiten/Formate.cs` (Todeshergang). Die Uhrzeit wird auf volle Stunden gerundet. Aus kurz vor Mitternacht wird 0 Uhr, der Tag bleibt der alte.
+Wo noch: jede Stelle, die so rundet, zum Beispiel `SpielwerteAbenteuer.cs` (nur gelesen, Verdacht).
+
+![](redproto9/bilder/F04_a_tot_am_9.jpg)
+![](redproto9/bilder/F04_b_bericht.jpg)
+
+### 5. „Nur du“ und trotzdem sind andere da (B)
+Startzahl 12 (exp_everest_de). Im selben Absatz steht auf Englisch, dass niemand kommt und nur du da bist, und auf Deutsch „Mitsuo und andere sind bei dir.“
+Vorschlag: den Satz über das Alleinsein nur zeigen, wenn wirklich niemand da ist.
+
+![](redproto9/bilder/F05_nur_du.jpg)
+
+### 6. „Ihr seid noch da“, obwohl man allein ist (C)
+Startzahl 12 (exp_everest_de). Der Satz steht in `texte/de.json` nur in der Mehrzahl.
+
+![](redproto9/bilder/F06_ihr_allein.jpg)
+
+### 7. Zwölf Absagen als eine riesige Überschrift (B)
+Startzahl 12 (exp_everest_de). Das Fenster besteht fast nur aus fetter großer Schrift, immer derselbe Satz je Person.
+Vorschlag: kurze Überschrift, darunter je Grund eine Zeile mit den Namen.
+
+![](redproto9/bilder/F07_frage.jpg)
+
+### 8. Gleiche Vornamen sind nicht unterscheidbar (B)
+Startzahl 12 (exp_everest_de). Im Fenster aus Fund 7 heißt es „Krzysztof sagt“ und „Krzysztof kommt nicht mit“. Gestartet wird „ohne Krzysztof“, danach ist ein Krzysztof dabei. Es sind zwei verschiedene Leute.
+Vorschlag: bei Gleichheit den Nachnamen mit nennen.
+
+![](redproto9/bilder/F08_zwei_krzysztof.jpg)
+
+### 9. Tour startet, obwohl niemand vorsteigen kann (B)
+Startzahl 6 (tour_allein). Beim Packen steht „Ready for the camps“. Gleich nach dem Start heißt es, so komme man nicht weiter, Eisklettern 3 sei nötig und der Beste habe 2.
+Vorschlag: das schon vor dem Start sagen.
+
+![](redproto9/bilder/F09_a_packen.jpg)
+![](redproto9/bilder/F09_b_geht_nicht.jpg)
+
+### 10. Lagerhöhen verschieden (C)
+Startzahl 6 (tour_allein). Beim Packen Lager 1 auf 10.531 ft und Lager 2 auf 11.483 ft, im Höhenbild 10.484 ft und 11.505 ft. Bilder siehe Fund 9.
+
+### 11. Nach dem Umstellen bleibt der Bericht halb englisch (B)
+Neuling, Aufgabe 5, Startzahl 7. Nach dem Wechsel auf Deutsch und Fuß steht „Bericht“ als Überschrift, die Zeilen bleiben englisch, der höchste Punkt bleibt in Metern. Im Bild daneben stehen Fuß.
+
+![](redproto9/bilder/F11_bericht_englisch.jpg)
+
+### 12. Deutsches Spiel ist halb englisch (Absicht, sieht wie Fehler aus, B)
+Geschichten, Sätze der Partner, Tagebuch und „Heute“ sind englisch, teils mitten im deutschen Absatz. Laut `BERICHT_PENDELN.md` und `BERICHT_S5T.md` kommt Deutsch erst später.
+Bild siehe Fund 5.
+
+### 13. Abgeschnittene Kästen ohne Zeichen zum Schieben (C)
+Zum Beispiel „Wo und wann“. „Bescheid gesagt“ ist halb weg, darunter liegen weitere Zeilen. Dasselbe bei Routenliste, Rucksäcken, Bericht, Tagebuch und Team.
+
+![](redproto9/bilder/F13_rollkasten.jpg)
+
+### 14. „Was jetzt?“ drückt den Rest zusammen (C, bei 12 Leuten B)
+Das Höhenbild wird winzig und unlesbar. Bei 12 Leuten ist der Teamkasten nach der Rückkehr leer. Bei 3 Leuten ist der dritte abgeschnitten.
+
+![](redproto9/bilder/F14_profil_klein.jpg)
+![](redproto9/bilder/F14_b_team_leer.jpg)
+
+### 15. Wetterwörter kleben aneinander (C)
+„wechselhaftwechselhaft“. Außerdem läuft der Routenname über die Gipfelbeschriftung.
+
+![](redproto9/bilder/F15_wetterwoerter.jpg)
+
+### 16. Beschriftung links abgeschnitten (C)
+Im Höhenbild steht „tufer des Nuptse-Gletschers“.
+
+![](redproto9/bilder/F16_profil_abgeschnitten.jpg)
+
+### 17. „Blass heißt unsicher“ rechts abgeschnitten (C)
+Im Bericht, auf jeder Karte links unten. Bild siehe Fund 1.
+
+### 18. „Undo“ tut nichts (C)
+Neuling, Aufgabe 3. Der Knopf sieht benutzbar aus. Solange man selbst keinen Punkt gesetzt hat, passiert nichts.
+
+![](redproto9/bilder/F18_undo.jpg)
+
+### 19. Namen im Team werden zu „Krzys...“ (C)
+Steht ein langer Zustand daneben, wird der Name gekürzt, manchmal bis auf zwei Buchstaben.
+
+![](redproto9/bilder/F19_name_gekuerzt.jpg)
+
+### 20. „Damit fühle ich mich wohl.“ unter fast jeder Antwort (C)
+Auch unter „Rufen und Zeichen geben“ im Notfall. Bild siehe Fund 5.
+
+## Noch offen
+
+Die acht Listen, Rettung und Suche mit erzwungenen Fällen, Umplanen, Laden mit Rückfrage, Ansehen ändert nichts, Doppelklick, andere Bildschirmgrößen, Kindheit und Abenteuer, Abgleich mit den alten Funden.
+
+## Nur unter Windows zu sehen
+
+Das echte Fenster, Größe ändern, Skalierung von Windows und der Knopf „Ordner der Spielstände öffnen“.
