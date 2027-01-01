@@ -202,6 +202,11 @@ GeldMedien.cs|grenze35|123
 GeldBeruf.cs|grenze35|188 234
 GeldKonto.cs|grenze35|95 126
 GeldHaushalt.cs|grenze35|318 359
+GeldGeber.cs|grenze36|169 384 411 414
+GeldFahrt.cs|grenze36|68 134 148 218
+GeldEreignisse.cs|grenze36|26 63 88 102
+GeldStiftung.cs|grenze36|122 133
+Leiter.cs|grenze36|32 33 62
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
