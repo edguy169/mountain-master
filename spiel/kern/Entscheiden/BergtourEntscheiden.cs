@@ -293,7 +293,7 @@ public sealed partial class Bergtour
     {
         if (Regie is { } re && re.HilftHinueber(g)) { RegieHinueber(g); return; }
         if (++g.OhneFortschritt > 40) { if (Rettung is null) g.Stand = Gruppenstand.SitztFest; else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
-        if (g.Beben is { } beben) { if (FragtSpieler(leute)) { if (lage != Lagenart.Not) lage = Lagenart.Beben; } else { g.Beben = null; if (!g.Abwaerts && BrichtNachBebenAb(g, beben)) { Verlauf.NachBebenHeim = true; KehreUm(g); return; } } }
+        if (g.Beben is { } beben) { if (FragtSpieler(leute)) { if (lage != Lagenart.Not) lage = Lagenart.Beben; } else { g.Beben = null; if (!g.Abwaerts && BrichtNachBebenAb(g, beben)) { Verlauf.NachBebenHeim = true; KehreUm(g, "beben"); return; } } }
         if (FragtSpieler(leute)) V.Vergiss();          // was der Spieler zu sehen bekommt, hängt nicht daran, wer vorher schon gefragt hat, sonst stünde nach dem Laden etwas anderes da
         var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (Regie?.Entscheidet(g, lage, b.Wahlen.Select(w => w.Was).ToArray()) is int wie) { if (wie < 0) RegieHinueber(g); else Fuehre(g, b, wie); return; }
@@ -377,7 +377,7 @@ public sealed partial class Bergtour
         {
             var l = b.Leute[i]; bool selbst = l.Spieler && FragtSpieler(b.Leute); if (g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, l)) continue;
             if (Leiten.HaeltAbsprache(b.Personen[i], g.Leiter, l.Ziel, bis, RivaleDa(g), g.Leiter is { } le && b.Personen[i].Sympathie(le) >= 58)) b.Vorab[i] = um;          // der Spieler bekommt es als Rat (FIX-13, Fund 48)
-            else if (!selbst) Melde(g, "berg.umkehrzeit_gebrochen", new[] { l.Nummer }, new object[] { (g.Umkehrzeit ?? g.Jetzt).TimeOfDay.TotalHours });
+            else if (!selbst) Melde(g, "berg.umkehrzeit_gebrochen", new[] { l.Nummer }, new object[] { (g.Umkehrzeit ?? g.Jetzt).TimeOfDay.TotalHours }).Mit(("minuten", g.Umkehrzeit is { } uz && g.Jetzt > uz ? (int)(g.Jetzt - uz).TotalMinutes : null), ("stunden", Math.Max(1, (int)Math.Round(bis))));
         }
     }
 
@@ -402,10 +402,10 @@ public sealed partial class Bergtour
         if (sp is { } selbst && FragtNach(g, b, e, mit, ps, ms, gr, selbst, fuehrer, wissen)) return;
         for (int k = 0; k < mit.Length; k++)
         {
-            int wer = ps[k].Nummer; if (e.Wuensche[k].Art == Wunschart.MitBedenken) Melde(g, "berg.wird_zu_heiss", new[] { wer });
-            if (e.Haltungen[k] == Haltung.Murrt) Melde(g, "berg.murrt", new[] { wer }); else if (e.Haltungen[k] == Haltung.Widerspricht) Melde(g, "berg.widerspricht", new[] { wer }); else if (e.Haltungen[k] == Haltung.WeigertSich) Melde(g, "berg.weigert_sich", new[] { wer });
+            int wer = ps[k].Nummer; var warum = (("grund", (object?)Sorge(ps[k], e.Plan < ms[k].Count ? ms[k][e.Plan] : ms[k][0], ps)), ("was", (object?)ms[k][Math.Min(e.Plan, ms[k].Count - 1)].Art)); if (e.Wuensche[k].Art == Wunschart.MitBedenken) Melde(g, "berg.wird_zu_heiss", new[] { wer }).Mit(warum.Item1, warum.Item2);
+            if (e.Haltungen[k] == Haltung.Murrt) Melde(g, "berg.murrt", new[] { wer }).Mit(warum.Item1, warum.Item2); else if (e.Haltungen[k] == Haltung.Widerspricht) Melde(g, "berg.widerspricht", new[] { wer }).Mit(warum.Item1, warum.Item2); else if (e.Haltungen[k] == Haltung.WeigertSich) Melde(g, "berg.weigert_sich", new[] { wer }).Mit(warum.Item1, warum.Item2);
         }
-        if (e.Umgestimmt && fuehrer is not null) for (int k = 0; k < mit.Length; k++) if (e.Wuensche[k].Nr == e.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { fuehrer.Nummer, ps[k].Nummer }); break; }
+        if (e.Umgestimmt && fuehrer is not null) for (int k = 0; k < mit.Length; k++) if (e.Wuensche[k].Nr == e.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { fuehrer.Nummer, ps[k].Nummer }).Mit(("was", ms[k][e.Plan].Art)); break; }
         // P94: Weitergehen oder umkehren. ANNAHME: Nur wenn sie sich darüber nicht einig sind
         if (!g.Abwaerts && SchwererTag is not null && Enumerable.Range(0, mit.Length).Select(k => ms[k][e.Wuensche[k].Nr].ZumZiel).Distinct().Count() > 1) SchwererTag(g, Tourlage.WeiterOderUmkehren);
         // Wer wegen eines Hangs vor ihnen nicht weiterwollte, hat gewarnt, falls doch gegangen wird (LAWINEN L5 Punkt 8)
@@ -425,11 +425,11 @@ public sealed partial class Bergtour
         if (ErstEinenAnderenWeg && art == Entscheidung.Trennung.AlleKehrenUm && !g.Abwaerts && FuerAlle(ps, ms, gr, e, fuehrer, g.Auftrag) is int gemeinsam) (art, plan) = (Entscheidung.Trennung.AlleZusammen, gemeinsam);
         switch (art)
         {
-            case Entscheidung.Trennung.AlleKehrenUm: WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[plan >= 0 && plan < b.Wahlen.Count ? plan : 0].Was == Was.Umkehren; Fuehre(g, b, b.Wahlen.FindIndex(x => x.Was == Was.Umkehren) is var u and >= 0 ? u : plan); break;
+            case Entscheidung.Trennung.AlleKehrenUm: WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[plan >= 0 && plan < b.Wahlen.Count ? plan : 0].Was == Was.Umkehren; Fuehre(g, b, b.Wahlen.FindIndex(x => x.Was == Was.Umkehren) is var u and >= 0 ? u : plan, "weigerung"); break;
             case Entscheidung.Trennung.Teilen:
                 Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer }); Melde(g, "berg.treffpunkt");
                 var runter = Spalte(g, zurueck.Select(k => b.Leute[mit[k]]).Concat(b.Leute.Where((_, i) => !mit.Contains(i))).ToArray());
-                if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
+                if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter, Umkehrwort(b, ps[zurueck[0]], ms[zurueck[0]], ps)); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
             default: Fuehre(g, b, spieler is null ? Eilig(b, plan, ps, ms, gr) : plan); break;
         }
     }
@@ -470,10 +470,10 @@ public sealed partial class Bergtour
     private void Trenne(Uneinigkeit u, bool trennen)
     {
         var (g, b) = (u.G, u.B); LetzterBeschluss = null;
-        if (!trennen) { WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[u.Ihrer].Was == Was.Umkehren; Fuehre(g, b, u.Ihrer); return; }
+        if (!trennen) { WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[u.Ihrer].Was == Was.Umkehren; Fuehre(g, b, u.Ihrer, "weigerung"); return; }
         Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer }); Melde(g, "berg.treffpunkt");
         var sie = Spalte(g, u.Andere.ToArray());
-        if (!u.Sicher) foreach (var l in u.Andere.Where(l => l.Lebt)) { Melde(g, "berg.zurueckgelassen", new[] { u.Ich.Nummer, l.Nummer }); if (Rettung is { } r) { var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(l.Nummer, u.Ich.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(l.Nummer, u.Ich.Nummer, Kern.Notfall.Berganlassart.Zurueckgelassen)); } Erlebe(g, u.Ich, Erlebnis.Zurueckgelassen, 0, l); }
+        if (!u.Sicher) foreach (var l in u.Andere.Where(l => l.Lebt)) { Melde(g, "berg.zurueckgelassen", new[] { u.Ich.Nummer, l.Nummer }).Mit(("hoffnung", true), ("lebt", true)); if (Rettung is { } r) { var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(l.Nummer, u.Ich.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(l.Nummer, u.Ich.Nummer, Kern.Notfall.Berganlassart.Zurueckgelassen)); } Erlebe(g, u.Ich, Erlebnis.Zurueckgelassen, 0, l); }
         Fuehre(sie, b, u.Ihrer); Fuehre(g, b, u.Seine);
     }
 
@@ -560,28 +560,28 @@ public sealed partial class Bergtour
         g.Weg = g.Auf.Hinunter(g.Auf.Stellen.Count - 1 - g.Stelle); g.PlanZurueck = null; g.PlanZurueck = PlanHinunter(g, g.Weg, g.Gut); g.Seile.Clear();
     }
 
-    private void KehreUm(Berggruppe g)
+    private void KehreUm(Berggruppe g, string? grund = null)
     {
-        Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }); int an = g.Auf.Stellen.Count - g.Stelle;
+        Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }).Mit(("grund", grund), ("meter_weiter", (double)_g.Z[g.Auf.Stellen[^1].FeldBis] - _g.Z[g.Feld])); int an = g.Auf.Stellen.Count - g.Stelle;
         g.Weg = Rueckzug(g); g.Stelle = an; g.Abwaerts = true; g.Umgekehrt = true; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.OhneFortschritt = 0; g.Verirrt = g.VerirrtGemerkt = false;      // zurück geht es auf der eigenen Spur
     }
 
     /// <summary>Sie tun, was beschlossen ist.</summary>
-    private void Fuehre(Berggruppe g, Lagebild b, int nr)
+    private void Fuehre(Berggruppe g, Lagebild b, int nr, string? grund = null)
     {
         var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; if (g.Beben is not null && w.Was == Was.Umkehren) Verlauf.NachBebenHeim = true; g.Beben = null; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
         if (w.Was is Was.Weiter or Was.Schnell or Was.Haken or Was.Abstieg && g.Technik != w.Technik) foreach (var s in g.Seile) s.Fehlversuche = 0;
         switch (w.Was)
         {
-            case Was.Umkehren: KehreUm(g); break;
+            case Was.Umkehren: KehreUm(g, grund ?? Umkehrwort(b)); break;
             case Was.Umweg when g.Abwaerts:
-                g.Angesagt ??= g.Linie.ToArray(); g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg"); break;
+                g.Angesagt ??= g.Linie.ToArray(); g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg").Mit(("weg", Linienkennung(g.Ab)), ("grund", Umkehrwort(b))); break;
             case Was.Umweg:
-                Melde(g, "berg.umweg", new[] { leute[0].Nummer }); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
+                Melde(g, "berg.umweg", new[] { leute[0].Nummer }).Mit(("grund", Umkehrwort(b)), ("weg", Linienkennung(w.Neu!.Value.Weg))); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
             case Was.Suchen:
                 Arbeiten(g, leute, 1, Um(g.Feld, g.Jetzt)); leute = leute.Where(l => l.Lebt).ToList(); if (leute.Count == 0) { Vor(g, 1); break; }
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);
-                if (_w.Random() < findet) { g.Verirrt = g.VerirrtGemerkt = false; Melde(g, "berg.weg_gefunden", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer }); } else { g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; } break;
+                if (_w.Random() < findet) { g.Verirrt = g.VerirrtGemerkt = false; Melde(g, "berg.weg_gefunden", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer }).Mit(("stunden", Irrzeit(g))); } else { g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; } break;
             case Was.Flasche: foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft) Flasche(g, l); g.Technik = Technik.Ueblich; Gehe(g, leute); break;
             case Was.Weiterarbeiten:
                 Arbeiten(g, leute, w.Stunden, Um(g.Feld, g.Jetzt)); Vor(g, w.Stunden); g.Mehrarbeit = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.GefragtAn = -1; break;
@@ -595,7 +595,7 @@ public sealed partial class Bergtour
                 g.Technik = Technik.Ueblich; if (w.Was == Was.Biwak) Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) });
                 Ruhe(g, w.Stunden, w.Was != Was.Pause); g.NeuEntscheiden = true; g.Anlass = g.WeissVerirrt ? Lagenart.Verirrt : g.Abwaerts ? Lagenart.Abstieg : w.Was == Was.Pause ? Lagenart.Koerper : Lagenart.Wetter; if (w.Was != Was.Pause) SetzeUmkehrzeit(g); break;
             default:
-                if (w.Was == Was.Haken && g.Frei) { Melde(g, "berg.umgestellt_auf_haken", new[] { leute[0].Nummer }); g.Hochgezogen = true; g.PlanAuf = null; Plane(g, g.Gut); }          // ab jetzt planen sie mit Haken
+                if (w.Was == Was.Haken && g.Frei) { Melde(g, "berg.umgestellt_auf_haken", new[] { leute[0].Nummer }).Mit(("grund", Felsgrund(g, g.Naechste)), ("versuch", g.Seile.Count == 0 ? null : g.Seile.Max(s => s.Fehlversuche) is > 0 and var fv ? fv : null), ("wert", g.Naechste.Wert)); g.Hochgezogen = true; g.PlanAuf = null; Plane(g, g.Gut); }          // ab jetzt planen sie mit Haken
                 g.Technik = w.Technik; Gehe(g, leute); break;
         }
     }

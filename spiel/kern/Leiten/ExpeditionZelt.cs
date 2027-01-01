@@ -35,12 +35,12 @@ public sealed partial class Expedition
     private void MitDemZelt(List<Expeditionsteilnehmer> t, int von, int bis)
     {
         double last = Zeltlast(t, von, bis); var oben = Gang(t, von, bis, last, false); if (oben.Count == 0) return; Trage(von, bis, oben.Count); foreach (var x in oben) x.Wo = bis;
-        Melde("berg.lager_steht", An(15), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben));
+        Melde("berg.lager_steht", An(15), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben)).Mit(("hoehe_lager", Lager[bis].Hoehe), ("zelt_mitgenommen", true), ("letztes", bis == Letztes));
     }
     private void Trage(int von, int bis, int leute)
     {
         var a = Lager[von]; var b = Lager[bis]; double m = von > Fest ? a.MaterialKg : Math.Min(a.MaterialKg, leute * P.Lager.Regeln.SchlafplatzKg), r = von > Fest ? a.Rationen : Math.Min(a.Rationen, leute * Obentage(Letztes - Math.Max(Fest, von)));
-        a.MaterialKg -= m; a.Rationen -= r; b.MaterialKg += m; b.Rationen += r; if (bis > Fest) { b.Steht = true; b.Weg = 1; } if (von > Fest && Da.All(x => x.Wo != von || x.Heute is Tagwerk.ZumLager or Tagwerk.Hinunter)) { b.Flaschen += a.Flaschen; a.Flaschen = 0; a.Steht = false; a.Weg = 0; }
+        a.MaterialKg -= m; a.Rationen -= r; b.MaterialKg += m; b.Rationen += r; if (bis > Fest) { b.Steht = true; b.Weg = 1; } if (von > Fest && Da.All(x => x.Wo != von || x.Heute is Tagwerk.ZumLager or Tagwerk.Hinunter)) { b.Flaschen += a.Flaschen; a.Flaschen = 0; a.Steht = false; a.Weg = 0; Melde("berg.zelt_versetzt", 9, von, werte: new[] { Ort(bis) }).Mit(("richtung", bis > von ? "auf" : "ab"), ("zu_lager", bis), ("leute", leute)); }
     }
     private double _gipfelweg;
     /// <summary>
@@ -59,7 +59,7 @@ public sealed partial class Expedition
         // Zwischen den Tagen schlafen sie oben und holen wieder auf, je höher, desto weniger (EICHEN-F, vorher ohne Nacht gerechnet, darum fingen sie am Manaslu gar nicht an)
         if (t.Any(x => { double tag = teil * (Kraft(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17, .5, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.Ab(tempo), 0, b, x.M.Koerper.Flasche)), nacht = K.NachtBringt(x.M.Koerper, 8, new Rastplatz(Platzart.Zelt), Berg.Luft(HoeheVon(Letztes), Heute, 22), x.M.Koerper.Flasche); return x.M.Koerper.Energie - tage * tag + (tage - 1) * Math.Min(tag, nacht) < Basislager.BleibtUebrig; })) return false;
         foreach (var x in t.ToArray()) { Geht(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17 * teil, uhr, .5, b); if (x.M.Lebt) Geht(x, Letztes + 1, Letztes, b.Ab(tempo) * teil, uhr + 4, 0, b); Trifft(x, b, Letztes, uhr + 3, t, teil); }
-        _gipfelweg += t.Count >= P.Aufbau.Vorne ? 1 : .6; if (_gipfelweg >= GipfelseilTage(b)) { Berg.SeileZumGipfel(true); Melde("berg.auftrag_erledigt", 15, Letztes, new[] { t[0].Nummer }); } return true;
+        _gipfelweg += t.Count >= P.Aufbau.Vorne ? 1 : .6; if (_gipfelweg >= GipfelseilTage(b)) { Berg.SeileZumGipfel(true); Melde("berg.auftrag_erledigt", 15, Letztes, new[] { t[0].Nummer }).Mit(("arbeit", "gipfelseile")); } return true;
     }
     /// <summary>Über dem letzten Lager kommen Seile nur an die steilen Stellen, nicht über den ganzen Weg (EICHEN-D).</summary>
     private double GipfelseilTage(Etappenblick b) => P.Aufbau.Wegtage(b with { Stunden = b.Stunden * Math.Clamp(b.Steil, 0, 1) });

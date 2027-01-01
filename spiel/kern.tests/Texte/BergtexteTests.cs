@@ -35,15 +35,18 @@ public static class BergtexteTests
     private static void Leer(IEnumerable<string> fehler, string was) { var l = fehler.Take(12).ToList(); Ist.Wahr(l.Count == 0, was + ": " + string.Join(" / ", l)); }
     private static IEnumerable<string?> Personen(Eintrag e) => e.Person.Length == 0 ? new string?[] { null } : e.Person;
 
+    /// <summary>Den Text dazu schreibt TEXTE noch, bis dahin erzählt das Spiel davon nichts (TEXTWERTE Punkt 10).</summary>
+    private static bool Offen(Eintrag e) => Bergereignisse.NochOhneText.Contains(e.Kennung) && Berg.Fassungen(e.Kennung).Count == 0;
+
     // ---- Fehlende Texte ------------------------------------------------------------------------------------------------
 
     [Pruefung]
     public static void Jedes_Ereignis_am_Berg_steht_in_der_Liste_und_hat_Texte()
     {
         Ist.Wahr(K.Value.Bericht.Ok && !K.Value.Bericht.Meldungen.Any(m => m.Datei.Contains("berg.")), "berg.en.json ist ohne Meldung geladen: " + K.Value.Bericht + " " + string.Join("; ", K.Value.Bericht.Meldungen.Where(m => m.Datei.Contains("berg.")).Take(5)));
-        Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus Bergereignis.cs ohne Text");
+        Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => Berg.Fassungen(k).Count == 0 && !Bergereignisse.NochOhneText.Contains(k)), "Ereignisse aus Bergereignis.cs ohne Text");
         Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => !L.Value.ContainsKey(k)), "Ereignisse aus Bergereignis.cs, die in daten/ereignisliste.json fehlen");
-        Leer(L.Value.Keys.Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus daten/ereignisliste.json ohne Text");
+        Leer(L.Value.Keys.Where(k => Berg.Fassungen(k).Count == 0 && !Bergereignisse.NochOhneText.Contains(k)), "Ereignisse aus daten/ereignisliste.json ohne Text");
         Leer(Berg.Kennungen.Where(k => !L.Value.ContainsKey(k)), "Texte zu Ereignissen, die nicht in der Liste stehen");
         Leer(Berg.Kennungen.Where(k => !Regex.IsMatch(k, @"^berg\.[a-z][a-z_]*$")), "Kennungen mit falscher Form");
     }
@@ -70,7 +73,7 @@ public static class BergtexteTests
             foreach (string? p in Personen(e))
             {
                 int n = Berg.Fassungen(e.Kennung).Count(f => f.Person is null || p is null || f.Person == p);
-                if (n < (e.Haeufig ? 8 : 3)) fehler.Add($"{e.Kennung} {p} hat nur {n}");
+                if (n < (e.Haeufig ? 8 : 3) && !Offen(e)) fehler.Add($"{e.Kennung} {p} hat nur {n}");
             }
         Leer(fehler, "Zu wenig Fassungen");
     }
@@ -85,7 +88,7 @@ public static class BergtexteTests
         var wetter = new[] { "klar", "trueb", "wind", "sturm", "schneefall", "regen", "nebel", "gewitter" };
         var zeiten = new[] { "nacht", "frueh", "morgen", "mittag", "nachmittag", "abend" };
         var fehler = new SortedSet<string>();
-        foreach (var e in L.Value.Values)
+        foreach (var e in L.Value.Values.Where(e => !Offen(e)))
             foreach (string? p in Personen(e))
                 foreach (string g in Bausteine())
                     foreach (string w in wetter)
@@ -175,6 +178,14 @@ public static class BergtexteTests
 
     // ---- Platzhalter, Bedingungen, Sätze -------------------------------------------------------------------------------
 
+    /// <summary>Darf diese Lücke in einem Satz stehen? null heißt ja, sonst steht da, was falsch ist. Ob der Wert jedes Mal da ist, prüft das Spiel selbst, sonst passt die Fassung nicht.</summary>
+    private static string? Bekannt(string luecke, Eintrag e)
+    {
+        string n = char.ToLowerInvariant(luecke[0]) + luecke[1..]; if (Kern.Szenen.Ortswendungen.Ist(n)) return null;
+        if (Kern.Szenen.Fuerwort.Ist(n)) return Kern.Szenen.Fuerwort.Von(n) is var von && (von is "wer" or "wen" ? e.Leute.Contains(von) : Bergangaben.Namen.TryGetValue(von, out var wer) && wer.Art == Angabeart.Person) ? null : "meint niemanden";
+        if (!Bergangaben.Namen.TryGetValue(n, out var was)) return "kennt das Spiel nicht"; return was.Art != Angabeart.Wort || n is "seite" or "gegenueber_richtung" ? null : "ist nur ein Wort zum Aussuchen und kann nicht im Satz stehen";
+    }
+
     [Pruefung]
     public static void Alle_Platzhalter_sind_bekannt()
     {
@@ -184,7 +195,7 @@ public static class BergtexteTests
             if (!L.Value.TryGetValue(k, out var e)) continue;
             foreach (string p in Luecke.Matches(text).Select(m => m.Groups[1].Value))
             {
-                if (!e.Leute.Contains(p) && !e.Werte.Contains(p)) fehler.Add($"{f.Schluessel} {{{p}}} liefert das Ereignis nicht");
+                if (!e.Leute.Contains(p) && !e.Werte.Contains(p)) { if (Bekannt(p, e) is { } warum) fehler.Add($"{f.Schluessel} {{{p}}} {warum}"); }
                 else if (p == "wer" && f.Person == "du" || p == "wen" && f.Person == "dich") fehler.Add($"{f.Schluessel} {{{p}}} wäre der Spieler selbst");
                 else if (p == "wer" && f.Person is null) fehler.Add($"{f.Schluessel} {{{p}}} ohne Angabe, für wen der Satz ist");
             }
@@ -209,9 +220,13 @@ public static class BergtexteTests
         };
         Leer(Bergtexte.Bedingungen.Where(w => !b.TryGetProperty(w, out _)), "Bedingungen, die in daten/ereignisliste.json nicht erklärt sind");
         var fehler = new List<string>();
+        var gemerkt = Alle().Select(x => x.F.Merkt).OfType<string>().ToHashSet();
         foreach (var (_, f, _) in Alle())
         {
             foreach (var (was, werte) in f.Worte) foreach (string w in werte) if (!erlaubt[was].Contains(w)) fehler.Add($"{f.Schluessel} {was} {w}");
+            foreach (var w in f.Wenn) if (!Bergangaben.Namen.TryGetValue(w.Name, out var was)) fehler.Add($"{f.Schluessel} wenn {w.Name}"); else if (w.Da is null && (w.Worte is not null) != (was.Art is Angabeart.Wort or Angabeart.Teil or Angabeart.Zustand or Angabeart.Name)) fehler.Add($"{f.Schluessel} wenn {w.Name} ist {was.Art}");
+            foreach (var v in f.Vorher) if (v.War.StartsWith("berg.", StringComparison.Ordinal) ? !L.Value.ContainsKey(v.War.Split(':')[0]) : !gemerkt.Contains(v.War)) fehler.Add($"{f.Schluessel} vorher {v.War}");
+            if (f.Verlust is { } weg && !Bergtour.Verluste.Contains(weg)) fehler.Add($"{f.Schluessel} verlust {weg}");
             if (f.Person is not (null or "du" or "dich" or "er")) fehler.Add($"{f.Schluessel} Person {f.Person}");
             if (f.JahrAb > int.MinValue && f.JahrAb is < 1964 or > 2020 || f.JahrBis < int.MaxValue && f.JahrBis is < 1963 or > 2019) fehler.Add(f.Schluessel + " Jahr");
             if (f.HoeheAb > int.MinValue && f.HoeheAb is < 1000 or > 8800) fehler.Add(f.Schluessel + " Höhe");

@@ -17,9 +17,11 @@ namespace MountainMaster.Kern.Szenen;
 /// <param name="Gesprochen">Das sagt <paramref name="Wer"/> wörtlich, mit seinem Bild über der Auswahl.</param>
 public sealed record Satz(string Kennung, string Schluessel, DateOnly Tag, double Um, int Feld, int? Wer = null, int? Wen = null, int? Ort = null, double? Uhr = null, string? Linie = null, bool Gesprochen = false)
 {
+    /// <summary>Die Werte, die in diesem Satz stehen. Gespeichert wird nur, was er braucht (TEXTWERTE).</summary>
+    public IReadOnlyDictionary<string, object>? Angaben { get; init; }
     public DateTime Zeit => Tag.ToDateTime(TimeOnly.MinValue).AddHours(Um);
-    internal JsonArray Speichern() => new(Kennung, Schluessel, Tag.DayNumber, Um, Feld, Wer, Wen, Ort, Uhr, Linie, Gesprochen);
-    internal static Satz Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), a[1]!.GetValue<string>(), DateOnly.FromDayNumber(a[2]!.GetValue<int>()), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]?.GetValue<int>(), a[6]?.GetValue<int>(), a[7]?.GetValue<int>(), a[8]?.GetValue<double>(), a[9]?.GetValue<string>(), a[10]!.GetValue<bool>()); }
+    internal JsonArray Speichern() { var a = new JsonArray(Kennung, Schluessel, Tag.DayNumber, Um, Feld, Wer, Wen, Ort, Uhr, Linie, Gesprochen); if (Bergereignis.Speichern(Angaben) is { } w) a.Add(w); return a; }
+    internal static Satz Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), a[1]!.GetValue<string>(), DateOnly.FromDayNumber(a[2]!.GetValue<int>()), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]?.GetValue<int>(), a[6]?.GetValue<int>(), a[7]?.GetValue<int>(), a[8]?.GetValue<double>(), a[9]?.GetValue<string>(), a[10]!.GetValue<bool>()) { Angaben = a.Count > 11 ? Bergereignis.LadenAngaben(a[11]) : null }; }
 }
 
 /// <summary>
@@ -79,6 +81,10 @@ public sealed class Erzaehler
     private readonly Dictionary<int, string[]> _eig = new(); private readonly List<int> _leute = new();
     /// <summary>Der Kletterer des Spielers. Er wird mit "you" angesprochen.</summary>
     public int Spieler { get; }
+    /// <summary>Was auf dieser Tour schon war, auf einer Expedition über alle Etappen hinweg (TEXTWERTE Punkt 4).</summary>
+    public Tourgedaechtnis Gedaechtnis { get; internal set; } = new();
+    /// <summary>Kann dieser kleine Verlust wirklich eintreten: wer und was (TEXTWERTE Punkt 6).</summary>
+    internal Func<int?, string, bool>? KannVerlieren { get; init; }
 
     public Erzaehler(Spielkern kern, Szenenregeln regeln, Bergnamen namen, int spieler, IEnumerable<int> leute)
     {
@@ -97,6 +103,8 @@ public sealed class Erzaehler
     /// <param name="muss">Auch wenn er vor nicht langer Zeit dran war, denn ohne ihn stünde da nichts. Kurz hintereinander kommt trotzdem keiner zweimal.</param>
     public Satz? Finde(Bergereignis e, bool allein, string? richtung, IReadOnlyList<Satz> belegt, bool muss = false, bool gesprochen = false, string? zustand = null, string? unterkunft = null, int? zahl = null)
     {
+        // Für manches gibt es ein genaueres Ereignis, aber noch keinen Text. Bis dahin gilt der Satz von vorher (TEXTWERTE Punkt 10)
+        if (_k.Texte.Berg.Fassungen(e.Kennung).Count == 0 && Bergereignisse.Solange(e) is { } alt) e = alt;
         int? wer = null, wen = null, ort = null; double? uhr = null; string? linie = null, teil = null, ursache = null; var zustaende = new List<string>();
         for (int i = 0; i < e.Art.Leute.Count; i++) if (e.Art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i];
         for (int i = 0; i < e.Art.Werte.Count; i++)
@@ -110,7 +118,7 @@ public sealed class Erzaehler
                 case "verletzung": zustaende.Add(Wort(e.Werte[i])); break;
             }
         if (zustand is not null) zustaende.Add(zustand);
-        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft, Zahl = zahl }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
+        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft, Zahl = zahl, Angaben = e.Angaben, Gedaechtnis = Gedaechtnis, Um = wer, Wann = e.Tag.DayNumber * 24 + e.Uhr, Kann = was => KannVerlieren?.Invoke(wer, was) == true }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
     }
 
     internal Satz? Finde(Bergereignis e, Berglage lage, int? wer, int? wen, int? ort, double? uhr, string? linie, IReadOnlyList<Satz> belegt, bool muss, bool gesprochen)
@@ -127,7 +135,12 @@ public sealed class Erzaehler
             (int, double) w = (alter == int.MaxValue ? 2 : alter >= _r.Wiederholung ? 1 : 0, alter < _r.Wiederholung ? alter : f.Genau + 1.6 * _wurf[(uint)_zahl * 4096L + Streu(f.Schluessel)]);
             if (best is null || w.CompareTo(wert) > 0) (best, wert) = (f, w);
         }
-        return best is null ? null : new Satz(e.Kennung, best.Schluessel, e.Tag, e.Uhr, e.Feld, wer, wen, ort, uhr, linie, best.Gesprochen);
+        return best is null ? null : new Satz(e.Kennung, best.Schluessel, e.Tag, e.Uhr, e.Feld, wer, wen, ort, uhr, linie, best.Gesprochen) { Angaben = Nur(e.Angaben, best) };
+    }
+    /// <summary>Nur die Werte, die in diesem Satz vorkommen. Ein Ort braucht dazu, ob sie dort sind oder darunter.</summary>
+    private static Dictionary<string, object>? Nur(IReadOnlyDictionary<string, object>? a, Bergfassung f)
+    {
+        if (a is null) return null; Dictionary<string, object>? r = null; foreach (string n in f.Luecken) if (a.TryGetValue(n, out var w)) (r ??= new(StringComparer.Ordinal))[n] = w; if (f.MitOrt) foreach (string n in new[] { "ort_hier", "ort_lage" }) if (a.TryGetValue(n, out var w)) (r ??= new(StringComparer.Ordinal))[n] = w; return r;
     }
     private static uint Streu(string s) { uint h = 2166136261; foreach (char c in s) h = unchecked((h ^ c) * 16777619); return h % 4096; }
     private readonly Dictionary<string, bool> _luecke = new(StringComparer.Ordinal);
@@ -138,7 +151,7 @@ public sealed class Erzaehler
     /// <summary>Wann er zuletzt dran war, gezählt in Sätzen, noch nie ist 0.</summary>
     internal int ZuletztDran(string schluessel) => _dran.GetValueOrDefault(schluessel);
     /// <summary>Der Satz wird jetzt gelesen.</summary>
-    public void Gelesen(Satz s) => _dran[s.Schluessel] = ++_zahl;
+    public void Gelesen(Satz s) { _dran[s.Schluessel] = ++_zahl; if (s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel) is { } f) Gedaechtnis.Gelesen(f, s.Wer, s.Tag.DayNumber * 24 + s.Um); }
 
     /// <summary>Ein Wert steht als Schlüssel, als Kürzel oder als Aufzählung im Ereignis. Gebraucht wird das kurze Wort dahinter.</summary>
     internal static string Wort(object w)
@@ -189,12 +202,48 @@ public sealed class Erzaehler
         {
             string wert = m.Groups[1].Value switch
             {
-                "wer" when s.Wer is { } w => Name(w), "wen" when s.Wen is { } w => Name(w), "ort" when s.Ort is { } o => Ortsname(o, englisch), "uhr" => Uhr(s.Uhr ?? s.Um, englisch), "linie" when s.Linie is { } l => Linienname(l, englisch), _ => m.Value,
+                "wer" when s.Wer is { } w => Name(w), "wen" when s.Wen is { } w => Name(w), "ort" when s.Ort is { } o => Ortsname(o, englisch), "uhr" => Uhr(s.Uhr ?? s.Um, englisch), "linie" when s.Linie is { } l => Linienname(l, englisch), var x => Wert(s, x, englisch) ?? m.Value,
             };
             // Am Anfang eines Satzes steht ein großer Buchstabe
             int i = m.Index - 1; while (i >= 0 && (roh[i] == ' ' || roh[i] == '"' || roh[i] == '“')) i--; return (i < 0 || roh[i] is '.' or '!' or '?' or ':') && wert.Length > 0 ? char.ToUpper(wert[0], CultureInfo.InvariantCulture) + wert[1..] : wert;
         }));
     }
+
+    /// <summary>Ein mitgegebener Wert in Worten. null heißt, den gibt es nicht.</summary>
+    private string? Wert(Satz s, string luecke, bool en)
+    {
+        bool gross = char.IsUpper(luecke[0]); string n = Bergtexte.Klein(luecke); string? t = null; var w = _k.Ortswendungen; var g = _k.Gelaende!;
+        if (Fuerwort.Ist(n)) { string von = Fuerwort.Von(n); int? wer = von == "wer" ? s.Wer : von == "wen" ? s.Wen : s.Angaben?.GetValueOrDefault(von) as int?; t = wer is { } p ? Fuerwort.Hole(n, _k.Kartei.Finde(p)?.Frau == true, en) : null; }
+        else if (Ortswendungen.Lueckenwert(n) is { } ort) t = ort.Length == 0 ? Wendung(s, Ortswendungen.Form(n), en) : s.Angaben?.GetValueOrDefault(ort) is int o ? Ortswendung(o, Ortswendungen.Form(n), en) : null;
+        else if (s.Angaben?.GetValueOrDefault(n) is { } x) t = Zahlwort(n, x, en);
+        return t is not null && gross && t.Length > 0 ? char.ToUpper(t[0], CultureInfo.InvariantCulture) + t[1..] : t;
+    }
+    /// <summary>Wo es geschah, so gut es geht: am Ort mit Namen, im Gelände, oder in welcher Höhe.</summary>
+    private string Wendung(Satz s, string form, bool en)
+    {
+        var g = _k.Gelaende!; var w = _k.Ortswendungen; string? lage = s.Angaben?.GetValueOrDefault("ort_lage") as string;
+        if (s.Angaben?.GetValueOrDefault("ort_hier") is int o && Ortswendung(o, form == "wo" && lage is "darunter" or "darueber" ? lage : form, en) is { } name) return name;
+        return w.Gelaende(Lagewerte.Baustein(g, s.Feld), form, en) ?? w.Mass("hoehe", _fmt.Meter(Math.Round(g.Z[s.Feld] / 10.0) * 10), en);
+    }
+    private string Ortswendung(int ort, string form, bool en)
+    {
+        var g = _k.Gelaende!; var w = _k.Ortswendungen; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort;
+        if (Lager?.Invoke(feld) is { } lager) { string n = lager == 0 ? w.Mass("basislager", "", en) : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)); return Ortswendungen.Frei(n, en ? "at" : "in", form, en); }
+        if (ort >= 0) { string name = Bergnamen.Kurz(g.Orte[ort].Name); if (w.Ort(g.Ordner, name, form, en) is { } fertig) return fertig; string heisst = _namen.Ort(g.Ordner, g.Orte[ort].Name, en); return Ortswendungen.Frei(g.Orte[ort].Art == "gipfel" ? en ? Bergartikel.Mit(heisst, "the") : Bergartikel.Mit(heisst, "der") : heisst, en ? "at" : "an", form, en); }
+        return w.Gelaende(Lagewerte.Baustein(g, feld), form, en) ?? w.Mass("hoehe", _fmt.Meter(Math.Round(g.Z[feld] / 10.0) * 10), en);
+    }
+    private string? Zahlwort(string name, object x, bool en)
+    {
+        if (!Bergangaben.Namen.TryGetValue(name, out var was)) return null; double z = x is string ? 0 : Convert.ToDouble(x, CultureInfo.InvariantCulture);
+        return was.Art switch
+        {
+            Angabeart.Person => Name((int)z), Angabeart.Ort => Ortsname((int)z, en), Angabeart.Uhr => Uhr(z, en), Angabeart.Meter => _fmt.Meter(Runde(z)), Angabeart.Kilo => _fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => _fmt.Zentimeter(Math.Round(z / 10) * 10),
+            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? _k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture), Angabeart.Teil => x is string t ? _k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
+            Angabeart.Zustand => x is string v ? _k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, Angabeart.Name => x is string l ? Linienname(l, en) : null, _ => x is string m && _k.Ortswendungen.Masse.ContainsKey(m) ? _k.Ortswendungen.Mass(m, "", en) : null,
+        };
+        static double Runde(double m) => m < 20 ? Math.Round(m) : m < 100 ? Math.Round(m / 5) * 5 : Math.Round(m / 10) * 10;
+    }
+    private static readonly string[] Zahlen = { "", "", "szene.zahl_2", "szene.zahl_3", "szene.zahl_4", "szene.zahl_5", "szene.zahl_6", "szene.zahl_7", "szene.zahl_8", "szene.zahl_9", "szene.zahl_10", "szene.zahl_11", "szene.zahl_12" };
 
     /// <summary>Der Vorname, bei zwei Leuten mit demselben Vornamen der ganze.</summary>
     public string Name(int wer) { if (_k.Kartei.Finde(wer) is not { } k) return "?"; foreach (int l in _leute) if (l != wer && _k.Kartei.Finde(l)?.Vorname == k.Vorname) return k.Name; return k.Vorname; }
@@ -221,6 +270,6 @@ public sealed class Erzaehler
 
     internal void WieBisher(Erzaehler alt) { _zahl = alt._zahl; foreach (var (k, v) in alt._dran) _dran[k] = v; }
     internal void WieBisher(JsonObject alt) { _zahl = alt["zahl"]!.GetValue<int>(); foreach (var (k, v) in alt["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
-    internal JsonObject Speichern() => new() { ["zahl"] = _zahl, ["leute"] = new JsonArray(_leute.Select(x => (JsonNode?)x).ToArray()), ["dran"] = new JsonObject(_dran.Where(x => _zahl - x.Value < 4000).OrderBy(x => x.Value).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
-    internal void Laden(JsonObject o) { _zahl = o["zahl"]!.GetValue<int>(); _leute.Clear(); _leute.AddRange(o["leute"]!.AsArray().Select(x => x!.GetValue<int>())); _dran.Clear(); foreach (var (k, v) in o["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
+    internal JsonObject Speichern() => new() { ["zahl"] = _zahl, ["tour"] = Gedaechtnis.Speichern(), ["leute"] = new JsonArray(_leute.Select(x => (JsonNode?)x).ToArray()), ["dran"] = new JsonObject(_dran.Where(x => _zahl - x.Value < 4000).OrderBy(x => x.Value).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
+    internal void Laden(JsonObject o) { Gedaechtnis.Laden(o["tour"]); _zahl = o["zahl"]!.GetValue<int>(); _leute.Clear(); _leute.AddRange(o["leute"]!.AsArray().Select(x => x!.GetValue<int>())); _dran.Clear(); foreach (var (k, v) in o["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
 }

@@ -30,21 +30,23 @@ public sealed partial class Gemeinschaft
                 if (g.Stand == Gruppenstand.Unterwegs && Leute(g).Any() && Leute(b).Any()) ZusammenWeiter(t, g, o, b);
             }
         }
-        if (Firmen.Count > 0 && t == Spieler) foreach (var f in Firmen) if (f.Heute.Count > 0 && _gesehen.Add((-1 - f.Nr, tag.DayNumber))) t.Tour!.Melde(g, "berg.andere_gesehen");
+        if (Firmen.Count > 0 && t == Spieler) foreach (var f in Firmen) if (f.Heute.Count > 0 && _gesehen.Add((-1 - f.Nr, tag.DayNumber))) t.Tour!.Melde(g, "berg.andere_gesehen").Mit(("art", "firma"), ("leute", f.Heute.Count));
     }
     private static IEnumerable<Mitglied> Leute(Berggruppe g) => g.Lebende;
+    /// <summary>Was man von einer anderen Gruppe sieht, zum Erzählen: wie viele, wer für sie spricht, wohin sie gehen und ob sie schon oben waren.</summary>
+    private static (string, object?)[] Andere(Team t, Berggruppe g) => g.Leute.Count == 0 ? Array.Empty<(string, object?)>() : new (string, object?)[] { ("leute", g.Lebende.Count()), ("anderer", t.Sprecher(g).Nummer), ("richtung_andere", g.Abwaerts ? "ab" : "auf"), ("art", t.Art), ("andere_oben", g.WarOben) };
 
     /// <summary>Weiter weg sieht man sie nur, wenn nichts dazwischen ist (P104).</summary>
     private void Sieht(Team t, Berggruppe g, Team o, Berggruppe b, int hier, int dort, double weit, DateOnly tag)
     {
         var (ich, meine, sie, seine, von, nach) = t == Spieler ? (t, g, o, b, hier, dort) : (o, b, t, g, dort, hier); if (weit > _welt.Regeln.SichtHoechstensM || V.Lage(von, g.Jetzt).Dunkel) return; var k = (sie.Nr, tag.DayNumber); if (_gesehen.Contains(k)) return;
-        if (_welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(von), nach) < 0) return; _gesehen.Add(k); ich.Tour!.Melde(meine, "berg.andere_gesehen");
+        if (_welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(von), nach) < 0) return; _gesehen.Add(k); ich.Tour!.Melde(meine, "berg.andere_gesehen").Mit(Andere(sie, seine)).Mit(("meter", weit));
     }
 
     /// <summary>Sie sind in Rufweite. Wer schon oben war, erzählt, und jeder warnt vor dem, was eben passiert ist.</summary>
     private void Treffen(Team t, Berggruppe g, Team o, Berggruppe b)
     {
-        t.Tour!.Melde(g, "berg.andere_gruppe"); o.Tour!.Melde(b, "berg.andere_gruppe"); Redet(t, g, o, b); Redet(o, b, t, g);
+        t.Tour!.Melde(g, "berg.andere_gruppe").Mit(Andere(o, b)); o.Tour!.Melde(b, "berg.andere_gruppe").Mit(Andere(t, g)); Redet(t, g, o, b); Redet(o, b, t, g);
     }
     private void Redet(Team wer, Berggruppe g, Team zu, Berggruppe b)
     {
@@ -52,12 +54,12 @@ public sealed partial class Gemeinschaft
         if (g.Abwaerts && !b.Abwaerts && g.Auf.Stellen.SelectMany(s => s.Glieder).Any(x => vor.Contains(x.Feld)))
         {
             // Was er sagt, hängt daran, ob er ihn mag und ob er dort selbst noch etwas vorhat (P238)
-            var wieviel = Reden.WasErSagt(erzaehlt.Jetzt(g.Jetzt), erzaehlt.Mag?.Invoke(hoert.Nummer) ?? 50, SindKonkurrenten(wer, zu)); if (wieviel != Leiten.Erzaehlt.Nichts) zu.Tour!.Melde(b, "berg.andere_kommen_herunter", new[] { erzaehlt.Nummer });
+            var wieviel = Reden.WasErSagt(erzaehlt.Jetzt(g.Jetzt), erzaehlt.Mag?.Invoke(hoert.Nummer) ?? 50, SindKonkurrenten(wer, zu)); if (wieviel != Leiten.Erzaehlt.Nichts) zu.Tour!.Melde(b, "berg.andere_kommen_herunter", new[] { erzaehlt.Nummer }).Mit(Andere(wer, g)).Mit(("erzaehlt", wieviel));
             if (erzaehlt.Karte is { } von) foreach (var l in b.Lebende) if (l.Karte is { } an) if (Erzaehle(von, an, vor, wieviel)) KarteNeu(b);
         }
         foreach (var x in wer.Gefahren)
         {
-            if ((b.Jetzt - x.Wann).TotalHours is < 0 or > 24 || !x.Felder.Any(vor.Contains)) continue; zu.Tour!.Melde(b, "berg.warnung_rufen", new[] { erzaehlt.Nummer });
+            if ((b.Jetzt - x.Wann).TotalHours is < 0 or > 24 || !x.Felder.Any(vor.Contains)) continue; zu.Tour!.Melde(b, "berg.warnung_rufen", new[] { erzaehlt.Nummer }).Mit(("wovor", x.Was), ("stunden", Math.Max(1, (int)Math.Round((b.Jetzt - x.Wann).TotalHours))));
             foreach (var l in b.Lebende) if (l.Karte is { } k) { k.Passiert(x.Felder, Wetter.TagNr(DateOnly.FromDateTime(x.Wann)), x.Was, _welt.Regeln); KarteNeu(b); } break;
         }
     }
@@ -81,10 +83,10 @@ public sealed partial class Gemeinschaft
     private void ZusammenWeiter(Team t, Berggruppe g, Team o, Berggruppe b)
     {
         if (g.Stelle >= g.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || g.Abwaerts != b.Abwaerts || g.Weg.Route?.Id is not { } route && g.Weg.Stellen[0].Linie is null || g.Umgekehrt != b.Umgekehrt || g.Weg.Stellen.Count != b.Weg.Stellen.Count || g.Naechste.FeldVon != b.Naechste.FeldVon || g.Weg.Stellen[^1].FeldBis != b.Weg.Stellen[^1].FeldBis) return;
-        if (!_gefragt.Add(Paar(g, b)) || WollenZusammen(t, g, o, b) is not var (ja, jb, streng, seil)) return; bool namenlos = t.Art == Teamart.Hobby || o.Art == Teamart.Hobby; if (streng) { t.Tour!.Melde(g, "berg.konkurrenten"); o.Tour!.Melde(b, "berg.konkurrenten"); }
+        if (!_gefragt.Add(Paar(g, b)) || WollenZusammen(t, g, o, b) is not var (ja, jb, streng, seil)) return; bool namenlos = t.Art == Teamart.Hobby || o.Art == Teamart.Hobby; if (streng) { t.Tour!.Melde(g, "berg.konkurrenten").Mit(Andere(o, b)); o.Tour!.Melde(b, "berg.konkurrenten").Mit(Andere(t, g)); }
         // Der Spieler wird gefragt, wenn der andere will
-        foreach (var (er, meine, seine, will) in new[] { (o, g, b, jb), (t, b, g, ja) }) if (FragtIhn(meine)) { if (!will) { if (ReferenceEquals(meine, g)) ja = false; else jb = false; break; } Spieler!.Tour!.Melde(meine, "berg.zusammen_frage", new[] { er.Sprecher(seine).Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, meine, er, seine, !namenlos && seil)); return; }
-        if (!ja || !jb) { if (ja || jb) { t.Tour!.Melde(g, "berg.getrennt_weiter"); o.Tour!.Melde(b, "berg.getrennt_weiter"); } return; }
+        foreach (var (er, meine, seine, will) in new[] { (o, g, b, jb), (t, b, g, ja) }) if (FragtIhn(meine)) { if (!will) { if (ReferenceEquals(meine, g)) ja = false; else jb = false; break; } Spieler!.Tour!.Melde(meine, "berg.zusammen_frage", new[] { er.Sprecher(seine).Nummer }).Mit(Andere(er, seine)); _fragen.Add(new(Teamfragenart.Zusammen, meine, er, seine, !namenlos && seil)); return; }
+        if (!ja || !jb) { if (ja || jb) { t.Tour!.Melde(g, "berg.getrennt_weiter").Mit(Andere(o, b)).Mit(("grund", ja ? "andere_wollen_nicht" : "wir_wollen_nicht")); o.Tour!.Melde(b, "berg.getrennt_weiter").Mit(Andere(t, g)).Mit(("grund", jb ? "andere_wollen_nicht" : "wir_wollen_nicht")); } return; }
         Verbinde(t, g, o, b, !namenlos && seil);
     }
     /// <summary>Was jeder der beiden Führer davon hält, zusammen weiterzugehen (P170, P285). Gehen sie schon lose zusammen, geht es nur noch ums Seil, dann zählt keine Konkurrenz mehr.</summary>
@@ -122,7 +124,7 @@ public sealed partial class Gemeinschaft
         Zusammen.RemoveAll(w => !w.Fest && (w.A == g && w.B == b || w.A == b && w.B == g));
         // Fest zusammen gehen sie in der Tour des Spielers weiter, sonst bei dem, dessen Wort mehr zählt
         if (o == Spieler || t != Spieler && fest && Gewicht(o, b) > Gewicht(t, g)) (t, g, o, b) = (o, b, t, g);
-        t.Tour!.Melde(g, "berg.zusammengeschlossen"); o.Tour!.Melde(b, "berg.zusammengeschlossen"); _erlaubt[(t.Nr, o.Nr)] = _erlaubt[(o.Nr, t.Nr)] = true; V.Vergiss();
+        t.Tour!.Melde(g, "berg.zusammengeschlossen").Mit(Andere(o, b)); o.Tour!.Melde(b, "berg.zusammengeschlossen").Mit(Andere(t, g)); _erlaubt[(t.Nr, o.Nr)] = _erlaubt[(o.Nr, t.Nr)] = true; V.Vergiss();
         foreach (var x in g.Lebende) foreach (var y in b.Lebende) if (x.Karte is { } k && y.Karte is { } c && !ReferenceEquals(k, c)) { var f = g.Weg.Stellen.SelectMany(s => s.Glieder).Select(z => z.Feld).ToArray(); if (Erzaehle(k, c, f, Leiten.Erzaehlt.Alles)) KarteNeu(b); if (Erzaehle(c, k, f, Leiten.Erzaehlt.Alles)) KarteNeu(g); }
         var v = new Verbund { TeamA = t, A = g, TeamB = o, B = b, Fest = fest }; var h = t.Tour.Verlauf; (v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) = (h.Stuecke.Count, h.Gipfel.Count, h.Vorfaelle.Count, h.Rasten.Count);
         if (fest)
@@ -168,7 +170,7 @@ public sealed partial class Gemeinschaft
         var (a, b) = (v.A, v.B); if (v.Geklaert || v.TeamA.Art == Teamart.Hobby || v.TeamB.Art == Teamart.Hobby || a.Stelle != b.Stelle || a.Stelle == v.GeprueftAn || a.Stelle >= a.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || !a.Lebende.Any() || !b.Lebende.Any() || !a.Naechste.Klettern || a.Naechste.FeldVon != b.Naechste.FeldVon) return;
         v.GeprueftAn = a.Stelle; var a1 = v.TeamA.Sprecher(a); var b1 = v.TeamB.Sprecher(b); if (Lohnt(v.TeamA, a, a1, v.TeamB, b, b1) is not { } s1 || Lohnt(v.TeamB, b, b1, v.TeamA, a, a1) is not { } s2 || !s1.Seil && !s2.Seil) return;
         var (ja, jb) = E.Zusammen(a1.Jetzt(a.Jetzt), b1.Jetzt(b.Jetzt), s1.A, s2.A); if (FragtIhn(a) ? !jb : !ja || !jb) return; v.Geklaert = true;
-        if (FragtIhn(a)) { v.TeamA.Tour!.Melde(a, "berg.zusammen_frage", new[] { b1.Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, a, v.TeamB, b, true)); } else Verbinde(v.TeamA, a, v.TeamB, b, true);
+        if (FragtIhn(a)) { v.TeamA.Tour!.Melde(a, "berg.zusammen_frage", new[] { b1.Nummer }).Mit(Andere(v.TeamB, b)); _fragen.Add(new(Teamfragenart.Zusammen, a, v.TeamB, b, true)); } else Verbinde(v.TeamA, a, v.TeamB, b, true);
     }
 
     private void Trenne(Verbund v)
@@ -186,7 +188,7 @@ public sealed partial class Gemeinschaft
             }
             if (v.B.Stand == Gruppenstand.BeiAnderen) v.B.Stand = Gruppenstand.Unten;
         }
-        if (v.A.Stand == Gruppenstand.Unterwegs && v.B.Stand == Gruppenstand.Unterwegs && !v.Hilft) { a.Melde(v.A, "berg.getrennt_weiter"); b.Melde(v.B, "berg.getrennt_weiter"); }
+        if (v.A.Stand == Gruppenstand.Unterwegs && v.B.Stand == Gruppenstand.Unterwegs && !v.Hilft) { a.Melde(v.A, "berg.getrennt_weiter").Mit(Andere(v.TeamB, v.B)).Mit(("grund", "waren_zusammen")); b.Melde(v.B, "berg.getrennt_weiter").Mit(Andere(v.TeamA, v.A)).Mit(("grund", "waren_zusammen")); }
     }
 
     // ---- Ein anderer war zuerst oben (P180, P280) --------------------------------------------------------------------------------------------------------------------
@@ -196,7 +198,7 @@ public sealed partial class Gemeinschaft
         foreach (var o in Teams)
         {
             if (o == t || o.Ziel != t.Ziel || o.Tour is null || o.Fern || !SindKonkurrenten(t, o)) continue; bool route = o.Route == t.Route && t.Will == Zielart.AlsErster;
-            foreach (var b in o.Tour.Gruppen) if (b.Stand == Gruppenstand.Unterwegs && !b.WarOben) { foreach (var l in b.Lebende) l.Ziel = Leiterregeln.ErsteVerloren(l.Ziel, l.Ziel, route, true) is var (gi, ro) ? route ? ro : gi : l.Ziel; o.Tour.Melde(b, "berg.andere_waren_zuerst"); Bergtour.RedetNeu(b, Lagenart.NeueStelle); }
+            foreach (var b in o.Tour.Gruppen) if (b.Stand == Gruppenstand.Unterwegs && !b.WarOben) { foreach (var l in b.Lebende) l.Ziel = Leiterregeln.ErsteVerloren(l.Ziel, l.Ziel, route, true) is var (gi, ro) ? route ? ro : gi : l.Ziel; o.Tour.Melde(b, "berg.andere_waren_zuerst").Mit(Andere(t, g)).Mit(("was", route ? "route" : "gipfel")); Bergtour.RedetNeu(b, Lagenart.NeueStelle); }
         }
     }
 }

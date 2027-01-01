@@ -43,7 +43,7 @@ public sealed partial class Bergtour
         {
             if (g.Jetzt.Hour >= 12 && n == 0) BisMorgen(g); var leute = g.Lebende.ToList(); if (leute.Count == 0 || !unten && leute.Min(l => l.Rationen) < 1) break; int feld = g.Feld; var tag = DateOnly.FromDateTime(g.Jetzt); bool frei = _welt.Wetter.FreieSicht(_welt.Zone, _g.Z[feld], tag, 12); if (frei) klar++;
             foreach (var l in leute) if (l.Karte is { } k) { if (art == Spaehart.Fernglas) _welt.Lernen.Fernglas(k, l.Blick, feld, Wetter.TagNr(tag), frei); else _welt.Lernen.Zuschauen(k, feld, 1, frei); }
-            if (frei) Melde(g, "berg.fernglas"); BisMorgen(g);
+            if (frei) Melde(g, "berg.fernglas").Mit(("tage", n + 1)); BisMorgen(g);
         }
         if (unten) Verlauf.Geschaut += (g.Jetzt.Date - seit).Days; g.KartenNeu = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1; g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); V.Vergiss(); if (g.Lebende.Any()) SetzeUmkehrzeit(g); Speichert?.Invoke(); return (n, klar);
     }

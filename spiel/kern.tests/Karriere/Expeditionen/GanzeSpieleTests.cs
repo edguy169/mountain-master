@@ -23,7 +23,7 @@ public static class GanzeSpieleTests
     [Pruefung]
     public static void Eingeladen_verhandelt_mitgefahren_und_heim()
     {
-        var (k, ich, l, fr) = Lage(); var f = Plane(k, l, fr.Take(2).Prepend(l).ToArray(), Pumori, Expeditionsart.Unterstuetzt, 15); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Antworte(k, Offen(k, "einladung"), "will_umsonst"); k = Weltprobe.NachDemLaden(k); f = k.Fahrten.Finde(f.Nr)!; var g = Durch(k, ich, f, "sagt_zu"); Kommt(g, "einladung"); Heim(f); Ist.Wahr(f.Leute.Contains(ich) || !k.SpielerLebt, "er war dabei");
+        var (k, ich, l, fr) = Lage(saat: 5); var f = Plane(k, l, fr.Take(2).Prepend(l).ToArray(), Pumori, Expeditionsart.Unterstuetzt, 15); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Antworte(k, Offen(k, "einladung"), "will_umsonst"); k = Weltprobe.NachDemLaden(k); f = k.Fahrten.Finde(f.Nr)!; var g = Durch(k, ich, f, "sagt_zu"); Kommt(g, "einladung"); Heim(f); Ist.Wahr(f.Leute.Contains(ich) || !k.SpielerLebt, "er war dabei");
     }
 
     [Pruefung]
