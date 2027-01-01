@@ -59,7 +59,7 @@ Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit 
 4. **Höchstzahl, erlaubte Berge und Routen** der Genehmigung gelten für beide zusammen. Prüfen, ob das schon so ist.
 5. Der Spieler kann von sich aus fragen, nicht nur, wenn die Frage aufgeht. Prüfen.
 
-# Teil D, Reiseart selbst wählen (Auftraggeber, 01.01.2027, 22:50, zusammen mit Teil C)
+# Teil D, Reiseart selbst wählen (Auftraggeber, 01.01.2027, 22:50, Chat S6, läuft neben Teil B)
 
 Fehler: Das Konzept (P73) kennt acht Reisearten mit Preis und Tempo, im Spiel nimmt aber immer das Programm die günstigste (`ZeitthemaReisen.cs`, `Plan`), auch für den Spieler.
 
@@ -68,4 +68,12 @@ Fehler: Das Konzept (P73) kennt acht Reisearten mit Preis und Tempo, im Spiel ni
 3. **Alles rechnet damit:** Kosten, Urlaub, Ankunft, Abreise, Gepäck und Fracht, Heimkehr. Kommt er zu spät für das Team, sagt das Spiel es vorher. Bis zur Abreise kann er umentscheiden.
 4. **Mitfahren im Auto** bei einem Partner, oder selbst jemanden mitnehmen, ist eine eigene Zeile, das rechnet das Spiel schon.
 5. **Alle anderen** entscheiden weiter selbst wie bisher.
-6. **Wo noch:** Absuchen, wo der World Mode sonst etwas still für den Spieler entscheidet, das eine echte Wahl wäre (Geld, Zeit, Leute, Risiko). Liste in den Bericht, mit Vorschlag je Zeile. Klares gleich bauen.
+6. **Wo noch:** Absuchen, wo der World Mode sonst etwas still für den Spieler entscheidet, das eine echte Wahl wäre (Geld, Zeit, Leute, Risiko). Das sucht seit 23:00 Uhr RED auf dem Zweig `redwm` (Prüfer K1, K2 und 1), hier also nur aufschreiben, was nebenbei auffällt.
+
+**Berührung mit Teil B (WM-LEUTE):** Verschieben, Absagen und Leiterwechsel in `Geruest/Fahrten.cs` gehören WM-LEUTE. S6 ändert dort nichts, sondern hört auf die Meldungen und trägt Wünsche in `BRUECKE.md` ein. Ändert sich durch die Reiseart Abreise oder Ankunft, gilt dieselbe Stelle wie nach einem Umzug (`Fahrten.NachUmzug`, Meldung `ReisetageAnders`).
+
+**Vorher, zwei kleine Fehler im Prototyp:**
+1. `Eine_Expedition_mit_Anmarsch_und_Rueckmarsch_ueber_die_Knoepfe` (Pumori 1964) ist rot: Auf der Seite für den nächsten Tag fehlt bei jemandem das Gesicht.
+2. `Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` ist rot, auch mit den alten Karten. Die Prüfung ruft eine Rechnung auf, die jetzt andere Angaben braucht. Erst nachsehen, ob das Spiel oder die Prüfung falsch ist.
+
+Bericht `spiel/BERICHT_WM_BEHEBEN_D.md`.

@@ -76,3 +76,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **23:00 Uhr:** G1 (KARTEN-S 9) und S4c (TEXTWERTE, FIX-14 D) angenommen. Messung des Betreuers mit den fertigen Karten, je 150 Expeditionen als Auftraggeber, Flaschen gemischt, Leute oben und tote Mitglieder von 100: Everest 22 und 0,8 (echt 22 und 2,2), Annapurna 20 und 4,8 (echt 24 und 4), Manaslu 8 und 9,4 (echt 24 und 2,9, fast alles Lawinen). Der Abzug auf 40 % beim Eis (Flicken 1) fällt beim Eichen weg. Anzeigefehler aus dem Bericht von G1 (Gesicht fehlt auf der Seite für den nächsten Tag, Pumori 1964) und die rote Prüfung `Wer_nach_dem_King_Swing_umkehrt_kommt_hinunter` gehen an S6.
 
 **RED World Mode, zweiter Teil:** Konzeptvergleich K1 (5A) und K2 (5E), Prompts ausgegeben. Prüfer 1 (5B), 5 (5C) und 9 (5I) nach `AUFTRAG_REDWM_SEITEN.md`, Prompts ausgegeben (23:02 Uhr). Gegenprüfer danach 5D.
+
+**23:03 Uhr:** S6 macht `AUFTRAG_WM_BEHEBEN.md` Teil D (Reiseart) und zwei kleine Fehler im Prototyp, Prompt ausgegeben. Teil C wartet auf WM-ZEIT und S4e.
