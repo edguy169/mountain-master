@@ -2457,11 +2457,6 @@
   "2": "No. Their rope, their work, their mountain, one might think.",
   "3": "You asked, and they said no. So you will have to do it yourselves."
  },
- "berg.anders_als_abgemacht": {
-  "1": "There should be a tent here. That was the agreement. There is no tent.",
-  "2": "You are in the right place at the right time. Nobody else is.",
-  "3": "You call. Nobody answers. This is not what you had agreed."
- },
  "berg.toter_gefunden": {
   "1": "There is somebody lying here. Has been, for a very long time.",
   "2": "First you see a boot. It is an old one, of a kind that nobody makes any more. Then you see the rest.",
@@ -2996,11 +2991,6 @@
   "3": {"person": "er", "spricht": true, "text": "Don't go near it after noon. I won't tell you how I know."},
   "4": {"person": "er", "spricht": true, "eigenschaft": ["confident", "proud"], "text": "Easy. I could draw it for you with my eyes shut."},
   "5": {"person": "er", "spricht": true, "eigenschaft": ["reserved", "suspicious"], "text": "I've been there. Yes. It's all right."}
- },
- "berg.luege_gemerkt": {
-  "1": "The crack you were told about does not exist. You look for it a little longer, out of politeness.",
-  "2": "This is nothing like what you were told. Either somebody has a bad memory, or a good reason.",
-  "3": "You compare what you see with what you heard. One of the two is not true, and you are standing on the other."
  },
  "berg.posten_frei": {
   "1": "There is an empty place in camp where somebody ought to be working.",

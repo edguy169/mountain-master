@@ -391,3 +391,67 @@ Die Kennungen sind Vorschläge. Wo „Regel bauen“ steht, kann es im Spiel noc
 | Zuhause, Post, News | In der Ereignisliste stehen 136 Lagen, die nicht am Berg spielen. Sie gehören zu den World Mode Themen |
 
 Findet der Programmierer beim Durchgehen eine weitere Lage, in der sich für den Spieler etwas ändert und nichts gesagt wird, kommt sie in Teil C dazu.
+
+## F. Nachgesehen und mitgegeben (Chat S4c, 01.01.2027)
+
+Alle Werte stehen je Ereignis in `spiel/TEXTWERTE.md`, das Programm zählt sie aus. Hier steht nur, was anders ist, als die Listen oben annehmen.
+
+### Erst nachsehen (28)
+
+| Kennung | Ergebnis |
+|---|---|
+| `firn_gefangen` | Meter und gehalten sind da. Ob es der Pickel war, rechnet das Spiel nicht |
+| `griff_bricht` | Mit Seil oder ohne, Fels oder Eis (`boden`). Griff oder Tritt gibt es nicht |
+| `abklettern` | `boden`, `wert`, und warum nicht abgeseilt wird |
+| `alte_haken`, `haken_stecken` | Das Jahr der Route, wenn die Karte es kennt. Wer sie geschlagen hat, gibt es nicht |
+| `andere_steigt_vor` | Warum gewechselt wurde und wer vorher vorstieg |
+| `kein_zurueck` | Der Grund ist da |
+| `fremde_spur` | Ob die Spur frisch ist oder von wem, gibt es nicht |
+| `sicht_frei` | Was man sieht, gibt es nur als Gipfel gegenüber (`gegenueber`) |
+| `sonne_auf_schnee` | Das Spiel meldet es nur, wenn die Brille verloren ist. Nie gehabt gibt es nicht |
+| `dunkel_weiter` | Klettern oder gehen ist da. Eine Lampe gibt es im Spiel nicht |
+| `lawine` | Auf dem eigenen Weg oder daneben. Wie groß, wird nur bei der gerechnet, die jemanden trifft |
+| `eisschlag` | Gemeldet wird nur, was auf dem eigenen Weg niedergeht. Wie nah, gibt es nicht |
+| `andere_ueber_ihnen` | Wer oben ist und wie viele |
+| `schneebruecke` | Am Seil oder nicht. Knacken und Reihenfolge gibt es nicht |
+| `randkluft` | Nichts davon gibt es |
+| `kopf_muede` | Warum und vor welcher Stelle. Woran man es merkt, gibt es nicht |
+| `luege_gemerkt`, `anders_als_abgemacht` | Gibt es am Berg nicht, beide gestrichen (Teil D) |
+| `huette_voll` | Sommer und Wochenende |
+| `schneehoehle_misslingt` | Wie lange gegraben. Warum sie misslingt, ist ein Wurf ohne Grund |
+| `winterraum` | Nichts davon gibt es |
+| `funk_stumm` | Wem der Ruf galt und der Grund |
+| `hochtraeger_weigern_sich`, `ein_hochtraeger_bleibt` | Der Grund ist da |
+| `toter_gefunden` | Wer und vor wie vielen Jahren |
+| `leeres_lager` | Seit wie vielen Tagen. Was sie dagelassen haben, gibt es nicht |
+| `andere_waren_hier` | Ob wenigstens die Route neu ist. Steinmann, Fahne oder Dose gibt es nicht |
+
+### Wert nachreichen, aber es gibt ihn nicht
+
+| Kennung | Was fehlt |
+|---|---|
+| `haken_reisst` | Wie viele Haken ausrissen |
+| `treffpunkt` | Ort und Uhrzeit. Das Spiel trennt die Gruppe, ohne etwas auszumachen |
+| `zoegert` | Was er sagt, ist Sache des Textes |
+| `flasche_an` | Die Leistung. Wie viele noch da sind, steht in `flaschen` |
+| `durchnaesst` | Ob trockene Sachen da sind |
+| `wechte_bricht` | Auf welcher Seite |
+| `sturm_vorbei` | Was er angerichtet hat. Wie lange er dauerte, ist da |
+
+### Fehlt ganz (Teil C)
+
+| Lage | Stand |
+|---|---|
+| `arbeit_am_weg`, `zelt_versetzt`, `flaschen_abgelegt`, `neuer_leiter`, `gipfelgang_abgesagt`, `wartet_auf_wetter`, `kommt_wieder_allein` | Neu gemeldet, mit Werten. Der Text fehlt noch, bis dahin bleibt es still. Bei `kommt_wieder_allein` gilt so lange der Satz zu `lager_erreicht` |
+| `schmelze_beginnt`, `warnung_uebergangen`, `umkehr_war_richtig` | Neu gemeldet, Text fehlt noch |
+| `recht_behalten` (Teil D) | Wird jetzt ausgelöst: Jemand wollte nicht weiter, man ging doch, und später kehren sie um |
+| Rettung in Schritten | Gibt es seit RETTUNG unter anderen Kennungen: `einsatz_beginnt`, `bei_ihm`, `wird_getragen`, `gerettet`, `einsatz_abgebrochen`, `sitzt_fest` (mit `seil` ohne), `rufen_gehoert`, `rufen_ohne_antwort` |
+| `fuss_rutscht` | Gibt es schon |
+| `lasten_unterwegs` | Steht in `auftrag`: `arbeit` ist `lasten_tragen`, dazu `zu_lager` und `mit` |
+| `bivy_band` | `platz_erreicht` und `biwak` |
+| `free_solo_los`, `free_solo_mitte` | `einstieg` und `neue_stelle` mit `seil` nein, `ohne_seil` mit `grund` freiwillig oder kein_seil |
+| `schnee_setzt_sich` | `will_warten` mit `grund` schnee |
+| `zeit_verloren` | `bis_umkehrzeit` bei jedem Ereignis, dazu `zu_langsam` |
+| `genesen` | `besser` mit `verletzung` |
+| `seil_wird_gebracht` | `bei_ihm`, ob ein Seil dabei ist, fehlt noch |
+| `sack_haengt`, `stand_schlecht`, `griff_verfehlt`, `unterarme_zu`, `tag_uebrig` | Dafür braucht es erst eine Regel, nicht gebaut |

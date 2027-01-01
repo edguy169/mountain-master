@@ -82,8 +82,11 @@ public sealed partial class Bergtour
     internal const double Mahlzeit = .25;
     internal bool KannVerlieren(Berggruppe g, int wer, string was)
     {
-        if (g.Leute.FirstOrDefault(l => l.Nummer == wer) is not { Lebt: true } m) return false; var a = m.Geher.Ausstattung;
-        return was == "essen" ? m.Rationen > 2 * Mahlzeit : was == Bewegung.Teil.Handschuh ? !m.Koerper.HandschuhWeg : was == Bewegung.Teil.Brille ? !m.Koerper.BrilleWeg : was == Bewegung.Teil.Hammer ? a[Bewegung.Teil.Felssicherung] is { } fs && fs.Modell.KaufbarAb <= _u.Regeln.HammerBis : was == Bewegung.Teil.Pickel && a.Hat(Bewegung.Teil.Pickel);
+        return g.Leute.FirstOrDefault(l => l.Nummer == wer) is { Lebt: true } m && (was == "essen" ? m.Rationen > 2 * Mahlzeit : HatNoch(m, was, _u.Regeln.HammerBis));
+    }
+    internal static bool HatNoch(Mitglied m, string was, int hammerBis)
+    {
+        var a = m.Geher.Ausstattung; return was == Bewegung.Teil.Handschuh ? !m.Koerper.HandschuhWeg : was == Bewegung.Teil.Brille ? !m.Koerper.BrilleWeg : was == Bewegung.Teil.Hammer ? a[Bewegung.Teil.Felssicherung] is { } fs && fs.Modell.KaufbarAb <= hammerBis : was == Bewegung.Teil.Pickel && a.Hat(Bewegung.Teil.Pickel);
     }
     /// <summary>Der Spieler hat gelesen, dass es weg ist. Fehlt danach Ausrüstung, reden sie neu, wie bei jedem anderen Verlust.</summary>
     internal bool Verliert(Berggruppe g, int wer, string was)

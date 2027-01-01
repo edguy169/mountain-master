@@ -128,6 +128,39 @@ public static class TextwerteTests
         Ist.Wahr(verloren > 0 && gegessen > 0, $"Hammer {verloren}, Essen {gegessen}");
     }
 
+    /// <summary>Später zeigt sich, ob die Warnung stimmte (TEXTLISTE Teil C und D). Je Tour höchstens einmal.</summary>
+    [Pruefung("test")]
+    public static void Spaeter_zeigt_sich_wer_recht_hatte()
+    {
+        var kam = new SortedDictionary<string, int>(); var falsch = new List<string>(); Lagewerte.Zaehle = e => { if (e.Kennung is "berg.recht_behalten" or "berg.warnung_uebergangen" or "berg.umkehr_war_richtig" or "berg.schmelze_beginnt") lock (kam) kam[e.Kennung] = kam.GetValueOrDefault(e.Kennung) + 1; };
+        try
+        {
+            for (int nr = 0; nr < 24; nr++)
+            {
+                var t = Szenentouren.Alle[nr % 2]; if (Ort.Karte(t.Gegend) is null) continue; using var k = Szenentouren.Kern(t, 2100 + nr, Spielweise.Selbst, 2 + nr % 2, 3, kippt: true); var f = k.Szenen!; int vorher = kam.GetValueOrDefault("berg.recht_behalten"), n = 0;
+                // Er geht immer weiter, bis es nicht mehr anders geht
+                while (f.Weiter() is { } s && ++n < 3000) if (s.Wahlen.Any(w => w.Geht)) { int i = s.Wahlen.ToList().FindIndex(w => w.Geht && w.Hilfe is null && w.Art is Was.Weiter or Was.Haken or Was.Schnell); f.Waehle(n < 30 && i >= 0 && s.Wahlen[i].Geht ? i : Szenentouren.Rat(s)); }
+                if (kam.GetValueOrDefault("berg.recht_behalten") - vorher > 1) falsch.Add(nr + " mehr als einmal");
+            }
+        }
+        finally { Lagewerte.Zaehle = null; }
+        Console.WriteLine("       " + string.Join(", ", kam.Select(x => x.Value + " " + x.Key))); Ist.Wahr(falsch.Count == 0, string.Join(" / ", falsch)); Ist.Wahr(kam.ContainsKey("berg.warnung_uebergangen") && kam.ContainsKey("berg.recht_behalten"), "beides kam vor");
+    }
+
+    /// <summary>Im Lager und auf Abenteuern gilt dasselbe wie auf der Tour: Werte, er und sie, vorher, einmal und Verluste (Punkt 7).</summary>
+    [Pruefung("test")]
+    public static void Lager_und_Abenteuer_koennen_dasselbe()
+    {
+        if (Leiten.EverestKarte.Kern() is not { } k) throw new PruefungFaelltAus("die Karte liegt hier nicht"); using (k)
+        {
+            Setze(k, "{\"berg.auftrag\":{\"1\":{\"person\":\"dich\",\"text\":\"JOB {wer}, {er}. {tag}.\"},\"2\":{\"person\":\"dich\",\"wenn\":{\"arbeit\":\"lasten_tragen\"},\"text\":\"LOADS to {zu_lager}, camp {lager}.\"},\"3\":{\"person\":\"dich\",\"verlust\":\"handschuh\",\"text\":\"GLOVE\"},\"4\":{\"person\":\"dich\",\"vorher\":\"berg.auftrag\",\"text\":\"AGAIN\"},\"5\":\"PLAIN\"}}"); var kam = new SortedSet<string>(); var falsch = new List<string>();
+            var (x, _, _) = Leiten.EverestKarte.Beginne(k, 8, 12, 20, 8, spieler: true); var ich = x.Leute.First(l => l.M.Spieler); var z = k.BeginneLagerszenen(ich.Nummer); int handschuh = 0; for (int tag = 0; x.Stand == Kern.Leiten.Expeditionsstand.Laeuft && tag < 70; tag++) { k.RechneTag(); if (z.Tag() is not { } s) continue; foreach (var y in s.Saetze) { string t = z.Erzaehler.Text(y); if (Luecke.IsMatch(t)) falsch.Add(t); if (y.Kennung == "berg.auftrag") kam.Add(t.Split(' ', ',')[0]); if (t == "GLOVE") { handschuh++; Ist.Wahr(x.Von(y.Wer!.Value).M.Koerper.HandschuhWeg, "der Handschuh ist weg"); } } }
+            k.BeendeExpedition(); Console.WriteLine($"       im Lager {string.Join(", ", kam)}"); Ist.Wahr(falsch.Count == 0, string.Join(" / ", falsch.Take(5))); Ist.Wahr(kam.Contains("JOB") && kam.Contains("LOADS") && kam.Contains("AGAIN") && handschuh is > 0, "alles kam vor: " + string.Join(", ", kam));
+        }
+        using var a = KletterHilfe.Neu(3); Setze(a, "{\"berg.murrt\":{\"1\":\"{wer} {er}\"},\"berg.erschoepft\":{\"1\":\"DAY {tag} {essen_tage}\",\"2\":{\"einmal\":true,\"text\":\"ONCE {leute}\"},\"3\":{\"vorher\":{\"war\":\"berg.erschoepft\",\"derselbe\":true},\"text\":\"AGAIN\"},\"4\":\"{wo}\"}}"); var art = Kern.Abenteuer.Abenteuererzaehler.Passende(a, "berg.erschoepft", new Berglage("er")); Ist.Gleich(0, art.Count, "ohne Werte keine davon, und Orte vom Berg gibt es dort nie");
+        Ist.Gleich(2, Kern.Abenteuer.Abenteuererzaehler.Passende(a, "berg.erschoepft", new Berglage("er") { Angaben = Neu("berg.erschoepft", 1, 9, 1).Mit(("tag", 3), ("essen_tage", 4), ("leute", 2)).Angaben, Gedaechtnis = new Tourgedaechtnis() }).Count, "mit Werten schon");
+    }
+
     /// <summary>Was der Kletterer des Spielers selbst sagt oder will, hat der Spieler gerade gewählt. Davon wird nichts erzählt.</summary>
     private static readonly string[] Selbst = { "murrt", "weigert_sich", "widerspricht", "andere_steigt_vor" };
 

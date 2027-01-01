@@ -64,7 +64,7 @@ public static class Bergereignisse
     /// <summary>Gibt es für ein neues Ereignis noch keinen Text, gilt so lange das alte (TEXTWERTE Punkt 10). null heißt, es bleibt bis dahin still.</summary>
     public static Bergereignis? Solange(Bergereignis e) => e.Kennung == "berg.kommt_wieder_allein" ? Bergereignis.Neu("berg.lager_erreicht", e.Tag, e.Uhr, e.Feld, null, e.Werte, e.Dazu, e.Bemerkt).Wie(e) : null;
     /// <summary>Ereignisse, zu denen TEXTE den Text noch schreibt. Sie melden schon alles, erzählt wird davon nichts.</summary>
-    public static readonly IReadOnlySet<string> NochOhneText = new HashSet<string>(StringComparer.Ordinal) { "berg.arbeit_am_weg", "berg.zelt_versetzt", "berg.flaschen_abgelegt", "berg.neuer_leiter", "berg.gipfelgang_abgesagt", "berg.wartet_auf_wetter", "berg.kommt_wieder_allein" };
+    public static readonly IReadOnlySet<string> NochOhneText = new HashSet<string>(StringComparer.Ordinal) { "berg.arbeit_am_weg", "berg.zelt_versetzt", "berg.flaschen_abgelegt", "berg.neuer_leiter", "berg.gipfelgang_abgesagt", "berg.wartet_auf_wetter", "berg.kommt_wieder_allein", "berg.schmelze_beginnt", "berg.warnung_uebergangen", "berg.umkehr_war_richtig" };
 
     /// <summary>Alle Lücken für Werte und was darin steht.</summary>
     public static readonly IReadOnlyDictionary<string, string> Lueckenwerte = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -441,6 +441,10 @@ public static class Bergereignisse
         new("berg.gipfelgang_abgesagt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Gang zum Gipfel fällt aus, bevor jemand oben umkehren musste"),
         new("berg.wartet_auf_wetter", Ereignisgruppe.Lager, false, new[] { "wer" }, Keine, "Er hat heute nichts zu tun, und der Plan weiß warum"),
         new("berg.kommt_wieder_allein", Ereignisgruppe.Not, false, new[] { "wer" }, new[] { "ort", "uhr" }, "Ein Vermisster schafft es selbst zurück"),
+        new("berg.schmelze_beginnt", Ereignisgruppe.Gefahr, false, Keine, Keine, "Die Sonne kommt in die Wand, die ersten Steine und das Wasser kommen"),
+        new("berg.recht_behalten", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand wollte nicht weiter, man ging doch, und später kehren sie um"),
+        new("berg.warnung_uebergangen", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Man ging trotz Bedenken weiter, und es ging gut oder nicht"),
+        new("berg.umkehr_war_richtig", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Nach dem Umkehren kommt das schlechte Wetter"),
 
         // Gipfel
         new("berg.gipfel_nah", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es fehlt nicht mehr viel"),

@@ -35,6 +35,10 @@ public sealed class Tourgedaechtnis
     /// <summary>Diese zwei Wörter merkt sich jede Tour von selbst: „verlust“, wenn jemand tot, zurückgelassen oder verschollen ist, „unglueck“ nach einer schweren Verletzung oder Notlage. Ein Text, der dann nicht mehr passt, sagt vorher mit nicht.</summary>
     public static readonly IReadOnlySet<string> VonSelbst = new HashSet<string>(StringComparer.Ordinal) { "verlust", "unglueck" };
     private static readonly HashSet<string> Verluste = new(StringComparer.Ordinal) { "berg.tot", "berg.absturz", "berg.absturz_seilschaft", "berg.seilschaft_tot", "berg.zurueckgelassen", "berg.suche_aufgegeben", "berg.zurueck_ohne", "berg.rettung_gescheitert", "berg.gefunden_tot" }, Ungluecke = new(StringComparer.Ordinal) { "berg.verletzt_schwer", "berg.braucht_hilfe", "berg.sitzt_fest", "berg.verschuettet", "berg.in_der_spalte", "berg.vermisst" };
+    /// <summary>Wann und bei wem ein Wort zuletzt vorkam, in Stunden seit dem ersten Tag des Kalenders.</summary>
+    internal (int Wer, double Wann)? Letztes(string was) => _war.Where(x => x.Key.Was == was).Select(x => ((int, double)?)(x.Key.Wer, x.Value.Zuletzt)).OrderByDescending(x => x!.Value.Item2).ThenByDescending(x => x!.Value.Item1).FirstOrDefault();
+    /// <summary>Das erste Mal auf dieser Tour?</summary>
+    internal bool Erstmals(string was) => _einmal.Add(was);
     public bool Verlust => _war.ContainsKey(("verlust", 0));
     /// <summary>Kam diese auffällige Fassung auf dieser Tour schon?</summary>
     public bool Schon(string einmal) => _einmal.Contains(einmal);

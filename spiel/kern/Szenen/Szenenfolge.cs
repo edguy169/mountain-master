@@ -86,7 +86,22 @@ public sealed partial class Szenenfolge
         if (_t.Frage is null) { _t.Schritt(); if (_t.Frage is null) throw new InvalidOperationException("Die Tour hat keine Frage mehr"); }
         s.Gewaehlt = knopf; var f = _t.Frage!; int nr = s.Wahlen[knopf].Nr; var m = f.Moeglich[nr]; var st = f.Gruppe.Naechste;
         if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg or Lagenart.Gescheitert or Lagenart.Gipfel or Lagenart.Wetter or Lagenart.Koerper) _wahl = Geht(m.Art) ? (m.Art, f.Gefahr[nr], st.Wert, f.Gruppe.Abwaerts) : null;
+        // Ging er weiter, obwohl ihm selbst oder einem anderen nicht wohl dabei war, kann sich später zeigen, wer recht hatte
+        if (Geht(m.Art) && !f.Gruppe.Abwaerts && f.Gruppe.Lebende.Any() && (f.Wuensche.Where(w => w.Will.Nr < f.Moeglich.Count && !Geht(f.Moeglich[w.Will.Nr].Art)).Select(w => (int?)w.Wer.Nummer).FirstOrDefault() ?? (s.Wahlen[knopf].Meinung == "entscheiden.meinung_zu_gefaehrlich" ? Erzaehler.Spieler : null)) is { } warnte) Erzaehler.Gedaechtnis.Merke("gewarnt", warnte, Stunde(f.Gruppe.Jetzt));
         _selbstGewaehlt = true; Antworte(nr);
+    }
+    private static double Stunde(DateTime z) => DateOnly.FromDateTime(z).DayNumber * 24 + z.TimeOfDay.TotalHours;
+
+    /// <summary>Später zeigt sich, ob die Warnung stimmte und ob das Umkehren richtig war (TEXTLISTE Teil C und D). Höchstens einmal je Tour, und nie, wenn jemand tot ist. ANNAHME: Eine Warnung gilt zwölf Stunden, nach dem Umkehren zählt das Wetter des nächsten Tages. Nur für die Texte.</summary>
+    private void Rueckblick(Berggruppe g, string kennung, object? grund)
+    {
+        var war = Erzaehler.Gedaechtnis; double jetzt = Stunde(g.Jetzt); if (kennung == "berg.umkehr") war.Merke("umgekehrt", null, jetzt); if (war.Verlust) return; bool Seit(string was, double h, out int wer) { var x = war.Letztes(was); wer = x?.Wer ?? 0; return x is { } y && jetzt - y.Wann >= 0 && jetzt - y.Wann <= h; }
+        if (Seit("gewarnt", 12, out int warnte))
+        {
+            bool schlecht = kennung is "berg.sturz" or "berg.sturz_gehalten" or "berg.verletzt_leicht" or "berg.verletzt_schwer" or "berg.stein_trifft" or "berg.eis_trifft" or "berg.lawine_trifft" or "berg.gescheitert_wieder", gut = kennung is "berg.gipfel" or "berg.route_zu_ende" or "berg.stelle_geschafft"; if ((schlecht || gut) && war.Erstmals("warnung")) MerkeJetzt(g, "berg.warnung_uebergangen", null, null, false, false, ("folge", schlecht ? "schlecht" : "gut"), ("um_wen", warnte));
+            if (kennung == "berg.umkehr" && warnte != Erzaehler.Spieler && g.Lebende.Any(l => l.Nummer == warnte && l.Koerper.EntscheidetMit) && war.Erstmals("recht")) MerkeJetzt(g, "berg.recht_behalten", warnte, null, false, false, ("grund", grund));
+        }
+        if (kennung is "berg.sturm" or "berg.gewitter" or "berg.schneefall" && g.Abwaerts && Seit("umgekehrt", 24, out _) && war.Erstmals("umkehr_richtig")) MerkeJetzt(g, "berg.umkehr_war_richtig", null, null, false, false, ("grund", "wetter"));
     }
 
     /// <summary>Der Spieler bricht den Einsatz ab. Das geht in jedem Schritt, auch wenn gerade keine Frage offen ist (RETTUNG Punkt 4). Falsch, wenn keiner läuft.</summary>
@@ -148,7 +163,7 @@ public sealed partial class Szenenfolge
     private void Merke(Berggruppe g, Beobachtung x, bool muss = false, bool gesprochen = false)
     {
         var e = x.E; string k = e.Kennung; var wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : (int?)null; string schluessel = e.Art.Gruppe is Ereignisgruppe.Koerper or Ereignisgruppe.Kopf or Ereignisgruppe.Entscheidung && wer is not null ? k + "|" + wer : k == "berg.gelaende_neu" ? k + "|" + _k.Gelaende!.Baustein[e.Feld] : k;
-        Erzaehler.Gedaechtnis.Merke(e);
+        Erzaehler.Gedaechtnis.Merke(e); Rueckblick(g, k, e.Angaben?.GetValueOrDefault("grund"));
         // Mit dem eigenen Tod endet das Tagebuch. Was die anderen danach tun, erfährt niemand mehr (FIX-14, Fund 40)
         if (g.Leute.FirstOrDefault(l => l.Nummer == Erzaehler.Spieler) is { Lebt: false } && (!e.Beteiligte.Contains(Erzaehler.Spieler) || k is "berg.abschied" or "berg.trauert") && k is not ("berg.absturz_seilschaft" or "berg.seilschaft_tot")) return;
         // Ist jemand tot, zurückgelassen oder verschollen, gibt es keine heiteren Augenblicke mehr (Fund 37)
@@ -395,7 +410,7 @@ public sealed partial class Szenenfolge
     /// <summary>Womit jemand begründet, was er will. Wer umkehren oder warten will, dem macht am Weitergehen etwas Sorgen. Wer weiterwill, hat gutes Wetter, es nicht mehr weit oder findet den Rückweg schlimmer.</summary>
     private string Willgrund(Spielerfrage f, Mitglied wer, int nr)
     {
-        var g = f.Gruppe; var p = wer.Jetzt(g.Jetzt); var m = f.Moeglich[nr]; var alle = g.Lebende.Select(l => l.Jetzt(g.Jetzt)).ToArray(); if (!m.ZumZiel || !Geht(m.Art)) { var hart = f.Moeglich.Where(x => x.ZumZiel && Geht(x.Art)).OrderBy(x => _t.E.Gefahr(p, x, alle)).FirstOrDefault(); return hart is null ? "kein_weg" : _t.E.Sorge(p, hart, alle); }
+        var g = f.Gruppe; var p = wer.Jetzt(g.Jetzt); var m = f.Moeglich[nr]; var alle = g.Lebende.Select(l => l.Jetzt(g.Jetzt)).ToArray(); if (!m.ZumZiel || !Geht(m.Art)) { var hart = f.Moeglich.Where(x => x.ZumZiel && Geht(x.Art)).OrderBy(x => _t.E.Gefahr(p, x, alle)).FirstOrDefault(); return m.Art == Was.Warten && g.Abwaerts == false && hart is { Wetter: Bergwetter.Gut } ? "schnee" : hart is null ? "kein_weg" : _t.E.Sorge(p, hart, alle); }
         return !g.Abwaerts && _k.Gelaende!.Z[g.Auf.Stellen[^1].FeldBis] - _k.Gelaende.Z[g.Feld] <= _r.GipfelNahM ? "nicht_mehr_weit" : m.Wetter is Bergwetter.Gut or Bergwetter.Wind && !m.Nacht ? "wetter_haelt" : m.Nacht ? "keine_wahl" : "zeit_reicht";
     }
     private bool KannVerlieren(int? wer, string was) => _b.Gruppe is { } g && _t.KannVerlieren(g, wer ?? Erzaehler.Spieler, was);

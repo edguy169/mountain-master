@@ -159,6 +159,8 @@ public sealed class Beobachter
         if (g.Stand == Gruppenstand.Unterwegs)
         {
             foreach (var (k, wer) in jetzt.Lage) if (erst || !vor.Lage.ContainsKey(k)) Neu(k, wer, k == "berg.gipfel_nah" ? new object[] { OrtAn(g.Auf.Stellen[^1].FeldBis) } : null).Mit(Lagewert(g, k, wer));
+            // Morgens war es gefroren und still, jetzt löst die Sonne die ersten Steine (TEXTLISTE Teil C)
+            if (!erst && vor.Lage.ContainsKey("berg.rinne_ruhig") && jetzt.Lage.ContainsKey("berg.steinschlag_voraus")) Neu("berg.schmelze_beginnt");
             if (gegangen && jetzt.Lage.ContainsKey("berg.spuren") && vor.Lage.TryGetValue("berg.spuren", out var spurt) && g.Lebende.Count() > 1) Neu("berg.spuren_wechsel", g.Lebende.First(l => l.Nummer != spurt).Nummer).Mit(("zuletzt", spurt));
             if (jetzt.Klettert && !jetzt.Abwaerts && (erst || !vor.Klettert) && AmEinstieg(g) && (g.Naechste.Linie ?? g.Auf.Route?.Id) is var linie) Neu("berg.einstieg", werte: new object[] { linie ?? "" }).Mit(("seil", g.Lebende.Any(l => l.Geher.Ausstattung.Hat(Bewegung.Teil.Seil)) ? "ja" : "nein"), ("wert", g.Naechste.Wert), ("jahr", g.Auf.Route?.Jahr));
             var G = _k.Gelaende!; if (erst || G.Baustein[jetzt.Feld] != G.Baustein[vor.Feld]) Neu("berg.gelaende_neu");

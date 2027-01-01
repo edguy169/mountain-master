@@ -18,7 +18,7 @@ public sealed class Lagerszenen
     public Expedition Expedition => _x;
     public List<Szene> Tagebuch { get; } = new();
 
-    public Lagerszenen(Spielkern kern, Expedition x, Szenenregeln regeln, Bergnamen namen, int spieler) { (_k, _x, _r) = (kern, x, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, x.Leute.Select(l => l.Nummer)) { Lager = Nummer, Mit = (_, uhr) => uhr is >= 4 and < 10 ? new[] { "seil", "zelt", "kocher", "handschuhe", "geschlafen" } : new[] { "seil", "zelt", "kocher", "handschuhe" } }; MerkeLager(); }
+    public Lagerszenen(Spielkern kern, Expedition x, Szenenregeln regeln, Bergnamen namen, int spieler) { (_k, _x, _r) = (kern, x, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, x.Leute.Select(l => l.Nummer)) { KannVerlieren = (wer, was) => x.KannVerlieren(wer ?? spieler, was, kern.Unterwegs.Regeln.HammerBis), Lager = Nummer, Mit = (_, uhr) => uhr is >= 4 and < 10 ? new[] { "seil", "zelt", "kocher", "handschuhe", "geschlafen" } : new[] { "seil", "zelt", "kocher", "handschuhe" } }; MerkeLager(); }
     private void MerkeLager() { _morgens.Clear(); foreach (var l in _x.Leute) _morgens[l.Nummer] = l.Wo; }
     private int? Nummer(int feld) { int i = _x.Lager.FindIndex(l => l.Feld == feld); return i < 0 ? null : i; }
 
@@ -36,7 +36,7 @@ public sealed class Lagerszenen
             if (!_r.IstSzene(e.Kennung) && _zuletzt.TryGetValue(k, out int vor) && heute - vor < 3) continue; foreach (int p in e.Beteiligte) Erzaehler.Kommt(p);
             var s = Erzaehler.Finde(e, Zahl() == 1, null, nimmt, zahl: Zahl()) ?? (_r.IstSzene(e.Kennung) ? Erzaehler.Finde(e, Zahl() == 1, null, nimmt, true, zahl: Zahl()) : null); int Zahl() => e.Dazu is { Count: > 0 } d ? d.Union(e.Beteiligte).Count() : Math.Max(1, _x.Leute.Count(l => mit.War(l.Nummer, e))); if (s is null) continue; nimmt.Add(s); _zuletzt[k] = heute;
         }
-        bool not = nimmt.Any(s => _r.IstNotfall(s.Kennung)); if (nachricht is not null) nimmt.Add(nachricht); if (nimmt.Count == 0) return null; foreach (var s in nimmt) Erzaehler.Gelesen(s); var o = _k.Gelaende!.OrteAmFeld(nimmt[0].Feld);
+        bool not = nimmt.Any(s => _r.IstNotfall(s.Kennung)); if (nachricht is not null) nimmt.Add(nachricht); if (nimmt.Count == 0) return null; foreach (var s in nimmt) { Erzaehler.Gelesen(s); if (s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is { } weg) _x.Verliert(s.Wer ?? Erzaehler.Spieler, weg, _k.Unterwegs.Regeln.HammerBis); } var o = _k.Gelaende!.OrteAmFeld(nimmt[0].Feld);
         var neu = new Szene { Nr = Tagebuch.Count, Tag = DateOnly.FromDayNumber(heute), Uhr = nimmt.Max(s => s.Zeit).TimeOfDay.TotalHours, Feld = nimmt[0].Feld, Ort = o.Count > 0 ? o[0] : -1 - nimmt[0].Feld, Jetzt = nimmt.Where(s => !s.Gesprochen).ToArray(), Gesagt = nimmt.Where(s => s.Gesprochen).ToArray(), Notfall = not }; Tagebuch.Add(neu); return neu;
     }
 

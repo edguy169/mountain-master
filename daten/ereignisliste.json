@@ -353,27 +353,6 @@
    ]
   },
   {
-   "nr": 16,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Überall",
-   "wann": "Man merkt, dass man angelogen wurde",
-   "auswahl": [
-    "Zur Rede stellen",
-    "schweigen",
-    "weitererzählen"
-   ],
-   "beispiel": "Den Riss, von dem er sprach, gibt es nicht",
-   "kennung": "berg.luege_gemerkt",
-   "gruppe": "Lager und Nacht",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 17,
    "regel": [
     "P240"
@@ -9990,27 +9969,6 @@
    "person": []
   },
   {
-   "nr": 400,
-   "regel": [
-    "P239",
-    "P240"
-   ],
-   "wo": "Am Berg",
-   "wann": "Etwas ist anders, als es ausgemacht war, etwa steht das Lager woanders",
-   "auswahl": [
-    "rufen",
-    "suchen",
-    "umkehren"
-   ],
-   "beispiel": "Hier sollte ein Zelt stehen",
-   "kennung": "berg.anders_als_abgemacht",
-   "gruppe": "Andere",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 401,
    "regel": [
     "P170",
@@ -13957,6 +13915,54 @@
     "rate"
    ],
    "bedingungen": {}
+  },
+  {
+   "nr": 563,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Sonne kommt in die Wand, die ersten Steine und das Wasser kommen",
+   "auswahl": [],
+   "beispiel": "The sun reaches the face, and the first small stones begin to move.",
+   "kennung": "berg.schmelze_beginnt",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 564,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man ging trotz Bedenken weiter, und es ging gut oder nicht",
+   "auswahl": [],
+   "beispiel": "You went on all the same.",
+   "kennung": "berg.warnung_uebergangen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 565,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach dem Umkehren kommt das schlechte Wetter",
+   "auswahl": [],
+   "beispiel": "Up there you would be in the middle of it now.",
+   "kennung": "berg.umkehr_war_richtig",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

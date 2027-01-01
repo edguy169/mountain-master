@@ -52,4 +52,8 @@ public sealed partial class Expedition
 
     /// <summary>Was jemandem auf die Stimmung drückt, für die Texte.</summary>
     private static string Traurig(Expeditionsteilnehmer x) => x.M.Gemuet.Trauer > 0 ? "trauer" : x.M.Koerper.Energie < 45 ? "muede" : Koerperregeln.Schlimmste(x.M.Koerper) > Stufe.Keine ? "krank" : "stimmung";
+
+    /// <summary>Kann dieser kleine Verlust aus einem Text im Lager wirklich eintreten (TEXTWERTE Punkt 6 und 7)? Essen kommt dort aus dem Lager, im Basislager fehlt es nie.</summary>
+    internal bool KannVerlieren(int wer, string was, int hammerBis) => Leute.FirstOrDefault(l => l.Nummer == wer) is { M.Lebt: true } x && (was == "essen" ? x.Wo > 0 && x.Wo < Lager.Count && Lager[x.Wo].Rationen > 2 * Bergtour.Mahlzeit : Bergtour.HatNoch(x.M, was, hammerBis));
+    internal void Verliert(int wer, string was, int hammerBis) { if (!KannVerlieren(wer, was, hammerBis)) return; var x = Von(wer); if (was == "essen") Lager[x.Wo].Rationen -= Bergtour.Mahlzeit; else Kleinkram.Nimm(x.M.Geher, was); }
 }

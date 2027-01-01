@@ -26,10 +26,13 @@ public static class Textwertliste
         if (e.Angaben is { } a) foreach (var (n, w) in a) { if (!z.Werte.TryGetValue(n, out var v)) z.Werte[n] = v = new(); v.Mal++; if (w is string s) v.Worte[s] = v.Worte.GetValueOrDefault(s) + 1; else { double x = Convert.ToDouble(w, CultureInfo.InvariantCulture); v.Ab = Math.Min(v.Ab, x); v.Bis = Math.Max(v.Bis, x); } }
     }
 
-    private static readonly Dictionary<string, string> Ausgesucht = new(StringComparer.Ordinal)
+    // Manche Kennung sucht das Programm erst aus, wenn es den Unfall oder die Krankheit kennt. Links die Ereignisse, rechts, was bei ihnen sein kann
+    private static readonly (string Ereignisse, string Werte)[] Ausgesucht =
     {
-        ["Unfallwerte"] = "sturz absturz sturz_gehalten beinahe haken_reisst firn_gefangen fixseil_reisst pendel_angeschlagen wechte_bricht griff_bricht stein_trifft eis_trifft lawine_trifft kleine_lawine_trifft lawine_obenauf verschuettet in_der_spalte spalte_gehalten beide_in_der_spalte blitz steinschlag eisschlag absturz_seilschaft",
-        ["Koerperwerte"] = "kalt erfroren unterkuehlt durchnaesst hunger durst hitze_krank schneeblind krank kopfweh hoehenkrank oedem tiefer_besser besser erschoepft leer flasche_leer wird_schlimmer rippe_vom_husten wunde_entzuendet", ["Fehlende"] = "zurueck_ohne", ["Sterben"] = "tot", ["Verletzen"] = "verletzt_leicht verletzt_schwer",
+        ("sturz absturz sturz_gehalten beinahe haken_reisst firn_gefangen fixseil_reisst pendel_angeschlagen wechte_bricht absturz_seilschaft", "grund halt meter folge gehalten seil helm verletzung stufe helfer klettern versuch"),
+        ("stein_trifft", "folge seil helm verletzung stufe klettern von losgetreten"), ("eis_trifft blitz steinschlag eisschlag", "folge seil helm verletzung stufe klettern"), ("lawine_trifft kleine_lawine_trifft lawine_obenauf verschuettet", "folge verletzung stufe helfer lage leute groesse ausgeloest vorn"), ("in_der_spalte spalte_gehalten beide_in_der_spalte", "meter folge gehalten seil verletzung stufe helfer"),
+        ("kalt erfroren", "stelle_am_koerper stufe verletzung"), ("unterkuehlt durchnaesst hunger durst", "grund stufe verletzung"), ("hitze_krank schneeblind krank kopfweh hoehenkrank oedem besser erschoepft leer wird_schlimmer rippe_vom_husten wunde_entzuendet", "stufe verletzung"), ("tiefer_besser", "meter stufe verletzung"), ("flasche_leer", "flaschen ersatz"),
+        ("zurueck_ohne", "zahl um_wen fehlen"), ("verletzt_leicht verletzt_schwer", "stufe kann grund meter seil helm"), ("tot", "sofort grund halt meter seil"),
     };
 
     /// <summary>Welche Werte das Programm einem Ereignis mitgeben kann, aus dem Quelltext gelesen. Das fängt auch, was in den Probetouren nie vorkam.</summary>
@@ -39,7 +42,7 @@ public static class Textwertliste
         var name = new Regex(@"\(""([a-z_]+)"", "); var hilfen = new Dictionary<string, SortedSet<string>>(StringComparer.Ordinal); var r = new Dictionary<string, SortedSet<string>>(StringComparer.Ordinal);
         foreach (string s in alles) foreach (Match m in Regex.Matches(s, @"\(string,? ?\w*, object\?(?: \w+)?\)\[\] (\w+)\(")) { var l = hilfen.TryGetValue(m.Groups[1].Value, out var da) ? da : hilfen[m.Groups[1].Value] = new(StringComparer.Ordinal); foreach (Match n in name.Matches(Rumpf(s, m.Index))) if (Bergangaben.Namen.ContainsKey(n.Groups[1].Value)) l.Add(n.Groups[1].Value); }
         // Manche Kennung sucht das Programm erst aus, die Werte hängen dann an der Hilfe, die für alle gilt
-        foreach (var (hilfe, namen) in Ausgesucht) foreach (string n in namen.Split(' ')) { if (!r.TryGetValue("berg." + n, out var l)) r["berg." + n] = l = new(StringComparer.Ordinal); if (hilfen.TryGetValue(hilfe, out var h)) l.UnionWith(h); }
+        foreach (var (namen, werte) in Ausgesucht) foreach (string n in namen.Split(' ')) { if (!r.TryGetValue("berg." + n, out var l)) r["berg." + n] = l = new(StringComparer.Ordinal); l.UnionWith(werte.Split(' ')); }
         foreach (string s in alles) foreach (Match m in Regex.Matches(s, @"""(berg\.[a-z_]+)"""))
         {
             // In einer Auswahl (kennung => neue Werte) gehört nur die eine Liste dahinter dazu
@@ -81,13 +84,13 @@ public static class Textwertliste
         foreach (var (n, (art, was)) in Bergangaben.Namen.OrderBy(x => x.Key, StringComparer.Ordinal)) s.AppendLine($"| `{n}` | {art} | {was} | {(allgemein.Contains(n) ? "ja, soweit es ihn dort gibt" : "")} |");
         s.AppendLine().AppendLine("## Die Werte, die es überall gibt").AppendLine().AppendLine("Wie oft sie da waren, über alle Ereignisse zusammen.").AppendLine().AppendLine("| Wert | Da in | Wörter oder Zahlen |").AppendLine("|---|---|---|");
         int alle = Liste.Values.Sum(z => z.Mal); foreach (string n in Bergangaben.Allgemein) { var v = new Wertzaehler(); foreach (var z in Liste.Values) if (z.Werte.TryGetValue(n, out var x)) { v.Mal += x.Mal; v.Ab = Math.Min(v.Ab, x.Ab); v.Bis = Math.Max(v.Bis, x.Bis); foreach (var (w, m) in x.Worte) v.Worte[w] = v.Worte.GetValueOrDefault(w) + m; } s.AppendLine($"| `{n}` | {(alle == 0 ? 0 : v.Mal == alle ? 100 : Math.Min(99, 100.0 * v.Mal / alle)):0} % | {Was(n, v, 24)} |"); }
-        s.AppendLine().AppendLine("## Die Ereignisse").AppendLine().AppendLine("Hier stehen nur die Werte, die dieses Ereignis zusätzlich hat. Je 1.000 Touren heißt, in so vielen von 1.000 Touren kam es mindestens einmal. Ein Strich heißt, in den Probetouren kam es nicht vor, die Werte stehen dann aus dem Programm da, ohne Wörter.").AppendLine();
+        s.AppendLine().AppendLine("## Die Ereignisse").AppendLine().AppendLine("Hier stehen die Werte, die dieses Ereignis zusätzlich hat oder genauer meint als sonst (`leute` beim Pendeln sind die, die schon drüben sind). Je 1.000 Touren heißt, in so vielen von 1.000 Touren kam es mindestens einmal. Ein Strich heißt, in den Probetouren kam es nicht vor, die Werte stehen dann aus dem Programm da, ohne Wörter.").AppendLine();
         foreach (var gruppe in Bergereignisse.Alle.GroupBy(a => a.Gruppe))
         {
             s.AppendLine($"### {gruppe.Key}").AppendLine().AppendLine("| Ereignis | Wann es kommt | Je 1.000 Touren | Je 100 Expeditionen | Immer da | Kann fehlen |").AppendLine("|---|---|---|---|---|---|");
             foreach (var a in gruppe)
             {
-                var z = Liste.GetValueOrDefault(a.Kennung); var eigen = new SortedSet<string>(StringComparer.Ordinal); if (z is not null) eigen.UnionWith(z.Werte.Keys); if (code.TryGetValue(a.Kennung, out var c)) eigen.UnionWith(c); eigen.ExceptWith(allgemein);
+                var z = Liste.GetValueOrDefault(a.Kennung); var eigen = new SortedSet<string>(StringComparer.Ordinal); if (z is not null) eigen.UnionWith(z.Werte.Keys); if (code.TryGetValue(a.Kennung, out var c)) eigen.UnionWith(c); eigen.RemoveWhere(n => allgemein.Contains(n) && !(c?.Contains(n) == true));
                 var fest = a.Leute.Concat(a.Werte).Select(x => $"{{{x}}}"); var immer = z is null ? new List<string>() : eigen.Where(n => z.Werte.TryGetValue(n, out var v) && v.Mal == z.Mal && z.Mal >= 5).ToList(); string Zeig(string n) => $"`{n}`" + (z?.Werte.GetValueOrDefault(n) is { } v ? " (" + Was(n, v, 14) + ")" : "");
                 s.AppendLine($"| `{a.Kennung[5..]}` | {a.Anlass} | {(z is null || z.Touren.Count == 0 ? "–" : z.Touren.Count * 1000.0 / zahl >= 1 ? (z.Touren.Count * 1000.0 / zahl).ToString("0", de) : "unter 1")} | {(z is null || z.Fahrten.Count == 0 ? "–" : (z.Fahrten.Count * 100.0 / fahrten).ToString("0", de))} | {string.Join(", ", fest.Concat(immer.Select(Zeig)))} | {string.Join(", ", eigen.Except(immer).Select(Zeig))} |");
             }
