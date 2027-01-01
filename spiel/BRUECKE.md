@@ -456,7 +456,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Wer macht heute was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
+| `werte` | Wer macht heute was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso, dazu grund (warum das heute nicht geht, leer, wenn es geht)), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
 
 Die Seite schickt als Auswahl
 
