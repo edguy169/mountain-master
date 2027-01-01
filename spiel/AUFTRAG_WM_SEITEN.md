@@ -87,7 +87,7 @@ Noch zu ändern (Betreuer): beim Einlagern auch einzelne eigene Teile zeigen (Me
 
 ## Teil C geprüft und angenommen (Betreuer, 01.01.2027, 13:30 Uhr), Nacharbeit für WM-LEUTE
 
-Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nachlesen. (2) Farbe hinter dem Gesicht nur bei Leuten, die man kennt, nach dem letzten bekannten Stand, sonst normale Farbe (Merkliste 56). (4) Startgeld wie vorgeschlagen.
+Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nachlesen. (2) Farbe hinter dem Gesicht nur bei Leuten, die man kennt, nach dem letzten bekannten Stand, sonst normale Farbe (Merkliste 56). (4) **Startgeld ist nicht wählbar** (Auftraggeber, 13:54 Uhr, ändert P160 und P186): Es wird gewürfelt wie bei allen anderen, nach Beruf und Alter (P158, `Geldregeln.Erspartes`, `SparfaktorAlter`), auch beim Anfang aus der Kindheit und als eigenes Kind. Die Zeile „Money to start with“ fällt weg oder zeigt nur das Ergebnis.
 
 1. **Keine Erklärung neben einem Knopf** (Konzept: höchstens eine Zahl, eine Frist oder eine Warnung). „You get the answer right away“, „It can take a while“, „Her pay comes in again“, „You hear what they know about it“ und Ähnliches weg. Der Grund, warum etwas nicht geht, bleibt.
 2. **Einladen aus dem Profil** öffnet die Planung, der Gefragte ist schon im Team. Kein Vormerken.
