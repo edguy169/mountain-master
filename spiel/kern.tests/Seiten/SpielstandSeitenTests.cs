@@ -194,7 +194,8 @@ public static class SpielstandSeitenTests
                 string vorher = Bild(s.Kern);
                 File.WriteAllText(s.Kern.SpielstandPfad!, inhalt);
                 s.Sende("berg", "menue");
-                string meldung = s.Sende("menue", "laden")["meldung"]!.GetValue<string>();
+                s.Sende("menue", "laden"); if (s.Kern.Rueckfrage is not null) s.Sende("rueckfrage", "antwort", new() { ["nr"] = 0 });        // die laufende Tour ist nicht gespeichert, deshalb fragt es erst (FIX-13, Fund 88)
+                string meldung = s.Werte("menue")["meldung"]!.GetValue<string>();
                 Ist.Wahr(meldung.StartsWith("The saved game ", StringComparison.Ordinal) || meldung.StartsWith("The climbers in the saved game", StringComparison.Ordinal), $"{name}, der Spieler bekommt einen Satz und nicht '{meldung}'");
                 Ist.Wahr(vorher == Bild(s.Kern), name + ", das Spiel läuft unverändert weiter");
             }

@@ -89,7 +89,7 @@ public sealed partial class Spielkern
     private string SeiteNachDemLaden(string gespeichert)
     {
         if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Werte.KinderNachLaden(gespeichert);
-        if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste || gespeichert == Seitennamen.Route && Werte.KannWechseln && Werte.Berg3D is not null ? gespeichert : Werte.TourSeite;
+        if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste || gespeichert == Seitennamen.Route && Werte.KannWechseln && Werte.Berg3D is not null || gespeichert == Seitennamen.Team && Werte.Umbesetzt ? gespeichert : Werte.TourSeite;
         bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);
         return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;
     }

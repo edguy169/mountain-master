@@ -70,6 +70,7 @@
 
 - Wer am Ausgangspunkt einen Tag wartete und dann losging, aß unterwegs umsonst, und die Höhe machte ihm nichts. Das hörte erst auf, wenn er am Berg rastete.
 - Der Kletterer konnte nach dem Laden mitten im Notfall eine andere Frage bekommen. RETTUNG hat das zur selben Zeit gleich gelöst, ihre Fassung gilt.
+- Wer am Ausgangspunkt „andere Leute“ wählte und dann lud, stand nicht mehr auf der Seite Team, sondern wieder im Lager.
 
 ## Vorher und nachher gemessen
 
@@ -107,7 +108,6 @@ Von 122 sind 14 jetzt angeschlossen (Gründe, warum im Lager etwas nicht geht, h
 
 - **Textchat:** In wenigen Lagen gibt es zu wenig passende Sätze, die Liste steht in `BRUECKE.md`. Eine Prüfung ist deshalb rot (`AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei`).
 - **Textchat:** Rund 55 Sätze hielten die Prüfer nur für verdächtig, zum Beispiel „Careful, half the gully came down“ ohne Rinne. Eine passende Bedingung gibt es dafür nicht, sie müssten umgeschrieben werden.
-- **RETTUNG:** `NotfalltourTests.Andere_Teams_kommen_ueber_die_Schnittstelle` war schon vor diesem Auftrag rot, Egoisten kommen dort gleich oft wie Aufopfernde.
 
 ## Bilder
 
@@ -117,4 +117,5 @@ In `spiel/fotos`: `fix13c_wo_und_wann.jpg`, `fix13c_losgehzeit.jpg`, `fix13c_fla
 
 - Über die echten Knöpfe: `python3 spiel/probe_oberflaeche.py --nur fix13` (Planen, Flaschen, Meldungen, eine Tour, ein Abenteuer), alles in Ordnung.
 - Neue Prüfungen: `kern.tests/Fix13/LadenTests`, `DateienTests`, `PlanenTests`, `SaetzeTests`, `ZwillingTests`.
-- Gesamtlauf: läuft noch, Ergebnis folgt.
+- 120 zufällige Touren über die Knöpfe mit 123 mal Laden mittendrin und 15 Abenteuer mit 26 mal Laden: keine Sackgasse, nach dem Laden steht dasselbe da.
+- **Kein Gesamtlauf.** Er wurde zweimal angefangen: einmal ging der Speicher aus, einmal hätte er über zwei Stunden gedauert. Gelaufen sind stattdessen alle 35 betroffenen Gruppen (Laden, Dateien, Packen, Seiten, Sätze, Szenen, Abenteuer, Notfall, Leiten, Daten, Karten zeichnen, Kindheit). Grün bis auf die Textlücke oben und `SpielstandSeitenTests.Eine_gesperrte_Liste_der_Gegenden_wird_gemeldet`, die auf diesem Rechner schon immer rot ist.

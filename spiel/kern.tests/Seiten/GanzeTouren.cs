@@ -73,6 +73,9 @@ public sealed class GanzeTour : IDisposable
                 case Seitennamen.Frage: Klick("antwort", ("nr", Zufall(Math.Max(1, L("antworten").Count)))); break;
                 case Seitennamen.Route or Seitennamen.Linie: AmPlan(); break;
                 case Seitennamen.Packliste: Klick(Zufall(5) == 0 ? "zurueck" : "los"); break;     // unten für eine andere Linie gepackt
+                case Seitennamen.Team when !Kern.Werte.TourLaeuft: return;      // zurück zum Team, um neu zu planen
+                case Seitennamen.Team: Klick("weiter"); break;                 // am Ausgangspunkt das Team für das nächste Ziel ändern
+                case Seitennamen.Planung: Klick("seite", ("id", Seitennamen.Expedition)); break;      // ein Knopf im Lager führt zum Plan
                 case Seitennamen.Ziel: return;                              // abgesagt, bevor es losging
                 default: throw new PruefungFehlt("Unerwartete Seite " + Hier);
             }
