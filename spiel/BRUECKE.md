@@ -933,3 +933,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. **Flaschen** entscheidet `IExpeditionen.NimmtFlaschen` nach Berg, Jahr und Ansicht. `FernR.MitFlaschen` gibt es nicht mehr. Die Planung rechnet an einer Stelle (`WasDenktEr`) noch mit Höhe 8 und 9 statt 6 und 9, das steht in `ZAHLEN_OFFEN.md`.
 5. **Werte für die Texte:** Kälte beim Entscheiden hat jetzt zwei Quellen, wie kalt ihm ist und wie kalt ihm auf dem Weg wird (`Moeglichkeit.KaltDanach`). Der Grund heißt in beiden Fällen Kälte.
 6. Alte Spielstände laden weiter. Fehlt die Angabe, gilt Freunde auf eigene Rechnung.
+
+**Betreuer an S4e und alle (01.01.2027, 20:00):** Noch nicht eichen. Der Eisschlag ist nach KARTEN-S 8 zu stark (Everest 74 % und Annapurna 64 % der Toten durch Eis, je 40 Expeditionen). G1 rechnet ihn mit KARTEN-S 9 neu. Regeln bauen und prüfen geht weiter, Messungen von Toten zählen bis dahin nicht.
