@@ -319,7 +319,8 @@ public sealed partial class Bergtour
                 if (l.Koerper.Flasche) Atemgeraet(g, l); int schon = Meldungen.Count;
                 _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < Math.Max(2500, _g.Schneegrenze)          /* unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen (EICHEN-C) */, Bergtag: true), _w, Meldungen);
                 // Eine alte Verletzung bricht wieder auf (P121). Bei offenen Wunden ist es die Entzündung, die steht schon in der Meldung
-                for (int i = schon; i < Meldungen.Count; i++) if (Meldungen[i] is { Was: Koerperereignis.Schlimmer, Zustand: { } z } && z != Zustandsart.OffeneWunde && Koerperregeln.IstVerletzung(z)) { Melde(g, "berg.alte_verletzung", new[] { l.Nummer }).Mit(("verletzung", Bergangaben.Zustand(z)), ("stufe", Meldungen[i].Stufe)); break; }
+                // Alt ist sie nur, wenn sie von vor dieser Tour ist. Ein Bruch von heute wird schlimmer, das steht schon in der Meldung (FIX-14, Fund 38)
+                if (!Verlauf.Vorfaelle.Any(v => v.Kletterer == l.Nummer && v.Art <= Vorfallart.SehrSchwer)) for (int i = schon; i < Meldungen.Count; i++) if (Meldungen[i] is { Was: Koerperereignis.Schlimmer, Zustand: { } z } && z != Zustandsart.OffeneWunde && Koerperregeln.IstVerletzung(z)) { Melde(g, "berg.alte_verletzung", new[] { l.Nummer }).Mit(("verletzung", Bergangaben.Zustand(z)), ("stufe", Meldungen[i].Stufe)); break; }
                 Gemuet.Tag(l.Koerper, l.Gemuet, l.Wesen, allein, sturm && g.OhneFortschritt > 0); Pruefe(g, l, vorher, null);
             }
             // P94: drei Sturmtage am Stück oder zu wenig Essen, und wer den Tag zusammen unterwegs war

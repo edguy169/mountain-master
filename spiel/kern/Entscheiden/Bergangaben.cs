@@ -29,6 +29,7 @@ public static partial class Bergangaben
         ["verletzt"] = (Angabeart.Wort, "Wie schlimm seine schlimmste Verletzung oder Krankheit ist"),
         ["sauerstoff"] = (Angabeart.Wort, "Atmet er gerade aus der Flasche"),
         ["last"] = (Angabeart.Kilo, "So viel trägt er"),
+        ["deine_last"] = (Angabeart.Kilo, "So viel trägt der Spieler"),
         ["hochtraeger"] = (Angabeart.Wort, "Ist er Hochträger"),
         ["meter_ueber_dir"] = (Angabeart.Meter, "So weit ist der andere über ihnen"),
         ["meter_unter_dir"] = (Angabeart.Meter, "So weit ist der andere unter ihnen"),
@@ -154,7 +155,7 @@ public static partial class Bergangaben
         ["zuletzt"] = (Angabeart.Person, "Wer es vorher gemacht hat"),
     };
     /// <summary>Werte, die jedes Ereignis bekommt, soweit es sie dort gibt (Lagewerte.Fuelle).</summary>
-    public static readonly IReadOnlyList<string> Allgemein = new[] { "leute", "unterwegs", "tag", "hoehe", "meter_weiter", "meter_hinunter", "boden", "essen_tage", "funk", "zelt", "bis_umkehrzeit", "lebt", "kann", "helm", "handschuhe", "brille", "nass", "muede", "verletzt", "sauerstoff", "last", "hochtraeger", "meter_ueber_dir", "meter_unter_dir", "ort_hier", "ort_lage", "ort_stufe", "naechster_ort", "letzter_ort", "ziel_ort", "platz_ort", "platz_meter", "platz_richtung", "platz_weg", "seite", "naechstes_gelaende", "gegenueber", "gegenueber_richtung", "lager", "flaschen" };
+    public static readonly IReadOnlyList<string> Allgemein = new[] { "leute", "unterwegs", "tag", "hoehe", "meter_weiter", "meter_hinunter", "boden", "essen_tage", "funk", "zelt", "bis_umkehrzeit", "lebt", "kann", "helm", "handschuhe", "brille", "nass", "muede", "verletzt", "sauerstoff", "last", "deine_last", "hochtraeger", "meter_ueber_dir", "meter_unter_dir", "ort_hier", "ort_lage", "ort_stufe", "naechster_ort", "letzter_ort", "ziel_ort", "platz_ort", "platz_meter", "platz_richtung", "platz_weg", "seite", "naechstes_gelaende", "gegenueber", "gegenueber_richtung", "lager", "flaschen" };
     /// <summary>GriffBricht wird zu griff_bricht.</summary>
     public static string Wort(Enum e) => Worte.GetOrAdd(e, static x => Wort(x.ToString())); private static readonly System.Collections.Concurrent.ConcurrentDictionary<Enum, string> Worte = new();
     internal static string Wort(string name) { var s = new System.Text.StringBuilder(name.Length + 4); for (int i = 0; i < name.Length; i++) { if (i > 0 && char.IsUpper(name[i])) s.Append('_'); s.Append(char.ToLowerInvariant(name[i])); } return s.ToString(); }

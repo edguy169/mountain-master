@@ -23,7 +23,7 @@ public sealed partial class Spielkern
         void Suche(Bergtour t) { foreach (var x in t.Gruppen) foreach (var l in x.Leute) if (l.Nummer == von) (seine, dort, er) = (t, x, l); }
         Suche(tour); if (er is null && Gemeinschaft is { } alle) foreach (var t in alle.Teams) if (er is null && t.Tour is { } o) Suche(o);
         if (er is null || !er.Lebt || !er.Koerper.EntscheidetMit) return; bool heraus = RedetSichHeraus(er, getroffen); string was = heraus ? "berg.ausrede" : "berg.steine_losgetreten";
-        tour.Melde(g, was, new[] { von }); if (!ReferenceEquals(dort, g) && er.Spieler) seine!.Melde(dort!, was, new[] { von });          // beide Seiten bekommen mit, was gesagt wird
+        tour.Melde(g, was, new[] { von }).Mit(("um_wen", getroffen.Nummer)); if (!ReferenceEquals(dort, g) && er.Spieler) seine!.Melde(dort!, was, new[] { von }).Mit(("um_wen", getroffen.Nummer));          // beide Seiten bekommen mit, was gesagt wird
         // Freizeitleute gibt es nur für diese Tour, mit ihnen entsteht keine Beziehung
         bool Hobby(int nr) => Gemeinschaft?.Teams.Any(t => t.Art == Teamart.Hobby && t.Leute.Any(l => l.Nummer == nr)) == true; if (von <= 0 || Hobby(von)) return; var tag = DateOnly.FromDateTime(g.Jetzt);
         foreach (var l in g.Lebende.ToArray())

@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
             Tagesgrund.WegFehlt or Tagesgrund.WeiterHinauf => T(schluessel, ("lager", wo)) + " " + T("seite.grund_dauer", ("tage", Tage(b.Mal))),
             Tagesgrund.KeinerKann when b.Lager > Ex!.Letztes => T(b.Eis ? "seite.grund_keiner_kann_gipfel_eis" : "seite.grund_keiner_kann_gipfel", ("braucht", Fmt.Zahl(b.Braucht)), ("kann", Fmt.Zahl(Math.Floor(b.Kann)))) + (b.Haken ? " " + T("seite.grund_mit_haken") : ""),
             Tagesgrund.KeinerKann => T(b.Eis ? "seite.grund_keiner_kann_eis" : "seite.grund_keiner_kann", ("lager", wo), ("braucht", Fmt.Zahl(b.Braucht)), ("kann", Fmt.Zahl(Math.Floor(b.Kann)))) + (b.Haken ? " " + T("seite.grund_mit_haken") : ""),
-            Tagesgrund.Gipfeltag => T(b.Stunden > 14 ? "seite.grund_gipfeltag_lang" : "seite.grund_gipfeltag", ("stunden", Fmt.Zahl(Math.Round(b.Stunden)))),
+            Tagesgrund.Gipfeltag => T(b.Stunden < 1 ? "seite.grund_gipfeltag_nah" : b.Stunden > 14 ? "seite.grund_gipfeltag_lang" : "seite.grund_gipfeltag", ("stunden", Fmt.Zahl(Math.Round(b.Stunden)))),
             Tagesgrund.SchlechtesWetter => T(schluessel, ("lager", wo), ("was", Wetterursache(Ex!.Lager[Math.Min(b.Lager, Ex.Letztes)].Feld, Tourtag) ?? T("seite.wetter_ursache_oben"))),
             Tagesgrund.Sturm when !Stuermt(Ex!.Lager[Math.Clamp(Mich2(Ex).Wo, 0, Ex.Letztes)].Feld, Tourtag) => T("seite.grund_schlechtes_wetter", ("lager", Ortsziel(Math.Min(Ex.Letztes + 1, Mich2(Ex).Wo + 1))), ("was", T("seite.wetter_ursache_oben"))),
             _ => T(schluessel, ("lager", wo)),
@@ -34,7 +34,8 @@ public sealed partial class Spielwerte
     {
         int ziel = g.Auf.Stellen.Select(st => st.FeldBis).MaxBy(f => _kern.Gelaende!.Z[f]); var w = Aussichten(Math.Max(2, _z.Naechte + 1)); if (w[0] == Welt.Phase.Sturm && Stuermt(ziel, Tourtag)) return T("seite.grund_start_sturm");
         if (Wetterursache(ziel, Tourtag, w[0] == Welt.Phase.Gut) is { } was) return T("seite.grund_start_schlecht", ("was", was)); if (w[0] != Welt.Phase.Gut) return T("seite.grund_start_wolken");
-        int kippt = _z.Naechte == 0 ? -1 : w.ToList().FindIndex(p => p != Welt.Phase.Gut); return kippt < 0 ? T("seite.grund_start_gut") : T(w.Skip(kippt).Contains(Welt.Phase.Sturm) ? "seite.grund_start_kippt_sturm" : "seite.grund_start_kippt", ("tag", Fmt.TagMonat(Tourtag.AddDays(kippt))));
+        int kippt = _z.Naechte == 0 ? -1 : w.ToList().FindIndex(p => p != Welt.Phase.Gut); int sturm = kippt < 0 ? -1 : w.ToList().IndexOf(Welt.Phase.Sturm);         // der genannte Tag ist der, an dem der Sturm kommt, und nicht schon der erste wechselhafte (FIX-14, Fund 48)
+        return kippt < 0 ? T("seite.grund_start_gut") : T(sturm >= 0 ? "seite.grund_start_kippt_sturm" : "seite.grund_start_kippt", ("tag", Fmt.TagMonat(Tourtag.AddDays(sturm >= 0 ? sturm : kippt))));
     }
 
     /// <summary>Was an diesem Tag auf diesem Feld gegen das Wetter spricht: Gewitter, Schnee, Regen, Wind oder Nebel, das Schlimmste zuerst. Wolken allein halten niemanden ab, dann null.</summary>

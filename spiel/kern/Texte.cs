@@ -46,6 +46,8 @@ public sealed class Texte
     public IReadOnlyCollection<string> Schluessel => _en.Keys;
 
     /// <summary>Gibt es den Schlüssel auf Englisch? Zählt auch die Ereignisse am Berg, mit und ohne Nummer der Fassung.</summary>
+    /// <summary>Wer allein ist, wird mit du angesprochen und nicht mit ihr (FIX-14, Fund 13). Gibt es den Satz dafür nicht, gilt der für alle.</summary>
+    public string Fuer(string schluessel, bool allein) { if (!allein) return schluessel; string k = "szene.allein_" + schluessel[(schluessel.IndexOf('.') + 1)..]; return _en.ContainsKey(k) ? k : schluessel; }
     public bool Gibt(string schluessel) => _en.ContainsKey(schluessel) || Berg.Gibt(schluessel) || Abenteuer.Gibt(schluessel);
 
     public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>

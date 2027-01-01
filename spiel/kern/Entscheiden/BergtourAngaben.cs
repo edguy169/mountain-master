@@ -16,7 +16,7 @@ public sealed partial class Bergtour
     private string Seilwort(Berggruppe g, Mitglied m) { foreach (var (l, st, wie, _) in _gehen) if (l.Contains(m)) return Seilwort(wie, false); return Seilwort(m.Geher.Zuletzt); }
     private static int? Lauf(Berggruppe g, int wer) { foreach (var s in g.Seile) if (s.Leute.Any(l => l.Nummer == wer)) return Math.Max(1, s.Lauf.Versuche); return null; }
     private static int Esstage(IEnumerable<Mitglied> leute) => (int)Math.Floor(leute.Where(l => l.Lebt).Select(l => Math.Max(0, l.Rationen)).DefaultIfEmpty(0).Min());
-    private static string? Oedem(Mitglied m) { foreach (var l in m.Koerper.Leiden) if (l.Art is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem) return Bergangaben.Zustand(l.Art); return null; }
+    internal static string? Oedem(Mitglied m) { foreach (var l in m.Koerper.Leiden) if (l.Art is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem) return Bergangaben.Zustand(l.Art); return null; }
     private static string Steilwort(Stelle st) => Math.Abs(st.Hoehenmeter) >= st.LaengeM * .95 ? "senkrecht" : Math.Abs(st.Hoehenmeter) >= st.LaengeM * .7 ? "steil" : "flach";
     private static string? Linienkennung(Weg w) => w.Route?.Id;
     private int? Irrzeit(Berggruppe g) { int? h = g.VerirrtSeit is { } seit ? Math.Max(1, (int)Math.Round((g.Jetzt - seit).TotalHours)) : null; g.VerirrtSeit = null; return h; }
@@ -68,7 +68,7 @@ public sealed partial class Bergtour
     }
 
     /// <summary>Das Schlimmste, was ihm fehlt, null wenn nichts.</summary>
-    private static string? Schlimmstes(Mitglied m) => m.Koerper.Leiden.Where(l => l.Art != Zustandsart.Panik).MaxBy(l => l.Stufe) is { } x ? Bergangaben.Zustand(x.Art) : m.Koerper.Hoehenkrankheit >= 46 ? Bergangaben.Zustand(Zustandsart.Hoehenkrankheit) : null;
+    internal static string? Schlimmstes(Mitglied m) => m.Koerper.Leiden.Where(l => l.Art != Zustandsart.Panik).MaxBy(l => l.Stufe) is { } x ? Bergangaben.Zustand(x.Art) : m.Koerper.Hoehenkrankheit >= 46 ? Bergangaben.Zustand(Zustandsart.Hoehenkrankheit) : null;
     /// <summary>Wie es um den steht, der Hilfe braucht.</summary>
     private (string, object?)[] Not(Berggruppe g, Kern.Notfall.Notlage? n, Mitglied m, Kern.Notfall.Notart? art = null) => new (string, object?)[] { ("lage", art ?? n?.Art), ("kann", m.Koerper.Gehen.Kann), ("verletzung", Schlimmstes(m)), ("stunden", n is null ? null : Math.Max(1, (int)Math.Round((g.Jetzt - n.Seit).TotalHours))), ("meter_hinunter", Math.Max(0, (double)_g.Z[g.Feld] - _g.Z[(g.Abwaerts ? g.Weg : g.Ab).Stellen[^1].FeldBis])), ("gerufen", n is null ? null : n.Gemeldet is not null) };
     /// <summary>Wer in dieser Gegend und diesem Jahr kommt, wenn man Hilfe ruft.</summary>
@@ -79,7 +79,7 @@ public sealed partial class Bergtour
     /// <summary>Was ein Text verlieren lassen darf. Es geht genau so verloren, wie wenn es einem beim Klettern herunterfällt (P125), und Essen wird weniger wie beim Essen.</summary>
     public static readonly string[] Verluste = { Bewegung.Teil.Hammer, Bewegung.Teil.Handschuh, Bewegung.Teil.Brille, Bewegung.Teil.Pickel, "essen" };
     /// <summary>ANNAHME (ZAHLEN_OFFEN, Texte): Verschütteter Tee, ein Topf Suppe oder ein Stück Brot sind ein Viertel der Tagesration, Brennstoff steckt im Spiel in der Ration.</summary>
-    private const double Mahlzeit = .25;
+    internal const double Mahlzeit = .25;
     internal bool KannVerlieren(Berggruppe g, int wer, string was)
     {
         if (g.Leute.FirstOrDefault(l => l.Nummer == wer) is not { Lebt: true } m) return false; var a = m.Geher.Ausstattung;

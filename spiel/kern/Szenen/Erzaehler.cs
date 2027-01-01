@@ -53,11 +53,15 @@ public sealed class Bergnamen
         return Fuss ? Meter.Replace(name, m => Hoehe(Zahl(m))) : Fuesse.Replace(name, m => Hoehe(Math.Round(Zahl(m) * .3048 / 10) * 10));
     }
     private static readonly Regex Lagername = new(@"^(Vorgeschobenes Basislager|Basislager|Sturmlager|Hochlager|Zwischenlager|Lager|Biwakplatz|Biwak)\b(?: (\d{1,2}|[IVX]+)\b(?![.,]?\d))?(?:.*?\b(1[89]\d\d|20\d\d)\b)?", RegexOptions.Compiled), NochDeutsch = new(@"[äöüß]|\b(der|die|das|des|dem|den|vom|am|im|auf|unter|über|an|bei|und|mit|von|zum|zur|Lager|Basislager|Biwak|Kopf|Seite|Gletscher|\w*gletscher|\w*moräne)\b", RegexOptions.Compiled);
-    /// <summary>Ganz oder gar nicht: Ein Lager, dessen Name sich nicht ganz übersetzen lässt, heißt nur Camp, Base Camp oder Bivouac, mit Nummer und Jahr. Die richtigen Namen kommen mit den Karten.</summary>
-    private static string Ganz(string kurz)
+    /// <summary>
+    /// Ganz oder gar nicht (FIX-14, Fund 53): Lässt sich ein beschreibender Name nicht ganz übersetzen, gilt die kurze Beschreibung, die auch in den Sätzen steht, etwa Junction oder Southwest Col. Gibt es auch die nicht, bleibt der deutsche Name, wie er ist. Halb und halb gibt es nie.
+    /// Ein Lager heißt dann nur Camp, Base Camp oder Bivouac, mit Nummer und Jahr. Die richtigen Namen kommen mit den Karten.
+    /// </summary>
+    private string Ganz(string kurz)
     {
-        string wird = Seiten.Spiel.Titel.Englisch(Punkt.Replace(kurz, "Point $1$2"), true); if (Lagername.Match(kurz) is not { Success: true } m || !NochDeutsch.IsMatch(wird)) return wird;
-        string art = m.Groups[1].Value switch { "Vorgeschobenes Basislager" => "Advanced Base Camp", "Basislager" => "Base Camp", "Sturmlager" or "Hochlager" => "High Camp", "Zwischenlager" => "Intermediate Camp", "Lager" => "Camp", _ => "Bivouac" }; return art + (m.Groups[2].Success ? " " + m.Groups[2].Value : "") + (m.Groups[3].Success ? " " + m.Groups[3].Value : "");
+        string wird = Seiten.Spiel.Titel.Englisch(Punkt.Replace(kurz, "Point $1$2"), true); if (wird == kurz || !NochDeutsch.IsMatch(wird)) return wird;
+        if (Lagername.Match(kurz) is { Success: true } m) { string art = m.Groups[1].Value switch { "Vorgeschobenes Basislager" => "Advanced Base Camp", "Basislager" => "Base Camp", "Sturmlager" or "Hochlager" => "High Camp", "Zwischenlager" => "Intermediate Camp", "Lager" => "Camp", _ => "Bivouac" }; return art + (m.Groups[2].Success ? " " + m.Groups[2].Value : "") + (m.Groups[3].Success ? " " + m.Groups[3].Value : ""); }
+        foreach (var (muster, x) in _orte) if (muster.IsMatch(kurz)) { string s = muster.Replace(kurz, x, 1); if (s.StartsWith("the ", StringComparison.Ordinal)) s = s[4..]; return NochDeutsch.IsMatch(s) || s.Length == 0 ? kurz : char.ToUpperInvariant(s[0]) + s[1..]; } return kurz;
     }
     public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
@@ -94,6 +98,9 @@ public sealed class Erzaehler
     public IReadOnlyList<int> Leute => _leute;
     internal void Kommt(int wer) { if (!_leute.Contains(wer)) _leute.Add(wer); }
 
+    /// <summary>Zu dieser Lage gibt es keinen einzigen Satz. Nur für die Prüfungen, im Spiel ist es leer (TEXTWERTE Punkt 9).</summary>
+    public static Action<Bergereignis, Berglage>? OhneSatz { get; set; }
+
     // ---- Satz suchen ------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Die Fassung, die am besten passt und am längsten nicht dran war. null, wenn es für diese Lage keine gibt oder sie eben erst kam.</summary>
@@ -123,7 +130,7 @@ public sealed class Erzaehler
 
     internal Satz? Finde(Bergereignis e, Berglage lage, int? wer, int? wen, int? ort, double? uhr, string? linie, IReadOnlyList<Satz> belegt, bool muss, bool gesprochen)
     {
-        var alle = _k.Texte.Berg.Passende(e.Kennung, lage); if (alle.Count == 0) return null;
+        var alle = _k.Texte.Berg.Passende(e.Kennung, lage); if (alle.Count == 0) { OhneSatz?.Invoke(e, lage); return null; }
         // Hat die Stelle keinen Namen, passt ein Satz ohne Ort besser
         bool namenlos = ort is < 0; if (namenlos && alle.Any(f => !HatLuecke(f, "ort"))) alle.RemoveAll(f => HatLuecke(f, "ort"));
         if (linie is null) alle.RemoveAll(f => HatLuecke(f, "linie")); if (gesprochen && alle.Any(f => f.Gesprochen)) alle.RemoveAll(f => !f.Gesprochen);
@@ -145,6 +152,15 @@ public sealed class Erzaehler
     private static uint Streu(string s) { uint h = 2166136261; foreach (char c in s) h = unchecked((h ^ c) * 16777619); return h % 4096; }
     private readonly Dictionary<string, bool> _luecke = new(StringComparer.Ordinal);
     private bool HatLuecke(Bergfassung f, string name) { string k = name + "|" + f.Schluessel; if (!_luecke.TryGetValue(k, out bool ja)) _luecke[k] = ja = _k.Texte.Hole(f.Schluessel).Contains("{" + name + "}", StringComparison.Ordinal); return ja; }
+
+    /// <summary>
+    /// Manchmal steht ein Satz erst Stunden später da. Redet er vom Wetter oder von der Tageszeit, muss das dann noch stimmen (FIX-14, Fund 34 und 45): Seine Bedingungen für beides werden neu geprüft, und was nur vom Wetter handelt, gilt nur, solange es so ist.
+    /// </summary>
+    internal bool StimmtNoch(Satz s, int feld, DateOnly tag, double uhr)
+    {
+        if (s.Kennung.Length == 0) return true; var l = Berglage(feld, tag, uhr); var w = l.Wetter!; if (_k.Texte.Berg.Fassung(s.Schluessel) is { } f) foreach (var (was, werte) in f.Worte) if (was == "wetter" && !werte.Any(w.Contains) || was == "zeit" && Array.IndexOf(werte, l.Zeit) < 0) return false;
+        return s.Kennung switch { "berg.regen" => w.Contains("regen"), "berg.schneefall" => w.Contains("schneefall"), "berg.nebel" => w.Contains("nebel"), "berg.gewitter" => w.Contains("gewitter"), "berg.sturm" => w.Contains("sturm"), "berg.wind" => w.Contains("wind") || w.Contains("sturm"), "berg.wetter_besser" => w.Contains("gut"), "berg.sturm_vorbei" => !w.Contains("sturm"), "berg.sicht_frei" => !w.Contains("nebel"), "berg.grosse_kaelte" or "berg.firn_hart" or "berg.fels_vereist" => w.Contains("frost"), "berg.nacht" or "berg.dunkel_weiter" => l.Zeit is "nacht" or "frueh" or "morgen", _ => true };
+    }
 
     /// <summary>War dieser Text eben erst dran?</summary>
     public bool EbenErst(string schluessel) => _dran.TryGetValue(schluessel, out int n) && _zahl - n < _r.WiederholungMindestens;
@@ -175,7 +191,7 @@ public sealed class Erzaehler
     private List<string> Wetterworte(int feld, DateOnly tag, double uhr, Bewegung.Wetterlage w)
     {
         var l = new List<string>(3); var welt = _k.Welt!; bool trocken = !w.Niederschlag && !w.Gewitter && !w.Nebel; var u = welt.Luft(feld, tag, uhr);
-        if (trocken) l.Add(welt.Wetter.Um(welt.Zone, _k.Gelaende!.Z[feld], tag, uhr).Phase == Phase.Gut ? "klar" : "trueb"); if (trocken && !w.Sturm) l.Add("gut"); if (w.Sturm) l.Add("sturm"); else if (w.Wind == Windstufe.Kraeftig) l.Add("wind");
+        if (trocken) l.Add(welt.Wetter.Um(welt.Zone, _k.Gelaende!.Z[feld], tag, uhr).Phase == Phase.Gut ? "klar" : "trueb"); if (trocken && !w.Sturm) l.Add("gut"); if (w.Sturm) l.Add("sturm"); else if (w.Wind == Windstufe.Kraeftig) l.Add("wind"); else if (w.Wind == Windstufe.Windstill) l.Add("windstill");
         if (w.Niederschlag) l.Add(w.Grad > 1 ? "regen" : "schneefall"); if (w.Nebel) l.Add("nebel"); if (w.Gewitter) l.Add("gewitter"); if (w.Gefroren) l.Add("frost"); if (u.Gefuehlt < _r.KaelteUnter) l.Add("kalt"); return l;
     }
 
@@ -234,12 +250,19 @@ public sealed class Erzaehler
     }
     private string? Zahlwort(string name, object x, bool en)
     {
+        if (!Bergangaben.Namen.TryGetValue(name, out var was)) return null;
+        return was.Art switch { Angabeart.Person => Name(Convert.ToInt32(x, CultureInfo.InvariantCulture)), Angabeart.Ort => Ortsname(Convert.ToInt32(x, CultureInfo.InvariantCulture), en), Angabeart.Uhr => Uhr(Convert.ToDouble(x, CultureInfo.InvariantCulture), en), Angabeart.Name => x is string l ? Linienname(l, en) : null, _ => Zahlwort(_k, _fmt, name, x, en) };
+    }
+    /// <summary>Ein Wert in Worten, soweit er keine Karte und keine Leute braucht. Das Abenteuer nimmt dasselbe (TEXTWERTE Punkt 7).</summary>
+    internal static string? Zahlwort(Spielkern k, Formate fmt, string name, object x, bool en)
+    {
         if (!Bergangaben.Namen.TryGetValue(name, out var was)) return null; double z = x is string ? 0 : Convert.ToDouble(x, CultureInfo.InvariantCulture);
         return was.Art switch
         {
-            Angabeart.Person => Name((int)z), Angabeart.Ort => Ortsname((int)z, en), Angabeart.Uhr => Uhr(z, en), Angabeart.Meter => _fmt.Meter(Runde(z)), Angabeart.Kilo => _fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => _fmt.Zentimeter(Math.Round(z / 10) * 10),
-            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? _k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture), Angabeart.Teil => x is string t ? _k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
-            Angabeart.Zustand => x is string v ? _k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, Angabeart.Name => x is string l ? Linienname(l, en) : null, _ => x is string m && _k.Ortswendungen.Masse.ContainsKey(m) ? _k.Ortswendungen.Mass(m, "", en) : null,
+            Angabeart.Meter => fmt.Meter(Runde(z)), Angabeart.Kilo => fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => fmt.Zentimeter(Math.Max(5, Math.Round(z / 5) * 5)),
+            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture),
+            Angabeart.Teil => x is string t ? k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
+            Angabeart.Zustand => x is string v ? k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, _ => x is string m && k.Ortswendungen.Masse.ContainsKey(m) ? k.Ortswendungen.Mass(m, "", en) : null,
         };
         static double Runde(double m) => m < 20 ? Math.Round(m) : m < 100 ? Math.Round(m / 5) * 5 : Math.Round(m / 10) * 10;
     }
