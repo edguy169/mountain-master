@@ -78,9 +78,9 @@ Fehlerliste `BERICHT_REDPROTO.md`, Schlussbericht von Prüfer 9 und die Nacharbe
 
 ## Was nicht hierher gehört
 
-- `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` und `BasislagerTests.Ein_kleineres_Ziel` sind rot, beide nicht durch diesen Auftrag (Texte und Wege der Expedition). Gehört zu S4c und S4e.
+- `BasislagerTests.Ein_kleineres_Ziel` war rot, auf dem Stand ohne meine Änderungen genauso. Gehört zu S4e.
 
 ## Prüfungen
 
-- Alle betroffenen Prüfungen einzeln gelaufen und grün: FIX-14, FIX-13, Spielstände, Kindheit, Abenteuer, Karriere, Leute, Lebensseiten, Zeitung, Einladungen, Texte, Brücke. Rot sind nur die zwei oben genannten, sie waren es auch ohne diesen Auftrag. Einen Gesamtlauf gab es nicht.
+- Alle betroffenen Prüfungen einzeln gelaufen und grün: FIX-14, FIX-13, Spielstände, Kindheit, Abenteuer, Karriere, Leute, Lebensseiten, Zeitung, Einladungen, Texte, Brücke. Rot war nur die oben genannte. Einen Gesamtlauf gab es nicht.
 - Über die echten Knöpfe geklickt, Deutsch und Englisch: Anlegen bis Laden (`durchklicken`), El Capitan bis zum Bericht und Everest in kleiner Größe (`fotos_tour_de_1280`), der World Mode (`wm_welt`) und die übertriebenen Bilder (`fix14_bilder`, `fix14_berg`, `fix14_bericht`). Der Lauf am Everest brach ganz am Ende ab, weil dem Rechner der Speicher ausging, bis dahin war alles in Ordnung.
