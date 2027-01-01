@@ -276,6 +276,16 @@ Erwartet war ein Satz wie „Noch nichts passiert“.
 
 ![](redproto9/bilder/F41_leeres_tagebuch.jpg)
 
+### 42. Ein Doppelklick am Berg trifft zwei Entscheidungen (B)
+Man drückt am Berg auf „Go on“ und aus Gewohnheit doppelt. Der zweite Druck trifft den Knopf, der in diesem Augenblick neu an derselben Stelle erscheint, hier „Look for the way“ (den Weg suchen). Diese Entscheidung ist getroffen, ohne dass man sie je gesehen hat, und zurück geht es nicht. Bei anderem Stand kann dort auch Umkehren oder Biwakieren liegen.
+Nachstellen mit `redproto9/doppel_berg.py` (El Capitan, Startzahl 1, losgehen).
+Erwartet war, dass ein zweiter Druck kurz nach dem ersten nichts tut.
+Wo noch, beim Wählen einer Gegend geht das Fenster durch den zweiten Druck gleich wieder auf.
+Vorschlag ist, neue Knöpfe erst nach einem kurzen Augenblick annehmen zu lassen.
+
+![](redproto9/bilder/F42_a_ein_klick.jpg)
+![](redproto9/bilder/F42_b_doppelklick.jpg)
+
 ## Verdacht, nicht sicher nachgestellt
 
 Am Everest kam die Frage „You are too ill or too badly hurt to stay at base camp“ (zu krank fürs Basislager), während dahinter noch stand, dass der Kranke in Lager 1 ist. Darunter wird „I carry on“ angeboten, also weitermachen, was zu „zu krank zum Bleiben“ nicht passt. Einmal gesehen.
