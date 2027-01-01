@@ -12,6 +12,7 @@ Geprüft wurden einzelne Tour, Expedition, Abenteuer und Kindheit. Am Spiel wurd
 
 **Das Wichtigste sonst**
 
+- Bei schwerer Panik heißt es, er reißt sich los und rennt den Hang hinunter. In Wahrheit bleibt er stehen (Fund 20).
 - Sätze zum Wetter widersprechen dem Wetter oben im Bild (Funde 3 und 4).
 - In der Kindheit und in einigen Sätzen bleiben Meter stehen, auch wenn Fuß eingestellt ist (Fund 6).
 - Auf einer Karte steht zweimal „Wait for better weather“, einmal 72 Stunden und einmal 1 Stunde (Fund 7).
@@ -23,9 +24,9 @@ Geprüft wurden einzelne Tour, Expedition, Abenteuer und Kindheit. Am Spiel wurd
 - Mehrere Ziele: Der Bericht zeigt sie sauber getrennt.
 - Kaputte Dateien werden gemeldet, mit Namen der Datei.
 
-**Was ich NICHT vollständig geprüft habe**
+**Wie tief geprüft wurde**
 
-- **Konzept:** Nur 91 Absätze habe ich von Hand gegen das Programm gehalten. Rund 1.640 sind nur grob abgeglichen (die Zahl kommt irgendwo vor, mehr weiß ich nicht). Das ist keine Prüfung.
+- **Konzept:** Jede Zeile hat jetzt ein Ergebnis, auch die Kindheit, die in meiner Liste zuerst ganz gefehlt hat. „Stimmt“ heißt hier: gelesen und mit den Spieldaten oder dem Programm verglichen. Es heißt **nicht**, dass jede Regel im laufenden Spiel ausgelöst wurde.
 - **Ersatzwerte im Programm:** 1.276 Stellen habe ich nicht einzeln ausgelöst. Von den 79 Stellen, die Fehler auffangen, habe ich nur wenige nachweislich ausgelöst (13 kaputte Dateien und Spielstände, alle gemeldet), die anderen nur gelesen.
 - **Meldungen:** 129 von 404 kamen in meinen Spielen nie vor.
 - **Kommentare:** 363 gelesen, nur 3 nachgerechnet.
@@ -50,6 +51,7 @@ Schwere: B = Regel fehlt oder wirkt nicht, C = klein. Ein Fund mit A (Absturz, k
 - Nachspielen: `helfen` 1 bis 60, Zeilen mit `meinung`.
 - Zahl: 288 von 575 Karten mit Meinungen haben nur „fine“. „Don't go“ 47 von 47, „Leave and go down“ 48 von 49, „Go and help“ 19 von 24.
 - Ursache: `Szenenfolge.cs` 273.
+- Regel dazu: `daten/oberflaeche.json`, Karte am Berg, verlangt vom Partner „ein Satz mit Bild, nur wenn er etwas will“. Ein „fine“ unter jeder Antwort widerspricht dem.
 - Vorschlag: Unterzeile nur, wenn sich mindestens zwei Antworten unterscheiden oder jemand Bedenken hat.
 
 **3. Satz widerspricht dem Wetter** (Art 29)
@@ -90,6 +92,14 @@ Schwere: B = Regel fehlt oder wirkt nicht, C = klein. Ein Fund mit A (Absturz, k
 - Erlebt: „None of them is coming back. There were so many boots outside the tent this morning.“ bei einer Tagestour allein. Im Bericht zwei Zeilen namens „Deaths“, Ort „near Rotstock and West Flank“.
 - Nachspielen: `helfen` 7.
 
+**20. Bei schwerer Panik rennt niemand** (Art 9 und 29, Regel P129 fehlt)
+- Erlebt: „… jumps up, tears loose and runs. Down the slope, without a rope, without looking.“ Danach steht er am selben Fleck. Die Meldung kommt auch in steiler Wand, wo er sich festklammern soll.
+- Nachspielen: `cd spiel && dotnet redproto/p8/panik/bin/Release/net10.0/panik.dll`, 20 von 20 Fällen bleiben an Stelle 17.
+- Erwartet laut Konzept: Im Steilen klammert er sich fest, auf Gehgelände rennt er ungesichert los.
+- Ursache: `Entscheiden/Bergtour.cs` 169 lässt den Panischen nur festhalten, `BergtourGehen.cs` 222 wählt den Rennen-Text allein nach der Stärke der Panik, ohne Blick aufs Gelände.
+- Wo noch: Alle 6 Sätze `berg.panik_rennt`, der Ereignisname in `Bergereignis.cs` 248.
+- Vorschlag: Das Losrennen auf Gehgelände wirklich bauen (mit Sturzgefahr). Bis dahin den Text „klammert sich fest“ nehmen.
+
 ### C
 
 | Nr. | Art | Was | Nachspielen oder Stelle |
@@ -112,6 +122,8 @@ Schwere: B = Regel fehlt oder wirkt nicht, C = klein. Ein Fund mit A (Absturz, k
 - Abschied: „You pile up stones over …“ auch wenn die Leiche fort ist.
 - Rast: Essenssatz auch bei leerem Vorrat.
 - Sätze ohne Bedingung: Richtung („on the way down“), „not on the side that fell“, „Two of them“ bei jeder Gruppengröße, „your brother“, feste Uhrzeit „three in the afternoon“, „Outside it goes on howling“, „no shade on this glacier“, Sonne ohne klares Wetter, „all that white“.
+- Kindheit, geschenktes Seil: „Nach der Tour mit 14 schenkt er einem sein altes Seil und ein paar Haken.“ Das Programm merkt sich das nur (`SeilGeschenkt`), liest es aber nirgends. Im Prototyp merkt man davon nichts, weil bis 18 ohnehin alles geliehen ist.
+- Kindheit, Rat des Mentors: Laut Konzept schätzt er eine eigene Tour ein wie am Berg (P170). Das Programm kennt nur vier feste Gründe (zu schwer, zu hoch, Winter, allein), `SpielwerteEigene.cs`, `Rat()`. Vor Lawinenlage oder schlechtem Zustand warnt er so nie.
 - `SeitenHilfe.cs` 82 fängt jeden Fehler ohne Eintrag ins Protokoll.
 
 ## Nicht behoben (alte Nummern)
@@ -126,14 +138,19 @@ Schwere: B = Regel fehlt oder wirkt nicht, C = klein. Ein Fund mit A (Absturz, k
 | 119 | Nicht behoben bei Schildern. Laut Bericht kommen englische Namen erst mit neuen Karten (Fund 12) |
 | 123 | Teilweise (Fund 17) |
 
-Nachgeprüft und in Ordnung mit ihren Prüfungen: 32, 34, 77, 82, 98, 120, 121, 124, 125, 126, 127, 129, 130, 131, 132. Dazu 64 (Meilen statt km) in den Läufen.
-Die übrigen alten Nummern aus meinem Gebiet habe ich nicht eigens nachgespielt.
+Behoben:
+
+- Mit ihren Prüfungen nachgelaufen, alle grün: 5, 20, 32, 34, 35, 62, 63, 65, 66, 67, 68, 69, 71, 73, 74, 77, 82, 98, 120, 121, 124, 125, 126, 127, 129, 130, 131, 132.
+- 64 (Meilen statt km) in den Läufen gesehen.
+- 128 (alte Notizen): beim Lesen aller Notizen im Programm nichts Veraltetes mehr gesehen.
+- 70 (Lawine, Spalte, Wechte seltener): Wechten stimmen. Lawine und Spalte sind beim Eichen so festgelegt und im Bericht dazu vermerkt, siehe „Zur Entscheidung“ 1.
 
 ## Zur Entscheidung
 
 1. **Konzept nachziehen?** Lawinen bei wenig Schnee löst man 4 bis 5 mal seltener aus als im Konzept, Steinschlag ist mal 0,8. Das ist beim Eichen so festgelegt (`BERICHT_EICHEN.md`, „Im Konzept nachziehen“), steht im Konzept aber noch alt. Vorschlag: nachziehen. Kein Fund.
 2. **Unterzeilen bei Antworten:** siehe Fund 2. Vorschlag: nur bei Unterschied.
 3. **Anmarschtexte:** zeigen oder streichen? Vorschlag: streichen, bis es den Anmarsch als Seite gibt.
+4. **Kleine Abweichungen vom Konzept, kein Fund:** Ruhetage über 6.800 m (Konzept zwei nach jeder Last, Spiel einer nach drei Lasten, offene Frage in `BERICHT_EICHEN_EVEREST.md`). Anmarschliste jetzt 125 Einträge in 96 Gebirgen statt 108 in 80. Kindheit: neun ersetzte Tourenziele (abgenommen) und der Freund lässt sich noch nicht in den Wochenplan eintragen (vorgemerkt). Vorschlag: Konzept nachziehen.
 
 ## Je Fehlerart
 
@@ -141,12 +158,12 @@ Die übrigen alten Nummern aus meinem Gebiet habe ich nicht eigens nachgespielt.
 |---|---|---|---|
 | 5 Stilles Ausweichen | 1 Verdacht | 79 Fangstellen gelesen, 13 kaputte Dateien und Spielstände. 1.276 Ersatzstellen nur gesiebt | 13 |
 | 7 Keine Rückmeldung | 0 | Laden, Speichern, kaputte Dateien über die Brücke | 8 Spiele, 6 kaputte Spielstände, 7 kaputte Dateien |
-| 9 Anzeige passt nicht | 10, 13, 16 | Suche in 13,5 Mio. Zeilen, Paarvergleich Meter und Fuß. Chancen gegen 1.000 Würfe NICHT geprüft | 23.751 Paare |
+| 9 Anzeige passt nicht | 10, 13, 16, 20 | Suche in 13,5 Mio. Zeilen, Paarvergleich Meter und Fuß. Chancen gegen 1.000 Würfe NICHT geprüft | 23.751 Paare |
 | 11 Falscher Zeitraum | 0 | Nur Tageszahlen bei mehreren Zielen angesehen, sonst nicht geprüft | 1 |
 | 19 Versteckt eingeschaltet | 0 | Nicht geprüft. Im Programm stehen 255 „ANNAHME“, in den Daten 146, ich habe sie nicht gegen Entscheidungen gehalten | 0 |
 | 20 Beschriftung | 6, 7, 14 | Einheiten in beiden Sprachen, Knöpfe der Rettungskarten, Schalter Tod | siehe Läufe |
 | 21 Meldung ohne Zusammenhang | 12 | 404 Meldungen auf Text und Auslöser, 275 im Spiel gesehen | 404 |
-| 29 Text passt nicht | 1 bis 5, 9, 11, 15, 18, 19 | 3.565 Sätze gelesen, Rettungskarten, lange Läufe | 3.565 |
+| 29 Text passt nicht | 1 bis 5, 9, 11, 15, 18, 19, 20 | 3.565 Sätze gelesen, Rettungskarten, lange Läufe | 3.565 |
 
 Nebenbei: 8 (Art 12), 17 (Art 26). Die anderen Arten gehören nicht zu Prüfer 8.
 
@@ -161,8 +178,6 @@ Alle unter `spiel/redproto/p8/listen/`, jede Zeile mit Ergebnis.
 | Texte ohne direkten Abruf | 58 | 58 |
 | Fehlerwege | 79 | 5 nachweislich ausgelöst, 74 gelesen |
 | Kommentare | 363 | gelesen, 3 nachgerechnet |
-| Konzept | 2.407 | 91 von Hand, 9 weichen ab (Eichung), rund 520 nicht Teil oder Messwert, 137 ohne Zahl, rund 1.640 offen |
+| Konzept | 2.567 | alle mit Ergebnis: rund 1.830 gelesen und verglichen, rund 740 nicht Teil, Messwert oder Kartenbau |
 
 Anzeigen haben keine eigene Datei: 11.946 verschiedene Zeilen mit Zahlen aus den Läufen durchsucht (Einheit, Einzahl, leere Lücken) und 23.751 Zahlenpaare verglichen.
-
-Die Liste Konzept ist damit **offen**. Vorschlag: ein eigener Prüfgang nur dafür, Abschnitt für Abschnitt.
