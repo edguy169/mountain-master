@@ -25,11 +25,11 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 | 6 Eichen | S4e | 3, 5 und das Eichen am Berg |
 | 7 Texte, Installer | Textchat, S6 | 6 |
 
-## Läuft gerade (Auftraggeber, 01.01.2027, 10:53 Uhr)
+## Läuft gerade (01.01.2027, 10:56 Uhr)
 
-| Chat | Woran | Danach |
-|---|---|---|
-| 5F | World Mode, Rest von Liste 3 | abgeben |
-| 5G | Prototyp, Prüfer 8 (Worte und Zahlen), Zweig redproto | abgeben |
+| Chat | Woran |
+|---|---|
+| 5A, 5G, 5H, 5I | Prototyp, Prüfer 1, 8, 7 und 9, Zweig redproto |
+| 5F | World Mode, Rest von Liste 3, Zweig redwm |
 
-Noch nicht abgeschickt: 5A, 5H, 5I und S4e.
+Prompt ausgegeben, Start nicht bestätigt: S4e (EICHEN-M, messen), 5D (Gegenprüfer World Mode), S6, WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`).
