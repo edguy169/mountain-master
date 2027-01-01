@@ -61,7 +61,7 @@ public static class KarriereseitenTests
         w = Werte(klick(Karriereseitennamen.Welt, "gegend", new() { ["nr"] = gegend }));
         Ist.Wahr(w["gegend"]!["berge"]!.AsArray().Any(b => b!["name"]!.GetValue<string>() == "Matterhorn"), "in der Gegend steht das Matterhorn");
 
-        klick(Karriereseitennamen.Welt, "berg", new() { ["id"] = "OBJ_ALPS_BERNESE_ALPS_EIGER" });
+        klick(Karriereseitennamen.Welt, "suchen", new() { ["text"] = "eiger" }); Ist.Gleich(Karriereseitennamen.Berg, klick(Karriereseitennamen.Welt, "knopf", new() { ["id"] = "berg_OBJ_ALPS_BERNESE_ALPS_EIGER" }).Single(x => x["art"]!.GetValue<string>() == "zeige")["daten"]!["seite"]!.GetValue<string>(), "ein Klick auf einen Berg zeigt seine Geschichte");
 
         const string alle = Karriereseitennamen.Alle; w = Werte(klick(alle, "start_fragen", new()));
         Ist.Gleich("Tsering Norbu", w["leute"]![0]!["name"]!.GetValue<string>(), "der mit dem größten Lebenswerk steht oben, wie im Entwurf");

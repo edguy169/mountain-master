@@ -23,7 +23,7 @@
           ]);
         })];
       })),
-      h('div', '.leutefuss', null, [weiter(t('karriere_person.alle'), s(P, 'alle'), 'alle'), weiter(t('karriere_halle.titel'), s(P, 'halle'), 'halle'), weiter(t('karriere_mentor.titel'), s(P, 'mentor'), 'mentor')])
+      h('div', '.leutefuss', null, [weiter(t('karriere_person.alle'), s(P, 'alle'), 'alle'), weiter(t('karriere_person.halle'), s(P, 'halle'), 'halle'), weiter(t('karriere_person.mentoren'), s(P, 'mentor'), 'mentor')])
     ]);
   }
   function oben(p) {

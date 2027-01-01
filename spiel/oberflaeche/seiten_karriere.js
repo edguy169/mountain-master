@@ -82,7 +82,7 @@
       b.foto && b.papier ? foto(b.foto) : null,
       b.text.length && !(b.gesicht && b.gesicht.farbe) ? h('div', '.saetze', null, b.text.map(function (x) { return h('p', '', null, x); })) : null,
       b.suche !== undefined ? suchfeld(seite, b) : null, b.zahlen ? h('div', '.zahlen', null, b.zahlen.map(function (z) { return h('div', '', null, [h('span', '', null, z.name), h('strong', z.art ? '.art-' + z.art : '', null, z.wert)]); })) : null,
-      b.wahl ? h('div', '.wahlreihen', null, b.wahl.map(function (w) { return h('div', '.wahlreihe', null, [w.name ? h('span', '.name', null, w.name) : null, h('div', '.dinger', null, w.knoepfe.map(function (k) { return knopf(seite, k, b.papier); }))]); })) : null, mehr || null,
+      b.wahl ? h('div', '.wahlreihen', null, b.wahl.map(function (w) { return h('div', '.wahlreihe', null, [w.name ? h('span', '.name', null, w.name) : null, h('div', '.dinger', null, w.knoepfe.map(function (k) { return knopf(seite, k, b.papier); }))]); })) : null, mehr || null, !b.titel && b.neben ? h('div', '.spaltenkopf', null, b.neben) : null,
       b.zeilen.length ? h('div', '.reihen', { id: 'reihen_' + b.id }, b.zeilen.map(function (z) { return zeile(seite, z, b.papier); })) : null,
       b.schilder ? h('div', '.schilder', null, b.schilder.map(function (x) { return h('span', '', null, x); })) : null,
       b.knoepfe.length ? h('div', '.unten', null, b.knoepfe.map(function (k, i) { var n = b.knoepfe[i + 1]; return knopf(seite, k, b.papier, n && n.grund === k.grund); })) : null

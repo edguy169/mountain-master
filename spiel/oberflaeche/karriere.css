@@ -71,3 +71,5 @@
 /* Eine Überschrift, die auf eine andere Seite führt */
 .wm .kopfweg { display: flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--sand); font-family: var(--schmal); font-size: 20px; font-weight: 600; letter-spacing: 0.03em; } .wm .kopfweg:hover { color: var(--weiss); }
 .zuhause .woche { display: flex; flex-direction: column; } .zuhause .woche > .unten { margin-top: auto; padding-top: 12px; flex-wrap: wrap; }
+.leutefuss { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
+.wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }
