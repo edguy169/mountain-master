@@ -249,41 +249,41 @@ K	rechnet	spieler	nachweis	notiz
 579	ja	entfällt (Wertung nach der Tour)	Wert/Leistung.cs Wert = Berg x Stufe x Länge x Rekorde x Rang + Preise	
 580	ja	entfällt	daten/bergwerte.json (Klassen 100/50/25)	
 581	ja	entfällt	Wert/Wertregeln.cs:186-189	
-582	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+582	ja	ja	Stufen dazu in tourwert.json umstaende wie Konzept	einzeln in Runde 2
 583	ja	entfällt	Wert/Leistung.cs Stufenrechnung.FremdesFixseil	
-584	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-585	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+584	ja	ja	stufe_mal wie Konzept	einzeln in Runde 2
+585	ja	ja	laenge voll_ab_m 500	einzeln in Runde 2
 586	ja	entfällt	Wert/Leistung.cs InDerWand, Wiederholung, Verbunden	
-587	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+587	ja	ja	rekorde in tourwert.json, Faktoren wie Tabelle	einzeln in Runde 2
 588	ja	entfällt	Wert/Leistung.cs Rekordart FreiRoute, RangRoute, Zeit	
-589	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+589	ja	ja	achttausender_zuschlag.json 50 und 200 Menschen	einzeln in Runde 2
 590	ja	ergibt sich am Berg	Ruhm/RuhmWertung.cs:145-178 Direttissima	behoben (F9), nicht nachgemessen
 591	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
 592	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
-593	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+593	ja	ja	rang zuschlag 1 bis 1,5, ab 6000 m, Rekord ab Rang 3	einzeln in Runde 2
 594	ja	entfällt	Wert/Leistung.cs Gipfelleistung.Frei, Stufenrechnung.Stelle	
 595	ja	entfällt	Wert/Wertregeln.cs:69 FreiJeBegehung, FreiBergMehr	
-596	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-597	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-598	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-599	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-600	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-601	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-602	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-603	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-604	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-605	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-606	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-607	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-608	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-609	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-610	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-611	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-612	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+596	ja	ja	weitere_mal 0,95, gleiche Route nur mit Rekord oder frei (RuhmTouren.cs)	einzeln in Runde 2
+597	ja	ja	anteil 100/80/40/25/10, ohne Chef voll	einzeln in Runde 2
+598	ja	ja	Hoehenanteil RuhmWertung.cs, nur wer höher kommt, bester Versuch	einzeln in Runde 2
+599	ja	ja	HochWinter und HochOhne, nur der höchste, ohne Preis	einzeln in Runde 2
+600	ja	ja	preise in tourwert.json, Sammelpreise 25000 und 5000 in ruhm.json	einzeln in Runde 2
+601	ja	ja	sammelziele in ruhm.json; Fortschritt siehe C9	einzeln in Runde 2
+602	ja	ja	ehrungen Hall of Fame 2000, Preis 1000, Alter 45	einzeln in Runde 2
+603	ja	ja	Verfassung 10 und 5, Ruhm Zehntel, Gehör 3000 und 1000	einzeln in Runde 2
+604	ja	ja	startansehen_1963.json, Halle zum Start (altes Ergebnis)	einzeln in Runde 2
+605	ja	ja	Ansehen, Ruhm und Ruf getrennt; Personenseite zeigt beides	einzeln in Runde 2
+606	ja	ja	rueckgang in ruhm.json wie Konzept	einzeln in Runde 2
+607	ja	ja	RuhmAnsehen.cs MitNeuem höchstens Lebenswerk	einzeln in Runde 2
+608	ja	ja	Ruhm aus Rekorden, Drama mal 2, Preise ein Zehntel	einzeln in Runde 2
+609	ja	ja	vermarktung Werte; Blatt Bücher wählt Buch, Film, Vorträge, Interviews	einzeln in Runde 2
+610	ja	ja	ankommen 0,35 bis 1,5, zweites Buch halb	einzeln in Runde 2
+611	ja	ja	erste_frau in tourwert.json, mal 5	einzeln in Runde 2
+612	ja	ja	Erster des Landes Everest, für tot gehalten 300	einzeln in Runde 2
 613	ja	entfällt	kern.tests/Karriere/Ruhm/VermarktungTests.cs:28	Grundwerte in der Prüfung vorgegeben, Herzog nicht nachgerechnet
-614	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-615	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-616	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
+614	ja	ja	Stufen 100/300/2000/5000, Film ab 2000, Legende benennt Schule, Straße, Hütte; Talkshow nur als Brief ohne Antwort	einzeln in Runde 2
+615	ja	ja	rueckgang für Ruhm gleich	einzeln in Runde 2
+616	ja	ja	Winterstufen gelten für alle	einzeln in Runde 2
 617	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85 (Tour und Überschreitung gemerkt); laut BERICHT_FIX11 F10 ergänzt	
 618	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85,99-100 (Altersrekorde); laut BERICHT_FIX11 F21 ergänzt	
 619	ja	erfährt News und Profil	früher gelesen und bestätigt	Spielerseite nur gelesen
