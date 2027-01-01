@@ -21,7 +21,6 @@ public sealed class Tourwertung
     private readonly WeltAmBerg _welt; private readonly Gelaende _g; private readonly Wertregeln _r; private readonly Tourgefahr _gefahr; private readonly Linienregeln _l; private readonly Unterwegs _u;
     private readonly Func<int, bool> _istFrau; private readonly Func<string, Linie?> _linie;
     private readonly Dictionary<int, bool> _wandHoertAuf = new();
-    private readonly Dictionary<string, int> _gipfelNachId = new(StringComparer.Ordinal);
 
     public Rekordbuch Buch { get; }
     public Wertregeln Regeln => _r;
@@ -30,14 +29,13 @@ public sealed class Tourwertung
     public Tourwertung(Unterwegs u, Wertregeln regeln, Rekordbuch buch, Tourgefahr gefahr, Linienregeln linien, Func<int, bool> istFrau, Func<string, Linie?>? linie = null)
     {
         _u = u; _welt = u.Welt; _g = _welt.Gelaende; _r = regeln; Buch = buch; _gefahr = gefahr; _l = linien; _istFrau = istFrau; _linie = linie ?? (_ => null);
-        foreach (int o in _g.Gipfel) if (Buch.Gipfel(o).Id is { Length: > 0 } id) _gipfelNachId.TryAdd(id, o);
     }
 
     // ---- Was jemand geschafft hat -----------------------------------------------------------------------------------------------------------------
 
     /// <summary>Ein Ziel, das er in einem Zug erreicht hat.</summary>
     /// <param name="Ort">-1, wenn die Wand unter dem Gipfel aufhört.</param>
-    private sealed record Ankunft(double Um, DateOnly Tag, int Ort, int BergOrt, IReadOnlyList<int> Leute, int? Chef);
+    private sealed record Ankunft(double Um, DateOnly Tag, int Ort, Bergangabe Berg, IReadOnlyList<int> Leute, int? Chef);
     private sealed record Geleistet(Leistung Leistung, bool Winter, bool OhneFlasche, IReadOnlyList<Ankunft> Wo, IReadOnlyList<Tourstueck> Stuecke, (int Wand, int Gipfel)? Gerade);
 
     /// <summary>Knapp eine halbe Sekunde, in Stunden. Das erste Abseilen beginnt in dem Augenblick, in dem er oben ankommt. Gerundet lag es manchmal davor und zählte zum Aufstieg, dann war er nicht mehr ohne Seil.</summary>
@@ -59,7 +57,7 @@ public sealed class Tourwertung
             foreach (var g in v.Gipfel.Where(g => g.Leute.Contains(k)).OrderBy(g => v.Seit(g.Tag, g.Uhr)))
             {
                 double t = v.Seit(g.Tag, g.Uhr);
-                if (Zug(t) == zug.Key && t >= ab && ziele.All(z => z.Ort != g.Ort)) ziele.Add(new(t, g.Tag, g.Ort, g.Ort, g.Leute, g.Chef));
+                if (Zug(t) == zug.Key && t >= ab && ziele.All(z => z.Ort != g.Ort)) ziele.Add(new(t, g.Tag, g.Ort, Buch.Gipfel(g.Ort), g.Leute, g.Chef));
             }
             if (ziele.Count == 0 && OhneGipfel(v, stuecke) is { } w) ziele.Add(w);
             if (ziele.Count > 0) aus.Add(Bewerte(v, k, stuecke, ziele, ab));
@@ -78,7 +76,7 @@ public sealed class Tourwertung
         Ankunft? An(int feld, string ziel)
         {
             var s = auf.Last(x => x.Felder.Contains(feld)); var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden);
-            return _gipfelNachId.TryGetValue(ziel, out int ort) ? new Ankunft(v.Seit(tag, uhr), tag, -1, ort, s.Leute, null) : null;
+            return Buch.Ziel(ziel, _g.Z[feld]) is { } berg ? new Ankunft(v.Seit(tag, uhr), tag, -1, berg, s.Leute, null) : null;
         }
         if (Geplant(v, auf, felder) is { } geplant) return geplant;
         Route? beste = null; int gemacht = 0;
@@ -112,9 +110,9 @@ public sealed class Tourwertung
         if (l.Route is not null && Ende(l.Ziel) != Linienende.InDerWand) return null;             // was bis oben geht, zählt wie immer
         if (l.Route is null && Ende(l.Ziel) == Linienende.InDerWand && !KannAbseilen(l.Ziel, auf.Any(s => s.Bohrhaken + s.BohrhakenAmStand > 0 && s.Felder.Contains(l.Ziel)))) return null;
         var s = auf.Last(x => x.Felder.Contains(l.Ziel)); var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden); double um = v.Seit(tag, uhr);
-        int ort = v.Zielgipfel ?? ((l.Route?.Ziel ?? ZielDerWand(_g.Wand[l.Ziel] - 1)) is { } ziel ? _gipfelNachId.GetValueOrDefault(ziel, -1) : -1); if (ort < 0) return null;
+        if ((v.Zielgipfel is int zg ? Buch.Gipfel(zg) : (l.Route?.Ziel ?? ZielDerWand(_g.Wand[l.Ziel] - 1)) is { } ziel ? Buch.Ziel(ziel, _g.Z[l.Ziel]) : null) is not { } berg) return null;
         // Wie er dorthin kam, ist egal, auch mit einem Umweg. Neu muss sein, was er wirklich geklettert ist
-        var z = new Ankunft(um, tag, -1, ort, s.Leute, null); var kette = Kette(auf.Where(x => Zeit(v, x) < um)); var w = Weg(kette, LinieVon(auf, z, kette), -1);
+        var z = new Ankunft(um, tag, -1, berg, s.Leute, null); var kette = Kette(auf.Where(x => Zeit(v, x) < um)); var w = Weg(kette, LinieVon(auf, z, kette), -1);
         return !w.Neu && (Buch.AnRoute(w.Id).Begangen == 0 || _g.Route(w.Id) is not null) ? null : z;
     }
 
@@ -145,7 +143,7 @@ public sealed class Tourwertung
             vorher = z.Um;
             var felder = Kette(teil);
             if (z.Ort >= 0 && _g.Orte[z.Ort].Feld is int gf and >= 0 && (felder.Count == 0 || felder[^1] != gf) && felder.Count > 0 && _g.SindNachbarn(felder[^1], gf)) felder.Add(gf);
-            var berg = Buch.Gipfel(z.BergOrt); var b = Buch.AmBerg(z.BergOrt); bool istWinter = _r.IstWinter(z.Tag, berg.Breite); winter |= istWinter;
+            var berg = z.Berg; var b = Buch.AmBerg(berg); bool istWinter = _r.IstWinter(z.Tag, berg.Breite); winter |= istWinter;
             var geklettert = teil.Select(s => Geklettert(v, s)).ToArray();
             int stelle = geklettert.Select(x => x.Wert).DefaultIfEmpty(0).Max(); bool frei = geklettert.All(x => x.Frei), fremd = teil.Any(s => s.Art == Fortbewegung.AmFixseil && s.Fixseil == Fixseilherkunft.Fremdes && !s.Abwaerts);
             int verbindung = -1;
@@ -252,7 +250,7 @@ public sealed class Tourwertung
     }
 
     /// <summary>Die Kennung der geplanten Linie, auf der sie unterwegs waren, sonst ein eigener Name für diesen Weg.</summary>
-    private string LinieVon(Tourstueck[] teil, Ankunft z, List<int> felder) => teil.Select(s => s.Linie).Where(s => s is not null && _g.Route(s) is null).GroupBy(s => s).OrderByDescending(x => x.Count()).FirstOrDefault()?.Key ?? $"neu|{Buch.Gipfel(z.BergOrt).Name}|{(felder.Count > 0 ? felder[felder.Count / 2] : -1)}";
+    private string LinieVon(Tourstueck[] teil, Ankunft z, List<int> felder) => teil.Select(s => s.Linie).Where(s => s is not null && _g.Route(s) is null).GroupBy(s => s).OrderByDescending(x => x.Count()).FirstOrDefault()?.Key ?? $"neu|{z.Berg.Name}|{(felder.Count > 0 ? felder[felder.Count / 2] : -1)}";
 
     /// <summary>Über welche Route er hinaufkam und ob sie neu ist (P136, P340).</summary>
     /// <param name="linie">Kennung, wenn es keine Route der Karte ist.</param>
@@ -355,7 +353,7 @@ public sealed class Tourwertung
         bool Nimm(string name, Preisangabe p, string? merken = null) { if (!Buch.NochDa(merken ?? name, p.InEcht) || aus.Any(x => x.Name == (merken ?? name))) return false; aus.Add(new(merken ?? name, p.Preis)); return true; }
         for (int i = 0; i < l.Gipfel.Count; i++)
         {
-            var g = l.Gipfel[i]; var b = g.Berg; var vorher = Buch.AmBerg(ziele[i].BergOrt);
+            var g = l.Gipfel[i]; var b = g.Berg; var vorher = Buch.AmBerg(ziele[i].Berg);
             if (b.Hauptgipfel8000 && g.Ort >= 0)
             {
                 if (vorher.Begangen == 0) Nimm("erstbesteigung_achttausender", _r.Preis("erstbesteigung_achttausender"), "erstbesteigung_achttausender|" + b.Name);
@@ -516,10 +514,12 @@ public sealed class Tourwertung
     /// </summary>
     /// <param name="bild">Wie er den Berg sieht, vorher eingelesen.</param>
     /// <param name="ziel">Der Berg, zu dem die Linie gehört, wenn sie unter dem Gipfel endet.</param>
-    public Leistung? Schaetze(Linie linie, Bergbild bild, Expeditionsart art, bool frei, bool flasche, DateOnly gipfeltag, int ziel = -1)
+    /// <param name="oben">Der Gipfel, auf den sie vom Ende der Linie noch gehen, sonst -1.</param>
+    public Leistung? Schaetze(Linie linie, Bergbild bild, Expeditionsart art, bool frei, bool flasche, DateOnly gipfeltag, int ziel = -1, int oben = -1)
     {
         var orte = linie.Felder.Select((f, i) => (Glied: i, Ort: _g.OrteAmFeld(f).FirstOrDefault(o => _g.Orte[o].Art == "gipfel", -1))).Where(x => x.Ort >= 0).DistinctBy(x => x.Ort).ToList();
-        if (orte.Count == 0) { if (ziel < 0) return null; orte.Add((linie.Anzahl - 1, -1)); }
+        var berg0 = ziel >= 0 ? Buch.Gipfel(ziel) : linie.Route is { } lr ? Buch.Ziel(lr.Ziel, _g.Z[linie.Ziel]) : null; if (oben >= 0 && orte.All(o => o.Ort != oben)) orte.Add((linie.Anzahl - 1, oben));
+        if (orte.Count == 0) { if (berg0 is null) return null; orte.Add((linie.Anzahl - 1, -1)); }
         int rang = (int)art + 1, von = 0; var gipfel = new List<Gipfelleistung>(); var wieOft = new List<int>(); int vorher = -1;
         foreach (var (glied, ort) in orte)
         {
@@ -527,7 +527,7 @@ public sealed class Tourwertung
             var bekannt = felder.Where(f => !bild.Grau[f]).ToArray();
             int stelle = bekannt.Select(f => Bergbild.Ganz(frei ? bild.Schwer[f] : bild.Wert(f))).DefaultIfEmpty(0).Max(); double schlimm = bekannt.Select(f => bild.Gefahr[f]).DefaultIfEmpty(0).Max();
             bool mitHaken = !frei && bekannt.Any(f => bild.MitHaken[f]);
-            var z = new Ankunft(0, gipfeltag, ort, ort >= 0 ? ort : ziel, Array.Empty<int>(), null); var berg = Buch.Gipfel(z.BergOrt); var b = Buch.AmBerg(z.BergOrt); bool winter = _r.IstWinter(gipfeltag, berg.Breite);
+            var z = new Ankunft(0, gipfeltag, ort, ort >= 0 ? Buch.Gipfel(ort) : berg0!, Array.Empty<int>(), null); var berg = z.Berg; var b = Buch.AmBerg(berg); bool winter = _r.IstWinter(gipfeltag, berg.Breite);
             int verbindung = vorher >= 0 ? Buch.Verbindung(vorher, ort, stelle) : -1; if (vorher >= 0) wieOft.Add(verbindung); vorher = ort;
             var (weg, neu, ab, kurz) = Weg(felder, linie.Id, verbindung); Gipfelleistung? wieder = null; bool inDerWand = ort < 0 && Ende(felder[^1]) == Linienende.InDerWand;
             // In der Wand aufhören zählt nur auf einer ganzen Route, und wo er nach seiner Meinung abseilen kann (P340)

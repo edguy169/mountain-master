@@ -275,10 +275,11 @@ public static class Fix6Tests
     [Pruefung("test")]
     public static void Sauerstoff_abgeben_als_Knopf()
     {
+        // Zuerst wird gefragt, ob sie ihn versorgen (RETTUNG), danach kommt der Knopf
         int n = 0; for (int s = 1; s <= 8 && n < 3; s++)
         {
             using var l = NotfalltourTests.Eiger(s, 3, weise: Spielweise.Selbst); if (l.Tour.Fertig) continue; while (l.Tour.Frage is { } alt) l.Tour.Antworte(alt.Rat.Nr); var ich = l.Gruppe.Leute[0]; var wen = l.Gruppe.Leute[1]; for (int i = 0; i < 2; i++) ich.Koerper.Sauerstoff.Lade(); l.Kern.Koerperregeln.Verletze(wen.Koerper, Zustandsart.Beinbruch, Stufe.Schwer); Setze(wen.Koerper, "OedemHoehe", 3500.0);
-            Notfallfrage? f = null; for (int i = 0; i < 30 && f is null; i++) { if (l.Tour.Notfrage is { } q) { f = q; break; } if (l.Tour.Frage is { } z) l.Tour.Antworte(z.Rat.Nr); else l.Tour.Schritt(); } if (f is null || f.Opfer.Nummer != wen.Nummer) continue; n++;
+            Notfallfrage? f = null; for (int i = 0; i < 30 && f is null; i++) { if (l.Tour.Notfrage is { } q) { if (q.Moeglich.Any(m => m.Was == Nothandlung.Versorgen)) { l.Tour.AntworteNotfall(0); continue; } f = q; break; } if (l.Tour.Frage is { } z) l.Tour.Antworte(z.Rat.Nr); else l.Tour.Schritt(); } if (f is null || f.Opfer.Nummer != wen.Nummer) continue; n++;
             int knopf = f.Moeglich.ToList().FindIndex(m => Notfalltexte.Schluessel(m.Was) == "notfall.was_sauerstoff"); Ist.Wahr(knopf >= 0, "der Knopf ist da"); double vor = ich.Koerper.Sauerstoff.Summe; l.Tour.AntworteNotfall(knopf); Ist.Wahr(wen.Koerper.Sauerstoff.Summe > 0 && wen.Koerper.Flasche, "er hat jetzt eine Flasche und nimmt sie"); Ist.Wahr(Math.Abs(vor - ich.Koerper.Sauerstoff.Summe - Sauerstoff.Voll) < 1e-6, "eine weniger beim Spieler");
             for (int i = 0; i < 5 && l.Tour.Notfrage is null && l.Tour.Schritt(); i++) { } Ist.Wahr(l.Tour.Notfrage is { } danach && danach.Moeglich.All(m => Notfalltexte.Schluessel(m.Was) != "notfall.was_sauerstoff"), "danach entscheidet er weiter, der Knopf ist weg");
         }

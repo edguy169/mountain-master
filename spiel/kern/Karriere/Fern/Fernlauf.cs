@@ -99,8 +99,8 @@ internal sealed class Fernlauf
         if (v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(v.Geholfen).Distinct().Order().ToArray() is { Length: > 0 } entschuldigt) { a.Rettung.Add((0, entschuldigt)); a.Anlaesse.AddRange(Hilfe(v)); }
         var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
         if (bis.Length > 0) { a.Geschafft = true; a.Durch = bis.SelectMany(s => s.Leute).Distinct().Order().ToArray(); a.Gipfeltag = bis.Min(s => s.Tag); a.Stunden = v.Stuecke.Where(s => !s.Abwaerts && s.Leute.Contains(a.Durch[0])).Sum(s => s.Stunden); }
-        // Manche Route hört in der Karte ein paar Meter neben dem Gipfel auf. Wer sie ganz geklettert ist, war oben, nur nicht bei einer, die in der Wand endet. ANNAHME
-        a.Oben = v.Gipfel.SelectMany(x => x.Leute).Concat(a.Geschafft && !InDerWand(ziel) ? a.Durch : Array.Empty<int>()).Where(n => n < 1_000_000).Distinct().Order().ToArray(); if (a.Oben.Length > 0) a.Gipfeltag ??= v.Gipfel.Min(x => x.Tag); a.Flaschen |= v.Stuecke.Any(s => s.MitFlasche.Length > 0);
+        // Hört eine Route knapp neben dem Gipfel auf, gehen sie das Stück noch hinauf. Endet sie weit darunter, zählt nur die Route (FIX-13)
+        a.Oben = v.Gipfel.SelectMany(x => x.Leute).Where(n => n < 1_000_000).Distinct().Order().ToArray(); if (a.Oben.Length > 0) a.Gipfeltag ??= v.Gipfel.Min(x => x.Tag); a.Flaschen |= v.Stuecke.Any(s => s.MitFlasche.Length > 0);
         if (a.Geschafft) a.Stil = Stil(v, a, ziel);
         // Klar genug, um die Wände ringsum zu sehen: der Tag, an dem er am höchsten war, wenn er wenigstens die halbe Route geklettert ist
         double unten = g.Z[start], oben = g.Z[ziel]; var welt = _k.Welt!; var sah = new List<int>(a.SahAlles);
@@ -116,7 +116,7 @@ internal sealed class Fernlauf
         var g = _k.Gelaende!; int k = a.Oben.Length > 0 ? a.Oben[0] : a.Durch[0]; var zug = v.Stuecke.Where(s => s.Leute.Contains(k)).ToArray(); int oben = Array.FindLastIndex(zug, s => !s.Abwaerts && s.Geschafft && s.Felder.Length > 0 && s.Felder[^1] == ziel); var auf = zug.Take(oben + 1).Where(s => !s.Abwaerts).ToArray();
         bool Haken(Leiten.Tourstueck s) => s.Art is Leiten.Fortbewegung.MitHaken or Leiten.Fortbewegung.Pendeln; bool frei = !auf.Any(Haken), ohneSeil = auf.Length > 0 && auf.All(s => s.Leute.Length == 1 && (s.Art == Leiten.Fortbewegung.Gehen || s.Art == Leiten.Fortbewegung.Frei && s.Seil == Seilart.OhneSeil)) && auf.Any(s => s.Art == Leiten.Fortbewegung.Frei);
         // Andere Gipfel im selben Zug: der Weg führt über sie hinweg, meist hinauf, manchmal erst beim Abstieg. Im Verlauf steht nur das Ziel, deshalb zählt, wo er wirklich war
-        string Id(int ort) { var o = g.Orte[ort]; return o.Art != "gipfel" ? "" : _k.Wertregeln.Angabe(o.Name, o.Z, o.NebengipfelVon).Id; }
+        string Id(int ort) { var o = g.Orte[ort]; return o.Art != "gipfel" ? "" : _k.Tourwertung.Buch.Gipfel(ort).Id; }
         var ab = zug.Skip(oben + 1).Where(s => s.Abwaerts).ToArray(); (List<string> Wer, int Schwer) Ueber(Leiten.Tourstueck[] l, bool vorZiel)
         {
             var wer = new List<string>(); int schwer = 0, wert = 0; foreach (var s in l) { if (vorZiel ? wer.Count > 0 : true) wert = Math.Max(wert, s.Wert); foreach (int f in s.Felder) if (f != ziel) foreach (int o in g.OrteAmFeld(f)) if (Id(o) is { Length: > 0 } id && id != _x.Ziel && !wer.Contains(id)) { wer.Add(id); if (!vorZiel) schwer = wert; } }
@@ -162,7 +162,7 @@ internal sealed class Fernlauf
             a.Versuche = Math.Max(a.Versuche, e.Versuche);
         }
         Anlaesse(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
-        a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
+        a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; if (e.Berg.OhneGipfel) a.Oben = Array.Empty<int>(); a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
         if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) a.Gipfeltag = null;
         foreach (var t in e.Leute) if (!t.Hochtraeger && t.M.Lebt) { Koerperlich(a, t.M, a.Ende); } foreach (var (wer, was) in lernt.Fertig()) if (e.Leute.Any(t => t.Nummer == wer && t.M.Lebt)) Merke(wer, was); a.SahAlles = e.Leute.Where(t => !t.Hochtraeger && t.M.Lebt && t.WarOben).Select(t => t.Nummer).ToArray();
         // Was sie am Berg lassen, kommt erst dazu, wenn sie fertig sind, denn sie rechnen neben den anderen her

@@ -28,7 +28,7 @@ public sealed partial class Fernthema
         {
             if (x.Karte != karte || x.Aus is null || x.Expedition || x.AufKarte || x.Ab > K.Heute || x.Aus.Ende < K.Heute || K.Fahrten.Finde(x.Nr) is not { Stand: Fahrtstand.AmBerg } f) continue;
             // Gewürfelt wird noch einmal mit demselben Würfel bis heute früh, was danach kam, gilt nicht mehr. Kommt dabei bis heute etwas anderes heraus, als die Welt schon weiß, bleibt das Team fern
-            var lauf = Lauf(x, true).Auf(eigener ??= g.Eigener(K, _regal)); if (lauf.Tour(K.Heute.ToDateTime(TimeOnly.MinValue)) is not null || lauf.Offen is not { } t || t.Fertig) continue;
+            if (eigener is null || eigener.Welt is { } ew && ew.Zone != Welt.WeltAmBerg.ZoneFuer(ew.Wetter, ew.Gelaende, x.Ziel)) eigener = g.Eigener(K, _regal, x.Ziel); var lauf = Lauf(x, true).Auf(eigener); if (lauf.Tour(K.Heute.ToDateTime(TimeOnly.MinValue)) is not null || lauf.Offen is not { } t || t.Fertig) continue;
             var tot = t.Gruppen.SelectMany(y => y.Leute).Where(l => !l.Lebt).Select(l => l.Nummer).ToHashSet(); if (!tot.SetEquals(x.Leute.Where(w => !K.Bestand.Lebt(w))) || eigener.AufKarte(t, k) is not { } neu) { eigener.Frisch(); continue; }
             x.AufKarte = true; aus.Add((f, k.NimmFern(neu, x.Leute, eigener, lauf.Wurf))); eigener.Frisch();
         }

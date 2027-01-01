@@ -14,6 +14,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private readonly Vorausschau _v; private readonly IReadOnlyList<Mitglied> _wer, _mitLuft; private readonly Gelaende _g; private readonly WeltAmBerg _welt; private Wetterquelle _quelle; private readonly string _zone;
     private readonly Dictionary<(int, bool), Etappenblick> _heute = new(); private DateOnly _tag; private double[]? _auf;
     public Weg Hinauf { get; } public Weg Hinunter { get; }
+    public bool OhneGipfel { get; init; }
     /// <summary>Je Lager die Nummer der Stelle, die dort beginnt. Vorne das Basislager mit 0, hinten der Gipfel.</summary>
     public int[] Lager { get; private set; }
 
@@ -188,6 +189,16 @@ public sealed class Expeditionskarte : IExpeditionsberg
     }
 
     public int Fernglas(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); return wer.Karte is not { } k ? 0 : _welt.Lernen.Fernglas(k, wer.Blick, f, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); }
+
+    private readonly HashSet<(int, int)> _gegangen = new();
+    public void Gegangen(Mitglied wer, int von, int bis, DateOnly tag)
+    {
+        int a = Math.Min(von, bis), b = Math.Max(von, bis); if (wer.Karte is not { } k || a < 0 || b >= Lager.Length || a == b) return; var felder = Hinauf.Stellen.Skip(Lager[a]).Take(Lager[b] - Lager[a]).SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(); k.Geklettert(felder);
+        if (_g.Schutz is not null || !_gegangen.Add((wer.Nummer, a))) return; int f = Feld(b); bool frei = _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12);          // auf dem Etappenblatt gibt es keine Aussicht
+        _welt.Lernen.Geklettert(k, wer.Blick, felder, $"{f}|expedition", frei); _welt.Lernen.Vorbeigehen(k, wer.Blick, f, "expedition", Kern.Welt.Wetter.TagNr(tag), frei, wer.Geher.Ausstattung.Hat("fernglas"));
+    }
+    /// <summary>ANNAHME: Hinauf über Kletterstellen fällt so oft etwas hinunter wie bei einem Fehlversuch am Berg.</summary>
+    public string? Verliert(Mitglied wer, Etappenblick b, DateOnly tag, Zufall wurf) => b.Steil <= 0 ? null : Kleinkram.Verliert(wer.Geher, _v.U.Regeln, () => b.Eis, true, b.Schwerste >= _v.U.Regeln.EisgeraeteAb, wurf);
 
     public int Zuschauen(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); if (wer.Karte is not { } k) return 0; _welt.Lernen.Zuschauen(k, f, 1, _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); return k.Zugeschaut(f); }
     public int Zugeschaut(Mitglied wer, int lager) => wer.Karte?.Zugeschaut(Feld(Math.Min(lager, Lager.Length - 1))) ?? 0;

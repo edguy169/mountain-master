@@ -48,14 +48,16 @@ public sealed class WeltAmBerg
     /// <summary>Wann es in dieser Welt bebt (LAWINEN, L1). Die Großwetterlage hier steht in der Wetterzone.</summary>
     public Erdbeben Erdbeben => _erdbeben ??= Erdbeben.Aus(_daten, Wetter.Saat);
 
-    public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
+    /// <param name="ziel">Der Berg, zu dem es geht. Auf gemeinsamen Karten gilt das Wetter seiner Gegend und nicht das der Nachbarn (FIX-13, Fund 109).</param>
+    /// <param name="zone">Die Wetterzone aus dem Spielstand.</param>
+    public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat, string? ziel = null, string? zone = null)
     {
         Gelaende = gelaende;
         Ausruestung = daten.Einmal(() => new Ausruestung(daten["ausruestung"]));
         Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
         Wetter = Wetter.Aus(daten, saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
-        _daten = daten; Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
+        _daten = daten; Zone = zone ?? ZoneFuer(Wetter, gelaende, ziel) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Beben = daten.Einmal(() => new Bebenregeln(daten)); Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
         Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));
@@ -66,6 +68,9 @@ public sealed class WeltAmBerg
         Wegsuche = NeueWegsuche();
         _routensicht = new Lazy<Routensicht>(() => new Routensicht(Gelaende, Sicht));
     }
+
+    /// <summary>Die Wetterzone für diesen Berg, ohne Angabe die, zu der die meisten Berge der Karte gehören.</summary>
+    public static string? ZoneFuer(Wetter w, Gelaende g, string? ziel) => (string.IsNullOrEmpty(ziel) ? null : w.ZoneAmBerg(ziel)) ?? w.ZoneVon(g);
 
     /// <summary>Eine eigene Wegsuche für einen zweiten Rechengang nebenher.</summary>
     public Wegsuche NeueWegsuche() => new(Gelaende, Feldschaetzung, Regeln);
@@ -90,7 +95,7 @@ public sealed class WeltAmBerg
     {
         ["beben"] = Bebenstaende.Count == 0 ? null : new JsonArray(Bebenstaende.Select(b => (JsonNode?)b.Speichern()).ToArray()),
         ["spuren"] = Spuren.Speichern(), ["abgegangen"] = new JsonObject(Schnee.AbgegangeneHaenge.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value))),
-        ["gegend"] = Gelaende.Ordner, ["felder"] = Gelaende.N, ["jahr"] = Jahr.Jahr, ["saat"] = Wetter.Saat,
+        ["gegend"] = Gelaende.Ordner, ["felder"] = Gelaende.N, ["jahr"] = Jahr.Jahr, ["saat"] = Wetter.Saat, ["zone"] = Zone == Wetter.ZoneVon(Gelaende) ? null : Zone,
         ["karten"] = new JsonObject(_karten.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Speichern()))),
     };
 
@@ -99,7 +104,7 @@ public sealed class WeltAmBerg
     {
         // Hat die Karte nach einem Update andere Felder, passen die gespeicherten Nummern nicht mehr
         if (o["gegend"]!.GetValue<string>() != gelaende.Ordner || o["felder"]!.GetValue<int>() != gelaende.N) throw new SpielstandException("welt.karte_passt_nicht", ("gegend", gelaende.Name));
-        var w = new WeltAmBerg(daten, gelaende, o["jahr"]!.GetValue<int>(), o["saat"]!.GetValue<long>());
+        var w = new WeltAmBerg(daten, gelaende, o["jahr"]!.GetValue<int>(), o["saat"]!.GetValue<long>(), null, o["zone"]?.GetValue<string>());
         foreach (var (nr, k) in o["karten"]!.AsObject())
             w._karten[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = EigeneKarte.Laden(k!.AsObject(), gelaende.Berg, w.Szene);
         // Spielstände von vor S1.5 haben noch keine Spuren

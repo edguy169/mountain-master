@@ -120,7 +120,7 @@ public sealed partial class Abenteuer
         foreach (var m in g.Lebende.ToArray())
         {
             if (geher.Contains(m.Nummer)) { int p = Platz(g, i++); for (double u = uhr, rest = stunden; rest > 1e-9;) { int s = (int)(u % 24 / 8); double t = Math.Min(rest, 8 - u % 8); U.K.Bewege(m.Koerper, Stunde(g, m, p, a, hv, hb, t, an, u), w.Luft[s], _w, Meldungen); u += t; rest -= t; } }
-            else U.K.Raste(m.Koerper, stunden, new Rastplatz(Platzart.OhneSchutz, true), w.Luft[1], _w, Meldungen); if (!m.Lebt) Gestorben(g, m, uhr);
+            else U.K.Raste(m.Koerper, stunden, new Rastplatz(Platzart.OhneSchutz, true), w.Luft[1], _w, Meldungen); if (m.Lebt) Kleinkram.Blendet(U.K, m.Koerper, w.Phase == Phase.Gut && !w.Dunkel, _boden[a.Nr].Eis, stunden, _w, Meldungen); if (!m.Lebt) Gestorben(g, m, uhr);
         }
     }
 
@@ -189,8 +189,13 @@ public sealed partial class Abenteuer
     {
         var w = Heutiges(g); var nacht = WetterAn(g, Heute.AddDays(1)); var a = Karte.AbschnittBei(g.Km); var b = _boden[a.Nr]; double hoehe = Karte.Hoehe(g.Km); bool gegangen = g.HeuteStunden > 0, regen = w.Schritte[2].RegenMm > 0; double ueber = Ueberleben(g);
         ZeltPruefen(g, w, ueber); int leute = g.Lebende.Count(), plaetze = 2 * g.Zelte.Count(z => z != Geraetezustand.Kaputt); double bauen = gegangen && leute > 0 ? Zeltbau(g, a, hoehe, w.Sturm) : 0; int i = 0;
+        // Erst helfen, dann zittern (P129): Was den Tag über warten musste, kommt abends
+        foreach (var l in g.Lebende.ToArray()) if (l.Gemuet.Wartend != Reaktion.Nichts && g.InSpalte.Count == 0) Melde(g, U.G.Nachholen(l.Koerper, l.Gemuet, Abends) == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { l.Nummer }, null, 19);
+        // ANNAHME: Im Sturm oder mit tauben Händen fällt an so einem Tag so oft etwas hinunter wie bei einem Fehlversuch am Berg (FIX-13, Fund 47)
+        if (b.Eis) foreach (var l in g.Lebende.ToArray()) if ((w.Sturm || l.Koerper.TaubeHaende) && Kleinkram.Verliert(l.Geher, U.Bw, () => true, false, false, _w) is { } weg) Melde(g, weg == Teil.Brille ? "abenteuer.brille_weg" : "abenteuer.handschuh_weg", new[] { l.Nummer }, null, 17);
         // Fehlt ein Zelt, graben sie im Schnee eine Höhle, sonst liegen sie im Biwaksack (P123)
         bool hoehle = false; if (plaetze < leute && b.Eis) { var (h, steht) = U.Lager.Baue(new Bauplatz(Unterkunft.Schneehoehle, 3), leute, hoehe, w.Sturm, ueber, _w); hoehle = steht; bauen += h; }
+        if (plaetze < leute && !hoehle) foreach (var (h, m) in Kleinkram.WaermenFuesse(U.K, g.Lebende.ToArray(), 8)) Melde(g, "berg.fuesse_waermen", new[] { h.Nummer, m.Nummer }, null, 22);
         double brauch = leute, satt = Teile(g, leute); double wasser = 1; if (Wueste) { double w0 = leute * U.R.WasserKg; wasser = w0 <= 0 ? 1 : Math.Min(1, g.Wasser / w0); g.Wasser = Math.Max(0, g.Wasser - w0); }
         foreach (var m in g.Lebende.ToArray())
         {
@@ -206,7 +211,7 @@ public sealed partial class Abenteuer
         }
         if (g.Lebende.Any()) { Treibt(g); KameleDursten(g); } ErzaehleKoerper(g); Versorge(g); Rede(g); var alle = g.Lebende.Select(l => l.Nummer).ToArray(); if (gegangen) _zusammen.ImTrupp(Heute, alle, Trage); if (g.Sturmtage == 3) Schwer(g, Tourlage.Sturmtage); if (g.HalbeRationen) Schwer(g, Tourlage.EssenKnapp);
         g.SeitPause = g.Heute is Abenteuertat.Pause or Abenteuertat.Aussitzen or Abenteuertat.Warten ? 0 : g.SeitPause + 1; g.SeitDorf++;
-        if (g.Aktiv && Angabe.Doerfer == Doerfer.JedeWoche && gegangen && g.SeitDorf >= U.R.DorfAlle && g.Lebende.Any()) { if (g.GibtAuf) { g.AufgebenBis = g.Km; Angekommen(g, 18); return; } Iss(g); g.AmOrt = g.Km; Melde(g, "abenteuer.dorf", null, new object[] { Math.Round(EssenTage(g)) }, 18); }
+        if (g.Aktiv && Angabe.Doerfer == Doerfer.JedeWoche && gegangen && g.SeitDorf >= U.R.DorfAlle && g.Lebende.Any()) { if (g.GibtAuf) { g.AufgebenBis = g.Km; Angekommen(g, 18); return; } Iss(g); foreach (var l in g.Lebende) l.Koerper.HandschuhWeg = l.Koerper.BrilleWeg = false; g.AmOrt = g.Km; Melde(g, "abenteuer.dorf", null, new object[] { Math.Round(EssenTage(g)) }, 18); }
     }
     private bool Winter(DateOnly t) => Karte.Breite < 0 ? t.Month is >= 6 and <= 8 : t.Month is 12 or <= 2;
 

@@ -72,6 +72,7 @@
   "berg.erste_oben",
   "berg.gipfel",
   "berg.route_zu_ende",
+  "berg.route_fertig",
   "berg.umkehr",
   "berg.verirrt",
   "berg.unterkuehlt",
@@ -169,7 +170,8 @@
   "berg.morgen",
   "berg.lager_erreicht",
   "berg.zurueck_ohne",
-  "berg.zurueck"
+  "berg.zurueck",
+  "berg.unten_im_tal"
  ],
  "satz": [
   "berg.aufbruch",

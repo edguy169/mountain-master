@@ -220,7 +220,7 @@ public static class Luecken2Tests
             {
                 if (Not(k, i, out var x, out var a, out var g, wer) && k.Bergtour is { } t)
                 {
-                    var ich = t.Gruppen[0]; if (ich.Stand == Gruppenstand.Unterwegs && t.Frage is null && t.Notfrage is null) { Rufe(x, "PruefeNot", a, g); if (x.Frage is { Art: Teamfragenart.Helfen } f) { var leute = ich.Lebende.ToArray(); bool wie = Rufe(a.Tour!, "RuftAndere", g, leute, f.Da, false) is not null; ((List<(DateTime, int[])>)Hole(g.Not!, "Kommen")!).Clear(); int vor = x.Geholfen; k.BeginneSzenen(); k.Szenen!.Spielweise = Spielweise.Ueberspringen; while (k.Szenen.Weiter() is not null) { } Ist.Gleich(wie, x.Geholfen > vor, "er entscheidet wie jeder andere"); Ist.Wahr(x.Frage is null, "die Frage ist weg"); if (wie) ja++; else nein++; } }
+                    var ich = t.Gruppen[0]; if (ich.Stand == Gruppenstand.Unterwegs && t.Frage is null && t.Notfrage is null) { Rufe(x, "PruefeNot", a, g); if (x.Frage is { Art: Teamfragenart.Helfen } f) { var leute = ich.Lebende.ToArray(); bool wie = Rufe(a.Tour!, "RuftAndere", g, leute, f.Da, false) is not null; ((List<(DateTime, int[], double)>)Hole(g.Not!, "Kommen")!).Clear(); int vor = x.Geholfen; k.BeginneSzenen(); k.Szenen!.Spielweise = Spielweise.Ueberspringen; while (k.Szenen.Weiter() is not null) { } Ist.Gleich(wie, x.Geholfen > vor, "er entscheidet wie jeder andere"); Ist.Wahr(x.Frage is null, "die Frage ist weg"); if (wie) ja++; else nein++; } }
                 }
                 k.BeendeTour(); k.BeendeMitAnderen();
             }

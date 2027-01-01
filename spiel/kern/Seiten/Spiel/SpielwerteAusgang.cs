@@ -18,7 +18,7 @@ public sealed partial class Spielwerte
     private (Planlinie? Linie, int Glied, int[] Ab) Geklettert()
     {
         if (_t.OhneRoute || _kern.Gelaende is not { } g) return (Tourlinie, 0, Array.Empty<int>()); var plan = Planlinie; var felder = _kern.Ansicht.LinieAus(plan).Felder;
-        var meine = _kern.Bergtour is { } t ? t.Verlauf.Stuecke.Where(s => s.Leute.Contains(_t.Ich)).ToArray() : Array.Empty<Leiten.Tourstueck>(); var dort = meine.SelectMany(s => s.Felder).ToHashSet(); if (Ex is { } x) foreach (var l in x.Lager.Where(l => l.Steht)) dort.Add(l.Feld);
+        var meine = _kern.Bergtour is { } t ? t.Verlauf.Stuecke.Where(s => s.Leute.Contains(_t.Ich)).ToArray() : Array.Empty<Leiten.Tourstueck>(); var dort = meine.SelectMany(s => s.Felder).ToHashSet(); if (Ex is { } x) { foreach (var l in x.Lager.Where(l => l.Steht)) dort.Add(l.Feld); dort.Add(x.Hoechstes.Feld); }
         int bis = 0; for (int i = 0; i < felder.Count; i++) if (dort.Contains(felder[i])) bis = i; var ab = new List<int>(); foreach (int f in meine.Where(s => s.Abwaerts).SelectMany(s => s.Felder)) if (ab.Count == 0 || ab[^1] != f) ab.Add(f); return (plan, bis, ab.ToArray());
     }
 

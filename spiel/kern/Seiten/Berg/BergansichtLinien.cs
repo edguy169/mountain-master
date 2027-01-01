@@ -172,7 +172,7 @@ public sealed partial class Bergansicht
     {
         if (l.Unbekannte(Karte(q)) == l.Anzahl) yield break;
         var regeln = _kern.Wertregeln;
-        var w = _kern.Tourwertung.Schaetze(l, Planer.Bild.Lies(Karte(q), q.Kopf), q.Art, q.Frei, false, q.Tag, Gipfelort(q));
+        var w = _kern.Tourwertung.Schaetze(l, Planer.Bild.Lies(Karte(q), q.Kopf), q.Art, q.Frei, false, q.Tag, Gipfelort(q), _kern.ObenVon(l));
         if (w is null) yield break;
         yield return Zeile(T("wert.stufe"), Fmt.Zahl(w.Stufe));
         if (w.Gipfel.SelectMany(g => g.Rekorde.Select(r => Tourbericht.Neues(r, g.Berg))).FirstOrDefault(t => t is not null) is { } neu) yield return Zeile(T("wert.neues"), T(neu.Schluessel, neu.Werte.Select(p => (p.Key, (object)p.Value)).ToArray()), "ok");
@@ -181,7 +181,7 @@ public sealed partial class Bergansicht
 
     private int Gipfelort(Bergfrage q)
     {
-        string name = _kern.Wertregeln.AngabeZu(q.Ziel)?.Name ?? q.Berg;
+        if (_kern.Tourwertung.Buch.GipfelZu(q.Ziel) is { Count: > 0 } da) return da[0]; string name = _kern.Wertregeln.AngabeZu(q.Ziel)?.Name ?? q.Berg;
         return G.Gipfel.FirstOrDefault(o => G.Orte[o].Name == name, -1);
     }
 

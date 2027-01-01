@@ -72,7 +72,7 @@ public sealed partial class Ruhmthema
         if (route.Length > 0) Suchen(f, route);
     }
 
-    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true };
+    private bool EndetInDerWand(string ziel, string route) => K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { InDerWand: true } or { OhneGipfel: true };
 
     /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. Bei fernen Touren sagt die Aufstellung, wie viele Hochträger dabei waren. ANNAHME: Ein kleines Team geht in einem Zug.</summary>
     private int Rang(Fahrt f, Bergergebnis e, FerneTourVorbei? fern)

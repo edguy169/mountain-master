@@ -333,15 +333,7 @@ public sealed partial class Unterwegs
     /// <summary>Nach einem Fehlversuch fällt manchmal etwas herunter, was man gerade in der Hand hat (P125): im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh. Auf Schnee und Eis kann es auch die Brille sein (Nachtrag S4.4c).</summary>
     private void Verliert(Lauf a, int i, int feld)
     {
-        var g = a.Leute[i];
-        if (a.Tot[i] || a.Wurf.Random() >= (g.Koerper.TaubeHaende ? _r.VerliertTaub : _r.Verliert)) return;
-        var teile = new List<string>(2); if (!g.Koerper.HandschuhWeg) teile.Add(Teil.Handschuh);
-        if (a.Wurf.Random() < Rechnung.Eisanteil(feld, a.Tag, a.Uhr)) { string geraet = _g.Eis[feld] >= _r.EisgeraeteAb && g.Ausstattung.Hat(Teil.Eisgeraete) ? Teil.Eisgeraete : Teil.Pickel; if (g.Ausstattung.Hat(geraet)) teile.Add(geraet); if (!g.Koerper.BrilleWeg) teile.Add(Teil.Brille); }
-        else if (g.Ausstattung[Teil.Felssicherung] is { } fs && fs.Modell.KaufbarAb <= _r.HammerBis) teile.Add(Teil.Hammer);
-        if (teile.Count == 0) return;
-        string was = a.Verloren[i] = teile[(int)(a.Wurf.Random() * teile.Count)];
-        if (was == Teil.Handschuh) g.Koerper.HandschuhWeg = true; else if (was == Teil.Brille) g.Koerper.BrilleWeg = true;
-        else g.Ausstattung.Verliere(was == Teil.Hammer ? Teil.Felssicherung : was);       // ohne Hammer lassen sich die Haken nicht mehr schlagen
+        if (!a.Tot[i]) a.Verloren[i] = Kern.Entscheiden.Kleinkram.Verliert(a.Leute[i], _r, () => a.Wurf.Random() < Rechnung.Eisanteil(feld, a.Tag, a.Uhr), true, _g.Eis[feld] >= _r.EisgeraeteAb, a.Wurf) ?? a.Verloren[i];
     }
 
     private void Hinterlasse(Stelle st, Vorgehen wie, Versuchsplan plan, double teil)

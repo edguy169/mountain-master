@@ -38,6 +38,8 @@ public sealed class Gelaende
     internal byte[]? Schutz { get; init; }
     /// <summary>Steht im Etappenblatt neben dem Windschutz, wenn das Feld tief im Tal liegt (<see cref="Talwind"/>).</summary>
     internal const byte TalImBlatt = 4;
+    /// <summary>Hier ist man im Tal, an Straße, Bahn oder Ort (<see cref="Bewegung.Abstiegssuche.Talorte"/>).</summary>
+    internal const byte TalortImBlatt = 8;
     /// <summary>Was <see cref="Talwind"/> schon nachgesehen hat, 0 noch nicht, 1 nein, 2 ja.</summary>
     internal byte[] ImTal => _imTal ?? Interlocked.CompareExchange(ref _imTal, new byte[N], null) ?? _imTal; private byte[]? _imTal;
     /// <summary>Auf einem Etappenblatt steht hier zu jedem Feld seine Nummer auf der Karte und wie viele Felder die Karte hat. Feste Würfe nehmen immer die Nummer der Karte, damit fern derselbe Stein zur selben Minute fällt wie nah (P116).</summary>

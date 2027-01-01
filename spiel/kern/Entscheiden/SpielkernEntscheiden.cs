@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
 
     /// <summary>So schwer hat er sich jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn (P110). 0, wo er etwas nicht kennt.</summary>
     private int[]? Gedacht(Berggruppe g)
@@ -49,7 +49,10 @@ public sealed partial class Spielkern
     private IReadOnlyList<Weg> AndereWegeHinunter(Berggruppe g)
     {
         var w = Welt!; int oben = g.Auf.Stellen[^1].FeldBis; string? plan = g.Ab.Route?.Id;
-        return w.Gelaende.Routen.Where(r => r.Felder.Length > 1 && r.Felder[^1] == oben && r.Id != plan && w.Jahr.Routen[r.Nr] == Routenstand.Bekannt).Select(r => Weg.Auf(w.Gelaende, r, Unterwegs.Regeln, true, w.Jahr.Steht)).ToArray();
+        // Endet eine Route knapp neben dem Gipfel, auf dem sie stehen, gehen sie erst das Stück bis zu ihr
+        int feld = g.Auf.Dazu.Length > 0 ? g.Auf.Dazu[0] : oben, ort = GipfelVon(g.Auf); var naehe = ort < 0 ? new HashSet<int>() : w.Gelaende.Routen.Where(r => r.Ziel == Tourwertung.Buch.Gipfel(ort).Id).Select(r => r.Nr).ToHashSet();
+        return w.Gelaende.Routen.Where(r => r.Felder.Length > 1 && (r.Felder[^1] == oben || r.Felder[^1] == feld || naehe.Contains(r.Nr)) && r.Id != plan && w.Jahr.Routen[r.Nr] == Routenstand.Bekannt)
+            .Select(r => { var auf = BisOben(Weg.Auf(w.Gelaende, r, Unterwegs.Regeln, false, w.Jahr.Steht)); return auf.Stellen[^1].FeldBis != oben ? null : EigenHinunter(auf, () => Weg.Auf(w.Gelaende, r, Unterwegs.Regeln, true, w.Jahr.Steht)); }).OfType<Weg>().ToArray();
     }
 
     /// <summary>
@@ -70,6 +73,7 @@ public sealed partial class Spielkern
         return null;
     }
     private bool InDerWand(int feld) => Blatt is { } b ? b.EndetInDerWand(feld) : Linien.Wandende.Von(Gelaende!, feld, Linienplaner.Regeln) == Linien.Linienende.InDerWand;
+    private bool ImTal(int feld) => Bewegung.Abstiegssuche.Talorte(Gelaende!).Contains(feld);
     /// <summary>Eine eigene Linie kommt ins Linienbuch, damit der Wert der Tour sie später findet (P340).</summary>
     private string? TrageLinieEin(Weg weg)
     {
@@ -107,7 +111,7 @@ public sealed partial class Spielkern
     /// <summary>Bringt die Tour einen Rekord? ANNAHME: Gezählt wird, was man vorher weiß: Die Route oder der Gipfel ist noch nie begangen, noch nie im Winter, ein Achttausender noch nie ohne Flasche oder, wenn sie frei klettern wollen, die Route noch nie frei.</summary>
     private bool BringtRekord(Bergtour t, Berggruppe g)
     {
-        var v = t.Verlauf; if (v.Expedition) return Expedition?.Rekord == true; if (g.NurHin || g.NurHinunter) return false; var buch = Tourwertung.Buch; int oben = Gelaende!.OrteAmFeld(g.Auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1); var gipfel = oben >= 0 ? buch.AmBerg(oben) : null; var route = v.Ziellinie is { } id ? buch.AnRoute(id) : null;
+        var v = t.Verlauf; if (v.Expedition) return Expedition?.Rekord == true; if (g.NurHin || g.NurHinunter) return false; var buch = Tourwertung.Buch; int oben = GipfelVon(g.Auf); var gipfel = oben >= 0 ? buch.AmBerg(oben) : null; var route = v.Ziellinie is { } id ? buch.AnRoute(id) : null;
         if (gipfel is { Begangen: 0 } || route is { Begangen: 0 } || g.Frei && route is { Frei: 0 }) return true; if (oben >= 0 && buch.Gipfel(oben).Hoehe >= 8000 && gipfel!.OhneFlasche == 0 && g.Leute.All(l => !l.HatLuft)) return true; return oben >= 0 && Wertregeln.IstWinter(v.Beginn, buch.Gipfel(oben).Breite) && (gipfel!.Winter == 0 || route is { Winter: 0 });
     }
 
@@ -118,7 +122,7 @@ public sealed partial class Spielkern
     private void LadeTour(System.Text.Json.Nodes.JsonObject stand, Zufall wuerfel)
     {
         Seilpartner = Seilpartner.Laden(stand[SeilpartnerImStand] as System.Text.Json.Nodes.JsonArray); Bergtour = null; if (stand[BergtourImStand] is not System.Text.Json.Nodes.JsonObject o) return;
-        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.HatGeholfen, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Rolle, Bergtour.Gedacht, Bergtour.AndereWegeHinunter, Bergtour.SteinVon) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, HatGeholfen, SchwererTag, TagZusammen, RolleBei, Gedacht, AndereWegeHinunter, SteinVon); MitUmstaenden(Bergtour); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
+        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.HatGeholfen, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Rolle, Bergtour.Gedacht, Bergtour.AndereWegeHinunter, Bergtour.ImTal, Bergtour.SteinVon) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, HatGeholfen, SchwererTag, TagZusammen, RolleBei, Gedacht, AndereWegeHinunter, ImTal, SteinVon); MitUmstaenden(Bergtour); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

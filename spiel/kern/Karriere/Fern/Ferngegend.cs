@@ -22,16 +22,17 @@ internal sealed class Ferngegend
         foreach (byte[] s in Zustand.Stuecke) try { b = b.Vereint(Blattdatei.Lies(s)); } catch (InvalidDataException) { } return b;
     }
     /// <summary>Der Rechenkern für dieses Jahr. In einem neuen Jahr kennt die Szene die Routen des alten (P168).</summary>
-    public Spielkern Kern(Karrierewelt k, Blattregal regal)
+    /// <param name="ziel">Der Berg, zu dem es geht. Liegt er in einer anderen Wetterzone als der vorige, wird der Kern neu gebaut (FIX-13, Fund 109).</param>
+    public Spielkern Kern(Karrierewelt k, Blattregal regal, string? ziel = null)
     {
-        int jahr = Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020); if (_kern is not null && _jahr == jahr) return _kern; Sichere(); (_blatt, _kern) = (null, null); var b = Blatt(regal); _kern = Neu(k.Kern, b, jahr, k.Saat); _jahr = jahr; return _kern;
+        int jahr = Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020); bool anders = _kern is { Welt: { } da } && ziel is not null && da.Zone != WeltAmBerg.ZoneFuer(da.Wetter, da.Gelaende, ziel); if (_kern is not null && _jahr == jahr && !anders) return _kern; Sichere(); if (_jahr != jahr) _blatt = null; _kern = null; var b = Blatt(regal); _kern = Neu(k.Kern, b, jahr, k.Saat, ziel); _jahr = jahr; return _kern;
     }
     /// <summary>Ein eigener Kern mit demselben Zustand, für eine Expedition, die nebenher gerechnet wird.</summary>
-    public Spielkern Eigener(Karrierewelt k, Blattregal regal) { Sichere(); var b = Blatt(regal); return Neu(k.Kern, b, Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020), k.Saat); }
+    public Spielkern Eigener(Karrierewelt k, Blattregal regal, string? ziel = null) { Sichere(); var b = Blatt(regal); return Neu(k.Kern, b, Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020), k.Saat, ziel); }
 
-    private Spielkern Neu(Spielkern haupt, Etappenblatt b, int jahr, long saat)
+    private Spielkern Neu(Spielkern haupt, Etappenblatt b, int jahr, long saat, string? ziel)
     {
-        var k = haupt.FuerBlatt(b, jahr, saat); k.Welt!.InDerKarriere = true; Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); k.Vorausschau.Staende.UnionWith(Zustand.Staende.Select(b.ImBlatt).Where(f => f >= 0)); return k;
+        var k = haupt.FuerBlatt(b, jahr, saat, ziel); k.Welt!.InDerKarriere = true; Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); k.Vorausschau.Staende.UnionWith(Zustand.Staende.Select(b.ImBlatt).Where(f => f >= 0)); return k;
     }
     internal static void Setze(Spielkern k, Etappenblatt b, JsonObject? haken, JsonObject? seile, IEnumerable<(int Feld, int Minute)> spur)
     {

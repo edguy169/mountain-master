@@ -56,6 +56,11 @@ public sealed partial class Etappenblatt
     /// <summary>Die Einblicke sind groß und nur beim Planen wichtig. Ausgepackt werden sie erst, wenn jemand danach fragt.</summary>
     public required Func<Einblick[]> Blickquelle { get; init; }
 
+    /// <summary>Zu jeder Route und Linie, wie es von ihrem Ende auf den Gipfel geht (FIX-13). Null steht bei denen, die weit darunter oder in der Wand enden. Was hier fehlt, wird auf dem Blatt gesucht.</summary>
+    public IReadOnlyDictionary<string, Bewegung.Gipfelstueck?> Obenauf { get; init; } = new Dictionary<string, Bewegung.Gipfelstueck?>(StringComparer.Ordinal);
+    /// <summary>Endet diese Route weit unter dem Gipfel?</summary>
+    public bool OhneGipfel(string route) => Obenauf.TryGetValue(route, out var s) && s is null;
+
     /// <summary>Das Gelände für den Rechenkern. Es enthält nur, was im Blatt steht, gerechnet wird darauf wie auf jeder Karte.</summary>
     public Gelaende Gelaende => _gelaende ??= Grundblatt?.Gelaende.MitRouten(Routen) ?? new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
     /// <summary>Hat es dieselben Felder wie ein anderes und nur andere Routen, teilen sich beide das Gelände (FIX-9).</summary>
