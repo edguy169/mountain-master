@@ -9,7 +9,7 @@ namespace MountainMaster.Tests.Karriere.Fix11;
 public static class WeiterspielenTests
 {
     /// <summary>Seiten, die dem Spieler Fragen stellen, die Antwort gibt die Prüfung.</summary>
-    internal sealed class Fragt : SeitenPlatzhalter { public override int Version => 1; public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
+    internal sealed class Fragt : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
     internal static readonly Themenwahl MitFragen = Themenwahl.Echt.Statt("seiten", () => new Fragt());
     private static Kletterer Neu(Karrierewelt k) => NeuerKletterer.Gewuerfelt(k.Kern.Anlage, k.Kern.Kartei, k.Kern.Wuerfel, k.Heute.Year).Fertig(k.Kern.Kartei, k.Kern.Wuerfel);
     private static int Vorgemerkt(Karrierewelt k, string art) => k.Vormerkliste.Fuer(k.Spieler).Count(v => v.Art == art);

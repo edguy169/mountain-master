@@ -58,7 +58,7 @@ internal sealed class Geldprobe
     /// <summary>Ist etwas gesetzt, ist jede Reise so.</summary>
     public Reiseweg? Weg = new(1, 1, 50, .5);
     public bool Oben = false;
-    private sealed class Seiten : SeitenPlatzhalter { public override int Version => 1; public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
+    private sealed class Seiten : Kern.Seiten.Karriere.Seitenthema { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
 
     public static Geldprobe Neu(bool spieler = false, long saat = 1, int leute = 150, string land = "GERMAN", string ort = "München", int alter = 30)
     {
