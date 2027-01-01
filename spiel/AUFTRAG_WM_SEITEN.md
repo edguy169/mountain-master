@@ -71,3 +71,16 @@ Nach den Entwürfen `climbers_you`, `climbers_other`, `climber_*`, `your_history
 ## Fertig heißt
 
 Jede Seite über die echten Knöpfe bedient, in 1280 mal 720 und 1920 mal 1080, in beiden Sprachen nichts abgeschnitten, Bilder in `spiel/fotos/wm/`, Bericht `spiel/BERICHT_WM_SEITEN_<Teil>.md` mit je einem Bild pro Seite.
+
+## Entschieden zu den Entwürfen von Teil A (Auftraggeber, 01.01.2027)
+
+1. **Keine eigene Stiftung.** Vereine und Stiftungen, die man um Geld bittet, bleiben.
+2. **Post** zeigt nur Einladungen, Antworten und Angebote. Todesnachrichten, Glückwünsche und Ähnliches kommen ins Tagebuch, eine Todesnachricht hält das Spiel zusätzlich an.
+3. **Schrift der Zeitung** wie im alten Entwurf.
+4. **Briefe** in der Ichform des Absenders, die Sätze schreibt später TEXTE.
+5. **Bücher und Filme** sind keine eigene Seite. Auf „Arbeit und Geld“ steht ein Kasten mit dem laufenden Vertrag oder Angebot, ein Klick öffnet ein Blatt über der Seite (Anfrage 47). Geschrieben wird im Wochenplan.
+
+Noch zu ändern (Betreuer): beim Einlagern auch einzelne eigene Teile zeigen (Merkliste 58), Sperre ohne Genehmigung aus dem Kern nehmen statt fest 5 Jahre, frühere Tote in der Hall of Fame mit Gesicht.
+6. **Kredit** schrumpft auf eine Zeile mit Knopf, der ein Blatt über der Seite öffnet. Dadurch ist Platz für den Kasten Bücher und Filme.
+
+**Freigegeben zum Bauen (Auftraggeber, 01.01.2027, 11:36 Uhr): Teil D samt allen Seiten aus Teil A, Chat S6.** Reihenfolge: Porträtfarben, dann die Seiten aus Teil A, dann Welt und Berg, dann Spielstände.

@@ -35,6 +35,6 @@ Jeder Chat gehört zu genau einem Strang. Ein neuer Auftrag kommt erst, wenn der
 
 TEXTE: Proberunden fertig, wartet auf TEXTWERTE. Prompt ausgegeben (11:33 Uhr): S4c, `AUFTRAG_TEXTWERTE.md`, danach Funde des World Mode beheben.
 
-S6: 13 Entwürfe fertig (11:32 Uhr), der Auftraggeber sieht sie an.
+S6: Entwürfe angenommen, Prompt zum Bauen ausgegeben (11:37 Uhr, Teil D samt Seiten aus Teil A).
 
 Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seiten des World Mode, `AUFTRAG_WM_SEITEN.md`, Teile A, B, C).
