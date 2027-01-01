@@ -48,3 +48,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **14:50 Uhr, geprüft und angenommen:** 5A (Prüfer 1 am Prototyp, 61 Funde, 3 schwer), 5F (Prüfer 7 im World Mode, 19 Funde), S4e (EICHEN-M, beide Teile, nur gemessen). Am Prototyp fehlen noch 5H und 5I, dann 5D. Im World Mode fehlt nur noch 5D, von ihm kam seit dem Start nichts auf GitHub.
 
 **15:20 Uhr:** 5D abgegeben und angenommen, `BERICHT_REDWM.md` auf `redwm`, 82 Punkte (8 schwer, 43 mittel, 31 klein). Damit ist die Prüfung des World Mode Kerns fertig, die Liste ist der Auftrag zum Beheben. Fragen 1 bis 4 wie vorgeschlagen. Frage 5 (161 Annahmen) geht der Betreuer durch und legt nur vor, was man im Spiel merkt.
+
+**16:20 Uhr:** S6 mit Teil D fertig, angenommen (Prüfungen grün). WM-LEUTE hat bis 15:58 hochgeladen, der Bericht zur Nacharbeit fehlt noch. WM-ZEIT, Teil B: alle Seiten gebaut, Bericht noch Zwischenstand. 5F arbeitet am Prototyp (`BERICHT_REDPROTO_7F.md`), doppelt zu 5H, soll mit den zwei Funden zur Kindheit abgeben.
