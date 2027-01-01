@@ -1,0 +1,9 @@
+stimmt	Zahltag	Expedition: Abreise minus Frist	soll 01/16/1963	ist 01/16/1963
+stimmt	Arbeitet	freier Tag: davor, am Tag, danach	soll True False True	ist True False True
+stimmt	Arbeitet	gesperrt bis zum Tag: davor nein, am Tag wieder	soll False True	ist False True
+stimmt	DarfVermarkten	24 Fälle: ein Tag vor Ablauf des Jahres und genau am Jahrestag	soll 0	ist 0
+stimmt	WasSagtDieStiftung	Entscheidung genau am Zahltag: zu spät	soll ZuSpaet	ist ZuSpaet
+stimmt	WasSagtDieStiftung	Entscheidung einen Tag vor dem Zahltag: nicht zu spät	soll False	ist False
+stimmt	Termin	31.1. zählt nicht mehr, dann 30.9.	soll 09/30/1980	ist 09/30/1980
+stimmt	Termin	30.1.	soll 01/31/1980	ist 01/31/1980
+stimmt 8, Abweichung 0

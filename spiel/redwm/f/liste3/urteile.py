@@ -1,0 +1,72 @@
+# Jede Zeile der Liste 3 bekommt ein Ergebnis. Aufruf vom Wurzelordner, nach grenzen.py und klassen.py.
+import collections, pathlib
+rows = [l.split('\t') for l in open('spiel/redwm/f/liste3/klassen.tsv').read().splitlines()]
+# Nachgerechnet: Datei, Methode, Textstück der Zeile, Probe
+N = '''GeldKonto.cs|Zahle|Konto(wer) < betrag - davon|grenze
+GeldHaushalt.cs|MieteWohnung|Konto(wer) < kosten|grenze
+GeldHaushalt.cs|KaufeWohnung|Konto(wer) < preis - kredit|grenze
+GeldHaushalt.cs|KaufeWohnung|kredit < 0|grenze
+GeldHaushalt.cs|KaufeFahrzeug|Konto(wer) < R.Fahrzeugpreis|grenze3
+Privatleben.cs|FahrtZusammenWeg|tage < 1|grenze
+Privatleben.cs|FragtNachTreffen|K.Bestand.Alter(wen) < 18|grenze, grenze3
+Leutethema.cs|KannKlettern|>= 14|grenze
+GeldEreignisse.cs|FragtBank|betrag <= 0|grenze
+GeldEreignisse.cs|FragtBank|Alter(ich) < 18|grenze
+GeldKredit.cs|NimmKredit|betrag <= 0|grenze2
+GeldKredit.cs|Kreditrahmen|Alter(wer) < 18|grenze
+GeldUrlaub.cs|NimmFrei|bis < von|grenze
+GeldBeruf.cs|WechsleBeruf|AddMonths(12) > K.Heute|grenze
+Fahrten.cs|Frei|f.Abreise < bis|grenze
+Fragen.cs|Beantworte|wahl < 0|grenze
+RuhmGeschichte.cs|NenneRoute|> 60|grenze
+GeldGeber.cs|GeberZahlt|betrag < 0|grenze2
+GeldGeber.cs|GeberZahlt|da < betrag|grenze2
+GeldGeber.cs|GeberGibt|betrag < 0|grenze2
+GeldKredit.cs|ZahleRaten|g.Stand >= k.Rate|grenze2
+GeldKredit.cs|ZahleRaten|k.Bezahlt >= 12|grenze2
+GeldKredit.cs|ZahleRaten|AddMonths(R.D|grenze2
+Streit.cs|Entschuldige|D.Entschuldigung.WiederNach|grenze2
+Streit.cs|Entschuldige|D.Entschuldigung.Ab|grenze2
+Heimlich.cs|FrageStrafe|>= s.Offen|grenze2
+Heimlich.cs|ZahltStrafen|>= s.Offen|grenze2
+RuhmEhrung.cs|PruefeEhrung|_halleAb|grenze2
+GeldGeber.cs|VereinNimmt|Ansehen(wer) >=|grenze2
+Genehmigungen.cs|KeineChance|AddMonths(-r.VorlaufMonate)|grenze3
+Einlagern.cs|MieteFaellig|Konto(wer) >= m|grenze3
+Zuhause.cs|FragtNachFest|Konto(K.Spieler) < geld|grenze3
+Privatleben.cs|Frage|MonateZusammen|grenze3
+Privatleben.cs|Frage|l.Heirat > 0|grenze3
+LeuteKinder.cs|KindMitnehmen|alter >= 18|grenze3
+GeldregelnGeber.cs|Gibt|jahr >= Ab|grenze4
+Geldregeln.cs|SindFerien|tag >= von|grenze4
+Geldregeln.cs|NachDenFerien|bis >= tag|grenze4
+Geldregeln.cs|GibtArbeit|ski <= jahr|grenze4
+PlanungsregelnZahlen.cs|NochEinVersuch|tageUebrig <|grenze4
+PlanungsregelnZahlen.cs|HeimMitVerfassung|v < _heimUnter|grenze4
+PlanungsregelnZahlen.cs|FaehrtTrotzdem|_abMonatslohn|grenze4
+PlanungsregelnZahlen.cs|Angebot|verlust > h|grenze4
+Planungsregeln.cs|AlsTraum|schritte >= TraumVon|grenze4
+Genehmigungsregeln.cs|Ostblock|jahr <= _ostblockBis|grenze4
+Staat.cs|PassKlappt|von.Year >|grenze4
+Fernregeln.cs|MitFlaschen|jahr < 1978|grenze4
+Fernregeln.cs|MitFlaschen|braucht > 0|grenze4
+GeldUrlaub.cs|Arbeitet|GesperrtBis > tag|grenze5
+GeldUrlaub.cs|Arbeitet|x.Von <= tag|grenze5
+GeldRechte.cs|DarfVermarkten|AddYears(1)|grenze5
+GeldStiftung.cs|WasSagtDieStiftung|>= Frist(f)|grenze5
+GeldStiftung.cs|Termin|t > ab|grenze5'''
+nach = [z.split('|') for z in N.splitlines()]
+benutzt = collections.Counter()
+out = []
+for r in rows:
+    klasse, art, datei, zeile, methode, code = r
+    if klasse != 'Tor': urteil, grund = 'kein Tor', klasse[10:]
+    else:
+        treffer = [n for n in nach if datei.endswith('/' + n[0]) and methode == n[1] and n[2] in code]
+        if treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
+        else: urteil, grund = 'Verdacht', 'nur gelesen, Grenze nicht nachgerechnet'
+    out.append((urteil, art, datei, zeile, methode, grund, code))
+pathlib.Path('spiel/redwm/f/liste3/ergebnis.tsv').write_text(''.join('\t'.join(o) + '\n' for o in out))
+print(collections.Counter(o[0] for o in out))
+print(collections.Counter((o[1], o[0]) for o in out))
+print('Proben ohne Zeile:', [(n[0], n[1], n[2]) for n in nach if not benutzt[(n[0], n[1], n[2])]])

@@ -20,6 +20,6 @@ for f in sorted(W.rglob('*.cs')):
         if not vergleich.search(code): continue
         if re.match(r'for \(', code) and len(vergleich.findall(code)) == 1: continue
         art = 'Geld' if geld.search(code) else 'Tor' if tor else 'Leute' if leute.search(code) else 'Frist' if frist.search(code) else 'Rest'
-        rows.append((art, str(f.relative_to(W)), str(nr), methode, s[:260]))
+        rows.append((art, str(f.relative_to(W)), str(nr), methode, s.replace("\t", " ")))
 (pathlib.Path('spiel/redwm/f/liste3/grenzen.tsv')).write_text(''.join('\t'.join(r) + '\n' for r in rows))
 print(len(rows), dict(collections.Counter(r[0] for r in rows)))
