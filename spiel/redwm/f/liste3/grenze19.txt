@@ -1,0 +1,67 @@
+stimmt	Privatdaten 220 ab wann ein Berg viele Tote hat	9 Tote, Grenze 10	soll False	ist False
+stimmt	Privatdaten 220 ab wann ein Berg viele Tote hat	10 Tote, Grenze 10	soll True	ist True
+stimmt	Privatdaten 220 ab wann ein Berg viele Tote hat	11 Tote, Grenze 10	soll True	ist True
+stimmt	Privatdaten 221 weltberühmt ab Bergwert	Wert 99, Grenze 100	soll False	ist False
+stimmt	Privatdaten 221 weltberühmt ab Bergwert	Wert 100, Grenze 100	soll True	ist True
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 0, Jahr 1999	soll False	ist False
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 1, Jahr 1999	soll False	ist False
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 2, Jahr 1999	soll True	ist True
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 0, Jahr 2000	soll False	ist False
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 1, Jahr 2000	soll True	ist True
+stimmt	Privatdaten 232 keine Hochzeit nötig	eigener Kopf 2, Jahr 2000	soll True	ist True
+stimmt	Bekannte 81 hört auf den Spieler	Vertrauen 59.99, Grenze 60, stur False	soll False	ist False
+stimmt	Bekannte 81 hört auf den Spieler	Vertrauen 60, Grenze 60, stur False	soll True	ist True
+stimmt	Bekannte 81 hört auf den Spieler	Vertrauen 74.99, Grenze 60, stur False	soll True	ist True
+stimmt	Bekannte 81 hört auf den Spieler	Vertrauen 75, Grenze 60, stur False	soll True	ist True
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 1 von 1, große Expedition False, Leiter 2	soll Ja	ist Ja
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 2 von 1, große Expedition False, Leiter 2	soll Ja	ist Ja
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 3 von 1, große Expedition False, Leiter 2	soll Ja	ist Ja
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 1 von 2, große Expedition True, Leiter 2	soll NurBasislager	ist NurBasislager
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 2 von 2, große Expedition True, Leiter 2	soll Ja	ist Ja
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 3 von 2, große Expedition True, Leiter 2	soll Ja	ist Ja
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 0 von 1, große Expedition False, Leiter 3	soll Nein	ist Nein
+stimmt	LeuteFrauen 26 wann eine Frau mitdarf	Punkte 0 von 2, große Expedition True, Leiter 3	soll Nein	ist Nein
+stimmt	GeldregelnGeber 121 neue Talentförderung bis ein Jahr vor Schluss	24 Jahre, Schluss 26	soll True	ist True
+stimmt	GeldregelnGeber 121 neue Talentförderung bis ein Jahr vor Schluss	25 Jahre, Schluss 26	soll False	ist False
+stimmt	GeldregelnGeber 121 neue Talentförderung bis ein Jahr vor Schluss	26 Jahre, Schluss 26	soll False	ist False
+stimmt	GeldregelnGeber 122 Frauenförderung ab 1980	Frau, 1979	soll False	ist False
+stimmt	GeldregelnGeber 122 Frauenförderung ab 1980	Frau, 1980	soll True	ist True
+stimmt	GeldregelnGeber 122 Frauenförderung ab 1980	Mann, 1990	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 46 (1221 bis 320), Tag vor Beginn	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 46 (1221 bis 320), erster Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 46 (1221 bis 320), letzter Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 46 (1221 bis 320), Tag danach	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite -33 (621 bis 922), Tag vor Beginn	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite -33 (621 bis 922), erster Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite -33 (621 bis 922), letzter Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite -33 (621 bis 922), Tag danach	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 0 ohne Winter	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 28 (1221 bis 320), Tag vor Beginn	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 28 (1221 bis 320), erster Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 28 (1221 bis 320), letzter Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 28 (1221 bis 320), Tag danach	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 63 (1221 bis 320), Tag vor Beginn	soll False	ist False
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 63 (1221 bis 320), erster Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 63 (1221 bis 320), letzter Tag	soll True	ist True
+stimmt	Jahreszeiten 47 Winterbegehung	Breite 63 (1221 bis 320), Tag danach	soll False	ist False
+stimmt	Angaben 92 gesund ohne Nachwirkung	alles unberührt	soll True	ist True
+stimmt	Angaben 92 gesund ohne Nachwirkung	krank bis gestern	soll True	ist True
+stimmt	Angaben 92 gesund ohne Nachwirkung	krank bis heute	soll False	ist False
+stimmt	Angaben 92 gesund ohne Nachwirkung	Verfassung 99,9	soll False	ist False
+stimmt	Angaben 92 gesund ohne Nachwirkung	Trauer 0,1	soll False	ist False
+stimmt	Angaben 92 gesund ohne Nachwirkung	Energie 99,9	soll False	ist False
+stimmt	PlanungMitkommen 170 eigenes Team nur mit einem halben Jahr Vorlauf	Abreise in 179 Tagen	soll False	ist False
+stimmt	PlanungMitkommen 170 eigenes Team nur mit einem halben Jahr Vorlauf	Abreise in 180 Tagen	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Training, Kosten 999.99 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Training, Kosten 1000 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Training, Kosten 1000.01 bei Grenze 1000	soll False	ist False
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Normal, Kosten 999.99 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Normal, Kosten 1000 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Normal, Kosten 1000.01 bei Grenze 1000	soll False	ist False
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Gross, Kosten 999.99 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Gross, Kosten 1000 bei Grenze 1000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Gross, Kosten 1000.01 bei Grenze 1000	soll False	ist False
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Traum, Kosten 3999.99 bei Grenze 4000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Traum, Kosten 4000 bei Grenze 4000	soll True	ist True
+stimmt	PlanungsregelnZahlen 78 ohne Ausweichplan nur, wenn es nicht zu teuer ist	Traum, Kosten 4000.01 bei Grenze 4000	soll False	ist False
+info	stimmt 66, Abweichung 0

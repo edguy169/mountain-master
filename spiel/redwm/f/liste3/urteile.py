@@ -152,7 +152,18 @@ Beben.cs|LetztesStarkes||grenze18
 Mentor.cs|Sucht|Alter(wer) is|grenze18
 Zuhause.cs|VersprichtReise||grenze18
 LeuteKinder.cs|MerkeKind|tag < K.Heute|grenze18
-Tricks.cs|Redet||grenze18'''
+Tricks.cs|Redet||grenze18
+Privatdaten.cs|VieleTote||grenze19
+Privatdaten.cs|Weltberuehmt||grenze19
+Privatdaten.cs|BrauchtKeineHochzeit||grenze19
+GeldregelnGeber.cs|Passt|talente_schluss|grenze19
+GeldregelnGeber.cs|Passt|jahr >= 1980|grenze19
+Jahreszeiten.cs|Winterbegehung||grenze19
+Angaben.cs|Leer||grenze19
+PlanungMitkommen.cs|NimmtEigenesTeam|< 180|grenze19
+PlanungsregelnZahlen.cs|FaehrtHin||grenze19
+Bekannte.cs|HoertAufDenSpieler||grenze19
+LeuteFrauen.cs|NimmtFrauMit|punkte >= braucht|grenze19'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []
