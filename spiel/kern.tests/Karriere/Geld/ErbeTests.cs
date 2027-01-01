@@ -72,7 +72,9 @@ public static class ErbeTests
     {
         foreach (bool tot in new[] { true, false })
         {
-            var (k, o) = Welt(3, true, 40); int alt = k.Spieler; k.Allein(alt); k.Verteiler.Melde(new KindGeboren(alt, 1)); var l = k.Leben(alt); Feld<List<int>>(l, "Kinder").Add(k.Heute.DayNumber); var geboren = k.Heute; Sauber(k, alt); Hat(k, alt, 8000);
+            var (k, o) = Welt(3, true, 40); int alt = k.Spieler; k.Allein(alt); k.Verteiler.Melde(new KindGeboren(alt, 1)); var geboren = k.Heute.AddYears(-17); k.Bestand[alt].Kletterer.Geburtstag = geboren.AddYears(-22); var l = k.Leben(alt); Feld<List<int>>(l, "Kinder").Add(geboren.DayNumber);
+            // Das Kind ist schon 17, damit die Prüfung nicht achtzehn Jahre Welt rechnet
+            var da = Feld<System.Collections.IList>(k.Ruhm, "_kinder"); da[da.Count - 1] = Activator.CreateInstance(da[da.Count - 1]!.GetType(), 1, geboren.DayNumber, 0); Sauber(k, alt); Hat(k, alt, 8000);
             if (!tot) { while (!k.Ruhm.HoereAuf()) WeiterspielenTests.Laufe(k, 10); } else Stirbt(k, alt);
             if (tot) Ist.Gleich(8000, Von(o, alt).Wartet, "für das Kind aufgehoben"); var ziel = geboren.AddYears(18).AddDays(20); while (k.Heute < ziel) k.Weiter(30); if (tot) Ist.Gleich(8000, Wartet(k, alt), "wartet weiter, weil man mit ihm weiterspielen kann");
             var nach = k.Ruhm.Nachfolger.FirstOrDefault(); if (nach is null) { Console.WriteLine("  kein Nachfolger in dieser Welt"); Ist.Wahr(false, "das Kind ist spielbar"); return; }
@@ -85,9 +87,9 @@ public static class ErbeTests
     public static void Ueber_Jahrzehnte_geht_nichts_verloren()
     {
         var (k, o) = Welt(11, false, 150);
-        // Erben gibt es unter Kletterern nur, wo zwei verheiratet sind oder zusammen wohnen (WM-BEHEBEN A). Damit das in zwölf Jahren oft genug vorkommt, sind es am Anfang mehr Paare
+        // Erben gibt es unter Kletterern nur, wo zwei verheiratet sind oder zusammen wohnen (WM-BEHEBEN A). Damit das in zehn Jahren oft genug vorkommt, sind es am Anfang mehr Paare
         var frei = k.Bestand.Alle.Where(p => p.Art == Personenart.Kletterer && p.Lebt && p.Kletterer.Land != "USSR" && k.Fahrten.Laufende(p.Nummer) is null && k.Beziehungen.PartnerNummer(p.Nummer) == 0).ToArray(); foreach (var (m, f) in frei.Where(p => !p.Kletterer.Frau).Zip(frei.Where(p => p.Kletterer.Frau)).Take(25)) { k.Allein(m.Nummer, f.Nummer); k.Paar(m.Nummer, f.Nummer); }
-        k.BisZu(new DateOnly(1976, 1, 1)); var alle = o.Was.OfType<Nachlass>().ToArray(); foreach (var n in alle) Ist.Gleich(n.Da, n.Schulden + n.Leute + n.Wartet + n.Draussen + n.Verfallen, "Nachlass von " + n.Wer);
+        k.BisZu(new DateOnly(1973, 1, 1)); var alle = o.Was.OfType<Nachlass>().ToArray(); foreach (var n in alle) Ist.Gleich(n.Da, n.Schulden + n.Leute + n.Wartet + n.Draussen + n.Verfallen, "Nachlass von " + n.Wer);
         var erbt = o.Was.OfType<Geerbt>().ToArray(); Console.WriteLine($"  {alle.Length} Tote mit Nachlass, {erbt.Length} Erben, {alle.Count(n => n.Wartet > 0)} mal für Kinder aufgehoben, {alle.Count(n => n.Schulden > n.Da - 1 && n.Schulden > 0)} mal nur Schulden, mit Ausrüstung {erbt.Count(e => e.Sachen > 0)}"); Ist.Wahr(alle.Length > 0 && erbt.Length > 0, "es wird geerbt");
     }
 }

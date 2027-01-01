@@ -150,3 +150,6 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | S4e, EICHEN-N | Essen zu Ende im Lager | Ab wann das Spiel anhält und fragt | Sobald kein Gas oder Essen mehr für den nächsten Tag da ist | Eingebaut, Annahme |
 | 01.01.2027 | S4e, EICHEN-N | Ohne Flasche | Wie viel Können in Höhe man braucht | Zwei Stellen sagen Verschiedenes: 6 und ab 8.400 m 9 in `fern.json`, 8 und 9 in der Planung. Eine davon muss gelten | Offen, Vorschlag 6 und 9 |
 | 01.01.2027 | S4e, EICHEN-N | Zwanzig Werte aus alten Eichrunden | Ob sie bleiben | Tabelle mit Vorschlag je Wert in `FLICKEN_EICHEN.md` | Offen, nach den Karten |
+| 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Kriegsgebiet und Familie | Wie gefährlich ein Kriegsgebiet für Partner und Familie klingt | ANNAHME: So gefährlich wie ein Berg mit vielen Toten, keine neue Zahl | So lassen |
+| 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Geerbtes Haus mit Kredit | Was mit dem Kredit geschieht, solange ein Kind unter 18 auf das Haus wartet | ANNAHME: Er ruht, bis das Kind 18 ist | So lassen |
+| 01.01.2027 | WM-LEUTE, WM-BEHEBEN A | Frage nach der Versicherung | Vor welchen Fahrten gefragt wird | ANNAHME: Nur vor Expeditionen, höchstens 14 Tage Zeit zum Antworten | So lassen |

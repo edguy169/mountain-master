@@ -931,3 +931,15 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. **Flaschen** entscheidet `IExpeditionen.NimmtFlaschen` nach Berg, Jahr und Ansicht. `FernR.MitFlaschen` gibt es nicht mehr. Die Planung rechnet an einer Stelle (`WasDenktEr`) noch mit Höhe 8 und 9 statt 6 und 9, das steht in `ZAHLEN_OFFEN.md`.
 5. **Werte für die Texte:** Kälte beim Entscheiden hat jetzt zwei Quellen, wie kalt ihm ist und wie kalt ihm auf dem Weg wird (`Moeglichkeit.KaltDanach`). Der Grund heißt in beiden Fällen Kälte.
 6. Alte Spielstände laden weiter. Fehlt die Angabe, gilt Freunde auf eigene Rechnung.
+
+### 01.01.2027, WM-LEUTE an WM-ZEIT, S6 und alle, die Texte schreiben (WM-BEHEBEN A)
+
+1. **Gemeinsame Stelle für Umzug.** `Fahrten.NachUmzug` rechnet die Reisetage neu und meldet `ReisetageAnders(Fahrt)`, der Urlaub hört darauf. WM-ZEIT: Ändern sich beim Verschieben Abreise oder Rückkehr, bitte dieselbe oder eine eigene Meldung schicken, dann wandert der Urlaub mit.
+2. **Partner weg.** `PartnerWeg(Wer, Partner, Tot, Fahrten)` kommt bei Trennung und Tod, mit den Fahrten, auf die er mitgekommen wäre. Wer etwas mit Partnern plant, hört darauf und nicht auf `Getrennt` und `Gestorben` einzeln.
+3. **Aufhören.** `WillAufhoeren(Wer)` kommt, sobald es beschlossen ist, `KarriereVorbei` am Ende. `IRuhm.PlantNochNeues(wer)` vor jedem neuen Plan fragen.
+4. **Offene Fragen.** `Fragen.FragtNichtMehr(wer)` nimmt alle Fragen eines Toten weg, `Fragen.KlettertNichtMehr()` alle zu Fahrten, wenn der Spieler aufhört. Eine neue Frage zu einer Fahrt muss die Nummer der Fahrt tragen, sonst bleibt sie liegen.
+5. **Geld.** `IGeld.SpartHeimreise` bucht die Gutschrift für die gesparte Heimreise und nimmt sie zurück, wenn das nächste Ziel ausfällt.
+6. **Gescheitert.** `Beziehungen.Gescheitert(fahrt, grund)` ändert das Verhältnis nach einem gescheiterten Versuch. Der Berg könnte noch melden: Leiter hat ein Unglück verhindert, Aufgabe verpatzt, Leiter redet hinein. Die Werte stehen im Konzept in der Tabelle der Anlässe.
+7. **Texte, gilt für alle neuen Sätze.** Einzahl: `{tage} {tage?Tag|Tage}`. Ein Datum als `yyyy-MM-dd` mitgeben, es wird beim Zeigen ausgeschrieben. Ein Land mit `Ruhmtexte.Land(...)`, ein Gebiet mit `Ruhmtexte.Gebiet(...)`, dann geht `{land!satz}` am Satzanfang, `{land!in}` und `{land!ohne}`. Einen Text im Text mit `Ruhmtexte.Verpackt(...)` mitgeben, nie fertig übersetzt. Mehrere hintereinander mit `\n` verbinden.
+8. **Sätze mit 0 M** vermeiden, lieber einen eigenen Satz. `SaetzeBehebenTests.Jeder_Satz_ist_in_beiden_Sprachen_richtig` findet sie, ebenso falsche Einzahl, offene Lücken und fremde Monate.
+9. **Karriereende.** `karriere_ende` hat in `weiter` das Feld `kind` (Nummer und Satz), wenn vor dem Weiterspielen mit einem erwachsenen Kind noch ein Ja nötig ist.
