@@ -64,19 +64,22 @@ async def heim(neu,ok,ordner):
         if m=='kabsagen':await w.bild('fahrt_absagen')
     ok((await w.seite()).startswith('karriere_'),'abgesagt, es steht '+await w.seite());await w.g.close()
 
-AM_BERG={'packliste':['.packen .fuss .haupt'],'expedition':['.papier.jetzt .tinte','.spulen','[data-merk="navberg"]'],'berg':['.antworten .moeglich:not([disabled])','.nav .navknopf:not(.an)'],'morgen':['.ende .haupt'],'rollen':['.kreuz'],'planung':['[data-merk="zurueck"]'],'linie':['[data-merk="planen"]','[data-merk="zurueck"]'],'route':['[data-merk="zurueck"]'],'profil':['.kreuz'],'blatt':['.kreuz'],'rueckfrage':['[data-merk="antwort0"]'],'frage':['.antworten button']}
+AM_BERG={'packliste':['.packen .fuss .haupt'],'expedition':['.papier.jetzt .tinte.haupt','[data-merk="ereignis"]','.papier.jetzt .tinte','[data-merk="navberg"]'],'berg':['.antworten .moeglich:not([disabled])','.nav .navknopf:not(.an)'],'morgen':['.ende .haupt'],'rollen':['.kreuz'],'planung':['[data-merk="zurueck"]'],'linie':['[data-merk="planen"]','[data-merk="zurueck"]'],'route':['[data-merk="zurueck"]'],'profil':['.kreuz'],'blatt':['.kreuz'],'rueckfrage':['[data-merk="antwort0"]'],'frage':['.antworten button']}
 async def oben(w):
     """Am Berg gelten die Seiten der einzelnen Tour. Immer der erste Knopf, bis der Bericht da steht oder man wieder unterwegs ist."""
-    g=w.g;zuletzt=''
+    g=w.g;gepackt=0
     for n in range(1500):
         x=await g.evaluate("(()=>{const u=document.getElementById('ueber');return [u.hidden||!u.firstElementChild?'':u.innerText.slice(0,60),document.body.getAttribute('data-steht')]})()");s=await w.seite();steht=x[1]
         if s=='karriere_frage':await w.bild('frage_am_berg');await w.klick('antwort0');continue
         if s and (s.startswith('karriere_') or s=='bericht'):return s
         if steht in('packliste','expedition','berg'):await w.bild(w.teil+'_'+steht)
-        for c in AM_BERG.get(steht,['.ende .haupt','.fuss .haupt','.kreuz']):
+        if os.environ.get('WM_SPUR'):print(f'     {n} {steht} '+(await g.evaluate("(document.querySelector('.datum')||{innerText:''}).innerText+' | '+(document.querySelector('#seite .papier')||{innerText:''}).innerText.slice(0,90).replace(/\\s+/g,' ')")),flush=True)
+        gepackt+=steht=='packliste';knoepfe=AM_BERG.get(steht,['.ende .haupt','.fuss .haupt','.kreuz'])
+        if steht=='expedition' and gepackt>2:knoepfe=knoepfe[1:]      # die Warnung, dass etwas fehlt, steht immer vorn
+        for c in knoepfe:
             e=g.locator((('#ueber ' if x[0] else '#seite ')+c)+':not([disabled])')
             if await e.count():
-                try:await e.first.click(timeout=15000)
+                try:await e.first.click(timeout=90000)
                 except Exception as f:w.ok(False,f'{steht}: {c} lässt sich nicht drücken '+str(f)[-700:]);return steht
                 break
         else:w.ok(False,f'auf {steht} gibt es nichts zu drücken');return steht

@@ -12,7 +12,7 @@ public static class PlanungArtTests
 {
     private const string Everest = Geldprobe.Everest, ElCapitan = "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN";
     private static DateOnly T(int j, int m, int t) => new(j, m, t);
-    private sealed class Fragt : SeitenPlatzhalter { public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
+    private sealed class Fragt : SeitenPlatzhalter { public override int Version => 1; public override bool FragtSpieler => true; public override bool SpieltAmBerg => false; }
     private static Kletterer Mensch(Spielkern kern, Schwerpunkt s, string land, string ort, int fels, int eis, int hoehe, params string[] wesen)
     {
         var x = Geldprobe.Mensch(kern, land, ort, 28, wesen); for (int i = 0; i < 10; i++) x.Koennen[i] = 8; x[Faehigkeit.Fels] = (byte)fels; x[Faehigkeit.Eis] = (byte)eis; x[Faehigkeit.Hoehe] = (byte)hoehe; x.Schwerpunkt = s; return x;

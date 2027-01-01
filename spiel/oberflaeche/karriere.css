@@ -41,11 +41,11 @@
 /* ---- Zuhause ---- */
 .zuhause, .vorhaben { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
 .wm .papier.streifen { flex: none; } .wm .papier.streifen .blatt { flex: 1; min-width: 0; height: auto; flex-direction: row; gap: 30px; padding: 20px 30px; }
-.jetzt .blatt { min-height: 214px; } .jetzt h2 { font-size: 34px; line-height: 1.06; width: 104px; flex: none; }
+.wm .jetzt .blatt { min-height: 186px; padding-top: 15px; padding-bottom: 15px; } .jetzt h2 { font-size: 34px; line-height: 1.06; width: 104px; flex: none; }
 .jetzt .dinge { flex: 1; min-width: 0; display: flex; } .jetzt .ding { flex: 1; min-width: 0; padding: 0 22px; display: flex; flex-direction: column; gap: 8px; } .jetzt .ding + .ding { border-left: 1px solid #B9AE97; }
 .jetzt .ding .was { display: flex; gap: 10px; align-items: flex-start; } .jetzt .ding strong { font-family: var(--schmal); font-size: 21px; line-height: 1.2; font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; } .jetzt .ding .unten { margin-top: auto; }
 .wm .wann, .karrierefrage .wann { color: #96490F; font-size: 15px; font-weight: 600; }
-.jetzt .foto { margin-left: auto; } .jetzt .foto .abzug { width: 264px; height: 150px; } .jetzt .foto { margin: -4px 0; } .jetzt .foto figcaption { overflow: hidden; max-width: 264px; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jetzt .foto { margin-left: auto; } .jetzt .foto .abzug { width: 264px; height: 138px; } .jetzt .foto { margin: -4px 0; } .jetzt .foto figcaption { overflow: hidden; max-width: 264px; font-size: 15px; line-height: 1.35; }
 .zuhause .mitte { flex: none; display: flex; gap: 16px; } .zuhause .woche { flex: 2.5; } .zuhause .mitte .block { flex: 1; min-width: 0; } .zuhause .mitte .b-rueckblick .reihen { max-height: 132px; } .b-rueckblick .reihe > .wert { font-weight: 500; color: #96490F; }
 .woche .tage { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding-top: 12px; } .woche .tag { padding: 5px; border-radius: 5px; border: 1px solid transparent; display: flex; flex-direction: column; gap: 6px; min-width: 0; } .woche .heute { border-color: var(--sand); background: rgba(255, 255, 255, 0.05); }
 .woche .welcher { text-align: center; font-weight: 600; color: var(--hell); line-height: 1.2; } .woche .welcher small { display: block; font-weight: 400; font-size: 14px; color: var(--leise); } .woche .heute .welcher { color: var(--weiss); }
@@ -54,7 +54,7 @@
 
 /* ---- Planung ---- */
 .traum .blatt { min-height: 226px; } .traum .worum { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; } .traum .worum h2 { width: auto; padding: 0; font-size: 34px; line-height: 1.08; } .traum .worum .unten { margin-top: auto; } .traum .reihen { flex: 1.25; padding-left: 26px; border-left: 1px solid #B9AE97; }
-.traum .foto .abzug { width: 330px; height: 176px; } .traum .foto figcaption { overflow: hidden; max-width: 330px; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.traum .foto .abzug { width: 330px; height: 176px; } .traum .foto figcaption { overflow: hidden; max-width: 330px; font-size: 15px; line-height: 1.35; }
 .strahl { flex: none; } .strahl .bahn { position: relative; margin-top: 10px; } .strahl .monat { position: absolute; top: 0; bottom: 0; padding-left: 7px; border-left: 1px solid var(--kastenrand); font-size: 14px; color: var(--leise); white-space: nowrap; }
 .strahl .strich { position: absolute; height: 28px; padding: 0; border: 0; background: none; display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; white-space: nowrap; } .strahl .strich i { display: block; height: 24px; border-radius: 3px; background: var(--blau); } .strahl .strich.offen { color: var(--achtung); } .strahl .strich.offen i { background: rgba(232, 174, 92, 0.25); border: 1px dashed var(--achtung); }
 
@@ -67,3 +67,4 @@
 /* Im schmalen Kasten braucht die Auswahl nur so viel Platz wie ihr Wort */
 .wm .dreier .waehlen .zeile .name { width: auto; flex: 1; } .wm .dreier .waehlen .zeile .wert { flex: none; width: 126px; font-size: 16px; } .wm .dreier .b-fuehrung { flex: 1.25; } .wm .dreier .waehlen .pfeil { width: 40px; }
 .karrierefrage .moeglich .hand { flex: none; font-size: 18px; color: #47653A; }
+.wm .dreier .reihe { min-height: 29px; } .wm .dreier .reihen { gap: 1px; } .wm .dreier .block { gap: 8px; } .wm .dreier .kasten.block { padding: 14px 22px; }
