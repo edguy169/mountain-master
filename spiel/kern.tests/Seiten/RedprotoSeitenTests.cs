@@ -13,6 +13,7 @@ public static class RedprotoSeitenTests
     {
         var t = new GanzeTour(saat); Spieltest.Stufe = stufe; try { Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Monat = monat, Leute = leute, Stil = stil }); } finally { Spieltest.Stufe = null; } return t;
     }
+    private static void Setze(object o, string name, object wert) => o.GetType().GetProperty(name)!.GetSetMethod(true)!.Invoke(o, new[] { wert });
     private static void Los(GanzeTour t) { t.Klick("los"); for (int i = 0; i < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; i++) t.Klick("antwort", ("nr", 0)); }
 
     /// <summary>66: Auf der Packseite stehen so viele Lager und so viel darin wie danach in der Expedition.</summary>
@@ -119,5 +120,12 @@ public static class RedprotoSeitenTests
         Tag(); Ist.Wahr(x.Ereignisse.All(e => e.Kennung != "berg.gerettet"), "der Abend hat die Liste geleert"); x.BrichAb(); for (int i = 0; i < 10 && t.Seite != Seitennamen.Bericht; i++) Tag();
         Ist.Gleich(Seitennamen.Bericht, t.Seite, "Bericht"); var namen = t.Werte["zeilen"]!.AsArray().Select(z => S(z!["name"]) + "|" + S(z["wert"])).ToArray(); string alles = string.Join("\n", namen);
         Ist.Wahr(namen.Count(z => z.StartsWith("Accident|", StringComparison.Ordinal)) == 1, "der Unfall einmal: " + alles); Ist.Wahr(namen.Count(z => z.StartsWith("Rescue|", StringComparison.Ordinal)) == 1, "die Rettung einmal: " + alles);
+    }
+
+    /// <summary>92: Wer nicht trainieren darf, weil er krank ist, wird auch nicht ohne Warnung hinaufgeschickt.</summary>
+    [Pruefung]
+    public static void Was_das_Training_sperrt_warnt_auch_oben()
+    {
+        using var t = Everest(4); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); Setze(er.M.Koerper, "Hoehenkrankheit", 45.0); Setze(er, "Bekannt", false); Ist.Gleich(Lagergrund.Krank, x.KannHeute(er.Nummer, Tagwerk.Erkunden), "Erkunden gesperrt"); Ist.Wahr(x.ZuKrankFuerOben(er.Nummer), "dann auch oben eine Warnung");
     }
 }
