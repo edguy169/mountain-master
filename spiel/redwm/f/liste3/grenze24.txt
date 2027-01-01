@@ -1,0 +1,144 @@
+    0 Error(s)
+info	331 Planer, 975 Berge
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Gesperrt, Vorlauf 0	soll 0	ist 0
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Unnoetig, Vorlauf 0	soll 0	ist 0
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Vergeben, Vorlauf 6	soll 217	ist 217
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Noetig, Vorlauf 6	soll 217	ist 217
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Noetig, Vorlauf 2	soll 93	ist 93
+stimmt	PlanungSaison 194 Vorlauf ein Monat mehr, nur wenn nötig	Noetig, Vorlauf 3	soll 124	ist 124
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 7, OBJ_HIMALAYA_HIMACHAL_HIMALAYA_INDRASAN, nur Tag 349	soll 04/29/1965	ist 04/29/1965
+stimmt	PlanungSaison 98 leerer Zeitraum	ab Tag 350 bis 349	soll True	ist True
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 11, OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI, nur Tag 30	soll 06/14/1964	ist 06/14/1964
+stimmt	PlanungSaison 98 leerer Zeitraum	ab Tag 31 bis 30	soll True	ist True
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 11, NEU|Pfälzer Felsenland|Trifelsfelsen, nur Tag 30	soll 06/14/1964	ist 06/14/1964
+stimmt	PlanungSaison 98 leerer Zeitraum	ab Tag 31 bis 30	soll True	ist True
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 15, OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC, nur Tag 30	soll 06/14/1964	ist 06/14/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 15, OBJ_HIMALAYA_HIMACHAL_HIMALAYA_INDRASAN, nur Tag 349	soll 04/29/1965	ist 04/29/1965
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 19, OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY, nur Tag 165	soll 10/27/1964	ist 10/27/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 19, OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT, nur Tag 165	soll 10/27/1964	ist 10/27/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 19, OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI, nur Tag 75	soll 07/29/1964	ist 07/29/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 20, OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_NORTE_DEL_PAINE, nur Tag 165	soll 10/27/1964	ist 10/27/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 20, OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY, nur Tag 165	soll 10/27/1964	ist 10/27/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 20, OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_TORRE, nur Tag 165	soll 10/27/1964	ist 10/27/1964
+stimmt	PlanungSaison 98 erster und letzter Tag zählen mit	Person 24, OBJ_CAUCASUS_GREATER_CAUCASUS_USHBA, nur Tag 60	soll 07/14/1964	ist 07/14/1964
+stimmt	PlanungSaison 98 Gipfeltag in der guten Zeit	237 gefundene Termine	soll 0	ist 0
+stimmt	PlanungSaison 99 Antrag noch rechtzeitig	18 Termine mit Genehmigung	soll 0	ist 0
+stimmt	PlanungSaison 98 Termin im Zeitraum	237 gefundene Termine	soll 0	ist 0
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	6 Monate, Abreise -2 Tage, Ergebnis Genehmigung	soll False	ist False
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	6 Monate, Abreise +0 Tage, Ergebnis Termin	soll True	ist True
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	6 Monate, Abreise +2 Tage, Ergebnis Jahreszeit	soll True	ist True
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	2 Monate, Abreise -2 Tage, Ergebnis Genehmigung	soll False	ist False
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	2 Monate, Abreise +0 Tage, Ergebnis Termin	soll True	ist True
+stimmt	PlanungSaison 99 Vorlauf genau an der Grenze	2 Monate, Abreise +2 Tage, Ergebnis Termin	soll True	ist True
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 86, zuletzt vor 364 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 86, zuletzt vor 365 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 86, zuletzt vor 366 Tagen	soll True	ist True
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 89, zuletzt vor 364 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 89, zuletzt vor 365 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 89, zuletzt vor 366 Tagen	soll True	ist True
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 477, zuletzt vor 364 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 477, zuletzt vor 365 Tagen	soll False	ist False
+stimmt	PlanungSaison 120 höchstens einmal im Jahr gefragt	Person 477, zuletzt vor 366 Tagen	soll True	ist True
+info	120 an 3 Personen
+stimmt	PlanungSaison 122 höchstens ein großes Projekt	Person 7	soll True	ist True
+stimmt	PlanungSaison 122 höchstens ein großes Projekt	Person 8	soll True	ist True
+stimmt	PlanungSaison 122 höchstens ein großes Projekt	Person 11	soll True	ist True
+stimmt	PlanungSaison 122 höchstens ein großes Projekt	Person 15	soll True	ist True
+info	122 mit Projekt: 4
+info	Felder Name: Ansehen,Ruhm,Lebenswerk,Ruhmeswerk,Jahr,<Taten>k__BackingField,<Alt>k__BackingField,<Sammelt>k__BackingField,<Voll>k__BackingField,Stand,Ruhiger,GehtBald,WillHalb,ToteFreunde,Gescheitert,Traumberg,Ehrung,EhrungJahr,Stufe
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.149 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.150 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.149 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.150 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.149 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.150 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.149 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 148 bis zur Grauzone gleich los	Unbekannt 0.150 bei 0.150	soll True	ist True
+stimmt	PlanungSaison 161 geschaffte kleine Berge fallen weg	366 Vorschläge, 132 kleine geschaffte Berge im Spiel	soll 0	ist 0
+info	161 Berge unter Wert 10: 168
+stimmt	PlanungSaison 210 nicht mehr Touren als gewollt	Person 7, will 2, bekommt 2	soll True	ist True
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 7, schon 1 von 2	soll 1	ist 1
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 7, schon 2 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 7, schon 3 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 nicht mehr Touren als gewollt	Person 8, will 2, bekommt 2	soll True	ist True
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 8, schon 1 von 2	soll 1	ist 1
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 8, schon 2 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 8, schon 3 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 nicht mehr Touren als gewollt	Person 11, will 2, bekommt 2	soll True	ist True
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 11, schon 1 von 2	soll 1	ist 1
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 11, schon 2 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 11, schon 3 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 nicht mehr Touren als gewollt	Person 15, will 2, bekommt 2	soll True	ist True
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 15, schon 1 von 2	soll 1	ist 1
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 15, schon 2 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 15, schon 3 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 nicht mehr Touren als gewollt	Person 19, will 2, bekommt 0	soll True	ist True
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 19, schon 1 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 19, schon 2 von 2	soll 0	ist 0
+stimmt	PlanungSaison 210 ist genug geplant, kommt nichts dazu	Person 19, schon 3 von 2	soll 0	ist 0
+info	Winterziele: 67,69,70,71
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 7, Tour am 10.01., Winter True	soll True	ist True
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 7, Tour am 10.07., Winter False	soll False	ist False
+stimmt	PlanungSaison 235 dieses Jahr schon geschafft	Person 7, Monat 5	soll True	ist True
+stimmt	PlanungSaison 235 letztes Jahr zählt nicht	Person 7	soll False	ist False
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 8, Tour am 10.01., Winter True	soll True	ist True
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 8, Tour am 10.07., Winter False	soll False	ist False
+stimmt	PlanungSaison 235 dieses Jahr schon geschafft	Person 8, Monat 5	soll True	ist True
+stimmt	PlanungSaison 235 letztes Jahr zählt nicht	Person 8	soll False	ist False
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 11, Tour am 10.01., Winter True	soll True	ist True
+stimmt	PlanungSaison 235 schon eine Wintertour im Plan	Person 11, Tour am 10.07., Winter False	soll False	ist False
+stimmt	PlanungSaison 235 dieses Jahr schon geschafft	Person 11, Monat 5	soll True	ist True
+stimmt	PlanungSaison 235 letztes Jahr zählt nicht	Person 11	soll False	ist False
+info	235 an 3 Personen
+stimmt	PlanungSaison 245 Entscheidung immer donnerstags	134 Wochenenden	soll 0	ist 0
+stimmt	PlanungSaison 245 los zwei Tage danach	134 Wochenenden	soll 0	ist 0
+stimmt	PlanungSaison 245 frühestens in sieben Tagen	134 Wochenenden	soll 0	ist 0
+stimmt	PlanungSaison 245 genau die gewollte Zahl	134 Wochenenden	soll 0	ist 0
+stimmt	PlanungSaison 253 und 254 bis 700 km, Anreise bis ein Tag	24375 Paare aus Person und Berg	soll 0	ist 0
+info	269 belegt: True
+stimmt	PlanungSaison 269 nur so oft verschoben	schon 4 mal verschoben, Grenze 6	soll True	ist True
+stimmt	PlanungSaison 269 nur so oft verschoben	schon 5 mal verschoben, Grenze 6	soll False	ist False
+stimmt	PlanungSaison 284 ein vergangener Termin fällt aus	Abreise heute-1	soll True	ist True
+info	283 Fahrt von 12/01/1964 bis 12/06/1964
+stimmt	PlanungSaison 283 während der laufenden Fahrt nicht	Abreise Rückkehr-1	soll True	ist True
+stimmt	PlanungSaison 283 während der laufenden Fahrt nicht	Abreise Rückkehr+0	soll True	ist True
+info	283 Abreise Rückkehr+1: verschoben False, Fahrt 1942
+info	308 braucht 84
+stimmt	PlanungSaison 308 genau genug reicht	Konto 83 bei Bedarf 84	soll False	ist False
+stimmt	PlanungSaison 308 genau genug reicht	Konto 84 bei Bedarf 84	soll True	ist True
+stimmt	PlanungSaison 308 genau genug reicht	Konto 85 bei Bedarf 84	soll True	ist True
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	neuer Termin gestern	soll False	ist False
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	neuer Termin heute	soll True	ist True
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	neuer Termin morgen	soll True	ist True
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	nur eine Tour im Plan	soll True	ist True
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	ein Projekt im Plan	soll False	ist False
+stimmt	PlanungSaison 322 ein Jahr später, wenn sonst nichts Großes ansteht	der Traum im Plan	soll False	ist False
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 29, wohnt dort seit 3 Jahren+1 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 29, wohnt dort seit 3 Jahren+0 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 29, wohnt dort seit 3 Jahren-1 Tagen	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 575, Grenze 576	soll 	ist 
+info	348 Konto 576 ab Grenze 576: kein Umzug
+info	348 Konto 577 ab Grenze 576: kein Umzug
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 0	soll 	ist 
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 30, wohnt dort seit 3 Jahren+1 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 30, wohnt dort seit 3 Jahren+0 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 30, wohnt dort seit 3 Jahren-1 Tagen	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 575, Grenze 576	soll 	ist 
+info	348 Konto 576 ab Grenze 576: kein Umzug
+info	348 Konto 577 ab Grenze 576: kein Umzug
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 0	soll 	ist 
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 32, wohnt dort seit 3 Jahren+1 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 32, wohnt dort seit 3 Jahren+0 Tagen	soll True	ist True
+stimmt	PlanungSaison 346 höchstens alle paar Jahre	Person 32, wohnt dort seit 3 Jahren-1 Tagen	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre-1 Tage	soll False	ist False
+stimmt	PlanungSaison 346 erst ab 18	18 Jahre+0 Tage	soll True	ist True
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 575, Grenze 576	soll 	ist 
+info	348 Konto 576 ab Grenze 576: kein Umzug
+info	348 Konto 577 ab Grenze 576: kein Umzug
+stimmt	PlanungSaison 348 ohne Erspartes kein Umzug	Konto 0	soll 	ist 
+info	Umzugswillige geprüft: 3
+info	stimmt 124, Abweichung 0

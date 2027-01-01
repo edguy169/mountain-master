@@ -171,7 +171,9 @@ nach = [z.split('|') for z in N.splitlines()]
 Z = {}
 for teil in '''Privatleben.cs|grenze21|137 170 212 223 400 412 414 434 439 518 519 574 584 595
 Privatleben.cs|grenze22|229 230 306 325 495 511 548 614 622 678 707
-PlanungSaison.cs|grenze23|38 40 63 72 77 85'''.splitlines():
+PlanungSaison.cs|grenze23|38 40 63 72 77 85
+PlanungSaison.cs|grenze24|98 99 120 148 161 194 210 235 245 253 254 269 308 322 346 348
+PlanungSaison.cs|grenze25|122 283 284'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
 benutzt = collections.Counter()

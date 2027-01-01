@@ -1,0 +1,13 @@
+    0 Error(s)
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 7, Halbrente	soll False	ist False
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 7, Aktiv	soll True	ist True
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 8, Halbrente	soll False	ist False
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 8, Aktiv	soll True	ist True
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 11, Halbrente	soll False	ist False
+stimmt	PlanungSaison 122 Projekte nur für Aktive	Person 11, Aktiv	soll True	ist True
+info	122 erster gelungener Versuch an Stelle (ab 0): 0:61, 1:8, 2:4, 3:6, 5:1, 7:2, 8:1, 10:1
+stimmt	PlanungSaison 122 nach sechs Fehlversuchen ist Schluss	80 Fälle bis zum sechsten, 4 erst danach	soll 0	ist 0
+stimmt	PlanungSaison 284 heute geht noch, gestern nicht	Fahrt entstanden heute 1, gestern 0	soll True	ist True
+stimmt	PlanungSaison 283 einen Tag nach der Rückkehr ist frei	Rückkehr 12/06/1964	soll 0	ist 0
+stimmt	PlanungSaison 161 Kader nur an erlaubte Berge	40 Personen, 252 Vorschläge	soll 0	ist 0
+info	stimmt 10, Abweichung 0
