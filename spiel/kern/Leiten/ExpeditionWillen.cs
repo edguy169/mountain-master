@@ -57,13 +57,13 @@ public sealed partial class Expedition
         for (int i = von; i < bis; i++)
         {
             var b = Berg.Etappe(i, Heute, i == Letztes && Plan.Flaschen); bool seile = i < Math.Min(Fest, NaechstesLager - 1);
-            if (E.Gefahr(p, Sicht(b, p, 2, seile) with { Wetter = Bergwetter.Gut, KaltDanach = los is { } uhr ? KaltNach(x, i, uhr, b.Auf(Tempo(x)), 0, false) : 0 }) > E.Grenze(p, Umstand(x, i, UeberHalb(i)))) return false;
+            if (E.Gefahr(p, Sicht(b, p, 2, seile) with { Wetter = Bergwetter.Gut, KaltDanach = los is { } uhr ? KaltNach(x, i, uhr, b.Auf(Tempo(x)), 0, false) : default }) > E.Grenze(p, Umstand(x, i, UeberHalb(i)))) return false;
         }
         return true;
     }
 
     /// <summary>Wie schlimm ihm die Kälte auf diesem Stück zusetzen wird (EICHEN-N Punkt 7): hinauf und wieder hinunter, zu der Uhrzeit und in der Höhe, in der er dann ist.</summary>
-    private int KaltNach(Expeditionsteilnehmer x, int etappe, double los, double hinauf, double hinunter, bool luft)
+    private Kaeltefolge KaltNach(Expeditionsteilnehmer x, int etappe, double los, double hinauf, double hinunter, bool luft)
     {
         double a = HoeheVon(etappe), z = HoeheVon(etappe + 1); return K.KaltNach(x.M.Koerper, hinauf + hinunter, Kaelteort.Unterwegs, h => { double uhr = los + h, weit = h <= hinauf ? h / Math.Max(.01, hinauf) : 1 - (h - hinauf) / Math.Max(.01, hinunter); int tag = (int)Math.Floor(uhr / 24); return Berg.Luft(a + (z - a) * Math.Clamp(weit, 0, 1), Heute.AddDays(tag), uhr - 24 * tag); }, Berg.MerktStunden(x.M.Koerper.Koennen(Faehigkeit.Risiko)), luft);
     }

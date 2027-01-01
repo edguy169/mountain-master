@@ -74,7 +74,7 @@ public sealed record Moeglichkeit(Was Art)
     /// <summary>So höhenkrank ist er, wenn er so lange hier oben bleibt, 0 bis 3. Nur beim Warten und Biwakieren.</summary>
     public int HoeheDanach { get; init; }
     /// <summary>So schlimm wird ihm die Kälte danach zugesetzt haben, 0 bis 3 (EICHEN-N Punkt 7).</summary>
-    public int KaltDanach { get; init; }
+    public Kaeltefolge KaltDanach { get; init; }
     /// <summary>So höhenkrank ist der Kränkste der Gruppe, 0 bis 3, wenn sie damit weiter hinauf gehen oder dort bleiben, wo er nicht gesund wird.</summary>
     public int KrankOben { get; init; }
     public Bergwetter Wetter { get; init; }

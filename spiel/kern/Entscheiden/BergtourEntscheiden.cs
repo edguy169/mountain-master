@@ -97,18 +97,19 @@ public sealed partial class Bergtour
 
         // Der Kränkste zählt, auch wenn er schon ein Ödem hat. Bleiben sie dort, wo es bis morgen besser wird, macht es nichts
         int krankster = 0; bool krankHier = false; if (!Zuhause(g)) for (int i = 0; i < n; i++) { int s = Koerperregeln.HatOedem(leute[i].Koerper) ? 3 : b.Personen[i].Hoehenkrank; if (s == 0) continue; krankster = Math.Max(krankster, s); krankHier |= s == 3 || Oben(i, 24) >= s; }
+        const double Bergtag = 10;               // ANNAHME: zehn Stunden unterwegs sind ein Tag
         double? merktKalt = null; Rastplatz[]? plaetze = null; void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld), bleibt = w.Was is Was.Biwak or Was.Pause or Was.Warten; int krank = w.Was != Was.Umkehren && (bleibt ? krankHier : !g.Abwaerts) ? krankster : 0; b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => { var m = je(i); return m with { KeineRettung = keine, KrankOben = krank, SchneeSetztSich = w.SchneeSetztSich, KaltDanach = Kalt(i, w, m, feld) }; }).Select((m, i) => m with { ReichtNicht = m.ZumZiel && (ReichtNicht(g, leute[i], bleibt ? w.Stunden : 0) || !bleibt && WetterKommt(g, leute[i])) }).ToArray()); }
-        // Was die Kälte bis dahin anrichtet, für jede Wahl gleich gerechnet (EICHEN-N Punkt 7): Wer bleibt, sitzt oder liegt hier, wer geht, ist so lange auf dem nächsten Stück. ANNAHME: Wer umkehrt, kommt schnell tiefer, für ihn zählt die halbe Zeit
-        int Kalt(int i, Wahl w, Moeglichkeit m, int? feld)
+        // Was die Kälte bis dahin anrichtet, für jede Wahl gleich gerechnet (EICHEN-N Punkt 7): Wer bleibt, sitzt oder liegt hier, wer geht, ist so lange auf dem nächsten Stück. Wer weiter zum Ziel geht, schaut auf den ganzen Tag, den er noch geht, nicht nur auf das nächste Stück. ANNAHME: Wer umkehrt, kommt schnell tiefer, für ihn zählt die halbe Zeit
+        Kaeltefolge Kalt(int i, Wahl w, Moeglichkeit m, int? feld)
         {
-            if (Zuhause(g)) return 0; double h = w.Was is Was.Biwak or Was.Pause or Was.Warten ? w.Stunden : w.Was == Was.Umkehren ? m.Schritt / 2 : m.Schritt; if (h <= 0) return 0; merktKalt ??= V.MerktStunden(leute);
-            if (w.Was != Was.Biwak) return V.KaltNach(leute[i], w.Was is Was.Pause or Was.Warten or Was.Umkehren ? g.Feld : feld ?? g.Feld, jetzt, Math.Min(h, 24), w.Was is Was.Pause or Was.Warten ? Kaelteort.ImFreien : Kaelteort.Unterwegs, merktKalt.Value);
-            plaetze ??= V.Nachtlager(leute, g.Feld, g.Zelt, jetzt).Plaetze; return V.KaltNach(leute[i], g.Feld, jetzt, Math.Min(h, 24), plaetze[i].Kaelte, merktKalt.Value, plaetze[i]);
+            if (Zuhause(g)) return default; double h = w.Was is Was.Biwak or Was.Pause or Was.Warten ? w.Stunden : w.Was == Was.Umkehren ? m.Schritt / 2 : m.ZumZiel ? Math.Max(m.Schritt, Math.Min(m.Stunden, Bergtag)) : m.Schritt; if (h <= 0) return default; merktKalt ??= V.MerktStunden(leute);
+            if (w.Was is not (Was.Biwak or Was.Warten)) return V.KaltNach(leute[i], w.Was is Was.Pause or Was.Umkehren ? g.Feld : feld ?? g.Feld, jetzt, h, w.Was is Was.Pause ? Kaelteort.ImFreien : Kaelteort.Unterwegs, merktKalt.Value);
+            plaetze ??= V.Nachtlager(leute, g.Feld, g.Zelt, jetzt).Plaetze; return V.KaltNach(leute[i], g.Feld, jetzt, h, plaetze[i].Kaelte, merktKalt.Value, plaetze[i]);
         }
         (int Seil, int Platz) Wo(int i) { for (int s = 0; s < b.Seile.Count; s++) { int p = Array.IndexOf(b.Seile[s], leute[i]); if (p >= 0) return (s, p); } return (0, 0); }
         // So viele Nächte bis sechs Uhr früh liegen in dieser Zeit, und so krank macht die Höhe hier bis dahin
         int Oben(int i, double stunden) => Zuhause(g) ? 0 : (int)_k.KrankNach(leute[i].Koerper, _g.Z[g.Feld], DateOnly.FromDateTime(jetzt.AddHours(stunden - 6)).DayNumber - DateOnly.FromDateTime(jetzt.AddHours(-6)).DayNumber, leute[i].Koerper.Flasche);
-        double Tage(double stunden) => stunden / 10;               // ANNAHME: zehn Stunden unterwegs sind ein Tag
+        double Tage(double stunden) => stunden / Bergtag;
 
         // Ein Stück weiter auf diesem Weg, so wie es nach einer Pause aussieht
         // Ein Umweg wird genauso gerechnet, nur auf seiner eigenen Linie

@@ -86,21 +86,21 @@ Die Zahl ist die Zeile in der Datei unter `spiel/kern/`.
 | `Bewegung/Stellenrechnung.cs` 319 | EICHEN-H | Wem die Stelle leicht fällt, der ist am Seil nicht langsamer als ohne: Er klettert einfach und hängt sich nur ein | Ablauf |
 | `Bewegung/Stueck.cs` 137 | EICHEN-C | Welcher Teil davon Gehen auf festem Firn ist, auch wenn die Stelle als Klettern zählt, 0 bis 1. | Ablauf |
 | `Bewegung/Weg.cs` 33 | EICHEN-C | Ist es steil genug zum Abseilen? ANNAHME: ab 45 Höhenmetern auf 100 m Weg. Auf einem fast ebenen Grat rutscht kein Seil, dort klettert oder geht man. | Annahme |
-| `Entscheiden/Bergereignis.cs` 275 | EICHEN-L | Nachricht, dass sie zu langsam sind oder schlechtes Wetter angesagt ist | Ablauf |
-| `Entscheiden/Bergereignis.cs` 276 | EICHEN-L | Nachricht, dass sie zu langsam sind oder schlechtes Wetter angesagt ist | Ablauf |
+| `Entscheiden/Bergereignis.cs` 296 | EICHEN-L | Nachricht, dass sie zu langsam sind oder schlechtes Wetter angesagt ist | Ablauf |
+| `Entscheiden/Bergereignis.cs` 297 | EICHEN-L | Nachricht, dass sie zu langsam sind oder schlechtes Wetter angesagt ist | Ablauf |
 | `Entscheiden/Berggruppe.cs` 100 | EICHEN-H | Haben sie sich einmal hochgezogen oder gependelt, ist frei vorbei, und jeder darf wieder an die Haken. | Ablauf |
-| `Entscheiden/Bergtour.cs` 195 | EICHEN-L | Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie | Konzept |
-| `Entscheiden/Bergtour.cs` 197 | EICHEN-L | Meldet ihr Bericht schlechtes Wetter, bevor sie wieder unten wären, reden sie auch | Konzept |
-| `Entscheiden/Bergtour.cs` 260 | EICHEN-H | Jeder bekommt eine, sobald er heute noch hinkommt, auch am Gipfeltag nach einem Biwak: die Dunkelheit minus Abstieg mit Reserve. | Ablauf |
-| `Entscheiden/Bergtour.cs` 271 | EICHEN-G | Umgekehrt wird zur ausgemachten Zeit, um vor der Dunkelheit zurück zu sein (P177). Dauert der Weg zurück länger als oben drüber und den üblichen Abstieg hinunter | Konzept |
-| `Entscheiden/Bergtour.cs` 278 | EICHEN-H | ANNAHME: Lange Tage schätzen sie vorsichtiger. Jede Stunde über acht rechnen sie mit Rasten, Suchen und Müdigkeit um drei Zehntel länger | **HALB** |
+| `Entscheiden/Bergtour.cs` 197 | EICHEN-L | Wird ihnen gerade klar, dass es so nicht mehr reicht, reden sie | Konzept |
+| `Entscheiden/Bergtour.cs` 199 | EICHEN-L | Meldet ihr Bericht schlechtes Wetter, bevor sie wieder unten wären, reden sie auch | Konzept |
+| `Entscheiden/Bergtour.cs` 262 | EICHEN-H | Jeder bekommt eine, sobald er heute noch hinkommt, auch am Gipfeltag nach einem Biwak: die Dunkelheit minus Abstieg mit Reserve. | Ablauf |
+| `Entscheiden/Bergtour.cs` 273 | EICHEN-G | Umgekehrt wird zur ausgemachten Zeit, um vor der Dunkelheit zurück zu sein (P177). Dauert der Weg zurück länger als oben drüber und den üblichen Abstieg hinunter | Konzept |
+| `Entscheiden/Bergtour.cs` 280 | EICHEN-H | ANNAHME: Lange Tage schätzen sie vorsichtiger. Jede Stunde über acht rechnen sie mit Rasten, Suchen und Müdigkeit um drei Zehntel länger | **HALB** |
 | `Entscheiden/BergtourEntscheiden.cs` 95 | EICHEN-C | Wird es gerade hell, ist die Nacht vorbei. Sonst blieben sie morgens noch einen ganzen Tag liegen | Ablauf |
-| `Entscheiden/BergtourEntscheiden.cs` 308 | EICHEN-B | Führt nichts mehr weiter, ohne dass sie fast sicher abstürzen, bleiben sie sitzen und rufen Hilfe. Der Spieler entscheidet das selbst | Annahme |
-| `Entscheiden/BergtourEntscheiden.cs` 314 | EICHEN-D | Sonst säßen sie, bis sie verdursten. ANNAHME: ab weniger als einem Tagesvorrat. Vorher warten sie, auf viel begangenen Bergen findet sie meist die nächste Gruppe | Annahme |
+| `Entscheiden/BergtourEntscheiden.cs` 309 | EICHEN-B | Führt nichts mehr weiter, ohne dass sie fast sicher abstürzen, bleiben sie sitzen und rufen Hilfe. Der Spieler entscheidet das selbst | Annahme |
+| `Entscheiden/BergtourEntscheiden.cs` 315 | EICHEN-D | Sonst säßen sie, bis sie verdursten. ANNAHME: ab weniger als einem Tagesvorrat. Vorher warten sie, auf viel begangenen Bergen findet sie meist die nächste Gruppe | Annahme |
 | `Entscheiden/BergtourGehen.cs` 90 | EICHEN-C | Geht es hier auf einem markierten Weg oder in einer Spur? Dort verläuft man sich viel seltener (X5, EICHEN-C). | Konzept |
 | `Entscheiden/BergtourGehen.cs` 280 | EICHEN-C | Wer beim Warten Kopfweh bekommt, sagt es am Morgen, dann reden sie neu | Ablauf |
 | `Entscheiden/BergtourGehen.cs` 282 | EICHEN-L | Ebenso, wer beim Warten auskühlt | Ablauf |
-| `Entscheiden/BergtourGehen.cs` 320 | EICHEN-C | * unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen  | Ablauf |
+| `Entscheiden/BergtourGehen.cs` 320 | EICHEN-C | * unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen | Ablauf |
 | `Entscheiden/BergtourSchlafen.cs` 6 | EICHEN-C | Wer höher als rund 4.000 m will und das nicht an einem Tag schafft, schläft unterwegs auf Hütten und Zeltplätzen, immer etwas höher, und geht bei Kopfweh nicht weiter. | Konzept |
 | `Entscheiden/BergtourSchlafen.cs` 35 | EICHEN-I | * Wer an einer Hütte losgeht, hätte für einen Tag leichtes Gepäck. Plant er eine Nacht am Berg ein, schleppt er Schlafsack, Biwakzeug und Kocher zusätzlich. | Ablauf |
 | `Entscheiden/BergtourSchlafen.cs` 99 | EICHEN-C | Drei Dinge, bei denen keiner mehr zum Gipfel weitergeht, solange der Rückweg kürzer ist als der Weg darüber: Einer von ihnen ist tot, einer hat Lungenentzündung | Konzept |
@@ -112,12 +112,12 @@ Die Zahl ist die Zeile in der Datei unter `spiel/kern/`.
 | `Entscheiden/BergtourZeit.cs` 6 | EICHEN-D | Wie lange sie bis zum Ziel wirklich noch brauchen, mit Rasten und Nächten. Es wird nichts gewürfelt und nichts verändert. | Ablauf |
 | `Entscheiden/BergtourZeit.cs` 22 | EICHEN-H | ANNAHME: An Wänden, die mehr als einen Tag reines Klettern sind, rechnen sie mit der Hälfte mehr Zeit für Pausen, Stürme und Müdigkeit. Son | **NUR ZAHL** |
 | `Entscheiden/BergtourZeit.cs` 55 | EICHEN-G | Wann sie beim Schätzen wach sind. Wo es nachts nicht dunkel wird, etwa in Alaska im Juni, rechnen sie trotzdem mit einer Nacht. ANNAHME: wach von 5 bis 22 Uhr. | Ablauf |
-| `Entscheiden/Entscheidung.cs` 294 | EICHEN-F | Teamspieler und Treue bleiben beim Schwächeren, ein langsameres Tempo ist für sie kein Grund zum Nein | Auftraggeber |
+| `Entscheiden/Entscheidung.cs` 306 | EICHEN-F | Teamspieler und Treue bleiben beim Schwächeren, ein langsameres Tempo ist für sie kein Grund zum Nein | Auftraggeber |
 | `Entscheiden/Entscheidungsregeln.cs` 71 | EICHEN-L | Die laufende Bewertung am Berg: eigenes Tempo gegen Plan, Vorrat und Zustand. Alle Werte sind Annahmen. | Annahme |
 | `Entscheiden/Entscheidungsregeln.cs` 79 | EICHEN-C | Weiter unten nehmen sie je Stelle nur so viel hin. | Annahme |
 | `Entscheiden/Entscheidungsregeln.cs` 81 | EICHEN-C | Wann sie an einer Wand schlafen und nach dem ersten Tag umkehren. | Annahme |
 | `Entscheiden/Entscheidungsregeln.cs` 154 | EICHEN-B | Zwischen den Stufen der Tabelle steigt es gleichmäßig, in der Mitte jeder Stufe gilt genau ihr Wert. Sonst macht ein Hauch mehr Gefahr aus 35 Punkten auf einmal 55. | Ablauf |
-| `Entscheiden/Person.cs` 83 | EICHEN-L | So langsam, wie sie wirklich sind, reicht der Vorrat nach seiner Schätzung nicht mehr, um weiter hinauf zu gehen. | Ablauf |
+| `Entscheiden/Person.cs` 85 | EICHEN-L | So langsam, wie sie wirklich sind, reicht der Vorrat nach seiner Schätzung nicht mehr, um weiter hinauf zu gehen. | Ablauf |
 | `Entscheiden/Schnellgang.cs` 6 | EICHEN-D | Schnell gehen am Stück: ein langer Zug, etwa von einem hohen Lager zum Gipfel und zurück. Leichtes Gepäck, schnelle Gangart, keine Rast, | Ablauf |
 | `Entscheiden/Vorausschau.cs` 57 | EICHEN-C | ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig. | Annahme |
 | `Gefahren/Gefahrenlage.cs` 142 | EICHEN-K | ---- Schmelze ------------------------------------------------------------------------------------------------------- | Annahme |
@@ -141,11 +141,11 @@ Die Zahl ist die Zeile in der Datei unter `spiel/kern/`.
 | `Leiten/Aufbauplaner.cs` 56 | EICHEN-C | Über Gletscher und leichten Firn ohne Kletterstellen ist der Weg am selben Tag gespurt und markiert. | Annahme |
 | `Leiten/Expedition.cs` 179 | EICHEN-B | Wer bis auf ein paar Punkte bei vollen Kräften ist und nicht hoch oben steht, braucht nach einem Tag Arbeit keinen Tag Ruhe. ANNAHME: ab 95 % seiner Obergrenze. | Annahme |
 | `Leiten/Expedition.cs` 299 | EICHEN-B | Zwei Seilschaften gehen vorn, zwei ruhen oben und lösen sie ab, wenn dafür Platz ist. Mehr als die Hälfte des Teams geht nie nach vorn, sonst trägt niemand das Essen nach | Annahme |
-| `Leiten/Expedition.cs` 303 | EICHEN-C | * hinauf ziehen nur so viele, wie dort oben zwei Tage zu essen haben, die anderen tragen erst einmal  | Ablauf |
+| `Leiten/Expedition.cs` 303 | EICHEN-C | * hinauf ziehen nur so viele, wie dort oben zwei Tage zu essen haben, die anderen tragen erst einmal | Ablauf |
 | `Leiten/Expedition.cs` 331 | EICHEN-C | Ist alles oben und gibt es nichts mehr zu tragen, wartet man im Basislager auf gutes Wetter. Dort erholt man sich, und oben bleiben die Plätze frei für die, die sich noch anpassen (P177 | Konzept |
 | `Leiten/Expedition.cs` 399 | EICHEN-C | Bis 5.500 m zehrt die Höhe nicht (P60), dort kann man leben, sich anpassen und auf Wetter warten, solange für drei Tage Essen da ist. Darum muss am De | Konzept |
 | `Leiten/Expedition.cs` 426 | EICHEN-D | * Ist das Stück selbst für Ausgeruhte zu lang, schlafen sie im Lager dazwischen, sonst säßen sie für immer fest (SPIELTEST-1). Über den festen Lagern steht noch keines | Ablauf |
-| `Leiten/ExpeditionLager.cs` 241 | EICHEN-L | Womit sie losziehen (P176, EICHEN-L), solange niemand etwas anderes gewählt hat. ANNAHME: Funk nehmen Expeditionen ab der Zahl in expedition.json oder mit einem vorsichtigen Leiter | Konzept |
+| `Leiten/ExpeditionLager.cs` 244 | EICHEN-L | Womit sie losziehen (P176, EICHEN-L), solange niemand etwas anderes gewählt hat. ANNAHME: Funk nehmen Expeditionen ab der Zahl in expedition.json oder mit einem vorsichtigen Leiter | Konzept |
 | `Leiten/ExpeditionMorgen.cs` 149 | EICHEN-C | So lange warten sie im Schnitt auf ein Fenster, bevor es zum Gipfel geht. ANNAHME: die Hälfte von dem, was sie unterwegs höchstens warten. | Annahme |
 | `Leiten/ExpeditionMorgen.cs` 153 | EICHEN-C | Unten ist öfter gutes Wetter als oben, das weiß der Planer auch. Und wer schon weit oben steht, hat den Weg dorthin hinter sich | Annahme |
 | `Leiten/ExpeditionMorgen.cs` 201 | EICHEN-C | Ohne Flasche gehen die, denen der Gipfeltag am wenigsten Kraft kostet. Ein Schwächerer am Seil hielte die Stärkeren auf | Ablauf |
@@ -153,22 +153,22 @@ Die Zahl ist die Zeile in der Datei unter `spiel/kern/`.
 | `Leiten/ExpeditionMorgen.cs` 206 | EICHEN-D | Mit Flaschen gehen nur so viele, wie oben Flaschen für sie liegen, zwei für jeden (P176, EICHEN-D) | Konzept |
 | `Leiten/ExpeditionMorgen.cs` 212 | EICHEN-D | Schluss ist erst, wenn keine zwei mehr können und wollen. Sind sie nur gerade hoch oben beim Tragen oder trauern, warten sie (EICHEN-D, am Lhotse zogen sie deshalb ab | Ablauf |
 | `Leiten/ExpeditionMorgen.cs` 221 | EICHEN-C | Bis rund 6.500 m lässt sich mehrere Tage warten, und von dort ist der Weg zum Gipfel kürzer (P177). Ist das Fenster von ganz unten nicht abzusehen, ziehen sie schon einmal so weit hinauf | Konzept |
-| `Leiten/ExpeditionNot.cs` 56 | EICHEN-D | Die Nacht dort draußen, ohne Zelt. Was er an Essen und Gas bei sich hat, braucht er zuerst auf, damit schmilzt er Schnee (Konzept, Durst. EICHEN-D). W | Konzept |
+| `Leiten/ExpeditionNot.cs` 58 | EICHEN-D | Die Nacht dort draußen, ohne Zelt. Was er an Essen und Gas bei sich hat, braucht er zuerst auf, damit schmilzt er Schnee (Konzept, Durst. EICHEN-D). W | Konzept |
 | `Leiten/ExpeditionTag.cs` 16 | EICHEN-L | ANNAHME: Wo einer von ihnen umgekommen ist, kommt ihnen die Stelle doppelt so gefährlich vor. Was wirklich droht, ändert das nicht | Annahme |
-| `Leiten/ExpeditionTag.cs` 91 | EICHEN-C | Wer in ein höheres Lager zieht, hat Essen für drei Tage im eigenen Rucksack, höchstens so viel, dass es dort für alle so lange reicht. Sonst essen sie | Annahme |
-| `Leiten/ExpeditionTag.cs` 202 | EICHEN-C | Was ihm auf diesem Weg droht. Steine, Eis und Lawinen treffen jeden gleich, der gleich lange darunter ist. Stürzen kann jeder verschieden oft: Es zählt | Konzept |
-| `Leiten/ExpeditionTag.cs` 215 | EICHEN-F | Am festen Seil hängt jeder mit seinem Gewicht: Ist ein Stück angeschlagen, kann es reißen (P99, fehlte auf der Expedition, EICHEN-F) | Konzept |
-| `Leiten/ExpeditionTag.cs` 221 | EICHEN-F | Lawinen und Eisabbrüche kommen für alle, die an diesem Tag auf derselben Etappe sind, oft als derselbe Abgang: So oft trifft ein Abgang mehrere auf einmal, wie 2014 im Khumbu-Eisbruch. | Echt |
-| `Leiten/ExpeditionTag.cs` 227 | EICHEN-G | Zum wievielten Mal er heute über diese Etappe geht. Wer beim ersten Mal durchkam, ist beim zweiten nicht sicher, also hat jeder Gang seinen eigenen Abgang. | Ablauf |
-| `Leiten/ExpeditionTag.cs` 246 | EICHEN-E | Die beste Risikoeinschätzung unter denen, die leben. Er sagt an, wo es gefährlich ist. | Konzept |
-| `Leiten/ExpeditionTag.cs` 250 | EICHEN-J | Wie viel länger er mit seiner Last hinauf braucht. So viel länger ist er unter Steinen, Lawinen und Eis, wer die oberen Lager beliefert also am längsten.</param> | Ablauf |
-| `Leiten/ExpeditionTag.cs` 340 | EICHEN-D | Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor | Ablauf |
-| `Leiten/ExpeditionTag.cs` 356 | EICHEN-D | Wer für hinauf und zurück länger als einen Tag braucht, schläft auf halbem Weg und geht am Morgen weiter. Stärkere gehen in einem Zug | Annahme |
-| `Leiten/ExpeditionTag.cs` 365 | EICHEN-E | Jeder schätzt selbst, ob es noch reicht: Auf den Rückweg kommt seine Reserve, bei Sturen die halbe. Wer sieht, dass es nicht reicht, dreht um, die anderen gehen weiter (Konzept | Konzept |
-| `Leiten/ExpeditionTag.cs` 375 | EICHEN-K | Will das Team umkehren, geht trotzdem allein weiter, wer zu viel will und es sich selbst zutraut. Die anderen drehen um | Konzept |
-| `Leiten/ExpeditionTag.cs` 400 | EICHEN-K | Wer zu viel will, sich nicht an die Zeit hält und es sich zutraut, geht trotzdem weiter. Die anderen kehren um | Konzept |
-| `Leiten/ExpeditionTag.cs` 413 | EICHEN-B | Was er für sich selbst an Reserve will: die Werte aus dem Konzept (Mutige 10, normale 30, vorsichtige 50 %, Sture die Hälfte). Der Leiter plant mit den höheren aus EICHEN-B. | Konzept |
-| `Leiten/ExpeditionTag.cs` 442 | EICHEN-C | ANNAHME: Die anderen warten nicht auf ihn, sie sind selbst am Ende. | Annahme |
+| `Leiten/ExpeditionTag.cs` 92 | EICHEN-C | Wer in ein höheres Lager zieht, hat Essen für drei Tage im eigenen Rucksack, höchstens so viel, dass es dort für alle so lange reicht. Sonst essen sie | Annahme |
+| `Leiten/ExpeditionTag.cs` 203 | EICHEN-C | Was ihm auf diesem Weg droht. Steine, Eis und Lawinen treffen jeden gleich, der gleich lange darunter ist. Stürzen kann jeder verschieden oft: Es zählt | Konzept |
+| `Leiten/ExpeditionTag.cs` 216 | EICHEN-F | Am festen Seil hängt jeder mit seinem Gewicht: Ist ein Stück angeschlagen, kann es reißen (P99, fehlte auf der Expedition, EICHEN-F) | Konzept |
+| `Leiten/ExpeditionTag.cs` 222 | EICHEN-F | Lawinen und Eisabbrüche kommen für alle, die an diesem Tag auf derselben Etappe sind, oft als derselbe Abgang: So oft trifft ein Abgang mehrere auf einmal, wie 2014 im Khumbu-Eisbruch. | Echt |
+| `Leiten/ExpeditionTag.cs` 228 | EICHEN-G | Zum wievielten Mal er heute über diese Etappe geht. Wer beim ersten Mal durchkam, ist beim zweiten nicht sicher, also hat jeder Gang seinen eigenen Abgang. | Ablauf |
+| `Leiten/ExpeditionTag.cs` 247 | EICHEN-E | Die beste Risikoeinschätzung unter denen, die leben. Er sagt an, wo es gefährlich ist. | Konzept |
+| `Leiten/ExpeditionTag.cs` 251 | EICHEN-J | Wie viel länger er mit seiner Last hinauf braucht. So viel länger ist er unter Steinen, Lawinen und Eis, wer die oberen Lager beliefert also am längsten.</param> | Ablauf |
+| `Leiten/ExpeditionTag.cs` 341 | EICHEN-D | Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor | Ablauf |
+| `Leiten/ExpeditionTag.cs` 360 | EICHEN-D | Wer für hinauf und zurück länger als einen Tag braucht, schläft auf halbem Weg und geht am Morgen weiter. Stärkere gehen in einem Zug | Annahme |
+| `Leiten/ExpeditionTag.cs` 369 | EICHEN-E | Jeder schätzt selbst, ob es noch reicht: Auf den Rückweg kommt seine Reserve, bei Sturen die halbe. Wer sieht, dass es nicht reicht, dreht um, die anderen gehen weiter (Konzept | Konzept |
+| `Leiten/ExpeditionTag.cs` 379 | EICHEN-K | Will das Team umkehren, geht trotzdem allein weiter, wer zu viel will und es sich selbst zutraut. Die anderen drehen um | Konzept |
+| `Leiten/ExpeditionTag.cs` 404 | EICHEN-K | Wer zu viel will, sich nicht an die Zeit hält und es sich zutraut, geht trotzdem weiter. Die anderen kehren um | Konzept |
+| `Leiten/ExpeditionTag.cs` 417 | EICHEN-B | Was er für sich selbst an Reserve will: die Werte aus dem Konzept (Mutige 10, normale 30, vorsichtige 50 %, Sture die Hälfte). Der Leiter plant mit den höheren aus EICHEN-B. | Konzept |
+| `Leiten/ExpeditionTag.cs` 446 | EICHEN-C | ANNAHME: Die anderen warten nicht auf ihn, sie sind selbst am Ende. | Annahme |
 | `Leiten/ExpeditionZelt.cs` 5 | EICHEN-C | Der Mittelweg (P242): Wer ohne Flaschen geht, baut nur die Lager bis rund 7.300 m vorher auf. Darüber nimmt die Gipfelgruppe ihr Zelt mit hinauf und wieder hinunter | Konzept |
 | `Leiten/ExpeditionZelt.cs` 13 | EICHEN-D | Bis hierher hängen Fixseile. Eine richtige Expedition sichert den Weg bis ins oberste Lager, auch wo ohne Flaschen nichts vorausgetragen wird. Nur die | Annahme |
 | `Leiten/ExpeditionZelt.cs` 47 | EICHEN-C | Reicht die Kraft an einem guten Tag nicht für Gipfel und Rückweg und ist es oben steil, legen sie an diesem Tag Seile, so weit sie kommen, statt im Zelt zu warten. | Konzept |
@@ -208,8 +208,8 @@ Die Zahl ist die Zeile in der Datei unter `spiel/kern/`.
 | `Linien/Linie.cs` 77 | EICHEN-I | Dieselbe Linie, an einzelnen Stellen ein Feld daneben, um eine erkannte Gefahr herum. Anzahl und Ziel bleiben, eine Route bleibt dieselbe Route. | Ablauf |
 | `Notfall/BergtourNotfall.cs` 83 | EICHEN-C | Auf einem viel begangenen Berg sitzt niemand wochenlang fest: Die nächste Gruppe findet sie und bringt sie hinunter. ANNAHME: nur bis 6.000 | Annahme |
 | `Notfall/Notfallregeln.cs` 56 | EICHEN | Ab diesem Jahr hat auf Bergen mit Bergrettung jede Gruppe ein Telefon dabei (Frage 1 in BERICHT_EICHEN_C). | Auftraggeber |
-| `Szenen/Szenenfolge.cs` 308 | EICHEN-D | Wie lange es noch bis zum Ziel dauert, wenn sie jetzt weitergehen. Gehen sie ohnehin nicht weiter, gilt die schnellste Möglichkeit, die zum Ziel führt. | Ablauf |
-| `Teams/Begegnung.cs` 155 | EICHEN-F | Teamspieler und Treue bleiben beim Schwächeren: Gehen zwei Seilschaften lose zusammen und ist ihre voraus, warten sie, bis die andere nachkommt. | Auftraggeber |
+| `Szenen/Szenenfolge.cs` 372 | EICHEN-D | Wie lange es noch bis zum Ziel dauert, wenn sie jetzt weitergehen. Gehen sie ohnehin nicht weiter, gilt die schnellste Möglichkeit, die zum Ziel führt. | Ablauf |
+| `Teams/Begegnung.cs` 157 | EICHEN-F | Teamspieler und Treue bleiben beim Schwächeren: Gehen zwei Seilschaften lose zusammen und ist ihre voraus, warten sie, bis die andere nachkommt. | Auftraggeber |
 | `Teams/SpielkernTeams.cs` 105 | EICHEN-B | Für so viele Tage nehmen sie zu essen mit: hinauf und hinunter im Tempo des Langsamsten, geteilt durch einen Bergtag. Vorher galt der Weg hinauf eines Könners | Ablauf |
 | `Teams/SpielkernTeams.cs` 125 | EICHEN-L | Auf langen Touren legen sie die Reserve aus P68 drauf: knapp, normal oder mit Spielraum, je nachdem wie vorsichtig sie sind | Konzept |
 | `Teams/SpielkernTeams.cs` 128 | EICHEN-B | Gerechnet wird mit dem eigenen Tempo der Langsamsten, so wie sie die Strecke danach auch planen. Vorher galten die Minuten eines Musterkletterers aus der Karte | Ablauf |

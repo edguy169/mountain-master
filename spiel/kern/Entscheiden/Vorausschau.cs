@@ -85,7 +85,7 @@ public sealed class Vorausschau
         return w;
     }
     /// <summary>Wie schlimm ihm die Kälte zusetzt, wenn er so lange dort ist oder geht.</summary>
-    public int KaltNach(Mitglied l, int feld, DateTime jetzt, double stunden, Kaelteort ort, double merkt, Rastplatz? platz = null) => K.KaltNach(l.Koerper, stunden, ort, h => { var (d, u) = Zeit(jetzt.AddHours(h)); return U.Welt.Luft(feld, d, u); }, merkt, l.Koerper.Flasche, platz);
+    public Kaeltefolge KaltNach(Mitglied l, int feld, DateTime jetzt, double stunden, Kaelteort ort, double merkt, Rastplatz? platz = null) => K.KaltNach(l.Koerper, stunden, ort, h => { var (d, u) = Zeit(jetzt.AddHours(h)); return U.Welt.Luft(feld, d, u); }, merkt, l.Koerper.Flasche, platz);
     public double MerktStunden(IReadOnlyList<Mitglied> leute) => U.Welt.Vorhersage.MerktUmschwungStunden(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
 
     // ---- Schlafen ------------------------------------------------------------------------------------------------------------------------------
