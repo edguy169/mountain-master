@@ -84,3 +84,13 @@ Alle neuen Zahlen stehen in `ZAHLEN_OFFEN.md`.
 
 ## Prüfungen
 
+Ein Gesamtlauf, 1.280 Prüfungen grün. Was rot war:
+
+| Prüfung | Was es war |
+|---|---|
+| Zufällige Klicks auf allen Seiten, zwei Prüfungen | Echter Fehler: „Einsatz abbrechen“ ohne laufenden Einsatz brachte eine Fehlermeldung. Behoben, beide grün |
+| Sauerstoff abgeben, Überspringen | Die Prüfungen kannten die neue Frage nach dem Versorgen und die Gefahr unterwegs noch nicht. Angepasst, grün |
+| Vier Prüfungen mit Zeitgrenze | Der Rechner war ausgelastet, allein laufen sie in der Zeit |
+| Vereine und Staaten | War schon vor meinen Änderungen genauso rot, steht für den World Mode in `BRUECKE.md` |
+| Zufällige Klicks in der Kindheit | Auf diesem Rechner fehlen Karten einiger Heimatregionen, deshalb wird zu selten geladen |
+| Welt nach fünfzig Jahren | WELT50 |
