@@ -54,3 +54,5 @@ Ebenfalls gestartet (10:59 Uhr): S4e (EICHEN-M, messen), WM-ZEIT, WM-LEUTE (Seit
 **16:25 Uhr, Prompts ausgegeben:** S4e (EICHEN-N, Regeln), G1 (KARTEN-S 8), 5D (Gegenprüfer am Prototyp, beginnt mit 1, 8 und 7F). 5F hat abgegeben und ist frei.
 
 **16:45 Uhr:** WM-LEUTE Nacharbeit angenommen, der Chat ist frei und kann mit den 82 Punkten aus `BERICHT_REDWM.md` anfangen, sobald der Auftraggeber es sagt. WM-ZEIT fehlt noch (Bericht Teil B ist ein Zwischenstand).
+
+**16:58 Uhr:** Prompt für WM-LEUTE ausgegeben, `AUFTRAG_WM_BEHEBEN.md` Teil A. Teil B bekommt WM-ZEIT, sobald die Seiten abgegeben sind.
