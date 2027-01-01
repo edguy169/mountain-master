@@ -67,3 +67,10 @@ Gebaut. Wer allein und im Dunkeln losgehen will, wird gefragt: jetzt gehen, auf 
 1. **Panik.** Das Konzept (P129) lässt jemanden in schwerer Panik losrennen. Im Spiel bleibt er stehen. Vorschlag: so lassen, der Satz passt jetzt dazu.
 2. **Allein vor der Dämmerung in der Expedition.** Von Lager zu Lager wird nicht gefragt, dort baut S4e um. Vorschlag: nicht fragen, in der Höhe geht man ohnehin nachts los.
 3. **Verletzte nach der Tour.** Vorschlag: Sie fahren nach Hause und warten nicht unten. So ist es gebaut.
+
+## Geprüft
+
+- Grün: die 15 eigenen Prüfungen zu Teil B, alle Textprüfungen, ganze Touren als Text, Rettung, Einsatz, Unglück, Festsitzen, „Was danach geschah“, Spielstand, Kindheit, Notlagen der Expedition und Karriereseiten. Die Szenenprüfungen sind einmal ganz gelaufen, die eine rote Prüfung darin ist behoben und danach grün.
+- Der Gesamtlauf ist nicht fertig geworden. Nach neun Minuten waren erst rund 90 von über 1.200 Prüfungen durch, ich habe ihn abgebrochen und stattdessen die betroffenen Gruppen geprüft.
+- Über die echten Knöpfe auf Englisch durchgespielt: alle Rettungen außer der im kleinen deutschen Fenster, die ganze Kindheit, der Spieltest, ein Viertel der Abenteuer und die Karriere mit Tour und Expedition. Auf der Firmenexpedition starb die Figur am Everest, danach kam richtig das Karriereende.
+- Die Klickproben kannten die neuen Fragen und die Liste der Spielstände noch nicht, sie sind angepasst.
