@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
     private IReadOnlyList<Mitglied> Seilschaft => (_t.Unterwegs || Ex is null) && Gruppe is { } g ? g.Leute : Ex is { } x && x.Leute.FirstOrDefault(l => l.Nummer == _t.Ich) is { } ich ? x.Leute.Where(l => l.Da && l.Wo == ich.Wo && !l.Hochtraeger || l == ich).Select(l => l.M).ToArray() : Array.Empty<Mitglied>();
     private Szene? Szene => _t.Unterwegs && Lektion is null ? _kern.Szenen?.Offen ?? _kern.Szenen?.Tagebuch.LastOrDefault() : null;
     private DateOnly Tourtag => _t.Bericht is { } b ? b.Tag : Ab is { } ab ? ab.Heute : Szene is { } s ? s.Tag : Ex is { } x ? x.Heute : Gruppe is { } g ? DateOnly.FromDateTime(g.Jetzt) : _t.Beginn;
-    private int Meer(int feld) => _kern.Gelaende is { } g && feld >= 0 && feld < g.N ? (int)Math.Round((double)g.Z[feld]) : 0;
+    private int Meer(int feld) => _kern.Gelaende is { } g && feld >= 0 && feld < g.N ? (int)Math.Round(g.Hoehenangabe(feld)) : 0;
 
     /// <summary>Wo die Tour anfängt: der nächste Platz mit Namen am Fuß der Route, sonst einfach der Ausgangspunkt (Annahme, im Bericht S6).</summary>
     private string Startort
@@ -49,7 +49,7 @@ public sealed partial class Spielwerte
     private void StelleTour(DateOnly tag, bool neu)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, Gepackt().Any(l => l.Ausstattung.Hat(Teil.Seil))); var g = _kern.Gelaende!; if (_z.Abstieg.Length > 0) ab = _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg); int gipfel = _kern.GipfelVon(auf);
-        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil); gr.Bescheid = _z.Bescheid; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
+        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil, flaschenplan: _z.Flaschenplan, uhr: _z.Losgehzeit); gr.Bescheid = _z.Bescheid; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
         tour.Beginne(gr); UebeEin(); tour.Spielweise = _kern.Voreinstellung(gr.Leute.First(l => l.Nummer == _t.Ich), auf, ab, gr.Beginn);
     }
 

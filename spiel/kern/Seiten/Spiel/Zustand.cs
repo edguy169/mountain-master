@@ -45,6 +45,9 @@ public sealed class Entwurfstand
 /// <summary>Was man bei einem Berg eingestellt hatte. Blättert man weg und wieder hin, steht es noch da.</summary>
 public sealed class Bergwahlstand { public string Route { get; set; } = ""; public Planlinie? Linie { get; set; } public bool ErstAnsehen { get; set; } public string Abstieg { get; set; } = ""; }
 
+/// <summary>Eine fertige Packliste und wofür sie gilt.</summary>
+public sealed class Packstand { public List<List<Packstueck>>? Liste { get; set; } public string Fuer { get; set; } = ""; public int Naechte { get; set; } public int? Tragtiere { get; set; } public bool OhneLinieVon { get; set; } }
+
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
 public sealed class Zustand
 {
@@ -103,6 +106,12 @@ public sealed class Zustand
     public List<List<Packstueck>>? Packliste { get; set; }
     /// <summary>Wofür gepackt ist. Ändert sich etwas davon, packt die Figur neu.</summary>
     public string GepacktFuer { get; set; } = "";
+    /// <summary>Was für eine andere Route, Zeit oder Gruppe schon gepackt war. Blättert man zurück, liegt es wieder so da (FIX-13, Fund 24).</summary>
+    public Dictionary<string, Packstand> Gepackt { get; set; } = new();
+    /// <summary>Wann die Flaschen aufgesetzt werden, wenn jeder seine eigenen trägt (P176).</summary>
+    public Entscheiden.Flaschenplan Flaschenplan { get; set; } = Entscheiden.Flaschenplan.AmGipfeltag;
+    /// <summary>Um diese Stunde gehen sie los, null wann die Figur es für richtig hält.</summary>
+    public int? Losgehzeit { get; set; }
     /// <summary>So viele Nächte rechnet der Planer.</summary>
     public int Naechte { get; set; }
     /// <summary>Eigene Linien und die Route, wenn sie in der 3D-Ansicht gewählt ist.</summary>
@@ -164,6 +173,8 @@ public sealed class Tourstand
     /// <summary>Auf Zeit: So lange glaubt die Figur hinauf zu brauchen.</summary>
     public double ZeitErwartet { get; set; }
     public Planlinie? NeueLinie { get; set; }
+    /// <summary>Was gepackt war, bevor man sich eine neue Linie ansah. Mit Back gilt es wieder (FIX-13, Fund 24).</summary>
+    public Packstand? PackVorher { get; set; }
     /// <summary>So viele Tage vergingen vor der Erkundung unten und mit ihr, für den Bericht.</summary>
     public int TageGewartet { get; set; }
     public int TageErkundet { get; set; }

@@ -9,7 +9,7 @@ namespace MountainMaster.Kern.Entscheiden;
 public sealed partial class Bergtour
 {
     // ANNAHMEN: So hoch, dass man sich anpassen muss. So lange Tage bis zum Gipfel und zurück gehen ohne Nacht davor, so lange geht man an einem Tag zum nächsten Platz, so viele Ruhetage und Nächte gönnt man sich höchstens
-    private const double HochAb = 4000, OhneNachtBis = 12, GipfeltagBis = 15, TagBis = 9; private const double NachtKg = 6; private const int RuhetageBis = 2, NaechteBis = 9, HinunterBis = 2;
+    internal const double AnpassenAb = 4000; private const double HochAb = AnpassenAb, OhneNachtBis = 12, GipfeltagBis = 15, TagBis = 9; private const double NachtKg = 6; private const int RuhetageBis = 2, NaechteBis = 9, HinunterBis = 2;
 
     /// <summary>Legt fest, vor welchen Stellen sie schlafen. Leer heißt, sie gehen wie bisher.</summary>
     private void PlaneNaechte(Berggruppe g)
@@ -33,6 +33,12 @@ public sealed partial class Bergtour
         }
         // Auf mehreren Tagen Hütte und Zelt hat jeder genug zu essen dabei oder kauft es dort
         if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) { l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis); /* Wer an einer Hütte losgeht, hätte für einen Tag leichtes Gepäck. Plant er eine Nacht am Berg ein, schleppt er Schlafsack, Biwakzeug und Kocher zusätzlich. Ohne Hütte am Anfang gehören die ohnehin dazu (EICHEN-I Punkt 5, ANNAHME) */ if (AnHuette(st[0].FeldVon)) l.Geher.LastKg += NachtKg; }
+    }
+
+    /// <summary>Für die Packliste: So viele Tage Essen hätte eine Gruppe dabei, die selbst entscheidet, wenn sie sich hoch oben anpassen muss. 0, wenn sie das auf dieser Route nicht muss.</summary>
+    internal double Esstage(Berggruppe g)
+    {
+        double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]); if (hoch < HochAb) return 0; Plane(g, V.GuteZeit(g.Beginn, hoch)); foreach (var l in g.Leute) l.Rationen = 0; PlaneNaechte(g); return g.Leute.Max(l => l.Rationen);
     }
 
     /// <summary>So viele Stunden sind es vom Gipfel zurück auf die Höhe dieser Stelle.</summary>

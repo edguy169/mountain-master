@@ -196,10 +196,13 @@ public sealed class PacklisteSeite : WerteSeite
         new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
         new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),
         new Angabe("lager", Typ.Liste, "was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer"),
+        new Angabe("zeilen", Typ.Liste, "wann die Sauerstoffflaschen aufgesetzt werden, leer, wenn keiner selbst welche trägt"),
         new Angabe("tragtiere", Typ.Liste, "leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten"))
     {
         MitMenue();
         Auswahl("tragtiere_aendern", "Ein Tragtier mehr oder weniger (Antwort werte)", d => { W.TragtiereAendern(Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern[1]);
+        Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.PackenAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) W.PackenAendern(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });

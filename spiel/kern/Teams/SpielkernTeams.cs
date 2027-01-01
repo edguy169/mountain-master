@@ -87,7 +87,7 @@ public sealed partial class Spielkern
         Ausstattung Traegt(Packergebnis p, int i) { var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year }; return a; }
         var p = Liste(false); BeginneTour(leute, auf.Stellen[0].FeldVon, tag);
         if (!frei && LeiternNoetig(p, auf)) p = Liste(true);
-        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab, tag)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(Koerperregeln.MitAlter(k, Faehigkeit.Kraft, tag), hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
+        double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Essen(kl, p, auf, ab, tag); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(Koerperregeln.MitAlter(k, Faehigkeit.Kraft, tag), hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
         // Hängen schon Seile am Weg, nehmen sie Steigklemmen mit, sonst nützen ihnen die Seile nichts
         var klemmen = !frei && auf.Stellen.Any(st => st.Klettern && Unterwegs.Fixseile.Liegt(st)) ? Welt!.Jahr.Neuestes(Teil.Steigklemmen) : null;
         var m = new Mitglied[n];
@@ -103,6 +103,17 @@ public sealed partial class Spielkern
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
 
     /// <summary>Für so viele Tage nehmen sie zu essen mit: hinauf und hinunter im Tempo des Langsamsten, geteilt durch einen Bergtag (EICHEN-B). Vorher galt der Weg hinauf eines Könners, und schwache Leute hatten am zweiten Tag nichts mehr zu essen und zu trinken.</summary>
+    /// <summary>So viele Tage Essen packt jeder ein. Dieselbe Rechnung für den Spieler und für alle anderen (FIX-13, Fund 112).</summary>
+    internal int Essen(Kletterer[] leute, Packergebnis p, Weg auf, Weg ab, DateOnly tag) => Math.Max(p.Naechte + 1, Essenstage(leute, auf, ab, tag));
+    /// <summary>
+    /// So viele Tage Essen braucht der Spieler: dasselbe wie jede andere Gruppe auf dieser Route, auch mit den Nächten, in denen sie sich anpassen. Gerechnet wird an einer Gruppe, die nie losgeht, mit eigenem Würfel.
+    /// </summary>
+    internal int EssenFuerSpieler(Kletterer[] leute, Packergebnis p, Weg auf, Weg ab, DateOnly tag, bool frei)
+    {
+        int gepackt = Essen(leute, p, auf, ab, tag); if (auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]) < Bergtour.AnpassenAb) return gepackt; var (wurf, koerper) = (Wuerfel, _koerper.ToArray());
+        try { Wuerfel = new Zufall(1); _koerper.Clear(); var g = Gruppe(leute.Select(k => k.Nummer).ToArray(), auf, ab, tag, Zielgewicht.Gross, frei, true); var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende!.Ordner, Beginn = tag, Ausgangspunkt = auf.Stellen[0].FeldVon }, Wuerfel); return Math.Max(gepackt, (int)Math.Ceiling(t.Esstage(g))); }
+        finally { Wuerfel = wurf; _koerper.Clear(); foreach (var (n, k) in koerper) _koerper[n] = k; Vorausschau.Vergiss(); }
+    }
     private int Essenstage(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, MitAlter(k, Faehigkeit.Ausdauer, tag)))); double dauert = h * langsam, tage = dauert / Lagerplaner.Packliste.Bergtag; // Auf langen Touren legen sie die Reserve aus P68 drauf: knapp, normal oder mit Spielraum, je nachdem wie vorsichtig sie sind (EICHEN-L)
         if (dauert > Welt!.Vorhersage.LangeTour) tage *= 1 + (leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Vorsichtig)) ? .5 : leute.Any(k => Wesenszuege.Von(k, Eigenschaften).Hat(Wesen.Waghalsig)) ? .1 : .3); return (int)Math.Ceiling(tage - .1); }
     /// <summary>Wann sie losgehen, rechnet der, der am besten plant, wie bei jeder Gruppe (P177). Geht es sich an einem Tag nicht aus, gehen sie um sieben.</summary>

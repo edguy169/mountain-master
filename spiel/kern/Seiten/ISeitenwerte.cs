@@ -80,6 +80,7 @@ public interface ISeitenwerte
     void NeuPacken();
     /// <summary>Ein Tragtier mehr oder weniger auf dem Anmarsch (P349).</summary>
     void TragtiereAendern(int richtung);
+    void PackenAendern(string zeile, int richtung);
 
     // Profil
     JsonObject Profil();

@@ -120,6 +120,7 @@ public sealed partial class Spielwerte
         if (KannAufZeit && !OhneRoute && !_z.BergOffen) { l.Add(Zeile("zeit", "seite.zeit_zeile", JaNein(_z.AufZeit))); if (_z.AufZeit) l.Add(Zeile("", "seite.zeit_bestzeile", Bestwort, 0)); }
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
+        if (!MitLagern) l.Add(Zeile("los", "seite.ziel_los", Loswort(_z.Losgehzeit), Loszeiten.Select(Loswort), Array.IndexOf(Loszeiten, _z.Losgehzeit)));
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); l.Add(Zeile("bescheid", "seite.ziel_bescheid", JaNein(_z.Bescheid))); }
         if (!_z.BergOffen && Abstiegsrouten(b) is { Count: > 0 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Select(r => r.Name).Prepend(T("seite.abstieg_selbst")), wege.ToList().FindIndex(r => r.Id == _z.Abstieg) + 1));
         l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
@@ -176,6 +177,7 @@ public sealed partial class Spielwerte
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); _z.HochtraegerJe[_z.Stil] = _z.Hochtraeger; } break;
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "zeit": if (KannAufZeit) _z.AufZeit = !_z.AufZeit; break;
+            case "los": if (!MitLagern) _z.Losgehzeit = Naechstes(Loszeiten, _z.Losgehzeit, richtung); break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
             case "bescheid": _z.Bescheid = !_z.Bescheid; break;
@@ -186,6 +188,9 @@ public sealed partial class Spielwerte
         }
     }
 
+    /// <summary>Wann sie am ersten Tag losgehen: wann die Figur es für richtig hält, oder zu einer vollen Stunde (Auftrag FIX-13, Entscheidung zum Alleingang).</summary>
+    private static readonly int?[] Loszeiten = Enumerable.Range(0, 24).Select(h => (int?)h).Prepend(null).ToArray();
+    private string Loswort(int? h) => h is { } x ? Fmt.Uhr(x) : T("seite.ziel_los_selbst");
     private JsonObject Routenzeile(bool mitErst)
     {
         var r = Routen(Berg); var alle = r.Select(x => Routenname(x.Id)!).ToList(); if (mitErst) alle.Add(T("seite.route_erst_ansehen")); bool eigen = _z.Linien.Gewaehlt is not null; if (eigen) alle.Add(Zielname);
