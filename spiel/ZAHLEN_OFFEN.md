@@ -147,3 +147,10 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 01.01.2027 | G1, KARTEN-S 8 | Breite beim Eisschlag | Keine Quelle nennt eine Breite | Nach der Gletscherfläche dahinter: 3 Hektar rund 75 m, 10 Hektar 100 m, 100 Hektar 185 m, höchstens 225 m | ANNAHME, eingebaut |
 | 01.01.2027 | G1, KARTEN-S 8 | Gletscherfläche hinter eingetragenen Eisabbrüchen | 44 Abbrüche nennt die Recherche, ihre Größe nicht | Aus dem Gelände gemessen, mindestens 3 Hektar | ANNAHME, eingebaut |
 | 01.01.2027 | G1, KARTEN-S 8 | Wie oft Eis auf die gefährlichsten Stellen fällt | An der Annapurna auf 4.700 m steht rund jeden zweiten Tag ein Treffer, am Dhaulagiri auf 5.150 m jeden vierten | Nicht gedreht. Beim Eichen ansehen, zuerst die Häufigkeit, nicht die Breite | Offen, für S4e |
+| 01.01.2027 | S4e, EICHEN-N | Gefahr beim Entscheiden | Ob der ganze Weg zusammengezählt wird oder das schlimmste Stück zählt | Das schlimmste Stück, wie auf der einzelnen Tour (P170), mit den vorhandenen Grenzen | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Obere Lager | Wer nach dem ersten Gipfel „schon oben steht“ | Wer in einem der zwei höchsten Lager ist | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Falsche Vorhersage für den Gipfelwind | Was angesagt wird, wenn die Ansage danebenliegt | Was dort an einem anderen Tag der letzten zwei Wochen war. Trefferchance wie beim Wetter | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Kälte in der Vorausschau | Mit wie viel Glück sie rechnen | Mit dem Mittel, und wer umkehrt, rechnet mit der halben Zeit | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Essen zu Ende im Lager | Ab wann das Spiel anhält und fragt | Sobald kein Gas oder Essen mehr für den nächsten Tag da ist | Eingebaut, Annahme |
+| 01.01.2027 | S4e, EICHEN-N | Ohne Flasche | Wie viel Können in Höhe man braucht | Zwei Stellen sagen Verschiedenes: 6 und ab 8.400 m 9 in `fern.json`, 8 und 9 in der Planung. Eine davon muss gelten | Offen, Vorschlag 6 und 9 |
+| 01.01.2027 | S4e, EICHEN-N | Zwanzig Werte aus alten Eichrunden | Ob sie bleiben | Tabelle mit Vorschlag je Wert in `FLICKEN_EICHEN.md` | Offen, nach den Karten |

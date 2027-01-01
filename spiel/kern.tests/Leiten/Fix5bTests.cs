@@ -210,7 +210,7 @@ public static class Fix5bTests
         var frei = Lauf(false, Wesen.Keines); var nein = Lauf(true, Wesen.Keines); var ja = Lauf(true, Wesen.Visionaer); Console.WriteLine($"       oben waren ohne Block {frei.Oben}, mit Block {nein.Oben}, mit Block und visionärem Leiter {ja.Oben}"); Ist.Wahr(frei.Oben > 0 && nein.Los == 0 && ja.Oben > 0, "der Block hält nur die auf, die nicht glauben");
     }
 
-    /// <summary>Beim Gipfelgang bricht ein Treuer dem Leiter nie das Wort, wenn der sein Freund ist, auch nicht für den Lebenstraum (P177, P297). Mit Ausdauer 6 sind sie so langsam, dass es oft zu spät wird, seit im Zelt keiner mehr auskühlt, wäre das mit 8 nie der Fall.</summary>
+    /// <summary>Beim Gipfelgang bricht ein Treuer dem Leiter nie das Wort, wenn der sein Freund ist, auch nicht für den Lebenstraum (P177, P297). Mit Ausdauer 6 sind sie so langsam, dass es oft zu spät wird, sonst wäre es nie der Fall. Zu spät wird es, weil sich der Leiter bei der Zeit verschätzt.</summary>
     [Pruefung("test")]
     public static void Ein_treuer_Freund_haelt_sein_Wort()
     {
