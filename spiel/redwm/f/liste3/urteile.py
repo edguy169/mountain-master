@@ -176,6 +176,7 @@ PlanungSaison.cs|grenze24|98 99 120 148 161 194 210 235 245 253 254 269 308 322 
 PlanungSaison.cs|grenze25|122 283 284
 PlanungMitkommen.cs|grenze26|47 101 103 137 144 153 154 165 172
 PlanungMitkommen.cs|grenze27|27 107 111 112 115 142
+PlanungRoute.cs|grenze29|122 134 143 191 194 202 207 210 211 219 225 232 233
 PlanungZiele.cs|grenze28|58 66 69 71 96 97 100 109 177 231 260 263 270 293 318 384'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe

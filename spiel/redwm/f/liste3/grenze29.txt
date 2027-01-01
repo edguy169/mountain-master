@@ -1,0 +1,797 @@
+    0 Error(s)
+stimmt	PlanungRoute 134 höchstens zehn gemerkte Linien	9 gemerkt, Grenze 10	soll 9 ab ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL	ist 9 ab ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL
+stimmt	PlanungRoute 134 höchstens zehn gemerkte Linien	10 gemerkt, Grenze 10	soll 10 ab ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL	ist 10 ab ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL
+stimmt	PlanungRoute 134 höchstens zehn gemerkte Linien	11 gemerkt, Grenze 10	soll 10 ab ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL	ist 10 ab ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL
+stimmt	PlanungRoute 134 höchstens zehn gemerkte Linien	15 gemerkt, Grenze 10	soll 10 ab ROUTE_MOUNT_EVEREST_SOUTH_PILLAR_POLISH_SOUTH_PILLAR	ist 10 ab ROUTE_MOUNT_EVEREST_SOUTH_PILLAR_POLISH_SOUTH_PILLAR
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 8, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 8, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 9, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 9, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 9, unbekannt 0.587, erlaubt 0.586	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 9, unbekannt 0.587, erlaubt 0.587	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 9, unbekannt 0.587, erlaubt 0.588	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 10, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 10, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 10, unbekannt 1, erlaubt 0.999	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 10, unbekannt 1, erlaubt 1	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 10, unbekannt 1, erlaubt 1.001	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 11, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 11, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 14, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 14, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 14, unbekannt 1, erlaubt 0.999	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 14, unbekannt 1, erlaubt 1	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 14, unbekannt 1, erlaubt 1.001	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 16, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 16, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 16, unbekannt 0.3, erlaubt 0.299	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 16, unbekannt 0.3, erlaubt 0.3	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 16, unbekannt 0.3, erlaubt 0.301	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 17, unbekannt 0.771, erlaubt 0.77	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 17, unbekannt 0.771, erlaubt 0.771	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 17, unbekannt 0.771, erlaubt 0.772	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 19, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 19, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 19, unbekannt 0.813, erlaubt 0.812	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 19, unbekannt 0.813, erlaubt 0.813	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 19, unbekannt 0.813, erlaubt 0.814	soll True	ist True
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 20, genau 200	soll 0	ist 0
+stimmt	PlanungRoute 122 Bilder erst, wenn mehr als das Zwanzigfache da ist	Person 20, 201, 10 M ausgegeben	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 22, unbekannt 0.979, erlaubt 0.978	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 22, unbekannt 0.979, erlaubt 0.979	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 22, unbekannt 0.979, erlaubt 0.98	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 25, unbekannt 0.833, erlaubt 0.832	soll False	ist False
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 25, unbekannt 0.833, erlaubt 0.833	soll True	ist True
+stimmt	PlanungRoute 122 zu Unbekanntes kommt nicht auf die Liste	Person 25, unbekannt 0.833, erlaubt 0.834	soll True	ist True
+info	122 Fälle Bilder 8, Unbekanntes 8
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI 4858 m, ab 4850	soll 14	ist 14
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_KORONA_PEAK 4860 m, ab 4850	soll 14	ist 14
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_NGGA_PULU 4862 m, ab 4850	soll 25	ist 25
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES 4208 m, ab 4850	soll 7	ist 7
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC 4806 m, ab 4850	soll 17	ist 17
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN 3838 m, ab 4850	soll 7	ist 7
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI 4858 m, Grenze 4857.5	soll 14	ist 14
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI 4858 m, Grenze 4858	soll 14	ist 14
+stimmt	PlanungRoute 143 wann ein Berg als großer Berg zählt	OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI 4858 m, Grenze 4858.5	soll 8	ist 8
+stimmt	PlanungRoute 143 ohne Route gelten die üblichen Tage	OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI	soll 14	ist 14
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER, Konto 0, Grenze bei diesem Stand 4952	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER, Konto 4968, Grenze bei diesem Stand 4969	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER, Konto 4969, Grenze bei diesem Stand 4969	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER, Konto 4970, Grenze bei diesem Stand 4969	soll True	ist True
+stimmt	PlanungRoute 191 wer krank ist, bleibt nicht	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER	soll False	ist False
+stimmt	PlanungRoute 191 wer gesund ist und alles passt, bleibt	Person 33, OBJ_ALPS_BERNESE_ALPS_EIGER	soll True	ist True
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 33, Halbrente	soll False	ist False
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 33, Rente	soll False	ist False
+stimmt	PlanungRoute 191 im eigenen Land ist er schon zuhause	Person 33, OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 0, Grenze bei diesem Stand 1707	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 1831, Grenze bei diesem Stand 1832	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 1832, Grenze bei diesem Stand 1832	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 1833, Grenze bei diesem Stand 1832	soll True	ist True
+stimmt	PlanungRoute 191 wer krank ist, bleibt nicht	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll False	ist False
+stimmt	PlanungRoute 191 wer gesund ist und alles passt, bleibt	Person 43, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll True	ist True
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 43, Halbrente	soll False	ist False
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 43, Rente	soll False	ist False
+stimmt	PlanungRoute 191 im eigenen Land ist er schon zuhause	Person 43, OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 0, Grenze bei diesem Stand 112	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 236, Grenze bei diesem Stand 112	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 237, Grenze bei diesem Stand 112	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 238, Grenze bei diesem Stand 112	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 915, Grenze bei diesem Stand 237	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 916, Grenze bei diesem Stand 237	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 917, Grenze bei diesem Stand 237	soll True	ist True
+stimmt	PlanungRoute 191 wer krank ist, bleibt nicht	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll False	ist False
+stimmt	PlanungRoute 191 wer gesund ist und alles passt, bleibt	Person 70, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll True	ist True
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 70, Halbrente	soll False	ist False
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 70, Rente	soll False	ist False
+stimmt	PlanungRoute 191 im eigenen Land ist er schon zuhause	Person 70, OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 0, Grenze bei diesem Stand 3069	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 3972, Grenze bei diesem Stand 3973	soll False	ist False
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 3973, Grenze bei diesem Stand 3973	soll True	ist True
+stimmt	PlanungRoute 194 zum Bleiben muss es für einen Monat und die Heimreise reichen	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, Konto 3974, Grenze bei diesem Stand 3973	soll True	ist True
+stimmt	PlanungRoute 191 wer krank ist, bleibt nicht	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll False	ist False
+stimmt	PlanungRoute 191 wer gesund ist und alles passt, bleibt	Person 71, OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST	soll True	ist True
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 71, Halbrente	soll False	ist False
+stimmt	PlanungRoute 191 nur wer voll dabei ist, bleibt	Person 71, Rente	soll False	ist False
+stimmt	PlanungRoute 191 im eigenen Land ist er schon zuhause	Person 71, OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS	soll False	ist False
+info	191/194 Fälle 4
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 2, Partner True, Kinder 0, Beruf PROFESSIONAL_CLIMBER	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 3, Partner True, Kinder 0, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 4, Partner True, Kinder 2, Beruf PROFESSIONAL_CLIMBER	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 5, Partner True, Kinder 4, Beruf PROFESSIONAL_CLIMBER	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 6, Partner True, Kinder 3, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 7, Partner True, Kinder 0, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 8, Partner False, Kinder 0, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 9, Partner True, Kinder 1, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 10, Partner True, Kinder 2, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 11, Partner True, Kinder 0, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 13, Partner True, Kinder 1, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 191 mit Partner, Kind oder Dienst bleibt keiner	Person 14, Partner False, Kinder 0, Beruf MOUNTAIN_GUIDE	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 7, von OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST, ab 05/14/1966, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 14, von OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU, ab 05/14/1967, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 17, von OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM, ab 07/07/1968, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 21, von OBJ_KARAKORAM_BALTORO_MUZTAGH_K2, ab 08/11/1969, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 31, von OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER, ab 06/10/1970, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 34, von OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK, ab 06/10/1971, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 40, von OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES, ab 05/10/1972, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 51, von OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC, ab 07/11/1973, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 51, von OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC	soll ROUTE_AIGUILLE_DES_GRANDS_CHARMOZ_NORTH_FACE_MERKL_WELZENBACH	ist ROUTE_AIGUILLE_DES_GRANDS_CHARMOZ_NORTH_FACE_MERKL_WELZENBACH
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 51, neue Fahrt ab 07/12/1973	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 51, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 51, Konto 27378, Grenze bei diesem Stand 27378.7	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 51, Konto 27379, Grenze bei diesem Stand 27378.7	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 51, Konto 27380, Grenze bei diesem Stand 27378.7	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 51 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 51 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 53, von OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN, ab 07/11/1974, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 53, von OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN	soll ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET	ist ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 53, neue Fahrt ab 07/12/1974	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 53, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 53, Konto 29212, Grenze bei diesem Stand 29212.5	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 53, Konto 29213, Grenze bei diesem Stand 29212.5	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 53, Konto 29214, Grenze bei diesem Stand 29212.5	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 53 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 53 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 55, von OBJ_ALPS_BERNESE_ALPS_EIGER, ab 07/09/1975, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 65, von OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN, ab 05/10/1976, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 70, von OBJ_ALPS_BERNESE_ALPS_JUNGFRAU, ab 05/06/1977, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 70, von OBJ_ALPS_BERNESE_ALPS_JUNGFRAU	soll ROUTE_GSPALTENHORN_NORTHEAST_FACE	ist ROUTE_GSPALTENHORN_NORTHEAST_FACE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 70, neue Fahrt ab 05/07/1977	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 70, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 70, Konto 38246, Grenze bei diesem Stand 38246.5	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 70, Konto 38247, Grenze bei diesem Stand 38246.5	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 70, Konto 38248, Grenze bei diesem Stand 38246.5	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 70 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 70 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 82, von OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN, ab 05/10/1978, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 87, von OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN, ab 05/10/1979, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 89, von OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN, ab 05/10/1980, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 96, von OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO, ab 06/08/1981, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 102, von OBJ_ALPS_DOLOMITES_MARMOLADA, ab 06/06/1982, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 102, von OBJ_ALPS_DOLOMITES_MARMOLADA	soll ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE	ist ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 102, neue Fahrt ab 06/07/1982	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 102, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 102, Konto 49426, Grenze bei diesem Stand 49427	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 102, Konto 49427, Grenze bei diesem Stand 49427	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 102, Konto 49428, Grenze bei diesem Stand 49427	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 102 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 102 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 109, von OBJ_ALPS_DOLOMITES_MONTE_CIVETTA, ab 06/08/1983, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 113, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN, ab 04/10/1984, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 113, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN	soll LINIE_OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME_40	ist LINIE_OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME_40
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 113, neue Fahrt ab 04/11/1984	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 113, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 113, Konto 65317, Grenze bei diesem Stand 65317.1	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 113, Konto 65318, Grenze bei diesem Stand 65317.1	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 113, Konto 65319, Grenze bei diesem Stand 65317.1	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 113 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 113 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 116, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME, ab 04/10/1985, 2 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 206, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK, ab 06/11/1966, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 211, von OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY, ab 02/23/1967, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 213, von OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_TORRE, ab 05/29/1968, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 221, von OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT, ab 02/07/1969, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 223, von OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I, ab 06/23/1970, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 227, von OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III, ab 06/19/1971, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 232, von OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_II, ab 04/10/1972, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 236, von OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I, ab 06/09/1973, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 241, von OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II, ab 04/12/1974, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 245, von OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_IV, ab 04/20/1975, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 249, von OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI, ab 06/10/1976, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 251, von OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON, ab 06/08/1977, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 251, von OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON	soll ROUTE_DENALI_WEST_BUTTRESS	ist ROUTE_DENALI_WEST_BUTTRESS
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 251, neue Fahrt ab 06/09/1977	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 251, wieder frei	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 251, Konto 42274, Grenze bei diesem Stand 42274.6	soll False	ist False
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 251, Konto 42275, Grenze bei diesem Stand 42274.6	soll True	ist True
+stimmt	PlanungRoute 211 ohne Geld mit Reserve geht es nicht weiter	Person 251, Konto 42276, Grenze bei diesem Stand 42274.6	soll True	ist True
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 251 krank	soll False	ist False
+stimmt	PlanungRoute 202 wer nicht klettern kann, fährt heim	Person 251 wieder gesund	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 258, von OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_FORAKER, ab 06/08/1978, 1 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 265, von OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_CENTRAL_DEL_PAINE, ab 01/12/1979, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 268, von OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_SUR_DEL_PAINE, ab 01/10/1980, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 271, von OBJ_PATAGONIA_TORRES_DEL_PAINE_PAINE_GRANDE, ab 01/12/1981, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 273, von OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA, ab 06/08/1982, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 276, von OBJ_ALPS_BERNINA_RANGE_PIZ_PALU, ab 06/12/1983, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 278, von OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG, ab 06/10/1984, 1 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 282, von OBJ_ALPS_CRINS_MASSIF_LA_MEIJE, ab 05/06/1985, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 285, von OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS, ab 05/08/1966, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 291, von NEU|Écrins|Mont Pelvoux, ab 05/08/1967, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 298, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG, ab 07/10/1968, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 304, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_SILL, ab 06/12/1969, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 309, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THE_INCREDIBLE_HULK, ab 06/10/1970, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 309, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THE_INCREDIBLE_HULK	soll MM_NEU_WILLIAMSON_NORTH_FACE	ist MM_NEU_WILLIAMSON_NORTH_FACE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 309, neue Fahrt ab 06/11/1970	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 309, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 315, von OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_FALKENSTEIN, ab 05/10/1971, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 322, von OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_TEUFELSTURM, ab 05/14/1972, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 327, von NEU|Sächsische Schweiz|Schrammsteine, ab 05/08/1973, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 331, von OBJ_EAST_ASIA_OCEANIA_JAPAN_HOTAKA_DAKE, ab 05/06/1974, 2 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 335, von OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_YARI, ab 05/10/1975, 2 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 337, von OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE, ab 05/10/1976, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 337, von OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE	soll MM_NEU_HOTAKA_4MINE_HOJO	ist MM_NEU_HOTAKA_4MINE_HOJO
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 337, neue Fahrt ab 05/11/1976	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 337, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 340, von OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_AORAKI_MOUNT_COOK, ab 01/10/1977, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 343, von OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING, ab 01/12/1978, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 343, von OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING	soll ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE	ist ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 343, neue Fahrt ab 01/13/1978	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 343, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 345, von OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TASMAN, ab 01/10/1979, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 347, von OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GANOK, ab 05/08/1980, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 347, von OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GANOK	soll ROUTE_MX_ZAMARA_TURNIA_SOUTH_WALL_FIRST_ROUTE	ist ROUTE_MX_ZAMARA_TURNIA_SOUTH_WALL_FIRST_ROUTE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 347, neue Fahrt ab 05/09/1980	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 347, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 352, von OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MNICH, ab 05/08/1981, 2 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 357, von OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MALY_KEZMARSKY_STIT, ab 05/10/1982, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 360, von OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MIDI_D_OSSAU, ab 05/10/1983, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 367, von OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_ANETO, ab 05/10/1984, 2 Leute, geht nicht: darf nicht fehlen	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 376, von OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS, ab 05/08/1985, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 384, von OBJ_CAUCASUS_GREATER_CAUCASUS_USHBA, ab 05/16/1966, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 389, von OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI, ab 05/14/1967, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 391, von OBJ_CAUCASUS_GREATER_CAUCASUS_SHKHARA, ab 05/12/1968, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 393, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES, ab 06/12/1969, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 396, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_BAKER, ab 06/10/1970, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 396, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_BAKER	soll ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTH_ARETE	ist ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTH_ARETE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 396, neue Fahrt ab 06/11/1970	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 396, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 398, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHUKSAN, ab 06/10/1971, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 398, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHUKSAN	soll ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTHWEST_COULOIR	ist ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTHWEST_COULOIR
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 398, neue Fahrt ab 06/11/1971	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 398, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 400, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON, ab 06/10/1972, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 403, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ASSINIBOINE, ab 06/10/1973, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 403, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ASSINIBOINE	soll ROUTE_MOUNT_ROBSON_EMPEROR_RIDGE	ist ROUTE_MOUNT_ROBSON_EMPEROR_RIDGE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 403, neue Fahrt ab 06/11/1973	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 403, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 406, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS, ab 06/08/1974, 1 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 406, von OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS	soll MM_NEU_MOUNT_ROBSON_SOUTH_FACE	ist MM_NEU_MOUNT_ROBSON_SOUTH_FACE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 406, neue Fahrt ab 06/09/1974	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 406, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 411, von OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR, ab 05/18/1975, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 414, von OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO, ab 04/10/1976, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 417, von OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU, ab 04/10/1977, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 420, von OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK, ab 05/10/1978, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 427, von OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING, ab 07/07/1979, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 429, von OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III, ab 07/27/1980, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 431, von OBJ_HIMALAYA_KANCHENJUNGA_HIMAL_JANNU, ab 03/12/1981, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 433, von OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA, ab 03/10/1982, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 437, von OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG, ab 03/10/1983, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 439, von OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO, ab 01/12/1984, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 439, von OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO	soll MM_NEU_CARIHUAIRAZO_MAXIMA_1951	ist MM_NEU_CARIHUAIRAZO_MAXIMA_1951
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 439, neue Fahrt ab 01/13/1984	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 439, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 448, von OBJ_ANDES_ECUADORIAN_ANDES_COTOPAXI, ab 01/10/1985, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 451, von OBJ_ANDES_ECUADORIAN_ANDES_ANTISANA, ab 02/11/1966, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 455, von OBJ_ANDES_CORDILLERA_REAL_ILLIMANI, ab 05/18/1967, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 459, von OBJ_ANDES_CORDILLERA_REAL_HUAYNA_POTOSI, ab 05/24/1968, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 464, von OBJ_ANDES_CORDILLERA_REAL_ILLAMPU, ab 06/15/1969, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 469, von OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA, ab 01/10/1970, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 471, von OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_TUPUNGATO, ab 02/19/1971, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 474, von OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_MERCEDARIO, ab 03/16/1972, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 476, von OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_KHAN_TENGRI, ab 06/24/1973, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 480, von OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU, ab 06/20/1974, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 483, von OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK, ab 06/08/1975, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 486, von OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_HUILA, ab 01/10/1976, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 486, von OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_HUILA	soll ROUTE_PAN_DE_AZCAR_NORMAL_GLACIER_ROUTE	ist ROUTE_PAN_DE_AZCAR_NORMAL_GLACIER_ROUTE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 486, neue Fahrt ab 01/11/1976	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 486, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 489, von OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_RUIZ, ab 01/08/1977, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 493, von OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_TOLIMA, ab 03/21/1978, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 495, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MINYA_KONKA, ab 04/10/1979, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 497, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MOUNT_EDGAR, ab 04/10/1980, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 500, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_DADDOMAIN, ab 04/10/1981, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 507, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_YAOMEI_FENG, ab 04/10/1982, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 510, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU, ab 04/10/1983, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 513, von OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU, ab 04/08/1984, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 519, von NEU|Eldorado Canyon und Flatirons|Redgarden Wall, ab 05/10/1985, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 525, von NEU|Eldorado Canyon und Flatirons|Flatirons, ab 06/23/1966, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 525, von NEU|Eldorado Canyon und Flatirons|Flatirons	soll MM_NEU_WIND_TOWER_CALYPSO	ist MM_NEU_WIND_TOWER_CALYPSO
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 525, neue Fahrt ab 06/24/1966	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 525, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 531, von NEU|Eldorado Canyon und Flatirons|The Bastille, ab 06/23/1967, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 533, von OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN, ab 06/10/1968, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 539, von OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_FAIRWEATHER, ab 06/12/1969, 2 Leute, geht	soll True	ist True
+stimmt	PlanungRoute 210 genommen wird, was am meisten reizt	Person 539, von OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_FAIRWEATHER	soll ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE	ist ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 539, neue Fahrt ab 06/13/1969	soll False	ist False
+stimmt	PlanungRoute 210 wenn er da schon etwas vorhat, geht es nicht	Person 539, wieder frei	soll True	ist True
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 546, von OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_SAINT_ELIAS, ab 06/10/1970, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 551, von OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM, ab 06/08/1971, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 553, von OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K7, ab 08/15/1972, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 557, von OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K6, ab 08/01/1973, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 559, von OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF, ab 01/16/1974, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 561, von OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE, ab 01/16/1975, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 567, von OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_EPPERLY, ab 01/16/1976, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 571, von OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_NOSHAQ, ab 05/08/1977, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 573, von OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SARAGHRAR, ab 05/08/1978, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 576, von OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_TIRICH_MIR, ab 05/08/1979, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 580, von OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED, ab 05/08/1980, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 594, von OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_MIR_SAMIR, ab 05/08/1981, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 596, von OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK, ab 05/10/1982, 1 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 598, von OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO, ab 04/10/1983, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 613, von OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO, ab 04/12/1984, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 616, von OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS, ab 04/10/1985, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 620, von OBJ_KARAKORAM_HISPAR_MUZTAGH_KUNYANG_CHHISH, ab 07/10/1966, 2 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 632, von OBJ_KARAKORAM_HISPAR_MUZTAGH_DISTAGHIL_SAR, ab 07/30/1967, 2 Leute, geht nicht: Kinder	soll False	ist False
+stimmt	PlanungRoute 207 welches Ziel in der Gegend in Frage kommt	Person 647, von OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR, ab 06/10/1968, 1 Leute, geht nicht: nichts Reizvolles	soll False	ist False
+stimmt	PlanungRoute 210 mit Genehmigung geht es	Person 32, OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI ab 09/08/1971	soll True	ist True
+stimmt	PlanungRoute 210 mit Genehmigung geht es	Person 53, OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO ab 07/12/1981	soll True	ist True
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 232, OBJ_ALPS_BERNESE_ALPS_EIGER in Schweiz gesperrt	soll False	ist False
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 271, OBJ_ALPS_BERNESE_ALPS_MONCH in Schweiz gesperrt	soll False	ist False
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 308, OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN in Schweiz gesperrt	soll False	ist False
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 318, OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN in Schweiz gesperrt	soll False	ist False
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 332, OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN in Schweiz gesperrt	soll False	ist False
+stimmt	PlanungRoute 210 ohne Genehmigung geht es nicht	Person 403, OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTER in USA gesperrt	soll False	ist False
+info	210 mit Sperre geprüft 6
+info	210 ohne Genehmigung 0, mit 2
+info	207 Versuche 123, mit Ziel 18, Geldgrenze 6
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 16, Kinder 2	soll False	ist False
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 21, Kinder 2	soll False	ist False
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 31, Kinder 2	soll False	ist False
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 37, Kinder 2	soll False	ist False
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 40, Kinder 1	soll False	ist False
+stimmt	PlanungRoute 202 mit Kindern fährt er heim, außer das Klettern ist sein Leben	Person 50, Kinder 1	soll False	ist False
+stimmt	PlanungRoute 219 allein nur, wenn die Wahl es erlaubt	ein Mann, allein erlaubt True, Normal	soll True	ist True
+stimmt	PlanungRoute 219 ab groß zählt es als Vorhaben	Größe Normal	soll Tour	ist Tour
+stimmt	PlanungRoute 219 allein nur, wenn die Wahl es erlaubt	ein Mann, allein erlaubt True, Gross	soll True	ist True
+stimmt	PlanungRoute 219 ab groß zählt es als Vorhaben	Größe Gross	soll Projekt	ist Projekt
+stimmt	PlanungRoute 219 allein nur, wenn die Wahl es erlaubt	ein Mann, allein erlaubt True, Traum	soll True	ist True
+stimmt	PlanungRoute 219 ab groß zählt es als Vorhaben	Größe Traum	soll Projekt	ist Projekt
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY, gespart 67, Wohnen 15810	soll -15743	ist -15743
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET, gespart 65, Wohnen 15810	soll -15745	ist -15745
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE, gespart 67, Wohnen 15810	soll -15743	ist -15743
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GREPON, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PEIGNE, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MOINE, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROC, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_PELERINS, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_REQUIN, gespart 66, Wohnen 15810	soll -15744	ist -15744
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_PIC_LUIGI_AMEDEO, gespart 67, Wohnen 15810	soll -15743	ist -15743
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE, gespart 67, Wohnen 15810	soll -15743	ist -15743
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN, gespart -120, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI, gespart -143, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG, gespart -112, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS, gespart -119, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES, gespart -166, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK, gespart -52, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON, gespart -92, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON, gespart -187, Wohnen 15810	soll -15810	ist -15810
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach NEU|Bow Valley|Yamnuska, gespart -155, Wohnen 15810	soll -15810	ist -15810
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_RAINIER, gespart -164, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_STUART, gespart -162, Wohnen 18972	soll -18972	ist -18972
+stimmt	PlanungRoute 225 zurück gibt es nur, wenn wirklich gespart wird	OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES nach OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_HOOD, gespart -157, Wohnen 18972	soll -18972	ist -18972
+info	225 mit Ersparnis 12, ohne 12
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 66, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 66, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 74, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 74, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 83, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 83, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 400000, Frist-1	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 400000, Frist+0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 88, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 88, Konto 400000, Frist+1	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 91, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 91, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 400000, Frist-1	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 400000, Frist+0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 101, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 101, Konto 400000, Frist+1	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 400000, Frist-1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 400000, Frist+0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 105, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 105, Konto 400000, Frist+1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 400000, Frist-1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 400000, Frist+0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 112, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 112, Konto 400000, Frist+1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 400000, Frist-1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 400000, Frist+0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 115, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 115, Konto 400000, Frist+1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 400000, Frist-1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 400000, Frist+0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 120, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 120, Konto 400000, Frist+1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 400000, Frist-1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 400000, Frist+0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 209, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 209, Konto 400000, Frist+1	soll BleibtWortGegeben	ist BleibtWortGegeben
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 6 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 6 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 6 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 7 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 7 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 7 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 8 Tagen (Frist 7), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 8 Tagen (Frist 7), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Tour, Person 212, Abreise in 8 Tagen (Frist 7), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Tour, Person 212, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 2489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 217, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 217, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 222, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 222, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 226, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 226, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 229, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 229, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 233, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 233, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 238, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 238, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 989	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 242, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 242, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 248, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 248, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 250, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 250, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 252, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 252, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto -500, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 3000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 400000, Frist-1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto -500, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 3000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 1489	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 400000, Frist+0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto -500, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 3000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 263, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 263, Konto 400000, Frist+1	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 59 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto -500, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 59 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 3000, Frist-1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 59 Tagen (Frist 60), Konto 400000, Verlust 989	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 400000, Frist-1	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 60 Tagen (Frist 60), Konto -500, Verlust 989	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto -500, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 60 Tagen (Frist 60), Konto 3000, Verlust 989	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 3000, Frist+0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 60 Tagen (Frist 60), Konto 400000, Verlust 989	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 400000, Frist+0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 61 Tagen (Frist 60), Konto -500, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto -500, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 61 Tagen (Frist 60), Konto 3000, Verlust 0	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 3000, Frist+1	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	PlanungRoute 232 besseres Angebot: was schon bezahlt ist, zählt als Verlust	Expedition, Person 266, Abreise in 61 Tagen (Frist 60), Konto 400000, Verlust 0	soll Wechselt	ist Wechselt
+stimmt	PlanungRoute 233 besseres Angebot: Antwort	Expedition, Person 266, Konto 400000, Frist+1	soll Wechselt	ist Wechselt
+info	232 Antworten BleibtNichtGroesser 144, BleibtZuTeuer 48, Wechselt 9, BleibtWortGegeben 15
+info	stimmt 788, Abweichung 0
