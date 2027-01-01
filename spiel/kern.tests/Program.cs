@@ -4,6 +4,7 @@ using MountainMaster.Tests;
 
 Console.OutputEncoding = Encoding.UTF8;
 
+Environment.SetEnvironmentVariable("MM_DEUTSCH", "1");      // geprüft wird weiter in beiden Sprachen, auch wenn das Spiel Deutsch noch nicht anbietet
 string befehl = args.Length > 0 && !args[0].StartsWith("--") ? args[0] : "tests";
 string? Option(string name) { int i = Array.IndexOf(args, name); return i >= 0 && i + 1 < args.Length ? args[i + 1] : null; }
 

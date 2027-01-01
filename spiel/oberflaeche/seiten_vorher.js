@@ -184,10 +184,10 @@
       return [
         h('div', '.titelzeile', null, [h('span', '', null, g.name), h('span', '', null, g.stand)]),
         h('div', '.wahl', null, g.eigenschaften.map(function (e) {
-          return h('button', '', { bei: s('charakter', 'eigenschaft', { id: e.id }), an: e.an, aus: !e.frei, merk: e.id }, e.name);
+          return h('button', '', { bei: s('charakter', 'eigenschaft', { id: e.id }), an: e.an, aus: !e.frei, merk: e.id, title: e.grund || null }, e.name);
         }))
       ];
-    })));
+    }).concat([h('p', '.leise', null, t('seite.charakter_grau'))])));
   };
 
   // ---- Packliste: Teile ziehen, oder ein Teil anklicken und dann die Spalte ----
@@ -248,7 +248,7 @@
           x.kosten ? h('span', '.kosten', null, x.kosten) : null
         ]); }),
         B.fuss(d.auf_tour ? null : B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
-          d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
+          d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), d.grund ? h('span', '.grund', null, d.grund) : null, B.gross(t('seite.packliste_los'), s('packliste', 'los'), d.grund ? 'aus' : 'haupt')])
       ])
     ];
   };

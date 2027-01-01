@@ -258,8 +258,8 @@ public sealed partial class Spielwerte
     /// <summary>Der Bericht und das Tagebuch der Tour kommen in den Lebenslauf, dort liest man sie später nach.</summary>
     private void HebeBerichtAuf()
     {
-        if (_t.Bericht is not { } b || Kw is null || Th is not { } th || _t.Abenteuer is not null) return; static string S(JsonNode? n, string k) => n![k]?.GetValue<string>() ?? "";
-        th.HebeAuf(new(_t.Ich, _z.Berg, _t.Beginn.DayNumber, Math.Max(b.Tag.DayNumber, _t.Beginn.DayNumber), Bericht()["zeilen"]!.AsArray().Select(z => new[] { S(z, "name"), S(z, "wert") }).ToArray(), Tourtagebuch().Select(t => (S(t, "titel"), t["zeilen"]!.AsArray().Select(z => new[] { S(z, "links"), S(z, "rechts") }).ToArray())).ToArray()));
+        if (_t.Bericht is not { } b || Kw is null || Th is not { } th || _t.Abenteuer is not null) return; SchreibeFest();
+        th.HebeAuf(new(_t.Ich, _z.Berg, _t.Beginn.DayNumber, Math.Max(b.Tag.DayNumber, _t.Beginn.DayNumber), _t.Zeilen!.Select(z => new[] { z[0], z[1] }).ToArray(), NachTagen(_t.Tagebuch).Select(g => (Fmt.Fest(() => Fmt.Tag(g.Key)), g.OrderBy(z => z.Uhr).Select(z => new[] { Fmt.Fest(() => Fmt.Uhr(z.Uhr)), z.Text }).ToArray())).ToArray()));
     }
     private string KarriereZurueck() { var e = _z.Ergebnis is { } x ? new Bergergebnis(x.Oben, x.Gipfeltag, x.Route, x.NeueRoute, x.Flaschen) : Bergergebnis.Umgekehrt; return KarriereFertig(e); }
 

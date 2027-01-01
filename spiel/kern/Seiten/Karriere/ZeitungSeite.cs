@@ -27,7 +27,9 @@ public sealed class ZeitungSeite : Lebensseite
     private Zeitungsausgabe? Ausgabe => K.Ruhm.Zeitung.FirstOrDefault(z => (z.Jahr, z.Monat) == _offen) ?? K.Ruhm.Zeitung.LastOrDefault();
     private int Jahr => _jahr > 0 ? _jahr : Ausgabe?.Jahr ?? K.Heute.Year;
     private bool Dabei(Zeitungsausgabe z) => z.Meldungen.Any(m => m.Wer.Contains(Ich));
-    private string Kopf(Zeitungsmeldung m) => T("karriere_zeitung.kopf_" + m.Art.ToString().ToLowerInvariant() + (m.Ziel.Length > 0 ? "_berg" : ""), ("berg", m.Ziel.Length > 0 ? Bergname(m.Ziel) : ""));
+    /// <summary>Unter den Rekorden gibt es nicht nur erste Male. Die Überschrift sagt dasselbe wie der Satz darunter.</summary>
+    private static string Kopfart(Zeitungsmeldung m) => m.Text.Schluessel switch { "karriere_ruhm.news_schnellste" => "zeit", "karriere_ruhm.news_hoechsterpunkt" => "hoeher", "karriere_ruhm.news_juengster" or "karriere_ruhm.news_aeltester" => "alter", var s when s.StartsWith("karriere_ruhm.news_liste_", StringComparison.Ordinal) => "liste", _ => m.Art.ToString().ToLowerInvariant() };
+    private string Kopf(Zeitungsmeldung m) => T("karriere_zeitung.kopf_" + Kopfart(m) + (m.Ziel.Length > 0 ? "_berg" : ""), ("berg", m.Ziel.Length > 0 ? Bergname(m.Ziel) : ""));
 
     protected override IEnumerable<Block> Bloecke()
     {

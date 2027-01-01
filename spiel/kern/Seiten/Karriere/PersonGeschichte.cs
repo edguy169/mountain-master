@@ -87,9 +87,9 @@ public sealed partial class PersonSeite
         Dazu("ausgang", T(Ruhmtexte.Name(t.Ausgang).Schluessel)); if (t.Hoechster > 0) Dazu("hoechster", F.Meter(t.Hoechster)); if (t.Stunden > 0) Dazu("stunden", T(P + "stunden", ("zahl", F.Zahl(t.Stunden, t.Stunden < 10 ? 1 : 0))));
         Dazu("art", string.Join(", ", new[] { t.Expedition ? "art_expedition" : leute.Length == 1 ? "art_allein" : "", t.Winter ? "art_winter" : "", t.Flaschen ? "art_flaschen" : "", t.Ueberschreitung ? "art_ueberschreitung" : "" }.Where(x => x.Length > 0).Select(x => T(P + x))));
         if (t.Bohrhaken >= 1) Dazu("bohrhaken", F.Zahl(t.Bohrhaken)); if (t.Gerettet.Count > 0) Dazu("gerettet", string.Join(", ", t.Gerettet.Select(NameVon)));
-        if (b is not null) { z.Clear(); z.AddRange(b.Zeilen.Select(x => Paar(x[0], x[1]))); }
+        if (b is not null) { z.Clear(); z.AddRange(b.Zeilen.Select(x => Paar(F.Lies(x[0]), F.Lies(x[1])))); }
         string Rolle(int w) => string.Join(", ", t.Rollen(w).Select(r => T(Ruhmtexte.Name(r).Schluessel)).Concat(t.Tote.Contains(w) ? new[] { T(P + "ging_tot") } : t.Oben.Contains(w) ? new[] { T(P + "ging_oben") } : Array.Empty<string>()));
-        return new JsonObject { ["titel"] = Namen.Tour(t.Ziel, t.Route), ["zeit"] = F.TagMonatJahr(t.Tag), ["zeilen"] = Liste(z), ["teile"] = Liste((b?.Teile ?? Array.Empty<(string, string[][])>()).Select(x => new JsonObject { ["titel"] = x.Item1, ["zeilen"] = Liste(x.Item2.Select(y => new JsonObject { ["links"] = y[0], ["rechts"] = y[1] })) })), ["leute"] = Liste(leute.Concat(t.Retter.Except(leute)).Where(w => K.Bestand.Finde(w) is not null).Select(w => new JsonObject { ["id"] = Nr(w), ["name"] = NameVon(w), ["was"] = Rolle(w) })) };
+        return new JsonObject { ["titel"] = Namen.Tour(t.Ziel, t.Route), ["zeit"] = F.TagMonatJahr(t.Tag), ["zeilen"] = Liste(z), ["teile"] = Liste((b?.Teile ?? Array.Empty<(string, string[][])>()).Select(x => new JsonObject { ["titel"] = F.Lies(x.Item1), ["zeilen"] = Liste(x.Item2.Select(y => new JsonObject { ["links"] = F.Lies(y[0]), ["rechts"] = F.Lies(y[1]) })) })), ["leute"] = Liste(leute.Concat(t.Retter.Except(leute)).Where(w => K.Bestand.Finde(w) is not null).Select(w => new JsonObject { ["id"] = Nr(w), ["name"] = NameVon(w), ["was"] = Rolle(w) })) };
     }
 
     private string Lebenssatz(Lebensereignis e)

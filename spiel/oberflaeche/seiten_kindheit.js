@@ -33,6 +33,7 @@
             d.zeilen.map(function (z) { return h('div', '.ergebniszeile', null, [h('span', '.name', null, z.name), h('span', z.art ? '.wert.' + z.art : '.wert', null, z.wert)]); })
           ]),
           d.eigene ? h('button', '.gross.haupt.lang.eigene', { bei: s(k, 'eigene'), merk: 'eigene' }, d.eigene) : null,
+          d.grund ? h('p', '.grund', { role: 'status' }, d.grund) : null,
           h('div', '.wege', null, d.antworten.map(function (a, i) {
             return i && d.tour ? h('button', '.klein.auslassen', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a) : h('button', d.antworten.length > 1 && !d.tour ? '.gross.lang' : '.gross.haupt.lang', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i, aus: !d.geht }, a);
           }).concat(d.zum_plan ? [h('button', '.klein.auslassen', { bei: s(k, 'plan'), merk: 'zum_plan' }, d.zum_plan)] : []))

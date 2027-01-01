@@ -40,6 +40,15 @@ public sealed partial class Spielkern
     public bool KannLaden => Spielstaende.Count > 0;
     /// <summary>Warum Speichern oder Laden zuletzt nicht ging, sonst nichts.</summary>
     public TextRef? SpielstandProblem { get; private set; }
+    private bool _beimLaden;
+    /// <summary>Dasselbe als Satz für den Spieler, ohne Worte des Rechners (FIX-14, Punkt 81). Ging das Laden nicht und läuft gerade ein Spiel, steht dabei, dass ihm nichts geschehen ist.</summary>
+    public string SpielstandMeldung => SpielstandProblem is not { } p ? "" : Texte.Hole(p) + (_beimLaden && Spielt ? " " + Texte.Hole("spielstand.spiel_bleibt") : "");
+    /// <summary>Lädt eine Datei. Ist gar kein Spiel darin, sagt es das, sonst stünde man ohne ein Wort wieder auf der Startseite (FIX-14, Punkt 80).</summary>
+    private Spielstand Lies(string pfad)
+    {
+        _beimLaden = true; var s = SpielstandDatei.Laden(pfad).Spielstand; bool leer; try { leer = s.Stand["werte"] is null && s.Stand[Kartei.ImStand] is null; } catch (ArgumentException e) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }      // ein Eintrag doppelt
+        return leer ? throw new SpielstandException("spielstand.leer") : s;
+    }
 
     /// <summary>Das Spiel soll sich schließen, gespeichert ist schon oder der Spieler wollte es nicht.</summary>
     public event Action? BeendenGewuenscht;
@@ -51,6 +60,8 @@ public sealed partial class Spielkern
     {
         stand["seite"] = SeiteNachDemLaden(Ablauf.OhneEinstellungen);        // so, wie es nach dem Laden weitergeht
         if (Ablauf.Offen is not null) stand["ueber"] = Ablauf.Offen;
+        if (Ablauf.OhneEinstellungen == Seitennamen.Route && Ansicht.GewaehlteRoute is { Length: > 0 } r) stand["route"] = r;     // sonst ist nach dem Laden keine mehr gewählt (FIX-14, Punkt 79)
+        if (KeinPlan != default) stand["kein_plan"] = (int)KeinPlan;
         stand["werte"] = Werte.Stand();
     }
 
@@ -58,9 +69,10 @@ public sealed partial class Spielkern
     {
         if (stand["werte"] is JsonNode w) Werte.Uebernehme(w.AsObject());
         else Werte.NeueTour();      // ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
+        KeinPlan = (Planhindernis)(stand["kein_plan"]?.GetValue<int>() ?? 0);
         // Eine offene Frage steht nach dem Laden wieder da, sonst käme man um die Antwort herum
         string seite = SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""); if (seite == Seitennamen.Bericht && Werte.InKindheit) seite = Werte.NachBericht();
-        Ablauf.Geladen(seite, stand["ueber"]?.GetValue<string>() is { } ueber && FensterPasst(ueber, seite) ? ueber : null);
+        Ablauf.Geladen(seite, stand["ueber"]?.GetValue<string>() is { } ueber && FensterPasst(ueber, seite) ? ueber : null); if (seite == Seitennamen.Route && stand["route"]?.GetValue<string>() is { } route) Ansicht.Beginne(route);
     }
 
     /// <summary>Geht dieses Fenster nach dem Laden wieder auf? Auch vor der Tour kann eine Frage offen sein (FIX-13, Fund 114).</summary>
@@ -83,7 +95,7 @@ public sealed partial class Spielkern
     /// <summary>Speichert den ganzen Stand. Köpfe kommen nur mit, wenn man selbst speichert oder aufhört, sie lassen sich immer neu zeichnen.</summary>
     public bool Speichere(bool mitKoepfen = true)
     {
-        SpielstandProblem = null;
+        SpielstandProblem = null; _beimLaden = false;
         if (SpielstandPfad is null) return false;
         try { var s = Speicherstand(); SpielstandDatei.Speichern(_einstellungenOrdner!, Standkennung, Standtitel(s), s); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
@@ -100,7 +112,7 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (SpielstandPfad is null || SpeichertVonSelbst) return false;     // mit endgültigem Tod gibt es kein freies Laden (P22)
-        try { Uebernehme(SpielstandDatei.Laden(SpielstandPfad).Spielstand); }
+        try { Uebernehme(Lies(SpielstandPfad)); }
         catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
         _tourLief = Werte.TourLaeuft;
         _ungespeichert = _gemeldet = false;
@@ -115,6 +127,8 @@ public sealed partial class Spielkern
     private bool KarriereEndgueltig => Karrierewelt?.Seiten is Seiten.Karriere.Seitenthema { Endgueltig: true };
 
     private bool _tourLief, _ungespeichert, _gemeldet;
+    /// <summary>Läuft etwas, das man verlieren könnte? Eine Tour, eine Karriere, und auch eine Kindheit zwischen zwei Touren (FIX-14, Punkt 78).</summary>
+    internal bool Spielt => Werte.TourLaeuft || Karrierewelt is not null || Werte.InKindheit;
 
     /// <summary>
     /// Nach jeder Entscheidung und nach jedem Tag aufrufen, auch nach der, mit der die Tour endet. Mit endgültigem Tod wird dann gespeichert, sonst nur gemerkt,
@@ -124,7 +138,7 @@ public sealed partial class Spielkern
     public bool NachEntscheidung()
     {
         if (_imKlick) { _nachDemKlick = true; return true; }
-        bool laeuft = Werte.TourLaeuft || Karrierewelt is not null, geendet = _tourLief && !laeuft;
+        bool laeuft = Spielt, geendet = _tourLief && !laeuft;
         _tourLief = laeuft;
         if (_beendet || !laeuft && !geendet) return true;
         _ungespeichert = true;
@@ -143,6 +157,9 @@ public sealed partial class Spielkern
 
     /// <summary>Die Tour beginnt. Gibt die erste Seite.</summary>
     internal string GeheLos() { _tourLief = true; string seite = Werte.TourStarten(); _tourLief = Werte.TourLaeuft; return seite; }
+
+    /// <summary>Eine gemerkte Linie liegt gleich in der Datei, auch wenn die Tour noch nicht begonnen hat (FIX-14, Punkt 72). Läuft schon etwas, zählt es als Entscheidung wie jede andere.</summary>
+    internal void NachDemMerken() { if (Spielt) NachEntscheidung(); else if (KannSpeichern && !Speichere(mitKoepfen: false)) ZeigeRueckfrage(new Rueckfrage(Rueckfragenart.NichtGespeichert)); }
 
     /// <summary>Speichern im Menü. Mit endgültigem Tod gibt es das nicht.</summary>
     internal void SpeichereVonHand() { if (!SpeichertVonSelbst) Speichere(); }
@@ -169,7 +186,7 @@ public sealed partial class Spielkern
     public bool Beende(bool sofort = false)
     {
         if (_beendet) return true;
-        if ((Werte.TourLaeuft || Karrierewelt is not null) && KannSpeichern && !sofort)
+        if (Spielt && KannSpeichern && !sofort)
         {
             if (SpeichertVonSelbst && !Speichere()) { Frage(new Rueckfrage(Rueckfragenart.BeendenOhneSpeichern)); return false; }
             if (!SpeichertVonSelbst && _ungespeichert) { Frage(new Rueckfrage(Rueckfragenart.Beenden)); return false; }

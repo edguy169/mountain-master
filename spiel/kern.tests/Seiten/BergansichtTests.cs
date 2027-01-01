@@ -118,7 +118,8 @@ public static class BergansichtTests
         if (b.Kern.Werte.KannUmplanen)
         {
             // Umplanen: was gegangen ist, bleibt, und Nacht stört auf der Karte nicht
-            b.Sende("berg", "umplanen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("berg3d", "bild")!["licht"]!["hoch"]!.GetValue<double>() > 10, "auf der Karte ist es hell"); b.Sende("linie", "loeschen"); var l = b.Hole("berg3d", "bild")!["linien"]!.AsArray(); int gegangen = bild["ich"]!["glied"]!.GetValue<int>() + 1;
+            b.Sende("berg", "umplanen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("berg3d", "bild")!["licht"]!["hoch"]!.GetValue<double>() > 10, "auf der Karte ist es hell"); var erst = b.Hole("linie", "werte")!; Ist.Wahr(!erst["kann_zurueck"]!.GetValue<bool>(), "wer noch nichts gezeichnet hat, kann nichts zurücknehmen (FIX-14, Punkt 102)");
+            int zahl = int.Parse(new string(erst["felder"]!.GetValue<string>().Where(char.IsDigit).ToArray()), System.Globalization.CultureInfo.InvariantCulture); Ist.Wahr(zahl <= g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder.Length, $"der Fußweg zählt nicht mit (FIX-14, Punkt 91): {zahl}"); b.Sende("linie", "loeschen"); var l = b.Hole("berg3d", "bild")!["linien"]!.AsArray(); int gegangen = bild["ich"]!["glied"]!.GetValue<int>() + 1;
             Ist.Gleich(gegangen, Felder(l.First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Löschen geht nur bis dorthin, wo man steht"); b.Sende("linie", "schritt_zurueck"); Ist.Gleich(gegangen, Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Zurücknehmen auch");
             b.Sende("linie", "zu_ende"); b.Sende("linie", "planen"); Ist.Gleich("berg", b.Hole("linie", "zeige")!["seite"]!.GetValue<string>(), "danach geht es am Berg weiter"); b.Oeffne("berg"); Ist.Gleich("", b.Hole("berg3d", "bild")!["ich"]!["route"]!.GetValue<string>(), "auf dem neuen Weg");
         }

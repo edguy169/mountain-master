@@ -42,7 +42,7 @@ public static class Fix13BKnoepfeTests
     [Pruefung]
     public static void Fund_37_Der_Knopf_zum_Einteilen()
     {
-        using var t = Everest(5); Tage(t, 3); var x = Ex(t); Ist.Gleich("Your climber assigns", S(t.Werte["einteilen"]), "steht da"); t.Klick("einteilen"); Ist.Wahr(x.SelbstEinteilen, "umgestellt"); Ist.Gleich("You assign", S(t.Werte["einteilen"]), "und steht da"); Console.WriteLine("       " + Spieltest.Jetzt(t));
+        using var t = Everest(5); Tage(t, 3); var x = Ex(t); Ist.Gleich("Your climber assigns", An(t), "steht da"); t.Klick("einteilen"); Ist.Wahr(x.SelbstEinteilen, "umgestellt"); Ist.Gleich("You assign", An(t), "und steht da"); static string An(GanzeTour g) => S(g.Werte["einteilen"]!.AsArray().Single(x => x!["an"]!.GetValue<bool>())!["name"]); Console.WriteLine("       " + Spieltest.Jetzt(t));
         var wo = x.Da.ToDictionary(p => p.Nummer, p => p.Wo); Tage(t, 2); Ist.Wahr(x.Da.All(p => p.Wo <= wo[p.Nummer]), "ohne Auftrag geht keiner hinauf"); t.Klick("aendern", ("gruppe", t.Werte["gruppen"]!.AsArray()[0]!["nr"]!.DeepClone())); Ist.Gleich(Seitennamen.Morgen, Hier(t), "einteilen kann er selbst"); Ist.Wahr(t.Werte["leute"]!.AsArray().Count > 0, "und sieht, wen er einteilt");
     }
 

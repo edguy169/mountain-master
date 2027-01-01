@@ -89,7 +89,7 @@ internal sealed class Kopfangaben
         }
         if (al >= BartAb && b["bartLaenge"] is JsonValue) o["bart"] = R(Z("bartLaenge", .07));
         if ((bool)b["brille"]!) o["brille"] = "duenn";
-        string kopf = (string)b["kopf"]!;
+        string kopf = (string)b["kopf"]!; if (frau && kopf == "hut") kopf = "muetze";      // der Hut ist ein Männerhut (Nacharbeit zu WM-SEITEN D)
         if (kopf == "stirn") o["brille"] = "stirn"; else if (kopf == "kapuze_fell") { o["kopfbedeckung"] = "kapuze"; o["fell"] = 1; } else if (kopf != "nichts") o["kopfbedeckung"] = kopf;
         if (kraus) { double l = Z("haar", .3); o["kraus"] = true; o["dichte"] = 30000; o["zurueck"] = 0; o["haar"] = R(Kraushaar[(int.Parse(jz, System.Globalization.CultureInfo.InvariantCulture) - 1960) / 10] * (l > .5 ? 1.5 : l < .2 ? .7 : 1.1)); }
         if (kopf == "helm") { o["helmart"] = b["helmart"]!.DeepClone(); o["hutton"] = Liste(Helme[s % 4]); }

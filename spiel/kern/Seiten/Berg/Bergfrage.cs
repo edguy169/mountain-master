@@ -58,6 +58,8 @@ public sealed class Planlinie
     public string GleichWie { get; set; } = "";
     /// <summary>So viele Felder am Anfang sind nur der Fußweg vom Lager zum Einstieg. Sie zählen nicht zur Route.</summary>
     public int Zustieg { get; set; }
+    /// <summary>So viele Felder am Anfang hat das Spiel vor die gezeichnete Linie gesetzt, auch wenn darin schon geklettert wird. Bewertet wird vorher und unterwegs nur, was danach kommt (FIX-14, Punkt 91).</summary>
+    public int Davor { get; set; }
     /// <summary>Höhenmeter, damit man eigene Linien auseinanderhält.</summary>
     public double Hoehenmeter { get; set; }
 
