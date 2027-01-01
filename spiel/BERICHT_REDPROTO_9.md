@@ -55,7 +55,7 @@ Die schwächste Stelle ist Liste 7. Bei den 704 Meldungen weiß ich nicht, ob si
 | 108 Uhrzeiten laufen zurück | in 43 geöffneten Tagebüchern richtig, nur kurz vor Mitternacht falsch | 4 |
 | 119 Höhen in Namen ohne Umrechnung | bei einzelnen Lagern noch Meter | 61 |
 
-Die anderen 32 alten Oberflächenfehler. **Selbst gesehen, behoben:** 24, 27, 30, 32, 33, 34, 39, 64, 74, 77, 81, 84, 86, 88, 89, 90, 93, 95, 97, 98, 114, 117, 120, 127, 132. **Nicht selbst nachgestellt** (es gibt dafür Prüfungen im Projekt, ich habe sie nicht als Beweis genommen): 40, 42, 73, 82, 87, 96.
+Die anderen 31 alten Oberflächenfehler. **Selbst gesehen, behoben:** 24, 27, 30, 32, 33, 34, 39, 64, 74, 77, 81, 84, 86, 88, 89, 90, 93, 95, 97, 98, 114, 117, 120, 127, 132. **Nicht selbst nachgestellt** (es gibt dafür Prüfungen im Projekt, ich habe sie nicht als Beweis genommen): 40, 42, 73, 82, 87, 96.
 
 ## Was ich nicht prüfen konnte, nur unter Windows zu sehen
 - Das Fenster selbst, Vollbild und Fenstermodus.
