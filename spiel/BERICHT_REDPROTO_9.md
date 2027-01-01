@@ -426,6 +426,13 @@ Erwartet war ein Satz, dass der Spielstand beschädigt ist, wie bei den anderen 
 
 ![](redproto9/bilder/F56_laden_still.jpg)
 
+### 57. Laden zeigt nicht dieselbe Seite (C)
+Ist beim Beenden die Planung, die Route, das Profil, „Vorräte“, „Wer macht was“, die Rollen, „Ganze Tour“, die Rucksäcke am Berg oder das Menü offen, landet man nach „Load“ auf der Hauptseite der Tour (Expedition oder Berg). Auch die Rückfrage zum Abbrechen ist weg. Eine Frage, die das Spiel selbst stellt (zum Beispiel im Sturm), bleibt.
+Das Protokoll (Abschnitt 12, Liste Wege) erwartet dieselbe Seite. Der Spielstand selbst war richtig, es geht nichts verloren.
+Nachgestellt mit `redproto9/lang_laden.py`, 14 Fälle, 2 gleich (Expedition und Berg).
+
+![](redproto9/bilder/F57_laden_seite.jpg)
+
 ## Verdacht, nicht sicher nachgestellt
 
 Am Everest kam die Frage „You are too ill or too badly hurt to stay at base camp“ (zu krank fürs Basislager), während dahinter noch stand, dass der Kranke in Lager 1 ist. Darunter wird „I carry on“ angeboten, also weitermachen, was zu „zu krank zum Bleiben“ nicht passt. Einmal gesehen.

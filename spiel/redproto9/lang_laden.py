@@ -19,40 +19,43 @@ async def main():
             x=await fe.sehen();aus=await fe.g.evaluate(P.PRUEF);await fe.g.screenshot(path=f'{AUS}/{name}.jpg',type='jpeg',quality=75)
             print('LANG',name,x['seite'],x['ueber'],aus[:5],flush=True)
         # (a)
-        s=await fe.neu('3');await klick('[data-merk=neue_tour]');await klick('.fuss .haupt');await klick('button:has-text("Create new")')
-        v=fe.g.locator('[data-merk=vorname]');await v.fill(VOR);await v.blur();await fe.ruhe();n=fe.g.locator('[data-merk=nachname]');await n.fill(NACH);await n.blur();await fe.ruhe()
-        print('angenommen',await v.input_value(),'|',await n.input_value(),flush=True)
-        await messen('heimat')
-        for x in('aussehen','talent','charakter','team'):await klick('.fuss .haupt');await messen(x)
-        print((await fe.sehen())['text'][:300].replace('\n',' / '),flush=True)
-        await klick('.fuss .haupt');await messen('packliste')
-        await klick('.fuss .haupt');await fe.g.wait_for_timeout(1500);await fe.ruhe()
-        for _ in range(4):
-            if (await fe.sehen())['seite']=='frage':await messen('frage');await klick('[data-merk=antwort0]')
-        await messen('expedition')
-        async def versuche(name,*sels):
-            try:
-                for q in sels:await klick(q)
-                await messen(name)
-            except Exception as e:print('LANG',name,'nicht erreicht',str(e)[:120],flush=True)
-        await versuche('planung','[data-merk=navplanung]');await versuche('frage_absagen','[data-merk=absagen]');await versuche('planung2','#ueber .kreuz');await versuche('profil','[data-merk=ich]');await versuche('zu','#ueber .kreuz','[data-merk=navexpedition]')
-        await versuche('berg','[data-merk=jetzt0_0]')
-        for i in range(6):
-            try:
-                l=fe.g.locator('#seite [data-merk^=wahl]:not([disabled])')
-                if not await l.count():l=fe.g.locator('#seite [data-merk=weiter]')
-                await l.first.click(timeout=8000);await fe.ruhe();await messen(f'berg{i}')
-            except Exception:break
-        await versuche('ganze_tour','#seite button:has-text("Whole trip")');await versuche('ende','#ueber .kreuz','[data-merk=spiel2]');await fe.g.wait_for_timeout(2000);await fe.ruhe();await messen('nach_ende')
+        async def lange():
+            s=await fe.neu('3');await klick('[data-merk=neue_tour]');await klick('.fuss .haupt');await klick('button:has-text("Create new")')
+            v=fe.g.locator('[data-merk=vorname]');await v.fill(VOR);await v.blur();await fe.ruhe();n=fe.g.locator('[data-merk=nachname]');await n.fill(NACH);await n.blur();await fe.ruhe()
+            print('angenommen',await v.input_value(),'|',await n.input_value(),flush=True)
+            await messen('heimat')
+            for x in('aussehen','talent','charakter','team'):await klick('.fuss .haupt');await messen(x)
+            print((await fe.sehen())['text'][:300].replace('\n',' / '),flush=True)
+            await klick('.fuss .haupt');await messen('packliste')
+            await klick('.fuss .haupt');await fe.g.wait_for_timeout(1500);await fe.ruhe()
+            for _ in range(4):
+                if (await fe.sehen())['seite']=='frage':await messen('frage');await klick('[data-merk=antwort0]')
+            await messen('expedition')
+            async def versuche(name,*sels):
+                try:
+                    for q in sels:await klick(q)
+                    await messen(name)
+                except Exception as e:print('LANG',name,'nicht erreicht',str(e)[:120],flush=True)
+            await versuche('planung','[data-merk=navplanung]');await versuche('frage_absagen','[data-merk=absagen]');await versuche('planung2','#ueber .kreuz');await versuche('profil','[data-merk=ich]');await versuche('zu','#ueber .kreuz','[data-merk=navexpedition]')
+            await versuche('berg','[data-merk=jetzt0_0]')
+            for i in range(6):
+                try:
+                    l=fe.g.locator('#seite [data-merk^=wahl]:not([disabled])')
+                    if not await l.count():l=fe.g.locator('#seite [data-merk=weiter]')
+                    await l.first.click(timeout=8000);await fe.ruhe();await messen(f'berg{i}')
+                except Exception:break
+            await versuche('ganze_tour','#seite button:has-text("Whole trip")');await versuche('ende','#ueber .kreuz','[data-merk=spiel2]');await fe.g.wait_for_timeout(2000);await fe.ruhe();await messen('nach_ende')
+        if not os.environ.get('NUR'):await lange()
         # (b)
         async def auto(s,art):      # Tod ist endgültig (Vorgabe): das Spiel speichert selbst
             await A.losgehen(s,2,5,9) if art=='gross' else await A.losgehen(s)
         async def probe(name,art,*sels):
+            if os.environ.get('NUR') and name not in os.environ['NUR'].split(','):return
             s=await fe.neu('1');await auto(s,art);await fe.ruhe()
             try:
                 for q in sels:await klick(q)
             except Exception as e:print('LADEN',name,'nicht erreicht',str(e)[:150],flush=True);return
-            await fe.g.wait_for_timeout(800);a=await fe.sehen();f=A.stand(fe.ordner)
+            await fe.g.wait_for_timeout(800);a=await fe.sehen();f=A.stand(fe.ordner);await fe.g.screenshot(path=f'{AUS}/davor_{name}.jpg',type='jpeg',quality=75)
             if not os.path.exists(f):print('LADEN',name,'kein Spielstand',flush=True);return
             d=tempfile.mkdtemp(prefix='r9l_');shutil.copy(f,d);s=await fe.neu('1',ordner=d)
             k=fe.g.locator('[data-merk=laden]:not([disabled])')
