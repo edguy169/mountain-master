@@ -68,3 +68,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **22:00 Uhr:** S4e (EICHEN-N) angenommen. Nächster Auftrag EICHEN-O (Fehlerliste Expedition, Messung mit echter Mischung der Auftraggeber). Mit den neuen Karten sterben an Annapurna und Manaslu noch zu viele (9 bis 13 von 100, echt 4 und 2,9), das ist Sache des Eichens nach KARTEN-S 9. Flicken 1 (Eis trifft nur 0,4 mal so oft) gehört mit der Abnahme von KARTEN-S 9 zusammen geprüft.
 
 **22:20 Uhr:** Auftraggeber: gemischte Teams mit und ohne Flaschen (EICHEN-P, nach EICHEN-O). Eigenes Team auf fremder Genehmigung ist nur halb gebaut, Rest steht als Teil C in `AUFTRAG_WM_BEHEBEN.md`, Chat noch offen.
+
+**22:50 Uhr:** Reiseart wählen fehlt im World Mode, steht als Teil D in `AUFTRAG_WM_BEHEBEN.md`, geht zusammen mit Teil C an denselben Chat.
