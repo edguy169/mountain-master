@@ -42,7 +42,7 @@ public abstract class Blattseite : Karriereseite
         Auswahl("suchen", "Was im Suchfeld steht (Antwort werte)", d => { Suche(Text(d, "text").Trim()); return null; }, new Angabe("text", Typ.Text, "der Text"));
         Auswahl("zurueck", "Der Pfeil neben der Überschrift (Antwort zeige)", _ => Zurueck);
     }
-    private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), liste und stelle, knoepfe), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht) und haupt), suche (Text im Suchfeld, fehlt ohne) und foto (ordner, nebenan, ziel, route, felder, bild, umriss und titel, fehlt ohne)";
+    private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), liste und stelle, knoepfe), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht) und haupt), suche (Text im Suchfeld, fehlt ohne) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
 
     protected abstract IEnumerable<Block> Bloecke();
     protected virtual string Titel => "";
@@ -93,8 +93,10 @@ public abstract class Blattseite : Karriereseite
     protected JsonObject? Foto(string ziel, string route, Planlinie? linie = null)
     {
         string karte = K.Zeit.KarteVon(ziel); if (karte.Length == 0) return null; bool da = K.Zeit.HatKarte(ziel);
+        var h = linie is null && route.Length > 0 ? K.Fern.Hoehen(ziel, route) : Array.Empty<double>(); double tief = h.DefaultIfEmpty(0).Min(), hoch = Math.Max(tief + 1, h.DefaultIfEmpty(0).Max()); int schritt = Math.Max(1, h.Count / 40);
         return new JsonObject
         {
+            ["umriss"] = new JsonArray(Enumerable.Range(0, h.Count).Where(i => i % schritt == 0 || i == h.Count - 1).Select(i => (JsonNode?)new JsonArray(Math.Round(i / (double)Math.Max(1, h.Count - 1), 3), Math.Round((h[i] - tief) / (hoch - tief), 3))).ToArray()),
             ["ordner"] = da ? karte : "", ["nebenan"] = da && Karten.IstNebenan(Kern.Wurzel, karte), ["ziel"] = ziel, ["route"] = linie is null ? route : "", ["felder"] = new JsonArray((linie?.Felder ?? (route.Length > 0 ? K.Fern.Felder(ziel, route) : Array.Empty<int>())).Select(f => (JsonNode?)f).ToArray()),
             ["titel"] = route.Length > 0 || linie is not null ? T("karriere_tour.berg_route", ("berg", Bergname(ziel)), ("route", linie is null ? Routenname(ziel, route) : Linienname(linie))) : Bergname(ziel),
         };

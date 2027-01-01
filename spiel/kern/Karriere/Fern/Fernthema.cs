@@ -34,6 +34,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     private Ferngegend Gegend(string karte) { if (!_gegenden.TryGetValue(karte, out var g)) _gegenden[karte] = g = new Ferngegend(karte, new Bergzustand()); g.Zuletzt = ++_uhr; return g; }
     /// <summary>Nur zum Nachschlagen: Eine Karte, an der sich nichts geändert hat, kommt dadurch nicht in den Spielstand.</summary>
     private Etappenblatt Blatt(string karte) => Gegend(karte).Blatt(_regal);
+    public IReadOnlyList<double> Hoehen(string ziel, string route) => Felder(ziel, route) is { Count: > 1 } f && Blatt(_regal.KarteVon(ziel)!) is var b ? f.Select(b.Hoehe).ToArray() : Array.Empty<double>();
     public IReadOnlyList<int> Felder(string ziel, string route) => HatBlatt(ziel) && Blatt(_regal.KarteVon(ziel)!).Route(route) is { Felder.Length: > 1 } r ? r.Felder : Array.Empty<int>();
     private Erstbegehung? Begangen(string karte, string route) => _gegenden.TryGetValue(karte, out var g) ? g.Zustand.Begangen.GetValueOrDefault(route) : null;
 
