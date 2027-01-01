@@ -26,8 +26,9 @@ for (long saat = long.Parse(args[2]); saat <= long.Parse(args[3]); saat++)
     int G = int.Parse(Environment.GetEnvironmentVariable("G6_LAGER") ?? "1"), N = int.Parse(Environment.GetEnvironmentVariable("G6_N") ?? "3"); bool gesetzt = false;
     var tot = new HashSet<int>(); string[] worte = (Environment.GetEnvironmentVariable("G6_KN") ?? "Set out,Wait a day").Split(',');
     Console.WriteLine($"=== saat {saat} seite {seite}");
-    for (int i = 0; i < 90 && (seite == "expedition" || seite == "berg") && kern.Expedition is { } x; i++)
+    for (int i = 0; i < 90 && (seite == "expedition" || seite == "berg" || seite == "frage") && kern.Expedition is { } x; i++)
     {
+        if (seite == "frage") { Sende("frage", "antwort", new JsonObject { ["nr"] = int.Parse(Environment.GetEnvironmentVariable("G6_ANTWORT") ?? "0") }); Frage(); continue; }
         if (seite == "berg") { var wahl = werte["wahl"] as JsonArray; if (wahl is { Count: > 0 }) Sende("berg", "wahl", new JsonObject { ["nr"] = (int?)wahl[0]!["nr"] ?? 0 }); else Sende("berg", "weiter", new JsonObject()); Frage(); continue; }
         if (x.Lager.Count > G && x.Lager[G].Steht && !gesetzt) { gesetzt = true;   // Einteilung selbst übernehmen, den Spieler und zwei ohne Essen nach Lager 1 stellen (wie im Bild von F54)
             Sende("expedition", "einteilen", new JsonObject()); Frage();
@@ -42,6 +43,7 @@ for (long saat = long.Parse(args[2]); saat <= long.Parse(args[3]); saat++)
         Console.WriteLine($"{i,3} {x.Heute:dd.MM} {seite} | {lager}");
         foreach (var p in x.Leute.Where(p => !p.M.Lebt && tot.Add(p.Nummer))) Console.WriteLine($"    TOT {p.M.Wer.Name} spieler={p.M.Spieler} Wo={p.Wo} Ursache={p.M.Koerper.Ursache} Rationen dort={(p.Wo < x.Lager.Count ? x.Lager[p.Wo].Rationen : -1):0} Basis={x.Lager[0].Rationen:0} gefragt: {werte["jetzt"]?.ToJsonString().Length}");
     }
+    if (seite == "bericht") { Frage(); var a1 = werte.ToJsonString(); Sende("bericht", "danach", new JsonObject()); Frage(); Sende("bericht", "danach", new JsonObject()); Frage(); Console.WriteLine($"BERICHT gleich={a1 == werte.ToJsonString()}"); }
     foreach (var p in x2(kern)) Console.WriteLine(p);
     if (seite == "bericht") { Frage(); for (int r = 0; r < 3; r++) { Console.WriteLine($"    BERICHT {r} " + string.Join(" ; ", (werte["zeilen"] as JsonArray)?.Select(z => $"{z!["name"]}={z["wert"]}") ?? Array.Empty<string>())); Sende("bericht", "danach", new JsonObject()); Frage(); } }
     Directory.Delete(ordner, true);
