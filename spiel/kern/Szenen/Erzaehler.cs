@@ -208,7 +208,7 @@ public sealed class Erzaehler
         if (Lager?.Invoke(-1 - ort) is { } lager) return lager > 0 && g.Wand[-1 - ort] > 0 && g.OrteAmFeld(-1 - ort).Where(o => g.Orte[o].Art == "lager").Select(o => _namen.OrtImSatz(g.Ordner, g.Orte[o].Name, en)).FirstOrDefault(n => n is not null) is { } band ? band : lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
-    public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
+    public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Werte.Tourort?.Linie is { Eigene: true } l && (l.Umgeht.Length > 0 ? l.Umgeht : l.GleichWie) is { Length: > 0 } wie && _k.Gelaende.Route(wie) is { } fast ? _namen.RouteImSatz(_k.Gelaende.Ordner, fast, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
 
     /// <summary>Gerechnet wird in Minuten, gezeigt werden volle Stunden (P38).</summary>
     public string Uhr(double uhr, bool? englisch = null)

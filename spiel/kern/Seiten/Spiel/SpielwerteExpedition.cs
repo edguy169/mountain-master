@@ -340,7 +340,7 @@ public sealed partial class Spielwerte
     private JsonArray Termine()
     {
         var l = new List<JsonNode?>(); if (Ex is { } x) { l.Add(Paar(T("seite.spiel_termin_tag"), T("seite.spiel_tag_von", ("nr", x.TagNr + 1), ("zahl", x.Frist)))); l.Add(Paar(T("seite.spiel_termin_heim"), Fmt.TagMonat(x.Beginn.AddDays(x.Frist)))); return Liste(l); }
-        l.Add(Paar(T("seite.spiel_termin_beginn"), Fmt.TagMonat(_t.Beginn))); if (!_t.OhneRoute) l.Add(Paar(T("seite.route_naechte"), _z.Naechte == 0 ? T("seite.route_naechte_keine") : _z.Naechte.ToString())); return Liste(l);
+        l.Add(Paar(T("seite.spiel_termin_beginn"), Fmt.TagMonat(_t.Beginn))); if (!_t.OhneRoute && !_t.Expedition) l.Add(Paar(T("seite.route_naechte"), _z.Naechte == 0 ? T("seite.route_naechte_keine") : _z.Naechte.ToString())); return Liste(l);
     }
 
     // ---- Wer macht heute was (P119) --------------------------------------------------------------------------------------------------------------------------------

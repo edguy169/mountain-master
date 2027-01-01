@@ -179,8 +179,8 @@ public sealed partial class Spielwerte
     {
         get
         {
-            if (_t.Bericht is { } b) return b.Linie; if (_t.Expedition && !_t.Unterwegs) return Planlinie; if (Gruppe is not { } g) return Planlinie; var weg = g.Weg ?? g.Auf; if (weg.Route is { } r && ReferenceEquals(weg, g.Auf)) return new Planlinie { Route = r.Id, Gegend = _z.Gebiet, Ziel = _z.Berg };
-            return new Planlinie { Felder = weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(), Gegend = _z.Gebiet, Ziel = _z.Berg };
+            if (_t.Bericht is { } b) return b.Linie; if (_t.Expedition && !_t.Unterwegs) return Planlinie; if (Gruppe is not { } g) return Planlinie; var weg = g.Weg ?? g.Auf; bool hinauf = ReferenceEquals(weg, g.Auf); if (weg.Route is { } r && hinauf) return new Planlinie { Route = r.Id, Gegend = _z.Gebiet, Ziel = _z.Berg };
+            var eigen = hinauf ? _z.Linien.Gewaehlt : null; return new Planlinie { Name = eigen?.Name ?? "", GleichWie = eigen?.GleichWie ?? "", Umgeht = eigen?.Umgeht ?? "", Felder = weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray(), Gegend = _z.Gebiet, Ziel = _z.Berg };
         }
     }
 
@@ -200,7 +200,13 @@ public sealed partial class Spielwerte
     private string Teamname(AndereTeams.Team t, int zahl) { int i = _z.Teams.FindIndex(z => z.Leute.Count > 0 && t.Leute.Any(l => l.Nummer == z.Leute[0])); return i > 0 ? T("seite.spiel_team_nr", ("nr", i + 1)) : T(zahl == 1 ? "seite.spiel_einer" : "seite.spiel_gruppe", ("zahl", zahl)); }
 
     /// <summary>Am Berg wird umgeplant (P333).</summary>
-    private void PlaneUm(Planlinie linie) { if (_t.Unterwegs && !_t.Expedition && !_t.Erkundet && _kern.LenkeUm(_kern.Ansicht.LinieAus(linie), _z.Berg, _t.Ich)) { _z.Linien.Gewaehlt = linie; Lehre?.Getan("band"); Weiter(); } }
+    /// <remarks>Ist die Linie dieselbe wie vorher, ändert sich nichts. Ein kleiner Umweg macht aus einer bekannten Route keine eigene Linie, es gilt dieselbe Grenze wie beim Zeichnen (FIX-13, Fund 87).</remarks>
+    private void PlaneUm(Planlinie linie)
+    {
+        if (!_t.Unterwegs || _t.Expedition || _t.Erkundet || _kern.Gelaende is not { } g) return; var neu = _kern.Ansicht.LinieAus(linie); var alt = _kern.Ansicht.LinieAus(Gewaehlte); if (Tourlinie is { } jetzt && _kern.Ansicht.LinieAus(jetzt).Felder.SequenceEqual(neu.Felder) || alt.Felder.SequenceEqual(neu.Felder)) { Lehre?.Getan("band"); return; }
+        string wie = Gewaehlte is var w && !w.Eigene ? w.Route : w.Umgeht.Length > 0 ? w.Umgeht : w.GleichWie; if (linie.Eigene && linie.GleichWie.Length == 0 && g.Route(wie) is { } r && Kern.Linien.Neuheit.Neu(Kern.Linien.Neuheit.Zaehlt(g, neu.Felder), r.Felder.ToHashSet()) is var anders && anders < _kern.Linienplaner.Regeln.NeuAb) linie.GleichWie = wie;
+        if (_kern.LenkeUm(neu, _z.Berg, _t.Ich)) { NimmLinie(linie); Lehre?.Getan("band"); Weiter(); }
+    }
     /// <summary>Umplanen kann nur, wer noch auf dem Weg nach oben ist und selbst bestimmt, wohin.</summary>
     public bool KannUmplanen => _t.Laeuft && _t.Unterwegs && !_t.Expedition && !_t.Erkundet && Gruppe is { Abwaerts: false, Stand: Gruppenstand.Unterwegs };
 

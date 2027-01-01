@@ -41,6 +41,13 @@ public sealed partial class Bergtour
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]); if (hoch < HochAb) return 0; Plane(g, V.GuteZeit(g.Beginn, hoch)); foreach (var l in g.Leute) l.Rationen = 0; PlaneNaechte(g); return g.Leute.Max(l => l.Rationen);
     }
 
+    /// <summary>Für die Seiten vor der Tour: So viele Nächte bis zum Ziel rechnet die Gruppe, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
+    internal int Naechteplan(Berggruppe g)
+    {
+        g.Jetzt = g.LosAb; double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]); Plane(g, V.GuteZeit(g.Beginn, hoch)); PlaneNaechte(g); if (g.PlanAuf is not { } p || g.Lebende.ToList() is not { Count: > 0 } leute) return 0;
+        return BisZumZiel(g, leute, leute.Select(l => l.Koerper.Energie).ToArray(), leute.Select(l => p.Energie(l.Nummer, 0, g.Auf.Stellen.Count)).ToArray(), p.Stunden, g.Auf, 0, p).Naechte;
+    }
+
     /// <summary>So viele Stunden sind es vom Gipfel zurück auf die Höhe dieser Stelle.</summary>
     private double VomGipfelBis(Berggruppe g, int stelle) { var ab = g.PlanAb!; double z = _g.Z[g.Auf.Stellen[stelle].FeldVon]; for (int k = 0; k < g.Ab.Stellen.Count; k++) if (_g.Z[g.Ab.Stellen[k].FeldVon] <= z + 30) return ab.Stunden - ab.StundenAb[k]; return ab.Stunden; }
 

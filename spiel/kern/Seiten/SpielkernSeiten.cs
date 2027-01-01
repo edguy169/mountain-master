@@ -178,6 +178,9 @@ public sealed partial class Spielkern
         return null;
     }
 
+    /// <summary>Laden im Menü. Gibt die Seite des Spielstands, die Frage, wenn dabei etwas Ungespeichertes verloren ginge, oder nichts, wenn es nicht ging (FIX-13, Fund 88).</summary>
+    internal string? LadeVonHand(bool gefragt = false) => !gefragt && _ungespeichert && KannLaden && !SpeichertVonSelbst ? Frage(new Rueckfrage(Rueckfragenart.LadenVerwirft)) : Lade() ? Ablauf.Seite : null;
+
     // ---- Beenden ---------------------------------------------------------------------------------------------------------------
 
     /// <summary>
@@ -261,6 +264,7 @@ public sealed partial class Spielkern
             case Rueckfragenantwort.Ersetzen when f.Art == Rueckfragenart.LosgehenErsetzt:
                 _geradeLosgegangen = true;
                 return GeheLos(gefragt: true);
+            case Rueckfragenantwort.Ersetzen when f.Art == Rueckfragenart.LadenVerwirft: return LadeVonHand(gefragt: true) ?? Seitennamen.Menue;
             case Rueckfragenantwort.Ersetzen:
                 SpeichereVonHand(gefragt: true);
                 return Seitennamen.Menue;

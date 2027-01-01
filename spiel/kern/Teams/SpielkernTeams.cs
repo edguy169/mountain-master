@@ -110,8 +110,16 @@ public sealed partial class Spielkern
     /// </summary>
     internal int EssenFuerSpieler(Kletterer[] leute, Packergebnis p, Weg auf, Weg ab, DateOnly tag, bool frei)
     {
-        int gepackt = Essen(leute, p, auf, ab, tag); if (auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]) < Bergtour.AnpassenAb) return gepackt; var (wurf, koerper) = (Wuerfel, _koerper.ToArray());
-        try { Wuerfel = new Zufall(1); _koerper.Clear(); var g = Gruppe(leute.Select(k => k.Nummer).ToArray(), auf, ab, tag, Zielgewicht.Gross, frei, true); var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende!.Ordner, Beginn = tag, Ausgangspunkt = auf.Stellen[0].FeldVon }, Wuerfel); return Math.Max(gepackt, (int)Math.Ceiling(t.Esstage(g))); }
+        int gepackt = Essen(leute, p, auf, ab, tag); if (auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]) < Bergtour.AnpassenAb) return gepackt;
+        return Math.Max(gepackt, (int)Math.Ceiling(Probe(leute, auf, ab, tag, frei, (t, g) => t.Esstage(g))));
+    }
+    /// <summary>So viele Nächte rechnet diese Gruppe auf diesem Weg, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
+    internal int NaechteFuerSpieler(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Naechteplan(g));
+    /// <summary>Eine Gruppe nur zum Rechnen. Danach ist alles wieder wie vorher.</summary>
+    private T Probe<T>(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei, Func<Bergtour, Berggruppe, T> was)
+    {
+        var (wurf, koerper) = (Wuerfel, _koerper.ToArray());
+        try { Wuerfel = new Zufall(1); _koerper.Clear(); var g = Gruppe(leute.Select(k => k.Nummer).ToArray(), auf, ab, tag, Zielgewicht.Gross, frei, true); return was(new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende!.Ordner, Beginn = tag, Ausgangspunkt = auf.Stellen[0].FeldVon }, Wuerfel), g); }
         finally { Wuerfel = wurf; _koerper.Clear(); foreach (var (n, k) in koerper) _koerper[n] = k; Vorausschau.Vergiss(); }
     }
     private int Essenstage(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, MitAlter(k, Faehigkeit.Ausdauer, tag)))); double dauert = h * langsam, tage = dauert / Lagerplaner.Packliste.Bergtag; // Auf langen Touren legen sie die Reserve aus P68 drauf: knapp, normal oder mit Spielraum, je nachdem wie vorsichtig sie sind (EICHEN-L)

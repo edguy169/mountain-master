@@ -194,6 +194,8 @@ public interface ISeitenwerte
     string AbstiegFragen();
     /// <summary>Was „frei“ auf dieser Route mit Pendeln heißt, sonst leer (P346).</summary>
     string Freihinweis(string route);
+    /// <summary>So viele Nächte rechnet das eigene Team auf dieser Route, überall dieselbe Zahl (FIX-13, Fund 75). Nichts, wenn es Lager gibt: Dann zählt der Plan der Expedition.</summary>
+    int? Naechteplan(string route);
     bool GehtFrei(string route);
     bool PruefeFrei();
     /// <summary>Basislager oder Ausgangspunkt der laufenden Tour mit seinem Namen. Feld minus 1 heißt, das steht noch nicht fest.</summary>

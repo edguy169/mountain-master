@@ -23,8 +23,6 @@ public sealed partial class Spielkern
     public List<Berganlass> Berganlaesse { get; } = new();
     /// <summary>Lawinen, die jemanden am Berg erfasst haben, mit allem für Schuld und Geschichten (LAWINEN L5 Punkt 8). Wer es in die Welt einträgt, leert die Liste.</summary>
     public List<Leiten.Tourlawine> Berglawinen { get; } = new();
-    /// <summary>Andere Teams am Berg, die helfen können. Füllt S4d, bis dahin leer.</summary>
-    public List<INotfallhelfer> AndereTeams { get; } = new();
     /// <summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
     public string? LandDerSeite { get; set; }
 
@@ -37,7 +35,7 @@ public sealed partial class Spielkern
     private Notfalldienst Notdienst()
     {
         var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, WerWartet = WerWartetZuhause, Merkt = Berganlaesse.Add, Lawine = Berglawinen.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
-        n.Andere.AddRange(AndereTeams); if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
+        if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
     }
 
     private IReadOnlyList<ToterAmBerg> KommtVorbei(Berggruppe g, IReadOnlyList<int> felder)
