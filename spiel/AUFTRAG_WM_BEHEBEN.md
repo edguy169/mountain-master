@@ -46,7 +46,7 @@ Dazu: Versicherung zurückzahlen, solange noch niemand abgereist ist (Frage 3). 
 
 Jeder Punkt behoben oder mit Grund offen, die Probe aus dem Bericht läuft jetzt richtig, dazu feste Prüfungen je Gruppe. Eine Karriere von 1963 bis 2000 ohne Absturz. Bericht `spiel/BERICHT_WM_BEHEBEN_A.md` oder `_B.md` mit einer Zeile je Nummer.
 
-# Teil C, eigenes Team auf fremder Genehmigung ganz bauen (Auftraggeber, 01.01.2027, 22:20, Chat noch offen)
+# Teil C, eigenes Team auf fremder Genehmigung ganz bauen (Auftraggeber, 01.01.2027, 22:20, Chat WM-ZEIT, ab 23:45)
 
 Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit eigenem Plan schließt sich einer großen Expedition an.
 
@@ -58,6 +58,8 @@ Konzept P235, Vorbild Messner und Habeler 1978 am Everest. Ein eigenes Team mit 
 3. **Andere tun es auch:** untereinander, und sie fragen den Spieler, wenn er die Genehmigung hat. Auch weit weg vom Spieler benutzen sie dann Lager und Seile der großen Expedition (heute benutzen ferne Teams fremde Lager nie, `Fern/Bergzustand.cs`).
 4. **Höchstzahl, erlaubte Berge und Routen** der Genehmigung gelten für beide zusammen. Prüfen, ob das schon so ist.
 5. Der Spieler kann von sich aus fragen, nicht nur, wenn die Frage aufgeht. Prüfen.
+
+**Berührung:** S4c baut Flaschen für jeden einzeln, S4e eicht nur noch, 5G behebt Fehler in der Expedition, WM-LEUTE hat Verschieben und Absagen (`Geruest/Fahrten.cs`), S6 die Reiseart. Bericht `spiel/BERICHT_WM_BEHEBEN_C.md`.
 
 # Teil D, Reiseart selbst wählen (Auftraggeber, 01.01.2027, 22:50, Chat S6, läuft neben Teil B)
 
