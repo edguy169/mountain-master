@@ -107,7 +107,7 @@ async def durchklicken(neu,ok,ordner):
         if 'Nepal' in await s.text('.zeile:nth-child(1) .wert'):break
         await s.klick(merk='land1')
     ok('Nepal' in await s.text('.zeile:nth-child(1) .wert') and len(await s.text('.zeile:nth-child(2) .wert'))>2 and await s.text('.unterschrift h2')!=n,'Land ändert Wohnort und Name')
-    await g.locator('.namen input').first.fill('Ł<b>ucja');await g.wait_for_timeout(500);ok(await g.locator(F).count()==0 and 'symbols' in await s.text('.grund'),'Zeichen im Namen gehen nicht, und das steht da');await g.locator('.namen input').first.fill('Łucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(400);ok(await s.text('.unterschrift h2')=='Łucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen')
+    await g.locator('.namen input').first.fill('Ł<b>ucja');await g.wait_for_timeout(500);ok(await g.locator(F).count()==0 and 'symbols' in await s.text('.grund'),'Zeichen im Namen gehen nicht, und das steht da');await g.locator('.namen input').first.fill('Łucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(400);ok(await s.text('.unterschrift h2')=='Łucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen: '+await s.text('.unterschrift h2'))
     await g.locator('.namen input').first.fill('Otto');await s.klick(css=F,nach='aussehen');ok(await s.text('.unterschrift h2')=='Otto Żółć','Name schreiben und gleich auf Weiter, der Klick geht nicht verloren');ok('Asian' in await s.text('.zeile .wert'),'die Heimat schlägt das Aussehen vor: '+await s.text('.zeile .wert'));await s.klick('Back',nach='heimat')
     await s.klick(merk='frau');await s.klick(css=F,nach='aussehen');z=await g.locator('.zeile').count();ok(z==6,'bei Frauen fehlt die Zeile Bart');await s.pruefe('Frau');await s.klick('Back',nach='heimat');await s.klick(merk='mann');await s.klick(css=F,nach='aussehen')
     k=[await g.evaluate('(document.querySelector(".portraet img")||{}).src||""')]
@@ -140,7 +140,7 @@ async def durchklicken(neu,ok,ordner):
     await s.klick(css=F,nach='packliste');await s.klick('Back',nach='team');await s.klick('Back',nach='ziel');await s.klick('Back',nach='start')
     await s.klick(css='[data-merk=neue_tour]',nach='ziel');await s.klick('Back',nach='start');await s.klick('Load',nach='packliste');ok(await gew()==a,'Laden bringt alles zurück, Seite und Gewichte')
     await s.klick(merk='menue',nach='menue');await g.evaluate('document.body.removeAttribute("data-steht")');await g.keyboard.press('Escape');await s.steht('packliste');ok(True,'Escape schließt das Menü')
-    open(stand(ordner),'w').write('{kaputt');await s.klick(merk='menue',nach='menue');await s.klick('Load');ok('broken' in await s.text('.menue p'),'ein kaputter Spielstand wird gemeldet');await s.pruefe('Meldung im Menü')
+    open(stand(ordner),'w').write('{kaputt');await s.klick(merk='menue',nach='menue');await s.klick('Load');ok('damaged' in await s.text('.menue p'),'ein kaputter Spielstand wird gemeldet: '+await s.text('.menue p'));await s.pruefe('Meldung im Menü')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def tempo_vorher(neu,ok,ordner):
@@ -271,12 +271,13 @@ async def auf_tour(s,ok,wie,foto):
         n=await wo(s)
         if n!='berg':break
         if await s.g.locator('.papier.szene .notfall').count() and not not_da:not_da=True;await seite('notfall')
-        elif i==9:
+        elif i==3:
             bilder=True;await seite('berg');await s.klick(css='.seil .weiter',nach='packliste');await seite('rucksaecke');await s.klick(css=F,nach='berg')
             await s.klick(css='.heute .weiter',nach='blatt');await seite('ganze_tour');await s.klick(css='.kreuz',nach='berg')
             await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_wand');await s.klick(merk='navberg',nach='berg');await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='zurueck',nach='berg')
         elif i%5==0:await s.pruefe(f'{wie} berg, Szene {i}')
         await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
+    if await wo(s)=='expedition':await s.klick(merk='jetzt0_2',nach='bericht')      # wieder am Ausgangspunkt, heimfahren
     ok(bilder and await wo(s)=='bericht',f'{wie}, die Tour am El Capitan geht bis zum Bericht');await seite('bericht');await s.klick(css='.fuss .gross >> nth=0',nach='blatt');await s.pruefe(f'{wie} Tagebuch');await s.klick(css='.kreuz',nach='bericht');await zum_start(s)
     # Everest
     await losgehen(s,2,5,9,frei=True);await seite('expedition')
