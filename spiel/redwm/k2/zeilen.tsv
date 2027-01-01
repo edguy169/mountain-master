@@ -309,31 +309,31 @@ K	rechnet	spieler	nachweis	notiz
 639	halb	nein, Stufe setzt das Spiel	Geld/GeldRechte.cs:14-27, Geld/GeldregelnGeber.cs:88-93	Fund N-RECHTE
 640	halb	nein, Nachverhandeln wird nie aufgerufen	Geld/GeldRechte.cs:47 VerhandeltRechte ohne Aufrufer (nur kern.tests)	Fund N-RECHTE
 641	ja	Frage trotzdem veröffentlichen	Ruhm/RuhmVermarktung.cs:229; Prüfung Vermarktung 6 in Ordnung 0 rot	
-642	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+642	ja	ja	Andere vermarkten nach Charakter (RuhmVermarktung.cs:67, erzaehlen.json)	einzeln in Runde 2
 643	ja	Vertragsfrage, Arbeit-Seite	Geld/GeldGeber.cs:297; Prüfung GeldgeberTests 15 in Ordnung 0 rot	
 644	ja	entfällt	Geld/GeldregelnGeber.cs:70-72	
 645	ja	Beträge in den Angeboten	Geld/GeldregelnGeber.cs:73; Prüfung Vermarktung	
 646	ja	Vertragsfrage mit Vorschuss	Geld/GeldGeber.cs:26,297	
-647	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
-648	ja	Zeitung mit alten Ausgaben, Post, Wochenplan (Schreiben, Vortrag, Lesung)	Seiten/Karriere/ZeitungSeite.cs:6-29, PostSeite.cs, WocheSeite.cs:59-60	-
+647	ja	ja	80 Schreibtage, Wochenplan Schreiben, Lesungen 1 bis 5	einzeln in Runde 2
+648	ja	ja	Lesung ein Tag, Honorar ab Ruhm 300, ausgelassen macht nächsten Vertrag schlechter (RuhmVermarktung.cs:281)	einzeln in Runde 2
 649	ja	Ende-Seite mit Rückblick und Weiterspielen	Prüfung Weiterspielen 7 in Ordnung 0 rot; EndeSeite.cs	behoben (F1)
 650	ja	Knopf Aufhören	Prüfung Weiterspielen 7 in Ordnung 0 rot	behoben
-651	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-652	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-653	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-654	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+651	ja	ja	EndeSeite.cs zeigt größte Touren, Rekorde, Partner, Rivalen, Rettungen, Verletzungen, Ansehen, Ruhm, Platz	einzeln in Runde 2
+652	ja	ja	Routennamen, Benanntes und Nachspiel auf der Ende Seite	einzeln in Runde 2
+653	ja	ja	Stand Aktiv, Halbrente, Rente mit NO_CLIMBING, Halbrente in den News (RuhmKarriere.cs:77)	einzeln in Runde 2
+654	ja	ja	Frage bei Traum erfüllt oder aufgegeben, Einstellung nach Punkten	einzeln in Runde 2
 655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
-656	ja	Frage zum Comeback nur für Spieler siehe K668	früher gelesen	
+656	ja	ja	Comeback aktiv, Kindheitsfreund über HoertNichtAuf höchstens Halbrente	einzeln in Runde 2
 657	ja	Spieler wird nie in Halbrente gesetzt	Planung/PlanungSpieler.cs:49	
-658	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-659	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-660	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+658	ja	ja	Anlässe Traum, Schaden, Toter, Kind, 40 und alle 5, gescheitert, Erlebnis	einzeln in Runde 2
+659	ja	ja	ruhiger_werden.json wie Tabelle	einzeln in Runde 2
+660	ja	ja	Ergebnis ab 0, -1 bis -2, -3 bis -5, -6, nur abwärts	einzeln in Runde 2
 661	halb	entfällt	bekannt (EICHEN)	
-662	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+662	ja	ja	halbrente_ziele mit Gewichten, erst kleineres Ziel	einzeln in Runde 2
 663	ja	entfällt	Ruhm/RuhmKarriere.cs:169 HalbrenteZiel Gewichte	Anteile der Tabelle nicht nachgemessen
-664	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-665	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-666	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+664	ja	ja	Rente bei -6 oder Körper, GehtBald, Mentor bleibt möglich	einzeln in Runde 2
+665	ja	ja	altern.json Chancen, Faktoren, Frauen 0,6	einzeln in Runde 2
+666	ja	ja	Nachruf in News, Trauer; Lebenserwartung aus Tabelle	einzeln in Runde 2
 667	ja	Mentorfrage über Personenseite	Leute/LeuteStart.cs:92-106, daten/hall_of_fame_lebende.json 20 Halbrente 2 Rente	
-668	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
-669	ja	Rückblickseite, Fragen zum Traum, Knopf Aufhören auf der eigenen Seite	Seiten/Karriere/EndeSeite.cs, PersonReden.cs:75; Planung/PlanungSpieler.cs:50-53	Spieler hat keine Halbrente (Konzept 16433)
+668	ja	ja	drei Anlässe und Körper (RuhmKarriere.cs:23, 29, 124)	einzeln in Runde 2
+669	ja	ja	FragtSichNachErlebnis und WillZurueck (Planungsregeln)	einzeln in Runde 2
