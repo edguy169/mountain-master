@@ -107,8 +107,8 @@ public static class Fix6Tests
     {
         int gaenge = 0; for (int nr = 1; nr <= 10; nr++)
         {
-            var e = ExpeditionTests.Neu(nr, 12, 20); double Summe() => e.Lager.Sum(l => l.Flaschen) + e.Leute.Sum(l => l.M.Koerper.Sauerstoff.Summe) / Sauerstoff.Voll; double vorher = Summe();
-            while (Laeuft(e)) { e.Tag(); double jetzt = Summe(); Ist.Wahr(jetzt <= vorher + 1e-6, $"Lauf {nr}, Tag {e.TagNr}: aus {vorher:0.0} Flaschen werden {jetzt:0.0}"); vorher = jetzt; foreach (var x in e.Da) Ist.Wahr(x.M.Koerper.Sauerstoff.Summe < 1e-9 && !x.M.Koerper.Flasche, $"Lauf {nr}, Tag {e.TagNr}: Nr. {x.Nummer} hat im Lager noch Flaschen am Körper"); }
+            var e = ExpeditionTests.Neu(nr, 12, 20); double Summe() => e.Lager.Sum(l => l.Flaschen + l.Depot.Flaschen) + e.Leute.Sum(l => l.M.Koerper.Sauerstoff.Summe) / Sauerstoff.Voll; double vorher = Summe();
+            while (Laeuft(e)) { e.Tag(); double jetzt = Summe(); Ist.Wahr(jetzt <= vorher + 1e-6, $"Lauf {nr}, Tag {e.TagNr}: aus {vorher:0.0} Flaschen werden {jetzt:0.0000} statt {vorher:0.0000}, Depots {string.Join(" ", e.Lager.Select(l => l.Depot.Flaschen))}"); vorher = jetzt; foreach (var x in e.Da) Ist.Wahr(x.M.Koerper.Sauerstoff.Summe < 1e-9 && !x.M.Koerper.Flasche, $"Lauf {nr}, Tag {e.TagNr}: Nr. {x.Nummer} hat im Lager noch Flaschen am Körper"); }
             gaenge += e.Versuche;
         }
         Ist.Wahr(gaenge > 3, "es gab Gipfelgänge");
