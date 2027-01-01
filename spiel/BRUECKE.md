@@ -921,3 +921,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 7. `Lagergut.Teile` ist leer, bis Merkliste 58 gebaut ist. Steht dort etwas, zeigt die Seite Ausrüstung es von selbst.
 8. **Spielstände:** Jede Tour und jede Karriere hat ihre eigene Datei. Vor einem neuen Spiel `Kern.NeuesSpiel()` rufen. `SpielstandPfad` ist jetzt die Datei des laufenden Spielstands. Die Fragen `LosgehenErsetzt` und `SpeichernErsetzt` gibt es nicht mehr, dafür die Seite `staende`.
 9. Für Proben: `!karriere leben 1973` (zehn Jahre Leben, einmal gerechnet, danach aus `MM_LEBEN`), `!karriere klein` (dasselbe ohne die Jahre davor), `!karriere seite NAME`. Probe über alle Knöpfe: `probe_oberflaeche.py --nur wm_welt`. Feste Prüfungen: `LebensseitenTests`.
+10. **Aufgefallen (WM-ZEIT).** Ein Kletterer aus China plant in die Alpen: Die Zeile Permit sagt „Not needed“ in Orange, der Satz daneben „You will not get a permit, or not in time.“ Wohl die Ausreise, dafür fehlt ein eigener Satz.
+11. **Weiterspielen mit dem Kind (Kern, Ruhm).** Es heißt jetzt so wie vorher in der Familie. In Jahren ohne Aufnahme in den Kader wird es mit dem letzten offenen Jahr gewürfelt.

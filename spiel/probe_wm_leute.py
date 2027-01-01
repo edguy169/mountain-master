@@ -41,6 +41,7 @@ async def leben(neu,ok,ordner):
         if await g.locator('[data-merk="tu_plan"]:not([disabled])').count():await s.klick(merk='tu_plan');ok(await g.locator('.antwort').count()==1,f'{wie}: die Antwort steht da');await bild('friend_answer')
         if await g.locator('[data-merk="tu_einladen"]:not([disabled])').count():
             freund=await s.text('.wertext h1');await s.klick(merk='tu_einladen',nach='karriere_tour');await bild('invite_where');ok(freund.split()[0] in await g.locator('#seite main').inner_text(),f'{wie}: für {freund}');await g.locator('[data-merk=suche]').fill('Eiger');await g.wait_for_timeout(900);await s.klick(merk='kberg0');ok(freund in await g.locator('#seite main').inner_text(),f'{wie}: {freund} ist im Team');await bild('invite_planned')
+            await g.locator('[data-merk^=kmit]').first.click();await g.wait_for_timeout(300);await bild('partner_warns');ok(freund.split()[0] in await g.locator('.b-plan').inner_text(),f'{wie}: {freund} bleibt zuhause und sagt etwas dazu')
             await s.klick(merk='navkarriere_zuhause');await s.klick(merk='kzu_familie',nach='karriere_familie');await bild('family');await s.klick(merk='navkarriere_person')
         else:ok(False,f'{wie}: einladen geht nicht')
         await g.locator('[data-merk=suche]').fill('hil');await g.wait_for_timeout(900);await bild('find')

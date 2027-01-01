@@ -15,7 +15,7 @@
 .wm .papier.block h2 + .foto { margin-top: 12px; } .wm .papier.block h2 { font-size: 24px; line-height: 1.15; }
 .reihen { display: flex; flex-direction: column; gap: 3px; min-height: 0; overflow-y: auto; }
 .reihe { display: flex; align-items: center; gap: 12px; min-height: 34px; font-size: 16px; flex: none; }
-.reihe > .name { flex: 1 1 0; min-width: 0; color: var(--hell); } .reihe > .wert { flex: 0 1 auto; max-width: 64%; text-align: right; font-weight: 500; display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
+.reihe > .name { flex: 1 1 0; min-width: min-content; color: var(--hell); } .reihe > .wert { flex: 0 1 auto; max-width: 64%; text-align: right; font-weight: 500; display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
 .reihe.satz > .name { flex: 1; font-weight: 500; color: var(--weiss); } .reihe .klein { height: 34px; }
 .papier .reihe > .name { color: #55503F; } .papier .reihe.satz > .name, .papier .reihe > .wert { color: var(--tinte); font-weight: 600; } .papier .reihe .tinte { height: 36px; padding: 0 14px; font-size: 15px; }
 .reihe .art-achtung, .reihe .achtung { color: var(--achtung); } .reihe .art-ok { color: var(--gut); } .papier .reihe .art-achtung { color: #96490F; } .papier .reihe .art-ok { color: #47653A; } .papier .reihe.satz.art-achtung > .name { color: #96490F; }

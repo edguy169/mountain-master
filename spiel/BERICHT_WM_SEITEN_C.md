@@ -17,25 +17,52 @@ Alle sechs Punkte sind gebaut. Jede Seite ist über die echten Knöpfe bedient, 
 - Ein neuer Kletterer mitten im Jahr war bis zu ein Jahr älter, als auf der Seite stand. Jetzt stimmt es.
 - Im Kern des World Mode kamen nur Auskünfte dazu, die nichts verändern, und das Ausrechnen von What happened after. Alles steht in `BRUECKE.md`.
 
+Die vier Fragen aus Teil C sind entschieden und eingebaut, siehe Nacharbeit.
+
+## Nacharbeit (01.01.2027)
+
+Alle zehn Punkte und die drei Entscheidungen sind drin.
+
+| Punkt | Was jetzt da ist |
+|---|---|
+| Neue Karriere | Zwei Karten, als Kind oder als Erwachsener. „Start at 18“ sieht der Spieler nicht mehr |
+| Startgeld | Nicht mehr wählbar. Gewürfelt nach Beruf und Alter wie bei allen anderen |
+| Knöpfe | Keine Erklärung mehr daneben. Geblieben sind Preise, zwei Warnungen (schlecht über jemanden reden, mit dem Klettern aufhören) und der Grund, warum etwas nicht geht |
+| Einladen | „Invite on a climb“ öffnet die Planung, der Gefragte ist im Team und bleibt es, egal welcher Berg es wird |
+| Wer bei den Kindern bleibt | Mit Namen, und nur, was gerade geht. Ist Anna zuhause, steht dort nur „Anna goes back to work“. Auch die Frage nach der Babypause nennt jetzt Namen |
+| „wrote to you“ | Nur solange ein Brief ungelesen in der Post liegt |
+| Artikel | „on the Eiger“, aber „on Mount Everest“, auf Deutsch „am Eiger“ und „an der Jungfrau“, in allen Sätzen der Karriere |
+| Farbe hinter dem Gesicht | Bei Freunden, Bekannten aus der Nähe und Leuten auf derselben Tour wie heute, bei anderen Bekannten wie beim letzten Mal, bei Fremden normal |
+| Bericht eigener Touren | Wird aufgehoben, mit Tagebuch. Zu lesen unter History |
+| Freunde und Familie | Freunde und Seilpartner kann man im Wochenplan wählen (hat S6 gebaut, nachgesehen). Beim Planen und auf der geplanten Fahrt steht, was der Partner dazu sagt |
+| Erbe | Gilt für alle Kletterer, wie im Auftrag. Geprüft ist, dass genau so viel verteilt wird, wie da war |
+| Echter Tod | Im Fenster gespielt: am Eiger abgestürzt, Bericht, Rückblick, What happened after, und in einem zweiten Lauf weiter als Tochter |
+| Porträtprüfung | War schon angepasst, läuft |
+
+**Beim Durchspielen gefunden und behoben**
+
+- Auf dem Knopf stand „your daughter Hester“, danach hieß sie Hedwig. Jetzt behält das Kind seinen Namen.
+- Mit dem Kind eines chinesischen Kletterers ging es zwischen 1966 und dem Ende der Sperre gar nicht weiter. Jetzt geht es.
+- Bei einem Toten stand oben noch „On the way home“.
+
+**Aufgefallen, nicht von diesem Auftrag.** Plant jemand aus China eine Tour in die Alpen, steht dort „Permit: Not needed“ in Orange und daneben „You will not get a permit“. Gemeint ist wohl, dass er nicht ausreisen darf. Steht für WM-ZEIT in `BRUECKE.md`.
+
 ## Fragen mit Vorschlag
 
-1. **Eine alte Tour nachlesen.** Das Spiel hebt nur die Eckdaten auf, nicht den Ablauf Tag für Tag. Vorschlag: bei eigenen Touren den Bericht mit aufheben (Anfrage 117).
-2. **Die Farbe hinter dem Gesicht** zeigt auch bei Fremden, wie es ihnen gerade geht. Das kann die Figur eigentlich nicht wissen. Vorschlag: nur bei Leuten, die man kennt, bei Fremden immer die normale Farbe.
-3. **Direkt aus dem Profil einladen** wie im Entwurf geht noch nicht. Der Knopf merkt vor, dass man bei der nächsten Fahrt zuerst dort fragt. Vorschlag: so lassen, eingeladen wird beim Planen.
-4. **Startgeld.** Im Konzept stehen keine Beträge. Vorschlag steht in `ZAHLEN_OFFEN.md`.
-
-## Was nicht dazugehört und noch fehlt
-
-- Die Freunde im Wochenplan und die Warnung der Familie beim Planen (Anfrage 56, Punkte 4 und 7).
-- Die Liste der Spielstände baut S6 (Anfrage 7). Bis dahin überschreibt eine neue Karriere den einen Spielstand.
+1. **Kredit auf dem Haus.** Er zählt beim Erbe als Schuld. Reicht das Geld nicht dafür, erbt niemand etwas, auch das Haus nicht. Vorschlag: Der Kredit geht mit dem Haus an den Erben, nur die anderen Schulden werden vorher bezahlt. Gebaut ist die Regel wörtlich.
+2. **Ein Haus, mehrere Kinder,** oder der Erbe hat schon ein eigenes. Gebaut: Es wird verkauft und das Geld geteilt. Vorschlag: so lassen.
+3. **Partner** ist jeder, mit dem man zusammen ist, auch ohne Hochzeit und ohne gemeinsame Wohnung. Vorschlag: nur wer verheiratet ist oder zusammen wohnt.
+4. **Auto, Bücher und Bilder** kommen in der Regel nicht vor und verfallen. Vorschlag: so lassen.
 
 ## Geprüft
 
 Feste Prüfungen: `LeuteseitenTests` (9), `KarriereseitenTests` (3). Ansehen ändert nichts, bei anderen steht nie eine Zahl, jeder Grund stimmt mit dem überein, was beim Drücken geschieht, Laden erhält alles. Mit 1.000 Leuten steht jede Seite in höchstens 0,2 Sekunden. Bedienung im Fenster: `probe_wm_leute.py`.
 
-Nicht im Fenster geklickt, sondern nur im Rechenkern geprüft: der Übergang aus der Kindheit in die Welt (über Start at 18). Die Zeilen auf dem Bild zu What happened after sind Beispiele, ein echter Tod am Berg mit dieser Seite danach ist noch nicht im Fenster durchgespielt.
+Nacharbeit: `ErbeTests` (7), `TodAmBergTests` (1), `BergartikelTests` (1), `LeuteseitenTests` (12), `WeiterspielenTests` (5). Im Fenster alle Abläufe aus `probe_wm_leute.py`, in beiden Sprachen und Größen, der Tod am Berg auf Englisch in groß.
 
-Rot, aber nicht von diesem Teil: `SeitenTests.Tausende_zufaellige_Klicks` (die Teamseite der einzelnen Tour braucht länger als 0,2 Sekunden, auf dem Stand davor genauso), `KindheitSeitenTests.Dasselbe_Gesicht` (Prüfung passt nicht mehr zu den neuen Porträtfarben, S6) und `AbenteuertexteTests.In_jeder_Gegend` (fehlende Sätze, schon länger bekannt).
+Nicht im Fenster geklickt: der Übergang aus der ganzen Kindheit in die Welt, der ist nur im Rechenkern geprüft. Einen Gesamtlauf aller Prüfungen habe ich nicht gemacht, nur die betroffenen.
+
+Rot, aber nicht von diesem Teil: `SeitenTests.Tausende_zufaellige_Klicks` (Teamseite der einzelnen Tour, zuletzt bei Teil C gelaufen) und `AbenteuertexteTests.In_jeder_Gegend` (fehlende Sätze, schon länger bekannt).
 
 ## Bilder
 
@@ -79,15 +106,15 @@ Rot, aber nicht von diesem Teil: `SeitenTests.Tausende_zufaellige_Klicks` (die T
 
 ![Karriereende](fotos/wm/wm_career_end.jpg)
 
-**What happened after.** Erst nach dem Beenden.
+**What happened after.** Erst nach dem Beenden, hier nach einem echten Absturz.
 
-![What happened after](fotos/wm/wm_what_happened_after.jpg)
+![What happened after](fotos/wm/wm_death_what_happened_after.jpg)
 
-**Neue Karriere.** Kindheit, mit 18 oder als Erwachsener, und ob der Tod endgültig ist.
+**Neue Karriere.** Als Kind oder als Erwachsener, und ob der Tod endgültig ist.
 
 ![Neue Karriere](fotos/wm/wm_new_career.jpg)
 
-**Als Erwachsener anfangen.** Jedes Land, 18 bis 23, Beruf und Startgeld.
+**Als Erwachsener anfangen.** Jedes Land, 18 bis 23, mit Beruf.
 
 ![Als Erwachsener anfangen](fotos/wm/wm_start_as_adult.jpg)
 
@@ -95,3 +122,14 @@ Rot, aber nicht von diesem Teil: `SeitenTests.Tausende_zufaellige_Klicks` (die T
 
 ![Als eigenes Kind weiter](fotos/wm/wm_as_your_child.jpg)
 
+**Einladen.** Erst wohin, dann der Plan mit ihr im Team.
+
+![Einladen](fotos/wm/wm_invite_planned.jpg)
+
+**Die Partnerin sagt etwas zum Plan.**
+
+![Warnung beim Planen](fotos/wm/wm_partner_warns.jpg)
+
+**Der aufgehobene Bericht der letzten Tour.**
+
+![Bericht](fotos/wm/wm_death_climb_to_read.jpg)
