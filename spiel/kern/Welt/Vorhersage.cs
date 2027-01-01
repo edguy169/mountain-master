@@ -103,7 +103,7 @@ public sealed class Vorhersage
     public bool GipfelsturmAngesagt(string zone, DateOnly heute, int voraus, Wetterquelle quelle, double risikoeinschaetzung, Func<DateOnly, bool> stuermt)
     {
         if (voraus <= 0 || voraus > Tage) return stuermt(heute.AddDays(Math.Max(0, voraus))); var (wurf, seite) = Wurf(zone + "|gipfel", Wetter.TagNr(heute), voraus);
-        return stuermt(wurf < Trefferchance(zone, heute.Year, voraus, quelle, risikoeinschaetzung) ? heute.AddDays(voraus) : heute.AddDays(-1 - (int)(seite * Tage)));
+        return stuermt(wurf < Trefferchance(zone, heute.Year, voraus, quelle, risikoeinschaetzung) ? heute.AddDays(voraus) : heute.AddDays(-Math.Min(Wetter.TagNr(heute), 1 + (int)(seite * Tage))));
     }
 
     private (double, double) Wurf(string zone, int nr, int d)
