@@ -113,3 +113,15 @@ public static class VorausblickTests
         var p = new Person(Enumerable.Repeat(6.0, 10).ToArray()); var e = KletterHilfe.Kern.Entscheidung; Ist.Wahr(e.Gefahr(p, new Moeglichkeit(Was.Weiter) { KaltDanach = 2 }) > e.Gefahr(p, new Moeglichkeit(Was.Weiter)), "und es zählt beim Entscheiden");
     }
 }
+
+/// <summary>EICHEN-N Punkt 5: Spuren kostet auf der Expedition Kraft wie auf der einzelnen Tour.</summary>
+public static class SpurTests
+{
+    [Pruefung("test")]
+    public static void Tiefer_Schnee_kostet_Kraft()
+    {
+        (int Oben, double Kraft, int Tag) Lauf(Schneeteil[]? schnee) { int oben = 0, n = 0, tage = 0; double kraft = 0; for (int nr = 1; nr <= 30; nr++) { var (e, berg, _) = ExpeditionTests.Baue(nr, 8, 8, tage: 75, koennen: 7); berg.Schnee = schnee; while (e.Stand == Expeditionsstand.Laeuft) { e.Tag(); if (e.TagNr <= 15) foreach (var x in e.Da) { kraft += x.M.Koerper.Energie; n++; } } oben += e.Leute.Count(x => x.WarOben); tage += e.TagNr; } return (oben, kraft / n, tage / 30); }
+        Schneeteil[] S(MountainMaster.Kern.Welt.Schneestufe t, bool spur) => new[] { new Schneeteil(t, spur, MountainMaster.Kern.Bewegung.Untergrund.Fest, 1) }; var fest = Lauf(S(MountainMaster.Kern.Welt.Schneestufe.Keiner, false)); var tief = Lauf(S(MountainMaster.Kern.Welt.Schneestufe.Huefttief, false)); var spur = Lauf(S(MountainMaster.Kern.Welt.Schneestufe.Huefttief, true));
+        Console.WriteLine($"       fest {fest}, hüfttief {tief}, hüfttief mit Spur {spur}"); Ist.Wahr(tief.Kraft < spur.Kraft - .3 && tief.Oben < fest.Oben, "wer spurt, ist müder, und es kommen weniger hinauf"); Ist.Wahr(spur.Kraft <= fest.Kraft + 1, "in der Spur geht es fast wie auf festem Boden");
+    }
+}

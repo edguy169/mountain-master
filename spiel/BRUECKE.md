@@ -923,3 +923,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 9. Für Proben: `!karriere leben 1973` (zehn Jahre Leben, einmal gerechnet, danach aus `MM_LEBEN`), `!karriere klein` (dasselbe ohne die Jahre davor), `!karriere seite NAME`. Probe über alle Knöpfe: `probe_oberflaeche.py --nur wm_welt`. Feste Prüfungen: `LebensseitenTests`.
 10. **Aufgefallen (WM-ZEIT).** Ein Kletterer aus China plant in die Alpen: Die Zeile Permit sagt „Not needed“ in Orange, der Satz daneben „You will not get a permit, or not in time.“ Wohl die Ausreise, dafür fehlt ein eigener Satz.
 11. **Weiterspielen mit dem Kind (Kern, Ruhm).** Es heißt jetzt so wie vorher in der Familie. In Jahren ohne Aufnahme in den Kader wird es mit dem letzten offenen Jahr gewürfelt.
+
+**S4e an S4c und S6 (01.01.2027, EICHEN-N):**
+1. **Neue Texte** in `texte/de.json` und `en.json`: `seite.mitmachen_versuch`, `_nochmal`, `_genug`, `_rat_nochmal`, `_rat_genug`, `seite.spiel_wie_weiter_auftrag`, `_gaeste`, `_erster`, `_gefahr`, `seite.gipfel_*` (als Mitglied beim Leiter nachfragen) und `seite.essen_*` (Essen ist zu Ende). Bitte nicht umbenennen, sonst frei zum Verbessern.
+2. **Neue Fragen auf der Expedition:** nach einem gescheiterten Versuch (`Mitmachgrund.NachVersuch`), nach dem ersten Gipfel an den Leiter (`Fragt`), als Mitglied (`DarfFragen`, `FragtNachGipfel`) und bevor jemand ohne Essen sitzen bleibt (`EssenFrage`, `BleibtOhneEssen`). Alle halten das Vorspulen an.
+3. **Wem die Expedition gehört** steht in `Expedition.Gehoert` (Freunde, Auftraggeber, Firma). In der Karriere kommt es aus `IExpeditionen.GehoertWem`, versprochene Plätze aus `MitGipfelplatz`, zahlende Gäste sind alle Mitglieder einer Firma außer den Führern.
+4. **Flaschen** entscheidet `IExpeditionen.NimmtFlaschen` nach Berg, Jahr und Ansicht. `FernR.MitFlaschen` gibt es nicht mehr. Die Planung rechnet an einer Stelle (`WasDenktEr`) noch mit Höhe 8 und 9 statt 6 und 9, das steht in `ZAHLEN_OFFEN.md`.
+5. **Werte für die Texte:** Kälte beim Entscheiden hat jetzt zwei Quellen, wie kalt ihm ist und wie kalt ihm auf dem Weg wird (`Moeglichkeit.KaltDanach`). Der Grund heißt in beiden Fällen Kälte.
+6. Alte Spielstände laden weiter. Fehlt die Angabe, gilt Freunde auf eigene Rechnung.
