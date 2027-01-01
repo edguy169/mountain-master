@@ -114,14 +114,17 @@ async def suche(neu,ok,ordner):
     for _ in range(9):await tag()
     while await wo(s)!='expedition':await tag()
     s.kern.an('!not fehlt')
-    for i in range(4):
-        if await wo(s)=='frage':break
+    async def gesucht():return await wo(s)=='frage' and await g.locator('#ueber button:has-text("Send nobody")').count()>0      # andere Fragen, etwa zum Sturm, kommen dazwischen
+    for i in range(12):
+        if await gesucht():break
         await tag();print('     ',i,await wo(s))
     ok(await wo(s)=='frage','er wird gefragt');t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.pruefe('Suchfrage');await s.foto('suche_frage.jpg')
     for _ in range(5):
         if 'yourself' in t:break
         await s.irgendwohin(css='#ueber button:has-text("Send nobody")')
-        while await wo(s)!='frage':await tag()
+        for _ in range(12):
+            if await gesucht():break
+            await tag()
         t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.foto('suche_frage.jpg')
     ok('yourself' in t,'selbst gehen steht da');await s.irgendwohin(merk='antwort0');ok(await wo(s)=='berg','er geht los');await zeige(s,'los');z=await spiele(s,ok,'suche',('Everyone','Treat','Help bring','Stay with','Go on','Climb down'),4)
     ok(any('find' in x for x in z),'oben steht, dass er sie sucht');ok(await wo(s) in('expedition','frage','bericht'),'danach geht die Expedition weiter, '+await wo(s));await s.pruefe('Expedition danach');await s.foto('suche_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
