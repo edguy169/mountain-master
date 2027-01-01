@@ -48,6 +48,12 @@ public static class Nach
                 Neustart(); _w = _s.Werte(_seite); K("karriere"); K("kindheit"); K("menue"); K("speichern"); Zeig("nach Speichern"); Dateien();
                 Neustart(); _w = _s.Werte(_seite); K("laden"); Zeig("Laden danach"); Neustart(); _w = _s.Werte(_seite); K("karriere"); Zeig("Karriere");
                 break;
+            case "kindheit_dann_tour":
+                Console.WriteLine("--- Kindheit gespeichert, danach eine Einzeltour gestartet");
+                Start(); K("karriere"); K("kindheit"); for (int i = 0; i < 4; i++) K("weiter"); K("menue"); K("speichern"); Zeig("Kindheit gespeichert"); Dateien();
+                Neustart(); _w = _s.Werte(_seite); K("neue_tour"); K("weiter"); K("weiter"); K("los"); if (_seite == "frage" || _seite == "rueckfrage") { Zeig("Frage"); K("antwort", ("nr", 0)); } Zeig("Tour läuft"); Dateien();
+                _s.Kern.Beende(); Neustart(); _w = _s.Werte(_seite); K("karriere"); Zeig("Karriere"); K("schliessen"); Neustart(); _w = _s.Werte(_seite); K("laden"); Zeig("Laden"); Dateien();
+                break;
             case "tour_anlegen":
                 Console.WriteLine("--- Speichern beim Anlegen einer Figur in der Einzeltour");
                 Start(); K("neue_tour"); K("weiter"); K("neu"); K("menue"); K("speichern"); Zeig("nach Speichern"); Neustart(); _w = _s.Werte(_seite); K("laden"); Zeig("nach Laden");

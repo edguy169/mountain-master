@@ -35,8 +35,8 @@ public static class Verstelle
         if (t == typeof(float)) { float a = (float)v; yield return float.IsFinite(a) ? a * 1.37f + 0.125f : 1.5f; yield break; }
         if (t == typeof(string)) { if (v is string s && s.Length > 0) { yield return s + "_x"; yield return ""; } else yield return "x"; yield break; }
         if (t.IsEnum) { var alle = Enum.GetValues(t); foreach (var x in alle) if (!Equals(x, v)) yield return x; yield break; }
-        if (t == typeof(DateOnly)) { var a = (DateOnly)v; yield return a == default ? new DateOnly(1975, 5, 5) : a.AddDays(3); yield break; }
-        if (t == typeof(DateTime)) { var a = (DateTime)v; yield return a == default ? new DateTime(1975, 5, 5, 13, 17, 0) : a.AddHours(3.5); yield break; }
+        if (t == typeof(DateOnly)) { var a = (DateOnly)v; yield return a == default ? new DateOnly(1975, 5, 5) : a.DayNumber > DateOnly.MaxValue.DayNumber - 9 ? a.AddDays(-3) : a.AddDays(3); yield break; }
+        if (t == typeof(DateTime)) { var a = (DateTime)v; yield return a == default ? new DateTime(1975, 5, 5, 13, 17, 0) : a > DateTime.MaxValue.AddDays(-9) ? a.AddHours(-3.5) : a.AddHours(3.5); yield break; }
         if (t == typeof(TimeSpan)) { yield return ((TimeSpan)v).Add(TimeSpan.FromHours(1.5)); yield break; }
         if (Struktur(t) && v != null && tiefe < 3)
         {

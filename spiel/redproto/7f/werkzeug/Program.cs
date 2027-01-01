@@ -33,6 +33,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "spur": Repro.Spur(int.Parse(args[1]), int.Parse(args[2]), int.Parse(args[3])); return 0;
     case "fuehrung": Repro.Fuehrung(int.Parse(args[1])); return 0;
     case "aufbruch": Repro.Aufbruch(args[1], int.Parse(args[2]), int.Parse(args[3])); return 0;
+    case "bringe": BilanzTest.Bringe(int.Parse(args[1]), int.Parse(args[2])); return 0;
     case "gleich": Gleich.Lauf(args[1], int.Parse(args[2]), int.Parse(args[3]), int.Parse(args[4]), args.Length > 5); return 0;
     default: Console.WriteLine("probe | speichern"); return 2;
 }
