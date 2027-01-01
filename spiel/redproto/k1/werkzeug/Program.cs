@@ -11,6 +11,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "wochenplan": Wochenplan(); break;
     case "kalifornien": Kalifornien(); break;
     case "pauschal": Pauschal(); break;
+    case "startwerte": Startwerte(); break;
 }
 
 // Zweimal dieselbe Kindheit bis zum Wochenplan. Einmal alles auf Fels, einmal alles auf Eis, dann weiter bis 14.
@@ -66,4 +67,34 @@ static void Pauschal()
         }
     }
     Console.WriteLine($"{tot} von {n} Kindern starben vor 18");
+}
+
+// Startwerte mit 18 je Talent und Aufwand, wie die Tabelle im Konzept. Feste Touren uebersprungen, Mitte aus den Ueberlebenden.
+static void Startwerte()
+{
+    foreach (var talent in Enum.GetValues<Talentstufe>())
+    {
+        var zeile = new List<string>();
+        for (int aufwand = 0; aufwand < 3; aufwand++)
+        {
+            var fels = new List<int>(); var summe = new List<int>();
+            for (int saat = 1; saat <= 20; saat++)
+            {
+                using var l = new KindheitLauf(saat, true);
+                l.Spiele("Bayern", touren: false, bis: "schule");
+                var k = l.Kern.Kindheit; l.Kern.Kartei[k.Spieler].Talent = talent;
+                for (int i = 0; i < 40 && k.Stand == Kindheitsstand.Laeuft; i++)
+                {
+                    var s = k.Jetzt; string id = s.Kennung;
+                    k.Antworte(s.Antworten.Count < 2 ? 0 : id == "wochenplan" || id.StartsWith("wie_oft") ? aufwand : id.StartsWith("wie_schwer") ? 1 : s.Vorschlag);
+                }
+                if (k.Stand != Kindheitsstand.Fertig) continue;
+                var ich = l.Kern.Kartei[k.Spieler]; var werte = Enum.GetValues<Faehigkeit>().Select(f => (int)ich[f]).ToArray();
+                fels.Add(ich[Faehigkeit.Fels]); summe.Add(werte.Sum());
+            }
+            fels.Sort(); summe.Sort();
+            zeile.Add(fels.Count == 0 ? "alle tot" : $"Fels {fels[fels.Count / 2]}, {summe[summe.Count / 2]} Punkte ({fels.Count})");
+        }
+        Console.WriteLine($"{talent}: " + string.Join(" | ", zeile));
+    }
 }

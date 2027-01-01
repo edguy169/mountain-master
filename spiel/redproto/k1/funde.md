@@ -38,3 +38,19 @@ F14 | C | K245 (P125, Z6777-6778 "noch einmal hinauf oder abschneiden") | Klemmt
 F15 | C | K293 (Schneehöhle, P178) | Ob gegraben wird, entscheidet das Spiel. Es gräbt, wenn noch drei Stunden Nacht bleiben. Der Spieler erfährt nur das Ergebnis. | Nachweis: `BergtourEreignisse.GrabenHoehle`. | Vorschlag: Wahl "Höhle graben / so biwakieren", wenn die eigene Figur führt. | im Programm gelesen
 
 F16 | B | K091, K666 (P182, Z3333-3353) | Beim Planen soll man "Uhrzeit zum Losgehen" und "Umkehrzeit" in Stunden verstellen können. Beides geht weder auf der Tour noch auf der Expedition. Die Umkehrzeit setzt das Spiel allein. | Nachweis: Planseite der Expedition hat nur Route, Lager, Anpassung, Reserve, Funk, Bericht, Rollen (`SpielwerteExpedition.Planung`); `Bergtour.cs` 270 und `ExpeditionTag.cs` 340 rechnen die Umkehrzeit ohne Wahl. Die Liste sagt "kommt in S6.4", S6.4 ist als fertig gemeldet. (Expedition: S4e) | Vorschlag: zwei Zeilen auf der Planseite und vor der Tour, "früher / wie vorgeschlagen / später". | im Programm gelesen
+
+F17 | B | K406 (P9, Z9177) | Der Füllstand der Flasche (voll, drei Viertel, halb, ein Viertel, leer) wird nie angezeigt. Man sieht nur die Zahl der Flaschen beim Rucksack und erfährt erst, wenn eine leer ist. | Nachweis: `Sauerstoff.Anzeige` ruft niemand auf, auch in 6 Läufen über die Knöpfe nie; `SpielwertePacken.Rucksaecke` zeigt nur `Teile.Count`. Die Liste führt es als stimmt. | Vorschlag: den Füllstand beim Rucksack und am Berg dazuschreiben. | im Programm gelesen
+
+F18 | C | K092, K672 (P182, Z3354-3398) | Gruppe ohne Chef: Das Spiel rechnet aus, wer anführt (ab vier) und wer Route, Wetter und Packen übernimmt. Niemand erfährt es und es wirkt nicht. | Nachweis: `Gruppenplan.cs` gibt `Anfuehrer` und `Aufgaben` zurück, beides liest kein anderes Programmstück. | Vorschlag: auf der Einwandseite oder beim Aufbruch nennen und den Anführer als Führer der Gruppe setzen. | im Programm gelesen
+
+F19 | C | K403 (P114, Z9143) | Auf Schneegraten soll ohne Erkennen "keine Wechte gesehen" stehen. Der Satz fehlt ganz. | Nachweis: in `texte/` und den Seiten nicht vorhanden. | Vorschlag: in der Feldanzeige auf Schneegraten zeigen. | im Programm gelesen
+
+## Verdacht (nicht nachgestellt)
+
+V1 | C | K040 (Z999) | Dass sich der Verletzte in der Schwere täuschen kann, habe ich nirgends gefunden. Die Stufe wird immer richtig gemeldet. | Vorschlag: Betreuer entscheidet, ob das gewollt ist.
+
+V2 | C | K113 (P99, Z3624-3628) | Reißt das Seil, soll es danach fehlen. Gehört es nicht dem Gestürzten, bleibt es offenbar ganz (`UnterwegsWurf.cs` ab 300: bei Absturz wird nichts am Seil geändert). | Vorschlag: nach einem Seilriss das Seil halbieren oder streichen.
+
+F20 | C | Kindheit, P173 (Z2779), S4e | Die Runden zum Anpassen mit mehreren Lagern soll das Spiel vor der ersten Expedition erklären. Ohne Kindheit und mit Kindheit kommt keine Erklärung, die Planung zeigt nur "Runden zum Anpassen bis". | Nachweis: kein Erklärtext in `texte/` und `oberflaeche/`, nur `seite.plan_anpassung*` und am Berg `seite.grund_anpassen`. | Vorschlag: ein kurzer Satz beim ersten Öffnen der Planung. | im Programm gelesen
+
+F21 | C | Kindheit, P170 (Z2652 ff.) | Der Mentor soll eigene Touren von 15 bis 17 wie eine normale Tour einschätzen, nur mit dem Können des Schülers. Er sieht nur Schwierigkeit, Höhe, Winter und Alleingang, nie Lawine, Steinschlag oder Eisschlag. | Nachweis: `SpielwerteEigene.cs` `Rat()`. | Vorschlag: dieselbe Einschätzung wie für den Erwachsenen mit anderem Können. | im Programm gelesen
