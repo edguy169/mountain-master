@@ -160,3 +160,15 @@
 - Der Spieler merkt: Nur Ja oder Nein beim Bericht (kleine Touren), bei großen Fahrten gar nichts. Es wird nie Geld dafür abgezogen.
 - Nachweis: Wetterquelle.EigenerDienst wird außerhalb Welt/Vorhersage.cs nirgends benutzt. Vorhersage.Kosten (Zeile 120) ruft niemand auf. SpielwerteZiel.cs:138 zeigt "radio" nur ohne Lager.
 - Vorschlag: Zeile "Forecast: none, radio, own service" mit Preis je Tag beim Planen, Kosten in die Rechnung.
+
+### F28 (B) K57, P79. Einzelne Urlaubstage kann man nicht nehmen
+- Fehlt: Im Kalender einzelne Tage anklicken und freinehmen, auch kurzfristig.
+- Der Spieler merkt: An Arbeitstagen bleibt immer nur der Abend. Urlaub gibt es nur zusammen mit einer Tour.
+- Nachweis: Seite Your week (Spiel s1): Wahl sind Training, Klettern, Leute, Ruhe, Schreiben, Vortrag, kein Freinehmen. WocheSeite.cs: am Arbeitstag wird nur das Abendfeld gesetzt. KalenderSeite.cs hat als einzige Aktion den Jahreswechsel.
+- Vorschlag: Im Kalender und bei "Change a single day" eine Wahl "Take the day off", mit Rest an Urlaubstagen.
+
+### F29 (C) K64, P218. Lehrer erfährt beim Planen nicht, dass er bis nach den Sommerferien fort ist
+- Fehlt: Der Satz, dass ein Lehrer, der im Schuljahr freinimmt, erst nach den nächsten Sommerferien zurückkommt.
+- Der Spieler merkt: Nur "You lose ... of pay".
+- Nachweis: karriere_tour.en.json kennt für "Time off" nur vier Sätze (You can go, You lose, no time off, cost your job). GeldUrlaub.cs:107-109 setzt die lange Abwesenheit.
+- Vorschlag: Eigener Satz "You are back at school after the summer holiday".

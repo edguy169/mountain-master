@@ -1,6 +1,6 @@
 # RED World Mode gegen das Konzept, Prüfer K1 (Regeln K1 bis K331)
 
-**Zwischenstand.** Wirklich geprüft: 216 von 331 Zeilen, 115 sind noch offen. Funde bisher: 2 A, 12 B, 13 C.
+**Zwischenstand.** Wirklich geprüft: 259 von 331 Zeilen, 72 sind noch offen. Funde bisher: 2 A, 13 B, 14 C.
 Stand: `redwm`, Spielstand 307b44a2. Am Spiel wurde nichts geändert.
 
 A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Auskunft fehlt, C heißt kleiner Mangel.
@@ -170,6 +170,18 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 - Nachweis: Wetterquelle.EigenerDienst wird außerhalb Welt/Vorhersage.cs nirgends benutzt. Vorhersage.Kosten (Zeile 120) ruft niemand auf. SpielwerteZiel.cs:138 zeigt "radio" nur ohne Lager.
 - Vorschlag: Zeile "Forecast: none, radio, own service" mit Preis je Tag beim Planen, Kosten in die Rechnung.
 
+### F28 (B) K57, P79. Einzelne Urlaubstage kann man nicht nehmen
+- Fehlt: Im Kalender einzelne Tage anklicken und freinehmen, auch kurzfristig.
+- Der Spieler merkt: An Arbeitstagen bleibt immer nur der Abend. Urlaub gibt es nur zusammen mit einer Tour.
+- Nachweis: Seite Your week (Spiel s1): Wahl sind Training, Klettern, Leute, Ruhe, Schreiben, Vortrag, kein Freinehmen. WocheSeite.cs: am Arbeitstag wird nur das Abendfeld gesetzt. KalenderSeite.cs hat als einzige Aktion den Jahreswechsel.
+- Vorschlag: Im Kalender und bei "Change a single day" eine Wahl "Take the day off", mit Rest an Urlaubstagen.
+
+### F29 (C) K64, P218. Lehrer erfährt beim Planen nicht, dass er bis nach den Sommerferien fort ist
+- Fehlt: Der Satz, dass ein Lehrer, der im Schuljahr freinimmt, erst nach den nächsten Sommerferien zurückkommt.
+- Der Spieler merkt: Nur "You lose ... of pay".
+- Nachweis: karriere_tour.en.json kennt für "Time off" nur vier Sätze (You can go, You lose, no time off, cost your job). GeldUrlaub.cs:107-109 setzt die lange Abwesenheit.
+- Vorschlag: Eigener Satz "You are back at school after the summer holiday".
+
 ## Alle geprüften Zeilen
 
 "—" heißt: hier gibt es nichts zu wählen oder zu zeigen.
@@ -191,15 +203,38 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K31 | ja | ja | Your week sagt, wie viel der Abend zählt |
 | K32 | ja | — | Nichts zu wählen |
 | K33 | ja | ja | Der Rückblick hat jetzt Geld, Arbeit, Training, Gesundheit und Reisen. |
+| K45 | ja | — | Nur Rechnung |
 | K46 | ja | ja | Alle Berufe mit Lohn, Zeitraum und Wechseln auf der Arbeitsseite; gesperrte mit Grund. |
+| K47 | ja | ja | Work and money: Switch und Quit |
+| K48 | ja | ja | Work and money zeigt Stellen mit Grund |
+| K49 | ja | — | Daten |
+| K50 | ja | — | Erzeugung |
+| K51 | ja | ja | Staat als Stelle gezeigt |
+| K52 | ja | — | Erzeugung |
+| K53 | ja | — | Erzeugung |
+| K54 | ja | ja | Holiday left this year auf Home und Work |
+| K55 | ja | — | Nur Rechnung |
+| K56 | ja | ja | Planungsseite Time off zeigt Folge |
+| K57 | ja | nein | Einzelne Urlaubstage kann man nirgends nehmen (F28) |
+| K58 | ja | ja | Time off: You lose ... of pay |
 | K59 | ja | ja | Trampen, Motorrad und Auto mit den Kilometern je Tag wie in der Tabelle (daten/reisen.json); Fahrzeug kauft man auf der Wohnungsseite. |
 | K60 | ja | teils | F23: Partner im Wochenplan wählbar. Er wird nicht gefragt, und wenn er nicht kommt, steht nichts da. |
+| K61 | ja | ja | Time off und Meldung vom Chef |
+| K62 | ja | ja | Spruch, Verwarnung, Kündigung als Meldung |
 | K63 | ja | ja | Lehre, Abitur, Studium mit Studienjahren und Sommerferien; gesperrte Berufe stehen mit Grund auf der Arbeitsseite. |
+| K64 | ja | teils | Beim Planen nur Lohnverlust, nicht dass man erst nach den Sommerferien zurück ist (F29) |
 | K65 | ja | teils | F19: Wohnung wirkt jetzt auf die Erholung, die Seite sagt aber nur den Preis. |
 | K66 | ja | ja | Zelt, Einziehen des Partners und Miete unterwegs sind drin. |
 | K67 | ja | teils | F19: Essen wirkt jetzt auf Erholung und Verfassung, die Seite sagt aber nur den Preis. |
 | K68 | ja | — | Neue Lebensart gilt ab dem nächsten Monat (Geld/GeldHaushalt.cs:204). |
+| K69 | ja | — | Regel für die anderen |
+| K70 | ja | ja | Kaufen und verkaufen unter Flat and moving (Kredit dazu siehe F15) |
 | K71 | ja | ja | Schulden, sparsames Leben und der Abstieg nach 12 Monaten mit Satz an den Spieler. |
+| K72 | ja | ja | Laufzeit auf der Bankseite wählbar |
+| K73 | ja | ja | Bank nennt Höchstbetrag und Rate |
+| K74 | ja | — | Nur Rechnung |
+| K75 | ja | — | Nur Rechnung |
+| K76 | ja | — | Nur Rechnung |
 | K77 | teils | nein | F15: beim Kauf wird still der höchste Kredit genommen. Bei der Bank stehen Rate und Zinsen, aber nicht, was im Monat bleibt, und keine Rücklage für lange Touren. |
 | K78 | ja | ja | Auto weg, dann Wohnung, mit Satz an den Spieler. |
 | K79 | ja | ja | Kindheit: Region und Ort wählbar |
@@ -218,7 +253,14 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K92 | ja | ja | Umzugsseite nennt Datum, Stelle und Hilfsarbeit |
 | K93 | teils | teils | F20: Nach einem Umzug wechseln die Hausberge, Wegekenntnis nach 12 Monaten fehlt. |
 | K94 | ja | ja | Gesperrte Orte mit Grund (border is closed, state decides) |
+| K95 | ja | ja | Work and money zeigt Lohn |
+| K96 | ja | ja | Stellenliste nennt Hindernis |
+| K97 | ja | ja | Home: Führtouren mit Play oder Skip, Anzahl wählbar |
+| K98 | ja | ja | Play this trip oder Skip this one |
+| K99 | ja | — | Nur Rechnung |
 | K100 | teils | — | F18: Lernen kommt aus dem Beruf, Ansehen bringen geführte Gipfel nicht. |
+| K101 | ja | — | Nur Rechnung |
+| K102 | ja | — | Nur Rechnung |
 | K103 | ja | ja | Beim Erstellen wählbar (Schritt Character) |
 | K104 | ja | ja | Vorlieben, Gegenden, Never does beim Erstellen wählbar |
 | K105 | ja | — | Würfelreihenfolge |
@@ -294,7 +336,12 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K177 | ja | teils | Entführung wird erzählt, Freilassung nie (F26) |
 | K178 | ja | — | Nichts zu wählen |
 | K195 | ja | — | 9 kg plus 4,5 je Punkt Kraft und die Höhenfaktoren wie im Konzept (daten/expedition.json traegt_kg). |
+| K196 | ja | — | Daten |
+| K197 | ja | — | Nur Rechnung |
 | K198 | ja | nein | F21: Versicherung wird vor der Reise gefragt. Dem Alpenverein kann der Spieler nirgends beitreten. |
+| K199 | ja | ja | Frage mit Preis: versichern, nicht, schwindeln |
+| K200 | ja | — | Beispiele |
+| K201 | ja | ja | Absage mit Grund, Schwindeln als Antwort |
 | K202 | ja | — | Erzeugung |
 | K203 | ja | — | Erzeugung |
 | K204 | ja | — | Erzeugung |
@@ -346,7 +393,13 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K250 | ja | ja | Anteil ins Leben je Partnertyp gerechnet (GeldHaushalt.FehltAmLeben), Beschwerde kommt als Frage mit Antworten. |
 | K251 | ja | — | Partnerlohn je nach Kinderalter (Beziehungen/Familie.cs). Nichts zu wählen. |
 | K252 | ja | nein | F7: Konto und Schulden halbiert, Unterhalt gezahlt. Haus oder Wohnung wird immer von selbst verkauft. |
+| K253 | ja | — | Regel für die anderen |
+| K254 | ja | ja | Work and money nennt Ausbildungsdauer, Switch |
+| K255 | ja | ja | Frage University, Learn a trade, Work right away |
+| K256 | ja | — | Nur Rechnung |
+| K257 | ja | — | Regel für die anderen, Profi ist wählbar |
 | K258 | ja | ja | Jahresrechnung der anderen (PlanungSaison.WillUmziehen, GeldHaushalt Wohnen/Zelt, Kind/Partner raus aus dem Zelt); der Spieler wählt auf der Seite Wohnung selbst. |
+| K259 | ja | — | Regel für die anderen |
 | K260 | teils | teils | F10: Everest und Cho Oyu ab 1995 mit Teams, Führerstelle und Seilen; alle späteren Firmenberge (2010, 2015) fehlen. |
 | K261 | ja | ja | Testspiel 1963, Everest: Belagerung 12 Kletterer je 9.458 M (rund 113.000, Konzept 127.000), drei weitere Formen mit Preis zur Wahl. Spätere Jahre nicht nachgemessen. |
 | K262 | ja | teils | Organisator, Ziel, Kosten, Geldgeber, Teilen, Gäste, Einladen sind da (Planen, Seite Leiten, Fragen). F11: bei fehlendem Geld kein Verschieben. |
@@ -392,3 +445,5 @@ A heißt falsch oder blockiert das Spielen, B heißt eine zugesagte Wahl oder Au
 | K325 | ja | ja | Yosemite jetzt richtig; die guten Monate stehen im Plan. |
 | K326 | ja | — | Nichts zu wählen |
 | K327 | ja | teils | F16: Monate, Jahre und Vorschläge mit Begründung gehen. Eine Liste aller Fristen über die Jahre (Sparen, Vorbereitungstour, Stiftung, Genehmigung, Schiff) sehe ich nirgends, nur einzelne Fragen. |
+| K328 | ja | teils | Lohnverlust gezeigt, Rückkehr nach den Ferien nicht (F29) |
+| K329 | ja | — | Siehe K253 |
