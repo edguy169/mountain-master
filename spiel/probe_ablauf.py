@@ -38,7 +38,7 @@ async def vor_der_tour(s,ok,wie,foto):
     await s.klick(css='.fuss .haupt',nach='team')
     await s.klick(css='.fuss .haupt',nach='packliste');await seite('packliste')
     await s.klick(merk='menue',nach='menue')
-    await s.klick(css='.menue .gross >> nth=2',nach='einstellungen');await seite('einstellungen')
+    await s.klick(css='.menue .gross >> nth=3',nach='einstellungen');await seite('einstellungen')
     await s.klick(css='.fuss button',nach='packliste')
 
 async def fotos_vorher(neu,ok,ordner):

@@ -23,7 +23,8 @@ internal sealed record Hautfarbe([property: JsonPropertyName("farbe")] double[] 
 /// </summary>
 internal sealed class Kopfangaben
 {
-    private static readonly string[] Farben = { "blau", "rost", "moos", "ocker" };
+    /// <summary>Die Kennungen der Farben in gesicht/licht.js und stil.css, in der Reihenfolge von <see cref="Zustandsfarbe"/>.</summary>
+    private static readonly string[] Farben = { "moos", "ocker", "rost", "grau" };
     private static readonly double[] Kraushaar = { .07, .30, .16, .07, .05, .10 };
     private static readonly double[][] Helme = { new[] { .5, .5, .5 }, new[] { .70, .12, .04 }, new[] { .75, .55, .05 }, new[] { .05, .25, .55 } };
 
@@ -36,10 +37,10 @@ internal sealed class Kopfangaben
     public void Bereite() { _ = T; _regler ??= T.Regler.ToHashSet(); }
 
     /// <param name="bild">Was der Kern gerechnet hat.</param>
-    /// <param name="hintergrund">Farbe hinter dem Kopf, damit man die Leute einer Gruppe auseinanderhält.</param>
-    public JsonObject Kopf(JsonObject bild, int hintergrund)
+    /// <param name="zustand">Farbe hinter dem Kopf, sie zeigt, wie es ihm geht (Merkliste 56). Entschieden wird sie in <see cref="Zustandsbild"/>.</param>
+    public JsonObject Kopf(JsonObject bild, Zustandsfarbe zustand)
     {
-        string farbe = Farben[Math.Abs(hintergrund) % Farben.Length], id = bild.ToJsonString() + farbe;
+        string farbe = Farben[(int)zustand], id = bild.ToJsonString() + farbe;
         if (_fertig.TryGetValue(id, out var da)) return (JsonObject)da.DeepClone();
         var angaben = Angaben(bild); var o = new JsonObject { ["schluessel"] = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(angaben.ToJsonString() + farbe)))[..16], ["angaben"] = angaben, ["ton"] = T.Haut[(string)bild["haut"]!].Ton, ["farbe"] = farbe };
         if (_fertig.Count > 300) _fertig.Clear(); _fertig[id] = o; return (JsonObject)o.DeepClone();

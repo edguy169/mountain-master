@@ -49,7 +49,7 @@ function welt(S){const R=new T.WebGLRenderer({antialias:false,alpha:true,preserv
   return{R,S,gr,sh,ein,su,klein,A,B,C,D,E,F,add,lies,ton,vier,holz,male,blur,sz,cam,lc,platz,pool}}
 function richtungen(l,nS,nH){const[a,h]=l.von.map(x=>x*PI/180),so=new T.Vector3(sin(a)*cos(h),-cos(a)*cos(h),sin(h)),r=[],t1=new T.Vector3().crossVectors(so,new T.Vector3(0,0,1)).normalize(),t2=new T.Vector3().crossVectors(so,t1),we=4.5*PI/180,S=[],H=[];
   for(let i=0;i<nS;i++){const q=sqrt((i+.5)/nS)*we,w=i*2.39996;S.push([so.clone().addScaledVector(t1,cos(w)*q).addScaledVector(t2,sin(w)*q).normalize(),l.sonne/PI/nS,0])}for(let i=0;i<nH;i++){const z=1-2*(i+.5)/nH,w=i*2.39996+.7,q=sqrt(1-z*z);H.push([new T.Vector3(q*cos(w),q*sin(w),z),l.himmel*1.7*4/nH,1])}return[...S,...H]}
-export const FARBE={blau:[111,133,142],ocker:[196,150,84],rost:[176,102,76],moos:[132,140,104],sand:[205,192,163]};
+export const FARBE={blau:[111,133,142],ocker:[196,150,84],rost:[176,102,76],moos:[132,140,104],sand:[205,192,163],grau:[126,128,126]};
 export function zeichne(m,{sonne=3,himmel=9,ton=1,farbe='blau'}={}){const w=W||=welt(1024),{R,sz,cam,lc,pool}=w,Z=richtungen(m.licht,sonne,himmel),n=Z.length,mi=new T.Vector3(...m.mitte);
   cam.position.set(...m.kamera.von);cam.up.set(0,0,1);cam.lookAt(...m.kamera.nach);cam.rotateZ(m.kamera.kipp);cam.updateMatrixWorld();
   m.netze.forEach((q,i)=>{const p=w.platz(i),u=p.u;p.q=q;p.o.geometry=q.g;u.art.value=q.art;u.rau.value=q.rau;u.korn.value=q.korn;u.viele.value=+q.viele;u.strich.value=q.art==2?1:0;u.farbe.value.set(...q.farbe);u.alter.value=m.alter;u.kopf.value.set(...m.kopf)});for(let i=m.netze.length;i<pool.length;i++){pool[i].q=null;pool[i].o.visible=false}

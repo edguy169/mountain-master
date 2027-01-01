@@ -109,14 +109,8 @@ public sealed partial class Spielwerte
         };
     }
 
-    /// <summary>Was ihm fehlt, das Schlimmste zuerst, höchstens eine Verletzung und eine Krankheit (FIX-13, Fund 62). Mit Lungenentzündung oder Ödem ist niemand ausgeruht.</summary>
-    private static Zustandsart[] Leiden(Koerper k) => k.Leiden.Where(l => l.Stufe > Stufe.Keine && l.Art is not (Zustandsart.Hunger or Zustandsart.Durst or Zustandsart.Panik) || l.Stufe >= Stufe.Mittel).GroupBy(l => Koerperregeln.IstVerletzung(l.Art)).Select(g => g.OrderByDescending(l => l.Art is Zustandsart.Lungenoedem or Zustandsart.Hirnoedem or Zustandsart.Herzinfarkt or Zustandsart.Schlaganfall).ThenByDescending(l => l.Stufe).First()).OrderByDescending(l => l.Stufe).Select(l => l.Art).ToArray();
     /// <summary>Wie es jemandem geht, in Worten: zuerst was ihm fehlt, sonst wie müde er ist.</summary>
-    private JsonObject Zustand(Koerper k)
-    {
-        JsonObject Z(string text, string art) => new() { ["text"] = text, ["art"] = art }; if (k.Tot) return Z(T("seite.spiel_z_tot"), "achtung"); if (Leiden(k) is { Length: > 0 } l) return Z(string.Join(", ", l.Select(a => T(Koerpertexte.Schluessel(a)))), "achtung");
-        return k.Energie >= 60 ? Z(T("seite.spiel_z_ausgeruht"), "ok") : k.Energie >= 30 ? Z(T("seite.spiel_z_muede"), "ok") : Z(T("seite.spiel_z_erschoepft"), "achtung");
-    }
+    private JsonObject Zustand(Koerper k) => Zustandstext.Von(_kern.Texte, k);
     private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); return z; }
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------

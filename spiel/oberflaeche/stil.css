@@ -87,7 +87,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .gesicht { display: block; flex: none; overflow: hidden; background: #6F858E; }
 .gesicht img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gesicht.rundbild { border-radius: 50%; }
-.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; }
+.grund-ocker { background: #C49654; } .grund-rost { background: #B0664C; } .grund-moos { background: #848C68; } .grund-sand { background: #CDC0A3; } .grund-grau { background: #7E807E; }
 .gesicht.portraet { width: 436px; height: 436px; }
 .g72 { width: 72px; height: 72px; } .g52 { width: 52px; height: 52px; }
 
