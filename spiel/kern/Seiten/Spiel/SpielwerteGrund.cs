@@ -62,11 +62,13 @@ public sealed partial class Spielwerte
         foreach (string teil in new[] { Bewegung.Teil.Trittleitern, Bewegung.Teil.Felssicherung }) if (neu[teil] is { } g && !Mich2(x).M.Geher.Ausstattung.Hat(teil)) Mich2(x).M.Geher.Ausstattung[teil] = g;
     }
 
+    /// <summary>Über den festen Lagern steht keines, dort schlägt das Gipfelteam sein eigenes Zelt auf. So passen die festen Lager und alle Plätze zusammen (FIX-13, Fund 93).</summary>
+    private string Zeltsatz(Expedition x) => x.Fest >= x.Letztes ? "" : " " + T(x.Letztes - x.Fest == 1 ? "seite.lager_zelt_eins" : "seite.lager_zelt", ("zahl", x.Letztes - x.Fest));
     /// <summary>Der ganze Ablauf in vier Zeilen und wo man steht, ohne Lager nichts.</summary>
     private JsonArray Ablaufzeilen()
     {
         if (Ex is not { ZiehtAb: false, Letztes: > 0 } x) return new JsonArray(); var (weg, lager, hinauf, gipfel) = x.Ablauf();
         JsonObject Z(string name, Ablaufteil a, string wert) => new() { ["name"] = T(name), ["wert"] = a.Erledigt ? T("seite.ablauf_fertig") : wert, ["stand"] = a.Erledigt ? "fertig" : a.Dran ? "jetzt" : "" };
-        return Liste(new[] { Z("seite.ablauf_weg", weg, T("seite.ablauf_von_lagern", ("nr", weg.Fertig), ("zahl", weg.Von))), Z("seite.ablauf_lager", lager, T("seite.ablauf_prozent", ("zahl", lager.Fertig))), Z("seite.ablauf_hinauf", hinauf, ""), Z("seite.ablauf_gipfel", gipfel, "") });
+        return Liste(new[] { Z("seite.ablauf_weg", weg, T("seite.ablauf_von_lagern", ("nr", weg.Fertig), ("zahl", weg.Von)) + Zeltsatz(x)), Z("seite.ablauf_lager", lager, T("seite.ablauf_prozent", ("zahl", lager.Fertig))), Z("seite.ablauf_hinauf", hinauf, ""), Z("seite.ablauf_gipfel", gipfel, "") });
     }
 }

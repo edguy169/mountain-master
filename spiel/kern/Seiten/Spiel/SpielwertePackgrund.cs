@@ -45,9 +45,10 @@ public sealed partial class Spielwerte
         }));
     }
     private IReadOnlyList<(string? Name, Lagerbedarf Bedarf)> _lager = Array.Empty<(string?, Lagerbedarf)>(); private string? _lagerFuer;
-    /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Hochträger kommen erst mit dem Losgehen dazu, gerechnet wird ohne sie.</summary>
+    /// <summary>Der Plan, mit dem sie losgehen würden, ohne dass schon etwas beginnt. Für die Hochträger, die erst mit dem Losgehen angeheuert werden, stehen so lange andere da, sonst käme ein anderer Plan heraus als auf der Karte (FIX-13, Fund 93).</summary>
     private Spielkern.Expeditionsvorhaben? Planprobe()
     {
-        var leute = Gepackt().Select(p => _kern.MitgliedMit(p, false)).ToList(); return _kern.PlaneExpedition(leute[0].Nummer, leute, new HashSet<int>(), _kern.Ansicht.LinieAus(Planlinie), Anfang, _z.Flaschen);
+        var leute = Gepackt().Select(p => _kern.MitgliedMit(p, false)).ToList(); var linie = _kern.Ansicht.LinieAus(Planlinie); if (_z.Hochtraeger <= 0 || !MitTraegern) return _kern.PlaneExpedition(leute[0].Nummer, leute, new HashSet<int>(), linie, Anfang, _z.Flaschen);
+        var wurf = _kern.Wuerfel.Zustand; try { var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), _kern.Gelaende!.Z[linie.Start], Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel) ?? _kern.Hochtraegerregeln.LandAm(_z.Berg)); leute.AddRange(ht); return _kern.PlaneExpedition(leute[0].Nummer, leute, ht.Select(h => h.Nummer).ToHashSet(), linie, Anfang, _z.Flaschen); } finally { _kern.EntlasseHochtraeger(); _kern.Wuerfel.SetzeZustand(wurf); }
     }
 }

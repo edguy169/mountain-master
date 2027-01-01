@@ -75,4 +75,14 @@ public static class Fix13BKnoepfeTests
         foreach (var (s, n) in saetze.Take(14)) Console.WriteLine($"       {n} mal {s}"); Console.WriteLine($"       {gipfel} Gipfel, {gemeldet} gemeldet, {allgemein} ohne Namen, eigener Körper {koerper} von {eigene}");
         Ist.Gleich(0, allgemein, "jeder Satz nennt, wen oder was"); Ist.Wahr(gemeldet >= gipfel, "jeder Gipfel wird gemeldet"); Ist.Gleich(eigene, koerper, "was mit ihm war, steht da");
     }
+
+    /// <summary>39: Was im Lager nicht geht, steht grau mit dem Grund da. 92: Gibt es keinen Plan mit Lagern, steht der richtige Grund da. 93: Packseite und Karte zählen dieselben Lager.</summary>
+    [Pruefung]
+    public static void Fund_39_92_93_Gruende_und_Lagerzahl()
+    {
+        using (var t = Everest(5)) { Tage(t, 2); t.Klick("aendern", ("gruppe", t.Werte["gruppen"]!.AsArray()[0]!["nr"]!.DeepClone())); var l = t.Werte["im_lager"]!.AsArray(); Ist.Gleich(Expedition.Lagerliste.Count, l.Count, "alle Wahlen stehen da"); var nein = l.Where(z => S(z!["grund"]).Length > 0).ToArray(); Ist.Wahr(nein.Length > 0, "manches geht nicht"); Console.WriteLine("       " + string.Join(" / ", nein.Select(z => S(z!["name"]) + ": " + S(z["grund"])))); string an = l.Where(z => z!["an"]!.GetValue<bool>()).Select(z => S(z!["id"])).FirstOrDefault() ?? ""; t.Klick("aufgabe", ("id", nein[0]!["id"]!.DeepClone())); Ist.Wahr(!t.Werte["im_lager"]!.AsArray().First(z => S(z!["id"]) == S(nein[0]!["id"]))!["an"]!.GetValue<bool>(), "und lässt sich nicht wählen"); }
+        const string Nanga = "massiv_13_nanga_parbat", Berg = "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT"; if (Ort.Karte(Nanga) is null) return;
+        using (var t = new GanzeTour(4)) { Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, new(Nanga, Berg, "Rupal", 1975, 6, "Camps and fixed ropes", false, 2)); } finally { Spieltest.Stufe = null; } t.Klick("los"); Ist.Gleich(Seitennamen.Frage, Hier(t), "hier gibt es keinen Plan mit Lagern"); Ist.Wahr(!S(t.Werte["titel"]).Contains("no place", StringComparison.Ordinal), "und nicht, weil kein Platz wäre: " + S(t.Werte["titel"])); }
+        using (var t = new GanzeTour(4)) { Spieltest.Stufe = "Elite"; try { Spieltest.StelleEin(t, new(Nanga, Berg, "Rakhiot", 1975, 6, "Siege", false, 6)); } finally { Spieltest.Stufe = null; } int pack = t.Werte["lager"]!.AsArray().Count; t.Klick("los"); while (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); Console.WriteLine($"       auf der Packseite {pack} Lager, am Berg {Ex(t).Letztes}"); Ist.Wahr(Math.Abs(pack - Ex(t).Letztes) <= 1, "dieselbe Zahl"); }
+    }
 }

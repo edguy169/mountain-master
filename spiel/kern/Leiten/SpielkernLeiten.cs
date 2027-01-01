@@ -7,6 +7,8 @@ using Linie = MountainMaster.Kern.Linien.Linie;
 
 namespace MountainMaster.Kern;
 
+/// <summary>Warum auf einer Linie keine Lager gehen: Es gibt keinen Platz, der Leiter hält keinen für sicher genug, oder von einem zum nächsten ist es an einem Tag zu weit.</summary>
+public enum Planhindernis : byte { KeinPlatz, ZuGefaehrlich, ZuWeit }
 /// <summary>Was der Rechenkern zum Leiten hält (S4.2): planen, sich einigen, eine Expedition Tag für Tag.</summary>
 public sealed partial class Spielkern
 {
@@ -69,7 +71,11 @@ public sealed partial class Spielkern
         var plan = Suche(null); if (plan is not null && ZuLang(plan)) plan = Suche(WandtagHoechstens) ?? plan;
         // Ist oben alles unbekannt, etwa an einem unbestiegenen Berg, suchen sie ihre Plätze unterwegs und zelten trotzdem (EICHEN-D, vorher zogen sie ohne Zelt los und erfroren)
         if (plan is null) { auchUnbekannt = true; plan = Suche(null); }
-        if (plan is null) return null;
+        if (plan is null)
+        {
+            // Woran es lag, damit es nicht immer heißt, es gebe keinen Platz (FIX-13, Fund 92)
+            var wo = karte.Zeltplaetze(); var sonst = sicher; sicher = _ => true; KeinPlan = wo.Length == 0 ? Planhindernis.KeinPlatz : Suche(null) is not null ? Planhindernis.ZuGefaehrlich : Planhindernis.ZuWeit; sicher = sonst; return null;
+        }
         // Über dem letzten Lager lässt der Leiter Seile legen, wo sie seinem Team wirklich helfen: Der Gipfeltag wird damit kürzer, oder er bleibt so lang und ist weniger gefährlich. Starke sind ohne oft schneller, wer allein im Alpinstil geht, legt keine (EICHEN-D, ANNAHME)
         if (!plan.Gipfelseile && !(!flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis))
         {
@@ -99,6 +105,8 @@ public sealed partial class Spielkern
         Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null, nie = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Koerper.MitAlter(Faehigkeit.Ausdauer)).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Koerper.MitAlter(Faehigkeit.Ausdauer)), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition, felderFest: lagerFelder, flascheKg: Welt!.Jahr.SauerstoffflascheKg)) is not null) break; if (plan is not null && plan.Aufbau.Mitte >= Aufbauplaner.Nie) { nie ??= plan with { Gipfelseile = seile }; plan = null; } if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan ?? nie; }
     }
 
+    /// <summary>Warum es beim letzten Mal keinen Plan mit Lagern gab.</summary>
+    public Planhindernis KeinPlan { get; private set; }
     private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
     /// <summary>So gut klettern die Besten im Team, die am Gipfeltag und ohne Seile vorn gehen. Zu viert, im Schnitt und abgerundet. Mit weniger als 5 rechnet der Plan nicht (EICHEN-C, vorher galt immer 5).</summary>
     private static (int Fels, int Eis, int Hoehe) Koennen(IEnumerable<Mitglied> kletterer) { int B(Faehigkeit f) => (int)kletterer.Select(l => l.Koerper.MitAlter(f)).OrderDescending().Take(4).DefaultIfEmpty(5).Average(); return (B(Faehigkeit.Fels), B(Faehigkeit.Eis), B(Faehigkeit.Hoehe)); }
@@ -256,7 +264,7 @@ public sealed partial class Spielkern
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
         var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); var totgeglaubt = Totgeglaubte(_etappe); void Gilt() { foreach (var (nr, tag) in totgeglaubt) if (tag <= x.Heute) x.HaeltFuerTot(nr); }
         if (_etappe is { } such && such.Vermisste.Count > 0) { var da = such.GefundenVonUns.ToHashSet(); mit.RemoveWhere(nr => such.Vermisste.Contains(nr) && !da.Contains(nr)); x.NachDerSuche(da, such.Gruppen.Where(g => g.Stand == Gruppenstand.Gerettet).SelectMany(g => g.Leute).Select(m => m.Nummer).ToArray()); }
-        x.StarbAufDerEtappe(mit, _etappe?.Verlauf.Vorfaelle); if (_etappe is { } gegangen) x.Erreicht(gegangen.Verlauf); x.Tag(auftraege); if (_etappe is { } fertig) x.Lager[0].Medizin += fertig.Gruppen.Sum(g => g.Medizin); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) { Gilt(); x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray()); }          // wer mit ihm unterwegs war, kommt erst an
+        x.StarbAufDerEtappe(mit, _etappe?.Verlauf.Vorfaelle); if (_etappe is { } gegangen) x.Erreicht(gegangen.Verlauf); var heute = x.Heute; x.Tag(auftraege); Berglawinen.AddRange(x.HoleLawinen(heute)); if (_etappe is { } fertig) x.Lager[0].Medizin += fertig.Gruppen.Sum(g => g.Medizin); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) { Gilt(); x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray()); Berglawinen.AddRange(x.HoleLawinen(x.Heute.AddDays(-1))); }          // wer mit ihm unterwegs war, kommt erst an
         double reste = Math.Max(0, x.Lager[0].Rationen - x.Da.Count() * x.Gehtage); foreach (int nr in totgeglaubt.Keys) if (x.Von(nr).M.Lebt && !x.TrifftSieNoch(nr, ende)) GehtAusDemLeerenLager(x, nr, ende, ref reste);
         if (!_speichertDanach) NachEntscheidung();
     }

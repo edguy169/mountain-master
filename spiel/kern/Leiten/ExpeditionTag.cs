@@ -235,11 +235,26 @@ public sealed partial class Expedition
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe, b.Lawinenstufe) is not { } woran) return false; x.Unfallort = etappe; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe, b.Lawinenstufe) is not { } woran) return false; x.Unfallort = etappe; if (woran == Unfallursache.Lawine) MerkeLawine(x, b, etappe, uhr, dabei); bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true, dringend: true); SchwererTag(Tourlage.VerletztOderTot, dabei);
         return true;
+    }
+    private readonly Dictionary<int, (double Uhr, Lawinenstufe Stufe, int Vorn, List<int> Erfasst, HashSet<int> Dabei)> _lawinen = new();
+    /// <summary>
+    /// Eine Lawine auf einer Etappe, die der Spieler nicht mitgeht. Auch von ihr erzählt der Bericht, wen sie erfasste und wer vorn ging (FIX-13, Nachtrag).
+    /// ANNAHME: Vorn geht im Trupp, wer im Eis am besten ist. So gehen auch die Seilschaften, die Feld für Feld gerechnet werden.
+    /// </summary>
+    private void MerkeLawine(Expeditionsteilnehmer x, Etappenblick b, int etappe, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
+    {
+        if (etappe >= 1 && etappe <= Letztes) Lager[etappe].SeileFraglich = true; var alle = dabei.Append(x).Distinct().ToArray();
+        if (!_lawinen.TryGetValue(etappe, out var l)) _lawinen[etappe] = l = (uhr, b.Lawinenstufe, alle.OrderByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Eis)).ThenBy(o => o.Nummer).First().Nummer, new(), new()); if (!l.Erfasst.Contains(x.Nummer)) l.Erfasst.Add(x.Nummer); l.Dabei.UnionWith(alle.Select(o => o.Nummer));
+    }
+    /// <summary>Die Lawinen dieses Tags, und danach sind sie vergessen.</summary>
+    internal IReadOnlyList<Tourlawine> HoleLawinen(DateOnly tag)
+    {
+        var r = _lawinen.OrderBy(l => l.Key).Select(l => new Tourlawine(tag, l.Value.Uhr % 24, new Lawinenhergang(l.Value.Stufe, 0, Lager[Math.Min(l.Key, Letztes)].Feld, l.Value.Vorn, -1, l.Value.Erfasst.ToArray(), l.Value.Dabei.Except(l.Value.Erfasst).Order().ToArray(), Abstand.MitAbstand, false), Array.Empty<int>())).ToArray(); _lawinen.Clear(); return r;
     }
     /// <summary>Hat es keiner gesehen, der davon erzählen kann, weiß es niemand, bis sie ihn suchen.</summary>
     private void Stirbt(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei) { if (x.TotBekannt || _stumm.Contains(x.Nummer)) return; if (!Zeuge(x, dabei)) _stumm.Add(x.Nummer); else Tot(x, grund, uhr, dabei); }
