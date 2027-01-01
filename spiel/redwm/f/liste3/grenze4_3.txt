@@ -1,0 +1,28 @@
+stimmt	Gibt(jahr)	92 Förderer, 368 Randjahre	soll 0	ist 0
+stimmt	SindFerien	Norden 11.07.-31.08.: Tag davor, erster, letzter, Tag danach	soll False True True False	ist False True True False
+stimmt	NachDenFerien	am letzten Ferientag (Norden)	soll 09/01/1980	ist 09/01/1980
+stimmt	SindFerien	Süden 11.01.-29.02.: Tag davor, erster, letzter, Tag danach	soll False True True False	ist False True True False
+stimmt	NachDenFerien	am letzten Ferientag (Süden)	soll 03/01/1980	ist 03/01/1980
+stimmt	NochEinVersuch	Tage genau genug / einer zu wenig	soll Ja KeineZeit	ist Ja KeineZeit
+stimmt	NochEinVersuch	Verfassung genau / knapp darunter	soll Ja WillNichtMehr	ist Ja WillNichtMehr
+stimmt	NochEinVersuch	Training: Verfassung genau / knapp darunter	soll Ja WillNichtMehr	ist Ja WillNichtMehr
+stimmt	NochEinVersuch	Energie genau / knapp darunter	soll Ja KannNichtMehr	ist Ja KannNichtMehr
+stimmt	NochEinVersuch	Verletzung höchstens / eins drüber	soll Ja KannNichtMehr	ist Ja KannNichtMehr
+stimmt	NochEinVersuch	Schwere genau auf Grenze	soll ZuSchwer	ist ZuSchwer
+stimmt	HeimMitVerfassung	genau / knapp darunter	soll False True	ist False True
+stimmt	FaehrtTrotzdem	Verlust knapp unter 1 Monatslöhnen, auch mit Lebenstraum	soll False	ist False
+stimmt	FaehrtTrotzdem	Verlust genau 1 Monatslöhne, ohne Zug	soll False	ist False
+stimmt	FaehrtTrotzdem	Verlust knapp über 12 Monatslöhnen, ohne Zug	soll True	ist True
+stimmt	Angebot	Verlust genau erlaubt	soll Wechselt	ist Wechselt
+stimmt	Angebot	Verlust knapp drüber	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	Angebot	Kosten knapp über dem, was er ausgeben darf	soll BleibtZuTeuer	ist BleibtZuTeuer
+stimmt	Angebot	nicht größer	soll BleibtNichtGroesser	ist BleibtNichtGroesser
+stimmt	AlsTraum	2 3 5 6	soll False True True False	ist False True True False
+stimmt	GibtArbeit	77 Orte mit Startjahr: Jahr davor nein, ab Startjahr ja	soll 0	ist 0
+info	Orte geprüft 77 von 224
+stimmt	Ostblock	Sowjetunion im letzten Jahr 1989 / danach	soll True False	ist True False
+stimmt	PassKlappt	Jahr nach 1989: immer	soll True	ist True
+stimmt	MitFlaschen	1977: 7999 / 8000	soll False True	ist False True
+stimmt	MitFlaschen	ab 1978 mit den vier höhenstärksten Leuten: 8699 / 8700	soll False True	ist False True
+stimmt	MitFlaschen	1978 ohne Leute an 8600: Flaschen (gewollter Ersatzwert)	soll True	ist True
+stimmt 26, Abweichung 0
