@@ -100,7 +100,19 @@ GeldUrlaub.cs|MeldeAn|j < K.Heute.Year|grenze9
 GeldUrlaub.cs|LiegtKrank|KrankBezahltBis > K.Heute|grenze9
 GeldUrlaub.cs|LiegtKrank|bis <= von|grenze9
 GeldAusruestung.cs|Kaufe|Konto(wer) + altes < a.Zusammen|grenze9
-GeldAusruestung.cs|ZuAlt|HaeltJahre|grenze9'''
+GeldAusruestung.cs|ZuAlt|HaeltJahre|grenze9
+Privatleben.cs|BekanntAls|t.Tag < ab|grenze10
+Privatleben.cs|Frage|ErMag < D.Heirat.Sympathie|grenze10
+Privatleben.cs|Frage|ErMag < D.Heirat.KindSympathie|grenze10
+Privatleben.cs|BleibtZuhause|Juengstes(Ich) >=|grenze10
+Privatleben.cs|NimmtGemeinsamesGeld|ueber <= 0|grenze10
+Privatleben.cs|ZiehtMit|schulkind =|grenze10
+Privatleben.cs|FaehrtLos|Z.ZuhauseBis > Tag|grenze10
+Privatleben.cs|SchonDurch|EinmalInMo|grenze10
+Familie.cs|Klein|geboren > K.Heute|grenze10
+Familie.cs|KinderDaheim|t > ab|grenze10
+Familie.cs|Babypause|l.Pause > Tag|grenze10
+Familie.cs|Babypause|t > Tag && t - Tag|grenze10'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

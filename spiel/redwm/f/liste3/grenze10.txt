@@ -1,0 +1,56 @@
+info	Spieler 1, Partner 223, Stand Zusammen
+info	Heirat ab 75, Kind ab 75, Ja nach 2.15 Jahren (ohne Wartezeit False)
+stimmt	Privatleben 431 Antrag ab Sympathie	Sympathie 74.99	soll Nein	ist Nein
+stimmt	Privatleben 431 Antrag ab Sympathie	Sympathie 75	soll Ja	ist Ja
+stimmt	Privatleben 431 Antrag nach Jahren	785 Tage zusammen, nötig 2.15 Jahre	soll Nein	ist Nein
+stimmt	Privatleben 431 Antrag nach Jahren	787 Tage zusammen, nötig 2.15 Jahre	soll Ja	ist Ja
+stimmt	Privatleben 435 Kinderwunsch ab Sympathie	Sympathie 74.99, Partner will True	soll Nein	ist Nein
+stimmt	Privatleben 435 Kinderwunsch ab Sympathie	Sympathie 75, Partner will True	soll Ja	ist Ja
+stimmt	Privatleben 435 Kinderwunsch ab Sympathie	Sympathie 75, Partner will False	soll Nein	ist Nein
+stimmt	Privatleben 450 ab Alter des Jüngsten wieder Lohn	Jüngstes 13.98, Grenze 14	soll True	ist True
+stimmt	Privatleben 450 ab Alter des Jüngsten wieder Lohn	Jüngstes 14.02, Grenze 14	soll False	ist False
+stimmt	Privatleben 450 ab Alter des Jüngsten wieder Lohn	kein Kind	soll False	ist False
+stimmt	Familie 251 bis wann Kind	geboren an der Grenze-1 Tage	soll False	ist False
+stimmt	Familie 253 Kinder daheim	geboren an der Grenze-1 Tage	soll 0	ist 0
+stimmt	Familie 251 bis wann Kind	geboren an der Grenze+0 Tage	soll False	ist False
+stimmt	Familie 253 Kinder daheim	geboren an der Grenze+0 Tage	soll 0	ist 0
+stimmt	Familie 251 bis wann Kind	geboren an der Grenze+1 Tage	soll True	ist True
+stimmt	Familie 253 Kinder daheim	geboren an der Grenze+1 Tage	soll 1	ist 1
+stimmt	Familie 253 Kinder daheim	Kind ist fort	soll 0	ist 0
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe HalbesErspartes, Grenze 3	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe GanzesErspartes, Grenze 3	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe GeldFuersHaus, Grenze 3	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe HalbesErspartes, Grenze 4	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe GanzesErspartes, Grenze 4	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe GeldFuersHaus, Grenze 4	soll True	ist True
+stimmt	Privatleben 480 bis zur Grenze ohne Fragen	Stufe Kredit, Grenze 4	soll True	ist True
+stimmt	Privatleben 514 Schulkind von 6 bis 18	Kind 5.98, fremde Sprache (Delhi)	soll True	ist True
+stimmt	Privatleben 514 Schulkind von 6 bis 18	Kind 6.02, fremde Sprache (Delhi)	soll False	ist False
+stimmt	Privatleben 514 Schulkind von 6 bis 18	Kind 17.98, fremde Sprache (Delhi)	soll False	ist False
+stimmt	Privatleben 514 Schulkind von 6 bis 18	Kind 18.02, fremde Sprache (Delhi)	soll True	ist True
+stimmt	Privatleben 656 doch gefahren	Versprechen noch 0 Tage, Fahrt 8 Tage	soll False	ist False
+stimmt	Privatleben 656 doch gefahren	Versprechen noch 1 Tage, Fahrt 7 Tage	soll False	ist False
+stimmt	Privatleben 656 doch gefahren	Versprechen noch 1 Tage, Fahrt 8 Tage	soll True	ist True
+stimmt	Privatleben 599 einmal in Monaten	letztes Mal vor 12 Monaten-1 Tage	soll False	ist False
+stimmt	Privatleben 599 einmal in Monaten	letztes Mal vor 12 Monaten+0 Tage	soll False	ist False
+stimmt	Privatleben 599 einmal in Monaten	letztes Mal vor 12 Monaten+1 Tage	soll True	ist True
+stimmt	Privatleben 197 alte Touren vergessen	vor 2 Jahren-1 Tage	soll 0	ist 0
+stimmt	Privatleben 197 alte Touren vergessen	vor 2 Jahren+0 Tage	soll 1	ist 1
+stimmt	Privatleben 197 alte Touren vergessen	vor 2 Jahren+1 Tage	soll 1	ist 1
+stimmt	Familie 371 Babypause bis	Pause bis heute-1	soll False	ist False
+stimmt	Familie 371 Babypause bis	Pause bis heute+0	soll False	ist False
+stimmt	Familie 371 Babypause bis	Pause bis heute+1	soll True	ist True
+stimmt	Familie 372 Babypause vor der Geburt	Geburt in 0 Tagen, Grenze 243.5	soll False	ist False
+stimmt	Familie 372 Babypause vor der Geburt	Geburt in 1 Tagen, Grenze 243.5	soll True	ist True
+stimmt	Familie 372 Babypause vor der Geburt	Geburt in 243 Tagen, Grenze 243.5	soll True	ist True
+stimmt	Familie 372 Babypause vor der Geburt	Geburt in 244 Tagen, Grenze 243.5	soll False	ist False
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe GanzesErspartes (2), Grenze 3	soll True	ist True
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe GeldFuersHaus (3), Grenze 3	soll True	ist True
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe Kredit (4), Grenze 3	soll False	ist False
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe KreditAufsHaus (5), Grenze 3	soll False	ist False
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe GeldFuersHaus (3), Grenze 4	soll True	ist True
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe Kredit (4), Grenze 4	soll True	ist True
+stimmt	Privatleben 480 darüber nicht ohne Zustimmung	Stufe KreditAufsHaus (5), Grenze 4	soll False	ist False
+stimmt	Privatleben 306 Kopf reicht	Sympathie 79.99, eigener Kopf 0, nötig 2	soll False	ist False
+stimmt	Privatleben 306 Kopf reicht	Sympathie 80, eigener Kopf 0, nötig 2	soll False	ist False
+info	stimmt 53, Abweichung 0
