@@ -106,3 +106,18 @@ Entschieden: (1) Der Bericht eigener Touren wird aufgehoben und lässt sich nach
     - Kinder unter 18 bekommen ihr Geld am 18. Geburtstag.
     - Wer als eigenes Kind weiterspielt, hat sein Erspartes nach Beruf und Alter und dazu das Erbe. Lebt der Elternteil noch, kommt es erst, wenn er stirbt.
     - Erbt der Spieler, sagt es ihm das Spiel (Tagebuch und Meldung).
+
+## Teil D geprüft und angenommen (Betreuer, 01.01.2027, 16:20 Uhr)
+
+Fragen 1, 2, 3, 4, 6 wie vorgeschlagen, 5 (Amt im Verein abgeben) kommt in den Auftrag zum Beheben. Nacharbeit, klein:
+
+1. Zuhause und „Lead an expedition“: unten abgeschnittene Zeilen („Left over each month“, „Permit“).
+2. Zeitung: Überschrift „A first on Mont Blanc“, darunter eine Rekordzeit. Und zu viele Meldungen von kleinen Klettergärten (Stuhlfels neunmal in einem Monat), das drängt die großen Berge weg.
+3. Köpfe von Partnerinnen: Frauen bekommen keinen Männerhut.
+4. Berg: Die Heckmair Route am Eiger steht bei der Beispielfigur auf „easy for you“. Nachsehen, ob die Auskunft stimmt.
+5. Der Monat in einer Einladung wechselt mit der Sprache.
+Keine Einladung in 90 Tagen trotz fünf Freunden: gehört zu Nr 15 in `BERICHT_REDWM.md`.
+
+## Nacharbeit WM-LEUTE geprüft und angenommen (Betreuer, 01.01.2027, 16:45 Uhr)
+
+Entschieden zum Erbe: (1) Der Kredit auf dem Haus geht mit dem Haus an den Erben, nur die anderen Schulden werden vorher bezahlt. (2) Ein Haus und mehrere Kinder: verkaufen und teilen, wie gebaut. (3) Partner ist nur, wer verheiratet ist oder zusammen wohnt. (4) Auto, Bücher und Bilder wie gebaut. Punkt 1 und 3 baut WM-LEUTE mit dem nächsten Auftrag um.

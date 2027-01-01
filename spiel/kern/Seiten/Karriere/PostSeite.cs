@@ -48,10 +48,13 @@ public sealed class PostSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        var alle = Alle(); var l = alle.Where(b => _nur == "alle" || b.Art == _nur).ToList(); var wahl = l.FirstOrDefault(b => b.Id == _offen) ?? l.FirstOrDefault();
-        yield return new Block("liste", "", "links", false, l.Count > 0 ? l.Select(b => new Blattzeile(b.Absender, b.Frage is { } q ? T("karriere_post.bis", ("tag", F.TagMonat(q.Bis))) : F.TagMonat(b.Tag), b.Frage is null ? "leer" : "achtung2") { Gesicht = b.Von, Unten = Worum(b), Klick = Zeigt(b.Id, "", () => _offen = b.Id, b == wahl) }).ToArray() : new[] { new Blattzeile(T("karriere_post.leer"), "") }) { Wahl = new[] { new Wahlreihe("", new[] { "alle", "einladung", "angebot", "antwort" }.Select(a => Zeigt("nur_" + a, T("karriere_post.nur_" + a), () => (_nur, _offen) = (a, ""), _nur == a)).ToArray()) } };
+        var alle = Alle(); var l = alle.Where(b => _nur == "alle" || b.Art == _nur).ToList(); var wahl = l.FirstOrDefault(b => b.Id == _offen);
+        yield return new Block("liste", "", "links", false, l.Count > 0 ? l.Select(b => new Blattzeile(b.Absender, b.Frage is { } q ? T("karriere_post.bis", ("tag", F.TagMonat(q.Bis))) : F.TagMonat(b.Tag), b.Frage is null ? "leer" : "achtung2") { Gesicht = b.Von, Unten = Worum(b), Klick = Zeigt(b.Id, "", () => Lies(b), b == wahl) }).ToArray() : new[] { new Blattzeile(T("karriere_post.leer"), "") }) { Wahl = new[] { new Wahlreihe("", new[] { "alle", "einladung", "angebot", "antwort" }.Select(a => Zeigt("nur_" + a, T("karriere_post.nur_" + a), () => (_nur, _offen) = (a, ""), _nur == a)).ToArray()) } };
         if (wahl is not null) yield return Blatt(wahl);
     }
+
+    /// <summary>Gelesen ist ein Brief erst, wenn man ihn anklickt. Die Seite nur zu öffnen ändert nichts.</summary>
+    private void Lies(Brief b) { _offen = b.Id; if (K.Seiten is not Seitenthema th) return; if (b.Frage is { } q) th.Gezeigt.Add(q.Nr); else th.PostBis = Math.Max(th.PostBis, b.Tag.DayNumber); }
 
     private string Worum(Brief b) { string s = b.Text.Werte.TryGetValue("ziel", out var z) && !z.StartsWith('@') ? z : b.Frage is { } q && K.Fahrten.Finde((int)q.Zahl) is { } f && q.Art.StartsWith("expeditionen", StringComparison.Ordinal) ? Bergname(f.Ziel) : ""; return s.Length > 0 ? T("karriere_post.worum_" + b.Art, ("berg", s)) : T("karriere_post.art_" + b.Art); }
 
@@ -67,5 +70,5 @@ public sealed class PostSeite : Lebensseite
     }
     private Fahrt? Fahrt(Karrierefrage q) => q.Art is "expeditionen/einladung" or "planung/mitkommen" or "planung/weiter_mit" or "beziehungen/platz_angebot" && K.Fahrten.Finde((int)q.Zahl) is { } f ? f : null;
 
-    protected override void Mehr(JsonObject o) { var alle = K.SpielerLebt ? Alle().Where(b => _nur == "alle" || b.Art == _nur).ToList() : new(); var b = alle.FirstOrDefault(b => b.Id == _offen) ?? alle.FirstOrDefault(); if (K.SpielerLebt && K.Seiten is Seitenthema th) { th.PostBis = K.Heute.DayNumber; if (b?.Frage is { } q) th.Gezeigt.Add(q.Nr); } o["brief"] = new JsonObject { ["text"] = b is null ? "" : Ichform(b.Text), ["ohne"] = b is null || b.Von == 0 }; }
+    protected override void Mehr(JsonObject o) { var alle = K.SpielerLebt ? Alle().Where(b => _nur == "alle" || b.Art == _nur).ToList() : new(); var b = alle.FirstOrDefault(b => b.Id == _offen); o["brief"] = new JsonObject { ["text"] = b is null ? "" : Ichform(b.Text), ["ohne"] = b is null || b.Von == 0 }; }
 }

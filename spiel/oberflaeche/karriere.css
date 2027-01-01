@@ -15,7 +15,7 @@
 .wm .papier.block h2 + .foto { margin-top: 12px; } .wm .papier.block h2 { font-size: 24px; line-height: 1.15; }
 .reihen { display: flex; flex-direction: column; gap: 3px; min-height: 0; overflow-y: auto; }
 .reihe { display: flex; align-items: center; gap: 12px; min-height: 34px; font-size: 16px; flex: none; }
-.reihe > .name { flex: 1 1 0; min-width: 0; color: var(--hell); } .reihe > .wert { flex: 0 1 auto; max-width: 64%; text-align: right; font-weight: 500; display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
+.reihe > .name { flex: 1 1 0; min-width: min-content; color: var(--hell); } .reihe > .wert { flex: 0 1 auto; max-width: 64%; text-align: right; font-weight: 500; display: flex; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
 .reihe.satz > .name { flex: 1; font-weight: 500; color: var(--weiss); } .reihe .klein { height: 34px; }
 .papier .reihe > .name { color: #55503F; } .papier .reihe.satz > .name, .papier .reihe > .wert { color: var(--tinte); font-weight: 600; } .papier .reihe .tinte { height: 36px; padding: 0 14px; font-size: 15px; }
 .reihe .art-achtung, .reihe .achtung { color: var(--achtung); } .reihe .art-ok { color: var(--gut); } .papier .reihe .art-achtung { color: #96490F; } .papier .reihe .art-ok { color: #47653A; } .papier .reihe.satz.art-achtung > .name { color: #96490F; }
@@ -43,7 +43,7 @@
 .wm .papier.streifen { flex: none; } .wm .papier.streifen .blatt { flex: 1; min-width: 0; height: auto; flex-direction: row; gap: 30px; padding: 20px 30px; }
 .wm .jetzt .blatt { min-height: 186px; padding-top: 15px; padding-bottom: 15px; } .jetzt h2 { font-size: 34px; line-height: 1.06; width: 104px; flex: none; }
 .jetzt .dinge { flex: 1; min-width: 0; display: flex; flex-direction: row; gap: 0; } .jetzt .dinge > .ding { gap: 8px; flex-direction: column; } .jetzt .ding { flex: 1; min-width: 0; padding: 0 22px; display: flex; flex-direction: column; gap: 8px; } .jetzt .ding + .ding { border-left: 1px solid #B9AE97; }
-.jetzt .ding .was { display: flex; gap: 10px; align-items: flex-start; } .jetzt .ding strong { font-family: var(--schmal); font-size: 21px; line-height: 1.2; font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; } .jetzt .ding .unten { margin-top: auto; }
+.jetzt .ding .was { display: flex; gap: 10px; align-items: flex-start; } .jetzt .ding strong { font-family: var(--schmal); font-size: 19px; line-height: 1.2; font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; } .jetzt .ding .unten { margin-top: auto; }
 .wm .wann, .karrierefrage .wann { color: #96490F; font-size: 15px; font-weight: 600; }
 .jetzt .foto { margin-left: auto; } .jetzt .foto .abzug { width: 264px; height: 138px; } .jetzt .foto { margin: -4px 0; } .jetzt .foto figcaption { overflow: hidden; max-width: 264px; font-size: 15px; line-height: 1.35; }
 .zuhause .mitte { flex: none; display: flex; gap: 16px; } .zuhause .woche { flex: 2.5; } .zuhause .mitte .block { flex: 1; min-width: 0; } .zuhause .mitte .b-rueckblick .reihen { max-height: 132px; } .b-rueckblick .reihe > .wert { font-weight: 500; color: #96490F; }
@@ -75,3 +75,4 @@
 .leutefuss { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
 .wm .spaltenkopf { text-align: right; padding: 0 12px; margin-bottom: -6px; font-size: 14px; color: var(--leise); }
 .zuhause { gap: 12px; padding-bottom: 18px; } .wm .zuhause .woche > .unten { padding-top: 8px; } .wm .zuhause .woche > .unten .klein { height: 34px; }
+.vorhaben .dreier .b-ideen { flex: 1.6; } .vorhaben .dreier .b-geplant { flex: 1.3; }

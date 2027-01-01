@@ -85,7 +85,7 @@ public abstract class Karriereseite : WerteSeite
     protected string T(string schluessel, params (string, object)[] werte) => Kern.Texte.Hole(schluessel, werte);
     protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
     /// <summary>Wo er gerade steckt: zuhause, unterwegs, am Berg oder dort geblieben.</summary>
-    private string Wo(Mensch ich) => K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
+    private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 
     /// <summary>Ein fertiger Satz. Werte, die selbst ein Text sind, und Tage wie 1963-02-10 kommen in der Sprache und Schreibweise des Spielers.</summary>
     protected string Satz(TextRef t) => MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Satz(Kern.Texte, t.Werte.Values.Any(IstTag) ? new TextRef(t.Schluessel, t.Werte.ToDictionary(w => w.Key, w => IstTag(w.Value) ? F.TagMonatJahr(DateOnly.ParseExact(w.Value, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)) : w.Value)) : t);
@@ -115,6 +115,13 @@ public abstract class Karriereseite : WerteSeite
     }
     /// <summary>Erfährt man gerade, was er macht und wie es ihm geht? Von sich selbst, von Freunden, von Bekannten aus der eigenen Gegend und von allen, mit denen man unterwegs ist.</summary>
     protected bool Erfaehrt(int wer) => K.Spieler != 0 && (wer == K.Spieler || (K.Seiten as Seitenthema)?.ErfaehrtZustand(wer) == true);
+    /// <summary>Von den Toten früherer Zeiten gibt es keinen Kletterer, aber ein Bild: gewürfelt aus dem Namen, also immer dasselbe.</summary>
+    protected JsonObject Altgesicht(MountainMaster.Kern.Karriere.Altprofil a)
+    {
+        long zahl = a.Name.Aggregate(7L, (h, c) => (h * 131 + c) % 1_000_003); string vor = a.Name.Split(' ')[0]; var namen = Kern.Anlage.Namen; var k = new Kletterer { Vorname = vor, Frau = namen.NurFrauen(vor), Geburtstag = new DateOnly(a.Geboren, 7, 1), Land = a.Land, Heimat = a.Heimat, Zahl = zahl, Entstanden = 1, Namensliste = namen.Laender.Contains(a.Land) ? namen.Kultur(zahl, a.Land, namen.Orte(a.Land).First(), a.Geboren) : namen.Listen.First() };
+        // Bilder gibt es ab 1960, so alt wie bei seinem Tod
+        int heute = Startregeln.ErstesJahr; k.Geburtstag = new DateOnly(heute - Math.Max(18, a.Gestorben - a.Geboren), 7, 1); k.Entstanden = heute; return _ablauf.Koepfe(Kern).Kopf(Kern.Bild(k, new DateOnly(heute, 12, 31)), Zustandsfarbe.Grau);
+    }
     /// <summary>Das Wort neben dem Kopf, text und art (ok oder achtung).</summary>
     protected JsonObject Zustand(int wer) => K.Bestand[wer].Lebt ? Zustandstext.Von(Kern.Texte, K.Leute.KoerperAmBerg(wer)) : Zustandstext.Tot(Kern.Texte);
 

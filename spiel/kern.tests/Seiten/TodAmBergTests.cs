@@ -31,6 +31,6 @@ public static class TodAmBergTests
         string stand = Karriere.Weltprobe.Stand(k); int danach = ((Seitenthema)Karriere.Weltprobe.NachDemLaden(k).Seiten).Berichte.Count; Ist.Gleich(th.Berichte.Count, danach, "auch nach dem Laden");
         if (!alsKind) { t.Klick("beenden"); t.Klick("beenden"); Ist.Wahr(t.Werte["danach"]!["geht"]!.GetValue<bool>(), "jetzt geht es"); t.Klick("danach"); Ist.Gleich(th.Nachspiel.Count, t.Werte["danach"]!["zeilen"]!.AsArray().Count, "alles steht da"); return true; }
         // Weiter als eigenes Kind
-        var kind = k.Ruhm.Nachfolger.First(); t.Klick("kind", ("nr", kind.Nummer)); var w = t.Kern.Karrierewelt!; Ist.Wahr(w.SpielerLebt && w.Spieler != ich && w.Leute.Elternteil(w.Spieler) == ich, "er spielt als sein Kind weiter"); Console.WriteLine($"  weiter als {w.Bestand[w.Spieler].Name}, {w.Bestand.Alter(w.Spieler)}, der Vater hatte {geld} M, sie hat {w.Geld.Konto(w.Spieler)} M"); return true;
+        var kind = k.Ruhm.Nachfolger.First(); string heisst = k.Leute.Kind(ich, kind.Nummer)!.Name; t.Klick("kind", ("nr", kind.Nummer)); var w = t.Kern.Karrierewelt!; Ist.Wahr(w.SpielerLebt && w.Spieler != ich && w.Leute.Elternteil(w.Spieler) == ich, "er spielt als sein Kind weiter"); Ist.Gleich(heisst, w.Bestand[w.Spieler].Kletterer.Vorname, "und es heißt wie auf dem Knopf");  Console.WriteLine($"  weiter als {w.Bestand[w.Spieler].Name}, {w.Bestand.Alter(w.Spieler)}, der Vater hatte {geld} M, sie hat {w.Geld.Konto(w.Spieler)} M"); return true;
     }
 }

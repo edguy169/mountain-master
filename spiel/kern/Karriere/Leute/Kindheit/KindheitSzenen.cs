@@ -56,7 +56,7 @@ public sealed partial class Kindheit
             if (Stand != Kindheitsstand.Laeuft) return null;
             var s = Szenen[_szene]; string k = Ohne(s.Kennung), ziel = Ziel(s);
             var werte = new List<(string, object)> { ("mentor", _kern.Kartei[Mentor].Vorname), ("freund", DerFreund?.Vorname ?? ""), ("zweiter", ZweiterMentor), ("ziel", ziel), ("ort", Ich.Heimat) };
-            TextRef T(string schluessel) => TextRef.Von(schluessel, werte.Where(w => _kern.Texte.HoleIn(true, schluessel).Contains("{" + w.Item1 + "}", StringComparison.Ordinal)).ToArray());
+            TextRef T(string schluessel) => TextRef.Von(schluessel, werte.Where(w => _kern.Texte.HoleIn(true, schluessel) is var satz && (satz.Contains("{" + w.Item1 + "}", StringComparison.Ordinal) || satz.Contains("{" + w.Item1 + "!", StringComparison.Ordinal))).ToArray());
             var text = new List<TextRef>();
             if (_folge.Length > 0) text.Add(T(_folge));
             foreach (string was in _was) text.Add(T("karriere_leute.jugend_" + was));

@@ -10,7 +10,7 @@ public static class SpielstaendeTests
 {
     private static Karrierewelt Karriere(Spielkern kern, int tage)
     {
-        Ist.Wahr(kern.NeuerSpielstand(), "neuer Spielstand"); var ich = Weltprobe.Spieler(kern); var k = kern.BeginneKarriere(new Karriereangaben(160, ich.Nummer, 3)); k.Weiter(tage); return k;
+        Ist.Wahr(kern.NeuerSpielstand(), "neuer Spielstand"); var ich = Weltprobe.Spieler(kern); var k = kern.BeginneKarriere(new Karriereangaben(160, ich.Nummer, 3)); var bis = k.Heute.AddDays(tage); for (int i = 0; i < 3 * tage && k.Heute < bis; i++) k.Weiter(bis.DayNumber - k.Heute.DayNumber); return k;
     }
     private static string Tour(Spielkern k) => k.Speicherstand().Stand.ToJsonString();
 

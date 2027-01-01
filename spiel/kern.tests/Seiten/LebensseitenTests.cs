@@ -41,7 +41,7 @@ public static class LebensseitenTests
         }
     }
     /// <summary>Knöpfe, die nur etwas zeigen: Reiter, Filter, Zeilen und der Weg auf eine andere Seite.</summary>
-    private static bool NurAnsehen(string id) => new[] { "nur_", "blatt_", "jahr", "teil_", "wo_", "zu_", "berg", "route_", "ort", "p", "alt_", "geschichte", "kredit", "buecher", "seiten", "q", "a0", "a1", "fahrt", "w" }.Any(a => id.StartsWith(a, StringComparison.Ordinal)) && !id.StartsWith("plan", StringComparison.Ordinal) && !id.StartsWith("wort_", StringComparison.Ordinal) && !id.StartsWith("weg", StringComparison.Ordinal) && !id.StartsWith("wieder", StringComparison.Ordinal);
+    private static bool NurAnsehen(string id) => new[] { "nur_", "blatt_", "jahr", "teil_", "wo_", "zu_", "berg", "route_", "ort", "p", "alt_", "geschichte", "kredit", "buecher", "seiten", "fahrt", "w" }.Any(a => id.StartsWith(a, StringComparison.Ordinal)) && !id.StartsWith("plan", StringComparison.Ordinal) && !id.StartsWith("wort_", StringComparison.Ordinal) && !id.StartsWith("weg", StringComparison.Ordinal) && !id.StartsWith("wieder", StringComparison.Ordinal);
 
     /// <summary>Jeder Knopf auf jeder Seite, der nicht gesperrt ist, lässt sich drücken, und danach steht wieder eine Seite da.</summary>
     [Pruefung]

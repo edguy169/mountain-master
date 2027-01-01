@@ -115,7 +115,7 @@ public sealed partial class Spielwerte
     {
         var k = Kind!; string muster = _kern.Texte.HoleIn(true, schluessel); var l = Lehre; string Name(int nr) => nr != 0 && _kern.Kartei.Finde(nr) is { } x ? x.Vorname : ""; var s = k.Jetzt;
         var werte = new (string, Func<object>)[] { ("mentor", () => Name(k.Mentor)), ("freund", () => Name(k.Freund)), ("zweiter", () => l is null ? k.ZweiterMentor : k.ZweiterMentor[(k.ZweiterMentor.IndexOf(' ') + 1)..]), ("ich", () => Name(k.Spieler)), ("fuehrer", () => l is null ? "" : K(l.Wer("fuehrer")).Vorname), ("ziel", () => s?.Ziel ?? ""), ("berg", () => _z.Teams.Count > 0 && _z.Gebiet.Length > 0 ? Bergname(Berg) : s?.Ziel ?? "") };
-        return T(schluessel, werte.Where(w => muster.Contains("{" + w.Item1 + "}", StringComparison.Ordinal)).Select(w => (w.Item1, w.Item2())).ToArray());
+        return T(schluessel, werte.Where(w => (muster.Contains("{" + w.Item1 + "}", StringComparison.Ordinal) || muster.Contains("{" + w.Item1 + "!", StringComparison.Ordinal))).Select(w => (w.Item1, w.Item2())).ToArray());
     }
 
     // ---- Eine feste Tour --------------------------------------------------------------------------------------------------------------------------------

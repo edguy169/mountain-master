@@ -124,3 +124,32 @@ Entscheidung des Auftraggebers, `spiel/MERKLISTE_NAECHSTE_VERSION.md` Punkt 54. 
 6. `BERUEHMTE_STELLEN.md` um die Spalte „heißt so seit“ ergänzen, die Prüfung über alle Karten erweitern: Jede Stelle mit Menschennamen hat `name_ab`, und ab 1963 auch Namen nach der Lage.
 
 Am Aussehen und an den Regeln ändert sich nichts, das Programm dazu baut ein anderer Chat.
+
+# KARTEN-S 8, die richtige Breite der Lawinen, dann alle Karten (freigegeben, Auftraggeber, 01.01.2027, Chat G1)
+
+Reihenfolge vom Auftraggeber: erst die richtige Breite herausfinden, dann alle Karten umbauen, dann wird geeicht. **Die Breite kommt aus echten Lawinen, nie aus der Zahl der Toten im Spiel.**
+
+**Heute** (`verfahren/programm/gefahren.py`, `BREITE`, ANNAHME): rund 25, 75, 125 und 225 m je Stufe, Eisschlag mindestens 75 m. Nur Annapurna, K2 und Yosemite haben das schon.
+
+**Echte Werte, vom Betreuer nachgeschlagen (01.01.2027):**
+
+| Was | Länge | Breite | Quelle |
+|---|---|---|---|
+| Von Menschen ausgelöst, Mitte aller | 150 m | 50 m | Schweizer und Lütschg 2001, zitiert in The Cryosphere, tc-2019-218 |
+| Tödliche Lawinen, Mitte aller | 310 m | 80 m | dieselbe |
+| Mittlere Lawine, Schneebrett | 50 bis 200 m | rund 50 bis 80 m | SLF, Lawinengrößen |
+| Große, sehr große, extrem große | mehrere hundert m, 1 bis 2 km, über 2 km | nicht genannt | SLF, Lawinengrößen |
+| Manaslu, 23.09.2012, 11 Tote, von einem Serac ausgelöst | 1 bis 2 km | Angaben zwischen 300 und 700 m | Alan Arnette, Alpine Journal 2013 |
+| Versuchslawine Vallée de la Sionne, Februar 1999 | | Anriss über 1.000 m | Cambridge, Annals of Glaciology |
+
+Im Konzept (P101) ist ein Hang rund 280 mal 280 m groß und geht als Ganzes ab.
+
+1. **Breite festlegen.** Je Stufe eine Breite des Anrisses und der Bahn, im engen und im offenen Gelände, aus der Tabelle und dem Gelände begründet. Beachte: Die Breite des Anrisses ist nicht die Breite, in der es jemanden trifft, in einer Rinne wird sie schmaler, auf offenem Hang breiter. Eine sehr große Lawine darf mehrere Hänge mitnehmen. Für Eisschlag dasselbe, Breite nach der Gletscherfläche dahinter. Was keine Quelle hat, bleibt als ANNAHME markiert.
+2. **Nachprüfen an bekannten Fällen,** ohne zu drehen: Manaslu 2012 (Lager 3 auf 6.800 m, Abbruch um 7.400 m, Lager 2 nur vom Luftdruck), Broad Peak 2026 (Abschnitt in `spiel/AUFTRAG_EICHEN.md`), Everest Eisbruch 2014. Liegt das echte Lager in der Bahn?
+3. **Werkzeug für Weg B:** nur Gefahren neu rechnen, Felder, Nummern, Routen und Lager bleiben. Das Spiel sucht die Bahn genauso breit (`spiel/kern/Gefahren/Lawinenhaenge.cs`).
+4. **Alle Karten** mit Lawinen oder Eis, auch Annapurna, K2 und Yosemite mit der endgültigen Breite und die 18 Landschaftskarten mit eigenem Programm. Danach die Etappenblätter neu.
+5. **Bekannte Eisabbrüche** eintragen, wo die Rechnung sie nicht findet und die Recherche sie nennt.
+6. **Everest Lager 1, 2 und 4:** Namen nach dem Ort (Anfrage von S4e in `BRUECKE.md`).
+7. **Tabelle** vorher und nachher je wichtiger Route: wie viele Hänge und Abbrüche ein Feld treffen.
+
+Bericht in `verfahren/berichte/KARTEN_STELLEN.md`, Abschnitt 8. Karten in Portionen hochladen.

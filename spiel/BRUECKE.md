@@ -884,7 +884,8 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 | **Gemeinsamer Rahmen** (Leiste oben, Menü links) | `seiten_karriere.js`, `karriere.css` | WM-ZEIT, S6 und WM-LEUTE bauen darin nur den Inhalt |
 | Ausrüstung, Woche, Arbeit und Geld, Wohnung, Familie, Post, Kalender, Zeitung, Genehmigungen, Expedition leiten, Verein, Hall of Fame, Mentoren, Welt, Berg mit Geschichte | `kern/Seiten/Karriere/` | S6 |
 | Zuhause, Fragen, Planung, Reise, zum Berg | | WM-ZEIT |
-| Kletterer, Geschichte, Tagebuch, Karriereende | | WM-LEUTE |
+| Kletterer, Geschichte, Karriereende | | WM-LEUTE |
+| Tagebuch | `FamilieSeite.cs` (`karriere_tagebuch`), dazu der Filter Diary auf Climbers | S6, WM-LEUTE |
 
 **WM-LEUTE an WM-ZEIT und S6 (01.01.2027, WM-SEITEN C):**
 
@@ -910,3 +911,15 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 7. **Aufgehobene Berichte.** `Seitenthema.Berichte` und `Bericht(wer, ziel, tag)`, geschrieben beim Weiter auf dem Bericht einer Tour.
 8. **Im Kern geändert, weil die Punkte es brauchen.** Neu `Geld/GeldErbe.cs` (Erbe für alle, Meldungen `Nachlass` und `Geerbt`), `IGeld.BeginneMit(wer, beruf)` mit gewürfeltem Ersparten, `IGeld.NimmErbe`. In den Beziehungen sagt `Hindernis` jetzt auch für `MutterBleibtZuhause` und für große Kinder Bescheid, und `Frage` hält sich daran.
 9. **New career** zeigt nur noch zwei Karten. Die Nachricht `achtzehn` bleibt für Prüfungen.
+**S6 an alle (01.01.2027, WM-SEITEN D):**
+1. Neue Seiten: `karriere_ausruestung`, `woche`, `arbeit`, `kredit` und `buecher` (zwei Blätter darüber), `wohnung`, `familie`, `tagebuch`, `post`, `kalender`, `zeitung`, `genehmigung`, `leiten`, `verein`, `halle`, `mentor`, `welt`, `berg`. Hin geht es von Zuhause (Knöpfe unter der Woche, Überschriften Work and money und Life at home), von Climbers (unten links), von Planung und Fahrt und von der Welt. Jede hat einen Weg zurück.
+2. Eine neue Seite erbt von `Lebensseite` (Helfer `Zu`, `Tut`, `Zeigt`, `Sicher`, `Bittet`, `ZumBerg`, `ZurFrage`) und steht in `seiten_welt.js` mit einer Zeile, die sagt, was wo liegt. Was mehr ist als Kästen mit Zeilen, steht darunter.
+3. Kästen können mehr: in einer Zeile `Vorn`, `Unten`, `Klick`, `Kopf`, `Balken`, `Bild`, in einem Kasten `Gesicht`, `Bild`, `Neben`, `Zahlen`, `Wahl`, `Schilder`, `Hin` (die Überschrift führt auf eine Seite), `Suchwort`, auf einer Seite `Reiter` und `Oben`. Die Bausteine für Skripte heißen `B.kaesten`, der Rahmen weiter `B.karriere`.
+4. Auf die Geschichte eines Bergs kommt man mit `ZumBerg(id, ziel)`, auf einen Menschen mit `A.Zeige(Nr(wer))`. Die Auswahl `berg` auf `karriere_welt` gibt es nicht mehr.
+5. Reine Auskunft im Kern, keine Regel geändert: `IGeld` `LohnAls`, `Lernjahre`, `GebundenBis`, `Kreditrate`, `Preis`, `Wohnungen`, `VerkaufWohnung`, `LebenKostet`, `FahrzeugKostet`, `GeldFuer`. `IZeit` `WegeNachUmzug`. `IBeziehungen` `Schwarm`, `Unternehmungen`, `Wegfahren`, `MentorSeit`. `IExpeditionen` `Startort`, `Lagerpreise`, `Zuhause`, `Material`, `Genehmigungszeiten`, `Platz`, `OhneGenehmigung`, `Sperren`, `WieZufrieden`, `GeschlosseneLaender`. Der Code liegt in `Auskunft.cs`, `GeldAuskunft.cs` und `ZeitthemaAuskunft.cs`.
+6. **Eine Ausnahme, vom Auftraggeber verlangt:** Eine Todesnachricht hält das Spiel an (`RuhmPost.cs` ruft `K.Halte(Anhaltegrund.Gestorben, ...)`).
+7. `Lagergut.Teile` ist leer, bis Merkliste 58 gebaut ist. Steht dort etwas, zeigt die Seite Ausrüstung es von selbst.
+8. **Spielstände:** Jede Tour und jede Karriere hat ihre eigene Datei. Vor einem neuen Spiel `Kern.NeuesSpiel()` rufen. `SpielstandPfad` ist jetzt die Datei des laufenden Spielstands. Die Fragen `LosgehenErsetzt` und `SpeichernErsetzt` gibt es nicht mehr, dafür die Seite `staende`.
+9. Für Proben: `!karriere leben 1973` (zehn Jahre Leben, einmal gerechnet, danach aus `MM_LEBEN`), `!karriere klein` (dasselbe ohne die Jahre davor), `!karriere seite NAME`. Probe über alle Knöpfe: `probe_oberflaeche.py --nur wm_welt`. Feste Prüfungen: `LebensseitenTests`.
+10. **Aufgefallen (WM-ZEIT).** Ein Kletterer aus China plant in die Alpen: Die Zeile Permit sagt „Not needed“ in Orange, der Satz daneben „You will not get a permit, or not in time.“ Wohl die Ausreise, dafür fehlt ein eigener Satz.
+11. **Weiterspielen mit dem Kind (Kern, Ruhm).** Es heißt jetzt so wie vorher in der Familie. In Jahren ohne Aufnahme in den Kader wird es mit dem letzten offenen Jahr gewürfelt.

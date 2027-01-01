@@ -51,7 +51,7 @@ public sealed class ArbeitSeite : Lebensseite
     /// <summary>Der laufende Vertrag, sonst worüber man etwas machen könnte. Alles andere steht auf dem Blatt (Anfrage 47).</summary>
     private Block Buecher()
     {
-        var z = new List<Blattzeile>(); var arbeit = K.Ruhm.Vermarktungsarbeiten(Ich).Where(a => a.Was is Vermarktung.Buch or Vermarktung.Film).ToArray(); foreach (var a in arbeit) z.AddRange(BuecherBlatt.Zeilen(this, K, F, Kern.Texte, a, Bergname(a.Ziel), M));
+        var z = new List<Blattzeile>(); var arbeit = K.Ruhm.Vermarktungsarbeiten(Ich).ToArray(); foreach (var a in arbeit) z.AddRange(BuecherBlatt.Zeilen(this, K, F, Kern.Texte, a, Bergname(a.Ziel), M));
         foreach (var v in K.Geld.Medienvertraege(Ich).Where(v => arbeit.All(a => a.VertragNr != v.Nr))) z.Add(new(BuecherBlatt.Was(Kern.Texte, v.Was, K.Fahrten.Finde(v.FahrtNr) is { } f ? Bergname(f.Ziel) : ""), T("karriere_arbeit.fertig_bis", ("tag", F.TagMonatJahr(v.Frist)))));
         if (z.Count == 0) { var wege = K.Ruhm.Vermarktungswege(Ich).Where(w => w.Erlaubt).Select(w => w.Ziel).Distinct().Take(3).Select(Bergname).ToArray(); z.Add(new(wege.Length > 0 ? T("karriere_arbeit.buch_moeglich", ("berge", string.Join(", ", wege))) : T("karriere_arbeit.buch_nichts"), "")); }
         return new Block("buecher", T("karriere_arbeit.buecher"), "rechts", false, z, Zu("buecher", T("karriere_arbeit.buecher_auf"), Karriereseitennamen.Buecher));

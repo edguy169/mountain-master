@@ -21,9 +21,9 @@
 
   /** Die Weltkarte mit Nadeln. Punkte mit Kennung lassen sich anklicken. */
   function weltkarte(punkte, hoch, oben, senden) {
-    return h('section', '.papier.weltkarte', null, h('div', '.blatt', { stil: { height: hoch + 'px' } }, h('div', '.welt', { stil: { top: -oben + 'px' } }, [h('img', '', { src: 'bild/welt.png', alt: '', draggable: 'false' })].concat(punkte.map(function (p) {
+    return h('section', '.papier.weltkarte', null, h('div', '.blatt', { 'data-frei': '', stil: { height: hoch + 'px' } }, h('div', '.welt', { 'data-frei': '', stil: { top: -oben + 'px' } }, [h('img', '', { src: 'bild/welt.png', alt: '', draggable: 'false' })].concat(punkte.map(function (p) {
       var links = p.x > .86;
-      return h(p.nr ? 'button' : 'span', '.nadel' + (p.an ? '.gilt' : '') + (p.ton ? '.ton-' + p.ton : '') + (links ? '.links' : ''), { stil: { left: (p.x * 100).toFixed(2) + '%', top: (p.y * 100).toFixed(2) + '%' }, bei: p.nr ? function () { senden(p.nr); } : null, merk: p.nr ? 'ort' + p.nr : null, title: p.name, beschriftung: p.nr ? p.name : null }, [h('i', p.zahl ? '.zahl' : '', null, p.zahl ? String(p.zahl) : null), p.leute ? h('em') : null, p.still ? null : h('b', '', null, p.name)]);
+      return h(p.nr ? 'button' : 'span', '.nadel' + (p.an ? '.gilt' : '') + (p.ton ? '.ton-' + p.ton : '') + (links ? '.links' : ''), { stil: { left: (p.x * 100).toFixed(2) + '%', top: (Math.min(p.y, (hoch + oben - 20) / 484) * 100).toFixed(2) + '%' }, bei: p.nr ? function () { senden(p.nr); } : null, merk: p.nr ? 'ort' + p.nr : null, title: p.name, beschriftung: p.nr ? p.name : null }, [h('i', p.zahl ? '.zahl' : '', null, p.zahl ? String(p.zahl) : null), p.leute ? h('em') : null, p.still ? null : h('b', '', null, p.name)]);
     })))));
   }
 
@@ -33,7 +33,7 @@
 
   // ---- Deine Woche ----
   seite(D + 'woche', ['woche', ['wahl', [330, 'form'], [380, 'nur']]], function (d) {
-    var z = D + 'woche';
+    var z = D + 'woche'; K.hol(d, 'woche') && (K.hol(d, 'woche').knoepfe = []);     // das sind die Felder im Raster
     function feld(x, hoch) { return h('button', '.wtat.w-' + x.ton + (hoch ? '.hoch2' : '') + (x.an ? '.gilt' : ''), { bei: K.sende(z, 'knopf', { id: x.id }), merk: 'k' + x.id, 'aria-pressed': x.an ? 'true' : null }, x.name); }
     return { woche: h('div', '.wochenraster', null, d.tage.map(function (w) {
       return h('div', '.wtag', null, [h('strong', '', null, w.tag), w.arbeit ? h('span', '.wtat.w-arbeit.fest', null, w.arbeit) : null, feld(w.erste, !w.arbeit && w.ganz), !w.arbeit && !w.ganz ? feld(w.zweite) : null]);
