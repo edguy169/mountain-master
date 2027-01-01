@@ -1,10 +1,10 @@
 # RED World Mode mit Seiten, Prüfer 9 (Oberfläche)
 
-Zwischenbericht vom 2. Januar 2027, 00:05 Uhr. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
+Zwischenbericht vom 2. Januar 2027, 00:15 Uhr. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind sieben Fehler. Am schwersten wiegt der erste: Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch bis zum 1. Mai, also 27 Tage.
+Bisher gefunden und nachgestellt sind neun Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -26,7 +26,7 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Erwartet:** Der Name ist ganz lesbar.
 - **Bekommen:** "North Face, Schmid Route" abgeschnitten.
 - **Ursache:** Knopf "Routes in 3D" und der Grund "You are already on your way." stehen in derselben Zeile und nehmen den Platz.
-- **Wo noch:** wird noch geprüft (andere Größen, Deutsch, lange Namen).
+- **Wo noch:** auch in den Lagen `tod`, `leben 1973` und `leben 2005` (alle Matterhorn): lange Routennamen werden abgeschnitten oder laufen über den Pfeil. Andere Größen und Deutsch sind noch nicht geprüft.
 - **Vorschlag:** Den Grund unter die Zeile setzen.
 
 ### F3, Art 18 (Grund), Schwere C: "Du kannst nicht so lange weg", obwohl Urlaub geht
@@ -64,6 +64,23 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Erwartet:** Lohn und Rest nach den geplanten Führungstagen, oder der Satz, dass nur geführte Tage bezahlt werden.
 - **Ursache:** Die Anzeige nimmt den vollen Monatssatz, bezahlt wird nur der geführte Tag (`Geld/GeldFuehren.cs`).
 - **Vorschlag:** "bis zu 750 M, je nach geführten Tagen" und den Rest aus dem Wochenplan rechnen.
+
+### F8, Art 9 und 8 (falscher Preis), Schwere A: "Kaufen, 0 M" bucht Hunderte M ab
+- **Was der Spieler erlebt:** Beim Planen fehlt Ausrüstung. Der Knopf sagt "Buy it, 0 M" (oder 40, 65, 230, 255 M). Nach dem Druck sind 245 bis 795 M weg. Keine Rückfrage, kein Satz.
+- **Nachstellen:** `!karriere leben 1985`, Planning, New plan, Eiger, Knopf bei "Gear". 13.933 M vorher, 13.138 M nachher. Bild `redwm9/bilder/F08_kaufen_0M.jpg`. Ebenso auf der Seite der geplanten Fahrt (`redwm9/bilder/F08_fahrt_0M.jpg`, Lage 2005: 0 M angezeigt, 1.305 M gebucht).
+- **Erwartet:** Der Knopf nennt genau den Betrag, der abgebucht wird.
+- **Bekommen:** In 18 von 18 Fällen (je sechs Berge in drei Lagen) stimmt der Preis nicht.
+- **Zu wenig Geld:** Mit 300 M bleiben 5 M und ein Teil der Liste fehlt weiter, ohne Satz. Der Knopf bleibt drückbar, zeigt "0 M" und tut dann nichts (Art 18 und 21).
+- **Ursache:** `Seiten/Karriere/Blattseite.cs` (`Ausruestungszeile`): Die Fehlliste rechnet mit der Route, der Preis (`Geld/GeldAusruestung.cs`, `FehlendeAusruestung`) ohne Route, also nach einer anderen Liste.
+- **Wo noch:** jede Seite mit dieser Zeile, bei allen Touren mit gewählter Route. Expeditionen sind nicht betroffen (dort gilt ohnehin die Liste ohne Route).
+- **Vorschlag:** Preis aus genau der angezeigten Fehlliste rechnen. Reicht das Geld nicht, vorher sagen, was gekauft wird und was nicht.
+
+### F9, Art 9, Schwere C: "Wer ist wo" nennt Daten, die schon vorbei sind
+- **Was der Spieler erlebt:** Am 1. Juni steht auf der Welt-Seite "Jacek Wojciechowski, Mont Blanc, until 24 May".
+- **Nachstellen:** `!karriere leben 2005`, World. Auch im normalen Spielverlauf: `!karriere heim`, wochenweise weiter, am 25. September 1963 steht "Albert Fischer, Eiger, until 23 September" (1 Fall in 150 Wochen).
+- **Erwartet:** Ein Datum ab heute, oder "überfällig".
+- **Ursache:** `Seiten/Karriere/WeltSeite.cs` zeigt das geplante Rückkehrdatum. Die Tour der anderen läuft länger, das Datum wird nicht nachgezogen. Warum sie länger läuft: offen.
+- **Vorschlag:** Bei Überschreitung "noch unterwegs" oder das neue Datum zeigen.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
