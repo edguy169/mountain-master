@@ -1,0 +1,53 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Karriere.Fix11;
+using MountainMaster.Tests.Seiten;
+
+namespace MountainMaster.Tests;
+
+public static class K2Probe2
+{
+    private static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+    private static void Dump(GanzeTour t, string was)
+    {
+        Console.WriteLine($"== {was}: seite {t.Seite} drueber {t.Drueber}");
+        var w = t.Werte; IEnumerable<JsonNode?> L(JsonNode? n) => n as JsonArray ?? new JsonArray();
+        foreach (var b in L(w["bloecke"])) { var kn = L(b!["knoepfe"]).Concat(L(b["wahl"]).SelectMany(x => L(x!["knoepfe"]))).Concat(L(b["zeilen"]).SelectMany(z => L(z!["knoepfe"]))).Select(k => k!["text"] + (k["grund"]?.ToString() is { Length: > 0 } g ? $" (geht nicht: {g})" : "")); Console.WriteLine($"  [{b["titel"]}] Zeilen: {string.Join(" / ", L(b["zeilen"]).Select(z => (z!["name"] + " " + z["wert"]).Trim()).Take(14))}  Knoepfe: {string.Join(" | ", kn)}"); }
+        if (w["antworten"] is JsonArray a) Console.WriteLine($"  Frage: {w["text"]} Antworten: {string.Join(" | ", a.Select(x => x?.ToJsonString()))}");
+    }
+
+    [Pruefung]
+    public static void K2_A_Leiter_laedt_ein()
+    {
+        using var t = new GanzeTour(9002, k => { var (w, ich, fr) = Karrierestart.Welt(k, Berufe.Reich, 200000); var f = Karrierestart.Plane(w, ich, Karrierestart.Pumori, Fahrtart.Expedition, ich); Karriere.Expeditionen.Expeditionsprobe.Raeume(w); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; t.Zeig(Karriereseitennamen.Leiten); Weg(t); Dump(t, "Leiten vorher");
+        var fragen = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["knoepfe"]!.AsArray()).FirstOrDefault(x => x!["id"]!.GetValue<string>() == "fragen");
+        if (fragen is null) return; t.Klick("knopf", ("id", "fragen")); Weg(t); Dump(t, "nach Fragen");
+        var ask = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["zeilen"]!.AsArray().SelectMany(z => z!["knoepfe"]!.AsArray())).First(x => x!["text"]!.GetValue<string>() == "Ask"); t.Klick("knopf", ("id", ask!["id"]!.GetValue<string>())); Weg(t); Dump(t, "nach Ask");
+    }
+
+    [Pruefung]
+    public static void K2_B_Luege_ueber_Dritte()
+    {
+        using var t = new GanzeTour(9003, kern => { var w = Karrierestart.Bringe(kern, "klein"); int ich = w.Spieler; var e = w.Bestand[ich].Kletterer.Eigenschaften; e.Clear(); foreach (var n in new[] { "Treu", "Mitfühlend", "Verantwortungsbewusst" }) e.Add(kern.Anlage.Eigenschaften.Alle.First(x => x.NameInDaten.Equals(n, StringComparison.OrdinalIgnoreCase)).Nr); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; 
+        t.Zeig(Karriereseitennamen.Welt); Weg(t); foreach (int f in k.Beziehungen.Bekannte(k.Spieler)) { t.Zeig(Karriereseitennamen.Welt); Weg(t); t.Klick("person", ("id", f.ToString())); Weg(t); t.Klick("reiter", ("id", "reden")); Weg(t); if (t.Werte["reden"]!.ToJsonString().Contains("\"gelogen\"")) break; }
+        void Reden(string was) { Console.WriteLine($"== {was}"); foreach (var g in t.Werte["reden"]!.AsArray()) Console.WriteLine($"  [{g!["titel"]}] " + string.Join(" | ", g["dinge"]!.AsArray().Select(d => $"{d!["id"]}:{d["name"] ?? d["text"]} geht={d["geht"]} {d["hilfe"]}"))); Console.WriteLine("  antwort: " + t.Werte["antwort"]?.ToJsonString()); }
+        Reden("Gespraech offen"); t.Klick("tun", ("id", "gelogen")); Weg(t); Reden("nach dem ersten Druck auf gelogen"); t.Klick("tun", ("id", "gelogen")); Weg(t); Reden("nach dem zweiten Druck");
+        Console.WriteLine("Tagebuch: " + string.Join(" / ", k.Beziehungen.Tagebuch.TakeLast(3).Select(x => x.Text.Schluessel)));
+    }
+
+    [Pruefung]
+    public static void K2_C_Student_plant()
+    {
+        using var t = new GanzeTour(9004, kern => { Karrierestart.Welt(kern, Berufe.Student, 200000); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int freund = k.Beziehungen.Freunde(k.Spieler).First();
+        t.Zeig(Karriereseitennamen.Welt); Weg(t); t.Klick("person", ("id", freund.ToString())); Weg(t); t.Klick("reiter", ("id", "reden")); Weg(t); t.Klick("tun", ("id", "einladen")); Weg(t);
+        var open = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["zeilen"]!.AsArray().SelectMany(z => z!["knoepfe"]!.AsArray())).First(x => x!["text"]!.GetValue<string>() == "Open"); t.Klick("knopf", ("id", open!["id"]!.GetValue<string>())); Weg(t);
+        Dump(t, "Planen als Student am " + k.Heute);
+        foreach (var m in new[] { 4, 7, 11 }) { var von = new DateOnly(k.Heute.Year + 1, m, 5); var u = k.Geld.Urlaub(k.Spieler, von, von.AddDays(40)); Console.WriteLine($"Urlaub ab {von}: geht={u.Geht} verlorenerLohn={u.VerlorenerLohn}"); }
+    }
+}

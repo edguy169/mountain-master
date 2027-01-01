@@ -284,8 +284,8 @@ K	rechnet	spieler	nachweis	notiz
 614	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 615	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
 616	ja	Rechnet von selbst, zu sehen auf Personen-, Alle-, Zeitungs- und Rückblickseite; Wahl nur bei Vermarktung	Karriere/Ruhm/*.cs; Seiten/Karriere/PersonGeschichte.cs, AlleSeite.cs, ZeitungSeite.cs, EndeSeite.cs; Test --filter Vermarktung	-
-617	halb	kein Wahlbedarf	bekannt aus früherem Bericht (F10)	nur Anzeige
-618	halb	entfällt	bekannt aus früherem Bericht (F21)	
+617	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85 (Tour und Überschreitung gemerkt); laut BERICHT_FIX11 F10 ergänzt	
+618	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85,99-100 (Altersrekorde); laut BERICHT_FIX11 F21 ergänzt	
 619	ja	erfährt News und Profil	früher gelesen und bestätigt	Spielerseite nur gelesen
 620	ja	entfällt	früher gelesen	
 621	ja	News	früher gelesen	
