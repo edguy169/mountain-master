@@ -140,7 +140,14 @@ PlanungSaison.cs|Notiere|frist > HeuteNr|grenze16
 PlanungSaison.cs|Zurueckgelegt||grenze16
 PlanungSaison.cs|Spaeter|p.Verschoben == 0|grenze16
 PlanungSaison.cs|Eigenes||grenze16
-Genehmigungen.cs|Spaetestens||grenze16'''
+Genehmigungen.cs|Spaetestens||grenze16
+LeuteGesundheit.cs|KrankBis|KrankBis > Tag|grenze17
+LeuteGesundheit.cs|Verletze|bis <= K.Heute|grenze17
+LeuteGesundheit.cs|KoerperFuerTour|> 32|grenze17
+GeldJahresfrage.cs|Rat|< 18 or > 65|grenze17
+GeldGeber.cs|NeuesJahr|talente_schluss|grenze17
+GeldEreignisse.cs|MerkeKnapp||grenze17
+GeldEreignisse.cs|BuchWirdKnapp|AddMonths(7)|grenze17'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

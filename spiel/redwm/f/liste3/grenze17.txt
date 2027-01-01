@@ -1,0 +1,28 @@
+stimmt	LeuteGesundheit 26 gesund am Stichtag	krank bis heute-1	soll False	ist False
+stimmt	LeuteGesundheit 26 gesund am Stichtag	krank bis heute+0	soll False	ist False
+stimmt	LeuteGesundheit 26 gesund am Stichtag	krank bis heute+1	soll True	ist True
+stimmt	LeuteGesundheit 37 Verletzung nur in die Zukunft	bis heute	soll True	ist True
+stimmt	LeuteGesundheit 37 Verletzung nur in die Zukunft	bis gestern	soll True	ist True
+stimmt	LeuteGesundheit 37 Verletzung nur in die Zukunft	bis morgen	soll 02/06/1964	ist 02/06/1964
+stimmt	LeuteGesundheit 37 kürzere Verletzung ersetzt keine längere	29 nach 30 Tagen	soll 03/06/1964	ist 03/06/1964
+stimmt	LeuteGesundheit 37 längere ersetzt	31 nach 30 Tagen	soll 03/07/1964	ist 03/07/1964
+stimmt	LeuteGesundheit 106 Alter zählt erst über 32	31 Jahre	soll 0	ist 0
+stimmt	LeuteGesundheit 106 Alter zählt erst über 32	32 Jahre	soll 0	ist 0
+stimmt	LeuteGesundheit 106 Alter zählt erst über 32	33 Jahre	soll 33	ist 33
+info	Person 2, Rat Berufsrat { Beruf = MOUNTAIN_GUIDE, Grund = GeldReichtNicht }
+stimmt	GeldJahresfrage 58 Rat nur von 18 bis 65	17 Jahre	soll False	ist False
+stimmt	GeldJahresfrage 58 Rat nur von 18 bis 65	18 Jahre	soll True	ist True
+stimmt	GeldJahresfrage 58 Rat nur von 18 bis 65	65 Jahre	soll True	ist True
+stimmt	GeldJahresfrage 58 Rat nur von 18 bis 65	66 Jahre	soll False	ist False
+info	Talentverträge 21, Schluss mit 26 Jahren
+stimmt	GeldGeber 350 zu alt für die Talentförderung	25 Jahre	soll True	ist True
+stimmt	GeldGeber 350 zu alt für die Talentförderung	26 Jahre	soll False	ist False
+stimmt	GeldEreignisse 135 Verlag meldet sich ein halbes Jahr vorher	Meldetag -30	soll 02/06/1964	ist 02/06/1964
+stimmt	GeldEreignisse 135 Verlag meldet sich ein halbes Jahr vorher	Meldetag +0	soll 02/06/1964	ist 02/06/1964
+stimmt	GeldEreignisse 135 Verlag meldet sich ein halbes Jahr vorher	Meldetag +1	soll 02/06/1964	ist 02/06/1964
+stimmt	GeldEreignisse 135 Verlag meldet sich ein halbes Jahr vorher	Meldetag +2	soll 02/07/1964	ist 02/07/1964
+stimmt	GeldEreignisse 135 Verlag meldet sich ein halbes Jahr vorher	Meldetag +60	soll 04/05/1964	ist 04/05/1964
+stimmt	GeldEreignisse 140 Frage erst ab sieben Monaten vor der Frist	7 Monate-1 Tage	soll True	ist True
+stimmt	GeldEreignisse 140 Frage erst ab sieben Monaten vor der Frist	7 Monate+0 Tage	soll True	ist True
+stimmt	GeldEreignisse 140 Frage erst ab sieben Monaten vor der Frist	7 Monate+1 Tage	soll False	ist False
+info	stimmt 25, Abweichung 0
