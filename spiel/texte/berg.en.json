@@ -2122,7 +2122,7 @@
   "4": "Today you only look at the mountain. It is much less work that way.",
   "5": "You write a letter, two lines of it. Then you fall asleep over it.",
   "6": "The body gets its day off and does not know at first what to do with it.",
-  "7": "You sit in front of the tent and scrape out the pot. Life can be very simple.",
+  "7": {"mit": ["zelt"], "text": "You sit in front of the tent and scrape out the pot. Life can be very simple."},
   "8": "Nothing happens at all. You could get used to it.",
   "9": {"wetter": ["klar"], "text": "Sun on your face, bare feet, hot tea. You forgive the mountain a good many things."},
   "10": {"wetter": ["regen", "schneefall"], "text": "It patters on the roof all day. You are glad about every drop that hits something other than you."},
@@ -2249,7 +2249,7 @@
  "berg.melden_ja": {
   "1": {"person": "du", "text": "You put yourself forward, and the answer is yes. Now you only have to be able to do it."},
   "2": {"person": "du", "text": "\"All right,\" is the answer. \"Get your things.\" You are already getting them."},
-  "3": {"person": "du", "text": "You asked, and you got it. You walk back to your tent rather slowly, so as not to skip."}
+  "3": {"person": "du", "mit": ["zelt"], "text": "You asked, and you got it. You walk back to your tent rather slowly, so as not to skip."}
  },
  "berg.melden_nein": {
   "1": {"person": "du", "text": "You ask, and the answer is no. There is a reason, and you do not like the reason."},
@@ -2641,7 +2641,7 @@
  },
  "berg.todgeglaubter_zurueck": {
   "1": {"person": "er", "text": "Somebody is coming down the slope. It cannot be. It is {wer}."},
-  "2": {"person": "er", "text": "{wer} is standing in front of the tent, thin, black in the face, and alive."},
+  "2": {"person": "er", "mit": ["zelt"], "text": "{wer} is standing in front of the tent, thin, black in the face, and alive."},
   "3": {"person": "er", "text": "You had already divided up {wer}'s things. Now {wer} is standing there and wants the spoon back."}
  },
  "berg.tot": {
@@ -2928,7 +2928,7 @@
  },
  "berg.vorhersage_schlecht": {
   "1": "The forecast is bad. It is read out twice, and it does not get better.",
-  "2": "Bad weather is on the way, they say. Outside there is not a cloud. That is how it always starts.",
+  "2": {"wetter": ["klar"], "text": "Bad weather is on the way, they say. Outside there is not a cloud. That is how it always starts."},
   "3": "They are talking of storm. You look at the sky, as if it could say something for itself."
  },
  "berg.wird_schlimmer": {

@@ -404,7 +404,7 @@
   "2": {"wer": ["baeren"], "text": "Bear tracks, right over yours from yesterday. The claws are as long as your fingers."},
   "3": {"wer": ["baeren"], "text": "You sing as you walk, so that the bear hears you coming. You are a bad singer, and it works."},
   "4": {"wer": ["baeren"], "text": "A bear sits in the berries and eats. You make a very large circle round its breakfast."},
-  "5": {"wer": ["baeren"], "text": "In the night something breathes on the other side of the cloth. In the morning there is a print in the mud beside your head."},
+  "5": {"wer": ["baeren"], "mit": ["zelt"], "text": "In the night something breathes on the other side of the cloth. In the morning there is a print in the mud beside your head."},
   "6": {"wer": ["baeren"], "text": "The bear stands up on its hind legs to see you better. Then it has seen enough."},
   "7": {"wer": ["baeren"], "text": "You hang the food in a tree. In the morning the bark is in ribbons, and the bag is still swinging."},
   "8": {"wer": ["baeren"], "text": "A bear with two cubs, far off. Far off is just right."},
@@ -473,7 +473,7 @@
   "5": {"person": "er", "wer": ["baeren"], "text": "{wer} runs, and that is the one thing you should not do."},
   "6": {"person": "er", "wer": ["baeren"], "text": "There is a brown shape over {wer}, and you throw stones, pots, everything."},
   "7": {"person": "du", "wer": ["eisbaeren"], "text": "You hear the snow creak behind you, and it is not one of your own."},
-  "8": {"person": "du", "wer": ["eisbaeren"], "text": "The tent wall comes in, and behind the wall there is a bear."},
+  "8": {"person": "du", "wer": ["eisbaeren"], "mit": ["zelt"], "text": "The tent wall comes in, and behind the wall there is a bear."},
   "9": {"person": "du", "wer": ["eisbaeren"], "text": "It is white, it is huge, and it is already here. You had been watching the other side."},
   "10": {"person": "er", "wer": ["eisbaeren"], "text": "The bear came against the wind. {wer} was the last in the row."},
   "11": {"person": "er", "wer": ["eisbaeren"], "text": "{wer} only went out for a moment. Then you hear the scream."},
@@ -609,7 +609,7 @@
   "2": {"gegend": ["wueste"], "text": "A pole has snapped, and there is sand in every zip. The tent still stands if you talk to it nicely."},
   "3": {"gegend": ["wueste"], "text": "A seam has gone, and the sand comes in through it in a fine steady stream, like in an hourglass."},
   "4": {"gegend": ["wueste"], "text": "The wind has pulled out the pegs and torn a corner off with them. You put stones on what is left."},
-  "5": "You sew by lamplight. The needle is good, the thread is good, and the cloth has had enough."
+  "5": {"zeit": ["abend", "nacht"], "text": "You sew by lamplight. The needle is good, the thread is good, and the cloth has had enough."}
  },
  "abenteuer.berg_zelt_kaputt": {
   "1": {"gegend": ["wueste"], "text": "The tent has flown away. You see it once more, on top of a dune, waving."},
@@ -655,7 +655,7 @@
   "8": {"gegend": ["wueste"], "text": "Rain. You put out everything that has a rim."},
   "9": "It rains, and it looks as if it had taken the week off to do so.",
   "10": "It rains sideways. The front of you is wet, and the back of you is waiting its turn.",
-  "11": "A fine rain, hardly anything. By noon it has got through to your skin."
+  "11": {"zeit": ["nachmittag", "abend"], "text": "A fine rain, hardly anything. By noon it has got through to your skin."}
  },
  "abenteuer.berg_sturm_vorbei": {
   "1": {"gegend": ["wueste"], "text": "It is over. You dig out your boots, then the pot, then the rest."},
