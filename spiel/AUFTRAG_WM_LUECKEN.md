@@ -21,3 +21,5 @@ F9 und B1 Rechte, B2 kleineres Ziel, B4 Bedingungen beim Einladen, B5, B6, B8, B
 F31 Abenteuer im World Mode (gehört laut Konzept P46 hinein, wird jetzt angeschlossen) und F10 Firmen an weiteren Bergen.
 
 Berichte `spiel/BERICHT_WM_LUECKEN_<Teil>.md`.
+
+**Teil B freigegeben (02.01.2027, 0:50, Chat S6).** Dazu Frage 5 aus `BERICHT_WM_BEHEBEN_D.md`: Beim Weiterziehen gilt derselbe Vorschlag wie von zuhause. Und die zwei Kleinigkeiten dort: große Zahlen auf Deutsch mit Punkt, Häfen und Flugziele in beiden Sprachen.
