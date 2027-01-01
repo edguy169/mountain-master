@@ -54,7 +54,42 @@ GeldUrlaub.cs|Arbeitet|GesperrtBis > tag|grenze5
 GeldUrlaub.cs|Arbeitet|x.Von <= tag|grenze5
 GeldRechte.cs|DarfVermarkten|AddYears(1)|grenze5
 GeldStiftung.cs|WasSagtDieStiftung|>= Frist(f)|grenze5
-GeldStiftung.cs|Termin|t > ab|grenze5'''
+GeldStiftung.cs|Termin|t > ab|grenze5
+GeldKonto.cs|Zahle|betrag < 0|grenze6
+GeldKonto.cs|Muss|betrag < 0|grenze6
+GeldKonto.cs|Bekomme|betrag < 0|grenze6
+GeldKonto.cs|Buche|g.Stand <= 0 && vorher > 0|grenze7
+GeldKonto.cs|Schulden|g.Stand < 0 && g.SchuldenSeit is null|grenze6
+GeldKonto.cs|Schulden|g.Stand >= 0 && g.SchuldenSeit is not null|grenze6
+GeldKonto.cs|Rechne|g.Summe < 0 && g.Stand >= 0|grenze6
+GeldKonto.cs|Rechne|g.Summe > 0 && g.Stand < 0|grenze6
+GeldKonto.cs|VerbindeKonto|g.SchuldenSeit is null && Kontostand(g) <= 0|grenze8
+GeldKonto.cs|SpielerMonat|b.Tag < K.Heute.AddYears(-2)|grenze8
+GeldHaushalt.cs||k.Seit.AddYears(k.Jahre) <= K.Heute|grenze6
+GeldHaushalt.cs||g.UnterhaltBis <= K.Heute|grenze6
+GeldHaushalt.cs|Wohnkosten|g.Eigen > 0|grenze8
+GeldHaushalt.cs|Einnahmen|g.GesperrtBis > K.Heute|grenze7
+GeldHaushalt.cs|WieErLebt|Einnahmen(wer, g) < Kosten|grenze7
+GeldHaushalt.cs|SpartUnterwegs|< 7|grenze8
+GeldHaushalt.cs|ZeltPunkte|>= 80|grenze7
+GeldHaushalt.cs|MieteWohnung|R.Mindestens|grenze8
+GeldHaushalt.cs|MieteWohnung|g.Eigen > 0|grenze8
+GeldHaushalt.cs|KaufeWohnung|g.RatenSeit is not null|grenze7
+GeldHaushalt.cs|KaufeWohnung|if (kredit > 0) {|grenze7
+GeldHaushalt.cs|Trennen|var k in meine|grenze7
+GeldHaushalt.cs|Trennen|var k in vomPartner|grenze8
+GeldHaushalt.cs|ZwoelfMonateSchulden|R.Kletterpunkte(|grenze7
+GeldHaushalt.cs|ZwoelfMonateSchulden|if (zelt && R.Zahl|grenze7
+GeldHaushalt.cs|ZwoelfMonateSchulden|neu != g.Wohnung && Konto(wer) >=|grenze7
+GeldHaushalt.cs|ZwoelfMonateSchulden|g.Fahrzeug == Fahrzeug.Keins && Konto(wer) >=|grenze7
+GeldHaushalt.cs|ZwoelfMonateSchulden|Konto(wer) > 500|grenze7
+GeldKredit.cs|Banklohn|b.Tag > ab|grenze7
+GeldKredit.cs|BesitzTeil|k.Betrag > 0|grenze8
+GeldKredit.cs|Kreditrahmen|j <= 5|grenze6
+GeldKredit.cs|TrautSichKredit|GeldGrenze|grenze8
+GeldKredit.cs|ZahleRaten|g.RatenOffen > 0 && g.Stand > 0|grenze6
+GeldKredit.cs|KannKaufen|Konto(wer) >= Preis|grenze7
+GeldKredit.cs|RettungenZuletzt|t > ab|grenze6'''
 nach = [z.split('|') for z in N.splitlines()]
 benutzt = collections.Counter()
 out = []

@@ -1,0 +1,49 @@
+stimmt	GeldKonto 62/63/72 Buche+Schulden	Spieler: 100 minus 99	soll 1 False	ist 1 False
+stimmt	GeldKonto 62/63/72 Buche+Schulden	Spieler: 100 minus 100	soll 0 False	ist 0 False
+stimmt	GeldKonto 62/63/72 Buche+Schulden	Spieler: 100 minus 101	soll -1 True	ist -1 True
+stimmt	GeldKonto 62/63/72 Buche+Schulden	Spieler: 0 minus 1	soll -1 True	ist -1 True
+stimmt	GeldKonto 78 Schulden enden	Spieler: -2 plus 1	soll -1 True	ist -1 True
+stimmt	GeldKonto 78 Schulden enden	Spieler: genau auf 0	soll 0 False	ist 0 False
+stimmt	GeldKonto 90 negativer Betrag	Spieler: Zahle -1	soll True	ist True
+stimmt	GeldKonto 90 negativer Betrag	Spieler: Muss -1	soll True	ist True
+stimmt	GeldKonto 90 negativer Betrag	Spieler: Bekomme -1	soll True	ist True
+stimmt	GeldKonto 62/63/72 Buche+Schulden	anderer: 100 minus 99	soll 1 False	ist 1 False
+stimmt	GeldKonto 62/63/72 Buche+Schulden	anderer: 100 minus 100	soll 0 False	ist 0 False
+stimmt	GeldKonto 62/63/72 Buche+Schulden	anderer: 100 minus 101	soll -1 True	ist -1 True
+stimmt	GeldKonto 62/63/72 Buche+Schulden	anderer: 0 minus 1	soll -1 True	ist -1 True
+stimmt	GeldKonto 78 Schulden enden	anderer: -2 plus 1	soll -1 True	ist -1 True
+stimmt	GeldKonto 78 Schulden enden	anderer: genau auf 0	soll 0 False	ist 0 False
+stimmt	GeldKonto 90 negativer Betrag	anderer: Zahle -1	soll True	ist True
+stimmt	GeldKonto 90 negativer Betrag	anderer: Muss -1	soll True	ist True
+stimmt	GeldKonto 90 negativer Betrag	anderer: Bekomme -1	soll True	ist True
+stimmt	GeldKonto Buche 0	Buchungen unverändert	soll 43	ist 43
+stimmt	GeldKonto 52/53 Termin wenn das Konto die Null kreuzt	220 Fälle (sinkend 51, steigend 54) 	soll 0	ist 0
+stimmt	GeldHaushalt 11 Kredit läuft aus	Ende heute-1 Tage	soll 0	ist 0
+stimmt	GeldHaushalt 11 Kredit läuft aus	Ende heute+0 Tage	soll 0	ist 0
+stimmt	GeldHaushalt 11 Kredit läuft aus	Ende heute+1 Tage	soll 1	ist 1
+stimmt	GeldHaushalt 12 Unterhalt läuft aus	bis heute-1 Tage	soll 0	ist 0
+stimmt	GeldHaushalt 12 Unterhalt läuft aus	bis heute+0 Tage	soll 0	ist 0
+stimmt	GeldHaushalt 12 Unterhalt läuft aus	bis heute+1 Tage	soll 2	ist 2
+stimmt	GeldKredit 45 unter 18	17 Jahre und 364 Tage	soll 0	ist 0
+stimmt	GeldKredit 45 unter 18	am 18. Geburtstag	soll True	ist True
+stimmt	GeldKredit 46 lange Laufzeit nur mit Eigentum	ohne Eigentum längste	soll 5	ist 5
+stimmt	GeldKredit 46 lange Laufzeit nur mit Eigentum	mit Eigentum länger als 5	soll True	ist True
+stimmt	GeldKredit NimmKredit Rahmen	1 über 2884	soll False	ist False
+stimmt	GeldKredit NimmKredit Betrag	0	soll False	ist False
+stimmt	GeldKredit NimmKredit Laufzeit	7 Jahre gibt es ohne Eigentum nicht	soll False	ist False
+stimmt	GeldKredit NimmKredit Rahmen	genau der Rahmen	soll True	ist True
+stimmt	GeldKredit ZahleRaten Rate 90	Stand 91: offen/Konto	soll 0 1	ist 0 1
+stimmt	GeldKredit ZahleRaten Rate 90	Stand 90: offen/Konto	soll 0 0	ist 0 0
+stimmt	GeldKredit ZahleRaten Rate 90	Stand 89: offen/Konto	soll 90 89	ist 90 89
+stimmt	GeldKredit ZahleRaten Rate 90	Stand 0: offen/Konto	soll 90 0	ist 90 0
+stimmt	GeldKredit ZahleRaten letzte Rate	10 von 12 bezahlt: Kredit danach noch da	soll 1	ist 1
+stimmt	GeldKredit ZahleRaten letzte Rate	11 von 12 bezahlt: Kredit danach noch da	soll 0	ist 0
+stimmt	GeldKredit 71 Nachzahlen	offen 50, Stand 49: offen/Konto/RatenSeit weg	soll 1 0 False	ist 1 0 False
+stimmt	GeldKredit 71 Nachzahlen	offen 50, Stand 50: offen/Konto/RatenSeit weg	soll 0 0 True	ist 0 0 True
+stimmt	GeldKredit 71 Nachzahlen	offen 50, Stand 51: offen/Konto/RatenSeit weg	soll 0 1 True	ist 0 1 True
+stimmt	GeldKredit 120 Rettungen zählen	vor 5 Jahren-1 Tage	soll 0	ist 0
+stimmt	GeldKredit 120 Rettungen zählen	vor 5 Jahren+0 Tage	soll 0	ist 0
+stimmt	GeldKredit 120 Rettungen zählen	vor 5 Jahren+1 Tage	soll 1	ist 1
+stimmt	GeldKredit SetzeAlpenverein	erster Beitritt im Jahr zahlt	soll True	ist True
+stimmt	GeldKredit SetzeAlpenverein	schon Mitglied	soll 9950	ist 9950
+info	stimmt 48, Abweichung 0

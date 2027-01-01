@@ -1,0 +1,29 @@
+stimmt	GeldKonto 16 Termin blank	Konto 1, schon Schulden nein	soll 0	ist 0
+stimmt	GeldKonto 16 Termin blank	Konto 0, schon Schulden nein	soll 1	ist 1
+stimmt	GeldKonto 16 Termin blank	Konto -1, schon Schulden nein	soll 1	ist 1
+stimmt	GeldKonto 16 Termin blank	Konto 0, schon Schulden ja	soll 0	ist 0
+stimmt	GeldHaushalt 39 Miete oder Instandhaltung	Eigen 0	soll 120	ist 120
+stimmt	GeldHaushalt 39 Miete oder Instandhaltung	Eigen 1	soll 20	ist 20
+info	mit Kindern 162, davon drei oder mehr 26
+stimmt	GeldHaushalt 145 Platz für Kinder	1 Kinder, eine Stufe unter Gross	soll False	ist False
+stimmt	GeldHaushalt 145 Platz für Kinder	1 Kinder, genau Gross	soll True	ist True
+stimmt	GeldHaushalt 149 Eigentum wird beim Mieten verkauft	Eigen danach	soll 0	ist 0
+stimmt	GeldHaushalt 145 kein Zelt mit Kindern	Camping	soll False	ist False
+stimmt	GeldHaushalt 145 Platz für Kinder	4 Kinder, eine Stufe unter Haus	soll False	ist False
+stimmt	GeldHaushalt 145 Platz für Kinder	4 Kinder, genau Haus	soll True	ist True
+stimmt	GeldHaushalt 149 Eigentum wird beim Mieten verkauft	Eigen danach	soll 0	ist 0
+stimmt	GeldHaushalt 145 kein Zelt mit Kindern	Camping	soll False	ist False
+stimmt	GeldHaushalt 145 dieselbe Wohnung, aber gekauft	Klein gekauft, Klein mieten	soll True	ist True
+stimmt	GeldHaushalt 116 Essen unterwegs	6 Tage weg, Alter 29	soll False	ist False
+stimmt	GeldHaushalt 116 Essen unterwegs	7 Tage weg, Alter 29	soll True	ist True
+stimmt	GeldHaushalt 116 Essen unterwegs	60 Tage weg, Alter 29	soll True	ist True
+stimmt	GeldHaushalt 116 Essen unterwegs	60 Tage weg, Alter 17	soll False	ist False
+stimmt	GeldHaushalt 290 Kredit des Partners vorgemerkt	läuft aus heute-1	soll 0	ist 0
+stimmt	GeldHaushalt 290 Kredit des Partners vorgemerkt	läuft aus heute+0	soll 0	ist 0
+stimmt	GeldHaushalt 290 Kredit des Partners vorgemerkt	läuft aus heute+1	soll 1	ist 1
+stimmt	GeldKredit 38 Kredit mit Betrag 0	kein Teilen durch null	soll 0	ist 0
+stimmt	GeldKredit 52 Kredit nur wenn die Grenze es erlaubt	darunter 415, genau 93, darüber 268	soll 0	ist 0
+stimmt	GeldKonto 120 Buchungen zwei Jahre	vor 2 Jahren-1 Tage	soll False	ist False
+stimmt	GeldKonto 120 Buchungen zwei Jahre	vor 2 Jahren+0 Tage	soll True	ist True
+stimmt	GeldKonto 120 Buchungen zwei Jahre	vor 2 Jahren+1 Tage	soll True	ist True
+info	stimmt 27, Abweichung 0

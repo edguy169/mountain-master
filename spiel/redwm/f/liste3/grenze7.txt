@@ -1,0 +1,51 @@
+info	frei 233, ohne Partner 79
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: 100 minus 99	soll 0	ist 0
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: 100 minus 100	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: 100 minus 101	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: 1 minus 1	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: 0 minus 1	soll 0	ist 0
+stimmt	GeldKonto 62/63 Meldung Geld alle	Spieler: -1 minus 1	soll 0	ist 0
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: 100 minus 99	soll 0	ist 0
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: 100 minus 100	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: 100 minus 101	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: 1 minus 1	soll 1	ist 1
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: 0 minus 1	soll 0	ist 0
+stimmt	GeldKonto 62/63 Meldung Geld alle	anderer: -1 minus 1	soll 0	ist 0
+stimmt	GeldKredit SetzeAlpenverein Beitrag je Jahr	zuletzt bezahlt letztes Jahr	soll True	ist True
+stimmt	GeldKredit SetzeAlpenverein Beitrag je Jahr	zuletzt bezahlt dieses Jahr	soll False	ist False
+stimmt	GeldHaushalt 364 Verein ab 500	Konto 499	soll False	ist False
+stimmt	GeldHaushalt 364 Verein ab 500	Konto 500	soll False	ist False
+stimmt	GeldHaushalt 364 Verein ab 500	Konto 501	soll True	ist True
+stimmt	GeldHaushalt 342 erst ab 18	18 Jahre minus 1 Tag	soll False	ist False
+stimmt	GeldHaushalt 342 erst ab 18	18 Jahre genau	soll True	ist True
+stimmt	GeldHaushalt 363 Auto ab dem Dreifachen	Konto 11999 (Preis 4000)	soll False	ist False
+stimmt	GeldHaushalt 363 Auto ab dem Dreifachen	Konto 12000 (Preis 4000)	soll True	ist True
+stimmt	GeldHaushalt 363 Auto nur wenn übrig	übrig 25.83, Auto kostet 25 im Monat	soll True	ist True
+stimmt	GeldHaushalt 363 Auto nur wenn übrig	übrig 24.83, Auto kostet 25 im Monat	soll False	ist False
+stimmt	GeldHaushalt 363 Auto nur wenn übrig	übrig 23.83, Auto kostet 25 im Monat	soll False	ist False
+stimmt	GeldHaushalt 357 Umzug nur mit Geld	Konto -1 (Umzug 0)	soll Camping	ist Camping
+stimmt	GeldHaushalt 357 Umzug nur mit Geld	Konto 0 (Umzug 0)	soll Klein	ist Klein
+stimmt	GeldHaushalt 353 Zelt ab 3 Kletterpunkten	3 Punkte, wenig Geld	soll Camping	ist Camping
+stimmt	GeldHaushalt 353 Zelt ab 3 Kletterpunkten	2 Punkte, wenig Geld	soll Klein	ist Klein
+stimmt	GeldHaushalt 355 mit einem Jahr Geld wieder Miete	Konto 1920, Grenze 1920	soll Camping	ist Camping
+stimmt	GeldHaushalt 355 mit einem Jahr Geld wieder Miete	Konto 1921, Grenze 1920	soll Klein	ist Klein
+stimmt	GeldKredit 101 KannKaufen	Haus: Konto 12199 (Preis 60000, Kredit 48000, Umzug 200)	soll False	ist False
+stimmt	GeldKredit 101 KannKaufen	Haus: Konto 12200 (Preis 60000, Kredit 48000, Umzug 200)	soll True	ist True
+stimmt	GeldHaushalt 172 kein Kredit mit offenen Raten	Raten offen, Kredit 1	soll False	ist False
+stimmt	GeldHaushalt 172 Rate muss in den Lohn passen	Kredit 64148, erlaubt 64147	soll False	ist False
+stimmt	GeldHaushalt 174 Konto mit Kredit	1 zu wenig	soll False	ist False
+stimmt	GeldHaushalt 174 Konto mit Kredit	genau genug, Kredit 48000	soll True 0	ist True 0
+stimmt	GeldHaushalt 149 Eigentum schon da	zweiter Kauf	soll False	ist False
+stimmt	GeldHaushalt 54 gesperrt bis	bis heute-1	soll 1500	ist 1500
+stimmt	GeldHaushalt 54 gesperrt bis	bis heute+0	soll 1500	ist 1500
+stimmt	GeldHaushalt 54 gesperrt bis	bis heute+1	soll 0	ist 0
+stimmt	GeldHaushalt 65 sparsam wenn es nicht reicht	Einnahmen 1500, Kosten 334.17, Rate 1165	soll Normal	ist Normal
+stimmt	GeldHaushalt 65 sparsam wenn es nicht reicht	Einnahmen 1500, Kosten 334.17, Rate 1166	soll Sparsam	ist Sparsam
+stimmt	GeldHaushalt 134 Zelt mit Partner ab Sympathie 80	628 Fälle, davon 76 wo die 80 den Ausschlag gibt	soll 0	ist 0
+stimmt	GeldHaushalt 289 geteilter Kredit vorgemerkt	läuft aus heute-1	soll 0	ist 0
+stimmt	GeldHaushalt 289 geteilter Kredit vorgemerkt	läuft aus heute+0	soll 0	ist 0
+stimmt	GeldHaushalt 289 geteilter Kredit vorgemerkt	läuft aus heute+1	soll 1	ist 1
+stimmt	GeldKredit 19 Lohn der letzten zwölf Monate	Buchung vor 12 Monaten-1 Tage	soll 0	ist 0
+stimmt	GeldKredit 19 Lohn der letzten zwölf Monate	Buchung vor 12 Monaten+0 Tage	soll 0	ist 0
+stimmt	GeldKredit 19 Lohn der letzten zwölf Monate	Buchung vor 12 Monaten+1 Tage	soll 1000	ist 1000
+info	stimmt 49, Abweichung 0
