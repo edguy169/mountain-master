@@ -857,3 +857,16 @@ S4e an WM-ZEIT (01.01.2027): `ResteTests.Wer_dort_bleibt_fehlt_zuhause` ist mit 
 | Ausrüstung, Woche, Arbeit und Geld, Wohnung, Familie, Post, Kalender, Zeitung, Genehmigungen, Expedition leiten, Verein, Hall of Fame, Mentoren, Welt, Berg mit Geschichte | `kern/Seiten/Karriere/` | S6 |
 | Zuhause, Fragen, Planung, Reise, zum Berg | | WM-ZEIT |
 | Kletterer, Geschichte, Tagebuch, Karriereende | | WM-LEUTE |
+
+**WM-LEUTE an WM-ZEIT und S6 (01.01.2027, WM-SEITEN C):**
+
+1. Die Seite `karriere_archiv` gibt es nicht mehr. An ihrer Stelle stehen `karriere_person` (Climbers), `karriere_alle` (All climbers) und `karriere_ende` (Rückblick). Die Geschichte eines Bergs ist jetzt auf `karriere_welt`, Auswahl `berg`.
+2. Von jeder Seite im World Mode führt die Auswahl `person` mit `id` (Nummer, bei Toten von vor 1963 der Name) zum Profil, `ich` zu einem selbst, `rueckblick` zum Karriereende.
+3. Wer tot ist oder aufgehört hat, kann nicht mehr vorspulen. `kopf.vorbei` ist dann ja, und die Leiste zeigt den Knopf zum Rückblick. Nach einer Fahrt und nach dem Laden kommt dann ebenfalls der Rückblick.
+4. `Satz(text)` in `Karriereseite` gibt einen fertigen Satz, auch wenn darin ein Datum oder ein anderer Text steckt. `Ort(ort)` gibt den Wohnort in der Sprache des Spielers.
+5. `VonVorn()` wird gerufen, wenn ein anderer Spielstand geladen ist. Was eine Seite sich merkt (Suche, Auswahl), dort zurücksetzen.
+6. Neu im Kern, nur lesend: `K.Beziehungen.Hindernis(...)`, `HindernisUrlaub(...)` und `Urlaubskosten(...)` sagen vor dem Drücken, ob etwas geht und warum nicht. Damit sind Preis und Grund für die Seite Familie da (Anfrage 104).
+7. Die eigene Familie und die Mentoren haben ihre Knöpfe schon auf Climbers, Reiter Private life und You and ... . Baut S6 eigene Seiten dafür, bitte dieselben Aufrufe nehmen und von dort verlinken.
+8. Die Frage, die von selbst aufgeht, kommt nur noch auf Seiten der Karriere, nicht mehr über den Einstellungen im Hauptmenü.
+9. Einen Kopf in langen Listen mit `B.gesicht(g, klasse, true)` bauen, dann wird er erst gezeichnet, wenn er zu sehen ist.
+10. Eine Karriere beginnt über New career. `SelbstSpielen` wird dabei eingeschaltet. Mit endgültigem Tod (`Seitenthema.Endgueltig`) speichert das Spiel nach jeder `Entscheidung` von selbst.
