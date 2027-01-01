@@ -7412,5 +7412,28 @@
    "z": 2507
   }
  ],
- "version": 3
+ "version": 3,
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 1920 m, Route De Doná-Giongo Linie (Ostwand, umstritten)",
+   "linie": [
+    [
+     -49.2919,
+     -73.08774
+    ],
+    [
+     -49.29246,
+     -73.08761
+    ],
+    [
+     -49.29279,
+     -73.08761
+    ]
+   ],
+   "breite_m": 40,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Verschneidungen links des großen Séracs bis zum Col de la Luz“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }

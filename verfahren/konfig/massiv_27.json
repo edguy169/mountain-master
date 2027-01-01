@@ -968,5 +968,28 @@
    47233.8,
    44757.8
   ]
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3660 m, Route Serac (linker Teil der Nordwand)",
+   "linie": [
+    [
+     46.49296,
+     10.54989
+    ],
+    [
+     46.49328,
+     10.54924
+    ],
+    [
+     46.49317,
+     10.54793
+    ]
+   ],
+   "breite_m": 30,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Eisseillängen direkt neben den Seracs (WI4)“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

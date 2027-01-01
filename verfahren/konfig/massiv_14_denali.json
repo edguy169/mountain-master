@@ -473,5 +473,57 @@
   "- **Steinschlag.** Die Angabe aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände (Nachtrag vom 24.12.2026).",
   "- **Hütten.** Es gibt keine bewirtschafteten Hütten in der Karte. Lager stehen auf der Höhe, die der Bericht nennt.",
   "- **Gestein.** Nach den Berichten und der bekannten Gliederung geschätzt, nicht aus einer geologischen Karte."
+ ],
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3620 m, Route North Buttress, Moonflower Buttress (Bibler und Klewin, 1983)",
+   "linie": [
+    [
+     62.96122,
+     -151.09264
+    ],
+    [
+     62.96128,
+     -151.09143
+    ],
+    [
+     62.96135,
+     -151.09025
+    ],
+    [
+     62.96137,
+     -151.08894
+    ]
+   ],
+   "breite_m": 45,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Randkluft und Eis- und Firnhang zum ersten Eisband, Lawinen und Eisschlag“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  },
+  {
+   "name": "Serac auf rund 3470 m, Route Southeast Spur (Südostsporn, 1978)",
+   "linie": [
+    [
+     62.96594,
+     -150.89633
+    ],
+    [
+     62.96578,
+     -150.89525
+    ],
+    [
+     62.96582,
+     -150.89368
+    ],
+    [
+     62.96571,
+     -150.89248
+    ]
+   ],
+   "breite_m": 140,
+   "ha": 3,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Hängender Gletscher und Schneefeld bis 11.000 Fuß, Eisklippe, Wächte zum Südgrat“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
  ]
 }

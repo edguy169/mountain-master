@@ -1226,5 +1226,24 @@
  "leichteste_frei_netz": {
   "e02a057": 3
  },
- "stein_nur_beschrieben": true
+ "stein_nur_beschrieben": true,
+ "eisbrueche": [
+  {
+   "name": "Serac auf rund 3380 m, Route Ostwand, Frassy und Jeantet",
+   "linie": [
+    [
+     45.52588,
+     7.2836
+    ],
+    [
+     45.52587,
+     7.28232
+    ]
+   ],
+   "breite_m": 30,
+   "ha": 20,
+   "geschaetzt": true,
+   "grund": "Die Recherche nennt ihn („Gletscher unter den Séracs hinauf zur oberen Ebene“), die Rechnung findet ihn nicht. Lage nach dem Gelände, geschätzt, KARTEN-S 8"
+  }
+ ]
 }
