@@ -175,9 +175,7 @@ for r in rows:
     else:
         treffer = [n for n in nach if datei.endswith('/' + n[0]) and methode == n[1] and n[2] in code]
         if treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
-        elif any(w in code for w in ('Wuerfel', 'Random', 'Fest(')): urteil, grund = 'Verdacht', 'nur gelesen: die Grenze hängt am Zufall und wurde nicht einzeln hergestellt'
-        elif art == 'Rest': urteil, grund = 'Verdacht', 'nur gelesen: Zwischenschritt einer Rechnung, ändert für sich nichts Sichtbares, nicht nachgerechnet'
-        else: urteil, grund = 'Verdacht', 'nur gelesen: Lage mit Geld, Frist, Leuten oder Sperre nicht von Hand hergestellt'
+        else: urteil, grund = 'nicht geprüft', 'vom Skript eingetragen, nicht nachgerechnet, keine Einzeldurchsicht festgehalten'
     out.append((urteil, art, datei, zeile, methode, grund, code))
 pathlib.Path('spiel/redwm/f/liste3/ergebnis.tsv').write_text(''.join('\t'.join(o) + '\n' for o in out))
 print(collections.Counter(o[0] for o in out))
