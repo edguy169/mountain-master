@@ -8,6 +8,30 @@ public static class Zaehl
     public static Func<double[]> Bestand;
     public static Func<string> Wo;
     public static object Kern;
+    static Zaehl()
+    {
+        var aus = Environment.GetEnvironmentVariable("BIL_AUS"); if (aus is null) return;
+        Bestand = () => Kern is Spielkern k ? k.RedBestand() : null;
+        AppDomain.CurrentDomain.ProcessExit += (_, _) => Schreibe(aus);
+        _uhr = new System.Threading.Timer(_ => Schreibe(aus), null, 30000, 30000);
+    }
+    private static System.Threading.Timer _uhr;
+    public static void Schreibe(string aus)
+    {
+        try
+        {
+            lock (Methoden)
+            {
+                using var o = new System.IO.StreamWriter(aus); var c = System.Globalization.CultureInfo.InvariantCulture;
+                foreach (var (n, m) in Methoden)
+                {
+                    o.WriteLine($"M\t{n}\t{m.Aufrufe}");
+                    for (int i = 0; i < Sorten; i++) if (m.Anders[i] > 0) o.WriteLine(string.Join('\t', "S", n, Spielkern.RedSorten[i], m.Anders[i], m.Summe[i].ToString("F2", c), m.Kleinste[i].ToString("F3", c), m.Groesste[i].ToString("F3", c)));
+                }
+            }
+        }
+        catch (Exception) { }
+    }
     public static void Leere() => _stapel.Clear();
     public const int Sorten = 16;
     public sealed class Methode { public long Aufrufe; public long[] Anders = new long[Sorten]; public double[] Summe = new double[Sorten], Kleinste = new double[Sorten], Groesste = new double[Sorten]; public string[] Beispiel = new string[Sorten * 2]; }

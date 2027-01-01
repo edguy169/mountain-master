@@ -23,6 +23,9 @@ switch (args.Length > 0 ? args[0] : "")
     case "bericht": Repro.Berichtfrei(int.Parse(args[1]), int.Parse(args[2])); return 0;
     case "zelte": Zelte.Lauf(int.Parse(args[1])); return 0;
     case "knapp": Knapp.Lauf(int.Parse(args[1])); return 0;
+    case "stoss": Stoss.Lauf(args[1], int.Parse(args[2]), int.Parse(args[3]), args[4]); return 0;
+    case "totplan": TotPlan.Lauf(int.Parse(args[1])); return 0;
+    case "totplan2": TotPlan2.Lauf(int.Parse(args[1]), args[2]); return 0;
     case "medizin": Medizin.Lauf(int.Parse(args[1])); return 0;
     case "notlade": Notlade.Lauf(int.Parse(args[1])); return 0;
     case "trennen": Nachpruefen.Trennen(int.Parse(args[1])); return 0;
