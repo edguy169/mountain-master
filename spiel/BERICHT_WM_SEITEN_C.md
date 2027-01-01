@@ -33,6 +33,10 @@ Alle sechs Punkte sind gebaut. Jede Seite ist über die echten Knöpfe bedient, 
 
 Feste Prüfungen: `LeuteseitenTests` (9), `KarriereseitenTests` (3). Ansehen ändert nichts, bei anderen steht nie eine Zahl, jeder Grund stimmt mit dem überein, was beim Drücken geschieht, Laden erhält alles. Mit 1.000 Leuten steht jede Seite in höchstens 0,2 Sekunden. Bedienung im Fenster: `probe_wm_leute.py`.
 
+Nicht im Fenster geklickt, sondern nur im Rechenkern geprüft: der Übergang aus der Kindheit in die Welt (über Start at 18). Die Zeilen auf dem Bild zu What happened after sind Beispiele, ein echter Tod am Berg mit dieser Seite danach ist noch nicht im Fenster durchgespielt.
+
+Rot, aber nicht von diesem Teil: `SeitenTests.Tausende_zufaellige_Klicks` (die Teamseite der einzelnen Tour braucht länger als 0,2 Sekunden, auf dem Stand davor genauso), `KindheitSeitenTests.Dasselbe_Gesicht` (Prüfung passt nicht mehr zu den neuen Porträtfarben, S6) und `AbenteuertexteTests.In_jeder_Gegend` (fehlende Sätze, schon länger bekannt).
+
 ## Bilder
 
 **Climbers, du selbst.** Können mit Balken und Zahlen, Charakter, Gesundheit, beste Touren.
