@@ -173,9 +173,13 @@ for teil in '''Privatleben.cs|grenze21|137 170 212 223 400 412 414 434 439 518 5
 Privatleben.cs|grenze22|229 230 306 325 495 511 548 614 622 678 707
 PlanungSaison.cs|grenze23|38 40 63 72 77 85
 PlanungSaison.cs|grenze24|98 99 120 148 161 194 210 235 245 253 254 269 308 322 346 348
-PlanungSaison.cs|grenze25|122 283 284'''.splitlines():
+PlanungSaison.cs|grenze25|122 283 284
+PlanungMitkommen.cs|grenze26|47 101 103 137 144 153 154 165 172
+PlanungMitkommen.cs|grenze27|27 107 111 112 115 142'''.splitlines():
     d, probe, nr = teil.split('|')
     for n in nr.split(): Z[(d, n)] = probe
+# Zeilen mit Fund
+F = {('PlanungMitkommen.cs', '26'): 'Fund 19, Probe grenze26b'}
 benutzt = collections.Counter()
 out = []
 for r in rows:
@@ -184,7 +188,9 @@ for r in rows:
     else:
         treffer = [n for n in nach if datei.endswith('/' + n[0]) and methode == n[1] and n[2] in code]
         z = next((v for (d, n), v in Z.items() if datei.endswith('/' + d) and n == zeile), None)
-        if z: urteil, grund = 'stimmt', 'Probe ' + z
+        f = next((v for (d, n), v in F.items() if datei.endswith('/' + d) and n == zeile), None)
+        if f: urteil, grund = 'Fund', f
+        elif z: urteil, grund = 'stimmt', 'Probe ' + z
         elif treffer: urteil, grund = 'stimmt', 'Probe ' + treffer[0][3]; benutzt[(treffer[0][0], treffer[0][1], treffer[0][2])] += 1
         else: urteil, grund = 'nicht geprüft', 'vom Skript eingetragen, nicht nachgerechnet, keine Einzeldurchsicht festgehalten'
     out.append((urteil, art, datei, zeile, methode, grund, code))

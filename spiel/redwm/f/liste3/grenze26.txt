@@ -1,0 +1,70 @@
+    0 Error(s)
+info	Zusage von 19 an 7
+stimmt	PlanungMitkommen 26 krank bis zur Abreise ist in Ordnung	krank bis Abreise-1, kann jetzt klettern False	soll False	ist False
+stimmt	PlanungMitkommen 26 krank bis zur Abreise ist in Ordnung	krank bis Abreise+0, kann jetzt klettern False	soll False	ist False
+stimmt	PlanungMitkommen 26 krank bis zur Abreise ist in Ordnung	krank bis Abreise+1, kann jetzt klettern False	soll True	ist True
+stimmt	PlanungMitkommen 26 in Rente keine Lust	Aktiv, gesund	soll Keiner	ist Keiner
+stimmt	PlanungMitkommen 26 in Rente keine Lust	Halbrente, gesund	soll Keiner	ist Keiner
+ABWEICHUNG	PlanungMitkommen 26 in Rente keine Lust	Rente, gesund	soll KeineLust	ist Verletzt
+stimmt	PlanungMitkommen 27 ohne Vertrauen nicht	Vertrauen 0 bei Schwelle 40	soll True	ist True
+stimmt	PlanungMitkommen 27 ohne Vertrauen nicht	Vertrauen 39.99 bei Schwelle 40	soll True	ist True
+stimmt	PlanungMitkommen 27 ohne Vertrauen nicht	Vertrauen 40 bei Schwelle 40	soll False	ist False
+stimmt	PlanungMitkommen 27 ohne Vertrauen nicht	Vertrauen 40.01 bei Schwelle 40	soll False	ist False
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	beginnt einen Tag vor der Rückkehr	soll 1	ist 1
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	beginnt am Rückkehrtag	soll 0	ist 0
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	beginnt danach	soll 0	ist 0
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	endet davor	soll 0	ist 0
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	endet am Abreisetag	soll 0	ist 0
+stimmt	PlanungMitkommen 47 Überschneidung mit dem Alten	endet einen Tag danach	soll 1	ist 1
+stimmt	PlanungMitkommen 47 Laufendes sagt keiner ab	Fahrt läuft	soll -1	ist -1
+info	Höchstens 14, Kandidaten 14, Fahrtensoll 2
+stimmt	PlanungMitkommen 101 nur so viele werden gefragt	Zusagender an Stelle 9 von höchstens 14	soll True	ist True
+stimmt	PlanungMitkommen 101 nur so viele werden gefragt	Zusagender an Stelle 10 von höchstens 14	soll True	ist True
+stimmt	PlanungMitkommen 101 nur so viele werden gefragt	Zusagender an Stelle 11 von höchstens 14	soll True	ist True
+stimmt	PlanungMitkommen 101 nie mehr als das Soll	120 Teams, 120 genau voll	soll 0	ist 0
+stimmt	PlanungMitkommen 111 nie unter der Mindestzahl	120 Teams	soll 0	ist 0
+stimmt	PlanungMitkommen 112 einer muss es können	120 Teams	soll 0	ist 0
+stimmt	PlanungMitkommen 107 bessere Angebote nur bei Expeditionen	120 Teams	soll 0	ist 0
+stimmt	PlanungMitkommen 103 für eine Tour fragt man keinen Verplanten	Vorhaben Tour, nicht gefragt	soll False	ist False
+stimmt	PlanungMitkommen 103 für eine Tour fragt man keinen Verplanten	Vorhaben Projekt, gefragt	soll True	ist True
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Tour, 2 Leute, Mindestzahl 2	soll verschoben, er bleibt	ist verschoben, er bleibt
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Tour, 3 Leute, Mindestzahl 2	soll ohne ihn	ist ohne ihn
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Tour, 4 Leute, Mindestzahl 2	soll ohne ihn	ist ohne ihn
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Expedition, 3 Leute, Mindestzahl 3	soll verschoben, er bleibt	ist verschoben, er bleibt
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Expedition, 4 Leute, Mindestzahl 3	soll ohne ihn	ist ohne ihn
+stimmt	PlanungMitkommen 144 zu wenige: verschieben, sonst ohne ihn	Expedition, 5 Leute, Mindestzahl 3	soll ohne ihn	ist ohne ihn
+info	153 Expedition mit 1: nein
+info	153 Expedition mit 2: nein
+stimmt	PlanungMitkommen 153 genug Leute fahren	Expedition mit 3	soll 433	ist 433
+stimmt	PlanungMitkommen 153 genug Leute fahren	Expedition mit 4	soll 438	ist 438
+stimmt	PlanungMitkommen 153 genug Leute fahren	Tour mit 2	soll 472	ist 472
+stimmt	PlanungMitkommen 153 genug Leute fahren	Tour mit 3	soll 477	ist 477
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 59 Tagen, Frist 60	soll 632	ist 632
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 60 Tagen, Frist 60	soll 632	ist 632
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 61 Tagen, Frist 60	soll 	ist 
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 59 Tagen, Frist 60	soll 659	ist 659
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 60 Tagen, Frist 60	soll 659	ist 659
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 61 Tagen, Frist 60	soll 	ist 
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 59 Tagen, Frist 60	soll 685	ist 685
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 60 Tagen, Frist 60	soll 685	ist 685
+stimmt	PlanungMitkommen 154 ab der Frist ist Geld schon weg	Abreise in 61 Tagen, Frist 60	soll 	ist 
+info	154 Fälle mit Unterschied: 3
+stimmt	PlanungMitkommen 137 Streit um Rechte nur bei Expeditionen ab drei	Tour mit 3, 24 Fahrten	soll 0	ist 0
+stimmt	PlanungMitkommen 137 Streit um Rechte nur bei Expeditionen ab drei	Expedition mit 2, 25 Fahrten	soll 0	ist 0
+stimmt	PlanungMitkommen 137 Streit um Rechte nur bei Expeditionen ab drei	Expedition mit 3, 25 Fahrten, 4 sprangen ab	soll True	ist True
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 7, Konto -1	soll True	ist True
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 7, Konto 0	soll False	ist False
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 7, Konto 1	soll False	ist False
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 8, Konto -1	soll True	ist True
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 8, Konto 0	soll False	ist False
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 8, Konto 1	soll False	ist False
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 19, Konto -1	soll True	ist True
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 19, Konto 0	soll False	ist False
+stimmt	PlanungMitkommen 165 Gefahr nur, wer Schulden hat	Person 19, Konto 1	soll False	ist False
+info	165 Fälle: 3
+stimmt	PlanungMitkommen 172 höchstens zwölf im Team	schon 11 Leute, Sympathie 50	soll True	ist True
+stimmt	PlanungMitkommen 172 oder er mag ihn genug	Sympathie 49.99 bei Schwelle 50	soll False	ist False
+stimmt	PlanungMitkommen 172 oder er mag ihn genug	Sympathie 50 bei Schwelle 50	soll True	ist True
+stimmt	PlanungMitkommen 172 oder er mag ihn genug	Sympathie 50.01 bei Schwelle 50	soll True	ist True
+stimmt	PlanungMitkommen 172 höchstens zwölf im Team	schon 12 Leute, Sympathie 50	soll False	ist False
+info	stimmt 61, Abweichung 1

@@ -1,0 +1,55 @@
+    0 Error(s)
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA ab 01/10/1985, nicht mutig	soll Kriegsgebiet	ist Kriegsgebiet
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA ab 01/10/1985, mutig	soll False	ist False
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE ab 01/10/1985, nicht mutig	soll Kriegsgebiet	ist Kriegsgebiet
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE ab 01/10/1985, mutig	soll False	ist False
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA ab 01/10/1985, nicht mutig	soll Kriegsgebiet	ist Kriegsgebiet
+stimmt	PlanungMitkommen 27 Kriegsgebiet nur für Mutige	OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA ab 01/10/1985, mutig	soll False	ist False
+info	Kriegsfälle 3
+stimmt	PlanungMitkommen 27 Winter zählt am sechsten Tag	Person 109, sechster Tag ist Winteranfang-1	soll False	ist False
+info	27 Person 109: Antwort stattdessen DarfNicht
+info	27 Person 109: Antwort stattdessen DarfNicht
+stimmt	PlanungMitkommen 27 Winter zählt am sechsten Tag	Person 218, sechster Tag ist Winteranfang-1	soll False	ist False
+info	27 Person 218: Antwort stattdessen DarfNicht
+info	27 Person 218: Antwort stattdessen DarfNicht
+stimmt	PlanungMitkommen 27 Winter zählt am sechsten Tag	Person 242, sechster Tag ist Winteranfang-1	soll False	ist False
+info	27 Person 242: Antwort stattdessen DarfNicht
+info	27 Person 242: Antwort stattdessen DarfNicht
+info	Winterfälle 3
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS (5642 m, Tour), Team 1 von mindestens 2	soll False	ist False
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS (5642 m, Tour), Team 2 von mindestens 2	soll True	ist True
+info	111 OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS: Teamgrößen gesehen 1,2
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III (7555 m, Expedition), Team 2 von mindestens 4	soll False	ist False
+info	111 OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III: Teamgrößen gesehen 1,2
+info	111 OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV: Teamgrößen gesehen 1
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI (6441 m, Expedition), Team 1 von mindestens 3	soll False	ist False
+info	111 OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI: Teamgrößen gesehen 1
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI (6190 m, Expedition), Team 1 von mindestens 3	soll False	ist False
+stimmt	PlanungMitkommen 111 unter der Mindestzahl keine Fahrt	OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI (6190 m, Expedition), Team 2 von mindestens 3	soll False	ist False
+info	111 OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI: Teamgrößen gesehen 1,2
+info	111 Ziele geprüft 5, Expeditionen unter 7000 2, darüber 2
+stimmt	PlanungMitkommen 112 einer im Team muss es schaffen	bester Spielraum 4.5, Schwelle 4.499	soll True	ist True
+stimmt	PlanungMitkommen 112 einer im Team muss es schaffen	bester Spielraum 4.5, Schwelle 4.5	soll True	ist True
+stimmt	PlanungMitkommen 112 einer im Team muss es schaffen	bester Spielraum 4.5, Schwelle 4.501	soll False	ist False
+info	107 OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF: 8 Leute ohne Geld, Antworten der Reihe nach nein KeinGeld; nein KeinGeld; nein KeinGeld; ja; ja; nein KeinGeld; nein KeinGeld; Grenze für den Test 7
+stimmt	PlanungMitkommen 107 umsonst erst, wenn schon viele abgesagt haben	1. Gefragter bei Grenze 7	soll False	ist False
+stimmt	PlanungMitkommen 107 umsonst erst, wenn schon viele abgesagt haben	3. Gefragter bei Grenze 7	soll False	ist False
+stimmt	PlanungMitkommen 107 umsonst erst, wenn schon viele abgesagt haben	4. Gefragter bei Grenze 7	soll True	ist True
+stimmt	PlanungMitkommen 107 umsonst erst, wenn schon viele abgesagt haben	5. Gefragter bei Grenze 7	soll True	ist True
+info	107 größte Zahl passender Leute 8; Antworten DarfNicht/False 32325, KeineLust/False 26649, Keiner/True 26562, ZuLeicht/False 4294, KeineZeit/False 3857, ZuSchwer/False 2652
+info	115 Spieler aus AUSTRIAN, darf zu 639 Zielen
+info	115 Antworten des Spielers Keiner 226, ZuSchwer 9, KeineLust 20, KeinGeld 44, ZuLeicht 1
+info	115 Ziel OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES
+info	Spieler 1 gut genug True
+info	115 in 40 Tagen: Fahrt keine
+info	115 in 2 Tagen: Fahrt Geplant
+stimmt	PlanungMitkommen 115 der Spieler wird nur gefragt, wenn noch Zeit ist	Abreise in 2 Tagen	soll True	ist True
+info	115 in 1 Tagen: Fahrt Geplant
+stimmt	PlanungMitkommen 115 der Spieler wird nur gefragt, wenn noch Zeit ist	Abreise in 1 Tagen	soll False	ist False
+info	111 Spieler würde sagen True Keiner
+stimmt	PlanungMitkommen 111 nur der Spieler: er wird gefragt	Team sonst nur der Leiter	soll True	ist True
+info	111 Fragen an den Zweiten: 0 vorher, 1 nachher
+stimmt	PlanungMitkommen 142 nachgerückt wird nur, wer früh genug dran ist	Ersatz an Stelle 13, Grenze 12	soll False	ist False
+stimmt	PlanungMitkommen 142 nachgerückt wird nur, wer früh genug dran ist	Ersatz an Stelle 13, Grenze 13	soll True	ist True
+stimmt	PlanungMitkommen 142 nachgerückt wird nur, wer früh genug dran ist	Ersatz an Stelle 13, Grenze 14	soll True	ist True
+info	stimmt 28, Abweichung 0
