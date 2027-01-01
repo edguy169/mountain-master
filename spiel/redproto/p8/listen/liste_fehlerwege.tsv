@@ -1,0 +1,80 @@
+nr	stelle	ergebnis
+1	spiel/fenster/Hauptfenster.cs:57	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+2	spiel/fenster/Hauptfenster.cs:114	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+3	spiel/fenster/Hauptfenster.cs:120	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+4	spiel/fenster/Hauptfenster.cs:133	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+5	spiel/fenster/Hauptfenster.cs:138	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+6	spiel/fenster/Hauptfenster.cs:141	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+7	spiel/fenster/Hauptfenster.cs:151	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+8	spiel/fenster/Hauptfenster.cs:181	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+9	spiel/fenster/Program.cs:23	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+10	spiel/fenster/Protokoll.cs:70	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+11	spiel/kern/Abenteuer/Abenteuerkarte.cs:113	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+12	spiel/kern/Abenteuer/Abenteuerkarte.cs:119	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+13	spiel/kern/Abenteuer/SpielkernAbenteuer.cs:118	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+14	spiel/kern/Bergtexte.cs:203	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+15	spiel/kern/Bergtexte.cs:213	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+16	spiel/kern/Bewegung/SpielkernBewegung.cs:51	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+17	spiel/kern/Bruecke.cs:94	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+18	spiel/kern/Bruecke.cs:109	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+19	spiel/kern/Bruecke.cs:113	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+20	spiel/kern/Daten/Dateiserver.cs:36	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+21	spiel/kern/Daten/Dateiserver.cs:55	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+22	spiel/kern/Daten/Dateiserver.cs:62	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+23	spiel/kern/Daten/DatenLader.cs:52	stimmt (notfall.json halb)
+24	spiel/kern/Daten/DatenLader.cs:53	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+25	spiel/kern/Daten/DatenLader.cs:86	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+26	spiel/kern/Daten/DatenLader.cs:91	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+27	spiel/kern/Daten/Massiv.cs:156	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+28	spiel/kern/Daten/Massiv.cs:315	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+29	spiel/kern/Daten/Massiv.cs:434	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+30	spiel/kern/Daten/Massiv.cs:456	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+31	spiel/kern/Daten/Massiv.cs:467	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+32	spiel/kern/Daten/Massiv.cs:483	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+33	spiel/kern/Einstellungen.cs:42	stimmt (einstellungen.json halb)
+34	spiel/kern/Einstellungen.cs:47	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+35	spiel/kern/Einstellungen.cs:66	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+36	spiel/kern/Entscheiden/SpielkernEntscheiden.cs:126	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+37	spiel/kern/Kletterer/Kartei.cs:97	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+38	spiel/kern/Kletterer/NeuerKletterer.cs:230	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+39	spiel/kern/Koerper/SpielkernKoerper.cs:91	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+40	spiel/kern/Lager/SpielkernLager.cs:58	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+41	spiel/kern/Leiten/SpielkernExpedition.cs:28	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+42	spiel/kern/Leiten/SpielkernExpedition.cs:155	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+43	spiel/kern/Leiten/SpielkernLeiten.cs:323	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+44	spiel/kern/Linien/SpielkernLinien.cs:63	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+45	spiel/kern/Notfall/SpielkernNotfall.cs:88	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+46	spiel/kern/Seiten/Kopfspeicher.cs:30	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+47	spiel/kern/Seiten/Kopfspeicher.cs:60	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+48	spiel/kern/Seiten/SeitenHilfe.cs:82	Verdacht: faengt jeden Fehler ohne Eintrag ins Protokoll
+49	spiel/kern/Seiten/SeitenHilfe.cs:107	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+50	spiel/kern/Seiten/Spiel/Reiseziele.cs:60	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+51	spiel/kern/Seiten/Spiel/Reiseziele.cs:67	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+52	spiel/kern/Seiten/Spiel/Spielwerte.cs:119	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+53	spiel/kern/Seiten/Spiel/SpielwerteAbenteuer.cs:77	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+54	spiel/kern/Seiten/SpielkernSeiten.cs:30	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+55	spiel/kern/Seiten/SpielkernSeiten.cs:44	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+56	spiel/kern/Seiten/SpielkernSeiten.cs:103	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+57	spiel/kern/Seiten/SpielkernSeiten.cs:120	stimmt (Spielstand kaputt)
+58	spiel/kern/Spielkern.cs:157	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+59	spiel/kern/Spielstand/SpielkernStaende.cs:48	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+60	spiel/kern/Spielstand/SpielkernStaende.cs:60	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+61	spiel/kern/Spielstand/SpielkernStaende.cs:81	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+62	spiel/kern/Spielstand/SpielkernStaende.cs:89	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+63	spiel/kern/Spielstand/SpielstandDatei.cs:77	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+64	spiel/kern/Spielstand/SpielstandDatei.cs:85	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+65	spiel/kern/Spielstand/SpielstandDatei.cs:86	stimmt (Spielstand halb und leer)
+66	spiel/kern/Spielstand/SpielstandDatei.cs:104	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+67	spiel/kern/Spielstand/SpielstandDatei.cs:112	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+68	spiel/kern/Spielstand/SpielstandDatei.cs:147	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+69	spiel/kern/Spielstand/SpielstandDatei.cs:181	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+70	spiel/kern/Szenen/SpielkernSzenen.cs:51	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+71	spiel/kern/Teams/SpielkernTeams.cs:239	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+72	spiel/kern/Texte.cs:114	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+73	spiel/kern/Texte.cs:133	stimmt (en.json halb)
+74	spiel/kern/Welt/SpielkernWelt.cs:31	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+75	spiel/oberflaeche/berg3d.js:32	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+76	spiel/oberflaeche/berg3d.js:101	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+77	spiel/oberflaeche/bruecke.js:26	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+78	spiel/oberflaeche/kopfzeichner.js:36	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos
+79	spiel/oberflaeche/kopfzeichner.js:50	nur gelesen, Spieler oder Protokoll erfaehrt es oder der Ersatz ist harmlos

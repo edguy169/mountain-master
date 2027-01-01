@@ -1,0 +1,59 @@
+schluessel	quelle	ergebnis
+expedition.grund_geht	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_nicht_unten	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_zu_hoch	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_keine_kraft	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_krank	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_nichts_angeschlagen	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_niemand_krank	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_schlechte_sicht	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_schon_geredet	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_kein_streit	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_niemand_da	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_sturm	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_unterwegs	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.grund_nichts_neues	Lagergrund	stimmt (wird ueber eine Liste im Programm abgerufen)
+expedition.marsch_gehen	Marschtag	Fund P8-17
+expedition.marsch_ruhen	Marschtag	Fund P8-17
+expedition.marsch_zwei_etappen	Marschtag	Fund P8-17
+expedition.marsch_streik	Marschereignis	Fund P8-17
+expedition.marsch_weg_kaputt	Marschereignis	Fund P8-17
+expedition.marsch_sturm_am_pass	Marschereignis	Fund P8-17
+expedition.marsch_krank	Marschereignis	Fund P8-17
+expedition.marsch_kopfweh	Marschereignis	Fund P8-17
+expedition.marsch_last_weg	Marschereignis	Fund P8-17
+expedition.marsch_bleibt_zurueck	Marschereignis	Fund P8-17
+expedition.marsch_wieder_da	Marschereignis	Fund P8-17
+expedition.marsch_zum_arzt	Marschereignis	Fund P8-17
+expedition.marsch_verunglueckt	Marschereignis	Fund P8-17
+expedition.marsch_gestorben	Marschereignis	Fund P8-17
+expedition.marsch_essen_aus	Marschereignis	Fund P8-17
+expedition.marsch_angekommen	Marschereignis	Fund P8-17
+expedition.marsch_auf_tier	Marschereignis	Fund P8-17
+expedition.wahl_mehr_zahlen	Marschwahl	Fund P8-17
+expedition.wahl_verhandeln	Marschwahl	Fund P8-17
+expedition.wahl_warten	Marschwahl	Fund P8-17
+expedition.wahl_umweg	Marschwahl	Fund P8-17
+expedition.wahl_hinueber	Marschwahl	Fund P8-17
+expedition.wahl_weitergehen	Marschwahl	Fund P8-17
+expedition.wahl_ohne_last	Marschwahl	Fund P8-17
+expedition.wahl_alle_pause	Marschwahl	Fund P8-17
+expedition.wahl_zurueckbleiben	Marschwahl	Fund P8-17
+expedition.wahl_zum_arzt	Marschwahl	Fund P8-17
+notfall.ziel_lage	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_trupp	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_ausruestung	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_hinkommen	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_finden	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_versorgen	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_hinunterbringen	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_hubschrauber	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_warten	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_selbst	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.ziel_herausholen	Einsatzschritt	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.liegt_lawine	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.liegt_spalte	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.liegt_absturz	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.kurz_lawine	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.kurz_spalte	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
+notfall.kurz_absturz	Unglueckart	stimmt (wird ueber eine Liste im Programm abgerufen)
