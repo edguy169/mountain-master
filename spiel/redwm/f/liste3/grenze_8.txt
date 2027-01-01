@@ -1,0 +1,38 @@
+stimmt	Zahle	501 von 500	soll False	ist False
+stimmt	Zahle	500 von 500 (das Letzte)	soll True 0	ist True 0
+stimmt	Zahle	1 von 0	soll False	ist False
+stimmt	Zahle	0 von 0	soll True	ist True
+stimmt	Zahle	0 bei Schulden	soll True	ist True
+stimmt	MieteWohnung	Konto 1 unter 200	soll False	ist False
+stimmt	MieteWohnung	Konto genau	soll True 0	ist True 0
+stimmt	MieteWohnung	dieselbe noch einmal	soll False	ist False
+stimmt	KaufeWohnung	ohne Kredit, 1 unter 72240	soll False	ist False
+stimmt	KaufeWohnung	Kredit -1	soll False	ist False
+stimmt	KaufeWohnung	Kredit über dem Höchstsatz	soll False	ist False
+stimmt	KaufeWohnung	genau genug	soll True 0	ist True 0
+stimmt	FahrtZusammenWeg	0 Tage	soll False	ist False
+stimmt	FahrtZusammenWeg	Beginn gestern	soll False	ist False
+stimmt	FahrtZusammenWeg	1 Tag	soll True	ist True
+stimmt	FahrtZusammenWeg	Konto 1 unter 40	soll False	ist False
+stimmt	FahrtZusammenWeg	Konto genau	soll True 0	ist True 0
+stimmt	FragtNachTreffen	andere Person 17 Jahre und 364 Tage	soll GehtNicht	ist GehtNicht
+stimmt	KannKlettern	13 Jahre und 364 Tage	soll False	ist False
+stimmt	KannKlettern	genau 14	soll True	ist True
+stimmt	FragtBank	Betrag 0	soll False	ist False
+stimmt	FragtBank	Betrag -5	soll False	ist False
+stimmt	FragtBank	17 Jahre 364 Tage	soll False	ist False
+stimmt	NimmKredit	17 Jahre 364 Tage	soll False	ist False
+stimmt	KannKaufen	17 Jahre 364 Tage	soll True	ist True
+stimmt	NimmFrei	Ende vor Anfang	soll False	ist False
+stimmt	WechsleBeruf	Teilzeit nach 12 Monaten minus 1 Tag	soll False	ist False
+stimmt	WechsleBeruf	Teilzeit nach genau 12 Monaten	soll True	ist True
+TESTFEHLER	Fahrten berühren sich: Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index') at System.Collections.Generic.List`1.get_Item(Int32 index)
+stimmt	Beantworte	Wahl -1	soll abgewiesen	ist abgewiesen
+stimmt	Beantworte	Wahl 5 (eins zu weit)	soll abgewiesen	ist abgewiesen
+stimmt	Beantworte	letzte Antwort	soll angenommen	ist angenommen
+info	darf benennen: False
+stimmt	NenneRoute	leerer Name	soll False	ist False
+stimmt	NenneRoute	nur Leerzeichen	soll False	ist False
+stimmt	NenneRoute	61 Zeichen	soll False	ist False
+TESTFEHLER	Dazugeben genau: Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index') at System.Collections.Generic.List`1.get_Item(Int32 index)
+stimmt 34, Abweichung 0

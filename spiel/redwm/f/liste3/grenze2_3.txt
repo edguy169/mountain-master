@@ -1,0 +1,45 @@
+stimmt	GeberGibt	-1	soll False	ist False
+stimmt	GeberGibt	301 von 300	soll False	ist False
+stimmt	GeberGibt	genau 300	soll True 0	ist True 0
+stimmt	GeberGibt	1 bei 0	soll False	ist False
+stimmt	GeberZahlt	301 von 300	soll False	ist False
+stimmt	GeberZahlt	genau 300	soll True 0	ist True 0
+stimmt	GeberZahlt	1 bei 0	soll False	ist False
+stimmt	GeberZahlt	-1	soll abgewiesen	ist abgewiesen
+info	Rahmen 0 (TRADESPERSON)
+stimmt	Rate	Konto genau 24	soll 0 offen 0	ist 0 offen 0
+stimmt	Rate	Konto eins zu wenig	soll 23 offen 24	ist 23 offen 24
+stimmt	Rate	Konto null	soll 0 offen 48	ist 0 offen 48
+stimmt	Rate	vorletzte Rate, Kredit bleibt	soll 1	ist 1
+stimmt	Rate	letzte Rate, Kredit weg	soll 0	ist 0
+stimmt	Pfändung	12 Monate minus 1 Tag offen	soll KleinesAuto	ist KleinesAuto
+stimmt	Pfändung	genau 12 Monate offen	soll Keins	ist Keins
+stimmt	Entschuldige	Vertrauen eins unter der Schwelle	soll False	ist False
+stimmt	Entschuldige	6 Tage nach der Abfuhr	soll False	ist False
+stimmt	Entschuldige	genau 7 Tage und Vertrauen genau auf der Schwelle	soll True	ist True
+stimmt	Strafe	Januar, eine Mark zu wenig: keine Frage	soll False	ist False
+info	SelbstDran True, Konto 100, offen 100, Fragen expeditionen/strafe
+stimmt	Strafe	Januar, genau genug: Frage	soll True	ist True
+stimmt	Strafe	zahlen mit genau genug	soll 0 offen 0	ist 0 offen 0
+stimmt	Strafe	zahlen gewählt, inzwischen eine Mark zu wenig	soll 99 offen 100	ist 99 offen 100
+stimmt	Ehrung	Lebenswerk 999.999 (Preis ab 1000, Halle ab 2000)	soll 0	ist 0
+stimmt	Ehrung	Lebenswerk 1000 (Preis ab 1000, Halle ab 2000)	soll 1	ist 1
+stimmt	Ehrung	Lebenswerk 1999.999 (Preis ab 1000, Halle ab 2000)	soll 1	ist 1
+stimmt	Ehrung	Lebenswerk 2000 (Preis ab 1000, Halle ab 2000)	soll 2	ist 2
+stimmt	VereinNimmt	verein_01 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_01 knapp unter 100	soll False	ist False
+stimmt	VereinNimmt	verein_01 genau 600	soll True	ist True
+stimmt	VereinNimmt	verein_01 knapp unter 600	soll False	ist False
+stimmt	VereinNimmt	verein_02 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_02 knapp unter 100	soll False	ist False
+stimmt	VereinNimmt	verein_02 genau 600	soll True	ist True
+stimmt	VereinNimmt	verein_02 knapp unter 600	soll False	ist False
+stimmt	VereinNimmt	verein_03 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_03 knapp unter 100	soll False	ist False
+stimmt	VereinNimmt	verein_03 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_03 knapp unter 100	soll False	ist False
+stimmt	VereinNimmt	verein_04 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_04 knapp unter 100	soll False	ist False
+stimmt	VereinNimmt	verein_04 genau 100	soll True	ist True
+stimmt	VereinNimmt	verein_04 knapp unter 100	soll False	ist False
+stimmt 42, Abweichung 0
