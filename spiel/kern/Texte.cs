@@ -197,7 +197,7 @@ public sealed class Texte
     }));
 
     private static readonly Regex OhneArtikel = new("^(the|die) ", RegexOptions.CultureInvariant);
-    private static string InLand(string w) => w.StartsWith("die ", StringComparison.Ordinal) ? w.EndsWith("USA", StringComparison.Ordinal) ? "in den USA" : "in der " + w[4..] : "in " + w;
+    private static string InLand(string w) => w.StartsWith("die ", StringComparison.Ordinal) ? (w.EndsWith("USA", StringComparison.Ordinal) ? "in den " : "in der ") + w[4..] : "in " + w;
 
     /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
     public const char Beisatz = '\u2063';

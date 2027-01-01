@@ -165,8 +165,8 @@
  "karriere_expeditionen.beben_halbe": "Wegen des Erdbebens musstest du {ziel!an} abbrechen. Fährst du {jahr} wieder hin, kostet die Genehmigung nur die Hälfte.",
  "karriere_expeditionen.leer_schon": "Für {ziel!den} hast du schon eine Genehmigung. Eine zweite gibt {land} dir nicht.",
  "karriere_expeditionen.organisator_weg": "{wer} hat die Expedition {ziel!zu} organisiert. Das machst jetzt du.",
- "karriere_expeditionen.antrag_ja_frei": "Die Genehmigung für {ziel!den} im {monat} {jahr} ist da. Sie kostet nichts.",
- "karriere_expeditionen.frage_antrag_frei": "Für {ziel!den} brauchst du eine Genehmigung. Sie kostet nichts, der Antrag muss {monate} {monate?Monat|Monate} vorher da sein. Die Antwort kommt am Ende des Monats.",
+ "karriere_expeditionen.antrag_ja_frei": "Die Genehmigung für {ziel!den} im {monat} {jahr} ist da. {land!satz} verlangt dafür nichts.",
+ "karriere_expeditionen.frage_antrag_frei": "Für {ziel!den} brauchst du eine Genehmigung. {land!satz} verlangt nichts und will den Antrag {monate} {monate?Monat|Monate} vorher. Die Antwort kommt am Ende des Monats.",
  "karriere_expeditionen.ohne_gehen_frei": "Ohne gehen. Zu {prozent} % wirst du erwischt, dann bist du {jahre} {jahre?Jahr|Jahre} gesperrt",
  "karriere_expeditionen.geld_teil_ohne_reise": "Dein Anteil sind {m} M. Die Reise kostet dich nichts."
 }

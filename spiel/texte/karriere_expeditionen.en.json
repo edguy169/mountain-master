@@ -166,7 +166,7 @@
  "karriere_expeditionen.leer_schon": "You already have a permit for {ziel!the}. {land!satz} won't give you a second one.",
  "karriere_expeditionen.organisator_weg": "{wer} organized the expedition to {ziel!the}. That is now your job.",
  "karriere_expeditionen.antrag_ja_frei": "The permit for {ziel!the} in {monat} {jahr} is here. {land!satz} charges nothing for it.",
- "karriere_expeditionen.frage_antrag_frei": "You need a permit from {land} for {ziel!the}. It costs nothing and has to be requested {monate} {monate?month|months} ahead. The answer comes at the end of the month.",
+ "karriere_expeditionen.frage_antrag_frei": "You need a permit for {ziel!the}. {land!satz} charges nothing and wants the application {monate} {monate?month|months} ahead. The answer comes at the end of the month.",
  "karriere_expeditionen.ohne_gehen_frei": "Go without one. {prozent} % chance of getting caught, then a {jahre}-year ban",
  "karriere_expeditionen.geld_teil_ohne_reise": "Your share is {m} M. The travel costs you nothing."
 }

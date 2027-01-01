@@ -284,5 +284,7 @@
  "karriere_planung.noch_sicherer": "No, I'll look for a safer one",
  "karriere_planung.nein_aufgehoert": "I've stopped climbing.",
  "karriere_planung.nein_babypause": "We have a baby at home. I'm not going anywhere for now.",
- "karriere_planung.zusatz": ". {was}"
+ "karriere_planung.zusatz": ". {was}",
+ "karriere_planung.frage_mitkommen_umsonst": "{wer} asks if you want to come along. {ziel!the} in {monat}, {tage} {tage?day|days}, free for you.",
+ "karriere_planung.frage_mitkommen_team_umsonst": "{wer} asks if you want to come along. {ziel!the} in {monat}, {tage} {tage?day|days}, free for you. Also going: {mit}."
 }
