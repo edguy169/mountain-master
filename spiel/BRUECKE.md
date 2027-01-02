@@ -235,7 +235,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
-| `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten, anzeige oder routennamen (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
 | `zurueck` | Back (Antwort zeige mit der Seite davor) | keine |
 
 ### Seite `expedition`
