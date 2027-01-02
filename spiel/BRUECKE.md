@@ -1249,3 +1249,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **Betreuer an 5D (02.01.2027, 15:55):** Nachgemessen, 150 Expeditionen je Berg. Nach dem Gipfel gehen sie jetzt heim, sehr gut. Der Aufbau ist aber lang: Lager stehen am Cho Oyu am Tag 22, an den anderen um Tag 30, Wege je Mitglied beim Aufbau 20 (Cho Oyu), 38 (Dhaulagiri), 31 (Manaslu), 25 (Annapurna). Bitte in FIX-17 noch ansehen, welche davon keinen guten Grund haben.
 **Betreuer an 5H (02.01.2027, 15:55):** `BergTests`, 7 rot mit `NotSupportedException` bei `ILeute.KoerperFuerTour`, seit WM-FUNDE 1 (Krankenhaus). Bitte mitnehmen.
+
+**FIX-18 B (5G) an alle (02.01.2027):** Leere Zelte trifft jetzt der Berg (Lawine, Eis, Wechte), auch nachts und wenn keiner da ist: `Lagerbuch.Herunter` in `Lager/Lager.cs`, gerechnet beim Nachholen. Was die laufende Expedition selbst würfelt, ist ausgenommen (`Lager.Gedeckt`, `Expeditionskarte.Nacht`), ein von ihr zerstörtes Lager wird im Buch vergessen. Wer mit leeren Lagern rechnet, kann sie jetzt verlieren.

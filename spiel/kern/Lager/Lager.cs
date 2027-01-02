@@ -40,6 +40,10 @@ public sealed class Lager
     internal bool KeinerSichert { get; set; }
     /// <summary>Lawine, Eisschlag, Wechte oder Gletscher, nichts ist mehr da.</summary>
     public bool Weg { get; internal set; }
+    /// <summary>An diesem Tag ging es verloren, 0 in alten Spielständen.</summary>
+    public int WegAm { get; internal set; }
+    /// <summary>Den Tag, der gerade gerechnet wird, würfelt die laufende Expedition selbst: Nichts kommt doppelt herunter.</summary>
+    internal bool Gedeckt { get; set; }
     /// <summary>Wer den Platz kennt: wer da war, davon hörte oder den Bericht gelesen hat.</summary>
     public IReadOnlyCollection<int> KenntPlatz => _kennt;
     internal readonly SortedSet<int> _kennt = new();
@@ -63,6 +67,7 @@ public sealed class Lager
         if (Abgedeckt) o["abgedeckt"] = true;
         if (Stange) o["stange"] = true;
         if (Weg) o["weg"] = true;
+        if (WegAm > 0) o["weg_am"] = WegAm;
         if (_kennt.Count > 0) { var l = new JsonArray(); foreach (int k in _kennt) l.Add((JsonNode)k); o["kennt"] = l; }
         return o;
     }
@@ -73,7 +78,7 @@ public sealed class Lager
         {
             Nr = o["nr"]!.GetValue<int>(), Feld = o["feld"]!.GetValue<int>(), Besitzer = o["wem"]!.GetValue<int>(), ZuletztBenutzt = o["zuletzt"]!.GetValue<int>(), Stand = o["stand"]!.GetValue<int>(), TourLaeuft = o["vorbei"] is null,
             Bewohner = o["leute"]?.GetValue<int>() ?? 0, Ueberleben = o["ueberleben"]?.GetValue<double>() ?? 0, Flachgelegt = o["flach"] is not null, SchneeCm = o["schnee"]?.GetValue<double>() ?? 0,
-            Vorrat = Vorraete.Laden(o["vorrat"] as JsonObject), EssenSeit = o["essen_seit"]?.GetValue<int>() ?? 0, Abgedeckt = o["abgedeckt"] is not null, Stange = o["stange"] is not null, Weg = o["weg"] is not null,
+            Vorrat = Vorraete.Laden(o["vorrat"] as JsonObject), EssenSeit = o["essen_seit"]?.GetValue<int>() ?? 0, Abgedeckt = o["abgedeckt"] is not null, Stange = o["stange"] is not null, Weg = o["weg"] is not null, WegAm = o["weg_am"]?.GetValue<int>() ?? 0,
         };
         if (o["zelte"] is JsonValue z) foreach (char c in z.GetValue<string>()) l._zelte.Add(c is >= '0' and <= '2' ? (Geraetezustand)(c - '0') : throw new FormatException("zelte"));
         if (o["kennt"] is JsonArray k) foreach (var x in k) l._kennt.Add(x!.GetValue<int>());
@@ -95,7 +100,16 @@ public sealed class Lagerbuch
     private int _naechste = 1;
 
     public Lagerregeln Regeln { get; }
+    /// <summary>Kam an diesem Tag von selbst eine Lawine, Eis oder eine Wechte über das Feld (FIX-18 B)? Es sind dieselben festen Würfe wie für die Leute dort.</summary>
+    public Func<int, DateOnly, bool>? Herunter { get; set; }
     public IReadOnlyCollection<Lager> Alle => _alle.Values;
+    /// <summary>Hat der Berg ein leeres Lager bis zu diesem Tag schon geholt? Nur zum Nachsehen für die Anzeige, ändert nichts am Spielstand.</summary>
+    public bool SchonGeholt(Lager l, DateOnly tag)
+    {
+        if (l.Bewohner > 0 || Herunter is null) return false;
+        for (int t = l.Stand, bis = Wetter.TagNr(tag); t < bis; t++) if (Herunter(l.Feld, Wetter.Weltbeginn.AddDays(t))) return true;
+        return false;
+    }
     /// <summary>Wurde hier je ein Lager gebaut? Auch wenn alle wieder weg sind, muss die Zählung in den Spielstand, denn an der Nummer hängen die Würfe.</summary>
     public bool GabEsWelche => _naechste > 1;
     public Lager this[int nr] => _alle[nr];
@@ -213,11 +227,11 @@ public sealed class Lagerbuch
         var r = new List<Lager>();
         foreach (int f in felder)
             if (_amFeld.TryGetValue(f, out var a))
-                foreach (int nr in a) { var l = _alle[nr]; if (l.Weg) continue; HoleNach(l, tag); Verliere(l); r.Add(l); }
+                foreach (int nr in a) { var l = _alle[nr]; if (l.Weg) continue; HoleNach(l, tag); if (l.Weg) continue; Verliere(l, Wetter.TagNr(tag)); r.Add(l); }
         return r;
     }
 
-    private static void Verliere(Lager l) { l.Weg = true; l._zelte.Clear(); l.Vorrat.Nimm(double.MaxValue, int.MaxValue, double.MaxValue, double.MaxValue, l.Vorrat.Flaschen.Count); l.SchneeCm = 0; }
+    private static void Verliere(Lager l, int am) { l.Weg = true; l.WegAm = am; l._zelte.Clear(); l.Vorrat.Nimm(double.MaxValue, int.MaxValue, double.MaxValue, double.MaxValue, l.Vorrat.Flaschen.Count); l.SchneeCm = 0; }
 
     // ---- Tag für Tag --------------------------------------------------------------------------------------------------------------------------
 
@@ -242,8 +256,10 @@ public sealed class Lagerbuch
         {
             bool bewohnt = l.Bewohner > 0;
             if (bewohnt) l.ZuletztBenutzt = t;
-            if (t - l.ZuletztBenutzt >= gletscherWeg) { Verliere(l); break; }
+            if (t - l.ZuletztBenutzt >= gletscherWeg) { Verliere(l, t); break; }
             var d = Wetter.Weltbeginn.AddDays(t);
+            // Zuerst Lawine, Eisschlag und Wechte. Ein leeres Lager trifft es wie eines mit Leuten, auch wenn niemand in der Nähe ist. Wer dort wohnt, den trifft es mit den Würfen für die Leute.
+            if (!bewohnt && !l.Gedeckt && Herunter?.Invoke(l.Feld, d) == true) { Verliere(l, t); break; }
             var w = _welt.Wetter.Tag(_welt.Zone, mitte, d);
             if (wieviel != 1) for (int i = 0; i < w.Length; i++) w[i] = _welt.Wetter.Weniger(w[i], wieviel);
             var wind = (Windstufe)Math.Max((int)w[0].Wind, Math.Max((int)w[1].Wind, (int)w[2].Wind));

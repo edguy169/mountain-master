@@ -58,6 +58,13 @@ public sealed partial class Unterwegs
         Fixseile.Bis = heute; return vorher - Fixseile.Anzahl;
     }
 
+    /// <summary>Kommt an diesem Tag etwas herunter, das ein Lager mitnimmt? Steine treffen die Leute darin, das Lager steht danach noch.</summary>
+    public bool TrifftLager(int feld, DateOnly tag)
+    {
+        var l = new List<(double Nach, Einschlag Was, int Wen)>(); Gefahren.Einschlaege(feld, tag, 0, 24, new[] { Gefahrenlage.Seil }, l);
+        return l.Any(x => x.Was is G_.Lawine or G_.Serac or G_.WechteMittel or G_.WechteGross);
+    }
+
     private Lawinenstufe _letzteStufe;
     private static IEnumerable<int> MitLager(Lagerbuch? buch) => buch is null ? Array.Empty<int>() : buch.Alle.Where(l => !l.Weg && !l.Leer).Select(l => l.Feld);
 

@@ -26,7 +26,7 @@ public sealed partial class Spielkern
         get
         {
             var welt = Welt ?? throw new InvalidOperationException("Erst eine Welt bauen");
-            if (_lagerbuch is null || !ReferenceEquals(_lagerbuchWelt, welt)) (_lagerbuch, _lagerbuchWelt) = (new Lagerbuch(welt, Lagerregeln, Unterwegs.Regeln.Fixseil.JeWoche[welt.Jahr.Jahr]), welt);
+            if (_lagerbuch is null || !ReferenceEquals(_lagerbuchWelt, welt)) (_lagerbuch, _lagerbuchWelt) = (new Lagerbuch(welt, Lagerregeln, Unterwegs.Regeln.Fixseil.JeWoche[welt.Jahr.Jahr]) { Herunter = Unterwegs.TrifftLager }, welt);
             return _lagerbuch;
         }
     }
