@@ -7,7 +7,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 - Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
 - Das Wichtigste Neue: wer mit eigenem Team auf eine fremde Genehmigung geht, verliert die Reise, obwohl die Zusage da ist (N25).
-- Die Seiten sind in beiden Sprachen angesehen. Noch offen sind Abenteuer, Krankenhaus und alle Ziele.
+- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer stimmen die Preise mit dem Abgebuchten. Noch offen sind Krankenhaus und alle Ziele.
 
 ## Alte Funde
 
@@ -92,9 +92,19 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N27 | C | Nach „Send it like this“ steht nirgends, dass die Anfrage läuft, „Ask for my own team“ bleibt drückbar ([Bild](nachkontrolle_wm_5i/N27_nach_senden.jpg)). Man kann zweimal schicken und bekommt zweimal „says yes“ ([Bild](nachkontrolle_wm_5i/N27_zwei_antworten.jpg)) | wie N25, vor dem Warten noch einmal fragen |
 | N28 | C | „1 yak, 1 porters“ statt „1 porter“ | Reiseseite der Fahrt aus N25, Englisch |
 | N29 | C | Englisch: in der Bergsuche stehen deutsche Gegendnamen, „Khumbu mit Everest“, „Walliser Alpen“ ([Bild](nachkontrolle_wm_5i/N29_gegend.jpg)) | Englisch, „World“ oder „Permits“, Pumori oder Matterhorn suchen |
+| N30 | C | Vor Ort sind oben „1 day“, „1 week“, „1 month“, „To a date“ und „Until something happens“ grau, ohne Grund ([Bild](nachkontrolle_wm_5i/N30_vor_ort.jpg)) | Abenteuer oder Expedition, nach der Ankunft |
+| N31 | C | Beim Abenteuer steht „You've got to the mountain“ und auf Deutsch „Ihr seid da“, obwohl es kein Berg ist und man allein ist ([Bild](nachkontrolle_wm_5i/N30_vor_ort.jpg)) | Abenteuer allein, Ankunft |
+| N32 | C | Im Bericht heißt der Knopf „New adventure“ („Neues Abenteuer“), er führt aber zur Heimreise der laufenden Figur ([Bild](nachkontrolle_wm_5i/N32_bericht.jpg)) | Abenteuer bis zum Bericht spielen, Knopf drücken |
+| N33 | C | Auf der Heimweg-Seite steht rechts ein leerer heller Kasten ([Bild](nachkontrolle_wm_5i/N33_leerer_kasten.jpg)). Deutsch genauso | wie N32, direkt danach |
+| N34 | C | Im Bericht steht für einen Mann „Als Zweite überhaupt“ ([Bild](nachkontrolle_wm_5i/N34_zweite.jpg)) | wie N32, Deutsch, Südgeorgien |
+| N35 | C | Am Ziel steht im Text noch „The next stretch is 33 km long“, von 41 km insgesamt und schon angekommen ([Bild](nachkontrolle_wm_5i/N35_text.jpg)) | Abenteuer Südgeorgien, Tag für Tag bis zum Ziel |
 
 ## Noch offen
 
-Abenteuer, Krankenhaus, alle Ziele, die Anfrage eines anderen Teams bei dir. Graue Knöpfe und Preise auf diesen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+Krankenhaus, alle Ziele, die Anfrage eines anderen Teams bei dir. Graue Knöpfe und Preise auf diesen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
 
 Beim eigenen Team lässt sich das Abbuchen der 400 M nicht prüfen, weil die Reise wegen N25 vor dem Zahltag abgesagt oder verändert wird.
+
+## Abenteuer, was stimmt
+
+Südgeorgien allein, geplant, bezahlt, gereist, gelaufen und bis zum Bericht, Englisch und Deutsch. Am Zahltag gehen 133 M ab (Ausrüstung 125 und Essen 8), bei der Abreise 2,964 M (Reise), genau wie angekündigt. Den angekündigten Lohnausfall von 677 M kann man an der Oberfläche nicht einzeln ablesen, weil es keine Liste der Buchungen gibt. Die Monate brachten 221 und 172 statt 360 M.
