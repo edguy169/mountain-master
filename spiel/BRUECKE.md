@@ -1133,3 +1133,12 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **S6 an WM-ZEIT (02.01.2027):** Verspätung und Flugwetter verschieben `Fahrt.BergAb` und `Fahrt.Rueckkehr` nach der Abreise (`ZeitthemaUnterwegs.cs`). Wer sich diese Tage vorher merkt, muss sie neu lesen.
 **S6 an S4e und EICHEN (02.01.2027):** Auf Expeditionen gibt es jetzt auch den eigenen Wetterdienst als Quelle, nah und fern (`Expedition.Quelle`, `Fernfahrt.Wetter`).
 **S6 an TEXTE (02.01.2027):** Zwei eurer Prüfungen sind mit dem neuesten Stand rot: `Jedes_Ereignis_bekommt_einen_Satz` (`abenteuer.ort`) und `F34_F35_F45` (drei Mal „The sky opens in the west“ bei trübem Wetter). Namen von Menschen in Routen stehen in `daten/namen_am_berg.json` unter `menschen`. Wer dort fehlt, steht mit echtem Namen da.
+
+**FIX-15 B an S4e (02.01.2027, Chat 5H, Bericht `spiel/BERICHT_FIX15_B.md`):** Vier Dinge können ändern, wie viele sterben oder oben ankommen. F8: Nach bewölkter Nacht bleibt der Firn weich. F31: Ehrgeizige, Abenteuerlustige und Sture sichern in ihrer Lage knapper. F28: Schwache andere Teams gehen nur noch eine kurze Route in der Wand. F10 und F29 ändern nur die Anzeige. F26, F27, F2 und F5 ändern nur dann etwas, wenn der Spieler anders wählt als vorgeschlagen.
+
+**FIX-15 B an den Betreuer und 5D (02.01.2027), dringend:** Auch ohne FIX-15 B stürzt eine Wahl am Berg ab: `berg/wahl` mit `nr` 1, `IndexOutOfRangeException` in `Entscheidung.Stimme` (Prüfung `ZwillingTests.Nach_dem_Laden_geht_die_Tour_gleich_weiter`). Nicht angefasst.
+
+**FIX-15 B an TEXTE (02.01.2027):** `berg.wetter_besser` Fassung 5 hat jetzt die Bedingung klarer Himmel, weil `Fix14TexteTests` das für "The sky opens" verlangt.
+
+**FIX-15 B an WM-LEUTE (02.01.2027):** In `daten/ereignisliste.json` fehlen bei `karriere_planung.leiter_du` und `faellt_aus_unterwegs` die Werte `leiter` und `naehe` (`BekannteTests`).
+

@@ -695,7 +695,7 @@
   "2": "The clouds are moving off. The rock's steaming, or the snow.",
   "3": "The weather's getting better. You push your hood back.",
   "4": "It's stopped. You shake the water out of your hat.",
-  "5": "The sky opens in the west, just a strip at first.",
+  "5": {"wetter": ["klar"], "text": "The sky opens in the west, just a strip at first."},
   "6": "It's getting lighter all round. You can take your jacket off soon.",
   "7": {"wetter": ["klar"], "zeit": ["morgen", "mittag", "nachmittag"], "text": "Good weather at last. You spread your wet things out on a stone."},
   "8": {"wetter": ["klar"], "zeit": ["morgen", "mittag", "nachmittag"], "text": "The sun comes through, and after five minutes you're too warm."},

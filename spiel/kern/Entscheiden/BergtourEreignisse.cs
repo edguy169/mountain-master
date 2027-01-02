@@ -49,7 +49,7 @@ public sealed partial class Bergtour
         if (e.Bohrhaken >= .5) Melde(g, "berg.bohrhaken").Mit(("zahl_haken", Math.Max(1, (int)Math.Round(e.Bohrhaken))), ("grund", b.Wie.MitHaken ? "weiterkommen" : "sichern"));
         if (st.Pendel is { } pendel) { ErzaehlePendel(g, pendel, l, b, e); return; }
         if (l.Length < 2) return;
-        if (vorherOhneSeil && !b.Abseilen && b.Wie.Seil != Seilart.OhneSeil && !b.Wie.AmFixseil) { int w = 0; for (int i = 1; i < l.Length; i++) if ((b.Summe[i] ?? 9) < (b.Summe[w] ?? 9)) w = i; Melde(g, "berg.will_seil", new[] { l[w].Nummer }); }
+        if (vorherOhneSeil && !b.Abseilen && b.Wie.Seil != Seilart.OhneSeil && !b.Wie.AmFixseil) { int w = 0; for (int i = 1; i < l.Length; i++) if ((b.Summe[i] ?? 9) < (b.Summe[w] ?? 9)) w = i; if (!l[w].Spieler) Melde(g, "berg.will_seil", new[] { l[w].Nummer }); }   // der Spieler sagt nichts, er entscheidet
         if (e.Vorn is not { } vorn) return; StiegVor?.Invoke((st.FeldVon, st.FeldBis), vorn);
         if (seil.Vorn is { } alt && alt != vorn && l.Any(x => x.Nummer == alt)) Melde(g, "berg.andere_steigt_vor", new[] { vorn }).Mit(("zuletzt", alt), ("grund", seil.Fehlversuche > 0 ? "gescheitert" : l.First(x => x.Nummer == alt) is var war && Verletzt(war.Koerper) > 0 ? "verletzt" : war.Koerper.Energie < 45 ? "muede" : "abwechselnd")); seil.Vorn = vorn;
         if (b.Wie.Ziehen && e.Ausgang == Ausgang.Geschafft) {

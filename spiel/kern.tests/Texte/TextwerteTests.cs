@@ -104,7 +104,7 @@ public static class TextwerteTests
     {
         const string neu = "{\"berg.neue_stelle\":{\"1\":{\"person\":\"du\",\"text\":\"PLACE {wo}. {Wohin}, {darueber}. {meter}, {wert}.\"},\"2\":{\"person\":\"er\",\"text\":\"PLACE {wer} {wo}, {er} {ihn} {sein}. {naechster_wo}.\"},\"3\":{\"text\":\"PLAIN {wo}.\"},\"4\":{\"einmal\":true,\"text\":\"ONCE {hoehe}.\"},\"5\":{\"vorher\":\"berg.neue_stelle\",\"text\":\"AGAIN {leute} {unterwegs}.\"},\"6\":\"PLAIN two {ziel_name}.\",\"7\":\"PLAIN three.\"},\"berg.gipfel\":{\"1\":\"TOP {leute} {ort} {uhr} {wo}.\",\"2\":\"TOP two {meter_hinunter}.\"}}";
         int saetze = 0, einmal = 0; var arten = new SortedSet<string>(); var falsch = new List<string>();
-        foreach (var t in Szenentouren.Alle.Where(t => t.Name is "nose" or "westflanke" && Ort.Karte(t.Gegend) is not null)) for (int nr = 0; nr < 3; nr++) foreach (string sprache in new[] { "en", "de" })
+        foreach (var t in Szenentouren.Alle.Where(t => t.Name is "nose" or "westflanke" && Ort.Karte(t.Gegend) is not null)) for (int nr = 0; nr < 10; nr++) foreach (string sprache in new[] { "en", "de" })
         {
             using var k = Szenentouren.Kern(t, 30 + nr, Spielweise.Selbst, 2); Setze(k, neu); k.Texte.WaehleSprache(sprache); int hier = 0;
             Szenentouren.Lauf(k, null, s => { foreach (var x in s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt)) { string text = k.Szenen!.Text(x); saetze++; if (Luecke.IsMatch(text) || text.Contains("  ")) falsch.Add(text); if (x.Kennung == "berg.neue_stelle") { arten.Add(text.Split(' ')[0]); if (text.StartsWith("ONCE")) hier++; } } });

@@ -40,7 +40,7 @@ public static class SaetzeTests
     [Pruefung] public static void F31_F80_F82_F98_F121_Szenen_ganzer_Touren()
     {
         var fehler = new SortedSet<string>(); int szenen = 0, not = 0, rueckweg = 0, zitate = 0, licht = 0;
-        for (int nr = 0; nr < 24; nr++)
+        for (int nr = 0; nr < 60; nr++)
         {
             using var k = Szenentouren.Kern(Szenentouren.Alle[nr % 4], 400 + nr, Spielweise.Selbst, 1 + nr % 3, 4 + nr % 3); var g = k.Gelaende!; double hoch = 0; var r = k.Szenenregeln; var alleSaetze = k.Texte.Berg;
             void Sieh(Szene s)
