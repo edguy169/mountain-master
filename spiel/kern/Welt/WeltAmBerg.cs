@@ -43,6 +43,8 @@ public sealed class WeltAmBerg
     public Wegsuche Wegsuche { get; }
 
     private readonly Lazy<Routensicht> _routensicht;
+    /// <summary>Was man auf den Bildern sieht, hängt nur am Gelände. Eine neue Welt für ein anderes Jahr rechnet es nicht noch einmal (Klickzeit, P324).</summary>
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Gelaende, Routensicht> Fotos = new();
     private readonly Dictionary<int, EigeneKarte> _karten = new();
 
     /// <summary>Nur für das Werkzeug, das Etappenblätter schreibt (WM-E): Fehlt einer neuen Karte noch die Gegend in daten/wetter.json, nimmt es irgendeine, denn auf dem Blatt steht kein Wetter. Im Spiel bleibt das leer, dort ist eine fehlende Gegend ein Fehler.</summary>
@@ -73,7 +75,7 @@ public sealed class WeltAmBerg
         Sicht = new Sicht(gelaende, Regeln);
         Lernen = new Lernen(gelaende, Sicht, Regeln);
         Wegsuche = NeueWegsuche();
-        _routensicht = new Lazy<Routensicht>(() => new Routensicht(Gelaende, Sicht));
+        _routensicht = new Lazy<Routensicht>(() => { var sicht = Sicht; return Fotos.GetValue(Gelaende, g => new Routensicht(g, sicht)); });
     }
 
     /// <summary>Die Wetterzone für diesen Berg, ohne Angabe die, zu der die meisten Berge der Karte gehören.</summary>
