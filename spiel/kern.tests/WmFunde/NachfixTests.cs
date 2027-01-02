@@ -31,6 +31,10 @@ public static class NachfixTests
     {
         using var t = AmFuss(4, "expedition"); var g = t.Kern.Gelaende!; var r = g.Routen.First(r => r.Felder.Length > 5); JsonObject Stand(int[] f) => new() { ["id"] = r.Id, ["versetzt"] = new JsonArray(f.Select(x => (JsonNode?)x).ToArray()) };
         var lang = r.Felder.Take(2).Concat(r.Felder).ToArray(); Ist.Wahr(Linie.Laden(Stand(lang), g).Felder.SequenceEqual(r.Felder), "andere Länge"); var anders = (int[])r.Felder.Clone(); anders[2] = g.Nachbarn(r.Felder[2])[0]; Ist.Wahr(Linie.Laden(Stand(anders), g).Felder.SequenceEqual(anders), "ein passender Umweg bleibt");
+        // Derselbe Fall im ganzen Stand: eine laufende Expedition, deren Route vorher zwei Felder mehr hatte
+        for (int i = 0; i < 12 && t.Kern.Expedition is { } y && y.Lager.Skip(1).All(z => !z.Steht); i++) if (Hier(t) == Seitennamen.Expedition) t.Klick("vorspulen", ("wie", "tag")); else t.Klick("antwort", ("nr", 0));
+        var stand = new JsonObject(); Innen.Rufe(t.Kern, "SpeichereExpedition", stand); var o = stand["expedition"]!.AsObject(); var da = o["linie"]!.AsObject(); var route = g.Route(da["id"]!.GetValue<string>())!; da["versetzt"] = new JsonArray(route.Felder.Take(2).Concat(route.Felder).Select(x => (JsonNode?)x).ToArray()); int lager = t.Kern.Expedition!.Lager.Count; var felder = t.Kern.Expedition.Lager.Select(x => x.Feld).ToArray();
+        Innen.Rufe(t.Kern, "LadeExpedition", JsonNode.Parse(stand.ToJsonString()), t.Kern.Wuerfel); Ist.Gleich(lager, t.Kern.Expedition!.Lager.Count, "gleich viele Lager"); Ist.Wahr(t.Kern.Expedition.Lager.Select(x => x.Feld).SequenceEqual(felder), "an denselben Plätzen"); t.Zeig(Seitennamen.Expedition); for (int i = 0; i < 4; i++) if (Hier(t) == Seitennamen.Expedition) t.Klick("vorspulen", ("wie", "tag")); else t.Klick("antwort", ("nr", 0));
     }
 
     /// <summary>5B N2 und F17: Stirbt der Spieler, nachdem eine neue Linie geklettert war, und war niemand auf einem Gipfel, geht es trotzdem zum Endbild. Der Tod steht an seinem Tag im Tagebuch.</summary>
