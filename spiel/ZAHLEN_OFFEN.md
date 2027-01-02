@@ -226,3 +226,11 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus im Ausland | Wer beim Verletzten bleibt | ANNAHME: Wer ihm am meisten vertraut, der Spieler nur, wenn sonst niemand da ist | So lassen |
 | 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus in den USA | Was feste Arbeit ist | ANNAHME: Keine Teilzeit, keine Saisonarbeit, kein Studium | So lassen |
 | 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Doppelter Lohn für Hochträger | Wer zahlt und wie viel | ANNAHME: Der Leiter, einen Tageslohn mehr je Hochträger | So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F24) | Rekordbuch: fremde Expeditionen | Mit welchem Rang sie im Buch stehen | ANNAHME: mit dem niedrigsten Rang und nicht als frei geklettert | So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F27) | Schneegefahr vergessen | Wo gemessen wird, ob es seit dem Hinschauen Wetter gab | ANNAHME: am höchsten Punkt der Gegend, jeder Neuschnee oder Sturm | So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Vergebliche Rettung | Wie oft sie je Tour bezahlt wird | ANNAHME: einmal je Person und Tour. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Bergführer, erwarteter Lohn | Woraus er gerechnet wird | ANNAHME: aus dem Wochenplan dieses Monats. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Hauswunsch | Was als Sparen fürs Haus zählt | ANNAHME: der übliche Überschuss, höchstens was in zwölf Monaten wirklich übrig blieb. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Trauer nach großem Projekt | Was ein großes Projekt ist | ANNAHME: der Lebenstraum oder das oberste Ziel. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Verabredung | Wann sie stattfindet | ANNAHME: am nächsten Sonntag. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Babypause | Was leichtes Training ist | ANNAHME: Klettergarten, Ausdauer und Nachholen am Fels. So lassen |

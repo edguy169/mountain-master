@@ -53,7 +53,7 @@ namespace MountainMaster.Kern
         {
             if (Zugang is not { } z || z.T.Marschweg(z.F.Ziel) is not { } weg) return null;
             // Das Basislager ist dort, wo auf der Karte die Route beginnt. Sonst stand am Ende des Anmarschs eine andere Höhe als im Lager (WM-FUNDE, S F43)
-            weg = weg with { Hoehe = basishoehe ?? weg.Hoehe }; var leute = z.F.Leute.Where(z.K.Bestand.Lebt).Select(w => Mitmarschierer(z.K, w)).ToArray(); int leiter = z.K.Bestand.Lebt(z.F.Leiter) ? z.F.Leiter : leute[0].Nummer, koepfe = z.T.Koepfe(z.F); var plan = z.T.Von(z.F.Nr); var kolonne = Marschregeln.Kolonne(Marschregeln.KgJeKopf * koepfe, weg.Tier, plan?.Tiere);
+            weg = weg with { Hoehe = basishoehe ?? weg.Hoehe }; var leute = z.F.Leute.Where(z.K.Bestand.Lebt).Select(w => Mitmarschierer(z.K, w)).ToArray(); int leiter = z.K.Bestand.Lebt(z.F.Leiter) ? z.F.Leiter : leute[0].Nummer, koepfe = z.T.Koepfe(z.F); var plan = z.T.Von(z.F.Nr); var kolonne = Marschregeln.Kolonne(z.T.ZuTragen(z.F), weg.Tier, plan?.Tiere);
             return BeginneAnmarsch(weg, leute, leiter, z.K.Heute, kolonne.Traeger, koepfe * (z.F.BergBis.DayNumber - z.F.BergAb.DayNumber + 1), plan?.Ruhetage, kolonne.Tiere);
         }
         private Mitglied Mitmarschierer(Karrierewelt k, int wer)

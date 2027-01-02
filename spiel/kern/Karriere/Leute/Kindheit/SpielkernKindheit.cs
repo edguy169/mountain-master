@@ -23,7 +23,9 @@ public sealed partial class Spielkern
     public Karrierewelt KarriereNachKindheit(Karriereangaben? angaben = null)
     {
         if (Kindheit is not { Stand: Kindheitsstand.Fertig } k) throw new InvalidOperationException("Die Kindheit ist noch nicht zu Ende");
-        return BeginneKarriere((angaben ?? new()) with { Spieler = k.Spieler });
+        var welt = BeginneKarriere((angaben ?? new()) with { Spieler = k.Spieler });
+        welt.Beziehungen.Notiere(welt.Spieler, TextRef.Von("karriere_woche.er_neue_woche"));   // sonst wäre der Plan der Kindheit still weg (WM-FUNDE 2, S F8)
+        return welt;
     }
 
     /// <summary>Zum Speichern und Laden mitten in der Kindheit.</summary>

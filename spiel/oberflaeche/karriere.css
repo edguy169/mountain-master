@@ -86,3 +86,5 @@
 
 /* Von zuhause bestellen: Knopf und Grund rutschen unter den Namen, statt ihn zusammenzudrücken (WM-FUNDE 2, O F13) */
 #reihen_bestellen .reihe { flex-wrap: wrap; } #reihen_bestellen .reihe .was { min-width: 190px; } #reihen_bestellen .reihe > .gesperrt, #reihen_bestellen .reihe > button { margin-left: auto; }
+.papier .reihe.waehlen .zeile .wert, .papier .reihe.waehlen .pfeil { background: #EAE3D0; color: var(--tinte); border-color: var(--strich); } .papier .reihe.waehlen .pfeil:disabled { color: #A59C88; border-color: #B9AE97; } .papier .suche { background: #EAE3D0; color: var(--tinte); border-color: var(--strich); } .papier .suche::placeholder { color: #6A6353; } .traum .worum .suche { max-width: 380px; margin-top: 8px; }
+.traum:has(.suche) .reihen { max-height: 32vh; overflow-y: auto; }

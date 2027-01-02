@@ -7,7 +7,11 @@ namespace MountainMaster.Kern.Karriere.Expeditionen;
 public sealed partial class Expeditionsthema
 {
     /// <summary>Fahrten ohne Genehmigung, mit der Gebühr, die sie gekostet hätte, und dem Land, das bestraft.</summary>
-    private sealed record Heimlichfahrt(Heimlichkeit Wo, int Gebuehr, string Land, bool Erwischt);
+    private sealed record Heimlichfahrt(Heimlichkeit Wo, int Gebuehr, string Land, bool Erwischt)
+    {
+        /// <summary>Wer gefragt wurde, abgesagt hat und deshalb davon weiß.</summary>
+        public int[] Wissen { get; init; } = Array.Empty<int>();
+    }
     private readonly SortedDictionary<int, Heimlichfahrt> _heimlich = new();
     /// <summary>Eine Tour, von der noch niemand weiß.</summary>
     private sealed record Verschwiegen(int Fahrt, string Ziel, string Route, int Leiter, int[] Leute, int[] Oben, int Ab, int BergAb, int BergBis, int Gipfel, bool NeueRoute, bool Flaschen, Heimlichkeit Wo, int Gebuehr, string Land, Fahrtart Art);
@@ -30,6 +34,9 @@ public sealed partial class Expeditionsthema
     {
         var b = K.Regeln.Berge[ziel]; if (b.Laender.Select(l => Expeditionsregeln.Damals(l, tag.Year)).Distinct().Count() > 1 && b.Laender.Contains("China") && tag.Year < 1980 && Regel(wer, ziel, tag, 2).Stand == Genehmigungsstand.Gesperrt) return Heimlichkeit.Grenze; return P.Berg(ziel).Wert >= 25 ? Heimlichkeit.Bekannt : Heimlichkeit.Abgelegen;
     }
+    public bool IstHeimlich(int fahrtNr) => _heimlich.TryGetValue(fahrtNr, out var h) && !h.Erwischt || _still.ContainsKey(fahrtNr);
+    /// <summary>Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich, aber nur, wenn sie nicht dabei waren (P239).</summary>
+    private bool Verraten(Heimlichfahrt h) => h.Wissen.Any(K.Beziehungen.RedetSofort);
     private bool MachtHeimlich(int wer, string ziel, DateOnly tag, bool nichtErlaubt)
     {
         if (Verschlossen(wer)) return false; var (_, g) = K.Planung.WieGross(wer, ziel); bool traum = K.Planung.Lebenstraum(wer)?.Berg == ziel || g == Zielgroesse.Traum; bool rivale = !K.Ruhm.SchonGeschafft(ziel) && _antrag.Values.Any(a => a.Ziel == ziel && K.Fahrten.Finde(a.Fahrt) is { } f && !f.Leute.Contains(wer)); var w = Wesen(wer); return R.Heimlich(n => P.Hat(w, n), g == Zielgroesse.Gross, traum, Wo(wer, ziel, tag), nichtErlaubt, rivale);
@@ -43,7 +50,7 @@ public sealed partial class Expeditionsthema
     private void GehtHeimlich(Fahrt f)
     {
         if (_exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0) { K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); return; } _antrag.Remove(f.Nr); var wo = Wo(f.Leiter, f.Ziel, f.Abreise); _heimlich[f.Nr] = new(wo, Gebuehr(f), Strafland(f, wo), false); K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, 0);
-        foreach (int w in f.Leute.ToArray()) if (w != f.Leiter && !SelbstDran(w) && f.Stand == Fahrtstand.Geplant && !MachtHeimlich(w, f.Ziel, f.Abreise, true)) { K.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("macht_nicht_heimlich", ("wer", Name(w))), w); }
+        foreach (int w in f.Leute.ToArray()) if (w != f.Leiter && !SelbstDran(w) && f.Stand == Fahrtstand.Geplant && !MachtHeimlich(w, f.Ziel, f.Abreise, true)) { if (_heimlich.TryGetValue(f.Nr, out var h)) _heimlich[f.Nr] = h with { Wissen = h.Wissen.Append(w).ToArray() }; K.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("macht_nicht_heimlich", ("wer", Name(w))), w); }
     }
 
     // ---- Erwischt (P282) ---------------------------------------------------------------------------------------------------------------------------------------
@@ -58,7 +65,7 @@ public sealed partial class Expeditionsthema
     // ---- Erzählen oder schweigen (P283) -----------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Weiß die Welt von dieser Tour noch nichts? Fragt der Ruhm, bevor er sie wertet. Wer erwischt wurde, muss nichts mehr erzählen.</summary>
-    public bool Schweigt(int fahrtNr) => _heimlich.TryGetValue(fahrtNr, out var h) && !h.Erwischt && K.Fahrten.Finde(fahrtNr) is { } f && f.Leute.Any(K.Bestand.Lebt) && (f.Leute.Contains(K.Spieler) && K.SpielerLebt && K.Seiten.FragtSpieler || !ErzaehltGleich(f));
+    public bool Schweigt(int fahrtNr) => _heimlich.TryGetValue(fahrtNr, out var h) && !h.Erwischt && !Verraten(h) && K.Fahrten.Finde(fahrtNr) is { } f && f.Leute.Any(K.Bestand.Lebt) && (f.Leute.Contains(K.Spieler) && K.SpielerLebt && K.Seiten.FragtSpieler || !ErzaehltGleich(f));
     private int Redner(Fahrt f) => K.Bestand.Lebt(f.Leiter) ? f.Leiter : f.Leute.First(K.Bestand.Lebt); private int Neigung(int wer) => R.ErzaehltSofort.Count(z => z == "profi" ? K.Geld.Beruf(wer) == Geld.Berufe.Profi : Ist(wer, z)) - R.SchweigtLieber.Count(z => Ist(wer, z));
     private bool ErzaehltGleich(Fahrt f) { int wer = Redner(f), n = Neigung(wer); return n > 0 || n == 0 && !PlantDort(wer, K.Regeln.Berge[f.Ziel].Laender[0]); }
     private bool PlantDort(int wer, string land) => K.Planung.Jahresplan(wer).Any(p => p.Ziel.Length > 0 && p.Ab > K.Heute && K.Regeln.Berge[p.Ziel].Laender.Contains(land)) || K.Planung.Ziele(wer).Any(z => z.Berg.Length > 0 && K.Regeln.Berge[z.Berg].Laender.Contains(land));
@@ -66,7 +73,7 @@ public sealed partial class Expeditionsthema
     private void NachHeimlich(Fahrt f, Heimlichfahrt h, Bergergebnis e)
     {
         if (h.Erwischt || !f.Leute.Any(K.Bestand.Lebt)) return; var s = new Verschwiegen(f.Nr, f.Ziel, f.Route, f.Leiter, f.Leute.ToArray(), e.Oben.ToArray(), f.Abreise.DayNumber, f.BergAb.DayNumber, f.BergBis.DayNumber, e.Gipfeltag?.DayNumber ?? 0, e.NeueRoute, e.Flaschen, h.Wo, h.Gebuehr, h.Land, f.Art);
-        if (!Schweigt(f.Nr)) { AmtHoert(s); return; } _still[f.Nr] = s; if (f.Leute.Contains(K.Spieler) && SelbstDran(K.Spieler) && K.Bestand.Lebt(K.Spieler)) { FrageErzaehlen(s, false); return; }
+        if (!Schweigt(f.Nr)) { if (f.Leute.Contains(K.Spieler) && h.Wissen.FirstOrDefault(K.Beziehungen.RedetSofort) is > 0 and var wer) Sage(Text("hat_es_erzaehlt", ("wer", Name(wer)), ("ziel", Berg(f.Ziel))), wer); AmtHoert(s); return; } _still[f.Nr] = s; if (f.Leute.Contains(K.Spieler) && SelbstDran(K.Spieler) && K.Bestand.Lebt(K.Spieler)) { FrageErzaehlen(s, false); return; }
         // Er hat dort noch etwas vor und wartet damit. Verschlossene erzählen es von sich aus nie
         if (Neigung(Redner(f)) == 0) Merke(K.Heute.AddYears(3), "expeditionen/erzaehlt", 0, f.Nr);
     }
@@ -103,12 +110,12 @@ public sealed partial class Expeditionsthema
 
     private void SchreibeHeimlich(JsonObject teil)
     {
-        static JsonArray Z(int[] l) => new(l.Select(x => (JsonNode?)x).ToArray()); if (_heimlich.Count > 0) teil["heimlich"] = new JsonArray(_heimlich.Select(h => (JsonNode?)new JsonArray(h.Key, (int)h.Value.Wo, h.Value.Gebuehr, h.Value.Land, h.Value.Erwischt ? 1 : 0)).ToArray());
+        static JsonArray Z(int[] l) => new(l.Select(x => (JsonNode?)x).ToArray()); if (_heimlich.Count > 0) teil["heimlich"] = new JsonArray(_heimlich.Select(h => (JsonNode?)new JsonArray(h.Key, (int)h.Value.Wo, h.Value.Gebuehr, h.Value.Land, h.Value.Erwischt ? 1 : 0, Z(h.Value.Wissen))).ToArray());
         if (_still.Count > 0) teil["still"] = new JsonArray(_still.Values.Select(s => (JsonNode?)new JsonArray(s.Fahrt, s.Ziel, s.Route, s.Leiter, Z(s.Leute), Z(s.Oben), s.Ab, s.BergAb, s.BergBis, s.Gipfel, s.NeueRoute ? 1 : 0, s.Flaschen ? 1 : 0, (int)s.Wo, s.Gebuehr, s.Land, (int)s.Art)).ToArray());
     }
     private void LiesHeimlich(JsonObject teil)
     {
-        int I(JsonNode? n) => n!.GetValue<int>(); int[] L(JsonNode? n) => n!.AsArray().Select(I).ToArray(); _heimlich.Clear(); _still.Clear(); foreach (var h in teil["heimlich"]?.AsArray() ?? new JsonArray()) _heimlich[I(h![0])] = new((Heimlichkeit)I(h[1]), I(h[2]), h[3]!.GetValue<string>(), I(h[4]) != 0);
+        int I(JsonNode? n) => n!.GetValue<int>(); int[] L(JsonNode? n) => n!.AsArray().Select(I).ToArray(); _heimlich.Clear(); _still.Clear(); foreach (var h in teil["heimlich"]?.AsArray() ?? new JsonArray()) _heimlich[I(h![0])] = new((Heimlichkeit)I(h[1]), I(h[2]), h[3]!.GetValue<string>(), I(h[4]) != 0) { Wissen = h.AsArray().Count > 5 ? L(h[5]) : Array.Empty<int>() };
         foreach (var s in teil["still"]?.AsArray() ?? new JsonArray()) _still[I(s![0])] = new(I(s[0]), s[1]!.GetValue<string>(), s[2]!.GetValue<string>(), I(s[3]), L(s[4]), L(s[5]), I(s[6]), I(s[7]), I(s[8]), I(s[9]), I(s[10]) != 0, I(s[11]) != 0, (Heimlichkeit)I(s[12]), I(s[13]), s[14]!.GetValue<string>(), (Fahrtart)I(s[15]));
     }
 }

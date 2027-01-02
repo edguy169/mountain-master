@@ -296,8 +296,8 @@
  "karriere_ruhm.frage_lesung_buch": "You still owe your publisher {zahl} {zahl?reading|readings} about {ziel!the}, by {bis}.",
  "karriere_ruhm.frage_lesung_film": "You still owe {zahl} {zahl?evening|evenings} with your film about {ziel!the}, by {bis}.",
  "karriere_ruhm.antwort_lesung_halten": "Do them, the days go into your calendar (days off needed {urlaub})",
-  "karriere_ruhm.antwort_lesung_selbst": "Pick the days yourself on the week page",
-  "karriere_ruhm.lesung_selbst_notiert": "You'll put the readings into your week yourself.",
+ "karriere_ruhm.antwort_lesung_selbst": "Pick the days yourself on the week page",
+ "karriere_ruhm.lesung_selbst_notiert": "You'll put the readings into your week yourself.",
  "karriere_ruhm.antwort_lesung_ausfallen": "Skip them",
  "karriere_ruhm.frage_hall_of_fame": "You're in the Hall of Fame. A paper wants an interview.",
  "karriere_ruhm.antwort_freuen": "Just enjoy it",
@@ -416,5 +416,11 @@
  "karriere_ruhm.frage_stelle": "You were the first to climb through a feature on {ziel} ({stelle}). What should it be called?",
  "karriere_ruhm.stellenname": "{stelle}",
  "karriere_ruhm.stelle_ohne_namen": "It doesn't need a name",
- "karriere_ruhm.news_stelle": "A feature on {ziel} is now called {stelle}, after {wer}"
+ "karriere_ruhm.news_stelle": "A feature on {ziel} is now called {stelle}, after {wer}",
+ "karriere_ruhm.frage_geruecht": "{wer} is going to {ziel!the} in {monat}, and you want to go there too. What do you do?",
+ "karriere_ruhm.geruecht_mitfragen": "Ask to come along",
+ "karriere_ruhm.geruecht_schneller": "Try to get there first",
+ "karriere_ruhm.geruecht_abwarten": "Wait and see",
+ "karriere_ruhm.geruecht_ja": "{wer} is taking you along to {ziel!the}.",
+ "karriere_ruhm.geruecht_nein": "{wer} is not taking you along to {ziel!the}."
 }

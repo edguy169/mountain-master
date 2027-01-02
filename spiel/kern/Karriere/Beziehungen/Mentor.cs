@@ -132,8 +132,11 @@ public sealed partial class Beziehungsthema
         if (!WuerdeMentor(wen, ich)) { Schreibe(wen, TextRef.Von("karriere_beziehungen.mentor_nein_" + (Vorsprung(wen, ich) < D.Mentorpass.Besser ? "nicht_besser" : Wer(ich).Geburtstag.DayNumber - Wer(wen).Geburtstag.DayNumber < D.Mentorpass.Aelter * Jahr ? "zu_jung" : Schuetzlinge(wen).Count >= SchuelerHoechstens(wen) ? "voll" : "will_nicht"), ("wer", Name(wen)))); return Privatantwort.Nein; }
         return PlaneProbetour(wen) ? Privatantwort.Ja : Privatantwort.GehtNicht;
     }
+    /// <summary>Nach einer gemeinsamen Tour kann man es selbst anbieten (P273). Wer einen Mentor sucht, sagt ja.</summary>
+    public Privatantwort BietetMentor(int wen) { int ich = K.Spieler; if (!K.SpielerLebt || Hindernis(Bitte.Lehren, wen) is not null) return Privatantwort.GehtNicht; Nimm(ich, wen); return Privatantwort.Ja; }
+    public bool DarfFragen(int wer, int wen) => Erreicht(wer, wen) && (Kennt(wer, wen) || Wer(wer).Land == Wer(wen).Land || !Startregeln.Staatskader(Wer(wer).Land, K.Heute.Year) && !Startregeln.Staatskader(Wer(wen).Land, K.Heute.Year));
     /// <summary>Man kennt sich, oder ein Bekannter kennt ihn, dem man vertraut (P84).</summary>
-    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || HoertZu(wen, wer) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && k.Vertrauen >= D.Berg.Grundwert && Kennt(k.Wer, wen));
+    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || HoertZu(wen, wer) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && Kennt(k.Wer, wen) && Vertrauen(k.Wer, wer) >= D.Berg.Grundwert);
 
     /// <summary>Ab Ansehen 300 hören im eigenen Land auch Fremde zu, die selbst unter 1.000 haben, ab 1.000 alle dort und im Ausland alle unter 3.000, ab 3.000 jeder (P84).</summary>
     private bool HoertZu(int fremder, int wem)
@@ -150,7 +153,9 @@ public sealed partial class Beziehungsthema
     }
     /// <summary>Eine kleine Tour zu zweit in der Gegend dessen, der führt. Gesucht wird die bekannte Route, deren schwerste Stelle dem am nächsten kommt. Nichts, wenn es keinen Termin gibt.</summary>
     /// <param name="genau">Bei der Probetour zählt die Schwere, egal ob darüber oder darunter. Sonst höchstens so schwer.</param>
-    private Fahrt? TourZuZweit(int mentor, int ich, double soll, bool genau)
+    private Fahrt? TourZuZweit(int mentor, int ich, double soll, bool genau) => SucheTour(mentor, ich, soll, genau) is { } t ? MachAus(mentor, ich, t.Ziel, t.Route, t.Ab, t.Tage) : null;
+    private Fahrt? MachAus(int leiter, int ich, string ziel, string route, DateOnly ab, int tage) { LerntKennen(ich, leiter, Kennenlernort.UeberFreunde); return K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Tour, ziel, route, leiter, new[] { leiter, ich }, ab, tage)).Fahrt; }
+    private (string Ziel, string Route, DateOnly Ab, int Tage)? SucheTour(int mentor, int ich, double soll, bool genau)
     {
         string ziel = "", route = ""; double abstand = 99;
         foreach (string z in K.Zeit.Hausberge(mentor).Take(40))
@@ -160,9 +165,7 @@ public sealed partial class Beziehungsthema
         for (int t = 7; t < 42; t += 7)
         {
             var ab = K.Heute.AddDays(t); if (K.Expeditionen.Genehmigung(ziel, ab, 2).Stand == Genehmigungsstand.Gesperrt || !K.Fahrten.Frei(ich, ab, ab.AddDays(tage + 6)) || !K.Fahrten.Frei(mentor, ab, ab.AddDays(tage + 6))) continue;
-            LerntKennen(ich, mentor, Kennenlernort.UeberFreunde);
-            if (K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Tour, ziel, route, mentor, new[] { mentor, ich }, ab, tage)).Fahrt is not { } f) continue;
-            return f;
+            return (ziel, route, ab, tage);
         }
         return null;
     }

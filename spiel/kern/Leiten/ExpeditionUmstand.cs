@@ -29,7 +29,29 @@ public sealed partial class Expedition
     public bool HaeltFuerMoeglich(Expeditionsteilnehmer x) => GiltAlsUnmoeglich?.Invoke(this, !MitFlasche(x)) != true || Visionaer(x) || x != Chef && Visionaer(Chef) && Jetzt(x).Vertrauen(Jetzt(Chef)) >= GlaubeVertrauenAb;
 
     /// <summary>Wer unsicher ist, traut sich nach einer gescheiterten Expedition weniger, bis wieder eine Tour klappt (P297). ANNAHME: Geklappt hat sie für alle, wenn einer aus dem Team oben war. Geht es noch zu einem kleineren Ziel, entscheidet erst das.</summary>
-    private void MerkeAusgang() { if (Stand is Expeditionsstand.Laeuft or Expeditionsstand.KleineresZiel) return; foreach (var x in Leute) if (x.M.Lebt && !x.Hochtraeger) x.M.Koerper.NachScheitern = Gipfel.Count == 0; }
+    private void MerkeAusgang() { if (Stand is Expeditionsstand.Laeuft or Expeditionsstand.KleineresZiel) return; MerkeWort(); foreach (var x in Leute) if (x.M.Lebt && !x.Hochtraeger) x.M.Koerper.NachScheitern = Gipfel.Count == 0; }
+
+    private bool _amWetter;
+    /// <summary>P130: Wer oben stand, weil der Leiter sein Wort gehalten hat, dankt es ihm. Kam keiner hinauf, weil das Wetter nicht mitspielte, nimmt es niemand übel.</summary>
+    private void MerkeWort()
+    {
+        foreach (var x in Leute) if (x.Versprochen && x.WarOben && x.Nummer != Leiter) Folge(Leiter, x.Nummer, Folgeart.WortGehalten);
+        if (!_amWetter || Leute.Any(x => x.WarOben)) return;
+        var da = Da.ToArray(); for (int i = 0; i < da.Length; i++) for (int j = i + 1; j < da.Length; j++) Folge(da[i].Nummer, da[j].Nummer, Folgeart.AmWetterGescheitert);
+    }
+    /// <summary>
+    /// Nach dem Gipfel zeigt sich, wer recht hatte: Ist von denen, die weitergingen, einer tot oder verletzt, die Umgekehrten, sonst die anderen. Nahm einer alle über die Zeit mit und es ging schief, trifft es ihn.
+    /// </summary>
+    private void RechtBehalten(IReadOnlyList<Expeditionsteilnehmer> weiter, IReadOnlyList<Expeditionsteilnehmer> zurueck, Expeditionsteilnehmer? ueberzogen)
+    {
+        bool schief = weiter.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel);
+        if (ueberzogen is not null)
+        {
+            if (!schief) Folge(ueberzogen.Nummer, Leiter, Folgeart.AbspracheGebrochenGutGegangen);
+            else foreach (var x in weiter) Folge(ueberzogen.Nummer, x.Nummer, Folgeart.AlleInGefahr);
+        }
+        foreach (var a in schief ? zurueck : weiter) foreach (var b in schief ? weiter : zurueck) Folge(a.Nummer, b.Nummer, Folgeart.RechtBehalten);
+    }
 
     /// <summary>Ein Rivale am selben Berg oder ein Rekord spornt Wetteifernde an.</summary>
     /// <param name="von">Um die Etappe ab diesem Lager geht es.</param>

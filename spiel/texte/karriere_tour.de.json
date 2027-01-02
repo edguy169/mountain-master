@@ -27,7 +27,6 @@
   "karriere_tour.klettertage": "{zahl} {zahl?Klettertag|Klettertage}",
   "karriere_tour.suche": "Berg suchen",
   "karriere_tour.nichts_gefunden": "Nichts gefunden.",
-  "karriere_tour.hoehe_land": "{hoehe}, {gegend}",
   "karriere_tour.plan": "Der Plan",
   "karriere_tour.ziel": "Ziel",
   "karriere_tour.route": "Route",
@@ -76,6 +75,7 @@
   "karriere_tour.anderer_berg": "Anderer Berg",
   "karriere_tour.in_3d": "Routen in 3D",
   "karriere_tour.kein_3d": "Für diese Reise gibt es keine 3D-Karte.",
+ "karriere_tour.ohne_3d": "Keine 3D-Ansicht: {grund}",
   "karriere_tour.strecke": "Strecke",
   "karriere_tour.abenteuer": "Lange Wege ohne Klettern",
   "karriere_tour.abenteuer_ab": "Dorthin kommt man erst ab {jahr}.",
@@ -106,5 +106,10 @@
   "karriere_tour.reicht_nicht": "Für {was} reicht das Geld nicht.",
   "karriere_tour.gibt_nicht": "{was} gibt es hier nicht.",
   "karriere_tour.kader_stellt": "Stellt der Kader.",
-  "karriere_tour.ist_bestellt": "Bestellt, ist unterwegs."
+  "karriere_tour.ist_bestellt": "Bestellt, ist unterwegs.",
+ "karriere_tour.zeit_lohn": "So viel Lohn willst du dafür nicht verlieren.",
+ "karriere_tour.zeit_familie": "Zuhause will man dich nicht so lange missen.",
+ "karriere_tour.zu_spaet_fragen": "Für diesen Termin ist es zu spät zum Fragen. Fragen kannst du für eine Abreise ab {tag}.",
+ "karriere_tour.zu_spaet": "Für die anderen ist es zu spät. Nimm einen späteren Termin oder geh allein.",
+  "karriere_tour.ziel": "Ziel"
 }

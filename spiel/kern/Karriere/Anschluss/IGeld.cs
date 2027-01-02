@@ -361,6 +361,8 @@ public interface IGeld
     /// <summary>Er hat etwas veröffentlicht, das er nicht durfte. Was er damit verdient hat, geht an den Leiter (P294).</summary>
     void GegenDieRechte(int wer, int fahrtNr, int verdient) { }
     /// <summary>Ein Verein oder Staat zahlt so viel für diese Fahrt aus seiner Kasse. Was übrig bleibt, geht zurück. Gibt nein, wenn die Kasse nicht reicht.</summary>
+    /// <summary>Wie viel von den Kosten dieser Fahrt Förderer, Firmen, Stiftungen, Verlage und Sender zahlen, 0 bis 1.</summary>
+    double AnteilDerGeber(int fahrtNr) => 0;
     bool GeberZahlt(string kennung, int fahrtNr, int betrag) => false;
     /// <summary>Ein Verein oder Staat zahlt etwas sofort, das nicht in der Kasse der Fahrt steht, etwa das Geld für die Familie eines toten Hochträgers.</summary>
     bool GeberGibt(string kennung, int betrag) => false;

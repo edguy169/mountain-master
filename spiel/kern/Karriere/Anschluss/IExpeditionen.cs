@@ -103,6 +103,8 @@ public interface IExpeditionen
     Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => Genehmigung(ziel, tag, leute);
     /// <summary>Ginge er dorthin auch ohne Genehmigung (P281)?</summary>
     bool WuerdeHeimlich(int wer, string ziel, DateOnly tag) => false;
+    /// <summary>War oder ist das eine Tour ohne Genehmigung, von der noch keiner weiß?</summary>
+    bool IstHeimlich(int fahrtNr) => false;
     /// <summary>Wie er von dieser Fahrt aus gleich an diesen Berg darf.</summary>
     Weiterweg VonHierAus(int fahrtNr, int wer, string ziel, DateOnly ab) => Weiterweg.Frei;
     /// <summary>Lässt sich die Genehmigung vor Ort umschreiben, wie lange dauert es und was kostet es mehr (P185)?</summary>
@@ -206,6 +208,8 @@ public interface IExpeditionen
     /// <summary>Gibt es dort gutes Material, Medizin und Sauerstoff zu kaufen? Essen gibt es überall.</summary>
     bool MaterialVorOrt(string ziel) => false;
     /// <summary>Wie die Gruppe dieser Expedition zum Basislager geht, null ohne Anmarsch.</summary>
+    /// <summary>Das Gepäck fliegen oder tragen lassen (P158). null, wo das nicht geht.</summary>
+    Materialflug? Materialflug(int fahrtNr) => null;
     Anmarschplan? Anmarsch(int fahrtNr) => null;
     /// <summary>Der Leiter plant Ruhetage oder Tragtiere anders. Mit mehr Ruhetagen sind alle länger weg. Gibt nein, wenn jemand so lange nicht kann.</summary>
     bool SetzeAnmarsch(int fahrtNr, int? ruhetage = null, int? tiere = null) => false;

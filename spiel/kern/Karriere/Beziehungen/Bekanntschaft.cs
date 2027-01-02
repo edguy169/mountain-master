@@ -54,6 +54,13 @@ internal sealed class Adressbuch
 }
 
 /// <summary>Was zwei zusammen erlebt haben. Gibt es erst, wenn mehr war als sich zu kennen.</summary>
+/// <summary>Was Wer über Zu gehört hat.</summary>
+internal sealed record Gehoert(int Fahrt, int Wer, int Zu, int Von, double V, double S, int Am, int[] Anders)
+{
+    public JsonNode Schreibe() => new JsonArray(new JsonNode?[] { Fahrt, Wer, Zu, Von, V, S, Am }.Concat(Anders.Select(x => (JsonNode?)x)).ToArray());
+    public static Gehoert Lies(JsonArray n) { int Z(int i) => n[i]!.GetValue<int>(); return new(Z(0), Z(1), Z(2), Z(3), n[4]!.GetValue<double>(), n[5]!.GetValue<double>(), Z(6), n.Skip(7).Select(x => x!.GetValue<int>()).ToArray()); }
+}
+
 internal sealed class Paar
 {
     public Freundschaft Stufe = Freundschaft.Bekannter;
@@ -67,17 +74,22 @@ internal sealed class Paar
     public bool Familie;
     /// <summary>Auf so vielen Touren kam die Fähigkeit vor, je zwei Bit und höchstens drei (P305).</summary>
     public int Kam;
+    /// <summary>Was der mit der kleineren Nummer am anderen gemerkt hat, und umgekehrt (P305).</summary>
+    public List<byte> MerktA = new(), MerktB = new();
     public int Gute => Halbe / 2;
     public int Erlebt => Touren + Gute;
 
     public int KamVor(int f) => Kam >> 2 * f & 3;
     public void KommtVor(int f, int mal = 1) { int n = Math.Min(3, KamVor(f) + mal); Kam = Kam & ~(3 << 2 * f) | n << 2 * f; }
 
-    public JsonNode Schreibe(int a, int b) => new JsonArray(a, b, (int)Stufe + (Familie ? 8 : 0), Touren, AmSeil, Halbe, Erste, Letzte, Kam);
+    public JsonNode Schreibe(int a, int b)
+    {
+        var n = new JsonArray(a, b, (int)Stufe + (Familie ? 8 : 0), Touren, AmSeil, Halbe, Erste, Letzte, Kam); static JsonArray L(List<byte> l) => new(l.Select(x => (JsonNode?)(int)x).ToArray()); if (MerktA.Count + MerktB.Count > 0) { n.Add((JsonNode?)L(MerktA)); n.Add((JsonNode?)L(MerktB)); } return n;
+    }
     public static (int, int, Paar) Lies(JsonNode n)
     {
         int Z(int i) => n[i]!.GetValue<int>();
-        return (Z(0), Z(1), new Paar { Stufe = (Freundschaft)(Z(2) & 7), Familie = (Z(2) & 8) != 0, Touren = Z(3), AmSeil = Z(4), Halbe = Z(5), Erste = Z(6), Letzte = Z(7), Kam = Z(8) });
+        List<byte> L(int i) => n.AsArray().Count > i ? n[i]!.AsArray().Select(x => (byte)x!.GetValue<int>()).ToList() : new(); return (Z(0), Z(1), new Paar { MerktA = L(9), MerktB = L(10), Stufe = (Freundschaft)(Z(2) & 7), Familie = (Z(2) & 8) != 0, Touren = Z(3), AmSeil = Z(4), Halbe = Z(5), Erste = Z(6), Letzte = Z(7), Kam = Z(8) });
     }
 }
 

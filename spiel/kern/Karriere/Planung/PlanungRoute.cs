@@ -59,7 +59,9 @@ public sealed partial class Planungsthema
     private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.FelsFuer(r.Fels) - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.EisFuer(r.Eis) - r.Eis); return l; }
     private double Luft(int wer, Fernroute r) => Luft(Kraefte(wer), r);
     /// <summary>Auf hohen Bergen zählt auch, ob er die Höhe verträgt.</summary>
-    private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), k.Hoehe - R.HoeheBraucht(b.Hoehe)) : Luft(k, r);
+    private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), Hoehenluft(k, b)) : Luft(k, r);
+    /// <summary>Was ihm an Höhe fehlt, zählt mit Flasche nur halb.</summary>
+    private double Hoehenluft(in Kraft k, Bergblick b) { double l = k.Hoehe - R.HoeheBraucht(b.Hoehe); return l < 0 && R.MitFlasche(b.Hoehe) ? l / 2 : l; }
     private bool Mutig(UInt128 w) => R.Hat(w, "waghalsig") || R.Hat(w, "furchtlos");
 
     /// <summary>
@@ -69,15 +71,31 @@ public sealed partial class Planungsthema
     private Routenwahl? Bewerte(Blick s, Bergblick b, Routenblick r, Zielgewicht gewicht, bool winter, bool allein, double luftAb, double unbekannt = 0, bool alsWeg = false)
     {
         double luft = Luft(s.Kraft, b, r.Route); if (luft < luftAb || r.Bigwall && s.NieBigwall || winter && s.NieWinter || allein && s.NieAllein) return null; bool neu = !r.Route.Bekannt;
-        double gefahr = R.Gefahr(luft, b.Hoehe, s.Kraft.Hoehe, neu, r.Route.Gefahr, winter, allein, false); ref double grenze = ref s.Grenzen[(int)gewicht * 2 + (neu ? 1 : 0)]; if (double.IsNaN(grenze)) grenze = Grenze(s.Wer, s.W, gewicht, neu); if (gefahr > grenze) return null; bool frei = !K.Ruhm.SchonGeschafft(b.Id); var (n, g) = WieGross(s.K, b, r, winter, allein, frei, alsWeg ? s.Arten | Kletterart.Hoehe : s.Arten);
+        double gefahr = R.Gefahr(luft, b.Hoehe, s.Kraft.Hoehe, neu, neu ? r.Route.Gefahr * s.SiehtGefahr : r.Route.Gefahr, winter, allein, false); ref double grenze = ref s.Grenzen[(int)gewicht * 2 + (neu ? 1 : 0)]; if (double.IsNaN(grenze)) grenze = Grenze(s.Wer, s.W, gewicht, neu); if (gefahr > grenze) return null; double pause = 1; if (!s.Alles && gewicht != Zielgewicht.Traum && s.Zuletzt.TryGetValue(r.Route.Id, out var war)) { if (!war.Oben && war.Mal >= 2) return null; if (war.Oben) pause = R.Passt(9); } bool frei = !K.Ruhm.SchonGeschafft(b.Id); var (n, g) = WieGross(s.K, b, r, winter, allein, frei, alsWeg ? s.Arten | Kletterart.Hoehe : s.Arten);
         // Etwas Großes in einer fremden Art plant keiner von sich aus. Normale Touren schon, aber was er sonst mag, zählt dort nicht (P350)
-        double passt = alsWeg || gewicht == Zielgewicht.Traum ? 1 : PasstZuIhm(s.K, s.Arten, b, r); if (passt <= 0) { if (!s.Alles && (gewicht >= Zielgewicht.Gross || g >= Zielgroesse.Gross || b.Expedition)) return null; double y = R.Passt(luft) * R.MalFremd; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) y *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) y *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, y, unbekannt, n, g, winter, allein); }
-        double x = passt * R.Passt(luft) * Math.Pow(R.MalVorliebe, Planungsregeln.Zahl((frei ? r.Mag | s.MagErstes : r.Mag) & s.W) + (winter && s.MagWinter ? 1 : 0) + (allein && s.MagAllein ? 1 : 0)) * Math.Pow(R.MalEigenschaft, Planungsregeln.Zahl((frei ? r.Reiz | s.ReizErstes : r.Reiz) & s.W)); if (neu || frei) x *= R.MalErstes;
-        if (neu && s.MagNeu) x *= R.MalIdee; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) x *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) x *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, x, unbekannt, n, g, winter, allein);
+        double passt = alsWeg || gewicht == Zielgewicht.Traum ? 1 : PasstZuIhm(s.K, s.Arten, b, r); if (passt <= 0) { if (!s.Alles && (gewicht >= Zielgewicht.Gross || g >= Zielgroesse.Gross || b.Expedition)) return null; double y = Schwer(s, b, r, luft, gewicht) * R.MalFremd * pause; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) y *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) y *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, y, unbekannt, n, g, winter, allein); }
+        double x = passt * Schwer(s, b, r, luft, gewicht) * Math.Pow(R.MalVorliebe, Planungsregeln.Zahl((frei ? r.Mag | s.MagErstes : r.Mag) & s.W) + (winter && s.MagWinter ? 1 : 0) + (allein && s.MagAllein ? 1 : 0)) * Math.Pow(R.MalEigenschaft, Planungsregeln.Zahl((frei ? r.Reiz | s.ReizErstes : r.Reiz) & s.W)); if (neu || frei) x *= R.MalErstes;
+        if (neu && s.MagNeu) x *= R.MalIdee; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) x *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) x *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, x * pause, unbekannt, n, g, winter, allein);
+    }
+    /// <summary>
+    /// Wie gut die Schwere zu ihm passt (P217). An einem Berg, auf dem er noch nie oben war, nimmt er zuerst den bekannten Weg, wenn er den kann (WM-FUNDE, V F7).
+    /// ANNAHME: Ein Weg über seinem Können zählt dort höchstens halb so viel wie der leichteste. Für den Lebenstraum gilt das nicht.
+    /// </summary>
+    private double Schwer(Blick s, Bergblick b, Routenblick r, double luft, Zielgewicht gewicht)
+    {
+        double x = R.Passt(luft); if (s.Alles || luft >= 0 || r.Leichtester || !r.Route.Bekannt || gewicht == Zielgewicht.Traum || s.K.Oben.Contains(b.Id) || s.K.Merkliste.Any(m => m.Route == r.Route.Id) || LeichtesteRoute(b.Id) is not { } leicht || Luft(s.Kraft, b, leicht.Route) is var l && l <= luft) return x; return Math.Min(x, R.Passt(l) / 2);
+    }
+    /// <summary>Wie oft er im letzten halben Jahr auf einer Route war und ob er oben stand. Danach braucht ein Ziel eine Pause (WM-FUNDE, V F8): nach dem Erfolg, und nach zwei Fehlschlägen hintereinander kommt es gar nicht infrage. ANNAHME: so lange wie zwischen zwei Mal Nachdenken.</summary>
+    private Dictionary<string, (int Mal, bool Oben)> Zuletzt(int wer)
+    {
+        var aus = new Dictionary<string, (int, bool)>(StringComparer.Ordinal); var l = K.Ruhm.TourenVon(wer); var ab = K.Heute.AddDays(-R.NeuNachdenken); for (int i = l.Count - 1; i >= 0 && l[i].Tag >= ab; i--) { var t = l[i]; if (t.Route.Length == 0) continue; bool oben = t.Oben.Contains(wer); var (mal, schon) = aus.GetValueOrDefault(t.Route); aus[t.Route] = (mal + (oben || schon ? 0 : 1), schon || oben); } return aus;
     }
     /// <summary>Was sich an jemandem während einer Entscheidung nicht ändert. Bei tausend Bergen lohnt es sich, nur einmal nachzusehen.</summary>
-    private sealed class Blick { public required int Wer; public required Denkstand K; public required UInt128 W, MagErstes, ReizErstes; public required Kraft Kraft; public required bool NieBigwall, NieWinter, NieAllein, MagWinter, MagAllein, MagNeu; public required Kletterart Arten; public bool Alles; public readonly double[] Grenzen = { double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN }; }
-    private Blick Sieht(int wer, Denkstand k, UInt128 w, in Kraft kraft) => new() { Wer = wer, K = k, W = w, Kraft = kraft, MagErstes = R.Wort("mag erstbesteigungen"), ReizErstes = R.Wort("abenteuerlustig") | R.Wort("visionär"), NieBigwall = R.Hat(w, "nie bigwall"), NieWinter = R.Hat(w, "nie winter"), NieAllein = R.Hat(w, "nie allein"), MagWinter = R.Hat(w, "mag winter"), MagAllein = R.Hat(w, "mag allein"), MagNeu = R.Hat(w, "mag neue routen"), Arten = Arten(wer, k) };
+    private sealed class Blick { public required int Wer; public required Denkstand K; public required UInt128 W, MagErstes, ReizErstes; public required Kraft Kraft; public required bool NieBigwall, NieWinter, NieAllein, MagWinter, MagAllein, MagNeu; public required Kletterart Arten; public required Dictionary<string, (int Mal, bool Oben)> Zuletzt; public required double SiehtGefahr; public bool Alles; public readonly double[] Grenzen = { double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN }; }
+    private Blick Sieht(int wer, Denkstand k, UInt128 w, in Kraft kraft) => new() { Wer = wer, K = k, W = w, Kraft = kraft, MagErstes = R.Wort("mag erstbesteigungen"), ReizErstes = R.Wort("abenteuerlustig") | R.Wort("visionär"), NieBigwall = R.Hat(w, "nie bigwall"), NieWinter = R.Hat(w, "nie winter"), NieAllein = R.Hat(w, "nie allein"), MagWinter = R.Hat(w, "mag winter"), MagAllein = R.Hat(w, "mag allein"), MagNeu = R.Hat(w, "mag neue routen"), Arten = Arten(wer, k), Zuletzt = Zuletzt(wer), SiehtGefahr = Wissen.Erkennt(K.Leute.Koennen(wer, Faehigkeit.Risiko)) };
+    private Wissensregeln? _wissen;
+    /// <summary>Was er an einer Linie nicht bemerkt hat, fehlt in seiner Schätzung, und er hält sie für sicherer, als sie ist (P222).</summary>
+    private Wissensregeln Wissen => _wissen ??= new Wissensregeln(K.Regeln.Daten["wissen_und_wege"], K.Regeln.Daten["wissen_lernen"]);
 
     /// <summary>Die Route an einem bestimmten Berg, die ihm für dieses Ziel am besten gefällt.</summary>
     /// <param name="ziel">Muss sie zu einem Ziel von seiner Liste passen, etwa durch die Nordwand führen?</param>
@@ -239,11 +257,18 @@ public sealed partial class Planungsthema
         int preis = K.Zeit.Weiterweg(wer, von.Ziel, ziel, K.Heute)?.Preis ?? 0, gespart = (K.Geld.WerZahltReise(von.Nr, wer) == Reisezahler.Selbst ? K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten / 2 : 0) + (K.Geld.ReiseFrei(neu, wer) ? 0 : K.Zeit.Reise(wer, ziel, ab).Kosten / 2 - preis); if (gespart > 0) K.Geld.SpartHeimreise(neu, wer, gespart); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
     }
 
+    /// <summary>Geht beides, verschiebt er das Kleinere (P227). Das geht nur mit einer Tour, die er selbst leitet und für die er keine Genehmigung braucht, und nur, wenn bald danach alle können. Gibt den neuen Tag.</summary>
+    private DateOnly? GehtBeides(int wer, Fahrt alt, DateOnly? bisNeu)
+    {
+        if (bisNeu is not { } bis || alt.Leiter != wer || alt.Stand != Fahrtstand.Geplant || alt.Art != Fahrtart.Tour || K.Expeditionen.Genehmigung(wer, alt.Ziel, alt.Abreise, alt.Leute.Count).Stand != Genehmigungsstand.Unnoetig) return null; int dauer = Tag(alt.Rueckkehr) - Tag(alt.Abreise); var gut = K.Zeit.GuteMonate(alt.Ziel);
+        for (int d = 7; d <= R.NeuNachdenken; d += 7) { var ab = bis.AddDays(d); if (!gut.Contains(ab.Month) || !alt.Leute.All(l => K.Fahrten.Frei(l, ab, ab.AddDays(dauer), alt)) || !DarfFehlen(wer, ab, ab.AddDays(dauer - 1), Zielgewicht.Normal)) continue; return ab; } return null;
+    }
+
     // ---- Besseres Angebot (P227) ------------------------------------------------------------------------------------------------------------------
 
-    public Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten)
+    public Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten, DateOnly? bisNeu = null)
     {
         var a = Gewicht(wer, alt.Ziel, alt.Route); var n = Gewicht(wer, ziel, route); bool bezahlt = Tag(alt.Abreise) - HeuteNr <= (alt.Art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour); double verlust = bezahlt ? K.Geld.Kosten(wer, alt.Ziel, alt.Art, alt.Leute.Count, alt.Abreise, Tag(alt.BergBis) - Tag(alt.BergAb) + 1).Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)Math.Max(1, alt.Leute.Count) : 0; double da = Math.Max(0, K.Geld.Konto(wer));
-        return R.Angebot(a, n, false, verlust, da, kosten, da - verlust + (n >= Zielgewicht.Gross ? K.Geld.TrautSichKredit(wer, n == Zielgewicht.Traum) : 0), alt.Leiter != wer, Wesen(wer), alt.Leiter != wer && K.Beziehungen.Sympathie(wer, alt.Leiter) >= R.FreundAb);
+        return R.Angebot(a, n, n >= a && GehtBeides(wer, alt, bisNeu) is not null, verlust, da, kosten, da - verlust + (n >= Zielgewicht.Gross ? K.Geld.TrautSichKredit(wer, n == Zielgewicht.Traum) : 0), alt.Leiter != wer, Wesen(wer), alt.Leiter != wer && K.Beziehungen.Sympathie(wer, alt.Leiter) >= R.FreundAb);
     }
 }

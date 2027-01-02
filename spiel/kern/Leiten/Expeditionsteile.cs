@@ -28,6 +28,12 @@ public enum Folgeart : byte
     GutZusammengearbeitet,
     /// <summary>Jemand im Team ist gestorben, und der Abgebrühte macht einfach weiter. Das nehmen ihm die Mitfühlenden übel (P297).</summary>
     MachtEinfachWeiter,
+    /// <summary>Der versprochene Platz ist gehalten worden.</summary>
+    WortGehalten,
+    AmWetterGescheitert,
+    /// <summary>Beim Weitergehen oder Umkehren recht behalten.</summary>
+    RechtBehalten,
+    AlleInGefahr,
 }
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>

@@ -376,7 +376,8 @@ public sealed partial class Expedition
         Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t)).Mit(("los_uhr", ((los % 24) + 24) % 24), ("stunden", Math.Max(1, (int)Math.Round(gedacht))));
         void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
-        void Um(double uhr, Umkehrgrund grund) { hinunter *= Berg.ObenSturm(Heute, uhr) ? 1 + 1 / Berg.MerktStunden(Blick(t)) : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)).Mit(("grund", grund), ("gipfeltag", true)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }
+        var schonUnten = new List<Expeditionsteilnehmer>(); Expeditionsteilnehmer? ueberzogen = null;        // wer anders entschied, und wer alle über die Zeit mitnahm
+        void Um(double uhr, Umkehrgrund grund) { _amWetter |= grund == Umkehrgrund.Wetter; hinunter *= Berg.ObenSturm(Heute, uhr) ? 1 + 1 / Berg.MerktStunden(Blick(t)) : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)).Mit(("grund", grund), ("gipfeltag", true)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }
         foreach (var x in t) NutzeAb(x, b, t, true); SchwererTag(Tourlage.WeiterOderUmkehren, t);
         // Mal hat man einen guten Tag, mal einen schlechten. Und an der Flasche geht manchmal das Gerät kaputt, wie unterwegs auch (P98)
         var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in nimmt) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
@@ -413,7 +414,7 @@ public sealed partial class Expedition
                 var weiter0 = pers.Where((p, i) => ZuViel(p) && E.Gefahr(p, wege[i][0]) <= E.Grenze(p, Umstand(Von(p.Nummer), Letztes, halb > 0))).Select(p => Von(p.Nummer)).ToArray();
                 if (weiter0.Length > 0 && weiter0.Length < pers.Length)
                 {
-                    foreach (var x in t.Where(x => x.M.Lebt && !weiter0.Contains(x)).ToArray()) { if (halb == 0) LegtFlaschenAb(x); else { Melde("berg.umkehr", los + hinauf / 2, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Warum(rest)), ("gipfeltag", true)); VomGipfel(x, b, hinunter * .6, los + hinauf / 2, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); } t.Remove(x); }
+                    foreach (var x in t.Where(x => x.M.Lebt && !weiter0.Contains(x)).ToArray()) { schonUnten.Add(x); if (halb == 0) LegtFlaschenAb(x); else { Melde("berg.umkehr", los + hinauf / 2, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Warum(rest)), ("gipfeltag", true)); VomGipfel(x, b, hinunter * .6, los + hinauf / 2, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); } t.Remove(x); }
                     pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); be = null!;
                 }
             }
@@ -443,14 +444,15 @@ public sealed partial class Expedition
                 // Wer zu viel will, sich nicht an die Zeit hält und es sich zutraut, geht trotzdem weiter. Die anderen kehren um (EICHEN-K Punkt 4)
                 var trotz = t.Where(x => x.M.Lebt && x.Nummer != fuehrer.Nummer).Where(x => { var p = Jetzt(x); return ZuViel(p) && !L.HaeltAbsprache(p, chef, x.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, p.Sympathie(chef) >= Leiterregeln.FreundAb) && E.Gefahr(p, Sicht(b, p, 1.1) with { Stunden = oben - umkehr, Chance = b.Chance * .4, Nacht = dunkel, KaltDanach = KaltNach(x, Letztes, umkehr, oben - umkehr, hinunter, x.M.Koerper.Flasche) }) <= E.Grenze(p, Umstand(x, Letztes, true)); }).ToArray();
                 if (trotz.Length == 0) { Um(umkehr, Umkehrgrund.ZuSpaet); return; }
-                foreach (var x in t.Where(x => x.M.Lebt && !trotz.Contains(x)).ToArray()) { Melde("berg.umkehr", umkehr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Umkehrgrund.ZuSpaet), ("gipfeltag", true)); VomGipfel(x, b, hinunter * .6, umkehr, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); t.Remove(x); }
+                foreach (var x in t.Where(x => x.M.Lebt && !trotz.Contains(x)).ToArray()) { schonUnten.Add(x); Melde("berg.umkehr", umkehr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Umkehrgrund.ZuSpaet), ("gipfeltag", true)); VomGipfel(x, b, hinunter * .6, umkehr, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); t.Remove(x); }
                 Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { trotz[0].Nummer }, new object[] { umkehr }).Mit(("stunden", Math.Max(1, (int)Math.Round(oben - umkehr)))); frei = true;
             }
-            if (!frei) { Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }).Mit(("stunden", Math.Max(1, (int)Math.Round(oben - umkehr)))); Folge(fuehrer.Nummer, Leiter, Folgeart.AbspracheGebrochenGutGegangen); }
+            if (!frei) { Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }).Mit(("stunden", Math.Max(1, (int)Math.Round(oben - umkehr)))); ueberzogen = fuehrer; }
         }
         foreach (var x in t) { x.WarOben = true; Erreicht(x, Letztes, 1); G.Erlebt(x.M.Koerper, x.M.Gemuet, x.M.Wesen, Erlebnis.ZielGeschafft, Uhr(oben % 24), _w, (int)x.M.Ziel); } Melde(Berg.OhneGipfel ? "berg.route_fertig" : "berg.gipfel", oben % 24, Letztes, werte: new[] { Ort(Letztes + 1), oben % 24 }, dazu: Nr(t)).Mit(("bis_uhr", umkehr % 24), ("zu_spaet", oben > umkehr), ("dunkel_abstieg", dunkel)); Gipfel.Add((Heute, Nr(t))); Geschafft(t);
         bool sturm = Berg.ObenSturm(Heute, oben + hinunter / 2); if (sturm) { Melde("berg.sturm", (oben + 1) % 24, Letztes, dazu: Nr(t)); dunkel |= oben + 1.5 * hinunter > 19; }
         foreach (var x in t.ToArray()) VomGipfel(x, b, hinunter * (dunkel ? 1.5 : 1) * (sturm ? 1.5 : 1), oben, t, b.Her is null ? dunkel ? .8 : .4 : dunkel ? 1.5 : 1);
+        RechtBehalten(t, schonUnten, ueberzogen);
         Schluss(true);
     }
     /// <summary>Was er für sich selbst an Reserve will: die Werte aus dem Konzept (Mutige 10, normale 30, vorsichtige 50 %, Sture die Hälfte). Der Leiter plant mit den höheren aus EICHEN-B (EICHEN-F).</summary>

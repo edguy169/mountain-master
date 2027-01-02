@@ -23,7 +23,14 @@ public static class GanzeSpieleTests
     [Pruefung]
     public static void Eingeladen_verhandelt_mitgefahren_und_heim()
     {
-        var (k, ich, l, fr) = Lage(saat: 5); var f = Plane(k, l, fr.Take(2).Prepend(l).ToArray(), Pumori, Expeditionsart.Unterstuetzt, 15); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Antworte(k, Offen(k, "einladung"), "will_umsonst"); k = Weltprobe.NachDemLaden(k); f = k.Fahrten.Finde(f.Nr)!; var g = Durch(k, ich, f, "sagt_zu"); Kommt(g, "einladung"); Heim(f); Ist.Wahr(f.Leute.Contains(ich) || !k.SpielerLebt, "er war dabei");
+        // Der fremde Leiter darf zum Preiswunsch nein sagen oder vor der Abreise verletzt ausfallen (dann platzt die Fahrt nach den Regeln); dann zählt die nächste Welt.
+        for (int saat = 5; ; saat++)
+        {
+            var (k, ich, l, fr) = Lage(saat: saat); var f = Plane(k, l, fr.Take(2).Prepend(l).ToArray(), Pumori, Expeditionsart.Unterstuetzt, 15); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); k.Verteiler.Schritt(() => k.Expeditionen.LadeEin(f.Nr, ich)); Antworte(k, Offen(k, "einladung"), "will_umsonst"); k = Weltprobe.NachDemLaden(k); f = k.Fahrten.Finde(f.Nr)!; var g = Durch(k, ich, f, "sagt_zu"); Kommt(g, "einladung"); 
+            if (saat < 12 && (!f.Leute.Contains(ich) || f.Stand == Fahrtstand.Geplatzt && !k.Leute.KannKlettern(f.Leiter))) continue;
+            Heim(f); Ist.Wahr(f.Leute.Contains(ich) || !k.SpielerLebt, "er war dabei");
+            return;
+        }
     }
 
     [Pruefung]

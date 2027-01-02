@@ -98,8 +98,10 @@ public sealed partial class Geldthema
         var tier = K.Zeit.Anmarsch(ziel, jahr).Tier; double mitTieren = K.Kern.Marschregeln.KostenMal(tier);
         // Nimmt der Leiter weniger Tiere, als etwas zu tragen hätten, spart er nur den Teil davon
         if (plan?.Tiere is { } tiere && tier != Leiten.Tragtier.Keins && K.Kern.Marschregeln.Kolonne(K.Kern.Marschregeln.KgJeKopf * alle, tier, int.MaxValue).Tiere is > 0 and var hoechstens) mitTieren = 1 - (1 - mitTieren) * Math.Min(1, tiere / (double)hoechstens);
-        l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * alle * (krieg ? 2 : 1)) + (plan is null ? 0 : (int)Math.Round(plan.Hochtraeger.Select((n, i) => n * K.Kern.Hochtraegerregeln.AmTag((Hochtraegerstufe)i)).Sum() * bergtage * (krieg ? 2 : 1)))));
-        l.Add(new(Zahlgrund.Reise, Math.Max(0, (int)Math.Round(fracht * leute) + K.Zeit.GepaeckMehr(leiter, ziel, abreise, fracht)) + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
+        int tragen = (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * alle * (krieg ? 2 : 1)), geflogen = 0;
+        if (K.Zeit.Materialflug(leiter, ziel, abreise, K.Kern.Marschregeln.KgJeKopf * alle, tragen) is { An: true } mf) (tragen, geflogen) = (tragen - mf.Spart, mf.Preis);
+        l.Add(new(Zahlgrund.Traeger, tragen + (plan is null ? 0 : (int)Math.Round(plan.Hochtraeger.Select((n, i) => n * K.Kern.Hochtraegerregeln.AmTag((Hochtraegerstufe)i)).Sum() * bergtage * (krieg ? 2 : 1)))));
+        l.Add(new(Zahlgrund.Reise, Math.Max(0, (int)Math.Round(fracht * leute) + K.Zeit.GepaeckMehr(leiter, ziel, abreise, fracht, leute)) + geflogen + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
         return new Fahrtkosten(l, (int)Math.Round(essen + material + fracht));
     }
 

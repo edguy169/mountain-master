@@ -149,4 +149,53 @@ public static class Fix15DTests
         var neu = Kern.Welt.EigeneKarte.Laden(ich.Speichern(), w.Gelaende.Berg, new Kern.Welt.Szenewissen(w.Gelaende.Berg));
         Ist.Wahr(felder.Select((f, i) => Spanne(neu, f) == nachher[i]).All(x => x), "nach dem Laden gleich");
     }
+
+    /// <summary>F27: Schneegefahr kennt man nur bis zum nächsten Schnee oder Sturm, Seracs und Rinnen dauerhaft (P104, P168).</summary>
+    [Pruefung("gegend")]
+    public static void F27_Schneegefahr_kennt_man_nur_bis_zum_naechsten_Wetter()
+    {
+        var w = new Kern.Welt.WeltAmBerg(Welt.JahrTests.Daten, Welt.Probenhilfe.Gelaende(Ort.Everest), 1970, 5);
+        var g = w.Gelaende; var k = w.Karte(1);
+        var schnee = Enumerable.Range(0, g.N).Where(f => g.StufeLawine[f] > 0 && g.StufeStein[f] == 0 && g.StufeSerac[f] == 0 && k.Grau(f)).Take(200).ToArray();
+        var serac = Enumerable.Range(0, g.N).Where(f => g.StufeSerac[f] > 0 && k.Grau(f)).Take(200).ToArray();
+        Ist.Wahr(schnee.Length > 50 && serac.Length > 50, "beides gibt es");
+        int januar = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 1, 10)), maerz = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 3, 10));
+        var s = new double[g.N]; var h = new double[g.N];
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        k.Lerne(schnee.Concat(serac), 2);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        Ist.Wahr(schnee.Any(f => Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) > .01), "gesehen, also eigene Zahl");
+        var neu = Kern.Welt.EigeneKarte.Laden(k.Speichern(), g.Berg, k.Szene);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, maerz, s, h);
+        Ist.Wahr(w.GeschneitOderGestuermt(januar, maerz), "in zwei Monaten gab es Wetter");
+        Ist.Wahr(schnee.All(f => k.Gefahr(f) == Kern.Welt.Wissensstufe.Grau && Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) < .01), "Schnee: wieder unbekannt");
+        Ist.Wahr(serac.All(f => k.Gefahr(f) != Kern.Welt.Wissensstufe.Grau), "Seracs: gemerkt");
+        Ist.Wahr(schnee.All(f => k.Schwierigkeit(f) != Kern.Welt.Wissensstufe.Grau), "wie schwer es ist, weiß er noch");
+        Ist.Gleich(januar, neu.Speichern()["wetter_tag"]!.GetValue<int>(), "der Tag steht im Spielstand");
+    }
+
+    /// <summary>F28: Die Anlässe für Vertrauen, die im Konzept stehen, zählen auch auf der Expedition (P130).</summary>
+    [Pruefung]
+    public static void F28_Anlaesse_fuer_Vertrauen_auf_der_Expedition()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t); var da = x.Da.Where(l => l.Nummer != x.Leiter).Take(4).ToList();
+        var verborgen = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance;
+        void Nach(Expeditionsteilnehmer? ueberzogen) => typeof(Expedition).GetMethod("RechtBehalten", verborgen)!.Invoke(x, new object?[] { da.Take(2).ToList(), da.Skip(2).ToList(), ueberzogen });
+        int Zahl(Folgeart art) => x.Folgen.Count(f => f.Art == art);
+
+        Nach(null);
+        Ist.Gleich(4, Zahl(Folgeart.RechtBehalten), "gut gegangen: die zwei, die weitergingen, hatten recht");
+        Ist.Wahr(x.Folgen.Where(f => f.Art == Folgeart.RechtBehalten).All(f => f.Wer == da[0].Nummer || f.Wer == da[1].Nummer), "und niemand sonst");
+        Nach(da[0]);
+        Ist.Gleich(1, Zahl(Folgeart.AbspracheGebrochenGutGegangen), "über die Zeit, gut gegangen");
+        var leiden = (System.Collections.Generic.List<MountainMaster.Kern.Leiden>)da[1].M.Koerper.Leiden; var l0 = (MountainMaster.Kern.Leiden)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(MountainMaster.Kern.Leiden)); typeof(MountainMaster.Kern.Leiden).GetProperty("Stufe")!.SetValue(l0, MountainMaster.Kern.Stufe.Schwer); leiden.Add(l0);
+        int vorher = x.Folgen.Count; Nach(da[0]);
+        var neu = x.Folgen.Skip(vorher).ToList();
+        Ist.Gleich(1, neu.Count(f => f.Art == Folgeart.AlleInGefahr && f.Wer == da[0].Nummer), "schief gegangen: er hat alle in Gefahr gebracht");
+        Ist.Wahr(neu.Where(f => f.Art == Folgeart.RechtBehalten).All(f => f.Wer == da[2].Nummer || f.Wer == da[3].Nummer), "jetzt hatten die Umgekehrten recht");
+
+        typeof(Expedition).GetField("_amWetter", verborgen)!.SetValue(x, true);
+        typeof(Expedition).GetMethod("MerkeWort", verborgen)!.Invoke(x, null);
+        Ist.Wahr(Zahl(Folgeart.AmWetterGescheitert) > 0, "am Wetter gescheitert");
+    }
 }

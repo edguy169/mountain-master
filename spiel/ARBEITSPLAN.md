@@ -98,3 +98,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **02.01.2027, 10:50 Uhr, Entscheidung des Auftraggebers:** Prototyp eichen erst, wenn alles andere am Prototyp erledigt ist (Ziel heute). World Mode eichen erst, wenn alles am World Mode und das Eichen des Prototyps fertig sind. S4e behebt jetzt Fehler (`AUFTRAG_FIX16.md`), EICHEN-S ist gesperrt bis zur Freigabe. Vorher fertig: S4e FIX-16, 5G FIX-15 D, G1 KARTEN-S 11, 5H STABIL, TEXTE 2 Punkte 1 bis 3, Nachkontrolle.
 
 **02.01.2027, 11:25 Uhr:** FIX-17 (weniger unnötige Wege am Achttausender, Zahl der Lager) an 5D, muss vor dem Eichen fertig sein.
+
+**02.01.2027, 12:40 Uhr:** S4c WM-LÜCKEN D und WM-FUNDE 5 angenommen (18 Prüfungen nachgelaufen, alle in Ordnung). Fragen 3 bis 10 wie gebaut. Frage 1 (Nachschub unterwegs bezahlen, Flug mit dem Kleinflugzeug) wird gebaut. Frage 2 (Reise zum Nordpol) kommt zu den offenen Zahlen. Gast bei einer Firma bleibt gestrichen, so steht es im Konzept.

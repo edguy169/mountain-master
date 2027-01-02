@@ -102,7 +102,7 @@ public sealed class Schnee
     public double Mitte(int stufe) => (stufe + .5) * _stufeM;
     private readonly int _altFestTage; private readonly System.Collections.Concurrent.ConcurrentDictionary<(int, DateOnly), bool> _altFest = new();
     /// <summary>Alter Schnee ohne Neuschnee ist fest, wenn er in den letzten Tagen mittags getaut und nachts wieder gefroren hat. Darum gehen im Sommer der Alpen kaum Schneebretter ab, im Winter und hoch im Himalaya schon (EICHEN-Q).</summary>
-    public bool AltFest(int stufe, DateOnly tag) => _altFestTage > 0 && _altFest.GetOrAdd((stufe, tag), k => { for (int i = 0; i < _altFestTage; i++) if (_wetter.Um(_zone, Mitte(k.Item1), k.Item2.AddDays(-i), 12).Grad > 0) return true; return false; });
+    public bool AltFest(int stufe, DateOnly tag) => _altFestTage > 0 && _altFest.GetOrAdd((stufe, tag), k => { for (int i = 0; i < _altFestTage && _wetter.Hat(k.Item2.AddDays(-i)); i++) if (_wetter.Um(_zone, Mitte(k.Item1), k.Item2.AddDays(-i), 12).Grad > 0) return true; return false; });
     private static int Richtung8(byte schritte) => schritte == 255 ? OhneRichtung : (int)Math.Round(schritte * 2 / 45.0, MidpointRounding.AwayFromZero) % 8;
 
     // Ein Lawinenhang geht als Ganzes ab, deshalb hat er eine Höhe und eine Richtung: das Mittel seiner Felder nach Fläche

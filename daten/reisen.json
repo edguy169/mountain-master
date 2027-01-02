@@ -63,7 +63,7 @@
   "arm": ["Afghanistan", "Pakistan", "Indien", "Nepal", "Bhutan", "Indonesien", "Jordanien", "Marokko", "Algeria", "Algerien", "Niger", "Chad", "Cameroon", "Äthiopien", "Kenia", "Tansania", "Uganda", "Rwanda", "Malawi", "Mexiko", "Guatemala", "Costa Rica", "Kolumbien", "Ecuador", "Peru", "Bolivien", "Guyana", "China", "Mongolei", "Africa", "South America"]
  },
  "landmassen": {
-  "_": "Der Reihe nach, das erste passende Rechteck gilt: Breite von bis, Länge von bis. Was nirgends passt, ist Eurasien. ANNAHME: Die Sahara trennt Nordafrika vom Rest, und nach Südkorea kommt man nur übers Meer",
+  "_": "Der Reihe nach, das erste passende Rechteck gilt: Breite von bis, Länge von bis. Was nirgends passt, ist Eurasien. ANNAHME: Die Sahara trennt Nordafrika vom Rest, nach Südkorea kommt man nur übers Meer, zwischen Nord- und Südamerika gibt es keine Straße und nach Alaska fährt man mit der Fähre",
   "liste": [
    ["Arktis", 84, 90, -180, 180],
    ["Antarktis", -90, -60, -180, 180],
@@ -84,6 +84,8 @@
    ["Lord Howe", -32, -31, 158.5, 160],
    ["Südamerika", -56, 7, -82, -34],
    ["Südamerika", 7, 12.6, -79.5, -34],
+   ["Alaska", 54, 72, -170, -140.9],
+   ["Alaska", 56, 59.95, -140.9, -134],
    ["Nordamerika", 7, 76, -170, -50],
    ["Nordafrika", 17, 35.95, -18, 32.5],
    ["Afrika", -35, 17, -18, 32.5],
@@ -97,7 +99,7 @@
    ["Eurasien", "Nordafrika"],
    ["Neuseeland Nord", "Neuseeland Süd"],
    ["Australien", "Tasmanien"],
-   ["Nordamerika", "Südamerika"]
+   ["Nordamerika", "Alaska"]
   ]
  },
  "haefen_dazu": [

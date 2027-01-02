@@ -16,13 +16,15 @@ public sealed partial class Planungsregeln
     public int Touren(Bedeutung b) => _touren[(int)b];
     /// <summary>So viele Schritte dürfen noch fehlen, damit er sich an seinen Traum traut (P217, Vorlage saison_probe).</summary>
     public int TrautSich(UInt128 w) => Hat(w, "waghalsig") ? _trautMutig : Hat(w, "vorsichtig") ? _trautVorsichtig : _traut;
+    /// <summary>Bis dahin muss man jemanden gefragt haben (P84).</summary>
+    public DateOnly FragenBis(DateOnly ab, int tage, bool expedition) => expedition ? ab.AddMonths(-_spaetExped) : ab.AddDays(tage <= 3 ? -_spaetWochenende : -_spaetTour); private int _spaetWochenende, _spaetTour, _spaetExped;
     /// <summary>So viele Tage dauert eine Antwort (P84).</summary>
     public int Antwort(Vorhabenart art, bool expedition, int jahr) => art == Vorhabenart.Wochenende ? _antwortWochenende : !expedition ? _antwortTour : jahr >= 2000 ? _antwortExped2000 : _antwortExped;
 
     private void LiesSaison(Datenbestand d)
     {
         var s = D.GetProperty("saison"); (NeuNachdenken, VorausJahre, WartetWochenenden, FesteSchritteFehlen) = (I(s, "neu_nachdenken_tage"), I(s, "voraus_jahre"), I(s, "schoenes_wochenende_warten"), I(s, "feste_schritte_fehlen_hoechstens"));
-        var f = s.GetProperty("fragen_tage_vorher"); (FragtTour, FragtExpedition) = (I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
+        var sp = s.GetProperty("spaetestens_fragen"); (_spaetWochenende, _spaetTour, _spaetExped) = (I(sp, "wochenende"), I(sp, "tour"), I(sp, "expedition_monate")); var f = s.GetProperty("fragen_tage_vorher"); (FragtTour, FragtExpedition) = (I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
         _wochenenden = Wichtig.Select(n => I(s.GetProperty("wochenenden_im_halben_jahr"), n)).ToArray(); _touren = Wichtig.Select(n => I(s.GetProperty("touren_im_halben_jahr"), n)).ToArray(); var t = s.GetProperty("traut_sich"); (_traut, _trautMutig, _trautVorsichtig) = (I(t, "normal"), I(t, "waghalsig"), I(t, "vorsichtig"));
         var g = D.GetProperty("geld"); (SparenMal, GeldLuft, MitHoffnungAb, PruefenVorFrist) = (Z(g, "sparen_mal"), Z(g, "luft"), Z(g, "mit_hoffnung_ab"), I(g, "pruefen_vor_frist_tage")); var ff = d["geld"].GetProperty("fahrt").GetProperty("frist_tage"); (FristTour, FristExpedition) = (I(ff, "tour"), I(ff, "expedition"));
 
@@ -30,6 +32,7 @@ public sealed partial class Planungsregeln
         var fa = b.GetProperty("familie_und_risiko"); (_famPlus, _famMinus, _famHobby, _famLeben, _nurPartner) = (Woerter(fa.GetProperty("plus")), Woerter(fa.GetProperty("minus")), I(fa, "hobby"), I(fa, "lebensinhalt"), Z(fa, "nur_partner")); var we = fa.GetProperty("weniger_gefahr_mit_kindern"); _famWeniger = new[] { Z(we, "0"), Z(we, "1"), Z(we, "2") };
         var pr = b.GetProperty("profi_muss_verdienen"); (_knappMal, KnappMonate) = (Z(pr, "dann_familie_mal"), I(pr, "reicht_nicht_monate")); var wo = b.GetProperty("wo_und_wovon"); UmziehenJahre = I(wo, "frueh_wieder_umziehen_jahre"); UmziehenMal = Z(D.GetProperty("umziehen"), "besser_mal"); UmziehenGeldMonate = I(D.GetProperty("umziehen"), "geld_monate");
         var n = d["nach_erlebnis"]; _nachErlebnis = Woerter(n.GetProperty("traum_neu_pruefen").GetProperty("immer")); _nachTotem = Woerter(n.GetProperty("traum_neu_pruefen").GetProperty("toter im team")); _zurueckAnDenBerg = Woerter(n.GetProperty("ziel_am_selben_berg"));
+        _flaschenAb = d["fern"].GetProperty("expedition").GetProperty("flaschen_ab_hoehe").GetDouble();
         _hoeheFrueher = Paare(D.GetProperty("besser_werden").GetProperty("hoehe_nach_koennen"));
     }
     public int KnappMonate { get; private set; } public int UmziehenJahre { get; private set; } public double UmziehenMal { get; private set; } public int UmziehenGeldMonate { get; private set; }
@@ -54,11 +57,13 @@ public sealed partial class Planungsregeln
 
     // ---- Wie gefährlich, wie viel in Kauf (P170) ----------------------------------------------------------------------------------------------
 
-    private double _grund, _jeKnapp, _knappUnter, _jeZuSchwer, _jeHoeheUeber5, _neu, _jeStufeGefahr, _winterDazu, _alleinDazu, _krieg; private (double, double)[] _hoeheDazu = null!; private double[] _zielGrenze = null!; private double _deckel, _gWag, _gVor, _gEhr, _gOhne, _gAben;
+    private double _flaschenAb; private double _grund, _jeKnapp, _knappUnter, _jeZuSchwer, _jeHoeheUeber5, _neu, _jeStufeGefahr, _winterDazu, _alleinDazu, _krieg; private (double, double)[] _hoeheDazu = null!; private double[] _zielGrenze = null!; private double _deckel, _gWag, _gVor, _gEhr, _gOhne, _gAben;
     /// <param name="luft">Können minus schwerste Stelle.</param>
-    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, int stufeGefahr, bool winter, bool allein, bool krieg)
+    /// <summary>So hoch geht man mit Flaschen, außer man nimmt sich ausdrücklich etwas anderes vor. Mit Flasche wiegt alles, was die Höhe ausmacht, nur halb, und das Können entscheidet kaum (Konzept, In der Höhe, Probe am Everest).</summary>
+    public bool MitFlasche(double hoehe) => hoehe >= _flaschenAb;
+    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, double stufeGefahr, bool winter, bool allein, bool krieg, bool ohneFlasche = false)
     {
-        double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe);
+        double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe); if (MitFlasche(hoehe) && !ohneFlasche) h /= 2;      // mit Flasche trifft einen die Höhe nur halb
         if (h > 0) g += Math.Max(h / 3, h - _jeHoeheUeber5 * (koennenHoehe - 5)); return Math.Min(100, g + (neu ? _neu : 0) + _jeStufeGefahr * stufeGefahr + (winter ? _winterDazu : 0) + (allein ? _alleinDazu : 0) + (krieg ? _krieg : 0));
     }
     /// <summary>Bei den Abenteuern ohne Klettern zählt Ehrgeiz immer, nicht nur bei großen Zielen (P213).</summary>

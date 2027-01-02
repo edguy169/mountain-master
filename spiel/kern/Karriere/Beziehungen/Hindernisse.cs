@@ -14,6 +14,9 @@ public sealed partial class Beziehungsthema
             case Bitte.Mentor:
                 if (_probe != 0) return Weil("probetour"); if (IstMentor(wen, ich)) return Weil("ist_mentor", wer); if (Mentoren(ich).Count > 0 && K.Bestand.Alter(ich) >= Beziehungsdaten.MentorBisAlter) return Weil("hat_mentor");
                 return !K.Leute.KannKlettern(ich) ? Weil("nicht_gesund") : !Erreicht(ich, wen) ? Weil("fremd", wer) : null;
+            case Bitte.Lehren:
+                if (IstMentor(ich, wen)) return Weil("ist_schuetzling", wer); if ((FindePaar(ich, wen)?.Touren ?? 0) == 0) return Weil("keine_tour", wer); if (Schuetzlinge(ich).Count >= SchuelerHoechstens(ich)) return Weil("lehrt_schon"); if (!Sucht(wen)) return Weil("sucht_keinen", wer);
+                return Wer(wen).Geburtstag.DayNumber - Wer(ich).Geburtstag.DayNumber < D.Mentorpass.Aelter * Jahr ? Weil("nicht_aelter", wer, ("jahre", D.Mentorpass.Aelter)) : !WuerdeMentorOhneTyp(ich, wen) ? Weil("nicht_besser", wer) : null;
             case Bitte.Treffen:
                 if (!Ich.Allein) return Weil("vergeben"); if (Z.Schwarm != 0) return Weil("trifft_schon", ("wer", Name(Z.Schwarm))); if (K.Bestand.Alter(wen) < 18 || K.Bestand.Alter(ich) < 18) return Weil("zu_jung"); if (FindePaar(ich, wen) is { Familie: true }) return Weil("familie");
                 return Stufe(ich, wen) < Freundschaft.Freund ? Weil("nur_bekannt", wer) : Z.Nein.TryGetValue(wen, out int am) && Tag - am < D.Treffen.NachMonaten * 30.44 ? Weil("schon_nein", wer) : null;

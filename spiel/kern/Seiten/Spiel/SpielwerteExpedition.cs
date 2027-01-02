@@ -462,7 +462,7 @@ public sealed partial class Spielwerte
         JsonObject Z(Tagwerk was, int nach, double h) => new() { ["id"] = Kennung(was, nach), ["name"] = Aufgabentext(was, nach), ["an"] = Kennung(was, nach) == _t.MorgenAufgabe, ["warnung"] = Warnung(was, nach, wer), ["zeit"] = h <= 0 ? nach == wer.Wo && AufListe(Kennung(was, nach)) ? T("seite.morgen_auf_liste") : "" : T(Math.Round(h) <= 1 ? "seite.spiel_etwa_stunde" : "seite.spiel_etwa_stunden", ("zahl", Math.Max(1, Math.Round(h)))) };
         return new JsonObject
         {
-            ["leute"] = Liste(leute.Select(l => { var z = Zustand(l.M.Koerper); return new JsonObject { ["id"] = l.Nummer.ToString(), ["name"] = Rufname(l.Nummer), ["zustand"] = (string)z["art"]! == "ok" ? "" : (string)z["text"]!, ["an"] = _t.MorgenLeute.Contains(l.Nummer), ["gesicht"] = Gesicht(l.Nummer) }; })),
+            ["leute"] = Liste(leute.Select(l => { var z = Zustand(l.M.Koerper); return new JsonObject { ["id"] = l.Nummer.ToString(), ["name"] = Rufname(l.Nummer), ["zustand"] = (string)z["art"]! == "ok" ? l.Versprochen && Ex!.Leiter == _t.Ich && l.Nummer != _t.Ich && l.Angriffe == 0 ? T("seite.morgen_versprochen") : "" : (string)z["text"]!, ["an"] = _t.MorgenLeute.Contains(l.Nummer), ["gesicht"] = Gesicht(l.Nummer) }; })),
             ["am_berg"] = Liste(berg.Select(a => Z(a.Was, a.Nach, a.Stunden))), ["im_lager"] = Liste(Leiten.Expedition.Lagerliste.Where(t => Ex!.KannHeute(wer.Nummer, t) != Lagergrund.KeinBuch).Select(t => { var z = Z(t, wer.Wo, 0); var g = Ex!.KannHeute(wer.Nummer, t); z["grund"] = !DarfWaehlen(t, wer) ? T(t is Tagwerk.Reden or Tagwerk.MutMachen or Tagwerk.StreitKlaeren ? "seite.spiel_nur_selbst" : "seite.spiel_nur_leiter") : g == Lagergrund.Geht ? "" : T(Leitentexte.Schluessel(g)); return z; }).OrderBy(z => ((string)z["grund"]!).Length == 0 ? 0 : 1)), ["lager"] = T("seite.spiel_im_lager", ("lager", wer.Wo == 0 ? ImSatz(Lagername(0)) : Satzlager(wer.Wo))), ["ruhig"] = _t.MorgenRuhig,
         };
     }
@@ -470,7 +470,10 @@ public sealed partial class Spielwerte
     public void MorgenAufgabe(string id) { if (Morgengruppe.FirstOrDefault() is { } w && Aufgaben(w) is var (b, l) && (b.Any(a => Kennung(a.Was, a.Nach) == id) || l.Any(t => Kennung(t, w.Wo) == id))) { bool war = AufListe(_t.MorgenAufgabe); _t.MorgenAufgabe = id; if (AufListe(id)) _t.MorgenRuhig = true; else if (war) _t.MorgenRuhig = false; } }
     public void MorgenRuhig() => _t.MorgenRuhig = !_t.MorgenRuhig;
 
-    private const string KrankHinauf = "krank_hinauf";
+    private const string KrankHinauf = "krank_hinauf", PlatzVersprochen = "platz_versprochen";
+    /// <summary>Wem ein Platz am Gipfel versprochen ist, wer gesund ist und jetzt nicht mitgeschickt wird.</summary>
+    private List<Expeditionsteilnehmer> Uebergangen() => Ex is not { } x || x.Leiter != _t.Ich ? new() : x.Da.Where(l => l.Versprochen && l.Nummer != _t.Ich && l.M.Lebt && l.Angriffe == 0 && !_t.MorgenLeute.Contains(l.Nummer) && !x.ZuKrankFuerOben(l.Nummer)).ToList();
+    private bool ZumGipfel => _t.MorgenAufgabe.StartsWith(((int)Tagwerk.Gipfelgang) + "_", StringComparison.Ordinal);
     /// <summary>Die Gewählten, die zu krank oder verletzt sind, um weiter hinaufzugehen.</summary>
     private List<Expeditionsteilnehmer> Kranke() => Ex is not { } x ? new() : Morgengruppe.Where(l => _t.MorgenLeute.Contains(l.Nummer) && x.ZuKrankFuerOben(l.Nummer)).ToList();
     /// <summary>Was man vor dem Einteilen wissen muss: Er ist krank, er fährt von unten heim, oder er geht allein.</summary>
@@ -503,7 +506,7 @@ public sealed partial class Spielwerte
     /// <summary>Soll ein Kranker hinauf, fragt das Spiel vorher nach (RED Prototyp 18 und 92).</summary>
     public void MorgenFertig()
     {
-        if (Morgengruppe.FirstOrDefault(l => _t.MorgenLeute.Contains(l.Nummer)) is not { } wer) return; _t.Frage = ""; if (MorgenGesperrt) return; if (Aufgaben(wer).Berg.Any(a => a.Nach > wer.Wo && Kennung(a.Was, a.Nach) == _t.MorgenAufgabe) && Kranke().Count > 0) { _t.Frage = KrankHinauf; return; } Einteilen();
+        if (Morgengruppe.FirstOrDefault(l => _t.MorgenLeute.Contains(l.Nummer)) is not { } wer) return; _t.Frage = ""; if (MorgenGesperrt) return; if (Aufgaben(wer).Berg.Any(a => a.Nach > wer.Wo && Kennung(a.Was, a.Nach) == _t.MorgenAufgabe) && Kranke().Count > 0) { _t.Frage = KrankHinauf; return; } if (ZumGipfel && Uebergangen().Count > 0) { _t.Frage = PlatzVersprochen; return; } Einteilen();
     }
     private void Einteilen()
     {
@@ -583,6 +586,7 @@ public sealed partial class Spielwerte
         if (_t.Frage == SeilDa && Ex?.Seilfrage is { } seil) return Bau(Seilsatz(seil), Enum.GetValues<Seilwahl>().Select(w => T("seite.seil_" + (int)w)));
         if (_t.Frage == NochDabei && Ex?.MitmachFrage is { } mf) return Bau(T(Mitmachtitel(mf)), Mitmachwege().Select(w => T("seite.mitmachen_" + (w == Mitmachen.GehtHeim ? Ex.Leiter == _t.Ich && mf.Grund == Mitmachgrund.Todesfall ? "schluss" : "heim" : w == Mitmachen.BleibtUnten ? mf.Grund == Mitmachgrund.NachVersuch ? "genug" : "bleibt" : mf.Grund == Mitmachgrund.NachVersuch ? "nochmal" : "weiter"))), T("seite.mitmachen_rat_" + (mf.Grund == Mitmachgrund.NachVersuch ? mf.Rat == Mitmachen.MachtMit ? "nochmal" : "genug" : mf.Rat >= Mitmachen.GehtHeim ? "heim" : mf.Rat == Mitmachen.BleibtUnten ? "unten" : "weiter")));
         if (_t.Frage == AlleinWeiter) { var allein2 = Bau(T("seite.spiel_allein_frage"), new[] { T("seite.spiel_allein_ja"), T("seite.spiel_allein_nein") }); allein2["gruende"] = Texteliste(Ex!.WarumKeiner().Select(g => Warumsatz(Ex, g.Wer))); return allein2; }
+        if (_t.Frage == PlatzVersprochen) { var u = Uebergangen(); return Bau(T("seite.platz_versprochen", ("namen", u.Count == 0 ? "" : Aufgezaehlt(u)), ("zahl", u.Count)), new[] { T("seite.platz_versprochen_ja"), T("seite.platz_versprochen_nein") }); }
         if (_t.Frage == KrankHinauf) { var k = Kranke(); return Bau(T(k.Count == 1 ? "seite.krank_hinauf" : "seite.krank_hinauf_mehrere", ("namen", k.Count == 0 ? "" : Aufgezaehlt(k))), new[] { T("seite.krank_hinauf_ja"), T("seite.krank_hinauf_nein") }); }
         if (_t.Frage == Beben) return Bau(T("seite.beben_frage"), new[] { T("seite.beben_weiter"), T("seite.beben_warten"), T("seite.beben_absteigen") });
         if (_t.Frage == Suchen && Suchfrage is { } su) return Bau(Suchsatz(su), su.Antworten.Select(a => T(Leitentexte.Schluessel(a, su.Gefunden))), Suchstand(su));
@@ -614,7 +618,8 @@ public sealed partial class Spielwerte
             case Unglueck: _t.Unglueck.Clear(); return nr == 1 ? NachHause() : Seitennamen.Expedition;
             case EigenerTag: var (wie, noch) = _nochSpulen; _nochSpulen = default; if (nr < 0 || MeinAuftrag is not { } mein) return Ex is null ? Seitennamen.Bericht : Seitennamen.Expedition; if (nr == 0) return GeheEtappe(); if (nr == 1) { BleibeHeute(Ex!, mein); return Seitennamen.Expedition; } return Spule(wie ?? "tag", Math.Max(1, noch), true);
             case HeimFrage: if (nr != 0 || Ex is not { } h) return Seitennamen.Expedition; h.GehHeim(_t.Ich); return NachTag();
-            case KrankHinauf: if (nr < 0) return Seitennamen.Expedition; if (nr != 0) { foreach (var q in Kranke()) _t.MorgenLeute.Remove(q.Nummer); if (_t.MorgenLeute.Count == 0) return Seitennamen.Expedition; } Einteilen(); return Seitennamen.Expedition;
+            case PlatzVersprochen: if (nr == 0) Einteilen(); return Seitennamen.Expedition;
+            case KrankHinauf: if (nr < 0) return Seitennamen.Expedition; if (nr != 0) { foreach (var q in Kranke()) _t.MorgenLeute.Remove(q.Nummer); if (_t.MorgenLeute.Count == 0) return Seitennamen.Expedition; } if (ZumGipfel && Uebergangen().Count > 0) { _t.Frage = PlatzVersprochen; return Seitennamen.Frage; } Einteilen(); return Seitennamen.Expedition;
             case AlleinWeiter: if (nr >= 0) Ex?.GehtAllein(nr == 0); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();
             case Leihen: if (nr >= 0) _kern.Gemeinschaft?.AntworteLeihen(nr == 0 ? null : nr != 2, nr == 3); return NachTag();
             case GipfelTag: if (nr < 0 || Ex is not { } gx) return Seitennamen.Expedition; gx.AntworteGipfel(nr); return nr == 0 ? NachTag() : Frage(GipfelTag);

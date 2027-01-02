@@ -17,6 +17,7 @@ public sealed partial class Spielkern
         Wurzel = haupt.Wurzel; _texteOrdner = haupt._texteOrdner; Wuerfel = haupt.Wuerfel; Formate = haupt.Formate; Texte = haupt.Texte; Einstellungen = haupt.Einstellungen; Blatt = blatt;
         Daten = haupt.Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); Gelaende = blatt.Gelaende;
         // Die Regeln sind einmal gebaut und gehören allen
+        (_wertregeln, _wertregelnAus) = (haupt.Wertregeln, Daten);      // sonst je Gegend noch einmal, rund 100 MB bei 50 Gegenden (STABIL)
         (_koerperregeln, _koerperregelnAus) = (haupt.Koerperregeln, Daten); (_lagerregeln, _lagerregelnAus) = (haupt.Lagerregeln, Daten); (_lagerplaner, _lagerplanerAus) = (haupt.Lagerplaner, Daten);
         (_entscheidung, _gemuetsregeln, _leiterregeln, _entscheidungAus) = (haupt.Entscheidung, haupt.Gemuetsregeln, haupt.Leiterregeln, Daten); (_notfallregeln, _notfallAus) = (haupt.Notfallregeln, Daten);
         haupt.LadeLeitregeln(); (_umplanen, _erzaehlregeln, _basislager, _expeditionsplaner, _glaube, _flaschenwahl, _leitenAus) = (haupt._umplanen, haupt._erzaehlregeln, haupt._basislager, haupt._expeditionsplaner, haupt._glaube, haupt._flaschenwahl, Daten); (_teamregeln, _teamregelnAus) = (haupt.Teamregeln, Daten);

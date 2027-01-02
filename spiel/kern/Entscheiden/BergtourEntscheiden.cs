@@ -341,6 +341,17 @@ public sealed partial class Bergtour
     /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
     private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
+
+    /// <summary>Die offene Frage zurücknehmen. Auch was nur zu ihr gehört, fällt weg, sonst gälte die nächste Antwort noch der alten Frage.</summary>
+    private void VergissFrage() { Frage = null; _offen = null; _uneins = null; _kleinOffen = null; }
+    /// <summary>War für diese Gruppe eine Frage offen, wird sie beim nächsten Schritt neu gestellt. Die Rückfrage beim Trennen hat keine eigene Lage, es zählt die der Wahl davor,
+    /// und die kleine Zwischenfrage steht ohnehin noch an der Gruppe (STABIL, Absturz in Stimme).</summary>
+    private void FrageZurueck(Berggruppe g)
+    {
+        if (Frage is not { } f || f.Gruppe != g) return;
+        if (!ReferenceEquals(_kleinOffen, g)) (g.NeuEntscheiden, g.Anlass, g.GefragtAn) = (true, _offen?.Lage ?? f.Lage, -1);
+        VergissFrage();
+    }
     private int? _nochmal;
 
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Spielerfrage.Moeglich"/>. Danach einigt sich die Gruppe. Führt er sie nicht, kann es anders kommen, als er will.</summary>

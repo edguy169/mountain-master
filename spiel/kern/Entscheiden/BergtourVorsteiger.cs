@@ -41,7 +41,7 @@ public sealed partial class Bergtour
     /// <summary>Dieselbe Frage noch einmal, mit dem, was sich geändert hat. Das ist kein neues Reden, deshalb zählt es nicht als Stillstand.</summary>
     private void FrageNeu(Berggruppe g)
     {
-        if (Frage is not { } f || f.Gruppe != g) return; var lage = f.Lage; Frage = null; _offen = null; g.OhneFortschritt = Math.Max(0, g.OhneFortschritt - 1);
+        if (Frage is not { } f || f.Gruppe != g || ReferenceEquals(_kleinOffen, g)) return; var lage = _offen?.Lage ?? f.Lage; VergissFrage(); g.OhneFortschritt = Math.Max(0, g.OhneFortschritt - 1);
         bool war = _wieder; _wieder = true; try { Entscheide(g, g.Lebende.ToList(), lage); } finally { _wieder = war; }
         if (Frage is null) { g.NeuEntscheiden = true; g.Anlass = lage; g.GefragtAn = -1; }
     }

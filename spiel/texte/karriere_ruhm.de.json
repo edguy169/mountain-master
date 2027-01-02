@@ -296,8 +296,8 @@
  "karriere_ruhm.frage_lesung_buch": "Du musst für den Verlag noch {zahl} {zahl?Lesung|Lesungen} über {ziel!den} halten, bis zum {bis}.",
  "karriere_ruhm.frage_lesung_film": "Du musst noch {zahl} {zahl?Abend|Abende} mit deinem Film über {ziel!den} machen, bis zum {bis}.",
  "karriere_ruhm.antwort_lesung_halten": "Halten, die Tage stehen dann im Kalender (Urlaubstage dafür {urlaub})",
-  "karriere_ruhm.antwort_lesung_selbst": "Tage selbst aussuchen, auf der Wochenseite",
-  "karriere_ruhm.lesung_selbst_notiert": "Die Lesungen trägst du selbst in deine Woche ein.",
+ "karriere_ruhm.antwort_lesung_selbst": "Tage selbst aussuchen, auf der Wochenseite",
+ "karriere_ruhm.lesung_selbst_notiert": "Die Lesungen trägst du selbst in deine Woche ein.",
  "karriere_ruhm.antwort_lesung_ausfallen": "Ausfallen lassen",
  "karriere_ruhm.frage_hall_of_fame": "Du bist in der Hall of Fame. Eine Zeitung will ein Interview.",
  "karriere_ruhm.antwort_freuen": "Sich einfach freuen",
@@ -416,5 +416,11 @@
  "karriere_ruhm.frage_stelle": "Du bist {ziel!an} als Erster durch diese Stelle gekommen ({stelle}). Wie soll sie heißen?",
  "karriere_ruhm.stellenname": "{stelle}",
  "karriere_ruhm.stelle_ohne_namen": "Sie braucht keinen Namen",
- "karriere_ruhm.news_stelle": "Eine Stelle {ziel!an} heißt jetzt {stelle}, nach {wer}"
+ "karriere_ruhm.news_stelle": "Eine Stelle {ziel!an} heißt jetzt {stelle}, nach {wer}",
+ "karriere_ruhm.frage_geruecht": "{wer} will im {monat} {ziel!zu}, und du willst auch dorthin. Was machst du?",
+ "karriere_ruhm.geruecht_mitfragen": "Fragen, ob du mitkannst",
+ "karriere_ruhm.geruecht_schneller": "Vorher selbst hinfahren",
+ "karriere_ruhm.geruecht_abwarten": "Abwarten",
+ "karriere_ruhm.geruecht_ja": "{wer} nimmt dich mit {ziel!zu}.",
+ "karriere_ruhm.geruecht_nein": "{wer} nimmt dich nicht mit {ziel!zu}."
 }

@@ -175,7 +175,8 @@ public sealed class TalentSeite : NeuSeite
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("faehigkeiten", Typ.Liste, "die zehn Fähigkeiten, je id, name, wert (text, so wie ihn das Alter zulässt), mehr und weniger (ja, wenn der Knopf geht)"),
         new Angabe("uebrig", Typ.Text, "fertiger Text, wie viele Punkte noch frei sind"),
-        new Angabe("hinweis", Typ.Text, "warum Talentstufen fehlen, sonst leer"))
+        new Angabe("hinweis", Typ.Text, "warum Talentstufen fehlen und ob man im Staatskader startet, sonst leer"),
+        new Angabe("erklaerung", Typ.Text, "was Talent, Schwerpunkt und Punkte bedeuten"))
     {
         MitZeilen((w, z, r) => w.TalentAendern(z, r));
         Auswahl("faehigkeit_aendern", "Plus oder Minus an einer Fähigkeit (Antwort werte)", d => { W.FaehigkeitAendern(Text(d, "id"), Zahl(d, "richtung")); return null; },

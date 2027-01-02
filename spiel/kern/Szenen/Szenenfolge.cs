@@ -306,7 +306,9 @@ public sealed partial class Szenenfolge
     private List<Satz> Zuviele(List<Satz> alle)
     {
         bool Muss(Satz s) => s.Kennung.Length == 0 || s.Kennung == "berg.rueckweg" || _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is not null;
-        var reihe = alle.Select((s, i) => (s, i)).OrderBy(x => Muss(x.s) ? 0 : 1).ThenBy(x => x.s.Kennung.Length == 0 ? 0 : _r.Rang(x.s.Kennung)).ThenBy(x => x.i).Select(x => x.s).ToList();
+        // Am Start zählt die erste Stelle mehr als der Satz zum Aufbruch (FIX-15 B, angenommen): passt nicht alles, fällt der weg
+        bool stelle = alle.Any(s => s.Kennung == "berg.neue_stelle"); double Rang(Satz s) => s.Kennung.Length == 0 ? 0 : stelle && s.Kennung == "berg.aufbruch" ? _r.Rang("berg.neue_stelle") + .5 : _r.Rang(s.Kennung);
+        var reihe = alle.Select((s, i) => (s, i)).OrderBy(x => Muss(x.s) ? 0 : 1).ThenBy(x => Rang(x.s)).ThenBy(x => x.i).Select(x => x.s).ToList();
         if (reihe.Count > 0 && reihe[0].Gesprochen && reihe.FirstOrDefault(s => !s.Gesprochen) is { } worum) { reihe.Remove(worum); reihe.Insert(0, worum); }
         int frei = _r.Saetze; var weg = new List<Satz>(); foreach (var s in reihe) { int n = Satzzahl(Erzaehler.Text(s)); if (n <= frei || weg.Count == 0 && frei == _r.Saetze) frei -= n; else weg.Add(s); }
         return weg;

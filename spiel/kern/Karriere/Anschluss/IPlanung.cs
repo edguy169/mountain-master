@@ -9,6 +9,9 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 /// <param name="Route">Kennung der Route, wenn es um eine bestimmte geht, etwa die Eiger-Nordwand (FIX-9). Dann ist nur sie am Berg ein großes Projekt oder der Lebenstraum. Leer heißt jede Route auf diesen Berg.</param>
 public sealed record Vorsatz(int Nr, string Berg, string Route = "");
 
+/// <param name="Gruppe">Nummer der Gruppe in daten/ziele.json, ab 1.</param>
+public sealed record Zielwahl(int Gruppe, Vorsatz Ziel, bool Geht);
+
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
 public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau, Aufgehoert, Babypause }
 /// <summary>Warum jemand mitkommt (P298). Zählt mehreres, steht hier, wofür er am meisten in Kauf nimmt.</summary>
@@ -87,6 +90,14 @@ public interface IPlanung
     /// <summary>
     /// Würde er bei dieser Fahrt mitkommen, wenn <paramref name="fragt"/> ihn fragt (P233)? Eine reine Frage: Wer ihn wirklich fragt, ruft <see cref="Frage"/>.
     /// </summary>
+    /// <summary>Bis zu diesem Tag kann man für eine solche Fahrt noch jemanden fragen (P84).</summary>
+    DateOnly FragenBis(string ziel, DateOnly von, DateOnly bis) => von;
+    /// <summary>Er ist gefragt und antwortet an diesem Tag, null wenn er schon geantwortet hat.</summary>
+    DateOnly? AntwortAm(int fahrtNr, int wer) => null;
+    /// <summary>Kann einer von ihnen die schwerste Stelle dieser Route vorsteigen? Ohne bekannte Route ja.</summary>
+    bool KannVor(IEnumerable<int> leute, string ziel, string route) => true;
+    /// <summary>Alle Ziele, die ein Lebenstraum sein können, nach Gruppen (P216), und ob er gerade davon träumen kann.</summary>
+    IReadOnlyList<Zielwahl> AlleTraeume(int wer) => Array.Empty<Zielwahl>();
     Zusage KaemeMit(int wer, int fragt, string ziel, DateOnly von, DateOnly bis);
 
     /// <summary>Wie weit er mit seinem Traum und seinen anderen Zielen ist, der Traum zuerst.</summary>
@@ -130,7 +141,7 @@ public interface IPlanung
     /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
     Mitlaufnutzen WasBringtEigenesTeam(int fahrtNr, int fragt, IReadOnlyList<int> leute) => new(false, false, false);
     /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
-    Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten) => Angebotsantwort.BleibtNichtGroesser;
+    Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten, DateOnly? bisNeu = null) => Angebotsantwort.BleibtNichtGroesser;
     /// <summary>Noch ein Versuch, wenn es heute nicht geklappt hat (P225)?</summary>
     Versuchsantwort NochEinVersuch(int wer, string ziel, string route, int tageUebrig, int tageVersuch, int tageHeim) => Versuchsantwort.Ja;
     /// <summary>Wohin er gern ziehen würde (P268), nichts, wenn es so passt.</summary>
@@ -141,6 +152,8 @@ public interface IPlanung
     // ---- Bitten ----
     /// <summary>Der Spieler sucht sich seinen Lebenstraum aus oder spielt ohne (P216). Einen kleineren zu nehmen heißt den alten aufgeben.</summary>
     void SetzeTraum(int wer, Vorsatz? traum) { }
+    /// <summary>Der Spieler fragt, ob er auf eine Tour mitkann, von der er gehört hat (P194).</summary>
+    bool FragtObErMitkann(int fahrtNr) => false;
     /// <summary>Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).</summary>
     void MerkeLinie(int wer, string ziel, string route, bool streichen = false) { }
     /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>
@@ -165,6 +178,12 @@ public interface IPlanung
     bool VerschiebeAuf(int fahrtNr, DateOnly ab) => false;
     /// <summary>Hat er in diesem Jahr dort schon eine Expedition geleitet, bei der niemand hinaufkam?</summary>
     bool DiesesJahrDort(int wer, string ziel, int jahr) => false;
+    /// <summary>Hätte er so lange Zeit, und ließe ihn die Familie für Lohn oder eine normale Tour weg?</summary>
+    bool HaetteZeit(int wer, DateOnly von, DateOnly bis) => true;
+    /// <summary>Er hat in dieser Zeit schon etwas vor. Ließe er es hierfür fallen (P227)? Nichts, wenn er dabei bleibt.</summary>
+    Fahrt? LiesseFallen(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, int leute) => null;
+    /// <summary>Er sagt das Alte ab.</summary>
+    void LaesstFallen(int wer, Fahrt alt) { }
     /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
     bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
@@ -179,7 +198,7 @@ public interface IPlanung
     /// <summary>Alle Lebenden aus diesem Land, das deutsche Wort, so wie es heute heißt. Die Sowjetunion hat alle ihre Republiken.</summary>
     IReadOnlyList<int> Landsleute(string land) => Array.Empty<int>();
     /// <summary>Wer von diesen Leuten für diesen Berg gut genug ist, gesund und in der Zeit frei, der Beste zuerst (P147).</summary>
-    IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2) => Array.Empty<int>();
+    IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2, bool auchVergebene = false) => Array.Empty<int>();
     /// <summary>Die Berge, um die es bei seinem Lebenstraum geht und auf die er darf, der liebste zuerst. Leer, wenn der Traum nichts mit einem Berg zu tun hat.</summary>
     IReadOnlyList<string> Traumberge(int wer) => Array.Empty<string>();
     /// <summary>Wie schwer die schwerste Tour in seinem Tourenbuch war.</summary>

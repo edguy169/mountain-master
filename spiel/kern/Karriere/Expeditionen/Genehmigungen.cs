@@ -101,6 +101,8 @@ public sealed partial class Expeditionsthema
         if (!start && !SelbstDran(f.Leiter) && ZuLang(f, r)) K.Fahrten.Verschiebe(f, f.Abreise, r.Wochen * 7);
         // Zu spät, zu früh, gesperrt, zu viele Leute, nicht eingeladen, oder er hält dort schon einen Platz: Dann gibt es keine
         if (!start && KeineChance(f, r, f.Abreise)) { Abgelehnt(f); return; }
+        // Reicht das Geld nicht für die Gebühr, fragt er zuerst einen, der schon eine hat (P235)
+        if (!start && !SelbstDran(f.Leiter) && !KannGebuehr(f, r) && FragtBeiAnderen(f)) return;
         _antrag[f.Nr] = new Antrag { Fahrt = f.Nr, Land = r.Land, Ziel = f.Ziel, Preis = (int)Math.Round(r.Preis * Gebuehrteil(Verantwortlich(f), f.Ziel, f.Abreise)), Platz = r.Platz, Gestellt = K.Heute.DayNumber, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Saison = R.Saison(f.Abreise), Ende = Ende(f, r) }; if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["antrag"] = 1;
         // Entschieden wird am Ende des Monats, über alle Anträge aus diesem Monat
         var ende = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(1); if (_entscheidAm != ende.DayNumber) { _entscheidAm = ende.DayNumber; Merke(ende, "expeditionen/entscheid"); }
@@ -115,6 +117,8 @@ public sealed partial class Expeditionsthema
             a.Erteilt = true; Melde(new GenehmigungEntschieden(f.Nr, true)); if (_exp.TryGetValue(f.Nr, out var x)) Melde(new ExpeditionAngekuendigt(f.Nr, x.Geber)); if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text(a.Preis > 0 ? "antrag_ja" : "antrag_ja_frei", ("land", Landwort(a.Land)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year), ("m", a.Preis)), f.Leiter);
         }
     }
+    /// <summary>Hat der Leiter seinen Teil der Gebühr? Alle zahlen gleich viel, wenn niemand anders zahlt.</summary>
+    private bool KannGebuehr(Fahrt f, Erlaubnisregel r) => r.Preis <= 0 || GeberVon(f.Nr).Length > 0 || K.Geld.Konto(f.Leiter) - K.Planung.Zurueckgelegt(f.Leiter) >= r.Preis / (double)Math.Max(1, f.Leute.Count);
     private static string Landwort(string land) => Ruhm.Ruhmtexte.Land(land);
     private void Abgelehnt(Fahrt f, bool schonGesagt = false)
     {
@@ -126,7 +130,9 @@ public sealed partial class Expeditionsthema
     private void FrageAntrag(Fahrt f)
     {
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (KeineChance(f, r, f.Abreise) || WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is not null) { FrageLeer(f); return; }
-        K.Fragen.Stelle("expeditionen/antrag", Text(r.Preis > 0 ? "frage_antrag" : "frage_antrag_frei", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), new[] { Text("beantragen"), Ohne(f), Text("fehlt_absagen") }, 0, 0, Spaetestens(f, r), 0, f.Nr, "antrag heimlich ab");
+        // Hat schon jemand eine, kann er auch den fragen, statt selbst zu zahlen (P235)
+        var l = new List<(string A, TextRef T)> { ("antrag", Text("beantragen")), ("heimlich", Ohne(f)) }; if (r.Preis > 0 && WerKoennteMitnehmen(f) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("ab", Text("fehlt_absagen")));
+        K.Fragen.Stelle("expeditionen/antrag", Text(r.Preis > 0 ? "frage_antrag" : "frage_antrag_frei", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), l.Select(y => y.T).ToArray(), 0, 0, Spaetestens(f, r), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
     private DateOnly Spaetestens(Fahrt f, Erlaubnisregel r) { var bis = f.Abreise.AddMonths(-r.VorlaufMonate); var bald = K.Heute.AddDays(14); return bis < bald ? bis < K.Heute ? K.Heute : bis : bald; }
     /// <summary>Dieselbe Rechnung wie am Berg: mit den anderen Expeditionen, die dann dort sind, mit seinem eigenen Anteil an der Strafe und mit der Sperre, die ihn selbst trifft (REDWM 59, 60).</summary>
