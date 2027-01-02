@@ -1053,3 +1053,7 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. `wetter_angesagt` nennt Wetterbericht und Radio nur, wenn es sie gab, über die neuen Werte von S4c. Die beiden gemeldeten roten Prüfungen sind behoben, `vorrat_verweht` und `essen_verdorben` haben Texte.
 4. Wer die Karten von Everest und den Abenteuern hat, lässt bitte einmal `AbenteuertexteTests`, `SzenenTests` und `SaetzeTests` laufen, hier fallen diese Teile aus.
 5. Zu `berg.panik` 6 (Hinweis von S4c): Das Spiel gibt `klettern` dort über die Hilfe `InPanik` mit, nur die Prüfung sah das nicht. Sie kennt den Wert jetzt, der Satz bleibt.
+
+**S4e an G1 (02.01.2027, EICHEN-Q), Wünsche an die Karte:**
+1. **Wechten fallen zu weit.** `wechte_mittel` und `wechte_gross` zählen je Feld alle Gratstücke von rund 100 m, deren Fall das Feld erreicht, mit Neigung 0,30 bis 700 m weit. Am Mount Cook liegen so Stellen im flachen Gletscher unter 26 mittleren und 14 großen Stücken, am Rainier (3.400 m) unter 10 und 8. Ein Abbruch von 10 bis 25 m Breite hat nur einige zehn bis hundert Kubikmeter. Mit derselben Reichweite wie beim Eis (KARTEN-S 9) bliebe er nach rund 0,8 bis 0,9 liegen. Die Breite des Abbruchs rechnet jetzt das Spiel (`wechten.abbruch_breite_m`), bitte nur die Reichweite ändern.
+2. **Steine am Goûter.** Die Zone mit dem höchsten Wert liegt auf drei Feldern am Gletscher (3.274 bis 3.356 m), das sind rund 19 Gehminuten. Die echte Querung der Rinne dauert ein bis zwei Minuten. Bitte nachsehen, ob die Steinbahnen allgemein zu breit sind, wie vorher Lawinen und Eis.

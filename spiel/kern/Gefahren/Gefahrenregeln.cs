@@ -107,7 +107,7 @@ public sealed class Gefahrenregeln
         var f = s.GetProperty("folge").EnumerateObject().Where(p => p.Name != "_").Select(p => (M: double.Parse(p.Name, System.Globalization.CultureInfo.InvariantCulture), W: p.Value.EnumerateArray().Select(x => x.GetDouble()).ToArray())).OrderBy(p => p.M).ToArray();
         Tabelle T(int i) => new(f.Select(p => p.M).ToArray(), f.Select(p => p.W[i]).ToArray());
         _tot = T(0); _schwer = T(1); _leicht = T(2); Rettung = new Spaltenrettung(s);
-        s = d.GetProperty("wechten"); _wechte = L(s, "je_100_m"); WechteErkannt = Z(s, "erkannt_oder_spur_mal"); _wechteZustand = L(s, "zustand_mal"); _wechteSelbst = L(s, "von_selbst_je_tag"); _wechteGroesse = L(s, "von_selbst_groesse_mal"); WarmeTage = (int)Z(s, "warme_tage"); WechteRueckblick = (int)Z(s, "rueckblick_tage");
+        s = d.GetProperty("wechten"); _wechte = L(s, "je_100_m"); WechteErkannt = Z(s, "erkannt_oder_spur_mal"); _wechteZustand = L(s, "zustand_mal"); _wechteSelbst = L(s, "von_selbst_je_tag"); WechteBreite = (L(s, "abbruch_breite_m")[0] / 100, L(s, "abbruch_breite_m")[1] / 100); _wechteGroesse = L(s, "von_selbst_groesse_mal"); WarmeTage = (int)Z(s, "warme_tage"); WechteRueckblick = (int)Z(s, "rueckblick_tage");
         WechtePartner = Z(s, "partner_haelt"); WechteBeide = Z(s, "gross_reisst_beide_mit"); WechteMittelTot = Z(s, "mittel_tot_mal");
     }
 
@@ -132,6 +132,8 @@ public sealed class Gefahrenregeln
 
     /// <summary>Chance je 100 m, dass die Wechte unter einem bricht. Größe 1 klein bis 3 groß.</summary>
     public double Wechte(int groesse, Wechtenzustand z, bool erkanntOderSpur) => groesse <= 0 ? 0 : _wechte[groesse - 1] * _wechteZustand[(int)z] * (erkanntOderSpur ? WechteErkannt : 1);
+    /// <summary>Welcher Teil von 100 m Grat bei einem Abbruch fällt, mittel und groß.</summary>
+    public (double Mittel, double Gross) WechteBreite { get; }
     public double WechteBricht(int groesse, Wechtenzustand z) => groesse <= 0 ? 0 : _wechteSelbst[(int)z] * _wechteGroesse[groesse - 1];
 }
 

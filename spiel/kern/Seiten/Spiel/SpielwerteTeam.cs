@@ -60,7 +60,7 @@ public sealed partial class Spielwerte
     /// <summary>Leute, die zur Route passen (P334). Ist die Gegend schon betreten, sieht der Kern dafür die ganze Route an, sonst zählt ihre schwerste Stelle.</summary>
     private List<Kletterer> Gewuerfelt(TeamStand t, int zahl, Vorlagenstufe? stufe)
     {
-        if (IstAbenteuer) return AbenteuerGewuerfelt(zahl, stufe); return stufe is null && ReferenceEquals(t, _z.Teams[0]) && Pruefer(t) is { } traut ? Passende(t, zahl, null).Select(k => BisSichEinerTraut(t, k, traut)).ToList() : Passende(t, zahl, stufe);
+        if (IstAbenteuer) return AbenteuerGewuerfelt(zahl, stufe); return stufe is null && ReferenceEquals(t, _z.Teams[0]) && Pruefer(t) is { } traut ? MitZutrauen(t, zahl, traut) : Passende(t, zahl, stufe);
     }
     /// <summary>Ob sich einer die gewählte Route mit ihm zutraut, null mit Lagern, dort teilt der Leiter ein, und solange die Route nicht feststeht. Vor der Seite Team wird dafür noch nichts geladen.</summary>
     private Func<Kletterer, bool>? Pruefer(TeamStand t)
@@ -70,6 +70,11 @@ public sealed partial class Spielwerte
         var linie = _kern.Ansicht.LinieAus(plan); var wann = Anfang.ToDateTime(new TimeOnly(9, 0)); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Nachzug, Teil.Trittleitern, "biwaksack", "schlafsack", "schlafplatz" }; var gp = _kern.Gruppenplan; var packt = Ausstattung.Neueste(_kern.Welt!.Jahr, teile);
         Mitglied Als(int nr, bool ich) => _kern.MitgliedMit(new Spielkern.Rucksack(nr, packt, 7.5, 0), ich); var ideeVon = Als(t.Leute[0], true);
         var traut = gp.Zutrauen(ideeVon, linie, wann, !_z.Frei); return k => traut(Als(k.Nummer, false));
+    }
+    /// <summary>Findet sich für den Ersten auch nach allen Versuchen niemand, will diese Route keiner gehen. Für die anderen wird dann nicht noch einmal so lange gesucht (EICHEN-Q, das Würfeln dauerte bis zu drei Sekunden).</summary>
+    private List<Kletterer> MitZutrauen(TeamStand t, int zahl, Func<Kletterer, bool> traut)
+    {
+        var l = new List<Kletterer>(); bool niemand = false; foreach (var k in Passende(t, zahl, null)) { if (niemand) { l.Add(k); continue; } var neu = BisSichEinerTraut(t, k, traut); niemand = !traut(neu); l.Add(neu); } return l;
     }
     private Kletterer BisSichEinerTraut(TeamStand t, Kletterer k, Func<Kletterer, bool> traut)
     {
