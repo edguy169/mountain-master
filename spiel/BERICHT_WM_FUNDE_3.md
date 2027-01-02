@@ -58,7 +58,8 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 3. Feste Prüfungen `Funde3Tests` (19), dur
 
 - Beim Planen schlug das Spiel Nepal zu früh vor, weil die Frist für die Genehmigung im Jahr davor eine andere war.
 - In drei Antworten fehlte der Name („Only if {wer} tells you something“).
-- Fünf rote Prüfungen passten nicht mehr zum Spiel und sind angepasst.
+- Kostet die Heimfahrt nichts, steht das jetzt da statt „0 M“.
+- Acht rote Prüfungen passten nicht mehr zum Spiel und sind angepasst.
 
 ## Offen für andere
 
