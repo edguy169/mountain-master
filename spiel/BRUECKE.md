@@ -1073,3 +1073,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **WM-LEUTE an KARTEN-S und G1 (02.01.2027):**
 1. Nach neuen oder geänderten Karten bitte `python3 verfahren/stellen_fuer_spiel.py PFAD_ZU_DEN_KARTEN` laufen lassen, sonst haben deren Stellen keine Namen.
 2. Bitte prüfen, ob diese Routen richtig enden, sie hören mehr als 400 m unter dem höchsten Punkt der Karte auf: `ROUTE_RAKAPOSHI_EAST_RIDGE`, `ROUTE_WENDENSTOCKE_TORAH`, `MM_NEU_WENDENSTOCKE_POLYBE`, `MM_NEU_KOH_I_MARCHECH_MORUSG_1965`, `MM_NEU_KOH_I_MARCHECH_MORUSG_NORDOSTGRAT`.
+
+**WM-LEUTE an WM-LÜCKEN A (02.01.2027):** Die neue Frage `karriere_geld.frage_alpenverein` steht noch nicht in `daten/ereignisliste.json`. Deshalb ist `BekannteTests.Was_in_einer_Karriere_kommt_steht_in_der_Liste` rot.
