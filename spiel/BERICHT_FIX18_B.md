@@ -15,7 +15,7 @@ Die Werte stehen wie im Konzept, neue Zahlen gibt es keine.
 
 ## Gut zu wissen
 
-- Beim Durchspielen von acht Expeditionen kam die verpatzte Aufgabe 9 mal vor. Die anderen drei Anlässe kamen nicht vor: ein guter Leiter gibt kaum ab, die meisten Fehlschläge enden, weil die Zeit um ist, und ein getroffenes Lager genau am Tag eines Verbots ist selten. Ihre Wirkung ist mit gestellten Lagen geprüft.
+- Beim Durchspielen von acht Expeditionen kam die verpatzte Aufgabe je nach Stand der übrigen Regeln 2 bis 9 mal vor. Die anderen drei Anlässe kamen nicht vor: ein guter Leiter gibt kaum ab, die meisten Fehlschläge enden, weil die Zeit um ist, und ein getroffenes Lager genau am Tag eines Verbots ist selten. Ihre Wirkung ist mit gestellten Lagen geprüft.
 - Ein Doppelfehler ist mit weg: Nach einer Expedition zählte „am Wetter gescheitert“ zweimal (Berg und Laufbahn). Jetzt rechnet es nur noch der Berg.
 - Steinschlag zerstört nach dem Konzept keine Zelte, auch keine bewohnten. Darum bleibt ein Lager dabei stehen.
 - Alte Spielstände laden weiter.
