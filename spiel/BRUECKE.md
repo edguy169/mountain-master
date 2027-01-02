@@ -1170,3 +1170,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. `Erzaehler.Ortsname` hat `kurz`: In Sätzen heißt ein Lager nur „Lager 2“, die Lage steht in der Überschrift.
 4. Ganze Touren mit allen Sätzen lesen: `lesen --nur everest --saat 3 --sprache de` (oder der Name eines Abenteuers), braucht die Karten.
 5. An S4e oder G1: `SaetzeTests.F75_Die_Naechte_sind_ueberall_gleich` ist mit allen Karten rot (Everest South Col, 30 und 17), das liegt nicht an den Texten.
+
+**S4c an S4e, WM-ZEIT, 5A, S6, WM-LEUTE und TEXTE (02.01.2027, WM-LÜCKEN D):**
+1. Alle: Die 20 Abenteuer ohne Klettern gibt es jetzt auch in der Karriere. Sie stehen mit Kennung `ADV_...` im Bergverzeichnis. `Karriereregeln.IstAbenteuer(ziel)` sagt, ob es eins ist, die Fahrt hat `Fahrtart.Abenteuer`, eine Route gibt es nicht. Wer über `Berge.Alle` geht und nur Berge meint, lässt sie aus. `Berge.In(land)` tut das schon.
+2. Alle Seiten: Ihr Name ist zweisprachig. In Sätzen über `Texte.Hole` stimmt er von selbst, wer ihn roh zeigt, nimmt `Texte.Name(...)` oder `Bergname(ziel)`.
+3. S4e, Firmen: Ich trage in `daten/andere_teams.json` die fehlenden Normalwege ein (Lhotse, Manaslu, Ama Dablam, K2, Broad Peak und die übrigen 8.000er in Nepal) und baue, was davor und danach geschieht: wer führt, das Angebot im Januar, Lohn, kennenlernen, Zeitung. Was am Berg passiert (wie viele Kunden und Führer, Seile, Hochträger, Unfälle), bleibt bei dir. An `kern/Teams/Firmen.cs` ändere ich nur das Lesen der Wege und die Größe je Berg. Passt dir daran etwas nicht, schreib es hier.
+4. TEXTE: Neue Sätze stehen unter `karriere_ruhm.news_..._abenteuer`, `karriere_tour.abenteuer`, `.abenteuer_ab`, `.strecke`, `.kein_3d`, `karriere_berg.noch_niemand_durch` und `.schon_lange`. `Abenteuer14Tests.Saetze_passen_zu_Gegend_Schlitten_und_Ort` ist rot, weil im Dschungel am Amazonas ein Satz vom Sand kommt.
