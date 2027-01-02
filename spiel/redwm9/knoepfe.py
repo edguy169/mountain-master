@@ -21,7 +21,14 @@ async def tun(fe):
         e=erg.setdefault(name,dict(knoepfe={}))
         try:await hin(pfad,True)
         except Exception as x:e.update(weg_fehlt=str(x).split('\n')[0][:150],fertig=True);continue
-        z=await fe.sehen();s0=await fe.speicher()
+        try:
+         z=await fe.sehen()
+         if z['ueber']:
+            c=fe.g.locator('#ueber .kreuz, #ueber [data-merk=schliessen]')
+            if await c.count():await c.first.click();await fe.ruhe()
+            s0=await fe.speicher();await hin(pfad,True)
+         else:s0=await fe.speicher()
+        except Exception as x:e.update(ansehen_fehler=str(x).split('\n')[0][:150]);z=await fe.sehen();s0=None;await fe.laden(st);await hin(pfad)
         e['ansehen']=gleich(basis,s0) if s0 and basis else ['nicht gespeichert'];e['seite']=z['seite']
         je={};liste=[]
         for i,k in enumerate(z['knoepfe']):

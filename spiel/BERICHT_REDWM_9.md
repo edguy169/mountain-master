@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027, 00:15 Uhr. Die Prüfung läuft noch. Stand d
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind neun Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
+Bisher gefunden und nachgestellt sind elf Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -82,7 +82,19 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** `Seiten/Karriere/WeltSeite.cs` zeigt das geplante Rückkehrdatum. Die Tour der anderen läuft länger, das Datum wird nicht nachgezogen. Warum sie länger läuft: offen.
 - **Vorschlag:** Bei Überschreitung "noch unterwegs" oder das neue Datum zeigen.
 
+### F10, Art 7 (Anzeige), Schwere B: Lebensstil wählen, und sichtbar passiert nichts
+- **Was der Spieler erlebt:** Auf der Wohnungsseite drückt er "Good, 560 M" oder "Frugal, 100 M". Markiert bleibt "Normal". Kein Satz, nichts. Der Knopf wirkt kaputt.
+- **Nachstellen:** `!karriere heim`, Home, Wohnung, "Good, 560 M". Erst im Februar ist "Good" markiert.
+- **Erwartet:** Sofort sichtbar, dass die Wahl gilt ab dem 1. des nächsten Monats.
+- **Ursache:** `Geld/GeldHaushalt.cs` (`SetzeLebensart`) merkt die Wahl für den nächsten Monat vor (so gewollt, P137). `Seiten/Karriere/WohnungSeite.cs` zeigt das Vorgemerkte nicht.
+- **Vorschlag:** "Ab 1. Februar: Good" unter die drei Knöpfe.
+
+### F11, Einheitlich, Schwere C: Beträge mal mit, mal ohne Tausenderzeichen
+- **Was der Spieler erlebt:** Oben steht "9,784 M", in Rückfragen "about 2424 M for you" und "Your share is 12459 M", in "What happened" "9490 M", auf Home das Angebot "5000 M".
+- **Nachstellen:** `!karriere heim`, weiter bis eine Einladung mit vierstelligem Preis kommt. `!karriere tour`, Home, "What happened".
+- **Ursache:** Die Seiten nutzen `M()` in `Seiten/Karriere/Blattseite.cs`, die Sätze der Rückfragen und Meldungen bekommen die rohe Zahl.
+- **Vorschlag:** Auch in Sätzen dieselbe Zahlenschreibweise.
+
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
 - Zeitknöpfe am Berg grau ohne Grund.
-- "9490 M" ohne Tausenderzeichen in "What happened".

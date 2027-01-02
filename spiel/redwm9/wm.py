@@ -107,7 +107,7 @@ class F:
             x=g.locator('#ueber .kreuz')
             if await x.count():await x.first.click();await f.ruhe()
             else:break
-        l=[f.ordner+'/'+x for x in os.listdir(f.ordner) if x.endswith('.json') and x!='einstellungen.json']
+        l=[f.ordner+'/'+x for x in os.listdir(f.ordner) if x.endswith('.json') and x not in('einstellungen.json','koepfe.json')]
         return json.load(open(max(l,key=os.path.getmtime),encoding='utf-8')) if l else None
 
 def gleich(x,y,aus=('seite','ueber','teile','summe','koepfe')):
@@ -118,7 +118,7 @@ def gleich(x,y,aus=('seite','ueber','teile','summe','koepfe')):
         if type(x)!=type(y):d.append(f'{p}: {str(x)[:80]} > {str(y)[:80]}')
         elif isinstance(x,dict):
             for k in sorted(set(x)|set(y)):
-                if k not in aus:g(x.get(k),y.get(k),p+'.'+k)
+                if k not in aus and not re.fullmatch('[0-9A-F]{16}',k):g(x.get(k),y.get(k),p+'.'+k)
         elif isinstance(x,list):
             if len(x)!=len(y):d.append(f'{p}: Länge {len(x)} > {len(y)}')
             for i,(u,v) in enumerate(zip(x,y)):g(u,v,f'{p}[{i}]')
