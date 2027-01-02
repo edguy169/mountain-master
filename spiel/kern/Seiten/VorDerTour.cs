@@ -14,6 +14,7 @@ public sealed class StartSeite : WerteSeite
     {
         Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit || !kern.NeuesSpiel()) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
         Auswahl("karriere", "New career (Antwort zeige)", _ => kern.Werte.Bereit ? Seitennamen.Karriere : null);
+        Auswahl("kindheit", "Childhood, mit vier Jahren anfangen, auch ohne World Mode (Antwort zeige)", _ => kern.Werte.Bereit && kern.NeuesSpiel() ? kern.Werte.KindheitVomStart() : null);
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands oder der Liste, oder werte mit einer Meldung)", _ => kern.LadeVonHand());
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
@@ -25,7 +26,7 @@ public sealed class StartSeite : WerteSeite
         foreach (var m in Kern.Bericht.Meldungen.Where(m => m.Schwere != Schwere.Hinweis))
             meldungen.Add(Kern.Texte.Hole("meldung.fehler", ("datei", m.Datei), ("text", Kern.Texte.Hole(m.Text))));
         if (Kern.SpielstandProblem is not null) meldungen.Add(Kern.SpielstandMeldung);
-        return new JsonObject { ["kann_laden"] = Kern.KannLaden, ["karriere"] = Environment.GetEnvironmentVariable("MM_KARRIERE") == "1", ["daten_ok"] = Kern.Bericht.Ok, ["meldungen"] = meldungen };
+        return new JsonObject { ["kann_laden"] = Kern.KannLaden, ["karriere"] = Spiel.Spielwerte.WeltOffen, ["daten_ok"] = Kern.Bericht.Ok, ["meldungen"] = meldungen };
     }
 }
 

@@ -45,6 +45,7 @@ public sealed partial class Planungsthema
 
     /// <summary>Was er dafür absagen müsste. Nichts, wenn er da schon unterwegs ist, denn von dort springt keiner ab.</summary>
     private Fahrt[]? ImWeg(int wer, DateOnly von, DateOnly bis) { var l = K.Fahrten.Von(wer).Where(x => x.Abreise < bis && von < x.Rueckkehr).ToArray(); return l.All(x => x.Stand == Fahrtstand.Geplant) ? l : null; }
+    public IReadOnlyList<Fahrt>? WasFaelltWeg(DateOnly von, DateOnly bis) => ImWeg(K.Spieler, von, bis);
     /// <summary>Er hat schon etwas vor. Andere sagen das Alte ab, wenn das Neue wirklich größer ist (P227). Der Spieler sagt nichts ab, seine Figur sagt nur, was sie täte.</summary>
     private Mitkommer TrotzPlan(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, List<(int Wer, Fahrt Alt)>? spaeter = null)
     {
@@ -55,7 +56,7 @@ public sealed partial class Planungsthema
     /// <summary>Der Spieler hat zugesagt, obwohl er da schon etwas vorhatte. Das Alte sagt er damit ab.</summary>
     public void MachtFrei(DateOnly von, DateOnly bis) { foreach (var f in ImWeg(K.Spieler, von, bis) ?? Array.Empty<Fahrt>()) if (f.Stand == Fahrtstand.Geplant) SpringtAb(K.Spieler, f); }
 
-    private void Antworte(int wer, int fragt, string ziel, string antwort, long zahl, Zusage z) { K.Vormerkliste.Merke(K.Heute, antwort, wer, zahl, z.Ja ? "ja" : "nein"); Melde(z.Ja ? new Zugesagt(wer, fragt, ziel) : new Abgesagt(wer, fragt, ziel, z.Grund)); }
+    private void Antworte(int wer, int fragt, string ziel, string antwort, long zahl, Zusage z) { K.Vormerkliste.Merke(K.Heute, antwort, wer, zahl, z.Ja ? "ja" : "nein"); if (antwort == "expeditionen/antwort") SagtObErMitkommt(fragt, wer, ziel, new Mitkommer(wer, z.Ja, z.Grund, Jagrund.Keiner)); Melde(z.Ja ? new Zugesagt(wer, fragt, ziel) : new Abgesagt(wer, fragt, ziel, z.Grund)); }
 
     /// <summary>Wer ohne guten Grund abspringt, bricht sein Wort, mehr als drei Monate vorher nur halb (P84). Was das für die Beziehung heißt, trägt das Thema Beziehungen ein.</summary>
     private void SpringtAb(int wer, Fahrt f) { int leiter = f.Leiter; double mal = R.WortMal(Tag(f.Abreise) - HeuteNr); if (leiter != wer) Melde(new WortGebrochen(wer, leiter, f.Nr, mal)); K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt); }
@@ -95,7 +96,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private bool Trommle(int wer, Denkstand k, Planstand p)
     {
-        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); var plan = PlanFuer(wer, p); int soll = plan?.Kletterer ?? Soll(b); var abgemacht = new Dictionary<int, Absprache>(); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
+        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); var plan = PlanFuer(wer, p); int soll = Math.Min(plan?.Kletterer ?? Soll(b), K.Expeditionen.HoechstensLeute(wer, p.Ziel, ab)); var abgemacht = new Dictionary<int, Absprache>(); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
         if (!allein) foreach (int x in Fragbare(wer, p.Ziel))
         {
             if (team.Count >= soll || gefragt >= R.GefragtHoechstens) break; if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r)) continue; bool frei = K.Fahrten.Frei(x, ab, bis);
@@ -141,7 +142,7 @@ public sealed partial class Planungsthema
     {
         var b = R.Berg(f.Ziel); var r = Route(f.Ziel, f.Route); int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1, gefragt = 0; foreach (int x in Fragbare(f.Leiter, f.Ziel)) { if (++gefragt > R.GefragtHoechstens) break; if (f.Leute.Contains(x) || SelbstDran(x) || !GutGenug(f.Leiter, x, b, r) || !K.Fahrten.Frei(x, f.Abreise, f.Rueckkehr) || !WasSagtEr(x, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, f.Art, f.Leute.Count, false).Ja || !Rechnet(x, f, tage) || !K.Fahrten.Dazu(f, x)) continue; Teilnehmer(f); break; }
         // Bleiben ohne Ersatz zu wenige übrig, rückt lieber die ganze Fahrt ein Jahr nach hinten, dann kann er wieder dabei sein
-        if (f.Leute.Count - 1 < (b.Expedition ? 3 : 2) && Verschiebe(f)) return; K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt);
+        if (f.Leute.Count - 1 < (b.Expedition ? 3 : 2) && Verschiebe(f)) return; K.Fahrten.Heraus(f, wer, Ausfallgrund.KeinGeld);
     }
 
     /// <summary>

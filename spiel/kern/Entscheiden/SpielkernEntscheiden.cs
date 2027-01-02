@@ -23,7 +23,7 @@ public sealed partial class Spielkern
     /// <summary>Vorausrechnen in der Welt der laufenden Tour.</summary>
     public Vorausschau Vorausschau
     {
-        get { var u = Unterwegs; if (_vorausschau is null || !ReferenceEquals(u, _vorausschauAus)) (_vorausschau, _vorausschauAus) = (new Vorausschau(u, Koerperregeln, Lagerregeln, Entscheidung.R), u); return _vorausschau; }
+        get { var u = Unterwegs; if (_vorausschau is null || !ReferenceEquals(u, _vorausschauAus)) (_vorausschau, _vorausschauAus) = (new Vorausschau(u, Koerperregeln, Lagerregeln, Entscheidung.R) { Tempowunsch = m => m.Spieler ? Werte.Spielertempo : null }, u); return _vorausschau; }
     }
 
     // ---- Die laufende Tour --------------------------------------------------------------------------------------------------------------------------
@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umkehrwunsch = () => Werte.Spielerumkehr, Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
 
     /// <summary>So schwer hat er sich jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn (P110). 0, wo er etwas nicht kennt.</summary>
     private int[]? Gedacht(Berggruppe g)

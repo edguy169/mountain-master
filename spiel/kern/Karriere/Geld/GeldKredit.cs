@@ -60,11 +60,24 @@ public sealed partial class Geldthema
         return a is null ? 0 : (int)(a.Hoechstens * R.TrautSich(Wer(wer), traum));
     }
 
+    /// <summary>Lange Laufzeiten und mehr, als der Lohn allein trägt, gibt es nur, weil ihm etwas gehört.</summary>
+    private bool HaftetDasHaus(int wer, Geldstand g, Kreditangebot a, int betrag) => g.Eigen > 0 && (a.Jahre > 5 || betrag > a.LohnTeil);
+    private bool GehtEsUmDenTraum(int wer) => K.Planung.Lebenstraum(wer) is { Berg.Length: > 0 } t && K.Fahrten.Von(wer).Any(f => f.Ziel == t.Berg && f.Stand == Fahrtstand.Geplant);
+    public (bool Haftet, bool PartnerSagtNein) KreditAufsHaus(int wer, int betrag, int jahre)
+    {
+        var g = _geld[wer];
+        if (Kreditrahmen(wer).FirstOrDefault(x => x.Jahre == jahre) is not { } a || !HaftetDasHaus(wer, g, a, betrag)) return (false, false);
+        return (true, K.Beziehungen.GeldGrenze(wer, GehtEsUmDenTraum(wer)) < (int)Geldstufe.KreditAufsHaus);
+    }
+
     public bool NimmKredit(int wer, int betrag, int jahre)
     {
         var g = _geld[wer];
         if (betrag <= 0 || Kreditrahmen(wer).FirstOrDefault(x => x.Jahre == jahre) is not { } a || betrag > a.Hoechstens) return false;
-        g.Kredite.Add(new Kredit { Betrag = betrag, Jahre = jahre, Rate = R.Rate(betrag, jahre), Seit = K.Heute, BesitzTeil = Math.Min(betrag, a.BesitzTeil) });
+        // Ein Kredit aufs Haus geht nie heimlich (P259, WM-LÜCKEN B12). Er zählt wie der Kaufkredit zum Haus und wird beim Verkauf mit abgelöst
+        bool haus = IstSpieler(wer) && HaftetDasHaus(wer, g, a, betrag);
+        if (haus && !K.Beziehungen.NimmtGemeinsamesGeld(wer, Geldstufe.KreditAufsHaus, GehtEsUmDenTraum(wer))) return false;
+        g.Kredite.Add(new Kredit { Betrag = betrag, Jahre = jahre, Rate = R.Rate(betrag, jahre), Seit = K.Heute, BesitzTeil = Math.Min(betrag, a.BesitzTeil), Wohnung = haus });
         Merke(K.Heute.AddYears(jahre), "geld/kredit", wer);
         Buche(wer, betrag, nameof(Einnahme.Kredit));
         Rechne(wer, g);
@@ -92,7 +105,7 @@ public sealed partial class Geldthema
     // ---- Kaufen mit Kredit ------------------------------------------------------------------------------------------------------------
 
     /// <summary>So viel leiht die Bank für diese Wohnung: höchstens 80 % und was der Lohn trägt. Bei Paaren zählt, was beide verdienen.</summary>
-    private int BesterKredit(int wer, Geldstand g, Wohnung w) => g.RatenSeit is not null ? 0 : Math.Min((int)(Preis(wer, w) * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()), LohnTeil(wer, g, 25));
+    private int BesterKredit(int wer, Geldstand g, Wohnung w) => g.RatenSeit is not null ? 0 : Math.Min((int)(Preis(wer, w) * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()), LohnTeil(wer, g, KaufJahre));
 
     public int Kaufpreis(int wer, Wohnung w) => Preis(wer, w);
     public int Kaufkredit(int wer, Wohnung w) => BesterKredit(wer, _geld[wer], w);
@@ -121,6 +134,16 @@ public sealed partial class Geldthema
         g.Alpenverein = mitglied;
         if (mitglied && IstSpieler(wer) && g.VereinBezahlt != K.Heute.Year) { g.VereinBezahlt = K.Heute.Year; Buche(wer, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung)); }
         Rechne(wer, g);
+    }
+
+    public (bool Mitglied, int Beitrag) Alpenverein(int wer) => (_geld[wer].Alpenverein, R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32());
+
+    /// <summary>Vor der ersten Tour in die Alpen fragt ihn jemand, ob er beitritt (P28, WM-LÜCKEN F20). Die anderen entscheiden selbst.</summary>
+    private void FragtVorDenAlpen(Fahrt f)
+    {
+        if (!K.SpielerLebt || f.Art == Fahrtart.Klettergarten || !f.Leute.Contains(K.Spieler) || K.Kern.Notfallregeln.Region(K.Regeln.Berge[f.Ziel].Gebiet) != "Alpen") return;
+        var g = _geld[K.Spieler]; if (g.Alpenverein || g.VereinGefragt || ImKader(K.Spieler)) return; g.VereinGefragt = true;
+        Frage("alpenverein", new[] { "verein_ja", "verein_nein" }, "verein_nein", "verein_nein", 30, 0, "", ("m", Alpenverein(K.Spieler).Beitrag));
     }
 
     private int RettungenZuletzt(Geldstand g) { var ab = K.Heute.AddYears(-R.D.GetProperty("rettung").GetProperty("aufschlag_jahre").GetInt32()); return g.Rettungen.Count(t => t > ab); }

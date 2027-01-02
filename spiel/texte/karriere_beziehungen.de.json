@@ -255,6 +255,10 @@
  "karriere_beziehungen.antwort_kaufen_warten": "Warten und das Geld dafür aufheben",
  "karriere_beziehungen.antwort_erst_der_berg": "Erst kommt der Berg",
  "karriere_beziehungen.gekauft": "Du und {wer}, ihr habt jetzt etwas Eigenes. Die Bank will {rate} M im Monat.",
+  "karriere_beziehungen.frage_kredit": "Das kostet {preis} M und den Umzug. Wie viel leiht ihr euch?",
+  "karriere_beziehungen.antwort_mit_kredit": "{kredit} M leihen. Rate {rate} M, im Monat bleiben {monat} M, auf dem Konto {konto} M",
+  "karriere_beziehungen.antwort_kredit_ohne": "Ohne Kredit. Im Monat bleiben {monat} M, auf dem Konto {konto} M",
+  "karriere_beziehungen.antwort_doch_nicht": "Doch nicht",
  "karriere_beziehungen.kauf_geplatzt": "Das Geld für die Wohnung reicht nicht mehr.",
  "karriere_beziehungen.frage_trennung": "{wer} will sich von dir trennen.",
  "karriere_beziehungen.frage_trennung_brief": "{ziel!bei} kommt ein Brief an. {wer} trennt sich von dir.",
@@ -422,5 +426,7 @@
  "karriere_beziehungen.frage_zur_rede_planverheimlichen": "{wer} weiß, dass du deine Pläne verheimlicht hast, und will eine Antwort.",
  "karriere_beziehungen.frage_zur_rede_falscheserzaehlen": "{wer} weiß, dass du nicht die Wahrheit gesagt hast, und will eine Antwort.",
  "karriere_beziehungen.frage_zur_rede_gegendieabsprache": "{wer} weiß, dass du dich nicht an eure Absprache gehalten hast, und will eine Antwort.",
- "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} weiß, dass du zu Unrecht jemandem die Schuld gegeben hast, und will eine Antwort."
+ "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} weiß, dass du zu Unrecht jemandem die Schuld gegeben hast, und will eine Antwort.",
+ "karriere_beziehungen.kunden_tot": "Auf deiner Führung {ziel!an} {tote?ist|sind} {tote} {tote?Kunde|Kunden} gestorben. Du machst dir Vorwürfe, und in diesem Monat bucht dich niemand mehr.",
+ "karriere_beziehungen.kunden_tot_ruf": "Auf deiner Führung {ziel!an} {tote?ist|sind} {tote} {tote?Kunde|Kunden} gestorben. Es ist nicht das erste Mal. Du giltst jetzt als rücksichtslos, und in diesem Monat bucht dich niemand mehr."
 }

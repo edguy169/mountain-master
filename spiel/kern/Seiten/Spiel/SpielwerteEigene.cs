@@ -95,9 +95,18 @@ public sealed partial class Spielwerte
         var b = Berg; if (Zielroute is not { } r) return ""; var ich = K(Kind!.Spieler); var a = Anspruch.Aus(r, b.Hoehe, _z.Frei); int kann = Math.Max(ich[a.Faehigkeit], Kind.Freund != 0 && _z.Mit == MitFreund ? K(Kind.Freund)[a.Faehigkeit] : 0);
         if (a.Schwerste > kann + 1) return "zu_schwer"; if (b.Hoehe >= 3500 && ich[Faehigkeit.Hoehe] < 2) return "hoch"; if (_z.Monat is 12 or 1 or 2 or 3) return "winter"; return a.Schwerste > kann && _z.Mit != MitFreund ? "allein" : "";
     }
+    /// <summary>Ab dieser Stufe der Karte (1 wenige, 2 viele, 3 sehr viele) warnt er. ANNAHME, steht in ZAHLEN_OFFEN.</summary>
+    private const int WarntAbStufe = 2;
+    /// <summary>Lawinen, Eisschlag oder Steinschlag auf der gewählten Route, leer wenn nichts davon (FIX-15, F21). Er sieht dafür in die Karte, sobald man packt.</summary>
+    private string Gefahrenrat()
+    {
+        if (Zielroute is not { } r || !Betritt() || _kern.Gelaende is not { } g || g.Route(r.Id) is not { } route) return "";
+        bool Viel(byte[] stufe) => route.Felder.Any(f => stufe[f] >= WarntAbStufe);
+        return Viel(g.StufeLawine) ? "lawine" : Viel(g.StufeSerac) ? "eis" : Viel(g.StufeStein) ? "stein" : "";
+    }
     private JsonObject? Eigenblatt(string seite)
     {
-        if (!Eigen || seite != Seitennamen.Ziel && seite != Seitennamen.Route && seite != Seitennamen.Packliste && seite != Seitennamen.Linie) return null; string was = seite == Seitennamen.Ziel ? Rat() : seite == Seitennamen.Packliste && !_t.Laeuft && ZuLang ? Ferien ? "lang" : "schule" : seite == Seitennamen.Packliste && !_t.Laeuft && _z.GepacktFuer == Packschluessel && _z.Naechte > VieleNaechte ? "weit" : "";
+        if (!Eigen || seite != Seitennamen.Ziel && seite != Seitennamen.Route && seite != Seitennamen.Packliste && seite != Seitennamen.Linie) return null; string was = seite == Seitennamen.Ziel ? Rat() : seite == Seitennamen.Packliste && !_t.Laeuft && ZuLang ? Ferien ? "lang" : "schule" : seite == Seitennamen.Packliste && !_t.Laeuft && Gefahrenrat() is { Length: > 0 } g ? g : seite == Seitennamen.Packliste && !_t.Laeuft && _z.GepacktFuer == Packschluessel && _z.Naechte > VieleNaechte ? "weit" : "";
         return new JsonObject
         {
             ["aktiv"] = true, ["zeigt"] = "", ["wartet"] = false, ["text"] = was.Length > 0 ? T("karriere_kindheit.rat_" + was) : "", ["name"] = K(Kind!.Mentor).Vorname, ["gesicht"] = Gesicht(Kind.Mentor), ["fehlt"] = Texteliste(new[] { "wuerfeln", "gegend", "neue_linie" }), ["ueberspringen"] = "", ["tabelle"] = new JsonArray(),

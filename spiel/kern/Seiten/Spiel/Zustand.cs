@@ -123,6 +123,8 @@ public sealed class Zustand
     public Entscheiden.Flaschenplan Flaschenplan { get; set; } = Entscheiden.Flaschenplan.AmGipfeltag;
     /// <summary>Um diese Stunde gehen sie los, null wann die Figur es für richtig hält.</summary>
     public int? Losgehzeit { get; set; }
+    /// <summary>Wann spätestens umgekehrt wird, null heißt wie bisher (FIX-15, F16).</summary>
+    public int? Umkehrstunde { get; set; }
     /// <summary>So viele Nächte rechnet der Planer.</summary>
     public int Naechte { get; set; }
     /// <summary>Eigene Linien und die Route, wenn sie in der 3D-Ansicht gewählt ist.</summary>
@@ -147,11 +149,17 @@ public sealed class Zustand
     public bool Kinderplan { get; set; }
     /// <summary>Der Mentor hat gewarnt und wartet auf die Antwort (FIX-15, F05).</summary>
     public bool Kinderwarnung { get; set; }
+    /// <summary>Man war schon auf einer Expedition, die Runden zum Anpassen muss niemand mehr erklären (P173, FIX-15 F20).</summary>
+    public bool ExpeditionGemacht { get; set; }
+    /// <summary>Die Kindheit kam über den Knopf der Startseite (FIX-15). Solange der World Mode zu ist, endet sie dort.</summary>
+    public bool OhneWelt { get; set; }
 }
 
 /// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>
 public sealed class Tourstand
 {
+    /// <summary>Das Tempo, das er für seine Seilschaft will: 0 wie gewohnt, 1 vorsichtig, 2 schnell (FIX-15, F10).</summary>
+    public int Tempo { get; set; }
     public bool Laeuft { get; set; }
     /// <summary>Die Szenen laufen. Vorher und dazwischen sind sie am Ausgangspunkt oder in einem Lager.</summary>
     public bool Unterwegs { get; set; }
@@ -165,6 +173,8 @@ public sealed class Tourstand
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
     public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();
+    /// <summary>Der Weg, den ein Begleiter statt der Idee des Spielers vorschlägt, und sein Knopf dazu (P182). Ohne Gegenvorschlag leer.</summary>
+    public Planlinie? Gegenweg { get; set; } public string Gegenknopf { get; set; } = "";
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
     /// <summary>Wer vom Team nicht mehr dabei ist und warum (FIX-14, Punkte 1 bis 3).</summary>
@@ -267,6 +277,8 @@ public sealed class Tourbericht
     public List<string> Vorschlaege { get; set; } = new(); public int Wurf { get; set; }
     /// <summary>Auf Zeit: Stunden vom Losgehen bis oben, und die beste, die man vorher kannte. 0 heißt keine.</summary>
     public double Zeit { get; set; } public double BesteVorher { get; set; }
+    /// <summary>Nach einer gescheiterten Tour: was man ändern kann, in der Reihenfolge aus P183, und die frühere Stunde zum Losgehen.</summary>
+    public List<Kern.Leiten.Planaenderung> Nochmal { get; set; } = new(); public int? Frueher { get; set; }
 }
 
 /// <summary>Einer vom Team, der nicht mehr mitgeht.</summary>

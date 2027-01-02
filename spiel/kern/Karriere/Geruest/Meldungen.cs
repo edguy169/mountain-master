@@ -26,6 +26,8 @@ public sealed record VomBergZurueck(Fahrt Fahrt, Bergergebnis Ergebnis) : Meldun
 public sealed record FahrtVorbei(Fahrt Fahrt) : Meldung;
 /// <summary>Der Tag der Abreise bleibt, aber Anreise, Zeit am Berg und Heimkehr liegen jetzt anders, weil der Leiter woanders wohnt oder ein anderer leitet.</summary>
 public sealed record ReisetageAnders(Fahrt Fahrt) : Meldung;
+/// <summary>Der alte Leiter fällt aus, ein anderer übernimmt. Genehmigung und Erinnerungen hängen am Leiter und werden darauf neu geprüft (REDWM 18 bis 20).</summary>
+public sealed record LeiterWechsel(Fahrt Fahrt, int Alt) : Meldung;
 public sealed record FahrtGeplatzt(Fahrt Fahrt, Platzgrund Grund) : Meldung;
 /// <summary>Er fährt nach der Tour nicht mit den anderen heim, sondern bleibt dort (P226).</summary>
 public sealed record BleibtDort(Fahrt Fahrt, int Wer) : Meldung;

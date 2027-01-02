@@ -23,9 +23,20 @@ public sealed partial class Ruhmthema
         Auf<RouteEroeffnet>(m => { if (!RouteBekannt(m.Ziel, m.Route)) { _neu.TryAdd(m.Route, m); _neuAm.TryAdd(m.Route, m.Tag); } });
         Auf<FerneTourVorbei>(m => _fern[m.Fahrt.Nr] = m); Auf<RettungAmBerg>(m => { var (g, r) = _rettung.GetValueOrDefault(m.Fahrt.Nr, (Array.Empty<int>(), Array.Empty<int>())); _rettung[m.Fahrt.Nr] = (g.Union(m.Gerettet).Order().ToArray(), r.Union(m.Retter).Order().ToArray()); }); Auf<FahrtVorbei>(m => _rettung.Remove(m.Fahrt.Nr));
         Auf<Verletzt>(m => { if (m.Schwere >= _dramaAb && K.Fahrten.Laufende(m.Wer) is { Stand: Fahrtstand.AmBerg } f) _drama.Add(f.Nr); });
+        Auf<Gefuehrt>(NachFuehrung);
         // Mit Gipfel kommt zuerst Gipfel, dann VomBergZurueck. Beides ist dieselbe Tour
         Auf<Gipfel>(m => { if (_fertig.Add(m.Fahrt.Nr)) Bekannt(m.Fahrt, m.Ergebnis); });
         Auf<VomBergZurueck>(m => { if (!_fertig.Remove(m.Fahrt.Nr)) Bekannt(m.Fahrt, m.Ergebnis); });
+    }
+
+    /// <summary>
+    /// Eine übersprungene Führung zählt wie eine gespielte: Ansehen gibt es für jede Route nur beim ersten Mal (P90, Anfrage 114). ANNAHME: Sie kommen oben an, auf dem leichtesten bekannten Weg, denn darauf führt er auch beim Spielen.
+    /// </summary>
+    private void NachFuehrung(Gefuehrt m)
+    {
+        if (m.Fuehrung.Skikurs || K.Seiten.GefuehrtAm == m.Fuehrung.Von || !K.Bestand.Lebt(m.Wer)) return; string ziel = m.Fuehrung.Ziel;
+        if (K.Fern.Routen(ziel).Where(r => r.Bekannt && !r.InDerWand && !r.OhneGipfel).OrderBy(r => Math.Max(r.Fels, r.Eis)).ThenBy(r => r.Id, StringComparer.Ordinal).FirstOrDefault()?.Id is not { } route || TourenVon(m.Wer).Any(t => t.Ziel == ziel && t.Route == route && t.Oben.Contains(m.Wer))) return;
+        TraegtNach(new Fahrt { Von = "fuehrung", Art = Fahrtart.Tour, Ziel = ziel, Route = route, Leiter = m.Wer, LeuteListe = new List<int> { m.Wer }, Abreise = K.Heute, BergAb = K.Heute, BergBis = K.Heute, Rueckkehr = K.Heute, Stand = Fahrtstand.Vorbei }, new Bergergebnis(new[] { m.Wer }, K.Heute, route));
     }
 
     private sealed record Anteilig(Rolle Rolle, double Mal);

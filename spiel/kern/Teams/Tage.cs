@@ -81,6 +81,7 @@ public sealed partial class Gemeinschaft
             ["getroffen"] = new JsonArray(_getroffen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key.Item1, p.Key.Item2, p.Key.Item3 ? 1 : 0, p.Value.DayNumber)).ToArray()), ["gesehen"] = new JsonArray(_gesehen.Order().Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()), ["gefragt"] = new JsonArray(_gefragt.Order().Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()),
             ["umwege"] = new JsonArray(_umwege.Where(p => Rang(p.Key) < int.MaxValue - 1 && ReferenceEquals(p.Key.Weg, p.Value.Weg) && p.Value.Tag == DateOnly.FromDateTime(p.Key.Jetzt).DayNumber).OrderBy(p => Rang(p.Key)).Select(p => (JsonNode?)new JsonObject { ["g"] = Wo(p.Key), ["an"] = p.Value.Stelle, ["tag"] = p.Value.Tag, ["weg"] = p.Value.Was is { } w ? Bergtour.Speichern(w.Weg) : null, ["stelle"] = p.Value.Was?.Stelle ?? 0 }).ToArray()),
             ["fragen"] = new JsonArray(_fragen.Select(f => (JsonNode?)new JsonObject { ["art"] = (int)f.Art, ["g"] = Wo(f.Gruppe), ["b"] = Wo(f.Ihre), ["seil"] = f.Seil, ["wer"] = f.Opfer, ["da"] = f.Da, ["kraft"] = f.Kraft }).ToArray()),
+            ["eng"] = new JsonArray(_eng.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key.Hinten, p.Key.Vorn, p.Key.Tag, p.Value ? 1 : 0)).ToArray()),
             ["gerufen"] = new JsonArray(_gerufen.Order().Select(p => (JsonNode?)new JsonArray(p.Wer, p.Opfer)).ToArray()),
         };
     }
@@ -110,6 +111,7 @@ public sealed partial class Gemeinschaft
         foreach (var x in o["getroffen"]!.AsArray()) { var z = Z(x); _getroffen[(z[0], z[1], z[2] != 0)] = DateOnly.FromDayNumber(z[3]); } foreach (var x in o["gesehen"]!.AsArray()) { var z = Z(x); _gesehen.Add((z[0], z[1])); } foreach (var x in o["gefragt"]!.AsArray()) { var z = Z(x); _gefragt.Add((z[0], z[1])); }
         foreach (var x in o["umwege"]!.AsArray()) if (G(x!["g"]) is { } g) _umwege[g] = (g.Weg, x["an"]!.GetValue<int>(), x["tag"]!.GetValue<int>(), x["weg"] is { } w ? (T(x["g"]).Tour!.LadeWeg(w, false), x["stelle"]!.GetValue<int>()) : null);
         foreach (var x in o["fragen"]!.AsArray()) _fragen.Add(new((Teamfragenart)x!["art"]!.GetValue<int>(), G(x["g"])!, T(x["b"]), G(x["b"])!, x["seil"]!.GetValue<bool>(), x["wer"]!.GetValue<int>(), x["da"]!.GetValue<DateTime>(), x["kraft"]!.GetValue<double>()));
+        foreach (var x in o["eng"]?.AsArray() ?? new JsonArray()) { var z = Z(x); _eng[(z[0], z[1], z[2])] = z[3] != 0; }
         foreach (var x in o["gerufen"]!.AsArray()) { var z = Z(x); _gerufen.Add((z[0], z[1])); }
         var za = Z(o["zahl"]); (_naechstes, Getroffen, Gewartet, Vorgelassen, VonAnderenGetroffen) = (za[0], za[1], za[2], za[3], za[4]);
     }

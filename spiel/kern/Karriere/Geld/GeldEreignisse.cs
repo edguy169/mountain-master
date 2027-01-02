@@ -11,13 +11,17 @@ public sealed partial class Geldthema
     private void VerbindeEreignisse()
     {
         Wahl("stelle", (f, w) => { if (w == "stelle_nehmen") { WechsleBeruf(K.Spieler, f.Angabe.Split('|')[1]); _ratNein.Clear(); } else _ratNein.Add(f.Angabe.Split('|')[1]); });
+        Wahl("haus_trennung", Haus);
+        Wahl("auszug", SuchtAus);
+        Wahl("alpenverein", (f, w) => { if (w == "verein_ja") SetzeAlpenverein(K.Spieler, true); });
+        Auf<FahrtGeplant>(m => FragtVorDenAlpen(m.Fahrt));
         Wahl("arbeit", (f, w) => { if (w == "arbeit_suchen") { var g = _geld[K.Spieler]; WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, g)); } });
         Wahl("geldsorgen", (f, w) => { if (w == "grosse_tour") K.Planung.SchlagVor(K.Spieler); else if (w == "sparsam_leben") SetzeLebensart(K.Spieler, Lebensart.Sparsam); else WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, _geld[K.Spieler])); });
         Wahl("nach_der_schule", (f, w) => { if (w == "studium") FragtWas("studium_was", Studium); else if (w == "lehre") FragtWas("lehre_was", Lehren); else FragtWas("arbeit_was", JobsHier(false)); });
         foreach (string art in new[] { "studium_was", "lehre_was", "arbeit_was" }) Wahl(art, (f, w) => WechsleBeruf(K.Spieler, w["beruf_".Length..].ToUpperInvariant()));
         Wahl("ausgelernt", (f, w) => { var g = _geld[K.Spieler]; if (w == "im_beruf") SetzeBeruf(K.Spieler, g, f.Angabe.Split('|')[1]); else FragtWas("arbeit_was", JobsHier(true).Where(b => b != f.Angabe.Split('|')[1]).ToArray()); });
-        Wahl("geld_fehlt", (f, w) => { if (w == "bank_fragen") FragtBank((int)f.Zahl, 5); else if (w == "fahrt_absagen" && K.Fahrten.Finde(int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture)) is { Stand: Fahrtstand.Geplant } x && x.Leute.Contains(K.Spieler)) K.Fahrten.Heraus(x, K.Spieler, Ausfallgrund.Abgesagt); });
-        Wahl("bank", (f, w) => { if (w == "unterschreiben" && !NimmKredit(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))) SagtBankNein((int)f.Zahl, Kreditrahmen(K.Spieler).FirstOrDefault(x => x.Jahre == int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))?.Hoechstens ?? 0); });
+        Wahl("geld_fehlt", (f, w) => { if (w == "bank_fragen") FragtBank((int)f.Zahl, 5); else if (w == "haus_beleihen") FragtBank((int)f.Zahl, Kreditrahmen(K.Spieler).Select(x => x.Jahre).LastOrDefault()); else if (w == "fahrt_absagen" && K.Fahrten.Finde(int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture)) is { Stand: Fahrtstand.Geplant } x && x.Leute.Contains(K.Spieler)) K.Fahrten.Heraus(x, K.Spieler, Ausfallgrund.Abgesagt); });
+        Wahl("bank", (f, w) => { if (w == "unterschreiben" && KreditAufsHaus(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture)).PartnerSagtNein) K.Beziehungen.NimmtGemeinsamesGeld(K.Spieler, Geldstufe.KreditAufsHaus, false); if (w == "unterschreiben" && !KreditAufsHaus(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture)).PartnerSagtNein && !NimmKredit(K.Spieler, (int)f.Zahl, int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))) SagtBankNein((int)f.Zahl, Kreditrahmen(K.Spieler).FirstOrDefault(x => x.Jahre == int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture))?.Hoechstens ?? 0); });
         Wahl("versicherung", NachVersicherungsfrage);
         Wahl("verlaengern", (f, w) => { if (!_vertraege.TryGetValue((int)f.Zahl, out var v)) return; if (w == "verlaengern") Unterschrieben(v); else if (w == "wechseln") WechsleFirma(v); else Beende(v, "selbst"); });
         Wahl("auftritt", (f, w) => { if (w == "hingehen") LegeAuftritte((int)f.Zahl); });
@@ -86,7 +90,10 @@ public sealed partial class Geldthema
     private void GeldFehltIhm(GeldFehlt m)
     {
         if (Offen("geld_fehlt")) return; bool traum = K.Planung.Lebenstraum(m.Wer)?.Berg == m.Fahrt.Ziel;
-        Frage("geld_fehlt", new[] { "bank_fragen", "noch_warten", "fahrt_absagen" }, TrautSichKredit(m.Wer, traum) >= m.Betrag ? "bank_fragen" : "noch_warten", "noch_warten", Math.Min(14, m.Fahrt.AbreiseNach(K.Heute) - 2), m.Betrag, m.Fahrt.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), ("betrag", m.Betrag), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("bis", Tagwort(m.Fahrt.Abreise.AddDays(-1))));
+        var wahl = new List<string> { "bank_fragen", "noch_warten", "fahrt_absagen" };
+        // Wem etwas gehört, der kann es beleihen, wenn die Bank darauf genug gibt (P259)
+        if (_geld[m.Wer].Eigen > 0 && Kreditrahmen(m.Wer).LastOrDefault() is { Jahre: > 5 } haus && haus.Hoechstens >= m.Betrag) wahl.Insert(1, "haus_beleihen");
+        Frage("geld_fehlt", wahl.ToArray(), TrautSichKredit(m.Wer, traum) >= m.Betrag ? "bank_fragen" : "noch_warten", "noch_warten", Math.Min(14, m.Fahrt.AbreiseNach(K.Heute) - 2), m.Betrag, m.Fahrt.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), ("betrag", m.Betrag), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("bis", Tagwort(m.Fahrt.Abreise.AddDays(-1))));
     }
 
     private void SagtBankNein(int betrag, int rahmen) { if (rahmen > 0) Sage("bank_nein_lohn", ("betrag", betrag), ("hoechstens", rahmen)); else Sage("bank_nein_garnichts"); }

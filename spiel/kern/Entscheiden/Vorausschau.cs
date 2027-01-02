@@ -162,7 +162,7 @@ public sealed class Vorausschau
         if (Schnell is { } fern) return fern.Stelle(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         // Solange sich an Leuten und Tageszeit nichts ändert, sieht dieselbe Stelle gleich aus. An der, an der sie schon scheiterten, wird immer neu gerechnet
         if (lauf is { Versuche: > 0 } or { Verfehlt: not null } or { Fortschritt: > 0 }) return Rechne(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        var h = new HashCode(); foreach (var l in seil) h.Add(Stempel(l)); h.Add(abwaerts); h.Add(nachziehen); h.Add(neuland);
+        var h = new HashCode(); foreach (var l in seil) { h.Add(Stempel(l)); h.Add(Tempowunsch?.Invoke(l)); if (l.SteigtVoraus(st)) h.Add(-l.Nummer); } h.Add(abwaerts); h.Add(nachziehen); h.Add(neuland);
         var k = (st, technik, (int)((wann - DateTime.UnixEpoch).TotalHours / 2), h.ToHashCode());
         if (_gemerkt.TryGetValue(k, out var b)) return b;
         if (_gemerkt.Count > 20000) _gemerkt.Clear();
@@ -172,6 +172,8 @@ public sealed class Vorausschau
     private readonly Dictionary<(Stelle, Technik, int, int), Stellenblick?> _gemerkt = new();
     /// <summary>Jemand weiß mehr über den Berg oder hat andere Sachen dabei, alles muss neu geschätzt werden.</summary>
     public void Vergiss() { _gemerkt.Clear(); Schnell?.Vergiss(); }
+    /// <summary>Was der Spieler als Tempo für seine Seilschaft will, null heißt so, wie sie es selbst nähmen (FIX-15, F10). Ohne Angabe null für alle.</summary>
+    public Func<Mitglied, Gangart?>? Tempowunsch { get; set; }
     /// <summary>Für ferne Touren (WM-E): dieselbe Rechnung für eine Stelle, nur schneller. Beim Spieler immer null.</summary>
     internal Karriere.Fern.Fernblick? Schnell { get; set; }
     /// <summary>Die Rechnung selbst, ohne etwas zu merken.</summary>
@@ -191,13 +193,18 @@ public sealed class Vorausschau
         var (tag, uhr) = Zeit(wann); int n = seil.Count; var leute = new Geher[n]; for (int i = 0; i < n; i++) leute[i] = seil[i].Geher;
         IReadOnlyList<EigeneKarte>? karten = null; if (seil.All(l => l.Karte is not null)) { var k = new EigeneKarte[n]; for (int i = 0; i < n; i++) k[i] = seil[i].Karte!; karten = k; }
         Aussicht Frag(Vorgehen v) => karten is null ? U.Frage(leute, st, v, tag, uhr, lauf) : U.FrageGemeinsam(leute, st, v, tag, uhr, lauf, karten);
-        var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
-        if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
+        var gang = technik == Technik.Schnell ? Gangart.Schnell : seil.Select(l => Tempowunsch?.Invoke(l)).FirstOrDefault(x => x is not null) ?? Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null;
+        // Vorsichtig geht nur, wo es ihnen leicht genug fällt, an schweren Stellen klettern sie wie gewohnt
+        Vorgehen Geht(Vorgehen v) => v.Gangart == Gangart.Vorsichtig && U.FrageNurKlettern(leute, st, v, tag, uhr, lauf).Hindernis == Hindernis.NichtVorsichtig ? v with { Gangart = Gangart.Normal } : v;
+        // Hat der Spieler gesagt, wer vorsteigt, dann geht der vorn, gesichert oder an Haken (FIX-15 B)
+        int voraus = -1; if (st.Klettern && !abwaerts) for (int i = 0; i < n; i++) if (seil[i].SteigtVoraus(st)) voraus = i;
+        Vorgehen MitVorn(Vorgehen v) => voraus < 0 ? v : v with { Vorn = voraus }; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
+        if (!st.Klettern) { wie = Geht(new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }); b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
             // Hinüberpendeln (P346) geht nur auf eine Art. Zurück kommt man nur, wenn noch ein Seil hängt
             bool haengt = U.Fixseile.Liegt(st) && (DarfAnsSeil?.Invoke(seil, st) ?? true); if (pendel.Zurueck && !haengt) return null;
-            wie = haengt ? new Vorgehen { AmFixseil = true, Abwaerts = abwaerts } : new Vorgehen { Seil = Seilart.Gesichert, Gangart = gang, Nachziehen = nachziehen }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null;
+            wie = haengt ? new Vorgehen { AmFixseil = true, Abwaerts = abwaerts } : Geht(new Vorgehen { Seil = Seilart.Gesichert, Gangart = gang, Nachziehen = nachziehen }); b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null;
         }
         else
         {
@@ -207,7 +214,7 @@ public sealed class Vorausschau
             double zeit = double.PositiveInfinity;
             void Pruefe(Vorgehen v)
             {
-                var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
+                v = Geht(MitVorn(v)); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
                 double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil));
                 bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
                 if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && r < sturz) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
@@ -218,8 +225,8 @@ public sealed class Vorausschau
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
-                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st); if ((technik != Technik.Gesichert || n < 2) && !amSeil) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
-                if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st); if ((technik != Technik.Gesichert || n < 2) && !amSeil && voraus < 0) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if (n > 1 && technik != Technik.Gesichert && voraus < 0 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
                 if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
@@ -228,7 +235,7 @@ public sealed class Vorausschau
                 // ANNAHME: Ist frei unsicher und mit Haken sicher, nehmen sie Haken auch dann, wenn es bis viermal so lang dauert
                 if (auchHaken)
                 {
-                    var v = new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }; var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
+                    var v = MitVorn(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
                     if (a.Hindernis == Hindernis.Keins)
                     {
                         double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
@@ -258,6 +265,7 @@ public sealed class Vorausschau
         {
             int vorn = 0; var p = new double[n]; bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null;
             for (int i = 0; i < n; i++) { p[i] = (wie.MitHaken ? U.Rechnung.MitHaken(leute[i], st, tag, uhr, eigene) : U.Rechnung.Summe(leute[i], st, tag, uhr, abwaerts)).Summe - (lauf?.Verfehlt == true ? 1 : 0); if (p[i] > p[vorn]) vorn = i; }
+            if (wie.Vorn is { } gesagt) vorn = gesagt;
             // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern
             for (int i = 0; i < n; i++) summe[i] = st.Pendel is not null ? i == vorn ? p[i] : null : i == vorn || wie.Seil != Seilart.Gesichert && !wie.MitHaken ? p[i] : leute[i].Ausstattung.Hat(Teil.Steigklemmen) && !abwaerts ? null : p[i] + (wie.Ziehen ? 2 : 1);
         }

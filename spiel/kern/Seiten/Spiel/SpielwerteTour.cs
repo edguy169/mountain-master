@@ -76,7 +76,26 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         StelleRekordbuch(); if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeAenderungen(_t.Bericht); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
+    }
+
+    /// <summary>
+    /// Klappt ein Plan nicht, wird zuerst alles andere geändert: früher los, mehr Reserve, mehr und stärkere Leute, dann erst die Route (P183, FIX-15 B, Fund 5). Im Karrieremodus und in der Kindheit plant die Geschichte.
+    /// </summary>
+    private void MerkeAenderungen(Tourbericht b)
+    {
+        if (InKarriere || Kind is not null || Lehre is not null || Eigen || IstAbenteuer || _t.Erkundet || _kern.Bergtour is not { } t || _kern.Koerper(_t.Ich).Tot || t.Verlauf.Gipfel.Any(z => z.Leute.Contains(_t.Ich))) return;
+        var uhr = t.Verlauf.Aufbruch?.Uhr ?? t.Verlauf.BeginnUhr; b.Frueher = MitLagern ? null : ((int)Math.Floor(uhr) + 23) % 24;
+        b.Nochmal = _kern.Umplanen.Aenderungen(Gewichte.Gipfel, Gewichte.Route, Routen(Berg).Count > 1).Where(a => a != Kern.Leiten.Planaenderung.FrueherLos || b.Frueher is not null).ToList();
+    }
+    private JsonArray Aenderungsknoepfe() => Liste((_t.Bericht?.Nochmal ?? new()).Select((a, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["name"] = a == Kern.Leiten.Planaenderung.FrueherLos ? T("seite.nochmal_frueher", ("uhr", Fmt.Uhr(_t.Bericht!.Frueher!.Value))) : T("seite.nochmal_" + a.ToString().ToLowerInvariant()) }));
+
+    /// <summary>Noch ein Versuch mit dieser Änderung: dieselbe Tour neu, und gleich dort, wo man sie ändert.</summary>
+    public string NochEinmal(int nr)
+    {
+        if (_t.Bericht is not { } b || nr < 0 || nr >= b.Nochmal.Count) return Seitennamen.Bericht; var was = b.Nochmal[nr]; var frueher = b.Frueher; var linie = _z.Linien.Gewaehlt; NeueTour(); _z.Linien.Gewaehlt = linie;
+        if (was == Kern.Leiten.Planaenderung.FrueherLos) _z.Losgehzeit = frueher;
+        return was == Kern.Leiten.Planaenderung.MehrReserve ? Seitennamen.Packliste : was == Kern.Leiten.Planaenderung.MehrOderStaerkereLeute ? Seitennamen.Team : Seitennamen.Ziel;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -126,16 +145,51 @@ public sealed partial class Spielwerte
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Die Knöpfe für Schmerztablette und Aufputschmittel, am Berg und im Lager (FIX-15, F01). Leer, wenn keine Medizin dabei ist oder er nicht selbst entscheidet.</summary>
+    private JsonArray Tablettenwahl()
+    {
+        int vorrat = 0; var k = (MountainMaster.Kern.Koerper?)null;
+        if (Lektion is null && _t.Laeuft && _t.Abenteuer is null)
+        {
+            if (Ex is not { } x) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } b) { vorrat = b.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }
+            else if (_t.Unterwegs) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } a) { vorrat = a.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }
+            else if (x.Lager[0].Medizin > 0 && x.Da.FirstOrDefault(l => l.M.Spieler) is { M: { Lebt: true } m } && m.Koerper.EntscheidetMit) { vorrat = x.Lager[0].Medizin; k = m.Koerper; }
+        }
+        if (k is null || vorrat <= 0) return new JsonArray();
+        JsonObject Eine(string id, int wirken) => new() { ["id"] = id, ["name"] = T("seite.tablette_" + id, ("zahl", vorrat)), ["warnung"] = wirken > 0 ? T("seite.tablette_wirkt") : "" };
+        return Liste(new[] { Eine("schmerz", k.Schmerztabletten), Eine("aufputsch", k.Aufputschmittel) });
+    }
+    public string TabletteNehmen(string id)
+    {
+        if (Tablettenwahl().Count > 0) _kern.NimmTablette(id == "aufputsch" ? Entscheiden.Tablette.Aufputsch : Entscheiden.Tablette.Schmerz);
+        return TourSeite;
+    }
+
+    // ---- Tempo (FIX-15, F10) ----
+    public int? Spielerumkehr => _t.Expedition || Kind is not null || InKarriere ? null : _z.Umkehrstunde;
+    public Bewegung.Gangart? Spielertempo => _t.Tempo == 1 ? Bewegung.Gangart.Vorsichtig : _t.Tempo == 2 ? Bewegung.Gangart.Schnell : null;
+    private static readonly string[] Tempi = { "normal", "vorsichtig", "schnell" };
+    private string Tempowort(int nr) => T("seite.tempo_" + Tempi[nr]);
+    private JsonArray Tempowahl() => Lektion is not null || !_t.Laeuft || _t.Abenteuer is not null ? new JsonArray() : Liste(new[] { 1, 0, 2 }.Select(n => new JsonObject { ["nr"] = n, ["name"] = Tempowort(n), ["an"] = _t.Tempo == n }));
+    public string TempoWaehlen(int nr)
+    {
+        if (Lektion is not null || !_t.Laeuft || nr < 0 || nr >= Tempi.Length || nr == _t.Tempo) return TourSeite;
+        // Steht gerade eine Frage offen, wird sie mit dem neuen Tempo neu gestellt
+        if (_t.Unterwegs && _kern.Szenen is { Offen: { Gewaehlt: null } s } f && s.Wahlen.Any(w => w.Geht)) { HoleFrage(f); _t.Tempo = nr; f.Umgeplant(); return Weiter(); }
+        _t.Tempo = nr; return TourSeite;
+    }
+
     public JsonObject AmBerg()
     {
         if (Lektion is { } lektion && Gruppe is not null) return Lehrszene(lektion);
-        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
+        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["tabletten"] = new JsonArray(), ["tempo"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
         bool offen = s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht); double essen = g.Lebende.Select(l => l.Rationen).DefaultIfEmpty(0).Average();
         return new JsonObject
         {
-            ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
+            ["karte"] = true, ["tabletten"] = Tablettenwahl(), ["tempo"] = Tempowahl(), ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
+            ["vorn"] = offen ? Vorsteigerwahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = f.Knopfname(w), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", Rufname(schwach.Nummer))), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
             ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
@@ -243,7 +297,7 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
+        return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["nochmal"] = Aenderungsknoepfe(), ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
     }
     private IEnumerable<JsonObject> Berichtszeilen() => MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()).Concat(Lawinenzeilen());
     /// <summary>So ist die Zeile mit dem Namen einer eigenen Route markiert. Gibt man ihr später einen anderen, ändert sich nur diese.</summary>

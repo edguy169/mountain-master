@@ -319,12 +319,13 @@ public sealed partial class Spielwerte
     {
         var k = Kw!; int ich = k.Spieler; var koerper = _kern.Koerper(ich); var ziel = _z.Berg; int tage = _t.Bericht is { } b ? Math.Max(1, b.Tag.DayNumber - k.Heute.DayNumber + 1) : 0; var t = _kern.Bergtour; var e = t is null || _t.Bericht is null ? Bergergebnis.Umgekehrt : Karriereergebnis();
         bool kannte = e.Route.Length > 0 && k.Ruhm.TourenVon(ich).Any(x => x.Ziel == ziel && x.Route == e.Route && x.Oben.Contains(ich)); var meins = t?.Gruppen.SelectMany(g => g.Leute).FirstOrDefault(l => l.Nummer == ich)?.Geher.Ausstattung;
+        int tote = t?.Gruppen.SelectMany(g => g.Leute).Where(l => l.Nummer != ich && !l.Lebt).DistinctBy(l => l.Nummer).Count() ?? 0;
         k.Verteiler.Schritt(() =>
         {
             k.Leute.VomBerg(ich, koerper, ziel); if (meins is not null && k.Bestand.Lebt(ich)) k.Geld.NachDerTour(ich, meins);
             if (e.Oben.Contains(ich) && !kannte) k.Ruhm.TraegtNach(new Fahrt { Von = "fuehrung", Art = Fahrtart.Tour, Ziel = ziel, Route = e.Route, Leiter = ich, LeuteListe = new List<int> { ich }, Abreise = k.Heute, BergAb = k.Heute, BergBis = k.Heute, Rueckkehr = k.Heute, Stand = Fahrtstand.Vorbei }, e);
         });
-        if (Th is { } th) th.GefuehrtAm = _z.Fuehrung; _kern.Einsaetze.Clear(); _kern.BeendeMitAnderen(); _kern.BeendeTour(); foreach (int w in _z.Teams[0].Leute.Where(w => w != ich).ToArray()) if (_kern.Kartei.Finde(w) is { } kunde) _kern.Kartei.Entferne(kunde); Raeume(); if (tage > 0 && k.SpielerLebt) k.Weiter(tage); return NachDerFahrt();
+        if (Th is { } th) th.GefuehrtAm = _z.Fuehrung; _kern.Einsaetze.Clear(); _kern.BeendeMitAnderen(); _kern.BeendeTour(); foreach (int w in _z.Teams[0].Leute.Where(w => w != ich).ToArray()) if (_kern.Kartei.Finde(w) is { } kunde) _kern.Kartei.Entferne(kunde); Raeume(); if (tage > 0 && k.SpielerLebt) k.Weiter(tage); if (tote > 0 && k.Bestand.Lebt(ich)) k.Verteiler.Schritt(() => k.Beziehungen.KundenTot(ich, tote, ziel)); return NachDerFahrt();
     }
 
     // ---- Laden --------------------------------------------------------------------------------------------------------------------------------------------

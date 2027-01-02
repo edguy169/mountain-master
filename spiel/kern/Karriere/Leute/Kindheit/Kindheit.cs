@@ -57,6 +57,21 @@ public sealed partial class Kindheit
     /// <summary>Trainingstage im Monat in Fels, Eis, Ausdauer und Kraft, der Rest der freien Tage ist Erholung.</summary>
     public IReadOnlyList<double> Training => _training;
     public int FreieTageImMonat => _e.GetProperty("freie_tage_im_monat").GetInt32();
+    /// <summary>Man hat den Freund ins Training eingetragen, er übt dann an denselben Tagen mit (P188, FIX-15 F09).</summary>
+    public bool FreundTrainiertMit { get; set; }
+    /// <summary>Über den Knopf der Startseite angefangen: Solange der World Mode zu ist, geht es danach nicht in die Welt (FIX-15).</summary>
+    public bool OhneWelt { get; set; }
+
+    /// <summary>
+    /// Was der Freund im Jahr übt: immer mindestens so viel wie in der Spalte Normal. Ist er eingetragen, macht er außerdem mit, was man selbst öfter macht.
+    /// Mehr als die freien Tage werden es nicht, dann wird nur der Teil über Normal kleiner.
+    /// </summary>
+    private double[] Freundestraining(double training)
+    {
+        var normal = _jugend.Aufgeteilt(Alter < 13 ? 0 : training * 12); if (!FreundTrainiertMit || Alter < 13) return normal;
+        var mehr = normal.Select((n, i) => Math.Max(0, _training[i] * 12 - n)).ToArray(); double platz = FreieTageImMonat * 12 - normal.Sum(), summe = mehr.Sum(), mal = summe > platz ? platz / summe : 1;
+        return normal.Select((n, i) => n + mehr[i] * mal).ToArray();
+    }
 
     private readonly SortedSet<string> _gelernt = new(StringComparer.Ordinal);
     private readonly List<FruehereTour> _touren = new();
@@ -178,7 +193,7 @@ public sealed partial class Kindheit
                 // Der Freund übt immer mindestens so viel wie in der Spalte Normal. Wer mehr mit ihm unternimmt, macht ihn noch besser
                 var (training, touren, schwere) = _jugend.Spalte("normal"); bool mit = !_allein && _tage > touren;
                 var t = Alter < 15 ? _jugend.Touren(_jugend.VonSelbst(Alter) - (Alter is 9 or 10 ? 2 : 0), Alter, Jugend.SchwereVonSelbst(Alter)) : _jugend.Touren(mit ? _tage : touren, Alter, mit ? Math.Max(schwere, _schwere) : schwere);
-                _jugend.Jahr(_freundKoennen, Alter, t, _jugend.Aufgeteilt(Alter < 13 ? 0 : training * 12), f.Talent, _jugend.Tempo(f.Talent, f.Schwerpunkt), x => Hoechstwerte.Fuer(f.Talent, f.Schwerpunkt, x));
+                _jugend.Jahr(_freundKoennen, Alter, t, Freundestraining(training), f.Talent, _jugend.Tempo(f.Talent, f.Schwerpunkt), x => Hoechstwerte.Fuer(f.Talent, f.Schwerpunkt, x));
                 f.Koennen = Ganze(_freundKoennen, f.Talent, f.Schwerpunkt);
             }
         }
@@ -225,7 +240,7 @@ public sealed partial class Kindheit
     {
         ["v"] = Version, ["stand"] = (int)Stand, ["region"] = Region, ["alter"] = Alter, ["szene"] = _szene, ["leute"] = new JsonArray(Spieler, Freund, Mentor), ["zweiter"] = ZweiterMentor, ["beruf"] = Beruf,
         ["ja"] = new JsonArray(PruefungGeschafft, FreundGeschafft, SeilGeschenkt, Spektakulaer, _allein), ["zahlen"] = new JsonArray(_verletzt, _gespielt, (double)_schwere, (double)_tage, (double)_oft, (double)_schwer, (double)_bestandenMit), ["folge"] = _folge, ["gelernt"] = Texte(_gelernt), ["was"] = Texte(_was),
-        ["koennen"] = Zahlen(_koennen), ["freund"] = Zahlen(_freundKoennen), ["training"] = Zahlen(_training), ["touren"] = new JsonArray(_touren.Select(t => (JsonNode?)new JsonArray(t.Jahr, t.Stufe)).ToArray()), ["wuerfel"] = Wuerfelstand.Schreibe(_w), ["lehrtour"] = Lehrtour?.Speichern(), ["art"] = (int)Weg, ["neu"] = new JsonArray(NeueRoute, NeueRouteAusgang),
+        ["koennen"] = Zahlen(_koennen), ["freund"] = Zahlen(_freundKoennen), ["training"] = Zahlen(_training), ["mit"] = FreundTrainiertMit, ["ohne_welt"] = OhneWelt, ["touren"] = new JsonArray(_touren.Select(t => (JsonNode?)new JsonArray(t.Jahr, t.Stufe)).ToArray()), ["wuerfel"] = Wuerfelstand.Schreibe(_w), ["lehrtour"] = Lehrtour?.Speichern(), ["art"] = (int)Weg, ["neu"] = new JsonArray(NeueRoute, NeueRouteAusgang),
     };
     private static JsonArray Zahlen(IEnumerable<double> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     private static JsonArray Texte(IEnumerable<string> l) => new(l.Select(x => (JsonNode?)x).ToArray());
@@ -241,6 +256,7 @@ public sealed partial class Kindheit
             ZweiterMentor = o["zweiter"]!.GetValue<string>(), Beruf = o["beruf"]!.GetValue<string>(), PruefungGeschafft = J(0), FreundGeschafft = J(1), SeilGeschenkt = J(2), Spektakulaer = J(3), _allein = J(4),
             _koennen = Z("koennen"), _freundKoennen = Z("freund"), _training = Z("training"), _w = Wuerfelstand.Lies(o["wuerfel"]!.GetValue<string>()),
         };
+        k.FreundTrainiertMit = o["mit"]?.GetValue<bool>() ?? false; k.OhneWelt = o["ohne_welt"]?.GetValue<bool>() ?? false;
         var z = Z("zahlen"); (k._verletzt, k._gespielt, k._schwere, k._tage, k._oft, k._schwer, k._bestandenMit, k._folge) = (z[0], z[1], (int)z[2], (int)z[3], (int)z[4], (int)z[5], (int)z[6], o["folge"]!.GetValue<string>());
         foreach (var x in o["gelernt"]!.AsArray()) k._gelernt.Add(x!.GetValue<string>());
         foreach (var x in o["was"]!.AsArray()) k._was.Add(x!.GetValue<string>());

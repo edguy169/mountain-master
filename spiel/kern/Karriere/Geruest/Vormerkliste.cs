@@ -66,6 +66,9 @@ public sealed class Vormerkliste
     /// <summary>Nimmt alles dieser Art heraus, mit einer Person nur, was für sie vorgemerkt ist.</summary>
     internal void StreicheAlle(string art, int wer = 0) { foreach (var v in _nachNr.Values.Where(v => v.Art == art && (wer == 0 || v.Wer == wer)).ToArray()) Streiche(v.Nr); }
 
+    /// <summary>Nimmt heraus, was dieser Art zu dieser einen Sache vorgemerkt ist, etwa zu einer Fahrt, die es jetzt an einem anderen Tag gibt.</summary>
+    internal void StreicheZu(string art, long zahl) { foreach (var v in _nachNr.Values.Where(v => v.Zahl == zahl && v.Art == art).ToArray()) Streiche(v.Nr); }
+
     public Vormerkung? Finde(long nr) => _nachNr.GetValueOrDefault(nr);
 
     /// <summary>Alles für eine Person, das Nächste zuerst. Sucht durch die ganze Liste, deshalb nur für Seiten und Prüfungen.</summary>

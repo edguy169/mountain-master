@@ -40,9 +40,9 @@ public static class Fix14TexteTests
     {
         var regeln = new (string Wort, Func<List<string>, string, bool> Stimmt)[]
         {
-            (@"^It rains\.|^It(?: is|'s) raining|^It starts to rain|^Rain\.", (w, _) => w.Contains("regen")), (@"begins to snow|^Snow is falling|^It's snowing|It snows as if", (w, _) => w.Contains("schneefall")), (@"The wind has gone|The wind drops|Not a breath of wind", (w, _) => !w.Contains("wind") && !w.Contains("sturm")),
+            (@"^It rains\.|^It(?: is|'s) raining|^It starts to rain|^Rain\.|^The rain's|^You eat with your hood up", (w, _) => w.Contains("regen")), (@"begins to snow|^Snow is falling|^It's snowing|It snows as if", (w, _) => w.Contains("schneefall")), (@"The wind has gone|The wind drops|Not a breath of wind", (w, _) => !w.Contains("wind") && !w.Contains("sturm")),
             (@"^It gets light|^It's getting light|light enough now to put the lamp away", (_, z) => z is "nacht" or "frueh" or "morgen"), (@"^There's a thunderstorm|^It's thundering|^The thunder rolls", (w, _) => w.Contains("gewitter")), (@"^The first flakes|^Snow is settling|^Wet snow", (w, _) => w.Contains("schneefall")),
-            (@"^The wind gets up|^It's blowing now", (w, _) => w.Contains("wind") || w.Contains("sturm")), (@"^Fog comes up|^The fog is here|^In the fog", (w, _) => w.Contains("nebel")),
+            (@"It's a clear night|^The stars go out|^The sky's clear|^The sun touches|^The moon comes", (w, _) => w.Contains("klar")), (@"^The wind gets up|^It's blowing now", (w, _) => w.Contains("wind") || w.Contains("sturm")), (@"^Fog comes up|^The fog is here|^In the fog", (w, _) => w.Contains("nebel")),
             (@"Blue from one end|Good weather at last|The sky opens", (w, _) => w.Contains("klar")), (@"good morning", (_, z) => z is "nacht" or "frueh" or "morgen"), (@"Everything is frozen in place|frozen like concrete", (w, _) => w.Contains("frost") && !w.Contains("regen")), (@"The storm is over|The storm has", (w, _) => !w.Contains("sturm")),
         };
         var falsch = new List<string>(); int n = 0; foreach (var x in _saetze.Value.Concat(_not.Value)) foreach (var (wort, stimmt) in regeln) if (Regex.IsMatch(x.Text, wort, RegexOptions.IgnoreCase)) { n++; if (!stimmt(x.Wetter, x.Zeit)) falsch.Add($"{x.Tour}, {string.Join("+", x.Wetter)}, {x.Zeit}: {x.Text}"); }

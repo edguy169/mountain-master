@@ -9,7 +9,7 @@ public enum Zielgewicht : byte { Training, Normal, Gross, Traum }
 public enum Bergwetter : byte { Gut, Wind, Schnee, WindSchnee, Sturm, Nebel, Gewitter, WindNebel }
 
 /// <summary>Die Lage, um die es geht. Danach richtet sich, welches Können bei einer Stimme zählt.</summary>
-public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg, Beben, Uneinig }
+public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg, Beben, Uneinig, Zwischenfall }
 
 /// <summary>Wie nah man jemandem steht (P170, Helfen).</summary>
 public enum Naehe : byte { Fremder, Bekannter, Team, Freund, Eng }

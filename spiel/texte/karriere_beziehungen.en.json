@@ -255,6 +255,10 @@
  "karriere_beziehungen.antwort_kaufen_warten": "Wait and keep the money for it",
  "karriere_beziehungen.antwort_erst_der_berg": "The mountains come first",
  "karriere_beziehungen.gekauft": "You and {wer} have a place of your own. The bank wants {rate} M a month.",
+  "karriere_beziehungen.frage_kredit": "It costs {preis} M plus the move. How much do you borrow?",
+  "karriere_beziehungen.antwort_mit_kredit": "Borrow {kredit} M. Payment {rate} M, {monat} M left a month, {konto} M in the bank",
+  "karriere_beziehungen.antwort_kredit_ohne": "No loan. {monat} M left a month, {konto} M in the bank",
+  "karriere_beziehungen.antwort_doch_nicht": "Not now",
  "karriere_beziehungen.kauf_geplatzt": "The money for the place isn't enough anymore.",
  "karriere_beziehungen.frage_trennung": "{wer} wants to leave you.",
  "karriere_beziehungen.frage_trennung_brief": "A letter reaches you at {ziel!the}. {wer} is leaving you.",
@@ -422,5 +426,7 @@
  "karriere_beziehungen.frage_zur_rede_planverheimlichen": "{wer} knows that you kept your plans to yourself and wants an answer.",
  "karriere_beziehungen.frage_zur_rede_falscheserzaehlen": "{wer} knows that what you said wasn't true and wants an answer.",
  "karriere_beziehungen.frage_zur_rede_gegendieabsprache": "{wer} knows that you didn't stick to what you had agreed and wants an answer.",
- "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} knows that you blamed someone who did nothing wrong, and wants an answer."
+ "karriere_beziehungen.frage_zur_rede_opferbeschuldigen": "{wer} knows that you blamed someone who did nothing wrong, and wants an answer.",
+ "karriere_beziehungen.kunden_tot": "{tote} {tote?client|clients} died on {ziel} while you were guiding. You blame yourself, and nobody books you for the rest of this month.",
+ "karriere_beziehungen.kunden_tot_ruf": "{tote} {tote?client|clients} died on {ziel} while you were guiding. It isn't the first time. People now call you reckless, and nobody books you for the rest of this month."
 }

@@ -86,6 +86,8 @@ public interface IZeit
     IReadOnlyList<int> Monatswerte(string ziel);
     /// <summary>Wie sicher es dort an diesem Tag ist (P76). Träger kosten in einer unsicheren Gegend mit Krieg das Doppelte, und Hilfe kommt keine.</summary>
     Unsicherheit Sicherheit(string ziel, DateOnly tag);
+    /// <summary>So viel Schutzgeld zahlt dort jeder, wenn er am Berg ankommt, sonst 0 (WM-LÜCKEN F24).</summary>
+    int SchutzgeldDort(string ziel, DateOnly tag) => 0;
     /// <summary>Ist die Fahrt gerade in der Hand von Entführern (P131)?</summary>
     bool Entfuehrt(int fahrtNr);
     /// <summary>Alle Teams im Gebiet, in dem der Spieler gerade am Berg ist, auch die in den Nachbarstücken (P116, P312).</summary>
@@ -99,6 +101,8 @@ public interface IZeit
     void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten) { }
     /// <summary>Was auf dieser Fahrt zwischen den Leuten geschah: gerettet, zurückgelassen, um den Platz im Gipfelteam gebracht (Anfrage 57). 0 steht für jemanden, der nicht zur Fahrt gehört.</summary>
     void Anlaesse(Fahrt f, IReadOnlyList<Notfall.Berganlass> anlaesse) { }
+    /// <summary>Bitte: Auf dieser Fahrt haben Lawinen jemanden erfasst, fern oder auf der Karte (REDWM 48). Gemeldet wird jede als <see cref="LawineAmBerg"/>. Muss vor <see cref="BeendeBerg"/> kommen.</summary>
+    void Lawinen(Fahrt f, IReadOnlyList<Leiten.Tourlawine> fern) { }
     /// <summary>Der Berg, bei dem er gerade wohnt, weil er nach einer Tour nicht heimgefahren ist (P226), sonst leer. Alle Wege rechnen von dort.</summary>
     string WohntBei(int wer) => "";
     /// <summary>Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.</summary>

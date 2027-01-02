@@ -67,7 +67,8 @@ public sealed partial class Leutethema
         if (abreise < K.Heute) abreise = K.Heute;
         int tage = K.Zeit.Bergtage(berg.Id, Fahrtart.Expedition);
         if (stand == "erkundung") tage = Math.Max(10, tage / 2);       // ANNAHME: Wer nur erkundet, bleibt halb so lang
-        string route = e.TryGetProperty("route", out var r) && r.ValueKind == JsonValueKind.String ? K.Fern.Routen(berg.Id).FirstOrDefault(x => x.Name.Contains(r.GetString()!, StringComparison.OrdinalIgnoreCase))?.Id ?? "" : "";
+        // Die Route steht mit ihrer Kennung in den Daten, denn bevor sie jemand geklettert ist, hat sie hier noch keinen Namen (REDWM 47). Fehlt sie auf der Karte, steht das in den Meldungen vom Start
+        string route = e.TryGetProperty("route_id", out var r) && r.ValueKind == JsonValueKind.String ? r.GetString()! : ""; if (route.Length > 0 && K.Fern.HatBlatt(berg.Id) && K.Fern.Routen(berg.Id).All(x => x.Id != route)) { K.Kern.Bericht.Warnung("expeditionen_zum_start.json", "laden.route_fehlt", ("ziel", berg.Name), ("route", route)); route = ""; }
         // Wer im Dezember angekommen ist, hat schon einen Teil seiner Zeit hinter sich
         bool schonDort = stand == "am_berg";
         if (schonDort) { abreise = K.Heute; tage = Math.Max(10, tage - (K.Heute.DayNumber - monat.DayNumber - (int)(Fest("startfahrt_tag", nr) * 20))); }

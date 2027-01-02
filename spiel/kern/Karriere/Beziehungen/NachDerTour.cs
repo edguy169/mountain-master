@@ -111,6 +111,12 @@ public sealed partial class Beziehungsthema
             Vergesse(r);
         }
     }
+    /// <summary>Kunden gehören zu keinem Bekanntenkreis, erzählt wird es trotzdem. Einmal zählt wie einmal schlecht geführt, egal wie viele es waren, beim zweiten Mal gilt er als rücksichtslos. Ihn selbst belastet es so viel, wie gegen die eigene Art zu handeln. ANNAHME (Anfrage 115)</summary>
+    public void KundenTot(int fuehrer, int tote, string ziel)
+    {
+        if (tote <= 0 || !Lebt(fuehrer)) return; var r = RufVon(fuehrer); r.Ruecksichtslos.Add(Tag); r.Geleitet = 0; Vergesse(r); K.Leute.Belastet(fuehrer, D.GegenDieArt); K.Geld.KeineKunden(fuehrer);
+        if (IstSpieler(fuehrer)) Schreibe(0, TextRef.Von(Ruf(fuehrer) == Partnerruf.Ruecksichtslos ? "karriere_beziehungen.kunden_tot_ruf" : "karriere_beziehungen.kunden_tot", ("tote", tote), ("ziel", K.Regeln.Berge[ziel].Name)));
+    }
     private void Vergesse(Rufstand r) { int ab = K.Heute.AddYears(-D.Ruf.Jahre).DayNumber; r.Ruecksichtslos.RemoveAll(x => x < ab); r.Egoistisch.RemoveAll(x => x < ab); }
 
     public Partnerruf Ruf(int wer)

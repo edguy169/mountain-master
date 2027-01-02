@@ -21,10 +21,11 @@ public sealed partial class Zeitthema
         Faellig("zeit/woche", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) WocheDesSpielers(f); });
         Faellig("zeit/gefangen", v => { if (K.Bestand.Lebt(v.Wer)) K.Leute.Stirbt(v.Wer, Todesart.Unfall); });
         Faellig("zeit/frei", v => { if (K.Fahrten.Finde((int)v.Zahl) is not { } f) return; _entfuehrt.Remove(f.Nr); Melde(new Freigekommen(f, f.Leute.Where(K.Bestand.Lebt).ToArray())); });
-        Auf<AmBergAngekommen>(m => { if (Sicherheit(m.Fahrt.Ziel, K.Heute) == Unsicherheit.Schutzgeld) foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) K.Geld.Zahle(w, Z.Gefahren.Schutzgeld, Zahlgrund.Sonstiges); if (SpieltSelbst(m.Fahrt) && K.Expeditionen.FliegtAuf(m.Fahrt) is { } auf) Merke(auf > K.Heute ? auf : K.Heute.AddDays(1), "zeit/zwischenfall", 0, m.Fahrt.Nr, Zwischenfallart.Festgehalten.ToString()); if (SpieltSelbst(m.Fahrt)) Merke(K.Heute.AddDays(1 + (int)Wuerfel.RandRange(7)), "zeit/woche", 0, m.Fahrt.Nr); });
+        Auf<AmBergAngekommen>(m => { if (Sicherheit(m.Fahrt.Ziel, K.Heute) == Unsicherheit.Schutzgeld) foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) { bool gezahlt = K.Geld.Zahle(w, Z.Gefahren.Schutzgeld, Zahlgrund.Sonstiges); if (gezahlt && w == K.Spieler) K.Beziehungen.Notiere(0, TextRef.Von("karriere_planung.schutzgeld", ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("m", Z.Gefahren.Schutzgeld))); } if (SpieltSelbst(m.Fahrt) && K.Expeditionen.FliegtAuf(m.Fahrt) is { } auf) Merke(auf > K.Heute ? auf : K.Heute.AddDays(1), "zeit/zwischenfall", 0, m.Fahrt.Nr, Zwischenfallart.Festgehalten.ToString()); if (SpieltSelbst(m.Fahrt)) Merke(K.Heute.AddDays(1 + (int)Wuerfel.RandRange(7)), "zeit/woche", 0, m.Fahrt.Nr); });
     }
 
     public override Unsicherheit Sicherheit(string ziel, DateOnly tag) => Z.Sicherheit(ziel, tag);
+    public int SchutzgeldDort(string ziel, DateOnly tag) => Sicherheit(ziel, tag) == Unsicherheit.Schutzgeld ? Z.Gefahren.Schutzgeld : 0;
     public override bool Entfuehrt(int fahrtNr) => _entfuehrt.ContainsKey(fahrtNr);
 
     private Zwischenfallart? Wurf(string ziel, DateOnly tag)

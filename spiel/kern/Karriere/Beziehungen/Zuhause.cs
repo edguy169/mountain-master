@@ -45,6 +45,7 @@ public sealed partial class Beziehungsthema
         BeiWahl("zu_wenig_leben", (f, w, _) => ZuWenigLeben(w, (int)f.Zahl));
         BeiWahl("mehr_verdient", (f, w, _) => { if (w == "besser_leben") LebtBesser(); });
         BeiWahl("kaufen", (f, w, _) => Kaufen(w));
+        BeiWahl("kredit", (f, w, _) => Kredit(f, w));
         BeiWahl("trennung", (f, w, _) => TrennungGefragt(w)); BeiWahl("trennung_brief", (f, w, _) => TrennungGefragt(w));
         BeiWahl("umzug", (f, w, _) => UmzugGefragt(w));
         BeiWahl("reise_steht_an", (f, w, _) => VersprocheneReise(w));
@@ -231,8 +232,22 @@ public sealed partial class Beziehungsthema
         if (!HabPartner) return; int ich = K.Spieler;
         if (wahl == "erst_der_berg") { NimmtGemeinsamesGeld(ich, Geldstufe.GeldFuersHaus, false); Z.Geld[(int)Geldstufe.GeldFuersHaus] = Tag; return; }
         if (wahl != "kaufen_ja") return; var h = K.Geld.Haushalt(ich); if (h.Eigen) return;
-        // Das Größte, das die Bank mitmacht
-        if (K.Geld.KannKaufen(ich) is { } w && K.Geld.KaufeWohnung(ich, w, K.Geld.Kaufkredit(ich, w))) Schreibe(Er, TextRef.Von("karriere_beziehungen.gekauft", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
+        // Das Größte, das die Bank mitmacht. Wie viel sie dafür leihen, entscheidet er (P138, WM-LÜCKEN F15)
+        if (K.Geld.KannKaufen(ich) is { } w) FragtNachKredit(w); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
+    }
+    /// <summary>Alles leihen, die Hälfte oder nichts, jeweils mit Rate, Rest im Monat und was auf dem Konto bleibt. Was nicht reicht, steht nicht da.</summary>
+    private void FragtNachKredit(Wohnung w)
+    {
+        int ich = K.Spieler, voll = K.Geld.Kaufkredit(ich, w); var wahl = new List<(string Art, int Kredit)>();
+        foreach (var (art, kredit) in new[] { ("kredit_voll", voll), ("kredit_halb", voll / 2), ("kredit_ohne", 0) }) if (wahl.All(x => x.Kredit != kredit) && K.Geld.KaufVorschau(ich, w, kredit).Bleibt >= 0) wahl.Add((art, kredit));
+        if (wahl.Count == 0) { Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2)); return; }
+        var antworten = wahl.Select(x => { var v = K.Geld.KaufVorschau(ich, w, x.Kredit); return x.Kredit > 0 ? TextRef.Von("karriere_beziehungen.antwort_mit_kredit", ("kredit", v.Kredit), ("rate", v.Rate), ("monat", v.ImMonatUebrig), ("konto", v.Bleibt)) : TextRef.Von("karriere_beziehungen.antwort_kredit_ohne", ("monat", v.ImMonatUebrig), ("konto", v.Bleibt)); }).Append(TextRef.Von("karriere_beziehungen.antwort_doch_nicht")).ToArray();
+        Fragt("kredit", TextRef.Von("karriere_beziehungen.frage_kredit", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("preis", K.Geld.Kaufpreis(ich, w))), antworten, 0, antworten.Length - 1, K.Heute.AddDays(14), Er, (int)w, string.Join(",", wahl.Select(x => x.Kredit.ToString(System.Globalization.CultureInfo.InvariantCulture)).Append("nein")) + "|" + w);
+    }
+    private void Kredit(Karrierefrage f, string wahl)
+    {
+        int ich = K.Spieler; if (!HabPartner || wahl == "nein" || K.Geld.Haushalt(ich).Eigen) return; var w = (Wohnung)f.Zahl; int kredit = int.Parse(wahl, System.Globalization.CultureInfo.InvariantCulture);
+        if (K.Geld.KaufeWohnung(ich, w, kredit)) Schreibe(Er, TextRef.Von("karriere_beziehungen.gekauft", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
     }
 
     // ---- Er geht (P265) ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------

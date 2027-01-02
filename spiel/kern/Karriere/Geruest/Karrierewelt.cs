@@ -171,7 +171,13 @@ public sealed class Karrierewelt
     }
 
     /// <summary>Hält das Spiel an diesem Morgen an, wenn der Spieler das nicht abgeschaltet hat (P77). In einer Welt ohne Spieler passiert nichts.</summary>
+    /// <remarks>Ein Satz dazu steht immer auch im Tagebuch. Wer das Anhalten abschaltet, erfährt es trotzdem (REDWM 23).</remarks>
     public void Halte(Anhaltegrund grund, int wer = 0, TextRef? text = null)
+    {
+        if (SpielerLebt && text is not null && grund is Anhaltegrund.Einladung or Anhaltegrund.GeldAus) Beziehungen.Notiere(wer == Spieler ? 0 : wer, text);
+        HalteNur(grund, wer, text);
+    }
+    internal void HalteNur(Anhaltegrund grund, int wer = 0, TextRef? text = null)
     {
         if (SpielerLebt && Kalender.HaeltBei(grund)) _halte.Add(new Halt(grund, wer, text));
     }

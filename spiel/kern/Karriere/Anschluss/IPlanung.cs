@@ -146,6 +146,12 @@ public interface IPlanung
     /// <summary>Der Spieler hat etwas anderem zugesagt. Was er in dieser Zeit vorhatte, sagt er ab.</summary>
     void MachtFrei(DateOnly von, DateOnly bis) { }
     /// <summary>Ein großes Vorhaben rückt ein Jahr nach hinten, einmal (P247). Gibt nein, wenn das nicht geht.</summary>
+    /// <summary>Verschiebt eine geplante Fahrt auf diesen Tag, wenn dann alle können. Geht nur einmal (P247, P288).</summary>
+    bool VerschiebeAuf(int fahrtNr, DateOnly ab) => false;
+    /// <summary>Hat er in diesem Jahr dort schon eine Expedition geleitet, bei der niemand hinaufkam?</summary>
+    bool DiesesJahrDort(int wer, string ziel, int jahr) => false;
+    /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
+    bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
     /// <summary>Ginge das, und können dann alle? Ändert nichts.</summary>
     bool GehtEinJahrSpaeter(int fahrtNr) => true;
@@ -165,6 +171,8 @@ public interface IPlanung
     int SchwersteTour(int wer) => 0;
     /// <summary>Etwas ist erreicht, das nicht am Berg entschieden wird, etwa verein, wenn sein Verein der beste im Land ist (P216).</summary>
     void Erreicht(int wer, string was) { }
+    /// <summary>Was der Spieler absagen müsste, um in dieser Zeit mitzukommen. Nichts heißt, es geht gar nicht, weil er da schon unterwegs ist.</summary>
+    IReadOnlyList<Fahrt>? WasFaelltWeg(DateOnly von, DateOnly bis) => Array.Empty<Fahrt>();
     /// <summary>Er ist jetzt aus einem anderen Land.</summary>
     void NeuesLand(int wer, string vorher) { }
     /// <summary>Seine Figur schlägt dem Spieler jetzt gleich eine Tour vor.</summary>

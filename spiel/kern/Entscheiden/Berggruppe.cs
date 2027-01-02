@@ -43,6 +43,7 @@ public sealed class Berggruppe
     public List<Mitglied> Leute { get; } = new();
     /// <summary>Wer führt, null in einer Gruppe ohne Chef.</summary>
     public Mitglied? Fuehrer { get; set; }
+    internal Kleinfrage? Klein;
     public Gruppenart Art { get; init; }
     /// <summary>Sind sie im Auftrag einer Expedition unterwegs?</summary>
     public bool Auftrag { get; init; }
@@ -239,6 +240,9 @@ public enum Spielweise : byte
 /// <param name="Rat">Was sein Kletterer von sich aus täte.</param>
 /// <param name="Wuensche">Was die anderen wollen, je Person ihrer Reihe nach.</param>
 public sealed record Spielerfrage(Berggruppe Gruppe, Lagenart Lage, Mitglied Wer, IReadOnlyList<Moeglichkeit> Moeglich, IReadOnlyList<double> Gefahr, double Grenze, Wunsch Rat, IReadOnlyList<(Mitglied Wer, Wunsch Will)> Wuensche);
+
+/// <summary>Eine kleine Frage mitten im Tun, die noch offen ist: das Seil klemmt (Seil) oder Schneehöhle graben (FIX-15, F14 und F15). Rat ist, was sie von selbst täten.</summary>
+internal sealed record Kleinfrage(bool Seil, int Helfer, int Rat, double Stunden);
 
 /// <summary>Eine Beratung am Berg: wer dabei war, was jeder für möglich hielt und was herauskam.</summary>
 public sealed record Beratung(Berggruppe Gruppe, Lagenart Lage, IReadOnlyList<Person> Leute, IReadOnlyList<IReadOnlyList<Moeglichkeit>> Moeglich, IReadOnlyList<double> Grenzen, Beschluss Beschluss);

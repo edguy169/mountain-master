@@ -12,6 +12,10 @@ public enum Genehmigungsstand : byte
     Vergeben,
 }
 
+/// <summary>Was mit einer erteilten Genehmigung passiert, wenn die Fahrt an einem anderen Tag losgeht (P247).</summary>
+/// <param name="Geht">Sie lässt sich umbuchen. Sonst verfällt sie, und er muss neu beantragen.</param>
+/// <param name="Kosten">M für das Umbuchen, oder die Gebühr, die weg ist.</param>
+public sealed record Umbuchung(bool Geht, int Kosten);
 /// <summary>Was es braucht, die Genehmigung vor Ort auf einen anderen Berg umschreiben zu lassen (P185).</summary>
 public sealed record Umschreibung(bool Geht, int Tage, int Aufpreis);
 /// <summary>Wie jemand gleich an den Nachbarberg darf (P185, P281).</summary>
@@ -19,7 +23,7 @@ public enum Weiterweg : byte { Nein, Frei, Umschreiben, Heimlich }
 
 /// <param name="VorlaufMonate">So früh muss der Antrag da sein (P12, P185).</param>
 /// <param name="Preis">M für die ganze Gruppe.</param>
-public sealed record Genehmigungsauskunft(Genehmigungsstand Stand, int VorlaufMonate = 0, int Preis = 0, string Land = "");
+public sealed record Genehmigungsauskunft(Genehmigungsstand Stand, int VorlaufMonate = 0, int Preis = 0, string Land = "", int Wochen = 0);
 
 /// <summary>Die sechs Arten einer Expedition aus der Planung (P243).</summary>
 public enum Expeditionsart : byte { Allein, AlleinOhneSeil, Alpinstil, Selbststaendig, Unterstuetzt, Belagerung }
@@ -54,7 +58,7 @@ public sealed record Frist(Fristart Art, DateOnly Bis, bool Erledigt);
 /// <param name="ImMonat">Miete in M.</param>
 public sealed record Lagergut(string Bei, double Kg, double ImMonat, DateOnly BezahltBis)
 {
-    /// <summary>Einzelne eigene Teile, die dort liegen, Kennungen der Modelle (Merkliste 58). Die Regel dazu fehlt noch, bis dahin ist die Liste leer.</summary>
+    /// <summary>Einzelne eigene Teile, die dort liegen, Kennungen der Modelle (Merkliste 58).</summary>
     public IReadOnlyList<string> Teile { get; init; } = Array.Empty<string>();
 }
 /// <summary>Was es kostet, Eingelagertes ein Jahr länger liegen zu lassen oder heimzuschicken, in M.</summary>
@@ -154,6 +158,10 @@ public interface IExpeditionen
     bool WirdGrosserLeiter(int wer) => false;
     /// <summary>Alle Vereine und Staaten, was sie vorhaben und wer sie leitet (P147, P250).</summary>
     IReadOnlyList<Vereinslage> Vereine => Array.Empty<Vereinslage>();
+    /// <summary>Leitet er einen Verein, den er abgeben kann? Beim Staat entscheidet der Staat.</summary>
+    bool KannAmtAbgeben(int wer) => false;
+    /// <summary>Bitte: Er gibt die Leitung seines Vereins ab. Der Verein sucht in einem Monat jemand anderen und fragt ihn dabei nicht noch einmal.</summary>
+    bool GibAmtAb(int wer) => false;
     /// <summary>Lässt ihn sein Land hinaus, wenn ihn dieser Mensch einlädt oder er selbst fahren will (P83)? Nur bis 1989 und nur im Ostblock kann das Nein sein.</summary>
     bool PassKlappt(int wer, int fragt, string ziel, DateOnly von) => true;
     /// <summary>Führt er auf dieser Fahrt ein Team für eine Firma (P166)? Die rechnet das Spiel im Hintergrund.</summary>
@@ -183,6 +191,16 @@ public interface IExpeditionen
     /// <summary>Der Ort, an dem der Anmarsch zu diesem Berg beginnt. Dort wird eingelagert.</summary>
     string Startort(string ziel) => "";
     Lagerpreis Lagerpreise(int wer, string bei) => new(0, 0);
+    /// <summary>Ist er gerade in einem Ort, an dem ein Anmarsch beginnt, der Berg dazu, sonst leer. Dort kann er jederzeit etwas einlagern (Merkliste 58).</summary>
+    string LagertBei(int wer) => "";
+    /// <summary>Was es ein Jahr lang kostet, dieses eigene Teil dort zu lassen, wo er gerade ist.</summary>
+    int Teilmiete(int wer, string modell) => 0;
+    /// <summary>Bitte: Dieses eigene Teil bleibt hier, die Miete für ein Jahr zahlt er gleich. Nein, wenn er nirgends ist, wo das geht, es nicht hat oder es nicht zahlen kann.</summary>
+    bool LagereTeilEin(int wer, string modell) => false;
+    /// <summary>Bitte: Alles, was dort liegt, kommt per Schiff heim. Nein, wenn das Geld nicht reicht.</summary>
+    bool HoleHeim(int wer, string bei) => false;
+    /// <summary>Bitte: Alles, was dort liegt, wird verschenkt.</summary>
+    void Verschenke(int wer, string bei) { }
     /// <summary>So viel kg Material steht bei ihm zuhause.</summary>
     double Zuhause(int wer) => 0;
     Materialstand Material(int fahrtNr) => new(0, 0, 0);
@@ -209,6 +227,11 @@ public interface IExpeditionen
     bool GibPosten(int fahrtNr, int wer) => false;
     /// <summary>Stellt den Antrag für eine geplante Fahrt. Die Antwort kommt später mit <see cref="GenehmigungEntschieden"/>.</summary>
     void Beantrage(int fahrtNr);
+    /// <summary>Was das Verschieben auf diesen Tag mit der Genehmigung macht, nichts, wenn sie einfach weiter gilt oder noch keine da ist.</summary>
+    Umbuchung? WennVerschoben(int fahrtNr, DateOnly ab) => null;
+    bool PlatzImTeam(Fahrt f) => true;
+    int HoechstensLeute(int leiter, string ziel, DateOnly tag) => int.MaxValue;
+    bool FuehrerFehlt(string ziel, DateOnly tag, IEnumerable<int> leute) => false;
     /// <summary>Diese Fahrt versucht es ohne Genehmigung (P281).</summary>
     void GehHeimlich(int fahrtNr) { }
     /// <summary>Lässt die Genehmigung auf diesen Berg umschreiben. Gibt nein, wenn das nicht geht.</summary>

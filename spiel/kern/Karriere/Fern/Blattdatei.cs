@@ -82,7 +82,8 @@ public static class Blattdatei
         if (datei.Length < 8 || !datei.AsSpan(0, 4).SequenceEqual(Marke)) throw new InvalidDataException("MMEB"); var r = new BinaryReader(new MemoryStream(datei, 4, datei.Length - 4), Encoding.UTF8); int f = r.ReadInt32(); if (f != Etappenblatt.Format) throw new InvalidDataException("Format " + f);
         kopf = new Kopf(r.ReadString(), r.ReadString(), r.ReadInt32(), r.ReadInt32(), Texte(r), r.ReadString()); return r;
     }
-    public static Kopf LiesKopf(byte[] datei) { using var r = Vorn(datei, out var k); return k; }
+    /// <summary>Auch eine Datei, die mittendrin aufhört, fällt hier schon auf und nicht erst, wenn jemand dort unterwegs ist (REDWM 82).</summary>
+    public static Kopf LiesKopf(byte[] datei) { using var r = Vorn(datei, out var k); if (r.ReadInt32() + 4L + r.BaseStream.Position > datei.Length) throw new InvalidDataException("Die Datei ist zu kurz"); return k; }
 
     public static Etappenblatt Lies(byte[] datei)
     {

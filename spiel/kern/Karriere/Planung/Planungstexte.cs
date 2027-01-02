@@ -21,6 +21,6 @@ public static class Planungstexte
     public static TextRef Von(Ansicht a) => TextRef.Von("karriere_planung.ansicht_" + Klein(a));
     /// <summary>Alles, was noch fehlt, jedes in einem Satz.</summary>
     public static IReadOnlyList<TextRef> Von(Fehlt f) => Enum.GetValues<Fehlt>().Where(x => x != Fehlt.Nichts && (f & x) != 0).Select(x => TextRef.Von("karriere_planung.fehlt_" + Klein(x))).ToArray();
-    public static TextRef Von(FahrtVerschoben v, string ziel) => TextRef.Von("karriere_planung.verschoben", ("ziel", ziel), ("jahr", v.Fahrt.Abreise.Year.ToString(CultureInfo.InvariantCulture)));
+    public static TextRef Von(FahrtVerschoben v, string ziel) => TextRef.Von("karriere_planung.verschoben", ("ziel", ziel), ("tag", v.Fahrt.Abreise.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)));
     private static string Klein(Enum e) => e.ToString().ToLowerInvariant();
 }

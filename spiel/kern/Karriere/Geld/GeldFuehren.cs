@@ -76,6 +76,9 @@ public sealed partial class Geldthema
         if (Fuehrt(t.Wer, t.Tag) is { } f && t.Tag == f.Von.AddDays(f.Tage - 1)) Melde(new Gefuehrt(t.Wer, f));
     }
 
+    /// <summary>Nach einem Todesfall ist für diesen Monat Schluss, dafür gilt dieselbe Grenze wie für volle Tage. ANNAHME</summary>
+    public void KeineKunden(int fuehrer) { if (_geld.Finde(fuehrer) is { } g) g.Gefuehrt = Math.Max(g.Gefuehrt, R.Fuehrertage(K.Heute.Month, ImSueden(fuehrer))); }
+
     /// <summary>Wer weit weg vom Spieler führt, hat 0,3 % Todesrisiko im Jahr (P90). Gewürfelt wird am Geburtstag, sterben kann er an einem Tag im Jahr danach.</summary>
     private void Fuehrerrisiko(int wer)
     {

@@ -83,11 +83,22 @@ public sealed partial class Expeditionsthema
     private void EsGehtLos(string id, int abNr)
     {
         if (!_vereine.TryGetValue(id, out var v) || Geber(id) is not { } g || v.Ab != abNr) return; v.Ab = 0; if (v.Chef == 0 || v.Ziel.Length == 0 || v.Fahrt != 0) return; var ab = DateOnly.FromDayNumber(abNr); var b = P.Berg(v.Ziel); if (g.Art == Geberart.Staat) { StaatFaehrt(v, g, ab); return; }
-        if (Vereinsplan(v, g, b, v.Route, ab, K.Geld.Geberkasse(g.Kennung)) is not { } x) return; bool hoch = b.Hoehe >= 7000; var land = K.Planung.Landsleute(g.Land).Where(w => K.Geld.VereinNimmt(g.Kennung, w, hoch)).ToArray(); var f = StelleAuf(v.Chef, g, v.Ziel, v.Route, ab, x.Plan, x.Leute, land, true);
+        if (Vereinsplan(v, g, b, v.Route, ab, K.Geld.Geberkasse(g.Kennung)) is not { } x) return; bool hoch = b.Hoehe >= 7000; var land = K.Planung.Landsleute(g.Land).Where(w => K.Geld.VereinNimmt(g.Kennung, w, hoch)).ToArray(); if (Erkundet(v, g, b, x.Kosten, ab, land, true)) return; var f = StelleAuf(v.Chef, g, v.Ziel, v.Route, ab, x.Plan, x.Leute, land, true);
         // Bekommt er die Leute nicht zusammen, geht er kleiner (P243, P247)
         if (f is null && x.Plan is { } gross) foreach (var a in Kleiner.SkipWhile(a => a != gross.Art).Skip(1).Where(Arten(v.Chef, v.Ziel).Contains)) if (Stelle(a, v.Chef, v.Ziel, ab) is { } p && StelleAuf(v.Chef, g, v.Ziel, v.Route, ab, p, p.Kletterer, land, true) is { } da) { f = da; break; }
         if (f is not null) v.Fahrt = f.Nr; else if (++v.Versuche >= R.VereinVersuche) { v.Weg = v.Ziel; (v.Ziel, v.Versuche) = ("", 0); }
     }
+
+    /// <summary>
+    /// Kennt der Organisator den Weg nicht, schickt er zuerst eine kleine Gruppe auf einer bekannten Route hin, die sich die Linie ansieht (P231, BERICHT_WM_EXPEDITIONEN Frage 2). Kostet das mehr als halb so viel wie die Expedition oder gibt es dort keine bekannte Route, ist der erste Versuch die Erkundung.
+    /// </summary>
+    private bool Erkundet(Vereinsstand v, Geldgeber g, Bergblick b, double kosten, DateOnly ab, IEnumerable<int> wen, bool fragen)
+    {
+        string linie = v.Ziel + "|" + v.Route; if (!v.Neu || !b.Expedition || v.Erkundet == linie || K.Planung.KenntGenug(v.Chef, v.Ziel, v.Route)) return false; v.Erkundet = linie; string bekannt = Vereinsroute(b, false, 0); if (bekannt.Length == 0 || K.Fern.Routen(b.Id).All(r => r.Id != bekannt || !r.Bekannt) || Stelle(Expeditionsart.Selbststaendig, v.Chef, b.Id, ab, ErkundenZu) is not { } plan) return false;
+        int tage = K.Planung.Bergtage(b.Id, bekannt); double preis = K.Geld.Kosten(v.Chef, b.Id, Fahrtart.Expedition, plan.Kletterer, ab, tage, plan).Summe + K.Zeit.Reise(v.Chef, b.Id, ab).Kosten * plan.Kletterer; if (!P.Budget(kosten, preis, false).Erkunden || StelleAuf(v.Chef, g, b.Id, bekannt, ab, plan, plan.Kletterer, wen, fragen, "erkundung") is not { } f) return false; v.Fahrt = f.Nr; return true;
+    }
+    /// <summary>Zu viert, wie im Beispiel im Konzept (P231).</summary>
+    private const int ErkundenZu = 4;
 
     /// <summary>
     /// Der Organisator holt die Leute zusammen, zuerst Freunde, dann die Besten. Kann er selbst so hoch, geht er mit und führt. Sonst führt am Berg der, der es am besten kann, und er sitzt im Basislager.

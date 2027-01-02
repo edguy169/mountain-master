@@ -14,7 +14,7 @@ public sealed class ArbeitSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return Beruf(); yield return Konto(); yield return Buecher(); yield return Geber();
+        yield return Beruf(); yield return Konto(); yield return Verein(); yield return Buecher(); yield return Geber();
     }
 
     private Block Beruf()
@@ -35,6 +35,14 @@ public sealed class ArbeitSeite : Lebensseite
     {
         var z = new List<Blattzeile>(); int jahr = K.Heute.Year; foreach (var b in K.Geld.Buchungen(Ich).Reverse()) { if (b.Tag.Year != jahr) z.Add(Zwischen((jahr = b.Tag.Year).ToString(System.Globalization.CultureInfo.InvariantCulture))); z.Add(new(Kern.Texte.Hole(Geldtexte.Von(b)), (b.Betrag > 0 ? "+" : "") + M(b.Betrag), b.Betrag > 0 ? "plus" : "") { Vorn = F.TagMonat(b.Tag) }); }
         int rest = K.Geld.Ueberschuss(Ich); return new Block("konto", T("karriere_arbeit.konto"), "mitte", true, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_arbeit.noch_nichts"), "") }) { Zahlen = new[] { new Blattzeile("", M(K.Geld.Konto(Ich)), K.Geld.Konto(Ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.uebrig"), M(rest), rest < 0 ? "achtung" : "") } };
+    }
+
+    /// <summary>Alpenverein (P28): ein Abo für die Rettung in den Alpen.</summary>
+    private Block Verein()
+    {
+        var (mitglied, beitrag) = K.Geld.Alpenverein(Ich);
+        var zeile = new Blattzeile(T("karriere_arbeit.alpenverein"), T(mitglied ? "karriere_arbeit.verein_mitglied" : "karriere_arbeit.verein_kostet", ("m", M(beitrag))), mitglied ? "ok" : "", Sicher("verein", T(mitglied ? "karriere_arbeit.verein_austreten" : "karriere_arbeit.verein_beitreten"), () => K.Geld.SetzeAlpenverein(Ich, !mitglied))) { Unten = T("karriere_arbeit.verein_was") };
+        return new Block("verein", "", "rechts", false, new[] { zeile });
     }
 
     private Block Geber()
@@ -73,7 +81,8 @@ public sealed class KreditBlatt : Lebensblatt
         if (a is null || l.All(x => x.Hoechstens < Stufen)) { z.Add(new(T("karriere_kredit.nichts"), "")); yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z); yield break; }
         int Betrag(int s) => a.Hoechstens * s / Stufen; int m = Betrag(_stufe); z.Add(new(T("karriere_kredit.betrag"), M(m)) { Id = "betrag", Pfeile = r => { _stufe = r >= SeitenHilfe.Stelle ? r - SeitenHilfe.Stelle + 1 : Math.Clamp(_stufe + Math.Sign(r), 1, Stufen); _antwort = ""; }, Liste = Enumerable.Range(1, Stufen).Select(s => M(Betrag(s))).ToArray(), Stelle = _stufe - 1 });
         z.Add(new(T("karriere_kredit.rate"), m > 0 ? T("karriere_kredit.rate_wert", ("m", M(K.Geld.Kreditrate(m, _jahre))), ("jahre", _jahre)) : "")); z.Add(new(T("karriere_kredit.zins"), T("karriere_kredit.prozent", ("zahl", F.Zahl(a.Zins * 100, a.Zins * 100 % 1 > .01 ? 1 : 0))))); z.Add(new(T("karriere_kredit.hoechstens"), M(a.Hoechstens)));
-        yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z, new Knopf("fragen", T("karriere_kredit.fragen"), () => Frag(m), m <= 0 ? T("karriere_kredit.nichts_jahre") : "", true)) { Text = _antwort.Length > 0 ? new[] { _antwort } : Array.Empty<string>(), Wahl = new[] { new Wahlreihe(T("karriere_kredit.jahre"), l.Select(x => Zeigt("jahre" + x.Jahre, T(x.Jahre == 1 ? "karriere_kredit.ein_jahr" : "karriere_kredit.viele_jahre", ("zahl", x.Jahre)), () => _jahre = x.Jahre, x.Jahre == _jahre) with { Grund = x.Hoechstens < Stufen ? T("karriere_kredit.nichts_jahre") : "" }).ToArray()) } };
+        var haus = K.Geld.KreditAufsHaus(Ich, m, _jahre); if (haus.Haftet) z.Add(new(T("karriere_kredit.haus_haftet"), "", "achtung"));
+        yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z, new Knopf("fragen", T("karriere_kredit.fragen"), () => Frag(m), m <= 0 ? T("karriere_kredit.nichts_jahre") : haus.PartnerSagtNein ? T("karriere_kredit.partner_nein") : "", true)) { Text = _antwort.Length > 0 ? new[] { _antwort } : Array.Empty<string>(), Wahl = new[] { new Wahlreihe(T("karriere_kredit.jahre"), l.Select(x => Zeigt("jahre" + x.Jahre, T(x.Jahre == 1 ? "karriere_kredit.ein_jahr" : "karriere_kredit.viele_jahre", ("zahl", x.Jahre)), () => _jahre = x.Jahre, x.Jahre == _jahre) with { Grund = x.Hoechstens < Stufen ? T("karriere_kredit.nichts_jahre") : "" }).ToArray()) } };
     }
     /// <summary>Sagt die Bank Ja, liegt der Vertrag als Frage da. Sagt sie Nein, steht der Grund im Tagebuch und gleich hier.</summary>
     private string? Frag(int m)

@@ -12,14 +12,18 @@ public sealed partial class Zeitthema
         Auf<FahrtBeginnt>(m => ReiseBeginnt(m.Fahrt)); Auf<Gestorben>(m => _bleibt.Remove(m.Wer)); Auf<Umgezogen>(m => _bleibt.Remove(m.Wer));
         // Hat er inzwischen etwas Neues vor, fährt er erst danach heim
         Faellig("zeit/heim", v => { if (K.Fahrten.Laufende(v.Wer) is null && _bleibt.Remove(v.Wer)) Melde(new WiederDaheim(v.Wer)); });
-        // Zurück heißt es für den Rückblick am Monatsende, sobald der Berg hinter ihm liegt (P77)
-        Auf<VomBergZurueck>(m =>
-        {
-            if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) K.Rueckblick.Trage(Rueckblickteil.Reisen, TextRef.Von(m.Ergebnis.Oben.Contains(K.Spieler) ? "karriere_rueckblick.reise_oben" : "karriere_rueckblick.reise",
-                ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("tage", m.Fahrt.Rueckkehr.DayNumber - m.Fahrt.Abreise.DayNumber)));
-        });
+        // Zurück ist er erst, wenn er wieder zuhause ist, mit den Tagen, die er wirklich weg war (P77, REDWM 71). Bleibt er dort, zählt alles bis zur Heimkehr
+        Auf<VomBergZurueck>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) _weg = (_weg is { } w && _bleibt.ContainsKey(K.Spieler) ? w.Ab : m.Fahrt.Abreise, m.Fahrt.Ziel, m.Ergebnis.Oben.Contains(K.Spieler)); });
+        Auf<FahrtVorbei>(m => { if (m.Fahrt.Leute.Contains(K.Spieler) && !m.Fahrt.Geblieben.Contains(K.Spieler)) IstZurueck(); }); Auf<WiederDaheim>(m => { if (m.Wer == K.Spieler) IstZurueck(); });
         // Eine neue Route kann kürzer sein als alle bisher, dann wird neu nachgesehen
         Auf<RouteEroeffnet>(m => _hoehenmeter.Remove(m.Ziel));
+    }
+
+    /// <summary>Wann der Spieler aufgebrochen ist, an welchem Berg er war und ob er oben stand, bis er wieder zuhause ist.</summary>
+    private (DateOnly Ab, string Ziel, bool Oben)? _weg;
+    private void IstZurueck()
+    {
+        if (_weg is not { } w) return; _weg = null; K.Rueckblick.Trage(Rueckblickteil.Reisen, TextRef.Von(w.Oben ? "karriere_rueckblick.reise_oben" : "karriere_rueckblick.reise", ("ziel", K.Regeln.Berge[w.Ziel].Name), ("tage", K.Heute.DayNumber - w.Ab.DayNumber)));
     }
 
     /// <summary>Wer nach einer Tour dort geblieben ist, und bei welchem Berg (P226).</summary>
