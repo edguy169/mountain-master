@@ -22,7 +22,7 @@ public static class FahrtenBehebenTests
         var (k, ich, _, fr) = Lage(200000); var f = Plane(k, ich, fr.Append(ich).ToArray(), Pumori, Expeditionsart.Selbststaendig, 15); Raeume(k); k.Verteiler.Schritt(() => { foreach (int w in fr.Skip(1)) k.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); }); var neu = f.Abreise.AddDays(-60); Console.WriteLine($"  {k.Heute}, statt {f.Abreise} am {neu}"); Verschiebe(k, f, neu); int doppelt = 0;
         for (int i = 0; i < 420 && k.Fahrten.Finde(f.Nr) is { Stand: Fahrtstand.Geplant }; i++)
         {
-            k.Weiter(1); doppelt = Math.Max(doppelt, k.Fragen.Offen.Count(q => q.Art == "expeditionen/material" && q.Zahl == f.Nr)); foreach (var q in k.Fragen.Offen.Where(q => q.Art is not "expeditionen/material").ToArray()) k.Fragen.Beantworte(q.Nr, q.Art == "expeditionen/leer" ? Math.Max(0, q.Angabe.Split(' ').ToList().IndexOf("heimlich")) : q.Art == "expeditionen/fehlt" ? q.Angabe.Split(' ').ToList().IndexOf("so") : q.Vorschlag);
+            k.Weiter(1); doppelt = Math.Max(doppelt, k.Fragen.Offen.Count(q => q.Art == "expeditionen/material" && q.Zahl == f.Nr)); foreach (var q in k.Fragen.Offen.Where(q => q.Art is not "expeditionen/material").ToArray()) k.Fragen.Beantworte(q.Nr, q.Art == "expeditionen/leer" ? Math.Max(0, q.Angabe.Split(' ').ToList().IndexOf("heimlich")) : q.Art == "expeditionen/fehlt" ? q.Angabe.Split(' ').ToList().IndexOf("so") : q.Art.StartsWith("planung/", StringComparison.Ordinal) ? q.OhneAntwort : q.Vorschlag);      // eine Einladung, die in die Zeit fällt, würde die Fahrt absagen
         }
         Ist.Wahr(doppelt <= 1, "dieselbe Frage nur einmal"); Ist.Wahr(k.Heute > neu.AddDays(-30), "ohne Absturz bis kurz vor die Abreise: " + k.Heute);
     }

@@ -235,3 +235,7 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | 5A, WM-FUNDE 2 | Verabredung | Wann sie stattfindet | ANNAHME: am nächsten Sonntag. So lassen |
 | 02.01.2027 | 5A, WM-FUNDE 2 | Babypause | Was leichtes Training ist | ANNAHME: Klettergarten, Ausdauer und Nachholen am Fels. So lassen |
 | 02.01.2027 | 5G, FIX-15 D (V8) | Nachsteiger auf eigene Faust | Was die anderen vorne tun und was Warten kostet | ANNAHME: Sie nehmen ihn mit, wenn er ihnen eng oder Freund ist, sonst gehen sie weiter. Mitnehmen kostet keine Zeit, sie helfen ihm nur, wenn etwas passiert | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Fragen beim Planen | Wann der Gefragte zählt | ANNAHME: Ab sofort im Team, seine Antwort kommt erst nach der Frist | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Gepäck fliegen | Wie viel die Träger dann weniger kosten | ANNAHME: Der Teil des Wegs, den das Gepäck fliegt. Ein Flug trägt 400 kg, je Kopf sind es 90 kg, beides stand schon in den Regeln | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Niemand kann vorsteigen | Ab wann beim Planen gewarnt wird | ANNAHME: Expedition ein Punkt besser als die Stelle, Tour höchstens zwei Punkte zu schwer, beides wie am Berg | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Alaska | Wo es beginnt und wie man hinkommt | ANNAHME: Westlich von 141 Grad und der Küstenstreifen bis 134 Grad, Fähre oder Flug | So lassen |

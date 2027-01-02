@@ -150,4 +150,18 @@ public static class Funde3Tests
     {
         Ist.Gleich("the Bernese Alps", Bergartikel.Mit("Bernese Alps", "the"), "Gebirge"); Ist.Gleich("the South Col Route", Bergartikel.Mit("the South Col Route", "the"), "nicht doppelt"); Ist.Gleich("Munich", Bergartikel.Mit("Munich", "the"), "Stadt");
     }
+
+    [Pruefung]
+    public static void OF14_OF34_Hoehen_stehen_in_der_gewaehlten_Einheit()
+    {
+        var kern = KletterHilfe.Neu(7); var t = kern.Texte; var alt = t.InFuss; try { t.InFuss = () => true; string fuss = t.Hole("karriere_ruhm.news_hoechsterpunkt", new Dictionary<string, string> { ["wer"] = "Anna", ["ziel"] = "K2", ["hoehe"] = "8000", ["leute"] = "2", ["jahr"] = "1963" }); Console.WriteLine("       " + fuss); Ist.Wahr(fuss.Contains("26,247 ft", StringComparison.Ordinal) && !fuss.Contains(" m", StringComparison.Ordinal), fuss); } finally { t.InFuss = alt; }
+        string meter = t.Hole("karriere_ruhm.news_hoechsterpunkt", new Dictionary<string, string> { ["wer"] = "Anna", ["ziel"] = "K2", ["hoehe"] = "8000", ["leute"] = "2", ["jahr"] = "1963" }); Console.WriteLine("       " + meter); Ist.Wahr(meter.Contains("8,000 m", StringComparison.Ordinal), meter); string ort = t.Hole("seite.spiel_ort_hoehe", new Dictionary<string, string> { ["ort"] = "Schneibstein", ["hoehe"] = "1,770 m" }); Ist.Wahr(ort.Contains("you are at", StringComparison.Ordinal), ort);
+    }
+
+    [Pruefung]
+    public static void OF26_Solange_eine_Frage_offen_ist_laeuft_keine_Zeit_OF31_Zeitung_am_Anfang()
+    {
+        var t = Auf(kern => Karrierestart.Welt(kern, geld: 20000).K); var k = t.Kern.Karrierewelt!; t.Zeig(Karriereseitennamen.Welt); Ist.Wahr(Alles(t).Contains(t.Kern.Texte.Hole("karriere_zeitung.noch_keine"), StringComparison.Ordinal), "die Zeitung sagt, wann sie kommt");
+        k.Verteiler.Schritt(() => k.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), new[] { TextRef.Von("karriere_planung.ohne_traum") }, 0, 0, k.Heute.AddDays(5))); t.Zeig(Karriereseitennamen.Zuhause); var tag = k.Heute; t.Klick("weiter", ("tage", 1)); Ist.Wahr(k.Heute > tag || t.Hier == Karriereseitennamen.Frage || t.Kern.Ablauf.Offen == Karriereseitennamen.Frage, "weiter oder die Frage: " + t.Hier); if (t.Kern.Ablauf.Offen == Karriereseitennamen.Frage) { var da = k.Heute; try { t.Klick("weiter", ("tage", 7)); } catch (Exception) { /* die Seite der Frage kennt den Knopf nicht */ } Ist.Gleich(da, k.Heute, "unter der Frage steht die Zeit"); }
+    }
 }

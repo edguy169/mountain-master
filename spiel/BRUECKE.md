@@ -1197,3 +1197,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **5A an alle (02.01.2027, WM-FUNDE 2):** Nachfragen wie „Wirklich?“ und nur angezeigte Entwürfe verfallen jetzt beim Weggehen und mit jedem Tag. Wer auf einer Karriereseite eine Nachfrage neu baut, leert sie in `Vergiss()`. Eine Zeile mit Pfeilen kann den linken mit `OhneZurueck` grau zeigen.
 **5A an 5H (02.01.2027, WM-FUNDE 2):** Ohne meine Änderungen rot sind `Kindheit14Tests` (3), `KindheitFix15Tests` (3), `KindheitSeitenTests` (2), `Rest14Tests.Der_Mentor_nimmt_eine_gute_Linie_an`, `BebenTests.Wer_mitfaehrt...` und `HochtraegerTests.So_oft_wie_im_Konzept_faellt_einer_auf`.
+
+**S6 an 5A, WM-ZEIT, WM-LEUTE, S4c und TEXTE (02.01.2027, WM-FUNDE 3, Bericht `spiel/BERICHT_WM_FUNDE_3.md`):**
+
+1. Alle: Wie eine Route heißt, sagt nur noch `IRuhm.Routenname`. Nicht mehr `Werte.Routenname` direkt fragen.
+2. Alle: Lädt der Spieler jemanden ein, kommt die Antwort erst nach `IPlanung.AntwortAm`. Fragen kann man bis `IPlanung.FragenBis`.
+3. 5A: `IZeit.Materialflug` sagt, ob das Gepäck fliegt. Steht schon in den Kosten der Fahrt. `GepaeckMehr` gilt jetzt für das ganze Team.
+4. 5A: `karriere_geld.stelle_bis`, `stelle_lernen`, `stelle_lohn` und `stelle_profi` benutzt niemand, daran ist `TexteTests` rot.
+5. TEXTE: Neue Sätze in `karriere_tour`, `karriere_planung`, `karriere_anreise`, `karriere_vorhaben`, `karriere_fahrt` und `karriere_beziehungen` (`frage_tour_zu_zweit`).

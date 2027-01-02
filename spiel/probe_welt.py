@@ -123,7 +123,7 @@ async def wm_funde3(neu,ok,ordner):
         if await g.locator('[data-merk="ktraum_anders"]').count():await k('ktraum_anders')
         await k('kalle');await bild('f3_goals');await g.fill('.suche','K2');await g.wait_for_timeout(700);await bild('f3_goals_search');await g.evaluate('document.activeElement.blur()')
         await auf(s,'heim',H+'zuhause')
-        for berg in ('Eiger','Ama Dablam'):
+        for berg in ('Zugspitze','Ama Dablam'):
             name=berg.split()[-1].lower();await k('nav'+H+'welt','welt');await g.fill('.suche',berg);await g.wait_for_timeout(700);await g.locator('.b-gegend .hin').first.click();await s.steht(H+'berg');await k('kplanen','tour');await bild('f3_plan_'+name)
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
 

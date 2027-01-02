@@ -242,7 +242,7 @@ public sealed partial class Beziehungsthema
         if (IstSpieler(schueler)) { Stelle2("platz_angebot", TextRef.Von("karriere_beziehungen.frage_platz_angebot", ("wer", Name(mentor)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("leiter", Name(f.Leiter)), ("dabei", f.Leute.Contains(mentor) ? 1 : 0)), new[] { "ist_dabei", "nicht_dabei" }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler); return f.Leute.Contains(schueler); }
         return Mitgenommen(mentor, schueler, f);
     }
-    private void Stelle2(string art, TextRef text, string[] antworten, int vorschlag, int ohne, DateOnly bis, int von, long zahl, int angabe) => Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a)).ToArray(), vorschlag, ohne, bis, von, zahl, angabe.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
+    private void Stelle2(string art, TextRef text, string[] antworten, int vorschlag, int ohne, DateOnly bis, int von, long zahl, int angabe) => Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a, text.Werte.Select(w => (w.Key, (object)w.Value)).ToArray())).ToArray(), vorschlag, ohne, bis, von, zahl, angabe.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
     private bool Mitgenommen(int mentor, int schueler, Fahrt f)
     {
         if (!Lebt(schueler) || !K.Leute.KannKlettern(schueler) || !K.Fahrten.Dazu(f, schueler)) return false;
