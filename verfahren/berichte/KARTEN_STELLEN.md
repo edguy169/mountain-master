@@ -2284,9 +2284,9 @@ Für S4e: Mit dem Wert aus dem Konzept (0,01) ergibt das am Goûter überschlage
 | Matterhorn, Hörnligrat | 413 m | 1.045 m | 2.590 m |
 | Matterhorn, Liongrat | 786 m | 1.303 m | |
 | Matterhorn, Zmuttgrat | 1.830 m | 2.174 m | 3.542 m |
-| Weisshorn, Ostgrat | 260 m | 581 m | 4.942 m, mit Gletscher |
+| Weisshorn, Ostgrat | 260 m | 365 m | 4.942 m, mit Gletscher |
 | Dent Blanche, Südgrat | 504 m | 584 m | 2.854 m |
-| Eiger, Mittellegi | 2.112 m | 2.112 m, davon jetzt 950 m mehr mit Wert 4 statt 3 | 2.164 m |
+| Eiger, Mittellegi | 2.112 m | 2.112 m, davon jetzt 1.152 statt 186 m mit Wert 4 | 2.164 m |
 
 Auch am Everest, Cho Oyu, Kangchendzönga, in den Ecrins, der Bernina und am Ortler sind einzelne Stellen schwerer. Keine Route ist schwerer als ihr Grad.
 
@@ -2304,6 +2304,21 @@ Die Menge je Monat kommt aus Wetterdaten. Der Faktor dafür war aus nur vier gew
 
 - **Zahl der schlechten Tage:** 47 % der Tage sind schlecht oder stürmisch, an einem Drittel fällt Schnee, also an rund zehn Tagen im Monat. Dieselbe Großwetterlage gilt für Annapurna und Dhaulagiri. Daran ist nichts auffällig.
 - **Was unsicher bleibt:** Die Wetterdaten geben dem Manaslu von Januar bis April rund doppelt so viel wie der Annapurna. Die gröberen Satellitendaten im Projekt zeigen das nicht. Eine Messung gibt es nicht.
+
+### Kurzer Blick ins Spiel
+Nur zum Nachsehen, nichts danach eingestellt. Enthalten ist auch alles, was andere Chats heute geändert haben, der Unterschied kommt also nicht allein von den Karten. Der Steinschlag steht noch auf 0,002.
+
+| Berg | Teams oben | Tote von 100 Leuten | Echt | Gemessen |
+|---|---|---|---|---|
+| Everest | 56 % | 0,64 (Mitglieder 1,1) | 2,2 | 200 Expeditionen |
+| Dhaulagiri | 31 % | 2,7 (Mitglieder 3,4) | 2,7 | 200 Expeditionen |
+| Cho Oyu | 58 % | 1,0 (Mitglieder 1,0) | 0,5 | 200 Expeditionen |
+| Manaslu | 18 % | 3,2 (Mitglieder 3,5) | 2,9 | 100 Expeditionen |
+| Matterhorn | 59 % | 0,05 | 0,2 | 3.000 Touren |
+| Mont Blanc | 52 % | 0,03 | 0,04 | 3.000 Touren |
+| Mount Rainier | 75 % | 0,02 | 0,03 | 3.000 Touren |
+
+Für S4e: Am Manaslu und am Cho Oyu enden über 60 % der gescheiterten Expeditionen, weil sie nach einer Krise keinen Ausweg sehen.
 
 ### So entschieden
 1. **Auch einfache Stellen (0,35 %) gelten je Stelle**, nicht nur die markanten. Sonst wäre eine markante Stelle harmloser als eine einfache. Das trifft vor allem den Khumbu-Eisbruch. Dort rechnet das Gelände allein 0,025 % je Tag im Mittel über den Weg. Findet S4e das zu wenig, ist mein Vorschlag, nicht den Mindestwert anzuheben, sondern die Abbrüche der Westschulter einzutragen wie am Flaschenhals.
