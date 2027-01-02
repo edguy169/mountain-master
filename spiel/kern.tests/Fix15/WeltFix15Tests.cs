@@ -1,3 +1,6 @@
+using System.Linq;
+using System;
+using System.Text.Json.Nodes;
 using MountainMaster.Kern;
 using MountainMaster.Kern.AndereTeams;
 using MountainMaster.Kern.Welt;
@@ -70,6 +73,24 @@ public static class WeltFix15Tests
             Console.WriteLine($"       {(wesen.Length > 0 ? wesen : "ohne")}: unten {unten:0.00}, oben {oben:0.00}");
             Ist.Wahr(Math.Abs(oben - ueber) < .01, $"{wesen}: oben {oben:0.00}");
             if (wesen == "STUBBORN") Ist.Wahr(Math.Abs(unten - 1) < .01, "stur erst nach der Hälfte");
+        }
+    }
+
+    /// <summary>Fund 7: Mit "Stufe fest" kommen beim Würfeln nur Leute der eingestellten Stufe, ohne bleibt es wie bisher.</summary>
+    [Pruefung]
+    public static void Feste_Stufe_gilt_beim_Wuerfeln()
+    {
+        using var g = new GanzeTour(3); g.Klick("neue_tour"); g.Klick("weiter");
+        JsonArray Leute() => g.Werte["leute"]!.AsArray();
+        string vorlage = (string)g.Werte["vorlage"]!;
+        Ist.Wahr(((string)g.Werte["stufenwahl"]!).Length > 0, "die Zeile steht da");
+        g.Klick("stufe_fest"); Ist.Wahr(((string)g.Werte["stufenwahl"]!).Contains(vorlage), "mit der Stufe");
+        for (int i = 0; i < 2; i++) g.Klick("vorlage_aendern", ("richtung", 1));
+        string elite = (string)g.Werte["vorlage"]!;
+        for (int wurf = 0; wurf < 3; wurf++)
+        {
+            g.Klick("team_wuerfeln");
+            foreach (var l in Leute().Where(x => !(bool)x!["ich"]!)) Ist.Wahr(((string)l!["woher"]!).Contains(elite, StringComparison.OrdinalIgnoreCase), $"{l["name"]}: {l["woher"]}, gewünscht {elite}");
         }
     }
 }

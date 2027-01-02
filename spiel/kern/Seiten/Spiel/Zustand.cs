@@ -103,6 +103,8 @@ public sealed class Zustand
     public int GezeigtesTeam { get; set; }
     /// <summary>Welche Stufe der Vorlagen gezeigt wird, von 0 (Amateur) bis 4 (Elite).</summary>
     public int Vorlage { get; set; } = 2;
+    /// <summary>Beim Würfeln die gewählte Stufe nehmen statt einer, die zur Route passt (FIX-15 B, Fund 7).</summary>
+    public bool StufeFest { get; set; }
     /// <summary>Woher jemand kommt, 0 selbst erstellt, sonst seine Stufe, negativ wenn sie gewürfelt ist.</summary>
     public Dictionary<int, int> Woher { get; set; } = new();
     /// <summary>Wer die Expedition leitet, als Nummer der Person. 0 oder jemand, der nicht mehr im Team ist, heißt man selbst (SPIELTEST-2, Punkt 5).</summary>

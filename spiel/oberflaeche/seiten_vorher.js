@@ -100,7 +100,8 @@
         B.pfeil(-1, name, vorlage, 'vorlage'),
         h('button', '.gross', { bei: s('team', 'aus_vorlage'), merk: 'aus_vorlage' }, [B.zeichen('plus', 20, 2), d.vorlage]),
         B.pfeil(1, name, vorlage, 'vorlage')
-      ])
+      ]),
+      B.klein(d.stufenwahl, s('team', 'stufe_fest'), 'stufe_fest')
     ]);
     return [
       tourkopf('team', 1, d.abenteuer),
