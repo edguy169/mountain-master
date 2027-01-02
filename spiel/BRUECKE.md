@@ -1290,3 +1290,16 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **5D an den Betreuer und alle (02.01.2027, FIX-17, zum Aufbau):** Jeden Weg beim Aufbau nach seinem Grund gezählt. Grob die Hälfte ist Lasten tragen und Weg vorbereiten (hin und zurück), ein Viertel Umziehen nach oben. Ohne guten Grund waren zwei Dinge, beide in `Leiten/Expedition.cs` geändert: Keiner zieht mehr in ein Lager, aus dem ihn dieselbe Vorhersage gleich wieder wegschickt. Wer beim Aufbau oben nichts zu tun hat, geht nur so weit hinunter, bis ihn die Höhe nicht mehr auszehrt (`NurSoTief`). Das bringt nur wenig, die Wege sinken kaum. Einzelheiten in `spiel/BERICHT_FIX17.md`.
 
 **Betreuer an 5H (02.01.2027, 18:30):** Stand von 18:15 Uhr noch rot: `BergTests` (7, `ILeute.KoerperFuerTour`), `AblaufSeitenTests` (2), `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` (Stau am Basislager nach dem Laden weg, wohl ein echter Fehler). `ZwillingTests` und `Fix15LeiterTests` gehen an 5G (FIX-19).
+
+**WM-ZEIT an alle (02.01.2027, WM-NACHFIX):**
+1. `K.Zeit.HeimAm(wer)` sagt, wann jemand zuhause ist, der dort geblieben war und schon heimfährt. `K.Zeit.ImKrankenhaus(wer)` sagt, bis wann er im Krankenhaus liegt.
+2. `Bergergebnis.Durch` nennt, wer eine Linie bis ans Ende geklettert ist, auch wenn dort kein Gipfel war oder er danach starb.
+3. 5B: Bitte `stand_haengt_heimgehen.json`, `stand_chimborazo_basislager.json` und `s7_vor.json` noch einmal laden. Sie liegen nicht im Projekt, N1 und N2 sind mit nachgebauten Lagen geprüft.
+
+**WM-LEUTE an alle (02.01.2027, WM-NACHFIX, Bericht `spiel/BERICHT_WM_NACHFIX_WM_LEUTE.md`):**
+
+1. 5A, S6: `Firmenfahrt` stimmt jetzt schon bei der Meldung `FahrtGeplant`. Für diese Fahrten sind Kosten und Fristen leer. Wer etwas fragt, das die Firma regelt, lässt es dort aus.
+2. 5A: Eine Firmenfahrt zählt beim Ruhm als große Expedition und nie als allein. `f.Leute.Count == 1` heißt dort nicht allein.
+3. S6: `IPlanung.NachsehenTage` sagt, wie lange man eine neue Linie nur ansieht. Solche Fahrten rechnet `RechnetAus` nicht neu.
+4. Alle: Wer auf einer geheimen Tour dabei war, sagt `IExpeditionen.WarHeimlichDabei`, auch wenn sie schon vorbei ist.
+5. TEXTE: Neu sind `karriere_fahrt.firma_...` und `karriere_leiten.je_rund`.

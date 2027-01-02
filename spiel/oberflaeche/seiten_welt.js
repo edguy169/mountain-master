@@ -87,8 +87,8 @@
   // ---- Welt ----
   seite(D + 'welt', ['+karte', ['gegend', 'leute', [440, 'zeitung']]], function (d) {
     var z = D + 'welt', k = K.hol(d, 'karte'), karte = weltkarte(d.gegenden.map(function (g) { return { x: g.x, y: g.y, nr: g.nr, name: g.name, an: g.an, ton: g.gute_zeit ? 'gut' : '', zahl: g.zahl, leute: g.leute, still: true }; }), 466, 8, function (nr) { Bruecke.senden(z, 'gegend', { nr: nr }); });
-    karte.firstChild.appendChild(h('div', '.kartenleiste', null, K.kasten(z, k)));
-    karte.firstChild.appendChild(h('div', '.kartenlegende', null, [h('span', '', null, [h('i', '.gut'), d.legende[0]]), h('span', '', null, [h('i'), d.legende[1]]), h('span', '', null, [h('i', '.fahne'), d.legende[2]])]));
+    // Beides in einer Ecke untereinander: Bricht die Legende um, rücken die Knöpfe mit hinauf
+    karte.firstChild.appendChild(h('div', '.kartenecke', null, [h('div', '.kartenleiste', null, K.kasten(z, k)), h('div', '.kartenlegende', null, [h('span', '', null, [h('i', '.gut'), d.legende[0]]), h('span', '', null, [h('i'), d.legende[1]]), h('span', '', null, [h('i', '.fahne'), d.legende[2]])])]));
     return { '+karte': karte, zeitung: d.zeitung.name ? h('div', '.kleinezeitung', null, [h('header', '', null, [h('strong', '', null, d.zeitung.name), h('span', '', null, d.zeitung.monat)])].concat(d.zeitung.saetze.map(function (s) { return h('p', '', null, s); }))) : null };
   });
   // ---- Ein Berg ----

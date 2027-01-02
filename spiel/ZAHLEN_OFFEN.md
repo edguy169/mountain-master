@@ -287,3 +287,7 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4e, FIX-18 | Flaschen über dem letzten festen Lager | Wie viele die Gipfelgruppe trägt | ANNAHME: zwei je Mann mit Flasche, aber nicht mehr, als neben Zelt und Essen noch geht, mindestens eine | So lassen |
 | 02.01.2027 | S4e, FIX-18 | Gäste einer Firma | Wer mit zum Gipfel geht | ANNAHME: ein Führer je Gruppe, der Spieler zuerst, sonst ein Hochträger. Ist keiner ausgeruht, warten sie | So lassen |
 | 02.01.2027 | S4e, FIX-18 | Gäste einer Firma | Last beim Anpassen | ANNAHME: wie ein leichter Rucksack, drei Zehntel einer vollen Last | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-NACHFIX | Weg ins Krankenhaus | Welche Tage zählen, bis jemand stirbt | ANNAHME: Die Tage vom Berg bis zur Straße, höchstens so viele wie seit der Verletzung, und nur wer sehr schwer verletzt ist und nicht gehen kann. Grenze aus der Tabelle bei P178, 6 Tage | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-NACHFIX | Firma, Absagen nach der Zusage | Was es ohne guten Grund kostet | ANNAHME: Zählt wie eine abgesagte Vereinsfahrt, und im nächsten Januar fragt ihn keine Firma | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-NACHFIX | Neue Linie angesehen | Was danach noch unbekannt ist | ANNAHME: So viel wie auf einem gekauften Bild verdeckt ist | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-NACHFIX | Erkunden | Wie viele mindestens fahren | ANNAHME: Geplant zu viert wie im Konzept, zu zweit geht es auch | So lassen |

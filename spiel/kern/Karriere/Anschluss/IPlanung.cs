@@ -129,6 +129,8 @@ public interface IPlanung
     IReadOnlyList<Mitkommer> WerKaemeMit(int wer, string ziel, string route, DateOnly von, DateOnly bis) => Array.Empty<Mitkommer>();
     /// <summary>Ziele fürs Wochenende mit den Klettertagen, die dort bleiben, 2 oder 1 (P85). Freitagabend und Sonntagabend zählen je als halber Reisetag.</summary>
     IReadOnlyList<(string Ziel, int Klettertage)> Wochenendziele(int wer) => Array.Empty<(string, int)>();
+    /// <summary>Die Route, die ihm dort am besten gefällt und in so viele Klettertage passt, leer, wenn es keine gibt (WM-NACHFIX, 5E N8).</summary>
+    string Wochenendroute(int wer, string ziel, int klettertage) => "";
     /// <summary>So viele Tage braucht man an dieser Route, mit Reserve für das Wetter (Anfrage 11).</summary>
     int Bergtage(string ziel, string route) => 10;
     /// <summary>Hält er das für möglich, und ist es ihm das wert (P59, P195)? Wer einem Visionär ab 60 vertraut, glaubt es ihm.</summary>
@@ -195,6 +197,8 @@ public interface IPlanung
     /// <summary>Er sagt das Alte ab.</summary>
     void LaesstFallen(int wer, Fahrt alt) { }
     /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
+    /// <summary>So viele Tage braucht man am Berg, um eine Linie nur anzusehen (P225, P231).</summary>
+    int NachsehenTage(string ziel) => 14;
     bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
     /// <summary>Ginge das, und können dann alle? Ändert nichts.</summary>

@@ -90,7 +90,7 @@ public sealed partial class Ruhmthema
     /// <summary>Welcher Rang es war (P126). Der Kern hat ihn genau. Bei fernen Touren sagt die Aufstellung, wie viele Hochträger dabei waren. ANNAHME: Ein kleines Team geht in einem Zug.</summary>
     private int Rang(Fahrt f, Bergergebnis e, FerneTourVorbei? fern)
     {
-        if (e.Wertung?.Beste is { } b) return b.Rang; if (f.Leute.Count == 1) return fern?.Stil is { OhneSeil: true } ? 6 : 5; if (!(fern?.Expedition ?? f.Art == Fahrtart.Expedition && f.Leute.Count > 2)) return 4;
+        if (e.Wertung?.Beste is { } b) return b.Rang; if (K.Expeditionen.Firmenfahrt(f.Nr)) return 1; /* er führt ein großes Team von Kunden mit Trägern und Flaschen, allein ist er dort nicht (WM-NACHFIX) */ if (f.Leute.Count == 1) return fern?.Stil is { OhneSeil: true } ? 6 : 5; if (!(fern?.Expedition ?? f.Art == Fahrtart.Expedition && f.Leute.Count > 2)) return 4;
         int traeger = K.Expeditionen.Von(f.Nr)?.HochtraegerZahl ?? Spielkern.Hochtraegerwunsch((int)Math.Round(f.Leute.Count * Hochtraeger)).Sum(); return traeger >= W.BelagerungAb ? 1 : traeger > 0 ? 2 : 3;
     }
     private double Hochtraeger => _hochtraeger ??= K.Regeln.Daten["fern"].GetProperty("expedition").GetProperty("hochtraeger_je_kletterer").GetDouble(); private double? _hochtraeger;

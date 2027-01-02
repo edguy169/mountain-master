@@ -143,8 +143,8 @@ public sealed partial class Beziehungsthema
     private const int Zeilen = 80;
     private readonly List<Tagebuchzeile> _tagebuch = new();
     public IReadOnlyList<Tagebuchzeile> Tagebuch => _tagebuch;
-    private void Schreibe(int wer, TextRef text) { if (!K.SpielerLebt && (wer == 0 || wer != K.Spieler)) return;      // die letzte Zeile ist sein eigener Tod
-         if (_tagebuch.Count >= Zeilen) _tagebuch.RemoveAt(0); _tagebuch.Add(new Tagebuchzeile(K.Heute, wer, MitNaehe(text, wer))); }
+    private void Schreibe(int wer, TextRef text, DateOnly? am = null) { if (!K.SpielerLebt && (wer == 0 || wer != K.Spieler)) return;      // die letzte Zeile ist sein eigener Tod
+         if (_tagebuch.Count >= Zeilen) _tagebuch.RemoveAt(0); _tagebuch.Add(new Tagebuchzeile(am is { } tag && tag < K.Heute ? tag : K.Heute, wer, MitNaehe(text, wer))); }
 
     private void SchreibeKennenlernen(int a, int b, Kennenlernort wo)
     {

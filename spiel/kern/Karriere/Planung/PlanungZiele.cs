@@ -65,11 +65,12 @@ public sealed partial class Planungsthema
     /// <summary>Er kommt vom Berg. Seine Messlatte liegt vielleicht höher, und vielleicht ist er einem Ziel näher.</summary>
     private void WarAmBerg(int wer, Fahrt f, Bergergebnis e)
     {
+        bool allein = f.Leute.Count == 1 && !K.Expeditionen.Firmenfahrt(f.Nr);
         if (!_kopf.TryGetValue(wer, out var k)) return; var b = R.Berg(f.Ziel); bool oben = e.Oben.Contains(wer); string route = e.Route.Length > 0 ? e.Route : f.Route; var blick = Route(f.Ziel, route); var w = Wesen(wer); bool winter = Winter(b, e.Gipfeltag ?? K.Heute);
-        bool projekt = oben && !b.Abenteuer && (_fahrten.GetValueOrDefault(f.Nr)?.Art is Vorhabenart.Projekt or Vorhabenart.Traum && f.Leiter == wer || WieGross(k, b, blick, winter, f.Leute.Count == 1, null, Arten(wer, k)).Item2 >= Zielgroesse.Gross);
-        Kennenlernen(k, Wer(wer), b, oben); if (oben)
+        bool projekt = oben && !b.Abenteuer && (_fahrten.GetValueOrDefault(f.Nr)?.Art is Vorhabenart.Projekt or Vorhabenart.Traum && f.Leiter == wer || WieGross(k, b, blick, winter, allein, null, Arten(wer, k)).Item2 >= Zielgroesse.Gross);
+        Kennenlernen(k, Wer(wer), b, oben); if (NurAnsehen(f) && !k.Angesehen.Contains(f.Route)) k.Angesehen.Add(f.Route); if (oben)
         {
-            k.Hoch = Math.Max(k.Hoch, (int)b.Hoehe); if (blick is not null) k.Stufe = Math.Max(k.Stufe, blick.Stufe + (winter ? 1 : 0)); if (winter) k.Kennt |= Erstmal.Winter; if (f.Leute.Count == 1) k.Kennt |= Erstmal.Allein; if (b.Hoehe >= 7500 && e.OhneFlasche(wer)) k.Kennt |= Erstmal.OhneFlasche; if (blick is { Bigwall: true }) k.Kennt |= Erstmal.Bigwall;
+            k.Hoch = Math.Max(k.Hoch, (int)b.Hoehe); if (blick is not null) k.Stufe = Math.Max(k.Stufe, blick.Stufe + (winter ? 1 : 0)); if (winter) k.Kennt |= Erstmal.Winter; if (allein) k.Kennt |= Erstmal.Allein; if (b.Hoehe >= 7500 && e.OhneFlasche(wer)) k.Kennt |= Erstmal.OhneFlasche; if (blick is { Bigwall: true }) k.Kennt |= Erstmal.Bigwall;
         }
         var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, K.Expeditionen.Organisator(f.Nr) is > 0 and var chef ? chef == wer : f.Leiter == wer, winter, e.OhneFlasche(wer), e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr, e.Wertung?.Beste is { } w1 ? w1.Gipfel.All(g => g.Frei) : _stil.GetValueOrDefault(f.Nr)?.Frei, e.Wertung?.Beste is { } w2 ? w2.Rang == 6 : _stil.GetValueOrDefault(f.Nr) is { OhneSeil: true }); if (oben) _letzte[wer] = t; else _letzte.Remove(wer);
         if (k.Traum is { } traum) { if (Zaehlt(wer, R.Ziel(traum.Nr).Suche, traum, t) is { } was) Geschafft(wer, k, traum, was, t.Tag, true); else if (!oben && WillDorthin(traum, f, k)) Gescheitert(wer, k, traum, w); }

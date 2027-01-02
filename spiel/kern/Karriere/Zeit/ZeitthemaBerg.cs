@@ -262,7 +262,7 @@ public sealed partial class Zeitthema
         foreach (int w in leute)
         {
             var x = k.Koerper(w); if (x.Tot) { K.Leute.Stirbt(w, k.Verschollene.Verschwunden.Any(v => v.Nummer == w) ? Todesart.Verschollen : Todesart.AmBerg, f.Ziel, x.Ursache, k.TodestagAmBerg(w)); continue; }
-            K.Leute.VomBerg(w, x, f.Ziel);      // Verletzungen, bleibende Schäden, Verfassung und was die Höhe gekostet hat (Anfrage 30)
+            _verletztSeit[w] = x.Leiden.Where(l => l.Stufe >= Stufe.SehrSchwer).Select(l => l.Tage).DefaultIfEmpty(0).Max(); K.Leute.VomBerg(w, x, f.Ziel);      // Verletzungen, bleibende Schäden, Verfassung und was die Höhe gekostet hat (Anfrage 30)
         }
         if (k.Expedition is { } ex) K.Expeditionen.HochtraegerAmBerg(f, ex.Leute.Where(t => t.Hochtraeger && t.M.Lebt).Select(t => t.M.Wer).ToArray()); if (k.Expedition?.Leute.FirstOrDefault(x => x.Nummer == K.Spieler) is { } ich) Melde(new ImBasislager(f, K.Spieler, ich.Schreibtage, ich.Trainingstage));
         // Die Rechnung der Rettung, wer entschuldigt ist, und was von der Ausrüstung heil geblieben ist (Anfragen 36 und 37)
@@ -272,8 +272,10 @@ public sealed partial class Zeitthema
         if (k.Expedition is { NachBebenHeim: true } || k.Bergtour is { Verlauf.NachBebenHeim: true }) K.Expeditionen.BebenBeendet(f);
         var gepaeck = k.Bergtour is { } t1 ? t1.Gruppen.SelectMany(g => g.Leute) : k.Expedition?.Leute.Select(x => x.M) ?? Array.Empty<Mitglied>(); foreach (var m in gepaeck.DistinctBy(l => l.Nummer).Where(m => leute.Contains(m.Nummer) && K.Bestand.Lebt(m.Nummer))) K.Geld.NachDerTour(m.Nummer, m.Geher.Ausstattung);
         foreach (int a in leute) foreach (int b in leute) if (a != b && K.Bestand.Lebt(a) && K.Bestand.Lebt(b)) { double v = k.Beziehungen.Vertrauen(a, b) - K.Beziehungen.Vertrauen(a, b), s = k.Beziehungen.Sympathie(a, b) - K.Beziehungen.Sympathie(a, b); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(a, b, Math.Round(v, 2), Math.Round(s, 2)); }
-        if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, "", linie.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
-        else if (e.NeueRoute && k.Gelaende!.Route(e.Route) is { } r) K.Fern.NeueRoute(e.Route, f.Ziel, "", r.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
+        // Eine Wand ohne Gipfel, oder wer oben starb: dann zählt, wer die Linie geklettert ist (WM-NACHFIX, 5B N2)
+        var zuerst = e.Oben.Count > 0 ? e.Oben : e.Durch.Count > 0 ? e.Durch : f.Leute;
+        if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, "", linie.Felder, zuerst, e.Gipfeltag ?? K.Heute);
+        else if (e.NeueRoute && k.Gelaende!.Route(e.Route) is { } r) K.Fern.NeueRoute(e.Route, f.Ziel, "", r.Felder, zuerst, e.Gipfeltag ?? K.Heute);
     }
 
     // ---- Zwei Teams am selben Berg (P116, P285) ----------------------------------------------------------------------------------------

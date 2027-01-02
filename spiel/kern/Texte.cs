@@ -168,7 +168,7 @@ public sealed class Texte
         }
         string text = Geschlecht(Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch, werte);
         bool inEnglisch = Sprache == Grundsprache || !_de.ContainsKey(schluessel) && deutsch is null;
-        return Fuelle(Laengen(Fuesse(text, werte, inEnglisch), inEnglisch), InWorte(werte, inEnglisch && Sprache != Grundsprache), inEnglisch ? ',' : '.');
+        return Fuelle(Laengen(Fuesse(text, werte, inEnglisch), inEnglisch), InWorte(werte, inEnglisch && Sprache != Grundsprache, text), inEnglisch ? ',' : '.');
     }
     /// <summary>So endet eine zweite, dritte oder spätere Fassung eines Satzes, der oft kommt: frage_mitkommen_fassung2 (TEXTE 3).</summary>
     public const string WeitereFassung = "_fassung";
@@ -184,10 +184,11 @@ public sealed class Texte
     /// Ein Wert wird erst hier zu Worten, in der Sprache, die gerade gilt (REDWM 77 bis 80). Mit @ vorn ist er selbst ein Text, mit Zeilenumbruch mehrere (ganze Sätze hintereinander, alles andere mit Komma), und mit |name=wert hat er eigene Werte.
     /// Ein Tag wie 1977-07-24 wird ausgeschrieben, und 1.5 bekommt auf Deutsch ein Komma.
     /// </summary>
-    private IReadOnlyDictionary<string, string> InWorte(IReadOnlyDictionary<string, string> werte, bool englisch)
+    private IReadOnlyDictionary<string, string> InWorte(IReadOnlyDictionary<string, string> werte, bool englisch, string text)
     {
         bool deutsch = Sprache != Grundsprache && !englisch; if (!werte.Values.Any(w => w.Length > 0 && (w[0] == '@' || IstTag(w) || w.Contains(Trenner) || deutsch && Komma.IsMatch(w)))) return werte;
-        return werte.ToDictionary(w => w.Key, w => Wort(w.Value), StringComparer.Ordinal);
+        // Ein eingesetzter Text am Anfang eines ganzen Satzes beginnt groß (5I N40)
+        return werte.ToDictionary(w => w.Key, w => Wort(w.Value) is { Length: > 0 } x && w.Value[0] == '@' && char.IsLower(x[0]) && text.StartsWith("{" + w.Key + "}", StringComparison.Ordinal) && text[^1] is ('.' or '!' or '?') ? char.ToUpperInvariant(x[0]) + x[1..] : Wort(w.Value), StringComparer.Ordinal);
         string Wort(string w)
         {
             if (w.Length == 0) return w; if (w.IndexOf(Trenner) is >= 0 and var i) return deutsch ? w[..i] : w[(i + 1)..]; if (w[0] == '@') return w.Split('\n').Select(Innen).Aggregate((a, b) => a + (a.Length > 0 && a[^1] is '.' or '!' or '?' ? " " : ", ") + b);
@@ -260,7 +261,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        return Fuelle(Laengen(Geschlecht(text, Werte(werte)), true), InWorte(Werte(werte), true), ',');
+        return Fuelle(Laengen(Geschlecht(text, Werte(werte)), true), InWorte(Werte(werte), true, text), ',');
     }
 
     /// <summary>

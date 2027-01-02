@@ -20,7 +20,7 @@ public sealed partial class Geldthema
     /// <summary>Der Leiter sieht ein paar Tage nach der Planung, ob das Geld reicht. Der Spieler kümmert sich selbst.</summary>
     partial void PlaneGeld(Fahrt f)
     {
-        if (f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer) return;
+        if (f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer || K.Expeditionen.Firmenfahrt(f.Nr)) return;
         var tag = K.Heute.AddDays(Werte.GetProperty("auftreiben_nach_tagen").GetInt32());
         if (tag < Frist(f)) Merke(tag, "geld/auftreiben", 0, f.Nr);
     }

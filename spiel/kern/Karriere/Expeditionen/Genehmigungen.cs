@@ -181,7 +181,7 @@ public sealed partial class Expeditionsthema
 
     // ---- Was mit der Genehmigung passiert -------------------------------------------------------------------------------------------------------------------------
 
-    private void MerkeDarf(Fahrt f) { if (f.Stand == Fahrtstand.Geplant && !DarfLos(f.Nr)) { var tag = f.Abreise.AddDays(-1); Merke(tag > K.Heute ? tag : K.Heute, "expeditionen/darf", 0, f.Nr); } }
+    private void MerkeDarf(Fahrt f) { if (f.Stand == Fahrtstand.Geplant && !Firmenfahrt(f.Nr) && !DarfLos(f.Nr)) { var tag = f.Abreise.AddDays(-1); Merke(tag > K.Heute ? tag : K.Heute, "expeditionen/darf", 0, f.Nr); } }
     /// <summary>Ohne Genehmigung fährt auch der Sturste nicht, außer er versucht es heimlich (P247, P281).</summary>
     private void DarfErLos(int nr) { if (Geplant(nr) is { } f && f.Abreise <= K.Heute.AddDays(1) && !DarfLos(nr)) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); }
 

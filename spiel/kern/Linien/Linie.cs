@@ -80,6 +80,8 @@ public sealed class Linie
         if (felder.Length != _felder.Length) throw new ArgumentException("Gleich viele Felder", nameof(felder));
         return new Linie(Id, Art, (int[])felder.Clone(), _ergaenzt, Route, Von);
     }
+    /// <summary>Aus dem Spielstand. Läuft die Route auf der Karte seit dem Speichern anders, passt der alte Umweg nicht mehr, dann gilt die Route, wie sie jetzt ist (WM-NACHFIX, 5B N1).</summary>
+    internal Linie VersetztAusStand(JsonArray alt) { var v = alt.Select(x => x!.GetValue<int>()).ToArray(); return v.Length == _felder.Length && v[0] == Start && v[^1] == Ziel ? Versetzt(v) : this; }
     internal bool Verschoben => Route is not null && !_felder.AsSpan().SequenceEqual(Route.Felder);
 
     /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein oder sich von dort mit einem Pendel erreichen lassen (P346).</summary>
@@ -149,7 +151,7 @@ public sealed class Linie
     public static Linie Laden(JsonObject o, Gelaende g)
     {
         string id = o["id"]!.GetValue<string>();
-        if (o["felder"] is not JsonArray f) { var route = Aus(g.Route(id) ?? throw new InvalidDataException("Route " + id)); return o["versetzt"] is JsonArray v ? route.Versetzt(v.Select(x => x!.GetValue<int>()).ToArray()) : route; }
+        if (o["felder"] is not JsonArray f) { var route = Aus(g.Route(id) ?? throw new InvalidDataException("Route " + id)); return o["versetzt"] is JsonArray v ? route.VersetztAusStand(v) : route; }
         var felder = f.Select(x => x!.GetValue<int>()).ToArray();
         var ergaenzt = new bool[felder.Length];
         if (o["ergaenzt"] is JsonArray e) for (int k = 0; k + 1 < e.Count; k += 2) for (int i = e[k]!.GetValue<int>(); i <= e[k + 1]!.GetValue<int>(); i++) ergaenzt[i] = true;

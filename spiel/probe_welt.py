@@ -127,4 +127,23 @@ async def wm_funde3(neu,ok,ordner):
             name=berg.split()[-1].lower();await k('nav'+H+'welt','welt');await g.fill('.suche',berg);await g.wait_for_timeout(700);await g.locator('.b-gegend .hin').first.click();await s.steht(H+'berg');await k('kplanen','tour');await bild('f3_plan_'+name)
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
 
-WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise),('wm_unterwegs',wm_unterwegs),('wm_mitlauf',wm_mitlauf),('wm_funde3',wm_funde3)]
+async def wm_nachfix6(neu,ok,ordner,sprachen=(False,)):
+    """Die Seiten aus WM-NACHFIX, Zeile S6: Genehmigungen, Zusage, Plan am Wochenende, Ankunft mit anderem Team."""
+    from probe_ablauf import sprache
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS+'/pruefung',exist_ok=True);H='karriere_'
+    for deutsch,w,h in [x for x in ((False,1920,1080),(True,1280,720)) if x[0] in sprachen]:
+        s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}'
+        async def bild(name):await g.wait_for_timeout(150);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch else f'pruefung/wm_{name}_{wie}.jpg')
+        async def k(merk,nach=None):await s.klick(merk=merk,nach=nach and H+nach);await g.wait_for_timeout(60);await spaeter(s)
+        await auf(s,'mitlauf planen',H+'zuhause');await spaeter(s);await zeig(s,H+'genehmigung')
+        drueber=await g.evaluate('[...document.querySelectorAll(".b-fahrten .hin")].map(e=>{const a=e.querySelector(".was").getBoundingClientRect(),b=e.querySelector(".wert");return !b||b.getBoundingClientRect().top>=a.bottom-1})');ok(len(drueber)>0 and all(drueber),f'{wie} Name und Stand stehen untereinander {drueber}');await bild('n6_permits')
+        await zeig(s,H+'vorhaben');await k('kneu','tour');await k('kwoche0');await bild('n6_weekend')
+        await auf(s,'mitlauf',H+'reise');await bild('n6_arrival');await k('kzum_berg');await bild('n6_walk')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
+
+async def wm_nachfix6_de(neu,ok,ordner):
+    """Dasselbe auf Deutsch, für sich allein, sonst wird der Speicher knapp."""
+    await wm_nachfix6(neu,ok,ordner,(True,))
+
+WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise),('wm_unterwegs',wm_unterwegs),('wm_mitlauf',wm_mitlauf),('wm_funde3',wm_funde3),('wm_nachfix6',wm_nachfix6),('wm_nachfix6_de',wm_nachfix6_de)]

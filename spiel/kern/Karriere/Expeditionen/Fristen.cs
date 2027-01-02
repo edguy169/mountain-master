@@ -7,7 +7,7 @@ public sealed partial class Expeditionsthema
     {
         Faellig("expeditionen/erinnerung", v => Erinnert((int)v.Zahl, (Fristart)int.Parse(v.Angabe, System.Globalization.CultureInfo.InvariantCulture))); Faellig("expeditionen/material", v => MaterialGehtLos((int)v.Zahl));
         Auf<FahrtVerschoben>(m => NeueFristen(m.Fahrt, true)); Auf<ReisetageAnders>(m => NeueFristen(m.Fahrt, false)); Auf<LeiterWechsel>(m => NeueFristen(m.Fahrt, false));
-        K.Fragen.BeiAntwort("expeditionen/fehlt", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f) return; switch (q.Angabe.Split(' ')[wahl]) { case "kleiner": if (!MachKleiner(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "jahr": if (!K.Planung.VerschiebeUmEinJahr(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "ab": K.Fahrten.SageAb(f, Platzgrund.Abgesagt); break; } });
+        K.Fragen.BeiAntwort("expeditionen/fehlt", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f || Firmenfahrt(f.Nr)) return; switch (q.Angabe.Split(' ')[wahl]) { case "kleiner": if (!MachKleiner(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "jahr": if (!K.Planung.VerschiebeUmEinJahr(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "ab": K.Fahrten.SageAb(f, Platzgrund.Abgesagt); break; } });
         K.Fragen.BeiAntwort("expeditionen/material", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f && _exp.TryGetValue(f.Nr, out var x)) { switch (q.Antworten[wahl].Schluessel.Split('.')[^1]) { case "mit_schiff": x.Marken["material"] = 1; break; case "vor_ort": x.Marken["material"] = VorOrt; break; default: Fliegt(f, x, true); break; } } });
     }
 
@@ -21,7 +21,8 @@ public sealed partial class Expeditionsthema
 
     public IReadOnlyList<Frist> Fristen(int fahrtNr)
     {
-        if (K.Fahrten.Finde(fahrtNr) is not { } f || !_exp.TryGetValue(fahrtNr, out var x)) return Array.Empty<Frist>(); var l = new List<Frist>(); var leute = f.Abreise.AddMonths(-R.LeuteMonate); var g = Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count);
+        if (K.Fahrten.Finde(fahrtNr) is not { } f || Firmenfahrt(fahrtNr) || !_exp.TryGetValue(fahrtNr, out var x)) return Array.Empty<Frist>();      // bei einer Firma ist alles geregelt
+        var l = new List<Frist>(); var leute = f.Abreise.AddMonths(-R.LeuteMonate); var g = Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count);
         // Spätestens einen Monat, bevor er Leute fragen muss, soll sie beantragt sein
         if (g.Stand is Genehmigungsstand.Noetig or Genehmigungsstand.Vergeben) l.Add(new(Fristart.Genehmigung, AntragBis(f, g), Beantragt(fahrtNr) || DarfLos(fahrtNr)));
         l.Add(new(Fristart.Leute, leute, f.Leute.Count >= x.Plan.Gebraucht)); l.Add(new(Fristart.Material, f.BergAb.AddDays(-R.SchiffTage), x.Marken.ContainsKey("material"))); l.Add(new(Fristart.Geld, K.Geld.Zahltag(f), K.Geld.IstBezahlt(fahrtNr))); l.Add(new(Fristart.Abreise, f.Abreise, f.Stand != Fahrtstand.Geplant)); l.Add(new(Fristart.Anmarsch, f.BergAb, f.Stand is Fahrtstand.AmBerg or Fahrtstand.Rueckreise)); return l.OrderBy(y => y.Bis).ToArray();
@@ -34,7 +35,7 @@ public sealed partial class Expeditionsthema
     }
     private void FristenFuer(Fahrt f, Expedition x)
     {
-        K.Vormerkliste.StreicheZu("expeditionen/erinnerung", f.Nr); K.Vormerkliste.StreicheZu("expeditionen/material", f.Nr); if (f.Stand != Fahrtstand.Geplant) return; var schiff = f.BergAb.AddDays(-R.SchiffTage); if (schiff > K.Heute) Merke(schiff, "expeditionen/material", 0, f.Nr); else if (!x.Marken.ContainsKey("material")) Merke(K.Heute.AddDays(1), "expeditionen/material", 0, f.Nr); if (!f.Leute.Contains(K.Spieler) || f.Leiter != K.Spieler || !K.SpielerLebt) return;
+        K.Vormerkliste.StreicheZu("expeditionen/erinnerung", f.Nr); K.Vormerkliste.StreicheZu("expeditionen/material", f.Nr); if (f.Stand != Fahrtstand.Geplant || Firmenfahrt(f.Nr)) return; var schiff = f.BergAb.AddDays(-R.SchiffTage); if (schiff > K.Heute) Merke(schiff, "expeditionen/material", 0, f.Nr); else if (!x.Marken.ContainsKey("material")) Merke(K.Heute.AddDays(1), "expeditionen/material", 0, f.Nr); if (!f.Leute.Contains(K.Spieler) || f.Leiter != K.Spieler || !K.SpielerLebt) return;
         // Zwei Wochen vor jeder Frist hält das Spiel an und sagt, was fehlt
         // Liegt die Frist näher, fragt es gleich am nächsten Morgen (REDWM 26). Für die Leute bleibt auch dann so lange Zeit, bis die ersten Antworten da sind
         foreach (var y in Fristen(f.Nr)) if (!y.Erledigt && y.Art != Fristart.Anmarsch && Erinnerungstag(f, y) is { } tag) Merke(tag, "expeditionen/erinnerung", K.Spieler, f.Nr, ((int)y.Art).ToString(System.Globalization.CultureInfo.InvariantCulture));

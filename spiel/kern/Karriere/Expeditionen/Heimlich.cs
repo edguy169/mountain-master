@@ -34,6 +34,7 @@ public sealed partial class Expeditionsthema
     {
         var b = K.Regeln.Berge[ziel]; if (b.Laender.Select(l => Expeditionsregeln.Damals(l, tag.Year)).Distinct().Count() > 1 && b.Laender.Contains("China") && tag.Year < 1980 && Regel(wer, ziel, tag, 2).Stand == Genehmigungsstand.Gesperrt) return Heimlichkeit.Grenze; return P.Berg(ziel).Wert >= 25 ? Heimlichkeit.Bekannt : Heimlichkeit.Abgelegen;
     }
+    public IReadOnlyCollection<int>? WarHeimlichDabei(int fahrtNr) => _still.TryGetValue(fahrtNr, out var s) ? s.Leute : IstHeimlich(fahrtNr) ? K.Fahrten.Finde(fahrtNr)?.Leute : null;
     public bool IstHeimlich(int fahrtNr) => _heimlich.TryGetValue(fahrtNr, out var h) && !h.Erwischt || _still.ContainsKey(fahrtNr);
     /// <summary>Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich, aber nur, wenn sie nicht dabei waren (P239).</summary>
     private bool Verraten(Heimlichfahrt h) => h.Wissen.Any(K.Beziehungen.RedetSofort);

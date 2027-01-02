@@ -133,6 +133,8 @@ public sealed partial class Spielwerte
 
     /// <summary>Bremst sie der Wind, steht bei der Zeit bis zum Ziel, warum es länger dauert (WETTER Punkt 1). Es zählt der Wind, der dort ankommt, wo sie sind.</summary>
     /// <summary>Dauert es jetzt mehr Nächte, als eingepackt ist, steht das dabei (WM-FUNDE, O F40).</summary>
+    /// <summary>Vor dem ersten Schritt am Gipfeltag steht hier dieselbe Dauer, die das Lager genannt hat. Danach zählt, wie sie wirklich vorankommen (S F43).</summary>
+    private TextRef? WieImLager(Entscheiden.Berggruppe g, TextRef? bis) => bis is { Schluessel: "szene.dauer_hinauf" } && _t.Expedition && g.Stelle <= 0 && !g.Abwaerts && Ex is { } x && _kern.Etappenauftrag is { Was: Tagwerk.Gipfelgang } a && x.Leute.Any(l => l.Nummer == _t.Ich) && Math.Round(x.Warum(_t.Ich, a).Stunden) is > 1 and <= 14 and var h ? TextRef.Von("szene.dauer_hinauf", ("zahl", (int)h)) : bis;
     private string Mehrnaechte(TextRef bz) { int n = bz.Schluessel.StartsWith("szene.dauer_nacht_", StringComparison.Ordinal) ? 1 : bz.Werte.TryGetValue("naechte", out var wert) && int.TryParse(wert, out int x) ? x : 0; return _t.Expedition || n <= Math.Max(0, _z.Naechte) ? "" : ". " + T(_z.Naechte <= 0 ? "seite.gepackt_keine" : _z.Naechte == 1 ? "seite.gepackt_eine" : "seite.gepackt_mehr", ("zahl", _z.Naechte)); }
     private string? Windgrund(Entscheiden.Berggruppe g)
     {
@@ -232,7 +234,7 @@ public sealed partial class Spielwerte
             ["vorn"] = offen ? Vorsteigerwahl(s) : new JsonArray(), ["sicherung"] = offen ? Sicherungswahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = f.Knopfname(w), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", Rufname(schwach.Nummer))), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
-            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) + Mehrnaechte(bz) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
+            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && WieImLager(g, s.BisZiel) is { } bz ? Gross(_kern.Texte.Hole(bz)) + Mehrnaechte(bz) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }

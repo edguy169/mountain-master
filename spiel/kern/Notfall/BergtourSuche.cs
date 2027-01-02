@@ -82,6 +82,8 @@ public sealed partial class Bergtour
     /// Vier Stunden suchen, danach wird neu entschieden (P170). Gesucht wird bei Tag und nicht im Sturm, auf dem Weg, den sie gehen wollten. Sind alle Aussichten vorbei, suchen nur noch die Engsten.
     /// </summary>
     private void Runde(Berggruppe g, Suche s, bool unauffindbar) { _sucheUm = s.Naechste; try { Suchrunde(g, s, unauffindbar); } finally { _sucheUm = null; } }
+    /// <summary>Steht bei denen, für die schon bezahlt ist: Suche und Rettung aus demselben Notfall sind ein Einsatz (5E N10).</summary>
+    private const int SucheBezahlt = -1;
     private DateTime? _sucheUm;                  // was draußen geschieht, hat seine eigene Uhr
     private void Suchrunde(Berggruppe g, Suche s, bool unauffindbar)
     {
@@ -109,7 +111,7 @@ public sealed partial class Bergtour
         {
             _sucheUm = wann.AddHours(lang / 2); s.Gefunden = true; if (bester.Nummer > 0) s.Finder = suchen.Where(x => x.Nummer > 0).Select(x => x.Nummer).ToArray(); bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }, null, ("womit", gesehen ? "fernglas" : "gesucht"), ("kann", lebt ? g.Leute.First(l => l.Nummer == wer).Koerper.Gehen.Kann : null), ("ursache", lebt ? null : g.Leute.First(l => l.Nummer == wer).Koerper.Ursache)); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
             // Haben sie nur gesucht und muss niemand geholt werden, kostet das trotzdem einen Einsatz (P151)
-            if (r.Dienst.Stufe != Rettungsstufe.Niemand && bester.Nummer == 0 && (g.Not is null || !lebt)) { var (tag, _) = Vorausschau.Zeit(wann); r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), lebt, 0)); }
+            if (r.Dienst.Stufe != Rettungsstufe.Niemand && bester.Nummer == 0 && (g.Not is null || !lebt)) { var (tag, _) = Vorausschau.Zeit(wann); if (!g.UmsonstGerufen.Contains(SucheBezahlt)) { g.UmsonstGerufen.Add(SucheBezahlt); r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), lebt, 0)); } }
             return;
         }
         if (s.Runden % r.Regeln.RundenAmTag == 0) MeldeDraussen(g, "berg.suche_nichts", new[] { wen }, null, ("sucher", suchen.Count), ("wieder", true)); s.Naechste = s.Runden % r.Regeln.RundenAmTag == 0 ? Frueh() : wann.AddHours(lang);
@@ -119,7 +121,7 @@ public sealed partial class Bergtour
             s.Aufgegeben = wann; if (s.Runden > 0) MeldeDraussen(g, "berg.suche_aufgegeben", new[] { g.Leute[0].Nummer }); else Sage("notfall.fuer_tot_gehalten", g, g.Leute[0].Nummer); var (tag, uhr) = Vorausschau.Zeit(wann); foreach (var l in g.Leute) if (Verlauf.Vorfaelle.All(v => v.Kletterer != l.Nummer || v.Art != Vorfallart.Vermisst)) Verlauf.Vorfaelle.Add(new Tourvorfall(l.Nummer, Vorfallart.Vermisst, g.GesehenFeld < 0 ? Verlauf.Ausgangspunkt : g.GesehenFeld, tag, uhr));
             // Sobald ihn alle aufgeben, trauern sie wie um einen Toten (P308)
             foreach (var x in Gruppen) if (!ReferenceEquals(x, g)) foreach (var l in x.Lebende) foreach (var t in g.Leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.TodGehoert, wann, _w, naehe: l.Naehe(t.Nummer), sicher: true);
-            if (r.Dienst.Stufe != Rettungsstufe.Niemand && s.Runden > 0) r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), false, 0));
+            if (r.Dienst.Stufe != Rettungsstufe.Niemand && s.Runden > 0 && g.UmsonstGerufen.Count == 0) r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), false, 0));
         }
     }
 

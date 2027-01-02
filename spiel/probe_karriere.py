@@ -122,4 +122,13 @@ async def nachschub(neu,ok,ordner):
     for ort in('groenland_laengs','amazonas_fuss'):
         w=await welt(neu,ok,ort,'abenteuer '+ort);s=await unterwegs(w,'nachschub_'+ort,'proviant');ok(s=='proviant','am Start wird gepackt, es steht '+str(s));await w.bild('nachschub_packen_'+ort);await w.g.close()
 
-KARRIERE=[('karriere_nachschub',nachschub),('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]
+async def krankenhaus(neu,ok,ordner):
+    """Im Krankenhaus und auf dem Heimweg: die Startseite, die Woche und die Leiste mit langem Ortsnamen (WM-NACHFIX)."""
+    w=await welt(neu,ok,'abenteuer','abenteuer suedgeorgien');await w.bild('abenteuer_da');ok(await w.g.locator('.zeitgrund').count()==1,'die Leiste sagt, warum die Zeit steht');await w.g.close()
+    for was in('krankenhaus','krankenhaus_heim'):
+        w=await welt(neu,ok,was,was)
+        if was=='krankenhaus':await w.bild('krankenhaus_frage')
+        await w.fragen();await w.klick('navkarriere_zuhause');await w.bild(was);ok(not await w.da('kheim'),was+': kein Knopf zum Heimfahren');ok(await w.g.evaluate("(()=>{const m=document.querySelector('[data-merk=menue]').getBoundingClientRect();return m.right<=innerWidth})()"),was+': das Menü ist ganz zu sehen')
+        await w.klick('kzu_woche');await w.bild(was+'_woche');await w.g.close()
+
+KARRIERE=[('karriere_krankenhaus',krankenhaus),('karriere_nachschub',nachschub),('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]

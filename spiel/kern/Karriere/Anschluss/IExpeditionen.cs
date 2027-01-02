@@ -108,6 +108,8 @@ public interface IExpeditionen
     bool WuerdeHeimlich(int wer, string ziel, DateOnly tag) => false;
     /// <summary>War oder ist das eine Tour ohne Genehmigung, von der noch keiner weiß?</summary>
     bool IstHeimlich(int fahrtNr) => false;
+    /// <summary>Wer auf dieser Tour dabei war, solange sie geheim ist, auch wenn sie schon vorbei ist. Sonst nichts.</summary>
+    IReadOnlyCollection<int>? WarHeimlichDabei(int fahrtNr) => null;
     /// <summary>Wie er von dieser Fahrt aus gleich an diesen Berg darf.</summary>
     Weiterweg VonHierAus(int fahrtNr, int wer, string ziel, DateOnly ab) => Weiterweg.Frei;
     /// <summary>Lässt sich die Genehmigung vor Ort umschreiben, wie lange dauert es und was kostet es mehr (P185)?</summary>
@@ -189,6 +191,10 @@ public interface IExpeditionen
     bool PassKlappt(int wer, int fragt, string ziel, DateOnly von) => true;
     /// <summary>Führt er auf dieser Fahrt ein Team für eine Firma (P166)? Die rechnet das Spiel im Hintergrund.</summary>
     bool Firmenfahrt(int fahrtNr) => false;
+    /// <summary>Ohne guten Grund hat es Folgen, einer Firma doch noch abzusagen.</summary>
+    bool FirmaAbsagenKostet(int wer) => false;
+    /// <summary>Ein Verein oder der Staat schickt diese Gruppe nur zum Erkunden hin.</summary>
+    bool IstErkundung(int fahrtNr) => false;
     /// <summary>Rechnet das Spiel diese Firmenfahrt von selbst? Führt der Spieler und gibt es die Karte, kann er sie selbst spielen (Anfrage 85).</summary>
     bool FirmaVonSelbst(Fahrt f) => Firmenfahrt(f.Nr);
     /// <summary>Nur vom Thema Zeit bei der Ankunft: Gibt ja, wenn es eine Firmenfahrt ist, dann rechnet Thema 5 sie zu Ende.</summary>

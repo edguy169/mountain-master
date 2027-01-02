@@ -90,13 +90,15 @@ public sealed partial class Expeditionsthema
     }
 
     /// <summary>
-    /// Kennt der Organisator den Weg nicht, schickt er zuerst eine kleine Gruppe auf einer bekannten Route hin, die sich die Linie ansieht (P231, BERICHT_WM_EXPEDITIONEN Frage 2). Kostet das mehr als halb so viel wie die Expedition oder gibt es dort keine bekannte Route, ist der erste Versuch die Erkundung.
+    /// Kennt der Organisator den Weg nicht, schickt er zuerst eine kleine Gruppe auf einer bekannten Route hin, die sich die Linie ansieht (P231, BERICHT_WM_EXPEDITIONEN Frage 2). Gibt es dort keine bekannte Route, sehen sie sich die Linie von unten an. Kostet das mehr als halb so viel wie die Expedition, ist der erste Versuch die Erkundung.
     /// </summary>
     private bool Erkundet(Vereinsstand v, Geldgeber g, Bergblick b, double kosten, DateOnly ab, IEnumerable<int> wen, bool fragen)
     {
-        string linie = v.Ziel + "|" + v.Route; if (!v.Neu || !b.Expedition || v.Erkundet == linie || K.Planung.KenntGenug(v.Chef, v.Ziel, v.Route)) return false; v.Erkundet = linie; string bekannt = Vereinsroute(b, false, 0); if (bekannt.Length == 0 || K.Fern.Routen(b.Id).All(r => r.Id != bekannt || !r.Bekannt) || Stelle(Expeditionsart.Selbststaendig, v.Chef, b.Id, ab, ErkundenZu) is not { } plan) return false;
-        int tage = K.Planung.Bergtage(b.Id, bekannt); double preis = K.Geld.Kosten(v.Chef, b.Id, Fahrtart.Expedition, plan.Kletterer, ab, tage, plan).Summe + K.Zeit.Reise(v.Chef, b.Id, ab).Kosten * plan.Kletterer; if (!P.Budget(kosten, preis, false).Erkunden || StelleAuf(v.Chef, g, b.Id, bekannt, ab, plan, plan.Kletterer, wen, fragen, "erkundung") is not { } f) return false; v.Fahrt = f.Nr; return true;
+        string linie = v.Ziel + "|" + v.Route; if (!v.Neu || !b.Expedition || v.Erkundet == linie || K.Planung.KenntGenug(v.Chef, v.Ziel, v.Route)) return false; v.Erkundet = linie; string bekannt = Vereinsroute(b, false, 0); bool gibtEine = bekannt.Length > 0 && K.Fern.Routen(b.Id).Any(r => r.Id == bekannt && r.Bekannt); if (!gibtEine) bekannt = v.Route; if (Stelle(Expeditionsart.Selbststaendig, v.Chef, b.Id, ab, ErkundenZu) is not { } plan) return false;
+        // Gibt es dort noch keine bekannte Route, gehen sie an der Linie selbst nachsehen, so weit es geht, und drehen um (P225, P231)
+        int kurz = gibtEine ? 0 : K.Planung.NachsehenTage(b.Id), tage = gibtEine ? K.Planung.Bergtage(b.Id, bekannt) : kurz; double preis = K.Geld.Kosten(v.Chef, b.Id, Fahrtart.Expedition, plan.Kletterer, ab, tage, plan).Summe + K.Zeit.Reise(v.Chef, b.Id, ab).Kosten * plan.Kletterer; if (!P.Budget(kosten, preis, false).Erkunden || StelleAuf(v.Chef, g, b.Id, bekannt, ab, plan, plan.Kletterer, wen, fragen, "erkundung", kurz) is not { } f) return false; v.Fahrt = f.Nr; return true;
     }
+    public bool IstErkundung(int fahrtNr) => _exp.TryGetValue(fahrtNr, out var x) && x.Marken.ContainsKey("erkundung");
     /// <summary>Zu viert, wie im Beispiel im Konzept (P231).</summary>
     private const int ErkundenZu = 4;
 
@@ -104,9 +106,9 @@ public sealed partial class Expeditionsthema
     /// Der Organisator holt die Leute zusammen, zuerst Freunde, dann die Besten. Kann er selbst so hoch, geht er mit und führt. Sonst führt am Berg der, der es am besten kann, und er sitzt im Basislager.
     /// </summary>
     /// <param name="g">Wer zahlt, nichts, wenn alle zusammenlegen.</param>
-    private Fahrt? StelleAuf(int chef, Geldgeber? g, string ziel, string route, DateOnly ab, Aufstellung? plan, int soll, IEnumerable<int> wen, bool fragen, string marke = "")
+    private Fahrt? StelleAuf(int chef, Geldgeber? g, string ziel, string route, DateOnly ab, Aufstellung? plan, int soll, IEnumerable<int> wen, bool fragen, string marke = "", int nurTage = 0)
     {
-        var b = P.Berg(ziel); int tage = K.Planung.Bergtage(ziel, route); var reise = K.Zeit.Reise(chef, ziel, ab); var bis = ab.AddDays(reise.TageHin + tage + reise.TageZurueck); var art = b.Expedition ? Fahrtart.Expedition : Fahrtart.Tour; bool frei = g is not null;
+        var b = P.Berg(ziel); int tage = nurTage > 0 ? nurTage : K.Planung.Bergtage(ziel, route); var reise = K.Zeit.Reise(chef, ziel, ab); var bis = ab.AddDays(reise.TageHin + tage + reise.TageZurueck); var art = b.Expedition ? Fahrtart.Expedition : Fahrtart.Tour; bool frei = g is not null;
         var gut = K.Planung.GutGenugFuer(wen.Where(w => w != chef), ziel, route, ab, bis, 2, fragen && b.Expedition).ToArray(); var team = new List<int>(); bool selbst = K.Leute.KannKlettern(chef) && K.Bestand[chef].Art == Personenart.Kletterer && K.Fahrten.Frei(chef, ab, bis) && K.Leute.Koennen(chef, Faehigkeit.Hoehe) >= P.HoeheBraucht(b.Hoehe) - 1 && (K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is not { } weg || Math.Min(K.Leute.Koennen(chef, Faehigkeit.Fels) - weg.Fels, K.Leute.Koennen(chef, Faehigkeit.Eis) - weg.Eis) >= -2); if (selbst) team.Add(chef);
         bool spieler = false; var wechsel = new List<(int Wer, Fahrt Alt)>(); var fuerGeld = new List<int>(); var abgemacht = new Dictionary<int, Absprache>(); foreach (int w in gut.OrderByDescending(w => K.Beziehungen.Sympathie(chef, w) >= R.FreundAb))
         {

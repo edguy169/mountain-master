@@ -15,7 +15,7 @@ public sealed class LeitenSeite : Lebensseite
     protected override string Titel => T("karriere_leiten.titel");
     protected override string Menuepunkt => Karriereseitennamen.Vorhaben;
     protected override string? Zurueck => Die is null ? Karriereseitennamen.Vorhaben : Karriereseitennamen.Fahrt;
-    private Fahrt? Die => K.Fahrten.Finde(A.Fahrt) is { Art: Fahrtart.Expedition } f && f.Leute.Contains(Ich) ? f : K.Fahrten.Von(Ich).FirstOrDefault(f => f.Art == Fahrtart.Expedition && f.Leiter == Ich);
+    private Fahrt? Die => K.Fahrten.Finde(A.Fahrt) is { Art: Fahrtart.Expedition } f && f.Leute.Contains(Ich) && !K.Expeditionen.Firmenfahrt(f.Nr) ? f : K.Fahrten.Von(Ich).FirstOrDefault(f => f.Art == Fahrtart.Expedition && f.Leiter == Ich && !K.Expeditionen.Firmenfahrt(f.Nr));
     private string NurLeiter(Fahrt f) => f.Stand != Fahrtstand.Geplant ? T("karriere_fahrt.schon_los") : f.Leiter == Ich ? "" : T("karriere_fahrt.nur_leiter", ("name", NameVon(f.Leiter)));
     private const int Hoechstens = 12;
 
@@ -67,7 +67,11 @@ public sealed class LeitenSeite : Lebensseite
         var g = K.Geld.GeldFuer(f.Nr); var z = new List<Blattzeile>(); var k = new List<Knopf>(); if (g is null) return new Block("geld", T("karriere_leiten.geld"), "rechts", false, z);
         // Was noch fehlt, steht oben, die einzelnen Posten darunter
         z.Add(K.Geld.IstBezahlt(f.Nr) ? new(T("karriere_fahrt.zahltag"), T("karriere_fahrt.bezahlt"), "ok") : new(g.Fehlt > 0 ? T("karriere_leiten.fehlt") : T("karriere_leiten.reicht"), g.Fehlt > 0 ? M(g.Fehlt) : T("karriere_leiten.bis", ("tag", F.TagMonatJahr(K.Geld.Zahltag(f)))), g.Fehlt > 0 ? "achtung" : "ok")); if (g.Antrag.Length > 0) z.Add(new(T("karriere_leiten.antrag", ("name", g.Antrag)), ""));
-        int offen = g.Summe, rest = 0; foreach (var q in g.Geber) { int davon = Math.Clamp(q.Betrag, 0, offen); offen -= davon; rest += q.Betrag - davon; z.Add(new(q.Name.Length > 0 ? T("karriere_leiten.zahlt", ("name", q.Name)) : T("karriere_leiten.geber"), M(davon), "plus")); } if (rest > 0) z.Add(new(T("karriere_leiten.zusage_rest"), M(rest))); foreach (var t in g.Teile.GroupBy(t => t.Value).Where(t => t.Key > 0).OrderByDescending(t => t.Key)) z.Add(new(T(t.Count() == 1 ? "karriere_leiten.einer" : "karriere_leiten.je", ("zahl", t.Count()), ("m", M(t.Key))), M(t.Key * t.Count()), "plus"));
+        int offen = g.Summe, rest = 0; foreach (var q in g.Geber) { int davon = Math.Clamp(q.Betrag, 0, offen); offen -= davon; rest += q.Betrag - davon; z.Add(new(q.Name.Length > 0 ? T("karriere_leiten.zahlt", ("name", q.Name)) : T("karriere_leiten.geber"), M(davon), "plus")); } if (rest > 0) z.Add(new(T("karriere_leiten.zusage_rest"), M(rest))); foreach (var t in g.Teile.GroupBy(t => t.Value).Where(t => t.Key > 0).OrderByDescending(t => t.Key))
+        {
+            // Jeder Anteil ist aufgerundet. Daneben steht, was zusammen wirklich gebraucht wird, damit es zur Summe darunter passt (WM-NACHFIX, 5I N42)
+            int voll = t.Key * t.Count(), zusammen = voll - offen > 0 && voll - offen < t.Count() ? offen : voll; offen = Math.Max(0, offen - zusammen); z.Add(new(T(t.Count() == 1 ? "karriere_leiten.einer" : zusammen == voll ? "karriere_leiten.je" : "karriere_leiten.je_rund", ("zahl", t.Count()), ("m", M(t.Key))), M(zusammen), "plus"));
+        }
         z.Add(new(T("karriere_fahrt.summe"), M(g.Summe)) { Art = "summe" }); foreach (var p in g.Posten.Where(p => p.Betrag > 0).OrderByDescending(p => p.Betrag)) z.Add(new(Postenname(f, p.Was), M(p.Betrag)));
         if (f.Leute.Count > 1 || f.Leiter == Ich) z.Add(Rechte(f)); if (NurLeiter(f).Length == 0) { k.Add(Zu("stiftung", T("karriere_leiten.stiftung"), Karriereseitennamen.Verein)); k.Add(Zu("verlag", T("karriere_leiten.verlag"), Karriereseitennamen.Buecher)); } return new Block("geld", T("karriere_leiten.geld"), "rechts", false, z, k.ToArray());
     }
