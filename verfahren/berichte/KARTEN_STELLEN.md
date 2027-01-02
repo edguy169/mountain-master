@@ -2223,3 +2223,97 @@ Die echten Zahlen stehen in `EICHEN_ECHTE_ZAHLEN_v2.md`, für Pakistan gibt es k
 - Rot und schon bekannt, für S4e: `Ein_kleineres_Ziel` und `Jeder_findet_nach_Koennen_Wissen_und_Charakter_andere_Linien`, beide am Eiger.
 - Rot und neu: `Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` (Everest). Sie ist mit der alten Karte vom Manaslu genauso rot, liegt also nicht an diesem Auftrag. Ein unbeliebtes Team darf dort an fremde Seile. Steht in der Brücke.
 - `Nach_fuenfzig_Jahren_ist_die_Welt_nicht_langsamer...` misst die Zeit und war rot, während daneben anderes lief. Allein laufend ist sie grün (11,5 Minuten).
+
+## 11. KARTEN-S 11, fünf Wünsche aus dem Eichen (02.01.2027)
+
+### Kurz gesagt
+- **Eisschlag:** Der Mindestwert aus der Recherche stand auf jedem Feld. Jetzt gilt er für einen Abbruch an der ganzen Stelle. Auf dem Normalweg fällt die Eisgefahr am Cho Oyu auf ein Fünfzehntel, am Kangchendzönga auf ein Sechstel, am Dhaulagiri und am Manaslu auf knapp die Hälfte und am Everest auf ein Drittel.
+- **Wechten** fallen nur noch so weit, wie ihr Schnee reicht. Auf den Wegen liegt man meist halb so oft oder noch seltener darunter.
+- **Steinbahnen sind nicht zu breit.** Der Fehler war derselbe wie beim Eis. Am Goûter standen drei Felder voll auf dem Mindestwert, daher die 19 Minuten.
+- **Felsgrate:** Auf 38 Karten aus dem alten Bauprogramm fehlte eine Regel, die alle anderen Karten haben. Am Hörnligrat sind jetzt 1.045 statt 413 m im Grad III.
+- **Schnee am Manaslu:** Im April und Mai fiel rund ein Viertel zu viel, weil die Menge aus nur vier gewürfelten Jahren eingestellt war. Das ist für alle Gegenden berichtigt. Die Zahl der schlechten Tage passt.
+
+Nichts ist nach der Zahl der Toten eingestellt.
+
+### 1. Eisschlag an belegten Stellen
+Der Mindestwert von 1,75 % je Tag ist genau die Häufigkeit, mit der nach Konzept ein Abbruch mit 3 Hektar Gletscher dahinter bricht (alle 2 Monate). Der größte davon ist 75 m breit. Ist die Stelle 1.000 m lang, trifft er jeden Punkt also nur bei einem von rund 13 Malen. So rechnet die Karte jetzt: Mindestwert mal 75 m durch die Länge der Stelle. Was das Gelände selbst ergibt, zählt weiter, wenn es mehr ist.
+
+| Normalweg | Getroffen je Weg hinauf, vorher | jetzt | Im Mittel je Tag, vorher | jetzt |
+|---|---|---|---|---|
+| Everest, Südsattel | 0,051 % | 0,017 % | 0,082 % | 0,025 % |
+| Dhaulagiri, Nordostgrat | 0,288 % | 0,131 % | 0,430 % | 0,200 % |
+| Cho Oyu | 0,230 % | 0,015 % | 0,250 % | 0,017 % |
+| Kangchendzönga, Yalung | 0,742 % | 0,123 % | 0,522 % | 0,145 % |
+| Manaslu | 0,099 % | 0,044 % | 0,134 % | 0,056 % |
+| K2, Abruzzi | 0,151 % | 0,122 % | 0,183 % | 0,133 % |
+| Annapurna, Franzosenweg | 0,152 % | 0,133 % | 0,232 % | 0,188 % |
+| Broad Peak | 0,073 % | 0,073 % | 0,094 % | 0,094 % |
+
+Die Gehzeit ist überschlagen, mit denselben Zeiten vorher und nachher. Betroffen sind 124 Karten und 17.289 Felder. Alle übrigen Felder haben beim Eis genau denselben Wert wie vorher. Am Dhaulagiri kommt das meiste jetzt aus dem Gelände.
+
+### 2. Wechten
+Ein mittlerer Abbruch ist 10 m breit und hat rund 40 m³, ein großer 25 m und rund 300 m³ (ANNAHME). Mit derselben Formel wie beim Eis bleibt der mittlere liegen, wo die gerade Linie zum Grat flacher als 43 Grad wird, der große bei 39 Grad. Bisher liefen beide bis zu 700 m weit ins Flache.
+
+Alle Karten mit Wechten sind neu gerechnet, mit demselben Wind wie beim Bau. Zur Probe habe ich die alte Reichweite nachgerechnet: Am Mount Rainier und Mount Cook kommt dabei fast genau der alte Kartenwert heraus. Am Rainier sinkt die Summe der mittleren auf 16 % und der großen auf 26 %, am Everest auf 54 und 64 %. Wo Wechten am Grat hängen und wie groß sie sind, ist gleich geblieben.
+
+### 3. Steinbahnen
+Nachgerechnet am Goûter, am Eiger, am Broad Peak und am Matterhorn, einmal fein und einmal auf 25 m, so wie das Konzept geeicht ist:
+
+| Mittel entlang des Wegs, % je Stunde | Fein | Auf 25 m | Karte vorher |
+|---|---|---|---|
+| Eiger-Nordwand | 0,178 | 0,183 | 0,234 |
+| Broad Peak, Normalweg | 0,025 | 0,025 | 0,029 |
+
+Die Bahnen verteilen die Steine also richtig. Zu viel war nur der Mindestwert auf jedem Feld. Er gilt jetzt für eine Bahn von 25 m, für diese Breite ist die Tabelle im Konzept gemacht.
+
+| Weg | Steine je Weg hinauf (% je Stunde mal Stunden), vorher | jetzt |
+|---|---|---|
+| Mont Blanc, Goûter | 0,111 | 0,068 |
+| Mount Rainier, Disappointment Cleaver | 0,165 | 0,044 |
+| Eiger-Nordwand | 2,78 | 2,37 |
+| Broad Peak | 0,99 | 0,62 |
+| K2, Abruzzi | 1,00 | 0,38 |
+
+Für S4e: Mit dem Wert aus dem Konzept (0,01) ergibt das am Goûter überschlagen rund 0,05 Tote von 100 hinauf und hinunter. Das liegt in der Nähe der echten Zahl. Die Nordwand wird damit aber deutlich gefährlicher als mit 0,002.
+
+### 4. Felsgrate
+**Ursache:** Die Recherche nennt für lange Abschnitte einen Wert, am Hörnligrat meist II, obwohl Stellen mit III darin liegen. Das heutige Bauprogramm gibt steilen Feldern in so einem Abschnitt deshalb den Wert ihrer Steilheit, höchstens den Grad der Route. Die 38 Karten, die vor dem 24.12. mit dem alten Programm gebaut wurden, hatten das nicht. Dort gilt es jetzt auch. Geändert sind 32 davon, rund 3.700 Felder.
+
+| Grat | Strecke ab Wert 3, vorher | jetzt | Ganzer Weg |
+|---|---|---|---|
+| Matterhorn, Hörnligrat | 413 m | 1.045 m | 2.590 m |
+| Matterhorn, Liongrat | 786 m | 1.303 m | |
+| Matterhorn, Zmuttgrat | 1.830 m | 2.174 m | 3.542 m |
+| Weisshorn, Ostgrat | 260 m | 581 m | 4.942 m, mit Gletscher |
+| Dent Blanche, Südgrat | 504 m | 584 m | 2.854 m |
+| Eiger, Mittellegi | 2.112 m | 2.112 m, davon jetzt 950 m mehr mit Wert 4 statt 3 | 2.164 m |
+
+Auch am Everest, Cho Oyu, Kangchendzönga, in den Ecrins, der Bernina und am Ortler sind einzelne Stellen schwerer. Keine Route ist schwerer als ihr Grad.
+
+### 5. Schnee am Manaslu
+Die Menge je Monat kommt aus Wetterdaten. Der Faktor dafür war aus nur vier gewürfelten Jahren bestimmt. In einem Monat fallen aber oft nur zwei oder drei große Schneefälle, deshalb lag er je nach Monat bis zu 40 % daneben, im April im ganzen westlichen Zentralhimalaya zu hoch. Jetzt sind es 150 Jahre, für alle 178 Gegenden.
+
+| Manaslu, April und Mai | vorher | jetzt |
+|---|---|---|
+| Spiel auf 4.500 m, April und Mai | 241 und 299 cm | 195 und 245 cm |
+| Wetterdaten dafür | 178 und 240 cm | 178 und 240 cm |
+| 5.000 m, je Monat | 211 cm | 172 cm |
+| 6.500 m, je Monat | 130 cm | 106 cm |
+| 5.000 m, Tage ab 30 cm im Monat | 2,2 | 1,5 |
+| 6.500 m, Tage ab 30 cm im Monat | 0,8 | 0,5 |
+
+- **Zahl der schlechten Tage:** 47 % der Tage sind schlecht oder stürmisch, an einem Drittel fällt Schnee, also an rund zehn Tagen im Monat. Dieselbe Großwetterlage gilt für Annapurna und Dhaulagiri. Daran ist nichts auffällig.
+- **Was unsicher bleibt:** Die Wetterdaten geben dem Manaslu von Januar bis April rund doppelt so viel wie der Annapurna. Die gröberen Satellitendaten im Projekt zeigen das nicht. Eine Messung gibt es nicht.
+
+### So entschieden
+1. **Auch einfache Stellen (0,35 %) gelten je Stelle**, nicht nur die markanten. Sonst wäre eine markante Stelle harmloser als eine einfache. Das trifft vor allem den Khumbu-Eisbruch. Dort rechnet das Gelände allein 0,025 % je Tag im Mittel über den Weg. Findet S4e das zu wenig, ist mein Vorschlag, nicht den Mindestwert anzuheben, sondern die Abbrüche der Westschulter einzutragen wie am Flaschenhals.
+2. Bei den Felsgraten gilt genau die Regel der anderen Karten, keine neue.
+3. Die Menge am Manaslu bleibt bei den Wetterdaten.
+
+### Später nachsehen
+- Schnee am Manaslu von Januar bis April, ob es dort wirklich doppelt so viel ist wie an der Annapurna.
+- Rauminhalt eines Wechtenbruchs.
+- Im Konzept gilt der Fels am Goûter als sehr brüchig, auf der Karte ist er brüchig.
+
+### Prüfungen
+@@PRUEF@@

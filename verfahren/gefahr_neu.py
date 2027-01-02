@@ -125,7 +125,7 @@ def wechten10(d,kopf,F,K):
     for r0 in range(0,h,ST):
         r1=min(r0+ST,h);a0,a1=max(r0-RD,0),min(r1+RD,h);zt=z[a0:a1];gy,gx=np.gradient(zt,Z);s=np.degrees(np.arctan(np.hypot(gx,gy)));q=wind.wechten(zt,e[a0:a1]|((zt>sg)&(s<55)),Z,la,lo,hoehe=hw);st[r0:r1]=q['stufe'][r0-a0:r1-a0];na[r0:r1]=q['nach'][r0-a0:r1-a0]
     return st,na,z,Z
-def fels_neu(d,F):
+def fels_neu(d,F,nur_pruefen=False):
     """Ein steiles Feld in einem leichten Abschnitt ist mindestens so schwer wie seine Steilheit (ab 60 Grad 3, ab 66 Grad 4, ab 75 Grad 5), höchstens so schwer wie die leichteste Route, die darüber führt.
     Dieselbe Regel wie in programm/bau.py (bod). Karten aus dem alten Programm kannten sie nicht, dort bekam jedes Feld nur den Wert des Abschnitts, am Hörnligrat also fast überall 2 (KARTEN-S 11)"""
     sys.path.insert(0,P_)
@@ -143,6 +143,8 @@ def fels_neu(d,F):
         if (firn and e0>ae) or w0<=af:na,ne=af,min(bod,e0)
         else:na,ne=min(bod,w0),ae
         if max(na,ne)<=max(af,ae):continue
+        if nur_pruefen:
+            g_+=max(af,ae)<min(bod,e0 if firn and e0 else w0);continue      # was im ersten Durchgang im Eis schwerer wurde, bleibt dort
         g_+=1;b=int(N['baustein'][f]);N['fels'][f]=na;N['eis'][f]=ne
         if na==0:
             if b not in range(1,10):b=6 if st>=50 else 4
@@ -160,7 +162,7 @@ def fels_neu(d,F):
             if b==10 and (na>=4 or st>75):b=16
             N['griffe'][f]=1+min(range(5),key=lambda q:abs(int(np.clip(GR(st)+(-2,-1,0,1,2)[q],1,8))-na)+.01*abs(q+1-3))
         N['baustein'][f]=b
-    return N if g_ else {},g_
+    return N if g_ and not nur_pruefen else {},g_
 def rechne(d,K=None,probe=False,schreiben=True,nochmal=False):
     K=K or {};kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));fj=json.load(open(os.path.join(d,'felder.json'),encoding='utf8'));roh=bytearray(packung.felder_roh(d));n=fj['n'];stand=kopf.get('gefahr_stand')
     fest=bytes(roh);F={c['name']:np.frombuffer(fest,'<'+c['typ'],n,c['von']) for c in fj['spalten']}
@@ -243,10 +245,19 @@ if __name__=='__main__':
     elif was=='richtung':
         for d in karten(sys.argv[2:]):nur_richtung(d)
     elif was=='pruefe':
-        fehler=leer=0;K_=karten(sys.argv[2:])
+        fehler=leer=0;K_=karten(sys.argv[2:]);KO_=konfigs()
         for d in K_:
-            kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));F=packung.felder(d);f=[]
-            if not ((F['law_hang']>0).any() or F['gletscher'].any()):leer+=1;continue
+            kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));F=packung.felder(d);f=[];n=len(F['x'])
+            # KARTEN-S 11: der Mindestwert steht drin, aber auf einer langen Stelle nicht mehr voll auf jedem Feld, und steile Felder auf alten Karten haben ihren Grad
+            for was,sp in (('eis','serac'),('stein','stein')):
+                b=belegt(kopf['ordner'],n,was)
+                if (F[sp]<b*.999).any():f.append('Mindestwert fehlt (%s)'%was)
+            if (b>0).sum()>20 and (F['stein'][b>0]>=STEIN_STUFE[1]*1.0499).mean()>.9:f.append('Steine: voller Wert auf jedem Feld')
+            if GRAD_ALT(KO_.get(kopf['ordner'],{})) and fels_neu(d,F,True)[1]:f.append('steile Felder zu leicht')
+            if not ((F['law_hang']>0).any() or F['gletscher'].any()):
+                leer+=1;fehler+=len(f)
+                if f:print(os.path.basename(d.rstrip('/')),', '.join(f))
+                continue
             if kopf.get('lawine_breit_m')!=GF.BREIT_M or kopf.get('gefahr_stand')!=GF.GEFAHR_STAND:f.append('alte Breite')
             if len(F['x'])!=kopf['felder']:f.append('Zahl der Felder')
             if not np.isfinite(F['serac']).all() or F['serac'].min()<0:f.append('Eisschlag ungültig')
