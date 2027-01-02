@@ -100,9 +100,9 @@ public static class ZuhauseTests
         { var (k, ich, sie, _) = Zweisam(); k.Sag("beziehungen/zu_wenig_leben", 2, sie, 2, A); Ist.Gleich(65.0, Mag(k, sie, ich), "abwinken kostet fünf je Stufe"); }
         { var (k, ich, sie, mann) = Zweisam(); k.Sag("beziehungen/zu_wenig_leben", 1, sie, 2, A); Ist.Gleich(65.0, Mag(k, sie, ich), "ohne Fahrt gibt es nichts durchzuhalten"); }
         { var (k, ich, sie, mann) = Zweisam(); Plane(k, ich, new[] { ich, mann }, Beziehungsprobe.Eiger, 20, 4, Fahrtart.Tour); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); k.Setze(sie, ich, 70, 75); k.Sag("beziehungen/zu_wenig_leben", 1, sie, 2, A); Ist.Gleich(75.0, Mag(k, sie, ich), "bis zur Heimkehr hält sie still"); Ist.Gleich(2, Z<int>(k, "Durchhalten"), "vergessen hat sie es nicht"); }
-        // Hat sich bis zur Heimkehr nichts geändert, ist das Wort gebrochen. Das kostet genau so viel wie jedes andere gebrochene Wort
+        // Ohne Wunsch nach etwas Eigenem, sonst zählt das Gesparte mit (K C29). Hat sich bis zur Heimkehr nichts geändert, ist das Wort gebrochen. Das kostet genau so viel wie jedes andere gebrochene Wort
         {
-            (double Traut, double Mag) Nach(bool leer) { var (k, ich, sie, _) = Zweisam("NERVOUS", "RESPONSIBLE"); k.Verteiler.Schritt(() => k.Geld.SetzeLebensart(ich, Lebensart.Sparsam)); k.Bis("nie", 32); k.Setze(sie, ich, 90, 75); if (leer) { Innen.Setze(Z(k), "Durchhalten", 2); Stelle(k, "DurchgehaltenVorbei"); Ist.Wahr(Steht(k, "nichts_geaendert"), "es hat sich nichts geändert"); } else Stelle(k, "HaeltWort", ich, sie, false); return (Traut(k, sie, ich), Mag(k, sie, ich)); }
+            (double Traut, double Mag) Nach(bool leer) { var (k, ich, sie, _) = Zweisam("NERVOUS", "RESPONSIBLE"); k.Verteiler.Schritt(() => k.Geld.SetzeLebensart(ich, Lebensart.Sparsam)); k.Bis("nie", 32); k.Setze(sie, ich, 90, 75); if (leer) { Innen.Setze(Z(k), "Kaufwunsch", 0); Innen.Setze(Z(k), "Durchhalten", 2); Stelle(k, "DurchgehaltenVorbei"); Ist.Wahr(Steht(k, "nichts_geaendert"), "es hat sich nichts geändert"); } else Stelle(k, "HaeltWort", ich, sie, false); return (Traut(k, sie, ich), Mag(k, sie, ich)); }
             var leer = Nach(true); Ist.Gleich(Nach(false), leer, "wie jedes gebrochene Wort"); Ist.Wahr(leer.Traut < 90, $"das Vertrauen sinkt, {leer.Traut}");
         }
     }

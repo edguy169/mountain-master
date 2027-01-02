@@ -73,7 +73,7 @@ public partial class Seitenthema
         // Öffentlich: steht in der Zeitung oder im Buchladen
         Auf<Geehrt>(m => Trage(m.Wer, new(K.Heute, Momentart.Ehrung, 0, 0, m.Ehrung))); Auf<BuchErschienen>(m => Trage(m.Wer, new(K.Heute, m.Kennung.StartsWith("film", StringComparison.Ordinal) ? Momentart.Film : Momentart.Buch)));
         Auf<KarriereGeaendert>(m => Trage(m.Wer, new(K.Heute, m.Neu switch { Karrierestand.Aktiv => Momentart.Comeback, Karrierestand.Halbrente => Momentart.Halbrente, _ => Momentart.Aufgehoert })));
-        Auf<Gestorben>(m => Trage(m.Wer, new(K.Heute, Momentart.Tod, (int)m.Art, (int)m.Ursache, m.Ziel)));
+        Auf<Gestorben>(m => Trage(m.Wer, new(K.Bestand[m.Wer].Todestag ?? K.Heute, Momentart.Tod, (int)m.Art, (int)m.Ursache, m.Ziel)));
     }
 
     private void Beide(int a, int b, Momentart art) { Privat(a, new(K.Heute, art, b)); if (b != 0) Privat(b, new(K.Heute, art, a)); }

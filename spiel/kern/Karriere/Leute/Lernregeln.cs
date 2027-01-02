@@ -28,7 +28,7 @@ public sealed partial class Leuteregeln
     public double SchlaganfallTot { get; private set; } public double LagerhoeheMal { get; private set; } public double TrauertAb { get; private set; } public double EngAb { get; private set; }
     private Tabelle _sterben = null!; private double _frauenMal, _infarktMal, _schlagMal, _aelterJe, _aelterHoechstens;
     /// <summary>Trauer, die im Monat vergeht, nach Charakter, und was eine Tour dazu tut (P54).</summary>
-    public double TrauerMonat { get; private set; } public double TrauerVerschlossen { get; private set; } public double TrauerGesellig { get; private set; } public double TrauerEhrgeizig { get; private set; } public double TrauerNachTour { get; private set; } public double TrauerHoechstens { get; private set; }
+    public double TrauerMonat { get; private set; } public double TrauerVerschlossen { get; private set; } public double TrauerGesellig { get; private set; } public double TrauerEhrgeizig { get; private set; } public double TrauerNachTour { get; private set; } public double TrauerNachProjekt { get; private set; } public double TrauerHoechstens { get; private set; }
 
     private void LiesLernen(Karriereregeln r)
     {
@@ -64,7 +64,7 @@ public sealed partial class Leuteregeln
         _sterben = new Tabelle(s.GetProperty("chance_im_jahr"));
         (_frauenMal, _infarktMal, _schlagMal, _aelterJe, _aelterHoechstens) = (Z(s, "frauen_mal"), Z(s.GetProperty("vorerkrankung_mal"), "Herzinfarkt"), Z(s.GetProperty("vorerkrankung_mal"), "Schlaganfall"), Z(s, "dauerschaden_macht_aelter_jahre"), Z(s, "dauerschaden_hoechstens_jahre"));
         var t = r.Daten["verfassung"].GetProperty("trauer");
-        (TrauerHoechstens, TrauerMonat, TrauerVerschlossen, TrauerGesellig, TrauerEhrgeizig, TrauerNachTour) = (Z(t, "hoechstens"), Z(t, "im_monat"), Z(t, "verschlossen_in_ruhe"), Z(t, "gesellig_mit_freund"), Z(t, "ehrgeizig_oder_abenteuerlustig"), Z(t, "nach_tour"));
+        (TrauerHoechstens, TrauerMonat, TrauerVerschlossen, TrauerGesellig, TrauerEhrgeizig, TrauerNachTour) = (Z(t, "hoechstens"), Z(t, "im_monat"), Z(t, "verschlossen_in_ruhe"), Z(t, "gesellig_mit_freund"), Z(t, "ehrgeizig_oder_abenteuerlustig"), Z(t, "nach_tour")); TrauerNachProjekt = Z(t, "nach_grossem_projekt");
     }
 
     // ---- Lernen ------------------------------------------------------------------------------------------------------------------------------------

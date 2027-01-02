@@ -80,6 +80,7 @@ public sealed class Abenteuerkarte
         if (r.TryGetProperty("erste", out var e) && e.ValueKind == JsonValueKind.Object) Erster = new(e.GetProperty("jahr").GetInt32(), e.GetProperty("wer").GetString()!); ErsterVermerk = T(r, "erste_vermerk"); if (r.TryGetProperty("anreise", out var an) && an.ValueKind == JsonValueKind.Object) AnreiseAb = J(an, "ab_jahr");
         Rekorde = r.GetProperty("rekorde").EnumerateArray().Select(x => (x.GetProperty("art").GetString()!, J(x, "jahr"), T(x, "wer") ?? "")).ToArray();
         var ra = k.GetProperty("raster"); Aufloesung = ra.GetProperty("res").GetDouble(); Nx = ra.GetProperty("nx").GetInt32(); Ny = ra.GetProperty("ny").GetInt32(); Bodenarten = k.GetProperty("verzeichnis").GetProperty("boden").EnumerateArray().Select(x => x.GetString()!).ToArray();
+        if (mma.Length == 0) { _mma = mma; return; }       // nur der Weg, ohne Gelände: So rechnet die Karriere, auch wenn die Karte nicht auf dem Rechner liegt (F31)
         if (mma.Length < 8 || !mma.AsSpan(0, 4).SequenceEqual("MMA2"u8)) throw new InvalidDataException("MMA2"); int kopf = (int)BitConverter.ToUInt32(mma, 4); using var d = JsonDocument.Parse(mma.AsMemory(8, kopf)); var m = d.RootElement; _mma = mma; _anfang = 8 + kopf; _kachel = m.GetProperty("kachel").GetInt32(); _z0 = m.GetProperty("z0").GetDouble(); _schritt = m.GetProperty("zschritt").GetDouble();
         foreach (var x in m.GetProperty("kacheln").EnumerateArray()) { var t = (x[2].GetInt32(), x[3].GetInt32()); if (t.Item1 < 0 || t.Item2 < 0 || _anfang + (long)t.Item1 + t.Item2 > mma.Length) throw new InvalidDataException("kacheln"); _kacheln[(x[0].GetInt32(), x[1].GetInt32())] = t; }
     }
@@ -91,6 +92,13 @@ public sealed class Abenteuerkarte
     {
         using var k = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, "karte.json"))); using var r = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("route").GetString()!))); string ziel = k.RootElement.GetProperty("ziel").GetString()!;
         return new(Path.GetFileName(Path.TrimEndingDirectorySeparator(pfad)), k.RootElement, r.RootElement, Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("gelaende").GetProperty("datei").GetString()!)), regeln.Angabe(ziel).EndeKm);
+    }
+
+    /// <summary>Nur der Weg, ohne Gelände zum Ansehen (daten/etappen/abenteuer, gebaut von verfahren/abenteuer_wege.py). Rechnen kann man damit genauso.</summary>
+    public static Abenteuerkarte LadeWeg(string datei, Abenteuerregeln regeln)
+    {
+        using var s = new GZipStream(new MemoryStream(Dateizugriff.LiesAlles(datei)), CompressionMode.Decompress); using var d = JsonDocument.Parse(s); var k = d.RootElement.GetProperty("karte");
+        return new(k.GetProperty("ordner").GetString()!, k, d.RootElement.GetProperty("route"), Array.Empty<byte>(), regeln.Angabe(k.GetProperty("ziel").GetString()!).EndeKm);
     }
 
     /// <summary>Kilometer und ab wann man hinkommt, ohne das Gelände zu lesen. Für die Liste, in der man wählt (S8.2).</summary>

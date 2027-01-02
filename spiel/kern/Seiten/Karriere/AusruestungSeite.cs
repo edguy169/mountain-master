@@ -33,7 +33,7 @@ public sealed class AusruestungSeite : Lebensseite
     {
         var braucht = K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art); var fehlt = Fehlt(f); var hab = K.Geld.Ausruestung(Ich).Concat(K.Geld.TeileBei(Ich, K.Expeditionen.Startort(f.Ziel))).ToArray(); var z = new List<Blattzeile>();
         foreach (string t in braucht) { bool da = !fehlt.Contains(t), kaputt = da && hab.Where(a => a.Teil == t).All(a => a.Zustand != Geraetezustand.Gut); z.Add(new(Teilname(t), da ? kaputt ? T("karriere_ausruestung.angeschlagen") : T("karriere_ausruestung.da") : T("karriere_ausruestung.fehlt"), da && !kaputt ? "ok" : "achtung")); }
-        var k = new List<Knopf>(); var wahl = Array.Empty<Wahlreihe>(); if (fehlt.Count > 0 && Daheim) { int m = K.Geld.Preis(Ich, fehlt, _billig); if (m > 0) { k.Add(Tut("alles", T("karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt, f.Ziel, _billig), K.Geld.Konto(Ich) <= 0 ? T("karriere_tour.kein_geld") : "", true));
+        var k = new List<Knopf>(); var wahl = Array.Empty<Wahlreihe>(); if (fehlt.Count > 0 && Daheim) { var zettel = K.Geld.Einkaufszettel(Ich, fehlt, f.Ziel, _billig); int m = zettel.Kauft.Count > 0 ? zettel.Summe : K.Geld.Preis(Ich, fehlt.Where(t => !K.Geld.Bestellt(Ich, t)).ToArray(), _billig); if (m > 0) { k.Add(Tut("alles", T(zettel.Kauft.Count > 0 && zettel.Offen.Count > 0 ? "karriere_tour.kaufen_teil" : "karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt, f.Ziel, _billig), zettel.Kauft.Count == 0 ? T("karriere_tour.zu_wenig") : "", true));
             // Neu oder so billig wie möglich (P141, WM-LÜCKEN F29). Vorgeschlagen ist das Neue
             wahl = new[] { new Wahlreihe("", new[] { Zeigt("neu", T("karriere_ausruestung.das_neueste"), () => _billig = false, !_billig), Zeigt("billig", T("karriere_ausruestung.das_billigste"), () => _billig = true, _billig) }) }; } }
         return new Block("reise", T("karriere_ausruestung.reise", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(f.Laeuft ? f.BergAb : f.Abreise))), "breit", true, z, k.ToArray()) { Wahl = wahl, Text = new[] { T(f.Laeuft ? "karriere_ausruestung.diese_reise" : "karriere_ausruestung.naechste_reise") } };
@@ -65,7 +65,7 @@ public sealed class AusruestungSeite : Lebensseite
 
     /// <summary>Was es dort zu kaufen gibt, wo man gerade ist.</summary>
     private IReadOnlyList<Marktangebot> Hier() => Daheim || Reise() is not { } f ? K.Geld.Markt(Ich) : K.Regeln.Berge[f.Ziel].Laender.SelectMany(l => K.Geld.Markt(Ich, l)).Distinct().ToArray();
-    private string Zuwenig(int m) => K.Geld.Konto(Ich) < m ? T("karriere_tour.kein_geld") : "";
+    private string Zuwenig(int m) => Geldgrund(Ich, m);
 
     /// <summary>Das gewählte Teil mit allem, was es dazu zu kaufen gibt.</summary>
     private Block Laden()

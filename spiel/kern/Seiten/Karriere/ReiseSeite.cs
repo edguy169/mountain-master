@@ -19,7 +19,7 @@ public sealed class ReiseSeite : Blattseite
     {
         if (Die is not { } f) { yield return new Block("da", T("karriere_reise.daheim"), "breit", true, Array.Empty<Blattzeile>(), new Knopf("nachhause", T("karriere_reise.nach_hause"), () => Karriereseitennamen.Zuhause, "", true)); yield break; }
         var linie = (K.Seiten as Seitenthema)?.Linien.GetValueOrDefault(f.Nr); var foto = Foto(f.Ziel, f.Route, linie); var leute = f.Leute.Where(w => w != K.Spieler && K.Bestand.Lebt(w)).ToArray();
-        var fahrt = new List<Blattzeile> { new(T("karriere_fahrt.wer"), leute.Length == 0 ? T("karriere_fahrt.allein") : Namen(leute)), new(T("karriere_tour.route"), linie is null ? Routenname(f.Ziel, f.Route) : Linienname(linie)) };
+        var fahrt = new List<Blattzeile> { new(T("karriere_fahrt.wer"), leute.Length == 0 ? T("karriere_fahrt.allein") : Namen(leute)) }; bool abenteuer = Karriereregeln.IstAbenteuer(f.Ziel); fahrt.Add(abenteuer ? new(T("karriere_tour.ziel"), Bergname(f.Ziel)) : new(T("karriere_tour.route"), linie is null ? Routenname(f.Ziel, f.Route) : Linienname(linie)));
         if (K.Zeit.Reisewege(f) is { Zurueck.Count: > 0 } weg) fahrt.Add(new(T("karriere_anreise.zurueck"), Reisewort(weg, f), "", Zu("anreise", T(weg.Gebucht ? "karriere_zuhause.ansehen" : "karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr)));
         if (S?.Karrieremarsch is { } m) { foreach (var b in Marschbloecke(f, m)) yield return b; yield break; }
         if (f.Stand != Fahrtstand.AmBerg)
@@ -29,9 +29,10 @@ public sealed class ReiseSeite : Blattseite
         }
         bool firma = K.Expeditionen.Firmenfahrt(f.Nr) && f.Leiter == K.Spieler; if (firma) fahrt[0] = (new(T("karriere_fahrt.firma"), T("karriere_fahrt.firma_satz"))); string nicht = S?.KarriereHindernis(f) ?? "karte"; bool da = S?.Karrierefahrt == f.Nr; double zuFuss = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; if (Math.Ceiling(zuFuss) >= 1 && !da) fahrt.Add(new(T("karriere_reise.fussweg"), Tage((int)Math.Ceiling(zuFuss))));
         var knoepfe = nicht.Length > 0 ? new[] { new Knopf("laufen_lassen", T("karriere_reise.laufen_lassen"), () => S?.KarriereZumBerg(), "", true) }
+            : abenteuer ? new[] { new Knopf(da ? "packen" : "zum_berg", T("karriere_reise.packen"), () => da ? Seitennamen.Proviant : S?.KarriereZumBerg(), "", true) }
             : !da ? new[] { new Knopf("zum_berg", T(f.Art == Fahrtart.Expedition && !firma && Math.Ceiling(zuFuss) >= 1 ? "karriere_reise.losmarschieren" : "karriere_reise.zum_berg"), () => S?.KarriereZumBerg(), "", true) }.Concat(firma ? new[] { new Knopf("ohne_mich", T("karriere_reise.ohne_mich"), () => S?.KarriereLaufenLassen()) } : Array.Empty<Knopf>()).ToArray()
             : new[] { new Knopf("packen", T("karriere_reise.packen"), () => Seitennamen.Packliste, "", true), new Knopf("route", T("karriere_reise.route"), () => Kern.Ansicht.Beginne(Kern.Werte.GeplanteRoute), f.Leiter == K.Spieler ? "" : T("karriere_fahrt.nur_leiter", ("name", NameVon(f.Leiter)))) };
-        yield return new Block("da", T(da ? "karriere_reise.am_fuss" : "karriere_reise.angekommen"), "links", false, fahrt, knoepfe) { Text = nicht.Length > 0 ? new[] { T("karriere_reise.nicht_" + nicht) } : Array.Empty<string>() };
+        fahrt.AddRange(NochVerletzt(K.Heute)); yield return new Block("da", T(da && !abenteuer ? "karriere_reise.am_fuss" : "karriere_reise.angekommen"), "links", false, fahrt, knoepfe) { Text = nicht.Length > 0 ? new[] { T("karriere_reise.nicht_" + nicht) } : Array.Empty<string>() };
         yield return new Block("bild", "", "rechts", true, Array.Empty<Blattzeile>()) { Foto = foto };
     }
 

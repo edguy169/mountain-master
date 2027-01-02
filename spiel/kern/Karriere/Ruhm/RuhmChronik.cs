@@ -118,7 +118,7 @@ public sealed partial class Ruhmthema
 
     // ---- Fragen ----------------------------------------------------------------------------------------------------------------------------------------
 
-    public bool SchonGeschafft(string ziel, string route = "") => route.Length == 0 ? AmBerg(ziel).Begangen > 0 : RouteBekannt(ziel, route);
+    public bool SchonGeschafft(string ziel, string route = "") => Karriereregeln.IstAbenteuer(ziel) && K.Kern.Abenteuerregeln.Gibt(ziel) ? K.Kern.Abenteuerbuch.Von(ziel).Begangen > 0 : route.Length == 0 ? AmBerg(ziel).Begangen > 0 : RouteBekannt(ziel, route);
     public IReadOnlyList<Chronikeintrag> ChronikAm(string ziel) => Geschichte(ziel).Concat((_chronikAm.GetValueOrDefault(ziel) ?? Keine).Select(i => _chronik[i]).OrderBy(e => e.Tag)).ToArray();
     public IReadOnlyList<Chronikeintrag> ChronikVon(int wer) => GeschichteVon(wer).Concat((_chronikVon.GetValueOrDefault(wer) ?? Keine).Select(i => _chronik[i]).OrderBy(e => e.Tag)).ToArray();
 

@@ -9,7 +9,9 @@ namespace MountainMaster.Kern;
 public static class Bergartikel
 {
     private const RegexOptions O = RegexOptions.CultureInvariant;
-    private static readonly Regex Keiner = new(@"^(The|La|Le|Les|L'|L’|El|Il|Lo|Los|Las|Ski|Solo|Unsupported|Full) ?\S|\b(Crossing|Traverse|Expedition|Recreation|objectives|area|Rim)\b|[,.]", O);
+    private static readonly Regex Keiner = new(@"^(The|La|Le|Les|L'|L’|El|Il|Lo|Los|Las|Ski|Solo|Unsupported|Full) ?\S|\b(Crossing|Traverse|Expedition|Recreation|objectives|area|Rim)\b|[,.]|^(Grönland|Südgeorgien|Alaska|New Zealand's)\b", O);
+    /// <summary>Die Orte der Abenteuer ohne Klettern: die Gobi, aber der Südpol.</summary>
+    private static readonly Regex Abenteuerin = new(@"^(Sahara|Ténéré|Gobi|Taklamakan|Wüste Thar|Antarktis|Südinsel)\b", O), Abenteuereis = new(@"^(Südliches|Nördliches) Inlandeis", O), AbenteuerEnglisch = new(@"^(Ténéré|Gobi|Taklamakan|Thar Desert|South Pole|North Pole|Jostedalsbreen|(Southern|Northern) Patagonian Icefield)$", O);
     private static readonly Regex Englisch = new(@"^(Aiguilles?|Dent|Grand|Grandes?|Petite?s?|Barre|Dômes?|Pique|Pointe|Pigne|Rocher|Tre Cime|Cinque Torri|Campanile|Crozzon|Crast'|Cimon|Cuerno|Mallos|Tofana|Tour|Old Man|Pic du|Pic Luigi|Torre (Trieste|Central|Sur|Norte))\b"
         + @"|(?i:horn|spitzen?|wand|wände|kogel|kofel|kopf|stock|stöcke|stuhl|stein|hütl|nadeln?|fluh|mies|glockner|venediger|priel|kugel|bank|kirchl|feiler|wanner|kalter|könig|gall|türme|turm|turms|Höhe|höhe|zinnen?|Halt|Flue|Spitze|Turm|Mandl|Dachstein|Möseler)$"
         + @"|^(Eiger|Jungfrau|Mönch|Ortler|Dom|Liskamm|Alphubel|Watzmann|Olperer|Similaun|Nordend|Trugberg|Marmolada|Maladeta|Totem Pole|Nameless Tower|Muztagh Tower|Great Trango Tower|Leaning Tower|Lotus Flower Tower|Stawamus Chief|Marble Wall|Painted Wall|Escalès Wall|Vajolet Towers|Early Winters Spires|Serra Peaks|Scott Island towers|Meteora Towers|Moose's Tooth|Giant's Castle)$", O);
@@ -21,9 +23,9 @@ public static class Bergartikel
     /// <param name="wie">the auf Englisch. Auf Deutsch der Fall (der, den, dem) oder das Wort davor (zu, bei, an, von).</param>
     public static string Mit(string name, string wie)
     {
-        int ende = name.IndexOfAny(new[] { '(', '/' }); string kern = (ende > 0 ? name[..ende] : name).Trim(); bool ohne = kern.Length == 0 || Keiner.IsMatch(kern); if (wie == "the") return !ohne && Englisch.IsMatch(kern) ? "the " + name : name;
+        int ende = name.IndexOfAny(new[] { '(', '/' }); string kern = (ende > 0 ? name[..ende] : name).Trim(); bool ohne = kern.Length == 0 || Keiner.IsMatch(kern); if (wie == "the") return !ohne && (Englisch.IsMatch(kern) || AbenteuerEnglisch.IsMatch(kern)) ? "the " + name : name;
         string davor = wie is "der" or "den" or "dem" ? "" : wie; if (ohne) return davor.Length > 0 ? davor + " " + name : name;
-        bool viele = Mehrere.IsMatch(kern), frau = !viele && Weiblich.IsMatch(kern), ding = !viele && !frau && Saechlich.IsMatch(kern); char fall = wie == "der" ? 'n' : wie == "den" ? 'a' : 'd';
+        bool viele = Mehrere.IsMatch(kern), frau = !viele && (Weiblich.IsMatch(kern) || Abenteuerin.IsMatch(kern)), ding = !viele && !frau && (Saechlich.IsMatch(kern) || Abenteuereis.IsMatch(kern)); char fall = wie == "der" ? 'n' : wie == "den" ? 'a' : 'd';
         // „Großer Priel“ heißt im Satz „der Große Priel“ oder „am Großen Priel“
         name = Eigenschaft.Replace(name, m => m.Groups[1].Value + (fall == 'd' || viele || fall == 'a' && !frau && !ding ? "en " : "e "), 1);
         string artikel = viele ? fall == 'd' ? "den" : "die" : frau ? fall == 'd' ? "der" : "die" : ding ? fall == 'd' ? "dem" : "das" : fall == 'n' ? "der" : fall == 'a' ? "den" : "dem";

@@ -36,11 +36,14 @@ public sealed class Erzaehlregeln
     /// <summary>Die neue Schätzung: übrig bleibt, was zu beiden passt. Vom Hörensagen wird sie nie enger als eine ziemlich sichere Meinung.</summary>
     /// <param name="eigene">null heißt, er weiß noch gar nichts.</param>
     public (double Von, double Bis) Neu((double Von, double Bis)? eigene, (double Von, double Bis) seine, double vertrauen)
+        => eigene is not { } e ? seine : Passt(e, seine, vertrauen >= _glaubt, _engste);
+
+    /// <summary>Passt nichts zusammen, gilt seine nur, wenn man ihm glaubt. Enger als <paramref name="engste"/> wird es nie.</summary>
+    internal static (double Von, double Bis) Passt((double Von, double Bis) e, (double Von, double Bis) seine, bool glaubt, double engste)
     {
-        if (eigene is not { } e) return seine;
         double a = Math.Max(e.Von, seine.Von), b = Math.Min(e.Bis, seine.Bis);
-        if (a > b) return vertrauen >= _glaubt ? seine : e;
-        if (b - a < _engste) { double m = (a + b) / 2; a = m - _engste / 2; b = m + _engste / 2; }
+        if (a > b) return glaubt ? seine : e;
+        if (b - a < engste) { double m = (a + b) / 2; a = m - engste / 2; b = m + engste / 2; }
         return (a, b);
     }
 
@@ -53,10 +56,10 @@ public sealed class Erzaehlregeln
 
     /// <summary>Er erzählt, und der andere trägt es in seine eigene Karte ein, alles eine Stufe ungenauer (P168). Vom Rest nennt er nur Felder, die ihm lebensgefährlich vorkommen.</summary>
     /// <param name="toedlich">Hält der Erzähler dieses Feld für lebensgefährlich?</param>
-    public static void Weitererzaehlen(EigeneKarte wem, EigeneKarte wer, Erzaehlt wieViel, Func<int, bool> toedlich)
+    public static void Weitererzaehlen(EigeneKarte wem, EigeneKarte wer, Erzaehlt wieViel, Func<int, bool> toedlich, double? vertrauen = null)
     {
         if (wieViel == Erzaehlt.Nichts) return;
-        if (wieViel == Erzaehlt.Alles) { wem.ErzaehltVon(wer); return; }
+        if (wieViel == Erzaehlt.Alles) { wem.ErzaehltVon(wer, vertrauen: vertrauen); return; }
         for (int f = 0; f < wer.Berg.N; f++) if ((int)wer.Gefahr(f) > 1 && toedlich(f)) wem.Lerne(new[] { f }, 0, (int)wer.Gefahr(f) - 1, false);
     }
 }

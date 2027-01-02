@@ -499,13 +499,14 @@ public sealed class Tourwertung
     // ---- Eintragen und Planen ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Trägt ein, was auf dieser Tour gelang. Je Leistung einmal, auch wenn mehrere dabei waren.</summary>
-    public void Merke(Tourverlauf v)
+    public void Merke(Tourverlauf v, ISet<string>? schon = null)
     {
         var alle = v.Teilnehmer.Where(t => t.Rolle != Tourrolle.Traeger).SelectMany(t => Leistungen(v, t.Kletterer)).ToArray();
         foreach (var x in alle.GroupBy(x => string.Join("|", x.Leistung.Gipfel.Select(g => g.Ort + ":" + g.Weg))).Select(g => (Beste: g.MaxBy(y => y.Leistung.Wert(_r))!, Menschen: g.SelectMany(y => y.Wo).SelectMany(w => w.Leute).Distinct().Count())))
         {
-            Buch.Merke(x.Beste.Leistung, x.Beste.Winter, x.Beste.OhneFlasche, x.Menschen);
-            if (x.Beste.Gerade is var (wand, gipfel)) Buch.MerkeGerade(wand, gipfel);
+            string schluessel = $"{v.Beginn.DayNumber}|{v.BeginnUhr:F2}|{(v.Teilnehmer.Count > 0 ? v.Teilnehmer[0].Kletterer : -1)}|{string.Join("|", x.Beste.Leistung.Gipfel.Select(g => g.Ort + ":" + g.Weg))}";
+            if (schon is not null && !schon.Add(schluessel)) continue;
+            Buch.Merke(x.Beste.Leistung, x.Beste.Winter, x.Beste.OhneFlasche, x.Menschen, x.Beste.Gerade, schluessel);
         }
     }
 

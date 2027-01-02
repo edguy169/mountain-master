@@ -405,6 +405,8 @@ public sealed partial class Bergtour
             for (int k = 0; k < mit.Length; k++) ms[k] = ms[k].Append(Allein(g, b.Leute[mit[k]])).ToArray();
             e = Einige();
         }
+        // Kehren sie nur um, weil einer krank ist, geht in einer geführten Gruppe nur er hinunter (FIX-16)
+        if (!g.Abwaerts && e.Plan < b.Wahlen.Count && b.Wahlen[e.Plan].Was == Was.Umkehren && SchicktKrankeHinunter(g, b.Leute)) return;
         if (sp is { } selbst && FragtNach(g, b, e, mit, ps, ms, gr, selbst, fuehrer, wissen)) return;
         for (int k = 0; k < mit.Length; k++)
         {
@@ -433,7 +435,7 @@ public sealed partial class Bergtour
         {
             case Entscheidung.Trennung.AlleKehrenUm: WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[plan >= 0 && plan < b.Wahlen.Count ? plan : 0].Was == Was.Umkehren; Fuehre(g, b, b.Wahlen.FindIndex(x => x.Was == Was.Umkehren) is var u and >= 0 ? u : plan, "weigerung"); break;
             case Entscheidung.Trennung.Teilen:
-                Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer }); Melde(g, "berg.treffpunkt");
+                Melde(g, "berg.treffpunkt"); Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer });
                 var runter = Spalte(g, zurueck.Select(k => b.Leute[mit[k]]).Concat(b.Leute.Where((_, i) => !mit.Contains(i))).ToArray());
                 if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter, Umkehrwort(b, ps[zurueck[0]], ms[zurueck[0]], ps)); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
             default: Fuehre(g, b, spieler is null ? Eilig(b, plan, ps, ms, gr) : plan); break;
@@ -477,7 +479,7 @@ public sealed partial class Bergtour
     {
         var (g, b) = (u.G, u.B); LetzterBeschluss = null;
         if (!trennen) { WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[u.Ihrer].Was == Was.Umkehren; Fuehre(g, b, u.Ihrer, "weigerung"); return; }
-        Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer }); Melde(g, "berg.treffpunkt");
+        Melde(g, "berg.treffpunkt"); Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer });
         var sie = Spalte(g, u.Andere.ToArray());
         if (!u.Sicher) foreach (var l in u.Andere.Where(l => l.Lebt)) { Melde(g, "berg.zurueckgelassen", new[] { u.Ich.Nummer, l.Nummer }).Mit(("hoffnung", true), ("lebt", true)); if (Rettung is { } r) { var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(l.Nummer, u.Ich.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(l.Nummer, u.Ich.Nummer, Kern.Notfall.Berganlassart.Zurueckgelassen)); } Erlebe(g, u.Ich, Erlebnis.Zurueckgelassen, 0, l); }
         Fuehre(sie, b, u.Ihrer); Fuehre(g, b, u.Seine);
@@ -540,10 +542,10 @@ public sealed partial class Bergtour
         // Ein Zelt ist für zwei (P69), dabei haben sie so viele, wie alle zusammen brauchen. Reicht das nach dem Trennen nicht für beide, bleibt es bei dem, der Hilfe braucht, sonst beim größeren Teil
         int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; static int Zelte(int wieViele) => (wieViele + 1) / 2;
         bool fuerBeide = Zelte(gehen) + Zelte(bleiben) <= Zelte(lebend), nimmtZelt = g.Zelt && (fuerBeide || g.Not is null && gehen > bleiben); if (g.Zelt && nimmtZelt && !fuerBeide) g.ZeltDabei = false;
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, NurHin = g.NurHin, NurHinunter = g.NurHinunter, Gipfeltag = g.Gipfeltag, SchautOben = g.SchautOben, KannBleiben = g.KannBleiben };
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, NurHin = g.NurHin, NurHinunter = g.NurHinunter, Gipfeltag = g.Gipfeltag, SchautOben = g.SchautOben, KannBleiben = g.KannBleiben, Ortsfuehrer = g.Ortsfuehrer };
         // Was ausgemacht war und was sie zusammen erlebt haben, gilt für beide weiter (FIX-13, Fund 7). Der Funk und das Radio bleiben, wo sie sind
         (n.Umkehrzeit, n.UmkehrGefragt, n.HalbeRationen, n.AufZeit, n.MehrStunden, n.Mehrarbeit, n.PlanMal, n.ZuLangsam, n.WetterGewarnt, n.NaechteGeplant, n.AusGefragt) = (g.Umkehrzeit, g.UmkehrGefragt, g.HalbeRationen, g.AufZeit, g.MehrStunden, g.Mehrarbeit, g.PlanMal, g.ZuLangsam, g.WetterGewarnt, g.NaechteGeplant, g.AusGefragt);
-        (n.DunkelGefragt, n.Zusammengebrochen, n.Warten, n.Hoehle, n.HoehleMisslang, n.Kletterten, n.Gebaut, n.KleineTag, n.KleineZahl, n.GewartetAn, n.KeinZurueck, n.SpurWeg, n.ToteBesprochen) = (g.DunkelGefragt, g.Zusammengebrochen, g.Warten, g.Hoehle, g.HoehleMisslang, g.Kletterten, g.Gebaut, g.KleineTag, g.KleineZahl, g.GewartetAn, g.KeinZurueck, g.SpurWeg, g.ToteBesprochen); if (g.Hochgezogen) n.Hochgezogen = true;
+        (n.DunkelGefragt, n.Zusammengebrochen, n.Warten, n.Hoehle, n.HoehleMisslang, n.Kletterten, n.Gebaut, n.KleineTag, n.KleineZahl, n.GewartetAn, n.KeinZurueck, n.SpurWeg, n.ToteBesprochen) = (g.DunkelGefragt, g.Zusammengebrochen, g.Warten, g.Hoehle, g.HoehleMisslang, g.Kletterten, g.Gebaut, g.KleineTag, g.KleineZahl, g.GewartetAn, g.KeinZurueck, g.SpurWeg, g.ToteBesprochen); if (g.Hochgezogen) n.Hochgezogen = true; n.UmsonstGerufen.AddRange(g.UmsonstGerufen);
         if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         foreach (var p in g.Nachtplan) n.Nachtplan[p.Key] = p.Value; n.Hinuntergegangen = g.Hinuntergegangen;

@@ -11,11 +11,19 @@ public sealed partial class Expeditionsthema
         K.Fragen.BeiAntwort("expeditionen/material", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f && _exp.TryGetValue(f.Nr, out var x)) { switch (q.Antworten[wahl].Schluessel.Split('.')[^1]) { case "mit_schiff": x.Marken["material"] = 1; break; case "vor_ort": x.Marken["material"] = VorOrt; break; default: Fliegt(f, x, true); break; } } });
     }
 
+    /// <summary>Bei einer Expedition einen Monat, bevor er Leute fragen muss. Ist dieser Tag vorbei, zählt der letzte, den das Land noch annimmt.</summary>
+    private DateOnly AntragBis(Fahrt f, Genehmigungsauskunft g)
+    {
+        var letzter = f.Abreise.AddMonths(-g.VorlaufMonate); if (!_exp.ContainsKey(f.Nr)) return letzter; var frueher = f.Abreise.AddMonths(-R.LeuteMonate).AddMonths(-R.GenehmigungVorLeuten); return frueher < letzter && frueher >= K.Heute ? frueher : letzter;
+    }
+    public DateOnly? AntragBis(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { } f && Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { Stand: not Genehmigungsstand.Unnoetig } g ? AntragBis(f, g) : null;
+    public bool AntragLaeuft(int fahrtNr) => !DarfLos(fahrtNr) && _antrag.TryGetValue(fahrtNr, out var a) && !a.Erteilt;
+
     public IReadOnlyList<Frist> Fristen(int fahrtNr)
     {
         if (K.Fahrten.Finde(fahrtNr) is not { } f || !_exp.TryGetValue(fahrtNr, out var x)) return Array.Empty<Frist>(); var l = new List<Frist>(); var leute = f.Abreise.AddMonths(-R.LeuteMonate); var g = Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count);
         // Spätestens einen Monat, bevor er Leute fragen muss, soll sie beantragt sein
-        if (g.Stand is Genehmigungsstand.Noetig or Genehmigungsstand.Vergeben) { var vorlauf = f.Abreise.AddMonths(-g.VorlaufMonate); var spaetestens = leute.AddMonths(-R.GenehmigungVorLeuten); l.Add(new(Fristart.Genehmigung, vorlauf < spaetestens ? vorlauf : spaetestens, Beantragt(fahrtNr) || DarfLos(fahrtNr))); }
+        if (g.Stand is Genehmigungsstand.Noetig or Genehmigungsstand.Vergeben) l.Add(new(Fristart.Genehmigung, AntragBis(f, g), Beantragt(fahrtNr) || DarfLos(fahrtNr)));
         l.Add(new(Fristart.Leute, leute, f.Leute.Count >= x.Plan.Gebraucht)); l.Add(new(Fristart.Material, f.BergAb.AddDays(-R.SchiffTage), x.Marken.ContainsKey("material"))); l.Add(new(Fristart.Geld, K.Geld.Zahltag(f), K.Geld.IstBezahlt(fahrtNr))); l.Add(new(Fristart.Abreise, f.Abreise, f.Stand != Fahrtstand.Geplant)); l.Add(new(Fristart.Anmarsch, f.BergAb, f.Stand is Fahrtstand.AmBerg or Fahrtstand.Rueckreise)); return l.OrderBy(y => y.Bis).ToArray();
     }
 

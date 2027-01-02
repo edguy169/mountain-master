@@ -177,8 +177,15 @@ public sealed class Karrierewelt
         if (SpielerLebt && text is not null && grund is Anhaltegrund.Einladung or Anhaltegrund.GeldAus) Beziehungen.Notiere(wer == Spieler ? 0 : wer, text);
         // Auch was abgeschaltet ist, soll er erfahren
         if (SpielerLebt && text is null && !Kalender.HaeltBei(grund) && grund is Anhaltegrund.UnfallBeiFreunden or Anhaltegrund.VerletzungVerheilt)
-            Beziehungen.Notiere(wer == Spieler ? 0 : wer, TextRef.Von("karriere_zuhause.halt_" + grund.ToString().ToLowerInvariant(), ("name", Bestand.Finde(wer)?.Name ?? "")));
+            Beziehungen.Notiere(wer == Spieler ? 0 : wer, Haltsatz(grund, wer));
         HalteNur(grund, wer, text);
+    }
+    /// <summary>Der Satz zum Anhalten. Bei einem Freund steht darin, was war: tot, verletzt und bis wann, oder nur, dass etwas ist (WM-FUNDE, O F23).</summary>
+    public TextRef Haltsatz(Anhaltegrund grund, int wer)
+    {
+        string name = Bestand.Finde(wer)?.Name ?? ""; if (grund != Anhaltegrund.UnfallBeiFreunden || wer == 0 || wer == Spieler) return TextRef.Von("karriere_zuhause.halt_" + grund.ToString().ToLowerInvariant(), ("name", name));
+        if (!Bestand.Lebt(wer)) return TextRef.Von("karriere_zuhause.halt_gestorben", ("name", name));
+        return Leute.KrankBis(wer) is { } bis ? TextRef.Von("karriere_zuhause.halt_freund_verletzt", ("name", name), ("bis", bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture))) : TextRef.Von("karriere_zuhause.halt_unfallbeifreunden", ("name", name));
     }
     internal void HalteNur(Anhaltegrund grund, int wer = 0, TextRef? text = null)
     {

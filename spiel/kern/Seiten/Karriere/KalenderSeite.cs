@@ -26,7 +26,7 @@ public sealed class KalenderSeite : Lebensseite
     internal KalenderSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Kalender, "Calendar, das Jahr und was ansteht (Anfrage 108)",
         new Angabe("monate", Typ.Liste, "zwölf Monate, je name, vorbei, leer (Tage vor dem Ersten ab Montag) und tage (je tag, datum, klick (ob man ihn frei nehmen oder zurückgeben kann), art (heute, fest, offen, frist, urlaub oder leer), vorbei und titel)"), new Angabe("kuerzel", Typ.Liste, "Montag bis Sonntag, ein Buchstabe"), new Angabe("legende", Typ.Liste, "je art und name"))
     {
-        Auswahl("urlaubstag", "Einen Tag im Kalender anklicken: frei nehmen oder doch arbeiten (P79, Antwort werte)", d => { if (DateOnly.TryParseExact(Text(d, "datum"), "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out var t)) K.Verteiler.Schritt(() => Urlaubsklick(t)); return null; }, new Angabe("datum", Typ.Text, "Jahr-Monat-Tag"));
+        Entscheidung("urlaubstag", "Einen Tag im Kalender anklicken: frei nehmen oder doch arbeiten (P79, Antwort werte)", d => { if (!Vorbei && DateOnly.TryParseExact(Text(d, "datum"), "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out var t)) K.Verteiler.Schritt(() => Urlaubsklick(t)); return null; }, new Angabe("datum", Typ.Text, "Jahr-Monat-Tag"));
     }
     private int Jahr => _jahr == 0 ? K.Heute.Year : _jahr;
     protected override string Titel => T("karriere_kalender.titel");

@@ -11,7 +11,7 @@ public sealed class VorhabenSeite : Blattseite
         new Angabe("strahl", Typ.Objekt, "die nächsten zwei Jahre als Zeitstrahl: titel, monate (je name und x) und fahrten (je nr, name, x, breite und sicher), x und breite von 0 bis 1"),
         new Angabe("fahrten", Typ.Liste, "Geplantes und Laufendes, " + FahrtText))
     {
-        Auswahl("absagen", "Eine geplante Fahrt absagen (Antwort werte)", d => { if (K.Fahrten.Finde(Zahl(d, "nr")) is { } f) SageAb(K, f); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Fahrt"));
+        Auswahl("absagen", "Eine geplante Fahrt absagen (Antwort werte)", d => { if (!Vorbei && K.Fahrten.Finde(Zahl(d, "nr")) is { } f) SageAb(K, f); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Fahrt"));
         Auswahl("fahrt", "Eine Fahrt auf dem Zeitstrahl (Antwort zeige)", d => { if (K.Fahrten.Finde(Zahl(d, "nr")) is not { } f || !f.Leute.Contains(K.Spieler)) return null; A.Fahrt = f.Nr; return Karriereseitennamen.Fahrt; }, new Angabe("nr", Typ.Zahl, "Nummer der Fahrt"));
     }
     internal static void SageAb(Karrierewelt k, Fahrt f)
@@ -25,8 +25,8 @@ public sealed class VorhabenSeite : Blattseite
 
     protected override IEnumerable<Block> Bloecke()
     {
-        int ich = K.Spieler; if (!K.SpielerLebt) yield break; yield return Traum(ich);
-        var geplant = new List<Blattzeile>(); foreach (var f in K.Fahrten.Von(ich)) geplant.Add(new Blattzeile(Bergname(f.Ziel), Von(f.Abreise, f.Rueckkehr), "", new Knopf("fahrt" + f.Nr, T("karriere_zuhause.ansehen"), () => { A.Fahrt = f.Nr; return Karriereseitennamen.Fahrt; })));
+        int ich = K.Spieler; if (!K.SpielerLebt) { yield return EndeBlock; yield break; } yield return Traum(ich);
+        var geplant = new List<Blattzeile>(); foreach (var f in K.Fahrten.Von(ich)) geplant.Add(new Blattzeile(Bergname(f.Ziel), Von(f.Abreise, f.Rueckkehr), "", Zu("fahrt" + f.Nr, T("karriere_zuhause.ansehen"), f.Laeuft ? Karriereseitennamen.Reise : Karriereseitennamen.Fahrt, () => A.Fahrt = f.Nr)));
         foreach (var v in K.Planung.Jahresplan(ich).Where(v => v.FahrtNr == 0).Take(Zeilen - 1)) geplant.Add(new Blattzeile(Bergname(v.Ziel), F.MonatJahr(v.Ab.Month, v.Ab.Year), "", Plane("vorhaben" + geplant.Count, v.Ziel, v.Route)));
         yield return new Block("geplant", T("karriere_vorhaben.geplant"), "links", false, geplant.Count > 0 ? geplant : new List<Blattzeile> { new(T("karriere_zuhause.nichts"), "") }, new Knopf("neu", T("karriere_vorhaben.neuer_plan"), () => { A.Plan = new Tourplan(); return Karriereseitennamen.Tour; }, "", true), Zu("genehmigung", T("karriere_genehmigung.titel"), Karriereseitennamen.Genehmigung), Zu("verein", T("karriere_verein.titel"), Karriereseitennamen.Verein));
         var ideen = new List<Blattzeile>(); foreach (var m in K.Planung.Merkliste(ich)) { var (ziel, route) = (m.Ziel, m.Route); ideen.Add(new Blattzeile(T("karriere_tour.berg_route", ("berg", Bergname(ziel)), ("route", Routenname(ziel, route))), m.Gescheitert > 0 ? T(m.Gescheitert == 1 ? "karriere_vorhaben.gescheitert_eins" : "karriere_vorhaben.gescheitert", ("zahl", m.Gescheitert)) : "", "", Plane("idee" + ideen.Count, ziel, route), new Knopf("weg" + ideen.Count, T("karriere_vorhaben.streichen"), () => { K.Verteiler.Schritt(() => K.Planung.MerkeLinie(ich, ziel, route, true)); return null; }))); }

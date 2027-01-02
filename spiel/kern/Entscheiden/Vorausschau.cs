@@ -56,6 +56,7 @@ public sealed class Vorausschau
     /// So viel Sturzgefahr nehmen sie an einer Stelle hin, um schneller zu sein. Unten nur das, was keiner spürt. Ganz oben ist Zeit die größere Gefahr, dort klettert man leichte Stellen frei hinunter, statt jede Seillänge abzuseilen oder zu sichern.
     /// ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig (EICHEN-C, Zahl in entscheiden_am_berg.json).
     /// </summary>
+    internal const double HakenAbChance = .5;
     internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.UntenHingenommen + (r.ObenHingenommen - r.UntenHingenommen) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
 
     internal static DateTime Wann(DateOnly tag, double uhr) => tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr);
@@ -182,7 +183,7 @@ public sealed class Vorausschau
     /// <summary>Alles, wovon abhängt, wie gut er gerade klettert und geht, so grob, dass es sich nicht jede Stunde ändert.</summary>
     internal static int Stempel(Mitglied l)
     {
-        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel); h.Add(l.Geher.NurFrei); h.Add(l.Geher.NurOhneSeil);
+        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel); h.Add(l.Geher.NurFrei); h.Add(l.Geher.NurOhneSeil); h.Add(l.Geher.NieFreiAllein);
         foreach (var x in k.Leiden) { h.Add(x.Art); h.Add(x.Stufe); }
         h.Add(k.Wie(Zustandsart.Unterkuehlung)); h.Add(k.Wie(Zustandsart.Hoehenkrankheit)); h.Add(k.TaubeHaende); h.Add(k.TaubeFuesse); h.Add(k.Flasche); h.Add(k.Tot); h.Add(k.Schmerztabletten); h.Add(k.Aufputschmittel);
         return h.ToHashCode();
@@ -198,7 +199,9 @@ public sealed class Vorausschau
         Vorgehen Geht(Vorgehen v) => v.Gangart == Gangart.Vorsichtig && U.FrageNurKlettern(leute, st, v, tag, uhr, lauf).Hindernis == Hindernis.NichtVorsichtig ? v with { Gangart = Gangart.Normal } : v;
         // Hat der Spieler gesagt, wer vorsteigt, dann geht der vorn, gesichert oder an Haken (FIX-15 B)
         int voraus = -1; if (st.Klettern && !abwaerts) for (int i = 0; i < n; i++) if (seil[i].SteigtVoraus(st)) voraus = i;
-        Vorgehen MitVorn(Vorgehen v) => voraus < 0 ? v : v with { Vorn = voraus }; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
+        Vorgehen MitVorn(Vorgehen v) => voraus < 0 ? v : v with { Vorn = voraus }; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false; double? jeStunde = null;
+        // Ist keine Art sicher, zählt alles zusammen: der eigene Sturz und was in der Zeit von oben kommt. Wer länger sichert, steht auch länger unter den Steinen (FIX-16, vorher zählte nur der Sturz)
+        double Alles(double r, double h) { if (jeStunde is null) { double probe = Math.Max(.1, h); var d = U.Droht(leute, st, new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang }, tag, uhr, probe, karten)[0]; jeStunde = -Math.Log(Math.Max(1e-12, 1 - (d with { Sturz = 0 }).Schlimm)) / probe; } return 1 - (1 - r) * Math.Exp(-jeStunde.Value * h); }
         if (!st.Klettern) { wie = Geht(new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }); b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
@@ -217,7 +220,7 @@ public sealed class Vorausschau
                 v = Geht(MitVorn(v)); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
                 double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil));
                 bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && r < sturz) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
+                if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && Alles(r, a.Stunden) < Alles(sturz, zeit)) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
             }
             if (st.Abseilen && abwaerts && leute.All(l => l.Koerper.KannAbseilen) && Ausstattung.Beste(leute, Teil.Seil) is not null) { }
             // Hängt hier ein Fixseil, gehen sie daran (P69, P99)
@@ -225,21 +228,24 @@ public sealed class Vorausschau
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
-                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st); if ((technik != Technik.Gesichert || n < 2) && !amSeil && voraus < 0) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st), scheut = n == 1 && leute[0].NieFreiAllein && !leute[0].NurOhneSeil; if ((technik != Technik.Gesichert || n < 2) && !amSeil && !scheut && voraus < 0) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && technik != Technik.Gesichert && voraus < 0 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
                 if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
+                // Wer nie frei allein klettert, geht nur dann ohne Seil, wenn er sonst nicht mehr hinunterkommt
+                if (scheut && abwaerts && wie is null && !(Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
                 // ANNAHME: Ist frei unsicher und mit Haken sicher, nehmen sie Haken auch dann, wenn es bis viermal so lang dauert
-                if (auchHaken)
+                // Haken nehmen sie erst, wo sie frei nur noch eine Chance von 50 % oder weniger sehen (Konzept, „Frei oder mit Haken?“). Vorher hakten sie sich durch jede Stelle mit etwas Sturzgefahr, und wer Haken dabeihatte, war länger unter den Steinen (FIX-16)
+                if (auchHaken && (wie is null || b!.Klappt <= HakenAbChance))
                 {
                     var v = MitVorn(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
                     if (a.Hindernis == Hindernis.Keins)
                     {
                         double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                        if (wie is null || gut && !bisher && (a.Stunden <= 4 * b!.Stunden) || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
+                        if (wie is null || gut && !bisher && a.Stunden <= 4 * b!.Stunden && Alles(r, a.Stunden) < Alles(sturz, b.Stunden) || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
                     }
                 }
             }

@@ -56,6 +56,9 @@ internal sealed partial class Geldstand
     // Beruf
     public string Beruf = Berufe.Arbeitslos;
     public DateOnly BerufSeit;
+    /// <summary>Nur beim Spieler: Lohn vor einem Wechsel in diesem Monat, ab wann danach gezählt wird und bis wohin der Lohn bezahlt ist.</summary>
+    public double LohnVor;
+    public DateOnly? LohnAb, LohnBis;
     /// <summary>Bis dahin arbeitet er noch nicht wieder, etwa nach einem Umzug ins Ausland.</summary>
     public DateOnly? GesperrtBis;
     /// <summary>Diese Stelle bekommt er, sobald sie frei oder sein Abschluss anerkannt ist.</summary>
@@ -100,6 +103,8 @@ internal sealed partial class Geldstand
         Tag("krank", KrankBezahltBis);
         if (KletterNeu != 0 || KletterJahr != 0 || ProfiJahre != 0) o["kletter"] = new JsonArray(KletterNeu, KletterJahr, ProfiJahre);
         if (Gefuehrt != 0) o["gefuehrt"] = Gefuehrt;
+        if (LohnVor != 0) o["lohnvor"] = LohnVor;
+        Tag("lohnab", LohnAb); Tag("lohnbis", LohnBis);
         SchreibeHaushalt(o); SchreibeAusruestung(o); SchreibeRuf(o);
         return o;
     }
@@ -116,6 +121,7 @@ internal sealed partial class Geldstand
             SchuldenSeit = Tag("schuld"), LeerNr = o["leer"]?.GetValue<long>() ?? 0, StufeNr = o["stufe"]?.GetValue<long>() ?? 0, GesperrtBis = Tag("gesperrt"), Wartet = o["wartet"]?.GetValue<string>() ?? "", AnerkanntAb = Tag("anerkannt"),
             WillFuehren = o.ContainsKey("will"), PauseBis = Tag("pause"), Nebenjob = Zahl("neben"), Abitur = !o.ContainsKey("ohneabi"), KrankBezahltBis = Tag("krank"), Gefuehrt = o["gefuehrt"]?.GetValue<double>() ?? 0,
         };
+        (g.LohnVor, g.LohnAb, g.LohnBis) = (o["lohnvor"]?.GetValue<double>() ?? 0, Tag("lohnab"), Tag("lohnbis"));
         if (o["lernt"] is { } l) (g.Lernt, g.LerntBis) = (l[0]!.GetValue<string>(), DateOnly.FromDayNumber(l[1]!.GetValue<int>()));
         foreach (var x in o["kann"]?.AsArray() ?? new JsonArray()) g.Gelernt.Add(x!.GetValue<string>());
         foreach (var x in o["frei"]?.AsArray() ?? new JsonArray()) g.Frei.Add(Freizeit.Lies(x!));

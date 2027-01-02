@@ -20,7 +20,9 @@ public sealed class GanzeTour : IDisposable
     public GanzeTour(int nr, TextWriter? aus = null) { _ordner = SeitenTests.NeuerOrdner(); _r = new Random(nr); _s = new SeitenTests.Spieler(_ordner, 1000 + nr); _aus = aus; Hole(); }
     public Spielkern Kern => _s.Kern; internal string Ordner => _ordner;
 
-    private string Hier => Drueber ?? Seite;
+    /// <summary>Beim Vorspulen fragt das Spiel an jedem Tag mit eigenem Aufstieg. Prüfungen, denen das gleich ist, lassen die Figur ohne sich gehen.</summary>
+    public bool FragtAmEigenenTag { get; set; }
+    internal string Hier => Drueber ?? Seite;
     private void Hole() { Werte = _s.Werte(Hier); Pruefe(); }
     private void Pruefe()
     {
@@ -39,6 +41,7 @@ public sealed class GanzeTour : IDisposable
         var zeige = _s.Antworten.Where(x => x["art"]!.GetValue<string>() == "zeige").Select(x => x["daten"]!.AsObject()).ToList(); foreach (var z in zeige) { if (z["ueber"]!.GetValue<bool>()) Drueber = z["seite"]!.GetValue<string>(); else { Seite = z["seite"]!.GetValue<string>(); Drueber = null; } }
         if (t > .7) _aus?.WriteLine($"    LANG {t:0.00} s {von}/{art}{d.ToJsonString()}"); bool szene = von is Seitennamen.AmBerg or Seitennamen.Frage || von == Seitennamen.Expedition || art is "los" or "laden"; if (szene) { if (t > LaengsteSzene) (LaengsteSzene, LaengsteWas) = (t, von + "/" + art + d.ToJsonString()); } else if (t > LaengsterKlick) (LaengsterKlick, LaengsterWas) = (t, von + "/" + art);
         if (zeige.Count > 0) Hole(); else if (a.Count > 0) { Werte = a; Pruefe(); }
+        if (!FragtAmEigenenTag && Hier == Seitennamen.Frage && Kern.Werte.FrageNachEigenemTag) Klick("antwort", ("nr", 2));
     }
 
     /// <summary>Mitten im Spiel aufhören, in einem neuen Kern weitermachen. Es muss dasselbe dastehen.</summary>
@@ -169,7 +172,7 @@ public sealed class GanzeTour : IDisposable
     public int Routenseiten { get; private set; } public int Linienseiten { get; private set; }
     private void TeileEin()
     {
-        var leute = L("leute"); if (leute.Count > 1 && Zufall(2) == 0) Klick("person", ("id", leute[Zufall(leute.Count)]!["id"]!.DeepClone())); var auf = L("am_berg").Concat(L("im_lager")).ToList(); if (auf.Count > 0) Klick("aufgabe", ("id", auf[Zufall(auf.Count)]!["id"]!.DeepClone())); if (Zufall(4) == 0) Klick("ruhig"); Klick(Zufall(5) == 0 ? "schliessen" : "fertig");
+        var leute = L("leute"); if (leute.Count > 1 && Zufall(2) == 0) Klick("person", ("id", leute[Zufall(leute.Count)]!["id"]!.DeepClone())); var auf = L("am_berg").Concat(L("im_lager")).ToList(); if (auf.Count > 0) Klick("aufgabe", ("id", auf[Zufall(auf.Count)]!["id"]!.DeepClone())); if (Zufall(4) == 0) Klick("ruhig"); Klick(Zufall(5) == 0 ? "schliessen" : "fertig"); if (Drueber == Seitennamen.Morgen) Klick("schliessen");      // OK geht nicht, solange die Aufgabe gesperrt ist (FIX-15)
     }
     /// <summary>Alles, was man nur ansieht. Danach steht man wieder da, wo man war.</summary>
     private void Blaettere()

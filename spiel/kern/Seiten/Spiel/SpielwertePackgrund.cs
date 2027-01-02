@@ -9,7 +9,7 @@ public sealed partial class Spielwerte
     private const string Grundanfang = "lager.grund_";
     private string Wofuer(string teil)
     {
-        if (teil == Essen) return T("seite.pack_wofuer_essen"); string? grund = _z.GepacktFuer.Length == 0 && !_t.Laeuft ? null : Bedarf().Liste[teil]?.Grund; return grund is null || !grund.StartsWith(Grundanfang, StringComparison.Ordinal) ? T("seite.pack_wofuer_nichts") : T("seite.pack_wofuer_" + grund[Grundanfang.Length..]);
+        if (teil == Essen) return T("seite.pack_wofuer_essen"); string? grund = _z.GepacktFuer.Length == 0 && !_t.Laeuft ? null : Bedarf().Liste[teil]?.Grund; return grund is null || !grund.StartsWith(Grundanfang, StringComparison.Ordinal) ? T("seite.pack_wofuer_nichts") : T("seite.pack_wofuer_" + grund[Grundanfang.Length..]) + (teil == Kern.Packliste.Zelt && Kw is { } k ? " " + T("seite.pack_zelt_preis", ("betrag", Fmt.Zahl(k.Geld.Zeltpreis))) : "");
     }
     /// <summary>Was die eigene Figur für nötig hält und was jetzt in keinem Rucksack mehr ist. Was für alle Fälle dabei war, zählt nicht.</summary>
     /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>

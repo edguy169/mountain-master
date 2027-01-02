@@ -13,6 +13,7 @@ public sealed class EndeSeite : Karriereseite
 {
     private const string P = "karriere_ende.";
     private bool _danach, _sicher; private int _kind;
+    protected override void Vergiss() => _sicher = false;
 
     internal EndeSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Ende, "Das Karriereende mit Rückblick und Weiterspielen (P22, P199)",
         new Angabe("wer", Typ.Objekt, "id, name, gesicht, unter (fertiger Text), schluss (wie es zu Ende ging, ein Satz) und stern (Hall of Fame)"),
@@ -48,7 +49,7 @@ public sealed class EndeSeite : Karriereseite
         var todestext = K.Beziehungen.Tagebuch.LastOrDefault(z => z.Text.Schluessel.StartsWith("karriere_ruhm.eigener_tod_", StringComparison.Ordinal)); int alter = K.Bestand.Alter(ich);
         o["wer"] = new JsonObject
         {
-            ["id"] = Nr(ich), ["name"] = p.Name, ["gesicht"] = Gesicht(ich), ["stern"] = K.Ruhm.Ehrung(ich) == Ehrenart.HallOfFame, ["unter"] = T(P + "unter", ("von", Jahr((r?.Von ?? p.Seit).Year)), ("bis", Jahr((p.Todestag ?? K.Heute).Year)), ("ort", Ort(p.Kletterer.Heimat))),
+            ["id"] = Nr(ich), ["name"] = p.Name, ["gesicht"] = Gesicht(ich), ["stern"] = K.Ruhm.Ehrung(ich) == Ehrenart.HallOfFame, ["unter"] = T(P + (p.Lebt ? "unter_aufgehoert" : "unter"), ("von", Jahr((p.Lebt ? r?.Von ?? p.Seit : p.Kletterer.Geburtstag).Year)), ("bis", Jahr((p.Todestag ?? K.Heute).Year)), ("ort", Ort(p.Kletterer.Heimat))),
             ["schluss"] = p.Lebt ? T(P + "aufgehoert", ("alter", alter)) : todestext is not null ? Satz(todestext.Text) : T(P + "gestorben", ("tag", F.TagMonatJahr(p.Todestag!.Value)), ("alter", alter)),
         };
         JsonObject Zahl(string name, string wert) => new() { ["name"] = T(P + "zahl_" + name), ["wert"] = wert }; var zahlen = new List<JsonObject>(); var kaesten = new List<JsonObject>();
@@ -56,7 +57,7 @@ public sealed class EndeSeite : Karriereseite
         if (r is not null)
         {
             zahlen.AddRange(new[] { Zahl("touren", F.Zahl(r.Touren)), Zahl("gipfel", F.Zahl(r.Gipfel)), Zahl("szene", T(Ruhmtexte.Name(K.Ruhm.InDerSzene(ich)).Schluessel)), Zahl("ruhm", T(Ruhmtexte.Name(K.Ruhm.Bekannt(ich)).Schluessel)), Zahl("lebenswerk", F.Zahl(r.Lebenswerk)), Zahl("platz", F.Zahl(r.Platz)) });
-            Kasten("groesste", r.Groesste.Where(l => namen.Leistung(l, chronik).Length > 0).Take(8).Select(l => Zeile(Jahr(l.Jahr), namen.Leistung(l, chronik))));
+            Kasten("groesste", r.Groesste.Where(l => l.Art is Leistungsart.Tour or Leistungsart.Frueher or Leistungsart.Sammelziel && namen.Leistung(l, chronik).Length > 0).Take(8).Select(l => Zeile(Jahr(l.Jahr), namen.Leistung(l, chronik))));
             Kasten("erste", r.Rekorde.OrderBy(e => e.Art).ThenBy(e => e.Tag).Take(8).Select(e => Zeile(Jahr(e.Tag.Year), e.Art == Chronikart.Sammelziel ? T(Ruhmtexte.Liste(e.Route).Schluessel) : namen.Tour(e.Ziel, e.Art == Chronikart.Erstbesteigung ? "" : e.Route) + ", " + namen.Als(e.Art))));
             Kasten("menschen", r.Partner.Select(x => Zeile("", NameVon(x.Wer), T(P + "touren_zusammen", ("zahl", x.Touren)), Nr(x.Wer))).Concat(r.Mentoren.Select(w => Zeile("", NameVon(w), T(P + "mentor"), Nr(w)))).Concat(r.Rivalen.Select(w => Zeile("", NameVon(w), T(P + "rivale"), Nr(w)))));
             var rest = new List<JsonObject>(); if (r.Gerettet > 0) rest.Add(Zeile("", T(P + "gerettet", ("zahl", r.Gerettet)))); if (r.Geholfen > 0) rest.Add(Zeile("", T(P + "geholfen", ("zahl", r.Geholfen)))); if (r.SchwerVerletzt > 0) rest.Add(Zeile("", T(P + "schwer_verletzt", ("zahl", r.SchwerVerletzt))));

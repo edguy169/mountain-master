@@ -47,7 +47,7 @@ public sealed partial class Bergtour
         if (g.Abwaerts) foreach (var x in Gruppen) if (x.Not is { Gemeldet: null, Angerufen: null } not && not.Boten.Contains(g.Nr) && _g.Z[g.Feld] < _g.Z[x.Feld] && leute.Any(l => l.Koerper.EntscheidetMit) && Rettung!.Dienst.Stufe != Rettungsstufe.Niemand && Huettentelefon(g.Feld, g.Jetzt)) not.Angerufen = g.Jetzt;
         if (g.NotfrageOffen) { g.NotfrageOffen = false; if (g.Not is { } da && g.Leute.FirstOrDefault(l => l.Nummer == da.Wer) is { Lebt: true } wem) { if (!da.Versorgt && FrageVersorgen(g, da, wem) || da.Versorgt && Gefragt(g, da) && FrageOpfer(g, da, wem)) return true; if (!EntscheideNot(g, da, wem) || da.Unterwegs || g.Not is null) return true; Ruhe(g, WarteStunden(g, da), true); return true; } }
         if (g.ToteBesprochen < g.Leute.Count(l => !l.Lebt)) { g.ToteBesprochen = g.Leute.Count(l => !l.Lebt); BringenSieDenToten(g, leute); }
-        if (!g.Versteckt) Vermissen(g); if (g.Not is null) Begleite(g, leute); if (g.Not is not { } n) return false;
+        if (!g.Versteckt) Vermissen(g); if (g.Not is null) { Begleite(g, leute); leute.RemoveAll(l => !g.Leute.Contains(l)); } if (g.Not is not { } n) return false;
         if (n.Art == Notart.Toter) { if (g.Stelle >= g.Weg.Stellen.Count) { g.Geborgen.Add(n.Wer); g.Not = null; return false; } BringeWeiter(g, n); return true; }
         if (g.Hilfsgang is { Von: >= 0 } && g.Stelle >= g.Weg.Stellen.Count) { KommtAn(g); return true; }
         var opfer = g.Leute.FirstOrDefault(l => l.Nummer == n.Wer); if (opfer is null || !opfer.Lebt) { NotVorbei(g, n, opfer); return false; }
@@ -60,7 +60,7 @@ public sealed partial class Bergtour
         if (HubschrauberHolt(g, n, opfer)) return true; TruppKommt(g, n);
         if (n.Art == Notart.InDerSpalte && ZiehenIhnHeraus(g, n, opfer)) return true;
         if (!n.Versorgt && FrageVersorgen(g, n, opfer)) return true; if (!n.Versorgt) { n.Versorgt = true; if (n.Versorgt1 == false) { n.Versorgt1 = null; return NotfallSchritt(g, leute); } if (n.Art is not (Notart.SitzenFest or Notart.InDerSpalte) && Versorge(g, opfer)) return true; }
-        if (n.Unterwegs) { BringeWeiter(g, n); return true; }
+        if (!n.Unterwegs) HelferTragen(g); if (n.Unterwegs) { BringeWeiter(g, n); return true; }
         if (HaeltSich(g, n)) return true; if (n.Probiert) return false;
         if (OpferSchritt(g, n, opfer)) return true; if (n.Probiert) return false;
         // Kommt bestimmt niemand und kann er noch auf die Beine, schleppt er sich selbst hinunter
@@ -137,6 +137,7 @@ public sealed partial class Bergtour
     /// </summary>
     private void Begleite(Berggruppe g, List<Mitglied> leute)
     {
+        if (g.Ortsfuehrer && leute.Any(l => l.Koerper.WillSofortHinunter || l.Koerper.Gehen.Kann != Kann.Selbst) && SchicktKrankeHinunter(g, leute)) return;
         if (g.Abwaerts || leute.Count < 2 || leute.Any(l => l.Spieler) && Spielweise != Spielweise.Ueberspringen) return;
         var m = leute.FirstOrDefault(l => !l.Hilflos && (l.Koerper.WillSofortHinunter || l.Koerper.Gehen.Kann == Kann.NurGestuetzt)); if (m is null) return;
         var andere = leute.Where(l => l != m && !l.Hilflos && l.Koerper.Gehen.Kann == Kann.Selbst && !l.Koerper.WillSofortHinunter).OrderByDescending(l => l.Naehe(m.Nummer)).ThenByDescending(l => l.Wesen.Hat(Wesen.Teamspieler)).ThenBy(l => ReferenceEquals(l, g.Fuehrer)).ThenByDescending(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)).ToList(); if (andere.Count == 0) return;
@@ -203,7 +204,8 @@ public sealed partial class Bergtour
         if (jemand && KannAnrufen(g)) { Angerufen(g, g, n); return; }
         if (Funkt(g) && jemand && HoertWer(g))
         {
-            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
+            double durch = _welt.Jahr.FunkspruchKommtDurch * (V.Lage(g.Feld, g.Jetzt).Sturm ? .5 : 1);          // im Sturm halb so oft (P312, FIX-15 F30)
+            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < durch) { n.Gemeldet = g.Jetzt; break; }
             if (n.Gemeldet is null) Melde(g, "berg.funk_stumm").Mit(("grund", "niemand_antwortet"), ("fuer", n.Wer)); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }).Mit(("womit", "funk"), ("wer_kommt", Werkommt(g)), ("fuer", n.Wer)); Gesehen(g); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
         if (n.Boten.Count == 0 && n.Angerufen is { } schon && g.Jetzt >= schon) { n.Gemeldet = g.Jetzt; Gesehen(g); n.Entschieden = false; return; }
@@ -325,7 +327,12 @@ public sealed partial class Bergtour
         Bezahle(g, n, true); Dankt(g, n, wer); WiederDa(g, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g, "unfall"); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
         v.Not = null; v.Suche = null; v.Stand = Gruppenstand.Gerettet; foreach (var l in wer) { Melde(v, "berg.gerettet", new[] { l.Nummer }).Mit(Not(g, n, l)).Mit(("womit", n.Fluege > 0 ? "hubschrauber" : "andere_gruppe")); Geholt(v, l); Gemuet.NachTour(l.Gemuet, l.Wesen, l.Ziel >= Zielgewicht.Gross); }
     }
-    private void Bezahle(Berggruppe g, Notlage n, bool gerettet) { if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false; Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
+    private void Bezahle(Berggruppe g, Notlage n, bool gerettet)
+    {
+        if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false;
+        // Auch ein vergeblicher Einsatz kostet, aber nicht jeder neue Ruf: Erholt er sich immer wieder, bevor jemand da ist, ist das derselbe Einsatz (WM-FUNDE V F3)
+        if (n.Retter == 0 && n.Fluege == 0) { if (g.UmsonstGerufen.Contains(n.Wer)) return; g.UmsonstGerufen.Add(n.Wer); }
+        Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
 
     // ---- Der Trupp steigt auf (P151) ---------------------------------------------------------------------------------------------------------------------
 

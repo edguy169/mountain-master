@@ -11,6 +11,7 @@ public sealed class WocheSeite : Lebensseite
 {
     /// <summary>Die Woche, an der man gerade stellt, null solange sie so ist wie im Kalender.</summary>
     private Tagesplan[]? _entwurf; private int _tag, _haelfte; private DateOnly _einmal;
+    protected override void Vergiss() { base.Vergiss(); _entwurf = null; }
     protected override void VonVorn() { base.VonVorn(); (_entwurf, _tag, _haelfte, _einmal) = (null, 0, 0, default); }
     internal WocheSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Woche, "Your week, der Wochenplan (P77)",
         new Angabe("tage", Typ.Liste, "Montag bis Sonntag, je tag (Kürzel), arbeit (das Wort, leer an freien Tagen), ganz (ja, wenn eine Sache den freien Tag füllt), erste und zweite (je id des Knopfs, name, ton und an)")) { }
@@ -44,7 +45,7 @@ public sealed class WocheSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
+        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(_entwurf is null ? Array.Empty<string>() : new[] { T("karriere_woche.noch_nicht") }).Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
         yield return Wahl(); yield return Form(); yield return Nur();
     }
     private IEnumerable<Knopf> Felder() { for (int i = 0; i < 7; i++) for (int j = 0; j < 2; j++) { int tag = i, h = j; yield return Zeigt($"feld{i}_{j}", "", () => (_tag, _haelfte, _einmal) = (tag, h, default), !Einmal && _tag == i && _haelfte == j); } }
@@ -54,7 +55,7 @@ public sealed class WocheSeite : Lebensseite
     {
         bool arbeit = Arbeit(_tag); var p = Gewaehlt; var jetzt = !arbeit && p.Zweite is not null && _haelfte == 1 ? p.Zweite : p.Erste; var angebot = K.Kalender.Angebot; int nr = 0;
         Knopf W(Tat t, string grund = "", string? name = null) => new("w" + nr++, name ?? Name1(t), () => { Lege(t); return null; }, grund) { An = jetzt == t, Ton = Ton(t) };
-        var training = new[] { Faehigkeit.Fels, Faehigkeit.Eis, Faehigkeit.Ausdauer, Faehigkeit.Kraft }.Select(f => W(new("training", Begriffe.FaehigkeitCodes[(int)f]))).ToList(); if (angebot.Contains("klettergarten")) training.Add(W(new("klettergarten", Begriffe.FaehigkeitCodes[(int)Faehigkeit.Fels])));
+        var training = new[] { Faehigkeit.Fels, Faehigkeit.Eis, Faehigkeit.Ausdauer, Faehigkeit.Kraft }.Select(f => W(new("training", Begriffe.FaehigkeitCodes[(int)f]), K.Beziehungen.DarfUeben(Ich, f == Faehigkeit.Ausdauer) ? "" : T("karriere_woche.babypause"))).ToList(); if (angebot.Contains("klettergarten")) training.Add(W(new("klettergarten", Begriffe.FaehigkeitCodes[(int)Faehigkeit.Fels]), K.Beziehungen.DarfUeben(Ich, true) ? "" : T("karriere_woche.babypause")));
         if (angebot.Contains("seilpartner")) foreach (int w in K.Beziehungen.Freunde(Ich).Where(w => K.Leute.KannKlettern(w) && K.Zeit.WohnenNah(Ich, w)).Take(2)) training.Add(W(new("seilpartner", w.ToString(System.Globalization.CultureInfo.InvariantCulture))));
         var leute = new List<Knopf> { W(new("freunde")) }; if (K.Beziehungen.HatPartner(Ich) || K.Beziehungen.Kinder(Ich) > 0) leute.Add(W(new("familie")));
         var zusammen = KinderZusammen(); if (zusammen.Length > 1) leute.Add(W(new("kind", string.Join(',', zusammen)), arbeit || p.Zweite is not null ? T("karriere_woche.ganzer_tag") : "", T("karriere_woche.alle_kinder", ("namen", Kindernamen(zusammen)))));

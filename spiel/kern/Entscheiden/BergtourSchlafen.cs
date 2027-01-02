@@ -88,7 +88,7 @@ public sealed partial class Bergtour
             // Ausgeschlafen. Wem der Kopf noch weh tut, der geht nicht höher: wird es hier in einer Nacht besser, warten sie die ab, sonst geht es gleich hinunter
             if (Krank() < _k.KopfwehAb) { g.Nachtplan.Remove(g.Stelle); return false; }
             double hierBesser = leute.Where(l => l.Lebt).Max(l => _k.NachNacht(l.Koerper, l.Koerper.Anpassung, l.Koerper.Hoehenkrankheit, _g.Z[g.Feld]).Krank); double essen = leute.Min(l => l.Rationen);
-            if (naechte < 0 || hierBesser >= _k.KopfwehAb) { if (essen < 3 || Krank() >= _k.UebelAb || ++g.Hinuntergegangen > HinunterBis || !SteigtAbZumSchlafen(g, leute)) { g.Nachtplan.Clear(); KehreUm(g, essen < 3 ? "vorrat" : "krank"); } return true; }
+            if (naechte < 0 || hierBesser >= _k.KopfwehAb) { if (SchicktKrankeHinunter(g, leute)) return true; if (essen < 3 || Krank() >= _k.UebelAb || ++g.Hinuntergegangen > HinunterBis || !SteigtAbZumSchlafen(g, leute)) { g.Nachtplan.Clear(); KehreUm(g, essen < 3 ? "vorrat" : "krank"); } return true; }
             g.Nachtplan[g.Stelle] = -1;
         }
         else g.Nachtplan[g.Stelle] = naechte - 1;

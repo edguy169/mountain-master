@@ -55,12 +55,15 @@ public abstract class Karriereseite : WerteSeite
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
         "zeit (fertige Texte für die Knöpfe tag, woche, monat, datum und bis, monat_tage, ab und hoechstens für das Datumsfeld, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
-    private Karrierewelt? _welt;
+    private Karrierewelt? _welt; private (int, DateOnly) _besuch;
+    /// <summary>Wer weggeht oder Zeit vergehen lässt, hat auf eine Nachfrage Nein gesagt, und was nur angezeigt umgestellt war, gilt nicht (WM-FUNDE 2, O F6 und F36).</summary>
+    protected virtual void Vergiss() { }
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler: Was man vorher gesucht und aufgeschlagen hatte, gilt nicht mehr.</summary>
     protected virtual void VonVorn() { }
     protected sealed override JsonObject Werte()
     {
         _ablauf.Gilt(K); if (!ReferenceEquals(_welt, K)) { _welt = K; VonVorn(); }
+        if (_besuch != (Kern.Ablauf.Wechsel, K.Heute)) { _besuch = (Kern.Ablauf.Wechsel, K.Heute); Vergiss(); }
         var o = new JsonObject { ["kopf"] = Kopf() };
         Fuelle(o);
         return o;
@@ -70,6 +73,8 @@ public abstract class Karriereseite : WerteSeite
     protected abstract void Fuelle(JsonObject o);
 
 
+    /// <summary>„Du bist am Berg“ steht nur da, solange es stimmt, nicht auf dem Heimweg und nicht nach dem Tod (WM-FUNDE, S F25).</summary>
+    private bool Gilt(Halt h) => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung) && (h.Grund != Anhaltegrund.AmBerg || K.SpielerLebt && K.SpielerAmBerg is not null) && (K.SpielerLebt || h.Wer != K.Spieler);
     private JsonObject Kopf()
     {
         var ich = K.Bestand.Finde(K.Spieler);
@@ -80,12 +85,12 @@ public abstract class Karriereseite : WerteSeite
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
-            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung)).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Satz(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
+            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(Gilt).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["id"] = h.Wer != 0 && h.Wer != K.Spieler && K.Bestand.Finde(h.Wer) is not null ? Nr(h.Wer) : "", ["text"] = Satz(h.Text ?? K.Haltsatz(h.Grund, h.Wer)) })),
         };
     }
 
     protected string T(string schluessel, params (string, object)[] werte) => Kern.Texte.Hole(schluessel, werte);
-    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
+    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? Karriereregeln.IstAbenteuer(ziel) ? Kern.Texte.Name(b.Name) : K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
     /// <summary>Wo er gerade steckt: zuhause, unterwegs, am Berg oder dort geblieben.</summary>
     private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 
@@ -138,7 +143,7 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Eine Fahrt, wie sie auf mehreren Seiten steht.</summary>
     protected JsonObject FahrtWerte(Fahrt f) => new()
     {
-        ["nr"] = f.Nr, ["ziel"] = K.Regeln.Berge[f.Ziel].Name, ["art"] = f.Art.ToString().ToLowerInvariant(), ["stand"] = f.Stand.ToString().ToLowerInvariant(), ["von"] = F.TagMonat(f.Abreise), ["bis"] = F.TagMonat(f.Rueckkehr),
+        ["nr"] = f.Nr, ["ziel"] = Kern.Texte.Name(K.Regeln.Berge[f.Ziel].Name), ["art"] = f.Art.ToString().ToLowerInvariant(), ["stand"] = f.Stand.ToString().ToLowerInvariant(), ["von"] = F.TagMonat(f.Abreise), ["bis"] = F.TagMonat(f.Rueckkehr),
         // Für den Zeitstrahl: Tage ab heute
         ["ab_tag"] = f.Abreise.DayNumber - K.Heute.DayNumber, ["bis_tag"] = f.Rueckkehr.DayNumber - K.Heute.DayNumber, ["leiter"] = NameVon(f.Leiter), ["leute"] = Texte(f.Leute.Where(w => w != K.Spieler).Select(NameVon)), ["darf_los"] = K.Expeditionen.DarfLos(f.Nr),
     };

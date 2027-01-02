@@ -52,7 +52,7 @@ public sealed partial class Spielkern
         if (wer.Karte is not { } k || wem.Karte is not { } z || ReferenceEquals(k, z) || !ReferenceEquals(k.Berg, z.Berg)) return Erzaehlt.Nichts; var p = wer.Jetzt(wann); var viel = Erzaehlregeln.WasErSagt(p, p.Sympathie(wem.Jetzt(wann)), hatDortSelbstEtwasVor, imTausch);
         // ANNAHME: Lebensgefährlich nennt er, was er selbst für eine große Gefahr hält
         Func<int, bool> toedlich = _ => false; if (viel is not (Erzaehlt.Alles or Erzaehlt.Nichts)) { var bild = Linienplaner.Bild.Lies(k, Plankopf.Von(wer), Wetter.TagNr(DateOnly.FromDateTime(wann))); toedlich = f => bild.Gefahr[f] >= Linienplaner.Regeln.GefahrGrossAb; }
-        Erzaehlregeln.Weitererzaehlen(z, k, viel, toedlich); return viel;
+        Erzaehlregeln.Weitererzaehlen(z, k, viel, toedlich, wem.Vertraut?.Invoke(wer.Nummer)); return viel;
     }
 
     // ---- Ein kleineres Ziel (P171, P183, P185, P342) -----------------------------------------------------------------------------------------------

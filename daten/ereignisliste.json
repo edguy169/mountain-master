@@ -2458,7 +2458,12 @@
     "frage"
    ],
    "texte": [
-    "karriere_geld.frage_stelle"
+    "karriere_geld.frage_stelle",
+    "karriere_geld.frage_stelle_neu",
+    "karriere_geld.stelle_lohn",
+    "karriere_geld.stelle_bis",
+    "karriere_geld.stelle_lernen",
+    "karriere_geld.stelle_profi"
    ],
    "antworten": [
     "stelle_lassen",
@@ -2468,7 +2473,11 @@
     "beruf",
     "grund",
     "jahre",
-    "klettergeld"
+    "jahre_lernen",
+    "job",
+    "klettergeld",
+    "lohn",
+    "was"
    ],
    "bedingungen": {}
   },
@@ -11667,10 +11676,12 @@
     "karriere_geld.fehlt_nurderlohn",
     "karriere_geld.fehlt_spruch",
     "karriere_geld.fehlt_verwarnung",
-    "karriere_geld.fehlt_kuendigung"
+    "karriere_geld.fehlt_kuendigung",
+    "karriere_geld.er_lohn_abzug"
    ],
    "antworten": [],
    "werte": [
+    "betrag",
     "tage"
    ],
    "bedingungen": {
@@ -13800,6 +13811,8 @@
     "karriere_geld.frage_versicherung_nein_ohneseil",
     "karriere_geld.er_versicherung_kein_geld",
     "karriere_geld.er_versicherung_zahlt",
+    "karriere_geld.er_rettung_rechnung",
+    "karriere_geld.er_rettung_verein",
     "karriere_geld.er_versicherung_geschwindelt",
     "karriere_geld.er_versicherung_krieg"
    ],
@@ -14594,6 +14607,61 @@
    "werte": [
     "wer"
    ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 589,
+   "regel": [
+    "P198"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach dem Ja zum Wiedersehen wird etwas ausgemacht",
+   "auswahl": [],
+   "beispiel": "Was willst du am Sonntag unternehmen?",
+   "kennung": "zuhause.verabredung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_verabredung",
+    "karriere_beziehungen.treffen_ausgefallen",
+    "karriere_beziehungen.mentor_tot"
+   ],
+   "antworten": [
+    "treffen_kino",
+    "treffen_tanzen",
+    "treffen_essen",
+    "treffen_wandern",
+    "treffen_klettergarten",
+    "treffen_bergtour",
+    "treffen_selbst"
+   ],
+   "werte": [
+    "naehe",
+    "tag",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 590,
+   "regel": [
+    "P198"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach der Kindheit beginnt das Leben als Erwachsener",
+   "auswahl": [],
+   "beispiel": "Jetzt bist du erwachsen, deine Woche ist neu eingeteilt.",
+   "kennung": "zuhause.erwachsen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_woche.er_neue_woche"
+   ],
+   "antworten": [],
+   "werte": [],
    "bedingungen": {}
   }
  ]

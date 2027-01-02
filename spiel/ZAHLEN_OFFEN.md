@@ -214,3 +214,15 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | 5A, WM-LÜCKEN A | Haus nach der Trennung | Was der zahlt, der behält | ANNAHME: Die Hälfte von dem, was ein Verkauf bringen würde | So lassen |
 | 02.01.2027 | 5A, WM-LÜCKEN A | Fester Partner | Ab wann er Ja sagt und wie oft im Tagebuch steht, dass er fehlt | ANNAHME: Ab Sympathie 40, derselbe Grund höchstens alle 28 Tage | So lassen |
 | 02.01.2027 | 5A, WM-LÜCKEN A | Fragen zu Krankenhaus, Umzug, Kredit, Haus und Alpenverein | Wie lange man mit der Antwort Zeit hat | ANNAHME: Krankenhaus 3 Tage, Umzug und Kredit 14 Tage, Haus und Alpenverein 30 Tage | So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Nachschub im Abenteuer | Essen und Gas unterwegs bestellen kostet in der Karriere nichts | Je Ort ein Flug mit dem Kleinflugzeug, der Preis ist schon da. Noch nicht eingebaut |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Reise zum Nordpol | Sie kostet nur rund 700 M, im Konzept steht kein Preis | Eigenen Preis festlegen. Noch nicht geändert |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Dauer eines Abenteuers | Wie viele Tage man einplant | ANNAHME: So lange, wie Leute mit dem Können der Stufe brauchen, dazu die übliche Reserve. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Teamgröße beim Abenteuer | Mit wie vielen andere losgehen | ANNAHME: Zu zweit. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Gefahr beim Abenteuer | Wem es zu gefährlich ist | ANNAHME: Aus Ausdauer, Überleben, Orientierung und Nerven, mit denselben Punkten wie bei jeder Tour. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Lust auf Abenteuer | Wer von selbst eines plant | ANNAHME: Leute in Halbrente, Abenteuerlustige und wer davon träumt. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Lernen beim Abenteuer | Orientierung | ANNAHME: Steigt mit der Stufe des Abenteuers. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Kamele | Kauf und Verkauf | ANNAHME: Die Kasse zahlt die geplanten, alle teilen sich, was übrig ist. Wer geholt wird, lässt sie zurück. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Firmen an weiteren Bergen | Wie viele Teams vor 2020, wie groß, welche Saison | ANNAHME: Zahl von 2020 ab dem ersten Jahr, Größe wie am Everest, K2 und Broad Peak im Sommer, übrige in Nepal im Frühjahr. So lassen |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Angebot einer Firma im Herbst | Von welchem Berg es kommt | ANNAHME: Wo mehr Teams sind, öfter. So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F24) | Rekordbuch: fremde Expeditionen | Mit welchem Rang sie im Buch stehen | ANNAHME: mit dem niedrigsten Rang und nicht als frei geklettert | So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F27) | Schneegefahr vergessen | Wo gemessen wird, ob es seit dem Hinschauen Wetter gab | ANNAHME: am höchsten Punkt der Gegend, jeder Neuschnee oder Sturm | So lassen |

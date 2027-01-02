@@ -12,7 +12,7 @@ public sealed partial class Spielkern
     /// <summary>Alles weg, was zur letzten Tour gehört. Die Gegend bleibt geladen, die Welt entsteht für die nächste Tour neu.</summary>
     internal void RaeumeTourAb()
     {
-        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissAbenteuer(); AlleinHeim.Clear(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
+        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissAbenteuer(); AlleinHeim.Clear(); VergissKoerper(); VergissRekorde(); Welt = null; Ansicht.Vergiss();
     }
 
     /// <summary>Jede einzelne Tour ist eine neue Welt (FIX-13, Fund 44): Tote, Verschollene, Einsätze, Linien und Lager der alten gibt es nicht mehr. Nur wer überlebt hat und mitkommt, kennt die anderen noch, die mitkommen.</summary>
@@ -69,7 +69,7 @@ public sealed partial class Spielkern
         bool Mit(int n) => flaschen && ohneFlasche?.Contains(n) != true; double kg = flaschen ? Flaschen_je_Kopf * Welt!.Jahr.SauerstoffflascheKg : 0; var m = leute.Select(l => MitgliedMit(l with { Kg = l.Kg + (Mit(l.Wer) ? kg : 0) + (funk && l.Wer == ich ? Abenteuerumfeld.FunkKg(tag.Year) : 0) }, l.Wer == ich)).ToArray();
         if (flaschen) foreach (var x in m) if (!Mit(x.Nummer)) x.Flaschenplan = Flaschenplan.NurImNotfall; else { while (x.Koerper.Sauerstoff.Teile.Count > 0) x.Koerper.Sauerstoff.Ablegen(0); for (int i = 0; i < Flaschen_je_Kopf; i++) x.Koerper.Sauerstoff.Lade(); x.Flaschenplan = flaschenplan; x.FlascheAbM = Basislagerregeln.FlascheAb; }
         foreach (var x in m.Where(x => x.Spieler)) x.Ziel = ziel;
-        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr ?? Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Neuland = neuland, Nachziehen = m.Any(x => x.Geher.Ausstattung.Hat(Teil.Nachzug)), Funk = funk, Radio = radio }; g.Leute.AddRange(m); return g;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr ?? Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Neuland = neuland, Nachziehen = m.Any(x => x.Geher.Ausstattung.Hat(Teil.Nachzug)), Funk = funk, Radio = radio, Ortsfuehrer = Fuehrerpflicht(tag) }; g.Leute.AddRange(m); return g;
     }
 
     /// <summary>Am Berg wird der Weg geändert (P333). Bis dorthin, wo sie sind, bleibt er gleich. Was schon gegangen ist, zählt weiter.</summary>

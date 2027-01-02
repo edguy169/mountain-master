@@ -17,8 +17,10 @@ public sealed class Bergverzeichnis
     /// <summary>Alle Ziele mit bekannter Lage, in der Reihenfolge der Liste.</summary>
     public IReadOnlyList<Berginfo> Alle { get; }
 
-    public Bergverzeichnis(JsonElement massivliste)
+    /// <param name="abenteuer">Wie die Abenteuer ohne Klettern im Satz heißen, auf Deutsch und Englisch, etwa Südpol (daten/abenteuer.json).</param>
+    public Bergverzeichnis(JsonElement massivliste, JsonElement abenteuer)
     {
+        var namen = abenteuer.GetProperty("abenteuer").GetProperty("liste").EnumerateArray().ToDictionary(a => a.GetProperty("ziel").GetString()!, a => a.GetProperty("name") is var n && n[0].GetString()! is var de && n[1].GetString()! is var en && de != en ? Texte.Zweisprachig(de, en) : n[0].GetString()!, StringComparer.Ordinal);
         var alle = new List<Berginfo>();
         foreach (var m in massivliste.EnumerateArray())
         {
@@ -30,11 +32,11 @@ public sealed class Bergverzeichnis
             {
                 string id = z.GetProperty("id").GetString()!;
                 if (_nachId.ContainsKey(id) || Zahl(z, "lat") is not { } breite || Zahl(z, "lon") is not { } laenge) continue;
-                var b = new Berginfo(id, z.GetProperty("name").GetString()!, Zahl(z, "hoehe") ?? 0, breite, laenge, laender, nr, gebiet,
+                var b = new Berginfo(id, namen.GetValueOrDefault(id) ?? z.GetProperty("name").GetString()!, Zahl(z, "hoehe") ?? 0, breite, laenge, laender, nr, gebiet,
                     z.TryGetProperty("hauptgipfel_8000", out var h) && h.ValueKind == JsonValueKind.True, (int)(Zahl(z, "routen") ?? 0));
                 alle.Add(b);
                 _nachId.Add(id, b);
-                foreach (string l in laender) { if (!_nachLand.TryGetValue(l, out var x)) _nachLand[l] = x = new(); x.Add(b); }
+                if (!Karriereregeln.IstAbenteuer(id)) foreach (string l in laender) { if (!_nachLand.TryGetValue(l, out var x)) _nachLand[l] = x = new(); x.Add(b); }
             }
         }
         Alle = alle;
@@ -45,6 +47,6 @@ public sealed class Bergverzeichnis
 
     public Berginfo this[string id] => _nachId.TryGetValue(id, out var b) ? b : throw new KeyNotFoundException("Dieses Ziel gibt es nicht: " + id);
     public Berginfo? Finde(string id) => _nachId.GetValueOrDefault(id);
-    /// <summary>Alle Ziele in einem Land, Name auf Deutsch.</summary>
+    /// <summary>Alle Berge in einem Land, Name auf Deutsch. Die Abenteuer ohne Klettern gehören nicht dazu.</summary>
     public IReadOnlyList<Berginfo> In(string land) => _nachLand.TryGetValue(land, out var l) ? l : Array.Empty<Berginfo>();
 }

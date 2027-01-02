@@ -376,6 +376,7 @@ public sealed partial class Beziehungsthema
         return new(beruf, j < 1 ? 0 : !l.ArbeitetWieder ? 0 : j >= D.Mutterlohn.VollAb ? 1 : D.Mutterlohn.Halb);
     }
 
+    public bool DarfUeben(int wer, bool leicht) => Babypause(wer) is not { } ende || leicht && K.Heute >= ende.AddMonths(D.Geburt.Leicht - D.Geburt.PauseBis);
     /// <summary>Sobald sie es weiß, also ab dem zweiten Monat, bis ein Jahr nach der Geburt (P201). Bei anderen steht der Tag der Geburt schon im Lebenslauf.</summary>
     public DateOnly? Babypause(int wer)
     {

@@ -62,23 +62,24 @@ public sealed partial class Ruhmthema
     /// <summary>Was über eine Tour zu berichten ist. Je Tour eine Meldung, das Größte zählt.</summary>
     private void TourInDieNews(Fahrt f, Toureintrag t, IReadOnlyList<Chronikeintrag> neu, int[] geheim)
     {
-        if (K.Spieler == 0) return; string ziel = Bergname(t.Ziel); var leute = t.Oben.Count > 0 ? t.Oben.ToArray() : t.Oben.Concat(t.Dabei).ToArray();
-        foreach (int w in t.Tote) Melden(Newsart.Gestorben, Ruhmtexte.Von(t.Ausgang == Tourausgang.Verschwunden ? "karriere_ruhm.news_verschwunden" : "karriere_ruhm.news_tot_berg", ("wer", NameVon(w)), ("ziel", ziel), ("familie", Hinterlaesst(w))), t.Ziel, new[] { w }, AnsehenOderEhrung(w), true);
-        if (t.Ausgang == Tourausgang.Verschwunden) { Melden(Newsart.Vermisst, Ruhmtexte.Von("karriere_ruhm.news_vermisst", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Expedition ? W.AngabeZu(t.Ziel)?.Ruhm * 10 ?? 0 : 0, leute.Max(AnsehenOderEhrung)), true); return; }
+        if (K.Spieler == 0) return; string ziel = Bergname(t.Ziel), ab = Karriereregeln.IstAbenteuer(t.Ziel) ? "_abenteuer" : "";      // ein Abenteuer ohne Klettern hat eigene Sätze (F31)
+        var leute = t.Oben.Count > 0 ? t.Oben.ToArray() : t.Oben.Concat(t.Dabei).ToArray();
+        foreach (int w in t.Tote) Melden(Newsart.Gestorben, Ruhmtexte.Von(t.Ausgang == Tourausgang.Verschwunden ? ("karriere_ruhm.news_verschwunden" + ab) : "karriere_ruhm.news_tot_berg" + ab, ("wer", NameVon(w)), ("ziel", ziel), ("familie", Hinterlaesst(w))), t.Ziel, new[] { w }, AnsehenOderEhrung(w), true);
+        if (t.Ausgang == Tourausgang.Verschwunden) { Melden(Newsart.Vermisst, Ruhmtexte.Von("karriere_ruhm.news_vermisst" + ab, ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Expedition ? W.AngabeZu(t.Ziel)?.Ruhm * 10 ?? 0 : 0, leute.Max(AnsehenOderEhrung)), true); return; }
         // Das Wichtigste zuerst: Berg vor Route vor Stil
         var e = neu.Where(x => x.Art is not (Chronikart.HoechsterPunkt or Chronikart.Sammelziel)).OrderBy(x => Rangfolge(x.Art)).FirstOrDefault();
         if (e is not null)
         {
-            string route = Routenname(e.Ziel, e.Route); string art = "karriere_ruhm.news_" + e.Art.ToString().ToLowerInvariant();
+            string route = Routenname(e.Ziel, e.Route); string art = "karriere_ruhm.news_" + e.Art.ToString().ToLowerInvariant() + ab;
             if (e.Art == Chronikart.Erstbesteigung && _geteilt.TryGetValue(f.Nr, out int mit)) Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_geteilt", ("ziel", ziel), ("wer", NameVon(t.Leiter)), ("mit", NameVon(mit))), t.Ziel, leute.Append(mit).Distinct().ToArray(), t.Wert, false);
             else Melden(Newsart.Rekord, Ruhmtexte.Von(e.Art == Chronikart.NeueRoute && route.Length == 0 ? art + "_ohne_namen" : art, ("ziel", Bergname(e.Ziel)), ("route", route), ("wer", Namen(e.Art is Chronikart.ErsteFrau or Chronikart.ErsterAusDemLand or Chronikart.Juengster or Chronikart.Aeltester ? e.Wer : t.Oben)), ("alter", e.Art is Chronikart.Juengster or Chronikart.Aeltester ? AlterAm(e.Wer[0], e.Tag) * 100 / 36525 : 0), ("land", e.Art == Chronikart.ErsterAusDemLand ? Ruhmtexte.Schluessel("kletterer.land_" + Land(e.Wer[0]).ToLowerInvariant()) : "")), e.Ziel, leute, t.Wert, false);
         }
         else if (t.Oben.Count > 0 && t.Art == 4 && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 8000) Melden(Newsart.Expedition, Ruhmtexte.Von("karriere_ruhm.news_alpinstil", ("ziel", ziel), ("wer", Namen(t.Oben)), ("zahl", t.Oben.Count)), t.Ziel, leute, t.Wert, false);
-        else if (t.Oben.Count > 0) { bool gross = t.Expedition && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 7000; Melden(gross ? Newsart.Expedition : Newsart.Tour, Ruhmtexte.Von(gross ? "karriere_ruhm.news_expedition" : "karriere_ruhm.news_tour", ("ziel", ziel), ("wer", Namen(t.Oben))), t.Ziel, leute, t.Wert, false, gross); }
+        else if (t.Oben.Count > 0) { bool gross = ab.Length == 0 && t.Expedition && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 7000; Melden(gross ? Newsart.Expedition : Newsart.Tour, Ruhmtexte.Von(gross ? "karriere_ruhm.news_expedition" : "karriere_ruhm.news_tour" + ab, ("ziel", ziel), ("wer", Namen(t.Oben))), t.Ziel, leute, t.Wert, false, gross || ab.Length > 0); }
         else if (neu.FirstOrDefault(x => x.Art == Chronikart.HoechsterPunkt) is not null) Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_hoechsterpunkt", ("ziel", ziel), ("hoehe", (int)t.Hoechster), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Wert, (W.AngabeZu(t.Ziel)?.Szene ?? 0)), false);
-        if (t.Drama && t.Tote.Count == 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_knapp", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, leute.Max(AnsehenOderEhrung), true);
+        if (t.Drama && t.Tote.Count == 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_knapp" + ab, ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, leute.Max(AnsehenOderEhrung), true);
         // Eine Rettung ist auch dann eine Meldung, wenn alle heil davonkamen (P194)
-        else if (t.Tote.Count == 0 && t.Gerettet.Count > 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_rettung", ("ziel", ziel), ("wer", Namen(t.Gerettet))), t.Ziel, t.Gerettet.Concat(t.Retter).ToArray(), t.Gerettet.Concat(t.Retter).Max(AnsehenOderEhrung), true);
+        else if (t.Tote.Count == 0 && t.Gerettet.Count > 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_rettung" + ab, ("ziel", ziel), ("wer", Namen(t.Gerettet))), t.Ziel, t.Gerettet.Concat(t.Retter).ToArray(), t.Gerettet.Concat(t.Retter).Max(AnsehenOderEhrung), true);
         foreach (var s in neu.Where(x => x.Art == Chronikart.Sammelziel)) ListeInDieNews(s); _geteilt.Remove(f.Nr);
     }
     /// <summary>Alle hielten ihn für tot, und er kam zurück (P191). Erst steht sein Nachruf in der Zeitung, einen Monat später die Berichtigung.</summary>

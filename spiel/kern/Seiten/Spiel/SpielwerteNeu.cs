@@ -142,10 +142,10 @@ public sealed partial class Spielwerte
     public JsonObject Talent()
     {
         var n = Neu; var z = new List<JsonNode?> { Zeile("talent", "seite.talent_talent", T(Bezeichnungen.Schluessel(n.Talent)), Talente.Count), Zeile("schwerpunkt", "seite.talent_schwerpunkt", T(Bezeichnungen.Schluessel(n.Schwerpunkt))) }; if (!OhnePunkte) z.Add(Zeile("punkte", "seite.talent_punkte", n.Punkte.ToString(), n.PunkteWahl.Count));
-        if (_z.Kindheit.Length > 0) { z = z.Take(2).ToList(); var kind = NeuWerte(NeuerSchritt.Talent, z); kind["hinweis"] = Talenthinweis(); kind["faehigkeiten"] = new JsonArray(); kind["uebrig"] = ""; return kind; }      // was man kann, lernt man erst noch
+        if (_z.Kindheit.Length > 0) { z = z.Take(2).ToList(); var kind = NeuWerte(NeuerSchritt.Talent, z); kind["hinweis"] = Talenthinweis(); kind["erklaerung"] = T("seite.talent_erklaerung_vorlage"); kind["faehigkeiten"] = new JsonArray(); kind["uebrig"] = ""; return kind; }      // was man kann, lernt man erst noch
         // Über 50 hat man schon etwas hinter sich (Auftrag ALTER). Man sieht es, kann neu würfeln oder es weglassen
         if (n.KenntVerschleiss) { if (n.Verschleisswurf is null) n.WuerfleVerschleiss(W); z.Add(Zeile("verschleiss", "seite.talent_verschleiss", T(n.Verschleisswurf == 0 ? "seite.talent_verschleiss_ohne" : "seite.talent_verschleiss_mit"))); if (n.Verschleisswurf != 0) z.Add(Zeile("verschleiss_neu", "seite.talent_verschleiss_was", Verschleisstext(n.Verschleiss))); }
-        var o = NeuWerte(NeuerSchritt.Talent, z); o["hinweis"] = Talenthinweis(); o["faehigkeiten"] = Liste(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => new JsonObject { ["id"] = ((Faehigkeit)i).Code(), ["name"] = T(Bezeichnungen.Schluessel((Faehigkeit)i)), ["wert"] = Koennenswert((Faehigkeit)i, n.Werte[i], n.Alter, n.KenntVerschleiss ? n.Verschleiss : Array.Empty<Dauerschaden>()), ["mehr"] = KannMehr(i), ["weniger"] = n.Werte[i] > 1 }));
+        var o = NeuWerte(NeuerSchritt.Talent, z); o["hinweis"] = string.Join(" ", new[] { n.Einzeltour || n.Vorlage is not null ? "" : string.Join(" ", n.Hinweise().Select(h => T(h.Schluessel))), Talenthinweis() }.Where(x => x.Length > 0)); o["erklaerung"] = T(OhnePunkte ? "seite.talent_erklaerung_vorlage" : "seite.talent_erklaerung"); o["faehigkeiten"] = Liste(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => new JsonObject { ["id"] = ((Faehigkeit)i).Code(), ["name"] = T(Bezeichnungen.Schluessel((Faehigkeit)i)), ["wert"] = Koennenswert((Faehigkeit)i, n.Werte[i], n.Alter, n.KenntVerschleiss ? n.Verschleiss : Array.Empty<Dauerschaden>()), ["mehr"] = KannMehr(i), ["weniger"] = n.Werte[i] > 1 }));
         o["uebrig"] = OhnePunkte ? "" : T(Uebrig == 1 ? "seite.spiel_ein_punkt_uebrig" : "seite.spiel_punkte_uebrig", ("zahl", Uebrig)); return o;
     }
     /// <summary>Warum Talentstufen fehlen (FIX-15, F03). Leer, wenn alle da sind.</summary>
@@ -155,7 +155,7 @@ public sealed partial class Spielwerte
         var n = Neu; switch (zeile) { case "talent": n.Talent = Naechstes(Talente, n.Talent, richtung); break; case "schwerpunkt": n.Schwerpunkt = (Schwerpunkt)Kreis((int)n.Schwerpunkt, richtung, Enum.GetValues<Schwerpunkt>().Length); break; case "punkte" when !OhnePunkte: n.Punkte = Naechstes(n.PunkteWahl, n.Punkte, richtung); break; case "verschleiss" when n.KenntVerschleiss: if (n.Verschleisswurf == 0) n.WuerfleVerschleiss(W); else n.Verschleisswurf = 0; return; case "verschleiss_neu" when n.KenntVerschleiss: n.WuerfleVerschleiss(W); return; default: return; }
         PassePunkteAn();
     }
-    public void TalentWuerfeln() { Neu.WuerfleTalent(W); if (Neu.KenntVerschleiss && Neu.Verschleisswurf != 0) Neu.WuerfleVerschleiss(W); }
+    public void TalentWuerfeln() { Neu.WuerfleTalent(W); Neu.TauscheUnpassende(W); if (Neu.KenntVerschleiss && Neu.Verschleisswurf != 0) Neu.WuerfleVerschleiss(W); }
     public void FaehigkeitAendern(string id, int richtung) { int i = Begriffe.FaehigkeitCodes.ToList().IndexOf(id); if (i < 0) return; if (richtung > 0 && KannMehr(i)) Neu.Werte[i]++; else if (richtung < 0 && Neu.Werte[i] > 1) Neu.Werte[i]--; }
 
     // ---- Charakter, Körper und Vorlieben -----------------------------------------------------------------------------------------------------

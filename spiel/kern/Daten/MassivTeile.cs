@@ -25,6 +25,8 @@ public sealed class Route
     public required bool Versuch { get; init; }
     /// <summary>Leichtester Weg oder üblicher Abstieg. Den kennt jeder, sobald der Berg bestiegen ist (P335).</summary>
     public required bool LeichtesterWeg { get; init; }
+    /// <summary>Ein reiner Abstieg, zum Abseilen oder Hinuntergehen. Hinauf klettert ihn niemand, zur Wahl steht er nur als Weg hinunter (WM-FUNDE 3, V F1).</summary>
+    public bool NurHinunter => Id.Contains("_ABSTIEG", StringComparison.Ordinal);
     public required string? Grad { get; init; }
     public required int WertFels { get; init; }
     public required int WertEis { get; init; }

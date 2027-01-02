@@ -38,6 +38,8 @@ public sealed record Bergereignis(Ereignisart Art, DateOnly Tag, double Uhr, int
     /// <summary>Dieselben Werte wie ein anderes Ereignis, aus dem dieses entstand.</summary>
     internal Bergereignis Wie(Bergereignis e) { if (e._angaben is { } a) foreach (var (k, v) in a) (_angaben ??= new(StringComparer.Ordinal)).TryAdd(k, v); return this; }
     internal static JsonObject? Speichern(IReadOnlyDictionary<string, object>? a) => a is not { Count: > 0 } ? null : new(a.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)(x.Value switch { string s => JsonValue.Create(s), int i => JsonValue.Create(i), _ => new JsonArray(Convert.ToDouble(x.Value, System.Globalization.CultureInfo.InvariantCulture)) }))));
+    /// <summary>Nimmt einen Wert wieder weg, damit ihn kein Satz nennt.</summary>
+    internal void Ohne(string name) => _angaben?.Remove(name);
     internal static Dictionary<string, object>? LadenAngaben(JsonNode? n) => (n as JsonObject)?.ToDictionary(x => x.Key, x => x.Value is JsonArray k ? k[0]!.GetValue<double>() : x.Value!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)x.Value.GetValue<string>() : x.Value.GetValue<int>(), StringComparer.Ordinal);
 
     private static JsonArray? Liste(IReadOnlyList<int>? x) => x is null ? null : new(x.Select(n => (JsonNode?)n).ToArray());

@@ -43,6 +43,8 @@ public sealed class Berggruppe
     public List<Mitglied> Leute { get; } = new();
     /// <summary>Wer führt, null in einer Gruppe ohne Chef.</summary>
     public Mitglied? Fuehrer { get; set; }
+    /// <summary>Ist ein Führer von dort mit seinen Helfern dabei, wie er am Kilimandscharo seit 1991 vorgeschrieben ist? Er steht nicht in der Gruppe, aber einer von ihnen bringt Kranke hinunter (FIX-16).</summary>
+    public bool Ortsfuehrer { get; set; }
     internal Kleinfrage? Klein;
     /// <summary>Wer unter Freunden deutlich vorne liegt (P182). Er hat nicht das letzte Wort, sein Wort zählt nur mehr.</summary>
     public Mitglied? Anfuehrer { get; set; }
@@ -198,6 +200,8 @@ public sealed class Berggruppe
     /// <summary>Was die letzte Panik ausgelöst hat, und um wen es ging.</summary>
     internal Erlebnis PanikWarum; internal int? PanikUm;
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
+    /// <summary>Für sie wurde schon einmal gerufen, ohne dass jemand kommen musste (WM-FUNDE V F3).</summary>
+    internal readonly List<int> UmsonstGerufen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>
     internal int[]? Angesagt;

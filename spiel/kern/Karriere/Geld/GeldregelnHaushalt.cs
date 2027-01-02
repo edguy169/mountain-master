@@ -63,6 +63,18 @@ public sealed partial class Geldregeln
     /// <summary>So viel Kredit trägt eine Rate von 1 M im Monat.</summary>
     public double JeRate(int jahre) { double i = Zins(jahre) / 12; return (1 - Math.Pow(1 + i, -12 * jahre)) / i; }
     public int Rate(int betrag, int jahre) => (int)Math.Ceiling(betrag / JeRate(jahre));
+    /// <summary>
+    /// Was im Monat Nummer <paramref name="monat"/> (ab 1) fällig ist. Die Rate ist auf ganze M aufgerundet, darum ist die letzte kürzer und danach kommt nichts mehr.
+    /// Sonst kostet ein winziger Kredit ein Mehrfaches (WM-FUNDE O F15).
+    /// </summary>
+    public int Faellig(int betrag, int jahre, int monat)
+    {
+        double i = Zins(jahre) / 12, q = Math.Pow(1 + i, monat - 1); int rate = Rate(betrag, jahre);
+        double offen = betrag * q - rate * (i > 0 ? (q - 1) / i : monat - 1);
+        return monat > 12 * jahre || offen <= 0.005 ? 0 : Math.Min(rate, (int)Math.Ceiling(offen * (1 + i) - 0.005));
+    }
+    /// <summary>Nach so vielen Monaten ist der Kredit weg.</summary>
+    public int Laufmonate(int betrag, int jahre) { int m = 12 * jahre; while (m > 1 && Faellig(betrag, jahre, m) == 0) m--; return m; }
     public double Restschuld(int betrag, int jahre, int monate)
     {
         if (monate >= 12 * jahre) return 0;

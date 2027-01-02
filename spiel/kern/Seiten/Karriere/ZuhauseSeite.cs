@@ -13,11 +13,11 @@ public sealed class ZuhauseSeite : Blattseite
         new Angabe("angebot", Typ.Liste, "Kennungen, die man in den Wochenplan legen kann"),
         new Angabe("halte", Typ.Liste, "Bei was das Spiel anhält, je grund, name, an und fest (ja, wenn es sich nicht abschalten lässt)"), new Angabe("halte_titel", Typ.Text, "Überschrift über den Häkchen"))
     {
-        Auswahl("antworten", "Eine Frage beantworten (Antwort werte)", d => { K.Fragen.Beantworte(Zahl(d, "nr"), Zahl(d, "wahl")); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Frage"), new Angabe("wahl", Typ.Zahl, "Stelle der Antwort ab 0"));
+        Entscheidung("antworten", "Eine Frage beantworten (Antwort werte)", d => { K.Fragen.Beantworte(Zahl(d, "nr"), Zahl(d, "wahl")); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Frage"), new Angabe("wahl", Typ.Zahl, "Stelle der Antwort ab 0"));
         var tag = new[] { new Angabe("tag", Typ.Zahl, "Abstand in Tagen ab heute"), new Angabe("erste", Typ.Text, "Kennung"), new Angabe("erste_angabe", Typ.Text, "etwa die Fähigkeit, sonst leer"), new Angabe("zweite", Typ.Text, "Kennung, leer für einen ganzen Tag"), new Angabe("zweite_angabe", Typ.Text, "wie bei der ersten") };
-        Auswahl("tag_setzen", "Nur diesen Tag anders belegen (Antwort werte)", d => { K.Kalender.SetzeTag(Datum(d), Plan(d)); return null; }, tag);
-        Auswahl("wochentag_setzen", "Diesen Wochentag von jetzt an so belegen (Antwort werte)", d => { K.Kalender.SetzeWochentag(Datum(d).DayOfWeek, Plan(d)); return null; }, tag);
-        Auswahl("tag_wie_immer", "An diesem Tag gilt wieder der Wochenplan (Antwort werte)", d => { K.Kalender.SetzeTag(Datum(d), null); return null; }, tag[0]);
+        Entscheidung("tag_setzen", "Nur diesen Tag anders belegen (Antwort werte)", d => { if (!Vorbei) K.Kalender.SetzeTag(Datum(d), Plan(d)); return null; }, tag);
+        Entscheidung("wochentag_setzen", "Diesen Wochentag von jetzt an so belegen (Antwort werte)", d => { if (!Vorbei) K.Kalender.SetzeWochentag(Datum(d).DayOfWeek, Plan(d)); return null; }, tag);
+        Entscheidung("tag_wie_immer", "An diesem Tag gilt wieder der Wochenplan (Antwort werte)", d => { if (!Vorbei) K.Kalender.SetzeTag(Datum(d), null); return null; }, tag[0]);
         Auswahl("halt_setzen", "Bei diesem Grund anhalten oder nicht (Antwort werte)", d =>
         {
             if (Enum.TryParse<Anhaltegrund>(Text(d, "grund"), true, out var g) && !Kalender.Immer.Contains(g)) K.Kalender.SetzeHalt(g, d["an"]!.GetValue<bool>());
@@ -35,8 +35,10 @@ public sealed class ZuhauseSeite : Blattseite
 
     protected override IEnumerable<Block> Bloecke()
     {
-        int ich = K.Spieler; if (!K.SpielerLebt) { yield return new Block("ende", T("karriere_zuhause.ende"), "breit", true, Array.Empty<Blattzeile>()) { Text = new[] { K.Bestand.Finde(ich) is { Todestag: { } t } m ? T("karriere_zuhause.gestorben", ("name", m.Name), ("tag", F.Tag(t))) : T("karriere_zuhause.niemand") } }; yield break; }
+        int ich = K.Spieler; if (!K.SpielerLebt) { yield return EndeBlock; yield break; }
         yield return Jetzt(ich); if (Fuehrung(ich) is { } fuehrung) yield return fuehrung; if (Rueckblick() is { } rueck) yield return rueck;
+        // Mitten in einer Fahrt steht hier die laufende, und von ihr aus geht es weiter (WM-FUNDE, O F4 und S F28)
+        if (K.Fahrten.Laufende(ich) is { } jetzt) yield return new Block("laeuft", T("karriere_reise.ort_" + jetzt.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(jetzt.Ziel))), "rechts", true, new[] { new Blattzeile(T("karriere_reise.daheim_am"), F.Tag(jetzt.Rueckkehr)), new Blattzeile(T("karriere_fahrt.wer"), jetzt.Leute.Any(w => w != ich && K.Bestand.Lebt(w)) ? Namen(jetzt.Leute.Where(w => w != ich && K.Bestand.Lebt(w))) : T("karriere_fahrt.allein")) }, Zu("zur_reise", T("karriere_zuhause.ansehen"), Karriereseitennamen.Reise) with { Haupt = true }) { Foto = Foto(jetzt.Ziel, jetzt.Route, Th?.Linien.GetValueOrDefault(jetzt.Nr)) };
         var naechste = K.Fahrten.Naechste(ich); if (naechste is not null) yield return new Block("naechste", T("karriere_zuhause.naechste"), "rechts", true, new[] { new Blattzeile(T("karriere_fahrt.wann"), Von(naechste.Abreise, naechste.Rueckkehr)), new Blattzeile(T("karriere_fahrt.wer"), naechste.Leute.Count > 1 ? Namen(naechste.Leute.Where(w => w != ich)) : T("karriere_fahrt.allein")) }, Oeffne(naechste.Nr, "fahrt")) { Foto = Foto(naechste.Ziel, naechste.Route, Th?.Linien.GetValueOrDefault(naechste.Nr)) };
         yield return new Block("arbeit", T("karriere_zuhause.arbeit"), "links", false, new[]
         {
@@ -58,7 +60,8 @@ public sealed class ZuhauseSeite : Blattseite
         if (K.Zeit.WohntBei(ich) is { Length: > 0 } dort) { var (tage, kosten) = K.Zeit.Heimweg(ich); l.Add(new Blattzeile(T("karriere_zuhause.dort", ("berg", Bergname(dort))), T("karriere_zuhause.heimweg", ("tage", Tage(tage)), ("m", M(kosten))), "", new[] { new Knopf("heim", T("karriere_zuhause.heimfahren"), () => { K.Verteiler.Schritt(() => K.Planung.FahrHeim(ich)); return Zeitlauf.Hin(K, Name); }), Zu("heimweg", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = -1) }.Take(K.Zeit.Heimwege().Count < 2 ? 1 : 2).ToArray())); }
         foreach (var f in K.Fahrten.Von(ich).Where(f => f.Stand == Fahrtstand.Geplant)) foreach (var x in K.Expeditionen.Fristen(f.Nr).Where(x => !x.Erledigt).OrderBy(x => x.Bis).Take(1)) l.Add(new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), T("karriere_zuhause.frist", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(x.Bis))), "", Oeffne(f.Nr, "frist")));
         foreach (var f in Rostet) if (K.Leute.FehltForm(ich, f) >= 1) l.Add(new Blattzeile(T("karriere_zuhause.laesst_nach", ("was", T(Bezeichnungen.Schluessel(f)))), T("karriere_zuhause.form_weg", ("punkte", F.Zahl(K.Leute.FehltForm(ich, f), 1))), "achtung"));
-        if (l.Count == 0) l.Add(new Blattzeile(T(K.Fahrten.Naechste(ich) is null ? "karriere_zuhause.nichts" : "karriere_zuhause.ruhig"), "", "", K.Fahrten.Naechste(ich) is null ? new[] { new Knopf("planen", T("karriere_zuhause.tour_planen"), () => { A.Plan = new Tourplan(); return Karriereseitennamen.Tour; }, "", true) } : Array.Empty<Knopf>()));
+        if (l.Count == 0 && K.Fahrten.Laufende(ich) is { } unterwegs) l.Add(new Blattzeile(T(unterwegs.Stand == Fahrtstand.AmBerg ? "karriere_zuhause.am_berg_weiter" : "karriere_reise.ort_" + unterwegs.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(unterwegs.Ziel))), "", "", Zu("weiter_reise", T("karriere_zuhause.zur_reise"), Karriereseitennamen.Reise) with { Haupt = true }));
+        else if (l.Count == 0) l.Add(new Blattzeile(T(K.Fahrten.Naechste(ich) is null ? "karriere_zuhause.nichts" : "karriere_zuhause.ruhig"), "", "", K.Fahrten.Naechste(ich) is null ? new[] { new Knopf("planen", T("karriere_zuhause.tour_planen"), () => { A.Plan = new Tourplan(); return Karriereseitennamen.Tour; }, "", true) } : Array.Empty<Knopf>()));
         return new Block("jetzt", T("karriere_zuhause.jetzt"), "breit", true, l.Take(Hoechstens).ToArray());
     }
 

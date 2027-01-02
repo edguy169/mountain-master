@@ -76,6 +76,20 @@ public sealed partial class Geldthema
         if (Fuehrt(t.Wer, t.Tag) is { } f && t.Tag == f.Von.AddDays(f.Tage - 1)) Melde(new Gefuehrt(t.Wer, f));
     }
 
+    /// <summary>Die Führungstage, die in diesem Monat im Wochenplan stehen, mal Tageslohn (WM-FUNDE O F7). Nur der Spieler hat einen Plan.</summary>
+    public int? Fuehrlohn(int wer)
+    {
+        if (!IstSpieler(wer) || Beruf(wer) != Berufe.Bergfuehrer) return null;
+        var erster = new DateOnly(K.Heute.Year, K.Heute.Month, 1); double tage = 0;
+        for (var t = erster; t.Month == erster.Month; t = t.AddDays(1))
+        {
+            var p = K.Kalender.Am(t);
+            if (p.Erste.Was == "arbeit") tage += p.Zweite is null ? 1 : .5;
+            if (p.Zweite?.Was == "arbeit") tage += .5;
+        }
+        return (int)Math.Round(Math.Min(tage, R.Fuehrertage(K.Heute.Month, ImSueden(wer))) * R.Tageslohn(Berufe.Bergfuehrer, Land(wer), K.Heute.Year, K.Ruhm.Lebenswerk(wer)));
+    }
+
     /// <summary>Nach einem Todesfall ist für diesen Monat Schluss, dafür gilt dieselbe Grenze wie für volle Tage. ANNAHME</summary>
     public void KeineKunden(int fuehrer) { if (_geld.Finde(fuehrer) is { } g) g.Gefuehrt = Math.Max(g.Gefuehrt, R.Fuehrertage(K.Heute.Month, ImSueden(fuehrer))); }
 
