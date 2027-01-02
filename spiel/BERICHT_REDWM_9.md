@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind fünfunddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind sechsunddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -299,6 +299,15 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Nachstellen:** New career, Start as a child, Go on, Go on. **Bekommen:** doppeltes "the" (1 von 1 Lauf, Heimat Berchtesgaden).
 - **Ursache:** offen. Der Text (`texte/karriere_kindheit.en.json`, `t7_vor`) hat selbst kein "the", es kommt zweimal beim Einsetzen dazu.
 - **Wo noch:** andere Kindheitstouren und andere Heimatorte nicht durchprobiert. **Vorschlag:** den Artikel nur an einer Stelle anhängen.
+
+### F36, Art 16 (Rückfrage), Schwere B: "Really?" bleibt scharf, auch Tage später
+- **Was der Spieler erlebt:** Man drückt auf "Quit" beim Beruf, der Knopf fragt "Really?". Man überlegt es sich anders, geht weg und lässt Zeit vergehen. Kommt man zurück, steht dort immer noch "Really?", und ein einziger Druck kündigt.
+- **Nachstellen:** `redwm9/proben/p72.py` (`!karriere heim`): Quit einmal drücken, Welt, Zuhause, ein Tag weiter, Arbeit, noch einmal drücken. Danach "No job". Bild `redwm9/bilder/F36_wirklich_bleibt.jpg` (Trennen, nach dem Zurückkommen).
+- **Erwartet:** Wer die Seite verlässt, hat Nein gesagt.
+- **Bekommen:** Die Frage gilt weiter. Einen Knopf "Nein" gibt es bei diesen Fragen nicht.
+- **Ursache:** `Seiten/Karriere/Lebensseite.cs:26 bis 29`: `_sicher` wird beim Verlassen der Seite nicht geleert.
+- **Wo noch:** gesehen bei Kündigen, Trennen ("Break up") und "Part ways" beim Mentor. Aus dem Code dieselbe Art (nicht gedrückt): Berufswechsel, Wohnung und Auto kaufen oder verkaufen, Umziehen, ohne Genehmigung gehen, Expedition verkleinern. Das Absagen einer Fahrt merkt sich die Frage ebenso, hat aber einen Nein Knopf.
+- **Vorschlag:** Die Frage beim Seitenwechsel und beim Zeitweiterlaufen vergessen.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
