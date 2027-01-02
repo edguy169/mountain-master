@@ -65,7 +65,7 @@ public sealed class Sicherung
     {
         int f = st.Feld; double summe = gefuehlt ?? st.Summe;
         double zeit = summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer;
-        zeit /= vorn.Wagemut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1);
+        zeit /= vorn.Sicherungsmut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1);
         var (haelt, minuten) = TeilHier(leute, f, tag, uhr);
         // Was schon steckt, hängt er zuerst ein, das dauert eine halbe Minute. In der übrigen Zeit legt er eigene
         bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null; var (anteil, alt) = Steckt(f, eigene, neuBohren, tag);

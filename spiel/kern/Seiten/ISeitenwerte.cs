@@ -51,6 +51,7 @@ public interface ISeitenwerte
     void TeamZurRoute();
     void TeamZielAendern(string zeile, int richtung);
     void VorlageAendern(int richtung);
+    void StufeUmschalten();
     void AusVorlage();
     void GewuerfeltDazu();
     void PersonWeg(int nr);

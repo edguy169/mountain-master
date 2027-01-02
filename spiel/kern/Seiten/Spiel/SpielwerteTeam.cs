@@ -30,7 +30,7 @@ public sealed partial class Spielwerte
                     ["ich"] = ich, ["leitet"] = WaehltLeiter && n == Leiternummer, ["kann_leiten"] = WaehltLeiter && n != Leiternummer, ["werte"] = Faehigkeitsliste(k), ["gesicht"] = Gesicht(k),
                 };
             })),
-            ["abenteuer"] = IstAbenteuer, ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
+            ["abenteuer"] = IstAbenteuer, ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["stufenwahl"] = _z.StufeFest ? T("seite.team_stufe_fest", ("vorlage", T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])))) : T("seite.team_stufe_passend"), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
         };
     }
     /// <summary>Einen Leiter gibt es nur bei einer Expedition mit Lagern und mehr als einem Menschen.</summary>
@@ -53,7 +53,7 @@ public sealed partial class Spielwerte
     {
         Sicher(); if (_t.Laeuft && !_t.Umbesetzen) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes) SchickeGeparkteHeim(); if (Eigenes && Allein && !IstAbenteuer) SetzeStil(Expeditionsart.Alpinstil);
         var (von, bis) = !Eigenes || IstAbenteuer ? (2, 4) : _z.Stil switch { Expeditionsart.Belagerung => (8, 12), Expeditionsart.Unterstuetzt => (2, 8), Expeditionsart.Selbststaendig => (2, 6), _ => (2, 4) };
-        int zahl = (int)W.RandInt(von, bis) - (Eigenes ? 1 : 0); foreach (var k in Gewuerfelt(t, zahl, null)) Nimm(t, k, -VorlageVon(k));
+        int zahl = (int)W.RandInt(von, bis) - (Eigenes ? 1 : 0); foreach (var k in Gewuerfelt(t, zahl, WuerfelStufe)) Nimm(t, k, -(WuerfelStufe is { } f ? (int)f : VorlageVon(k)));
     }
     private static int VorlageVon(Kletterer k) => k.Koennen.Max() + (k.Schwerpunkt == Schwerpunkt.Allrounder ? 1 : 0) is var s ? Math.Clamp(s, (int)Vorlagenstufe.Amateur, (int)Vorlagenstufe.Elite) : 0;
 
@@ -101,12 +101,15 @@ public sealed partial class Spielwerte
         if (_kern.Gelaende is { } g && g.Ordner == _z.Gebiet && _z.Linien.Gewaehlt is { } l) return Anspruch.Aus(l.Felder.Max(f => g.Fels[f]), l.Felder.Max(f => g.Eis[f]), b.Hoehe); return Anspruch.Aus(Routen(b)[0], b.Hoehe, _z.Frei);
     }
 
+    /// <summary>Die Stufe für "Random", null heißt passend zur Route (P334).</summary>
+    private Vorlagenstufe? WuerfelStufe => _z.StufeFest ? Stufen[_z.Vorlage] : null;
+    public void StufeUmschalten() => _z.StufeFest = !_z.StufeFest;
     public void VorlageAendern(int richtung) => _z.Vorlage = Kreis(_z.Vorlage, richtung, Stufen.Length);
     public void AusVorlage() { Sicher(); Dazu(Gezeigt, false); }
     public void GewuerfeltDazu() { Sicher(); Dazu(Gezeigt, true); }
     private void Dazu(TeamStand t, bool gewuerfelt)
     {
-        if (_t.Laeuft && !_t.Umbesetzen || t.Leute.Count >= HoechstensLeute) return; var k = Gewuerfelt(t, 1, gewuerfelt ? null : Stufen[_z.Vorlage])[0]; Nimm(t, k, gewuerfelt ? -VorlageVon(k) : (int)Stufen[_z.Vorlage]);
+        if (_t.Laeuft && !_t.Umbesetzen || t.Leute.Count >= HoechstensLeute) return; var k = Gewuerfelt(t, 1, gewuerfelt ? WuerfelStufe : Stufen[_z.Vorlage])[0]; Nimm(t, k, !gewuerfelt ? (int)Stufen[_z.Vorlage] : -(WuerfelStufe is { } f ? (int)f : VorlageVon(k)));
     }
     private void Nimm(TeamStand t, Kletterer k, int woher) { t.Leute.Add(k.Nummer); _z.Woher[k.Nummer] = woher; if (ReferenceEquals(t, _z.Teams[0]) && t.Leute.Count > 1 && Allein) { SchickeGeparkteHeim(); SetzeStil(Expeditionsart.Alpinstil); } }
     private void Weg(TeamStand t, int nummer) { if (!t.Leute.Remove(nummer)) return; if (_t.Umbesetzen && _t.TeamVorher.Contains(nummer)) return; _z.Woher.Remove(nummer); if (_kern.Kartei.Finde(nummer) is { } k) _kern.Kartei.Entferne(k); }
