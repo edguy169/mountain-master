@@ -447,18 +447,22 @@ Aus KARTEN-S 10 (Abschnitt 5 und 6 in `KARTEN_STELLEN.md`): Die Leute schätzen 
 5. **Anpassen** nicht, wenn die Runde durch einen gefährlichen Hang führt.
 6. Dieselben Grenzen wie überall, kein neuer Wert, keine Regel nur für einen Berg. Bericht `spiel/BERICHT_EICHEN_R.md`, Messung Manaslu, Annapurna, Dhaulagiri vorher und nachher.
 
-# EICHEN-S, zweite Runde (Betreuer, 02.01.2027, 10:45, Chat S4e)
+# EICHEN-S, geteilt (Betreuer, 02.01.2027, 10:50, Chat S4e)
 
-EICHEN-Q ist angenommen. Offen sind die Jahrzehnte, Dhaulagiri, Cho Oyu, Manaslu, Matterhorn, Mount Cook, Kilimandscharo.
+Entscheidung des Auftraggebers: **Der Prototyp wird erst geeicht, wenn alles andere am Prototyp erledigt ist. Der World Mode erst, wenn alles am World Mode und das Eichen des Prototyps fertig sind.** EICHEN-Q ist angenommen.
 
-**Sofort, unabhängig von der Karte**
+## S1 Ursachen, jetzt. Nur bauen, keine Werte drehen
 1. **Plan mit dem üblichen Wind der Jahreszeit** statt einem einzigen guten Tag (Vorschlag G1, `BERICHT_WETTER.md`).
-2. **Kilimandscharo:** Ist ein Führer dabei, geht der Kranke mit ihm oder einem Helfer hinunter und der Rest weiter. Gilt für jede geführte Gruppe, nicht nur dort.
-3. **Jahrzehnte, Ursache:** Je Mitglied 45 Wege durch die Gefahr, 1970 wie 2015. In echt gehen Mitglieder heute viel seltener durch den Gefahrenbereich, weil Hochträger tragen, Lager bauen und Seile legen, und weil man seltener und schneller hinaufgeht. Nachsehen, was das Konzept zu Zahl und Aufgaben der Hochträger, zu Gästen von Firmen und zu Stilen je Jahr sagt, und ob die Messung und die Expeditionen sich daran halten. Zählen, wer die 45 Wege geht. Fehlt etwas im Konzept, als Vorschlag in den Bericht, nicht erfinden.
-4. **Aus RED (`BERICHT_REDWM_5.md` F4, F5, F6):** An der Nordwand ist es besser, Haken daheim zu lassen. Waghalsige sterben am Eiger seltener und kommen am Everest seltener hinauf. Ursache suchen.
-5. **Zu jeder echten Zahl die Jahre,** aus denen sie stammt, in `EICHEN_ECHTE_ZAHLEN_v2.md` nachtragen, soweit die Quelle dort es hergibt.
+2. **Geführte Gruppen:** Ist ein Führer dabei, geht der Kranke mit ihm oder einem Helfer hinunter und der Rest weiter. Gilt überall, nicht nur am Kilimandscharo.
+3. **Jahrzehnte, Ursache:** Je Mitglied 45 Wege durch die Gefahr, 1970 wie 2015. Zählen, wer diese Wege geht. Nachsehen, was das Konzept zu Zahl und Aufgaben der Hochträger, zu Gästen von Firmen und zu Stilen je Jahr sagt. Was dort steht und im Spiel fehlt, bauen. Was im Konzept fehlt, als Vorschlag in den Bericht.
+4. **Aus RED (`BERICHT_REDWM_5.md` F4, F5, F6):** An der Nordwand ist es besser, Haken daheim zu lassen. Waghalsige sterben am Eiger seltener und kommen am Everest seltener hinauf. Ursache suchen und beheben.
+5. **Zu jeder echten Zahl die Jahre** in `EICHEN_ECHTE_ZAHLEN_v2.md` nachtragen, soweit die Quelle dort es hergibt.
+6. **Schlussmessung vorbereiten:** Liste der Berge und Jahre, Befehle in Stücken unter 20 Minuten, damit S2 sofort starten kann.
 
-**Sobald G1 KARTEN-S 11 meldet**
-6. Steine, Spalten (Flicken 5) und alle Berge neu messen, dann noch einmal mit den Jahrzehnten.
+Kurze Läufe sind nur erlaubt, um zu sehen, ob eine Änderung wirkt. Bericht `spiel/BERICHT_EICHEN_S1.md`.
 
-Frage 1 wie Punkt 3, Frage 2 ja, Frage 3 macht WM-LEUTE, Frage 4 wie vorgeschlagen. Bericht `spiel/BERICHT_EICHEN_S.md`.
+## S2 Eichen, erst nach Freigabe durch den Betreuer
+Bedingung: S1, FIX-15 D (5G), KARTEN-S 11 (G1), STABIL (5H) und die Texte des Prototyps (TEXTE 2, Punkte 1 bis 3) sind abgenommen, die kurze Nachkontrolle ist durch.
+Dann alle Berge messen, Steine, Spalten (Flicken 5), Dhaulagiri, Cho Oyu, Manaslu, Matterhorn, Mount Cook, Kilimandscharo, danach 1970, 1985 und 2015.
+
+Zu den Fragen aus EICHEN-Q: 1 wie Punkt 3, 2 ja, 3 macht WM-LEUTE, 4 wie vorgeschlagen.

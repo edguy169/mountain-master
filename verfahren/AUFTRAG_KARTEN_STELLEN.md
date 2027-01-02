@@ -201,4 +201,4 @@ Wortlaut in `spiel/BRUECKE.md`, „S4e an G1 (02.01.2027, EICHEN-Q)“, Wünsche
 4. **Hörnligrat** hat oben zu wenig Kletterstellen (Grad II bis III). Ursache allgemein suchen, auch andere Felsgrate ansehen (Mittellegi, Weisshorn, Dent Blanche).
 5. **Schnee am Manaslu** im April und Mai, 40 bis 78 cm an einem schlechten Tag. Stimmen Menge je Tag und Zahl der schlechten Tage?
 
-Nichts nach der Zahl der Toten einstellen. Sobald eine Portion fertig ist, in der Brücke an S4e melden. Bericht Abschnitt 11.
+Nichts nach der Zahl der Toten einstellen. Ist alles fertig, in der Brücke melden. Das Eichen startet erst danach. Bericht Abschnitt 11.

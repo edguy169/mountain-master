@@ -94,3 +94,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **2.1., 0:50 Uhr:** S6 (Reiseart) und G1 (KARTEN-S 10, Weg am Manaslu berichtigt) angenommen. Neu: G1 `AUFTRAG_WETTER.md`, S6 WM-LÜCKEN B. S4c bekommt nach EICHEN-P EICHEN-R.
 
 **02.01.2027, 10:45 Uhr:** Alle Abgaben der Nacht gelesen und angenommen: EICHEN-P, EICHEN-Q, WETTER, TEXTE 1, FIX-14 E, FIX-15 A bis C, WM-BEHEBEN B und C, WM-LÜCKEN A und B, RED World Mode 1, 5, 9 und K2, RED Prototyp K1. Nächste Aufträge geschrieben: G1 KARTEN-S 11, S4e EICHEN-S, 5H STABIL, 5G FIX-15 D, TEXTE 2, WM-ZEIT, 5A, S6, WM-LEUTE, S4c `AUFTRAG_WM_FUNDE.md` Teil 1 bis 5. Frei: 5B, 5C, 5D, 5E, 5F, 5I, daraus kommen die Nachkontrolle und die Schlussprüfung.
+
+**02.01.2027, 10:50 Uhr, Entscheidung des Auftraggebers:** Prototyp eichen erst, wenn alles andere am Prototyp erledigt ist (Ziel heute). World Mode eichen erst, wenn alles am World Mode und das Eichen des Prototyps fertig sind. EICHEN-S darum geteilt: S1 Ursachen jetzt, S2 Eichen nach Freigabe. Vor S2 fertig: S4e S1, 5G FIX-15 D, G1 KARTEN-S 11, 5H STABIL, TEXTE 2 Punkte 1 bis 3, Nachkontrolle.

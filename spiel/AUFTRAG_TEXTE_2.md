@@ -9,4 +9,5 @@ TEXTE 1 ist angenommen. Derselbe Ton (`TEXTREGELN.md`), Englisch und Deutsch je 
 5. **Namen:** Menschen in Routennamen, für die es keinen erfundenen Namen gibt (`daten/namen_am_berg.json` unter `menschen`), ergänzen. Keine Zuordnung von echten zu erfundenen Namen in Berichte schreiben. Englische Routennamen, die Wort für Wort übersetzt sind („from of the Santnerpasshütte“), berichtigen.
 
 In der Karriere bauen gerade fünf Chats, neue Sätze kommen dazu. Vor jedem Abschnitt neuesten Stand holen, am Ende einmal alles nachziehen, was noch Arbeitstext ist.
+Sind die Punkte 1 bis 3 fertig, sofort hochladen, in der Brücke „Prototyp Texte fertig“ melden und ohne Pause mit 4 weitermachen. Das Eichen wartet darauf.
 Bericht `spiel/BERICHT_TEXTE_2.md`.
