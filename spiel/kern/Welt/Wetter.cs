@@ -308,9 +308,9 @@ public sealed class Wetter
     }
 
     private readonly double _luftMonsun, _vollerMonsun, _luftTropen;
-    /// <summary>Wie weit ein Umschwung andere Luft bringt, 1 bis 0 (WETTER Punkt 2). In den mittleren Breiten bringt schlechtes Wetter Kaltluft. Im Monsun und in den Tropen regnet es aus derselben warmen Luft, sonst fiele dort weit unten Schnee statt Regen.</summary>
+    /// <summary>Wie weit ein Umschwung andere Luft bringt, 1 bis 0 (WETTER Punkt 2). In den mittleren Breiten bringt schlechtes Wetter Kaltluft. Im Monsun und in den Tropen regnet es aus derselben warmen Luft, sonst fiele dort weit unten Schnee statt Regen. Wo am Boden gemessen ist, steckt der Umschwung schon in den Monatswerten.</summary>
     /// <param name="m">Monat, 0 bis 11.</param>
-    private double Luftwechsel(Wetterzone z, int m) => Math.Abs(z.Breite) < _tropenBis ? _luftTropen : z.Monsun is { } mo ? 1 - (1 - _luftMonsun) * Math.Min(1, mo.Chance[m] / _vollerMonsun) : 1;
+    private double Luftwechsel(Wetterzone z, int m) => z.Boden is not null ? 1 : Math.Abs(z.Breite) < _tropenBis ? _luftTropen : z.Monsun is { } mo ? 1 - (1 - _luftMonsun) * Math.Min(1, mo.Chance[m] / _vollerMonsun) : 1;
 
     /// <summary>
     /// Von wann bis wann es in diesen acht Stunden regnet (B5). Ein Teil des Regens im Sommer dauert nur zwei bis drei Stunden, ebenso Gewitterregen und die leichten Niederschläge im Monsun. Die Menge ist dieselbe.

@@ -191,3 +191,28 @@ public static class LawinenflaecheTests
         BewegungHilfe.Nahe(.5, paare / moeglich, .06, "die Hälfte der Begleiter, wie dieser Berg sagt"); BewegungHilfe.Nahe(.49, eispaare / eismoeglich, .06, "beim Eis wie bisher"); foreach (var s in Enum.GetValues<Lawinenstufe>()) Ist.Wahr(BewegungHilfe.Gefahren.Begleiter(s) is > .25 and < .9, "für jede Stufe eine eigene Zahl");
     }
 }
+
+/// <summary>WETTER Punkt 3: Lawinen kommen aus der Richtung, die in der Karte steht.</summary>
+public static class LawinenrichtungTests
+{
+    [Pruefung]
+    public static void Die_Karte_sagt_wie_viel_aus_welcher_Richtung_kommt()
+    {
+        // Ältere Karten kennen nur ja und nein, dann verteilt es sich gleich
+        Ist.Gleich(.5, Gelaende.LawinenAnteil(0b00000101, 0), "zwei Richtungen, Nord"); Ist.Gleich(.5, Gelaende.LawinenAnteil(0b00000101, 2), "und Ost"); Ist.Gleich(0.0, Gelaende.LawinenAnteil(0b00000101, 4), "von Süden nichts"); Ist.Gleich(0.0, Gelaende.LawinenAnteil(0, 0), "gar keine");
+        // Mit Anteilen im Verhältnis 1 zu 3 zu 9
+        Ist.Gleich(9 / 13.0, Gelaende.LawinenAnteil(0b01001011, 0), "Nord am meisten"); Ist.Gleich(3 / 13.0, Gelaende.LawinenAnteil(0b01001011, 2), "Ost mehr"); Ist.Gleich(1 / 13.0, Gelaende.LawinenAnteil(0b01001011, 6), "West wenig"); Ist.Gleich(0.0, Gelaende.LawinenAnteil(0b01001011, 1), "Nordost gibt es nicht");
+        for (int m = 1; m < 256; m++) BewegungHilfe.Nahe(1, Enumerable.Range(0, 8).Sum(d => Gelaende.LawinenAnteil((byte)m, d)), 1e-12, "zusammen alles");
+        // Im Spiel geht so viel ab, wie Anteil und Schnee jeder Richtung ergeben
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; var v = u.Rechnung.V; var r = u.Gefahren.R; int mitAnteil = 0, n = 0;
+        foreach (int f in Enumerable.Range(0, g.N).Where(f => g.LawinenRichtung[f] != 0 && g.Z[f] > 2500).Where((_, i) => i % 400 == 0))
+            foreach (var tag in new[] { new DateOnly(1966, 2, 10), new DateOnly(1966, 4, 20), new DateOnly(1966, 12, 15) })
+            {
+                var s = v.Schnee(tag, 9); int stufe = u.Welt.Schnee.Hoehenstufe(g.Z[f]); double soll = 0; for (int d = 0; d < 8; d += 2) { double neu = s.Neuschnee(stufe, d); if (neu < r.SchneeAb && g.Z[f] < v.Schneegrenze(tag.Month)) continue; var l = u.Welt.Schnee.LawinenstufeBei(neu); soll += g.Lawinen[(int)l][f] * Gelaende.LawinenAnteil(g.LawinenRichtung[f], d) * r.VonSelbst(l) * s.SonneMal(stufe, d); }
+                BewegungHilfe.Nahe(soll, u.Gefahren.LawinenJeTag(f, tag, 9), 1e-12 + soll * 1e-9, $"Feld {f} am {tag:dd.MM.}"); n++; if ((g.LawinenRichtung[f] & 0xAA) != 0) mitAnteil++;
+            }
+        // Im Etappenblatt stehen dieselben Anteile wie auf der Karte, sonst rechnen ferne Touren anders
+        var blatt = MountainMaster.Kern.Karriere.Fern.Blattdatei.Lies(File.ReadAllBytes(Path.Combine(Ort.Wurzel(), "daten", "etappen", "massiv_06_eiger_moench_jungfrau.mmeb"))); var dort = (byte[])blatt.Spalten["law_richtung"]; for (int i = 0; i < blatt.N - blatt.Hangfelder; i++) Ist.Gleich(g.LawinenRichtung[blatt.AufKarte[i]], dort[i], "Blatt und Karte");
+        Ist.Wahr(n > 50 && mitAnteil > n / 2, $"auf der Karte stehen Anteile ({mitAnteil} von {n})");
+    }
+}

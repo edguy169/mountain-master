@@ -96,7 +96,7 @@ In gröberen Stufen ist die Feldnummer die des Punkts an derselben Stelle im fei
 | lager | u1 | 0 Sitzbiwak, 1 Notbiwak, 2 enger Platz, 3 guter Platz |
 | law_hang | u4 | Nummer des Lawinenhangs, zu dem das Feld gehört, 0 keiner |
 | law_1 bis law_4 | u2 | wie viele Hänge das Feld bei Stufe 1 bis 4 treffen |
-| law_richtung | u1 | Bitmaske, aus welchen der 8 Himmelsrichtungen die Hänge kommen (Bit 0 Nord, Bit 1 Nordost, ...) |
+| law_richtung | u1 | Woher die Lawinen kommen, je zwei Bit für Nord, Ost, Süd und West (Bit 0/1, 2/3, 4/5, 6/7): 0 nichts, 1 wenig, 2 mehr, 3 am meisten, im Verhältnis 1 zu 3 zu 9. Auf älteren Karten steht nur 0 oder 1, dann verteilt es sich gleich. `gefahr_neu.py anteile` trägt es ein |
 | law_wand | u1 | 1, wenn es darunter über eine Felswand geht |
 | serac | f4 | Treffer je Tag durch Eisschlag |
 | stein | f4 | Steinschlag, getroffen je Stunde in Prozent (0,12 heißt 0,12 %), Tagesmittel, ungefroren. Nach der Festigkeit des Felses, aus dem die Steine kommen (P103) |

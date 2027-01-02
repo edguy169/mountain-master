@@ -254,6 +254,20 @@ public static class WetterTests
             for (var t = new DateOnly(1965, von, 1); t.Year == 1965 && t.Month <= bis; t = t.AddDays(1)) for (int s = 0; s < 3; s++) Ist.Gleich(alt.Schritt(zone, h, t, s), w.Schritt(zone, h, t, s), $"{zone} am {t:dd.MM.} wie vorher");
     }
 
+    /// <summary>
+    /// WETTER Punkt 4: Der Wind an K2, Everest und Fitz Roy. Die Messung ist ein Tagesmittel in freier Luft, am Berg kommt davon oben rund 85 % an (werkzeug/wettermessung.py, geeicht an 14 Bergstationen), und im Spiel gilt der Wind von acht Stunden.
+    /// Im Spiel liegt er deshalb überall rund ein Zehntel über dem gemessenen Tagesmittel. K2 und Patagonien fallen dabei nicht heraus.
+    /// </summary>
+    [Pruefung]
+    public static void Wind_am_K2_und_in_Patagonien_passt_zu_den_anderen_Gegenden()
+    {
+        var w = Neu(); double Monat(string zone, double h, int monat) { double s = 0; int n = 0; for (int j = 1963; j < 1983; j++) for (var t = new DateOnly(j, monat, 1); t.Month == monat; t = t.AddDays(1)) foreach (var x in w.Tag(zone, h, t)) { s += x.WindKmh; n++; } return s / n; }
+        foreach (var (name, zone, h, monat, frei) in new[] { ("K2", "BALTORO_MUZTAGH", 8611.0, 1, 97.0), ("K2", "BALTORO_MUZTAGH", 8611.0, 7, 54.0), ("Everest", Everest, 8849.0, 1, 151.0), ("Everest", Everest, 8849.0, 5, 58.0) })
+        { double ist = Monat(zone, h, monat), soll = frei * .85; Console.WriteLine($"       {name} im Monat {monat}: {ist:0} km/h, am Berg erwartet {soll:0}"); Ist.Wahr(ist / soll is > .75 and < 1.3, $"{name} im Monat {monat}: {ist:0} statt {soll:0} km/h"); }
+        var l = new List<(string Zone, double Mal)>(); foreach (var z in JahrTests.Daten["wetter"].GetProperty("zonen").EnumerateObject()) if (Math.Abs(z.Value.GetProperty("breite").GetDouble()) >= 35 && z.Value.TryGetProperty("messung", out var m)) { double ist = 0, soll = 0; for (int i = 1; i <= 12; i += 3) { ist += Monat(z.Name, m.GetProperty("hoehe").GetDouble(), i); soll += m.GetProperty("wind_kmh")[i - 1].GetDouble(); } l.Add((z.Name, ist / soll)); }
+        double mitte = l.Select(x => x.Mal).Order().ElementAt(l.Count / 2), pata = l.First(x => x.Zone == "CHALTEN_MASSIF").Mal; Console.WriteLine($"       Wind im Spiel zum gemessenen Tagesmittel: Mitte aller {l.Count} Gegenden {mitte:0.00}, Fitz Roy {pata:0.00}"); Ist.Wahr(mitte is > 1 and < 1.2, $"Mitte {mitte:0.00}"); Ist.Wahr(Math.Abs(pata - mitte) < .15, $"Fitz Roy {pata:0.00}");
+    }
+
     /// <summary>Im Sommer dauert ein Teil des Regens nur zwei bis drei Stunden. Davor und danach ist es trocken, die Menge und die Regentage bleiben (B5).</summary>
     [Pruefung]
     public static void Kurze_Schauer_im_Sommer()

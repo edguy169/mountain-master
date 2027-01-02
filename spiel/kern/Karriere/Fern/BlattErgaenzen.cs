@@ -12,6 +12,14 @@ public sealed partial class Etappenblatt
         N = n, Hangfelder = hang, AufKarte = aufKarte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen, Orte = orte, Linien = Linien, Obenauf = Obenauf, Blickquelle = () => Einblicke,
     };
 
+    /// <summary>Dasselbe Blatt mit den Richtungen der Lawinen, wie sie jetzt auf der Karte stehen (WETTER Punkt 3). Sonst ändert sich daran nichts.</summary>
+    public Etappenblatt MitRichtung(byte[] karte)
+    {
+        if (karte.Length != KartenN) throw new InvalidDataException("Das Blatt gehört zu einer anderen Fassung der Karte: " + Ordner);
+        var s = Spalten.ToDictionary(p => p.Key, p => p.Value, StringComparer.Ordinal); var alt = (byte[])s["law_richtung"]; var neu = (byte[])alt.Clone(); for (int i = 0; i < N - Hangfelder; i++) neu[i] = karte[AufKarte[i]]; s["law_richtung"] = neu;
+        return Mit(N, Hangfelder, AufKarte, s, Schutz, WandEnden, Nachbarn, Routen, Orte);
+    }
+
     public Etappenblatt MitStand(string stand) => new()
     {
         Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = stand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,

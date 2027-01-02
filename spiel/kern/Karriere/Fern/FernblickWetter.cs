@@ -68,7 +68,7 @@ public sealed partial class Fernblick
     {
         if (_welt.Schnee.AbgegangeneHaenge.Count > 0 && (_droht[f] & (VonOben | Loest)) != 0) return _gef.Echt(f, tag, stunde, Keiner, double.NegativeInfinity);
         var o = Hoehe(_stufe[f], tag, tagNr, stunde, f); var oben = Lawinenstufe.Ruhig; var hierStufe = Lawinenstufe.Ruhig; double meist = 0, law = 0, loest = 0, mittel = 0, gross = 0, wechte = 0; byte maske = _g.LawinenRichtung[f];
-        if (maske != 0) { int n = BitOperations.PopCount(maske); for (int d = 0; d < 8; d++) if ((maske >> d & 1) != 0 && Schnee(f, o.Schnee[3 * d + 2], o)) { double c = (double)_g.Lawinen[(int)o.Stufe[d]][f] / n * _gr.VonSelbst(o.Stufe[d]) * o.Sonne[d]; law += c; if (c > meist) (meist, oben) = (c, o.Stufe[d]); } }
+        if (maske != 0) { for (int d = 0; d < 8; d += 2) if (Gelaende.LawinenAnteil(maske, d) is > 0 and var teil && Schnee(f, o.Schnee[3 * d + 2], o)) { double c = (double)_g.Lawinen[(int)o.Stufe[d]][f] * teil * _gr.VonSelbst(o.Stufe[d]) * o.Sonne[d]; law += c; if (c > meist) (meist, oben) = (c, o.Stufe[d]); } }
         if (_g.LawinenHang[f] != 0) { var (hs, hr) = _hang[f]; var q = hs == _stufe[f] ? o : Hoehe(hs, tag, tagNr, stunde, AufStufe(hs, f)); hierStufe = q.Stufe[hr]; if (Schnee(f, q.Schnee[3 * hr + 2], o)) loest = _gr.LoestAus(q.Stufe[hr], _g.Steil[f], 100, false) * q.Sonne[hr]; }
         if (_g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0) { var (a, b) = _gef.Wechten.BrichtJeTag(f, tag, stunde); mittel = a * _g.WechteMittel[f] / 24; gross = b * _g.WechteGross[f] / 24; }
         if (_g.Wechte[f] > 0 && _gef.Wechten.Haengt(f, tag) is > 0 and var haengt) wechte = _gr.Wechte(haengt, _gef.Wechten.Zustand(f, tag, stunde), false);

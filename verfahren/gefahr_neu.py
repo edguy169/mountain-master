@@ -1,5 +1,6 @@
 """Nur die Gefahren einer fertigen Karte neu rechnen (KARTEN-S 8, Weg B): Lawinen und Eisschlag mit der Breite aus programm/gefahren.py.
     python3 verfahren/gefahr_neu.py rechne ORDNER [ORDNER ...] [--probe]   schreibt felder.mmf und massiv.json, --probe zeigt nur die Zahlen, --eis rechnet das Eis auf fertigen Karten noch einmal
+    python3 verfahren/gefahr_neu.py anteile [ORDNER ...]                   trägt in law_richtung ein, wie viel aus welcher Richtung kommt (nach jedem Neubau einer Karte)
     python3 verfahren/gefahr_neu.py pruefe [ORDNER ...]                    Form, Grenzen und Angaben, Rückgabe 1 bei Fehlern
 Braucht keine Rohdaten und keinen Schlüssel: Höhen und Feldnummern stehen in den Kacheln der Karte, Gletscher und Hänge in den Feldern.
 Felder, Nummern, Nachbarn, Hänge (law_hang), Routen, Lager und alle anderen Werte bleiben, wie sie sind. Geändert werden nur law_1 bis law_4, law_richtung, serac, gefahr_law und gefahr_serac.
@@ -56,6 +57,7 @@ def lawinen(L,z,C,zs,zc,zbit,BR):
 def richtung(L,z,C,zs,zc,zbit,RN,bits,law4,mit):
     """Woher die Lawinen kommen. Bisher zählten nur Bahnen bis zur großen Stufe. Wohin nur die sehr große reicht, gilt deren Richtung, sonst hielte das Spiel die Stelle für sicher (Richtung 0 heißt dort keine Lawine)"""
     o=bits.copy()
+    o=((o|(o>>1))&0x55).astype('u1')      # hier zählt nur, ob etwas kommt
     for b in (0,2,4,6):o|=(mit((RN>>b)&1)>.3).astype('u1')<<b
     for R_ in (None,RN):
         leer=(o==0)&(law4>0)
@@ -116,6 +118,23 @@ def nur_richtung(d):
     if len(zs)<2:return
     o=richtung(L,z,C,zs,zc,zbit,np.zeros((h,w),'u1'),F['law_richtung'],F['law_4'],mit);c=next(c for c in fj['spalten'] if c['name']=='law_richtung');roh[c['von']:c['von']+n]=o.tobytes()
     t=os.path.join(d,'felder.mmf');open(t+'.neu','wb').write(packung.felder_packen(bytes(roh),fj['spalten'],n));os.replace(t+'.neu',t);print('%s: ohne Richtung %d, jetzt %d'%(kopf['ordner'],leer.sum(),((o==0)&(F['law_4']>0)).sum()),flush=True)
+def anteile(d):
+    """Schreibt in law_richtung, wie viel aus Nord, Ost, Süd und West kommt (WETTER Punkt 3): je zwei Bit, 0 nichts, 1 wenig, 2 mehr, 3 am meisten, im Verhältnis 1 zu 3 zu 9. Sonst bleibt alles, wie es ist. Wo schon Anteile stehen, geschieht nichts.
+    Gezählt werden mit denselben Hängen und Bahnen die Treffer jeder Richtung, gemittelt über die vier Stufen."""
+    kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));fj=json.load(open(os.path.join(d,'felder.json'),encoding='utf8'));roh=bytearray(packung.felder_roh(d));n=fj['n'];fest=bytes(roh);F={c['name']:np.frombuffer(fest,'<'+c['typ'],n,c['von']) for c in fj['spalten']};bits=F['law_richtung']
+    if not (bits>0).any() or (bits&0xAA).any():return None
+    z,M,C=zellen(d,kopf);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));L=GF.kern();summe=np.asarray(M.sum(1)).ravel();ng=summe>0;zi=np.clip((F['y']/C).astype(int),0,h-1)*w+np.clip((F['x']/C).astype(int),0,w-1)
+    def mit(a):a=np.asarray(a,'f8').ravel();r=np.zeros(n);r[ng]=(M@a)[ng]/summe[ng];r[~ng]=a[zi[~ng]];return r
+    zs,zc,zbit=haenge(F,M,s);T=np.zeros((4,4,n))      # Richtung, Stufe, Feld
+    for i,b in enumerate((1,4,16,64)):
+        q=np.flatnonzero(zbit==b)
+        if not len(q):continue
+        la=np.diff(zs)[q];zs_=np.r_[0,np.cumsum(la)].astype(zs.dtype);zc_=np.concatenate([zc[zs[k]:zs[k+1]] for k in q]).astype(zc.dtype);N,_=lawinen(L,z,C,zs_,zc_,zbit[q],GF.BREITE)
+        for l in range(4):T[i,l]=mit(N[l])
+    ganz=T.sum(0);A=np.where(ganz>0,T/np.maximum(ganz,1e-12),0).sum(1);A=A/np.maximum(A.sum(0),1e-12);m=A.max(0);da=(bits>0)&(m>0);v=A/np.maximum(m,1e-12);g=np.select([v>=3**-.5,v>=3**-1.5,(v>=.03)|(((bits[None]>>np.array([0,2,4,6])[:,None])&1)>0)],[3,2,1],0).astype('u1')
+    neu=np.where(da,sum(g[i]<<(2*i) for i in range(4)),bits).astype('u1');c=next(c for c in fj['spalten'] if c['name']=='law_richtung');roh[c['von']:c['von']+n]=neu.tobytes();t=os.path.join(d,'felder.mmf');open(t+'.neu','wb').write(packung.felder_packen(bytes(roh),fj['spalten'],n));os.replace(t+'.neu',t)
+    G_=np.array([0,1,3,9.]);X=np.array([G_[(neu>>(2*i))&3] for i in range(4)]);X=X/np.maximum(X.sum(0),1);U=np.array([(bits>>(2*i))&1 for i in range(4)],float);U=U/np.maximum(U.sum(0),1);f=lambda B:' '.join('%2.0f'%(100*x) for x in B[:,da].mean(1)) if da.any() else ''
+    print('%s: gezählt N O S W %s, jetzt %s, vorher %s, Abstand im Mittel %.2f statt %.2f'%(kopf['ordner'],f(A),f(X),f(U),np.abs(X-A)[:,da].sum(0).mean()/2 if da.any() else 0,np.abs(U-A)[:,da].sum(0).mean()/2 if da.any() else 0),flush=True);return dict(A=A,neu=neu,vor=bits)
 def bau_stufe(im_hang,law,steil,eigen):
     """Stufe der Anzeige, dieselbe Rechnung wie lawine_stufe in programm/bau.py"""
     A,V,U,G=np.array([.433,.406,.129,.032]),np.array([1e-5,1e-4,1e-3,1e-2]),np.array([1/20000,1/5000,1/1000,1/200]),(.15,.4,1.);hf=np.select([steil<30,steil<35,steil<40,steil<50],[0,.25,1,2],.5);v=A*V
@@ -126,6 +145,8 @@ if __name__=='__main__':
     if was=='rechne':
         KO=konfigs()
         for d in karten(sys.argv[2:]):rechne(d,KO.get(os.path.basename(d.rstrip('/'))),'--probe' in sys.argv,nochmal='--eis' in sys.argv)
+    elif was=='anteile':
+        for d in karten(sys.argv[2:]):anteile(d)
     elif was=='richtung':
         for d in karten(sys.argv[2:]):nur_richtung(d)
     elif was=='pruefe':
@@ -138,6 +159,7 @@ if __name__=='__main__':
             if not np.isfinite(F['serac']).all() or F['serac'].min()<0:f.append('Eisschlag ungültig')
             if (F['law_hang']>0).any() and not (F['law_4'][F['law_hang']>0]>0).mean()>.95:f.append('Hänge ohne Lawine')
             if ((F['law_4']>0)&(F['law_richtung']==0)).sum()>.02*max(1,(F['law_4']>0).sum()):f.append('Lawine ohne Richtung')
+            if (F['law_richtung']>0).any() and not (F['law_richtung']&0xAA).any():f.append('Richtung ohne Anteile')
             fehler+=len(f)
             if f:print(os.path.basename(d.rstrip('/')),', '.join(f))
         print('%d Karten, davon %d ohne Lawinen und Eis, %d Fehler'%(len(K_),leer,fehler));sys.exit(1 if fehler else 0)

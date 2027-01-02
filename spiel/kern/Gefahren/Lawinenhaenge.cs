@@ -98,9 +98,9 @@ public sealed class Lawinenhaenge
         lock (_schloss)
         {
             if (_ueber.TryGetValue(feld, out var r)) return r;
-            double flach = _r.Auslauf(Lawinenstufe.SehrGross) * .8, x = _g.X[feld], y = _g.Y[feld], z = _g.Z[feld]; uint eigen = _g.LawinenHang[feld]; int maske = _g.LawinenRichtung[feld];
+            double flach = _r.Auslauf(Lawinenstufe.SehrGross) * .8, x = _g.X[feld], y = _g.Y[feld], z = _g.Z[feld]; uint eigen = _g.LawinenHang[feld]; byte maske = _g.LawinenRichtung[feld];
             if (_ueber.Count > 20000) _ueber.Clear();
-            return _ueber[feld] = _haenge.Value.Where(p => p.Key == eigen || (maske >> p.Value.Richtung & 1) != 0 && p.Value.Oben > z && Math.Max(0, Math.Sqrt((p.Value.X - x) * (p.Value.X - x) + (p.Value.Y - y) * (p.Value.Y - y)) - _r.HangM) * flach <= p.Value.Oben - z)
+            return _ueber[feld] = _haenge.Value.Where(p => p.Key == eigen || Gelaende.LawinenAnteil(maske, p.Value.Richtung) > 0 && p.Value.Oben > z && Math.Max(0, Math.Sqrt((p.Value.X - x) * (p.Value.X - x) + (p.Value.Y - y) * (p.Value.Y - y)) - _r.HangM) * flach <= p.Value.Oben - z)
                 .Select(p => p.Key).Where(h => Weite(h).ContainsKey(feld)).OrderBy(h => h).ToArray();
         }
     }
@@ -120,5 +120,5 @@ public sealed class Lawinenhaenge
     }
 
     /// <summary>Läuft die Lawine dieses Hangs, wenn er gerade abgeht, auch über dieses Feld? Wo mehr Hänge infrage kommen, als die Karte zählt, nur, wenn er mindestens für einen halben steht.</summary>
-    public bool Erfasst(uint hang, int feld, Lawinenstufe stufe) => _g.LawinenHang[feld] == hang || Trifft(hang, feld, stufe) && Anteil(hang, feld, stufe, (double)_g.Lawinen[(int)stufe][feld] / Math.Max(1, System.Numerics.BitOperations.PopCount(_g.LawinenRichtung[feld]))) >= .5;
+    public bool Erfasst(uint hang, int feld, Lawinenstufe stufe) => _g.LawinenHang[feld] == hang || Trifft(hang, feld, stufe) && Anteil(hang, feld, stufe, _g.Lawinen[(int)stufe][feld] * Gelaende.LawinenAnteil(_g.LawinenRichtung[feld], Richtung(hang))) >= .5;
 }

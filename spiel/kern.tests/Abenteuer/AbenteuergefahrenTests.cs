@@ -28,7 +28,7 @@ public static class AbenteuergefahrenTests
             bool hindurch = i % 2 == 0; var a = k.Abenteuerregeln.Angabe(ziel); var leute = Abenteuerlauf.Team(k, 3, hindurch ? 4 : 1, 2008, true); var t = k.BeginneAbenteuer(ziel, Abenteuerregeln.Los(a, 2008), leute, leiter: leute[0].Nummer, saat: 50 + i); int fragen = 0; while (!t.Fertig && fragen < (hindurch ? 60 : 25))
             {
                 if (t.Frage is not { } f) { t.Tag(); t.Ereignisse.RemoveAll(e => e.Kennung is not "abenteuer.fluss_durch" and not "abenteuer.mitgerissen"); mit += hindurch ? 0 : t.Ereignisse.Count; t.Ereignisse.Clear(); continue; }
-                if (f.Worum is null) { t.Antworte(f.Rat); continue; }
+                if (f.Worum is not "abenteuer.fluss") { t.Antworte(f.Rat); continue; }
                 fragen++; Ist.Folge(new[] { Abenteuertat.Hindurch, Abenteuertat.Umweg }, f.Wahlen.Select(w => w.Tat).ToList(), "zwei Möglichkeiten"); alle++; if (f.Wahlen[0].Gefahr > f.Wahlen[1].Gefahr) schlimmer++; Ist.Wahr(f.Wahlen[0].Tage < f.Wahlen[1].Tage, "hindurch ist schneller"); t.Ereignisse.Clear(); t.Antworte(hindurch ? 0 : 1); if (hindurch) { if (t.Ereignisse.Any(e => e.Kennung is "abenteuer.fluss_durch" or "abenteuer.mitgerissen" or "berg.tot")) durch++; weg += t.Ereignisse.Count(e => e.Kennung == "abenteuer.mitgerissen"); } else Ist.Wahr(t.Ereignisse.Any(e => e.Kennung == "abenteuer.fluss_umweg") && !t.Ereignisse.Any(e => e.Kennung is "abenteuer.mitgerissen" or "abenteuer.fluss_durch"), "außen herum bleibt er trocken"); t.Ereignisse.Clear();
             }
         }

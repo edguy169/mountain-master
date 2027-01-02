@@ -33,6 +33,7 @@ def grundtemperatur(z,hoehe,tag):
 def luftwechsel(z,m):
     """Wie weit ein Umschwung andere Luft bringt, 1 bis 0. Im Monsun und in den Tropen kommt der Niederschlag aus derselben warmen Luft, es wird dabei nicht kälter (WETTER Punkt 2)."""
     L=W['temperatur']['luftwechsel']
+    if 'boden' in z:return 1      # dort steckt der Umschwung schon in den gemessenen Monatswerten
     if abs(z['breite'])<W['niederschlag']['schauer']['tropen_bis_grad']:return L['tropen']
     return 1-(1-L['monsun'])*min(1,(z['monsun']['chance'][m] if 'monsun' in z else 0)/L['voller_monsun_ab_chance'])
 def gefuehlt(t,v):return t if v<5 or t>10 else 13.12+.6215*t-11.37*v**.16+.3965*t*v**.16

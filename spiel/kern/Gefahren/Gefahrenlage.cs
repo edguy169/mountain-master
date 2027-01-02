@@ -73,8 +73,8 @@ public sealed class Gefahrenlage
     internal bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month);
 
     /// <summary>
-    /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und aus welchen Richtungen sie kommen.
-    /// ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee.
+    /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und wie viel davon aus welcher Richtung kommt (WETTER Punkt 3).
+    /// ANNAHME: Sie haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee.
     /// </summary>
     public double LawinenJeTag(int f, DateOnly tag, double uhr) => LawinenJeTag(f, tag, uhr, out _);
     /// <param name="am">Die Stufe, von der dort am meisten droht.</param>
@@ -82,16 +82,16 @@ public sealed class Gefahrenlage
     {
         byte maske = _g.LawinenRichtung[f]; am = 0; double meist = 0;
         if (maske == 0) return 0;
-        var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]), n = BitOperations.PopCount(maske); double p = 0;
-        for (int d = 0; d < 8; d++)
-            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); double c = (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l) * schnee.SonneMal(stufe, d); p += c; if (c > meist) (meist, am) = (c, l); } }
+        var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]); double p = 0;
+        for (int d = 0; d < 8; d += 2)
+            if (Gelaende.LawinenAnteil(maske, d) is > 0 and var teil) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); double c = (double)_g.Lawinen[(int)l][f] * teil * R.VonSelbst(l) * schnee.SonneMal(stufe, d); p += c; if (c > meist) (meist, am) = (c, l); } }
         foreach (uint h in LeereUeber(f))
         {
             // Dieser Hang ist abgegangen und ruhig, bis neuer Schnee kommt. Sein Anteil geht ab, und dazu kommt, was er mit dem Schnee von jetzt noch hergibt
-            if (!schnee.Abgegangen(h) || (maske >> Haenge.Richtung(h) & 1) == 0) continue;
+            if (!schnee.Abgegangen(h) || Gelaende.LawinenAnteil(maske, Haenge.Richtung(h)) <= 0) continue;
             double voll = schnee.Neuschnee(stufe, Haenge.Richtung(h)), jetzt = schnee.Neuschnee(Haenge.Feld(h));
             p -= (Anteil(voll) - Anteil(Math.Min(voll, jetzt))) * schnee.SonneMal(stufe, Haenge.Richtung(h));
-            double Anteil(double neu) { var l = _welt.Schnee.LawinenstufeBei(neu); return Schnee(f, neu, tag) ? Haenge.Anteil(h, f, l, (double)_g.Lawinen[(int)l][f] / n) * R.VonSelbst(l) : 0; }
+            double Anteil(double neu) { var l = _welt.Schnee.LawinenstufeBei(neu); return Schnee(f, neu, tag) ? Haenge.Anteil(h, f, l, _g.Lawinen[(int)l][f] * Gelaende.LawinenAnteil(maske, Haenge.Richtung(h))) * R.VonSelbst(l) : 0; }
         }
         return Math.Max(0, p);
     }

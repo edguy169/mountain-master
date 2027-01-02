@@ -79,7 +79,12 @@ public sealed class Gelaende
     public byte[] Band { get; }
     public uint[] LawinenHang { get; }
     public ushort[][] Lawinen { get; }
+    /// <summary>Aus welchen Richtungen die Lawinen kommen, 0 wenn keine kommt. Je zwei Bit für Nord, Ost, Süd und West, wie viel von dort kommt (<see cref="LawinenAnteil(byte, int)"/>).</summary>
     public byte[] LawinenRichtung { get; }
+    private static readonly double[] Gewicht = { 0, 1, 3, 9 };
+    private static readonly double[] Anteile = Enumerable.Range(0, 1024).Select(i => { int m = i >> 2; double ganz = 0; for (int d = 0; d < 8; d += 2) ganz += Gewicht[m >> d & 3]; return ganz <= 0 ? 0 : Gewicht[m >> 2 * (i & 3) & 3] / ganz; }).ToArray();
+    /// <summary>Welcher Teil der Lawinen aus dieser Richtung kommt: 0 Nord, 2 Ost, 4 Süd, 6 West, sonst nichts (WETTER Punkt 3). Auf älteren Karten steht überall dasselbe, dann verteilt es sich gleich.</summary>
+    public static double LawinenAnteil(byte richtung, int von) => (von & 1) != 0 ? 0 : Anteile[richtung << 2 | von >> 1];
     public byte[] LawinenWand { get; }
     public float[] Serac { get; }
     public float[] Stein { get; }
@@ -121,7 +126,7 @@ public sealed class Gelaende
     private void Verbreitere(string was)
     {
         void Breit<T>(T[] a) where T : IComparable<T> { var alt = (T[])a.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) if (alt[n].CompareTo(a[f]) > 0) a[f] = alt[n]; }
-        if (was.Contains("lawine")) { foreach (var l in Lawinen) Breit(l); Breit(StufeLawine); var r = (byte[])LawinenRichtung.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) LawinenRichtung[f] |= r[n]; }          // die Richtung gehört zur Bahn, sonst zählt das neue Feld nicht
+        if (was.Contains("lawine")) { foreach (var l in Lawinen) Breit(l); Breit(StufeLawine); var r = (byte[])LawinenRichtung.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) for (int d = 0; d < 8; d += 2) if ((r[n] >> d & 3) > (LawinenRichtung[f] >> d & 3)) LawinenRichtung[f] = (byte)(LawinenRichtung[f] & ~(3 << d) | r[n] & 3 << d); }          // die Richtung gehört zur Bahn, sonst zählt das neue Feld nicht
         if (was.Contains("eis")) { Breit(Serac); Breit(StufeSerac); }
         if (was.Contains("stein")) { Breit(Stein); Breit(StufeStein); }
     }
