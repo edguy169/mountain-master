@@ -122,15 +122,17 @@ public sealed partial class Planungsthema
     /// <summary>Weiterziehen, bleiben oder heimfahren (P226). In der Nähe ohne ein Ziel gibt es nichts zu fragen.</summary>
     private void FrageWeiter(Fahrt f, (Routenwahl Wahl, DateOnly Ab, int Tage, int Kosten)? was)
     {
-        int ich = K.Spieler; if (ImKader(ich)) return; if (f.OhneHeimreise && f.Leiter == ich && was is null) { Bleibe(f, ich); return; } int leben = (int)R.UnterwegsImMonat(R.Berg(f.Ziel).Info.Laender[0], K.Heute.Year);
-        var bleiben = TextRef.Von("karriere_planung.weiter_bleiben", ("kosten", leben)); var heim = TextRef.Von("karriere_planung.weiter_nein"); int sonst = f.OhneHeimreise && f.Leiter == ich ? 0 : 1;
-        if (was is not var (x, ab, tage, kosten)) { K.Fragen.Stelle("planung/weiter", K.Zeit.HeimUebersMeer(f.Ziel) is { } schiff ? TextRef.Von("karriere_planung.frage_bleiben_meer", ("kosten", schiff)) : TextRef.Von("karriere_planung.frage_bleiben"), new[] { bleiben, heim }, sonst, sonst, K.Heute.AddDays(3), 0, f.Nr); return; }
+        int ich = K.Spieler; if (ImKader(ich) || was is null && K.Zeit.IstHausberg(ich, f.Ziel)) return; if (f.OhneHeimreise && f.Leiter == ich && was is null) { Bleibe(f, ich); return; } int leben = (int)R.UnterwegsImMonat(R.Berg(f.Ziel).Info.Laender[0], K.Heute.Year);
+        var bleiben = Bleiben(f.Ziel, leben); var heim = TextRef.Von("karriere_planung.weiter_nein"); int sonst = f.OhneHeimreise && f.Leiter == ich ? 0 : 1;
+        if (was is not var (x, ab, tage, kosten)) { K.Fragen.Stelle("planung/weiter", TextRef.Von("karriere_planung.frage_bleiben"), new[] { bleiben, heim }, sonst, sonst, K.Heute.AddDays(3), 0, f.Nr); return; }
         K.Fragen.Stelle("planung/weiter", TextRef.Von("karriere_planung.frage_weiter", ("tour", Routenname(x.Berg.Id, x.Route)), ("tage", tage), ("kosten", kosten)), new[] { TextRef.Von("karriere_planung.weiter_ja"), bleiben, heim }, 0, sonst + 1, Datum(Math.Max(HeuteNr, Math.Min(Tag(ab) - 1, HeuteNr + 3))), 0, f.Nr, Schreibe(new Tourvorschlag(Vorhabenart.Tour, x.Berg.Id, x.Route, ab, tage, kosten, Array.Empty<int>())));
     }
+    /// <summary>Über das Meer kann man nicht heimtrampen, das sagt die Figur gleich dazu (P226).</summary>
+    private TextRef Bleiben(string ziel, int leben) => K.Zeit.HeimUebersMeer(ziel) is { } heim ? TextRef.Von("karriere_planung.weiter_bleiben_meer", ("kosten", leben), ("heim", heim)) : TextRef.Von("karriere_planung.weiter_bleiben", ("kosten", leben));
     private void FrageObMitWeiter(Fahrt alt, Fahrt neu)
     {
         int ich = K.Spieler; var m = WasSagtEr(ich, neu.Leiter, neu.Ziel, neu.Route, neu.Abreise, neu.Rueckkehr, neu.Art, neu.Leute.Count + 1, false); int tage = Tag(neu.BergBis) - Tag(neu.BergAb) + 1, leben = (int)R.UnterwegsImMonat(R.Berg(alt.Ziel).Info.Laender[0], K.Heute.Year);
-        K.Fragen.Stelle("planung/weiter_mit", TextRef.Von("karriere_planung.frage_weiter_mit", ("wer", K.Bestand[neu.Leiter].Name), ("tour", Routenname(neu.Ziel, neu.Route)), ("tage", tage)), new[] { TextRef.Von("karriere_planung.weiter_mit_ja"), TextRef.Von("karriere_planung.weiter_bleiben", ("kosten", leben)), TextRef.Von("karriere_planung.weiter_nein") }, m.Ja ? 0 : 2, 2, Datum(Math.Max(HeuteNr, Math.Min(Tag(neu.Abreise) - 1, HeuteNr + 3))), neu.Leiter, alt.Nr, neu.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
+        K.Fragen.Stelle("planung/weiter_mit", TextRef.Von("karriere_planung.frage_weiter_mit", ("wer", K.Bestand[neu.Leiter].Name), ("tour", Routenname(neu.Ziel, neu.Route)), ("tage", tage)), new[] { TextRef.Von("karriere_planung.weiter_mit_ja"), Bleiben(alt.Ziel, leben), TextRef.Von("karriere_planung.weiter_nein") }, m.Ja ? 0 : 2, 2, Datum(Math.Max(HeuteNr, Math.Min(Tag(neu.Abreise) - 1, HeuteNr + 3))), neu.Leiter, alt.Nr, neu.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
     }
 
     // ---- Dort bleiben (P226, Anfrage 65) ----------------------------------------------------------------------------------------------------------------

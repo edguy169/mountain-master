@@ -317,7 +317,6 @@
  "karriere_planung.team_voll": "No more than {zahl} {zahl?person is|people are} allowed on {ziel!the}. Your team is full.",
  "karriere_planung.nur_mit_fuehrer": "Nobody is let onto {ziel!the} without a guide. You take one from there, for {m} M.",
  "karriere_planung.platzt_kein_plan": "The trip to {ziel!the} is off. {leiter} found no plan that could get you up there.",
- "karriere_planung.frage_bleiben_meer": "The trip is over. Do you go home or stay here for now? There is sea in between, so you can't hitchhike. The way home costs about {kosten} M.",
  "karriere_planung.geld_weg_heim": "Your money is gone. You go home.",
  "karriere_planung.geld_knapp_meer": "Your money will soon not be enough for the way home. You can't hitchhike across the sea, and it costs about {kosten} M.",
  "karriere_planung.warum_traum": "You have dreamed of it for years.",
@@ -327,5 +326,6 @@
  "karriere_planung.warum_ziel": "It is one of your goals.",
  "karriere_planung.warum_mag": "You like that kind of climbing.",
  "karriere_planung.warum_nah": "It is close to home.",
- "karriere_planung.warum_passt": "You are good enough for it, and the season is right."
+ "karriere_planung.warum_passt": "You are good enough for it, and the season is right.",
+ "karriere_planung.weiter_bleiben_meer": "Stay here, about {kosten} M a month. Keep {heim} M for the way home, you can't hitchhike across the sea"
 }

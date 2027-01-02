@@ -36,7 +36,7 @@ public sealed class AnreiseSeite : Blattseite
     }
 
     /// <summary>Danach nicht heimfahren, sondern erst einmal dort leben (P226).</summary>
-    private IEnumerable<Blattzeile> Bleiben(Reiseauskunft q) { if (q.BleibenImMonat > 0) { string name = T("karriere_anreise.bleiben"); yield return new(name, T("karriere_anreise.im_monat", ("m", M(q.BleibenImMonat))), "") { Unten = "", Klick = new Knopf("zurueck_bleiben", name, () => { Nimm(w => w with { Bleibt = true }); return null; }) { An = q.Bleibt } }; } }
+    private IEnumerable<Blattzeile> Bleiben(Reiseauskunft q) { if (q.BleibenImMonat > 0) { string name = T("karriere_anreise.bleiben"); yield return new(name, T("karriere_anreise.im_monat", ("m", M(q.BleibenImMonat))), "") { Unten = K.Zeit.HeimUebersMeer(Ziel) is { } heim ? T("karriere_anreise.bleiben_meer", ("m", M(heim))) : "", Klick = new Knopf("zurueck_bleiben", name, () => { Nimm(w => w with { Bleibt = true }); return null; }) { An = q.Bleibt } }; } }
 
     private IEnumerable<Blattzeile> Ergebnis(Reiseauskunft q)
     {

@@ -45,9 +45,9 @@ public sealed partial class Zeitthema
     public IReadOnlyList<TextRef> Reiseszene(Fahrt f)
     {
         bool hin = f.Stand == Fahrtstand.Hinreise; if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler) || !hin && f.Stand != Fahrtstand.Rueckreise) return Array.Empty<TextRef>(); var g = Rechne(Aus(f)); var w = hin ? g.Hin : g.Zurueck; string art = w.Fahrer > 0 ? "mitfahren" : Kennwort(w.A.Art); var s = new List<TextRef>();
-        TextRef Satz(string was, string anlass) => TextRef.Von($"karriere_reise.{was}_{1 + (int)(Fest("szene/" + anlass, f.Nr, f.Abreise) * Fassungen)}"); int tage = Math.Max(1, Ganze(w.A.Tage)); s.Add(TextRef.Von("karriere_reise.womit_" + art, ("tage", tage), ("name", w.Fahrer > 0 ? K.Bestand[w.Fahrer].Name : ""))); s.Add(Satz("szene_" + art, (hin ? "hin" : "heim") + art));
-        if (hin) s.Add(Satz("gegend_" + Gegend(Strasse(f.Ziel, f.Abreise.Year)), "gegend")); else s.Add(Satz("heimwaerts", "heimwaerts"));
-        if (_wartet.TryGetValue(f.Nr, out int n) && hin) s.Add(TextRef.Von("karriere_reise.kein_flugwetter", ("tage", n))); if (Verspaetet(f, hin)) s.Add(Satz("verspaetet", hin ? "spaet" : "spaet_heim")); return s;
+        TextRef Satz(string was, string anlass) => TextRef.Von($"{was}{1 + (int)(Fest("szene/" + anlass, f.Nr, f.Abreise) * Fassungen)}"); int tage = Math.Max(1, Ganze(w.A.Tage)); s.Add(TextRef.Von("karriere_reise.womit_" + art, ("tage", tage), ("name", w.Fahrer > 0 ? K.Bestand[w.Fahrer].Name : ""))); s.Add(Satz("karriere_reise.szene_" + art + "_", (hin ? "hin" : "heim") + art));
+        if (hin) s.Add(Satz("karriere_reise.gegend_" + Gegend(Strasse(f.Ziel, f.Abreise.Year)) + "_", "gegend")); else s.Add(Satz("karriere_reise.heimwaerts_", "heimwaerts"));
+        if (_wartet.TryGetValue(f.Nr, out int n) && hin) s.Add(TextRef.Von("karriere_reise.kein_flugwetter", ("tage", n))); if (Verspaetet(f, hin)) s.Add(Satz("karriere_reise.verspaetet_", hin ? "spaet" : "spaet_heim")); return s;
     }
     private string Gegend(Reisepunkt p) => Z.Reisen.Europa(p) ? "europa" : Z.Reisen.Landmasse(p) switch { "Eurasien" => "asien", "Nordamerika" => "nordamerika", "Südamerika" => "suedamerika", "Afrika" or "Nordafrika" => "afrika", "Arktis" or "Antarktis" or "Ellesmere" or "Baffin" or "Grönland" or "Island" or "Lofoten" => "eis", _ => "insel" };
 

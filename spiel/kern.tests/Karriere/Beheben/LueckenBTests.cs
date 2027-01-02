@@ -13,9 +13,9 @@ namespace MountainMaster.Tests.Karriere.Beheben;
 public static class LueckenBTests
 {
     private const string ElCapitan = "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN", MontBlanc = "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC", NangaParbat = "OBJ_KARAKORAM_NANGA_PARBAT_NANGA_PARBAT";
-    private static Fahrt Plane(Karrierewelt k, string ziel, int leiter, int[] wer, int in_ = 12, int tage = 5)
+    internal static Fahrt Plane(Karrierewelt k, string ziel, int leiter, int[] wer, int in_ = 12, int tage = 5)
     { var ab = k.Heute.AddDays(in_); Fahrt? f = null; k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Tour, ziel, "", leiter, wer, ab, tage)).Fahrt); return f!; }
-    private static void Bis(Karrierewelt k, Fahrt f, Fahrtstand stand) { for (int i = 0; i < 200 && f.Stand != stand; i++) { Ist.Wahr(f.Stand is not Fahrtstand.Geplatzt, "geplatzt"); k.Weiter(1); foreach (var q in k.Fragen.Offen.Where(q => q.Art != "planung/weiter").ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); } Ist.Gleich(stand, f.Stand, "so weit"); }
+    internal static void Bis(Karrierewelt k, Fahrt f, Fahrtstand stand) { for (int i = 0; i < 200 && f.Stand != stand; i++) { Ist.Wahr(f.Stand is not Fahrtstand.Geplatzt, "geplatzt"); k.Weiter(1); foreach (var q in k.Fragen.Offen.Where(q => q.Art != "planung/weiter").ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); } Ist.Gleich(stand, f.Stand, "so weit"); }
     private static int Reisegeld(Karrierewelt k, int wer, DateOnly tag) => -k.Geld.Buchungen(wer).Where(x => x.Was == "Reise" && x.Tag == tag).Sum(x => x.Betrag);
 
     // ---- Die Seiten, über die echten Knöpfe ----------------------------------------------------------------------------------------------------

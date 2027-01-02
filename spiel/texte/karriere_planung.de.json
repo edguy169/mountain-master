@@ -317,7 +317,6 @@
  "karriere_planung.team_voll": "Für {ziel!den} {zahl?ist|sind} höchstens {zahl} {zahl?Person|Leute} erlaubt. Dein Team ist voll.",
  "karriere_planung.nur_mit_fuehrer": "Ohne Bergführer darf niemand auf {ziel!den}. Ihr nehmt einen von dort, das kostet {m} M.",
  "karriere_planung.platzt_kein_plan": "Die Fahrt {ziel!zu} fällt aus. {leiter} hat keinen Plan gefunden, mit dem ihr dort hinaufkommt.",
- "karriere_planung.frage_bleiben_meer": "Die Tour ist vorbei. Fährst du heim, oder bleibst du erst einmal hier? Dazwischen liegt Meer, trampen geht also nicht. Die Heimreise kostet rund {kosten} M.",
  "karriere_planung.geld_weg_heim": "Dein Geld ist weg. Du fährst heim.",
  "karriere_planung.geld_knapp_meer": "Bald reicht dein Geld nicht mehr für die Heimreise. Über das Meer kannst du nicht trampen, und sie kostet rund {kosten} M.",
  "karriere_planung.warum_traum": "Davon träumst du seit Jahren.",
@@ -327,5 +326,6 @@
  "karriere_planung.warum_ziel": "Das ist eines deiner Ziele.",
  "karriere_planung.warum_mag": "So etwas kletterst du gern.",
  "karriere_planung.warum_nah": "Das ist nah an zuhause.",
- "karriere_planung.warum_passt": "Du bist gut genug dafür, und die Jahreszeit passt."
+ "karriere_planung.warum_passt": "Du bist gut genug dafür, und die Jahreszeit passt.",
+ "karriere_planung.weiter_bleiben_meer": "Hierbleiben, rund {kosten} M im Monat. Heb {heim} M für die Heimreise auf, über das Meer kannst du nicht trampen"
 }
