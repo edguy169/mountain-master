@@ -71,4 +71,4 @@ Hier sammelt der Betreuer, was dem Auftraggeber beim Spielen auffällt. **Nur sa
 
 62. **Drei Anlässe am Berg, die ein Verhältnis ändern** (WM-LEUTE, 01.01.2027): Der Leiter hat ein Unglück verhindert, jemand hat seine Aufgabe verpatzt, der Leiter redet ständig hinein. Die Werte stehen im Konzept, der Berg meldet die Anlässe noch nicht. Nach dem Eichen am Berg anschließen.
 
-63. **Zahl der Lager** (Auftraggeber, 02.01.2027, ändert P174): So wenige Lager wie nötig. Was nötig ist, sieht jeder Leiter nach seiner Art anders, Vorsichtige bauen mehr, Risikofreudige weniger. Bisher nahm der Planer den Plan mit den meisten Lagern, der höchstens ein Zehntel länger dauert. Baut FIX-17.
+63. **Zahl der Lager** (Auftraggeber, 02.01.2027, ändert P174): So wenige Lager wie nötig. Was nötig ist, ergibt sich zuerst aus der Stärke des Teams, danach verschiebt es die Art des Leiters: Vorsichtige bauen mehr, Risikofreudige weniger. Bisher nahm der Planer den Plan mit den meisten Lagern, der höchstens ein Zehntel länger dauert. Baut FIX-17.
