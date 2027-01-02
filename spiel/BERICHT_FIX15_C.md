@@ -1,6 +1,6 @@
 # FIX-15 Teil C, Expedition (Chat 5G, 02.01.2027)
 
-Alle Punkte von Teil C sind eingebaut.
+Alle Punkte von Teil C sind eingebaut. Nur die Frage aus F24 erscheint auf der eigenen Expedition noch nicht, siehe dort.
 
 | Nr | Was jetzt gilt |
 |---|---|
@@ -15,7 +15,7 @@ Alle Punkte von Teil C sind eingebaut.
 | F20 | Die eigene Figur führt solche Gespräche nur noch, wenn der Spieler will, in der Planung kann man es ihr wieder überlassen. |
 | F21 | Vor dem Gipfeltag wird der Leiter gefragt, ob die Gipfelgruppe nach der Umkehrzeit weiter darf (ist er selbst dabei, entscheidet er oben). |
 | F22 | Bei derselben Frage kann er früher oder später losgehen lassen. |
-| F24 | Will ein anderes Team an die eigenen Seile oder Zelte, wird der Spieler gefragt. |
+| F24 | Die Frage, ob andere an die eigenen Seile und Zelte dürfen, ist gebaut, erscheint auf der eigenen Expedition aber erst, wenn diese in der großen Welt als Team geführt wird (Sache von WM-ZEIT). |
 | F25 | Liegt ein leichter Berg in der Nähe, kann die erste Runde zum Anpassen dorthin führen, gewählt wird das in der Planung vor dem ersten Tag. |
 | F30 | Gefährliche Stellen werden so lange gemerkt wie auf der Tour und nur von denen, die davon wissen. |
 | F32 | Ist ein festes Seil beschädigt, kann man dranhängen, erst flicken, ohne Seil gehen oder einen Tag warten. |
@@ -23,10 +23,10 @@ Alle Punkte von Teil C sind eingebaut.
 
 ## Fragen, jeweils mit Vorschlag
 
-| Frage | Vorschlag, so ist es gebaut |
+| Frage | Mein Vorschlag |
 |---|---|
 | Auf dem Anmarsch redet die Figur als Leiter weiter von selbst, soll das auch nur auf Wunsch geschehen? | So lassen, dort gibt es noch nichts einzuteilen. |
-| Die eigene Expedition gilt in der großen Welt noch nicht als Team, dort kommt die Frage nach den Seilen also noch nicht. | WM-ZEIT führt sie als Team, der Wunsch steht in BRUECKE.md. |
+| Wer macht die eigene Expedition zum Team, damit die Frage nach den Seilen ankommt? | WM-ZEIT, der Wunsch steht in BRUECKE.md. |
 | Soll der Spieler auch selbst um fremde Seile bitten können? | Später als eigener Punkt. |
 | Früher losgehen ändert nur die Ankunft, nicht den Schlaf davor. | So lassen. |
 | Das Konzept erlaubt auch, die Umkehrzeit um eine Stunde zu verschieben, das wird noch nicht angeboten. | Als kleiner Nachtrag dazubauen. |
