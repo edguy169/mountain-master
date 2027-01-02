@@ -7,7 +7,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 - Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
 - Das Wichtigste Neue: wer mit eigenem Team auf eine fremde Genehmigung geht, verliert die Reise, obwohl die Zusage da ist (N25).
-- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer stimmen die Preise mit dem Abgebuchten. Noch offen sind Krankenhaus und alle Ziele.
+- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer stimmen die Preise mit dem Abgebuchten. Beim Krankenhaus stimmt der abgebuchte Betrag, aber der Knopf zum Heimfahren tut nichts (N38).
 
 ## Alte Funde
 
@@ -78,7 +78,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N13 | C | Fehlender Punkt in „4 Nächte bis oben Gepackt ist für 3 Nächte.“ (auch Englisch) | am Eiger „Set out“ |
 | N14 | C | Alte Spielstände zeigen „{tag}“ im Verlauf | Spielstand von vor dem Umbau, eigener Verlauf |
 | N15 | C | Tagebuch „have bought a home. The bank gets 0 M a month.“ ohne Kredit | Wohnung bar kaufen, Tagebuch |
-| N16 | C | „See all goals“: grauer Knopf sagt nur „That's not possible for you right now“ | `!karriere tour`, alle Ziele, Everest oder K2 |
+| N16 | C | „See all goals“: grauer Knopf sagt nur „That's not possible for you right now“ | `!karriere tour`, alle Ziele, Everest oder K2. Auch Deutsch und bei Frauenzielen für einen Mann |
 | N17 | C | Deutsch: Gebirge teils englisch („Wetterstein Mountains“, „Kaiser Mountains“) und „Zu kaufen in Mont Blanc“ | Deutsch, Wohnen und umziehen, Welt, Ausrüstung |
 | N18 | C | Am Berg sehen „Take a painkiller“ und „Take a stimulant“ gesperrt aus, sind aber drückbar | jede Tour am Berg |
 | N19 | C | „Your way to Dassu 1 day, 784 M“, in der Geldliste steht die Reise mit 133 M | Fahrt zum Baintha Brakk, „Lead an expedition“ |
@@ -98,12 +98,20 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N33 | C | Auf der Heimweg-Seite steht rechts ein leerer heller Kasten ([Bild](nachkontrolle_wm_5i/N33_leerer_kasten.jpg)). Deutsch genauso | wie N32, direkt danach |
 | N34 | C | Im Bericht steht für einen Mann „Als Zweite überhaupt“ ([Bild](nachkontrolle_wm_5i/N34_zweite.jpg)) | wie N32, Deutsch, Südgeorgien |
 | N35 | C | Am Ziel steht im Text noch „The next stretch is 33 km long“, von 41 km insgesamt und schon angekommen ([Bild](nachkontrolle_wm_5i/N35_text.jpg)) | Abenteuer Südgeorgien, Tag für Tag bis zum Ziel |
+| N36 | C | Deutsch: „Auf einen bestimmten Achttausender, zum Beispiel den Nanga Parbat, Mount Everest“, das widerspricht sich ([Bild](nachkontrolle_wm_5i/N36_nanga.jpg)) | Planung, „See all goals“, Gruppe „Berühmte Gipfel“ |
+| N37 | C | Im Krankenhaus bietet das Fenster „Go home, 1,482 M“ an. Beim Druck passiert nichts, ohne Meldung ([Bild](nachkontrolle_wm_5i/N37_fenster.jpg)) | Abenteuer Südgeorgien, schwer verletzt, erstes Fenster im Krankenhaus |
+| N38 | B | Nach dem Krankenhaus ist der Heimflug schon bezahlt, trotzdem steht auf „Home“ „Going home … costs 1,482 M“ mit Knopf „Go home“. Der Knopf tut nichts. Zwei Tage später ist man von selbst zuhause ([Bild](nachkontrolle_wm_5i/N38_heimfahren.jpg)) | wie N37, nach der Entlassung |
+| N39 | B | Bei langem Ortsnamen werden die Knöpfe oben aus dem Bild geschoben. Der Sonnenknopf ist weg, auf Deutsch ist auch „Bis etwas geschieht“ abgeschnitten ([Deutsch](nachkontrolle_wm_5i/N39_leiste_de.jpg), [Englisch](nachkontrolle_wm_5i/N39_leiste_en.jpg)) | wie N38, „Near South Georgia, Shackleton's route“, 1600x900 |
 
 ## Noch offen
 
-Krankenhaus, alle Ziele, die Anfrage eines anderen Teams bei dir. Graue Knöpfe und Preise auf diesen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+Die Anfrage eines anderen Teams bei dir, die Krankenhausfrage zuhause, fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
 
 Beim eigenen Team lässt sich das Abbuchen der 400 M nicht prüfen, weil die Reise wegen N25 vor dem Zahltag abgesagt oder verändert wird.
+
+## Krankenhaus, was stimmt
+
+Im Ausland, Englisch und Deutsch. Damit es eintritt, wurde die Figur in einer Testfassung künstlich schwer verletzt (danach zurückgestellt). „Alle Ziele“ ist in beiden Sprachen mit allen Gruppen, Suche und leerer Suche angesehen. Im Krankenhaus stehen 5 Tage, berechnet werden 5 Tage, 150 M und 2,501 M Flug, genau das geht vom Konto ab.
 
 ## Abenteuer, was stimmt
 
