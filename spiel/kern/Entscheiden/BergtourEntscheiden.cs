@@ -405,6 +405,8 @@ public sealed partial class Bergtour
             for (int k = 0; k < mit.Length; k++) ms[k] = ms[k].Append(Allein(g, b.Leute[mit[k]])).ToArray();
             e = Einige();
         }
+        // Kehren sie nur um, weil einer krank ist, geht in einer geführten Gruppe nur er hinunter (FIX-16)
+        if (!g.Abwaerts && e.Plan < b.Wahlen.Count && b.Wahlen[e.Plan].Was == Was.Umkehren && SchicktKrankeHinunter(g, b.Leute)) return;
         if (sp is { } selbst && FragtNach(g, b, e, mit, ps, ms, gr, selbst, fuehrer, wissen)) return;
         for (int k = 0; k < mit.Length; k++)
         {
@@ -540,7 +542,7 @@ public sealed partial class Bergtour
         // Ein Zelt ist für zwei (P69), dabei haben sie so viele, wie alle zusammen brauchen. Reicht das nach dem Trennen nicht für beide, bleibt es bei dem, der Hilfe braucht, sonst beim größeren Teil
         int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; static int Zelte(int wieViele) => (wieViele + 1) / 2;
         bool fuerBeide = Zelte(gehen) + Zelte(bleiben) <= Zelte(lebend), nimmtZelt = g.Zelt && (fuerBeide || g.Not is null && gehen > bleiben); if (g.Zelt && nimmtZelt && !fuerBeide) g.ZeltDabei = false;
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, NurHin = g.NurHin, NurHinunter = g.NurHinunter, Gipfeltag = g.Gipfeltag, SchautOben = g.SchautOben, KannBleiben = g.KannBleiben };
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, LosUm = g.LosUm, Bescheid = g.Bescheid, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, NurHin = g.NurHin, NurHinunter = g.NurHinunter, Gipfeltag = g.Gipfeltag, SchautOben = g.SchautOben, KannBleiben = g.KannBleiben, Ortsfuehrer = g.Ortsfuehrer };
         // Was ausgemacht war und was sie zusammen erlebt haben, gilt für beide weiter (FIX-13, Fund 7). Der Funk und das Radio bleiben, wo sie sind
         (n.Umkehrzeit, n.UmkehrGefragt, n.HalbeRationen, n.AufZeit, n.MehrStunden, n.Mehrarbeit, n.PlanMal, n.ZuLangsam, n.WetterGewarnt, n.NaechteGeplant, n.AusGefragt) = (g.Umkehrzeit, g.UmkehrGefragt, g.HalbeRationen, g.AufZeit, g.MehrStunden, g.Mehrarbeit, g.PlanMal, g.ZuLangsam, g.WetterGewarnt, g.NaechteGeplant, g.AusGefragt);
         (n.DunkelGefragt, n.Zusammengebrochen, n.Warten, n.Hoehle, n.HoehleMisslang, n.Kletterten, n.Gebaut, n.KleineTag, n.KleineZahl, n.GewartetAn, n.KeinZurueck, n.SpurWeg, n.ToteBesprochen) = (g.DunkelGefragt, g.Zusammengebrochen, g.Warten, g.Hoehle, g.HoehleMisslang, g.Kletterten, g.Gebaut, g.KleineTag, g.KleineZahl, g.GewartetAn, g.KeinZurueck, g.SpurWeg, g.ToteBesprochen); if (g.Hochgezogen) n.Hochgezogen = true; n.UmsonstGerufen.AddRange(g.UmsonstGerufen);

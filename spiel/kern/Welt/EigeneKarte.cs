@@ -122,6 +122,9 @@ public sealed class EigeneKarte
 
     internal void Lerne(int feld, byte neu)
     {
+        // Was er selbst sieht, zählt neben dem, was ihm einer gesagt hat
+        if (Gehoertes(feld) is { } h && (Wissen.Schwer(neu) > h.Eigen || Wissen.Gefahr(neu) > h.EigenGefahr))
+        { Merke(feld, h with { Eigen = Math.Max(h.Eigen, Wissen.Schwer(neu)), EigenGefahr = Math.Max(h.EigenGefahr, Wissen.Gefahr(neu)) }); _veraltet = true; Fassung++; }
         _eigen ??= new byte[Berg.N];
         byte alt = _eigen[feld], jetzt = Wissen.Besser(alt, neu);
         if (alt == jetzt) return;
@@ -157,23 +160,56 @@ public sealed class EigeneKarte
     }
 
     /// <summary>Er bekommt alles erzählt, was der andere weiß, jeweils eine Stufe schlechter. anteil und dinge bestimmt der Erzähler.</summary>
-    public void ErzaehltVon(EigeneKarte anderer, double anteil = 1, IReadOnlyCollection<string>? dinge = null, Zufall? wurf = null)
+    public void ErzaehltVon(EigeneKarte anderer, double anteil = 1, IReadOnlyCollection<string>? dinge = null, Zufall? wurf = null, double? vertrauen = null)
     {
         if (!ReferenceEquals(anderer.Berg, Berg)) throw new ArgumentException("Er erzählt von einem anderen Berg", nameof(anderer));
         var m = anteil >= 1 ? null : (wurf ?? throw new ArgumentNullException(nameof(wurf))).Zahlen(Berg.N);
         bool Sagt(int f) => m is null || m[f] < anteil;
+        anderer.Auffrischen();
         for (int f = 0; f < Berg.N; f++)
         {
             byte w = anderer.Roh(f);
             if ((w & 15) == 0 || !Sagt(f)) continue;
             int s = Math.Max(Wissen.Schwer(w) - 1, 0), g = Math.Max(Wissen.Gefahr(w) - 1, 0);
-            if (s + g > 0) Lerne(f, Wissen.Packe(s, g, s > 0 && Wissen.Griffe(w), g > 0 ? Wissen.Uebersehen(w) : Gefahrenart.Keine));
+            if (s + g == 0) continue;
+            var vorher = Gehoertes(f); int eigen = Wissen.Schwer(Roh(f)), eigenG = Wissen.Gefahr(Roh(f));
+            Lerne(f, Wissen.Packe(s, g, s > 0 && Wissen.Griffe(w), g > 0 ? Wissen.Uebersehen(w) : Gefahrenart.Keine));
+            // P238: Was er sagt, bleibt neben der eigenen Schätzung stehen, mit seinem Irrtum. Die genaueste Auskunft gilt
+            int i = Array.BinarySearch(anderer._bekannt, f);
+            if (vorher is { } v) Merke(f, v);          // was er erzählt bekommt, ist nichts Eigenes
+            // Nur wo er selbst schon etwas weiß, gibt es etwas zusammenzuführen. Sonst ist die erzählte Stufe sein ganzes Wissen
+            if (i < 0 || vorher is null && eigen + eigenG == 0) continue;
+            var neu = vorher ?? new Gehoert(0, 0, 0, 0, eigen, eigenG, true);
+            if (!(s > neu.Stufe && neu.Eigen < 3 || g > neu.StufeGefahr && neu.EigenGefahr < 3)) continue;
+            bool glaubt = (vertrauen ?? _glaubtAb) >= _glaubtAb;
+            if (s > neu.Stufe) neu = neu with { Stufe = s, Irr = anderer._irrSchwer[i], Glaubt = glaubt };
+            if (g > neu.StufeGefahr) neu = neu with { StufeGefahr = g, IrrGefahr = anderer._irrGefahr[i], Glaubt = glaubt };
+            Merke(f, neu); _veraltet = true; Fassung++;
         }
         foreach (var (f, v) in anderer._warnung)
             if (Sagt(f)) foreach (var w in v) Warne(f, w.Zuschlag, w.Bis);
         foreach (var (d, s) in anderer._stand)
             if (dinge is null || dinge.Contains(d)) Erfaehrt(d, s.Zustand, s.Tag, anderer.Kennung, s.Feld);
     }
+
+    /// <summary>Was ihm jemand über ein Feld gesagt hat (die Stufen, mit dessen Irrtum), und was er selbst davon weiß (Eigen, 0 heißt gar nichts).</summary>
+    private readonly record struct Gehoert(int Stufe, int StufeGefahr, double Irr, double IrrGefahr, int Eigen, int EigenGefahr, bool Glaubt);
+    private byte[]? _gehoert;                       // je Feld vier Byte: die Stufen, zweimal der Irrtum, ob er es ihm glaubt
+    private static double Irrtum(byte b) => b / 127.5 - 1;
+    private static byte Irrtum(double d) => (byte)Math.Clamp(Math.Round((d + 1) * 127.5), 0, 255);
+    private Gehoert? Gehoertes(int f)
+    {
+        if (_gehoert is not { } a || (a[4 * f] & 15) == 0) return null;
+        int b = a[4 * f];
+        return new Gehoert(b & 3, b >> 2 & 3, Irrtum(a[4 * f + 1]), Irrtum(a[4 * f + 2]), b >> 4 & 3, b >> 6 & 3, a[4 * f + 3] != 0);
+    }
+    private void Merke(int f, Gehoert h)
+    {
+        var a = _gehoert ??= new byte[4 * Berg.N];
+        a[4 * f] = (byte)(h.Stufe | h.StufeGefahr << 2 | h.Eigen << 4 | h.EigenGefahr << 6); a[4 * f + 1] = Irrtum(h.Irr); a[4 * f + 2] = Irrtum(h.IrrGefahr); a[4 * f + 3] = (byte)(h.Glaubt ? 1 : 0);
+    }
+    private Dictionary<int, double>? _breite;       // beim letzten Schätzen: so breit ist die Spanne, wo zwei Auskünfte zusammenkamen
+    private const double _glaubtAb = 50;
 
     /// <summary>Tage, die er von diesem Platz aus schon zugeschaut hat, was abgeht.</summary>
     public int Zugeschaut(int platz) => _zugeschaut.GetValueOrDefault(platz);
@@ -216,16 +252,33 @@ public sealed class EigeneKarte
             int f = _bekannt[i]; if (nur is not null && !nur[f]) continue;
             byte w = Roh(f);
             int s = Wissen.Schwer(w), g = Wissen.Gefahr(w);
+            _breite?.Remove(f);
+            var h = Gehoertes(f);
             if (s > 0)
             {
                 double mitte = gelaende is null || Wissen.Griffe(w) || s == 3 ? Berg.Schwer[f] : gelaende.Mitte(f, s == 1 ? Sehweise.Bild : Sehweise.Fernglas);
                 bool geht = Wissen.Griffe(w) && Berg.Schwer[f] < 3;             // ob man irgendwo geht oder klettert, darin irrt sich keiner, der es von jemandem weiß, der dort war (FIX-13 E, Funde 22 und 76)
                 schwer[f] = geht ? Berg.Schwer[f] : Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
+                if (!geht && h is { Stufe: > 0 } sagt && sagt.Eigen < 3)
+                {
+                    double seine = (gelaende is null || Wissen.Griffe(w) ? Berg.Schwer[f] : gelaende.Mitte(f, sagt.Stufe == 1 ? Sehweise.Bild : Sehweise.Fernglas)) + fs[sagt.Stufe] * (sagt.Irr + v);
+                    double meine = sagt.Eigen == 0 ? 0 : (gelaende is null || Wissen.Griffe(w) || sagt.Eigen == 3 ? Berg.Schwer[f] : gelaende.Mitte(f, sagt.Eigen == 1 ? Sehweise.Bild : Sehweise.Fernglas)) + fs[sagt.Eigen] * (_irrSchwer[i] + v);
+                    var (von, bis) = sagt.Eigen == 0 ? (seine - fs[sagt.Stufe], seine + fs[sagt.Stufe])
+                        : Leiten.Erzaehlregeln.Passt((meine - fs[sagt.Eigen], meine + fs[sagt.Eigen]), (seine - fs[sagt.Stufe], seine + fs[sagt.Stufe]), sagt.Glaubt, regeln.EngsteVomHoerensagen);
+                    schwer[f] = Math.Clamp((von + bis) / 2, 1, 10); (_breite ??= new())[f] = bis - von;
+                }
             }
             if (g > 0)
             {
                 double wahr = gelaende is null || Wissen.Uebersehen(w) == Gefahrenart.Keine ? Berg.Gefahr[f] : gelaende.GefahrOhne(f, Wissen.Uebersehen(w));
                 gefahr[f] = Math.Clamp(wahr + fg[g] * (_irrGefahr[i] + v), 0, 10);
+                if (h is { StufeGefahr: > 0 } sagt && sagt.EigenGefahr < 3)
+                {
+                    int e = sagt.EigenGefahr;
+                    double seine = wahr + fg[sagt.StufeGefahr] * (sagt.IrrGefahr + v), meine = wahr + fg[e] * (_irrGefahr[i] + v);
+                    var (von, bis) = e == 0 ? (seine, seine) : Leiten.Erzaehlregeln.Passt((meine - fg[e], meine + fg[e]), (seine - fg[sagt.StufeGefahr], seine + fg[sagt.StufeGefahr]), sagt.Glaubt, 0);
+                    gefahr[f] = Math.Clamp((von + bis) / 2, 0, 10);
+                }
             }
         }
         foreach (var (f, l) in _warnung) foreach (var w in l) if (tag <= w.Bis) { gefahr[f] = Math.Min(10, gefahr[f] + w.Zuschlag); break; }        // die stärkste steht vorn
@@ -240,7 +293,7 @@ public sealed class EigeneKarte
         if (st == Wissensstufe.Grau) return (st, 0, 0, 0);
         double m = geschaetzt[feld];
         if (st == Wissensstufe.Bekannt) return (st, m, (int)Math.Round(m), (int)Math.Round(m));
-        int breit = (int)Math.Round(2 * regeln.Spanne((int)st, wer.Orientierung), MidpointRounding.AwayFromZero);
+        int breit = (int)Math.Round(_breite is not null && _breite.TryGetValue(feld, out double eng) ? eng : 2 * regeln.Spanne((int)st, wer.Orientierung), MidpointRounding.AwayFromZero);
         int von = Math.Clamp((int)Math.Round(m - breit / 2.0, MidpointRounding.AwayFromZero), 1, 10 - breit);
         return (st, m, von, von + breit);
     }
@@ -289,6 +342,7 @@ public sealed class EigeneKarte
         if (_stand.Count > 0) o["stand"] = new JsonObject(_stand.OrderBy(p => p.Key, StringComparer.Ordinal).Select(p => KeyValuePair.Create(p.Key, (JsonNode?)new JsonArray(p.Value.Zustand, p.Value.Tag, p.Value.Von, p.Value.Feld))));
         if (_warnung.Count > 0) o["warnung"] = new JsonArray(Warnungen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
         if (_abgesucht.Count > 0) o["abgesucht"] = new JsonArray(_abgesucht.OrderBy(f => f).Select(f => (JsonNode?)f).ToArray());
+        if (_gehoert is not null) o["gehoert"] = Packen(_gehoert);
         if (_zugeschaut.Count > 0) o["zugeschaut"] = new JsonArray(_zugeschaut.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray());
         return o;
     }
@@ -300,6 +354,7 @@ public sealed class EigeneKarte
         if (o["stand"] is JsonObject st) foreach (var (d, a) in st) k._stand[d] = new Stand(a![0]!.GetValue<string>(), a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]!.GetValue<int>());
         if (o["warnung"] is JsonArray wa) foreach (var a in wa) k.Warne(a![0]!.GetValue<int>(), a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
         if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());
+        if (o["gehoert"] is JsonValue ge) k._gehoert = Auspacken(ge.GetValue<string>(), 4 * berg.N);
         if (o["zugeschaut"] is JsonArray zu) foreach (var a in zu) k._zugeschaut[a![0]!.GetValue<int>()] = a[1]!.GetValue<int>();
         return k;
     }

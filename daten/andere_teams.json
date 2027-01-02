@@ -2,8 +2,15 @@
  "_hinweis": "Zahlen für andere Teams am Berg (S4.6) aus P80, P91, P93 und P116. Wie viel an welchem Berg los ist, steht in wie_viel_los.json, Konkurrenten in am_selben_berg.json, Firmen in firmen_am_berg.json.",
  "hobbyleute": {
   "quelle": "P91",
-  "leute_je_gruppe": [1, 5],
-  "grundniveau_prozent": {"2": 25, "3": 45, "4": 30},
+  "leute_je_gruppe": [
+   1,
+   5
+  ],
+  "grundniveau_prozent": {
+   "2": 25,
+   "3": 45,
+   "4": 30
+  },
   "genau": 0.5,
   "darunter": 0.25,
   "darueber": 0.25,
@@ -15,10 +22,33 @@
  },
  "andrang": {
   "quelle": "Konzept, Wie viel los ist",
-  "schwere": {"3": 1, "4": 0.6, "5": 0.2, "6": 0.03},
-  "zustieg_bis_stunden": [[2, 1], [4, 0.5], [8, 0.2]],
+  "schwere": {
+   "3": 1,
+   "4": 0.6,
+   "5": 0.2,
+   "6": 0.03
+  },
+  "zustieg_bis_stunden": [
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    8,
+    0.2
+   ]
+  ],
   "zustieg_weiter": 0.05,
-  "wetter": {"bestes": 1.2, "maessig": 0.55, "schlecht": 0.2, "sturm": 0},
+  "wetter": {
+   "bestes": 1.2,
+   "maessig": 0.55,
+   "schlecht": 0.2,
+   "sturm": 0
+  },
   "hoechstens_m": 6000
  },
  "begegnen": {
@@ -40,10 +70,100 @@
  },
  "firmen": {
   "normalwege": {
-   "Everest Süd": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", "seite": "sued"},
-   "Everest Nord": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL", "seite": "nord"},
-   "Cho Oyu von Tibet": {"ziel": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU", "route": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE", "seite": "nord"}
+   "Everest Süd": {
+    "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+    "route": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+    "seite": "sued"
+   },
+   "Everest Nord": {
+    "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+    "route": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL",
+    "seite": "nord"
+   },
+   "Cho Oyu von Tibet": {
+    "ziel": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU",
+    "route": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE",
+    "seite": "nord"
+   },
+   "Lhotse": [
+    {
+     "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE",
+     "routen": [
+      "ROUTE_LHOTSE_WEST_FACE_REISS_COULOIR_NORMAL_ROUTE",
+      "MM_NEU_LHOTSE_LEICHTESTER_WEG"
+     ]
+    }
+   ],
+   "Manaslu": [
+    {
+     "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU",
+     "routen": [
+      "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE"
+     ]
+    }
+   ],
+   "Ama Dablam": [
+    {
+     "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM",
+     "routen": [
+      "ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+      "MM_NEU_AMA_DABLAM_LEICHTESTER_WEG"
+     ]
+    }
+   ],
+   "K2": [
+    {
+     "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2",
+     "routen": [
+      "ROUTE_K2_ABRUZZI_SPUR",
+      "MM_NEU_K2_LEICHTESTER_WEG"
+     ],
+     "saison": "Sommer"
+    }
+   ],
+   "Broad Peak": [
+    {
+     "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK",
+     "routen": [
+      "ROUTE_BROAD_PEAK_WEST_FACE_NORMAL_ROUTE",
+      "MM_NEU_BROAD_PEAK_LEICHTESTER_WEG"
+     ],
+     "saison": "Sommer"
+    }
+   ],
+   "übrige 8.000er in Nepal": [
+    {
+     "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU",
+     "routen": [
+      "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE",
+      "MM_NEU_MAKALU_LEICHTESTER_WEG"
+     ],
+     "saison": "Frühjahr"
+    },
+    {
+     "ziel": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I",
+     "routen": [
+      "ROUTE_ANNAPURNA_I_NORTH_NORTHWEST_FACE_1950_FRENCH_ROUTE"
+     ],
+     "saison": "Frühjahr"
+    },
+    {
+     "ziel": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I",
+     "routen": [
+      "ROUTE_DHAULAGIRI_I_NORTHEAST_RIDGE_NORMAL_ROUTE"
+     ],
+     "saison": "Frühjahr"
+    },
+    {
+     "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA",
+     "routen": [
+      "ROUTE_KANGCHENJUNGA_SOUTHWEST_FACE_YALUNG_NORMAL_ROUTE",
+      "MM_NEU_KANGCHENJUNGA_LEICHTESTER_WEG"
+     ],
+     "saison": "Frühjahr"
+    }
+   ]
   },
-  "_normalwege": "Woran man die Route in der Karte erkennt. Am Cho Oyu gelten die Größen vom Everest von Norden, eigene gibt es noch nicht (SPIELTEST-2 C)"
+  "_normalwege": "Woran man die Route in der Karte erkennt. Am Cho Oyu gelten die Größen vom Everest von Norden, eigene gibt es noch nicht (SPIELTEST-2 C) Alle anderen Berge aus P166 stehen seit FIX-16 dabei. Mehrere Routen sind derselbe Weg, es zählt die, die auf der Karte ist. Die übliche Saison ist in Nepal das Frühjahr und im Karakorum der Sommer (ANNAHME)."
  }
 }

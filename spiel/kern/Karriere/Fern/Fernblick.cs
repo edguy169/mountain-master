@@ -246,7 +246,9 @@ public sealed partial class Fernblick
         bool spurGut = spurDa && Spur(m, tag, uhr); Span<double> ohne = stackalloc double[n]; string? linie = st.Linie;
         for (int i = 0; i < n; i++) { (summe[i], feld[i]) = Summe(k[i], m, l, abwaerts, spurGut, last[i], linie, dunkel); ohne[i] = !spurGut && last[i] <= _r.LastSchwerAb ? summe[i] : Summe(k[i], m, l, abwaerts, false, 0, linie, dunkel).Item1; }
         double v = lauf?.Verfehlt is null ? Verfehlt(k, l[0], dunkel, gang) : 0; bool schon = lauf?.Verfehlt == true;
-        Vorgehen? wahl = null; Klettern? beste = null; double sturz = 0, zeit = double.PositiveInfinity, spuertAb = Vorausschau.SpuertAb(_er, _g.Z[st.FeldVon]);
+        Vorgehen? wahl = null; Klettern? beste = null; double sturz = 0, zeit = double.PositiveInfinity, spuertAb = Vorausschau.SpuertAb(_er, _g.Z[st.FeldVon]), jeStunde = -1;
+        // Wie in der Vorausschau: Ist keine Art sicher, zählt auch, was in der Zeit von oben kommt (FIX-16)
+        double Alles(double r, double h) { if (jeStunde < 0) { double probe = Math.Max(.1, h); Drohen(k, m, l, tag, uhr, probe, false, sg is null ? 1 : n, Wie(Seilart.Gesichert, abwaerts, gang, false), 0, 0, default, out var heil, out _); jeStunde = -Math.Log(Math.Max(1e-12, heil.Alles)) / probe; } return 1 - (1 - r) * Math.Exp(-jeStunde * h); }
 
         // Haken als eigene Wahl heißt: an jedem Haken hochziehen. Sonst wählen sie selbst den schnelleren Weg, außer der Schalter Frei ist an
         bool geht = !abwaerts && fs is not null | HakenOhneEigene(m) && sg is not null && Beste(k, Teil.Trittleitern) is not null && HatFels(m), mitHaken = geht && technik == Technik.Haken, auchHaken = geht && technik != Technik.Haken && NiemandNurFrei(k);
@@ -262,7 +264,7 @@ public sealed partial class Fernblick
             void Pruefe(Klettern e, Seilart art, ref Vorgehen? wa, ref Klettern? be, ref double zt, ref double stz)
             {
                 if (!e.Geht) return; double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wa is not null && stz < spuertAb;
-                if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && r < stz) (wa, be, zt, stz) = (Wie(art, abwaerts, gang, nachziehen), e, e.Stunden, r);
+                if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && Alles(r, e.Stunden) < Alles(stz, zt)) (wa, be, zt, stz) = (Wie(art, abwaerts, gang, nachziehen), e, e.Stunden, r);
             }
             bool scheut = n == 1 && k[0].G.NieFreiAllein && !k[0].G.NurOhneSeil;
             if ((technik != Technik.Gesichert || n < 2) && !scheut) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
@@ -274,13 +276,13 @@ public sealed partial class Fernblick
                 if (e.Geht && e.Stunden * beste.AmEnde < beste.Stunden * e.AmEnde) (wahl, beste) = (wahl with { Ziehen = true }, e);
             }
             if (scheut && abwaerts && wahl is null && !(sg is not null && k.All(x => x.KannAbseilen))) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
-            if (auchHaken)
+            if (auchHaken && (wahl is null || beste!.Klappt <= Vorausschau.HakenAbChance))
             {
                 var e = Leer(); MitHaken(e, k, m, l, tag, uhr, dunkel, last, lauf, v, schon, nach, neuland, sg!, fs, eg);
                 if (e.Geht)
                 {
                     double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wahl is not null && sturz < spuertAb;
-                    if (wahl is null || gut && !bisher && (e.Stunden <= 4 * beste!.Stunden) || (gut || !bisher) && e.Stunden / Math.Max(.01, e.AmEnde) < beste!.Stunden / Math.Max(.01, beste.AmEnde))
+                    if (wahl is null || gut && !bisher && e.Stunden <= 4 * beste!.Stunden && Alles(r, e.Stunden) < Alles(sturz, beste.Stunden) || (gut || !bisher) && e.Stunden / Math.Max(.01, e.AmEnde) < beste!.Stunden / Math.Max(.01, beste.AmEnde))
                         (wahl, beste, sturz) = (new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }, e, r);
                 }
             }

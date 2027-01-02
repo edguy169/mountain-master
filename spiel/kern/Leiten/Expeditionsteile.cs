@@ -191,6 +191,8 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
     public double Ab(double tempo) => Schnell ? StundenHinunter : StundenHinunter * Dehnt(tempo, KlettertAb);
     /// <summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
     public bool Schnell { get; init; }
+    /// <summary>Eine Firma hat hier schon Seile gelegt und gespurt (P166, FIX-16).</summary>
+    public bool Hergerichtet { get; init; }
     /// <summary>Welche Stellen des Wegs die Etappe abdeckt, die erste und die hinter der letzten.</summary>
     public int AbStelle { get; init; } public int BisStelle { get; init; }
     /// <summary>Wie oft auf dieser Etappe ein angeschlagenes Fixseil unter einem reißt und das schwer ausgeht, je Durchgang, und wie viele davon sterben (P99, EICHEN-F).</summary>
@@ -239,6 +241,10 @@ public interface IExpeditionsberg
     /// <summary>Die Etappe für einen, der das Seil nicht benutzt. Ohne eigene Rechnung wie mit Seil.</summary>
     Etappenblick OhneSeil(int von, DateOnly tag, bool flasche) => Etappe(von, tag, flasche);
     Phase Wetter(DateOnly tag);
+    /// <summary>Hat eine Firma diesen Weg heute hergerichtet? Dann hängen Seile bis oben, und es gibt eine Spur (P166, FIX-16).</summary>
+    bool Hergerichtet(DateOnly tag) => false;
+    /// <summary>Was die Firma heute Morgen macht: Seile legen und ausbessern, an guten Tagen eine Spur treten.</summary>
+    void RichtetHer(DateOnly tag) { }
     /// <summary>Was an diesem Tag dort oben gegen das Gehen spricht. Wolken allein halten keinen auf (FIX-13).</summary>
     Wetterhindernis Hindert(int lager, DateOnly tag) => Wetter(tag) == Phase.Gut ? Wetterhindernis.Nichts : Wetterhindernis.Wind;
     /// <summary>Jemand ist diese Etappe gegangen, so weit: Im Schnee ist jetzt eine Spur.</summary>

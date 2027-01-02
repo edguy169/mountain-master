@@ -28,6 +28,8 @@ public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, i
 {
     /// <summary>So viele Stunden dürfen Hinweg und Rückweg am Gipfeltag dauern, null für den üblichen Wert.</summary>
     public double? GipfeltagHoechstens { get; init; }
+    /// <summary>Eine Firma hat den Weg hergerichtet (P166, FIX-16).</summary>
+    public bool Hergerichtet { get; init; }
 }
 
 /// <summary>Der grobe Plan von zuhause (P172). Im Basislager und am Berg wird er nur noch genauer.</summary>
@@ -124,7 +126,7 @@ public sealed class Expeditionsplaner
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)
         {
             var h = l.Select(x => berg.Plaetze[x.Platz].Hoehe).Prepend(berg.Plaetze[0].Hoehe).ToArray(); var st = new double[l.Count]; for (int i = 0; i < st.Length; i++) st[i] = berg.OhneLast(i == 0 ? 0 : l[i - 1].Platz, l[i].Platz);
-            return Aufbau.Tage(new Aufbaulage(h, st, Bedarf(l, gross, gruppe).Select(b => b.Kg).ToArray(), gross, team, jahr, kraft, pech, Aufbau.GutUnten, Aufbau.GutOben));
+            return Aufbau.Tage(new Aufbaulage(h, st, Bedarf(l, gross, gruppe).Select(b => b.Kg).ToArray(), gross, team, jahr, kraft, pech, Aufbau.GutUnten, Aufbau.GutOben) { Hergerichtet = berg.Hergerichtet });
         }
     }
 

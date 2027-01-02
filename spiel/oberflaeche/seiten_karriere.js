@@ -71,7 +71,7 @@
   }
   function wert(z) { return z.wert ? h('span', '.wert' + (z.art ? '.art-' + z.art : ''), null, [z.art === 'achtung' ? B.zeichen('warn', 16, 2) : z.art === 'ok' ? B.zeichen('ok', 16, 2) : null, z.wert]) : null; }
   function zeile(seite, z, papier) {
-    if (z.pfeile) return h('div', '.reihe.waehlen', null, [B.zeile({ id: z.id, name: z.name, wert: z.wert, frei: true, liste: z.liste, stelle: z.stelle }, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(seite, 'zeile_waehlen', { zeile: id, nr: nr }); }), z.art === 'achtung' ? B.zeichen('warn', 18, 2, 'achtung') : null, z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
+    if (z.pfeile) return h('div', '.reihe.waehlen', null, [B.zeile({ id: z.id, name: z.name, wert: z.wert, frei: true, anschlag: z.anschlag, liste: z.liste, stelle: z.stelle }, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(seite, 'zeile_waehlen', { zeile: id, nr: nr }); }), z.art === 'achtung' ? B.zeichen('warn', 18, 2, 'achtung') : null, z.knoepfe.map(function (k) { return knopf(seite, k, papier); })]);
     if (z.kopf) return h('h3', '.zwischen', null, [z.name, z.wert ? h('small', '', null, z.wert) : null]);
     if (z.balken !== undefined) { for (var b = [], i = 0; i < 10; i++) b.push(h('i', i < z.balken ? '.voll' : '')); return h('div', '.reihe.balken', null, [h('span', '.name', null, z.name), h('span', '.stab', { 'aria-hidden': 'true' }, b), h('span', '.wert', null, z.wert)]); }
     if (z.vorn !== undefined || z.unten !== undefined || z.klick) {

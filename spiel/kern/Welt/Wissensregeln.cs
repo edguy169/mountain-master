@@ -41,8 +41,13 @@ public sealed class Wissensregeln
     private readonly int[] _sichtbarBisHaken;
     private readonly Dictionary<string, double> _ohneRiss;
 
-    public Wissensregeln(JsonElement wege, JsonElement lernen)
+    /// <summary>Vom Hörensagen wird eine Schätzung nie enger als das, und wem man nichts Passendes glaubt, dem ab so viel Vertrauen doch (P238).</summary>
+    public double EngsteVomHoerensagen { get; } = 1;
+    public double GlaubtAbVertrauen { get; } = 50;
+
+    public Wissensregeln(JsonElement wege, JsonElement lernen, JsonElement? erzaehlen = null)
     {
+        if (erzaehlen?.GetProperty("spanne") is { } sp) { EngsteVomHoerensagen = sp.GetProperty("engste_vom_hoerensagen").GetDouble(); GlaubtAbVertrauen = sp.GetProperty("passt_nichts_zusammen").GetProperty("glaubt_ihm_ab_vertrauen").GetDouble(); }
         static double[] Stufen(JsonElement e) => new[] { 0, Zahl(e, "1"), Zahl(e, "2"), Zahl(e, "3") };
         SpanneSchwierigkeit = Stufen(wege.GetProperty("spanne_schwierigkeit"));
         SpanneGefahr = Stufen(wege.GetProperty("spanne_gefahr"));

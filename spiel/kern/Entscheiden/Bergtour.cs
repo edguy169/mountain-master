@@ -190,7 +190,7 @@ public sealed partial class Bergtour
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
         foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM && (l.Flaschenplan == Flaschenplan.AbHoehe || l.Flaschenplan == Flaschenplan.AmGipfeltag && HeuteHinauf(g))) Flasche(g, l);
-        if (Regie is null && Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g, g.Leute.Any(l => !l.Lebt) ? "unfall" : leute.Any(l => l.Koerper.Leiden.Any(x => x.Art == Zustandsart.Lungenentzuendung)) ? "krank" : "vorrat"); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
+        if (Regie is null && Aus(g, leute) && SchicktKrankeHinunter(g, leute)) return; if (Regie is null && Aus(g, leute)) { if (!FragtSpieler(leute)) KehreUm(g, g.Leute.Any(l => !l.Lebt) ? "unfall" : leute.Any(l => l.Koerper.Leiden.Any(x => x.Art == Zustandsart.Lungenentzuendung)) ? "krank" : "vorrat"); else if (!g.AusGefragt) { g.AusGefragt = g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; } }
         if (!g.NaechteGeplant && Regie is null && !FragtSpieler(leute)) { g.NaechteGeplant = true; if (!g.Abwaerts) { PlaneNaechte(g); if (g.Nachtplan.Count > 0) SetzeUmkehrzeit(g); } }
         if (SchlaeftHoch(g, leute) || SchlaeftImFels(g, leute)) return;
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }

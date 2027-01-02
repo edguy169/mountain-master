@@ -43,6 +43,9 @@ public sealed partial class Geldthema
         foreach (int w in f.Leute) if (w != f.Leiter && _geld.Finde(w) is not null && K.Bestand.Lebt(w) && Beruf(w) == Berufe.Kamera) Bekomme(w, tage * amTag, Einnahme.Film);
     }
 
+    public int Zeltpreis => (int)Math.Round(R.InStufen("material", K.Heute.Year));
+    public void ZahlenZelt(Fahrt f) { int m = Zeltpreis; foreach (int w in f.Leute) if (_geld.Finde(w) is not null && K.Bestand.Lebt(w) && !ReiseFrei(f.Nr, w)) Muss(w, m, Zahlgrund.Ausruestung); }
+
     private void MerkeFrist(Fahrt f) { var frist = Frist(f); Merke(frist > K.Heute ? frist : K.Heute, "geld/frist", 0, f.Nr); }
     /// <summary>An diesem Tag muss das ganze Geld da sein (P247). ANNAHME: bei Expeditionen 60 Tage vorher, bei Touren eine Woche.</summary>
     private DateOnly Frist(Fahrt f) => f.Abreise.AddDays(-R.D.GetProperty("fahrt").GetProperty("frist_tage").GetProperty(f.Art == Fahrtart.Tour ? "tour" : "expedition").GetInt32());
@@ -78,6 +81,8 @@ public sealed partial class Geldthema
         if (K.Expeditionen.FuehrerFehlt(ziel, abreise, Array.Empty<int>())) l.Add(new(Zahlgrund.Traeger, FuehrerVorOrt(ziel, abreise, bergtage)));
         // Den Wetterbericht im Radio oder einen eigenen Wetterdienst zahlt man für jeden Tag am Berg (P80)
         int wetter = art is Fahrtart.Klettergarten or Fahrtart.Abenteuer ? 0 : (int)Math.Round(bergtage * K.Expeditionen.Wetterkosten(plan?.Wetter ?? K.Expeditionen.Wettervorschlag(leiter, leute, plan?.Art ?? Expeditionsart.Alpinstil), jahr)); if (wetter > 0) l.Add(new(Zahlgrund.Wetter, wetter));
+        // Auch auf einem Abenteuer schläft jeder im Zelt, das kostet so viel wie ein Schlafplatz im Lager
+        if (art == Fahrtart.Abenteuer) l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(leute * R.InStufen("material", jahr))));
         // In die Wüste kaufen sie vorher Kamele, und am Ende gibt es die Hälfte zurück (P349)
         if (art == Fahrtart.Abenteuer && Karriereregeln.IstAbenteuer(ziel) && K.Kern.Abenteuerplan(ziel, jahr, leute).Kamele is > 0 and var kamele) l.Add(new(Zahlgrund.Sonstiges, (int)(kamele * K.Kern.Abenteuerregeln.KamelKauf)));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);

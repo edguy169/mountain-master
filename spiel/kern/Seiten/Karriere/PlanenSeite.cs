@@ -75,8 +75,8 @@ public sealed class PlanenSeite : Blattseite
         var z = new List<Blattzeile>
         {
             new(T("karriere_tour.route"), P.Linie is { } l ? Linienname(l) : Routenname(P.Ziel, P.Route), Art(Fehlt.Koennen) + "", In3D()) { Id = "route", Pfeile = routen.Length < 2 && P.Linie is null ? null : r => { P.Linie = null; P.Route = routen[Schritt(Math.Max(0, jetzt), r, routen.Length)]; P.Tage = K.Planung.Bergtage(P.Ziel, P.Route); }, Liste = routen.Length > 2 ? routen.Select(r => Routenname(P.Ziel, r)).ToArray() : null, Stelle = jetzt },
-            new(T("karriere_tour.monat"), F.MonatJahr(P.Ab.Month, P.Ab.Year)) { Id = "monat", Pfeile = r => { var t = P.Ab.AddMonths(Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
-            new(T("karriere_tour.abreise"), F.Tag(P.Ab), Art(Fehlt.Jahreszeit)) { Id = "ab", Pfeile = r => { var t = P.Ab.AddDays(7 * Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
+            new(T("karriere_tour.monat"), F.MonatJahr(P.Ab.Month, P.Ab.Year)) { Id = "monat", OhneZurueck = P.Ab.AddMonths(-1) <= K.Heute, Pfeile = r => { var t = P.Ab.AddMonths(Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
+            new(T("karriere_tour.abreise"), F.Tag(P.Ab), Art(Fehlt.Jahreszeit)) { Id = "ab", OhneZurueck = P.Ab.AddDays(-7) <= K.Heute, Pfeile = r => { var t = P.Ab.AddDays(7 * Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
             new(T("karriere_tour.gute_zeit"), Monate()),
             new(T("karriere_tour.bergtage"), Tage(P.Tage)) { Id = "tage", Pfeile = r => P.Tage = Math.Clamp(P.Tage + Math.Sign(r), 1, Math.Max(Abenteuertage, Abenteuer ? 1000 : 0)) },
             P.Wahl.Bleibt && !K.Zeit.IstHausberg(ich, P.Ziel) ? new(T("karriere_anreise.bleibt_ab"), F.Tag(P.Ab.AddDays(reise.TageHin + P.Tage))) : new(T("karriere_tour.zurueck_am"), F.Tag(bis)),

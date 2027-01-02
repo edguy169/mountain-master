@@ -67,7 +67,7 @@ public sealed partial class PersonSeite
             for (int i = 0; i < touren.Length; i++) if (KenntTour(w, touren[i])) { var t = touren[i]; var (wie, farbe) = Ausgang(t, w); string neu = K.Ruhm.ChronikVon(w).Where(e => e.Tag == t.Tag && e.Ziel == t.Ziel && e.Art != Chronikart.HoechsterPunkt).OrderBy(e => e.Art).Select(e => ", " + Namen.Als(e.Art)).FirstOrDefault() ?? ""; l.Add(new(t.Tag, F.TagMonatJahr(t.Tag), Namen.Tour(t.Ziel, t.Route) + neu, Mit(t, w), wie, "tour", farbe, i)); }
             foreach (var e in Lebenslauf?.Leben(w) ?? Array.Empty<Lebensereignis>()) if (Lebenssatz(e) is { Length: > 0 } s) l.Add(new(e.Tag, F.TagMonatJahr(e.Tag), s, "", "", "leben", e.Art is Momentart.Tod or Momentart.Verletzt or Momentart.Schaden or Momentart.HerzOderSchlag ? "achtung" : ""));
         }
-        if (_nur == "tagebuch") { l = K.Beziehungen.Tagebuch.Select(z => new Zeit(z.Tag, F.TagMonatJahr(z.Tag), Satz(z.Text), "", "", "tagebuch", "")).ToList(); } else if (_nur == "touren") l.RemoveAll(z => z.Art != "tour"); else if (_nur == "leben") l.RemoveAll(z => z.Art != "leben");
+        if (_nur == "tagebuch") l.Clear(); if (tagebuch && _nur is "tagebuch" or "alles") l.AddRange(K.Beziehungen.Tagebuch.Select(z => new Zeit(z.Tag, F.TagMonatJahr(z.Tag), Satz(z.Text), "", "", "tagebuch", ""))); if (_nur == "touren") l.RemoveAll(z => z.Art != "tour"); else if (_nur == "leben") l.RemoveAll(z => z.Art != "leben");
         var reihe = _aeltesteZuerst ? l.Select((z, i) => (z, i)).OrderBy(x => x.z.Tag).ThenBy(x => x.i) : l.Select((z, i) => (z, i)).OrderByDescending(x => x.z.Tag).ThenByDescending(x => x.i);
         o["geschichte"] = new JsonObject
         {

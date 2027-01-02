@@ -11,7 +11,11 @@ namespace MountainMaster.Kern.AndereTeams;
 public sealed class Firmenregeln
 {
     /// <param name="Jahr">Ab diesem Jahr.</param>
-    public sealed record Normalweg(string Name, int Jahr, string Saison, string? Ziel, string? Route, string? Seite);
+    public sealed record Normalweg(string Name, int Jahr, string Saison, string? Ziel, string? Route, string? Seite)
+    {
+        /// <summary>Alle Routen, unter denen dieser Weg auf einer Karte stehen kann (FIX-16).</summary>
+        public IReadOnlyList<string> Routen { get; init; } = Array.Empty<string>();
+    }
     public sealed record Groesse(int Teams, int Kunden, int FuehrerAusland, int FuehrerNepal) { public int Leute => Kunden + FuehrerAusland + FuehrerNepal; }
 
     public IReadOnlyList<Normalweg> Wege { get; }
@@ -20,16 +24,22 @@ public sealed class Firmenregeln
     public Firmenregeln(JsonElement d, JsonElement wo, JsonElement jahreszeiten)
     {
         var bekannt = wo.GetProperty("normalwege"); static string? T(JsonElement e, string n) => e.TryGetProperty(n, out var v) ? v.GetString() : null;
-        Wege = d.GetProperty("hergerichtet").EnumerateArray().SelectMany(h => h.GetProperty("normalwege").EnumerateArray().Select(n => { bool da = bekannt.TryGetProperty(n.GetString()!, out var b); return new Normalweg(n.GetString()!, h.GetProperty("ab").GetInt32(), h.GetProperty("saison").GetString()!, da ? T(b, "ziel") : null, da ? T(b, "route") : null, da ? T(b, "seite") : null); })).ToArray();
+        Wege = d.GetProperty("hergerichtet").EnumerateArray().SelectMany(h => h.GetProperty("normalwege").EnumerateArray().SelectMany(n =>
+        {
+            string name = n.GetString()!, saison = h.GetProperty("saison").GetString()!; int ab = h.GetProperty("ab").GetInt32(); if (!bekannt.TryGetProperty(name, out var b)) return new[] { new Normalweg(name, ab, saison, null, null, null) };
+            return (b.ValueKind == JsonValueKind.Array ? b.EnumerateArray().ToArray() : new[] { b }).Select(x => { var routen = x.TryGetProperty("routen", out var r) ? r.EnumerateArray().Select(y => y.GetString()!).ToArray() : T(x, "route") is { } eine ? new[] { eine } : Array.Empty<string>(); return new Normalweg(name, ab, T(x, "saison") ?? saison, T(x, "ziel"), routen.FirstOrDefault(), T(x, "seite")) { Routen = routen }; }).ToArray();
+        })).ToArray();
         var e = d.GetProperty("everest").EnumerateObject().ToArray(); _jahre = e.Select(p => int.Parse(p.Name, CultureInfo.InvariantCulture)).ToArray();
         _everest = new[] { "teams_sued", "teams_nord", "kunden_je_team", "fuehrer_ausland", "fuehrer_nepal" }.ToDictionary(n => n, n => e.Select(p => p.Value.GetProperty(n).GetDouble()).ToArray(), StringComparer.Ordinal);
+        _andere = d.GetProperty("teams_2020_andere").EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number).ToDictionary(p => p.Name, p => p.Value.GetInt32(), StringComparer.Ordinal);
+        _uebrige = d.GetProperty("teams_2020_andere").GetProperty("übrige 8.000er").EnumerateArray().Select(x => x.GetInt32()).ToArray();
         Dictionary<string, int[]> J(string n) => jahreszeiten.GetProperty("jahreszeiten").GetProperty(n).EnumerateObject().ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => x.GetInt32()).ToArray(), StringComparer.Ordinal); _norden = J("norden"); _sueden = J("sueden");
     }
 
     /// <summary>Hat eine Firma diesen Normalweg in diesem Jahr und Monat hergerichtet?</summary>
     public Normalweg? Hergerichtet(string route, DateOnly tag, bool sueden = false)
     {
-        foreach (var w in Wege) if (w.Route == route && tag.Year >= w.Jahr && (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant())?.Contains(tag.Month) == true) return w;
+        foreach (var w in Wege) if (w.Routen.Contains(route) && tag.Year >= w.Jahr && (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant())?.Contains(tag.Month) == true) return w;
         return null;
     }
     /// <summary>Der letzte Tag der Saison, in der man gerade ist. Dann ziehen die Firmen ab.</summary>
@@ -37,6 +47,9 @@ public sealed class Firmenregeln
     {
         var monate = (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant()) ?? Array.Empty<int>(); var m = new DateOnly(tag.Year, tag.Month, 1); while (monate.Contains(m.AddMonths(1).Month) && m.AddMonths(1) < new DateOnly(tag.Year, tag.Month, 1).AddMonths(12)) m = m.AddMonths(1); return m.AddMonths(1).AddDays(-1);
     }
+    /// <summary>Wie viele Teams an diesem Weg sind und wie groß. ANNAHME: Für die anderen Berge nennt das Konzept nur die Zahl der Teams von 2020, sie gilt ab dem ersten Jahr. An den übrigen sind es 1 bis 2, das wechselt von Jahr zu Jahr. So groß wie am Everest von Süden.</summary>
+    public Groesse Gruppe(Normalweg w, int jahr) => jahr < w.Jahr ? new(0, 0, 0, 0) : w.Seite is { } s ? Everest(jahr, s) : Everest(jahr, "sued") with { Teams = _andere.TryGetValue(w.Name, out int z) ? z : _uebrige[(jahr + (w.Ziel?.Length ?? 0)) % _uebrige.Length] };
+    private readonly Dictionary<string, int> _andere; private readonly int[] _uebrige;
     /// <summary>ANNAHME: Zwischen den Jahren der Tabelle wird gerundet, was dazwischenliegt.</summary>
     public Groesse Everest(int jahr, string seite)
     {

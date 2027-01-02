@@ -127,7 +127,7 @@ public sealed partial class Spielwerte
         _z.Gaeste.Clear(); for (int i = 1; i < g.Kunden + g.FuehrerAusland; i++) { _z.Teams[0].Leute.Add(AndereTeams.Hobbyleute.Person(_kern.Anlage, _kern.Kartei, w, i < g.FuehrerAusland ? Enumerable.Repeat(fuehrer, Begriffe.AnzahlFaehigkeiten).ToArray() : AndereTeams.Hobbyleute.Koennen(_kern.Teamregeln, w), Spieljahr(k)).Nummer); if (i >= g.FuehrerAusland) _z.Gaeste.Add(_z.Teams[0].Leute[^1]); }
         (_z.Flaschen, _z.Stil, _z.Hochtraeger) = (true, Bergstil.Unterstuetzt, g.FuehrerNepal);
     }
-    private AndereTeams.Firmenregeln.Groesse Firmengroesse(Karrierewelt k, Fahrt f) => _kern.Teamregeln.Firmen.Everest(k.Heute.Year, _kern.Teamregeln.Firmen.Wege.FirstOrDefault(x => x.Ziel == f.Ziel && x.Route == f.Route)?.Seite ?? "");
+    private AndereTeams.Firmenregeln.Groesse Firmengroesse(Karrierewelt k, Fahrt f) => _kern.Teamregeln.Firmen is var r && r.Wege.FirstOrDefault(x => x.Ziel == f.Ziel && x.Routen.Contains(f.Route)) is { } w ? r.Gruppe(w, k.Heute.Year) : r.Everest(k.Heute.Year, "");
 
     private static int Worums(Karrierewelt k, Fahrt f)
     {

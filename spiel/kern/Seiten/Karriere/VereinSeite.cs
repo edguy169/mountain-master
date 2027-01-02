@@ -8,6 +8,7 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 public sealed class VereinSeite : Lebensseite
 {
     private int _fahrt; private bool _abgeben;
+    protected override void Vergiss() { base.Vergiss(); _abgeben = false; }
     protected override void VonVorn() { base.VonVorn(); _fahrt = 0; _abgeben = false; }
     internal VereinSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Verein, "Clubs and foundations (P147, P252)") { }
     protected override string Titel => T("karriere_verein.titel");

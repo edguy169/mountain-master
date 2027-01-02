@@ -93,6 +93,7 @@ public sealed partial class Beziehungsthema
     }
     private void VergissMentor(int wer)
     {
+        if (K.SpielerLebt && wer != K.Spieler && IstMentor(wer, K.Spieler)) Schreibe(wer, TextRef.Von("karriere_beziehungen.mentor_tot", ("wer", Name(wer))));        // sonst wechselt der Mentor still (WM-FUNDE S F9)
         if (_mentor.Finde(wer) is { } l) foreach (int m in l.Mentoren) if (_schueler.TryGetValue(m, out var z) && z.Remove(wer) && z.Count == 0) _schueler.Remove(m);
         _mentor.Entferne(wer);
         if (_schueler.Remove(wer, out var s)) foreach (int x in s) if (_mentor.Finde(x) is { } y && y.Mentoren.Remove(wer) && y.Mentoren.Count == 0) _mentor.Entferne(x);

@@ -45,6 +45,7 @@ public sealed partial class PersonSeite : Karriereseite
     }
 
     private string _zuletzt = "";
+    protected override void Vergiss() => _sicher = "";
     protected override void VonVorn() => (_suche, _zuletzt) = ("", "");
     private void Frisch() { _tour = -1; _antwort = Array.Empty<string>(); _sicher = ""; }
 

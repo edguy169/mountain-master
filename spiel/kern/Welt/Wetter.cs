@@ -84,7 +84,7 @@ public sealed class Wetter
     public Wetter(JsonElement daten, long saat) : this(daten, saat, null) { }
     private Wetter(JsonElement daten, long saat, Wetter? vorbild)
     {
-        Saat = saat;
+        Saat = saat; _daten = daten;
         static (double, double) Paar(JsonElement e) => (e[0].GetDouble(), e[1].GetDouble());
         var ph = daten.GetProperty("phasen");
         var an = ph.GetProperty("anteil_schlecht");
@@ -321,6 +321,27 @@ public sealed class Wetter
         double p = immer ? 1 : art != Phase.Sturm && (Math.Abs(z.Breite) < _tropenBis || _sommer[z.Breite >= 0 ? m : (m + 6) % 12]) ? _schauerAnteil : 0; if (p == 0) return (0, 8);
         double x = r.Random(); if (x >= p) return (0, 8); double y = x / p * (_schauerBis - _schauerVon + 1); int dauer = _schauerVon + (int)y, von = (int)((y - (int)y) * (9 - dauer)); return (von, von + dauer);
     }
+
+    private readonly JsonElement _daten; private Wetter? _klimawelt; private readonly Dictionary<(string, int, int, bool, double), double[]> _windklima = new();
+    /// <summary>
+    /// Wie oft in diesem Monat auf dieser Höhe welcher Wind geht, je Windstufe ein Anteil. So viel weiß jeder, der sich vorher erkundigt (FIX-16).
+    /// Gezählt wird wie bei den Abenteuern in einer anderen Welt mit demselben Klima, das echte Wetter verrät es nicht. Es zählen nur Tage, an denen sie gehen, also keine Sturmtage und keiner mit Orkan an diesem Platz.
+    /// </summary>
+    /// <param name="nurGute">Nur Tage mit gutem Wetter, sonst alle außer Sturmtagen.</param>
+    /// <param name="mal">So viel vom Wind kommt an dem Platz an.</param>
+    public IReadOnlyList<double> Windklima(string zone, double hoehe, int monat, bool nurGute, double mal)
+    {
+        int h = (int)Math.Round(hoehe / 500); var key = (zone, h, monat, nurGute, mal); lock (_windklima) if (_windklima.TryGetValue(key, out var x)) return x;
+        _klimawelt ??= new Wetter(_daten, 19630101, this); var oft = new double[5]; double n = 0;
+        for (int j = 0; j < KlimaJahre; j++) for (var t = new DateOnly(1963 + j, monat, 1); t.Month == monat; t = t.AddDays(1))
+        {
+            var art = _klimawelt.PhaseAn(zone, t, 1).Art; if (art == Phase.Sturm || nurGute && art != Phase.Gut) continue;
+            var w = Weniger(_klimawelt.Schritt(zone, h * 500, t, 1), mal).Wind; if (w == Windstufe.Orkan) continue; oft[(int)w]++; n++;
+        }
+        if (n > 0) for (int i = 0; i < 5; i++) oft[i] /= n; else oft[(int)Windstufe.Sturm] = 1;          // geht dort in diesem Monat immer ein Orkan, rechnen sie mit Sturm
+        lock (_windklima) return _windklima[key] = oft;
+    }
+    private const int KlimaJahre = 10;
 
     /// <summary>Dasselbe Wetter, wo nur ein Teil vom Wind ankommt (<see cref="Talwind"/>).</summary>
     public Wetterschritt Weniger(in Wetterschritt s, double mal) { if (mal == 1) return s; double v = s.WindKmh * mal; return s with { WindKmh = (int)Math.Round(v, MidpointRounding.ToEven), Wind = Stufe(v), Gefuehlt = AufZehntel(Gefuehlt(s.Grad, v)) }; }

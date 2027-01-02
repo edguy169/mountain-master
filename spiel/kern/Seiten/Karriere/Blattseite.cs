@@ -23,6 +23,8 @@ public sealed record Blattzeile(string Name, string Wert, string Art = "", param
 {
     /// <summary>Mit Pfeil links und rechts, null ohne.</summary>
     public Action<int>? Pfeile { get; init; }
+    /// <summary>Der Pfeil nach links ginge nirgends hin und ist grau (WM-FUNDE 2, O F42).</summary>
+    public bool OhneZurueck { get; init; }
     public string Id { get; init; } = "";
     public int Gesicht { get; init; }
     /// <summary>Alle Werte zum Aufklappen und welcher gilt.</summary>
@@ -77,7 +79,7 @@ public abstract class Blattseite : Karriereseite
         Auswahl("suchen", "Was im Suchfeld steht (Antwort werte)", d => { Suche(Text(d, "text").Trim()); return null; }, new Angabe("text", Typ.Text, "der Text"));
         Auswahl("zurueck", "Der Pfeil neben der Überschrift (Antwort zeige)", _ => Zurueck);
     }
-    private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), liste und stelle, knoepfe, vorn, unten, klick (die ganze Zeile ist ein Knopf), kopf (Zwischenüberschrift) und balken (0 bis 10), die letzten fehlen ohne), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht), haupt, an und ton), hin (die Überschrift als Knopf, fehlt ohne), zahlen (wie zeilen, nebeneinander), wahl (je name und knoepfe), schilder, neben, gesicht, suche (Text im Suchfeld, fehlt ohne), suchwort (was im leeren Suchfeld steht) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
+    private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), anschlag (-1, wenn es nach links nicht geht, fehlt sonst), liste und stelle, knoepfe, vorn, unten, klick (die ganze Zeile ist ein Knopf), kopf (Zwischenüberschrift) und balken (0 bis 10), die letzten fehlen ohne), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht), haupt, an und ton), hin (die Überschrift als Knopf, fehlt ohne), zahlen (wie zeilen, nebeneinander), wahl (je name und knoepfe), schilder, neben, gesicht, suche (Text im Suchfeld, fehlt ohne), suchwort (was im leeren Suchfeld steht) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
 
     /// <summary>Ist er an diesem Tag noch verletzt oder krank? Er darf trotzdem los, aber es steht dabei, bis wann (WM-FUNDE, S F15).</summary>
     protected IEnumerable<Blattzeile> NochVerletzt(DateOnly ab) { if (K.SpielerLebt && K.Leute.KrankBis(K.Spieler) is { } bis && bis > ab) yield return new Blattzeile(T("karriere_zuhause.gesundheit"), T("karriere_zuhause.verletzt_los", ("tag", F.TagMonat(bis))), "achtung"); }
@@ -105,7 +107,7 @@ public abstract class Blattseite : Karriereseite
         JsonObject Z1(Blattzeile z)
         {
             var q = new JsonObject { ["id"] = z.Id, ["name"] = z.Name, ["wert"] = z.Wert, ["art"] = z.Art, ["frei"] = true, ["pfeile"] = z.Pfeile is not null, ["knoepfe"] = Liste(z.Knoepfe.Select(K1)) }; if (z.Bild is not null) q["gesicht"] = z.Bild; else if (z.Gesicht != 0) q["gesicht"] = Gesicht(z.Gesicht);
-            if (z.Liste is { } l) { q["liste"] = Texte(l); q["stelle"] = z.Stelle; } if (z.Vorn.Length > 0) q["vorn"] = z.Vorn; if (z.Unten.Length > 0) q["unten"] = z.Unten; if (z.Klick is not null) q["klick"] = K1(z.Klick); if (z.Kopf) q["kopf"] = true; if (z.Balken >= 0) q["balken"] = z.Balken; return q;
+            if (z.Liste is { } l) { q["liste"] = Texte(l); q["stelle"] = z.Stelle; } if (z.Vorn.Length > 0) q["vorn"] = z.Vorn; if (z.Unten.Length > 0) q["unten"] = z.Unten; if (z.Klick is not null) q["klick"] = K1(z.Klick); if (z.OhneZurueck) q["anschlag"] = -1; if (z.Kopf) q["kopf"] = true; if (z.Balken >= 0) q["balken"] = z.Balken; return q;
         }
         o["reiter"] = Liste(Erlaubt(Reiter).Select(K1)); o["oben"] = Liste(Erlaubt(Oben).Select(K1));
         o["titel"] = Titel; o["zurueck"] = Zurueck is null ? "" : T("karriere_zuhause.zurueck");

@@ -43,6 +43,8 @@ public sealed class Berggruppe
     public List<Mitglied> Leute { get; } = new();
     /// <summary>Wer führt, null in einer Gruppe ohne Chef.</summary>
     public Mitglied? Fuehrer { get; set; }
+    /// <summary>Ist ein Führer von dort mit seinen Helfern dabei, wie er am Kilimandscharo seit 1991 vorgeschrieben ist? Er steht nicht in der Gruppe, aber einer von ihnen bringt Kranke hinunter (FIX-16).</summary>
+    public bool Ortsfuehrer { get; set; }
     internal Kleinfrage? Klein;
     /// <summary>Wer unter Freunden deutlich vorne liegt (P182). Er hat nicht das letzte Wort, sein Wort zählt nur mehr.</summary>
     public Mitglied? Anfuehrer { get; set; }

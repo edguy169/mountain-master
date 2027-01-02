@@ -55,12 +55,15 @@ public abstract class Karriereseite : WerteSeite
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
         "zeit (fertige Texte für die Knöpfe tag, woche, monat, datum und bis, monat_tage, ab und hoechstens für das Datumsfeld, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
-    private Karrierewelt? _welt;
+    private Karrierewelt? _welt; private (int, DateOnly) _besuch;
+    /// <summary>Wer weggeht oder Zeit vergehen lässt, hat auf eine Nachfrage Nein gesagt, und was nur angezeigt umgestellt war, gilt nicht (WM-FUNDE 2, O F6 und F36).</summary>
+    protected virtual void Vergiss() { }
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler: Was man vorher gesucht und aufgeschlagen hatte, gilt nicht mehr.</summary>
     protected virtual void VonVorn() { }
     protected sealed override JsonObject Werte()
     {
         _ablauf.Gilt(K); if (!ReferenceEquals(_welt, K)) { _welt = K; VonVorn(); }
+        if (_besuch != (Kern.Ablauf.Wechsel, K.Heute)) { _besuch = (Kern.Ablauf.Wechsel, K.Heute); Vergiss(); }
         var o = new JsonObject { ["kopf"] = Kopf() };
         Fuelle(o);
         return o;

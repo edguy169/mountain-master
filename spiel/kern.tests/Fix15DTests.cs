@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Linq;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Leiten;
@@ -113,5 +113,40 @@ public static class Fix15DTests
                     Console.WriteLine($"       {tour.Name} Saat {saat}, Zug {mit == 1}: {ohne.Length} Stücke hinauf frei allein, {t.Verlauf.Stuecke.Count} insgesamt");
                 }
         Ist.Wahr(gelaufen > 0 && summen[0] > 0, "ohne den Zug geht er manches ohne Seil"); Ist.Gleich(0, summen[1], "mit dem Zug nie hinauf");
+    }
+
+    /// <summary>F26: Was ein anderer sagt, macht die eigene Schätzung enger (P238, die Tabelle im Konzept).</summary>
+    [Pruefung("gegend")]
+    public static void F26_Eine_zweite_Meinung_macht_die_Schaetzung_enger()
+    {
+        var w = new Kern.Welt.WeltAmBerg(Welt.JahrTests.Daten, Welt.Probenhilfe.Gelaende(Ort.Yosemite), 1970, 5);
+        var nose = w.Gelaende.Route("ROUTE_EL_CAPITAN_THE_NOSE")!;
+        Kern.Welt.EigeneKarte Bild(string name) { var k = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, name); k.Lerne(Enumerable.Range(0, w.Gelaende.N), 1, griffe: false); return k; }
+        var blick = new Kern.Welt.Blick(); var s = new double[w.Gelaende.N]; var h = new double[w.Gelaende.N];
+        (int Von, int Bis) Spanne(Kern.Welt.EigeneKarte k, int f) { k.Schaetze(blick, w.Regeln, 0, s, h); var a = k.Anzeige(f, blick, w.Regeln, s); return (a.Von, a.Bis); }
+
+        var war = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "war dort"); war.Lerne(nose.Felder, 3);
+        var ich = Bild("ich"); var grau = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "grau");
+        var felder = nose.Felder.Where(f => !ich.KenntGriffe(f) && w.Gelaende.Berg.Schwer[f] >= 3).Take(60).ToArray();
+        Ist.Wahr(felder.Length > 10, "schwere Stellen");
+        var vorher = felder.Select(f => Spanne(ich, f)).ToArray();
+        ich.ErzaehltVon(war); grau.ErzaehltVon(war);
+        var nachher = felder.Select(f => Spanne(ich, f)).ToArray();
+        int breitVor = vorher.Sum(x => x.Bis - x.Von), breitNach = nachher.Sum(x => x.Bis - x.Von);
+        Console.WriteLine($"       Breite vorher {breitVor}, nachher {breitNach}; Feld 0: {vorher[0]} -> {nachher[0]}, grau {Spanne(grau, felder[0])}, wahr {w.Gelaende.Berg.Schwer[felder[0]]:0.0}");
+        Ist.Wahr(breitNach < breitVor, "mit der Auskunft enger");
+        Ist.Wahr(felder.Select((f, i) => nachher[i].Bis - nachher[i].Von <= vorher[i].Bis - vorher[i].Von).All(x => x), "nirgends breiter");
+        var nur = felder.Select(f => Spanne(grau, f)).ToArray();
+        Ist.Wahr(nur.All(x => x.Bis - x.Von <= 2), "wer nichts weiß, bekommt seine Spanne");
+
+        // Auch gleich gut heißt nicht nutzlos: beide Spannen zusammen sind enger (der Fall aus dem Bericht)
+        var du = Bild("du"); var er = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "er"); er.Lerne(nose.Felder, 2, griffe: false);
+        var erst = felder.Select(f => Spanne(du, f)).ToArray(); du.ErzaehltVon(er);
+        int dann = felder.Sum(f => { var x = Spanne(du, f); return x.Bis - x.Von; });
+        Console.WriteLine($"       gleich gut: Breite vorher {erst.Sum(x => x.Bis - x.Von)}, nachher {dann}");
+        Ist.Wahr(dann < erst.Sum(x => x.Bis - x.Von), "auch eine gleich gute Auskunft hilft");
+
+        var neu = Kern.Welt.EigeneKarte.Laden(ich.Speichern(), w.Gelaende.Berg, new Kern.Welt.Szenewissen(w.Gelaende.Berg));
+        Ist.Wahr(felder.Select((f, i) => Spanne(neu, f) == nachher[i]).All(x => x), "nach dem Laden gleich");
     }
 }

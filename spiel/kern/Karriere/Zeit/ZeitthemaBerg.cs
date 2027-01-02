@@ -228,7 +228,7 @@ public sealed partial class Zeitthema
     private void Fertig(Nah n, Fernausgang a) { n.Aus = a; Merke(K.Heute.AddDays(n.Rueckweg), "zeit/daheim", 0, n.Nr); }
     private void NahDaheim(int nr)
     {
-        if (!_nahe.Remove(nr, out var n) || n.Aus is not { } a || K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f) return; bool neu = a.Geschafft && _neu.Remove(n.Route);
+        if (!_nahe.Remove(nr, out var n) || n.Aus is not { } a || K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f) return; if (a.Zelt) K.Geld.ZahlenZelt(f); bool neu = a.Geschafft && _neu.Remove(n.Route);
         BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, n.Route, neu, a.Flaschen) { Ohne = a.Ohne });
     }
     /// <summary>Routen, die ein Team auf der Karte des Spielers als Erstes geklettert hat und mit denen es noch nicht zurück ist.</summary>
@@ -255,7 +255,7 @@ public sealed partial class Zeitthema
     /// <summary>Was die Tour des Spielers mit ihm und seinen Leuten gemacht hat. Es steht in ihren Körpern und in dem, was sie voneinander halten, egal ob es eine Tour oder eine Expedition war (Anfrage 2).</summary>
     private void SpielerFolgen(Fahrt f, Bergergebnis e)
     {
-        var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray();
+        var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (k.Expedition is null && k.Bergtour is { } zelttour && zelttour.Gruppen.Any(g => g.Zelt)) K.Geld.ZahlenZelt(f);
         if (k.Lernbuch is { } lb) foreach (var (wer, was) in lb.Fertig()) { if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
         else if (k.Abenteuerlernbuch is { } al) { foreach (var (wer, was) in al.Fertig()) if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
         else if (k.Bergtour is { Fertig: true, Verlauf.Expedition: false } t) Lernen(f, t);

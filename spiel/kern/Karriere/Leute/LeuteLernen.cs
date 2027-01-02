@@ -71,7 +71,7 @@ public sealed partial class Leutethema
 
     public void Trainiert(int wer, Faehigkeit f, double tage)
     {
-        if (tage <= 0 || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null) return;       // wer verletzt ist, kann nicht trainieren
+        if (tage <= 0 || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null || !K.Beziehungen.DarfUeben(wer, f == Faehigkeit.Ausdauer)) return;       // wer verletzt ist oder in der Babypause, kann nicht trainieren
         double bis = R.Daheim(f, Wintermonat(wer));
         if (bis <= 0) return;       // alles andere lernt man draußen
         HatTrainiert(wer);
@@ -85,7 +85,7 @@ public sealed partial class Leutethema
     /// <summary>Im Klettergarten geht es auch über das hinaus, was man zuhause lernt (P56). ANNAHME: Ein Tag bringt dort so viele Punkte wie ein Trainingstag. Eis gibt es nur im Winter.</summary>
     public void Klettergarten(int wer, Faehigkeit f, double tage)
     {
-        if (tage <= 0 || f > Faehigkeit.Eis || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null || R.Daheim(f, Wintermonat(wer)) <= 0) return;
+        if (tage <= 0 || f > Faehigkeit.Eis || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null || R.Daheim(f, Wintermonat(wer)) <= 0 || !K.Beziehungen.DarfUeben(wer, true)) return;
         HatTrainiert(wer);
         Dazu(wer, f, tage * R.PunkteJeTrainingstag, null);
         Halte(wer, f, Math.Min(R.TourHaelt, tage * R.TrainingHaelt), true);
@@ -119,7 +119,7 @@ public sealed partial class Leutethema
             // Ein ganzes Jahr in zwei Hälften, sonst zählt die Schwere, die am Anfang gepasst hat, zu lange
             for (int h = 0; h < 2; h++)
             {
-                if (f <= Faehigkeit.Kraft) Dazu(wer, f, R.TrainingImJahr(b, f) * jahre * uebt / 2, null, R.DaheimImWinter(f));
+                if (f <= Faehigkeit.Kraft && K.Beziehungen.DarfUeben(wer, f is Faehigkeit.Ausdauer or Faehigkeit.Fels)) Dazu(wer, f, R.TrainingImJahr(b, f) * jahre * uebt / 2, null, R.DaheimImWinter(f));
                 if (R.PunkteJeBergtag(f) > 0) Dazu(wer, f, berg / 2 * R.PunkteJeBergtag(f), R.Suchtschwere(b, f, k[f] + _lern[wer].Rest[i]));
             }
         }

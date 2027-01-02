@@ -455,6 +455,10 @@ public interface IGeld
     void KeineKunden(int fuehrer) { }
     /// <summary>Er muss bezahlen, auch wenn er es nicht hat. Was fehlt, bleibt als Schuld stehen (P79).</summary>
     void Muss(int wer, int betrag, Zahlgrund wofuer) { if (!Zahle(wer, betrag, wofuer)) Zahle(wer, Math.Max(0, Konto(wer)), wofuer); }
+    /// <summary>Auf einer Tour ohne Lager war ein Zelt dabei. Es kostet jeden so viel wie ein Schlafplatz im Lager (EICHEN-P, Frage 4, angenommen am 02.01.2027).</summary>
+    void ZahlenZelt(Fahrt f) { }
+    /// <summary>Was ein Zelt jeden kostet.</summary>
+    int Zeltpreis => 0;
     /// <summary>Bezahlt etwas. Gibt nein und bucht nichts, wenn das Geld nicht reicht.</summary>
     bool Zahle(int wer, int betrag, Zahlgrund wofuer);
     void Bekomme(int wer, int betrag, Einnahme woher);
