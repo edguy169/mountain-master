@@ -12,7 +12,8 @@ try
 {
     switch (befehl)
     {
-        case "tests": return Tests(Option("--filter"));
+        case "tests": return Option("--stueck") is { } stk ? Tests(null, Stuecke.Stueck(int.Parse(stk))) : Tests(Option("--filter"), Option("--klasse")?.Split(','));
+        case "stuecke": Stuecke.Zeige(Console.Out); return 0;   // in welchen Stücken der ganze Lauf geht, STABIL
         case "proben": return Proben();
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
@@ -98,14 +99,15 @@ catch (Exception e)
     return 2;
 }
 
-int Tests(string? filter)
+int Tests(string? filter, IEnumerable<string>? klassen = null)
 {
     Ort.Wurzel(Option("--repo"));
     if (Option("--repo") is string r) Directory.SetCurrentDirectory(r);
     Console.WriteLine($"Prüfungen des Kerns ({Environment.OSVersion.Platform}, .NET {Environment.Version})");
-    var (gruen, rot, tempo) = PruefungLauf.Alle(filter is null ? null : n => n.Contains(filter, StringComparison.OrdinalIgnoreCase));
+    var genau = klassen?.ToHashSet(StringComparer.Ordinal);
+    var (gruen, rot, faelltAus, tempo) = PruefungLauf.Alle(genau is not null ? n => genau.Contains(n[..n.IndexOf('.')]) : filter is null ? null : n => n.Contains(filter, StringComparison.OrdinalIgnoreCase));
     Console.WriteLine();
-    Console.WriteLine($"{gruen} in Ordnung, {rot} ROT");
+    Console.WriteLine($"{gruen} in Ordnung, {rot} ROT, {faelltAus} fällt aus");
     return rot == 0 ? 0 : 1;
 }
 
