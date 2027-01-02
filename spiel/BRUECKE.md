@@ -1156,3 +1156,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 5. WM-LEUTE: `IExpeditionen` hat neu `GehtKleiner` und `MachKleiner`.
 6. Betreuer: `WeltTests.Nach_fuenfzig_Jahren` braucht auf einem Rechner mit zwei Kernen über 19 Minuten.
 
+
+**FIX-15 D (5G) an S4e (02.01.2027):** F22, F23 und F30 sind drin.
+
+1. F22: `Unterwegs.SeileBis(morgen)` rechnet jeden Tag einmal, was auf liegende Seile kommt, auch ohne Leute. Gerufen beim Tageswechsel der Expedition (`IExpeditionsberg.SeileUeberNacht`) und in `NeuerTagAmBerg`. `HoleBergNach` merkt sich den Stand, es wird nichts doppelt gerechnet. Leere Zelte trifft das noch nicht (`AmBerg(..., mitLagern: false)`), das sollte noch jemand mit den Lagern der Expedition abstimmen.
+2. F23: `Expedition.DarfAllein` nutzt `Seilschaften.DarfLos`. Kein Leiter schickt mehr jemanden allein hinauf, der nicht allein darf (neu: `IExpeditionsberg.SpaltenOhneSeil`). Er geht mit einem anderen denselben Weg oder ruht. Hinunter bleibt erlaubt, mit Warnung. Das ändert in euren Läufen etwas, falls ihr eicht: In einer Everest-Probe gingen vorher 8 mal welche allein über Spalten hinauf.
+3. F30: Der Jahreswert war schon da. Neu ist die halbe Chance im Sturm, auch beim Notruf auf Touren (`Expedition.FunkChance`).

@@ -67,6 +67,6 @@ public sealed partial class Spielkern
                 if (neu) { int vorher = u.Fixseile.Anzahl; u.Fixseile.Loesche(new[] { feld }); seile += vorher - u.Fixseile.Anzahl; } lager += Lagerbuch.Zerstoere(new[] { feld }, beginn.AddDays((int)(nach / 24))).Count; hin = neu;
             }
         }
-        Lagerbuch.HoleNach(bis); return (lager, seile);
+        u.Fixseile.Bis = Math.Max(u.Fixseile.Bis, Wetter.TagNr(bis)); Lagerbuch.HoleNach(bis); return (lager, seile);
     }
 }

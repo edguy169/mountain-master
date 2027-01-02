@@ -51,6 +51,9 @@ public sealed record Versicherungsauskunft(Versicherungsnein Nein, int ImMonat, 
 /// <param name="Gebraucht">Angeschlagen, lässt sich weder flicken noch verkaufen.</param>
 /// <param name="Fracht">M für die Fracht, wenn es bestellt werden muss.</param>
 /// <param name="Tage">So lange ist es unterwegs.</param>
+/// <summary>Was „alles kaufen“ jetzt nimmt, was es kostet und was dabei offen bleibt.</summary>
+public sealed record Einkauf(int Summe, IReadOnlyList<Marktangebot> Kauft, IReadOnlyList<string> Offen);
+
 public sealed record Marktangebot(string Teil, string Modell, int Preis, bool Gebraucht, int Fracht = 0, int Tage = 0) { public int Zusammen => Preis + Fracht; }
 
 /// <summary>Ein Stück, das jemandem gehört. Dasselbe Stück bleibt dasselbe Stück (P31).</summary>
@@ -182,6 +185,8 @@ public interface IGeld
     /// <summary>Was im Monat übrig bleibt, kann auch weniger als nichts sein.</summary>
     int Ueberschuss(int wer);
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
+    /// <summary>Was ihm an Lohn für diese Fahrt entgeht, für die er schon freigenommen hat.</summary>
+    int LohnFuer(int fahrtNr, int wer) => 0;
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
     bool Hat(int wer, string teil, string ziel = "");
     /// <summary>An diesem Tag muss das ganze Geld für eine Fahrt da sein (P247).</summary>
@@ -324,6 +329,12 @@ public interface IGeld
     int Kreditrate(int betrag, int jahre) => 0;
     /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
     int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => 0;
+    /// <summary>Genau das, was <see cref="KaufeFehlendes"/> jetzt kaufen würde.</summary>
+    Einkauf Einkaufszettel(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false) => new(0, Array.Empty<Marktangebot>(), Array.Empty<string>());
+    /// <summary>Ein solches Teil ist bestellt und noch nicht da.</summary>
+    bool Bestellt(int wer, string teil) => false;
+    /// <summary>Klettert er für den Staat, der ihm alles stellt (P141)?</summary>
+    bool ImKader(int wer) => false;
     /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
     Fahrtgeld? GeldFuer(int fahrtNr) => null;
 

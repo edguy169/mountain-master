@@ -104,6 +104,7 @@ public sealed partial class Expeditionsthema
 
     // ---- Eine Fahrt wird aufgestellt --------------------------------------------------------------------------------------------------------------------
 
+    public Aufstellung? Ueblich(int leute) => new(leute == 1 ? Expeditionsart.Allein : Expeditionsart.Selbststaendig, leute, Math.Min(leute, 2), 0, new int[4], 0);
     /// <summary>Niemand hat gesagt, wie sie gehen. Dann nehmen sie die Art, die zu ihrer Zahl passt, ohne Hochträger, wenn der Leiter keine bezahlt hat.</summary>
     private void Uebliche(Fahrt f)
     {

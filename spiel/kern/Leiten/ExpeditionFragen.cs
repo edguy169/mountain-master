@@ -1,4 +1,5 @@
 using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
 
 namespace MountainMaster.Kern.Leiten;
 
@@ -59,6 +60,26 @@ public sealed partial class Expedition
         if (a.Nach <= a.Von || a.Was is not (Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.Runde or Tagwerk.ZumLager) || Von(a.Wer) is not { Da: true } x) return a;
         for (int k = a.Von + 1; k <= a.Nach; k++) switch (Wahl(k, x)) { case Seilwahl.ErstFlicken: return a with { Was = Tagwerk.SeilePruefen, Nach = k }; case Seilwahl.Warten: return a with { Was = Tagwerk.Ruhen, Nach = a.Von, Gruppe = 0 }; }
         return a;
+    }
+
+    /// <summary>Darf er heute allein dorthin? Allein geht nur, wer gesund ist, bei Sicht, auf einem bekannten Weg ohne Spalten oder mit Fixseilen (P309, FIX-15 F23). Keiner: er darf.</summary>
+    public Alleingrund DarfAllein(int wer, Tagwerk was, int nach)
+    {
+        var x = Von(wer); bool spalten = false; for (int i = Math.Min(x.Wo, nach) + 1; i <= Math.Max(x.Wo, nach) && i <= Letztes; i++) spalten |= Berg.SpaltenOhneSeil(i, Heute);
+        bool hinauf = nach > x.Wo; return Bewegung.Seilschaften.DarfLos(1, spalten, wegSuchen: was == Tagwerk.WegVorbereiten, bekannt: !hinauf || nach <= Letztes && Lager[nach].Steht, gesund: !hinauf || !ZuKrankFuerOben(wer), guteSicht: Berg.Wetter(Heute) != Welt.Phase.Sturm || !hinauf).Grund;
+    }
+    /// <summary>
+    /// Kein Leiter schickt einen allein hinauf, der nicht allein darf, auch der im Rechner nicht: Er geht mit jemandem, der denselben Weg hat, oder bleibt heute. Die eigene Figur darf sich selbst trotzdem losschicken.
+    /// </summary>
+    private void NiemandAllein(Dictionary<int, Tagesauftrag> heute)
+    {
+        foreach (var a in heute.Values.OrderBy(a => a.Wer).ToArray())
+        {
+            var jetzt = heute[a.Wer]; if (jetzt.Nach <= jetzt.Von || jetzt.Was is not (Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.Runde or Tagwerk.SeilePruefen) || Von(a.Wer) is not { Da: true } x || x.M.Spieler && SelbstGewaehlt) continue;
+            var andere = heute.Values.Where(b => b.Wer != jetzt.Wer && b.Von == jetzt.Von && b.Nach == jetzt.Nach && Von(b.Wer).Da).OrderBy(b => b.Wer).ToArray();
+            if (andere.Any(b => (b.Was, b.Gruppe, b.Leicht) == (jetzt.Was, jetzt.Gruppe, jetzt.Leicht)) || DarfAllein(jetzt.Wer, jetzt.Was, jetzt.Nach) == Alleingrund.Keiner) continue;
+            heute[a.Wer] = andere.Length > 0 ? jetzt with { Was = andere[0].Was, Gruppe = andere[0].Gruppe, Leicht = andere[0].Leicht } : jetzt with { Was = Tagwerk.Ruhen, Nach = jetzt.Von, Gruppe = 0 };
+        }
     }
 
     private JsonObject? SpeichereFragen() => Spaet == Spaetregel.WieImmer && _seilfrage is null ? null : new JsonObject { ["spaet"] = (int)Spaet, ["seil"] = _seilfrage };

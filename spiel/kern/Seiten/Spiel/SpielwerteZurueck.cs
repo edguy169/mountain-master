@@ -133,7 +133,7 @@ public sealed partial class Spielwerte
         int heim = _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt; var schon = new List<List<int>> { Wegfelder(g.Ab).ToList() };
         // Zur Wahl stehen nur Wege, die man wirklich hinunter nimmt: der eigene und die üblichen Abstiege, nicht jede Linie durch die Wand
         var eigen = g.Auf.Hinunter(); if (!_t.Expedition && schon.All(s => !s.SequenceEqual(Wegfelder(eigen)))) { schon.Add(Wegfelder(eigen).ToList()); aus.Add((T("seite.abstieg_eigen"), eigen, false)); }
-        foreach (var r in Bekannte(Berg).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true }))
+        foreach (var r in Bekannte(Berg).Concat(Hinunter(Berg)).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true } or { NurHinunter: true }))
         {
             var w = _kern.GewaehlterAbstieg(g.Auf, g.Ab, r.Id); if (ReferenceEquals(w, g.Ab)) continue; bool drueben = Abgeschnitten(w, heim) || !_t.Expedition && EndetImTal(w, heim); var felder = Wegfelder(w).ToList();
             if (_t.Expedition && !AndereSeite(w, heim) || schon.Any(s => s.SequenceEqual(felder))) continue; schon.Add(felder); aus.Add((Routenname(r.Id)!, w, drueben));
@@ -175,7 +175,7 @@ public sealed partial class Spielwerte
     private bool Drueben => Gruppe is { Stand: Gruppenstand.Unten, Daheim: < 0, WarOben: true } g && (_t.Expedition ? g.Gipfeltag && Abgeschnitten(g.Ab, Ex!.Lager[0].Feld) : AndereSeite(g.Ab, _kern.Bergtour!.Verlauf.Ausgangspunkt));
 
     /// <summary>Vor dem Start stehen dieselben Wege hinunter zur Wahl wie oben: die üblichen, nicht jede Route am Berg.</summary>
-    private IReadOnlyList<Route> Abstiegsrouten(Reiseberg b) => Routen(b).Where(r => r.LeichtesterWeg).ToList();
+    private IReadOnlyList<Route> Abstiegsrouten(Reiseberg b) => Routen(b).Concat(Kinderwahl is null ? Hinunter(b) : Array.Empty<Route>()).Where(r => r.LeichtesterWeg || r.NurHinunter).ToList();
 
     /// <summary>Wie viele Tage man zum nächsten Ausgangspunkt geht. Im Anmarsch nach Konzept P74 sind es rund 6 km Luftlinie am Tag.</summary>
     private int Umzugstage(int von, int nach) { var g = _kern.Gelaende!; double x = (double)g.X[von] - g.X[nach], y = (double)g.Y[von] - g.Y[nach]; double km = Math.Sqrt(x * x + y * y) / 1000; return km < .5 ? 0 : Math.Max(1, (int)Math.Ceiling(km / 6)); }

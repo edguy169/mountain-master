@@ -234,6 +234,7 @@ public sealed partial class Geldthema
 
     // ---- Fahrten --------------------------------------------------------------------------------------------------------------------
 
+    public int LohnFuer(int fahrtNr, int wer) => _geld.Finde(wer)?.Frei.FirstOrDefault(x => x.Fahrt == fahrtNr)?.Verlust ?? 0;
     private void FreiFuer(int wer, Geldstand g, Fahrt f)
     {
         var bis = f.Rueckkehr.AddDays(-1);

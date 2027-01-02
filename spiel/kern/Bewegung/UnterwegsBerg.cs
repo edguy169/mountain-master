@@ -23,11 +23,11 @@ public sealed partial class Unterwegs
     /// Rechnet, was in dieser Zeit auf Lager und Fixseile herunterkommt, auch ohne Leute. Es zählen dieselben festen Würfe wie für die Leute dort. Gerechnet wird nur für Felder mit Lager oder Fixseil, nicht für die ganze Karte.
     /// In der Tagesschleife nach den Leuten aufrufen, für dieselbe Zeit. Aufgeteilt oder am Stück kommt dasselbe heraus.
     /// </summary>
-    public IReadOnlyList<Bergereignis> AmBerg(DateOnly tag, double uhr, double stunden)
+    public IReadOnlyList<Bergereignis> AmBerg(DateOnly tag, double uhr, double stunden, bool mitLagern = true)
     {
         if (!(stunden >= 0) || double.IsInfinity(stunden)) throw new ArgumentOutOfRangeException(nameof(stunden), stunden, "So lange kann nichts herunterkommen");
         (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
-        var lager = Lager?.Invoke(); var aus = new List<Bergereignis>(); var puffer = new List<(double Nach, Einschlag Was, int Wen)>(); var alle = new List<(double Nach, Einschlag Was, int Feld)>(); var seil = new[] { Gefahrenlage.Seil };
+        var lager = mitLagern ? Lager?.Invoke() : null; var aus = new List<Bergereignis>(); var puffer = new List<(double Nach, Einschlag Was, int Wen)>(); var alle = new List<(double Nach, Einschlag Was, int Feld)>(); var seil = new[] { Gefahrenlage.Seil };
         foreach (int f in MitLager(lager).Concat(Fixseile.Felder).Distinct().OrderBy(f => f).ToArray())
         {
             puffer.Clear(); Gefahren.Einschlaege(f, tag, uhr, stunden, seil, puffer);
@@ -40,10 +40,22 @@ public sealed partial class Unterwegs
             if (!hierSeil && (!hierLager || was == G_.Stein)) continue;
             var (d, u) = Verhaeltnisse.Zeit(tag, uhr + nach);
             if (was == G_.Stein) { Fixseile.Steinschlag(f); aus.Add(new Bergereignis(d, u, f, was, Array.Empty<Lager>(), 1)); continue; }      // ein Stein reißt ein Seil ab, ein Lager steht danach noch
-            var (weg, seile) = was == G_.Lawine ? LawineAb(Gefahren.Hang(f, d, u), f, d, u) : Zerstoere(new[] { f }, d, u);
+            var (weg, seile) = was == G_.Lawine ? LawineAb(Gefahren.Hang(f, d, u), f, d, u, lager) : Zerstoere(new[] { f }, d, u, lager);
             if (weg.Count > 0 || seile > 0) aus.Add(new Bergereignis(d, u, f, was, weg, seile));
         }
         return aus;
+    }
+
+    /// <summary>
+    /// Was bis zu diesem Morgen auf die liegenden Seile heruntergekommen ist, jeder Tag genau einmal, auch wenn niemand mehr daran hängt (FIX-15 F22). Gibt die Zahl der verlorenen Stücke.
+    /// Gerufen wird es beim Tageswechsel, also nach den Leuten. Wer beim Laden eines alten Spielstands nichts weiß, rechnet nur den letzten Tag.
+    /// </summary>
+    public int SeileBis(DateOnly morgen)
+    {
+        int heute = Wetter.TagNr(morgen); if (Fixseile.Anzahl == 0) return 0;
+        int ab = Fixseile.Bis > 0 ? Math.Max(Fixseile.Bis, heute - 365) : heute - 1; if (ab >= heute) return 0;
+        int vorher = Fixseile.Anzahl; for (int d = ab; d < heute && Fixseile.Anzahl > 0; d++) AmBerg(Wetter.Weltbeginn.AddDays(d), 0, 24, mitLagern: false);
+        Fixseile.Bis = heute; return vorher - Fixseile.Anzahl;
     }
 
     private Lawinenstufe _letzteStufe;
@@ -51,16 +63,16 @@ public sealed partial class Unterwegs
 
     /// <summary>Eine Lawine geht ab: Der Hang ist leer, und was in ihrer Bahn steht, ist weg.</summary>
     /// <param name="hang">0, wenn offen ist, woher sie kam. Dann trifft es nur das eine Feld.</param>
-    private (IReadOnlyList<Lager> Lager, int Seile) LawineAb(uint hang, int f, DateOnly tag, double uhr)
+    private (IReadOnlyList<Lager> Lager, int Seile) LawineAb(uint hang, int f, DateOnly tag, double uhr, Lagerbuch? buch)
     {
-        if (hang == 0) return Zerstoere(new[] { f }, tag, uhr);
+        if (hang == 0) return Zerstoere(new[] { f }, tag, uhr, buch);
         var stufe = _letzteStufe = Gefahren.GehtAb(hang, tag, uhr);
-        return Zerstoere(MitLager(Lager?.Invoke()).Concat(Fixseile.Felder).Distinct().Where(x => x != f && Gefahren.Haenge.Erfasst(hang, x, stufe)).Append(f).ToArray(), tag, uhr);
+        return Zerstoere(MitLager(buch).Concat(Fixseile.Felder).Distinct().Where(x => x != f && Gefahren.Haenge.Erfasst(hang, x, stufe)).Append(f).ToArray(), tag, uhr, buch);
     }
 
-    private (IReadOnlyList<Lager> Lager, int Seile) Zerstoere(IReadOnlyList<int> felder, DateOnly tag, double uhr)
+    private (IReadOnlyList<Lager> Lager, int Seile) Zerstoere(IReadOnlyList<int> felder, DateOnly tag, double uhr, Lagerbuch? buch)
     {
         (tag, _) = Verhaeltnisse.Zeit(tag, uhr); int vorher = Fixseile.Anzahl; Fixseile.Loesche(felder);
-        return (Lager?.Invoke()?.Zerstoere(felder, tag) ?? (IReadOnlyList<Lager>)Array.Empty<Lager>(), vorher - Fixseile.Anzahl);
+        return (buch?.Zerstoere(felder, tag) ?? (IReadOnlyList<Lager>)Array.Empty<Lager>(), vorher - Fixseile.Anzahl);
     }
 }

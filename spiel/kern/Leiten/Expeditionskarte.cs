@@ -294,6 +294,11 @@ public sealed class Expeditionskarte : IExpeditionsberg
 
     // ---- Ein Beben (LAWINEN L6) ----------------------------------------------------------------------------------------------------------------------------
 
+    public bool SpaltenOhneSeil(int lager, DateOnly tag)
+    {
+        for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && _v.U.Fixseile.Liegt(st)) continue; foreach (var x in st.Glieder) if (_v.U.Gefahren.Spalten(x.Feld) > 0) return true; } return false;
+    }
+    public void SeileUeberNacht(DateOnly tag) { if (_v.U.SeileBis(tag.AddDays(1)) > 0) { _v.Vergiss(); _ketten.Clear(); _heute.Clear(); } }
     public IReadOnlyList<Beben> Beben(DateOnly tag) => _v.Schnell is not null ? Array.Empty<Beben>() : _v.U.BebenZwischen(tag.ToDateTime(TimeOnly.MinValue), tag.AddDays(1).ToDateTime(TimeOnly.MinValue)).ToArray();
     public int LawinenImBeben(Beben b) => _v.U.Bebt(b).Haenge.Count;
     public IReadOnlyList<Unfall>[] ImBeben(Beben b, int feld, bool imLager, IReadOnlyList<Mitglied> leute, Zufall w)

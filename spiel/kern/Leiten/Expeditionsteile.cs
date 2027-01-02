@@ -310,6 +310,10 @@ public interface IExpeditionsberg
     double Hoehe(int feld) => 0;
     // Ein Beben (LAWINEN L6). Auf fernen Touren macht das die Welt, dort bebt es hier nie
     IReadOnlyList<Beben> Beben(DateOnly tag) => Array.Empty<Beben>();
+    /// <summary>Der Tag ist vorbei: Was heute auf liegende Seile kam, reißt sie weg.</summary>
+    void SeileUeberNacht(DateOnly tag) { }
+    /// <summary>Liegen auf der Etappe zu diesem Lager Spalten, über die kein festes Seil führt?</summary>
+    bool SpaltenOhneSeil(int lager, DateOnly tag) => false;
     /// <summary>So viele Lawinen hat es am ganzen Berg ausgelöst.</summary>
     int LawinenImBeben(Beben b) => 0;
     /// <summary>Was den Leuten auf diesem Feld dabei passiert, je Person.</summary>

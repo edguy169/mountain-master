@@ -25,7 +25,7 @@ public sealed class Andrang
         foreach (var x in _g.Routen)
         {
             // Der leichteste Weg und der Abstieg, die einer anderen Route folgen, zählen dort mit
-            if (x.Folgt is not null || x.GleichWie is not null || x.Felder.Length < 2 || !welt.Jahr.Kennt(x.Nr) || r.Los(x.Ziel, jahr).Gruppen <= 0 || x.Felder.Max(f => _g.Z[f]) > r.HoechstensM) continue;
+            if (x.Folgt is not null || x.GleichWie is not null || x.NurHinunter || x.Felder.Length < 2 || !welt.Jahr.Kennt(x.Nr) || r.Los(x.Ziel, jahr).Gruppen <= 0 || x.Felder.Max(f => _g.Z[f]) > r.HoechstensM) continue;
             double schwer = r.Schwere(Math.Max(x.WertFels, x.WertEis)); if (schwer <= 0) continue; int an = x.Felder[0]; double h = double.PositiveInfinity;
             // ANNAHME: Der Zustieg geht in gerader Linie, mit denselben Zeiten je Kilometer und Höhenmeter wie bei den Etappen
             foreach (var o in orte) { double dx = _g.X[an] - o.X, dy = _g.Y[an] - o.Y, dz = _g.Z[an] - o.Z, a = Math.Abs(dz) / (dz > 0 ? e.BergaufM : e.BergabM), b = Math.Sqrt(dx * dx + dy * dy) / e.EbenM; h = Math.Min(h, Math.Max(a, b) + Math.Min(a, b) / 2); }

@@ -86,7 +86,7 @@ public sealed partial class Bergansicht
 
     // ---- Bekannte Routen -----------------------------------------------------------------------------------------------------------------
 
-    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(r => Welt.Jahr.Kennt(r) || G.Routen[r].NurHier && G.Routen[r].Jahr <= Welt.Jahr.Jahr).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && _kern.Werte.DarfWaehlen(q.Gegend, r.Id))
+    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(r => Welt.Jahr.Kennt(r) || G.Routen[r].NurHier && G.Routen[r].Jahr <= Welt.Jahr.Jahr).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && !r.NurHinunter && r.Felder.Length > 1 && _kern.Werte.DarfWaehlen(q.Gegend, r.Id))
         .OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToList();
 
     private Route? GezeigteRoute(Bergfrage q) => Routen(q).FirstOrDefault(r => r.Id == _route);

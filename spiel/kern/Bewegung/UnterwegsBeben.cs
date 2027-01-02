@@ -39,7 +39,7 @@ public sealed partial class Unterwegs
         _welt.Bebenstaende.RemoveAll(x => x.Um < s.Um.AddDays(-BebenBleibtTage)); _welt.Bebenstaende.Add(s);
         // Was dort steht und hängt, trifft es, auch wenn gerade niemand dort ist
         var weg = new List<int>(); foreach (int f in MitLager(Lager?.Invoke()).Concat(Fixseile.Felder).Distinct().ToArray()) if (Trifft(s, f) is { } t && (t.Hang != 0 || t.Eis)) { weg.Add(f); Leere(s, t.Hang); }
-        if (weg.Count > 0) Zerstoere(weg, b.Tag, b.Uhr);
+        if (weg.Count > 0) Zerstoere(weg, b.Tag, b.Uhr, Lager?.Invoke());
         var stein = Wurf(b, "seil"); foreach (int f in Fixseile.Felder.ToArray()) if (_g.Stein[f] > 0 && stein[f] < Steine(b, f)) Fixseile.Steinschlag(f);
         return s;
     }

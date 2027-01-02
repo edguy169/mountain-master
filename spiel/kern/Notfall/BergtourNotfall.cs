@@ -203,7 +203,8 @@ public sealed partial class Bergtour
         if (jemand && KannAnrufen(g)) { Angerufen(g, g, n); return; }
         if (Funkt(g) && jemand && HoertWer(g))
         {
-            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
+            double durch = _welt.Jahr.FunkspruchKommtDurch * (V.Lage(g.Feld, g.Jetzt).Sturm ? .5 : 1);          // im Sturm halb so oft (P312, FIX-15 F30)
+            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < durch) { n.Gemeldet = g.Jetzt; break; }
             if (n.Gemeldet is null) Melde(g, "berg.funk_stumm").Mit(("grund", "niemand_antwortet"), ("fuer", n.Wer)); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }).Mit(("womit", "funk"), ("wer_kommt", Werkommt(g)), ("fuer", n.Wer)); Gesehen(g); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
         if (n.Boten.Count == 0 && n.Angerufen is { } schon && g.Jetzt >= schon) { n.Gemeldet = g.Jetzt; Gesehen(g); n.Entschieden = false; return; }
@@ -325,7 +326,12 @@ public sealed partial class Bergtour
         Bezahle(g, n, true); Dankt(g, n, wer); WiederDa(g, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g, "unfall"); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
         v.Not = null; v.Suche = null; v.Stand = Gruppenstand.Gerettet; foreach (var l in wer) { Melde(v, "berg.gerettet", new[] { l.Nummer }).Mit(Not(g, n, l)).Mit(("womit", n.Fluege > 0 ? "hubschrauber" : "andere_gruppe")); Geholt(v, l); Gemuet.NachTour(l.Gemuet, l.Wesen, l.Ziel >= Zielgewicht.Gross); }
     }
-    private void Bezahle(Berggruppe g, Notlage n, bool gerettet) { if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false; Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
+    private void Bezahle(Berggruppe g, Notlage n, bool gerettet)
+    {
+        if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false;
+        // Auch ein vergeblicher Einsatz kostet, aber nicht jeder neue Ruf: Erholt er sich immer wieder, bevor jemand da ist, ist das derselbe Einsatz (WM-FUNDE V F3)
+        if (n.Retter == 0 && n.Fluege == 0) { if (g.UmsonstGerufen.Contains(n.Wer)) return; g.UmsonstGerufen.Add(n.Wer); }
+        Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
 
     // ---- Der Trupp steigt auf (P151) ---------------------------------------------------------------------------------------------------------------------
 

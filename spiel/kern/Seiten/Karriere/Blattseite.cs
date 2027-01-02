@@ -168,10 +168,20 @@ public abstract class Blattseite : Karriereseite
         return new(T("karriere_tour.wert"), w.SchonGemacht && w.Erste.Count == 0 ? T("karriere_tour.wert_schon") : T(w.Ruhm < 1 ? "karriere_tour.wert_szene" : "karriere_tour.wert_etwa", ("ansehen", Rund(w.Ansehen)), ("ruhm", Rund(w.Ruhm)))) { Unten = erste };
     }
     /// <summary>Was ihm für diese Tour noch fehlt, mit dem Knopf zum Kaufen (P139, P140).</summary>
+    /// <summary>Warum man diesen Betrag nicht zahlen kann, leer, wenn man kann. „Kein Geld“ nur, wenn wirklich keines da ist (WM-FUNDE S F22).</summary>
+    protected string Geldgrund(int ich, int m) => K.Geld.Konto(ich) >= m ? "" : T(K.Geld.Konto(ich) <= 0 ? "karriere_tour.kein_geld" : "karriere_tour.zu_wenig");
     protected Blattzeile Ausruestungszeile(int ich, string ziel, string route, Fahrtart art)
     {
         var fehlt = K.Geld.Braucht(ich, ziel, route, art).Where(t => !K.Geld.Hat(ich, t, ziel)).ToArray(); if (fehlt.Length == 0) return new(T("karriere_tour.ausruestung"), T("karriere_tour.ausruestung_da"), "ok"); var markt = Kern.Lagerplaner.Packliste.Markt;
-        return new(T("karriere_tour.ausruestung"), T("karriere_tour.fehlt", ("was", string.Join(", ", fehlt.Select(t => T(markt.Teil(t).TextSchluessel))))), "achtung", new Knopf("kaufen", T("karriere_tour.kaufen", ("m", M(K.Geld.FehlendeAusruestung(ich, ziel, art)))), () => { K.Verteiler.Schritt(() => K.Geld.KaufeFehlendes(ich, fehlt, ziel)); return null; }, K.Geld.Konto(ich) <= 0 ? T("karriere_tour.kein_geld") : ""));
+        string Namen(IEnumerable<string> teile) => string.Join(", ", teile.Select(t => T(markt.Teil(t).TextSchluessel)));
+        if (K.Geld.ImKader(ich)) return new(T("karriere_tour.ausruestung"), T("karriere_tour.kader_stellt"), "ok");
+        if (fehlt.All(t => K.Geld.Bestellt(ich, t))) return new(T("karriere_tour.ausruestung"), T("karriere_tour.ist_bestellt"), "ok");
+        // Der Knopf nennt genau, was er abbucht: Preis und Kauf kommen aus derselben Liste (WM-FUNDE S F3, O F8)
+        var zettel = K.Geld.Einkaufszettel(ich, fehlt, ziel); string zuWenig = Namen(zettel.Offen.Where(t => K.Geld.Preis(ich, new[] { t }) > 0)), nirgends = Namen(zettel.Offen.Where(t => K.Geld.Preis(ich, new[] { t }) == 0));
+        string unten = string.Join(" ", new[] { zettel.Kauft.Count > 0 && zuWenig.Length > 0 ? T("karriere_tour.reicht_nicht", ("was", zuWenig)) : "", nirgends.Length > 0 ? T("karriere_tour.gibt_nicht", ("was", nirgends)) : "" }.Where(x => x.Length > 0));
+        var knopf = zettel.Kauft.Count > 0 ? new Knopf("kaufen", T(zettel.Offen.Count > 0 ? "karriere_tour.kaufen_teil" : "karriere_tour.kaufen", ("m", M(zettel.Summe))), () => { K.Verteiler.Schritt(() => K.Geld.KaufeFehlendes(ich, fehlt, ziel)); return null; })
+            : zuWenig.Length > 0 ? new Knopf("kaufen", T("karriere_tour.kaufen", ("m", M(K.Geld.Preis(ich, fehlt.Where(t => !K.Geld.Bestellt(ich, t)).ToArray())))), () => null, T("karriere_tour.zu_wenig")) : null;
+        return new(T("karriere_tour.ausruestung"), T("karriere_tour.fehlt", ("was", Namen(fehlt))), "achtung", knopf is null ? Array.Empty<Knopf>() : new[] { knopf }) { Unten = unten };
     }
     /// <summary>Warum man sich diesen Berg gerade nicht in 3D ansehen kann, leer, wenn es geht. Am Berg ist schon eine andere Karte aufgeschlagen.</summary>
     protected string Ohne3D(string ziel) => K.SpielerAmBerg is not null ? T("karriere_fahrt.schon_los") : K.Zeit.HatKarte(ziel) ? "" : T("karriere_tour.keine_karte");

@@ -63,7 +63,7 @@ public sealed class LeitenSeite : Lebensseite
     protected override void Mehr(JsonObject o)
     {
         var f = K.SpielerLebt ? Die : null; var fristen = f is null ? Array.Empty<Frist>() : K.Expeditionen.Fristen(f.Nr).OrderBy(x => x.Bis).ThenBy(x => x.Art).ToArray(); int jetzt = Array.FindIndex(fristen, x => !x.Erledigt);
-        o["weg"] = Liste(fristen.Select((x, i) => new JsonObject { ["tag"] = x.Bis.Year == K.Heute.Year ? F.TagMonat(x.Bis) : F.TagMonatJahr(x.Bis), ["name"] = T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), ["art"] = x.Erledigt ? "fertig" : i == jetzt ? "jetzt" : "" }));
+        o["weg"] = Liste(fristen.Select((x, i) => new JsonObject { ["tag"] = x.Bis.Year == K.Heute.Year ? F.TagMonat(x.Bis) : F.TagMonatJahr(x.Bis), ["name"] = x.Art == Fristart.Genehmigung && K.Expeditionen.AntragLaeuft(f!.Nr) ? T("karriere_leiten.antrag_laeuft") : T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), ["art"] = x.Art == Fristart.Genehmigung && K.Expeditionen.AntragLaeuft(f!.Nr) ? "" : x.Erledigt ? "fertig" : i == jetzt ? "jetzt" : "" }));
         o["worum"] = f is null ? "" : T("karriere_leiten.worum", ("berg", Bergname(f.Ziel)), ("hoehe", F.Meter(K.Regeln.Berge[f.Ziel].Hoehe)), ("art", K.Expeditionen.Von(f.Nr) is { } p ? T("karriere_fahrt.art_" + p.Art.ToString().ToLowerInvariant()) : ""), ("zeit", F.VonBis(f.Abreise, f.Rueckkehr) + " " + f.Rueckkehr.Year));
     }
 }

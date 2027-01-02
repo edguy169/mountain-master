@@ -29,7 +29,7 @@ public sealed class Tourplan
     private void Rechne(Karrierewelt k)
     {
         string s = string.Join('|', Ziel, Route, Ab, Tage, string.Join(',', Mit), Wahl, k.Heute, k.Geld.Konto(k.Spieler)); if (s == _fuer) return; _fuer = s; using var _ = k.Zeit.Entwirf(Entwurf(k)); var r = k.Zeit.Reise(k.Spieler, Ziel, Ab);
-        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
+        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1, Tage); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
     }
     public Tourauskunft? Auskunft(Karrierewelt k) { Rechne(k); return _auskunft; }
     public IReadOnlyList<Mitkommer> WerKaemeMit(Karrierewelt k) { Rechne(k); return _wer; }
@@ -110,7 +110,7 @@ public sealed class PlanenSeite : Blattseite
         {
             if (hat) z.Add(new(name, T("karriere_tour.bild_hast"), "gut") { Id = id });
             else if (K.Geld.BildUnterwegs(ich, ziel, seite)) z.Add(new(name, T("karriere_tour.bild_post")) { Id = id });
-            else if (gibt) z.Add(new(name, "", "", new Knopf(id, T("karriere_tour.bild_kaufen", ("m", M(m))), () => { K.Verteiler.Schritt(bestellen); return null; }, K.Geld.Konto(ich) < m ? T("karriere_tour.kein_geld") : "")) { Id = id });
+            else if (gibt) z.Add(new(name, "", "", new Knopf(id, T("karriere_tour.bild_kaufen", ("m", M(m))), () => { K.Verteiler.Schritt(bestellen); return null; }, Geldgrund(ich, m))) { Id = id });
         }
         foreach (var seite in new[] { "nord", "ost", "sued", "west" })
             Ding("bild_" + seite, seite, T("karriere_tour.bild_" + seite) + (seite == hier ? " " + T("karriere_tour.bild_deine") : ""), preis.Bild, K.Geld.HatBild(ich, ziel, seite), K.Geld.GibtBild(ziel, seite), () => K.Geld.BestelleBild(ich, ziel, seite));
