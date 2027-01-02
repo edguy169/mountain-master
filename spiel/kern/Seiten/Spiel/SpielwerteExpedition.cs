@@ -370,7 +370,9 @@ public sealed partial class Spielwerte
     private JsonObject Tagesblick(DateOnly tag, Phase p) => new() { ["tag"] = Fmt.Wochentag(tag), ["zeichen"] = Wetterzeichen[(int)p], ["wort"] = T(p == Phase.Gut ? "seite.spiel_v_gut" : p == Phase.Schlecht ? "seite.spiel_v_schlecht" : "seite.spiel_v_sturm"), ["achtung"] = p == Phase.Sturm };
     /// <summary>Woher sie das Wetter wissen, so wie die Mannschaft selbst rechnet: auf der Expedition nach dem Plan, auf einer Tour mit Radio im Gepäck (WM-FUNDE, S F38).</summary>
     private Kern.Welt.Wetterquelle Wetterher => Ex?.Quelle ?? (_kern.Bergtour is { } t && Gruppe is { } g ? t.Woher(g) : Kern.Welt.Wetterquelle.NurHimmel);
-    private IReadOnlyList<Phase> Aussichten(int tage) => _kern.Welt!.Vorhersage.Fuer(_kern.Welt.Zone, Tourtag, tage, Wetterher, _kern.Koerper(_t.Ich).Koennen(Faehigkeit.Risiko));
+    private IReadOnlyList<Phase> Aussichten(int tage) => _kern.Welt!.Vorhersage.Fuer(_kern.Welt.Zone, Tourtag, tage, Wetterher, Wettermann);
+    /// <summary>Das Wetter macht in der Gruppe der mit der besten Risikoeinschätzung (§ Aufgaben), so rechnet auch die Gruppe am Berg.</summary>
+    private double Wettermann => Ex is null && Gruppe is { } g && g.Lebende.Any() ? g.Lebende.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)) : _kern.Koerper(_t.Ich).Koennen(Faehigkeit.Risiko);
 
     /// <summary>Der Umriss der Linie von der Seite, mit Lagern, Gipfel und wo man gerade ist, auf einer Fläche von 716 mal 372.</summary>
     private JsonObject Bergzeichnung()
