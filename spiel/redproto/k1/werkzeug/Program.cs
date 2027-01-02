@@ -29,6 +29,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "freiallein": FreiAllein(); break;
     case "ruhe": Ruhetage(args.Length > 1 ? int.Parse(args[1]) : 5); break;
     case "still": Verschwiegen(args.Length > 1 ? int.Parse(args[1]) : 5); break;
+    case "traeger": Traegerzeile(); break;
     case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }
 
@@ -462,4 +463,16 @@ static void Verschwiegen(int saat)
         }
         t.Klick("vorspulen", ("wie", "tag"));
     }
+}
+
+// Imja Tse im Alpinstil: Gibt es auf der Zielseite die Zeile für Hochträger?
+static void Traegerzeile()
+{
+    using var t = new MountainMaster.Tests.GanzeTour(3);
+    t.Klick("neue_tour"); t.Klick("gegend"); t.Klick("nehmen", ("gegend", "massiv_01_everest"), ("berg", "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE"));
+    string Zeilen() => string.Join("; ", t.Werte["zeilen"]!.AsArray().Select(z => $"{z!["id"]}={z["wert"]}"));
+    Console.WriteLine(Zeilen());
+    for (int i = 0; i < 9 && !Zeilen().Contains("stil=Alpine style"); i++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1));
+    Console.WriteLine(Zeilen());
+    for (int i = 0; i < 4; i++) { t.Klick("zeile_aendern", ("zeile", "traeger"), ("richtung", 1)); Console.WriteLine($"Klick {i + 1}: Seite {t.Seite}; " + Zeilen()); }
 }

@@ -87,3 +87,26 @@
 138	leiten.json alleingang, ExpeditionTag.cs:478 bis 492	Spieler kann selbst zum Gipfel gehen. Wer vorne geht, wird nicht gefragt, ob er wartet, zurueckschickt oder weitergeht (V8)	Verdacht V8
 139	leiten.json teilen wie Konzept, Teams/Teilen.cs:62 bis 74	Das Spiel fragt selbst und bietet nur nichts oder Wissen an; Hilfe beim Seil, Material, Geld kommen nie vor, der Gefragte entscheidet nicht selbst (V9). Start am selben Tag siehe V4	Verdacht V9
 142	SpielwerteExpedition.cs:155 (zwei Leute), versuche.json zuschauen_hoechstens_tage 14, ExpeditionLager.cs:156	Erkunden, Zuschauen, Route aendern per Knopf	stimmt
+143	koerper.json arzt_zaehlt_wie 9, merkt_je_punkt_und_tag, pflege 0,05, Dauerschaden -0,022; Verletzungen.cs:159 und 294	Kranke versorgen als Aufgabe waehlbar	stimmt
+144	HochtraegerTests.Punkte_Mindestwerte_und_Koennen_je_Stufe gelaufen (ok); hochtraeger.json Preise	Zahl der Hochtraeger waehlbar (Zielseite, Zeile traeger)	stimmt
+145	Gleicher Lauf: Traglast 15/19/22/25 und 13/15/18/21 kg passt. Fixseilgrad und sichere Hoehe nicht gemessen	Keine Wahl in der Regel	offen
+146	HochtraegerTests: zum Gipfel gehen sie nie (ok)	Keine Wahl in der Regel	stimmt
+147	HochtraegerTests.Sie_kommen_aus_dem_Land_der_Bergseite (ok)	Keine Wahl in der Regel	stimmt
+148	hochtraeger.json je_saison wie Konzept, Kletterer/Hochtraeger.cs:129 deckelt sehr gute und Spitze	Wahl nur der Zahl; wo es keine gibt, kommen einfachere	stimmt
+149	Abstieg als eigene Zeile (wie K074), die Tour laeuft weiter	Abstieg waehlbar	stimmt
+150	Karte Everest: orte.json hat eigene Gipfel und Punkte (Punkt 5.784). Schwellen 30 und 100 m nicht nachgerechnet	Keine Wahl in der Regel	offen
+151	daten/erstbesteigungen.json je Ziel frei_ende_1962, Weltjahr.cs:80	Keine Wahl. Name des Erstbesteigers wird nicht gezeigt (F11)	stimmt
+155	wissen_und_wege.json bild_irrtum nach Orientierung	Keine Wahl in der Regel	stimmt
+156	EigeneKarte.cs:29 bis 42 und 134 bis 176 (bekannte Route ziemlich sicher, selbst geklettert bekannt, erzaehlt eine Stufe weniger), Bild Stufe 1, Fernglas 2	Fernglas als Knopf, Bilder kommen von selbst	stimmt
+157	EigeneKarte Schwierigkeit und Gefahr getrennt (EigeneKarte.cs:103 bis 104)	Keine Wahl in der Regel	stimmt
+158	EigeneKarte.cs:141 und 152: Durchsteigen gibt Gefahr nur Stufe 2, zuschauen_tage	Zuschauen als Knopf	stimmt
+159	Schnee steht nicht auf der eigenen Karte, ob alter Schnee irgendwo als bekannt gilt nicht geprueft	Keine Wahl in der Regel	offen
+161	EigeneKarte.cs:33 (Wanderwege), Weltjahr.cs:108 bis 113 (leichtester Weg sobald bestiegen)	Keine Wahl in der Regel	stimmt
+162	grau_hoechstens 0,05 0,15 0,3	Keine Wahl nach dem Anlegen	stimmt
+163	wissen_lernen.json nah_bis_300_m, direkt_neben_der_route Stufe 3	Keine Wahl in der Regel	stimmt
+164	wissen_lernen.json nebenbei_schwierigkeit 2/3 1/3 0, nebenbei_gefahr 1/3, sicht 5000 m	Keine Wahl in der Regel	stimmt
+165	wissen_lernen.json bild, fernglas 2/3, zuschauen_tage 2/1/0	Fernglas und Zuschauen als Knoepfe. Bild ohne Geld und von selbst (Bergansicht.cs:82)	stimmt
+167	wissen_lernen.json risikoeinschaetzung	Keine Wahl	stimmt
+169	wissen_und_wege.json bild_irrtum 1,7 bis 1,1 und 2,5 bis 1; Stellen erkannt wie K167	Keine Wahl	stimmt
+170	wissen_lernen.json spanne_schwierigkeit 0,5, spanne_gefahr halb	Keine Wahl	stimmt
+171	EigeneKarte.Lerne nimmt das Bessere, mehrfaches Lernen zaehlt nicht dazu	Keine Wahl	stimmt
