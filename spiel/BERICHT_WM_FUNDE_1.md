@@ -58,6 +58,7 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 1. S = `BERICHT_REDWM_1.md`, V = `BERICHT_R
 
 - `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist`: Das eigene Team am Everest 1978 geht in keinem von acht Spielen zum Gipfel los. Auf dem Stand vor diesen Änderungen am Berg kommt genau dasselbe heraus, Zahl für Zahl. Die Zeit reicht dort nicht mehr.
 - `SpielstandSeitenTests.Zufaellige_Klicks_mit_Spielstand…`: schon länger bekannt, liegt bei 5H.
+- `KarriereWegTests.Ansehen_aendert_nichts`: sucht auf der Planungsseite einen Knopf, statt dem dort jetzt ein Satz steht. Erst seit dem letzten Zusammenführen.
 - `TexteTests.Jeder_Schluessel…` meldet vier Sätze zur Stellenfrage als unbenutzt (`karriere_geld.stelle_…`, aus WM-FUNDE 2). Sie werden benutzt, die Prüfung erkennt nur die Schreibweise mit `@` nicht.
 
 ## Feste Prüfungen

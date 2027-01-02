@@ -29,6 +29,7 @@ internal static class Karrierestart
         var t = was.Split(' '); switch (t[0])
         {
             case "tour": { var (k, ich, fr) = Welt(kern); Fahre(k, Plane(k, ich, t.Length > 1 ? t[1] : Matterhorn, Fahrtart.Tour, fr[0], ich)); return k; }
+            case "tour_zweit": { var (k, ich, fr) = Welt(kern); foreach (int w in fr) k.Bestand[w].Kletterer.Eigenschaften.Clear(); Fahre(k, Plane(k, ich, Matterhorn, Fahrtart.Tour, fr[1], ich)); return k; }      // der zweite Freund springt in dieser Welt nicht ab
             case "expedition": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000, t.Length > 2 ? int.Parse(t[2], System.Globalization.CultureInfo.InvariantCulture) : 8); var f = Plane(k, ich, t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
             // Wie „expedition“, aber ein Freund leitet
             case "expedition_mit": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000); var f = Plane(k, fr[0], t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }

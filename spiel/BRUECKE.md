@@ -1191,6 +1191,8 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. Alle am Berg: Die Expedition des Spielers steht jetzt in `Gemeinschaft.Teams`, mit der festen Nummer `Gemeinschaft.MeineNr`.
 4. 5H: Prüfungen, die am eigenen Gipfeltag vorspulen, antworten selbst mit „überspringen“. Wer die Frage prüfen will, setzt `GanzeTour.FragtAmEigenenTag`.
 5. S4e: `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist` ist rot, auch auf dem Stand vor meinen Änderungen am Berg (be5481b3). Am Everest 1978 geht das kleine Team in acht von acht Spielen nicht mehr zum Gipfel los, meistens reicht die Zeit nicht. Vermutlich seit EICHEN-Q.
+6. 5H: `KarriereWegTests.Ansehen_aendert_nichts` ist seit dem letzten Zusammenführen rot. Ist man gerade am Berg, steht auf der Planungsseite jetzt ein Satz statt des grauen Knopfs „in_3d“, und die Prüfung sucht noch den Knopf.
+7. 5H: `TexteTests.Jeder_Schluessel…` hält `karriere_geld.stelle_…` für unbenutzt, weil die Sätze mit `@` davor gerufen werden.
 
 **5A an alle (02.01.2027, WM-FUNDE 2):** Nachfragen wie „Wirklich?“ und nur angezeigte Entwürfe verfallen jetzt beim Weggehen und mit jedem Tag. Wer auf einer Karriereseite eine Nachfrage neu baut, leert sie in `Vergiss()`. Eine Zeile mit Pfeilen kann den linken mit `OhneZurueck` grau zeigen.
 **5A an 5H (02.01.2027, WM-FUNDE 2):** Ohne meine Änderungen rot sind `Kindheit14Tests` (3), `KindheitFix15Tests` (3), `KindheitSeitenTests` (2), `Rest14Tests.Der_Mentor_nimmt_eine_gute_Linie_an`, `BebenTests.Wer_mitfaehrt...` und `HochtraegerTests.So_oft_wie_im_Konzept_faellt_einer_auf`.
