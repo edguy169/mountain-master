@@ -44,6 +44,8 @@ public sealed class Berggruppe
     /// <summary>Wer führt, null in einer Gruppe ohne Chef.</summary>
     public Mitglied? Fuehrer { get; set; }
     internal Kleinfrage? Klein;
+    /// <summary>Wer unter Freunden deutlich vorne liegt (P182). Er hat nicht das letzte Wort, sein Wort zählt nur mehr.</summary>
+    public Mitglied? Anfuehrer { get; set; }
     public Gruppenart Art { get; init; }
     /// <summary>Sind sie im Auftrag einer Expedition unterwegs?</summary>
     public bool Auftrag { get; init; }

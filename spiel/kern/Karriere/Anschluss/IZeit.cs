@@ -149,14 +149,26 @@ public interface IZeit
     void WillHeim(Fahrt f) { }
     /// <summary>So viel mehr oder weniger als sonst kostet das übrige Gepäck des Spielers auf dieser Expedition, je nachdem, womit er fährt (P132, P139).</summary>
     int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst) => 0;
-    /// <summary>Was die Kasse für jemanden zahlt, dessen Reise umsonst ist: das Vorgeschlagene. Was er darüber hinaus wählt, zahlt er selbst.</summary>
-    int ReiseAusDerKasse(int wer, string ziel, DateOnly tag) => Reise(wer, ziel, tag).Kosten;
+    /// <summary>Womit jemand gleich von einem Berg zum nächsten fährt, wenn er es nicht anders will: nach Preis und Zeit, wie von zuhause.</summary>
+    Reiseangebot? Weiterweg(int wer, string von, string nach, DateOnly tag) => Weiterreise(von, nach, tag).MinBy(a => a.Preis);
+    /// <summary>Was die Reise eines Teilnehmers auf genau dieser Fahrt kostet, auch wenn er eben erst abgesprungen ist.</summary>
+    int Reisekosten(Fahrt f, int wer) => Reise(wer, f.Ziel, f.Abreise).Kosten;
+    /// <summary>Was er für die Heimfahrt schon gezahlt hat und zurückbekommt, wenn er dort bleibt. Nichts, wenn andere sie bezahlt haben.</summary>
+    int HeimfahrtGezahlt(Fahrt f, int wer) => Heimweg(wer).Kosten;
     /// <summary>So viele Tage dauert dieser Weg zum Berg und zurück mit Pausen. Sie zählen schon zur Zeit am Berg.</summary>
     int Wegtage(Bergwegzeile b) => 0;
     /// <summary>Ist das Team des Spielers bis ins Basislager geflogen? Dann ist noch niemand an die Höhe gewöhnt.</summary>
     bool InsLagerGeflogen(Fahrt f) => false;
+    /// <summary>Fliegt diese Gruppe ein Stück zum Berg? So hat es der Leiter gewählt.</summary>
+    bool FliegtZumBerg(Fahrt f) => false;
 
     // ---- Nur für die Seiten ----
+    /// <summary>Liegt zwischen diesem Berg und seinem Zuhause Meer, was die billigste Heimreise des Spielers kostet, sonst null. Dann kann er nicht trampen (P226).</summary>
+    int? HeimUebersMeer(string ziel) => null;
+    /// <summary>Die kleine Szene zu einer Reise des Spielers (P73, P158): womit und wie lange, was er unterwegs erlebt, und was sie aufhält. Leer, wenn er nicht unterwegs ist.</summary>
+    IReadOnlyList<TextRef> Reiseszene(Fahrt f) => Array.Empty<TextRef>();
+    /// <summary>Kann man am Ende der Straße zu diesem Berg auch Material, Medizin und Sauerstoff kaufen (P139)?</summary>
+    bool GibtEsAllesZuKaufen(string ziel, int jahr) => false;
     /// <summary>Wo ein Wohnort auf der Karte liegt, nichts, wenn ihn die Liste nicht kennt.</summary>
     (double Breite, double Laenge)? Ortslage(string ort) => null;
     /// <summary>Was näher und was ferner rückt, wenn er dorthin zieht (Anfrage 103): zuerst die eigenen Ziele, danach die Berge mit den meisten Routen, je Richtung höchstens so viele.</summary>
@@ -168,6 +180,8 @@ public interface IZeit
     /// heute oder an einem späteren Tag.
     /// </summary>
     void RechneBerg(Fahrt f);
+    /// <summary>Der Spieler lässt seine Fahrt rechnen. Wer auf derselben Genehmigung auf ihn gewartet hat, wird jetzt auch gerechnet (P235).</summary>
+    void RechneWartende() { }
     /// <summary>Der Rückmarsch ist vorbei. Meldet die Gipfel und gibt die Fahrt mit <see cref="Fahrten.VomBerg"/> ans Gerüst zurück. Für andere ruft es Thema 1 selbst, für den Spieler der Kern.</summary>
     void BeendeBerg(Fahrt f, Bergergebnis ergebnis);
 }

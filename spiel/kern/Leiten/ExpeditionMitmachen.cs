@@ -61,9 +61,10 @@ public sealed partial class Expedition
         foreach (var t in Da) if (!r.ContainsKey(t.Nummer)) r[t.Nummer] = Freizeit(t, ref kaputt); NichtFestsitzen(r); return r.Values.OrderBy(a => a.Gruppe).ThenBy(a => a.Wer).ToArray();
     }
 
-    private JsonObject SpeichereMitmachen() => new() { ["frage"] = MitmachFrage is { } f ? new JsonArray((int)f.Grund, (int)f.Rat) : null, ["trotz"] = new JsonArray(_bleibtTrotz.OrderBy(t => t.Key).SelectMany(t => new JsonNode?[] { (int)t.Key, (int)t.Value }).ToArray()), ["heim"] = _willHeim };
+    private JsonObject SpeichereMitmachen() => new() { ["frage"] = MitmachFrage is { } f ? new JsonArray((int)f.Grund, (int)f.Rat) : null, ["trotz"] = new JsonArray(_bleibtTrotz.OrderBy(t => t.Key).SelectMany(t => new JsonNode?[] { (int)t.Key, (int)t.Value }).ToArray()), ["heim"] = _willHeim, ["redet"] = RedetVonSelbst };
     private void LadeMitmachen(JsonObject? o)
     {
+        RedetVonSelbst = o?["redet"]?.GetValue<bool>() ?? false;
         if (o is null) return; if (o["frage"] is JsonArray f) MitmachFrage = new((Mitmachgrund)f[0]!.GetValue<int>(), (Mitmachen)f[1]!.GetValue<int>()); _willHeim = o["heim"]?.GetValue<bool>() ?? false;
         if (o["trotz"] is JsonArray t) for (int i = 0; i + 1 < t.Count; i += 2) _bleibtTrotz[(Mitmachgrund)t[i]!.GetValue<int>()] = (Mitmachen)t[i + 1]!.GetValue<int>();
     }

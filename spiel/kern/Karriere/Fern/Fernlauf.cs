@@ -19,6 +19,9 @@ internal sealed class Fernlauf
     /// <summary>Auf diesem Kern wird gerechnet.</summary>
     public Fernlauf Auf(Spielkern k) { _k = k; if (k.Karrierewelt is null) k.KriegHier = _x.Krieg ? () => true : null; return this; }
 
+    /// <summary>Was die große Expedition macht, auf deren Genehmigung sie gehen. Sie wird zuerst gerechnet.</summary>
+    public Func<Fernausgang>? Dach { get; set; }
+
     private IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _jetzt;
     /// <summary>Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.</summary>
     private void Anfang() { _k.Frisch(); _k.GeuebtVon = w => _x.Geuebt.TryGetValue(w, out double tage) ? new[] { (_x.Route, new Einuebung(tage, true)) } : Array.Empty<(string, Einuebung)>(); foreach (var l in _leute) if (_x.Koerper.ContainsKey(l.Nummer)) { _k.Kartei.Leihe(l); _k.SetzeKoerper(l.Nummer, _x.Koerper[l.Nummer]); } foreach (var (wer, zu, v, s) in _jetzt) _k.Beziehungen.Setze(wer, zu, v, s); }
@@ -163,9 +166,16 @@ internal sealed class Fernlauf
             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
             _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
         }
-        var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage, gehoert: _x.Gehoert, versprochen: _x.Versprochen.ToHashSet());
+        var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage, gehoert: _x.Gehoert, versprochen: _x.Versprochen.ToHashSet()); if (_x.Wetter is { } wetter) e.Quelle = wetter;
         var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen, Ohne = plan.Plan.Ohne.ToArray() }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan); var lebte = new HashSet<int>();
         void Anlaesse() { foreach (var f in e.Folgen) if (f.Wer < 1_000_000 && f.Zu < 1_000_000 && f.Art is Folgeart.PlatzBekommen or Folgeart.AbspracheGebrochen) a.Anlaesse.Add(f.Art == Folgeart.PlatzBekommen ? new(f.Wer, f.Zu, Notfall.Berganlassart.PlatzUnfair) : new(f.Zu, f.Wer, Notfall.Berganlassart.AbspracheGebrochen)); }
+        // ANNAHME: Die große Expedition rechnet zuerst und weiß nichts von der Hilfe. Das Team benutzt an jedem Tag, was bei ihr dann steht
+        var dach = _x.Ausgemacht is not null ? Dach?.Invoke() : null; if (dach?.StandAm(e.Heute) is { } anfang)
+        {
+            var felder = anfang.Lager.Select(x => x.Feld).ToArray(); if ((_x.Ausgemacht!.Was != Mitbenutzt.NurBasislager || _x.Ausgemacht.HilfeBis > 0) && felder.Length > 0 && felder.All(linie.Felder.Contains) && !e.Lager.Skip(1).Select(x => x.Feld).SequenceEqual(felder)) _k.BaueLager(e, felder);
+            e.Mitlauf = new Mitlauf { Was = _x.Ausgemacht, IstTeam = true, Andere = 0, LeiterZuerst = _x.LeiterZuerst }; e.Uebernimm(anfang); e.NachDemTag = () => { e.ZaehleHilfe(); e.Uebernimm(dach.StandAm(e.Heute)!); };
+        }
+        else if (_x.HatTeam) { void Schreibe() { var n = e.FuerAndere(); if (a.Stand.Count == 0 || a.Stand[^1].Was is var v && (v.Vorbei != n.Vorbei || v.Versucht != n.Versucht || !v.Lager.SequenceEqual(n.Lager))) a.Stand.Add((e.Heute, n)); } Schreibe(); e.NachDemTag = Schreibe; }
         while (e.Stand == Expeditionsstand.Laeuft && !(_x.Schluss <= e.Heute))
         {
             Anlaesse();      // was am Vortag war, der Tag räumt die Liste selbst auf
@@ -173,6 +183,7 @@ internal sealed class Fernlauf
             foreach (var t in e.Leute) if (!t.M.Lebt && lebte.Contains(t.Nummer)) { if (t.Hochtraeger) a.Hochtraegertote++; else a.Ereignisse.Add(new(tag, t.Nummer, t.Vermisst is null ? Fernart.Tot : Fernart.Verschollen, (int)t.M.Koerper.Ursache)); }
             a.Versuche = Math.Max(a.Versuche, e.Versuche);
         }
+        if (_x.HatTeam && a.Stand.Count > 0) a.Stand.Add((e.Heute, e.FuerAndere())); if (e.Mitlauf is { } wort) a.Wort = wort.Gebrochen ? 2 : wort.Was.HilfeBis == 0 || wort.Erfuellt ? 1 : 0;
         Anlaesse(); a.Lawinen.AddRange(_k.Berglawinen); _k.Berglawinen.Clear(); Gerettet(a); foreach (int w in a.Rettung.SelectMany(x => x.Fuer).Distinct()) if (a.Anlaesse.All(x => x.Wem != w || x.Art != Notfall.Berganlassart.Gerettet)) a.Anlaesse.Add(new(w, 0, Notfall.Berganlassart.Gerettet));
         a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; if (e.Berg.OhneGipfel) a.Oben = Array.Empty<int>(); a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
         if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) { a.Gipfeltag = null; a.Grund = e.Umgekehrt.LastOrDefault(); }

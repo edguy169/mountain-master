@@ -15,7 +15,7 @@ public sealed partial class Spielkern
     /// <summary>Die Karte fehlt auf diesem Rechner (P329): Die Fahrt des Spielers läuft wie bei allen anderen, bis er wieder vom Berg herunter ist oder etwas passiert, wobei das Spiel anhält.</summary>
     public void KarriereBergFern()
     {
-        if (Karrierewelt is not { SpielerAmBerg: { } f } k) return; k.Verteiler.Schritt(() => { if (!k.Expeditionen.RechneFirma(f)) k.Fern.Rechne(f); }); for (int i = 0; i < 400 && k.SpielerAmBerg is not null; i++) k.FolgeDemBerg(k.Heute.AddDays(1));
+        if (Karrierewelt is not { SpielerAmBerg: { } f } k) return; k.Verteiler.Schritt(() => { if (!k.Expeditionen.RechneFirma(f)) k.Fern.Rechne(f); k.Zeit.RechneWartende(); }); for (int i = 0; i < 400 && k.SpielerAmBerg is not null; i++) k.FolgeDemBerg(k.Heute.AddDays(1));
     }
 
     /// <summary>
@@ -41,7 +41,7 @@ public sealed partial class Spielkern
 
     /// <summary>Solange der Spieler noch nicht unterwegs ist, läuft die Uhr der anderen mit dem Kalender. Danach treibt seine Tour sie an.</summary>
     /// <summary>Eine fremde Expedition auf der Karte ist zu Ende: Ihre Hochträger gibt es danach nicht mehr (P164).</summary>
-    internal void RaeumeExpedition(Leiten.Expedition x) => Entlasse(x);
+    internal void RaeumeExpedition(Leiten.Expedition x) { Entlasse(x); x.Leute.RemoveAll(l => Kartei.Finde(l.Nummer) is null); /* ihre Zelte stehen noch bei den anderen, und im Spielstand darf niemand stehen, den es nicht mehr gibt */ }
     /// <summary>Stellt eine fremde Expedition wieder zu den anderen, wenn die Seite die Gemeinschaft neu begonnen hat.</summary>
     internal AndereTeams.Team StelleDazu(AndereTeams.Team t) { var x = Gemeinschaft!; return x.Nimm(new AndereTeams.Team { Nr = x.NaechsteNr, Art = t.Art, Expedition = t.Expedition, Karte = t.Karte, Linie = t.Linie, Ziel = t.Ziel, Route = t.Route, Will = t.Will, TageUebrig = t.TageUebrig }); }
     internal void AndereBis(DateOnly tag) { if (Gemeinschaft is { } x && x.Heute < tag && Bergtour is null or { Fertig: true } && Expedition is null) UntenBis(tag); }

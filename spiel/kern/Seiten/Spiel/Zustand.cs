@@ -103,6 +103,8 @@ public sealed class Zustand
     public int GezeigtesTeam { get; set; }
     /// <summary>Welche Stufe der Vorlagen gezeigt wird, von 0 (Amateur) bis 4 (Elite).</summary>
     public int Vorlage { get; set; } = 2;
+    /// <summary>Beim Würfeln die gewählte Stufe nehmen statt einer, die zur Route passt (FIX-15 B, Fund 7).</summary>
+    public bool StufeFest { get; set; }
     /// <summary>Woher jemand kommt, 0 selbst erstellt, sonst seine Stufe, negativ wenn sie gewürfelt ist.</summary>
     public Dictionary<int, int> Woher { get; set; } = new();
     /// <summary>Wer die Expedition leitet, als Nummer der Person. 0 oder jemand, der nicht mehr im Team ist, heißt man selbst (SPIELTEST-2, Punkt 5).</summary>
@@ -170,6 +172,8 @@ public sealed class Tourstand
     public bool Erkundet { get; set; }
     /// <summary>Was der letzte Tag am Berg gebracht hat, in ganzen Sätzen, und bis wohin die Seile vorher hingen (SPIELTEST-2, Punkt 14).</summary>
     public List<string> Abend { get; set; } = new();
+    /// <summary>Diese Leute wollte der Spieler losschicken, obwohl er damit sein Wort bricht. Er wird noch einmal gefragt (P235).</summary>
+    public int[]? Wortbruch { get; set; }
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
     public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();

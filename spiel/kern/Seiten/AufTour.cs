@@ -131,6 +131,7 @@ public sealed class BergSeite : TourSeite
         new Angabe("text", Typ.Text, "höchstens vier Sätze"),
         new Angabe("zitate", Typ.Liste, "was die anderen sagen, je text und gesicht"),
         new Angabe("abstand", Typ.Liste, "wie weit sie im Lawinenhang vor ihnen auseinander gehen, je name und an (ja beim gewählten), leer ohne Hang"),
+        new Angabe("hinweise", Typ.Liste, "kurze Sätze zum Lesen: wer führt und was übernimmt, ob auf dem Grat eine Wechte zu sehen ist"),
         new Angabe("vorn", Typ.Liste, "wer an der nächsten Stelle vorsteigen kann, je name, an (ja beim gewählten), geht und nicht (warum nicht), leer ohne Wahl"),
         new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (wie lange dieser Schritt dauert, oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht"),
         new Angabe("leute", Typ.Liste, "die Seilschaft, je name, text, art und gesicht"),

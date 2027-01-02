@@ -85,6 +85,7 @@ public sealed class TeamSeite : WerteSeite
         new Angabe("leute", Typ.Liste, "je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), leitet und kann_leiten (ja oder nein, nur bei Expeditionen), werte (Liste aus name und wert) und gesicht"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja vor einem Abenteuer, dann gibt es keine weiteren Teams"),
         new Angabe("vorlage", Typ.Text, "Name der gewählten Vorlage"),
+        new Angabe("stufenwahl", Typ.Text, "Beschriftung des Knopfs, ob Random zur Route passt oder die Stufe fest nimmt"),
         new Angabe("kann_weiter", Typ.Wahrheit, "nein, solange einem Team Leute fehlen"),
         new Angabe("grund", Typ.Text, "warum es nicht weitergeht, sonst leer"))
     {
@@ -97,6 +98,7 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("zeile_aendern", "Ein Pfeil beim Ziel eines weiteren Teams (Antwort werte)", d => { W.TeamZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) W.TeamZielAendern(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Auswahl("vorlage_aendern", "Ein Pfeil bei der Vorlage (Antwort werte)", d => { W.VorlageAendern(Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern[1]);
+        Auswahl("stufe_fest", "Stufe beim Würfeln: passend zur Route oder fest (Antwort werte)", _ => { W.StufeUmschalten(); return null; });
         Auswahl("aus_vorlage", "Die gewählte Vorlage kommt ins Team (Antwort werte)", _ => { W.AusVorlage(); return null; });
         Auswahl("gewuerfelt", "Random, jemand Gewürfeltes kommt ins Team (Antwort werte)", _ => { W.GewuerfeltDazu(); return null; });
         Auswahl("neu", "Create new (Antwort zeige)", _ => { W.NeuBeginnen(); return Seitennamen.Heimat; });
@@ -172,7 +174,8 @@ public sealed class TalentSeite : NeuSeite
     public TalentSeite(Spielkern kern) : base(kern, Seitennamen.Talent, "New climber, Schritt 3, Talent und Können (P186)", Seitennamen.Aussehen, Seitennamen.Charakter, w => w.TalentWuerfeln(),
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("faehigkeiten", Typ.Liste, "die zehn Fähigkeiten, je id, name, wert (text, so wie ihn das Alter zulässt), mehr und weniger (ja, wenn der Knopf geht)"),
-        new Angabe("uebrig", Typ.Text, "fertiger Text, wie viele Punkte noch frei sind"))
+        new Angabe("uebrig", Typ.Text, "fertiger Text, wie viele Punkte noch frei sind"),
+        new Angabe("hinweis", Typ.Text, "warum Talentstufen fehlen, sonst leer"))
     {
         MitZeilen((w, z, r) => w.TalentAendern(z, r));
         Auswahl("faehigkeit_aendern", "Plus oder Minus an einer Fähigkeit (Antwort werte)", d => { W.FaehigkeitAendern(Text(d, "id"), Zahl(d, "richtung")); return null; },

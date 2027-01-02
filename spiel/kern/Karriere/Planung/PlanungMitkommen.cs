@@ -166,11 +166,11 @@ public sealed partial class Planungsthema
         bool braucht = K.Geld.Konto(wer) < 0 || K.Geld.Haushalt(wer).Kreditrest > 0 || k.Plaene.Any(p => p.Gewicht >= Zielgewicht.Gross) || k.Traum is not null && Braucht(wer, ziel, Art(b), 6, von, 30) > K.Geld.Konto(wer); double lohn = Math.Max(K.Geld.Lohn(wer), 1), monate = Math.Max(.25, (Tag(bis) - Tag(von)) / 30.4); bool familie = K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0; return echt ? R.Preis(lohn, monate, lust, gefahr, w, braucht, familie) : R.Forderung(lohn, monate, lust, gefahr, w, braucht, familie);
     }
 
-    public bool NimmtEigenesTeam(int fahrtNr, int wer, bool wollenDasselbeAlsErste)
+    /// <summary>Was hätte der Leiter davon, wenn ein eigenes Team mitläuft (P235)? Ob er ja sagt, entscheidet das Thema Expeditionen.</summary>
+    public Mitlaufnutzen WasBringtEigenesTeam(int fahrtNr, int fragt, IReadOnlyList<int> leute)
     {
-        if (K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant } f || Startregeln.Staatskader(Wer(f.Leiter).Land, K.Heute.Year) || Tag(f.Abreise) - HeuteNr < 180) return false; var w = Wesen(f.Leiter); if (wollenDasselbeAlsErste && (R.Hat(w, "wetteifernd") || R.Hat(w, "egoistisch"))) return false; if (wollenDasselbeAlsErste) return false;
-        // Er muss etwas davon haben: Geld, jemanden für die schwerste Stelle, oder er mag ihn
-        var r = Route(f.Ziel, f.Route) ?? LeichtesteRoute(f.Ziel); bool fehltGeld = !Geld(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1, false).Ja, fehltKoennen = r is not null && f.Leute.Max(x => Luft(Kraefte(x), r.Route)) < 0 && Luft(Kraefte(wer), r.Route) >= 0; return f.Leute.Count < 12 && (fehltGeld || fehltKoennen || K.Beziehungen.Sympathie(f.Leiter, wer) >= R.EigenesTeamSympathie);
+        if (K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant } f) return new(false, false, false); var r = Route(f.Ziel, f.Route) ?? LeichtesteRoute(f.Ziel); var da = leute.Where(K.Bestand.Lebt).ToArray(); long eigen = _kopf.TryGetValue(f.Leiter, out var ko) && ko.Plaene.FirstOrDefault(p => p.Fahrt == fahrtNr) is { } p0 ? p0.Nr : 0;          // was er für diese Fahrt schon zurückgelegt hat, zählt nicht doppelt
+        return new(!Geld(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1, false, eigen).Ja, r is not null && da.Length > 0 && f.Leute.Max(x => Luft(Kraefte(x), r.Route)) < 0 && da.Max(x => Luft(Kraefte(x), r.Route)) >= 0, K.Beziehungen.Kennt(f.Leiter, fragt) && K.Beziehungen.Sympathie(f.Leiter, fragt) >= R.EigenesTeamSympathie);          // wen er nicht kennt, den kann er nicht mögen, auch wenn Fremde bei 50 anfangen
     }
 
     public IReadOnlyList<Mitkommer> WerKaemeMit(int wer, string ziel, string route, DateOnly von, DateOnly bis) => !K.Bestand.Lebt(wer) || R.Finde(ziel) is not { } b ? Array.Empty<Mitkommer>() : K.Beziehungen.Bekannte(wer).Select(x => WasSagtEr(x, wer, ziel, route, von, bis, Art(b), Soll(b), true)).OrderByDescending(m => m.Ja).ThenByDescending(m => K.Beziehungen.Sympathie(m.Wer, wer)).ThenBy(m => m.Wer).ToArray();

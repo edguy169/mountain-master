@@ -57,10 +57,19 @@ public sealed partial class Spielwerte
         return new(T(b.Grund == Tagesgrund.KeinerKann ? "seite.grund_titel_fest" : "seite.grund_titel_nichts"), k.ToArray()) { Grund = Grundtext(b) };
     }
 
+    /// <summary>Was mit dem anderen Team auf derselben Genehmigung ausgemacht und noch offen ist (P235).</summary>
+    private Ding? Ausgemacht(Expedition x)
+    {
+        if (x.Mitlauf is not { } m || x.Leiter != _t.Ich || x.ZiehtAb || x.Angriff is not null || x.MussWarten is not (not Wortgrund.Keiner and var warum)) { _t.Wortbruch = null; return null; }
+        string was = warum == Wortgrund.Hilfe ? T("seite.wort_hilfe", ("lager", Math.Min(m.Was.HilfeBis, x.Letztes))) : T(m.IstTeam ? "seite.wort_vorrang" : "seite.wort_vorrang_wir"); if (_t.Wortbruch is not { } leute) return new(T("seite.wort_titel", ("name", Rufname(m.Andere)))) { Grund = was };
+        return new(T("seite.wort_frage"), (T("seite.wort_los"), () => { Schicke(x, leute); _t.Wortbruch = null; return Seitennamen.Expedition; }), (T("seite.wort_warten"), () => { _t.Wortbruch = null; return Seitennamen.Expedition; })) { Grund = was };
+    }
+
     /// <summary>Der Spieler schickt sie los. Geht keiner oder bleibt einer zurück, steht am Abend, warum (RED Prototyp 17).</summary>
     private void Schicke(Expedition x, int[] leute)
     {
-        var warum = Warumsatz(x, leute); bool los = x.SchickeZumGipfel(leute); if (los && leute.All(n => x.Angriff?.Leute.Contains(n) == true)) return; if (warum.Length > 0 || leute.Length == 0) _t.Abend.Insert(0, Fmt.Fest(() => T(los ? "seite.keiner_bleibt" : "seite.keiner_geht", ("gruende", los ? Warumsatz(x, leute.Where(n => x.Angriff?.Leute.Contains(n) != true).ToArray()) : Warumsatz(x, leute.Length > 0 ? leute : null)))));
+        if (x.MussWarten != Wortgrund.Keiner && _t.Wortbruch is null) { _t.Wortbruch = leute; return; }
+        leute = leute.Where(n => x.Erreicht(_t.Ich, n)).ToArray(); var warum = Warumsatz(x, leute); bool los = x.SchickeZumGipfel(leute); if (los && leute.All(n => x.Angriff?.Leute.Contains(n) == true)) return; if (warum.Length > 0 || leute.Length == 0) _t.Abend.Insert(0, Fmt.Fest(() => T(los ? "seite.keiner_bleibt" : "seite.keiner_geht", ("gruende", los ? Warumsatz(x, leute.Where(n => x.Angriff?.Leute.Contains(n) != true).ToArray()) : Warumsatz(x, leute.Length > 0 ? leute : null)))));
     }
     /// <summary>Wer warum nicht geht, in einem Satzteil. Leer, wenn es keinen Grund gibt. Ohne Namen sind alle außer dem Leiter gemeint.</summary>
     private string Warumsatz(Expedition x, IEnumerable<int>? wer = null) => string.Join("; ", x.WarumKeiner(wer).Select(g => T("szene.wer_was", ("wer", Aufgezaehlt(g.Wer.Select(x.Von).ToArray())), ("was", T(g.Warum == Keinergrund.OhneFlasche && x.Plan.Flaschen ? "seite.keiner_unmoeglich" : "seite.keiner_" + Klein(g.Warum.ToString()))))));

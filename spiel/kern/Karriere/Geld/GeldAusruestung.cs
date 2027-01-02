@@ -291,6 +291,8 @@ public sealed partial class Geldthema
 
     public bool HatBild(int wer, string ziel, string seite) => _geld[wer].Bilder.Contains(ziel + "|" + seite);
     public bool HatBuch(int wer, string ziel) => _geld[wer].Bilder.Contains(ziel + "|");
+    public (int Bild, int Buch, int Tage) Bildpreise => (Bild.Preis, Bild.Buchpreis, Bild.Tage);
+    public bool BildUnterwegs(int wer, string ziel, string seite) => K.Vormerkliste.Fuer(wer).Any(v => v.Art == "geld/post" && v.Angabe == ziel + "|" + seite);
 
     /// <summary>ANNAHME: Ein Bild kostet 10 M, das Konzept nennt keinen Preis.</summary>
     public bool BestelleBild(int wer, string ziel, string seite) => GibtBild(ziel, seite) && !HatBild(wer, ziel, seite) && Bestelle(wer, Bild.Preis, ziel + "|" + seite);

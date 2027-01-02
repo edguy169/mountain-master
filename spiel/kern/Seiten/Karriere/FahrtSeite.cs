@@ -26,18 +26,20 @@ public sealed class FahrtSeite : Blattseite
             new(T("karriere_fahrt.wann"), Von(f.Abreise, f.Rueckkehr)) { Id = "ab", Pfeile = nurLeiter.Length > 0 ? null : r => Verschiebe(f, f.Abreise.AddDays(7 * Math.Sign(r))) },
             new(T("karriere_fahrt.am_berg"), Von(f.BergAb, f.BergBis)), new(T("karriere_fahrt.leiter"), leite ? T("karriere_fahrt.du") : NameVon(f.Leiter)),
         };
-        if (K.Expeditionen.Firmenfahrt(f.Nr)) z.Add(new(T("karriere_fahrt.firma"), T("karriere_fahrt.firma_satz"))); if (K.Zeit.Reisewege(f) is { } weg) z.Add(new(T(offen ? "karriere_tour.anreise" : "karriere_anreise.zurueck"), Reisewort(weg), "", Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr))); z.Add(Erlaubnis(f, offen, leite)); z.Add(Ausruestungszeile(ich, f.Ziel, f.Route, f.Art));
+        var aufstellung = K.Expeditionen.Von(f.Nr); if (offen && Wertzeile(K.Ruhm.WasWaereEsWert(ich, new Tourfrage(f.Ziel, linie is null ? f.Route : linie.GleichWie, f.BergAb.AddDays((f.BergBis.DayNumber - f.BergAb.DayNumber) / 2), f.Leute.Count, f.Art == Fahrtart.Expedition, aufstellung?.HochtraegerZahl ?? 0, aufstellung?.Flaschen > 0, f.Stil, linie is { GleichWie.Length: 0 }, linie?.Weitere, linie?.Gerade ?? false, linie?.Fels ?? 0, linie?.Eis ?? 0, linie?.Hoehenmeter ?? 0))) is { } wz) z.Insert(1, wz);
+        if (K.Expeditionen.Firmenfahrt(f.Nr)) z.Add(new(T("karriere_fahrt.firma"), T("karriere_fahrt.firma_satz"))); if (K.Zeit.Reisewege(f) is { } weg) z.Add(new(T(offen ? "karriere_tour.anreise" : "karriere_anreise.zurueck"), Reisewort(weg), "", Zu("anreise", T(weg.Gebucht ? "karriere_zuhause.ansehen" : "karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr))); z.Add(Erlaubnis(f, offen, leite)); z.Add(Ausruestungszeile(ich, f.Ziel, f.Route, f.Art));
         if (offen && K.Beziehungen.Partner is { } zuhause && !f.Leute.Contains(zuhause.Nummer) && K.Beziehungen.WasSagtDieFamilie(ich, f.Ziel, f.Abreise, f.Rueckkehr) is not Familienantwort.KeinPartner and var sagt) z.Add(new(K.Bestand[zuhause.Nummer].Kletterer.Vorname, T("karriere_familie.sagt_" + sagt.ToString().ToLowerInvariant()), sagt == Familienantwort.Einverstanden ? "ok" : "achtung"));
         string art = A.Absagen == f.Nr ? "karriere_fahrt.wirklich" : "karriere_fahrt.absagen"; var knoepfe = new List<Knopf> { new("absagen", T(art), () => { if (A.Absagen != f.Nr) { A.Absagen = f.Nr; return null; } A.Absagen = 0; VorhabenSeite.SageAb(K, f); return Karriereseitennamen.Vorhaben; }, offen ? "" : T("karriere_fahrt.schon_los")) }; if (leite && offen && f.Art == Fahrtart.Expedition) knoepfe.Add(new("jahr", T("karriere_fahrt.jahr_spaeter"), () => { Verschiebe(f, f.Abreise.AddYears(1), true); return null; }, K.Planung.GehtEinJahrSpaeter(f.Nr) ? "" : T("karriere_fahrt.jahr_geht_nicht"))); if (A.Absagen == f.Nr) knoepfe.Add(new("bleibt", T("karriere_fahrt.doch_nicht"), () => { A.Absagen = 0; return null; }));
         yield return new Block("fahrt", T("karriere_tour.plan"), "links", false, z, knoepfe.ToArray()) { Text = A.Meldung.Length > 0 ? new[] { A.Meldung } : Array.Empty<string>() };
         if (Aufstellung(f, nurLeiter) is { } plan) yield return plan;
         var fristen = K.Expeditionen.Fristen(f.Nr); if (fristen.Count > 0) yield return new Block("fristen", T("karriere_fahrt.fristen"), "rechts", true, fristen.Select(x => new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), x.Erledigt ? T("karriere_fahrt.erledigt") : F.Tag(x.Bis), x.Erledigt ? "ok" : x.Bis <= K.Heute.AddDays(14) ? "achtung" : "")).ToArray());
         else yield return new Block("bild", "", "rechts", true, Array.Empty<Blattzeile>()) { Foto = Foto(f.Ziel, f.Route, linie) };
-        yield return Wer(f, nurLeiter); yield return Kosten(f, ich);
+        if (Mitlauf(f) is { } ml) yield return ml; yield return Wer(f, nurLeiter); yield return Kosten(f, ich);
     }
 
     private void NimmRoute(Fahrt f, string route, Planlinie? linie)
     {
+        if (!K.Expeditionen.RouteErlaubt(f.Nr, linie?.GleichWie ?? route) || linie is { GleichWie.Length: 0 } && !K.Expeditionen.RouteErlaubt(f.Nr, "-")) { A.Meldung = T("karriere_expeditionen.mitlauf_geht_nicht_route"); return; }
         K.Verteiler.Schritt(() => { string neu = linie is null ? route : linie.GleichWie; if (neu != f.Route) K.Fahrten.SetzeZiel(f, f.Ziel, neu); }); if (K.Seiten is Seitenthema th) { if (linie is { GleichWie.Length: 0 }) th.Linien[f.Nr] = linie; else th.Linien.Remove(f.Nr); } A.Meldung = "";
     }
     private void Verschiebe(Fahrt f, DateOnly tag, bool umEinJahr = false)
@@ -46,6 +48,13 @@ public sealed class FahrtSeite : Blattseite
         // Was das die Genehmigung kostet, steht vorher da. Erst beim zweiten Mal wird verschoben
         if (K.Expeditionen.WennVerschoben(f.Nr, tag) is { } u && A.Verschieben != (f.Nr, tag)) { A.Verschieben = (f.Nr, tag); A.Meldung = T(u.Geht ? "karriere_fahrt.umbuchen" : "karriere_fahrt.verfaellt", ("m", F.Zahl(u.Kosten))); return; }
         A.Verschieben = default; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => { if (umEinJahr) K.Planung.VerschiebeUmEinJahr(f.Nr); else nein = K.Fahrten.Verschiebe(f, tag); }); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
+    }
+
+    /// <summary>Was mit einer großen Expedition oder einem eigenen Team auf derselben Genehmigung ausgemacht ist (P235).</summary>
+    private Block? Mitlauf(Fahrt f)
+    {
+        var x = K.Expeditionen; bool sie = false; int team = f.Nr; if (x.Mitlauf(f.Nr) is not { } m) { team = x.TeamBei(f.Nr); if (team == 0 || x.Mitlauf(team) is not { } n) return null; (m, sie) = (n, true); } if (K.Fahrten.Finde(sie ? team : m.Dach) is not { } andere || K.Fahrten.Finde(team) is not { } t) return null;
+        return new Block("mitlauf", T(sie ? "karriere_fahrt.mitlauf_sie" : "karriere_fahrt.mitlauf", ("name", NameVon(andere.Leiter))), "rechts", false, Array.Empty<Blattzeile>()) { Text = x.Mitlaufzeilen(m.Dach, t.Leute.Count, m.Was, sie).ToArray() };
     }
 
     private Blattzeile Erlaubnis(Fahrt f, bool offen, bool leite)
@@ -62,7 +71,14 @@ public sealed class FahrtSeite : Blattseite
             new(T("karriere_tour.wie"), T("karriere_fahrt.art_" + p.Art.ToString().ToLowerInvariant())) { Id = "art", Pfeile = nurLeiter.Length > 0 || gehen.Length < 2 ? null : r => { if (K.Expeditionen.Stelle(gehen[Schritt(Math.Max(0, Array.IndexOf(gehen, p.Art)), r, gehen.Length)], f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { } neu) Setze(neu); } },
             new(T("karriere_fahrt.kletterer"), T("karriere_fahrt.von_noetig", ("zahl", f.Leute.Count), ("braucht", p.Gebraucht)), f.Leute.Count < p.Gebraucht ? "achtung" : ""),
         };
-        if (p.HochtraegerZahl > 0) z.Add(new(T("karriere_fahrt.hochtraeger"), F.Zahl(p.HochtraegerZahl))); if (p.Flaschen > 0) z.Add(new(T("karriere_fahrt.flaschen"), F.Zahl(p.Flaschen))); if (weg.Gehtage >= 1) z.Add(new(T("karriere_fahrt.anmarsch"), T("karriere_fahrt.anmarsch_wert", ("ort", weg.Basislager), ("tage", Tage((int)Math.Ceiling(weg.Gehtage) + weg.Ruhetage)))));
+        if (p.HochtraegerZahl > 0) z.Add(new(T("karriere_fahrt.hochtraeger"), F.Zahl(p.HochtraegerZahl))); if (p.Flaschen > 0) z.Add(new(T("karriere_fahrt.flaschen"), F.Zahl(p.Flaschen))); if (weg.Gehtage >= 1) z.Add(new(T("karriere_fahrt.anmarsch"), T("karriere_fahrt.anmarsch_wert", ("ort", Ort(weg.Basislager)), ("tage", Tage((int)Math.Ceiling(weg.Gehtage) + (K.Expeditionen.Anmarsch(f.Nr)?.Ruhetage ?? weg.Ruhetage))))));
+        if (K.Expeditionen.Anmarsch(f.Nr) is { } am)
+        {
+            void Neu(int? ruhe, int? tiere) { bool geht = false; K.Verteiler.Schritt(() => geht = K.Expeditionen.SetzeAnmarsch(f.Nr, ruhe, tiere)); A.Meldung = geht ? "" : T("karriere_fahrt.nicht_laenger"); }
+            z.Add(new(T("karriere_reise.ruhetage"), Tage(am.Ruhetage)) { Id = "ruhetage", Pfeile = nurLeiter.Length > 0 ? null : r => { if (am.Ruhetage + Math.Sign(r) >= 0) Neu(am.Ruhetage + Math.Sign(r), null); } });
+            if (am.Hoechstens > 0) z.Add(new(T("karriere_reise.tiere"), T("karriere_fahrt.tiere_wert", ("tiere", T("seite.tier_" + Leiten.Marschregeln.Kennung(am.Tier) + (am.Tiere == 1 ? "_eins" : ""), ("zahl", F.Zahl(am.Tiere)))), ("traeger", F.Zahl(am.Traeger)), ("m", M((int)Math.Round(am.AmTag))))) { Id = "tiere", Pfeile = nurLeiter.Length > 0 || K.Geld.IstBezahlt(f.Nr) ? null : r => Neu(null, Math.Max(0, am.Tiere + Math.Sign(r))) });
+        }
+        var quelle = K.Expeditionen.Wetterquelle(f.Nr); double wetter = K.Expeditionen.Wetterkosten(quelle, f.Abreise.Year); z.Add(new(T("seite.plan_bericht"), T("seite.plan_wetter_" + quelle.ToString().ToLowerInvariant()) + (wetter > 0 ? ", " + T("karriere_fahrt.am_tag", ("m", F.Zahl(wetter, 2))) : "")) { Id = "wetter", Pfeile = nurLeiter.Length > 0 || K.Geld.IstBezahlt(f.Nr) ? null : r => K.Verteiler.Schritt(() => K.Expeditionen.SetzeWetterquelle(f.Nr, (Welt.Wetterquelle)Schritt((int)quelle, r, 3))) });
         foreach (var g in K.Expeditionen.Eingelagertes(K.Spieler)) z.Add(new(T("karriere_fahrt.eingelagert"), T("karriere_fahrt.eingelagert_wert", ("kg", F.Zahl(g.Kg)), ("berg", Bergname(g.Bei)))));
         return new Block("aufstellung", T("karriere_fahrt.aufstellung"), "links", false, z, f.Leiter == K.Spieler ? new[] { Zu("leiten", T("karriere_leiten.titel"), Karriereseitennamen.Leiten) } : Array.Empty<Knopf>());
     }

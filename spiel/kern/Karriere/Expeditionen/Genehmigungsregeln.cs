@@ -11,7 +11,7 @@ internal enum Reisezeit : byte { Keine, Fruehjahr, Sommer, Herbst, Winter }
 /// <param name="Preis">M für diese Gruppe.</param>
 /// <param name="Wochen">So lange gilt sie ab dem ersten Tag des Anmarschs, 0 für eine ganze Saison.</param>
 /// <param name="Fuehrer">Nur mit einem Bergführer im Team.</param>
-internal sealed record Erlaubnisregel(string Land, Genehmigungsstand Stand, int VorlaufMonate, int Preis, Platzart Platz, bool Einladung, int Hoechstens, bool Gebiet, int Wochen = 0, bool Fuehrer = false);
+internal sealed record Erlaubnisregel(string Land, Genehmigungsstand Stand, int VorlaufMonate, int Preis, Platzart Platz, bool Einladung, int Hoechstens, bool Gebiet, int Wochen = 0, bool Fuehrer = false, bool FesteRoute = false);
 
 /// <summary>Wie versteckt ein Berg ist (P281, P282).</summary>
 internal enum Heimlichkeit : byte { Abgelegen, Bekannt, Grenze }
@@ -60,7 +60,7 @@ internal sealed partial class Expeditionsregeln
 
     private Erlaubnisregel VonHier(Berginfo b, string land, DateOnly tag, string herkunft, int leute, int hochtraeger)
     {
-        int jahr = tag.Year; bool eigen = herkunft == land; Erlaubnisregel So(Genehmigungsstand s, int monate = 0, int preis = 0, Platzart p = Platzart.Frei, bool einladung = false, int hoechstens = int.MaxValue, bool gebiet = false, int wochen = 0, bool fuehrer = false) => new(land, s, monate, preis, p, einladung, hoechstens, gebiet, wochen, fuehrer);
+        int jahr = tag.Year; bool eigen = herkunft == land; Erlaubnisregel So(Genehmigungsstand s, int monate = 0, int preis = 0, Platzart p = Platzart.Frei, bool einladung = false, int hoechstens = int.MaxValue, bool gebiet = false, int wochen = 0, bool fuehrer = false, bool route = false) => new(land, s, monate, preis, p, einladung, hoechstens, gebiet, wochen, fuehrer, route);
         foreach (var g in _gesperrt) if (jahr >= g.Von && jahr <= g.Bis && g.Ziele.Contains(b.Id) && (g.NurVon.Length == 0 || g.NurVon == land)) return So(Genehmigungsstand.Gesperrt);
         foreach (var z in _zu) if (jahr >= z.Ab && jahr <= z.Bis && (z.Land.Length == 0 || z.Land == land) && (z.Gebiete?.Contains(b.Gebiet) ?? true) && z.NichtGebiete?.Contains(b.Gebiet) != true && (z.Berge?.Contains(b.Name) ?? true) && z.Ausser?.Contains(b.Name) != true && Betrifft(z.Wer, eigen, herkunft, jahr)) return So(Genehmigungsstand.Gesperrt);
         // Einzelne Berge gehen vor der Regel des Landes. Wer sich am selben Tag anmelden kann, braucht dafür keinen Antrag, nur den Eintritt
@@ -68,7 +68,7 @@ internal sealed partial class Expeditionsregeln
         if (_zeilen.FirstOrDefault(z => z.Land == land && z.Von <= jahr && jahr <= z.Bis) is not { } r || r.Art == "keine" || !Betrifft(r.Wer, eigen, herkunft, jahr)) return So(Genehmigungsstand.Unnoetig); if (r.Art == "zu" && !(land == "China" && eigen) || b.Hoehe >= r.NurUnter) return So(Genehmigungsstand.Gesperrt); if (r.Art == "zu") return So(Genehmigungsstand.Unnoetig);
         // Die Sowjetunion schickt ihre eigenen Leute, für sie ist die Genehmigung Sache des Staates
         if (eigen && land == "Sowjetunion") return So(Genehmigungsstand.Unnoetig); if (r.Saison is { } s && !s.Contains(Kennung(Saison(tag)))) return So(Genehmigungsstand.Gesperrt);
-        return So(Genehmigungsstand.Noetig, r.Vorlauf, Preis(land, b, jahr, leute + hochtraeger / 4.0), r.Platz, r.Einladung, r.Hoechstens, r.Art == "gebiet", r.Wochen);
+        return So(Genehmigungsstand.Noetig, r.Vorlauf, Preis(land, b, jahr, leute + hochtraeger / 4.0), r.Platz, r.Einladung, r.Hoechstens, r.Art == "gebiet", r.Wochen, route: r.Art == "ein_berg_feste_route");
     }
     private bool Betrifft(string wer, bool eigen, string herkunft, int jahr) => wer switch { "auslaender" => !eigen, "westen" => !Ostblock(herkunft, jahr), _ => true };
 

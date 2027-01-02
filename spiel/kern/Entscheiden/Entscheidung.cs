@@ -55,6 +55,13 @@ public sealed class Entscheidung
         return Math.Min(R.Deckel, x * z.Familie);
     }
 
+    /// <summary>Wer in dieser Lage mehr wagt, sichert auch knapper, mit denselben Werten wie bei der Grenze (FIX-15 B, Fund 31). Waghalsige und Vorsichtige sind das immer.</summary>
+    public double Sicherungsmut(Wesen w, Zielgewicht ziel, bool neuland, bool mehrAlsHalb)
+    {
+        double x = 1; void Mal(Wesen e, bool gilt) { if (gilt && w.Hat(e)) x *= R.Grenze(e); }
+        Mal(Wesen.Ehrgeizig, ziel >= Zielgewicht.Gross); Mal(Wesen.Abenteuerlustig, neuland); Mal(Wesen.Stur, mehrAlsHalb); return x;
+    }
+
     /// <summary>So viele Punkte unter seiner Grenze muss etwas liegen, damit er sich wohlfühlt.</summary>
     public double Abstand(Person p) => p.Wesen.Hat(Wesen.Entschlossen) ? R.AbstandEntschlossen : p.Wesen.Hat(Wesen.Unentschlossen) ? R.AbstandUnentschlossen : R.AbstandNormal;
 

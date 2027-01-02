@@ -126,4 +126,104 @@ public static class LueckenATests
         Setze(s, "Beruf", Berufe.Lehrer); var l = k.Geld.Urlaub(ich, von, von.AddDays(20)); Ist.Wahr(l.SchuleWieder > von.AddDays(60), "drei Wochen weg, und er unterrichtet erst wieder nach den Sommerferien");
         Setze(s, "Beruf", Berufe.Lehre); Ist.Wahr(k.Geld.Urlaub(ich, von, von.AddDays(120)).LehrjahrWeg, "der Lehrling verliert das Jahr");
     }
+
+    [Pruefung]
+    public static void F11_fehlt_dem_Leiter_Geld_kann_er_auch_verschieben()
+    {
+        var k = Griffe.Welt(29); int ich = k.Spieler; var team = k.Freie(2); k.Allein(ich); k.Sauber(ich, 100); foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var f = k.Fahrt("OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI", 400, 40, Fahrtart.Expedition, ich, new[] { ich, team[0], team[1] });
+        var g = (Kern.Karriere.Geld.Geldthema)k.Geld; k.Verteiler.Schritt(() => Rufe(g, "GeldFehltIhm", new GeldFehlt(ich, f, 5_000)));
+        var q = k.Fragen.Offen.Last(x => x.Art == "geld/geld_fehlt"); var wahl = q.Angabe.Split('|')[0].Split(',').ToList(); Ist.Wahr(wahl.Contains("fahrt_jahr"), "verschieben steht zur Wahl: " + q.Angabe);
+        var vorher = f.Abreise; k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, wahl.IndexOf("fahrt_jahr"))); Ist.Wahr(k.Fahrten.Finde(f.Nr)!.Abreise > vorher.AddDays(300), "ein Jahr später");
+    }
+
+    [Pruefung]
+    public static void F12_die_Lesetage_kann_er_selbst_aussuchen()
+    {
+        var k = Griffe.Welt(30); int ich = k.Spieler; k.Allein(ich); var urlaub = k.Geld.Urlaubsrest(ich, k.Heute.Year);
+        foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var q = k.Fragen.Stelle("ruhm/lesung", TextRef.Von("karriere_ruhm.frage_lesung_buch"), new[] { TextRef.Von("a"), TextRef.Von("b"), TextRef.Von("c") }, 0, 2, k.Heute.AddDays(14), 0, 1, "lesung_halten,lesung_selbst,lesung_ausfallen|buch");
+        k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1)); Ist.Gleich(urlaub, k.Geld.Urlaubsrest(ich, k.Heute.Year), "kein Urlaubstag verplant");
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(t => t.Text.Schluessel == "karriere_ruhm.lesung_selbst_notiert"), "er weiß, dass er selbst einträgt");
+    }
+
+    [Pruefung]
+    public static void F8_mit_allen_Kindern_auf_einmal_und_der_Tag_laesst_sich_blaettern()
+    {
+        var k = Griffe.Welt(31); int ich = k.Spieler, sie = k.Passend(ich); k.Allein(ich, sie); k.Paar(ich, sie); int frau = k.Bestand[ich].Kletterer.Frau ? ich : sie; k.Kind(frau); k.Kind(frau);
+        // Acht Jahre weiter ist jedes Kind alt genug
+        foreach (var kind in Innen.Feld<System.Collections.IEnumerable>(k.Leute, "_kinder")) Innen.Setze(kind, "Geboren", k.Heute.AddYears(-9).DayNumber);
+        foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Familie); var k1 = s.Werte["bloecke"]!.ToJsonString(); Ist.Wahr(k1.Contains("kinderalle") && k1.Contains("kinderwann"), "ein Knopf für alle und der Tag zum Blättern");
+        bool Frei(DateOnly t) => !k.Geld.Arbeitet(ich, t) && !k.Kalender.Einzeln(t) && k.Fahrten.Frei(ich, t, t.AddDays(1));
+        var erster = Enumerable.Range(1, 29).Select(i => k.Heute.AddDays(i)).First(Frei);
+        s.Tu("zeile_aendern", new() { ["zeile"] = "kinderwann", ["richtung"] = 1 }); Druecke(s, "kinderalle");
+        var tage = Enumerable.Range(1, 90).Select(i => k.Heute.AddDays(i)).Where(t => k.Kalender.Am(t).Erste is { Was: "kind" } e && e.Angabe == "1,2").ToArray();
+        Ist.Gleich(1, tage.Length, "beide an einem Tag"); Ist.Wahr(tage[0] > erster, "nicht der erste freie Tag, sondern der geblätterte");
+    }
+
+    [Pruefung]
+    public static void F22_der_feste_Partner_wird_gefragt_und_sagt_ab()
+    {
+        var k = Griffe.Welt(32); int ich = k.Spieler, er = k.Passend(ich); k.Allein(ich, er); k.Beziehungen.LerntKennen(ich, er, Kennenlernort.Tour);
+        k.Beziehungen.Aendere(er, ich, 20, 20); bool ja = false; k.Verteiler.Schritt(() => ja = k.Planung.FragtSeilpartner(er));
+        Ist.Wahr(ja && k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_planung.seilpartner_ja"), "er sagt Ja");
+        k.Beziehungen.Aendere(er, ich, -100, -100); k.Verteiler.Schritt(() => ja = k.Planung.FragtSeilpartner(er));
+        Ist.Wahr(!ja && k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_planung.seilpartner_nein"), "er sagt Nein");
+        foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        k.Kalender.SetzeTag(k.Heute.AddDays(1), new Tagesplan(new Tat("seilpartner", er.ToString()))); k.Weiter(2);
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel.StartsWith("karriere_planung.seilpartner_fehlt_")), "er kommt nicht und das steht da");
+    }
+
+    [Pruefung]
+    public static void F23_ein_Monat_ein_Datum_und_was_anhaelt_waehlt_er()
+    {
+        var k = Griffe.Welt(33); foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Zuhause); var zeit = s.Werte["kopf"]!["zeit"]!;
+        Ist.Wahr((int)zeit["monat_tage"]! is >= 28 and <= 31 && (string)zeit["datum"]! != "", "ein Monat und bis Datum stehen oben");
+        var halte = s.Werte["halte"]!.AsArray(); Ist.Wahr(halte.Any(h => !(bool)h!["fest"]! && (string)h["name"]! != ""), "was man abschalten kann, hat einen Namen");
+        s.Tu("halt_setzen", new() { ["grund"] = "verletzungverheilt", ["an"] = false }); Ist.Wahr(!k.Kalender.HaeltBei(Anhaltegrund.VerletzungVerheilt), "abgeschaltet");
+        k.Verteiler.Schritt(() => k.Halte(Anhaltegrund.VerletzungVerheilt, k.Spieler)); Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_zuhause.halt_verletzungverheilt"), "er erfährt es trotzdem");
+        var von = k.Heute; s.Tu("weiter_bis", new() { ["datum"] = von.AddDays(3).ToString("yyyy-MM-dd") }); Ist.Wahr(k.Heute > von && k.Heute <= von.AddDays(3), "bis zum Datum");
+    }
+
+    [Pruefung]
+    public static void F26_einzelne_Urlaubstage_klickt_er_im_Kalender_an()
+    {
+        var k = Griffe.Welt(34); int ich = k.Spieler; foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort); k.Verteiler.Schritt(() => ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "OFFICE_ADMIN", 9000));
+        var tag = Enumerable.Range(1, 30).Select(i => k.Heute.AddDays(i)).First(t => k.Geld.Arbeitet(ich, t)); int rest = k.Geld.Urlaubsrest(ich, tag.Year);
+        Ist.Wahr(rest > 0, $"er hat Urlaub {rest} {k.Geld.Beruf(ich)} {tag} {k.Heute}");
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Kalender); var datum = tag.ToString("yyyy-MM-dd");
+        s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(!k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest - 1, "ein Tag frei");
+        s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest, "und wieder zurück");
+    }
+
+    [Pruefung]
+    public static void F28_ins_Krankenhaus_oder_daheim_waehlt_er()
+    {
+        var k = Griffe.Welt(35); int ich = k.Spieler; foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        k.Verteiler.Schritt(() => k.Leute.Erkrankt(ich, Zustandsart.Beinbruch, Stufe.Schwer));
+        var q = k.Fragen.Offen.FirstOrDefault(f => f.Art == "leute/krankenhaus"); Ist.Wahr(q is not null && q.Antworten.Count == 2, "er wird gefragt");
+        int vorher = int.Parse(q!.Antworten[0].Werte["prozent"]), daheim = int.Parse(q.Antworten[1].Werte["prozent"]); Ist.Wahr(daheim > vorher, "daheim bleibt eher etwas zurück");
+        k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1));
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_leute.bleibt_daheim"), "er bleibt daheim");
+        var geladen = Karrierewelt.Laden(k.Kern, System.Text.Json.Nodes.JsonNode.Parse(k.Speichern().ToJsonString())!.AsObject()); Ist.Wahr(geladen.Speichern().ToJsonString() == k.Speichern().ToJsonString(), "der Spielstand behält es");
+    }
+
+    [Pruefung]
+    public static void F30_auf_der_Tourseite_kauft_er_Bild_und_Fuehrer_mit_Preis_und_Ankunft()
+    {
+        var k = Griffe.Welt(30); int ich = k.Spieler; k.Allein(ich); k.Sauber(ich, 1_000); var s = Auf(k, Karriereseitennamen.Tour);
+        Druecke(s, "vorschlag0");
+        var preis = k.Geld.Bildpreise; var kaufbar = Zeilen(s, "bilder").Where(z => z["knoepfe"]!.AsArray().Count > 0).ToArray(); Ist.Wahr(kaufbar.Length > 0, "es gibt etwas zu kaufen");
+        var b = kaufbar[0]["knoepfe"]![0]!; string id = (string)b["id"]!;
+        Ist.Wahr(((string)b["text"]!).Contains((id == "fuehrer" ? preis.Buch : preis.Bild).ToString()), "mit Preis");
+        Ist.Wahr(((string)Bloecke(s).First(x => (string)x["id"]! == "bilder")["titel"]!).Contains(preis.Tage.ToString()), "und wann es da ist");
+        int konto = k.Geld.Konto(ich); Druecke(s, id);
+        Ist.Wahr(k.Geld.Konto(ich) < konto, "bezahlt");
+        var danach = Zeilen(s, "bilder").First(z => (string?)z["id"] == id); Ist.Gleich(0, danach["knoepfe"]!.AsArray().Count, "nicht zweimal"); string unterwegs = (string)danach["wert"]!;
+        for (int i = 0; i <= preis.Tage; i++) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
+        s.Oeffne(Karriereseitennamen.Tour); var spaeter = (string)Zeilen(s, "bilder").First(z => (string?)z["id"] == id)["wert"]!;
+        Ist.Wahr(spaeter.Length > 0 && spaeter != unterwegs, "die Post hat es gebracht");
+    }
 }

@@ -1,4 +1,14 @@
 {
+  "karriere_tour.bilder": "Bilder und Führer, Post in {tage} Tagen",
+  "karriere_tour.bild_kaufen": "Kaufen, {m}",
+  "karriere_tour.bild_hast": "hast du",
+  "karriere_tour.bild_post": "mit der Post unterwegs",
+  "karriere_tour.fuehrerbuch": "Führer",
+  "karriere_tour.bild_deine": "(deine Seite)",
+  "karriere_tour.bild_west": "Bild West",
+  "karriere_tour.bild_sued": "Bild Süd",
+  "karriere_tour.bild_ost": "Bild Ost",
+  "karriere_tour.bild_nord": "Bild Nord",
   "karriere_tour.wohin": "Wohin?",
   "karriere_tour.berg_route": "{berg}, {route}",
   "karriere_tour.route_offen": "Noch keine Route",
@@ -78,5 +88,11 @@
   "karriere_tour.sagt_nein": "Würde Nein sagen.",
   "karriere_tour.niemand": "Es gibt niemanden, den du fragen könntest.",
   "karriere_tour.geht_nicht": "In dieser Zeit geht das nicht.",
-  "karriere_tour.wohin_mit": "Wohin mit {name}?"
+  "karriere_tour.wohin_mit": "Wohin mit {name}?",
+ "karriere_tour.wert": "Wert",
+ "karriere_tour.wert_etwa": "etwa {ansehen} in der Szene, {ruhm} in der Öffentlichkeit",
+ "karriere_tour.wert_schon": "Die hast du schon gemacht.",
+ "karriere_tour.wand_offen": "Gerade durch diese Wand ist noch niemand geklettert.",
+ "karriere_tour.wert_szene": "etwa {ansehen} in der Szene",
+ "karriere_tour.mit": "Mit {namen}."
 }

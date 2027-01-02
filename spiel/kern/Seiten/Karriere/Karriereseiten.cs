@@ -38,6 +38,7 @@ public abstract class Karriereseite : WerteSeite
         Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => Karriereseitennamen.MenueVon(K).Contains(Text(d, "id")) ? Text(d, "id") : null, new Angabe("id", Typ.Text, "Name der Seite"));
         Entscheidung("weiter", "1 day oder 1 week (Antwort werte, nach dem Tod zeige mit dem Rückblick)", d => Vor(Math.Clamp(Zahl(d, "tage"), 1, 366)), new Angabe("tage", Typ.Zahl, "so viele Tage"));
         Entscheidung("bis_etwas_passiert", "Until something happens (Antwort werte, nach dem Tod zeige mit dem Rückblick)", _ => Vor(366));
+        Entscheidung("weiter_bis", "To a date, bis zum Morgen dieses Tages (Antwort werte, nach dem Tod zeige mit dem Rückblick)", d => DateOnly.TryParseExact(Text(d, "datum"), "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out var tag) && tag.DayNumber - K.Heute.DayNumber is > 0 and <= 366 and var n ? Vor(n) : null, new Angabe("datum", Typ.Text, "Jahr-Monat-Tag"));
         Auswahl("fragen", "Das Zeichen mit der Zahl, alles noch einmal ansehen, was offen ist (Antwort zeige)", _ => K.Fragen.Offen.Count > 0 ? Karriereseitennamen.Frage : null);
         Auswahl("person", "Jemanden anklicken, von jeder Seite aus (Antwort zeige mit seinem Profil)", d => { _ablauf.Zeige(Text(d, "id")); return Karriereseitennamen.Leute; }, new Angabe("id", Typ.Text, "Nummer, bei Toten von vor 1963 der Name"));
         Auswahl("ich", "Das eigene Bild unten links (Antwort zeige mit dem eigenen Profil)", _ => { _ablauf.Zeige(K.Spieler.ToString(System.Globalization.CultureInfo.InvariantCulture)); return Karriereseitennamen.Leute; });
@@ -46,12 +47,13 @@ public abstract class Karriereseite : WerteSeite
 
     /// <summary>Tot oder aufgehört. Dann vergeht keine Zeit mehr, bis jemand anderes weiterspielt.</summary>
     protected bool Vorbei => !K.SpielerLebt || K.Ruhm.Stand(K.Spieler) == Karrierestand.Rente;
+    private static string Iso(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
     private string? Vor(int tage) { if (Vorbei) return Karriereseitennamen.Ende; string? hin = Zeitlauf.Weiter(this, _ablauf, K, tage); return Vorbei ? Karriereseitennamen.Ende : hin; }
     /// <summary>Welcher Punkt im Menü leuchtet.</summary>
     protected virtual string Menuepunkt => Name;
 
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
-        "zeit (fertige Texte für die Knöpfe tag, woche und bis, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
+        "zeit (fertige Texte für die Knöpfe tag, woche, monat, datum und bis, monat_tage, ab und hoechstens für das Datumsfeld, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
     private Karrierewelt? _welt;
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler: Was man vorher gesucht und aufgeschlagen hatte, gilt nicht mehr.</summary>
@@ -74,7 +76,7 @@ public abstract class Karriereseite : WerteSeite
         return new JsonObject
         {
             ["datum"] = F.Tag(K.Heute), ["ort"] = ich is null ? "" : Wo(ich), ["geld"] = ich is { Lebt: true } ? T("karriere_zuhause.geld", ("m", F.Zahl(K.Geld.Konto(ich.Nummer)))) : "",
-            ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["frei"] = !Vorbei && K.SpielerAmBerg is null },
+            ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["monat"] = T("karriere_zuhause.ein_monat"), ["monat_tage"] = K.Heute.AddMonths(1).DayNumber - K.Heute.DayNumber, ["datum"] = T("karriere_zuhause.bis_datum"), ["ab"] = Iso(K.Heute.AddDays(1)), ["hoechstens"] = Iso(K.Heute.AddDays(366)), ["frei"] = !Vorbei && K.SpielerAmBerg is null },
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),

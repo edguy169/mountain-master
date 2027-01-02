@@ -1,6 +1,6 @@
 namespace MountainMaster.Kern.Karriere;
 
-public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung }
+public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung, Wetter }
 public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck, Erbe }
 /// <summary>Woher Geld für eine Fahrt kommt (P142 bis P157).</summary>
 public enum Geberart : byte { Firma, Stiftung, Foerderer, Verein, Staat, Verlag, Sender }
@@ -60,6 +60,9 @@ public sealed record Ausruestungsstueck(string Teil, string Modell, Bewegung.Ger
 
 /// <summary>Was jemand antwortet, den man nach einem Bild fragt (P223).</summary>
 public enum Bildantwort : byte { Ja, HatKeins, MagNicht, HatSelbstEtwasVor }
+
+/// <summary>Wer die Reise eines Teilnehmers zahlt.</summary>
+public enum Reisezahler : byte { Selbst, Expedition, Firma, Staat }
 
 /// <summary>Wer mitfährt, zahlt eine von fünf Arten (P149).</summary>
 public enum Beitragsart : byte
@@ -187,6 +190,12 @@ public interface IGeld
     bool IstBezahlt(int fahrtNr) => false;
     /// <summary>Muss er seine Reise nicht selbst zahlen, weil er eingeladen ist oder bezahlt wird (P149)?</summary>
     bool ReiseFrei(int fahrtNr, int wer) => false;
+    /// <summary>Wer die Reise zahlt, entscheidet, womit gefahren wird (WM-LÜCKEN B).</summary>
+    Reisezahler WerZahltReise(int fahrtNr, int wer) => ReiseFrei(fahrtNr, wer) ? Reisezahler.Expedition : Reisezahler.Selbst;
+    /// <summary>Was die Kasse einer schon bezahlten Fahrt für Reisen und Fracht ausgegeben hat, sonst 0.</summary>
+    int AusDerKasse(int fahrtNr) => 0;
+    /// <summary>Der Leiter hat anders gebucht, als die Kasse schon bezahlt hat. Mehr kommt aus dem Topf und dann von ihm, weniger geht an die zurück, die eingezahlt haben.</summary>
+    void KasseBuchtUm(int fahrtNr, int mehr) { }
     /// <summary>Lebenskosten eines Landes gegenüber Deutschland (P160).</summary>
     double Lebenskosten(string land, int jahr) => 1;
     /// <summary>Was Material, Träger, Essen, Fracht und Genehmigung für diese Gruppe zusammen kosten.</summary>
@@ -363,6 +372,10 @@ public interface IGeld
     /// <summary>Das Bild oder Buch kommt nach einer Woche mit der Post und meldet sich mit <see cref="PostVomBerg"/>.</summary>
     bool BestelleBild(int wer, string ziel, string seite) => false;
     bool BestelleBuch(int wer, string ziel) => false;
+    /// <summary>Was ein Bild und ein Führer kosten und wie lange die Post braucht (P223).</summary>
+    (int Bild, int Buch, int Tage) Bildpreise => default;
+    /// <summary>Schon bestellt und noch nicht da. Beim Führer ist die Seite leer.</summary>
+    bool BildUnterwegs(int wer, string ziel, string seite) => false;
     /// <summary>Schreibt jemandem und bittet um ein Bild. Sagt er ja, kommt es nach einer Woche.</summary>
     Bildantwort BitteUmBild(int wer, int gefragt, string ziel, string seite) => Bildantwort.HatKeins;
     /// <summary>Auf dieser Fahrt zahlt er so und nicht wie üblich geteilt (P149). Beim Pro ist <paramref name="betrag"/> sein Lohn, beim Gast, was er höchstens dazugibt.</summary>
@@ -418,6 +431,9 @@ public interface IGeld
     void Bekomme(int wer, int betrag, Einnahme woher);
     /// <summary>Nimmt Urlaub oder kündigt, so wie es <see cref="Urlaub"/> gesagt hat. Gibt nein, wenn es nicht geht.</summary>
     bool NimmFrei(int wer, DateOnly von, DateOnly bis);
+    /// <summary>Hat er sich genau diesen einen Tag freigenommen (P79)? Dann kann er ihn auch zurückgeben.</summary>
+    bool FreierTag(int wer, DateOnly tag) => false;
+    void DochArbeiten(int wer, DateOnly tag) { }
 }
 
 // Was Thema 6 meldet

@@ -155,6 +155,8 @@
  "karriere_geld.antwort_bank_fragen": "Die Bank fragen",
  "karriere_geld.antwort_noch_warten": "Es anders auftreiben",
  "karriere_geld.antwort_fahrt_absagen": "Absagen",
+  "karriere_geld.antwort_fahrt_kleiner": "Kleiner gehen",
+  "karriere_geld.antwort_fahrt_jahr": "Um ein Jahr verschieben",
   "karriere_geld.antwort_haus_beleihen": "Das Haus beleihen",
  "karriere_geld.frage_bank": "Die Bank leiht dir {betrag} M. Du zahlst {jahre} {jahre?Jahr|Jahre} lang {rate} M im Monat zurück.",
  "karriere_geld.antwort_unterschreiben": "Unterschreiben",
@@ -234,5 +236,6 @@
  "karriere_geld.er_versicherung_krieg": "Im Kriegsgebiet zahlt die Versicherung nicht. Die Rettung kostet dich {betrag} M.",
  "karriere_geld.er_bank_nein_garnichts": "Bei deinem Lohn leiht dir die Bank nichts.",
  "karriere_geld.angebot_foerderer_leben": "{name} will dich fördern. {fixum} M im Jahr für dich, für Expeditionen gibt es nichts extra. Eine Gegenleistung will er nicht. Nimmst du an?",
- "karriere_geld.angebot_foerderer_berge": "{name} will dich fördern. {beitrag} M im Jahr für Expeditionen, für dich selbst nichts. Eine Gegenleistung will er nicht. Nimmst du an?"
+ "karriere_geld.angebot_foerderer_berge": "{name} will dich fördern. {beitrag} M im Jahr für Expeditionen, für dich selbst nichts. Eine Gegenleistung will er nicht. Nimmst du an?",
+ "karriere_geld.buchung_wetter": "Wetterbericht"
 }

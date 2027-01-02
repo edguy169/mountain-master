@@ -155,6 +155,8 @@
  "karriere_geld.antwort_bank_fragen": "Ask the bank",
  "karriere_geld.antwort_noch_warten": "Get it some other way",
  "karriere_geld.antwort_fahrt_absagen": "Call it off",
+  "karriere_geld.antwort_fahrt_kleiner": "Go smaller",
+  "karriere_geld.antwort_fahrt_jahr": "Put it off a year",
   "karriere_geld.antwort_haus_beleihen": "Borrow against your home",
  "karriere_geld.frage_bank": "The bank would lend you {betrag} M. You pay back {rate} M a month for {jahre} {jahre?year|years}.",
  "karriere_geld.antwort_unterschreiben": "Sign",
@@ -234,5 +236,6 @@
  "karriere_geld.er_versicherung_krieg": "The insurance doesn't pay in a war zone. The rescue costs you {betrag} M.",
  "karriere_geld.er_bank_nein_garnichts": "With what you make, the bank won't lend you anything.",
  "karriere_geld.angebot_foerderer_leben": "{name} wants to support you. {fixum} M a year for you to live on. Nothing asked in return. Do you accept?",
- "karriere_geld.angebot_foerderer_berge": "{name} wants to support you. {beitrag} M a year for expeditions, nothing for yourself. Nothing asked in return. Do you accept?"
+ "karriere_geld.angebot_foerderer_berge": "{name} wants to support you. {beitrag} M a year for expeditions, nothing for yourself. Nothing asked in return. Do you accept?",
+ "karriere_geld.buchung_wetter": "Weather report"
 }

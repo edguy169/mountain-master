@@ -42,7 +42,7 @@ public sealed partial class Bergtour
             if (vorherKlettern != st.Klettern) Melde(g, st.Klettern ? "berg.wird_steiler" : "berg.wird_leichter");
         }
         SpurWeg(g, st); g.Kletterten = st.Klettern; var beginn = g.Jetzt; var (tag, uhr) = Vorausschau.Zeit(beginn); double dauer = 0; bool halt = false; int feld = g.Feld; var danach = new List<Action>();
-        _gehen.Clear(); foreach (var seil in g.Seile)
+        Sicherungsmut(g); _gehen.Clear(); foreach (var seil in g.Seile)
         {
             if (seil.Drueber) continue;
             var l = seil.Leute.Where(x => x.Lebt).ToArray(); if (l.Length == 0) { seil.Drueber = true; continue; }

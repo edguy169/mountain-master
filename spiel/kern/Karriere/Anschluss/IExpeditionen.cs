@@ -36,7 +36,17 @@ public enum Expeditionsart : byte { Allein, AlleinOhneSeil, Alpinstil, Selbststa
 public sealed record Aufstellung(Expeditionsart Art, int Kletterer, int Gebraucht, int Posten, IReadOnlyList<int> Hochtraeger, int Flaschen)
 {
     public int HochtraegerZahl => Hochtraeger.Sum();
+    /// <summary>Was der Leiter für den Weg und das Wetter bestellt hat, null wie vorgeschlagen (P80, P171, P349).</summary>
+    public int? Tiere { get; init; }
+    public int? Ruhetage { get; init; }
+    public Welt.Wetterquelle? Wetter { get; init; }
 }
+
+/// <summary>Der Plan für den Anmarsch, den der Leiter zuhause macht (P171, P349).</summary>
+/// <param name="Vorgeschlagen">So viele Ruhetage plant er nach seinem Charakter.</param>
+/// <param name="Hoechstens">Mehr Tiere haben nichts zu tragen.</param>
+/// <param name="AmTag">Was Träger und Tiere am Tag kosten, in M.</param>
+public sealed record Anmarschplan(double Gehtage, int Ruhetage, int Vorgeschlagen, Leiten.Tragtier Tier, int Tiere, int Hoechstens, int Traeger, double AmTag);
 
 /// <summary>Was jemand auf einer Expedition macht (P234, P243).</summary>
 public enum Aufgabe : byte { Klettern, Stellvertreter, Arzt, Funk, Beobachter, Kamera, Gast }
@@ -185,7 +195,21 @@ public interface IExpeditionen
     /// <summary>Nur vom Thema Zeit: Heute bricht es deswegen ab.</summary>
     void BebenBeendet(Fahrt f) { }
     /// <summary>Setzt der Staat seine großen Touren an (P83, P187)?</summary>
+    /// <summary>Gibt es dort gutes Material, Medizin und Sauerstoff zu kaufen? Essen gibt es überall.</summary>
+    bool MaterialVorOrt(string ziel) => false;
+    /// <summary>Wie die Gruppe dieser Expedition zum Basislager geht, null ohne Anmarsch.</summary>
+    Anmarschplan? Anmarsch(int fahrtNr) => null;
+    /// <summary>Der Leiter plant Ruhetage oder Tragtiere anders. Mit mehr Ruhetagen sind alle länger weg. Gibt nein, wenn jemand so lange nicht kann.</summary>
+    bool SetzeAnmarsch(int fahrtNr, int? ruhetage = null, int? tiere = null) => false;
+    /// <summary>Woher diese Expedition weiß, wie das Wetter wird, und was das am Tag kostet (P80).</summary>
+    Welt.Wetterquelle Wetterquelle(int fahrtNr) => Welt.Wetterquelle.NurHimmel;
+    void SetzeWetterquelle(int fahrtNr, Welt.Wetterquelle quelle) { }
+    /// <summary>Was ein Leiter dafür nimmt, wenn er nichts anderes sagt.</summary>
+    Welt.Wetterquelle Wettervorschlag(int leiter, int leute, Expeditionsart art) => Welt.Wetterquelle.NurHimmel;
+    double Wetterkosten(Welt.Wetterquelle quelle, int jahr) => 0;
     bool StaatPlant(int wer) => false;
+    /// <summary>Warum er diese Fahrt nicht selbst planen darf, null, wenn er darf. Im Staatskader setzt der Staat alles an, was kein Hausberg ist (P83, P187). Mitkommen, wenn man eingeladen ist, geht trotzdem.</summary>
+    TextRef? DarfSelbstPlanen(int wer, string ziel) => null;
 
     // Nur für die Seiten
     /// <summary>Der Ort, an dem der Anmarsch zu diesem Berg beginnt. Dort wird eingelagert.</summary>
@@ -221,8 +245,29 @@ public interface IExpeditionen
     void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { }
     /// <summary>Das Geld oder die Leute reichen nicht: Sie gehen eine Art kleiner (P243, P247). Gibt nein, wenn das nicht geht.</summary>
     bool MachKleiner(int fahrtNr) => false;
+    /// <summary>Gibt es eine kleinere Art, die mit den Leuten geht, die schon dabei sind? Ändert nichts.</summary>
+    bool GehtKleiner(int fahrtNr) => false;
     /// <summary>Der Spieler fragt den Leiter einer genehmigten Expedition, ob er mitkann (P235).</summary>
     void SchreibeAn(int fahrtNr, Absprache wunsch) { }
+    /// <summary>Der Spieler fragt, ob er mit eigenem Team und eigenem Plan mitkann, und macht aus, was jeder dafür gibt (P235). Nein, wenn es gerade nicht geht, warum, sagt <see cref="MitlaufHindernis"/>.</summary>
+    bool FrageEigenesTeam(int dachNr, int eigene) => false;
+    string MitlaufHindernis(int dachNr, int wer, int eigene) => "keine";
+    /// <summary>Die eigene geplante Fahrt des Spielers, die zu dieser großen Expedition passt und noch keine Genehmigung hat, sonst 0.</summary>
+    int EigeneFahrt(int dachNr) => 0;
+    /// <summary>Alle, die für diesen Berg eine Genehmigung haben und noch nicht dort sind (P235).</summary>
+    IReadOnlyList<Fahrt> Genehmigte(string ziel) => Array.Empty<Fahrt>();
+    /// <summary>Auf wessen Genehmigung diese Fahrt geht und was ausgemacht ist, null bei allen anderen.</summary>
+    (int Dach, Leiten.Mitlaufabsprache Was)? Mitlauf(int fahrtNr) => null;
+    /// <summary>Was dem Spieler an diesem Berg zugesagt ist, solange er dafür noch keine Fahrt geplant hat.</summary>
+    (int Dach, Leiten.Mitlaufabsprache Was)? Zugesagt(string ziel) => null;
+    /// <summary>Das eigene Team, das bei dieser Expedition mitläuft, 0 wenn keines.</summary>
+    int TeamBei(int dachNr) => 0;
+    /// <summary>Darf ein Team auf fremder Genehmigung auf dieser Route gehen?</summary>
+    bool RouteErlaubt(int fahrtNr, string route) => true;
+    bool BestehtAufErsten(int dachNr) => false;
+    IReadOnlyList<string> Mitlaufzeilen(int dachNr, int teamleute, Leiten.Mitlaufabsprache a, bool sie) => Array.Empty<string>();
+    /// <summary>Was am Berg aus der Abmachung wurde.</summary>
+    void MitlaufErgebnis(int fahrtNr, bool erfuellt, bool teamBrach, bool grosseBrach) { }
     /// <summary>Gibt jemandem, der nicht klettert, einen Posten im Basislager (P243, P256). Gibt nein, wenn keiner frei ist oder keiner zu ihm passt.</summary>
     bool GibPosten(int fahrtNr, int wer) => false;
     /// <summary>Stellt den Antrag für eine geplante Fahrt. Die Antwort kommt später mit <see cref="GenehmigungEntschieden"/>.</summary>

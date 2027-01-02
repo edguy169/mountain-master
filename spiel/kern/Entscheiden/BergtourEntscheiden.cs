@@ -44,6 +44,7 @@ public sealed partial class Bergtour
         if (RueckwegUnbekannt(g, m)) ab2 = E.R.RueckwegUnbekanntMal * g.PlanAuf!.Energie(m.Nummer, 0, g.Auf.Stellen.Count);
         return e + ab2;
     }
+    private void Sicherungsmut(Berggruppe g) { foreach (var l in g.Lebende) l.Geher.WagemutLage = E.Sicherungsmut(l.Wesen, l.Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts); }
     private static bool RueckwegUnbekannt(Berggruppe g, Mitglied m) { if (m.Karte is not { } k) return false; int grau = 0, n = 0; foreach (var x in g.Ab.Stellen) foreach (var y in x.Glieder) { n++; if (k.Grau(y.Feld)) grau++; } return grau * 2 > n; }
 
     /// <summary>So viele Stunden muss die Flasche von dieser Stelle an noch reichen: hinauf bis zum Ziel und zurück zum nächsten sicheren Platz, hinunter bis zum nächsten sicheren Platz (P170). Anders als die Kraft füllt sie sich im Schlaf nicht wieder auf.</summary>
@@ -89,6 +90,7 @@ public sealed partial class Bergtour
             Grenzen = new double[n],
         };
         bool rivale = RivaleDa(g), zuschauer = Zuschauer || SchautZu is not null && leute.Any(l => l.Wesen.Hat(Wesen.Stolz | Wesen.Bescheiden)) && SchautZu(this, g);
+        Sicherungsmut(g);
         for (int i = 0; i < n; i++) b.Grenzen[i] = E.Grenze(b.Personen[i], new Zielumstand(leute[i].Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts, BringtRekord || rivale, zuschauer, leute[i].Familie, leute[i].NachScheitern));
         b.Seile.AddRange(g.Seile.Count > 0 && g.Seile.Any(s => s.Leute.Any(l => l.Lebt)) ? g.Seile.Select(s => s.Leute.Where(l => l.Lebt).ToArray()).Where(s => s.Length > 0) : Teile(g, leute, NaechsteKletterei(g)).Select(s => s.ToArray()));
         var weg = g.Weg; var plan = g.Plan; int ab = g.Stelle; var energie = leute.Select(l => l.Koerper.Energie).ToArray();
@@ -393,7 +395,9 @@ public sealed partial class Bergtour
         (Person, int)? sp = null; if (spieler is int nr) for (int k = 0; k < mit.Length; k++) if (b.Leute[mit[k]].Spieler) sp = (ps[k], nr);
         bool eis = _g.Eis[g.Feld] > _g.Fels[g.Feld]; var vorab = b.Vorab is null ? null : mit.Select(i => b.Vorab[i]).ToArray();
         Person? passt = Rolle?.Invoke(g, b.Lage) is int ro ? ps.FirstOrDefault(p => p.Nummer == ro) : null;
-        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, vorab: vorab);
+        // Ohne Führer zählt das Wort eines Anführers mehr, entschieden wird trotzdem gemeinsam (P182, FIX-15 F18)
+        Person? vorne = null; if (g.Fuehrer is null) for (int k = 0; k < mit.Length; k++) if (ReferenceEquals(b.Leute[mit[k]], g.Anfuehrer)) vorne = ps[k];
+        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer ?? vorne, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, letztesWort: vorne is null, vorab: vorab);
         var e = Einige();
         // Will einer weiter, während die anderen umkehren, schaut er sich an, wie es allein aussähe
         if (n > 1 && !g.Abwaerts && !ms[0][e.Plan].ZumZiel && Enumerable.Range(0, mit.Length).Any(k => ms[k][e.Wuensche[k].Nr].ZumZiel && !ps[k].Panik && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein)))
@@ -580,7 +584,7 @@ public sealed partial class Bergtour
             case Was.Umweg when g.Abwaerts:
                 g.Angesagt ??= g.Linie.ToArray(); g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg").Mit(("weg", Linienkennung(g.Ab)), ("grund", Umkehrwort(b))); break;
             case Was.Umweg:
-                Melde(g, "berg.umweg", new[] { leute[0].Nummer }).Mit(("grund", Umkehrwort(b)), ("weg", Linienkennung(w.Neu!.Value.Weg))); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
+                Melde(g, "berg.umweg", new[] { leute[0].Nummer }).Mit(("grund", Umkehrwort(b)), ("weg", Linienkennung(w.Neu!.Value.Weg))); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; bool schliefen = g.Nachtplan.Any(x => x.Key > g.Stelle && x.Value > 0); (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); /* auch auf dem neuen Weg schlafen sie, wo sie sich anpassen. Vorher gingen sie nach einem Umweg in einem Zug bis ganz oben (EICHEN-Q, Kilimandscharo) */ if (schliefen && Regie is null && !FragtSpieler(leute)) { PlaneNaechte(g); SetzeUmkehrzeit(g); } g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
             case Was.Suchen:
                 Arbeiten(g, leute, 1, Um(g.Feld, g.Jetzt)); leute = leute.Where(l => l.Lebt).ToList(); if (leute.Count == 0) { Vor(g, 1); break; }
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);

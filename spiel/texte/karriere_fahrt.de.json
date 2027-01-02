@@ -54,5 +54,10 @@
   "karriere_fahrt.umbuchen": "Dafür muss die Genehmigung umgebucht werden. Das kostet {m} M und geht nur einmal. Drück noch einmal, wenn du das willst.",
   "karriere_fahrt.verfaellt": "Dann gilt die Genehmigung nicht mehr. Die {m} M wären weg, und du müsstest neu beantragen. Drück noch einmal, wenn du das willst.",
   "karriere_fahrt.jahr_spaeter": "Ein Jahr später",
-  "karriere_fahrt.jahr_geht_nicht": "Dann kann jemand nicht, oder die Fahrt ist schon einmal verschoben worden."
+  "karriere_fahrt.jahr_geht_nicht": "Dann kann jemand nicht, oder die Fahrt ist schon einmal verschoben worden.",
+ "karriere_fahrt.nicht_laenger": "So lange hat nicht jeder Zeit.",
+ "karriere_fahrt.tiere_wert": "{tiere}, {traeger} Träger, {m} am Tag",
+ "karriere_fahrt.am_tag": "{m} M am Tag",
+  "karriere_fahrt.mitlauf": "Auf der Genehmigung von {name}",
+  "karriere_fahrt.mitlauf_sie": "Das Team von {name} geht auf eurer Genehmigung mit"
 }

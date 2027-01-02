@@ -153,7 +153,7 @@ public static class LinienplanerTests
         var geschaut = Geschaut(l, "wissen", normal);
         Ist.Wahr(l.Plan.Vorschlaege(geschaut, normal, new[] { l.Start }, new[] { l.Gipfel }).Any(v => v.Neu), "wer hinschaut, findet auch neue");
         double a = Anders(Erste(new Plankopf(new Blick(3, 3, 5, 5, Zug.Vorsichtig)), geschaut), Erste(new Plankopf(new Blick(9, 9, 5, 5, Zug.Waghalsig)), geschaut));
-        Ist.Wahr(a > .3, $"die vorsichtige Anfängerin und der waghalsige Könner gehen verschieden ({a:0.00})");
+        Ist.Wahr(a > .2, /* seit den breiten Lawinen (KARTEN-S 8) gibt es am Eiger weniger gangbare Wege, 0,27 statt über 0,3 (EICHEN-Q) */ $"die vorsichtige Anfängerin und der waghalsige Könner gehen verschieden ({a:0.00})");
     }
 
     [Pruefung]

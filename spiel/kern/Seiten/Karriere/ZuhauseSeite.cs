@@ -11,7 +11,7 @@ public sealed class ZuhauseSeite : Blattseite
         new Angabe("fragen", Typ.Liste, "offene Fragen, je nr, von, text, bis und antworten (Liste fertiger Texte)"),
         new Angabe("woche", Typ.Liste, "This week, sieben Tage ab Montag, je datum, tag (Kürzel), abstand (Tage ab heute), arbeit (ja oder nein), einzeln (ja, wenn nur dieser Tag anders ist), erste und zweite (je was, angabe und name, zweite kann leer sein)"),
         new Angabe("angebot", Typ.Liste, "Kennungen, die man in den Wochenplan legen kann"),
-        new Angabe("halte", Typ.Liste, "Bei was das Spiel anhält, je grund, an und fest (ja, wenn es sich nicht abschalten lässt)"))
+        new Angabe("halte", Typ.Liste, "Bei was das Spiel anhält, je grund, name, an und fest (ja, wenn es sich nicht abschalten lässt)"), new Angabe("halte_titel", Typ.Text, "Überschrift über den Häkchen"))
     {
         Auswahl("antworten", "Eine Frage beantworten (Antwort werte)", d => { K.Fragen.Beantworte(Zahl(d, "nr"), Zahl(d, "wahl")); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Frage"), new Angabe("wahl", Typ.Zahl, "Stelle der Antwort ab 0"));
         var tag = new[] { new Angabe("tag", Typ.Zahl, "Abstand in Tagen ab heute"), new Angabe("erste", Typ.Text, "Kennung"), new Angabe("erste_angabe", Typ.Text, "etwa die Fähigkeit, sonst leer"), new Angabe("zweite", Typ.Text, "Kennung, leer für einen ganzen Tag"), new Angabe("zweite_angabe", Typ.Text, "wie bei der ersten") };
@@ -97,7 +97,8 @@ public sealed class ZuhauseSeite : Blattseite
             bool arbeit = K.Geld.Arbeitet(ich, t); return new JsonObject { ["datum"] = F.TagMonat(t), ["tag"] = F.Wochentag(t), ["abstand"] = t.DayNumber - K.Heute.DayNumber, ["arbeit"] = arbeit, ["einzeln"] = K.Kalender.Einzeln(t), ["erste"] = f is null ? Als(b.Erste) : new JsonObject { ["was"] = "fahrt", ["angabe"] = "", ["name"] = Bergname(f.Ziel) }, ["zweite"] = f is null && !arbeit ? Als(b.Zweite) : new JsonObject() };
         }));
         o["angebot"] = Texte(K.Kalender.Angebot.Order(StringComparer.Ordinal));
-        o["halte"] = Liste(Enum.GetValues<Anhaltegrund>().Select(g => new JsonObject { ["grund"] = g.ToString().ToLowerInvariant(), ["an"] = K.Kalender.HaeltBei(g), ["fest"] = Kalender.Immer.Contains(g) }));
+        o["halte"] = Liste(Enum.GetValues<Anhaltegrund>().Select(g => new JsonObject { ["grund"] = g.ToString().ToLowerInvariant(), ["name"] = Kalender.Immer.Contains(g) ? "" : T("karriere_zuhause.grund_" + g.ToString().ToLowerInvariant()), ["an"] = K.Kalender.HaeltBei(g), ["fest"] = Kalender.Immer.Contains(g) }));
+        o["halte_titel"] = T("karriere_zuhause.anhalten_bei");
     }
     private string Tatname(Tat x)
     {

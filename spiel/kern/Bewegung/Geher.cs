@@ -128,6 +128,10 @@ public sealed class Geher
     /// Ehrgeizig, abenteuerlustig und stur gelten nicht immer, deshalb setzt sie das Entscheiden am Berg (S4.1).
     /// </summary>
     public double Wagemut { get; set; } = 1;
+    /// <summary>Was in dieser Lage dazukommt: Ehrgeiz, Abenteuerlust und Sturheit (FIX-15 B, Fund 31). Das Entscheiden am Berg setzt es.</summary>
+    public double WagemutLage { get; set; } = 1;
+    /// <summary>Damit wird die Zeit zum Sichern geteilt.</summary>
+    public double Sicherungsmut => Wagemut * WagemutLage;
 
     /// <summary>So sind sie zuletzt geklettert. Wer die Sicherung wechselt, verliert 5 Minuten.</summary>
     public Seilart? Zuletzt { get; set; }

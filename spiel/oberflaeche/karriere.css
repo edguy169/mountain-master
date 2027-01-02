@@ -59,7 +59,7 @@
 .strahl .strich { position: absolute; height: 28px; padding: 0; border: 0; background: none; display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; white-space: nowrap; } .strahl .strich i { display: block; height: 24px; border-radius: 3px; background: var(--blau); } .strahl .strich.offen { color: var(--achtung); } .strahl .strich.offen i { background: rgba(232, 174, 92, 0.25); border: 1px dashed var(--achtung); }
 
 /* ---- Frage ---- */
-#ueber .karrierefrage { width: 760px; } .karrierefrage .wer { font-family: var(--schmal); font-size: 24px; font-weight: 600; max-height: none; display: block; } .karrierefrage .fragetext { font-size: 20px; line-height: 1.4; max-height: 250px; overflow-y: auto; } .karrierefrage .antworten { display: flex; flex-direction: column; gap: 9px; max-height: 330px; }
+#ueber .karrierefrage { width: 760px; } .karrierefrage .wer { font-family: var(--schmal); font-size: 24px; font-weight: 600; max-height: none; display: block; } .karrierefrage .fragetext { font-size: 20px; line-height: 1.4; max-height: 250px; overflow-y: auto; } .karrierefrage .antworten { display: flex; flex-direction: column; gap: 9px; max-height: min(470px, 48vh); }
 
 /* ---- Marsch ---- */
 .marschweg { flex: none; display: flex; align-items: center; gap: 22px; padding: 30px 12px 8px; font-weight: 600; } .marschweg .spur { flex: 1; height: 0; border-top: 3px dashed var(--blau); position: relative; } .marschweg .punkt { position: absolute; top: -12px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--achtung); border: 3px solid var(--schiefer); } .marschweg .punkt span { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); white-space: nowrap; font-size: 15px; color: var(--achtung); }
@@ -79,3 +79,5 @@
 /* Die untere Reihe zeigt alle ihre Zeilen ganz (Nacharbeit zu WM-SEITEN Teil D) */
 .zuhause .jetzt .blatt { padding-top: 12px; padding-bottom: 12px; } .zuhause .jetzt .ding strong { font-size: 18px; line-height: 1.17; }
 .wm .zuhause .dreier .reihe { min-height: 27px; } .wm .zuhause .dreier .kasten.block { padding-top: 11px; padding-bottom: 11px; gap: 6px; }
+.wm .leiste .bisdatum { position: relative; flex: none; } .wm .leiste .bisdatum .datumwahl { position: absolute; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; color-scheme: dark; }
+.wm .anhalten { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; flex: none; font-size: 15px; } .wm .anhalten .ueber { font-weight: 600; } .wm .anhalten .haken { color: inherit; gap: 6px; font-size: 15px; }

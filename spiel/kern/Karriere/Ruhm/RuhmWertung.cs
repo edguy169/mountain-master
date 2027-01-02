@@ -127,7 +127,7 @@ public sealed partial class Ruhmthema
     // ---- Eine ferne Tour (P345) --------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Was von einer Tour bekannt ist, bevor sie gewertet wird.</summary>
-    private sealed record Tourangaben(string Ziel, string Route, bool Gipfel, bool Neu, DateOnly Tag, bool Winter, bool Flaschen, int Rang, bool Frei, double Stunden, Tourstil? Stil = null);
+    private sealed record Tourangaben(string Ziel, string Route, bool Gipfel, bool Neu, DateOnly Tag, bool Winter, bool Flaschen, int Rang, bool Frei, double Stunden, Tourstil? Stil = null, int Fels = 0, int Eis = 0, double Hoehenmeter = 0);
 
     /// <summary>
     /// Rechnet eine Tour, die der Kern am Berg nicht genau gewertet hat, mit den Angaben der Route. ANNAHME: die Gefahr nach Höhe und alten Toten, mit Haken zählt eine Stelle höchstens als 6 (daten/ruhm.json, fern).
@@ -135,14 +135,14 @@ public sealed partial class Ruhmthema
     private Leistung? Schaetze(Tourangaben t, int wer)
     {
         if (W.AngabeZu(t.Ziel) is not { } berg) return null; var d = R.D.GetProperty("fern"); var fern = t.Route.Length > 0 ? K.Fern.Routen(t.Ziel).FirstOrDefault(r => r.Id == t.Route) : null; bool abenteuer = R.Abenteuerstufe(t.Ziel) is not null;
-        int fels = fern?.Fels ?? 0, eis = fern?.Eis ?? 0, mitHaken = Math.Min(fels, d.GetProperty("mit_haken_wert").GetInt32()), stelle = Math.Max(t.Frei ? fels : mitHaken, eis); if (fels + eis == 0) stelle = Math.Max(stelle, berg.Hoehe >= 7000 ? 4 : 3);
+        int fels = fern?.Fels ?? t.Fels, eis = fern?.Eis ?? t.Eis, mitHaken = Math.Min(fels, d.GetProperty("mit_haken_wert").GetInt32()), stelle = Math.Max(t.Frei ? fels : mitHaken, eis); if (fels + eis == 0) stelle = Math.Max(stelle, berg.Hoehe >= 7000 ? 4 : 3);
         int gefahr = berg.Hauptgipfel8000 ? d.GetProperty("gefahr_8000").GetInt32() : berg.Hoehe >= 7000 ? d.GetProperty("gefahr_7000").GetInt32() : 0;
         if (stelle >= d.GetProperty("schwer_ab").GetInt32() && R.ToteBis1962(t.Ziel) >= 10) gefahr = Math.Max(gefahr, d.GetProperty("gefahr_toter_berg").GetInt32()); if (fern?.Gefahr is > 0 and var g) gefahr = Math.Max(gefahr, W.GeschaetzteGefahrStufen(g));
         var b = AmBerg(t.Ziel); bool erster = t.Neu || t.Gipfel && b.Begangen == 0;
         var rechnung = new Stufenrechnung(stelle, W.HoeheStufen(berg.Hoehe, t.Flaschen), gefahr, 0, t.Winter ? W.WinterStufen(berg.Hoehe) : 0, erster && Math.Max(b.Begangen == 0 ? b.Versuche : 0, AufRoute(t.Ziel, t.Route).Versuche) >= W.GescheitertAb ? W.Gescheitert : 0, 0);
         if (R.Abenteuerstufe(t.Ziel) is int fest) rechnung = new Stufenrechnung(fest, 0, 0, 0, 0, 0, 0);       // ein Abenteuer hat eine feste Stufe (P344)
-        double hoch = fern?.Hoehenmeter ?? 0; var rekorde = Rekorde(berg, t.Ziel, t.Route, t.Gipfel, t.Neu && !abenteuer, t.Frei, stelle, t.Winter && !abenteuer, t.Flaschen, abenteuer ? 0 : t.Rang, t.Stunden, wer);
-        if (t.Neu && t.Gipfel && !abenteuer && t.Stil is { Gerade: true } && !_gerade.Contains(Wand(t.Ziel, t.Route))) rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, W.Direttissima));
+        double hoch = fern?.Hoehenmeter ?? t.Hoehenmeter; var rekorde = Rekorde(berg, t.Ziel, t.Route, t.Gipfel, t.Neu && !abenteuer, t.Frei, stelle, t.Winter && !abenteuer, t.Flaschen, abenteuer ? 0 : t.Rang, t.Stunden, wer);
+        if (t.Neu && t.Gipfel && !abenteuer && t.Stil is { Gerade: true } && !SchonGerade(t.Ziel, t.Route)) rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, W.Direttissima));
         var gipfel = new Gipfelleistung(berg, t.Gipfel ? 0 : OhneGipfel, t.Route, t.Neu, t.Frei, rechnung, rekorde) { Hoehenmeter = hoch, InDerWand = !t.Gipfel, Laenge = t.Gipfel && b.Begangen == 0 || hoch <= 0 ? 1 : W.Laenge(hoch) };
         var alle = new List<Gipfelleistung> { gipfel }; double ueber = 1; Rekordstufe? stufe = null;
         if (t.Gipfel && !abenteuer && t.Stil is { } stil)

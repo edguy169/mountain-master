@@ -382,14 +382,16 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>
     /// Wo das Zelt steht, wenn hier eine neue Stelle anfängt: auf ihrem ersten Feld. Auf einer Linie, die keine Route der Karte ist, endet die Stelle davor oft gerade auf dem Band, dann steht es dort (SPIELTEST-1).
     /// </summary>
-    /// <summary>Wie gefährlich dem Leiter ein Feld vorkommt, größer ist schlimmer. Null heißt, er schaut sich nur die Linie an (EICHEN-I Punkt 10).</summary>
     /// <summary>Die Felder der Linie, wenn sie von der Route der Karte abweicht, sonst null.</summary>
     public int[]? Umgangen { get; set; }
+    private Func<int, double>? _platzgefahr;
+    /// <summary>Wie gefährlich dem Leiter ein Feld vorkommt, größer ist schlimmer. Null heißt, er schaut sich nur die Linie an (EICHEN-I Punkt 10).</summary>
     public Func<int, double>? Platzgefahr
     {
+        get => _platzgefahr;
         set
         {
-            _zelte.Clear(); if (value is null) return;
+            _platzgefahr = value; _zelte.Clear(); if (value is null) return;
             for (int s = 1; s < Hinauf.Stellen.Count; s++)
             {
                 int f = Linienfeld(s), beste = f; double am = value(f);

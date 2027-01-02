@@ -15,6 +15,14 @@ internal sealed class Bergseiten
     public double[] Sicht { get; } = new double[4];
     private readonly Dictionary<string, (int Seite, int Sieht)> _routen = new(StringComparer.Ordinal);
 
+    private readonly Dictionary<string, double> _waende = new(StringComparer.Ordinal);
+    /// <summary>Wie hoch die Wand ist, durch die sie geht, 0, wenn sie mehr als zur Hälfte am Grat oder gar nicht durch eine Wand läuft. Gemessen wie bei der Direttissima am Berg.</summary>
+    public double Wandhoehe(string route) => _waende.GetValueOrDefault(route);
+    private static double Wand(Etappenblatt b, int[] felder)
+    {
+        var art = (byte[])b.Spalten["art"]; var wand = (ushort[])b.Spalten["wand"]; var grat = (byte[])b.Spalten["grat"]; var z = (float[])b.Spalten["z"]; var k = felder.Where(f => art[f] == Gelaende.Klettern).ToArray();
+        return k.Length == 0 || k.Count(f => grat[f] > 0) * 2 > k.Length || k.Count(f => wand[f] > 0) * 2 < k.Length ? 0 : Math.Max(0, z[felder[^1]] - z[k[0]]);
+    }
     public string SeiteVon(string route) => _routen.TryGetValue(route, out var r) ? Namen[r.Seite] : "";
     public bool? Sieht(string route, string seite) => _routen.TryGetValue(route, out var r) ? (r.Sieht >> Array.IndexOf(Namen, seite) & 1) != 0 : null;
 
@@ -25,7 +33,7 @@ internal sealed class Bergseiten
     {
         var richtung = (byte[])b.Spalten["richtung"]; int linien = b.Linien.Length, routen = b.Routen.Length;
         // In den Einblicken zählt als Ziel erst die Linie und dann die Route, als Standort erst die Route und dann die Linie
-        var seite = new int[linien + routen]; var je = new int[4]; Array.Fill(seite, -1); void Nimm(int nr, string id, string z, int[] felder) { if (z != ziel || felder.Length < 2) return; int s = seite[nr] = Richtung(richtung, felder); je[s]++; _routen.TryAdd(id, (s, 1 << s)); }
+        var seite = new int[linien + routen]; var je = new int[4]; Array.Fill(seite, -1); void Nimm(int nr, string id, string z, int[] felder) { if (z != ziel || felder.Length < 2) return; int s = seite[nr] = Richtung(richtung, felder); je[s]++; _routen.TryAdd(id, (s, 1 << s)); _waende[id] = Wand(b, felder); }
         for (int i = 0; i < linien; i++) Nimm(i, b.Linien[i].Id, b.Linien[i].Ziel, b.Linien[i].Felder); for (int i = 0; i < routen; i++) Nimm(linien + i, b.Routen[i].Id, b.Routen[i].Ziel, b.Routen[i].Felder);
         var sieht = new double[routen + linien, 4]; foreach (var e in b.Blickquelle()) if (seite[e.Linie] is >= 0 and var s) sieht[e.Route, s] += Math.Min(1, e.Direkt + e.Sichtbar);
         int bekannt = 0; for (int r = 0; r < routen + linien; r++)
@@ -44,6 +52,8 @@ public sealed partial class Fernthema
 
     public override IReadOnlyList<string> SeitenNachSicht(string ziel) => Seiten(ziel) is { } s ? Bergseiten.Namen.Select((n, i) => (n, i)).OrderByDescending(x => s.Sicht[x.i]).ThenBy(x => x.i).Select(x => x.n).ToArray() : Array.Empty<string>();
     public override string SeiteVon(string ziel, string route) => Seiten(ziel)?.SeiteVon(route) ?? "";
+    public double Wandhoehe(string ziel, string route) => Seiten(ziel)?.Wandhoehe(route) ?? 0;
+    public double DirektAb => K.Regeln.Daten.Einmal(() => new Linien.Linienregeln(K.Regeln.Daten["linien"])).DirektWandAbM;
     public override bool? SiehtSeite(string ziel, string route, string seite) => Seiten(ziel)?.Sieht(route, seite);
 
     private readonly Dictionary<(string Route, int Jahr, int Monat, int Fels, int Eis), string[]> _packt = new();

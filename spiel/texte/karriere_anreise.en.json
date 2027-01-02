@@ -50,5 +50,19 @@
   "karriere_anreise.grund_nurleiter": "Only the leader can change this.",
   "karriere_anreise.geht_nicht_mehr": "You can not travel to {berg!the} the way you planned. It is now: {womit}.",
   "karriere_anreise.zu_teuer_jetzt": "You can not pay for the trip to {berg!the} the way you planned. It is now: {womit}.",
-  "karriere_anreise.ohne_auto": "{name} is not coming to {berg!the}, so you can not ride along. It is now: {womit}."
+  "karriere_anreise.ohne_auto": "{name} is not coming to {berg!the}, so you can not ride along. It is now: {womit}.",
+  "karriere_anreise.bleiben": "Stay there for now",
+  "karriere_anreise.bleiben_meer": "The way home costs {m} M. You can't hitchhike across the sea",
+  "karriere_anreise.im_monat": "{m} a month",
+  "karriere_anreise.bleibt_ab": "You stay there from",
+  "karriere_anreise.zahlt": "Paid by",
+  "karriere_anreise.bucht": "Booked by",
+  "karriere_anreise.zahlt_expedition": "the expedition",
+  "karriere_anreise.zahlt_firma": "the company",
+  "karriere_anreise.zahlt_staat": "the state",
+  "karriere_anreise.dort": "staying",
+  "karriere_anreise.hin_und_bleiben": "{hin}, then you stay there",
+  "karriere_anreise.bezahlt": "{womit}, paid by {wer}",
+  "karriere_anreise.haefen": "{von} to {nach}",
+  "karriere_anreise.flug_nach": "Fly to {ort}"
 }

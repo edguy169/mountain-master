@@ -19,7 +19,7 @@ internal sealed class Bergzustand
     public JsonObject? Haken; public JsonObject? Seile;
     /// <summary>Bis zu diesem Tag ist nachgeholt, was Lawinen und Steine von den Seilen weggerissen haben.</summary>
     public int SeileBis;
-    /// <summary>Verlassene Lager von Expeditionen, die der Spieler finden kann. Ferne Teams benutzen fremde Lager nicht. ANNAHME</summary>
+    /// <summary>Verlassene Lager von Expeditionen, die der Spieler finden kann. Ferne Teams benutzen fremde Lager nur, wenn es mit der großen Expedition ausgemacht ist (P235). ANNAHME</summary>
     public JsonArray? Lager;
     public (int Feld, int Minute)[] Spur = Array.Empty<(int, int)>();
     /// <summary>Felder, in denen Bohrhaken für ein Bett in der Wand stecken (P123).</summary>

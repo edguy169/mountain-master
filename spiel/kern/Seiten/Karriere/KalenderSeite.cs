@@ -24,7 +24,10 @@ public sealed class KalenderSeite : Lebensseite
     private int _jahr;
     protected override void VonVorn() { base.VonVorn(); _jahr = 0; }
     internal KalenderSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Kalender, "Calendar, das Jahr und was ansteht (Anfrage 108)",
-        new Angabe("monate", Typ.Liste, "zwölf Monate, je name, vorbei, leer (Tage vor dem Ersten ab Montag) und tage (je tag, art (heute, fest, offen, frist oder leer), vorbei und titel)"), new Angabe("kuerzel", Typ.Liste, "Montag bis Sonntag, ein Buchstabe"), new Angabe("legende", Typ.Liste, "je art und name")) { }
+        new Angabe("monate", Typ.Liste, "zwölf Monate, je name, vorbei, leer (Tage vor dem Ersten ab Montag) und tage (je tag, datum, klick (ob man ihn frei nehmen oder zurückgeben kann), art (heute, fest, offen, frist, urlaub oder leer), vorbei und titel)"), new Angabe("kuerzel", Typ.Liste, "Montag bis Sonntag, ein Buchstabe"), new Angabe("legende", Typ.Liste, "je art und name"))
+    {
+        Auswahl("urlaubstag", "Einen Tag im Kalender anklicken: frei nehmen oder doch arbeiten (P79, Antwort werte)", d => { if (DateOnly.TryParseExact(Text(d, "datum"), "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out var t)) K.Verteiler.Schritt(() => Urlaubsklick(t)); return null; }, new Angabe("datum", Typ.Text, "Jahr-Monat-Tag"));
+    }
     private int Jahr => _jahr == 0 ? K.Heute.Year : _jahr;
     protected override string Titel => T("karriere_kalender.titel");
     protected override IEnumerable<Knopf> Reiter => !K.SpielerLebt ? Array.Empty<Knopf>() : Enumerable.Range(K.Heute.Year, 3).Select(j => Zeigt("jahr" + j, j.ToString(System.Globalization.CultureInfo.InvariantCulture), () => _jahr = j, j == Jahr));
@@ -39,24 +42,26 @@ public sealed class KalenderSeite : Lebensseite
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
         var z = new List<Blattzeile>(); int i = 0;
+        z.Add(new(T("karriere_kalender.urlaub_uebrig"), Tage(K.Geld.Urlaubsrest(Ich, K.Heute.Year))) { Unten = T("karriere_kalender.anklicken") });
+        if (Urlaubsfrage != default && Urlaubsfrage >= K.Heute) z.Add(new(T("karriere_kalender.nochmal", ("tag", F.TagMonat(Urlaubsfrage))), "", "achtung") { Unten = Urlaubsfolge(Urlaubsfrage) });
         foreach (var d in Anstehendes.Alle(K).Where(d => d.Bis >= K.Heute && d.Tag.Year <= Jahr))
         {
             int nr = d.Fahrt?.Nr ?? 0; var k = d.Was switch { "frage" => new[] { ZurFrage(d.Frage!) }, "fahrt" or "frist" => new[] { Zu("fahrt" + nr + "_" + i, T("karriere_zuhause.ansehen"), Karriereseitennamen.Fahrt, () => A.Fahrt = nr) }, "buch" => new[] { Zu("buch" + i, T("karriere_zuhause.ansehen"), Karriereseitennamen.Buecher) }, "vertrag" => new[] { Zu("vertrag" + i, T("karriere_zuhause.ansehen"), Karriereseitennamen.Arbeit) }, _ => Array.Empty<Knopf>() }; i++;
             z.Add(new Blattzeile(Text(d), "", "", k) { Vorn = d.Tag.Year == K.Heute.Year ? F.TagMonat(d.Tag) : F.TagMonatJahr(d.Tag), Unten = d.Was == "fahrt" ? T("karriere_kalender.bis", ("tag", F.TagMonat(d.Bis))) : d.Was == "frage" ? Kern.Texte.Hole(d.Frage!.Text) is { Length: > 90 } s ? s[..s.LastIndexOf(' ', 88)] + " …" : Kern.Texte.Hole(d.Frage.Text) : "" });
         }
-        yield return new Block("kommt", T("karriere_kalender.kommt"), "rechts", true, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_zuhause.nichts"), "") }, Zu("eintragen", T("karriere_woche.einzeln"), Karriereseitennamen.Woche));
+        yield return new Block("kommt", T("karriere_kalender.kommt"), "rechts", true, z, Zu("eintragen", T("karriere_woche.einzeln"), Karriereseitennamen.Woche));
     }
 
     protected override void Mehr(JsonObject o)
     {
-        var dinge = K.SpielerLebt ? Anstehendes.Alle(K) : Array.Empty<Anstehendes.Ding>(); o["kuerzel"] = Texte(Enumerable.Range(0, 7).Select(i => F.Wochentag(new DateOnly(1963, 1, 7).AddDays(i))[..1])); o["legende"] = Liste(new[] { "fest", "offen", "frist" }.Select(a => new JsonObject { ["art"] = a, ["name"] = T("karriere_kalender.art_" + a) }));
+        var dinge = K.SpielerLebt ? Anstehendes.Alle(K) : Array.Empty<Anstehendes.Ding>(); o["kuerzel"] = Texte(Enumerable.Range(0, 7).Select(i => F.Wochentag(new DateOnly(1963, 1, 7).AddDays(i))[..1])); o["legende"] = Liste(new[] { "fest", "offen", "frist", "urlaub" }.Select(a => new JsonObject { ["art"] = a, ["name"] = T("karriere_kalender.art_" + a) }));
         o["monate"] = Liste(Enumerable.Range(1, K.SpielerLebt ? 12 : 0).Select(m =>
         {
             var erster = new DateOnly(Jahr, m, 1); return new JsonObject
             {
                 ["name"] = F.Monat(m), ["vorbei"] = erster.AddMonths(1) <= K.Heute, ["leer"] = ((int)erster.DayOfWeek + 6) % 7, ["tage"] = Liste(Enumerable.Range(0, DateTime.DaysInMonth(Jahr, m)).Select(t =>
                 {
-                    var tag = erster.AddDays(t); var da = dinge.Where(d => d.Tag <= tag && tag <= d.Bis).ToArray(); var d = da.FirstOrDefault(x => x.Art == "offen") ?? da.FirstOrDefault(x => x.Art == "frist") ?? da.FirstOrDefault(); return new JsonObject { ["tag"] = t + 1, ["art"] = tag == K.Heute ? "heute" : d?.Art ?? "", ["vorbei"] = tag < K.Heute, ["titel"] = da.Length == 0 ? "" : string.Join(", ", da.Select(Text)) };
+                    var tag = erster.AddDays(t); var da = dinge.Where(d => d.Tag <= tag && tag <= d.Bis).ToArray(); var d = da.FirstOrDefault(x => x.Art == "offen") ?? da.FirstOrDefault(x => x.Art == "frist") ?? da.FirstOrDefault(); bool frei = tag >= K.Heute && K.Geld.FreierTag(Ich, tag); return new JsonObject { ["tag"] = t + 1, ["datum"] = tag.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture), ["klick"] = Urlaubstag(tag), ["art"] = frei ? "urlaub" : tag == K.Heute ? "heute" : d?.Art ?? "", ["vorbei"] = tag < K.Heute, ["titel"] = da.Length == 0 ? "" : string.Join(", ", da.Select(Text)) };
                 })),
             };
         }));

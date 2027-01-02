@@ -29,7 +29,13 @@ public sealed partial class Spielkern
         Gemeinschaft?.Schluss(); _hobby = hobby; var x = Gemeinschaft = NeueGemeinschaft(Wuerfel); x.Heute = tag;
         SpielerDazu(); if (hobby) Andrang.LegeSpuren(tag); NeuerTagAmBerg(tag); return x;
     }
-    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt, Winter = tag => Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) };
+    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, FernDurch = FindenInDerFerne, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt, Winter = tag => Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) };
+    /// <summary>Auch wer weit weg vom Spieler klettert, kann auf seiner Route einen Verschollenen finden (P308, FIX-15 B, Fund 12). Gewürfelt wird für sich, damit sich sonst nichts verschiebt.</summary>
+    private void FindenInDerFerne(Team t, DateOnly tag)
+    {
+        var wurf = new Zufall($"fernfund|{t.Route}|{t.Nr}|{tag.DayNumber}"); foreach (var tot in Verschollene.FernVorbei(Notfallregeln.Verschollen, t.Route, tag.Year, wurf)) Notfall.Verschollene.Gefunden(Notfallregeln.Verschollen, tot, tag, wurf);
+    }
+
     /// <summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
     private void SpielerDazu()
     {
@@ -194,6 +200,24 @@ public sealed partial class Spielkern
         if (Gemeinschaft is null) throw new InvalidOperationException("Erst BeginneMitAnderen"); if (leute.Count == 0) throw new ArgumentException("Ein Team braucht Leute", nameof(leute)); if (Linienplaner.WandVon(ziel) is not (>= 0 and var wand)) return null;
         var chef = Mitglied(leute.MaxBy(nr => Math.Max(MitAlter(Kartei[nr], Faehigkeit.Fels, tag), MitAlter(Kartei[nr], Faehigkeit.Eis, tag))), frei ? new Ausstattung() : Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern)); var v = KurzeRoutenFuer(chef, wand, nurEinTag, haken: !frei, tag: Wetter.TagNr(tag));
         return v.Count == 0 ? null : LegeTeamAn(leute, v.OrderBy(y => y.Meinung.Zutrauen).First().Linie, ziel, tag, gewicht, will, frei, tageUebrig, beginn);
+    }
+
+    /// <summary>
+    /// Ein selbst angelegtes anderes Team entscheidet selbst: Kann keiner von ihnen die schwerste Stelle seiner Route vorsteigen und liegt sie in einer Wand, nehmen sie dort ein kurzes Stück und seilen ab (P340, FIX-15 B, Fund 28).
+    /// </summary>
+    public Team LegeAnderesTeamAn(IReadOnlyList<int> leute, string route, DateOnly tag)
+    {
+        if (Gelaende!.Route(route) is { } r && Linienplaner.WandVon(r.Ziel) is >= 0 and var wand && r.Felder.Count(f => Gelaende.Wand[f] == wand + 1) * 2 > r.Felder.Length)
+        {
+            var da = leute.Select(nr => Mitglied(nr, Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern))).ToList();
+            if (!new Entscheiden.Routenpruefung(Vorausschau, Entscheidung).Schwerstes(da, Wege(r).Auf, null, tag.ToDateTime(TimeOnly.MinValue), true).Geht)
+            {
+                // Sie stehen am Wandfuß und schauen hinauf, sonst kennen sie dort keine Linie
+                if (Linienplaner.Rand(wand).Unten is { Length: > 0 } unten) foreach (var m in da) if (m.Karte is { } karte) Welt!.Lernen.Fernglas(karte, m.Blick, unten[0], Kern.Welt.Wetter.TagNr(tag), true);
+                if (LegeTeamAnDerWandAn(leute, r.Ziel, tag) is { } kurz) return kurz;
+            }
+        }
+        return LegeTeamAn(leute, route, tag);
     }
 
     /// <summary>

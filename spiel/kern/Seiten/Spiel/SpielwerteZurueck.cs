@@ -149,6 +149,22 @@ public sealed partial class Spielwerte
         if (seil >= 1) teile.Add(T("seite.abstieg_seil", ("meter", Fmt.Meter(Math.Max(10, Math.Round(seil / 10) * 10))))); teile.Add(wert > 0 ? T("seite.abstieg_wert", ("wert", wert)) : T(seil >= 1 ? "seite.abstieg_sonst_fuss" : "seite.abstieg_fuss"));
         teile.Add(T(drueben ? "seite.abstieg_drueben" : !_t.Expedition ? "seite.abstieg_zurueck" : plan ? "seite.abstieg_lager" : "seite.abstieg_basis")); return string.Join(", ", teile);
     }
+    /// <summary>Wie wahrscheinlich es ihn auf diesem Weg schwer erwischt, und was er davon hält, nach dem, was er jetzt weiß (K808, FIX-15 B, Fund 29).</summary>
+    private (double Chance, string Urteil) Abstiegsgefahr(Bewegung.Weg w)
+    {
+        var g = Gruppe!; var leute = g.Lebende.OrderByDescending(l => l.Nummer == _t.Ich).ToList(); var ich = leute[0]; var e = _kern.Entscheidung; var p = ich.Jetzt(g.Jetzt);
+        double chance = _kern.Vorausschau.Ganz(leute, w, 0, g.Jetzt, true, false, false).Schlimm[0];
+        var m = new Entscheiden.Moeglichkeit(Entscheiden.Was.Abstieg) { Chance = chance, Rueckweg = 1 };
+        double grenze = e.Grenze(p, new Entscheiden.Zielumstand(ich.Ziel, g.Neuland, false, false, false, ich.Familie, ich.NachScheitern));
+        string meinung = Entscheiden.Entscheidungstexte.Meinung(e, p, m, e.Gefahr(p, m), grenze); return (chance, T("seite.abstieg_urteil_" + meinung[(meinung.LastIndexOf("meinung_", StringComparison.Ordinal) + 8)..]));
+    }
+    /// <summary>Die Wege zur Wahl, je als Satz, zuletzt der, auf dem sie sind. Beim sichersten steht es dabei. Ruhm zählt dafür nicht.</summary>
+    private List<string> Abstiegsantworten()
+    {
+        var wege = Abstiege().Append((Name: T("seite.abstieg_bleibt"), Ab: Gruppe!.Ab, Drueben: Abgeschnitten(Gruppe!.Ab, _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt))).ToList();
+        var gefahr = wege.Select(a => Abstiegsgefahr(a.Ab)).ToList(); double beste = gefahr.Min(x => x.Chance); int sicherste = gefahr.FindIndex(x => x.Chance <= beste);
+        return wege.Select((a, i) => Abstiegssatz(a.Name, a.Ab, a.Drueben, i == wege.Count - 1) + ", " + gefahr[i].Urteil + (i == sicherste ? ", " + T("seite.abstieg_sicherster") : "")).ToList();
+    }
     public bool KannAbstieg => Abstiege().Count > 0;
     public string AbstiegFragen() => Frage(AbstiegFrage);
     private string AbstiegNehmen(int nr)

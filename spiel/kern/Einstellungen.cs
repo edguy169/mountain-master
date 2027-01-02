@@ -29,6 +29,9 @@ public sealed class Einstellungen
     public string Einheiten { get; set; } = EinheitenMeter;
     public string Anzeige { get; set; } = AnzeigeVollbild;
 
+    /// <summary>Echte Routennamen statt der Namen aus dem Spiel (P211). Menschen heißen immer wie im Spiel.</summary>
+    public bool EchteRoutennamen { get; set; }
+
     private Einstellungen(string? pfad) => _pfad = pfad;
 
     /// <summary>Liest die Einstellungen aus dem Ordner. Ohne Ordner (Tests) werden sie nicht gespeichert. Ist die Datei kaputt, gelten die Grundwerte und es kommt ein Hinweis.</summary>
@@ -45,6 +48,7 @@ public sealed class Einstellungen
             e.Sprache = Wert("sprache", Waehlbar, e.Sprache);
             e.Einheiten = Wert("einheiten", AlleEinheiten, e.Einheiten);
             e.Anzeige = Wert("anzeige", AlleAnzeigen, e.Anzeige);
+            e.EchteRoutennamen = Wert("routennamen", new[] { "spiel", "echt" }, "spiel") == "echt";
         }
         catch (JsonException j)
         {
@@ -65,7 +69,7 @@ public sealed class Einstellungen
         {
             Directory.CreateDirectory(Path.GetDirectoryName(_pfad)!);
             string tmp = _pfad + ".neu";
-            File.WriteAllText(tmp, new JsonObject { ["version"] = 1, ["sprache"] = Sprache, ["einheiten"] = Einheiten, ["anzeige"] = Anzeige }.ToJsonString());
+            File.WriteAllText(tmp, new JsonObject { ["version"] = 1, ["sprache"] = Sprache, ["einheiten"] = Einheiten, ["anzeige"] = Anzeige, ["routennamen"] = EchteRoutennamen ? "echt" : "spiel" }.ToJsonString());
             File.Move(tmp, _pfad, overwrite: true);
             return true;
         }

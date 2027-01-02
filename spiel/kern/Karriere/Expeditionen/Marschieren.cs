@@ -51,8 +51,8 @@ namespace MountainMaster.Kern
         /// </summary>
         public Marsch? KarriereAnmarsch()
         {
-            if (Zugang is not { } z || z.T.Marschweg(z.F.Ziel) is not { } weg) return null; var leute = z.F.Leute.Where(z.K.Bestand.Lebt).Select(w => Mitmarschierer(z.K, w)).ToArray(); int leiter = z.K.Bestand.Lebt(z.F.Leiter) ? z.F.Leiter : leute[0].Nummer, koepfe = z.T.Koepfe(z.F); var kolonne = Marschregeln.Kolonne(Marschregeln.KgJeKopf * koepfe, weg.Tier);
-            return BeginneAnmarsch(weg, leute, leiter, z.K.Heute, kolonne.Traeger, koepfe * (z.F.BergBis.DayNumber - z.F.BergAb.DayNumber + 1), null, kolonne.Tiere);
+            if (Zugang is not { } z || z.T.Marschweg(z.F.Ziel) is not { } weg) return null; var leute = z.F.Leute.Where(z.K.Bestand.Lebt).Select(w => Mitmarschierer(z.K, w)).ToArray(); int leiter = z.K.Bestand.Lebt(z.F.Leiter) ? z.F.Leiter : leute[0].Nummer, koepfe = z.T.Koepfe(z.F); var plan = z.T.Von(z.F.Nr); var kolonne = Marschregeln.Kolonne(Marschregeln.KgJeKopf * koepfe, weg.Tier, plan?.Tiere);
+            return BeginneAnmarsch(weg, leute, leiter, z.K.Heute, kolonne.Traeger, koepfe * (z.F.BergBis.DayNumber - z.F.BergAb.DayNumber + 1), plan?.Ruhetage, kolonne.Tiere);
         }
         private Mitglied Mitmarschierer(Karrierewelt k, int wer)
         {
@@ -60,8 +60,8 @@ namespace MountainMaster.Kern
         }
         /// <summary>Ein Tag auf dem Anmarsch oder Rückmarsch. Die Welt geht mit, und was unterwegs passiert, steht in <see cref="Marsch"/>.</summary>
         public void KarriereMarschTag(Marschtag? wahl = null) { MarschTag(wahl); KarriereFolgtDemBerg(); }
-        /// <summary>Alle sind unten: Es geht zurück zur Straße. Danach <see cref="KarriereMarschTag"/>, bis sie da sind, und dann <see cref="KarriereVomRueckmarsch"/>. null ohne Rückmarsch.</summary>
-        public Marsch? KarriereRueckmarsch() => Zugang is { } z && Expedition is not null && z.T.Marschweg(z.F.Ziel) is { } weg ? BeginneRueckmarsch(weg) : null;
+        /// <summary>Alle sind unten: Es geht zurück zur Straße. Danach <see cref="KarriereMarschTag"/>, bis sie da sind, und dann <see cref="KarriereVomRueckmarsch"/>. null ohne Rückmarsch, auch wenn der Spieler allein heimfährt und die anderen noch am Berg sind.</summary>
+        public Marsch? KarriereRueckmarsch() => Zugang is { } z && Expedition is { Stand: not Leiten.Expeditionsstand.Laeuft } x && x.Da.All(l => l.Wo == 0) && x.Leute.Any(l => l.M.Spieler && (l.Da || l.M.Lebt && !l.Heim && l.Vermisst is null && l.KommtAm is not null)) && z.T.Marschweg(z.F.Ziel) is { } weg ? BeginneRueckmarsch(weg) : null;
         /// <summary>Sie sind wieder an der Straße, die Expedition ist zu Ende.</summary>
         public void KarriereVomRueckmarsch(Bergergebnis ergebnis) { if (Zugang is { } z && Marsch is { } m) z.K.Verteiler.Schritt(() => z.T.MarschVorbei(z.F, m, 0)); BeendeMarsch(); KarriereVomBerg(ergebnis); }
         /// <summary>Sie sind im Basislager. Was die Träger unterwegs mehr bekommen haben, wird jetzt bezahlt. Rufen, bevor <see cref="BeginneNachAnmarsch"/> den Marsch abräumt.</summary>

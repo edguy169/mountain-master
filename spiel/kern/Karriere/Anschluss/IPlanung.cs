@@ -68,10 +68,15 @@ public enum Versuchsantwort : byte { Ja, KeineZeit, WillNichtMehr, KannNichtMehr
 public enum Angebotsantwort : byte { Beides, BleibtNichtGroesser, BleibtZuTeuer, BleibtWortGegeben, Wechselt }
 
 /// <summary>Anschluss von Thema 4, Planung (WM3.1 bis WM3.4): was jemand will, was er wann vorhat und mit wem er geht.</summary>
+/// <summary>Was ein Leiter davon hat, wenn ein eigenes Team mitläuft (P235): Ihm fehlt Geld, ihm fehlt jemand für die schwerste Stelle, oder er mag den, der fragt.</summary>
+public sealed record Mitlaufnutzen(bool Geld, bool Koennen, bool Mag);
+
 public interface IPlanung
 {
     // ---- Fragen ----
     Bedeutung Bedeutung(int wer);
+    /// <summary>Der Spieler fragt, ob der andere jede Woche mitkommt (P85). Die Antwort steht im Tagebuch.</summary>
+    bool FragtSeilpartner(int x);
     /// <summary>Sein Lebenstraum (P216), nichts, wenn er keinen hat oder ihn aufgegeben hat.</summary>
     Vorsatz? Lebenstraum(int wer);
     /// <summary>Woran er gerade arbeitet, das Wichtigste zuerst (P217).</summary>
@@ -117,7 +122,7 @@ public interface IPlanung
     /// <summary>Wen ein Leiter fragen kann und wer gut genug ist, der Liebste zuerst (P84). Würfelt, also nur, wenn er wirklich fragt.</summary>
     IReadOnlyList<int> WenFragen(int leiter, string ziel, string route, DateOnly von, DateOnly bis, int hoechstens = 30) => Array.Empty<int>();
     /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
-    bool NimmtEigenesTeam(int fahrtNr, int wer, bool wollenDasselbeAlsErste) => false;
+    Mitlaufnutzen WasBringtEigenesTeam(int fahrtNr, int fragt, IReadOnlyList<int> leute) => new(false, false, false);
     /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
     Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten) => Angebotsantwort.BleibtNichtGroesser;
     /// <summary>Noch ein Versuch, wenn es heute nicht geklappt hat (P225)?</summary>
@@ -135,6 +140,10 @@ public interface IPlanung
     /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>
     /// <param name="ohneHeimreise">Danach bleibt er erst einmal dort (P226).</param>
     Fahrt? Plane(int wer, Tourvorschlag t, bool ohneHeimreise = false) => null;
+    /// <summary>Warum seine Figur gerade das vorschlägt, in einem kurzen Satz.</summary>
+    TextRef WarumVorschlag(int wer, Tourvorschlag v) => TextRef.Von("karriere_planung.warum_passt");
+    /// <summary>Was Zimmer, Essen und Leben bei diesem Berg im Monat kosten (P226).</summary>
+    int LebenDort(string ziel) => 0;
     /// <summary>Bitte: Wer nach einer Tour dort geblieben ist, fährt jetzt heim.</summary>
     void FahrHeim(int wer) { }
     /// <summary>

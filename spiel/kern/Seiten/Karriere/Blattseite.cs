@@ -129,7 +129,7 @@ public abstract class Blattseite : Karriereseite
         if (route.Length == 0) return T("karriere_tour.route_offen");
         // Zuerst heißt sie so wie später am Berg, das Tourenbuch kennt dieselbe Route manchmal unter einem anderen Namen
         if (Kern.Werte.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch) return buch; if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen;
-        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
+        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Jahr < Startregeln.ErstesJahr ? Kern.Bergnamen.Menschen(r.Name) : r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
     }
 
     /// <summary>Was das aufgeklebte Foto zeigen soll (Merkliste 55): die Karte, den Berg und die Linie. Ohne Karte bleibt der Umriss der Route, und gibt es auch den nicht, steht nichts da.</summary>
@@ -144,11 +144,20 @@ public abstract class Blattseite : Karriereseite
             ["titel"] = route.Length > 0 || linie is not null ? T("karriere_tour.berg_route", ("berg", Bergname(ziel)), ("route", linie is null ? Routenname(ziel, route) : Linienname(linie))) : Bergname(ziel),
         };
     }
+    /// <summary>Häfen, Flugplätze, Straßenorte und Basislager stehen auf Deutsch in den Daten, hier heißen sie wie in der gewählten Sprache. Was in Klammern oder nach einem Komma steht, ist nur eine Anmerkung.</summary>
+    protected new string Ort(string name) => Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache && K.Regeln.Daten["reisen"].GetProperty("namen_en").TryGetProperty(name, out var en) ? en.GetString()! : base.Ort(name.Split(" (")[0].Split(", ")[0]);
     /// <summary>Womit er fährt, in einer Zeile: hin, zurück, wenn es anders ist, und was es ihn kostet.</summary>
+    protected string Zahler(Reiseauskunft q) => T("karriere_anreise.zahlt_" + q.Zahlt.ToString().ToLowerInvariant());
     protected string Reisewort(Reiseauskunft q)
     {
-        string Wort(Reisezeile z) => z.Fahrer > 0 ? T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer))) : T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()); var hin = q.Hin.FirstOrDefault(z => z.An); var zurueck = q.Zurueck.FirstOrDefault(z => z.An); string weg = hin is null ? "" : Wort(hin), heim = zurueck is null ? "" : Wort(zurueck);
-        string was = weg.Length == 0 || weg == heim || heim.Length == 0 ? (weg.Length > 0 ? weg : heim) : T("karriere_anreise.hin_und_zurueck", ("hin", weg), ("zurueck", heim)); return hin is null ? was : T("karriere_anreise.kurz", ("womit", was), ("m", q.Kosten == 0 ? T("karriere_anreise.umsonst") : M(q.Kosten)));
+        string Wort(Reisezeile z) => z.Fahrer > 0 ? T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer))) : T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()); var hin = q.Hin.FirstOrDefault(z => z.An); var zurueck = q.Zurueck.FirstOrDefault(z => z.An); string weg = hin is null ? "" : Wort(hin), heim = q.Bleibt ? T("karriere_anreise.dort") : zurueck is null ? "" : Wort(zurueck);
+        string was = weg.Length == 0 || weg == heim || heim.Length == 0 ? (weg.Length > 0 ? weg : heim) : T(q.Bleibt ? "karriere_anreise.hin_und_bleiben" : "karriere_anreise.hin_und_zurueck", ("hin", weg), ("zurueck", heim)); if (q.Zahlt != Reisezahler.Selbst) return T("karriere_anreise.bezahlt", ("womit", was), ("wer", Zahler(q))); return hin is null ? was : T("karriere_anreise.kurz", ("womit", was), ("m", q.Kosten == 0 ? T("karriere_anreise.umsonst") : M(q.Kosten)));
+    }
+    /// <summary>Was die Tour ungefähr wert ist, wenn sie gelingt, und womit sie die Ersten wären (P316).</summary>
+    protected Blattzeile? Wertzeile(Tourwert? w)
+    {
+        if (w is null) return null; string Rund(double x) => F.Zahl(x < 10 ? Math.Round(x) : Math.Round(x / Math.Pow(10, Math.Floor(Math.Log10(x)) - 1)) * Math.Pow(10, Math.Floor(Math.Log10(x)) - 1)); string erste = string.Join(", ", w.Erste.Take(2).Select(a => T("karriere_ruhm.chronikart_" + a.ToString().ToLowerInvariant())));
+        return new(T("karriere_tour.wert"), w.SchonGemacht && w.Erste.Count == 0 ? T("karriere_tour.wert_schon") : T(w.Ruhm < 1 ? "karriere_tour.wert_szene" : "karriere_tour.wert_etwa", ("ansehen", Rund(w.Ansehen)), ("ruhm", Rund(w.Ruhm)))) { Unten = erste };
     }
     /// <summary>Was ihm für diese Tour noch fehlt, mit dem Knopf zum Kaufen (P139, P140).</summary>
     protected Blattzeile Ausruestungszeile(int ich, string ziel, string route, Fahrtart art)
