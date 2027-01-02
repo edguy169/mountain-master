@@ -44,6 +44,8 @@ public sealed record Expeditionsplan(Lagerzahl Zahl, IReadOnlyList<Geplant> Lage
     public bool Gipfelseile { get; init; }
     /// <summary>So viel wiegt in diesem Jahr eine Sauerstoffflasche (FIX-13, Fund 71, vorher immer 6 kg).</summary>
     public double FlascheKg { get; init; } = 6;
+    /// <summary>So viele Stunden rechnet der Plan für den Weg zu jedem Lager, ohne Last, an einem gewöhnlichen Tag.</summary>
+    public double[] Stunden { get; init; } = Array.Empty<double>();
     /// <summary>Wer ohne Flasche geht, obwohl das Team welche hat (EICHEN-P). Leer, wenn alle gleich gehen.</summary>
     public IReadOnlyList<int> Ohne { get; init; } = Array.Empty<int>();
     /// <summary>Nimmt er Flaschen? Hochträger tun es, sobald welche da sind.</summary>
@@ -114,7 +116,7 @@ public sealed class Expeditionsplaner
         double angepasst = einteilung.Where(e => e.Gipfelgruppe >= 0).Select(e => runden[e.Wer].Tage).DefaultIfEmpty(0).Max(), runter = Math.Ceiling(wahl.L.Count / 3.0);
         // Gebaut und angepasst wird nebeneinander, zum Gipfel geht es erst, wenn beides fertig ist
         double tage = (Math.Max(aufbau.Item1, angepasst + (wahl.L.Count == 0 ? 1 : Hoehe.Unterwegs(basis, hoehen, wahl.L.Count - 1).Count + 2)) + runter) * (1 + anteil) * Lager.Irrtum(leiter[Faehigkeit.Fuehrung], zufall);
-        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch) { FlascheKg = flascheKg, Ohne = ohneLuft };
+        return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch) { FlascheKg = flascheKg, Ohne = ohneLuft, Stunden = wahl.L.Select((l, i) => berg.OhneLast(i == 0 ? 0 : wahl.L[i - 1].Platz, l.Platz)).ToArray() };
 
         Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe)
         {

@@ -159,31 +159,62 @@ public sealed partial class Expedition
     public double RestTage(int? lager = null)
     {
         // Unten ist öfter gutes Wetter als oben, das weiß der Planer auch. Und wer schon weit oben steht, hat den Weg dorthin hinter sich (EICHEN-C, vorher galt überall 0,55 und der ganze Weg)
-        double gaenge = 0, weg = 0; for (int i = 1; i <= Fest; i++) { if (i == lager) continue; double gut = Hoch(i) ? P.Aufbau.GutOben : P.Aufbau.GutUnten; gaenge += Kg(Fehlt(i)) / Math.Max(1, P.Aufbau.Traegt(5, (HoeheVon(i) + HoeheVon(i - 1)) / 2)) * (Hoch(i) ? 3 : 1.2) / gut; if (!Lager[i].Steht) weg += (Math.Max(0, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false)) - Lager[i].Weg) + 1) / gut; }
+        double gaenge = 0, weg = 0; for (int i = 1; i <= Fest; i++) { if (i == lager) continue; double gut = Hoch(i) ? P.Aufbau.GutOben : P.Aufbau.GutUnten; gaenge += Kg(Fehlt(i)) / Math.Max(1, P.Aufbau.Traegt(5, (HoeheVon(i) + HoeheVon(i - 1)) / 2)) * (Hoch(i) ? 3 : 1.2) / gut; if (!Lager[i].Steht) weg += (Math.Max(0, P.Aufbau.Wegtage(Ueblich(i)) - Lager[i].Weg) + 1) / gut; }
         if (SieBauenNoch) weg = Math.Min(weg, Mitlauf!.AndereRest); int arbeiter = Math.Max(2, Da.Count(x => !x.BleibtUnten)), oben = Da.Where(x => !x.Hochtraeger && !x.BleibtUnten).Select(x => x.Wo).DefaultIfEmpty(0).Max();
         return Math.Max(gaenge / arbeiter, weg) + (Letztes == 0 ? 0 : Math.Max(1, P.Hoehe.Unterwegs(Plan.Basis, Plan.Hoehen, Letztes - 1).Count - oben) + 1) + 3 + (Hoch(Letztes) ? FensterTage : 0);
     }
+
+    /// <summary>Die Etappe zu diesem Lager, wie der Leiter sie geplant hat. Mit dem tiefen Schnee von heute zu rechnen, hieße, dass er bis zum Ende der Expedition liegen bleibt. So kamen nach jedem großen Schneefall viel zu viele Tage heraus (FIX-18). Ältere Spielstände kennen die Zeiten nicht, dann gilt heute.</summary>
+    private Etappenblick Ueblich(int lager) { var b = Berg.Etappe(lager - 1, Heute, false); return Plan.Stunden.Length == Letztes ? b with { Stunden = Math.Min(b.Stunden, Plan.Stunden[lager - 1]) } : b; }
 
     private void LagerWeg()
     {
         int z = _zerstoert.Max(); _zerstoert.Clear(); if (z > Fest) { if (Angriff is { } g) { g.Zurueck = true; g.Grund = Umkehrgrund.Verhaeltnisse; } return; } var chef = Jetzt(Chef);
         // Neu aufgebaut wird nach dem Sturm. Der Wind, der das Lager heute zerlegt hat, zählt für den Weg dorthin nicht (WETTER Punkt 1)
         var danach = Enumerable.Range(0, 10).Select(i => Heute.AddDays(i)).FirstOrDefault(d => Berg.Wetter(d) == Phase.Gut, Heute); var b = Berg.Etappe(z - 1, danach, false); double gef = E.Gefahr(chef, Sicht(b, chef, 2) with { Wetter = danach == Heute ? Sicht(b, chef, 2).Wetter : Bergwetter.Gut }); int fit = Uebrig.Leute; var wege = new List<Ausweg> { new(Auswegart.Reparieren, RestTage(), gef, 2) };
-        if (Letztes > 1 && z < Letztes && b.Stunden + Berg.Etappe(z, danach, false).Stunden <= 9 * 1.1) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, gef + 8), 4)); wege.Add(new(Auswegart.NurEinGipfelteam, RestTage() * .8, Math.Min(100, gef + 4), 2));
+        // Was ein Lager zerstört, macht den Weg dorthin meist auch für ein paar Tage gefährlich. Das ist kein Grund heimzufahren: Er wartet, bis der Schnee sich gesetzt hat, und repariert dann. Ob es wirklich besser wird, sieht er jeden Morgen nach (P171, FIX-18)
+        double sonst = Math.Min(gef, SonstGefahr(z - 1, chef)); wege.Add(new(Auswegart.Abwarten, RestTage() + SetztSich, sonst, 2));
+        if (Letztes > 1 && (z < Letztes ? b.Stunden + Berg.Etappe(z, danach, false).Stunden <= 9 * 1.1 : GehtVonTiefer(danach))) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, sonst + 8), z < Letztes ? 4 : 2)); wege.Add(new(Auswegart.NurEinGipfelteam, MitPlan(FuerEinTeam(), () => RestTage()), Math.Min(100, sonst + 4), 2));
         _andere = AndereRoute?.Invoke(this); if (_andere is { } r) wege.Add(new(Auswegart.AndereRoute, r.Plan.Aufbau.Mitte + r.MehrTage + 3, r.Gefahr, 2, AndereRoute: true));
         // Gipfel und Route sind zwei Ziele (P183): Wem der Gipfel viel wichtiger ist, dem steht die andere Route vorn, sonst steht sie ganz hinten
         if (Chef.M.Spieler) { LagerFrage = (z, Gewichte is { } gw && Krisenregeln.RouteWechseln(gw.Gipfel, gw.Route) == Routenwechsel.Gern ? wege.OrderByDescending(w => w.AndereRoute).ToList() : wege); return; }
-        Waehle(z, Krise.Waehle(chef, Uebrig, wege, Gewichte?.Gipfel ?? Chef.M.Ziel, _w.Uniform(-1, 1), route: Gewichte?.Route, umstand: Umstand(Chef, z - 1)).Wahl);
+        var (wahl, nein) = Krise.Waehle(chef, Uebrig, wege, Gewichte?.Gipfel ?? Chef.M.Ziel, _w.Uniform(-1, 1), route: Gewichte?.Route, umstand: Umstand(Chef, z - 1)); KeinAusweg = wahl is null ? nein : null; Waehle(z, wahl);
+    }
+    /// <summary>
+    /// Nur noch ein Gipfelteam (P178): In jedes Lager kommt nur, was eine einzige Gruppe auf dem Weg hinauf braucht, ohne Helfer und ohne Vorräte für lange Arbeit. Was schon dort liegt, zählt mit. Vorher blieb alles wie im großen Plan und galt nur als ein Fünftel schneller (FIX-18).
+    /// </summary>
+    private Expeditionsplan FuerEinTeam()
+    {
+        int g = Math.Max(Allein ? 1 : 2, Plan.Gipfelgruppe); var eng = P.Lager.Bedarf(Plan.Bedarf.Length, -1, g, g, g, Plan.Flaschen, Reserve, FlascheKg, zusammen: true);
+        return Plan with { Gipfelgruppen = 1, Bedarf = Plan.Bedarf.Select((q, i) => { var (m, r, f) = (Math.Min(q.MaterialKg, eng[i].MaterialKg), Math.Min(q.Rationen, eng[i].Rationen), Math.Min(q.Flaschen, eng[i].Flaschen)); return q with { Leute = Math.Min(q.Leute, eng[i].Leute), MaterialKg = m, Rationen = r, Flaschen = f, Kg = Kg((m, r, f)) }; }).ToArray() };
+    }
+    /// <summary>Rechnet etwas so aus, als gälte schon ein anderer Plan.</summary>
+    private double MitPlan(Expeditionsplan plan, Func<double> was) { var alt = Plan; Plan = plan; try { return was(); } finally { Plan = alt; } }
+    /// <summary>Warum der Leiter in der letzten Krise keinen Ausweg sah, je Ausweg der Grund. Null, solange es einen gab.</summary>
+    public IReadOnlyList<(Ausweg Weg, Hinderungsgrund Warum)>? KeinAusweg { get; private set; }
+    /// <summary>In zwei bis drei Tagen setzt sich tiefer Neuschnee (Konzept, Schneetabelle).</summary>
+    private const double SetztSich = 3;
+    /// <summary>Wie gefährlich ihm diese Etappe an den guten Tagen der letzten zwei Wochen vorkam, im Mittel. An einem schlechten Tag wäre er ohnehin nicht gegangen. Gab es keinen guten, weiß er nichts Schlechtes.</summary>
+    private double SonstGefahr(int etappe, Person chef)
+    {
+        var l = Enumerable.Range(1, 14).Select(i => Heute.AddDays(-i)).Where(d => d >= Beginn && Berg.Wetter(d) == Phase.Gut).Select(d => E.Gefahr(chef, Sicht(Berg.Etappe(etappe, d, false), chef, 2) with { Wetter = Bergwetter.Gut })).Order().ToArray(); return l.Length == 0 ? 0 : l[l.Length / 2];
+    }
+    /// <summary>Das letzte Lager ist weg: Kämen wenigstens zwei auch aus dem Lager darunter an einem Tag hinauf und zurück? Es gelten der längste Gipfeltag, den der Planer zulässt, und ihre Kraft.</summary>
+    private bool GehtVonTiefer(DateOnly tag)
+    {
+        var u = Berg.Etappe(Letztes - 1, tag, Plan.Flaschen); var o = Berg.Etappe(Letztes, tag, Plan.Flaschen);
+        return Da.Count(x => !x.Hochtraeger && !x.BleibtUnten && !Schwer(x) && u.Auf(Tempo(x)) + o.Auf(Tempo(x)) + u.Ab(Tempo(x)) + o.Ab(Tempo(x)) <= P.Lager.GipfeltagNotfalls
+            && Kraft(x, Letztes - 1, Letztes, u.Auf(Tempo(x)), .3, u, MitFlasche(x)) + Kraft(x, Letztes, Letztes - 1, u.Ab(Tempo(x)), .1, u, MitFlasche(x), true) + Kraft(x, Letztes, Letztes + 1, o.Auf(Tempo(x)), .3, o, MitFlasche(x)) + Kraft(x, Letztes + 1, Letztes, o.Ab(Tempo(x)), .1, o, MitFlasche(x), true) <= VolleKraft - Basislager.BleibtUebrig) >= 2;
     }
     private Routenplan? _andere;
     /// <summary>Ein Lager ist weg, und der Spieler leitet: Das sind die Auswege. Er entscheidet mit <see cref="Waehle"/>, null heißt Schluss.</summary>
     public (int Lager, IReadOnlyList<Ausweg> Wege)? LagerFrage { get; private set; }
     public void Waehle(int z, Ausweg? weg)
     {
-        LagerFrage = null; if (weg is null || weg.Art == Auswegart.Schluss) { Schluss(Expeditionsstand.KriseOhneAusweg); return; } if (weg.Art == Auswegart.AndereRoute && (_andere ?? AndereRoute?.Invoke(this)) is { } r) { Umstellen(r); return; } Melde("berg.plan_geaendert", 9, 0, new[] { Leiter }).Mit(("grund", "lager_weg"), ("neu", weg.Art), ("von_lager", z));
+        LagerFrage = null; if (weg is null || weg.Art == Auswegart.Schluss) { if (Leute.Any(l => l.WarOben)) Schluss(Expeditionsstand.Fertig); else if (!Chef.M.Spieler && KleineresZiel?.Invoke(this) is { } klein) GibAuf(klein); /* reicht es für keine Route, nimmt er ein kleineres Ziel (P171) */ else Schluss(Expeditionsstand.KriseOhneAusweg); return; } if (weg.Art == Auswegart.AndereRoute && (_andere ?? AndereRoute?.Invoke(this)) is { } r) { Umstellen(r); return; } Melde("berg.plan_geaendert", 9, 0, new[] { Leiter }).Mit(("grund", "lager_weg"), ("neu", weg.Art), ("von_lager", z));
         if (weg.Art == Auswegart.WenigerLager && Letztes > 1) { Lager[z].GibAn(Lager[z - 1]); /* was dort noch liegt, kommt ins Lager darunter (FIX-13, Fund 57) */ Lager.RemoveAt(z); foreach (var x in Leute) { if (x.Wo >= z) x.Wo--; if (x.GemeldetWo >= z) x.GemeldetWo--; if (x.Gesehen is { } gs && gs.Wo >= z) x.Gesehen = (gs.Wo - 1, gs.Tag); if (x.RundeZiel >= z) x.RundeZiel--; if (x.Vermisst is { } v && v.Von >= z) x.Vermisst = v with { Von = v.Von - 1 }; } T(z); Berg.OhneLager(z); Berg.SeileNurBis(SeilBis); Angriff = null; }
-        else if (weg.Art == Auswegart.NurEinGipfelteam) Plan = Plan with { Bedarf = Plan.Bedarf.Select((q, i) => i == Plan.Bedarf.Length - 1 ? q with { MaterialKg = q.MaterialKg * .7, Rationen = q.Rationen * .6, Flaschen = q.Flaschen * .6, Kg = q.Kg * .62 } : q).ToArray(), Gipfelgruppen = 1 };
-        void T(int n) { var l = Plan.Lager.ToList(); l.RemoveAt(n - 1); var be = Plan.Bedarf.ToList(); be.RemoveAt(n - 1); var h = Plan.Hoehen.ToList(); h.RemoveAt(n - 1); Plan = Plan with { Lager = l, Bedarf = be.ToArray(), Hoehen = h.ToArray(), Gross = Math.Min(Plan.Gross >= n ? Plan.Gross - 1 : Plan.Gross, Math.Max(0, l.Count - 1)) }; }
+        else if (weg.Art == Auswegart.NurEinGipfelteam) Plan = FuerEinTeam();
+        void T(int n) { var l = Plan.Lager.ToList(); l.RemoveAt(n - 1); var be = Plan.Bedarf.ToList(); if (n == be.Count && n > 1) be[n - 2] = be[n - 1]; /* von dort geht es jetzt zum Gipfel, also gehört alles dafür dorthin */ be.RemoveAt(n - 1); var h = Plan.Hoehen.ToList(); h.RemoveAt(n - 1); var st = Plan.Stunden.ToList(); if (st.Count == h.Count + 1) { if (n < st.Count) st[n] += st[n - 1]; st.RemoveAt(n - 1); } Plan = Plan with { Stunden = st.ToArray(), Lager = l, Bedarf = be.ToArray(), Hoehen = h.ToArray(), Gross = Math.Min(Plan.Gross >= n ? Plan.Gross - 1 : Plan.Gross, Math.Max(0, l.Count - 1)) }; }
     }
 
     /// <summary>Kommt dem Leiter die nächste Etappe zu gefährlich vor, wartet er. Nach 14 Tagen wird es nicht mehr besser (P171).</summary>
@@ -385,10 +416,10 @@ public sealed partial class Expedition
         ["gefragt"] = new JsonArray(_gefragt.OrderBy(g => g.Key).Select(g => (JsonNode?)new JsonArray(g.Key.Item1, g.Key.Item2, g.Value.Lage, g.Value.Ja ? 1 : 0, (int)g.Value.Grund)).ToArray()),
         ["willen"] = SpeichereWillen(), ["spaehen"] = SpeichereSpaehen(), ["not"] = SpeichereNot(), ["rollen"] = SpeichereRollen(), ["funk"] = Funk, ["am_wetter"] = _amWetter, ["bericht"] = Wetterbericht, ["dienst"] = Quelle == Welt.Wetterquelle.EigenerDienst ? true : null, ["frei"] = Frei, ["neuland"] = _neuland, ["rekord"] = _rekord, ["zusammenhalt"] = Zusammenhalt.Speichern(), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()),
     };
-    private sealed record PlanStand(int Zahl, Geplant[] Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, int Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, double Mitte, double Von_, double Bis, double RundenTage, double Tage, Eingeteilt[] Leute, int[] ZuWenig, bool Gipfelseile = false, double FlascheKg = 6, int[]? Ohne = null)
+    private sealed record PlanStand(int Zahl, Geplant[] Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, int Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, double Mitte, double Von_, double Bis, double RundenTage, double Tage, Eingeteilt[] Leute, int[] ZuWenig, bool Gipfelseile = false, double FlascheKg = 6, int[]? Ohne = null, double[]? Stunden = null)
     {
-        public static PlanStand Von(Expeditionsplan p) => new((int)p.Zahl, p.Lager.ToArray(), p.Basis, p.Hoehen, p.Gross, p.Bedarf, (int)p.Reserve, p.Flaschen, p.Gipfelgruppe, p.Gipfelgruppen, p.Aufbau.Mitte, p.Aufbau.Von, p.Aufbau.Bis, p.RundenTage, p.Tage, p.Leute.ToArray(), p.ZuWenigHoehe.ToArray(), p.Gipfelseile, p.FlascheKg, p.Ohne.Count == 0 ? null : p.Ohne.ToArray());
-        public Expeditionsplan Plan() => new((Lagerzahl)Zahl, Lager, Basis, Hoehen, Gross, Bedarf, (Reserve)Reserve, Flaschen, Gipfelgruppe, Gipfelgruppen, (Mitte, Von_, Bis), RundenTage, Tage, Leute, new Dictionary<int, Rundenplan>(), ZuWenig) { Gipfelseile = Gipfelseile, FlascheKg = FlascheKg, Ohne = Ohne ?? Array.Empty<int>() };
+        public static PlanStand Von(Expeditionsplan p) => new((int)p.Zahl, p.Lager.ToArray(), p.Basis, p.Hoehen, p.Gross, p.Bedarf, (int)p.Reserve, p.Flaschen, p.Gipfelgruppe, p.Gipfelgruppen, p.Aufbau.Mitte, p.Aufbau.Von, p.Aufbau.Bis, p.RundenTage, p.Tage, p.Leute.ToArray(), p.ZuWenigHoehe.ToArray(), p.Gipfelseile, p.FlascheKg, p.Ohne.Count == 0 ? null : p.Ohne.ToArray(), p.Stunden);
+        public Expeditionsplan Plan() => new((Lagerzahl)Zahl, Lager, Basis, Hoehen, Gross, Bedarf, (Reserve)Reserve, Flaschen, Gipfelgruppe, Gipfelgruppen, (Mitte, Von_, Bis), RundenTage, Tage, Leute, new Dictionary<int, Rundenplan>(), ZuWenig) { Gipfelseile = Gipfelseile, FlascheKg = FlascheKg, Ohne = Ohne ?? Array.Empty<int>(), Stunden = Stunden ?? Array.Empty<double>() };
     }
     public static Expedition Laden(JsonObject o, Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Zufall wurf, Func<JsonObject, Mitglied> mitglied, Beziehungen? beziehungen = null, Abnutzung? abnutzung = null, double funkKommtDurch = .62)
     {

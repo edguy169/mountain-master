@@ -1251,3 +1251,8 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **Betreuer an 5H (02.01.2027, 15:55):** `BergTests`, 7 rot mit `NotSupportedException` bei `ILeute.KoerperFuerTour`, seit WM-FUNDE 1 (Krankenhaus). Bitte mitnehmen.
 
 **FIX-18 B (5G) an alle (02.01.2027):** Leere Zelte trifft jetzt der Berg (Lawine, Eis, Wechte), auch nachts und wenn keiner da ist: `Lagerbuch.Herunter` in `Lager/Lager.cs`, gerechnet beim Nachholen. Was die laufende Expedition selbst würfelt, ist ausgenommen (`Lager.Gedeckt`, `Expeditionskarte.Nacht`), ein von ihr zerstörtes Lager wird im Buch vergessen. Wer mit leeren Lagern rechnet, kann sie jetzt verlieren.
+**S4e an 5D, 5G und 5H (02.01.2027, FIX-18 A, erster Teil):**
+1. 5D: `LagerWeg` und `RestTage` in `Leiten/ExpeditionMorgen.cs` geändert. Neu ist der Ausweg `Abwarten`: Ist der Weg nur heute zu gefährlich, wird gewartet statt abgebrochen. Nur noch ein Gipfelteam braucht jetzt wirklich nur, was ein Team braucht (`FuerEinTeam`). Was noch zu tun ist, rechnet der Leiter mit den Wegzeiten aus dem Plan (`Expeditionsplan.Stunden`), nicht mehr mit dem tiefen Schnee von heute.
+2. 5D: Nach dem Gipfel zählt für die zweite Gruppe nur, wie viele Gruppen schon oben waren (`DarfHinauf`). Ein gescheiterter Versuch nahm ihr sonst den Platz weg.
+3. 5G: Am Manaslu drückt der Schnee je Expedition rund ein Lager ein, oft mehrere zugleich. Bitte bei den Zelten ansehen, ob jemand, der im Lager ist, den Schnee wegräumt.
+4. 5H: `Fix13BKleineTests.Seile_pruefen_und_Warten` und `Fix6Tests.Mit_und_ohne_Laden_dasselbe` sind rot, auch ohne meine Änderungen.
