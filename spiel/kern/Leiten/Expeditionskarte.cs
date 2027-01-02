@@ -12,7 +12,7 @@ namespace MountainMaster.Kern.Leiten;
 public sealed class Expeditionskarte : IExpeditionsberg
 {
     private readonly Vorausschau _v; private readonly IReadOnlyList<Mitglied> _wer, _mitLuft; private readonly Gelaende _g; private readonly WeltAmBerg _welt; private Wetterquelle _quelle; private readonly string _zone;
-    private readonly Dictionary<(int, bool), Etappenblick> _heute = new(); private DateOnly _tag; private double[]? _auf;
+    private readonly Dictionary<(int, bool, bool), Etappenblick> _heute = new(); private DateOnly _tag; private double[]? _auf;
     public Weg Hinauf { get; } public Weg Hinunter { get; }
     public bool OhneGipfel { get; init; }
     /// <summary>Je Lager die Nummer der Stelle, die dort beginnt. Vorne das Basislager mit 0, hinten der Gipfel.</summary>
@@ -73,9 +73,12 @@ public sealed class Expeditionskarte : IExpeditionsberg
         double ab = Liegt(hier) * .25; int a = hier, e = hier; while (a > 0 && Liegt(a - 1) > ab) a--; while (e < Hinauf.Stellen.Count - 1 && Liegt(e + 1) > ab) e++;
         return Enumerable.Range(a, e - a + 1).ToArray();
     }
-    public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
+    public Etappenblick Etappe(int von, DateOnly tag, bool flasche) => Etappe(von, tag, flasche, false);
+    /// <summary>Dieselbe Etappe für einen, der am Seil nicht hinaufgehen will (FIX-15, F32).</summary>
+    public Etappenblick OhneSeil(int von, DateOnly tag, bool flasche) => Etappe(von, tag, flasche, true);
+    private Etappenblick Etappe(int von, DateOnly tag, bool flasche, bool lose)
     {
-        if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche), out var b)) return b; bool gipfel = von == Lager.Length - 2, frei = gipfel ? !_seileOben : von >= _seileBis;
+        if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche, lose), out var b)) return b; bool gipfel = von == Lager.Length - 2, frei = lose || (gipfel ? !_seileOben : von >= _seileBis);
         double auf = 0, ab = 0, steil = 0, klettert = 0, klettertAb = 0, heil = 1, tot = 0, summe = 0, wert = 0, haken = 0, pendel = 0; var ursache = new double[6]; int schwerste = 0, n = Lager[von + 1] - Lager[von]; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0)); var eis = new List<(double Bis, double Droht)>(n); var hin = new (double Std, Bedrohung? Droht)[n]; var her = new (double Std, Bedrohung? Droht)[n];
         for (int i = 0; i < n; i++)
         {
@@ -97,7 +100,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Angeschlagene Stücke auf dem Weg: Reißt eines, gilt die Regel wie am Berg (P99), meist fängt der nächste Anker. ANNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
         double riss = 0, rissTot = 0;
         if (!frei) for (int i = Lager[von]; i < Lager[von + 1]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st && _v.U.Fixseile.Liegt(st)) foreach (var g in st.Glieder) foreach (var q in _v.U.Fixseile.An(st, tag).Where(q => q.Feld == g.Feld && q.Zustand == Geraetezustand.Angeschlagen)) { var aus = _v.U.Fixseile.Riss(wer[0].Geher, g.Feld, _v.U.Sicherung, _v.U.Rechnung, tag, 9); riss += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.Schlimm; rissTot += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.TotGesamt; }
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { SchneeHin = Boden(Lager[von], hin, tag), SchneeHer = Boden(Lager[von], her, tag), Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss, Lawinenstufe = ursache[(int)Unfallursache.Lawine] > 0 ? SchlimmsteLawine(ab0, hin, tag) : 0 };
+        return _heute[(von, flasche, lose)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { SchneeHin = Boden(Lager[von], hin, tag), SchneeHer = Boden(Lager[von], her, tag), Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss, Lawinenstufe = ursache[(int)Unfallursache.Lawine] > 0 ? SchlimmsteLawine(ab0, hin, tag) : 0 };
     }
     /// <summary>Was unter den Füßen liegt, nach denselben Regeln wie Feld für Feld: Schneetiefe, Spur und Boden, gewichtet mit der Zeit, in der sie dort gehen. Am Seil geklettert wird extra gerechnet.</summary>
     private Schneeteil[] Boden(int erste, IReadOnlyList<(double Std, Bedrohung? Droht)> zeit, DateOnly tag)

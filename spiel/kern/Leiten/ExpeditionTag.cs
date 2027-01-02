@@ -170,14 +170,16 @@ public sealed partial class Expedition
             foreach (var x in oben.ToArray())
             {
                 bool luft = welche && MitFlasche(x); if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
-                NutzeAb(x, b, oben, x.Heute == Tagwerk.WegVorbereiten); double eigen = h * Eigen(x, oben), ab = !legtAb || last <= OhneLast ? 1 : _abgelegt.Contains(x.Nummer) ? 0 : LegtAb(x, i, eigen, rest, last, uhr, b, luft);
-                if (ab > 0) Geht(x, i, i + 1, eigen * ab, uhr, last, b); if (ab < 1) { _abgelegt.Add(x.Nummer); if (x.M.Lebt) Geht(x, i, i + 1, eigen * (1 - ab) * (1 + .34 * OhneLast) / (1 + .34 * last), uhr + eigen * ab, OhneLast, b); } if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
-                if (zurueck && x.M.Lebt) Geht(x, i + 1, i, b.Ab(Tempo(x)) * teil, uhr + h, 0, b, true);
-                if (Trifft(x, b, i, uhr + h / 2, oben, teil, zurueck ? Richtung.HinUndHer : Richtung.Hinauf, 1 + .34 * last)) { Erreicht(x, i, .5 * teil); oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
+                // Wer am beschädigten Seil vorbei ohne Seil geht, braucht länger und hängt an nichts (F32)
+                var bx = Wahl(i + 1, x) == Seilwahl.OhneSeil ? Berg.OhneSeil(i, Heute, false) : b;
+                NutzeAb(x, bx, oben, x.Heute == Tagwerk.WegVorbereiten); double eigen = h * Eigen(x, oben) * (bx == b ? 1 : Math.Max(1, bx.Stunden / Math.Max(.1, b.Stunden))), ab = !legtAb || last <= OhneLast ? 1 : _abgelegt.Contains(x.Nummer) ? 0 : LegtAb(x, i, eigen, rest, last, uhr, bx, luft);
+                if (ab > 0) Geht(x, i, i + 1, eigen * ab, uhr, last, bx); if (ab < 1) { _abgelegt.Add(x.Nummer); if (x.M.Lebt) Geht(x, i, i + 1, eigen * (1 - ab) * (1 + .34 * OhneLast) / (1 + .34 * last), uhr + eigen * ab, OhneLast, bx); } if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
+                if (zurueck && x.M.Lebt) Geht(x, i + 1, i, bx.Ab(Tempo(x)) * teil, uhr + h, 0, bx, true);
+                if (Trifft(x, bx, i, uhr + h / 2, oben, teil, zurueck ? Richtung.HinUndHer : Richtung.Hinauf, 1 + .34 * last)) { Erreicht(x, i, .5 * teil); oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
                 else if (teil >= 1) Erreicht(x, i, 1); if (oben.Contains(x) && x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }).Mit(("stunden", Math.Max(1, (int)Math.Round(h)))); }
             }
             // Ein Schaden, den man sehen kann, fällt auf, wenn einer daran hinaufgeht, auch wenn er nicht danach sucht. Dann werden diese Seile geprüft (FIX-13, Fund 69)
-            if (teil >= 1 && oben.Count > 0 && i + 1 <= Letztes && Lager[i + 1] is { Steht: true, SeileFraglich: false } && Berg.SiehtSchaden(oben.Select(x => x.M).ToArray(), i + 1, Heute)) Lager[i + 1].SeileFraglich = true;
+            if (teil >= 1 && oben.Count > 0 && i + 1 <= Letztes && Lager[i + 1] is { Steht: true, SeileFraglich: false } && Berg.SiehtSchaden(oben.Select(x => x.M).ToArray(), i + 1, Heute)) { Lager[i + 1].SeileFraglich = true; SeilschadenGesehen(i + 1, oben); }
             uhr += h; rest -= h; Berg.Tritt(i, teil, Heute, uhr);
         }
         _inGruppe = 0; _angekommen = uhr; return oben;
@@ -367,8 +369,8 @@ public sealed partial class Expedition
         double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter);
         // Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor (EICHEN-D)
         // Wie lange es hinauf dauert, schätzt der Leiter, und er irrt sich dabei so weit wie bei den Tagen (P68). Sonst käme nie jemand später an als ausgemacht (EICHEN-N Punkt 5)
-        double gedacht = hinauf * P.Lager.Irrtum(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung), _w.Uniform(-1, 1));
-        double los = L.Aufbruch(f, gedacht, b.Gefroren * t.Max(Tempo), Math.Min(L.Ankunft, umkehr)) ?? (umkehr < L.Ankunft ? L.Frueheste : 0), oben = los + hinauf; bool freund = f.Sympathie(chef) >= Leiterregeln.FreundAb;          // sein Wort gab er, als sie die Zeit ausmachten
+        double gedacht = hinauf * (an.Irrt ?? P.Lager.Irrtum(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung), _w.Uniform(-1, 1)));
+        double los = L.Aufbruch(f, gedacht, b.Gefroren * t.Max(Tempo), Math.Min(L.Ankunft, umkehr)) ?? (umkehr < L.Ankunft ? L.Frueheste : 0); if (an.Los is { } zugesagt) los = Verschoben(an.Leute.Length == t.Count ? zugesagt : los, an.Versatz, umkehr); double oben = los + hinauf; bool freund = f.Sympathie(chef) >= Leiterregeln.FreundAb;          // sein Wort gab er, als sie die Zeit ausmachten
         Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t)).Mit(("los_uhr", ((los % 24) + 24) % 24), ("stunden", Math.Max(1, (int)Math.Round(gedacht))));
         void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
@@ -424,7 +426,7 @@ public sealed partial class Expedition
         dunkel = oben + hinunter > 19;
         if (oben > umkehr)
         {
-            Melde("berg.umkehrzeit", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }).Mit(("stunden", Math.Max(1, (int)Math.Round(oben - umkehr)))); f = Jetzt(fuehrer); bool frei = f.Nummer == Leiter || L.FreieHand(chef, f), haelt = L.HaeltAbsprache(f, f.Nummer == Leiter ? null : chef, fuehrer.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, f.Nummer != Leiter && freund); if (frei && f.Nummer != Leiter) Melde("berg.freie_hand", umkehr, Letztes, new[] { fuehrer.Nummer }); if (Funk && f.Nummer != Leiter && (frei || haelt)) Melde(frei ? "berg.leiter_sagt_ja" : "berg.leiter_sagt_nein", umkehr, Letztes, new[] { Leiter }).Mit(("worauf", "weitergehen"), ("stunden", Math.Max(1, (int)Math.Round(oben - umkehr))));
+            Melde("berg.umkehrzeit", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }).Mit(("stunden", Math.Max(1, (int)Math.Round(oben - umkehr)))); f = Jetzt(fuehrer); bool befohlen = Chef.M.Spieler && f.Nummer != Leiter && Funk && Spaet != Spaetregel.WieImmer, frei = befohlen ? Spaet == Spaetregel.Weiter : f.Nummer == Leiter || L.FreieHand(chef, f), haelt = L.HaeltAbsprache(f, f.Nummer == Leiter ? null : chef, fuehrer.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, f.Nummer != Leiter && freund); if (frei && f.Nummer != Leiter) Melde("berg.freie_hand", umkehr, Letztes, new[] { fuehrer.Nummer }); if (Funk && f.Nummer != Leiter && (frei || haelt)) Melde(frei ? "berg.leiter_sagt_ja" : "berg.leiter_sagt_nein", umkehr, Letztes, new[] { Leiter }).Mit(("worauf", "weitergehen"), ("stunden", Math.Max(1, (int)Math.Round(oben - umkehr))));
             var weiter = Sicht(b, f, 1.1) with { Stunden = oben - umkehr, Chance = b.Chance * .4, Nacht = dunkel, KaltDanach = KaltNach(fuehrer, Letztes, umkehr, oben - umkehr, hinunter, fuehrer.M.Koerper.Flasche) }; bool traut = E.Gefahr(f, weiter) <= E.Grenze(f, Umstand(fuehrer, Letztes, true));
             if (haelt && !frei || !traut)
             {

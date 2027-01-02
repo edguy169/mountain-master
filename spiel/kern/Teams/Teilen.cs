@@ -61,7 +61,18 @@ public sealed partial class Gemeinschaft
     /// <summary>Dürfen sie? Gefragt wird einmal, zuerst ohne Gegenleistung, dann erzählt man, was man über den Berg weiß.</summary>
     private bool Darf(Team von, Team wer)
     {
-        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); return ja;
+        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); if (Eigenes(von)) _leihfrage ??= (von.Nr, wer.Nr); return ja;
+    }
+
+    // ---- Der Spieler führt das Team, dem die Seile und Lager gehören: Er wird gefragt (FIX-15, F24) ----
+    private (int Von, int Wer)? _leihfrage;
+    private static bool Eigenes(Team t) => t.Expedition is { } x ? x.Chef.M.Spieler : t.Art == Teamart.Spieler && t.Sprecher().Spieler;
+    /// <summary>Wer an die eigenen Seile oder in die Zelte will, solange der Spieler nichts dazu gesagt hat. Bis dahin gilt, was seine Figur gesagt hat.</summary>
+    public (Team Von, Team Wer, bool Darf)? Leihfrage => _leihfrage is { } f && Teams.FirstOrDefault(t => t.Nr == f.Von) is { AmBerg: true } a && Teams.FirstOrDefault(t => t.Nr == f.Wer) is { AmBerg: true } b && _erlaubt.TryGetValue((f.Von, f.Wer), out bool ja) ? (a, b, ja) : null;
+    /// <summary>null lässt es, wie es ist. Nur wenn sie erzählen, was sie wissen, heißt <paramref name="gegenWissen"/>.</summary>
+    public void AntworteLeihen(bool? darf, bool gegenWissen = false)
+    {
+        var f = Leihfrage; _leihfrage = null; if (f is { } q && darf is { } ja) Sag(q.Von, q.Wer, ja, gegenWissen ? Angebot.Wissen : Angebot.Nichts);
     }
 
     /// <summary>Was vorher ausgemacht ist, wird am Berg nicht noch einmal gefragt (P235).</summary>
@@ -70,7 +81,11 @@ public sealed partial class Gemeinschaft
     /// <summary>Der Leiter fragt den anderen. Wer etwas anbietet, muss es danach auch tun.</summary>
     public bool FragNach(Team von, Team wer, Angebot bietet)
     {
-        var chef = von.Sprecher(); var fragt = wer.Sprecher(); var wann = Uhr(wer); bool ja = L.DarfMitbenutzen(chef.Jetzt(wann), chef.Mag?.Invoke(fragt.Nummer) ?? 50, bietet, SindKonkurrenten(von, wer)); bool neu = !_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool alt) || alt != ja; _erlaubt[(von.Nr, wer.Nr)] = ja;
+        var chef = von.Sprecher(); var fragt = wer.Sprecher(); return Sag(von, wer, L.DarfMitbenutzen(chef.Jetzt(Uhr(wer)), chef.Mag?.Invoke(fragt.Nummer) ?? 50, bietet, SindKonkurrenten(von, wer)), bietet);
+    }
+    private bool Sag(Team von, Team wer, bool ja, Angebot bietet)
+    {
+        var chef = von.Sprecher(); var fragt = wer.Sprecher(); bool neu = !_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool alt) || alt != ja; _erlaubt[(von.Nr, wer.Nr)] = ja;
         if (ja && bietet.HasFlag(Angebot.Wissen) && fragt.Karte is { } k && chef.Karte is { } c) Erzaehle(c, k, Felder(von), Leiten.Erzaehlt.Alles);
         if (neu) { if (wer.Tour is { } t && Naechste(t) is { } g && (ja || bietet != Angebot.Nichts)) t.Melde(g, ja ? "berg.teilen_erlaubt" : "berg.teilen_abgelehnt").Mit(("anderer", chef.Nummer), ("gegen", bietet == Angebot.Nichts ? "nichts" : "wissen"), ("konkurrenten", SindKonkurrenten(von, wer))); }
         return ja;

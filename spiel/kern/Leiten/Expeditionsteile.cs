@@ -162,13 +162,15 @@ public sealed class Expeditionslager
     public int SeileSeit { get; internal set; }
     /// <summary>Seit der letzten Prüfung hat es dort gestürmt, viel geschneit oder eine Lawine gegeben, oder jemand hat im Vorbeigehen einen Schaden gesehen. Dann wird geprüft, ohne die Woche abzuwarten (FIX-13, Fund 59).</summary>
     public bool SeileFraglich { get; internal set; }
+    /// <summary>Was der Leiter oder der Betroffene zum beschädigten Seil gesagt hat, und wann (F32).</summary>
+    public Seilwahl Seilwahl { get; internal set; } public int SeilwahlTag { get; internal set; }
     /// <summary>Einheiten Medizin (P326).</summary>
     public int Medizin { get; internal set; }
     /// <summary>Was unten zuletzt über dieses Lager bekannt war: an welchem Tag, wie viele Rationen, wie viele Leute, ob es stand.</summary>
     public (int Tag, double Rationen, int Leute, bool Stand) Gemeldet { get; internal set; }
 
-    internal JsonObject Speichern() { var o = new JsonObject { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, Depot.MaterialKg, Depot.Rationen, Depot.Flaschen, WegVorher, SeileFraglich ? 1.0 : 0.0), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) }; if (EssenSeit > 0) o["essen_seit"] = EssenSeit; if (Verweht > 0) o["verweht"] = Verweht; return o; }
-    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], Depot = (w[4], w.Length > 5 ? w[5] : 0, w.Length > 6 ? w[6] : 0), WegVorher = w.Length > 7 ? w[7] : 0, SeileFraglich = w.Length > 8 && w[8] > 0, SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, EssenSeit = o["essen_seit"]?.GetValue<int>() ?? 0, Verweht = o["verweht"]?.GetValue<double>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
+    internal JsonObject Speichern() { var o = new JsonObject { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, Depot.MaterialKg, Depot.Rationen, Depot.Flaschen, WegVorher, SeileFraglich ? 1.0 : 0.0), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) }; if (Seilwahl != Seilwahl.Dranhaengen) o["seilwahl"] = new JsonArray((int)Seilwahl, SeilwahlTag); if (EssenSeit > 0) o["essen_seit"] = EssenSeit; if (Verweht > 0) o["verweht"] = Verweht; return o; }
+    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); var seil = o["seilwahl"] as JsonArray; return new() { Seilwahl = (Seilwahl)(seil?[0]!.GetValue<int>() ?? 0), SeilwahlTag = seil?[1]!.GetValue<int>() ?? 0, Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], Depot = (w[4], w.Length > 5 ? w[5] : 0, w.Length > 6 ? w[6] : 0), WegVorher = w.Length > 7 ? w[7] : 0, SeileFraglich = w.Length > 8 && w[8] > 0, SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, EssenSeit = o["essen_seit"]?.GetValue<int>() ?? 0, Verweht = o["verweht"]?.GetValue<double>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
 }
 
 /// <summary>Wie eine Etappe an einem Tag aussieht, so wie es die Leute erwarten.</summary>
@@ -232,6 +234,8 @@ public sealed record Wegblick(double[] Droht, double Tot, double Summe, double A
 public enum Wetterhindernis : byte { Nichts, Wind, Niederschlag, Sicht }
 public interface IExpeditionsberg
 {
+    /// <summary>Die Etappe für einen, der das Seil nicht benutzt. Ohne eigene Rechnung wie mit Seil.</summary>
+    Etappenblick OhneSeil(int von, DateOnly tag, bool flasche) => Etappe(von, tag, flasche);
     Phase Wetter(DateOnly tag);
     /// <summary>Was an diesem Tag dort oben gegen das Gehen spricht. Wolken allein halten keinen auf (FIX-13).</summary>
     Wetterhindernis Hindert(int lager, DateOnly tag) => Wetter(tag) == Phase.Gut ? Wetterhindernis.Nichts : Wetterhindernis.Wind;

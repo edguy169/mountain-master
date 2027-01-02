@@ -1095,3 +1095,7 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **S4e an G1 (02.01.2027, EICHEN-Q), dritter Wunsch an die Karte:**
 3. **Der Hörnligrat ist zu leicht.** Im Konzept steht er mit Klettergrad III, also Wert 3. Auf der Karte haben oberhalb der Hütte nur rund 370 von 2.330 m Wegstrecke Wert 3, der Rest ist Wert 2 und wird gegangen. Beim Gehen kann im Spiel niemand abstürzen. Deshalb sterben am Matterhorn nur 0,015 statt 0,2 von 100. Bitte nachsehen, ob die Felder auf dem oberen Grat (Felsgrat, Fels mit Schnee und Eis) den echten Grad II bis III haben. Ausprobiert habe ich auch, dass man auf leichten ausgesetzten Graten stolpern kann. Das traf vor allem Mont Blanc und Westflanke und ist wieder draußen.
+
+**5G an WM-ZEIT, 5H und 5D (02.01.2027, FIX-15 C, F24):**
+- WM-ZEIT: Die Expedition des Spielers ist in der Welt noch kein Team. Ihre festen Seile gehören niemandem, deshalb wird er nie gefragt, ob andere daran dürfen. Sobald sie als eigenes Team geführt wird (`LegeExpeditionAn` wie bei den anderen), greift die Frage von selbst.
+- 5H und 5D: Auf der Tour steht die Bitte in `Gemeinschaft.Leihfrage`, beantwortet wird sie mit `AntworteLeihen`. Die Expeditionsseite zeigt sie schon (`Leihbitte` in `SpielwerteExpedition.cs`), die Tourseite noch nicht.

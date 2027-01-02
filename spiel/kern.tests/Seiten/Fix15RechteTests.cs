@@ -74,6 +74,8 @@ public static class Fix15RechteTests
         using var t = Everest(9); var x = Ex(t); int ich = Mitglied(x); x.Beziehungen!.Setze(x.Leiter, ich, 95, 95); x.GibRolle(Teamrolle.Materialchef, ich); Setze(x.Lager[1], "Steht", true);
         var andere = x.Da.First(p => p.Nummer != ich && p.Nummer != x.Leiter && !p.Hochtraeger && p.Wo == 0); x.Funk = true; t.Klick("einteilen"); t.Klick("einteilen");
         var fremd = t.Werte["gruppen"]!.AsArray().FirstOrDefault(g => g!["leute"]!.ToJsonString().Contains(andere.M.Wer.Vorname) && g!["aendern"]!.GetValue<bool>()); if (fremd is null) throw new PruefungFehlt("er darf die anderen einteilen"); t.Klick("aendern", ("gruppe", fremd["nr"]!.DeepClone()));
+        // Das Blatt steht erst auf der eigenen Figur, wenn sie in derselben Gruppe ist: dann die andere dazu und sich selbst heraus
+        bool An(int n) => t.Werte["leute"]!.AsArray().Any(l => l!["id"]!.GetValue<string>() == n.ToString() && l!["an"]!.GetValue<bool>()); if (!An(andere.Nummer)) t.Klick("person", ("id", andere.Nummer.ToString())); if (An(ich)) t.Klick("person", ("id", ich.ToString()));
         Console.WriteLine("       " + string.Join(", ", t.Werte["am_berg"]!.AsArray().Select(a => a!["name"]))); Ist.Wahr(Ids(t, "am_berg").All(id => Art(id) == (int)Tagwerk.LastenTragen) && Ids(t, "am_berg").Length > 0, "Lasten, sonst nichts"); Ist.Gleich(0, Waehlbar(t).Length, "im Lager bestimmt weiter der Leiter");
     }
 }
