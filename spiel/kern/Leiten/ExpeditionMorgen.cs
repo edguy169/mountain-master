@@ -163,8 +163,10 @@ public sealed partial class Expedition
 
     private void LagerWeg()
     {
-        int z = _zerstoert.Max(); _zerstoert.Clear(); if (z > Fest) { if (Angriff is { } g) { g.Zurueck = true; g.Grund = Umkehrgrund.Verhaeltnisse; } return; } var chef = Jetzt(Chef); var b = Berg.Etappe(z - 1, Heute, false); double gef = E.Gefahr(chef, Sicht(b, chef, 2)); int fit = Uebrig.Leute; var wege = new List<Ausweg> { new(Auswegart.Reparieren, RestTage(), gef, 2) };
-        if (Letztes > 1 && z < Letztes && b.Stunden + Berg.Etappe(z, Heute, false).Stunden <= 9 * 1.1) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, gef + 8), 4)); wege.Add(new(Auswegart.NurEinGipfelteam, RestTage() * .8, Math.Min(100, gef + 4), 2));
+        int z = _zerstoert.Max(); _zerstoert.Clear(); if (z > Fest) { if (Angriff is { } g) { g.Zurueck = true; g.Grund = Umkehrgrund.Verhaeltnisse; } return; } var chef = Jetzt(Chef);
+        // Neu aufgebaut wird nach dem Sturm. Der Wind, der das Lager heute zerlegt hat, zählt für den Weg dorthin nicht (WETTER Punkt 1)
+        var danach = Enumerable.Range(0, 10).Select(i => Heute.AddDays(i)).FirstOrDefault(d => Berg.Wetter(d) == Phase.Gut, Heute); var b = Berg.Etappe(z - 1, danach, false); double gef = E.Gefahr(chef, Sicht(b, chef, 2) with { Wetter = danach == Heute ? Sicht(b, chef, 2).Wetter : Bergwetter.Gut }); int fit = Uebrig.Leute; var wege = new List<Ausweg> { new(Auswegart.Reparieren, RestTage(), gef, 2) };
+        if (Letztes > 1 && z < Letztes && b.Stunden + Berg.Etappe(z, danach, false).Stunden <= 9 * 1.1) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, gef + 8), 4)); wege.Add(new(Auswegart.NurEinGipfelteam, RestTage() * .8, Math.Min(100, gef + 4), 2));
         _andere = AndereRoute?.Invoke(this); if (_andere is { } r) wege.Add(new(Auswegart.AndereRoute, r.Plan.Aufbau.Mitte + r.MehrTage + 3, r.Gefahr, 2, AndereRoute: true));
         // Gipfel und Route sind zwei Ziele (P183): Wem der Gipfel viel wichtiger ist, dem steht die andere Route vorn, sonst steht sie ganz hinten
         if (Chef.M.Spieler) { LagerFrage = (z, Gewichte is { } gw && Krisenregeln.RouteWechseln(gw.Gipfel, gw.Route) == Routenwechsel.Gern ? wege.OrderByDescending(w => w.AndereRoute).ToList() : wege); return; }
