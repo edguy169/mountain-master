@@ -20,7 +20,7 @@ public static class GefahrenTests
     public static void Lawinen()
     {
         // Je Querung eines Hangs von 280 m, und wie oft eine von selbst kommt
-        foreach (var (stufe, loest, selbst) in new[] { (Lawinenstufe.Ruhig, 100000, 100000), (Lawinenstufe.Maessig, 20000, 10000), (Lawinenstufe.Gross, 1000, 1000), (Lawinenstufe.SehrGross, 200, 100) })
+        foreach (var (stufe, loest, selbst) in new[] { (Lawinenstufe.Ruhig, 20000, 100000), (Lawinenstufe.Maessig, 5000, 10000), (Lawinenstufe.Gross, 1000, 1000), (Lawinenstufe.SehrGross, 200, 100) })
         {
             Nahe(Eins(loest), R.LoestAus(stufe, 37, 280, false), 1e-9, $"{stufe} ausgelöst"); Nahe(Eins(selbst), R.VonSelbst(stufe), 1e-9, $"{stufe} von selbst");
             foreach (var (grad, mal) in new[] { (25, 0.0), (32, .25), (37, 1), (45, 2), (55, .5) }) Nahe(mal * Eins(loest), R.LoestAus(stufe, grad, 280, false), 1e-9, $"{grad} Grad");

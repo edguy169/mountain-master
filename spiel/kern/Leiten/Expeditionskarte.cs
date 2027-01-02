@@ -324,6 +324,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         return weg;
     }
+    public double LagerDroht(int feld, DateOnly tag, double nochSchneeCm = 0) => Math.Min(1, (nochSchneeCm > 0 ? _v.U.Gefahren.LawinenNachSchnee(feld, tag, 20, nochSchneeCm) : _v.U.Gefahren.LawinenJeTag(feld, tag, 20)) + _g.Serac[feld] * _v.U.Gefahren.R.SeracKarte);
     private readonly Dictionary<int, (Unfallursache Woran, int Feld)> _woran = new();
     /// <summary>Ein Zelt schützt nicht vor Lawinen und Eisschlag. Wer darin liegt, den trifft es wie unterwegs, und graben können nur die anderen, die auch dort waren (EICHEN-C).</summary>
     public (Unfallursache Woran, Unfallfolge Folge)? ImLager(int lager, int leute, Zufall w)

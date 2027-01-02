@@ -88,7 +88,7 @@ public sealed partial class Expedition
     /// </summary>
     private bool WegZuGefaehrlich(Gipfelangriff an, Expeditionsteilnehmer[] team, int wo)
     {
-        an.Gefaehrlich = false; if (Berg.Wetter(Heute) != Phase.Gut || Chef.M.Spieler && SelbstEinteilen) return false; double los = Aufbruch(team.ToList(), wo, wo + 1); var nein = team.Where(x => x.Wo == wo && !x.Hochtraeger && !x.M.Spieler && !TrautSich(x, wo, wo + 1, los)).ToArray(); int reicht = Allein || Leute.Count == 1 ? 1 : 2;
+        an.Gefaehrlich = false; if (Berg.Wetter(Heute) == Phase.Sturm || Chef.M.Spieler && SelbstEinteilen) return false; double los = Aufbruch(team.ToList(), wo, wo + 1); var nein = team.Where(x => x.Wo == wo && !x.Hochtraeger && !x.M.Spieler && !TrautSich(x, wo, wo + 1, los)).ToArray(); int reicht = Allein || Leute.Count == 1 ? 1 : 2;
         if (TrautSich(Chef, wo, wo + 1, los) && (nein.Length == 0 || team.Length - nein.Length >= reicht)) { an.GefahrGewartet = 0; if (nein.Length == 0) return false; foreach (var x in nein) { SteigtAus(x); Melde("berg.umkehr", 7, wo, werte: new[] { Ort(wo + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Umkehrgrund.Verhaeltnisse)); } an.Leute = an.Leute.Where(n => nein.All(x => x.Nummer != n)).ToArray(); return false; }
         an.Gefaehrlich = true; double essen = wo == 0 ? 99 : Lager[wo].Rationen / Math.Max(1, team.Length); if (L.WieLangeWarten(HoeheVon(wo), essen) is { } t && ++an.GefahrGewartet > Math.Min(t, UntenHoechstens)) { an.Zurueck = true; an.Grund = Umkehrgrund.Verhaeltnisse; } return true;
     }

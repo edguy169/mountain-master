@@ -70,13 +70,20 @@ public sealed class Gefahrenlage
     }
 
     /// <summary>Liegt an dieser Stelle Schnee, der abgehen kann?</summary>
-    internal bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month);
+    internal bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month) && !_welt.Schnee.AltFest(_welt.Schnee.Hoehenstufe(_g.Z[f]), tag);
 
     /// <summary>
     /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und wie viel davon aus welcher Richtung kommt (WETTER Punkt 3).
     /// ANNAHME: Sie haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee.
     /// </summary>
     public double LawinenJeTag(int f, DateOnly tag, double uhr) => LawinenJeTag(f, tag, uhr, out _);
+    /// <summary>Was dort droht, wenn noch so viele Zentimeter Schnee dazukommen: dieselben Hänge mit der Stufe, die der Schnee dann hat. So schätzt ein Team vor einem Sturm, ob ein Lager noch sicher ist (EICHEN-Q).</summary>
+    public double LawinenNachSchnee(int f, DateOnly tag, double uhr, double cm)
+    {
+        byte maske = _g.LawinenRichtung[f]; if (maske == 0) return 0; var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]); double p = 0;
+        for (int d = 0; d < 8; d += 2) if (Gelaende.LawinenAnteil(maske, d) is > 0 and var teil) { var l = _welt.Schnee.LawinenstufeBei(schnee.Neuschnee(stufe, d) + cm); p += (double)_g.Lawinen[(int)l][f] * teil * R.VonSelbst(l); }
+        return p;
+    }
     /// <param name="am">Die Stufe, von der dort am meisten droht.</param>
     private double LawinenJeTag(int f, DateOnly tag, double uhr, out Lawinenstufe am)
     {

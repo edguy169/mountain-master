@@ -285,6 +285,9 @@ public interface IExpeditionsberg
     void SeileNurBis(int lager) { }
     /// <summary>Auch über dem letzten Lager hängen jetzt Seile an den steilen Stellen.</summary>
     void SeileZumGipfel(bool liegen) { }
+    /// <summary>Wie oft eine Lawine oder Eis in einer Nacht über dieses Feld kommt, auf dem ein Lager steht (EICHEN-Q).</summary>
+    /// <param name="nochSchneeCm">So viel Schnee käme bis dahin noch dazu.</param>
+    double LagerDroht(int feld, DateOnly tag, double nochSchneeCm = 0) => 0;
     /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
     /// <summary>Was einem geschieht, der in dem Lager schlief, das gerade weggerissen wurde. null, wenn nur die Zelte im Sturm brachen.</summary>

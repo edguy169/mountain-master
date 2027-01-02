@@ -55,7 +55,7 @@ public sealed partial class Expedition
     public bool GiltNoch(Tagesauftrag a) => !ZiehtAb || a.Nach <= a.Von && a.Was is not (Tagwerk.Gipfelgang or Tagwerk.WegVorbereiten);
     private IReadOnlyList<Tagesauftrag> Abzug()
     {
-        bool sturm = Berg.Wetter(Heute) == Phase.Sturm; return Da.Select(x => x.Erkundet is not null ? new Tagesauftrag(x.Nummer, Tagwerk.Erkunden, x.Wo, 0) : x.Wo == 0 || sturm && !MussHinunter(x) && Lager[x.Wo].Rationen >= Da.Count(o => o.Wo == x.Wo) ? new(x.Nummer, Tagwerk.Ruhen, x.Wo, x.Wo) : new(x.Nummer, Tagwerk.Hinunter, x.Wo, 0, x.Wo)).ToArray();
+        bool sturm = Berg.Wetter(Heute) == Phase.Sturm; var r = Da.Select(x => x.Erkundet is not null ? new Tagesauftrag(x.Nummer, Tagwerk.Erkunden, x.Wo, 0) : x.Wo == 0 || sturm && !MussHinunter(x) && Lager[x.Wo].Rationen >= Da.Count(o => o.Wo == x.Wo) ? new(x.Nummer, Tagwerk.Ruhen, x.Wo, x.Wo) : new(x.Nummer, Tagwerk.Hinunter, x.Wo, 0, x.Wo)).ToDictionary(a => a.Wer); BleibenOderHinunter(r); return r.Values.ToArray();
     }
     /// <summary>Er wurde geholt oder ist heimgegangen. War er der Leiter, übernimmt gleich ein anderer.</summary>
     internal void NachAbholung() { if (Stand != Expeditionsstand.Laeuft) return; if (!Da.Any()) Keiner(); else if (!Chef.Da) { NeuerLeiter(); Melde("berg.plan_geaendert", 7, 0, new[] { Leiter }).Mit(("grund", "neuer_leiter")); } Abschluss(); }
@@ -186,8 +186,9 @@ public sealed partial class Expedition
     /// <summary>Kommt dem Leiter die nächste Etappe zu gefährlich vor, wartet er. Nach 14 Tagen wird es nicht mehr besser (P171).</summary>
     private void ZuGefaehrlich()
     {
-        int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) != Phase.Gut) return; var chef = Jetzt(Chef); chef.Energie = 80; var weg = Berg.Etappe(e, Heute, false); bool keiner = NaechstesLager <= Letztes && Da.All(t => t.M.Wer[weg.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] < weg.Schwerste + 1);          // kann hier niemand Seile legen, hilft nur eine andere Route
-        if (!keiner && TrautSich(Chef, 0, e + 1)) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < GefahrTage) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, Umstand(Chef, e)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
+        int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) == Phase.Sturm) return; var chef = Jetzt(Chef); chef.Energie = 80; var weg = Berg.Etappe(e, Heute, false); bool keiner = NaechstesLager <= Letztes && Da.All(t => t.M.Wer[weg.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] < weg.Schwerste + 1);          // kann hier niemand Seile legen, hilft nur eine andere Route
+        if (!keiner && TrautSich(Chef, 0, e + 1)) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (Berg.Wetter(Heute) != Phase.Gut || ++_ungefaehrlich < GefahrTage) return;          // bei schlechtem Wetter warten sie auch, aufgeben tun sie erst nach vielen guten Tagen (EICHEN-Q)
+        if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, Umstand(Chef, e)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
     }
 
     // ---- Zum Gipfel (P177, P236, P237) -------------------------------------------------------------------------------------------------------------------------------
@@ -294,7 +295,7 @@ public sealed partial class Expedition
     private void Oben_(Gipfelangriff an, Expeditionsteilnehmer[] team)
     {
         if (an.Zurueck) return; if (team.Any(x => x.M.Koerper.Hoehenkrankheit >= 46 || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || Schwer(x)) || team.Length < 2 && Leute.Count > 1 && !Allein) { an.Zurueck = true; an.Grund = team.Any(x => x.M.Koerper.Leiden.Any(l => Koerperregeln.IstVerletzung(l.Art) && l.Stufe >= Stufe.Mittel)) ? Umkehrgrund.Unfall : Umkehrgrund.Krank; return; }
-        int wo = team.Min(x => x.Wo); if (!(wo == Letztes && Gipfelwetter) && team.Any(MussHinunter)) { an.Zurueck = true; an.Grund = Umkehrgrund.Kraft; return; } if (wo < Letztes && KommtNichtWeiter(an, team, wo)) return; an.WartetHeute = WartetAufsFenster(an, wo); if (an.WartetHeute || an.Zurueck) return; if (wo < Letztes && WegZuGefaehrlich(an, team, wo)) { an.WartetHeute = true; return; } if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) { an.Zurueck = true; an.Grund = WetterReicht(Letztes) ? Umkehrgrund.Kraft : Umkehrgrund.Wetter; } return; } if (Gipfelwetter) return; WartetOben(an, team);
+        int wo = team.Min(x => x.Wo); if (!(wo == Letztes && Gipfelwetter) && team.Any(x => MussHinunter(x))) { an.Zurueck = true; an.Grund = Umkehrgrund.Kraft; return; } if (wo < Letztes && KommtNichtWeiter(an, team, wo)) return; an.WartetHeute = WartetAufsFenster(an, wo); if (an.WartetHeute || an.Zurueck) return; if (wo < Letztes && WegZuGefaehrlich(an, team, wo)) { an.WartetHeute = true; return; } if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) { an.Zurueck = true; an.Grund = WetterReicht(Letztes) ? Umkehrgrund.Kraft : Umkehrgrund.Wetter; } return; } if (Gipfelwetter) return; WartetOben(an, team);
     }
     /// <summary>
     /// Ausgeruht, und trotzdem reicht die Kraft nicht bis ins nächste Lager: Warten hilft dann nicht (FIX-13, Fund 29, vorher saßen sie so bis zum Ende der Zeit). Nach drei solchen Tagen geht, wer es nicht schafft, aus dem Gipfelteam, die anderen gehen weiter.

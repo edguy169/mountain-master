@@ -59,17 +59,21 @@ public static class ExpeditionTests
     public sealed class Testberg : IExpeditionsberg
     {
         private readonly Phase[] _wetter; private readonly DateOnly _von; private readonly double[] _h; private readonly double _gipfel, _gefahr; public int Weg = -1; /// <summary>Worauf sie treten, null heißt fester Boden.</summary>
-        public Schneeteil[]? Schnee;
+        public Schneeteil[]? Schnee; public double Gefaehrlich = 1;
         public Testberg(double[] hoehen, double gipfel, DateOnly von, Zufall w, double gefahr = 1) { _h = hoehen; _gipfel = gipfel; _von = von; _gefahr = gefahr; bool gut = true; _wetter = Enumerable.Range(0, 200).Select(_ => { gut = w.Random() < (gut ? .75 : .25); return gut ? Phase.Gut : w.Random() < .3 ? Phase.Sturm : Phase.Schlecht; }).ToArray(); }
         public Phase Wetter(DateOnly tag) => _wetter[Math.Clamp(tag.DayNumber - _von.DayNumber, 0, 199)];
         public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => Enumerable.Range(0, tage).Select(i => { var w = Wetter(heute.AddDays(i)); return new Zufall($"vh{heute.DayNumber}|{i}").Random() < (i <= 1 ? .9 : i <= 3 ? .71 : .6) ? w : w == Phase.Gut ? Phase.Schlecht : Phase.Gut; }).ToArray();
         public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
         {
             double a = _h[Math.Min(von, _h.Length - 1)], b = von + 1 < _h.Length ? _h[von + 1] : _gipfel, h = EverestTests.Stunden(5, a, b, 1.5, flasche); bool gipfel = von + 1 >= _h.Length;
-            return new(h, h * .5, _gefahr * (gipfel ? .012 : a < 5600 ? .0007 : b > 6800 ? .0006 : .0002) * (Wetter(tag) == Phase.Gut ? 1 : 3), .5, a > 6350 ? 4 : 2, true, a < 5600 ? MountainMaster.Kern.Bewegung.Unfallursache.Eisschlag : MountainMaster.Kern.Bewegung.Unfallursache.Sturz, a is > 6350 and < 7600 ? .4 : a >= 7600 ? .1 : 0) { SchneeHin = Schnee, SchneeHer = Schnee };          // steil ist die Lhotse-Flanke, darüber geht es über Firn und Grat
+            return new(h, h * .5, _gefahr * Gefaehrlich * (gipfel ? .012 : a < 5600 ? .0007 : b > 6800 ? .0006 : .0002) * (Wetter(tag) == Phase.Gut ? 1 : 3), .5, a > 6350 ? 4 : 2, true, a < 5600 ? MountainMaster.Kern.Bewegung.Unfallursache.Eisschlag : MountainMaster.Kern.Bewegung.Unfallursache.Sturz, a is > 6350 and < 7600 ? .4 : a >= 7600 ? .1 : 0) { SchneeHin = Schnee, SchneeHer = Schnee };          // steil ist die Lhotse-Flanke, darüber geht es über Firn und Grat
         }
         /// <summary>Wird gerufen, während jemand unterwegs ist oder schläft. So sieht eine Prüfung, wer dabei Flaschen nimmt.</summary>
         public Action? Nachsehen;
+        /// <summary>Wie gefährlich ein Lager ist, heute und wenn noch so viel Schnee fällt (EICHEN-Q).</summary>
+        public Func<DateOnly, double, double>? Lagergefahr; public double SchlechtBringtCm;
+        public double NeuschneeCm(int feld, DateOnly tag) => Wetter(tag) == Phase.Gut ? 0 : SchlechtBringtCm;
+        public double LagerDroht(int feld, DateOnly tag, double nochSchneeCm = 0) => Lagergefahr?.Invoke(tag, nochSchneeCm) ?? 0;
         /// <summary>FIX-15: was Wind, Alter, Seilarbeit und Unglücke auf diesem Berg tun. Ohne Angabe nichts.</summary>
         public double Weht, Haelt = double.MaxValue, SeilStunden; public int Merkt = 3;
         public double Verweht(int feld, DateOnly tag) => Weht;

@@ -71,6 +71,7 @@ public sealed class Schnee
         _windAb = (Windstufe)w.GetProperty("ab_windstufe").GetInt32(); _wandert = w.GetProperty("wandert_je_windtag").GetDouble();
         double lee = w.GetProperty("zur_abgewandten_seite_mal").GetDouble(), luv = w.GetProperty("zur_windseite_mal").GetDouble();
         _tiefeAb = Werte(daten.GetProperty("tiefe_ab_cm")); _lawineAb = Werte(daten.GetProperty("lawinenstufe_ab_cm"));
+        _altFestTage = daten.GetProperty("alt_fest_tage").GetInt32();
         _hartNach = daten.GetProperty("weich").GetProperty("hart_nach_stunden_frost").GetDouble();
         var ab = Liste(daten.GetProperty("weich").GetProperty("ab_uhr"));
         // Auf der Südhalbkugel scheint die Sonne von Norden, also Nord und Süd vertauscht
@@ -99,6 +100,9 @@ public sealed class Schnee
     public int Hoehenstufe(double z) => (int)Math.Floor(z / _stufeM);
     /// <summary>Die Höhe, deren Wetter für eine Höhenstufe gilt: ihre Mitte.</summary>
     public double Mitte(int stufe) => (stufe + .5) * _stufeM;
+    private readonly int _altFestTage; private readonly System.Collections.Concurrent.ConcurrentDictionary<(int, DateOnly), bool> _altFest = new();
+    /// <summary>Alter Schnee ohne Neuschnee ist fest, wenn er in den letzten Tagen mittags getaut und nachts wieder gefroren hat. Darum gehen im Sommer der Alpen kaum Schneebretter ab, im Winter und hoch im Himalaya schon (EICHEN-Q).</summary>
+    public bool AltFest(int stufe, DateOnly tag) => _altFestTage > 0 && _altFest.GetOrAdd((stufe, tag), k => { for (int i = 0; i < _altFestTage; i++) if (_wetter.Um(_zone, Mitte(k.Item1), k.Item2.AddDays(-i), 12).Grad > 0) return true; return false; });
     private static int Richtung8(byte schritte) => schritte == 255 ? OhneRichtung : (int)Math.Round(schritte * 2 / 45.0, MidpointRounding.AwayFromZero) % 8;
 
     // Ein Lawinenhang geht als Ganzes ab, deshalb hat er eine Höhe und eine Richtung: das Mittel seiner Felder nach Fläche
