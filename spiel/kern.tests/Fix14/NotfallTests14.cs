@@ -75,7 +75,7 @@ public static class Notfall14Tests
     [Pruefung] public static void Karten_einer_Rettung()
     {
         int karten = 0, mit = 0, schnell = 0; var fremd = new SortedDictionary<string, int>(StringComparer.Ordinal); string[] nie = { "berg.gipfel_nah", "berg.leicht_voran", "berg.allein", "berg.heiterer_moment", "berg.ruhiger_moment", "berg.rast", "berg.wetter_besser", "berg.sicht_frei", "berg.wird_leichter", "berg.morgen", "berg.sonne_auf_schnee", "berg.neue_stelle", "berg.gelaende_neu", "berg.panik_rennt" };
-        foreach (string not in new[] { "voraus", "verschuettet", "ich", "partner" }) for (int nr = 1; nr <= 4; nr++)
+        foreach (string not in new[] { "voraus", "verschuettet", "ich", "partner" }) for (int nr = 1; nr <= 6; nr++)
         {
             using var t = new GanzeTour(nr); Spieltest.StelleEin(t, Zurueck14Tests.West()); t.Klick("los"); int n = 0;
             Notprobe14.Spiele(t, nr % 2 == 0 ? Notprobe14.Hilft : Notprobe14.Hilft.Prepend("Stick to it").ToArray(), x =>
