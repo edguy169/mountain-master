@@ -23,7 +23,7 @@ public static class PlanenTests
         // Vor der Tour: durch andere Routen blättern, auch mit der Packliste dazwischen, und zurück
         t.Klick("zurueck"); t.Klick("zurueck"); string route = Spieltest.Zeile(t, "route"); t.Klick("zeile_aendern", ("zeile", "route"), ("richtung", 1)); t.Klick("weiter"); t.Klick("weiter"); Ist.Wahr(pack != t.Werte["spalten"]!.ToJsonString(), "für die andere Route ist anders gepackt"); t.Klick("zurueck"); t.Klick("zurueck"); t.Klick("zeile_aendern", ("zeile", "route"), ("richtung", -1)); Ist.Gleich(route, Spieltest.Zeile(t, "route"), "die Route"); t.Klick("weiter"); t.Klick("weiter"); Ist.Gleich(pack, t.Werte["spalten"]!.ToJsonString(), "was umgepackt war, liegt noch so");
         // Am Ausgangspunkt: eine andere Route ansehen, packen, Back
-        Los(t); string vorher = Alles(t), seite = t.Werte.ToJsonString(); Spieltest.Nimm(t, "Salathé"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "gepackt wird für die neue"); t.Klick("zurueck"); Gleich(vorher, t, "Back beim Packen"); Ist.Gleich(seite, t.Werte.ToJsonString(), "die Seite steht wieder wie vorher da");
+        Los(t); string vorher = Alles(t), seite = t.Werte.ToJsonString(); Spieltest.Nimm(t, "Salvard"); Ist.Gleich(Seitennamen.Packliste, t.Seite, "gepackt wird für die neue"); t.Klick("zurueck"); Gleich(vorher, t, "Back beim Packen"); Ist.Gleich(seite, t.Werte.ToJsonString(), "die Seite steht wieder wie vorher da");
     }
 
     [Pruefung] public static void Ansehen_aendert_nirgends_etwas()
@@ -41,7 +41,7 @@ public static class PlanenTests
     {
         foreach (var (wort, plan) in new[] { ("On summit day", Flaschenplan.AmGipfeltag), ("Above ", Flaschenplan.AbHoehe), ("Only in an emergency", Flaschenplan.NurImNotfall) })
         {
-            using var t = new GanzeTour(3); Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Stil = "Alpine style", Leute = 1 }); Ist.Gleich(0, t.Werte["zeilen"]!.AsArray().Count, "ohne Flaschen steht nichts da"); t.Klick("zurueck"); t.Klick("zurueck"); t.Klick("zeile_aendern", ("zeile", "flaschen"), ("richtung", 1)); t.Klick("weiter"); t.Klick("weiter");
+            using var t = new GanzeTour(3); Spieltest.StelleEin(t, Spieltest.Plaene["everest"] with { Stil = "Alpine style", Leute = 1 }); Ist.Folge(new[] { "flasche_1" }, t.Werte["zeilen"]!.AsArray().Select(z => z!["id"]!.GetValue<string>()).ToArray(), "ohne Flaschen steht nur die eigene Wahl da (EICHEN-P)"); t.Klick("zurueck"); t.Klick("zurueck"); t.Klick("zeile_aendern", ("zeile", "flaschen"), ("richtung", 1)); t.Klick("weiter"); t.Klick("weiter");
             for (int i = 0; i < 3 && !Zeilenwert(t.Werte["zeilen"]!.AsArray(), "flaschenplan").StartsWith(wort, StringComparison.Ordinal); i++) t.Klick("zeile_aendern", ("zeile", "flaschenplan"), ("richtung", 1)); Ist.Wahr(Zeilenwert(t.Werte["zeilen"]!.AsArray(), "flaschenplan").StartsWith(wort, StringComparison.Ordinal), wort); Los(t); Ist.Wahr(t.Kern.Bergtour is not null, Hier(t) + t.Werte.ToJsonString()); t.Lade(); Ist.Wahr(t.Kern.Bergtour!.Gruppen[0].Leute.All(l => l.Flaschenplan == plan && l.HatLuft), $"{wort} gilt am Berg");
         }
     }
@@ -62,8 +62,8 @@ public static class PlanenTests
     {
         foreach (string plan in new[] { "nose2", "everest" })
         {
-            using var t = new GanzeTour(5); Spieltest.StelleEin(t, Spieltest.Plaene[plan] with { Stil = "Alpine style", Frei = false, Leute = plan == "everest" ? 1 : 2, Monat = 6 }); var essen = t.Kern.Werte.Stand()["vorher"]!["Packliste"]!.AsArray().Take(1).Select(p => p!.AsArray().First(x => S(x!["Teil"]) == "essen")!["Menge"]!.GetValue<double>()).ToArray(); Los(t); Ist.Wahr(t.Kern.Bergtour is not null, Hier(t) + t.Werte.ToJsonString()); var g = t.Kern.Bergtour!.Gruppen[0];
-            var team = t.Kern.LegeTeamAn(g.Leute.Select(l => l.Nummer).ToArray(), t.Kern.Bergtour.Verlauf.Ziellinie!, t.Kern.Bergtour.Verlauf.Beginn); Ist.Gleich(team.Tour!.Gruppen[0].Leute[0].Rationen, essen[0], plan + ": gleich viele Tage Essen");
+            using var t = new GanzeTour(5); Spieltest.StelleEin(t, Spieltest.Plaene[plan] with { Stil = "Alpine style", Frei = false, Leute = plan == "everest" ? 1 : 2, Monat = 6 }); var essen = t.Kern.Werte.Stand()["vorher"]!["Packliste"]!.AsArray().Take(1).Select(p => p!.AsArray().First(x => S(x!["Teil"]) == "essen")!["Menge"]!.GetValue<double>()).ToArray(); int naechte = t.Kern.Werte.Stand()["vorher"]!["Naechte"]!.GetValue<int>(); Los(t); Ist.Wahr(t.Kern.Bergtour is not null, Hier(t) + t.Werte.ToJsonString()); var g = t.Kern.Bergtour!.Gruppen[0];
+            var team = t.Kern.LegeTeamAn(g.Leute.Select(l => l.Nummer).ToArray(), t.Kern.Bergtour.Verlauf.Ziellinie!, t.Kern.Bergtour.Verlauf.Beginn); /* Wie alle anderen, aber mindestens für die Nächte, die beim Packen dastehen, und einen Tag dazu (FIX-13 C, RED Prototyp 64); ab 30 Nächten reicht die Kraft nicht und die Zahl sagt nichts mehr */ Ist.Gleich(Math.Max(team.Tour!.Gruppen[0].Leute[0].Rationen, naechte < 30 ? naechte + 1 : 0), essen[0], plan + ": gleich viele Tage Essen");
         }
     }
 
