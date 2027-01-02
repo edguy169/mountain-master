@@ -153,7 +153,7 @@ public sealed partial class Spielwerte
         switch (was)
         {
             // Wer seit gestern krank ist oder verletzt zurückkam, bleibt da. Man sieht es, bevor man losgeht
-            case Los: if (WerFehlt()) { StelleTour(tag, false); return Seitennamen.Expedition; } return AlleinVorDerDaemmerung(g) is null ? GehLos() : Frage(NachtLos);
+            case Los: if (WerFehlt()) { StelleTour(tag, false); return Seitennamen.Expedition; } if (_z.ErstErkunden) { _z.ErstErkunden = false; if (Aussichtspunkt is not null) return Erkunde(); } return AlleinVorDerDaemmerung(g) is null ? GehLos() : Frage(NachtLos);
             case Warten: t.WarteUnten(g, 1); break;
             case Anpassen: PasseAn(); break;
             case Glas: case Zuschauen: var (_, klar) = t.Spaehe(g, was == Glas ? Spaehart.Fernglas : Spaehart.Zuschauen); HefteEin(tag, 12, () => T(klar > 0 ? was == Glas ? "seite.spiel_tag_fernglas" : "seite.spiel_tag_zugeschaut" : "seite.spiel_tag_nichts_gesehen")); break;
