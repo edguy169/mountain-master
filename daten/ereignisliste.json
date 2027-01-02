@@ -14667,6 +14667,295 @@
    "antworten": [],
    "werte": [],
    "bedingungen": {}
+  },
+  {
+   "nr": 591,
+   "regel": [
+    "P91"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand, dem er mehr vertraut, erzählt später, was auf einer Tour wirklich war",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.hoert_es_anders",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.gehoert_anders"
+   ],
+   "antworten": [],
+   "werte": [
+    "ueber"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 592,
+   "regel": [
+    "P303"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand wirft einem anderen vor, dass er mit fremden Flaschen oder fremdem Essen überlebt hat",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.vorwurf_ueberleben",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.vorwurf_von_dir",
+    "karriere_beziehungen.vorwurf_an_dich"
+   ],
+   "antworten": [],
+   "werte": [
+    "wem",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 593,
+   "regel": [
+    "P281"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Mitwisser erzählt von einer Tour ohne Genehmigung",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.heimlich_verraten",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.hat_es_erzaehlt"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 594,
+   "regel": [
+    "P228"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die erste eigene neue Route ist geschafft",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.mag_neue_routen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.mag_neue_routen"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
+  },
+  {
+   "nr": 595,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein anderer will an dasselbe Ziel wie der Spieler, und er kann mitfragen, schneller sein oder warten",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.geruecht_frage",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_geruecht",
+    "karriere_ruhm.geruecht_ja",
+    "karriere_ruhm.geruecht_nein"
+   ],
+   "antworten": [
+    "karriere_ruhm.geruecht_mitfragen",
+    "karriere_ruhm.geruecht_schneller",
+    "karriere_ruhm.geruecht_abwarten"
+   ],
+   "werte": [
+    "monat",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 596,
+   "regel": [
+    "P294"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Eingeladener will mehr Rechte an der Geschichte",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.rechte_verhandeln",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_expeditionen.frage_rechte_1",
+    "karriere_expeditionen.frage_rechte_2"
+   ],
+   "antworten": [
+    "karriere_expeditionen.rechte_nachgeben",
+    "karriere_expeditionen.rechte_bleiben"
+   ],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 597,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Fahrt ist verschoben, und die Genehmigung gilt für das falsche Jahr",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.umbuchen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_expeditionen.frage_umbuchen"
+   ],
+   "antworten": [
+    "karriere_expeditionen.umbuchen_ja",
+    "karriere_expeditionen.umbuchen_nein"
+   ],
+   "werte": [
+    "ganz",
+    "jahr",
+    "m",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 598,
+   "regel": [
+    "P83"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Staat schickt jemanden aus dem Kader auf eine Fahrt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.staat_fragt",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.frage_staat",
+    "karriere_expeditionen.staat_gestrichen",
+    "karriere_expeditionen.staat_raus"
+   ],
+   "antworten": [
+    "karriere_expeditionen.staat_ja",
+    "karriere_expeditionen.staat_nein",
+    "karriere_expeditionen.staat_nein_grund",
+    "karriere_expeditionen.staat_nein_raus"
+   ],
+   "werte": [
+    "leute",
+    "m",
+    "monat",
+    "tag",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 599,
+   "regel": [
+    "P285"
+   ],
+   "wo": "Am Berg",
+   "wann": "Zwei Teams wollen dasselbe als Erste, und der Spieler leitet eins davon",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "berg.zusammentun",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_planung.frage_zusammen"
+   ],
+   "antworten": [
+    "karriere_planung.zusammen_ja",
+    "karriere_planung.zusammen_nein"
+   ],
+   "werte": [
+    "ja",
+    "leute",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 600,
+   "regel": [
+    "P286"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Das kleinere Ziel nach einer Expedition geht doch nicht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "unterwegs.danach_nichts",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.danach_nichts"
+   ],
+   "antworten": [],
+   "werte": [
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 601,
+   "regel": [
+    "P200"
+   ],
+   "wo": "Zuhause",
+   "wann": "Das Kind hat keine Lust zu klettern",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kind_will_nicht",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_kind_will_nicht",
+    "karriere_beziehungen.frage_kind_will_nicht_ohne",
+    "karriere_beziehungen.kind_gezwungen"
+   ],
+   "antworten": [
+    "karriere_beziehungen.antwort_kind_lassen",
+    "karriere_beziehungen.antwort_kind_zwingen"
+   ],
+   "werte": [
+    "name",
+    "tochter"
+   ],
+   "bedingungen": {}
   }
  ]
 }

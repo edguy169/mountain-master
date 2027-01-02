@@ -86,6 +86,6 @@ public static class EinladungTests
     [Pruefung]
     public static void Offene_Verhandlung_uebersteht_das_Speichern()
     {
-        var (k, ich, l, f) = Eingeladen(ChoOyu, Expeditionsart.Belagerung); Antworte(k, Offen(k, "einladung"), "will_gipfel"); var n = Weltprobe.NachDemLaden(k); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(n), "genau derselbe Stand"); foreach (var w in new[] { k, n }) { Antworte(w, Offen(w, "einladung"), "sagt_zu"); for (int i = 0; i < 20; i++) { w.Weiter(1); foreach (var q in w.Fragen.Offen.ToArray()) w.Fragen.Beantworte(q.Nr, q.OhneAntwort); } } Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(n), "und es geht gleich weiter");
+        var (k, ich, l, f) = Eingeladen(ChoOyu, Expeditionsart.Belagerung); Antworte(k, Offen(k, "einladung"), "will_gipfel"); var n = Weltprobe.NachDemLaden(k); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(n), "genau derselbe Stand"); Innen.Setze(n.Seiten, "_spielt", true); foreach (var w in new[] { k, n }) { Antworte(w, Offen(w, "einladung"), "sagt_zu"); for (int i = 0; i < 20; i++) { w.Weiter(1); foreach (var q in w.Fragen.Offen.ToArray()) w.Fragen.Beantworte(q.Nr, q.OhneAntwort); } } Innen.Setze(n.Seiten, "_spielt", false); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(n), "und es geht gleich weiter");
     }
 }

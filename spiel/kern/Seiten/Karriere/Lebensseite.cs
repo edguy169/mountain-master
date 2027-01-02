@@ -29,8 +29,8 @@ public abstract class Lebensseite : Blattseite
         K.Geld.NimmFrei(K.Spieler, tag, tag); Urlaubsfrage = default;
     }
 
-    /// <summary>Alt genug oder will von sich aus: mit ihm kann man los.</summary>
-    protected static bool SoWeit(Kindauskunft k) => k.Alter >= k.NaechsteStufeAb || k.Will;
+    /// <summary>Alt genug: mit ihm kann man los. Ob es Lust hat, sagt es an dem Tag selbst (P200).</summary>
+    protected static bool SoWeit(Kindauskunft k) => k.Stufen > 0 || k.Alter >= k.NaechsteStufeAb;
     /// <summary>Die Kinder, die man allein auf einmal mitnehmen kann (P200), der Reihe nach.</summary>
     protected int[] KinderZusammen()
     {

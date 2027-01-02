@@ -211,7 +211,7 @@ public sealed partial class Abenteuer
             U.K.Tagesende(k, new Tageslage(Heute, hoehe, b.Eis ? Aufenthalt.Berg : Aufenthalt.Anmarsch, Rationen: isst, Wasser: trinkt, GradMax: w.GradMax, Bergtag: gegangen, Pflege: leute > 1 ? ueber : 0), _w, Meldungen); U.G.Wirkt(k, m.Gemuet, Abends); U.G.Tag(k, m.Gemuet, m.Wesen, leute == 1, g.Heute == Abenteuertat.Aussitzen, 0, g.Heute == Abenteuertat.Pause);
             if (!m.Lebt) Gestorben(g, m, 23);
         }
-        if (g.Lebende.Any()) { Treibt(g); KameleDursten(g); } ErzaehleKoerper(g); Versorge(g); Rede(g); var alle = g.Lebende.Select(l => l.Nummer).ToArray(); if (gegangen) _zusammen.ImTrupp(Heute, alle, Trage); if (g.Sturmtage == 3) Schwer(g, Tourlage.Sturmtage); if (g.HalbeRationen) Schwer(g, Tourlage.EssenKnapp);
+        if (g.Lebende.Any()) { Treibt(g); KameleDursten(g); } ErzaehleKoerper(g); Versorge(g); Rede(g); var alle = g.Lebende.Select(l => l.Nummer).ToArray(); if (gegangen) _zusammen.ImTrupp(Heute, alle, Trage); if (g.Sturmtage == 3) Schwer(g, Tourlage.Sturmtage); else if (g.Sturmtage > 3 && _bez is not null) _zusammen.NochEinTag(g.Lebende, Trage); if (g.HalbeRationen) Schwer(g, Tourlage.EssenKnapp);
         g.SeitPause = g.Heute is Abenteuertat.Pause or Abenteuertat.Aussitzen or Abenteuertat.Warten ? 0 : g.SeitPause + 1; g.SeitDorf++;
         if (g.Aktiv && Angabe.Doerfer == Doerfer.JedeWoche && gegangen && g.SeitDorf >= U.R.DorfAlle && g.Lebende.Any()) { if (g.GibtAuf) { g.AufgebenBis = g.Km; Angekommen(g, 18); return; } Iss(g); foreach (var l in g.Lebende) l.Koerper.HandschuhWeg = l.Koerper.BrilleWeg = false; g.AmOrt = g.Km; Melde(g, "abenteuer.dorf", null, new object[] { Math.Round(EssenTage(g)) }, 18); }
     }

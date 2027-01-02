@@ -152,6 +152,12 @@ public interface IPlanung
     // ---- Bitten ----
     /// <summary>Der Spieler sucht sich seinen Lebenstraum aus oder spielt ohne (P216). Einen kleineren zu nehmen heißt den alten aufgeben.</summary>
     void SetzeTraum(int wer, Vorsatz? traum) { }
+    /// <summary>Was dieses Team dort will (P285): nur hinauf, als Erstes hinauf oder auf einer neuen Route, allein oder schneller als alle, oder als Erstes aus seinem Land.</summary>
+    AndereTeams.Zielart WasWillTeam(Fahrt f) => AndereTeams.Zielart.Hinauf;
+    /// <summary>Kleinere Ziele in der Nähe, zu denen der Spieler von hier aus noch kann (P286): eigene zuerst, dann die seiner Leute, dann was ihm gefällt.</summary>
+    IReadOnlyList<Tourvorschlag> KleinereZiele(int fahrtNr, DateOnly ab) => Array.Empty<Tourvorschlag>();
+    /// <summary>Ist diese Fahrt zu Ende, ziehen sie gleich dorthin weiter.</summary>
+    void NimmDanach(int fahrtNr, Tourvorschlag v) { }
     /// <summary>Der Spieler fragt, ob er auf eine Tour mitkann, von der er gehört hat (P194).</summary>
     bool FragtObErMitkann(int fahrtNr) => false;
     /// <summary>Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).</summary>

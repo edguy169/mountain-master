@@ -33,6 +33,7 @@ public sealed partial class Zeitthema
 
     private void VerbindeBerg()
     {
+        K.Fragen.BeiAntwort("zeit/zusammen", (q, w) => { var nr = q.Angabe.Split(' ').Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray(); if (K.Fahrten.Finde(nr[0]) is { } a && K.Fahrten.Finde(nr[1]) is { } b) Melde(new KonkurrenzAmBerg(a, b, w == 0)); });
         Auf<AmBergAngekommen>(m => { Bei(m.Fahrt.Ziel).Add(m.Fahrt.Nr); SindAndereDa(m.Fahrt); });
         Auf<VomBergZurueck>(m => { if (_amBerg.TryGetValue(m.Fahrt.Ziel, out var l)) { l.Remove(m.Fahrt.Nr); if (l.Count == 0) _amBerg.Remove(m.Fahrt.Ziel); } });
         Auf<FahrtVorbei>(m => { if (K.Spieler != 0 && m.Fahrt.Leute.Contains(K.Spieler) && _hier.Length == 0 && K.Seiten.SpieltAmBerg) { K.Kern.VerlasseBerg(); Karten.VergissAlle(); } });
@@ -279,17 +280,25 @@ public sealed partial class Zeitthema
 
     // ---- Zwei Teams am selben Berg (P116, P285) ----------------------------------------------------------------------------------------
 
-    private Zielart WollenSie(Fahrt f) => K.Ruhm.SchonGeschafft(f.Ziel) ? Zielart.Hinauf : Zielart.AlsErster;
+    private Zielart WollenSie(Fahrt f) => K.Planung.WasWillTeam(f);
     private Zielgewicht Wichtig(int wer, Fahrt f) => Zielwert.Von(K, wer, f.Ziel, f.Route);
 
     /// <summary>Sind schon andere da, die dasselbe als Erste wollen? Dann entscheidet jeder Leiter mit denselben Punkten wie am Berg, ob er teilt.</summary>
     private void SindAndereDa(Fahrt f)
     {
-        var andere = WerIstAm(f.Ziel); if (andere.Count < 2 || WollenSie(f) != Zielart.AlsErster) return; var r = K.Kern.Teamregeln.Konkurrenz;
+        var andere = WerIstAm(f.Ziel); if (andere.Count < 2) return; var will = WollenSie(f); if (will == Zielart.Hinauf) return; var r = K.Kern.Teamregeln.Konkurrenz;
         foreach (var g in andere) if (g != f && (!_trifft.ContainsKey(g.Nr) || _trifftAm.ContainsKey(g.Nr)) && K.Bestand.Lebt(f.Leiter) && K.Bestand.Lebt(g.Leiter))
         {
+            var ihres = WollenSie(g); // An einem Berg, auf dem schon jemand war, nehmen sie sich nur auf derselben Route etwas weg
+            if (K.Ruhm.SchonGeschafft(f.Ziel) && will != Zielart.ErsterDesLandes && (f.Route.Length == 0 || f.Route != g.Route)) continue;
             bool land = K.Bestand[f.Leiter].Kletterer.Land == K.Bestand[g.Leiter].Kletterer.Land; double P(Fahrt x, Fahrt y) => r.Punkte(Wesenszuege.Von(K.Bestand[x.Leiter].Kletterer, K.Kern.Eigenschaften), Wichtig(x.Leiter, x), K.Beziehungen.Sympathie(x.Leiter, y.Leiter), AlleinZuSchwer(x) ? Konkurrenz.Lage.AlleinZuSchwer : Konkurrenz.Lage.Keine);
-            Melde(new KonkurrenzAmBerg(g, f, r.TunSichZusammen(Zielart.AlsErster, Zielart.AlsErster, P(g, f), P(f, g), land) == Konkurrenz.Zusammen.Geteilt));
+            if (!Konkurrenz.Konkurrenten(will, ihres, land)) continue; double meine = P(f, g), deren = P(g, f); var wie = r.TunSichZusammen(ihres, will, deren, meine, land);
+            // Der Spieler entscheidet selbst, seine Figur sagt dazu, was sie täte (P285). Wollen die anderen nicht, gibt es nichts zu fragen
+            var ich = f.Leiter == K.Spieler ? f : g.Leiter == K.Spieler ? g : null; if (ich is not null && K.SpielerLebt && K.Seiten.FragtSpieler && will != Zielart.AlleinOderSchneller && ihres != Zielart.AlleinOderSchneller && r.Ja(ich == f ? deren : meine))
+            {
+                var sie = ich == f ? g : f; bool ja = r.Ja(ich == f ? meine : deren); K.Fragen.Stelle("zeit/zusammen", TextRef.Von("karriere_planung.frage_zusammen", ("wer", K.Bestand[sie.Leiter].Name), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("leute", sie.Leute.Count), ("ja", ja ? 1 : 0)), new[] { TextRef.Von("karriere_planung.zusammen_ja"), TextRef.Von("karriere_planung.zusammen_nein") }, ja ? 0 : 1, ja ? 0 : 1, K.Heute.AddDays(1), sie.Leiter, ich.Nr, string.Join(' ', g.Nr, f.Nr)); continue;
+            }
+            Melde(new KonkurrenzAmBerg(g, f, wie == Konkurrenz.Zusammen.Geteilt));
         }
     }
     /// <summary>Schafft keiner von ihnen die leichteste Linie sicher, brauchen sie die anderen.</summary>

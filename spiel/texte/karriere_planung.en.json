@@ -331,5 +331,10 @@
   "karriere_planung.ja_ohne_grund": "Wants to come",
   "karriere_planung.mag_neue_routen": "You have climbed your first new route. From now on you notice new lines more often.",
   "karriere_planung.keiner_vor": "None of you can lead the hardest pitch.",
-  "karriere_planung.keiner_vor_allein": "You cannot lead the hardest pitch."
+  "karriere_planung.keiner_vor_allein": "You cannot lead the hardest pitch.",
+  "karriere_planung.danach_nichts": "Moving on to {ziel!the} doesn't work out.",
+  "karriere_planung.frage_zusammen": "{wer} is here too with {leute} {leute?person|people} and also wants to be the first on {ziel!the}. Together you would share it. {ja?You would join them|You would rather go by yourself}.",
+  "karriere_planung.zusammen_ja": "Climb together",
+  "karriere_planung.zusammen_nein": "Everyone for themselves",
+  "karriere_planung.heimfahren_umsonst": "Go home"
 }

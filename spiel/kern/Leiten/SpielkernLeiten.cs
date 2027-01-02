@@ -180,7 +180,7 @@ public sealed partial class Spielkern
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)
     {
-        if (_expeditionslinie is not { } alt || x.Chef.M.Karte is not { } karte) return null; int tag = Wetter.TagNr(x.Heute); var kopf = Linien.Plankopf.Von(x.Chef.M); var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (leute.Length == 0) return null;
+        if (_expeditionslinie is not { } alt || x.Chef.M.Karte is not { } karte) return null; int tag = Wetter.TagNr(x.Heute); var kopf = Linien.Plankopf.Von(x.Chef.M); var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (leute.Length == 0 || ht.Count == leute.Length) return null;      // sind nur noch Hochträger da, sucht niemand einen Weg für sie
         foreach (var w in Linienplaner.Vorschlaege(karte, kopf, new[] { alt.Start }, new[] { alt.Ziel }, wieviele: 3, tag: tag))
         {
             if (!w.Meinung.TrautSich || w.Meinung.Zutrauen == Linien.Zutrauen.ZuSchwer || w.Linie.Felder.Count(f => alt.Platz(f) >= 0) > (1 - Linienplaner.Regeln.NeuAb) * w.Linie.Anzahl) continue;

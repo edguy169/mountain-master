@@ -311,6 +311,10 @@ public interface IGeld
     /// <summary>Würde er es trotzdem veröffentlichen, obwohl er nicht darf? Gerechnet wie jede gebrochene Absprache (P240, P294).</summary>
     bool VeroeffentlichtTrotzdem(int wer, int leiter, bool lebenstraum, bool warObenOderDrama) => false;
     /// <summary>Was bei den Rechten herauskommt, wenn der Eingeladene nachverhandelt: die Stufe, auf die sie sich einigen, oder nichts, dann sagt er ab.</summary>
+    /// <summary>Sind ihm die Rechte wichtig, und gehört ihm hier nicht alles, was er will (P294)? Dann verhandelt er einmal nach.</summary>
+    bool WillMehrRechte(int fahrtNr, int wer) => false;
+    /// <summary>Der Leiter hat die Geschichte schon verkauft und kann nicht mehr nachgeben.</summary>
+    bool RechteVerkauft(int fahrtNr) => false;
     Rechtestufe? VerhandeltRechte(int fahrtNr, int eingeladen, bool brauchtIhn, bool lebenstraum) => Rechtestufe.JederAlles;
 
     // Nur für die Seiten
