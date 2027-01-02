@@ -41,7 +41,7 @@ public sealed partial class Spielwerte
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
         if (Eigen) return Seitennamen.Expedition;
-        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
+        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 

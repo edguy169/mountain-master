@@ -197,6 +197,24 @@ public sealed partial class Spielkern
     }
 
     /// <summary>
+    /// Ein selbst angelegtes anderes Team entscheidet selbst: Kann keiner von ihnen die schwerste Stelle seiner Route vorsteigen und liegt sie in einer Wand, nehmen sie dort ein kurzes Stück und seilen ab (P340, FIX-15 B, Fund 28).
+    /// </summary>
+    public Team LegeAnderesTeamAn(IReadOnlyList<int> leute, string route, DateOnly tag)
+    {
+        if (Gelaende!.Route(route) is { } r && Linienplaner.WandVon(r.Ziel) is >= 0 and var wand && r.Felder.Count(f => Gelaende.Wand[f] == wand + 1) * 2 > r.Felder.Length)
+        {
+            var da = leute.Select(nr => Mitglied(nr, Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern))).ToList();
+            if (!new Entscheiden.Routenpruefung(Vorausschau, Entscheidung).Schwerstes(da, Wege(r).Auf, null, tag.ToDateTime(TimeOnly.MinValue), true).Geht)
+            {
+                // Sie stehen am Wandfuß und schauen hinauf, sonst kennen sie dort keine Linie
+                if (Linienplaner.Rand(wand).Unten is { Length: > 0 } unten) foreach (var m in da) if (m.Karte is { } karte) Welt!.Lernen.Fernglas(karte, m.Blick, unten[0], Kern.Welt.Wetter.TagNr(tag), true);
+                if (LegeTeamAnDerWandAn(leute, r.Ziel, tag) is { } kurz) return kurz;
+            }
+        }
+        return LegeTeamAn(leute, route, tag);
+    }
+
+    /// <summary>
     /// Ein weiteres Team mit Lagern, etwa eine große Expedition von früher, wenn der Spieler sie selbst anlegt. Sie läuft wie jede Expedition von Lager zu Lager. null, wenn es auf dieser Route keine Schlafplätze gibt.
     /// </summary>
     public Team? LegeExpeditionAn(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, string route, DateOnly tag, int tage, bool flaschen = false, Zielart will = Zielart.Hinauf, Traegerschaft gehoert = Traegerschaft.Freunde, IReadOnlySet<int>? versprochen = null, IReadOnlyCollection<int>? ohne = null)
