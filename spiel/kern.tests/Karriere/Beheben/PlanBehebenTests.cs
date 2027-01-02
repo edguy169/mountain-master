@@ -9,24 +9,24 @@ namespace MountainMaster.Tests.Karriere.Beheben;
 /// <summary>Die angenommenen Fragen 2 bis 4 aus BERICHT_WM_EXPEDITIONEN: zuerst erkunden, so lange bleiben wie ausgerechnet, nach einem Fehlschlag erst im nächsten Jahr wieder.</summary>
 public static class PlanBehebenTests
 {
-    /// <summary>Drei Jahre Welt. Gesammelt wird jede Expedition, die losfährt, und was aus ihr wurde.</summary>
+    /// <summary>Zwei Jahre Welt. Gesammelt wird jede Expedition, die losfährt, und was aus ihr wurde.</summary>
     [Pruefung]
-    public static void Fragen_3_und_4_eine_Welt_von_1963_bis_1966()
+    public static void Fragen_3_und_4_eine_Welt_von_1963_bis_1965()
     {
-        var k = Weltprobe.Neu(int.TryParse(Environment.GetEnvironmentVariable("MM_LEUTE"), out int zahl) ? zahl : 400, 5, WeiterspielenTests.MitFragen); var los = new SortedDictionary<int, (Fahrt F, int Geplant, int Jahr, string Marke)>(); var platzt = new Dictionary<string, int>(); var erkundet = new List<(string Verein, string Ziel, string Linie, int Nr)>(); var uhr = System.Diagnostics.Stopwatch.StartNew();
-        var exp = Feld<IDictionary>(k.Expeditionen, "_exp"); var vereine = Feld<IDictionary>(k.Expeditionen, "_vereine"); var geplant = new Dictionary<int, int>(); var bekannt = new HashSet<int>(); var nochmal = new List<string>(); var linien = new Dictionary<int, (string Ziel, string Route)>(); var anDenselben = new List<string>();
+        var k = Weltprobe.Neu(int.TryParse(Environment.GetEnvironmentVariable("MM_LEUTE"), out int zahl) ? zahl : 1000, 5, WeiterspielenTests.MitFragen); var los = new SortedDictionary<int, (Fahrt F, int Geplant, int Jahr, DateOnly Seit)>(); var platzt = new Dictionary<string, int>(); var erkundet = new List<(string Verein, string Ziel, string Linie, int Nr)>(); var uhr = System.Diagnostics.Stopwatch.StartNew();
+        var exp = Feld<IDictionary>(k.Expeditionen, "_exp"); var vereine = Feld<IDictionary>(k.Expeditionen, "_vereine"); var seit = new Dictionary<int, DateOnly>(); var bekannt = new HashSet<int>(); var nochmal = new List<string>();
         k.Verteiler.Hoere<FahrtGeplatzt>("probe", m => { if (m.Fahrt.Art == Fahrtart.Expedition) platzt[m.Grund.ToString()] = platzt.GetValueOrDefault(m.Grund.ToString()) + 1; });
-        while (k.Heute < new DateOnly(int.TryParse(Environment.GetEnvironmentVariable("MM_BIS"), out int bis) ? bis : 1966, 1, 1))
+        while (k.Heute < new DateOnly(int.TryParse(Environment.GetEnvironmentVariable("MM_BIS"), out int bis) ? bis : 1965, 1, 1))
         {
             k.Weiter(1); foreach (var f in k.Fahrten.Alle.Where(f => f.Art == Fahrtart.Expedition).ToArray())
             {
-                if (bekannt.Add(f.Nr) && exp[f.Nr] is { } x && Feld<IDictionary>(x, "Marken").Contains("erkundung")) foreach (var v in vereine.Values) if (Feld<int>(v!, "Fahrt") == f.Nr) erkundet.Add((Feld<string>(v!, "Id"), f.Ziel, Feld<string>(v!, "Route"), f.Nr));
-                if (f.Stand == Fahrtstand.Hinreise && !los.ContainsKey(f.Nr)) { los[f.Nr] = (f, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, k.Heute.Year, ""); foreach (var (a, _, _, _) in los.Values.Where(y => y.F.Nr != f.Nr && y.F.Ziel == f.Ziel && y.F.Leiter == f.Leiter && y.Jahr == k.Heute.Year)) if (!k.Ruhm.TourenVon(f.Leiter).Any(t => t.Ziel == f.Ziel && t.Oben.Count > 0 && t.Tag.Year == k.Heute.Year)) nochmal.Add($"{f.Von} {f.Leiter} {f.Ziel} {a.Abreise} {f.Abreise}"); }
+                seit.TryAdd(f.Nr, k.Heute); if (bekannt.Add(f.Nr) && exp[f.Nr] is { } x && Feld<IDictionary>(x, "Marken").Contains("erkundung")) foreach (var v in vereine.Values) if (Feld<int>(v!, "Fahrt") == f.Nr) erkundet.Add((Feld<string>(v!, "Id"), f.Ziel, Feld<string>(v!, "Route"), f.Nr));
+                if (f.Stand == Fahrtstand.Hinreise && !los.ContainsKey(f.Nr)) { los[f.Nr] = (f, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, k.Heute.Year, seit[f.Nr]); foreach (var (a, _, _, _) in los.Values.Where(y => y.F.Nr != f.Nr && y.F.Ziel == f.Ziel && y.F.Leiter == f.Leiter && y.Jahr == k.Heute.Year)) if (!k.Ruhm.TourenVon(f.Leiter).Any(t => t.Ziel == f.Ziel && t.Oben.Count > 0 && t.Tag.Year == k.Heute.Year)) nochmal.Add($"{f.Von} {f.Leiter} {f.Ziel} {a.Abreise} {f.Abreise}"); }
             }
         }
-        var laenge = los.Values.Where(y => y.F.Leute.Count >= 4).GroupBy(y => y.F.Ziel + y.F.Route).Where(g => g.Count() >= 3).Select(g => (g.Key, Werte: g.Select(y => y.Geplant).Distinct().Count())).ToArray();
+        var gerechnet = los.Values.Where(y => y.F.Leute.Count >= 4 && y.Seit > new DateOnly(1963, 1, 10) && k.Fern.Hoehen(y.F.Ziel, y.F.Route) is { Count: > 0 } && k.Regeln.Berge[y.F.Ziel].Hoehe >= 5000).ToArray(); int anders = gerechnet.Count(y => y.Geplant != k.Planung.Bergtage(y.F.Ziel, y.F.Route));
         Console.WriteLine($"  {uhr.Elapsed.TotalSeconds:0} s, {bekannt.Count} Expeditionen geplant, {los.Count} losgefahren, geplatzt: {string.Join(", ", platzt.Select(p => p.Key + " " + p.Value))}; erkundet {erkundet.Count}: {string.Join(", ", erkundet.Select(e => e.Ziel + " für " + e.Linie))}"); Console.WriteLine("  Tage: " + string.Join(" ", los.Values.Select(y => $"{y.F.Ziel[4..Math.Min(22, y.F.Ziel.Length)]}/{y.F.Leute.Count}:{y.Geplant}").Take(60)));
-        Ist.Gleich(0, nochmal.Count, "nicht zweimal im selben Jahr an denselben Berg: " + string.Join(", ", nochmal)); Ist.Wahr(erkundet.GroupBy(e => e.Verein + e.Linie).All(g => g.Count() == 1), "jede Linie nur einmal"); Ist.Wahr(laenge.Length == 0 || laenge.Any(l => l.Werte > 1), "die Dauer kommt vom Leiter, nicht vom Berg");
+        Ist.Gleich(0, nochmal.Count, "nicht zweimal im selben Jahr an denselben Berg: " + string.Join(", ", nochmal)); Ist.Wahr(erkundet.GroupBy(e => e.Verein + e.Linie).All(g => g.Count() == 1), "jede Linie nur einmal"); Console.WriteLine($"  {anders} von {gerechnet.Length} nach dem Plan des Leiters"); Ist.Wahr(anders * 2 > gerechnet.Length && anders > 0, "die Dauer kommt vom Leiter, nicht vom Berg");
     }
 
     /// <summary>Kennt der Organisator die Linie nicht, fahren zuerst vier Leute auf einer bekannten Route hin. Das Ziel bleibt, und danach geht es richtig los.</summary>
