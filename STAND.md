@@ -165,7 +165,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | TEXTE 3 | **Chat TEXTE.** Neue Sätze der anderen nachziehen, ältere Namen ablegen, weibliche Formen, zwei Karrieren ganz lesen. Auftrag `spiel/AUFTRAG_TEXTE_3.md` | **Fertig (02.01.2027), angenommen.** Bericht `spiel/BERICHT_TEXTE_3.md` |
 | FIX-19 | **Chat 5G.** Funde der Nachkontrolle Prototyp. Auftrag `spiel/AUFTRAG_FIX19.md` | Vergeben (02.01.2027) |
 | NACHKONTROLLE 5C | **Chat 5C.** FIX-16 bis FIX-18 mit gesundem Verstand. Auftrag `spiel/AUFTRAG_NACHKONTROLLE_PROTO.md` | Vergeben (02.01.2027) |
-| WM-NACHFIX | **Chats WM-ZEIT, 5A, S6, WM-LEUTE, S4c.** Auftrag `spiel/AUFTRAG_WM_NACHFIX.md` | Vergeben (02.01.2027) |
+| WM-NACHFIX | **Chats WM-ZEIT, 5A, S6, WM-LEUTE, S4c.** Auftrag `spiel/AUFTRAG_WM_NACHFIX.md` | Vergeben (02.01.2027). **S4c fertig (02.01.2027)**, alle 17 Funde der Zeile, Bericht `spiel/BERICHT_WM_NACHFIX_S4c.md` |
 | FIX-20 | **Chat 5D.** Lasten in Lager 2, kein Plan über den Nordsattel. Auftrag `spiel/AUFTRAG_FIX20.md` | Vergeben (02.01.2027) |
 | WM-NACHFIX 2 | **Chat 5I.** Speicher in langer Karriere, Funde von TEXTE. Auftrag `spiel/AUFTRAG_WM_NACHFIX2.md` | Vergeben (02.01.2027) |
 | KONZEPT-NACHTRAG | **Chat 5E.** Liste für die nächste Konzeptfassung. Auftrag `spiel/AUFTRAG_KONZEPT_NACHTRAG.md` | Fertig (02.01.2027), `spiel/KONZEPT_NACHTRAG_v1.md`: A 38 vom Auftraggeber, B 41 vom Betreuer, C 21 offene Fragen, D 283 geschätzte Zahlen. Konzept und Spiel unverändert |
