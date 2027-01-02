@@ -53,7 +53,7 @@ public sealed partial class Expeditionsthema
             // Umsonst mit kommt nur, wen der Leiter unbedingt will. Er zahlt dann auch dessen Reise
             if (!gehtNichtOhne && !WillIhnUnbedingt(leiter, wer)) return null; int kostet = Mitnehmen(leiter, wer, ziel, ab, bis); if (!SelbstDran(leiter) && K.Geld.Konto(leiter) - K.Planung.Zurueckgelegt(leiter) < kostet) return null; return K.Planung.WasSagtEr(wer, leiter, ziel, route, ab, bis, 0).Ja ? new Absprache(Beitragsart.Eingeladen) : null;
         }
-        if (nein is not (Neingrund.KeineLust or Neingrund.ZuLeicht or Neingrund.ZuGefaehrlich) || !gehtNichtOhne) return null; if (K.Planung.VerlangtAlsPro(wer, ziel, route, ab, bis) is not { } will) return null;
+        if (nein is not (Neingrund.KeineLust or Neingrund.ZuLeicht or Neingrund.ZuGefaehrlich) || !gehtNichtOhne || !K.Planung.HaetteZeit(wer, ab, bis)) return null; if (K.Planung.VerlangtAlsPro(wer, ziel, route, ab, bis) is not { } will) return null;
         // Einen Pro bezahlt ein Leiter nur, wenn er das Geld hat, und nicht mehr als üblich
         if (!SelbstDran(leiter) && (will > R.ProHoechstens || K.Geld.Konto(leiter) - K.Planung.Zurueckgelegt(leiter) < will + Mitnehmen(leiter, wer, ziel, ab, bis))) return null; return new Absprache(Beitragsart.Pro, will);
     }

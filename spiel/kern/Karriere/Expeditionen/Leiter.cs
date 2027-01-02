@@ -25,6 +25,15 @@ public sealed partial class Expeditionsthema
             foreach (string ziel in K.Planung.Traumberge(w).Take(3)) if (GrosserPlan(w, P.Berg(ziel), neu)) break;
         }
     }
+    /// <summary>
+    /// Wer zahlt, entscheidet, und das gilt für alle gleich. Einer Firma gehört, was sie ausrichtet. Einem Auftraggeber gehört sie, wenn ein Verein oder Staat sie macht, wenn ein großer Leiter sie auf die Beine gestellt hat (P133, P278) oder wenn Geldgeber mindestens die Hälfte zahlen. Legen alle zusammen, gehört sie den Freunden.
+    /// ANNAHME: Die Unternehmungen vom Spielstart (P230) hat jemand geschickt, ihr Geld ist schon erledigt.
+    /// </summary>
+    public Leiten.Traegerschaft GehoertWem(int nr)
+    {
+        if (Firmenfahrt(nr)) return Leiten.Traegerschaft.Firma; if (GeberVon(nr).Length > 0 || K.Leute.Startexpedition(nr) is not null || K.Geld.AnteilDerGeber(nr) >= .5) return Leiten.Traegerschaft.Auftraggeber;
+        return _exp.TryGetValue(nr, out var x) && x.Organisator > 0 && _orgas.Contains(x.Organisator) ? Leiten.Traegerschaft.Auftraggeber : Leiten.Traegerschaft.Freunde;
+    }
     private bool GrosserPlan(int wer, Bergblick b, bool neu)
     {
         string route = Vereinsroute(b, neu, 0); if (route.Length == 0 || !b.Expedition) return false; int tage = K.Planung.Bergtage(b.Id, route); foreach (var art in Arten(wer, b.Id))

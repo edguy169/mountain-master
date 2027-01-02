@@ -378,6 +378,8 @@ public sealed partial class Geldthema
         Rechne(v.Wer, _geld[v.Wer]);
     }
 
+    public double AnteilDerGeber(int fahrtNr) { if (!_kassen.TryGetValue(fahrtNr, out var k) || K.Fahrten.Finde(fahrtNr) is not { } f) return 0; double von = k.Topf.Where(z => !z.Geber.StartsWith("person_", StringComparison.Ordinal)).Sum(z => (double)z.Betrag); return von <= 0 ? 0 : Math.Min(1, von / Math.Max(1, Kosten(f, k).Summe)); }
+
     // ---- Der Topf einer Fahrt ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Die Beiträge aus den Verträgen aller, die mitfahren, wenn die Tour dazu passt (P148).</summary>

@@ -30,6 +30,7 @@ public sealed partial class Planungsregeln
         var fa = b.GetProperty("familie_und_risiko"); (_famPlus, _famMinus, _famHobby, _famLeben, _nurPartner) = (Woerter(fa.GetProperty("plus")), Woerter(fa.GetProperty("minus")), I(fa, "hobby"), I(fa, "lebensinhalt"), Z(fa, "nur_partner")); var we = fa.GetProperty("weniger_gefahr_mit_kindern"); _famWeniger = new[] { Z(we, "0"), Z(we, "1"), Z(we, "2") };
         var pr = b.GetProperty("profi_muss_verdienen"); (_knappMal, KnappMonate) = (Z(pr, "dann_familie_mal"), I(pr, "reicht_nicht_monate")); var wo = b.GetProperty("wo_und_wovon"); UmziehenJahre = I(wo, "frueh_wieder_umziehen_jahre"); UmziehenMal = Z(D.GetProperty("umziehen"), "besser_mal"); UmziehenGeldMonate = I(D.GetProperty("umziehen"), "geld_monate");
         var n = d["nach_erlebnis"]; _nachErlebnis = Woerter(n.GetProperty("traum_neu_pruefen").GetProperty("immer")); _nachTotem = Woerter(n.GetProperty("traum_neu_pruefen").GetProperty("toter im team")); _zurueckAnDenBerg = Woerter(n.GetProperty("ziel_am_selben_berg"));
+        _flaschenAb = d["fern"].GetProperty("expedition").GetProperty("flaschen_ab_hoehe").GetDouble();
         _hoeheFrueher = Paare(D.GetProperty("besser_werden").GetProperty("hoehe_nach_koennen"));
     }
     public int KnappMonate { get; private set; } public int UmziehenJahre { get; private set; } public double UmziehenMal { get; private set; } public int UmziehenGeldMonate { get; private set; }
@@ -54,11 +55,13 @@ public sealed partial class Planungsregeln
 
     // ---- Wie gefährlich, wie viel in Kauf (P170) ----------------------------------------------------------------------------------------------
 
-    private double _grund, _jeKnapp, _knappUnter, _jeZuSchwer, _jeHoeheUeber5, _neu, _jeStufeGefahr, _winterDazu, _alleinDazu, _krieg; private (double, double)[] _hoeheDazu = null!; private double[] _zielGrenze = null!; private double _deckel, _gWag, _gVor, _gEhr, _gOhne, _gAben;
+    private double _flaschenAb; private double _grund, _jeKnapp, _knappUnter, _jeZuSchwer, _jeHoeheUeber5, _neu, _jeStufeGefahr, _winterDazu, _alleinDazu, _krieg; private (double, double)[] _hoeheDazu = null!; private double[] _zielGrenze = null!; private double _deckel, _gWag, _gVor, _gEhr, _gOhne, _gAben;
     /// <param name="luft">Können minus schwerste Stelle.</param>
-    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, int stufeGefahr, bool winter, bool allein, bool krieg)
+    /// <summary>So hoch geht man mit Flaschen, außer man nimmt sich ausdrücklich etwas anderes vor. Mit Flasche wiegt alles, was die Höhe ausmacht, nur halb, und das Können entscheidet kaum (Konzept, In der Höhe, Probe am Everest).</summary>
+    public bool MitFlasche(double hoehe) => hoehe >= _flaschenAb;
+    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, int stufeGefahr, bool winter, bool allein, bool krieg, bool ohneFlasche = false)
     {
-        double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe);
+        double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe); if (MitFlasche(hoehe) && !ohneFlasche) h /= 2;      // mit Flasche trifft einen die Höhe nur halb
         if (h > 0) g += Math.Max(h / 3, h - _jeHoeheUeber5 * (koennenHoehe - 5)); return Math.Min(100, g + (neu ? _neu : 0) + _jeStufeGefahr * stufeGefahr + (winter ? _winterDazu : 0) + (allein ? _alleinDazu : 0) + (krieg ? _krieg : 0));
     }
     public double Grenze(UInt128 w, Entscheiden.Zielgewicht z, bool neuland = false, double familie = 1)

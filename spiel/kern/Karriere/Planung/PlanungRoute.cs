@@ -59,7 +59,9 @@ public sealed partial class Planungsthema
     private static double Luft(in Kraft k, Fernroute r) { double l = 6; if (r.Fels > 0) l = Math.Min(l, k.FelsFuer(r.Fels) - r.Fels); if (r.Eis > 0) l = Math.Min(l, k.EisFuer(r.Eis) - r.Eis); return l; }
     private double Luft(int wer, Fernroute r) => Luft(Kraefte(wer), r);
     /// <summary>Auf hohen Bergen zählt auch, ob er die Höhe verträgt.</summary>
-    private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), k.Hoehe - R.HoeheBraucht(b.Hoehe)) : Luft(k, r);
+    private double Luft(in Kraft k, Bergblick b, Fernroute r) => b.Hoehe >= 6000 ? Math.Min(Luft(k, r), Hoehenluft(k, b)) : Luft(k, r);
+    /// <summary>Was ihm an Höhe fehlt, zählt mit Flasche nur halb.</summary>
+    private double Hoehenluft(in Kraft k, Bergblick b) { double l = k.Hoehe - R.HoeheBraucht(b.Hoehe); return l < 0 && R.MitFlasche(b.Hoehe) ? l / 2 : l; }
     private bool Mutig(UInt128 w) => R.Hat(w, "waghalsig") || R.Hat(w, "furchtlos");
 
     /// <summary>

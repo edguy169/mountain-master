@@ -159,6 +159,12 @@ public interface IPlanung
     bool VerschiebeAuf(int fahrtNr, DateOnly ab) => false;
     /// <summary>Hat er in diesem Jahr dort schon eine Expedition geleitet, bei der niemand hinaufkam?</summary>
     bool DiesesJahrDort(int wer, string ziel, int jahr) => false;
+    /// <summary>Hätte er so lange Zeit, und ließe ihn die Familie für Lohn oder eine normale Tour weg?</summary>
+    bool HaetteZeit(int wer, DateOnly von, DateOnly bis) => true;
+    /// <summary>Er hat in dieser Zeit schon etwas vor. Ließe er es hierfür fallen (P227)? Nichts, wenn er dabei bleibt.</summary>
+    Fahrt? LiesseFallen(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, int leute) => null;
+    /// <summary>Er sagt das Alte ab.</summary>
+    void LaesstFallen(int wer, Fahrt alt) { }
     /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
     bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
@@ -173,7 +179,7 @@ public interface IPlanung
     /// <summary>Alle Lebenden aus diesem Land, das deutsche Wort, so wie es heute heißt. Die Sowjetunion hat alle ihre Republiken.</summary>
     IReadOnlyList<int> Landsleute(string land) => Array.Empty<int>();
     /// <summary>Wer von diesen Leuten für diesen Berg gut genug ist, gesund und in der Zeit frei, der Beste zuerst (P147).</summary>
-    IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2) => Array.Empty<int>();
+    IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2, bool auchVergebene = false) => Array.Empty<int>();
     /// <summary>Die Berge, um die es bei seinem Lebenstraum geht und auf die er darf, der liebste zuerst. Leer, wenn der Traum nichts mit einem Berg zu tun hat.</summary>
     IReadOnlyList<string> Traumberge(int wer) => Array.Empty<string>();
     /// <summary>Wie schwer die schwerste Tour in seinem Tourenbuch war.</summary>

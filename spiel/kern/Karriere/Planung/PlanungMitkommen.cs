@@ -53,6 +53,9 @@ public sealed partial class Planungsthema
         var a = BesseresAngebot(wer, alt[0], ziel, route, Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von)))); if (SelbstDran(wer)) return a == Angebotsantwort.Wechselt ? ja : nein;
         if (a == Angebotsantwort.Wechselt) { if (spaeter is null) SpringtAb(wer, alt[0]); else spaeter.Add((wer, alt[0])); return ja; } if (a == Angebotsantwort.BleibtWortGegeben) K.Beziehungen.HaeltWort(wer, alt[0].Leiter, true, alt[0].Nr); return nein;
     }
+    public bool HaetteZeit(int wer, DateOnly von, DateOnly bis) => DarfFehlen(wer, von, bis.AddDays(-1), Zielgewicht.Gross);      // was ihm an Lohn entgeht, ist im Preis drin
+    public Fahrt? LiesseFallen(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, int leute) { var l = new List<(int Wer, Fahrt Alt)>(); return TrotzPlan(wer, fragt, ziel, route, von, bis, K.Regeln.Fahrtart(ziel), leute, l).Ja && l.Count > 0 ? l[0].Alt : null; }
+    public void LaesstFallen(int wer, Fahrt alt) { if (alt.Stand == Fahrtstand.Geplant) SpringtAb(wer, alt); }
     /// <summary>Der Spieler hat zugesagt, obwohl er da schon etwas vorhatte. Das Alte sagt er damit ab.</summary>
     public void MachtFrei(DateOnly von, DateOnly bis) { foreach (var f in ImWeg(K.Spieler, von, bis) ?? Array.Empty<Fahrt>()) if (f.Stand == Fahrtstand.Geplant) SpringtAb(K.Spieler, f); }
 
@@ -89,7 +92,7 @@ public sealed partial class Planungsthema
     /// <summary>Wie gut ein anderer ist, weiß man nur ungefähr, je besser man ihn kennt, desto genauer (P240). Mentor und Schützling kennen sich genau.</summary>
     private Kraft Geschaetzt(int wer, int wen) => wer == wen || K.Beziehungen.Mentoren(wer).Contains(wen) || K.Beziehungen.Schuetzlinge(wer).Contains(wen) ? Kraefte(wen) : K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Fels).Mitte is var fels && K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Eis).Mitte is var eis ? new(fels, eis, K.Beziehungen.Schaetzt(wer, wen, Faehigkeit.Hoehe).Mitte, fels, eis) : default;
     /// <summary>Ist er für diese Tour gut genug? Zu zweit muss er mithalten, auf einer Expedition reicht es, die Höhe zu vertragen.</summary>
-    private bool GutGenug(int fragt, int wer, Bergblick b, Routenblick? r) { if (!Klettert(wer) || !K.Leute.KannKlettern(wer)) return false; var k = Geschaetzt(fragt, wer); return (r is null || Luft(k, r.Route) >= (b.Expedition ? -2 : -1)) && k.Hoehe - R.HoeheBraucht(b.Hoehe) >= -1; }
+    private bool GutGenug(int fragt, int wer, Bergblick b, Routenblick? r) { if (!Klettert(wer) || !K.Leute.KannKlettern(wer)) return false; var k = Geschaetzt(fragt, wer); return (r is null || Luft(k, r.Route) >= (b.Expedition ? -2 : -1)) && Hoehenluft(k, b) >= -1; }
 
     /// <summary>
     /// Der Leiter fragt die Leute, und wenn genug zusagen, steht die Fahrt. Gibt nein, wenn er das Team nicht zusammenbekommt.
@@ -99,7 +102,8 @@ public sealed partial class Planungsthema
         var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); var plan = PlanFuer(wer, p); int soll = Math.Min(plan?.Kletterer ?? Soll(b), K.Expeditionen.HoechstensLeute(wer, p.Ziel, ab)); var abgemacht = new Dictionary<int, Absprache>(); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
         if (!allein) foreach (int x in Fragbare(wer, p.Ziel))
         {
-            if (team.Count >= soll || gefragt >= R.GefragtHoechstens) break; if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r)) continue; bool frei = K.Fahrten.Frei(x, ab, bis);
+            if (team.Count >= soll || gefragt >= R.GefragtHoechstens && !b.Expedition) break;      // für eine Expedition geht jeder seine ganze Liste durch (P84)
+            if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r)) continue; bool frei = K.Fahrten.Frei(x, ab, bis);
             // Wer schon etwas vorhat, wird nur für etwas Großes gefragt (P227). Die eigene Figur entscheidet das selbst
             if (!frei && (p.Gewicht < Zielgewicht.Gross && !SelbstDran(x) || ImWeg(x, ab, bis) is null)) continue; if (K.Leute.NimmtFrauMit(wer, x, b.Expedition, team.Any(t => R.Hat(Wesen(t), "feminist"))) == Frauenantwort.Nein) { K.Leute.FrauAbgelehnt(wer, x, team); continue; } gefragt++; if (b.Expedition && K.Ruhm.Stand(x) == Karrierestand.Halbrente) alte.Add(x);
             if (x == k.Zuerst) k.Zuerst = 0; if (SelbstDran(x)) { spieler = true; continue; } var m = frei ? WasSagtEr(x, wer, p.Ziel, p.Route, ab, bis, art, soll, false, plan, -1, p.Heimlich) : TrotzPlan(x, wer, p.Ziel, p.Route, ab, bis, art, soll, wechsel); if (!m.Ja)

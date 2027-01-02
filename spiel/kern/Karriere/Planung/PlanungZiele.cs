@@ -286,11 +286,11 @@ public sealed partial class Planungsthema
     }
     public void FragtZuerst(int wer, int wen) { if (_kopf.TryGetValue(wer, out var k)) k.Zuerst = wen; }
     public IReadOnlyList<int> Landsleute(string land) => _landsleute.Where(x => K.Regeln.LandDeutsch(x.Key) == land || land == "Sowjetunion" && x.Key != "CHINESE" && Startregeln.Staatskader(x.Key, 1970)).OrderBy(x => x.Key, StringComparer.Ordinal).SelectMany(x => x.Value).Where(K.Bestand.Lebt).ToArray();
-    public IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2)
+    public IReadOnlyList<int> GutGenugFuer(IEnumerable<int> leute, string ziel, string route, DateOnly von, DateOnly bis, int fehltHoechstens = 2, bool auchVergebene = false)
     {
         if (R.Finde(ziel) is not { } b) return Array.Empty<int>(); var r = Route(ziel, route) ?? LeichtesteRoute(ziel); var l = new List<(double Gut, int Wer)>(); foreach (int w in leute)
         {
-            if (!Klettert(w) || !K.Leute.KannKlettern(w) || !K.Ruhm.PlantNochNeues(w) || !K.Fahrten.Frei(w, von, bis)) continue; var k = Kraefte(w); double luft = r is null ? 0 : Luft(k, r.Route), hoch = k.Hoehe - R.HoeheBraucht(b.Hoehe); if (luft < -fehltHoechstens || b.Hoehe >= 6000 && hoch < -1) continue; l.Add((Math.Min(luft, 2) + (b.Hoehe >= 6000 ? Math.Min(hoch, 3) : 0) + K.Leute.Koennen(w, Faehigkeit.Ausdauer) * .4, w));
+            if (!Klettert(w) || !K.Leute.KannKlettern(w) || !K.Ruhm.PlantNochNeues(w) || !K.Fahrten.Frei(w, von, bis) && (!auchVergebene || ImWeg(w, von, bis) is not { Length: 1 })) continue; var k = Kraefte(w); double luft = r is null ? 0 : Luft(k, r.Route), hoch = Hoehenluft(k, b); if (luft < -fehltHoechstens || b.Hoehe >= 6000 && hoch < -1) continue; l.Add((Math.Min(luft, 2) + (b.Hoehe >= 6000 ? Math.Min(hoch, 3) : 0) + K.Leute.Koennen(w, Faehigkeit.Ausdauer) * .4, w));
         }
         return l.OrderByDescending(x => x.Gut).ThenBy(x => x.Wer).Select(x => x.Wer).ToArray();
     }
@@ -309,7 +309,7 @@ public sealed partial class Planungsthema
     private double TraumGefahr(int wer, Denkstand k, Vorsatzstand t)
     {
         var z = R.Ziel(t.Nr); if (!z.Suche.AmBerg || z.Suche.Abenteuer.Length > 0) return 0; if (t.Berg.Length > 0 && BesteRoute(wer, t.Berg, Zielgewicht.Traum, z, t.EigeneArt) is { } r) return r.Gefahr; if (z.Stufe == 0) return 0;
-        double koennen = Math.Max(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis)); return R.Gefahr(koennen - z.Stufe, z.Hoehe, K.Leute.Koennen(wer, Faehigkeit.Hoehe), (z.Suche.Wie & (Zielart.Neu | Zielart.Erste)) != 0, 0, (z.Suche.Wie & Zielart.Winter) != 0, (z.Suche.Wie & Zielart.Allein) != 0, false);
+        double koennen = Math.Max(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis)); return R.Gefahr(koennen - z.Stufe, z.Hoehe, K.Leute.Koennen(wer, Faehigkeit.Hoehe), (z.Suche.Wie & (Zielart.Neu | Zielart.Erste)) != 0, 0, (z.Suche.Wie & Zielart.Winter) != 0, (z.Suche.Wie & Zielart.Allein) != 0, false, (z.Suche.Wie & (Zielart.OhneFlasche | Zielart.Klein)) != 0);
     }
 
     /// <summary>Nach einem Unglück: Die einen fragen sich, ob es das wert ist, die anderen zieht es genau dorthin zurück (P248).</summary>
@@ -347,7 +347,7 @@ public sealed partial class Planungsthema
     {
         var was = block switch { Kopfblock.OhneFlasche => Wagnis.OhneFlasche, Kopfblock.Alpinstil => Wagnis.Alpinstil, _ => Wagnis.AchttausenderImWinter }; if (!K.Beziehungen.HaeltFuerMoeglich(wer, wer, was, hoehe) && (leiter == 0 || leiter == wer || !K.Bestand.Lebt(leiter) || !K.Beziehungen.HaeltFuerMoeglich(wer, leiter, was, hoehe))) return Ansicht.GehtNicht;
         // Es zu glauben heißt noch nicht, es zu wollen. Dafür muss er gut genug sein, und es muss ihm die Gefahr wert sein
-        var w = Wesen(wer); double h = K.Leute.Koennen(wer, Faehigkeit.Hoehe), luft = h - (hoehe >= 8500 ? 9 : hoehe >= 8000 ? 8 : 7); if (block == Kopfblock.OhneFlasche && K.Kern.Flaschenwahl is { } fw && fw.Fraglich(hoehe)) { luft = fw.Luft(h, K.Leute.Koennen(wer, Faehigkeit.Ausdauer), hoehe); if (luft < 0) return Ansicht.ZuRiskant; /* dieselbe Regel wie in der Expedition (EICHEN-O) */ luft = fw.Risikoluft(h, K.Leute.Koennen(wer, Faehigkeit.Ausdauer), hoehe); } double gefahr = R.Gefahr(luft, hoehe, h, false, 0, block == Kopfblock.AchttausenderImWinter, false, false) + 8; return gefahr <= Grenze(wer, w, Zielgewicht.Gross) ? Ansicht.WillEs : Ansicht.ZuRiskant;
+        var w = Wesen(wer); double h = K.Leute.Koennen(wer, Faehigkeit.Hoehe), luft = h - (hoehe >= 8500 ? 9 : hoehe >= 8000 ? 8 : 7); if (block == Kopfblock.OhneFlasche && K.Kern.Flaschenwahl is { } fw && fw.Fraglich(hoehe)) { luft = fw.Luft(h, K.Leute.Koennen(wer, Faehigkeit.Ausdauer), hoehe); if (luft < 0) return Ansicht.ZuRiskant; /* dieselbe Regel wie in der Expedition (EICHEN-O) */ luft = fw.Risikoluft(h, K.Leute.Koennen(wer, Faehigkeit.Ausdauer), hoehe); } double gefahr = R.Gefahr(luft, hoehe, h, false, 0, block == Kopfblock.AchttausenderImWinter, false, false, block != Kopfblock.AchttausenderImWinter) + 8; return gefahr <= Grenze(wer, w, Zielgewicht.Gross) ? Ansicht.WillEs : Ansicht.ZuRiskant;
     }
 
 
