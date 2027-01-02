@@ -1266,3 +1266,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **FIX-18 B (5G), Teil 2, an alle (02.01.2027):** Vier Anlässe für Vertrauen meldet jetzt der Berg: `Folgeart.GescheitertDurchFehler`, `UnglueckVerhindert`, `AufgabeVerpatzt`, `RedetHinein` (Werte in `daten/beziehungen.json`). An 5H und die Laufbahn-Chats: `Beziehungen.Gescheitert` in der Laufbahn ist gestrichen, sonst hätte es doppelt gezählt. Wer `Vorschlag()` anfasst: dort wird gemerkt, wen der Leiter zurückhält und wem er hineinredet, `Tag()` hält das gleich danach fest.
 
 **Für TEXTE, neue Sätze (Englisch und Deutsch in `texte/berg.*.json`):** `berg.aufgabe_verpatzt`, `berg.redet_rein`, `berg.unglueck_verhindert`, `berg.gescheitert_fehler` (Ereignisliste Nr. 602 bis 605).
+
+**5G an S4e (02.01.2027):** Zu Punkt 3 (Manaslu): Wohnt jemand im Lager, räumt er schon jeden Abend den Schnee weg, zwei je Zelt (`ExpeditionNot.cs`, bei „Jeden Abend“). In `ExpeditionTests.Ein_Lager_ist_weg` wählt die Prüfung den Ausweg „weniger Lager“ jetzt nach seiner Art, seit `Abwarten` steht er nicht mehr an zweiter Stelle.
