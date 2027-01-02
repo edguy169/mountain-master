@@ -1,10 +1,16 @@
 # RED World Mode mit Seiten, Prüfer 9 (Oberfläche)
 
-Zwischenbericht vom 2. Januar 2027, 00:15 Uhr. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
+Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind sechzehn Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
+Bisher gefunden und nachgestellt sind neunzehn Fehler. Drei wiegen schwer.
+
+1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen (F18).
+2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
+3. Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
+
+Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17).
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -131,6 +137,31 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** `oberflaeche/seiten_karriere.js:25` sperrt die Knöpfe ohne Grund.
 - **Wo noch:** jede Seite, solange man am Berg ist.
 - **Vorschlag:** "Du bist am Berg" als Hinweis an die Knöpfe.
+
+### F17, Art 21 (Meldung fehlt), Schwere B: Partner stirbt beim Warten, ohne ein Wort
+- **Was der Spieler erlebt:** Er wartet am Fuß des Matterhorns auf gutes Wetter. Nach einem Klick auf "Until something happens" steht beim Partner "dead" und bei ihm selbst "knee injury, panic". Keine Meldung, kein Fenster, kein Satz. Die große Überschrift redet weiter über die Ausrüstung. Wer nicht auf die Teamliste schaut, merkt nichts.
+- **Nachstellen:** `!karriere tour`, Saat 1, "Go to the mountain", "Start climb", dann wiederholt "Until something happens". Beim Sprung vom 7. auf den 8. Juni 1963. Skript `redwm9/proben/p28.py`. Bild `redwm9/bilder/F17_tot_ohne_meldung.jpg`.
+- **Erwartet:** Ein Fenster, das sagt, wer verunglückt ist, wodurch und was jetzt geht.
+- **Bekommen:** Nichts. Im Spielstand steht der Unfall (7. Juni, 20:30 Uhr am Ausgangspunkt, Eisschlag).
+- **Ursache:** Die Meldungen aus dem Warten unten (`Entscheiden/BergtourGehen.cs`, `Ruhe`) kommen auf der Seite der Tour nicht an (`Seiten/Spiel/SpielwerteExpedition.cs`, `TuUnten`).
+- **Wo noch:** vermutlich auch "1 day", "1 week" und "Wait a day", sie laufen über dieselbe Stelle (nicht eigens nachgestellt). Nur einmal beobachtet.
+- **Vorschlag:** Nach jedem Warten anhalten, wenn jemand zu Schaden kam, mit demselben Fenster wie unterwegs.
+
+### F18, Art 1 und 16 (kaputter Ablauf), Schwere A: "Reise absagen" wirft die Tour weg und wirft einen aus der Karriere
+- **Was der Spieler erlebt:** Am Fuß des Bergs drückt er Planning, "Cancel this trip", "Yes, we go home". Er landet nicht zu Hause, sondern im Planer für eine Einzeltour, der nicht zur Karriere gehört. "Back" führt ins Hauptmenü. Dort gibt es kein "Weiter", nur "New career", "Single climb", "Load". Gespeichert wird nichts von selbst: Wer nicht vorher gespeichert hat, verliert die Karriere.
+- **Noch schlimmer:** Alles, was am Berg passiert ist, ist weg. Nach dem Absagen und Speichern lebt der tote Partner aus F17 wieder, das Knie ist heil, und man steht weiter "At the foot of the mountain" mit dem Knopf "Pack".
+- **Nachstellen:** `!karriere leben 2005` (gewachsene Karriere, Eiger) oder `!karriere tour`, Schritte wie oben. Bilder `redwm9/bilder/F18_absagen.jpg` und `F18_tot_lebt.jpg`, Skript `redwm9/proben/p34.py`.
+- **Erwartet:** Die Fahrt ist abgesagt, Tote bleiben tot, man kommt in der Karriere nach Hause.
+- **Bekommen:** 2 von 2 Karrieren landen in "Single climb" und dann im Hauptmenü.
+- **Ursache:** `Seiten/Spiel/SpielwerteExpedition.cs:474` (`case Absagen`) räumt die Tour ab, ohne sie abzuschließen, und geht fest auf die Zielseite der Einzeltour, ohne zu fragen, ob eine Karriere läuft.
+- **Wo noch:** jede Karrieretour ohne Expedition. Expeditionen gehen einen anderen Weg (`Abbrechen`), den habe ich nicht am Bildschirm geprüft.
+- **Vorschlag:** In der Karriere die Tour genauso abschließen wie eine Heimkehr (Tote, Verletzte, Tage, Geld) und die Fahrt beenden. Keine eigene Regel.
+
+### F19, Art 9, Schwere C: Dem Toten fehlt noch eine Hängematte
+- **Was der Spieler erlebt:** Nach dem Tod steht oben "something is missing: Hammock, for one (Roman)". Darunter wird weiter "Set out" angeboten.
+- **Nachstellen:** wie F17. Bild `redwm9/bilder/F17_tot_ohne_meldung.jpg`.
+- **Ursache:** Die Liste der fehlenden Sachen wird nach dem Tod nicht neu gerechnet (Stelle offen).
+- **Vorschlag:** Tote aus Ausrüstung und Essen herausrechnen.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
