@@ -57,7 +57,7 @@ public sealed partial class Zeitthema
     /// <summary>Die Reise des Spielers, wenn sie anders ist als bei allen anderen: weil er etwas gewählt hat, weil er von einem anderen Berg kommt oder weil das Übliche zu spät fürs Team wäre. Sonst null.</summary>
     private Gerechnet? Gewaehlt(int wer, string ziel, DateOnly tag)
     {
-        if (LageFuer(wer, ziel, tag) is not { } l) return null; if (l.F is { } b && Gebucht(b, wer)) return NachBuchung(b, l); if (l.Wahl == new Reisewahl() && l.VonBerg.Length == 0 && (l.Leite || Plan(wer, ziel, l.Ab).Tage <= Teamtage(l))) return null; return Rechne(l);
+        if (LageFuer(wer, ziel, tag) is not { } l) return null; if (l.F is { } b && Gebucht(b, wer)) return NachBuchung(b, l); if (l.Wahl == new Reisewahl() && l.VonBerg.Length == 0 && (l.Leite || Plan(wer, ziel, l.Ab).Tage <= Teamtage(l)) && !Autos(l).Any(a => a.Mit.Contains(wer))) return null; /* sitzt er bei einem im Auto, gilt überall sein Teil vom Benzin (WM-NACHFIX F29) */ return Rechne(l);
     }
 
     /// <summary>

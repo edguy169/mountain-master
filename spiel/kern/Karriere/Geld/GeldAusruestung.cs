@@ -178,6 +178,10 @@ public sealed partial class Geldthema
         return R.Braucht(K.Regeln.Berge[ziel].Hoehe, fels, eis, hm, art == Fahrtart.Expedition, K.Leute.Koennen(wer, Faehigkeit.Fels), K.Heute.Year);
     }
 
+    public int FehlendeAusruestung(int wer, string ziel, Fahrtart art, string route)
+    {
+        if (route.Length == 0) return FehlendeAusruestung(wer, ziel, art); var zettel = Einkaufszettel(wer, Braucht(wer, ziel, route, art), ziel); return zettel.Summe + zettel.Offen.Sum(t => Angebot(wer, t, int.MaxValue, false)?.Zusammen ?? 0);
+    }
     public int FehlendeAusruestung(int wer, string ziel, Fahrtart art)
     {
         if (ImKader(wer)) return 0;     // für den Kader kauft der Staat (P141)

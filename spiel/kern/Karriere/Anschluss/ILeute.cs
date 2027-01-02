@@ -56,6 +56,8 @@ public interface ILeute
     DateOnly? KrankBis(int wer);
     /// <summary>Lebt er, ist er gesund und klettert er noch?</summary>
     bool KannKlettern(int wer);
+    /// <summary>Kann er an diesem Tag aufbrechen, auch noch nicht ganz gesund? Das Krankenhaus ist bis dahin vielleicht vorbei (WM-NACHFIX N6).</summary>
+    bool KannLos(int wer, DateOnly tag) => KannKlettern(wer) || KrankBis(wer) is { } bis && bis <= tag;
     /// <summary>Ist er Kletterer, Organisator, Gast mit Geld oder eine Legende?</summary>
     Leuterolle Rolle(int wer) => Leuterolle.Kletterer;
     /// <summary>Wo ein Organisator am Anfang steht: verein, frei, zusaetzlich oder staat, sonst leer (P161).</summary>

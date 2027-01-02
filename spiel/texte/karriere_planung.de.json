@@ -42,6 +42,8 @@
   "karriere_planung.konkurrenz": "{wer} will {berg!an} dasselbe wie du, und zwar zuerst.",
   "karriere_planung.schon_oben": "{wer} war vor euch oben auf {berg!dem}.",
   "karriere_planung.verschoben": "Eure Fahrt {ziel!zu} beginnt jetzt am {tag}.",
+  "karriere_planung.verschoben_jahr": "Eure Fahrt {ziel!zu} ist auf {jahr} verschoben.",
+  "karriere_planung.verschoben_ohne": "Die Fahrt ist auf {jahr} verschoben.",
   "karriere_planung.monat_1": "Januar",
   "karriere_planung.monat_2": "Februar",
   "karriere_planung.monat_3": "März",
@@ -118,6 +120,7 @@
   "karriere_planung.ziel_2": "Einmal auf den K2",
   "karriere_planung.ziel_3": "Einmal auf einen Achttausender, egal welchen",
   "karriere_planung.ziel_4": "Auf einen bestimmten Achttausender, zum Beispiel den Nanga Parbat",
+  "karriere_planung.ziel_4_mit": "Auf einen bestimmten Achttausender",
   "karriere_planung.ziel_5": "Einmal über 7.000 m",
   "karriere_planung.ziel_6": "Einmal über 6.000 m",
   "karriere_planung.ziel_7": "Auf den Berg, den man von zuhause sieht",
@@ -342,5 +345,9 @@
   "karriere_planung.frage_zusammen": "{wer} ist mit {leute} {leute?Person|Leuten} auch {ziel!an} und will dort ebenfalls als {wer:Erste|Erster} hinauf. Geht ihr zusammen, teilt ihr euch die Erstbesteigung. {ja?Du würdest dich ihnen gern anschließen|Du würdest es lieber allein versuchen}.",
   "karriere_planung.zusammen_ja": "Zusammen gehen",
   "karriere_planung.zusammen_nein": "Jedes Team für sich",
-  "karriere_planung.heimfahren_umsonst": "Heimfahren"
+  "karriere_planung.heimfahren_umsonst": "Heimfahren",
+ "karriere_planung.allein_nicht_gesund": "Du bist nicht gesund, deshalb fällt deine Fahrt {ziel!zu} aus.",
+ "karriere_planung.allein_nicht_unterwegs": "Du bist noch nicht zurück, deshalb fällt deine Fahrt {ziel!zu} aus.",
+ "karriere_planung.allein_nicht_geld": "Du konntest sie nicht bezahlen, deshalb fällt deine Fahrt {ziel!zu} aus.",
+ "karriere_planung.allein_nicht_darf_nicht": "Du darfst nicht in das Land, deshalb fällt deine Fahrt {ziel!zu} aus."
 }

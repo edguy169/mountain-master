@@ -32,6 +32,7 @@ public sealed partial class Bergtour
 
     private bool Nimmt(Berggruppe g, Mitglied l, Tablette was)
     {
+        if (OhneTabletten?.Invoke() == true) return false;      // in der Kindheit nimmt niemand welche (WM-NACHFIX, 5I N22)
         if (g.Medizin <= 0) return false; g.Medizin--; var k = l.Koerper; if (was == Tablette.Schmerz) { l.SchmerzTag = DateOnly.FromDateTime(g.Jetzt).DayNumber; _k.NimmSchmerztablette(k, Meldungen); } else _k.NimmAufputschmittel(k, Meldungen);
         Melde(g, (was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", new[] { l.Nummer }).Mit(("was", was), ("noch", g.Medizin), ("stufe", k.Wie(Zustandsart.Vergiftung) is > Stufe.Keine and var gift ? gift : null)); return true;
     }
@@ -39,7 +40,9 @@ public sealed partial class Bergtour
     private (Berggruppe G, Mitglied Ich)? Spieler() { foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs) foreach (var l in g.Leute) if (l.Spieler && l.Lebt) return (g, l); return null; }
 
     /// <summary>Kann der Spieler jetzt eine Tablette nehmen? Jede kostet eine Einheit Medizin.</summary>
-    public bool KannTablette => Spieler() is { } s && s.G.Medizin > 0 && s.Ich.Koerper.EntscheidetMit;
+    /// <summary>Eine Tour der Kindheit. Dort nimmt niemand Tabletten.</summary>
+    public Func<bool>? OhneTabletten { get; set; }
+    public bool KannTablette => OhneTabletten?.Invoke() != true && Spieler() is { } s && s.G.Medizin > 0 && s.Ich.Koerper.EntscheidetMit;
     /// <summary>Der Spieler nimmt eine Tablette, wann er will und auch zu viele. Eine offene Frage bleibt offen.</summary>
     /// <summary>Wie viele Einheiten Medizin die eigene Seilschaft noch hat.</summary>
     public int Tablettenvorrat => Spieler() is { } s ? s.G.Medizin : 0;

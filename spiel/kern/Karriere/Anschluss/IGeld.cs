@@ -209,6 +209,8 @@ public interface IGeld
     bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage, Aufstellung? plan = null) => true;
     /// <summary>Was ihm für diese Art von Fahrt an Ausrüstung fehlt, in M.</summary>
     int FehlendeAusruestung(int wer, string ziel, Fahrtart art);
+    /// <summary>Dasselbe für genau diese Route und mit den Preisen, die der Kaufknopf nennt (WM-NACHFIX N4).</summary>
+    int FehlendeAusruestung(int wer, string ziel, Fahrtart art, string route) => FehlendeAusruestung(wer, ziel, art);
 
 
     // Beruf (WM5.1)

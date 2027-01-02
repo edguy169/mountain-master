@@ -187,9 +187,11 @@ public sealed partial class Beziehungsthema
         if (_tagebuch.Count > 0) teil["tagebuch"] = new JsonArray(_tagebuch.Select(z => (JsonNode?)new JsonArray(z.Tag.DayNumber, z.Wer, Textstand.Schreibe(z.Text))).ToArray());
         if (_abgelehnt.Count > 0) teil["abgelehnt"] = new JsonArray(_abgelehnt.OrderBy(x => x.Key).SelectMany(x => new JsonNode?[] { x.Key.Item1, x.Key.Item2, x.Value }).ToArray());
     }
+    /// <summary>Bis Januar 2027 stand bei einer verschobenen Fahrt nur das Jahr, ganz am Anfang nicht einmal das Ziel. Solche Zeilen behalten ihren alten Satz (WM-NACHFIX, 5I N14).</summary>
+    private static TextRef Umgebaut(TextRef t) => t.Schluessel != "karriere_planung.verschoben" || t.Werte.ContainsKey("tag") ? t : t with { Schluessel = t.Werte.ContainsKey("ziel") ? "karriere_planung.verschoben_jahr" : "karriere_planung.verschoben_ohne" };
     private void LiesTagebuch(JsonObject teil)
     {
-        foreach (var z in teil["tagebuch"]?.AsArray() ?? new JsonArray()) _tagebuch.Add(new Tagebuchzeile(DateOnly.FromDayNumber(z![0]!.GetValue<int>()), z[1]!.GetValue<int>(), Textstand.Lies(z[2]!.AsArray())));
+        foreach (var z in teil["tagebuch"]?.AsArray() ?? new JsonArray()) _tagebuch.Add(new Tagebuchzeile(DateOnly.FromDayNumber(z![0]!.GetValue<int>()), z[1]!.GetValue<int>(), Umgebaut(Textstand.Lies(z[2]!.AsArray()))));
         foreach (var x in (teil["abgelehnt"]?.AsArray() ?? new JsonArray()).Chunk(3)) _abgelehnt[(x[0]!.GetValue<int>(), x[1]!.GetValue<int>())] = x[2]!.GetValue<int>();
     }
 }

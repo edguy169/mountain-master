@@ -51,7 +51,7 @@ public sealed partial class Leutethema
         }
     }
 
-    private void MerkeFrage(Fahrt f) { if (K.Spieler != 0 && K.SpielerLebt && f.Leute.Contains(K.Spieler) && f.Abreise.AddDays(-1) > K.Heute) Merke(f.Abreise.AddDays(-1), "leute/verletzt_los", 0, f.Nr); }
+    private void MerkeFrage(Fahrt f) { if (K.Spieler == 0 || !K.SpielerLebt || !f.Leute.Contains(K.Spieler)) return; if (f.Abreise.AddDays(-1) > K.Heute) Merke(f.Abreise.AddDays(-1), "leute/verletzt_los", 0, f.Nr); else FragtObVerletztLos(f.Nr); /* geht es schon morgen los, fragt es gleich (WM-NACHFIX N6) */ }
     /// <summary>Am Tag davor. Ohne Antwort geht er, denn geplant hat er es selbst und die Verletzung stand dabei.</summary>
     private void FragtObVerletztLos(int nr)
     {
@@ -74,7 +74,8 @@ public sealed partial class Leutethema
     public bool HatteSchlaganfall(int wer) => _krank.Finde(wer)?.Schlaganfall ?? false;
 
     /// <summary>Losgehen darf man jederzeit, wenn man es riskieren will (P121). Nur aus dem Krankenhaus kommt man nicht heraus. Das gilt für den Spieler, die anderen warten.</summary>
-    private bool DarfTrotzdem(int wer) => _krank.Finde(wer) is { } g && g.Leiden.All(l => l.OhneKrankenhaus || Tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
+    private bool DarfTrotzdem(int wer) => DarfTrotzdem(wer, Tag);
+    private bool DarfTrotzdem(int wer, int tag) => _krank.Finde(wer) is { } g && g.Leiden.All(l => l.OhneKrankenhaus || tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
 
     // ---- Verletzt ----------------------------------------------------------------------------------------------------------------------------------------
 
