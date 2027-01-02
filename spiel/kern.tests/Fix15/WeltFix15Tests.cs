@@ -23,4 +23,20 @@ public static class WeltFix15Tests
         }
         Ist.Wahr(kurze > 0, "schwache Teams enden in der Wand");
     }
+
+    /// <summary>Fund 12: Auch ein Team weit weg findet auf seiner Route einen Verschollenen.</summary>
+    [Pruefung]
+    public static void Auch_ferne_Teams_finden_Verschollene()
+    {
+        int gefunden = 0, oben = 0;
+        for (int i = 0; i < 12; i++)
+        {
+            var k = TeamHilfe.Kern(1975, 20 + i); using var _ = k; var tag = TeamHilfe.GuterTag(k, new DateOnly(1975, 7, 1)); var x = k.BeginneMitAnderen(tag, false); x.WeitWeg = _ => true;
+            var route = k.Gelaende!.Route(TeamHilfe.Westflanke)!; int feld = route.Felder[route.Felder.Length / 2];
+            k.Verschollene.Dazu(new Kern.Notfall.ToterAmBerg { Nummer = 9000 + i, Gegend = k.Gelaende.Ordner, Linie = TeamHilfe.Westflanke, Feld = feld, Tag = new DateOnly(1970, 7, 1), Ursache = Todesursache.Kaelte, ZuletztFeld = feld, ZuletztTag = new DateOnly(1970, 7, 1), HoechsterGesehenM = 3000, HoechsterWirklichM = 3500, AufRoute = true });
+            var team = k.LegeTeamAn(TeamHilfe.Leute(k, 2, 7), TeamHilfe.Westflanke, tag); k.Gemeinschaft!.LaufeBis(tag.AddDays(6).ToDateTime(TimeOnly.MinValue));
+            if (team.Ergebnisse.Any(e => e.Was == Etappenausgang.Gipfel)) oben++; if (k.Verschollene.Alle.Any(t => t.GefundenAm is not null)) gefunden++;
+        }
+        Console.WriteLine($"       {oben} mal oben, {gefunden} mal gefunden"); Ist.Wahr(oben >= 6, "sie kommen meist hinauf"); Ist.Wahr(gefunden > 0, "und finden ihn manchmal");
+    }
 }

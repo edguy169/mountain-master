@@ -108,6 +108,8 @@ public sealed partial class Gemeinschaft
         if (WeitWeg is { } w) fern = w(t); else { if (Spieler is not { Tour: { } s } sp) return; fern = t.Ziel != sp.Ziel; if (fern) foreach (var x in s.Gruppen) if (Abstand(x.Feld, g.Feld) < R.FernAbM) { fern = false; break; } }
         if (fern != t.Fern) SetzeFern(t, fern);
     }
+    /// <summary>Eine Gruppe weit weg vom Spieler ist ihre Route bis oben gegangen.</summary>
+    public Action<Team, DateOnly>? FernDurch { get; init; }
     /// <summary>Wer als weit weg zählt. Ohne Angabe entscheidet die Entfernung zum Spieler.</summary>
     public Func<Team, bool>? WeitWeg { get; set; }
     private static void SetzeFern(Team t, bool fern) => t.Fern = fern;
@@ -166,7 +168,7 @@ public sealed partial class Gemeinschaft
         do { int vorher = g.Stelle; var weg = g.Weg; Rechne(t, g, false); if (g.Stand != Gruppenstand.Unterwegs || !ReferenceEquals(weg, g.Weg) || g.Stelle > vorher && weg.Stellen[g.Stelle - 1].Ort >= 0) break; } while ((g.Jetzt - beginn).TotalHours < 4 && tour.Uhrzeit == g.Jetzt);
         var was = g.Not is not null || g.Stand == Gruppenstand.BrauchtHilfe ? Etappenausgang.InNot : g.Stand == Gruppenstand.AlleTot || g.Leute.Count(l => !l.Lebt) > tote ? Etappenausgang.Tot : tour.Verlauf.Vorfaelle.Count > schwer ? Etappenausgang.Verletzt : g.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel or Gruppenstand.Gerettet ? Etappenausgang.Zurueck
             : !ab && g.Abwaerts ? g.Umgekehrt ? Etappenausgang.Umgekehrt : Etappenausgang.Gipfel : tour.Verlauf.Rasten.Skip(rasten).Any(r => r.Biwak) ? Etappenausgang.Biwak : Etappenausgang.Geschafft;
-        t.Ergebnisse.Add(new(g.Jetzt, g.Feld, was, leute));
+        t.Ergebnisse.Add(new(g.Jetzt, g.Feld, was, leute)); if (was == Etappenausgang.Gipfel) FernDurch?.Invoke(t, DateOnly.FromDateTime(g.Jetzt));
     }
 
     // ---- Wo gerade jemand ist (P116) ------------------------------------------------------------------------------------------------------------------------

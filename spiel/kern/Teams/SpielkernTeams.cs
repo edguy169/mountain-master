@@ -29,7 +29,13 @@ public sealed partial class Spielkern
         Gemeinschaft?.Schluss(); _hobby = hobby; var x = Gemeinschaft = NeueGemeinschaft(Wuerfel); x.Heute = tag;
         SpielerDazu(); if (hobby) Andrang.LegeSpuren(tag); NeuerTagAmBerg(tag); return x;
     }
-    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt, Winter = tag => Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) };
+    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, FernDurch = FindenInDerFerne, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt, Winter = tag => Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) };
+    /// <summary>Auch wer weit weg vom Spieler klettert, kann auf seiner Route einen Verschollenen finden (P308, FIX-15 B, Fund 12). Gewürfelt wird für sich, damit sich sonst nichts verschiebt.</summary>
+    private void FindenInDerFerne(Team t, DateOnly tag)
+    {
+        var wurf = new Zufall($"fernfund|{t.Route}|{t.Nr}|{tag.DayNumber}"); foreach (var tot in Verschollene.FernVorbei(Notfallregeln.Verschollen, t.Route, tag.Year, wurf)) Notfall.Verschollene.Gefunden(Notfallregeln.Verschollen, tot, tag, wurf);
+    }
+
     /// <summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
     private void SpielerDazu()
     {
