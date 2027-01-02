@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind neunundzwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind dreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -253,6 +253,16 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** offen. Die Seite der Fahrt rechnet selbst (`Seiten/Karriere/FahrtSeite.cs:76`) und lässt die Reise weg.
 - **Wo noch:** Planen, Fahrt, Konto. Bei teuren Expeditionen nicht nachgestellt. Die Zugspitze endete früher als geplant, die Abbuchung kann deshalb kleiner sein.
 - **Vorschlag:** alle Seiten aus derselben Rechnung, Reise immer mit auf der Liste.
+
+### F30, Art 9 (falsches Datum), Schwere B: Die Seite Genehmigungen nennt eine Frist, die nicht mehr gilt
+![](redwm9/bilder/F30_frist.jpg)
+- **Was der Spieler erlebt:** Am 14. November 1986 steht dort "Summer 1987, free, apply by 1 December 1986" mit dem Knopf "Apply". Wer drückt, liest "It's too late for Baintha Brakk. Pakistan wants the application 6 months ahead." Links auf derselben Seite steht für dieselbe Fahrt "apply by 13 November 1986".
+- **Nachstellen:** Firmenleiter mit der Fahrt zum Baintha Brakk im Mai 1987, noch ohne Antrag, bis 14. November 1986 spielen (oder die fremden und eigenen Anträge zu diesem Berg aus dem Stand nehmen), Planning, Permits, Apply. Skripte `redwm9/proben/p63.py` und `b30.py`.
+- **Erwartet:** ein Datum, und nach dessen Ablauf "too late".
+- **Bekommen:** zwei Daten (13. November und 1. Dezember), der Antrag wird abgelehnt.
+- **Ursache:** links zählt die Abreise minus 6 Monate (`Seiten/Karriere/GenehmigungSeite.cs`, `Stand`), so prüft auch das Spiel (`Karriere/Expeditionen/Genehmigungen.cs`, `KeineChance`). Rechts zählt der Monatsanfang der Jahreszeit minus 6 Monate (`Karriere/Expeditionen/Auskunft.cs`, `Genehmigungszeiten`).
+- **Wo noch:** jede Fahrt, die nicht am Monatsersten der Jahreszeit losgeht.
+- **Vorschlag:** rechts für die eigene Fahrt dasselbe Datum wie links; ist es vorbei, "too late".
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
