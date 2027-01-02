@@ -342,6 +342,38 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Wo noch:** Höhe des Ausgangspunkts: Kopfzeile 7,382 Fuß, Kartenschild und Bericht 7,381 Fuß (gerundet auf zwei Arten).
 - **Vorschlag:** Am Plan "Gepackt für 3 Nächte" schreiben und warnen, wenn die Schätzung mehr sagt.
 
+### F41, Art 7 (Anzeige), Schwere C: Auf Deutsch ist der Kasten für die nächste Tour rechts abgeschnitten
+- **Was der Spieler erlebt:** Auf "Ausrüstung" steht oben, was für die nächste Tour fehlt. Die dritte Spalte ist halb weg: "Eispickel, ange..." und bei "Steigklemmen" sieht man nicht, ob sie fehlen.
+- **Nachstellen:** `!karriere leben 1985`, Deutsch, Ausrüstung. Bild `redwm9/bilder/F41_ausruestung_abgeschnitten.jpg`.
+- **Erwartet:** Alle Teile sind zu sehen.
+- **Bekommen:** Der Kasten lässt sich nur quer verschieben. Das Mausrad tut nichts. Ob unter Windows ein Rollbalken erscheint, konnte ich nicht prüfen. Die lange Liste darunter zeigt die Teile vollständig.
+- **Ursache:** Die Spalten im Kasten (`.reihen`) werden mit den langen deutschen Wörtern 53 Punkte zu breit.
+- **Wo noch:** Bei 30 Seiten in diesem Spielstand nur hier. Auf Englisch nicht.
+- **Vorschlag:** Umbrechen statt quer verschieben.
+
+### F42, Art 18 und 7, Schwere C: Der Pfeil "einen Monat zurück" ist hell, tut aber nichts
+- **Was der Spieler erlebt:** Beim Planen kann man "Month" und "You leave on" zurückstellen. Am frühesten Punkt bleibt der Pfeil hell, und beim Drücken geschieht nichts.
+- **Nachstellen:** `!karriere heim`, Planung, Matterhorn, bei "Month" mehrmals zurück. Bild `redwm9/bilder/F42_pfeil_ohne_wirkung.jpg` (`proben/b42.py`).
+- **Erwartet:** Der Pfeil wird grau.
+- **Bekommen:** Nichts passiert, ohne Grund.
+- **Ursache:** `Seiten/Karriere/PlanenSeite.cs:72` und `:73` verwerfen ein Datum, das nicht nach heute liegt.
+- **Wo noch:** beide Pfeile auf dieser Seite.
+- **Vorschlag:** Pfeil grau, wenn es nicht früher geht.
+
+### F43, Art 7 (Anzeige), Schwere C: Im Kreditfenster sind zwei Wörter fast unsichtbar
+- **Was der Spieler erlebt:** "Pay back in" und "Amount" stehen blassgrau auf hellem Papier. Man kann sie kaum lesen.
+- **Nachstellen:** Arbeit und Geld, "Ask the bank". Bild `redwm9/bilder/F43_kredit_blass.jpg`.
+- **Erwartet:** Dunkle Schrift wie bei "Each month" darunter.
+- **Bekommen:** Kontrast etwa 1,5 und 1,1 zu 1, bei den anderen Zeilen 5,6 zu 1.
+- **Ursache:** Die beiden Zeilen (`.wahlreihe`, `.zeile`) behalten die Farben für dunklen Hintergrund.
+- **Wo noch:** in den anderen fotografierten Fenstern nicht gesehen.
+- **Vorschlag:** Auf Papier dieselbe dunkle Farbe.
+
+## Kleines ohne Nummer
+
+- Beim Nachlesen eines Berichts stehen Klammern in Klammern: "(Go along with the others (Sleep up here))".
+- Bei einer Wochenendtour zu zweit stehen links "Die Tour" und "Expedition" nebeneinander für dasselbe.
+
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
 - Oben fehlt das Wetter. Zurück heißt überall "Back" statt des Namens der Seite davor.
