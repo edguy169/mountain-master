@@ -371,4 +371,18 @@ public static class Fix15DTests
         Ist.Wahr(an.Zurueck && !an.Geschafft, "mit 2 von 100 an Kraft brechen sie ab"); Ist.Wahr(team.Where((l, i) => l.M.Lebt && (double)l.M.Koerper.Verfassung < vorher[i]).Any(), "wer abbrechen muss, verliert Verfassung");
         void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
     }
+
+    /// <summary>Rest aus Teil A: Der Kletterer aus der Kindheit darf in Einzeltouren mit.</summary>
+    [Pruefung("gegend")]
+    public static void Rest_Der_Kindheitskletterer_darf_in_Einzeltouren_mit()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var k = t.Kern; var w = (MountainMaster.Kern.Seiten.Spiel.Spielwerte)k.Werte;
+        var zustand = w.GetType().GetField("_z", Alles)!; object Z() => zustand.GetValue(w)!; var team = (System.Collections.IList)Z().GetType().GetProperty("Teams")!.GetValue(Z())!;
+        System.Collections.Generic.List<int> Leute() { var teams = (System.Collections.IList)Z().GetType().GetProperty("Teams")!.GetValue(Z())!; return (System.Collections.Generic.List<int>)teams[0]!.GetType().GetProperty("Leute")!.GetValue(teams[0])!; }
+        int kind = Leute()[0]; var stand = w.GetType().GetField("_t", Alles)!; stand.SetValue(w, System.Activator.CreateInstance(stand.FieldType, true));
+        Z().GetType().GetProperty("Kindkletterer")!.SetValue(Z(), kind);
+        w.NeueTour(); Ist.Wahr(Leute().Contains(kind) && k.Kartei.Finde(kind) is not null, "er ist wieder dabei");
+        w.NeueTour(); Ist.Wahr(Leute().Contains(kind) && Leute().Count >= 2, "auch bei der nächsten Tour, mit einem Partner");
+    }
 }
