@@ -290,6 +290,7 @@ public sealed partial class Planungsthema
 
     private readonly Dictionary<(string, Fahrzeug, int), (string Ziel, int Tage)[]> _wochenende = new();
     /// <summary>Freitagabend und Sonntagabend zählen je als halber Reisetag. Schafft er es an einem davon hin, bleiben zwei volle Klettertage, braucht er noch den Samstag, einer (P85).</summary>
+    public string Wochenendroute(int wer, string ziel, int klettertage) => Routen(wer, ziel).FirstOrDefault(r => Route(ziel, r) is { } x && Tourtage(ziel, x.Route) <= klettertage) ?? "";
     public IReadOnlyList<(string Ziel, int Klettertage)> Wochenendziele(int wer)
     {
         var x = Wer(wer); var auto = K.Geld.Haushalt(wer).Fahrzeug; var key = (K.Zeit.WohntBei(wer) is { Length: > 0 } dort ? "bei " + dort : x.Heimat, auto, K.Heute.Year); if (_wochenende.TryGetValue(key, out var l)) return l; var aus = new List<(string, int)>();

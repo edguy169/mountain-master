@@ -74,7 +74,7 @@ public sealed class PlanenSeite : Blattseite
         yield return new Block("suche", T("karriere_tour.suche"), "links", false, gefunden.Length > 0 || s.Length < 2 ? gefunden : new[] { new Blattzeile(T("karriere_tour.nichts_gefunden"), "") }) { Suche = s };
     }
     /// <param name="tage">So viele Klettertage bleiben an einem Wochenende (P85), 0 für die übliche Dauer. Die Abreise ist dann am nächsten Wochenende.</param>
-    private Blattzeile Berg(string id, string ziel, string wert, int tage = 0) => new(Bergname(ziel), wert, "", new Knopf(id, T("karriere_tour.ansehen"), () => { P.Nimm(K, ziel, ""); if (tage > 0) { P.Tage = tage; var los = tage == 1 ? DayOfWeek.Friday : DayOfWeek.Saturday; while (P.Ab.DayOfWeek != los) P.Ab = P.Ab.AddDays(1); } return null; }));
+    private Blattzeile Berg(string id, string ziel, string wert, int tage = 0) => new(Bergname(ziel), wert, "", new Knopf(id, T("karriere_tour.ansehen"), () => { P.Nimm(K, ziel, tage > 0 ? K.Planung.Wochenendroute(K.Spieler, ziel, tage) : ""); if (tage > 0) { P.Tage = tage; var los = tage == 1 ? DayOfWeek.Friday : DayOfWeek.Saturday; while (P.Ab.DayOfWeek != los) P.Ab = P.Ab.AddDays(1); } return null; }));
 
     // ---- Der Plan ---------------------------------------------------------------------------------------------------------------------------
 
