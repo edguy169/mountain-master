@@ -165,8 +165,9 @@ public sealed class Texte
             if (!_fehlend.Contains(schluessel)) _fehlend.Add(schluessel);
             return "[" + schluessel + "]";
         }
-        string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Fuelle(Laengen(Fuesse(text, werte, ReferenceEquals(text, englisch)), ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache), ReferenceEquals(text, englisch) ? ',' : '.');
+        string text = Geschlecht(Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch, werte);
+        bool inEnglisch = Sprache == Grundsprache || !_de.ContainsKey(schluessel) && deutsch is null;
+        return Fuelle(Laengen(Fuesse(text, werte, inEnglisch), inEnglisch), InWorte(werte, inEnglisch && Sprache != Grundsprache), inEnglisch ? ',' : '.');
     }
     /// <summary>
     /// Ein Wert wird erst hier zu Worten, in der Sprache, die gerade gilt (REDWM 77 bis 80). Mit @ vorn ist er selbst ein Text, mit Zeilenumbruch mehrere (ganze Sätze hintereinander, alles andere mit Komma), und mit |name=wert hat er eigene Werte.
@@ -184,6 +185,15 @@ public sealed class Texte
         }
         string Innen(string w) { if (!w.StartsWith('@')) return w; var t = w[1..].Split('|'); return Hole(new TextRef(t[0], t.Skip(1).Select(x => x.Split('=', 2)).ToDictionary(x => x[0], x => x[1]))); }
     }
+    /// <summary>
+    /// In {wer:Leiterin|Leiter} steht das erste Wort, wenn die Person hinter dem Wert eine Frau ist, sonst das zweite (TEXTE 3). Der Wert ist ihr Name oder 1 und 0.
+    /// Fehlt er, gilt {ich:...} und {frau:...} für den Spieler und {leiter:...} für den Leiter der laufenden Expedition.
+    /// </summary>
+    private string Geschlecht(string text, IReadOnlyDictionary<string, string> werte) => !text.Contains(':', StringComparison.Ordinal) ? text : NachPerson.Replace(text, m =>
+        (werte.TryGetValue(m.Groups[1].Value, out var w) ? w == "1" || w.Length > 1 && IstFrau?.Invoke(w, true) == true : IstFrau?.Invoke(m.Groups[1].Value, false) == true) ? m.Groups[2].Value : m.Groups[3].Value);
+    private static readonly Regex NachPerson = new(@"\{([a-z_]+):((?:[^|{}]|\{[^{}]*\})*)\|((?:[^|{}]|\{[^{}]*\})*)\}", RegexOptions.Compiled | RegexOptions.CultureInvariant);
+    /// <summary>Ist das eine Frau? Mit einem Namen (ja) oder mit „ich“, „frau“ und „leiter“ (nein).</summary>
+    public Func<string, bool, bool>? IstFrau { get; set; }
     private const char Trenner = '\u2064';
     /// <summary>Ein Name, der in beiden Sprachen verschieden ist und in keiner Liste steht, etwa der einer Stelle am Berg. Gezeigt wird der in der Sprache, die gerade gilt.</summary>
     public static string Zweisprachig(string deutsch, string englisch) => deutsch + Trenner + englisch;
@@ -237,7 +247,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        return Fuelle(Laengen(text, true), InWorte(Werte(werte), true), ',');
+        return Fuelle(Laengen(Geschlecht(text, Werte(werte)), true), InWorte(Werte(werte), true), ',');
     }
 
     /// <summary>

@@ -46,7 +46,7 @@ public sealed class ZuhauseSeite : Blattseite
             new Blattzeile(T("karriere_zuhause.uebrig"), M(K.Geld.Ueberschuss(ich)), K.Geld.Ueberschuss(ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.urlaub"), Tage(K.Geld.Urlaubsrest(ich, K.Heute.Year))),
         }) { Hin = Zu("zu_arbeit", "", Karriereseitennamen.Arbeit) };
         yield return Gesund(ich);
-        var familie = new List<Blattzeile> { new(T("karriere_zuhause.partner"), Partner(ich)) }; if (K.Beziehungen.Kinder(ich) is > 0 and var kinder) familie.Add(new(T("karriere_zuhause.kinder"), F.Zahl(kinder))); yield return new Block("familie", T("karriere_zuhause.familie"), "rechts", false, familie) { Hin = Zu("zu_familie", "", Karriereseitennamen.Familie) };
+        var familie = new List<Blattzeile> { new(T("karriere_zuhause.partner", Frau(K.Beziehungen.PartnerNummer(ich))), Partner(ich)) }; if (K.Beziehungen.Kinder(ich) is > 0 and var kinder) familie.Add(new(T("karriere_zuhause.kinder"), F.Zahl(kinder))); yield return new Block("familie", T("karriere_zuhause.familie"), "rechts", false, familie) { Hin = Zu("zu_familie", "", Karriereseitennamen.Familie) };
         // Die übrigen Seiten, die zum Leben zuhause gehören. Sie stehen unter der Woche
         yield return new Block("wege", "", "links", false, Array.Empty<Blattzeile>(), new[] { Karriereseitennamen.Woche, Karriereseitennamen.Kalender, Karriereseitennamen.Post, Karriereseitennamen.Tagebuch, Karriereseitennamen.Ausruestung, Karriereseitennamen.Wohnung }.Select(s => Zu("zu" + s["karriere".Length..], T(s + ".titel"), s)).ToArray());
     }

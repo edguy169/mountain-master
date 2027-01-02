@@ -37,26 +37,25 @@ public sealed class Bergnamen
         static Dictionary<string, string> L(JsonElement e) => e.EnumerateObject().ToDictionary(x => x.Name, x => x.Value.GetString()!, StringComparer.Ordinal);
         static (Regex, string)[] M(JsonElement e) => e.EnumerateArray().Select(x => (new Regex(x[0].GetString()!, RegexOptions.CultureInvariant), x[1].GetString()!)).ToArray();
         foreach (var k in d.GetProperty("karten").EnumerateObject()) _karten[k.Name] = (L(k.Value.GetProperty("orte")), L(k.Value.GetProperty("routen")));
-        var me = d.GetProperty("menschen"); _menschen = L(me.GetProperty("namen")); _weitere = me.TryGetProperty("weitere", out var wn) ? L(wn) : new(); _unsicher = me.GetProperty("unsicher").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal); _stelle = new(@"(" + me.GetProperty("stellen").GetString() + ")", RegexOptions.CultureInvariant); _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
+        var me = d.GetProperty("menschen"); _menschen = L(me.GetProperty("namen")); _stelle = new(@"(" + me.GetProperty("stellen").GetString() + ")", RegexOptions.CultureInvariant); _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
     }
     private readonly Dictionary<(string Karte, string Name), string> _hier = new();
     /// <summary>Namen, die es nur in dieser Welt oder in diesem Jahr gibt, mit ihrem englischen Namen (Merkliste 54).</summary>
     internal void Merke(string karte, IEnumerable<Welt.Ortsname> namen) { foreach (var k in _hier.Keys.Where(k => k.Karte == karte).ToArray()) _hier.Remove(k); foreach (var n in namen) if (n.En.Length > 0) { _hier[(karte, n.De)] = n.En; _hier[(karte, Kurz(n.De))] = Kurz(n.En); } }
     /// <summary>Echte Namen von Menschen in Routen und Stellen und wie sie im Spiel heißen (P211). In den Einstellungen kann man auf die echten umstellen.</summary>
     internal Func<bool>? Echt { get; set; }
-    private readonly Dictionary<string, string> _menschen; private readonly HashSet<string> _unsicher; private readonly Regex _stelle; private static readonly Regex Wort = new(@"[\p{L}]+(?:'[\p{L}]+)?", RegexOptions.Compiled);
+    private readonly Dictionary<string, string> _menschen; private readonly Regex _stelle; private static readonly Regex Wort = new(@"[\p{L}]+(?:'[\p{L}]+)?", RegexOptions.Compiled);
     public string Menschen(string name, string? erstbegeher = null) => Echt?.Invoke() == true ? name : Wort.Replace(name, m => Mensch(m.Value, erstbegeher));
-    private readonly Dictionary<string, string> _weitere; private readonly System.Collections.Concurrent.ConcurrentDictionary<string, string?> _gesucht = new(StringComparer.Ordinal);
+    private readonly System.Collections.Concurrent.ConcurrentDictionary<string, string?> _gesucht = new(StringComparer.Ordinal);
     private static readonly Regex Zusammen = new(@"^(\p{Lu}\p{L}{2,}?)(s|route|weg|pfeiler|couloir|rinne|kamin|riss|kante|wand|grat|band|platte|verschneidung|führe|quergang|sporn|rippe)$", RegexOptions.Compiled | RegexOptions.CultureInvariant);
-    /// <summary>Der Name aus dem Spiel für ein Wort. Die weiteren Namen stehen nur unter einem Kennzeichen in der Liste, nie neben dem echten. Ein Fragezeichen heißt, dass der Mensch als Erstbegeher dabeistehen muss. „Scotts“ und „Preußkamin“ gelten ebenso nur dann.</summary>
+    /// <summary>Der Name aus dem Spiel für ein Wort. Die Namen stehen nur unter einem Kennzeichen in der Liste, nie neben dem echten. Ein Fragezeichen heißt, dass der Mensch als Erstbegeher dabeistehen muss, bei einem Stern reicht ein Teil seines Namens. „Scotts“ und „Preußkamin“ gelten ebenso nur dann.</summary>
     private string Mensch(string wort, string? wer)
     {
-        if (_menschen.TryGetValue(wort, out var n) && (!_unsicher.Contains(wort) || wer?.Contains(wort, StringComparison.Ordinal) == true)) return n;
-        if (Weiterer(wort) is { } w && (w[0] != '?' || Dabei(wort, wer))) return w.TrimStart('?');
-        if (wer is not null && Zusammen.Match(wort) is { Success: true } z && Dabei(z.Groups[1].Value, wer) && (_menschen.GetValueOrDefault(z.Groups[1].Value) ?? Weiterer(z.Groups[1].Value)?.TrimStart('?')) is { } v) return v + z.Groups[2].Value;
+        if (ImSpiel(wort) is { } w && w[0] switch { '?' => Dabei(wort, wer), '*' => wer?.Contains(wort, StringComparison.Ordinal) == true, _ => true }) return w.TrimStart('?', '*');
+        if (wer is not null && Zusammen.Match(wort) is { Success: true } z && Dabei(z.Groups[1].Value, wer) && ImSpiel(z.Groups[1].Value)?.TrimStart('?', '*') is { } v) return v + z.Groups[2].Value;
         return wort;
     }
-    private string? Weiterer(string wort) => wort.Length < 3 || !char.IsUpper(wort[0]) ? null : _gesucht.GetOrAdd(wort, w => _weitere.GetValueOrDefault(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes("mountain master " + w)))[..12].ToLowerInvariant()));
+    private string? ImSpiel(string wort) => wort.Length < 3 || !char.IsUpper(wort[0]) ? null : _gesucht.GetOrAdd(wort, w => _menschen.GetValueOrDefault(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes("mountain master " + w)))[..12].ToLowerInvariant()));
     private static bool Dabei(string wort, string? wer) => wer is not null && Wort.Matches(wer).Any(m => m.Value == wort);
     private string Stelle(string name) => _stelle.IsMatch(name) ? Menschen(name) : name;
     private static readonly Regex Klammer = new(@"\s*\([^)]*\)", RegexOptions.Compiled), Punkt = new(@"^Punkt (\d)\.?(\d{3})$", RegexOptions.Compiled);

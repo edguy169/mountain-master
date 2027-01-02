@@ -54,11 +54,19 @@ public sealed partial class Spielkern : IDisposable
         (Daten, _, Bericht) = DatenLader.LadeGegend(Wurzel);
         Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht); foreach (string datei in Karriere.Fern.Blattregal.Von(this).Kaputt) Bericht.Warnung("etappen/" + datei, "laden.karte_kaputt");
         if (gegend is not null) Bericht.Sekunden += Betrete(gegend, Bericht);
-        Texte = Texte.Lade(_texteOrdner, Bericht); Texte.InFuss = () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
+        Texte = Texte.Lade(_texteOrdner, Bericht); Texte.InFuss = () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss; Texte.IstFrau = IstFrau;
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
         Texte.WaehleSprache(Einstellungen.Sprache);
         StarteSeiten();
         return Bericht;
+    }
+
+    /// <summary>Für die Texte, die für Frauen und Männer verschieden sind (TEXTE 3). Namen kommen unter Lebenden nie doppelt vor, nach einem Vornamen wird unter allen gesucht, die so heißen.</summary>
+    private bool IstFrau(string was, bool name)
+    {
+        if (name) { bool? frau = null; foreach (var k in Kartei.Alle) if (k.Name == was) return k.Frau; else if (k.Vorname == was) frau ??= k.Frau; return frau == true; }
+        if (was == "leiter") return Expedition is { } x && Kartei.Finde(x.Leiter)?.Frau == true;
+        return Karrierewelt is { Spieler: not 0 } w ? Kartei.Finde(w.Spieler)?.Frau == true : Werte.IchBinFrau;
     }
 
     /// <summary>Betritt die ausgewählte Gegend: Hier, und nur hier, werden ihre Dateien gelesen. Gibt den Bericht über das Laden.</summary>

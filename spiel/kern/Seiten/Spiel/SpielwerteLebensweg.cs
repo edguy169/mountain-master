@@ -59,7 +59,7 @@ public sealed partial class Spielwerte
     private IEnumerable<JsonNode?> Karrierezeilen(NeuerKletterer n)
     {
         if (ImKader(n)) yield break;         // dort bestimmt der Staat, was man tut, und zahlt dafür
-        var b = Berufswahl(n); if (!b.Contains(_z.Startberuf)) _z.Startberuf = ""; string Name(string x) => x.Length == 0 ? T("karriere_start.wie_es_kommt") : _kern.Texte.Hole(Geldtexte.Beruf(x)); yield return Zeile("beruf", "karriere_start.beruf", Name(_z.Startberuf), b.Select(Name), Array.IndexOf(b, _z.Startberuf));
+        var b = Berufswahl(n); if (!b.Contains(_z.Startberuf)) _z.Startberuf = ""; string Name(string x) => x.Length == 0 ? T("karriere_start.wie_es_kommt") : _kern.Texte.Hole(Geldtexte.Beruf(x, n.Frau)); yield return Zeile("beruf", "karriere_start.beruf", Name(_z.Startberuf), b.Select(Name), Array.IndexOf(b, _z.Startberuf));
     }
     private bool KarrierezeileAendern(string zeile, int richtung)
     {

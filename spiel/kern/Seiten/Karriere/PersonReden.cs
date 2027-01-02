@@ -54,7 +54,7 @@ public sealed partial class PersonSeite
         {
             if (!dritte.Contains(_ueber)) _ueber = dritte[0]; l.Add(Gruppe(T(P + "gruppe_ueber"), Array.Empty<string>(), new[]
             {
-                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner") : null), T(P + "hilfe_gelogen") + (b.NieMeineArt(Trick.OpferBeschuldigen, _ueber) ? " " + T(P + "nie_deine_art") : ""), true),
+                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner", Frau(w)) : null), T(P + "hilfe_gelogen") + (b.NieMeineArt(Trick.OpferBeschuldigen, _ueber) ? " " + T(P + "nie_deine_art") : ""), true),
             }));
         }
         return Liste(l);

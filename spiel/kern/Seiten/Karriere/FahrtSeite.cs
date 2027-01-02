@@ -24,7 +24,7 @@ public sealed class FahrtSeite : Blattseite
         {
             new(T("karriere_tour.route"), linie is null ? Routenname(f.Ziel, f.Route) : Linienname(linie), "", new Knopf("in_3d", T("karriere_tour.in_3d"), () => (Kern.Werte as Spiel.Spielwerte)?.KarriereAnsehen(f.Ziel, f.Route, linie, Name, x => { if (x is var (_, route, neu) && nurLeiter.Length == 0) NimmRoute(f, route, neu); }), Ohne3D(f.Ziel))),
             new(T("karriere_fahrt.wann"), Von(f.Abreise, f.Rueckkehr)) { Id = "ab", Pfeile = nurLeiter.Length > 0 ? null : r => Verschiebe(f, f.Abreise.AddDays(7 * Math.Sign(r))) },
-            new(T(f.Art == Fahrtart.Abenteuer ? "karriere_tour.unterwegs" : "karriere_fahrt.am_berg"), Von(f.BergAb, f.BergBis)), new(T("karriere_fahrt.leiter"), leite ? T("karriere_fahrt.du") : NameVon(f.Leiter)),
+            new(T(f.Art == Fahrtart.Abenteuer ? "karriere_tour.unterwegs" : "karriere_fahrt.am_berg"), Von(f.BergAb, f.BergBis)), new(T("karriere_fahrt.leiter", Frau(f.Leiter)), leite ? T("karriere_fahrt.du") : NameVon(f.Leiter)),
         };
         if (Karriereregeln.IstAbenteuer(f.Ziel)) z[0] = new(T("karriere_tour.strecke"), F.Strecke(Kern.Abenteuerweg(f.Ziel).LaengeKm));
         if (offen && K.Leute.KrankBis(ich) is { } krank && krank >= f.Abreise) z.Add(new(T("karriere_fahrt.verletzt"), T("karriere_fahrt.verletzt_bis", ("tag", F.TagMonatJahr(krank))), "achtung")); if (offen && linie is null && !K.Planung.KannVor(f.Leute, f.Ziel, f.Route)) z[0] = z[0] with { Art = "achtung", Unten = T(f.Leute.Count == 1 ? "karriere_planung.keiner_vor_allein" : "karriere_planung.keiner_vor") };

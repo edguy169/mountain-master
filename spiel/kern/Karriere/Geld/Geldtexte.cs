@@ -37,7 +37,9 @@ public static class Geldtexte
         return Alle.Contains(s) ? TextRef.Von(s, werte) : throw new KeyNotFoundException("Kein Text für " + s);
     }
 
+    /// <summary>Der Beruf. Ohne Angabe ist der des Spielers gemeint, bei jemand anderem muss dabeistehen, ob es eine Frau ist (TEXTE 3).</summary>
     public static TextRef Beruf(string kennung) => T("beruf", kennung);
+    public static TextRef Beruf(string kennung, bool frau) => T("beruf", kennung, ("frau", frau ? 1 : 0));
     public static TextRef Von(Berufshindernis h) => T("nein", h.ToString());
     public static TextRef Von(Berufsgrund g) => T("rat", g.ToString());
     public static TextRef Von(Fehltage f) => T("fehlt", f.Folge.ToString(), ("tage", f.Tage));
