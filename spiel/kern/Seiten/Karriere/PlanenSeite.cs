@@ -29,7 +29,7 @@ public sealed class Tourplan
     private void Rechne(Karrierewelt k)
     {
         string s = string.Join('|', Ziel, Route, Ab, Tage, string.Join(',', Mit), Wahl, k.Heute, k.Geld.Konto(k.Spieler)); if (s == _fuer) return; _fuer = s; using var _ = k.Zeit.Entwirf(Entwurf(k)); var r = k.Zeit.Reise(k.Spieler, Ziel, Ab);
-        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
+        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1, Tage); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
     }
     public Tourauskunft? Auskunft(Karrierewelt k) { Rechne(k); return _auskunft; }
     public IReadOnlyList<Mitkommer> WerKaemeMit(Karrierewelt k) { Rechne(k); return _wer; }

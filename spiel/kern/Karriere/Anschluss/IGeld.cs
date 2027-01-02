@@ -182,6 +182,8 @@ public interface IGeld
     /// <summary>Was im Monat übrig bleibt, kann auch weniger als nichts sein.</summary>
     int Ueberschuss(int wer);
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
+    /// <summary>Was ihm an Lohn für diese Fahrt entgeht, für die er schon freigenommen hat.</summary>
+    int LohnFuer(int fahrtNr, int wer) => 0;
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
     bool Hat(int wer, string teil, string ziel = "");
     /// <summary>An diesem Tag muss das ganze Geld für eine Fahrt da sein (P247).</summary>

@@ -13,12 +13,12 @@ public sealed partial class Expeditionsthema
     }
 
     /// <summary>Die nächsten Zeiten, in denen man dort hinaufgeht, mit dem letzten Tag für den Antrag und dem, der den Platz schon hat.</summary>
-    public IReadOnlyList<Genehmigungszeit> Genehmigungszeiten(int wer, string ziel, int leute, int hoechstens)
+    public IReadOnlyList<Genehmigungszeit> Genehmigungszeiten(int wer, string ziel, int leute, int hoechstens, DateOnly? eigen = null)
     {
         var gut = K.Zeit.GuteMonate(ziel); var aus = new List<Genehmigungszeit>(); var saisons = new HashSet<(Reisezeit, int)>();
         for (int m = 0; m <= 12 * R.AntragJahre && aus.Count < hoechstens; m++)
         {
-            var ab = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(m + 1); if (!gut.Contains(ab.AddDays(30).Month) || ab > K.Heute.AddYears(R.AntragJahre)) continue; var s = R.Saison(ab); if (!saisons.Add((s, ab.AddDays(45).Year))) continue;
+            var ab = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(m + 1); if (!gut.Contains(ab.AddDays(30).Month) || ab > K.Heute.AddYears(R.AntragJahre)) continue; var s = R.Saison(ab); if (!saisons.Add((s, ab.AddDays(45).Year))) continue; if (eigen is { } tag && R.Saison(tag) == s && tag.AddDays(45).Year == ab.AddDays(45).Year) ab = tag;
             var r = Regel(wer, ziel, ab, leute); if (r.Stand == Genehmigungsstand.Unnoetig) return aus; var bis = ab.AddMonths(-r.VorlaufMonate); var a = WerHatPlatz(ziel, r, ab, ab.AddDays(90), 0); int fahrt = a?.Fahrt ?? 0; var f = fahrt > 0 ? K.Fahrten.Finde(fahrt) : null;
             var stand = Genehmigung(wer, ziel, ab, leute).Stand; aus.Add(new(s == Reisezeit.Fruehjahr ? "fruehjahr" : s == Reisezeit.Sommer ? "sommer" : s == Reisezeit.Herbst ? "herbst" : "winter", ab.AddDays(45).Year, ab, stand, bis, bis < K.Heute, f?.Leiter ?? 0, fahrt));
         }

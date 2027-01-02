@@ -38,8 +38,10 @@ public sealed partial class Spielwerte
         _gegendVon = g; return _gegend = new Reisegebiet(_z.Gebiet, bisher?.Name ?? "", bisher?.Kartenname ?? regeln.Berge[_z.Berg].Gebietsname, bisher?.Region ?? "", Weltjahr.Erstes, berge);
     }
     /// <summary>Was man in dieser Welt heute kennt, auch was erst in ihr geklettert wurde.</summary>
-    private IReadOnlyList<Route> Weltrouten(Reiseberg b) => _kern.Welt is not { } w ? Reiseziele.Bekannte(b, _z.Jahr) : b.Routen.Where(r => (w.Jahr.Kennt(r.Nr) || r.NurHier && r.Jahr <= w.Jahr.Jahr) && Reiseziele.Waehlbar(r)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
+    private IReadOnlyList<Route> Weltrouten(Reiseberg b, bool hinunter = false) => _kern.Welt is not { } w ? Reiseziele.Bekannte(b, _z.Jahr, hinunter) : b.Routen.Where(r => (w.Jahr.Kennt(r.Nr) || r.NurHier && r.Jahr <= w.Jahr.Jahr) && Reiseziele.Waehlbar(r, hinunter)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
     /// <summary>Die bekannten Routen, in der Karriere die dieser Welt, sonst die aus den Büchern.</summary>
+    /// <summary>Die reinen Abstiege, die man kennt. Hinauf stehen sie nicht zur Wahl.</summary>
+    private IReadOnlyList<Route> Hinunter(Reiseberg b) => InKarriere ? Weltrouten(b, true) : Reiseziele.Bekannte(b, _z.Jahr, true);
     private IReadOnlyList<Route> Bekannte(Reiseberg b) => InKarriere ? Weltrouten(b) : Reiseziele.Bekannte(b, _z.Jahr);
 
     // ---- Zuhause eine Route aussuchen oder malen -----------------------------------------------------------------------------------------------

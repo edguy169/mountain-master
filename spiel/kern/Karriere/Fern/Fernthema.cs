@@ -49,7 +49,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
         if (!HatBlatt(ziel)) return base.Routen(ziel); string karte = _regal.KarteVon(ziel)!; if (Gegend(karte).Liste.TryGetValue(ziel, out var fertig)) return fertig; var b = Blatt(karte); var l = new List<Fernroute>(); int linien = b.Routen.Length - b.Linien.Length; var schon = Gegend(karte).Zustand.Begangen;
         for (int i = 0; i < b.Routen.Length; i++)
         {
-            var r = b.Routen[i]; if (r.Ziel != ziel || r.Felder.Length < 2 || r.GleichWie is not null) continue; var linie = i >= linien ? b.Linien[i - linien] : null; bool frueher = linie is null && VonFrueher(r); schon.TryGetValue(r.Id, out var e); if (r.Versuch) continue;
+            var r = b.Routen[i]; if (r.Ziel != ziel || r.Felder.Length < 2 || r.GleichWie is not null || r.NurHinunter) continue; var linie = i >= linien ? b.Linien[i - linien] : null; bool frueher = linie is null && VonFrueher(r); schon.TryGetValue(r.Id, out var e); if (r.Versuch) continue;
             l.Add(new Fernroute(r.Id, e?.Name ?? (frueher ? r.Name : ""), frueher || e is not null, e?.Tag.Year ?? (frueher ? r.Jahr ?? 0 : 0), r.WertFels, r.WertEis, r.Hoehenmeter, linie?.Stunden ?? 0, linie?.InDerWand ?? false, linie?.Gefahr ?? 0, b.OhneGipfel(r.Id)));
         }
         Raeume(); return Gegend(karte).Liste[ziel] = l.OrderBy(r => !r.Bekannt).ToArray();

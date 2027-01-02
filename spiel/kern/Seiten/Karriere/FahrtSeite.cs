@@ -32,7 +32,7 @@ public sealed class FahrtSeite : Blattseite
         string art = A.Absagen == f.Nr ? "karriere_fahrt.wirklich" : "karriere_fahrt.absagen"; var knoepfe = new List<Knopf> { new("absagen", T(art), () => { if (A.Absagen != f.Nr) { A.Absagen = f.Nr; return null; } A.Absagen = 0; VorhabenSeite.SageAb(K, f); return Karriereseitennamen.Vorhaben; }, offen ? "" : T("karriere_fahrt.schon_los")) }; if (leite && offen && f.Art == Fahrtart.Expedition) knoepfe.Add(new("jahr", T("karriere_fahrt.jahr_spaeter"), () => { Verschiebe(f, f.Abreise.AddYears(1), true); return null; }, K.Planung.GehtEinJahrSpaeter(f.Nr) ? "" : T("karriere_fahrt.jahr_geht_nicht"))); if (A.Absagen == f.Nr) knoepfe.Add(new("bleibt", T("karriere_fahrt.doch_nicht"), () => { A.Absagen = 0; return null; }));
         yield return new Block("fahrt", T("karriere_tour.plan"), "links", false, z, knoepfe.ToArray()) { Text = A.Meldung.Length > 0 ? new[] { A.Meldung } : Array.Empty<string>() };
         if (Aufstellung(f, nurLeiter) is { } plan) yield return plan;
-        var fristen = K.Expeditionen.Fristen(f.Nr); if (fristen.Count > 0) yield return new Block("fristen", T("karriere_fahrt.fristen"), "rechts", true, fristen.Select(x => new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), x.Erledigt ? T("karriere_fahrt.erledigt") : F.Tag(x.Bis), x.Erledigt ? "ok" : x.Bis <= K.Heute.AddDays(14) ? "achtung" : "")).ToArray());
+        var fristen = K.Expeditionen.Fristen(f.Nr); if (fristen.Count > 0) yield return new Block("fristen", T("karriere_fahrt.fristen"), "rechts", true, fristen.Select(x => new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), Laeuft(f, x) ? T("karriere_fahrt.gen_laeuft") : x.Erledigt ? T("karriere_fahrt.erledigt") : F.Tag(x.Bis), Laeuft(f, x) ? "" : x.Erledigt ? "ok" : x.Bis <= K.Heute.AddDays(14) ? "achtung" : "")).ToArray());
         else yield return new Block("bild", "", "rechts", true, Array.Empty<Blattzeile>()) { Foto = Foto(f.Ziel, f.Route, linie) };
         if (Mitlauf(f) is { } ml) yield return ml; yield return Wer(f, nurLeiter); yield return Kosten(f, ich);
     }
@@ -57,10 +57,11 @@ public sealed class FahrtSeite : Blattseite
         return new Block("mitlauf", T(sie ? "karriere_fahrt.mitlauf_sie" : "karriere_fahrt.mitlauf", ("name", NameVon(andere.Leiter))), "rechts", false, Array.Empty<Blattzeile>()) { Text = x.Mitlaufzeilen(m.Dach, t.Leute.Count, m.Was, sie).ToArray() };
     }
 
+    private bool Laeuft(Fahrt f, Frist x) => x.Art == Fristart.Genehmigung && K.Expeditionen.AntragLaeuft(f.Nr);
     private Blattzeile Erlaubnis(Fahrt f, bool offen, bool leite)
     {
-        var g = K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); string name = T("karriere_tour.genehmigung"); if (g.Stand == Genehmigungsstand.Unnoetig) return new(name, T("karriere_tour.gen_keine")); if (K.Expeditionen.DarfLos(f.Nr)) return new(name, T("karriere_fahrt.gen_da"), "ok");
-        return new(name, T("karriere_fahrt.gen_fehlt"), "achtung", offen && leite ? new[] { new Knopf("antrag", T("karriere_fahrt.beantragen"), () => { K.Verteiler.Schritt(() => K.Expeditionen.Beantrage(f.Nr)); A.Meldung = T("karriere_fahrt.beantragt"); return null; }, g.Stand == Genehmigungsstand.Gesperrt ? T("karriere_tour.gen_zu") : "") } : Array.Empty<Knopf>());
+        var g = K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); string name = T("karriere_tour.genehmigung"); if (g.Stand == Genehmigungsstand.Unnoetig) return new(name, T("karriere_tour.gen_keine")); if (K.Expeditionen.DarfLos(f.Nr)) return new(name, T("karriere_fahrt.gen_da"), "ok"); if (K.Expeditionen.AntragLaeuft(f.Nr)) return new(name, T("karriere_fahrt.gen_laeuft"));
+        return new(name, T("karriere_fahrt.gen_fehlt"), "achtung", offen && leite ? new[] { new Knopf("antrag", T("karriere_fahrt.beantragen"), () => { K.Verteiler.Schritt(() => K.Expeditionen.Beantrage(f.Nr)); A.Meldung = K.Expeditionen.AntragLaeuft(f.Nr) ? T("karriere_fahrt.beantragt") : ""; return null; }, g.Stand == Genehmigungsstand.Gesperrt ? T("karriere_tour.gen_zu") : "") } : Array.Empty<Knopf>());
     }
 
     private Block? Aufstellung(Fahrt f, string nurLeiter)
@@ -92,7 +93,9 @@ public sealed class FahrtSeite : Blattseite
 
     private Block Kosten(Fahrt f, int ich)
     {
-        var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, K.Expeditionen.Von(f.Nr)); var z = k.Posten.Where(p => p.Betrag > 0).Select(p => new Blattzeile(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag))).ToList(); z.Add(new(T("karriere_fahrt.summe"), M(k.Summe)));
+        var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, K.Expeditionen.Von(f.Nr)); var z = k.Posten.Where(p => p.Betrag > 0).Select(p => new Blattzeile(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag))).ToList(); var mein = K.Planung.WasKostetEs(ich, f); if (f.Leute.Count > 1 && k.Summe > 0) { z.Add(new(T("karriere_fahrt.summe"), M(k.Summe)) { Art = "summe" }); z.Add(new(T("karriere_fahrt.dein_teil"), M(mein.Kasse))); }
+        // Was nur ihn angeht, dazu sein Teil, das ist dieselbe Zahl wie beim Planen
+        if (mein.Reise > 0) z.Add(new(T("karriere_fahrt.deine_reise"), M(mein.Reise))); if (mein.Ausruestung > 0) z.Add(new(T("karriere_fahrt.fehlt_dir"), M(mein.Ausruestung))); if (mein.Lohn > 0) z.Add(new(T("karriere_fahrt.lohn_weg"), M(mein.Lohn))); z.Add(new(T("karriere_fahrt.fuer_dich"), M(mein.Summe)) { Art = "summe" });
         // Das kommt am Berg dazu und steht nicht in der Summe
         if (K.Zeit.SchutzgeldDort(f.Ziel, f.BergAb) is > 0 and var schutz) z.Add(new(T("karriere_fahrt.schutzgeld"), T("karriere_fahrt.je_person", ("m", M(schutz))), "achtung"));
         z.Add(K.Geld.IstBezahlt(f.Nr) ? new(T("karriere_fahrt.zahltag"), T("karriere_fahrt.bezahlt"), "ok") : new(T("karriere_fahrt.zahltag"), F.Tag(K.Geld.Zahltag(f)))); z.Add(new(T("karriere_zuhause.konto"), M(K.Geld.Konto(ich)))); return new Block("kosten", T("karriere_tour.kosten"), "rechts", false, z);

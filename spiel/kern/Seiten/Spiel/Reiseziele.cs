@@ -71,13 +71,13 @@ public sealed class Reiseziele
     private static int Wichtig(Reiseberg b) => b.Routen.Count(r => r.Wichtig == "A");
 
     /// <summary>Die Routen, die man in diesem Jahr kennt, die älteste zuerst. Dieselbe Regel wie in der 3D-Ansicht (P168, P335).</summary>
-    public static IReadOnlyList<Route> Bekannte(Reiseberg b, int jahr)
+    public static IReadOnlyList<Route> Bekannte(Reiseberg b, int jahr, bool hinunter = false)
     {
         bool bestiegen = b.SchonBis1962 || b.Routen.Any(r => Weltjahr.StandVon(r, jahr) == Routenstand.Bekannt);
-        return b.Routen.Where(r => Weltjahr.StandVon(r, jahr, bestiegen) == Routenstand.Bekannt && Waehlbar(r)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
+        return b.Routen.Where(r => Weltjahr.StandVon(r, jahr, bestiegen) == Routenstand.Bekannt && Waehlbar(r, hinunter)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
     }
     /// <summary>Hat sie eine eigene Linie, und geht sie hinauf? Ein üblicher Abstieg wie die East Ledges steht nicht zur Wahl.</summary>
-    public static bool Waehlbar(Route r) => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && (r.Linie.Length < 2 || r.Linie[^1].Z > r.Linie[0].Z);
+    public static bool Waehlbar(Route r, bool hinunter = false) => r.NurHinunter == hinunter && !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && (r.Linie.Length < 2 || r.Linie[^1].Z > r.Linie[0].Z);
 
     /// <summary>Von unten nach oben als Zeichnung: zurückgelegter Weg nach rechts, Höhe nach oben, beides von 0 bis 1.</summary>
     public static IReadOnlyList<(double X, double Y)> Profil(Route r, int punkte = 60)

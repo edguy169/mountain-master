@@ -69,6 +69,11 @@ public sealed partial class Planungsthema
     {
         if (ImKader(wer) || art == Fahrtart.Klettergarten) return 0; var r = weg ?? K.Zeit.Reise(wer, ziel, ab); return (zahlt >= 0 ? zahlt : (int)Math.Ceiling(K.Geld.Kosten(wer, ziel, art, leute, ab, tage, plan).Summe / (double)Math.Max(1, leute))) + (zahlt == 0 ? 0 : r.Kosten) + K.Geld.FehlendeAusruestung(wer, ziel, art) + K.Geld.Urlaub(wer, ab, ab.AddDays(r.TageHin + tage + r.TageZurueck - 1)).VerlorenerLohn;
     }
+    public Tourkosten WasKostetEs(int wer, Fahrt f)
+    {
+        if (ImKader(wer) || f.Art == Fahrtart.Klettergarten) return new(0, 0, 0, 0); int kasse = K.Geld.GeldFuer(f.Nr)?.Teile.GetValueOrDefault(wer) ?? 0;
+        return new(kasse, K.Geld.WerZahltReise(f.Nr, wer) == Reisezahler.Selbst ? K.Zeit.Reisekosten(f, wer) : 0, K.Geld.FehlendeAusruestung(wer, f.Ziel, f.Art), K.Geld.LohnFuer(f.Nr, wer));
+    }
     public int Zurueckgelegt(int wer) => Zurueckgelegt(wer, 0);
     /// <summary>Was er für anderes braucht, das vorher bezahlt werden muss. Ist der Stichtag vorbei, ist es schon vom Konto weg.</summary>
     private int Zurueckgelegt(int wer, long ausser) { int m = 0; if (_kopf.TryGetValue(wer, out var k)) foreach (var p in k.Plaene) if (p.Nr != ausser && (p.Fahrt == 0 || p.Ab - (R.Finde(p.Ziel) is { Expedition: true } ? R.FristExpedition : R.FristTour) >= HeuteNr)) m += p.Kosten; return m; }
