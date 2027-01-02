@@ -60,7 +60,7 @@
   seite(D + 'kalender', [['+jahr', [470, 'kommt']]], function (d) {
     return { '+jahr': h('section', '.kasten.block.jahresblatt', null, [h('div', '.monate', null, d.monate.map(function (m) {
       var tage = []; for (var i = 0; i < m.leer; i++) tage.push(h('span'));
-      return h('div', m.vorbei ? '.monatsfeld.vorbei' : '.monatsfeld', null, [h('h3', '', null, m.name), h('div', '.tagefeld', null, d.kuerzel.map(function (k) { return h('i', '', null, k); }).concat(tage, m.tage.map(function (x) { return h('span', (x.art ? '.k-' + x.art : '') + (x.vorbei ? '.war' : ''), { title: x.titel || null }, String(x.tag)); })))]);
+      return h('div', m.vorbei ? '.monatsfeld.vorbei' : '.monatsfeld', null, [h('h3', '', null, m.name), h('div', '.tagefeld', null, d.kuerzel.map(function (k) { return h('i', '', null, k); }).concat(tage, m.tage.map(function (x) { var k = (x.art ? '.k-' + x.art : '') + (x.vorbei ? '.war' : ''); return x.klick ? h('span', k + '.klickbar', { title: x.titel || null, role: 'button', tabindex: '0', merk: 'tag' + x.datum, bei: K.sende(D + 'kalender', 'urlaubstag', { datum: x.datum }) }, String(x.tag)) : h('span', k, { title: x.titel || null }, String(x.tag)); })))]);
     })), h('div', '.legendezeile', null, d.legende.map(function (l) { return h('span', '', null, [h('i', '.k-' + l.art), l.name]); }))]) };
   });
 

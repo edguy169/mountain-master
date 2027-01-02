@@ -186,4 +186,15 @@ public static class LueckenATests
         k.Verteiler.Schritt(() => k.Halte(Anhaltegrund.VerletzungVerheilt, k.Spieler)); Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_zuhause.halt_verletzungverheilt"), "er erfährt es trotzdem");
         var von = k.Heute; s.Tu("weiter_bis", new() { ["datum"] = von.AddDays(3).ToString("yyyy-MM-dd") }); Ist.Wahr(k.Heute > von && k.Heute <= von.AddDays(3), "bis zum Datum");
     }
+
+    [Pruefung]
+    public static void F26_einzelne_Urlaubstage_klickt_er_im_Kalender_an()
+    {
+        var k = Griffe.Welt(34); int ich = k.Spieler; foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort); k.Verteiler.Schritt(() => ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "OFFICE_ADMIN", 9000));
+        var tag = Enumerable.Range(1, 30).Select(i => k.Heute.AddDays(i)).First(t => k.Geld.Arbeitet(ich, t)); int rest = k.Geld.Urlaubsrest(ich, tag.Year);
+        Ist.Wahr(rest > 0, $"er hat Urlaub {rest} {k.Geld.Beruf(ich)} {tag} {k.Heute}");
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Kalender); var datum = tag.ToString("yyyy-MM-dd");
+        s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(!k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest - 1, "ein Tag frei");
+        s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest, "und wieder zurück");
+    }
 }

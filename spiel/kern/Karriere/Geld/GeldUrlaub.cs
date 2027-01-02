@@ -163,6 +163,9 @@ public sealed partial class Geldthema
             b == Berufe.Student && x.Verschoben > 0 ? bis.AddDays(x.Verschoben) : null, b == Berufe.Lehre && x.Verschoben > 0);
     }
 
+    public bool FreierTag(int wer, DateOnly tag) => _geld.Finde(wer) is { } g && g.Frei.Any(x => x.Fahrt == 0 && x.Von == tag && x.Plan == tag);
+    public void DochArbeiten(int wer, DateOnly tag) { if (_geld.Finde(wer) is { } g && g.Frei.FirstOrDefault(x => x.Fahrt == 0 && x.Von == tag && x.Plan == tag) is { } x) GibZurueck(wer, g, x); }
+
     public bool NimmFrei(int wer, DateOnly von, DateOnly bis)
     {
         if (bis < von) return false;

@@ -427,6 +427,9 @@ public interface IGeld
     void Bekomme(int wer, int betrag, Einnahme woher);
     /// <summary>Nimmt Urlaub oder kündigt, so wie es <see cref="Urlaub"/> gesagt hat. Gibt nein, wenn es nicht geht.</summary>
     bool NimmFrei(int wer, DateOnly von, DateOnly bis);
+    /// <summary>Hat er sich genau diesen einen Tag freigenommen (P79)? Dann kann er ihn auch zurückgeben.</summary>
+    bool FreierTag(int wer, DateOnly tag) => false;
+    void DochArbeiten(int wer, DateOnly tag) { }
 }
 
 // Was Thema 6 meldet

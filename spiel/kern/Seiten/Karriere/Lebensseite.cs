@@ -7,6 +7,28 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Was die Seiten aus WM-SEITEN Teil D gemeinsam haben. Sie hängen an einem der vier Punkte im Menü und haben einen Weg zurück.</summary>
 public abstract class Lebensseite : Blattseite
 {
+    /// <summary>Der Tag, bei dem erst die Folge gezeigt wird. Noch ein Druck nimmt ihn frei.</summary>
+    protected DateOnly Urlaubsfrage { get; private set; }
+    /// <summary>Was es kostet, an diesem Tag zu fehlen, leer, wenn es nur ein Urlaubstag ist (P79, P218).</summary>
+    protected string Urlaubsfolge(DateOnly tag)
+    {
+        var u = K.Geld.Urlaub(K.Spieler, tag, tag); var l = new List<string>();
+        if (u.VerlorenerLohn > 0) l.Add(T("karriere_kalender.folge_lohn", ("m", F.Zahl(u.VerlorenerLohn))));
+        if (u.SchuleWieder is { } s) l.Add(T("karriere_kalender.folge_schule", ("tag", F.TagMonat(s))));
+        if (u.StudiumWeiter is { } w) l.Add(T("karriere_kalender.folge_studium", ("tag", F.TagMonat(w))));
+        if (u.LehrjahrWeg) l.Add(T("karriere_kalender.folge_lehre"));
+        return string.Join(" ", l);
+    }
+    /// <summary>Ob man an diesem Tag etwas umstellen kann: frei nehmen oder doch arbeiten gehen.</summary>
+    protected bool Urlaubstag(DateOnly tag) => tag >= K.Heute && (K.Geld.FreierTag(K.Spieler, tag) || K.Geld.Arbeitet(K.Spieler, tag));
+    protected void Urlaubsklick(DateOnly tag)
+    {
+        if (!Urlaubstag(tag)) return;
+        if (K.Geld.FreierTag(K.Spieler, tag)) { K.Geld.DochArbeiten(K.Spieler, tag); Urlaubsfrage = default; return; }
+        if (Urlaubsfolge(tag).Length > 0 && Urlaubsfrage != tag) { Urlaubsfrage = tag; return; }
+        K.Geld.NimmFrei(K.Spieler, tag, tag); Urlaubsfrage = default;
+    }
+
     /// <summary>Alt genug oder will von sich aus: mit ihm kann man los.</summary>
     protected static bool SoWeit(Kindauskunft k) => k.Alter >= k.NaechsteStufeAb || k.Will;
     /// <summary>Die Kinder, die man allein auf einmal mitnehmen kann (P200), der Reihe nach.</summary>
@@ -33,7 +55,7 @@ public abstract class Lebensseite : Blattseite
     /// <summary>Ein Knopf, der nur auf der Seite etwas umstellt.</summary>
     protected static Knopf Zeigt(string id, string text, Action tun, bool an = false, string ton = "") => new(id, text, () => { tun(); return null; }) { An = an, Ton = ton };
     private string _sicher = "";
-    protected override void VonVorn() => (_sicher, Antwort) = ("", "");
+    protected override void VonVorn() => (_sicher, Antwort, Urlaubsfrage) = ("", "", default);
     /// <summary>Was sich nicht so leicht zurücknehmen lässt, wird beim ersten Druck gefragt und beim zweiten getan.</summary>
     protected Knopf Sicher(string id, string text, Action tun, string grund = "") => _sicher == id ? Tut(id, T("karriere_arbeit.wirklich"), () => { _sicher = ""; tun(); }, grund) with { Ton = "warn" } : Zeigt(id, text, () => _sicher = id) with { Grund = grund };
     /// <summary>Was die letzte Bitte gebracht hat. Die Antwort steht im Tagebuch (Anfrage 78).</summary>
