@@ -156,7 +156,8 @@ public sealed class Lagerplaner
     }
 
     /// <summary>
-    /// Welcher Plan es wird (P174): der mit den meisten Lagern, der höchstens ein Zehntel länger dauert als der schnellste. Mutige nehmen gleich wenige, vorsichtige lassen sich ein Viertel mehr Zeit.
+    /// Welcher Plan es wird (FIX-17, ändert P174): so wenige Lager wie nötig, denn jedes ist Arbeit. Nötig ist, was das Team braucht, um höchstens ein Zehntel länger zu brauchen als mit dem schnellsten Plan.
+    /// Mutige nehmen gleich die wenigsten, auch wenn es länger dauert. Vorsichtige bauen mehr und lassen sich dafür ein Viertel mehr Zeit.
     /// </summary>
     /// <param name="tage">Zahl der Lager und geschätzte Tage je Plan.</param>
     public int WaehlePlan(IReadOnlyList<(int Lager, double Tage)> tage, Reserve charakter)
@@ -165,7 +166,7 @@ public sealed class Lagerplaner
         if (charakter == Reserve.Knapp) { for (int i = 1; i < tage.Count; i++) if (tage[i].Lager < tage[wahl].Lager) wahl = i; return wahl; }
         double grenze = tage.Min(t => t.Tage) * (1 + (charakter == Reserve.MitSpielraum ? _laengerVorsichtig : _laenger)) + 1e-9;
         wahl = -1;
-        for (int i = 0; i < tage.Count; i++) if (tage[i].Tage <= grenze && (wahl < 0 || tage[i].Lager > tage[wahl].Lager)) wahl = i;
+        for (int i = 0; i < tage.Count; i++) if (tage[i].Tage <= grenze && (wahl < 0 || (charakter == Reserve.MitSpielraum ? tage[i].Lager > tage[wahl].Lager : tage[i].Lager < tage[wahl].Lager))) wahl = i;
         return wahl;
     }
 
