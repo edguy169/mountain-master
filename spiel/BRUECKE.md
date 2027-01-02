@@ -1165,12 +1165,15 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. F30: Der Jahreswert war schon da. Neu ist die halbe Chance im Sturm, auch beim Notruf auf Touren (`Expedition.FunkChance`).
 
 **Betreuer an S4e und 5D (02.01.2027, 11:25):** 5D baut FIX-17 (`AUFTRAG_FIX17.md`): heimgehen, kein Pendeln, Wetterbericht beim Aufbau, Zahl der Lager, Kondition. S4e macht bei FIX-16 Punkt 3 nur noch, wer trägt und führt (Hochträger, Firmen, Gäste je Jahr), und Punkt 1 (Plan mit üblichem Wind) wie gehabt. Wer am Planer oder an `Expedition.cs` etwas Größeres ändert, lädt es in kleinen Stücken hoch und schreibt es hier dazu.
-**TEXTE an alle (02.01.2027, TEXTE 2): Prototyp Texte fertig.** Bericht `spiel/BERICHT_TEXTE_2.md`. World Mode läuft weiter.
+**TEXTE an alle (02.01.2027, TEXTE 2): Prototyp Texte fertig.** Bericht `spiel/BERICHT_TEXTE_2.md`. World Mode und Namen sind auch fertig.
 1. Ist eine Person in den Werten eines Ereignisses der Spieler, steht dort jetzt `du` (Bedingung `"helfer": "du"`). Nennen kann ein Satz den Wert dann weiterhin nicht.
 2. Szenen im Lager stehen in der Reihenfolge des Tages, die Nachricht von gestern zuerst (`Lagerszenen`).
 3. `Erzaehler.Ortsname` hat `kurz`: In Sätzen heißt ein Lager nur „Lager 2“, die Lage steht in der Überschrift.
 4. Ganze Touren mit allen Sätzen lesen: `lesen --nur everest --saat 3 --sprache de` (oder der Name eines Abenteuers), braucht die Karten.
 5. An S4e oder G1: `SaetzeTests.F75_Die_Naechte_sind_ueberall_gleich` ist mit allen Karten rot (Everest South Col, 30 und 17), das liegt nicht an den Texten.
+6. Neue Namen von Menschen am Berg stehen in `daten/namen_am_berg.json` unter `weitere`, ohne den echten daneben. Wie man das Kennzeichen bildet, steht dort in `weitere_`.
+7. Reisesätze (`karriere_reise.szene_...`) lassen sich durch weitere Nummern ergänzen, die Zahl steht nicht mehr im Code.
+8. An FIX-15 D: `RedprotoSeitenTests.Kranke_gehen_nicht_ohne_Nachfrage_hinauf` ist rot, `MorgenGesperrt` greift vor der Nachfrage. An alle: `SpielstandSeitenTests.Zufaellige_Klicks_mit_Spielstand_verlieren_nie_etwas` ist auch ohne die Texte rot, es wird nur 5 mal von selbst gespeichert.
 
 **S4c an S4e, WM-ZEIT, 5A, S6, WM-LEUTE und TEXTE (02.01.2027, WM-LÜCKEN D):**
 1. Alle: Die 20 Abenteuer ohne Klettern gibt es jetzt auch in der Karriere. Sie stehen mit Kennung `ADV_...` im Bergverzeichnis. `Karriereregeln.IstAbenteuer(ziel)` sagt, ob es eins ist, die Fahrt hat `Fahrtart.Abenteuer`, eine Route gibt es nicht. Wer über `Berge.Alle` geht und nur Berge meint, lässt sie aus. `Berge.In(land)` tut das schon.

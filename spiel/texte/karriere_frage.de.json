@@ -1,5 +1,5 @@
 {
-  "karriere_frage.nichts": "Es gibt nichts zu beantworten.",
+  "karriere_frage.nichts": "Im Moment gibt es keine Fragen.",
   "karriere_frage.gedanke": "{name} würde das tun",
   "karriere_frage.spaeter": "Später",
   "karriere_frage.schliessen": "Schließen",
@@ -7,11 +7,11 @@
   "karriere_frage.noch": "Danach noch {zahl} Fragen",
   "karriere_frage.weiter": "Weiter",
   "karriere_frage.heim": "Heimfahren",
-  "karriere_frage.vorfall_raub": "Bewaffnete halten euch {berg!an} auf. Sie nehmen euch Geld und Ausrüstung ab.",
-  "karriere_frage.vorfall_festgehalten": "{berg!an} kommen Soldaten ins Lager und halten euch fest. Sie schicken euch heim. Die Tour ist zu Ende.",
-  "karriere_frage.vorfall_erwischt": "{berg!an} kommen zwei Beamte ins Lager und wollen die Genehmigung sehen. Ihr habt keine. Sie warten, bis alles gepackt ist. Die Tour ist zu Ende.",
-  "karriere_frage.vorfall_entfuehrt": "Bewaffnete bringen euch {berg!von} weg. Niemand weiß, für wie lange.",
-  "karriere_frage.vorfall_ueberfall": "Euer Lager {berg!an} wird nachts überfallen. Die Tour ist zu Ende.",
-  "karriere_frage.vorfall_tot": "Einer von euch ist tot.",
-  "karriere_frage.vorfall_tote": "{zahl} von euch sind tot."
+  "karriere_frage.vorfall_raub": "Bewaffnete halten euch {berg!bei} an. Sie nehmen euch Geld und Ausrüstung ab.",
+  "karriere_frage.vorfall_festgehalten": "Soldaten kommen {berg!an} ins Lager und halten euch tagelang fest. Dann schicken sie euch nach Hause, und die Fahrt ist zu Ende.",
+  "karriere_frage.vorfall_erwischt": "Zwei Beamte kommen {berg!an} ins Lager und wollen die Genehmigung sehen. Ihr habt keine. Sie warten, bis ihr alles gepackt habt, und die Fahrt ist zu Ende.",
+  "karriere_frage.vorfall_entfuehrt": "Bewaffnete verschleppen euch {berg!von}. Zuhause weiß niemand, wo ihr seid.",
+  "karriere_frage.vorfall_ueberfall": "Euer Lager {berg!an} wird in der Nacht überfallen. Die Fahrt ist zu Ende.",
+  "karriere_frage.vorfall_tot": "Einer von euch ist dabei umgekommen.",
+  "karriere_frage.vorfall_tote": "{zahl} von euch sind dabei umgekommen."
 }

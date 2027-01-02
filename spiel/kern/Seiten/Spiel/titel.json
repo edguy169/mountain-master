@@ -2,6 +2,366 @@
  "stand": "Englische Titel für Routen und Orte, solange die Karte selbst keine hat (S6). Zuerst die Wendungen der Reihe nach, dann Wort für Wort: ganze Wörter, sonst Anfang und Ende eines zusammengesetzten Worts. Was nicht passt, bleibt wie in der Karte.",
  "wendungen": [
   [
+   "\\b[Aa]b (?:der|dem) (?=(?:Mount|Monte|Mont|Pik|Pic|Piz|Peak|Cerro)\\b)",
+   "from "
+  ],
+  [
+   "\\b[Aa]b (?:der|dem|den)\\b",
+   "from the"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:weg|führe|route)\\b",
+   "$1 Route"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:grat)\\b",
+   "$1 Ridge"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:pfeiler)\\b",
+   "$1 Pillar"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:kante)\\b",
+   "$1 Edge"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:rinne)\\b",
+   "$1 Gully"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:rippe)\\b",
+   "$1 Rib"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:kamin)\\b",
+   "$1 Chimney"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:riss)\\b",
+   "$1 Crack"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:wand)\\b",
+   "$1 Face"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:band)\\b",
+   "$1 Ledge"
+  ],
+  [
+   "\\b(Cassin|Delago|Ertl|Angermann|Hasler|Winkler|Jahn|Strobl|Dülfer|Pallavicini|Preuß|Inthaler|Minnigerode|Soldà|Messner|Zsigmondy|Kuffner|Bumiller|Fehrmann|Strubich|Holl|Young|Gallet|Steiner|Ilgner|Pichl|Schöllhorn|Herzog|Rittler|Weckert|Anderson|Baumgartner|Domenigg|Stüdl|Kunze|Illmer|Häntzschel|Kederbacher|Neuber|Wenzel|Günther|Herold|Gotzmann|Gonda|Lammer|Schmitt|Schück|Rothböck|Dachl|Stolle|Deye|Kaindl|Marlt|Inka|Lisen|Liongrat|Hörnli|Mischabel|Triftji|Festi|Lauteraar|Rothorn|Rottal|Hohlaub|Furggen|Zmutt|Mittellegi|Rotbrätt|Schali|Troll|Rupal|Diamir|Kin|Smaragd|Holländer|Genfer|Bismarck|Spinas|Hochjoch|Pfaffen|Spalla|Sulden|Wildelsig|Arben|Mitscherg|Walcher|Agassiz|Bäckmann|Biwak|Hirsch|Felsen|Trekking|Hütten)s?(?:flanke)\\b",
+   "$1 Flank"
+  ],
+  [
+   "\\bAbstieg \\(Berg unbestiegen\\): gleiche Linie wie der Versuch (?:von )?(\\d{4})",
+   "Descent (unclimbed): same line as the $1 attempt"
+  ],
+  [
+   "\\(Berg unbestiegen\\)",
+   "(unclimbed)"
+  ],
+  [
+   "\\bgleiche Linie wie (?:der|die|am|beim)\\b",
+   "same line as the"
+  ],
+  [
+   "\\bwie der\\b",
+   "like the"
+  ],
+  [
+   "\\b[Aa]uf demselben Weg\\b",
+   "the same way"
+  ],
+  [
+   "\\b[Aa]uf dem Aufstiegsweg\\b",
+   "by the way up"
+  ],
+  [
+   "\\bbis rund\\b",
+   "to about"
+  ],
+  [
+   "\\bbis etwa\\b",
+   "to about"
+  ],
+  [
+   "\\bbis höchstens\\b",
+   "to at most"
+  ],
+  [
+   "\\bbis kurz unter\\b",
+   "to just below"
+  ],
+  [
+   "\\bbis knapp unter\\b",
+   "to just below"
+  ],
+  [
+   "\\b[Vv]on rückwärts\\b",
+   "from behind"
+  ],
+  [
+   "\\bin Gegenrichtung\\b",
+   "in reverse"
+  ],
+  [
+   "\\bRichtung (?=\\p{Lu})",
+   "towards "
+  ],
+  [
+   "\\bnicht begangen\\b",
+   "not climbed"
+  ],
+  [
+   "\\bnoch nicht vollendet\\b",
+   "not yet completed"
+  ],
+  [
+   "\\bnoch unbegangen\\b",
+   "still unclimbed"
+  ],
+  [
+   "\\bnoch offen\\b",
+   "still open"
+  ],
+  [
+   "\\b[Kk]eine Besteigung gefunden\\b",
+   "no ascent found"
+  ],
+  [
+   "\\b[Kk]eine Besteigung bekannt\\b",
+   "no known ascent"
+  ],
+  [
+   "\\b[Kk]eine eigene Begehung gefunden\\b",
+   "no ascent of its own found"
+  ],
+  [
+   "\\bnicht erreicht\\b",
+   "not reached"
+  ],
+  [
+   "\\berreicht wurde nur der Fuß\\b",
+   "only the foot was reached"
+  ],
+  [
+   "\\bLeichtester bekannter Weg\\b",
+   "Easiest known route"
+  ],
+  [
+   "\\bleichtester Weg\\b",
+   "easiest route"
+  ],
+  [
+   "(?<!Ziel )\\bder Amerikaner (\\d{4})\\b",
+   "by the Americans in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Briten (\\d{4})\\b",
+   "by the British in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Japaner (\\d{4})\\b",
+   "by the Japanese in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Franzosen (\\d{4})\\b",
+   "by the French in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Italiener (\\d{4})\\b",
+   "by the Italians in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Spanier (\\d{4})\\b",
+   "by the Spanish in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Schweizer (\\d{4})\\b",
+   "by the Swiss in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Österreicher (\\d{4})\\b",
+   "by the Austrians in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Neuseeländer (\\d{4})\\b",
+   "by the New Zealanders in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Polen (\\d{4})\\b",
+   "by the Poles in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Koreaner (\\d{4})\\b",
+   "by the Koreans in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Südkoreaner (\\d{4})\\b",
+   "by the South Koreans in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Deutschen (\\d{4})\\b",
+   "by the Germans in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Slowenen (\\d{4})\\b",
+   "by the Slovenians in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Russen (\\d{4})\\b",
+   "by the Russians in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Tschechen (\\d{4})\\b",
+   "by the Czechs in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Chilenen (\\d{4})\\b",
+   "by the Chileans in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Argentinier (\\d{4})\\b",
+   "by the Argentines in $1"
+  ],
+  [
+   "(?<!Ziel )\\bder Kanadier (\\d{4})\\b",
+   "by the Canadians in $1"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Amerikaner(?= \\(|,|$)",
+   "by the Americans"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Briten(?= \\(|,|$)",
+   "by the British"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Japaner(?= \\(|,|$)",
+   "by the Japanese"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Franzosen(?= \\(|,|$)",
+   "by the French"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Italiener(?= \\(|,|$)",
+   "by the Italians"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Spanier(?= \\(|,|$)",
+   "by the Spanish"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Schweizer(?= \\(|,|$)",
+   "by the Swiss"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Österreicher(?= \\(|,|$)",
+   "by the Austrians"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Neuseeländer(?= \\(|,|$)",
+   "by the New Zealanders"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Polen(?= \\(|,|$)",
+   "by the Poles"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Koreaner(?= \\(|,|$)",
+   "by the Koreans"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Südkoreaner(?= \\(|,|$)",
+   "by the South Koreans"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Deutschen(?= \\(|,|$)",
+   "by the Germans"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Slowenen(?= \\(|,|$)",
+   "by the Slovenians"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Russen(?= \\(|,|$)",
+   "by the Russians"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Tschechen(?= \\(|,|$)",
+   "by the Czechs"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Chilenen(?= \\(|,|$)",
+   "by the Chileans"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Argentinier(?= \\(|,|$)",
+   "by the Argentines"
+  ],
+  [
+   "(?<!Route |Weg |Führe |Linie |Ziel )\\bder Kanadier(?= \\(|,|$)",
+   "by the Canadians"
+  ],
+  [
+   "\\bzu Fuß\\b",
+   "on foot"
+  ],
+  [
+   "(?<!\\bdu )\\b(\\d{1,2}\\.? |im |Anfang |Ende |, |bis )Mai\\b",
+   "$1May"
+  ],
+  [
+   "\\b(Mannschaft|Expedition|Seilschaft|Partie|Gruppe|Leitung) unter\\b",
+   "$1 under"
+  ],
+  [
+   "\\b(Erkundung|Versuch|Besteigung|Begehung)( \\d{4})? durch (?=\\p{Lu})",
+   "$1$2 by "
+  ],
+  [
+   "\\bdurch (?:dreimal|drei) Abseilen\\b",
+   "with three abseils"
+  ],
+  [
+   "\\b(?:durch|mit) Abseilen\\b",
+   "by abseil"
+  ],
+  [
+   "\\bohne Absicherung\\b",
+   "without protection"
+  ],
+  [
+   "\\blange Strecken\\b",
+   "long stretches"
+  ],
+  [
+   "\\b(\\d{1,2})\\. (?=(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\\b)",
+   "$1 "
+  ],
+  [
+   "\\bÜberschreitung aller (vier|drei) Gipfel\\b",
+   "Traverse of all $1 summits"
+  ],
+  [
+   "\\büber alle Gipfel\\b",
+   "via all the summits"
+  ],
+  [
+   "\\bzwei (?=Pitches)",
+   "two "
+  ],
+  [
+   "\\bbeim Abstieg\\b",
+   "on the descent"
+  ],
+  [
+   "\\bkreuzt die Linie (\\d{4}) auf halber Höhe\\b",
+   "crosses the $1 line at half height"
+  ],
+  [
    "\\b(von|vom|über|auf|aus|an|in|mit|bei|nach|zu|unter|neben|zwischen|hinter|vor|seit|gegenüber|entlang|[A-ZÜ][a-zü]+(?<=Von|Aus|Auf|Bei|Mit|Über|Unter|Zu|An|In|Vor)) der\\b",
    "$1 den"
   ],
@@ -262,10 +622,6 @@
    "via "
   ],
   [
-   "\\b[Bb]is (?=(?:zu|zum|zur|nach|auf|an|ins?)\\b)",
-   ""
-  ],
-  [
    "\\b(?:am|auf dem|beim) (?=(?:Mount|Mt|Monte|Mont|Pik|Pic|Piz|Peak|Cerro)\b)",
    "on "
   ],
@@ -435,7 +791,8 @@
   ]
  ],
  "woerter": {
-  "frei": "free", "Polnisch": "Polish",
+  "frei": "free",
+  "Polnisch": "Polish",
   "Polnische": "Polish",
   "Polnischer": "Polish",
   "Polnisches": "Polish",
@@ -1714,7 +2071,7 @@
   "Alpinstil": "Alpine Style",
   "Alleingang": "Solo",
   "Klettersteig": "Via Ferrata",
-  "Klettersteige": "Via Ferrata",
+  "Klettersteige": "Via Ferratas",
   "Überschreitung": "Traverse",
   "Gratüberschreitung": "Ridge Traverse",
   "Hochüberschreitung": "High Traverse",
@@ -2054,7 +2411,241 @@
   "Dem": "the",
   "dem": "the",
   "Den": "the",
-  "den": "the"
+  "den": "the",
+  "rund": "about",
+  "etwa": "about",
+  "gleiche": "same",
+  "gleicher": "same",
+  "keine": "no",
+  "umstritten": "disputed",
+  "umstrittene": "disputed",
+  "strittig": "disputed",
+  "einzige": "only",
+  "einziger": "only",
+  "gefunden": "found",
+  "begangen": "climbed",
+  "begangene": "climbed",
+  "unbegangen": "unclimbed",
+  "unbestiegen": "unclimbed",
+  "abgebrochen": "abandoned",
+  "abgebrochene": "abandoned",
+  "umgekehrt": "turned back",
+  "abseilen": "abseil",
+  "abseilend": "abseiling",
+  "gehend": "walking",
+  "erreicht": "reached",
+  "erreichten": "reached",
+  "andere": "others",
+  "anderer": "other",
+  "anderem": "others",
+  "demselben": "the same",
+  "teils": "partly",
+  "teilweise": "partly",
+  "gestoppt": "stopped",
+  "früher": "formerly",
+  "vollendet": "completed",
+  "unvollendet": "unfinished",
+  "verschollen": "missing",
+  "bekannter": "known",
+  "bekannt": "known",
+  "bekannte": "known",
+  "nordamerikanische": "North American",
+  "mexikanische": "Mexican",
+  "pakistanische": "Pakistani",
+  "nepalesische": "Nepalese",
+  "Nepalesische": "Nepalese",
+  "irische": "Irish",
+  "kasachische": "Kazakh",
+  "peruanisch": "Peruvian",
+  "südafrikanische": "South African",
+  "aserbaidschanischer": "Azerbaijani",
+  "tschetschenischer": "Chechen",
+  "reine": "pure",
+  "wurde": "was",
+  "beziehungsweise": "or",
+  "tiefsten": "lowest",
+  "untersten": "lowest",
+  "knapp": "just",
+  "technisch": "aid",
+  "kurz": "just",
+  "aller": "of all",
+  "rückwärts": "in reverse",
+  "dreimal": "three",
+  "seitlich": "off to the side",
+  "festen": "fixed",
+  "falschen": "false",
+  "zerstört": "destroyed",
+  "eingestürzt": "collapsed",
+  "offenes": "open",
+  "Offenes": "Open",
+  "offen": "open",
+  "alle": "all",
+  "markierter": "marked",
+  "hinten": "behind",
+  "versicherte": "protected",
+  "herum": "round",
+  "senkrechte": "vertical",
+  "behauptete": "claimed",
+  "schwere": "hard",
+  "wiederholt": "repeated",
+  "spätere": "later",
+  "späteren": "later",
+  "historische": "historic",
+  "historischer": "historic",
+  "Historische": "Historic",
+  "erwogen": "considered",
+  "alpiner": "alpine",
+  "damals": "then",
+  "höchstens": "at most",
+  "offizielle": "official",
+  "gewandt": "facing",
+  "gemischt": "mixed",
+  "darüber": "above",
+  "umgangen": "avoided",
+  "schrägen": "slanting",
+  "tödlich": "fatal",
+  "abseits": "away from",
+  "geplant": "planned",
+  "häufigster": "most used",
+  "starb": "died",
+  "starben": "died",
+  "nennt": "calls",
+  "goldener": "golden",
+  "dünnes": "thin",
+  "meist": "mostly",
+  "eineinhalb": "one and a half",
+  "gescheitert": "failed",
+  "beendete": "ended",
+  "herüber": "across",
+  "wohl": "probably",
+  "indirekte": "indirect",
+  "gemeldet": "reported",
+  "kreuzt": "crosses",
+  "halber": "half",
+  "betreten": "entered",
+  "beschrieben": "described",
+  "angesetzt": "assumed",
+  "Januar": "January",
+  "Februar": "February",
+  "März": "March",
+  "Juni": "June",
+  "Juli": "July",
+  "Belgierweg": "Belgian Route",
+  "Bergweg": "Mountain Path",
+  "Projekt": "Project",
+  "Ziel": "goal",
+  "Soloversuch": "Solo Attempt",
+  "Datenbank": "Database",
+  "Kompletter": "Complete",
+  "Komplette": "Complete",
+  "Kanadier": "Canadians",
+  "Oktober": "October",
+  "Dezember": "December",
+  "Erkundung": "Reconnaissance",
+  "Brüder": "Brothers",
+  "Neuseeländer": "New Zealanders",
+  "Wiederholung": "Repeat",
+  "Gefährten": "companions",
+  "Kopfwand": "Headwall",
+  "Aufstiegsweg": "Way up",
+  "Mannschaft": "Team",
+  "Tiefschnee": "Deep Snow",
+  "Grad": "degrees",
+  "Gruppe": "party",
+  "Mitglieder": "members",
+  "Steinschlag": "Rockfall",
+  "Lawine": "avalanche",
+  "Schlechtwetter": "bad weather",
+  "Alleinbesteigung": "Solo Ascent",
+  "Gesamtbegehung": "Complete Ascent",
+  "Erstdurchsteigung": "First Ascent",
+  "Erstersteigerweg": "First Ascent Route",
+  "Eintagesbesteigung": "One-Day Ascent",
+  "Abstiegsweg": "Descent Route",
+  "Aufstiegsroute": "Ascent Route",
+  "Versuche": "Attempts",
+  "Abseilstellen": "Abseils",
+  "Umkehr": "turned back",
+  "Chilenen": "Chileans",
+  "Schotten": "Scots",
+  "Südkoreaner": "South Koreans",
+  "Niederländer": "Dutch",
+  "Rumänen": "Romanians",
+  "Iranische": "Iranian",
+  "Skandinavische": "Scandinavian",
+  "Brasilianische": "Brazilian",
+  "Chilenische": "Chilean",
+  "Chilenischer": "Chilean",
+  "Elsässische": "Alsatian",
+  "Bayerische": "Bavarian",
+  "Bayerischer": "Bavarian",
+  "Pakistanische": "Pakistani",
+  "Begrenzung": "Edge",
+  "Felsaufschwung": "Rock Step",
+  "Eisaufschwung": "Ice Step",
+  "Gegenpfeiler": "Counter Pillar",
+  "Pazifikseite": "Pacific Side",
+  "Talseite": "Valley Side",
+  "Granitwand": "Granite Face",
+  "Innenwand": "Inner Face",
+  "Plattenwand": "Slab Face",
+  "Schieferband": "Shale Band",
+  "Kalkband": "Limestone Band",
+  "Marmorwand": "Marble Face",
+  "Blockgrat": "Boulder Ridge",
+  "Jubiläumsweg": "Jubilee Route",
+  "Jubiläumsgrat": "Jubilee Ridge",
+  "Zwillingsturm": "Twin Tower",
+  "Nordwandsporn": "North Face Spur",
+  "Genehmigung": "Permit",
+  "Anschluss": "Link",
+  "Anmarsch": "Approach",
+  "Kettenleitern": "Chain Ladders",
+  "Abseilketten": "Abseil Chains",
+  "Seilbrücke": "Rope Bridge",
+  "Hubschrauberwrack": "Helicopter Wreck",
+  "Gegenanstieg": "climb back up",
+  "Skiabfahrt": "Ski Descent",
+  "Skiaufstieg": "Ski Ascent",
+  "Fixseil": "Fixed Rope",
+  "Gendarmen": "Gendarmes",
+  "Ständen": "anchors",
+  "Gletscherseil": "Glacier Rope",
+  "Lawinenunglück": "avalanche accident",
+  "Fußpfad": "Footpath",
+  "Küstenpfad": "Coast Path",
+  "Brücke": "Bridge",
+  "Mischroute": "Mixed Route",
+  "Mixedführe": "Mixed Route",
+  "Kraterparkplatz": "Crater Car Park",
+  "Gratübergang": "Ridge Crossing",
+  "Hochfläche": "Plateau",
+  "Abstiegsroute": "Descent Route",
+  "Gletscherboden": "Glacier Floor",
+  "Eisschlauch": "Ice Hose",
+  "Oberste": "Topmost",
+  "Japanerinnen": "Japanese Women",
+  "Koreanerinnen": "Korean Women",
+  "Frühe": "Early",
+  "Falsche": "False",
+  "Südsüdost": "South-Southeast",
+  "Nordnordost": "North-Northeast",
+  "Ostsüdost": "East-Southeast",
+  "Westnordwest": "West-Northwest",
+  "Südsüdwest": "South-Southwest",
+  "Westsüdwesten": "west-southwest",
+  "Felsentreppe": "Rock Staircase",
+  "Pfeilerwandführe": "Pillar Face Route",
+  "Prielüberschreitung": "Priel Traverse",
+  "Vorkriegsroute": "Pre-War Route",
+  "Aufstiegslinie": "Line of Ascent",
+  "Bergführerklub": "Guides Club",
+  "Bergschule": "Climbing School",
+  "Universitätsgruppe": "University Party",
+  "Marmorplatten": "Marble Slabs",
+  "Stahlseil": "Steel Cable",
+  "Zeltplatz": "Campsite",
+  "Lawinen": "Avalanches"
  },
  "anfang": {
   "Nordnordwest": "North-Northwest",

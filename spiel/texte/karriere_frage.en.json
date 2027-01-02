@@ -1,5 +1,5 @@
 {
-  "karriere_frage.nichts": "There's nothing to answer.",
+  "karriere_frage.nichts": "There are no questions at the moment.",
   "karriere_frage.gedanke": "{name} would do this",
   "karriere_frage.spaeter": "Later",
   "karriere_frage.schliessen": "Close",
@@ -8,10 +8,10 @@
   "karriere_frage.weiter": "Go on",
   "karriere_frage.heim": "Go home",
   "karriere_frage.vorfall_raub": "Armed men stop you near {berg!the}. They take your money and your gear.",
-  "karriere_frage.vorfall_festgehalten": "Soldiers come into camp at {berg!the} and hold you there. They send you home. The trip is over.",
-  "karriere_frage.vorfall_erwischt": "Two officials walk into camp at {berg!the} and ask for the permit. You don't have one. They wait until everything is packed. The trip is over.",
-  "karriere_frage.vorfall_entfuehrt": "Armed men take you away from {berg!the}. Nobody knows for how long.",
-  "karriere_frage.vorfall_ueberfall": "Your camp at {berg!the} is attacked at night. The trip is over.",
-  "karriere_frage.vorfall_tot": "One of you is dead.",
-  "karriere_frage.vorfall_tote": "{zahl} of you are dead."
+  "karriere_frage.vorfall_festgehalten": "Soldiers come into your camp at {berg!the} and hold you there for days. Then they send you home, and the trip's over.",
+  "karriere_frage.vorfall_erwischt": "Two officials come into your camp at {berg!the} and want to see the permit. You haven't got one. They wait until you've packed everything, and the trip's over.",
+  "karriere_frage.vorfall_entfuehrt": "Armed men take you away from {berg!the}. Nobody at home knows where you are.",
+  "karriere_frage.vorfall_ueberfall": "Your camp at {berg!the} is attacked in the night. The trip's over.",
+  "karriere_frage.vorfall_tot": "One of you was killed.",
+  "karriere_frage.vorfall_tote": "{zahl} of you were killed."
 }
