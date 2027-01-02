@@ -286,7 +286,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .streifen .ding { min-width: 0; } .streifen .ding .knoepfe { flex-wrap: wrap; row-gap: 8px; }
 .expedition .mitte { flex: 1 0 264px; min-height: 0; display: flex; gap: 18px; }
 /* „Was jetzt?“ nimmt den anderen nicht den Platz weg, was nicht passt, lässt sich darin schieben (FIX-14, Punkt 96) */
-.expedition > .jetzt { flex: 0 0 auto; min-height: 120px; max-height: 420px; } .expedition .streifen { height: 100%; } .streifen > .ding, .streifen > .seitlich { min-height: 0; overflow-y: auto; }
+.expedition > .jetzt { flex: 0 0 auto; min-height: 120px; max-height: 420px; } .expedition .streifen { height: 100%; } .streifen > .ding, .streifen > .seitlich { min-height: 0; overflow-y: auto; } .streifen > .ding + .seitlich { flex: 1.7; }
 .bergkarte { width: 760px; flex: none; }
 .bergkarte .blatt { position: relative; padding: 18px 22px; overflow: hidden; }
 .bergkarte .oben { display: flex; align-items: flex-start; gap: 16px; position: relative; z-index: 2; } .bergkarte .oben h2 { flex: 1; }

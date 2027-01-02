@@ -31,7 +31,7 @@
       ]),
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
-          h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
+          h('div', '.datum', null, k.datum), h('div', '.ort', { title: k.ort }, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
           h('div', '.rechtsoben', { title: z.grund || null }, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
             k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : !z.frei && z.grund ? h('span', '.zeitgrund', null, z.grund) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
