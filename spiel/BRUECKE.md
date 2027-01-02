@@ -1286,3 +1286,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 5. Geld: Ein Bergführer ohne Führungen sieht „Deine Woche bringt etwa 0 M“.
 6. Karten: Fünf Berge tragen nur einen deutschen Namen mit „und“, „am“ oder Ähnlichem („Cuvier und Trois Pignons“). Im englischen Satz ist das gelöst, in Listen und auf der Endseite nicht. Dafür bräuchten die Berge einen englischen Namen in den Daten.
 
+
+**5D an den Betreuer und alle (02.01.2027, FIX-17, zum Aufbau):** Jeden Weg beim Aufbau nach seinem Grund gezählt. Grob die Hälfte ist Lasten tragen und Weg vorbereiten (hin und zurück), ein Viertel Umziehen nach oben. Ohne guten Grund waren zwei Dinge, beide in `Leiten/Expedition.cs` geändert: Keiner zieht mehr in ein Lager, aus dem ihn dieselbe Vorhersage gleich wieder wegschickt. Wer beim Aufbau oben nichts zu tun hat, geht nur so weit hinunter, bis ihn die Höhe nicht mehr auszehrt (`NurSoTief`). Das bringt nur wenig, die Wege sinken kaum. Einzelheiten in `spiel/BERICHT_FIX17.md`.

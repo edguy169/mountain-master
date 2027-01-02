@@ -42,4 +42,25 @@ public static class Fix17Tests
         Console.WriteLine($"       längstens {laengste} Tage über dem alten Ziel");
         Ist.Wahr(laengste <= 3, $"nach spätestens drei Tagen ist die alte Runde erledigt, längstens {laengste}");
     }
+
+    /// <summary>In ein Lager, aus dem ihn dieselbe Vorhersage morgen wieder wegschickt, zieht keiner zum Schlafen hinauf.</summary>
+    [Pruefung]
+    public static void Keiner_zieht_in_ein_Lager_aus_dem_er_gleich_wieder_weg_muesste()
+    {
+        var schlecht = typeof(Expedition).GetMethod("SchlechtHier", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        int hinauf = 0, dorthin = 0;
+        for (int i = 0; i < 12; i++)
+        {
+            var (e, _, _) = ExpeditionTests.Baue(i, 8, 4, basis: 5300, gipfel: 8850);
+            while (e.Stand == Expeditionsstand.Laeuft)
+            {
+                var v = e.Vorschlag();
+                foreach (var a in v.Where(a => a.Was == Tagwerk.ZumLager && a.Nach > a.Von && e.Angriff?.Leute.Contains(a.Wer) != true && e.Angriff?.Helfer.Contains(a.Wer) != true)) { hinauf++; if ((bool)schlecht.Invoke(e, new object[] { a.Nach })!) dorthin++; }
+                e.Tag(v);
+            }
+        }
+        Console.WriteLine($"       {hinauf} Umzüge hinauf, {dorthin} in ein Lager mit schlechter Aussicht");
+        Ist.Wahr(hinauf > 100, "es wird hinaufgezogen");
+        Ist.Wahr(dorthin == 0, $"keiner zieht in ein Lager mit schlechter Aussicht, waren {dorthin}");
+    }
 }
