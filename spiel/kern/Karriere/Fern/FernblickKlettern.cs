@@ -50,7 +50,7 @@ public sealed partial class Fernblick
 
     private Zwischensicherung Legt(Kopf vorn, Form m, Feldlage[] l, int i, double summe, Gangart gang, bool mitHaken, Geraet? fs, Geraet? eg)
     {
-        var S = _r.Sichern; int f = m.Feld[i]; ref var x = ref l[i]; double zeit = (summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer) / (vorn.G.Wagemut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1));
+        var S = _r.Sichern; int f = m.Feld[i]; ref var x = ref l[i]; double zeit = (summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer) / (vorn.G.Sicherungsmut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1));
         var (haelt, minuten) = TeilHier(f, x, fs, eg); var (anteil, alt) = Steckt(m, fs is not null)[i]; if (x.Fest >= 2 && _s.Risse(f) != 4) alt *= S.BruechigMal;
         int drin = Math.Min(JeSeillaenge(anteil), (int)Math.Floor(zeit / S.StecktMinuten + 1e-9)), n = minuten <= 0 ? 0 : (int)Math.Floor((zeit - drin * S.StecktMinuten) / minuten + 1e-9);
         if (mitHaken) { haelt = anteil * alt + (1 - anteil) * haelt; return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - haelt, S.StandTeile), 0); }

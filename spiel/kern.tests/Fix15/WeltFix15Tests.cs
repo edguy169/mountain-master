@@ -57,4 +57,19 @@ public static class WeltFix15Tests
         Console.WriteLine($"       bewölkte Frostnächte {bewoelkt}, davon morgens weich {weich}; klare {klar}, davon hart {hart}");
         Ist.Wahr(bewoelkt > 0 && klar > 0, "beides kommt vor"); Ist.Gleich(klar, hart, "nach klarer Frostnacht hart"); Ist.Wahr(weich * 2 > bewoelkt, "nach bewölkter Nacht meist weich");
     }
+
+    /// <summary>Fund 31: Ehrgeizige, Abenteuerlustige und Sture sichern knapper, mit denselben Werten wie bei der Gefahrengrenze, und nur in ihrer Lage.</summary>
+    [Pruefung]
+    public static void Ehrgeizige_Abenteuerlustige_und_Sture_sichern_knapper()
+    {
+        foreach (var (wesen, neuland, ueber) in new[] { ("AMBITIOUS", false, 1.28), ("ADVENTUROUS", false, 1.0), ("STUBBORN", false, 1.25), ("", false, 1.0) })
+        {
+            var k = TeamHilfe.Kern(1975, 9); using var _ = k; var tag = TeamHilfe.GuterTag(k, new DateOnly(1975, 7, 1)); var t = TeamHilfe.Spieler(k, TeamHilfe.Westflanke, tag, 5, 7, Kern.Entscheiden.Spielweise.Ueberspringen, wesen);
+            var g = t.Gruppen[0]; g.Leute[0].Ziel = Kern.Entscheiden.Zielgewicht.Gross; double unten = 1, oben = 1, grund = g.Leute[0].Geher.Wagemut;
+            for (int i = 0; i < 20000 && t.Schritt(); i++) { if (g.Abwaerts) break; double m = g.Leute[0].Geher.Sicherungsmut / grund; if (g.Geschafft > .6) oben = Math.Max(oben, m); else if (g.Geschafft < .4) unten = Math.Max(unten, m); }
+            Console.WriteLine($"       {(wesen.Length > 0 ? wesen : "ohne")}: unten {unten:0.00}, oben {oben:0.00}");
+            Ist.Wahr(Math.Abs(oben - ueber) < .01, $"{wesen}: oben {oben:0.00}");
+            if (wesen == "STUBBORN") Ist.Wahr(Math.Abs(unten - 1) < .01, "stur erst nach der Hälfte");
+        }
+    }
 }

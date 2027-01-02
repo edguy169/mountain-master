@@ -44,6 +44,7 @@ public sealed partial class Bergtour
         if (RueckwegUnbekannt(g, m)) ab2 = E.R.RueckwegUnbekanntMal * g.PlanAuf!.Energie(m.Nummer, 0, g.Auf.Stellen.Count);
         return e + ab2;
     }
+    private void Sicherungsmut(Berggruppe g) { foreach (var l in g.Lebende) l.Geher.WagemutLage = E.Sicherungsmut(l.Wesen, l.Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts); }
     private static bool RueckwegUnbekannt(Berggruppe g, Mitglied m) { if (m.Karte is not { } k) return false; int grau = 0, n = 0; foreach (var x in g.Ab.Stellen) foreach (var y in x.Glieder) { n++; if (k.Grau(y.Feld)) grau++; } return grau * 2 > n; }
 
     /// <summary>So viele Stunden muss die Flasche von dieser Stelle an noch reichen: hinauf bis zum Ziel und zurück zum nächsten sicheren Platz, hinunter bis zum nächsten sicheren Platz (P170). Anders als die Kraft füllt sie sich im Schlaf nicht wieder auf.</summary>
@@ -89,6 +90,7 @@ public sealed partial class Bergtour
             Grenzen = new double[n],
         };
         bool rivale = RivaleDa(g), zuschauer = Zuschauer || SchautZu is not null && leute.Any(l => l.Wesen.Hat(Wesen.Stolz | Wesen.Bescheiden)) && SchautZu(this, g);
+        Sicherungsmut(g);
         for (int i = 0; i < n; i++) b.Grenzen[i] = E.Grenze(b.Personen[i], new Zielumstand(leute[i].Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts, BringtRekord || rivale, zuschauer, leute[i].Familie, leute[i].NachScheitern));
         b.Seile.AddRange(g.Seile.Count > 0 && g.Seile.Any(s => s.Leute.Any(l => l.Lebt)) ? g.Seile.Select(s => s.Leute.Where(l => l.Lebt).ToArray()).Where(s => s.Length > 0) : Teile(g, leute, NaechsteKletterei(g)).Select(s => s.ToArray()));
         var weg = g.Weg; var plan = g.Plan; int ab = g.Stelle; var energie = leute.Select(l => l.Koerper.Energie).ToArray();
