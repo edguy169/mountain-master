@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind dreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind zweiunddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -263,6 +263,30 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** links zählt die Abreise minus 6 Monate (`Seiten/Karriere/GenehmigungSeite.cs`, `Stand`), so prüft auch das Spiel (`Karriere/Expeditionen/Genehmigungen.cs`, `KeineChance`). Rechts zählt der Monatsanfang der Jahreszeit minus 6 Monate (`Karriere/Expeditionen/Auskunft.cs`, `Genehmigungszeiten`).
 - **Wo noch:** jede Fahrt, die nicht am Monatsersten der Jahreszeit losgeht.
 - **Vorschlag:** rechts für die eigene Fahrt dasselbe Datum wie links; ist es vorbei, "too late".
+
+### F31, Art 1 (leerer Zustand), Schwere C: Auf der Weltseite ist das Zeitungsfeld am Anfang leer
+![](redwm9/bilder/F31_zeitung_leer.jpg)
+- **Was der Spieler erlebt:** Im ersten Monat steht unten rechts ein leeres Blatt mit nur dem Knopf "Read the whole page".
+- **Nachstellen:** `!karriere heim`, World. **Erwartet:** derselbe Satz wie auf der Zeitungsseite ("The first issue comes at the end of the month."). **Bekommen:** nichts.
+- **Wo noch:** nur dort gesehen. **Vorschlag:** den Satz auch ins Feld schreiben.
+
+### F32, Art 9 (Zahl ergibt keinen Sinn), Schwere C: "Bergfahrtenwerk Hellerkamm pays −180,000 M"
+![](redwm9/bilder/F32_firma_zahlt.jpg)
+- **Was der Spieler erlebt:** Auf "Lead an expedition" zahlt die Firma laut Zeile einen Minusbetrag, und der ist 21 mal so groß wie alle Kosten zusammen (8,549 M).
+- **Nachstellen:** Firmenleiter mit der Fahrt zum Baintha Brakk, Planning, Fahrt öffnen, "Lead an expedition".
+- **Erwartet:** was die Firma von den Kosten trägt, ohne Minus (so im Entwurf `lead_expedition.png`). **Bekommen:** das ganze Firmengeld mit Minus.
+- **Ursache:** `Seiten/Karriere/LeitenSeite.cs:49` setzt vor jeden Geldgeber ein Minus und zeigt den ganzen zugesagten Betrag.
+- **Wo noch:** jeder Geldgeber auf dieser Seite. **Vorschlag:** "Firma zahlt" höchstens mit den Kosten, ohne Minus, der Rest als eigene Zeile "Rest der Zusage".
+
+## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
+Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
+- Oben fehlt das Wetter. Zurück heißt überall "Back" statt des Namens der Seite davor.
+- Home: kein Feld Post und keine Termine unter der Woche.
+- Work and money: kein "Left each month" unter dem Konto, kein "The last two years", Kredit nur als Knopf statt mit Betrag und Laufzeit.
+- Mail: rechts bleibt leer, bis man einen Brief anklickt. Es gibt keinen Reiter "Rumours".
+- World: unter der Karte fehlt der Satz, dass die Zahl die Berge zählt.
+- Berg: kein Bild in 3D direkt auf der Seite (nur über "Routes in 3D"), keine Tafel "Nobody has done this yet".
+- Hall of Fame: Die Jahre unter "What will be remembered" stehen durcheinander (1953, 1952, 1950, 1951, 1939). Vorschlag: nach Jahr ordnen.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
