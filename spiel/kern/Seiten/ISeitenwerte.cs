@@ -122,6 +122,7 @@ public interface ISeitenwerte
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
     string VorsteigenLassen(int nr);
+    string NochEinmal(int nr);
     string EinsatzAbbrechen();
 
     void BlattWaehlen(string was);

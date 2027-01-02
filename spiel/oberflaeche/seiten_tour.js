@@ -311,6 +311,7 @@
             h('div', '.taufnamen', null, [d.taufe.vorschlaege.map(function (n, i) { return h('button', '.klein', { bei: s('bericht', 'name_schreiben', { name: n }), an: n === d.taufe.name, merk: 'taufe' + i }, n); }), h('button', '.wuerfelknopf', { bei: s('bericht', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'taufwuerfel' }, B.zeichen('wuerfel', 26))]),
             B.namensfeld(t('seite.bericht_name'), d.taufe.name, 'taufname', function (n) { Bruecke.senden('bericht', 'name_schreiben', { name: n }); }),
             d.taufe.hinweis ? h('p', '.grund', null, d.taufe.hinweis) : null]) : null,
+          d.nochmal && d.nochmal.length ? h('div', '.kasten.nochmal', null, [h('h2', '', null, t('seite.bericht_nochmal'))].concat(d.nochmal.map(function (x) { return h('button', '.klein', { bei: s('bericht', 'nochmal', { nr: x.nr }), merk: 'nochmal' + x.nr }, x.name); }))) : null,
           d.danach && d.danach.geht ? B.gross(t(d.danach.offen ? 'seite.bericht_ergebnis' : 'seite.bericht_danach'), s('bericht', 'danach'), 'breit') : null,
           B.fuss(B.gross(t('seite.bericht_nachlesen'), s('bericht', 'nachlesen')), B.gross(t(d.geschichte ? 'seite.alle_weiter' : d.abenteuer ? 'seite.bericht_neues_abenteuer' : 'seite.bericht_neue_tour'), s('bericht', 'neue_tour'), 'haupt'))
         ])

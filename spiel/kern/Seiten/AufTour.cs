@@ -170,7 +170,8 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit und im World Mode, dann geht es danach mit Weiter zurück in die Geschichte"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"),
         new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"),
-        new Angabe("danach", Typ.Objekt, "was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert"))
+        new Angabe("danach", Typ.Objekt, "was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert"),
+        new Angabe("nochmal", Typ.Liste, "nach einer gescheiterten Tour: was man beim nächsten Versuch ändern kann, je nr und name, sonst leer"))
     {
         MitMenue();
         Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
@@ -178,6 +179,7 @@ public sealed class BerichtSeite : WerteSeite
         Auswahl("name_wuerfeln", "Drei andere Vorschläge (Antwort werte)", _ => { W.WuerfleRoutennamen(); return null; });
         Auswahl("danach", "What happened after, auf und zu (Antwort werte)", _ => { W.ZeigeDanach(); return null; });
         Auswahl("neue_tour", "New climb (Antwort zeige)", _ => W.NachBericht());
+        Auswahl("nochmal", "Dieselbe Tour noch einmal, mit einer Änderung (Antwort zeige)", d => W.NochEinmal(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer"));
     }
     protected override JsonObject Werte() => W.Bericht();
 }

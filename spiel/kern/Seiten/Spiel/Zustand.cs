@@ -269,6 +269,8 @@ public sealed class Tourbericht
     public List<string> Vorschlaege { get; set; } = new(); public int Wurf { get; set; }
     /// <summary>Auf Zeit: Stunden vom Losgehen bis oben, und die beste, die man vorher kannte. 0 heißt keine.</summary>
     public double Zeit { get; set; } public double BesteVorher { get; set; }
+    /// <summary>Nach einer gescheiterten Tour: was man ändern kann, in der Reihenfolge aus P183, und die frühere Stunde zum Losgehen.</summary>
+    public List<Kern.Leiten.Planaenderung> Nochmal { get; set; } = new(); public int? Frueher { get; set; }
 }
 
 /// <summary>Einer vom Team, der nicht mehr mitgeht.</summary>

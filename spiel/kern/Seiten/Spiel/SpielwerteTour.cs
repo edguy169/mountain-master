@@ -76,7 +76,26 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         StelleRekordbuch(); if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); NachDerUhr(_t.Bericht); _t.Ergebnis = Rechne(); MerkeAenderungen(_t.Bericht); MerkeLawinen(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; if (!InKarriere) _kern.BeendeMitAnderen(); SchreibeFest(); return Seitennamen.Bericht;
+    }
+
+    /// <summary>
+    /// Klappt ein Plan nicht, wird zuerst alles andere geändert: früher los, mehr Reserve, mehr und stärkere Leute, dann erst die Route (P183, FIX-15 B, Fund 5). Im Karrieremodus und in der Kindheit plant die Geschichte.
+    /// </summary>
+    private void MerkeAenderungen(Tourbericht b)
+    {
+        if (InKarriere || Kind is not null || Lehre is not null || Eigen || IstAbenteuer || _t.Erkundet || _kern.Bergtour is not { } t || _kern.Koerper(_t.Ich).Tot || t.Verlauf.Gipfel.Any(z => z.Leute.Contains(_t.Ich))) return;
+        var uhr = t.Verlauf.Aufbruch?.Uhr ?? t.Verlauf.BeginnUhr; b.Frueher = MitLagern ? null : ((int)Math.Floor(uhr) + 23) % 24;
+        b.Nochmal = _kern.Umplanen.Aenderungen(Gewichte.Gipfel, Gewichte.Route, Routen(Berg).Count > 1).Where(a => a != Kern.Leiten.Planaenderung.FrueherLos || b.Frueher is not null).ToList();
+    }
+    private JsonArray Aenderungsknoepfe() => Liste((_t.Bericht?.Nochmal ?? new()).Select((a, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["name"] = a == Kern.Leiten.Planaenderung.FrueherLos ? T("seite.nochmal_frueher", ("uhr", Fmt.Uhr(_t.Bericht!.Frueher!.Value))) : T("seite.nochmal_" + a.ToString().ToLowerInvariant()) }));
+
+    /// <summary>Noch ein Versuch mit dieser Änderung: dieselbe Tour neu, und gleich dort, wo man sie ändert.</summary>
+    public string NochEinmal(int nr)
+    {
+        if (_t.Bericht is not { } b || nr < 0 || nr >= b.Nochmal.Count) return Seitennamen.Bericht; var was = b.Nochmal[nr]; var frueher = b.Frueher; var linie = _z.Linien.Gewaehlt; NeueTour(); _z.Linien.Gewaehlt = linie;
+        if (was == Kern.Leiten.Planaenderung.FrueherLos) _z.Losgehzeit = frueher;
+        return was == Kern.Leiten.Planaenderung.MehrReserve ? Seitennamen.Packliste : was == Kern.Leiten.Planaenderung.MehrOderStaerkereLeute ? Seitennamen.Team : Seitennamen.Ziel;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -237,7 +256,7 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
+        return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["nochmal"] = Aenderungsknoepfe(), ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
     }
     private IEnumerable<JsonObject> Berichtszeilen() => MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()).Concat(Lawinenzeilen());
     /// <summary>So ist die Zeile mit dem Namen einer eigenen Route markiert. Gibt man ihr später einen anderen, ändert sich nur diese.</summary>
