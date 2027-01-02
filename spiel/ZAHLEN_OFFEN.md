@@ -249,3 +249,13 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4c, NACHSCHUB | Essen in den Dörfern | Abgerechnet wird nach der Tour mit 2 M je Person und Tag. Für nicht gekaufte Tage gibt es Geld zurück, auf dem Eis nicht | ANNAHME. So lassen |
 | 02.01.2027 | S4c, NACHSCHUB | Absage nach dem Zahltag | Das Geld für die Flüge ist weg, wie bei Fracht und Genehmigung | ANNAHME. So lassen |
 | 02.01.2027 | S4c, NACHSCHUB | Hitze im Dschungel | Sie gehen um 6 Uhr los, sobald es hell ist, nicht mehr nachts um 3 | ANNAHME. So lassen |
+| 02.01.2027 | S4e, FIX-16 | Plan einer Expedition | Welcher Wind gilt | ANNAHME: der übliche Wind des Monats aus zehn Jahren derselben Gegend, ohne Sturmtage. Über 6.800 m und am Gipfeltag nur die guten Tage, denn nur da gehen sie hinauf | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Führer von dort (Kilimandscharo ab 1991) | Wie viele Helfer einen tragen können | ANNAHME: so viele wie in einem Trupp der Rettung, sechs | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Kranker in einer geführten Gruppe | Wer mitgeht | ANNAHME: wer ihm nahesteht und selbst gut hinunterkommt, der Führer nur, wenn sonst keiner da ist. Mindestens zwei müssen übrig bleiben | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Zu schwerer Rucksack beim Abstieg | Was mit der Last geschieht | ANNAHME: Die anderen nehmen, was sie noch tragen können, der Rest bleibt liegen | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Hergerichtete Wege | Übliche Saison, Zahl und Größe der Teams | ANNAHME: Frühjahr in Nepal, Sommer im Karakorum. Die Zahl der Teams von 2020 gilt ab dem ersten Jahr, so groß wie am Everest von Süden | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Hergerichteter Weg | Arbeit am Weg | ANNAHME: je Etappe ein Tag, um das Zelt aufzustellen, keine Seile legen und keine prüfen. An guten Tagen ist die Spur getreten | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Sichern, wo Fels und Eis nebeneinanderliegen | Wer nur eines von beiden dabeihat | ANNAHME: Er findet nur im Anteil Fels oder Eis einen Platz und braucht je Teil entsprechend länger | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Art zu klettern | Was zählt, wenn keine sicher ist | ANNAHME: der eigene Sturz und alles, was in der Zeit von oben kommt, zusammen | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Flaschen für Träger hoch oben | Wie viele je Last | ANNAHME: 100 Höhenmeter in der Stunde mit Last, dazu eine Nacht mit Flasche, wenn sie über 7.500 m schlafen | So lassen |
+| 02.01.2027 | S4e, FIX-16 | Losgehen mit nicht ganz vollen Lagern | Ab wann | ANNAHME: nach den geschätzten Tagen für den Aufbau und der eigenen Reserve (waghalsig 10, normal 30, vorsichtig 50 von 100). Vorher für alle gleich | So lassen |
