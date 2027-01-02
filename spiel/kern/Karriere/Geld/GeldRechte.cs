@@ -44,6 +44,8 @@ public sealed partial class Geldthema
     private bool LebtDavon(int wer) => Beruf(wer) == Berufe.Profi;
     public bool VeroeffentlichtTrotzdem(int wer, int leiter, bool lebenstraum, bool warObenOderDrama) => R.Veroeffentlicht(Wer(wer), K.Beziehungen.Sympathie(wer, leiter), lebenstraum, true, warObenOderDrama, LebtDavon(wer));
 
+    public bool WillMehrRechte(int fahrtNr, int wer) => Rechte(fahrtNr) != Rechtestufe.JederAlles && K.Bestand.Lebt(wer) && K.Fahrten.Finde(fahrtNr)?.Leiter != wer && R.RechteSindIhmWichtig(Wer(wer), LebtDavon(wer));
+    public bool RechteVerkauft(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) && k.Verkauft;
     public Rechtestufe? VerhandeltRechte(int fahrtNr, int eingeladen, bool brauchtIhn, bool lebenstraum)
     {
         var s = Rechte(fahrtNr);

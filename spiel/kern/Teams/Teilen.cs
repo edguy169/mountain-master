@@ -62,7 +62,9 @@ public sealed partial class Gemeinschaft
     private bool Darf(Team von, Team wer)
     {
         if (Zusammen_(von, wer)) return true;
-        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); if (Eigenes(von)) _leihfrage ??= (von.Nr, wer.Nr); return ja;
+        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja;
+        if (Eigenes(wer) && !Eigenes(von)) { _bitte ??= (von.Nr, wer.Nr); return false; }     // der Spieler bittet selbst oder gar nicht (FIX-15 D)
+        ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); if (Eigenes(von)) _leihfrage ??= (von.Nr, wer.Nr); return ja;
     }
 
     // ---- Der Spieler führt das Team, dem die Seile und Lager gehören: Er wird gefragt (FIX-15, F24) ----
@@ -74,6 +76,16 @@ public sealed partial class Gemeinschaft
     public void AntworteLeihen(bool? darf, bool gegenWissen = false)
     {
         var f = Leihfrage; _leihfrage = null; if (f is { } q && darf is { } ja) Sag(q.Von, q.Wer, ja, gegenWissen ? Angebot.Wissen : Angebot.Nichts);
+    }
+
+    // ---- Der Spieler braucht, was anderen gehört (P180, FIX-15 D) ----
+    private (int Von, int Wer)? _bitte;
+    /// <summary>Wessen Seile, Spur oder Zelte der Spieler gerade brauchen könnte, ohne dass er sie schon gefragt hat.</summary>
+    public (Team Von, Team Wer)? Bittfrage => _bitte is { } f && !_erlaubt.ContainsKey(f) && Teams.FirstOrDefault(t => t.Nr == f.Von) is { AmBerg: true } a && Teams.FirstOrDefault(t => t.Nr == f.Wer) is { AmBerg: true } b ? (a, b) : null;
+    /// <summary>0 fragen, 1 fragen und erzählen, was man weiß, 2 nicht fragen. Wahr heißt, sie dürfen.</summary>
+    public bool AntworteBitte(int was)
+    {
+        var f = Bittfrage; _bitte = null; if (f is not { } q) return false; if (was >= 2) { Erlaube(q.Von, q.Wer, false); return false; } return FragNach(q.Von, q.Wer, was == 1 ? Angebot.Wissen : Angebot.Nichts);
     }
 
     /// <summary>Was vorher ausgemacht ist, wird am Berg nicht noch einmal gefragt (P235).</summary>

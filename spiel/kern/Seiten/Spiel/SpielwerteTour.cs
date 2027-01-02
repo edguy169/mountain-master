@@ -44,7 +44,7 @@ public sealed partial class Spielwerte
         _kern.BeginneMitAnderen(Anfang); var vergeben = new Dictionary<string, int>(); if (Zielroute?.Id is { } meine) vergeben[meine] = 1;
         foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) { int spaeter = vergeben.GetValueOrDefault(t.Route); vergeben[t.Route] = spaeter + 1; _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang.AddDays(spaeter)); } return KannWerVor();
     }
-    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
+    private const string KleineresZiel = "kleineres_ziel", KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 
     /// <summary>Die eigene Seilschaft steht am Ausgangspunkt. Losgehen ist eine eigene Entscheidung.</summary>
     private void StelleTour(DateOnly tag, bool neu)
@@ -70,7 +70,7 @@ public sealed partial class Spielwerte
     /// <summary>Die nächste Szene, oder was nach der letzten kommt.</summary>
     private string Weiter()
     {
-        if (Lehre is not null && !_t.Expedition) return LehreWeiter(); if (_kern.Szenen is not { } f) return TourSeite; if (f.Weiter() is not null) return Seitennamen.AmBerg;
+        if (Lehre is not null && !_t.Expedition) return LehreWeiter(); if (_kern.Szenen is not { } f) return TourSeite; if (f.Weiter() is not null) return Fremdfrage ?? Seitennamen.AmBerg;
         if (_t.Erkundet) return NachErkundung(); return _t.Expedition ? NachEtappe() : ZurueckOderSchluss();
     }
 

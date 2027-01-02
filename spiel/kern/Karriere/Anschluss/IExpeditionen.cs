@@ -302,6 +302,18 @@ public interface IExpeditionen
     DateOnly? FliegtAuf(Fahrt f) => null;
     /// <summary>Lädt jemanden auf eine geplante Fahrt ein (P232). Er antwortet später mit <see cref="Zugesagt"/> oder <see cref="Abgesagt"/>.</summary>
     void LadeEin(int fahrtNr, int wer);
+    /// <summary>Dasselbe mit Bedingungen, die der Leiter vorher festlegt (P234): Geld, Aufgabe und wie hoch er darf.</summary>
+    void LadeEin(int fahrtNr, int wer, Absprache angebot) => LadeEin(fahrtNr, wer);
+    /// <summary>Was bei ihm üblich wäre (P149). Damit ist das Blatt beim Einladen vorausgefüllt.</summary>
+    Absprache Uebliches(int fahrtNr, int wer) => new(Beitragsart.Geteilt);
+    /// <summary>In diesen Schritten bietet man einem Pro Lohn an, so viel verlangt er mindestens, so viel ist höchstens üblich, und so viel zahlt ein Gast über die Selbstkosten hinaus.</summary>
+    int Proschritt => 0; int Prohoechstens => 0; int Gastbetrag => 0;
+    /// <summary>So viel müsste er nach dieser Abmachung in die Kasse zahlen, ohne seine Reise.</summary>
+    int Anteil(int fahrtNr, Absprache a) => 0;
+    /// <summary>Warum so ein Angebot gerade nicht geht, null, wenn es geht.</summary>
+    TextRef? HindernisAngebot(int fahrtNr, Absprache a) => null;
+    /// <summary>Warum sich nicht mehr ändern lässt, wem die Geschichte der Tour gehört (P294), null, solange es geht.</summary>
+    TextRef? RechteFest(int fahrtNr) => null;
 }
 
 /// <summary>Was ein Verein oder Staat gerade vorhat.</summary>

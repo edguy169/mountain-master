@@ -72,12 +72,12 @@ public sealed partial class Planungsthema : Thema, IPlanung
     {
         var namen = new List<string> { "" }; var nr = new Dictionary<string, int>(StringComparer.Ordinal) { [""] = 0 }; int N(string s) { if (!nr.TryGetValue(s, out int i)) { nr[s] = i = namen.Count; namen.Add(s); } return i; }
         teil["leute"] = new JsonArray(_kopf.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Schreibe(N))).ToArray()); teil["fahrten"] = new JsonArray(_fahrten.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Plan, (int)x.Value.Art, x.Value.Verschoben)).ToArray());
-        teil["namen"] = new JsonArray(namen.Select(s => (JsonNode?)s).ToArray()); teil["plan"] = _planNr;
+        teil["namen"] = new JsonArray(namen.Select(s => (JsonNode?)s).ToArray()); teil["plan"] = _planNr; if (_danach.Count > 0) teil["danach"] = new JsonArray(_danach.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Ziel, x.Value.Route)).ToArray());
     }
 
     protected override void Lies(JsonObject teil)
     {
-        _kopf.Clear(); _fahrten.Clear(); _alsErster.Clear(); _gemerkt.Clear(); _landsleute.Clear(); _sucht.Clear(); var namen = teil["namen"]!.AsArray().Select(n => n!.GetValue<string>()).ToArray(); _planNr = teil["plan"]!.GetValue<long>();
+        _kopf.Clear(); _fahrten.Clear(); _alsErster.Clear(); _gemerkt.Clear(); _landsleute.Clear(); _sucht.Clear(); _danach.Clear(); foreach (var x in teil["danach"]?.AsArray() ?? new JsonArray()) _danach[x![0]!.GetValue<int>()] = (x[1]!.GetValue<string>(), x[2]!.GetValue<string>()); var namen = teil["namen"]!.AsArray().Select(n => n!.GetValue<string>()).ToArray(); _planNr = teil["plan"]!.GetValue<long>();
         foreach (var x in teil["leute"]!.AsArray()) { int wer = x![0]!.GetValue<int>(); var k = _kopf[wer] = Denkstand.Lies(x[1]!.AsArray(), namen); Landsmann(wer); if (k.Sucht.Length > 0) Trage(_sucht, k.Sucht, wer); TrageAlsErster(wer, k); foreach (var m in k.Merkliste) Trage(_gemerkt, m.Route, wer); }
         foreach (var x in teil["fahrten"]!.AsArray()) _fahrten[x![0]!.GetValue<int>()] = new Fahrtnotiz(x[1]!.GetValue<long>(), (Vorhabenart)x[2]!.GetValue<int>(), x[3]!.GetValue<int>());
     }

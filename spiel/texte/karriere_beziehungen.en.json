@@ -452,5 +452,10 @@
  "karriere_beziehungen.frage_tour_zu_zweit": "You and {wer} are talking about {ziel!the}. You'd leave on {am} and be away for {tage} {tage?day|days}. Do you agree on it?",
  "karriere_beziehungen.frage_tour_zu_zweit_lohn": "You and {wer} are talking about {ziel!the}. You'd leave on {am} and be away for {tage} {tage?day|days}. You'd lose {m} M in pay. Do you agree on it?",
  "karriere_beziehungen.antwort_abgemacht": "Yes, let's do it",
- "karriere_beziehungen.antwort_doch_nicht_los": "Rather not"
+ "karriere_beziehungen.antwort_doch_nicht_los": "Rather not",
+ "karriere_beziehungen.frage_kind_will_nicht": "{name} doesn't want to come climbing today.",
+ "karriere_beziehungen.antwort_kind_lassen": "Then we stay home",
+ "karriere_beziehungen.antwort_kind_zwingen": "We're going anyway",
+ "karriere_beziehungen.kind_gezwungen": "You went climbing, but your child didn't want to and is angry with you.",
+ "karriere_beziehungen.frage_kind_will_nicht_ohne": "Your {tochter?daughter|son} doesn't want to come climbing today."
 }

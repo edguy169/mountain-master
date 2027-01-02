@@ -22,8 +22,17 @@ public sealed partial class Spielkern
         Bergtour? seine = null; Berggruppe? dort = null; Mitglied? er = null;
         void Suche(Bergtour t) { foreach (var x in t.Gruppen) foreach (var l in x.Leute) if (l.Nummer == von) (seine, dort, er) = (t, x, l); }
         Suche(tour); if (er is null && Gemeinschaft is { } alle) foreach (var t in alle.Teams) if (er is null && t.Tour is { } o) Suche(o);
-        if (er is null || !er.Lebt || !er.Koerper.EntscheidetMit) return; bool heraus = RedetSichHeraus(er, getroffen); string was = heraus ? "berg.ausrede" : "berg.steine_losgetreten";
-        tour.Melde(g, was, new[] { von }).Mit(("um_wen", getroffen.Nummer)); if (!ReferenceEquals(dort, g) && er.Spieler) seine!.Melde(dort!, was, new[] { von }).Mit(("um_wen", getroffen.Nummer));          // beide Seiten bekommen mit, was gesagt wird
+        if (er is null || !er.Lebt || !er.Koerper.EntscheidetMit) return; bool redet = RedetSichHeraus(er, getroffen); if (er.Spieler && Gemeinschaft?.FragtNachSteinen(dort!, tour, g, getroffen.Nummer, !redet) == true) return; SteinGesagt(tour, g, getroffen, er, seine!, dort!, redet);
+    }
+    /// <summary>Der Spieler hat selbst entschieden, was er dazu sagt (P130).</summary>
+    private void SteinGesagt(Teamfrage f, bool zugeben)
+    {
+        if (f.Andere.Tour is not { } tour || f.Ihre.Leute.FirstOrDefault(l => l.Nummer == f.Opfer) is not { } getroffen || Gemeinschaft?.Spieler?.Tour is not { } seine || f.Gruppe.Leute.FirstOrDefault(l => l.Spieler) is not { Lebt: true } er) return; SteinGesagt(tour, f.Ihre, getroffen, er, seine, f.Gruppe, !zugeben);
+    }
+    private void SteinGesagt(Bergtour tour, Berggruppe g, Mitglied getroffen, Mitglied er, Bergtour seine, Berggruppe dort, bool heraus)
+    {
+        int von = er.Nummer; string was = heraus ? "berg.ausrede" : "berg.steine_losgetreten";
+        tour.Melde(g, was, new[] { von }).Mit(("um_wen", getroffen.Nummer)); if (!ReferenceEquals(dort, g) && er.Spieler) seine.Melde(dort, was, new[] { von }).Mit(("um_wen", getroffen.Nummer));          // beide Seiten bekommen mit, was gesagt wird
         // Freizeitleute gibt es nur für diese Tour, mit ihnen entsteht keine Beziehung
         bool Hobby(int nr) => Gemeinschaft?.Teams.Any(t => t.Art == Teamart.Hobby && t.Leute.Any(l => l.Nummer == nr)) == true; if (von <= 0 || Hobby(von)) return; var tag = DateOnly.FromDateTime(g.Jetzt);
         foreach (var l in g.Lebende.ToArray())

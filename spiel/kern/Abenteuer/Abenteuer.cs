@@ -185,6 +185,9 @@ public sealed partial class Abenteuer
     public bool KannVerlieren(int gruppe, int wer, string was) => Gruppen[gruppe] is var g && g.Leute.FirstOrDefault(l => l.Nummer == wer) is { Lebt: true } m && (was == "essen" ? g.Rationen > Bergtour.Mahlzeit * 2 : was == Teil.Handschuh ? !m.Koerper.HandschuhWeg : was == Teil.Brille && !m.Koerper.BrilleWeg);
     internal void Verliert(int gruppe, int wer, string was) { if (!KannVerlieren(gruppe, wer, was)) return; if (was == "essen") Gruppen[gruppe].Rationen -= Bergtour.Mahlzeit; else Kleinkram.Nimm(Gruppen[gruppe].Von(wer).Geher, was); }
 
+    /// <summary>So viele Tagesrationen haben sie bisher mehr gekauft, als für die Fahrt geplant war. Null, wenn niemand abrechnet, etwa außerhalb der Karriere (NACHSCHUB).</summary>
+    public double? EssenMehr { get; set; }
+
     /// <summary>Was sie einpacken würden, gerechnet vor der Tour (S8.2). Die Körper sind ausgeruht, gewürfelt wird nichts, und niemand geht los.</summary>
     public Abenteuergruppe Packvorschlag(IReadOnlyList<Mitglied> leute, int leiter, IEnumerable<int> nachschub, int? kamele, double? rationen, bool funk)
     {

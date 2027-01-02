@@ -10,7 +10,42 @@ public sealed partial class Expeditionsthema
     private readonly SortedSet<int> _pass = new();
     private static readonly string[] Union = { "Sowjetunion" };
 
-    private void VerbindeStaat() { Auf<VomBergZurueck>(m => BleibenSie(m.Fahrt)); K.Fragen.BeiAntwort("expeditionen/westen", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) BleibtImWesten(K.Spieler, q.Angabe); }); }
+    private void VerbindeStaat() { Faellig("expeditionen/staat_raus", _ => StaatWirftRaus()); Faellig("expeditionen/staat_fragt", v => StaatFragtJeden((int)v.Zahl)); K.Fragen.BeiAntwort("expeditionen/staat", (q, wahl) => { if (wahl == 1 && Geplant((int)q.Zahl) is { } f && f.Leute.Contains(K.Spieler)) Weigert(f, K.Spieler); }); Auf<VomBergZurueck>(m => BleibenSie(m.Fahrt)); K.Fragen.BeiAntwort("expeditionen/westen", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) BleibtImWesten(K.Spieler, q.Angabe); }); }
+
+    // ---- Gefragt wird jeder, auch im Kader (WM-FUNDE, S F4) -------------------------------------------------------------------------------------------------
+
+    /// <summary>Wer sich schon einmal geweigert hat, und in welchem Jahr.</summary>
+    private readonly SortedDictionary<int, int> _weigert = new();
+    /// <summary>So lange vorher wie bei jeder anderen Tour fragt der Staat, ob jeder fährt.</summary>
+    private void StaatFragt(Fahrt f) { int vorher = f.Art == Fahrtart.Expedition ? P.FragtExpedition : P.FragtTour; var tag = f.Abreise.AddDays(-vorher); Merke(tag > K.Heute ? tag : K.Heute, "expeditionen/staat_fragt", 0, f.Nr); }
+    private bool GuterGrund(int wer) => K.Leute.KrankBis(wer) is not null || !K.Leute.KannKlettern(wer) || K.Beziehungen.Babypause(wer) is not null;
+    private void StaatFragtJeden(int nr)
+    {
+        if (Geplant(nr) is not { } f) return; foreach (int w in f.Leute.ToArray())
+        {
+            if (!K.Bestand.Lebt(w) || !StaatPlant(w)) continue;
+            if (SelbstDran(w))
+            {
+                bool grund = GuterGrund(w), schon = Geweigert(w); var bis = K.Heute.AddDays(14); K.Fragen.Stelle("expeditionen/staat", Text("frage_staat", ("ziel", Berg(f.Ziel)), ("tag", f.Abreise.Day), ("monat", Monat(f.Abreise)), ("leute", f.Leute.Count)), new[] { Text("staat_ja"), grund ? Text("staat_nein_grund") : schon ? Text("staat_nein_raus") : Text("staat_nein", ("m", K.Geld.Lohn(w))) }, grund ? 1 : 0, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1) is var z && z < K.Heute ? K.Heute : z, 0, f.Nr, "", Anhaltegrund.Einladung); continue;
+            }
+            // Die anderen weigern sich nach derselben Regel: wenn es ihnen zu gefährlich ist, aber nie ein zweites Mal im selben Jahr
+            if (!Geweigert(w) && K.Planung.WasSagtEr(w, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, 0).Nein == Neingrund.ZuGefaehrlich) Weigert(f, w);
+        }
+    }
+    private bool Geweigert(int wer) => _weigert.TryGetValue(wer, out int j) && j == K.Heute.Year;
+    /// <summary>
+    /// Er fährt nicht. Mit gutem Grund kostet es nichts (P84, P247). Ohne streicht ihm der Staat einen Monatslohn, und der Nächste aus dem Kader fährt. Beim zweiten Mal im selben Jahr fliegt er aus dem Kader, und das ist das Karriereende (P187, P247).
+    /// ANNAHME: Das Konzept kennt nur das Ende. Der Monatslohn beim ersten Mal kommt aus der Entscheidung zu WM-FUNDE, dass Ablehnen möglich ist und etwas kostet.
+    /// </summary>
+    private void Weigert(Fahrt f, int wer)
+    {
+        bool grund = GuterGrund(wer), raus = !grund && Geweigert(wer); K.Fahrten.Heraus(f, wer, grund ? Ausfallgrund.Verletzt : Ausfallgrund.Abgesagt);
+        if (f.Stand == Fahrtstand.Geplant) foreach (int w in Beste(Herkunft(wer))) if (w != wer && !f.Leute.Contains(w) && !SelbstDran(w) && K.Fahrten.Frei(w, f.Abreise, f.Rueckkehr) && K.Fahrten.Dazu(f, w)) break;
+        if (grund) return; _weigert[wer] = K.Heute.Year; if (raus) { if (SelbstDran(wer)) { Sage(Text("staat_raus"), 0); StaatWirftRaus(); } return; } int m = K.Geld.Lohn(wer); if (m > 0) K.Geld.Muss(wer, m, Zahlgrund.Sonstiges); if (SelbstDran(wer)) Sage(Text("staat_gestrichen", ("m", m)), 0);
+    }
+
+    /// <summary>Ist er gerade noch unterwegs, gilt es, sobald er zurück ist.</summary>
+    private void StaatWirftRaus() { if (!K.Ruhm.HoereAuf() && K.SpielerLebt && K.Fahrten.Laufende(K.Spieler) is not null) Merke(K.Heute.AddDays(1), "expeditionen/staat_raus", 0, 0); }
 
     public bool StaatPlant(int wer) => K.Bestand.Finde(wer) is { } p && Startregeln.Staatskader(p.Kletterer.Land, K.Heute.Year);      // auch wenn der Kader gerade niemanden an der Spitze hat oder ruht (F21)
     public TextRef? DarfSelbstPlanen(int wer, string ziel) => StaatPlant(wer) && !K.Zeit.IstHausberg(wer, ziel) ? TextRef.Von("karriere_expeditionen.staat_plant") : null;
@@ -83,7 +118,7 @@ public sealed partial class Expeditionsthema
                 if (r.InDerWand || neu && r.Bekannt && !frei || !neu && !r.Bekannt) continue; int stufe = Math.Max(r.Fels, r.Eis); if (stufe > darf || stufe > kann) continue; int tage = K.Planung.Bergtage(b.Id, r.Id); if (reise < 0) reise = K.Zeit.Reise(leiter, b.Id, ab) is var x ? x.TageHin + x.TageZurueck : 0; if (ab.AddDays(tage + reise) > bis.AddDays(b.Expedition ? 14 : 0)) continue; double wert = stufe + Fest("staatstour", leiter * 4096 + b.Nr, ab) * 2; if (wert > best.Wert) best = (wert, b.Id, r.Id, tage, b.Expedition ? Fahrtart.Expedition : Fahrtart.Tour);
             }
         }
-        if (best.Ziel.Length == 0) return null; var e = K.Fahrten.Plane(new Fahrtplan(Kennung, best.Art, best.Ziel, best.Route, leiter, gruppe, ab, best.Tage)); if (e.Fahrt is null && gruppe.Except(e.Verhindert).ToArray() is { Length: >= 3 } rest) { gruppe = rest; e = K.Fahrten.Plane(new Fahrtplan(Kennung, best.Art, best.Ziel, best.Route, gruppe.Contains(leiter) ? leiter : gruppe.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First(), gruppe, ab, best.Tage)); } if (e.Fahrt is not { } f) return null; if (gruppe.Contains(K.Spieler) && K.SpielerLebt) Sage(Text(neu ? "staat_meisterschaft" : "staat_lager", ("ziel", Berg(best.Ziel)), ("tag", ab.Day), ("monat", Monat(ab)), ("leute", gruppe.Length)), 0); return f;
+        if (best.Ziel.Length == 0) return null; var e = K.Fahrten.Plane(new Fahrtplan(Kennung, best.Art, best.Ziel, best.Route, leiter, gruppe, ab, best.Tage)); if (e.Fahrt is null && gruppe.Except(e.Verhindert).ToArray() is { Length: >= 3 } rest) { gruppe = rest; e = K.Fahrten.Plane(new Fahrtplan(Kennung, best.Art, best.Ziel, best.Route, gruppe.Contains(leiter) ? leiter : gruppe.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First(), gruppe, ab, best.Tage)); } if (e.Fahrt is not { } f) return null; if (gruppe.Contains(K.Spieler) && K.SpielerLebt) Sage(Text(neu ? "staat_meisterschaft" : "staat_lager", ("ziel", Berg(best.Ziel)), ("tag", ab.Day), ("monat", Monat(ab)), ("leute", gruppe.Length)), 0); StaatFragt(f); return f;
     }
 
     /// <summary>China geht immer an seinen höchsten unbestiegenen Berg, danach an den Everest von Norden. Wie oft, hängt vom Jahrzehnt ab, in der Kulturrevolution gar nicht.</summary>
@@ -117,7 +152,7 @@ public sealed partial class Expeditionsthema
         var frei = wen.Where(w => K.Fahrten.Frei(w, ab.AddDays(-5), ab.AddDays(tage + 5))).ToArray(); if (frei.Length < 3) return; int kennt = frei.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First(); var team = new List<int> { kennt }; bool spieler = false; foreach (int w in frei) { if (team.Count >= leute) break; if (w == kennt || K.Beziehungen.Babypause(w) is not null || K.Beziehungen.WasSagtDieFamilie(w, "", ab, ab.AddDays(tage)) == Familienantwort.Streit) continue; if (w == K.Spieler && SelbstDran(w) && !StaatPlant(w)) { spieler = true; continue; } team.Add(w); } if (kennt == K.Spieler || team.Count < 3) return;
         double kann = team.Select(Kann).Order().ElementAt(team.Count / 2), hoehe = team.Min(w => K.Leute.Koennen(w, Faehigkeit.Hoehe)); (double Wert, Bergblick? Berg, string Route) best = (0, null, ""); foreach (var b in P.Berge) { if (b.Abenteuer || (wo is not null ? !wo.Contains(b.Info.Gebiet) : !b.Info.Laender.Contains(land!) || b.Expedition) || !K.Fern.HatBlatt(b.Id) || b.Hoehe >= 6000 && hoehe < P.HoeheBraucht(b.Hoehe) - 1) continue; foreach (var r in K.Fern.Routen(b.Id)) if (r.Bekannt && !r.InDerWand && Math.Max(r.Fels, r.Eis) is var s && s <= kann && (b.Wert + 1) * (1 + s) * (.5 + Fest("besuch", b.Nr, ab)) is var x && x > best.Wert) best = (x, b, r.Id); }
         if (best.Berg is not { } ziel) return; var los = ab.AddDays(-K.Zeit.Reise(kennt, ziel.Id, ab).TageHin); if (los <= K.Heute || K.Fahrten.Plane(new Fahrtplan(Kennung, ziel.Expedition ? Fahrtart.Expedition : Fahrtart.Tour, ziel.Id, best.Route, kennt, team, los, tage)).Fahrt is not { } f) return;
-        var e = _exp[f.Nr] = new Expedition { Nr = f.Nr, Plan = new Aufstellung(Expeditionsart.Selbststaendig, leute, 3, 0, new int[4], 0) }; e.Marken["frei"] = e.Marken["besuch"] = 1; Trage(f, e.Plan, null); foreach (int w in team) { e.Abgemacht[w] = new Absprache(Beitragsart.Eingeladen); K.Geld.SetzeBeitrag(f.Nr, w, Beitragsart.Eingeladen); } for (int i = 1; i < team.Count; i++) if (!K.Beziehungen.Kennt(kennt, team[i])) K.Beziehungen.LerntKennen(kennt, team[i], Kennenlernort.Verein); if (spieler && K.SpielerLebt && f.Leute.Count < leute) LadeEin(f.Nr, K.Spieler); else if (team.Contains(K.Spieler)) Sage(Text("staat_besuch", ("ziel", Berg(ziel.Id)), ("tag", los.Day), ("monat", Monat(los)), ("leute", team.Count)), 0);
+        var e = _exp[f.Nr] = new Expedition { Nr = f.Nr, Plan = new Aufstellung(Expeditionsart.Selbststaendig, leute, 3, 0, new int[4], 0) }; e.Marken["frei"] = e.Marken["besuch"] = 1; Trage(f, e.Plan, null); foreach (int w in team) { e.Abgemacht[w] = new Absprache(Beitragsart.Eingeladen); K.Geld.SetzeBeitrag(f.Nr, w, Beitragsart.Eingeladen); } for (int i = 1; i < team.Count; i++) if (!K.Beziehungen.Kennt(kennt, team[i])) K.Beziehungen.LerntKennen(kennt, team[i], Kennenlernort.Verein); if (spieler && K.SpielerLebt && f.Leute.Count < leute) LadeEin(f.Nr, K.Spieler); else if (team.Contains(K.Spieler)) Sage(Text("staat_besuch", ("ziel", Berg(ziel.Id)), ("tag", los.Day), ("monat", Monat(los)), ("leute", team.Count)), 0); if (team.Any(StaatPlant)) StaatFragt(f);
     }
 
     // ---- Der Pass (P83) ---------------------------------------------------------------------------------------------------------------------------------------------------

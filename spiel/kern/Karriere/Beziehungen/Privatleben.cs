@@ -11,6 +11,8 @@ internal sealed class Zweisam
     public int Schwarm, Treffen, Zuletzt; public double Angespart; public bool NachDemBeruf;
     /// <summary>Wer Nein gesagt hat und wann.</summary>
     public readonly Dictionary<int, int> Nein = new();
+    /// <summary>In welchem Monat es schon gesagt hat, dass es nicht klettern will, je Kind.</summary>
+    public readonly SortedDictionary<int, int> KindGefragt = new();
     // Was der Partner aushält (P257, P307)
     public int Ruhig, Gute; public readonly int[] Letzter = new int[5];
     /// <summary>Touren der letzten zwei Jahre: Tag, wie gefährlich sie klangen, wie schwer sie waren.</summary>
@@ -39,7 +41,7 @@ internal sealed class Zweisam
     {
         ["n"] = new JsonArray((int)Offen, OffenGefragt ? 1 : 0, Schwarm, Treffen, Zuletzt, NachDemBeruf ? 1 : 0, Ruhig, Gute, AlleinSeit, Gewarnt ? 1 : 0, Entschuldigt ? 1 : 0, ZuhauseBis, WillSeit, Hingehalten, NeinZusammen, NeinUmzug, ReiseBis, WohntSeit, Kaufwunsch, Kinderwunsch ? 1 : 0, PartnerWill ? 1 : 0,
             Angesprochen ? 1 : 0, VaterZuhause ? 1 : 0, Heimlich, UrlaubBis, UrlaubTage, UrlaubKinder ? 1 : 0, TerminBis, NeinHeirat, Durchhalten, Lohn, Fehlte, UrlaubAb, Geht ? 1 : 0, Geredet ? 1 : 0, Verschoben ? 1 : 0, PolizeiWar ? 1 : 0), ["grund"] = Grund, ["nur"] = Liste(Nur.SelectMany(x => new[] { x.Key, x.Value })),
-        ["unklar"] = new JsonArray(Unklar.SelectMany(x => new JsonNode?[] { x.Tag, x.Stufe, x.Luege, x.Ziel }).ToArray()), ["frei"] = Angespart, ["letzter"] = Liste(Letzter), ["geld"] = Liste(Geld), ["nein"] = Liste(Nein.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value })), ["touren"] = Liste(Touren.SelectMany(t => new[] { t.Tag, t.Stufe, t.Schwere })),
+        ["unklar"] = new JsonArray(Unklar.SelectMany(x => new JsonNode?[] { x.Tag, x.Stufe, x.Luege, x.Ziel }).ToArray()), ["frei"] = Angespart, ["letzter"] = Liste(Letzter), ["geld"] = Liste(Geld), ["kind"] = Liste(KindGefragt.SelectMany(x => new[] { x.Key, x.Value })), ["nein"] = Liste(Nein.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value })), ["touren"] = Liste(Touren.SelectMany(t => new[] { t.Tag, t.Stufe, t.Schwere })),
         ["gesagt"] = Liste(Gesagt.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value.Stufe, (int)x.Value.Was })), ["weg"] = new JsonArray(WegAerger.SelectMany(x => new JsonNode?[] { x.Tag, x.Minus }).ToArray()), ["bezahlt"] = Liste(Bezahlt.SelectMany(x => new[] { x.Key, x.Value })), ["reisen"] = new JsonArray(Reisen.SelectMany(x => new JsonNode?[] { x.Tag, x.Plus }).ToArray()),
     };
     private static JsonArray Liste(IEnumerable<int> l) => new(l.Select(x => (JsonNode?)x).ToArray());
@@ -49,6 +51,7 @@ internal sealed class Zweisam
         var z = new Zweisam { Offen = (Offen)a[0], OffenGefragt = B(1), Schwarm = a[2], Treffen = a[3], Zuletzt = a[4], NachDemBeruf = B(5), Ruhig = a[6], Gute = a[7], AlleinSeit = a[8], Gewarnt = B(9), Entschuldigt = B(10), ZuhauseBis = a[11], WillSeit = a[12], Hingehalten = a[13], NeinZusammen = a[14], NeinUmzug = a[15],
             ReiseBis = a[16], WohntSeit = a[17], Kaufwunsch = a[18], Kinderwunsch = B(19), PartnerWill = B(20), Angesprochen = B(21), VaterZuhause = B(22), Heimlich = a[23], UrlaubBis = a[24], UrlaubTage = a[25], UrlaubKinder = B(26), Angespart = j["frei"]!.GetValue<double>() };
         L("letzter").CopyTo(z.Letzter, 0); L("geld").CopyTo(z.Geld, 0);
+        if (j["kind"] is not null) foreach (var x in L("kind").Chunk(2)) z.KindGefragt[x[0]] = x[1];
         foreach (var x in L("nein").Chunk(2)) z.Nein[x[0]] = x[1]; foreach (var x in L("touren").Chunk(3)) z.Touren.Add((x[0], x[1], x[2])); foreach (var x in L("gesagt").Chunk(3)) z.Gesagt[x[0]] = (x[1], (Gesagt)x[2]);
         foreach (var x in j["weg"]!.AsArray().Chunk(2)) z.WegAerger.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>())); foreach (var x in j["reisen"]!.AsArray().Chunk(2)) z.Reisen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>()));
         foreach (var x in j["unklar"]!.AsArray().Chunk(4)) z.Unklar.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<string>()));
@@ -75,6 +78,7 @@ public sealed partial class Beziehungsthema
         K.Kalender.Biete("familie", t => ZeitZusammen(t.Wer, t.Anteil));
         K.Kalender.Biete("freunde", t => { ZeitZusammen(t.Wer, t.Anteil); TrifftFreund(t.Wer, t.Anteil); });
         K.Kalender.Biete("treffen", t => Trifft(t.Angabe, t.Anteil));
+        BeiWahl("kind_will_nicht", (f, w, _) => { if (w == "kind_zwingen" && K.Leute.KindMitnehmen(K.Spieler, (int)f.Zahl, true)) Schreibe(0, TextRef.Von("karriere_beziehungen.kind_gezwungen")); });
         K.Kalender.Biete("kind", t => MitDemKind(t.Angabe, t.Anteil));
         Frage("offen", (f, w) => { Z.Offen = (Offen)w; });
         Frage("wiedersehen", (f, w) => { if (w == 0 && Lebt(f.Von)) Beginne(f.Von); });
@@ -484,7 +488,13 @@ public sealed partial class Beziehungsthema
     {
         if (anteil < .999) return;
         var alle = angabe.Split(',').Where(t => int.TryParse(t, out _)).Select(t => int.Parse(t, System.Globalization.CultureInfo.InvariantCulture)).ToArray();
-        foreach (int nr in alle.Take(K.Leute.KinderJeErwachsenem(K.Spieler, alle))) if (K.Leute.Kind(K.Spieler, nr) is { } kind && K.Leute.KindMitnehmen(K.Spieler, nr)) Schreibe(0, TextRef.Von(kind.HatSpass ? "karriere_beziehungen.kind_spass" : "karriere_beziehungen.kind_naja"));
+        foreach (int nr in alle.Take(K.Leute.KinderJeErwachsenem(K.Spieler, alle))) if (K.Leute.Kind(K.Spieler, nr) is { } kind) if (!kind.Will && (kind.Stufen > 0 || kind.Alter >= kind.NaechsteStufeAb)) KindWillNicht(nr, kind); else if (K.Leute.KindMitnehmen(K.Spieler, nr)) Schreibe(0, TextRef.Von(kind.HatSpass ? "karriere_beziehungen.kind_spass" : "karriere_beziehungen.kind_naja"));
+    }
+    /// <summary>Das Kind sagt, wenn es nicht will (P200). Der Spieler lässt es oder nimmt es trotzdem mit. Gefragt wird höchstens einmal im Monat, so lange hat es dieselbe Laune.</summary>
+    private void KindWillNicht(int nr, Kindauskunft kind)
+    {
+        int monat = K.Heute.Year * 12 + K.Heute.Month; if (Z.KindGefragt.GetValueOrDefault(nr) == monat) return; Z.KindGefragt[nr] = monat;
+        FrageMit("kind_will_nicht", kind.Name.Length > 0 ? TextRef.Von("karriere_beziehungen.frage_kind_will_nicht", ("name", kind.Name)) : TextRef.Von("karriere_beziehungen.frage_kind_will_nicht_ohne", ("tochter", kind.Tochter ? 1 : 0)), new[] { "kind_lassen", "kind_zwingen" }, "kind_lassen", "kind_lassen", 1, 0, nr);
     }
     private void TrifftFreund(int wer, double anteil)
     {
@@ -511,7 +521,7 @@ public sealed partial class Beziehungsthema
         return true;
     }
 
-    private static readonly HashSet<string> Bergkosten = new(StringComparer.Ordinal) { nameof(Zahlgrund.Reise), nameof(Zahlgrund.Ausruestung), nameof(Zahlgrund.Genehmigung), nameof(Zahlgrund.Traeger) };
+    private static readonly HashSet<string> Bergkosten = new(StringComparer.Ordinal) { nameof(Zahlgrund.Reise), nameof(Zahlgrund.Nachschub), nameof(Zahlgrund.Ausruestung), nameof(Zahlgrund.Genehmigung), nameof(Zahlgrund.Traeger) };
     /// <summary>Am Monatsende sieht der Partner auf dem gemeinsamen Konto, was in den Berg gegangen ist. ANNAHME: Dieselbe Stufe ärgert ihn höchstens einmal in zwölf Monaten, wie bei der Gefahr.</summary>
     private bool GemeinsamesGeld()
     {

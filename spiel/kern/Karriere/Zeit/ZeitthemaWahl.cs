@@ -229,6 +229,8 @@ public sealed partial class Zeitthema
 
     public bool WaehltGerade => _waehlt;
     private sealed class Ende(Action tun) : IDisposable { public void Dispose() => tun(); }
+    public bool? NachschubImEntwurf(string ziel) => _entwurf is { } e && e.Ziel == ziel ? e.Nachschub : null;
+    public int Kleinflugzeug(int jahr) => Z.Reisen.Bergflug.Preis(false, jahr);
     public IDisposable? Entwirf(Reiseentwurf entwurf) { var alt = _entwurf; _entwurf = entwurf; return new Ende(() => _entwurf = alt); }
 
     public void WaehleReise(Fahrt f, Reisewahl wahl)

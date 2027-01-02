@@ -16,7 +16,8 @@ public sealed partial class Expeditionsthema
     private void VerbindeGenehmigungen()
     {
         Faellig("expeditionen/entscheid", _ => Entscheide()); Faellig("expeditionen/darf", v => DarfErLos((int)v.Zahl));
-        Auf<FahrtGeplant>(m => { if (m.Fahrt.Von is "planung" or "expeditionen") MerkeDarf(m.Fahrt); }); Auf<FahrtVerschoben>(m => { MerkeDarf(m.Fahrt); Umbuchen(m.Fahrt, m.Alt); }); Auf<LeiterWechsel>(m => NeuerLeiter(m.Fahrt)); Auf<KommtDazu>(m => { if (!DarfLos(m.Fahrt.Nr)) MerkeDarf(m.Fahrt); });
+        Auf<FahrtGeplant>(m => { if (m.Fahrt.Von is "planung" or "expeditionen") MerkeDarf(m.Fahrt); }); K.Fragen.BeiAntwort("expeditionen/umbuchen", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f || !_antrag.TryGetValue(f.Nr, out var a)) return; if (wahl == 0) { Umbuchen(f, DateOnly.ParseExact(q.Angabe, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture), true); return; } _antrag.Remove(f.Nr); ZahltGebuehr(f, a.Preis); Beantrage(f.Nr); });
+        Auf<FahrtVerschoben>(m => { MerkeDarf(m.Fahrt); Umbuchen(m.Fahrt, m.Alt); }); Auf<LeiterWechsel>(m => NeuerLeiter(m.Fahrt)); Auf<KommtDazu>(m => { if (!DarfLos(m.Fahrt.Nr)) MerkeDarf(m.Fahrt); });
         Auf<ReisetageAnders>(m => { if (_antrag.TryGetValue(m.Fahrt.Nr, out var a)) a.Bis = m.Fahrt.Rueckkehr.DayNumber; });
         Auf<FahrtGeplatzt>(m => GebuehrWeg(m.Fahrt));
         // Wer leer ausgeht, hat dieselben Wege wie der Spieler (P288, REDWM 16)
@@ -197,11 +198,13 @@ public sealed partial class Expeditionsthema
     /// <summary>
     /// Umbuchen (P247): Für die Hälfte der Gebühr gilt sie ein Jahr später, einmal, wenn der Platz dann frei ist und das Land noch welche gibt. Sonst muss er neu beantragen und voll zahlen.
     /// </summary>
-    private void Umbuchen(Fahrt f, DateOnly alt)
+    private void Umbuchen(Fahrt f, DateOnly alt, bool gefragt = false)
     {
         if (!_antrag.TryGetValue(f.Nr, out var a)) { if (f.Stand == Fahrtstand.Geplant && !DarfLos(f.Nr) && f.Von is "planung" or "expeditionen") Beantrage(f.Nr); return; } var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Unnoetig) { _antrag.Remove(f.Nr); return; }
         void Neu() { (a.Von, a.Bis, a.Saison, a.Platz, a.Ende) = (f.Abreise.DayNumber, f.Rueckkehr.DayNumber, R.Saison(f.Abreise), r.Platz, Ende(f, r)); }
         if (!a.Erteilt) { Neu(); return; } var (geht, kosten) = Umbuchbar(f, a, f.Abreise, f.Rueckkehr); if (geht && kosten == 0) { Neu(); return; }
+        // Der Spieler wählt selbst, ob er zahlt oder sie verfallen lässt (P247). Ohne Antwort gilt sie weiter
+        if (geht && !gefragt && SelbstDran(f.Leiter)) { var bis = K.Heute.AddDays(14); K.Fragen.Stelle("expeditionen/umbuchen", Text("frage_umbuchen", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", kosten), ("ganz", a.Preis)), new[] { Text("umbuchen_ja", ("m", kosten)), Text("umbuchen_nein") }, 0, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1), 0, f.Nr, alt.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)); return; }
         if (geht) { a.Umgebucht = true; Neu(); ZahltGebuehr(f, kosten); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("umgebucht", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", kosten)), 0); return; }
         _antrag.Remove(f.Nr); ZahltGebuehr(f, a.Preis); Beantrage(f.Nr);
     }

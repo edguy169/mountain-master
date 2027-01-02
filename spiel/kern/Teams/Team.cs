@@ -57,8 +57,8 @@ public sealed class Team
     }
 }
 
-/// <summary>Vorbei: Die vordere Gruppe lässt ihn an der Engstelle vorbei, er kann auch dahinter bleiben. Vorlassen: Hinter ihm kommen Schnellere, er kann sie durchlassen. Bei beiden heißt <c>Seil</c>, was ohne ihn geschähe.</summary>
-public enum Teamfragenart : byte { Zusammen, Helfen, Vorbei, Vorlassen }
+/// <summary>Vorbei: Die vordere Gruppe lässt ihn an der Engstelle vorbei, er kann auch dahinter bleiben. Vorlassen: Hinter ihm kommen Schnellere, er kann sie durchlassen. Bei beiden heißt <c>Seil</c>, was ohne ihn geschähe. Steine: Er hat Steine losgetreten, und sie haben jemanden getroffen. Gibt er es zu? Auch hier heißt <c>Seil</c>, was seine Figur von sich aus täte (P130, P297).</summary>
+public enum Teamfragenart : byte { Zusammen, Helfen, Vorbei, Vorlassen, Steine }
 /// <summary>Die anderen wollen etwas vom Kletterer des Spielers, und der entscheidet selbst: mit ihnen weitergehen (P285) oder jemandem helfen, der in Not ist (P116).</summary>
 /// <param name="Seil">Zusammen gehen heißt hier an einem Seil, sonst nur in Rufweite.</param>
 /// <param name="Opfer">Wer Hilfe braucht, 0 wenn es nicht darum geht.</param>

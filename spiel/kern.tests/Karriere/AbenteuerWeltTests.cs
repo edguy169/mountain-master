@@ -62,7 +62,7 @@ public static class AbenteuerWeltTests
     [Pruefung]
     public static void Mitten_unterwegs_geladen_geht_es_gleich_weiter()
     {
-        var k = Weltprobe.Neu(80, 8); k.BisZu(T(1963, 7, 1)); var l = Starke(k, 2); foreach (int w in l) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, Berufe.Reich, 100000); string ziel = Id(k, "tenere"), warum = ""; Fahrt? f = null; k.Verteiler.Hoere<FahrtGeplatzt>("probe", m => { if (m.Fahrt == f) warum = k.Heute + " " + m.Grund; }); k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Abenteuer, ziel, "", l[1], new[] { l[1] }, T(1963, 10, 30), 35)).Fahrt); Ist.Wahr(f is not null, "geplant"); k.BisZu(T(1963, 11, 9)); Ist.Gleich(Fahrtstand.AmBerg, f!.Stand, "unterwegs, " + warum);
+        var k = Weltprobe.Neu(80, 8); k.BisZu(T(1963, 10, 1)); var l = Starke(k, 2); foreach (int w in l) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, Berufe.Reich, 100000); string ziel = Id(k, "tenere"), warum = ""; Fahrt? f = null; k.Verteiler.Hoere<FahrtGeplatzt>("probe", m => { if (m.Fahrt == f) warum = k.Heute + " " + m.Grund; }); k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Abenteuer, ziel, "", l[1], new[] { l[1] }, T(1963, 10, 30), 35)).Fahrt); Ist.Wahr(f is not null, "geplant"); k.BisZu(T(1963, 11, 9)); Ist.Gleich(Fahrtstand.AmBerg, f!.Stand, "unterwegs, " + warum);
         int vorher = k.Kern.Abenteuerbuch.Von(ziel).Begangen; var neu = Weltprobe.NachDemLaden(k); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(neu), "derselbe Stand"); foreach (var x in new[] { k, neu }) x.BisZu(T(1964, 1, 15)); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(neu), "gleich weiter"); Console.WriteLine($"  {k.Ruhm.TourenVon(l[1]).Last().Ausgang}, {vorher} auf {k.Kern.Abenteuerbuch.Von(ziel).Begangen}"); Ist.Wahr(k.Ruhm.TourenVon(l[1]).Any(t => t.Ziel == ziel), "es steht im Tourenbuch");
     }
 
@@ -72,7 +72,7 @@ public static class AbenteuerWeltTests
     {
         var k = Weltprobe.Neu(120, 8, mitSpieler: true); k.BisZu(T(1963, 2, 1)); int l = 0, oben = 0; var wer = Starke(k, 8); var orte = new List<string>(); foreach (int w in wer) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, Berufe.Reich, 200000);
         foreach (var a in k.Kern.Abenteuerregeln.Alle.Where(a => a.Erste is null || a.Erste.Value.Item1 <= 1963).Take(4)) { int er = wer[l++], mit = wer[l++ % 8]; Fahrt? f = null; var los = T(a.LosMonat > 4 ? 1963 : 1964, a.LosMonat, a.LosTag); int tage = k.Kern.Abenteuerplan(a.Ziel, los.Year, 2).Tage; k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Abenteuer, a.Ziel, "", er, new[] { er, mit }, los, tage)).Fahrt); if (f is not null) orte.Add(a.Ziel); }
-        foreach (int w in wer) Expeditionen.Expeditionsprobe.Freunde(k, k.Spieler, w, 30, 30); while (k.Heute < T(1964, 6, 1) && k.SpielerLebt) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
+        foreach (int w in wer) Expeditionen.Expeditionsprobe.Freunde(k, k.Spieler, w, 30, 30); while (k.Heute < T(1964, 9, 1) && k.SpielerLebt) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
         foreach (string z in orte) { var touren = k.Ruhm.TourenVon(wer[orte.IndexOf(z) * 2]).Where(t => t.Ziel == z).ToArray(); var news = k.Ruhm.NewsUeber(z); oben += touren.Count(t => t.Oben.Count > 0); foreach (var n in news) { string satz = k.Kern.Texte.Hole(n.Text); Console.WriteLine("  " + satz); Ist.Wahr(!satz.Contains('{') && !satz.Contains("karriere_", StringComparison.Ordinal), satz); } if (touren.Any(t => t.Oben.Count > 0)) Ist.Wahr(news.Count > 0, z + " steht in der Zeitung"); }
         Ist.Wahr(orte.Count >= 2 && oben > 0, $"{orte.Count} geplant, {oben} geschafft");
     }
@@ -84,6 +84,20 @@ public static class AbenteuerWeltTests
         var k = Weltprobe.Neu(80, 8, mitSpieler: true); k.BisZu(T(1963, 2, 1)); int er = Starke(k, 1)[0]; var l = new[] { k.Spieler, er }; foreach (int w in l) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, Berufe.Reich, 100000); if (k.Fahrten.Naechste(k.Spieler) is { } alt) k.Fahrten.SageAb(alt, Platzgrund.Abgesagt);
         var f = k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, "OBJ_ALPS_BERNESE_ALPS_EIGER", "", er, l, T(1963, 8, 1), 5)).Fahrt!; Ist.Wahr(f is not null, "geplant"); var vorher = l.Select(w => k.Geld.Konto(w)).ToArray(); k.Verteiler.Schritt(() => k.Geld.ZahlenZelt(f!));
         Ist.Folge(new[] { 125, 125 }, l.Select((w, i) => vorher[i] - k.Geld.Konto(w)).ToArray(), "jeder 125 M"); Ist.Gleich(125, k.Geld.Zeltpreis, "steht auch beim Packen");
+    }
+
+    /// <summary>Nachschub kostet je Ort einen Flug, steht in der Kasse, und andere lassen ihn weg, wenn sie ihn sich nicht leisten können (NACHSCHUB).</summary>
+    [Pruefung]
+    public static void Nachschub_kostet_und_wer_es_nicht_hat_laesst_ihn_weg()
+    {
+        var k = Weltprobe.Neu(80, 8); k.BisZu(T(1963, 7, 1)); string eis = Id(k, "antarktis_quer"), wald = Id(k, "amazonas_fuss"); int Flug(string z, int jahr) => k.Geld.Kosten(0, z, Fahrtart.Abenteuer, 2, T(jahr, 10, 1), 100).Posten.Where(p => p.Was == Zahlgrund.Nachschub).Sum(p => p.Betrag);
+        Ist.Gleich(1000, Flug(eis, 1963), "zwei Orte, zwei Flüge"); Ist.Gleich(600, Flug(eis, 2020), "2020 kostet der Flug 300 M"); Ist.Gleich(0, Flug(wald, 1963), "im Dschungel fliegt niemand, dort kauft man ein"); Ist.Gleich(0, Flug(Id(k, "alaska_yukon"), 1963), "wer dadurch nicht früher ankommt, bestellt nichts");
+        foreach (bool reich in new[] { true, false })
+        {
+            var l = Starke(k, 2); foreach (int w in l) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, reich ? Berufe.Reich : Berufe.Hilfsarbeit, 200000); var los = T(reich ? 1963 : 1964, 11, 1); var ab = los.AddDays(-k.Zeit.Reise(l[0], eis, los).TageHin); int tage = k.Kern.Abenteuerplan(eis, los.Year, 2).Tage; Fahrt? f = null; k.Verteiler.Schritt(() => f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Abenteuer, eis, "", l[0], l, ab, tage)).Fahrt); Ist.Wahr(f is { OhneNachschub: false }, "bestellt wird, was Tage spart"); k.BisZu(k.Geld.Zahltag(f!).AddDays(-1)); if (f!.Stand != Fahrtstand.Geplant) throw new PruefungFehlt("geplatzt"); Ist.Wahr(!k.Geld.IstBezahlt(f.Nr), "noch nicht bezahlt " + k.Heute + " " + k.Geld.Zahltag(f));
+            if (!reich) { var teil = k.Geld.GeldFuer(f.Nr)!.Teile; foreach (int w in l) { int weg = k.Zeit.Reise(w, eis, f.Abreise).Kosten + k.Geld.LohnFuer(f.Nr, w); Innen.Rufe(k.Geld, "Buche", w, teil[w] + weg - 100 - k.Geld.Konto(w), "Sonstiges"); } }
+            k.Weiter(1); Console.WriteLine($"  reich {reich}: {f.Stand}, {f.Leute.Count} Leute, bezahlt {k.Geld.IstBezahlt(f.Nr)}, Flüge {k.Geld.BezahlteFluege(f.Nr)}, {f.BergBis.DayNumber - f.BergAb.DayNumber + 1} statt {tage} Tage"); Ist.Gleich(!reich, f.OhneNachschub, "nur wem das Geld fehlt, der lässt ihn weg"); Ist.Gleich(reich ? 2 : 0, k.Geld.BezahlteFluege(f.Nr) ?? -1, "bezahlte Flüge"); Ist.Gleich(2, f.Leute.Count, "beide fahren trotzdem");
+        }
     }
 
     /// <summary>Nur zum Nachsehen: Wer geht in dreißig Jahren von selbst?</summary>

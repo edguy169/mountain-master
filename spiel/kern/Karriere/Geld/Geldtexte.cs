@@ -17,7 +17,7 @@ public static class Geldtexte
         "karriere_geld.buchung_verkauf", "karriere_geld.buchung_sonstiges", "karriere_geld.buchung_presse", "karriere_geld.buchung_werbung", "karriere_geld.buchung_kredit",
         "karriere_geld.buchung_familie", "karriere_geld.buchung_zurueck", "karriere_geld.buchung_erbe", "karriere_geld.buchung_reise", "karriere_geld.buchung_ausruestung", "karriere_geld.buchung_genehmigung",
         "karriere_geld.buchung_traeger", "karriere_geld.buchung_essen", "karriere_geld.buchung_wohnen", "karriere_geld.buchung_rettung", "karriere_geld.buchung_umzug",
-        "karriere_geld.buchung_lernen", "karriere_geld.buchung_fahrzeug", "karriere_geld.buchung_kreditrate", "karriere_geld.buchung_versicherung", "karriere_geld.buchung_wetter", "karriere_geld.wohnung_camping",
+        "karriere_geld.buchung_lernen", "karriere_geld.buchung_fahrzeug", "karriere_geld.buchung_kreditrate", "karriere_geld.buchung_versicherung", "karriere_geld.buchung_wetter", "karriere_geld.buchung_nachschub", "karriere_geld.wohnung_camping",
         "karriere_geld.wohnung_klein", "karriere_geld.wohnung_gross", "karriere_geld.wohnung_haus", "karriere_geld.lebensart_sparsam", "karriere_geld.lebensart_normal",
         "karriere_geld.lebensart_gut", "karriere_geld.fahrzeug_keins", "karriere_geld.fahrzeug_motorrad", "karriere_geld.fahrzeug_kleinesauto", "karriere_geld.fahrzeug_grossesauto",
         "karriere_geld.versicherung_zugefaehrlich", "karriere_geld.versicherung_ohneseil", "karriere_geld.versicherung_kriegsgebiet", "karriere_geld.versicherung_niemandkommt",

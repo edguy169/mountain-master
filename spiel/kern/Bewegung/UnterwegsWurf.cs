@@ -197,6 +197,8 @@ public sealed partial class Unterwegs
                     break;
                 default: { var t = Treffer.WechteVonOben(_g.Steil[f], was == G_.WechteGross); folge = Treffer.Wirf(t.Tot, t.Schwer, t.Leicht, a.Wurf); break; }
             }
+            // Ein Stein oder Eisbrocken, der trifft, kann auch den Helm kaputt machen
+            if (folge != Unfallfolge.Heil && ursache != Unfallursache.Blitz && a.Leute[i].Ausstattung[Teil.Helm] is { } helm && a.Wurf.Random() < _r.Sichern.SeilLeidet) Abnutzung.Leidet(helm);
             a.Neu(i, new Unfall(ursache, folge, 0, false, nach, stufe, Von: von));
             // Ohne Seil wirft einen ein schwerer Treffer immer aus der Wand, ein leichter in der Hälfte der Fälle
             if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) { bool ab = Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach); a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.Getroffen, Halt = ab ? Sturzhalt.OhneSeil : Sturzhalt.Gehalten }; }
@@ -322,6 +324,9 @@ public sealed partial class Unterwegs
             a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = grund, Halt = halt };
             if (ab && k.Mit) for (int j = 0; j < leute.Count; j++) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, Math.Max(100, lauf.UeberBoden), false, nach, Grund: Sturzgrund.Mitgerissen, Halt: halt));
             if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Seil) is { } seil && wurf.Random() < _r.Sichern.SeilLeidet) seil.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)seil.Zustand + 1);
+            // Ausrüstung geht vor allem durch Stürze und Schläge kaputt (§28, FIX-15 D): der Helm des Gestürzten, und die Sicherung, die ihn gehalten hat. ANNAHME: mit derselben Chance wie beim Seil, mit eigenem Würfel
+            if (leute[i].Ausstattung[Teil.Helm] is { } helm && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 6) < _r.Sichern.SeilLeidet) Abnutzung.Leidet(helm);
+            if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Felssicherung) is { } haken && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 8) < _r.Sichern.SeilLeidet) Abnutzung.Leidet(haken);
         }
         if (scheitert.Count == 0) foreach (var x in freigelegt) Fixseile.GrabeAus(x, tag, uhr + t);
         foreach (var (i, _, _) in scheitert) if (!wie.AmFixseil) Verliert(a, i, plan.Leute[i].Punkte.Feld);

@@ -24,7 +24,7 @@ public sealed partial class Gemeinschaft
     private bool FragtIhn(Berggruppe g) => Spieler?.Tour is { } t && t.Spielweise != Spielweise.Ueberspringen && t.Gruppen.Contains(g) && g.Lebende.Any(l => l.Spieler && l.Koerper.EntscheidetMit);
     public void Antworte(bool ja)
     {
-        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
+        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0); if (f.Art == Teamfragenart.Steine) { Steingesagt?.Invoke(f, ja); return; }
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
         if (f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen) { var (hinten, vorn) = f.Art == Teamfragenart.Vorbei ? (f.Gruppe, f.Ihre) : (f.Ihre, f.Gruppe); _eng[Engpaar(hinten, vorn, f.Da)] = ja; return; }
         if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter").Mit(Andere(f.Andere, f.Ihre)).Mit(("grund", "wir_wollen_nicht")); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter").Mit(Andere(t, f.Gruppe)).Mit(("grund", "andere_wollen_nicht")); } return; }
@@ -36,10 +36,14 @@ public sealed partial class Gemeinschaft
     /// <summary>Der Spieler überspringt, und eine Frage steht noch offen: Sein Kletterer wägt ab wie jeder andere Leiter.</summary>
     public void AntworteSelbst()
     {
-        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); var t = Spieler!; if (f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen) { Antworte(f.Seil); return; } if (f.Art == Teamfragenart.Zusammen) { Antworte(f.Gruppe.Stand == Gruppenstand.Unterwegs && f.Ihre.Stand == Gruppenstand.Unterwegs && WollenZusammen(t, f.Gruppe, f.Andere, f.Ihre) is { Ja: true }); return; }
+        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); var t = Spieler!; if (f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen or Teamfragenart.Steine) { Antworte(f.Seil); return; } if (f.Art == Teamfragenart.Zusammen) { Antworte(f.Gruppe.Stand == Gruppenstand.Unterwegs && f.Ihre.Stand == Gruppenstand.Unterwegs && WollenZusammen(t, f.Gruppe, f.Andere, f.Ihre) is { Ja: true }); return; }
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs || f.Ihre.Not is null || f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da) is null) { Antworte(false); return; }
         _fragen.RemoveAt(0); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
     }
+    /// <summary>Was geschieht, wenn er es zugibt oder sich herausredet.</summary>
+    internal Action<Teamfrage, bool>? Steingesagt;
+    /// <summary>Der Spieler hat Steine losgetreten. Er sagt selbst, ob er es zugibt. Falsch, wenn er nicht gefragt wird.</summary>
+    internal bool FragtNachSteinen(Berggruppe seine, Bergtour tour, Berggruppe getroffene, int wen, bool gaebeZu) { if (Steingesagt is null || !FragtIhn(seine) || Teams.Find(t => ReferenceEquals(t.Tour, tour)) is not { } team) return false; _fragen.Add(new(Teamfragenart.Steine, seine, team, getroffene, gaebeZu, wen, getroffene.Jetzt)); return true; }
     /// <summary>Etwas ist gerechnet, für die Anzeige und die Prüfungen.</summary>
     public Action<Team, Berggruppe>? NachSchritt { get; set; }
     internal Func<Berggruppe, (Weg Weg, int Stelle)?>? Umweg; internal Func<bool, int>? Namenloser; internal Func<Firmenteam, IExpeditionsberg?>? Firmenberg; internal Action<Team>? Fort;

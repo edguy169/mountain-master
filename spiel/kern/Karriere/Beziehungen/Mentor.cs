@@ -235,7 +235,7 @@ public sealed partial class Beziehungsthema
         if (K.Fahrten.Finde(fahrtNr) is not { } f || !PasstAufDenPlatz(mentor, schueler, f)) return false;
         if (IstSpieler(f.Leiter) && !IstSpieler(mentor))
         {
-            Stelle2("fuersprache", TextRef.Von("karriere_beziehungen.frage_fuersprache", ("wer", Name(mentor)), ("schueler", Name(schueler))), new[] { "nimmt_ihn", "nimmt_ihn_nicht" }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler);
+            Fragt("fuersprache", TextRef.Von("karriere_beziehungen.frage_fuersprache", ("wer", Name(mentor)), ("schueler", Name(schueler))), new[] { TextRef.Von("karriere_beziehungen.antwort_nimmt_ihn", ("schueler", Name(schueler))), TextRef.Von("karriere_beziehungen.antwort_nimmt_ihn_nicht", ("wer", Name(mentor))) }, 0, 1, Frist(f.Abreise, 14), mentor, f.Nr, schueler.ToString(System.Globalization.CultureInfo.InvariantCulture), Anhaltegrund.Einladung);
             return f.Leute.Contains(schueler);
         }
         if (mentor != f.Leiter && Vertrauen(f.Leiter, mentor) < ((Wesen(f.Leiter) & Entscheiden.Wesen.Kontrollierend) != 0 ? D.Fuersprache.Kontrollierend : D.Fuersprache.Vertraut)) return false;

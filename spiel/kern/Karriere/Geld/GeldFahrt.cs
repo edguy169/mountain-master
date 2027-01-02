@@ -43,6 +43,21 @@ public sealed partial class Geldthema
         foreach (int w in f.Leute) if (w != f.Leiter && _geld.Finde(w) is not null && K.Bestand.Lebt(w) && Beruf(w) == Berufe.Kamera) Bekomme(w, tage * amTag, Einnahme.Film);
     }
 
+    public int Flugpreis => Flug(K.Heute.Year);
+    private int Flug(int jahr) => (int)K.Zeit.Kleinflugzeug(jahr);
+    public int EssenAmTag => R.D.GetProperty("fahrt").GetProperty("essen_je_tag").GetInt32();
+    public int? BezahlteFluege(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) ? k.Fluege : null;
+    /// <summary>Lassen sie Nachschub einfliegen? Beim Planen zählt der Entwurf, danach die Fahrt, und sonst, ob es Tage spart.</summary>
+    private bool OhneNachschub(string ziel, DateOnly abreise, int leute) => K.Zeit.NachschubImEntwurf(ziel) is { } e ? !e : Abenteuerfahrt(ziel, abreise)?.OhneNachschub ?? !K.Kern.NachschubLohnt(ziel, abreise.Year, leute);
+    private Fahrt? Abenteuerfahrt(string ziel, DateOnly abreise) => K.Fahrten.Alle.FirstOrDefault(f => f.Ziel == ziel && f.Abreise == abreise && f.Stand == Fahrtstand.Geplant);
+    private int NachschubKosten(string ziel, DateOnly abreise, int leute) => !Karriereregeln.IstAbenteuer(ziel) || K.Kern.Nachschubfluege(ziel, abreise.Year) is not (> 0 and var n) || OhneNachschub(ziel, abreise, leute) ? 0 : n * Flug(abreise.Year);
+    public int NachschubVerzichtbar(string ziel, DateOnly abreise, int leute) => K.Zeit.NachschubImEntwurf(ziel) is not null || Abenteuerfahrt(ziel, abreise) is { } f && IstSpieler(f.Leiter) ? 0 : NachschubKosten(ziel, abreise, leute) / Math.Max(1, leute);
+    public void TeileUnterwegs(IReadOnlyList<int> wer, double betrag, Zahlgrund wofuer, Einnahme woher)
+    {
+        if (Math.Abs(betrag) < .5) return; var da = wer.Where(w => K.Bestand.Lebt(w) && _geld.Finde(w) is not null && (K.Fahrten.Laufende(w) is { } f ? !ReiseFrei(f.Nr, w) : !ImKader(w))).ToArray();
+        foreach (int w in da) if (betrag > 0) Muss(w, (int)Math.Ceiling(betrag / da.Length), wofuer); else Bekomme(w, (int)(-betrag / da.Length), woher);
+    }
+
     public int Zeltpreis => (int)Math.Round(R.InStufen("material", K.Heute.Year));
     public void ZahlenZelt(Fahrt f) { int m = Zeltpreis; foreach (int w in f.Leute) if (_geld.Finde(w) is not null && K.Bestand.Lebt(w) && !ReiseFrei(f.Nr, w)) Muss(w, m, Zahlgrund.Ausruestung); }
 
@@ -83,6 +98,8 @@ public sealed partial class Geldthema
         int wetter = art is Fahrtart.Klettergarten or Fahrtart.Abenteuer ? 0 : (int)Math.Round(bergtage * K.Expeditionen.Wetterkosten(plan?.Wetter ?? K.Expeditionen.Wettervorschlag(leiter, leute, plan?.Art ?? Expeditionsart.Alpinstil), jahr)); if (wetter > 0) l.Add(new(Zahlgrund.Wetter, wetter));
         // Auch auf einem Abenteuer schläft jeder im Zelt, das kostet so viel wie ein Schlafplatz im Lager
         if (art == Fahrtart.Abenteuer) l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(leute * R.InStufen("material", jahr))));
+        // Wohin sie auf dem Eis Nachschub bestellen, fliegt einmal ein Kleinflugzeug (NACHSCHUB)
+        if (art == Fahrtart.Abenteuer && NachschubKosten(ziel, abreise, leute) is > 0 and var fluege) l.Add(new(Zahlgrund.Nachschub, fluege));
         // In die Wüste kaufen sie vorher Kamele, und am Ende gibt es die Hälfte zurück (P349)
         if (art == Fahrtart.Abenteuer && Karriereregeln.IstAbenteuer(ziel) && K.Kern.Abenteuerplan(ziel, jahr, leute).Kamele is > 0 and var kamele) l.Add(new(Zahlgrund.Sonstiges, (int)(kamele * K.Kern.Abenteuerregeln.KamelKauf)));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);
@@ -214,6 +231,8 @@ public sealed partial class Geldthema
                 if (braucht > 0 && Aufbringen(w, f.Ziel, f.Art, f.Nr) is var da && da < braucht) { (wer, fehlt) = (w, braucht - da); break; }
             }
             if (wer == 0) break;
+            // Ohne die Flüge reicht es vielleicht doch. Führt der Spieler, entscheidet er das selbst
+            if (f.Art == Fahrtart.Abenteuer && !f.OhneNachschub && !IstSpieler(f.Leiter) && fehlt <= NachschubKosten(f.Ziel, f.Abreise, f.Leute.Count) / f.Leute.Count) { K.Fahrten.StelleNachschub(f, true); continue; }
             Melde(new GeldFehlt(wer, f, fehlt));
             if (IstSpieler(wer) && !letzte && f.Abreise.AddDays(-1) > K.Heute)
             {
@@ -224,7 +243,7 @@ public sealed partial class Geldthema
             K.Fahrten.Heraus(f, wer, Ausfallgrund.KeinGeld);
         }
         if (f.Stand != Fahrtstand.Geplant) return;
-        k.Bezahlt = true;
+        k.Bezahlt = true; if (f.Art == Fahrtart.Abenteuer) k.Fluege = NachschubKosten(f.Ziel, f.Abreise, f.Leute.Count) / Math.Max(1, Flug(f.Abreise.Year));
         var fertig = Teile(f, k);
         foreach (int w in f.Leute) if (!k.Gezahlt.ContainsKey(w)) Zahlt(f, k, w, _geld[w], fertig);
     }
@@ -296,7 +315,7 @@ public sealed partial class Geldthema
     }
 
     /// <summary>Der Teil der Kosten, der bei einer Absage weg ist: Träger, Fracht und Genehmigung (P247).</summary>
-    private static double WegAnteil(Fahrtkosten kosten) => kosten.Summe == 0 ? 0 : kosten.Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)kosten.Summe;
+    private static double WegAnteil(Fahrtkosten kosten) => kosten.Summe == 0 ? 0 : kosten.Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung or Zahlgrund.Nachschub).Sum(p => p.Betrag) / (double)kosten.Summe;
 
     /// <summary>Die schwerste Stelle im Fels und im Eis, so weit man es ohne Karte weiß.</summary>
     private (int Fels, int Eis) Schwerste(string ziel, string route)
@@ -311,7 +330,7 @@ public sealed partial class Geldthema
     }
 
     /// <summary>Was man aus dem Expeditionstopf bezahlen darf (P142). Miete, Auto, Raten und Leben gehören nie dazu.</summary>
-    private static bool AusTopfErlaubt(Zahlgrund z) => z is Zahlgrund.Reise or Zahlgrund.Traeger or Zahlgrund.Genehmigung or Zahlgrund.Essen or Zahlgrund.Ausruestung or Zahlgrund.Versicherung;
+    private static bool AusTopfErlaubt(Zahlgrund z) => z is Zahlgrund.Reise or Zahlgrund.Traeger or Zahlgrund.Genehmigung or Zahlgrund.Nachschub or Zahlgrund.Essen or Zahlgrund.Ausruestung or Zahlgrund.Versicherung;
 
     partial void PlaneGeld(Fahrt f);
     partial void TopfZurueck(Fahrt f, Fahrtkasse k, Platzgrund? geplatzt);

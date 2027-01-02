@@ -122,7 +122,7 @@ public sealed partial class Expeditionsthema
             // Der Verein zahlt alles, auch die Reisen. Reicht es nicht ganz, legen die Teilnehmer den Rest zusammen (P147)
             int kosten = abgemacht.Values.Sum(a => a.Betrag) + K.Geld.Kosten(leiter, ziel, art, team.Count, ab, tage, plan).Summe + team.Append(chef).Distinct().Where(w => g.Art != Geberart.Staat).Sum(w => K.Zeit.Reise(w, ziel, ab).Kosten), da = Math.Min(K.Geld.Geberkasse(g.Kennung), kosten); if (da >= kosten) x.Marken["frei"] = 1; K.Geld.GeberZahlt(g.Kennung, f.Nr, da);
         }
-        Trage(f, x.Plan, abgemacht); if (b.Expedition) Beantrage(f.Nr); if (spieler && fragen && K.SpielerLebt && f.Leute.Count < soll + 1) LadeEin(f.Nr, K.Spieler); else if (!fragen && f.Leute.Contains(K.Spieler)) Sage(Text("staat_schickt", ("ziel", Berg(ziel)), ("monat", Monat(ab)), ("jahr", ab.Year), ("leute", f.Leute.Count)), 0); return f;
+        Trage(f, x.Plan, abgemacht); if (b.Expedition) Beantrage(f.Nr); if (spieler && fragen && K.SpielerLebt && f.Leute.Count < soll + 1) LadeEin(f.Nr, K.Spieler); else if (!fragen && f.Leute.Contains(K.Spieler)) Sage(Text("staat_schickt", ("ziel", Berg(ziel)), ("monat", Monat(ab)), ("jahr", ab.Year), ("leute", f.Leute.Count)), 0); if (!fragen) StaatFragt(f); return f;
     }
 
     /// <summary>Einmal im Jahr eine kleine Expedition für drei bis fünf Leute unter 25, dazu der Beste, den er für den Berg bekommt (P156). Das Ziel richtet sich danach, was die Jungen können.</summary>

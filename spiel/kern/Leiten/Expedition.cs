@@ -30,6 +30,8 @@ public sealed class Gipfelangriff
     public int ObenGewartet { get; internal set; }
     /// <summary>Die Zeiten für morgen, wenn der Spieler leitet (F21, F22): wann losgegangen wird, bis wann umzukehren ist, und was er daran verschoben hat.</summary>
     public double? Los { get; internal set; } public double Umkehr { get; internal set; } public double? Irrt { get; internal set; } public int Versatz { get; internal set; } public int Gefragt { get; internal set; } = -1;
+    /// <summary>Geht der Spieler selbst hinauf: wie weit er sich beim Rückweg irrt, ob er denkt, dass es reicht, und ob er trotzdem weitergeht (K359).</summary>
+    public double? EigenIrrt { get; internal set; } public bool? Reicht { get; internal set; } public bool Trotzdem { get; internal set; }
     /// <summary>Sie waren oben oder drehen um und gehen hinunter.</summary>
     public bool Zurueck { get; internal set; }
     public bool Geschafft { get; internal set; }

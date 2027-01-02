@@ -12,6 +12,8 @@ public static class Bergartikel
     private static readonly Regex Keiner = new(@"^(The|La|Le|Les|L'|L’|El|Il|Lo|Los|Las|Ski|Solo|Unsupported|Full) ?\S|\b(Crossing|Traverse|Expedition|Recreation|objectives|area|Rim)\b|[,.]|^(Grönland|Südgeorgien|Alaska|New Zealand's)\b", O);
     /// <summary>Die Orte der Abenteuer ohne Klettern: die Gobi, aber der Südpol.</summary>
     private static readonly Regex Abenteuerin = new(@"^(Sahara|Ténéré|Gobi|Taklamakan|Wüste Thar|Antarktis|Südinsel)\b", O), Abenteuereis = new(@"^(Südliches|Nördliches) Inlandeis", O), AbenteuerEnglisch = new(@"^(Ténéré|Gobi|Taklamakan|Thar Desert|South Pole|North Pole|Jostedalsbreen|(Southern|Northern) Patagonian Icefield)$", O);
+    /// <summary>Ein Abenteuer, das nach einem Weg heißt: auf der Tour „Grönland längs“. In einer Wüste ist man, nicht an ihr (NACHSCHUB).</summary>
+    private static readonly Regex Wegname = new(@"^(Grönland (quer|längs)|Alaska bis Yukon|Amazonas zu Fuß|Grand Canyon hin und zurück|Südgeorgien auf |(Sahara|Antarktis) von |Südliches Inlandeis längs$)", O), Wueste = new(@"^(Ténéré|Gobi|Taklamakan|Wüste Thar)$", O);
     private static readonly Regex Englisch = new(@"^(Aiguilles?|Dent|Grand|Grandes?|Petite?s?|Barre|Dômes?|Pique|Pointe|Pigne|Rocher|Tre Cime|Cinque Torri|Campanile|Crozzon|Crast'|Cimon|Cuerno|Mallos|Tofana|Tour|Old Man|Pic du|Pic Luigi|Torre (Trieste|Central|Sur|Norte))\b"
         + @"|(?i:horn|spitzen?|wand|wände|kogel|kofel|kopf|stock|stöcke|stuhl|stein|hütl|nadeln?|fluh|mies|glockner|venediger|priel|kugel|bank|kirchl|feiler|wanner|kalter|könig|gall|türme|turm|turms|Höhe|höhe|zinnen?|Halt|Flue|Spitze|Turm|Mandl|Dachstein|Möseler)$"
         + @"|\b(Alps|Mountains|Highlands|Pyrenees|Dolomites|Tatras|Carpathians|Rockies|Andes|Cascades)$|^(Eiger|Jungfrau|Mönch|Ortler|Dom|Liskamm|Alphubel|Watzmann|Olperer|Similaun|Nordend|Trugberg|Marmolada|Maladeta|Totem Pole|Nameless Tower|Muztagh Tower|Great Trango Tower|Leaning Tower|Lotus Flower Tower|Stawamus Chief|Marble Wall|Painted Wall|Escalès Wall|Vajolet Towers|Early Winters Spires|Serra Peaks|Scott Island towers|Meteora Towers|Moose's Tooth|Giant's Castle)$", O);
@@ -25,6 +27,7 @@ public static class Bergartikel
     {
         int ende = name.IndexOfAny(new[] { '(', '/' }); string kern = (ende > 0 ? name[..ende] : name).Trim(); if (wie == "the" && kern.StartsWith("the ", StringComparison.Ordinal)) return name;      // der Artikel steht schon dabei
         bool ohne = kern.Length == 0 || Keiner.IsMatch(kern); if (wie == "the") return !ohne && (Englisch.IsMatch(kern) || AbenteuerEnglisch.IsMatch(kern)) ? "the " + name : name;
+        if (wie == "an" && Wegname.IsMatch(kern)) return "auf der Tour " + name; if (wie == "an" && Wueste.IsMatch(kern)) wie = "in";
         string davor = wie is "der" or "den" or "dem" ? "" : wie; if (ohne) return davor.Length > 0 ? davor + " " + name : name;
         bool viele = Mehrere.IsMatch(kern), frau = !viele && (Weiblich.IsMatch(kern) || Abenteuerin.IsMatch(kern)), ding = !viele && !frau && (Saechlich.IsMatch(kern) || Abenteuereis.IsMatch(kern)); char fall = wie == "der" ? 'n' : wie == "den" ? 'a' : 'd';
         // „Großer Priel“ heißt im Satz „der Große Priel“ oder „am Großen Priel“

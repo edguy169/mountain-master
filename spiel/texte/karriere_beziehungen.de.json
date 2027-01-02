@@ -452,5 +452,10 @@
  "karriere_beziehungen.frage_tour_zu_zweit": "Du redest mit {wer} über {ziel!den}. Am {am} ginge es los, und du wärst {tage} {tage?Tag|Tage} weg. Macht ihr das ab?",
  "karriere_beziehungen.frage_tour_zu_zweit_lohn": "Du redest mit {wer} über {ziel!den}. Am {am} ginge es los, und du wärst {tage} {tage?Tag|Tage} weg. Dir fehlen dann {m} M Lohn. Macht ihr das ab?",
  "karriere_beziehungen.antwort_abgemacht": "Abgemacht",
- "karriere_beziehungen.antwort_doch_nicht_los": "Lieber nicht"
+ "karriere_beziehungen.antwort_doch_nicht_los": "Lieber nicht",
+ "karriere_beziehungen.frage_kind_will_nicht": "{name} will heute nicht mit zum Klettern.",
+ "karriere_beziehungen.antwort_kind_lassen": "Dann bleiben wir da",
+ "karriere_beziehungen.antwort_kind_zwingen": "Wir gehen trotzdem",
+ "karriere_beziehungen.kind_gezwungen": "Ihr wart klettern, aber dein Kind wollte nicht und ist sauer auf dich.",
+ "karriere_beziehungen.frage_kind_will_nicht_ohne": "{tochter?Deine Tochter|Dein Sohn} will heute nicht mit zum Klettern."
 }
