@@ -131,6 +131,9 @@ public sealed partial class Spielkern
         return l;
     }
 
+    /// <summary>Die nepalesischen Führer einer Firma (P166). Sie bringt ihre eigenen Leute mit, auch nach Tibet und in den Karakorum, deshalb zählt nicht, wen es dort gibt (FIX-18).</summary>
+    public List<Kletterer> HeureFirmenfuehrer(string ziel, int zahl) => HeureHochtraeger(ziel, new[] { 0, 0, zahl, 0 }, "Nepal");
+
     /// <summary>Die Expedition ist vorbei: Hochträger werden nicht behalten (P164).</summary>
     /// <param name="nur">Nur diese. Wer bloß zur Probe plant, schickt nur die eigenen wieder fort, die auf der Expedition bleiben.</param>
     public void EntlasseHochtraeger(IReadOnlySet<int>? nur = null)

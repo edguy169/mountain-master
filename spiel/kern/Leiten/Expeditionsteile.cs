@@ -34,6 +34,11 @@ public enum Folgeart : byte
     /// <summary>Beim Weitergehen oder Umkehren recht behalten.</summary>
     RechtBehalten,
     AlleInGefahr,
+    // FIX-18 B, hinten angehängt, damit alte Spielstände dieselben Nummern behalten
+    GescheitertDurchFehler,
+    UnglueckVerhindert,
+    AufgabeVerpatzt,
+    RedetHinein,
 }
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>

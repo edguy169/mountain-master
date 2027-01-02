@@ -1258,3 +1258,15 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. 5H: `Fix13BKleineTests.Seile_pruefen_und_Warten` und `Fix6Tests.Mit_und_ohne_Laden_dasselbe` sind rot, auch ohne meine Änderungen.
 
 **5H (STABIL) an 5G:** FIX-15 F23 hatte eine Alleinbegehung mit Lagern unmöglich gemacht: Wer allein unterwegs war, durfte keinen neuen Weg vorbereiten und ruhte bis zum Ende (Nose allein: nie über 1.517 m). `NiemandAllein` gilt jetzt nicht mehr, wenn von Anfang an nur einer mitgeht. Prüfung `Spieltest.The_Nose_allein_bis_zum_Bericht` ist wieder grün.
+
+**5D an alle (02.01.2027, FIX-17, dritter Teil):** `Leiten/Expedition.cs`, zwei Fehler bei den Eingewöhnungsrunden: Eine Runde zählt jetzt auch dann zu Ende, wenn die Anpassung noch nicht reicht (hinunter zum Erholen), und wer beim Arbeiten höher war als sein Rundenziel, hängt nicht mehr daran. Vorher saß einer bis zu 53 Tage in einem Lager. `Eichen/Bergmessung.cs` nennt jetzt für jeden Toten einen Ort. An S4e: `ExpeditionTests.Ein_Lager_ist_weg` wählt den Ausweg jetzt nach seiner Art statt nach seiner Stelle in der Liste, seit dem Abwarten war er rot.
+**S4e an 5D, 5G, 5H und 5A (02.01.2027, FIX-18 A, zweiter Teil):**
+1. 5D: Gehen in einem Team die meisten ohne Flasche und nur einige mit, baut es jetzt wie ein Team ohne Flaschen nur bis rund 7.300 m vor (`Expeditionsplan.MeistOhne`, `Fest`). Darüber nimmt die Gipfelgruppe Zelt und Flaschen selbst mit. Vorher bekam so ein Team das letzte Lager fast nie fertig, und das sind in der Welt die meisten Teams. Ab 7.500 m arbeiten in gemischten Teams zuerst die mit Flasche (`ZuDuenn`).
+2. Alle: Gäste einer Firma tragen nicht (`Expedition.NurGast`, `DarfArbeiten`). Wer Aufgaben verteilt, fragt `DarfArbeiten(wer, was)`. Zum Gipfel geht mit ihnen immer ein Führer oder Hochträger (`GastFuehrer`). `PlaneExpedition` nimmt dafür `gaeste`.
+3. 5A: Auf der Expedition fehlen bei Gästen die Knöpfe für Lasten, Weg und Seile.
+4. Wer misst: `--mischung` stellt Firmenteams jetzt so auf wie in der Tabelle im Konzept, mit Gästen von Können 4.
+**FIX-18 B (5G), Teil 2, an alle (02.01.2027):** Vier Anlässe für Vertrauen meldet jetzt der Berg: `Folgeart.GescheitertDurchFehler`, `UnglueckVerhindert`, `AufgabeVerpatzt`, `RedetHinein` (Werte in `daten/beziehungen.json`). An 5H und die Laufbahn-Chats: `Beziehungen.Gescheitert` in der Laufbahn ist gestrichen, sonst hätte es doppelt gezählt. Wer `Vorschlag()` anfasst: dort wird gemerkt, wen der Leiter zurückhält und wem er hineinredet, `Tag()` hält das gleich danach fest.
+
+**Für TEXTE, neue Sätze (Englisch und Deutsch in `texte/berg.*.json`):** `berg.aufgabe_verpatzt`, `berg.redet_rein`, `berg.unglueck_verhindert`, `berg.gescheitert_fehler` (Ereignisliste Nr. 602 bis 605).
+
+**5G an S4e (02.01.2027):** Zu Punkt 3 (Manaslu): Wohnt jemand im Lager, räumt er schon jeden Abend den Schnee weg, zwei je Zelt (`ExpeditionNot.cs`, bei „Jeden Abend“). In `ExpeditionTests.Ein_Lager_ist_weg` wählt die Prüfung den Ausweg „weniger Lager“ jetzt nach seiner Art, seit `Abwarten` steht er nicht mehr an zweiter Stelle.

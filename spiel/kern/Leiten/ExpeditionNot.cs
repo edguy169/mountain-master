@@ -91,7 +91,7 @@ public sealed partial class Expedition
     private void Zelte(IReadOnlyDictionary<int, int> morgens)
     {
         // Hat eine Gruppe am Berg heute eine Lawine oder Eis losgetreten, ist auch das Lager darunter weg, mit allem, was darin war
-        var getroffen = new List<int>(); for (int i = 1; i <= Letztes; i++) if (Berg.Verschuettet(Lager[i].Feld, Heute) && Lager[i].Steht) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); getroffen.Add(i); Melde("berg.lager_weg", 15, i, werte: new[] { Ort(i) }).Mit(("grund", "verschuettet")); } foreach (int i in getroffen) Raeume(i);
+        var getroffen = new List<int>(); for (int i = 1; i <= Letztes; i++) if (Berg.Verschuettet(Lager[i].Feld, Heute) && Lager[i].Steht) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); getroffen.Add(i); Melde("berg.lager_weg", 15, i, werte: new[] { Ort(i) }).Mit(("grund", "verschuettet")); } foreach (int i in getroffen) Raeume(i); Verhindert(getroffen);
         for (int i = 1; i <= Letztes; i++)
         {
             var l = Lager[i]; if (!l.Steht) continue; var hier = Da.Where(x => x.Wo == i).ToArray(); bool sturm = Berg.Wetter(Heute) == Phase.Sturm;

@@ -9349,6 +9349,102 @@
    ]
   },
   {
+   "nr": 602,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Last kommt nicht oben an",
+   "auswahl": [],
+   "beispiel": "Der Sack liegt auf halbem Weg",
+   "kennung": "berg.aufgabe_verpatzt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [
+    "ort"
+   ],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 603,
+   "regel": [
+    "P67",
+    "P119"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Leiter redet in eine abgegebene Aufgabe hinein",
+   "auswahl": [],
+   "beispiel": "Er erklärt es zum dritten Mal",
+   "kennung": "berg.redet_rein",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 604,
+   "regel": [
+    "P120",
+    "P130"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Lager, aus dem der Leiter sie herausgehalten hat, ist weg",
+   "auswahl": [],
+   "beispiel": "Wo das Zelt stand, liegen Blöcke",
+   "kennung": "berg.unglueck_verhindert",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [
+    "ort"
+   ],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 605,
+   "regel": [
+    "P130"
+   ],
+   "wo": "Am Berg",
+   "wann": "Keiner war oben, und am Wetter lag es nicht",
+   "auswahl": [],
+   "beispiel": "Im Basislager rechnet einer die Tage nach",
+   "kennung": "berg.gescheitert_fehler",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
    "nr": 368,
    "regel": [
     "P236"

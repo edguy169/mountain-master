@@ -32,7 +32,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Vorschlag des Leiters für heute, geändert um das, was der Spieler von Hand eingeteilt hat.</summary>
     private IReadOnlyList<Tagesauftrag> Auftraege()
     {
-        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null, AmNachbarn: false } x && x.Wo == h.Von && Ex.GiltNoch(h.Auftrag)) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
+        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null, AmNachbarn: false } x && x.Wo == h.Von && Ex.GiltNoch(h.Auftrag) && Ex.DarfArbeiten(x, h.Auftrag.Was)) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
     }
     private Tagesauftrag? MeinAuftrag => Ex is { } x && x.Leute.Any(l => l.Nummer == _t.Ich && l.Da) && Auftraege().FirstOrDefault(a => a.Wer == _t.Ich) is { Wer: > 0 } a && a.Nach != a.Von ? a : null;
 
@@ -470,7 +470,7 @@ public sealed partial class Spielwerte
         if (wo + 1 == s && s <= x.Letztes) Dazu(Tagwerk.WegVorbereiten, s); foreach (var a in x.Vorschlag().Where(a => a.Von == wo && a.Nach != wo && Math.Abs(a.Nach - wo) == 1 && a.Was is not (Tagwerk.Gipfelgang or Tagwerk.AufEigeneFaust))) Dazu(a.Was, a.Nach);
         if (wo < x.Letztes && x.Lager[wo + 1].Steht) { Dazu(Tagwerk.LastenTragen, wo + 1); Dazu(Tagwerk.ZumLager, wo + 1); Dazu(Tagwerk.SeilePruefen, wo + 1); Dazu(Tagwerk.Runde, wo + 1); } if (s > x.Letztes && !wer.Hochtraeger && x.Angriff is null) b.Add((Tagwerk.Gipfelgang, x.Letztes + 1, 0)); if (wo > 0) Hinunter();
         if (wo == 0 && x.Nachbar is not null && wer.Runden == 0 && !wer.Hochtraeger && !wer.AmNachbarn) Dazu(Tagwerk.Runde, 0);
-        if (x.Leiter != _t.Ich) { b.RemoveAll(a => a.Item1 == Tagwerk.Gipfelgang); if (Andere(wer)) b.RemoveAll(a => a.Item1 != Tagwerk.LastenTragen); }          // zum Gipfel meldet man sich (F13), als Materialchef plant man nur Lasten (F14)
+        b.RemoveAll(a => !x.DarfArbeiten(wer, a.Item1)); if (x.Leiter != _t.Ich) { b.RemoveAll(a => a.Item1 == Tagwerk.Gipfelgang); if (Andere(wer)) b.RemoveAll(a => a.Item1 != Tagwerk.LastenTragen); }          // zum Gipfel meldet man sich (F13), als Materialchef plant man nur Lasten (F14)
         return (b, Lagerliste());
         void Hinunter() => b.Add((Tagwerk.Hinunter, 0, Enumerable.Range(0, wo).Sum(i => x.Berg.Etappe(i, x.Heute, false).StundenHinunter)));
         List<Tagwerk> Lagerliste() => Leiten.Expedition.Lagerliste.Where(t => x.KannHeute(wer.Nummer, t) == Lagergrund.Geht && DarfWaehlen(t, wer)).ToList();

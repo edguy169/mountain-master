@@ -164,7 +164,6 @@ public sealed partial class Zeitthema
         Abrechnen(n.Nr, true); var k = K.Kern; var e = n.Team!.Expedition!; var oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); var a = new Fernausgang { Ende = e.Heute, Oben = e.Berg.OhneGipfel ? Array.Empty<int>() : oben, Durch = oben, Geschafft = oben.Length > 0, Versuche = Math.Max(1, e.Versuche), Flaschen = e.Plan.Flaschen, Ohne = e.Plan.Ohne.ToArray(), Gipfeltag = oben.Length > 0 && e.Gipfel.Count > 0 ? e.Gipfel.Min(x => x.Tag) : null };
         a.Hoechster = a.Geschafft && !e.Berg.OhneGipfel ? K.Regeln.Berge[f.Ziel].Hoehe : e.Lager.Where(x => x.Steht).Max(x => x.Hoehe); foreach (var t in e.Leute.Where(t => !t.Hochtraeger)) { if (!K.Bestand.Lebt(t.Nummer)) continue; if (!t.M.Lebt) K.Leute.Stirbt(t.Nummer, t.Vermisst is null ? Todesart.AmBerg : Todesart.Verschollen, f.Ziel, t.M.Koerper.Ursache, t.Tod?.Tag); else { K.Leute.VomBerg(t.Nummer, t.M.Koerper, f.Ziel); K.Geld.NachDerTour(t.Nummer, t.M.Geher.Ausstattung); } }
         foreach (int x in f.Leute) foreach (int y in f.Leute) if (x != y && K.Bestand.Lebt(x) && K.Bestand.Lebt(y)) { double v = k.Beziehungen.Vertrauen(x, y) - K.Beziehungen.Vertrauen(x, y), s = k.Beziehungen.Sympathie(x, y) - K.Beziehungen.Sympathie(x, y); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(x, y, Math.Round(v, 2), Math.Round(s, 2)); }
-        if (!a.Geschafft && e.Umgekehrt.LastOrDefault() is var warum && warum != 0) K.Beziehungen.Gescheitert(f, warum);
         Melde(new FerneTourVorbei(f, a.Hoechster, 0, a.Versuche, true, e.Leute.Count(t => t.Hochtraeger && !t.M.Lebt))); if (a.Geschafft) Eroeffne(n, f, a); K.Expeditionen.HochtraegerAmBerg(f, e.Leute.Where(t => t.Hochtraeger && t.M.Lebt).Select(t => t.M.Wer).ToArray()); k.RaeumeExpedition(e); n.Team = null; Fertig(n, a);
     }
 
@@ -269,7 +268,6 @@ public sealed partial class Zeitthema
         // Die Rechnung der Rettung, wer entschuldigt ist, und was von der Ausrüstung heil geblieben ist (Anfragen 36 und 37)
         Einsaetze(f); if (k.Bergtour is { } tour) Gerettet(f, tour.Verlauf.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(tour.Verlauf.Geholfen).Distinct().ToArray(), 0);
         Anlaesse(f, VomKern(f).Concat(k.Bergtour is { } bt ? Fernlauf.Hilfe(bt.Verlauf) : Array.Empty<Notfall.Berganlass>()).ToArray()); Lawinen(f, Array.Empty<Tourlawine>());
-        if (k.Expedition is { Gipfel.Count: 0 } ohne && ohne.Umgekehrt.LastOrDefault() is var grund && grund != 0) K.Beziehungen.Gescheitert(f, grund);
         // Hat ein Beben sie heimgeschickt, gibt es die Genehmigung im nächsten Jahr zur halben Gebühr (Anfrage 89)
         if (k.Expedition is { NachBebenHeim: true } || k.Bergtour is { Verlauf.NachBebenHeim: true }) K.Expeditionen.BebenBeendet(f);
         var gepaeck = k.Bergtour is { } t1 ? t1.Gruppen.SelectMany(g => g.Leute) : k.Expedition?.Leute.Select(x => x.M) ?? Array.Empty<Mitglied>(); foreach (var m in gepaeck.DistinctBy(l => l.Nummer).Where(m => leute.Contains(m.Nummer) && K.Bestand.Lebt(m.Nummer))) K.Geld.NachDerTour(m.Nummer, m.Geher.Ausstattung);

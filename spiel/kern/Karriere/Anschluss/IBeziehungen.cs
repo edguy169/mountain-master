@@ -142,7 +142,6 @@ public interface IBeziehungen
     /// <summary>Was der Spieler von jemandem hält und umgekehrt, in Worten statt Zahlen (P48).</summary>
     IReadOnlyList<TextRef> InWorten(int wer, int zu) => Array.Empty<TextRef>();
     /// <summary>Sie sind ohne Gipfel zurück. War es das Wetter, schweißt das ein wenig zusammen. War zu spät oder zu knapp geplant, nehmen sie es dem Leiter übel (P94).</summary>
-    void Gescheitert(Fahrt f, Leiten.Umkehrgrund grund) { }
     /// <summary>Bitte: Auf einer Führung sind Kunden gestorben (Anfrage 115). Ein Bergführer entscheidet allein, deshalb zählt es für seinen Ruf wie schlechte Führung.</summary>
     void KundenTot(int fuehrer, int tote, string ziel) { }
     /// <summary>Der Leiter hat einen Hochträger entdeckt, und der ist ihm dankbar.</summary>

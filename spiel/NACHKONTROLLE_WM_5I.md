@@ -1,35 +1,36 @@
-# Nachkontrolle World Mode, Chat 5I (Zwischenbericht)
+# Nachkontrolle World Mode, Chat 5I
 
 Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geändert. Auf main ist inzwischen Neueres dazugekommen, das ist hier nicht geprüft.
 
 ## In einfachen Worten
 
-- Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
+- Alle 43 alten Funde sind auf der Oberfläche nachgestellt. Zwei sind nicht behoben. Bei F22 ist der letzte Knopf am Berg noch abgeschnitten. Bei F29 werden für eine Fahrt 32 M angesagt und 26 M abgebucht.
+- Im Zwischenstand stand F29 als behoben. Das war falsch.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
 - Das Wichtigste Neue: wer mit eigenem Team auf eine fremde Genehmigung geht, verliert die Reise, obwohl die Zusage da ist (N25).
-- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer stimmen die Preise mit dem Abgebuchten. Beim Krankenhaus stimmt der abgebuchte Betrag, aber der Knopf zum Heimfahren tut nichts (N38).
+- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer und bei der großen Expedition stimmen die Preise mit dem Abgebuchten. Beim Krankenhaus stimmt der abgebuchte Betrag, aber der Knopf zum Heimfahren tut nichts (N38).
 
 ## Alte Funde
 
-„Oberfläche“ heißt im Browser durchgeklickt oder angesehen. „Spielkern“ heißt direkt am Programm nachgestellt, das Bild dazu kommt noch.
+„Oberfläche“ heißt im Browser durchgeklickt und angesehen. Auch die Zeilen ohne dieses Wort sind dort nachgestellt. „Altes Prüfskript“ heißt mit demselben Skript wie beim ersten Mal.
 
 | Nr | Ergebnis | Wie nachgestellt |
 |---|---|---|
 | F1 | behoben | Oberfläche. Start in Lukla, „On foot from here 7 days“, Ankunft 17. April. Das sind die 7 Tage und 5 Ruhetage ab 5. April ([Bild](nachkontrolle_wm_5i/F01_anmarsch.jpg)) |
 | F2 | behoben | Oberfläche. Routenname ganz zu lesen ([Bild](nachkontrolle_wm_5i/F02_routenname.jpg)) |
-| F3 | behoben | Spielkern. Der falsche Satz ist weg, der graue Knopf sagt „You're on another trip then.“ |
+| F3 | behoben | Oberfläche. Auf der Tour neu planen und den Termin in die laufende Tour schieben. Feld und grauer Knopf sagen „You're on another trip then.“ ([Bild](nachkontrolle_wm_5i/F03_unterwegs_grund.jpg)). Das Bild zeigt den vorgeschlagenen Termin nach der Rückkehr |
 | F4 | behoben | Start und Genehmigungen zeigen die laufende Fahrt |
-| F5 | behoben | Spielkern. „Everything“ enthält das Tagebuch |
-| F6 | behoben | Spielkern. Satz „These changes don't count yet“, Entwurf verfällt beim Weggehen |
-| F7 | behoben, dabei neu kaputt | Spielkern. „bis zu“ steht da, aber mit „M M“, siehe N1 |
-| F8 | behoben | Spielkern. 18 von 18 Preisen stimmen mit der Buchung. Mit 300 M wird ein Teil für 295 M gekauft, danach grau „Not enough money.“ |
+| F5 | behoben | Oberfläche. „Everything“ zeigt die Tagebucheinträge ([Bild](nachkontrolle_wm_5i/F05_alles.jpg)) |
+| F6 | behoben | Oberfläche. Satz „These changes don't count yet“, nach Weggehen und drei Wochen ist der Entwurf verfallen ([Bild](nachkontrolle_wm_5i/F06_entwurf.jpg)) ([Bild](nachkontrolle_wm_5i/F06_zurueck.jpg)) |
+| F7 | behoben, dabei neu kaputt | Oberfläche. „Up to“ und der Satz zu den Führungstagen stehen da, aber mit „M M“, siehe N1 ([Bild](nachkontrolle_wm_5i/F07_fuehrer_mm.jpg)) |
+| F8 | behoben | Oberfläche. Eiger, „Buy it, 795 M“, danach fehlen genau 795 M ([Bild](nachkontrolle_wm_5i/F08_preis.jpg)) ([Bild](nachkontrolle_wm_5i/F08_gekauft.jpg)). Im Spielkern zusätzlich 18 von 18 Preisen gleich, mit 300 M wird ein Teil für 295 M gekauft, danach grau „Not enough money.“ |
 | F9 | behoben | Oberfläche. „still on the way“ statt altem Datum |
-| F10 | behoben | Spielkern. „Comfortable from 1 February.“ |
-| F11 | behoben | Spielkern. Englisch mit Komma, Deutsch mit Punkt |
-| F12 | behoben | Spielkern. Die Frage nennt Beruf und Lohn (klein, im Englischen fehlt „a“ vor „Mountain guide“) |
+| F10 | behoben | Oberfläche. „Comfortable from 1 February.“ ([Bild](nachkontrolle_wm_5i/F10_ab_februar.jpg)) |
+| F11 | behoben | Oberfläche. Englisch mit Komma, Deutsch mit Punkt ([Bild](nachkontrolle_wm_5i/F11_punkt_en.jpg)) ([Bild](nachkontrolle_wm_5i/F11_punkt_de.jpg)) |
+| F12 | behoben | Oberfläche. Die Frage nennt Beruf und Lohn ([Bild](nachkontrolle_wm_5i/F12_frage.jpg)). Klein, im Englischen fehlt „a“ vor „Mountain guide“ |
 | F13 | behoben | Oberfläche, Deutsch 1280x720, nichts läuft mehr ineinander ([Bild](nachkontrolle_wm_5i/F13_bestellen.jpg)) |
 | F14 | behoben | Oberfläche, Fuß. Die Zeitung nennt Fuß ([Bild](nachkontrolle_wm_5i/F14_zeitung_fuss.jpg)), siehe aber N5 |
-| F15 | behoben | Spielkern. Letzte Rate wird gekürzt, der Satz nennt, wann alles bezahlt ist |
+| F15 | behoben | Oberfläche. Der kleinste wählbare Kredit ist in den geprüften Ständen jetzt 160 M, 14 M im Monat für ein Jahr, also kein Vielfaches mehr ([Bild](nachkontrolle_wm_5i/F15_kredit.jpg)) |
 | F16 | behoben | Oberfläche. Beim Darüberfahren steht der Grund ([Bild](nachkontrolle_wm_5i/F16_grund.jpg)) |
 | F17 | behoben | Oberfläche. Fenster beim Unfall ([Bild](nachkontrolle_wm_5i/F17_fenster.jpg)). Den Tod habe ich im Prüfaufbau erzwungen, weil er beim alten Weg nicht mehr eintrat. Das Fenster sagt noch nicht, ob Roman tot oder verletzt ist |
 | F18 | behoben | Oberfläche. Absagen führt nach Bericht nach Hause. Auch mit endgültigem Tod bleiben Tote tot, nach Neuladen geprüft |
@@ -40,30 +41,30 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | F23 | behoben | Oberfläche. „Silvio Rizzo is hurt and can't climb until 27 June 1985.“, Klick führt zur Person ([Bild](nachkontrolle_wm_5i/F23_meldung.jpg)) |
 | F24 | behoben | Oberfläche. „und 7 weitere“ ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) |
 | F25 | behoben, Rest aufgefallen | Oberfläche. Nach dem Aufhören keine Fahrt, kein Kauf, kein Kredit mehr ([Bild](nachkontrolle_wm_5i/F25_nach_ende.jpg)), siehe N21 |
-| F26 | behoben | Spielkern. Mit und ohne zweiten Druck derselbe Tag |
+| F26 | behoben | Oberfläche. Beide Knöpfe kurz nacheinander, derselbe Tag wie mit einem Druck ([Bild](nachkontrolle_wm_5i/F26_zwei_druecke.jpg)) |
 | F27 | behoben | Oberfläche. Ein Druck, sofort kommt die Frage ([Bild](nachkontrolle_wm_5i/F27_ein_druck.jpg)) |
 | F28 | behoben, dabei neu kaputt | Oberfläche. Überall „beantragt“ ([Bild](nachkontrolle_wm_5i/F28_beantragt.jpg)), siehe N2 |
-| F29 | behoben, dabei neu aufgefallen | Spielkern. Planen, Fahrtseite und Konto gleich. Bei der Ausrüstung siehe N4 |
+| F29 | **nicht behoben** | Oberfläche. `!karriere heim`, Planning, New plan, erster Vorschlag, dreimal „Month“ zurück. Beim Planen „In Roman Dąbrowski's car, 12 M“ und „Cost 32 M“ ([Bild](nachkontrolle_wm_5i/F29_planen.jpg)), auf der Fahrtseite „Your share 14 M“, „Your travel 18 M“, „For you 32 M“ ([Bild](nachkontrolle_wm_5i/F29_fahrt.jpg)). Abgebucht werden 14 M und 12 M, zusammen 26 M ([Bild](nachkontrolle_wm_5i/F29_konto.jpg)). Die 18 M sind der Zugpreis, obwohl man mit Roman im Auto fährt. Fällt Roman aus, stimmen die 32 M |
 | F30 | behoben | Oberfläche. Beide Seiten nennen den 13. November ([Bild](nachkontrolle_wm_5i/F30_frist.jpg)) |
-| F31 | behoben | Satz zur ersten Zeitung steht auf der Weltseite |
-| F32 | behoben | Spielkern. Kein Minus mehr, Rest der Zusage als eigene Zeile |
-| F33 | behoben | Spielkern. Nach dem Tod steht der Endetext |
+| F31 | behoben | Oberfläche. Satz zur ersten Zeitung steht auf der Weltseite ([Bild](nachkontrolle_wm_5i/F31_zeitung.jpg)) |
+| F32 | behoben | Oberfläche. „pays 8,602 M“ ohne Minus, der Rest als eigene Zeile ([Bild](nachkontrolle_wm_5i/F32_firma.jpg)) |
+| F33 | behoben | Oberfläche. Nach dem Tod zeigt Planning den Endetext, Englisch und Deutsch ([Bild](nachkontrolle_wm_5i/F33_ende.jpg)) |
 | F34 | behoben | Oberfläche. Oben steht „Schneibstein, you're at 1,770 m“ ([Bild](nachkontrolle_wm_5i/F34_hoehe.jpg)) |
 | F35 | behoben | Oberfläche. „the Schneibstein“, nur einmal „the“ |
-| F36 | behoben | Altes Prüfskript. Nach dem Weggehen ist nichts mehr scharf. „Part ways“ beim Mentor kommt in diesem Stand nicht vor |
+| F36 | behoben | Oberfläche. „Quit“ drücken, es steht „Are you sure?“, weggehen, einen Tag weiter, wieder „Quit“ ([Bild](nachkontrolle_wm_5i/F36_frage.jpg)) ([Bild](nachkontrolle_wm_5i/F36_danach.jpg)). Ebenso beim Mentor, der Knopf heißt jetzt „Stop learning together“ ([Bild](nachkontrolle_wm_5i/F36_mentor_frage.jpg)) ([Bild](nachkontrolle_wm_5i/F36_mentor_danach.jpg)) |
 | F37 | behoben, dabei neu kaputt | Oberfläche. Beim Ausfall kommt jetzt ein Satz ([Bild](nachkontrolle_wm_5i/F37_abreise.jpg)), siehe N6 |
 | F38 | behoben | Oberfläche. Knopf grau mit Grund ([Bild](nachkontrolle_wm_5i/F38_china.jpg)), Rest siehe N10 |
 | F39 | behoben | Oberfläche. Grund steht da ([Bild](nachkontrolle_wm_5i/F39_arbeit.jpg)) |
 | F40 | behoben | Oberfläche. „Gepackt ist für 3 Nächte“ ([Bild](nachkontrolle_wm_5i/F40_naechte.jpg)), siehe N13 |
 | F41 | behoben | Oberfläche, Deutsch, alles zu sehen |
-| F42 | behoben | Pfeil ist grau, wenn es nicht früher geht |
-| F43 | behoben | Beide Wörter dunkel |
+| F42 | behoben | Oberfläche. Beide Pfeile sind am frühesten Termin grau ([Bild](nachkontrolle_wm_5i/F42_pfeil_grau.jpg)) |
+| F43 | behoben | Oberfläche. Beide Wörter dunkel ([Bild](nachkontrolle_wm_5i/F43_kredit.jpg)) |
 
-## Neue Funde bis jetzt
+## Neue Funde
 
 | Nr | Schwere | Was | So stellt man es nach |
 |---|---|---|---|
-| N1 | B | „Up to 2,250 M M a month“ und „about 0 M M“, auch auf Deutsch ([Bild](nachkontrolle_wm_5i/N_mm_doppelt.jpg)) | Bergführer, „Work and money“. Auch in der Rückfrage beim Kündigen |
+| N1 | B | „Up to 2,250 M M a month“ und „about 0 M M“, auch auf Deutsch ([Bild](nachkontrolle_wm_5i/N_mm_doppelt.jpg)) | Bergführer, „Work and money“. Auch beim Kündigen („You need 340 M M a month to live“) |
 | N2 | B | Auf „Permits“ stehen unter „Your trips“ Name und „applied for“ übereinander ([Bild](nachkontrolle_wm_5i/N_genehmigungen_uebereinander.jpg)) | Fahrt zum Baintha Brakk, Genehmigung beantragen, Planning, Permits |
 | N3 | B | Nach dem Tod eines Partners heißt es „missing … Food and gas, 3 days“ (je nach Lauf auch 4), daneben stehen 5 Tage Essen | Wie F17, danach den Satz über den Knöpfen lesen |
 | N4 | B | „Cost“ beim Planen rechnet die Ausrüstung anders als der Kaufknopf daneben, zum Beispiel Eiger Cost 118 M und „Buy it, 795 M“ | `!karriere leben 1985`, Planning, New plan, Eiger |
@@ -102,16 +103,22 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N37 | C | Im Krankenhaus bietet das Fenster „Go home, 1,482 M“ an. Beim Druck passiert nichts, ohne Meldung ([Bild](nachkontrolle_wm_5i/N37_fenster.jpg)) | Abenteuer Südgeorgien, schwer verletzt, erstes Fenster im Krankenhaus |
 | N38 | B | Nach dem Krankenhaus ist der Heimflug schon bezahlt, trotzdem steht auf „Home“ „Going home … costs 1,482 M“ mit Knopf „Go home“. Der Knopf tut nichts. Zwei Tage später ist man von selbst zuhause ([Bild](nachkontrolle_wm_5i/N38_heimfahren.jpg)) | wie N37, nach der Entlassung |
 | N39 | B | Bei langem Ortsnamen werden die Knöpfe oben aus dem Bild geschoben. Der Sonnenknopf ist weg, auf Deutsch ist auch „Bis etwas geschieht“ abgeschnitten ([Deutsch](nachkontrolle_wm_5i/N39_leiste_de.jpg), [Englisch](nachkontrolle_wm_5i/N39_leiste_en.jpg)) | wie N38, „Near South Georgia, Shackleton's route“, 1600x900 |
+| N40 | C | Die Frage zum Krankenhaus beginnt auf Englisch klein, „broken leg. Do you want to go to hospital?“ ([Bild](nachkontrolle_wm_5i/KH_frage_zuhause.jpg)) | schwer verletzt zuhause, Englisch |
+| N41 | B | Beim Verletzen gehen auf einen Schlag 2,677 M vom Konto, Zeile „Wages −2,677 M“, das ist der Lohn für die ganze Ausfallzeit. Kein Fenster und kein Satz sagt das vorher oder dabei ([Bild](nachkontrolle_wm_5i/N_lohn_auf_einmal.jpg)). Ob das sofortige Abbuchen Absicht ist, weiß ich nicht | `!karriere heim` (Büroangestellter), Beinbruch, „Work and money“ |
+| N42 | C | Dieselbe Summe zweimal verschieden, „4 climbers, 3,093 M each 12,372 M“ und darunter „All together 12,370 M“ ([Bild](nachkontrolle_wm_5i/N_zwei_summen.jpg)) | Expedition zum Pumori als Leiter, „Lead an expedition“ |
+| N43 | C | Vor der Abreise steht auf der Fahrtseite, dass Romans Team mitkommt. Bei der Ankunft und im Anmarsch steht davon nichts mehr ([Bild](nachkontrolle_wm_5i/N43_anmarsch.jpg)). Ob Absicht, weiß ich nicht | Anfrage des anderen Teams annehmen, bis April 1964 spielen |
 
-## Noch offen
+## Was ich nicht nachstellen konnte
 
-Die Anfrage eines anderen Teams bei dir, die Krankenhausfrage zuhause, fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+- Das Abbuchen der 400 M beim eigenen Team. Wegen N25 wird die Reise vor dem Zahltag abgesagt oder verändert.
 
-Beim eigenen Team lässt sich das Abbuchen der 400 M nicht prüfen, weil die Reise wegen N25 vor dem Zahltag abgesagt oder verändert wird.
+## Große Expedition mit zweitem Team, was stimmt
+
+Die Anfrage an dich ist in beiden Sprachen angesehen ([Bild](nachkontrolle_wm_5i/N_angebot_fremdes_team.jpg)), ebenso Annehmen, Gegenvorschlag und Ablehnen. Die Antwort kommt als Post. Die Genehmigung kostet dich durch deren Anteil weniger. Am Zahltag gehen zusammen 3,093 M ab, genau dein angesagter Anteil, bei der Abreise 3,528 M Reise, ebenfalls wie angesagt.
 
 ## Krankenhaus, was stimmt
 
-Im Ausland, Englisch und Deutsch. Damit es eintritt, wurde die Figur in einer Testfassung künstlich schwer verletzt (danach zurückgestellt). „Alle Ziele“ ist in beiden Sprachen mit allen Gruppen, Suche und leerer Suche angesehen. Im Krankenhaus stehen 5 Tage, berechnet werden 5 Tage, 150 M und 2,501 M Flug, genau das geht vom Konto ab.
+Zuhause erscheint die Frage „Krankenhaus oder daheim“ in beiden Sprachen mit beiden Antworten, dafür wurde die Figur in einer Testfassung künstlich verletzt (danach zurückgestellt). Im Ausland, Englisch und Deutsch. Damit es eintritt, wurde die Figur in einer Testfassung künstlich schwer verletzt (danach zurückgestellt). „Alle Ziele“ ist in beiden Sprachen mit allen Gruppen, Suche und leerer Suche angesehen. Im Krankenhaus stehen 5 Tage, berechnet werden 5 Tage, 150 M und 2,501 M Flug, genau das geht vom Konto ab.
 
 ## Abenteuer, was stimmt
 

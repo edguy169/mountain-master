@@ -46,12 +46,6 @@ public sealed partial class Beziehungsthema
         }
     }
 
-    public void Gescheitert(Fahrt f, Umkehrgrund grund)
-    {
-        var da = f.Leute.Where(Lebt).ToArray();
-        if (grund is Umkehrgrund.Wetter or Umkehrgrund.Verhaeltnisse) { foreach (int a in da) foreach (int b in da) if (a != b) Aendere(a, b, D.AmWetterGescheitert.V, D.AmWetterGescheitert.S); }
-        else if (grund is Umkehrgrund.ZuSpaet or Umkehrgrund.Vorraete && da.Contains(f.Leiter)) foreach (int a in da) if (a != f.Leiter) Aendere(a, f.Leiter, D.DurchIhnGescheitert.V, D.DurchIhnGescheitert.S);
-    }
     public void HatEntdeckt(int leiter, int wer) { if (leiter != wer && Lebt(leiter) && Lebt(wer)) Aendere(wer, leiter, D.Entdeckt.V, D.Entdeckt.S); }
 
     private void Zurueck(Fahrt f, Bergergebnis e)
