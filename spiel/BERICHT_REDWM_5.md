@@ -4,7 +4,7 @@ Stand: Zweig redwm, Spielstand 307b44a2. Am Spiel nichts geändert. Werkzeug: `s
 
 ## In einfachen Worten
 
-Kein Absturz und kein kaputter Spielstand. Aber einiges, worüber man den Kopf schüttelt.
+Bei meinen Läufen ist nichts abgestürzt (Speichern und Laden habe ich nicht geprüft). Aber einiges, worüber man den Kopf schüttelt.
 
 - An 68 Bergen bietet das Spiel Abstiegswege zum Hochklettern an, zum Teil als ersten Vorschlag.
 - Wer mitten im Monat den Beruf wechselt, bekommt für die Tage davor kein Geld.
