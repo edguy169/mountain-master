@@ -23,7 +23,7 @@ public sealed partial class Leutethema
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
-        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); if (m.Fahrt.Leute.Contains(K.Spieler)) SagtWasIhmFehlt(); });
+        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w, m.Fahrt); if (m.Fahrt.Leute.Contains(K.Spieler)) SagtWasIhmFehlt(); });
         Auf<Verletzt>(m => { if (m.Wer == K.Spieler && K.Fahrten.Laufende(m.Wer) is null) SagtWasIhmFehlt(); });
     }
 
@@ -265,11 +265,12 @@ public sealed partial class Leutethema
     }
 
     /// <summary>Ehrgeizigen und Abenteuerlustigen hilft die nächste Tour, Geselligen eine mit Freunden.</summary>
-    private void TrauerNachTour(int wer)
+    private void TrauerNachTour(int wer, Fahrt f)
     {
         if (_krank.Finde(wer) is not { Trauer: > 0 } g) return;
         var k = Wer(wer); double t = Trauer(wer);
-        if (Hat(k, "AMBITIOUS") || Hat(k, "ADVENTUROUS")) t -= R.TrauerNachTour; else if (Hat(k, "SOCIABLE")) t -= R.TrauerGesellig - R.TrauerMonat;
+        // ANNAHME: Ein großes Projekt ist der Lebenstraum oder das oberste Ziel. Gesellige brauchen einen Freund dabei (WM-FUNDE K C26)
+        if (Hat(k, "AMBITIOUS") || Hat(k, "ADVENTUROUS")) t -= K.Planung.Lebenstraum(wer)?.Berg == f.Ziel || K.Planung.Ziele(wer) is { Count: > 0 } z && z[0].Berg == f.Ziel ? R.TrauerNachProjekt : R.TrauerNachTour; else if (Hat(k, "SOCIABLE") && K.Beziehungen.Freunde(wer).Intersect(f.Leute).Any()) t -= R.TrauerGesellig - R.TrauerMonat;
         (g.Trauer, g.TrauerAm) = (Math.Max(0, Math.Round(t, 3)), Tag);
         Raeume(wer);
     }

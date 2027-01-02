@@ -14608,6 +14608,41 @@
     "wer"
    ],
    "bedingungen": {}
+  },
+  {
+   "nr": 589,
+   "regel": [
+    "P198"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach dem Ja zum Wiedersehen wird etwas ausgemacht",
+   "auswahl": [],
+   "beispiel": "Was willst du am Sonntag unternehmen?",
+   "kennung": "zuhause.verabredung",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_verabredung",
+    "karriere_beziehungen.treffen_ausgefallen",
+    "karriere_beziehungen.mentor_tot"
+   ],
+   "antworten": [
+    "treffen_kino",
+    "treffen_tanzen",
+    "treffen_essen",
+    "treffen_wandern",
+    "treffen_klettergarten",
+    "treffen_bergtour",
+    "treffen_selbst"
+   ],
+   "werte": [
+    "naehe",
+    "tag",
+    "wer"
+   ],
+   "bedingungen": {}
   }
  ]
 }

@@ -33,10 +33,10 @@ public sealed class FamilieSeite : Lebensseite
     {
         var text = new List<string> { p.Verheiratet is { } h ? T("karriere_familie.verheiratet", ("tag", F.TagMonatJahr(h))) : T(p.WohntMit ? "karriere_familie.wohnt_mit" : "karriere_familie.zusammen", ("tag", F.TagMonatJahr(p.Seit))) };
         if (K.Beziehungen.Partnerarbeit(Ich) is { Beruf.Length: > 0 } a) text.Add(a.Anteil <= 0 ? T("karriere_familie.bleibt_daheim") : Kern.Texte.Hole(Geldtexte.Beruf(a.Beruf))); text.AddRange(p.Wuensche.Where(Stimmung).Select(Satz)); if (p.KindErwartet is { } kind) text.Add(T("karriere_familie.kind_erwartet", ("monat", F.MonatJahr(kind.Month, kind.Year)))); text.AddRange(Antworten);
-        var k = new List<Knopf>(); Knopf Fragt(string id, Privatfrage was, bool sicher = false) => sicher ? Sicher(id, T("karriere_familie.was_" + id), () => Bitte(() => K.Beziehungen.Frage(was))) : Bittet(id, T("karriere_familie.was_" + id), () => K.Beziehungen.Frage(was));
+        var k = new List<Knopf>(); Knopf Fragt(string id, Privatfrage was, bool sicher = false) { string grund = K.Beziehungen.Hindernis(was) is { } h ? Satz(h) : ""; return sicher ? Sicher(id, T("karriere_familie.was_" + id), () => Bitte(() => K.Beziehungen.Frage(was)), grund) : Bittet(id, T("karriere_familie.was_" + id), () => K.Beziehungen.Frage(was), grund); }
         if (!p.WohntMit) k.Add(Fragt("zusammenziehen", Privatfrage.Zusammenziehen)); if (p.Verheiratet is null) k.Add(Fragt("heiraten", Privatfrage.Heiraten)); if (p.KindErwartet is null && p.WohntMit) k.Add(p.WillKind ? Fragt("doch_kein_kind", Privatfrage.DochKeinKind) : Fragt("kind_wollen", Privatfrage.WirWollenEinKind));
         foreach (var (was, satz) in WerBleibt()) k.Add(Bittet(was.ToString().ToLowerInvariant(), satz, () => K.Beziehungen.Frage(was)));
-        k.Add(Fragt("trennen", Privatfrage.Trennen, true)); return new Block("partner", K.Bestand[p.Nummer].Name, "breit", true, Array.Empty<Blattzeile>(), k.ToArray()) { Gesicht = p.Nummer, Text = text };
+        k.Add(Fragt("trennen", Privatfrage.Trennen, true)); if (Gefragt("trennen")) text.Add(T("karriere_person.trennen_folge")); return new Block("partner", K.Bestand[p.Nummer].Name, "breit", true, Array.Empty<Blattzeile>(), k.ToArray()) { Gesicht = p.Nummer, Text = text };
     }
 
     /// <summary>Was er zu jeder geplanten Fahrt sagt, bevor man fährt.</summary>
@@ -90,7 +90,7 @@ public sealed class FamilieSeite : Lebensseite
     private Block Treffen(List<int> l) => new("treffen", T("karriere_familie.fragen"), "links", false, l.Select(w => new Blattzeile(NameVon(w), T("karriere_familie.alter", ("zahl", K.Bestand.Alter(w))), "", new Knopf("frag" + w, T("karriere_familie.frag"), () => { var a = Privatantwort.GehtNicht; K.Verteiler.Schritt(() => a = K.Beziehungen.FragtNachTreffen(w)); _sagte[w] = T("karriere_familie.antwort_" + a.ToString().ToLowerInvariant()); return null; }, _sagte.GetValueOrDefault(w, ""))) { Gesicht = w }).ToArray());
     private readonly Dictionary<int, string> _sagte = new();
 
-    private Block Tagebuch() { var z = Tagebuchzeilen.Alle(K).Take(12).Select(x => new Blattzeile(Satz(x.Text), "") { Vorn = F.TagMonat(x.Tag) }).ToArray(); return new Block("tagebuch", T("karriere_tagebuch.titel"), "rechts", false, z.Length > 0 ? z : new[] { new Blattzeile(T("karriere_tagebuch.leer"), "") }, Zu("alle_seiten", T("karriere_tagebuch.alle"), Karriereseitennamen.Tagebuch)); }
+    private Block Tagebuch() { var z = Tagebuchzeilen.Alle(K).Take(12).Select(x => new Blattzeile(Satz(x.Text), "") { Vorn = F.TagMonat(x.Tag), Unten = x.Wer > 0 && x.Text.Schluessel.StartsWith("karriere_ruhm.post_", StringComparison.Ordinal) ? T("karriere_tagebuch.von", ("name", NameVon(x.Wer))) : "" }).ToArray(); return new Block("tagebuch", T("karriere_tagebuch.titel"), "rechts", false, z.Length > 0 ? z : new[] { new Blattzeile(T("karriere_tagebuch.leer"), "") }, Zu("alle_seiten", T("karriere_tagebuch.alle"), Karriereseitennamen.Tagebuch)); }
 }
 
 /// <summary>Was ins Tagebuch gehört: alles aus dem eigenen Leben und jede Nachricht, die weder Einladung noch Antwort noch Angebot ist. Die stehen in der Post (Auftraggeber, 01.01.2027).</summary>
