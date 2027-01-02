@@ -238,3 +238,48 @@
 333	koerper.json auszehrung	Werte wie im Konzept	stimmt
 334	koerper.json mit_flasche_mal, zurueck_je_woche, nie_unter	Werte wie im Konzept	stimmt
 337	koerper.json kaelte frost_je_stunde	Tabelle wie im Konzept	stimmt
+338	koerper.json kaelte frost_mal, glueck 0,7 bis 1,3	keine Wahl; Kälte wirkt auf Hände und Füße	stimmt
+339	koerper.json frost_ab, heilt_tage	keine Wahl; Erfrierungen in vier Graden mit Heilzeit	stimmt
+340	koerper.json haende 0,5, warm_werden 5	keine Wahl; Biwaksack-Zeile nicht eigens nachverfolgt	stimmt
+341	Kleinkram.WaermenFuesse	geschieht von selbst ohne Kosten	stimmt
+343	koerper.json kuehlt_je_stunde	keine Wahl	stimmt
+344	koerper.json unterkuehlt_ab 34/60/82, 3 h	keine Wahl	stimmt
+345	koerper.json kuehlt_mal, warmes_lager -1,4	keine Wahl	stimmt
+346	koerper.json luecke_je_woche	wirkt über Nächte in der Höhe	stimmt
+347	koerper.json grenze_m	keine Wahl	stimmt
+348	Hoehe.cs AnpassungNach, nur_am_tag 0,45	Spieler wählt, wo er schläft	stimmt
+349	koerper.json Verlust je Woche	keine Wahl	stimmt
+350	koerper.json vertraegt_m	keine Wahl	stimmt
+351	koerper.json krank_je_1000 45, gesund 40	keine Wahl	stimmt
+352	koerper.json krank_ab, krank_kostet	keine Wahl	stimmt
+353	ZieheHoehenGlueck	je Tour gezogen	stimmt
+354	Hoehe.cs:143-156, OedemAufgehalten	Absteigen oder Flasche	stimmt
+355	koerper.json kleiner_rest	keine Wahl	stimmt
+356	koerper.json flasche_halbiert_luecke_ueber_m	Flaschen wählbar	stimmt
+360	verfassung.json alle Tabellen, Gemuet.cs:107-128	keine Wahl; Werte verglichen	stimmt
+361	verfassung.json leiter, trauer	keine Wahl	stimmt
+363	Daten und Kern durchsucht, keine Zielwerte	keine Wahl	stimmt
+364	Gefahrenlage.Echt je Feld, Tag und Saat	Gefahren auch ohne Zuschauer	stimmt
+365	feste Würfe aus der Saat, Wechten.Speichern	nach dem Laden gleich	stimmt
+366	schnee.json wind 1,6 und 0,6, halbwert 1,5, kalt 3	keine Wahl	stimmt
+367	gefahren.json ausgeloest_je_querung; ruhig und mäßig weichen ab, beim Eichen so festgelegt (BERICHT_EICHEN)	keine Wahl	bekannt
+368	gefahren.json steilheit_mal	keine Wahl	stimmt
+369	BergtourAbstand.Hangwahl, Knopf in SpielwerteLawinen	wählbar, wenn der Spieler führt oder keiner führt	stimmt
+370	Gefahrenlage.cs:90-99	abgegangener Hang ruhig bis Neuschnee	stimmt
+371	SpielwerteLawinen zeigt nur Größe abgegangener Lawinen	Stufe wird nicht gezeigt	stimmt
+372	gefahren.json ueber_wand_tot 0,9, Treffer.cs:40	keine Wahl	stimmt
+380	gefahren.json spalten je_100_m	keine Wahl	stimmt
+381	gefahren.json gefroren, weich, spur; Skier gibt es im Prototyp nicht	Tageszeit und Spur wählbar	stimmt
+382	wissen_lernen.json risikoeinschaetzung	Hinschauen wählbar	stimmt
+383	Lernen.cs:55-97	Fernglas wählbar	stimmt
+384	Gefahrenlage.cs:319-326	keine Wahl	stimmt
+388	gefahren.json anteile, mitgerissen	keine Wahl	stimmt
+389	gefahren.json ueberleben_minuten	keine Wahl	stimmt
+390	gefahren.json graben_minuten	keine Wahl	stimmt
+391	allein_heraus, Treffer.cs:46-69	Suchgerät zählt, wenn beide eins haben	stimmt
+398	Werkzeug grat: Fläche Mitte 333 m2 bei 30 m Länge, also rund 11 m	keine Wahl	stimmt
+399	gefahren.json wechten je_100_m, erkannt_oder_spur_mal	Ausweichen wählbar über Linie	stimmt
+400	Wechten.Zustand, zustand_mal, von_selbst_je_tag	keine Wahl	stimmt
+401	Wechten.Haengt und Losgetreten, SiehtWechte	keine Wahl	stimmt
+359	ExpeditionTag.cs:355-381 rechnet nur für den gerechneten Gipfeltag; dort wird der Spieler nicht gefragt (:424); in texte/de.json kein Satz zum Rückweg	wer selbst geht, bekommt nur die Umkehrzeit, nicht die Einschätzung zur Kraft	Verdacht
+385	Werkzeug schneewissen	Schneegefahr bleibt ohne Hinschauen aktuell	Fund F27

@@ -31,6 +31,8 @@ switch (args.Length > 0 ? args[0] : "")
     case "still": Verschwiegen(args.Length > 1 ? int.Parse(args[1]) : 5); break;
     case "traeger": Traegerzeile(); break;
     case "meinung": ZweiteMeinung(); break;
+    case "grat": Gratbreite(); Gratflaeche(); break;
+    case "schneewissen": Schneewissen(); break;
     case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }
 
@@ -489,4 +491,53 @@ static void ZweiteMeinung()
     string Zeige(double mitte) { var s = new double[berg.N]; s[feld] = mitte; var a = ich.Anzeige(feld, blick, regeln, s); return $"{a.Stufe}, {a.Von} bis {a.Bis}"; }
     ich.Lerne(new[] { feld }, 1); er.Lerne(new[] { feld }, 2);
     Console.WriteLine("vorher: " + Zeige(5)); ich.ErzaehltVon(er); Console.WriteLine("nach dem Erzählen: " + Zeige(5));
+}
+
+// Schneegefahr: Bleibt sie auf der eigenen Karte, auch wenn es seither geschneit hat? (K385)
+static void Schneewissen()
+{
+    var daten = MountainMaster.Tests.Welt.JahrTests.Daten;
+    var gel = new Gelaende(Massiv.Lade(MountainMaster.Tests.Ort.Karte(MountainMaster.Tests.Ort.Eiger)!, new LadeBericht())!);
+    var welt = new MountainMaster.Kern.Welt.WeltAmBerg(daten, gel, 1966, 5);
+    var u = MountainMaster.Kern.Bewegung.Unterwegs.Baue(daten, welt); var g = u.Rechnung.G;
+    var eig = new MountainMaster.Kern.Eigenschaften(daten["eigenschaften_verteilung"], daten["kuerzel"]);
+    var k = new MountainMaster.Kern.Kletterer { Nummer = 1, Vorname = "Probe", Geburtstag = new DateOnly(1935, 1, 1) };
+    var er = new MountainMaster.Kern.Bewegung.Geher(k, new MountainMaster.Kern.Koerper(k, new MountainMaster.Kern.Koerperregeln(daten, eig)), null) { KenntWeg = true };
+    var tage = Enumerable.Range(0, 120).Select(i => new DateOnly(1966, 1, 1).AddDays(i)).ToArray();
+    var felder = Enumerable.Range(0, g.N).Where(i => i % 7 == 0).ToArray();
+    foreach (int f in felder)
+    {
+        var werte = tage.Select(d => u.Gefahren.Echt(f, d, 10).LawineLoesen).ToArray();
+        int leise = Array.FindIndex(werte, w => w > 0 && w < 0.00002); if (leise < 0) continue;
+        int laut = Array.FindIndex(werte, leise + 10, w => w >= 0.001); if (laut < 0) continue;
+        var karte = new MountainMaster.Kern.Welt.EigeneKarte(g.Berg, "er"); karte.Geklettert(new[] { f });
+        Console.WriteLine($"gesehen am {tage[leise]}: {u.Gefahren.Gesehen(f, tage[leise], 10, er, karte).LawineLoesen}");
+        Console.WriteLine($"ohne neues Hinschauen am {tage[laut]}: weiß er {u.Gefahren.Gesehen(f, tage[laut], 10, er, karte).LawineLoesen}, echt {u.Gefahren.Echt(f, tage[laut], 10).LawineLoesen}");
+        return;
+    }
+    Console.WriteLine("kein passendes Feld");
+}
+
+// Wie breit ist ein Gratfeld? (K398, P114: 10 bis 20 Meter)
+static void Gratbreite()
+{
+    var g = new Gelaende(Massiv.Lade(MountainMaster.Tests.Ort.Karte(MountainMaster.Tests.Ort.Eiger)!, new LadeBericht())!);
+    var breiten = new List<double>();
+    for (int f = 0; f < g.N; f++)
+    {
+        if (g.Grat[f] == 0) continue;
+        // Länge eines Gratfelds: halber Weg zu den zwei nächsten Gratnachbarn, Breite ist Fläche durch Länge
+        var d = g.Nachbarn(f).ToArray().Where(n => g.Grat[n] != 0).Select(n => Math.Sqrt(Math.Pow(g.X[n] - g.X[f], 2) + Math.Pow(g.Y[n] - g.Y[f], 2))).OrderBy(x => x).Take(2).ToArray();
+        if (d.Length == 2) breiten.Add(g.Flaeche[f] / ((d[0] + d[1]) / 2));
+    }
+    breiten.Sort();
+    Console.WriteLine($"Gratfelder {breiten.Count}; Breite in Metern: Viertel {breiten[breiten.Count / 4]:0}, Mitte {breiten[breiten.Count / 2]:0}, drei Viertel {breiten[breiten.Count * 3 / 4]:0}");
+}
+
+static void Gratflaeche()
+{
+    var g = new Gelaende(Massiv.Lade(MountainMaster.Tests.Ort.Karte(MountainMaster.Tests.Ort.Eiger)!, new LadeBericht())!);
+    var a = Enumerable.Range(0, g.N).Where(f => g.Grat[f] != 0).Select(f => (double)g.Flaeche[f]).OrderBy(x => x).ToArray();
+    var d = Enumerable.Range(0, g.N).Where(f => g.Grat[f] != 0).SelectMany(f => g.Nachbarn(f).ToArray().Where(n => g.Grat[n] != 0).Select(n => Math.Sqrt(Math.Pow(g.X[n] - g.X[f], 2) + Math.Pow(g.Y[n] - g.Y[f], 2)))).OrderBy(x => x).ToArray();
+    Console.WriteLine($"Fläche Mitte {a[a.Length / 2]:0} m2, Abstand zum Gratnachbarn Mitte {d[d.Length / 2]:0} m, Werte von grat: " + string.Join(",", g.Grat.Distinct().OrderBy(x => x)));
 }
