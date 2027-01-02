@@ -234,3 +234,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | 5A, WM-FUNDE 2 | Trauer nach großem Projekt | Was ein großes Projekt ist | ANNAHME: der Lebenstraum oder das oberste Ziel. So lassen |
 | 02.01.2027 | 5A, WM-FUNDE 2 | Verabredung | Wann sie stattfindet | ANNAHME: am nächsten Sonntag. So lassen |
 | 02.01.2027 | 5A, WM-FUNDE 2 | Babypause | Was leichtes Training ist | ANNAHME: Klettergarten, Ausdauer und Nachholen am Fels. So lassen |
+| 02.01.2027 | 5G, FIX-15 D (V8) | Nachsteiger auf eigene Faust | Was die anderen vorne tun und was Warten kostet | ANNAHME: Sie nehmen ihn mit, wenn er ihnen eng oder Freund ist, sonst gehen sie weiter. Mitnehmen kostet keine Zeit, sie helfen ihm nur, wenn etwas passiert | So lassen |

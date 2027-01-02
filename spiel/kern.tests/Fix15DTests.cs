@@ -271,4 +271,28 @@ public static class Fix15DTests
         Console.WriteLine($"    offen: {offen}; verschwiegen: {still}");
         Ist.Wahr(offen.Length > 0 && offen != still, "was er verschweigt, steht nicht auf der Seite: " + still);
     }
+
+    [Pruefung("gegend")]
+    public static void V8_Wer_vorne_geht_entscheidet_ueber_den_Nachsteiger()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 4); var x = Fix13BKnoepfeTests.Ex(t);
+        const System.Reflection.BindingFlags F = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        void Setze(object o, string name, object wert) { var p = o.GetType().GetProperty(name, F); if (p?.SetMethod is not null) p.SetValue(o, wert); else (o.GetType().GetField($"<{name}>k__BackingField", F) ?? o.GetType().GetField(name, F))!.SetValue(o, wert); }
+        var tag = x.Heute; while (x.Berg.Wetter(tag) != MountainMaster.Kern.Welt.Phase.Gut) tag = tag.AddDays(1); Setze(x, "Heute", tag);
+        var ich = x.Da.First(p => p.M.Spieler); var er = x.Da.First(p => !p.M.Spieler && !p.Hochtraeger);
+        var zuege = MountainMaster.Kern.Entscheiden.Wesen.Ehrgeizig | MountainMaster.Kern.Entscheiden.Wesen.Visionaer; Setze(er.M, "Wesen", zuege); er.M.Steht = _ => MountainMaster.Kern.Entscheiden.Naehe.Eng;
+        for (int i = 0; i < er.M.Wer.Koennen.Length; i++) er.M.Wer.Koennen[i] = 10;
+        Setze(er, "Wo", x.Letztes); Setze(ich, "Wo", x.Letztes);
+        var an = (MountainMaster.Kern.Leiten.Gipfelangriff)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(MountainMaster.Kern.Leiten.Gipfelangriff)); Setze(an, "Leute", new[] { ich.Nummer }); Setze(an, "Helfer", Array.Empty<int>()); Setze(an, "Weg", new[] { x.Letztes }); Setze(x, "Angriff", an);
+        var heute = x.Da.ToDictionary(p => p.Nummer, p => new MountainMaster.Kern.Leiten.Tagesauftrag(p.Nummer, p == ich ? MountainMaster.Kern.Leiten.Tagwerk.Gipfelgang : MountainMaster.Kern.Leiten.Tagwerk.Ruhen, p.Wo, 0));
+        var wer = (System.Collections.IEnumerable)x.GetType().GetMethod("Faustgaenger", F)!.Invoke(x, new object[] { heute })!;
+        Ist.Wahr(wer.Cast<object>().Any(), "jemand will nachsteigen");
+        foreach (int antwort in new[] { 1, 2 })
+        {
+            Setze(x, "_nachsteiger", (x.TagNr, er.Nummer, antwort)); Setze(er, "Heute", MountainMaster.Kern.Leiten.Tagwerk.Ruhen); Setze(er, "Wo", x.Letztes); Setze(er, "WarOben", false);
+            x.GetType().GetMethod("AufEigeneFaust", F)!.Invoke(x, new object[] { heute });
+            Console.WriteLine($"    Antwort {antwort}: {er.Heute}");
+            Ist.Gleich(antwort == 1 ? MountainMaster.Kern.Leiten.Tagwerk.Ruhen : MountainMaster.Kern.Leiten.Tagwerk.AufEigeneFaust, er.Heute, "zurückschicken hält ihn unten");
+        }
+    }
 }

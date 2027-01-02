@@ -518,16 +518,42 @@ public sealed partial class Expedition
     /// <summary>Wer in den oberen Lagern sitzt, nicht ausgewählt ist und einen Grund hat, geht vielleicht ohne Auftrag los (P178).</summary>
     private void AufEigeneFaust(Dictionary<int, Tagesauftrag> heute)
     {
-        if (Angriff is not { } an || Berg.Wetter(Heute) != Phase.Gut || !heute.Values.Any(a => a.Was == Tagwerk.Gipfelgang)) return; var b = Berg.Etappe(Letztes, Heute, false); var chef = Jetzt(Chef);
+        if (Angriff is not { } an || Berg.Wetter(Heute) != Phase.Gut || !heute.Values.Any(a => a.Was == Tagwerk.Gipfelgang)) return; var b = Berg.Etappe(Letztes, Heute, false);
+        bool ichVorne = an.Leute.Any(n => Von(n).M.Spieler);
+        foreach (var (x, vorne) in Faustgaenger(heute).ToArray())
+        {
+            // Wer vorne geht, entscheidet, ob er wartet und ihn mitnimmt, ihn zurückschickt oder allein weitergeht (P178, FIX-15 D). ANNAHME: Alle anderen nehmen nur enge Menschen und Freunde mit
+            var antwort = ichVorne && _nachsteiger.Tag == TagNr && _nachsteiger.Wer == x.Nummer ? _nachsteiger.Was : !ichVorne && an.Leute.Any(n => x.M.Naehe(n) >= Naehe.Freund) ? 0 : 2;
+            if (antwort == 1) continue; var mit = antwort == 0 ? Gipfelteam(an).Append(x).ToArray() : new[] { x }; double hinauf = b.Auf(Tempo(x));
+            x.Heute = Tagwerk.AufEigeneFaust; Melde(vorne == Leiterregeln.Vorne.Niemand ? "berg.auf_eigene_faust" : "berg.hinterher", 9, x.Wo, new[] { x.Nummer }).Mit(("grund", vorne == Leiterregeln.Vorne.Niemand ? "enttaeuscht" : Bergangaben.Wort(vorne))); Folge(x.Nummer, Leiter, Folgeart.AufEigeneFaust); NutzeAb(x, b, new[] { x }, false); Geht(x, Letztes, Letztes + 1, hinauf, 6, .2, b);
+            if (Trifft(x, b, Letztes, 13, mit) || x.M.Koerper.Energie <= 8) { Erreicht(x, Letztes, .5); FehltEiner(new[] { x }); continue; } x.WarOben = true; Erreicht(x, Letztes, 1); Gipfel.Add((Heute, new[] { x.Nummer })); Melde(Berg.OhneGipfel ? "berg.route_fertig" : "berg.gipfel", 15, Letztes, werte: new[] { Ort(Letztes + 1), 15.0 }, dazu: new[] { x.Nummer }); Geht(x, Letztes + 1, Letztes, b.Ab(Tempo(x)), 15, .1, b, true); Trifft(x, b, Letztes, 17, new[] { x }, .6); if (x.M.Lebt) x.Wo = Letztes; FehltEiner(new[] { x });
+        }
+    }
+
+    /// <summary>Wer heute ohne Auftrag losginge, und wer aus seiner Sicht vorne ist. Würfelt nichts.</summary>
+    private IEnumerable<(Expeditionsteilnehmer Wer, Leiterregeln.Vorne Vorne)> Faustgaenger(Dictionary<int, Tagesauftrag> heute)
+    {
+        if (Angriff is not { } an || Berg.Wetter(Heute) != Phase.Gut || !heute.Values.Any(a => a.Was == Tagwerk.Gipfelgang)) yield break; var b = Berg.Etappe(Letztes, Heute, false); var chef = Jetzt(Chef);
         foreach (var x in Da.Where(x => !x.Hochtraeger && !x.M.Spieler && !x.WarOben && x.Wo >= Math.Max(1, Letztes - 1) && !an.Leute.Contains(x.Nummer) && heute[x.Nummer].Was is Tagwerk.Ruhen or Tagwerk.ZumLager).ToArray())
         {
             if (GiltAlsUnmoeglich?.Invoke(this, true) == true && !Visionaer(x)) continue;          // auf eigene Faust hieße ohne Flasche, daran denkt er nicht einmal (P195)
             var p = Jetzt(x); var naehe = an.Leute.Select(n => x.M.Naehe(n)).Max(); var vorne = naehe == Naehe.Eng ? Leiterregeln.Vorne.Eng : RivaleVorne?.Invoke(this) == true ? Leiterregeln.Vorne.Rivale : naehe == Naehe.Freund ? Leiterregeln.Vorne.Freund : Leiterregeln.Vorne.Niemand; double hinauf = b.Auf(Tempo(x)), kosten = Kosten(x, hinauf, b.Ab(Tempo(x)), b);
-            if (!L.Alleingang(p, Umstand(x, Letztes), Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Allein = true, Stunden = hinauf, KaltDanach = KaltNach(x, Letztes, 6, hinauf, b.Ab(Tempo(x)), false) }, chef, x.M.Koerper.Hoehenkrankheit, x.Enttaeuscht, vorne)) continue;
-            x.Heute = Tagwerk.AufEigeneFaust; Melde(vorne == Leiterregeln.Vorne.Niemand ? "berg.auf_eigene_faust" : "berg.hinterher", 9, x.Wo, new[] { x.Nummer }).Mit(("grund", vorne == Leiterregeln.Vorne.Niemand ? "enttaeuscht" : Bergangaben.Wort(vorne))); Folge(x.Nummer, Leiter, Folgeart.AufEigeneFaust); NutzeAb(x, b, new[] { x }, false); Geht(x, Letztes, Letztes + 1, hinauf, 6, .2, b);
-            if (Trifft(x, b, Letztes, 13, new[] { x }) || x.M.Koerper.Energie <= 8) { Erreicht(x, Letztes, .5); FehltEiner(new[] { x }); continue; } x.WarOben = true; Erreicht(x, Letztes, 1); Gipfel.Add((Heute, new[] { x.Nummer })); Melde(Berg.OhneGipfel ? "berg.route_fertig" : "berg.gipfel", 15, Letztes, werte: new[] { Ort(Letztes + 1), 15.0 }, dazu: new[] { x.Nummer }); Geht(x, Letztes + 1, Letztes, b.Ab(Tempo(x)), 15, .1, b, true); Trifft(x, b, Letztes, 17, new[] { x }, .6); if (x.M.Lebt) x.Wo = Letztes; FehltEiner(new[] { x });
+            if (L.Alleingang(p, Umstand(x, Letztes), Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Allein = true, Stunden = hinauf, KaltDanach = KaltNach(x, Letztes, 6, hinauf, b.Ab(Tempo(x)), false) }, chef, x.M.Koerper.Hoehenkrankheit, x.Enttaeuscht, vorne)) yield return (x, vorne);
         }
     }
+    private (int Tag, int Wer, int Was) _nachsteiger;
+    /// <summary>Jemand will dem Spieler auf eigene Faust zum Gipfel nachsteigen, und er hat noch nicht gesagt, was dann geschieht.</summary>
+    public int? Nachsteigerfrage
+    {
+        get
+        {
+            if (Stand != Expeditionsstand.Laeuft || Angriff is not { Zurueck: false } an || !an.Leute.Any(n => Von(n).M.Spieler) || Berg.Wetter(Heute) != Phase.Gut) return null;
+            var x = Faustgaenger(Vorschlag().ToDictionary(a => a.Wer)).Select(f => (int?)f.Wer.Nummer).FirstOrDefault();
+            return x is { } n && (_nachsteiger.Tag != TagNr || _nachsteiger.Wer != n) ? n : null;
+        }
+    }
+    /// <summary>0 warten und mitnehmen, 1 zurückschicken, 2 weitergehen.</summary>
+    public void AntworteNachsteiger(int was) { if (Nachsteigerfrage is { } n) _nachsteiger = (TagNr, n, Math.Clamp(was, 0, 2)); }
 
     // ---- Abend und Nacht ----------------------------------------------------------------------------------------------------------------------------------------
 
