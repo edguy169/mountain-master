@@ -17,6 +17,9 @@ public sealed partial class Leutethema
         Faellig("leute/verschleiss", v => VerschleissKommt(v.Wer, (int)v.Zahl));
         Faellig("leute/tod", v => StirbtImAlter(v.Wer));
         K.Fragen.BeiAntwort("leute/krankenhaus", (f, wahl) => { if (wahl == 1 && K.SpielerLebt) BleibtDaheim((Zustandsart)f.Zahl); });
+        // Verletzt darf man los, aber nicht, ohne dass das Spiel vorher fragt (WM-FUNDE, S F15)
+        Faellig("leute/verletzt_los", v => FragtObVerletztLos((int)v.Zahl)); Auf<FahrtGeplant>(m => MerkeFrage(m.Fahrt)); Auf<FahrtVerschoben>(m => MerkeFrage(m.Fahrt));
+        K.Fragen.BeiAntwort("leute/verletzt_los", (q, wahl) => { if (wahl != 1 || K.Fahrten.Finde((int)q.Zahl) is not { Stand: Fahrtstand.Geplant } f || !f.Leute.Contains(K.Spieler)) return; if (f.Leiter == K.Spieler) K.Fahrten.SageAb(f, Platzgrund.Abgesagt); else K.Fahrten.Heraus(f, K.Spieler, Ausfallgrund.Abgesagt); });
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
@@ -48,6 +51,14 @@ public sealed partial class Leutethema
         }
     }
 
+    private void MerkeFrage(Fahrt f) { if (K.Spieler != 0 && K.SpielerLebt && f.Leute.Contains(K.Spieler) && f.Abreise.AddDays(-1) > K.Heute) Merke(f.Abreise.AddDays(-1), "leute/verletzt_los", 0, f.Nr); }
+    /// <summary>Am Tag davor. Ohne Antwort geht er, denn geplant hat er es selbst und die Verletzung stand dabei.</summary>
+    private void FragtObVerletztLos(int nr)
+    {
+        if (!K.SpielerLebt || K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || !f.Leute.Contains(K.Spieler) || f.Abreise.DayNumber - Tag != 1 || KrankBis(K.Spieler) is not { } bis || bis <= f.Abreise || !KannKlettern(K.Spieler) || K.Fragen.Offen.Any(q => q.Art == "leute/verletzt_los" && q.Zahl == nr)) return;
+        K.Fragen.Stelle("leute/verletzt_los", TextRef.Von("karriere_leute.frage_verletzt_los", ("ziel", K.Regeln.Berge[f.Ziel].Name), ("bis", bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture))), new[] { TextRef.Von("karriere_leute.antwort_trotzdem_los"), TextRef.Von("karriere_leute.antwort_bleibt_hier") }, 0, 0, f.Abreise, 0, nr);
+    }
+
     private void BleibtDaheim(Zustandsart art)
     {
         if (_krank.Finde(K.Spieler) is not { } g) return; int i = g.Leiden.FindIndex(l => l.Art == art);
@@ -63,7 +74,7 @@ public sealed partial class Leutethema
     public bool HatteSchlaganfall(int wer) => _krank.Finde(wer)?.Schlaganfall ?? false;
 
     /// <summary>Losgehen darf man jederzeit, wenn man es riskieren will (P121). Nur aus dem Krankenhaus kommt man nicht heraus. Das gilt für den Spieler, die anderen warten.</summary>
-    private bool DarfTrotzdem(int wer) => _krank.Finde(wer) is { Leiden.Count: > 0 } g && g.Leiden.All(l => l.OhneKrankenhaus || Tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
+    private bool DarfTrotzdem(int wer) => _krank.Finde(wer) is { } g && g.Leiden.All(l => l.OhneKrankenhaus || Tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
 
     // ---- Verletzt ----------------------------------------------------------------------------------------------------------------------------------------
 

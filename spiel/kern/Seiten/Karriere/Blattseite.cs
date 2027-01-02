@@ -79,6 +79,8 @@ public abstract class Blattseite : Karriereseite
     }
     private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), liste und stelle, knoepfe, vorn, unten, klick (die ganze Zeile ist ein Knopf), kopf (Zwischenüberschrift) und balken (0 bis 10), die letzten fehlen ohne), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht), haupt, an und ton), hin (die Überschrift als Knopf, fehlt ohne), zahlen (wie zeilen, nebeneinander), wahl (je name und knoepfe), schilder, neben, gesicht, suche (Text im Suchfeld, fehlt ohne), suchwort (was im leeren Suchfeld steht) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
 
+    /// <summary>Ist er an diesem Tag noch verletzt oder krank? Er darf trotzdem los, aber es steht dabei, bis wann (WM-FUNDE, S F15).</summary>
+    protected IEnumerable<Blattzeile> NochVerletzt(DateOnly ab) { if (K.SpielerLebt && K.Leute.KrankBis(K.Spieler) is { } bis && bis > ab) yield return new Blattzeile(T("karriere_zuhause.gesundheit"), T("karriere_zuhause.verletzt_los", ("tag", F.TagMonat(bis))), "achtung"); }
     /// <summary>Was auf allen Seiten steht, wenn die eigene Figur tot ist.</summary>
     protected Block EndeBlock => new Block("ende", T("karriere_zuhause.ende"), "breit", true, Array.Empty<Blattzeile>()) { Text = new[] { K.Bestand.Finde(K.Spieler) is { Todestag: { } t } m ? T("karriere_zuhause.gestorben", ("name", m.Name), ("tag", F.Tag(t))) : T("karriere_zuhause.niemand") } };
     protected abstract IEnumerable<Block> Bloecke();

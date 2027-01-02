@@ -78,7 +78,7 @@ public sealed class PlanenSeite : Blattseite
             P.Wahl.Bleibt && !K.Zeit.IstHausberg(ich, P.Ziel) ? new(T("karriere_anreise.bleibt_ab"), F.Tag(P.Ab.AddDays(reise.TageHin + P.Tage))) : new(T("karriere_tour.zurueck_am"), F.Tag(bis)),
             new(T("karriere_tour.wie"), T("karriere_tour.stil_" + P.Stil.ToString().ToLowerInvariant())) { Id = "stil", Pfeile = r => { var s = P.Mit.Count == 0 ? new[] { Kletterstil.Ueblich, Kletterstil.Frei, Kletterstil.OhneSeil } : new[] { Kletterstil.Ueblich, Kletterstil.Frei }; P.Stil = s[Schritt(Math.Max(0, Array.IndexOf(s, P.Stil)), r, s.Length)]; } },
             Genehmigung(ich, fehlt), Anreise(ich, reise), Ausruestung(ich), new(T("karriere_tour.kosten"), M(a?.Kosten ?? 0), Art(Fehlt.Geld)), new(T("karriere_tour.hast_du"), M(a?.HatDafuer ?? 0), Art(Fehlt.Geld)), Urlaub(ich, bis),
-        };
+        }; if (NochVerletzt(P.Ab).FirstOrDefault() is { } krank) z.Insert(3, krank);
         var wert = Wert(ich, reise); if (Wertzeile(wert) is { } wz) z.Insert(1, wz);
         // Wer zuhause wartet, warnt schon beim Planen (Anfrage 56), außer er kommt selbst mit
         if (K.Beziehungen.Partner is { } zuhause && !P.Mit.Contains(zuhause.Nummer) && K.Beziehungen.WasSagtDieFamilie(ich, P.Ziel, P.Ab, bis) is not Familienantwort.KeinPartner and var sagt) z.Add(new(K.Bestand[zuhause.Nummer].Kletterer.Vorname, T("karriere_familie.sagt_" + sagt.ToString().ToLowerInvariant()), sagt == Familienantwort.Einverstanden ? "ok" : "achtung"));
