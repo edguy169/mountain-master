@@ -220,8 +220,13 @@ public sealed partial class Spielwerte
     }
     /// <summary>Höchstens drei Namen, dahinter, wie viele es noch sind.</summary>
     private string Aufgezaehlt(IReadOnlyList<Expeditionsteilnehmer> wer) { var n = wer.OrderBy(l => l.Nummer == _t.Ich ? 0 : l.Hochtraeger ? 2 : 1).Select(l => Rufname(l.Nummer)).ToArray(); int viele = n.Length > 4 ? 3 : n.Length; string vorn = string.Join(", ", n.Take(n.Length > viele ? viele : n.Length - 1)); return n.Length == 1 ? n[0] : T("seite.halt_und", ("namen", vorn), ("letzter", n.Length > viele ? T("seite.halt_weitere", ("zahl", n.Length - viele)) : n[^1])); }
-    private const string NochDabei = "noch_dabei"; private const string GipfelTag = "gipfel_tag"; private const string SeilDa = "seil_schaden"; private const string NachsteigerDa = "nachsteiger"; private const string Leihen = "leihen";
-    private (MountainMaster.Kern.AndereTeams.Team Von, MountainMaster.Kern.AndereTeams.Team Wer, bool Darf)? Leihbitte => _kern.Gemeinschaft?.Leihfrage is { } f && ReferenceEquals(f.Von.Expedition, Ex) && Ex is not null ? f : null;
+    private const string NochDabei = "noch_dabei"; private const string GipfelTag = "gipfel_tag"; private const string SeilDa = "seil_schaden"; private const string NachsteigerDa = "nachsteiger"; private const string Leihen = "leihen"; private const string Bitten = "bitten"; private const string Bittantwort = "bitten_antwort"; private bool _bittenJa; private string _bittenWer = "";
+    private (MountainMaster.Kern.AndereTeams.Team Von, MountainMaster.Kern.AndereTeams.Team Wer, bool Darf)? Leihbitte => _kern.Gemeinschaft?.Leihfrage is { } f && MeinTeam(f.Von) ? f : null;
+    private bool MeinTeam(MountainMaster.Kern.AndereTeams.Team t) => Ex is { } x ? ReferenceEquals(t.Expedition, x) : ReferenceEquals(t, _kern.Gemeinschaft?.Spieler);
+    private string NachFremden() => Ex is not null ? NachTag() : _t.Unterwegs ? Seitennamen.AmBerg : TourSeite;
+    /// <summary>Auf der Tour: Will jemand an die eigenen Seile, oder braucht man die eines anderen, wird gefragt.</summary>
+    private string? Fremdfrage => !_t.Unterwegs || Ex is not null ? null : Leihbitte is not null ? Frage(Leihen) : Bitte is not null ? Frage(Bitten) : null;
+    private (MountainMaster.Kern.AndereTeams.Team Von, MountainMaster.Kern.AndereTeams.Team Wer)? Bitte => _kern.Gemeinschaft?.Bittfrage is { } f && MeinTeam(f.Wer) ? f : null;
     private string Leihsatz((MountainMaster.Kern.AndereTeams.Team Von, MountainMaster.Kern.AndereTeams.Team Wer, bool Darf) f) => T(f.Darf ? "seite.leihen_ja_gesagt" : "seite.leihen_nein_gesagt", ("name", Rufname(f.Wer.Sprecher().Nummer)));
     /// <summary>Volle Stunden wie im Satz am Berg (P38).</summary>
     private static int Aufzeit(double uhr) => (((int)Math.Round(uhr, MidpointRounding.AwayFromZero) % 24) + 24) % 24;
@@ -262,6 +267,7 @@ public sealed partial class Spielwerte
         if (x.ZiehtAb && x.Endgrund is { } aus) l.Add(new(T("seite.ende_titel")) { Grund = T("seite.ende_grund", ("grund", Gross(T(Leitentexte.Schluessel(aus))))) });
         if (x.AlleinFrage) l.Add(new(T("seite.spiel_allein_frage"), (T("seite.spiel_entscheiden"), () => Frage(AlleinWeiter))) { Grund = Warumsatz(x) });
         if (Leihbitte is { } lb) l.Add(new(Leihsatz(lb), (T("seite.spiel_entscheiden"), () => Frage(Leihen))));
+        if (Bitte is { } bf) l.Add(new(T("seite.bitten", ("name", Rufname(bf.Von.Sprecher().Nummer))), (T("seite.spiel_entscheiden"), () => Frage(Bitten))));
         if (x.Gipfelfrage is { } gf) l.Add(new(Gipfelsatz(gf), (T("seite.spiel_entscheiden"), () => Frage(GipfelTag))));
         if (x.Seilfrage is { } sk) l.Add(new(Seilsatz(sk), (T("seite.spiel_entscheiden"), () => Frage(SeilDa))));
         if (x.Nachsteigerfrage is { } ns) l.Add(new(Nachsteigersatz(ns), (T("seite.spiel_entscheiden"), () => Frage(NachsteigerDa))));
@@ -585,6 +591,8 @@ public sealed partial class Spielwerte
         if (_t.Frage == Unglueck) { var u = Bau(T("seite.unglueck_titel"), InKarriere || Kind is null ? new[] { T("seite.unglueck_weiter"), T("seite.spiel_heimfahren") } : new[] { T("seite.unglueck_weiter") }); u["gruende"] = Texteliste(_t.Unglueck.Select(Fmt.Lies)); return u; }
         if (_t.Frage == EigenerTag) return Bau(T("seite.spiel_dein_tag", ("was", MeinAuftrag is { } ma ? Aufgabentext(ma.Was, ma.Nach) : "")), new[] { T("seite.eigener_tag_selbst"), T("seite.spiel_heute_bleiben"), T("seite.eigener_tag_ohne") });
         if (_t.Frage == HeimFrage) return Bau(T("seite.heim_frage"), new[] { T("seite.heim_ja"), T("seite.heim_nein") });
+        if (_t.Frage == Bitten && Bitte is { } um) return Bau(T("seite.bitten", ("name", Rufname(um.Von.Sprecher().Nummer))), Enumerable.Range(0, 3).Select(w => T("seite.bitten_" + w)));
+        if (_t.Frage == Bittantwort) return Bau(T(_bittenJa ? "seite.bitten_erlaubt" : "seite.bitten_nein", ("name", _bittenWer)), new[] { T("seite.bitten_weiter") });
         if (_t.Frage == Leihen && Leihbitte is { } bitte) return Bau(Leihsatz(bitte), new[] { T("seite.leihen_so"), T("seite.leihen_ja"), T("seite.leihen_nein"), T("seite.leihen_wissen") });
         if (_t.Frage == GipfelTag && Ex?.Gipfelfrage is { } g) return Bau(Gipfelsatz(g), Gipfelantworten(g));
         if (_t.Frage == NachsteigerDa && Ex?.Nachsteigerfrage is { } steigt) return Bau(Nachsteigersatz(steigt), Enumerable.Range(0, 3).Select(w => T("seite.nachsteiger_" + w)));
@@ -626,7 +634,10 @@ public sealed partial class Spielwerte
             case PlatzVersprochen: if (nr == 0) Einteilen(); return Seitennamen.Expedition;
             case KrankHinauf: if (nr < 0) return Seitennamen.Expedition; if (nr != 0) { foreach (var q in Kranke()) _t.MorgenLeute.Remove(q.Nummer); if (_t.MorgenLeute.Count == 0) return Seitennamen.Expedition; } if (ZumGipfel && Uebergangen().Count > 0) { _t.Frage = PlatzVersprochen; return Seitennamen.Frage; } Einteilen(); return Seitennamen.Expedition;
             case AlleinWeiter: if (nr >= 0) Ex?.GehtAllein(nr == 0); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();
-            case Leihen: if (nr >= 0) _kern.Gemeinschaft?.AntworteLeihen(nr == 0 ? null : nr != 2, nr == 3); return NachTag();
+            case Leihen: if (nr >= 0) _kern.Gemeinschaft?.AntworteLeihen(nr == 0 ? null : nr != 2, nr == 3); return NachFremden();
+            case Bitten:
+                if (nr < 0 || Bitte is not { } wen) return NachFremden(); _bittenWer = Rufname(wen.Von.Sprecher().Nummer); _bittenJa = _kern.Gemeinschaft!.AntworteBitte(nr); return nr >= 2 ? NachFremden() : Frage(Bittantwort);
+            case Bittantwort: return NachFremden();
             case GipfelTag: if (nr < 0 || Ex is not { } gx) return Seitennamen.Expedition; gx.AntworteGipfel(nr); return nr == 0 ? NachTag() : Frage(GipfelTag);
             case NachsteigerDa: if (nr < 0 || Ex is not { } nx) return Seitennamen.Expedition; nx.AntworteNachsteiger(nr); return NachTag();
             case SeilDa: if (nr < 0 || Ex is not { } sx) return Seitennamen.Expedition; sx.AntworteSeil((Seilwahl)Math.Min(nr, 3)); return NachTag();

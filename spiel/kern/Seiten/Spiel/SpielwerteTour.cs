@@ -70,7 +70,7 @@ public sealed partial class Spielwerte
     /// <summary>Die nächste Szene, oder was nach der letzten kommt.</summary>
     private string Weiter()
     {
-        if (Lehre is not null && !_t.Expedition) return LehreWeiter(); if (_kern.Szenen is not { } f) return TourSeite; if (f.Weiter() is not null) return Seitennamen.AmBerg;
+        if (Lehre is not null && !_t.Expedition) return LehreWeiter(); if (_kern.Szenen is not { } f) return TourSeite; if (f.Weiter() is not null) return Fremdfrage ?? Seitennamen.AmBerg;
         if (_t.Erkundet) return NachErkundung(); return _t.Expedition ? NachEtappe() : ZurueckOderSchluss();
     }
 

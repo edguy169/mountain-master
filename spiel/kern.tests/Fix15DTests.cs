@@ -295,4 +295,20 @@ public static class Fix15DTests
             Ist.Gleich(antwort == 1 ? MountainMaster.Kern.Leiten.Tagwerk.Ruhen : MountainMaster.Kern.Leiten.Tagwerk.AufEigeneFaust, er.Heute, "zurückschicken hält ihn unten");
         }
     }
+
+    [Pruefung("gegend")]
+    public static void V9_Der_Spieler_bittet_andere_selbst()
+    {
+        using var t = new GanzeTour(3);
+        t.Klick("neue_tour"); t.Klick("wuerfeln"); t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln"); t.Klick("weiter"); t.Klick("los"); if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var x = t.Kern.Gemeinschaft!; var ich = x.Spieler!; var andere = x.Teams.First(a => a != ich && a.Art == MountainMaster.Kern.AndereTeams.Teamart.Eigen);
+        x.GetType().GetField("_bitte", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(x, ((int, int)?)(andere.Nr, ich.Nr));
+        Ist.Wahr(x.Bittfrage is not null, "die Bitte steht an");
+        Console.WriteLine("    " + t.Hier + " " + t.Werte["jetzt"]?.ToJsonString());
+        for (int i = 0; i < 8 && t.Hier != MountainMaster.Kern.Seiten.Seitennamen.Frage; i++) { if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.AmBerg) t.Klick("wahl", ("nr", 0)); else t.Klick("jetzt", ("nr", t.Werte["jetzt"]!.AsArray()[0]!["nr"]!.GetValue<int>()), ("knopf", 0)); Console.WriteLine("    -> " + t.Hier); }
+        Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.Frage, t.Hier, "der Spieler wird gefragt");
+        Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(300, t.Werte.ToJsonString().Length)]);
+        t.Klick("antwort", ("nr", 0)); Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(200, t.Werte.ToJsonString().Length)]);
+        t.Klick("antwort", ("nr", 0)); Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.AmBerg, t.Hier, "danach geht die Tour weiter"); Ist.Wahr(x.Bittfrage is null, "nur einmal gefragt");
+    }
 }
