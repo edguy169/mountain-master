@@ -4,13 +4,13 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind dreiundzwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind fünfundzwanzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
 3. Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
-Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20). Neu: Am Berg heißt die gebuchte Route anders als zuhause (F21), und die Meldung, dass Freunden etwas passiert ist, sagt nicht was (F23).
+Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20). Neu: Am Berg heißt die gebuchte Route anders als zuhause (F21), und die Meldung, dass Freunden etwas passiert ist, sagt nicht was (F23). Und wer für immer aufgehört hat, kann trotzdem noch Fahrten buchen (F25).
 
 Zu entscheiden: Nach "Load" steht man immer auf der Seite "Trip" oder "Home", nicht auf der Seite von vorher. Ich werte das nicht als Fehler und schlage vor, es so zu lassen.
 
@@ -200,6 +200,23 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** Text `karriere_zuhause.halt_unfallbeifreunden` nennt nur den Namen; ausgelöst u. a. in `Karriere/Leute/LeuteGesundheit.cs:31` und `:54`.
 - **Wo noch:** alle Anlässe, die "Unfall bei Freunden" melden.
 - **Vorschlag:** ein halber Satz mit dem, was war (gestürzt, verletzt, gestorben), und die Leiste führt zur Person.
+
+### F24, Art 7 (Anzeige), Schwere C: Mit zwölf Leuten sind die unteren Kästen der Startseite abgeschnitten
+- **Was der Spieler erlebt:** Die Namensliste in "Your next trip" wächst und drückt "Guiding", "Work and money", "Shape and health" und "Life at home" auf eine Zeile zusammen.
+- **Nachstellen:** Karriere `leben 2005`, Fahrt zur Pumori auf zwölf Leute setzen (Skript `redwm9/proben/mk_extrem.py` für die Art des Eingriffs), Startseite bei 1600x900. Bild `redwm9/bilder/F24_zwoelf.jpg`.
+- **Erwartet:** die Liste endet mit "und 6 weitere", die Kästen bleiben lesbar.
+- **Bekommen:** von den vier Kästen nur die erste Zeile. Mit sehr langen Namen schon bei sechs Leuten, dann nur noch die Überschriften.
+- **Wo noch:** jede Seite, die alle Mitgehenden untereinander nennt. Kalender, Genehmigung und Planung waren in Ordnung.
+- **Vorschlag:** nach vier Namen kürzen.
+
+### F25, Art 1 und 16 (kaputter Ablauf), Schwere B: Nach dem Aufhören kann man weiter Fahrten buchen
+- **Was der Spieler erlebt:** Er hört für immer auf und sieht den Rückblick. Über "Planning", "Home" und die anderen Knöpfe links kommt er in ein Spiel, das so tut, als ginge es weiter: "Plan this trip", "Buy it", "Switch", "Quit", Angebot eines Geldgebers. Die Fahrt wird gebucht, die Partnerin fragt, ob der Eiger gefährlich ist. Los geht sie nie, Zeitknöpfe gibt es nicht mehr.
+- **Nachstellen:** `!karriere leben 1985`, Climbers, Private life, "Stop climbing for good", "Yes", dann Planning, "Plan it", "Buy it", "Plan this trip". Bilder `redwm9/bilder/F25_ende.jpg` und `F25_planen_nach_ende.jpg`.
+- **Erwartet:** nach dem Ende nur noch ansehen, keine Knöpfe, die etwas ändern.
+- **Bekommen:** Ausrüstung gekauft (13.933 M auf 13.138 M), Fahrt angelegt, Frage der Partnerin kommt.
+- **Ursache:** offen.
+- **Wo noch:** Startseite, Arbeit und Geld, Planung. Nach einem Tod nicht nachgestellt.
+- **Vorschlag:** nach dem Ende auf diesen Seiten alle Knöpfe weglassen, die etwas ändern.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
