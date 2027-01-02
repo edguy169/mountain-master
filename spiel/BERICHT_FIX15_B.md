@@ -48,5 +48,6 @@ Ein Gesamtlauf über alle 263 Gruppen, in Teilen. Acht Gruppen ging beim gleichz
 
 **41 Prüfungen sind auch ohne meine Änderungen rot.** Die wichtigsten davon:
 
-- **Absturz:** `ZwillingTests.Nach_dem_Laden_geht_die_Tour_gleich_weiter` und die für die Expedition. Bei der Tour bricht eine Wahl am Berg mit einem Programmfehler ab (`Entscheidung.Stimme`).
+- **Absturz:** `ZwillingTests.Nach_dem_Laden_geht_die_Tour_gleich_weiter` und die für die Expedition. Bei der Tour bricht eine Wahl am Berg mit einem Programmfehler ab (`Entscheidung.Stimme`). Mit dem zuletzt zusammengeführten Stand trifft die Prüfung die Stelle nicht mehr, behoben ist sie nicht.
+- Nach dem Zusammenführen neu rot: `F30_F31_F62_Knoepfe_sagen_etwas` (an der Westflanke zweimal "warten"), vorher bei mir grün. In der Brücke vermerkt.
 - `SeitenTests.Tausende_zufaellige_Klicks...` ist nur noch wegen zu langsamer Klicks rot (Team weiter und Team würfeln über 0,2 Sekunden).

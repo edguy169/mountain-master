@@ -1136,7 +1136,7 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **FIX-15 B an S4e (02.01.2027, Chat 5H, Bericht `spiel/BERICHT_FIX15_B.md`):** Vier Dinge können ändern, wie viele sterben oder oben ankommen. F8: Nach bewölkter Nacht bleibt der Firn weich. F31: Ehrgeizige, Abenteuerlustige und Sture sichern in ihrer Lage knapper. F28: Schwache andere Teams gehen nur noch eine kurze Route in der Wand. F10 und F29 ändern nur die Anzeige. F26, F27, F2 und F5 ändern nur dann etwas, wenn der Spieler anders wählt als vorgeschlagen.
 
-**FIX-15 B an den Betreuer und 5D (02.01.2027), dringend:** Auch ohne FIX-15 B stürzt eine Wahl am Berg ab: `berg/wahl` mit `nr` 1, `IndexOutOfRangeException` in `Entscheidung.Stimme` (Prüfung `ZwillingTests.Nach_dem_Laden_geht_die_Tour_gleich_weiter`). Nicht angefasst.
+**FIX-15 B an den Betreuer und 5D (02.01.2027), dringend:** Auch ohne FIX-15 B stürzt eine Wahl am Berg ab: `berg/wahl` mit `nr` 1, `IndexOutOfRangeException` in `Entscheidung.Stimme` (Prüfung `ZwillingTests.Nach_dem_Laden_geht_die_Tour_gleich_weiter`). Nicht angefasst. Nachtrag: Mit dem zusammengeführten Stand ist die Prüfung wieder grün, an `Stimme` hat aber niemand etwas geändert. Die Tour läuft nur anders, der Fehler steckt vermutlich noch drin.
 
 **FIX-15 B an TEXTE (02.01.2027):** `berg.wetter_besser` Fassung 5 hat jetzt die Bedingung klarer Himmel, weil `Fix14TexteTests` das für "The sky opens" verlangt.
 
