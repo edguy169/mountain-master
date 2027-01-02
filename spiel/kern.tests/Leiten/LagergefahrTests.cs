@@ -48,4 +48,20 @@ public static class LagergefahrTests
         }
         Ist.Wahr(warten > 0, "keiner wartete");
     }
+
+    /// <summary>Hat ein Sturm ein Lager zerlegt, zählt für die Auswege der Weg am nächsten guten Tag, nicht der im Sturm (WETTER).</summary>
+    [Pruefung]
+    public static void Nach_dem_Sturm_zaehlt_der_Weg_am_naechsten_guten_Tag()
+    {
+        const System.Reflection.BindingFlags innen = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance; int geprueft = 0;
+        for (int nr = 1; nr <= 4; nr++)
+        {
+            var (e, b, _) = ExpeditionTests.Baue(nr, 12, 20, spieler: 1); b.Weg = 25; b.Gefaehrlich = 5; while (e.Stand == Expeditionsstand.Laeuft && e.LagerFrage is null && e.TagNr < 40) e.Tag(); if (e.LagerFrage is not { } frage) continue;
+            var wetter = (Phase[])typeof(ExpeditionTests.Testberg).GetField("_wetter", innen)!.GetValue(b)!; var weg = (ICollection<int>)typeof(Expedition).GetField("_zerstoert", innen)!.GetValue(e)!; int heute = e.Heute.DayNumber - new DateOnly(1963, 3, 21).DayNumber;
+            double Gefahr(Phase h, Phase spaeter) { wetter[heute] = h; for (int i = 1; i <= 10; i++) wetter[heute + i] = spaeter; weg.Add(frage.Lager); typeof(Expedition).GetMethod("LagerWeg", innen)!.Invoke(e, null); return e.LagerFrage!.Value.Wege.First(w => w.Art == Kern.Leiten.Auswegart.Reparieren).Gefahr; }
+            double gut = Gefahr(Phase.Gut, Phase.Gut), sturm = Gefahr(Phase.Sturm, Phase.Gut), immer = Gefahr(Phase.Sturm, Phase.Sturm); geprueft++;
+            Ist.Wahr(Math.Abs(gut - sturm) < 1e-9, $"Expedition {nr}: am Sturmtag {sturm:0.0} statt {gut:0.0}"); Ist.Wahr(immer > gut, $"Expedition {nr}: ohne guten Tag in Sicht zählt der Sturm, {immer:0.0} und {gut:0.0}");
+        }
+        Ist.Wahr(geprueft >= 2, $"{geprueft} geprüft");
+    }
 }

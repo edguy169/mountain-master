@@ -82,6 +82,8 @@ Deutlich ist, dass am Everest weniger Teams hinaufkommen. Dort sterben wohl auch
 2. In den Tropen gilt dieselbe Regel wie im Monsun.
 3. K2 und Patagonien bleiben.
 
+Matterhorn und Denali sind vor der Änderung an den Lagern gemessen. Was EICHEN-Q in derselben Nacht an der Expedition geändert hat, ist in keiner Zahl enthalten.
+
 ## Vorschlag an S4e
 Der Plan einer Expedition rechnet mit einem einzigen Tag mit wenig Wind am Gipfel. Mit dem neuen Wind dauert der Aufbau länger, und am Everest läuft mehr Teams die Zeit davon. Besser wäre, mit dem üblichen Wind der Jahreszeit zu planen. In den Abenteuern geht das schon so (`Abenteuerumfeld.WindMal`). Am Plan habe ich nichts geändert.
 
@@ -90,4 +92,21 @@ Der Plan einer Expedition rechnet mit einem einzigen Tag mit wenig Wind am Gipfe
 - Schnee am Manaslu im Frühjahr, es gibt im Projekt keine Messung.
 
 ## Prüfungen
-@@PRUEF@@
+Sieben neue feste Prüfungen, alle grün: zwei zum Wind am Kletterer, je eine zu Regen und Schnee im Himalaya, zur Richtung der Lawinen, zum Wind am K2 und in Patagonien, zur Auswertung am Everest und zur Entscheidung nach einem zerstörten Lager. Alte Spielstände laden, die 320 Karten haben keinen Fehler.
+
+Gelaufen sind nur die betroffenen Prüfungen, kein Gesamtlauf. Alle Prüfungen der Seiten liefen nicht durch, dafür reichte der Speicher dieses Rechners nicht.
+
+**Angepasst:** `Am_Gipfeltag_wird_der_Leiter_gefragt` spielte nur vier feste Expeditionen, mit dem neuen Wind kam keine bis zum Gipfeltag. Jetzt sind es bis zu zehn, und sie ist grün.
+
+**Rot, aber nicht wegen WETTER.** Die ersten fünf bleiben rot, auch wenn ich Wind und Regen auf die alten Werte stelle:
+
+| Prüfung | Was fehlt | Für wen |
+|---|---|---|
+| `VorbereitenTests.Uebriges_Material…` | Nach dem Verschenken wird 1 M zu viel berechnet | WM-LÜCKEN B |
+| `BebenTests.Auf_der_Expedition` | Im Beben geht kein Lager mehr verloren | S4e |
+| `TextwerteTests.Neue_Texte_laufen…` | Ein Probesatz kommt nicht mehr vor | TEXTE |
+| `SpielstandSeitenTests.Zufaellige_Klicks…` | Zu selten von selbst gespeichert, schon länger bekannt | S6 |
+| `Fix14TexteTests.F34_F35_F45…` | Ein Satz vom aufreißenden Himmel kommt bei trübem Wetter | TEXTE |
+| `LawinenSeitenTests.Beben_auf_der_Expedition` | Schon vor WETTER rot | S4e |
+| `Abenteuer14Tests.Saetze_passen…`, `AbenteuertexteTests.Jedes_Ereignis…` | Schon vor WETTER rot | TEXTE |
+

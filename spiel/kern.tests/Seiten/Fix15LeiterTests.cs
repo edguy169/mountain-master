@@ -17,7 +17,7 @@ public static class Fix15LeiterTests
     /// <summary>Spielt, bis die Seite nach dem Gipfeltag fragt.</summary>
     private static GanzeTour? BisZumGipfeltag()
     {
-        foreach (int saat in new[] { 3, 5, 11, 2 })
+        foreach (int saat in new[] { 3, 5, 11, 2, 7, 13, 17, 19, 23, 29 })
         {
             var t = Fix13BKnoepfeTests.Everest(saat); Fix13BKnoepfeTests.Setze(Ex(t), "Funk", true);
             for (int i = 0; i < 400 && t.Kern.Expedition is { Stand: Expeditionsstand.Laeuft }; i++)
