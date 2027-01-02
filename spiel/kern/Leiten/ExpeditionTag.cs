@@ -368,7 +368,7 @@ public sealed partial class Expedition
         // Wer es sich zutraut, geht den Gipfeltag schnell und in einem Zug (Punkt 21)
         if (SchnellerZug(t, b, luft && nimmt.Length == t.Count) is { } eilig) { b = eilig; SchnelleZuege++; }
         var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Auf(t.Max(Tempo)), hinunter = b.Ab(t.Max(Tempo));
-        double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter);
+        double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter) + an.Umkehrversatz;
         // Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor (EICHEN-D)
         // Wie lange es hinauf dauert, schätzt der Leiter, und er irrt sich dabei so weit wie bei den Tagen (P68). Sonst käme nie jemand später an als ausgemacht (EICHEN-N Punkt 5)
         double gedacht = hinauf * (an.Irrt ?? P.Lager.Irrtum(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung), _w.Uniform(-1, 1)));

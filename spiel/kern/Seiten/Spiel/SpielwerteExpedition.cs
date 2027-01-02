@@ -233,8 +233,8 @@ public sealed partial class Spielwerte
     private string Nachsteigersatz(int wer) => T("seite.nachsteiger", ("wer", Rufname(wer)));
     private string Gipfelsatz(Gipfelfrage f) => !f.Leitet ? T("seite.gipfeltag_mit") : T(f.Los < 0 ? "seite.gipfeltag_abend" : "seite.gipfeltag", ("uhr", Fmt.Uhr(Aufzeit(f.Los))), ("um", Fmt.Uhr(Aufzeit(f.Umkehr))));
     /// <summary>Welche Antworten es gibt, als Nummern für <see cref="Leiten.Expedition.AntworteGipfel"/>.</summary>
-    private static int[] Gipfelwahl(Gipfelfrage f) => new[] { 0, 1, 2, 3, 4 }.Where(w => w switch { 0 => true, 1 or 2 => f.Leitet, 3 => !f.Oben, _ => f.Reicht is not null }).ToArray();
-    private IEnumerable<string> Gipfelantworten(Gipfelfrage f) => Gipfelwahl(f).Select(w => T(w switch { 0 => "seite.gipfeltag_so", 1 => "seite.gipfeltag_frueher", 2 => "seite.gipfeltag_spaeter", 3 => "seite.gipfeltag_zu_spaet_" + (int)Ex!.Spaet, _ => "seite.gipfeltag_trotzdem_" + (f.Trotzdem ? 1 : 0) }));
+    private static int[] Gipfelwahl(Gipfelfrage f) => new[] { 0, 1, 2, 5, 6, 3, 4 }.Where(w => w switch { 0 => true, 1 or 2 => f.Leitet, 5 => f.Leitet && f.Versatz > -1, 6 => f.Leitet && f.Versatz < 1, 3 => !f.Oben, _ => f.Reicht is not null }).ToArray();
+    private IEnumerable<string> Gipfelantworten(Gipfelfrage f) => Gipfelwahl(f).Select(w => T(w switch { 0 => "seite.gipfeltag_so", 1 => "seite.gipfeltag_frueher", 2 => "seite.gipfeltag_spaeter", 3 => "seite.gipfeltag_zu_spaet_" + (int)Ex!.Spaet, 5 => "seite.gipfeltag_umkehr_frueher", 6 => "seite.gipfeltag_umkehr_spaeter", _ => "seite.gipfeltag_trotzdem_" + (f.Trotzdem ? 1 : 0) }));
     private string Seilsatz(int etappe) => T("seite.seil_schaden", ("lager", Satzlager(etappe)));
     private static string Mitmachtitel(Mitmachfrage f) => f.Grund switch { Mitmachgrund.Krank => "seite.mitmachen_krank", Mitmachgrund.Todesfall => "seite.mitmachen_tod", Mitmachgrund.NachVersuch => "seite.mitmachen_versuch", _ => "seite.mitmachen_vertrauen" };
     /// <summary>Weiter, unten bleiben, heimgehen. Wer leitet, kann nicht einfach unten bleiben.</summary>

@@ -351,6 +351,7 @@ public static class Fix15DTests
         plane.Invoke(x, null);
         var f = x.Gipfelfrage!; Ist.Wahr(f is not null && f.Reicht == false, "mit 6 von 100 an Kraft sieht er, dass es nicht reicht");
         x.AntworteGipfel(4); Ist.Wahr(x.Gipfelfrage!.Trotzdem, "er darf es übergehen");
+        double um = x.Gipfelfrage!.Umkehr; x.AntworteGipfel(6); x.AntworteGipfel(6); Ist.Gleich(um + 1, x.Gipfelfrage!.Umkehr, "die Umkehrzeit geht um höchstens eine Stunde später");
         Setze(x, "Leiter", team.First(l => !l.M.Spieler).Nummer); plane.Invoke(x, null); var m = x.Gipfelfrage; Ist.Wahr(m is { Leitet: false, Reicht: false }, "auch wer nur mitgeht, sieht die Einschätzung");
         void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
     }
