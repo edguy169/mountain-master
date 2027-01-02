@@ -104,6 +104,8 @@ public abstract class Karriereseite : WerteSeite
     protected static JsonArray Liste(IEnumerable<JsonNode> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     protected static JsonArray Texte(IEnumerable<string> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     /// <summary>Der Name einer Person, leer bei 0.</summary>
+    /// <summary>Für Texte, die für Frauen und Männer verschieden sind, etwa Leiterin und Leiter (TEXTE 3).</summary>
+    protected (string, object) Frau(int wer) => ("frau", K.Bestand.Finde(wer)?.Kletterer.Frau == true ? 1 : 0);
     protected string NameVon(int wer) => K.Bestand.Finde(wer)?.Name ?? "";
     /// <summary>Das Land zu einem deutschen Namen, wie ihn Genehmigungen und Geldgeber führen.</summary>
     protected string Landname(string deutsch)

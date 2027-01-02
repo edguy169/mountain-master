@@ -20,6 +20,9 @@ try
         case "dateien": { string w = Ort.Wurzel(Option("--repo")); using var ds = new Dateiserver(w, Karten.Nebenan(w)); ds.Fehlt += was => Console.Error.WriteLine("fehlt " + was); Console.WriteLine(ds.Adresse); Console.In.ReadToEnd(); return 0; }   // derselbe Dateiserver wie im Fenster, für die Proben der Oberfläche
         case "gleich": GleicheTouren.Lauf(int.Parse(Option("--zahl") ?? "20"), Console.Out); return 0;   // TEXTWERTE: endet dieselbe Tour gleich
         case "textwerte": Textwertliste.Lauf(int.Parse(Option("--zahl") ?? "1000"), int.Parse(Option("--fahrten") ?? "20"), Option("--nach") ?? Path.Combine(Ort.Wurzel(), "spiel", "TEXTWERTE.md"), Console.Out); return 0;   // was die Texte benutzen dürfen
+        case "bergnamen":   // so heißen Routen und Stellen im Spiel. Je Zeile ein Name, nach einem Tabulator die Erstbegeher
+            using (var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(args[1]))) { var b = new MountainMaster.Kern.Szenen.Bergnamen(d.RootElement); foreach (string z in File.ReadLines(args[2])) { var t = z.Split('\t'); Console.WriteLine(b.Menschen(t[0]) + "\t" + (t.Length > 1 ? b.Menschen(t[0], t[1]) : "")); } }
+            return 0;
         case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
         case "rueckzug": MountainMaster.Tests.Eichen.Bergmessung.Rueckzug(Option("--nur") ?? "nordwand7", int.Parse(Option("--zahl") ?? "1000"), Console.Out); return 0;   // umkehren oder weiter, FIX-13 Fund 49
         case "fix13": MountainMaster.Tests.Fix13KnoepfeTests.Zeige(Console.Out); return 0;   // FIX-13 über die Knöpfe

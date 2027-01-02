@@ -7,6 +7,8 @@ public static class Planungstexte
 {
     /// <summary>Ein Ziel aus daten/ziele.json in Worten.</summary>
     public static TextRef Ziel(int nr) => TextRef.Von("karriere_planung.ziel_" + nr.ToString(CultureInfo.InvariantCulture));
+    /// <summary>Das Ziel eines anderen. Ohne die Angabe ist der Spieler gemeint (TEXTE 3).</summary>
+    public static TextRef Ziel(int nr, bool frau) => TextRef.Von("karriere_planung.ziel_" + nr.ToString(CultureInfo.InvariantCulture), ("frau", frau ? 1 : 0));
     public static TextRef Monat(int monat) => TextRef.Von("karriere_planung.monat_" + monat.ToString(CultureInfo.InvariantCulture));
     /// <summary>Warum jemand nicht mitkommt, so wie er es sagen würde.</summary>
     public static TextRef Nein(Neingrund g) => TextRef.Von("karriere_planung.nein_" + Klein(g));

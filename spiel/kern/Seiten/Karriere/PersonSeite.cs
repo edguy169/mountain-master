@@ -81,13 +81,13 @@ public sealed partial class PersonSeite : Karriereseite
         }
         int ich = K.Spieler; if (K.Bestand.Finde(ich) is { } i) yield return Gruppe("", new[] { Zeile(i, "", "") }); if (!K.SpielerLebt) yield break;
         var leute = K.Beziehungen.Bekannte(ich).Select(w => (P: K.Bestand[w], V: K.Beziehungen.WieStehen(ich, w))).OrderByDescending(x => Naehe(x.V)).ThenBy(x => x.P.Name, StringComparer.Ordinal).ToArray();
-        var seil = leute.Where(x => x.V.FesterSeilpartner).ToArray(); if (seil.Length > 0) yield return Gruppe(T(P + "seilpartner"), seil.Select(x => Zeile(x.P, Wort(x.V), Neuigkeit(x.P))));
-        var rest = leute.Where(x => !x.V.FesterSeilpartner).Take(Links).ToArray(); if (rest.Length > 0) yield return Gruppe(T(P + "bekannte"), rest.Select(x => Zeile(x.P, Wort(x.V), Neuigkeit(x.P))));
+        var seil = leute.Where(x => x.V.FesterSeilpartner).ToArray(); if (seil.Length > 0) yield return Gruppe(T(P + "seilpartner"), seil.Select(x => Zeile(x.P, Wort(x.V, x.P.Nummer), Neuigkeit(x.P))));
+        var rest = leute.Where(x => !x.V.FesterSeilpartner).Take(Links).ToArray(); if (rest.Length > 0) yield return Gruppe(T(P + "bekannte"), rest.Select(x => Zeile(x.P, Wort(x.V, x.P.Nummer), Neuigkeit(x.P))));
     }
     internal static bool Passt(string name, string suche) => CultureInfo.InvariantCulture.CompareInfo.IndexOf(name, suche, CompareOptions.IgnoreCase | CompareOptions.IgnoreNonSpace) >= 0;
     private static int Naehe(Verhaeltnis v) => (v.Paar ? 100 : 0) + (v.Familie ? 50 : 0) + (v.Mentor ? 40 : 0) + (v.Schuetzling ? 30 : 0) + 5 * (int)v.Stufe + (v.Rivale ? 12 : 0);
-    private string Wort(Verhaeltnis v) => T(P + "wort_" + (v.Paar ? "paar" : v.Familie ? "familie" : v.Mentor ? "mentor" : v.Schuetzling ? "schuetzling" : v.Rivale && v.Stufe < Freundschaft.EngerFreund ? "rivale" : v.Stufe.ToString().ToLowerInvariant()));
-    private string Beziehungswort(int wer) => K.SpielerLebt && K.Bestand.Lebt(wer) && K.Beziehungen.Kennt(K.Spieler, wer) ? Wort(K.Beziehungen.WieStehen(K.Spieler, wer)) : "";
+    private string Wort(Verhaeltnis v, int wer) => T(P + "wort_" + (v.Paar ? "paar" : v.Familie ? "familie" : v.Mentor ? "mentor" : v.Schuetzling ? "schuetzling" : v.Rivale && v.Stufe < Freundschaft.EngerFreund ? "rivale" : v.Stufe.ToString().ToLowerInvariant()), Frau(wer));
+    private string Beziehungswort(int wer) => K.SpielerLebt && K.Bestand.Lebt(wer) && K.Beziehungen.Kennt(K.Spieler, wer) ? Wort(K.Beziehungen.WieStehen(K.Spieler, wer), wer) : "";
     private string Neuigkeit(Mensch p)
     {
         int w = p.Nummer; if (Ich(w) || !p.Lebt || !K.SpielerLebt) return ""; if (Lebenslauf?.HatGeschrieben(w) == true) return T(P + "hat_geschrieben"); if (!Erfaehrt(w)) return "";
@@ -100,7 +100,7 @@ public sealed partial class PersonSeite : Karriereseite
     internal string Lebensjahre(int von, int? bis) => bis is { } b ? T(P + "von_bis", ("von", Jahr(von)), ("bis", Jahr(b))) : Jahr(von);
     private static string Jahr(int j) => j.ToString(CultureInfo.InvariantCulture);
     private static JsonObject Paar(string name, string wert, string art = "") => new() { ["name"] = name, ["wert"] = wert, ["art"] = art };
-    private string Beruf(int wer) { string b; try { b = K.Geld.Beruf(wer); } catch (KeyNotFoundException) { return ""; } return b.Length == 0 ? "" : Klein(Kern.Texte.Hole(Geldtexte.Beruf(b))); }
+    private string Beruf(int wer) { string b; try { b = K.Geld.Beruf(wer); } catch (KeyNotFoundException) { return ""; } return b.Length == 0 ? "" : Klein(Kern.Texte.Hole(Geldtexte.Beruf(b, K.Bestand.Finde(wer)?.Kletterer.Frau == true))); }
     /// <summary>Mitten im Satz schreibt man auf Englisch klein, auf Deutsch bleibt ein Hauptwort groß.</summary>
     private string Klein(string s) => Kern.Texte.Sprache == "de" || s.Length == 0 ? s : char.ToLowerInvariant(s[0]) + s[1..];
     private JsonArray Reiterliste(string[] reiter, string offen, Mensch? p) => Liste(reiter.Select(r => new JsonObject { ["id"] = r, ["name"] = T(P + "reiter_" + (r == "reden" && p is not null && Ich(p.Nummer) ? "leben" : r), ("wer", p?.Kletterer.Vorname ?? "")), ["an"] = r == offen }));

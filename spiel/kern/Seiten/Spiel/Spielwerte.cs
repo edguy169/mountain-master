@@ -162,5 +162,6 @@ public sealed partial class Spielwerte : ISeitenwerte
         for (int i = _z.Teams[0].Leute.Count; i < 2; i++) Dazu(_z.Teams[0], gewuerfelt: true);
     }
 
+    public bool IchBinFrau => _t.Laeuft || _t.Bericht is not null ? _kern.Kartei.Finde(_t.Ich)?.Frau == true : _z.Teams.Count > 0 && _z.Teams[0].Leute.Count > 0 && _kern.Kartei.Finde(_z.Teams[0].Leute[0])?.Frau == true;
     public JsonObject EigenerKopf() => _t.Laeuft || _t.Bericht is not null ? Gesicht(_t.Ich) : _z.Teams.Count > 0 && _z.Teams[0].Leute.Count > 0 ? Gesicht(_z.Teams[0].Leute[0]) : new JsonObject();
 }

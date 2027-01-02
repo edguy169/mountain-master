@@ -65,7 +65,7 @@ public sealed partial class PersonSeite
         {
             int w = p.Nummer; Frueher(K.Ruhm.ChronikVon(w), K.Ruhm.Leistungen(w).Where(t => t.FahrtNr == 0)); touren = K.Ruhm.TourenVon(w).ToArray();
             for (int i = 0; i < touren.Length; i++) if (KenntTour(w, touren[i])) { var t = touren[i]; var (wie, farbe) = Ausgang(t, w); string neu = K.Ruhm.ChronikVon(w).Where(e => e.Tag == t.Tag && e.Ziel == t.Ziel && e.Art != Chronikart.HoechsterPunkt).OrderBy(e => e.Art).Select(e => ", " + Namen.Als(e.Art)).FirstOrDefault() ?? ""; l.Add(new(t.Tag, F.TagMonatJahr(t.Tag), Namen.Tour(t.Ziel, t.Route) + neu, Mit(t, w), wie, "tour", farbe, i)); }
-            foreach (var e in Lebenslauf?.Leben(w) ?? Array.Empty<Lebensereignis>()) if (Lebenssatz(e) is { Length: > 0 } s) l.Add(new(e.Tag, F.TagMonatJahr(e.Tag), s, "", "", "leben", e.Art is Momentart.Tod or Momentart.Verletzt or Momentart.Schaden or Momentart.HerzOderSchlag ? "achtung" : ""));
+            foreach (var e in Lebenslauf?.Leben(w) ?? Array.Empty<Lebensereignis>()) if (Lebenssatz(e, w) is { Length: > 0 } s) l.Add(new(e.Tag, F.TagMonatJahr(e.Tag), s, "", "", "leben", e.Art is Momentart.Tod or Momentart.Verletzt or Momentart.Schaden or Momentart.HerzOderSchlag ? "achtung" : ""));
         }
         if (_nur == "tagebuch") l.Clear(); if (tagebuch && _nur is "tagebuch" or "alles") l.AddRange(K.Beziehungen.Tagebuch.Select(z => new Zeit(z.Tag, F.TagMonatJahr(z.Tag), Satz(z.Text), "", "", "tagebuch", ""))); if (_nur == "touren") l.RemoveAll(z => z.Art != "tour"); else if (_nur == "leben") l.RemoveAll(z => z.Art != "leben");
         var reihe = _aeltesteZuerst ? l.Select((z, i) => (z, i)).OrderBy(x => x.z.Tag).ThenBy(x => x.i) : l.Select((z, i) => (z, i)).OrderByDescending(x => x.z.Tag).ThenByDescending(x => x.i);
@@ -77,7 +77,7 @@ public sealed partial class PersonSeite
         if (_tour >= 0 && _tour < touren.Length && p is not null && KenntTour(p.Nummer, touren[_tour])) o["tour"] = Tourblatt(touren[_tour], Lebenslauf?.Bericht(p.Nummer, touren[_tour].Ziel, touren[_tour].Tag));
     }
 
-    private (string Wie, string Farbe) Ausgang(Toureintrag t, int w) => t.Tote.Contains(w) ? (T(P + (t.Ausgang == Tourausgang.Verschwunden ? "ging_verschwunden" : "ging_tot")), "achtung") : t.Oben.Contains(w) ? (T(P + (t.Leiter == w && t.Expedition ? "ging_geleitet" : "ging_oben")), "ok")
+    private (string Wie, string Farbe) Ausgang(Toureintrag t, int w) => t.Tote.Contains(w) ? (T(P + (t.Ausgang == Tourausgang.Verschwunden ? "ging_verschwunden" : "ging_tot")), "achtung") : t.Oben.Contains(w) ? (T(P + (t.Leiter == w && t.Expedition ? "ging_geleitet" : "ging_oben"), Frau(w)), "ok")
         : t.Ausgang == Tourausgang.Oben || t.Oben.Count > 0 ? (T(P + "ging_geholfen"), "") : (T(P + "ging_umgekehrt"), "achtung");
 
     /// <summary>Alles, was die Chronik über eine Tour weiß. Von den eigenen Touren dazu der Bericht und das Tagebuch.</summary>
@@ -88,11 +88,11 @@ public sealed partial class PersonSeite
         Dazu("art", string.Join(", ", new[] { t.Expedition ? "art_expedition" : leute.Length == 1 ? "art_allein" : "", t.Winter ? "art_winter" : "", t.Flaschen ? "art_flaschen" : "", t.Ueberschreitung ? "art_ueberschreitung" : "" }.Where(x => x.Length > 0).Select(x => T(P + x))));
         if (t.Bohrhaken >= 1) Dazu("bohrhaken", F.Zahl(t.Bohrhaken)); if (t.Gerettet.Count > 0) Dazu("gerettet", string.Join(", ", t.Gerettet.Select(NameVon)));
         if (b is not null) { z.Clear(); z.AddRange(b.Zeilen.Select(x => Paar(F.Lies(x[0]), F.Lies(x[1])))); }
-        string Rolle(int w) => string.Join(", ", t.Rollen(w).Select(r => T(Ruhmtexte.Name(r).Schluessel)).Concat(t.Tote.Contains(w) ? new[] { T(P + "ging_tot") } : t.Oben.Contains(w) ? new[] { T(P + "ging_oben") } : Array.Empty<string>()));
+        string Rolle(int w) => string.Join(", ", t.Rollen(w).Select(r => T(Ruhmtexte.Name(r).Schluessel, Frau(w))).Concat(t.Tote.Contains(w) ? new[] { T(P + "ging_tot") } : t.Oben.Contains(w) ? new[] { T(P + "ging_oben") } : Array.Empty<string>()));
         return new JsonObject { ["titel"] = Namen.Tour(t.Ziel, t.Route), ["zeit"] = F.TagMonatJahr(t.Tag), ["zeilen"] = Liste(z), ["teile"] = Liste((b?.Teile ?? Array.Empty<(string, string[][])>()).Select(x => new JsonObject { ["titel"] = F.Lies(x.Item1), ["zeilen"] = Liste(x.Item2.Select(y => new JsonObject { ["links"] = F.Lies(y[0]), ["rechts"] = F.Lies(y[1]) })) })), ["leute"] = Liste(leute.Concat(t.Retter.Except(leute)).Where(w => K.Bestand.Finde(w) is not null).Select(w => new JsonObject { ["id"] = Nr(w), ["name"] = NameVon(w), ["was"] = Rolle(w) })) };
     }
 
-    private string Lebenssatz(Lebensereignis e)
+    private string Lebenssatz(Lebensereignis e, int w)
     {
         string wer = e.Art == Momentart.Tod ? "" : NameVon(e.Wer); bool ohne = wer.Length == 0; var mit = ("wer", (object)wer);
         switch (e.Art)
@@ -101,10 +101,10 @@ public sealed partial class PersonSeite
             case Momentart.Mentor: return T(P + "leben_mentor", mit); case Momentart.MentorVorbei: return T(P + "leben_mentorvorbei", mit); case Momentart.Schuetzling: return T(P + "leben_schuetzling", mit);
             case Momentart.Verletzt: return T(P + "leben_verletzt", ("zahl", e.Zahl)); case Momentart.Schaden: return T(P + "leben_schaden", ("was", T(Koerpertexte.Schluessel((Zustandsart)e.Zahl)))); case Momentart.HerzOderSchlag: return Gross(T(Koerpertexte.Schluessel((Zustandsart)e.Zahl)));
             case Momentart.Ehrung: return T(P + "ehrung_" + e.Was); case Momentart.Halbrente: return T(P + "leben_halbrente"); case Momentart.Aufgehoert: return T(P + "leben_aufgehoert"); case Momentart.Comeback: return T(P + "leben_comeback");
-            case Momentart.Umzug: return T(P + "leben_umzug", ("ort", Ort(e.Was))); case Momentart.Beruf: return e.Was.Length == 0 ? "" : T(P + "leben_beruf", ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(e.Was)))); case Momentart.Buch: return T(P + "leben_buch"); case Momentart.Film: return T(P + "leben_film");
-            case Momentart.Traum: return T(P + "leben_traum", ("was", Traum(e.Zahl, e.Was))); case Momentart.Tod: return Gross(Tod(e)); default: return "";
+            case Momentart.Umzug: return T(P + "leben_umzug", ("ort", Ort(e.Was))); case Momentart.Beruf: return e.Was.Length == 0 ? "" : T(P + "leben_beruf", ("beruf", Kern.Texte.Hole(Geldtexte.Beruf(e.Was, K.Bestand.Finde(w)?.Kletterer.Frau == true)))); case Momentart.Buch: return T(P + "leben_buch"); case Momentart.Film: return T(P + "leben_film");
+            case Momentart.Traum: return T(P + "leben_traum", ("was", Traum(w, e.Zahl, e.Was))); case Momentart.Tod: return Gross(Tod(e)); default: return "";
         }
     }
     private static string Gross(string s) => s.Length == 0 ? s : char.ToUpperInvariant(s[0]) + s[1..];
-    private string Traum(int nr, string berg) { string z = Kern.Texte.Hole(MountainMaster.Kern.Karriere.Planung.Planungstexte.Ziel(nr)); return Berg(berg) is { Length: > 0 } b ? z + " (" + b + ")" : z; }
+    private string Traum(int wer, int nr, string berg) { string z = Kern.Texte.Hole(MountainMaster.Kern.Karriere.Planung.Planungstexte.Ziel(nr, K.Bestand.Finde(wer)?.Kletterer.Frau == true)); return Berg(berg) is { Length: > 0 } b ? z + " (" + b + ")" : z; }
 }

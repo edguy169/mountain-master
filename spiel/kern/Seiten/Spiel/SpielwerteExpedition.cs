@@ -677,7 +677,7 @@ public sealed partial class Spielwerte
     private IReadOnlyList<int> Kandidaten(Teamrolle r) => Ex!.Da.Where(l => !l.Hochtraeger && !(r == Teamrolle.Stellvertreter && l.Nummer == Ex.Leiter)).Select(l => l.Nummer).ToArray();
     public JsonObject Rollen() => new()
     {
-        ["zeilen"] = Ex is not { } x ? new JsonArray() : Liste(x.Rollen.OrderBy(r => r.Key).Select(r => new JsonObject { ["id"] = ((int)r.Key).ToString(), ["name"] = T(Leitentexte.Schluessel(r.Key)), ["wert"] = K(r.Value).Name, ["frei"] = KannRollen && Kandidaten(r.Key).Count > 1, ["gesicht"] = Gesicht(r.Value) })), ["kann_aendern"] = KannRollen,
+        ["zeilen"] = Ex is not { } x ? new JsonArray() : Liste(x.Rollen.OrderBy(r => r.Key).Select(r => new JsonObject { ["id"] = ((int)r.Key).ToString(), ["name"] = T(Leitentexte.Schluessel(r.Key), ("frau", K(r.Value).Frau ? 1 : 0)), ["wert"] = K(r.Value).Name, ["frei"] = KannRollen && Kandidaten(r.Key).Count > 1, ["gesicht"] = Gesicht(r.Value) })), ["kann_aendern"] = KannRollen,
     };
     public void RolleAendern(string id, int richtung)
     {
