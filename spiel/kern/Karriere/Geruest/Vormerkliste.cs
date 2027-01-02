@@ -69,6 +69,8 @@ public sealed class Vormerkliste
     /// <summary>Nimmt heraus, was dieser Art zu dieser einen Sache vorgemerkt ist, etwa zu einer Fahrt, die es jetzt an einem anderen Tag gibt.</summary>
     internal void StreicheZu(string art, long zahl) { foreach (var v in _nachNr.Values.Where(v => v.Zahl == zahl && v.Art == art).ToArray()) Streiche(v.Nr); }
 
+    /// <summary>Kommt das heute noch dran?</summary>
+    internal bool KommtHeute(string art) => _tage.TryGetValue(_k.Heute.DayNumber, out var l) && l.Any(v => v.Art == art && _nachNr.ContainsKey(v.Nr));
     public Vormerkung? Finde(long nr) => _nachNr.GetValueOrDefault(nr);
 
     /// <summary>Alles für eine Person, das Nächste zuerst. Sucht durch die ganze Liste, deshalb nur für Seiten und Prüfungen.</summary>

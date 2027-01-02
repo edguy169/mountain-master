@@ -260,6 +260,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .hand { font-family: "Kalam", cursive; font-size: 20px; line-height: 1.35; }
 .moeglich, .aufgabe { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 52px; padding: 6px 18px; border-radius: 4px; text-align: left; font-size: 16px; background: rgba(255, 255, 255, 0.32); border: 1.5px solid var(--strich); color: var(--tinte); }
 .moeglich .was, .aufgabe .was { flex: 1; font-size: 17px; font-weight: 600; }
+.kasten .tabletten .moeglich { background: var(--flaeche); border-color: var(--blau); color: var(--weiss); } .kasten .tabletten .moeglich .dunkelwarnung { color: #F0C27E; }
 .moeglich:disabled { background: #CFC7B5; border-color: #A59C88; color: #5C574B; }
 .aufgabe { min-height: 48px; padding: 6px 16px; font-size: 15px; }
 .aufgabe[aria-pressed="true"], .person[aria-pressed="true"] { background: var(--tinteblau); border-color: var(--tinteblau); color: #F6F3EA; }
@@ -285,7 +286,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .streifen .ding { min-width: 0; } .streifen .ding .knoepfe { flex-wrap: wrap; row-gap: 8px; }
 .expedition .mitte { flex: 1 0 264px; min-height: 0; display: flex; gap: 18px; }
 /* „Was jetzt?“ nimmt den anderen nicht den Platz weg, was nicht passt, lässt sich darin schieben (FIX-14, Punkt 96) */
-.expedition > .jetzt { flex: 0 0 auto; min-height: 120px; max-height: 340px; } .expedition .streifen { height: 100%; } .streifen > .ding, .streifen > .seitlich { min-height: 0; overflow-y: auto; }
+.expedition > .jetzt { flex: 0 0 auto; min-height: 120px; max-height: 420px; } .expedition .streifen { height: 100%; } .streifen > .ding, .streifen > .seitlich { min-height: 0; overflow-y: auto; }
 .bergkarte { width: 760px; flex: none; }
 .bergkarte .blatt { position: relative; padding: 18px 22px; overflow: hidden; }
 .bergkarte .oben { display: flex; align-items: flex-start; gap: 16px; position: relative; z-index: 2; } .bergkarte .oben h2 { flex: 1; }

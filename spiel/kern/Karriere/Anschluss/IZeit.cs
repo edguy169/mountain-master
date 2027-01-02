@@ -107,6 +107,8 @@ public interface IZeit
     string WohntBei(int wer) => "";
     /// <summary>Bis wann er dort im Krankenhaus liegt (P192), null wenn er es nicht tut.</summary>
     DateOnly? ImKrankenhaus(int wer) => null;
+    /// <summary>Er war dort geblieben und ist schon auf dem Heimweg: an diesem Tag ist er zuhause.</summary>
+    DateOnly? HeimAm(int wer) => null;
     /// <summary>Bei welchem Verletzten er dort bleibt, 0 wenn bei niemandem.</summary>
     int WachtBei(int wer) => 0;
     void VerlasstKrankenhaus(int wer) { }

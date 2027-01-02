@@ -2,7 +2,7 @@
 .fotokammer { position: fixed; left: -5000px; top: 0; width: 960px; height: 620px; }
 .fotokammer .berg3d { width: 960px; height: 620px; } .fotokammer .legende, .fotokammer .steuer { display: none; }
 
-.wm .leiste { gap: 24px; } .wm .leiste .ort { overflow: hidden; text-overflow: ellipsis; } .wm .leiste .geld { font-weight: 600; color: var(--weiss); }
+.wm .leiste { gap: 24px; } .wm .leiste > * { flex: none; } .wm .leiste > .ort { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; } .wm .leiste .zeitgrund { color: var(--leise); } .wm .leiste .geld { font-weight: 600; color: var(--weiss); }
 .wm .leiste .zustand { display: flex; align-items: center; gap: 7px; } .wm .leiste .rechtsoben { gap: 9px; } .wm .leiste .klein { height: 44px; background: var(--flaeche); border-color: var(--rand); font-weight: 600; }
 .zeitknopf { height: 44px; padding: 0 18px; border-radius: 4px; border: 0; background: var(--sand); color: var(--schiefer); font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 9px; white-space: nowrap; }
 .zeitknopf:disabled { background: #252C31; color: #78848B; }

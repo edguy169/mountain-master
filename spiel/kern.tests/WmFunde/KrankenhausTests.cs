@@ -23,7 +23,7 @@ public static class KrankenhausTests
     {
         var (k, ich, f, fr) = Zurueck(Pumori, true); var bis = k.Zeit.ImKrankenhaus(ich); Ist.Gleich(k.Heute.AddDays(5), bis!.Value, "fünf Tage"); int wacht = fr.Single(x => k.Zeit.WachtBei(x) == ich); Ist.Gleich(1, fr.Count(x => f.Geblieben.Contains(x)), "nur einer bleibt"); Ist.Wahr(f.Geblieben.Contains(ich), "er fährt nicht mit den anderen");
         k = MountainMaster.Tests.Karriere.Weltprobe.NeuGeladen(k, WeiterspielenTests.MitFragen); Ist.Gleich(bis, k.Zeit.ImKrankenhaus(ich), "nach dem Laden auch"); int konto = k.Geld.Konto(ich); k.Verteiler.Schritt(() => k.Planung.FahrHeim(ich)); Ist.Wahr(k.Zeit.ImKrankenhaus(ich) is not null, "vorher kommt er nicht heim"); Tage(k, 6);
-        Ist.Wahr(k.Zeit.ImKrankenhaus(ich) is null, "entlassen"); int weg = konto - k.Geld.Konto(ich); Console.WriteLine($"       gezahlt {weg} M"); Ist.Wahr(weg >= 150, "fünf Tage zu 30 M und der Flug, gezahlt " + weg); Tage(k, 20); Ist.Gleich("", k.Zeit.WohntBei(ich), "wieder zuhause"); Ist.Gleich("", k.Zeit.WohntBei(wacht), "der andere auch");
+        Ist.Wahr(k.Zeit.ImKrankenhaus(ich) is null, "entlassen"); Ist.Wahr(k.Zeit.HeimAm(ich) >= k.Heute || k.Zeit.WohntBei(ich).Length == 0, "auf dem Heimweg steht, wann er daheim ist"); int weg = konto - k.Geld.Konto(ich); Console.WriteLine($"       gezahlt {weg} M"); Ist.Wahr(weg >= 150, "fünf Tage zu 30 M und der Flug, gezahlt " + weg); Tage(k, 20); Ist.Gleich("", k.Zeit.WohntBei(ich), "wieder zuhause"); Ist.Gleich("", k.Zeit.WohntBei(wacht), "der andere auch");
     }
 
     [Pruefung]
@@ -38,5 +38,17 @@ public static class KrankenhausTests
     public static void Wer_nicht_bleiben_will_zahlt_nur_was_er_da_war()
     {
         var (k, ich, _, _) = Zurueck(Pumori, true); var q = k.Fragen.Offen.Single(x => x.Art == "leute/krankenhaus"); Tage(k, 1); k.Fragen.Beantworte(q.Nr, 1); Ist.Wahr(k.Zeit.ImKrankenhaus(ich) is null, "er geht"); Tage(k, 20); Ist.Gleich("", k.Zeit.WohntBei(ich), "und ist zuhause");
+    }
+
+    /// <summary>5E N7: Auf dem Weg ins Krankenhaus gilt weiter, wie lange jemand durchhält (P178).</summary>
+    [Pruefung]
+    public static void Wer_zu_lange_getragen_wird_stirbt_vor_dem_Krankenhaus()
+    {
+        foreach (bool lange in new[] { false, true })
+        {
+            var (k, ich, _, fr) = Lage(50000); var f = Plane(k, ich, new[] { ich, fr[0], fr[1] }, Pumori, Expeditionsart.Alpinstil, 1); Raeume(k); Innen.Setze(f, "<Stand>k__BackingField", Fahrtstand.AmBerg); k.Verteiler.Schritt(() => { k.Verteiler.Melde(new AmBergVerletzt(fr[0], Zustandsart.Beinbruch, Stufe.SehrSchwer, 90)); k.Leute.Verletze(fr[0], k.Heute.AddDays(90), (int)Stufe.SehrSchwer); });
+            if (lange) Innen.Feld<System.Collections.Generic.Dictionary<int, double>>(k.Zeit, "_verletztSeit")[fr[0]] = 30; double weg = k.Zeit.Reise(ich, Pumori, f.Abreise).Gehtage; k.Verteiler.Schritt(() => k.Fahrten.VomBerg(f, new Bergergebnis(Array.Empty<int>(), null))); Console.WriteLine($"       {weg} Gehtage, lebt {k.Bestand.Lebt(fr[0])}");
+            Ist.Gleich(!lange || weg <= 6, k.Bestand.Lebt(fr[0]), "nur wer zu lange unterwegs ist, stirbt"); if (k.Bestand.Lebt(fr[0])) Ist.Wahr(k.Zeit.ImKrankenhaus(fr[0]) is not null, "sonst Krankenhaus");
+        }
     }
 }

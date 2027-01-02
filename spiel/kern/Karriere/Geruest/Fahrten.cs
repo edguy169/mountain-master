@@ -37,6 +37,8 @@ public sealed record Bergergebnis(IReadOnlyList<int> Oben, DateOnly? Gipfeltag, 
 {
     /// <summary>Hatte das Team Flaschen: wer trotzdem ohne ging (EICHEN-P). Hatte es keine, gingen alle ohne.</summary>
     public IReadOnlyList<int> Ohne { get; init; } = Array.Empty<int>();
+    /// <summary>Wer eine Linie bis an ihr Ende geklettert ist, auch wenn dort kein Gipfel war oder er danach starb. Leer, wenn es dieselben sind wie <see cref="Oben"/>.</summary>
+    public IReadOnlyList<int> Durch { get; init; } = Array.Empty<int>();
     /// <summary>War er ohne Flasche unterwegs?</summary>
     public bool OhneFlasche(int wer) => !Flaschen || Ohne.Contains(wer);
     /// <summary>Hat es wenigstens einer ohne geschafft, oder, wenn keiner oben war, ohne versucht?</summary>

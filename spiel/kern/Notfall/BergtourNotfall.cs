@@ -331,8 +331,10 @@ public sealed partial class Bergtour
     {
         if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false;
         // Auch ein vergeblicher Einsatz kostet, aber nicht jeder neue Ruf: Erholt er sich immer wieder, bevor jemand da ist, ist das derselbe Einsatz (WM-FUNDE V F3)
-        if (n.Retter == 0 && n.Fluege == 0) { if (g.UmsonstGerufen.Contains(n.Wer)) return; g.UmsonstGerufen.Add(n.Wer); }
-        Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
+        if (n.Retter == 0 && n.Fluege == 0) { if (g.UmsonstGerufen.Contains(n.Wer) || g.UmsonstGerufen.Contains(SucheBezahlt)) return; g.UmsonstGerufen.Add(n.Wer); }
+        // Hat dieselbe Rettung sie vorher gesucht, ist der Einsatz schon bezahlt, es kommen nur noch die Flüge dazu (5E N10)
+        double kosten = Rettung.Dienst.Kosten(n.Fluege); if (g.UmsonstGerufen.Remove(SucheBezahlt)) kosten = Math.Max(0, kosten - Rettung.Dienst.Kosten(0));
+        Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, kosten, new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
 
     // ---- Der Trupp steigt auf (P151) ---------------------------------------------------------------------------------------------------------------------
 

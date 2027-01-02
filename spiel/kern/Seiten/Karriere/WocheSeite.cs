@@ -45,7 +45,7 @@ public sealed class WocheSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(_entwurf is null ? Array.Empty<string>() : new[] { T("karriere_woche.noch_nicht") }).Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
+        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(_entwurf is null ? Array.Empty<string>() : new[] { T("karriere_woche.noch_nicht") }).Concat((K.Zeit.ImKrankenhaus(Ich) ?? K.Zeit.HeimAm(Ich)) is { } bis ? new[] { T("karriere_woche.erst_daheim", ("tag", F.TagMonat(bis))) } : Array.Empty<string>()).Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
         yield return Wahl(); yield return Form(); yield return Nur();
     }
     private IEnumerable<Knopf> Felder() { for (int i = 0; i < 7; i++) for (int j = 0; j < 2; j++) { int tag = i, h = j; yield return Zeigt($"feld{i}_{j}", "", () => (_tag, _haelfte, _einmal) = (tag, h, default), !Einmal && _tag == i && _haelfte == j); } }

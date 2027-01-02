@@ -13,6 +13,19 @@ public sealed partial class Zeitthema
     private sealed record Liegt(int Fahrt, DateOnly Ab, DateOnly Bis, double MAmTag, int Plaetze, bool Versichert, int Begleiter);
     private readonly SortedDictionary<int, Liegt> _klinik = new();
     public DateOnly? ImKrankenhaus(int wer) => _klinik.TryGetValue(wer, out var l) ? l.Bis : null;
+    public DateOnly? HeimAm(int wer) => _bleibt.ContainsKey(wer) ? K.Vormerkliste.Fuer(wer).FirstOrDefault(v => v.Art == "zeit/heim")?.Tag : null;
+    /// <summary>
+    /// Auf dem Weg ins Krankenhaus gilt weiter, wie lange jemand durchhält (P178, P192). Er ist versorgt, deshalb zählt eine Spalte mehr, ein sehr schwer Verletzter also wie mit Biwakzeug, und zu essen gibt es genug.
+    /// ANNAHME: Gezählt werden die Tage vom Berg bis zur Straße, höchstens so viele, wie er die Verletzung schon hat, und nur wer nicht mehr gehen kann. Von der Straße bis ins Krankenhaus kommt kein Tag dazu
+    /// </summary>
+    private bool StirbtUnterwegs(Fahrt f, Koerper k, Stufe stufe)
+    {
+        if (stufe < Stufe.SehrSchwer || k.Gehen.Kann == Kann.Selbst) return false; double weg = Math.Ceiling(K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage * FernR.RueckmarschMal), seit = k.Leiden.Where(l => l.Stufe == stufe).Select(l => l.Tage).DefaultIfEmpty(0).Max();
+        return Math.Min(weg, Math.Max(seit, _verletztSeit.GetValueOrDefault(k.Wer.Nummer))) > K.Kern.Leiterregeln.Krise.HaeltDurch(0, Leiten.Schutz.Biwak);
+    }
+    /// <summary>Wie lange die Leute des Spielers ihre schwerste Verletzung schon haben, wenn sie vom Berg kommen. In der Welt beginnt sie erst mit diesem Tag.</summary>
+    private readonly Dictionary<int, double> _verletztSeit = new();
+
     /// <summary>Bei wem er im Krankenhaus bleibt, 0 wenn bei niemandem.</summary>
     public int WachtBei(int wer) => _klinik.FirstOrDefault(x => x.Value.Begleiter == wer).Key;
 
@@ -23,11 +36,14 @@ public sealed partial class Zeitthema
         var wo = Strasse(f.Ziel, K.Heute.Year); foreach (int w in f.Leute.ToArray())
         {
             if (!K.Bestand.Lebt(w) || _klinik.ContainsKey(w) || f.Geblieben.Contains(w)) continue; var k = K.Leute.KoerperFuerTour(w); var stufe = Koerperregeln.Schlimmste(k); int tage = K.Kern.Koerperregeln.Krankenhaus(stufe); string heim = Wohnort(w).Land;
-            var r = K.Kern.Notfallregeln.Heimweg.Verletzt(stufe, k.Gehen.Kann != Kann.Selbst, tage, wo.Land == "USA" ? "USA" : "", K.Heute.Year); if (r.Krankenhaustage == 0) continue; double amTag = r.KrankenhausM / r.Krankenhaustage; bool versichert = K.Geld.Versichert(w, f.Nr);
+            var r = K.Kern.Notfallregeln.Heimweg.Verletzt(stufe, k.Gehen.Kann != Kann.Selbst, tage, wo.Land == "USA" ? "USA" : "", K.Heute.Year); if (r.Krankenhaustage == 0) continue;
+            if (StirbtUnterwegs(f, k, stufe)) { if (K.SpielerLebt) K.Beziehungen.Notiere(w, TextRef.Von(w == K.Spieler ? "karriere_reise.tod_unterwegs_du" : "karriere_reise.tod_unterwegs", ("name", K.Bestand[w].Name))); K.Leute.Stirbt(w, Todesart.AmBerg, f.Ziel, Todesursache.Verletzung); continue; } double amTag = r.KrankenhausM / r.Krankenhaustage; bool versichert = K.Geld.Versichert(w, f.Nr);
             // Im eigenen Land liegt er fast vor der Haustür, da bleibt niemand dort. Was es kostet, hängt am Land
             if (wo.Land == heim) { if (!versichert && !K.Geld.ZahltZuhause(w, heim, Z.Reisen.Europa(Wohnort(w)))) K.Geld.BezahleKrankenhaus(w, (int)Math.Round(r.KrankenhausM), r.Krankenhaustage, 0, false); continue; }
             var bis = K.Heute.AddDays(r.Krankenhaustage); int wacht = r.Begleiter == 0 ? 0 : f.Leute.Where(x => x != w && K.Bestand.Lebt(x) && !f.Geblieben.Contains(x) && Koerperregeln.Schlimmste(K.Leute.KoerperFuerTour(x)) < Stufe.Schwer).OrderBy(x => x == K.Spieler).ThenBy(x => !K.Fahrten.Frei(x, f.Rueckkehr, bis, f)).ThenByDescending(x => K.Beziehungen.Vertrauen(x, w)).ThenBy(x => x).FirstOrDefault();
             _klinik[w] = new(f.Nr, K.Heute, bis, amTag, r.Plaetze, versichert, wacht); Merke(bis, "zeit/klinik", w); K.Fahrten.BleibtDort(f, w); if (wacht != 0) K.Fahrten.BleibtDort(f, wacht); Melde(new InsKrankenhaus(w, f.Ziel, wacht));
+            // Wer im Krankenhaus liegt oder dort wacht, muss nicht mehr sagen, ob er heim will (5E N6)
+            if (K.Spieler == w || K.Spieler == wacht) foreach (var q in K.Fragen.Offen.Where(q => q.Art is "planung/weiter" or "planung/weiter_mit" or "planung/tour").ToArray()) K.Fragen.NimmZurueck(q.Nr);
             if (K.SpielerLebt && K.Spieler == wacht) K.Beziehungen.Notiere(w, TextRef.Von("karriere_reise.wacht_bei", ("name", K.Bestand[w].Name), ("tage", r.Krankenhaustage)));
         }
     }

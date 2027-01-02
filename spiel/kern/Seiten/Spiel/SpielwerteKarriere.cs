@@ -267,7 +267,7 @@ public sealed partial class Spielwerte
     private string NachKarrieretour()
     {
         if (IstAbenteuer) return NachAbenteuer(); HebeBerichtAuf(); if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
-        bool lebt = !_kern.Koerper(_t.Ich).Tot; if (lebt && f.Art == Fahrtart.Expedition && !Firma && _t.Expedition && _kern.Expedition is not null && _kern.KarriereRueckmarsch() is { } m) { _z.Ergebnis = new Zwischenergebnis { Oben = e.Oben.ToList(), Gipfeltag = e.Gipfeltag, Route = e.Route, NeueRoute = e.NeueRoute, Flaschen = e.Flaschen, Ohne = e.Ohne.ToList() }; _t = new Tourstand(); return m.Angekommen ? KarriereZurueck() : Karriereseitennamen.Reise; }
+        bool lebt = !_kern.Koerper(_t.Ich).Tot; if (lebt && f.Art == Fahrtart.Expedition && !Firma && _t.Expedition && _kern.Expedition is not null && _kern.KarriereRueckmarsch() is { } m) { _z.Ergebnis = new Zwischenergebnis { Oben = e.Oben.ToList(), Gipfeltag = e.Gipfeltag, Route = e.Route, NeueRoute = e.NeueRoute, Flaschen = e.Flaschen, Ohne = e.Ohne.ToList(), Durch = e.Durch.ToList() }; _t = new Tourstand(); return m.Angekommen ? KarriereZurueck() : Karriereseitennamen.Reise; }
         if (Rueckweg() is > 0 and var tage && lebt) Kw!.FolgeDemBerg(Kw.Heute.AddDays(tage)); return KarriereFertig(e);
     }
     /// <summary>Der Bericht und das Tagebuch der Tour kommen in den Lebenslauf, dort liest man sie später nach.</summary>
@@ -276,7 +276,7 @@ public sealed partial class Spielwerte
         if (_t.Bericht is not { } b || Kw is null || Th is not { } th || _t.Abenteuer is not null) return; SchreibeFest();
         th.HebeAuf(new(_t.Ich, _z.Berg, _t.Beginn.DayNumber, Math.Max(b.Tag.DayNumber, _t.Beginn.DayNumber), _t.Zeilen!.Select(z => new[] { z[0], z[1] }).ToArray(), NachTagen(_t.Tagebuch).Select(g => (Fmt.Fest(() => Fmt.Tag(g.Key)), g.OrderBy(z => z.Uhr).Select(z => new[] { Fmt.Fest(() => Fmt.Uhr(z.Uhr)), z.Text }).ToArray())).ToArray()));
     }
-    private string KarriereZurueck() { var e = _z.Ergebnis is { } x ? new Bergergebnis(x.Oben, x.Gipfeltag, x.Route, x.NeueRoute, x.Flaschen) { Ohne = x.Ohne } : Bergergebnis.Umgekehrt; return KarriereFertig(e); }
+    private string KarriereZurueck() { var e = _z.Ergebnis is { } x ? new Bergergebnis(x.Oben, x.Gipfeltag, x.Route, x.NeueRoute, x.Flaschen) { Ohne = x.Ohne, Durch = x.Durch } : Bergergebnis.Umgekehrt; return KarriereFertig(e); }
 
     /// <summary>Was die Tour gebracht hat, in der Form, die die Welt versteht. Gerechnet hat es der Kern am Berg.</summary>
     private Bergergebnis Karriereergebnis()
@@ -286,11 +286,11 @@ public sealed partial class Spielwerte
         if (_t.Expedition && _kern.Expedition is { } x)
         {
             var durch = x.Leute.Where(l => l.WarOben && !l.Hochtraeger && dabei.Contains(l.Nummer)).Select(l => l.Nummer).Order().ToArray(); if (durch.Length == 0) return new Bergergebnis(Array.Empty<int>(), null, route); if (route.Length == 0) route = Eigenlinie();
-            return new Bergergebnis(x.Berg.OhneGipfel ? Array.Empty<int>() : durch, x.Gipfel.Count > 0 ? x.Gipfel.Min(p => p.Tag) : Kw!.Heute, route, Neu(route), x.Plan.Flaschen) { Ohne = x.Plan.Ohne.ToArray() };
+            return new Bergergebnis(x.Berg.OhneGipfel ? Array.Empty<int>() : durch, x.Gipfel.Count > 0 ? x.Gipfel.Min(p => p.Tag) : Kw!.Heute, route, Neu(route), x.Plan.Flaschen) { Ohne = x.Plan.Ohne.ToArray(), Durch = durch };
         }
         if (_kern.Bergtour is not { } t || t.Verlauf.Stuecke.Count == 0) return new Bergergebnis(Array.Empty<int>(), null, route);      /* auch wer früh umkehrt, war auf der zuletzt gewählten Route (WM-FUNDE, S F24) */ var v = t.Verlauf; int ziel = _t.OhneRoute ? -1 : _kern.Ansicht.LinieAus(Planlinie).Ziel; var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
         var oben = v.Gipfel.SelectMany(p => p.Leute).Where(dabei.Contains).Distinct().Order().ToArray(); DateOnly? tag = oben.Length > 0 ? v.Gipfel.Min(p => p.Tag) : bis.Length > 0 ? bis.Min(s => s.Tag) : null; if (tag is null) return new Bergergebnis(oben, null, route, false, v.Stuecke.Any(s => s.MitFlasche.Length > 0), Wertung(v)) { Ohne = Ohne() };
-        if (route.Length == 0) route = v.Ziellinie ?? ""; return new Bergergebnis(oben, tag, route, bis.Length > 0 && Neu(route), v.Stuecke.Any(s => s.MitFlasche.Length > 0), Wertung(v)) { Ohne = Ohne() }; int[] Ohne() => dabei.Where(n => !v.Stuecke.Any(s => s.MitFlasche.Contains(n))).ToArray();
+        if (route.Length == 0) route = v.Ziellinie ?? ""; return new Bergergebnis(oben, tag, route, bis.Length > 0 && Neu(route), v.Stuecke.Any(s => s.MitFlasche.Length > 0), Wertung(v)) { Ohne = Ohne(), Durch = bis.SelectMany(s => s.Leute).Where(dabei.Contains).Distinct().Order().ToArray() }; int[] Ohne() => dabei.Where(n => !v.Stuecke.Any(s => s.MitFlasche.Contains(n))).ToArray();
     }
     private Wert.Tourergebnis? Wertung(Tourverlauf v) { var w = _kern.TourwertungFuer(n => _kern.Kartei.Finde(n)?.Frau == true).Rechne(v); return w.Leute.Count > 0 && w.Beste is not null ? w : null; }
     /// <summary>Unter welcher Kennung eine eigene Linie im Linienbuch steht. Auf einer Expedition trägt sie erst das Ende ein.</summary>
@@ -350,4 +350,4 @@ public sealed partial class Spielwerte
 }
 
 /// <summary>Was oben herauskam, solange die Expedition noch auf dem Rückmarsch ist.</summary>
-public sealed class Zwischenergebnis { public List<int> Oben { get; set; } = new(); public DateOnly? Gipfeltag { get; set; } public string Route { get; set; } = ""; public bool NeueRoute { get; set; } public bool Flaschen { get; set; } public List<int> Ohne { get; set; } = new(); }
+public sealed class Zwischenergebnis { public List<int> Oben { get; set; } = new(); public DateOnly? Gipfeltag { get; set; } public string Route { get; set; } = ""; public bool NeueRoute { get; set; } public bool Flaschen { get; set; } public List<int> Ohne { get; set; } = new(); public List<int> Durch { get; set; } = new(); }

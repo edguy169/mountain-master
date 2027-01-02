@@ -32,7 +32,7 @@ public sealed class ReiseSeite : Blattseite
             : abenteuer ? new[] { new Knopf(da ? "packen" : "zum_berg", T("karriere_reise.packen"), () => da ? Seitennamen.Proviant : S?.KarriereZumBerg(), "", true) }
             : !da ? new[] { new Knopf("zum_berg", T(f.Art == Fahrtart.Expedition && !firma && Math.Ceiling(zuFuss) >= 1 ? "karriere_reise.losmarschieren" : "karriere_reise.zum_berg"), () => S?.KarriereZumBerg(), "", true) }.Concat(firma ? new[] { new Knopf("ohne_mich", T("karriere_reise.ohne_mich"), () => S?.KarriereLaufenLassen()) } : Array.Empty<Knopf>()).ToArray()
             : new[] { new Knopf("packen", T("karriere_reise.packen"), () => Seitennamen.Packliste, "", true), new Knopf("route", T("karriere_reise.route"), () => Kern.Ansicht.Beginne(Kern.Werte.GeplanteRoute), f.Leiter == K.Spieler ? "" : T("karriere_fahrt.nur_leiter", ("name", NameVon(f.Leiter)))) };
-        fahrt.AddRange(NochVerletzt(K.Heute)); yield return new Block("da", T(da && !abenteuer ? "karriere_reise.am_fuss" : "karriere_reise.angekommen"), "links", false, fahrt, knoepfe) { Text = nicht.Length > 0 ? new[] { T("karriere_reise.nicht_" + nicht) } : Array.Empty<string>() };
+        fahrt.AddRange(NochVerletzt(K.Heute)); yield return new Block("da", T(da && !abenteuer ? "karriere_reise.am_fuss" : f.Leute.Count(K.Bestand.Lebt) > 1 ? "karriere_reise.angekommen" : "karriere_reise.angekommen_allein"), "links", false, fahrt, knoepfe) { Text = nicht.Length > 0 ? new[] { T("karriere_reise.nicht_" + nicht) } : Array.Empty<string>() };
         if (foto is not null) yield return new Block("bild", "", "rechts", true, Array.Empty<Blattzeile>()) { Foto = foto };
     }
 

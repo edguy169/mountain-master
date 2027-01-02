@@ -70,8 +70,9 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage) + (K.Expeditionen.Anmarsch(f.Nr)?.Ruhetage ?? 0) /* Ruhetage auf dem Hinweg gelten für alle */, zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null && !WartetAufDach(y)); _fahrten[f.Nr] = Neu(f, karte, route, ab, bis < ab ? ab : bis, zurueck, gross, schluss);
-        if (!wartet) Merke(K.Heute, "fern/rechnen");
+        _fahrten[f.Nr] = Neu(f, karte, route, ab, bis < ab ? ab : bis, zurueck, gross, schluss);
+        // Ob die Rechnung schon vorgemerkt ist, sagt nur die Merkliste. Wer auf die große Expedition wartet, ist auch unberechnet, und daraus darf niemand schließen, sie komme noch (WM-NACHFIX, 5E N1)
+        if (!K.Vormerkliste.KommtHeute("fern/rechnen")) Merke(K.Heute, "fern/rechnen");
     }
 
     public int? TageNachPlan(Fahrt f)

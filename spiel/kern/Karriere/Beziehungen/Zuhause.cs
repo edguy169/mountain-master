@@ -16,6 +16,7 @@ public sealed partial class Beziehungsthema
         K.Fragen.Stelle("beziehungen/" + art, MitNaehe(text, von), antworten, vorschlag, ohne, bis, von, zahl, angabe, grund);
 
     public void Notiere(int wer, TextRef text) => Schreibe(wer, text);
+    public void NotiereAm(DateOnly tag, int wer, TextRef text) => Schreibe(wer, text, tag);
     public string Naehe(int wer)
     {
         int ich = K.Spieler; if (ich == 0 || wer == 0 || wer == ich || K.Bestand.Finde(wer) is null) return "";

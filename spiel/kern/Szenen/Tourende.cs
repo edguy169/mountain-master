@@ -79,10 +79,12 @@ public sealed partial class Szenenfolge
     /// <summary>Der höchste Punkt zählt mit, wo sie rasteten, schliefen und starben, nicht nur die fertig gegangenen Stücke (FIX-13, Fund 98).</summary>
     private double Hoechstes(int wer)
     {
-        var g = _k.Gelaende!; var v = _t.Verlauf; double h = Math.Max(v.HoechsterPunkt(wer) ?? 0, g.Z[v.Ausgangspunkt]);      // auch der Ausgangspunkt zählt (WM-FUNDE, S F26)
-        foreach (var r in v.Rasten) if (!r.AmAusgangspunkt && Array.IndexOf(r.Leute, wer) >= 0) h = Math.Max(h, g.Z[r.Feld]); foreach (var x in v.Vorfaelle) if (x.Kletterer == wer && x.Feld >= 0) h = Math.Max(h, g.Z[x.Feld]);
-        foreach (var s in Tagebuch) if (s.Feld >= 0 && !v.NachBebenHeim) h = Math.Max(h, g.Z[s.Feld]); return h;
+        var g = _k.Gelaende!; var v = _t.Verlauf; double h = Math.Max(v.HoechsterPunkt(wer) ?? 0, Genannt(v.Ausgangspunkt));      // auch der Ausgangspunkt zählt (WM-FUNDE, S F26)
+        foreach (var r in v.Rasten) if (!r.AmAusgangspunkt && Array.IndexOf(r.Leute, wer) >= 0) h = Math.Max(h, Genannt(r.Feld)); foreach (var x in v.Vorfaelle) if (x.Kletterer == wer && x.Feld >= 0) h = Math.Max(h, Genannt(x.Feld));
+        foreach (var s in Tagebuch) if (s.Feld >= 0 && !v.NachBebenHeim) h = Math.Max(h, Genannt(s.Feld)); return h;
     }
+    /// <summary>Die Höhe, die der Spieler dort gelesen hat. Ein Platz mit Namen hat seine wirkliche, das Feld darunter liegt im Modell ein paar Meter anders (WM-NACHFIX, S F26).</summary>
+    private double Genannt(int feld) { var g = _k.Gelaende!; double h = g.Hoehenangabe(feld); foreach (int i in g.OrteAmFeld(feld)) if (g.Orte[i] is { Art: "huette" or "lager", Z: > 0 and var z }) h = Math.Max(h, z); return h; }
     private int OrtAn(int feld) { var o = _k.Gelaende!.OrteAmFeld(feld); return o.Count > 0 ? o[0] : -1 - feld; }
     private Koerper? Koerper(int wer) { foreach (var g in _t.Gruppen) foreach (var l in g.Leute) if (l.Nummer == wer) return l.Koerper; return null; }
 

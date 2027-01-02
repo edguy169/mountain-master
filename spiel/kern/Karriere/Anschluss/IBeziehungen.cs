@@ -181,6 +181,8 @@ public interface IBeziehungen
     // ---- Bitten ----
     /// <summary>Etwas, das der Spieler wissen soll und das nicht in der Zeitung oder Post steht, kommt ins Tagebuch. Ohne Person ist <paramref name="wer"/> 0.</summary>
     void Notiere(int wer, TextRef text) { }
+    /// <summary>Etwas, das schon vorher war, etwa der Tod am Berg. Es steht an seinem Tag.</summary>
+    void NotiereAm(DateOnly tag, int wer, TextRef text) => Notiere(wer, text);
     /// <summary>Der Spieler plant eine Expedition, die so viel vom gemeinsamen Geld braucht. Macht der Partner da nicht mit, fragt er vorher (P259).</summary>
     void WillGemeinsamesGeld(int fahrtNr, int kosten, Geldstufe stufe, bool lebenstraum) { }
     /// <summary>Zwei lernen sich kennen, auf beiden Seiten. Kennen sie sich schon, passiert nichts.</summary>
