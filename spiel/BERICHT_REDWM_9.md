@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind neununddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind vierzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -333,6 +333,14 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Nachstellen:** `p81.py`, Zuhause, "Work and money". Bild `redwm9/bilder/F39_andere_arbeit_leer.jpg`.
 - **Erwartet:** Der Grund ("Wer vom Staat bezahlt wird, sucht sich keine Arbeit aus") oder keine Überschrift.
 - **Vorschlag:** einen Satz dazu.
+
+### F40, Art 9, Schwere C: "Nächte unterwegs 3", daneben "7 Nächte bis oben"
+- **Was der Spieler erlebt:** Am Fuß des Eiger steht im Kasten "Plan" "Nächte unterwegs 3", Essen 5 Tage. Nach "Losgehen" heißt es "Etwa 86 Stunden, 7 Nächte bis oben", kurz darauf "91 Stunden, 9 Nächte". Warum, steht nirgends.
+- **Nachstellen:** `redwm9/proben/b35.py leben_2005 de` (1280, Fuß). Bild `redwm9/bilder/F40_naechte.jpg`.
+- **Erwartet:** Eine Zahl, oder der Unterschied wird benannt ("geplant 3, bei diesem Wetter 7").
+- **Ursache:** Der Plan zeigt die beim Packen gemerkten Nächte (`SpielwerteExpedition.cs:360`), die Auswahl rechnet neu.
+- **Wo noch:** Höhe des Ausgangspunkts: Kopfzeile 7,382 Fuß, Kartenschild und Bericht 7,381 Fuß (gerundet auf zwei Arten).
+- **Vorschlag:** Am Plan "Gepackt für 3 Nächte" schreiben und warnen, wenn die Schätzung mehr sagt.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
