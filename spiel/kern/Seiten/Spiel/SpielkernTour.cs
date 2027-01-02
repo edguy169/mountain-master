@@ -12,7 +12,7 @@ public sealed partial class Spielkern
     /// <summary>Alles weg, was zur letzten Tour gehört. Die Gegend bleibt geladen, die Welt entsteht für die nächste Tour neu.</summary>
     internal void RaeumeTourAb()
     {
-        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissAbenteuer(); AlleinHeim.Clear(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
+        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissAbenteuer(); AlleinHeim.Clear(); VergissKoerper(); VergissRekorde(); Welt = null; Ansicht.Vergiss();
     }
 
     /// <summary>Jede einzelne Tour ist eine neue Welt (FIX-13, Fund 44): Tote, Verschollene, Einsätze, Linien und Lager der alten gibt es nicht mehr. Nur wer überlebt hat und mitkommt, kennt die anderen noch, die mitkommen.</summary>

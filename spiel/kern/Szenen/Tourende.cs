@@ -68,6 +68,7 @@ public sealed partial class Szenenfolge
         // Alle Toten in einer Zeile, sonst steht „Tote“ zweimal untereinander (FIX-14, Fund 47)
         var tote = v.Vorfaelle.Where(x => x.Art == Vorfallart.Tot && Schon(x)).Select(x => T.Hole("szene.wer_was", ("wer", Wer(x.Kletterer)), ("was", f.Todeshergang(x)))).Concat(v.Teilnehmer.Where(t => (!tot || t.Kletterer == ich) && !v.Tote.Contains(t.Kletterer) && Koerper(t.Kletterer) is { Tot: true }).Select(t => T.Hole("szene.wer_was", ("wer", Wer(t.Kletterer)), ("was", T.Hole(Koerpertexte.Schluessel(Koerper(t.Kletterer)!.Ursache)))))).ToArray();
         if (tote.Length > 0) Neu("tot", "szene.bericht_tot", "szene.wert", ("wert", string.Join("; ", tote)));
+        _k.TrageAndereEin(v);
         if (!_k.Werte.Uebungstour && v.Stuecke.Count > 0 && _k.TourwertungFuer(n => _k.Kartei[n].Frau).Rechne(v).Von(ich) is { } w) z.AddRange(Tourbericht.Zeilen(w, _k.Wertregeln, _k.Gelaende is { } gw && Wandlinie.Ist(gw, v.Stuecke.SelectMany(s => s.Felder).ToArray())));
         foreach (var x in WichtigeGruende()) Neu("warum", "szene.bericht_warum", "szene.warum_satz", ("uhr", Erzaehler.Uhr(x.Uhr)), ("was", T.Hole(Entscheidungstexte.Schluessel(x.Was))), ("grund", T.Hole(x.Grund))); return z;
     }

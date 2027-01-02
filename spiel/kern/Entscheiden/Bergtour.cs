@@ -67,6 +67,15 @@ public sealed partial class Bergtour
         V = v; E = e; Gemuet = gemuet; Leiten = leiten; Verlauf = verlauf; _w = wurf; _u = v.U; _k = v.K; _g = v.U.Rechnung.G; _welt = v.U.Welt; _bergung = new Spaltenbergung(_u.Gefahren.R, _u.Regeln);
     }
 
+    /// <summary>
+    /// Wie er ohne Seil klettern darf. „Nie frei allein“ (F25) gilt für alle, nur wer selbst spielt und diesen Stil für sich wählt, darf es trotzdem.
+    /// </summary>
+    internal static void StelleSeilwahl(Mitglied l, bool frei, Expeditionsart geplant)
+    {
+        bool ohne = geplant == Expeditionsart.AlleinOhneSeil, nie = l.Wesen.Hat(Wesen.NieFreiAllein) && !(ohne && l.Spieler);
+        (l.Geher.NurFrei, l.Geher.NurOhneSeil, l.Geher.NieFreiAllein) = (frei, ohne && !nie, nie);
+    }
+
     public bool Fertig => Gruppen.All(g => g.Stand is not (Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen));
 
     /// <summary>Eine Gruppe geht los. Vorher wird die ganze Strecke einmal durchgerechnet, danach nur noch nachgesehen.</summary>
@@ -84,7 +93,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei. Wer mitten in der Tour zum Helfen geht, hat nur, was noch da ist (FIX-14, Punkt 86)
         if (!Verlauf.Expedition && g.Medizin == 0 && g.Hilfsgang is null) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) (l.Geher.NurFrei, l.Geher.NurOhneSeil) = (g.Frei, Verlauf.Geplant == Expeditionsart.AlleinOhneSeil); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } if (g.PacktNochZelt is { } kg && BrauchtZelt(g)) MitZelt(g, kg, gut); PlaneTempo(g); SetzeUmkehrzeit(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) StelleSeilwahl(l, g.Frei, Verlauf.Geplant); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); if (!g.Leute.Any(l => l.Spieler)) { PlaneNaechte(g); g.NaechteGeplant = true; } if (g.PacktNochZelt is { } kg && BrauchtZelt(g)) MitZelt(g, kg, gut); PlaneTempo(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : !Verlauf.Expedition && l.Wer.Hochtraeger is not null ? Tourrolle.Hochtraeger : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
