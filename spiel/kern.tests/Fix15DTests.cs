@@ -240,4 +240,23 @@ public static class Fix15DTests
             Ist.Gleich(string.Join(",", Enumerable.Range(ab, tage.Length)), string.Join(",", tage), "auf derselben Route je einen Tag später");
         }
     }
+
+    [Pruefung("gegend")]
+    public static void V5_Ein_anpassungsfaehiger_Leiter_wechselt_sofort_die_Route()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 3); var x = Fix13BKnoepfeTests.Ex(t);
+        foreach (bool anpassen in new[] { false, true })
+        {
+            if (x.Chef.M.Spieler) x.GetType().GetProperty("Leiter")!.SetValue(x, x.Da.First(p => !p.M.Spieler).Nummer);
+            foreach (var p in x.Da) { p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Fels] = 0; p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Eis] = 0; }
+            var chef = x.Chef.M; var zug = MountainMaster.Kern.Entscheiden.Wesen.Anpassungsfaehig;
+            chef.GetType().GetField("<Wesen>k__BackingField", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(chef, anpassen ? chef.Wesen | zug : chef.Wesen & ~zug);
+            int gefragt = 0; x.AndereRoute = _ => { gefragt++; return null; };
+            var methode = x.GetType().GetMethod("ZuGefaehrlich", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!; var heute = x.GetType().GetProperty("Heute")!;
+            var tag = x.Heute; while (x.Berg.Wetter(tag) != MountainMaster.Kern.Welt.Phase.Gut || x.Berg.Wetter(tag) == MountainMaster.Kern.Welt.Phase.Sturm) tag = tag.AddDays(1); heute.SetValue(x, tag);
+            methode.Invoke(x, null);
+            Console.WriteLine($"    anpassungsfähig {anpassen}: sucht eine andere Route {gefragt} mal");
+            Ist.Gleich(anpassen ? 1 : 0, gefragt, "anpassungsfähige schauen sofort nach einer anderen Route");
+        }
+    }
 }
