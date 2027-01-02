@@ -116,10 +116,10 @@ async def wm_funde3(neu,ok,ordner):
         s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}'
         async def bild(name):await g.wait_for_timeout(150);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch else f'pruefung/wm_{name}_{wie}.jpg')
         async def k(merk,nach=None):await s.klick(merk=merk,nach=nach and H+nach);await g.wait_for_timeout(60);await spaeter(s)
-        await auf(s,'leben 1985',H+'zuhause');await bild('f3_home')
-        await k('nav'+H+'ausruestung','ausruestung');breit=await g.evaluate('[...document.querySelectorAll(".b-reise .reihen")].map(e=>e.scrollWidth-e.clientWidth)');ok(all(x<=1 for x in breit),f'{wie} der Kasten passt in die Breite {breit}');await bild('f3_gear')
+        await auf(s,'leben 1973',H+'zuhause');await bild('f3_home')
+        await zeig(s,H+'ausruestung');breit=await g.evaluate('[...document.querySelectorAll(".b-reise .reihen")].map(e=>e.scrollWidth-e.clientWidth)');ok(all(x<=1 for x in breit),f'{wie} der Kasten passt in die Breite {breit}');await bild('f3_gear')
         await zeig(s,H+'tagebuch');await bild('f3_diary')
-        await k('nav'+H+'vorhaben','vorhaben');await bild('f3_planning')
+        await zeig(s,H+'vorhaben');await bild('f3_planning')
         if await g.locator('[data-merk="ktraum_anders"]').count():await k('ktraum_anders')
         await k('kalle');await bild('f3_goals');await g.fill('.suche','K2');await g.wait_for_timeout(700);await bild('f3_goals_search');await g.evaluate('document.activeElement.blur()')
         await auf(s,'heim',H+'zuhause')

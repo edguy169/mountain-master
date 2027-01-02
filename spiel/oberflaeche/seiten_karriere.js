@@ -161,7 +161,7 @@
   B.seiten.karriere_vorhaben = function (d) {
     var v = 'karriere_vorhaben', m = hol(d, 'traum'); if (!m) return rahmen(v, d, spalten(v, d));
     return rahmen(v, d, h('main', '.vorhaben', null, [
-      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [m.text.length ? h('span', '.wann', null, m.titel) : h('h2', '', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
+      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [m.text.length ? h('span', '.wann', null, m.titel) : h('h2', '', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), m.suche !== undefined ? suchfeld(v, m) : null, h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
       strahl(d), h('div', '.dreier', null, ['geplant', 'ideen', 'ziele'].map(function (id) { return kasten(v, hol(d, id)); }))
     ]));
   };
