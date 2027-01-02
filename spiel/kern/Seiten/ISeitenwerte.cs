@@ -130,6 +130,8 @@ public interface ISeitenwerte
     Bewegung.Gangart? Spielertempo => null;
     string TempoWaehlen(int nr);
     int? Spielerumkehr => null;
+    /// <summary>Jahr und Namen der Erstbegeher, leer wenn man es nicht weiß (FIX-15, F11).</summary>
+    string Erstbegehung(Route r, int jahr) => "";
 
     void BlattWaehlen(string was);
     JsonObject Blatt();

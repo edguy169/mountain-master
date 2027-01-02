@@ -116,7 +116,7 @@ public sealed partial class Bergansicht
             liste.Add(new JsonObject { ["id"] = r.Id, ["name"] = Routenname(r.Id, r.Name), ["jahr"] = r.Jahr?.ToString(System.Globalization.CultureInfo.InvariantCulture) ?? "", ["kann"] = T(Traut[(int)m.Zutrauen]), ["art"] = TrautArt[(int)m.Zutrauen], ["an"] = r.Id == _route });
             if (r.Id != _route) continue;
             var l = Linie.Aus(r);
-            if (r.Jahr is int j) angaben.Add(Zeile(T("seite.route_zuerst"), j.ToString(System.Globalization.CultureInfo.InvariantCulture)));
+            if (r.Jahr is int j) angaben.Add(Zeile(T("seite.route_zuerst"), _kern.Werte.Erstbegehung(r, j) is { Length: > 0 } wer ? wer : j.ToString(System.Globalization.CultureInfo.InvariantCulture)));
             angaben.Add(Zeile(T("seite.route_laenge"), Fmt.Meter(r.LaengeM)));
             angaben.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l)));
             if (_kern.Werte.Naechteplan(r.Id) is { } nachts) angaben.Add(Zeile(T("seite.route_naechte"), nachts == 0 ? T("seite.route_naechte_keine") : nachts >= Entscheiden.Bergtour.NaechteZaehltBis ? T("seite.route_naechte_viele", ("zahl", Fmt.Zahl(nachts))) : Fmt.Zahl(nachts)));

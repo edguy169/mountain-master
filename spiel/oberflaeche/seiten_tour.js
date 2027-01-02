@@ -261,6 +261,7 @@
             d.zitate.map(function (z) { return h('div', '.zitat', null, [B.gesicht(z.gesicht, '.rundbild.g42'), h('p', '.hand', null, z.text)]); }),
             d.auftrag ? h('p', '.bisziel', null, d.auftrag) : null,
             d.bis_ziel ? h('p', '.bisziel', null, d.bis_ziel) : null,
+            (d.hinweise || []).map(function (x) { return h('p', '.bisziel', null, x); }),
             d.vorn && d.vorn.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_vorn')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.vorn.map(function (a, i) {
               return h('button', '', { bei: a.geht ? s(b, 'vorn', { nr: i }) : null, an: a.an, aus: !a.geht, merk: 'vorn' + i }, a.name);
             })), d.vorn.filter(function (a) { return a.nicht; }).map(function (a) { return h('p', '.bisziel', null, a.nicht); })]) : null,

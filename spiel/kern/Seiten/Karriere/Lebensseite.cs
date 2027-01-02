@@ -7,6 +7,15 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Was die Seiten aus WM-SEITEN Teil D gemeinsam haben. Sie hängen an einem der vier Punkte im Menü und haben einen Weg zurück.</summary>
 public abstract class Lebensseite : Blattseite
 {
+    /// <summary>Alt genug oder will von sich aus: mit ihm kann man los.</summary>
+    protected static bool SoWeit(Kindauskunft k) => k.Alter >= k.NaechsteStufeAb || k.Will;
+    /// <summary>Die Kinder, die man allein auf einmal mitnehmen kann (P200), der Reihe nach.</summary>
+    protected int[] KinderZusammen()
+    {
+        var l = Enumerable.Range(1, K.Beziehungen.KinderVon(K.Spieler).Count).Where(i => K.Leute.Kind(K.Spieler, i) is { } k && SoWeit(k)).ToArray();
+        return l.Length == 0 ? l : l.Take(Math.Max(1, K.Leute.KinderJeErwachsenem(K.Spieler, l))).ToArray();
+    }
+    protected string Kindernamen(IEnumerable<int> nummern) => string.Join(", ", nummern.Select(i => K.Leute.Kind(K.Spieler, i)!).Select(k => k.Name.Length > 0 ? k.Name : T(k.Tochter ? "karriere_familie.tochter" : "karriere_familie.sohn")));
     private protected Lebensseite(Spielkern kern, Karriereablauf ablauf, string name, string text, params Angabe[] mehr) : base(kern, ablauf, name, text, mehr) { }
 
     protected int Ich => K.Spieler;

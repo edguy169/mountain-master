@@ -146,4 +146,19 @@ public static class LueckenATests
         k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1)); Ist.Gleich(urlaub, k.Geld.Urlaubsrest(ich, k.Heute.Year), "kein Urlaubstag verplant");
         Ist.Wahr(k.Beziehungen.Tagebuch.Any(t => t.Text.Schluessel == "karriere_ruhm.lesung_selbst_notiert"), "er weiß, dass er selbst einträgt");
     }
+
+    [Pruefung]
+    public static void F8_mit_allen_Kindern_auf_einmal_und_der_Tag_laesst_sich_blaettern()
+    {
+        var k = Griffe.Welt(31); int ich = k.Spieler, sie = k.Passend(ich); k.Allein(ich, sie); k.Paar(ich, sie); int frau = k.Bestand[ich].Kletterer.Frau ? ich : sie; k.Kind(frau); k.Kind(frau);
+        // Acht Jahre weiter ist jedes Kind alt genug
+        foreach (var kind in Innen.Feld<System.Collections.IEnumerable>(k.Leute, "_kinder")) Innen.Setze(kind, "Geboren", k.Heute.AddYears(-9).DayNumber);
+        foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Familie); var k1 = s.Werte["bloecke"]!.ToJsonString(); Ist.Wahr(k1.Contains("kinderalle") && k1.Contains("kinderwann"), "ein Knopf für alle und der Tag zum Blättern");
+        bool Frei(DateOnly t) => !k.Geld.Arbeitet(ich, t) && !k.Kalender.Einzeln(t) && k.Fahrten.Frei(ich, t, t.AddDays(1));
+        var erster = Enumerable.Range(1, 29).Select(i => k.Heute.AddDays(i)).First(Frei);
+        s.Tu("zeile_aendern", new() { ["zeile"] = "kinderwann", ["richtung"] = 1 }); Druecke(s, "kinderalle");
+        var tage = Enumerable.Range(1, 90).Select(i => k.Heute.AddDays(i)).Where(t => k.Kalender.Am(t).Erste is { Was: "kind" } e && e.Angabe == "1,2").ToArray();
+        Ist.Gleich(1, tage.Length, "beide an einem Tag"); Ist.Wahr(tage[0] > erster, "nicht der erste freie Tag, sondern der geblätterte");
+    }
 }

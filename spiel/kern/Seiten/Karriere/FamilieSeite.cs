@@ -6,8 +6,8 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Partner und Familie (oberflaeche/family.png, P198 bis P202, P255 bis P265, P306, Anfragen 56, 78 und 104). Wer allein ist, findet hier, für wen er offen ist und wen er nach einem Treffen fragen kann.</summary>
 public sealed class FamilieSeite : Lebensseite
 {
-    private int _tage = 7; private DateOnly _ab;
-    protected override void VonVorn() { base.VonVorn(); (_tage, _ab) = (7, default); _sagte.Clear(); }
+    private int _tage = 7; private DateOnly _ab, _kindtag;
+    protected override void VonVorn() { base.VonVorn(); (_tage, _ab, _kindtag) = (7, default, default); _sagte.Clear(); }
     internal FamilieSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Familie, "Partner and family, wer zu einem gehört und was er sagt") { }
     private static readonly int[] Laengen = { 2, 7, 14 };
     /// <summary>So weit voraus sucht die Seite den ersten Termin, an dem alle können.</summary>
@@ -24,7 +24,7 @@ public sealed class FamilieSeite : Lebensseite
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
         if (P is { } p) { yield return Partner(p); yield return Plaene(); if (p.Wuensche.Any(w => !Stimmung(w))) yield return Wuensche(p); yield return Weg(); } else { yield return Allein(); if (Fragbar() is { Count: > 0 } l) yield return Treffen(l); }
-        foreach (var (nr, k) in Kinder) yield return Kind(nr, k); yield return Tagebuch();
+        if (Kinder.Any(x => SoWeit(x.Kind))) yield return Kindertag(); foreach (var (nr, k) in Kinder) yield return Kind(nr, k); yield return Tagebuch();
     }
 
     /// <summary>Wie es zwischen den beiden steht, das gehört nach oben und nicht zu den Wünschen.</summary>
@@ -57,9 +57,24 @@ public sealed class FamilieSeite : Lebensseite
         return new Block("weg", T(kinder ? "karriere_familie.weg_alle" : "karriere_familie.weg"), "mitte", false, z, Tut("wegfahren", T("karriere_familie.wegfahren"), () => { if (K.Beziehungen.FahrtZusammenWeg(von, _tage, kinder)) _ab = default; }, w.Nein == Wegfahrtnein.Keins ? "" : T("karriere_familie.nein_" + w.Nein.ToString().ToLowerInvariant(), ("name", Vorname)), true)) { Wahl = new[] { new Wahlreihe("", Laengen.Select(t => Zeigt("tage" + t, T("karriere_familie.tage_" + t), () => (_tage, _ab) = (t, default), _tage == t)).ToArray()) } };
     }
 
+    /// <summary>Ob an diesem Tag für einen ganzen Tag mit den Kindern Platz ist.</summary>
+    private bool Kinderfrei(DateOnly t) => !K.Geld.Arbeitet(Ich, t) && !K.Kalender.Einzeln(t) && K.Fahrten.Frei(Ich, t, t.AddDays(1));
+    /// <summary>Der gewählte Tag, sonst der nächste freie.</summary>
+    private DateOnly? Kindtag => _kindtag > K.Heute && Kinderfrei(_kindtag) ? _kindtag : Enumerable.Range(1, 29).Select(i => K.Heute.AddDays(i)).Where(Kinderfrei).Cast<DateOnly?>().FirstOrDefault();
+
+    /// <summary>Wann es losgeht, und alle zusammen, die so weit sind (P200).</summary>
+    private Block Kindertag()
+    {
+        var frei = Kindtag; var z = new List<Blattzeile> { new(T("karriere_familie.wann"), frei is { } f ? F.TagMonat(f) : T("karriere_familie.kein_freier_tag")) { Id = "kinderwann", Pfeile = frei is null ? null : r => { for (int i = 1; i < 90; i++) { var t = frei.Value.AddDays(Math.Sign(r) * i); if (t <= K.Heute) return; if (Kinderfrei(t)) { _kindtag = t; return; } } } } };
+        var alle = KinderZusammen(); var k = new List<Knopf>();
+        if (alle.Length > 1) k.Add(Tut("kinderalle", T("karriere_familie.alle_tag", ("namen", Kindernamen(alle))), () => K.Kalender.SetzeTag(frei!.Value, new Tagesplan(new Tat("kind", string.Join(',', alle)))), frei is null ? T("karriere_familie.kein_freier_tag") : ""));
+        if (Kinder.Count(x => SoWeit(x.Kind)) > alle.Length) z.Add(new(T("karriere_familie.je_erwachsenem", ("zahl", alle.Length)), ""));
+        return new Block("kindertag", T("karriere_familie.kindertag"), "mitte", false, z, k.ToArray());
+    }
+
     private Block Kind(int nr, Kindauskunft k)
     {
-        DateOnly? frei = null; for (int i = 1; i < 30 && frei is null; i++) { var t = K.Heute.AddDays(i); if (!K.Geld.Arbeitet(Ich, t) && !K.Kalender.Einzeln(t) && K.Fahrten.Frei(Ich, t, t.AddDays(1))) frei = t; } string angabe = nr.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        DateOnly? frei = Kindtag; string angabe = nr.ToString(System.Globalization.CultureInfo.InvariantCulture);
         var z = new List<Blattzeile> { k.Alter < k.NaechsteStufeAb ? new(T("karriere_familie.erst_ab", ("alter", k.NaechsteStufeAb)), "") : k.Stufen > 0 ? new(T("karriere_familie.klettert"), T("karriere_familie.stufen", ("zahl", k.Stufen)), "ok") : new(T("karriere_familie.alt_genug"), "", "ok") }; if (k.Stufen > 0) z.Add(new(T(k.HatSpass ? "karriere_familie.hat_spass" : "karriere_familie.kein_spass"), ""));
         return new Block("kind" + nr, T("karriere_familie.kind", ("name", k.Name.Length > 0 ? k.Name : T(k.Tochter ? "karriere_familie.tochter" : "karriere_familie.sohn")), ("alter", k.Alter)), "mitte", false, z, Tut("kindtag" + nr, frei is { } f ? T("karriere_familie.ein_tag", ("tag", F.TagMonat(f))) : T("karriere_familie.ein_tag_ohne"), () => K.Kalender.SetzeTag(frei!.Value, new Tagesplan(new Tat("kind", angabe))), k.Alter < k.NaechsteStufeAb ? T("karriere_woche.zu_klein") : frei is null ? T("karriere_familie.kein_freier_tag") : "")) { Neben = T(k.Tochter ? "karriere_familie.tochter" : "karriere_familie.sohn") };
     }
