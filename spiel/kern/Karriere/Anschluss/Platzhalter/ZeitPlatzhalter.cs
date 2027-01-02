@@ -46,6 +46,7 @@ public class ZeitPlatzhalter : Thema, IZeit
     public virtual IReadOnlyList<Fahrt> WerIstAm(string ziel) => K.Fahrten.Alle.Where(f => f.Stand == Fahrtstand.AmBerg && f.Ziel == ziel).ToArray();
 
     /// <summary>Hier ist jede Fahrt ohne den Spieler fern. Wer in der Nähe des Spielers klettert, wird später genau gerechnet (P116).</summary>
+    public virtual void RechneWartende() { }
     public virtual void RechneBerg(Fahrt f) => K.Fern.Rechne(f);
 
     public virtual void BeendeBerg(Fahrt f, Bergergebnis ergebnis)

@@ -60,8 +60,8 @@ namespace MountainMaster.Kern
         }
         /// <summary>Ein Tag auf dem Anmarsch oder Rückmarsch. Die Welt geht mit, und was unterwegs passiert, steht in <see cref="Marsch"/>.</summary>
         public void KarriereMarschTag(Marschtag? wahl = null) { MarschTag(wahl); KarriereFolgtDemBerg(); }
-        /// <summary>Alle sind unten: Es geht zurück zur Straße. Danach <see cref="KarriereMarschTag"/>, bis sie da sind, und dann <see cref="KarriereVomRueckmarsch"/>. null ohne Rückmarsch.</summary>
-        public Marsch? KarriereRueckmarsch() => Zugang is { } z && Expedition is not null && z.T.Marschweg(z.F.Ziel) is { } weg ? BeginneRueckmarsch(weg) : null;
+        /// <summary>Alle sind unten: Es geht zurück zur Straße. Danach <see cref="KarriereMarschTag"/>, bis sie da sind, und dann <see cref="KarriereVomRueckmarsch"/>. null ohne Rückmarsch, auch wenn der Spieler allein heimfährt und die anderen noch am Berg sind.</summary>
+        public Marsch? KarriereRueckmarsch() => Zugang is { } z && Expedition is { Stand: not Leiten.Expeditionsstand.Laeuft } x && x.Da.All(l => l.Wo == 0) && z.T.Marschweg(z.F.Ziel) is { } weg ? BeginneRueckmarsch(weg) : null;
         /// <summary>Sie sind wieder an der Straße, die Expedition ist zu Ende.</summary>
         public void KarriereVomRueckmarsch(Bergergebnis ergebnis) { if (Zugang is { } z && Marsch is { } m) z.K.Verteiler.Schritt(() => z.T.MarschVorbei(z.F, m, 0)); BeendeMarsch(); KarriereVomBerg(ergebnis); }
         /// <summary>Sie sind im Basislager. Was die Träger unterwegs mehr bekommen haben, wird jetzt bezahlt. Rufen, bevor <see cref="BeginneNachAnmarsch"/> den Marsch abräumt.</summary>

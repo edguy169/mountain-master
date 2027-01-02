@@ -68,6 +68,9 @@ public enum Versuchsantwort : byte { Ja, KeineZeit, WillNichtMehr, KannNichtMehr
 public enum Angebotsantwort : byte { Beides, BleibtNichtGroesser, BleibtZuTeuer, BleibtWortGegeben, Wechselt }
 
 /// <summary>Anschluss von Thema 4, Planung (WM3.1 bis WM3.4): was jemand will, was er wann vorhat und mit wem er geht.</summary>
+/// <summary>Was ein Leiter davon hat, wenn ein eigenes Team mitläuft (P235): Ihm fehlt Geld, ihm fehlt jemand für die schwerste Stelle, oder er mag den, der fragt.</summary>
+public sealed record Mitlaufnutzen(bool Geld, bool Koennen, bool Mag);
+
 public interface IPlanung
 {
     // ---- Fragen ----
@@ -117,7 +120,7 @@ public interface IPlanung
     /// <summary>Wen ein Leiter fragen kann und wer gut genug ist, der Liebste zuerst (P84). Würfelt, also nur, wenn er wirklich fragt.</summary>
     IReadOnlyList<int> WenFragen(int leiter, string ziel, string route, DateOnly von, DateOnly bis, int hoechstens = 30) => Array.Empty<int>();
     /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
-    bool NimmtEigenesTeam(int fahrtNr, int wer, bool wollenDasselbeAlsErste) => false;
+    Mitlaufnutzen WasBringtEigenesTeam(int fahrtNr, int fragt, IReadOnlyList<int> leute) => new(false, false, false);
     /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
     Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten) => Angebotsantwort.BleibtNichtGroesser;
     /// <summary>Noch ein Versuch, wenn es heute nicht geklappt hat (P225)?</summary>

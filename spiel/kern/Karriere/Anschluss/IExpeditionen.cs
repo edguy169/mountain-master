@@ -205,6 +205,25 @@ public interface IExpeditionen
     bool MachKleiner(int fahrtNr) => false;
     /// <summary>Der Spieler fragt den Leiter einer genehmigten Expedition, ob er mitkann (P235).</summary>
     void SchreibeAn(int fahrtNr, Absprache wunsch) { }
+    /// <summary>Der Spieler fragt, ob er mit eigenem Team und eigenem Plan mitkann, und macht aus, was jeder dafür gibt (P235). Nein, wenn es gerade nicht geht, warum, sagt <see cref="MitlaufHindernis"/>.</summary>
+    bool FrageEigenesTeam(int dachNr, int eigene) => false;
+    string MitlaufHindernis(int dachNr, int wer, int eigene) => "keine";
+    /// <summary>Die eigene geplante Fahrt des Spielers, die zu dieser großen Expedition passt und noch keine Genehmigung hat, sonst 0.</summary>
+    int EigeneFahrt(int dachNr) => 0;
+    /// <summary>Alle, die für diesen Berg eine Genehmigung haben und noch nicht dort sind (P235).</summary>
+    IReadOnlyList<Fahrt> Genehmigte(string ziel) => Array.Empty<Fahrt>();
+    /// <summary>Auf wessen Genehmigung diese Fahrt geht und was ausgemacht ist, null bei allen anderen.</summary>
+    (int Dach, Leiten.Mitlaufabsprache Was)? Mitlauf(int fahrtNr) => null;
+    /// <summary>Was dem Spieler an diesem Berg zugesagt ist, solange er dafür noch keine Fahrt geplant hat.</summary>
+    (int Dach, Leiten.Mitlaufabsprache Was)? Zugesagt(string ziel) => null;
+    /// <summary>Das eigene Team, das bei dieser Expedition mitläuft, 0 wenn keines.</summary>
+    int TeamBei(int dachNr) => 0;
+    /// <summary>Darf ein Team auf fremder Genehmigung auf dieser Route gehen?</summary>
+    bool RouteErlaubt(int fahrtNr, string route) => true;
+    bool BestehtAufErsten(int dachNr) => false;
+    IReadOnlyList<string> Mitlaufzeilen(int dachNr, int teamleute, Leiten.Mitlaufabsprache a, bool sie) => Array.Empty<string>();
+    /// <summary>Was am Berg aus der Abmachung wurde.</summary>
+    void MitlaufErgebnis(int fahrtNr, bool erfuellt, bool teamBrach, bool grosseBrach) { }
     /// <summary>Gibt jemandem, der nicht klettert, einen Posten im Basislager (P243, P256). Gibt nein, wenn keiner frei ist oder keiner zu ihm passt.</summary>
     bool GibPosten(int fahrtNr, int wer) => false;
     /// <summary>Stellt den Antrag für eine geplante Fahrt. Die Antwort kommt später mit <see cref="GenehmigungEntschieden"/>.</summary>

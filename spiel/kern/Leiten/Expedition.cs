@@ -141,7 +141,7 @@ public sealed partial class Expedition
     public Person Jetzt(Expeditionsteilnehmer t) => t.M.Jetzt(Heute.ToDateTime(new TimeOnly(7, 0)));
     public IEnumerable<Expeditionsteilnehmer> Da => Leute.Where(l => l.Da);
     public IReadOnlyCollection<int> Oben => Leute.Where(l => l.WarOben).Select(l => l.Nummer).ToArray();
-    public int Schlafplaetze(int lager) => lager == 0 ? int.MaxValue : !Lager[lager].Steht ? 0 : (int)(Lager[lager].MaterialKg / P.Lager.Regeln.SchlafplatzKg + 1e-9);
+    public int Schlafplaetze(int lager) => lager == 0 ? int.MaxValue : !Lager[lager].Steht ? 0 : Math.Max(0, EigenePlaetze(lager) + Geliehen(lager));
     private bool Hoch(int lager) => HoeheVon(lager) > P.Aufbau.ObenAb;
     private double HoeheVon(int lager) => lager <= Letztes ? Lager[lager].Hoehe : Math.Max(Lager[^1].Hoehe, _gipfelhoehe);
     /// <summary>Höhe des Gipfels, für Kälte, Energie und Anpassung.</summary>
@@ -153,7 +153,7 @@ public sealed partial class Expedition
     /// <summary>Was in dieses Lager noch hinauf muss, in Kilo, Rationen und Flaschen: was dort fehlt und was von dort noch weiter hinauf soll. Was oben zu viel ist, hilft unten nicht.</summary>
     public (double MaterialKg, double Rationen, double Flaschen) Fehlt(int ab)
     {
-        double m = 0, r = 0, f = 0; for (int i = Letztes; i >= ab; i--) { var b = Plan.Bedarf[i - 1]; m = Math.Max(0, b.MaterialKg - Lager[i].MaterialKg + m); r = Math.Max(0, b.Rationen - Lager[i].Rationen + r); f = Math.Max(0, b.Flaschen - Lager[i].Flaschen + f); }
+        double m = 0, r = 0, f = 0; for (int i = Letztes; i >= ab; i--) { var b = Plan.Bedarf[i - 1]; m = Math.Max(0, b.MaterialKg - GeliehenKg(i) - Lager[i].MaterialKg + m); r = Math.Max(0, b.Rationen - Lager[i].Rationen + r); f = Math.Max(0, b.Flaschen - Lager[i].Flaschen + f); }
         // Was es unten nicht mehr gibt, fehlt nicht, dann muss es ohne gehen
         double mu = 0, ru = 0, fu = 0; for (int i = 0; i < ab; i++) { var u = Uebrig_(i); mu += u.MaterialKg; ru += u.Rationen; fu += u.Flaschen; } return (Math.Min(m, mu), Math.Min(r, ru), Math.Min(f, fu));
     }
@@ -443,6 +443,6 @@ public sealed partial class Expedition
         foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());
         Sturmnacht = null; AufEigeneFaust(heute); Abend(heute); Bebt(morgens); Zelte(morgens); NachtDraussen(); OhneMeldung(); Melden(morgens); if (Berg.Wetter(Heute.AddDays(1)) != Phase.Sturm) _sturmAntwort = null;
         if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Da.Count()).Nach10 > 0) _arbeitstage++;
-        Heute = Heute.AddDays(1); Morgen(); MerkeAusgang();
+        Heute = Heute.AddDays(1); Morgen(); MerkeAusgang(); NachDemTag?.Invoke();
     }
 }

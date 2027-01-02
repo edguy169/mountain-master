@@ -44,7 +44,7 @@ public sealed partial class Expeditionsthema
 
     public bool DarfLos(int fahrtNr)
     {
-        if (_antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt || _heimlich.ContainsKey(fahrtNr) || _dach.ContainsKey(fahrtNr) || _exp.TryGetValue(fahrtNr, out var e) && e.Marken.ContainsKey("besuch")) return true; if (K.Fahrten.Finde(fahrtNr) is not { } f) return false; if (K.Leute.Startexpedition(fahrtNr) is { } s && s.Stand != "antrag_laeuft") return true;
+        if (_antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt || _heimlich.ContainsKey(fahrtNr) || DachGilt(fahrtNr) || _exp.TryGetValue(fahrtNr, out var e) && e.Marken.ContainsKey("besuch")) return true; if (K.Fahrten.Finde(fahrtNr) is not { } f) return false; if (K.Leute.Startexpedition(fahrtNr) is { } s && s.Stand != "antrag_laeuft") return true;
         return Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count) is { Stand: Genehmigungsstand.Unnoetig } r && !f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || Verschlossen(f.Leiter);
     }
     private bool Beantragt(int nr) => _antrag.ContainsKey(nr);
@@ -103,7 +103,7 @@ public sealed partial class Expeditionsthema
     private static string Landwort(string land) => Ruhm.Ruhmtexte.Land(land);
     private void Abgelehnt(Fahrt f)
     {
-        if (!SelbstDran(f.Leiter)) { if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_nein", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel))), f.Leiter); Melde(new GenehmigungEntschieden(f.Nr, false)); return; }
+        if (!SelbstDran(f.Leiter)) { if (FragtBeiAnderen(f)) return; if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) Sage(Text("antrag_nein", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel))), f.Leiter); Melde(new GenehmigungEntschieden(f.Nr, false)); return; }
         FrageLeer(f);
     }
 
@@ -117,7 +117,7 @@ public sealed partial class Expeditionsthema
     private TextRef Ohne(Fahrt f) { var wo = Wo(f.Leiter, f.Ziel, f.Abreise); int strafe = Expeditionsregeln.Geldstrafe(Gebuehr(f), f.Abreise.Year); return Text(strafe > 0 ? "ohne_gehen" : "ohne_gehen_frei", ("prozent", (int)Math.Round(100 * R.Erwischt(wo, 0, (Von(f.Nr)?.HochtraegerZahl ?? 0) > 0))), ("m", strafe), ("jahre", R.SperreJahre)); }
     private void FrageLeer(Fahrt f)
     {
-        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); var hat = WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr); if (hat is not null && Geplant(hat.Fahrt) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen")));
+        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); var hat = WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr); if (WerKoennteMitnehmen(f) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen")));
         string warum = HatSchon(f, r) ? "leer_schon" : hat is not null ? "leer_vergeben" : Gesperrt(f.Leiter, r.Land, f.Abreise) ? "leer_strafe" : r.Stand == Genehmigungsstand.Gesperrt ? "leer_zu" : r.Einladung ? "leer_einladung" : f.Leute.Count > r.Hoechstens ? "leer_leute" : "leer_spaet"; int ab = l.Count - 1; K.Fragen.Stelle("expeditionen/leer", Text(warum, ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("monate", r.VorlaufMonate), ("zahl", r.Hoechstens)), l.Select(y => y.T).ToArray(), l[0].A.StartsWith("frei", StringComparison.Ordinal) ? 0 : ab, ab, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
     private void NachAntrag(Fahrt f, string was)
@@ -127,7 +127,7 @@ public sealed partial class Expeditionsthema
             case "antrag": StelleAntrag(f); break; case "heimlich": GehtHeimlich(f); break; case "ab": K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); break;
             case "team":
                 // Er fragt den, der den Platz hat, ob sein eigenes Team mitkann (P235)
-                if (WerHatPlatz(f.Ziel, Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count), f.Abreise, f.Rueckkehr, f.Nr) is { } a && Geplant(a.Fahrt) is { } g && K.Planung.NimmtEigenesTeam(g.Nr, f.Leiter, false)) { UnterDach(f, g); Sage(Text("eigenes_team_ja", ("wer", Name(g.Leiter)), ("ziel", Berg(f.Ziel)), ("monat", Monat(f.Abreise)), ("jahr", f.Abreise.Year)), g.Leiter); } else { Sage(Text("eigenes_team_nein"), 0); FrageLeer2(f); } break;
+                if (WerKoennteMitnehmen(f) is not { } g || !FrageEigenesTeam(g.Nr, f.Nr)) { Sage(Text("eigenes_team_nein"), 0); FrageLeer2(f); } break;
         }
     }
     /// <summary>Auch das ging nicht. Jetzt bleiben nur noch ein anderer Termin, ohne Genehmigung oder absagen.</summary>
@@ -135,7 +135,6 @@ public sealed partial class Expeditionsthema
     {
         var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen"))); K.Fragen.Stelle("expeditionen/leer", Text("leer_vergeben", ("ziel", Berg(f.Ziel))), l.Select(y => y.T).ToArray(), 0, l.Count - 1, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
-    private void UnterDach(Fahrt f, Fahrt g) { _dach[f.Nr] = g.Nr; int teil = (int)Math.Round((_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) * f.Leute.Count / (double)Math.Max(1, f.Leute.Count + g.Leute.Count)); K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, teil); K.Geld.SetzeKosten(g.Nr, Zahlgrund.Genehmigung, (_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) - teil); }
 
     // ---- Was mit der Genehmigung passiert -------------------------------------------------------------------------------------------------------------------------
 
@@ -146,7 +145,7 @@ public sealed partial class Expeditionsthema
     private bool GeberZahltFuer(Fahrt f, int m) => _exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0 && K.Geld.GeberZahlt(x.Geber, f.Nr, m);
     private void ZahltGebuehr(Fahrt f, int m) { if (m > 0 && !GeberZahltFuer(f, m) && K.Bestand.Lebt(f.Leiter) && !Verschlossen(f.Leiter)) K.Geld.Muss(f.Leiter, m, Zahlgrund.Genehmigung); }
     /// <summary>Wird die Fahrt abgesagt, ist die Gebühr weg. Vor dem Zahltag hat sie der Leiter ausgelegt.</summary>
-    private void GebuehrWeg(Fahrt f) { _dach.Remove(f.Nr); foreach (int nr in _dach.Where(d => d.Value == f.Nr).Select(d => d.Key).ToArray()) { _dach.Remove(nr); if (Geplant(nr) is { } mit) K.Fahrten.SageAb(mit, Platzgrund.KeineGenehmigung); } if (_antrag.Remove(f.Nr, out var a) && a.Erteilt && K.Geld.Zahltag(f) > K.Heute && K.Leute.Startexpedition(f.Nr) is null) ZahltGebuehr(f, a.Preis); _heimlich.Remove(f.Nr); }
+    private void GebuehrWeg(Fahrt f) { if (_dach.Remove(f.Nr, out int dach) && _antrag.TryGetValue(dach, out var ihre)) K.Geld.SetzeKosten(dach, Zahlgrund.Genehmigung, ihre.Preis); /* kommt das Team nicht, zahlt die große Expedition wieder alles */ foreach (int nr in _dach.Where(d => d.Value == f.Nr).Select(d => d.Key).ToArray()) { _dach.Remove(nr); if (Geplant(nr) is { } mit) K.Fahrten.SageAb(mit, Platzgrund.KeineGenehmigung); } if (_antrag.Remove(f.Nr, out var a) && a.Erteilt && K.Geld.Zahltag(f) > K.Heute && K.Leute.Startexpedition(f.Nr) is null) ZahltGebuehr(f, a.Preis); _heimlich.Remove(f.Nr); }
 
     /// <summary>
     /// Umbuchen (P247): Für die Hälfte der Gebühr gilt sie ein Jahr später, einmal, wenn der Platz dann frei ist und das Land noch welche gibt. Sonst muss er neu beantragen und voll zahlen.

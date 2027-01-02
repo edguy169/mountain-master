@@ -45,7 +45,7 @@ public sealed partial class Expeditionsthema : Thema, IExpeditionen
 
     protected override void Verbinde()
     {
-        VerbindeAufstellung(); VerbindeEinladen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich(); VerbindeVereine(); VerbindeStaat(); VerbindeLeiter(); VerbindeFirmen(); VerbindeHochtraeger(); VerbindeBeben();
+        VerbindeAufstellung(); VerbindeEinladen(); VerbindeMitlaufen(); VerbindeFristen(); VerbindeEinlagern(); VerbindeMarsch(); VerbindeGenehmigungen(); VerbindeHeimlich(); VerbindeVereine(); VerbindeStaat(); VerbindeLeiter(); VerbindeFirmen(); VerbindeHochtraeger(); VerbindeBeben();
     }
 
     protected override void Schreibe(JsonObject teil)

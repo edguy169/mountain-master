@@ -162,6 +162,8 @@ public sealed class Tourstand
     public bool Erkundet { get; set; }
     /// <summary>Was der letzte Tag am Berg gebracht hat, in ganzen Sätzen, und bis wohin die Seile vorher hingen (SPIELTEST-2, Punkt 14).</summary>
     public List<string> Abend { get; set; } = new();
+    /// <summary>Diese Leute wollte der Spieler losschicken, obwohl er damit sein Wort bricht. Er wird noch einmal gefragt (P235).</summary>
+    public int[]? Wortbruch { get; set; }
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
     public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();

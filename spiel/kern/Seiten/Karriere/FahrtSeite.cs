@@ -33,16 +33,24 @@ public sealed class FahrtSeite : Blattseite
         if (Aufstellung(f, nurLeiter) is { } plan) yield return plan;
         var fristen = K.Expeditionen.Fristen(f.Nr); if (fristen.Count > 0) yield return new Block("fristen", T("karriere_fahrt.fristen"), "rechts", true, fristen.Select(x => new Blattzeile(T("karriere_fahrt.frist_" + x.Art.ToString().ToLowerInvariant()), x.Erledigt ? T("karriere_fahrt.erledigt") : F.Tag(x.Bis), x.Erledigt ? "ok" : x.Bis <= K.Heute.AddDays(14) ? "achtung" : "")).ToArray());
         else yield return new Block("bild", "", "rechts", true, Array.Empty<Blattzeile>()) { Foto = Foto(f.Ziel, f.Route, linie) };
-        yield return Wer(f, nurLeiter); yield return Kosten(f, ich);
+        if (Mitlauf(f) is { } ml) yield return ml; yield return Wer(f, nurLeiter); yield return Kosten(f, ich);
     }
 
     private void NimmRoute(Fahrt f, string route, Planlinie? linie)
     {
+        if (!K.Expeditionen.RouteErlaubt(f.Nr, linie?.GleichWie ?? route) || linie is { GleichWie.Length: 0 } && !K.Expeditionen.RouteErlaubt(f.Nr, "-")) { A.Meldung = T("karriere_expeditionen.mitlauf_geht_nicht_route"); return; }
         K.Verteiler.Schritt(() => { string neu = linie is null ? route : linie.GleichWie; if (neu != f.Route) K.Fahrten.SetzeZiel(f, f.Ziel, neu); }); if (K.Seiten is Seitenthema th) { if (linie is { GleichWie.Length: 0 }) th.Linien[f.Nr] = linie; else th.Linien.Remove(f.Nr); } A.Meldung = "";
     }
     private void Verschiebe(Fahrt f, DateOnly tag)
     {
         if (tag <= K.Heute) return; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => nein = K.Fahrten.Verschiebe(f, tag)); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
+    }
+
+    /// <summary>Was mit einer großen Expedition oder einem eigenen Team auf derselben Genehmigung ausgemacht ist (P235).</summary>
+    private Block? Mitlauf(Fahrt f)
+    {
+        var x = K.Expeditionen; bool sie = false; int team = f.Nr; if (x.Mitlauf(f.Nr) is not { } m) { team = x.TeamBei(f.Nr); if (team == 0 || x.Mitlauf(team) is not { } n) return null; (m, sie) = (n, true); } if (K.Fahrten.Finde(sie ? team : m.Dach) is not { } andere || K.Fahrten.Finde(team) is not { } t) return null;
+        return new Block("mitlauf", T(sie ? "karriere_fahrt.mitlauf_sie" : "karriere_fahrt.mitlauf", ("name", NameVon(andere.Leiter))), "rechts", false, Array.Empty<Blattzeile>()) { Text = x.Mitlaufzeilen(m.Dach, t.Leute.Count, m.Was, sie).ToArray() };
     }
 
     private Blattzeile Erlaubnis(Fahrt f, bool offen, bool leite)

@@ -13,9 +13,9 @@ namespace MountainMaster.Tests.AndereTeams;
 /// <summary>Firmen am Everest (P166) und Teams mit Lagern auf der echten Karte aus dem Kartenprojekt (S4.6). Fehlt sie, fallen die Prüfungen aus.</summary>
 public static class EverestTeamsTests
 {
-    private const string Sued = "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL";
-    private static Spielkern Everest(int jahr, long saat = 3) { var k = KletterHilfe.Neu(saat); if (Ort.Karte(Ort.Everest) is not { } p) throw new PruefungFaelltAus("die Karte massiv_01_everest liegt nur in mountain-master-maps und ist hier nicht da"); Ist.Wahr(k.Betrete(p).Ok, "Everest lädt"); k.BaueWelt(jahr, saat); return k; }
-    private static Mitglied[] Bergleute(Spielkern k, int zahl, int stufe, DateOnly tag, params string[] charakter)
+    internal const string Sued = "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL";
+    internal static Spielkern Everest(int jahr, long saat = 3) { var k = KletterHilfe.Neu(saat); if (Ort.Karte(Ort.Everest) is not { } p) throw new PruefungFaelltAus("die Karte massiv_01_everest liegt nur in mountain-master-maps und ist hier nicht da"); Ist.Wahr(k.Betrete(p).Ok, "Everest lädt"); k.BaueWelt(jahr, saat); return k; }
+    internal static Mitglied[] Bergleute(Spielkern k, int zahl, int stufe, DateOnly tag, params string[] charakter)
     {
         double basis = k.Gelaende!.Z[k.Gelaende.Route(Sued)!.Felder[0]]; return Leute(k, zahl, stufe, charakter).Select(nr => { k.Koerperregeln.BeginneTour(k.Koerper(nr), k.Wuerfel, tag, basis); var m = k.Mitglied(nr, Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack"), 6); m.Ziel = Zielgewicht.Gross; return m; }).ToArray();
     }

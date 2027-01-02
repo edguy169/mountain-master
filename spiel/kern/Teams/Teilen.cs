@@ -64,6 +64,9 @@ public sealed partial class Gemeinschaft
         if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); return ja;
     }
 
+    /// <summary>Was vorher ausgemacht ist, wird am Berg nicht noch einmal gefragt (P235).</summary>
+    internal void Erlaube(Team von, Team wer, bool ja) => _erlaubt[(von.Nr, wer.Nr)] = ja;
+
     /// <summary>Der Leiter fragt den anderen. Wer etwas anbietet, muss es danach auch tun.</summary>
     public bool FragNach(Team von, Team wer, Angebot bietet)
     {

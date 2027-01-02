@@ -2132,5 +2132,12 @@
  "seite.pack_flasche_rat": "{name} thinks you should take oxygen.",
  "seite.pack_flasche_verbot": "{name} leads and will not let you go without oxygen.",
  "entscheiden.was_weiter_ab": "Keep going down",
- "seite.keiner_zu_schwach": "not strong enough without oxygen"
+ "seite.keiner_zu_schwach": "not strong enough without oxygen",
+ "seite.wort_titel": "You have a deal with {name}",
+ "seite.wort_hilfe": "You help them up to camp {lager} first. After that you go your own way.",
+ "seite.wort_vorrang": "They go for the summit first, you come after them.",
+ "seite.wort_vorrang_wir": "They go for the summit first, your expedition comes after them.",
+ "seite.wort_frage": "If you go now, you break your word",
+ "seite.wort_los": "Go anyway",
+ "seite.wort_warten": "Wait"
 }

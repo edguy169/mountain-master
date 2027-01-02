@@ -67,7 +67,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
         var ohne = gross ? K.Expeditionen.WerOhneGeht(f.Leiter, f.Leute, f.Ziel) : Array.Empty<int>(); bool flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : ohne.Count < f.Leute.Count);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null && !WartetAufDach(y)); var mit = gross ? K.Expeditionen.Mitlauf(f.Nr) : null; _fahrten[f.Nr] = new Fernfahrt { Dach = mit?.Dach ?? 0, Ausgemacht = mit?.Was, LeiterZuerst = mit is { } mi && K.Expeditionen.BestehtAufErsten(mi.Dach), HatTeam = gross && K.Expeditionen.TeamBei(f.Nr) > 0, Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }
 
@@ -77,7 +77,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     private void RechneNeue()
     {
         var neue = _fahrten.Values.Where(x => x.Aus is null && x.Rechnet is null).ToArray(); if (neue.Length == 0) return;
-        foreach (var x in neue) if (x.Expedition) Beginne(x);
+        foreach (var x in neue.OrderBy(x => x.Dach > 0)) if (x.Expedition && !WartetAufDach(x)) Beginne(x);
         // Was die Rechnung von der Welt wissen muss, wird vorher gefragt, danach fragt sie nichts mehr. Dann rechnet jede Karte für sich
         var arbeit = neue.Where(x => !x.Expedition).GroupBy(x => x.Karte).Select(g => (Gegend: Gegend(g.Key), Laeufe: g.Select(x => (Fahrt: x, Lauf: Lauf(x))).ToArray())).OrderByDescending(a => a.Laeufe.Length).ToArray();
         void Karte((Ferngegend Gegend, (Fernfahrt Fahrt, Fernlauf Lauf)[] Laeufe) a) { a.Gegend.HoleSeileNach(K, _regal); foreach (var (x, l) in a.Laeufe) x.Aus = l.Auf(a.Gegend.Kern(K, _regal, x.Ziel)).Tour(); }
@@ -85,10 +85,13 @@ public sealed partial class Fernthema : FernPlatzhalter
         int ab = 0; if (!_warm && arbeit.Length > 0) { Karte(arbeit[0]); _warm = true; ab = 1; } if (arbeit.Length - ab == 1) Karte(arbeit[ab]); else if (arbeit.Length > ab) Parallel.ForEach(arbeit.Skip(ab), Karte);
         foreach (var x in neue) MerkeNaechstes(x); Raeume();
     }
+    /// <summary>Ein Team auf fremder Genehmigung rechnet erst, wenn die große Expedition auch da ist, denn es benutzt ihre Lager und Seile (P235). Kommt sie nicht rechtzeitig, beginnt es allein.</summary>
+    private bool WartetAufDach(Fernfahrt x) => x.Dach > 0 && x.Aus is null && x.Rechnet is null && !_fahrten.ContainsKey(x.Dach) && K.Fahrten.Finde(x.Dach) is { Stand: Fahrtstand.Geplant or Fahrtstand.Hinreise };
     /// <summary>Eine Expedition dauert Wochen und ist teurer. Sie rechnet auf ihrem eigenen Blatt nebenher und muss erst fertig sein, wenn sie im Basislager ankommt.</summary>
     private void Beginne(Fernfahrt x)
     {
-        var g = Gegend(x.Karte); g.HoleSeileNach(K, _regal); var k = g.Eigener(K, _regal, x.Ziel); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
+        var g = Gegend(x.Karte); g.HoleSeileNach(K, _regal); var k = g.Eigener(K, _regal, x.Ziel); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; if (x.Dach > 0 && _fahrten.TryGetValue(x.Dach, out var h) && h.Karte == x.Karte) { var (aus, rechnet) = (h.Aus, h.Rechnet); if (aus is not null || rechnet is not null) lauf.Dach = () => aus ?? rechnet!.GetAwaiter().GetResult(); }
+        x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
     }
     private bool _warm;
     /// <summary>Beste Zeiten in Hundertstelstunden, je Nummer der Route.</summary>
@@ -139,6 +142,7 @@ public sealed partial class Fernthema : FernPlatzhalter
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
     {
+        if (x.Dach > 0 && a.Wort > 0) K.Expeditionen.MitlaufErgebnis(f.Nr, a.Wort == 1, a.Wort == 2, false);
         if (a.Lager is not null) { var z = Gegend(x.Karte).Zustand; z.Lager = Bergzustand.LagerPlus(z.Lager, a.Lager, Wetter.TagNr(K.Heute) - R.SeileTage); }
         if (a.Haken is not null || a.Seile is not null) { var g = Gegend(x.Karte); g.Sichere(); g.Zustand.Haken = Bergzustand.HakenPlus(g.Zustand.Haken, a.Haken); g.Zustand.Seile = Bergzustand.SeilePlus(g.Zustand.Seile, a.Seile, Wetter.TagNr(K.Heute) - R.SeileTage); g.Neu(); }
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));

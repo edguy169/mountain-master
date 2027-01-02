@@ -164,6 +164,8 @@ public interface IZeit
     /// heute oder an einem späteren Tag.
     /// </summary>
     void RechneBerg(Fahrt f);
+    /// <summary>Der Spieler lässt seine Fahrt rechnen. Wer auf derselben Genehmigung auf ihn gewartet hat, wird jetzt auch gerechnet (P235).</summary>
+    void RechneWartende() { }
     /// <summary>Der Rückmarsch ist vorbei. Meldet die Gipfel und gibt die Fahrt mit <see cref="Fahrten.VomBerg"/> ans Gerüst zurück. Für andere ruft es Thema 1 selbst, für den Spieler der Kern.</summary>
     void BeendeBerg(Fahrt f, Bergergebnis ergebnis);
 }
