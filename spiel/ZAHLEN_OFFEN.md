@@ -207,3 +207,6 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4e, EICHEN-Q | Fester alter Schnee | Ab wann ohne Neuschnee kein Schneebrett mehr abgeht | ANNAHME: Mittags über null Grad an einem der letzten drei Tage | Eingebaut |
 | 02.01.2027 | S4e, EICHEN-Q | Lager vor Schnee räumen | Mit wie viel Schnee sie rechnen, wenn es noch keinen schlechten Tag gab | ANNAHME: 20 cm je schlechtem Tag | Eingebaut |
 | 02.01.2027 | S4e, EICHEN-Q | Erschöpft im Orkan | Ab wann auch ein völlig Erschöpfter lieber im Zelt bleibt | ANNAHME: ab 10 % eigener Gefahr auf dem ersten Stück, höchstens zwei Tage | Eingebaut |
+| 02.01.2027 | 5A, WM-LÜCKEN A | Haus nach der Trennung | Was der zahlt, der behält | ANNAHME: Die Hälfte von dem, was ein Verkauf bringen würde | So lassen |
+| 02.01.2027 | 5A, WM-LÜCKEN A | Fester Partner | Ab wann er Ja sagt und wie oft im Tagebuch steht, dass er fehlt | ANNAHME: Ab Sympathie 40, derselbe Grund höchstens alle 28 Tage | So lassen |
+| 02.01.2027 | 5A, WM-LÜCKEN A | Fragen zu Krankenhaus, Umzug, Kredit, Haus und Alpenverein | Wie lange man mit der Antwort Zeit hat | ANNAHME: Krankenhaus 3 Tage, Umzug und Kredit 14 Tage, Haus und Alpenverein 30 Tage | So lassen |

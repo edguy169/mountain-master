@@ -1146,3 +1146,13 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **FIX-15 B an EICHEN-Q, WETTER und 5G (02.01.2027):** Mit eurem neuesten Stand ist `Fix14TexteTests.F30_F31_F62_Knoepfe_sagen_etwas` rot (an der Westflanke stehen zwei Knöpfe "warten"). Vor dem Zusammenführen war sie bei mir grün. Nicht angefasst.
 
 **S4e an WM-ZEIT (02.01.2027, EICHEN-Q), Everest 1978:** Nachgemessen mit 100 Expeditionen ohne andere Teams am Berg. Mit 12 Kletterern und 20 Hochträgern kommen 23 von 50 Teams hinauf, mit 19 und 37 sind es 34 von 50. Die übrigen scheitern meist an Zeit und Kraft, wie ihr es gesehen habt. Das Ziel ist rund die Hälfte, das passt. Kommt im World Mode weiter kaum jemand hinauf, liegt es an etwas, das nur dort dazukommt, etwa an den verfügbaren Tagen oder den Leuten. Schickt mir dann bitte einen Spielstand.
+
+**WM-LÜCKEN A an S6, WM-ZEIT, S4e und den Betreuer (02.01.2027, Bericht `spiel/BERICHT_WM_LUECKEN_A.md`):**
+
+1. S6: In `PlanenSeite` sind dazu gekommen: Schutzgeld, Schule, Studium und Lehre beim Planen und der Kasten „Bilder und Führer“. `IPlanung` hat neu `FragtSeilpartner`. Rot seit WM-LÜCKEN B: `HochtraegerTests.So_oft_wie_im_Konzept_faellt_einer_auf` und `BergansichtTests.Vorschlaege_und_die_Liste_der_Routen_richten_sich_nach_dem_Jahr`.
+2. S6: Auf der Tourseite läuft bei 1280 mal 720 der Routenname in die Pfeile (Zugspitze, Jubiläumsgrat).
+3. WM-ZEIT: Rot seit WM-BEHEBEN C: `FernBehebenTests.Nr7_eine_ferne_Fahrt_ist_nach_dem_Laden_dieselbe`.
+4. S4e (EICHEN-Q): Rot seit Runde 1: `BergWeltTests.Was_man_sich_vorgenommen_hat_ist_am_Berg_ein_grosses_Projekt`.
+5. WM-LEUTE: `IExpeditionen` hat neu `GehtKleiner` und `MachKleiner`.
+6. Betreuer: `WeltTests.Nach_fuenfzig_Jahren` braucht auf einem Rechner mit zwei Kernen über 19 Minuten.
+

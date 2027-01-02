@@ -901,16 +901,8 @@
     "post",
     "halt"
    ],
-   "texte": [
-    "karriere_ruhm.frage_lesung_buch",
-    "karriere_ruhm.frage_lesung_film",
-    "karriere_ruhm.post_lesungen",
-    "karriere_ruhm.termin_lesungen"
-   ],
-   "antworten": [
-    "lesung_ausfallen",
-    "lesung_halten"
-   ],
+   "texte": ["karriere_ruhm.frage_lesung_buch", "karriere_ruhm.frage_lesung_film", "karriere_ruhm.post_lesungen", "karriere_ruhm.termin_lesungen", "karriere_ruhm.lesung_selbst_notiert"],
+   "antworten": ["lesung_ausfallen", "lesung_halten", "lesung_selbst"],
    "werte": [
     "bis",
     "naehe",
@@ -11471,11 +11463,7 @@
     "karriere_geld.frage_geld_fehlt",
     "karriere_geld.geldfehlt"
    ],
-   "antworten": [
-    "bank_fragen",
-    "fahrt_absagen",
-    "noch_warten"
-   ],
+   "antworten": ["bank_fragen", "fahrt_absagen", "noch_warten", "haus_beleihen", "fahrt_kleiner", "fahrt_jahr"],
    "werte": [
     "betrag",
     "bis",
@@ -14420,6 +14408,191 @@
    "werte": [
     "tage",
     "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 583,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Er will in die Alpen und ist in keinem Alpenverein",
+   "auswahl": [
+    "Beitreten",
+    "nicht beitreten"
+   ],
+   "beispiel": "",
+   "kennung": "zuhause.alpenverein",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_alpenverein"
+   ],
+   "antworten": [
+    "verein_ja",
+    "verein_nein"
+   ],
+   "werte": [
+    "m"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 584,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach dem Ja zum Kauf: wie viel geliehen wird",
+   "auswahl": [
+    "voll leihen",
+    "ohne Kredit",
+    "doch nicht"
+   ],
+   "beispiel": "",
+   "kennung": "zuhause.hauskredit",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_kredit"
+   ],
+   "antworten": [
+    "antwort_mit_kredit",
+    "antwort_kredit_ohne",
+    "antwort_doch_nicht"
+   ],
+   "werte": [
+    "wer",
+    "wohnung",
+    "preis",
+    "naehe"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 585,
+   "regel": [
+    "P226"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Wohnung reicht nicht mehr, er muss umziehen",
+   "auswahl": [
+    "Kleine Wohnung",
+    "große Wohnung",
+    "Haus"
+   ],
+   "beispiel": "",
+   "kennung": "zuhause.muss_umziehen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_auszug"
+   ],
+   "antworten": [
+    "wohnung_klein",
+    "wohnung_gross",
+    "wohnung_haus"
+   ],
+   "werte": [
+    "klein",
+    "gross",
+    "haus",
+    "umzug"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 586,
+   "regel": [
+    "P264"
+   ],
+   "wo": "Zuhause",
+   "wann": "Trennung, und die eigene Wohnung gehört beiden",
+   "auswahl": [
+    "Verkaufen",
+    "behalten und auszahlen"
+   ],
+   "beispiel": "",
+   "kennung": "zuhause.haus_nach_trennung",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_geld.frage_haus_trennung"
+   ],
+   "antworten": [
+    "haus_verkaufen",
+    "haus_behalten",
+    "haus_kredit"
+   ],
+   "werte": [
+    "haelfte",
+    "erloes",
+    "kredit",
+    "rate",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 587,
+   "regel": [
+    "P45"
+   ],
+   "wo": "Zuhause",
+   "wann": "Verletzt oder krank, und das Krankenhaus würde helfen",
+   "auswahl": [
+    "Ins Krankenhaus",
+    "daheim auskurieren"
+   ],
+   "beispiel": "",
+   "kennung": "zuhause.krankenhaus",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_leute.frage_krankenhaus",
+    "karriere_leute.bleibt_daheim"
+   ],
+   "antworten": [
+    "krankenhaus",
+    "daheim"
+   ],
+   "werte": [
+    "was",
+    "tage",
+    "prozent"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 588,
+   "regel": [
+    "P85"
+   ],
+   "wo": "Zuhause",
+   "wann": "Er fragt jemanden als festen Partner, oder der Partner fällt aus",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.seilpartner",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.seilpartner_ja",
+    "karriere_planung.seilpartner_nein",
+    "karriere_planung.seilpartner_fehlt_krank",
+    "karriere_planung.seilpartner_fehlt_unterwegs",
+    "karriere_planung.seilpartner_fehlt_mag_nicht"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer"
    ],
    "bedingungen": {}
   }
