@@ -131,6 +131,7 @@ public sealed partial class Beziehungsthema
         foreach (var x in (teil["begleiter"]?.AsArray() ?? new JsonArray()).Chunk(2)) _begleiter[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
         foreach (var x in (teil["dort"]?.AsArray() ?? new JsonArray()).Chunk(2)) _dort[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
         LiesGlaube(teil); LiesMentor(teil); LiesTricks(teil);
+        if (K.Spieler != 0 && _leben.Finde(K.Spieler) is { } ich && !ich.Allein && ich.Partner != 0) StattTreffen(new Tat("familie"));      // ältere Spielstände haben es noch im Wochenplan (WM-NACHFIX, 5B F33)
     }
 
     // ---- Kennenlernen (P198) ------------------------------------------------------------------------------------------------------------------------------------
@@ -178,7 +179,7 @@ public sealed partial class Beziehungsthema
     }
 
     /// <summary>Jedes Treffen kostet einen freien Tag, zwei halbe gehen auch.</summary>
-    private void Trifft(string was, double anteil) { if (Z.Schwarm == 0) return; Z.Angespart += anteil; if (Z.Angespart < .999) return; Z.Angespart = 0; Verabredet(D.Unternehmungen.Contains(was) ? was : "wandern"); }
+    private void Trifft(string was, double anteil) { if (_leben.Finde(K.Spieler) is { Allein: false, Partner: not 0 }) { StattTreffen(new Tat("familie")); return; } if (Z.Schwarm == 0) return; Z.Angespart += anteil; if (Z.Angespart < .999) return; Z.Angespart = 0; Verabredet(D.Unternehmungen.Contains(was) ? was : "wandern"); }
 
     private void Verabredet(string was)
     {

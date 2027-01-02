@@ -23,6 +23,7 @@ public sealed partial class Leutethema
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
+        Auf<FahrtBeginnt>(m => { foreach (int w in m.Fahrt.Leute) if (_krank.Finde(w) is { Trauer: > 0 } g && GrossesProjekt(w, m.Fahrt)) g.Projekt = m.Fahrt.Nr; });
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w, m.Fahrt); if (m.Fahrt.Leute.Contains(K.Spieler) && K.Zeit.ImKrankenhaus(K.Spieler) is null) SagtWasIhmFehlt(); }); Auf<Zeit.InsKrankenhaus>(m => { if (m.Wer == K.Spieler) SagtWasIhmFehlt(); });
         Auf<Verletzt>(m => { if (m.Wer == K.Spieler && K.Fahrten.Laufende(m.Wer) is null) SagtWasIhmFehlt(); });
     }
@@ -265,13 +266,15 @@ public sealed partial class Leutethema
         if (_krank.Finde(wer) is not { Trauer: > 0 } g || !Hat(Wer(wer), "SOCIABLE")) return; (g.Trauer, g.TrauerAm) = (Math.Max(0, Math.Round(Trauer(wer) - (R.TrauerGesellig - R.TrauerMonat), 3)), Tag); Raeume(wer);
     }
 
+    private bool GrossesProjekt(int wer, Fahrt f) => K.Planung.Lebenstraum(wer)?.Berg == f.Ziel || K.Planung.Ziele(wer) is { Count: > 0 } z && z[0].Berg == f.Ziel;
+
     /// <summary>Ehrgeizigen und Abenteuerlustigen hilft die nächste Tour, Geselligen eine mit Freunden.</summary>
     private void TrauerNachTour(int wer, Fahrt f)
     {
         if (_krank.Finde(wer) is not { Trauer: > 0 } g) return;
         var k = Wer(wer); double t = Trauer(wer);
         // ANNAHME: Ein großes Projekt ist der Lebenstraum oder das oberste Ziel. Gesellige brauchen einen Freund dabei (WM-FUNDE K C26)
-        if (Hat(k, "AMBITIOUS") || Hat(k, "ADVENTUROUS")) t -= K.Planung.Lebenstraum(wer)?.Berg == f.Ziel || K.Planung.Ziele(wer) is { Count: > 0 } z && z[0].Berg == f.Ziel ? R.TrauerNachProjekt : R.TrauerNachTour; else if (Hat(k, "SOCIABLE") && K.Beziehungen.Freunde(wer).Intersect(f.Leute).Any()) t -= R.TrauerGesellig - R.TrauerMonat;
+        if (Hat(k, "AMBITIOUS") || Hat(k, "ADVENTUROUS")) t -= g.Projekt == f.Nr || GrossesProjekt(wer, f) ? R.TrauerNachProjekt : R.TrauerNachTour; else if (Hat(k, "SOCIABLE") && K.Beziehungen.Freunde(wer).Intersect(f.Leute).Any()) t -= R.TrauerGesellig - R.TrauerMonat;
         (g.Trauer, g.TrauerAm) = (Math.Max(0, Math.Round(t, 3)), Tag);
         Raeume(wer);
     }

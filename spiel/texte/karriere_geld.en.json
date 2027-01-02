@@ -128,7 +128,7 @@
   "karriere_geld.antwort_wohnung_klein": "Small flat, {klein} M a month",
   "karriere_geld.antwort_wohnung_gross": "Large flat, {gross} M a month",
   "karriere_geld.antwort_wohnung_haus": "House, {haus} M a month",
-  "karriere_geld.frage_haus_trennung": "Half of your home belongs to your former partner. If you sell it, you get {erloes} M. If you keep it, you pay {haelfte} M.",
+  "karriere_geld.frage_haus_trennung": "Half of your home belongs to your former partner. If you sell it, your share is {anteil} M. If you keep it, you pay {haelfte} M.",
   "karriere_geld.antwort_haus_verkaufen": "Sell it and share the money",
   "karriere_geld.antwort_haus_behalten": "Keep it and pay {haelfte} M",
   "karriere_geld.antwort_haus_kredit": "Keep it and borrow {kredit} M for that, {rate} M a month",
@@ -249,5 +249,5 @@
   "karriere_geld.stelle_profi": "You earn enough from climbing now to live on it.",
   "karriere_geld.er_rettung_rechnung": "You have to pay {betrag} M for the rescue yourself, because you had no insurance for it.",
   "karriere_geld.er_rettung_verein": "The Alpine Club has paid for the rescue, {betrag} M.",
-  "karriere_geld.er_lohn_abzug": "You missed {tage} {tage?day|days} of work, and {betrag} M were taken off your wages."
+  "karriere_geld.er_lohn_abzug": "You are off work for {tage} {tage?day|days}. That takes {betrag} M off your wages, month by month."
 }

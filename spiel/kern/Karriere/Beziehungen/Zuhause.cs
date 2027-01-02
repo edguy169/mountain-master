@@ -248,7 +248,7 @@ public sealed partial class Beziehungsthema
     private void Kredit(Karrierefrage f, string wahl)
     {
         int ich = K.Spieler; if (!HabPartner || wahl == "nein" || K.Geld.Haushalt(ich).Eigen) return; var w = (Wohnung)f.Zahl; int kredit = int.Parse(wahl, System.Globalization.CultureInfo.InvariantCulture);
-        if (K.Geld.KaufeWohnung(ich, w, kredit)) Schreibe(Er, TextRef.Von("karriere_beziehungen.gekauft", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
+        if (K.Geld.KaufeWohnung(ich, w, kredit)) Schreibe(Er, TextRef.Von(K.Geld.Hauskredit(ich) > 0 ? "karriere_beziehungen.gekauft" : "karriere_beziehungen.gekauft_bar", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
     }
 
     // ---- Er geht (P265) ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------

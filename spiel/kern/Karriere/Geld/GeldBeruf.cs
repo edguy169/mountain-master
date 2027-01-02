@@ -112,7 +112,7 @@ public sealed partial class Geldthema
             else { Beginne(wer, g, beruf, Math.Min(j, R.FertigMit(beruf) - alter)); beruf = Berufe.Student; }
         }
         (g.Beruf, g.BerufSeit) = (beruf, K.Heute);
-        (g.LohnVor, g.LohnAb, g.LohnBis) = (0, null, null);
+        (g.LohnVor, g.LohnAb, g.LohnBis) = (0, null, null); g.FehlTage.Clear();
         (g.Stand, g.Seit, g.SchuldenSeit) = (geld, K.Heute, null);
         if (IstSpieler(wer)) { _buchungen.Clear(); _spieltSeit = K.Heute; }
         Rechne(wer, g);
@@ -174,6 +174,7 @@ public sealed partial class Geldthema
         if (ab > letzter) return 0;
         voll *= (letzter.DayNumber - ab.DayNumber + 1) / (double)tageImMonat;
         foreach (var x in g.Frei) if (x.Bis >= ab && x.Von <= letzter) voll -= VerlustIn(wer, g, x, ab, letzter);
+        foreach (var (t, satz) in g.FehlTage) if (t >= ab.DayNumber && t <= letzter.DayNumber) voll -= satz;
         return Math.Max(0, voll);
     }
 

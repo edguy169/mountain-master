@@ -15,7 +15,7 @@ public sealed partial class Geldthema
         Auf<Zusammengezogen>(m => { FamilieNeu(m.Wer); FamilieNeu(m.Partner); ZeltMitPartner(m.Wer); });
         Auf<HaushaltGeaendert>(m => FamilieNeu(m.Wer));
         Auf<KindGeboren>(m => FamilieNeu(m.Elternteil));
-        Auf<Getrennt>(m => Trennen(m.Wer, m.Partner));
+        Auf<Getrennt>(m => { if (m.Partner == 0 || m.Wer < m.Partner || _geld.Finde(m.Partner) is null) Trennen(m.Wer, m.Partner); });   // beide melden die Trennung, geteilt wird einmal (WM-NACHFIX, 5E N2)
         Auf<FahrtBeginnt>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) _geld[K.Spieler].Unterwegs.Add((m.Fahrt.Abreise, null)); });
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) SpartUnterwegs(w, g, m.Fahrt); });
     }
@@ -342,12 +342,13 @@ public sealed partial class Geldthema
         if (fehlt <= 0) wahl.Add("haus_behalten");
         else if (Kreditrahmen(ich).LastOrDefault() is { } a && fehlt <= a.Hoechstens) wahl.Add("haus_kredit");
         Frage("haus_trennung", wahl.ToArray(), "haus_verkaufen", "haus_verkaufen", 30, haelfte, ex.ToString(System.Globalization.CultureInfo.InvariantCulture),
-            ("haelfte", haelfte), ("erloes", Erloes(ich, g)), ("kredit", Math.Max(0, fehlt)), ("rate", fehlt > 0 ? R.Rate(fehlt, Kreditrahmen(ich).LastOrDefault()?.Jahre ?? 1) : 0), ("wer", ex > 0 && K.Bestand.Finde(ex) is { } e ? e.Name : ""));
+            ("haelfte", haelfte), ("anteil", Erloes(ich, g) - Erloes(ich, g) / 2), ("kredit", Math.Max(0, fehlt)), ("rate", fehlt > 0 ? R.Rate(fehlt, Kreditrahmen(ich).LastOrDefault()?.Jahre ?? 1) : 0), ("wer", ex > 0 && K.Bestand.Finde(ex) is { } e ? e.Name : ""));
     }
 
     private void Haus(Karrierefrage f, string wahl)
     {
         int ich = K.Spieler; var g = _geld[ich]; if (g.Eigen == 0) return;
+        foreach (var doppelt in K.Fragen.Offen.Where(q => q.Art == f.Art && q.Nr != f.Nr && q.Angabe.Split('|')[1] == f.Angabe.Split('|')[1]).ToArray()) K.Fragen.NimmZurueck(doppelt.Nr);      // alte Spielstände haben sie zweimal
         int haelfte = (int)f.Zahl, ex = int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture), fehlt = haelfte - Math.Max(0, Konto(ich));
         bool behalten = wahl != "haus_verkaufen" && (fehlt <= 0 || Kreditrahmen(ich).LastOrDefault() is { } a && NimmKredit(ich, fehlt, a.Jahre));
         if (behalten) { Buche(ich, -haelfte, nameof(Zahlgrund.Familie)); if (_geld.Finde(ex) is { } e) { Buche(ex, haelfte, nameof(Zahlgrund.Familie)); Rechne(ex, e); } Rechne(ich, g); return; }

@@ -15,7 +15,10 @@
         return innen.length ? [h('div', quer ? '.quer' : '.hoch', { stil: breit ? { width: breit + 'px', flex: 'none' } : {} }, innen)] : [];
       }
       var ende = K.hol(d, 'ende');
-      return K.rahmen(name, d, h('main', '.lb.s-' + name.slice('karriere_'.length), { id: 'inhalt_' + name }, [K.titel(name, d), ende ? einer(ende) : bau(plan, false)]));
+      var innen = ende ? einer(ende) : bau(plan, false);
+      // Ein Kasten, den der Plan nicht nennt, wäre unsichtbar. Die Probe der Oberfläche wird davon rot (WM-NACHFIX, 5B F37)
+      if (!ende) d.bloecke.forEach(function (b) { if (!schon[b.id] && JSON.stringify(plan).indexOf('"+' + b.id + '"') < 0) console.error('Kasten ohne Platz: ' + name + ' ' + b.id); });
+      return K.rahmen(name, d, h('main', '.lb.s-' + name.slice('karriere_'.length), { id: 'inhalt_' + name }, [K.titel(name, d), innen]));
     };
   }
 
@@ -41,7 +44,7 @@
   });
 
   // ---- Arbeit und Geld, mit den zwei Blättern darüber ----
-  seite(D + 'arbeit', [[[430, 'beruf'], 'konto', [440, 'buecher', 'geber']]]);
+  seite(D + 'arbeit', [[[430, 'beruf'], 'konto', [440, 'buecher', 'geber', 'verein']]]);
   function blatt(name, breit) {
     B.seiten[name] = function (d) {
       return h('section', '.dialog.weltblatt' + (breit ? '.breit' : ''), { role: 'dialog' }, [h('button', '.kreuz.dunkel', { bei: K.sende(name, 'zurueck'), merk: 'schliessen', beschriftung: d.zurueck }, B.zeichen('kreuz', 20, 1.8)), h('div', breit ? '.quer' : '.hoch', null, breit ? [h('div', '.hoch', null, d.bloecke.filter(function (b) { return b.ort === 'links'; }).map(function (b) { return K.kasten(name, b); })), h('div', '.hoch', null, d.bloecke.filter(function (b) { return b.ort !== 'links'; }).map(function (b) { return K.kasten(name, b); }))] : d.bloecke.map(function (b) { return K.kasten(name, b); }))]);
@@ -49,9 +52,9 @@
   }
   blatt(D + 'kredit', false); blatt(D + 'buecher', true);
 
-  seite(D + 'wohnung', [[[440, 'haus', 'leben'], 'umzug']]);
+  seite(D + 'wohnung', [[[440, 'haus', 'leben'], ['kauf', 'umzug']]]);
   seite(D + 'familie', ['partner', 'allein', [['plaene', 'wuensche', 'treffen'], ['weg', '*mitte'], [400, 'tagebuch']]]);
-  seite(D + 'tagebuch', ['seiten']);
+  seite(D + 'tagebuch', ['sammlungen', 'seiten']);
 
   // ---- Post ----
   seite(D + 'post', [[[500, 'liste'], 'brief']], function (d) { return { brief: h('div', '.brieftext', null, h('p', '', null, d.brief.text)) }; });
@@ -77,7 +80,7 @@
 
   // ---- Genehmigungen, Expedition, Vereine ----
   seite(D + 'genehmigung', [[[360, 'fahrten'], ['berg', 'ohne']]]);
-  seite(D + 'leiten', ['+weg', [['leute', 'material'], [440, 'geld']]], function (d) {
+  seite(D + 'leiten', ['+weg', [['angebot', 'leute', 'material'], [440, 'geld']]], function (d) {
     return d.weg.length ? { '+weg': h('section', '.papier.block.expeditionsweg', null, h('div', '.blatt', null, [h('div', '.worum', null, d.worum), h('div', '.stationen', null, d.weg.map(function (w) { return h('div', '.station' + (w.art ? '.' + w.art : ''), null, [h('span', '', null, w.tag), h('i', '', null, w.art === 'fertig' ? B.zeichen('ok', 16, 2.6) : null), h('strong', '', null, w.name)]); }))])) } : {};
   });
   seite(D + 'verein', ['verein', [['andere'], ['letzte', 'stiftungen']]]);

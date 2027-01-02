@@ -90,6 +90,8 @@ internal sealed class Gesundheit
     public double Kopf = 100, Trauer; public int KopfAm, TrauerAm;
     /// <summary>So voll konnte die Energie an dem Tag noch werden (P60).</summary>
     public double Zehrt = 100; public int ZehrtAm;
+    /// <summary>Die Fahrt, die beim Losfahren sein großes Projekt war. Nach einem Erfolg ist das Ziel bei der Heimkehr schon gestrichen.</summary>
+    public int Projekt;
 
     public bool Leer(int heute) => KrankBis < heute && Leiden.Count == 0 && Dauer.Count == 0 && !Schlaganfall && !Infarkt && !Herzschaden && Kopf >= 100 && Trauer <= 0 && Zehrt >= 100;
 
@@ -97,7 +99,7 @@ internal sealed class Gesundheit
     {
         ["bis"] = KrankBis, ["leiden"] = new JsonArray(Leiden.Select(l => (JsonNode?)(l.OhneKrankenhaus ? new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest, 1) : new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest))).ToArray()),
         ["dauer"] = new JsonArray(Dauer.Select(d => (JsonNode?)new JsonArray((int)d.Art, (int)d.Stufe)).ToArray()),
-        ["herz"] = (Schlaganfall ? 1 : 0) + (Infarkt ? 2 : 0) + (Herzschaden ? 4 : 0), ["kopf"] = Zehrt >= 100 ? new JsonArray(Kopf, KopfAm, Trauer, TrauerAm) : new JsonArray(Kopf, KopfAm, Trauer, TrauerAm, Zehrt, ZehrtAm),
+        ["herz"] = (Schlaganfall ? 1 : 0) + (Infarkt ? 2 : 0) + (Herzschaden ? 4 : 0), ["kopf"] = Zehrt >= 100 ? new JsonArray(Kopf, KopfAm, Trauer, TrauerAm) : new JsonArray(Kopf, KopfAm, Trauer, TrauerAm, Zehrt, ZehrtAm), ["projekt"] = Projekt,
     };
     public static Gesundheit Lies(JsonNode n)
     {
@@ -106,6 +108,7 @@ internal sealed class Gesundheit
         foreach (var d in n["dauer"]!.AsArray()) g.Dauer.Add(new((Zustandsart)d![0]!.GetValue<int>(), (Stufe)d[1]!.GetValue<int>()));
         var k = n["kopf"]!; (g.Kopf, g.KopfAm, g.Trauer, g.TrauerAm) = (k[0]!.GetValue<double>(), k[1]!.GetValue<int>(), k[2]!.GetValue<double>(), k[3]!.GetValue<int>());
         if (k.AsArray().Count > 4) (g.Zehrt, g.ZehrtAm) = (k[4]!.GetValue<double>(), k[5]!.GetValue<int>());
+        g.Projekt = n["projekt"]?.GetValue<int>() ?? 0;
         return g;
     }
 }

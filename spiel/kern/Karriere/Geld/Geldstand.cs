@@ -80,6 +80,8 @@ internal sealed partial class Geldstand
     public SortedDictionary<int, int> UrlaubWeg = new();
     public List<(DateOnly Tag, int Tage)> Fehlt = new();
     public DateOnly? KrankBezahltBis;
+    /// <summary>Nur beim Spieler: Tage, an denen er unbezahlt fehlt, etwa verletzt, mit dem Lohn dafür. Er geht Monat für Monat vom Lohn ab.</summary>
+    public readonly SortedDictionary<int, double> FehlTage = new();
     /// <summary>Klettergeld seit dem letzten Geburtstag und in dem Jahr davor, dazu wie viele Jahre es hintereinander zum Leben gereicht hat (P271).</summary>
     public int KletterNeu, KletterJahr, ProfiJahre;
     /// <summary>Nur beim Spieler: schon geführte Tage in diesem Monat.</summary>
@@ -104,6 +106,7 @@ internal sealed partial class Geldstand
         if (KletterNeu != 0 || KletterJahr != 0 || ProfiJahre != 0) o["kletter"] = new JsonArray(KletterNeu, KletterJahr, ProfiJahre);
         if (Gefuehrt != 0) o["gefuehrt"] = Gefuehrt;
         if (LohnVor != 0) o["lohnvor"] = LohnVor;
+        if (FehlTage.Count > 0) o["fehltage_lohn"] = new JsonArray(FehlTage.SelectMany(x => new JsonNode?[] { x.Key, x.Value }).ToArray());
         Tag("lohnab", LohnAb); Tag("lohnbis", LohnBis);
         SchreibeHaushalt(o); SchreibeAusruestung(o); SchreibeRuf(o);
         return o;
@@ -122,6 +125,7 @@ internal sealed partial class Geldstand
             WillFuehren = o.ContainsKey("will"), PauseBis = Tag("pause"), Nebenjob = Zahl("neben"), Abitur = !o.ContainsKey("ohneabi"), KrankBezahltBis = Tag("krank"), Gefuehrt = o["gefuehrt"]?.GetValue<double>() ?? 0,
         };
         (g.LohnVor, g.LohnAb, g.LohnBis) = (o["lohnvor"]?.GetValue<double>() ?? 0, Tag("lohnab"), Tag("lohnbis"));
+        foreach (var x in (o["fehltage_lohn"]?.AsArray() ?? new JsonArray()).Chunk(2)) g.FehlTage[x[0]!.GetValue<int>()] = x[1]!.GetValue<double>();
         if (o["lernt"] is { } l) (g.Lernt, g.LerntBis) = (l[0]!.GetValue<string>(), DateOnly.FromDayNumber(l[1]!.GetValue<int>()));
         foreach (var x in o["kann"]?.AsArray() ?? new JsonArray()) g.Gelernt.Add(x!.GetValue<string>());
         foreach (var x in o["frei"]?.AsArray() ?? new JsonArray()) g.Frei.Add(Freizeit.Lies(x!));

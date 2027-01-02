@@ -10,6 +10,7 @@
 .wm .ganzrechts .klein { height: 44px; font-size: 16px; padding: 0 16px; }
 .wm .klein.gilt { background: var(--sand); border-color: var(--sand); color: var(--schiefer); font-weight: 600; }
 .wm .tinte.gilt { background: var(--tinteblau); border-color: var(--tinteblau); color: #F6F3EA; }
+.weltblatt .klein.gilt { background: var(--sand); border-color: var(--sand); color: var(--schiefer); font-weight: 600; } .weltblatt .tinte.gilt { background: var(--tinteblau); border-color: var(--tinteblau); color: #F6F3EA; }
 .hoch, .quer { flex: 1; min-height: 0; min-width: 0; display: flex; gap: 16px 18px; } .hoch { flex-direction: column; } .lb .block { flex: 1; min-width: 0; }
 .lb .kasten.block > .reihen, .lb .papier.block .reihen { flex: 0 1 auto; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
 .lb .papier.block .blatt { height: 100%; } .lb .kasten .unten, .lb .papier.block .unten { margin-top: auto; padding-top: 4px; }
@@ -92,3 +93,6 @@
 .s-woche .b-nur .waehlen .zeile .name { width: 44px; flex: none; } .s-woche .b-nur .waehlen .zeile .wert { flex: 1; width: auto; padding: 0 4px; font-size: 15px; white-space: nowrap; }
 .s-welt .b-gegend .waehlen .zeile .name { width: 40px; flex: none; } .s-welt .b-gegend .waehlen .zeile .wert { flex: 1; width: auto; }
 .k-urlaub { background: rgba(143, 196, 138, 0.35); font-weight: 600; } .tagefeld .klickbar { cursor: pointer; } .tagefeld .klickbar:hover { box-shadow: inset 0 0 0 1px var(--sand); }
+/* WM-NACHFIX 5I N9: mit drei Zeilen unter "Anderes" hing "Tag teilen" unten aus dem Kasten */
+.s-woche .wtat { height: 82px; } .s-woche .wtat.hoch2 { height: 172px; } .s-woche .wahlreihen { gap: 8px; }
+.s-tagebuch .b-sammlungen { flex: none; }
