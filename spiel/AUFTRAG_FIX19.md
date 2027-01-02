@@ -11,6 +11,6 @@ Beheben, kein Eichen. Quelle ist `spiel/NACHKONTROLLE_PROTO_5F.md`.
 7. **Umplanen nach gescheiterter Expedition** ("erst die Route ansehen") kam in neun Läufen nirgends.
 8. **Deine Frage 3 aus FIX-18 B:** ja, "Aufgabe gut erledigt" und "Aufgabe zugetraut" anschließen.
 9. Die zwei veralteten Prüfungen in `Fix15LeiterTests` anpassen.
-10. N1 hat STABIL schon behoben, nur nachsehen. Neue Funde aus dem Durchspielen von 5F mitnehmen, sobald sie da sind.
+10. N1 hat STABIL schon behoben, nur nachsehen. 5F ist fertig, neu aus dem Durchspielen kommt **N6** dazu (Kindheit, erste Bergstunde, Menü liegt hinter dem hervorgehobenen Berg).
 
 Bericht `spiel/BERICHT_FIX19.md`.
