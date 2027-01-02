@@ -14643,6 +14643,26 @@
     "wer"
    ],
    "bedingungen": {}
+  },
+  {
+   "nr": 590,
+   "regel": [
+    "P198"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach der Kindheit beginnt das Leben als Erwachsener",
+   "auswahl": [],
+   "beispiel": "Jetzt bist du erwachsen, deine Woche ist neu eingeteilt.",
+   "kennung": "zuhause.erwachsen",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_woche.er_neue_woche"
+   ],
+   "antworten": [],
+   "werte": [],
+   "bedingungen": {}
   }
  ]
 }
