@@ -19,11 +19,11 @@ public sealed partial class Expeditionsthema
             if (Geplant((int)q.Zahl) is not { } f || !_exp.TryGetValue(f.Nr, out var x) || !K.Bestand.Lebt(q.Von) || f.Leute.Contains(q.Von)) return; if (wahl == 0 && !K.Geld.RechteVerkauft(f.Nr)) K.Geld.SetzeRechte(f.Nr, K.Geld.Rechte(f.Nr) - 1);
             else if (K.Planung.Lebenstraum(q.Von)?.Berg != f.Ziel) { SagtWegenRechtenAb(f, q.Von); return; } SagtZuMitSatz(f, x, q.Von, Lies(q.Angabe));
         });
-        K.Fragen.BeiAntwort("expeditionen/art", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f) return; var a = q.Angabe.Split(' '); if (Stelle((Expeditionsart)int.Parse(a[wahl], CultureInfo.InvariantCulture), f.Leiter, f.Ziel, f.Abreise) is { } plan) { Stelle(f.Nr, plan); FrageWen(f); } });
+        K.Fragen.BeiAntwort("expeditionen/art", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f || Firmenfahrt(f.Nr)) return; var a = q.Angabe.Split(' '); if (Stelle((Expeditionsart)int.Parse(a[wahl], CultureInfo.InvariantCulture), f.Leiter, f.Ziel, f.Abreise) is { } plan) { Stelle(f.Nr, plan); FrageWen(f); } });
         K.Fragen.BeiAntwort("expeditionen/wen", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f || !_exp.TryGetValue(f.Nr, out var x)) return; var l = q.Angabe.Split(' ', StringSplitOptions.RemoveEmptyEntries); if (wahl >= l.Length) return; LadeEin(f.Nr, int.Parse(l[wahl], CultureInfo.InvariantCulture)); FrageWen(f); });
         K.Fragen.BeiAntwort("expeditionen/anschreiben", (q, wahl) => { if (wahl == 3) { if (!FrageEigenesTeam((int)q.Zahl, EigeneFahrt((int)q.Zahl))) Sage(Text("eigenes_team_nein"), 0); } else if (wahl < 3) SchreibeAn((int)q.Zahl, wahl switch { 0 => new Absprache(Beitragsart.Geteilt), 1 => new Absprache(Beitragsart.Gast, R.GastHoechstens, Aufgabe.Gast), _ => new Absprache(Beitragsart.Selbstkosten, 0, Aufgabe.Funk, Hoehengrenze.NurBasislager) }); });
         Auf<GenehmigungEntschieden>(m => { if (m.Erteilt && K.Fahrten.Finde(m.FahrtNr) is { Stand: Fahrtstand.Geplant } f) HoertDavon(f); });
-        Auf<FahrtGeplant>(m => { if (m.Fahrt.Art == Fahrtart.Expedition && SelbstDran(m.Fahrt.Leiter)) FrageArt(m.Fahrt); });
+        Auf<FahrtGeplant>(m => { if (m.Fahrt.Art == Fahrtart.Expedition && SelbstDran(m.Fahrt.Leiter) && !Firmenfahrt(m.Fahrt.Nr)) FrageArt(m.Fahrt); });
     }
 
     private static string Schreibe(Absprache a) => string.Join(',', (int)a.Geld, a.Betrag, (int)a.Aufgabe, (int)a.Hoehe, a.EigenesTeam ? 1 : 0);
@@ -163,7 +163,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Solange Plätze frei sind, schlägt seine Figur drei Leute vor. Er sucht sich einen aus oder lässt es.</summary>
     private void FrageWen(Fahrt f)
     {
-        if (!_exp.TryGetValue(f.Nr, out var x) || f.Leute.Count + x.Marken.GetValueOrDefault("wartet") >= x.Plan.Kletterer || K.Fragen.Offen.Any(q => q.Art == "expeditionen/wen" && q.Zahl == f.Nr)) return; var l = K.Planung.WenFragen(f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr).Where(w => !f.Leute.Contains(w) && !x.Gefragt.Contains(w)).Take(3).ToArray(); if (l.Length == 0) return;
+        if (Firmenfahrt(f.Nr) || !_exp.TryGetValue(f.Nr, out var x) || f.Leute.Count + x.Marken.GetValueOrDefault("wartet") >= x.Plan.Kletterer || K.Fragen.Offen.Any(q => q.Art == "expeditionen/wen" && q.Zahl == f.Nr)) return; var l = K.Planung.WenFragen(f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr).Where(w => !f.Leute.Contains(w) && !x.Gefragt.Contains(w)).Take(3).ToArray(); if (l.Length == 0) return;
         K.Fragen.Stelle("expeditionen/wen", Text("frage_wen", ("ziel", Berg(f.Ziel)), ("frei", x.Plan.Kletterer - f.Leute.Count)), l.Select(w => Text("frag_ihn", ("wer", Name(w)), ("fels", K.Beziehungen.Schaetzt(f.Leiter, w, Faehigkeit.Fels).Mitte), ("eis", K.Beziehungen.Schaetzt(f.Leiter, w, Faehigkeit.Eis).Mitte), ("hoehe", K.Beziehungen.Schaetzt(f.Leiter, w, Faehigkeit.Hoehe).Mitte))).Append(Text("niemand_mehr")).ToArray(), 0, l.Length, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l));
     }
 
@@ -263,11 +263,13 @@ public sealed partial class Expeditionsthema
     private void SchreibeEinladen(JsonObject teil)
     {
         if (_weigert.Count > 0) teil["weigert"] = new JsonArray(_weigert.Select(z => (JsonNode?)new JsonArray(z.Key, z.Value)).ToArray());
+        if (_firmaPause.Count > 0) teil["firmapause"] = new JsonArray(_firmaPause.Select(z => (JsonNode?)new JsonArray(z.Key, z.Value)).ToArray());
         teil["zuletzt"] = new JsonArray(_zuletzt.Select(z => (JsonNode?)new JsonArray(z.Key, (int)z.Value)).ToArray()); if (_dach.Count > 0) teil["dach"] = new JsonArray(_dach.SelectMany(d => new JsonNode?[] { d.Key, d.Value }).ToArray()); SchreibeMitlaufen(teil);
     }
     private void LiesEinladen(JsonObject teil)
     {
         _weigert.Clear(); foreach (var z in teil["weigert"]?.AsArray() ?? new JsonArray()) _weigert[z![0]!.GetValue<int>()] = z[1]!.GetValue<int>();
+        _firmaPause.Clear(); foreach (var z in teil["firmapause"]?.AsArray() ?? new JsonArray()) _firmaPause[z![0]!.GetValue<int>()] = z[1]!.GetValue<int>();
         _zuletzt.Clear(); _dach.Clear(); foreach (var z in teil["zuletzt"]!.AsArray()) _zuletzt[z![0]!.GetValue<string>()] = (Expeditionsart)z[1]!.GetValue<int>(); foreach (var d in (teil["dach"]?.AsArray() ?? new JsonArray()).Chunk(2)) _dach[d[0]!.GetValue<int>()] = d[1]!.GetValue<int>(); LiesMitlaufen(teil);
     }
 }

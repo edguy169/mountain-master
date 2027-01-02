@@ -40,7 +40,7 @@ public sealed class Tourplan
     private void Rechne(Karrierewelt k)
     {
         string s = string.Join('|', Ziel, Route, Ab, Tage, string.Join(',', Mit), Wahl, Nachschub, k.Heute, k.Geld.Konto(k.Spieler)); if (s == _fuer) return; _fuer = s; using var _ = k.Zeit.Entwirf(Entwurf(k)); var r = k.Zeit.Reise(k.Spieler, Ziel, Ab);
-        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1, Tage); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, Ab.AddDays(r.TageHin + Tage + r.TageZurueck));
+        _auskunft = k.Planung.Auskunft(k.Spieler, Ziel, Route, Ab, Mit.Count + 1, Tage); var bis = Ab.AddDays(r.TageHin + Tage + r.TageZurueck); _wer = k.Planung.WerKaemeMit(k.Spieler, Ziel, Route, Ab, bis); _wer = _wer.Concat(Mit.Where(w => _wer.All(m => m.Wer != w)).ToArray().Select(w => k.Planung.WasSagtEr(w, k.Spieler, Ziel, Route, Ab, bis))).ToArray();      // wen er selbst fragt, der steht auch da, wenn er sonst nicht auf der Liste wäre (WM-NACHFIX, 5E N12)
     }
     public Tourauskunft? Auskunft(Karrierewelt k) { Rechne(k); return _auskunft; }
     public IReadOnlyList<Mitkommer> WerKaemeMit(Karrierewelt k) { Rechne(k); return _wer; }

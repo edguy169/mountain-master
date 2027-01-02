@@ -100,14 +100,15 @@ public sealed partial class Planungsthema
     /// </summary>
     private bool Trommle(int wer, Denkstand k, Planstand p)
     {
-        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); var plan = PlanFuer(wer, p); int soll = Math.Min(plan?.Kletterer ?? Soll(b), K.Expeditionen.HoechstensLeute(wer, p.Ziel, ab)); var abgemacht = new Dictionary<int, Absprache>(); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
+        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); string linie = p.Route; if (p.Art == Vorhabenart.Erkundung && r is { Route.Bekannt: false }) (r, linie) = (null, "");      // die neue Linie sehen sie sich nur an, klettern muss sie dafür keiner können
+        var plan = PlanFuer(wer, p); int soll = Math.Min(plan?.Kletterer ?? Soll(b), K.Expeditionen.HoechstensLeute(wer, p.Ziel, ab)); var abgemacht = new Dictionary<int, Absprache>(); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
         if (!allein) foreach (int x in Fragbare(wer, p.Ziel))
         {
             if (team.Count >= soll || gefragt >= R.GefragtHoechstens && !b.Expedition) break;      // für eine Expedition geht jeder seine ganze Liste durch (P84)
             if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r)) continue; bool frei = K.Fahrten.Frei(x, ab, bis);
             // Wer schon etwas vorhat, wird nur für etwas Großes gefragt (P227). Die eigene Figur entscheidet das selbst
             if (!frei && (p.Gewicht < Zielgewicht.Gross && !SelbstDran(x) || ImWeg(x, ab, bis) is null)) continue; if (K.Leute.NimmtFrauMit(wer, x, b.Expedition, team.Any(t => R.Hat(Wesen(t), "feminist"))) == Frauenantwort.Nein) { K.Leute.FrauAbgelehnt(wer, x, team); continue; } gefragt++; if (b.Expedition && K.Ruhm.Stand(x) == Karrierestand.Halbrente) alte.Add(x);
-            if (x == k.Zuerst) k.Zuerst = 0; if (SelbstDran(x)) { spieler = true; continue; } var m = frei ? WasSagtEr(x, wer, p.Ziel, p.Route, ab, bis, art, soll, false, plan, -1, p.Heimlich) : TrotzPlan(x, wer, p.Ziel, p.Route, ab, bis, art, soll, wechsel); if (!m.Ja)
+            if (x == k.Zuerst) k.Zuerst = 0; if (SelbstDran(x)) { spieler = true; continue; } var m = frei ? WasSagtEr(x, wer, p.Ziel, linie, ab, bis, art, soll, false, plan, -1, p.Heimlich) : TrotzPlan(x, wer, p.Ziel, linie, ab, bis, art, soll, wechsel); if (!m.Ja)
             {
                 // Vielleicht kommt er mit einem besseren Angebot: umsonst, oder als Pro, wenn es ohne ihn nicht geht (P233, P234)
                 if (!b.Expedition || !frei || K.Expeditionen.BesseresAngebot(wer, x, p.Ziel, p.Route, ab, bis, m.Nein, team.Count < Mindestens(b, p) && gefragt > R.GefragtHoechstens / 2) is not { } besser) { Melde(new Abgesagt(x, wer, p.Ziel, m.Nein)); continue; } abgemacht[x] = besser;
@@ -122,7 +123,7 @@ public sealed partial class Planungsthema
     }
     /// <summary>Eine Expedition nur mit Frauen (P274): weil sie davon träumt oder weil ein Leiter sie abgelehnt hat.</summary>
     private bool NurFrauen(int wer, Denkstand k, Planstand p) => p.Art == Vorhabenart.Traum && k.Traum is { } t && (R.Ziel(t.Nr).Suche.Wie & Zielart.Frauenteam) != 0 || R.Berg(p.Ziel).Expedition && K.Leute.WillFrauenexpedition(wer);
-    private int Mindestens(Bergblick b, Planstand p) => b.Expedition ? b.Hoehe >= 7000 ? 4 : 3 : 2;
+    private int Mindestens(Bergblick b, Planstand p) => p.Art == Vorhabenart.Erkundung ? 2 : b.Expedition ? b.Hoehe >= 7000 ? 4 : 3 : 2;
     /// <summary>Welche seiner Ziele diese Tour erfüllen könnte, wenn sie so geklettert wird, wie das Ziel es verlangt.</summary>
     private IEnumerable<Zielsuche> ZieleDort(int wer, Denkstand k, Planstand p)
     {

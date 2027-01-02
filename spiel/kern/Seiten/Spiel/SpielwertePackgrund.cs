@@ -15,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Am Start steht, dass alles gepackt ist, oder was trotz der Warnung beim Packen fehlt (FIX-13, Fund 32).</summary>
     private string Bereitsatz(Entscheiden.Berggruppe g)
     {
-        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = _z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt() ? Array.Empty<string>() : Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray(); string kalt = g.Stelle == 0 && !MitLagern && _z.GepacktFuer == Packschluessel && Betritt() && ZuKalt() ? " " + Kaltsatz : ""; return (fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr))) + kalt;
+        string uhr = Fmt.Uhr(g.Jetzt.Hour); if (Kern.Notfall.Rueckkehr.KannNichtGehen(_kern.Koerper(_t.Ich))) return T("seite.spiel_ich_kann_nicht"); var fehlt = Wasfehlt(g); string kalt = g.Stelle == 0 && !MitLagern && _z.GepacktFuer == Packschluessel && Betritt() && ZuKalt() ? " " + Kaltsatz : ""; return (fehlt.Length == 0 ? T("seite.spiel_bereit", ("uhr", uhr)) : T("seite.spiel_bereit_fehlt", ("was", string.Join(", ", fehlt)), ("uhr", uhr))) + kalt;
     }
     private JsonArray Fehlendes()
     {
@@ -28,8 +28,19 @@ public sealed partial class Spielwerte
             var leute = _z.Teams[0].Leute; var wem = leute.Count > 1 && Math.Abs(z.Menge - leute.Count) < .01 ? leute.Where((_, i) => i < packs.Count - 1 && !packs[i].Any(x => x.Teil == z.Teil)).Select(Rufname).ToArray() : Array.Empty<string>();
             string teil = z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name; l.Add(Z(wem.Length is > 0 and var ohne && ohne < leute.Count ? T("seite.pack_fehlt_wem", ("was", teil), ("wer", string.Join(", ", wem))) : teil, heim ? T("seite.warnung_rueckweg") : Wofuer(z.Teil)));
         }
-        if (!MitLagern) { double soll = Esstage(_z.Teams[0].Leute.Select(K).ToArray(), p) * _z.Teams[0].Leute.Count, da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (da < soll - .01) l.Add(Z(Teilname(new Packstueck { Teil = Essen, Menge = soll - da }), Wofuer(Essen))); }
+        if (!MitLagern) { var leute = _z.Teams[0].Leute; double da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (Essensluecke(leute.Select(w => (w, da / Math.Max(1, leute.Count))).ToArray(), p) is { } essen) l.Add(Z(essen, Wofuer(Essen))); }
         return Liste(l);
+    }
+    /// <summary>Wie viele Tage Essen jedem noch fehlen. Gezählt wird je Kopf, wie auf dem Rucksack daneben (WM-NACHFIX, 5I N3).</summary>
+    private string? Essensluecke(IReadOnlyList<(int Wer, double Tage)> hat, Packergebnis p)
+    {
+        if (hat.Count == 0) return null; double luecke = Esstage(hat.Select(x => K(x.Wer)).ToArray(), p) - hat.Average(x => x.Tage); return luecke <= .01 ? null : Teilname(new Packstueck { Teil = Essen, Menge = Math.Ceiling(luecke - .01) });
+    }
+    /// <summary>Waren sie schon unterwegs oder ist jemand tot, zählt nicht mehr, was am Anfang in den Rucksäcken war, sondern was die, die noch da sind, jetzt zu essen haben. Was sonst verloren ging, steht in einem eigenen Satz.</summary>
+    private string[] Wasfehlt(Entscheiden.Berggruppe g)
+    {
+        if (_z.Packliste is null || _z.GepacktFuer != Packschluessel || !Betritt()) return Array.Empty<string>(); if (!_t.Zurueck && !_t.Unterwegs && g.Leute.All(x => x.Lebt)) return Fehlendes().Select(f => f!["name"]!.GetValue<string>()).ToArray();
+        return !MitLagern && Essensluecke(g.Lebende.Select(x => (x.Nummer, (double)x.Rationen)).ToArray(), Bedarf().Liste) is { } essen ? new[] { essen } : Array.Empty<string>();
     }
 
     /// <summary>Muss man auf dem Rückweg abseilen und fehlt dafür das Seil oder die Haken in den Rucksäcken (SPIELTEST-2, Punkt 32)? Dann warnt die Figur, bevor es losgeht.</summary>

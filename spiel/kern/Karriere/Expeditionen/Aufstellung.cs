@@ -7,7 +7,7 @@ public sealed partial class Expeditionsthema
 {
     private void VerbindeAufstellung()
     {
-        Auf<FahrtGeplant>(m => { if (m.Fahrt.Art == Fahrtart.Expedition && !_exp.ContainsKey(m.Fahrt.Nr) && m.Fahrt.Stand != Fahrtstand.Geplatzt) Uebliche(m.Fahrt); });
+        Auf<FahrtGeplant>(m => { if (m.Fahrt.Art == Fahrtart.Expedition && !_exp.ContainsKey(m.Fahrt.Nr) && m.Fahrt.Stand != Fahrtstand.Geplatzt && !_stelltFirma) Uebliche(m.Fahrt); });
         Auf<KommtDazu>(m => { if (!_exp.TryGetValue(m.Fahrt.Nr, out var x)) return; if (!x.Abgemacht.ContainsKey(m.Wer)) x.Abgemacht[m.Wer] = Ueblich(m.Fahrt, x, m.Wer); if (m.Fahrt.Art == Fahrtart.Expedition && m.Fahrt.Stand == Fahrtstand.Geplant) x.Plan = x.Plan with { Flaschen = FlaschenFuer(m.Fahrt, x.Plan) }; });
         Auf<NichtDabei>(m => { if (!_exp.TryGetValue(m.Fahrt.Nr, out var x)) return; x.Abgemacht.Remove(m.Wer); if (m.Fahrt.Art == Fahrtart.Expedition && m.Fahrt.Stand == Fahrtstand.Geplant) x.Plan = x.Plan with { Flaschen = FlaschenFuer(m.Fahrt, x.Plan) }; });
         Faellig("expeditionen/platz", v => PlatzFrei((int)v.Zahl));
@@ -111,7 +111,7 @@ public sealed partial class Expeditionsthema
         int n = f.Leute.Count; var start = K.Leute.Startexpedition(f.Nr); int ht = start?.Hochtraeger ?? 0; var art = ht >= R.Grenzen(Expeditionsart.Belagerung).HtVon ? Expeditionsart.Belagerung : ht > 0 ? Expeditionsart.Unterstuetzt : n == 1 ? Expeditionsart.Allein : Expeditionsart.Selbststaendig;
         Trage(f, new Aufstellung(art, n, Math.Min(n, 2), 0, Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(ht), f.Abreise, f.Nr), 0), null);
     }
-    public void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { if (Geplant(fahrtNr) is { } f && f.Art == Fahrtart.Expedition) Trage(f, plan with { Hochtraeger = Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(plan.HochtraegerZahl), f.Abreise, f.Nr) }, abgemacht); }
+    public void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { if (!Firmenfahrt(fahrtNr) && Geplant(fahrtNr) is { } f && f.Art == Fahrtart.Expedition) Trage(f, plan with { Hochtraeger = Bekommt(f.Ziel, Spielkern.Hochtraegerwunsch(plan.HochtraegerZahl), f.Abreise, f.Nr) }, abgemacht); }
     private Expedition Trage(Fahrt f, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht)
     {
         if (f.Art == Fahrtart.Expedition) plan = plan with { Flaschen = FlaschenFuer(f, plan) }; var alt = _exp.GetValueOrDefault(f.Nr); if (alt is not null) plan = plan with { Tiere = plan.Tiere ?? alt.Plan.Tiere, Ruhetage = plan.Ruhetage ?? alt.Plan.Ruhetage, Wetter = plan.Wetter ?? alt.Plan.Wetter }; var x = new Expedition { Nr = f.Nr, Plan = plan, Geber = alt?.Geber ?? "", Organisator = alt?.Organisator ?? 0 }; if (alt is not null) { foreach (var (w, a) in alt.Abgemacht) x.Abgemacht[w] = a; x.Unten.AddRange(alt.Unten); x.Gefragt.UnionWith(alt.Gefragt); foreach (var (m, z) in alt.Marken) x.Marken[m] = z; } _exp[f.Nr] = x; if (abgemacht is not null) foreach (var (w, a) in abgemacht) Vereinbare(f, x, w, a);
@@ -122,7 +122,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Das Team ist nicht voll. Wer dabei ist oder den Leiter kennt, schlägt seinen Schützling vor (P273, Anfrage 59).</summary>
     private void PlatzFrei(int nr)
     {
-        if (Geplant(nr) is not { } f || !_exp.TryGetValue(nr, out var x)) return; foreach (int m in f.Leute.Concat(K.Beziehungen.Bekannte(f.Leiter)).Distinct().Order().ToArray()) if (m != K.Spieler && K.Bestand.Lebt(m)) foreach (int s in K.Beziehungen.Schuetzlinge(m)) { if (f.Leute.Count >= x.Plan.Kletterer) return; K.Beziehungen.LegtWortEin(m, s, nr); }
+        if (Firmenfahrt(nr) || Geplant(nr) is not { } f || !_exp.TryGetValue(nr, out var x)) return; foreach (int m in f.Leute.Concat(K.Beziehungen.Bekannte(f.Leiter)).Distinct().Order().ToArray()) if (m != K.Spieler && K.Bestand.Lebt(m)) foreach (int s in K.Beziehungen.Schuetzlinge(m)) { if (f.Leute.Count >= x.Plan.Kletterer) return; K.Beziehungen.LegtWortEin(m, s, nr); }
     }
 
     // ---- Posten im Basislager (P243, Anfrage 59) ----------------------------------------------------------------------------------------------------------
