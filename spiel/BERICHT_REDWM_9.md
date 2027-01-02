@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027, 00:15 Uhr. Die Prüfung läuft noch. Stand d
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind zwölf Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
+Bisher gefunden und nachgestellt sind sechzehn Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -41,13 +41,14 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Was der Spieler erlebt:** Zuhause steht "You have nothing planned." mit Knopf "Plan a trip", darunter die Woche voll mit "Matterhorn".
 - **Nachstellen:** `!karriere tour`, Home. Bild `redwm9/bilder/F04_nichts_geplant.jpg`.
 - **Ursache:** `Geruest/Fahrten.cs:94` (`Naechste`) zählt nur geplante Fahrten, nicht die laufende.
+- **Wo noch:** auch die Seite Genehmigungen ("Your trips: You have nothing planned.").
 - **Vorschlag:** Während einer Fahrt die laufende Fahrt zeigen.
 
 ### F5, Art 9, Schwere C: Lebensgeschichte "Alles" ist leer, "Tagebuch" hat 9 Einträge
 - **Was der Spieler erlebt:** Climbers, eigenes Profil, History: "Everything" sagt "Nothing here yet.". Der Reiter "Diary" daneben zeigt 9 Einträge.
 - **Nachstellen:** `!karriere expedition`, eigenes Profil, History, nacheinander Everything und Diary.
 - **Ursache:** `Seiten/Karriere/PersonGeschichte.cs:55-70`: "Everything" enthält das Tagebuch nicht.
-- **Wo noch:** nur das eigene Profil (nur dort gibt es "Diary").
+- **Wo noch:** nur das eigene Profil (nur dort gibt es "Diary"), auch in der Lage `tour`.
 - **Vorschlag:** "Everything" zeigt auch das Tagebuch.
 
 ### F6, Art 7 (Anzeige), Schwere C: Die Wochenseite zeigt Änderungen, die nicht gelten
@@ -93,7 +94,8 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Was der Spieler erlebt:** Oben steht "9,784 M", in Rückfragen "about 2424 M for you" und "Your share is 12459 M", in "What happened" "9490 M", auf Home das Angebot "5000 M".
 - **Nachstellen:** `!karriere heim`, weiter bis eine Einladung mit vierstelligem Preis kommt. `!karriere tour`, Home, "What happened".
 - **Ursache:** Die Seiten nutzen `M()` in `Seiten/Karriere/Blattseite.cs`, die Sätze der Rückfragen und Meldungen bekommen die rohe Zahl.
-- **Vorschlag:** Auch in Sätzen dieselbe Zahlenschreibweise.
+- **Wo noch:** Auf Deutsch steht Geld mit Komma ("29,403 M", liest sich wie 29 M), andere Zahlen mit Punkt ("33.762" in der Hall of Fame).
+- **Vorschlag:** Auch in Sätzen dieselbe Zahlenschreibweise, auf Deutsch mit Punkt.
 
 ### F12, Art 21 (Meldung), Schwere B: "Kündigen und machen", aber was?
 - **Was der Spieler erlebt:** Rückfrage "You could do something else for a living now." mit "Quit and do it" und "Keep my job". Kein Wort, welche Arbeit und warum. Wer zustimmt, ist danach Bergführer statt Büroangestellter.
@@ -103,6 +105,32 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Wo noch:** jede dieser Rückfragen, für jeden Beruf.
 - **Vorschlag:** "Du könntest jetzt als Bergführer arbeiten, 750 M im Monat."
 
+### F13, Art 7 (Anzeige), Schwere C: "Von zuhause bestellen" ist zusammengequetscht
+- **Was der Spieler erlebt:** Der Name steht Wort für Wort untereinander, Zeilen laufen ineinander, nur ein Angebot ist zu sehen.
+- **Nachstellen:** `!karriere leben 1973`, Deutsch, 1280x720 oder 1707x960, Home, Ausrüstung. Bild `redwm9/bilder/F13_bestellen_gequetscht.jpg`.
+- **Ursache:** Preis, Knopf und "kommt zu spät" stehen in der schmalen rechten Spalte in einer Zeile (wie bei F2).
+- **Vorschlag:** Den Grund unter die Zeile setzen.
+
+### F14, Art 9 (Einheit), Schwere C: Zeitung nennt Meter, obwohl Fuß eingestellt ist
+- **Was der Spieler erlebt:** Sonst stehen Höhen in Fuß, in der Zeitung "Umgekehrt auf 2307 m".
+- **Nachstellen:** `!karriere tour`, Einheiten Fuß, World, Zeitung. Bild `redwm9/bilder/F14_meter.jpg`.
+- **Ursache:** `texte/karriere_ruhm.*.json`, `karriere_ruhm.news_hoechsterpunkt` hat "m" fest im Satz.
+- **Wo noch:** kein zweiter Satz mit fest eingebautem Meter gefunden (alle englischen Textdateien nach `{…} m` durchsucht).
+- **Vorschlag:** Höhe wie auf den anderen Seiten umrechnen.
+
+### F15, Art 9, Schwere C: Kleiner Kredit kostet das Vierfache
+- **Was der Spieler erlebt:** "9 M" leihen heißt "1 M, 3 Jahre lang", also 36 M zurück, bei angezeigten 8 % Zins. Bei einem Jahr steht "dafür gibt es nichts".
+- **Nachstellen:** `!karriere leben 1973`, Work and money, Ask the bank. Bild `redwm9/bilder/F15_kredit.jpg`.
+- **Ursache:** `Geld/GeldregelnHaushalt.cs:63` rundet die Monatsrate auf ganze M auf. Bei großen Krediten fällt das nicht auf.
+- **Wo noch:** alle sehr kleinen Beträge. Dass die Bank so wenig leiht, kommt von F7.
+- **Vorschlag:** Die letzte Rate kürzen, oder unter 100 M nichts verleihen.
+
+### F16, Art 18 (Grund), Schwere C: Zeitknöpfe grau ohne Grund
+- **Was der Spieler erlebt:** Am Berg sind "1 day", "1 week" und "Until something happens" auf jeder Seite grau. Kein Satz, auch nicht beim Darüberfahren.
+- **Nachstellen:** `!karriere tour`, Home.
+- **Ursache:** `oberflaeche/seiten_karriere.js:25` sperrt die Knöpfe ohne Grund.
+- **Wo noch:** jede Seite, solange man am Berg ist.
+- **Vorschlag:** "Du bist am Berg" als Hinweis an die Knöpfe.
+
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
-- Zeitknöpfe am Berg grau ohne Grund.

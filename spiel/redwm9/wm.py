@@ -68,7 +68,7 @@ class F:
         css=merk[4:] if merk.startswith('css:') else f'[data-merk="{merk}"]'
         U='#ueber:not([hidden]) ' if await f.ueber() else ''
         e=f.g.locator(', '.join(U+c for c in css.split(', '))).first
-        await f.s.einzeln();await e.click(timeout=15000);await f.ruhe()
+        await f.s.einzeln();await e.click(timeout=90000);await f.ruhe()
     async def laden(f,stand,zu=True,**kw):
         await f.neu(stand,**kw);await f.klick('laden',zu=False)
         if await f.g.evaluate('!!document.querySelector(".rueckfrage")'):await f.klick('antwort0',zu=False)
