@@ -77,7 +77,7 @@ public sealed partial class Expedition
     public Gipfelgelaende Gelaende { get; init; } = Gipfelgelaende.SteilOderUnbekannt;
     /// <summary>Gehtage vom Basislager bis zum letzten Ort mit Straße oder Flugplatz.</summary>
     public double Gehtage { get; init; } = 10;
-    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff, _saat; private bool _ruhteVorDemSteilen; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
+    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff, _saat; private bool _ruhteVorDemSteilen, _sofortGewechselt; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
 
     /// <summary>Eine Gruppe wird Feld für Feld gerechnet statt in einem Wurf. Gibt null, wenn dafür kein Weg da ist.</summary>
     public Func<Expedition, IReadOnlyList<Expeditionsteilnehmer>, Tagesauftrag, IReadOnlyList<int>?>? Genau { get; set; }

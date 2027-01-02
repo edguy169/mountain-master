@@ -81,6 +81,13 @@ public sealed partial class Expedition
     /// Jeden Abend: Wohnt jemand im Lager, räumt er den Schnee weg, immer zwei an einem Zelt, und spannt ab. Zieht der Letzte aus und kommt ein Sturm, legt er die Zelte flach. Danach wird jedes Zelt für diese Nacht gerechnet, je nachdem, wie geschützt der Platz ist.
     /// ANNAHME: Im Lager stehen so viele Zelte, wie dort bisher höchstens Leute schliefen, jedes für zwei.
     /// </summary>
+    /// <summary>Wer heute Morgen ging, legt die Zelte flach, das kostet je Zelt Arbeit (P68, FIX-15 D).</summary>
+    private void FlachLegen(Expeditionslager l, int i, IReadOnlyDictionary<int, int> morgens)
+    {
+        var gingen = Da.Where(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i && x.M.Lebt).ToArray();
+        if (gingen.Length == 0 || Berg.Zelte(l.Feld, Heute) is not { Brauchbar: > 0 } z) return;
+        double h = P.Lager.Regeln.FlachlegenStunden(z.Brauchbar) / gingen.Length; foreach (var x in gingen) K.Arbeite(x.M.Koerper, h, Berg.Luft(l.Hoehe, Heute, 8), _w, Meldungen);
+    }
     private void Zelte(IReadOnlyDictionary<int, int> morgens)
     {
         // Hat eine Gruppe am Berg heute eine Lawine oder Eis losgetreten, ist auch das Lager darunter weg, mit allem, was darin war
@@ -92,7 +99,7 @@ public sealed partial class Expedition
             {
                 if (vor.SchneeCm > VerschneitAbCm) { double lang = P.Lager.Regeln.FreilegenStunden(vor.SchneeCm, 1, hier.Length, l.Hoehe); Melde("berg.lager_verschneit", 14, i, werte: new[] { Ort(i) }).Mit(("schnee_cm", vor.SchneeCm), ("stunden", double.IsInfinity(lang) ? null : Math.Max(1, (int)Math.Round(Math.Min(4, lang))))); } double h = P.Lager.Regeln.FreilegenStunden(vor.SchneeCm, 1, hier.Length, l.Hoehe); if (!double.IsInfinity(h)) foreach (var x in hier) K.Arbeite(x.M.Koerper, Math.Min(4, h), Berg.Luft(l.Hoehe, Heute, 15), _w, Meldungen);
             }
-            bool flach = false; if (hier.Length == 0 && Da.Any(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i) && Berg.Vorhersage(Heute, 3, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)).Contains(Phase.Sturm)) { flach = true; Melde("berg.zelte_flachgelegt", 8, i, werte: new[] { Ort(i) }).Mit(("grund", "sturm_kommt")); }
+            bool flach = false; if (hier.Length == 0 && Da.Any(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i) && Berg.Vorhersage(Heute, 3, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)).Contains(Phase.Sturm)) { flach = true; FlachLegen(l, i, morgens); Melde("berg.zelte_flachgelegt", 8, i, werte: new[] { Ort(i) }).Mit(("grund", "sturm_kommt")); }
             var sichert = sturm ? WerSichert(l, hier) : null; if (sturm && hier.Any(x => x.M.Spieler)) Sturmnacht = (sichert?.Nummer ?? 0, i, 0, 0); var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null, (Schlafplaetze(i) + 1) / 2); if (neu is not { } n || alt is not { } a) continue; if (sturm && hier.Any(x => x.M.Spieler)) Sturmnacht = (sichert?.Nummer ?? 0, i, Math.Max(0, n.Angeschlagen - a.Angeschlagen), Math.Max(0, n.Kaputt - a.Kaputt));
             if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i).Mit(("grund", sturm ? "wind" : "schnee"), ("zahl", n.Angeschlagen - a.Angeschlagen)); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }).Mit(("grund", sturm ? "wind" : "schnee"), ("zahl", n.Kaputt - a.Kaputt), ("noch", n.Brauchbar)); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
             else if (sichert is not null && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { sichert.Nummer });

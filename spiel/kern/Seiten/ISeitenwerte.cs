@@ -125,6 +125,7 @@ public interface ISeitenwerte
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
     string VorsteigenLassen(int nr);
+    string SichernSo(int nr);
     string NochEinmal(int nr);
     string EinsatzAbbrechen();
     /// <summary>Schmerztablette oder Aufputschmittel, Antwort ist die Seite danach (FIX-15).</summary>

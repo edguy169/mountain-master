@@ -163,7 +163,7 @@ public sealed class Vorausschau
         if (Schnell is { } fern) return fern.Stelle(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         // Solange sich an Leuten und Tageszeit nichts ändert, sieht dieselbe Stelle gleich aus. An der, an der sie schon scheiterten, wird immer neu gerechnet
         if (lauf is { Versuche: > 0 } or { Verfehlt: not null } or { Fortschritt: > 0 }) return Rechne(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        var h = new HashCode(); foreach (var l in seil) { h.Add(Stempel(l)); h.Add(Tempowunsch?.Invoke(l)); if (l.SteigtVoraus(st)) h.Add(-l.Nummer); } h.Add(abwaerts); h.Add(nachziehen); h.Add(neuland);
+        var h = new HashCode(); foreach (var l in seil) { h.Add(Stempel(l)); h.Add(Tempowunsch?.Invoke(l)); if (l.SteigtVoraus(st)) h.Add(-l.Nummer); h.Add(l.WunschSeil(st)); } h.Add(abwaerts); h.Add(nachziehen); h.Add(neuland);
         var k = (st, technik, (int)((wann - DateTime.UnixEpoch).TotalHours / 2), h.ToHashCode());
         if (_gemerkt.TryGetValue(k, out var b)) return b;
         if (_gemerkt.Count > 20000) _gemerkt.Clear();
@@ -228,10 +228,15 @@ public sealed class Vorausschau
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
-                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st), scheut = n == 1 && leute[0].NieFreiAllein && !leute[0].NurOhneSeil; if ((technik != Technik.Gesichert || n < 2) && !amSeil && !scheut && voraus < 0) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
-                if (n > 1 && technik != Technik.Gesichert && voraus < 0 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st), scheut = n == 1 && leute[0].NieFreiAllein && !leute[0].NurOhneSeil;
+                // Hat der Spieler gesagt, wie gesichert wird, gilt das, solange es überhaupt geht (FIX-15 D, Fund 29)
+                if (!abwaerts && seil.Select(l => l.WunschSeil(st)).FirstOrDefault(x => x is not null) is { } will && (will != Seilart.Gleichzeitig || n > 1) && (will != Seilart.OhneSeil || !scheut) && (voraus < 0 || will == Seilart.Gesichert))
+                    Pruefe(new Vorgehen { Seil = will, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool gewaehlt = wie is not null; if (gewaehlt) auchHaken = false;
+                if (!gewaehlt && ((technik != Technik.Gesichert || n < 2) && !amSeil && !scheut && voraus < 0)) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if (!gewaehlt && n > 1 && technik != Technik.Gesichert && voraus < 0 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
-                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if (!gewaehlt && (n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
                 // Wer nie frei allein klettert, geht nur dann ohne Seil, wenn er sonst nicht mehr hinunterkommt

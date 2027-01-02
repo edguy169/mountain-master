@@ -23,6 +23,16 @@ public sealed partial class Spielwerte
     /// <summary>Wer an der nächsten Stelle vorsteigen kann. Wer sich nicht traut, ist grau, und es steht dabei.</summary>
     private JsonArray Vorsteigerwahl(Szene s) => Lehre is null && !s.Notfall && s.Wahlen.All(w => w.Ja is null && w.Hilfe is null) && _kern.Bergtour?.Vorsteigen is { Count: > 0 } l ? Liste(l.Select(w => new JsonObject { ["name"] = w.Nummer == _t.Ich ? T("seite.berg_vorn_du") : Rufname(w.Nummer), ["an"] = w.An, ["geht"] = w.Geht, ["nicht"] = w.Geht ? "" : T("seite.berg_vorn_nein", ("wer", Rufname(w.Nummer))) })) : new JsonArray();
 
+    private JsonArray Sicherungswahl(Szene s) => Lehre is null && !s.Notfall && s.Wahlen.All(w => w.Ja is null && w.Hilfe is null) && _kern.Bergtour?.Sicherungen is { Count: > 0 } l
+        ? Liste(l.Select((w, i) => new JsonObject { ["name"] = T("seite.berg_seil_" + (int)w.Art), ["an"] = w.An, ["geht"] = w.Geht })) : new JsonArray();
+
+    /// <summary>Dieselbe Frage mit der anderen Art zu sichern.</summary>
+    public string SichernSo(int nr)
+    {
+        if (!_t.Unterwegs || _kern.Szenen is not { Offen: { } da } f || nr < 0 || Sicherungswahl(da).Count <= nr) return TourSeite; HoleFrage(f);
+        if (_kern.Bergtour!.Sicherungen is var l && nr < l.Count && _kern.Bergtour.Sichere(l[nr].Art)) f.NeueWahlen(); return Seitennamen.AmBerg;
+    }
+
     /// <summary>Dieselbe Frage mit dem anderen vorn. Der Text der Karte bleibt stehen, Zeiten und Meinungen sind neu.</summary>
     public string VorsteigenLassen(int nr)
     {

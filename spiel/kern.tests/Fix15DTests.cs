@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Leiten;
@@ -197,5 +197,66 @@ public static class Fix15DTests
         typeof(Expedition).GetField("_amWetter", verborgen)!.SetValue(x, true);
         typeof(Expedition).GetMethod("MerkeWort", verborgen)!.Invoke(x, null);
         Ist.Wahr(Zahl(Folgeart.AmWetterGescheitert) > 0, "am Wetter gescheitert");
+    }
+
+    /// <summary>F29: An der neuen schweren Stelle wählt der Spieler, wie gesichert wird (P170).</summary>
+    [Pruefung]
+    public static void F29_Der_Spieler_waehlt_die_Sicherung()
+    {
+        int gefragt = 0, gewechselt = 0; string? erstes = null;
+        foreach (var tour in Szenen.Szenentouren.Alle)
+        {
+            foreach (int leute in new[] { 2, 1 })
+            {
+                using var k = Szenen.Szenentouren.Kern(tour, 1, Kern.Entscheiden.Spielweise.Selbst, leute, szenen: true); var t = k.Bergtour!;
+                Szenen.Szenentouren.Lauf(k, null, s =>
+                {
+                    if (t.Sicherungen is not { Count: > 0 } l) return;
+                    gefragt++; erstes ??= $"{tour.Name}: " + string.Join(", ", l.Select(w => $"{w.Art} an {w.An} geht {w.Geht}"));
+                    var anders = l.Where(w => w.Geht && !w.An).ToArray();
+                    if (anders.Length == 0 || gewechselt >= 6) return;
+                    var art = anders[^1].Art; Ist.Wahr(t.Sichere(art), "die Wahl wird angenommen"); typeof(Kern.Szenen.Szenenfolge).GetMethod("NeueWahlen", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.Invoke(k.Szenen, null); gewechselt++;
+                    Ist.Wahr(t.Sicherungen.Any(w => w.Art == art && w.An), $"danach gilt {art}");
+                });
+                if (gewechselt >= 2) break;
+            }
+            if (gewechselt >= 2) break;
+        }
+        Console.WriteLine($"       gefragt {gefragt}, gewechselt {gewechselt}: {erstes}");
+        Ist.Wahr(gewechselt > 0, "irgendwo kann er wechseln");
+    }
+
+    [Pruefung("gegend")]
+    public static void V4_Wer_auf_dieselbe_Route_will_geht_je_einen_Tag_spaeter()
+    {
+        var t = new GanzeTour(3);
+        t.Klick("neue_tour"); t.Klick("wuerfeln"); t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln");
+        t.Klick("weiter"); t.Klick("los"); if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var x = t.Kern.Gemeinschaft!; var meine = t.Kern.Bergtour!.Verlauf.Ziellinie; var erste = t.Kern.Bergtour!.Verlauf.Beginn.DayNumber; var andere = x.Teams.Where(a => a != x.Spieler && a.Art == MountainMaster.Kern.AndereTeams.Teamart.Eigen).ToArray();
+        Ist.Gleich(2, andere.Length, "zwei weitere Gruppen");
+        foreach (var gruppe in andere.GroupBy(a => a.Route))
+        {
+            var tage = gruppe.Select(a => a.Tour!.Verlauf.Beginn.DayNumber - erste).ToArray(); int ab = gruppe.Key == meine ? 1 : 0; Console.WriteLine($"    {gruppe.Key}: später um {string.Join(",", tage)} Tage");
+            Ist.Gleich(string.Join(",", Enumerable.Range(ab, tage.Length)), string.Join(",", tage), "auf derselben Route je einen Tag später");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void V5_Ein_anpassungsfaehiger_Leiter_wechselt_sofort_die_Route()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 3); var x = Fix13BKnoepfeTests.Ex(t);
+        foreach (bool anpassen in new[] { false, true })
+        {
+            if (x.Chef.M.Spieler) x.GetType().GetProperty("Leiter")!.SetValue(x, x.Da.First(p => !p.M.Spieler).Nummer);
+            foreach (var p in x.Da) { p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Fels] = 0; p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Eis] = 0; }
+            var chef = x.Chef.M; var zug = MountainMaster.Kern.Entscheiden.Wesen.Anpassungsfaehig;
+            chef.GetType().GetField("<Wesen>k__BackingField", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(chef, anpassen ? chef.Wesen | zug : chef.Wesen & ~zug);
+            int gefragt = 0; x.AndereRoute = _ => { gefragt++; return null; };
+            var methode = x.GetType().GetMethod("ZuGefaehrlich", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!; var heute = x.GetType().GetProperty("Heute")!;
+            var tag = x.Heute; while (x.Berg.Wetter(tag) != MountainMaster.Kern.Welt.Phase.Gut || x.Berg.Wetter(tag) == MountainMaster.Kern.Welt.Phase.Sturm) tag = tag.AddDays(1); heute.SetValue(x, tag);
+            methode.Invoke(x, null);
+            Console.WriteLine($"    anpassungsfähig {anpassen}: sucht eine andere Route {gefragt} mal");
+            Ist.Gleich(anpassen ? 1 : 0, gefragt, "anpassungsfähige schauen sofort nach einer anderen Route");
+        }
     }
 }

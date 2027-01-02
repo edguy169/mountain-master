@@ -32,6 +32,7 @@ public sealed partial class Bergtour
         if (l.Geher.Geuebt.Count > 0) o["geuebt"] = new JsonObject(l.Geher.Geuebt.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)new JsonArray(x.Value.Tage, x.Value.Geklettert, x.Value.VonAnderen))));
         if (l.Gemuet.Speichern() is { Count: > 0 } g) o["gemuet"] = g;
         if (l.Spieler) o["spieler"] = true; if (l.Flaschenplan != 0) { o["flasche"] = (int)l.Flaschenplan; o["flasche_ab"] = l.FlascheAbM; } if (l.Familie != 1) o["familie"] = l.Familie; if (l.NachScheitern && !l.Koerper.NachScheitern) o["gescheitert"] = true; if (l.Karte is null) o["weiss_alles"] = true; if (l.Geher.KenntWeg) o["kennt_weg"] = true; if (l.Geher.Eingeuebt != 0) o["eingeuebt"] = l.Geher.Eingeuebt; if (l.Geher.Zuletzt is { } z) o["seil"] = (int)z; if (l.GeraetKaputt) o["geraet_kaputt"] = true; if (l.SchmerzTag != 0) o["schmerz_am"] = l.SchmerzTag; if (l.GeblendetAm != 0) o["geblendet_am"] = l.GeblendetAm; if (l.Abgegeben is { } ag) o["abgegeben"] = new JsonArray(ag.Wer, ag.Kg); if (l.FastTot) o["fast_tot"] = true; if (l.Gang is { } gang) o["gang"] = Feld(gang.Wo.OrderBy(x => x).SelectMany(x => new[] { x.Von, x.Bis }).Prepend((int)gang.Wie)); if (l.Voraus is { Count: > 0 } vor) o["voraus"] = Feld(vor.OrderBy(x => x).SelectMany(x => new[] { x.Von, x.Bis })); if (l.Zog.Count > 0) o["zog"] = Feld(l.Zog.Order());
+        if (l.Seilwunsch is { Count: > 0 } sw) o["seilwunsch"] = Feld(sw.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key.Von, x.Key.Bis, (int)x.Value }));
         return o;
     }
 
@@ -47,6 +48,7 @@ public sealed partial class Bergtour
             Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null, GeraetKaputt = o["geraet_kaputt"] is not null, SchmerzTag = o["schmerz_am"]?.GetValue<int>() ?? 0, GeblendetAm = o["geblendet_am"]?.GetValue<int>() ?? 0, Abgegeben = o["abgegeben"] is JsonArray ag ? (ag[0]!.GetValue<int>(), ag[1]!.GetValue<double>()) : null, FastTot = o["fast_tot"] is not null,
         };
         if (o["gang"] is JsonArray ga) { var z = Nummern(ga); m.Gang = (Enumerable.Range(0, z.Length / 2).Select(i => (z[2 * i + 1], z[2 * i + 2])).ToHashSet(), (Abstand)z[0]); }
+        if (o["seilwunsch"] is JsonArray sw) { var z = Nummern(sw); m.Seilwunsch = Enumerable.Range(0, z.Length / 3).ToDictionary(i => (z[3 * i], z[3 * i + 1]), i => (Seilart)z[3 * i + 2]); }
         if (o["voraus"] is JsonArray vo) { var z = Nummern(vo); m.Voraus = Enumerable.Range(0, z.Length / 2).Select(i => (z[2 * i], z[2 * i + 1])).ToHashSet(); }
         if (o["zog"] is JsonArray zog) m.Zog.UnionWith(Nummern(zog)); return m;
     }

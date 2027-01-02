@@ -6,6 +6,8 @@ namespace MountainMaster.Kern.Entscheiden;
 /// <param name="An">Er steigt vor, wie es jetzt steht.</param>
 /// <param name="Geht">Falsch, wenn es ihm dort zu gefährlich wäre. Das entscheidet jeder selbst.</param>
 public readonly record struct Vorsteigerwahl(int Nummer, bool An, bool Geht);
+/// <param name="Geht">Falsch, wenn es an dieser Stelle so nicht geht.</param>
+public readonly record struct Sicherungswahl(Seilart Art, bool An, bool Geht);
 
 // Wer vorsteigt, darf der Spieler an einer schweren Stelle wählen, auch nach einem Fehlversuch (FIX-15 B, Fund 26). Ohne Wahl bleibt es beim Besten an dieser Stelle
 public sealed partial class Bergtour
@@ -58,6 +60,48 @@ public sealed partial class Bergtour
             return !alt.Drueber && alt.Leute.Count(l => l.Lebt) > 1 ? (g, st, alt.Leute.Where(l => l.Lebt).ToArray(), alt.Lauf) : null;
         var neu = Teile(g, leute, NaechsteKletterei(g)).First(t => t.Contains(s.Ich)); return neu.Count > 1 ? (g, st, neu.ToArray(), new Stellenlauf()) : null;
     }
+
+    /// <summary>
+    /// Ohne Seil, gleichzeitig am Seil oder gesichert (P170, „Neue Stelle“): was der Spieler vor einer Kletterstelle hinauf wählen kann. Leer, wenn nichts gefragt ist, ein anderer führt oder es nichts zu wählen gibt,
+    /// etwa am festen Seil oder an Haken.
+    /// </summary>
+    public IReadOnlyList<Sicherungswahl> Sicherungen
+    {
+        get
+        {
+            if (Frage is not { } f || _offen is null || f.Lage is not (Lagenart.NeueStelle or Lagenart.Gescheitert or Lagenart.Wetter or Lagenart.Koerper) || Seilstelle() is not var (g, st, seil, lauf)) return Array.Empty<Sicherungswahl>();
+            if (Ansicht(g, st, seil, lauf) is not { Abseilen: false, Wie: { AmFixseil: false, MitHaken: false } } jetzt) return Array.Empty<Sicherungswahl>();
+            var wo = (st.FeldVon, st.FeldBis); var war = seil.Select(m => m.WunschSeil(st)).ToArray(); var l = new List<Sicherungswahl>();
+            foreach (var art in new[] { Seilart.OhneSeil, Seilart.Gleichzeitig, Seilart.Gesichert })
+            {
+                if (art == Seilart.Gleichzeitig && seil.Length < 2) continue;
+                foreach (var m in seil) (m.Seilwunsch ??= new())[wo] = art;
+                var b = Ansicht(g, st, seil, lauf);
+                l.Add(new(art, jetzt.Wie.Seil == art, b is { Abseilen: false, Wie: { AmFixseil: false, MitHaken: false } } && b.Wie.Seil == art));
+            }
+            for (int i = 0; i < seil.Length; i++) if (war[i] is { } a) seil[i].Seilwunsch![wo] = a; else seil[i].Seilwunsch!.Remove(wo);
+            V.Vergiss(); return l.Count(x => x.Geht) > 1 ? l : Array.Empty<Sicherungswahl>();
+        }
+    }
+
+    /// <summary>So sichern sie an dieser Stelle. Dieselbe Frage steht danach neu da, mit der neuen Zeit und der neuen Gefahr.</summary>
+    public bool Sichere(Seilart art)
+    {
+        if (!Sicherungen.Any(w => w.Art == art && w.Geht && !w.An) || Seilstelle() is not var (g, st, seil, _)) return false;
+        var wo = (st.FeldVon, st.FeldBis); foreach (var m in seil) { (m.Seilwunsch ??= new())[wo] = art; if (art != Seilart.Gesichert) m.Voraus?.Remove(wo); }
+        V.Vergiss(); FrageNeu(g); Speichert?.Invoke(); return true;
+    }
+
+    /// <summary>Die Kletterstelle vor dem Spieler und wer mit ihm am Seil ist, auch wenn er allein ist.</summary>
+    private (Berggruppe G, Stelle St, Mitglied[] Seil, Stellenlauf Lauf)? Seilstelle()
+    {
+        if (Spieler() is not { } s || !s.Ich.Koerper.EntscheidetMit) return null; var g = s.G; if (g.Abwaerts || g.Stelle >= g.Weg.Stellen.Count || g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, s.Ich)) return null;
+        var st = g.Naechste; if (!st.Klettern || st.Pendel is not null) return null; if (g.Lebende.Count() < 2) return (g, st, new[] { s.Ich }, new Stellenlauf());
+        return Seil() ?? (g, st, new[] { s.Ich }, new Stellenlauf());
+    }
+
+    private Stellenblick? Ansicht(Berggruppe g, Stelle st, Mitglied[] seil, Stellenlauf lauf)
+        => V.Stelle(seil, st, lauf.Fortschritt > 0 ? Technik.Haken : g.Technik, g.Jetzt, false, lauf, g.Nachziehen, g.Neuland);
 
     /// <summary>Wie sie diese Stelle gehen würden. Null, wenn dabei keiner vorsteigt.</summary>
     private Stellenblick? Blick(Berggruppe g, Stelle st, Mitglied[] seil, Stellenlauf lauf)
