@@ -39,7 +39,13 @@ public sealed partial class Spielkern
     /// <summary>Rivalen, Zuschauer und der Block im Kopf, für die Expedition des Spielers und für jedes andere Team mit Lagern.</summary>
     private Expedition MitUmstaenden(Expedition x)
     {
-        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.KannOhne = (t, oben) => Flaschenwahl.KannOhne(t.M.Wer[Faehigkeit.Hoehe], t.M.Wer[Faehigkeit.Ausdauer], oben); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; x.Umplanen = Umplanen; return x;
+        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.KannOhne = (t, oben) => Flaschenwahl.KannOhne(t.M.Wer[Faehigkeit.Hoehe], t.M.Wer[Faehigkeit.Ausdauer], oben); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; x.Umplanen = Umplanen; if (!_nurProbe) x.DoppelterLohn = DoppelterLohn; return x;
+    }
+    /// <summary>Einen Tag lang das Doppelte. Er zahlt es selbst, wenn es ihm das Ziel wert ist, sonst bleiben sie unten (K C12).</summary>
+    private bool DoppelterLohn(Expedition x, IReadOnlyList<Kletterer> traeger, bool zahlen)
+    {
+        if (Karrierewelt is not { } k || !k.Bestand.Lebt(x.Leiter)) return true; double mehr = traeger.Sum(t => Hochtraegerregeln.AmTag(t.Hochtraeger ?? Hochtraegerstufe.Solide)); if (!zahlen) return Krisenregeln.GeldKnapp(mehr, k.Geld.Konto(x.Leiter), x.Chef.M.Ziel, 0, 0, 0).Was == Geldweg.ZahltSelbst;
+        int m = (int)Math.Ceiling(mehr); k.Geld.Muss(x.Leiter, m, Karriere.Zahlgrund.Traeger); if (x.Leiter == k.Spieler) k.Beziehungen.Notiere(0, TextRef.Von("karriere_expeditionen.hochtraeger_mehr", ("m", m))); return true;
     }
     private Linie? LinieVon(Expedition x) => TeamVon(x) is { Linie: { } l } && !ReferenceEquals(x, Expedition) ? l : _expeditionslinie;
     private Expeditionskarte? KarteVon(Expedition x) => TeamVon(x) is { Karte: { } k } && !ReferenceEquals(x, Expedition) ? k : _expeditionskarte;

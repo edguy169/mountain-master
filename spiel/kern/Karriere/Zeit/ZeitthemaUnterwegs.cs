@@ -13,6 +13,7 @@ public sealed partial class Zeitthema
 
     private void VerbindeUnterwegs()
     {
+        VerbindeKrankenhaus();
         Auf<FahrtBeginnt>(m => Hinweg(m.Fahrt)); Auf<VomBergZurueck>(m => Rueckweg(m.Fahrt)); Faellig("zeit/flugwetter", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Hinreise } f) Flugwetter(f); }); Auf<VomBergZurueck>(m => _wartet.Remove(m.Fahrt.Nr)); Auf<FahrtVorbei>(m => _wartet.Remove(m.Fahrt.Nr));
     }
     private bool Verspaetet(Fahrt f, bool hin) => Fest(hin ? "verspaetung" : "verspaetung_heim", f.Nr, hin ? f.Abreise : f.BergBis) < Z.Reisen.VerspaetungChance;
@@ -51,6 +52,6 @@ public sealed partial class Zeitthema
     }
     private string Gegend(Reisepunkt p) => Z.Reisen.Europa(p) ? "europa" : Z.Reisen.Landmasse(p) switch { "Eurasien" => "asien", "Nordamerika" => "nordamerika", "Südamerika" => "suedamerika", "Afrika" or "Nordafrika" => "afrika", "Arktis" or "Antarktis" or "Ellesmere" or "Baffin" or "Grönland" or "Island" or "Lofoten" => "eis", _ => "insel" };
 
-    private void SchreibeUnterwegs(JsonObject teil) { if (_wartet.Count > 0) teil["wartet"] = new JsonArray(_wartet.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value)).ToArray()); }
-    private void LiesUnterwegs(JsonObject teil) { _wartet.Clear(); foreach (var n in teil["wartet"]?.AsArray() ?? new JsonArray()) _wartet[n![0]!.GetValue<int>()] = n[1]!.GetValue<int>(); }
+    private void SchreibeUnterwegs(JsonObject teil) { SchreibeKrankenhaus(teil); if (_wartet.Count > 0) teil["wartet"] = new JsonArray(_wartet.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value)).ToArray()); }
+    private void LiesUnterwegs(JsonObject teil) { LiesKrankenhaus(teil); _wartet.Clear(); foreach (var n in teil["wartet"]?.AsArray() ?? new JsonArray()) _wartet[n![0]!.GetValue<int>()] = n[1]!.GetValue<int>(); }
 }

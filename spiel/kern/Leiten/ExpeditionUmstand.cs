@@ -20,6 +20,8 @@ public sealed partial class Expedition
     /// <summary>Halten die Leute von heute das, was sie vorhaben, überhaupt für möglich (P195, P242)? Ohne gibt es keinen Block im Kopf.</summary>
     /// <remarks>Gefragt wird mit wahr, wenn es ohne Flasche zum Gipfel gehen soll.</remarks>
     public Func<Expedition, bool, bool>? GiltAlsUnmoeglich { get; set; }
+    /// <summary>Reicht dem Leiter das Geld für doppelten Lohn an diese Hochträger? Beim zweiten Mal, mit wahr, zahlt er ihn (Konzept Geld wird knapp, WM-FUNDE K C12). Ohne Karriere kostet es nichts.</summary>
+    internal Func<Expedition, IReadOnlyList<Kletterer>, bool, bool>? DoppelterLohn { get; set; }
     /// <summary>Ab diesem Vertrauen zum Leiter machen sie trotzdem mit, wenn der daran glaubt.</summary>
     public double GlaubeVertrauenAb { get; set; } = 60;
     private static bool Visionaer(Expeditionsteilnehmer x) => x.M.Spieler || x.M.Wesen.Hat(Wesen.Visionaer);

@@ -427,6 +427,12 @@ public interface IGeld
     void SetzeNebenjob(int wer, int tage) { }
     int Kreditmonate(int betrag, int jahre) => 12 * jahre;
     int Hauskredit(int wer) => 0;
+    /// <summary>Zahlt die Versicherung dieser Fahrt für ihn? Ehrlich angegeben und nicht im Krieg (P151, P192).</summary>
+    bool Versichert(int wer, int fahrtNr) => false;
+    /// <summary>Zahlt daheim die Kasse, der Staat oder der Arbeitgeber (P192)?</summary>
+    bool ZahltZuhause(int wer, string land, bool europa) => europa;
+    /// <summary>Krankenhaus und Heimflug (P192).</summary>
+    void BezahleKrankenhaus(int wer, int kosten, int tage, int flug, bool versichert) { }
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
     /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }

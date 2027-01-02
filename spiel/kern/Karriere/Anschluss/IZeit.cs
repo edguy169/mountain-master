@@ -105,6 +105,11 @@ public interface IZeit
     void Lawinen(Fahrt f, IReadOnlyList<Leiten.Tourlawine> fern) { }
     /// <summary>Der Berg, bei dem er gerade wohnt, weil er nach einer Tour nicht heimgefahren ist (P226), sonst leer. Alle Wege rechnen von dort.</summary>
     string WohntBei(int wer) => "";
+    /// <summary>Bis wann er dort im Krankenhaus liegt (P192), null wenn er es nicht tut.</summary>
+    DateOnly? ImKrankenhaus(int wer) => null;
+    /// <summary>Bei welchem Verletzten er dort bleibt, 0 wenn bei niemandem.</summary>
+    int WachtBei(int wer) => 0;
+    void VerlasstKrankenhaus(int wer) { }
     /// <summary>Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.</summary>
     (int Tage, int Kosten) Heimweg(int wer) => (0, 0);
     /// <summary>Er bleibt nach der Tour dort.</summary>

@@ -23,7 +23,7 @@ public sealed partial class Leutethema
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
-        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); if (m.Fahrt.Leute.Contains(K.Spieler)) SagtWasIhmFehlt(); });
+        Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); if (m.Fahrt.Leute.Contains(K.Spieler) && K.Zeit.ImKrankenhaus(K.Spieler) is null) SagtWasIhmFehlt(); }); Auf<Zeit.InsKrankenhaus>(m => { if (m.Wer == K.Spieler) SagtWasIhmFehlt(); });
         Auf<Verletzt>(m => { if (m.Wer == K.Spieler && K.Fahrten.Laufende(m.Wer) is null) SagtWasIhmFehlt(); });
     }
 
@@ -63,7 +63,7 @@ public sealed partial class Leutethema
     {
         if (_krank.Finde(K.Spieler) is not { } g) return; int i = g.Leiden.FindIndex(l => l.Art == art);
         if (i < 0) return; g.Leiden[i] = g.Leiden[i] with { OhneKrankenhaus = true };
-        K.Beziehungen.Notiere(0, TextRef.Von("karriere_leute.bleibt_daheim"));
+        K.Beziehungen.Notiere(0, TextRef.Von("karriere_leute.bleibt_daheim")); K.Zeit.VerlasstKrankenhaus(K.Spieler);
     }
 
     private Gesundheit Krank(int wer) { if (_krank.Finde(wer) is { } g) return g; return _krank[wer] = new Gesundheit(); }

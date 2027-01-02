@@ -54,7 +54,7 @@ public sealed partial class Expedition
             var ht = t.Where(x => x.Hochtraeger).ToArray(); bool seile = a.Was != Tagwerk.WegVorbereiten;
             if (ht.Length > 0)
             {
-                var leute = ht.Select(Jetzt).ToArray(); var m = Sicht(b, leute[0], 2, seile); var (antwort, _) = L.Weigern(leute, chef, m);
+                var leute = ht.Select(Jetzt).ToArray(); var m = Sicht(b, leute[0], 2, seile); var wer = ht.Select(x => x.M.Wer).ToArray(); var (antwort, _) = L.Weigern(leute, chef, m, geld: DoppelterLohn?.Invoke(this, wer, false) ?? true); if (antwort == Traegerantwort.DoppelterLohn) DoppelterLohn?.Invoke(this, wer, true);
                 if (antwort == Traegerantwort.BleibenUnten) { Melde("berg.hochtraeger_weigern_sich", 7, a.Von).Mit(("grund", E.Sorge(leute[0], m, leute)), ("leute", ht.Length), ("arbeit", a.Was)); foreach (var x in ht) { t.Remove(x); x.Heute = Tagwerk.Ruhen; } }
                 else foreach (var (x, p) in ht.Zip(leute)) if (!L.TraegerGeht(L.TraegerRechnung(p, chef, m, antwort == Traegerantwort.DoppelterLohn ? Krise.MehrLohn : 0))) { Melde("berg.ein_hochtraeger_bleibt", 7, a.Von, new[] { x.Nummer }).Mit(("grund", E.Sorge(p, m, leute)), ("arbeit", a.Was)); t.Remove(x); x.Heute = Tagwerk.Ruhen; }
             }
