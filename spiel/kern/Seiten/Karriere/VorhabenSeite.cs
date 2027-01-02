@@ -40,13 +40,24 @@ public sealed class VorhabenSeite : Blattseite
         if (K.Planung.Lebenstraum(ich) is not { } t || A.NeuerTraum)
         {
             var wahl = K.Planung.Traumvorschlaege(ich).Select((v, i) => new Blattzeile(Zieltext(v), "", "", new Knopf("traum" + i, T("karriere_vorhaben.nehmen"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }))).ToList(); if (wahl.Count == 0) wahl.Add(new(T("karriere_vorhaben.kein_traum"), ""));
-            return new Block("traum", T("karriere_vorhaben.traum_wahl"), "rechts", true, wahl, K.Planung.Lebenstraum(ich) is null ? Array.Empty<Knopf>() : new[] { new Knopf("ohne", T("karriere_planung.ohne_traum"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, null)); return null; }), new Knopf("bleibt", T("karriere_vorhaben.bleibt"), () => { A.NeuerTraum = false; return null; }) });
+            if (A.AlleTraeume) return AlleTraeume(ich); var alle = new Knopf("alle", T("karriere_vorhaben.alle_ziele"), () => { (A.AlleTraeume, A.Traumsuche, A.Traumgruppe) = (true, "", 0); return null; });
+            return new Block("traum", T("karriere_vorhaben.traum_wahl"), "rechts", true, wahl, K.Planung.Lebenstraum(ich) is null ? new[] { alle } : new[] { alle, new Knopf("ohne", T("karriere_planung.ohne_traum"), () => { A.NeuerTraum = false; K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, null)); return null; }), new Knopf("bleibt", T("karriere_vorhaben.bleibt"), () => { A.NeuerTraum = false; return null; }) });
         }
         string berg = t.Berg.Length > 0 ? t.Berg : K.Planung.Traumberge(ich).FirstOrDefault() ?? ""; var z = new List<Blattzeile>(); if (K.Planung.Zielstaende(ich).FirstOrDefault() is { Von: > 1 } s) z.Add(new(T("karriere_vorhaben.weit"), T("karriere_vorhaben.von", ("zahl", s.Geschafft), ("alle", s.Von))));
         string route = t.Route; if (berg.Length > 0 && K.Planung.Auskunft(ich, berg, t.Route, A.Plan.Passt(K, berg)) is { } a) { route = a.Route; foreach (var f in Planungstexte.Von(a.Fehlt)) z.Add(new(Kern.Texte.Hole(f), "", "achtung")); if (a.Fehlt == Fehlt.Nichts) z.Add(new(T("karriere_vorhaben.bereit"), "", "ok")); }
         var k = new List<Knopf>(); if (berg.Length > 0) k.Add(Plane("traum_planen", berg, t.Route) with { Haupt = true }); k.Add(new Knopf("traum_anders", T("karriere_vorhaben.anders"), () => { A.NeuerTraum = true; return null; }));
         return new Block("traum", T("karriere_vorhaben.traum"), "rechts", true, z, k.ToArray()) { Text = new[] { Zieltext(t) }, Foto = berg.Length > 0 ? Foto(berg, route) : null };
     }
+
+    /// <summary>Alle Ziele, die ein Lebenstraum sein können, nach Gruppen oder gesucht (P216, WM-FUNDE 3, K B22).</summary>
+    private Block AlleTraeume(int ich)
+    {
+        var l = K.Planung.AlleTraeume(ich); var gruppen = l.Select(z => z.Gruppe).Distinct().ToArray(); int g = Math.Clamp(A.Traumgruppe, 0, Math.Max(0, gruppen.Length - 1)); bool sucht = A.Traumsuche.Length >= 2; string Gruppe(int n) => T("karriere_vorhaben.gruppe_" + n);
+        var z = new List<Blattzeile>(); if (!sucht && gruppen.Length > 0) z.Add(new(T("karriere_vorhaben.gruppe"), Gruppe(gruppen[g])) { Id = "gruppe", Pfeile = r => A.Traumgruppe = Schritt(g, r, gruppen.Length), Liste = gruppen.Select(Gruppe).ToArray(), Stelle = g });
+        foreach (var x in l.Where(x => sucht ? Zieltext(x.Ziel).Contains(A.Traumsuche, StringComparison.OrdinalIgnoreCase) : x.Gruppe == gruppen[g])) { var v = x.Ziel; z.Add(new(Zieltext(v), "", "", new Knopf("nimm" + v.Nr, T("karriere_vorhaben.nehmen"), () => { (A.NeuerTraum, A.AlleTraeume) = (false, false); K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }, x.Geht ? "" : T("karriere_vorhaben.traum_geht_nicht")))); }
+        if (z.Count == 0) z.Add(new(T("karriere_tour.nichts_gefunden"), "")); return new Block("traum", T("karriere_vorhaben.traum_wahl"), "rechts", true, z, new Knopf("wenige", T("karriere_vorhaben.nur_passende"), () => { A.AlleTraeume = false; return null; })) { Suche = A.Traumsuche };
+    }
+    protected override void Suche(string text) => A.Traumsuche = text;
 
     private const int StrahlTage = 730;
     protected override void Mehr(JsonObject o)

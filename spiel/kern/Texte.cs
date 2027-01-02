@@ -166,7 +166,7 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Fuelle(Laengen(text, ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache), ReferenceEquals(text, englisch) ? ',' : '.');
+        return Fuelle(Laengen(Fuesse(text, werte, ReferenceEquals(text, englisch)), ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache), ReferenceEquals(text, englisch) ? ',' : '.');
     }
     /// <summary>
     /// Ein Wert wird erst hier zu Worten, in der Sprache, die gerade gilt (REDWM 77 bis 80). Mit @ vorn ist er selbst ein Text, mit Zeilenumbruch mehrere (ganze Sätze hintereinander, alles andere mit Komma), und mit |name=wert hat er eigene Werte.
@@ -205,7 +205,7 @@ public sealed class Texte
     }));
 
     /// <summary>Ein Betrag ab tausend bekommt sein Zeichen, 12.000 M und auf Englisch 12,000 M. Jahre und Nummern stehen nie vor dem M.</summary>
-    private static readonly Regex Geldbetrag = new(@"^-?\d{4,}$", RegexOptions.CultureInvariant), VorMark = new(@"^ M(?!\w)", RegexOptions.CultureInvariant), Tausender = new(@"(?<=\d)(?=(\d{3})+$)", RegexOptions.CultureInvariant);
+    private static readonly Regex Geldbetrag = new(@"^-?\d{4,}$", RegexOptions.CultureInvariant), VorMark = new(@"^ [Mm](?!\w)", RegexOptions.CultureInvariant), Tausender = new(@"(?<=\d)(?=(\d{3})+$)", RegexOptions.CultureInvariant);
     private static readonly Regex OhneArtikel = new("^(the|die) ", RegexOptions.CultureInvariant);
 
     /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
@@ -216,6 +216,9 @@ public sealed class Texte
     public Func<bool>? InFuss { get; set; }
     private static readonly System.Text.RegularExpressions.Regex Laenge = new(@"\{([Ll])aenge_(\d+)\}", System.Text.RegularExpressions.RegexOptions.Compiled);
     /// <summary>Kleine Längen mitten im Satz, {laenge_10} wird „zehn Meter“ oder „dreißig Fuß“, mit großem L am Satzanfang (FIX-14, Punkt 57).</summary>
+    /// <summary>Steht in einem Satz „{hoehe} m“ und hat der Spieler Fuß eingestellt, wird daraus die Höhe in Fuß.</summary>
+    private string Fuesse(string text, IReadOnlyDictionary<string, string> werte, bool englisch) => InFuss?.Invoke() != true ? text : Meterzahl.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) && int.TryParse(w, NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out int meter) ? Math.Round(meter / .3048).ToString("#,0", CultureInfo.InvariantCulture).Replace(",", englisch ? "," : ".") + " ft" : m.Value);
+    private static readonly Regex Meterzahl = new(@"\{([a-z_]+)\} m(?!\w)", RegexOptions.CultureInvariant);
     private string Laengen(string text, bool englisch = false) => !text.Contains("aenge_", StringComparison.Ordinal) ? text : Laenge.Replace(text, m =>
     {
         string k = (InFuss?.Invoke() == true ? "allgemein.fuss_" : "allgemein.meter_") + m.Groups[2].Value, w = (englisch || Sprache == Grundsprache ? null : _de.GetValueOrDefault(k)) ?? _en[k]; return m.Groups[1].Value == "L" ? char.ToUpper(w[0]) + w[1..] : w;

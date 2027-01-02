@@ -112,6 +112,8 @@ public sealed class TagebuchSeite : Lebensseite
     protected override IEnumerable<Knopf> Reiter => Jahre.Take(8).Select(j => Zeigt("jahr" + j, j.ToString(System.Globalization.CultureInfo.InvariantCulture), () => _jahr = j, j == Jahr));
     protected override IEnumerable<Block> Bloecke()
     {
+        // Wie weit er mit seinen Sammlungen ist, steht vorn im Tagebuch (WM-FUNDE 3, K C9)
+        var listen = K.Ruhm.Sammlungen(K.Spieler).Select(s => new Blattzeile(Kern.Texte.Hole(MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Liste(s.Id)), T("karriere_vorhaben.von", ("zahl", s.Geschafft), ("alle", s.Alle)), s.Geschafft == s.Alle ? "ok" : "") { Unten = s.Fehlt.Count is 0 or > 4 ? "" : T("karriere_tagebuch.fehlt", ("namen", string.Join(", ", s.Fehlt.Select(Bergname)))) }).ToArray(); if (listen.Length > 0) yield return new Block("sammlungen", T("karriere_tagebuch.sammlungen"), "breit", false, listen);
         var z = new List<Blattzeile>(); int monat = 0, i = 0, jahr = Jahr;
         foreach (var x in Tagebuchzeilen.Alle(K).Where(z => z.Tag.Year == jahr))
         {

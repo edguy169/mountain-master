@@ -16,13 +16,15 @@ public sealed partial class Planungsregeln
     public int Touren(Bedeutung b) => _touren[(int)b];
     /// <summary>So viele Schritte dürfen noch fehlen, damit er sich an seinen Traum traut (P217, Vorlage saison_probe).</summary>
     public int TrautSich(UInt128 w) => Hat(w, "waghalsig") ? _trautMutig : Hat(w, "vorsichtig") ? _trautVorsichtig : _traut;
+    /// <summary>Bis dahin muss man jemanden gefragt haben (P84).</summary>
+    public DateOnly FragenBis(DateOnly ab, int tage, bool expedition) => expedition ? ab.AddMonths(-_spaetExped) : ab.AddDays(tage <= 3 ? -_spaetWochenende : -_spaetTour); private int _spaetWochenende, _spaetTour, _spaetExped;
     /// <summary>So viele Tage dauert eine Antwort (P84).</summary>
     public int Antwort(Vorhabenart art, bool expedition, int jahr) => art == Vorhabenart.Wochenende ? _antwortWochenende : !expedition ? _antwortTour : jahr >= 2000 ? _antwortExped2000 : _antwortExped;
 
     private void LiesSaison(Datenbestand d)
     {
         var s = D.GetProperty("saison"); (NeuNachdenken, VorausJahre, WartetWochenenden, FesteSchritteFehlen) = (I(s, "neu_nachdenken_tage"), I(s, "voraus_jahre"), I(s, "schoenes_wochenende_warten"), I(s, "feste_schritte_fehlen_hoechstens"));
-        var f = s.GetProperty("fragen_tage_vorher"); (FragtTour, FragtExpedition) = (I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
+        var sp = s.GetProperty("spaetestens_fragen"); (_spaetWochenende, _spaetTour, _spaetExped) = (I(sp, "wochenende"), I(sp, "tour"), I(sp, "expedition_monate")); var f = s.GetProperty("fragen_tage_vorher"); (FragtTour, FragtExpedition) = (I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
         _wochenenden = Wichtig.Select(n => I(s.GetProperty("wochenenden_im_halben_jahr"), n)).ToArray(); _touren = Wichtig.Select(n => I(s.GetProperty("touren_im_halben_jahr"), n)).ToArray(); var t = s.GetProperty("traut_sich"); (_traut, _trautMutig, _trautVorsichtig) = (I(t, "normal"), I(t, "waghalsig"), I(t, "vorsichtig"));
         var g = D.GetProperty("geld"); (SparenMal, GeldLuft, MitHoffnungAb, PruefenVorFrist) = (Z(g, "sparen_mal"), Z(g, "luft"), Z(g, "mit_hoffnung_ab"), I(g, "pruefen_vor_frist_tage")); var ff = d["geld"].GetProperty("fahrt").GetProperty("frist_tage"); (FristTour, FristExpedition) = (I(ff, "tour"), I(ff, "expedition"));
 

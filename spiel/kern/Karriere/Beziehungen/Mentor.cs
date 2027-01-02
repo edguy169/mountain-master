@@ -150,7 +150,9 @@ public sealed partial class Beziehungsthema
     }
     /// <summary>Eine kleine Tour zu zweit in der Gegend dessen, der führt. Gesucht wird die bekannte Route, deren schwerste Stelle dem am nächsten kommt. Nichts, wenn es keinen Termin gibt.</summary>
     /// <param name="genau">Bei der Probetour zählt die Schwere, egal ob darüber oder darunter. Sonst höchstens so schwer.</param>
-    private Fahrt? TourZuZweit(int mentor, int ich, double soll, bool genau)
+    private Fahrt? TourZuZweit(int mentor, int ich, double soll, bool genau) => SucheTour(mentor, ich, soll, genau) is { } t ? MachAus(mentor, ich, t.Ziel, t.Route, t.Ab, t.Tage) : null;
+    private Fahrt? MachAus(int leiter, int ich, string ziel, string route, DateOnly ab, int tage) { LerntKennen(ich, leiter, Kennenlernort.UeberFreunde); return K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Tour, ziel, route, leiter, new[] { leiter, ich }, ab, tage)).Fahrt; }
+    private (string Ziel, string Route, DateOnly Ab, int Tage)? SucheTour(int mentor, int ich, double soll, bool genau)
     {
         string ziel = "", route = ""; double abstand = 99;
         foreach (string z in K.Zeit.Hausberge(mentor).Take(40))
@@ -160,9 +162,7 @@ public sealed partial class Beziehungsthema
         for (int t = 7; t < 42; t += 7)
         {
             var ab = K.Heute.AddDays(t); if (K.Expeditionen.Genehmigung(ziel, ab, 2).Stand == Genehmigungsstand.Gesperrt || !K.Fahrten.Frei(ich, ab, ab.AddDays(tage + 6)) || !K.Fahrten.Frei(mentor, ab, ab.AddDays(tage + 6))) continue;
-            LerntKennen(ich, mentor, Kennenlernort.UeberFreunde);
-            if (K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Tour, ziel, route, mentor, new[] { mentor, ich }, ab, tage)).Fahrt is not { } f) continue;
-            return f;
+            return (ziel, route, ab, tage);
         }
         return null;
     }

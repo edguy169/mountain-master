@@ -36,7 +36,7 @@ public sealed class GenehmigungSeite : Lebensseite
 
     private Block Berg(string ziel, Fahrt? f)
     {
-        var b = K.Regeln.Berge[ziel]; int leute = f?.Leute.Count ?? 1; var tag = f?.Abreise ?? K.Heute.AddYears(1); var g = K.Expeditionen.Genehmigung(Ich, ziel, tag, leute); string wo = T("karriere_genehmigung.wo", ("hoehe", F.Meter(b.Hoehe)), ("land", string.Join(", ", b.Laender.Select(Landname)))); var z = new List<Blattzeile>(); var knoepfe = new List<Knopf>();
+        var b = K.Regeln.Berge[ziel]; int leute = f?.Leute.Count ?? 1; var tag = f?.Abreise ?? K.Heute.AddYears(1); var g = K.Expeditionen.Genehmigung(Ich, ziel, tag, leute); string wo = Mit(Hoehe(b.Hoehe), string.Join(", ", b.Laender.Select(Landname))); var z = new List<Blattzeile>(); var knoepfe = new List<Knopf>();
         foreach (var x in K.Expeditionen.Genehmigungszeiten(Ich, ziel, leute, Zeiten, f?.Abreise))
         {
             bool frei = x.Stand == Genehmigungsstand.Noetig && !x.ZuSpaet; string was = T("karriere_genehmigung.zeit_" + x.Saison, ("jahr", x.Jahr)); var k = new List<Knopf>(); var ab = x.Ab; int seine = x.SeineFahrt; bool meine = f is not null && ab == f.Abreise;

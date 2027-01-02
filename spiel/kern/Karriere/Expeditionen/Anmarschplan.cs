@@ -21,9 +21,14 @@ public sealed partial class Expeditionsthema
 
     /// <summary>Der Weg, wie er für diese Fahrt gewählt ist, zu Fuß von der Straße oder ab dem Flugplatz.</summary>
     private Anmarschauskunft Weg(Fahrt f) => K.Zeit.Anmarsch(f.Ziel, f.Abreise.Year, K.Zeit.FliegtZumBerg(f));
+    /// <summary>Was die Träger tragen. Fliegt das Gepäck bis ins Basislager, bleibt für sie nichts.</summary>
+    internal double ZuTragen(Fahrt f) { double kg = K.Kern.Marschregeln.KgJeKopf * Koepfe(f); return K.Zeit.Materialflug(f.Leiter, f.Ziel, f.Abreise, kg, TraegerKosten(f)) is { An: true, Rest: <= 0 } ? 0 : kg; }
+    private int TraegerKosten(Fahrt f) { var g = K.Regeln.Daten["geld"].GetProperty("fahrt"); return (int)Math.Round(g.GetProperty("traeger_je_kopf").GetDouble() * K.Kern.Marschregeln.KostenMal(Weg(f).Tier) * Koepfe(f) * (K.Zeit.Sicherheit(f.Ziel, f.Abreise) == Unsicherheit.Krieg ? 2 : 1)); }
+    /// <summary>Das Gepäck fliegen lassen oder tragen lassen, für die Seite der Reise.</summary>
+    public Materialflug? Materialflug(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Art: Fahrtart.Expedition } f ? K.Zeit.Materialflug(f.Leiter, f.Ziel, f.Abreise, K.Kern.Marschregeln.KgJeKopf * Koepfe(f), TraegerKosten(f)) : null;
     public Anmarschplan? Anmarsch(int fahrtNr)
     {
-        if (K.Fahrten.Finde(fahrtNr) is not { Art: Fahrtart.Expedition } f || !_exp.TryGetValue(fahrtNr, out var x)) return null; var a = Weg(f); if (a.Gehtage < 1) return null; var m = K.Kern.Marschregeln; double kg = m.KgJeKopf * Koepfe(f); var k = m.Kolonne(kg, a.Tier, x.Plan.Tiere);
+        if (K.Fahrten.Finde(fahrtNr) is not { Art: Fahrtart.Expedition } f || !_exp.TryGetValue(fahrtNr, out var x)) return null; var a = Weg(f); if (a.Gehtage < 1) return null; var m = K.Kern.Marschregeln; double kg = ZuTragen(f); var k = m.Kolonne(kg, a.Tier, x.Plan.Tiere);
         int vor = K.Bestand.Lebt(f.Leiter) ? m.Ruhetage(new Marschweg(a.Basislager, a.Start, a.StartHoehe, a.Hoehe, a.Gehtage), Expeditionsplaner.Charakter(Mensch(f.Leiter))) : a.Ruhetage; return new(a.Gehtage * AnmarschMal(f.Ziel, f.Abreise), x.Plan.Ruhetage ?? vor, vor, a.Tier, k.Tiere, a.Tier == Tragtier.Keins ? 0 : m.Kolonne(kg, a.Tier, int.MaxValue).Tiere, k.Traeger, k.AmTag);
     }
     public bool SetzeAnmarsch(int fahrtNr, int? ruhetage = null, int? tiere = null)

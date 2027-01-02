@@ -17,8 +17,9 @@ public sealed class Tourplan
     {
         // Ein Abenteuer hat einen üblichen ersten Tag, und bis dahin muss man angereist sein
         if (Karriereregeln.IstAbenteuer(ziel)) { var (m, d) = (k.Kern.Abenteuerregeln.Angabe(ziel).LosMonat, k.Kern.Abenteuerregeln.Angabe(ziel).LosTag); int vorher = k.Expeditionen.Genehmigung(k.Spieler, ziel, k.Heute.AddYears(1), 1).VorlaufMonate; for (int j = k.Heute.Year; ; j++) { var los = new DateOnly(j, m, d).AddDays(-k.Zeit.Reise(k.Spieler, ziel, new DateOnly(j, m, d)).TageHin); if (los > k.Heute.AddMonths(vorher)) return los; } }
-        var g = k.Expeditionen.Genehmigung(k.Spieler, ziel, k.Heute.AddYears(1), 1); var ab = g.Stand == Genehmigungsstand.Noetig ? k.Heute.AddMonths(g.VorlaufMonate).AddDays(1) : k.Heute.AddDays(1); var gut = k.Zeit.GuteMonate(ziel); if (gut.Count == 0 || gut.Contains(ab.Month)) return ab;
-        var t = new DateOnly(ab.Year, ab.Month, 1); do t = t.AddMonths(1); while (!gut.Contains(t.Month)); return t;
+        var g = k.Expeditionen.Genehmigung(k.Spieler, ziel, k.Heute.AddYears(1), 1); var ab = g.Stand == Genehmigungsstand.Noetig ? k.Heute.AddMonths(g.VorlaufMonate).AddDays(1) : k.Heute.AddDays(1); if (k.Fahrten.Laufende(k.Spieler) is { } weg && ab <= weg.Rueckkehr) ab = (weg.Rueckkehr < k.Heute ? k.Heute : weg.Rueckkehr).AddDays(1); if (k.Regeln.Fahrtart(ziel) == Fahrtart.Expedition) while (k.Planung.FragenBis(ziel, ab, ab.AddMonths(1)) < k.Heute) ab = ab.AddDays(1);      // auf eine Expedition geht man nicht allein, und die anderen wollen rechtzeitig gefragt sein (P84)
+        var gut = k.Zeit.GuteMonate(ziel); // Die Vorlaufzeit hängt vom Jahr ab, deshalb wird mit dem Termin noch einmal nachgesehen
+        for (int i = 0; ; i++) { if (gut.Count > 0 && !gut.Contains(ab.Month)) { var t = new DateOnly(ab.Year, ab.Month, 1); do t = t.AddMonths(1); while (!gut.Contains(t.Month)); ab = t; } if (i >= 3 || k.Expeditionen.Genehmigung(k.Spieler, ziel, ab, 1) is not { Stand: Genehmigungsstand.Noetig } h || k.Heute.AddMonths(h.VorlaufMonate) < ab) return ab; ab = k.Heute.AddMonths(h.VorlaufMonate).AddDays(1); }
     }
     public void Nimm(Karrierewelt k, string ziel, string route)
     {
@@ -56,12 +57,12 @@ public sealed class PlanenSeite : Blattseite
 
     private IEnumerable<Block> Wohin()
     {
-        int ich = K.Spieler; var vor = K.Planung.Vorschlaege(ich, 3).Select((v, i) => new Blattzeile(Karriereregeln.IstAbenteuer(v.Ziel) ? Bergname(v.Ziel) : T("karriere_tour.berg_route", ("berg", Bergname(v.Ziel)), ("route", Routenname(v.Ziel, v.Route))), T("karriere_tour.vorschlag", ("wann", F.MonatJahr(v.Ab.Month, v.Ab.Year)), ("tage", Tage(v.Tage)), ("m", M(v.Kosten))), "", new Knopf("vorschlag" + i, T("karriere_tour.ansehen"), () => { P.Nimm(v); return null; }, "", i == 0)) { Unten = Kern.Texte.Hole(K.Planung.WarumVorschlag(ich, v)) + (v.Mit.Count == 0 ? "" : " " + T("karriere_tour.mit", ("namen", Namen(v.Mit)))) }).ToArray();
+        int ich = K.Spieler; var vor = K.Planung.Vorschlaege(ich, 3).Select((v, i) => new Blattzeile(Karriereregeln.IstAbenteuer(v.Ziel) ? Bergname(v.Ziel) : T("karriere_tour.berg_route", ("berg", Bergname(v.Ziel)), ("route", Routenname(v.Ziel, v.Route))), T("karriere_tour.vorschlag", ("wann", F.MonatJahr(v.Ab.Month, v.Ab.Year)), ("tage", Tage(v.Tage)), ("m", M(v.Kosten))), "", new Knopf("vorschlag" + i, T("karriere_tour.ansehen"), () => { P.Nimm(v); return null; }, "", i == 0)) { Unten = Kern.Texte.Hole(K.Planung.WarumVorschlag(ich, v)) + (v.Mit.Count == 0 ? "" : " " + T("karriere_tour.mit", ("namen", Namen(v.Mit)))) + (K.Planung.KannVor(v.Mit.Prepend(ich), v.Ziel, v.Route) ? "" : " " + T(v.Mit.Count == 0 ? "karriere_planung.keiner_vor_allein" : "karriere_planung.keiner_vor")) }).ToArray();
         yield return new Block("vorschlaege", T("karriere_tour.vorschlaege", ("name", K.Bestand[ich].Kletterer.Vorname)), "links", true, vor.Length > 0 ? vor : new[] { new Blattzeile(T("karriere_tour.keine_vorschlaege"), "") });
         var nah = K.Planung.Wochenendziele(ich).OrderByDescending(w => K.Zeit.IstHausberg(ich, w.Ziel)).ThenByDescending(w => w.Klettertage).Take(Hoechstens).Select((w, i) => Berg("woche" + i, w.Ziel, T(w.Klettertage == 1 ? "karriere_tour.klettertag" : "karriere_tour.klettertage", ("zahl", w.Klettertage)))).ToArray(); if (nah.Length > 0) yield return new Block("nah", T("karriere_tour.wochenende"), "rechts", false, nah);
         // Die Abenteuer ohne Klettern, die man in diesem Jahr schon machen kann (F31)
         yield return new Block("abenteuer", T("karriere_tour.abenteuer"), "rechts", false, Kern.Abenteuerregeln.Alle.Where(x => K.Regeln.Berge.Finde(x.Ziel) is not null && (Kern.Abenteuerweg(x.Ziel).AnreiseAb ?? 0) <= K.Heute.Year).OrderByDescending(x => x.Stufe * 1000 + x.Berg).ThenBy(x => x.Kurz, StringComparer.Ordinal).Select((x, i) => Berg("abenteuer" + i, x.Ziel, F.Strecke(Kern.Abenteuerweg(x.Ziel).LaengeKm))).ToArray());
-        string s = P.Suche; var gefunden = s.Length < 2 ? Array.Empty<Blattzeile>() : K.Regeln.Berge.Alle.Where(b => b.Name.Contains(s, StringComparison.OrdinalIgnoreCase) || Bergname(b.Id).Contains(s, StringComparison.OrdinalIgnoreCase)).OrderByDescending(b => b.Routen).Take(Hoechstens).Select((b, i) => Berg("berg" + i, b.Id, T("karriere_tour.hoehe_land", ("hoehe", F.Meter(b.Hoehe)), ("gegend", b.Gebietsname)))).ToArray();
+        string s = P.Suche; var gefunden = s.Length < 2 ? Array.Empty<Blattzeile>() : K.Regeln.Berge.Alle.Where(b => b.Name.Contains(s, StringComparison.OrdinalIgnoreCase) || Bergname(b.Id).Contains(s, StringComparison.OrdinalIgnoreCase)).OrderByDescending(b => b.Routen).Take(Hoechstens).Select((b, i) => Berg("berg" + i, b.Id, Mit(Hoehe(b.Hoehe), b.Gebietsname))).ToArray();
         yield return new Block("suche", T("karriere_tour.suche"), "links", false, gefunden.Length > 0 || s.Length < 2 ? gefunden : new[] { new Blattzeile(T("karriere_tour.nichts_gefunden"), "") }) { Suche = s };
     }
     private Blattzeile Berg(string id, string ziel, string wert) => new(Bergname(ziel), wert, "", new Knopf(id, T("karriere_tour.ansehen"), () => { P.Nimm(K, ziel, ""); return null; }));
@@ -74,7 +75,7 @@ public sealed class PlanenSeite : Blattseite
         var routen = K.Fern.Routen(P.Ziel).Where(r => r.Bekannt).Select(r => r.Id).Concat(K.Planung.Routen(ich, P.Ziel)).Append(P.Route).Where(r => r.Length > 0).Distinct().ToArray(); int jetzt = Array.IndexOf(routen, P.Route);
         var z = new List<Blattzeile>
         {
-            new(T("karriere_tour.route"), P.Linie is { } l ? Linienname(l) : Routenname(P.Ziel, P.Route), Art(Fehlt.Koennen) + "", In3D()) { Id = "route", Pfeile = routen.Length < 2 && P.Linie is null ? null : r => { P.Linie = null; P.Route = routen[Schritt(Math.Max(0, jetzt), r, routen.Length)]; P.Tage = K.Planung.Bergtage(P.Ziel, P.Route); }, Liste = routen.Length > 2 ? routen.Select(r => Routenname(P.Ziel, r)).ToArray() : null, Stelle = jetzt },
+            new(T("karriere_tour.route"), P.Linie is { } l ? Linienname(l) : Routenname(P.Ziel, P.Route), Art(Fehlt.Koennen) + "", Ohne3D(P.Ziel) is { Length: > 0 } ? Array.Empty<Knopf>() : new[] { In3D() }) { Unten = Ohne3D(P.Ziel) is { Length: > 0 } warum ? T("karriere_tour.ohne_3d", ("grund", warum)) : "", Id = "route", Pfeile = routen.Length < 2 && P.Linie is null ? null : r => { P.Linie = null; P.Route = routen[Schritt(Math.Max(0, jetzt), r, routen.Length)]; P.Tage = K.Planung.Bergtage(P.Ziel, P.Route); }, Liste = routen.Length > 2 ? routen.Select(r => Routenname(P.Ziel, r)).ToArray() : null, Stelle = jetzt },
             new(T("karriere_tour.monat"), F.MonatJahr(P.Ab.Month, P.Ab.Year)) { Id = "monat", OhneZurueck = P.Ab.AddMonths(-1) <= K.Heute, Pfeile = r => { var t = P.Ab.AddMonths(Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
             new(T("karriere_tour.abreise"), F.Tag(P.Ab), Art(Fehlt.Jahreszeit)) { Id = "ab", OhneZurueck = P.Ab.AddDays(-7) <= K.Heute, Pfeile = r => { var t = P.Ab.AddDays(7 * Math.Sign(r)); if (t > K.Heute) P.Ab = t; } },
             new(T("karriere_tour.gute_zeit"), Monate()),
@@ -136,17 +137,24 @@ public sealed class PlanenSeite : Blattseite
     {
         var s = new List<string>(); if (a is not null)
         {
-            s.Add(Kern.Texte.Hole(Planungstexte.Von(a.Groesse)) + "."); s.AddRange(Planungstexte.Von(a.Fehlt).Select(t => Kern.Texte.Hole(t))); if (a.Fehlt == Fehlt.Nichts) s.Add(T("karriere_tour.alles_da")); s.Add(T(a.Gefahr > a.Grenze ? "karriere_tour.zu_gefaehrlich" : a.Gefahr > a.Grenze / 2 ? "karriere_tour.gefaehrlich" : "karriere_tour.sicher"));
+            s.Add(Kern.Texte.Hole(Planungstexte.Von(a.Groesse)) + "."); s.AddRange(Planungstexte.Von(a.Fehlt & ~Fehlt.Zeit).Select(t => Kern.Texte.Hole(t))); if ((a.Fehlt & Fehlt.Zeit) != 0) s.Add(T(WarumNicht(ich))); if (P.Linie is null && !K.Planung.KannVor(P.Mit.Prepend(ich), P.Ziel, P.Route)) s.Add(T(P.Mit.Count == 0 ? "karriere_planung.keiner_vor_allein" : "karriere_planung.keiner_vor")); else if (a.Fehlt == Fehlt.Nichts) s.Add(T("karriere_tour.alles_da")); s.Add(T(a.Gefahr > a.Grenze ? "karriere_tour.zu_gefaehrlich" : a.Gefahr > a.Grenze / 2 ? "karriere_tour.gefaehrlich" : "karriere_tour.sicher"));
             if (a.Weg != Zielweg.Selbst) s.Add(Kern.Texte.Hole(Planungstexte.Von(a.Weg)) + "."); if (wert is { WandOffen: true } && P.Linie is not { Gerade: true }) s.Add(T("karriere_tour.wand_offen"));
         }
         return new Block("meinung", T("karriere_tour.meinung", ("name", K.Bestand[ich].Kletterer.Vorname)), "rechts", true, Array.Empty<Blattzeile>()) { Text = s, Foto = Foto(P.Ziel, P.Route, P.Linie) };
     }
 
+    /// <summary>Warum er dann nicht kann: Er ist schon weg, der Chef lässt ihn nicht, der Lohn fehlt ihm oder zuhause will ihn jemand nicht so lange missen. Jeder Grund hat seinen eigenen Satz.</summary>
+    private string WarumNicht(int ich)
+    {
+        var r = K.Zeit.Reise(ich, P.Ziel, P.Ab); var bis = P.Ab.AddDays(r.TageHin + P.Tage + r.TageZurueck); if (!K.Fahrten.Frei(ich, P.Ab, bis)) return "karriere_tour.schon_weg"; var u = K.Geld.Urlaub(ich, P.Ab, bis.AddDays(-1));
+        return !u.Geht ? "karriere_planung.fehlt_zeit" : u.VerlorenerLohn > 0 ? "karriere_tour.zeit_lohn" : "karriere_tour.zeit_familie";
+    }
+
     private Block Wer(int ich, DateOnly bis)
     {
-        var l = P.WerKaemeMit(K); var z = new List<Blattzeile>(); foreach (var m in l.Where(m => P.Mit.Contains(m.Wer)).Concat(l.Where(m => !P.Mit.Contains(m.Wer))).Take(Math.Max(Leute, P.Mit.Count)))
+        var l = P.WerKaemeMit(K); var z = new List<Blattzeile>(); bool spaet = K.Planung.FragenBis(P.Ziel, P.Ab, bis) < K.Heute; var ab = P.Ab; while (spaet && K.Planung.FragenBis(P.Ziel, ab, ab.AddDays(bis.DayNumber - P.Ab.DayNumber)) < K.Heute) ab = ab.AddDays(1); string zuSpaet = spaet ? T("karriere_tour.zu_spaet_fragen", ("tag", F.TagMonatJahr(ab))) : ""; foreach (var m in l.Where(m => P.Mit.Contains(m.Wer)).Concat(l.Where(m => !P.Mit.Contains(m.Wer))).Take(Math.Max(Leute, P.Mit.Count)))
         {
-            int wer = m.Wer; bool mit = P.Mit.Contains(wer); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(m.Ja ? Planungstexte.Ja(m.Grund) : Planungstexte.Nein(m.Nein)), !m.Ja ? "achtung" : mit ? "ok" : "", new Knopf("mit" + wer, T(mit ? "karriere_tour.doch_nicht" : "karriere_tour.fragen"), () => { if (!P.Mit.Remove(wer)) P.Mit.Add(wer); else if (P.Gast == wer) P.Gast = 0; if (P.Mit.Count > 0 && P.Stil == Kletterstil.OhneSeil) P.Stil = Kletterstil.Ueblich; return null; }, mit || m.Ja ? "" : T("karriere_tour.sagt_nein"))) { Gesicht = wer });
+            int wer = m.Wer; bool mit = P.Mit.Contains(wer); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(m.Ja ? Planungstexte.Ja(m.Grund) : Planungstexte.Nein(m.Nein)), !m.Ja ? "achtung" : mit ? "ok" : "", new Knopf("mit" + wer, T(mit ? "karriere_tour.doch_nicht" : "karriere_tour.fragen"), () => { if (!P.Mit.Remove(wer)) P.Mit.Add(wer); else if (P.Gast == wer) P.Gast = 0; if (P.Mit.Count > 0 && P.Stil == Kletterstil.OhneSeil) P.Stil = Kletterstil.Ueblich; return null; }, mit ? "" : m.Ja ? zuSpaet : T("karriere_tour.sagt_nein"))) { Gesicht = wer });
         }
         return new Block("wer", T(P.Mit.Count == 0 ? "karriere_tour.allein" : P.Mit.Count == 1 ? "karriere_tour.zu_zweit" : "karriere_tour.zu_mehreren", ("zahl", P.Mit.Count + 1)), "rechts", false, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_tour.niemand"), "") });
     }
@@ -154,7 +162,7 @@ public sealed class PlanenSeite : Blattseite
     /// <summary>Aus dem Plan wird eine Fahrt. Die anderen antworten gleich.</summary>
     private string? Plane()
     {
-        int ich = K.Spieler; Fahrt? f = null; var gefragt = P.Mit.ToArray(); using var _ = K.Zeit.Entwirf(P.Entwurf(K)); K.Verteiler.Schritt(() => { f = K.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Tour, P.Ziel, P.Linie is null ? P.Route : P.Linie.GleichWie, P.Ab, P.Tage, P.Auskunft(K)?.Kosten ?? 0, gefragt), P.Wahl.Bleibt && !K.Zeit.IstHausberg(ich, P.Ziel)); if (f is not null && P.Stil != Kletterstil.Ueblich && (P.Stil != Kletterstil.OhneSeil || f.Leute.Count == 1)) f.Stil = P.Stil; });
+        int ich = K.Spieler; Fahrt? f = null; var gefragt = P.Mit.ToArray(); if (gefragt.Length > 0) { var r = K.Zeit.Reise(ich, P.Ziel, P.Ab); if (K.Planung.FragenBis(P.Ziel, P.Ab, P.Ab.AddDays(r.TageHin + P.Tage + r.TageZurueck)) < K.Heute) { P.Meldung = T("karriere_tour.zu_spaet"); return null; } } using var _ = K.Zeit.Entwirf(P.Entwurf(K)); K.Verteiler.Schritt(() => { f = K.Planung.Plane(ich, new Tourvorschlag(Vorhabenart.Tour, P.Ziel, P.Linie is null ? P.Route : P.Linie.GleichWie, P.Ab, P.Tage, P.Auskunft(K)?.Kosten ?? 0, gefragt), P.Wahl.Bleibt && !K.Zeit.IstHausberg(ich, P.Ziel)); if (f is not null && P.Stil != Kletterstil.Ueblich && (P.Stil != Kletterstil.OhneSeil || f.Leute.Count == 1)) f.Stil = P.Stil; });
         if (f is null) { P.Meldung = T("karriere_tour.geht_nicht"); return null; } if (P.Linie is { GleichWie.Length: 0 } eigen && K.Seiten is Seitenthema th) th.Linien[f.Nr] = eigen;
         var nein = gefragt.Where(w => !f.Leute.Contains(w)).ToArray(); A.Fahrt = f.Nr; A.Meldung = nein.Length == 0 ? "" : T(nein.Length == 1 ? "karriere_fahrt.sagt_ab" : "karriere_fahrt.sagen_ab", ("namen", Namen(nein))); A.Plan = new Tourplan(); return Karriereseitennamen.Fahrt;
     }
