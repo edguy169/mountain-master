@@ -261,7 +261,7 @@ public sealed partial class Bergansicht
         if (!aufTour) return aus;
         // Lager und Depots (P325), nur wer den Platz kennt, sieht das Schild (P179)
         var schonDa = _kern.Werte.Lagerplaetze.Select(p => p.Feld).ToHashSet();
-        foreach (var l in _kern.Lagerbuch.Alle.Where(l => !l.Weg && !schonDa.Contains(l.Feld) && (l.Besitzer == q.Wer || l.KenntPlatz.Contains(q.Wer))))
+        foreach (var l in _kern.Lagerbuch.Alle.Where(l => !l.Weg && !schonDa.Contains(l.Feld) && (l.Besitzer == q.Wer || l.KenntPlatz.Contains(q.Wer)) && !_kern.Lagerbuch.SchonGeholt(l, q.Tag)))
             aus.Add(Schild(l.Zelte.Count > 0 ? T("seite.feld_lager", ("nr", l.Nr)) : T("seite.feld_depot"), l.Zelte.Count > 0 ? "lager" : "depot", l.Feld, G.X[l.Feld], G.Y[l.Feld], G.Z[l.Feld], true));
         return aus;
     }

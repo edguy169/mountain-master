@@ -6,7 +6,8 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 
 - Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
-- Noch offen sind die Seitenansicht in beiden Sprachen und die neuen Teile (Abenteuer, Krankenhaus, eigenes Team, alle Ziele).
+- Das Wichtigste Neue: wer mit eigenem Team auf eine fremde Genehmigung geht, verliert die Reise, obwohl die Zusage da ist (N25).
+- Die Seiten sind in beiden Sprachen angesehen. Beim Abenteuer stimmen die Preise mit dem Abgebuchten. Beim Krankenhaus stimmt der abgebuchte Betrag, aber der Knopf zum Heimfahren tut nichts (N38).
 
 ## Alte Funde
 
@@ -72,12 +73,12 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N8 | C | Kurzfristige Fahrt sagt „Pay by Sunday, 26 May 1985“, heute ist der 1. Juni | wie N6 |
 | N9 | C | „Your week“: der Knopf „Split the day“ hängt unten aus seinem Kasten ([Bild](nachkontrolle_wm_5i/N_woche_abgeschnitten.jpg)) | `!karriere leben 2005`, Your week, 1600x900 |
 | N10 | C | China: „Permit, Not needed“ neben „You won't get a permit in time.“ und „You have for it 0 M“ bei 1,558 M auf dem Konto | neue Figur aus China, Matterhorn |
-| N11 | C | Start: im Kasten „Work and money“ ist „Left over each month“ blass und der Resturlaub erst nach Scrollen zu sehen ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) | `!karriere leben 2005`, Home, 1600x900 |
+| N11 | C | Start: im Kasten „Work and money“ ist „Left over each month“ blass und der Resturlaub erst nach Scrollen zu sehen. Auf Deutsch schlimmer, dort sind alle drei unteren Kästen abgeschnitten ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) | `!karriere leben 2005`, Home, 1600x900 |
 | N12 | C | „Toni packed this for Vaudrin-Route.“, es fehlt „the“ (Deutsch „die“) | `!karriere leben 2005`, Packliste |
 | N13 | C | Fehlender Punkt in „4 Nächte bis oben Gepackt ist für 3 Nächte.“ (auch Englisch) | am Eiger „Set out“ |
 | N14 | C | Alte Spielstände zeigen „{tag}“ im Verlauf | Spielstand von vor dem Umbau, eigener Verlauf |
 | N15 | C | Tagebuch „have bought a home. The bank gets 0 M a month.“ ohne Kredit | Wohnung bar kaufen, Tagebuch |
-| N16 | C | „See all goals“: grauer Knopf sagt nur „That's not possible for you right now“ | `!karriere tour`, alle Ziele, Everest oder K2 |
+| N16 | C | „See all goals“: grauer Knopf sagt nur „That's not possible for you right now“ | `!karriere tour`, alle Ziele, Everest oder K2. Auch Deutsch und bei Frauenzielen für einen Mann |
 | N17 | C | Deutsch: Gebirge teils englisch („Wetterstein Mountains“, „Kaiser Mountains“) und „Zu kaufen in Mont Blanc“ | Deutsch, Wohnen und umziehen, Welt, Ausrüstung |
 | N18 | C | Am Berg sehen „Take a painkiller“ und „Take a stimulant“ gesperrt aus, sind aber drückbar | jede Tour am Berg |
 | N19 | C | „Your way to Dassu 1 day, 784 M“, in der Geldliste steht die Reise mit 133 M | Fahrt zum Baintha Brakk, „Lead an expedition“ |
@@ -85,7 +86,33 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N21 | C | Nach dem Aufhören gibt es noch Knöpfe wie „Switch“, „Quit“, „Sell“, „Buy“, „Rent“, „Do it anyway“. Beim Druck verschwinden sie nur. „Your week“ sagt „Press Keep this week“, den Knopf gibt es dann nicht | `!karriere leben 1985`, „Give up climbing for good“, dann Arbeit, Wohnung, Bücher, Woche |
 | N22 | B | Auf der Kindheitstour kann das elfjährige Kind Schmerzmittel und Aufputschmittel nehmen, nach zweimal Drücken „pill poisoning“ ([Bild](nachkontrolle_wm_5i/N_kind_tabletten.jpg)) | neue Karriere, Start as a child, bis zur Watzmann Tour, zweimal auf die Tabletten drücken |
 | N23 | C | Die Kindheitstour nennt das Ziel erst „Hocheck“, darüber steht „High Corner“ | wie N22 |
+| N24 | C | Deutsch: auf „Welt“ verdeckt die Legende der Karte den unteren Teil der Knöpfe „Gerade gut“ und „Bekannte“ | Deutsch, Seite „Welt“ |
+| N25 | A | Eigenes Team geht kaputt. Roman sagt zu ([Bild](nachkontrolle_wm_5i/N25_zusage.jpg)), man plant die Reise, und trotzdem kommt das Fenster „Another team already has the permit“ ([Bild](nachkontrolle_wm_5i/N25_fenster.jpg)). Lässt man es liegen, wird die Reise nach 14 Tagen abgesagt, „because there's no permit“ ([Bild](nachkontrolle_wm_5i/N25_abgesagt.jpg)). Keine der Antworten behält die zugesagte Reise: sie verschiebt sie, macht sie heimlich oder sagt sie ab. „Ask Roman“ verschwindet beim Drücken ohne Meldung. Auf Deutsch genauso | Neue Figur mit Fremden, die eine Genehmigung haben, „Permits“, Pumori, „Ask for my own team“, „Send it like this“, drei Wochen warten, „Plan it“, „Plan this trip“ |
+| N26 | B | Vor dem Planen steht trotz Zusage „Permit: Another team already has it“ und „Cost 7,294 M“ ([Bild](nachkontrolle_wm_5i/N26_plan.jpg)). Nach dem Planen steht „You have it“ und „For you 5,694 M“, weil nur der Anteil von 400 M statt 2,000 M zählt ([Bild](nachkontrolle_wm_5i/N26_fahrt.jpg)) | wie N25, Planungsseite vor und nach „Plan this trip“ |
+| N27 | C | Nach „Send it like this“ steht nirgends, dass die Anfrage läuft, „Ask for my own team“ bleibt drückbar ([Bild](nachkontrolle_wm_5i/N27_nach_senden.jpg)). Man kann zweimal schicken und bekommt zweimal „says yes“ ([Bild](nachkontrolle_wm_5i/N27_zwei_antworten.jpg)) | wie N25, vor dem Warten noch einmal fragen |
+| N28 | C | „1 yak, 1 porters“ statt „1 porter“ | Reiseseite der Fahrt aus N25, Englisch |
+| N29 | C | Englisch: in der Bergsuche stehen deutsche Gegendnamen, „Khumbu mit Everest“, „Walliser Alpen“ ([Bild](nachkontrolle_wm_5i/N29_gegend.jpg)) | Englisch, „World“ oder „Permits“, Pumori oder Matterhorn suchen |
+| N30 | C | Vor Ort sind oben „1 day“, „1 week“, „1 month“, „To a date“ und „Until something happens“ grau, ohne Grund ([Bild](nachkontrolle_wm_5i/N30_vor_ort.jpg)) | Abenteuer oder Expedition, nach der Ankunft |
+| N31 | C | Beim Abenteuer steht „You've got to the mountain“ und auf Deutsch „Ihr seid da“, obwohl es kein Berg ist und man allein ist ([Bild](nachkontrolle_wm_5i/N30_vor_ort.jpg)) | Abenteuer allein, Ankunft |
+| N32 | C | Im Bericht heißt der Knopf „New adventure“ („Neues Abenteuer“), er führt aber zur Heimreise der laufenden Figur ([Bild](nachkontrolle_wm_5i/N32_bericht.jpg)) | Abenteuer bis zum Bericht spielen, Knopf drücken |
+| N33 | C | Auf der Heimweg-Seite steht rechts ein leerer heller Kasten ([Bild](nachkontrolle_wm_5i/N33_leerer_kasten.jpg)). Deutsch genauso | wie N32, direkt danach |
+| N34 | C | Im Bericht steht für einen Mann „Als Zweite überhaupt“ ([Bild](nachkontrolle_wm_5i/N34_zweite.jpg)) | wie N32, Deutsch, Südgeorgien |
+| N35 | C | Am Ziel steht im Text noch „The next stretch is 33 km long“, von 41 km insgesamt und schon angekommen ([Bild](nachkontrolle_wm_5i/N35_text.jpg)) | Abenteuer Südgeorgien, Tag für Tag bis zum Ziel |
+| N36 | C | Deutsch: „Auf einen bestimmten Achttausender, zum Beispiel den Nanga Parbat, Mount Everest“, das widerspricht sich ([Bild](nachkontrolle_wm_5i/N36_nanga.jpg)) | Planung, „See all goals“, Gruppe „Berühmte Gipfel“ |
+| N37 | C | Im Krankenhaus bietet das Fenster „Go home, 1,482 M“ an. Beim Druck passiert nichts, ohne Meldung ([Bild](nachkontrolle_wm_5i/N37_fenster.jpg)) | Abenteuer Südgeorgien, schwer verletzt, erstes Fenster im Krankenhaus |
+| N38 | B | Nach dem Krankenhaus ist der Heimflug schon bezahlt, trotzdem steht auf „Home“ „Going home … costs 1,482 M“ mit Knopf „Go home“. Der Knopf tut nichts. Zwei Tage später ist man von selbst zuhause ([Bild](nachkontrolle_wm_5i/N38_heimfahren.jpg)) | wie N37, nach der Entlassung |
+| N39 | B | Bei langem Ortsnamen werden die Knöpfe oben aus dem Bild geschoben. Der Sonnenknopf ist weg, auf Deutsch ist auch „Bis etwas geschieht“ abgeschnitten ([Deutsch](nachkontrolle_wm_5i/N39_leiste_de.jpg), [Englisch](nachkontrolle_wm_5i/N39_leiste_en.jpg)) | wie N38, „Near South Georgia, Shackleton's route“, 1600x900 |
 
 ## Noch offen
 
-Seiten in beiden Sprachen fertig ansehen. Abenteuer, Krankenhaus, eigenes Team, alle Ziele. Graue Knöpfe und Preise auf den neuen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+Die Anfrage eines anderen Teams bei dir, die Krankenhausfrage zuhause, fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+
+Beim eigenen Team lässt sich das Abbuchen der 400 M nicht prüfen, weil die Reise wegen N25 vor dem Zahltag abgesagt oder verändert wird.
+
+## Krankenhaus, was stimmt
+
+Im Ausland, Englisch und Deutsch. Damit es eintritt, wurde die Figur in einer Testfassung künstlich schwer verletzt (danach zurückgestellt). „Alle Ziele“ ist in beiden Sprachen mit allen Gruppen, Suche und leerer Suche angesehen. Im Krankenhaus stehen 5 Tage, berechnet werden 5 Tage, 150 M und 2,501 M Flug, genau das geht vom Konto ab.
+
+## Abenteuer, was stimmt
+
+Südgeorgien allein, geplant, bezahlt, gereist, gelaufen und bis zum Bericht, Englisch und Deutsch. Am Zahltag gehen 133 M ab (Ausrüstung 125 und Essen 8), bei der Abreise 2,964 M (Reise), genau wie angekündigt. Den angekündigten Lohnausfall von 677 M kann man an der Oberfläche nicht einzeln ablesen, weil es keine Liste der Buchungen gibt. Die Monate brachten 221 und 172 statt 360 M.

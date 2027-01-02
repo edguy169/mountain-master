@@ -41,7 +41,8 @@ public sealed partial class Expedition
             // Wem ein Platz versprochen ist, der bekommt ihn einmal. Wer schon oben steht, geht im selben guten Wetter, siehe Nachruecken
             Traegerschaft.Auftraggeber => (x.Versprochen || x.Erlaubt) && x.Angriffe == 0,
             Traegerschaft.Firma => x.Erlaubt || IstGast(x) && x.Angriffe == 0,
-            _ => Versuche < Math.Max(1, Plan.Gipfelgruppen) || (x.Versprochen || x.Erlaubt) && x.Angriffe == 0,
+            // Gezählt werden nur die Gruppen, die oben waren. Sonst verbrauchte ein gescheiterter Versuch den Platz der zweiten Gruppe (FIX-18)
+            _ => Umgekehrt.Count(g => g == Umkehrgrund.Keiner) < Math.Max(1, Plan.Gipfelgruppen) || (x.Versprochen || x.Erlaubt) && x.Angriffe == 0,
         };
     }
     /// <summary>

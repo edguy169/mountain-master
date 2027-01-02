@@ -35,6 +35,8 @@ public sealed class Lagerplaner
     private readonly (int Leute, double Tage) _unter;
     private readonly (double Anteil, double Tage, double Kg) _gross;
     private readonly (double Anteil, int Von, int Bis, double Tage, double Kg, double Flaschen) _darueber;
+    /// <summary>So lang darf ein Gipfeltag hin und zurück höchstens sein, wenn es nicht anders geht.</summary>
+    public double GipfeltagNotfalls => _gipfeltagNotfalls;
     private readonly (double Tage, double Kg, double JeMann, double Helfer, int Leute, int AbTeam) _letztes;
     private readonly Tabelle _irrtum;
 

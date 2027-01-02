@@ -258,7 +258,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Wem die Lager gehören.</summary>
     public const int Besitzer = -1;
     private Kern.Lager? Eigenes(int feld, DateOnly tag) { if (Buch is null) return null; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && !l.Weg) return l; return null; }
-    public bool Verschuettet(int feld, DateOnly tag) { if (Buch is null) return false; bool weg = false; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && l.Weg) { weg = true; Buch().Vergiss(l); } return weg; }
+    public bool Verschuettet(int feld, DateOnly tag) { if (Buch is null) return false; bool weg = false; foreach (var l in Buch().An(feld, tag).ToArray()) if (l.Besitzer == Besitzer && l.TourLaeuft && l.Weg) { weg |= l.WegAm >= MountainMaster.Kern.Welt.Wetter.TagNr(tag) - 1 || l.WegAm == 0; Buch().Vergiss(l); } return weg; }
     private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
     public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
     public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true, int zelte = int.MaxValue)
@@ -266,7 +266,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Mehr Zelte, als Material da ist, stehen nirgends. Reicht es nicht, rücken sie zusammen (RED Prototyp 88)
         if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, Math.Min(zelte, (bewohner.Count + 1) / 2)); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
         if (bewohner.Count > 0) { if (l.BrauchbareZelte < braucht) b.StelleZeltAuf(l, tag, braucht - l.BrauchbareZelte); b.ZiehEin(l, tag, bewohner); } else if (l.Bewohner > 0 || flach) b.ZiehAus(l, tag, flach);
-        var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
+        var vor = Als(l); l.KeinerSichert = !gesichert; l.Gedeckt = true; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = l.Gedeckt = false; return (vor, Als(l));
     }
     public bool FlickeZelt(int feld, double ueberleben) { if (Buch is null) return false; foreach (var l in Buch().Alle) if (l.Feld == feld && l.Besitzer == Besitzer && l.TourLaeuft) for (int i = 0; i < l.Zelte.Count; i++) if (l.Zelte[i] == Geraetezustand.Angeschlagen) return Buch().Flicke(l, i, ueberleben); return false; }
     public (int Schaeden, bool Fort, double Stunden, bool Offen) PruefeSeile(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag, double hoechstens = double.MaxValue)
@@ -335,7 +335,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         {
             int f = lager[i].Feld; double schnee = _v.U.Gefahren.LawinenJeTag(f, tag, 20), c = schnee + _g.Serac[f] * _v.U.Gefahren.R.SeracKarte, berg = c; var wind = _welt.WetterAn(f, tag, 22).Wind;
             if (Buch is null && wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
-            if (c > 0 && w.Random() is var u && u < c) { weg.Add(i); if (u < berg) _woran[i] = (u < schnee ? Unfallursache.Lawine : Unfallursache.Eisschlag, f); }
+            if (c > 0 && w.Random() is var u && u < c) { weg.Add(i); if (u < berg) { _woran[i] = (u < schnee ? Unfallursache.Lawine : Unfallursache.Eisschlag, f); if (Eigenes(f, tag) is { } zelte) Buch!().Vergiss(zelte); } }
         }
         return weg;
     }
