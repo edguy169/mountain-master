@@ -221,6 +221,8 @@ public interface IExpeditionen
     void Stelle(int fahrtNr, Aufstellung plan, IReadOnlyDictionary<int, Absprache>? abgemacht = null) { }
     /// <summary>Das Geld oder die Leute reichen nicht: Sie gehen eine Art kleiner (P243, P247). Gibt nein, wenn das nicht geht.</summary>
     bool MachKleiner(int fahrtNr) => false;
+    /// <summary>Gibt es eine kleinere Art, die mit den Leuten geht, die schon dabei sind? Ändert nichts.</summary>
+    bool GehtKleiner(int fahrtNr) => false;
     /// <summary>Der Spieler fragt den Leiter einer genehmigten Expedition, ob er mitkann (P235).</summary>
     void SchreibeAn(int fahrtNr, Absprache wunsch) { }
     /// <summary>Gibt jemandem, der nicht klettert, einen Posten im Basislager (P243, P256). Gibt nein, wenn keiner frei ist oder keiner zu ihm passt.</summary>

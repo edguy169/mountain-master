@@ -126,4 +126,14 @@ public static class LueckenATests
         Setze(s, "Beruf", Berufe.Lehrer); var l = k.Geld.Urlaub(ich, von, von.AddDays(20)); Ist.Wahr(l.SchuleWieder > von.AddDays(60), "drei Wochen weg, und er unterrichtet erst wieder nach den Sommerferien");
         Setze(s, "Beruf", Berufe.Lehre); Ist.Wahr(k.Geld.Urlaub(ich, von, von.AddDays(120)).LehrjahrWeg, "der Lehrling verliert das Jahr");
     }
+
+    [Pruefung]
+    public static void F11_fehlt_dem_Leiter_Geld_kann_er_auch_verschieben()
+    {
+        var k = Griffe.Welt(29); int ich = k.Spieler; var team = k.Freie(2); k.Allein(ich); k.Sauber(ich, 100); foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var f = k.Fahrt("OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI", 400, 40, Fahrtart.Expedition, ich, new[] { ich, team[0], team[1] });
+        var g = (Kern.Karriere.Geld.Geldthema)k.Geld; k.Verteiler.Schritt(() => Rufe(g, "GeldFehltIhm", new GeldFehlt(ich, f, 5_000)));
+        var q = k.Fragen.Offen.Last(x => x.Art == "geld/geld_fehlt"); var wahl = q.Angabe.Split('|')[0].Split(',').ToList(); Ist.Wahr(wahl.Contains("fahrt_jahr"), "verschieben steht zur Wahl: " + q.Angabe);
+        var vorher = f.Abreise; k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, wahl.IndexOf("fahrt_jahr"))); Ist.Wahr(k.Fahrten.Finde(f.Nr)!.Abreise > vorher.AddDays(300), "ein Jahr später");
+    }
 }
