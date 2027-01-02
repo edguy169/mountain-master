@@ -163,16 +163,19 @@ public sealed partial class Geldthema
     /// <summary>Was eine Wohnung dort kostet, wo er lebt.</summary>
     private int Preis(int wer, Wohnung w) => (int)Math.Round(R.Kaufpreis(w) * R.Lebenskosten(Land(wer), K.Heute.Year));
 
+    /// <summary>So lange läuft ein Kredit auf eine Wohnung oder ein Haus.</summary>
+    private const int KaufJahre = 25;
+
     public bool KaufeWohnung(int wer, Wohnung w, int kredit)
     {
         var g = _geld[wer];
         int preis = Preis(wer, w);
         if (w == Wohnung.Camping || g.Eigen > 0 || w < R.Mindestens(K.Beziehungen.Kinder(wer)) || kredit < 0 || kredit > preis * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()) return false;
         // Was man gerade erst kauft, zählt noch nicht als Besitz, die Rate muss also in den Lohn-Teil passen
-        if (kredit > 0 && (g.RatenSeit is not null || kredit > LohnTeil(wer, g, 25))) return false;
+        if (kredit > 0 && (g.RatenSeit is not null || kredit > LohnTeil(wer, g, KaufJahre))) return false;
         int umzug = R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year));
         if (Konto(wer) < preis - kredit + umzug) return false;
-        if (kredit > 0) { g.Kredite.Add(new Kredit { Betrag = kredit, Jahre = 25, Rate = R.Rate(kredit, 25), Seit = K.Heute, Wohnung = true }); Merke(K.Heute.AddYears(25), "geld/kredit", wer); Buche(wer, kredit, nameof(Einnahme.Kredit)); }
+        if (kredit > 0) { g.Kredite.Add(new Kredit { Betrag = kredit, Jahre = KaufJahre, Rate = R.Rate(kredit, KaufJahre), Seit = K.Heute, Wohnung = true }); Merke(K.Heute.AddYears(KaufJahre), "geld/kredit", wer); Buche(wer, kredit, nameof(Einnahme.Kredit)); }
         Buche(wer, -preis - umzug, nameof(Zahlgrund.Wohnen));
         SetzeWohnung(wer, g, w, preis, false);
         return true;

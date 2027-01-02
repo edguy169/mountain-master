@@ -165,7 +165,10 @@ public static class ZuhauseTests
         foreach (int wahl in new[] { 0, 1 }) { var (k, ich, sie, _) = Zweisam(); k.Verteiler.Schritt(() => k.Geld.SetzeLebensart(ich, Lebensart.Sparsam)); k.Bis("nie", 32); k.Sag("beziehungen/mehr_verdient", wahl, sie, 0, "besser_leben,alles_sparen|"); k.Bis("nie", 32); Ist.Gleich(wahl == 0 ? Lebensart.Normal : Lebensart.Sparsam, k.Geld.Haushalt(ich).Lebensart, "wie sie jetzt leben"); }
         for (int wahl = 0; wahl < 3; wahl++)
         {
-            var (k, ich, sie, _) = Zweisam(); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "ENGINEER", 60000); k.Setze(sie, ich, 70, 75); k.Sag("beziehungen/kaufen", wahl, sie, 0, "kaufen_ja,kaufen_warten,erst_der_berg|"); Ist.Gleich(wahl == 0, k.Geld.Haushalt(ich).Eigen, "gekauft"); Ist.Gleich(wahl == 2, Mag(k, sie, ich) < 75, "erst der Berg ärgert sie sofort");
+            var (k, ich, sie, _) = Zweisam(); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "ENGINEER", 60000); k.Setze(sie, ich, 70, 75); k.Sag("beziehungen/kaufen", wahl, sie, 0, "kaufen_ja,kaufen_warten,erst_der_berg|"); Ist.Wahr(!k.Geld.Haushalt(ich).Eigen, "vor der Frage nach dem Kredit ist nichts unterschrieben");
+            // Seit WM-LÜCKEN F15 folgt auf das Ja die Frage, wie viel sie leihen
+            if (wahl == 0) { var q = k.Fragen.Offen.Last(f => f.Art == "beziehungen/kredit"); k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, q.Vorschlag)); }
+            Ist.Gleich(wahl == 0, k.Geld.Haushalt(ich).Eigen, "gekauft"); Ist.Gleich(wahl == 2, Mag(k, sie, ich) < 75, "erst der Berg ärgert sie sofort");
         }
     }
 }

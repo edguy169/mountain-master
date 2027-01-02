@@ -92,7 +92,7 @@ public sealed partial class Geldthema
     // ---- Kaufen mit Kredit ------------------------------------------------------------------------------------------------------------
 
     /// <summary>So viel leiht die Bank für diese Wohnung: höchstens 80 % und was der Lohn trägt. Bei Paaren zählt, was beide verdienen.</summary>
-    private int BesterKredit(int wer, Geldstand g, Wohnung w) => g.RatenSeit is not null ? 0 : Math.Min((int)(Preis(wer, w) * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()), LohnTeil(wer, g, 25));
+    private int BesterKredit(int wer, Geldstand g, Wohnung w) => g.RatenSeit is not null ? 0 : Math.Min((int)(Preis(wer, w) * R.D.GetProperty("kredit").GetProperty("kauf_hoechstens").GetDouble()), LohnTeil(wer, g, KaufJahre));
 
     public int Kaufpreis(int wer, Wohnung w) => Preis(wer, w);
     public int Kaufkredit(int wer, Wohnung w) => BesterKredit(wer, _geld[wer], w);
