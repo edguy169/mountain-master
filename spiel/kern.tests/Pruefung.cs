@@ -57,11 +57,11 @@ public static class Ist
 /// <summary>Läuft alle Prüfungen (Methoden mit [Pruefung]) und schreibt die Zeit jeder einzelnen mit. Rot ist alles über der Grenze.</summary>
 public static class PruefungLauf
 {
-    public static (int Gruen, int Rot, Tempo Tempo) Alle(Func<string, bool>? filter = null, TextWriter? aus = null)
+    public static (int Gruen, int Rot, int Aus, Tempo Tempo) Alle(Func<string, bool>? filter = null, TextWriter? aus = null)
     {
         aus ??= Console.Out;
         var tempo = new Tempo();
-        int gruen = 0, rot = 0;
+        int gruen = 0, rot = 0, faelltAus = 0;
         var methoden = Assembly.GetExecutingAssembly().GetTypes()
             .SelectMany(t => t.GetMethods(BindingFlags.Public | BindingFlags.Static).Select(m => (t, m, a: m.GetCustomAttribute<PruefungAttribute>())))
             .Where(x => x.a is not null)
@@ -74,8 +74,9 @@ public static class PruefungLauf
             var uhr = Stopwatch.StartNew();
             string? fehler = null;
             try { m.Invoke(null, null); }
-            catch (TargetInvocationException e) when (e.InnerException is PruefungFaelltAus) { aus.WriteLine($"fällt aus {name}: {e.InnerException.Message}"); continue; }
-            catch (TargetInvocationException e) { fehler = e.InnerException is PruefungFehlt ? e.InnerException.Message : $"{e.InnerException?.GetType().Name}: {e.InnerException?.Message}\n{string.Join('\n', (e.InnerException?.StackTrace ?? "").Split('\n').Take(4))}"; }
+            catch (TargetInvocationException e) when (e.InnerException is PruefungFaelltAus) { aus.WriteLine($"fällt aus {name}: {e.InnerException.Message}"); faelltAus++; continue; }
+            catch (TargetInvocationException a) { Exception e = a; while (e is TargetInvocationException && e.InnerException?.InnerException is not null && e.InnerException is TargetInvocationException) e = e.InnerException;   // Prüfungen rufen oft über Spiegelung
+                fehler = e.InnerException is PruefungFehlt ? e.InnerException.Message : $"{e.InnerException?.GetType().Name}: {e.InnerException?.Message}\n{string.Join('\n', (e.InnerException?.StackTrace ?? "").Split('\n').Take(4))}"; }
             uhr.Stop();
             var z = new Zeitmessung(name, attr!.Grenze, uhr.Elapsed.TotalSeconds);
             tempo.Eintragen(name, attr.Grenze, z.Sekunden);
@@ -84,6 +85,6 @@ public static class PruefungLauf
             aus.WriteLine($"{(ok ? "ok   " : "ROT  ")} {name,-56} {z.Sekunden,8:0.000} s{(z.Rot ? $"  (über der Grenze {z.GrenzeSekunden:0.###} s)" : "")}");
             if (fehler is not null) aus.WriteLine("       " + fehler);
         }
-        return (gruen, rot, tempo);
+        return (gruen, rot, faelltAus, tempo);
     }
 }

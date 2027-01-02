@@ -292,6 +292,8 @@ public sealed class Erzaehler
         if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - feld;
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
+    /// <summary>Der Name als Überschrift oder in einer Zeile für sich. Dort steht lieber ihr eigener Name in der Sprache der Erstbegeher als „the route“.</summary>
+    public string Linientitel(string linie) => _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, _k.Texte.Sprache == Texte.Grundsprache) ?? _namen.Route(_k.Gelaende.Ordner, r, _k.Texte.Sprache == Texte.Grundsprache) : Linienname(linie);
     public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Werte.Tourort?.Linie is { Eigene: true } l && (l.Umgeht.Length > 0 ? l.Umgeht : l.GleichWie) is { Length: > 0 } wie && _k.Gelaende.Route(wie) is { } fast ? _namen.RouteImSatz(_k.Gelaende.Ordner, fast, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Werte.Uebungstour ? _k.Texte.HoleIn(en, "szene.uebungsweg", ("ziel", _k.Werte.Uebungsziel)) : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
 
     /// <summary>Gerechnet wird in Minuten, gezeigt werden volle Stunden (P38).</summary>

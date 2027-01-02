@@ -448,5 +448,9 @@
  "karriere_beziehungen.antwort_treffen_selbst": "I'll plan it myself",
  "karriere_beziehungen.frage_verabredung": "What do you want to do with {wer} on {tag}?",
  "karriere_beziehungen.treffen_ausgefallen": "You were away, so the day with {wer} fell through.",
- "karriere_beziehungen.mentor_tot": "{wer} is dead. You have lost your mentor."
+ "karriere_beziehungen.mentor_tot": "{wer} is dead. You have lost your mentor.",
+ "karriere_beziehungen.frage_tour_zu_zweit": "You and {wer} think of {ziel!the}. You would leave on {am} and be away {tage} {tage?day|days}.",
+ "karriere_beziehungen.frage_tour_zu_zweit_lohn": "You and {wer} think of {ziel!the}. You would leave on {am} and be away {tage} {tage?day|days}. You would lose {m} M in pay.",
+ "karriere_beziehungen.antwort_abgemacht": "It's a deal",
+ "karriere_beziehungen.antwort_doch_nicht_los": "Rather not"
 }

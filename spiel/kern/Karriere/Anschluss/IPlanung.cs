@@ -9,6 +9,9 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 /// <param name="Route">Kennung der Route, wenn es um eine bestimmte geht, etwa die Eiger-Nordwand (FIX-9). Dann ist nur sie am Berg ein großes Projekt oder der Lebenstraum. Leer heißt jede Route auf diesen Berg.</param>
 public sealed record Vorsatz(int Nr, string Berg, string Route = "");
 
+/// <param name="Gruppe">Nummer der Gruppe in daten/ziele.json, ab 1.</param>
+public sealed record Zielwahl(int Gruppe, Vorsatz Ziel, bool Geht);
+
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
 public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau, Aufgehoert, Babypause }
 /// <summary>Warum jemand mitkommt (P298). Zählt mehreres, steht hier, wofür er am meisten in Kauf nimmt.</summary>
@@ -87,6 +90,14 @@ public interface IPlanung
     /// <summary>
     /// Würde er bei dieser Fahrt mitkommen, wenn <paramref name="fragt"/> ihn fragt (P233)? Eine reine Frage: Wer ihn wirklich fragt, ruft <see cref="Frage"/>.
     /// </summary>
+    /// <summary>Bis zu diesem Tag kann man für eine solche Fahrt noch jemanden fragen (P84).</summary>
+    DateOnly FragenBis(string ziel, DateOnly von, DateOnly bis) => von;
+    /// <summary>Er ist gefragt und antwortet an diesem Tag, null wenn er schon geantwortet hat.</summary>
+    DateOnly? AntwortAm(int fahrtNr, int wer) => null;
+    /// <summary>Kann einer von ihnen die schwerste Stelle dieser Route vorsteigen? Ohne bekannte Route ja.</summary>
+    bool KannVor(IEnumerable<int> leute, string ziel, string route) => true;
+    /// <summary>Alle Ziele, die ein Lebenstraum sein können, nach Gruppen (P216), und ob er gerade davon träumen kann.</summary>
+    IReadOnlyList<Zielwahl> AlleTraeume(int wer) => Array.Empty<Zielwahl>();
     Zusage KaemeMit(int wer, int fragt, string ziel, DateOnly von, DateOnly bis);
 
     /// <summary>Wie weit er mit seinem Traum und seinen anderen Zielen ist, der Traum zuerst.</summary>

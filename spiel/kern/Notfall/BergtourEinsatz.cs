@@ -189,7 +189,7 @@ public sealed partial class Bergtour
     /// </summary>
     public bool BrichEinsatzAb()
     {
-        if (Einsatz is not { Abbrechen: true } || Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler && l.Lebt)) is not { } g) return false; Frage = null; _offen = null; Notfrage = null; _notOffen = null; var ich = g.Lebende.First(l => l.Spieler);
+        if (Einsatz is not { Abbrechen: true } || Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler && l.Lebt)) is not { } g) return false; VergissFrage(); Notfrage = null; _notOffen = null; var ich = g.Lebende.First(l => l.Spieler);
         if (g.Hilfsgang is { } h)
         {
             if (h.Sucht && h.Von < 0) { Melde(g, "berg.einsatz_abgebrochen", new[] { ich.Nummer, h.Wem }); g.Hilfsgang = null; if (!g.Abwaerts) KehreUm(g, "gerufen"); g.NeuEntscheiden = true; return true; }

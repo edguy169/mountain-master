@@ -49,7 +49,7 @@ public sealed partial class Zeitthema
         if (hin) s.Add(Satz("karriere_reise.gegend_" + Gegend(Strasse(f.Ziel, f.Abreise.Year)) + "_", "gegend")); else s.Add(Satz("karriere_reise.heimwaerts_", "heimwaerts"));
         if (_wartet.TryGetValue(f.Nr, out int n) && hin) s.Add(TextRef.Von("karriere_reise.kein_flugwetter", ("tage", n))); if (Verspaetet(f, hin)) s.Add(Satz("karriere_reise.verspaetet_", hin ? "spaet" : "spaet_heim")); return s;
     }
-    private string Gegend(Reisepunkt p) => Z.Reisen.Europa(p) ? "europa" : Z.Reisen.Landmasse(p) switch { "Eurasien" => "asien", "Nordamerika" => "nordamerika", "Südamerika" => "suedamerika", "Afrika" or "Nordafrika" => "afrika", "Arktis" or "Antarktis" or "Ellesmere" or "Baffin" or "Grönland" or "Island" or "Lofoten" => "eis", _ => "insel" };
+    private string Gegend(Reisepunkt p) => Z.Reisen.Europa(p) ? "europa" : Z.Reisen.Landmasse(p) switch { "Eurasien" => "asien", "Nordamerika" or "Alaska" => "nordamerika", "Südamerika" => "suedamerika", "Afrika" or "Nordafrika" => "afrika", "Arktis" or "Antarktis" or "Ellesmere" or "Baffin" or "Grönland" or "Island" or "Lofoten" => "eis", _ => "insel" };
 
     private void SchreibeUnterwegs(JsonObject teil) { if (_wartet.Count > 0) teil["wartet"] = new JsonArray(_wartet.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value)).ToArray()); }
     private void LiesUnterwegs(JsonObject teil) { _wartet.Clear(); foreach (var n in teil["wartet"]?.AsArray() ?? new JsonArray()) _wartet[n![0]!.GetValue<int>()] = n[1]!.GetValue<int>(); }

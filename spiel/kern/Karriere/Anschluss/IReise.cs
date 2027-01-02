@@ -3,8 +3,9 @@ namespace MountainMaster.Kern.Karriere;
 /// <summary>Womit der Spieler fährt (P73, WM-BEHEBEN D). Leer heißt: wie vorgeschlagen.</summary>
 /// <param name="Hin">Die Kennung einer <see cref="Reisezeile"/>, ebenso <paramref name="Zurueck"/>.</param>
 /// <param name="Bergflug">Zum Berg fliegen oder zu Fuß gehen, null wie vorgeschlagen.</param>
+/// <param name="Material">Das Gepäck der Expedition zum Berg fliegen lassen (P158), null wie vorgeschlagen.</param>
 /// <param name="Bleibt">Er fährt danach nicht heim, sondern bleibt erst einmal dort (P226). Nur wer leitet.</param>
-public sealed record Reisewahl(string Hin = "", string Zurueck = "", bool? Bergflug = null, bool Bleibt = false)
+public sealed record Reisewahl(string Hin = "", string Zurueck = "", bool? Bergflug = null, bool Bleibt = false, bool? Material = null)
 {
     /// <summary>Im eigenen Auto andere mitnehmen, und vor der Nummer dessen, bei dem man mitfährt.</summary>
     public const string Mitnehmen = "mitnehmen", Mitfahren = "mit_";
@@ -28,6 +29,11 @@ public sealed record Reisezeile(string Id, Reiseart Art, int Preis, double Dauer
 /// <summary>Zu Fuß oder mit dem Flugzeug bis zum Berg (P73, P74).</summary>
 /// <param name="Preis">M für ihn, hin und zurück, 0 zu Fuß.</param>
 public sealed record Bergwegzeile(bool Fliegt, string Nach, bool Hubschrauber, int Preis, double Gehtage, int Ruhetage, double FreiKg, bool An, bool Vorschlag, Reisegrund Grund = Reisegrund.Geht);
+
+/// <summary>Das Gepäck der Expedition zum Berg fliegen lassen statt es tragen zu lassen (P158).</summary>
+/// <param name="Preis">Was alle Flüge zusammen kosten. <paramref name="Spart"/> ist, was die Träger dafür weniger kosten.</param>
+/// <param name="Rest">Dieser Teil des Wegs bleibt für die Träger.</param>
+public sealed record Materialflug(int Fluege, int Preis, int Spart, double Rest, bool An, bool Vorschlag);
 
 /// <summary>Alles, was es bei einer Reise zu wählen gibt, und was dabei herauskommt.</summary>
 /// <param name="Hin">Leer, wenn er schon unterwegs ist.</param>

@@ -78,7 +78,7 @@ public sealed partial class Bergtour
     /// <summary>Der Spieler nimmt ihm die halbe Last ab. War gerade eine Frage offen, wird sie neu gestellt, denn Zeit und Kraft haben sich geändert.</summary>
     public bool NimmLastAb()
     {
-        if (BrauchtHilfeMitLast is not { } m) return false; var (g, ich) = Spieler()!.Value; Uebernimmt(g, ich, m); if (Frage is { } f && f.Gruppe == g) { Frage = null; _offen = null; g.NeuEntscheiden = true; g.Anlass = f.Lage; g.GefragtAn = -1; } Speichert?.Invoke(); return true;
+        if (BrauchtHilfeMitLast is not { } m) return false; var (g, ich) = Spieler()!.Value; Uebernimmt(g, ich, m); FrageZurueck(g); Speichert?.Invoke(); return true;
     }
 
     // ---- Ohne Brille in der Sonne (P65) -------------------------------------------------------------------------------------------------------------------

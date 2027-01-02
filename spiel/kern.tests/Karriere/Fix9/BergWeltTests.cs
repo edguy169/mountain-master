@@ -65,11 +65,12 @@ public static class BergWeltTests
         var los = new Dictionary<string, (int Oben, int Hoch)>();
         foreach (string wie in new[] { "normal", "ziel", "andere Route", "traum" })
         {
-            Vorsaetze? v = null; Probe9.Ohr? o = null; var k = Weltprobe.Neu(500, 15, Themenwahl.Nur("zeit", "fern").Statt("planung", () => v = new Vorsaetze()).Und(() => o = new Probe9.Ohr()), false); k.BisZu(new DateOnly(1966, 6, 28)); var l = Probe9.Freie(k, 160); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 7;
+            Vorsaetze? v = null; Probe9.Ohr? o = null; var k = Weltprobe.Neu(1500, 15, Themenwahl.Nur("zeit", "fern").Statt("planung", () => v = new Vorsaetze()).Und(() => o = new Probe9.Ohr()), false); k.BisZu(new DateOnly(1966, 6, 28)); var l = Probe9.Freie(k, 640); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 7;
             for (int i = 0; i + 1 < l.Length; i += 2) { if (wie == "ziel") v!.Ziel[l[i + 1]] = new Vorsatz(14, Probe9.Eiger, Heckmair); if (wie == "andere Route") v!.Ziel[l[i]] = new Vorsatz(14, Probe9.Eiger, "MM_NEU_EIGER_ABSTIEG"); if (wie == "traum") v!.Traum[l[i]] = new Vorsatz(14, Probe9.Eiger, Heckmair); }
             for (int i = 0; i + 1 < l.Length; i += 2) k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, Probe9.Eiger, Heckmair, l[i], new[] { l[i], l[i + 1] }, k.Heute.AddDays(1), 21)); k.Weiter(60); los[wie] = (o!.Von<Gipfel>().Count(), o.Von<FerneTourVorbei>().Count(x => x.Hoechster > 3000)); Console.WriteLine($"       {wie}: {los[wie].Hoch} von {l.Length / 2} Teams kommen über 3.000 m, {los[wie].Oben} hinauf");
         }
-        Ist.Wahr(los["ziel"].Hoch > los["normal"].Hoch && los["ziel"].Oben >= los["normal"].Oben, "als Ziel kommen sie weiter");          // ganz hinauf kommen nur zwei oder drei von 80, das allein ist Zufall Ist.Gleich(los["normal"], los["andere Route"], "ein Ziel an einer anderen Route zählt nicht"); Ist.Wahr(los["traum"].Hoch >= los["normal"].Hoch, "als Traum erst recht");
+        // Mit 80 Teams war es Zufall, deshalb 320 (STABIL). Die zwei Prüfungen dahinter standen bisher hinter einem Kommentar und liefen nie
+        Ist.Wahr(los["ziel"].Oben > los["normal"].Oben * 1.2 && los["ziel"].Hoch > los["normal"].Hoch, "als Ziel kommen sie weiter"); Ist.Gleich(los["normal"], los["andere Route"], "ein Ziel an einer anderen Route zählt nicht"); Ist.Wahr(los["traum"].Hoch >= los["normal"].Hoch, "als Traum erst recht");
         Vorsaetze? p = null; var n = Weltprobe.Neu(20, 1, Themenwahl.Nur("zeit", "fern").Statt("planung", () => p = new Vorsaetze()), false); var zwei = n.Bestand.Lebende.Take(2).Select(m => m.Nummer).ToArray(); p!.Traum[zwei[0]] = new Vorsatz(1, Probe9.Eiger); Ist.Folge(new[] { Zielgewicht.Traum, Zielgewicht.Gross }, Zielwert.Fuer(n, zwei, Probe9.Eiger, Heckmair), "ohne Route zählt jede am Berg, und der andere geht mit auf ein großes Projekt");
     }
 

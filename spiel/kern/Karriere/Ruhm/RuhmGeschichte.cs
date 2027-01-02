@@ -62,7 +62,9 @@ public sealed partial class Ruhmthema
 
     private readonly SortedDictionary<string, string> _routennamen = new(StringComparer.Ordinal);
     /// <summary>Wie eine Route in dieser Welt heißt. Ab 1963 so, wie sie der genannt hat, der sie als Erster kletterte.</summary>
-    public string Routenname(string ziel, string route) => _routennamen.TryGetValue(ziel + "|" + route, out var n) ? n : R.Altrouten(ziel).FirstOrDefault(r => r.Id == route)?.Name is { } alt ? K.Kern.Bergnamen.Menschen(alt) : K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { } f ? f.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Menschen(f.Name) : f.Name : "";
+    private string Weltname(string ziel, string route) => route.Length > 0 && K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { Name.Length: > 0 } f && f.Jahr >= Startregeln.ErstesJahr ? f.Name : "";
+    /// <summary>Überall derselbe Name (WM-FUNDE 3, S F19 und O F21): zuerst der Name, den sie in dieser Welt bekam, dann der aus dem Tourenbuch, so wie am Berg.</summary>
+    public string Routenname(string ziel, string route) => _routennamen.TryGetValue(ziel + "|" + route, out var n) ? n : Weltname(ziel, route) is { Length: > 0 } hier ? hier : R.Altrouten(ziel).FirstOrDefault(r => r.Id == route)?.Name is { } alt ? K.Kern.Werte?.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch ? buch : K.Kern.Bergnamen.Menschen(alt) : K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { } f ? f.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Menschen(f.Name) : f.Name : "";
     public bool DarfBenennen(string ziel, string route) => K.SpielerLebt && (_chronikAm.GetValueOrDefault(ziel) ?? Keine).Any(i => _chronik[i] is { Art: Chronikart.NeueRoute } e && e.Route == route && e.Wer.Contains(K.Spieler));
     public bool NenneRoute(string ziel, string route, string name)
     {

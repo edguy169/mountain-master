@@ -42,8 +42,8 @@ public sealed class WeltSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         yield return new Block("karte", "", "oben", true, Array.Empty<Blattzeile>()) { Suche = _suche, Suchwort = T("karriere_welt.suche"), Wahl = new[] { new Wahlreihe("", new[] { "alle", "ziele", "zeit", "freunde" }.Select(n => Zeigt("nur_" + n, T("karriere_welt.nur_" + n), () => _nur = n, _nur == n)).ToArray()) } };
-        if (_suche.Length >= 2) { var l = Gefunden(); yield return new Block("gegend", T("karriere_welt.gefunden"), "links", false, l.Length > 0 ? l.Select(b => new Blattzeile(Bergname(b.Id), F.Meter(b.Hoehe)) { Unten = b.Gebietsname, Klick = ZumBerg("berg_" + b.Id, b.Id) }).ToArray() : new[] { new Blattzeile(T("karriere_welt.nichts"), "") }); } else yield return Gegend();
-        var unterwegs = Unterwegs(); yield return new Block("leute", T("karriere_welt.wer_ist_wo"), "mitte", false, unterwegs.Length > 0 ? unterwegs.Take(12).Select(f => { int nr = f.Leute.FirstOrDefault(w => K.Beziehungen.Kennt(Ich, w), f.Leiter); return new Blattzeile(NameVon(nr), T("karriere_welt.bis", ("tag", F.TagMonat(f.Rueckkehr)))) { Gesicht = nr, Unten = T(f.Leute.Count > 1 ? "karriere_welt.mit" : "karriere_welt.allein", ("berg", Bergname(f.Ziel)), ("zahl", f.Leute.Count - 1)), Klick = ZumBerg("fahrt" + f.Nr, f.Ziel) }; }).ToArray() : new[] { new Blattzeile(T("karriere_welt.niemand"), "") });
+        if (_suche.Length >= 2) { var l = Gefunden(); yield return new Block("gegend", T("karriere_welt.gefunden"), "links", false, l.Length > 0 ? l.Select(b => new Blattzeile(Bergname(b.Id), Hoehe(b.Hoehe)) { Unten = b.Gebietsname, Klick = ZumBerg("berg_" + b.Id, b.Id) }).ToArray() : new[] { new Blattzeile(T("karriere_welt.nichts"), "") }); } else yield return Gegend();
+        var unterwegs = Unterwegs(); yield return new Block("leute", T("karriere_welt.wer_ist_wo"), "mitte", false, unterwegs.Length > 0 ? unterwegs.Take(12).Select(f => { int nr = f.Leute.FirstOrDefault(w => K.Beziehungen.Kennt(Ich, w), f.Leiter); return new Blattzeile(NameVon(nr), f.Rueckkehr < K.Heute ? T("karriere_welt.noch_unterwegs") : T("karriere_welt.bis", ("tag", F.TagMonat(f.Rueckkehr)))) { Gesicht = nr, Unten = T(f.Leute.Count > 1 ? "karriere_welt.mit" : "karriere_welt.allein", ("berg", Bergname(f.Ziel)), ("zahl", f.Leute.Count - 1)), Klick = ZumBerg("fahrt" + f.Nr, f.Ziel) }; }).ToArray() : new[] { new Blattzeile(T("karriere_welt.niemand"), "") });
         yield return new Block("zeitung", "", "rechts", true, Array.Empty<Blattzeile>(), Zu("zur_zeitung", T("karriere_welt.ganze_seite"), Karriereseitennamen.Zeitung));
     }
 
@@ -51,7 +51,7 @@ public sealed class WeltSeite : Lebensseite
     {
         var g = Jetzt; var nadel = Nadeln.First(n => n.Contains(g)); var gut = K.Zeit.GuteMonate(g.Berge[0].Id); var ziele = K.SpielerLebt ? K.Planung.Ziele(Ich).Select(v => v.Berg).Append(K.Planung.Lebenstraum(Ich)?.Berg ?? "").ToHashSet() : new(); var z = new List<Blattzeile>();
         if (nadel.Length > 1) z.Add(new(T("karriere_welt.hier"), g.Name) { Id = "gebiet", Pfeile = r => _gebiet = nadel[Schritt(Array.IndexOf(nadel, g), r, nadel.Length)].Nr, Liste = nadel.Select(n => n.Name).ToArray(), Stelle = Array.IndexOf(nadel, g) });
-        foreach (var b in g.Berge) z.Add(new Blattzeile(Bergname(b.Id), b.Routen == 0 ? "" : T(b.Routen == 1 ? "karriere_welt.eine_route" : "karriere_welt.routen", ("zahl", b.Routen)), "leer") { Unten = ziele.Contains(b.Id) ? T("karriere_welt.dein_ziel", ("hoehe", F.Meter(b.Hoehe))) : F.Meter(b.Hoehe), Klick = ZumBerg("berg_" + b.Id, b.Id) });
+        foreach (var b in g.Berge) z.Add(new Blattzeile(Bergname(b.Id), b.Routen == 0 ? "" : T(b.Routen == 1 ? "karriere_welt.eine_route" : "karriere_welt.routen", ("zahl", b.Routen)), "leer") { Unten = ziele.Contains(b.Id) ? b.Hoehe > 0 ? T("karriere_welt.dein_ziel", ("hoehe", F.Meter(b.Hoehe))) : T("karriere_welt.nur_ziel") : Hoehe(b.Hoehe), Klick = ZumBerg("berg_" + b.Id, b.Id) });
         return new Block("gegend", g.Name, "links", false, z) { Neben = gut.Count is 0 or 12 ? "" : T("karriere_welt.gut_in", ("monate", Monate(gut))) };
     }
     /// <summary>Mai bis September, über den Jahreswechsel hinweg, sonst einzeln.</summary>
@@ -68,9 +68,9 @@ public sealed class WeltSeite : Lebensseite
         {
             var p = Kartenpunkt(n[0].Breite, n[0].Laenge, n[0].Name); p["nr"] = n[0].Nr; p["zahl"] = n.Sum(g => g.Berge.Length); p["gute_zeit"] = n.Any(Gut); p["leute"] = n.Any(g => dort.Contains(g.Nr)); p["an"] = n.Contains(jetzt); return p;
         }));
-        o["gegend"] = new JsonObject { ["nr"] = jetzt.Nr, ["name"] = jetzt.Name, ["berge"] = Liste(jetzt.Berge.Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["hoehe"] = F.Meter(b.Hoehe), ["routen"] = b.Routen, ["geschafft"] = K.Ruhm.SchonGeschafft(b.Id) })) };
+        o["gegend"] = new JsonObject { ["nr"] = jetzt.Nr, ["name"] = jetzt.Name, ["berge"] = Liste(jetzt.Berge.Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["hoehe"] = Hoehe(b.Hoehe), ["routen"] = b.Routen, ["geschafft"] = K.Ruhm.SchonGeschafft(b.Id) })) };
         o["gefunden"] = Liste(Gefunden().Select(b => new JsonObject { ["id"] = b.Id, ["name"] = b.Name, ["gegend"] = b.Gebiet })); o["legende"] = Texte(new[] { T("karriere_welt.zeit_gut"), T("karriere_welt.zeit_schlecht"), T("karriere_welt.jemand") });
-        o["zeitung"] = K.Ruhm.Zeitung.LastOrDefault() is not { } a ? new JsonObject() : new JsonObject { ["name"] = T("karriere_zeitung.name"), ["monat"] = F.MonatJahr(a.Monat, a.Jahr), ["saetze"] = Texte(a.Meldungen.Take(3).Select(m => Satz(m.Text))) };
+        o["zeitung"] = K.Ruhm.Zeitung.LastOrDefault() is not { } a ? new JsonObject { ["name"] = T("karriere_zeitung.name"), ["monat"] = "", ["saetze"] = Texte(new[] { T("karriere_zeitung.noch_keine") }) } : new JsonObject { ["name"] = T("karriere_zeitung.name"), ["monat"] = F.MonatJahr(a.Monat, a.Jahr), ["saetze"] = Texte(a.Meldungen.Take(3).Select(m => Satz(m.Text))) };
     }
 }
 

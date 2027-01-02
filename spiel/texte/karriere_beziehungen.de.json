@@ -448,5 +448,9 @@
  "karriere_beziehungen.antwort_treffen_selbst": "Ich plane das selbst ein",
  "karriere_beziehungen.frage_verabredung": "Was willst du am {tag} mit {wer} unternehmen?",
  "karriere_beziehungen.treffen_ausgefallen": "Du warst unterwegs, der Tag mit {wer} ist ausgefallen.",
- "karriere_beziehungen.mentor_tot": "{wer} ist tot. Du hast deinen Mentor verloren."
+ "karriere_beziehungen.mentor_tot": "{wer} ist tot. Du hast deinen Mentor verloren.",
+ "karriere_beziehungen.frage_tour_zu_zweit": "Du und {wer}, ihr denkt an {ziel!den}. Am {am} ginge es los, du wärst {tage} {tage?Tag|Tage} weg.",
+ "karriere_beziehungen.frage_tour_zu_zweit_lohn": "Du und {wer}, ihr denkt an {ziel!den}. Am {am} ginge es los, du wärst {tage} {tage?Tag|Tage} weg. Dir fehlen dann {m} M Lohn.",
+ "karriere_beziehungen.antwort_abgemacht": "Abgemacht",
+ "karriere_beziehungen.antwort_doch_nicht_los": "Lieber nicht"
 }

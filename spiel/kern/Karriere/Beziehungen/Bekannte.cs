@@ -12,6 +12,7 @@ public sealed partial class Beziehungsthema
     {
         BeiWahl("schuld", (f, w, _) => { if (w == "widerspricht") Wehrt(f.Von, 1); else if (w == "macht_oeffentlich") Wehrt(f.Von, 2); });
         BeiWahl("wiedergetroffen", (f, w, _) => { if (w == "zusammen_los") GehtMitIhmLos(f.Von); });
+        BeiWahl("tour_zu_zweit", (f, w, extra) => { var a = extra.Split('\t'); if (w == "abgemacht" && a.Length == 4 && K.SpielerLebt && Lebt(f.Von)) MachtAus(f.Von, a[0], a[1], DateOnly.FromDayNumber(int.Parse(a[2], System.Globalization.CultureInfo.InvariantCulture)), int.Parse(a[3], System.Globalization.CultureInfo.InvariantCulture)); });
         BeiWahl("freund_getrennt", (f, w, _) => { if (!Lebt(f.Von) || w == "nichts_tun") return; K.Leute.Erholt(f.Von, 1); if (w == "anrufen") { Redet(f.Von); Schreibe(f.Von, TextRef.Von("karriere_beziehungen.angerufen", ("wer", Name(f.Von)))); } else if (w == "mit_ihm_los") { Redet(f.Von); GehtMitIhmLos(f.Von); } });
         BeiWahl("paar_getrennt", (f, w, _) => { if (w != "raushalten") HaeltZu(w == "zu_ihm" ? f.Von : (int)f.Zahl, w == "zu_ihm" ? (int)f.Zahl : f.Von); });
         BeiWahl("traum_weg", (f, w, _) => RaetZumTraum(f.Von, w, (int)f.Zahl));
@@ -42,8 +43,18 @@ public sealed partial class Beziehungsthema
     }
     private void GehtMitIhmLos(int wer)
     {
-        if (!K.SpielerLebt || !Lebt(wer)) return; int ich = K.Spieler; if (K.Leute.KannKlettern(ich) && K.Leute.KannKlettern(wer) && TourZuZweit(ich, wer, Math.Min(K.Leute.Koennen(ich, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Fels)), false) is { } f) { Schreibe(wer, TextRef.Von("karriere_beziehungen.tour_ausgemacht", ("wer", Name(wer)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("am", Datum(f.Abreise.DayNumber)))); return; }
+        if (!K.SpielerLebt || !Lebt(wer)) return; int ich = K.Spieler; if (K.Leute.KannKlettern(ich) && K.Leute.KannKlettern(wer) && SucheTour(ich, wer, Math.Min(K.Leute.Koennen(ich, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Fels)), false) is { } t)
+        {
+            // Erst sagt man, was man vorhat, ausgemacht ist es mit dem Ja (WM-FUNDE 3, S F5)
+            var r = K.Zeit.Reise(ich, t.Ziel, t.Ab); int tage = r.TageHin + t.Tage + r.TageZurueck; var u = K.Geld.Urlaub(ich, t.Ab, t.Ab.AddDays(tage - 1)); bool will = K.Planung.KaemeMit(ich, wer, t.Ziel, t.Ab, t.Ab.AddDays(tage)).Grund != Neingrund.MachtErNie && u.Geht && !u.Kuendigung;
+            FrageMit("tour_zu_zweit", TextRef.Von(u.VerlorenerLohn > 0 ? "karriere_beziehungen.frage_tour_zu_zweit_lohn" : "karriere_beziehungen.frage_tour_zu_zweit", ("wer", Name(wer)), ("ziel", K.Regeln.Berge[t.Ziel].Name), ("am", Datum(t.Ab.DayNumber)), ("tage", tage), ("m", u.VerlorenerLohn)), new[] { "abgemacht", "doch_nicht_los" }, will ? "abgemacht" : "doch_nicht_los", "doch_nicht_los", 3, wer, 0, string.Join('\t', t.Ziel, t.Route, t.Ab.DayNumber, t.Tage), Anhaltegrund.Einladung); return;
+        }
         Schreibe(wer, TextRef.Von("karriere_beziehungen.kein_termin", ("wer", Name(wer))));
+    }
+
+    private void MachtAus(int wer, string ziel, string route, DateOnly ab, int tage)
+    {
+        int ich = K.Spieler; Schreibe(wer, K.Leute.KannKlettern(ich) && K.Leute.KannKlettern(wer) && ab > K.Heute && MachAus(ich, wer, ziel, route, ab, tage) is { } f ? TextRef.Von("karriere_beziehungen.tour_ausgemacht", ("wer", Name(wer)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("am", Datum(f.Abreise.DayNumber))) : TextRef.Von("karriere_beziehungen.kein_termin", ("wer", Name(wer))));
     }
 
     // ---- Trennungen bei Freunden (P196) --------------------------------------------------------------------------------------------------------------------------------------

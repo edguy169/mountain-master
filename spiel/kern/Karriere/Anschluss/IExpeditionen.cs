@@ -206,6 +206,8 @@ public interface IExpeditionen
     /// <summary>Gibt es dort gutes Material, Medizin und Sauerstoff zu kaufen? Essen gibt es überall.</summary>
     bool MaterialVorOrt(string ziel) => false;
     /// <summary>Wie die Gruppe dieser Expedition zum Basislager geht, null ohne Anmarsch.</summary>
+    /// <summary>Das Gepäck fliegen oder tragen lassen (P158). null, wo das nicht geht.</summary>
+    Materialflug? Materialflug(int fahrtNr) => null;
     Anmarschplan? Anmarsch(int fahrtNr) => null;
     /// <summary>Der Leiter plant Ruhetage oder Tragtiere anders. Mit mehr Ruhetagen sind alle länger weg. Gibt nein, wenn jemand so lange nicht kann.</summary>
     bool SetzeAnmarsch(int fahrtNr, int? ruhetage = null, int? tiere = null) => false;

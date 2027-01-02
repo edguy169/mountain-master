@@ -211,10 +211,10 @@ public static class FixTests
     }
 
     /// <summary>Ein Lawinenhang mit viel frischem Schnee an einem Wintertag am Eiger.</summary>
-    private static (uint Hang, int Feld, DateOnly Tag) VollerHang(Unterwegs u, double cm = 40)
+    private static (uint Hang, int Feld, DateOnly Tag) VollerHang(Unterwegs u, double cm = 40, Func<uint, bool>? passt = null)
     {
         var g = u.Rechnung.G;
-        for (var t = new DateOnly(1966, 1, 5); ; t = t.AddDays(1)) for (int f = 0; f < g.N; f += 37) if (g.LawinenHang[f] != 0 && u.Rechnung.V.Schnee(t, 10).Neuschnee(f) >= cm) return (g.LawinenHang[f], f, t);
+        for (var t = new DateOnly(1966, 1, 5); ; t = t.AddDays(1)) for (int f = 0; f < g.N; f += 37) if (g.LawinenHang[f] != 0 && passt?.Invoke(g.LawinenHang[f]) != false && u.Rechnung.V.Schnee(t, 10).Neuschnee(f) >= cm) return (g.LawinenHang[f], f, t);
     }
 
     [Pruefung("gegend")]
@@ -257,9 +257,13 @@ public static class FixTests
     [Pruefung("gegend")]
     public static void K8_Ein_leerer_Hang_ist_ruhig()
     {
-        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var ge = u.Gefahren; var (hang, _, tag) = VollerHang(u);
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var ge = u.Gefahren;
+        // Seit den neuen Karten (WETTER 3) hat nicht mehr jeder Hang ein Feld, das nur er trifft
+        bool Allein(uint h, int i) => g.LawinenHang[i] == h && g.Lawinen[2][i] == 1 && g.Lawinen[3][i] == 1;
+        var mit = new HashSet<uint>(); for (int i = 0; i < g.N; i++) if (g.LawinenHang[i] != 0 && Allein(g.LawinenHang[i], i)) mit.Add(g.LawinenHang[i]);
+        var (hang, _, tag) = VollerHang(u, passt: mit.Contains);
         // Ein Feld in diesem Hang, das nur er trifft
-        int f = Feld(g, i => g.LawinenHang[i] == hang && g.Lawinen[2][i] == 1 && g.Lawinen[3][i] == 1); double vorher = ge.LawinenJeTag(f, tag, 10); Ist.Wahr(vorher > 1e-6, "vorher kommt manchmal eine");
+        int f = Feld(g, i => Allein(hang, i)); double vorher = ge.LawinenJeTag(f, tag, 10); Ist.Wahr(vorher > 1e-6, "vorher kommt manchmal eine");
         u.Welt.Schnee.Abgegangen(hang, tag, 11); Nahe(vorher, ge.LawinenJeTag(f, tag, 10), 1e-15, "bis dahin wie immer"); double danach = ge.LawinenJeTag(f, tag, 12); Ist.Wahr(danach < vorher / 50, $"danach ist er ruhig (vorher {vorher}, danach {danach})");
         // Mit neuem Schnee kommt die Gefahr wieder, aber nie mehr als ohne den Abgang
         var frisch = BewegungHilfe.Unterwegs(Ort.Eiger, 1966).Gefahren; bool wieder = false;
