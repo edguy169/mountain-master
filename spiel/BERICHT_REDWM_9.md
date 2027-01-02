@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind zweiunddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind dreiunddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -277,6 +277,14 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Erwartet:** was die Firma von den Kosten trägt, ohne Minus (so im Entwurf `lead_expedition.png`). **Bekommen:** das ganze Firmengeld mit Minus.
 - **Ursache:** `Seiten/Karriere/LeitenSeite.cs:49` setzt vor jeden Geldgeber ein Minus und zeigt den ganzen zugesagten Betrag.
 - **Wo noch:** jeder Geldgeber auf dieser Seite. **Vorschlag:** "Firma zahlt" höchstens mit den Kosten, ohne Minus, der Rest als eigene Zeile "Rest der Zusage".
+
+### F33, Art 1 (leerer Zustand), Schwere C: Nach dem Tod ist "Planning" eine völlig leere Seite
+![](redwm9/bilder/F33_planung_leer.jpg)
+- **Was der Spieler erlebt:** Er klickt nach dem Tod links auf Planning und sieht nichts, kein Wort.
+- **Nachstellen:** Spielstand, in dem die eigene Figur tot ist (hier von Hand eingetragen), laden, Planning. Skript `redwm9/proben/b32.py`.
+- **Erwartet:** wie auf Home "The end" und der Satz dazu, oder den Knopf links nicht mehr anbieten. **Bekommen:** leere Seite.
+- **Ursache:** `Seiten/Karriere/VorhabenSeite.cs:28` bricht ohne Ersatztext ab.
+- **Wo noch:** nur Planning gesehen; 12 andere Seiten haben den Endetext. **Vorschlag:** denselben Endetext zeigen.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
