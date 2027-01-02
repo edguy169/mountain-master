@@ -23,3 +23,7 @@ K2: 'Switch' zu Professional climber. Erwartet: Nachfrage mit Folgen (kein Lohn,
 K2 Eiger 'Buy it, 0 M' bei 183 M. Erwartet laut Knopf: kostet nichts.
 K2 Eiger 'Plan this trip' mit 3 M, Mai 1963. Erwartet: Sperre oder Warnung wegen Geld; wenn angenommen, Fahrt im Kalender, Frage zu Wochen/Bezahlen.
 Chimborazo nach Laden: Pack, Start, Set out. Erwartet: Tour neu, Bericht, Next führt heim. Risiko: wieder Fehler.
+
+## Monique, verheiratet mit Kindern (ab 1976)
+- Erwartung "Move in together": Frage an Caroline oder Antwort sofort, Kosten oder Wohnort vorher genannt.
+- Erwartung "Propose": Rückfrage vor dem Antrag, dann Ja oder Nein mit Grund.

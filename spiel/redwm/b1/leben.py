@@ -9,6 +9,7 @@ async def leben(bis, sek=360, nein=(), zeig=True):
     while time.time()-t0<sek:
         H['zaehl']=H.get('zaehl',0)+1
         if H['zaehl']%45==0: await H['ns']['frisch']()
+        if H['zaehl']%15==0: H['kern'].an(json.dumps({"seite":"menue","art":"speichern","daten":{}})); await asyncio.sleep(1.5)
         x=await roh(); s=x['steht']; txt=x['text'].replace('\n',' · ')
         merk_text(s,txt)
         kn=[k_ for k_ in x['knoepfe'] if not k_['aus']]; m=[k_['m'] for k_ in kn]
@@ -33,6 +34,7 @@ async def leben(bis, sek=360, nein=(), zeig=True):
                         t=[j for j,a in enumerate(aw) if a['t'].startswith(('I plan it myself','Say no','Not this time','Go home'))]
                         if t: i=t[-1]
                 log(f"FRAGE {tag} | {txt[:500]} || Antworten: {[a['t'] for a in aw]} -> {i}")
+                if H.get('halt') and H['halt'] in txt: print('HALT',tag,txt[:500],[a['t'] for a in aw]); break
                 if aw: await k(aw[min(i,len(aw)-1)]['m'])
                 elif 'schliessen' in m: await k('schliessen')
                 else: await k(m[-1])
