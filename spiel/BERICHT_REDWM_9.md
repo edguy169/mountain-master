@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind sechsunddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind siebenunddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -263,6 +263,7 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** links zählt die Abreise minus 6 Monate (`Seiten/Karriere/GenehmigungSeite.cs`, `Stand`), so prüft auch das Spiel (`Karriere/Expeditionen/Genehmigungen.cs`, `KeineChance`). Rechts zählt der Monatsanfang der Jahreszeit minus 6 Monate (`Karriere/Expeditionen/Auskunft.cs`, `Genehmigungszeiten`).
 - **Wo noch:** jede Fahrt, die nicht am Monatsersten der Jahreszeit losgeht.
 - **Vorschlag:** rechts für die eigene Fahrt dasselbe Datum wie links; ist es vorbei, "too late".
+- **Auch gesehen:** `!karriere leben 1985`, 1 June 1985, dieselbe Seite: links "apply by 1 April 1986", rechts für denselben Herbst "Autumn 1986, apply by 1 March 1986". Auch die Expeditionsseite und die Startseite nennen den 1. März.
 
 ### F31, Art 1 (leerer Zustand), Schwere C: Auf der Weltseite ist das Zeitungsfeld am Anfang leer
 ![](redwm9/bilder/F31_zeitung_leer.jpg)
@@ -308,6 +309,15 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** `Seiten/Karriere/Lebensseite.cs:26 bis 29`: `_sicher` wird beim Verlassen der Seite nicht geleert.
 - **Wo noch:** gesehen bei Kündigen, Trennen ("Break up") und "Part ways" beim Mentor. Aus dem Code dieselbe Art (nicht gedrückt): Berufswechsel, Wohnung und Auto kaufen oder verkaufen, Umziehen, ohne Genehmigung gehen, Expedition verkleinern. Das Absagen einer Fahrt merkt sich die Frage ebenso, hat aber einen Nein Knopf.
 - **Vorschlag:** Die Frage beim Seitenwechsel und beim Zeitweiterlaufen vergessen.
+
+### F37, Art 16 und 21, Schwere B: Krank geplante Fahrt verschwindet ohne ein Wort
+- **Was der Spieler erlebt:** Die Figur hat Lungenentzündung bis 30. August. Sie plant trotzdem eine Fahrt aufs Matterhorn für morgen, "Plan this trip" ist nicht gesperrt. Am Abreisetag steht dort nur "This trip is over." Kein Grund, keine Post, kein Eintrag im Tagebuch.
+- **Nachstellen:** `redwm9/proben/mk_krank.py` (aus `!karriere leben 1985`, Spieler krank gesetzt, also ein nachgebauter Stand), dann `p76.py`. Gegenprobe `p78.py`: gesund steht man am 2. Juni "At the Matterhorn". Bild `redwm9/bilder/F37_krank_fahrt_weg.jpg`.
+- **Erwartet:** Der Knopf ist grau mit dem Grund, oder mindestens eine Meldung, dass die Fahrt ausfällt und warum.
+- **Bekommen:** Vorher nur der Satz der Figur "You will not be fit by then." unter "What Toni thinks". Dann ist die Fahrt aus dem Stand gelöscht.
+- **Ursache:** nicht gesucht (Prüfung beim Abreisen, `KannKlettern`).
+- **Wo noch:** die laufende Woche zeigt währenddessen weiter "Training" und "Crag", "Climbing form" steht auf "As good as ever".
+- **Vorschlag:** Vor dem Zusagen prüfen und den Knopf mit "Krank bis 30. August" sperren. Fällt später etwas aus, den Spieler mit Grund anhalten.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
