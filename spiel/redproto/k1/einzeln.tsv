@@ -110,3 +110,27 @@
 169	wissen_und_wege.json bild_irrtum 1,7 bis 1,1 und 2,5 bis 1; Stellen erkannt wie K167	Keine Wahl	stimmt
 170	wissen_lernen.json spanne_schwierigkeit 0,5, spanne_gefahr halb	Keine Wahl	stimmt
 171	EigeneKarte.Lerne nimmt das Bessere, mehrfaches Lernen zaehlt nicht dazu	Keine Wahl	stimmt
+166	ExpeditionLager.cs:155 Fernglas nur bei gutem Wetter	Aus der Ferne sieht man bei Nacht und Sturm nichts Neues, eigene Regel dafür nicht gefunden	offen
+172	EigeneKarte.cs:211 pessimistisch +0,5 optimistisch -0,5	keine Wahl, folgt aus dem Charakter	stimmt
+173	wissen_lernen.json griffe; EigeneKarte.cs:134	Griffe sieht man nur, wo sie sichtbar sind	stimmt
+175	werte_nach_jahr.json bilder_* ; Weltjahr.cs:156	Bilderanteil 1963 80/40/20 Prozent	stimmt
+176	Erzaehlen.cs:33-60, EigeneKarte.cs:160	Wer wie viel sagt stimmt, die engere Schätzung fehlt (F26)	Fund
+179	wissen_und_wege.json nach_abgang; EigeneKarte.cs:150; BergtourGehen.cs:170; Begegnung.cs:63	Warnzuschläge wie im Konzept, nur wer davon weiß	stimmt
+180	Notfallregeln Findet; NotfallregelnTests Vermisste_finden_wie_in_P179	84, 80, 3 Prozent geprüft, 34 und 4 hängen an der Felderzahl der Karte	stimmt
+182	Formate.cs:121 volle Stunden; SpielwerteZeit.cs:83 laufende Zeit	Uhr in vollen Stunden, bei Tour gegen die Uhr sichtbar	stimmt
+183	AufTour.cs:123-142; SpielwerteTour.cs:164; Szenenfolge.cs:446	drei Arten, jederzeit umschaltbar, Voreinstellung	stimmt
+184	Erzaehler.cs:140-166; Szenenregeln saetze	Satzgrenze und keine schnelle Wiederholung	stimmt
+185	daten nerven 1,6/1/0,2 und energie bis 1,75; Gemuet.cs:86	Werte wie im Konzept	stimmt
+186	Abzuege.cs:144 _schlechterUnter	unter 20 ein Punkt schlechter	stimmt
+188	Unterwegs.cs:54-58; Verhaeltnisse.cs:18	Orientierung, Sicht mit Nacht, Tempo, Kenntnis	stimmt
+189	koerper hunger stufen_ab/kostet_ab/tod_ab	Stufen und Folgen wie im Konzept	stimmt
+190	Abnutzung.cs:24-37; UnterwegsWurf.cs:312	Abnutzung je Einsatztag und Seilschaden beim Sturz; andere Teile nehmen beim Sturz nie Schaden (V10)	Verdacht
+191	Kleinkram.cs:12-19; bewegung.json verliert 0,02/0,05	2 und 5 Prozent, Hammer, Handschuh, Pickel	stimmt
+192	ExpeditionNot.cs:89-105; Lager.cs:281	Zelte leiden im Sturm, der Spieler wählt sichern oder abwarten	stimmt
+193	BewegungTests griff_bricht	brüchiger Fels	stimmt
+194	bewegung.json blitz; UnterwegsWurf.cs:184	0,15 Prozent je Stunde, 20 Prozent tot, sonst vier Stufen	stimmt
+195	Schnee.cs, Spuren.cs:49, Fixseile.cs, Lager.cs	Schnee, Spur, Seile, Lager bleiben gespeichert	stimmt
+196	BewegungTests TieferSchnee (grün)	Zeiten Firnflanke	stimmt
+197	bewegung.json mischung_fixseil, hinunter_mal, steil_ab_grad	Werte wie im Konzept	stimmt
+198	Eichen Bergmessung vorhanden, 25 Prozent nicht nachgemessen	Eichregel	offen
+199	bewegung.json mischung_fels/eis	72/28 und 68/32	stimmt

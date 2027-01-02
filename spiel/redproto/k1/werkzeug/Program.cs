@@ -30,6 +30,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "ruhe": Ruhetage(args.Length > 1 ? int.Parse(args[1]) : 5); break;
     case "still": Verschwiegen(args.Length > 1 ? int.Parse(args[1]) : 5); break;
     case "traeger": Traegerzeile(); break;
+    case "meinung": ZweiteMeinung(); break;
     case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }
 
@@ -475,4 +476,17 @@ static void Traegerzeile()
     for (int i = 0; i < 9 && !Zeilen().Contains("stil=Alpine style"); i++) t.Klick("zeile_aendern", ("zeile", "stil"), ("richtung", 1));
     Console.WriteLine(Zeilen());
     for (int i = 0; i < 4; i++) { t.Klick("zeile_aendern", ("zeile", "traeger"), ("richtung", 1)); Console.WriteLine($"Klick {i + 1}: Seite {t.Seite}; " + Zeilen()); }
+}
+
+// Zweite Meinung zu einer Stelle: Ich schätze "unsicher", der andere war "ziemlich sicher" und erzählt. Wird meine Spanne enger?
+static void ZweiteMeinung()
+{
+    var daten = MountainMaster.Tests.Welt.JahrTests.Daten; var berg = new Gelaende(Massiv.Lade(MountainMaster.Tests.Ort.Karte("massiv_01_everest")!, new LadeBericht())!).Berg;
+    var regeln = new MountainMaster.Kern.Welt.Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);
+    var ich = new MountainMaster.Kern.Welt.EigeneKarte(berg, "ich"); var er = new MountainMaster.Kern.Welt.EigeneKarte(berg, "er");
+    int feld = Enumerable.Range(0, berg.N).First(f => berg.Schwer[f] == 5);
+    var blick = new MountainMaster.Kern.Welt.Blick(5, 5, 5, 5, MountainMaster.Kern.Welt.Zug.Keiner);
+    string Zeige(double mitte) { var s = new double[berg.N]; s[feld] = mitte; var a = ich.Anzeige(feld, blick, regeln, s); return $"{a.Stufe}, {a.Von} bis {a.Bis}"; }
+    ich.Lerne(new[] { feld }, 1); er.Lerne(new[] { feld }, 2);
+    Console.WriteLine("vorher: " + Zeige(5)); ich.ErzaehltVon(er); Console.WriteLine("nach dem Erzählen: " + Zeige(5));
 }
