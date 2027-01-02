@@ -157,6 +157,8 @@ public abstract class WerteSeite : Seite
 public sealed class Ablauf
 {
     public string Seite { get; private set; } = Seitennamen.Start;
+    /// <summary>Wie oft die Seite darunter gewechselt hat. Daran merkt eine Seite, dass man weg war.</summary>
+    public int Wechsel { get; private set; }
     /// <summary>Die Seite, zu der die Einstellungen zurückführen.</summary>
     public string VorDenEinstellungen { get; private set; } = Seitennamen.Start;
 
@@ -166,6 +168,7 @@ public sealed class Ablauf
         Offen = Seitennamen.Ueber.Contains(seite) && seite is not (Seitennamen.Menue or Seitennamen.Staende) ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
+        if (seite != Seite) Wechsel++;
         Seite = seite;
     }
 

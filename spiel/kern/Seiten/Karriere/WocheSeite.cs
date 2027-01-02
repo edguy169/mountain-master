@@ -11,6 +11,7 @@ public sealed class WocheSeite : Lebensseite
 {
     /// <summary>Die Woche, an der man gerade stellt, null solange sie so ist wie im Kalender.</summary>
     private Tagesplan[]? _entwurf; private int _tag, _haelfte; private DateOnly _einmal;
+    protected override void Vergiss() { base.Vergiss(); _entwurf = null; }
     protected override void VonVorn() { base.VonVorn(); (_entwurf, _tag, _haelfte, _einmal) = (null, 0, 0, default); }
     internal WocheSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Woche, "Your week, der Wochenplan (P77)",
         new Angabe("tage", Typ.Liste, "Montag bis Sonntag, je tag (Kürzel), arbeit (das Wort, leer an freien Tagen), ganz (ja, wenn eine Sache den freien Tag füllt), erste und zweite (je id des Knopfs, name, ton und an)")) { }
@@ -44,7 +45,7 @@ public sealed class WocheSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
+        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(_entwurf is null ? Array.Empty<string>() : new[] { T("karriere_woche.noch_nicht") }).Concat(Antworten).Concat(Einmal && Urlaubsfrage == _einmal ? new[] { Urlaubsfolge(_einmal) } : Array.Empty<string>()).ToArray() };
         yield return Wahl(); yield return Form(); yield return Nur();
     }
     private IEnumerable<Knopf> Felder() { for (int i = 0; i < 7; i++) for (int j = 0; j < 2; j++) { int tag = i, h = j; yield return Zeigt($"feld{i}_{j}", "", () => (_tag, _haelfte, _einmal) = (tag, h, default), !Einmal && _tag == i && _haelfte == j); } }

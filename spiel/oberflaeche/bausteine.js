@@ -121,7 +121,7 @@
     if (!oeffne && waehle && z.liste) oeffne = function (e) { aufklappen(e.currentTarget, z, waehle); };
     return h('div', '.zeile', null, [
       h('span', '.name', null, z.name),
-      pfeil(-1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei),
+      pfeil(-1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei || z.anschlag === -1),
       oeffne ? h('button', '.wert.liste', { bei: oeffne, merk: z.id + '_liste' }, [z.wert, zeichen('unten', 18, 2)]) : h('span', '.wert', null, z.wert),
       pfeil(1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei)
     ]);

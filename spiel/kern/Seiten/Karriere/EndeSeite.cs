@@ -13,6 +13,7 @@ public sealed class EndeSeite : Karriereseite
 {
     private const string P = "karriere_ende.";
     private bool _danach, _sicher; private int _kind;
+    protected override void Vergiss() => _sicher = false;
 
     internal EndeSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Ende, "Das Karriereende mit Rückblick und Weiterspielen (P22, P199)",
         new Angabe("wer", Typ.Objekt, "id, name, gesicht, unter (fertiger Text), schluss (wie es zu Ende ging, ein Satz) und stern (Hall of Fame)"),

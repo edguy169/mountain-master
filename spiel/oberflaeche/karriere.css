@@ -83,3 +83,6 @@
 .wm .zuhause .dreier .reihe { min-height: 27px; } .wm .zuhause .dreier .kasten.block { padding-top: 11px; padding-bottom: 11px; gap: 6px; }
 .wm .leiste .bisdatum { position: relative; flex: none; } .wm .leiste .bisdatum .datumwahl { position: absolute; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; color-scheme: dark; }
 .wm .anhalten { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; flex: none; font-size: 15px; } .wm .anhalten .ueber { font-weight: 600; } .wm .anhalten .haken { color: inherit; gap: 6px; font-size: 15px; }
+
+/* Von zuhause bestellen: Knopf und Grund rutschen unter den Namen, statt ihn zusammenzudrücken (WM-FUNDE 2, O F13) */
+#reihen_bestellen .reihe { flex-wrap: wrap; } #reihen_bestellen .reihe .was { min-width: 190px; } #reihen_bestellen .reihe > .gesperrt, #reihen_bestellen .reihe > button { margin-left: auto; }
