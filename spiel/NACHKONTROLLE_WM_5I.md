@@ -4,10 +4,9 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 
 ## In einfachen Worten
 
-- Die meisten alten Funde sind wirklich behoben.
-- Nicht behoben ist F22, der letzte Knopf am Berg ist noch abgeschnitten.
+- Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
-- Noch offen sind F14, F23, F25, F34, F35, die Seitenansicht in beiden Sprachen und die neuen Teile (Abenteuer, Krankenhaus, eigenes Team, alle Ziele).
+- Noch offen sind die Seitenansicht in beiden Sprachen und die neuen Teile (Abenteuer, Krankenhaus, eigenes Team, alle Ziele).
 
 ## Alte Funde
 
@@ -15,7 +14,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 
 | Nr | Ergebnis | Wie nachgestellt |
 |---|---|---|
-| F1 | behoben | Spielkern. Pumori 1964, ab 5. April, Ankunft 17. April, das sind 7 Tage Marsch und 5 Ruhetage wie angekündigt. Bild kommt noch |
+| F1 | behoben | Oberfläche. Start in Lukla, „On foot from here 7 days“, Ankunft 17. April. Das sind die 7 Tage und 5 Ruhetage ab 5. April ([Bild](nachkontrolle_wm_5i/F01_anmarsch.jpg)) |
 | F2 | behoben | Oberfläche. Routenname ganz zu lesen ([Bild](nachkontrolle_wm_5i/F02_routenname.jpg)) |
 | F3 | behoben | Spielkern. Der falsche Satz ist weg, der graue Knopf sagt „You're on another trip then.“ |
 | F4 | behoben | Start und Genehmigungen zeigen die laufende Fahrt |
@@ -28,7 +27,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | F11 | behoben | Spielkern. Englisch mit Komma, Deutsch mit Punkt |
 | F12 | behoben | Spielkern. Die Frage nennt Beruf und Lohn (klein, im Englischen fehlt „a“ vor „Mountain guide“) |
 | F13 | behoben | Oberfläche, Deutsch 1280x720, nichts läuft mehr ineinander ([Bild](nachkontrolle_wm_5i/F13_bestellen.jpg)) |
-| F14 | noch offen | Zeitung in Fuß wird noch angesehen. Siehe aber N5 |
+| F14 | behoben | Oberfläche, Fuß. Die Zeitung nennt Fuß ([Bild](nachkontrolle_wm_5i/F14_zeitung_fuss.jpg)), siehe aber N5 |
 | F15 | behoben | Spielkern. Letzte Rate wird gekürzt, der Satz nennt, wann alles bezahlt ist |
 | F16 | behoben | Oberfläche. Beim Darüberfahren steht der Grund ([Bild](nachkontrolle_wm_5i/F16_grund.jpg)) |
 | F17 | behoben | Oberfläche. Fenster beim Unfall ([Bild](nachkontrolle_wm_5i/F17_fenster.jpg)). Den Tod habe ich im Prüfaufbau erzwungen, weil er beim alten Weg nicht mehr eintrat. Das Fenster sagt noch nicht, ob Roman tot oder verletzt ist |
@@ -37,9 +36,9 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | F20 | behoben | Altes Prüfskript. 3 von 3 fragen jetzt nach |
 | F21 | behoben | Oberfläche. Überall „Vaudrin-Route“, siehe N12 |
 | F22 | **nicht behoben** | Oberfläche. „Change the route“ ist unten abgeschnitten und blass, sieht aus wie gesperrt ([Bild](nachkontrolle_wm_5i/F22_knopf.jpg)). Auf Deutsch klein fehlt rechts noch mehr ([Bild](nachkontrolle_wm_5i/F22_deutsch_klein.jpg)) |
-| F23 | noch offen | |
+| F23 | behoben | Oberfläche. „Silvio Rizzo is hurt and can't climb until 27 June 1985.“, Klick führt zur Person ([Bild](nachkontrolle_wm_5i/F23_meldung.jpg)) |
 | F24 | behoben | Oberfläche. „und 7 weitere“ ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) |
-| F25 | noch offen | |
+| F25 | behoben, Rest aufgefallen | Oberfläche. Nach dem Aufhören keine Fahrt, kein Kauf, kein Kredit mehr ([Bild](nachkontrolle_wm_5i/F25_nach_ende.jpg)), siehe N21 |
 | F26 | behoben | Spielkern. Mit und ohne zweiten Druck derselbe Tag |
 | F27 | behoben | Oberfläche. Ein Druck, sofort kommt die Frage ([Bild](nachkontrolle_wm_5i/F27_ein_druck.jpg)) |
 | F28 | behoben, dabei neu kaputt | Oberfläche. Überall „beantragt“ ([Bild](nachkontrolle_wm_5i/F28_beantragt.jpg)), siehe N2 |
@@ -48,8 +47,8 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | F31 | behoben | Satz zur ersten Zeitung steht auf der Weltseite |
 | F32 | behoben | Spielkern. Kein Minus mehr, Rest der Zusage als eigene Zeile |
 | F33 | behoben | Spielkern. Nach dem Tod steht der Endetext |
-| F34 | noch offen | |
-| F35 | noch offen | |
+| F34 | behoben | Oberfläche. Oben steht „Schneibstein, you're at 1,770 m“ ([Bild](nachkontrolle_wm_5i/F34_hoehe.jpg)) |
+| F35 | behoben | Oberfläche. „the Schneibstein“, nur einmal „the“ |
 | F36 | behoben | Altes Prüfskript. Nach dem Weggehen ist nichts mehr scharf. „Part ways“ beim Mentor kommt in diesem Stand nicht vor |
 | F37 | behoben, dabei neu kaputt | Oberfläche. Beim Ausfall kommt jetzt ein Satz ([Bild](nachkontrolle_wm_5i/F37_abreise.jpg)), siehe N6 |
 | F38 | behoben | Oberfläche. Knopf grau mit Grund ([Bild](nachkontrolle_wm_5i/F38_china.jpg)), Rest siehe N10 |
@@ -83,7 +82,10 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N18 | C | Am Berg sehen „Take a painkiller“ und „Take a stimulant“ gesperrt aus, sind aber drückbar | jede Tour am Berg |
 | N19 | C | „Your way to Dassu 1 day, 784 M“, in der Geldliste steht die Reise mit 133 M | Fahrt zum Baintha Brakk, „Lead an expedition“ |
 | N20 | C | Im Kreditfenster sieht man nicht, welche Laufzeit gewählt ist (war schon vorher so) | „Ask the bank“ |
+| N21 | C | Nach dem Aufhören gibt es noch Knöpfe wie „Switch“, „Quit“, „Sell“, „Buy“, „Rent“, „Do it anyway“. Beim Druck verschwinden sie nur. „Your week“ sagt „Press Keep this week“, den Knopf gibt es dann nicht | `!karriere leben 1985`, „Give up climbing for good“, dann Arbeit, Wohnung, Bücher, Woche |
+| N22 | B | Auf der Kindheitstour kann das elfjährige Kind Schmerzmittel und Aufputschmittel nehmen, nach zweimal Drücken „pill poisoning“ ([Bild](nachkontrolle_wm_5i/N_kind_tabletten.jpg)) | neue Karriere, Start as a child, bis zur Watzmann Tour, zweimal auf die Tabletten drücken |
+| N23 | C | Die Kindheitstour nennt das Ziel erst „Hocheck“, darüber steht „High Corner“ | wie N22 |
 
 ## Noch offen
 
-F14, F23, F25, F34, F35. Seiten in beiden Sprachen fertig ansehen. Abenteuer, Krankenhaus, eigenes Team, alle Ziele. Graue Knöpfe und Preise auf den neuen Seiten. Fehlende Bilder.
+Seiten in beiden Sprachen fertig ansehen. Abenteuer, Krankenhaus, eigenes Team, alle Ziele. Graue Knöpfe und Preise auf den neuen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
