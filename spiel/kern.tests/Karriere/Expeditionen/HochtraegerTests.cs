@@ -14,7 +14,7 @@ public static class HochtraegerTests
     [Pruefung]
     public static void So_oft_wie_im_Konzept_faellt_einer_auf()
     {
-        var (k, _, l, fr) = Lage(60000, 6); var f = Dort(k, l, fr.Append(l).ToArray()); var x = Eintrag(k, f); Innen.Tue(k, k.Expeditionen, "Stelle", f.Nr, k.Expeditionen.Von(f.Nr)!); x.GetType().GetField("Plan")!.SetValue(x, k.Expeditionen.Von(f.Nr)! with { Hochtraeger = new[] { 6, 6, 6, 2 } }); foreach (var (fuehrung, von, bis) in new[] { (4, 0.0, 0.0), (7, .02, .042), (9, .06, .09) })
+        var (k, _, l, fr) = Lage(60000, 6); var f = Dort(k, l, fr.Append(l).ToArray()); var x = Eintrag(k, f); Innen.Tue(k, k.Expeditionen, "Stelle", f.Nr, k.Expeditionen.Von(f.Nr)!); x.GetType().GetProperty("Plan")!.SetValue(x, k.Expeditionen.Von(f.Nr)! with { Hochtraeger = new[] { 6, 6, 6, 2 } }); foreach (var (fuehrung, von, bis) in new[] { (4, 0.0, 0.0), (7, .02, .042), (9, .06, .09) })
         {
             k.Bestand[l].Kletterer.Koennen[(int)Faehigkeit.Fuehrung] = (byte)fuehrung; int n = 6000, mal = 0; for (int i = 0; i < n; i++) { long vor = k.Vormerkliste.Anzahl; Innen.Tue(k, k.Expeditionen, "FaelltEinerAuf", f, x); if (k.Vormerkliste.Anzahl > vor) mal++; } double teil = mal / (double)n; Console.WriteLine($"  Führung {fuehrung}: eine von {(mal == 0 ? 0 : 1 / teil):0}"); Ist.Wahr(teil >= von && teil <= bis, $"Führung {fuehrung}: {teil:P1}");
         }
