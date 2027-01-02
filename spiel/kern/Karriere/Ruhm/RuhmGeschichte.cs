@@ -62,7 +62,7 @@ public sealed partial class Ruhmthema
 
     private readonly SortedDictionary<string, string> _routennamen = new(StringComparer.Ordinal);
     /// <summary>Wie eine Route in dieser Welt heißt. Ab 1963 so, wie sie der genannt hat, der sie als Erster kletterte.</summary>
-    public string Routenname(string ziel, string route) => _routennamen.TryGetValue(ziel + "|" + route, out var n) ? n : R.Altrouten(ziel).FirstOrDefault(r => r.Id == route)?.Name ?? K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route)?.Name ?? "";
+    public string Routenname(string ziel, string route) => _routennamen.TryGetValue(ziel + "|" + route, out var n) ? n : R.Altrouten(ziel).FirstOrDefault(r => r.Id == route)?.Name is { } alt ? K.Kern.Bergnamen.Menschen(alt) : K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route) is { } f ? f.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Menschen(f.Name) : f.Name : "";
     public bool DarfBenennen(string ziel, string route) => K.SpielerLebt && (_chronikAm.GetValueOrDefault(ziel) ?? Keine).Any(i => _chronik[i] is { Art: Chronikart.NeueRoute } e && e.Route == route && e.Wer.Contains(K.Spieler));
     public bool NenneRoute(string ziel, string route, string name)
     {

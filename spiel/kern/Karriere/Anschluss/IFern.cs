@@ -31,6 +31,11 @@ public interface IFern
 
     /// <summary>Die vier Bergseiten nord, ost, sued und west, die man von den bekannten Routen am besten sieht zuerst (P223). Leer, wenn es kein Etappenblatt gibt.</summary>
     IReadOnlyList<string> SeitenNachSicht(string ziel);
+    /// <summary>Die Größe der Welt steht beim Start fest (P312): Gab es die Karte dieses Bergs da schon? Was später dazukommt, gibt es erst in einer neuen Karriere.</summary>
+    bool InDerWelt(string ziel) => true;
+    /// <summary>Geht diese Route durch eine Wand, wie hoch die Wand ist, sonst 0. Und ab welcher Höhe eine gerade Linie darin als Direttissima zählt (P193).</summary>
+    double Wandhoehe(string ziel, string route) => 0;
+    double DirektAb => double.PositiveInfinity;
     /// <summary>In welcher Bergseite diese Route oder mögliche Linie liegt, leer, wenn man es nicht weiß.</summary>
     string SeiteVon(string ziel, string route);
     /// <summary>Sieht man diese Bergseite von der Route aus? Nichts, wenn man es nicht weiß.</summary>

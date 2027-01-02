@@ -74,7 +74,7 @@ public sealed partial class Ruhmregeln
                 int jahr = 0; bool um = false; var wer = new List<string>();
                 if (x.TryGetProperty("erste", out var er) && er.TryGetProperty("jahr", out var ej)) { jahr = ej.GetInt32(); um = er.GetProperty("jahr_art").GetString() != "genau"; foreach (var p in er.GetProperty("wer").EnumerateArray()) wer.Add(p.GetProperty("name").GetString()!); }
                 double stelle = x.TryGetProperty("abschnitte", out var ab) ? ab.EnumerateArray().Select(a => Math.Max(a.GetProperty("fels").GetDouble(), a.GetProperty("eis").GetDouble())).DefaultIfEmpty(0).Max() : 0;
-                l.Add(new Altroute(x.GetProperty("id").GetString()!, x.TryGetProperty("name_spiel", out var ns) ? ns.GetString()! : x.GetProperty("name").GetString()!, jahr, um, wer, stelle >= schwer));
+                l.Add(new Altroute(x.GetProperty("id").GetString()!, x.GetProperty("name").GetString()!, jahr, um, wer, stelle >= schwer));
             }
             if (l.Count > 0) _altrouten[ziel.Name] = l;
         }

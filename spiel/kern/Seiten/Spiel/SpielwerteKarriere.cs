@@ -60,7 +60,14 @@ public sealed partial class Spielwerte
     private static int Spieljahr(Karrierewelt k) => Math.Clamp(k.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes);
     private string SchliesseAnsicht((string, string, Planlinie?)? gewaehlt)
     {
-        var danach = _nachAnsehen; _nachAnsehen = null; _z = _vorAnsehen ?? new Zustand(); _vorAnsehen = null; _gegend = null; _gegendVon = null; _kern.VerlasseBerg(); _kern.Ansicht.Vergiss(); danach?.Invoke(gewaehlt); return _ansehenVon;
+        if (gewaehlt is (_, _, { } linie)) Miss(linie); var danach = _nachAnsehen; _nachAnsehen = null; _z = _vorAnsehen ?? new Zustand(); _vorAnsehen = null; _gegend = null; _gegendVon = null; _kern.VerlasseBerg(); _kern.Ansicht.Vergiss(); danach?.Invoke(gewaehlt); return _ansehenVon;
+    }
+    /// <summary>Solange die Karte da ist: Über welche anderen Gipfel geht die Linie, und führt sie gerade durch eine Wand? Davon hängt ab, was die Tour wert ist (P193, P316).</summary>
+    private void Miss(Planlinie l)
+    {
+        if (_kern.Gelaende is not { } g || _kern.Welt is not { } w || l.Felder.Length < 2) return; var gipfel = _kern.Tourwertung.Buch; var oben = new List<string>(); int ziel = l.Felder[^1];
+        foreach (int f in l.Felder) foreach (int o in g.OrteAmFeld(f)) if (g.Orte[o].Art == "gipfel" && gipfel.Gipfel(o).Id is { Length: > 0 } id && id != _z.Berg && !oben.Contains(id)) oben.Add(id);
+        foreach (int f in l.Felder) if (g.Art[f] == Kern.Welt.Gelaende.Klettern) (l.Fels, l.Eis) = (Math.Max(l.Fels, g.Fels[f]), Math.Max(l.Eis, g.Eis[f])); l.Weitere = oben.ToArray(); var r = new Kern.Linien.Linienregeln(_kern.Daten!["linien"]); l.Gerade = l.Eigene && Kern.Linien.Direttissima.Miss(g, l.Felder.Skip(l.Zustieg).ToArray(), ziel, r) is { Gerade: true } d && !Kern.Linien.Direttissima.SchonGemacht(w, d.Wand, ziel, r);
     }
     /// <summary>Wohin die Knöpfe zum Planen und zurück auf den Seiten Route, Linie und Packliste in der Karriere führen, null wie sonst.</summary>
     public string? KarriereSeite(string von, bool weiter)
@@ -137,10 +144,10 @@ public sealed partial class Spielwerte
     /// <summary>Geht die eigene Expedition gerade hinein oder heraus?</summary>
     public Marsch? Karrieremarsch => InKarriere && !_t.Laeuft && _t.Bericht is null ? _kern.Marsch : null;
     /// <summary>Weiter auf dem Marsch, bis etwas zu entscheiden ist, höchstens so viele Tage.</summary>
-    public string KarriereMarschiere(int tage)
+    public string KarriereMarschiere(int tage, Marschtag? wahl = null)
     {
         if (Karrieremarsch is not { } m || Kw is not { } k) return NachDerFahrt(); int meldungen = m.Meldungen.Count;
-        for (int i = 0; i < tage && !m.Angekommen && m.Frage is null; i++) { _kern.KarriereMarschTag(); if (KarriereSchritt() is { } etwas) return etwas; if (m.Meldungen.Count > meldungen && i + 1 < tage) break; }
+        for (int i = 0; i < tage && !m.Angekommen && m.Frage is null; i++) { _kern.KarriereMarschTag(wahl); if (KarriereSchritt() is { } etwas) return etwas; if (m.Meldungen.Count > meldungen && i + 1 < tage) break; }
         return m.Angekommen ? MarschAmZiel(k, m) : Karriereseitennamen.Reise;
     }
     public string KarriereMarschantwort(int nr) { if (Karrieremarsch is { Frage: { } q } && nr >= 0 && nr < q.Wahlen.Count) _kern.BeantworteMarschfrage(q.Wahlen[nr]); return Karriereseitennamen.Reise; }
@@ -181,7 +188,7 @@ public sealed partial class Spielwerte
         int tage = Expeditionstage(plan.Plan.Tage, tag);
         var wem = k.Expeditionen.GehoertWem(f.Nr); var platz = k.Expeditionen.MitGipfelplatz(f); var gaeste = _z.Gaeste.ToHashSet();
         if (marsch is null) _kern.BeginneExpedition(plan, alle, nummern, leitet, tag, tage, gehoert: wem, gaeste: gaeste, versprochen: platz); else _kern.BeginneNachAnmarsch(plan, ht, tage, marsch.Gehtage, gehoert: wem, gaeste: gaeste, versprochen: platz);
-        _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;
+        Ex!.Quelle = k.Expeditionen.Wetterquelle(f.Nr); _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;
     }
 
     // ---- Packen mit dem, was sie besitzen (Anfrage 36) --------------------------------------------------------------------------------------------------

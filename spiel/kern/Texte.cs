@@ -166,7 +166,7 @@ public sealed class Texte
             return "[" + schluessel + "]";
         }
         string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
-        return Fuelle(Laengen(text, ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache));
+        return Fuelle(Laengen(text, ReferenceEquals(text, englisch)), InWorte(werte, ReferenceEquals(text, englisch) && Sprache != Grundsprache), ReferenceEquals(text, englisch) ? ',' : '.');
     }
     /// <summary>
     /// Ein Wert wird erst hier zu Worten, in der Sprache, die gerade gilt (REDWM 77 bis 80). Mit @ vorn ist er selbst ein Text, mit Zeilenumbruch mehrere (ganze Sätze hintereinander, alles andere mit Komma), und mit |name=wert hat er eigene Werte.
@@ -194,13 +194,15 @@ public sealed class Texte
     /// Setzt die Werte in die Lücken. Steht hinter einer ein Wort wie in {ziel!the}, kommt der Artikel des Bergs dazu (<see cref="Bergartikel"/>), am Anfang eines Satzes groß.
     /// In {jahre?Jahr|Jahre} steht das erste Wort, wenn der Wert genau eins ist, sonst das zweite (REDWM 72). Bei einem Land setzt {land!satz} es groß an den Anfang, {land!in} macht „in der Schweiz“ daraus, und mit {land!ohne} fällt der Artikel weg, etwa auf einem Briefkopf.
     /// </summary>
-    private static string Fuelle(string text, IReadOnlyDictionary<string, string> werte) => MitKomma(Luecke.Replace(text, m =>
+    private static string Fuelle(string text, IReadOnlyDictionary<string, string> werte, char tausender) => MitKomma(Luecke.Replace(text, m =>
     {
-        if (!werte.TryGetValue(m.Groups[1].Value, out var w)) return m.Value; if (m.Groups[3].Success) return Luecke.Replace(w == "1" ? m.Groups[3].Value : m.Groups[4].Value, x => werte.GetValueOrDefault(x.Groups[1].Value, x.Value)); if (!m.Groups[2].Success || w.Length == 0) return w;
+        if (!werte.TryGetValue(m.Groups[1].Value, out var w)) return m.Value; if (m.Groups[3].Success) return Luecke.Replace(w == "1" ? m.Groups[3].Value : m.Groups[4].Value, x => werte.GetValueOrDefault(x.Groups[1].Value, x.Value)); if (!m.Groups[2].Success || w.Length == 0) return Geldbetrag.IsMatch(w) && VorMark.IsMatch(text[(m.Index + m.Length)..]) ? Tausender.Replace(w, tausender.ToString()) : w;
         string s = m.Groups[2].Value switch { "satz" => w, "in" => Bergartikel.InLand(w), "ohne" => OhneArtikel.Replace(w, ""), var wie => Bergartikel.Mit(w, wie) };
         bool anfang = text[..m.Index].TrimEnd() is var davor && (davor.Length == 0 || davor[^1] is '.' or '!' or '?' or ':'); return anfang ? char.ToUpperInvariant(s[0]) + s[1..] : s;
     }));
 
+    /// <summary>Ein Betrag ab tausend bekommt sein Zeichen, 12.000 M und auf Englisch 12,000 M. Jahre und Nummern stehen nie vor dem M.</summary>
+    private static readonly Regex Geldbetrag = new(@"^-?\d{4,}$", RegexOptions.CultureInvariant), VorMark = new(@"^ M(?!\w)", RegexOptions.CultureInvariant), Tausender = new(@"(?<=\d)(?=(\d{3})+$)", RegexOptions.CultureInvariant);
     private static readonly Regex OhneArtikel = new("^(the|die) ", RegexOptions.CultureInvariant);
 
     /// <summary>Steht hinter einem Namen mit einem Zusatz wie „Lager 2, unter dem House-Kamin“. Geht der Satz danach weiter, kommt dort ein Komma hin, sonst nichts.</summary>
@@ -229,7 +231,7 @@ public sealed class Texte
     public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
     {
         if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
-        return Fuelle(Laengen(text, true), InWorte(Werte(werte), true));
+        return Fuelle(Laengen(text, true), InWorte(Werte(werte), true), ',');
     }
 
     /// <summary>

@@ -36,7 +36,17 @@ public enum Expeditionsart : byte { Allein, AlleinOhneSeil, Alpinstil, Selbststa
 public sealed record Aufstellung(Expeditionsart Art, int Kletterer, int Gebraucht, int Posten, IReadOnlyList<int> Hochtraeger, int Flaschen)
 {
     public int HochtraegerZahl => Hochtraeger.Sum();
+    /// <summary>Was der Leiter für den Weg und das Wetter bestellt hat, null wie vorgeschlagen (P80, P171, P349).</summary>
+    public int? Tiere { get; init; }
+    public int? Ruhetage { get; init; }
+    public Welt.Wetterquelle? Wetter { get; init; }
 }
+
+/// <summary>Der Plan für den Anmarsch, den der Leiter zuhause macht (P171, P349).</summary>
+/// <param name="Vorgeschlagen">So viele Ruhetage plant er nach seinem Charakter.</param>
+/// <param name="Hoechstens">Mehr Tiere haben nichts zu tragen.</param>
+/// <param name="AmTag">Was Träger und Tiere am Tag kosten, in M.</param>
+public sealed record Anmarschplan(double Gehtage, int Ruhetage, int Vorgeschlagen, Leiten.Tragtier Tier, int Tiere, int Hoechstens, int Traeger, double AmTag);
 
 /// <summary>Was jemand auf einer Expedition macht (P234, P243).</summary>
 public enum Aufgabe : byte { Klettern, Stellvertreter, Arzt, Funk, Beobachter, Kamera, Gast }
@@ -185,7 +195,21 @@ public interface IExpeditionen
     /// <summary>Nur vom Thema Zeit: Heute bricht es deswegen ab.</summary>
     void BebenBeendet(Fahrt f) { }
     /// <summary>Setzt der Staat seine großen Touren an (P83, P187)?</summary>
+    /// <summary>Gibt es dort gutes Material, Medizin und Sauerstoff zu kaufen? Essen gibt es überall.</summary>
+    bool MaterialVorOrt(string ziel) => false;
+    /// <summary>Wie die Gruppe dieser Expedition zum Basislager geht, null ohne Anmarsch.</summary>
+    Anmarschplan? Anmarsch(int fahrtNr) => null;
+    /// <summary>Der Leiter plant Ruhetage oder Tragtiere anders. Mit mehr Ruhetagen sind alle länger weg. Gibt nein, wenn jemand so lange nicht kann.</summary>
+    bool SetzeAnmarsch(int fahrtNr, int? ruhetage = null, int? tiere = null) => false;
+    /// <summary>Woher diese Expedition weiß, wie das Wetter wird, und was das am Tag kostet (P80).</summary>
+    Welt.Wetterquelle Wetterquelle(int fahrtNr) => Welt.Wetterquelle.NurHimmel;
+    void SetzeWetterquelle(int fahrtNr, Welt.Wetterquelle quelle) { }
+    /// <summary>Was ein Leiter dafür nimmt, wenn er nichts anderes sagt.</summary>
+    Welt.Wetterquelle Wettervorschlag(int leiter, int leute, Expeditionsart art) => Welt.Wetterquelle.NurHimmel;
+    double Wetterkosten(Welt.Wetterquelle quelle, int jahr) => 0;
     bool StaatPlant(int wer) => false;
+    /// <summary>Warum er diese Fahrt nicht selbst planen darf, null, wenn er darf. Im Staatskader setzt der Staat alles an, was kein Hausberg ist (P83, P187). Mitkommen, wenn man eingeladen ist, geht trotzdem.</summary>
+    TextRef? DarfSelbstPlanen(int wer, string ziel) => null;
 
     // Nur für die Seiten
     /// <summary>Der Ort, an dem der Anmarsch zu diesem Berg beginnt. Dort wird eingelagert.</summary>

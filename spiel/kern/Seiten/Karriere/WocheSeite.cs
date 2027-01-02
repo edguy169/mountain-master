@@ -27,6 +27,8 @@ public sealed class WocheSeite : Lebensseite
 
     private void Lege(Tat t)
     {
+        // Der feste Partner wird beim ersten Eintragen gefragt (P85)
+        if (t.Was == "seilpartner" && int.TryParse(t.Angabe, out int x) && !Jetzt.Concat(K.Kalender.Woche).Any(p => p.Erste == t || p.Zweite == t)) { bool ja = false; Bitte(() => ja = K.Planung.FragtSeilpartner(x)); if (!ja) return; }
         var p = Gewaehlt; bool arbeit = Arbeit(_tag); if (arbeit) p = p with { Erste = t }; else if (p.Zweite is null) p = new(t); else p = _haelfte == 0 ? p with { Erste = t } : p with { Zweite = t }; if (p.Erste == p.Zweite) p = new(p.Erste); Setze(p);
     }
     private void Setze(Tagesplan p) { if (Einmal) { K.Kalender.SetzeTag(_einmal, p); return; } var e = Jetzt.ToArray(); e[_tag] = p; _entwurf = e.SequenceEqual(K.Kalender.Woche) ? null : e; }
@@ -42,7 +44,7 @@ public sealed class WocheSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") } };
+        yield return new Block("woche", "", "breit", false, Array.Empty<Blattzeile>(), Felder().ToArray()) { Text = new[] { K.Geld.Arbeitet(Ich, Naechster(0)) ? T("karriere_woche.abend", ("prozent", (int)Math.Round(100 * K.Regeln.Beruf(K.Geld.Beruf(Ich)).Abend))) : T("karriere_woche.frei") }.Concat(Antworten).ToArray() };
         yield return Wahl(); yield return Form(); yield return Nur();
     }
     private IEnumerable<Knopf> Felder() { for (int i = 0; i < 7; i++) for (int j = 0; j < 2; j++) { int tag = i, h = j; yield return Zeigt($"feld{i}_{j}", "", () => (_tag, _haelfte, _einmal) = (tag, h, default), !Einmal && _tag == i && _haelfte == j); } }

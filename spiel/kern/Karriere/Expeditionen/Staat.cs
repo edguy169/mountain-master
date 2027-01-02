@@ -12,7 +12,8 @@ public sealed partial class Expeditionsthema
 
     private void VerbindeStaat() { Auf<VomBergZurueck>(m => BleibenSie(m.Fahrt)); K.Fragen.BeiAntwort("expeditionen/westen", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) BleibtImWesten(K.Spieler, q.Angabe); }); }
 
-    public bool StaatPlant(int wer) => K.Bestand.Finde(wer) is { } p && Startregeln.Staatskader(p.Kletterer.Land, K.Heute.Year) && Kader(wer) is { Ruht: false, Chef: > 0 };
+    public bool StaatPlant(int wer) => K.Bestand.Finde(wer) is { } p && Startregeln.Staatskader(p.Kletterer.Land, K.Heute.Year);      // auch wenn der Kader gerade niemanden an der Spitze hat oder ruht (F21)
+    public TextRef? DarfSelbstPlanen(int wer, string ziel) => StaatPlant(wer) && !K.Zeit.IstHausberg(wer, ziel) ? TextRef.Von("karriere_expeditionen.staat_plant") : null;
     private Vereinsstand? Kader(int wer) { string id = Verein(wer); return id.Length > 0 && Geber(id)?.Art == Geberart.Staat ? _vereine.GetValueOrDefault(id) : null; }
 
     // ---- Was am Anfang schon läuft (P230) ------------------------------------------------------------------------------------------------------------------------

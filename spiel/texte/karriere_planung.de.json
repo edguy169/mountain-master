@@ -1,4 +1,9 @@
 {
+  "karriere_planung.seilpartner_fehlt_mag_nicht": "{wer} kommt nicht mit, zwischen euch stimmt es gerade nicht.",
+  "karriere_planung.seilpartner_fehlt_unterwegs": "{wer} ist unterwegs und kommt nicht mit.",
+  "karriere_planung.seilpartner_fehlt_krank": "{wer} kann gerade nicht klettern und kommt nicht mit.",
+  "karriere_planung.seilpartner_nein": "{wer} sagt Nein, zwischen euch stimmt es gerade nicht.",
+  "karriere_planung.seilpartner_ja": "{wer} sagt Ja und kommt ab jetzt jede Woche mit.",
  "karriere_planung.frage_mitkommen": "{wer} fragt, ob du mitkommst. {ziel!der} im {monat}, {tage} {tage?Tag|Tage}, für dich rund {kosten} M.",
  "karriere_planung.frage_mitkommen_team": "{wer} fragt, ob du mitkommst. {ziel!der} im {monat}, {tage} {tage?Tag|Tage}, für dich rund {kosten} M. Dabei {leute?ist|sind} {mit}.",
  "karriere_planung.antwort_ja": "Zusagen",
@@ -311,5 +316,16 @@
  "karriere_planung.ziel_erreicht": "Das hattest du dir vorgenommen, und du hast es geschafft. {ziel}.",
  "karriere_planung.team_voll": "Für {ziel!den} {zahl?ist|sind} höchstens {zahl} {zahl?Person|Leute} erlaubt. Dein Team ist voll.",
  "karriere_planung.nur_mit_fuehrer": "Ohne Bergführer darf niemand auf {ziel!den}. Ihr nehmt einen von dort, das kostet {m} M.",
- "karriere_planung.platzt_kein_plan": "Die Fahrt {ziel!zu} fällt aus. {leiter} hat keinen Plan gefunden, mit dem ihr dort hinaufkommt."
+ "karriere_planung.platzt_kein_plan": "Die Fahrt {ziel!zu} fällt aus. {leiter} hat keinen Plan gefunden, mit dem ihr dort hinaufkommt.",
+ "karriere_planung.geld_weg_heim": "Dein Geld ist weg. Du fährst heim.",
+ "karriere_planung.geld_knapp_meer": "Bald reicht dein Geld nicht mehr für die Heimreise. Über das Meer kannst du nicht trampen, und sie kostet rund {kosten} M.",
+ "karriere_planung.warum_traum": "Davon träumst du seit Jahren.",
+ "karriere_planung.warum_projekt": "Das wäre etwas Großes.",
+ "karriere_planung.warum_erkundung": "Um sich erst einmal umzusehen.",
+ "karriere_planung.warum_merkliste": "Das hast du schon länger im Kopf.",
+ "karriere_planung.warum_ziel": "Das ist eines deiner Ziele.",
+ "karriere_planung.warum_mag": "So etwas kletterst du gern.",
+ "karriere_planung.warum_nah": "Das ist nah an zuhause.",
+ "karriere_planung.warum_passt": "Du bist gut genug dafür, und die Jahreszeit passt.",
+ "karriere_planung.weiter_bleiben_meer": "Hierbleiben, rund {kosten} M im Monat. Heb {heim} M für die Heimreise auf, über das Meer kannst du nicht trampen"
 }

@@ -49,7 +49,13 @@ public sealed partial class Geldthema
 
     public DateOnly Zahltag(Fahrt f) => Frist(f);
     public bool IstBezahlt(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) && k.Bezahlt;
-    public bool ReiseFrei(int fahrtNr, int wer) => _kassen.TryGetValue(fahrtNr, out var k) && Umsonst(k, wer);
+    public bool ReiseFrei(int fahrtNr, int wer) => ImKader(wer) || _kassen.TryGetValue(fahrtNr, out var k) && Umsonst(k, wer);      // für den Kader zahlt der Staat alles
+    public Reisezahler WerZahltReise(int fahrtNr, int wer) => ImKader(wer) ? Reisezahler.Staat : ReiseFrei(fahrtNr, wer) ? K.Expeditionen.Firmenfahrt(fahrtNr) ? Reisezahler.Firma : Reisezahler.Expedition : K.Leute.Startexpedition(fahrtNr) is not null ? Reisezahler.Expedition : Reisezahler.Selbst;
+    public int AusDerKasse(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) && k.Bezahlt && K.Fahrten.Finde(fahrtNr) is { } f ? ReisenAusDerKasse(f, k) + (f.Stand == Fahrtstand.Geplant ? Kosten(f, k).Summe : 0) : 0;
+    public void KasseBuchtUm(int fahrtNr, int mehr)
+    {
+        if (!_kassen.TryGetValue(fahrtNr, out var k) || K.Fahrten.Finde(fahrtNr) is not { } f) return; if (mehr < 0) { GibZurueck(k, 0, -mehr, false); return; } int rest = mehr - k.Nimm(0, mehr); if (rest > 0 && _geld.Finde(f.Leiter) is not null) Buche(f.Leiter, -rest, nameof(Zahlgrund.Reise));
+    }
     public double Lebenskosten(string land, int jahr) => R.Lebenskosten(land, jahr);
 
     // ---- Was es kostet ---------------------------------------------------------------------------------------------------------------
@@ -70,6 +76,8 @@ public sealed partial class Geldthema
         var g = K.Expeditionen.Genehmigung(leiter, ziel, abreise, leute, plan?.HochtraegerZahl ?? 0);
         if (g.Preis > 0) l.Add(new(Zahlgrund.Genehmigung, g.Preis));
         if (K.Expeditionen.FuehrerFehlt(ziel, abreise, Array.Empty<int>())) l.Add(new(Zahlgrund.Traeger, FuehrerVorOrt(ziel, abreise, bergtage)));
+        // Den Wetterbericht im Radio oder einen eigenen Wetterdienst zahlt man für jeden Tag am Berg (P80)
+        int wetter = art is Fahrtart.Klettergarten or Fahrtart.Abenteuer ? 0 : (int)Math.Round(bergtage * K.Expeditionen.Wetterkosten(plan?.Wetter ?? K.Expeditionen.Wettervorschlag(leiter, leute, plan?.Art ?? Expeditionsart.Alpinstil), jahr)); if (wetter > 0) l.Add(new(Zahlgrund.Wetter, wetter));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);
         double P(string n) => R.InStufen(n, jahr);
         double material = d.GetProperty("material_je_kopf").GetDouble() * P("material") + d.GetProperty("medizin_je_kopf").GetDouble() * P("medizin");
@@ -80,7 +88,9 @@ public sealed partial class Geldthema
         l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(material * alle - da * d.GetProperty("material_je_kopf").GetDouble() * P("material") * (leute + traeger) + P("funkstation") + d.GetProperty("handgeraete").GetInt32() * P("handgeraet") + traeger * x.HochtraegerAusruestung + (plan?.Flaschen ?? 0) * x.Flasche(jahr))));
         // Mit Krieg in der Gegend kosten Träger das Doppelte (P76)
         // Wo es Tragtiere gibt, mietet jeder Leiter welche, mit Yaks spart man ein Drittel (P349)
-        double mitTieren = K.Kern.Marschregeln.KostenMal(K.Zeit.Anmarsch(ziel, jahr).Tier);
+        var tier = K.Zeit.Anmarsch(ziel, jahr).Tier; double mitTieren = K.Kern.Marschregeln.KostenMal(tier);
+        // Nimmt der Leiter weniger Tiere, als etwas zu tragen hätten, spart er nur den Teil davon
+        if (plan?.Tiere is { } tiere && tier != Leiten.Tragtier.Keins && K.Kern.Marschregeln.Kolonne(K.Kern.Marschregeln.KgJeKopf * alle, tier, int.MaxValue).Tiere is > 0 and var hoechstens) mitTieren = 1 - (1 - mitTieren) * Math.Min(1, tiere / (double)hoechstens);
         l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * alle * (krieg ? 2 : 1)) + (plan is null ? 0 : (int)Math.Round(plan.Hochtraeger.Select((n, i) => n * K.Kern.Hochtraegerregeln.AmTag((Hochtraegerstufe)i)).Sum() * bergtage * (krieg ? 2 : 1)))));
         l.Add(new(Zahlgrund.Reise, Math.Max(0, (int)Math.Round(fracht * leute) + K.Zeit.GepaeckMehr(leiter, ziel, abreise, fracht)) + hinbringen + (posten == 0 ? 0 : (int)Math.Round(posten * (fracht + K.Zeit.Reise(leiter, ziel, abreise).Kosten)))));
         return new Fahrtkosten(l, (int)Math.Round(essen + material + fracht));
@@ -116,7 +126,7 @@ public sealed partial class Geldthema
 
     /// <summary>Wer eingeladen ist oder bezahlt wird, zahlt auch seine Reise nicht. Die kommt aus der Kasse (P149).</summary>
     private static bool Umsonst(Fahrtkasse k, int wer) => k.Beitrag.TryGetValue(wer, out var b) && b.Art is Beitragsart.Eingeladen or Beitragsart.Pro;
-    private int ReisenAusDerKasse(Fahrt f, Fahrtkasse k) => f.Leute.Where(w => Umsonst(k, w) && !ImKader(w)).Sum(w => K.Zeit.ReiseAusDerKasse(w, f.Ziel, f.Abreise));
+    private int ReisenAusDerKasse(Fahrt f, Fahrtkasse k) => f.Leute.Where(w => Umsonst(k, w) && !ImKader(w)).Sum(w => K.Zeit.Reisekosten(f, w));
     /// <summary>Was jeder in die Kasse zahlt, ohne seine eigene Reise und Ausrüstung.</summary>
     private SortedDictionary<int, int> Teile(Fahrt f, Fahrtkasse k)
     {
@@ -241,7 +251,7 @@ public sealed partial class Geldthema
     /// </summary>
     private void LohnZurueck(Fahrt f, int wer)
     {
-        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; GibZurueck(k, wer, (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.ReiseAusDerKasse(wer, f.Ziel, f.Abreise)), false);
+        if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.ContainsKey(wer) || !Umsonst(k, wer)) return; var (art, lohn) = k.Beitrag[wer]; GibZurueck(k, wer, (art == Beitragsart.Pro ? lohn : 0) + (ImKader(wer) ? 0 : K.Zeit.Reisekosten(f, wer)), false);
     }
     /// <summary>Etwas, das schon bezahlt war, kommt zurück. Jeder bekommt seinen Teil, und was darüber hinausgeht, war von den Geldgebern und kommt in den Topf.</summary>
     /// <param name="verloren">Es war der Teil, der bei einer Absage weg gewesen wäre, etwa die Gebühr.</param>

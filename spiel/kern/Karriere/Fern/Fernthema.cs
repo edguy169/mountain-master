@@ -27,7 +27,10 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
 
     // ---- Fragen --------------------------------------------------------------------------------------------------------------------------------------
 
-    public override bool HatBlatt(string ziel) => _regal.KarteVon(ziel) is { } k && WetterDa(k);
+    public override bool HatBlatt(string ziel) => _regal.KarteVon(ziel) is { } k && InDerWelt(ziel) && WetterDa(k);
+    /// <summary>Die Karten, die es beim Start dieser Karriere gab, null in alten Spielständen, bis sie das nächste Mal gespeichert werden.</summary>
+    private HashSet<string>? _welt;
+    public bool InDerWelt(string ziel) => _welt is null || _regal.KarteVon(ziel) is not { } k || _welt.Contains(k);
     /// <summary>Zu manchen neuen Karten fehlt in daten/wetter.json noch die Gegend. Ohne Wetter kann dort niemand rechnen.</summary>
     private bool WetterDa(string karte) { if (_wetterDa.TryGetValue(karte, out bool da)) return da; _wetter ??= new Wetter(K.Regeln.Daten["wetter"], 0); return _wetterDa[karte] = _regal.Kopf(karte)!.Ziele.Any(z => _wetter.ZoneAmBerg(z) is not null); }
 
@@ -79,7 +82,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
     {
         var ohne = gross ? K.Expeditionen.WerOhneGeht(f.Leiter, f.Leute, f.Ziel) : Array.Empty<int>(); bool flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : ohne.Count < f.Leute.Count);
         var mit = gross ? K.Expeditionen.Mitlauf(f.Nr) : null;
-        return new Fernfahrt { Dach = mit?.Dach ?? 0, Ausgemacht = mit?.Was, LeiterZuerst = mit is { } mi && K.Expeditionen.BestehtAufErsten(mi.Dach), HatTeam = gross && K.Expeditionen.TeamBei(f.Nr) > 0, Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+        return new Fernfahrt { Dach = mit?.Dach ?? 0, Ausgemacht = mit?.Was, LeiterZuerst = mit is { } mi && K.Expeditionen.BestehtAufErsten(mi.Dach), HatTeam = gross && K.Expeditionen.TeamBei(f.Nr) > 0, Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Wetter = gross && K.Expeditionen.Wetterquelle(f.Nr) is var wq && wq == Welt.Wetterquelle.EigenerDienst ? wq : null, Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
     }
 
     /// <summary>Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.</summary>
@@ -198,11 +201,11 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
 
     protected override void Schreibe(JsonObject teil)
     {
-        teil["fahrten"] = new JsonArray(_fahrten.Values.Select(x => (JsonNode?)x.Speichern()).ToArray()); var o = new JsonObject(); foreach (var g in _gegenden.Values) { g.Sichere(); if (!g.Zustand.Leer) o[g.Karte] = g.Zustand.Speichern(); } teil["berge"] = o; if (_bestzeit.Count > 0) teil["bestzeit"] = Bergzustand.Zahlen(_bestzeit.SelectMany(b => new[] { b.Key, b.Value })); if (_namen.Count > 0) teil["namen"] = new JsonArray(_namen.Select(n => (JsonNode?)n).ToArray());
+        teil["fahrten"] = new JsonArray(_fahrten.Values.Select(x => (JsonNode?)x.Speichern()).ToArray()); var o = new JsonObject(); foreach (var g in _gegenden.Values) { g.Sichere(); if (!g.Zustand.Leer) o[g.Karte] = g.Zustand.Speichern(); } teil["berge"] = o; teil["welt"] = new JsonArray((_welt ?? _regal.Karten.Select(x => x.Ordner)).Order(StringComparer.Ordinal).Select(x => (JsonNode?)x).ToArray()); if (_bestzeit.Count > 0) teil["bestzeit"] = Bergzustand.Zahlen(_bestzeit.SelectMany(b => new[] { b.Key, b.Value })); if (_namen.Count > 0) teil["namen"] = new JsonArray(_namen.Select(n => (JsonNode?)n).ToArray());
     }
     protected override void Lies(JsonObject teil)
     {
-        _fahrten.Clear(); foreach (var n in teil["fahrten"]!.AsArray()) { var x = Fernfahrt.Laden(n!.AsObject()); _fahrten[x.Nr] = x; } _gegenden.Clear(); foreach (var (karte, z) in teil["berge"]!.AsObject()) _gegenden[karte] = new Ferngegend(karte, Bergzustand.Laden(z!.AsObject()));
+        _welt = teil["welt"]?.AsArray().Select(x => x!.GetValue<string>()).ToHashSet(StringComparer.Ordinal); _fahrten.Clear(); foreach (var n in teil["fahrten"]!.AsArray()) { var x = Fernfahrt.Laden(n!.AsObject()); _fahrten[x.Nr] = x; } _gegenden.Clear(); foreach (var (karte, z) in teil["berge"]!.AsObject()) _gegenden[karte] = new Ferngegend(karte, Bergzustand.Laden(z!.AsObject()));
         _bestzeit.Clear(); if (teil["bestzeit"] is JsonArray bz) foreach (var (nr, h) in Bergzustand.Paare(bz)) _bestzeit[nr] = h;
         _namen.Clear(); _nummer.Clear(); foreach (var n in teil["namen"]?.AsArray() ?? new JsonArray()) { _nummer[n!.GetValue<string>()] = _namen.Count; _namen.Add(n.GetValue<string>()); }
     }

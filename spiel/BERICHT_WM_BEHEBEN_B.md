@@ -38,7 +38,7 @@ Alle 36 Nummern aus der Tabelle sind behoben. Alles unter „Dazu“ ist gebaut:
 
 ## Geprüft
 
-Eine Karriere von 1963 bis 2000 lief ohne Absturz, mit 74 Mal Speichern und Laden. Dazu liefen die betroffenen Prüfungen. Rot sind nur `VereineTests` (siehe oben) und eine Prüfung der Abenteuersätze, an denen TEXTE gerade arbeitet. Einen Gesamtlauf gab es nicht.
+Eine Karriere von 1963 bis 2000 lief ohne Absturz, mit 74 Mal Speichern und Laden. Dazu liefen die betroffenen Prüfungen. Rot sind `VereineTests` (siehe oben) und eine Prüfung der Abenteuersätze, an denen TEXTE gerade arbeitet. Seit dem letzten Zusammenführen ist auch `BekannteTests` rot, weil die neue Frage zum Alpenverein (WM-LÜCKEN A) noch nicht in der Ereignisliste steht. Einen Gesamtlauf gab es nicht.
 
 ## Jede Nummer
 

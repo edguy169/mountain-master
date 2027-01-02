@@ -106,7 +106,7 @@ public sealed class EinstellungenSeite : WerteSeite
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText), new Angabe("meldung", Typ.Text, "Satz, wenn sich die Einstellungen nicht speichern ließen, sonst leer"))
     {
         MitMenue();
-        Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte)", _ => null, SeitenHilfe.ZeileAendern);   // Arbeit in BeiAuswahl
+        Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile, sprache, einheiten, anzeige oder routennamen (Antwort texte und werte)", _ => null, SeitenHilfe.ZeileAendern);   // Arbeit in BeiAuswahl
         Auswahl("zurueck", "Back (Antwort zeige mit der Seite davor)", _ => kern.Ablauf.VorDenEinstellungen);
     }
 
@@ -124,6 +124,7 @@ public sealed class EinstellungenSeite : WerteSeite
             case "sprache": e.Sprache = Naechster(Einstellungen.Waehlbar, e.Sprache, richtung); Kern.Texte.WaehleSprache(e.Sprache); break;
             case "einheiten": e.Einheiten = Naechster(Einstellungen.AlleEinheiten, e.Einheiten, richtung); break;
             case "anzeige": e.Anzeige = Naechster(Einstellungen.AlleAnzeigen, e.Anzeige, richtung); Kern.AnzeigeGewechselt(); break;
+            case "routennamen": e.EchteRoutennamen = !e.EchteRoutennamen; break;
             default: return;
         }
         _gespeichert = e.Speichere();
@@ -147,7 +148,8 @@ public sealed class EinstellungenSeite : WerteSeite
             // Solange es nur eine Sprache gibt, ist da nichts zu wählen, und die Zeile fehlt
             ["zeilen"] = new JsonArray((Einstellungen.Waehlbar.Count > 1 ? new[] { Zeile("sprache", "einstellungen.sprache", e.Sprache == "de" ? "einstellungen.name_de" : "einstellungen.name_en") } : Array.Empty<JsonObject>()).Concat(new[] {
                 Zeile("einheiten", "einstellungen.einheiten", e.Einheiten == Einstellungen.EinheitenFuss ? "einstellungen.fuss" : "einstellungen.meter"),
-                Zeile("anzeige", "einstellungen.anzeige", e.Anzeige == Einstellungen.AnzeigeFenster ? "einstellungen.fenster" : "einstellungen.vollbild") }).ToArray<JsonNode?>()),
+                Zeile("anzeige", "einstellungen.anzeige", e.Anzeige == Einstellungen.AnzeigeFenster ? "einstellungen.fenster" : "einstellungen.vollbild"),
+                Zeile("routennamen", "einstellungen.routennamen", e.EchteRoutennamen ? "einstellungen.namen_echt" : "einstellungen.namen_spiel") }).ToArray<JsonNode?>()),
             ["meldung"] = _gespeichert ? "" : Kern.Texte.Hole("einstellungen.nicht_gespeichert"),
         };
     }

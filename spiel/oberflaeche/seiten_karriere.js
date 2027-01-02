@@ -8,6 +8,19 @@
 
   // ---- Rahmen: links das Menü, oben Datum, Ort, Geld und die Zeit ----
   var NAVZEICHEN = { karriere_zuhause: 'haus', karriere_welt: 'tour', karriere_person: 'leute', karriere_vorhaben: 'plan', karriere_reise: 'zelt' };
+  /** "To a date": ein Knopf, hinter dem der Kalender des Rechners aufgeht. */
+  function datumsfeld(seite, z) {
+    var e = h('input', '.datumwahl', { type: 'date', min: z.ab, max: z.hoechstens, tabindex: -1, 'aria-label': z.datum });
+    e.addEventListener('change', function () { if (e.value) Bruecke.senden(seite, 'weiter_bis', { datum: e.value }); });
+    return h('span', '.bisdatum', null, [h('button', '.klein', { aus: !z.frei, merk: 'bisdatum', bei: function () { if (e.showPicker) e.showPicker(); else e.click(); } }, z.datum), e]);
+  }
+  /** Bei was das Spiel anhält. Was sich nicht abschalten lässt, steht nicht da. */
+  function anhalten(d) {
+    var l = (d.halte || []).filter(function (x) { return !x.fest; });
+    return l.length ? h('div', '.anhalten', null, [h('span', '.ueber', null, d.halte_titel)].concat(l.map(function (x) {
+      return h('button', '.haken', { bei: s('karriere_zuhause', 'halt_setzen', { grund: x.grund, an: !x.an }), role: 'checkbox', 'aria-checked': x.an ? 'true' : 'false', merk: 'halt' + x.grund }, [h('span', '.kaestchen', null, x.an ? B.zeichen('ok', 14, 3) : null), x.name]);
+    }))) : null;
+  }
   function rahmen(seite, d, inhalt) {
     var k = d.kopf, z = k.zeit;
     return h('div', '.tour.wm', null, [
@@ -22,6 +35,7 @@
           h('div', '.rechtsoben', null, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
             k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
+            z.monat ? h('button', '.klein', { bei: s(seite, 'weiter', { tage: z.monat_tage }), aus: !z.frei, merk: 'monat' }, z.monat) : null, z.datum ? datumsfeld(seite, z) : null,
             h('button', '.zeitknopf', { bei: s(seite, 'bis_etwas_passiert'), aus: !z.frei, merk: 'bis' }, [z.bis, B.zeichen('vor', 18, 1.8)])],
             h('button', '.menuezeichen', { bei: s(seite, 'menue'), beschriftung: t('seite.alle_menue'), merk: 'menue' }, B.zeichen('menue', 22, 1.7))
           ])
@@ -113,7 +127,7 @@
     return h('section', '.kasten.woche', null, [h('div', '.kastenkopf', null, h('h2', '', null, t('karriere_zuhause.woche'))), h('div', '.tage', null, d.woche.map(function (w) {
       function feld(x, arbeit) { return x && x.was ? h('span', '.tat.t-' + (arbeit ? 'arbeit' : x.was), null, x.name) : null; }
       return h('div', w.abstand === 0 ? '.tag.heute' : '.tag', null, [h('span', '.welcher', null, [w.tag, h('small', '', null, w.datum)]), w.arbeit && w.erste.was !== 'fahrt' ? feld({ was: 'arbeit', name: t('karriere_zuhause.tat_arbeit') }, true) : null, feld(w.erste), feld(w.zweite)]);
-    })), h('div', '.unten', null, hol(d, 'wege').knoepfe.map(function (k) { return knopf('karriere_zuhause', k); }))]);
+    })), h('div', '.unten', null, hol(d, 'wege').knoepfe.map(function (k) { return knopf('karriere_zuhause', k); })), anhalten(d)]);
   }
   B.seiten.karriere_zuhause = function (d) {
     var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));

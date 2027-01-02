@@ -9,7 +9,7 @@ internal static class Beziehungsprobe
 {
     /// <summary>Niemand plant etwas, bis man es selbst sagt. Bedeutung, Traum und Ziele setzt die Prüfung.</summary>
     internal sealed class Ruhig : Thema, IPlanung
-    {
+    { public bool FragtSeilpartner(int x) => true;
         public override string Kennung => "planung";
         public readonly Dictionary<int, Bedeutung> Wichtig = new();
         public readonly Dictionary<int, string> Traum = new(), Plan = new();
