@@ -84,3 +84,48 @@ Dazu "Alois says: That's too dangerous for me." ohne Angabe, was (Art 21).
   F-N Nachtrag (31.3.1992, Anmarsch Ama Dablam): Home zeigt "At Ama Dablam", 1 day / 1 week / Until something happens alle grau, "What now?" nennt nur Meru Peak und Training; der noetige Knopf "Into base camp" liegt allein auf der Trip-Seite. Fotos k3b/181,182.
   F-AH Nachtrag: bei Tour-Einladungen ("asks if you want to come along") steht es richtig da: "Say yes and cancel: Meru Peak". Nur die Expeditions-Zusage "I'm in" sagt nichts.
 - V-2 (Verdacht B, Art 12): Rosengartenspitze Steger, 15.10.1992: Bericht "rescued", Time 20 days 8 hours, Highest point 1,975 m (= Start), keine Verletzung, keine Erfrierung, Rettung 4.11. Mein Autospiel hat unterwegs vermutlich immer die erste Wahl gedrueckt (Warten); nicht nachgestellt.
+  F-U Nachtrag (zweimal): Renato, Meru: Bericht "Deaths You (rockfall, 13 May, 9 pm)", "Time 9 days"; Endseite und Kopfzeile "died on Sunday, 23 May 1999".
+
+## F-AI (Schwere A, Art 12/Spielstand): Nach dem Tod am Berg lebt die Figur wieder, wenn das Spiel hart endet
+- Erlebt: Endbildschirm "You died on Meru Peak". Spiel hart beendet (Absturz, Task beendet, Strom weg) und neu geöffnet: Home, "At Meru Peak, rested", Reise "Pack", "Start climb" geht, ein Tag später zweite Todesmeldung.
+- Nachstellen: redwm/b1/stand_tot_wieder_lebend.json.gz entpacken, als "Erika Weber, 1966-09-17 (1).json" laden. Zweimal vorher so gesehen.
+- Gemessen (Änderungszeit der Datei): Start climb speichert, "1 day" (Todestag) speichert, "Next" auf dem Bericht speichert nicht, erst "Quit" im Menü schreibt 18 Sept mit Tod.
+- Im gespeicherten Stand: stand.koerper[1].tot=8, expedition.heute 717961, karriere.heute 717960. Die Karriere weiß noch nichts vom Tod.
+- Ursache (Lesen + Messung): "vorspulen" ist als Entscheidung gemeldet (AufTour.cs:44) und speichert direkt nach dem Tag; die Karriere übernimmt den Tod erst beim Klick "Next" danach, und der ist eine Auswahl ohne Speichern (SeitenHilfe.cs:112/132).
+- Wo noch: gleiche Stelle für alles, was erst beim "Next" nach dem Bericht in die Karriere geht (Verletzung, Gipfel, Tod der Begleiter): nicht geprüft. Über "Quit" oder Fenster schließen wird gespeichert (Beende, SpielkernSeiten.cs:184ff); Fenster schließen in der Windows-App nicht geprüft.
+- Vorschlag: Nach jedem Klick speichern, mit dem eine Tour endet (auch "Next" vom Bericht); beim Laden eines Stands mit toter Figur direkt zum Endbildschirm.
+- F-T Nachtrag (k5, Luciano Pace, Aug 1966): drittes Mal, diesmal als Mitfahrer in einer 6er Expedition (Elio Berti leitet, Mount Saint Elias). Bericht "No way to go on", "Next" wirft dieselbe InvalidOperationException (SpielkernExpedition.cs:80), Figur hängt fest. Stand unten: lädt man neu, was dann?
+- F-T Nachtrag 2: nach Beenden und neu Laden steht die Figur wieder "At the foot of the mountain, Pack", man kommt also nur über einen Neustart heraus, die Expedition läuft dann noch einmal. Vorher ist das Spiel tot.
+
+## V-3 (Verdacht, wäre A; Art 6/7): Figur verhungert im Basislager ohne Frage
+- k5 Luciano Pace, Denali West Rib, 1967: ab Juli "Food is running low", Vorräte "Food 0 days" im Basislager, Lager 1 mit "Food for 24 days". Zeilen "hunger, mild" (3.8.), "moderate" (8.8.), "severe" (18.8.), Tod 27.8. "starvation". In keinem Bildschirm eine Frage dazu, kein Rat, wie man ans Essen kommt.
+- Selbstspieler drückte nur "Until something happens"; nicht gezielt nachgestellt (kein Stand davor), darum Verdacht. Bildschirme: /home/claude/b1/k5/texte.txt.
+- Vorschlag: bei 0 Tagen Essen oder Hunger beim Spieler anhalten und fragen (absteigen, Essen holen, heim).
+- F-AI zweites Mal von selbst (k5, Luciano Pace, Hungertod Denali): Endbildschirm 30.8.1967 gesehen, Server beendet, neu geladen: Home "Sunday, 27 August 1967, At Denali, rested", Knopf "Go home". Stand /home/claude/b1/k5_tot.json.
+
+## F-AJ (B, Art 6/21): Staatskletterer aus der Sowjetunion haben am zweiten Tag eine gebuchte Fahrt, nach der sie nie gefragt wurden
+- 2 von 2 Figuren (k6 Marat Kadyrov, Kirgisien, Saat 7: Tetnuldi Juli 1963; k7 Merab Tsereteli, Georgien, Saat 21: Janga 1. bis 21. Juli 1963): 2.1.1963 "Your next trip", Zahlungsfristen 2.5. und 6.6., Kosten 7.359 M bei 1.920 M auf der Bank. Keine Post, kein Satz, wer das angesetzt hat; bei Marat nur "How do you want to go to Tetnuldi". Absagen nur selbst über die Reiseseite "Cancel the trip".
+- Erwartet: ein Satz, dass der Verband ihn aufstellt, und Ja/Nein (oder klar: muss mit, dann auch klar, wer zahlt).
+- Ursache (gelesen, nicht gemessen): Staat.cs SommerInDerUnion setzt Gruppen an und nimmt die Spielerfigur mit.
+- Wo noch: Sommerlager, Meisterschaft, Gegenbesuch in derselben Datei; DDR, Polen, Tschechoslowakei nicht geprüft.
+- Vorschlag: für die Spielerfigur wie eine Einladung behandeln.
+
+## F-AK (C, Art 16): "Random talent" kann den schon gewählten Charakter ungültig machen
+- Schritt 3 "Random talent" ändert den Schwerpunkt; auf Schritt 4 ist dann "Done" grau, unten steht "Rock purist needs the talent focus rock and big wall" (k8, Max Brunner, Saat 5). Der Hinweis steht ganz unten unter der langen Liste.
+- Vorschlag: beim Würfeln des Talents unpassende Eigenschaften ersetzen, oder den Grund neben "Done" zeigen.
+
+## F-AL (C, Art 29): verheirateter Mann hat sonntags "Meeting someone" im Wochenplan
+- k8 Max Brunner, verheiratet mit Anna Meyer seit 1969, Woche und Home "Sun · Meeting someone". Das Feld war vorher die Verabredung mit Anna ("Dinner"). Auf der Wochenseite gibt es keinen Knopf mehr dafür.
+- Vorschlag: nach dem Zusammenziehen als "Time with Anna" zeigen.
+- Notiz Art 7: "Talk about a child" antwortet nur damit, dass der Knopf jetzt "No child for now" heißt.
+- F-AI wo noch (gemessen an der Änderungszeit, k8): auch "Talk about a child" auf der Familienseite wird erst beim "Quit" gespeichert. Nach hartem Beenden war der Kinderwunsch weg.
+- Alter 45: k8 Max Brunner, 23 im Jahr 1963, 46 im September 1985, Fabrik, verheiratet seit 1969, nie selbst am Berg. Speicher des Kerns: 0,8 GB nach Laden, 3 bis 4,4 GB nach 4 bis 6 Spieljahren ohne eigene Tour.
+- Lebenslauf verheiratet mit Kind: k9 Hermann Gisler, Hochzeit 1.9.1965, Tochter Hanna (Juni 1968), Stand Januar 1971, Fabrik, ohne eigene Tour.
+
+## F-AM (C, Art 21): Tagebuch "Back from the Matterhorn. We were on top. I'll tell you about it when we meet." ohne Namen
+- k8 Max Brunner und k9 Hermann Gisler, beide nie am Berg. Steht unter "Your diary" auf der Familienseite, mehrfach (Matterhorn, Jungfrau, Großglockner, Asselstein). Wer schreibt, steht nicht dabei. Bild k9/familie.png.
+- Vorschlag: Name davor ("Giulio: Back from ...").
+
+## F-AN (C, Art 29/20): Tag mit der Tochter gesperrt, Begründung "still too young to climb"
+- k9, Hanna 2 Jahre: Knopf "Spend 23 January together" grau, daneben "still too young to climb". Der Knopf sagt nichts von Klettern. Darüber "Old enough for easy walks at 7."
+- Vorschlag: Knopf "Take Hanna climbing on 23 January", oder Zeit zusammen auch ohne Klettern erlauben.
