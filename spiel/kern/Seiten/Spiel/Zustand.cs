@@ -165,6 +165,8 @@ public sealed class Tourstand
     /// <summary>Zurück am Ausgangspunkt, was noch kommt, ist offen (SPIELTEST-2, Punkt 6).</summary>
     public string Ruf { get; set; } = "";
     public string Gruppenfrage { get; set; } = ""; public List<string> Gruppengruende { get; set; } = new();
+    /// <summary>Der Weg, den ein Begleiter statt der Idee des Spielers vorschlägt, und sein Knopf dazu (P182). Ohne Gegenvorschlag leer.</summary>
+    public Planlinie? Gegenweg { get; set; } public string Gegenknopf { get; set; } = "";
     public List<int> Ohne { get; set; } = new();
     public bool Zurueck { get; set; }
     /// <summary>Wer vom Team nicht mehr dabei ist und warum (FIX-14, Punkte 1 bis 3).</summary>
