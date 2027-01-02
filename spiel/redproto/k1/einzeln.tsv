@@ -193,3 +193,48 @@
 269	bewegung.json teil_fehlt	-2,25	stimmt
 270	bewegung.json fehler_mal schnell	1,25	stimmt
 271	bewegung.json fels_nass	-1,4	stimmt
+272	bewegung.json punkte fels_vereist, ohne_eisen	-1 oder -3	stimmt
+273	bewegung.json fels_bruechig -0,5; griff_bricht	Abzug und Griffe	stimmt
+274	bewegung.json klamme_finger	-0,5 bei großer Kälte	stimmt
+275	bewegung.json eis_sehr_kalt, eis_weich, eis_duenn, blankeis, neuschnee, gute_stufen	Werte wie im Konzept	stimmt
+276	bewegung.json ohne_steigeisen -4 ab 35, angeschlagen -0,5	Werte wie im Konzept	stimmt
+277	bewegung.json eis_ohne_geraete_ab_5, ohne_eisgeraete_mal 3	-1, -2, -3 und dreimal so lang	stimmt
+278	bewegung.json firn_griffig, schnee_weich, bruchharsch	Werte wie im Konzept	stimmt
+279	koerper.json hoehe abzug_klettern	Tabelle wie im Konzept	stimmt
+280	koerper.json mehrverbrauch_nach_koennen	1,25 bis 0,68	stimmt
+281	koerper.json mit_flasche_mal 0,5	halber Abzug	stimmt
+282	koerper.json je_1000_m_nicht_angepasst, angepasst_hoechstens_m	1 Punkt, bis 7.000 m	stimmt
+283	koerper.json hoehe_ohne/mit_flasche, zusatz_je_stunde	Werte wie im Konzept	stimmt
+285	koerper.json gehen_oben ab 6400 mal 0,72	rund 70 Prozent	stimmt
+287	koerper.json nacht_ohne/mit_flasche	Werte wie im Konzept	stimmt
+288	bewegung.json sturz_im_firn, kraft_haelt_je_punkt	Eis und Kraft halten	stimmt
+289	koerper.json verfassung	40, 20, 10	stimmt
+290	Unterwegs.cs:50-58; entscheiden verirren	5 Prozent, je Punkt ein Drittel, Nacht Nebel Sturm	stimmt
+291	wissen_lernen.json risikoeinschaetzung; Gefahrenlage.cs:346	Erkennchance je Punkt, das Achtel je Punkt nicht nachgemessen	offen
+292	bewegung.json mischung_weg/schnee/fels/eis	Anteile wie im Konzept	stimmt
+294	bewegung.json notbehelf -1	1 statt 2,25	stimmt
+295	Lagerregeln.cs:219 ReichtMal	Essen und Gas reichen länger	stimmt
+296	lager.json ueberleben_hoechstens_weniger 0,25; ExpeditionNot.cs:89-105	ein Viertel weniger Schaden, freischaufeln, abspannen	stimmt
+297	koerper.json erholung platz	Werte wie im Konzept	stimmt
+299	koerper.json energie boden_je_stunde	Werte wie im Konzept	stimmt
+300	schnee.json tiefe_ab_cm	10, 30, 70, 110	stimmt
+301	koerper.json spuren_je_stunde; bewegung.json spuren_mal, in_der_spur_mal	Tabelle wie im Konzept	stimmt
+302	koerper.json spuren_je_stunde erster bis vierter	Tabelle wie im Konzept	stimmt
+303	Spurrechnung langsam wie der Erste, Mittel beim Abwechseln	folgt aus der Tabelle	stimmt
+304	schnee.json spur; Spuren.cs	unter 10 bleibt, 10 bis 30 zu ahnen, über 30 weg	stimmt
+305	schnee.json wind_cm_am_tag, weg_nach_tagen 42	Werte wie im Konzept	stimmt
+306	UnterwegsWurf.cs:57 ZuAhnen gewürfelt	Orientierung entscheidet	stimmt
+307	koerper.json fehlversuch 3	3 Energie	stimmt
+308	koerper.json ausdauer_klettern_je_stunde	Werte wie im Konzept	stimmt
+309	Koerperregeln.cs:268-280 PauseBringt	8, 4, 4, 2, in der Höhe weniger	stimmt
+312	Unterwegs.cs:114-140	Besserer vor, Nachsteiger plus 1, gleichzeitig der Schwächere	stimmt
+313	Unterwegs.cs:134; koerper ziehen 4, wird_gezogen 2; ziehen_minuten 20	Ziehen wie im Konzept	stimmt
+314	Unterwegs.cs:138	Sturz des Zweiten harmlos	stimmt
+315	Unterwegs.cs:133-138	Quergang kein Bonus, pendelt	stimmt
+316	bewegung.json abklettern; Unterwegs.cs:117	halber Punkt, 1,2-mal, Besserer zuletzt	stimmt
+317	Zeit ist das Maximum aller	Langsamere bestimmt	stimmt
+319	werte_nach_jahr.json umschwung_merkt_stunden_vorher	4, 2, 1 Stunden	stimmt
+332	Koerperregeln.cs ohne Essen weniger Erholung	keine Grenze der Wachzeit	stimmt
+333	koerper.json auszehrung	Werte wie im Konzept	stimmt
+334	koerper.json mit_flasche_mal, zurueck_je_woche, nie_unter	Werte wie im Konzept	stimmt
+337	koerper.json kaelte frost_je_stunde	Tabelle wie im Konzept	stimmt
