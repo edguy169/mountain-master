@@ -153,3 +153,43 @@
 212	UnterwegsWurf.cs:61-62, 460-464	beide doppelt, Helfer mit voller Last	stimmt
 213	Abzuege.cs:177-182 KannAbseilen	Ausnahmen wie im Konzept	stimmt
 214	Abzuege.cs:184-189 WillHinunter; KoerperAbfragen EntscheidetMit	sofort hinunter, Benommene entscheiden nicht	stimmt
+223	wetter.json zonen 208, 94 Großwetterlagen, je Monat	mehr Zonen als das Konzept nennt (186/71), weil mehr Gebiete dazukamen	stimmt
+224	Wetter.cs, Vorhersage nach Risikoeinschätzung	Vorhersage kann falsch sein, Wetter bleibt	stimmt
+225	Wetter.cs:309 Südhalbkugel um sechs Monate	Jahreszeiten gedreht	stimmt
+226	Kartenwerte nicht auf 9 und 10 durchgezählt	Werte 1 bis 10 geladen	offen
+227	Berg.Schwer fest, Umstände als Punktabzüge	Feldwert ändert sich nie	stimmt
+232	ausruestung.json haelt; bewegung.json bohrhaken_haelt	Haltewerte wie im Konzept	stimmt
+233	ausruestung.json sturz je Seil; Sicherung.cs:115-135	Sturzfolgen wie im Konzept	stimmt
+234	bewegung.json bruechig_haelt_mal 0,6	brüchig 0,6-mal	stimmt
+235	Sicherung.cs:133 je_ausgerissenes_mal 2	je Teil doppelt	stimmt
+236	Sicherung.cs:120-126 Stand zwei Teile	Stand hält, sonst Absturz der Seilschaft	stimmt
+237	bewegung.json eisen_minuten, bohrhaken, riss_dauer_mal, steckt	Minuten wie im Konzept	stimmt
+238	bewegung.json minuten_leicht/normal/schwer	15, 30, 60	stimmt
+239	Sicherung.cs:67-68 Wagemut und Gangart	Zeit durch Charakterwert und Tempo	stimmt
+240	Sicherung Zeit gegen 30 Minuten in Kletterzeit; SicherungTests (grün)	Mehr oder Weniger kommt dazu	stimmt
+241	Sicherung.cs:120 es zählt nur, was unter ihm steckt	kurz nach dem Stand fast nichts	stimmt
+242	SicherungTests Z.24-40 (grün)	Todeswerte je Risse und Jahr	stimmt
+243	Sicherung.cs:92 riss 4 gibt Bohrhaken	nur wo sonst nichts hineingeht	stimmt
+246	SicherungTests Abseilen; bewegung.json abseilen	1 zu 50.000, Faktoren	stimmt
+247	bewegung.json chance klappt	Werte wie im Konzept	stimmt
+248	folgt aus klappt; BewegungTests Chance	fünf Versuche	stimmt
+249	bewegung.json chance sturz	Werte wie im Konzept	stimmt
+250	bewegung.json etappen stelle_m 100	Stelle 100 m	stimmt
+251	bewegung.json fehlversuch_minuten 25	25 Minuten	stimmt
+252	bewegung.json ohne_seil_absturz	Werte wie im Konzept	stimmt
+253	bewegung.json ohne_seil_nur_verletzt_bis_m/schwer_bis_m	5 und 10 m	stimmt
+254	bewegung.json immer_ab 3	drei Punkte besser kein Fehler	stimmt
+255	Bewegungsregeln.cs:236 NervenAbzug	Werte, bei +1 zwei Drittel, ab +3 nichts	stimmt
+256	bewegung.json haelt_sich; UnterwegsWurf.cs:189	98/90/75, Stein wirft aus der Wand	stimmt
+260	bewegung.json griff_bricht je_100_m	0,02 bis 2 Prozent	stimmt
+261	bewegung.json mischung_koennen	Anteile wie im Konzept	stimmt
+262	Stellenrechnung.cs:105 schwächere Seite zwei Drittel	Anteil zählt nur für die Zeit	stimmt
+263	bewegung.json eisanteil	Wetter und Jahreszeit verschieben	stimmt
+264	koerper.json energie_abzug_klettern	-0,5 bis -2,5	stimmt
+265	bewegung.json punkte sturm	-1,5	stimmt
+266	bewegung.json punkte dunkel	-1 oder -0,5	stimmt
+267	Stellenrechnung.cs:110 LastSchwer	schwerer Rucksack -0,5	stimmt
+268	bewegung.json einueben	+0,5 bis +2,5	stimmt
+269	bewegung.json teil_fehlt	-2,25	stimmt
+270	bewegung.json fehler_mal schnell	1,25	stimmt
+271	bewegung.json fels_nass	-1,4	stimmt

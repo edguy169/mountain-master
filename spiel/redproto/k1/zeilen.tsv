@@ -221,55 +221,55 @@ K219	P326, P178	Versorgt (verbunden oder geschient und warm) hält eine Spalte l
 K220	P96	Probe an echten Zeiten (Mont Blanc 3:23, Eiger Steck 2:43, zu zweit 3:23, Messner und Habeler 8:10, 1950 14:20, Matterhorn 1:38, Everest 7:55)	nicht geprueft, Probelauf (Liste: Kommt noch)	Probelauf, kein Spielerteil (S7.1)	Probe	offen: Eichprobe, ist als Paket S7.1 geplant
 K221	P71	Schnell: Energie 1,5-mal, je Punkt Ausdauer über 4 0,05 weniger (10 gleich 1,2); Fehler 1,25-mal; Gefahren nach Zeit; Lawine selbst auslösen 1,35-mal	ja laut Liste (nachgerechnet)	Tempo nicht waehlbar (F10)	einzeln	Fund F10
 K222	P71	Vorsichtig: Zeit 1,5-mal, Energie 1,1-mal, Fehler 0,7-mal; nur wo mindestens zwei Punkte besser	ja laut Liste (nachgerechnet)	Tempo nicht waehlbar (F10)	einzeln	Fund F10
-K223	P11	Wetter je Zone, 186 Zonen, 71 Großwetterlagen, Monatswerte	ja laut Liste (gelesen)	Wetter als Saetze und Vorhersage	Gruppe	stimmt
-K224	P11	Vorhersage kann falsch sein, das Wetter selbst ändert sich nicht	ja laut Liste (nachgerechnet)	Wetter als Saetze und Vorhersage	Gruppe	stimmt
-K225	P246, P11	Jahreszeiten im Süden gedreht	ja laut Liste (gelesen)	Wetter als Saetze und Vorhersage	Gruppe	stimmt
-K226	§18	Feldwerte 1 bis 10, 0 heißt nicht gebraucht; 9 nur mit Beleg, 10 auf keiner Route	ja laut Liste (nachgerechnet)	Wetter als Saetze und Vorhersage	Gruppe	stimmt
-K227	§18.3	Steinschlag, Wetter, Höhe, Müdigkeit, Jahr ändern den Feldwert nicht	ja laut Liste (nachgerechnet)	Wetter als Saetze und Vorhersage	Gruppe	stimmt
+K223	P11	Wetter je Zone, 186 Zonen, 71 Großwetterlagen, Monatswerte	selbst nachgesehen: wetter.json zonen 208, 94 Großwetterlagen, je Monat	mehr Zonen als das Konzept nennt (186/71), weil mehr Gebiete dazukamen	einzeln	stimmt
+K224	P11	Vorhersage kann falsch sein, das Wetter selbst ändert sich nicht	selbst nachgesehen: Wetter.cs, Vorhersage nach Risikoeinschätzung	Vorhersage kann falsch sein, Wetter bleibt	einzeln	stimmt
+K225	P246, P11	Jahreszeiten im Süden gedreht	selbst nachgesehen: Wetter.cs:309 Südhalbkugel um sechs Monate	Jahreszeiten gedreht	einzeln	stimmt
+K226	§18	Feldwerte 1 bis 10, 0 heißt nicht gebraucht; 9 nur mit Beleg, 10 auf keiner Route	selbst nachgesehen: Kartenwerte nicht auf 9 und 10 durchgezählt	Werte 1 bis 10 geladen	einzeln	offen
+K227	§18.3	Steinschlag, Wetter, Höhe, Müdigkeit, Jahr ändern den Feldwert nicht	selbst nachgesehen: Berg.Schwer fest, Umstände als Punktabzüge	Feldwert ändert sich nie	einzeln	stimmt
 K228	P37	Seilarten Tempo: ohne Seil 0,4-mal, gleichzeitig halb so lang wie gesichert	ja laut Liste (nachgerechnet)	Seil ja oder nein waehlbar, Wechsel am Berg gefragt	einzeln	stimmt
 K229	P37	Gleichzeitig hält: Grat mit Zacken 85 %, Haken dazwischen je 25 m nach P124, weicher Firn 40 bis 60 %, harter Firn oder Eis 10 %, glatte Wand 5 %	ja laut Liste (nachgerechnet)	Seil ja oder nein waehlbar, Wechsel am Berg gefragt	einzeln	stimmt
 K230	P37	Unter etwa 50 % ist das Seil schlechter als keins; Kletterer schätzt den Halt selbst und kann sich irren	ja laut Liste (gelesen)	Seil ja oder nein waehlbar, Wechsel am Berg gefragt	einzeln	stimmt
 K231	P37	Wechsel der Sicherung kostet Zeit (entschieden 5 Minuten)	ja laut Liste (nachgerechnet)	Seil ja oder nein waehlbar, Wechsel am Berg gefragt	einzeln	stimmt
-K232	P124	Haken halten 1963, 1980, 2000: gute Risse 70, 90, 95; dünne 45, 70, 80; kaum 15, 30, 40; Bohrhaken 80, 95, 99; Klemmkeile 78, 55, 21	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K233	P124	Gehaltener Sturz: nichts 63, 75, 80; leicht 25, 20, 16,7; schwer 10, 4,5, 3; tot 2, 0,5, 0,3 %, hängt am Seil	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K234	P124	Brüchiger Fels: jedes Teil hält 0,6-mal so oft	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K235	P124	Jedes ausgerissene Teil verdoppelt die Chance auf schwer verletzt oder tot	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K236	P124	Reißen alle, muss der Stand halten, zwei Teile, versagt nur, wenn beide reißen, dann fällt die ganze Seilschaft	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K237	P124	Minuten je Teil: Haken und Eishaken 1963 5, 1980 3, ab 2000 2, Bohrhaken 40, steckt schon 0,5; dünne Risse 1,5-mal, kaum Risse und dünnes Eis 3-mal, nicht bei Bohrhaken und Steckenden	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K238	P124	Zeit fürs Sichern je 50 m: leicht (2 Punkte besser) 15, normal 30, schwer (gleich oder schlechter) 60 Minuten	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K239	P124	Geteilt durch Gefahrwert: waghalsig 1,4, vorsichtig 0,77, dazu ehrgeizig, abenteuerlustig, stur; schnell wie waghalsig, vorsichtig wie vorsichtig	ja laut Liste (gelesen)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K240	P124, P96	30 Minuten je Seillänge stecken schon in der Kletterzeit, Mehr oder Weniger kommt dazu	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K241	P124	Beim Sturz zählt nur, was bis dahin unter ihm steckt	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K242	P124	Vorsteiger stirbt bei Sturz in festem Fels: gute Risse 5, 0,7, 0,3; dünne 17, 2,4, 0,8; kaum 63, 32, 15 %	ja laut Liste (nachgerechnet)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
-K243	P124	Bohrhaken setzt er nur, wo sonst nichts hineingeht und er weiter will	ja laut Liste (gelesen)	Keine Wahl ausser Haken ja oder nein. Sturz und Haken als Satz	Gruppe	stimmt
+K232	P124	Haken halten 1963, 1980, 2000: gute Risse 70, 90, 95; dünne 45, 70, 80; kaum 15, 30, 40; Bohrhaken 80, 95, 99; Klemmkeile 78, 55, 21	selbst nachgesehen: ausruestung.json haelt; bewegung.json bohrhaken_haelt	Haltewerte wie im Konzept	einzeln	stimmt
+K233	P124	Gehaltener Sturz: nichts 63, 75, 80; leicht 25, 20, 16,7; schwer 10, 4,5, 3; tot 2, 0,5, 0,3 %, hängt am Seil	selbst nachgesehen: ausruestung.json sturz je Seil; Sicherung.cs:115-135	Sturzfolgen wie im Konzept	einzeln	stimmt
+K234	P124	Brüchiger Fels: jedes Teil hält 0,6-mal so oft	selbst nachgesehen: bewegung.json bruechig_haelt_mal 0,6	brüchig 0,6-mal	einzeln	stimmt
+K235	P124	Jedes ausgerissene Teil verdoppelt die Chance auf schwer verletzt oder tot	selbst nachgesehen: Sicherung.cs:133 je_ausgerissenes_mal 2	je Teil doppelt	einzeln	stimmt
+K236	P124	Reißen alle, muss der Stand halten, zwei Teile, versagt nur, wenn beide reißen, dann fällt die ganze Seilschaft	selbst nachgesehen: Sicherung.cs:120-126 Stand zwei Teile	Stand hält, sonst Absturz der Seilschaft	einzeln	stimmt
+K237	P124	Minuten je Teil: Haken und Eishaken 1963 5, 1980 3, ab 2000 2, Bohrhaken 40, steckt schon 0,5; dünne Risse 1,5-mal, kaum Risse und dünnes Eis 3-mal, nicht bei Bohrhaken und Steckenden	selbst nachgesehen: bewegung.json eisen_minuten, bohrhaken, riss_dauer_mal, steckt	Minuten wie im Konzept	einzeln	stimmt
+K238	P124	Zeit fürs Sichern je 50 m: leicht (2 Punkte besser) 15, normal 30, schwer (gleich oder schlechter) 60 Minuten	selbst nachgesehen: bewegung.json minuten_leicht/normal/schwer	15, 30, 60	einzeln	stimmt
+K239	P124	Geteilt durch Gefahrwert: waghalsig 1,4, vorsichtig 0,77, dazu ehrgeizig, abenteuerlustig, stur; schnell wie waghalsig, vorsichtig wie vorsichtig	selbst nachgesehen: Sicherung.cs:67-68 Wagemut und Gangart	Zeit durch Charakterwert und Tempo	einzeln	stimmt
+K240	P124, P96	30 Minuten je Seillänge stecken schon in der Kletterzeit, Mehr oder Weniger kommt dazu	selbst nachgesehen: Sicherung Zeit gegen 30 Minuten in Kletterzeit; SicherungTests (grün)	Mehr oder Weniger kommt dazu	einzeln	stimmt
+K241	P124	Beim Sturz zählt nur, was bis dahin unter ihm steckt	selbst nachgesehen: Sicherung.cs:120 es zählt nur, was unter ihm steckt	kurz nach dem Stand fast nichts	einzeln	stimmt
+K242	P124	Vorsteiger stirbt bei Sturz in festem Fels: gute Risse 5, 0,7, 0,3; dünne 17, 2,4, 0,8; kaum 63, 32, 15 %	selbst nachgesehen: SicherungTests Z.24-40 (grün)	Todeswerte je Risse und Jahr	einzeln	stimmt
+K243	P124	Bohrhaken setzt er nur, wo sonst nichts hineingeht und er weiter will	selbst nachgesehen: Sicherung.cs:92 riss 4 gibt Bohrhaken	nur wo sonst nichts hineingeht	einzeln	stimmt
 K244	P125	Abseilen: Seillänge zu zweit 20 Minuten, ein Haken, außer es steckt ein Stand	ja laut Liste (nachgerechnet)	Abseilen gemeldet. Klemmt das Seil, entscheidet das Spiel (F14)	einzeln	stimmt
 K245	P125	Seil klemmt mit 2 % je Seillänge, im Sturm oder brüchigem Fels 5 %; noch einmal hinauf oder abschneiden und nur halbes Seil	selbst nachgesehen: SeilKlemmt	Abseilen gemeldet. Klemmt das Seil, entscheidet das Spiel (F14)	einzeln	Fund F14
-K246	P125	Tödlicher Fehler 1 zu 50.000 je Seillänge, wenig Energie fünfmal, Dunkel und Sturm je doppelt	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K247	P44	Chance beim ersten Versuch: +3 immer, +2 99,5, +1 97, 0 85, -1 50, -2 15, -3 3, -4 0,5 %, dazwischen über das Verhältnis Klappen zu Nichtklappen	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K248	P44	Mit fünf Versuchen: 0 fast immer, -1 97, -2 56, -3 14, -4 3 %	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K249	P44	Sturz je Versuch: +3 nie, +2 0,015, +1 0,05, 0 0,2, -1 1,2, -2 4, -3 8, -4 12 %	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K250	P105	Eine Stelle ist rund 100 m Weg, das schwerste Feld zählt, Zeit nach Metern; kleine Wand eine einzige Stelle	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K251	P44	Fehlversuch ohne Sturz kostet rund 25 Minuten und etwas Energie	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K252	P71	Ohne Seil wird ein Fehlversuch zum Absturz: bis 3 1 %, 4 2, 5 5, 6 20, 7 60, 8 90, 9 und 10 95 %	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K253	P71	Absturz tödlich; nur auf den ersten 5 m verletzt, bis 10 m schwer	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K254	P71	Wer nach allen Abzügen drei Punkte besser ist, macht keinen eigenen Fehler	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K255	P71	Nerven ohne Seil: 10 null, je Punkt ein Viertel, unter 6 ein halber (8 0,5, 6 1, 4 2); bei +1 zwei Drittel, +2 ein Drittel, ab +3 nichts; Einüben zählt mit	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
-K256	P71	Griff bricht: vorsichtig hält sich 98, normal 90, schnell 75 %; ohne Seil wirft leichter Stein in der Hälfte, schwerer immer aus der Wand	ja laut Liste (nachgerechnet)	Keine Wahl. Gescheitert, Sturz, Griff bricht als Satz. Keine Prozente	Gruppe	stimmt
+K246	P125	Tödlicher Fehler 1 zu 50.000 je Seillänge, wenig Energie fünfmal, Dunkel und Sturm je doppelt	selbst nachgesehen: SicherungTests Abseilen; bewegung.json abseilen	1 zu 50.000, Faktoren	einzeln	stimmt
+K247	P44	Chance beim ersten Versuch: +3 immer, +2 99,5, +1 97, 0 85, -1 50, -2 15, -3 3, -4 0,5 %, dazwischen über das Verhältnis Klappen zu Nichtklappen	selbst nachgesehen: bewegung.json chance klappt	Werte wie im Konzept	einzeln	stimmt
+K248	P44	Mit fünf Versuchen: 0 fast immer, -1 97, -2 56, -3 14, -4 3 %	selbst nachgesehen: folgt aus klappt; BewegungTests Chance	fünf Versuche	einzeln	stimmt
+K249	P44	Sturz je Versuch: +3 nie, +2 0,015, +1 0,05, 0 0,2, -1 1,2, -2 4, -3 8, -4 12 %	selbst nachgesehen: bewegung.json chance sturz	Werte wie im Konzept	einzeln	stimmt
+K250	P105	Eine Stelle ist rund 100 m Weg, das schwerste Feld zählt, Zeit nach Metern; kleine Wand eine einzige Stelle	selbst nachgesehen: bewegung.json etappen stelle_m 100	Stelle 100 m	einzeln	stimmt
+K251	P44	Fehlversuch ohne Sturz kostet rund 25 Minuten und etwas Energie	selbst nachgesehen: bewegung.json fehlversuch_minuten 25	25 Minuten	einzeln	stimmt
+K252	P71	Ohne Seil wird ein Fehlversuch zum Absturz: bis 3 1 %, 4 2, 5 5, 6 20, 7 60, 8 90, 9 und 10 95 %	selbst nachgesehen: bewegung.json ohne_seil_absturz	Werte wie im Konzept	einzeln	stimmt
+K253	P71	Absturz tödlich; nur auf den ersten 5 m verletzt, bis 10 m schwer	selbst nachgesehen: bewegung.json ohne_seil_nur_verletzt_bis_m/schwer_bis_m	5 und 10 m	einzeln	stimmt
+K254	P71	Wer nach allen Abzügen drei Punkte besser ist, macht keinen eigenen Fehler	selbst nachgesehen: bewegung.json immer_ab 3	drei Punkte besser kein Fehler	einzeln	stimmt
+K255	P71	Nerven ohne Seil: 10 null, je Punkt ein Viertel, unter 6 ein halber (8 0,5, 6 1, 4 2); bei +1 zwei Drittel, +2 ein Drittel, ab +3 nichts; Einüben zählt mit	selbst nachgesehen: Bewegungsregeln.cs:236 NervenAbzug	Werte, bei +1 zwei Drittel, ab +3 nichts	einzeln	stimmt
+K256	P71	Griff bricht: vorsichtig hält sich 98, normal 90, schnell 75 %; ohne Seil wirft leichter Stein in der Hälfte, schwerer immer aus der Wand	selbst nachgesehen: bewegung.json haelt_sich; UnterwegsWurf.cs:189	98/90/75, Stein wirft aus der Wand	einzeln	stimmt
 K257	P71	Einüben ab Grad 7: nie 0, Flash 0,25, einmal 0,5, 1 Woche 0,75, 1 Monat 1, 3 Monate 1,5, 1 Jahr 2, 3 Jahre 2,5; dazwischen gerade; bis Grad 6 höchstens 0,5	ja laut Liste (gelesen)	Einueben im Prototyp nur durch Wiederholen, keine Wahl	einzeln	stimmt
 K258	P71	Probe Freerider ohne Seil, Tote je Fels und Nerven (Tabelle 5 mal 7)	nicht geprueft, Probelauf (Liste: Offen)	Probelauf, kein Spielerteil	Probe	offen: Eichprobe, wie viele sterben, laut Auftrag kein Fund
 K259	P71	Probe acht gleich schwere Stellen ohne Seil, Tote mit Nerven 8 und 5 (Tabelle 4 mal 4)	nicht geprueft, Probelauf (Liste: Offen)	Probelauf, kein Spielerteil	Probe	offen: Eichprobe, wie viele sterben, laut Auftrag kein Fund
-K260	P71, Griff	Griff bricht je 100 m: fest 0,02, normal 0,1, brüchig 0,5, sehr brüchig 2 %	ja laut Liste (nachgerechnet)	Griff bricht als Satz	Gruppe	stimmt
-K261	Können	Welches Können: Fels 90/10 mit Kraft, Überhang, Riss und Dach 75/25, Eis und Firn 85/15; Mixed schwächere Seite zwei Drittel, stärkere ein Drittel	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K262	P97	Mixed: Anteil zählt nur für die Zeit; Fels 5 70 % und Eis 6 30 % gesichert rund 1 h 10. Chancen 85, rund 60, 99,5, rund 98 %	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K263	P97	Wetter und Jahreszeit verschieben den Anteil Fels zu Eis	ja laut Liste (gelesen)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K264	Zuschläge	Energie 30, 20, 10, 0: -0,5, -1, -2, -2,5, dazwischen gleichmäßig	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K265	Zuschläge	Sturm oder Gewitter -1,5	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K266	Zuschläge	Dunkel -1, auf bekannter Route oder Firn -0,5	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K267	Zuschläge	Schwerer Rucksack -0,5	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K268	Zuschläge	Route schon geklettert +0,5, eingeübt bis +2,5	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K269	Zuschläge	Anderes wichtiges Teil der Ausrüstung fehlt -2,25	ja laut Liste (gelesen)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K270	Zuschläge	Schnell gehen: Fehler 1,25-mal	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
-K271	Zuschläge	Fels nass bis -1,4	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
+K260	P71, Griff	Griff bricht je 100 m: fest 0,02, normal 0,1, brüchig 0,5, sehr brüchig 2 %	selbst nachgesehen: bewegung.json griff_bricht je_100_m	0,02 bis 2 Prozent	einzeln	stimmt
+K261	Können	Welches Können: Fels 90/10 mit Kraft, Überhang, Riss und Dach 75/25, Eis und Firn 85/15; Mixed schwächere Seite zwei Drittel, stärkere ein Drittel	selbst nachgesehen: bewegung.json mischung_koennen	Anteile wie im Konzept	einzeln	stimmt
+K262	P97	Mixed: Anteil zählt nur für die Zeit; Fels 5 70 % und Eis 6 30 % gesichert rund 1 h 10. Chancen 85, rund 60, 99,5, rund 98 %	selbst nachgesehen: Stellenrechnung.cs:105 schwächere Seite zwei Drittel	Anteil zählt nur für die Zeit	einzeln	stimmt
+K263	P97	Wetter und Jahreszeit verschieben den Anteil Fels zu Eis	selbst nachgesehen: bewegung.json eisanteil	Wetter und Jahreszeit verschieben	einzeln	stimmt
+K264	Zuschläge	Energie 30, 20, 10, 0: -0,5, -1, -2, -2,5, dazwischen gleichmäßig	selbst nachgesehen: koerper.json energie_abzug_klettern	-0,5 bis -2,5	einzeln	stimmt
+K265	Zuschläge	Sturm oder Gewitter -1,5	selbst nachgesehen: bewegung.json punkte sturm	-1,5	einzeln	stimmt
+K266	Zuschläge	Dunkel -1, auf bekannter Route oder Firn -0,5	selbst nachgesehen: bewegung.json punkte dunkel	-1 oder -0,5	einzeln	stimmt
+K267	Zuschläge	Schwerer Rucksack -0,5	selbst nachgesehen: Stellenrechnung.cs:110 LastSchwer	schwerer Rucksack -0,5	einzeln	stimmt
+K268	Zuschläge	Route schon geklettert +0,5, eingeübt bis +2,5	selbst nachgesehen: bewegung.json einueben	+0,5 bis +2,5	einzeln	stimmt
+K269	Zuschläge	Anderes wichtiges Teil der Ausrüstung fehlt -2,25	selbst nachgesehen: bewegung.json teil_fehlt	-2,25	einzeln	stimmt
+K270	Zuschläge	Schnell gehen: Fehler 1,25-mal	selbst nachgesehen: bewegung.json fehler_mal schnell	1,25	einzeln	stimmt
+K271	Zuschläge	Fels nass bis -1,4	selbst nachgesehen: bewegung.json fels_nass	-1,4	einzeln	stimmt
 K272	Zuschläge	Vereister Fels wird Fels mit Eis, mit Steigeisen und Pickel -1, ohne -3	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
 K273	Zuschläge	Brüchiger Fels -0,5, dazu Griffe	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
 K274	Zuschläge	Klamme Finger bei großer Kälte -0,5 am Fels	ja laut Liste (nachgerechnet)	Abzuege ohne Wahl, Spieler merkt Zeit, Kraft und Saetze (nass, vereist, weich)	Gruppe	stimmt
