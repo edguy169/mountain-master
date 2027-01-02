@@ -110,3 +110,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **02.01.2027, 18:30 Uhr:** Angenommen: 5D FIX-17, S4e FIX-18 A, 5G FIX-18 B, TEXTE 3. Nachkontrolle 5I und 5E fertig, 5B und 5F liefern Zwischenberichte. Neu: FIX-19 an 5G, Nachkontrolle 5C, `AUFTRAG_WM_NACHFIX.md`. Entschieden: keine dritte Gipfelgruppe (beim Eichen ansehen), Regel zum Tragen bleibt, liegende Lasten in Lager 2 beim Eichen ansehen. Messung ohne Eichen, je 150 Expeditionen (tote Mitglieder von 100 / Leute oben von 100, echt in Klammern): Cho Oyu 1,5 (0,5) / 22 (40), Dhaulagiri 3,6 (2,7) / 21 (24), Manaslu 3,6 (2,9) / 11 (24), Annapurna 1,8 (4,0) / 25 (24), Everest 1,2 (2,2) / 21 (22).
 
 **02.01.2027, 18:35 Uhr:** Nachkontrolle 5F fertig (N1 schon behoben, N6 zu FIX-19). Es laufen 5H und 5B. WM-NACHFIX auch an 5A, S6, WM-LEUTE, S4c.
+
+**02.01.2027, 18:40 Uhr:** Neu: FIX-20 an 5D (Lasten in Lager 2 und Nordsattel, beides doch vor dem Eichen), WM-NACHFIX 2 an 5I (Speicher, Funde von TEXTE), Liste der Konzept Nachträge an 5E. TEXTE noch einmal nach den Fehlerbehebungen.
