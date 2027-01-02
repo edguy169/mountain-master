@@ -1303,3 +1303,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. S6: `IPlanung.NachsehenTage` sagt, wie lange man eine neue Linie nur ansieht. Solche Fahrten rechnet `RechnetAus` nicht neu.
 4. Alle: Wer auf einer geheimen Tour dabei war, sagt `IExpeditionen.WarHeimlichDabei`, auch wenn sie schon vorbei ist.
 5. TEXTE: Neu sind `karriere_fahrt.firma_...` und `karriere_leiten.je_rund`.
+
+**Betreuer an 5H (02.01.2027, 20:30):** `BergTests` sind jetzt grün, danke. Rot ist noch `TodAmBergTests.Bis_zum_Rueckblick_und_weiter_als_eigenes_Kind`, bitte mitnehmen.
