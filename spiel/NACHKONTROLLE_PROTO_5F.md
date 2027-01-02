@@ -2,11 +2,15 @@
 
 Geprüfter Stand. Spiel `adb62f0`, Karten `4bcf4848`. Nur geprüft, nichts behoben.
 
-**Zwischenbericht.** Die beiden Fundlisten sind durch, das ganze Durchspielen (letzter Abschnitt) läuft noch.
+Auf main kam nach diesem Stand unter anderem die Änderung „STABIL: Alleinbegehung mit Lagern kommt wieder nach oben“ dazu. Sie könnte N1 betreffen und gehört nicht zu dieser Prüfung.
 
 ## In einfachen Worten
 
 Die meisten Funde sind wirklich behoben. Durch eine der Korrekturen ist aber etwas Schweres neu kaputtgegangen. Wer allein auf eine Expedition geht, kommt nie über den Fels hinaus (N1). Außerdem baut ein geladener Spielstand die Lager an andere Stellen als das ungeladene Spiel (N2).
+
+Nicht behoben sind die genauen Werte fremder Leute (K1 F13, K2 F6), die Vorschläge nach einer gescheiterten Expedition und F31 (so gewollt). Teilweise offen sind K1 F23 und F28 sowie K2 F1.
+
+Das ganze Durchspielen lief ohne Absturz und ohne Sackgasse.
 
 ## Neue Funde
 
@@ -17,6 +21,7 @@ Die meisten Funde sind wirklich behoben. Durch eine der Korrekturen ist aber etw
 | N3 | B | Rest von F23. Allein und ohne Seil geht es noch immer über Spalten, wenn es bergab geht. | Einzelexpedition, Saat 3, am 10.07. von Lager 2 ins Basislager, 5 Spaltenstellen ohne Seil. |
 | N4 | C | Bei der Wahl des Abstiegs stehen „The way you came“ und „Stay with the plan“ doppelt mit gleichen Angaben da, nur eine ist als sicherster Weg markiert. | Eiger Westflanke und Mönch, Juli 1972, 2 Leute, Elite, auf dem Gipfel „umplanen“. |
 | N5 | C | Im Abschlussbericht steht „near Khumbu Ice Icefall“, das Wort Eisfall ist doppelt. | Everest South Col, Expedition mit einem Todesfall im Eisfall, Zeile „Deaths“. |
+| N6 | C | In der Kindheit, bei der ersten Bergstunde („At the bottom“, Opa erklärt das Drehen), öffnet der Menüknopf das Menü hinter dem hervorgehobenen Berg. Man sieht nichts und kann nicht speichern, bis man den Berg gedreht hat. | Kindheit bis zum ersten gespielten Berg, vor dem Drehen oben rechts das Menü öffnen. |
 
 ## Liste Prüfer K1 (meine eigene)
 
@@ -120,4 +125,18 @@ Rote Prüfungen beim Nachsehen.
 
 ## Ganz durchgespielt
 
-Folgt.
+Alles im laufenden Spiel im Browser. „Geladen“ heißt gespeichert, das Spiel ganz geschlossen, neu geöffnet, geladen und den Bildschirmtext verglichen. Die Bergbilder wurden dabei nicht gemalt, hier gibt es keine Grafikkarte.
+
+| Was | Umfang | Ergebnis |
+|---|---|---|
+| Einzeltouren und gemischte Touren | 41 Touren mit zufälligen Klicks, davon 34 bis zum Bericht, darunter 15 Expeditionen, 16 Mal geladen | Nach dem Laden immer gleich, keine Sackgasse. |
+| Expedition als Leiter | Everest South Col, 6 Leute, bis zum Bericht, 2 Mal geladen | Gleich. Ende durch eigenen Sturz. |
+| Expedition als Teilnehmer | Everest South Col, 6 Leute, ein anderer leitet, 1 Mal geladen | Gleich. Ende durch Heimgehen. |
+| Abenteuer | 30 Abenteuer bis zum Bericht, 14 Mal geladen | Gleich, keine Sackgasse. |
+| Kindheit | Alter 4 bis zum Beginn der Karriere, 7 Mal geladen, auch am Berg | Gleich. Dabei N6 gefunden. |
+
+Nicht vom Spiel kamen drei Abbrüche beim Klickprogramm. Bei mehreren Spielständen wählte es den falschen, bei „erst ansehen“ erwartete es gleich die Packliste, und ohne Grafikkarte dauert das Malen des Bergs zu lang.
+
+## Gilt es auch für die anderen
+
+Wo der Spieler jetzt selbst wählt (Vorsteigen, Engstelle, Sicherung, Seile verleihen), entscheidet bei den anderen weiter das Spiel. Die Regeln zu weichem Firn, zum Finden von Verschollenen und zu kurzen Wandrouten wirken bei den fremden Teams.

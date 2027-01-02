@@ -56,7 +56,7 @@
   "karriere_fahrt.jahr_spaeter": "A year later",
   "karriere_fahrt.jahr_geht_nicht": "Somebody can't come then, or the trip has already been put off once.",
  "karriere_fahrt.nicht_laenger": "Somebody can't be away that long.",
- "karriere_fahrt.tiere_wert": "{tiere}, {traeger} porters, {m} a day",
+ "karriere_fahrt.tiere_wert": "{tiere}, {traeger} {traeger?porter|porters}, {m} a day",
  "karriere_fahrt.am_tag": "{m} M a day",
   "karriere_fahrt.mitlauf": "On the permit of {name}",
   "karriere_fahrt.mitlauf_sie": "The team of {name} is coming on your permit",
@@ -69,5 +69,6 @@
  "karriere_fahrt.antwortet_am": "answers by {tag}",
  "karriere_fahrt.zu_spaet_fragen": "It's too late to ask anyone for this trip.",
  "karriere_fahrt.verletzt": "Your health",
- "karriere_fahrt.verletzt_bis": "Not fit until {tag}"
+ "karriere_fahrt.verletzt_bis": "Not fit until {tag}",
+ "karriere_fahrt.zahltag_heute": "Due now"
 }

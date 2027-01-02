@@ -93,7 +93,7 @@ public sealed partial class Abenteuer
         if (!weiter && !g.GibtAuf && g.WasserBis is null && TagNr > 2 && TageBis(g, Karte.LaengeKm) <= 1 && Erstmals(g, "letzter_tag")) Melde(g, "abenteuer.letzter_tag", null, null, uhr);
         while (uebrig > .01 && (ziel - g.Km) * g.Richtung > 1e-6)
         {
-            var a = Karte.AbschnittBei(g.Richtung > 0 ? g.Km + 1e-7 : Math.Max(0, g.Km - 1e-6)); if (a.Nr != abschnitt) { abschnitt = a.Nr; if (Neu(g, "abschnitt", a.Nr)) Melde(g, "abenteuer.abschnitt", null, new object[] { Math.Round(g.Km) }, uhr); g.DoppeltGemeldet = false; }
+            var a = Karte.AbschnittBei(g.Richtung > 0 ? g.Km + 1e-7 : Math.Max(0, g.Km - 1e-6)); if (a.Nr != abschnitt) { abschnitt = a.Nr; if (Neu(g, "abschnitt", a.Nr)) Melde(g, "abenteuer.abschnitt", null, new object[] { Math.Max(1, Math.Round(a.Bis - a.Von)) }, uhr); g.DoppeltGemeldet = false; }
             double hoehe = Karte.Hoehe(g.Km), an = Anteil(g, a, hoehe), jeKm = StundenJeKm(g, a, hoehe, g.Richtung, an, null, w.NurRegen ? 1 : U.Bw.WindGehen(w.Tags.Wind)); if (Gaenge(an).Male > 1 && !g.DoppeltGemeldet) { g.DoppeltGemeldet = true; Melde(g, "abenteuer.zweimal_gehen", null, null, uhr); }
             // Bis zum Ende des Abschnitts, zum nächsten Ort, höchstens zwei Stunden und nur so lange, wie die Kraft reicht
             double stunden = Math.Min(uebrig, 2), bauen = Zeltbau(g, a, hoehe, false); int i = 0; foreach (var m in Geher(g)) { double je = U.K.Kosten(m.Koerper, Stunde(g, m, Platz(g, i++), a, hoehe, hoehe, 1, an, uhr), false), h = Math.Max(0, m.Koerper.Energie - U.R.EnergieMindestens - bauen * Aufbau(m, hoehe)) / Math.Max(.1, je); if (h < stunden) { stunden = h; schwach = m.Nummer; muede = true; } }

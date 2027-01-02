@@ -19,7 +19,7 @@ public sealed class VorhabenSeite : Blattseite
         if (f.Stand != Fahrtstand.Geplant || !f.Leute.Contains(k.Spieler)) return; k.Verteiler.Schritt(() => { if (f.Leiter == k.Spieler) k.Fahrten.SageAb(f, Platzgrund.Abgesagt); else k.Fahrten.Heraus(f, k.Spieler, Ausfallgrund.Abgesagt); });
     }
 
-    private string Zieltext(Vorsatz v) { string was = Kern.Texte.Hole(Planungstexte.Ziel(v.Nr)); return v.Berg.Length == 0 || was.Contains(Bergname(v.Berg), StringComparison.Ordinal) ? was : T("karriere_planung.ziel_mit_berg", ("ziel", was), ("berg", Bergname(v.Berg))); }
+    private string Zieltext(Vorsatz v) { string was = Kern.Texte.Hole(v.Berg.Length > 0 ? Planungstexte.ZielMitBerg(v.Nr) : Planungstexte.Ziel(v.Nr)); return v.Berg.Length == 0 || was.Contains(Bergname(v.Berg), StringComparison.Ordinal) ? was : T("karriere_planung.ziel_mit_berg", ("ziel", was), ("berg", Bergname(v.Berg))); }
     private Knopf Plane(string id, string ziel, string route, string text = "karriere_vorhaben.planen") => new(id, T(text), () => { A.Plan = new Tourplan(); A.Plan.Nimm(K, ziel, route); return Karriereseitennamen.Tour; });
     private const int Zeilen = 8;
 
@@ -54,7 +54,7 @@ public sealed class VorhabenSeite : Blattseite
     {
         var l = K.Planung.AlleTraeume(ich); var gruppen = l.Select(z => z.Gruppe).Distinct().ToArray(); int g = Math.Clamp(A.Traumgruppe, 0, Math.Max(0, gruppen.Length - 1)); bool sucht = A.Traumsuche.Length >= 2; string Gruppe(int n) => T("karriere_vorhaben.gruppe_" + n);
         var z = new List<Blattzeile>(); if (!sucht && gruppen.Length > 0) z.Add(new(T("karriere_vorhaben.gruppe"), Gruppe(gruppen[g])) { Id = "gruppe", Pfeile = r => A.Traumgruppe = Schritt(g, r, gruppen.Length), Liste = gruppen.Select(Gruppe).ToArray(), Stelle = g });
-        foreach (var x in l.Where(x => sucht ? Zieltext(x.Ziel).Contains(A.Traumsuche, StringComparison.OrdinalIgnoreCase) : x.Gruppe == gruppen[g])) { var v = x.Ziel; z.Add(new(Zieltext(v), "", "", new Knopf("nimm" + v.Nr, T("karriere_vorhaben.nehmen"), () => { (A.NeuerTraum, A.AlleTraeume) = (false, false); K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }, x.Geht ? "" : T("karriere_vorhaben.traum_geht_nicht")))); }
+        foreach (var x in l.Where(x => sucht ? Zieltext(x.Ziel).Contains(A.Traumsuche, StringComparison.OrdinalIgnoreCase) : x.Gruppe == gruppen[g])) { var v = x.Ziel; z.Add(new(Zieltext(v), "", "", new Knopf("nimm" + v.Nr, T("karriere_vorhaben.nehmen"), () => { (A.NeuerTraum, A.AlleTraeume) = (false, false); K.Verteiler.Schritt(() => K.Planung.SetzeTraum(ich, v)); return null; }, x.Geht ? "" : T(x.Grund)))); }
         if (z.Count == 0) z.Add(new(T("karriere_tour.nichts_gefunden"), "")); return new Block("traum", T("karriere_vorhaben.traum_wahl"), "rechts", true, z, new Knopf("wenige", T("karriere_vorhaben.nur_passende"), () => { A.AlleTraeume = false; return null; })) { Suche = A.Traumsuche, Suchwort = T("karriere_vorhaben.ziel_suchen") };
     }
     protected override void Suche(string text) => A.Traumsuche = text;
