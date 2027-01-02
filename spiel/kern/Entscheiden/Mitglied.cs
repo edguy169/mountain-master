@@ -38,6 +38,9 @@ public sealed class Mitglied
     /// <summary>An diesen Stellen steigt er vor, weil der Spieler es so wollte (FIX-15 B).</summary>
     internal HashSet<(int Von, int Bis)>? Voraus;
     internal bool SteigtVoraus(Bewegung.Stelle st) => Voraus?.Contains((st.FeldVon, st.FeldBis)) == true;
+    /// <summary>An diesen Stellen sichern sie so, wie der Spieler es wollte (P170, FIX-15 D).</summary>
+    internal Dictionary<(int Von, int Bis), Bewegung.Seilart>? Seilwunsch;
+    internal Bewegung.Seilart? WunschSeil(Bewegung.Stelle st) => Seilwunsch is { } w && w.TryGetValue((st.FeldVon, st.FeldBis), out var a) ? a : null;
     internal Bewegung.Abstand? Wunschgang(Bewegung.Stelle st) => Gang is { } g && g.Wo.Contains((st.FeldVon, st.FeldBis)) ? g.Wie : null;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
     public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;

@@ -75,7 +75,7 @@ public static class TragtiereTests
     public static void Expeditionen_der_Welt_zahlen_mit_Yaks_ein_Drittel_weniger()
     {
         var (k, _) = Probe9.Neu(20, 1, false, "geld"); int mit = 0, ohne = 0;
-        foreach (var b in k.Regeln.Berge.Alle.Where(b => b.Hoehe >= 7000)) { var tier = k.Zeit.Anmarsch(b.Id, 1970).Tier; var p = k.Geld.Kosten(k.Bestand.Lebende.First().Nummer, b.Id, Fahrtart.Expedition, 6, new DateOnly(1970, 4, 1), 60).Posten.First(x => x.Was == Zahlgrund.Traeger).Betrag; if (tier == Tragtier.Yak) { mit++; Ist.Wahr(p is 2000 or 4000, $"{b.Name}: {p} M statt 3.000"); } else if (tier == Tragtier.Keins) { ohne++; Ist.Wahr(p is 3000 or 6000, b.Name + " wie vorher"); } }
+        foreach (var b in k.Regeln.Berge.Alle.Where(b => b.Hoehe >= 7000)) { var tier = k.Zeit.Anmarsch(b.Id, 1970).Tier; int p = k.Geld.Kosten(k.Bestand.Lebende.First().Nummer, b.Id, Fahrtart.Expedition, 6, new DateOnly(1970, 4, 1), 60).Posten.First(x => x.Was == Zahlgrund.Traeger).Betrag; if (new[] { 3000, 2000, 6000, 4000 }.Select(voll => k.Zeit.Materialflug(k.Bestand.Lebende.First().Nummer, b.Id, new DateOnly(1970, 4, 1), k.Kern.Marschregeln.KgJeKopf * 6, voll) is { An: true } m && voll - m.Spart == p ? voll : 0).Max() is > 0 and var ganz) p = ganz; /* fliegt das Gepäck ein Stück (P158), zählt der ganze Weg */ if (tier == Tragtier.Yak) { mit++; Ist.Wahr(p is 2000 or 4000, $"{b.Name}: {p} M statt 3.000"); } else if (tier == Tragtier.Keins) { ohne++; Ist.Wahr(p is 3000 or 6000, b.Name + " wie vorher"); } }
         Console.WriteLine($"       {mit} Siebentausender mit Yaks, {ohne} ohne Tiere"); Ist.Wahr(mit > 0 && ohne > 0, "beides kommt vor");
     }
 }

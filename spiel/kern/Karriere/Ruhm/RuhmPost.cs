@@ -17,7 +17,7 @@ public sealed partial class Ruhmthema
         Auf<FahrtVorbei>(m => { if (K.Spieler != 0 && m.Fahrt.Leute.Contains(K.Spieler)) { var l = _imKasten.ToArray(); _imKasten.Clear(); foreach (var n in l) Bringe(n); } });
         Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer) && m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) _freundeVon[m.Wer] = K.Beziehungen.Bekannte(K.Spieler).Where(w => w != m.Wer && K.Beziehungen.Kennt(w, m.Wer)).ToArray(); if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "karriere_ruhm.post_tot_berg" : m.Art == Todesart.Verschollen ? "karriere_ruhm.post_verschwunden" : "karriere_ruhm.post_tot", m.Ziel); });
         Auf<Verletzt>(m => { if (m.Schwere >= 3 && K.Bestand.Lebt(m.Wer) && MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Verletzt, m.Wer, "karriere_ruhm.post_verletzt", K.Fahrten.Laufende(m.Wer)?.Ziel ?? ""); });
-        Auf<FahrtGeplant>(m => Geruecht(m.Fahrt));
+        Auf<FahrtGeplant>(m => Geruecht(m.Fahrt)); VerbindeGeruecht();
         Auf<Gestorben>(m => MerkeFreunde(m.Wer));
         K.Fragen.BeiAntwort("ruhm/abschied", (f, wahl) => Abschied((int)f.Zahl, wahl));
     }
@@ -79,6 +79,21 @@ public sealed partial class Ruhmthema
         if (NochOffen(f.Ziel, f.Route).Count == 0) return; var d = R.D.GetProperty("post"); double chance = d.GetProperty(f.Leute.Any(w => K.Beziehungen.Kennt(ich, w)) ? "geruecht_bekannt" : "geruecht_fremd").GetDouble(); if (Fest("geruecht", f.Nr) >= chance) return;
         int tage = 5 + (int)(Fest("geruecht_tage", f.Nr) * 25); if (K.Heute.AddDays(tage) >= f.Abreise) tage = Math.Max(0, f.Abreise.DayNumber - K.Heute.DayNumber - 1); int bote = Bote(f.Leiter);
         Schicke(Postart.Geruecht, Postweg.Brief, bote, f.Leiter, f.Ziel, Ruhmtexte.Von("karriere_ruhm.post_geruecht", ("wer", NameVon(f.Leiter)), ("ziel", Bergname(f.Ziel)), ("monat", Ruhmtexte.Schluessel("karriere_ruhm.monat_" + f.Abreise.Month))), tage);
+        // Auf eine Bergtour kann er gleich antworten (P194). Bei einer Expedition schreibt man den Leiter an, sobald er die Genehmigung hat (P235)
+        if (f.Art == Fahrtart.Tour) Merke(K.Heute.AddDays(tage), "ruhm/geruecht", ich, f.Nr);
+    }
+    private void VerbindeGeruecht()
+    {
+        Faellig("ruhm/geruecht", v =>
+        {
+            if (!K.SpielerLebt || v.Wer != K.Spieler || K.Fahrten.Finde((int)v.Zahl) is not { Stand: Fahrtstand.Geplant } f || f.Leute.Contains(K.Spieler) || !K.Fahrten.Frei(K.Spieler, f.Abreise, f.Rueckkehr) || !K.Beziehungen.DarfFragen(K.Spieler, f.Leiter)) return;
+            K.Fragen.Stelle("ruhm/geruecht", Ruhmtexte.Von("karriere_ruhm.frage_geruecht", ("wer", NameVon(f.Leiter)), ("ziel", Bergname(f.Ziel)), ("monat", Ruhmtexte.Schluessel("karriere_ruhm.monat_" + f.Abreise.Month))), new[] { Ruhmtexte.Von("karriere_ruhm.geruecht_mitfragen"), Ruhmtexte.Von("karriere_ruhm.geruecht_schneller"), Ruhmtexte.Von("karriere_ruhm.geruecht_abwarten") }, 0, 2, f.Abreise.AddDays(-1) is var t && t < K.Heute.AddDays(14) ? t : K.Heute.AddDays(14), f.Leiter, f.Nr);
+        });
+        K.Fragen.BeiAntwort("ruhm/geruecht", (q, w) =>
+        {
+            if (K.Fahrten.Finde((int)q.Zahl) is not { Stand: Fahrtstand.Geplant } f) return; if (w == 1) { K.Planung.MerkeLinie(K.Spieler, f.Ziel, f.Route); return; } if (w != 0) return;
+            bool ja = K.Planung.FragtObErMitkann(f.Nr); K.Beziehungen.VerraetPlan(f.Leiter, K.Spieler, f.Ziel); K.Beziehungen.Notiere(f.Leiter, Ruhmtexte.Von(ja ? "karriere_ruhm.geruecht_ja" : "karriere_ruhm.geruecht_nein", ("wer", NameVon(f.Leiter)), ("ziel", Bergname(f.Ziel))));
+        });
     }
 
     // ---- Ein Toter auf der eigenen Tour (P52, P194) ---------------------------------------------------------------------------------------------------------------

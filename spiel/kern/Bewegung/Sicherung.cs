@@ -101,7 +101,7 @@ public sealed class Sicherung
     /// Vorher sicherte man ohne Haken im Mischgelände, als wäre alles Eis, und wer Haken dazunahm, war schlechter gesichert (FIX-16).
     /// </summary>
     /// <returns>Wie oft ein Teil hält, wie lange es dauert, und wie oft eines am Stand hält. Am Stand nimmt er immer das Bessere, Zeit und Platz dafür gibt es dort.</returns>
-    internal (double Haelt, double Minuten, double Stand) Gemischt(double hf, double mf, double he, double me, double an, double zeit, Geraet? seil)
+    public (double Haelt, double Minuten, double Stand) Gemischt(double hf, double mf, double he, double me, double an, double zeit, Geraet? seil)
     {
         if (an <= 0 || mf <= 0 && me <= 0) return mf <= 0 ? (he, me, he) : (hf, mf, hf); if (an >= 1) return me <= 0 ? (hf, mf, hf) : (he, me, he);
         double stand = Math.Max(me > 0 ? he : 0, mf > 0 ? hf : 0), wenigste = double.PositiveInfinity; (double, double, double) r = (0, 0, stand);

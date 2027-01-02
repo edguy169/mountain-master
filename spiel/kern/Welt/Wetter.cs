@@ -263,6 +263,9 @@ public sealed class Wetter
         public double Uniform(double a, double b) => a + (b - a) * Random();
     }
 
+    /// <summary>Gibt es für diesen Tag schon Wetter? Vor dem Beginn der Welt nicht.</summary>
+    public bool Hat(DateOnly tag) => TagNr(tag) >= 0;
+
     /// <summary>Wetter von acht Stunden. schritt: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht.</summary>
     public Wetterschritt Schritt(string zone, double hoehe, DateOnly tag, int schritt)
     {

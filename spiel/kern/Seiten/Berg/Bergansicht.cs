@@ -205,6 +205,8 @@ public sealed partial class Bergansicht
             {
                 var (_, _, von, bis) = k.Anzeige(f, q.Kopf.Blick, Welt.Regeln, bild.Schwer);
                 z.Add(Zeile(T("seite.feld_frei"), Spanne(von, bis)));
+                // Ohne einen Riss, den man von hier sieht, schätzt er nur nach Steilheit und Form (P224)
+                if (G.Fels[f] >= 6 && !k.KenntGriffe(f)) z.Add(Zeile(T("seite.feld_griffe"), T("seite.feld_griffe_unklar"), "achtung"));
                 if (G.Fels[f] >= 3 && G.Fels[f] >= G.Eis[f])
                 {
                     int riss = Math.Clamp(bild.Riss(f), 1, 4);

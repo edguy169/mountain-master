@@ -23,6 +23,8 @@ public sealed partial class Expedition
     public Traegerschaft Gehoert { get => _gehoert; init { _gehoert = value; if (value == Traegerschaft.Auftraggeber) NurDieExpedition = true; } }
 
     /// <summary>Der Spieler leitet und hat nach dem ersten Gipfel gesagt, dass es weitergeht.</summary>
+    /// <summary>Der letzte Tag, an dem die Genehmigung gilt, null ohne eine oder für die ganze Saison. Danach schickt der Begleiter alle hinunter, auch wenn jemand gerade zum Gipfel will (WM-FUNDE 1).</summary>
+    public DateOnly? GiltBis { get; internal set; }
     private bool _weiterNachGipfel, _nachGipfelGefragt;
     /// <summary>Der Auftrag ist erfüllt, und der Leiter schickt von sich aus keinen mehr los.</summary>
     public bool AuftragErfuellt => Gehoert == Traegerschaft.Auftraggeber && Gipfel.Count > 0 && !_weiterNachGipfel;
@@ -127,6 +129,6 @@ public sealed partial class Expedition
         var (chance, grund) = P.Gipfel.SagtJa(a, w, w, Jetzt(Chef).Vertrauen(Jetzt(x))); bool ja = chance > 0 && _w.Random() < chance; x.Erlaubt = ja; Melde(ja ? "berg.melden_ja" : "berg.melden_nein", 8, x.Wo, new[] { Leiter }).Mit(("grund", ja || grund == Absagegrund.Keiner ? null : grund), ("wofuer", "gipfel"), ("um_wen", x.Nummer)); return (ja, ja ? Absagegrund.Keiner : grund);
     }
 
-    private JsonNode SpeichereWillen() => new JsonArray((int)Gehoert, _weiterNachGipfel ? 1 : 0, _nachGipfelGefragt ? 1 : 0, _essenBleibt);
-    private void LadeWillen(JsonNode? n) { if (n is not JsonArray a) return; (_weiterNachGipfel, _nachGipfelGefragt) = (a[1]!.GetValue<int>() != 0, a[2]!.GetValue<int>() != 0); if (a.Count > 3) _essenBleibt = a[3]!.GetValue<int>(); }
+    private JsonNode SpeichereWillen() => new JsonArray((int)Gehoert, _weiterNachGipfel ? 1 : 0, _nachGipfelGefragt ? 1 : 0, _essenBleibt, GiltBis?.DayNumber ?? 0);
+    private void LadeWillen(JsonNode? n) { if (n is not JsonArray a) return; (_weiterNachGipfel, _nachGipfelGefragt) = (a[1]!.GetValue<int>() != 0, a[2]!.GetValue<int>() != 0); if (a.Count > 3) _essenBleibt = a[3]!.GetValue<int>(); if (a.Count > 4 && a[4]!.GetValue<int>() is > 0 and var gilt) GiltBis = DateOnly.FromDayNumber(gilt); }
 }

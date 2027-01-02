@@ -3,7 +3,7 @@ Die seltenen Stellen sucht der Kern selbst: Er spielt Touren ohne Fenster, bis d
 import os,sys,shutil,asyncio,time,json
 DLL=os.environ.get('MM_DLL',os.path.dirname(os.path.abspath(__file__))+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll')
 F='.fuss .haupt';GRENZE_GEGEND=5
-STELLEN=dict(abstieg=('The way down',2,100),sturm=('The storm is raging',2,100),pendel=('Swing across',0,2000))
+STELLEN=dict(abstieg=('The way down',2,100),sturm=('pulling at the tents',2,100),pendel=('Swing across',0,2000))
 KARTEN=[('massiv_24_grossglockner_zillertal','die größte'),('massiv_54_fuji','ein Vulkan'),('massiv_169_sentinel_range','Antarktis'),('massiv_47_saechsische_schweiz','eine Kletterwand'),('massiv_03_k2','Karakorum'),
     ('massiv_10_fitz_roy_cerro_torre','Patagonien'),('massiv_89_mount_kenya','Afrika'),('massiv_88_cordillera_blanca_huascaran_sur','Anden'),('massiv_60_ben_nevis_und_glencoe','Schottland'),('massiv_14_denali','Alaska')]
 

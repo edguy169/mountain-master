@@ -224,5 +224,22 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4c, WM-LÜCKEN D | Kamele | Kauf und Verkauf | ANNAHME: Die Kasse zahlt die geplanten, alle teilen sich, was übrig ist. Wer geholt wird, lässt sie zurück. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Firmen an weiteren Bergen | Wie viele Teams vor 2020, wie groß, welche Saison | ANNAHME: Zahl von 2020 ab dem ersten Jahr, Größe wie am Everest, K2 und Broad Peak im Sommer, übrige in Nepal im Frühjahr. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Angebot einer Firma im Herbst | Von welchem Berg es kommt | ANNAHME: Wo mehr Teams sind, öfter. So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Todesort beim Abstieg einer Expedition | Wo genau jemand zwischen zwei Lagern stirbt | ANNAHME: In der Mitte der Etappe | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Verletzt auf Tour | Wann das Spiel fragt, ob man trotzdem geht | ANNAHME: Am Tag vor der Abreise | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Leeres Basislager | Wann ohne Essen Schluss ist | ANNAHME: Sobald niemand mehr zum Gipfel unterwegs ist | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus im Ausland | Wer beim Verletzten bleibt | ANNAHME: Wer ihm am meisten vertraut, der Spieler nur, wenn sonst niemand da ist | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus in den USA | Was feste Arbeit ist | ANNAHME: Keine Teilzeit, keine Saisonarbeit, kein Studium | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Doppelter Lohn für Hochträger | Wer zahlt und wie viel | ANNAHME: Der Leiter, einen Tageslohn mehr je Hochträger | So lassen |
 | 02.01.2027 | 5G, FIX-15 D (F24) | Rekordbuch: fremde Expeditionen | Mit welchem Rang sie im Buch stehen | ANNAHME: mit dem niedrigsten Rang und nicht als frei geklettert | So lassen |
 | 02.01.2027 | 5G, FIX-15 D (F27) | Schneegefahr vergessen | Wo gemessen wird, ob es seit dem Hinschauen Wetter gab | ANNAHME: am höchsten Punkt der Gegend, jeder Neuschnee oder Sturm | So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Vergebliche Rettung | Wie oft sie je Tour bezahlt wird | ANNAHME: einmal je Person und Tour. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Bergführer, erwarteter Lohn | Woraus er gerechnet wird | ANNAHME: aus dem Wochenplan dieses Monats. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Hauswunsch | Was als Sparen fürs Haus zählt | ANNAHME: der übliche Überschuss, höchstens was in zwölf Monaten wirklich übrig blieb. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Trauer nach großem Projekt | Was ein großes Projekt ist | ANNAHME: der Lebenstraum oder das oberste Ziel. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Verabredung | Wann sie stattfindet | ANNAHME: am nächsten Sonntag. So lassen |
+| 02.01.2027 | 5A, WM-FUNDE 2 | Babypause | Was leichtes Training ist | ANNAHME: Klettergarten, Ausdauer und Nachholen am Fels. So lassen |
+| 02.01.2027 | 5G, FIX-15 D (V8) | Nachsteiger auf eigene Faust | Was die anderen vorne tun und was Warten kostet | ANNAHME: Sie nehmen ihn mit, wenn er ihnen eng oder Freund ist, sonst gehen sie weiter. Mitnehmen kostet keine Zeit, sie helfen ihm nur, wenn etwas passiert | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Fragen beim Planen | Wann der Gefragte zählt | ANNAHME: Ab sofort im Team, seine Antwort kommt erst nach der Frist | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Gepäck fliegen | Wie viel die Träger dann weniger kosten | ANNAHME: Der Teil des Wegs, den das Gepäck fliegt. Ein Flug trägt 400 kg, je Kopf sind es 90 kg, beides stand schon in den Regeln | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Niemand kann vorsteigen | Ab wann beim Planen gewarnt wird | ANNAHME: Expedition ein Punkt besser als die Stelle, Tour höchstens zwei Punkte zu schwer, beides wie am Berg | So lassen |
+| 02.01.2027 | S6, WM-FUNDE 3 | Alaska | Wo es beginnt und wie man hinkommt | ANNAHME: Westlich von 141 Grad und der Küstenstreifen bis 134 Grad, Fähre oder Flug | So lassen |

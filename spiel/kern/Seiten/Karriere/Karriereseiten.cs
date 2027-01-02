@@ -48,12 +48,12 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Tot oder aufgehört. Dann vergeht keine Zeit mehr, bis jemand anderes weiterspielt.</summary>
     protected bool Vorbei => !K.SpielerLebt || K.Ruhm.Stand(K.Spieler) == Karrierestand.Rente;
     private static string Iso(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
-    private string? Vor(int tage) { if (Vorbei) return Karriereseitennamen.Ende; string? hin = Zeitlauf.Weiter(this, _ablauf, K, tage); return Vorbei ? Karriereseitennamen.Ende : hin; }
+    private string? Vor(int tage) { if (Kern.Ablauf.Offen == Karriereseitennamen.Frage) return null; /* darunter läuft keine Zeit, auch nicht nach einem schnellen zweiten Druck */ if (Vorbei) return Karriereseitennamen.Ende; string? hin = Zeitlauf.Weiter(this, _ablauf, K, tage); return Vorbei ? Karriereseitennamen.Ende : hin; }
     /// <summary>Welcher Punkt im Menü leuchtet.</summary>
     protected virtual string Menuepunkt => Name;
 
     private static readonly Angabe KopfAngabe = new("kopf", Typ.Objekt,
-        "zeit (fertige Texte für die Knöpfe tag, woche, monat, datum und bis, monat_tage, ab und hoechstens für das Datumsfeld, und frei, nein, solange am Berg erst etwas zu tun ist), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
+        "zeit (fertige Texte für die Knöpfe tag, woche, monat, datum und bis, monat_tage, ab und hoechstens für das Datumsfeld, frei, nein, solange am Berg erst etwas zu tun ist, und grund, warum nicht), datum, ort, geld, gesund (ja oder nein), zustand (text und art ok oder achtung), lage (zuhause, reise oder berg), seiten (Menü links, je id, name und an), vorbei (ja, wenn er tot ist oder aufgehört hat), offen und fragen (wie viele Fragen offen sind, für das Zeichen oben, und wie es heißt), name und gesicht der eigenen Figur, halte (warum das Spiel angehalten hat, je grund und text, ohne Fragen und Einladungen, die gehen als Blatt auf)");
 
     private Karrierewelt? _welt; private (int, DateOnly) _besuch;
     /// <summary>Wer weggeht oder Zeit vergehen lässt, hat auf eine Nachfrage Nein gesagt, und was nur angezeigt umgestellt war, gilt nicht (WM-FUNDE 2, O F6 und F36).</summary>
@@ -81,7 +81,7 @@ public abstract class Karriereseite : WerteSeite
         return new JsonObject
         {
             ["datum"] = F.Tag(K.Heute), ["ort"] = ich is null ? "" : Wo(ich), ["geld"] = ich is { Lebt: true } ? T("karriere_zuhause.geld", ("m", F.Zahl(K.Geld.Konto(ich.Nummer)))) : "",
-            ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["monat"] = T("karriere_zuhause.ein_monat"), ["monat_tage"] = K.Heute.AddMonths(1).DayNumber - K.Heute.DayNumber, ["datum"] = T("karriere_zuhause.bis_datum"), ["ab"] = Iso(K.Heute.AddDays(1)), ["hoechstens"] = Iso(K.Heute.AddDays(366)), ["frei"] = !Vorbei && K.SpielerAmBerg is null },
+            ["zeit"] = new JsonObject { ["tag"] = T("karriere_zuhause.ein_tag"), ["woche"] = T("karriere_zuhause.eine_woche"), ["bis"] = T("karriere_zuhause.bis_etwas"), ["monat"] = T("karriere_zuhause.ein_monat"), ["monat_tage"] = K.Heute.AddMonths(1).DayNumber - K.Heute.DayNumber, ["datum"] = T("karriere_zuhause.bis_datum"), ["ab"] = Iso(K.Heute.AddDays(1)), ["hoechstens"] = Iso(K.Heute.AddDays(366)), ["frei"] = !Vorbei && K.SpielerAmBerg is null, ["grund"] = !Vorbei && K.SpielerAmBerg is not null ? T("karriere_zuhause.erst_am_berg") : "" },
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
@@ -159,13 +159,13 @@ internal sealed class Karriereablauf
     public void Zeige(string wer) => (Wer, Reiter) = (wer, "profil");
     private Karrierewelt? _welt;
     /// <summary>Ein anderer Spielstand oder ein anderer Spieler, dann ist nichts mehr aufgeschlagen.</summary>
-    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); (Berg, BergVon) = ("", ""); Anreise = 0; Eingeladen.Clear(); Zeige(""); } _welt = k; }
+    public void Gilt(Karrierewelt k) { if (ReferenceEquals(_welt, k)) return; if (_welt is not null) { (Zuletzt, Plan, Fahrt, Frage, Meldung, Absagen, NeuerTraum, Uebersprungen) = (null, new(), 0, 0, "", 0, false, default); (Berg, BergVon) = ("", ""); Anreise = 0; Eingeladen.Clear(); AlleTraeume = false; Zeige(""); } _welt = k; }
     /// <summary>Die Tour, die gerade geplant wird, und die geplante Fahrt, die gerade zu sehen ist.</summary>
     public Tourplan Plan = new(); public int Fahrt; public long Frage;
     /// <summary>Für welche Fahrt man gerade aussucht, womit man fährt: 0 für den Plan, unter 0 für den Heimweg, wenn man dort geblieben ist.</summary>
     public int Anreise;
     /// <summary>Was gerade passiert ist, zum Beispiel wer abgesagt hat, welche Fahrt man gerade absagen will und wen man schon eingeladen hat.</summary>
-    public string Meldung = ""; public int Absagen; public (int Fahrt, DateOnly Tag) Verschieben; public bool NeuerTraum; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
+    public string Meldung = ""; public int Absagen; public (int Fahrt, DateOnly Tag) Verschieben; public bool NeuerTraum, AlleTraeume; public int Traumgruppe; public string Traumsuche = ""; public readonly HashSet<(int Fahrt, int Wer)> Eingeladen = new();
     /// <summary>Die Führung, die heute beginnt und übersprungen ist, nach ihrem ersten Tag.</summary>
     public DateOnly Uebersprungen;
     /// <summary>Welcher Berg auf den Seiten Berg und Genehmigung aufgeschlagen ist und von welcher Seite man kam.</summary>

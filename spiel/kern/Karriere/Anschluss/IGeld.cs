@@ -361,6 +361,8 @@ public interface IGeld
     /// <summary>Er hat etwas veröffentlicht, das er nicht durfte. Was er damit verdient hat, geht an den Leiter (P294).</summary>
     void GegenDieRechte(int wer, int fahrtNr, int verdient) { }
     /// <summary>Ein Verein oder Staat zahlt so viel für diese Fahrt aus seiner Kasse. Was übrig bleibt, geht zurück. Gibt nein, wenn die Kasse nicht reicht.</summary>
+    /// <summary>Wie viel von den Kosten dieser Fahrt Förderer, Firmen, Stiftungen, Verlage und Sender zahlen, 0 bis 1.</summary>
+    double AnteilDerGeber(int fahrtNr) => 0;
     bool GeberZahlt(string kennung, int fahrtNr, int betrag) => false;
     /// <summary>Ein Verein oder Staat zahlt etwas sofort, das nicht in der Kasse der Fahrt steht, etwa das Geld für die Familie eines toten Hochträgers.</summary>
     bool GeberGibt(string kennung, int betrag) => false;
@@ -427,6 +429,12 @@ public interface IGeld
     void SetzeNebenjob(int wer, int tage) { }
     int Kreditmonate(int betrag, int jahre) => 12 * jahre;
     int Hauskredit(int wer) => 0;
+    /// <summary>Zahlt die Versicherung dieser Fahrt für ihn? Ehrlich angegeben und nicht im Krieg (P151, P192).</summary>
+    bool Versichert(int wer, int fahrtNr) => false;
+    /// <summary>Zahlt daheim die Kasse, der Staat oder der Arbeitgeber (P192)?</summary>
+    bool ZahltZuhause(int wer, string land, bool europa) => europa;
+    /// <summary>Krankenhaus und Heimflug (P192).</summary>
+    void BezahleKrankenhaus(int wer, int kosten, int tage, int flug, bool versichert) { }
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
     /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }

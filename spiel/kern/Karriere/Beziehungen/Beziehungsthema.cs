@@ -66,6 +66,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         if (_liessZurueck.Count > 0) teil["liess_zurueck"] = new JsonArray(_liessZurueck.SelectMany(x => new JsonNode?[] { x.Fahrt, x.Von }).ToArray());
         if (_gelerntAm == Tag && _gelernt.Count > 0) teil["gelernt"] = new JsonArray(_gelernt.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Value.Select(l => (JsonNode?)(int)l.Faehigkeit).Prepend(x.Key).ToArray())).ToArray());
         if (_camper.Count > 0) teil["camper"] = new JsonArray(_camper.Select(x => (JsonNode?)x).ToArray());
+        if (_gehoert.Count > 0) teil["gehoert"] = new JsonArray(_gehoert.Select(x => x.Schreibe()).ToArray());
         SchreibeTagebuch(teil); SchreibeLawine(teil);
         SchreibePrivat(teil); if (_wieder.Count > 0) teil["wieder"] = new JsonArray(_wieder.Prepend(_wiederAb).Select(x => (JsonNode?)x).ToArray());
     }
@@ -77,6 +78,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         foreach (var x in (teil["folgen"]?.AsArray() ?? new JsonArray()).Chunk(5)) _folgen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<double>(), x[4]!.GetValue<double>()));
         foreach (var x in (teil["liess_zurueck"]?.AsArray() ?? new JsonArray()).Chunk(2)) _liessZurueck.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>()));
         foreach (var x in teil["gelernt"]?.AsArray() ?? new JsonArray()) { _gelerntAm = Tag; var z = x!.AsArray().Select(y => y!.GetValue<int>()).ToArray(); _gelernt[z[0]] = z.Skip(1).Select(f => new Fern.Lernstoff((Faehigkeit)f, 0, 0)).ToArray(); }
+        foreach (var x in teil["gehoert"]?.AsArray() ?? new JsonArray()) _gehoert.Add(Gehoert.Lies(x!.AsArray()));
         foreach (var x in teil["camper"]?.AsArray() ?? new JsonArray()) _camper.Add(x!.GetValue<int>());
         foreach (var p in K.Bestand.Lebende) ZumOrt(p.Nummer);
         LiesLawine(teil); LiesTagebuch(teil);
@@ -176,8 +178,8 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         if (wer == zu || K.Bestand.Finde(wer) is null || K.Bestand.Finde(zu) is null) return;
         bool start = IstStart(wer, zu);
         var f = start ? null : K.Fahrten.Laufende(wer) is { } x && x.Leute.Contains(zu) ? x : null;
-        // Ist durch ihn jemand gestorben, bleibt die Hälfte für immer. So viel verliert nur, wem man daran die Schuld gibt
-        bool tot = f is not null && sympathie < 0 && vertrauen <= D.Berg.Werte(Folgeart.SchlechtGefuehrtTot).Vertrauen * D.Berg.DabeiMal && f.Leute.Any(w => !Lebt(w));
+        // Ist durch ihn ein Freund oder Verwandter gestorben, bleibt die Hälfte für immer (P130). So viel verliert nur, wem man daran die Schuld gibt
+        bool tot = f is not null && sympathie < 0 && vertrauen <= D.Berg.Werte(Folgeart.SchlechtGefuehrtTot).Vertrauen * D.Berg.DabeiMal && f.Leute.Any(w => !Lebt(w) && StandNahe(wer, w));
         Wirkt(wer, zu, vertrauen, sympathie, tot ? D.Berg.NachTodBleibt : 0);
         if (start) { ZumStart(wer, zu); return; }
         if (sympathie > 0) NimmPaar(wer, zu).Halbe += Math.Max(1, (int)Math.Round(sympathie / D.JeGutemAnlass));
@@ -225,6 +227,8 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         _kennt.Finde(wer) is { } b ? b.Leute.Where(k => Lebt(k.Wer) && (ab <= Freundschaft.Bekannter || Stufe(wer, k.Wer) >= ab)).Select(k => k.Wer).ToArray() : Array.Empty<int>();
     private Freundschaft Stufe(int a, int b) => FindePaar(a, b)?.Stufe ?? (Kennt(a, b) ? Freundschaft.Bekannter : Freundschaft.Fremd);
     /// <summary>Enge Freunde, Familie und der Partner reagieren auch auf das, was sie nur hören (P130).</summary>
+    /// <summary>War der Tote für ihn ein Freund, sein Partner oder ein Verwandter?</summary>
+    private bool StandNahe(int wer, int toter) => wer != toter && (Nahe(wer, toter) || K.Leute.Eltern(wer).Contains(toter) || K.Leute.Eltern(toter).Contains(wer) || FindePaar(wer, toter) is { Stufe: >= Freundschaft.Freund } || _kennt.Finde(wer)?.Leute.Any(k => k.Wer == toter && k.Sympathie >= D.Stufen[0].Sympathie) == true);
     private bool Nahe(int a, int b) => FindePaar(a, b) is { } p && (p.Familie || p.Stufe >= Freundschaft.EngerFreund) || Liiert(a, b);
 
     public void SindVerwandt(int a, int b) { if (a != b) NimmPaar(a, b).Familie = true; }

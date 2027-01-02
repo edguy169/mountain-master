@@ -39,7 +39,7 @@ public sealed partial class Spielkern
     /// <summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
     private void SpielerDazu()
     {
-        var x = Gemeinschaft!; var t = Bergtour is { Gruppen.Count: > 0 } b ? b : null; if (!ReferenceEquals(x.Spieler?.Tour, t)) x.SetzeSpieler(t is null ? null : Spielerteam(t)); if (Expedition is { } e) MitNachbarn(e);
+        var x = Gemeinschaft!; var t = Bergtour is { Gruppen.Count: > 0 } b ? b : null; if (!ReferenceEquals(x.Spieler?.Tour, t)) x.SetzeSpieler(t is null ? null : Spielerteam(t)); if (Expedition is { } e) { MitNachbarn(e); x.SetzeMeine(new Team { Nr = Gemeinschaft.MeineNr, Art = Teamart.Spieler, Expedition = e, Karte = _expeditionskarte, Linie = _expeditionslinie, Ziel = _expeditionslinie is { } meine ? ZielVon(meine) : "", Route = _expeditionslinie?.Route?.Id ?? "", Will = e.Rekord ? Zielart.AlsErster : Zielart.Hinauf, TageUebrig = Math.Max(1, e.TageUebrig) }); x.MerkeMeineSeile(); } else x.SetzeMeine(null);
     }
     /// <summary>Steht nebenan noch ein Basislager, kann man dort vorbeischauen. Beide erzählen, was sie über den Berg wissen, so viel jeder dem anderen gönnt (P119, P238).</summary>
     private void MitNachbarn(Expedition e)
@@ -255,7 +255,7 @@ public sealed partial class Spielkern
     // ---- Spielstand --------------------------------------------------------------------------------------------------------------------------------------------
 
     private const string TeamsImStand = "teams";
-    private void SpeichereTeams(JsonObject stand) { if (Gemeinschaft is not { } x) return; SpielerDazu(); var o = x.Speichern(); o["hobby"] = _hobby; stand[TeamsImStand] = o; }
+    private void SpeichereTeams(JsonObject stand) { if (Gemeinschaft is not { } x) return; SpielerDazu(); var o = x.SpeichereOhneMeine(); o["hobby"] = _hobby; stand[TeamsImStand] = o; }
     /// <summary>Ganz zuletzt laden, denn die eigene Tour des Spielers steht schon an ihrer Stelle.</summary>
     private void LadeTeams(JsonObject stand, Zufall wuerfel)
     {
@@ -268,7 +268,7 @@ public sealed partial class Spielkern
             {
                 var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); if (e["versetzt"] is System.Text.Json.Nodes.JsonArray um) linie = linie.Versetzt(um.Select(n => n!.GetValue<int>()).ToArray()); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), koennen: e["koennen"] is System.Text.Json.Nodes.JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default); if (e["zelte"] is System.Text.Json.Nodes.JsonArray zl) karte.Zeltfelder = zl.Select(n => n!.GetValue<int>()).ToArray(); if (linie.Verschoben) karte.Umgangen = linie.Felder.ToArray();
                 return (Leiten.Expedition.Laden(e, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, wuerfel, m => Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)), karte, linie);
-            }); foreach (var t in x.Teams) { Beziehungen.Verbinde(t.Leute.ToArray()); if (t.Expedition is { } e) MitNachbarn(MitUmstaenden(e)); } Gemeinschaft = x;
+            }); foreach (var t in x.Teams) { Beziehungen.Verbinde(t.Leute.ToArray()); if (t.Expedition is { } e) MitNachbarn(MitUmstaenden(e)); } Gemeinschaft = x; if (Expedition is not null) SpielerDazu();
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }

@@ -196,6 +196,8 @@ public interface IRuhm
     /// <summary>Wie viele Einträge die Chronik hat. Der Spielstand darf nur mit ihr und den Leuten wachsen.</summary>
     int ChronikAnzahl { get; }
     /// <summary>Alle Touren seit 1963, die jemand gemacht hat, das Älteste zuerst (P32).</summary>
+    /// <summary>Wo man einen Verschwundenen zuletzt gesehen hat (P308): Tag, Ziel, Route und Höhe, 0 wenn sie keiner weiß. Nichts, wenn er gefunden oder nie verschwunden ist.</summary>
+    (DateOnly Tag, string Ziel, string Route, double Hoehe)? ZuletztGesehen(int wer) => null;
     IReadOnlyList<Toureintrag> TourenVon(int wer) => Array.Empty<Toureintrag>();
     /// <summary>Hat der Spieler von dieser Tour in der Zeitung gelesen (P194)? Danach richtet sich, was in der Geschichte eines anderen steht.</summary>
     bool KamInDieNews(Toureintrag t) => true;

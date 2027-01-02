@@ -148,7 +148,7 @@ public static class RedprotoSeitenTests
         {
             using var t = Everest(saat); Los(t); var x = t.Kern.Expedition!; void Tag() { t.Klick("vorspulen", ("wie", "tag")); for (int k = 0; k < 5 && (t.Drueber ?? t.Seite) == Seitennamen.Frage; k++) t.Klick("antwort", ("nr", 0)); }
             for (int i0 = 0; i0 < 12 && t.Seite == Seitennamen.Expedition && x.Da.Count(o => o.Wo > 0) < 2; i0++) Tag(); if (t.Seite != Seitennamen.Expedition) continue; foreach (var l in x.Leute.Where(l => !l.M.Spieler)) Setze(l.M.Koerper, "Energie", 0.5); Tag(); if (t.Seite != Seitennamen.Expedition) continue;
-            var abend = t.Werte["abend"]!.AsArray().Select(S).ToArray(); int i = Array.FindIndex(abend, z => z.Contains("cannot go on", StringComparison.Ordinal)); if (i < 0) continue; gesehen++;
+            var abend = t.Werte["abend"]!.AsArray().Select(S).ToArray(); int i = Array.FindIndex(abend, z => z.Contains("can't go on", StringComparison.Ordinal)); if (i < 0) continue; gesehen++;
             Console.WriteLine("       " + string.Join(" | ", abend)); Ist.Wahr(i + 1 < abend.Length && (abend[i + 1].Contains("camp", StringComparison.OrdinalIgnoreCase) || abend[i + 1].Contains("disappeared", StringComparison.Ordinal)), "danach steht, wo er ist: " + string.Join(" | ", abend));
         }
         Ist.Wahr(gesehen > 0, "jemand ist zusammengebrochen");

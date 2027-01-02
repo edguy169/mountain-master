@@ -66,6 +66,8 @@ public sealed partial class Bergtour
 
     // ---- Der Wetterbericht (EICHEN-L) ------------------------------------------------------------------------------------------------------
 
+    /// <summary>Woher diese Gruppe ihr Wetter weiß, für die Seiten.</summary>
+    public Wetterquelle Woher(Berggruppe g) => Quelle(g);
     private Wetterquelle Quelle(Berggruppe g) => g.Radio && Eigene(g) == Wetterquelle.NurHimmel ? Wetterquelle.Radio : Eigene(g);
     private Wetterquelle Eigene(Berggruppe g) => _welt.Vorhersage.Ausruestung(g.Leute.Count, g.Leute.Any(l => l.Wesen.Hat(Wesen.Vorsichtig)), ((g.PlanAuf?.Stunden ?? 0) + (g.PlanAb?.Stunden ?? 0)) * Math.Max(1, g.PlanMal));
 

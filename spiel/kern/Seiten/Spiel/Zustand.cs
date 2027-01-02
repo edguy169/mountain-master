@@ -230,6 +230,9 @@ public sealed class Tourstand
     /// <summary>„What happened after“, je Zeile Tag und Satz, null, solange es niemand sehen wollte. Und ob es gerade zu sehen ist.</summary>
     public List<string[]>? Danach { get; set; }
     public bool ZeigtDanach { get; set; }
+    /// <summary>Was beim Warten unten eben passiert ist, je ein Satz. Steht im Fenster, bis der Spieler es gelesen hat.</summary>
+    public List<string> Unglueck { get; set; } = new();
+    public List<Verlust> Verluste { get; set; } = new();
     // Was gerade über der Seite liegt
     public string Frage { get; set; } = "";
     public string Blatt { get; set; } = "";
@@ -286,4 +289,6 @@ public sealed class Tourbericht
 }
 
 /// <summary>Einer vom Team, der nicht mehr mitgeht.</summary>
+/// <summary>Jemand, der beim Warten am Fuß des Bergs gestorben ist. Die Tour danach kennt ihn nicht mehr, der Bericht schon (WM-FUNDE, O F17).</summary>
+public sealed class Verlust { public int Wer { get; set; } public DateOnly Tag { get; set; } public string Satz { get; set; } = ""; }
 public sealed class Fehlender { public int Wer { get; set; } public Kern.Notfall.Verbleib Was { get; set; } public Zustandsart? Leiden { get; set; } }

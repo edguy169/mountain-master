@@ -105,6 +105,11 @@ public interface IZeit
     void Lawinen(Fahrt f, IReadOnlyList<Leiten.Tourlawine> fern) { }
     /// <summary>Der Berg, bei dem er gerade wohnt, weil er nach einer Tour nicht heimgefahren ist (P226), sonst leer. Alle Wege rechnen von dort.</summary>
     string WohntBei(int wer) => "";
+    /// <summary>Bis wann er dort im Krankenhaus liegt (P192), null wenn er es nicht tut.</summary>
+    DateOnly? ImKrankenhaus(int wer) => null;
+    /// <summary>Bei welchem Verletzten er dort bleibt, 0 wenn bei niemandem.</summary>
+    int WachtBei(int wer) => 0;
+    void VerlasstKrankenhaus(int wer) { }
     /// <summary>Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.</summary>
     (int Tage, int Kosten) Heimweg(int wer) => (0, 0);
     /// <summary>Er bleibt nach der Tour dort.</summary>
@@ -148,7 +153,10 @@ public interface IZeit
     /// <summary>Der Spieler hat gesagt, dass er nach dieser Tour heimfährt, und weder bleibt noch weiterzieht.</summary>
     void WillHeim(Fahrt f) { }
     /// <summary>So viel mehr oder weniger als sonst kostet das übrige Gepäck des Spielers auf dieser Expedition, je nachdem, womit er fährt (P132, P139).</summary>
-    int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst) => 0;
+    int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst, int leute = 1) => 0;
+    /// <summary>Was es kostet, das Gepäck zum Berg fliegen zu lassen, und ob sie es tun (P158). null, wo das nicht geht.</summary>
+    /// <param name="traeger">Was die Träger für den ganzen Weg kosten.</param>
+    Materialflug? Materialflug(int leiter, string ziel, DateOnly tag, double kg, int traeger) => null;
     /// <summary>Womit jemand gleich von einem Berg zum nächsten fährt, wenn er es nicht anders will: nach Preis und Zeit, wie von zuhause.</summary>
     Reiseangebot? Weiterweg(int wer, string von, string nach, DateOnly tag) => Weiterreise(von, nach, tag).MinBy(a => a.Preis);
     /// <summary>Was die Reise eines Teilnehmers auf genau dieser Fahrt kostet, auch wenn er eben erst abgesprungen ist.</summary>

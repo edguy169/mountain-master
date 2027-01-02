@@ -36,7 +36,7 @@ public interface ISeitenwerte
     void Zurueck(object vorher);
     void ZielAendern(string zeile, int richtung);
     /// <summary>Es ist etwas gefragt, auch wenn noch keine Tour läuft.</summary>
-    bool FrageOffen { get; } bool FrageNachEigenemTag { get; }
+    bool FrageOffen { get; } bool FrageNachEigenemTag { get; } DateOnly? Todestag(int wer);
     void ZielWuerfeln();
     JsonObject Gegend();
     void GegendNehmen(string karte, string berg);
@@ -125,6 +125,7 @@ public interface ISeitenwerte
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
     string VorsteigenLassen(int nr);
+    string SichernSo(int nr);
     string NochEinmal(int nr);
     string EinsatzAbbrechen();
     /// <summary>Schmerztablette oder Aufputschmittel, Antwort ist die Seite danach (FIX-15).</summary>

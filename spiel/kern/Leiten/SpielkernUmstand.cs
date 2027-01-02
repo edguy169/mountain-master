@@ -39,7 +39,13 @@ public sealed partial class Spielkern
     /// <summary>Rivalen, Zuschauer und der Block im Kopf, für die Expedition des Spielers und für jedes andere Team mit Lagern.</summary>
     private Expedition MitUmstaenden(Expedition x)
     {
-        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.KannOhne = (t, oben) => Flaschenwahl.KannOhne(t.M.Wer[Faehigkeit.Hoehe], t.M.Wer[Faehigkeit.Ausdauer], oben); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; x.Umplanen = Umplanen; return x;
+        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.KannOhne = (t, oben) => Flaschenwahl.KannOhne(t.M.Wer[Faehigkeit.Hoehe], t.M.Wer[Faehigkeit.Ausdauer], oben); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; x.Umplanen = Umplanen; if (!_nurProbe) x.DoppelterLohn = DoppelterLohn; return x;
+    }
+    /// <summary>Einen Tag lang das Doppelte. Er zahlt es selbst, wenn es ihm das Ziel wert ist, sonst bleiben sie unten (K C12).</summary>
+    private bool DoppelterLohn(Expedition x, IReadOnlyList<Kletterer> traeger, bool zahlen)
+    {
+        if (Karrierewelt is not { } k || !k.Bestand.Lebt(x.Leiter)) return true; double mehr = traeger.Sum(t => Hochtraegerregeln.AmTag(t.Hochtraeger ?? Hochtraegerstufe.Solide)); if (!zahlen) return Krisenregeln.GeldKnapp(mehr, k.Geld.Konto(x.Leiter), x.Chef.M.Ziel, 0, 0, 0).Was == Geldweg.ZahltSelbst;
+        int m = (int)Math.Ceiling(mehr); k.Geld.Muss(x.Leiter, m, Karriere.Zahlgrund.Traeger); if (x.Leiter == k.Spieler) k.Beziehungen.Notiere(0, TextRef.Von("karriere_expeditionen.hochtraeger_mehr", ("m", m))); return true;
     }
     private Linie? LinieVon(Expedition x) => TeamVon(x) is { Linie: { } l } && !ReferenceEquals(x, Expedition) ? l : _expeditionslinie;
     private Expeditionskarte? KarteVon(Expedition x) => TeamVon(x) is { Karte: { } k } && !ReferenceEquals(x, Expedition) ? k : _expeditionskarte;
@@ -49,9 +55,10 @@ public sealed partial class Spielkern
     /// <summary>ANNAHME: Steht nirgends, was das eigene Team will, will es bei einem Rekord als Erstes hinauf und sonst nur hinauf.</summary>
     private IEnumerable<Team> RivalenVon(Expedition x)
     {
-        if (LinieVon(x) is not { } linie) return Array.Empty<Team>(); var ich = TeamVon(x); string ziel = ich?.Ziel ?? linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : ""); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
+        if (LinieVon(x) is not { } linie) return Array.Empty<Team>(); var ich = ReferenceEquals(x, Expedition) ? null : TeamVon(x); string ziel = ich?.Ziel ?? ZielVon(linie); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
         return AndereAmBerg(x).Where(t => t.Ziel == ziel && Konkurrenz.Konkurrenten(will, t.Will, x.Chef.M.Wer.Land == t.Sprecher().Wer.Land));
     }
+    private string ZielVon(Linie linie) => linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : "");
     private static IEnumerable<int> Felder(Team t) => t.Expedition is { } e ? e.Da.Select(l => e.Lager[Math.Min(l.Wo, e.Letztes)].Feld).Distinct() : t.Tour!.Gruppen.Where(g => g.Stand is Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen && g.Lebende.Any()).Select(g => g.Feld);
     private bool RivaleIstVorne(Expedition x) { double hoch = x.Lager[^1].Hoehe; return RivalenVon(x).Any(t => Felder(t).Any(f => Gelaende!.Z[f] > hoch + 1)); }
     /// <summary>ANNAHME: Gerechnet wird in ganzen Etappen, also zählt, wen man vom Lager unten oder oben sieht. In Rufweite zählt er auch bei Nebel.</summary>

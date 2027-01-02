@@ -56,7 +56,7 @@ public sealed partial class Beziehungsthema
         Auf<FahrtVorbei>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) Bericht(m.Fahrt); FalschesFaelltAuf(m.Fahrt); LawineVorbei(m.Fahrt); });
         Frage("fragt_nach_berg", (f, w) => { ErzaehltDenBerg(f.Von, f.Angabe, w); });
         Frage("was_vor", (f, w) => { if (w == 0) WeissPlan(f.Von, K.Spieler, f.Angabe); else if (w == 2) { GegenDieArt(Trick.FalschesErzaehlen, f.Von, f.Angabe); Geheim(new(K.Spieler, f.Von, Trick.FalschesErzaehlen, (int)f.Zahl, Tag, false, .5, "", Array.Empty<int>(), Array.Empty<int>())); } });
-        Frage("bericht", (f, w) => { if (w == 0 && f.Von != 0 && Lebt(f.Von)) Redet(f.Von); if (w == 2 && f.Von != 0) Beschuldige(K.Spieler, f.Von, (int)f.Zahl); });
+        Frage("bericht", (f, w) => { if (w == 0 && f.Von != 0 && Lebt(f.Von)) Redet(f.Von); if (w == 2 && f.Von != 0) Beschuldige(K.Spieler, f.Von, (int)f.Zahl); if (w == 3 && f.Von != 0) WirftUeberlebenVor(K.Spieler, f.Von, (int)f.Zahl); });
         Frage("zur_rede", (f, w) => StehtRede(f.Angabe, w));
         Frage("opfer", (f, w) => Wehrt(f.Von, w));
     }
@@ -69,9 +69,12 @@ public sealed partial class Beziehungsthema
     private bool IstTraum(int wer, string ziel) => ziel.Length > 0 && K.Planung.Lebenstraum(wer)?.Berg == ziel;
 
     /// <summary>Seine Figur hat eine Meinung. Tut der Spieler etwas, das sie selbst nie täte, kostet es sie so viel wie ein gescheiterter Lebenstraum.</summary>
+    public bool NieMeineArt(Trick was, int gegen, string ziel = "") => !(ziel.Length > 0 ? WuerdeWegen(K.Spieler, was, gegen, ziel) : WuerdeTricksen(K.Spieler, was, gegen, false, true, false));
+    /// <summary>1, wenn seine Figur so etwas nie täte. Dann steht es schon bei der Antwort, bevor er sie wählt (P240).</summary>
+    private (string, object) Nie(Trick was, int gegen, string ziel) => ("nie", NieMeineArt(was, gegen, ziel) ? 1 : 0);
     private void GegenDieArt(Trick was, int gegen, string ziel)
     {
-        int ich = K.Spieler; if (ziel.Length > 0 ? WuerdeWegen(ich, was, gegen, ziel) : WuerdeTricksen(ich, was, gegen, false, true, false)) return;
+        int ich = K.Spieler; if (!NieMeineArt(was, gegen, ziel)) return;
         K.Leute.Belastet(ich, D.GegenDieArt); Schreibe(0, TextRef.Von("karriere_beziehungen.nicht_deine_art"));
     }
 
@@ -188,7 +191,7 @@ public sealed partial class Beziehungsthema
         if (!K.Ruhm.ChronikVon(K.Spieler).Any(e => e.Ziel == ziel) && !K.Fern.Routen(ziel).Any(r => !r.Bekannt && Kenntnis(K.Spieler, ziel, r) is >= 0 and <= 2)) return;
         _fragtWieder = Tag + 30; WeissPlan(K.Spieler, wer, ziel);
         bool luegt = WuerdeWegen(K.Spieler, Trick.FalschesErzaehlen, wer, ziel, WillEs(K.Spieler, ziel));
-        Fragt("fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_nur_im_tausch") },
+        Fragt("fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr", Nie(Trick.FalschesErzaehlen, wer, ziel)), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr", Nie(Trick.FalschesErzaehlen, wer, ziel)), TextRef.Von("karriere_beziehungen.antwort_nur_im_tausch", ("wer", Name(wer))) },
             luegt ? 3 : Sympathie(K.Spieler, wer) >= D.Berg.Grundwert ? 0 : 1, 2, K.Heute.AddDays(14), wer, 0, ziel, Anhaltegrund.Einladung);
     }
     private void ErzaehltDenBerg(int wer, string ziel, int wahl)
@@ -218,7 +221,7 @@ public sealed partial class Beziehungsthema
         int wer = Bekannte(K.Spieler).Where(w => !f.Leute.Contains(w) && !Liiert(w, K.Spieler) && WillEs(w, f.Ziel)).OrderByDescending(w => IstRivale(w, K.Spieler)).ThenBy(w => w).FirstOrDefault();
         if (wer == 0) return;
         _fragtWieder = Tag + 30;
-        Fragt("was_vor", TextRef.Von("karriere_beziehungen.frage_was_vor", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_sagt_plan"), TextRef.Von("karriere_beziehungen.antwort_weicht_aus"), TextRef.Von("karriere_beziehungen.antwort_nennt_anderes") }, WuerdeWegen(K.Spieler, Trick.PlanVerheimlichen, wer, f.Ziel) ? 1 : 0, 1, Frist(f.Abreise, 14), wer, f.Nr, f.Ziel, Anhaltegrund.Einladung);
+        Fragt("was_vor", TextRef.Von("karriere_beziehungen.frage_was_vor", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_sagt_plan"), TextRef.Von("karriere_beziehungen.antwort_weicht_aus"), TextRef.Von("karriere_beziehungen.antwort_nennt_anderes", Nie(Trick.FalschesErzaehlen, wer, f.Ziel)) }, WuerdeWegen(K.Spieler, Trick.PlanVerheimlichen, wer, f.Ziel) ? 1 : 0, 1, Frist(f.Abreise, 14), wer, f.Nr, f.Ziel, Anhaltegrund.Einladung);
     }
 
     /// <summary>Nach einer Tour, auf der etwas passiert ist, erzählt jeder seine Fassung. Nur beschuldigen kann man, wer dabei war.</summary>
@@ -228,7 +231,7 @@ public sealed partial class Beziehungsthema
         bool tot = andere.Any(w => !Lebt(w)), verletzt = f.Leute.Any(w => Lebt(w) && K.Leute.KrankBis(w) is { } b && b.DayNumber - Tag > 28); int streit = andere.Where(Lebt).Where(w => Kennt(w, K.Spieler) && Sympathie(w, K.Spieler) < 40).OrderBy(w => Sympathie(w, K.Spieler)).FirstOrDefault();
         int wen = streit != 0 ? streit : andere.Where(Lebt).OrderBy(w => Sympathie(K.Spieler, w)).ThenBy(w => w).FirstOrDefault();
         if (!tot && !verletzt && streit == 0 || wen == 0) return;
-        Fragt("bericht", TextRef.Von("karriere_beziehungen.frage_bericht", ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_wie_es_war"), TextRef.Von("karriere_beziehungen.antwort_laesst_weg"), TextRef.Von("karriere_beziehungen.antwort_gibt_schuld", ("wer", Name(wen))) }, 0, 1, K.Heute.AddDays(14), wen, f.Nr, "", Anhaltegrund.Einladung);
+        Fragt("bericht", TextRef.Von("karriere_beziehungen.frage_bericht", ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_wie_es_war"), TextRef.Von("karriere_beziehungen.antwort_laesst_weg"), TextRef.Von("karriere_beziehungen.antwort_gibt_schuld", ("wer", Name(wen)), Nie(Trick.OpferBeschuldigen, wen, f.Ziel)) }.Concat(tot ? new[] { TextRef.Von("karriere_beziehungen.antwort_wirft_vor", ("wer", Name(wen))) } : Array.Empty<TextRef>()).ToArray(), 0, 1, K.Heute.AddDays(14), wen, f.Nr, "", Anhaltegrund.Einladung);
     }
 
     // ---- Dem Opfer die Schuld geben (P239) -------------------------------------------------------------------------------------------------------------------------------------------
@@ -258,12 +261,30 @@ public sealed partial class Beziehungsthema
     private void NachTourTricks(Fahrt f, int[] da)
     {
         if (da.Length < 2 || !f.Leute.Any(w => !Lebt(w)) && !_folgen.Any(x => x.Fahrt == f.Nr && x.S <= D.Entschuldigung.Streit)) return;
+        bool tot = f.Leute.Any(w => !Lebt(w));
         foreach (int w in da)
         {
             if (IstSpieler(w)) continue;
             int gegen = _folgen.Where(x => x.Fahrt == f.Nr && x.Zu == w && x.S <= D.Entschuldigung.Streit).OrderBy(x => x.S).Select(x => x.Wer).FirstOrDefault(); if (gegen == 0) continue;
             if (WuerdeWegen(w, Trick.OpferBeschuldigen, gegen, f.Ziel, WillEs(gegen, f.Ziel))) Beschuldige(w, gegen, f.Nr, f.Leute);
+            // ANNAHME: Den falschen Vorwurf machen Streitlustige. Ihm ist die Nacht oben egal, er sieht nur die Flaschen
+            else if (tot && (Wesen(w) & Entscheiden.Wesen.Streitlustig) != 0) WirftUeberlebenVor(w, gegen, f.Nr);
         }
+    }
+
+    /// <summary>Er hält einem Überlebenden vor, dass er Flaschen, Essen oder ein fremdes Zelt benutzt hat. Das ist nie ein Vorwurf (P239): Alle, die ihn kennen, denken danach schlechter über den, der ihn macht, als hätte er egoistisch gehandelt.</summary>
+    private void WirftUeberlebenVor(int wer, int wem, int fahrt)
+    {
+        if (!Lebt(wer) || !Lebt(wem)) return; var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); foreach (int x in Bekannte(wer)) if (Lebt(x)) Wirkt(x, wer, v, s); if (!Kennt(wem, wer)) Wirkt(wem, wer, v, s);
+        var r = RufVon(wer); r.Egoistisch.Add(Tag); Vergesse(r); var werte = new (string, object)[] { ("wer", Name(wer)), ("wem", Name(wem)), ("ziel", K.Fahrten.Finde(fahrt) is { } f ? K.Regeln.Berge[f.Ziel].Name : "") };
+        if (IstSpieler(wer)) Schreibe(wem, TextRef.Von("karriere_beziehungen.vorwurf_von_dir", werte)); else if (IstSpieler(wem)) Schreibe(wer, TextRef.Von("karriere_beziehungen.vorwurf_an_dich", werte));
+    }
+
+    public bool RedetSofort(int wer) => Lebt(wer) && (Zuege(wer) & D.Auspacken.Sofort) != 0;
+    public void VerraetPlan(int wer, int wessen, string ziel) => WeissPlan(wer, wessen, ziel);
+    public void BrichtAbsprache(int wer, int gegen, int fahrtNr, double mal = 1)
+    {
+        if (!Lebt(wer) || !Lebt(gegen) || wer == gegen) return; var g = new Geheimnis(wer, gegen, Trick.GegenDieAbsprache, fahrtNr, Tag, false, mal, "", K.Fahrten.Finde(fahrtNr)?.Leute.Where(x => x != wer && x != gegen && Lebt(x)).Order().ToArray() ?? Keine, Keine); Geheim(g); FliegtAuf(g);
     }
 
     // ---- Wie es herauskommt (P239) ---------------------------------------------------------------------------------------------------------------------------------------------------
@@ -276,7 +297,9 @@ public sealed partial class Beziehungsthema
         var g = new Geheimnis(wer, gegen, was, fahrtNr, Tag, fastTot, 1, "", mitwisser.Where(x => x != wer && x != gegen).Order().ToArray(), glaeubige);
         Geheim(g);
         // Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich nach der Rückkehr
-        foreach (int m in g.Mitwisser) if (Lebt(m) && !IstSpieler(m) && (Zuege(m) & D.Auspacken.Sofort) != 0) { FliegtAuf(g); return; }
+        // Auf einer Tour ohne Genehmigung sagen es nur die gleich, die nicht dabei waren. Wer mit oben war, müsste die Tour verraten (P283)
+        var dabei = fahrtNr != 0 && K.Expeditionen.IstHeimlich(fahrtNr) ? K.Fahrten.Finde(fahrtNr)?.Leute : null;
+        foreach (int m in g.Mitwisser) if (!IstSpieler(m) && RedetSofort(m) && dabei?.Contains(m) != true) { FliegtAuf(g); return; }
         if (g.Mitwisser.Contains(K.Spieler) && K.SpielerLebt) FragtMitwisser(g);
     }
 
@@ -312,7 +335,7 @@ public sealed partial class Beziehungsthema
     {
         if (Lebt(g.Opfer))
         {
-            if (g.Was == Trick.GegenDieAbsprache && !g.FastTot) HaeltWort(g.Taeter, g.Opfer, false, g.Fahrt, mal);
+            if (g.Was == Trick.GegenDieAbsprache && !g.FastTot) HaeltWort(g.Taeter, g.Opfer, false, g.Fahrt, mal * g.Mal);
             else { var (v, s, _) = D.Berg.Werte(g.FastTot ? Folgeart.SchlechtGefuehrtFastTot : Folgeart.EgoistischGehandelt); Aendere(g.Opfer, g.Taeter, v * mal * g.Mal, s * mal * g.Mal); }
         }
         if (g.Mal >= 1) { var r = RufVon(g.Taeter); if (g.Was != Trick.GegenDieAbsprache || g.FastTot) r.Egoistisch.Add(Tag); Vergesse(r); }

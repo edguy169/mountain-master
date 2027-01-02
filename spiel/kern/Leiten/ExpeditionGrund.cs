@@ -46,7 +46,7 @@ public sealed partial class Expedition
             case Tagwerk.WegVorbereiten: return Am(Tagesgrund.WegFehlt, a.Nach);
             case Tagwerk.LastenTragen: return Am(Tagesgrund.LagerFehlt, a.Nach);
             case Tagwerk.Runde: return new(Tagesgrund.Anpassen, a.Nach);
-            case Tagwerk.Gipfelgang: { var b = Berg.Etappe(Letztes, Heute, MitFlasche(x)); return new(Tagesgrund.Gipfeltag, a.Nach, Stunden: b.Auf(Tempo(x))); }
+            case Tagwerk.Gipfelgang: { var b = Berg.Etappe(Letztes, Heute, MitFlasche(x)); return new(Tagesgrund.Gipfeltag, a.Nach, Stunden: (Angriff is { } angriff && angriff.Leute.Contains(x.Nummer) ? angriff.Leute.Select(Von).Where(y => y.Da && y.Wo == x.Wo) : new[] { x }).Max(y => Berg.Etappe(Letztes, Heute, MitFlasche(y)).Auf(Tempo(y)))); /* sie gehen zusammen, also so schnell wie der Langsamste (WM-FUNDE, S F43) */ }
             case Tagwerk.ZumLager: return Angriff?.Leute.Contains(x.Nummer) == true ? new(Tagesgrund.ZumGipfel, a.Nach) : NaechstesLager <= Letztes && a.Nach == NaechstesLager - 1 ? Am(Tagesgrund.WegFehlt, NaechstesLager) with { Grund = Tagesgrund.WeiterHinauf } : Am(Tagesgrund.LagerFehlt, Math.Min(Letztes, a.Nach + 1));
             case Tagwerk.Hinunter:
                 if (ZiehtAb) return new(Tagesgrund.Abstieg); if (Angriff is { Zurueck: true } an && an.Leute.Contains(x.Nummer)) return new(an.Geschafft ? Tagesgrund.Geschafft : Tagesgrund.Zurueck);

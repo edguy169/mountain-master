@@ -31,7 +31,7 @@ public sealed partial class Planungsthema : Thema, IPlanung
     {
         // Was erst vorgemerkt und noch nicht ausgemacht ist, lässt er sein (REDWM 33)
         Auf<WillAufhoeren>(m => { if (_kopf.TryGetValue(m.Wer, out var k)) k.Plaene.RemoveAll(p => p.Fahrt == 0); });
-        Faellig("planung/planen", v => Nachdenken(v.Wer)); Faellig("planung/los", v => Losgehen(v.Wer, v.Zahl)); Faellig("planung/frist", v => VorDerFrist((int)v.Zahl)); Faellig("planung/rechnen", v => RechnetAus((int)v.Zahl));
+        Faellig("planung/planen", v => Nachdenken(v.Wer)); Faellig(ZusageArt, v => SagtZu(v.Wer, (int)v.Zahl)); Faellig("planung/los", v => Losgehen(v.Wer, v.Zahl)); Faellig("planung/frist", v => VorDerFrist((int)v.Zahl)); Faellig("planung/rechnen", v => RechnetAus((int)v.Zahl));
         Faellig("planung/dazu", v => { if (v.Angabe == "ja" && K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) { K.Fahrten.Dazu(f, v.Wer); Teilnehmer(f); } });
         VerbindeZiele(); VerbindeSaison(); VerbindeRoute(); VerbindeMitkommen(); VerbindeSpieler();
         Auf<Gestorben>(m => Vergiss(m.Wer));

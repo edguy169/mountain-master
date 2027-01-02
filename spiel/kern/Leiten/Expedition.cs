@@ -4,7 +4,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Wie es um die Expedition steht.</summary>
-public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot, ZeitReichtNicht, KleineresZiel, Abgebrochen }
+public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot, ZeitReichtNicht, KleineresZiel, Abgebrochen, GenehmigungVorbei }
 
 /// <summary>Warum ein Gipfelversuch nicht ganz hinaufführte.</summary>
 public enum Umkehrgrund : byte { Keiner, Wetter, Verhaeltnisse, Kraft, Krank, Unfall, Vorraete, ZuSpaet, Gerufen }
@@ -77,7 +77,7 @@ public sealed partial class Expedition
     public Gipfelgelaende Gelaende { get; init; } = Gipfelgelaende.SteilOderUnbekannt;
     /// <summary>Gehtage vom Basislager bis zum letzten Ort mit Straße oder Flugplatz.</summary>
     public double Gehtage { get; init; } = 10;
-    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff, _saat; private bool _ruhteVorDemSteilen; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
+    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff, _saat; private bool _ruhteVorDemSteilen, _sofortGewechselt; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
 
     /// <summary>Eine Gruppe wird Feld für Feld gerechnet statt in einem Wurf. Gibt null, wenn dafür kein Weg da ist.</summary>
     public Func<Expedition, IReadOnlyList<Expeditionsteilnehmer>, Tagesauftrag, IReadOnlyList<int>?>? Genau { get; set; }
@@ -155,9 +155,18 @@ public sealed partial class Expedition
     /// <summary>Was in dieses Lager noch hinauf muss, in Kilo, Rationen und Flaschen: was dort fehlt und was von dort noch weiter hinauf soll. Was oben zu viel ist, hilft unten nicht.</summary>
     public (double MaterialKg, double Rationen, double Flaschen) Fehlt(int ab)
     {
-        double m = 0, r = 0, f = 0; for (int i = Letztes; i >= ab; i--) { var b = Plan.Bedarf[i - 1]; m = Math.Max(0, b.MaterialKg - GeliehenKg(i) - Lager[i].MaterialKg + m); r = Math.Max(0, b.Rationen - Lager[i].Rationen + r); f = Math.Max(0, b.Flaschen - Lager[i].Flaschen + f); }
+        double m = 0, r = 0, f = 0; for (int i = Letztes; i >= ab; i--) { var b = Plan.Bedarf[i - 1]; var (m0, r0, f0) = (m, r, f); m = Math.Max(0, b.MaterialKg - GeliehenKg(i) - Lager[i].MaterialKg + m); r = Math.Max(0, b.Rationen - Lager[i].Rationen + r); f = Math.Max(0, b.Flaschen + (i < Letztes ? Tragflaschen(i, Kg((m0, r0, f0))) : 0) - Lager[i].Flaschen + f); }
         // Was es unten nicht mehr gibt, fehlt nicht, dann muss es ohne gehen
         double mu = 0, ru = 0, fu = 0; for (int i = 0; i < ab; i++) { var u = Uebrig_(i); mu += u.MaterialKg; ru += u.Rationen; fu += u.Flaschen; } return (Math.Min(m, mu), Math.Min(r, ru), Math.Min(f, fu));
+    }
+    /// <summary>
+    /// Auch wer hoch oben trägt, geht und schläft mit Flasche. Geplant wird für alle, die oben welche benutzen, dazu die Reserve (Konzept, Sauerstoff). So viele braucht es in diesem Lager, um das noch ins nächste zu bringen.
+    /// Vorher fehlten diese Flaschen: Wer knapp plante, hatte sie beim Tragen verbraucht, bevor das letzte Lager voll war, und kam nie zu einem Versuch (FIX-16). ANNAHME: Mit Last schaffen sie so weit oben 100 Höhenmeter in der Stunde.
+    /// </summary>
+    private double Tragflaschen(int lager, double kg)
+    {
+        if (!Plan.Flaschen || kg <= 0 || lager < 1 || HoeheVon(lager + 1) <= Basislager.FlascheAb) return 0; double hin = Math.Max(0, HoeheVon(lager + 1) - HoeheVon(lager)) / 100;
+        return kg / P.Aufbau.Traegt(5, (HoeheVon(lager) + HoeheVon(lager + 1)) / 2) * (hin * Sauerstoff.JeStundeGehen / Sauerstoff.Voll + (HoeheVon(lager) > Basislager.FlascheAb ? JeNacht : 0)) * AnteilMit(Plan) * (1 + Reserve);
     }
     /// <summary>Was man aus einem Lager weiter hinauftragen darf. Oben bleibt immer die Hälfte von dem, was dort liegen soll.</summary>
     private (double MaterialKg, double Rationen, double Flaschen) Uebrig_(int von) { var l = Lager[von]; if (von == 0) return (l.MaterialKg, Math.Max(0, l.Rationen - Da.Count() * 5), l.Flaschen); var b = Plan.Bedarf[von - 1]; return (Math.Max(0, l.MaterialKg - b.MaterialKg / 2), Math.Max(0, l.Rationen - b.Rationen / 2), Math.Max(0, l.Flaschen - (von == Letztes ? b.Flaschen : 0))); }
@@ -172,7 +181,9 @@ public sealed partial class Expedition
     /// </summary>
     public int ReichtFuer { get { if (Letztes == 0) return 0; var l = Lager[Fest]; return l.Steht ? (int)Math.Min(Schlafplaetze(Fest), Math.Min(l.Rationen / Obentage(Letztes - Fest), Plan.Flaschen ? l.Flaschen / 3 + Da.Count(x => OhneLuft(x)) : 99) + 1e-9) : 0; } }
     public bool GenugFuerEine => ReichtFuer >= (Da.Count() == 1 ? 1 : 2);
-    private bool Bereit => Voll || TagNr >= Plan.Aufbau.Bis && GenugFuerEine;
+    /// <summary>So lange wartet er, bis alle Lager voll sind. Danach geht es los, sobald oben genug für eine Gruppe liegt. ANNAHME: Auf die geschätzten Tage legt jeder seine eigene Reserve wie sonst auch (P68), Waghalsige gehen also eher los als Vorsichtige. Vorher warteten alle gleich lang (FIX-16).</summary>
+    private double WartetBis => Plan.Aufbau.Mitte * (1 + Reserve);
+    private bool Bereit => Voll || TagNr >= WartetBis && GenugFuerEine;
     /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
     private Krankenrat Rat(Expeditionsteilnehmer t) => !t.Bekannt ? Krankenrat.Nichts : L.Kranker(Jetzt(Chef), t.M.Koerper.Hoehenkrankheit, t.KrankGestern, Koerperregeln.HatOedem(t.M.Koerper), Arzt(t) is { } a ? AlsArzt(a) : null);
     /// <summary>Bräuchte jemand Pause, schickt ihn ein schwacher Leiter manchmal trotzdem los, mit Führung 2 in 25 % der Fälle, mit 10 in 2 % (P68). Der Wurf hängt fest an Tag und Person, damit sich der Vorschlag beim Ansehen nicht ändert.</summary>

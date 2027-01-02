@@ -7,7 +7,7 @@ namespace MountainMaster.Kern.Karriere.Zeit;
 public sealed partial class Zeitthema
 {
     /// <summary>Was der Spieler für eine Fahrt gewählt hat, und ab der Abreise auch, was er schon bezahlt hat.</summary>
-    private sealed class Reisestand { public string Hin = "", Zurueck = "", VonBerg = ""; public bool? Flug; public bool AutoDort, Geflogen, Frei; public int Gezahlt; }
+    private sealed class Reisestand { public string Hin = "", Zurueck = "", VonBerg = ""; public bool? Flug, Material; public bool AutoDort, Geflogen, Frei; public int Gezahlt; }
     private readonly SortedDictionary<int, Reisestand> _reisen = new();
     private Reiseentwurf? _entwurf; private bool _waehlt; private string _heimwahl = ""; private (int Tage, int Kosten)? _heimFest;
     /// <summary>So viele Tage vor der Abreise wird noch einmal nachgesehen, ob das Geld für seine Wahl reicht. Das ist vor dem letzten Zahltag.</summary>
@@ -27,12 +27,12 @@ public sealed partial class Zeitthema
         VerbindeUnterwegs();
         Auf<FahrtGeplant>(m =>
         {
-            if (!m.Fahrt.Leute.Contains(K.Spieler)) return; if (_entwurf is { } e && e.Ziel == m.Fahrt.Ziel && m.Fahrt.Leiter == K.Spieler && e.Wahl with { Bleibt = false } != new Reisewahl()) (Stand(m.Fahrt).Hin, Stand(m.Fahrt).Zurueck, Stand(m.Fahrt).Flug) = (e.Wahl.Hin, e.Wahl.Zurueck, e.Wahl.Bergflug); SiehNach(m.Fahrt);
+            if (!m.Fahrt.Leute.Contains(K.Spieler)) return; if (_entwurf is { } e && e.Ziel == m.Fahrt.Ziel && m.Fahrt.Leiter == K.Spieler && e.Wahl with { Bleibt = false } != new Reisewahl()) (Stand(m.Fahrt).Hin, Stand(m.Fahrt).Zurueck, Stand(m.Fahrt).Flug, Stand(m.Fahrt).Material) = (e.Wahl.Hin, e.Wahl.Zurueck, e.Wahl.Bergflug, e.Wahl.Material); SiehNach(m.Fahrt);
         });
         Auf<KommtDazu>(m => { if (m.Wer == K.Spieler) SiehNach(m.Fahrt); });
         Auf<NichtDabei>(m => { if (m.Wer == K.Spieler) _reisen.Remove(m.Fahrt.Nr); else OhneSeinAuto(m.Fahrt, m.Wer); }); Auf<FahrtGeplatzt>(m => _reisen.Remove(m.Fahrt.Nr)); Auf<FahrtVorbei>(m => _reisen.Remove(m.Fahrt.Nr));
         Auf<VomBergZurueck>(m => { if (K.SpielerLebt && m.Fahrt.Leiter != K.Spieler && m.Fahrt.Leute.Contains(K.Spieler)) Melde(new EigenerHeimweg(m.Fahrt)); }); Auf<EigenerHeimweg>(m => FaehrtSelbstHeim(m.Fahrt));
-        Faellig("zeit/eigener_heimweg", v => { if (K.Fahrten.Finde((int)v.Zahl) is { } f) FaehrtSelbstHeim(f); }); Faellig("zeit/reise", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) ReichtEsNoch(f); });
+        Faellig("zeit/eigener_heimweg", v => { if (K.Fahrten.Finde((int)v.Zahl) is { } f) FaehrtSelbstHeim(f); }); Faellig("zeit/verletzt_los", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) VerletztLos(f); }); Faellig("zeit/reise", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) ReichtEsNoch(f); });
         Auf<JetztHeim>(m => K.Planung.FahrHeim(m.Wer)); Auf<Gewaehlt_>(_ => _waehlt = false); Auf<WiederDaheim>(m => { if (m.Wer == K.Spieler) (_heimwahl, _heimFest) = ("", null); });
     }
     private Reisestand Stand(Fahrt f) { if (!_reisen.TryGetValue(f.Nr, out var s)) _reisen[f.Nr] = s = new(); return s; }
@@ -51,7 +51,7 @@ public sealed partial class Zeitthema
     private Reiselage Aus(Reiseentwurf e) => new(K.Spieler, e.Ziel, e.Abreise, e.Bergtage, e.Leute, K.Spieler, e.Art, e.Wahl, null, "", false);
     private Reiselage Aus(Fahrt f) => Aus(f, K.Spieler);
     private Reiselage Aus(Fahrt f, int wer) { var s = wer == K.Spieler ? _reisen.GetValueOrDefault(f.Nr) : null; return new(wer, f.Ziel, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, f.Leute, f.Leiter, f.Art, wer == K.Spieler ? Reisewahl(f) : new(), f, s?.VonBerg ?? "", s?.AutoDort ?? false); }
-    public Reisewahl Reisewahl(Fahrt f) { bool bleibt = f.OhneHeimreise && f.Leiter == K.Spieler; return !Gebucht(f, K.Spieler) && _reisen.TryGetValue(f.Nr, out var s) ? new(s.Hin, s.Zurueck, s.Flug, bleibt) : new(Bleibt: bleibt); }
+    public Reisewahl Reisewahl(Fahrt f) { bool bleibt = f.OhneHeimreise && f.Leiter == K.Spieler; return !Gebucht(f, K.Spieler) && _reisen.TryGetValue(f.Nr, out var s) ? new(s.Hin, s.Zurueck, s.Flug, bleibt, s.Material) : new(Bleibt: bleibt); }
     private int Teamtage(Reiselage l) => l.F is { } f && !l.Leite ? f.BergAb.DayNumber - f.Abreise.DayNumber : int.MaxValue;
 
     /// <summary>Die Reise des Spielers, wenn sie anders ist als bei allen anderen: weil er etwas gewählt hat, weil er von einem anderen Berg kommt oder weil das Übliche zu spät fürs Team wäre. Sonst null.</summary>
@@ -206,11 +206,24 @@ public sealed partial class Zeitthema
     private Bewegung.Bewegungsregeln Tragen { get { var d = K.Regeln.Daten; return d.Einmal(() => new Bewegung.Bewegungsregeln(d["bewegung"], d["entscheiden_am_berg"])); } }
     private double Frei(Weg1 w, int ich) => Z.Reisen.Freigepaeck(w.A.Art, Tragen.KannTragen(K.Leute.Koennen(ich, Faehigkeit.Kraft), 0, Bewegung.Bewegungsregeln.Lastgelaende.Weg), w.A.Art == Reiseart.Auto ? Eigenes(w.Fahrer > 0 ? w.Fahrer : ich) : Fahrzeug.Keins, w.Mit.Length + 1);
     /// <summary>ANNAHME: Auf eine Expedition nimmt jeder so viel mit, dass es im Flugzeug 20 kg zu viel sind, wie im Konzept (geld_probe). Was nicht frei ist, kostet Fracht, mit dem Flugzeug Luftfracht, sonst Schiffsfracht.</summary>
-    private int Uebrig(Reiselage l, Weg1 w)
+    private int Uebrig(Reiselage l, Weg1 w) => l.Art != Fahrtart.Expedition ? 0 : Uebrig(l.Ich, l.Ziel, l.Ab, w);
+    private int Uebrig(int wer, string ziel, DateOnly tag, Weg1 w)
     {
-        if (l.Art != Fahrtart.Expedition) return 0; double kg = Z.Reisen.Freigepaeck(Reiseart.Flugzeug, 0) + K.Regeln.Daten["geld"].GetProperty("fahrt").GetProperty("uebergepaeck_kg").GetDouble() / 4; return (int)Math.Round(Math.Max(0, kg - Frei(w, l.Ich)) * Fracht(l.Ich, l.Ziel, l.Ab, w.A.Art != Reiseart.Flugzeug).JeKg);
+        double kg = Z.Reisen.Freigepaeck(Reiseart.Flugzeug, 0) + K.Regeln.Daten["geld"].GetProperty("fahrt").GetProperty("uebergepaeck_kg").GetDouble() / 4; return (int)Math.Round(Math.Max(0, kg - Frei(w, wer)) * Fracht(wer, ziel, tag, w.A.Art != Reiseart.Flugzeug).JeKg);
     }
-    public int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst) => LageFuer(K.Spieler, ziel, tag) is { Art: Fahrtart.Expedition } l && l.Leiter == leiter ? Uebrig(l, Rechne(l).Hin) - (int)Math.Round(sonst) : 0;
+    /// <summary>Was frei ist, hängt vom Fahrzeug ab, bei jedem Leiter. Das ganze Team fährt dabei wie er (WM-FUNDE 3, K B19).</summary>
+    public int GepaeckMehr(int leiter, string ziel, DateOnly tag, double sonst, int leute = 1)
+    {
+        if (!K.Bestand.Lebt(leiter)) return 0; int je; if (leiter == K.Spieler && LageFuer(leiter, ziel, tag) is { Art: Fahrtart.Expedition } l) je = Uebrig(l, Rechne(l).Hin);
+        else { var a = Plan(leiter, ziel, tag).Womit; int mit = a.Art == Reiseart.Auto ? Math.Clamp(leute, 1, Z.Reisen.Fahrzeuge[Eigenes(leiter)].Plaetze) - 1 : 0; je = Uebrig(leiter, ziel, tag, new Weg1("", a, a.Preis, new int[mit])); }
+        return (je - (int)Math.Round(sonst)) * leute;
+    }
+    /// <summary>Jeder Leiter lässt das Gepäck fliegen, wenn es die Träger billiger macht. Der Spieler kann es anders wollen (P158, WM-FUNDE 3, K B21).</summary>
+    public Materialflug? Materialflug(int leiter, string ziel, DateOnly tag, double kg, int traeger)
+    {
+        if (Bergwege(ziel, tag) is not { } b || b.Fuss.Gehtage <= 0 || kg <= 0) return null; int fluege = (int)Math.Ceiling(kg / Z.Reisen.Bergflug.MaterialKg(0) - 1e-9), preis = fluege * b.Flug.Flug; double rest = b.Flug.Gehtage / b.Fuss.Gehtage; int spart = (int)Math.Round(traeger * (1 - rest)); bool vor = preis < spart;
+        return new(fluege, preis, spart, rest, (leiter == K.Spieler && K.SpielerLebt ? LageFuer(leiter, ziel, tag)?.Wahl.Material : null) ?? vor, vor);
+    }
 
     // ---- Wählen ------------------------------------------------------------------------------------------------------------------------------
 
@@ -223,7 +236,7 @@ public sealed partial class Zeitthema
         if (Gebucht(f, K.Spieler) || Reisewege(f) is not { } q) return; int kasse = K.Geld.AusDerKasse(f.Nr); var s = Stand(f); var alt = Rechne(Aus(f)); bool geht(IReadOnlyList<Reisezeile> l, string id) => id.Length == 0 || l.Any(z => z.Id == id && z.Grund == Reisegrund.Geht);
         if (f.Stand == Fahrtstand.Geplant)
         {
-            if (!geht(q.Hin, wahl.Hin) || wahl.Zurueck != s.Zurueck && !geht(q.Zurueck, wahl.Zurueck)) return; if (f.Leiter != K.Spieler) wahl = wahl with { Bergflug = null }; (s.Hin, s.Zurueck, s.Flug) = (wahl.Hin, wahl.Zurueck, wahl.Bergflug); if (f.Leiter == K.Spieler) f.OhneHeimreise = wahl.Bleibt && !IstHausberg(K.Spieler, f.Ziel); var neu = Rechne(Aus(f)); if (f.Leiter != K.Spieler) return;
+            if (!geht(q.Hin, wahl.Hin) || wahl.Zurueck != s.Zurueck && !geht(q.Zurueck, wahl.Zurueck)) return; if (f.Leiter != K.Spieler) wahl = wahl with { Bergflug = null, Material = null }; (s.Hin, s.Zurueck, s.Flug, s.Material) = (wahl.Hin, wahl.Zurueck, wahl.Bergflug, wahl.Material); if (f.Leiter == K.Spieler) f.OhneHeimreise = wahl.Bleibt && !IstHausberg(K.Spieler, f.Ziel); var neu = Rechne(Aus(f)); if (f.Leiter != K.Spieler) return;
             // Wer fliegt, statt zu gehen, ist kürzer unterwegs, und umgekehrt
             int tage = f.BergBis.DayNumber - f.BergAb.DayNumber + 1 + Wegtage(neu.Weg) - Wegtage(alt.Weg); _waehlt = true; if (neu.Weg.Flug > 0 != alt.Weg.Flug > 0) { K.Fahrten.Verschiebe(f, f.Abreise, Math.Max(1, tage)); Melde(new ReisetageAnders(f)); } else K.Fahrten.NachUmzug(K.Spieler); BuchtUm(f, kasse); Melde(new Gewaehlt_()); return;
         }
@@ -239,7 +252,10 @@ public sealed partial class Zeitthema
 
     // ---- Wenn es doch nicht geht -------------------------------------------------------------------------------------------------------------
 
-    private void SiehNach(Fahrt f) { var tag = f.Abreise.AddDays(-Nachsehen); if (tag > K.Heute) Merke(tag, "zeit/reise", 0, f.Nr); }
+    private void SiehNach(Fahrt f) { var tag = f.Abreise.AddDays(-Nachsehen); if (tag > K.Heute) Merke(tag, "zeit/reise", 0, f.Nr); WarntVorher(f); }
+    /// <summary>Verletzt oder krank darf man los, aber am Tag davor sagt es einem die Figur noch einmal (entschieden am 02.01.2027).</summary>
+    private void WarntVorher(Fahrt f) { var tag = f.Abreise.AddDays(-1); if (tag > K.Heute && !K.Vormerkliste.Fuer(K.Spieler).Any(v => v.Art == "zeit/verletzt_los" && v.Zahl == f.Nr && v.Tag == tag)) Merke(tag, "zeit/verletzt_los", K.Spieler, f.Nr); }
+    private void VerletztLos(Fahrt f) { if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler)) return; if (f.Abreise.AddDays(-1) != K.Heute) { WarntVorher(f); return; } if (K.Leute.KrankBis(K.Spieler) is { } bis && bis >= f.Abreise) K.Halte(Anhaltegrund.Termin, 0, TextRef.Von(K.Leute.KannKlettern(K.Spieler) ? "karriere_anreise.verletzt_los" : "karriere_anreise.verletzt_bleibt", ("berg", K.Regeln.Berge[f.Ziel].Name), ("bis", bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)))); }
     private void ReichtEsNoch(Fahrt f)
     {
         if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler)) return; if (f.Abreise.AddDays(-Nachsehen) > K.Heute) { SiehNach(f); return; } var wahl = Reisewahl(f) with { Bleibt = false }; if (wahl == new Reisewahl()) return; var g = Rechne(Aus(f));
@@ -248,7 +264,7 @@ public sealed partial class Zeitthema
     private void OhneSeinAuto(Fahrt f, int wer) { if (!_reisen.TryGetValue(f.Nr, out var s) || Fahrer(s.Hin) != wer && Fahrer(s.Zurueck) != wer && s.Hin != Karriere.Reisewahl.Mitnehmen || !K.SpielerLebt || f.Stand != Fahrtstand.Geplant) return; if (s.Hin == Karriere.Reisewahl.Mitnehmen) { if (Hinwege(Aus(f)).All(w => w.Id != s.Hin)) s.Hin = "auto"; return; } NimmVorschlag(f, "karriere_anreise.ohne_auto", wer); }
     private void NimmVorschlag(Fahrt f, string satz, int wer = 0)
     {
-        var s = Stand(f); (s.Hin, s.Zurueck, s.Flug) = ("", "", null); if (f.Leiter == K.Spieler) { _waehlt = true; K.Fahrten.NachUmzug(K.Spieler); Melde(new Gewaehlt_()); } K.Halte(Anhaltegrund.Termin, 0, TextRef.Von(satz, ("berg", K.Regeln.Berge[f.Ziel].Name), ("name", wer == 0 ? "" : K.Bestand[wer].Name), ("womit", Ruhm.Ruhmtexte.Schluessel("karriere_anreise.art_" + Kennwort(Rechne(Aus(f)).Hin.A.Art)))));
+        var s = Stand(f); (s.Hin, s.Zurueck, s.Flug, s.Material) = ("", "", null, null); if (f.Leiter == K.Spieler) { _waehlt = true; K.Fahrten.NachUmzug(K.Spieler); Melde(new Gewaehlt_()); } K.Halte(Anhaltegrund.Termin, 0, TextRef.Von(satz, ("berg", K.Regeln.Berge[f.Ziel].Name), ("name", wer == 0 ? "" : K.Bestand[wer].Name), ("womit", Ruhm.Ruhmtexte.Schluessel("karriere_anreise.art_" + Kennwort(Rechne(Aus(f)).Hin.A.Art)))));
     }
 
     // ---- Die Heimfahrt -----------------------------------------------------------------------------------------------------------------------
@@ -287,13 +303,13 @@ public sealed partial class Zeitthema
     private void SchreibeWahl(JsonObject teil)
     {
         SchreibeUnterwegs(teil);
-        if (_reisen.Count > 0) teil["reisewahl"] = new JsonArray(_reisen.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Hin, x.Value.Zurueck, x.Value.Flug is { } b ? b ? 1 : 0 : -1, x.Value.VonBerg, (x.Value.AutoDort ? 1 : 0) + (x.Value.Geflogen ? 2 : 0) + (x.Value.Frei ? 4 : 0), x.Value.Gezahlt)).ToArray());
+        if (_reisen.Count > 0) teil["reisewahl"] = new JsonArray(_reisen.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Hin, x.Value.Zurueck, x.Value.Flug is { } b ? b ? 1 : 0 : -1, x.Value.VonBerg, (x.Value.AutoDort ? 1 : 0) + (x.Value.Geflogen ? 2 : 0) + (x.Value.Frei ? 4 : 0) + (x.Value.Material is { } y ? y ? 16 : 8 : 0), x.Value.Gezahlt)).ToArray());
         if (_heimwahl.Length > 0) teil["heimwahl"] = _heimwahl; if (_heimFest is { } h) teil["heimfest"] = new JsonArray(h.Tage, h.Kosten);
     }
     private void LiesWahl(JsonObject teil)
     {
         LiesUnterwegs(teil);
-        _reisen.Clear(); foreach (var n in teil["reisewahl"]?.AsArray() ?? new JsonArray()) { int I(int i) => n![i]!.GetValue<int>(); _reisen[I(0)] = new Reisestand { Hin = n![1]!.GetValue<string>(), Zurueck = n[2]!.GetValue<string>(), Flug = I(3) < 0 ? null : I(3) == 1, VonBerg = n[4]!.GetValue<string>(), AutoDort = (I(5) & 1) != 0, Geflogen = (I(5) & 2) != 0, Frei = (I(5) & 4) != 0, Gezahlt = I(6) }; }
+        _reisen.Clear(); foreach (var n in teil["reisewahl"]?.AsArray() ?? new JsonArray()) { int I(int i) => n![i]!.GetValue<int>(); _reisen[I(0)] = new Reisestand { Hin = n![1]!.GetValue<string>(), Zurueck = n[2]!.GetValue<string>(), Flug = I(3) < 0 ? null : I(3) == 1, VonBerg = n[4]!.GetValue<string>(), AutoDort = (I(5) & 1) != 0, Geflogen = (I(5) & 2) != 0, Frei = (I(5) & 4) != 0, Material = (I(5) & 16) != 0 ? true : (I(5) & 8) != 0 ? false : null, Gezahlt = I(6) }; }
         _heimwahl = teil["heimwahl"]?.GetValue<string>() ?? ""; _heimFest = teil["heimfest"] is JsonArray h ? (h[0]!.GetValue<int>(), h[1]!.GetValue<int>()) : null;
     }
 }

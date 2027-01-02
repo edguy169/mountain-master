@@ -28,6 +28,12 @@ public enum Folgeart : byte
     GutZusammengearbeitet,
     /// <summary>Jemand im Team ist gestorben, und der Abgebrühte macht einfach weiter. Das nehmen ihm die Mitfühlenden übel (P297).</summary>
     MachtEinfachWeiter,
+    /// <summary>Der versprochene Platz ist gehalten worden.</summary>
+    WortGehalten,
+    AmWetterGescheitert,
+    /// <summary>Beim Weitergehen oder Umkehren recht behalten.</summary>
+    RechtBehalten,
+    AlleInGefahr,
 }
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
@@ -343,6 +349,8 @@ public interface IExpeditionsberg
     /// <summary>Die Stellen, in denen dieses Unglück geschah. null, wenn der Berg das nicht weiß.</summary>
     IReadOnlyList<int>? Bahn(int von, DateOnly tag, Bewegung.Unfallursache art, Func<double> wurf) => null;
     /// <summary>So viele Tage hält man eine Stelle danach für gefährlicher, dieselbe Regel wie auf der Tour (FIX-15, F30).</summary>
+    /// <summary>Ein Feld auf halbem Weg dieser Etappe, minus 1, wenn es keins gibt.</summary>
+    int MitteDerEtappe(int von) => -1;
     int Merktage(Bewegung.Unfallursache art) => int.MaxValue;
     /// <summary>Er erfährt von dem Unglück, und seine Karte merkt es sich.</summary>
     void Erfahren(Mitglied wer, IReadOnlyList<int> stellen, DateOnly tag, Bewegung.Unfallursache art) { }

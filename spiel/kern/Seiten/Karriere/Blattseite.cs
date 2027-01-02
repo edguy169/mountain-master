@@ -133,14 +133,19 @@ public abstract class Blattseite : Karriereseite
     protected string M(int betrag) => T("karriere_zuhause.geld", ("m", F.Zahl(betrag)));
     protected string Tage(int n) => T(n == 1 ? "karriere_reise.ein_tag" : "karriere_reise.tage", ("zahl", F.Zahl(n)));
     protected string Von(DateOnly a, DateOnly b) => T("karriere_reise.von_bis", ("zeit", F.VonBis(a, b)), ("jahr", b.Year));
+    /// <summary>Ziele ohne Gipfel, etwa eine Durchquerung, haben keine Höhe. Dann steht auch keine da.</summary>
+    protected string Hoehe(double meter) => meter > 0 ? F.Meter(meter) : "";
+    protected static string Mit(params string[] teile) => string.Join(", ", teile.Where(t => t.Length > 0));
+    /// <summary>Höchstens so viele Namen, dann „und 6 weitere“.</summary>
+    protected string Namen(IEnumerable<int> leute, int hoechstens) => leute.Select(NameVon).Where(n => n.Length > 0).ToArray() is var l && l.Length > hoechstens + 1 ? T("karriere_zuhause.und_weitere", ("namen", string.Join(", ", l.Take(hoechstens))), ("zahl", l.Length - hoechstens)) : string.Join(", ", l);
     protected string Namen(IEnumerable<int> leute) => string.Join(", ", leute.Select(NameVon).Where(n => n.Length > 0));
 
     /// <summary>Wie eine Route heißt. Eine Linie, die noch keiner geklettert ist, hat keinen Namen, dann steht da, in welcher Seite des Bergs sie liegt.</summary>
     protected string Routenname(string ziel, string route)
     {
         if (route.Length == 0) return T("karriere_tour.route_offen");
-        // Zuerst heißt sie so wie später am Berg, das Tourenbuch kennt dieselbe Route manchmal unter einem anderen Namen
-        if (Kern.Werte.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch) return buch; if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen;
+        // Sie heißt so wie später am Berg: wie in dieser Welt, sonst wie im Tourenbuch
+        if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen; if (Kern.Werte.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch) return buch;
         var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Jahr < Startregeln.ErstesJahr ? Kern.Bergnamen.Menschen(r.Name) : r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
     }
 
@@ -199,9 +204,15 @@ internal static class Zeitlauf
     public static string? Weiter(Karriereseite seite, Karriereablauf a, Karrierewelt k, int tage)
     {
         var von = k.Heute; var halte = new List<Halt>();
+        // Hält es am selben Tag an und gibt es nichts zu sehen, geht es einfach weiter (WM-FUNDE 3, O F27)
+        for (int noch = 0; noch < Nochmal; noch++) { halte.Clear(); Lauf(a, k, tage, halte); if (k.Heute > von || !k.SpielerLebt || k.Fragen.Offen.Any(f => (k.Seiten as Seitenthema)?.Gezeigt.Contains(f.Nr) != true) || halte.Count == 0 || halte.Any(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung))) break; }
+        (k.Seiten as Seitenthema)?.Hebt(k.Heute, halte); a.Zuletzt = new Vorlauf(von, k.Heute, halte); return Hin(k, seite.Name);
+    }
+    private const int Nochmal = 5;
+    private static void Lauf(Karriereablauf a, Karrierewelt k, int tage, List<Halt> halte)
+    {
         if (k.Seiten is Seitenthema { FuehrtSelbst: true } && k.SpielerLebt) { for (int i = 0; i < tage && halte.Count == 0; i++) { halte.AddRange(k.Weiter(1).Halte); if (Fuehrungstag.Heute(k) is { } f && f.Von != a.Uebersprungen) break; } }
         else halte.AddRange(k.Weiter(tage).Halte);
-        (k.Seiten as Seitenthema)?.Hebt(k.Heute, halte); a.Zuletzt = new Vorlauf(von, k.Heute, halte); return Hin(k, seite.Name);
     }
     /// <summary>Gehört die Seite, auf der man ist, noch dorthin, wo man jetzt steckt? Sonst die richtige.</summary>
     public static string? Hin(Karrierewelt k, string jetzt) => k.Lage != Lebenslage.Zuhause || k.SpielerAmBerg is not null ? jetzt == Karriereseitennamen.Reise ? null : Karriereseitennamen.Reise : jetzt == Karriereseitennamen.Reise ? Karriereseitennamen.Zuhause : null;

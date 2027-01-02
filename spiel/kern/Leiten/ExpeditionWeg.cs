@@ -75,7 +75,8 @@ public sealed partial class Expedition
         double soll = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen)); if (!plan.Flaschen) return soll; double bisLager = 0, zumGipfel = 0; int naechte = 0; int n = plan.Hoehen.Length;
         for (int i = 0; i <= n; i++) { double hoch = i < n ? plan.Hoehen[i] : Gipfelhoehe; if (hoch <= Basislager.FlascheAb) continue; double h = Berg.Etappe(i, Heute, true).Stunden; if (i < n) { bisLager += h; naechte++; } else zumGipfel = h; }
         int alle = Leute.Count(x => !x.Hochtraeger), mit = Leute.Count(x => !x.Hochtraeger && plan.MitFlasche(x.Nummer)), oben = Leute.Count >= Expeditionsplaner.FlaschenFuerAlle ? alle : plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen), gipfel = plan.Ohne.Count == 0 ? oben : Math.Min(oben, mit), notfall = plan.Ohne.Count == 0 ? 0 : Math.Min(oben - gipfel, alle - mit), helfer = Da.Count() >= 8 ? 2 * Math.Max(1, plan.Gipfelgruppen) : 0; var leute = Enumerable.Repeat((bisLager + zumGipfel, (double)naechte), gipfel).Concat(Enumerable.Repeat((bisLager, (double)naechte), helfer));
-        return Math.Max(soll, L.Flaschen(Reserve, leute) + notfall + Math.Ceiling(weg * (1 + Reserve)));
+        double tragen = 0, kg = 0, eine = soll <= 0 ? plan.FlascheKg : FlascheKg; for (int i = n; i >= 1; i--) { double fl = Tragflaschen(i, kg); tragen += fl; kg += plan.Bedarf[i - 1].Kg + fl * eine; }
+        return Math.Max(soll, L.Flaschen(Reserve, leute) + notfall + Math.Ceiling(weg * (1 + Reserve))) + Math.Ceiling(tragen);
     }
 
     /// <summary>Wer ohne gehen will, bekommt eine für den Notfall (P176). ANNAHME: Das gilt für jeden, der zum Gipfel soll, wenn der über 7.500 m liegt, und sie liegt im letzten Lager.</summary>

@@ -16,8 +16,14 @@ public sealed partial class Bergtour
 
     public JsonObject Speichern() => new()
     {
-        ["ereignisse"] = Ereignisse.Count == 0 ? null : new JsonArray(Ereignisse.Select(e => (JsonNode?)e.Speichern()).ToArray()), ["meldungen"] = Meldungen.Count == 0 ? null : new JsonArray(Meldungen.Select(m => (JsonNode?)m.Speichern()).ToArray()), ["zusammenhalt"] = Zusammenhalt.Speichern(), ["vermisste"] = Vermisste.Count == 0 ? null : Feld(Vermisste), ["gefunden"] = GefundenVonUns.Count == 0 ? null : Feld(GefundenVonUns), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
+        ["ereignisse"] = Ereignisse.Count == 0 ? null : new JsonArray(Ereignisse.Select(e => (JsonNode?)e.Speichern()).ToArray()), ["meldungen"] = Meldungen.Count == 0 ? null : new JsonArray(Meldungen.Select(m => (JsonNode?)m.Speichern()).ToArray()), ["zusammenhalt"] = Zusammenhalt.Speichern(), ["vermisste"] = Vermisste.Count == 0 ? null : Feld(Vermisste), ["gefunden"] = GefundenVonUns.Count == 0 ? null : Feld(GefundenVonUns), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["uneinig"] = _uneins?.Seine ?? _nochmal, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) && !ReferenceEquals(_kleinOffen, g) ? _offen?.Lage ?? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
     };
+
+    /// <summary>Alte Spielstände: Während der Zwischenfrage oder der Rückfrage beim Trennen gespeichert, konnte deren Lage als Anlass darin stehen. Für sie gibt es keine eigene Wahl am Berg, die Zwischenfrage selbst steht in <c>klein</c>.</summary>
+    private static void OhneKleinfrage(Berggruppe g)
+    {
+        if (g.Anlass is Lagenart.Uneinig or Lagenart.Zwischenfall) (g.Anlass, g.FrageOffen) = (default, false);
+    }
 
     internal static JsonObject Speichern(Mitglied l)
     {
@@ -26,6 +32,7 @@ public sealed partial class Bergtour
         if (l.Geher.Geuebt.Count > 0) o["geuebt"] = new JsonObject(l.Geher.Geuebt.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)new JsonArray(x.Value.Tage, x.Value.Geklettert, x.Value.VonAnderen))));
         if (l.Gemuet.Speichern() is { Count: > 0 } g) o["gemuet"] = g;
         if (l.Spieler) o["spieler"] = true; if (l.Flaschenplan != 0) { o["flasche"] = (int)l.Flaschenplan; o["flasche_ab"] = l.FlascheAbM; } if (l.Familie != 1) o["familie"] = l.Familie; if (l.NachScheitern && !l.Koerper.NachScheitern) o["gescheitert"] = true; if (l.Karte is null) o["weiss_alles"] = true; if (l.Geher.KenntWeg) o["kennt_weg"] = true; if (l.Geher.Eingeuebt != 0) o["eingeuebt"] = l.Geher.Eingeuebt; if (l.Geher.Zuletzt is { } z) o["seil"] = (int)z; if (l.GeraetKaputt) o["geraet_kaputt"] = true; if (l.SchmerzTag != 0) o["schmerz_am"] = l.SchmerzTag; if (l.GeblendetAm != 0) o["geblendet_am"] = l.GeblendetAm; if (l.Abgegeben is { } ag) o["abgegeben"] = new JsonArray(ag.Wer, ag.Kg); if (l.FastTot) o["fast_tot"] = true; if (l.Gang is { } gang) o["gang"] = Feld(gang.Wo.OrderBy(x => x).SelectMany(x => new[] { x.Von, x.Bis }).Prepend((int)gang.Wie)); if (l.Voraus is { Count: > 0 } vor) o["voraus"] = Feld(vor.OrderBy(x => x).SelectMany(x => new[] { x.Von, x.Bis })); if (l.Zog.Count > 0) o["zog"] = Feld(l.Zog.Order());
+        if (l.Seilwunsch is { Count: > 0 } sw) o["seilwunsch"] = Feld(sw.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key.Von, x.Key.Bis, (int)x.Value }));
         return o;
     }
 
@@ -41,6 +48,7 @@ public sealed partial class Bergtour
             Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null, GeraetKaputt = o["geraet_kaputt"] is not null, SchmerzTag = o["schmerz_am"]?.GetValue<int>() ?? 0, GeblendetAm = o["geblendet_am"]?.GetValue<int>() ?? 0, Abgegeben = o["abgegeben"] is JsonArray ag ? (ag[0]!.GetValue<int>(), ag[1]!.GetValue<double>()) : null, FastTot = o["fast_tot"] is not null,
         };
         if (o["gang"] is JsonArray ga) { var z = Nummern(ga); m.Gang = (Enumerable.Range(0, z.Length / 2).Select(i => (z[2 * i + 1], z[2 * i + 2])).ToHashSet(), (Abstand)z[0]); }
+        if (o["seilwunsch"] is JsonArray sw) { var z = Nummern(sw); m.Seilwunsch = Enumerable.Range(0, z.Length / 3).ToDictionary(i => (z[3 * i], z[3 * i + 1]), i => (Seilart)z[3 * i + 2]); }
         if (o["voraus"] is JsonArray vo) { var z = Nummern(vo); m.Voraus = Enumerable.Range(0, z.Length / 2).Select(i => (z[2 * i], z[2 * i + 1])).ToHashSet(); }
         if (o["zog"] is JsonArray zog) m.Zog.UnionWith(Nummern(zog)); return m;
     }
@@ -118,7 +126,7 @@ public sealed partial class Bergtour
         g.Haken = x["haken"]!.GetValue<double>(); g.DunkelGefragt = x["dunkel_gefragt"]!.GetValue<DateTime>(); g.Gut = x["gut"]!.GetValue<DateTime>(); g.NachtBringt = Zahlen(x["nacht"]); g.NachtWeg = g.Weg; if (verlegt)
         {
             int feld = Verlauf.Stuecke.LastOrDefault(y => y.Felder.Length > 0 && g.Leute.Any(l => Array.IndexOf(y.Leute, l.Nummer) >= 0))?.Felder[^1] ?? -1; g.Stelle = feld < 0 ? 0 : g.Weg.StelleBei(_g, feld); g.Nachtplan.Clear(); g.NachtFuer = g.GedachtAn = g.SackgasseAn = -1; g.NachtBringt = Array.Empty<double>();
-            if (g.Leute.Count > 0) { g.PlanZurueck = PlanHinunter(g, wege[2], g.Gut); Plane(g, g.Gut); } else { var q = x["plan"]!; g.PlanAuf = Passend(LadePlan(q[0], g.Auf)); g.PlanAb = Passend(LadePlan(q[1], g.Ab)); g.PlanZurueck = Passend(LadePlan(q[2], wege[2])); } if (x["fuehrer"] is { } fu) g.Fuehrer = Wer(fu.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fo) (g.FrageOffen, g.NotfrageOffen) = (fo == 1, fo == 2); LadeNot(x, g); return g;
+            if (g.Leute.Count > 0) { g.PlanZurueck = PlanHinunter(g, wege[2], g.Gut); Plane(g, g.Gut); } else { var q = x["plan"]!; g.PlanAuf = Passend(LadePlan(q[0], g.Auf)); g.PlanAb = Passend(LadePlan(q[1], g.Ab)); g.PlanZurueck = Passend(LadePlan(q[2], wege[2])); } if (x["fuehrer"] is { } fu) g.Fuehrer = Wer(fu.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fo) (g.FrageOffen, g.NotfrageOffen) = (fo == 1, fo == 2); OhneKleinfrage(g); LadeNot(x, g); return g;
         }
         var p = x["plan"]!; g.PlanAuf = LadePlan(p[0], g.Auf); g.PlanAb = LadePlan(p[1], g.Ab); g.PlanZurueck = LadePlan(p[2], wege[2]);
         for (int w = 0; w < 3; w++) { string s = schlaf[w]; for (int i = 0; i < s.Length; i++) if (s[i] != '-') g.Schlafplatz[(wege[w], i)] = s[i] == '1'; }
@@ -127,6 +135,6 @@ public sealed partial class Bergtour
             var s = new Seilschaft { Drueber = y!["drueber"]!.GetValue<bool>(), Fehlversuche = y["fehl"]!.GetValue<int>(), Vorn = y["vorn"]?.GetValue<int>(), Lauf = new Stellenlauf { UeberBoden = y["ueber_boden"]!.GetValue<double>(), Verfehlt = y["verfehlt"]?.GetValue<bool>(), Versuche = y["versuche"]!.GetValue<int>(), Fortschritt = y["fortschritt"]!.GetValue<double>() } };
             s.Leute.AddRange(Nummern(y["wer"]).Select(Wer)); foreach (int nr in Nummern(y["oben"])) s.Lauf.Oben.Add(Wer(nr).Geher); g.Seile.Add(s);
         }
-        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Ortsfuehrer = x["ortsfuehrer"]?.GetValue<bool>() ?? false; if (x["anfuehrer"] is { } vorn) g.Anfuehrer = Wer(vorn.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fr) (g.FrageOffen, g.NotfrageOffen) = (fr == 1, fr == 2); LadeNot(x, g); return g;
+        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Ortsfuehrer = x["ortsfuehrer"]?.GetValue<bool>() ?? false; if (x["anfuehrer"] is { } vorn) g.Anfuehrer = Wer(vorn.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fr) (g.FrageOffen, g.NotfrageOffen) = (fr == 1, fr == 2); OhneKleinfrage(g); LadeNot(x, g); return g;
     }
 }

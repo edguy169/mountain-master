@@ -17,8 +17,8 @@ public static class AblaufSeitenTests
     [Pruefung]
     public static void Unterwegs_steht_die_laufende_Fahrt_da()
     {
-        using var t = new GanzeTour(1, k => Karrierestart.Bringe(k, "tour")); var k = t.Kern.Karrierewelt!; string s = Seite(t, Karriereseitennamen.Zuhause); Ist.Wahr(!s.Contains("nothing planned") && !s.Contains("Nothing to do"), "nicht: nichts geplant"); Ist.Wahr(AblaufTests.Knopf(t, "zur_reise") is not null, "ein Knopf zur Fahrt"); AblaufTests.Druecke(t, "zur_reise"); Ist.Gleich(Karriereseitennamen.Reise, t.Seite, "dorthin");
-        Ist.Wahr(!Seite(t, Karriereseitennamen.Genehmigung).Contains("nothing planned"), "auch bei den Genehmigungen"); var f = k.SpielerAmBerg!; t.Kern.KarriereVomBerg(Bergergebnis.Umgekehrt); Ist.Gleich(Fahrtstand.Rueckreise, f.Stand, "auf dem Heimweg"); Ist.Wahr(!Seite(t, Karriereseitennamen.Zuhause).Contains("You are at the mountain"), "nicht mehr am Berg");
+        using var t = new GanzeTour(1, k => Karrierestart.Bringe(k, "tour")); var k = t.Kern.Karrierewelt!; string s = Seite(t, Karriereseitennamen.Zuhause); Ist.Wahr(!s.Contains("haven't planned anything") && !s.Contains("Nothing to do"), "nicht: nichts geplant"); Ist.Wahr(AblaufTests.Knopf(t, "zur_reise") is not null, "ein Knopf zur Fahrt"); AblaufTests.Druecke(t, "zur_reise"); Ist.Gleich(Karriereseitennamen.Reise, t.Seite, "dorthin");
+        Ist.Wahr(!Seite(t, Karriereseitennamen.Genehmigung).Contains("haven't planned anything"), "auch bei den Genehmigungen"); var f = k.SpielerAmBerg!; t.Kern.KarriereVomBerg(Bergergebnis.Umgekehrt); Ist.Gleich(Fahrtstand.Rueckreise, f.Stand, "auf dem Heimweg"); Ist.Wahr(!Seite(t, Karriereseitennamen.Zuhause).Contains("Pack your things, and you can go"), "nicht mehr am Berg");
     }
 
     /// <summary>O F23: Was einem Freund passiert ist, steht da, und der Satz führt zu ihm.</summary>

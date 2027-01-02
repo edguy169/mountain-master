@@ -39,9 +39,10 @@ public sealed partial class Spielwerte
         if (Kinderplanung) return KinderLos(); if (InKarriere) return IstAbenteuer ? MeineFahrt is null ? NachDerFahrt() : StarteAbenteuer() : KarriereLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null || Eigen && ZuLang) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; HalteFreieLinie(); if (_z.BergOffen) { _t = new Tourstand { Frage = Bergwahl }; return Seitennamen.Frage; } if (Einwand_vor_dem_Start()) return Seitennamen.Frage; SchickeGeparkteHeim(); _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern && !_z.ErstAnsehen, OhneRoute = _z.ErstAnsehen }; 
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
-        // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
+        // Dazu die anderen am Berg (P328). Wer auf dieselbe Route will, spricht sich ab und geht je einen Tag später los (P180, FIX-15 D)
         if (Eigen) return Seitennamen.Expedition;
-        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
+        _kern.BeginneMitAnderen(Anfang); var vergeben = new Dictionary<string, int>(); if (Zielroute?.Id is { } meine) vergeben[meine] = 1;
+        foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) { int spaeter = vergeben.GetValueOrDefault(t.Route); vergeben[t.Route] = spaeter + 1; _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang.AddDays(spaeter)); } return KannWerVor();
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 
@@ -120,6 +121,8 @@ public sealed partial class Spielwerte
     }
 
     /// <summary>Bremst sie der Wind, steht bei der Zeit bis zum Ziel, warum es länger dauert (WETTER Punkt 1). Es zählt der Wind, der dort ankommt, wo sie sind.</summary>
+    /// <summary>Dauert es jetzt mehr Nächte, als eingepackt ist, steht das dabei (WM-FUNDE, O F40).</summary>
+    private string Mehrnaechte(TextRef bz) { int n = bz.Schluessel.StartsWith("szene.dauer_nacht_", StringComparison.Ordinal) ? 1 : bz.Werte.TryGetValue("naechte", out var wert) && int.TryParse(wert, out int x) ? x : 0; return _t.Expedition || n <= Math.Max(0, _z.Naechte) ? "" : " " + T(_z.Naechte <= 0 ? "seite.gepackt_keine" : _z.Naechte == 1 ? "seite.gepackt_eine" : "seite.gepackt_mehr", ("zahl", _z.Naechte)); }
     private string? Windgrund(Entscheiden.Berggruppe g)
     {
         string? s = _kern.Unterwegs.Rechnung.V.Um(g.Feld, DateOnly.FromDateTime(g.Jetzt), g.Jetzt.TimeOfDay.TotalHours).AmMann switch { Windstufe.Kraeftig => "seite.wind_kraeftig", Windstufe.Sturm => "seite.wind_sturm", Windstufe.Orkan => "seite.wind_orkan", _ => null };
@@ -166,7 +169,7 @@ public sealed partial class Spielwerte
     }
 
     // ---- Tempo (FIX-15, F10) ----
-    public int? Spielerumkehr => _t.Expedition || Kind is not null || InKarriere ? null : _z.Umkehrstunde;
+    public int? Spielerumkehr => _t.Expedition || Kind is not null ? null : _z.Umkehrstunde;
     public Bewegung.Gangart? Spielertempo => _t.Tempo == 1 ? Bewegung.Gangart.Vorsichtig : _t.Tempo == 2 ? Bewegung.Gangart.Schnell : null;
     private static readonly string[] Tempi = { "normal", "vorsichtig", "schnell" };
     private string Tempowort(int nr) => T("seite.tempo_" + Tempi[nr]);
@@ -215,10 +218,10 @@ public sealed partial class Spielwerte
             ["karte"] = true, ["tabletten"] = Tablettenwahl(), ["tempo"] = Tempowahl(), ["hinweise"] = Berghinweise(), ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
-            ["vorn"] = offen ? Vorsteigerwahl(s) : new JsonArray(),
+            ["vorn"] = offen ? Vorsteigerwahl(s) : new JsonArray(), ["sicherung"] = offen ? Sicherungswahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = f.Knopfname(w), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", Rufname(schwach.Nummer))), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
-            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
+            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) + Mehrnaechte(bz) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }
@@ -325,7 +328,7 @@ public sealed partial class Spielwerte
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
         return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null || InKarriere, ["nochmal"] = Aenderungsknoepfe(), ["taufe"] = Taufe(), ["danach"] = Danachblatt(), ["zeilen"] = Liste(_t.Zeilen is { } fest ? fest.Select(z => Paar(Fmt.Lies(z[0]), Fmt.Lies(z[1]), z[2] == Eigenart ? "" : z[2])) : Berichtszeilen()) };
     }
-    private IEnumerable<JsonObject> Berichtszeilen() => MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()).Concat(Lawinenzeilen());
+    private IEnumerable<JsonObject> Berichtszeilen() => MitFrueherenZielen(_t.NurGemerkt ? Enumerable.Empty<JsonObject>() : Zielzeilen()).Concat(_t.Verluste.Select(v => Paar(T("szene.bericht_tot"), Fmt.Lies(v.Satz), "achtung"))).Concat(Lawinenzeilen());
     /// <summary>So ist die Zeile mit dem Namen einer eigenen Route markiert. Gibt man ihr später einen anderen, ändert sich nur diese.</summary>
     private const string Eigenart = "eigen";
     private static string[] Dreier(JsonObject z) => new[] { z["name"]!.GetValue<string>(), z["wert"]!.GetValue<string>(), z["art"]!.GetValue<string>() };

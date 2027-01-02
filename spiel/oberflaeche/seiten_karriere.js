@@ -32,7 +32,7 @@
       h('div', '.rest', null, [
         h('header', '.leiste', null, [
           h('div', '.datum', null, k.datum), h('div', '.ort', null, k.ort), h('div', '.geld', null, k.geld), k.zustand.text ? h('div', '.zustand.art-' + k.zustand.art, null, [B.zeichen(k.zustand.art === 'achtung' ? 'warn' : 'ok', 17, 2), k.zustand.text]) : null,
-          h('div', '.rechtsoben', null, [
+          h('div', '.rechtsoben', { title: z.grund || null }, [
             k.offen ? h('button', '.offen', { bei: s(seite, 'fragen'), merk: 'fragen', beschriftung: k.fragen }, String(k.offen)) : null,
             k.vorbei ? seite === 'karriere_ende' ? null : h('button', '.zeitknopf', { bei: s(seite, 'rueckblick'), merk: 'rueckblick' }, [t('seite.alle_wm_rueckblick'), B.zeichen('vor', 18, 1.8)]) : [h('button', '.klein', { bei: s(seite, 'weiter', { tage: 1 }), aus: !z.frei, merk: 'tag' }, z.tag), h('button', '.klein', { bei: s(seite, 'weiter', { tage: 7 }), aus: !z.frei, merk: 'woche' }, z.woche),
             z.monat ? h('button', '.klein', { bei: s(seite, 'weiter', { tage: z.monat_tage }), aus: !z.frei, merk: 'monat' }, z.monat) : null, z.datum ? datumsfeld(seite, z) : null,
@@ -161,7 +161,7 @@
   B.seiten.karriere_vorhaben = function (d) {
     var v = 'karriere_vorhaben', m = hol(d, 'traum'); if (!m) return rahmen(v, d, spalten(v, d));
     return rahmen(v, d, h('main', '.vorhaben', null, [
-      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [m.text.length ? h('span', '.wann', null, m.titel) : h('h2', '', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
+      h('section', '.papier.streifen.traum', null, h('div', '.blatt', null, [m.foto ? foto(m.foto, '.schief') : null, h('div', '.worum', null, [m.text.length ? h('span', '.wann', null, m.titel) : h('h2', '', null, m.titel), m.text.map(function (x) { return h('h2', '', null, x); }), m.suche !== undefined ? suchfeld(v, m) : null, h('div', '.unten', null, m.knoepfe.map(function (k) { return knopf(v, k, true); }))]), h('div', '.reihen', { id: 'reihen_traum' }, m.zeilen.map(function (z) { return zeile(v, z, true); }))])),
       strahl(d), h('div', '.dreier', null, ['geplant', 'ideen', 'ziele'].map(function (id) { return kasten(v, hol(d, id)); }))
     ]));
   };

@@ -17,6 +17,7 @@ public static class AblaufTests
     internal static void Druecke(GanzeTour t, string id) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); t.Klick("knopf", ("id", Knopf(t, id) is null ? throw new PruefungFehlt($"{t.Seite}: kein Knopf {id}, nur {t.Werte["bloecke"]!.ToJsonString()}") : id)); }
 
     /// <summary>Vom Ende der Straße bis an den Fuß des Bergs, gepackt und losgegangen.</summary>
+    internal static GanzeTour ZuZweitAmFuss() { var t = AmFuss(1, "tour_zweit"); Ist.Gleich(2, t.Kern.Karrierewelt!.SpielerAmBerg!.Leute.Count, "zu zweit am Fuß"); return t; }
     internal static GanzeTour AmFuss(int nr, string was, bool los = true)
     {
         var t = new GanzeTour(nr, k => Karrierestart.Bringe(k, was)); t.Klick("seite", ("id", Karriereseitennamen.Reise)); if (t.Seite != Karriereseitennamen.Reise) t.Klick("weiter", ("tage", 1)); Druecke(t, "zum_berg");
@@ -66,7 +67,7 @@ public static class AblaufTests
     [Pruefung]
     public static void Absagen_am_Fuss_fuehrt_nach_Hause_und_Tote_bleiben_tot()
     {
-        using var t = AmFuss(1, "tour"); var k = t.Kern.Karrierewelt!; int ich = k.Spieler, anderer = k.SpielerAmBerg!.Leute.First(w => w != ich); var x = t.Kern.Koerper(anderer); Karriere.Fix11.Innen.Setze(x, "<Ursache>k__BackingField", Todesursache.Sturz); t.Kern.Koerperregeln.Verletze(t.Kern.Koerper(ich), Zustandsart.Knie, Stufe.Mittel);
+        using var t = ZuZweitAmFuss(); var k = t.Kern.Karrierewelt!; int ich = k.Spieler, anderer = k.SpielerAmBerg!.Leute.First(w => w != ich); var x = t.Kern.Koerper(anderer); Karriere.Fix11.Innen.Setze(x, "<Ursache>k__BackingField", Todesursache.Sturz); t.Kern.Koerperregeln.Verletze(t.Kern.Koerper(ich), Zustandsart.Knie, Stufe.Mittel);
         t.Klick("seite", ("id", Seitennamen.Planung)); t.Klick("absagen"); t.Klick("antwort", ("nr", 0)); System.Console.WriteLine($"  nach dem Absagen: {Hier(t)}"); if (Hier(t) == Seitennamen.Bericht) t.Klick("neue_tour"); Ist.Wahr(Hier(t).StartsWith("karriere_", System.StringComparison.Ordinal), "in der Karriere");
         for (int i = 0; i < 60 && k.Lage != Lebenslage.Zuhause; i++) { if (t.Drueber is not null) { t.Klick("antwort", ("nr", 0)); continue; } if (Knopf(t, "ankommen") is not null) Druecke(t, "ankommen"); else t.Klick("weiter", ("tage", 1)); } Ist.Gleich(Lebenslage.Zuhause, k.Lage, "zuhause"); Ist.Wahr(!k.Bestand.Lebt(anderer), "der Tote bleibt tot"); Ist.Wahr(k.Leute.KrankBis(ich) is not null, "das Knie ist noch verletzt");
     }
