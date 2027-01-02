@@ -446,3 +446,19 @@ Aus KARTEN-S 10 (Abschnitt 5 und 6 in `KARTEN_STELLEN.md`): Die Leute schätzen 
 4. **Im Lager:** Bei viel Neuschnee prüft der Leiter, ob das Lager in der Bahn liegt, und räumt es, bevor es zu gefährlich wird. Der Spieler als Leiter wird gefragt, als Mitglied darf er selbst gehen.
 5. **Anpassen** nicht, wenn die Runde durch einen gefährlichen Hang führt.
 6. Dieselben Grenzen wie überall, kein neuer Wert, keine Regel nur für einen Berg. Bericht `spiel/BERICHT_EICHEN_R.md`, Messung Manaslu, Annapurna, Dhaulagiri vorher und nachher.
+
+# EICHEN-S, zweite Runde (Betreuer, 02.01.2027, 10:45, Chat S4e)
+
+EICHEN-Q ist angenommen. Offen sind die Jahrzehnte, Dhaulagiri, Cho Oyu, Manaslu, Matterhorn, Mount Cook, Kilimandscharo.
+
+**Sofort, unabhängig von der Karte**
+1. **Plan mit dem üblichen Wind der Jahreszeit** statt einem einzigen guten Tag (Vorschlag G1, `BERICHT_WETTER.md`).
+2. **Kilimandscharo:** Ist ein Führer dabei, geht der Kranke mit ihm oder einem Helfer hinunter und der Rest weiter. Gilt für jede geführte Gruppe, nicht nur dort.
+3. **Jahrzehnte, Ursache:** Je Mitglied 45 Wege durch die Gefahr, 1970 wie 2015. In echt gehen Mitglieder heute viel seltener durch den Gefahrenbereich, weil Hochträger tragen, Lager bauen und Seile legen, und weil man seltener und schneller hinaufgeht. Nachsehen, was das Konzept zu Zahl und Aufgaben der Hochträger, zu Gästen von Firmen und zu Stilen je Jahr sagt, und ob die Messung und die Expeditionen sich daran halten. Zählen, wer die 45 Wege geht. Fehlt etwas im Konzept, als Vorschlag in den Bericht, nicht erfinden.
+4. **Aus RED (`BERICHT_REDWM_5.md` F4, F5, F6):** An der Nordwand ist es besser, Haken daheim zu lassen. Waghalsige sterben am Eiger seltener und kommen am Everest seltener hinauf. Ursache suchen.
+5. **Zu jeder echten Zahl die Jahre,** aus denen sie stammt, in `EICHEN_ECHTE_ZAHLEN_v2.md` nachtragen, soweit die Quelle dort es hergibt.
+
+**Sobald G1 KARTEN-S 11 meldet**
+6. Steine, Spalten (Flicken 5) und alle Berge neu messen, dann noch einmal mit den Jahrzehnten.
+
+Frage 1 wie Punkt 3, Frage 2 ja, Frage 3 macht WM-LEUTE, Frage 4 wie vorgeschlagen. Bericht `spiel/BERICHT_EICHEN_S.md`.

@@ -190,3 +190,15 @@ KARTEN-S 9 ist angenommen. Messung danach, je 150 Expeditionen (`berge --nur <Be
 7. **Fehler in Karte oder Route gleich beheben,** wenn sie belegt sind. Alles andere als Vorschlag an S4e.
 
 Eigene Recherche im Netz ist nicht erlaubt, was die Quellen im Projekt nicht hergeben, kommt unter „Später nachsehen“. Bericht Abschnitt 10 in `verfahren/berichte/KARTEN_STELLEN.md`.
+
+# KARTEN-S 11, fünf Wünsche aus dem Eichen (Betreuer, 02.01.2027, 10:45, Chat G1)
+
+Wortlaut in `spiel/BRUECKE.md`, „S4e an G1 (02.01.2027, EICHEN-Q)“, Wünsche 1 bis 5. Reihenfolge nach Wirkung:
+
+1. **Mindestwerte beim Eisschlag.** 1,75 % je Tag gelten für den Abbruch an der markanten Stelle, nicht für jedes Feld. Auf die Felder verteilen, sodass der ganze Weg durch die Stelle stimmt. Everest, Dhaulagiri, Cho Oyu, Kangchendzönga, Manaslu als Gegenprobe.
+2. **Wechten fallen zu weit.** Reichweite nach der Größe wie beim Eis (KARTEN-S 9), für alle Karten.
+3. **Steinbahnen** auf zu große Breite prüfen, wie vorher Lawinen und Eis. Gegenprobe Goûter, Eiger, Broad Peak. S4e hat die Häufigkeit deswegen auf 0,002 gesenkt (Konzept 0,01), nach der Karte stellt er sie neu ein.
+4. **Hörnligrat** hat oben zu wenig Kletterstellen (Grad II bis III). Ursache allgemein suchen, auch andere Felsgrate ansehen (Mittellegi, Weisshorn, Dent Blanche).
+5. **Schnee am Manaslu** im April und Mai, 40 bis 78 cm an einem schlechten Tag. Stimmen Menge je Tag und Zahl der schlechten Tage?
+
+Nichts nach der Zahl der Toten einstellen. Sobald eine Portion fertig ist, in der Brücke an S4e melden. Bericht Abschnitt 11.

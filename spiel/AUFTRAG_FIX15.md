@@ -44,3 +44,9 @@ Nicht hier: F1, F3, F4 und F11 macht 5D (Teil A, F16, F18, F12 seiner Liste). F6
 Dazu die rote Prüfung `Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht`, wenn S4c sie nicht schon hat. F9, F16 und F30 ändern die Messung, deshalb **zuerst** bauen und in `BRUECKE.md` an S4e melden.
 
 Berichte `spiel/BERICHT_FIX15_B.md` (5H) und `_C.md` (5G).
+
+# Teil D, zweite Runde von 5F (Betreuer, 02.01.2027, 10:45, Chat 5G)
+
+`BERICHT_REDPROTO_K1.md`, F22 bis F31 und die Vermutungen V3 bis V11: F22 Seile ohne Leute reißen nie, F23 allein ohne Seil über Spalten schicken, F25 Zug „Nie frei allein“ wirkt nicht, F26 zweite Meinung, F27 Wissen über Schneegefahr verfällt nie, F28 Anlässe für Vertrauen, F29 ist mit F26 aus Teil B zum Teil da, prüfen ob Sicherung und Seilschaften wählbar sind, F24 Rekordbuch, F30 Funk je Jahr, F31 bleibt, wie es ist. F22, F23 und F30 zuerst und in der Brücke an S4e melden.
+Dazu die Reste aus `BERICHT_FIX15_A.md`, `_B.md` und `_C.md`: Bitte um das eigene feste Seil auf der Tourseite, Umkehrzeit um eine Stunde verschieben, Umplanen nach einer gescheiterten Tour (Ruhetage, Rückschlag, erst erkunden), die Aufgaben Weg, Wetter und Packen nutzen die Werte der Person, der Kindheitskletterer darf in Einzeltouren mitgenommen werden.
+Bericht `spiel/BERICHT_FIX15_D.md`.
