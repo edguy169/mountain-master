@@ -20,7 +20,22 @@ public sealed partial class Planungsthema
         Faellig("planung/dort", v => WocheDort(v.Wer));
         K.Fragen.BeiAntwort("planung/zweiter", (f, wahl) => { if (!_kopf.TryGetValue(f.Von, out var k) || k.Plaene.FirstOrDefault(p => p.Nr == f.Zahl) is not { Fahrt: 0 } p) return; if (wahl == 0 && K.SpielerLebt && Datum(p.Ab) > K.Heute) { var weg = K.Zeit.Reise(f.Von, p.Ziel, Datum(p.Ab)); MachtFrei(Datum(p.Ab), Datum(p.Ab + weg.TageHin + p.Tage + weg.TageZurueck)); } if (wahl != 0 || !K.SpielerLebt || Datum(p.Ab) <= K.Heute || K.Fahrten.Plane(new Fahrtplan(Kennung, Art(R.Berg(p.Ziel)), p.Ziel, p.Route, f.Von, new[] { f.Von, K.Spieler }, Datum(p.Ab), p.Tage)).Fahrt is not { } neu) { k.Plaene.Remove(p); Melde(new Abgesagt(K.Spieler, f.Von, p.Ziel, Neingrund.AnderePlaene)); return; } p.Fahrt = neu.Nr; Notiere(neu, p.Nr, p.Art); Melde(new Zugesagt(K.Spieler, f.Von, p.Ziel)); });
         // Ein fester Partner im Wochenplan (P85): Er kommt jede Woche mit in den Klettergarten, solange er kann und mag
-        K.Kalender.Biete("seilpartner", t => { if (!int.TryParse(t.Angabe, out int x) || !K.Bestand.Lebt(x) || !K.Leute.KannKlettern(x) || K.Fahrten.Laufende(x) is not null || K.Beziehungen.Sympathie(x, t.Wer) < 40) return; K.Leute.Klettergarten(t.Wer, Faehigkeit.Fels, t.Anteil); K.Beziehungen.LerntKennen(t.Wer, x, Kennenlernort.Klettergarten); });
+        K.Kalender.Biete("seilpartner", t => { if (!int.TryParse(t.Angabe, out int x) || !K.Bestand.Lebt(x)) return; if (FehltWeil(x, t.Wer) is { } grund) { if (t.Wer == K.Spieler) SagtAb(x, grund); return; } K.Leute.Klettergarten(t.Wer, Faehigkeit.Fels, t.Anteil); K.Beziehungen.LerntKennen(t.Wer, x, Kennenlernort.Klettergarten); });
+    }
+
+    private string? FehltWeil(int x, int wer) => !K.Leute.KannKlettern(x) ? "krank" : K.Fahrten.Laufende(x) is not null ? "unterwegs" : K.Beziehungen.Sympathie(x, wer) < 40 ? "mag_nicht" : null;
+    /// <summary>ANNAHME: Wer fehlt, steht mit Grund im Tagebuch, aber nicht jede Woche neu, erst nach vier Wochen wieder.</summary>
+    private void SagtAb(int x, string grund)
+    {
+        string key = "karriere_planung.seilpartner_fehlt_" + grund;
+        if (K.Beziehungen.Tagebuch.Any(z => z.Wer == x && z.Text.Schluessel == key && z.Tag > K.Heute.AddDays(-28))) return;
+        K.Beziehungen.Notiere(x, TextRef.Von(key, ("wer", K.Bestand[x].Name)));
+    }
+    public bool FragtSeilpartner(int x)
+    {
+        bool ja = K.Beziehungen.Sympathie(x, K.Spieler) >= 40;
+        K.Beziehungen.Notiere(x, TextRef.Von(ja ? "karriere_planung.seilpartner_ja" : "karriere_planung.seilpartner_nein", ("wer", K.Bestand[x].Name)));
+        return ja;
     }
 
     /// <summary>Ein Text in einem Text. Er geht als Schlüssel mit und wird erst beim Zeigen zu Worten (REDWM 77).</summary>

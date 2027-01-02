@@ -1,4 +1,9 @@
 {
+  "karriere_planung.seilpartner_fehlt_mag_nicht": "{wer} kommt nicht mit, zwischen euch stimmt es gerade nicht.",
+  "karriere_planung.seilpartner_fehlt_unterwegs": "{wer} ist unterwegs und kommt nicht mit.",
+  "karriere_planung.seilpartner_fehlt_krank": "{wer} kann gerade nicht klettern und kommt nicht mit.",
+  "karriere_planung.seilpartner_nein": "{wer} sagt Nein, zwischen euch stimmt es gerade nicht.",
+  "karriere_planung.seilpartner_ja": "{wer} sagt Ja und kommt ab jetzt jede Woche mit.",
  "karriere_planung.frage_mitkommen": "{wer} fragt, ob du mitkommst. {ziel!der} im {monat}, {tage} {tage?Tag|Tage}, für dich rund {kosten} M.",
  "karriere_planung.frage_mitkommen_team": "{wer} fragt, ob du mitkommst. {ziel!der} im {monat}, {tage} {tage?Tag|Tage}, für dich rund {kosten} M. Dabei {leute?ist|sind} {mit}.",
  "karriere_planung.antwort_ja": "Zusagen",

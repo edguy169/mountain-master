@@ -161,4 +161,17 @@ public static class LueckenATests
         var tage = Enumerable.Range(1, 90).Select(i => k.Heute.AddDays(i)).Where(t => k.Kalender.Am(t).Erste is { Was: "kind" } e && e.Angabe == "1,2").ToArray();
         Ist.Gleich(1, tage.Length, "beide an einem Tag"); Ist.Wahr(tage[0] > erster, "nicht der erste freie Tag, sondern der geblätterte");
     }
+
+    [Pruefung]
+    public static void F22_der_feste_Partner_wird_gefragt_und_sagt_ab()
+    {
+        var k = Griffe.Welt(32); int ich = k.Spieler, er = k.Passend(ich); k.Allein(ich, er); k.Beziehungen.LerntKennen(ich, er, Kennenlernort.Tour);
+        k.Beziehungen.Aendere(er, ich, 20, 20); bool ja = false; k.Verteiler.Schritt(() => ja = k.Planung.FragtSeilpartner(er));
+        Ist.Wahr(ja && k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_planung.seilpartner_ja"), "er sagt Ja");
+        k.Beziehungen.Aendere(er, ich, -100, -100); k.Verteiler.Schritt(() => ja = k.Planung.FragtSeilpartner(er));
+        Ist.Wahr(!ja && k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_planung.seilpartner_nein"), "er sagt Nein");
+        foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        k.Kalender.SetzeTag(k.Heute.AddDays(1), new Tagesplan(new Tat("seilpartner", er.ToString()))); k.Weiter(2);
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel.StartsWith("karriere_planung.seilpartner_fehlt_")), "er kommt nicht und das steht da");
+    }
 }
