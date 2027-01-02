@@ -93,7 +93,7 @@ async def unterwegs(w,name,ziel):
         if s=='karriere_frage':await w.bild('frage_'+name);await w.klick('antwort0');continue
         if s!='karriere_reise':return s
         m=None
-        for x in('kwahl0','kda','kpacken','kzum_berg','kankommen','kbis_da','kein_tag','knachhause','kheim'):
+        for x in('kwahl0','kda','kpacken','kzum_berg','kankommen','kbis_da','ktag_gehen','kein_tag','knachhause','kheim'):
             if await w.da(x):m=x;break
         if await w.g.locator('.marschweg').count():await w.bild(name+'_marsch')
         else:await w.bild(name+'_reise')

@@ -252,7 +252,10 @@ public sealed partial class Spielwerte
     public string TourSeiteKarriere => _t.Laeuft ? TourSeite : _t.Bericht is not null ? Seitennamen.Bericht : InKarriere && _kern.Ablauf.Seite is Seitennamen.Packliste or Seitennamen.Route or Seitennamen.Linie ? _kern.Ablauf.Seite : NachDerFahrt();
     /// <summary>Die Fahrt ist schon zu Ende, ohne dass diese Seiten es beendet haben.</summary>
     private string KarriereAbgebrochen() { Raeume(); return NachDerFahrt(); }
-    private void Raeume() { var fremd = _kern.Karrierewelt is { } w && _z.Fahrt > 0 && Firma ? _z.Teams[0].Leute.Concat(_t.Leute).Distinct().Where(x => w.Bestand.Finde(x) is null).ToArray() : Array.Empty<int>(); _z = new Zustand(); _t = new Tourstand(); _gegend = null; _gegendVon = null; if (_kern.Karrierewelt?.SpielerAmBerg is null) { _kern.RaeumeTourAb(); _kern.VerlasseBerg(); } foreach (int x in fremd) if (_kern.Kartei.Finde(x) is { } kunde) _kern.Kartei.Entferne(kunde); }
+    private void Raeume() { bool fahrt = _z.Fahrt > 0; var fremd = _kern.Karrierewelt is { } w && _z.Fahrt > 0 && Firma ? _z.Teams[0].Leute.Concat(_t.Leute).Distinct().Where(x => w.Bestand.Finde(x) is null).ToArray() : Array.Empty<int>(); _z = new Zustand(); _t = new Tourstand(); _gegend = null; _gegendVon = null; if (_kern.Karrierewelt?.SpielerAmBerg is null) { _kern.RaeumeTourAb(); _kern.VerlasseBerg(); } foreach (int x in fremd) if (_kern.Kartei.Finde(x) is { } kunde) _kern.Kartei.Entferne(kunde);
+        // Fremde am Berg, von denen im Bericht die Rede war, blieben bis hierher. Wer eine Frage offen hat, etwa ein entdeckter Hochträger, bleibt noch
+        if (fahrt && _kern.Karrierewelt is { SpielerAmBerg: null } kw && _kern.Gemeinschaft is null && kw.Fragen.Offen.All(q => q.Art != "expeditionen/hochtraeger")) foreach (var x in _kern.Kartei.Alle.Where(x => x.Hochtraeger is null && kw.Bestand.Finde(x.Nummer) is null).ToArray()) _kern.Kartei.Entferne(x);
+    }
 
     // ---- Zurück in die Welt -----------------------------------------------------------------------------------------------------------------------------
 
