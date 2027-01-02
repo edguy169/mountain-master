@@ -79,11 +79,12 @@ public sealed partial class Abenteuer
         if (!g.Lebende.Any()) g.Stand = Abenteuerstand.Tot;
     }
 
+    private const double HellAb = 6;
     /// <summary>Gehen bis zum Abend. Unterwegs liegen Orte, Brunnen und Spalten.</summary>
     /// <param name="weiter">Der Rest des Tages, nachdem sie vor Wasser standen.</param>
     private void Gehe(Abenteuergruppe g, Dictionary<int, double> her, bool weiter = false)
     {
-        var w = Heutiges(g); double uhr = weiter ? g.RestUhr : U.R.LosUm, uebrig = weiter ? g.RestStunden : U.R.GehenStunden; if (weiter) { } else if (w.GradMax >= U.R.HeissAb && !w.Dunkel) { uhr = U.R.HeissLosUm; if (!g.HeissGemeldet) { g.HeissGemeldet = true; if (Neu(g, "berg.hitze")) { Melde(g, "berg.hitze"); if (TagNr - g.Zuletzt.GetValueOrDefault("abenteuer.nachts_gehen", -99) >= 30) { g.Zuletzt["abenteuer.nachts_gehen"] = TagNr; Melde(g, "abenteuer.nachts_gehen"); } } } } else g.HeissGemeldet = false;
+        var w = Heutiges(g); double uhr = weiter ? g.RestUhr : U.R.LosUm, uebrig = weiter ? g.RestStunden : U.R.GehenStunden; if (weiter) { } else if (w.GradMax >= U.R.HeissAb && !w.Dunkel) { bool wald = _boden[Karte.AbschnittBei(g.Km).Nr].Boden == Untergrund.Dschungel; /* ANNAHME (NACHSCHUB): Im Dschungel sieht man nachts nichts, dort brechen sie auf, sobald es hell ist */ uhr = wald ? Math.Max(U.R.HeissLosUm, HellAb) : U.R.HeissLosUm; if (!g.HeissGemeldet) { g.HeissGemeldet = true; if (Neu(g, "berg.hitze")) { Melde(g, "berg.hitze"); if (!wald && TagNr - g.Zuletzt.GetValueOrDefault("abenteuer.nachts_gehen", -99) >= 30) { g.Zuletzt["abenteuer.nachts_gehen"] = TagNr; Melde(g, "abenteuer.nachts_gehen"); } } } } else g.HeissGemeldet = false;
         if (!weiter && Suche(g, w, ref uhr, ref uebrig)) { her[0] = U.R.GehenStunden; g.HeuteStunden = U.R.GehenStunden; Koste(g, Karte.AbschnittBei(g.Km), g.Km, g.Km, U.R.GehenStunden, uhr - U.R.GehenStunden, w); return; }
         // Ein Umweg vom Wasser, vielleicht noch von gestern
         if (g.UmwegStunden > 0) { double h = Math.Min(uebrig, g.UmwegStunden); Koste(g, Karte.AbschnittBei(g.Km), g.Km, g.Km, h, uhr, w); g.UmwegStunden -= h; uebrig -= h; uhr += h; g.HeuteStunden += h; }
@@ -163,7 +164,7 @@ public sealed partial class Abenteuer
         uhr %= 24; bool essen = Versorgt(g, o); if (essen) { bool bestellt = g.Nachschub.Remove(o.Nr); Iss(g); if (IstOrt(o)) g.AmOrt = g.Km; if (bestellt) Melde(g, "abenteuer.nachschub", null, new object[] { o.Nr, Math.Round(EssenTage(g)) }, uhr); else { Melde(g, "abenteuer.ort", null, new object[] { o.Nr }, uhr); Melde(g, "abenteuer.dorf", null, new object[] { Math.Round(EssenTage(g)) }, uhr); } } else if (o.Art is not ("start" or "ziel") && Erstmals(g, "ort", o.Nr)) Melde(g, "abenteuer.ort", null, new object[] { o.Nr }, uhr);
     }
     /// <summary>Neue Vorräte. Was sie noch haben, zählt mit, mehr als gebraucht nimmt niemand mit.</summary>
-    private void Iss(Abenteuergruppe g) { g.SeitDorf = g.KameleOhne = 0; Packe(g); g.HalbeRationen = g.KnappGemeldet = g.WasserGemeldet = false; g.Knapp = 0; }
+    private void Iss(Abenteuergruppe g) { double da = g.Rationen; g.SeitDorf = g.KameleOhne = 0; Packe(g); EssenMehr += Math.Max(0, g.Rationen - da); g.HalbeRationen = g.KnappGemeldet = g.WasserGemeldet = false; g.Knapp = 0; }
 
     // ANNAHME: Wer zweimal vom selben Brunnen losgeht und wieder umkehren muss, kommt von dort nicht mehr weg. Sie warten, bis Hirten mit ihren Kamelen zum Tränken kommen, und die nehmen sie mit
     private const string Vergeblich = "vergeblich", Hirten = "hirten";

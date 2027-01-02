@@ -143,6 +143,10 @@ public interface IZeit
     void WaehleReise(Fahrt f, Reisewahl wahl) { }
     /// <summary>Solange das gilt, rechnet <see cref="Reise"/> für den Spieler mit diesem Entwurf, und eine Fahrt, die jetzt geplant wird, übernimmt seine Wahl. Gespeichert wird es nicht.</summary>
     IDisposable? Entwirf(Reiseentwurf entwurf) => null;
+    /// <summary>Was im Entwurf für dieses Ziel über den Nachschub steht, null ohne Entwurf oder ohne Angabe.</summary>
+    bool? NachschubImEntwurf(string ziel) => null;
+    /// <summary>Was ein Flug mit dem Kleinflugzeug in diesem Jahr kostet.</summary>
+    int Kleinflugzeug(int jahr) => 0;
     /// <summary>Hat er die Reisetage gerade selbst geändert? Dann muss ihm das niemand melden.</summary>
     bool WaehltGerade => false;
     /// <summary>Wer nach einer Tour dort geblieben ist: womit er heimfahren kann. Leer, wenn er nicht dort ist oder schon fährt.</summary>

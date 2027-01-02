@@ -93,9 +93,11 @@ public sealed class FahrtSeite : Blattseite
         return new Block("wer", T("karriere_fahrt.wer"), "rechts", false, z);
     }
 
+    /// <summary>Bis zum Zahltag kann der Leiter die Flüge mit Nachschub noch bestellen oder weglassen.</summary>
+    private Knopf? Nachschubknopf(Fahrt f, int ich) => f.Leiter != ich || f.Art != Fahrtart.Abenteuer || f.Stand != Fahrtstand.Geplant || K.Geld.IstBezahlt(f.Nr) || Kern.Nachschubfluege(f.Ziel, f.Abreise.Year) == 0 ? null : new Knopf("nachschub", T(f.OhneNachschub ? "karriere_tour.nachschub_mit" : "karriere_tour.nachschub_ohne"), () => { K.Verteiler.Schritt(() => K.Fahrten.StelleNachschub(f, !f.OhneNachschub)); return null; });
     private Block Kosten(Fahrt f, int ich)
     {
-        var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, K.Expeditionen.Von(f.Nr)); var z = k.Posten.Where(p => p.Betrag > 0).Select(p => new Blattzeile(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag))).ToList(); var mein = K.Planung.WasKostetEs(ich, f); if (f.Leute.Count > 1 && k.Summe > 0) { z.Add(new(T("karriere_fahrt.summe"), M(k.Summe)) { Art = "summe" }); z.Add(new(T("karriere_fahrt.dein_teil"), M(mein.Kasse))); }
+        var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, K.Expeditionen.Von(f.Nr)); var z = k.Posten.Where(p => p.Betrag > 0).Select(p => new Blattzeile(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag), "", p.Was == Zahlgrund.Nachschub && Nachschubknopf(f, ich) is { } weg ? new[] { weg } : Array.Empty<Knopf>())).ToList(); if (f.OhneNachschub && Nachschubknopf(f, ich) is { } her) z.Add(new(T("karriere_tour.nachschub"), T("karriere_tour.nachschub_keiner"), "", her)); var mein = K.Planung.WasKostetEs(ich, f); if (f.Leute.Count > 1 && k.Summe > 0) { z.Add(new(T("karriere_fahrt.summe"), M(k.Summe)) { Art = "summe" }); z.Add(new(T("karriere_fahrt.dein_teil"), M(mein.Kasse))); }
         // Was nur ihn angeht, dazu sein Teil, das ist dieselbe Zahl wie beim Planen
         if (mein.Reise > 0) z.Add(new(T("karriere_fahrt.deine_reise"), M(mein.Reise))); if (mein.Ausruestung > 0) z.Add(new(T("karriere_fahrt.fehlt_dir"), M(mein.Ausruestung))); if (mein.Lohn > 0) z.Add(new(T("karriere_fahrt.lohn_weg"), M(mein.Lohn))); z.Add(new(T("karriere_fahrt.fuer_dich"), M(mein.Summe)) { Art = "summe" });
         // Das kommt am Berg dazu und steht nicht in der Summe

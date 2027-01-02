@@ -23,7 +23,7 @@ public sealed partial class Abenteuer
         if (Tode.Count > 0) o["tode"] = new JsonArray(Tode.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Tag.DayNumber, x.Value.Uhr, x.Value.Km)).ToArray());
         if (Frage is { } f) o["frage"] = new JsonObject { ["gruppe"] = f.Gruppe, ["anlass"] = (int)f.Anlass, ["wer"] = f.Wer, ["rat"] = f.Rat, ["worum"] = f.Worum, ["wahlen"] = new JsonArray(f.Wahlen.Select(w => (JsonNode?)new JsonArray((int)w.Tat, w.Gefahr, Math.Min(w.Tage, 1e9), w.Meinung)).ToArray()) };
         if (Zurueckgelassen.Count > 0) o["zurueckgelassen"] = Feld(Zurueckgelassen.SelectMany(x => new[] { x.Wer, x.Wen }));
-        if (Wasserwahl != Wasserwahl.Fragen) o["wasserwahl"] = (int)Wasserwahl; if (!Schlitten) o["getragen"] = true;
+        if (Wasserwahl != Wasserwahl.Fragen) o["wasserwahl"] = (int)Wasserwahl; if (!Schlitten) o["getragen"] = true; if (EssenMehr is { } em) o["essen_mehr"] = em;
         if (_zusammen.Speichern() is { } z) o["zusammenhalt"] = z; return o;
     }
 
@@ -44,7 +44,7 @@ public sealed partial class Abenteuer
     /// <param name="mitglied">Baut jemanden aus dem, was <see cref="Bergtour"/> über ihn gespeichert hat.</param>
     public static Abenteuer Laden(JsonObject o, Abenteuerkarte karte, Abenteuerumfeld umfeld, Abenteuerwetter wetter, Rettungsdienst dienst, Zufall wurf, Func<JsonObject, Mitglied> mitglied, Beziehungen? beziehungen)
     {
-        var t = new Abenteuer(karte, umfeld, wetter, dienst, DateOnly.FromDayNumber(o["beginn"]!.GetValue<int>()), o["neuland"]!.GetValue<bool>(), wurf, beziehungen) { Heute = DateOnly.FromDayNumber(o["heute"]!.GetValue<int>()), Losgegangen = o["los"]!.GetValue<int>(), _dran = o["dran"]!.GetValue<int>(), Wasserwahl = (Wasserwahl)(o["wasserwahl"]?.GetValue<int>() ?? 0), Schlitten = o["getragen"] is null };
+        var t = new Abenteuer(karte, umfeld, wetter, dienst, DateOnly.FromDayNumber(o["beginn"]!.GetValue<int>()), o["neuland"]!.GetValue<bool>(), wurf, beziehungen) { Heute = DateOnly.FromDayNumber(o["heute"]!.GetValue<int>()), Losgegangen = o["los"]!.GetValue<int>(), _dran = o["dran"]!.GetValue<int>(), Wasserwahl = (Wasserwahl)(o["wasserwahl"]?.GetValue<int>() ?? 0), Schlitten = o["getragen"] is null, EssenMehr = o["essen_mehr"]?.GetValue<double>() };
         foreach (var x in o["am_ziel"]!.AsArray()) t.AmZiel[x![0]!.GetValue<int>()] = DateOnly.FromDayNumber(x[1]!.GetValue<int>()); foreach (var x in o["ereignisse"]!.AsArray()) t.Ereignisse.Add(Abenteuerereignis.Laden(x!)); foreach (var x in o["tage"]!.AsArray()) t.Tage.Add(new(DateOnly.FromDayNumber(x![0]!.GetValue<int>()), x[1]!.GetValue<int>(), (Abenteuertat)x[2]!.GetValue<int>(), x[3]!.GetValue<double>(), x[4]!.GetValue<double>(), x[5]!.GetValue<double>()));
         foreach (var x in o["gruppen"]!.AsArray())
         {

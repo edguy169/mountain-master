@@ -511,7 +511,7 @@ public sealed partial class Beziehungsthema
         return true;
     }
 
-    private static readonly HashSet<string> Bergkosten = new(StringComparer.Ordinal) { nameof(Zahlgrund.Reise), nameof(Zahlgrund.Ausruestung), nameof(Zahlgrund.Genehmigung), nameof(Zahlgrund.Traeger) };
+    private static readonly HashSet<string> Bergkosten = new(StringComparer.Ordinal) { nameof(Zahlgrund.Reise), nameof(Zahlgrund.Nachschub), nameof(Zahlgrund.Ausruestung), nameof(Zahlgrund.Genehmigung), nameof(Zahlgrund.Traeger) };
     /// <summary>Am Monatsende sieht der Partner auf dem gemeinsamen Konto, was in den Berg gegangen ist. ANNAHME: Dieselbe Stufe ärgert ihn höchstens einmal in zwölf Monaten, wie bei der Gefahr.</summary>
     private bool GemeinsamesGeld()
     {
