@@ -16,7 +16,7 @@ public static class PersonenworteTests
         t.IstFrau = (was, name) => name ? was == "Anna Berger" : was == "leiter" ? leiter : ich;
         Ist.Gleich("Lehrerin", t.Hole(Geldtexte.Beruf("TEACHER", true)), "eine Frau"); Ist.Gleich("Lehrer", t.Hole(Geldtexte.Beruf("TEACHER", false)), "ein Mann"); Ist.Gleich("Lehrer", t.Hole(Geldtexte.Beruf("TEACHER")), "der Spieler");
         ich = true; Ist.Gleich("Lehrerin", t.Hole(Geldtexte.Beruf("TEACHER")), "die Spielerin"); Ist.Gleich("Lehrer", t.Hole(Geldtexte.Beruf("TEACHER", false)), "ein anderer bleibt ein Mann");
-        Ist.Gleich("Du könntest jetzt als Ärztin arbeiten, für 900 M im Monat.", t.Hole("karriere_geld.stelle_lohn", ("job", "@karriere_geld.beruf_doctor"), ("lohn", 900)), "auch in einem anderen Satz");
+        Ist.Gleich("Du könntest die Arbeit wechseln (Ärztin) und würdest 900 M im Monat verdienen.", t.Hole("karriere_geld.stelle_lohn", ("job", "@karriere_geld.beruf_doctor"), ("lohn", 900)), "auch in einem anderen Satz");
         Ist.Gleich("Als Erste auf einem Achttausender", t.Hole(Planungstexte.Ziel(24)), "das eigene Ziel"); Ist.Gleich("Als Erster auf einem Achttausender", t.Hole(Planungstexte.Ziel(24, false)), "das Ziel eines anderen");
         Ist.Gleich("Anna Berger ist schon deine Mentorin.", t.Hole("karriere_beziehungen.geht_nicht_ist_mentor", ("wer", "Anna Berger")), "nach dem Namen"); Ist.Gleich("Karl Huber ist schon dein Mentor.", t.Hole("karriere_beziehungen.geht_nicht_ist_mentor", ("wer", "Karl Huber")), "nach dem Namen");
         Ist.Gleich("Dem Leiter sagen", t.Hole("seite.krank_sagen"), "der Leiter"); leiter = true; Ist.Gleich("Der Leiterin sagen", t.Hole("seite.krank_sagen"), "die Leiterin");

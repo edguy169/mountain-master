@@ -72,15 +72,9 @@ public sealed partial class Spielwerte : ISeitenwerte
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 
     /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>
-    private static readonly Dictionary<string, string> Staedte = new(StringComparer.Ordinal)
-    {
-        ["München"] = "seite.ort_muenchen", ["Köln"] = "seite.ort_koeln", ["Wien"] = "seite.ort_wien", ["Zürich"] = "seite.ort_zuerich", ["Genf"] = "seite.ort_genf", ["Mailand"] = "seite.ort_mailand", ["Turin"] = "seite.ort_turin",
-        ["Bozen"] = "seite.ort_bozen", ["Krakau"] = "seite.ort_krakau", ["Warschau"] = "seite.ort_warschau", ["Prag"] = "seite.ort_prag", ["Brünn"] = "seite.ort_bruenn", ["Moskau"] = "seite.ort_moskau", ["Peking"] = "seite.ort_peking",
-        ["Tiflis"] = "seite.ort_tiflis", ["Kapstadt"] = "seite.ort_kapstadt", ["Tokio"] = "seite.ort_tokio", ["Frunse"] = "seite.ort_frunse",
-    };
     private string Ortsname(string ort) => Ortsname(_kern, ort);
     /// <summary>Ein Wohnort in der Sprache des Spielers.</summary>
-    internal static string Ortsname(Spielkern kern, string ort) => Staedte.TryGetValue(ort, out var s) ? kern.Texte.Hole(s) : kern.Anlage.OrtsName(ort);
+    internal static string Ortsname(Spielkern kern, string ort) => Ortsnamen.Jetzt(kern, ort);
 
     private const int LetztesGeteiltesJahr = 1990;
     /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>

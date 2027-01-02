@@ -146,7 +146,7 @@ public abstract class Blattseite : Karriereseite
         if (route.Length == 0) return T("karriere_tour.route_offen");
         // Sie heißt so wie später am Berg: wie in dieser Welt, sonst wie im Tourenbuch
         if (K.Ruhm.Routenname(ziel, route) is { Length: > 0 } eigen) return eigen; if (Kern.Werte.Routenname(route, K.Zeit.KarteVon(ziel)) is { Length: > 0 } buch) return buch;
-        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Jahr < Startregeln.ErstesJahr ? Kern.Bergnamen.Menschen(r.Name) : r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
+        var r = K.Fern.Routen(ziel).FirstOrDefault(r => r.Id == route); if (r is { Name.Length: > 0 }) return r.Jahr < Startregeln.ErstesJahr ? Kern.Bergnamen.Buchname(r.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : r.Name; string seite = K.Fern.SeiteVon(ziel, route); return seite.Length > 0 ? T("karriere_tour.linie_" + seite) : T("karriere_tour.linie_neu");
     }
 
     /// <summary>Was das aufgeklebte Foto zeigen soll (Merkliste 55): die Karte, den Berg und die Linie. Ohne Karte bleibt der Umriss der Route, und gibt es auch den nicht, steht nichts da.</summary>

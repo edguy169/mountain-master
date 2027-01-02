@@ -106,6 +106,8 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Der Name einer Person, leer bei 0.</summary>
     /// <summary>Für Texte, die für Frauen und Männer verschieden sind, etwa Leiterin und Leiter (TEXTE 3).</summary>
     protected (string, object) Frau(int wer) => ("frau", K.Bestand.Finde(wer)?.Kletterer.Frau == true ? 1 : 0);
+    /// <summary>Eine Gegend in der Sprache des Spiels. In den Daten steht sie deutsch.</summary>
+    protected string Gebietsname(Berginfo b) { string g = MountainMaster.Kern.Karriere.Ruhm.Ruhmtexte.Gebiet(Kern.Texte, b); return g.StartsWith('@') ? T(g[1..]) : g; }
     protected string NameVon(int wer) => K.Bestand.Finde(wer)?.Name ?? "";
     /// <summary>Das Land zu einem deutschen Namen, wie ihn Genehmigungen und Geldgeber führen.</summary>
     protected string Landname(string deutsch)

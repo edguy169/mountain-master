@@ -21,7 +21,7 @@ public sealed class WeltSeite : Lebensseite
 
     private sealed record Gebiet(int Nr, string Name, double Breite, double Laenge, Berginfo[] Berge);
     private Gebiet[]? _alle; private List<Gebiet[]>? _nadeln;
-    private Gebiet[] Alle => _alle ??= K.Regeln.Berge.Alle.GroupBy(b => b.Gebiet).Select(g => new Gebiet(g.Key, g.First().Gebietsname, g.Average(b => b.Breite), g.Average(b => b.Laenge), g.OrderByDescending(b => b.Routen).ThenBy(b => b.Name, StringComparer.Ordinal).ToArray())).ToArray();
+    private Gebiet[] Alle => _alle ??= K.Regeln.Berge.Alle.GroupBy(b => b.Gebiet).Select(g => new Gebiet(g.Key, Gebietsname(g.First()), g.Average(b => b.Breite), g.Average(b => b.Laenge), g.OrderByDescending(b => b.Routen).ThenBy(b => b.Name, StringComparer.Ordinal).ToArray())).ToArray();
     /// <summary>So nah dürfen zwei Nadeln nebeneinander stecken, als Teil der Kartenbreite. Sonst liegen sie übereinander.</summary>
     private const double Abstand = .024;
     private List<Gebiet[]> Nadeln
@@ -42,7 +42,7 @@ public sealed class WeltSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         yield return new Block("karte", "", "oben", true, Array.Empty<Blattzeile>()) { Suche = _suche, Suchwort = T("karriere_welt.suche"), Wahl = new[] { new Wahlreihe("", new[] { "alle", "ziele", "zeit", "freunde" }.Select(n => Zeigt("nur_" + n, T("karriere_welt.nur_" + n), () => _nur = n, _nur == n)).ToArray()) } };
-        if (_suche.Length >= 2) { var l = Gefunden(); yield return new Block("gegend", T("karriere_welt.gefunden"), "links", false, l.Length > 0 ? l.Select(b => new Blattzeile(Bergname(b.Id), Hoehe(b.Hoehe)) { Unten = b.Gebietsname, Klick = ZumBerg("berg_" + b.Id, b.Id) }).ToArray() : new[] { new Blattzeile(T("karriere_welt.nichts"), "") }); } else yield return Gegend();
+        if (_suche.Length >= 2) { var l = Gefunden(); yield return new Block("gegend", T("karriere_welt.gefunden"), "links", false, l.Length > 0 ? l.Select(b => new Blattzeile(Bergname(b.Id), Hoehe(b.Hoehe)) { Unten = Gebietsname(b), Klick = ZumBerg("berg_" + b.Id, b.Id) }).ToArray() : new[] { new Blattzeile(T("karriere_welt.nichts"), "") }); } else yield return Gegend();
         var unterwegs = Unterwegs(); yield return new Block("leute", T("karriere_welt.wer_ist_wo"), "mitte", false, unterwegs.Length > 0 ? unterwegs.Take(12).Select(f => { int nr = f.Leute.FirstOrDefault(w => K.Beziehungen.Kennt(Ich, w), f.Leiter); return new Blattzeile(NameVon(nr), f.Rueckkehr < K.Heute ? T("karriere_welt.noch_unterwegs") : T("karriere_welt.bis", ("tag", F.TagMonat(f.Rueckkehr)))) { Gesicht = nr, Unten = T(f.Leute.Count > 1 ? "karriere_welt.mit" : "karriere_welt.allein", ("berg", Bergname(f.Ziel)), ("zahl", f.Leute.Count - 1)), Klick = ZumBerg("fahrt" + f.Nr, f.Ziel) }; }).ToArray() : new[] { new Blattzeile(T("karriere_welt.niemand"), "") });
         yield return new Block("zeitung", "", "rechts", true, Array.Empty<Blattzeile>(), Zu("zur_zeitung", T("karriere_welt.ganze_seite"), Karriereseitennamen.Zeitung));
     }

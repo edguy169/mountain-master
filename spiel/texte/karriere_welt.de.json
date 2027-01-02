@@ -7,7 +7,7 @@
   "karriere_welt.nichts": "Darauf passt kein Berg.",
   "karriere_welt.wer_ist_wo": "Wer ist wo",
   "karriere_welt.bis": "bis {tag}",
-  "karriere_welt.mit": "{berg}, mit {zahl} anderen",
+  "karriere_welt.mit": "{berg}, mit {zahl} {zahl?weiteren Person|weiteren Personen}",
   "karriere_welt.allein": "{berg}, allein",
   "karriere_welt.niemand": "Alle, die du kennst, sind zuhause.",
   "karriere_welt.ganze_seite": "Ganze Seite lesen",

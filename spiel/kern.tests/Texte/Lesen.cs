@@ -10,6 +10,7 @@ public static class Lesen
     public static void Lauf(string nur, int saat, string sprache, TextWriter aus)
     {
         var mal = new Dictionary<string, (int Zahl, string Text)>(StringComparer.Ordinal); void Zaehle(string k, string t) => mal[k] = (mal.GetValueOrDefault(k).Zahl + 1, t);
+        if (nur == "karriere") { LesenKarriere.Lauf(saat, sprache, aus); return; }
         if (nur == "everest")
         {
             if (Leiten.EverestKarte.Kern() is not { } k) { aus.WriteLine("Die Karte liegt hier nicht"); return; }

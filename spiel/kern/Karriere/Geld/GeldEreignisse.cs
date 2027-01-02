@@ -35,7 +35,7 @@ public sealed partial class Geldthema
         Auf<PaketDa>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("paket_da", ("modell", m.Modell)); });
         Auf<PostVomBerg>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) K.Beziehungen.Notiere(m.VonWem, TextRef.Von(m.Seite.Length == 0 ? "karriere_geld.buch_berg_da" : m.VonWem > 0 ? "karriere_geld.bild_von" : "karriere_geld.bild_da", ("ziel", K.Regeln.Berge[m.Ziel].Name), ("wer", m.VonWem > 0 ? K.Bestand[m.VonWem].Name : ""), ("seite", m.Seite))); });
         Auf<WohnungGewechselt>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt && m.WegenSchulden) Sage("wohnung_weg", ("alt", m.Alt.ToString().ToLowerInvariant()), ("neu", m.Neu.ToString().ToLowerInvariant())); });
-        Auf<Umgezogen>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("umgezogen", ("ort", m.Nach), ("von", m.Von)); });
+        Auf<Umgezogen>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt) Sage("umgezogen", ("ort", Ortsnamen.ImSatz(K.Kern, m.Nach)), ("von", Ortsnamen.ImSatz(K.Kern, m.Von))); });
         Auf<BerufGewechselt>(m => { if (IstSpieler(m.Wer) && K.SpielerLebt && m.Neu != Berufe.Arbeitslos) _arbeitAm = 0; });
     }
 

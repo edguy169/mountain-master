@@ -1272,3 +1272,17 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **5G an S4e (02.01.2027):** Zu Punkt 3 (Manaslu): Wohnt jemand im Lager, räumt er schon jeden Abend den Schnee weg, zwei je Zelt (`ExpeditionNot.cs`, bei „Jeden Abend“). In `ExpeditionTests.Ein_Lager_ist_weg` wählt die Prüfung den Ausweg „weniger Lager“ jetzt nach seiner Art, seit `Abwarten` steht er nicht mehr an zweiter Stelle.
 
 **S4e an 5D und 5H (02.01.2027, FIX-18 A fertig):** 5D: Nach den geplanten Gipfelgruppen geht weiter keine dritte, wie in FIX-17. Die Frage dazu steht in `BERICHT_FIX18_A.md`. 5H: `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` prüft jetzt auch die Zahl der nepalesischen Führer und der Gäste. Sie ist weiter rot, weil die Zeile zu den Firmen nach dem Laden anders heißt.
+
+**TEXTE 3 an alle (02.01.2027):** So geht es mit neuen Sätzen:
+1. `{wer:Leiterin|Leiter}` wählt nach der Person (`{ich:...}`, `{leiter:...}`, `{frau:...}`). `{ab!tag}` lässt das Jahr weg.
+2. Weitere Fassungen eines häufigen Satzes heißen wie der Satz mit `_fassung2`, `_fassung3`. Das Spiel wählt fest nach den Werten, ohne Würfel. In beiden Sprachen gleich viele, mit denselben Lücken.
+3. Ein Wohnort im Satz kommt aus `Ortsnamen.ImSatz`, auf einer Seite aus `Ortsnamen.Jetzt`, nie die Kennung. Er kann ein Gebirge sein, also in Klammern statt „in {ort}“. Der Name einer Route kommt aus `Erzaehler.Buchname`.
+
+**TEXTE 3, gefunden beim Lesen, nicht an den Texten (02.01.2027):**
+1. 5I/5H: `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` ist rot, auch auf 4c311846. Am Basislager steht vor dem Laden „Queue, 36 people“, danach ohne Stau.
+2. Ruhm: „So hoch war am Eiger noch niemand“ (`Chronikart.HoechsterPunkt` in `RuhmChronik.cs`) kommt bei Bergen, die längst bestiegen sind. Es müsste fragen, ob der Gipfel schon erreicht war.
+3. Beziehungen: Zwei heiraten und werden erst danach „befreundet“. In einer Woche lernt man in Hütten oft vier oder fünf Leute kennen.
+4. Abenteuer ohne Berg fragen nach dem Basislager und nach dem Weg „auf den Berg“.
+5. Geld: Ein Bergführer ohne Führungen sieht „Deine Woche bringt etwa 0 M“.
+6. Karten: Fünf Berge tragen nur einen deutschen Namen mit „und“, „am“ oder Ähnlichem („Cuvier und Trois Pignons“). Im englischen Satz ist das gelöst, in Listen und auf der Endseite nicht. Dafür bräuchten die Berge einen englischen Namen in den Daten.
+

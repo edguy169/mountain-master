@@ -82,6 +82,8 @@ public sealed class Bergnamen
         if (Lagername.Match(kurz) is { Success: true } m) { string art = m.Groups[1].Value switch { "Vorgeschobenes Basislager" => "Advanced Base Camp", "Basislager" => "Base Camp", "Sturmlager" or "Hochlager" => "High Camp", "Zwischenlager" => "Intermediate Camp", "Lager" => "Camp", _ => "Bivouac" }; return art + (m.Groups[2].Success ? " " + m.Groups[2].Value : "") + (m.Groups[3].Success ? " " + m.Groups[3].Value : ""); }
         foreach (var (muster, x) in _orte) if (muster.IsMatch(kurz)) { string s = muster.Replace(kurz, x, 1); if (s.StartsWith("the ", StringComparison.Ordinal)) s = s[4..]; return NochDeutsch.IsMatch(s) || s.Length == 0 ? kurz : char.ToUpperInvariant(s[0]) + s[1..]; } return kurz;
     }
+    /// <summary>Eine Route aus dem Tourenbuch, deren Karte nicht da ist: kurz und in der Sprache des Spiels, so wie später am Berg (TEXTE 3).</summary>
+    public string Buchname(string name, bool englisch) => Menschen(englisch ? Seiten.Spiel.Titel.Englisch(Kurz(name)) : Kurz(name));
     public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : Menschen(englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name), r.Erstbegeher);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
     public string? OrtImSatz(string karte, string name, bool englisch) => name.Length == 0 ? null : !englisch || _hier.ContainsKey((karte, name)) || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true) is { } o ? Stelle(o) : null;

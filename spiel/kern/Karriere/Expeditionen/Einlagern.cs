@@ -20,7 +20,9 @@ public sealed partial class Expeditionsthema
     }
 
     /// <summary>Der Ort in einem Satz. Hat der Anmarsch keinen, steht dort die Gegend, und die heißt auf Englisch manchmal anders.</summary>
-    private string Startwort(string ziel, string start) => K.Regeln.Berge[ziel] is var b && start == b.Gebietsname ? Ruhm.Ruhmtexte.Gebiet(K.Kern.Texte, b) : start;
+    private string Startwort(string ziel, string start) => K.Regeln.Berge[ziel] is var b && start == b.Gebietsname ? Ruhm.Ruhmtexte.Gebiet(K.Kern.Texte, b) : Ortswort(start);
+    /// <summary>Manche Ausgangsorte heißen auf Englisch anders: „Banepa near Kathmandu“ (TEXTE 3).</summary>
+    private string Ortswort(string ort) => K.Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache && K.Regeln.Daten["reisen"].GetProperty("namen_en").TryGetProperty(ort, out var en) ? en.GetString()! : ort;
     private string Startort(string ziel) => K.Zeit.Anmarsch(ziel, K.Heute.Year).Start is { Length: > 0 } s ? s : K.Regeln.Berge[ziel].Gebietsname;
     private double Bedarfkg(Aufstellung plan, int kletterer) => kletterer * (plan.Art == Expeditionsart.Belagerung ? R.KgBelagerung : R.KgKlein);
     /// <summary>Miete im Monat: Gezahlt wird nur der Anteil am Zimmer, mal den Lebenskosten des Landes.</summary>
