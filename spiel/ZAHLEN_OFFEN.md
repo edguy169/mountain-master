@@ -259,3 +259,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4e, FIX-16 | Art zu klettern | Was zählt, wenn keine sicher ist | ANNAHME: der eigene Sturz und alles, was in der Zeit von oben kommt, zusammen | So lassen |
 | 02.01.2027 | S4e, FIX-16 | Flaschen für Träger hoch oben | Wie viele je Last | ANNAHME: 100 Höhenmeter in der Stunde mit Last, dazu eine Nacht mit Flasche, wenn sie über 7.500 m schlafen | So lassen |
 | 02.01.2027 | S4e, FIX-16 | Losgehen mit nicht ganz vollen Lagern | Ab wann | ANNAHME: nach den geschätzten Tagen für den Aufbau und der eigenen Reserve (waghalsig 10, normal 30, vorsichtig 50 von 100). Vorher für alle gleich | So lassen |
+| 02.01.2027 | 5D, FIX-17 | Viel Neuschnee beim Aufbau | Ab wann man wartet, statt unter dem Hang durchzugehen | ANNAHME: so viel, wie auch die Seilprüfung auslöst (30 cm seit gestern). So lassen |
+| 02.01.2027 | 5D, FIX-17 | Wetter für eine weitere Gipfelgruppe | Was „bald passt“ heißt, bevor alle heimgehen | ANNAHME: länger als die Ruhetage plus die 8 Tage, die die Vorhersage reicht, nach dem letzten Gipfel. So lassen |
+| 02.01.2027 | 5D, FIX-17 | Absteigen wegen Wetter | Wie hoch man schlechtes Wetter im Zelt abwartet | ANNAHME: bis rund 6.500 m, wie in der Wartetabelle (P177). So lassen |
+| 02.01.2027 | 5D, FIX-17 | Vorrat oben | Wann nichts mehr nachgetragen wird | ANNAHME: je Lager zwei Tagesrationen für jeden der nächsten Gipfelgruppe, höchstens der Bedarf aus dem Plan. So lassen |
+| 02.01.2027 | 5D, FIX-17 | Essen für die Schläfer | Wie viel ein Träger im Lager lassen muss | ANNAHME: zwei Tage für jeden, der dort schläft (wie beim Hinaufziehen). So lassen |

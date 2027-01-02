@@ -88,6 +88,7 @@ public sealed partial class Expedition
         ZuGefaehrlich(); if (Endet) return;
         if (Fragt is not null) return;
         if (Angriff is { } an) { var team = an.Leute.Select(Von).Where(x => x.Da).ToArray(); if (team.Length == 0 || an.Zurueck && team.All(x => x.Wo <= Plan.Gross + 1)) NachVersuch(an); else if (Nachruecken(an)) { Merke(an); }  else Oben_(an, team); }
+        if (!Endet && Angriff is null && WartetZuLange()) { SchlussVonSelbst(Expeditionsstand.Fertig); return; }
         if (!Endet && Angriff is null) GehtEsLos();
     }
 
@@ -217,7 +218,7 @@ public sealed partial class Expedition
         if (Plan.Flaschen && Plan.Ohne.Count > 0 && Gipfelhoehe > Basislager.FlascheAb) { var frei = Berg.Etappe(Letztes, Heute, false); var ohne = fertig.Where(OhneLuft).ToList(); if (ohne.Count > 2) { var kostet = ohne.ToDictionary(x => x, x => Kosten(x, frei.Auf(Tempo(x)), frei.Ab(Tempo(x)), frei) / x.M.Koerper.Obergrenze); double grenze = kostet.Values.Order().ElementAt(1) * SchwaecherHoechstens; fertig = fertig.Where(x => !OhneLuft(x) || kostet[x] <= grenze || x.Versprochen).ToList(); } }      // dasselbe für die, die in einem gemischten Team ohne gehen
         if (!Plan.Flaschen && Gipfelhoehe > Basislager.FlascheAb && fertig.Count > 2) { var kostet = fertig.ToDictionary(x => x, x => Kosten(x, b.Auf(Tempo(x)), b.Ab(Tempo(x)), b) / x.M.Koerper.Obergrenze); double grenze = kostet.Values.Order().ElementAt(1) * SchwaecherHoechstens; fertig = fertig.Where(x => kostet[x] <= grenze || x.Versprochen).ToList(); }
         // Losgeschickt wird nach der Vorhersage, mit dem Wind am Gipfel. Diese Zeile war seit EICHEN-D aus Versehen weg, der Leiter schickte seitdem jeden Tag los (EICHEN-N Punkt 6)
-        var vh = Berg.Gipfelvorhersage(Heute, 8, weg.Length, chef[Faehigkeit.Risiko]); var start = L.Start(chef, vh, weg.Length, TageUebrig, rest); if (start == Gipfelstart.Warten && !WartetWeiterOben(vh, weg)) return; if (start == Gipfelstart.ZuSpaet) { SchlussVonSelbst(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
+        var vh = Berg.Gipfelvorhersage(Heute, VorhersageTage, weg.Length, chef[Faehigkeit.Risiko]); var start = L.Start(chef, vh, weg.Length, TageUebrig, rest); if (start == Gipfelstart.Warten && !WartetWeiterOben(vh, weg)) return; if (start == Gipfelstart.ZuSpaet) { SchlussVonSelbst(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
         var anw = fertig.Select(x => Als(x, b)).ToArray(); int leitet = fertig.FindIndex(x => x.Nummer == Leiter); var reihe = P.Gipfel.Reihenfolge(chef, anw, leitet, b.Eis, NurDieExpedition); int helfer = Da.Count() >= 8 ? 2 : 0;
         int n = P.Gipfel.WieViele(reihe.Count, Da.Count(), Gelaende, Plan.Lager.Count > 0 && Plan.Lager[^1].Eng, Letztes == 0 ? null : Math.Max(2, Math.Min(Schlafplaetze(Fest) - (Fest < Letztes ? 0 : helfer), Voll ? 99 : ReichtFuer))); // Mit Flaschen gehen nur so viele, wie oben Flaschen für sie liegen, zwei für jeden (P176, EICHEN-D)
         int mitLuft = Plan.Flaschen && Letztes > 0 && HoeheVon(Letztes) > Basislager.FlascheAb ? Math.Max(2, (int)(Lager[Letztes].Flaschen / 2)) : int.MaxValue; bool gemischt = reihe.Any(i => OhneLuft(fertig[i])) && reihe.Any(i => !OhneLuft(fertig[i])); if (reihe.Any(i => !OhneLuft(fertig[i])) && !gemischt) n = Math.Min(n, mitLuft);

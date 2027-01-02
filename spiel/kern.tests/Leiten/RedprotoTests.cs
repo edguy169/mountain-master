@@ -49,7 +49,7 @@ public static class RedprotoTests
     [Pruefung]
     public static void Essen_reicht_fuer_die_die_dort_sind()
     {
-        int geprueft = 0; var e = Baue(3, spieler: 2); Laufe(e, () => { foreach (var b in e.Lage(2).Lager.Skip(1).Where(b => b.Leute > 0 && b.Leute < e.Da.Count())) { geprueft++; Ist.Wahr(Math.Abs(b.Rationen / b.Leute - b.EssenTage) < 1e-9, $"Lager {b.Nr}"); } return false; }); Ist.Wahr(geprueft > 5, "oft genug geprüft");
+        int geprueft = 0; for (int nr = 3; nr <= 12 && geprueft <= 5; nr++) { var e = Baue(nr, spieler: 2); Laufe(e, () => { foreach (var b in e.Lage(2).Lager.Skip(1).Where(b => b.Leute > 0 && b.Leute < e.Da.Count())) { geprueft++; Ist.Wahr(Math.Abs(b.Rationen / b.Leute - b.EssenTage) < 1e-9, $"Lager {b.Nr}"); } return false; }); }          /* FIX-17: Eine Expedition ist früher fertig, darum notfalls mehrere */ Ist.Wahr(geprueft > 5, "oft genug geprüft");
     }
 }
 
