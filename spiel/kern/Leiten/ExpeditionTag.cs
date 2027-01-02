@@ -166,7 +166,7 @@ public sealed partial class Expedition
         for (int i = von; i < bis && oben.Count > 0; i++)
         {
             var b = Berg.Etappe(i, Heute, false); double h = b.Auf(oben.Max(Tempo)) * (1 + .34 * last) * teil;
-            int mit = oben.Count(MitFlasche); bool welche = MitLuft(i, i + 1, mit); if (welche) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - mit * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
+            int mit = oben.Count(MitFlasche); bool welche = MitLuft(i, i + 1, mit) && (HoeheVon(i) > Basislager.FlascheAb || oben.Any(x => x.Heute != Tagwerk.LastenTragen) || oben.Any(x => MitFlasche(x) && !Schafft(x, i, i + 1, last, zurueck, false))); if (welche) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - mit * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
             foreach (var x in oben.ToArray())
             {
                 bool luft = welche && MitFlasche(x); if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
