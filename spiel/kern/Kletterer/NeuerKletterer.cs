@@ -262,6 +262,18 @@ public sealed class NeuerKletterer
         Eigenschaften.AddRange(e.Wuerfle(r, Startregeln.TalentRegion(Land, Namensliste), Schwerpunkt).Select(nr => e[nr].Code));
     }
 
+    /// <summary>Der Würfel fürs Talent darf die Figur nicht ungültig machen: Was nur zum Felstalent passt, wird gegen eine andere Eigenschaft derselben Art getauscht (WM-FUNDE 2, S F41).</summary>
+    public void TauscheUnpassende(Zufall r)
+    {
+        var e = _a.Eigenschaften; if (Schwerpunkt == Schwerpunkt.FelsBigWall) return;
+        foreach (string code in Eigenschaften.Where(c => e.Finde(c) is { } x && e.NurMitFelstalent(x)).ToArray())
+        {
+            var art = e.Finde(code)!.Art; Eigenschaften.Remove(code); var hat = Eigenschaften.Select(e.Finde).Where(x => x is not null).ToList();
+            var frei = e.Alle.Where(x => x.Art == art && x.Code != "NO_CLIMBING" && x.Code != code && !Eigenschaften.Contains(x.Code) && !e.NurMitFelstalent(x) && !hat.Any(h => e.Gegensatz(h!, x))).ToArray();
+            if (frei.Length > 0) Eigenschaften.Add(r.Choice(frei).Code);
+        }
+    }
+
     // ---- Prüfen --------------------------------------------------------------------------------------------------------
 
     public List<Einwand> Pruefe()
