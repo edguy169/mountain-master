@@ -191,3 +191,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | WM-LEUTE, WM-BEHEBEN B | Erkundung eines Vereins | Wie viele fahren | Vier, wie im Beispiel im Konzept (P231) | So lassen |
 | 02.01.2027 | WM-ZEIT, WM-BEHEBEN C | Hilfe des eigenen Teams | Bis zu welchem Lager man sie höchstens ausmacht und was ein Leiter von sich aus verlangt | ANNAHME: Höchstens Lager 4, verlangt wird Lager 3 wie im Beispiel von P235. Hat der Berg weniger, gilt das oberste | So lassen |
 | 02.01.2027 | WM-ZEIT, WM-BEHEBEN C | Die Zeit am Berg läuft ab | Ab wann man gehen darf, ohne sein Wort zu brechen | ANNAHME: Dieselben Tage, die das Spiel auch sonst für einen Gipfelversuch verlangt (Weg hinauf und sieben dazu), keine neue Zahl | So lassen |
+| 02.01.2027 | FIX-15 A (F21) | Mentor warnt auf der Packliste eigener Kindheitstouren | Ab welcher Gefahrenstufe er etwas sagt, steht nicht im Konzept | ANNAHME: ab Stufe 2. So lassen | Eingebaut |

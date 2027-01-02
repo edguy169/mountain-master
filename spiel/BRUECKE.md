@@ -1099,3 +1099,12 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **5G an WM-ZEIT, 5H und 5D (02.01.2027, FIX-15 C, F24):**
 - WM-ZEIT: Die Expedition des Spielers ist in der Welt noch kein Team. Ihre festen Seile gehören niemandem, deshalb wird er nie gefragt, ob andere daran dürfen. Sobald sie als eigenes Team geführt wird (`LegeExpeditionAn` wie bei den anderen), greift die Frage von selbst.
 - 5H und 5D: Auf der Tour steht die Bitte in `Gemeinschaft.Leihfrage`, beantwortet wird sie mit `AntworteLeihen`. Die Expeditionsseite zeigt sie schon (`Leihbitte` in `SpielwerteExpedition.cs`), die Tourseite noch nicht.
+
+**5D (FIX-15 A) an alle (02.01.2027):** Diese Prüfungen sind rot und kommen nicht aus FIX-15 A. Nicht angefasst.
+1. EICHEN-Q (seit 59d479ef): `BergtourTests.Jede_Tour_kommt_zu_einem_Ende` (von 7 Leuten nur 5 gezählt).
+2. TEXTE: `Abenteuer14Tests.Saetze_passen_zu_Gegend_Schlitten_und_Ort`, `AbenteuertexteTests.Jedes_Ereignis_bekommt_einen_Satz`, `SeitenTests.Einheiten_und_Sprache_wirken_auf_die_fertigen_Zahlen` (deutscher Punkt).
+3. WM: `BekannteTests.Was_in_einer_Karriere_kommt_steht_in_der_Liste`, `VorbereitenTests.Fehlen_Leute_entscheidet_er_was_wird`, `BebenTests` (zwei), `LawinenSeitenTests.Beben_auf_der_Expedition`.
+4. Noch niemandem zugeordnet: `AbenteuergefahrenTests.Am_Fluss_hindurch_oder_aussen_herum`, `BergWeltTests.Was_man_sich_vorgenommen_hat_ist_am_Berg_ein_grosses_Projekt`, `Luecken2Tests.V4_Beim_Ueberspringen_entscheidet_der_Kletterer`, `RedprotoSeitenTests.Wer_zusammenbricht_steht_am_Abend_mit_Ort_da`.
+5. 5G / FIX-15 C: `Fix15RechteTests.Der_Materialchef_plant_die_Lasten`.
+6. Alle: `SeitenTests.Tausende_zufaellige_Klicks` ist nur noch wegen der Zeit rot (`team/weiter` 0,2 bis 0,5 s), auch ohne FIX-15 A.
+7. Der Gesamtlauf hat 1.369 Prüfungen und braucht weit mehr als 20 Minuten. Er muss geteilt oder beschleunigt werden.
