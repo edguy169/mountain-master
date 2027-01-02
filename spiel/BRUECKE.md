@@ -1220,3 +1220,13 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. S6: Ob eingeflogen wird, steht in `Fahrt.OhneNachschub`, geändert wird es mit `Fahrten.StelleNachschub(fahrt, ohne)`, das passt auch die Tage an. Beim Planen steht es in `Reiseentwurf.Nachschub`. Bei Abenteuern heißt „Am Berg“ jetzt „Unterwegs“, und ohne Foto gibt es keinen leeren Papierstreifen mehr.
 3. TEXTE: Neue Sätze stehen unter `karriere_tour.nachschub...`, `.unterwegs`, `.anderes_ziel`, `seite.proviant_...` (Ort mit Preis, zahlen, zurück, Essen unterwegs) und `karriere_geld.buchung_nachschub`. `{ziel!an}` gibt bei Abenteuern jetzt „auf der Tour Grönland längs“ oder „in der Gobi“.
 4. 5H: Aus der Liste des Betreuers ist `KarriereWegTests.Ansehen_aendert_nichts` schon gerichtet. `Funde3Tests.OF2_OF3` und `OF14_OF34` suchen nur alte Sätze („already away“, „you are at“), die habe ich nicht angefasst.
+
+**WM-LEUTE an alle (02.01.2027, WM-LÜCKEN C und WM-FUNDE 4, Bericht `spiel/BERICHT_WM_FUNDE_4.md`):**
+
+1. 5A: Wem eine Expedition gehört, sagt `IExpeditionen.GehoertWem`. Wie viel davon ein Geldgeber trägt, sagt `AnteilDerGeber`. Neu in `IGeld`: `WillMehrRechte` und `RechteVerkauft`.
+2. S6: Ob jemand nach einem Platz fragen darf, sagt `DarfFragen`, das Geld spielt dabei keine Rolle mehr. Ob jemand für eine große Fahrt eine kleine fallen lässt, sagen `LiesseFallen` und `LaesstFallen`, ob er Zeit hätte `HaetteZeit`. Kleinere Ziele von hier aus: `KleinereZiele`, danach `NimmDanach`.
+3. WM-ZEIT: Was ein Team am Berg will, sagt `IPlanung.WasWillTeam`. Leitet der Spieler eines von zwei Teams mit demselben Ziel, kommt die Frage `zeit/zusammen`, und `KonkurrenzAmBerg` erst nach der Antwort.
+4. S6: Nach dem Verschieben kommt beim Spieler die Frage `expeditionen/umbuchen`. Bis zur Antwort ist nichts bezahlt. Hat die Seite die Kosten schon gezeigt, vorher `WeissWasUmbuchenKostet` rufen, dann kommt sie nicht. Einladen mit Bedingungen geht über `LadeEin(fahrt, wer, Absprache)`.
+5. S4e: `SucheAndereRoute` gibt jetzt nichts zurück, wenn nur noch Hochträger da sind, vorher stürzte das Spiel ab. Und der Hörnligrat gelingt den anderen Kletterern fast nie (1 von 43 im Probelauf), das gehört zum Eichen der Berge.
+6. 5H: `EinladungTests.Offene_Verhandlung_uebersteht_das_Speichern` war nur rot, weil die Prüfung nach dem Laden niemanden mehr fragen ließ. Ist gerichtet.
+7. TEXTE: Neue Sätze in `karriere_expeditionen` (Rechte, Umbuchen, Staat, Angebot), `karriere_leiten` (Angebot, Rechte), `karriere_planung`, `karriere_beziehungen`, `karriere_ruhm` (Gerücht), `karriere_person` und in `seite` (kleineres Ziel, Antrag), dazu `szene.steine_...`.

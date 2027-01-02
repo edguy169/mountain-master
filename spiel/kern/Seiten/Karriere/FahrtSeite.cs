@@ -49,7 +49,7 @@ public sealed class FahrtSeite : Blattseite
         if (tag <= K.Heute) return;
         // Was das die Genehmigung kostet, steht vorher da. Erst beim zweiten Mal wird verschoben
         if (K.Expeditionen.WennVerschoben(f.Nr, tag) is { } u && A.Verschieben != (f.Nr, tag)) { A.Verschieben = (f.Nr, tag); A.Meldung = T(u.Geht ? "karriere_fahrt.umbuchen" : "karriere_fahrt.verfaellt", ("m", F.Zahl(u.Kosten))); return; }
-        A.Verschieben = default; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => { if (umEinJahr) K.Planung.VerschiebeUmEinJahr(f.Nr); else nein = K.Fahrten.Verschiebe(f, tag); }); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
+        A.Verschieben = default; IReadOnlyList<int> nein = Array.Empty<int>(); K.Verteiler.Schritt(() => K.Expeditionen.WeissWasUmbuchenKostet(f.Nr)); K.Verteiler.Schritt(() => { if (umEinJahr) K.Planung.VerschiebeUmEinJahr(f.Nr); else nein = K.Fahrten.Verschiebe(f, tag); }); K.Verteiler.Schritt(() => K.Expeditionen.WeissWasUmbuchenKostet(0)); A.Meldung = nein.Count == 0 ? "" : T("karriere_fahrt.koennen_nicht", ("namen", Namen(nein)));
     }
 
     /// <summary>Was mit einer großen Expedition oder einem eigenen Team auf derselben Genehmigung ausgemacht ist (P235).</summary>

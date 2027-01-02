@@ -245,3 +245,16 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4c, NACHSCHUB | Essen in den Dörfern | Abgerechnet wird nach der Tour mit 2 M je Person und Tag. Für nicht gekaufte Tage gibt es Geld zurück, auf dem Eis nicht | ANNAHME. So lassen |
 | 02.01.2027 | S4c, NACHSCHUB | Absage nach dem Zahltag | Das Geld für die Flüge ist weg, wie bei Fracht und Genehmigung | ANNAHME. So lassen |
 | 02.01.2027 | S4c, NACHSCHUB | Hitze im Dschungel | Sie gehen um 6 Uhr los, sobald es hell ist, nicht mehr nachts um 3 | ANNAHME. So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Kader, erste Weigerung | Was es kostet, wenn jemand ohne guten Grund nicht fährt | ANNAHME: Einen Monatslohn, beim Kader 900 M. Beim zweiten Mal im selben Jahr fliegt er hinaus | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Kader, andere Kletterer | Wann sie sich weigern | ANNAHME: Nur wenn es ihnen zu gefährlich ist, und nie zweimal im Jahr | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Frühe Expeditionen | Wem sie gehören | ANNAHME: Wer zahlt. Zahlt ein Geldgeber mindestens die Hälfte, gehört sie ihm, sonst dem Leiter | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Zu schwere Route | Wie stark sie noch zieht | ANNAHME: Höchstens halb so stark wie die normale Route, solange man noch nie oben war | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Dieselbe Tour noch einmal | Wie lange man sie nach zwei Fehlschlägen lässt | ANNAHME: So lange, bis er ohnehin neu über seine Ziele nachdenkt | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Viele neue Routen als Ziel | Ab wann das Ziel kleiner wird | ANNAHME: Solange er weniger als die Hälfte davon selbst geklettert hat | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Neue Linie ansehen | Wie lange sie nur schauen | ANNAHME: 14 Tage | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Züge nach einer Tour | Welche Züge sich bei welchem Erlebnis zeigen | ANNAHME, Liste im Code bei `Bemerkt` | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Vorwurf nach dem Überleben | Wer ihn macht | ANNAHME: Streitlustige | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Lange im Sturm | Wie viel jeder weitere Tag zählt | ANNAHME: Ein Drittel, weil drei Tage einen Anlass ergeben | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Das Kleinere verschieben | Wie weit | ANNAHME: Bis er das nächste Mal neu plant | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Kleineres Ziel am Berg | Wie viele zur Wahl stehen | ANNAHME: Höchstens fünf, eigene Ziele zuerst, dann die der Freunde | So lassen |
+| 02.01.2027 | WM-LEUTE, WM-FUNDE 4 | Kind will nicht | Wie oft gefragt wird | ANNAHME: Einmal im Monat je Kind, so lange hält seine Laune | So lassen |

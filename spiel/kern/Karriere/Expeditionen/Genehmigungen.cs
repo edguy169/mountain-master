@@ -204,7 +204,7 @@ public sealed partial class Expeditionsthema
         void Neu() { (a.Von, a.Bis, a.Saison, a.Platz, a.Ende) = (f.Abreise.DayNumber, f.Rueckkehr.DayNumber, R.Saison(f.Abreise), r.Platz, Ende(f, r)); }
         if (!a.Erteilt) { Neu(); return; } var (geht, kosten) = Umbuchbar(f, a, f.Abreise, f.Rueckkehr); if (geht && kosten == 0) { Neu(); return; }
         // Der Spieler wählt selbst, ob er zahlt oder sie verfallen lässt (P247). Ohne Antwort gilt sie weiter
-        if (geht && !gefragt && SelbstDran(f.Leiter)) { var bis = K.Heute.AddDays(14); K.Fragen.Stelle("expeditionen/umbuchen", Text("frage_umbuchen", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", kosten), ("ganz", a.Preis)), new[] { Text("umbuchen_ja", ("m", kosten)), Text("umbuchen_nein") }, 0, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1), 0, f.Nr, alt.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)); return; }
+        if (geht && !gefragt && _weissUmbuchen != f.Nr && SelbstDran(f.Leiter)) { var bis = K.Heute.AddDays(14); K.Fragen.Stelle("expeditionen/umbuchen", Text("frage_umbuchen", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", kosten), ("ganz", a.Preis)), new[] { Text("umbuchen_ja", ("m", kosten)), Text("umbuchen_nein") }, 0, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1), 0, f.Nr, alt.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)); return; }
         if (geht) { a.Umgebucht = true; Neu(); ZahltGebuehr(f, kosten); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("umgebucht", ("ziel", Berg(f.Ziel)), ("jahr", f.Abreise.Year), ("m", kosten)), 0); return; }
         _antrag.Remove(f.Nr); ZahltGebuehr(f, a.Preis); Beantrage(f.Nr);
     }
@@ -214,6 +214,8 @@ public sealed partial class Expeditionsthema
         var r = Regel(f.Leiter, f.Ziel, ab, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand != Genehmigungsstand.Noetig || r.Land != a.Land || WerHatPlatz(f.Ziel, r, ab, bis, f.Nr) is not null) return (false, a.Preis);
         if (ab.Year == DateOnly.FromDayNumber(a.Von).Year && R.Saison(ab) == a.Saison) return (true, 0); return (!a.Umgebucht, a.Umgebucht ? a.Preis : (int)Math.Round(a.Preis * R.UmbuchenAnteil));
     }
+    private int _weissUmbuchen;
+    public void WeissWasUmbuchenKostet(int fahrtNr) => _weissUmbuchen = fahrtNr;
     public Umbuchung? WennVerschoben(int fahrtNr, DateOnly ab) => Geplant(fahrtNr) is { } f && _antrag.TryGetValue(fahrtNr, out var a) && a.Erteilt && Umbuchbar(f, a, ab, ab.AddDays(f.Rueckkehr.DayNumber - f.Abreise.DayNumber)) is var (geht, kosten) && !(geht && kosten == 0) ? new Umbuchung(geht, kosten) : null;
 
     /// <summary>Eine neue Sperre gilt ab dem 1. Januar. Genehmigungen dafür verfallen, die Gebühr kommt zurück. Wer schon am Berg ist, darf zu Ende klettern (P75).</summary>

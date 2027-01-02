@@ -285,6 +285,8 @@ public interface IExpeditionen
     bool GibPosten(int fahrtNr, int wer) => false;
     /// <summary>Stellt den Antrag für eine geplante Fahrt. Die Antwort kommt später mit <see cref="GenehmigungEntschieden"/>.</summary>
     void Beantrage(int fahrtNr);
+    /// <summary>Er hat schon gelesen, was das Umbuchen kostet, und verschiebt jetzt trotzdem. Dann wird nicht noch einmal gefragt.</summary>
+    void WeissWasUmbuchenKostet(int fahrtNr) { }
     /// <summary>Was das Verschieben auf diesen Tag mit der Genehmigung macht, nichts, wenn sie einfach weiter gilt oder noch keine da ist.</summary>
     Umbuchung? WennVerschoben(int fahrtNr, DateOnly ab) => null;
     bool PlatzImTeam(Fahrt f) => true;
