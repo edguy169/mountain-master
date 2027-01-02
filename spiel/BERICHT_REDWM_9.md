@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind fünfundzwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind siebenundzwanzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -217,6 +217,24 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** offen.
 - **Wo noch:** Startseite, Arbeit und Geld, Planung. Nach einem Tod nicht nachgestellt.
 - **Vorschlag:** nach dem Ende auf diesen Seiten alle Knöpfe weglassen, die etwas ändern.
+
+### F26, Art 1 (Ablauf), Schwere C: Während gerechnet wird, läuft ein zweiter Zeitknopf hinterher
+- **Was der Spieler erlebt:** Er drückt "Until something happens" und gleich noch "1 day". Das Spiel hält bei der Frage an und geht dahinter trotzdem einen Tag weiter.
+- **Nachstellen:** `!karriere heim`, beide Knöpfe im Abstand von 60 ms. Skript `redwm9/proben/b26.py`, Bild `redwm9/bilder/F26_zwei_tasten.jpg`.
+- **Erwartet:** solange gerechnet wird und eine Frage offen ist, läuft keine Zeit.
+- **Bekommen:** nur "Until something happens": 13. Januar 1963. Mit dem zweiten Druck: 14. Januar. Im Kern nachgestellt: "weiter" wird auch bei offener Frage ausgeführt.
+- **Ursache:** offen (der Kern nimmt "weiter" an, obwohl eine Frage offen ist).
+- **Wo noch:** zweimal derselbe Knopf war harmlos (8 von 8 Doppelklicks nur einmal gesendet).
+- **Vorschlag:** bei offener Frage keine Zeit laufen lassen.
+
+### F27, Art 7 (Anzeige), Schwere C: "1 week" tut beim ersten Druck gar nichts
+- **Was der Spieler erlebt:** Er drückt "1 week", Datum und Seite bleiben genau gleich, ohne ein Wort. Erst beim zweiten Druck kommt eine Frage.
+- **Nachstellen:** `!karriere leben 1985`, einmal "1 week". Bild `redwm9/bilder/F27_nichts_passiert.jpg`.
+- **Erwartet:** die Zeit läuft, oder es steht da, was sie aufhält.
+- **Bekommen:** 2 von 120 Wochen ohne jede Änderung in diesem Stand, 0 von 120 in zwei anderen Ständen. Selten, aber gesehen.
+- **Ursache:** offen.
+- **Wo noch:** "1 day" und "Until something happens" im selben Stand auch.
+- **Vorschlag:** wenn die Zeit nicht läuft, immer sagen warum.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
