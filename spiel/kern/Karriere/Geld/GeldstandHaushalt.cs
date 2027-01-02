@@ -34,6 +34,8 @@ internal sealed partial class Geldstand
     public int UnterhaltKinder;
     public DateOnly UnterhaltBis;
     public bool Alpenverein;
+    /// <summary>Der Spieler ist schon einmal gefragt worden, ob er beitritt.</summary>
+    public bool VereinGefragt;
     /// <summary>In diesem Jahr hat der Alpenverein schon einmal bezahlt.</summary>
     public int AlpenvereinJahr;
     /// <summary>Für dieses Jahr hat der Spieler seinen Beitrag schon beim Eintritt bezahlt.</summary>
@@ -55,6 +57,7 @@ internal sealed partial class Geldstand
         if (RatenSeit is { } r) o["raten"] = new JsonArray(RatenOffen, r.DayNumber);
         if (UnterhaltKinder > 0) o["unterhalt"] = new JsonArray(UnterhaltKinder, UnterhaltBis.DayNumber);
         if (Alpenverein) o["verein"] = AlpenvereinJahr;
+        if (VereinGefragt) o["verein_gefragt"] = true;
         if (Versichert.Count > 0) o["policen"] = new JsonArray(Versichert.Select(v => (JsonNode?)v.Schreibe()).ToArray());
         if (Rettungen.Count > 0) o["rettungen"] = new JsonArray(Rettungen.Select(v => (JsonNode?)v.DayNumber).ToArray());
         if (Unterwegs.Count > 0) o["weg"] = new JsonArray(Unterwegs.SelectMany(u => new JsonNode?[] { u.Von.DayNumber, u.Bis?.DayNumber ?? 0 }).ToArray());
@@ -71,6 +74,7 @@ internal sealed partial class Geldstand
         if (o["raten"] is { } r) (RatenOffen, RatenSeit) = (r[0]!.GetValue<int>(), DateOnly.FromDayNumber(r[1]!.GetValue<int>()));
         if (o["unterhalt"] is { } u) (UnterhaltKinder, UnterhaltBis) = (u[0]!.GetValue<int>(), DateOnly.FromDayNumber(u[1]!.GetValue<int>()));
         if (o["verein"] is { } v) (Alpenverein, AlpenvereinJahr) = (true, v.GetValue<int>());
+        VereinGefragt = o["verein_gefragt"]?.GetValue<bool>() ?? false;
         foreach (var n in o["policen"]?.AsArray() ?? new JsonArray()) Versichert.Add(Geldthema.Police.Lies(n!));
         foreach (var n in o["versichert"]?.AsArray() ?? new JsonArray()) Versichert.Add(new Geldthema.Police(n!.GetValue<int>(), 99, true, true, 0));      // ältere Spielstände wissen nicht, was angegeben war
         foreach (var x in o["rettungen"]?.AsArray() ?? new JsonArray()) Rettungen.Add(DateOnly.FromDayNumber(x!.GetValue<int>()));

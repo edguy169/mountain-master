@@ -13,6 +13,8 @@ public sealed partial class Geldthema
         Wahl("stelle", (f, w) => { if (w == "stelle_nehmen") { WechsleBeruf(K.Spieler, f.Angabe.Split('|')[1]); _ratNein.Clear(); } else _ratNein.Add(f.Angabe.Split('|')[1]); });
         Wahl("haus_trennung", Haus);
         Wahl("auszug", SuchtAus);
+        Wahl("alpenverein", (f, w) => { if (w == "verein_ja") SetzeAlpenverein(K.Spieler, true); });
+        Auf<FahrtGeplant>(m => FragtVorDenAlpen(m.Fahrt));
         Wahl("arbeit", (f, w) => { if (w == "arbeit_suchen") { var g = _geld[K.Spieler]; WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, g)); } });
         Wahl("geldsorgen", (f, w) => { if (w == "grosse_tour") K.Planung.SchlagVor(K.Spieler); else if (w == "sparsam_leben") SetzeLebensart(K.Spieler, Lebensart.Sparsam); else WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, _geld[K.Spieler])); });
         Wahl("nach_der_schule", (f, w) => { if (w == "studium") FragtWas("studium_was", Studium); else if (w == "lehre") FragtWas("lehre_was", Lehren); else FragtWas("arbeit_was", JobsHier(false)); });

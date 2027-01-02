@@ -156,7 +156,12 @@ public sealed partial class Geldthema
     }
 
     /// <summary>Freinehmen geht immer, niemand muss dafür kündigen (P218). Die Frage ist nur, was es kostet.</summary>
-    public Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis) => new(true, Berechne(wer, _geld[wer], von, bis).Verlust, false);
+    public Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis)
+    {
+        var x = Berechne(wer, _geld[wer], von, bis); string b = Beruf(wer);
+        return new(true, x.Verlust, false, b == Berufe.Lehrer && x.Bis > bis ? x.Bis.AddDays(1) : null,
+            b == Berufe.Student && x.Verschoben > 0 ? bis.AddDays(x.Verschoben) : null, b == Berufe.Lehre && x.Verschoben > 0);
+    }
 
     public bool NimmFrei(int wer, DateOnly von, DateOnly bis)
     {
