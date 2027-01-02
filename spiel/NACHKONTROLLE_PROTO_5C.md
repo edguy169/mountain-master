@@ -1,8 +1,8 @@
 # Nachkontrolle Prototyp, Chat 5C (Expeditionen und Touren nach FIX-16, FIX-17, FIX-18)
 
-**Zwischenstand 02.01.2027.** Geprüfter Stand: main `e1b05b86` (02.01.2027, 18:35), Karten `4bcf4848`. Nur geprüft, nichts geändert.
+**Fertig, 02.01.2027.** Geprüfter fester Stand: main `e1b05b86` (02.01.2027, 18:35), Karten `4bcf4848`. Nur geprüft, nichts geändert.
 
-Gespielt wurde im laufenden Spiel über die Brücke (dieselben Knöpfe und Texte wie in der Oberfläche) und mit den Klickproben `touren_1` und `touren_2`. Schwere: **A** das Spiel geht nicht weiter oder entscheidet unsinnig über Leben und Ausgang, **B** klar falsch, **C** klein.
+Gespielt wurde im laufenden Spiel über die Brücke (dieselben Knöpfe und Texte wie in der Oberfläche) (rund 20 lange Expeditionen, dazu Touren an Eiger und anderen Bergen) und mit den Klickproben `touren_1` und `touren_2`. Schwere: **A** das Spiel geht nicht weiter oder entscheidet unsinnig über Leben und Ausgang, **B** klar falsch, **C** klein.
 
 ## Ergebnis je Nummer
 
@@ -11,14 +11,21 @@ Gespielt wurde im laufenden Spiel über die Brücke (dieselben Knöpfe und Texte
 | 16.1 Plan mit üblichem Wind | nicht im Spiel sichtbar | nur mittelbar über die Zahl der Lager, siehe 17.6 |
 | 16.2 Kranker geht mit Begleitung hinunter | behoben, soweit gesehen | Cho Oyu 1995, einer ging mit. Niemand blieb neben schwerem Rucksack sitzen. Führer von dort gibt es in der Einzeltour nicht |
 | 16.3 Hergerichtete Wege mit Seilen bis oben | **nicht behoben** | Fund A3 und B2 |
-| 16.4 Haken an der Nordwand, Waghalsige | noch offen | |
+| 16.4 Haken an der Nordwand, Waghalsige | durch Nachspielen nicht messbar | Heckmoser Route 3 mal zu zweit mit Haken gespielt, Verlauf plausibel. Die Todeszahlen brauchen viele Läufe |
 | 17.1 Heimgehen nach dem Gipfel | teils, **nicht behoben** am Kilimandscharo | Fund B3 |
 | 17.2 Kein Pendeln | **nicht behoben** | Fund B4 |
 | 17.3 und 17.4 Wetter, Abstieg bei Sturm | **nicht behoben** | Fund A2 |
 | 17.5 Kondition | nichts geändert | |
 | 17.6 So wenige Lager wie nötig | **nicht behoben** | Fund B5 |
 | 17.7 Abstürze ohne Ort | nichts Auffälliges | |
-| 18A.1 bis 18A.5, 18B | noch offen | Gäste einer Firma gibt es in der Einzeltour nicht (18A.1, 18A.2) |
+| 18A.1 Gäste tragen nicht | nicht nachstellbar | Gäste einer Firma gibt es in der Einzeltour nicht |
+| 18A.2 Nepalesische Führer | nicht nachstellbar | ebenso |
+| 18A.3 Kein Ausweg nach einer Krise | behoben, soweit gesehen | kein Abbruch durch das Spiel wegen Gefahr. Lager wurden neu aufgebaut. Aber lange Stillstände, Fund B6 |
+| 18A.4 Gemischte Teams mit Flaschen | nicht messbar | Anteile brauchen viele Läufe. Im Alpinstil verhindert A1 jeden Versuch mit Flasche |
+| 18A.5 Nordwand allein | nichts geändert | 3 mal gespielt (einmal tot, zweimal sicher zurück), dabei Fund B8 |
+| 18B Aufgabe verpatzt | behoben | „Stephen left the load below Camp 1. You gave him that job, and it isn't done.“ (K2 1975, Startzahl 14) |
+| 18B Leiter redet hinein, Unglück verhindert, durch Fehler gescheitert | nicht nachstellbar | in keiner Expedition vorgekommen |
+| 18B Hochträger entdeckt, verlassene Zelte | nichts Auffälliges | Lager gingen öfter verloren („Camp 4 is gone“), danach ging es weiter |
 
 ## Funde
 
@@ -58,6 +65,9 @@ Everest 1995, Siege, Startzahl 4: vom 28. April bis 22. Juni 5 von 8 Lagern, Fü
 ### B7. Unsinnige Zeiten beim Abstieg
 „About 101 hours, 30 nights to get down“, „7 hours, 7 nights“, „10 hours, 4 nights“.
 
+### B8. Wer auf Rettung wartet, liest den Satz der Suchenden
+Eiger, 1938 Heckmoser Route, August 1975, Solo, Startzahl 1. Die eigene Figur wartet verletzt auf Hilfe und liest: „There's no hope of finding anyone alive any more.“ (`notfall.aussicht_keine`). Kurz darauf stirbt sie.
+
 ### C1. „Go up to acclimatize, Camp 1“ für Leute, die schon in Lager 1 sind
 Oft in allen Siege-Läufen.
 
@@ -70,5 +80,5 @@ Auch 274, 142, 280 Tage, während der ganze Vorrat 50 bis 100 Tage reicht.
 ## Klickproben
 `touren_1` und `touren_2` (je 50 Touren): die Meldungen „nach dem Laden steht etwas anderes da“ liegen an der Probe. Sie kennt die neue Liste der Spielstände nicht und lädt irgendeinen. Mit Auswahl des neuesten Spielstands waren 19 von 19 Laden gleich. „Nach dem Team kommt nicht die Packliste“ ist Absicht („Look at it first“). Echt sind nur die Abstürze (A1).
 
-## Noch offen
-18A.4 gemischte Teams mit Flaschen, 18A.5 Nordwand allein, 18B Meldungen zu Vertrauen, 16.4 Haken an der Nordwand.
+## Zur Reihenfolge
+Zuerst A1 (Losgehen mit Sauerstoff), dann A2 (Abstieg im Sturm) und A3 (Seile auf hergerichteten Wegen). Danach wäre B4 bis B6 vor dem Eichen wichtig, weil sie Wege und Zahlen verfälschen.
