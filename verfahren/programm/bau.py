@@ -6,7 +6,7 @@ from scipy.spatial import cKDTree
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 from laden import konfig,arbeit,P as WURZEL
 from recherche import recherche
-import form,dolomit,gestein_karte,stelle
+import form,dolomit,gestein_karte,stelle,gefahren as GF
 from pyproj import Transformer
 L=ctypes.CDLL(os.path.join(H,'kern.so'))
 FP=np.ctypeslib.ndpointer(np.float32,flags='C');IP=np.ctypeslib.ndpointer(np.int32,flags='C')
@@ -950,6 +950,12 @@ class Massiv:
                         F['art'][f]=2;s.geh_zu_klettern+=1
                         if F['boden'][f]==8:F['boden'][f]=0
                     e=(int(ae==0 and (F['gletscher'][f]>0 or F['boden'][f] in (4,5))),max(af,ae),rang.get(r.get('wichtig','C'),2),n_,a);fw[f]=min(fw.get(f,e),e,key=lambda e:e[:4])      # auf Gletscher und Firn zaehlt zuerst ein Abschnitt, der Eis nennt
+            _stm={}
+            for D_,r_,ket__,_,_,sek__,_,_ in alle:      # Länge jedes Abschnitts auf der Karte, für die Mindestwerte aus der Recherche
+                if len(ket__)<2:continue
+                p__=np.c_[F['x'][ket__],F['y'][ket__],F['z'][ket__]].astype(float);d__=np.linalg.norm(np.diff(p__,axis=0),axis=1)/2;l__=np.r_[d__,0]+np.r_[0,d__]
+                for i_,j_ in enumerate(sek__):a__=r_['abschnitte'][int(j_)];k__=(a__.get('name'),a__.get('von_z'),a__.get('bis_z'));_stm[k__]=max(_stm.get(k__,0),float(l__[np.asarray(sek__)==j_].sum()))
+            def stelle_m(a):return _stm.get((a.get('name'),a.get('von_z'),a.get('bis_z')),0.)
             def setze(f,a,fels=None,eis=None):
                 wf=int(a.get('fels') or 0) if fels is None else int(fels);we=int(a.get('eis') or 0) if eis is None else int(eis);st=int(F['steil'][f]);F['h_fels'][f]=1;F['h_eis'][f]=1
                 if a.get('baustein') in BAUSTEIN:F['baustein'][f]=BAUSTEIN.index(a['baustein'])
@@ -962,7 +968,7 @@ class Massiv:
                     if F['gefahr_law'][f]<lv:F['gefahr_law'][f]=lv
                 if a.get('gefahr')=='serac':      # belegte Stelle unter Eisbrüchen, wie bei Lawinen. Die Rechnung sieht kleine Seracs und Eispilze nicht
                     lv=a.get('gefahr_stufe') or (3 if a.get('markant') else 2)
-                    if F['gefahr_serac'][f]<lv:F['gefahr_serac'][f]=lv;F['serac'][f]=max(float(F['serac'][f]),SERAC[lv-1]*1.05)
+                    sv_=max(float(F['serac'][f]),SERAC[lv-1]*1.05*float(GF.stelle_anteil(stelle_m(a),GF.STELLE_EIS_M)));F['serac'][f]=sv_;F['gefahr_serac'][f]=np.digitize(sv_,SERAC)      # der Mindestwert gilt für einen Abbruch an der ganzen Stelle, nicht für jedes Feld (KARTEN-S 11)
                 if a.get('gefahr')=='spalten' and F['gletscher'][f]:      # belegte Spaltenzone, wo die Messung keine zeigt, dazu die Randkluft
                     lv=3 if a.get('markant') else 2 if s.K.get('spalten_geschaetzt') else 1
                     if F['spalten'][f]<lv:F['spalten'][f]=lv;F['lager'][f]=min(int(F['lager'][f]),1) if lv>=2 else F['lager'][f];F['h_spalten'][f]=3
@@ -970,7 +976,7 @@ class Massiv:
                     if a.get('baustein')=='Randkluft':F['randkluft'][f]=1
                 if a.get('gefahr')=='stein' and not (a.get('stein_unbelegt') and F['fest'][f]<2):      # Steinschlag aus der Recherche (recherche.py): nur bei brüchigem Fels, in Rinnen oder wo er eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände
                     lv=a.get('gefahr_stufe') or (3 if a.get('markant') and not a.get('stein_unbelegt') else 2)
-                    if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
+                    sv_=max(float(F['stein'][f]),STEIN[lv-1]*1.05*float(GF.stelle_anteil(stelle_m(a),STEIN_BREIT)));F['stein'][f]=sv_;F['gefahr_stein'][f]=np.digitize(sv_,STEIN)
                 if we>0 and wf==0:      # reines Eis
                     if b not in (1,2,3,4,5,6,7,8,9):b=6 if st>=50 else 4
                     if b==4 and st>=55:b=6      # G6: so steil ist kein Firnhang mehr
@@ -1017,7 +1023,7 @@ class Massiv:
             for D,r,ket,lin,net,sek,tk,tl in alle:      # bekannte Stelle mit Steinschlag: gilt auch, wenn eine zweite Route mit einem ruhigen Abschnitt über dasselbe Feld geht
                 for f,j_ in zip(ket,sek):
                     a=r['abschnitte'][int(j_)]
-                    if a.get('gefahr')=='stein' and a.get('markant') and not a.get('stein_unbelegt') and a.get('gefahr_stufe',3)==3 and F['art'][f]!=0:F['gefahr_stein'][f]=max(int(F['gefahr_stein'][f]),3);F['stein'][f]=max(float(F['stein'][f]),STEIN[2]*1.05)
+                    if a.get('gefahr')=='stein' and a.get('markant') and not a.get('stein_unbelegt') and a.get('gefahr_stufe',3)==3 and F['art'][f]!=0:sv_=max(float(F['stein'][f]),STEIN[2]*1.05*float(GF.stelle_anteil(stelle_m(a),STEIN_BREIT)));F['stein'][f]=sv_;F['gefahr_stein'][f]=np.digitize(sv_,STEIN)
             # schwerste Stelle je Route, in Fels und in Eis
             aufw={};aufe={};E0=F['eis'].copy()
             for n_,(D,r,ket,lin,net,sek,tk,tl) in enumerate(alle):

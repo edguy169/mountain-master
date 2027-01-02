@@ -33,16 +33,18 @@ for m in M:
             d=(p[:,0]-float(z['lat']))**2+((p[:,1]-float(z['lon']))*np.cos(np.radians(float(z['lat']))))**2;p=p[np.argsort(d)[:9]]
         mm.setdefault(k,[]).append(p[:,2:].mean(0))
 sys.path.insert(0,R+'verfahren/spiel');import wetter as V;from datetime import date
-def gerechnet(k,h,jahre=4):
-    """mm je Monat, wie das Spiel sie ohne Faktor würfelt"""
+def gerechnet(k,h,jahre=150):
+    """mm je Monat, wie das Spiel sie ohne Faktor würfelt. Bis KARTEN-S 11 waren es nur 4 Jahre: Ein Monat hat oft nur zwei oder drei große Schneefälle, deshalb lag der Faktor je Monat bis zu 40 % daneben, im April im ganzen westlichen Zentralhimalaya"""
     z=V.Z[k];z.pop('schnee_mal',None);z.pop('hoehe_bezug',None);s=np.zeros(12)
     for d,_,x in V.verlauf(k,h,date(1963,1,1),365*jahre,7):s[d.month-1]+=x['regen_mm']+x['schnee_cm']
     return s/jahre
-neu={}
-for k,v in mm.items():
+def zone(k):
+    v=mm[k]
     bezug=min(BEZUG_HOECHSTENS,float(np.percentile(hoehen.get(k,[2000]),60)));bezug=int(round(bezug,-1));roh=np.mean(v,0);soll=roh*(GEMESSEN[k]/roh.sum() if k in GEMESSEN else hf(bezug));ist=gerechnet(k,bezug)
     mal=[round(float(np.clip(soll[m]/max(ist[m],1),.03,12)),3) for m in range(12)]
-    neu[k]=(mal,bezug,soll,ist)
+    return k,(mal,bezug,soll,ist)
+import multiprocessing as mp
+with mp.get_context('fork').Pool(2) as p:neu=dict(p.map(zone,list(mm),chunksize=4))
 print(len(neu),'von',len(Z),'Zonen neu')
 for k in ['KHUMBU_MAHALANGUR_HIMAL','ANNAPURNA_HIMAL','MANASLU_HIMAL','DHAULAGIRI_HIMAL','BALTORO_MUZTAGH','TRANS_ALAY_RANGE','BERNESE_ALPS','CHALTEN_MASSIF']:
     if k in neu:mal,h,soll,ist=neu[k];print(k,h,'alt',int(ist.sum()),'neu',int(soll.sum()),mal)

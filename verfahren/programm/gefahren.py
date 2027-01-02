@@ -10,7 +10,7 @@ C=25.;SEITE=280;NP=160
 # Breite der Bahnen (KARTEN-S 8, 01.01.2027, Begründung in verfahren/berichte/KARTEN_STELLEN.md, Abschnitt 8). Meter, die je Lawinenstufe zu jeder Seite neben den Teilchenwegen noch getroffen werden.
 # Die Teilchen selbst streuen schon, am meisten auf offenem Hang. Nachgemessen an 1.000 Hängen (ganze Breite, Mitte): in der Rinne rund 50, 110, 170 und 290 m, auf offenem Hang 225, 335, 435 und 600 m.
 # Echt: von Menschen ausgelöst 50 m, tödliche 80 m (Schweizer und Lütschg 2001), Manaslu 2012 300 bis 700 m. Stufe 3 liegt dazwischen, ANNAHME. Auf offenem Hang geht nach P101 der ganze Hang von 280 m ab. Steine fallen einzeln und bleiben schmal.
-BREITE=np.array([0,25,50,100],'f4');BREIT_M=100;GEFAHR_STAND=9;SERAC_ANZEIGE=(1/2000.,1/300.,1/60.)
+BREITE=np.array([0,25,50,100],'f4');BREIT_M=100;GEFAHR_STAND=11;SERAC_ANZEIGE=(1/2000.,1/300.,1/60.)
 EIS_VMIN=100.;EIS_JE_HA=10000.;EIS_GROESSEN=8;EIS_POTENZ=1.5;EIS_MU,EIS_MD=.30,700.
 def eis_groessen(ha,C):
     """Kleine und große Abbrüche (KARTEN-S 9). Die Häufigkeit aus P102 meint alle Abbrüche zusammen, hier bekommt jeder eine Größe. Rückgabe je Zone und Größe: Anteil (mit Korrektur für die Zellbreite), Steigung der Linie vom Abbruch zum Ende, Zellen je Seite, Rauminhalt und Breite.
@@ -18,6 +18,22 @@ def eis_groessen(ha,C):
     Breite: der größte so breit wie in KARTEN-S 8, sonst mit der dritten Wurzel (ANNAHME). Reichweite: tan = 1,111 minus 0,118 mal log10 Rauminhalt (Huggel und andere 2004 für Eislawinen, aus dem Gedächtnis, nicht nachgeschlagen, ANNAHME)"""
     ha=np.atleast_1d(np.asarray(ha,'f8'));vm=np.maximum(ha,3)*EIS_JE_HA;g=EIS_VMIN*(vm/EIS_VMIN)[:,None]**(np.arange(EIS_GROESSEN+1)/EIS_GROESSEN);e=EIS_POTENZ-1;u=g**-e;ant=(u[:,:-1]-u[:,1:])/(u[:,:1]-u[:,-1:]);V=np.sqrt(g[:,1:]*g[:,:-1])
     W=(2*breite_eis(ha)+25)[:,None]*np.cbrt(V/vm[:,None]);r=np.maximum(np.ceil((W/C-1)/2-1e-6),0).astype('i4');return (ant*W/((2*r+1)*C)).astype('f4'),(1.111-.118*np.log10(V)).astype('f4'),r,V,W
+STELLE_EIS_M=75.;STELLE_STEIN_M=25.      # so breit ist die Bahn an einer belegten Stelle (KARTEN-S 11): beim Eis der größte Abbruch bei 3 ha Gletscher dahinter (breite_eis), der nach P102 alle 2 Monate bricht, genau wie der Mindestwert 1,75 % je Tag. Bei Steinen die Breite, für die P103 gilt (STEIN_BREIT in bau.py)
+def stelle_anteil(laenge,breite):
+    """Mindestwert aus der Recherche (KARTEN-S 11): Er gilt für einen Abbruch oder eine Steinbahn an der ganzen Stelle, nicht für jedes Feld. Auf einer Stelle von laenge Metern trifft es davon jeden Punkt nur so oft, wie die Bahn breit ist"""
+    return np.minimum(1.,breite/np.maximum(np.asarray(laenge,'f8'),1.))
+WECHTE_M3=(40.,300.)      # Rauminhalt eines Abbruchs, mittel und groß: 10 und 25 m breit (abbruch_breite_m in daten/gefahren.json), dazu ein Querschnitt von 2 mal 2 und 3 mal 4 m, ANNAHME
+def wechte_reichweite(gross):
+    """Steigung der Linie vom Abbruch zum Ende wie beim Eis (eis_groessen): mittlere bleiben ab 43 Grad liegen, große ab 39 Grad"""
+    return float(1.111-.118*np.log10(WECHTE_M3[1 if gross else 0]))
+def wechtenfall(L,z,C,x,y,zp,nach,gross,kurz=True):
+    """Wie viele Stücke Grat von rund 100 m mit einer Wechte ihren Abbruch auf eine Zelle werfen. x, y Meter im Raster, zp Höhe am Grat, nach Kompass, wohin sie überhängt. kurz=False ohne die Reichweite (Stand vor KARTEN-S 11)"""
+    h,w=z.shape;cnt=np.zeros((1,h,w),np.uint16);na=np.radians(nach);i25,j25=np.zeros(len(x),int),np.zeros(len(x),int);fertig=np.zeros(len(x),bool)
+    for m_ in (30,45,60,75,90,105,120):      # weiter zur Leeseite, bis die Zelle wirklich 12 m unter der Wechte liegt
+        ia=np.clip(((y+m_*(-np.cos(na)))/C).astype(int),0,h-1);ja=np.clip(((x+m_*np.sin(na))/C).astype(int),0,w-1);nimm=~fertig&(z[ia,ja]<zp-12);i25[nimm]=ia[nimm];j25[nimm]=ja[nimm];fertig|=nimm
+    if not fertig.any():return cnt[0]
+    key=np.full(z.size,-1,np.int64);key[i25[fertig]*w+j25[fertig]]=(y[fertig]/100).astype(np.int64)*100000+(x[fertig]/100).astype(np.int64);zs,zc,_=zonen(key.reshape(h,w),1);ta=np.array([wechte_reichweite(gross)],'f4') if kurz else None
+    L.faelle(h,w,zeiger(z),C,len(zs)-1,zeiger(zs),zeiger(zc),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,16 if gross else 15,zeiger(ta),1,None,None);return cnt[0]
 def breite_eis(ha):
     """Meter zu jeder Seite beim größten Abbruch, nach der Gletscherfläche dahinter: 3 ha ganze Breite rund 75 m, 10 ha 100 m, 100 ha 185 m, ab 190 ha 225 m. ANNAHME: wächst wie eine Länge mit dem Rauminhalt, also mit der dritten Wurzel, und nie breiter als die größte Lawine"""
     return np.clip(25*np.cbrt(np.asarray(ha,'f8')/3),25,100).astype('f4')
@@ -146,16 +162,6 @@ def rechnen(nr):
     print('Wechten km Grat je Stufe',[round(float((out['wechte']==i).sum())*Z*Z/60/1e4,1) for i in (1,2,3)],'Hauptwind aus',round(float(wi[0])),'Grad',flush=True)
     # was unter mittleren und großen Wechten liegt: Abbruch fällt auf die Seite, zu der sie überhängt
     for st,name in ((2,'wechte_mittel'),(3,'wechte_gross')):
-        cnt=np.zeros((1,h,w),np.uint16);i10,j10=np.nonzero(out['wechte']==st)
-        if len(i10):
-            na=np.radians(nach[i10,j10]);i25=np.clip((((i10+.5)*Z+30*(-np.cos(na)))/C).astype(int),0,h-1);j25=np.clip((((j10+.5)*Z+30*np.sin(na))/C).astype(int),0,w-1)      # 30 m zur Leeseite: Norden ist Zeile 0, also -cos
-            fertig=np.zeros(len(i10),bool)      # wie am Cotopaxi: weiter zur Leeseite, bis die Zelle wirklich 12 m unter der Wechte liegt, sonst läuft der Abbruch an breiten Graten auf die falsche Flanke
-            for m_ in (30,45,60,75,90,105,120):
-                ia=np.clip((((i10+.5)*Z+m_*(-np.cos(na)))/C).astype(int),0,h-1);ja=np.clip((((j10+.5)*Z+m_*np.sin(na))/C).astype(int),0,w-1);nimm=~fertig&(z[ia,ja]<z10[i10,j10]-12);i25[nimm]=ia[nimm];j25[nimm]=ja[nimm];fertig|=nimm
-            i10,j10,i25,j25=i10[fertig],j10[fertig],i25[fertig],j25[fertig]
-            if not len(i10):O[name]=np.zeros((h,w),'u1');continue
-            gi,gj=(i10*Z/100).astype(np.int64),(j10*Z/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
-            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1,None,None)
-        O[name]=np.minimum(cnt[0],255).astype('u1')
+        i10,j10=np.nonzero(out['wechte']==st);O[name]=np.minimum(wechtenfall(L,z,C,(j10+.5)*Z,(i10+.5)*Z,z10[i10,j10],nach[i10,j10],st==3),255).astype('u1') if len(i10) else np.zeros((h,w),'u1')
     np.savez_compressed(A+'gefahr.npz',**O);print('gespeichert',sorted(O),flush=True)
 if __name__=='__main__':rechnen(sys.argv[1])

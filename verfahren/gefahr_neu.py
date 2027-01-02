@@ -6,13 +6,15 @@ Braucht keine Rohdaten und keinen Schlüssel: Höhen und Feldnummern stehen in d
 Felder, Nummern, Nachbarn, Hänge (law_hang), Routen, Lager und alle anderen Werte bleiben, wie sie sind. Geändert werden nur law_1 bis law_4, law_richtung, serac, gefahr_law und gefahr_serac.
 Lawinen: mit denselben Hängen einmal wie bisher und einmal breit, dazu kommt, was die Breite bringt. Karten mit gefahr_stand 8 haben das schon, ihre Lawinen bleiben unberührt.
 Eisschlag (KARTEN-S 9): ganz neu aus dem Gelände der Karte, mit einer Größe je Abbruch (gefahren.eis_groessen). Werte dürfen sinken, aber nicht unter die Stufe, die die Recherche nennt (eis_belegt.json).
-Was fertig ist, bleibt liegen (gefahr_stand 9)."""
+KARTEN-S 11: Mindestwerte aus der Recherche gelten für die ganze Stelle und nicht für jedes Feld (Eis und Steine, eis_belegt.json und stein_belegt.json), Wechten fallen so weit wie ihr Rauminhalt reicht, steile Felder in leichten Abschnitten sind auf Karten aus dem alten Programm so schwer wie auf allen anderen (fels_neu).
+Was fertig ist, bleibt liegen (gefahr_stand 11)."""
 import sys,os,json,math,glob,numpy as np
 from scipy import sparse
 H=os.path.dirname(os.path.abspath(__file__));P_=os.path.join(H,'programm');sys.path.insert(0,P_)
 import gefahren as GF,packung
 KP=os.environ.get('MM_FERTIG',os.path.join(H,'..','..','mountain-master-maps'))
 ALT={None:None,100:np.array([0,25,50,100],'f4')}      # so breit war die Karte bisher, nach lawine_breit_m
+GRAD_ALT=lambda K:not (K.get('landschaft') or K.get('felsen'))      # Karten aus dem alten Programm (verfahren/bau.py), das die Regel in fels_neu noch nicht kannte
 GEAENDERT=('law_1','law_2','law_3','law_4','law_richtung','serac','gefahr_law','gefahr_serac')
 def konfigs():
     o={}
@@ -72,41 +74,132 @@ def stempel(d):
     for k in ('lawine_breit_m','gefahr_stand'):a=re.sub(r',\s*"%s":\s*[^,}\s]+(?=\s*\})'%k,'',re.sub(r'"%s":\s*[^,}\s]+,\s*'%k,'',a))
     m=re.search(r'"raster":(\s*)',a);zw=re.search(r'\s*$',a[:m.start()]).group(0);a=a[:m.start()]+'"lawine_breit_m":%s%d,%s"gefahr_stand":%s%d,%s'%(m.group(1),GF.BREIT_M,zw,m.group(1),GF.GEFAHR_STAND,zw)+a[m.start():]
     json.loads(a);open(p,'w',encoding='utf8').write(a)
-_BEL=None
-def belegt(name,n):
-    """Stufe 1 bis 3 je Feld, wo die Recherche Eisschlag nennt (eis_belegt.json, aus der Karte vor KARTEN-S 8 und den Recherchen). Dort gilt wie in bau.py mindestens der Wert der Stufe"""
-    global _BEL
-    if _BEL is None:_BEL=json.load(open(os.path.join(H,'eis_belegt.json'),encoding='utf8'))
-    lv=np.zeros(n,'u1')
-    for s,f in _BEL.get(name,{}).items():lv[f]=int(s)
-    return lv
+_BEL={}
+def belegt(name,n,was='eis'):
+    """Mindestwert je Feld, wo die Recherche Eisschlag oder Steinschlag nennt (eis_belegt.json, stein_belegt.json). Je Stelle steht dort Stufe, Länge in Metern und die Felder.
+    Der Wert der Stufe gilt für einen Abbruch oder eine Bahn an der ganzen Stelle (KARTEN-S 11), ein einzelner Punkt bekommt davon so viel, wie die Bahn breit ist"""
+    if was not in _BEL:_BEL[was]=json.load(open(os.path.join(H,was+'_belegt.json'),encoding='utf8'))
+    w=np.array(GF.SERAC_ANZEIGE if was=='eis' else STEIN_STUFE)*1.05;b=GF.STELLE_EIS_M if was=='eis' else GF.STELLE_STEIN_M;o=np.zeros(n)
+    for s,la,f in _BEL[was].get(name,[]):o[f]=w[s-1]*GF.stelle_anteil(la,b)
+    return o
+STEIN_STUFE=(.01,.04,.12);STEIN_FEST=(.005,.025,.12,.5)      # wie in programm/bau.py
+def fenster(d,kopf,K,x0,x1,y0,y1):
+    """Höhen und Feldnummern in voller Auflösung für ein Rechteck (Meter), None wo keine Karte ist"""
+    res=kopf['raster']['res'];q=packung.KACHEL;S=len(kopf['pyramide']['stufen'])-1;i0,i1,j0,j1=int(y0/res),int(y1/res),int(x0/res),int(x1/res);z=np.full((i1-i0,j1-j0),np.nan,'f4');fe=np.full(z.shape,-1,np.int64)
+    for Y in range(i0//q,(i1-1)//q+1):
+        for X in range(j0//q,(j1-1)//q+1):
+            s,x,y=S,X,Y
+            while s>=0 and not os.path.exists(os.path.join(d,'gelaende','%d_%d_%d.mmk'%(s,x,y))):s-=1;x//=2;y//=2
+            if s<0:continue
+            a,b=K(s,x,y);f=2**(S-s);i=(Y*q-y*q*f+np.arange(q))/f;j=(X*q-x*q*f+np.arange(q))/f;i_,j_=i.astype(int),j.astype(int);u,v=(i-i_)[:,None],(j-j_)[None];i2,j2=np.minimum(i_+1,a.shape[0]-1),np.minimum(j_+1,a.shape[1]-1)
+            zz=(a[np.ix_(i_,j_)]*(1-v)+a[np.ix_(i_,j2)]*v)*(1-u)+(a[np.ix_(i2,j_)]*(1-v)+a[np.ix_(i2,j2)]*v)*u;bb=b[np.ix_(np.round(i).astype(int),np.round(j).astype(int))];A0,A1,B0,B1=max(Y*q,i0),min(Y*q+q,i1),max(X*q,j0),min(X*q+q,j1)
+            z[A0-i0:A1-i0,B0-j0:B1-j0]=zz[A0-Y*q:A1-Y*q,B0-X*q:B1-X*q];fe[A0-i0:A1-i0,B0-j0:B1-j0]=bb[A0-Y*q:A1-Y*q,B0-X*q:B1-X*q]
+    return z,fe,res
+def stein_neu(d,kopf,F,L):
+    """Steinschlag an belegten Stellen (KARTEN-S 11): was das Gelände ergibt, wie steinlast in programm/bau.py gerechnet, mindestens der Wert der Stelle. Alle anderen Felder bleiben, wie sie sind"""
+    import ctypes
+    from scipy import ndimage as ndi
+    n=len(F['x']);mind=belegt(kopf['ordner'],n,'stein');f=np.flatnonzero(mind>0);neu=F['stein'].copy();st=F['gefahr_stein'].copy()
+    if not len(f):return {}
+    P=ctypes.c_void_p;L.steinschlag.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,P,P,ctypes.c_int,ctypes.c_uint32];K=packung.Kacheln(d,kopf);r=kopf['raster'];X1,Y1=r['nx']*r['res'],r['ny']*r['res'];G=500.;RAND=1200.
+    g=np.zeros((int(Y1/G)+1,int(X1/G)+1),bool);g[(F['y'][f]/G).astype(int),(F['x'][f]/G).astype(int)]=1;lab,_=ndi.label(g,np.ones((3,3)));lf=lab[(F['y'][f]/G).astype(int),(F['x'][f]/G).astype(int)];R_=np.zeros(n)
+    for c in np.unique(lf):
+        q=f[lf==c];x0,x1=max(0,F['x'][q].min()-RAND),min(X1,F['x'][q].max()+RAND);y0,y1=max(0,F['y'][q].min()-RAND),min(Y1,F['y'][q].max()+RAND);z,fe,res=fenster(d,kopf,K,x0,x1,y0,y1)
+        if np.isnan(z).all():continue
+        z=np.ascontiguousarray(np.where(np.isnan(z),np.nanmin(z),z).astype('f4'));ok=(fe>=0)&(fe<n);fi=np.where(ok,fe,0);gy,gx=np.gradient(z,res);s=np.degrees(np.arctan(np.hypot(gx,gy)))
+        gew=(np.where(ok&(F['boden'][fi]==0)&(s>45),np.clip((s-40)/20,.25,1.5),0)*np.array(STEIN_FEST)[np.minimum(F['fest'][fi],3)]*res*25/5000.).astype('f4');R=np.zeros(z.shape,'f4');L.steinschlag(z.shape[0],z.shape[1],GF.zeiger(z),res,GF.zeiger(gew),GF.zeiger(R),6,7)
+        an=np.bincount(fi[ok],minlength=n);su=np.bincount(fi[ok],R[ok].astype('f8'),n);i=np.clip(((F['y'][q]-int(y0/res)*res)/res).astype(int),2,z.shape[0]-3);j=np.clip(((F['x'][q]-int(x0/res)*res)/res).astype(int),2,z.shape[1]-3)
+        R_[q]=np.where(an[q]>0,su[q]/np.maximum(an[q],1),[R[a-2:a+3,b-2:b+3].mean() for a,b in zip(i,j)])      # Wandfelder liegen nicht im Raster, für sie gilt die Umgebung ihrer Mitte
+    v=np.minimum(np.maximum(R_[f],mind[f]),F['stein'][f]);neu[f]=v;st[f]=np.digitize(v,STEIN_STUFE);return dict(stein=neu.astype('<f4'),gefahr_stein=st.astype('u1'))
+def wechten10(d,kopf,F,K):
+    """Wo Wechten hängen, auf rund 10 m wie beim Bau der Karte (gefahren.py, werkzeug/wind.py mit dem gemessenen Wind): Stufe, Richtung, Höhe und Gitterweite. An den Gratfeldern selbst ändert das nichts"""
+    sys.path.insert(0,os.path.join(H,'..','werkzeug'));import wind
+    from pyproj import Transformer
+    kk=packung.Kacheln(d,kopf);r=kopf['raster'];res=r['res'];k=max(1,int(round(10/res)));Z=float(k*res);h,w=r['ny']//k,r['nx']//k;z=np.full((h,w),np.nan,'f4');e=np.zeros((h,w),bool);B=packung.KACHEL*4;B-=B%k;n=len(F['x'])
+    for y in range(0,h*k,B):
+        for x in range(0,w*k,B):
+            a,b,_=fenster(d,kopf,kk,x*res+res/2,(min(x+B,w*k)+.5)*res,y*res+res/2,(min(y+B,h*k)+.5)*res);hh,ww=a.shape[0]//k,a.shape[1]//k;b=b[k//2::k,k//2::k]
+            z[y//k:y//k+hh,x//k:x//k+ww]=a.reshape(hh,k,ww,k).mean((1,3));e[y//k:y//k+hh,x//k:x//k+ww]=(b>=0)&(b<n)&(F['gletscher'][np.clip(b,0,n-1)]>0)
+    z[np.isnan(z)]=np.nanmin(z);sg=K.get('schneegrenze',kopf.get('schneegrenze') or 2900);ho=z[::5,::5];hw=float(np.percentile(ho[ho>sg],50)) if (ho>sg).any() else float(np.percentile(ho,95))
+    lo,la=Transformer.from_crs(kopf['epsg'],4326,always_xy=True).transform(kopf['ursprung'][0]+kopf['groesse'][0]/2,kopf['ursprung'][1]-kopf['groesse'][1]/2);st=np.zeros(z.shape,'u1');na=np.zeros(z.shape,'f4');ST,RD=1000,50
+    for r0 in range(0,h,ST):
+        r1=min(r0+ST,h);a0,a1=max(r0-RD,0),min(r1+RD,h);zt=z[a0:a1];gy,gx=np.gradient(zt,Z);s=np.degrees(np.arctan(np.hypot(gx,gy)));q=wind.wechten(zt,e[a0:a1]|((zt>sg)&(s<55)),Z,la,lo,hoehe=hw);st[r0:r1]=q['stufe'][r0-a0:r1-a0];na[r0:r1]=q['nach'][r0-a0:r1-a0]
+    return st,na,z,Z
+def fels_neu(d,F):
+    """Ein steiles Feld in einem leichten Abschnitt ist mindestens so schwer wie seine Steilheit (ab 60 Grad 3, ab 66 Grad 4, ab 75 Grad 5), höchstens so schwer wie die leichteste Route, die darüber führt.
+    Dieselbe Regel wie in programm/bau.py (bod). Karten aus dem alten Programm kannten sie nicht, dort bekam jedes Feld nur den Wert des Abschnitts, am Hörnligrat also fast überall 2 (KARTEN-S 11)"""
+    sys.path.insert(0,P_)
+    R=json.load(open(os.path.join(d,'routen.json'),encoding='utf8'));R=R if isinstance(R,list) else R['routen'];wf,we={},{}
+    for r in R:
+        for f in r.get('felder') or []:
+            a,b=int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0);wf[f]=min(wf.get(f,99),a);we[f]=min(we.get(f,99),b)
+    N={k:F[k].copy() for k in ('fels','eis','griffe','haken','baustein','anteil_eis','boden')};g_=0
+    GR=lambda st:np.select([st<=35,st<=45,st<=60,st<68,st<=75,st<83,st<=89.5],[1,2,3,4,5,6,7],8)
+    for f in wf:
+        if F['art'][f]!=2:continue
+        st=int(F['steil'][f]);bod=3 if 60<=st<66 else 4 if 66<=st<75 else 5 if st>=75 else 0;af,ae=int(F['fels'][f]),int(F['eis'][f]);w0,e0=wf[f],we[f]
+        if max(af,ae)>=bod or max(w0,e0)<=max(af,ae):continue
+        firn=F['boden'][f] in (4,5)
+        if (firn and e0>ae) or w0<=af:na,ne=af,min(bod,e0)
+        else:na,ne=min(bod,w0),ae
+        if max(na,ne)<=max(af,ae):continue
+        g_+=1;b=int(N['baustein'][f]);N['fels'][f]=na;N['eis'][f]=ne
+        if na==0:
+            if b not in range(1,10):b=6 if st>=50 else 4
+            if b==4 and st>=55:b=6
+            if b<=6 and not firn:N['boden'][f]=4
+            N['griffe'][f]=0;N['haken'][f]=0;N['anteil_eis'][f]=100
+        else:
+            if ne>0:
+                if not firn and not F['gletscher'][f] and b not in (7,8,9,19):b=19
+                N['anteil_eis'][f]=50
+            else:
+                N['anteil_eis'][f]=0
+                if b in (0,1,2,3,4,5,6,7,8,9,19):b=10
+                if firn:N['boden'][f]=0
+            if b==10 and (na>=4 or st>75):b=16
+            N['griffe'][f]=1+min(range(5),key=lambda q:abs(int(np.clip(GR(st)+(-2,-1,0,1,2)[q],1,8))-na)+.01*abs(q+1-3))
+        N['baustein'][f]=b
+    return N if g_ else {},g_
 def rechne(d,K=None,probe=False,schreiben=True,nochmal=False):
     K=K or {};kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));fj=json.load(open(os.path.join(d,'felder.json'),encoding='utf8'));roh=bytearray(packung.felder_roh(d));n=fj['n'];stand=kopf.get('gefahr_stand')
     fest=bytes(roh);F={c['name']:np.frombuffer(fest,'<'+c['typ'],n,c['von']) for c in fj['spalten']}
     if stand==GF.GEFAHR_STAND and nochmal:stand=8      # nur das Eis, die Lawinen stehen schon
     if stand==GF.GEFAHR_STAND:print(kopf['ordner'],'ist schon gerechnet');return None
-    if not ((F['law_hang']>0).any() or F['gletscher'].any() or K.get('eisbrueche')):print(kopf['ordner'],'ohne Lawinen und Eis');return None
-    BA=ALT[kopf.get('lawine_breit_m')];lawinen_neu=stand!=8      # KARTEN-S 9 ändert nur den Eisschlag, die Lawinen von KARTEN-S 8 bleiben
-    z,M,C=zellen(d,kopf);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));L=GF.kern();summe=np.asarray(M.sum(1)).ravel();ng=summe>0
+    kalt=bool((F['law_hang']>0).any() or F['gletscher'].any() or K.get('eisbrueche'));eis_neu=kalt and stand!=9 or kopf['ordner'] in _eisnamen() or nochmal;we_=F['wechte_mittel'].any() or F['wechte_gross'].any()
+    BA=ALT[kopf.get('lawine_breit_m')];lawinen_neu=kalt and stand not in (8,9)      # KARTEN-S 9 und 11 ändern nichts an den Lawinen
+    L=GF.kern();neu=stein_neu(d,kopf,F,L);fn,gr_=fels_neu(d,F) if GRAD_ALT(K) else ({},0);neu.update(fn);info={};S=None
+    if not (eis_neu or we_ or lawinen_neu):return fertig(d,kopf,fj,roh,F,neu,info,gr_,schreiben and not probe,kalt)
+    z,M,C=zellen(d,kopf);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));summe=np.asarray(M.sum(1)).ravel();ng=summe>0
     # Felder ohne Punkte in den Kacheln sind Wandfelder: für sie gilt die Zelle, in der ihre Mitte liegt
     zi=np.clip((F['y']/C).astype(int),0,h-1)*w+np.clip((F['x']/C).astype(int),0,w-1)
     def mit(a):a=np.asarray(a,'f8').ravel();r=np.zeros(n);r[ng]=(M@a)[ng]/summe[ng];r[~ng]=a[zi[~ng]];return r
-    neu={};zs,zc,zbit=haenge(F,M,s) if lawinen_neu else (np.zeros(1),None,None)
+    zs,zc,zbit=haenge(F,M,s) if lawinen_neu else (np.zeros(1),None,None)
     if len(zs)>1:
         NA,RA=lawinen(L,z,C,zs,zc,zbit,BA);NN,RN=lawinen(L,z,C,zs,zc,zbit,GF.BREITE)
         for q in range(4):neu['law_%d'%(q+1)]=np.clip(F['law_%d'%(q+1)]+np.maximum(np.round(mit(NN[q])-mit(NA[q])),0),0,65535).astype('<u2')
         neu['law_richtung']=richtung(L,z,C,zs,zc,zbit,RN,F['law_richtung'],neu['law_4'],mit);fk=float(K.get('lawine_faktor',1));st=F['steil'].astype('f4');f=lambda G:bau_stufe(F['law_hang']>0,[np.asarray(G['law_%d'%q],'f8')*fk for q in range(1,5)],st,fk)
         neu['gefahr_law']=np.maximum(F['gefahr_law'],f(neu))      # belegte Stellen aus der Recherche stehen höher, als die Rechnung sagt, und bleiben
-    eis=(np.asarray(M.T@F['gletscher'].astype('f4')).ravel()/np.maximum(np.asarray(M.sum(0)).ravel(),1)>.5).reshape(h,w)
-    S,info=GF.eisschlag(L,dict(K,epsg=kopf['epsg']),dict(ziel=[0,0,kopf['ursprung'][0],0,0,kopf['ursprung'][1]]),z,s,eis,C) if (eis.any() or K.get('eisbrueche')) else (np.zeros((h,w),'f4'),{})
-    G3=np.array(GF.SERAC_ANZEIGE);lv=belegt(kopf['ordner'],n);sv=np.maximum(mit(S),np.r_[0,G3*1.05][lv]).astype('<f4');sv[sv<1e-7]=0;neu['serac']=sv;neu['gefahr_serac']=np.select([sv>G3[2],sv>G3[1],sv>G3[0]],[3,2,1],0).astype('u1')
+    if eis_neu:
+        eis=(np.asarray(M.T@F['gletscher'].astype('f4')).ravel()/np.maximum(np.asarray(M.sum(0)).ravel(),1)>.5).reshape(h,w)
+        S,info=GF.eisschlag(L,dict(K,epsg=kopf['epsg']),dict(ziel=[0,0,kopf['ursprung'][0],0,0,kopf['ursprung'][1]]),z,s,eis,C) if (eis.any() or K.get('eisbrueche')) else (np.zeros((h,w),'f4'),{})
+        G3=np.array(GF.SERAC_ANZEIGE);sv=np.maximum(mit(S),belegt(kopf['ordner'],n)).astype('<f4');sv[sv<1e-7]=0;neu['serac']=sv;neu['gefahr_serac']=np.select([sv>G3[2],sv>G3[1],sv>G3[0]],[3,2,1],0).astype('u1')
+    if we_:
+        st_,nach,z10,Z=wechten10(d,kopf,F,K)
+        for s_,name in ((2,'wechte_mittel'),(3,'wechte_gross')):
+            i_,j_=np.nonzero(st_==s_);N_=mit(GF.wechtenfall(L,z,C,(j_+.5)*Z,(i_+.5)*Z,z10[i_,j_],nach[i_,j_],s_==3)) if len(i_) else np.zeros(n);neu[name]=np.minimum(np.round(N_),255).astype('u1');info[name]=(int((F[name]>0).sum()),int((neu[name]>0).sum()))
+    o=fertig(d,kopf,fj,roh,F,neu,info,gr_,schreiben and not probe,kalt);return dict(o,z=z,C=C,M=M,zi=zi,S=S)
+def _eisnamen():belegt('',1);return _BEL['eis']
+def fertig(d,kopf,fj,roh,F,neu,info,gr_,schreiben,kalt):
+    n=fj['n'];G3=GF.SERAC_ANZEIGE
     for k,a in neu.items():
-        c=next(c for c in fj['spalten'] if c['name']==k);b=a.astype('<'+c['typ']).tobytes();roh[c['von']:c['von']+len(b)]=b
-    fertig=bytes(roh);N_={c['name']:np.frombuffer(fertig,'<'+c['typ'],n,c['von']) for c in fj['spalten']};an=lambda G:round(float(F['flaeche'][G['serac']>G3[0]].sum())/1e6,1)
-    print('%s: %s, Eis öfter als einmal in 2.000 Tagen km² %s>%s, belegt %d Felder'%(kopf['ordner'],info.get('text','kein Eis'),an(F),an(N_),(lv>0).sum()),flush=True)
-    if schreiben and not probe:
-        t=os.path.join(d,'felder.mmf');open(t+'.neu','wb').write(packung.felder_packen(bytes(roh),fj['spalten'],n));os.replace(t+'.neu',t);stempel(d)
-    return dict(vor=F,nach=N_,z=z,C=C,M=M,zi=zi,S=S,info=info)
+        c=next(c for c in fj['spalten'] if c['name']==k);b=np.asarray(a).astype('<'+c['typ']).tobytes();assert len(b)==n*np.dtype(c['typ']).itemsize;roh[c['von']:c['von']+len(b)]=b
+    neu_=bytes(roh);N_={c['name']:np.frombuffer(neu_,'<'+c['typ'],n,c['von']) for c in fj['spalten']};an=lambda G:round(float(F['flaeche'][G['serac']>G3[0]].sum())/1e6,1);we=' '.join('%s %d>%d'%(k[7:],*info[k][:2]) for k in ('wechte_mittel','wechte_gross') if k in info)
+    print('%s: %s, Eis km² %s>%s, Wechten %s, Steine %d Felder, schwerer %d'%(kopf['ordner'],info.get('text','Eis bleibt'),an(F),an(N_),we or 'keine',(N_['stein']!=F['stein']).sum(),gr_),flush=True)
+    if schreiben:
+        if neu:t=os.path.join(d,'felder.mmf');open(t+'.neu','wb').write(packung.felder_packen(neu_,fj['spalten'],n));os.replace(t+'.neu',t)
+        if kalt:stempel(d)
+    return dict(vor=F,nach=N_,info=info)
 def nur_richtung(d):
     """Trägt auf einer schon gerechneten Karte nur die fehlenden Richtungen nach"""
     kopf=json.load(open(os.path.join(d,'massiv.json'),encoding='utf8'));fj=json.load(open(os.path.join(d,'felder.json'),encoding='utf8'));roh=bytearray(packung.felder_roh(d));n=fj['n'];fest=bytes(roh);F={c['name']:np.frombuffer(fest,'<'+c['typ'],n,c['von']) for c in fj['spalten']}
