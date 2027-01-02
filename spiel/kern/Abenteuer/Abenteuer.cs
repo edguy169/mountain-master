@@ -21,6 +21,8 @@ public sealed partial class Abenteuer
     public bool Fertig => Frage is null && !Gruppen.Any(g => g.Aktiv);
     /// <summary>Was passiert ist, das Älteste zuerst. Wer es erzählt hat, leert die Liste.</summary>
     public List<Abenteuerereignis> Ereignisse { get; } = new();
+    /// <summary>Wer wen zurückgelassen hat, das zählt auch danach noch (F31).</summary>
+    public List<(int Wer, int Wen)> Zurueckgelassen { get; } = new();
     /// <summary>Was die Körper gemeldet haben, nur vom letzten Tag.</summary>
     public List<Koerpermeldung> Meldungen { get; } = new();
     /// <summary>Die letzten zwei Wochen.</summary>
@@ -40,6 +42,8 @@ public sealed partial class Abenteuer
     public Action<Rettungseinsatz>? Bezahlt { get; set; }
     /// <summary>Nach jedem Tag, etwa um zu speichern.</summary>
     public Action? TagVorbei { get; set; }
+    /// <summary>Was ein Tag dieser Gruppe gebracht hat, für das Lernen in der Karriere (F31).</summary>
+    public Action<Abenteuergruppe>? TagGelebt { get; set; }
     /// <summary>Was der Spieler ein für alle Mal zum Wasser im Weg gesagt hat.</summary>
     public Wasserwahl Wasserwahl { get; set; }
     /// <summary>Ziehen sie auf Schnee und Eis einen Schlitten, oder tragen sie alles?</summary>

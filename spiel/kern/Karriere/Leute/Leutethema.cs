@@ -97,9 +97,9 @@ public sealed partial class Leutethema : Thema, ILeute
 
     // ---- Tod --------------------------------------------------------------------------------------------------------------------------------
 
-    public void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine)
+    public void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine, DateOnly? am = null)
     {
-        if (!K.Bestand.IstGestorben(wer)) return;
+        if (!K.Bestand.IstGestorben(wer, am)) return;
         Melde(new Gestorben(wer, art, ziel, ursache));
         if (K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Anhaltegrund.UnfallBeiFreunden, wer);
     }

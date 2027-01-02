@@ -12,7 +12,7 @@ public sealed partial class Fernblick
     private sealed class Hoehenlage
     {
         public Wetterlage W; public double Eislage; public bool Bruechig; public double[] Schnee = null!; public readonly bool[] Weich = new bool[9], Bald = new bool[9]; public readonly Lawinenstufe[] Stufe = new Lawinenstufe[9]; public readonly double[] Sonne = new double[9];
-        public double Grenze, Blitz;
+        public double Grenze, Blitz; public bool AltFest;
     }
     private readonly Dictionary<(int Stufe, int Stunde, int Wind), Hoehenlage> _hoehen = new();
     private readonly short[] _stufe; private readonly byte[] _richtung; private readonly bool[] _steil, _firn, _eis; private readonly byte[] _grund; private readonly (short Stufe, byte Richtung)[] _hang; private readonly bool[] _fuerSchnee;
@@ -35,7 +35,7 @@ public sealed partial class Fernblick
     {
         var k = (stufe, tagNr * 24 + stunde, WindArt(feld)); if (_hoehen.TryGetValue(k, out var h)) return h; if (_hoehen.Count > 4000) _hoehen.Clear();
         // Das Licht zählt hier nicht, es hängt an der Minute
-        h = new Hoehenlage { W = _v.Um(feld, tag, stunde) with { Dunkel = false }, Schnee = _welt.Schnee.Werte(stufe, tagNr, stunde), Grenze = _v.Schneegrenze(tag.Month), Bruechig = _welt.Schnee.FelsBruechiger(feld, tag) };
+        h = new Hoehenlage { W = _v.Um(feld, tag, stunde) with { Dunkel = false }, Schnee = _welt.Schnee.Werte(stufe, tagNr, stunde), Grenze = _v.Schneegrenze(tag.Month), AltFest = _welt.Schnee.AltFest(stufe, tag), Bruechig = _welt.Schnee.FelsBruechiger(feld, tag) };
         var e = _r.Eisanteil; double summe = 0; bool trocken = true; for (int s = tagNr * 3 - 1; s >= (tagNr - e.Tage) * 3; s--) { var w = _v.Schritt(stufe, s); summe += w.Grad; if (s >= (tagNr - e.TrockenTage) * 3 && (w.RegenMm > 0 || w.SchneeCm > 0)) trocken = false; } h.Eislage = e.Lage(summe / (e.Tage * 3), trocken);
         var (td, th) = Verhaeltnisse.Zeit(tag, stunde + _r.Punkte.BruchharschStunden); int tn = Wetter.TagNr(td);
         for (int d = 0; d < 9; d++) { h.Weich[d] = _welt.Schnee.Weich(stufe, d, tagNr, stunde); h.Bald[d] = !h.Weich[d] && _welt.Schnee.Weich(stufe, d, tn, th); h.Sonne[d] = _welt.Schnee.SonneMal(stufe, d, tagNr, stunde); h.Stufe[d] = _welt.Schnee.LawinenstufeBei(h.Schnee[3 * d + 2]); }
@@ -61,7 +61,7 @@ public sealed partial class Fernblick
         ring.Stunde = h; ring.Abgaenge = ab; m.LageStelle = (m.LageStelle + 1) % m.Lagen.Length; return r;
     }
 
-    private bool Schnee(int f, double neuschnee, Hoehenlage o) => neuschnee >= _gr.SchneeAb || _g.Z[f] >= o.Grenze;
+    private bool Schnee(int f, double neuschnee, Hoehenlage o) => neuschnee >= _gr.SchneeAb || _g.Z[f] >= o.Grenze && !o.AltFest;
 
     /// <summary>Wie <see cref="Gefahrenlage.Echt"/>, wenn niemand sonst über ihnen klettert.</summary>
     private Gefahrenwerte Echt(int f, DateOnly tag, int tagNr, int stunde)

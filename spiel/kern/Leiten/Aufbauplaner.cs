@@ -10,7 +10,11 @@ namespace MountainMaster.Kern.Leiten;
 /// <param name="Kraft">Mittlere Kraft derer, die tragen.</param>
 /// <param name="Pech">Chance, dass an einem Tag etwas schiefgeht, hängt an der Führung.</param>
 /// <param name="Gut">Anteil der Tage mit gutem Wetter unten und ganz oben.</param>
-public sealed record Aufbaulage(double[] Hoehe, double[] Stunden, double[] BedarfKg, int Gross, int Team, int Jahr, double Kraft = 5, double Pech = .1, double GutUnten = .75, double GutOben = .45);
+public sealed record Aufbaulage(double[] Hoehe, double[] Stunden, double[] BedarfKg, int Gross, int Team, int Jahr, double Kraft = 5, double Pech = .1, double GutUnten = .75, double GutOben = .45)
+{
+    /// <summary>Seile und Spur sind schon da, jede Etappe ist nach einem Tag fertig (P166, FIX-16).</summary>
+    public bool Hergerichtet { get; init; }
+}
 
 /// <param name="GrossVoll">Tag, an dem das große Lager steht und alles darin liegt, was hinauf soll. Null, wenn es dazu nicht kommt.</param>
 /// <param name="AllesVoll">Tag, an dem alle Lager voll sind.</param>
@@ -54,7 +58,7 @@ public sealed class Aufbauplaner
     /// <summary>Wo geklettert wird, kommen Seile hinein, und das dauert. Über Gletscher und leichten Firn wird nur gespurt und markiert (EICHEN-C, ANNAHME: Seit EICHEN-B galt überall der kleine Wert, davor überall der große).</summary>
     public double Wegtage(Etappenblick b) => NurSpuren(b) ? 1 : Math.Max(1, b.Stunden * (b.Schwerste >= 3 ? _wegSeil : _wegTage));
     /// <summary>Über Gletscher und leichten Firn ohne Kletterstellen ist der Weg am selben Tag gespurt und markiert (EICHEN-C, ANNAHME).</summary>
-    public static bool NurSpuren(Etappenblick b) => b.Hin is not null && b.Schwerste < 3;
+    public static bool NurSpuren(Etappenblick b) => b.Hergerichtet || b.Hin is not null && b.Schwerste < 3;
     /// <summary>So viel kommt mit einem Gang oben an.</summary>
     public double Traegt(double kraft, double hoehe) { double m = _mal[^1]; for (int i = 0; i < _bisM.Length; i++) if (hoehe < _bisM[i]) { m = _mal[i]; break; } return (_grundKg + _jeKraft * kraft) * m * _pechKg; }
 
@@ -62,7 +66,7 @@ public sealed class Aufbauplaner
     public Aufbauergebnis Lauf(Aufbaulage x, Zufall r)
     {
         int team = x.Team, k = x.Stunden.Length, a = x.Gross + 1, tag = 0; var (rw, rs) = Gemeinsam(x.Jahr, team); double[] h = x.Hoehe; var need = new double[k + 1]; for (int i = 0; i < k; i++) need[i + 1] = x.BedarfKg[i];
-        var lag = new double[k + 1]; lag[0] = 1e9; var off = new double[k]; var br = x.Stunden.Select(Wegtage).ToArray(); var arb = new int[team]; var mued = new int[team]; for (int i = 0; i < team; i++) mued[i] = (int)r.RandRange(0, 2);
+        var lag = new double[k + 1]; lag[0] = 1e9; var off = new double[k]; var br = x.Stunden.Select(s => x.Hergerichtet ? 1 : Wegtage(s)).ToArray(); var arb = new int[team]; var mued = new int[team]; for (int i = 0; i < team; i++) mued[i] = (int)r.RandRange(0, 2);
         double an = Math.Max(_abMindestens, Math.Min(h[0], _abHoechstens)), jeTag = 1 - Math.Pow(1 - _luecke, 1.0 / 7); int? voll = null; bool ruhte = false;
         var frei = new List<int>(); var offen = new List<int>(); var rest = new double[k]; var c = new double[k];
         static double Summe(double[] l, int ab) { double s = 0; for (int i = ab; i < l.Length; i++) s += l[i]; return s; }

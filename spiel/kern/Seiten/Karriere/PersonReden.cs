@@ -17,7 +17,7 @@ public sealed partial class PersonSeite
     {
         var o = new JsonObject { ["pfeile"] = true, ["id"] = id, ["name"] = T(P + "zeile_" + id), ["wert"] = wert, ["frei"] = liste is null || liste.Count > 1 }; if (liste is { Count: > 2 }) { o["liste"] = Texte(liste); o["stelle"] = stelle; } return o;
     }
-    private JsonObject Knopf(string id, string? grund, string hilfe = "", bool fragt = false, params (string, object)[] werte) => new() { ["pfeile"] = false, ["id"] = id, ["name"] = T(P + "tu_" + id, werte), ["hilfe"] = grund ?? hilfe, ["geht"] = grund is null, ["fragt"] = fragt && _sicher == id };
+    private JsonObject Knopf(string id, string? grund, string hilfe = "", bool fragt = false, params (string, object)[] werte) => new() { ["pfeile"] = false, ["id"] = id, ["name"] = T(P + "tu_" + id, werte), ["hilfe"] = grund ?? hilfe, ["geht"] = grund is null, ["fragt"] = fragt && _sicher == id, ["frage"] = fragt && _sicher == id && id == "frage_trennen" ? T(P + "trennen_folge") : "" };
     private static JsonObject Gruppe(string titel, string[] saetze, IEnumerable<JsonObject> dinge) => new() { ["titel"] = titel, ["saetze"] = Texte(saetze), ["dinge"] = Liste(dinge) };
     private string? Grund(TextRef? t) => t is null ? null : Satz(t);
 

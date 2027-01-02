@@ -79,6 +79,8 @@ public sealed partial class Beziehungsthema
         Frage("offen", (f, w) => { Z.Offen = (Offen)w; });
         Frage("wiedersehen", (f, w) => { if (w == 0 && Lebt(f.Von)) Beginne(f.Von); });
         Frage("will_treffen", (f, w) => { if (w == 0 && Lebt(f.Von)) Beginne(f.Von); });
+        Frage("verabredung", Ausgemacht);
+        Faellig("beziehungen/treffen", v => { if (!K.SpielerLebt || Z.Schwarm != v.Wer || !Lebt(v.Wer)) return; if (K.SpielerAmBerg is null && K.Lage == Lebenslage.Zuhause) Verabredet(v.Angabe); else Schreibe(v.Wer, TextRef.Von("karriere_beziehungen.treffen_ausgefallen", ("wer", Name(v.Wer)))); });
         Frage("was_machst_du", (f, w) => Erzaehle((Gesagt)w));
         Frage("paar", (f, w) => { if (w == 0) WirdPaar(f.Von); else Schluss(); });
         Frage("gefahr", (f, w) => SagtZurTour((int)f.Zahl, (Gesagt)w));
@@ -145,8 +147,31 @@ public sealed partial class Beziehungsthema
         Stelle("wiedersehen", TextRef.Von("karriere_beziehungen.frage_wiedersehen", ("wer", Name(wer)), ("alter", K.Bestand.Alter(wer))), new[] { "wiedersehen", "nicht_wiedersehen" }, 0, 1, 14, wer);
     }
 
-    private void Beginne(int wer) { if (!Ich.Allein) return; (Z.Schwarm, Z.Treffen, Z.Zuletzt, Z.Angespart, Z.NachDemBeruf) = (wer, 0, Tag, 0, false); if (!Kennt(K.Spieler, wer)) LerntKennen(K.Spieler, wer, Kennenlernort.UeberFreunde); }
-    private void Schluss() { (Z.Schwarm, Z.Treffen, Z.Angespart, Z.NachDemBeruf) = (0, 0, 0, false); }
+    private void Beginne(int wer) { if (!Ich.Allein) return; (Z.Schwarm, Z.Treffen, Z.Zuletzt, Z.Angespart, Z.NachDemBeruf) = (wer, 0, Tag, 0, false); if (!Kennt(K.Spieler, wer)) LerntKennen(K.Spieler, wer, Kennenlernort.UeberFreunde); if (K.Seiten.FragtSpieler) FragtWasUnternehmen(wer); }
+
+    /// <summary>Nach dem Ja wird gleich etwas ausgemacht, sonst passiert nichts und es schläft ein (WM-FUNDE S F6). Vorgeschlagen ist der Sonntag.</summary>
+    private void FragtWasUnternehmen(int wer)
+    {
+        int tage = (7 - (int)K.Heute.DayOfWeek) % 7; if (tage == 0) tage = 7; var tag = K.Heute.AddDays(tage);
+        var was = D.Unternehmungen.Append("selbst").ToArray();
+        Fragt("verabredung", TextRef.Von("karriere_beziehungen.frage_verabredung", ("wer", Name(wer)), ("tag", tag.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture))), was.Select(a => new TextRef("karriere_beziehungen.antwort_treffen_" + a, new Dictionary<string, string>())).ToArray(), Math.Max(0, Array.IndexOf(was, "wandern")), Math.Max(0, Array.IndexOf(was, "wandern")), K.Heute.AddDays(Math.Max(0, tage - 1)), wer);
+    }
+    private void Ausgemacht(Karrierefrage f, int w)
+    {
+        var was = D.Unternehmungen.ToArray(); if (w < 0 || w >= was.Length || Z.Schwarm != f.Von || !Lebt(f.Von)) return;
+        int tage = (7 - (int)f.Bis.DayOfWeek) % 7; Merke(f.Bis.AddDays(tage == 0 ? 7 : tage), "beziehungen/treffen", f.Von, 0, was[w]);
+    }
+    private void Schluss() { (Z.Schwarm, Z.Treffen, Z.Angespart, Z.NachDemBeruf) = (0, 0, 0, false); StattTreffen(null); }
+    /// <summary>Wer keinen mehr trifft, hat auch nichts davon im Wochenplan stehen. Beim Paar wird daraus Zeit zuhause (WM-FUNDE S F33).</summary>
+    private void StattTreffen(Tat? neu)
+    {
+        var woche = K.Kalender.Woche; for (int i = 0; i < woche.Count; i++)
+        {
+            var p = woche[i]; if (p.Erste.Was != "treffen" && p.Zweite?.Was != "treffen") continue;
+            var l = new[] { p.Erste, p.Zweite }.Where(t => t is not null).Select(t => t!.Was == "treffen" ? neu : t).Where(t => t is not null).Distinct().ToArray();
+            K.Kalender.SetzeWochentag((DayOfWeek)((i + 1) % 7), l.Length == 0 ? new Tagesplan(new Tat("erholung")) : new Tagesplan(l[0]!, l.Length > 1 ? l[1] : null));
+        }
+    }
 
     /// <summary>Jedes Treffen kostet einen freien Tag, zwei halbe gehen auch.</summary>
     private void Trifft(string was, double anteil) { if (Z.Schwarm == 0) return; Z.Angespart += anteil; if (Z.Angespart < .999) return; Z.Angespart = 0; Verabredet(D.Unternehmungen.Contains(was) ? was : "wandern"); }
@@ -210,6 +235,7 @@ public sealed partial class Beziehungsthema
         var gesagt = Z.Gesagt; int bekannt = Math.Max(1, Z.Ruhig); var alt = Z; Z = new Zweisam { Offen = alt.Offen, OffenGefragt = true }; Z.Touren.AddRange(alt.Touren); foreach (var (k, v) in alt.Nein) Z.Nein[k] = v; if (gesagt.TryGetValue(0, out var luege)) Z.Gesagt[0] = luege;
         Z.Ruhig = Math.Max(D.RuhigBis(Zuege(wer)), Math.Min(bekannt, D.RuhigHoechstens(Zuege(wer))));
         Z.PartnerWill = Wuerfel.Random() < D.WillKind(K.Heute.Year);
+        StattTreffen(new Tat("familie"));
         Schreibe(wer, TextRef.Von("karriere_beziehungen.jetzt_paar", ("wer", Name(wer))));
         Melde(new Zusammengekommen(ich, wer));
     }
@@ -282,14 +308,14 @@ public sealed partial class Beziehungsthema
         if (!GemeinsamesGeld()) return;
         if (l.HatPartner && Z.WohntSeit > 0 && Tag - Z.WohntSeit is >= 183 and var da && da / 183 > (da - 30) / 183)
         {
-            int fehlt = K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag);
+            int fehlt = K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag, Z.Kaufwunsch > 0);
             if (fehlt > 0 && Z.Durchhalten == 0)
             {
                 if (PartnerFragt) { if (!Anlass(5 * fehlt, "zu_wenig_leben", null, "", ("stufen", fehlt))) return; }
                 else { FrageMit("zu_wenig_leben", TextRef.Von("karriere_beziehungen.frage_zu_wenig_leben", Wer2, ("stufen", fehlt), ("haeuslich", LebtLieber(z) ? 0 : 1)), NaechsteHeimkehr is null ? new[] { "mehr_goennen", "abwinken" } : new[] { "mehr_goennen", "durchhalten", "abwinken" }, K.Geld.Ueberschuss(ich) > 0 ? "mehr_goennen" : "abwinken", "abwinken", 30, er, fehlt); if (!HabPartner) return; }
             }
         }
-        if (l.HatPartner) (Z.Lohn, Z.Fehlte) = (K.Geld.Lohn(ich), K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag));
+        if (l.HatPartner) (Z.Lohn, Z.Fehlte) = (K.Geld.Lohn(ich), K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag, Z.Kaufwunsch > 0));
         if (l.HatPartner && (Z.Kaufwunsch == 0 || Tag - Z.Kaufwunsch >= 365 && !K.Geld.Haushalt(ich).Eigen) && !LebtLieber(z) && !PartnerFragt && K.Geld.KannKaufen(ich) is { } haus) FragtNachKauf(haus);
         if (!HeiratenWollen()) return;
         KinderWollen();
@@ -408,7 +434,7 @@ public sealed partial class Beziehungsthema
         {
             if (!HabPartner) return null;
             var l = Ich; var w = new List<TextRef>(); string n = Name(Er);
-            if (Z.WillSeit > 0) w.Add(TextRef.Von("karriere_beziehungen.will_heiraten", ("wer", n))); if (Z.Kaufwunsch > 0) w.Add(TextRef.Von("karriere_beziehungen.will_kaufen", ("wer", n))); if (Z.PartnerWill && Z.Angesprochen && l.Kinder.Count == 0) w.Add(TextRef.Von("karriere_beziehungen.will_kind", ("wer", n))); if (Z.ReiseBis > 0) w.Add(TextRef.Von("karriere_beziehungen.will_reise", ("wer", n)));
+            if (Z.WillSeit > 0) w.Add(TextRef.Von("karriere_beziehungen.will_heiraten", ("wer", n))); if (Z.Kaufwunsch > 0 && !K.Geld.Haushalt(K.Spieler).Eigen) w.Add(TextRef.Von("karriere_beziehungen.will_kaufen", ("wer", n))); if (Z.PartnerWill && Z.Angesprochen && l.Kinder.Count == 0) w.Add(TextRef.Von("karriere_beziehungen.will_kind", ("wer", n))); if (Z.ReiseBis > 0) w.Add(TextRef.Von("karriere_beziehungen.will_reise", ("wer", n)));
             w.Add(TextRef.Von("karriere_beziehungen.partner_" + (ErMag >= 80 ? "4" : ErMag >= 65 ? "3" : D.Punkt(Zuege(Er), l.Heirat > 0 ? DateOnly.FromDayNumber(l.Heirat).Year : null, KinderDaheim(l) > 0) is var p && ErMag >= p + D.WiederGut ? "2" : ErMag >= p ? "1" : "0"), ("wer", n)));
             int kommt = _leben[Mutter].WirdKind.Where(t => t > Tag).DefaultIfEmpty(0).Min();
             return new(Er, DateOnly.FromDayNumber(l.Seit), l.WohntMit && Z.AlleinSeit == 0, l.Heirat > 0 ? DateOnly.FromDayNumber(l.Heirat) : null, Z.Kinderwunsch, kommt > 0 && kommt - Tag < 245 ? DateOnly.FromDayNumber(kommt) : null, l.Kinder.Select(DateOnly.FromDayNumber).ToArray(), Z.Gewarnt, w);
@@ -495,7 +521,7 @@ public sealed partial class Beziehungsthema
         foreach (var b in K.Geld.Buchungen(ich)) if (b.Tag > ab) { if (Bergkosten.Contains(b.Was)) berg -= b.Betrag; else if (b.Was == nameof(Einnahme.Kredit)) kredit = true; }
         if (berg <= 0) return true;
         int hatte = Math.Max(0, K.Geld.Konto(ich)) + berg;
-        int stufe = kredit && !K.Geld.Haushalt(ich).Eigen ? 4 : berg * 2 <= hatte ? 1 : Z.Kaufwunsch > 0 && K.Geld.KannKaufen(ich) is null ? 3 : 2;
+        int stufe = kredit && !K.Geld.Haushalt(ich).Eigen ? 4 : Z.Kaufwunsch > 0 && K.Geld.KannKaufen(ich) is null && (berg * 2 > hatte || K.Geld.KannKaufen(ich, berg) is not null) ? 3 : berg * 2 <= hatte ? 1 : 2;
         bool traum = K.Planung.Lebenstraum(ich) is { Berg.Length: > 0 } t && K.Fahrten.Von(ich).Any(f => f.Ziel == t.Berg);
         int mehr = stufe - GeldGrenze(ich, traum);
         for (int s = stufe; s <= 5; s++) if (Z.Geld[s] > Tag - 365) return true;

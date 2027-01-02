@@ -106,6 +106,8 @@ public interface IBeziehungen
     IReadOnlyList<DateOnly> KinderVon(int wer) => Array.Empty<DateOnly>();
     /// <summary>Bis zu diesem Tag macht sie Pause, weil sie ein Kind bekommt oder gerade bekommen hat (P201).</summary>
     DateOnly? Babypause(int wer) => null;
+    /// <summary>In der Babypause geht erst ab drei Monaten nach der Geburt wieder Leichtes, Klettergarten und Ausdauer.</summary>
+    bool DarfUeben(int wer, bool leicht) => true;
     /// <summary>Alles, was der Spieler über seinen Partner weiß, nichts ohne Partner.</summary>
     Partnerlage? Partner => null;
     /// <summary>Käme der Partner mit, wenn er in diesen Ort zieht (P266)? Ohne Partner immer ja.</summary>

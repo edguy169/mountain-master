@@ -9,7 +9,7 @@ namespace MountainMaster.Tests;
 public static class Schlafzeug15Tests
 {
     private static string S(JsonNode? n) => n!.GetValue<string>();
-    private static readonly Spieltest.Plan Cassin = new("massiv_14_denali", "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI", "Cassin", 1978, 6, "Alpine style", false, 2);
+    private static readonly Spieltest.Plan Cassin = new("massiv_14_denali", "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI", "Caselli", 1978, 6, "Alpine style", false, 2);
     private static string[][] Spalten(GanzeTour t) => t.Werte["spalten"]!.AsArray().Select(s => s!["teile"]!.AsArray().Select(x => S(x!["name"])).ToArray()).ToArray();
 
     /// <summary>Am Cassin liegt ein Zelt im Rucksack. Bleibt es unten, sagt die Figur es auf der Packseite und noch einmal vor dem Losgehen.</summary>

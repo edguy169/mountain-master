@@ -53,11 +53,14 @@ public abstract class Lebensseite : Blattseite
     /// <summary>Ein Knopf, der in der Welt etwas ändert und auf der Seite bleibt.</summary>
     protected Knopf Tut(string id, string text, Action tun, string grund = "", bool haupt = false) => new(id, text, () => { K.Verteiler.Schritt(tun); return null; }, grund, haupt);
     /// <summary>Ein Knopf, der nur auf der Seite etwas umstellt.</summary>
-    protected static Knopf Zeigt(string id, string text, Action tun, bool an = false, string ton = "") => new(id, text, () => { tun(); return null; }) { An = an, Ton = ton };
+    protected static Knopf Zeigt(string id, string text, Action tun, bool an = false, string ton = "") => new(id, text, () => { tun(); return null; }) { An = an, Ton = ton, NurAnsehen = true };
     private string _sicher = "";
     protected override void VonVorn() => (_sicher, Antwort, Urlaubsfrage) = ("", "", default);
+    protected override void Vergiss() => (_sicher, Urlaubsfrage) = ("", default);
     /// <summary>Was sich nicht so leicht zurücknehmen lässt, wird beim ersten Druck gefragt und beim zweiten getan.</summary>
     protected Knopf Sicher(string id, string text, Action tun, string grund = "") => _sicher == id ? Tut(id, T("karriere_arbeit.wirklich"), () => { _sicher = ""; tun(); }, grund) with { Ton = "warn" } : Zeigt(id, text, () => _sicher = id) with { Grund = grund };
+    /// <summary>Ob dieser Knopf gerade nachfragt. Dann steht die Folge dabei, vor dem Ja (WM-FUNDE S F13).</summary>
+    protected bool Gefragt(string id) => _sicher == id;
     /// <summary>Was die letzte Bitte gebracht hat. Die Antwort steht im Tagebuch (Anfrage 78).</summary>
     protected string Antwort { get; private set; } = "";
     /// <summary>Ein Knopf für eine Bitte, deren Antwort im Tagebuch steht. Sie wird gleich gezeigt.</summary>
@@ -70,7 +73,7 @@ public abstract class Lebensseite : Blattseite
     protected Knopf ZurFrage(Karrierefrage q, bool haupt = false) => new("frage" + q.Nr, T("karriere_zuhause.antworten"), () => { A.Frage = q.Nr; return Karriereseitennamen.Frage; }, "", haupt);
     protected static Blattzeile Zwischen(string text, string klein = "") => new(text, klein) { Kopf = true };
     /// <summary>Ist die eigene Figur tot, gibt es hier nichts mehr zu tun.</summary>
-    protected Block Ende => new("ende", T("karriere_zuhause.ende"), "breit", true, Array.Empty<Blattzeile>());
+    protected Block Ende => EndeBlock;
 
     /// <summary>Ein Punkt auf der Weltkarte, x und y von 0 bis 1 auf bild/welt.png (gezeichnet von oberflaeche/karte.py).</summary>
     protected static JsonObject Kartenpunkt(double breite, double laenge, string name)

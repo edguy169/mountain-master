@@ -37,7 +37,7 @@ public sealed class Karriereregeln
         Tagesplan Lies(string name) => new(new Tat(w.GetProperty(name).GetProperty("was").GetString()!, w.GetProperty(name).GetProperty("angabe").GetString()!));
         Wochenplan = Enumerable.Repeat(Lies("abend"), 5).Append(Lies("samstag")).Append(Lies("sonntag")).ToArray();
         Jahreszeiten = new Jahreszeiten(daten["jahreszeiten"]);
-        Berge = new Bergverzeichnis(daten["massivliste"]);
+        Berge = new Bergverzeichnis(daten["massivliste"], daten["abenteuer"]);
         var figuren = new Dictionary<string, JsonElement>(StringComparer.Ordinal);
         foreach (string datei in new[] { "figuren_alt", "figuren_neu" })
             foreach (var f in daten[datei].GetProperty("figuren").EnumerateArray()) figuren[f.GetProperty("name").GetString()!] = f;
@@ -50,8 +50,10 @@ public sealed class Karriereregeln
     /// Auf diesen Berg geht man mit Lagern: ab 4.850 m, wenn keine Hütte in der Nähe steht, und alles ab 6.500 m. Danach richten sich Planung, Geld und die fernen Touren gemeinsam.
     /// </summary>
     public bool IstExpedition(string ziel) => _expedition.Value.Contains(ziel);
+    /// <summary>Eins der 20 Abenteuer ohne Klettern (P46).</summary>
+    public static bool IstAbenteuer(string ziel) => ziel.StartsWith("ADV_", StringComparison.Ordinal);
     /// <summary>Was als Fahrt zu diesem Berg üblich ist.</summary>
-    public Fahrtart Fahrtart(string ziel) => IstExpedition(ziel) ? Karriere.Fahrtart.Expedition : Karriere.Fahrtart.Tour;
+    public Fahrtart Fahrtart(string ziel) => IstAbenteuer(ziel) ? Karriere.Fahrtart.Abenteuer : IstExpedition(ziel) ? Karriere.Fahrtart.Expedition : Karriere.Fahrtart.Tour;
 
     private HashSet<string> Expeditionsberge(JsonElement d, JsonElement lager)
     {
@@ -61,7 +63,7 @@ public sealed class Karriereregeln
         foreach (var l in lager.EnumerateArray())
             if (l.GetProperty("camp_type").GetString() is "HUT" or "BIVOUAC_HUT" or "PERMANENT_SHELTER") mit.UnionWith((l.GetProperty("objective_ids").GetString() ?? "").Split(';', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries));
         var huetten = mit.Select(Berge.Finde).OfType<Berginfo>().Where(b => b.Hoehe >= ab - 1000).ToArray();
-        return Berge.Alle.Where(b => b.Hoehe >= Immer || b.Hoehe >= ab && !huetten.Any(h => Math.Abs(h.Breite - b.Breite) < 1 && Zeit.Reiseregeln.Luftlinie(b.Breite, b.Laenge, h.Breite, h.Laenge) <= km)).Select(b => b.Id).ToHashSet(StringComparer.Ordinal);
+        return Berge.Alle.Where(b => !IstAbenteuer(b.Id) && (b.Hoehe >= Immer || b.Hoehe >= ab && !huetten.Any(h => Math.Abs(h.Breite - b.Breite) < 1 && Zeit.Reiseregeln.Luftlinie(b.Breite, b.Laenge, h.Breite, h.Laenge) <= km))).Select(b => b.Id).ToHashSet(StringComparer.Ordinal);
     }
 
     /// <summary>Der deutsche Name eines Landes, so steht er in den meisten Dateien in daten/. Die Kletterer tragen das Kürzel, etwa GERMAN.</summary>

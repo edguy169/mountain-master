@@ -28,6 +28,9 @@ public enum Vorhabenart : byte { Wochenende, Tour, Erkundung, Projekt, Traum }
 /// <param name="FahrtNr">0, solange noch niemand gefragt ist.</param>
 public sealed record Vorhaben(Vorhabenart Art, string Ziel, string Route, DateOnly Ab, int Tage, int FahrtNr);
 
+/// <summary>Was eine Fahrt einen Teilnehmer kostet: sein Teil der Kasse, seine Reise, was ihm an Ausrüstung fehlt und der Lohn, der ihm entgeht (P218).</summary>
+public sealed record Tourkosten(int Kasse, int Reise, int Ausruestung, int Lohn) { public int Summe => Kasse + Reise + Ausruestung + Lohn; }
+
 /// <summary>Was ihm noch fehlt, bevor es losgehen kann (P217).</summary>
 [Flags]
 public enum Fehlt : ushort { Nichts = 0, Koennen = 1, Geld = 2, Zeit = 4, Leute = 8, Genehmigung = 16, Fuehrung = 32, Wissen = 64, Gesundheit = 128, Sicherheit = 256, Glaube = 512, Jahreszeit = 1024 }
@@ -97,7 +100,10 @@ public interface IPlanung
     /// <summary>Was er für die nächsten Jahre vorhat, das Nächste zuerst (P217).</summary>
     IReadOnlyList<Vorhaben> Jahresplan(int wer) => Array.Empty<Vorhaben>();
     /// <summary>Alles, was seine Figur zu einem Berg und einer Route sagt. Ohne Route zählt die, die ihr am besten gefällt.</summary>
-    Tourauskunft? Auskunft(int wer, string ziel, string route, DateOnly ab, int leute = 2) => null;
+    /// <param name="bergtage">So viele Tage plant er am Berg, 0 für so viele, wie man dort sonst nimmt.</param>
+    Tourauskunft? Auskunft(int wer, string ziel, string route, DateOnly ab, int leute = 2, int bergtage = 0) => null;
+    /// <summary>Was diese Fahrt ihn kostet, mit derselben Rechnung wie beim Planen (P218).</summary>
+    Tourkosten WasKostetEs(int wer, Fahrt f) => new(0, 0, 0, 0);
     /// <summary>Die Routen an diesem Berg, die ihm am besten gefallen, zuerst (P219). Was nicht geht, fehlt.</summary>
     IReadOnlyList<string> Routen(int wer, string ziel) => Array.Empty<string>();
     /// <summary>Was er als Nächstes tun könnte (P217). Beim Spieler ist das die Meinung seiner Figur.</summary>

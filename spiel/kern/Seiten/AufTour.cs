@@ -66,7 +66,7 @@ public sealed class MorgenSeite : WerteSeite
         Auswahl("person", "Geht mit oder nicht (Antwort werte)", d => { W.MorgenPerson(Text(d, "id")); return null; }, id);
         Auswahl("aufgabe", "Eine Aufgabe (Antwort werte)", d => { W.MorgenAufgabe(Text(d, "id")); return null; }, id);
         Auswahl("ruhig", "Der Haken für alle ruhigen Tage (Antwort werte)", _ => { W.MorgenRuhig(); return null; });
-        Entscheidung("fertig", "OK (Antwort zeige)", _ => { W.MorgenFertig(); return W.FrageOffen ? Seitennamen.Frage : Seitennamen.Expedition; });
+        Entscheidung("fertig", "OK (Antwort zeige)", _ => { W.MorgenFertig(); return W.FrageOffen ? Seitennamen.Frage : W.MorgenGesperrt ? Seitennamen.Morgen : Seitennamen.Expedition; });
         Auswahl("schliessen", "Cancel (Antwort zeige)", _ => Seitennamen.Expedition);
     }
     protected override JsonObject Werte() => W.Morgen();

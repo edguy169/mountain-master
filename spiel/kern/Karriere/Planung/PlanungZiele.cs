@@ -166,14 +166,14 @@ public sealed partial class Planungsthema
     /// <summary>Darf er in dieses Land? Wer im Staatskader ist, klettert nur im eigenen, und ein gesperrtes Land ist für Fremde zu (P75, P229).</summary>
     private bool Darf(int wer, Bergblick b, DateOnly tag)
     {
-        string land = Wer(wer).Land, name = Landname(wer); bool Eigenes(string l) => l == name || land != "CHINESE" && Startregeln.Staatskader(land, 1970) && tag.Year < 1990 && Sowjetunion.Contains(l); if (b.Info.Laender.Any(Eigenes)) return true;
+        if (!KommtHin(b, tag)) return false; string land = Wer(wer).Land, name = Landname(wer); bool Eigenes(string l) => l == name || land != "CHINESE" && Startregeln.Staatskader(land, 1970) && tag.Year < 1990 && Sowjetunion.Contains(l); if (b.Info.Laender.Any(Eigenes)) return true;
         return !Startregeln.Staatskader(land, tag.Year) && K.Expeditionen.Genehmigung(wer, b.Id, tag, 1).Stand != Genehmigungsstand.Gesperrt;
     }
 
     /// <summary>Kann er davon träumen? Es muss einen Berg geben, auf den er darf, und er muss es für möglich halten.</summary>
     private bool TraeumtDavon(int wer, Zielangabe z, UInt128 w, Denkstand k)
     {
-        var s = z.Suche; var p = K.Bestand[wer]; bool leiter = p.Art is Personenart.Organisator or Personenart.Legende || K.Leute.Rolle(wer) == Leuterolle.Organisator, wirdLeiter = !leiter && z.Traum == 2 && K.Expeditionen.WirdGrosserLeiter(wer); if (z.Traum == 0 || z.Traum == 2 != (leiter || wirdLeiter)) return false; if (z.Nr == Vereinsziel && K.Expeditionen.Verein(wer).Length == 0) return false; if (!wirdLeiter && z.Gruppe.StartsWith("Abenteuer", StringComparison.Ordinal) != (K.Ruhm.Stand(wer) == Karrierestand.Halbrente && !leiter)) return false;
+        var s = z.Suche; var p = K.Bestand[wer]; bool leiter = p.Art is Personenart.Organisator or Personenart.Legende || K.Leute.Rolle(wer) == Leuterolle.Organisator, wirdLeiter = !leiter && z.Traum == 2 && K.Expeditionen.WirdGrosserLeiter(wer); if (z.Traum == 0 || z.Traum == 2 != (leiter || wirdLeiter)) return false; if (z.Nr == Vereinsziel && K.Expeditionen.Verein(wer).Length == 0) return false; if (!wirdLeiter && !(SelbstDran(wer) && s.Abenteuer.Length > 0) /* die Halbrente gibt es für den Spieler nicht (P213) */ && z.Gruppe.StartsWith("Abenteuer", StringComparison.Ordinal) != (K.Ruhm.Stand(wer) == Karrierestand.Halbrente && !leiter)) return false;
         if (z.Unmoeglich && !(s.Acht || s.Berge.Length > 0 ? Moeglich(wer, z) : R.Hat(w, "visionär"))) return false; if (!Nur(wer, s)) return false; if ((s.Wie & (Zielart.Winter | Zielart.ErsteImWinter)) != 0 && R.Hat(w, "nie winter") || (s.Wie & Zielart.Allein) != 0 && R.Hat(w, "nie allein") || (s.Wie & Zielart.OhneSeil) != 0 && R.Hat(w, "nie frei allein") || (z.ErsteMale & Erstmal.Bigwall) != 0 && R.Hat(w, "nie bigwall")) return false;
         if (s.Wie == Zielart.Egal && s.Berge.Length > 0 && s.Zahl == 1 && !s.Alle && s.Berge.All(k.Oben.Contains) && s.Wand.Length == 0) return false; return !s.AmBerg || Erreichbar(wer, z).Any();
     }
@@ -311,7 +311,7 @@ public sealed partial class Planungsthema
     }
     private double TraumGefahr(int wer, Denkstand k, Vorsatzstand t)
     {
-        var z = R.Ziel(t.Nr); if (!z.Suche.AmBerg || z.Suche.Abenteuer.Length > 0) return 0; if (t.Berg.Length > 0 && BesteRoute(wer, t.Berg, Zielgewicht.Traum, z, t.EigeneArt) is { } r) return r.Gefahr; if (z.Stufe == 0) return 0;
+        var z = R.Ziel(t.Nr); if (!z.Suche.AmBerg) return 0; if (z.Suche.Abenteuer.Length > 0) return (t.Berg.Length > 0 ? new[] { R.Berg(t.Berg) } : Erreichbar(wer, z).Where(b => !t.Geschafft.Any(g => g.Was == b.Id))).Select(b => GefahrAbenteuer(wer, b)).DefaultIfEmpty(0).Min(); if (t.Berg.Length > 0 && BesteRoute(wer, t.Berg, Zielgewicht.Traum, z, t.EigeneArt) is { } r) return r.Gefahr; if (z.Stufe == 0) return 0;
         double koennen = Math.Max(K.Leute.Koennen(wer, Faehigkeit.Fels), K.Leute.Koennen(wer, Faehigkeit.Eis)); return R.Gefahr(koennen - z.Stufe, z.Hoehe, K.Leute.Koennen(wer, Faehigkeit.Hoehe), (z.Suche.Wie & (Zielart.Neu | Zielart.Erste)) != 0, 0, (z.Suche.Wie & Zielart.Winter) != 0, (z.Suche.Wie & Zielart.Allein) != 0, false, (z.Suche.Wie & (Zielart.OhneFlasche | Zielart.Klein)) != 0);
     }
 
@@ -362,7 +362,7 @@ public sealed partial class Planungsthema
     public (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => _kopf.GetValueOrDefault(wer) is not { } k ? (0, Zielgroesse.Normal) : WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false, null, Arten(wer, k));
     private (int, Zielgroesse) WieGross(Denkstand k, Bergblick b, Routenblick? r, bool winter, bool allein, bool? frei = null, Kletterart er = Kletterart.Hoehe)
     {
-        var neu = Erstmal.Nichts; if (b.Expedition) neu |= Erstmal.Himalaya; if (b.Patagonien) neu |= Erstmal.Patagonien; if (r is { Bigwall: true }) neu |= Erstmal.Bigwall; if (winter) neu |= Erstmal.Winter; if (allein) neu |= Erstmal.Allein; int stufe = (r?.Stufe ?? 3) + (winter ? 1 : 0);
+        var neu = Erstmal.Nichts; if (b.Expedition) neu |= Erstmal.Himalaya; if (b.Patagonien) neu |= Erstmal.Patagonien; if (r is { Bigwall: true }) neu |= Erstmal.Bigwall; if (winter) neu |= Erstmal.Winter; if (allein) neu |= Erstmal.Allein; int stufe = (r?.Stufe ?? (b.Abenteuer ? Abenteuerstufe(b) : 3)) + (winter ? 1 : 0);
         // Höhe allein ist kein Schritt nach oben, wenn sie nicht zu ihm passt (P350)
         double hoehe = (er & Kletterart.Hoehe) == 0 && k.Traum?.Berg != b.Id ? Math.Min(b.Hoehe, R.HoheAb) : b.Hoehe; int n = R.Schritte(k.Stufe, k.Hoch, stufe, hoehe, Planungsregeln.Zahl((UInt128)(ushort)(neu & ~k.Kennt)), (frei ?? !K.Ruhm.SchonGeschafft(b.Id)) || r is { Route.Bekannt: false }, false); return (n, R.Groesse(n, k.Stufe, k.Hoch, stufe, b.Hoehe));
     }
@@ -372,7 +372,7 @@ public sealed partial class Planungsthema
         if (_kopf.GetValueOrDefault(wer) is not { } k) return (Zielgewicht.Normal, Zielgewicht.Training); var g = Zielgewicht.Training; var rt = Zielgewicht.Training;
         // Ein Ziel ist ein Gipfel oder eine Wand. Wer die Eiger-Nordwand will, dem ist der Gipfel nebensächlich (P183)
         void Von(Vorsatzstand v, Zielgewicht z) { var s = R.Ziel(v.Nr).Suche; if (!(v.Berg == ziel || v.Berg.Length == 0 && s.AmBerg && (s.Berge.Contains(ziel) || k.Plaene.Any(p => p.Ziel == ziel && p.Art == Vorhabenart.Traum)))) return; bool wand = s.Wand.Length > 0 || (s.Wie & (Zielart.Neu | Zielart.Frei)) != 0 || v.EigeneArt == 1; if (wand) { if (z > rt) rt = z; } else if (z > g) g = z; }
-        var er = Arten(wer, k); var hier = Route(ziel, route) ?? LeichtesteRoute(ziel); bool fremd = wer != K.Spieler && PasstZuIhm(k, er, R.Berg(ziel), hier) <= 0;      // Nur sein Lebenstraum macht ihm etwas Fremdes groß (P350)
+        var er = Arten(wer, k); var hier = Route(ziel, route) ?? LeichtesteRoute(ziel); bool fremd = wer != K.Spieler && (R.Berg(ziel).Abenteuer ? !MagAbenteuer(wer, Wesen(wer)) : PasstZuIhm(k, er, R.Berg(ziel), hier) <= 0);      // Nur sein Lebenstraum macht ihm etwas Fremdes groß (P350)
         if (k.Traum is { } t) Von(t, Zielgewicht.Traum); foreach (var x in k.Kleine) Von(x, fremd ? Zielgewicht.Normal : Zielgewicht.Gross); if (!fremd && k.Merkliste.Any(m => m.Route == route && route.Length > 0) && rt < Zielgewicht.Gross) rt = Zielgewicht.Gross;
         var groesse = WieGross(k, R.Berg(ziel), hier, false, false, null, er).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; if (von == Zielgewicht.Gross && fremd) von = Zielgewicht.Normal; return (g > von ? g : von, rt);
     }

@@ -31,12 +31,12 @@ public sealed class Lagerszenen
         if (da.Length == 0 && nachricht is null) return null; var nimmt = new List<Satz>(); int heute = alle.Length > 0 ? alle.Max(e => e.Tag.DayNumber) : nachricht!.Tag.DayNumber, platz = _r.Saetze - (nachricht is null ? 0 : 1);
         foreach (var e in da.Select((e, i) => (e, i)).OrderBy(x => _r.Rang(x.e.Kennung)).ThenBy(x => x.i).Select(x => x.e))
         {
-            if (nimmt.Count >= platz) break; if (nimmt.Any(s => s.Kennung == e.Kennung)) continue; string k = e.Beteiligte.Count > 0 ? e.Kennung + "|" + e.Beteiligte[0] : e.Kennung;
+            if (nimmt.Count >= platz) break; if (nimmt.Any(s => s.Kennung == e.Kennung)) continue; /* Streit und Versöhnung an einem Tag heben sich auf */ if (e.Kennung is "berg.streit" or "berg.vertragen" && da.Any(x => x.Kennung != e.Kennung && x.Kennung is "berg.streit" or "berg.vertragen" && x.Beteiligte.Count == e.Beteiligte.Count && x.Beteiligte.All(e.Beteiligte.Contains))) continue; string k = e.Beteiligte.Count > 0 ? e.Kennung + "|" + e.Beteiligte[0] : e.Kennung;
             // Was jeden Tag gleich ist, muss nicht jeden Tag dastehen
             if (!_r.IstSzene(e.Kennung) && _zuletzt.TryGetValue(k, out int vor) && heute - vor < 3) continue; foreach (int p in e.Beteiligte) Erzaehler.Kommt(p);
-            var s = Erzaehler.Finde(e, Zahl() == 1, null, nimmt, zahl: Zahl()) ?? (_r.IstSzene(e.Kennung) ? Erzaehler.Finde(e, Zahl() == 1, null, nimmt, true, zahl: Zahl()) : null); int Zahl() => e.Dazu is { Count: > 0 } d ? d.Union(e.Beteiligte).Count() : Math.Max(1, _x.Leute.Count(l => mit.War(l.Nummer, e))); if (s is null) continue; nimmt.Add(s); _zuletzt[k] = heute;
+            if (e.Kennung == "berg.pause_nach_tod" && nachricht?.Kennung == "berg.tot") e.Ohne("um_wen"); var s = Erzaehler.Finde(e, Zahl() == 1, null, nimmt, zahl: Zahl()) ?? (_r.IstSzene(e.Kennung) ? Erzaehler.Finde(e, Zahl() == 1, null, nimmt, true, zahl: Zahl()) : null); int Zahl() => e.Dazu is { Count: > 0 } d ? d.Union(e.Beteiligte).Count() : Math.Max(1, _x.Leute.Count(l => mit.War(l.Nummer, e))); if (s is null) continue; nimmt.Add(s); _zuletzt[k] = heute;
         }
-        bool not = nimmt.Any(s => _r.IstNotfall(s.Kennung)); if (nachricht is not null) nimmt.Add(nachricht); if (nimmt.Count == 0) return null; foreach (var s in nimmt) { Erzaehler.Gelesen(s); if (s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is { } weg) _x.Verliert(s.Wer ?? Erzaehler.Spieler, weg, _k.Unterwegs.Regeln.HammerBis); } var o = _k.Gelaende!.OrteAmFeld(nimmt[0].Feld);
+        bool not = nimmt.Any(s => _r.IstNotfall(s.Kennung)); if (nachricht is not null) nimmt.Add(nachricht); if (nimmt.Count == 0) return null; /* Am Tag geht es der Reihe nach, zuerst die Nachricht von gestern (TEXTE 2) */ nimmt = nimmt.OrderBy(s => s.Zeit).ToList(); foreach (var s in nimmt) { Erzaehler.Gelesen(s); if (s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is { } weg) _x.Verliert(s.Wer ?? Erzaehler.Spieler, weg, _k.Unterwegs.Regeln.HammerBis); } var o = _k.Gelaende!.OrteAmFeld(nimmt[0].Feld);
         var neu = new Szene { Nr = Tagebuch.Count, Tag = DateOnly.FromDayNumber(heute), Uhr = nimmt.Max(s => s.Zeit).TimeOfDay.TotalHours, Feld = nimmt[0].Feld, Ort = o.Count > 0 ? o[0] : -1 - nimmt[0].Feld, Jetzt = nimmt.Where(s => !s.Gesprochen).ToArray(), Gesagt = nimmt.Where(s => s.Gesprochen).ToArray(), Notfall = not }; Tagebuch.Add(neu); return neu;
     }
 
@@ -53,7 +53,7 @@ public sealed class Lagerszenen
         bool glas = alle.Any(e => e.Kennung == "berg.fernglas" && e.Dazu?.Contains(ich) == true), funk = mit.HoertFunk(p); Satz? satz = null;
         foreach (var n in _offen.OrderBy(n => _r.Rang(n.Kennung)).ThenBy(n => n.Tag).ToArray())
         {
-            string k = "nachricht|" + n.Kennung; int heute = mit.Gestern.DayNumber; if (!n.Bleibt && _zuletzt.TryGetValue(k, out int vor) && heute - vor < 3) continue;
+            string k = "nachricht|" + n.Kennung; int heute = mit.Gestern.DayNumber; if (n.Kennung == "berg.lager_weg" && p.Wo >= n.Lager) { _offen.Remove(n); continue; } if (!n.Bleibt && _zuletzt.TryGetValue(k, out int vor) && heute - vor < 3) continue;
             int? erzaehlt = n.Zeugen.Where(z => _x.Leute.FirstOrDefault(l => l.Nummer == z) is { Da: true } l && l.Wo == p.Wo).Select(z => (int?)z).FirstOrDefault(); bool gemeldet = funk && _x.Lager[Math.Min(n.Lager, _x.Lager.Count - 1)].Gemeldet.Tag >= mit.Tagnummer(n.Tag);
             string kurz = n.Kennung["berg.".Length..], weg; int? wer, wen = null;
             if (erzaehlt is { } z) (weg, wer, wen) = (kurz + "_erzaehlt", z, n.Wer.Length > 0 ? n.Wer[0] : null); else if (gemeldet) (weg, wer) = (kurz + "_funk", n.Wer.Length > 0 ? n.Wer[0] : null); else if (glas && n.Kennung == "berg.gipfel" && n.Tag == mit.Gestern) (weg, wer) = (kurz + "_sicht", null); else continue;

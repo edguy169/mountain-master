@@ -121,7 +121,8 @@ public sealed partial class Geldthema
         var g = _geld[ich];
         _buchungen.RemoveAll(b => b.Tag < K.Heute.AddYears(-2));
         _imMonat = true;
-        Buche(ich, (int)Math.Round(LohnFuer(ich, g, jahr, monat)), nameof(Einnahme.Lohn));
+        Buche(ich, (int)Math.Round(LohnFuer(ich, g, jahr, monat) + g.LohnVor), nameof(Einnahme.Lohn));
+        (g.LohnVor, g.LohnBis) = (0, new DateOnly(jahr, monat, 1).AddMonths(1).AddDays(-1));
         g.Gefuehrt = 0;
         SpielerKosten(ich, g, jahr, monat);
         _imMonat = false; Schulden(ich, g);

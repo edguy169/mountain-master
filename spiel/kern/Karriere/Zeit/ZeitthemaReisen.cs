@@ -129,7 +129,7 @@ public sealed partial class Zeitthema
     {
         var p = Zuhause(wer); if (_nah.TryGetValue(p.Name, out var l)) return l; string land = Z.Reisen.Landmasse(p); double weit = Z.Reisen.HausbergeKm; var aus = new List<(string, double)>();
         // 250 km sind höchstens gut zwei Breitengrade, der Rest fällt sofort weg
-        foreach (var b in K.Regeln.Berge.Alle) if (Math.Abs(b.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Breite, b.Laenge)) is var km && km <= weit && Z.Reisen.Landmasse(b.Breite, b.Laenge) == land) aus.Add((b.Id, km));
+        foreach (var b in K.Regeln.Berge.Alle) if (!Karriereregeln.IstAbenteuer(b.Id) && Math.Abs(b.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Breite, b.Laenge)) is var km && km <= weit && Z.Reisen.Landmasse(b.Breite, b.Laenge) == land) aus.Add((b.Id, km));
         return _nah[p.Name] = aus.OrderBy(x => x.Item2).ThenBy(x => x.Item1, StringComparer.Ordinal).ToArray();
     }
     public string Wetterlage(string ziel) => Z.Lage(ziel);
@@ -139,13 +139,13 @@ public sealed partial class Zeitthema
 
     // ---- Wann und wie lange ------------------------------------------------------------------------------------------------------
 
-    public override IReadOnlyList<int> GuteMonate(string ziel) => Z.Monate(ziel).Gut;
+    public override IReadOnlyList<int> GuteMonate(string ziel) => Karriereregeln.IstAbenteuer(ziel) ? new[] { K.Kern.Abenteuerregeln.Angabe(ziel).LosMonat } /* dann geht man dort los */ : Z.Monate(ziel).Gut;
     public override IReadOnlyList<int> Monatswerte(string ziel) => Z.Monate(ziel).Werte;
 
     /// <summary>Hin und zurück zu Fuß wie bei den fernen Touren, Ruhetage, die Tour selbst und genug Reserve für das Wetter (Anfrage 11).</summary>
     public override int Bergtage(string ziel, Fahrtart art)
     {
-        if (art == Fahrtart.Klettergarten) return 1; var weg = Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Weg; bool gross = art == Fahrtart.Expedition && K.Regeln.Berge[ziel].Hoehe >= FernR.ExpeditionAb;
+        if (art == Fahrtart.Klettergarten) return 1; if (Karriereregeln.IstAbenteuer(ziel)) return K.Kern.Abenteuerplan(ziel, K.Heute.Year, 2).Tage; var weg = Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Weg; bool gross = art == Fahrtart.Expedition && K.Regeln.Berge[ziel].Hoehe >= FernR.ExpeditionAb;
         return (int)Math.Ceiling(weg.Gehtage) + (int)Math.Ceiling(weg.Gehtage * FernR.RueckmarschMal) + weg.Ruhetage + Z.TageAmBerg(ziel, gross, gross ? 0 : Hoehenmeter(ziel));
     }
     /// <summary>Die mittlere bekannte Route an diesem Berg.</summary>

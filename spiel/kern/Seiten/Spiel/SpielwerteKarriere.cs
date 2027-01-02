@@ -38,8 +38,10 @@ public sealed partial class Spielwerte
         _gegendVon = g; return _gegend = new Reisegebiet(_z.Gebiet, bisher?.Name ?? "", bisher?.Kartenname ?? regeln.Berge[_z.Berg].Gebietsname, bisher?.Region ?? "", Weltjahr.Erstes, berge);
     }
     /// <summary>Was man in dieser Welt heute kennt, auch was erst in ihr geklettert wurde.</summary>
-    private IReadOnlyList<Route> Weltrouten(Reiseberg b) => _kern.Welt is not { } w ? Reiseziele.Bekannte(b, _z.Jahr) : b.Routen.Where(r => (w.Jahr.Kennt(r.Nr) || r.NurHier && r.Jahr <= w.Jahr.Jahr) && Reiseziele.Waehlbar(r)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
+    private IReadOnlyList<Route> Weltrouten(Reiseberg b, bool hinunter = false) => _kern.Welt is not { } w ? Reiseziele.Bekannte(b, _z.Jahr, hinunter) : b.Routen.Where(r => (w.Jahr.Kennt(r.Nr) || r.NurHier && r.Jahr <= w.Jahr.Jahr) && Reiseziele.Waehlbar(r, hinunter)).OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToArray();
     /// <summary>Die bekannten Routen, in der Karriere die dieser Welt, sonst die aus den Büchern.</summary>
+    /// <summary>Die reinen Abstiege, die man kennt. Hinauf stehen sie nicht zur Wahl.</summary>
+    private IReadOnlyList<Route> Hinunter(Reiseberg b) => InKarriere ? Weltrouten(b, true) : Reiseziele.Bekannte(b, _z.Jahr, true);
     private IReadOnlyList<Route> Bekannte(Reiseberg b) => InKarriere ? Weltrouten(b) : Reiseziele.Bekannte(b, _z.Jahr);
 
     // ---- Zuhause eine Route aussuchen oder malen -----------------------------------------------------------------------------------------------
@@ -88,7 +90,7 @@ public sealed partial class Spielwerte
     public string KarriereZumBerg()
     {
         if (_kern.Karrierewelt is not { SpielerAmBerg: { } f } k) return Karriereseitennamen.Zuhause; if (KarriereHindernis(f).Length > 0 || !Bereit || !_kern.KarriereBetrittBerg()) { _kern.KarriereBergFern(); return NachDerFahrt(); }
-        NimmFahrt(k, f); if (f.Art == Fahrtart.Expedition && !Firma) _ = _kern.KarriereAnmarsch(); return _kern.Marsch is { Angekommen: false } ? Karriereseitennamen.Reise : AnDenFuss(k, f);
+        if (Karriereregeln.IstAbenteuer(f.Ziel)) return NimmAbenteuerfahrt(k, f); NimmFahrt(k, f); if (f.Art == Fahrtart.Expedition && !Firma) _ = _kern.KarriereAnmarsch(); return _kern.Marsch is { Angekommen: false } ? Karriereseitennamen.Reise : AnDenFuss(k, f);
     }
     /// <summary>Der Spieler sieht sich die Fahrt nicht an, das Spiel rechnet sie zu Ende.</summary>
     public string KarriereLaufenLassen() { _kern.KarriereBergFern(); return NachDerFahrt(); }
@@ -125,7 +127,7 @@ public sealed partial class Spielwerte
         _z.Gaeste.Clear(); for (int i = 1; i < g.Kunden + g.FuehrerAusland; i++) { _z.Teams[0].Leute.Add(AndereTeams.Hobbyleute.Person(_kern.Anlage, _kern.Kartei, w, i < g.FuehrerAusland ? Enumerable.Repeat(fuehrer, Begriffe.AnzahlFaehigkeiten).ToArray() : AndereTeams.Hobbyleute.Koennen(_kern.Teamregeln, w), Spieljahr(k)).Nummer); if (i >= g.FuehrerAusland) _z.Gaeste.Add(_z.Teams[0].Leute[^1]); }
         (_z.Flaschen, _z.Stil, _z.Hochtraeger) = (true, Bergstil.Unterstuetzt, g.FuehrerNepal);
     }
-    private AndereTeams.Firmenregeln.Groesse Firmengroesse(Karrierewelt k, Fahrt f) => _kern.Teamregeln.Firmen.Everest(k.Heute.Year, _kern.Teamregeln.Firmen.Wege.FirstOrDefault(x => x.Ziel == f.Ziel && x.Route == f.Route)?.Seite ?? "");
+    private AndereTeams.Firmenregeln.Groesse Firmengroesse(Karrierewelt k, Fahrt f) => _kern.Teamregeln.Firmen is var r && r.Wege.FirstOrDefault(x => x.Ziel == f.Ziel && x.Routen.Contains(f.Route)) is { } w ? r.Gruppe(w, k.Heute.Year) : r.Everest(k.Heute.Year, "");
 
     private static int Worums(Karrierewelt k, Fahrt f)
     {
@@ -249,7 +251,7 @@ public sealed partial class Spielwerte
         if (Th is not { Vorfall: { } v } th) return Kw is null ? NachDerFahrt() : TourSeiteKarriere; th.Vorfall = null; if (v.Art == Zwischenfallart.Raub) return TourSeiteKarriere; var e = Karriereergebnis(); return KarriereFertig(e);
     }
     /// <summary>Wohin es nach einem Blatt zurückgeht.</summary>
-    public string TourSeiteKarriere => _t.Laeuft ? TourSeite : _t.Bericht is not null ? Seitennamen.Bericht : InKarriere && _kern.Ablauf.Seite is Seitennamen.Packliste or Seitennamen.Route or Seitennamen.Linie ? _kern.Ablauf.Seite : NachDerFahrt();
+    public string TourSeiteKarriere => _t.Laeuft ? TourSeite : _t.Bericht is not null ? Seitennamen.Bericht : InKarriere && IstAbenteuer ? Seitennamen.Proviant : InKarriere && _kern.Ablauf.Seite is Seitennamen.Packliste or Seitennamen.Route or Seitennamen.Linie ? _kern.Ablauf.Seite : NachDerFahrt();
     /// <summary>Die Fahrt ist schon zu Ende, ohne dass diese Seiten es beendet haben.</summary>
     private string KarriereAbgebrochen() { Raeume(); return NachDerFahrt(); }
     private void Raeume() { bool fahrt = _z.Fahrt > 0; var fremd = _kern.Karrierewelt is { } w && _z.Fahrt > 0 && Firma ? _z.Teams[0].Leute.Concat(_t.Leute).Distinct().Where(x => w.Bestand.Finde(x) is null).ToArray() : Array.Empty<int>(); _z = new Zustand(); _t = new Tourstand(); _gegend = null; _gegendVon = null; if (_kern.Karrierewelt?.SpielerAmBerg is null) { _kern.RaeumeTourAb(); _kern.VerlasseBerg(); } foreach (int x in fremd) if (_kern.Kartei.Finde(x) is { } kunde) _kern.Kartei.Entferne(kunde);
@@ -264,7 +266,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Bericht ist gelesen. Eine Expedition geht zu Fuß zurück zur Straße, von einer Tour geht man die Tage einfach hinaus.</summary>
     private string NachKarrieretour()
     {
-        HebeBerichtAuf(); if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
+        if (IstAbenteuer) return NachAbenteuer(); HebeBerichtAuf(); if (_z.Fahrt == Fuehrt) return NachFuehrung(); if (MeineFahrt is not { } f) return KarriereAbgebrochen(); _kern.KarriereNachspiel(); var e = Karriereergebnis(); _z.Taufname = _t.Bericht is { Erste: true, Linie.Name: { Length: > 0 } n } ? n : "";
         bool lebt = !_kern.Koerper(_t.Ich).Tot; if (lebt && f.Art == Fahrtart.Expedition && !Firma && _t.Expedition && _kern.Expedition is not null && _kern.KarriereRueckmarsch() is { } m) { _z.Ergebnis = new Zwischenergebnis { Oben = e.Oben.ToList(), Gipfeltag = e.Gipfeltag, Route = e.Route, NeueRoute = e.NeueRoute, Flaschen = e.Flaschen, Ohne = e.Ohne.ToList() }; _t = new Tourstand(); return m.Angekommen ? KarriereZurueck() : Karriereseitennamen.Reise; }
         if (Rueckweg() is > 0 and var tage && lebt) Kw!.FolgeDemBerg(Kw.Heute.AddDays(tage)); return KarriereFertig(e);
     }
@@ -343,7 +345,7 @@ public sealed partial class Spielwerte
     /// <summary>Wo es nach dem Laden einer Karriere weitergeht, wenn gerade keine Tour läuft.</summary>
     public string KarriereNachLaden(string gespeichert)
     {
-        if (_t.Bericht is not null) return Seitennamen.Bericht; if (InKarriere && _z.Fahrt > 0 && gespeichert is Seitennamen.Packliste) return gespeichert; if (FuerKarriere && gespeichert is Seitennamen.Heimat or Seitennamen.Aussehen or Seitennamen.Talent or Seitennamen.Charakter) return gespeichert; if (Karriereende is { } ende) return ende; var k = _kern.Karrierewelt!; return k.Lage == Lebenslage.Zuhause ? gespeichert == Karriereseitennamen.Alle || Karriereseitennamen.Menue.Contains(gespeichert) ? gespeichert : Karriereseitennamen.Zuhause : Karriereseitennamen.Reise;
+        if (_t.Bericht is not null) return Seitennamen.Bericht; if (InKarriere && _z.Fahrt > 0 && gespeichert is Seitennamen.Packliste or Seitennamen.Proviant) return gespeichert; if (FuerKarriere && gespeichert is Seitennamen.Heimat or Seitennamen.Aussehen or Seitennamen.Talent or Seitennamen.Charakter) return gespeichert; if (Karriereende is { } ende) return ende; var k = _kern.Karrierewelt!; return k.Lage == Lebenslage.Zuhause ? gespeichert == Karriereseitennamen.Alle || Karriereseitennamen.Menue.Contains(gespeichert) ? gespeichert : Karriereseitennamen.Zuhause : Karriereseitennamen.Reise;
     }
 }
 

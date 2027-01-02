@@ -9,6 +9,7 @@
 .wm .offen { min-width: 30px; height: 30px; padding: 0 8px; border-radius: 15px; border: 0; background: var(--achtung); color: #23221E; font-weight: 700; font-size: 15px; }
 .wm .nav div.ich { cursor: default; }
 .halte { flex: none; padding: 9px 28px; display: flex; flex-wrap: wrap; gap: 4px 28px; background: rgba(232, 174, 92, 0.13); border-bottom: 1px solid var(--kante); color: #F0D3A4; font-size: 16px; max-height: 62px; overflow: hidden; }
+.halte button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
 
 /* ---- Kästen mit Zeilen ---- */
 .wm .block { min-height: 0; gap: 12px; } .wm .kasten.block { padding: 18px 22px; } .wm .papier.block .blatt { height: auto; padding: 20px 24px; gap: 12px; }
@@ -22,6 +23,7 @@
 .reihe.waehlen { min-height: 46px; } .reihe.waehlen .zeile { flex: 1; min-width: 0; } .reihe.waehlen .zeile .wert { height: 40px; font-size: 16px; } .reihe.waehlen .zeile .name { width: 138px; font-size: 16px; } .reihe.waehlen .pfeil { height: 40px; }
 .wm .saetze { display: flex; flex-direction: column; gap: 5px; font-size: 17px; }
 .wm .unten { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: none; } .wm .unten .klein { height: 42px; font-size: 16px; } .klein.wichtig { background: var(--gewaehlt); border-color: var(--blau); font-weight: 600; }
+.papier .wahlreihe > .name, .papier .zeile .name { color: #55503F; }
 .gesperrt { display: inline-flex; align-items: center; gap: 8px; } .gesperrt .grund { font-size: 14px; color: var(--leise); max-width: 230px; line-height: 1.2; } .papier .gesperrt .grund { color: #55503F; }
 .suche { height: 44px; flex: none; padding: 0 14px; border-radius: 4px; border: 1px solid var(--rand); background: #20262B; font-size: 17px; }
 
@@ -81,3 +83,6 @@
 .wm .zuhause .dreier .reihe { min-height: 27px; } .wm .zuhause .dreier .kasten.block { padding-top: 11px; padding-bottom: 11px; gap: 6px; }
 .wm .leiste .bisdatum { position: relative; flex: none; } .wm .leiste .bisdatum .datumwahl { position: absolute; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; color-scheme: dark; }
 .wm .anhalten { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; flex: none; font-size: 15px; } .wm .anhalten .ueber { font-weight: 600; } .wm .anhalten .haken { color: inherit; gap: 6px; font-size: 15px; }
+
+/* Von zuhause bestellen: Knopf und Grund rutschen unter den Namen, statt ihn zusammenzudrücken (WM-FUNDE 2, O F13) */
+#reihen_bestellen .reihe { flex-wrap: wrap; } #reihen_bestellen .reihe .was { min-width: 190px; } #reihen_bestellen .reihe > .gesperrt, #reihen_bestellen .reihe > button { margin-left: auto; }

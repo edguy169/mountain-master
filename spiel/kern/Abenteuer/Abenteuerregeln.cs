@@ -18,7 +18,11 @@ public readonly record struct Bodenart(Untergrund Boden, Schneestufe Schnee, boo
 /// <param name="Berg">Bergwert für den Ruhm (P344).</param>
 /// <param name="Begangen">So oft war es Ende 1962 schon gemacht, ohne Fahrten mit Motor (P339).</param>
 /// <param name="EndeKm">Die Tour hört vor dem Ende der Karte auf.</param>
-public sealed record Abenteuerangabe(string Ziel, string Kurz, Abenteuerart Art, double Berg, int Stufe, int LosMonat, int LosTag, double BrunnenKm, Doerfer Doerfer, IReadOnlyList<string> Orte, double? EndeKm, int Begangen, int Allein, int Winter, double? BesteTage, IReadOnlyDictionary<string, string> Boden, int VergleichJahr, (double Von, double Bis)? VergleichTage);
+public sealed record Abenteuerangabe(string Ziel, string Kurz, Abenteuerart Art, double Berg, int Stufe, int LosMonat, int LosTag, double BrunnenKm, Doerfer Doerfer, IReadOnlyList<string> Orte, double? EndeKm, int Begangen, int Allein, int Winter, double? BesteTage, IReadOnlyDictionary<string, string> Boden, int VergleichJahr, (double Von, double Bis)? VergleichTage)
+{
+    /// <summary>Wer es vor 1963 zuerst geschafft hat und wann, null wenn es niemand war oder niemand mehr weiß.</summary>
+    public (int Jahr, IReadOnlyList<string> Wer)? Erste { get; init; }
+}
 
 /// <summary>Zahlen und Regeln der Abenteuer aus daten/abenteuer.json (P344). Ohne eigenen Stand. Alles, was es am Berg schon gibt, steht nicht hier, sondern kommt aus <see cref="Abenteuerumfeld"/>.</summary>
 public sealed class Abenteuerregeln
@@ -59,7 +63,7 @@ public sealed class Abenteuerregeln
             _alle.Add(ziel, new(ziel, x.GetProperty("kurz").GetString()!, x.GetProperty("art").GetString() switch { "pole" => Abenteuerart.Pole, "gletscher" => Abenteuerart.Gletscher, "wueste" => Abenteuerart.Wueste, "dschungel" => Abenteuerart.Dschungel, "schlucht" => Abenteuerart.Schlucht, var o => throw new InvalidDataException("Abenteuerart " + o) }, Z(x, "berg"), (int)Z(x, "stufe"), los.Month, los.Day,
                 x.TryGetProperty("brunnen_km", out var bk) ? bk.GetDouble() : brunnen, x.TryGetProperty("doerfer", out var df) ? df.GetString() switch { "woche" => Doerfer.JedeWoche, "orte" => Doerfer.NurOrte, var o => throw new InvalidDataException("Dörfer " + o) } : Doerfer.Keine, x.TryGetProperty("orte", out var or) ? or.EnumerateArray().Select(y => y.GetString()!).ToArray() : Array.Empty<string>(),
                 x.TryGetProperty("ende_km", out var en) ? en.GetDouble() : null, beg, G(x, "allein_1963", oft ? 2 : 0), G(x, "winter_1963", oft ? 2 : 0), x.TryGetProperty("beste_tage_1963", out var bt) ? bt.GetDouble() : null, x.TryGetProperty("boden", out var bo) ? bo.EnumerateObject().ToDictionary(y => y.Name, y => y.Value.GetString()!, StringComparer.Ordinal) : new Dictionary<string, string>(),
-                G(v, "jahr", 1963), v.TryGetProperty("tage", out var vt) ? (vt[0].GetDouble(), vt[1].GetDouble()) : null));
+                G(v, "jahr", 1963), v.TryGetProperty("tage", out var vt) ? (vt[0].GetDouble(), vt[1].GetDouble()) : null) { Erste = x.TryGetProperty("erste_1963", out var er) ? (er[0].GetInt32(), er.EnumerateArray().Skip(1).Select(y => y.GetString()!).ToArray()) : null });
         }
         var ve = entscheiden.GetProperty("verirren"); _verfehlt = Z(ve, "je_stelle_bei_orientierung_5"); _weniger = Z(ve, "je_punkt_weniger_mal"); _mehr = Z(ve, "je_punkt_mehr_mal"); _nachts = Z(ve, "nachts_mal");
     }

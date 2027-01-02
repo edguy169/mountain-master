@@ -64,6 +64,8 @@ public sealed partial class Planungsregeln
         double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe); if (MitFlasche(hoehe) && !ohneFlasche) h /= 2;      // mit Flasche trifft einen die Höhe nur halb
         if (h > 0) g += Math.Max(h / 3, h - _jeHoeheUeber5 * (koennenHoehe - 5)); return Math.Min(100, g + (neu ? _neu : 0) + _jeStufeGefahr * stufeGefahr + (winter ? _winterDazu : 0) + (allein ? _alleinDazu : 0) + (krieg ? _krieg : 0));
     }
+    /// <summary>Bei den Abenteuern ohne Klettern zählt Ehrgeiz immer, nicht nur bei großen Zielen (P213).</summary>
+    public double GrenzeAbenteuer(UInt128 w, Entscheiden.Zielgewicht z, double familie = 1) => Math.Min(_deckel, _zielGrenze[(int)z] * (Hat(w, "waghalsig") ? _gWag : 1) * (Hat(w, "vorsichtig") ? _gVor : 1) * (Hat(w, "ehrgeizig") ? _gEhr : 1) * (Hat(w, "ohne ehrgeiz") ? _gOhne : 1) * familie);
     public double Grenze(UInt128 w, Entscheiden.Zielgewicht z, bool neuland = false, double familie = 1)
     {
         double x = _zielGrenze[(int)z]; if (Hat(w, "waghalsig")) x *= _gWag; if (Hat(w, "vorsichtig")) x *= _gVor; if (z >= Entscheiden.Zielgewicht.Gross) { if (Hat(w, "ehrgeizig")) x *= _gEhr; if (Hat(w, "ohne ehrgeiz")) x *= _gOhne; } if (neuland && Hat(w, "abenteuerlustig")) x *= _gAben; return Math.Min(_deckel, x * familie);

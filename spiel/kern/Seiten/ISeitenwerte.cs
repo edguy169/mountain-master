@@ -36,7 +36,7 @@ public interface ISeitenwerte
     void Zurueck(object vorher);
     void ZielAendern(string zeile, int richtung);
     /// <summary>Es ist etwas gefragt, auch wenn noch keine Tour läuft.</summary>
-    bool FrageOffen { get; }
+    bool FrageOffen { get; } bool FrageNachEigenemTag { get; }
     void ZielWuerfeln();
     JsonObject Gegend();
     void GegendNehmen(string karte, string berg);
@@ -107,6 +107,8 @@ public interface ISeitenwerte
     void MorgenAufgabe(string id);
     void MorgenRuhig();
     void MorgenFertig();
+    /// <summary>Die Einteilung geht so nicht, der Grund steht an der Aufgabe. Die Auswahl bleibt offen.</summary>
+    bool MorgenGesperrt { get; }
 
     JsonObject Planung();
     string PlanAendern(string id);

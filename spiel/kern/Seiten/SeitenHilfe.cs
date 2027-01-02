@@ -109,7 +109,9 @@ public abstract class WerteSeite : Seite
 
     private void Fuehre(string art, JsonObject daten, Bruecke bruecke)
     {
-        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null, dazu = art == "start_fragen" ? null : Kern.InEinemZug(W.KarriereSchritt); bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
+        var welt = Kern.Karrierewelt; long bisher = welt?.Verteiler.Schritte ?? 0; string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null; bool nach = Kern.NachDemKlick;
+        // In der Karriere zählt jeder Klick, nach dem in der Welt etwas anders ist, sonst lebt nach einem harten Ende wieder, wer schon tot war (WM-FUNDE, S F1)
+        bool geaendert = art != "start_fragen" && !ReferenceEquals(welt, null) && (!ReferenceEquals(welt, Kern.Karrierewelt) ? art != "laden" : welt.Verteiler.Schritte != bisher); string? dazu = art == "start_fragen" ? null : Kern.InEinemZug(W.KarriereSchritt); bool speichern = nach | Kern.NachDemKlick | geaendert | _entscheidungen.Contains(art);
         if (weiter is null)
         {
             if (art == "start_fragen")
@@ -155,6 +157,8 @@ public abstract class WerteSeite : Seite
 public sealed class Ablauf
 {
     public string Seite { get; private set; } = Seitennamen.Start;
+    /// <summary>Wie oft die Seite darunter gewechselt hat. Daran merkt eine Seite, dass man weg war.</summary>
+    public int Wechsel { get; private set; }
     /// <summary>Die Seite, zu der die Einstellungen zurückführen.</summary>
     public string VorDenEinstellungen { get; private set; } = Seitennamen.Start;
 
@@ -164,6 +168,7 @@ public sealed class Ablauf
         Offen = Seitennamen.Ueber.Contains(seite) && seite is not (Seitennamen.Menue or Seitennamen.Staende) ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
+        if (seite != Seite) Wechsel++;
         Seite = seite;
     }
 

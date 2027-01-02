@@ -45,6 +45,14 @@ public sealed partial class Geldthema
         return (int)Math.Max(0, Math.Max(0, wohnung) + auto - weg);
     }
 
+    /// <summary>Warum die Bank nichts leiht (WM-FUNDE S F29): jung, rueckstand, lohn oder raten.</summary>
+    public int Nebenjob(int wer) => _geld[wer].Nebenjob;
+    public int Kreditmonate(int betrag, int jahre) => R.Laufmonate(betrag, jahre);
+    public string Kreditnein(int wer)
+    {
+        var g = _geld[wer];
+        return K.Bestand.Alter(wer) < 18 ? "jung" : g.RatenSeit is not null ? "rueckstand" : g.Kredite.Any(k => k.Betrag > 0) ? "raten" : "lohn";
+    }
     public IReadOnlyList<Kreditangebot> Kreditrahmen(int wer)
     {
         var g = _geld[wer];
@@ -90,11 +98,11 @@ public sealed partial class Geldthema
         if (g.RatenOffen > 0 && g.Stand > 0) { int n = Math.Min(g.RatenOffen, g.Stand); Buche(ich, -n, nameof(Zahlgrund.Kreditrate)); if ((g.RatenOffen -= n) == 0) g.RatenSeit = null; }
         foreach (var k in g.Kredite)
         {
-            k.Bezahlt++;
-            if (g.Stand >= k.Rate) Buche(ich, -k.Rate, nameof(Zahlgrund.Kreditrate));
-            else { g.RatenOffen += k.Rate; g.RatenSeit ??= K.Heute; }
+            k.Bezahlt++; int faellig = k.Betrag > 0 ? R.Faellig(k.Betrag, k.Jahre, k.Bezahlt) : k.Rate;     // Aus alten Spielständen steht kein Betrag da
+            if (g.Stand >= faellig) { if (faellig > 0) Buche(ich, -faellig, nameof(Zahlgrund.Kreditrate)); }
+            else { g.RatenOffen += faellig; g.RatenSeit ??= K.Heute; }
         }
-        g.Kredite.RemoveAll(k => k.Bezahlt >= 12 * k.Jahre);
+        g.Kredite.RemoveAll(k => k.Bezahlt >= (k.Betrag > 0 ? R.Laufmonate(k.Betrag, k.Jahre) : 12 * k.Jahre));
         if (g.RatenSeit is not { } seit || seit.AddMonths(R.D.GetProperty("kredit").GetProperty("pfaenden_nach_monaten").GetInt32()) > K.Heute) return;
         // Zwölf Monate am Stück offen: erst das Auto, dann die Wohnung (P138)
         if (g.Fahrzeug != Fahrzeug.Keins) { VerkaufeFahrzeug(ich); Sage("auto_weg"); }
@@ -109,7 +117,8 @@ public sealed partial class Geldthema
 
     public int Kaufpreis(int wer, Wohnung w) => Preis(wer, w);
     public int Kaufkredit(int wer, Wohnung w) => BesterKredit(wer, _geld[wer], w);
-    public Wohnung? KannKaufen(int wer)
+    public Wohnung? KannKaufen(int wer) => KannKaufen(wer, 0);
+    public Wohnung? KannKaufen(int wer, int dazu)
     {
         var g = _geld[wer];
         if (g.Eigen > 0 || R.Staatsland(Land(wer), K.Heute.Year) || K.Bestand.Alter(wer) < 18) return null;        // ANNAHME: Im Staatsland gibt es nichts zu kaufen
@@ -117,7 +126,7 @@ public sealed partial class Geldthema
         for (var w = Wohnung.Haus; w >= Max(Wohnung.Klein, R.Mindestens(K.Beziehungen.Kinder(wer))); w--)
         {
             int kredit = BesterKredit(wer, g, w);
-            if (Konto(wer) >= Preis(wer, w) - kredit + umzug) return w;
+            if (Konto(wer) + dazu >= Preis(wer, w) - kredit + umzug) return w;
         }
         return null;
     }
@@ -231,7 +240,7 @@ public sealed partial class Geldthema
         {
             var g = _geld[w];
             int teil = (int)Math.Round(kosten / (double)leute.Length);
-            if (alpen && g.Alpenverein && g.AlpenvereinJahr != K.Heute.Year) { g.AlpenvereinJahr = K.Heute.Year; continue; }      // eine im Jahr, egal was man geklettert ist
+            if (alpen && g.Alpenverein && g.AlpenvereinJahr != K.Heute.Year) { g.AlpenvereinJahr = K.Heute.Year; if (IstSpieler(w) && K.SpielerLebt) Sage("rettung_verein", ("betrag", teil)); continue; }      // eine im Jahr, egal was man geklettert ist
             var p = K.Fahrten.Laufende(w) is { } f ? g.Versichert.Find(x => x.Fahrt == f.Nr) : null; bool falsch = geschwindelt || p is not null && Geschwindelt(K.Fahrten.Laufende(w)!, p), ich = IstSpieler(w) && K.SpielerLebt;
             if (p is not null && !falsch && K.Zeit.Sicherheit(ziel, K.Heute) != Unsicherheit.Krieg)
             {
@@ -241,6 +250,7 @@ public sealed partial class Geldthema
                 continue;
             }
             if (ich && p is not null) Sage(falsch ? "versicherung_geschwindelt" : "versicherung_krieg", ("betrag", teil));
+            if (ich) Sage("rettung_rechnung", ("betrag", teil));
             Muss(w, teil, Zahlgrund.Rettung);
         }
     }

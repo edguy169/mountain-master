@@ -5,13 +5,18 @@ public enum Angabeart : byte { Wort, Zahl, Meter, Zentimeter, Kilo, Uhr, Person,
 /// <summary>Die Namen der Werte, die ein Ereignis mitbringen kann (TEXTWERTE). Welches Ereignis welche hat und welche Wörter vorkommen, steht in spiel/TEXTWERTE.md, das Programm zählt es aus.</summary>
 public static partial class Bergangaben
 {
-    /// <summary>Die Werte, die ein Satz nennen darf. Ist jemand darin der Spieler selbst oder schon der, von dem der Satz handelt, fällt der Wert weg, sonst läse der Spieler seinen eigenen Namen wie den eines Fremden (TEXTE 1).</summary>
+    /// <summary>Die Werte, die ein Satz nennen darf. Ist jemand darin der Spieler selbst oder schon der, von dem der Satz handelt, fällt der Wert weg, sonst läse der Spieler seinen eigenen Namen wie den eines Fremden (TEXTE 1). Ist es der Spieler, steht dort „du“, damit es eigene Sätze dafür geben kann (<c>"helfer": "du"</c>, TEXTE 2), ein Name passt dann nicht.</summary>
     public static IReadOnlyDictionary<string, object>? OhneSelbst(IReadOnlyDictionary<string, object>? a, int spieler, int? wer, int? wen)
     {
         if (a is null) return null; Dictionary<string, object>? r = null;
-        foreach (var (n, w) in a) if (w is int nr && (nr == spieler || nr == wer || nr == wen) && Namen.TryGetValue(n, out var was) && was.Art == Angabeart.Person) { r ??= new(a, StringComparer.Ordinal); r.Remove(n); }
+        foreach (var (n, w) in a) if (w is int nr && (nr == spieler || nr == wer || nr == wen) && Namen.TryGetValue(n, out var was) && was.Art == Angabeart.Person) { r ??= new(a, StringComparer.Ordinal); if (nr == spieler && nr != wer && nr != wen) r[n] = Ich; else r.Remove(n); }
         return r ?? a;
     }
+
+    /// <summary>Steht an der Stelle eines Namens, wenn es der Spieler ist.</summary>
+    public const string Ich = "du";
+    /// <summary>Lässt sich dieser Wert im Satz nennen?</summary>
+    public static bool Nennbar(IReadOnlyDictionary<string, object>? a, string n) => a is not null && a.TryGetValue(n, out var w) && w is not Ich;
 
     /// <summary>Jeder Wert mit seiner Art und dem, was er heißt (für TEXTWERTE.md, im Spiel steht das nirgends).</summary>
     public static readonly IReadOnlyDictionary<string, (Angabeart Art, string Was)> Namen = new Dictionary<string, (Angabeart, string)>(StringComparer.Ordinal)

@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umkehrwunsch = () => Werte.Spielerumkehr, Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = LoeseTourAb() ?? new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umkehrwunsch = () => Werte.Spielerumkehr, Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
 
     /// <summary>So schwer hat er sich jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn (P110). 0, wo er etwas nicht kennt.</summary>
     private int[]? Gedacht(Berggruppe g)
@@ -81,7 +81,10 @@ public sealed partial class Spielkern
         return Linienbuch.Merke(Linien.Linie.Neu(Gelaende!, weg.Stellen[0].Linie ?? Linienbuch.NeueId(), Linien.Linienart.Gezeichnet, weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToArray())).Id;
     }
     private void HatGeholfen(Mitglied wer, Mitglied wem) { if (Bergtour is { } t && wer.Nummer > 0 && wem.Nummer > 0) Trage(t, wer.Nummer, wem.Nummer, Folgeart.Geholfen, 1); }
-    public void BeendeTour() => Bergtour = null;
+    public void BeendeTour() { LoeseTourAb(); Bergtour = null; }
+
+    /// <summary>Was auf der bisherigen Tour gelang, kommt ins Rekordbuch (F24). Gibt immer null.</summary>
+    private Bergtour? LoeseTourAb() { if (Bergtour is { } alt) TrageTourEin(alt.Verlauf); return null; }
 
     /// <summary>Jemand aus der Kartei, der mitgeht, mit seinem Körper, seinem Charakter und seiner eigenen Karte.</summary>
     public Mitglied Mitglied(int nummer, Ausstattung ausstattung, double lastKg = 0) { var m = Entscheiden.Mitglied.Von(Geher(nummer, ausstattung, lastKg), Eigenschaften, Welt); m.Vertraut = zu => Beziehungen.Vertrauen(nummer, zu); m.Mag = zu => Beziehungen.Sympathie(nummer, zu); return m; }

@@ -67,7 +67,7 @@ public sealed class WeltAmBerg
         _daten = daten; Zone = zone ?? ZoneFuer(Wetter, gelaende, ziel) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Beben = daten.Einmal(() => new Bebenregeln(daten)); Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
-        Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));
+        Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"], daten["erzaehlen"]));
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
         Sicht = new Sicht(gelaende, Regeln);
@@ -86,7 +86,28 @@ public sealed class WeltAmBerg
     public EigeneKarte Karte(int kletterer)
     {
         if (!_karten.TryGetValue(kletterer, out var k)) _karten[kletterer] = k = new EigeneKarte(Gelaende.Berg, $"{Wetter.Saat}|{kletterer}", Szene);
+        k.Schneefelder ??= f => Gelaende.StufeLawine[f] > 0 && Gelaende.StufeStein[f] == 0 && Gelaende.StufeSerac[f] == 0; k.Wetterwechsel ??= GeschneitOderGestuermt;
         return k;
+    }
+
+    private readonly Dictionary<int, bool> _wetterTage = new();
+    private double? _gipfelHoehe;
+    /// <summary>Gab es nach dem Tag „von“ bis zum Tag „bis“ oben am Berg Neuschnee oder Sturm?</summary>
+    // ANNAHME: Gemessen wird am höchsten Punkt der Gegend
+    public bool GeschneitOderGestuermt(int von, int bis)
+    {
+        double hoehe = _gipfelHoehe ??= Gelaende.Z.Max();
+        for (int d = Math.Max(von + 1, bis - 60); d <= bis; d++)
+        {
+            if (!_wetterTage.TryGetValue(d, out bool ja))
+            {
+                var tag = MountainMaster.Kern.Welt.Wetter.Weltbeginn.AddDays(d);
+                for (int s = 0; s < 3 && !ja; s++) { var x = Wetter.Schritt(Zone, hoehe, tag, s); ja = x.SchneeCm > 0 || x.Wind >= Windstufe.Sturm; }
+                _wetterTage[d] = ja;
+            }
+            if (ja) return true;
+        }
+        return false;
     }
 
     /// <summary>Wer nicht mehr hier unterwegs ist, braucht keine Karte im Speicher.</summary>

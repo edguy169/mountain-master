@@ -49,10 +49,12 @@
   "karriere_wohnung.kommt_nicht_mit": "{name} doesn't want to come.",
   "karriere_wohnung.bleiben": "Stay after all",
   "karriere_wohnung.ziehen": "Move on {tag}, {m}",
-  "karriere_wohnung.beschlossen": "You are moving to {ort} on {tag}.",
+  "karriere_wohnung.beschlossen": "You're moving to {ort} on {tag}.",
   "karriere_wohnung.moebel": "Movers",
   "karriere_wohnung.fahrt": "Travel",
   "karriere_wohnung.packen": "Packing",
   "karriere_wohnung.fruehestens": "Earliest",
-  "karriere_wohnung.suche": "Find a town"
+  "karriere_wohnung.suche": "Find a town",
+  "karriere_wohnung.ab_monat": "{art} applies from {tag}.",
+  "karriere_wohnung.davon_kredit": "The loan takes {kredit} M of it, you keep {m} M."
 }

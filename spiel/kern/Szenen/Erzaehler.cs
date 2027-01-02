@@ -140,7 +140,7 @@ public sealed class Erzaehler
     {
         var alle = _k.Texte.Berg.Passende(e.Kennung, lage); if (alle.Count == 0) { OhneSatz?.Invoke(e, lage); return null; }
         // Hat die Stelle keinen Namen, passt ein Satz ohne Ort besser
-        bool namenlos = ort is < 0; if (namenlos && alle.Any(f => !HatLuecke(f, "ort"))) alle.RemoveAll(f => HatLuecke(f, "ort"));
+        bool namenlos = ort is < 0 and var ohne && Lager?.Invoke(-1 - ohne) is null; if (namenlos && alle.Any(f => !HatLuecke(f, "ort"))) alle.RemoveAll(f => HatLuecke(f, "ort"));
         if (linie is null) alle.RemoveAll(f => HatLuecke(f, "linie")); if (gesprochen && alle.Any(f => f.Gesprochen)) alle.RemoveAll(f => !f.Gesprochen);
         Bergfassung? best = null; (int Neu, double Wert) wert = default;
         foreach (var f in alle)
@@ -226,7 +226,7 @@ public sealed class Erzaehler
         {
             string wert = m.Groups[1].Value switch
             {
-                "wer" when s.Wer is { } w => Name(w), "wen" when s.Wen is { } w => Name(w), "ort" when s.Ort is { } o => Ortsname(o, englisch), "uhr" => Uhr(s.Uhr ?? s.Um, englisch), "linie" when s.Linie is { } l => Linienname(l, englisch), var x => Wert(s, x, englisch) ?? m.Value,
+                "wer" when s.Wer is { } w => Name(w), "wen" when s.Wen is { } w => Name(w), "ort" when s.Ort is { } o => Ortsname(o, englisch, s.Kennung is not ("berg.lager_steht" or "berg.lager_weg")), "uhr" => Uhr(s.Uhr ?? s.Um, englisch), "linie" when s.Linie is { } l => Linienname(l, englisch), var x => Wert(s, x, englisch) ?? m.Value,
             };
             // Am Anfang eines Satzes steht ein großer Buchstabe
             int i = m.Index - 1; while (i >= 0 && (roh[i] == ' ' || roh[i] == '"' || roh[i] == '“')) i--; return (i < 0 || roh[i] is '.' or '!' or '?' or ':') && wert.Length > 0 ? char.ToUpper(wert[0], CultureInfo.InvariantCulture) + wert[1..] : wert;
@@ -268,7 +268,7 @@ public sealed class Erzaehler
         return was.Art switch
         {
             Angabeart.Meter => fmt.Meter(Runde(z)), Angabeart.Kilo => fmt.Gewicht(Math.Max(1, Math.Round(z))), Angabeart.Zentimeter => fmt.Zentimeter(Math.Max(5, Math.Round(z / 5) * 5)),
-            Angabeart.Zahl => z is >= 2 and <= 12 && z == Math.Floor(z) ? k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture),
+            Angabeart.Zahl => z is >= 2 and <= 12 && !name.EndsWith("lager", StringComparison.Ordinal) /* Camp 3 steht überall gleich */ && z == Math.Floor(z) ? k.Texte.HoleIn(en, Zahlen[(int)z]) : ((long)Math.Round(z)).ToString(CultureInfo.InvariantCulture),
             Angabeart.Teil => x is string t ? k.Texte.HoleIn(en, t is "atemgeraet" ? "szene.teil_atemgeraet" : t is "hammer" ? "szene.teil_hammer" : t is "handschuh" ? "szene.teil_handschuh" : t is "brille" ? "szene.teil_brille" : "welt.teil_" + t) : null,
             Angabeart.Zustand => x is string v ? k.Texte.HoleIn(en, "koerper.zustand_" + v) : null, _ => x is string m && k.Ortswendungen.Masse.ContainsKey(m) ? k.Ortswendungen.Mass(m, "", en) : null,
         };
@@ -282,11 +282,12 @@ public sealed class Erzaehler
     /// <summary>In einer Expedition: Welches Lager steht an diesem Feld? 0 ist das Basislager.</summary>
     internal Func<int, int?>? Lager { get; set; }
     /// <summary>Name des Orts. Ohne Namen nennt er die Höhe.</summary>
-    public string Ortsname(int ort, bool? englisch = null)
+    /// <param name="kurz">Nur die Nummer des Lagers. Wo es liegt, steht in der Überschrift und wenn es neu ist, nicht in jedem Satz (TEXTE 2).</param>
+    public string Ortsname(int ort, bool? englisch = null, bool kurz = false)
     {
         bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; int feld = ort >= 0 ? g.Orte[ort].Feld : -1 - ort; if (ort >= 0 && g.Orte[ort].Name.Length == 0) ort = -1 - feld;
         // Ein Lager heißt nach seiner Nummer in dieser Expedition, dahinter steht, wo es ist (Merkliste 53). Der Platz selbst hat keine Nummer
-        if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (g.Lagerlage(feld, en) is { } wo ? ", " + _k.Bergnamen.Masse(wo) + Texte.Beisatz : "");
+        if (Lager?.Invoke(feld) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager)) + (!kurz && g.Lagerlage(feld, en) is { } wo ? ", " + _k.Bergnamen.Masse(wo) + Texte.Beisatz : "");
         if (ort >= 0 && g.Orte[ort] is { Art: "lager" } platz && platz.Name.Contains("lager", StringComparison.OrdinalIgnoreCase) && (en ? platz.LageEnglisch : platz.Lage) is { } lage) return _k.Texte.HoleIn(en, "szene.ort_lage", ("lage", _k.Bergnamen.Masse(lage)));
         if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - feld;
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));

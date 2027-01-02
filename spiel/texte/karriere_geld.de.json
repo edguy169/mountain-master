@@ -237,5 +237,13 @@
  "karriere_geld.er_bank_nein_garnichts": "Bei deinem Lohn leiht dir die Bank nichts.",
  "karriere_geld.angebot_foerderer_leben": "{name} will dich fördern. {fixum} M im Jahr für dich, für Expeditionen gibt es nichts extra. Eine Gegenleistung will er nicht. Nimmst du an?",
  "karriere_geld.angebot_foerderer_berge": "{name} will dich fördern. {beitrag} M im Jahr für Expeditionen, für dich selbst nichts. Eine Gegenleistung will er nicht. Nimmst du an?",
- "karriere_geld.buchung_wetter": "Wetterbericht"
+ "karriere_geld.buchung_wetter": "Wetterbericht",
+  "karriere_geld.frage_stelle_neu": "{was}",
+  "karriere_geld.stelle_lohn": "Du könntest jetzt als {job} arbeiten, für {lohn} M im Monat.",
+  "karriere_geld.stelle_bis": "Du könntest jetzt als {job} arbeiten, für bis zu {lohn} M im Monat.",
+  "karriere_geld.stelle_lernen": "Du könntest {job} werden. Dafür lernst du zuerst {jahre_lernen} {jahre_lernen?Jahr|Jahre}.",
+  "karriere_geld.stelle_profi": "Du könntest jetzt vom Klettern leben.",
+  "karriere_geld.er_rettung_rechnung": "Für die Rettung zahlst du {betrag} M. Keine Versicherung deckt sie.",
+  "karriere_geld.er_rettung_verein": "Der Alpenverein zahlt die Rettung, {betrag} M.",
+  "karriere_geld.er_lohn_abzug": "Für {tage} {tage?verpassten Arbeitstag|verpasste Arbeitstage} werden dir {betrag} M vom Lohn abgezogen."
 }

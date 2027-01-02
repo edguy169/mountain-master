@@ -140,6 +140,12 @@ public interface IExpeditionen
     /// </summary>
     Absprache? BesseresAngebot(int leiter, int wer, string ziel, string route, DateOnly ab, DateOnly bis, Neingrund nein, bool gehtNichtOhne) => null;
     /// <summary>Die Liste zum Vorbereiten (P92), das Nächste zuerst.</summary>
+    /// <summary>Wie man geht, solange niemand etwas anderes gesagt hat. Damit rechnet schon der Plan, bevor es die Fahrt gibt.</summary>
+    Aufstellung? Ueblich(int leute) => null;
+    /// <summary>Der Antrag ist gestellt, die Antwort kommt am Ende des Monats.</summary>
+    bool AntragLaeuft(int fahrtNr) => false;
+    /// <summary>Bis wann der Antrag für diese Fahrt gestellt sein soll. Eine Zahl für alle Seiten. Nichts, wenn sie keine Genehmigung braucht.</summary>
+    DateOnly? AntragBis(int fahrtNr) => null;
     IReadOnlyList<Frist> Fristen(int fahrtNr) => Array.Empty<Frist>();
     /// <summary>Was er wo liegen hat (P245).</summary>
     IReadOnlyList<Lagergut> Eingelagertes(int wer) => Array.Empty<Lagergut>();
@@ -231,7 +237,8 @@ public interface IExpeditionen
     double Zuhause(int wer) => 0;
     Materialstand Material(int fahrtNr) => new(0, 0, 0);
     /// <summary>Die nächsten Zeiten, in denen man dort hinaufgeht. Leer, wenn man keine Genehmigung braucht.</summary>
-    IReadOnlyList<Genehmigungszeit> Genehmigungszeiten(int wer, string ziel, int leute, int hoechstens) => Array.Empty<Genehmigungszeit>();
+    /// <param name="eigen">Wann er selbst losfahren will. In dieser Saison zählt dann sein Tag und nicht der Erste des Monats.</param>
+    IReadOnlyList<Genehmigungszeit> Genehmigungszeiten(int wer, string ziel, int leute, int hoechstens, DateOnly? eigen = null) => Array.Empty<Genehmigungszeit>();
     Platzregel Platz(string ziel, DateOnly tag) => Platzregel.Frei;
     Heimlichauskunft OhneGenehmigung(int wer, string ziel, DateOnly tag, IReadOnlyList<int> leute, int fahrtNr) => new(0, 0, 0, 0, Array.Empty<int>(), false);
     /// <summary>Wo er gerade keine Genehmigung bekommt, weil man ihn erwischt hat.</summary>

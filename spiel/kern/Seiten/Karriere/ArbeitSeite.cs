@@ -17,17 +17,29 @@ public sealed class ArbeitSeite : Lebensseite
         yield return Beruf(); yield return Konto(); yield return Verein(); yield return Buecher(); yield return Geber();
     }
 
+    /// <summary>Was Wohnen, Leben, Auto und Raten im Monat kosten.</summary>
+    private int Monatskosten { get { var h = K.Geld.Haushalt(Ich); return h.Wohnkosten + h.Leben + h.Auto + h.Raten; } }
+    private string Wechselfolge(string a)
+    {
+        int lohn = K.Geld.LohnAls(Ich, a), jahre = K.Geld.Lernjahre(Ich, a); string kosten = M(Monatskosten);
+        return jahre > 0 ? T(Geldregeln.BrauchtLehre(a) ? "karriere_arbeit.folge_lehre" : "karriere_arbeit.folge_studium", ("zahl", jahre), ("m", kosten)) : T("karriere_arbeit.folge_lohn", ("neu", M(lohn)), ("alt", M(K.Geld.Lohn(Ich))), ("m", kosten));
+    }
+
     private Block Beruf()
     {
-        string b = K.Geld.Beruf(Ich); int urlaub = K.Geld.Urlaubsrest(Ich, K.Heute.Year); var z = new List<Blattzeile> { new(T("karriere_arbeit.lohn"), K.Geld.Lohn(Ich) > 0 ? T("karriere_arbeit.im_monat", ("m", M(K.Geld.Lohn(Ich)))) : T("karriere_arbeit.kein_lohn")) };
+        string b = K.Geld.Beruf(Ich); int urlaub = K.Geld.Urlaubsrest(Ich, K.Heute.Year); var z = new List<Blattzeile> { K.Geld.Fuehrlohn(Ich) is { } fuehr ? new(T("karriere_arbeit.lohn"), T("karriere_arbeit.bis_im_monat", ("m", M(K.Geld.Lohn(Ich))))) { Unten = T("karriere_arbeit.je_fuehrtag", ("m", M(fuehr))) } : new(T("karriere_arbeit.lohn"), K.Geld.Lohn(Ich) > 0 ? T("karriere_arbeit.im_monat", ("m", M(K.Geld.Lohn(Ich)))) : T("karriere_arbeit.kein_lohn")) };
         if (!Berufe.OhneDienst(b)) z.Add(new(T("karriere_zuhause.urlaub"), urlaub > 0 ? Tage(urlaub) : T("karriere_arbeit.aufgebraucht"), urlaub > 0 ? "" : "achtung")); if (K.Geld.Rat(Ich) is { } rat) z.Add(new(T("karriere_geld.rat_" + rat.Grund.ToString().ToLowerInvariant()), "") { Art = "gedanke" });
         z.Add(Zwischen(T("karriere_arbeit.andere"))); var gebunden = K.Geld.GebundenBis(Ich);
+        int kopf = z.Count;
         foreach (string a in Alle.Where(a => a != b))
         {
             var nein = K.Geld.DarfBeruf(Ich, a); string grund = nein != Berufshindernis.Keins ? T("karriere_geld.nein_" + nein.ToString().ToLowerInvariant()) : gebunden is { } bis && Berufe.Teilzeittage(a) > 0 ? T("karriere_arbeit.gebunden", ("tag", F.Tag(bis))) : ""; int jahre = K.Geld.Lernjahre(Ich, a); if (nein is Berufshindernis.Staatskader) continue;
-            z.Add(new(Kern.Texte.Hole(Geldtexte.Beruf(a)), grund.Length > 0 ? "" : K.Geld.LohnAls(Ich, a) is > 0 and var m ? M(m) : T("karriere_arbeit.kein_lohn"), "", grund.Length > 0 ? Array.Empty<Knopf>() : new[] { Sicher("beruf_" + a, T("karriere_arbeit.wechseln"), () => K.Geld.WechsleBeruf(Ich, a)) }) { Unten = grund.Length > 0 ? grund : jahre > 0 ? T(Geldregeln.BrauchtLehre(a) ? "karriere_arbeit.erst_lehre" : "karriere_arbeit.erst_studium", ("zahl", jahre)) : "", Art = grund.Length > 0 ? "aus" : "" });
+            z.Add(new(Kern.Texte.Hole(Geldtexte.Beruf(a)), grund.Length > 0 ? "" : K.Geld.LohnAls(Ich, a) is > 0 and var m ? M(m) : T("karriere_arbeit.kein_lohn"), "", grund.Length > 0 ? Array.Empty<Knopf>() : new[] { Sicher("beruf_" + a, T("karriere_arbeit.wechseln"), () => K.Geld.WechsleBeruf(Ich, a)) }) { Unten = Gefragt("beruf_" + a) ? Wechselfolge(a) : grund.Length > 0 ? grund : jahre > 0 ? T(Geldregeln.BrauchtLehre(a) ? "karriere_arbeit.erst_lehre" : "karriere_arbeit.erst_studium", ("zahl", jahre)) : "", Art = grund.Length > 0 ? "aus" : "" });
         }
-        return new Block("beruf", Kern.Texte.Hole(Geldtexte.Beruf(b)), "links", false, z, b == Berufe.Arbeitslos || b == Berufe.Staat ? Array.Empty<Knopf>() : new[] { Sicher("kuendigen", T("karriere_arbeit.kuendigen"), () => K.Geld.Kuendige(Ich)) });
+        if (z.Count == kopf) z.Add(new(T("karriere_arbeit.staat_sucht_nicht"), "") { Art = "gedanke" });   // sonst stünde die Überschrift leer da (WM-FUNDE 2, O F39)
+        var wahl = b != Berufe.Student ? null : new Wahlreihe(T("karriere_arbeit.nebenher"), new[] { 0, 5, 11 }.Select(t => Tut("neben_" + t, t == 0 ? T("karriere_arbeit.neben_nein") : T("karriere_arbeit.neben_tage", ("zahl", t)), () => K.Geld.SetzeNebenjob(Ich, t)) with { An = K.Geld.Nebenjob(Ich) == t }).ToArray());
+        if (Gefragt("kuendigen")) z.Insert(1, new(T("karriere_arbeit.kuendigen_folge", ("m", M(Monatskosten))), "") { Art = "gedanke" });
+        return new Block("beruf", Kern.Texte.Hole(Geldtexte.Beruf(b)), "links", false, z, b == Berufe.Arbeitslos || b == Berufe.Staat ? Array.Empty<Knopf>() : new[] { Sicher("kuendigen", T("karriere_arbeit.kuendigen"), () => K.Geld.Kuendige(Ich)) }) { Wahl = wahl is null ? Array.Empty<Wahlreihe>() : new[] { wahl } };
     }
 
     /// <summary>Alles aus den letzten zwei Jahren, das Neueste oben.</summary>
@@ -78,9 +90,9 @@ public sealed class KreditBlatt : Lebensblatt
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
         var l = K.Geld.Kreditrahmen(Ich); if (l.Count > 0 && l.All(a => a.Jahre != _jahre)) _jahre = l[0].Jahre; var a = l.FirstOrDefault(a => a.Jahre == _jahre); var h = K.Geld.Haushalt(Ich); var z = new List<Blattzeile>(); if (h.Kreditrest > 0) z.Add(new(T("karriere_arbeit.kredit"), T("karriere_arbeit.kredit_rest", ("m", M(h.Kreditrest)), ("rate", M(h.Raten)))));
-        if (a is null || l.All(x => x.Hoechstens < Stufen)) { z.Add(new(T("karriere_kredit.nichts"), "")); yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z); yield break; }
+        if (a is null || l.All(x => x.Hoechstens < Stufen)) { z.Add(new(T("karriere_kredit.nichts"), "") { Unten = T("karriere_kredit.nein_" + K.Geld.Kreditnein(Ich)) }); yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z); yield break; }
         int Betrag(int s) => a.Hoechstens * s / Stufen; int m = Betrag(_stufe); z.Add(new(T("karriere_kredit.betrag"), M(m)) { Id = "betrag", Pfeile = r => { _stufe = r >= SeitenHilfe.Stelle ? r - SeitenHilfe.Stelle + 1 : Math.Clamp(_stufe + Math.Sign(r), 1, Stufen); _antwort = ""; }, Liste = Enumerable.Range(1, Stufen).Select(s => M(Betrag(s))).ToArray(), Stelle = _stufe - 1 });
-        z.Add(new(T("karriere_kredit.rate"), m > 0 ? T("karriere_kredit.rate_wert", ("m", M(K.Geld.Kreditrate(m, _jahre))), ("jahre", _jahre)) : "")); z.Add(new(T("karriere_kredit.zins"), T("karriere_kredit.prozent", ("zahl", F.Zahl(a.Zins * 100, a.Zins * 100 % 1 > .01 ? 1 : 0))))); z.Add(new(T("karriere_kredit.hoechstens"), M(a.Hoechstens)));
+        z.Add(new(T("karriere_kredit.rate"), m > 0 ? T("karriere_kredit.rate_wert", ("m", M(K.Geld.Kreditrate(m, _jahre))), ("jahre", _jahre)) : "") { Unten = m > 0 && K.Geld.Kreditmonate(m, _jahre) is var monate && monate < 12 * _jahre ? T("karriere_kredit.schon_nach", ("monate", monate)) : "" }); z.Add(new(T("karriere_kredit.zins"), T("karriere_kredit.prozent", ("zahl", F.Zahl(a.Zins * 100, a.Zins * 100 % 1 > .01 ? 1 : 0))))); z.Add(new(T("karriere_kredit.hoechstens"), M(a.Hoechstens)));
         var haus = K.Geld.KreditAufsHaus(Ich, m, _jahre); if (haus.Haftet) z.Add(new(T("karriere_kredit.haus_haftet"), "", "achtung"));
         yield return new Block("kredit", T("karriere_kredit.titel"), "breit", true, z, new Knopf("fragen", T("karriere_kredit.fragen"), () => Frag(m), m <= 0 ? T("karriere_kredit.nichts_jahre") : haus.PartnerSagtNein ? T("karriere_kredit.partner_nein") : "", true)) { Text = _antwort.Length > 0 ? new[] { _antwort } : Array.Empty<string>(), Wahl = new[] { new Wahlreihe(T("karriere_kredit.jahre"), l.Select(x => Zeigt("jahre" + x.Jahre, T(x.Jahre == 1 ? "karriere_kredit.ein_jahr" : "karriere_kredit.viele_jahre", ("zahl", x.Jahre)), () => _jahre = x.Jahre, x.Jahre == _jahre) with { Grund = x.Hoechstens < Stufen ? T("karriere_kredit.nichts_jahre") : "" }).ToArray()) } };
     }

@@ -1,0 +1,176 @@
+﻿using System;
+using System.Linq;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Leiten;
+using System.Text.Json.Nodes;
+using MountainMaster.Tests.Wert;
+
+namespace MountainMaster.Tests;
+
+/// <summary>FIX-15 Teil D: die Reste vom Prototyp.</summary>
+public static class Fix15DTests
+{
+    private static Expedition Ex(GanzeTour t) => t.Kern.Expedition!;
+
+    /// <summary>F22: Auch Seile, an denen niemand hängt und um die sich keiner kümmert, reißen Lawinen, Eis und Steine weg.</summary>
+    [Pruefung]
+    public static void F22_Seile_ohne_Leute_reissen_auch()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3); var k = t.Kern; var g = k.Gelaende!; var fix = k.Unterwegs.Fixseile; var heute = Ex(t).Heute;
+        // Seile an allen Routen außer der eigenen, dort kommt in diesen Wochen niemand vorbei
+        var eigene = Ex(t).Plan; int stellen = 0;
+        foreach (var r in g.Routen)
+            foreach (var st in Weg.Auf(g, r, k.Unterwegs.Regeln).Stellen.Where(s => s.Klettern)) { fix.Lege(st, heute); stellen++; }
+        var felder = fix.Stuecke.Select(s => s.Nr).ToHashSet(); int vorher = felder.Count;
+        Fix13BKnoepfeTests.Tage(t, 30);
+        int noch = fix.Stuecke.Count(s => felder.Contains(s.Nr));
+        Console.WriteLine($"       {stellen} Stellen, {vorher} Stücke, nach {Ex(t).Heute.DayNumber - heute.DayNumber} Tagen noch {noch}");
+        Ist.Wahr(noch < vorher * .97, "in 30 Tagen nimmt der Berg einen Teil mit");
+    }
+
+    /// <summary>F23: Kein Leiter schickt jemanden allein ohne Seil über Spalten, zu zweit geht es.</summary>
+    [Pruefung]
+    public static void F23_Niemand_allein_ueber_Spalten()
+    {
+        int nichtAllein = 0, zuZweit = 0;
+        foreach (int saat in new[] { 3, 4, 5 })
+        {
+            foreach (int wieviele in new[] { 1, 2 })
+            {
+                using var t = Fix13BKnoepfeTests.Everest(saat); var x = Ex(t); var wer = x.Da.Where(l => !l.M.Spieler && !l.Hochtraeger && l.Wo == 0 && l.Nummer != x.Leiter).Take(wieviele).Select(l => l.Nummer).ToArray();
+                x.Tag(wer.Select(n => new Tagesauftrag(n, Tagwerk.Runde, 0, 1, 7)).ToArray());
+                int oben = wer.Count(n => x.Von(n).Wo > 0 || x.Von(n).Runden > 0);
+                Console.WriteLine($"       Saat {saat}, {wieviele} geschickt: {oben} gegangen, Spalten {x.Berg.SpaltenOhneSeil(1, x.Heute)}");
+                if (wieviele == 1) nichtAllein += oben; else zuZweit += oben;
+            }
+        }
+        Ist.Gleich(0, nichtAllein, "allein geht keiner über die Spalten");
+        Ist.Wahr(zuZweit > 0, "zu zweit schon");
+    }
+
+    /// <summary>F23: Auf der Seite steht der Grund, und der Knopf OK schickt ihn nicht los.</summary>
+    [Pruefung]
+    public static void F23_Die_Seite_nennt_den_Grund()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t); t.Klick("aendern", ("gruppe", 1));
+        var auf = t.Werte["am_berg"]!.AsArray()[0]!; string grund = (string)auf["warnung"]!;
+        Console.WriteLine($"       {auf["name"]}: {grund}");
+        Ist.Wahr(grund.StartsWith("Not alone, ", StringComparison.Ordinal), "der Grund steht an der Aufgabe");
+        t.Klick("aufgabe", ("id", (string)auf["id"]!)); t.Klick("fertig");
+        Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.Morgen, t.Drueber ?? t.Seite, "OK schickt ihn nicht los");
+    }
+
+    /// <summary>F30: Funk hängt am Jahr und ist im Sturm halb so gut.</summary>
+    [Pruefung]
+    public static void F30_Funk_je_Jahr_und_Sturm()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t); var jahr = t.Kern.Welt!.Jahr;
+        Console.WriteLine($"       Jahr {jahr.Jahr}: je Versuch {x.FunkKommtDurch:0.00}, Meldung {x.FunkChance(false):0.000}, im Sturm {x.FunkChance(true):0.000}");
+        Ist.Wahr(x.FunkKommtDurch == jahr.FunkspruchKommtDurch, "der Wert des Jahres");
+        Ist.Wahr(x.FunkChance(true) < x.FunkChance(false) - .02, "im Sturm kommt weniger durch");
+    }
+
+    [Pruefung]
+    public static void F24_Eine_Erstbegehung_steht_danach_im_Buch()
+    {
+        using var k = KletterHilfe.Neu(3); Ist.Wahr(k.Betrete(Ort.Everest).Ok, "Gegend"); k.BaueWelt(1966, 3);
+        var buch = k.Tourwertung.Buch; var g = k.Gelaende!;
+        var ziel = (from o in g.Gipfel where buch.AmBerg(o).Begangen == 0 && buch.Gipfel(o).Id.Length > 0
+                    from r in g.Routen where r.Ziel == buch.Gipfel(o).Id && r.Felder.Length > 20 && !r.Versuch
+                    select (Ort: o, Route: r.Id)).First();
+        var b = new TourwertungTests.Buehne(Ort.Everest, 1966); var leute = new[] { 1, 2 };
+        Kern.Leiten.Tourverlauf Tour(int monat) => new TourwertungTests.Schreiber(b, new DateOnly(1966, monat, 3), false, g.Orte[ziel.Ort].Name, ziel.Route, (1, Kern.Leiten.Tourrolle.Teilnehmer), (2, Kern.Leiten.Tourrolle.Teilnehmer))
+            .Route(ziel.Route, leute).Oben(g.Orte[ziel.Ort].Name, leute).V;
+
+        var erste = Tour(5); k.NeueTour(erste);
+        var w = k.Tourwertung.Rechne(erste).Leute[0].Leistungen.SelectMany(l => l.Gipfel).First();
+        Ist.Wahr(w.Rekorde.Any(x => x.Stufe == Kern.Wert.Rekordstufe.Erster), "im eigenen Bericht ist es die Erstbegehung");
+        Ist.Gleich(0, k.Tourwertung.Buch.AmBerg(ziel.Ort).Begangen, "eingetragen wird erst, wenn die Tour abgelöst ist");
+
+        var zweite = Tour(10); k.NeueTour(zweite);
+        Ist.Gleich(1, k.Tourwertung.Buch.AmBerg(ziel.Ort).Begangen, "jetzt war jemand oben");
+        Ist.Wahr(!k.Tourwertung.Rechne(zweite).Leute[0].Leistungen.SelectMany(l => l.Gipfel).First().Rekorde.Any(x => x.Art == w.Rekorde[0].Art && x.Stufe == Kern.Wert.Rekordstufe.Erster), "die zweite Begehung ist keine erste");
+
+        string stand = System.Text.Json.JsonSerializer.Serialize(k.Speicherstand());
+        using var neu = KletterHilfe.Neu(1); neu.Betrete(Ort.Everest); neu.Uebernehme(System.Text.Json.JsonSerializer.Deserialize<Kern.Spielstand>(stand)!);
+        Ist.Wahr(neu.Tourwertung.Buch.AmBerg(ziel.Ort).Begangen >= 1, "nach dem Laden steht es noch im Buch");
+    }
+
+    [Pruefung]
+    public static void F25_Wer_nie_frei_allein_klettert_tut_es_nicht()
+    {
+        var summen = new int[2]; int gelaufen = 0;
+        foreach (var tour in Szenen.Szenentouren.Alle.Take(3))
+            foreach (long saat in new long[] { 1, 2 })
+                for (int mit = 0; mit < 2; mit++)
+                {
+                    using var k = Szenen.Szenentouren.Kern(tour, saat, Kern.Entscheiden.Spielweise.Selbst, 1, szenen: true); var t = k.Bergtour!;
+                    // Ohne Seil und Haken bleibt nur, ohne Seil zu klettern, oder gar nicht
+                    foreach (var l in t.Gruppen[0].Leute) { l.Geher.NieFreiAllein = mit == 1; l.Geher.Ausstattung[Teil.Seil] = null; l.Geher.Ausstattung[Teil.Felssicherung] = null; }
+                    Szenen.Szenentouren.Lauf(k);
+                    var ohne = t.Verlauf.Stuecke.Where(s => s.Seil == Seilart.OhneSeil && s.Art != Fortbewegung.Gehen && !s.Abwaerts).ToArray(); Console.WriteLine("       " + string.Join(", ", t.Verlauf.Stuecke.GroupBy(s => $"{s.Art}/{s.Seil}/{(s.Abwaerts ? "ab" : "auf")}").Select(g => g.Key + " " + g.Count())));
+                    summen[mit] += ohne.Length; gelaufen += t.Verlauf.Stuecke.Count;
+                    Console.WriteLine($"       {tour.Name} Saat {saat}, Zug {mit == 1}: {ohne.Length} Stücke hinauf frei allein, {t.Verlauf.Stuecke.Count} insgesamt");
+                }
+        Ist.Wahr(gelaufen > 0 && summen[0] > 0, "ohne den Zug geht er manches ohne Seil"); Ist.Gleich(0, summen[1], "mit dem Zug nie hinauf");
+    }
+
+    /// <summary>F26: Was ein anderer sagt, macht die eigene Schätzung enger (P238, die Tabelle im Konzept).</summary>
+    [Pruefung("gegend")]
+    public static void F26_Eine_zweite_Meinung_macht_die_Schaetzung_enger()
+    {
+        var w = new Kern.Welt.WeltAmBerg(Welt.JahrTests.Daten, Welt.Probenhilfe.Gelaende(Ort.Yosemite), 1970, 5);
+        var nose = w.Gelaende.Route("ROUTE_EL_CAPITAN_THE_NOSE")!;
+        Kern.Welt.EigeneKarte Bild(string name) { var k = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, name); k.Lerne(Enumerable.Range(0, w.Gelaende.N), 1, griffe: false); return k; }
+        var blick = new Kern.Welt.Blick(); var s = new double[w.Gelaende.N]; var h = new double[w.Gelaende.N];
+        (int Von, int Bis) Spanne(Kern.Welt.EigeneKarte k, int f) { k.Schaetze(blick, w.Regeln, 0, s, h); var a = k.Anzeige(f, blick, w.Regeln, s); return (a.Von, a.Bis); }
+
+        var war = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "war dort"); war.Lerne(nose.Felder, 3);
+        var ich = Bild("ich"); var grau = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "grau");
+        var felder = nose.Felder.Where(f => !ich.KenntGriffe(f) && w.Gelaende.Berg.Schwer[f] >= 3).Take(60).ToArray();
+        Ist.Wahr(felder.Length > 10, "schwere Stellen");
+        var vorher = felder.Select(f => Spanne(ich, f)).ToArray();
+        ich.ErzaehltVon(war); grau.ErzaehltVon(war);
+        var nachher = felder.Select(f => Spanne(ich, f)).ToArray();
+        int breitVor = vorher.Sum(x => x.Bis - x.Von), breitNach = nachher.Sum(x => x.Bis - x.Von);
+        Console.WriteLine($"       Breite vorher {breitVor}, nachher {breitNach}; Feld 0: {vorher[0]} -> {nachher[0]}, grau {Spanne(grau, felder[0])}, wahr {w.Gelaende.Berg.Schwer[felder[0]]:0.0}");
+        Ist.Wahr(breitNach < breitVor, "mit der Auskunft enger");
+        Ist.Wahr(felder.Select((f, i) => nachher[i].Bis - nachher[i].Von <= vorher[i].Bis - vorher[i].Von).All(x => x), "nirgends breiter");
+        var nur = felder.Select(f => Spanne(grau, f)).ToArray();
+        Ist.Wahr(nur.All(x => x.Bis - x.Von <= 2), "wer nichts weiß, bekommt seine Spanne");
+
+        // Auch gleich gut heißt nicht nutzlos: beide Spannen zusammen sind enger (der Fall aus dem Bericht)
+        var du = Bild("du"); var er = new Kern.Welt.EigeneKarte(w.Gelaende.Berg, "er"); er.Lerne(nose.Felder, 2, griffe: false);
+        var erst = felder.Select(f => Spanne(du, f)).ToArray(); du.ErzaehltVon(er);
+        int dann = felder.Sum(f => { var x = Spanne(du, f); return x.Bis - x.Von; });
+        Console.WriteLine($"       gleich gut: Breite vorher {erst.Sum(x => x.Bis - x.Von)}, nachher {dann}");
+        Ist.Wahr(dann < erst.Sum(x => x.Bis - x.Von), "auch eine gleich gute Auskunft hilft");
+
+        var neu = Kern.Welt.EigeneKarte.Laden(ich.Speichern(), w.Gelaende.Berg, new Kern.Welt.Szenewissen(w.Gelaende.Berg));
+        Ist.Wahr(felder.Select((f, i) => Spanne(neu, f) == nachher[i]).All(x => x), "nach dem Laden gleich");
+    }
+
+    /// <summary>F27: Schneegefahr kennt man nur bis zum nächsten Schnee oder Sturm, Seracs und Rinnen dauerhaft (P104, P168).</summary>
+    [Pruefung("gegend")]
+    public static void F27_Schneegefahr_kennt_man_nur_bis_zum_naechsten_Wetter()
+    {
+        var w = new Kern.Welt.WeltAmBerg(Welt.JahrTests.Daten, Welt.Probenhilfe.Gelaende(Ort.Everest), 1970, 5);
+        var g = w.Gelaende; var k = w.Karte(1);
+        var schnee = Enumerable.Range(0, g.N).Where(f => g.StufeLawine[f] > 0 && g.StufeStein[f] == 0 && g.StufeSerac[f] == 0 && k.Grau(f)).Take(200).ToArray();
+        var serac = Enumerable.Range(0, g.N).Where(f => g.StufeSerac[f] > 0 && k.Grau(f)).Take(200).ToArray();
+        Ist.Wahr(schnee.Length > 50 && serac.Length > 50, "beides gibt es");
+        int januar = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 1, 10)), maerz = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 3, 10));
+        var s = new double[g.N]; var h = new double[g.N];
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        k.Lerne(schnee.Concat(serac), 2);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        Ist.Wahr(schnee.Any(f => Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) > .01), "gesehen, also eigene Zahl");
+        var neu = Kern.Welt.EigeneKarte.Laden(k.Speichern(), g.Berg, k.Szene);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, maerz, s, h);
+        Ist.Wahr(w.GeschneitOderGestuermt(januar, maerz), "in zwei Monaten gab es Wetter");
+        Ist.Wahr(schnee.All(f => k.Gefahr(f) == Kern.Welt.Wissensstufe.Grau && Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) < .01), "Schnee: wieder unbekannt");
+        Ist.Wahr(serac.All(f => k.Gefahr(f) != Kern.Welt.Wissensstufe.Grau), "Seracs: gemerkt");
+        Ist.Wahr(schnee.All(f => k.Schwierigkeit(f) != Kern.Welt.Wissensstufe.Grau), "wie schwer es ist, weiß er noch");
+        Ist.Gleich(januar, neu.Speichern()["wetter_tag"]!.GetValue<int>(), "der Tag steht im Spielstand");
+    }
+}

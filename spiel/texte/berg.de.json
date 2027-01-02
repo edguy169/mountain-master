@@ -317,7 +317,9 @@
   "5": "{wer} rutscht {meter} im Schnee ab und kommt zum Halten. {Er} winkt, dass nichts passiert ist.",
   "6": "{wer} rutscht im Schnee aus, und {helfer} hält {ihn} am Seil.",
   "7": "{wer} setzt sich hin, rutscht, dreht sich auf den Bauch und bremst. {Er} bleibt liegen.",
-  "8": "{wer} bricht im Schnee ein Tritt weg, und {er} rutscht ein paar Meter. {Er} steht auf und klopft sich ab."
+  "8": "{wer} bricht im Schnee ein Tritt weg, und {er} rutscht ein paar Meter. {Er} steht auf und klopft sich ab.",
+  "9": "{wer} rutscht auf dem Firn aus. Du wirfst dich nach hinten, und das Seil hält {ihn}.",
+  "10": "{wer} rutscht weg. Du rammst den Pickel in den Schnee, dann kommt der Ruck. Du hältst {ihn}."
  },
  "berg.griff_bricht": {
   "1": "Rechts bricht dir ein Griff aus. Links hältst du dich, und den Stein wirfst du weit hinaus, am Seil vorbei.",
@@ -376,7 +378,9 @@
   "3": "Das Seil klemmt hinter einer Schuppe. Es dauert lange, bis es wieder frei ist.",
   "4": "Du ziehst, und das Seil kommt ein paar Meter. Dann bleibt es stecken.",
   "5": "Oben hat sich das Seilende verhängt. Mit mehr Kraft wird es nur schlimmer.",
-  "6": "Auch mit vollem Gewicht gibt das Seil nicht nach."
+  "6": "Auch mit vollem Gewicht gibt das Seil nicht nach.",
+  "7": "Das Seil kommt nicht herunter. Du kletterst noch einmal hinauf, findest den Knoten in einem Riss und löst ihn.",
+  "8": "Das Seil hängt fest, und hinauf musst du. Nach einer halben Stunde ist es frei."
  },
  "berg.seil_kuerzer": {
   "1": "Vom Seil sind noch {meter} übrig. Beim Abseilen sind die Stücke jetzt kürzer.",
@@ -432,7 +436,11 @@
   "4": "Am Stand wird gewechselt, die nächste Länge führt {wer}.",
   "5": "Jetzt steigt {wer} vor.",
   "6": "{wer} ordnet die Haken am Gurt und steigt los.",
-  "7": "Das Seil wird umgedreht, und {wer} geht vorn."
+  "7": "Das Seil wird umgedreht, und {wer} geht vorn.",
+  "8": "Du hast fürs Erste genug vom Vorsteigen. {wer} nimmt die Haken und geht voraus.",
+  "9": "Du bist nicht hinaufgekommen, jetzt versucht es {wer}.",
+  "10": "Vorsteigen kannst du nicht mehr. {wer} bindet sich vorn ein.",
+  "11": "Du gibst {wer} die Haken. Ab hier steigt {er} vor."
  },
  "berg.beinahe": {
   "1": "Du fällst {meter}, und das Seil hält. Du schaust auf deine Hände und Knie. Es ist noch alles heil.",
@@ -500,7 +508,8 @@
   "8": "Der Hang kommt ins Rutschen, und {wer} ist darauf. Man sieht einen Arm, dann einen Schuh, dann nur noch Schnee.",
   "9": "Der Schnee hat {wer} erfasst. Er trägt {ihn} weit hinunter, bis er steht.",
   "10": "{wer} will zur Seite hinauslaufen. Die Lawine ist schneller.",
-  "11": "Der Schnee holt {wer} ein. Zwei Schritte später ist {er} weg."
+  "11": "Der Schnee holt {wer} ein. Zwei Schritte später ist {er} weg.",
+  "12": "Du warst vorn, als der Hang gerissen ist. Der Schnee nimmt {wer} mit."
  },
  "berg.lawine_obenauf": {
   "1": "Der Schnee steht und wird um die Beine hart. Die Arme sind frei, und du fängst an zu graben.",
@@ -520,7 +529,8 @@
   "5": "{wer} liegt unter dem Schnee. Oben ist nichts zu sehen.",
   "6": "Die Lawine steht, und {wer} ist nicht da. Wo {er} zuletzt war, ist der Schnee glatt.",
   "7": "Auf Rufe antwortet {wer} nicht. {Er} muss irgendwo darunter liegen.",
-  "8": "{wer} ist verschüttet. {helfer} steckt einen Pickel dorthin, wo {er} zuletzt zu sehen war."
+  "8": "{wer} ist verschüttet. {helfer} steckt einen Pickel dorthin, wo {er} zuletzt zu sehen war.",
+  "9": "{wer} ist verschüttet. Du hast gesehen, wo {er} verschwunden ist, und steckst dort den Pickel in den Schnee."
  },
  "berg.graben": {
   "1": "Ihr grabt mit den Händen und mit den Pickeln. Der Schnee ist so fest, dass er in Brocken herauskommt.",
@@ -586,7 +596,9 @@
   "3": "Ein Schritt, und du bist drin. Das Seil hält, und über dir ist ein Loch, durch das Licht kommt.",
   "4": "{wer} bricht ein und fällt {meter} in eine Spalte. {helfer} liegt im Schnee und hält das Seil.",
   "5": "{wer} ist bis zu den Schultern verschwunden. Beide Arme liegen auf dem Rand, und das Seil ist straff.",
-  "6": "Unter {wer} gibt der Schnee nach. Das Seil schneidet tief in den Rand, aber es hält."
+  "6": "Unter {wer} gibt der Schnee nach. Das Seil schneidet tief in den Rand, aber es hält.",
+  "7": "{wer} bricht ein und stürzt {meter} tief in eine Spalte. Du liegst im Schnee und hältst das Seil.",
+  "8": "Unter {wer} bricht der Schnee. Das Seil reißt dich um, aber du stemmst die Füße ein und hältst {ihn}."
  },
  "berg.in_der_spalte": {
   "1": "Du stürzt {meter} tief in die Spalte. Hier unten ist es blau, und es tropft.",
@@ -608,7 +620,9 @@
   "8": "{wer} ist wieder draußen. {Er} war {stunden} Stunden dort unten.",
   "9": "{wer} kommt über den Rand, und zwei Hände haben {ihn} am Kragen.",
   "10": "{wer} ist aus der Spalte heraus. {Er} zittert und will etwas Heißes trinken.",
-  "11": "Am Rand erscheint ein Pickel, dann die Mütze von {wer}. {Er} ist heraus."
+  "11": "Am Rand erscheint ein Pickel, dann die Mütze von {wer}. {Er} ist heraus.",
+  "12": "Du ziehst lange. Dann kriecht {wer} über den Rand, und ihr bleibt beide erst einmal liegen.",
+  "13": "Dein Flaschenzug hält. Handbreit um Handbreit bringst du {wer} herauf."
  },
  "berg.spalte_fest": {
   "1": "Du hast es immer wieder versucht. Das Eis ist zu glatt, und zum Ziehen ist niemand da.",
@@ -628,7 +642,8 @@
   "3": "Du fällst, und dann fällt noch jemand auf dich. Das Seil liegt in Schlingen herum.",
   "4": "{wer} bricht ein, und {helfer} kann das Seil nicht halten. Jetzt liegen sie zu zweit unten.",
   "5": "{wer} stürzt in die Spalte und reißt den Nächsten am Seil mit hinein.",
-  "6": "Erst ist {wer} weg, dann läuft das Seil über den Schnee, und dann ist auch der Nächste weg."
+  "6": "Erst ist {wer} weg, dann läuft das Seil über den Schnee, und dann ist auch der Nächste weg.",
+  "7": "{wer} bricht ein, und du kannst das Seil nicht halten. Jetzt liegt ihr beide unten."
  },
  "berg.randkluft": {
   "1": "Zwischen Eis und Fels ist ein Spalt, zum Springen zu breit. An einer Stelle ist er mit Schnee gefüllt.",
@@ -643,7 +658,8 @@
   "4": "Du bist zu nah an der Kante gegangen. Die Wechte ist weg, und du hängst dort, wo sie war.",
   "5": "Unter {wer} bricht die Wechte. {helfer} wirft sich auf die andere Seite, und das Seil hält.",
   "6": "Ein langes Stück vom Grat bricht mit {wer} hinunter. Das Seil hat {ihn} gehalten.",
-  "7": "Auf einmal ist {wer} nicht mehr auf dem Grat. Dann hört man {ihn} unter der Kante, am Seil."
+  "7": "Auf einmal ist {wer} nicht mehr auf dem Grat. Dann hört man {ihn} unter der Kante, am Seil.",
+  "8": "Unter {wer} bricht die Wechte. Du springst auf der anderen Seite vom Grat, und das Seil hält."
  },
  "berg.blitz": {
   "1": "Neben dir schlägt der Blitz ein. Als du wieder etwas siehst, liegst du auf dem Rücken und spürst die Beine nicht.",
@@ -1263,7 +1279,9 @@
   "3": "Die Medizin ist bitter. Du wartest, dass sie wirkt.",
   "4": "{helfer} gibt {wer} die Medizin und stützt beim Trinken den Kopf.",
   "5": "{wer} hat das Mittel bekommen. Es verschafft nur etwas Zeit.",
-  "6": "{wer} bekommt ein Mittel gegen die Höhe. {Er} fragt nicht, was es ist."
+  "6": "{wer} bekommt ein Mittel gegen die Höhe. {Er} fragt nicht, was es ist.",
+  "7": "Du gibst {wer} das Mittel und wartest, bis {er} es geschluckt hat.",
+  "8": "Du suchst mit der Lampe die richtige Schachtel, und {wer} bekommt das Mittel."
  },
  "berg.tabletten": {
   "1": "Du schluckst eine Schmerztablette ohne Wasser. In einer halben Stunde wird es leichter.",
@@ -1494,7 +1512,8 @@
   "26": "Du hängst dir noch zwei Haken an den Gurt, denn hier wird es schwer.",
   "27": "„Wie lang ist das?“, fragt {wer}. {meter}, und schwer.",
   "28": "{wer} will mehr Seil und dann wieder weniger. Das Stück macht {ihm} Sorgen.",
-  "29": "{wer} pfeift durch die Zähne, als {er} das nächste Stück sieht."
+  "29": "{wer} pfeift durch die Zähne, als {er} das nächste Stück sieht.",
+  "30": "Hier gehst du voraus. {wer} hat das Seil und schaut zu dir hinauf."
  },
  "berg.stelle_schwerer_als_gedacht": {
   "1": "Es ist schwerer, als es aussah. Der gute Griff dort oben ist nur ein dunkler Fleck am Fels.",
@@ -1820,7 +1839,9 @@
   "13": "{wer} macht die Spur. Dahinter geht es leichter, aber leicht nicht.",
   "14": "{wer} spurt, ohne aufzuschauen.",
   "15": "{wer} bleibt vorn stehen, stützt sich auf den Pickel und stapft dann weiter.",
-  "16": "{wer} stapft voraus. {Er} ist schon eine ganze Weile vorn."
+  "16": "{wer} stapft voraus. {Er} ist schon eine ganze Weile vorn.",
+  "17": "{wer} geht an dir vorbei nach vorn und spurt jetzt.",
+  "18": "Du trittst zur Seite und lässt {wer} durch. Hinter {ihm} geht es viel leichter."
  },
  "berg.spuren_wechsel": {
   "1": "Jetzt gehst du vorn. {zuletzt} tritt zur Seite und lässt dich vorbei.",
@@ -1828,7 +1849,9 @@
   "3": "Du übernimmst die Spur. Wer vorher vorn war, hat genug.",
   "4": "{wer} löst {zuletzt} beim Spuren ab.",
   "5": "Jetzt spurt {wer}.",
-  "6": "{wer} geht wortlos vorbei und spurt weiter."
+  "6": "{wer} geht wortlos vorbei und spurt weiter.",
+  "7": "{wer} löst dich vorn ab. Du stützt dich auf den Pickel, bis {er} vorbei ist.",
+  "8": "Für dich reicht es fürs Erste, und {wer} geht nach vorn."
  },
  "berg.fremde_spur": {
   "1": "Im Schnee sind Fußspuren, und es sind nicht deine.",
@@ -2321,11 +2344,14 @@
   "1": "Der Regen ist durch alles durch. Wenn du die Zehen bewegst, ist Wasser dazwischen.",
   "2": "Seit Stunden liegst du mit dem Bauch am nassen Fels, und jetzt ist auch der Pullover durch.",
   "3": "Du bist nass bis auf die Haut.",
-  "4": "Du wringst die Handschuhe aus. Zwei Minuten später sind sie so schwer wie vorher.",
+  "4": "Du wringst die Ärmel aus. Zwei Minuten später sind sie so schwer wie vorher.",
   "5": "{wer} läuft der Regen aus den Hosenbeinen.",
   "6": "{wer} ist völlig durchnässt und zittert.",
   "7": "{wer} dreht den Schuh um, und Wasser kommt heraus.",
-  "8": "{wer} hat keinen trockenen Faden mehr am Leib."
+  "8": "{wer} hat keinen trockenen Faden mehr am Leib.",
+  "9": "Bei {wer} quatscht es bei jedem Schritt.",
+  "10": "{wer} zieht die Jacke aus und wringt sie aus. Viel hilft es nicht.",
+  "11": "Das Wasser läuft {wer} den Rücken hinunter und unten wieder heraus."
  },
  "berg.hunger": {
   "1": "Du hast Hunger. Du drehst den Essensbeutel um und isst die Krümel.",
@@ -2412,7 +2438,8 @@
   "4": "{wer} sitzt nur noch da. Seit dem, was mit {um_wen} war, hat {er} kein Wort gesagt.",
   "5": "{wer} sitzt da und schaut geradeaus. {Er} antwortet nicht.",
   "6": "{wer} bekommt eine Jacke umgelegt. {Er} scheint es nicht zu merken.",
-  "7": "{wer} kann nicht weiter. Verletzt ist {er} nicht, aber {er} steht nicht auf."
+  "7": "{wer} kann nicht weiter. Verletzt ist {er} nicht, aber {er} steht nicht auf.",
+  "8": "{wer} sitzt nur da und schaut dich an. Seit es passiert ist, hat {er} kein Wort gesagt."
  },
  "berg.panik": {
   "1": "Du kannst den Fels nicht loslassen. Die Finger gehen nicht auf.",
@@ -2441,7 +2468,9 @@
   "5": "{helfer} hat {wer} beruhigt. {Er} steht wieder auf eigenen Füßen.",
   "6": "{wer} hat sich gefangen. {Er} sagt Entschuldigung, zu niemand Bestimmtem.",
   "7": "{wer} macht die Augen auf und will Wasser. Es ist vorbei.",
-  "8": "{wer} lässt los, erst die eine Hand, dann die andere."
+  "8": "{wer} lässt los, erst die eine Hand, dann die andere.",
+  "9": "Du redest mit {wer}, bis {er} ruhiger atmet. {Er} kann weitergehen.",
+  "10": "{wer} hält sich eine Weile an deinem Ärmel fest und lässt dann los. Es ist vorbei."
  },
  "berg.beruhigt": {
   "1": "Du hältst {wen} an den Schultern und redest von etwas anderem. Nach einer Weile nickt {er_wen}.",
@@ -2539,7 +2568,10 @@
   "2": "{wer} gibt {helfer} die letzte Zigarette. Das ist der Dank.",
   "3": "{wer} bedankt sich, leise und nur einmal.",
   "4": "{wer} hat nicht vergessen, wer geholfen hat, und sagt es auch.",
-  "5": "„Sonst würde ich nicht hier sitzen“, sagt {wer}."
+  "5": "„Sonst würde ich nicht hier sitzen“, sagt {wer}.",
+  "6": "{wer} kommt zu dir und sagt danke.",
+  "7": "{wer} gibt dir {sein} letztes Stück Schokolade. So bedankt {er} sich.",
+  "8": "{wer} sagt nicht viel, trägt aber für den Rest des Tages dein Seil."
  },
  "berg.last_abgenommen": {
   "1": "Du nimmst {kilo} aus dem Rucksack von {wen} und packst sie in deinen. {Er_wen} wehrt sich, aber nicht lange.",
@@ -2560,7 +2592,10 @@
   "5": "Es gab eine Warnung, und ihr seid trotzdem weitergegangen.",
   "6": "Ihr redet darüber, ob es richtig war weiterzugehen. Zu einem Ergebnis kommt ihr nicht.",
   "7": "Weiterzugehen wollten nicht alle. Gesagt wurde es vorher.",
-  "8": "Die Warnung fällt dir wieder ein. Sie war ernst gemeint."
+  "8": "Die Warnung fällt dir wieder ein. Sie war ernst gemeint.",
+  "9": "Du hattest davor gewarnt. Diesmal ist es gut gegangen.",
+  "10": "Du wolltest nicht weiter, und niemand hat auf dich gehört.",
+  "11": "Du hattest gesagt, dass es schiefgeht. Jetzt redet niemand davon."
  },
  "berg.umkehr_war_richtig": {
   "1": "Das Wetter ist da. Dort, wo du jetzt wärst, sieht man nichts mehr.",
@@ -2669,7 +2704,7 @@
  },
  "berg.will_biwakieren": {
   "1": "Du willst hier über Nacht bleiben.",
-  "2": "Du willst hier bleiben. Die Beine machen heute nicht mehr mit.",
+  "2": "Du willst hier bleiben, bis es besser weitergeht.",
   "3": "Schluss für heute. Ich bleibe die Nacht hier.",
   "4": "Im Dunkeln klettere ich nicht. Wir bleiben hier.",
   "5": "Da gehe ich nicht weiter. Ich würde biwakieren.",
@@ -2678,16 +2713,18 @@
   "8": "Wenn wir zusammenrücken, ist hier Platz für alle.",
   "9": "Du willst dich eingraben.",
   "10": "Graben wir uns ein. Ich hab genug davon.",
-  "11": "Hier kann man sich hinlegen, und was danach kommt, weiß niemand. Du würdest bleiben.",
+  "11": "Hier ist Platz für ein Biwak, und was danach kommt, weiß niemand. Du würdest bleiben.",
   "12": "Der Platz ist gut genug. Ob es einen besseren gibt, wissen wir nicht.",
   "13": "Für heute reicht die Kraft nicht mehr. Du willst biwakieren.",
-  "14": "Ich bin nass und müde. Holen wir den Biwaksack heraus.",
+  "14": "Ich bin nass und mir ist kalt. Holen wir den Biwaksack heraus.",
   "15": "Ich weiß, es ist früh. Ich würde trotzdem bleiben.",
   "16": "Zum Weitergehen ist es zu spät. Ich bin fürs Bleiben.",
   "17": "Frieren werden wir überall. Dann können wir auch gleich hier bleiben.",
   "18": "Du schaust dich nach einem Platz um, an dem man sich anbinden und schlafen kann.",
   "19": "Wir hören auf, solange wir noch die Kraft haben, es ordentlich zu machen.",
-  "20": "Schlecht schlafen werden wir sowieso. Bringen wir es hier hinter uns."
+  "20": "Weiter oben wird es auch nicht besser. Dann können wir gleich hier bleiben.",
+  "21": "Ich bin für ein Biwak. Weitergehen können wir, wenn es besser aussieht.",
+  "22": "Wir könnten hier bleiben und den Biwaksack herausholen."
  },
  "berg.will_umweg": {
   "1": "Da willst du nicht durch. Lieber außen herum.",
@@ -3478,17 +3515,27 @@
   "5": "Das Depot ist nicht zu finden. Es muss ohne die Sachen gehen."
  },
  "berg.ruhetag": {
-  "1": "Ein Ruhetag. Du wäschst Socken und hängst sie auf. Trocken werden sie nicht.",
+  "1": "Ein Ruhetag. Du wäschst Socken und hängst sie auf. Am Abend sind sie steif.",
   "2": "Du schläfst, bis du von selbst aufwachst.",
   "3": "Du schreibst einen Brief und streichst die Hälfte wieder durch.",
   "4": "Heute tust du nichts, und zu Mittag hast du genug davon.",
   "5": "Du schneidest dir die Zehennägel. Mehr hast du heute nicht vor.",
-  "6": "Du fettest die Schuhe ein und schleifst die Steigeisen.",
+  "6": "Du fettest die Schuhe ein und nähst einen Knopf an.",
   "7": "Ein freier Tag. Du isst dreimal, und am Abend noch einmal.",
   "8": "Du liegst da und liest in einem Buch, bei dem die letzten Seiten fehlen.",
-  "9": "Du liegst in der Sonne und verbrennst dir die Fußsohlen.",
+  "9": "Du sitzt in der Sonne und tust nichts, bis sie weg ist.",
   "10": "Es regnet, und du bist froh, dass du nirgendwohin musst.",
-  "11": "Es wird um den Abwasch Karten gespielt."
+  "11": "Es wird um den Abwasch Karten gespielt.",
+  "12": "Du zählst die Vorräte noch einmal und kommst auf dieselbe Zahl wie gestern.",
+  "13": "Du nähst einen Riss in der Hose zu und findest dabei noch einen.",
+  "14": "Du schreibst das Tagebuch nach. Vier Tage haben gefehlt.",
+  "15": "Du schläfst, isst und schläfst wieder. Am Abend geht es den Beinen besser.",
+  "16": "Du wäschst dir die Haare in einem Topf, aus dem es abends wieder Suppe gibt.",
+  "17": "Du nimmst den Kocher auseinander, putzt ihn, und eine Schraube bleibt übrig. Er brennt trotzdem.",
+  "18": "Heute kümmerst du dich um die Füße. Drei Blasen, und eine ist offen.",
+  "19": "Du breitest alles aus, und am Abend ist der Löffel wieder da, den du gesucht hast.",
+  "20": "Eine Stunde lang streitet ihr über die beste Suppe der Welt. Niemand gibt nach.",
+  "21": "Ihr schneidet euch gegenseitig die Haare. Einen Spiegel gibt es nicht."
  },
  "berg.ausruestung_geflickt": {
   "1": "Am Steigeisen wird ein Riemen genäht, mit Ahle und gewachstem Faden.",
@@ -3591,11 +3638,12 @@
   "36": "{wer} gibt {wen} eine Aufgabe.",
   "37": "{wer} erklärt {wen}, was zu tun ist. {wen} zieht schon die Schuhe an.",
   "38": "{wer} schaut in die Runde und zeigt auf {wen}.",
-  "39": "Es gibt Arbeit, und {wer} gibt sie {wen}."
+  "39": "Es gibt Arbeit, und {wer} gibt sie {wen}.",
+  "40": "{wer} schickt euch beide los, dich und {wen}."
  },
  "berg.auftrag_abgelehnt": {
   "1": "Du sagst {wen}, dass es zu gefährlich ist. Du machst das nicht.",
-  "2": "Du sagst {wen} ab. Das muss jemand anderer machen.",
+  "2": "Du sagst {wen} ab. Das muss jemand anders machen.",
   "3": "{wen} hat eine Aufgabe für dich, und du lehnst ab.",
   "4": "„Nein“, sagst du zu {wen}. Es wird still.",
   "5": "{wer} will nicht. {Er} sagt es dir und bleibt sitzen.",
@@ -3604,7 +3652,7 @@
   "8": "Du gibst {wer} eine Aufgabe. {Er} schüttelt den Kopf.",
   "9": "{wer} hört dir zu. Dann sagt {er}, dass {er} das nicht macht.",
   "10": "{wer} sagt zu {wen}, es reicht. Heute geht {er} nicht.",
-  "11": "{wer} macht es nicht, es ist zu gefährlich. {wen} muss jemand anderen fragen.",
+  "11": "{wer} macht es nicht, es ist zu gefährlich. {wen} muss jemand anders fragen.",
   "12": "{wer} lehnt den Auftrag von {wen} ab.",
   "13": "{wer} sagt nein, und {wen} schreibt einen anderen Namen auf die Liste.",
   "14": "{wer} und {wen} reden vor dem Zelt. {wer} wird es nicht machen."
@@ -3628,7 +3676,9 @@
   "6": "{wer} und {mit} gehen zum Gipfel.",
   "7": "{wer} ist im Gipfelteam.",
   "8": "{wer} geht zum Gipfel. {Er} packt sofort und nimmt die Hälfte wieder heraus.",
-  "9": "Die Wahl ist auf {wer} gefallen. {Er} sagt nichts und geht kurz vor das Zelt."
+  "9": "Die Wahl ist auf {wer} gefallen. {Er} sagt nichts und geht kurz vor das Zelt.",
+  "10": "{wer} und du, ihr geht zum Gipfel.",
+  "11": "{wer} ist im Gipfelteam, und du bist es auch."
  },
  "berg.nicht_im_gipfelteam": {
   "1": "Zum Gipfel gehst du nicht. Andere sind im Augenblick stärker.",
@@ -3646,14 +3696,17 @@
  },
  "berg.versprechen_gebrochen": {
   "1": "Du hast {um_wen} den Gipfel versprochen. {Er_um_wen} ist nicht fit genug, und du nimmst es zurück.",
-  "2": "Du hast {um_wen} dein Wort gegeben. Jetzt geht jemand anderer.",
+  "2": "Du hast {um_wen} dein Wort gegeben. Jetzt geht jemand anders.",
   "3": "Du musst ein Versprechen zurücknehmen. Es geht um den Gipfel.",
   "4": "Einen Platz im Gipfelteam hast du versprochen und jetzt anders vergeben. Gute Worte dafür findest du nicht.",
   "5": "{wer} hat {um_wen} den Gipfel versprochen. Daraus wird nichts, {um_wen} ist nicht fit genug.",
   "6": "{wer} hat {um_wen} den Gipfel versprochen. Jetzt geht jemand, der stärker ist.",
-  "7": "{wer} hält ein Versprechen nicht. Ein Platz im Gipfelteam geht an jemand anderen.",
+  "7": "{wer} hält ein Versprechen nicht. Ein Platz im Gipfelteam geht an jemand anders.",
   "8": "{wer} nimmt ein Versprechen zurück und schaut dabei auf die Liste. Es geht um den Gipfel.",
-  "9": "Es gab ein Versprechen wegen des Gipfels. {wer} sagt, das gilt nicht mehr."
+  "9": "Es gab ein Versprechen wegen des Gipfels. {wer} sagt, das gilt nicht mehr.",
+  "10": "{wer} hatte dir den Gipfel versprochen. Jetzt heißt es, du bist nicht fit genug, und daraus wird nichts.",
+  "11": "{wer} hatte dir den Gipfel versprochen. Jetzt geht jemand, der stärker ist.",
+  "12": "{wer} hatte es dir versprochen, und jetzt geht jemand anders."
  },
  "berg.posten_frei": {
   "1": "{um_wen} fällt als Arzt aus. Jemand muss sich um die Apotheke kümmern.",
@@ -3662,9 +3715,12 @@
   "4": "Einen Arzt gibt es jetzt nicht mehr.",
   "5": "Am Funkgerät sitzt jetzt niemand mehr.",
   "6": "Um die Seile kümmert sich jetzt niemand mehr.",
-  "7": "Eine Aufgabe ist frei geworden, die bisher jemand anderer gemacht hat.",
+  "7": "Eine Aufgabe ist frei geworden, die bisher jemand anders gemacht hat.",
   "8": "Jemand fällt aus, und die Arbeit bleibt. Wer macht sie jetzt?",
-  "9": "Ein Posten ist frei. Wer ihn übernimmt, ist noch offen."
+  "9": "Ein Posten ist frei. Wer ihn übernimmt, ist noch offen.",
+  "10": "Arzt kannst du nicht mehr sein. Um die Apotheke muss sich jemand anders kümmern.",
+  "11": "Um den Funk kannst du dich nicht mehr kümmern.",
+  "12": "Den Posten übernimmst jetzt du."
  },
  "berg.erzaehlt_vom_berg": {
   "1": "{wer} erzählt von einem Berg und zeichnet ihn auf die Rückseite von einem Etikett.",
@@ -3678,7 +3734,7 @@
   "3": "Das Ziel geht nicht mehr. Die einen reden vom Heimfahren, die anderen von einem anderen Berg."
  },
  "berg.partner_faellt_aus": {
-  "1": "{wer} kann nicht mitkommen. Du brauchst jemand anderen, oder du bleibst hier.",
+  "1": "{wer} kann nicht mitkommen. Du brauchst jemand anders, oder du bleibst hier.",
   "2": "{wer} fällt aus. Du stehst da mit dem einen Ende vom Seil.",
   "3": "{wer} sagt dir, dass es nicht geht. Du musst ohne {ihn} gehen oder gar nicht.",
   "4": "{wer} fällt aus, und {wen} hat jetzt niemanden, um mitzugehen.",
@@ -3765,7 +3821,10 @@
   "3": "{wer} lässt {um_wen} auf einer Linie gehen. Es geht nicht. {um_wen} muss sofort hinunter.",
   "4": "{wer} steckt das Hörrohr ein. „Hier oben kann man das nicht behandeln. Hinunter.“",
   "5": "{wer} sagt, dass man hier oben nichts mehr tun kann. Es muss hinuntergehen.",
-  "6": "Der Rat ist eindeutig. {wer} will, dass der Kranke hinuntergebracht wird."
+  "6": "Der Rat ist eindeutig. {wer} will, dass der Kranke hinuntergebracht wird.",
+  "7": "{wer} hat dich untersucht. Du musst hinunter, so bald wie möglich.",
+  "8": "{wer} hört dir die Brust ab. In der Lunge ist Wasser, und da hilft nur der Abstieg.",
+  "9": "{wer} lässt dich auf einer Linie gehen, und es gelingt dir nicht. Du musst sofort hinunter."
  },
  "berg.fernglas": {
   "1": "Nach langer Zeit am Fernglas hast du eine Linie gefunden, die gehen könnte.",
@@ -3873,7 +3932,8 @@
   "5": "{zuletzt} ist tot. Ab jetzt führt {wer}.",
   "6": "{wer} führt jetzt.",
   "7": "{wer} übernimmt die Leitung. Gedrängt hat {er} sich nicht danach.",
-  "8": "Jemand muss entscheiden, und ab jetzt ist das {wer}."
+  "8": "Jemand muss entscheiden, und ab jetzt ist das {wer}.",
+  "9": "Du hast die Leitung abgegeben. Ab jetzt führt {wer}."
  },
  "berg.gipfelgang_abgesagt": {
   "1": "Dafür reicht die Kraft nicht. Du sagst den Gang zum Gipfel ab.",

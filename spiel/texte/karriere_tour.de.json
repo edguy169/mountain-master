@@ -74,6 +74,10 @@
   "karriere_tour.gemerkt": "Gemerkt. Du findest sie unter Ideen.",
   "karriere_tour.anderer_berg": "Anderer Berg",
   "karriere_tour.in_3d": "Routen in 3D",
+  "karriere_tour.kein_3d": "Für diese Reise gibt es keine 3D-Karte.",
+  "karriere_tour.strecke": "Strecke",
+  "karriere_tour.abenteuer": "Lange Wege ohne Klettern",
+  "karriere_tour.abenteuer_ab": "Dorthin kommt man erst ab {jahr}.",
   "karriere_tour.keine_karte": "Von diesem Berg gibt es noch keine Karte.",
   "karriere_tour.meinung": "Was {name} denkt",
   "karriere_tour.alles_da": "Nichts spricht dagegen.",
@@ -95,5 +99,11 @@
  "karriere_tour.wand_offen": "Gerade durch diese Wand ist noch niemand geklettert.",
  "karriere_tour.wert_szene": "etwa {ansehen} in der Szene",
  "karriere_tour.mit": "Mit {namen}.",
- "karriere_tour.zu_fuss_ruhe": "dann {tage} zu Fuß und {ruhe} Rast"
+ "karriere_tour.zu_fuss_ruhe": "dann {tage} zu Fuß und {ruhe} Rast",
+  "karriere_tour.zu_wenig": "Das Geld reicht nicht.",
+  "karriere_tour.kaufen_teil": "Einen Teil kaufen, {m}",
+  "karriere_tour.reicht_nicht": "Für {was} reicht das Geld nicht.",
+  "karriere_tour.gibt_nicht": "{was} gibt es hier nicht.",
+  "karriere_tour.kader_stellt": "Stellt der Kader.",
+  "karriere_tour.ist_bestellt": "Bestellt, ist unterwegs."
 }

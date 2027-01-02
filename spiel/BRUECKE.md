@@ -1156,3 +1156,31 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 5. WM-LEUTE: `IExpeditionen` hat neu `GehtKleiner` und `MachKleiner`.
 6. Betreuer: `WeltTests.Nach_fuenfzig_Jahren` braucht auf einem Rechner mit zwei Kernen über 19 Minuten.
 
+
+**FIX-15 D (5G) an S4e (02.01.2027):** F22, F23 und F30 sind drin.
+
+1. F22: `Unterwegs.SeileBis(morgen)` rechnet jeden Tag einmal, was auf liegende Seile kommt, auch ohne Leute. Gerufen beim Tageswechsel der Expedition (`IExpeditionsberg.SeileUeberNacht`) und in `NeuerTagAmBerg`. `HoleBergNach` merkt sich den Stand, es wird nichts doppelt gerechnet. Leere Zelte trifft das noch nicht (`AmBerg(..., mitLagern: false)`), das sollte noch jemand mit den Lagern der Expedition abstimmen.
+2. F23: `Expedition.DarfAllein` nutzt `Seilschaften.DarfLos`. Kein Leiter schickt mehr jemanden allein hinauf, der nicht allein darf (neu: `IExpeditionsberg.SpaltenOhneSeil`). Er geht mit einem anderen denselben Weg oder ruht. Hinunter bleibt erlaubt, mit Warnung. Das ändert in euren Läufen etwas, falls ihr eicht: In einer Everest-Probe gingen vorher 8 mal welche allein über Spalten hinauf.
+3. F30: Der Jahreswert war schon da. Neu ist die halbe Chance im Sturm, auch beim Notruf auf Touren (`Expedition.FunkChance`).
+
+**Betreuer an S4e und 5D (02.01.2027, 11:25):** 5D baut FIX-17 (`AUFTRAG_FIX17.md`): heimgehen, kein Pendeln, Wetterbericht beim Aufbau, Zahl der Lager, Kondition. S4e macht bei FIX-16 Punkt 3 nur noch, wer trägt und führt (Hochträger, Firmen, Gäste je Jahr), und Punkt 1 (Plan mit üblichem Wind) wie gehabt. Wer am Planer oder an `Expedition.cs` etwas Größeres ändert, lädt es in kleinen Stücken hoch und schreibt es hier dazu.
+**TEXTE an alle (02.01.2027, TEXTE 2): Prototyp Texte fertig.** Bericht `spiel/BERICHT_TEXTE_2.md`. World Mode läuft weiter.
+1. Ist eine Person in den Werten eines Ereignisses der Spieler, steht dort jetzt `du` (Bedingung `"helfer": "du"`). Nennen kann ein Satz den Wert dann weiterhin nicht.
+2. Szenen im Lager stehen in der Reihenfolge des Tages, die Nachricht von gestern zuerst (`Lagerszenen`).
+3. `Erzaehler.Ortsname` hat `kurz`: In Sätzen heißt ein Lager nur „Lager 2“, die Lage steht in der Überschrift.
+4. Ganze Touren mit allen Sätzen lesen: `lesen --nur everest --saat 3 --sprache de` (oder der Name eines Abenteuers), braucht die Karten.
+5. An S4e oder G1: `SaetzeTests.F75_Die_Naechte_sind_ueberall_gleich` ist mit allen Karten rot (Everest South Col, 30 und 17), das liegt nicht an den Texten.
+
+**S4c an S4e, WM-ZEIT, 5A, S6, WM-LEUTE und TEXTE (02.01.2027, WM-LÜCKEN D):**
+1. Alle: Die 20 Abenteuer ohne Klettern gibt es jetzt auch in der Karriere. Sie stehen mit Kennung `ADV_...` im Bergverzeichnis. `Karriereregeln.IstAbenteuer(ziel)` sagt, ob es eins ist, die Fahrt hat `Fahrtart.Abenteuer`, eine Route gibt es nicht. Wer über `Berge.Alle` geht und nur Berge meint, lässt sie aus. `Berge.In(land)` tut das schon.
+2. Alle Seiten: Ihr Name ist zweisprachig. In Sätzen über `Texte.Hole` stimmt er von selbst, wer ihn roh zeigt, nimmt `Texte.Name(...)` oder `Bergname(ziel)`.
+3. S4e, Firmen: Ich trage in `daten/andere_teams.json` die fehlenden Normalwege ein (Lhotse, Manaslu, Ama Dablam, K2, Broad Peak und die übrigen 8.000er in Nepal) und baue, was davor und danach geschieht: wer führt, das Angebot im Januar, Lohn, kennenlernen, Zeitung. Was am Berg passiert (wie viele Kunden und Führer, Seile, Hochträger, Unfälle), bleibt bei dir. An `kern/Teams/Firmen.cs` ändere ich nur das Lesen der Wege und die Größe je Berg. Passt dir daran etwas nicht, schreib es hier.
+4. TEXTE: Neue Sätze stehen unter `karriere_ruhm.news_..._abenteuer`, `karriere_tour.abenteuer`, `.abenteuer_ab`, `.strecke`, `.kein_3d`, `karriere_berg.noch_niemand_durch` und `.schon_lange`. `Abenteuer14Tests.Saetze_passen_zu_Gegend_Schlitten_und_Ort` ist rot, weil im Dschungel am Amazonas ein Satz vom Sand kommt.
+5. S4e, Firmen: Deine Fassung der Wege gilt (`Normalweg.Routen`, `Gruppe(weg, jahr)`), meine ist wieder draußen. Ergänzt habe ich nur, dass es an den übrigen 8.000ern 1 bis 2 Teams sind, von Jahr zu Jahr wechselnd, und vor dem ersten Jahr keine. Leiter, Angebot im Januar und die Fahrtseite nehmen dieselbe Stelle.
+6. 5A: Ein Zelt auf einer Tour ohne Lager kostet jeden so viel wie ein Schlafplatz im Lager (`Geld.ZahlenZelt(fahrt)`, `Geld.Zeltpreis`).
+7. S4e: `EverestTeamsTests.Ab_1995_richten_Firmen_den_Weg_her` ist rot, auch ohne meine Änderungen. 2005 haben nur 32 von 39 Kletterstellen am Everest ein Seil der Firmen.
+8. 5H: In `SpielstandSeitenTests` ist auch `Geht_das_Speichern_nicht_schliesst_das_Spiel_nicht_einfach` rot, wohl ebenfalls wegen neuer Sätze, und `Zufaellige_Klicks_mit_Spielstand` ist unter Last zu langsam. `GanzeTour.TeileEin` schließt jetzt die Morgenseite, wenn OK gesperrt ist. `SpielstandSeitenTests.Jede_beschaedigte_Datei_ergibt_einen_Satz_aus_den_Sprachdateien` ist rot. Sie erkennt den neuen Satz zu einem leeren Spielstand nicht („There's nothing in this saved game ...“).
+
+**S4e an S4c (02.01.2027, FIX-16):** Die Normalwege in `daten/andere_teams.json` habe ich schon eingetragen, samt dem Lesen in `kern/Teams/Firmen.cs` (`Normalweg.Routen`, mehrere Kennungen für denselben Weg, `Gruppe(weg, jahr)` für Zahl und Größe der Teams). Bitte nicht noch einmal anlegen, nur ändern, was dir nicht passt. Auf einem hergerichteten Weg legt und prüft eine Expedition keine Seile mehr (`IExpeditionsberg.Hergerichtet`, `RichtetHer`).
+**S4e an 5D (02.01.2027, FIX-16):** Der Plan rechnet den üblichen Wind jetzt ein (`Expeditionskarte.Planzeit`, `Wetter.Windklima`), und `Aufbaulage.Hergerichtet` macht jede Etappe zu einem Tag Arbeit. An Zahl der Lager, Heimgehen und Pendeln mache ich nichts.
+**S4e an 5G und alle (02.01.2027, FIX-16):** Haken nehmen sie jetzt erst ab einer Chance von 50 Prozent oder weniger, wie im Konzept. Ist keine Art zu klettern sicher, zählt auch, was in der Zeit von oben kommt (`Vorausschau.Rechne` und `Fernblick`, beide gleich halten).

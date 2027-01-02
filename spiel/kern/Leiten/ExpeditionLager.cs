@@ -255,11 +255,13 @@ public sealed partial class Expedition
     }
     /// <summary>So oft kommt ein Funkspruch durch, je nach Jahr.</summary>
     public double FunkKommtDurch { get; init; } = .62;
+    /// <summary>Kommt die Meldung eines Abends durch? Jede hat mehrere Versuche, und im Sturm ist jeder halb so gut (FIX-15 F30).</summary>
+    public double FunkChance(bool sturm) => 1 - Math.Pow(1 - FunkKommtDurch * (sturm ? .5 : 1), L.Funkversuche);
 
     /// <summary>Abends wird gefunkt, jede Meldung bis zu viermal versucht. Wer unten ist, erzählt selbst, auch von den Lagern, aus denen er kommt.</summary>
     private void Melden(IReadOnlyDictionary<int, int> morgens)
     {
-        void Lagerstand(int i) { var l = Lager[i]; l.Gemeldet = (TagNr, l.Rationen, Da.Count(x => x.Wo == i), l.Steht); } Lagerstand(0); double p = 1 - Math.Pow(1 - FunkKommtDurch, L.Funkversuche);
+        void Lagerstand(int i) { var l = Lager[i]; l.Gemeldet = (TagNr, l.Rationen, Da.Count(x => x.Wo == i), l.Steht); } Lagerstand(0); double p = FunkChance(Berg.Wetter(Heute) == Phase.Sturm);
         if (Funk && Da.Any() && Da.All(x => x.Wo > 0) && morgens.Values.Any(w => w == 0)) Melde("berg.posten_frei", 19, 0).Mit(("posten", "funker"), ("grund", "alle_oben"));          // am Funk im Basislager sitzt keiner mehr (P243)
         bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0).Mit(("von_lager", i), ("tage", 2)); if (sagt && Funk && jemand && !gemeldet) { /* ohne Gerät meldet sich keiner (RED Prototyp 43) */ gemeldet = true; Melde("berg.funk_meldung", 19, i).Mit(("was", Da.Any(x => x.Wo == i && IstKrank(x)) ? "krank" : morgens.Values.All(w => w != i) ? "ankunft" : Berg.Wetter(Heute) != Phase.Gut ? "wetter" : "alles_gut"), ("leute", Da.Count(x => x.Wo == i))); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
         foreach (var x in Leute) if (x.Wo == 0) (x.GemeldetWo, x.GemeldetAm) = (0, TagNr);
