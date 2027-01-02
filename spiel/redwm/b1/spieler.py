@@ -90,7 +90,7 @@ async def bediene(r,w):
 async def main():
     sv=await asyncio.create_subprocess_exec('dotnet',DLL,'dateien','--repo',REPO,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE);ADR=(await sv.stdout.readline()).decode().strip()
     async with async_playwright() as p:
-        b=await p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'),args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
+        b=await p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'),args=(['--no-sandbox','--disable-gpu','--disable-3d-apis'] if os.environ.get('MM_OHNE3D') else ['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl']))
         kern=Kern();await kern.start();g=await b.new_page(viewport=dict(width=1600,height=900));H.update(g=g,kern=kern,schloss=asyncio.Lock())
         g.on('pageerror',lambda e:open(ORDNER+'/seitenfehler.txt','a').write(str(e)+'\n'));g.on('console',lambda m:m.type=='error' and open(ORDNER+'/seitenfehler.txt','a').write(m.text+'\n'))
         await g.expose_function('__anKern',lambda n:kern.an(n))

@@ -27,3 +27,4 @@ Chimborazo nach Laden: Pack, Start, Set out. Erwartet: Tour neu, Bericht, Next f
 ## Monique, verheiratet mit Kindern (ab 1976)
 - Erwartung "Move in together": Frage an Caroline oder Antwort sofort, Kosten oder Wohnort vorher genannt.
 - Erwartung "Propose": Rückfrage vor dem Antrag, dann Ja oder Nein mit Grund.
+- Erwartung "Talk about a child" (zwei Frauen, verheiratet, 1983 Schweiz): Gespräch mit Antwort und Grund; wenn ein Kind kommt, Erklärung wie (Adoption, Pflegekind, Spender) und Wahl.
