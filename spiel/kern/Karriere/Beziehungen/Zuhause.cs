@@ -8,8 +8,8 @@ public sealed partial class Beziehungsthema
     // ---- Fragen mit benannten Antworten ------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Fragt den Spieler. Welche Antworten es gibt, hängt von der Lage ab, deshalb steht bei der Frage, wie sie heißen. Dahinter kann noch etwas Eigenes stehen.</summary>
-    private void FrageMit(string art, TextRef text, string[] antworten, string vorschlag, string ohne, int tage, int von = 0, long zahl = 0, string extra = "", Anhaltegrund grund = Anhaltegrund.Frage) =>
-        Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a, text.Werte.Select(w => (w.Key, (object)w.Value)).ToArray())).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), von, zahl, string.Join(',', antworten) + "|" + extra, grund);
+    private void FrageMit(string art, TextRef text, string[] antworten, string vorschlag, string ohne, int tage, int von = 0, long zahl = 0, string extra = "", Anhaltegrund grund = Anhaltegrund.Frage, string endung = "") =>
+        Fragt(art, text, antworten.Select(a => TextRef.Von("karriere_beziehungen.antwort_" + a + (endung.Length > 0 && K.Kern.Texte.Gibt("karriere_beziehungen.antwort_" + a + endung) ? endung : ""), text.Werte.Select(w => (w.Key, (object)w.Value)).ToArray())).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), von, zahl, string.Join(',', antworten) + "|" + extra, grund);
     private void BeiWahl(string art, Action<Karrierefrage, string, string> tun) => K.Fragen.BeiAntwort("beziehungen/" + art, (f, w) => { int i = f.Angabe.IndexOf('|'); if (i > 0) tun(f, f.Angabe[..i].Split(',')[w], f.Angabe[(i + 1)..]); });
     /// <summary>Bei jeder Frage steht dabei, wie nah einem der ist, der fragt. Danach suchen sich die Texte ihre Fassung.</summary>
     private Karrierefrage Fragt(string art, TextRef text, IReadOnlyList<TextRef> antworten, int vorschlag, int ohne, DateOnly bis, int von = 0, long zahl = 0, string angabe = "", Anhaltegrund grund = Anhaltegrund.Frage) =>
@@ -248,7 +248,7 @@ public sealed partial class Beziehungsthema
     private void Kredit(Karrierefrage f, string wahl)
     {
         int ich = K.Spieler; if (!HabPartner || wahl == "nein" || K.Geld.Haushalt(ich).Eigen) return; var w = (Wohnung)f.Zahl; int kredit = int.Parse(wahl, System.Globalization.CultureInfo.InvariantCulture);
-        if (K.Geld.KaufeWohnung(ich, w, kredit)) Schreibe(Er, TextRef.Von("karriere_beziehungen.gekauft", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
+        if (K.Geld.KaufeWohnung(ich, w, kredit)) Schreibe(Er, TextRef.Von(K.Geld.Hauskredit(ich) > 0 ? "karriere_beziehungen.gekauft" : "karriere_beziehungen.gekauft_bar", Wer2, ("wohnung", w.ToString().ToLowerInvariant()), ("rate", K.Geld.Haushalt(ich).Raten))); else Schreibe(Er, TextRef.Von("karriere_beziehungen.kauf_geplatzt", Wer2));
     }
 
     // ---- Er geht (P265) ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------

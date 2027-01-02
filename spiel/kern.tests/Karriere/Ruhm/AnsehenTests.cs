@@ -107,6 +107,14 @@ public static class AnsehenTests
     }
 
     [Pruefung]
+    public static void Am_bestiegenen_Berg_gibt_es_keine_Hoechstmarke()
+    {
+        var p = Ruhmprobe.Neu(); var l = p.Leute(2); p.VorDemEnde = f => p.K.Verteiler.Melde(new FerneTourVorbei(f, 3800, 0, 1, false, 0));
+        p.Tour(Ruhmprobe.Eiger, "NEUE_ROUTE", l, _ => Bergergebnis.Umgekehrt); Console.WriteLine($"  Eiger bis 3.800 m auf neuer Route: {p.R.Leistungen(l[0]).Where(x => x.FahrtNr > 0).Sum(x => x.Ansehen):0}");
+        Ist.Wahr(!p.R.ChronikAm(Ruhmprobe.Eiger).Any(e => e.Art == Chronikart.HoechsterPunkt), "„So hoch war noch niemand“ gibt es nur an freien Gipfeln");
+    }
+
+    [Pruefung]
     public static void Sammelziele_bringen_eine_eigene_Leistung()
     {
         var p = Ruhmprobe.Neu(); var l = p.Leute(1); double summe = 0; var waende = p.K.Regeln.Daten["ruhm"].GetProperty("sammelziele").GetProperty("listen").EnumerateArray().First(x => x.GetProperty("id").GetString() == "nordwaende_3").GetProperty("ziele").EnumerateArray().ToArray(); int tag = 1;

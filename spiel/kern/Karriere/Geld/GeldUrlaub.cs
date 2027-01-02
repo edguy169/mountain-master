@@ -222,13 +222,13 @@ public sealed partial class Geldthema
         string b = Beruf(wer);
         if (Berufe.OhneDienst(b)) return;
         bool sueden = ImSueden(wer);
-        int tage = 0;
+        var tage = new List<DateOnly>();
         for (var t = ab > x.Von ? ab : x.Von; t < bis && t <= x.Bis; t = t.AddDays(1))
         {
             if (!Lohntag(b, g, sueden, IstSpieler(wer), t)) continue;
-            if (g.Frei.FirstOrDefault(y => y.Von <= t && t <= y.Bis) is { } y0) MerkeKrank(y0, t); else tage++;
+            if (g.Frei.FirstOrDefault(y => y.Von <= t && t <= y.Bis) is { } y0) MerkeKrank(y0, t); else tage.Add(t);
         }
-        if (tage > 0) Buche(wer, -(int)Math.Round(tage * Lohnsatz(wer, b, g, Land(wer))), nameof(Einnahme.Lohn));
+        if (tage.Count > 0) Abzug(wer, g, tage, Lohnsatz(wer, b, g, Land(wer)), false);
     }
     private static void MerkeKrank(Freizeit x, DateOnly t) { if (x.KrankAb is null || t < x.KrankAb) x.KrankAb = t; if (x.KrankBis is null || t >= x.KrankBis) x.KrankBis = t.AddDays(1); }
 
@@ -282,12 +282,13 @@ public sealed partial class Geldthema
     {
         string b = Beruf(wer);
         bool sueden = ImSueden(wer);
-        int tage = 0;
+        var ohne = new List<DateOnly>();
         // Was schon wegen einer Verletzung ohne Lohn war, zählt hier nicht noch einmal
-        for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) tage++;
+        for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) ohne.Add(t);
+        int tage = ohne.Count;
         if (tage == 0) return;
         double satz = Lohnsatz(wer, b, g, Land(wer));
-        Abzug(wer, tage, satz);
+        Abzug(wer, g, ohne, satz, true);
         var r = R.D.GetProperty("fehltage");
         // Wer selbständig ist, hat keinen Chef. Bergführer sind es auch
         if (entschuldigt || b is Berufe.Arzt or Berufe.Anwalt or Berufe.Bergfuehrer or Berufe.Student) { Melde(new Fehltage(wer, tage, Fehlfolge.NurDerLohn)); return; }
@@ -308,18 +309,25 @@ public sealed partial class Geldthema
         string b = Beruf(wer);
         if (Berufe.OhneDienst(b)) return;
         bool sueden = ImSueden(wer);
-        int tage = 0;
+        var tage = new List<DateOnly>();
         for (var t = von; t < bis; t = t.AddDays(1))
         {
             if (!Lohntag(b, g, sueden, IstSpieler(wer), t)) continue;
-            if (g.Frei.FirstOrDefault(x => x.Von <= t && t <= x.Bis) is { } frei) MerkeKrank(frei, t); else tage++;
+            if (g.Frei.FirstOrDefault(x => x.Von <= t && t <= x.Bis) is { } frei) MerkeKrank(frei, t); else tage.Add(t);
         }
-        Abzug(wer, tage, Lohnsatz(wer, b, g, Land(wer)));
+        Abzug(wer, g, tage, Lohnsatz(wer, b, g, Land(wer)), true);
     }
-    /// <summary>Lohn, der abgezogen wird, steht mit Grund im Tagebuch (WM-FUNDE S F18).</summary>
-    private void Abzug(int wer, int tage, double satz)
+    /// <summary>
+    /// Bei anderen geht der Lohn für fehlende Tage sofort ab. Beim Spieler Monat für Monat vom Lohn (Konzept: Lohn gibt es monatlich),
+    /// nur Tage aus schon bezahlten Monaten mit dem nächsten Lohn. Mit Grund im Tagebuch (WM-FUNDE S F18, WM-NACHFIX 5I N41).
+    /// </summary>
+    private void Abzug(int wer, Geldstand g, List<DateOnly> tage, double satz, bool sagen)
     {
-        int m = (int)Math.Round(tage * satz); Buche(wer, -m, nameof(Einnahme.Lohn));
-        if (m > 0 && IstSpieler(wer) && K.SpielerLebt) Sage("lohn_abzug", ("tage", tage), ("betrag", m));
+        int m = (int)Math.Round(tage.Count * satz);
+        if (!IstSpieler(wer)) { Buche(wer, -m, nameof(Einnahme.Lohn)); return; }
+        foreach (var alt in g.FehlTage.Keys.Where(k => k < K.Heute.DayNumber - 70).ToArray()) g.FehlTage.Remove(alt);
+        foreach (var t in tage)
+            if (g.LohnBis is { } bezahlt && t <= bezahlt || g.LohnAb is { } ab && t < ab) g.LohnVor -= satz; else g.FehlTage[t.DayNumber] = satz;
+        if (sagen && m > 0 && K.SpielerLebt) Sage("lohn_abzug", ("tage", tage.Count), ("betrag", m));
     }
 }

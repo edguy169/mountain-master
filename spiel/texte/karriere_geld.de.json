@@ -128,7 +128,7 @@
   "karriere_geld.antwort_wohnung_klein": "Kleine Wohnung, {klein} M im Monat",
   "karriere_geld.antwort_wohnung_gross": "Große Wohnung, {gross} M im Monat",
   "karriere_geld.antwort_wohnung_haus": "Haus, {haus} M im Monat",
-  "karriere_geld.frage_haus_trennung": "Die Hälfte eurer Wohnung gehört nach der Trennung dem anderen. Verkaufst du sie, bekommst du {erloes} M. Behältst du sie, zahlst du {haelfte} M.",
+  "karriere_geld.frage_haus_trennung": "Die Hälfte eurer Wohnung gehört nach der Trennung dem anderen. Verkaufst du sie, bleiben dir {anteil} M. Behältst du sie, zahlst du {haelfte} M.",
   "karriere_geld.antwort_haus_verkaufen": "Verkaufen und das Geld teilen",
   "karriere_geld.antwort_haus_behalten": "Behalten und {haelfte} M zahlen",
   "karriere_geld.antwort_haus_kredit": "Behalten und dafür {kredit} M leihen, {rate} M im Monat",
@@ -249,5 +249,5 @@
   "karriere_geld.stelle_profi": "Du verdienst mit dem Klettern jetzt genug, um davon zu leben.",
   "karriere_geld.er_rettung_rechnung": "Du musst die Rettung selbst bezahlen, {betrag} M, weil du dafür nicht versichert warst.",
   "karriere_geld.er_rettung_verein": "Der Alpenverein hat die Rettung bezahlt, {betrag} M.",
-  "karriere_geld.er_lohn_abzug": "Du hast {tage} {tage?Arbeitstag|Arbeitstage} gefehlt, und dafür werden dir {betrag} M vom Lohn abgezogen."
+  "karriere_geld.er_lohn_abzug": "Du fällst {tage} {tage?Arbeitstag|Arbeitstage} aus. Dafür gehen {betrag} M vom Lohn ab, Monat für Monat."
 }

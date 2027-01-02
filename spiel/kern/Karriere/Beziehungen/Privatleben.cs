@@ -131,6 +131,7 @@ public sealed partial class Beziehungsthema
         foreach (var x in (teil["begleiter"]?.AsArray() ?? new JsonArray()).Chunk(2)) _begleiter[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
         foreach (var x in (teil["dort"]?.AsArray() ?? new JsonArray()).Chunk(2)) _dort[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
         LiesGlaube(teil); LiesMentor(teil); LiesTricks(teil);
+        if (K.Spieler != 0 && _leben.Finde(K.Spieler) is { } ich && !ich.Allein && ich.Partner != 0) StattTreffen(new Tat("familie"));      // ältere Spielstände haben es noch im Wochenplan (WM-NACHFIX, 5B F33)
     }
 
     // ---- Kennenlernen (P198) ------------------------------------------------------------------------------------------------------------------------------------
@@ -178,7 +179,7 @@ public sealed partial class Beziehungsthema
     }
 
     /// <summary>Jedes Treffen kostet einen freien Tag, zwei halbe gehen auch.</summary>
-    private void Trifft(string was, double anteil) { if (Z.Schwarm == 0) return; Z.Angespart += anteil; if (Z.Angespart < .999) return; Z.Angespart = 0; Verabredet(D.Unternehmungen.Contains(was) ? was : "wandern"); }
+    private void Trifft(string was, double anteil) { if (_leben.Finde(K.Spieler) is { Allein: false, Partner: not 0 }) { StattTreffen(new Tat("familie")); return; } if (Z.Schwarm == 0) return; Z.Angespart += anteil; if (Z.Angespart < .999) return; Z.Angespart = 0; Verabredet(D.Unternehmungen.Contains(was) ? was : "wandern"); }
 
     private void Verabredet(string was)
     {
@@ -660,7 +661,8 @@ public sealed partial class Beziehungsthema
         if (klettert && !passt && !posten && (w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 || f.Leiter != K.Spieler && (!passt && !posten || Vertrauen(f.Leiter, K.Spieler) < D.Fuersprache.Vertraut)) return;
         if (Kinder(K.Spieler) > 0 || Babypause(er) is not null || !K.Fahrten.Frei(er, f.Abreise, f.Rueckkehr)) return;
         var wohin = new List<string>(); if (klettert && passt) wohin.Add("auf_den_berg"); if (f.Leiter == K.Spieler || posten) wohin.Add("ins_basislager"); wohin.Add("andere_reise"); wohin.Add("nein_bleib");
-        FrageMit("mitkommen", TextRef.Von(wohin.Contains("auf_den_berg") ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager", ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("wochen", (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 7), ("grund", (w & Entscheiden.Wesen.Abenteuerlustig) != 0 ? "abenteuer" : klettert ? "klettert" : "allein")), wohin.ToArray(), wohin[0], "nein_bleib", Math.Min(14, f.Abreise.DayNumber - Tag - 1), er, f.Nr);
+        string endung = Karriereregeln.IstAbenteuer(f.Ziel) ? "_abenteuer" : "";      // ein Abenteuer hat weder Berg noch Basislager (WM-NACHFIX 2)
+        FrageMit("mitkommen", TextRef.Von((wohin.Contains("auf_den_berg") ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager") + endung, ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("wochen", (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 7), ("grund", (w & Entscheiden.Wesen.Abenteuerlustig) != 0 ? "abenteuer" : klettert ? "klettert" : "allein")), wohin.ToArray(), wohin[0], "nein_bleib", Math.Min(14, f.Abreise.DayNumber - Tag - 1), er, f.Nr, endung: endung);
     }
     private void NimmtPartnerMit(int nr, string wahl)
     {

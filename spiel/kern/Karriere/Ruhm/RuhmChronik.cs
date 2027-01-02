@@ -74,7 +74,8 @@ public sealed partial class Ruhmthema
         }
         foreach (var (w, b, _, _, _, _) in wer) if (b is not null && b.Gipfel.FirstOrDefault(g => g.Rekorde.Any(r => r.Art == Rekordart.ErsteFrau)) is { } g) Eintrag(Chronikart.ErsteFrau, g.Berg.Id.Length > 0 ? g.Berg.Id : f.Ziel, route, new[] { w });
         if (gipfel) foreach (var land in oben.Where(w => ErsterAusDemLand(f.Ziel, w)).GroupBy(Land)) neu.Add(new Chronikeintrag(tag, Chronikart.ErsterAusDemLand, f.Ziel, route, land.ToArray()));
-        if (oben.Length == 0 && wer.Any(x => x.Hoch && x.Ansehen > 0)) Eintrag(Chronikart.HoechsterPunkt, f.Ziel, route, f.Leute.Order().ToArray());
+        // „So hoch war noch niemand“ gilt nur, solange der Gipfel frei ist. Höher als alle davor auf einer neuen Route eines längst bestiegenen Bergs zählt nur für den Wert (P190, WM-NACHFIX 2)
+        if (oben.Length == 0 && AmBerg(f.Ziel).Begangen == 0 && wer.Any(x => x.Hoch && x.Ansehen > 0)) Eintrag(Chronikart.HoechsterPunkt, f.Ziel, route, f.Leute.Order().ToArray());
 
         var ausgang = oben.Length > 0 ? Tourausgang.Oben : geheim.Length > 0 || f.Leute.All(w => tote.Contains(w)) ? Tourausgang.Verschwunden : Tourausgang.Umgekehrt; double hoch = gipfel ? W.AngabeZu(f.Ziel)!.Hoehe : hoechster;
         var tour = new Toureintrag(tag, f.Ziel, route, f.Leiter, oben, f.Leute.Where(w => !oben.Contains(w)).ToArray(), tote, ausgang, rang, f.Art == Fahrtart.Expedition, winter, flaschen, frei, drama, Math.Round(hoch), Rund(stunden), Rund(l?.Wert(W) ?? 0))

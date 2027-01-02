@@ -130,9 +130,9 @@
     })), h('div', '.unten', null, hol(d, 'wege').knoepfe.map(function (k) { return knopf('karriere_zuhause', k); })), anhalten(d)]);
   }
   B.seiten.karriere_zuhause = function (d) {
-    var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));
+    var z = 'karriere_zuhause', j = hol(d, 'jetzt'), n = hol(d, 'laeuft') || hol(d, 'naechste'); if (!j) return rahmen(z, d, spalten(z, d));
     return rahmen(z, d, h('main', '.zuhause', null, [
-      streifen(z, j, n ? foto(n.foto, '.schief') : null),
+      streifen(z, j, n && j.zeilen.length < 3 ? foto(n.foto, '.schief') : null),      // bei drei Dingen braucht der Text den Platz (WM-NACHFIX 5I N11)
       h('div', '.mitte', null, [woche(d), kasten(z, n && { id: n.id, titel: n.titel, papier: false, text: [], zeilen: [{ name: n.foto ? n.foto.titel : '', wert: '', art: '', knoepfe: [] }].concat(n.zeilen), knoepfe: n.knoepfe }), kasten(z, hol(d, 'rueckblick'))]),
       h('div', '.dreier', null, ['fuehrung', 'arbeit', 'form', 'familie'].map(function (id) { return kasten(z, hol(d, id)); }))
     ]));

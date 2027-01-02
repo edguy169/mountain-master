@@ -33,6 +33,15 @@ public static class KennenTests
     }
 
     [Pruefung]
+    public static void Mehrere_Neue_aus_Huetten_stehen_an_einem_Tag_in_einer_Zeile()
+    {
+        var (k, _) = Beziehungsprobe.Welt(spieler: true); var b = k.Beziehungen; var l = k.Fremde(3, x => true); var vorher = b.Tagebuch.Count;
+        foreach (int w in l) b.LerntKennen(k.Spieler, w, Kennenlernort.Huette);
+        var neu = b.Tagebuch.Skip(vorher).ToArray(); Ist.Gleich(1, neu.Length, "eine Zeile"); string satz = k.Kern.Texte.Hole(neu[0].Text); Console.WriteLine("  " + satz);
+        foreach (int w in l) Ist.Wahr(satz.Contains(k.Bestand[w].Kletterer.Nachname, StringComparison.Ordinal), "mit jedem Namen");
+    }
+
+    [Pruefung]
     public static void Wer_abends_am_selben_Ort_ist_lernt_sich_kennen()
     {
         // Die Regel ist dieselbe, in dieser Welt haben aber mehr Leute denselben Schwerpunkt als in der Vorlage, darum verstehen sich mehr gut
