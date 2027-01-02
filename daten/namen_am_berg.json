@@ -1,6 +1,14 @@
 {
  "stand": "24.12.2026, FIX-5c",
  "regel": "Kurze englische Namen von Orten und Routen für die Texte am Berg (Entscheidung zu Frage 1 in BERICHT_S5T.md). Gilt, bis die Karte selbst einen englischen Namen hat. Wer hier fehlt, heißt wie in der Karte, ohne das, was in Klammern steht",
+ "berge": {
+  "Byōbu-iwa am Hotaka": "Byōbu-iwa on Hotaka",
+  "Cuvier und Trois Pignons": "Cuvier and Trois Pignons",
+  "Hidden Valley und Saddle Rocks": "Hidden Valley and Saddle Rocks",
+  "Ichinokurasawa am Tanigawa": "Ichinokurasawa on Tanigawa",
+  "Kita-Hotaka-dake mit Takidani": "Kita-Hotaka-dake with Takidani",
+  "Mirów und Podlesice": "Mirów and Podlesice"
+ },
  "karten": {
   "abenteuer_alaska_yukon": {
    "orte": {
