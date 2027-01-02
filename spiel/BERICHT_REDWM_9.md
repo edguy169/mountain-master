@@ -4,13 +4,15 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind neunzehn Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind zwanzig Fehler. Drei wiegen schwer.
 
-1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen (F18).
+1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
 3. Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
-Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17).
+Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20).
+
+Zu entscheiden: Nach "Load" steht man immer auf der Seite "Trip" oder "Home", nicht auf der Seite von vorher. Ich werte das nicht als Fehler und schlage vor, es so zu lassen.
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -148,9 +150,10 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Vorschlag:** Nach jedem Warten anhalten, wenn jemand zu Schaden kam, mit demselben Fenster wie unterwegs.
 
 ### F18, Art 1 und 16 (kaputter Ablauf), Schwere A: "Reise absagen" wirft die Tour weg und wirft einen aus der Karriere
-- **Was der Spieler erlebt:** Am Fuß des Bergs drückt er Planning, "Cancel this trip", "Yes, we go home". Er landet nicht zu Hause, sondern im Planer für eine Einzeltour, der nicht zur Karriere gehört. "Back" führt ins Hauptmenü. Dort gibt es kein "Weiter", nur "New career", "Single climb", "Load". Gespeichert wird nichts von selbst: Wer nicht vorher gespeichert hat, verliert die Karriere.
+- **Was der Spieler erlebt:** Am Fuß des Bergs drückt er Planning, "Cancel this trip", "Yes, we go home". Er landet nicht zu Hause, sondern im Planer für eine Einzeltour, der nicht zur Karriere gehört. "Back" führt ins Hauptmenü. Dort gibt es kein "Weiter", nur "New career", "Single climb", "Load". Ohne endgültigen Tod wird nichts von selbst gespeichert: Wer nicht vorher gespeichert hat, verliert die Karriere.
 - **Noch schlimmer:** Alles, was am Berg passiert ist, ist weg. Nach dem Absagen und Speichern lebt der tote Partner aus F17 wieder, das Knie ist heil, und man steht weiter "At the foot of the mountain" mit dem Knopf "Pack".
 - **Nachstellen:** `!karriere leben 2005` (gewachsene Karriere, Eiger) oder `!karriere tour`, Schritte wie oben. Bilder `redwm9/bilder/F18_absagen.jpg` und `F18_tot_lebt.jpg`, Skript `redwm9/proben/p34.py`.
+- **Mit endgültigem Tod:** Nach dem Absagen speichert das Spiel sogar selbst. Neu geladen lebt der Partner wieder (`redwm9/proben/p47_endgueltig.py`). Der endgültige Tod ist damit ausgehebelt.
 - **Erwartet:** Die Fahrt ist abgesagt, Tote bleiben tot, man kommt in der Karriere nach Hause.
 - **Bekommen:** 2 von 2 Karrieren landen in "Single climb" und dann im Hauptmenü.
 - **Ursache:** `Seiten/Spiel/SpielwerteExpedition.cs:474` (`case Absagen`) räumt die Tour ab, ohne sie abzuschließen, und geht fest auf die Zielseite der Einzeltour, ohne zu fragen, ob eine Karriere läuft.
@@ -162,6 +165,15 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Nachstellen:** wie F17. Bild `redwm9/bilder/F17_tot_ohne_meldung.jpg`.
 - **Ursache:** Die Liste der fehlenden Sachen wird nach dem Tod nicht neu gerechnet (Stelle offen).
 - **Vorschlag:** Tote aus Ausrüstung und Essen herausrechnen.
+
+### F20, Art 3 und 7 (Speichern), Schwere B: Nach Knöpfen fragt "Quit" und "Load" nicht, die Änderung ist weg
+- **Was der Spieler erlebt:** Er verkauft Ausrüstung, kündigt seine Arbeit oder ändert den Lebensstil und drückt dann "Quit" oder "Load". Das Spiel fragt nicht nach, die Änderung ist weg. Vergeht dagegen ein Tag, fragt es "Save before you quit?".
+- **Nachstellen:** `!karriere heim`, einmal speichern, Home, Gear, "Sell", Menü, "Quit". Skript `redwm9/proben/p41_ohne_rueckfrage.py`.
+- **Erwartet:** Rückfrage wie nach einem Tag.
+- **Bekommen:** 3 von 3 Knöpfen ohne Rückfrage, Gegenproben mit Rückfrage: ein Tag, eine beantwortete Frage.
+- **Ursache:** `Seiten/Karriere/Blattseite.cs:72` meldet die Knöpfe nur als Auswahl an, nicht als Entscheidung. Nur Entscheidungen zählen als ungespeichert (`Seiten/SpielkernSeiten.cs`, `NachEntscheidung`).
+- **Wo noch:** vermutlich alle Knöpfe in den Kästen (Kaufen, Mieten, Anträge) und "Fahrt absagen" (`VorhabenSeite.cs:14`). Nachgestellt nur die drei. Mit endgültigem Tod wird nach dem Verkaufen nicht gleich gespeichert, "Quit" holt es nach.
+- **Vorschlag:** Jeder Knopf, der am Spielstand etwas ändert, zählt als Entscheidung.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
