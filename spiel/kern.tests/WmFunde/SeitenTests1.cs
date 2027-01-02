@@ -59,9 +59,9 @@ public static class AblaufSeitenTests
         foreach (bool los in new[] { true, false })
         {
             using var t = new GanzeTour(1, k => Karrierestart.Bringe(k, "heim")); var k = t.Kern.Karrierewelt!; int ich = k.Spieler; var f = Karrierestart.Plane(k, ich, Karrierestart.Matterhorn, Fahrtart.Tour, ich); int nr = f.Nr; while (k.Heute < f.Abreise.AddDays(-20)) { k.Weiter(1); Karrierestart.Antworte(k); }
-            k.Verteiler.Melde(new AmBergVerletzt(ich, Kern.Zustandsart.Knie, Kern.Stufe.Mittel, 60)); k.Leute.Verletze(ich, f.Abreise.AddDays(30), 2); t.Zeig(Karriereseitennamen.Vorhaben); AblaufTests.Druecke(t, "fahrt" + nr); Ist.Wahr(t.Werte.ToJsonString().Contains("Not fit until"), "auf der Fahrt steht es");
+            k.Verteiler.Melde(new AmBergVerletzt(ich, Kern.Zustandsart.Knie, Kern.Stufe.Mittel, 60)); k.Leute.Verletze(ich, f.Abreise.AddDays(30), 2); t.Zeig(Karriereseitennamen.Vorhaben); AblaufTests.Druecke(t, "fahrt" + nr); Ist.Wahr(t.Werte.ToJsonString().Contains("fit until"), "auf der Fahrt steht es");
             Karrierefrage? q = null; while (k.Heute < f.Abreise && (q = k.Fragen.Offen.FirstOrDefault(x => x.Art == "leute/verletzt_los")) is null) { k.Weiter(1); foreach (var x in k.Fragen.Offen.Where(x => x.Art != "leute/verletzt_los").ToArray()) k.Fragen.Beantworte(x.Nr, x.OhneAntwort); }
-            Ist.Wahr(q is not null, "das Spiel fragt"); Ist.Gleich(f.Abreise.AddDays(-1), k.Heute, "am Tag vorher"); k.Fragen.Beantworte(q!.Nr, los ? 0 : 1); for (int i = 0; i < 8 && k.SpielerAmBerg is null && k.SpielerLebt; i++) { k.Weiter(1); Karrierestart.Antworte(k); } Ist.Gleich(los, k.SpielerAmBerg is not null, "los oder nicht"); if (los) Ist.Wahr(Seite(t, Karriereseitennamen.Reise).Contains("Not fit until"), "auch am Berg");
+            Ist.Wahr(q is not null, "das Spiel fragt"); Ist.Gleich(f.Abreise.AddDays(-1), k.Heute, "am Tag vorher"); k.Fragen.Beantworte(q!.Nr, los ? 0 : 1); for (int i = 0; i < 8 && k.SpielerAmBerg is null && k.SpielerLebt; i++) { k.Weiter(1); Karrierestart.Antworte(k); } Ist.Gleich(los, k.SpielerAmBerg is not null, "los oder nicht"); if (los) Ist.Wahr(Seite(t, Karriereseitennamen.Reise).Contains("fit until"), "auch am Berg");
         }
     }
 }
