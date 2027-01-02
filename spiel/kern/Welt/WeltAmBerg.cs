@@ -67,7 +67,7 @@ public sealed class WeltAmBerg
         _daten = daten; Zone = zone ?? ZoneFuer(Wetter, gelaende, ziel) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Beben = daten.Einmal(() => new Bebenregeln(daten)); Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
-        Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));
+        Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"], daten["erzaehlen"]));
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
         Sicht = new Sicht(gelaende, Regeln);
