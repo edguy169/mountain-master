@@ -112,3 +112,5 @@ Frage 2 von S6 (Eiger als lockere Tour) ist im Konzept schon geregelt: Locker is
 **02.01.2027, 18:35 Uhr:** Nachkontrolle 5F fertig (N1 schon behoben, N6 zu FIX-19). Es laufen 5H und 5B. WM-NACHFIX auch an 5A, S6, WM-LEUTE, S4c.
 
 **02.01.2027, 18:40 Uhr:** Neu: FIX-20 an 5D (Lasten in Lager 2 und Nordsattel, beides doch vor dem Eichen), WM-NACHFIX 2 an 5I (Speicher, Funde von TEXTE), Liste der Konzept Nachträge an 5E. TEXTE noch einmal nach den Fehlerbehebungen.
+
+**02.01.2027, 20:25 Uhr:** Angenommen: WM-NACHFIX von S4c, S6, WM-LEUTE, WM-ZEIT (39 Prüfungen nachgelaufen, alle in Ordnung), Nachkontrolle 5C, Konzeptliste 5E. Fragen wie gebaut (auch: Absage nach Zusage an eine Firma ohne guten Grund, im nächsten Januar fragt keine Firma). Neu: FIX-21 an S4e, FIX-22 an S4c, WM-NACHFIX 3 an WM-LEUTE. Noch rot bei 5H: `BergTests` 7 und `TodAmBergTests` 1. Nach 5A und 5I eine zweite kurze Nachkontrolle World Mode (nur schwere Funde). Die 21 offenen Fragen aus `KONZEPT_NACHTRAG_v1.md` Teil C sortiert der Betreuer aus, bevor sie an den Auftraggeber gehen.
