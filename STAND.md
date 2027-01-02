@@ -166,7 +166,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | TEXTE 3 | **Chat TEXTE.** Neue Sätze der anderen nachziehen, ältere Namen ablegen, weibliche Formen, zwei Karrieren ganz lesen. Auftrag `spiel/AUFTRAG_TEXTE_3.md` | **Fertig (02.01.2027), angenommen.** Bericht `spiel/BERICHT_TEXTE_3.md` |
 | FIX-19 | **Chat 5G.** Funde der Nachkontrolle Prototyp. Auftrag `spiel/AUFTRAG_FIX19.md` | Vergeben (02.01.2027) |
 | NACHKONTROLLE 5C | **Chat 5C.** FIX-16 bis FIX-18 mit gesundem Verstand. Auftrag `spiel/AUFTRAG_NACHKONTROLLE_PROTO.md` | **Fertig (02.01.2027).** Bericht `spiel/NACHKONTROLLE_PROTO_5C.md` |
-| WM-NACHFIX | **Chats WM-ZEIT, 5A, S6, WM-LEUTE, S4c.** Auftrag `spiel/AUFTRAG_WM_NACHFIX.md` | S4c, S6, WM-LEUTE, WM-ZEIT fertig und angenommen (02.01.2027), 5A läuft |
+| WM-NACHFIX | **Chats WM-ZEIT, 5A, S6, WM-LEUTE, S4c.** Auftrag `spiel/AUFTRAG_WM_NACHFIX.md` | S4c, S6, WM-LEUTE, WM-ZEIT fertig und angenommen (02.01.2027). **5A fertig (02.01.2027)**, Bericht `spiel/BERICHT_WM_NACHFIX_5A.md` |
 | WM-NACHFIX, WM-ZEIT | **Chat WM-ZEIT.** Ablauf, Tod, Berg, Speichern | **Fertig (02.01.2027), wartet auf Abnahme.** Alle Funde der Zeile behoben, zwei Fragen mit Vorschlag. Bericht `spiel/BERICHT_WM_NACHFIX_WM_ZEIT.md` |
 | WM-NACHFIX, S6 | **Chat S6.** Planen, Reise, Genehmigung | **Fertig (02.01.2027), wartet auf Abnahme.** Alle 15 Funde der Zeile behoben, keine Fragen. Bericht `spiel/BERICHT_WM_NACHFIX_S6.md` |
 | FIX-20 | **Chat 5D.** Lasten in Lager 2, kein Plan über den Nordsattel. Auftrag `spiel/AUFTRAG_FIX20.md` | Vergeben (02.01.2027) |
@@ -174,7 +174,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | KONZEPT-NACHTRAG | **Chat 5E.** Liste für die nächste Konzeptfassung. Auftrag `spiel/AUFTRAG_KONZEPT_NACHTRAG.md` | **Fertig (02.01.2027).** `spiel/KONZEPT_NACHTRAG_v1.md`, Teil C offen |
 | FIX-21 | **Chat S4e.** Verhalten auf Expeditionen aus der Nachkontrolle 5C. Auftrag `spiel/AUFTRAG_FIX21.md` | Vergeben (02.01.2027) |
 | FIX-22 | **Chat S4c.** Losgehen mit Sauerstoff und Anzeigen. Auftrag `spiel/AUFTRAG_FIX22.md` | Vergeben (02.01.2027) |
-| WM-NACHFIX 3 | **Chat WM-LEUTE.** Staatskader. Auftrag `spiel/AUFTRAG_WM_NACHFIX3.md` | Vergeben (02.01.2027) |
+| WM-NACHFIX 3 | **Chat WM-LEUTE.** Staatskader. Auftrag `spiel/AUFTRAG_WM_NACHFIX3.md` | Vergeben (02.01.2027). Vorarbeit von 5A zu N6 und N7 liegt auf dem Zweig `wm-nachfix-kader-5a` |
 | KARTEN-E | Karten nach dem Eichen berichtigen (Chat G1). Auftrag `verfahren/AUFTRAG_KARTEN_EICHEN.md` | Alles fertig, geprüft und angenommen (26.12.2026), Fragen wie vorgeschlagen. Folgeauftrag: 361 Stellen durchgesehen, 140 verlegt, 221 bleiben mit Grund. Nachtrag: The Nose, frei (1993) und Eternal Flame, frei (2009) sind eigene Routen. Zwei Fragen im Bericht `verfahren/berichte/KARTEN_EICHEN.md`. Gemeinsame Felder auf Graten (Mount Aspiring und vier weitere Routen) kommen mit dem Verkleinern der Karten |
 | WM-LEUTE | World Mode, Thema Leute. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_LEUTE.md` |
 | WM-ZEIT | World Mode, Thema Zeit. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_ZEIT.md`. Zwei Reste am Berg macht FIX-9 nach dem Eichen |
