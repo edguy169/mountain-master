@@ -32,6 +32,7 @@ public sealed class Firmenregeln
         var e = d.GetProperty("everest").EnumerateObject().ToArray(); _jahre = e.Select(p => int.Parse(p.Name, CultureInfo.InvariantCulture)).ToArray();
         _everest = new[] { "teams_sued", "teams_nord", "kunden_je_team", "fuehrer_ausland", "fuehrer_nepal" }.ToDictionary(n => n, n => e.Select(p => p.Value.GetProperty(n).GetDouble()).ToArray(), StringComparer.Ordinal);
         _andere = d.GetProperty("teams_2020_andere").EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number).ToDictionary(p => p.Name, p => p.Value.GetInt32(), StringComparer.Ordinal);
+        _uebrige = d.GetProperty("teams_2020_andere").GetProperty("übrige 8.000er").EnumerateArray().Select(x => x.GetInt32()).ToArray();
         Dictionary<string, int[]> J(string n) => jahreszeiten.GetProperty("jahreszeiten").GetProperty(n).EnumerateObject().ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => x.GetInt32()).ToArray(), StringComparer.Ordinal); _norden = J("norden"); _sueden = J("sueden");
     }
 
@@ -46,9 +47,9 @@ public sealed class Firmenregeln
     {
         var monate = (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant()) ?? Array.Empty<int>(); var m = new DateOnly(tag.Year, tag.Month, 1); while (monate.Contains(m.AddMonths(1).Month) && m.AddMonths(1) < new DateOnly(tag.Year, tag.Month, 1).AddMonths(12)) m = m.AddMonths(1); return m.AddMonths(1).AddDays(-1);
     }
-    /// <summary>Wie viele Teams an diesem Weg sind und wie groß. ANNAHME: Für die anderen Berge nennt das Konzept nur die Zahl der Teams von 2020, sie gilt ab dem ersten Jahr, an den übrigen ist es eines. So groß wie am Everest von Süden.</summary>
-    public Groesse Gruppe(Normalweg w, int jahr) => w.Seite is { } s ? Everest(jahr, s) : Everest(jahr, "sued") with { Teams = _andere.GetValueOrDefault(w.Name, 1) };
-    private readonly Dictionary<string, int> _andere;
+    /// <summary>Wie viele Teams an diesem Weg sind und wie groß. ANNAHME: Für die anderen Berge nennt das Konzept nur die Zahl der Teams von 2020, sie gilt ab dem ersten Jahr. An den übrigen sind es 1 bis 2, das wechselt von Jahr zu Jahr. So groß wie am Everest von Süden.</summary>
+    public Groesse Gruppe(Normalweg w, int jahr) => jahr < w.Jahr ? new(0, 0, 0, 0) : w.Seite is { } s ? Everest(jahr, s) : Everest(jahr, "sued") with { Teams = _andere.TryGetValue(w.Name, out int z) ? z : _uebrige[(jahr + (w.Ziel?.Length ?? 0)) % _uebrige.Length] };
+    private readonly Dictionary<string, int> _andere; private readonly int[] _uebrige;
     /// <summary>ANNAHME: Zwischen den Jahren der Tabelle wird gerundet, was dazwischenliegt.</summary>
     public Groesse Everest(int jahr, string seite)
     {

@@ -66,6 +66,15 @@ public static class AbenteuerWeltTests
         int vorher = k.Kern.Abenteuerbuch.Von(ziel).Begangen; var neu = Weltprobe.NachDemLaden(k); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(neu), "derselbe Stand"); foreach (var x in new[] { k, neu }) x.BisZu(T(1964, 1, 15)); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(neu), "gleich weiter"); Console.WriteLine($"  {k.Ruhm.TourenVon(l[1]).Last().Ausgang}, {vorher} auf {k.Kern.Abenteuerbuch.Von(ziel).Begangen}"); Ist.Wahr(k.Ruhm.TourenVon(l[1]).Any(t => t.Ziel == ziel), "es steht im Tourenbuch");
     }
 
+    /// <summary>Das Zelt auf einer Tour ohne Lager kostet jeden gleich viel, den Spieler wie alle anderen (EICHEN-P, Frage 4).</summary>
+    [Pruefung]
+    public static void Das_Zelt_kostet_jeden_gleich_viel()
+    {
+        var k = Weltprobe.Neu(80, 8, mitSpieler: true); k.BisZu(T(1963, 2, 1)); int er = Starke(k, 1)[0]; var l = new[] { k.Spieler, er }; foreach (int w in l) ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(w, Berufe.Reich, 100000); if (k.Fahrten.Naechste(k.Spieler) is { } alt) k.Fahrten.SageAb(alt, Platzgrund.Abgesagt);
+        var f = k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, "OBJ_ALPS_BERNESE_ALPS_EIGER", "", er, l, T(1963, 8, 1), 5)).Fahrt!; Ist.Wahr(f is not null, "geplant"); var vorher = l.Select(w => k.Geld.Konto(w)).ToArray(); k.Verteiler.Schritt(() => k.Geld.ZahlenZelt(f!));
+        Ist.Folge(new[] { 125, 125 }, l.Select((w, i) => vorher[i] - k.Geld.Konto(w)).ToArray(), "jeder 125 M"); Ist.Gleich(125, k.Geld.Zeltpreis, "steht auch beim Packen");
+    }
+
     /// <summary>Nur zum Nachsehen: Wer geht in dreißig Jahren von selbst?</summary>
     public static void Dreissig_Jahre(int leute, int bis)
     {

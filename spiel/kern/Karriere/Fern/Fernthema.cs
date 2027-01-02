@@ -157,7 +157,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
     {
-        if (x.Abenteuer) K.Kern.KameleVerkaufen(a.Kamele, x.Leute); if (x.Dach > 0 && a.Wort > 0) K.Expeditionen.MitlaufErgebnis(f.Nr, a.Wort == 1, a.Wort == 2, false);
+        if (x.Abenteuer) K.Kern.KameleVerkaufen(a.Kamele, x.Leute); if (a.Zelt) K.Geld.ZahlenZelt(f); if (x.Dach > 0 && a.Wort > 0) K.Expeditionen.MitlaufErgebnis(f.Nr, a.Wort == 1, a.Wort == 2, false);
         if (a.Lager is not null) { var z = Gegend(x.Karte).Zustand; z.Lager = Bergzustand.LagerPlus(z.Lager, a.Lager, Wetter.TagNr(K.Heute) - R.SeileTage); }
         if (a.Haken is not null || a.Seile is not null) { var g = Gegend(x.Karte); g.Sichere(); g.Zustand.Haken = Bergzustand.HakenPlus(g.Zustand.Haken, a.Haken); g.Zustand.Seile = Bergzustand.SeilePlus(g.Zustand.Seile, a.Seile, Wetter.TagNr(K.Heute) - R.SeileTage); g.Neu(); }
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));

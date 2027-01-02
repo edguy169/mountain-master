@@ -96,6 +96,7 @@ internal sealed class Fernlauf
     /// <summary>Trägt ein, was auf dieser Tour geschah. Gibt ja, wenn alle heil sind.</summary>
     private bool Werte(Fernausgang a, Bergtour t, int naechte, int start, int ziel)
     {
+        a.Zelt |= t.Gruppen.Any(g => g.Zelt);
         var v = t.Verlauf; var leute = t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(); a.Ende = v.Ende?.Tag ?? Hoechstens(DateOnly.FromDateTime(t.Gruppen.Max(q => q.Jetzt))); bool heil = true; var g = _k.Gelaende!;
         a.Lawinen.AddRange(v.Lawinen);
         // Die Rechnung je Etappe weiß nicht immer, welcher Hang es war. Wen die Lawine erwischt hat, weiß sie trotzdem (REDWM 48)
