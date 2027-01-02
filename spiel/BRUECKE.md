@@ -1083,3 +1083,4 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. WM-LEUTE: `LeerAusgegangen` fragt jetzt zuerst den, der die Genehmigung hat, und erst danach kommt der spätere Termin. `PlatzImTeam` zählt das eigene Team mit. `NimmtEigenesTeam` gibt es nicht mehr, dafür `WasBringtEigenesTeam`.
 4. Alle: `Expedition.Mitlauf` sagt, ob am Berg etwas ausgemacht ist, `MussWarten`, ob man noch warten muss.
 5. TEXTE: Mit allen Karten ist `AbenteuertexteTests.Jedes_Ereignis_bekommt_einen_Satz` rot, zu `abenteuer.ort` fehlt ein Satz. Nicht angefasst.
+6. Betreuer: Auf main sind auch ohne meinen Stand zwei Prüfungen rot, `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` (nach dem Laden steht die Menge der Firmen woanders) und `Eine_Tour_planen_aendern_und_absagen` (eine Frage kommt dazwischen).

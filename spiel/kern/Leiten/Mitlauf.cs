@@ -85,7 +85,7 @@ public sealed partial class Expedition
     /// <summary>So sehen die anderen diese Expedition heute Abend.</summary>
     public Nebenan FuerAndere()
     {
-        var l = new Nebenlager[Letztes]; for (int i = 1; i <= Letztes; i++) l[i - 1] = new(Lager[i].Feld, Lager[i].Steht, Lager[i].Steht || Lager[i].Weg >= P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false)) - 1e-9, (Lager[i].Steht ? EigenePlaetze(i) : 0) - Da.Count(x => x.Wo == i));
+        var l = new Nebenlager[Letztes]; for (int i = 1; i <= Letztes; i++) l[i - 1] = new(Lager[i].Feld, Lager[i].Steht && (EigenePlaetze(i) > 0 || Lager[i].Rationen > 0 || Da.Any(x => x.Wo == i)) /* ein geliehenes Lager verleiht niemand weiter */, Lager[i].Steht || Lager[i].Weg >= P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false)) - 1e-9, (Lager[i].Steht ? EigenePlaetze(i) : 0) - Da.Count(x => x.Wo == i));
         return new(l, Stand != Expeditionsstand.Laeuft || ZiehtAb, Gipfel.Count > 0 || Umgekehrt.Count > 0 && Angriff is null, Stand == Expeditionsstand.Laeuft ? RestTage() : 0);
     }
 

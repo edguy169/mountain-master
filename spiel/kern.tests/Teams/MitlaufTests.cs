@@ -29,7 +29,7 @@ public static class MitlaufTests
             for (; tage < 75 && (a.Stand == Expeditionsstand.Laeuft || b.Stand == Expeditionsstand.Laeuft); tage++)
             {
                 bool warteA = a.MussWarten != Wortgrund.Keiner, warteB = b.MussWarten != Wortgrund.Keiner; k.NeuerTagAmBerg(k.Gemeinschaft!.Heute.AddDays(1)); if (fertig < 0 && m.Erfuellt) fertig = tage;
-                if (b.Stand == Expeditionsstand.Laeuft && a.Stand == Expeditionsstand.Laeuft) for (int i = 1; i <= a.Letztes; i++) if (a.Lager[i].Steht) Ist.Wahr(b.Lager[i].Steht || b.ZiehtAb || !b.Lager[i - 1].Steht, $"Lager {i} steht auch für das Team");
+                if (b.Stand == Expeditionsstand.Laeuft && a.Stand == Expeditionsstand.Laeuft) for (int i = 1; i <= a.Letztes; i++) if (i <= b.Letztes && a.FuerAndere().Lager[i - 1].Steht && a.Lager[i].Feld == b.Lager[i].Feld) Ist.Wahr(b.Lager[i].Steht || b.ZiehtAb || !b.Lager[i - 1].Steht, $"Lager {i} steht auch für das Team, Tag {tage}, {string.Join(" ", a.Lager.Select(l => l.Steht + ":" + l.Feld))} und {string.Join(" ", b.Lager.Select(l => l.Steht + ":" + l.Feld + ":" + l.Weg))}");
                 if (b.Da.Any(x => x.Wo > 0 && b.Lager[x.Wo].MaterialKg < 1)) geliehen++;
                 if (losB < 0 && b.Angriff is not null) { losB = tage; Ist.Wahr(!warteB || b.MussWarten == Wortgrund.Keiner, "das Team geht erst, wenn die Hilfe getan ist und es dran ist"); }
                 if (losA < 0 && a.Angriff is not null) { losA = tage; Ist.Wahr(!warteA || a.MussWarten == Wortgrund.Keiner, "die große Expedition lässt dem Team den Vortritt"); }
