@@ -20,6 +20,7 @@
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
         d.karriere ? B.gross(t('seite.start_karriere'), s('start', 'karriere'), 'haupt', null, 'karriere') : null,
         B.gross(t('seite.start_tour'), s('start', 'neue_tour'), d.karriere ? '' : 'haupt', null, 'neue_tour'),
+        B.gross(t('seite.start_kindheit'), s('start', 'kindheit'), '', null, 'kindheit'),
         h('button', '.gross', { bei: s('start', 'laden'), aus: !d.kann_laden, merk: 'laden' }, d.kann_laden ? t('seite.start_laden') : t('seite.start_kein_spielstand')),
         B.gross(t('seite.start_einstellungen'), s('start', 'einstellungen'), '', null, 'einstellungen'),
         B.gross(t('seite.start_beenden'), s('start', 'beenden')),

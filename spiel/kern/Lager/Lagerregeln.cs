@@ -160,14 +160,7 @@ public sealed class Lagerregeln
     /// <summary>Nur nach den Höhen gegen den Wind. <paramref name="windGrad"/> ist, woher er kommt, 0 heißt Norden. In der Karte läuft y nach Süden.</summary>
     public Windschutz Schutz(Hoehengitter h, double windGrad, double feldX, double feldY)
     {
-        double a = windGrad * Math.PI / 180, dx = Math.Sin(a), dy = -Math.Cos(a), z = h.An(feldX, feldY), hoch = 0, tief = 0;
-        for (double m = Math.Max(h.Res, 25); m <= SchutzMeter + 1e-9; m += Math.Max(h.Res, 25))
-        {
-            double x = feldX + dx * m, y = feldY + dy * m;
-            if (x < 0 || y < 0 || x > (h.Nx - 1) * h.Res || y > (h.Ny - 1) * h.Res) break;
-            double d = h.An(x, y) - z;
-            hoch = Math.Max(hoch, d); tief = Math.Min(tief, d);
-        }
+        var (hoch, tief) = Talwind.Gegen(h, windGrad, feldX, feldY, SchutzMeter);
         return hoch > SchutzHoehe ? Windschutz.Geschuetzt : tief < -SchutzHoehe ? Windschutz.Ausgesetzt : Windschutz.Normal;
     }
 

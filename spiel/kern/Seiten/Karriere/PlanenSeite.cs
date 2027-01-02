@@ -94,13 +94,13 @@ public sealed class PlanenSeite : Blattseite
     }
     private Blattzeile Anreise(int ich, Reiseweg r)
     {
-        var q = K.Zeit.Reisewege(P.Entwurf(K)); string wert = q is null ? T("karriere_tour.anreise_wert", ("tage", Tage(r.TageHin)), ("m", M(r.Kosten))) : Reisewort(q); if (Math.Ceiling(r.Gehtage) >= 1) wert += ", " + T("karriere_tour.zu_fuss", ("tage", Tage((int)Math.Ceiling(r.Gehtage)))); var s = K.Zeit.Sicherheit(P.Ziel, P.Ab); return new(T("karriere_tour.anreise"), s >= Unsicherheit.Unsicher ? wert + ". " + T("karriere_tour.unsicher_" + s.ToString().ToLowerInvariant()) : wert, s >= Unsicherheit.Unsicher ? "achtung" : "", q is null ? Array.Empty<Knopf>() : new[] { Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = 0) });
+        var q = K.Zeit.Reisewege(P.Entwurf(K)); string wert = q is null ? T("karriere_tour.anreise_wert", ("tage", Tage(r.TageHin)), ("m", M(r.Kosten))) : Reisewort(q); if (Math.Ceiling(r.Gehtage) >= 1) wert += ", " + T("karriere_tour.zu_fuss", ("tage", Tage((int)Math.Ceiling(r.Gehtage)))); var s = K.Zeit.Sicherheit(P.Ziel, P.Ab); if (K.Zeit.SchutzgeldDort(P.Ziel, P.Ab) is > 0 and var schutz) wert += ". " + T("karriere_tour.schutzgeld", ("m", M(schutz))); return new(T("karriere_tour.anreise"), s >= Unsicherheit.Unsicher ? wert + ". " + T("karriere_tour.unsicher_" + s.ToString().ToLowerInvariant()) : wert, s >= Unsicherheit.Unsicher ? "achtung" : "", q is null ? Array.Empty<Knopf>() : new[] { Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = 0) });
     }
     private Blattzeile Ausruestung(int ich) => Ausruestungszeile(ich, P.Ziel, P.Route, Fahrtartvon(P.Ziel));
     private Fahrtart Fahrtartvon(string ziel) => K.Zeit.Anmarsch(ziel, P.Ab.Year).Gehtage > 0 && K.Expeditionen.Stelle(Expeditionsart.Alpinstil, K.Spieler, ziel, P.Ab) is not null && K.Regeln.Berge[ziel].Hoehe >= 6000 ? Fahrtart.Expedition : Fahrtart.Tour;
     private Blattzeile Urlaub(int ich, DateOnly bis)
     {
-        var u = K.Geld.Urlaub(ich, P.Ab, bis.AddDays(-1)); return new(T("karriere_tour.urlaub"), u.Kuendigung ? T("karriere_tour.urlaub_kuendigung") : !u.Geht ? T("karriere_tour.urlaub_nein") : u.VerlorenerLohn > 0 ? T("karriere_tour.urlaub_lohn", ("m", M(u.VerlorenerLohn))) : T("karriere_tour.urlaub_ja"), u.Kuendigung || !u.Geht ? "achtung" : "");
+        var u = K.Geld.Urlaub(ich, P.Ab, bis.AddDays(-1)); return new(T("karriere_tour.urlaub"), u.Kuendigung ? T("karriere_tour.urlaub_kuendigung") : !u.Geht ? T("karriere_tour.urlaub_nein") : u.VerlorenerLohn > 0 ? T("karriere_tour.urlaub_lohn", ("m", M(u.VerlorenerLohn))) : T("karriere_tour.urlaub_ja"), u.Kuendigung || !u.Geht ? "achtung" : "") { Unten = u.SchuleWieder is { } s ? T("karriere_tour.schule_wieder", ("tag", F.TagMonatJahr(s))) : u.StudiumWeiter is { } w ? T("karriere_tour.studium_weiter", ("tag", F.TagMonatJahr(w))) : u.LehrjahrWeg ? T("karriere_tour.lehrjahr_weg") : "" };
     }
 
     /// <summary>Was die Figur denkt, in Sätzen (P216, P170, P241).</summary>

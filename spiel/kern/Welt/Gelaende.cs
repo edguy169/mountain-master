@@ -42,6 +42,8 @@ public sealed class Gelaende
     internal const byte TalortImBlatt = 8;
     /// <summary>Was <see cref="Talwind"/> schon nachgesehen hat, 0 noch nicht, 1 nein, 2 ja.</summary>
     internal byte[] ImTal => _imTal ?? Interlocked.CompareExchange(ref _imTal, new byte[N], null) ?? _imTal; private byte[]? _imTal;
+    /// <summary>Was <see cref="Talwind.Seite"/> schon nachgesehen hat, 0 noch nicht, sonst die Seite plus 2.</summary>
+    internal byte[] Windseite => _windseite ?? Interlocked.CompareExchange(ref _windseite, new byte[N], null) ?? _windseite; private byte[]? _windseite;
     /// <summary>Auf einem Etappenblatt steht hier zu jedem Feld seine Nummer auf der Karte und wie viele Felder die Karte hat. Feste Würfe nehmen immer die Nummer der Karte, damit fern derselbe Stein zur selben Minute fällt wie nah (P116).</summary>
     internal (int[] Nummern, int N)? VonKarte { get; init; }
     internal int WurfNr(int feld) => VonKarte is { } k ? k.Nummern[feld] : feld;

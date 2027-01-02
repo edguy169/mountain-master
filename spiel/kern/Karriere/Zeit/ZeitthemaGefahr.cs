@@ -25,6 +25,7 @@ public sealed partial class Zeitthema
     }
 
     public override Unsicherheit Sicherheit(string ziel, DateOnly tag) => Z.Sicherheit(ziel, tag);
+    public int SchutzgeldDort(string ziel, DateOnly tag) => Sicherheit(ziel, tag) == Unsicherheit.Schutzgeld ? Z.Gefahren.Schutzgeld : 0;
     public override bool Entfuehrt(int fahrtNr) => _entfuehrt.ContainsKey(fahrtNr);
 
     private Zwischenfallart? Wurf(string ziel, DateOnly tag)

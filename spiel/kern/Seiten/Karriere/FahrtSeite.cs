@@ -77,6 +77,8 @@ public sealed class FahrtSeite : Blattseite
     private Block Kosten(Fahrt f, int ich)
     {
         var k = K.Geld.Kosten(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, K.Expeditionen.Von(f.Nr)); var z = k.Posten.Where(p => p.Betrag > 0).Select(p => new Blattzeile(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag))).ToList(); z.Add(new(T("karriere_fahrt.summe"), M(k.Summe)));
+        // Das kommt am Berg dazu und steht nicht in der Summe
+        if (K.Zeit.SchutzgeldDort(f.Ziel, f.BergAb) is > 0 and var schutz) z.Add(new(T("karriere_fahrt.schutzgeld"), T("karriere_fahrt.je_person", ("m", M(schutz))), "achtung"));
         z.Add(K.Geld.IstBezahlt(f.Nr) ? new(T("karriere_fahrt.zahltag"), T("karriere_fahrt.bezahlt"), "ok") : new(T("karriere_fahrt.zahltag"), F.Tag(K.Geld.Zahltag(f)))); z.Add(new(T("karriere_zuhause.konto"), M(K.Geld.Konto(ich)))); return new Block("kosten", T("karriere_tour.kosten"), "rechts", false, z);
     }
 }

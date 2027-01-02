@@ -41,6 +41,8 @@ public sealed partial class Bergtour
     /// <summary>Kann der Spieler jetzt eine Tablette nehmen? Jede kostet eine Einheit Medizin.</summary>
     public bool KannTablette => Spieler() is { } s && s.G.Medizin > 0 && s.Ich.Koerper.EntscheidetMit;
     /// <summary>Der Spieler nimmt eine Tablette, wann er will und auch zu viele. Eine offene Frage bleibt offen.</summary>
+    /// <summary>Wie viele Einheiten Medizin die eigene Seilschaft noch hat.</summary>
+    public int Tablettenvorrat => Spieler() is { } s ? s.G.Medizin : 0;
     public bool NimmTablette(Tablette was) { if (!KannTablette) return false; var (g, ich) = Spieler()!.Value; bool ok = Nimmt(g, ich, was); Speichert?.Invoke(); return ok; }
 
     // ---- Last abnehmen (P130) -----------------------------------------------------------------------------------------------------------------------------

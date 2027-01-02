@@ -14,6 +14,8 @@ public sealed partial class Spielwerte
 {
     private const string NeueKarriere = "neu", InDerselbenWelt = "weiter";
     private bool FuerKarriere => _z.Karriere.Length > 0;
+    /// <summary>Bis der World Mode fertig ist, geht er nur mit MM_KARRIERE=1 auf (vom Auftraggeber am 26.12.2026). Die Kindheit geht immer.</summary>
+    public static bool WeltOffen => Environment.GetEnvironmentVariable("MM_KARRIERE") == "1";
     /// <summary>Was man auf der Seite New career gewählt hat. Es gilt auch, wenn vorher die Kindheit läuft.</summary>
     public bool KarriereEndgueltig { get; set; }
 
@@ -28,7 +30,7 @@ public sealed partial class Spielwerte
     /// <summary>Wohin Back auf der ersten Seite führt.</summary>
     public string NeuAbbrechen()
     {
-        if (!FuerKarriere) return InKindheit ? Seitennamen.Karriere : Seitennamen.Team; bool weiter = _z.Karriere == InDerselbenWelt; (_z, _neu) = (new Zustand(), null); return weiter ? Karriereseitennamen.Ende : Seitennamen.Karriere;
+        if (!FuerKarriere) return !InKindheit ? Seitennamen.Team : WeltOffen || !_z.OhneWelt ? Seitennamen.Karriere : Seitennamen.Start; bool weiter = _z.Karriere == InDerselbenWelt; (_z, _neu) = (new Zustand(), null); return weiter ? Karriereseitennamen.Ende : Seitennamen.Karriere;
     }
 
     private string LebensbeginnFertig()

@@ -14,7 +14,7 @@ public sealed class ArbeitSeite : Lebensseite
     protected override IEnumerable<Block> Bloecke()
     {
         if (!K.SpielerLebt) { yield return Ende; yield break; }
-        yield return Beruf(); yield return Konto(); yield return Buecher(); yield return Geber();
+        yield return Beruf(); yield return Konto(); yield return Verein(); yield return Buecher(); yield return Geber();
     }
 
     private Block Beruf()
@@ -35,6 +35,14 @@ public sealed class ArbeitSeite : Lebensseite
     {
         var z = new List<Blattzeile>(); int jahr = K.Heute.Year; foreach (var b in K.Geld.Buchungen(Ich).Reverse()) { if (b.Tag.Year != jahr) z.Add(Zwischen((jahr = b.Tag.Year).ToString(System.Globalization.CultureInfo.InvariantCulture))); z.Add(new(Kern.Texte.Hole(Geldtexte.Von(b)), (b.Betrag > 0 ? "+" : "") + M(b.Betrag), b.Betrag > 0 ? "plus" : "") { Vorn = F.TagMonat(b.Tag) }); }
         int rest = K.Geld.Ueberschuss(Ich); return new Block("konto", T("karriere_arbeit.konto"), "mitte", true, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_arbeit.noch_nichts"), "") }) { Zahlen = new[] { new Blattzeile("", M(K.Geld.Konto(Ich)), K.Geld.Konto(Ich) < 0 ? "achtung" : ""), new Blattzeile(T("karriere_zuhause.uebrig"), M(rest), rest < 0 ? "achtung" : "") } };
+    }
+
+    /// <summary>Alpenverein (P28): ein Abo für die Rettung in den Alpen.</summary>
+    private Block Verein()
+    {
+        var (mitglied, beitrag) = K.Geld.Alpenverein(Ich);
+        var zeile = new Blattzeile(T("karriere_arbeit.alpenverein"), T(mitglied ? "karriere_arbeit.verein_mitglied" : "karriere_arbeit.verein_kostet", ("m", M(beitrag))), mitglied ? "ok" : "", Sicher("verein", T(mitglied ? "karriere_arbeit.verein_austreten" : "karriere_arbeit.verein_beitreten"), () => K.Geld.SetzeAlpenverein(Ich, !mitglied))) { Unten = T("karriere_arbeit.verein_was") };
+        return new Block("verein", "", "rechts", false, new[] { zeile });
     }
 
     private Block Geber()

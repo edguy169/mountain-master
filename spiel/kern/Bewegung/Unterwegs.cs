@@ -79,7 +79,7 @@ public sealed partial class Unterwegs
         double bricht = wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => _r.GriffBricht(Rechnung.Festigkeit(g.Feld, tag), g.LaengeM));
         double Griff(double summe) => wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => { int fest = Rechnung.Festigkeit(g.Feld, tag); return _r.GriffBricht(fest, g.LaengeM) * _r.HaeltNicht(wie.Gangart, summe, fest); });
         // Ein Fuß oder eine Hand rutscht ab, mit und ohne Seil gleich oft (Merkliste 38). An Haken hängt er, da zählt es nicht
-        double gleitet = wie.MitHaken || _r.RutschtJe100 <= 0 ? 0 : _r.Rutscht(st.Glieder.Where(g => Rechnung.Schwerster(g.Feld) >= 3).Sum(g => g.LaengeM));
+        double gleitet = wie.MitHaken ? 0 : 1 - (1 - _r.Rutscht(st.Glieder.Where(g => Rechnung.Schwerster(g.Feld) >= 3).Sum(g => g.LaengeM))) * st.Glieder.Where(g => Rechnung.Schwerster(g.Feld) >= 3 && Rechnung.OrkanWirftUm(g.Feld, tag, uhr)).Aggregate(1.0, (a, g) => a * Math.Pow(1 - _r.WirftUmJe100, g.LaengeM / 100));
         double Weg(double summe) => gleitet * _r.RutschtWeg(wie.Gangart, summe);
         double Zeit(int i, Punktstand s) => Rechnung.KletterStunden(leute[i], st, s, art, tag, uhr, wie.Abwaerts, wie.Gangart, spur, last[i]);
 
@@ -240,6 +240,11 @@ public sealed partial class Unterwegs
         return new Aussicht(Hindernis.Keins, M(a.Stunden, b.Stunden), M(a.Klappt, b.Klappt), M(a.AmEnde, b.AmEnde), M(a.Fehlversuche, b.Fehlversuche), a.JeKletterer.Zip(b.JeKletterer, (x, y) => x.Gemischt(y, v)).ToArray());
     }
 
+    /// <summary>So oft wirft ihn der Orkan auf diesem Stück zu Fuß um, und er kann sich nicht mehr halten. Ob er sich hält, rechnet wie beim Ausrutschen an der Wand (WETTER Punkt 1).</summary>
+    private double WirftUm(IReadOnlyList<Geher> leute, Vorgehen wie, int f, double m, DateOnly tag, double uhr, int i) =>
+        leute[i].Tot || !Rechnung.OrkanWirftUm(f, tag, uhr) ? 0 : (1 - Math.Pow(1 - _r.WirftUmJe100, m)) * _r.RutschtWeg(wie.Gangart, Rechnung.Summe(leute[i], f, tag, uhr, wie.Abwaerts).Summe);
+    private Sturzausgang NachDemUmwerfen(IReadOnlyList<Geher> leute, Stelle st, int f, DateOnly tag, double uhr, int i, bool amSeil) => amSeil ? Sicherung.FaelltGleichzeitig(leute, leute[i], leute[i == 0 ? 1 : 0], f, tag, uhr) : Sicherung.FaelltOhneSeil(leute[i], st, f, 1000, tag, uhr);
+
     private Aussicht FrageAuf(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, Blickende? karte, int hoechstens, int vorderster)
     {
         double stunden, klappt = 1, ende = 1, fehl = 0; int vorn = vorderster % leute.Count;
@@ -249,6 +254,9 @@ public sealed partial class Unterwegs
             var h = GehenMoeglich(leute, st, tag, uhr);
             if (h != Hindernis.Keins) return Aussicht.Nein(h);
             stunden = Gehzeit(leute, st, wie, tag, uhr, null, out _);
+            bool seilig = AmSeil(leute, wie) > 1;
+            foreach (var g in st.Glieder) for (int i = 0; i < leute.Count; i++)
+                if (WirftUm(leute, wie, g.Feld, g.LaengeM / 100, tag, uhr, i) is > 0 and var p) { var aus = NachDemUmwerfen(leute, st, g.Feld, tag, uhr, i, seilig); sturz[i] = sturz[i].Und(aus.Mal(p)); if (seilig) for (int j = 0; j < leute.Count; j++) if (j != i) sturz[j] = sturz[j].Und(Sturzausgang.NurAbsturz.Mal(p * aus.Absturz)); }
         }
         else
         {

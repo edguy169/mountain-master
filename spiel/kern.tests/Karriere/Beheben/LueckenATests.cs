@@ -99,4 +99,51 @@ public static class LueckenATests
         Ist.Wahr(teile.Length > 0, "es fehlt etwas"); int neu = k.Geld.Preis(ich, teile), billig = k.Geld.Preis(ich, teile, true); Ist.Wahr(billig <= neu, "das billigste kostet nicht mehr");
         int vorher = k.Geld.Konto(ich); k.Verteiler.Schritt(() => k.Geld.KaufeFehlendes(ich, teile, "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", true)); Ist.Gleich(billig, vorher - k.Geld.Konto(ich), "er zahlt den angezeigten Preis");
     }
+
+    [Pruefung]
+    public static void F20_in_den_Alpenverein_kann_er_eintreten_und_vor_der_ersten_Alpentour_wird_er_gefragt()
+    {
+        var k = Griffe.Welt(24); int ich = k.Spieler; k.Allein(ich); k.Sauber(ich, 10_000); var s = Auf(k, Karriereseitennamen.Arbeit);
+        Ist.Wahr(Zeilen(s, "verein").Any(), "die Zeile steht da"); int vorher = k.Geld.Konto(ich); Druecke(s, "verein"); Druecke(s, "verein"); Ist.Wahr(k.Geld.Alpenverein(ich).Mitglied, "beigetreten"); Ist.Gleich(vorher - k.Geld.Alpenverein(ich).Beitrag, k.Geld.Konto(ich), "Beitrag bezahlt");
+
+        var k2 = Griffe.Welt(25); int er = k2.Spieler; k2.Allein(er); k2.Sauber(er, 10_000); foreach (var f in k2.Fragen.Offen.ToArray()) k2.Fragen.NimmZurueck(f.Nr);
+        k2.Fahrt("OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN", 40, 3, Fahrtart.Tour, er, new[] { er });
+        var q = k2.Fragen.Offen.Last(f => f.Art == "geld/alpenverein"); Ist.Gleich(1, q.Vorschlag, "von allein tritt er nicht bei, wie bisher"); k2.Verteiler.Schritt(() => k2.Fragen.Beantworte(q.Nr, 0)); Ist.Wahr(k2.Geld.Alpenverein(er).Mitglied, "mit dem Ja ist er dabei");
+    }
+
+    [Pruefung]
+    public static void F24_wo_Schutzgeld_verlangt_wird_weiss_er_es_vorher()
+    {
+        var k = Griffe.Welt(26); const string berg = "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I";
+        Ist.Gleich(30, k.Zeit.SchutzgeldDort(berg, new DateOnly(1998, 4, 1)), "Nepal 1998"); Ist.Gleich(0, k.Zeit.SchutzgeldDort(berg, new DateOnly(1975, 4, 1)), "früher nicht");
+    }
+
+    [Pruefung]
+    public static void F27_B7_Lehrer_Student_und_Lehrling_wissen_beim_Planen_was_das_Wegsein_kostet()
+    {
+        var k = Griffe.Welt(27); for (int saat = 28; k.Geld.Beruf(k.Spieler) == Berufe.Staat; saat++) k = Griffe.Welt(saat);
+        int ich = k.Spieler; k.Allein(ich); var s = k.Geldstand(ich); var von = new DateOnly(1964, 10, 5);
+        Setze(s, "Beruf", Berufe.Lehrer); var l = k.Geld.Urlaub(ich, von, von.AddDays(20)); Ist.Wahr(l.SchuleWieder > von.AddDays(60), "drei Wochen weg, und er unterrichtet erst wieder nach den Sommerferien");
+        Setze(s, "Beruf", Berufe.Lehre); Ist.Wahr(k.Geld.Urlaub(ich, von, von.AddDays(120)).LehrjahrWeg, "der Lehrling verliert das Jahr");
+    }
+
+    [Pruefung]
+    public static void F11_fehlt_dem_Leiter_Geld_kann_er_auch_verschieben()
+    {
+        var k = Griffe.Welt(29); int ich = k.Spieler; var team = k.Freie(2); k.Allein(ich); k.Sauber(ich, 100); foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var f = k.Fahrt("OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI", 400, 40, Fahrtart.Expedition, ich, new[] { ich, team[0], team[1] });
+        var g = (Kern.Karriere.Geld.Geldthema)k.Geld; k.Verteiler.Schritt(() => Rufe(g, "GeldFehltIhm", new GeldFehlt(ich, f, 5_000)));
+        var q = k.Fragen.Offen.Last(x => x.Art == "geld/geld_fehlt"); var wahl = q.Angabe.Split('|')[0].Split(',').ToList(); Ist.Wahr(wahl.Contains("fahrt_jahr"), "verschieben steht zur Wahl: " + q.Angabe);
+        var vorher = f.Abreise; k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, wahl.IndexOf("fahrt_jahr"))); Ist.Wahr(k.Fahrten.Finde(f.Nr)!.Abreise > vorher.AddDays(300), "ein Jahr später");
+    }
+
+    [Pruefung]
+    public static void F12_die_Lesetage_kann_er_selbst_aussuchen()
+    {
+        var k = Griffe.Welt(30); int ich = k.Spieler; k.Allein(ich); var urlaub = k.Geld.Urlaubsrest(ich, k.Heute.Year);
+        foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var q = k.Fragen.Stelle("ruhm/lesung", TextRef.Von("karriere_ruhm.frage_lesung_buch"), new[] { TextRef.Von("a"), TextRef.Von("b"), TextRef.Von("c") }, 0, 2, k.Heute.AddDays(14), 0, 1, "lesung_halten,lesung_selbst,lesung_ausfallen|buch");
+        k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1)); Ist.Gleich(urlaub, k.Geld.Urlaubsrest(ich, k.Heute.Year), "kein Urlaubstag verplant");
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(t => t.Text.Schluessel == "karriere_ruhm.lesung_selbst_notiert"), "er weiß, dass er selbst einträgt");
+    }
 }

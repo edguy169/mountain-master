@@ -38,6 +38,8 @@ public sealed partial class Abenteuer
 
     // ---- Morgens ------------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Sind sie am letzten Tag gegangen und hat der Wind sie gebremst (WETTER Punkt 1)?</summary>
+    public bool Windtag(Abenteuergruppe g) { if (!g.Aktiv || TagNr < 2 || g.HeuteStunden <= 0 || !Tage.Any(x => x.Gruppe == g.Nr)) return false; var t = Tage.Last(x => x.Gruppe == g.Nr); return t.Stunden > 0 && WetterAn(g, t.Tag) is { NurRegen: false } w && U.Bw.WindGehen(w.Tags.Wind) > 1; }
     private Tageswetter Heutiges(Abenteuergruppe g) => WetterAn(g, Heute);
     private Tageswetter WetterAn(Abenteuergruppe g, DateOnly tag) => Wetter.Am(tag, Karte.Hoehe(g.Km), _boden[Karte.AbschnittBei(g.Km).Nr].Boden == Untergrund.Dschungel);
 
@@ -91,7 +93,7 @@ public sealed partial class Abenteuer
         while (uebrig > .01 && (ziel - g.Km) * g.Richtung > 1e-6)
         {
             var a = Karte.AbschnittBei(g.Richtung > 0 ? g.Km + 1e-7 : Math.Max(0, g.Km - 1e-6)); if (a.Nr != abschnitt) { abschnitt = a.Nr; if (Neu(g, "abschnitt", a.Nr)) Melde(g, "abenteuer.abschnitt", null, new object[] { Math.Round(g.Km) }, uhr); g.DoppeltGemeldet = false; }
-            double hoehe = Karte.Hoehe(g.Km), an = Anteil(g, a, hoehe), jeKm = StundenJeKm(g, a, hoehe, g.Richtung, an); if (Gaenge(an).Male > 1 && !g.DoppeltGemeldet) { g.DoppeltGemeldet = true; Melde(g, "abenteuer.zweimal_gehen", null, null, uhr); }
+            double hoehe = Karte.Hoehe(g.Km), an = Anteil(g, a, hoehe), jeKm = StundenJeKm(g, a, hoehe, g.Richtung, an, null, w.NurRegen ? 1 : U.Bw.WindGehen(w.Tags.Wind)); if (Gaenge(an).Male > 1 && !g.DoppeltGemeldet) { g.DoppeltGemeldet = true; Melde(g, "abenteuer.zweimal_gehen", null, null, uhr); }
             // Bis zum Ende des Abschnitts, zum nächsten Ort, höchstens zwei Stunden und nur so lange, wie die Kraft reicht
             double stunden = Math.Min(uebrig, 2), bauen = Zeltbau(g, a, hoehe, false); int i = 0; foreach (var m in Geher(g)) { double je = U.K.Kosten(m.Koerper, Stunde(g, m, Platz(g, i++), a, hoehe, hoehe, 1, an, uhr), false), h = Math.Max(0, m.Koerper.Energie - U.R.EnergieMindestens - bauen * Aufbau(m, hoehe)) / Math.Max(.1, je); if (h < stunden) { stunden = h; schwach = m.Nummer; muede = true; } }
             if (stunden < .1) break; if (!(muede && stunden < Math.Min(uebrig, 2))) muede = false;

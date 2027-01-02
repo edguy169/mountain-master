@@ -62,6 +62,8 @@ public sealed partial class Kindheit
             foreach (string was in _was) text.Add(T("karriere_leute.jugend_" + was));
             bool gut = GutGenug(_koennen), antwortet = s.Antworten > 0 && (k != "treffen" || gut);
             string lage = "karriere_leute.szene_" + k + (k == "treffen" && !gut ? "_zu_schwach" : Region == "Kalifornien" && (k == "eis" || k == "tour_14") ? "_wand" : "");
+            // Wer schon etwas Großes gemacht hat, überrascht ihn damit, und er sagt es (FIX-15, F08)
+            if (k == "treffen" && Spektakulaer) text.Add(T("karriere_leute.treffen_staunt"));
             text.Add(T(lage));
             var antworten = antwortet ? Enumerable.Range(1, s.Antworten).Select(i => T("karriere_leute.antwort_" + k + "_" + i)).ToArray() : new[] { T("karriere_leute.weiter") };
             return new Kindheitsszene(s.Kennung, s.Alter, new DateOnly(Geboren.Year + s.Alter, s.Kennung is "hoch" ? 5 : s.Kennung is "ende" ? 1 : 7, 1), ziel, text, antworten, antwortet ? s.Vorschlag : 0) { Tour = Lehrplanname(s, antwortet) };

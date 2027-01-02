@@ -93,7 +93,7 @@ public sealed class Wetter
         var t = daten.GetProperty("temperatur");
         _auf5500 = t.GetProperty("auf_5500_m").EnumerateArray().Select(e => (e[0].GetDouble(), e[1].GetDouble(), e[2].GetDouble())).ToArray();
         _je1000 = t.GetProperty("je_1000_m").GetDouble(); _guteGrad = t.GetProperty("gute_phase").GetDouble(); _schlechteGrad = t.GetProperty("schlechte_phase").GetDouble();
-        _zufallPhase = t.GetProperty("zufall_je_phase").GetDouble(); _bodenUebergang = t.TryGetProperty("boden_uebergang_m", out var ueber) ? ueber.GetDouble() : 1000;
+        _zufallPhase = t.GetProperty("zufall_je_phase").GetDouble(); var lw = t.GetProperty("luftwechsel"); _luftMonsun = lw.GetProperty("monsun").GetDouble(); _vollerMonsun = lw.GetProperty("voller_monsun_ab_chance").GetDouble(); _luftTropen = lw.GetProperty("tropen").GetDouble(); _bodenUebergang = t.TryGetProperty("boden_uebergang_m", out var ueber) ? ueber.GetDouble() : 1000;
         var tn = t.GetProperty("tag_nacht");
         _tagNachtTief = tn.GetProperty("bis_2000_m").GetDouble(); _tagNachtHoch = tn.GetProperty("ab_4000_m").GetDouble(); _tagNachtMal = tn.GetProperty("bei_schlechtem_wetter_mal").GetDouble();
         var w = daten.GetProperty("wind_kmh");
@@ -278,7 +278,7 @@ public sealed class Wetter
         double am = _tagNachtTief + (_tagNachtHoch - _tagNachtTief) * Math.Min(1, Math.Max(0, (hoehe - 2000) / 2000));
         am *= gut ? 1 : _tagNachtMal;
         if (z.Boden is { } boden) am *= boden.TagNachtMal;
-        double t = Grundtemperatur(z, hoehe, tag) + ph.Grad + (schritt == 0 ? -am : schritt == 1 ? am : 0);
+        double t = Grundtemperatur(z, hoehe, tag) + ph.Grad * Luftwechsel(z, m) + (schritt == 0 ? -am : schritt == 1 ? am : 0);
         var (lo, hi) = _windMal[(int)ph.Art];
         double v = (8 + 8 * km) * (.15 + 1.5 * Math.Pow(z.Wind[m], 1.5)) * (lo + (hi - lo) * ph.Staerke) * (1 + r.Uniform(-1, 1) * _windZufall);
         bool nass = !gut && r.Random() < (ph.Art == Phase.Sturm ? _nassSturm : _nassGrund + _nassMal * z.Niederschlag[m]);
@@ -306,6 +306,11 @@ public sealed class Wetter
         int regen = nass && t >= _schneeUnter ? menge : 0; var (von, bis) = leicht || regen > 0 ? Schauer(z, m, ph.Art, blitz || leicht, ref r) : (0, 8);
         return MitRegie(tag, schritt * 8 + 4, hoehe, new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis, bewoelkt));
     }
+
+    private readonly double _luftMonsun, _vollerMonsun, _luftTropen;
+    /// <summary>Wie weit ein Umschwung andere Luft bringt, 1 bis 0 (WETTER Punkt 2). In den mittleren Breiten bringt schlechtes Wetter Kaltluft. Im Monsun und in den Tropen regnet es aus derselben warmen Luft, sonst fiele dort weit unten Schnee statt Regen.</summary>
+    /// <param name="m">Monat, 0 bis 11.</param>
+    private double Luftwechsel(Wetterzone z, int m) => Math.Abs(z.Breite) < _tropenBis ? _luftTropen : z.Monsun is { } mo ? 1 - (1 - _luftMonsun) * Math.Min(1, mo.Chance[m] / _vollerMonsun) : 1;
 
     /// <summary>
     /// Von wann bis wann es in diesen acht Stunden regnet (B5). Ein Teil des Regens im Sommer dauert nur zwei bis drei Stunden, ebenso Gewitterregen und die leichten Niederschläge im Monsun. Die Menge ist dieselbe.

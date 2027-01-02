@@ -211,6 +211,15 @@
   "fehler_dunkel_mal": 2,
   "fehler_sturm_mal": 2
  },
+ "wind": {
+  "_": "WETTER Punkt 1 (Auftraggeber, 02.01.2027). Je Windstufe: windstill, leicht, kräftig, Sturm, Orkan. Es zählt der Wind, der beim Kletterer ankommt: weniger im Tal und auf der geschützten Seite. ANNAHME außer Sturm beim Klettern (wie bisher) und beim Gehen (Konzept, Anlegen des Wegs)",
+  "punkte": [0, 0, -0.5, -1.5, -3],
+  "gehen_mal": [1, 1, 1.15, 1.5, 2],
+  "orkan_wirft_um_je_100_m": 0.1,
+  "_orkan_wirft_um_je_100_m": "ANNAHME: Auf Graten und an ausgesetzten, steilen Stellen wirft ihn rund einmal je Kilometer eine Bö um. Ob er sich hält, rechnet der vorhandene Ausrutscher",
+  "ausgesetzt_ab_grad": 25,
+  "_ausgesetzt_ab_grad": "ANNAHME: Flacher fällt man nur hin. Dieselbe Grenze wie beim Ausrutschen am Firnhang"
+ },
  "blitz": {"_": "P125, nur im Gewitter und nur auf Gratfeldern und Gipfeln", "je_stunde": 0.0015, "tot": 0.2},
  "pendeln": {
   "_": "P346, Hinüberpendeln. Ablassen wie eine Seillänge abseilen (P125), dann Versuche. Chance nach der normalen Tabelle für eine Stelle im Fels (P44)",

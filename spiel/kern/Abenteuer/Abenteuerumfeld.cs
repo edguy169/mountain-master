@@ -36,6 +36,13 @@ public sealed class Abenteuerumfeld
         if (_klima.TryGetValue((zone, monat), out double x)) return x; _frueher ??= new Wetter(_wetterdaten, 19630101); int n = 0, s = 0;
         for (int j = 0; j < R.KlimaJahre; j++) for (var t = new DateOnly(1963 + j, monat, 1); t.Month == monat; t = t.AddDays(1)) { n++; if (_frueher.PhaseAn(zone, t, 1).Art == Phase.Sturm) s++; } return _klima[(zone, monat)] = (double)s / n;
     }
+    private readonly Dictionary<(string, int, int), double> _windmal = new();
+    /// <summary>So viel länger sind sie in diesem Monat auf dieser Höhe im Mittel wegen Gegenwind unterwegs, ohne die Sturmtage, an denen sie liegen bleiben (WETTER Punkt 1). Wie bei <see cref="Sturmanteil"/> aus einer anderen Welt mit demselben Klima.</summary>
+    public double WindMal(string zone, double hoehe, int monat)
+    {
+        int h = (int)Math.Round(hoehe / 500); if (_windmal.TryGetValue((zone, h, monat), out double x)) return x; _frueher ??= new Wetter(_wetterdaten, 19630101); int n = 0; double s = 0;
+        for (int j = 0; j < R.KlimaJahre; j++) for (var t = new DateOnly(1963 + j, monat, 1); t.Month == monat; t = t.AddDays(1)) { if (_frueher.PhaseAn(zone, t, 1).Art == Phase.Sturm) continue; var w = _frueher.Schritt(zone, h * 500, t, 1).Wind; if (w >= Windstufe.Sturm) continue; n++; s += Bw.WindGehen(w); } return _windmal[(zone, h, monat)] = n == 0 ? 1 : s / n;
+    }
 }
 
 /// <summary>Das Wetter eines Tages, wie es die Gruppe erlebt: Nacht, Tag und Abend.</summary>
@@ -44,7 +51,8 @@ public sealed class Tageswetter
     public required DateOnly Tag { get; init; } public required double Hoehe { get; init; } public required Wetterschritt[] Schritte { get; init; } public required Umgebung[] Luft { get; init; } public required Phase Phase { get; init; }
     /// <summary>Es ist Nacht am Tag, wie im Polarwinter.</summary>
     public required bool Dunkel { get; init; }
-    private Wetterschritt Tags => Schritte[1];
+    /// <summary>Das Wetter am Tag, von 8 bis 16 Uhr.</summary>
+    public Wetterschritt Tags => Schritte[1];
     /// <summary>Sturmtage sitzt man aus (Auftrag S8.1). Es zählt, was tagsüber ist, wie beim Anmarsch (P171), oder Wind ab der Stufe Sturm.</summary>
     public bool Sturm => !NurRegen && (Phase == Phase.Sturm || Tags.Wind >= Windstufe.Sturm);
     /// <summary>Im Dschungel ist Sturm nur Regen, unter den Bäumen geht man weiter (Frage 13).</summary>

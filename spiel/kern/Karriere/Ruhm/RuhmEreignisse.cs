@@ -24,7 +24,7 @@ public sealed partial class Ruhmthema
     {
         BeiWahl("ruhiger", (f, w, _) => FreundWirdRuhiger(f.Von, w));
         BeiWahl("comeback", (f, w, ziel) => FreundWillZurueck(f.Von, w, ziel));
-        BeiWahl("lesung", (f, w, x) => { if (w == "lesung_halten") PlantLesungen((int)f.Zahl, x == "film"); else LesungenVorbei((int)f.Zahl, x == "film", true); });
+        BeiWahl("lesung", (f, w, x) => { if (w == "lesung_halten") PlantLesungen((int)f.Zahl, x == "film"); else if (w == "lesung_selbst") K.Beziehungen.Notiere(0, Ruhmtexte.Von("karriere_ruhm.lesung_selbst_notiert")); else LesungenVorbei((int)f.Zahl, x == "film", true); });
         BeiWahl("hall_of_fame", (_, w, _) => { if (w == "freuen") K.Leute.Erholt(K.Spieler, 1); else InterviewZurEhrung(); });
         BeiWahl("gratulieren", (f, w, _) => { if (w == "gratulieren" && K.Bestand.Lebt(f.Von)) K.Beziehungen.Redet(f.Von); });
         BeiWahl("beerdigung", (f, w, _) => NimmtAbschied((int)f.Zahl, w));
@@ -75,13 +75,19 @@ public sealed partial class Ruhmthema
     private void LesungStehtAn(int fahrt, bool film)
     {
         if (!K.SpielerLebt || _lesungen.FirstOrDefault(l => l.Fahrt == fahrt && l.Film == film && l.Wer == K.Spieler) is not { } l || l.Soll - (int)l.Gemacht is not (> 0 and var fehlen) || K.Leute.KrankBis(l.Wer) is { } krank && krank >= l.Bis) return;
-        FrageMit("lesung", Ruhmtexte.Von(film ? "karriere_ruhm.frage_lesung_film" : "karriere_ruhm.frage_lesung_buch", ("zahl", fehlen), ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel)), ("bis", l.Bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture))), new[] { "lesung_halten", "lesung_ausfallen" }, "lesung_halten", "lesung_ausfallen", 14, 0, fahrt, film ? "film" : "buch");
+        FrageMit("lesung", Ruhmtexte.Von(film ? "karriere_ruhm.frage_lesung_film" : "karriere_ruhm.frage_lesung_buch", ("zahl", fehlen), ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel)), ("bis", l.Bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture)), ("urlaub", Lesetage(l, fehlen).Count(x => x.AuchArbeit))), new[] { "lesung_halten", "lesung_selbst", "lesung_ausfallen" }, "lesung_halten", "lesung_ausfallen", 14, 0, fahrt, film ? "film" : "buch");
     }
     private void PlantLesungen(int fahrt, bool film)
     {
-        int ich = K.Spieler; if (_lesungen.FirstOrDefault(l => l.Fahrt == fahrt && l.Film == film && l.Wer == ich) is not { } l) return; int n = l.Soll - (int)l.Gemacht;
-        // Zuerst freie Tage, dann auch welche, an denen er sonst arbeitet
-        foreach (bool auchArbeit in new[] { false, true }) for (var t = K.Heute.AddDays(1); n > 0 && t < l.Bis; t = t.AddDays(1)) if (!K.Kalender.Einzeln(t) && K.Geld.Arbeitet(ich, t) == auchArbeit && K.Fahrten.Frei(ich, t, t.AddDays(1)) && (!auchArbeit || K.Geld.NimmFrei(ich, t, t))) { K.Kalender.SetzeTag(t, new Tagesplan(new Karriere.Tat("lesung"))); n--; }
+        int ich = K.Spieler; if (_lesungen.FirstOrDefault(l => l.Fahrt == fahrt && l.Film == film && l.Wer == ich) is not { } l) return;
+        foreach (var (t, auchArbeit) in Lesetage(l, l.Soll - (int)l.Gemacht)) if (!auchArbeit || K.Geld.NimmFrei(ich, t, t)) K.Kalender.SetzeTag(t, new Tagesplan(new Karriere.Tat("lesung")));
+    }
+    /// <summary>Diese Tage nimmt das Spiel für die Lesungen: zuerst freie, dann auch welche, an denen er sonst arbeitet und dafür Urlaub braucht. Ändert nichts.</summary>
+    private List<(DateOnly Tag, bool AuchArbeit)> Lesetage(Lesereise l, int n)
+    {
+        int ich = K.Spieler; var tage = new List<(DateOnly, bool)>();
+        foreach (bool auchArbeit in new[] { false, true }) for (var t = K.Heute.AddDays(1); tage.Count < n && t < l.Bis; t = t.AddDays(1)) if (!K.Kalender.Einzeln(t) && K.Geld.Arbeitet(ich, t) == auchArbeit && K.Fahrten.Frei(ich, t, t.AddDays(1))) tage.Add((t, auchArbeit));
+        return tage;
     }
 
     // ---- Hall of Fame (P292) --------------------------------------------------------------------------------------------------------------------------------------------------------

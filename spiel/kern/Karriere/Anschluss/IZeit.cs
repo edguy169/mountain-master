@@ -86,6 +86,8 @@ public interface IZeit
     IReadOnlyList<int> Monatswerte(string ziel);
     /// <summary>Wie sicher es dort an diesem Tag ist (P76). Träger kosten in einer unsicheren Gegend mit Krieg das Doppelte, und Hilfe kommt keine.</summary>
     Unsicherheit Sicherheit(string ziel, DateOnly tag);
+    /// <summary>So viel Schutzgeld zahlt dort jeder, wenn er am Berg ankommt, sonst 0 (WM-LÜCKEN F24).</summary>
+    int SchutzgeldDort(string ziel, DateOnly tag) => 0;
     /// <summary>Ist die Fahrt gerade in der Hand von Entführern (P131)?</summary>
     bool Entfuehrt(int fahrtNr);
     /// <summary>Alle Teams im Gebiet, in dem der Spieler gerade am Berg ist, auch die in den Nachbarstücken (P116, P312).</summary>

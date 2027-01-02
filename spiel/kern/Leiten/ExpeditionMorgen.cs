@@ -111,10 +111,11 @@ public sealed partial class Expedition
 
     private void Gespraeche()
     {
-        var da = Da.Where(x => x.Wo == Chef.Wo && x != Chef).ToArray(); if (da.Length == 0) return; var pers = da.Select(Jetzt).ToArray(); var chef = Jetzt(Chef); var paare = new List<(Person, Person, double)>();
+        _rat.Clear(); var da = Da.Where(x => x.Wo == Chef.Wo && x != Chef).ToArray(); if (da.Length == 0) return; var pers = da.Select(Jetzt).ToArray(); var chef = Jetzt(Chef); var paare = new List<(Person, Person, double)>();
         for (int i = 0; i < pers.Length; i++) for (int j = i + 1; j < pers.Length; j++) { double s = Math.Min(pers[i].Sympathie(pers[j]), pers[j].Sympathie(pers[i])); if (Streit(pers[i].Nummer, pers[j].Nummer) > 0) s = Math.Min(s, L.StreitUnter - 1); if (s < 50 && TagNr - Math.Max(da[i].ZuletztGeredet, da[j].ZuletztGeredet) >= L.RedenAlleTage) paare.Add((pers[i], pers[j], s)); }
         foreach (var g in L.MitWemReden(chef, pers, paare, n => Von(n).ZuletztGeredet is > -99 and var t ? t : null, TagNr, _w))
         {
+            if (Chef.M.Spieler && !RedetVonSelbst) { _rat.Add((g.Wer, g.Art == Gespraechsart.MutMachen, g.Mit)); continue; }          // nur, wenn der Spieler will (F20)
             var x = Von(g.Wer); x.ZuletztGeredet = TagNr;
             if (g.Art == Gespraechsart.MutMachen) { x.M.Koerper.Verfassung += Basislager.MutMachen(chef[Faehigkeit.Fuehrung]); Melde("berg.mut_gemacht", 18, x.Wo, new[] { Leiter, x.Nummer }).Mit(("grund", Traurig(x))); }
             else if (g.Mit is int mit) { if (Von(mit).ZuletztGeredet == TagNr) continue; Von(mit).ZuletztGeredet = TagNr; Melde("berg.streit", 18, x.Wo, new[] { x.Nummer, mit }).Mit(("grund", Zusammenhalt.Worum(x.Nummer, mit) is { } worum ? Bergangaben.Wort(worum) : "alter_streit"), ("wieder", true)); if (Jetzt(x).Vertrauen(Jetzt(Von(mit))) >= Basislager.StreitVertrauenAb) Vertrage(x, Von(mit)); }
@@ -175,7 +176,7 @@ public sealed partial class Expedition
     public void Waehle(int z, Ausweg? weg)
     {
         LagerFrage = null; if (weg is null || weg.Art == Auswegart.Schluss) { Schluss(Expeditionsstand.KriseOhneAusweg); return; } if (weg.Art == Auswegart.AndereRoute && (_andere ?? AndereRoute?.Invoke(this)) is { } r) { Umstellen(r); return; } Melde("berg.plan_geaendert", 9, 0, new[] { Leiter }).Mit(("grund", "lager_weg"), ("neu", weg.Art), ("von_lager", z));
-        if (weg.Art == Auswegart.WenigerLager && Letztes > 1) { Lager[z].GibAn(Lager[z - 1]); /* was dort noch liegt, kommt ins Lager darunter (FIX-13, Fund 57) */ Lager.RemoveAt(z); foreach (var x in Leute) { if (x.Wo >= z) x.Wo--; if (x.GemeldetWo >= z) x.GemeldetWo--; if (x.RundeZiel >= z) x.RundeZiel--; if (x.Vermisst is { } v && v.Von >= z) x.Vermisst = v with { Von = v.Von - 1 }; } T(z); Berg.OhneLager(z); Berg.SeileNurBis(SeilBis); Angriff = null; }
+        if (weg.Art == Auswegart.WenigerLager && Letztes > 1) { Lager[z].GibAn(Lager[z - 1]); /* was dort noch liegt, kommt ins Lager darunter (FIX-13, Fund 57) */ Lager.RemoveAt(z); foreach (var x in Leute) { if (x.Wo >= z) x.Wo--; if (x.GemeldetWo >= z) x.GemeldetWo--; if (x.Gesehen is { } gs && gs.Wo >= z) x.Gesehen = (gs.Wo - 1, gs.Tag); if (x.RundeZiel >= z) x.RundeZiel--; if (x.Vermisst is { } v && v.Von >= z) x.Vermisst = v with { Von = v.Von - 1 }; } T(z); Berg.OhneLager(z); Berg.SeileNurBis(SeilBis); Angriff = null; }
         else if (weg.Art == Auswegart.NurEinGipfelteam) Plan = Plan with { Bedarf = Plan.Bedarf.Select((q, i) => i == Plan.Bedarf.Length - 1 ? q with { MaterialKg = q.MaterialKg * .7, Rationen = q.Rationen * .6, Flaschen = q.Flaschen * .6, Kg = q.Kg * .62 } : q).ToArray(), Gipfelgruppen = 1 };
         void T(int n) { var l = Plan.Lager.ToList(); l.RemoveAt(n - 1); var be = Plan.Bedarf.ToList(); be.RemoveAt(n - 1); var h = Plan.Hoehen.ToList(); h.RemoveAt(n - 1); Plan = Plan with { Lager = l, Bedarf = be.ToArray(), Hoehen = h.ToArray(), Gross = Math.Min(Plan.Gross >= n ? Plan.Gross - 1 : Plan.Gross, Math.Max(0, l.Count - 1)) }; }
     }
@@ -360,7 +361,7 @@ public sealed partial class Expedition
     /// <summary>Ob die eigene Figur sagt, dass es ihr schlecht geht, entscheidet der Spieler (P175). Bis dahin weiß es der Leiter nicht.</summary>
     public bool FragtObErsSagt(int wer) { var x = Von(wer); return x.Da && wer != Leiter && x.Schwieg && !x.Bekannt && !x.BehaeltEs; }
     public void SagtEs(int wer, bool ja) { var x = Von(wer); if (ja) { x.Bekannt = true; x.Schwieg = false; Melde("berg.hoehenkrank", 7, x.Wo, new[] { wer }); } else x.BehaeltEs = true; }
-    public bool LehntAb(int wer) { var x = Von(wer); bool grund = GuterGrund(x); if (!grund) Folge(wer, Leiter, Folgeart.EgoistischGehandelt); LehntDemLeiterAb(wer, x.Wo)?.Mit(("grund", grund ? "nicht_fit" : "keine_lust")); return grund; }
+    public bool LehntAb(int wer) { var x = Von(wer); bool grund = GuterGrund(x); if (wer != Leiter && Ereignisse.Any(e => e.Kennung == "berg.auftrag_abgelehnt" && e.Tag == Heute && e.Beteiligte[0] == wer)) return grund; /* einmal am Tag */ if (!grund) Folge(wer, Leiter, Folgeart.EgoistischGehandelt); LehntDemLeiterAb(wer, x.Wo)?.Mit(("grund", grund ? "nicht_fit" : "keine_lust")); return grund; }
     /// <summary>Er sagt dem Leiter ab. Der Leiter redet dabei nicht mit sich selbst, er bleibt einfach da (RED Prototyp 41).</summary>
     private Bergereignis? LehntDemLeiterAb(int wer, int lager) => wer == Leiter ? null : Melde("berg.auftrag_abgelehnt", 7, lager, new[] { wer, Leiter });
 

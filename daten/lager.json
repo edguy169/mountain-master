@@ -22,7 +22,9 @@
  "windschutz": {
   "meter": 200, "hoehe_m": 15,
   "schnee_mal": {"Geschuetzt": 1.5, "Normal": 1, "Ausgesetzt": 0.2},
-  "tal": {"umkreis_m": 3000, "hoeher_m": 400, "richtungen_von_acht": 5, "wind_mal": 0.5}
+  "tal": {"umkreis_m": 3000, "hoeher_m": 400, "richtungen_von_acht": 5, "wind_mal": 0.5},
+  "geschuetzte_seite_wind_mal": 0.5,
+  "_geschuetzte_seite_wind_mal": "ANNAHME (WETTER Punkt 1): So viel vom Wind kommt beim Klettern und Gehen auf der geschützten Seite an, wie tief im Tal. Beides zusammen zählt nur einmal"
  },
  "zelt": {
   "sturmtag": {"Geschuetzt": 0.05, "Normal": 0.15, "Ausgesetzt": 0.35},

@@ -344,9 +344,10 @@ public sealed partial class Bergtour
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Spielerfrage.Moeglich"/>. Danach einigt sich die Gruppe. Führt er sie nicht, kann es anders kommen, als er will.</summary>
     public void Antworte(int nr)
     {
-        if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
+        var b = _offen; if (Frage is null || b is null && _kleinOffen is null) throw new InvalidOperationException("Es ist nichts zu entscheiden");
         if (nr < 0 || nr >= Frage.Moeglich.Count) throw new ArgumentOutOfRangeException(nameof(nr));
-        Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); if (Fertig) Abschluss(); Speichert?.Invoke();
+        if (_kleinOffen is { } kg) { _kleinOffen = null; Frage = null; Erledige(kg, nr); if (Fertig) Abschluss(); Speichert?.Invoke(); return; }
+        Frage = null; _offen = null; if (_uneins is { } u) { _uneins = null; Trenne(u, nr == 1); } else if (b!.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); if (Fertig) Abschluss(); Speichert?.Invoke();
     }
 
     /// <summary>
@@ -567,6 +568,7 @@ public sealed partial class Bergtour
         g.Weg = Rueckzug(g); g.Stelle = an; g.Abwaerts = true; g.Umgekehrt = true; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.OhneFortschritt = 0; g.Verirrt = g.VerirrtGemerkt = false;      // zurück geht es auf der eigenen Spur
     }
 
+    private void Biwakiere(Berggruppe g, Was was, double stunden) { Ruhe(g, stunden, was != Was.Pause); g.NeuEntscheiden = true; g.Anlass = g.WeissVerirrt ? Lagenart.Verirrt : g.Abwaerts ? Lagenart.Abstieg : was == Was.Pause ? Lagenart.Koerper : Lagenart.Wetter; if (was != Was.Pause) SetzeUmkehrzeit(g); }
     /// <summary>Sie tun, was beschlossen ist.</summary>
     private void Fuehre(Berggruppe g, Lagebild b, int nr, string? grund = null)
     {
@@ -578,7 +580,7 @@ public sealed partial class Bergtour
             case Was.Umweg when g.Abwaerts:
                 g.Angesagt ??= g.Linie.ToArray(); g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg").Mit(("weg", Linienkennung(g.Ab)), ("grund", Umkehrwort(b))); break;
             case Was.Umweg:
-                Melde(g, "berg.umweg", new[] { leute[0].Nummer }).Mit(("grund", Umkehrwort(b)), ("weg", Linienkennung(w.Neu!.Value.Weg))); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
+                Melde(g, "berg.umweg", new[] { leute[0].Nummer }).Mit(("grund", Umkehrwort(b)), ("weg", Linienkennung(w.Neu!.Value.Weg))); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; bool schliefen = g.Nachtplan.Any(x => x.Key > g.Stelle && x.Value > 0); (g.Auf, g.Stelle) = w.Neu!.Value; g.Nachtplan.Clear(); g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); /* auch auf dem neuen Weg schlafen sie, wo sie sich anpassen. Vorher gingen sie nach einem Umweg in einem Zug bis ganz oben (EICHEN-Q, Kilimandscharo) */ if (schliefen && Regie is null && !FragtSpieler(leute)) { PlaneNaechte(g); SetzeUmkehrzeit(g); } g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
             case Was.Suchen:
                 Arbeiten(g, leute, 1, Um(g.Feld, g.Jetzt)); leute = leute.Where(l => l.Lebt).ToList(); if (leute.Count == 0) { Vor(g, 1); break; }
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);
@@ -594,7 +596,9 @@ public sealed partial class Bergtour
                 Ruhe(g, w.Stunden, false); g.NeuEntscheiden = true; g.Anlass = g.ObenUm is { } da && (g.Jetzt - da).TotalHours < GipfelStunden - .05 ? Lagenart.Gipfel : Lagenart.Abstieg; g.GefragtAn = -1; break;
             case Was.Warten or Was.Biwak or Was.Pause:
                 g.Technik = Technik.Ueblich; if (w.Was == Was.Biwak) Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) });
-                Ruhe(g, w.Stunden, w.Was != Was.Pause); g.NeuEntscheiden = true; g.Anlass = g.WeissVerirrt ? Lagenart.Verirrt : g.Abwaerts ? Lagenart.Abstieg : w.Was == Was.Pause ? Lagenart.Koerper : Lagenart.Wetter; if (w.Was != Was.Pause) SetzeUmkehrzeit(g); break;
+                // Führt seine Figur und lohnt sich eine Höhle, fragt er vorher (FIX-15, F15)
+                if (w.Was is Was.Biwak or Was.Warten && DarfKlein(leute) && (g.Fuehrer is null || g.Fuehrer.Spieler) && KannGraben(g, leute, g.Feld, w.Stunden)) { g.Klein = new(false, 0, 0, w.Stunden); g.NeuEntscheiden = false; break; }
+                Biwakiere(g, w.Was, w.Stunden); break;
             default:
                 if (w.Was == Was.Haken && g.Frei) { Melde(g, "berg.umgestellt_auf_haken", new[] { leute[0].Nummer }).Mit(("grund", Felsgrund(g, g.Naechste)), ("versuch", g.Seile.Count == 0 ? null : g.Seile.Max(s => s.Fehlversuche) is > 0 and var fv ? fv : null), ("wert", g.Naechste.Wert)); g.Hochgezogen = true; g.PlanAuf = null; Plane(g, g.Gut); }          // ab jetzt planen sie mit Haken
                 g.Technik = w.Technik; Gehe(g, leute); break;

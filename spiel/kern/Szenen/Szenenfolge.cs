@@ -250,6 +250,12 @@ public sealed partial class Szenenfolge
                 int n = _wartet.Count; MerkeJetzt(g, k, wer.Nummer, null, f.Moeglich[will.Nr].Art != rat, true, ("grund", Willgrund(f, wer, will.Nr)), ("zahl", f.Wuensche.Count)); if (_wartet.Count > n) { gesagt.Add(_wartet[^1]); _wartet.RemoveAt(_wartet.Count - 1); } if (gesagt.Count >= 1) break;
             }
         }
+        if (f?.Lage == Lagenart.Zwischenfall)
+        {
+            // Wie bei den Nachrichten im Lager kommt die Fassung, die am längsten nicht dran war
+            var anfang = f.Moeglich[0].Art == Was.NochHinauf ? "szene.frage_seil_" : "szene.frage_hoehle_"; _wartet.RemoveAll(s => s.Schluessel.StartsWith(anfang, StringComparison.Ordinal));
+            _wartet.Add(new Satz("", Enumerable.Range(1, 3).Select(i => anfang + i).OrderBy(Erzaehler.ZuletztDran).First(), tag, uhr, g.Feld));
+        }
         // Am Ende zählt nur noch, wie es ausging
         if (ende) _wartet.RemoveAll(s => s.Kennung != "berg.rueckweg" && (!_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil || s.Kennung is "berg.erschoepft" or "berg.muede"));
         // Auf einer Karte zu einer Rettung steht nur, was zur Not gehört (FIX-14, Punkt 32)
@@ -399,6 +405,8 @@ public sealed partial class Szenenfolge
     private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
     {
         var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
+        // Die kleinen Fragen haben genau ihre zwei Antworten (FIX-15)
+        if (f.Lage == Lagenart.Zwischenfall) return f.Moeglich.Select((m, i) => new Szenenwahl(i, m.Art, Entscheidungstexte.Schluessel(m.Art), Schrittdauer(m.Schritt), null, i == f.Rat.Nr)).ToArray();
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
             var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : m.Art == Was.Warten && m.Schritt <= KurzWarten ? "szene.wahl_warten_kurz" : m.Art == Was.Biwak && g.Jetzt.Hour is >= 4 and < 15 && !_t.V.Lage(g.Feld, g.Jetzt).Dunkel ? "szene.wahl_rasten_bis_morgen" : Entscheidungstexte.Schluessel(m.Art);

@@ -136,6 +136,16 @@ public sealed partial class Geldthema
         Rechne(wer, g);
     }
 
+    public (bool Mitglied, int Beitrag) Alpenverein(int wer) => (_geld[wer].Alpenverein, R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32());
+
+    /// <summary>Vor der ersten Tour in die Alpen fragt ihn jemand, ob er beitritt (P28, WM-LÜCKEN F20). Die anderen entscheiden selbst.</summary>
+    private void FragtVorDenAlpen(Fahrt f)
+    {
+        if (!K.SpielerLebt || f.Art == Fahrtart.Klettergarten || !f.Leute.Contains(K.Spieler) || K.Kern.Notfallregeln.Region(K.Regeln.Berge[f.Ziel].Gebiet) != "Alpen") return;
+        var g = _geld[K.Spieler]; if (g.Alpenverein || g.VereinGefragt || ImKader(K.Spieler)) return; g.VereinGefragt = true;
+        Frage("alpenverein", new[] { "verein_ja", "verein_nein" }, "verein_nein", "verein_nein", 30, 0, "", ("m", Alpenverein(K.Spieler).Beitrag));
+    }
+
     private int RettungenZuletzt(Geldstand g) { var ab = K.Heute.AddYears(-R.D.GetProperty("rettung").GetProperty("aufschlag_jahre").GetInt32()); return g.Rettungen.Count(t => t > ab); }
 
     public Versicherungsauskunft Versicherung(int wer, string ziel, int schwersteStelle, bool allein, bool winter, DateOnly tag, bool ohneSeil = false)
