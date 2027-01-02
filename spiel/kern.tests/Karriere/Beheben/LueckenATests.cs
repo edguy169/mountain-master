@@ -197,4 +197,16 @@ public static class LueckenATests
         s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(!k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest - 1, "ein Tag frei");
         s.Tu("urlaubstag", new() { ["datum"] = datum }); Ist.Wahr(k.Geld.Arbeitet(ich, tag) && k.Geld.Urlaubsrest(ich, tag.Year) == rest, "und wieder zurück");
     }
+
+    [Pruefung]
+    public static void F28_ins_Krankenhaus_oder_daheim_waehlt_er()
+    {
+        var k = Griffe.Welt(35); int ich = k.Spieler; foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        k.Verteiler.Schritt(() => k.Leute.Erkrankt(ich, Zustandsart.Beinbruch, Stufe.Schwer));
+        var q = k.Fragen.Offen.FirstOrDefault(f => f.Art == "leute/krankenhaus"); Ist.Wahr(q is not null && q.Antworten.Count == 2, "er wird gefragt");
+        int vorher = int.Parse(q!.Antworten[0].Werte["prozent"]), daheim = int.Parse(q.Antworten[1].Werte["prozent"]); Ist.Wahr(daheim > vorher, "daheim bleibt eher etwas zurück");
+        k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1));
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_leute.bleibt_daheim"), "er bleibt daheim");
+        var geladen = Karrierewelt.Laden(k.Kern, System.Text.Json.Nodes.JsonNode.Parse(k.Speichern().ToJsonString())!.AsObject()); Ist.Wahr(geladen.Speichern().ToJsonString() == k.Speichern().ToJsonString(), "der Spielstand behält es");
+    }
 }

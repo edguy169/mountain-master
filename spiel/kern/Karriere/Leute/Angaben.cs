@@ -73,6 +73,8 @@ internal readonly record struct Form(double Fehlt, int Am, int Haelt)
 internal sealed record Heilung(Zustandsart Art, Stufe Stufe, int Ab, int Tage, double Rest)
 {
     public int Bis => Ab + Tage;
+    /// <summary>Er hat sich daheim auskuriert statt im Krankenhaus (P121).</summary>
+    public bool OhneKrankenhaus { get; init; }
     public double Noch(int tag) => tag >= Bis ? 0 : Rest * (Bis - Math.Max(tag, Ab)) / Math.Max(1, Tage);
 }
 
@@ -93,14 +95,14 @@ internal sealed class Gesundheit
 
     public JsonNode Schreibe() => new JsonObject
     {
-        ["bis"] = KrankBis, ["leiden"] = new JsonArray(Leiden.Select(l => (JsonNode?)new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest)).ToArray()),
+        ["bis"] = KrankBis, ["leiden"] = new JsonArray(Leiden.Select(l => (JsonNode?)(l.OhneKrankenhaus ? new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest, 1) : new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest))).ToArray()),
         ["dauer"] = new JsonArray(Dauer.Select(d => (JsonNode?)new JsonArray((int)d.Art, (int)d.Stufe)).ToArray()),
         ["herz"] = (Schlaganfall ? 1 : 0) + (Infarkt ? 2 : 0) + (Herzschaden ? 4 : 0), ["kopf"] = Zehrt >= 100 ? new JsonArray(Kopf, KopfAm, Trauer, TrauerAm) : new JsonArray(Kopf, KopfAm, Trauer, TrauerAm, Zehrt, ZehrtAm),
     };
     public static Gesundheit Lies(JsonNode n)
     {
         var g = new Gesundheit { KrankBis = n["bis"]!.GetValue<int>() }; int h = n["herz"]!.GetValue<int>(); (g.Schlaganfall, g.Infarkt, g.Herzschaden) = ((h & 1) != 0, (h & 2) != 0, (h & 4) != 0);
-        foreach (var l in n["leiden"]!.AsArray()) g.Leiden.Add(new((Zustandsart)l![0]!.GetValue<int>(), (Stufe)l[1]!.GetValue<int>(), l[2]!.GetValue<int>(), l[3]!.GetValue<int>(), l[4]!.GetValue<double>()));
+        foreach (var l in n["leiden"]!.AsArray()) g.Leiden.Add(new((Zustandsart)l![0]!.GetValue<int>(), (Stufe)l[1]!.GetValue<int>(), l[2]!.GetValue<int>(), l[3]!.GetValue<int>(), l[4]!.GetValue<double>()) { OhneKrankenhaus = l.AsArray().Count > 5 });
         foreach (var d in n["dauer"]!.AsArray()) g.Dauer.Add(new((Zustandsart)d![0]!.GetValue<int>(), (Stufe)d[1]!.GetValue<int>()));
         var k = n["kopf"]!; (g.Kopf, g.KopfAm, g.Trauer, g.TrauerAm) = (k[0]!.GetValue<double>(), k[1]!.GetValue<int>(), k[2]!.GetValue<double>(), k[3]!.GetValue<int>());
         if (k.AsArray().Count > 4) (g.Zehrt, g.ZehrtAm) = (k[4]!.GetValue<double>(), k[5]!.GetValue<int>());

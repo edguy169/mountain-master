@@ -16,6 +16,7 @@ public sealed partial class Leutethema
         Faellig("leute/herz", v => HerzOderSchlaganfall(v.Wer, (Zustandsart)v.Zahl));
         Faellig("leute/verschleiss", v => VerschleissKommt(v.Wer, (int)v.Zahl));
         Faellig("leute/tod", v => StirbtImAlter(v.Wer));
+        K.Fragen.BeiAntwort("leute/krankenhaus", (f, wahl) => { if (wahl == 1 && K.SpielerLebt) BleibtDaheim((Zustandsart)f.Zahl); });
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
@@ -29,6 +30,29 @@ public sealed partial class Leutethema
         if (!K.SpielerLebt || KrankBis(K.Spieler) is not { } bis || _krank.Finde(K.Spieler) is not { Leiden.Count: > 0 } g) return; var l = g.Leiden.OrderByDescending(x => x.Bis).ThenByDescending(x => x.Stufe).First(); string tag = bis.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
         var text = l.Art switch { Zustandsart.Herzinfarkt => TextRef.Von("karriere_leute.krank_herz", ("bis", tag)), Zustandsart.Schlaganfall => TextRef.Von("karriere_leute.krank_schlag", ("bis", tag)), _ => TextRef.Von("karriere_leute.krank", ("was", "@" + Koerpertexte.Schluessel(l.Art)), ("bis", tag)) };
         K.Beziehungen.Notiere(0, text); if (l.Stufe >= Stufe.Schwer) K.Halte(Anhaltegrund.UnfallBeiFreunden, 0, text);
+        FragtNachKrankenhaus(g);
+    }
+
+    /// <summary>Wer ins Krankenhaus gehört, wählt selbst, ob er geht (P121). Gefragt wird, solange es noch etwas ändert. ANNAHME: drei Tage Zeit zum Antworten, ohne Antwort geht er.</summary>
+    private void FragtNachKrankenhaus(Gesundheit g)
+    {
+        foreach (var l in g.Leiden.ToArray())
+        {
+            int tage = Koerperlich.Krankenhaus(l.Stufe);
+            if (l.OhneKrankenhaus || tage <= 0 || Tag - l.Ab >= tage || l.Art is Zustandsart.Herzinfarkt or Zustandsart.Schlaganfall || K.Fragen.Offen.Any(f => f.Art == "leute/krankenhaus" && f.Zahl == (int)l.Art)) continue;
+            var koerper = KoerperFuerTour(K.Spieler); double mit = Koerperlich.DauerschadenChance(koerper, AlsLeiden(l), K.Heute), ohne = Koerperlich.DauerschadenChance(koerper, AlsLeiden(l with { OhneKrankenhaus = true }), K.Heute);
+            if (ohne <= mit) continue;
+            static string P(double x) => ((int)Math.Round(100 * x)).ToString(System.Globalization.CultureInfo.InvariantCulture);
+            K.Fragen.Stelle("leute/krankenhaus", TextRef.Von("karriere_leute.frage_krankenhaus", ("was", "@" + Koerpertexte.Schluessel(l.Art))),
+                new[] { TextRef.Von("karriere_leute.antwort_krankenhaus", ("tage", tage - (Tag - l.Ab)), ("prozent", P(mit))), TextRef.Von("karriere_leute.antwort_daheim", ("prozent", P(ohne))) }, 0, 0, K.Heute.AddDays(3), 0, (int)l.Art);
+        }
+    }
+
+    private void BleibtDaheim(Zustandsart art)
+    {
+        if (_krank.Finde(K.Spieler) is not { } g) return; int i = g.Leiden.FindIndex(l => l.Art == art);
+        if (i < 0) return; g.Leiden[i] = g.Leiden[i] with { OhneKrankenhaus = true };
+        K.Beziehungen.Notiere(0, TextRef.Von("karriere_leute.bleibt_daheim"));
     }
 
     private Gesundheit Krank(int wer) { if (_krank.Finde(wer) is { } g) return g; return _krank[wer] = new Gesundheit(); }
@@ -39,7 +63,7 @@ public sealed partial class Leutethema
     public bool HatteSchlaganfall(int wer) => _krank.Finde(wer)?.Schlaganfall ?? false;
 
     /// <summary>Losgehen darf man jederzeit, wenn man es riskieren will (P121). Nur aus dem Krankenhaus kommt man nicht heraus. Das gilt für den Spieler, die anderen warten.</summary>
-    private bool DarfTrotzdem(int wer) => _krank.Finde(wer) is { Leiden.Count: > 0 } g && g.Leiden.All(l => Tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
+    private bool DarfTrotzdem(int wer) => _krank.Finde(wer) is { Leiden.Count: > 0 } g && g.Leiden.All(l => l.OhneKrankenhaus || Tag - l.Ab >= Koerperlich.Krankenhaus(l.Stufe)) && !KoerperFuerTour(wer).KaumAnsprechbar && KoerperFuerTour(wer).Gehen.Kann == Kann.Selbst;
 
     // ---- Verletzt ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -102,11 +126,11 @@ public sealed partial class Leutethema
         Raeume(wer);
     }
 
-    /// <summary>ANNAHME: Zuhause geht jeder so lange ins Krankenhaus, wie es nötig ist.</summary>
+    /// <summary>ANNAHME: Zuhause geht jeder so lange ins Krankenhaus, wie es nötig ist. Nur der Spieler kann sich anders entscheiden.</summary>
     private Leiden AlsLeiden(Heilung l) => new()
     {
         Art = l.Art, Stufe = l.Stufe, Rest = l.Noch(Tag), Heiltage = l.Rest > 0 ? l.Tage / l.Rest : l.Tage, Tage = Tag - l.Ab, Geschient = true, Verbunden = true, Geprueft = true,
-        Krankenhaustage = Koerperlich.Krankenhaus(l.Stufe),
+        Krankenhaustage = l.OhneKrankenhaus ? 0 : Koerperlich.Krankenhaus(l.Stufe),
     };
 
     // ---- Der Körper für eine Tour (P62, P121) ---------------------------------------------------------------------------------------------------------------------
