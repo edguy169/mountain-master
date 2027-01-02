@@ -283,3 +283,50 @@
 401	Wechten.Haengt und Losgetreten, SiehtWechte	keine Wahl	stimmt
 359	ExpeditionTag.cs:355-381 rechnet nur für den gerechneten Gipfeltag; dort wird der Spieler nicht gefragt (:424); in texte/de.json kein Satz zum Rückweg	wer selbst geht, bekommt nur die Umkehrzeit, nicht die Einschätzung zur Kraft	Verdacht
 385	Werkzeug schneewissen	Schneegefahr bleibt ohne Hinschauen aktuell	Fund F27
+402	Gefahren/Unterwegs.cs:365-366; gefahren.json Wechte	keine Wahl	stimmt
+404	gefahren.json partner_haelt 0.6, gross_reisst_beide_mit 1/3, mittel_tot_mal 0.5	keine Wahl	stimmt
+405	Zahlen der Probe, nicht nachgerechnet	keine Wahl	Probe
+407	Abnutzung: gut, angeschlagen, kaputt	steht auf der Ausrüstungsseite	stimmt
+408	ausruestung.json 13 Teile, 23 Modelle	Wahl der Modelle; Kaufen und Flicken nur mit Geld (Karriere)	stimmt
+409	ausruestung.json Seile mit Sturztafel	Seil wählbar	stimmt
+410	ausruestung.json Eisgerät	wählbar	stimmt
+411	ausruestung.json Helm	wählbar	stimmt
+412	ausruestung.json Felssicherung: Minuten, Halt, Verlust	wählbar	stimmt
+413	ausruestung.json Nachzug 1.5/1.75	wählbar	stimmt
+414	ausruestung.json Daune nass 2, Kunstfaser 1	wählbar	stimmt
+415	ausruestung.json Hängematte 30, Portaledge 40	wählbar	stimmt
+416	ausruestung.json Suchgerät 15/35 und 10/20	wählbar	stimmt
+417	Unterwegs.cs:135, Stellenrechnung.cs:297, Sicherung.cs:107, Lagerregeln.cs:126-127, Vorausschau.cs:127, Verletzungen.cs:89, Treffer.cs:67	keine Wahl	stimmt
+418	Modelle nach Jahr, JahrMal	keine Wahl	stimmt
+419	ausruestung.json regeln verschlechtern, Abnutzung.Benutze	keine Wahl	stimmt
+420	Abnutzung.ZuAlt/Altere, SpielkernExpedition.cs:146	keine Wahl	stimmt
+421	Ausstattung.Beste	keine Wahl	stimmt
+427	Lastrechnung wie Konzept	keine Wahl	stimmt
+428	bewegung.json last kann_kg 9/4.5, Schnee 0.9, steil 0.72, Wand 0.55	keine Wahl	stimmt
+429	bewegung.json zeit_mal, koerper.json last 1.02..2.2	keine Wahl	stimmt
+430	schwer_ab 0.75, Stellenrechnung.cs:110	keine Wahl	stimmt
+431	Ration 1, Material 4, Flasche nach Jahr	Flaschen und Essen wählbar	stimmt
+433	Reihenfolge wie Konzept	keine Wahl	stimmt
+434	notfall.json tragen, wenn_es_schiefgeht.json rettung_helfer	keine Wahl	stimmt
+435	rettung_regionen.json wie Tabelle	keine Wahl	stimmt
+437	Verteilung 40/30/20/9/1	keine Wahl	stimmt
+438	KostenBis	Punkte setzt der Spieler	stimmt
+439	HoechstwertDurchPunkte, Startregeln.Aeltere, Anlage.WuerflePunkte	Punkte setzt der Spieler	stimmt
+440	Anlage wie Konzept	keine Wahl	stimmt
+441	Staatskader, Sherpa, China, Osteuropa	keine Wahl	stimmt
+443	Gewichte wie Konzept	keine Wahl	stimmt
+444	Startregeln.cs:149	keine Wahl	stimmt
+445	namen.json Anteile	keine Wahl	stimmt
+446	andere_teams.json hobbyleute	keine Wahl	stimmt
+447	TeamsMiteinanderTests 7 in Ordnung	alle Teams mit denselben Regeln	stimmt
+448	MehrereTeamsTests 8 in Ordnung (gemeinsame Uhr, Engstelle, Steine, Lawine)	keine Wahl	stimmt
+449	In_der_Ferne_kommt_dasselbe_heraus läuft durch, prüft aber nur zwei Eigerrouten mit je 40 Läufen ohne Tote, keine Achttausender, keine Dauerschäden	keine Wahl	Verdacht
+451	Weg.cs:292-330 InEtappen, bewegung.json etappen wie Konzept; 12 Etappen an der Nose nicht nachgezählt	keine Wahl	stimmt
+452	Zusammenhalt.Schwer, BergtourGehen.cs:192-327, ExpeditionLager.cs:46; andere Teams nicht (im Bau genannt)	keine Wahl	stimmt
+453	AndrangTests 5 in Ordnung	keine Wahl	stimmt
+454	leute.json frauen_anteil	keine Wahl	stimmt
+456	beziehungen.json grundwert 50, höchstens 30 über Sympathie	keine Wahl	stimmt
+457	Folgeart hat keinen Anlass für Wort gehalten, Wetter, eigene Fehler, Recht behalten, Alle in Gefahr, Unglück verhindert, Aufgabe verpatzt, Leiter redet rein, Hochträger entdeckt; SchlechtGefuehrtSchwer nie eingetragen	Werte ändern sich dabei nicht	Fund F28
+462	Unterwegs.cs:173, zu_dritt_mal 1.3	Seilschaft wählbar	stimmt
+463	seil_haelt 0.7/0.9/0.98, Spuren wechselt über vorderster; BewegungTests 11 in Ordnung	Seilschaft wählbar	stimmt
+464	jahreszeiten.json winterbegehung	keine Wahl	stimmt
