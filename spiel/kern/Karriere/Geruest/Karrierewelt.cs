@@ -175,6 +175,9 @@ public sealed class Karrierewelt
     public void Halte(Anhaltegrund grund, int wer = 0, TextRef? text = null)
     {
         if (SpielerLebt && text is not null && grund is Anhaltegrund.Einladung or Anhaltegrund.GeldAus) Beziehungen.Notiere(wer == Spieler ? 0 : wer, text);
+        // Auch was abgeschaltet ist, soll er erfahren
+        if (SpielerLebt && text is null && !Kalender.HaeltBei(grund) && grund is Anhaltegrund.UnfallBeiFreunden or Anhaltegrund.VerletzungVerheilt)
+            Beziehungen.Notiere(wer == Spieler ? 0 : wer, TextRef.Von("karriere_zuhause.halt_" + grund.ToString().ToLowerInvariant(), ("name", Bestand.Finde(wer)?.Name ?? "")));
         HalteNur(grund, wer, text);
     }
     internal void HalteNur(Anhaltegrund grund, int wer = 0, TextRef? text = null)

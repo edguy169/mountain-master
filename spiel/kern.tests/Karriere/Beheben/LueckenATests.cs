@@ -174,4 +174,16 @@ public static class LueckenATests
         k.Kalender.SetzeTag(k.Heute.AddDays(1), new Tagesplan(new Tat("seilpartner", er.ToString()))); k.Weiter(2);
         Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel.StartsWith("karriere_planung.seilpartner_fehlt_")), "er kommt nicht und das steht da");
     }
+
+    [Pruefung]
+    public static void F23_ein_Monat_ein_Datum_und_was_anhaelt_waehlt_er()
+    {
+        var k = Griffe.Welt(33); foreach (var f in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(f.Nr, f.OhneAntwort);
+        var s = Auf(k, Kern.Seiten.Karriere.Karriereseitennamen.Zuhause); var zeit = s.Werte["kopf"]!["zeit"]!;
+        Ist.Wahr((int)zeit["monat_tage"]! is >= 28 and <= 31 && (string)zeit["datum"]! != "", "ein Monat und bis Datum stehen oben");
+        var halte = s.Werte["halte"]!.AsArray(); Ist.Wahr(halte.Any(h => !(bool)h!["fest"]! && (string)h["name"]! != ""), "was man abschalten kann, hat einen Namen");
+        s.Tu("halt_setzen", new() { ["grund"] = "verletzungverheilt", ["an"] = false }); Ist.Wahr(!k.Kalender.HaeltBei(Anhaltegrund.VerletzungVerheilt), "abgeschaltet");
+        k.Verteiler.Schritt(() => k.Halte(Anhaltegrund.VerletzungVerheilt, k.Spieler)); Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_zuhause.halt_verletzungverheilt"), "er erfährt es trotzdem");
+        var von = k.Heute; s.Tu("weiter_bis", new() { ["datum"] = von.AddDays(3).ToString("yyyy-MM-dd") }); Ist.Wahr(k.Heute > von && k.Heute <= von.AddDays(3), "bis zum Datum");
+    }
 }
