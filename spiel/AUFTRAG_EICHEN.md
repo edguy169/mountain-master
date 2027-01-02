@@ -452,6 +452,7 @@ Aus KARTEN-S 10 (Abschnitt 5 und 6 in `KARTEN_STELLEN.md`): Die Leute schätzen 
 Entscheidung des Auftraggebers: Der Prototyp wird erst geeicht, wenn alles andere am Prototyp erledigt ist. Der World Mode erst, wenn alles am World Mode und das Eichen des Prototyps fertig sind.
 
 Bedingung: FIX-16 (S4e), FIX-15 D (5G), KARTEN-S 11 (G1), STABIL (5H) und die Texte des Prototyps (TEXTE 2, Punkte 1 bis 3) sind abgenommen, die kurze Nachkontrolle ist durch.
+Zuerst  **zu jeder echten Zahl die Jahre** in `EICHEN_ECHTE_ZAHLEN_v2.md` nachtragen, soweit die Quelle dort es hergibt.
 Dann alle Berge messen, Steine, Spalten (Flicken 5), Dhaulagiri, Cho Oyu, Manaslu, Matterhorn, Mount Cook, Kilimandscharo, danach 1970, 1985 und 2015.
 
 Zu den Fragen aus EICHEN-Q: 1 siehe FIX-16 Punkt 3, 2 ja, 3 macht WM-LEUTE, 4 wie vorgeschlagen.
