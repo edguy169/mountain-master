@@ -371,6 +371,7 @@ public sealed class Schnee
     /// <summary>
     /// Ist der Schnee weich? Osthänge ab 9 Uhr, Südhänge ab 12, Westhänge ab 15, aber nur, wenn es dann über null Grad hat. Hart wird er nach zwei Stunden Frost.
     /// Friert es in der Nacht nicht, ist er also schon am Morgen weich.
+    /// Nach einer bewölkten Nacht friert es schlecht, dann ist er das auch (FIX-15 B, Fund 8).
     /// </summary>
     public bool Weich(int hoehenstufe, int richtung, int tag, double stunde)
     {
@@ -381,11 +382,18 @@ public sealed class Schnee
             for (int n = jetzt; n > jetzt - 9; n--)
             {
                 double seit = n == jetzt ? stunde - (n - tag * 3) * StundenJeSchritt : StundenJeSchritt, grad = An(st, n).Grad;
-                if (grad < 0) { if (seit >= _hartNach) return false; }
+                if (grad < 0) { if (seit >= _hartNach && !FriertSchlecht(st, n, jetzt)) return false; }
                 else if (n - Teile(n, 3) * 3 == 1 && grad > 0 && seit >= _weichAb[richtung] - StundenJeSchritt) return true;
             }
             return false;
         }
+    }
+
+    /// <summary>Gehört der Schritt zu einer bewölkten Nacht? Dazu zählen die Nacht selbst und, wenn sie schon begonnen hat, der Abend davor.</summary>
+    private bool FriertSchlecht(Hoehe st, int n, int jetzt)
+    {
+        int lage = n - Teile(n, 3) * 3; if (lage == 1 || lage == 2 && n + 1 > jetzt) return false;
+        var w = An(st, lage == 0 ? n : n + 1); return w.Bewoelkt || w.Nebel || w.SchneeCm > 0 || w.RegenMm > 0;
     }
 
     /// <summary>Wie viel Schnee seit einem Zeitpunkt in eine Spur gefallen oder geweht ist. Ist sie ohnehin weg, hört es auf zu zählen.</summary>

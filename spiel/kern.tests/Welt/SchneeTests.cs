@@ -131,7 +131,8 @@ public static class SchneeTests
         {
             var tag = w.Tag("BERNESE_ALPS", s.Mitte(9), Wetter.Weltbeginn.AddDays(t));
             bool Weich(int d, double h) => s.Weich(9, d, t, h);
-            if (tag[0].Grad < 0 && tag[1].Grad > 0)
+            // Nur klare Frostnächte. Nach einer bewölkten friert es schlecht (FIX-15 B, Fund 8)
+            if (tag[0].Grad < 0 && tag[1].Grad > 0 && !(tag[0].Bewoelkt || tag[0].Nebel || tag[0].SchneeCm > 0 || tag[0].RegenMm > 0))
             {
                 klar++;
                 Ist.Wahr(!Weich(O, 8.9) && Weich(O, 9) && !Weich(S, 11.9) && Weich(S, 12) && !Weich(W, 14.9) && Weich(W, 15) && !Weich(N, 15.9), "Ost ab 9, Süd ab 12, West ab 15 Uhr, Nord am längsten hart");
