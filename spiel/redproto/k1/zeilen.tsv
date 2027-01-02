@@ -477,51 +477,51 @@ K475	P309	Aufteilen: Klettern zu zweit, bei ungerader Zahl einmal zu dritt; Glet
 K476	P309	Fixseile: 1,3-fach gilt nicht; Beispiel 500 m, 40 kg, Kraft 6 auf 6.500 m: zu zweit 1,7-mal, zu dritt 1,2-mal, zu viert keine Bremse durch Last	selbst nachgesehen: Werkzeug seillegen: 500 m, Kraft 6, 6500 m ergibt 1.68 / 1.18 / 1.00	keine Wahl	einzeln	stimmt
 K477	P170	Warum man sich teilt; Verletzter nie allein; vermisst nach 3 Stunden	ja laut Liste (gelesen)	Teilen und Zusammengehen wird gefragt, wenn die eigene Figur fuehrt	einzeln	stimmt
 K478	P170	Zusammenschließen mit anderen Gruppen	ja laut Liste (gelesen)	Teilen und Zusammengehen wird gefragt, wenn die eigene Figur fuehrt	einzeln	stimmt
-K479	P285	Konkurrenten am selben Berg, Punkte	ja laut Liste (gelesen)	Konkurrenten und anderes Ziel als Satz, Route wechseln waehlbar	Gruppe	stimmt
-K480	P286	Wenn das Ziel nicht mehr geht: vier Schritte	ja laut Liste (gelesen)	Konkurrenten und anderes Ziel als Satz, Route wechseln waehlbar	Gruppe	stimmt
+K479	P285	Konkurrenten am selben Berg, Punkte	selbst nachgesehen: am_selben_berg.json wie Tabelle, Konkurrenz.cs; AndrangTests.Konkurrenten ok (Traum unter Rivalen 0 statt 1 %)	bei Begegnung wird der Spieler gefragt	einzeln	stimmt
+K480	P286	Wenn das Ziel nicht mehr geht: vier Schritte	selbst nachgesehen: Heimfahren, anderes Ziel, Ziel eines Freundes brauchen Reisen (Karriere); auf der Expedition kleineres Ziel und andere Route über Krisenregeln	teils	einzeln	nicht im Prototyp
 K481	P170	Helfen: Aussicht, Grenze je Nähe 50, 60, 85, 90, 100	ja laut Liste (gelesen)	Helfen und Suchen werden gefragt	einzeln	stimmt
 K482	P170	Vermisste suchen: 8 % plus 4,5 Orientierung, 2,5 Überleben, 5,5 je Stunde, Ort 12, Plan 8, Richtung 4; Felder je Stunde 200, 160, 60, 80, 40; 1,5 bis 94 %	ja laut Liste (gelesen)	Helfen und Suchen werden gefragt	einzeln	stimmt
-K483	P170	Verirren: Orientierung 5 5 % der Stellen, je Punkt weniger ein Drittel öfter, mehr ein Viertel seltener, nachts 1,42, schnell 1,22; zurück finden 18 % plus 6,5 und 2,5 je Stunde	ja laut Liste (gelesen)	Verirren als Satz	Gruppe	stimmt
+K483	P170	Verirren: Orientierung 5 5 % der Stellen, je Punkt weniger ein Drittel öfter, mehr ein Viertel seltener, nachts 1,42, schnell 1,22; zurück finden 18 % plus 6,5 und 2,5 je Stunde	selbst nachgesehen: entscheiden_am_berg.json verirren und suche_verirrt, Unterwegs.cs:54-59, Entscheidungsregeln.cs:203 (4 bis 96 %)	Suchen ist eine Wahl	einzeln	stimmt
 K484	P170	Essen strecken: halbe Rationen, wenn es nicht bis einen Tag nach Ende reicht	ja laut Liste (nachgerechnet)	Halbe Rationen gemeldet, Flaschenplan waehlbar	einzeln	stimmt
 K485	P170	Flasche nach Plan: nie, Notfall, Gipfeltag, ab Lager	ja laut Liste (gelesen)	Halbe Rationen gemeldet, Flaschenplan waehlbar	einzeln	stimmt
-K486	P170	Sauerstoffgerät kaputt je Einsatztag 2 % bis 1979, danach 1 %; Flicken 10 % je Punkt Überleben	ja laut Liste (gelesen)	Geraet kaputt als Satz	Gruppe	stimmt
-K487	P170	Der Spieler sieht keine Punkte und darf alles	ja laut Liste (gelesen)	Keine Punkte sichtbar, alle Wahlen erlaubt	Gruppe	stimmt
+K486	P170	Sauerstoffgerät kaputt je Einsatztag 2 % bis 1979, danach 1 %; Flicken 10 % je Punkt Überleben	selbst nachgesehen: BergtourEreignisse.cs:152-154, 2 % / 1 %, Flicken 10 % je Punkt	Meldung über das Gerät	einzeln	stimmt
+K487	P170	Der Spieler sieht keine Punkte und darf alles	selbst nachgesehen: BergtourEntscheiden.cs FragtNach/Trenne: nachgeben oder trennen	Frage an den Spieler	einzeln	stimmt
 K488	P170	Proben Entscheiden (Tabelle 10 Lagen)	nicht geprueft, Probelauf (Liste: Offen)	Probe zum Entscheiden	Probe	offen: Eichprobe, gleiche Probe steht als K981 bei 5H
 K489	P18	Hochträger wird Bergsteiger (Ereignis nach Führung des Leiters)	nicht im Prototyp	Nur Karriere	nicht im Prototyp	nicht im Prototyp
-K490	P166	Firmen am Everest ab 1995: fertige Seile und Spur in der Saison	ja laut Liste (gelesen)	Fertige Seile und Spur als Satz	Gruppe	stimmt
+K490	P166	Firmen am Everest ab 1995: fertige Seile und Spur in der Saison	selbst nachgesehen: firmen_am_berg.json, SpielkernTeams.RichteHer legt Seile und Spur	keine Wahl	einzeln	stimmt
 K491	P211	Routennamen im Spiel mit erfundenen Namen (Hilliard Step, Salvard Wall), Berge und Orte echt; Schalter im Menü für echte Routennamen, nie für Menschen	selbst nachgesehen: Routennamen	Keine erfundenen Routennamen und kein Schalter, Routen tragen echte Namen (bekannt aus der Liste)	einzeln	bekannt: Liste: vergessen
 K492	P211	Berg und Route zeigen, wer sie wann als Erster gemacht hat; unsichere Jahre „um 1910“	Liste: Kommt noch, nicht neu nachgerechnet	Fund F11, Erstbegeher und Jahr nicht gezeigt	einzeln	Fund F11
-K493	P308	Verschwunden: ohne Zeugen und ohne Fund; Wiederfinden 50 % bis 20 m, 20 % bis 100 m, bei Nacht 20 % bis 5 m	ja laut Liste (gelesen)	Vermisste: Suche als Satz	Gruppe	stimmt
-K494	P127, P317	Bergwert Tabelle, Ruhm und Szene (9 Zeilen)	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K495	P127, P332	Stufen dazu: Höhe 1/1/2/3, Gefahr 1/2/3 ab 1, 3, 6 %, Winter 1 (über 8.000 m 2), mehrere gescheitert 1; je Gruppe nur die höchste; fremde Fixseile eine weniger	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K496	P127	Stufe zu Faktor: bis 4 0,2, 5 0,5, 6 1, 7 2, 8 3, 9 5, 10 7, 11 10, 12 15, 13 23, weiter mal 1,5	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K497	P127	Rekorde, Tabelle mit Erster, erste Wiederholung, danach	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K498	P318	Zuschlag am Achttausender: unter 50 mal 2, 50 bis 199 mal 1,5, ab 200 keiner	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K499	P193	Direttissima mal 1,5; höchstens ein Zehntel Abweichung, ab 300 m, höchstens 3 Bohrhaken je 100 m	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K500	P316	Überschreitungen, Rechenweg und was zählt	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K501	P126	Rang der Expedition und Zuschlag, ab 6.000 m; es zählt, was passiert ist	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K502	P47	Frei oder mit Haken im Wert, Beispiele (rund 30 Rechnungen)	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K503	P189	Anteile im Team 100, 80, 40, 25, 10 %	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K504	P190	Höchster Punkt: 3, 10, 25 %	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
-K505	P127	Große Preise 40.000 bis 1.500	ja laut Liste (gelesen)	Ruhm und Rekorde, keine Wahl. Auf der Tour im Bericht	Gruppe	stimmt
+K493	P308	Verschwunden: ohne Zeugen und ohne Fund; Wiederfinden 50 % bis 20 m, 20 % bis 100 m, bei Nacht 20 % bis 5 m	selbst nachgesehen: verschollen.json 20 m 50 %, 100 m 20 %, Nacht 5 m 20 %; Verschollene.cs:30,98	keine Wahl	einzeln	stimmt
+K494	P127, P317	Bergwert Tabelle, Ruhm und Szene (9 Zeilen)	selbst nachgesehen: WertTests 5 in Ordnung (Beispiele aus dem Konzept)	keine Wahl	einzeln	stimmt
+K495	P127, P332	Stufen dazu: Höhe 1/1/2/3, Gefahr 1/2/3 ab 1, 3, 6 %, Winter 1 (über 8.000 m 2), mehrere gescheitert 1; je Gruppe nur die höchste; fremde Fixseile eine weniger	selbst nachgesehen: tourwert.json umstaende, WertTests Stufen_und_Umstaende	keine Wahl	einzeln	stimmt
+K496	P127	Stufe zu Faktor: bis 4 0,2, 5 0,5, 6 1, 7 2, 8 3, 9 5, 10 7, 11 10, 12 15, 13 23, weiter mal 1,5	selbst nachgesehen: tourwert.json stufe_mal, WertTests	keine Wahl	einzeln	stimmt
+K497	P127	Rekorde, Tabelle mit Erster, erste Wiederholung, danach	selbst nachgesehen: tourwert.json rekorde, TourwertungTests 13 in Ordnung; Rekordbuch wird nie gefüllt	keine Wahl	einzeln	Fund F24
+K498	P318	Zuschlag am Achttausender: unter 50 mal 2, 50 bis 199 mal 1,5, ab 200 keiner	selbst nachgesehen: achttausender_zuschlag.json 50 / 200	keine Wahl	einzeln	stimmt
+K499	P193	Direttissima mal 1,5; höchstens ein Zehntel Abweichung, ab 300 m, höchstens 3 Bohrhaken je 100 m	selbst nachgesehen: linien.json direttissima 0.1, 300 m, 3 je 100 m; tourwert.json 1.5	keine Wahl	einzeln	stimmt
+K500	P316	Überschreitungen, Rechenweg und was zählt	selbst nachgesehen: WertTests Ueberschreitungen_wie_in_der_Vorlage	keine Wahl	einzeln	stimmt
+K501	P126	Rang der Expedition und Zuschlag, ab 6.000 m; es zählt, was passiert ist	selbst nachgesehen: tourwert.json rang ab 6000 m, TourwertungTests	keine Wahl	einzeln	stimmt
+K502	P47	Frei oder mit Haken im Wert, Beispiele (rund 30 Rechnungen)	selbst nachgesehen: WertTests Alle_Beispiele_aus_dem_Konzept	keine Wahl	einzeln	stimmt
+K503	P189	Anteile im Team 100, 80, 40, 25, 10 %	selbst nachgesehen: tourwert.json anteil, Expedition_verteilt_nach_Rolle	keine Wahl	einzeln	stimmt
+K504	P190	Höchster Punkt: 3, 10, 25 %	selbst nachgesehen: tourwert.json hoechster_punkt 0.25/0.1/0.03	keine Wahl	einzeln	stimmt
+K505	P127	Große Preise 40.000 bis 1.500	selbst nachgesehen: tourwert.json preise; Preise für alle 14 Achttausender brauchen eine Karriere, Everest-Erstbesteigung 1953 schon vergeben	keine Wahl	einzeln	stimmt
 K506	P127	Sammelziele (Karriere)	nicht im Prototyp	Sammelziele nur Karriere	nicht im Prototyp	nicht im Prototyp
-K507	P191	Ruhm = (Berg mal Rekorde plus ein Zehntel der Preise) mal Vermarktung; Schlagzeile allein 0,1	ja laut Liste (gelesen)	Keine Wahl	Gruppe	stimmt
-K508	P297	Zusätzliche Wirkungen der Eigenschaften (vertrauensvoll 60, misstrauisch 40 bei Fremden, unsicher und bescheiden 10 % weniger Gefahr)	selbst nachgesehen: verwiesen auf K911/914, laut Liste behoben	Keine Wahl	Gruppe	stimmt
-K509	P80	Gleitende Werte ändern sich jedes Jahr gleichmäßig, Stufenwerte springen am 1. Januar (1963, 1970, 1980, 1990, 2000, 2010, 2020)	ja laut Liste (nachgerechnet)	Keine Wahl	Gruppe	stimmt
-K510	P80	Namenlose Gruppen mal 1, 1,15, 1,35, 1,6, 1,85, 2,05, 2,2	ja laut Liste (gelesen)	Keine Wahl	Gruppe	stimmt
-K511	P80	Bilder von Bergseiten: Alpen und USA 80 bis 100, Himalaya 40 bis 100, sonst 20 bis 98 %	ja laut Liste (nachgerechnet)	Keine Wahl	Gruppe	stimmt
-K512	P80	Funk: Station kg 3 bis 1,4, Handgerät kg 1,5 bis 0,4, Spruch kommt durch 62, 64, 66, 69, 71, 74, 76 %; jede Stunde neu, im Sturm halb	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K513	P80	Hubschrauber rettet bis 4.200, 4.800, 5.500, 6.000, 6.200, 7.000, 7.000 m	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K514	P80	Vorhersage nennt je Tag gut, schlecht oder Sturm; falsch heißt Nachbarphase	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K515	P80	Trefferquote Radio je Jahrzehnt und Abstand (4 mal 7)	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K516	P80	Eigener Wetterdienst 8, 7, 6, 5 Punkte besser	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K517	P80	Ohne Bericht nur der Himmel 55, 40, 32, 28 % in jedem Jahr	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K518	P80	Je Punkt Risikoeinschätzung über oder unter 5 in den ersten drei Tagen 2 Punkte, danach 1	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
-K519	P80	Abgelegene Berge (Himalaya, Karakorum, Pamir, Tien Shan, Patagonien, Alaska) 6 Punkte weniger, Antarktis 8; nie über 94 %	ja laut Liste (nachgerechnet)	Funk und Vorhersage: Funk und Wetterbericht waehlbar, Vorhersage als Satz	Gruppe	stimmt
+K507	P191	Ruhm = (Berg mal Rekorde plus ein Zehntel der Preise) mal Vermarktung; Schlagzeile allein 0,1	selbst nachgesehen: WertTests Ruhm_wie_in_der_Vorlage, tourwert.json ruhm 0.1	keine Wahl	einzeln	stimmt
+K508	P297	Zusätzliche Wirkungen der Eigenschaften (vertrauensvoll 60, misstrauisch 40 bei Fremden, unsicher und bescheiden 10 % weniger Gefahr)	selbst nachgesehen: Beziehungen.Fremden 60/40, Entscheidung.Grenze (Unsicher nach Scheitern, Bescheiden vor Zuschauern)	keine Wahl	einzeln	stimmt
+K509	P80	Gleitende Werte ändern sich jedes Jahr gleichmäßig, Stufenwerte springen am 1. Januar (1963, 1970, 1980, 1990, 2000, 2010, 2020)	selbst nachgesehen: Jahreswerte: gleitend und in Stufen	keine Wahl	einzeln	stimmt
+K510	P80	Namenlose Gruppen mal 1, 1,15, 1,35, 1,6, 1,85, 2,05, 2,2	selbst nachgesehen: wie_viel_los.json mal_je_jahr, Teamregeln.cs:53	keine Wahl	einzeln	stimmt
+K511	P80	Bilder von Bergseiten: Alpen und USA 80 bis 100, Himalaya 40 bis 100, sonst 20 bis 98 %	selbst nachgesehen: werte_nach_jahr.json bilder, Weltjahr.cs:158	keine Wahl	einzeln	stimmt
+K512	P80	Funk: Station kg 3 bis 1,4, Handgerät kg 1,5 bis 0,4, Spruch kommt durch 62, 64, 66, 69, 71, 74, 76 %; jede Stunde neu, im Sturm halb	selbst nachgesehen: Gewichte und Prozente stimmen; Expedition nimmt immer 62 % (FunkKommtDurch wird nie gesetzt), im Sturm nicht halb	Funk kommt in jedem Jahr gleich oft durch	einzeln	Fund F30
+K513	P80	Hubschrauber rettet bis 4.200, 4.800, 5.500, 6.000, 6.200, 7.000, 7.000 m	selbst nachgesehen: werte_nach_jahr.json hubschrauber_rettet_bis_m	keine Wahl	einzeln	stimmt
+K514	P80	Vorhersage nennt je Tag gut, schlecht oder Sturm; falsch heißt Nachbarphase	selbst nachgesehen: WetterTests Falsche_Vorhersage_nennt_nur_die_Nachbarphase ok	keine Wahl	einzeln	stimmt
+K515	P80	Trefferquote Radio je Jahrzehnt und Abstand (4 mal 7)	selbst nachgesehen: WetterTests Vorhersage_stimmt_so_oft_wie_im_Konzept ok	keine Wahl	einzeln	stimmt
+K516	P80	Eigener Wetterdienst 8, 7, 6, 5 Punkte besser	selbst nachgesehen: werte_nach_jahr.json eigener_dienst_besser 8/7/6/5	keine Wahl	einzeln	stimmt
+K517	P80	Ohne Bericht nur der Himmel 55, 40, 32, 28 % in jedem Jahr	selbst nachgesehen: werte_nach_jahr.json nur_himmel 55/40/32/28	keine Wahl	einzeln	stimmt
+K518	P80	Je Punkt Risikoeinschätzung über oder unter 5 in den ersten drei Tagen 2 Punkte, danach 1	selbst nachgesehen: werte_nach_jahr.json je_punkt_risikoeinschaetzung 2/1	keine Wahl	einzeln	stimmt
+K519	P80	Abgelegene Berge (Himalaya, Karakorum, Pamir, Tien Shan, Patagonien, Alaska) 6 Punkte weniger, Antarktis 8; nie über 94 %	selbst nachgesehen: werte_nach_jahr.json abgelegen 6, Antarktis 8, höchstens 94 %	keine Wahl	einzeln	stimmt
 K520	P195, P242	Block im Kopf: ohne Sauerstoff, frei über VI+, Achttausender im Winter, Alpinstil ganz oben; nur Visionäre; der Spieler hat keinen	selbst nachgesehen: kern/Leiten/Glaube.cs	Block im Kopf gebaut (FIX-5b, Glaube)	einzeln	stimmt
-K521	§60	Ausrüstung von 1963 macht die Stelle nicht schwerer	ja laut Liste (nachgerechnet)	Keine Wahl, Karte	Gruppe	stimmt
-K522	P20	Feldinhalt: Höhe, Steilheit, Richtung, Gletscher, Gefahren, Griffe, Festigkeit, Belag, Anteil Fels und Eis	ja laut Liste (nachgerechnet)	Keine Wahl, Karte	Gruppe	stimmt
-K523	P136	Ab 30 % neuen Feldern neue Route, darunter Variante, nichts neu Wiederholung	ja laut Liste (gelesen)	Keine Wahl, Karte	Gruppe	stimmt
+K521	§60	Ausrüstung von 1963 macht die Stelle nicht schwerer	selbst nachgesehen: Jahr wirkt nur auf die Zeit (Stellenrechnung.cs:203-283), nicht auf die Schwierigkeit	keine Wahl	einzeln	stimmt
+K522	P20	Feldinhalt: Höhe, Steilheit, Richtung, Gletscher, Gefahren, Griffe, Festigkeit, Belag, Anteil Fels und Eis	selbst nachgesehen: Welt/Gelaende.cs: Höhe, Steilheit, Richtung, Gletscher, Griffe, Festigkeit, Boden, Eisanteil, Gefahren	keine Wahl	einzeln	stimmt
+K523	P136	Ab 30 % neuen Feldern neue Route, darunter Variante, nichts neu Wiederholung	selbst nachgesehen: linien.json neu_ab_anteil 0.3, Tourwertung.cs:260-285; Rekordbuch wird nie gefüllt	keine Wahl	einzeln	Fund F24
 K524	P23	Lagerplätze: gut mehrere Zelte, eng ein kleines Zelt, flache Meter Notbiwak, steil Sitzbiwak	selbst nachgesehen: Unterkunftsarten (Vorausschau.cs)	Lagerplatz auf der Karte waehlbar (Expedition), Biwak und Warten am Berg waehlbar. Art des Schlafplatzes waehlt das Spiel	einzeln	stimmt
 K525	P23, §29.2	Bauen kostet eine Einheit Material (4 kg) je Schlafplatz	ja laut Liste (nachgerechnet)	Lagerplatz auf der Karte waehlbar (Expedition), Biwak und Warten am Berg waehlbar. Art des Schlafplatzes waehlt das Spiel	einzeln	stimmt
 K526	P118	Lager bleibt, bis abgebaut oder zerstört; ein Zelt schützt nicht vor Lawine, Eis, Stein	ja laut Liste (nachgerechnet)	Lagerplatz auf der Karte waehlbar (Expedition), Biwak und Warten am Berg waehlbar. Art des Schlafplatzes waehlt das Spiel	einzeln	stimmt

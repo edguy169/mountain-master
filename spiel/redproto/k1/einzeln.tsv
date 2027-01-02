@@ -340,3 +340,38 @@
 474	Seilschaften.Einteilen: Vorsteiger nach schwerster Stelle, dann nach Nähe	keine Wahl	stimmt
 475	BergtourGehen.cs:14-24 teilt selbst ein; auf den Tourseiten kein Knopf dafür	neu mischen kann der Spieler nicht	Fund F29
 476	Werkzeug seillegen: 500 m, Kraft 6, 6500 m ergibt 1.68 / 1.18 / 1.00	keine Wahl	stimmt
+479	am_selben_berg.json wie Tabelle, Konkurrenz.cs; AndrangTests.Konkurrenten ok (Traum unter Rivalen 0 statt 1 %)	bei Begegnung wird der Spieler gefragt	stimmt
+480	Heimfahren, anderes Ziel, Ziel eines Freundes brauchen Reisen (Karriere); auf der Expedition kleineres Ziel und andere Route über Krisenregeln	teils	nicht im Prototyp
+483	entscheiden_am_berg.json verirren und suche_verirrt, Unterwegs.cs:54-59, Entscheidungsregeln.cs:203 (4 bis 96 %)	Suchen ist eine Wahl	stimmt
+486	BergtourEreignisse.cs:152-154, 2 % / 1 %, Flicken 10 % je Punkt	Meldung über das Gerät	stimmt
+487	BergtourEntscheiden.cs FragtNach/Trenne: nachgeben oder trennen	Frage an den Spieler	stimmt
+490	firmen_am_berg.json, SpielkernTeams.RichteHer legt Seile und Spur	keine Wahl	stimmt
+493	verschollen.json 20 m 50 %, 100 m 20 %, Nacht 5 m 20 %; Verschollene.cs:30,98	keine Wahl	stimmt
+494	WertTests 5 in Ordnung (Beispiele aus dem Konzept)	keine Wahl	stimmt
+495	tourwert.json umstaende, WertTests Stufen_und_Umstaende	keine Wahl	stimmt
+496	tourwert.json stufe_mal, WertTests	keine Wahl	stimmt
+497	tourwert.json rekorde, TourwertungTests 13 in Ordnung; Rekordbuch wird nie gefüllt	keine Wahl	Fund F24
+498	achttausender_zuschlag.json 50 / 200	keine Wahl	stimmt
+499	linien.json direttissima 0.1, 300 m, 3 je 100 m; tourwert.json 1.5	keine Wahl	stimmt
+500	WertTests Ueberschreitungen_wie_in_der_Vorlage	keine Wahl	stimmt
+501	tourwert.json rang ab 6000 m, TourwertungTests	keine Wahl	stimmt
+502	WertTests Alle_Beispiele_aus_dem_Konzept	keine Wahl	stimmt
+503	tourwert.json anteil, Expedition_verteilt_nach_Rolle	keine Wahl	stimmt
+504	tourwert.json hoechster_punkt 0.25/0.1/0.03	keine Wahl	stimmt
+505	tourwert.json preise; Preise für alle 14 Achttausender brauchen eine Karriere, Everest-Erstbesteigung 1953 schon vergeben	keine Wahl	stimmt
+507	WertTests Ruhm_wie_in_der_Vorlage, tourwert.json ruhm 0.1	keine Wahl	stimmt
+508	Beziehungen.Fremden 60/40, Entscheidung.Grenze (Unsicher nach Scheitern, Bescheiden vor Zuschauern)	keine Wahl	stimmt
+509	Jahreswerte: gleitend und in Stufen	keine Wahl	stimmt
+510	wie_viel_los.json mal_je_jahr, Teamregeln.cs:53	keine Wahl	stimmt
+511	werte_nach_jahr.json bilder, Weltjahr.cs:158	keine Wahl	stimmt
+512	Gewichte und Prozente stimmen; Expedition nimmt immer 62 % (FunkKommtDurch wird nie gesetzt), im Sturm nicht halb	Funk kommt in jedem Jahr gleich oft durch	Fund F30
+513	werte_nach_jahr.json hubschrauber_rettet_bis_m	keine Wahl	stimmt
+514	WetterTests Falsche_Vorhersage_nennt_nur_die_Nachbarphase ok	keine Wahl	stimmt
+515	WetterTests Vorhersage_stimmt_so_oft_wie_im_Konzept ok	keine Wahl	stimmt
+516	werte_nach_jahr.json eigener_dienst_besser 8/7/6/5	keine Wahl	stimmt
+517	werte_nach_jahr.json nur_himmel 55/40/32/28	keine Wahl	stimmt
+518	werte_nach_jahr.json je_punkt_risikoeinschaetzung 2/1	keine Wahl	stimmt
+519	werte_nach_jahr.json abgelegen 6, Antarktis 8, höchstens 94 %	keine Wahl	stimmt
+521	Jahr wirkt nur auf die Zeit (Stellenrechnung.cs:203-283), nicht auf die Schwierigkeit	keine Wahl	stimmt
+522	Welt/Gelaende.cs: Höhe, Steilheit, Richtung, Gletscher, Griffe, Festigkeit, Boden, Eisanteil, Gefahren	keine Wahl	stimmt
+523	linien.json neu_ab_anteil 0.3, Tourwertung.cs:260-285; Rekordbuch wird nie gefüllt	keine Wahl	Fund F24
