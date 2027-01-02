@@ -55,6 +55,7 @@ public sealed partial class Spielkern : IDisposable
         Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht); foreach (string datei in Karriere.Fern.Blattregal.Von(this).Kaputt) Bericht.Warnung("etappen/" + datei, "laden.karte_kaputt");
         if (gegend is not null) Bericht.Sekunden += Betrete(gegend, Bericht);
         Texte = Texte.Lade(_texteOrdner, Bericht); Texte.InFuss = () => Einstellungen.Einheiten == Einstellungen.EinheitenFuss; Texte.IstFrau = IstFrau;
+        if (Daten.Hat("namen_am_berg") && Daten["namen_am_berg"].TryGetProperty("berge", out var berge)) Texte.Bergenglisch = berge.EnumerateObject().ToDictionary(x => x.Name, x => x.Value.GetString()!, StringComparer.Ordinal);
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
         Texte.WaehleSprache(Einstellungen.Sprache);
         StarteSeiten();

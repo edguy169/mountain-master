@@ -186,14 +186,14 @@ public sealed class Texte
     /// </summary>
     private IReadOnlyDictionary<string, string> InWorte(IReadOnlyDictionary<string, string> werte, bool englisch, string text)
     {
-        bool deutsch = Sprache != Grundsprache && !englisch; if (!werte.Values.Any(w => w.Length > 0 && (w[0] == '@' || IstTag(w) || w.Contains(Trenner) || deutsch && Komma.IsMatch(w)))) return werte;
+        bool deutsch = Sprache != Grundsprache && !englisch; if (!werte.Values.Any(w => w.Length > 0 && (w[0] == '@' || IstTag(w) || w.Contains(Trenner) || !deutsch && Bergenglisch.ContainsKey(w) || deutsch && Komma.IsMatch(w)))) return werte;
         // Ein eingesetzter Text am Anfang eines ganzen Satzes beginnt groß (5I N40)
         return werte.ToDictionary(w => w.Key, w => Wort(w.Value) is { Length: > 0 } x && w.Value[0] == '@' && char.IsLower(x[0]) && text.StartsWith("{" + w.Key + "}", StringComparison.Ordinal) && text[^1] is ('.' or '!' or '?') ? char.ToUpperInvariant(x[0]) + x[1..] : Wort(w.Value), StringComparer.Ordinal);
         string Wort(string w)
         {
             if (w.Length == 0) return w; if (w.IndexOf(Trenner) is >= 0 and var i) return deutsch ? w[..i] : w[(i + 1)..]; if (w[0] == '@') return w.Split('\n').Select(Innen).Aggregate((a, b) => a + (a.Length > 0 && a[^1] is '.' or '!' or '?' ? " " : ", ") + b);
             if (IstTag(w)) { var t = DateOnly.ParseExact(w, "yyyy-MM-dd", CultureInfo.InvariantCulture); return Hole("seite.fmt_tag_monat_jahr", ("tag", t.Day), ("monat", Hole(Seiten.Formate.Monatsname(t.Month))), ("jahr", t.Year)); }
-            return deutsch && Komma.IsMatch(w) ? w.Replace('.', ',') : w;
+            return deutsch ? Komma.IsMatch(w) ? w.Replace('.', ',') : w : Bergenglisch.GetValueOrDefault(w, w);
         }
         string Innen(string w) { if (!w.StartsWith('@')) return w; var t = w[1..].Split('|'); return Hole(new TextRef(t[0], t.Skip(1).Select(x => x.Split('=', 2)).ToDictionary(x => x[0], x => x[1]))); }
     }
@@ -210,7 +210,9 @@ public sealed class Texte
     /// <summary>Ein Name, der in beiden Sprachen verschieden ist und in keiner Liste steht, etwa der einer Stelle am Berg. Gezeigt wird der in der Sprache, die gerade gilt.</summary>
     public static string Zweisprachig(string deutsch, string englisch) => deutsch + Trenner + englisch;
     /// <summary>Ein Name, wie er in der Sprache heißt, die gerade gilt, auch wenn er zweisprachig ist.</summary>
-    public string Name(string name) => name.IndexOf(Trenner) is >= 0 and var i ? Sprache != Grundsprache ? name[..i] : name[(i + 1)..] : name;
+    public string Name(string name) => name.IndexOf(Trenner) is >= 0 and var i ? Sprache != Grundsprache ? name[..i] : name[(i + 1)..] : Sprache == Grundsprache && Bergenglisch.TryGetValue(name, out var en) ? en : name;
+    /// <summary>Berge, deren Name in den Daten eine deutsche Wendung ist, mit ihrem englischen Namen (daten/namen_am_berg.json, „berge“). Für Listen, Endseite und Sätze.</summary>
+    public IReadOnlyDictionary<string, string> Bergenglisch { get; set; } = new Dictionary<string, string>();
     /// <summary>1.5, aber nicht 199.315, das ist schon eine fertige deutsche Zahl mit Punkt für die Tausender.</summary>
     private static readonly Regex Komma = new(@"^(?!-?[1-9]\d{0,2}\.\d{3}$)-?\d+\.\d+$", RegexOptions.CultureInvariant);
     private static bool IstTag(string w) => w.Length == 10 && w[4] == '-' && w[7] == '-' && DateOnly.TryParseExact(w, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _);

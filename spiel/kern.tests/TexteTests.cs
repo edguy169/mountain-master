@@ -47,6 +47,22 @@ public static class TexteTests
     }
 
     [Pruefung]
+    public static void Berge_mit_deutscher_Wendung_haben_einen_englischen_Namen()
+    {
+        var (kern, _) = Neu(Ort.Wurzel());
+        var namen = Regex.Matches(File.ReadAllText(Path.Combine(Ort.Wurzel(), "daten", "bergwerte.json")), "\"name\": \"([^\"]* (und|am|mit) \\p{Lu}[^\"]*)\"").Select(m => m.Groups[1].Value).ToList();
+        Ist.Wahr(namen.Count >= 5, "die Berge mit Wendung sind gefunden");
+        var t = Texte.Aus(new Dictionary<string, string> { ["a.eins"] = "Back from {ziel}." }, new Dictionary<string, string> { ["a.eins"] = "Zurück von {ziel}." });
+        t.Bergenglisch = kern.Texte.Bergenglisch;
+        foreach (var n in namen)
+        {
+            Ist.Wahr(kern.Texte.Bergenglisch.TryGetValue(n, out var en), "englischer Name fehlt: " + n);
+            t.WaehleSprache("en"); Ist.Gleich(en!, t.Name(n), "in Listen"); Ist.Gleich("Back from " + en + ".", t.Hole("a.eins", ("ziel", n)), "im Satz");
+            t.WaehleSprache("de"); Ist.Gleich(n, t.Name(n), "auf Deutsch bleibt er"); Ist.Gleich("Zurück von " + n + ".", t.Hole("a.eins", ("ziel", n)), "auf Deutsch im Satz");
+        }
+    }
+
+    [Pruefung]
     public static void Fehlt_ein_deutscher_Text_gilt_der_englische()
     {
         var t = Texte.Aus(new Dictionary<string, string> { ["a.eins"] = "One {n}", ["a.zwei"] = "Two", ["a.drei"] = "Three" },
