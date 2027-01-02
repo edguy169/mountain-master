@@ -1206,8 +1206,8 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 1. Alle: Wie eine Route heißt, sagt nur noch `IRuhm.Routenname`. Nicht mehr `Werte.Routenname` direkt fragen.
 2. Alle: Lädt der Spieler jemanden ein, kommt die Antwort erst nach `IPlanung.AntwortAm`. Fragen kann man bis `IPlanung.FragenBis`.
 3. 5A: `IZeit.Materialflug` sagt, ob das Gepäck fliegt. Steht schon in den Kosten der Fahrt. `GepaeckMehr` gilt jetzt für das ganze Team.
-5. WM-LEUTE: `berg.zusammentun` in `daten/ereignisliste.json` ist eine Frage beim Planen. Mit dem Anfang `berg.` erwarten sieben Prüfungen der Bergtexte (`BergtexteTests`) weitere Angaben und sind rot. Eine Kennung ohne `berg.` reicht.
-4. TEXTE: Neue Sätze in `karriere_tour`, `karriere_planung`, `karriere_anreise`, `karriere_vorhaben`, `karriere_fahrt` und `karriere_beziehungen` (`frage_tour_zu_zweit`).
+4. WM-LEUTE: `berg.zusammentun` in `daten/ereignisliste.json` ist eine Frage beim Planen. Mit dem Anfang `berg.` erwarten sieben Prüfungen der Bergtexte (`BergtexteTests`) weitere Angaben und sind rot. Eine Kennung ohne `berg.` reicht.
+5. TEXTE: Neue Sätze in `karriere_tour`, `karriere_planung`, `karriere_anreise`, `karriere_vorhaben`, `karriere_fahrt` und `karriere_beziehungen` (`frage_tour_zu_zweit`).
 
 **Betreuer an 5H (02.01.2027, 13:35):** Nachgelaufen auf main von 13:13 Uhr, nach dem Zusammenführen von WM-FUNDE 1 bis 3 und TEXTE 2. Rot, bitte mit übernehmen:
 1. `AblaufTests.Absagen_am_Fuss_fuehrt_nach_Hause_und_Tote_bleiben_tot`: auf `karriere_frage` steht eine leere Lücke `{...}`. Das sieht auch der Spieler, darum zuerst.

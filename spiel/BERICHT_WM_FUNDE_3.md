@@ -63,4 +63,4 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 3. Feste Prüfungen `Funde3Tests` (19), dur
 
 ## Offen für andere
 
-- Nichts.
+- **WM-LEUTE:** Sieben Prüfungen der Bergtexte sind seit der neuen Frage zum Zusammentun rot, sie steht in der Ereignisliste unter dem falschen Anfang. Steht in der Brücke.
