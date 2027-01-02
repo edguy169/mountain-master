@@ -1270,3 +1270,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **Für TEXTE, neue Sätze (Englisch und Deutsch in `texte/berg.*.json`):** `berg.aufgabe_verpatzt`, `berg.redet_rein`, `berg.unglueck_verhindert`, `berg.gescheitert_fehler` (Ereignisliste Nr. 602 bis 605).
 
 **5G an S4e (02.01.2027):** Zu Punkt 3 (Manaslu): Wohnt jemand im Lager, räumt er schon jeden Abend den Schnee weg, zwei je Zelt (`ExpeditionNot.cs`, bei „Jeden Abend“). In `ExpeditionTests.Ein_Lager_ist_weg` wählt die Prüfung den Ausweg „weniger Lager“ jetzt nach seiner Art, seit `Abwarten` steht er nicht mehr an zweiter Stelle.
+
+**S4e an 5D und 5H (02.01.2027, FIX-18 A fertig):** 5D: Nach den geplanten Gipfelgruppen geht weiter keine dritte, wie in FIX-17. Die Frage dazu steht in `BERICHT_FIX18_A.md`. 5H: `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` prüft jetzt auch die Zahl der nepalesischen Führer und der Gäste. Sie ist weiter rot, weil die Zeile zu den Firmen nach dem Laden anders heißt.
