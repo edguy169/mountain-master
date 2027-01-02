@@ -90,7 +90,7 @@ public sealed partial class Spielwerte
     public string KarriereZumBerg()
     {
         if (_kern.Karrierewelt is not { SpielerAmBerg: { } f } k) return Karriereseitennamen.Zuhause; if (KarriereHindernis(f).Length > 0 || !Bereit || !_kern.KarriereBetrittBerg()) { _kern.KarriereBergFern(); return NachDerFahrt(); }
-        NimmFahrt(k, f); if (f.Art == Fahrtart.Expedition && !Firma) _ = _kern.KarriereAnmarsch(); return _kern.Marsch is { Angekommen: false } ? Karriereseitennamen.Reise : AnDenFuss(k, f);
+        NimmFahrt(k, f); if (f.Art == Fahrtart.Expedition && !Firma) _ = _kern.KarriereAnmarsch(_z.ErstAnsehen ? null : _kern.Gelaende!.Z[_kern.Ansicht.LinieAus(Planlinie).Start]); return _kern.Marsch is { Angekommen: false } ? Karriereseitennamen.Reise : AnDenFuss(k, f);
     }
     /// <summary>Der Spieler sieht sich die Fahrt nicht an, das Spiel rechnet sie zu Ende.</summary>
     public string KarriereLaufenLassen() { _kern.KarriereBergFern(); return NachDerFahrt(); }
@@ -190,7 +190,7 @@ public sealed partial class Spielwerte
         int tage = Expeditionstage(plan.Plan.Tage, tag);
         var wem = k.Expeditionen.GehoertWem(f.Nr); var platz = k.Expeditionen.MitGipfelplatz(f); var gaeste = _z.Gaeste.ToHashSet();
         if (marsch is null) _kern.BeginneExpedition(plan, alle, nummern, leitet, tag, tage, gehoert: wem, gaeste: gaeste, versprochen: platz); else _kern.BeginneNachAnmarsch(plan, ht, tage, marsch.Gehtage, gehoert: wem, gaeste: gaeste, versprochen: platz);
-        Ex!.Quelle = k.Expeditionen.Wetterquelle(f.Nr); _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;
+        Ex!.Quelle = k.Expeditionen.Wetterquelle(f.Nr); Ex!.GiltBis = k.Expeditionen.GiltBis(f.Nr); _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;
     }
 
     // ---- Packen mit dem, was sie besitzen (Anfrage 36) --------------------------------------------------------------------------------------------------
@@ -288,7 +288,7 @@ public sealed partial class Spielwerte
             var durch = x.Leute.Where(l => l.WarOben && !l.Hochtraeger && dabei.Contains(l.Nummer)).Select(l => l.Nummer).Order().ToArray(); if (durch.Length == 0) return new Bergergebnis(Array.Empty<int>(), null, route); if (route.Length == 0) route = Eigenlinie();
             return new Bergergebnis(x.Berg.OhneGipfel ? Array.Empty<int>() : durch, x.Gipfel.Count > 0 ? x.Gipfel.Min(p => p.Tag) : Kw!.Heute, route, Neu(route), x.Plan.Flaschen) { Ohne = x.Plan.Ohne.ToArray() };
         }
-        if (_kern.Bergtour is not { } t || t.Verlauf.Stuecke.Count == 0) return Bergergebnis.Umgekehrt; var v = t.Verlauf; int ziel = _t.OhneRoute ? -1 : _kern.Ansicht.LinieAus(Planlinie).Ziel; var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
+        if (_kern.Bergtour is not { } t || t.Verlauf.Stuecke.Count == 0) return new Bergergebnis(Array.Empty<int>(), null, route);      /* auch wer früh umkehrt, war auf der zuletzt gewählten Route (WM-FUNDE, S F24) */ var v = t.Verlauf; int ziel = _t.OhneRoute ? -1 : _kern.Ansicht.LinieAus(Planlinie).Ziel; var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
         var oben = v.Gipfel.SelectMany(p => p.Leute).Where(dabei.Contains).Distinct().Order().ToArray(); DateOnly? tag = oben.Length > 0 ? v.Gipfel.Min(p => p.Tag) : bis.Length > 0 ? bis.Min(s => s.Tag) : null; if (tag is null) return new Bergergebnis(oben, null, route, false, v.Stuecke.Any(s => s.MitFlasche.Length > 0), Wertung(v)) { Ohne = Ohne() };
         if (route.Length == 0) route = v.Ziellinie ?? ""; return new Bergergebnis(oben, tag, route, bis.Length > 0 && Neu(route), v.Stuecke.Any(s => s.MitFlasche.Length > 0), Wertung(v)) { Ohne = Ohne() }; int[] Ohne() => dabei.Where(n => !v.Stuecke.Any(s => s.MitFlasche.Contains(n))).ToArray();
     }

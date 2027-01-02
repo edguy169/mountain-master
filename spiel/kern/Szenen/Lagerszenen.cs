@@ -27,8 +27,8 @@ public sealed class Lagerszenen
     {
         var alle = _x.Ereignisse.OrderBy(e => e.Tag).ThenBy(e => e.Uhr).ToArray(); _x.Ereignisse.Clear(); foreach (var e in alle) Lagewerte.Fuelle(e, _k, _x); var mit = new Miterlebt(_x, alle, _morgens); var da = alle.Where(e => mit.War(Erzaehler.Spieler, e)).ToArray();
         // Mit dem eigenen Tod endet das Tagebuch (FIX-14, Fund 40)
-        if (_x.Leute.FirstOrDefault(l => l.Nummer == Erzaehler.Spieler) is { M.Lebt: false }) { int tot = Array.FindIndex(da, e => e.Kennung == "berg.tot" && e.Beteiligte[0] == Erzaehler.Spieler); if (tot < 0) { MerkeLager(); return null; } da = da[..(tot + 1)]; } foreach (var e in da) Erzaehler.Gedaechtnis.Merke(e); var nachricht = Neuigkeit(alle, mit); MerkeLager();
-        if (da.Length == 0 && nachricht is null) return null; var nimmt = new List<Satz>(); int heute = alle.Length > 0 ? alle.Max(e => e.Tag.DayNumber) : nachricht!.Tag.DayNumber, platz = _r.Saetze - (nachricht is null ? 0 : 1);
+        Bergereignis? eigener = null; if (_x.Leute.FirstOrDefault(l => l.Nummer == Erzaehler.Spieler) is { M.Lebt: false }) { int tot = Array.FindIndex(da, e => e.Kennung == "berg.tot" && e.Beteiligte[0] == Erzaehler.Spieler); if (tot < 0) { MerkeLager(); return null; } da = da[..(tot + 1)]; eigener = da[^1]; } foreach (var e in da) Erzaehler.Gedaechtnis.Merke(e); var nachricht = Neuigkeit(alle, mit); MerkeLager();
+        if (da.Length == 0 && nachricht is null) return null; var nimmt = new List<Satz>(); int heute = eigener is not null ? eigener.Tag.DayNumber : alle.Length > 0 ? alle.Max(e => e.Tag.DayNumber) : nachricht!.Tag.DayNumber, platz = _r.Saetze - (nachricht is null ? 0 : 1);
         foreach (var e in da.Select((e, i) => (e, i)).OrderBy(x => _r.Rang(x.e.Kennung)).ThenBy(x => x.i).Select(x => x.e))
         {
             if (nimmt.Count >= platz) break; if (nimmt.Any(s => s.Kennung == e.Kennung)) continue; string k = e.Beteiligte.Count > 0 ? e.Kennung + "|" + e.Beteiligte[0] : e.Kennung;
@@ -36,8 +36,10 @@ public sealed class Lagerszenen
             if (!_r.IstSzene(e.Kennung) && _zuletzt.TryGetValue(k, out int vor) && heute - vor < 3) continue; foreach (int p in e.Beteiligte) Erzaehler.Kommt(p);
             var s = Erzaehler.Finde(e, Zahl() == 1, null, nimmt, zahl: Zahl()) ?? (_r.IstSzene(e.Kennung) ? Erzaehler.Finde(e, Zahl() == 1, null, nimmt, true, zahl: Zahl()) : null); int Zahl() => e.Dazu is { Count: > 0 } d ? d.Union(e.Beteiligte).Count() : Math.Max(1, _x.Leute.Count(l => mit.War(l.Nummer, e))); if (s is null) continue; nimmt.Add(s); _zuletzt[k] = heute;
         }
+        // Der eigene Tod ist der letzte Satz, mit dem Tag und der Stunde, in der er geschah (WM-FUNDE, S F42)
+        if (eigener is not null) { nachricht = null; nimmt = nimmt.OrderBy(s => s.Kennung == eigener.Kennung ? 1 : 0).ToList(); }
         bool not = nimmt.Any(s => _r.IstNotfall(s.Kennung)); if (nachricht is not null) nimmt.Add(nachricht); if (nimmt.Count == 0) return null; foreach (var s in nimmt) { Erzaehler.Gelesen(s); if (s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is { } weg) _x.Verliert(s.Wer ?? Erzaehler.Spieler, weg, _k.Unterwegs.Regeln.HammerBis); } var o = _k.Gelaende!.OrteAmFeld(nimmt[0].Feld);
-        var neu = new Szene { Nr = Tagebuch.Count, Tag = DateOnly.FromDayNumber(heute), Uhr = nimmt.Max(s => s.Zeit).TimeOfDay.TotalHours, Feld = nimmt[0].Feld, Ort = o.Count > 0 ? o[0] : -1 - nimmt[0].Feld, Jetzt = nimmt.Where(s => !s.Gesprochen).ToArray(), Gesagt = nimmt.Where(s => s.Gesprochen).ToArray(), Notfall = not }; Tagebuch.Add(neu); return neu;
+        var neu = new Szene { Nr = Tagebuch.Count, Tag = DateOnly.FromDayNumber(heute), Uhr = eigener?.Uhr ?? nimmt.Max(s => s.Zeit).TimeOfDay.TotalHours, Feld = nimmt[0].Feld, Ort = o.Count > 0 ? o[0] : -1 - nimmt[0].Feld, Jetzt = nimmt.Where(s => !s.Gesprochen).ToArray(), Gesagt = nimmt.Where(s => s.Gesprochen).ToArray(), Notfall = not }; Tagebuch.Add(neu); return neu;
     }
 
     /// <summary>Die wichtigste Nachricht, die ihn heute erreicht. Mehr als eine am Tag gibt es nicht. Was wichtig ist, wartet, bis es ihn erreicht, der Rest ist morgen keine Nachricht mehr.</summary>

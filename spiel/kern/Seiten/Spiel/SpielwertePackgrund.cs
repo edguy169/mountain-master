@@ -71,7 +71,9 @@ public sealed partial class Spielwerte
     /// <summary>So viele Tage bleiben sie: der Plan des Leiters und die Hälfte dazu, im World Mode mindestens so lange, wie sie für den Berg geplant haben. Beim Packen und beim Losgehen dieselbe Rechnung (EICHEN-P).</summary>
     private int Expeditionstage(double plan, DateOnly tag)
     {
-        var marsch = _kern.Marsch is { Angekommen: true, Heimwaerts: false } m ? m : null; int geplant = MeineFahrt is { } f ? f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)) : 0; return Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan * 1.5)), 14, 90);
+        var marsch = _kern.Marsch is { Angekommen: true, Heimwaerts: false } m ? m : null; int geplant = MeineFahrt is { } f ? f.BergBis.DayNumber - tag.DayNumber - (marsch is null ? 0 : (int)Math.Ceiling(marsch.Geplant * FernR.RueckmarschMal)) : 0; int lang = Math.Clamp(Math.Max(geplant, (int)Math.Ceiling(plan * 1.5)), 14, 90);
+        // Länger, als die Genehmigung gilt, plant kein Leiter (WM-FUNDE 1)
+        return MeineFahrt is { } g && Kw!.Expeditionen.GiltBis(g.Nr) is { } gilt ? Math.Clamp(gilt.DayNumber - tag.DayNumber + 1, 1, lang) : lang;
     }
     /// <summary>Woran der Plan hängt: an allem wie die Rucksäcke und dazu an den Flaschen und am Leiter. Wer nur die Flaschen umstellt, soll nicht neu packen müssen.</summary>
     private string Planschluessel => string.Join('|', Packschluessel, _z.Flaschen, _z.Leitet, string.Join(',', _z.Flaschenpflicht));

@@ -38,7 +38,7 @@ public sealed partial class Expedition
     /// <summary>Er hat sich entschieden, allein weiterzugehen.</summary>
     public bool Allein { get => _allein || Leute.Count == 1; private set => _allein = value; }      // wer schon allein losgezogen ist, hat sich damit entschieden (P309)
     private bool _allein;
-    public void GehtAllein(bool ja) { if (!AlleinFrage) return; AlleinFrage = false; if (ja) Allein = true; else Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.KeinerMehrFuerDenGipfel); }
+    public void GehtAllein(bool ja) { if (!AlleinFrage) return; AlleinFrage = false; if (ja) { Allein = true; if (Gipfel.Count > 0) _weiterNachGipfel = _nachGipfelGefragt = true; /* er hat eben gesagt, dass er weitermacht, die Frage nach dem Gipfel wäre dieselbe noch einmal */ } else Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.KeinerMehrFuerDenGipfel); }
     private bool FragtAllein() { if (Allein || Leute.Count < 2 || !Chef.M.Spieler || Chef.WarOben || Chef.BleibtUnten) return false; AlleinFrage = true; return true; }
     /// <summary>So viele müssen es mindestens sein, um am Weg zu arbeiten. ANNAHME: Wer sich entschieden hat, allein weiterzugehen, bereitet auch den Weg allein vor, so langsam wie zu zweit.</summary>
     private int Mindestens => Allein ? 1 : 2;
@@ -80,7 +80,9 @@ public sealed partial class Expedition
         foreach (var x in Da.Where(x => x.Nummer != Leiter).ToArray()) { var m = L.MachtNochMit(Jetzt(x), Jetzt(Chef)); if (x.M.Spieler) FragtIhn(x, Mitmachgrund.KeinVertrauen, m); else if (m == Mitmachen.GehtHeim) WillHeim(x); else if (m == Mitmachen.BleibtUnten) x.BleibtUnten = true; }
         if (Angriff is null && NaechstesLager <= Letztes && !SelbstEinteilen && !Da.Any(x => x.Nummer != Leiter && !x.BleibtUnten) && FragtAllein()) return;          // zu zweit, und der andere bleibt unten
         // Auch im Basislager wartet niemand ohne Essen (EICHEN-N Punkt 11)
-        if (Lager[0].Rationen < .05 * Da.Count() && Da.All(x => x.Wo == 0) && Da.Any()) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.KriseOhneAusweg); return; }
+        // Sitzt nur ein Teil von ihnen ohne Essen im Basislager und oben liegt noch etwas, wird trotzdem abgebrochen, sobald keiner mehr zum Gipfel unterwegs ist: Beim Abzug bringen die von oben es mit (WM-FUNDE, S F40)
+        if (Lager[0].Rationen < .05 * Da.Count() && Da.Any(x => x.Wo == 0) && (Da.All(x => x.Wo == 0) || Angriff is null or { Zurueck: true })) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.KriseOhneAusweg); return; }
+        if (GiltBis is { } gilt && Heute > gilt) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.GenehmigungVorbei); return; }
         if (TageUebrig <= 0) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
         SpaehenMorgen(); RechneNach(); if (Endet) return;
         ZuGefaehrlich(); if (Endet) return;

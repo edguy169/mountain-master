@@ -337,6 +337,8 @@ public interface IExpeditionsberg
     /// <summary>Die Stellen, in denen dieses Unglück geschah. null, wenn der Berg das nicht weiß.</summary>
     IReadOnlyList<int>? Bahn(int von, DateOnly tag, Bewegung.Unfallursache art, Func<double> wurf) => null;
     /// <summary>So viele Tage hält man eine Stelle danach für gefährlicher, dieselbe Regel wie auf der Tour (FIX-15, F30).</summary>
+    /// <summary>Ein Feld auf halbem Weg dieser Etappe, minus 1, wenn es keins gibt.</summary>
+    int MitteDerEtappe(int von) => -1;
     int Merktage(Bewegung.Unfallursache art) => int.MaxValue;
     /// <summary>Er erfährt von dem Unglück, und seine Karte merkt es sich.</summary>
     void Erfahren(Mitglied wer, IReadOnlyList<int> stellen, DateOnly tag, Bewegung.Unfallursache art) { }

@@ -4,7 +4,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Wie es um die Expedition steht.</summary>
-public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot, ZeitReichtNicht, KleineresZiel, Abgebrochen }
+public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot, ZeitReichtNicht, KleineresZiel, Abgebrochen, GenehmigungVorbei }
 
 /// <summary>Warum ein Gipfelversuch nicht ganz hinaufführte.</summary>
 public enum Umkehrgrund : byte { Keiner, Wetter, Verhaeltnisse, Kraft, Krank, Unfall, Vorraete, ZuSpaet, Gerufen }

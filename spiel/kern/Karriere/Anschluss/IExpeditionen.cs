@@ -155,6 +155,8 @@ public interface IExpeditionen
     /// <summary>Welcher Verein oder Staat diese Expedition macht, leer ohne.</summary>
     string GeberVon(int fahrtNr) => "";
     /// <summary>Wem diese Fahrt gehört. Daran hängt, was nach dem ersten Gipfel geschieht (EICHEN-N).</summary>
+    /// <summary>Der letzte Tag, an dem die Genehmigung dieser Fahrt gilt, null, wenn sie kein Ende hat.</summary>
+    DateOnly? GiltBis(int fahrtNr) => null;
     Leiten.Traegerschaft GehoertWem(int fahrtNr) => Firmenfahrt(fahrtNr) ? Leiten.Traegerschaft.Firma : GeberVon(fahrtNr).Length > 0 ? Leiten.Traegerschaft.Auftraggeber : Leiten.Traegerschaft.Freunde;
     /// <summary>Nähme dieses Team Flaschen (P59, P195)?</summary>
     bool NimmtFlaschen(int leiter, IReadOnlyCollection<int> leute, string ziel) => false;

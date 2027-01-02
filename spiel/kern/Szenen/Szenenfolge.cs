@@ -218,6 +218,8 @@ public sealed partial class Szenenfolge
         if (Spielweise == Spielweise.Selbst && f.Rat.Art == Wunschart.Gern && Geht(m.Art) && leicht && einig && !m.Nacht)
             if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg || f.Lage == Lagenart.Wetter && m.Wetter is Bergwetter.Gut or Bergwetter.Wind || f.Lage == Lagenart.Koerper && !verletzt) return rat;
         bool gleich = f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg or Lagenart.Gescheitert || Geht(m.Art) && f.Rat.Art == Wunschart.Gern && einig && !m.Nacht && (f.Lage == Lagenart.Koerper && !verletzt || f.Lage == Lagenart.Wetter && m.Wetter is Bergwetter.Gut or Bergwetter.Wind);
+        // Will einer der anderen umkehren, redet der Spieler immer mit, sonst wäre die Tour ohne ihn zu Ende (WM-FUNDE, S V2)
+        if (!g.Abwaerts && f.Wuensche.Any(w => w.Wer != f.Wer && f.Moeglich.Count > w.Will.Nr && f.Moeglich[w.Will.Nr].Art == Was.Umkehren)) return null;
         if (!gleich || _wahl is not { } z || z.Ab != g.Abwaerts || g.Naechste.Wert > z.Wert) return null;
         // Der erste und danach jeder dritte Fehlversuch ist wieder eine Frage wert
         if (f.Lage == Lagenart.Gescheitert || g.Seile.Any(s => s.Fehlversuche > 0)) { int fehl = g.Seile.Count == 0 ? 0 : g.Seile.Max(s => s.Fehlversuche); if (fehl <= 1 || fehl % 3 == 0) return null; }

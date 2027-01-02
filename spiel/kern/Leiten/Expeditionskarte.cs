@@ -281,6 +281,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     }
     public IReadOnlyList<int>? Bahn(int von, DateOnly tag, Unfallursache art, Func<double> wurf) => art is Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Lawine or Unfallursache.Spalte ? Bahn(von, tag, art, wurf()) : null;
     private static Abgang Als(Unfallursache art) => art switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac };
+    public int MitteDerEtappe(int von) { von = Math.Clamp(von, 0, Lager.Length - 2); return Hinauf.Stellen[Math.Clamp((Lager[von] + Lager[von + 1]) / 2, 0, Hinauf.Stellen.Count - 1)].FeldBis; }
     public int Merktage(Unfallursache art) => _welt.Regeln.NachAbgang(Als(art)).Tage;
     public void Erfahren(Mitglied wer, IReadOnlyList<int> stellen, DateOnly tag, Unfallursache art) { if (wer.Karte is { } k) k.Passiert(stellen.SelectMany(i => Hinauf.Stellen[i].Glieder).Select(x => x.Feld).ToArray(), Kern.Welt.Wetter.TagNr(tag), Als(art), _welt.Regeln); }
     public bool SiehtSchaden(IReadOnlyList<Mitglied> leute, int lager, DateOnly tag)
