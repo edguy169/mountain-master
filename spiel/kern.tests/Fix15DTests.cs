@@ -259,4 +259,16 @@ public static class Fix15DTests
             Ist.Gleich(anpassen ? 1 : 0, gefragt, "anpassungsfähige schauen sofort nach einer anderen Route");
         }
     }
+
+    [Pruefung("gegend")]
+    public static void V7_Verschwiegene_Beschwerden_stehen_nicht_auf_der_Seite()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 3); var x = Fix13BKnoepfeTests.Ex(t); var l = x.Da.First(p => !p.M.Spieler);
+        void Setze(object o, string name, object wert) { var f = o.GetType().GetProperty(name); if (f?.SetMethod is not null) f.SetValue(o, wert); else o.GetType().GetField($"<{name}>k__BackingField", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(o, wert); }
+        Setze(l.M.Koerper, "Hoehenkrankheit", 30.0); var weh = (MountainMaster.Kern.Leiden)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(MountainMaster.Kern.Leiden)); Setze(weh, "Art", MountainMaster.Kern.Zustandsart.Hoehenkrankheit); Setze(weh, "Stufe", MountainMaster.Kern.Stufe.Leicht); ((System.Collections.IList)l.M.Koerper.Leiden).Add(weh);
+        string Zeile() { t.Zeig(MountainMaster.Kern.Seiten.Seitennamen.Expedition); return string.Join(" | ", t.Werte["gruppen"]!.AsArray().SelectMany(g => g!["leute"]!.AsArray()).Where(m => m!["name"]!.GetValue<string>().StartsWith(l.M.Wer.Name.Split(' ')[0])).Select(m => m!["text"]!.GetValue<string>())); }
+        var offen = Zeile(); l.GetType().GetField("Schwieg", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(l, true); var still = Zeile();
+        Console.WriteLine($"    offen: {offen}; verschwiegen: {still}");
+        Ist.Wahr(offen.Length > 0 && offen != still, "was er verschweigt, steht nicht auf der Seite: " + still);
+    }
 }

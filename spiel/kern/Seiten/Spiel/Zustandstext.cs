@@ -11,11 +11,12 @@ internal static class Zustandstext
     public static JsonObject Tot(Texte t) => Z(T(t, "seite.spiel_z_tot"), "achtung");
 
     /// <param name="k">Nichts heißt, ihm fehlt nichts.</param>
-    public static JsonObject Von(Texte t, Koerper? k)
+    public static JsonObject Von(Texte t, Koerper? k, bool verschweigt = false)
     {
         if (k is null) return Z(T(t, "seite.spiel_z_ausgeruht"), "ok");
         if (k.Tot) return Tot(t);
-        if (Zustandsbild.Leiden(k) is { Count: > 0 } l) return Z(string.Join(", ", l.Select(a => T(t, Koerpertexte.Schluessel(a)))), "achtung");
+        // Wer seine Höhenkrankheit verschweigt, dem sieht man sie nicht an, bis es jemand merkt (P175, FIX-15 D)
+        if (Zustandsbild.Leiden(k).Where(a => !verschweigt || a != Zustandsart.Hoehenkrankheit).ToArray() is { Length: > 0 } l) return Z(string.Join(", ", l.Select(a => T(t, Koerpertexte.Schluessel(a)))), "achtung");
         return Zustandsbild.Muede(k) switch { Ermuedung.Ausgeruht => Z(T(t, "seite.spiel_z_ausgeruht"), "ok"), Ermuedung.Muede => Z(T(t, "seite.spiel_z_muede"), "ok"), _ => Z(T(t, "seite.spiel_z_erschoepft"), "achtung") };
     }
 }
