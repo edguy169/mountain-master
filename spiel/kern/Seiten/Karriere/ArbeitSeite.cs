@@ -27,7 +27,7 @@ public sealed class ArbeitSeite : Lebensseite
 
     private Block Beruf()
     {
-        string b = K.Geld.Beruf(Ich); int urlaub = K.Geld.Urlaubsrest(Ich, K.Heute.Year); var z = new List<Blattzeile> { K.Geld.Fuehrlohn(Ich) is { } fuehr ? new(T("karriere_arbeit.lohn"), T("karriere_arbeit.bis_im_monat", ("m", M(K.Geld.Lohn(Ich))))) { Unten = T("karriere_arbeit.je_fuehrtag", ("m", M(fuehr))) } : new(T("karriere_arbeit.lohn"), K.Geld.Lohn(Ich) > 0 ? T("karriere_arbeit.im_monat", ("m", M(K.Geld.Lohn(Ich)))) : T("karriere_arbeit.kein_lohn")) };
+        string b = K.Geld.Beruf(Ich); int urlaub = K.Geld.Urlaubsrest(Ich, K.Heute.Year); var z = new List<Blattzeile> { K.Geld.Fuehrlohn(Ich) is { } fuehr ? new(T("karriere_arbeit.lohn"), T("karriere_arbeit.bis_im_monat", ("m", M(K.Geld.Lohn(Ich))))) { Unten = fuehr > 0 ? T("karriere_arbeit.je_fuehrtag", ("m", M(fuehr))) : T("karriere_arbeit.keine_fuehrtage") } : new(T("karriere_arbeit.lohn"), K.Geld.Lohn(Ich) > 0 ? T("karriere_arbeit.im_monat", ("m", M(K.Geld.Lohn(Ich)))) : T("karriere_arbeit.kein_lohn")) };
         if (!Berufe.OhneDienst(b)) z.Add(new(T("karriere_zuhause.urlaub"), urlaub > 0 ? Tage(urlaub) : T("karriere_arbeit.aufgebraucht"), urlaub > 0 ? "" : "achtung")); if (K.Geld.Rat(Ich) is { } rat) z.Add(new(T("karriere_geld.rat_" + rat.Grund.ToString().ToLowerInvariant()), "") { Art = "gedanke" });
         z.Add(Zwischen(T("karriere_arbeit.andere"))); var gebunden = K.Geld.GebundenBis(Ich);
         int kopf = z.Count;

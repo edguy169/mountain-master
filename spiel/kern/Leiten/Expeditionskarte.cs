@@ -400,7 +400,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
         for (int i = 1; i < n; i++)
         {
-            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; if (f == Oberstes) continue; if (!_stufe.TryGetValue(f, out bool stufe)) _stufe[f] = stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
+            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; if (f == Oberstes) continue; if (_g.Z[f] >= LagerUnter) continue; if (!_stufe.TryGetValue(f, out bool stufe)) _stufe[f] = stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
             pl.Add(new(f, _g.Z[f], _g.Lager[f], sicher(f), stufe, steil)); stelle.Add(i);
         }
         Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
@@ -446,6 +446,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private int Linienfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
     /// <summary>Alle Felder der Linie, an denen ein Zelt stehen kann, dieselben, aus denen der Planer wählt.</summary>
     public int[] Zeltplaetze() => Enumerable.Range(1, Math.Max(0, Hinauf.Stellen.Count - 1)).Select(Zeltfeld).Where(f => f != Oberstes && (_g.Lager[f] >= 2 || _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt))).Distinct().ToArray();
+    /// <summary>FIX-20: Ab dieser Höhe steht nie ein Lager, weil sich keiner hoch genug anpassen kann, um dort zu bauen (P59). Ohne die Grenze plante der Leiter am Nordgrat des Everest Zelte auf 8.700 m und fand dann, dass sie nie fertig werden.</summary>
+    public double LagerUnter { get; set; } = double.MaxValue;
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();
 }

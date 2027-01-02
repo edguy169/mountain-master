@@ -134,12 +134,15 @@ public sealed class Firmenteam
     {
         ["nr"] = Nr, ["route"] = Route, ["groesse"] = new JsonArray(Groesse.Teams, Groesse.Kunden, Groesse.FuehrerAusland, Groesse.FuehrerNepal), ["hoehen"] = new JsonArray(Hoehen.Select(h => (JsonNode?)h).ToArray()), ["von"] = Beginn.DayNumber, ["bis"] = Bis.DayNumber, ["zahlen"] = new JsonArray(Lager, (int)Stand, _runde, _naechte, _pause, _oben ? 1 : 0, Gipfel?.DayNumber ?? -1),
         ["unfaelle"] = new JsonArray(Unfaelle.Select(u => (JsonNode?)new JsonArray(u.Tag.DayNumber, u.Lager, u.Tot ? 1 : 0, (int)u.Ursache, u.Kunde ? 1 : 0, u.Kletterer)).ToArray()),
+        // Wo sie heute gehen, steht mit drin: Daran hängen ihr Platz am Berg und der Stau, auch nach dem Laden
+        ["etappen"] = new JsonArray(Heute.Select(e => (JsonNode?)new JsonArray(e.Von, e.Hinauf ? 1 : 0)).ToArray()),
     };
     public static Firmenteam Laden(JsonObject o)
     {
         int[] Z(string n) => o[n]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var g = Z("groesse"); var z = Z("zahlen");
         var t = new Firmenteam { Nr = o["nr"]!.GetValue<int>(), Route = o["route"]!.GetValue<string>(), Groesse = new(g[0], g[1], g[2], g[3]), Hoehen = o["hoehen"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(), Beginn = DateOnly.FromDayNumber(o["von"]!.GetValue<int>()), Bis = DateOnly.FromDayNumber(o["bis"]!.GetValue<int>()), Lager = z[0], Stand = (Firmenstand)z[1], _runde = z[2], _naechte = z[3], _pause = z[4], _oben = z[5] != 0, Gipfel = z[6] < 0 ? null : DateOnly.FromDayNumber(z[6]) };
         foreach (var x in o["unfaelle"]!.AsArray()) { var u = x!.AsArray().Select(y => y!.GetValue<int>()).ToArray(); t.Unfaelle.Add(new(DateOnly.FromDayNumber(u[0]), u[1], u[2] != 0, (Unfallursache)u[3], u[4] != 0, u[5])); }
+        foreach (var x in o["etappen"]?.AsArray() ?? new JsonArray()) t.Heute.Add((x![0]!.GetValue<int>(), x[1]!.GetValue<int>() != 0));
         return t;
     }
 }

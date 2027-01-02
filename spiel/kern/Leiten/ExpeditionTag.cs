@@ -570,7 +570,7 @@ public sealed partial class Expedition
     private void ImLagerGetroffen(int z)
     {
         var hier = Da.Where(x => x.Wo == z && x.M.Lebt).ToArray();
-        foreach (var x in hier) if (Berg.ImLager(z, hier.Length, _w) is { } t && t.Folge != Unfallfolge.Heil) { K.Verunglueckt(x.M.Koerper, new Unfall(t.Woran, t.Folge, 0, false), _w, Meldungen, true); if (!x.M.Lebt) Stirbt(x, Todesgrund.Route, 24, hier); }
+        foreach (var x in hier) if (Berg.ImLager(z, hier.Length, _w) is { } t && t.Folge != Unfallfolge.Heil) { K.Verunglueckt(x.M.Koerper, new Unfall(t.Woran, t.Folge, 0, false), _w, Meldungen, true); x.Unfallort = null;          /* FIX-20: im Lager, nicht mehr dort, wo ihm früher unterwegs etwas geschah */ if (!x.M.Lebt) Stirbt(x, Todesgrund.Route, 24, hier); }
         // Ohne Zelt sitzen sie bis zum Morgen draußen
         foreach (var (h, m) in Kleinkram.WaermenFuesse(K, hier.Where(x => x.M.Lebt).Select(x => x.M).ToArray(), OhneZelt)) Melde("berg.fuesse_waermen", 2, z, new[] { h.Nummer, m.Nummer }).Mit(("stelle_am_koerper", "zehen"), ("hilft", !m.Koerper.TaubeFuesse));
         foreach (var x in hier.Where(x => x.M.Lebt)) K.Schlafe(x.M.Koerper, OhneZelt, new Rastplatz(Platzart.OhneSchutz), Berg.Luft(Lager[z].Hoehe, Heute.AddDays(1), 2), _w, Meldungen);

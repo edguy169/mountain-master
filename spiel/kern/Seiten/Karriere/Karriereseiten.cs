@@ -92,7 +92,7 @@ public abstract class Karriereseite : WerteSeite
     }
 
     protected string T(string schluessel, params (string, object)[] werte) => Kern.Texte.Hole(schluessel, werte);
-    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? Karriereregeln.IstAbenteuer(ziel) ? Kern.Texte.Name(b.Name) : K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
+    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? Karriereregeln.IstAbenteuer(ziel) ? Kern.Texte.Name(b.Name) : K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Texte.Name(Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache)) : Kern.Texte.Name(b.Name) : ziel;
     /// <summary>Wo er gerade steckt: zuhause, unterwegs, am Berg oder dort geblieben.</summary>
     private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.ImKrankenhaus(ich.Nummer) is not null ? T("karriere_zuhause.ort_krankenhaus") : K.Zeit.HeimAm(ich.Nummer) is not null ? T("karriere_reise.ort_rueckreise") : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 

@@ -372,7 +372,7 @@ public sealed partial class Expedition
             {
                 int betten = bis == 1 ? 999 : Schlafplaetze(bis - 1) - r.Values.Count(a => Schlaeft(a) == bis - 1), n = Math.Max(2, Math.Min((int)Math.Ceiling(zahl * arbeit / ges), (int)Math.Ceiling(arbeit))), im = 0;
                 // Jeder Trupp braucht einen, der ihn führt, und hat höchstens sieben Leute
-                var trupp = traeger.Where(t => Frei(t) && (!Schont(t) || bis <= Plan.Gross + 1) && !(t.Wo > bis - 1 && t.Wo > Plan.Gross && HaeltVorne(t, schlecht)) && (t.Wo != bis - 1 ? Angepasst(t, Math.Max(1, bis - 1)) : Angepasst(t, bis) && Ausgeruht(t) && Schafft(t, bis - 1, bis, .3, false))).OrderBy(t => ZuDuenn(t, bis)).ThenByDescending(t => t.Wo == bis - 1).ThenByDescending(t => t.Wo).ThenBy(t => t.Trupp).ToArray(); /* FIX-17: Wer schon höher ist, steigt nicht ab, um unten zu tragen und wieder hinaufzusteigen, solange unten andere da sind */ if (trupp.Count(t => t.Wo <= bis - 1) >= Mindestens) trupp = trupp.Where(t => t.Wo <= bis - 1).ToArray(); int zahlHier = Math.Min(n, Math.Max(0, betten)); if (trupp.Length > zahlHier) { var erster = trupp.FirstOrDefault(FuehrtTrupp); trupp = trupp.Take(zahlHier).ToArray(); if (zahlHier > 0 && erster is not null && !trupp.Any(FuehrtTrupp)) trupp[^1] = erster; }
+                var trupp = traeger.Where(t => Frei(t) && (!Schont(t) || bis <= Plan.Gross + 1) && !(t.Wo > bis - 1 && t.Wo > Plan.Gross && HaeltVorne(t, schlecht)) && (t.Wo != bis - 1 ? Angepasst(t, Math.Max(1, bis - 1)) : Angepasst(t, bis) && KannTragen(t, bis))).OrderBy(t => ZuDuenn(t, bis)).ThenByDescending(t => t.Wo == bis - 1).ThenByDescending(t => t.Wo).ThenBy(t => t.Trupp).ToArray(); /* FIX-17: Wer schon höher ist, steigt nicht ab, um unten zu tragen und wieder hinaufzusteigen, solange unten andere da sind */ if (trupp.Count(t => t.Wo <= bis - 1) >= Mindestens) trupp = trupp.Where(t => t.Wo <= bis - 1).ToArray(); int zahlHier = Math.Min(n, Math.Max(0, betten)); if (trupp.Length > zahlHier) { var erster = trupp.FirstOrDefault(FuehrtTrupp); trupp = trupp.Take(zahlHier).ToArray(); if (zahlHier > 0 && erster is not null && !trupp.Any(FuehrtTrupp)) trupp[^1] = erster; }
                 int fuehrer = trupp.Count(FuehrtTrupp), trupps = Math.Min(fuehrer, (trupp.Length + Expeditionsplaner.TruppBis - 1) / Expeditionsplaner.TruppBis), erste = gruppe + 1; gruppe += trupps;
                 // Vom großen Lager an zieht nur ein, für wen dort zwei Tage zu essen liegt. Sonst müssten alle am nächsten Tag hungrig wieder hinunter
                 int satt = bis - 1 <= Plan.Gross ? 999 : (int)(Lager[bis - 1].Rationen / 2) - r.Values.Count(a => Schlaeft(a) == bis - 1) - Da.Count(x => Frei(x) && x.Wo == bis - 1);
@@ -414,7 +414,7 @@ public sealed partial class Expedition
         void Hin(Expeditionsteilnehmer t, int ziel, int g, bool leicht = false)
         {
             if (t.Wo > ziel) { if (Berg.Wetter(Heute) == Phase.Sturm) Gib(t, Tagwerk.Ruhen, t.Wo); else Gib(t, Tagwerk.Hinunter, ziel, g); return; }
-            if (!Ausgeruht(t)) { Gib(t, Tagwerk.Ruhen, t.Wo); return; }
+            if (!Ausgeruht(t) && (HoeheVon(t.Wo) <= Basislager.ErholungBis || t.Pause > 0)) { Gib(t, Tagwerk.Ruhen, t.Wo); return; }          // FIX-20: weiter oben wird keiner mehr ausgeruht, dort zählt nur, ob die Kraft für das Stück reicht
             int bis = t.Wo; double h = 0; for (int i = t.Wo + 1; i <= ziel && Lager[i].Steht && AufbauWetter(i) && !SturmVorDerTuer(i) && Angepasst(t, i); i++) { h += Berg.Etappe(i - 1, Heute, false).Stunden; if (h > 9 && bis > t.Wo || !Schafft(t, t.Wo, i, leicht ? .3 : i == t.Wo + 1 ? .8 : .5, false)) break; /* FIX-17: in kein Lager ziehen, aus dem ihn dieselbe Vorhersage morgen wieder wegschickt */ if (Schlafplaetze(i) - r.Values.Count(a => Schlaeft(a) == i) > 0 && !SchlechtHier(i) && SattDort(i, r)) bis = i; }
             if (bis > t.Wo) r[t.Nummer] = new(t.Nummer, Tagwerk.ZumLager, t.Wo, bis, g, leicht); else Gib(t, Tagwerk.Ruhen, t.Wo);
         }
@@ -462,6 +462,10 @@ public sealed partial class Expedition
     }
     private double Hin_Zurueck(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return b.Auf(Tempo(t)) * 1.27 + b.Ab(Tempo(t)); }
     /// <summary>Über dem großen Lager geht nur weiter, wer ausgeruht ist. Einmal müde, holt man das dort oben nicht mehr auf.</summary>
+    /// <summary>
+    /// FIX-20: Darf er von seinem Lager aus eine Last zum nächsten tragen? Wer ausgeruht ist, immer, wenn es seine Kraft hergibt. Hoch oben wird keiner mehr ausgeruht, dort trägt auch, wem nach dem ganzen Gang mit voller Last noch die Reserve bleibt. Vorher lagen die Lasten wochenlang in Lager 2.
+    /// </summary>
+    private bool KannTragen(Expeditionsteilnehmer t, int bis) => t.ObenHintereinander <= P.Aufbau.ObenHintereinander && (Ausgeruht(t) && Schafft(t, bis - 1, bis, .3, false) || t.Pause <= 0 && t.ObenHintereinander < P.Aufbau.ObenHintereinander && Hin_Zurueck(t, bis) <= Basislager.TagStunden + 1 && Schafft(t, bis - 1, bis, .8, true));
     private bool Ausgeruht(Expeditionsteilnehmer t) => t.Wo <= Plan.Gross || t.M.Koerper.Energie >= .88 * t.M.Koerper.Obergrenze;
     /// <summary>
     /// Kann er auf dem Weg zu diesem Lager Seile legen? Nach allen Abzügen muss er einen Punkt besser sein als die schwerste Stelle, egal ob Kletterer oder Hochträger (P163). ANNAHME: Einer vorn, der es kann, reicht, die anderen sichern und tragen nach.
