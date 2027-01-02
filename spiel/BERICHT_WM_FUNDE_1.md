@@ -58,7 +58,10 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 1. S = `BERICHT_REDWM_1.md`, V = `BERICHT_R
 
 - `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist`: Das eigene Team am Everest 1978 geht in keinem von acht Spielen zum Gipfel los. Auf dem Stand vor diesen Änderungen am Berg kommt genau dasselbe heraus, Zahl für Zahl. Die Zeit reicht dort nicht mehr.
 - `SpielstandSeitenTests.Zufaellige_Klicks_mit_Spielstand…`: schon länger bekannt, liegt bei 5H.
+- `TexteTests.Jeder_Schluessel…` meldet vier Sätze zur Stellenfrage als unbenutzt (`karriere_geld.stelle_…`, aus WM-FUNDE 2). Sie werden benutzt, die Prüfung erkennt nur die Schreibweise mit `@` nicht.
 
 ## Feste Prüfungen
 
 Im Ordner `kern.tests/WmFunde`: `AblaufTests` (5), `AblaufSeitenTests` (5), `AmBergFundeTests` (6), `KrankenhausTests` (3).
+
+Die Klickprobe im Browser (`wm_mitlauf`, Englisch, 1920 mal 1080) läuft ohne Fehler durch. Sie geht durch das eigene Team bei einer großen Expedition, die Seiten zum Krankenhaus kommen darin nicht vor, die sind nur über die festen Prüfungen geprüft.
