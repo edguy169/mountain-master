@@ -380,13 +380,15 @@ public sealed partial class Expedition
             }
             foreach (var t in Da.Where(t => Frei(t) && t.Wo > Plan.Gross + 1 && (HaeltVorne(t, schlecht) && (!Ausgeruht(t) || NaechstesLager <= Letztes) || RuhtOben(t, schlecht))).ToArray()) Gib(t, Tagwerk.Ruhen, t.Wo);
             // 6. Wer sich noch anpassen muss, geht auf seine nächste Runde
+            // FIX-17: Wer beim Arbeiten höher gestiegen ist als sein Ziel, hat die Runde überholt (P173, Arbeit zählt mit). Sonst bleibt er für immer an ihr hängen
+            foreach (var t in Da) if (t.RundeZiel > 0 && t.Wo > t.RundeZiel) { t.RundeZiel = -1; t.RundeNaechte = 0; }
             var ziele = P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen); int rg = ++gruppe;
             foreach (var t in Da.Where(t => Frei(t) && KannArbeiten(t) && Angriff?.Leute.Contains(t.Nummer) != true).ToArray())
             {
                 if (GehtZumNachbarn(t)) { Gib(t, Tagwerk.Runde, 0, rg); continue; }
                 int ziel = t.RundeZiel > 0 ? t.RundeZiel : ziele.Count == 0 || !BrauchtRunde(t) ? -1 : ziele[Math.Min(t.Runden, ziele.Count - 1)] + 1; if (ziel < 0) continue;
                 while (ziel > 0 && (!Lager[ziel].Steht || Schlafplaetze(ziel) - r.Values.Count(a => Schlaeft(a) == ziel) - Da.Count(x => Frei(x) && x != t && x.Wo == ziel) <= 0)) ziel--; if (ziel <= 0) continue;
-                if (t.Wo == ziel) { if (t.RundeNaechte < P.Hoehe.Als(ziel - 1, HoeheVon(ziel), t.Runden).Naechte) Gib(t, Tagwerk.Runde, ziel, rg); else if (!LebtOben(t.Wo) && Berg.Wetter(Heute) != Phase.Sturm && !HangVoll(t)) Gib(t, Tagwerk.Hinunter, 0, rg); else Gib(t, Tagwerk.Runde, ziel, rg); }
+                if (t.Wo == ziel) { if (t.RundeNaechte < P.Hoehe.Als(ziel - 1, HoeheVon(ziel), t.Runden).Naechte) Gib(t, Tagwerk.Runde, ziel, rg); else if ((!LebtOben(t.Wo) || /* FIX-17: reicht die Anpassung noch nicht, geht es zum Erholen hinunter (P173), sonst zählt die Runde nie */ BrauchtRunde(t)) && Berg.Wetter(Heute) != Phase.Sturm && !HangVoll(t)) Gib(t, Tagwerk.Hinunter, 0, rg); else Gib(t, Tagwerk.Runde, ziel, rg); }
                 else if (t.Wo < ziel && AufbauWetter(ziel) && !SturmVorDerTuer(ziel) && Schafft(t, t.Wo, t.Wo + 1, .5, false)) { var u = P.Hoehe.Unterwegs(Plan.Basis, Plan.Hoehen, ziel - 1).Select(x => x + 1).Append(ziel).First(x => x > t.Wo && Lager[x].Steht); Gib(t, Tagwerk.Runde, u, rg); }
             }
             // Ist alles oben und gibt es nichts mehr zu tragen, wartet man im Basislager auf gutes Wetter. Dort erholt man sich, und oben bleiben die Plätze frei für die, die sich noch anpassen (P177, EICHEN-C)

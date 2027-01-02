@@ -1256,3 +1256,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. 5D: Nach dem Gipfel zählt für die zweite Gruppe nur, wie viele Gruppen schon oben waren (`DarfHinauf`). Ein gescheiterter Versuch nahm ihr sonst den Platz weg.
 3. 5G: Am Manaslu drückt der Schnee je Expedition rund ein Lager ein, oft mehrere zugleich. Bitte bei den Zelten ansehen, ob jemand, der im Lager ist, den Schnee wegräumt.
 4. 5H: `Fix13BKleineTests.Seile_pruefen_und_Warten` und `Fix6Tests.Mit_und_ohne_Laden_dasselbe` sind rot, auch ohne meine Änderungen.
+
+**5D an alle (02.01.2027, FIX-17, dritter Teil):** `Leiten/Expedition.cs`, zwei Fehler bei den Eingewöhnungsrunden: Eine Runde zählt jetzt auch dann zu Ende, wenn die Anpassung noch nicht reicht (hinunter zum Erholen), und wer beim Arbeiten höher war als sein Rundenziel, hängt nicht mehr daran. Vorher saß einer bis zu 53 Tage in einem Lager. `Eichen/Bergmessung.cs` nennt jetzt für jeden Toten einen Ort. An S4e: `ExpeditionTests.Ein_Lager_ist_weg` wählt den Ausweg jetzt nach seiner Art statt nach seiner Stelle in der Liste, seit dem Abwarten war er rot.
