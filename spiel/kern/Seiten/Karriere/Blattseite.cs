@@ -147,11 +147,11 @@ public abstract class Blattseite : Karriereseite
     /// <summary>Häfen, Flugplätze, Straßenorte und Basislager stehen auf Deutsch in den Daten, hier heißen sie wie in der gewählten Sprache. Was in Klammern oder nach einem Komma steht, ist nur eine Anmerkung.</summary>
     protected new string Ort(string name) => Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache && K.Regeln.Daten["reisen"].GetProperty("namen_en").TryGetProperty(name, out var en) ? en.GetString()! : base.Ort(name.Split(" (")[0].Split(", ")[0]);
     /// <summary>Womit er fährt, in einer Zeile: hin, zurück, wenn es anders ist, und was es ihn kostet.</summary>
-    protected string Zahler(Reiseauskunft q) => T("karriere_anreise.zahlt_" + q.Zahlt.ToString().ToLowerInvariant());
-    protected string Reisewort(Reiseauskunft q)
+    protected string Zahler(Reiseauskunft q, Fahrt? f) => q.Zahlt == Reisezahler.Expedition && f is not { Art: Fahrtart.Expedition } ? T("karriere_anreise.zahlt_andere") : T("karriere_anreise.zahlt_" + q.Zahlt.ToString().ToLowerInvariant());
+    protected string Reisewort(Reiseauskunft q, Fahrt? f = null)
     {
         string Wort(Reisezeile z) => z.Fahrer > 0 ? T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer))) : T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()); var hin = q.Hin.FirstOrDefault(z => z.An); var zurueck = q.Zurueck.FirstOrDefault(z => z.An); string weg = hin is null ? "" : Wort(hin), heim = q.Bleibt ? T("karriere_anreise.dort") : zurueck is null ? "" : Wort(zurueck);
-        string was = weg.Length == 0 || weg == heim || heim.Length == 0 ? (weg.Length > 0 ? weg : heim) : T(q.Bleibt ? "karriere_anreise.hin_und_bleiben" : "karriere_anreise.hin_und_zurueck", ("hin", weg), ("zurueck", heim)); if (q.Zahlt != Reisezahler.Selbst) return T("karriere_anreise.bezahlt", ("womit", was), ("wer", Zahler(q))); return hin is null ? was : T("karriere_anreise.kurz", ("womit", was), ("m", q.Kosten == 0 ? T("karriere_anreise.umsonst") : M(q.Kosten)));
+        string was = weg.Length == 0 || weg == heim || heim.Length == 0 ? (weg.Length > 0 ? weg : heim) : T(q.Bleibt ? "karriere_anreise.hin_und_bleiben" : "karriere_anreise.hin_und_zurueck", ("hin", weg), ("zurueck", heim)); if (q.Zahlt != Reisezahler.Selbst) return T("karriere_anreise.bezahlt", ("womit", was), ("wer", Zahler(q, f))); return hin is null ? was : T("karriere_anreise.kurz", ("womit", was), ("m", q.Kosten == 0 ? T("karriere_anreise.umsonst") : M(q.Kosten)));
     }
     /// <summary>Was die Tour ungefähr wert ist, wenn sie gelingt, und womit sie die Ersten wären (P316).</summary>
     protected Blattzeile? Wertzeile(Tourwert? w)

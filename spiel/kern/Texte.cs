@@ -187,7 +187,8 @@ public sealed class Texte
     private const char Trenner = '\u2064';
     /// <summary>Ein Name, der in beiden Sprachen verschieden ist und in keiner Liste steht, etwa der einer Stelle am Berg. Gezeigt wird der in der Sprache, die gerade gilt.</summary>
     public static string Zweisprachig(string deutsch, string englisch) => deutsch + Trenner + englisch;
-    private static readonly Regex Komma = new(@"^-?\d+\.\d+$", RegexOptions.CultureInvariant);
+    /// <summary>1.5, aber nicht 199.315, das ist schon eine fertige deutsche Zahl mit Punkt für die Tausender.</summary>
+    private static readonly Regex Komma = new(@"^(?!-?[1-9]\d{0,2}\.\d{3}$)-?\d+\.\d+$", RegexOptions.CultureInvariant);
     private static bool IstTag(string w) => w.Length == 10 && w[4] == '-' && w[7] == '-' && DateOnly.TryParseExact(w, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _);
 
     /// <summary>

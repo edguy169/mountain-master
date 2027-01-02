@@ -20,7 +20,7 @@ public sealed class ReiseSeite : Blattseite
         if (Die is not { } f) { yield return new Block("da", T("karriere_reise.daheim"), "breit", true, Array.Empty<Blattzeile>(), new Knopf("nachhause", T("karriere_reise.nach_hause"), () => Karriereseitennamen.Zuhause, "", true)); yield break; }
         var linie = (K.Seiten as Seitenthema)?.Linien.GetValueOrDefault(f.Nr); var foto = Foto(f.Ziel, f.Route, linie); var leute = f.Leute.Where(w => w != K.Spieler && K.Bestand.Lebt(w)).ToArray();
         var fahrt = new List<Blattzeile> { new(T("karriere_fahrt.wer"), leute.Length == 0 ? T("karriere_fahrt.allein") : Namen(leute)), new(T("karriere_tour.route"), linie is null ? Routenname(f.Ziel, f.Route) : Linienname(linie)) };
-        if (K.Zeit.Reisewege(f) is { Zurueck.Count: > 0 } weg) fahrt.Add(new(T("karriere_anreise.zurueck"), Reisewort(weg), "", Zu("anreise", T(weg.Gebucht ? "karriere_zuhause.ansehen" : "karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr)));
+        if (K.Zeit.Reisewege(f) is { Zurueck.Count: > 0 } weg) fahrt.Add(new(T("karriere_anreise.zurueck"), Reisewort(weg, f), "", Zu("anreise", T(weg.Gebucht ? "karriere_zuhause.ansehen" : "karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr)));
         if (S?.Karrieremarsch is { } m) { foreach (var b in Marschbloecke(f, m)) yield return b; yield break; }
         if (f.Stand != Fahrtstand.AmBerg)
         {

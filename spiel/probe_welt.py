@@ -73,12 +73,6 @@ async def wm_reise(neu,ok,ordner):
                 if await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').count():await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').first.click();await g.wait_for_timeout(300)
                 ok(await g.inner_text('.b-ergebnis')!=vor,f'{wie} {berg}: eine andere Art ändert Preis und Tage');await bild('travel_'+name+'_changed');await k('zurueck','tour');await bild('plan_'+name);await k('zurueck')
         await k('nav'+H+'vorhaben','vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('trip');await k('kanreise','anreise');await bild('travel_planned')
-        await auf(s,'geplant',H+'zuhause');await k('nav'+H+'vorhaben','vorhaben')
-        for i,name in enumerate(('invited','expedition')):
-            await g.locator('.b-geplant .reihe .klein').nth(i).click();await s.steht(H+'fahrt');await bild('trip_'+name);await k('kanreise','anreise');await bild('travel_'+name);await k('zurueck','fahrt');await k('zurueck','vorhaben')
-        await k('kneu','tour');await bild('plan_ideas')
-        await auf(s,'unterwegs',H+'reise');await bild('on_the_way')
-        await auf(s,'expedition',H+'reise');await k('kzum_berg');await bild('march')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
 async def wm_mitlauf(neu,ok,ordner):
     """Mit eigenem Team bei einer großen Expedition (P235): fragen, jeden Punkt ändern, abschicken, und die Frage eines anderen Teams. Alles über die echten Knöpfe."""
@@ -95,4 +89,22 @@ async def wm_mitlauf(neu,ok,ordner):
         await auf(s,'mitlauf plan',H+'zuhause');await s.klick(merk='nav'+H+'vorhaben',nach=H+'vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('own_team_trip')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
 async def zeig_frage(s):await s.g.evaluate('document.body.removeAttribute("data-steht")');s.kern.an('!karriere seite karriere_zuhause');await s.g.wait_for_timeout(800);await s.klick(merk='fragen') if not await s.g.evaluate('!!document.querySelector(".karrierefrage")') else None;await s.g.wait_for_timeout(500)
-WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise),('wm_mitlauf',wm_mitlauf)]
+async def wm_unterwegs(neu,ok,ordner):
+    """Eingeladen, eine Expedition vorbereiten, unterwegs und auf dem Marsch. Je Lage ein frisches Spiel, sonst wird der Speicher knapp."""
+    from probe_ablauf import sprache
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS+'/pruefung',exist_ok=True);H='karriere_'
+    for deutsch,w,h in ((False,1920,1080),(True,1280,720)):
+        s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}'
+        async def bild(name):await g.wait_for_timeout(150);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch and w==1920 else f'pruefung/wm_{name}_{wie}.jpg')
+        async def k(merk,nach=None):await s.klick(merk=merk,nach=nach and H+nach);await g.wait_for_timeout(60);await spaeter(s)
+        await auf(s,'geplant',H+'zuhause');await g.wait_for_timeout(800);await spaeter(s);await k('nav'+H+'welt');await g.wait_for_timeout(800);await k('nav'+H+'vorhaben','vorhaben')
+        for i,name in enumerate(('invited','expedition')):
+            await g.wait_for_timeout(500);await spaeter(s);await g.locator('.b-geplant .reihe .klein').nth(i).click();await s.steht(H+'fahrt');await bild('trip_'+name);await k('kanreise','anreise');await bild('travel_'+name);await k('zurueck','fahrt');await k('zurueck','vorhaben')
+        await k('kneu','tour');await bild('plan_ideas')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close();s=await neu(w,h);await sprache(s,deutsch);g=s.g
+        await auf(s,'unterwegs',H+'reise');await bild('on_the_way')
+        await g.close();s=await neu(w,h);await sprache(s,deutsch);g=s.g
+        await auf(s,'expedition',H+'reise');await k('kzum_berg');await bild('march')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
+WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise),('wm_unterwegs',wm_unterwegs),('wm_mitlauf',wm_mitlauf)]

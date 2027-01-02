@@ -41,7 +41,7 @@ public sealed class AnreiseSeite : Blattseite
     private IEnumerable<Blattzeile> Ergebnis(Reiseauskunft q)
     {
         var f = Die; var ab = Plant ? A.Plan.Ab : f!.Abreise; bool los = f is { Laeuft: true }; if (!los) yield return new(T("karriere_tour.abreise"), F.Tag(ab)); if (f is not { Stand: Fahrtstand.Rueckreise or Fahrtstand.AmBerg }) yield return new(T("karriere_anreise.am_berg"), F.Tag(q.AmBerg)); yield return q.Bleibt ? new(T("karriere_anreise.bleibt_ab"), F.Tag(q.Fort)) : new(T("karriere_reise.daheim_am"), F.Tag(q.Daheim));
-        if (q.Zahlt != Reisezahler.Selbst) yield return new(T("karriere_anreise.zahlt"), Zahler(q)); if (q.Gebucht && f is { } g) yield return new(T("karriere_anreise.bucht"), NameVon(g.Leiter)); if (q.Gebucht) yield break;
+        if (q.Zahlt != Reisezahler.Selbst) yield return new(T("karriere_anreise.zahlt"), Zahler(q, Die)); if (q.Gebucht && f is { } g) yield return new(T("karriere_anreise.bucht"), NameVon(g.Leiter)); if (q.Gebucht) yield break;
         if (!los) { if (q.Zahlt == Reisezahler.Selbst) yield return new(T("karriere_anreise.kosten"), M(q.Kosten)); if (Plant) { var u = K.Geld.Urlaub(K.Spieler, ab, q.Daheim.AddDays(-1)); if (u.VerlorenerLohn > 0) yield return new(T("karriere_tour.urlaub"), T("karriere_tour.urlaub_lohn", ("m", M(u.VerlorenerLohn)))); } }
         else if (q.Daheim > f!.BergBis.AddDays(1) && K.Geld.Urlaub(K.Spieler, f.Rueckkehr, q.Daheim.AddDays(-1)) is { VerlorenerLohn: > 0 } mehr) yield return new(T("karriere_tour.urlaub"), T("karriere_tour.urlaub_lohn", ("m", M(mehr.VerlorenerLohn))), "achtung");
         yield return new(T("karriere_zuhause.konto"), M(K.Geld.Konto(K.Spieler)));
