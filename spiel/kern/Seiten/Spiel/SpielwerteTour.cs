@@ -39,9 +39,10 @@ public sealed partial class Spielwerte
         if (Kinderplanung) return KinderLos(); if (InKarriere) return IstAbenteuer ? MeineFahrt is null ? NachDerFahrt() : StarteAbenteuer() : KarriereLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null || Eigen && ZuLang) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; HalteFreieLinie(); if (_z.BergOffen) { _t = new Tourstand { Frage = Bergwahl }; return Seitennamen.Frage; } if (Einwand_vor_dem_Start()) return Seitennamen.Frage; SchickeGeparkteHeim(); _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern && !_z.ErstAnsehen, OhneRoute = _z.ErstAnsehen }; 
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (_t.Expedition) { if (!StarteExpedition(Anfang)) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
-        // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
+        // Dazu die anderen am Berg (P328). Wer auf dieselbe Route will, spricht sich ab und geht je einen Tag später los (P180, FIX-15 D)
         if (Eigen) return Seitennamen.Expedition;
-        _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang); return KannWerVor();
+        _kern.BeginneMitAnderen(Anfang); var vergeben = new Dictionary<string, int>(); if (Zielroute?.Id is { } meine) vergeben[meine] = 1;
+        foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) { int spaeter = vergeben.GetValueOrDefault(t.Route); vergeben[t.Route] = spaeter + 1; _kern.LegeAnderesTeamAn(t.Leute, t.Route, Anfang.AddDays(spaeter)); } return KannWerVor();
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Leiten;
@@ -224,5 +224,20 @@ public static class Fix15DTests
         }
         Console.WriteLine($"       gefragt {gefragt}, gewechselt {gewechselt}: {erstes}");
         Ist.Wahr(gewechselt > 0, "irgendwo kann er wechseln");
+    }
+
+    [Pruefung("gegend")]
+    public static void V4_Wer_auf_dieselbe_Route_will_geht_je_einen_Tag_spaeter()
+    {
+        var t = new GanzeTour(3);
+        t.Klick("neue_tour"); t.Klick("wuerfeln"); t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln");
+        t.Klick("weiter"); t.Klick("los"); if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var x = t.Kern.Gemeinschaft!; var meine = t.Kern.Bergtour!.Verlauf.Ziellinie; var erste = t.Kern.Bergtour!.Verlauf.Beginn.DayNumber; var andere = x.Teams.Where(a => a != x.Spieler && a.Art == MountainMaster.Kern.AndereTeams.Teamart.Eigen).ToArray();
+        Ist.Gleich(2, andere.Length, "zwei weitere Gruppen");
+        foreach (var gruppe in andere.GroupBy(a => a.Route))
+        {
+            var tage = gruppe.Select(a => a.Tour!.Verlauf.Beginn.DayNumber - erste).ToArray(); int ab = gruppe.Key == meine ? 1 : 0; Console.WriteLine($"    {gruppe.Key}: später um {string.Join(",", tage)} Tage");
+            Ist.Gleich(string.Join(",", Enumerable.Range(ab, tage.Length)), string.Join(",", tage), "auf derselben Route je einen Tag später");
+        }
     }
 }
